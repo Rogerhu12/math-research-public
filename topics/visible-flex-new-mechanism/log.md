@@ -514,3 +514,5 @@
 - 2026-12-13 13:40:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[弯柱全盘](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 直连两极盘，取离腰.422的水平差.827及高差.352，材比.3012时应变.0682、焦检失败。续正腰放大。
 
 - 2026-12-13 13:40 UTC. Both full Airy transitions and both polar joins now fit the same thick marked carrier. Eight variable strip/radius second-derivative bounds preserve the whole spatial tube and match the inclined southern ellipsoid cut. The 21,000 lower cells and 1,000 upper cells leave more than 71 percent of the original exact disk area in the closed sphere, with an exact negative-shouldered second disk and a single outstanding physical annulus. [Bounds and construction](results/R940-the-entire-elliptic-to-hyperbolic-transitions-on-both-sides-of-the-Airy-sphere-fit-the-macroscopic-hairpin.md).
+
+- 2026-12-13 13:42:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 [正腰大位移转移](results/R940-from-a-static-sphere-with-an-elliptic-waist-to-changing-images.md) 两口四行及极秩和一标量足够，任大静球严材管余量传至真变像。续代入实母。

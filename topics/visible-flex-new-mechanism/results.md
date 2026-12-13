@@ -391,3 +391,5 @@
 - R940 已证明 [两口光程](results/R940-optical-variation-with-two-independent-parabolic-angles.md) 物理单位射击的正特征平均变化=2eC+o(e)，C∈(3.05775,3.05776)，可用光程换真腰幅。续四行。
 
 - [两条完整 Airy 渐变带与深弯盘同置](results/R940-the-entire-elliptic-to-hyperbolic-transitions-on-both-sides-of-the-Airy-sphere-fit-the-macroscopic-hairpin.md)。上盘越过南北两处真实极帽接缝，保留原球面积超过71%，南端停在椭圆β=.155，剩下的参考极帽完全位于一片椭圆上。下盘半径2.35及整负肩实存。闭载体初径<9.97、管>1，十标材差>3且近末同刻像差正。以八段曲率分配留出真实斜口；公靶还保留1.16长原椭圆领、inj>π及硬点双向弦界。单条运动返环的同靶实现待解。
+
+- R940 已证明 [正腰大位移转移](results/R940-from-a-static-sphere-with-an-elliptic-waist-to-changing-images.md) 两口四行及极秩和一标量足够，任大静球严材管余量传至真变像。续代入实母。
