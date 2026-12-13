@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[一个移动角形不能驱动非旋转双极球](results/R940-a-moving-angular-profile-of-meridian-curvature-cannot-generate-a-nonrotational-killing-sphere.md)。径率去平均角形固定则 $C^2$ 全球必旋转，频谱任意。正极及有限幂零处允许任意移相，光滑归一形紧则非旋转必须逼近单一 $j\ge2$ 波。角导插值排平纬初发。 用于放弃单一椭圆函数谱，转角形自演化。
+
 [负带绕数限制缩径转正，含全平零](results/R940-the-winding-of-a-saddle-belt-controls-which-positive-caps-can-close-it-even-at-flat-points.md)。任 $C^2$ Fermi 领，$d=\deg(n+im)>0$ 若简单转正，必某点 $n=m=0,\ R_s k^2\ge R K_s>0$。负区各外口绕数和 $2\chi$，故圆口 $2j$ 个反号楔经整负环必须用扩径口。 原始口 $R_s=-1$，故需经过实际腰线，或开拓扑分口、非常规退化。
 
 [整平圆口内侧真反号负楔可实变像](results/R940-an-inward-saddle-annulus-can-change-image-under-a-fixed-flat-circular-rim-by-moving-straight-radial-lines.md)。$R(0)=1,R′(0)=-1,R″=s^2R$，任偶数径向直站可移动，整外平片逐标固定含二喷。楔宽 $\sim\sqrt{6s}$，其余弧是相反的真旋转片。横向传输得同 $g$、整圈 $C^2$，未定正宽和宏幅。 与外鞍领禁令方向相反。待延到真实内极。
