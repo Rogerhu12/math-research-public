@@ -6,6 +6,8 @@
 
 ## 目前最接近的闭球
 
+[同一固定非零腰振幅的全阶闭球族](results/R940-one-all-orders-deformation-changing-the-images-around-a-fixed-exact-angular-motion.md)对同一 δ 族、同一时域给每阶误差 ≤Cₙ|δ|ⁿ，任两刻像距 ≥c|δ||t−s|，材幅 >.52|e||t−s|，初径<4.4、管≥.53。固定 δ≠0 的误差收敛和三成材幅仍缺。[严格正曲率区的角向指数衰减](results/R940-positive-curvature-of-a-rotational-C2-metric-forces-exponential-angular-decay-even-for-C2-embeddings.md)仅需 C² 旋转度量及 C² 实嵌入。紧正子带上的旋转应力不能给逐频幂次代价。若零曲率圈有逐频幂次迹下界，按频率向该圈缩小支持则可保全频光滑静态控制；真实闭球的该迹仍待证。
+
 [大幅动腰的全时间出口控制](results/R940-dense-simultaneous-control-of-an-entire-exit-circle-for-all-times-on-a-large-moving-belt.md)在同一真闭载体（初径<2.95、管>.300、材幅>.90403）上给出严格负带的一阶稠密性。外部两帽的同靶仍待闭合。[另一张精确 Airy 闭球](results/R940-an-exact-nonrotational-embedding-of-a-thick-rotational-sphere-and-a-continuous-material-motion.md)有非旋转厚嵌入，D<4.4、管≥.54，其连续等距角移保同一像。[正区粗径准备](results/R940-every-even-harmonic-of-the-rotational-bending-stress-on-one-closed-Airy-sphere.md)使旋转应力的所有非零偶模同时可控。[双分支消元及全频控制费用](results/R940-static-material-controls-detect-every-nonzero-phase-mode-of-each-visible-stress-on-the-exact-Airy-sphere.md)把它扩展到任意有限组在该控制区独立的应力。每一偶模的径向 Gram 矩阵正定；由其逆给出的全频最小能量可对光滑目标发散。打开真实等距路径须控制该闭球自身非线性余项的费用。
 
 [同一度量的任意有限多张精确厚球](results/R940-arbitrarily-many-pairwise-noncongruent-exact-embeddings-of-a-single-thick-sphere-metric.md)可取任意指定姿数。进一步，[同一个连续运动穿过所有精确姿](results/R940-a-continuous-thick-sphere-motion-through-arbitrarily-many-exact-poses-with-any-prescribed-amplitude-order.md)，全时全材对同一静靶误差≤Cₙ,ⱼ εʲ，任意两刻均不刚全等，闭球初径<2.80、整管≥.34。偶数姿时半周期材幅>.90ε。非刚性的度量误差只出现在严格负曲率紧环内。固定姿数和误差阶后须取足够小的 ε；固定正振幅的精化及直径三成的物理运动仍待证明。[任意有限个时刻和重数的同靶精确接触](results/R940-exact-common-metric-contact-to-arbitrary-orders-at-any-finite-set-of-times-on-thick-closed-spheres.md)把全时误差加强到 C εᴾ∏ᵢ|t−tᵢ|ʳⁱ，任意两刻的材幅>.90ε|t−s|、像不全等，任一时刻的法速均有非刚分量。时钟表可任意预给，固定正 ε 的统一估计仍是缺口。

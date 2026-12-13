@@ -358,3 +358,5 @@
 - 2026-12-13 11:22:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [真中筒及全法价](results/R940-an-exact-middle-cylinder-and-all-spatial-end-normal-inequalities-on-four-free-disks.md) G=1.26，初径<9.990、管>1、末材>3.384像>1.397，三积分及定面积元。全纬宽.10与真中筒宽.48共g，互间全初路两端法价过，光顺可任小加损。续真测地、四盘。
 
 - 2026-12-13 11:22:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 将此前有限时间、全时负带、整球实位置等开口移入 notes，当前聚焦静靶全角调节和整动谱误。
+
+- 2026-12-13 11:25 UTC [C² 正曲率实带的角向解析与相位费用](results/R940-positive-curvature-of-a-rotational-C2-metric-forces-exponential-angular-decay-even-for-C2-embeddings.md)。单个 Codazzi 势化为仅一粗变量的椭圆散度方程，紧正带的旋转应力呈指数衰减。给出了控制支撑靠近零曲率圈时的充分幂次迹条件。 Koch–Nadirashvili 定理2的复梯度窗口与尺度已按源核，D独审。另录同一 Airy 坯固定腰幅与零点全平的未标宏族。
