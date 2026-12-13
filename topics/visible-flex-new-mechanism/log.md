@@ -302,3 +302,5 @@
 - 2026-12-13 10:33:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 56段的底层角阶为24、40、80、120、40、60，六层物理中面；双内场不算中面层。改注与43直段的不同。
 
 - 2026-12-13 10:34:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [过半幅全带双端法向](results/R940-all-projections-with-both-terminal-normal-costs-on-the-half-diameter-equator.md) 管>1材>5.012同物，任双钟、任两标每一水平投影（同高任三维）由初闭内距支付。续上下盘同靶。
+
+- 2026-12-13 10:35:33 UTC B [两侧各自必付的Gauss方向](results/R940-the-two-annuli-of-the-three-pole-handle-have-distinct-mandatory-gauss-directions.md)在.866管时南环>18.2970、北环>23.2096、共>41.5066；覆盖整钟790访407叶。

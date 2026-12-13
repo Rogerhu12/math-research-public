@@ -125,6 +125,10 @@ function checker(angles=256,oldDegrees=1,panelSpecification=null) {
   const stats=(initial?[0]:[0,1]).map(d=>certifyPair(tree(result[d]),fixed[initial?0:1-d],initial,initial?6917700:1740010,false));
   return {lo,hi,den,steps,initial,stats,cap,waist,pending:(initial?Number(waist[0]>=6.9177):Number(Math.min(...waist)<=1.74001))+stats.reduce((s,t)=>s+t.pending,0)+(initial?Number(cap[0]>=6.9177):Number(Math.min(...cap)<=1.74001)),count};
  }
+ function firstAxisProjection(lo,hi,den,steps=400){
+  const pose=relative(timeRange(lo,hi,den),steps);
+  return cross(pose.N,pose.e)[0];
+ }
  function diskSeparation(lo,hi,den,steps=300){
   const pose=relative(timeRange(lo,hi,den),steps),[ia,ib,t]=active(lo,hi,den);
   function support(i){let v=-Infinity;for(const p of nc[i]){const z=mul(factors[i],add(scale(pose.e[0],p[0]),scale(pose.N[0],p[1])));v=Math.max(v,z[1]);}return I(v);}
@@ -231,7 +235,7 @@ function checker(angles=256,oldDegrees=1,panelSpecification=null) {
   return out;
  }
 
- return {run,diskSeparation,referenceFlux,materialArcLimits,panelCenterBoxes,rigidArcLimits};
+ return {run,firstAxisProjection,diskSeparation,referenceFlux,materialArcLimits,panelCenterBoxes,rigidArcLimits};
 }
 
 function coverGroup(group,maxDepth=12,steps=900,check=checker()){
