@@ -54,3 +54,7 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 ### R3322：The integral functional equation on the two-sided primitive ray quotient, its full reciprocal coefficient rectangle and the one-sided origins of the pure jets
 
 完整双满射线商有整的互反函数方程，模 p 整个系数矩形逐项互反。完全分裂处两条主方向二次项互为负，纯轴由另一端的 Euler 因子及单侧原值给出。[完整证明](results/R3322-the-integral-functional-equation-on-the-two-sided-primitive-ray-quotient-its-full-reciprocal-coefficient-rectangle-and-the-one-sided-origins-of-the-pure-jets.md)。
+
+### R3323：Two independent Arakelov torsion classes from the original rational basis and the exact order of the original graph in the Arakelov class group
+
+原有理基的两个 Miller 值给独立的 Arakelov 扭类，原图的相应类按严格特化读实际阶。[完整证明](results/R3323-two-independent-arakelov-torsion-classes-from-the-original-rational-basis-and-the-exact-order-of-the-original-graph-in-the-arakelov-class-group.md)。
