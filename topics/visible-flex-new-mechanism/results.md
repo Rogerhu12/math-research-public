@@ -1,5 +1,7 @@
 # results：当前结论与完整历史索引
 
+- [扩大双极与第二平坦回环共存](results/R940-both-rigid-polar-disks-and-a-second-exact-flat-return-on-one-thick-screw-surface.md)。刚盘面积 >23.84、正 Gauss 量 >7.82，23 螺距叶，第二回环中心至首轴及肘线 >4.27242、>3.81858。整时同一精确度量、双号滚心 .87、初径 <8.6578、双材标。仍须补两自由边。
+
 - [两条精确平坦回环与两张真正压缩盘](results/R940-two-disjoint-flat-annuli-on-one-exactly-isometric-thick-two-boundary-screw.md)。第二站取 π/192，在直纹平口从螺向转 81° 后接 .88 体育场。322 访、253 正叶，余零。属一双边，整时同一精确度量、两号滚心 .87、初径 <8.655、双材标。余两张厚补盘。
 
 - [一整条精确平坦闭测地经圈](results/R940-a-complete-flat-geodesic-meridian-on-the-thick-moving-screw.md)。固定方向 (7,24)/25、全长 1.8π，真欧氏正宽柱口；任有限组预选小弧各能独立调刚姿。59 个螺距叶无余，整管 .87 的双号滚心、初径 <8.655、双材标均保留。未补余盘。
