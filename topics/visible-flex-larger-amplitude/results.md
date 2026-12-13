@@ -59,3 +59,5 @@
 - [R3398](results/R3398-eleven-strict-decreases-on-one-b-movie-with-twenty-positions.md) B 初面十二级、十一次整程真降。末三档峰在 (.625,.753051)、(.55265660,.60116688)、(.52694479,.54547573) ppb。末七级共同二十处运动邻域中十八达标。
 
 - [R3240](results/R3240-choosing-amplitudes-on-the-full-393-clock.md) 原球共用一条运动，整时两张空间网格的控制上界由 1.052866 降至 1.020803 ppb，直接取样 <1.012135 ppb。
+
+- [R3268](results/R3268-shared-signed-fields-on-the-full-clock.md) 原球三组邻钟联合选取独立符号场，全时两网 <.963484 ppb。空间连续误差仍待证。

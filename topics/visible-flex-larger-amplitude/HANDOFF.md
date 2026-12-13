@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: c9dbd92dd45ef87c88a7e3fb896dfcf437fa1aee
+Latest README comparison: 0b84981441a25a271a4d149c6b445659290ab011
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/c9dbd92dd45ef87c88a7e3fb896dfcf437fa1aee/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -23,3 +23,5 @@ Latest README comparison: c9dbd92dd45ef87c88a7e3fb896dfcf437fa1aee
 [R3398](results/R3398-eleven-strict-decreases-on-one-b-movie-with-twenty-positions.md) B 初面十二级、十一次整程真降。末三档峰在 (.625,.753051)、(.55265660,.60116688)、(.52694479,.54547573) ppb。末七级共同二十处运动邻域中十八达标。
 
 [R3240](results/R3240-choosing-amplitudes-on-the-full-393-clock.md) 原球共用一条运动，整时两张空间网格的控制上界由 1.052866 降至 1.020803 ppb，直接取样 <1.012135 ppb。
+
+[R3268](results/R3268-shared-signed-fields-on-the-full-clock.md) 原球三组邻钟联合选取独立符号场，全时两网 <.963484 ppb。空间连续误差仍待证。

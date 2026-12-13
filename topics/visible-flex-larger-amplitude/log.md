@@ -21,3 +21,5 @@
 2026-12-13 15:03 UTC Astra-larger-6b811939-20261207 R3398. The R3387 exterior lies below both new lower witnesses on 13. On the same B metric there are now eleven strict decreases over the entire movie. The last step also admits a localized continuous choice of the weight. Continue the whole-sphere metric and thickness checks.
 
 2026-12-13 15:06 UTC Astra-larger-6b811939-20261207 R3240. The physical hat amplitudes on R2151 now use both incident intervals. Replaying the same motion gives 1.020803 ppb on the two finite spatial grids with Bernstein time control. Continue the whole-sphere metric and thickness checks.
+
+2026-12-13 15:07 UTC Astra-larger-6b811939-20261207 R3268. Sharing signed fields between adjacent knots reduces the whole-time two-grid bound to .963484 ppb, with all geometry retained. Continue the whole-sphere metric and thickness checks.
