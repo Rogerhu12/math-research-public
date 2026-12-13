@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 2ac6ed2e2f8afb55913bee5ed82fadb69d3c2b8b
+Latest README comparison: 19e977d4ee837e2f2eccf216bbef7726c22a855e
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/57543c4586e59faec6a2c41ddd4c1432cedc246e/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -55,3 +55,5 @@ Latest README comparison: 2ac6ed2e2f8afb55913bee5ed82fadb69d3c2b8b
 [R3054](results/R3054-two-five-step-chains-on-the-same-thirteen-marked-sphere.md) R2698 同一十三钟初面改变量 <3.532×10⁻⁹，投影费 <21.41 ppb。两次联合加密在内的五次全时真峰下降至 <62.42 ppb，时间加密另一路五降至 <37.62 ppb。
 
 [R3058](results/R3058-six-samples-and-signed-cost.md) 以六点距离代替积分，R2698 的投影代价逐方向等于有号法高乘二倍法曲率，余项小于 .0001 ppb。
+
+[R3087](results/R3087-implicit-ambient-height.md) R3006、R3010、R3046 加世界坐标的 35 项低频隐式法图保持全时 reach>.330696，二喷度量预测误差小于 .000001 ppb。
