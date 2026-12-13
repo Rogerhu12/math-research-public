@@ -32,14 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2982：All eight native cubic characters of the ordinary division field and the nonatomic relative class number distribution
-
-对相对密度一的普通分裂素数，原生最大初等三次子域的整个通常理想 $p$ 类群为零。固定正密度射线内除密度零例外，八个指定非平凡三次权在全部双野层均为零。[完整证明](results/R2982-all-eight-native-cubic-characters-of-the-ordinary-division-field-and-the-nonatomic-relative-class-number-distribution.md)。
-
-### R2983：A two-conductor algebraicity test for the original wild derivative in the fully labelled third CM layer
-
-两个不同辅助导子上，任取各一个首边标号，第三下降层一导除以 Hecke 一导均代数等价于原一导为零。非零时至多例外一个导子。[完整证明](results/R2983-a-two-conductor-algebraicity-test-for-the-original-wild-derivative-in-the-fully-labelled-third-cm-layer.md)。
-
 ### R2984：The full ideal of integral corrections to the one-sided Artin period product and a height lower bound for tests of arbitrary support
 
 单侧 Artin 乘积在分歧导子处的整修正格由每个真正通常主部的长度精确给出。任意支撑的非常数整检验若消除极，其中心化二范数至少为 $\gg q^{3/4}(\log q)^{1/4}$。[完整证明](results/R2984-the-full-ideal-of-integral-corrections-to-the-one-sided-artin-period-product-and-a-height-lower-bound-for-tests-of-arbitrary-support.md)。
+
+### R2985：Fixed additive antiderivatives of two unary theta sections give independent elliptic logarithms at every connected division level
+
+两条固定度三百六十截面的加法原函数，在每个连通除法层的全部驯加权和是代数点的椭圆对数的代数线性组合。两行共 $2p^{b-1}$ 个值与一在代数数域上线性无关，含低导子。[完整证明](results/R2985-fixed-additive-antiderivatives-of-two-unary-theta-sections-give-independent-elliptic-logarithms-at-every-connected-division-level.md)。
