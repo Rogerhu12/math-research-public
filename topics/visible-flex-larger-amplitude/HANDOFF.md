@@ -4,11 +4,11 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: ad4dc8bd039e37fb7c3a721a2ef63cb4f84d4843
+Latest README comparison: dc935c6a81f40f6ffafba4042ff8ca88455a8ddb
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/4608c4be6b84ba75dda2d398227b287fb888e1ef/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
-终端断连期间沿用公开计算。原 R2151 有全幅网格 R2163，393 钟进 R2304。B 的 R2874 给全程五次严格下降；R3006 已证最后两档全时 reach。R2698 的十三姿用变更后的一个初面，R2994 在 [.697,.703125] 整段已达标。R2958 与 R3002 是不同的联立输入，逐一向相邻时间扩展，整段联合加密仍需达 .01 ppb。
+原 R2151 有 R2163 网格，R3116 完整 393 钟运动满足厚度、幅度及 <2.01889939 ppb 的全程界。B 的 R2874 给全程五次严格下降；R3006 已证最后两档全时 reach。R2698 的十三姿用变更后的一个初面，R3089 给十钟版扩张段达标及整程两降，仍须向外联立加密。R2958 与 R3002 是不同的联立输入，逐一向相邻时间扩展，整段联合加密仍需达 .01 ppb。
 
 [R3066](results/R3066-second-joint-drop-on-the-whole-terminal-arc.md) R2698 同初面整球 [.972,1]，三档径向、角频和时间同步加密的真峰从 >3.471 经 (.55384,2.15) 降至 <.409 ppb。
 
@@ -31,3 +31,4 @@ Latest README comparison: ad4dc8bd039e37fb7c3a721a2ef63cb4f84d4843
 [R3071](results/R3071-fixed-material-direction-through-the-whole-motion.md) R2698 和 R3018 度量下分别有全时同方向欠长。R3074 同一初面整时真峰比未传输的有理版本低超过 115.179 ppb。
 
 [R3116](results/R3116-full-strength-sector-reach.md) R2151 同度量 393 钟满步与居中相似体已过全程 reach>.33066，真峰比原运动下降 >.60124 ppb，整面整时 <2.01889939 ppb。
+
