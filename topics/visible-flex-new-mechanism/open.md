@@ -37,6 +37,8 @@
 
 ## C exact jet extension
 
+[厚转面的唯一偶模共振](results/R940-a-thick-sphere-with-one-transverse-waist-resonance-and-a-uniform-gap-for-every-higher-even-mode.md)。x=∫dz/R²，f=1/R，D=切向模/R，f″=Bf、D″=m²BD。D₀<2.80、管≥.35，三镜 m=2 横截，全部更高偶频相隔>5e−6。 续全阶共振核消除，非线性收敛与大幅仍待证。
+
 [五模整腰与真宽双曲领](results/R940-a-fixed-width-hyperbolic-waist-and-two-complete-caps-on-one-thick-folding-sphere.md)。原五模闭成真球，D₀<2.97、reach≥.301、同末材>.90403且像变。K=−.04 的 Fermi |r|≤.20 全带真共 g，脚本整球及带内精化。 续两盖同 g，交弧直接测真实 Fermi 标。
 
 [同倾角三种整面刚性](results/R940-a-shared-material-normal-angle-to-a-direction-a-center-or-an-axis-forces-rigidity.md)。共 g 闭面若同一方向、中心或直轴的法投影绝对值逐材跨时固定，只余刚动。C¹ 度量同梯长函数连续族的微分必同。 续在补盘内主动改变倾角，解对应的高度方程。
