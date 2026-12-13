@@ -36,10 +36,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3170：A finite-index subgroup of the rational Mordell–Weil group consists of actual norms from every mixed flag field at a positive density of ordinary primes
-
-同一非 CM 模点的整 Hecke 轨在普通非异常处迹系数公因子为 $\gcd(a_p,p+1)$。在其等于一的正密度集上，混合旗域的每个有限子域均以真点范数覆盖同一有限指标有理子格。[完整证明](results/R3170-a-finite-index-subgroup-of-the-rational-mordell-weil-group-consists-of-actual-norms-from-every-mixed-flag-field-at-a-positive-density-of-ordinary-primes.md)。
-
 ### R3171：The second wild layer already detects every rational primary thickness in the opposite rank-one Sha tower
 
 逆权秩一沙群塔从第二野层起单个平移算子已读出全部 $p$ 幂过滤。相应局部像与底层被 $p$ 杀的子群维数在全范围恒定。[完整证明](results/R3171-the-second-wild-layer-already-detects-every-rational-primary-thickness-in-the-opposite-rank-one-sha-tower.md)。
@@ -47,3 +43,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3172：A single ordinary smoothing and summable inert radius loss still force the full archimedean Gevrey order of a genuine CM pole
 
 普通处仅一次整平滑，惯性处允许可求和的半径损失，仍迫使真正的 CM 极点的 Hurwitz 矩有至少一阶的复 Gevrey 增长。[完整证明](results/R3172-a-single-ordinary-smoothing-and-summable-inert-radius-loss-still-force-the-full-archimedean-gevrey-order-of-a-genuine-cm-pole.md)。
+
+### R3173：Rigidity of the primitive source and the exact single-prime cost of a spurious central order
+
+满足所有旧分配律的有理函数自动只有简单扭点极，恰为原 $G$ 在许可素理想生成元下的膨胀多项式，支撑限于 $A[90]$ 时仅原直线。额外中心阶由增广精确读取至二，两变量时任意阶均准确。只增一素理想且保旧主部与前 $d$ 阶正展开时，多出 $h$ 阶中心零的最小额外导子指数为 $h+d$。[完整证明](results/R3173-rigidity-of-the-primitive-source-and-the-exact-single-prime-cost-of-a-spurious-central-order.md)。
