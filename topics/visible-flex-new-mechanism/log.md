@@ -270,3 +270,5 @@
 - 2026-12-13 15:20:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[平腰及鞍腰直改](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 平腰.155108D，143232点峰.75504 ppm、焦半径.100359D。鞍腰统一子午速度.04331D时峰138 ppm。均恒像。续六阶腰幅母直接改形。
 
 - 2026-12-13 15:24:34 UTC, global route. Generated exactly isometric embedded blind-cap endpoints with two same-signed positively curved hard patches, marked difference above .665 of the initial diameter and image difference above .2687. The positive annular sign switch precludes an exact path with the current marks. [Proof and generator](results/R940-two-exactly-isometric-thick-spheres-have-two-same-signed-hard-disks-and-more-than-sixty-six-percent-marked-displacement.md).
+
+- 2026-12-13 15:24:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 [径向极控稠密](results/R940-radial-polar-loads-alone-approximate-the-entire-mirror-even-bending-space-on-the-closed-belt.md) 任小极圈只改一径向分量，实位移在全闭负带逼近任一镜偶无穷小等距变化，有限项可精确。续实球路径。

@@ -365,3 +365,5 @@
 - R940 已证明 [单负腰反传](results/R940-one-backward-propagation-from-the-parabolic-circle-tests-the-entire-negative-waist.md) 抛物圈零值伴随向腰传播一次，扣唯一旋转周期即真变像检验；平腰只需rU/s非常数。续平腰显式化。
 
 - [两枚同号真硬盘、材差超过 .665D₀ 的精确等距双端](results/R940-two-exactly-isometric-thick-spheres-have-two-same-signed-hard-disks-and-more-than-sixty-six-percent-marked-displacement.md)。下盘固定，内盘整块平移13.14，两盘各有向外凸正曲开片；初D₀<9.879690、双端reach≥1.001、去标差>.2687D₀，提供双端脚本。其余环带中仅面积<4.4%的一枚正K转弯翻凸号，正K总量2π(1−cos t)。该逐点符号已排这两原标的连续精确路径。待改的是移动返环，硬盘同号、两端全静靶和双端大幅已有同一实物。
+
+- R940 已证明 [径向极控稠密](results/R940-radial-polar-loads-alone-approximate-the-entire-mirror-even-bending-space-on-the-closed-belt.md) 任小极圈只改一径向分量，实位移在全闭负带逼近任一镜偶无穷小等距变化，有限项可精确。续实球路径。
