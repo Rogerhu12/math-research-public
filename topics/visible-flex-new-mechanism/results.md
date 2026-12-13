@@ -370,3 +370,5 @@
 - 已证明 [N铰与返桥整列](results/R940-a-uniform-Hessian-bound-for-a-transverse-sequence-of-circular-hinges-and-return-strips.md) l=1.35，铰桥正半宽.002，含两端刚帽与扇形，归一Hess≤.98。续真物同g接入扭壳。
 
 - R940 已证明 [真扭盒平行体积](results/R940-the-exact-parallel-volume-and-area-cost-of-twisting-the-two-rigid-ends.md) 固宽深面积151.455915到直盒146.268057，窄带不足。续改宽深恒面积与总均曲。
+
+- [双完整盘、恒面积卵及四个滑行曲率段](results/R940-two-large-oval-disks-preserve-both-shoulder-metric-entries-and-every-small-ball-law-while-their-closed-images-change.md)。闭球任两姿像异，D₀<3.12943，管≥.319，末材>.3141D₀；体积、两盘材料面积形式、真正半径的局部球律全恒，且两整肩在同一注册只余一剪，柱高.900真共g。
