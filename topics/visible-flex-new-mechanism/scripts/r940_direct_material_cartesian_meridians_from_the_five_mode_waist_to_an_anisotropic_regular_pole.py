@@ -353,6 +353,34 @@ inline I operator*(I a,I b){
 inline I reciprocal(I x){assert(x.l>0);return expand(1./x.h,1./x.l);}
 inline I rt(I x){return expand(std::sqrt(x.l),std::sqrt(x.h));}
 inline bool pos(I a,I b,I c){return a.l>0&&c.l>0&&(a*c-b*b).l>0;}
+struct V{I x,y,z;};
+inline V cross(V a,V b){return {a.y*b.z-a.z*b.y,a.z*b.x-a.x*b.z,a.x*b.y-a.y*b.x};}
+inline I dot(V a,V b){return a.x*b.x+a.y*b.y+a.z*b.z;}
+constexpr int ncol=22,maxrow=26;
+struct D {I edge,R,limit; int last,initial;};
+int check(const D& d,const I *B){
+ I a[3]={B[22],B[23],B[24]};
+ if(a[0].l<=0)return 2;
+ I det=a[0]*a[2]-a[1]*a[1];
+ if(det.l<=0)return 2;
+ I area=rt(det);
+ V U{B[3],B[4],B[5]},W{B[6],B[7],B[8]};
+ V N=cross(W,U);
+ I x=B[0],y=B[1],l=N.x,m=N.y,z=U.z;
+ if(d.last){
+  x=B[18];y=B[19];z=B[20];
+  l=W.y*z-B[21]*U.y;m=B[21]*U.x-W.x*z;
+ }
+ if(d.initial&&(d.limit-B[25]).l<=0)return 6;
+ if(z.l<=0)return 3;
+ if((area*(x*l+y*m)-d.R*(l*l+m*m)).l<=0)return 4;
+ I p=dot(N,{B[9],B[10],B[11]})*d.R;
+ I q=dot(N,{B[12],B[13],B[14]})*d.R;
+ if(!d.last)q=q*reciprocal(d.edge);
+ I r=dot(N,{B[15],B[16],B[17]})*d.R;
+ for(double s:{-1.,1.})if(!pos(area*a[0]+s*p,area*a[1]+s*q,area*a[2]+s*r))return 5;
+ return 0;
+}
 void divide(const I* p,I* l,I* r,int n,int s){
  I y[11];
  for(int i=0;i<n;i++)y[i]=p[s*i];
@@ -361,86 +389,39 @@ void divide(const I* p,I* l,I* r,int n,int s){
   for(int k=0;k<n-j-1;k++)y[k]=(y[k]+y[k+1])*.5;
  }
 }
+int radial(const int* sizes,int last,const I* data,I lo,I hi,I eps,I R,int depth,int stop,long long* count){
+ I v[maxrow];int offset=0;
+ for(int j=0;j<maxrow;j++){
+   I z=data[offset++];
+   for(int i=1;i<sizes[j];i++)z=unite(z,data[offset++]);
+   v[j]=z;
+ }
+ int f=check({unite(lo,hi),R,eps,last%2,last/2},v);
+ if(!f){++count[0];count[1]=max(count[1],(long long)depth);return 0;}
+ if(depth>=stop)return f;
+ I left[maxrow*11],right[maxrow*11];
+ int k=0;
+ for(int j=0;j<maxrow;j++){
+   divide(data+k,left+k,right+k,sizes[j],1);
+   k+=sizes[j];
+ }
+ I mid=(lo+hi)*.5;
+ int w=radial(sizes,last,left,lo,mid,eps,R,depth+1,stop,count);
+ return w?w:radial(sizes,last,right,mid,hi,eps,R,depth+1,stop,count);
+}
+extern "C" int enclose(int* sizes,int last,I* data,I* aux,int stop,long long* count){
+ for(int i=0;i<maxrow;i++)assert(sizes[i]>=1&&sizes[i]<=11);
+ return radial(sizes,last,data,aux[0],aux[1],aux[2],aux[3],0,stop,count);
+}
 
-struct Sym{double a,b,c;};
-struct B{I a,b,c;};
-inline double mid(I x){return .5*(x.l+x.h);}
-bool test(const I* data,int j,I eps){
-  // The columns have the same radial degree, with residuals formed
-  // symbolically relative to the central disk before taking hulls.
-  B v[5];Sym y[5];
-  for(int i=0;i<5;i++){
-    auto p=data+(i*33+j);
-    v[i]={p[0],p[11],p[22]};
-  }
-  B W=v[0];v[0]={0.,0.,0.};
-  double a=mid(W.a),b=mid(W.b),c=mid(W.c);
-  if(a<=0.||c<=0.||a*c<=b*b)return false;
-  double u=std::sqrt(a),q=b/u,z=std::sqrt(c-q*q);
-  // Only the final explicit interval comparisons are used in the proof.
-  double m=0.,r=0.,h=0.;
-  for(int i=0;i<5;i++){
-    double d=mid(v[i].a)/a,e=(mid(v[i].b)/u-d*q)/z,f=(mid(v[i].c)-q*(d*q+2*e*z))/(z*z);
-    y[i]={(d+f)*.5,(d-f)*.5,e};
-    m+=y[i].a*.2;r+=y[i].b*.2;h+=y[i].c*.2;
-  }
-  auto verify=[&](){
-     double d=m+r,f=m-r;
-     B T{d*a,(q*d+z*h)*u,q*(q*d+2*z*h)+z*z*f};
-     B S{eps*(W.a+T.a),eps*(W.b+T.b),eps*(W.c+T.c)};
-     for(int i=0;i<5;i++){
-        B D{v[i].a-T.a,v[i].b-T.b,v[i].c-T.c};
-        if(!pos(S.a-D.a,S.b-D.b,S.c-D.c)||!pos(S.a+D.a,S.b+D.b,S.c+D.c))return false;
-     }
-     return true;
-  };
-  if(verify())return true;
-  // Most violated projection onto |trace/2| + norm(deviator) <= lambda.
-  for(int n=0;n<38;n++){
-     int k=0;
-     double peak=-1.;
-     for(int i=0;i<5;i++){
-        double a=r-y[i].b,b=h-y[i].c;
-        double p=std::abs(m-y[i].a)+std::sqrt(a*a+b*b);
-        if(p>peak){k=i;peak=p;}
-     }
-     double t=m-y[k].a,s=r-y[k].b,w=h-y[k].c;
-     double d=std::sqrt(s*s+w*w);
-     double hi=t+d,lo=t-d;
-     double l=eps.l*(n<8?.91:(n<20?.984:.9991));
-     auto clip=[&](double a){return max(-l,min(l,a));};
-     double S=clip(hi),T=clip(lo);
-     double f=d<1.e-30?0.:(S-T)*.5/d;
-     m=y[k].a+.5*(S+T);r=y[k].b+f*s;h=y[k].c+f*w;
-     if((n<5||n%3==1)&&verify())return true;
-  }
-  return false;
-}
-int radial(const I* p,I eps,int depth,int stop,long long* ct){
-  int bad=-1;
-  for(int j:{0,10,5,2,7,1,9,4,6,8,3})if(!test(p,j,eps)){bad=j;break;}
-  if(bad<0){++ct[0];ct[1]=max(ct[1],(long long)depth);return 0;}
-  if(depth>=stop||bad==0||bad==10)return 1;
-  I l[165],r[165];
-  for(int i=0;i<165;i+=11)divide(p+i,l+i,r+i,11,1);
-  return radial(l,eps,depth+1,stop,ct)||radial(r,eps,depth+1,stop,ct);
-}
-extern "C" int enclose(const double* ptr,const double* eps,int stop,long long* ct){
-    I v[165];
-    for(int i=0;i<165;i++){
-       assert(std::isfinite(ptr[2*i])&&std::isfinite(ptr[2*i+1])&&ptr[2*i]<=ptr[2*i+1]);
-       v[i]=I(ptr[2*i],ptr[2*i+1]);
-    }
-    return radial(v,I(eps[0],eps[1]),0,stop,ct);
-}
 '''
-import ctypes,subprocess
+import subprocess,ctypes
 def kernel():
     Path("guard.cpp").write_text(csrc)
     subprocess.run(["g++","-O3","-std=c++17","-shared","-fPIC","-fno-fast-math","-ffp-contract=off","guard.cpp","-o","guard.so"],check=True)
     f=ctypes.CDLL("./guard.so").enclose
     ptr=ctypes.c_void_p
-    f.argtypes=[ptr,ptr,ctypes.c_int,ptr]
+    f.argtypes=[ptr,ctypes.c_int,ptr,ptr,ctypes.c_int,ptr]
     f.restype=ctypes.c_int
     return f
 def native_data(values):
@@ -454,54 +435,40 @@ def native_data(values):
         buf.extend((l,v))
     return np.asarray(buf,dtype=np.float64)
 
-def uniform(v):
-    assert 1<=len(v)<=11
-    while len(v)<11:v=elevate(v)
-    return v
-def certificate(D,k,left,right,stats):
-    last=(k+2==len(cfg["mesh"]))
-    G=[make_field(B,k,cfg,last)[1] for B in D]
-    W=G[0]
-    rows=[uniform(v) for v in W]
-    for H in G[1:]:
-        rows.extend(uniform(zipsub(x,w)) for x,w in zip(H,W))
-    flat=[p for row in rows for p in row]
-    assert len(flat)==165
-    reached=[0]
-    def solve(x,y,lev):
-        iv=x.union(y)
-        v=native_data(p(iv) for p in flat)
+def certify(B,k,left,right,stats,id):
+    a=1-cfg["mesh"][k];b=1-cfg["mesh"][k+1]
+    last=k==len(cfg["mesh"])-2
+    F,G=make_field(B,k,cfg,last)
+    rows=F+[[Poly([zero])]]*(22-len(F))+G+([dots(F[:3],F[:3])] if id==0 else [[Poly([zero])]])
+    sizes=np.asarray([len(v) for v in rows],dtype=np.int32)
+    assert len(sizes)==26 and min(sizes)>0 and max(sizes)<=11
+    # b < a. Left Bernstein block corresponds to larger 1-v.
+    assert b<a
+    aux=native_data([a,b,cfg["radius"]**2,cfg["R1"]])
+    flat=[v for t in rows for v in t]
+    def test(l,r,lev):
+        interval=l.union(r)
+        data=native_data(q(interval) for q in flat)
         ct=np.zeros(2,dtype=np.int64)
-        for mode,eps in enumerate(bounds):
-            if mode<reached[0]:continue
-            if mode>reached[0] and lev<cfg["maxdepth"]:break
-            if not enclose(v.ctypes.data,eps.ctypes.data,min(15,6+lev),ct.ctypes.data):
-                stats["ok"+str(mode)]+=int(ct[0])
-                stats["radial"]=max(stats["radial"],int(ct[1]))
-                stats["angle"]=max(stats["angle"],lev)
-                if mode>reached[0]:
-                    reached[0]=mode
-                    return [mode,float(x),float(y)]
-                return []
-            ct[:]=0
-        if lev==cfg["maxdepth"]:
-            stats["failed"]+=1
-            return [len(bounds),float(x),float(y)]
-        m=(x+y)/2
-        u=solve(x,m,lev+1)
-        if u and u[0]==len(bounds):return u
-        v=solve(m,y,lev+1)
-        return v or u
-    return solve(left,right,0)
+        reason=enclose(sizes.ctypes.data,int(last)+2*int(id==0),data.ctypes.data,aux.ctypes.data,min(16,5+lev),ct.ctypes.data)
+        if not reason:
+            stats["checked"]+=int(ct[0])
+            stats["angle"]=max(stats["angle"],lev)
+            stats["radial"]=max(stats["radial"],int(ct[1]))
+            return None
+        if lev==cfg["maxdepth"]:return [id,reason,float(l),float(r)]
+        m=(l+r)/2
+        return test(l,m,lev+1) or test(m,r,lev+1)
+    return test(left,right,0)
 def scan(worker):
     N=cfg["resolution"];nt=cfg["quadrant"]
     stats=Counter();failed=[]
-    # It suffices to check the first half of a quadrant. The exchanged
-    # disks form two pairs and the central disk is exchange invariant.
+    # Three unreflected disks over the full quadrant.
     assert not nt%2 and all(N%m==0 for m in [nt]+[w[0] for w in layers])
-    angles=sorted(set(i*N//m for m in [nt]+[w[0] for w in layers] for i in range(m+1) if i*2<=m))
-    L=(len(angles)-1)*cfg['slice']//3
-    U=(len(angles)-1)*(cfg['slice']+1)//3
+    angles=sorted(set(i*N//m for m in [nt]+[w[0] for w in layers] for i in range(m+1)))
+    L=(len(angles)-1)*cfg["slice"]//3
+    U=(len(angles)-1)*(cfg["slice"]+1)//3
+    log("COVER",worker=worker,lo=L,hi=U,total=len(angles)-1,first=angles[L],last=angles[U])
     for l in range(L+worker,U,4):
         a,b=angles[l:l+2]
         j=a*nt//N
@@ -510,15 +477,17 @@ def scan(worker):
             assert (a*m//N)==((b-1)*m//N)
         t0=2*A(a)*nt/N-(2*j+1)
         t1=2*A(b)*nt/N-(2*j+1)
-        D=[full_panel(p,j,a) for p in [2,0,1]]+[reflected(full_panel(p,nt-1-j,N-b)) for p in [0,1]]
-        for k in range(len(cfg["mesh"])-1):
-            why=certificate(D,k,t0,t1,stats)
-            if why:
-                failed.append([a,b,k]+why)
-                if len(failed)<4:log("MISSED",worker=worker,j=j,location=failed[-1])
-            stats["panels"]+=1
+        for i in range(3):
+            B=full_panel(i,j,a)
+            for k in range(len(cfg["mesh"])-1):
+                why=certify(B,k,t0,t1,stats,i)
+                if why:
+                    failed.append([a,b,k]+why)
+                    stats["bad"+str(why[1])]+=1
+                    if len(failed)<5:log("MISSED",worker=worker,j=j,location=failed[-1])
+                stats["panels"]+=1
         stats["cells"]+=1
-        if (l-L)%40==worker:log("TRACE",w=worker,last=l,ends=b,allcells=len(angles)-1,stats=stats,unresolved=len(failed),seconds=time.monotonic()-begin)
+        if (l-L)%80==worker:log("TRACE",w=worker,stats=stats,unresolved=len(failed),seconds=time.monotonic()-begin)
         if len(failed)>cfg["maxbad"]:break
     jobs_out.put((worker,dict(stats),failed,len(angles)-1))
 def watched(worker):
@@ -557,46 +526,10 @@ def analyze(parameters,targets,out):
     allfields=local_coefficients(cfg,scale,targets)
     records=[]
     layers=allfields
-    def site(v0,q):
-        N=cfg['resolution']
-        j=min(nt-1,q*nt//N)
-        theta=2*A(q)*nt/N-(2*j+1)
-        assert theta>=-1 and theta<=1 or abs(float(theta))<1.00000001
-        k=max(i for i,r in enumerate(cfg["fine"]) if float(v0)>=r)
-        r=(A(v0)-cfg["mesh"][k])/(cfg["mesh"][k+1]-cfg["mesh"][k])
-        def value(t):
-            if str(cfg['fine'][k])==v0:return t[0](theta)
-            d=len(t)-1
-            return sum(P(theta)*comb(d,i)*(r**i if i else one)*((1-r)**(d-i) if i<d else one) for i,P in enumerate(t))
-        def field(t):
-            ids=cfg['ids'][1:]+[18]
-            if t<=18:B=full_panel(ids.index(t),j,min(q,N-1))
-            else:B=reflected(full_panel(ids.index(36-t),nt-1-j,max(0,N-q-1)))
-            raw,g=make_field(B,k,cfg,k==len(cfg['mesh'])-2)
-            return [value(row) for row in raw],[value(row) for row in g]
-        return field
-    def pair(v0,q,t0,t1):
-        field=site(v0,q)
-        x=field(t0)[1];y=field(t1)[1]
-        a,b,c=zipadd(x,y);p,t,w=zipsub(x,y)
-        det=a*c-b*b
-        tr=(p*c-2*t*b+w*a)/(2*det)
-        gap=(tr*tr-(p*w-t*t)/det).sqrt()
-        assert a>0 and det>0
-        row=dict(fields=len(layers),left=t0,right=t1,v=v0,q=q,high=str((tr+gap)*1000000),low=str((tr-gap)*1000000))
-        log("RAY",**row);records.append(row)
-    for n0 in [15,16]:
-        layers=allfields[:n0]
-        pair("0.15725195",2256*38,27,9)
-        pair("0.0002895",303*38,9,36)
-    path=out/"pair.json"
-    path.write_text(json.dumps(records,sort_keys=True))
-    log("INTERIOR",sha=hashlib.sha256(path.read_bytes()).hexdigest())
-    layers=allfields
     enclose=kernel()
     bounds=[native_data([A(str(z))]) for z in cfg["limits"]]
     import multiprocessing as mp
-    log("TABLE",Nr=len(cfg["mesh"])-1,initial=str(scale*(dx+axis_increment(0,0)-dy-axis_increment(0,1))),
+    log("TABLE",x=str(scale*(dx+axis_increment(0,0))),y=str(scale*(dy+axis_increment(0,1))),Nr=len(cfg["mesh"])-1,initial=str(scale*(dx+axis_increment(0,0)-dy-axis_increment(0,1))),
         seconds=time.monotonic()-begin)
     jobs_out=mp.get_context("fork").Queue()
     children=[]
@@ -616,10 +549,7 @@ def analyze(parameters,targets,out):
     for h in children:
         h.join();assert h.exitcode==0
     assert len(seen)==4
-    L=num*cfg['slice']//3;U=num*(cfg['slice']+1)//3
-    assert stats['cells']==U-L and stats['panels']==(U-L)*(len(cfg['mesh'])-1)
-    log("COVER",first=L,end=U,cells=num)
-    path=out/"zones.json"
+    path=out/"tube.json"
     path.write_text(json.dumps(dict(missing=sorted(missing),totals=dict(stats)),sort_keys=True))
     log("REPORT",cells=num,stats=stats,miss=len(missing),examples=sorted(missing)[:8],
         sha=hashlib.sha256(path.read_bytes()).hexdigest(),seconds=time.monotonic()-begin)
