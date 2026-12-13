@@ -452,3 +452,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-13 06:34:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[56短段双场同修](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md) 480角抽样139.152→91.560 ppm，独立越焦15→6段，余六峰全在训练角正中，续加倍。 改 .github/workflows/arclength-oval-direct-physical-positions.yml 为七个中间时间隙读入两组三次修正和四分姿，另为新43弦拼入旧母面和中间56段。
 
 - 2026-12-13 06:36:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整弧全时真接合](results/R940-exact-full-time-attachment-on-arbitrarily-many-open-arcs-of-one-negative-annulus.md) 任意多个分离开片全时独立给，原负环同g、两侧真接合；两转轴消元给六维满秩，允许两边响应，仍欠外回带。
+
+- 2026-12-13 06:36:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [D 翻侧必失](results/R940-a-short-material-loop-cannot-reverse-across-its-central-tangent-plane.md) 投影绕中心的材料圈若整圈相对中心切面翻侧，则 P≥4πRλ sin(λs/2R)。七帽双极任路径 ε>.027，普通两翻帽任路径分别>.014、>.038，重开无翻侧物。

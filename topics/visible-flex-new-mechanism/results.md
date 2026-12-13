@@ -468,3 +468,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 已证明 [D 七附帽双极反序](results/R940-seven-lateral-disks-balance-area-and-total-mean-curvature-throughout-a-large-exact-endpoint-reversal.md) 新闭球D₀<9.976，R>1，材>3.005、像>.63；端点逐点精确同度量，全时总均曲和每点面积均恒，七口轮换和双峰补偿解两标量，仍欠中间谱。
 
 - R940 已证明 [整弧全时真接合](results/R940-exact-full-time-attachment-on-arbitrarily-many-open-arcs-of-one-negative-annulus.md) 任意多个分离开片全时独立给，原负环同g、两侧真接合；两转轴消元给六维满秩，允许两边响应，仍欠外回带。
+
+- 已证明 [D 翻侧必失](results/R940-a-short-material-loop-cannot-reverse-across-its-central-tangent-plane.md) 投影绕中心的材料圈若整圈相对中心切面翻侧，则 P≥4πRλ sin(λs/2R)。七帽双极任路径 ε>.027，普通两翻帽任路径分别>.014、>.038，重开无翻侧物。
