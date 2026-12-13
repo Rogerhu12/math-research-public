@@ -198,7 +198,7 @@ function top(n=1900){
    for(let v of pre){
     const z=(v.u*ca+v.w*sa)*cg+v.y*sg;
     const b=v.r+.998*Math.max(0,pen(abs(z))-toll)-abs(v.w)*p.Y
-     -dm*(abs(v.w)+dm/R+(p.Y+p.Z)/R)-step/2-.00006;
+     -dm*(abs(v.w)+dm/R+(p.Y+p.Z)/R)-step/2-.00006-dm/R;
     if(v.u*zLow+b>.000001&&v.u*zHigh+b>.000001){price++;return;}
    }
    if(count>=30)throw Error('top '+[x,a,f,g,w,F,zLow,zHigh]);
