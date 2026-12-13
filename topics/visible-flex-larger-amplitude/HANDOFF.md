@@ -4,11 +4,11 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 07211cdacd6e4bc2f0aa89c92cec4961a82edf83
+Latest README comparison: e3d580110c3cf9347ffbb35261e718db685d39b7
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/4a39b88ba6fbb37a307a4a80499e4afbc0344ae3/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
-唯一未完成项是第 5 条。各序列分别固定初面、度量、材料和时域，目标整球整时 .01 ppb。B 初面 R3231、R3279 十级九次真峰下降，R3338 全时厚度齐，末档 .625<E<.796 ppb。R3342 末五级共同十七个运动邻域中十五达标，R3334 [.697,.703125] 整段达标，.972、1 仍超标。R2698 另一初面保二十四姿，R3217 中央达标闭弧覆盖 [.675907,.731015625]，R3185 另有一弧达标，R3218 整程 <20.18 ppb。R2151 原球网格 R2163，R3116 的 393 钟 <2.01889939 ppb。R3002、R3018、R3127 各自的度量互异，见缺口清单。
+唯一未完成项是第 5 条。各序列分别固定初面、度量、材料和时域，目标整球整时 .01 ppb。B 初面 R3231、R3279 十级九次真峰下降，R3338 全时厚度齐，末档 .625<E<.796 ppb。R3342 末五级共同十七个运动邻域中十五达标，R3334 [.697,.703125] 整段达标，.972、1 仍超标。R2698 另一初面保二十四姿，R3217 中央达标闭弧覆盖 [.675907,.731015625]，R3185 另有一弧达标，R3358 动态位移版整程 4.03<E<8.572 ppb。R2151 原球网格 R2163，R3116 的 393 钟 <2.01889939 ppb。R3002、R3018、R3127 各自的度量互异，见缺口清单。
 
 终端重连期间按远端改动接续，数值验证仍在公开 Actions 运行。
 
@@ -35,3 +35,5 @@ Latest README comparison: 07211cdacd6e4bc2f0aa89c92cec4961a82edf83
 [R3350](results/R3350-two-more-strict-drops-on-the-whole-thirteenth-piece.md) B 在 [.622,2/3] 完整接入两级，整段从 >.625 经 (.55265660,.60116688) 降至 (.52694479,.54547573) ppb，保十七姿。整程不增。
 
 [R3354](results/R3354-two-joint-decreases-on-five-full-domains.md) R2698 终段中档接回全时。相同三条运动在五个时域各两降，终段由 >3.471223 经 (.55384,2.15) 到 <.409 ppb，保二十四姿。
+
+[R3383](results/R3383-sixteen-complete-intervals-below-half-a-ppb.md) B 初面十五段和第 21 段合计真峰在 $(.364248,.495)$ ppb，原十四接入区 $<.495002$。
