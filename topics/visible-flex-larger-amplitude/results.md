@@ -47,3 +47,5 @@
 - [R3201](results/R3201-extended-central-quartic.md) R2698 达标弧延至 .723046875+2⁻³⁴，半距下降 >.02030，保二十二姿及整程和全弧严格下降。
 
 - [R3294](results/R3294-two-late-replacements.md) B 七级与两窗序列同时换入 R2707 末两姿，整程峰保留，.972 低于 1/66、1 低于 1/82，仍均超标。
+
+- [R3298](results/R3298-critical-direction-traces.md) 双接触允许有内点的分区支撑判据放宽至 1/2-Hölder，临界尺度单线切片上的一阶方向变化由平衡消去。
