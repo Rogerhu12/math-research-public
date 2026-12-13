@@ -280,3 +280,5 @@
 - 2026-12-13 15:30:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 [真静母有限调形](results/R940-finite-observations-can-be-varied-on-actual-rotational-metric-spheres-near-either-negative-waist.md) 镜偶带内任意零光程方向可由实际角齐球逼近且任有限测量精确；退化时内带度量只须二阶起一径函。续大腰增幅。
 
 - 2026-12-13 15:31:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[双负带实幅](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 平滑后重调线性共振q=1.06629212，冻靶.00594D处99.9 ppm。平腰单带.155108D采样.755 ppm仍优。续加真一阶位移。
+
+- 2026-12-13 15:33 UTC. Global route. Constructed a continuous globally thick physical path for the two signed deep disks. Both directional lengths are exact. The midpoint area and outward elliptic mass price the remaining return. [Proof and generator](results/R940-the-deep-same-signed-disks-have-a-continuous-thick-return-and-an-intrinsic-area-price-for-its-flat-midpoint.md).

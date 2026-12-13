@@ -371,3 +371,5 @@
 - R940 已证明 [退化光程的径向横截](results/R940-a-radial-metric-direction-transverse-to-the-optical-row-at-a-stationary-waist.md) 末变号圈前宽ε的纬半径脉冲，光程直接项主阶√ε，二型项O(ε²)，可换解析输入。续真静母变化。
 
 - R940 已证明 [真静母有限调形](results/R940-finite-observations-can-be-varied-on-actual-rotational-metric-spheres-near-either-negative-waist.md) 镜偶带内任意零光程方向可由实际角齐球逼近且任有限测量精确；退化时内带度量只须二阶起一径函。续大腰增幅。
+
+- [两枚同号硬盘的连续保管闭球路径和中面面积价](results/R940-the-deep-same-signed-disks-have-a-continuous-thick-return-and-an-intrinsic-area-price-for-its-flat-midpoint.md)。仍取同一 .665D₀ 精确等距双端，现全时 reach≥1.001、任两时的材差≥1.0029|Δt|、去标差>.0073|Δt|，经纬两方向各自全时字面保长。实际平中面面积少39.565，任注册同靶误差>.0846029。两端向外椭圆总高斯量相差2π(1−cos T)，改注册亦不能把这两张原像连成精确等距路径。自由返环须在端物上消除这一差量。

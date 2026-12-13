@@ -26,7 +26,7 @@ function bend(radius, angle, smoothing, count) {
   }
   const cells = [0, 2*smoothing, duration, end];
   let r=0, z=0;
-  const out=[{r,z,t:0}];
+  const out=[{r,z,t:0,s:0}];
   for (let j=1;j<cells.length;j++) {
     const steps = j===2 ? count : 4;
     const ds = (cells[j]-cells[j-1])/steps;
@@ -35,13 +35,13 @@ function bend(radius, angle, smoothing, count) {
       const t0 = theta(s), tm = theta(s+ds/2), t1 = theta(s+ds);
       r += ds*(Math.cos(t0)+4*Math.cos(tm)+Math.cos(t1))/6;
       z += ds*(Math.sin(t0)+4*Math.sin(tm)+Math.sin(t1))/6;
-      out.push({r,z,t:t1});
+      out.push({r,z,t:t1,s:s+ds});
     }
   }
   return out;
 }
 function patch(r) { return eta*Math.max(0,1-(r/P)**2)**3; }
-function meridian(sign) {
+function meridian(sign, outerOnly=false) {
   const s = 1e-6, T = Math.PI/2-1e-5;
   const arm=bend(b,T,s,160), m=arm.at(-1);
   const v=(h-2*m.z)/Math.sin(T), av=p+2*m.r+v*Math.cos(T);
@@ -60,6 +60,7 @@ function meridian(sign) {
   for(const q of core)point(start+q.r+b*Math.sin(q.t),zb+q.z-b*Math.cos(q.t));
   for(const q of core.slice().reverse())point(start+q.r+b*Math.sin(q.t),zt-q.z+b*Math.cos(q.t));
   point(av,0);
+  if(outerOnly)return profile;
   // Walk the blind cap from its outer planar annulus towards the moving floor.
   for(const q of arm)point(av-q.r,sign*q.z);
   for(const q of arm.slice().reverse())point(p+q.r,sign*(h-q.z));
@@ -69,10 +70,10 @@ function meridian(sign) {
 function writeObj(file, profile, angularCount=96) {
   const lines=[],rings=[];
   let id=1;
-  for(const [r,z] of profile) {
+  for(const [r,z,phase=0] of profile) {
     let ring=[];
     for(let j=0;j<(r<1e-13?1:angularCount);j++) {
-      const t=2*Math.PI*j/angularCount;
+      const t=phase+2*Math.PI*j/angularCount;
       lines.push('v '+[r*Math.cos(t),r*Math.sin(t),z].map(x=>x.toFixed(9)).join(' '));
       ring.push(id++);
     }
@@ -103,4 +104,4 @@ if(require.main===module) {
       writeObj(path.join(process.argv[2],sign<0?'deep-inward.obj':'deep-outward.obj'),meridian(sign));
   }
 }
-module.exports={info,meridian};
+module.exports={info,meridian,bend,patch,writeObj};
