@@ -33,3 +33,5 @@
 - [R3410](results/R3410-a-quantitative-crossing-estimate-at-flat-contacts.md) 以球半径和球内标线振幅之和作覆盖代价。全平相切集只需代价为零，可不可数，标线允许低于半阶 Hölder。
 
 - [R3249](results/R3249-remaining-interfaces-for-the-twenty-six-prescribed-positions.md) R2698 二十六姿接入 R3362 的新外运动，整球整时度量误差 <2.315 ppb，保 R3241 达标弧。已算全部接缝降额，待外段厚度。
+
+- [R3292](results/R3292-recovering-the-marked-mesh-after-an-inverse-label-change.md) 原球 R3288 新末段以逆标号重建六帧，每帧 1,528,228 字节，切向残差实测低于 $8.1\cdot10^{-16}$，给出由残差到物点位置的严格估计。
