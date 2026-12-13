@@ -75,3 +75,5 @@
 数学推进优先在64段161 ppm整时厚球、JT54的457 ppm闭球、五量恒定的十八次改物和最新同靶五姿上，同时处理正帽接缝、八面内的真实位置与材料误差；独立闭球与环面分支继续用各自有向的全域检验辨认必须改变的物形。完整历史的第一卷从闭球压力至反向卷盘，第二卷从半转卷盘、双帽和Bour环面至正肩的最后补域限制。
 
 * [任凸平面经圈的精确支撑域与106/192站的实排除](results/R940-convex-feasibility-for-a-complete-moving-material-meridian-and-a-two-foot-exclusion-on-the-actual-screw.md)。给定新纬圈的平面及外分离方向，旧异号中心的全部条件化成平凸芯的交盘、含盘、半面；同一可行凸支按周长插值得真共平柱度量。第二改母在螺距1.555–1.557的两条实内心路使106/192站任此凸纬和任转轴都失败。其余站的整时同周长和实际缝仍待核。
+
+* [三极柄88/192的真实第二经圈与全时有限接窗](results/R940-a-second-full-length-meridian-on-the-three-pole-screw-has-a-uniform-finite-contact-window.md)。六个显式凸芯按Minkowski插值，材料全周恒8.55；原螺足纬差≤1/256对整个新圈双号.87，2789访1395叶，消去共切后余项系数>.04000073。全圈对其余螺面、两旧极与第三极的[81姿加密](notes/R940-six-equal-length-convex-crosscut-profiles-on-the-three-pole-screw.md)在.866有余，仍待整时连续验证及正宽接入。
