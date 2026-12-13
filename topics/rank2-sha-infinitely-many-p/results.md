@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3212（The entire endomorphism algebra over the true anticyclotomic point field and the exact degree needed to transport a marked coefficient slot）**。计算原模商在任一反圆分点域有限扩张上的全有理自同态代数及简单因子。一个标记可达的系数位置数受扩域次数控制。[完整证明](results/R3212-the-entire-endomorphism-algebra-over-the-true-anticyclotomic-point-field-and-the-exact-degree-needed-to-transport-a-marked-coefficient-slot.md)。
+
 - **R3211（A power saving for the small-prime denominators of the actual classical orbit coordinates for almost every study prime）**。真实古典轨道商外分母按模 $p$ 乘法阶加权有一致上界。除密度零的研究素数，小外素的总分母对数在所有深度同时获得幂次节省。[完整证明](results/R3211-a-power-saving-for-the-small-prime-denominators-of-the-actual-classical-orbit-coordinates-for-almost-every-study-prime.md)。
 
 - **R3210（Both signed double Steinberg deformation rings are exactly the rational p-adic integers and their Galois images contain the entire first principal congruence subgroup）**。双 Steinberg 处的交叉迹导数同时为单位，故两号的系数环都恰是 $\mathbf Z_p$。两处单值本原时完整像是分裂 Cartan 正规化子的全逆像。[完整证明](results/R3210-both-signed-double-steinberg-deformation-rings-are-exactly-the-rational-p-adic-integers-and-their-galois-images-contain-the-entire-first-principal-congruence-subgroup.md)。
