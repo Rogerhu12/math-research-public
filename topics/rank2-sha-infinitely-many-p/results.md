@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3298（The explicit definite quaternion order, all signed norm theta series and a 128-cusp test for the four inert native central values）**。四惰标记给显式定正阶 $\mathcal O_K\oplus90\mathcal O_Kj$ 及六十四项有号范数 theta。全新且原剩余投影系数的赋值是两侧通常长度和。某组两正两负投影模 $p$ 非零等价于原 $\Sha[p]=0$；在指定符号空间 Sturm 界缩小一百二十八倍。[完整证明](results/R3298-the-explicit-definite-quaternion-order-all-signed-norm-theta-series-and-a-128-cusp-test-for-the-four-inert-native-central-values.md)。
+
 - **R3297（Two parallel progressions of split primes give arbitrary scalar multiples of the full integral idempotent and the true winding ideal）**。在任意有限批普通素数、平方自由加层和精度下，两行同公差分裂素数每行每块三百二十四项的交错 Hecke 和，可在完整整代数同时指定任意标量乘原剩余幂等元。用普通惯性与复共轭构造在全部原剩余分支上同时互换惯性两线的元素。双提升上固定路径的真交数逐块恰跑遍各 $p^{\ell\Sha[p^{a_p}]}$ 在模 $p^{2a_p}$ 的理想。[完整证明](results/R3297-two-parallel-progressions-of-split-primes-give-arbitrary-scalar-multiples-of-the-full-integral-idempotent-and-the-true-winding-ideal.md)。
 
 - **R3296（Almost all height in each primitive Miller shift is squarefree and its rational primes read the original cyclotomic Frobenius digit）**。用所引随底域变化的 sharp higher abc 形式化结论，原始 Miller 平移的单重因子占几乎全部高度，底下每个有理素数都满足 $q^{p-1}\equiv1\bmod p^{1+t_b}$。整群无限将迫使极大的有理素因子。此条保留该外部输入，主目标不依赖它。[完整证明](results/R3296-almost-all-height-in-each-primitive-miller-shift-is-squarefree-and-its-rational-primes-read-the-original-cyclotomic-frobenius-digit.md)。
