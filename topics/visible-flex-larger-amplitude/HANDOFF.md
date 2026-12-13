@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 034b6afee73ca9e680e274ebf3af10234fb830f2
+Latest README comparison: 1deda6d94a53ec551b346c50d923b71ceecc6642
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/3ef53c913df7f8d6fdb62c5509e389a1823164c8/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -67,3 +67,5 @@ Latest README comparison: 034b6afee73ca9e680e274ebf3af10234fb830f2
 [R3218](results/R3218-remove-the-two-late-dilations.md) B 十三姿与 R2698 二十一姿的联合加密末档整程峰值分别严格降逾 15.04、5.64 ppb，现 <12.19、20.18 ppb。
 
 [R3160](results/R3160-guided-height-controls.md) 393 钟引导高度检验。第 19 到 20 钟的两张网加入两点预算后费用约 50 ppb。
+
+[R3180](results/R3180-free-height-meridian-dual.md) 原球第 19 钟允许任意法高和角函数，整肩 95 次切向多项式仍不能达到所需价格。

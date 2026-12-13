@@ -21,3 +21,5 @@
 - [R3218](results/R3218-remove-the-two-late-dilations.md) B 十三姿与 R2698 二十一姿的联合加密末档整程峰值分别严格降逾 15.04、5.64 ppb，现 <12.19、20.18 ppb。
 
 - [R3160](results/R3160-guided-height-controls.md) 393 钟引导高度检验。第 19 到 20 钟的两张网加入两点预算后费用约 50 ppb。
+
+- [R3180](results/R3180-free-height-meridian-dual.md) 原球第 19 钟允许任意法高和角函数，整肩 95 次切向多项式仍不能达到所需价格。
