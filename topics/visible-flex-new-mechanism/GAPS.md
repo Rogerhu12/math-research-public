@@ -34,6 +34,8 @@
 
 [两处偏轴深返盖的 .514D₀ 精确等距双端与完整有向Gauss方向荷](results/R940-two-nonrotational-thick-endpoints-match-all-three-signed-gauss-direction-measures-and-exceed-half-the-initial-diameter.md)。两物均非旋转，D₀<9.826728，整条真实连接reach≥1.001；δmat>.5140238D₀，δE>.1622580D₀。凸、凹、鞍三类的整套法向球测度在同一半转下完全相同，两正K换号环本身也字面等距。邻接它们的真平锥区面积分别>23与<.24，仍禁止真实端等距映射交换它们。新返环还须能配准正曲分支的内在邻域。
 
+[保两世界投影的精确双端必须有全向支撑的退化竖切；四尖斜颈及其真价](results/R940-a-closed-isometric-height-reversal-must-have-degenerate-vertical-folds-supporting-its-entire-apparent-contour.md)。任翻高块若不反正K支，则其竖切轮廓的凸包须由抛物点或竖向渐近点支撑，稳定严格鞍情形至少四个尖点。任有限平行整圆负颈靠竖轴平移刚片翻口均排，连投影互盖也不行。真实抛物圆截斜颈有全向四尖矩形；保全部真折到初相时已迫D₀/R>11.09。后继可改尖区外的中心加速度和弯率，或改刚件的相对转动。
+
 [整闭厚球全时精确保全部材料子午线元和分半真弦](results/R940-one-closed-thick-sphere-preserves-every-meridian-line-element-during-both-large-motions.md)。两刚盖反向转，实体初径<9.85、全管>1、同期材差>3.11、去标>1.49；147456有向盒过整时两主率。此物各真缝和纵线已全部接回，周向还须另改：现材标共同误差≥5/6，即使任意重配自由环仍≥25/47。
 
 [真初闭度量过全部两片硬材弦门](results/R940-a-true-initial-closed-metric-passes-all-hard-pair-distance-tests-with-over-eighty-percent-of-the-Airy-sphere.md)。下盘2.21从平面弱弯，上盘保留原Airy面积>80%，南椭圆β=.37。显式两圆弧补环的初子午路>5.5765，而任相两口极弦<5.419；公靶可直接取真初闭面，整硬域每对过弦下界和短路上界。初径<9.99、管>1、材差>3.01，同刻像差正。另β=.47版保面积>83%，但该版初返路<4.87、末弦>5.36，已排9%误差。[真实底盘的首出圈绕行](results/R940-a-first-exit-angle-excludes-even-2700-ppm-on-the-realized-eighty-percent-Airy-initial-annulus.md)另排β=.37版及一切邻近初度量的0.27%误差；两实盘再用须改初返路或末足。
