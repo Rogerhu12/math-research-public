@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3256（Six actual returns at one split prime whose complete descending trace is a fixed unit times the original moment and whose Frobenius tests the strict line）**。一枚分裂处可安排恰六个真返回。其完整下降迹以固定单位乘原矩，且 Frobenius 可同时按指定精度检测原严格线。[完整证明](results/R3256-six-actual-returns-at-one-split-prime-whose-complete-descending-trace-is-a-fixed-unit-times-the-original-moment-and-whose-frobenius-tests-the-strict-line.md)。
+
 - **R3255（Global Heegner logarithm generators of the original ordinary division lattices using two tame orbits per conductor）**。每导子只用两个驯轨道，在真实整体 Heegner 点对数中生成原普通除点格。[完整证明](results/R3255-global-heegner-logarithm-generators-of-the-original-ordinary-division-lattices-using-two-tame-orbits-per-conductor.md)。
 
 - **R3254（The full Weil–Châtelet kernel in a classical modular subvariety and a one-prime formula for each original Cassels–Tate coordinate）**。经典模子簇内的 Weil–Châtelet 可见核恰为指定支撑的整个放松群模有理点。真模点给交替矩阵，核为原截断 Selmer，每一原 Cassels–Tate 坐标可在唯一指定素数处读取。[完整证明](results/R3254-the-full-weil-chatelet-kernel-in-a-classical-modular-subvariety-and-a-one-prime-formula-for-each-original-cassels-tate-coordinate.md)。
