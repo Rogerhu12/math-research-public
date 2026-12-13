@@ -174,3 +174,5 @@
 - 2026-12-13 14:12:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 转存整球到四行变像前段日志和[双负带五行与曲率初筛](notes/2026-12-13-1413-curvature-filter-and-two-negative-regions.md)，续双带。
 
 - 2026-12-13 14:13:34 UTC Global route. Certified the full two-boundary Dirichlet cost and the normalized physical area transport on the actual long Airy candidate. [Proof](results/R940-two-physical-annuli-must-match-their-boundary-harmonic-clocks-and-area-transport-at-one-ppm.md).
+
+- 2026-12-13 14:14:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 [双带大球转移](results/R940-two-negative-intervals-one-analytic-pole-test-and-five-conditions-for-a-true-motion.md) 两光程五行和极中心、二喷测试给真变像，原极光滑可用，允许负腰。续双共振代入。

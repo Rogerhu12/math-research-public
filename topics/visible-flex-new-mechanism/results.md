@@ -428,3 +428,5 @@
 - R940 已证明 [五行相位迭代](results/R940-five-moving-phase-rows-with-one-additional-quadratic-polar-jet.md) 第五行权173P/24，高出P/24吸收时变二喷，三偶均值和高频同控。续两环真变像。
 
 - [两张真实返环的共形模数、两端谐角及内域面积必须同步](results/R940-two-physical-annuli-must-match-their-boundary-harmonic-clocks-and-area-transport-at-one-ppm.md)。β=.37 大盘配对在 1 ppm 下，真环宽差和两端谐角均值差都须小于 0.000004241，两圈非恒角位移合计均方根小于 0.00000368 弧度；可先用少数谐模筛真实外形，再用同一谐扩展注册检验形变。
+
+- R940 已证明 [双带大球转移](results/R940-two-negative-intervals-one-analytic-pole-test-and-five-conditions-for-a-true-motion.md) 两光程五行和极中心、二喷测试给真变像，原极光滑可用，允许负腰。续双共振代入。
