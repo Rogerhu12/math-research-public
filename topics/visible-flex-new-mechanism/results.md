@@ -224,3 +224,5 @@
 - 已证明 [D 翻侧必失](results/R940-a-short-material-loop-cannot-reverse-across-its-central-tangent-plane.md) 投影绕中心的材料圈若整圈相对中心切面翻侧，则 P≥4πRλ sin(λs/2R)。七帽双极任路径 ε>.027，普通两翻帽任路径分别>.014、>.038，重开无翻侧物。
 
 - R940 已证明 [整弧全时真接合](results/R940-exact-full-time-attachment-on-arbitrarily-many-open-arcs-of-one-negative-annulus.md) 任意多个分离开片全时独立给，原负环同g、两侧真接合；两转轴消元给六维满秩，允许两边响应，仍欠外回带。 [固定全入口任阶接片](results/R940-time-jets-of-every-finite-order-on-open-exit-patches-with-the-full-entrance-fixed.md) 任有限时刻正宽片的物位和任意有限阶时间导数可同一g精确指定，局部误差 O(|Δt|^(d+1))，常数待控。
+
+- 已证明 [D 翻侧必失](results/R940-a-short-material-loop-cannot-reverse-across-its-central-tangent-plane.md) 投影绕中心的材料圈若整圈相对中心切面翻侧，则 P≥4πRλ sin(λs/2R)。七帽双极任路径 ε>.027，普通两翻帽任路径分别>.014、>.038，重开无翻侧物。 [任转平面与变号面速](results/R940-planar-orbits-of-a-rotation-metric-on-a-whole-annulus-force-a-coaxial-immersion-or-a-cylinder.md) 单幅旋转度量若全轨道为平面圈，则只余共轴圆或直柱；另造真空间圈。
