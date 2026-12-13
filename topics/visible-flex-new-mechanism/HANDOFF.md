@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：e84f5185bd82935993f2df580b56645b0f0a029f。
+最近已读公开根与本题 README 的提交：6915bff2b7f68033a37969935a3f6269e8979a58。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -22,7 +22,7 @@
 
 [接近半周独立双边](results/R940-independent-opposite-arcs-over-arbitrarily-close-to-half-the-rim-of-a-single-saddle-disk.md) 同一严格负盘全时两向解，成对同投影弧任配二型和六维整姿，合计占周长>1/2−δ。真闭球两盘同g面积>128.95，管>1、D₀<9.95、材>3.04像正。续余环。
 
-[极方向与主率比全频分离](results/R940-pole-direction-and-eigenvalue-ratio-separate-at-the-first-fractional-order-of-the-singular-stresses.md) Z⁻² 奇应力正高频首项零，r^{−2/3} 阶用单号尾差给 μᵐ/poly(m) 下界；同一真闭球一静态径项同时控四行整复带，角移与极方向均值零。续变动逆。 [首隙四短三次](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 8个三分点焦≤.99530，4条曲线内部都越焦，最高1.39459。续11时共修。
+[非线性混均闭合](results/R940-the-missing-mixed-mean-is-forced-nonlinearly-by-two-periods-of-the-waist.md) 只保π周期，腰半周转心有界，整周平移由转差控制；接盘混均差d造O(d²)转及≥c|d|平移，故真方程自动d=0。续整姿。 [首隙四短三次](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 8个三分点焦≤.99530，4条曲线内部都越焦，最高1.39459。续11时共修。
 
 ## B global　固定材料度量与闭补
 

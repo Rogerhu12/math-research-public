@@ -478,3 +478,5 @@
 - 已证明 [越迁移缝的22面积](results/R940-more-than-22-units-of-one-negative-metric-including-the-moving-change-of-seam.md) 过零移至共直静鞍，活动纬宽.10四墙至1.97共负g，除两短口恒−μ²，低纬与中筒全双法价过。续高墙长距、四盘。
 
 - R940 已证明 [极方向与主率比全频分离](results/R940-pole-direction-and-eigenvalue-ratio-separate-at-the-first-fractional-order-of-the-singular-stresses.md) Z⁻² 奇应力正高频首项零，r^{−2/3} 阶用单号尾差给 μᵐ/poly(m) 下界；同一真闭球一静态径项同时控四行整复带，角移与极方向均值零。续变动逆。
+
+- R940 已证明 [非线性混均闭合](results/R940-the-missing-mixed-mean-is-forced-nonlinearly-by-two-periods-of-the-waist.md) 只保π周期，腰半周转心有界，整周平移由转差控制；接盘混均差d造O(d²)转及≥c|d|平移，故真方程自动d=0。续整姿。
