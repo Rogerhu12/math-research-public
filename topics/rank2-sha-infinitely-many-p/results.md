@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2881（Recovering the full Artin list and every antisymmetric correlation from actual CM evaluations of one square-level new form）**。在保留短族上，除 $O_\theta(X^{3(1-\theta)}/\log X)$ 项外，同一 $q^2$ 新形式在同一 CM 源仅换两条轴，即可从有限非零轴的真值恢复整张 Artin 表；轴轨道和恢复所有反对称相关值及原一导。三次旋转相减读出二阶行列式，三项单位根乘积排除所有不可除标量。[完整证明](results/R2881-recovering-the-full-artin-list-and-every-antisymmetric-correlation-from-actual-cm-evaluations-of-one-square-level-new-form.md)。
+
 - **R2880（A residual original-point chain beyond half the faithful angle at the same study prime, with simultaneous two-slot bounds and short regular conductors）**。固定深同余盖的真 CM 点像在 $\ell^b\mid q-1$ 且 $\ell>C\log(2q)$ 时，模同一 $\ell$ 的一槽 Jordan 长度超过 $\varphi(\ell^b)/2$，分裂两槽和超过其六分之五。各充分大研究素数均可配短正则导子。[完整证明](results/R2880-a-residual-original-point-chain-beyond-half-the-faithful-angle-at-the-same-study-prime-with-simultaneous-two-slot-bounds-and-short-regular-conductors.md)。
 
 - **R2879（One rational Euler exponential with the tame order removed at every strong prime simultaneously）**。固定一个系数及倒数系数皆有界的有理 Euler 级数，在所有强素处同时消去驯角；普通一导估值 $\tau_q$ 有限时首个非整下标恰为 $q^{\tau_q+2}$，无限则全整。正比例外素上有独立的收敛半径损失。[完整证明](results/R2879-one-rational-euler-exponential-with-the-tame-order-removed-at-every-strong-prime-simultaneously.md)。
