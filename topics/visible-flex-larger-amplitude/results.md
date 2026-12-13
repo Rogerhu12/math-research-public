@@ -11,3 +11,5 @@
 - [R3352](results/R3352-a-wider-cartesian-band-and-three-whole-sphere-knot-tests.md) 原球旧全时峰 >1.36595682。第 27 钟降到 <1.101，第 19 钟 <1.107633，可与 R3348 同时接回。
 
 - [R3450](results/R3450-a-filtered-norming-inequality-and-a-third-strict-whole-motion-drop.md) 62 段原运动 >.78190，换晚两段后全时 <.7805 ppb。以四组滤波值约束整条末段，第三次全时真降。
+
+- [R3368](results/R3368-pricing-the-wider-cartesian-band-over-all-393-knots.md) 原球 393 钟全程 <1.199955137 ppb，较 R3344 真降 >.166001，保留末态 <.628306。

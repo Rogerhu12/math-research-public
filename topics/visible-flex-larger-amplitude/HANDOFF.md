@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 5d423a050a51af41f96503d705a6d865504c2db3
+Latest README comparison: 5ffed0e468ba476b74ab28b1f4625e4d3e1757fb
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/3a6fd04498c5da7ebdd71a9e0acdc4bb277c24bc/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -43,3 +43,5 @@ R2698 初面保二十六姿，R3358 全时 4.03<E<8.572 ppb。R3257 接回 L 后
 [R3352](results/R3352-a-wider-cartesian-band-and-three-whole-sphere-knot-tests.md) 原球旧全时峰 >1.36595682。第 27 钟降到 <1.101，第 19 钟 <1.107633，可与 R3348 同时接回。
 
 [R3450](results/R3450-a-filtered-norming-inequality-and-a-third-strict-whole-motion-drop.md) 62 段原运动 >.78190，换晚两段后全时 <.7805 ppb。以四组滤波值约束整条末段，第三次全时真降。
+
+[R3368](results/R3368-pricing-the-wider-cartesian-band-over-all-393-knots.md) 原球 393 钟全程 <1.199955137 ppb，较 R3344 真降 >.166001，保留末态 <.628306。
