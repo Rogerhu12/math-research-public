@@ -67,7 +67,7 @@ jobs:
           echo '0e03dd2638fa95a32fa8c7bac829bef6a3b919f1c1bb98729354b574aec7c688  previous.zip' | sha256sum -c -
           unzip -p previous.zip 'local-0.npz' > 'annulus/five-local-0.npz'
           printf '%s  %s\n' 'cda9c84f973b025f7d4aaa68a4a581d538ffd24dd12a34d64f9963e2dbd0dc5c' 'annulus/five-local-0.npz' | sha256sum -c -
-      - name: Determine the unit-gap tangent cost with resolved radial and angular cells
+      - name: Free both quadratic jets and pole height while resolving all spline spans
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
