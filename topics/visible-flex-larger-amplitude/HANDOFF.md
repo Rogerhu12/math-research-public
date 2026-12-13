@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: a2571e0781d62bab99c2959bf73ce83ce12fdb20
+Latest README comparison: 2fbaadca4a17375fbbde94b177882c80dd79a599
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/c8c15483ff608638a69a59e4fa9f28067276ce92/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -43,3 +43,5 @@ Latest README comparison: a2571e0781d62bab99c2959bf73ce83ce12fdb20
 [R3132](results/R3132-high-cross-product.md) 全强度 393 钟七点插值及两种原生时间律在所述非对称角向更新后仍可严格续降，未证无界精化收益。
 
 [R3146](results/R3146-whole-time-thickness-of-the-quadratic-level.md) B 的二次档全时 reach>.3307，连同八姿替换版与 R2698 十三姿版均有四档全厚、三次真峰下降。
+
+[R3152](results/R3152-nonlinear-ambient-composition.md) 393 钟整程交替采用单轨道非线性复合及低次位置修正后仍可严格续降。只重复原环境位移不保证单调。

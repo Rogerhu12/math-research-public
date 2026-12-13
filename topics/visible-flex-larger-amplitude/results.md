@@ -49,3 +49,5 @@
 - [R3132](results/R3132-high-cross-product.md) 全强度 393 钟七点插值及两种原生时间律在所述非对称角向更新后仍可严格续降，未证无界精化收益。
 
 - [R3146](results/R3146-whole-time-thickness-of-the-quadratic-level.md) B 的二次档全时 reach>.3307，连同八姿替换版与 R2698 十三姿版均有四档全厚、三次真峰下降。
+
+- [R3152](results/R3152-nonlinear-ambient-composition.md) 393 钟整程交替采用单轨道非线性复合及低次位置修正后仍可严格续降。只重复原环境位移不保证单调。
