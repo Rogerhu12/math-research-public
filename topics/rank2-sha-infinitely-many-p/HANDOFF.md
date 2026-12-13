@@ -39,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2958：Three unshifted marks at every large prime and the optimal local elliptic depth even after all rational multiplicative radicals
 
 任意三个固定整数标记在每个充分大的两型研究素数处必有一个给出完整的未分歧塔。分裂处单标记椭圆深度损失降至 $O(p/\log p)$，即使附加所有有理乘法根仍有相应的必要下界。[完整证明](results/R2958-three-unshifted-marks-at-every-large-prime-and-the-optimal-local-elliptic-depth-even-after-all-rational-multiplicative-radicals.md)。
+
+### R2959：One fixed old CM weight sequence and the divided congruence for the original wild derivative
+
+一个与研究素数无关的旧复乘权序列给出普通真野一导的整除判据。相反序列在全部正六倍权消失。[完整证明](results/R2959-one-fixed-old-cm-weight-sequence-and-the-divided-congruence-for-the-original-wild-derivative.md)。
