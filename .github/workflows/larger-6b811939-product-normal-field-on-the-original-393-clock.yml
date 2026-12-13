@@ -1,0 +1,330 @@
+name: Test products of normal and height splines at the early maximum
+on:
+  push:
+    branches: [larger-6b811939-physical-1049]
+    paths: [.github/workflows/larger-6b811939-product-normal-field-on-the-original-393-clock.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  polar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      OPENBLAS_CORETYPE: Haswell
+      OPENBLAS_NUM_THREADS: 2
+      OMP_NUM_THREADS: 2
+    steps:
+      - name: Pull main and read the governing README differences
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff --exit-code "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: new-fit-input
+          run-id: 48899753979
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: actual-secant-movie-3
+          run-id: 48946298906
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/seed
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: canonical-393-physical-position-movie
+          run-id: 48971977412
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/upper
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: native-393-closed-basis
+          run-id: 48976802459
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/compiled
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: spatial-fourth-195-*
+          run-id: 48881638158
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/curv
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: physical393-geometry-*
+          run-id: 48985324151
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/oldgeo
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: early-shoulder-curvature-393
+          run-id: 49095028801
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/early
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: fifteen-interval-dynamic-physical-393
+          run-id: 49076058217
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/band
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: physical-and-implicit-at-early-393
+          run-id: 49098697757
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/project
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: entire-polar-393-transfer
+          run-id: 49068234558
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/collar
+      - uses: actions/download-artifact@v4
+        with:
+          name: local-19-393
+          run-id: 49136707964
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/parent
+      - name: Restore the immutable whole-sphere evaluator for physical time stepping
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          cd "$RUNNER_TEMP/data"
+          rev=91818e69d566ef0311d66fa72cbace7b492cd2b4
+          path=.github/workflows/larger-6b811939-osc-'frozen-metric.yml'
+          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$rev"
+          git -C "$RUNNER_TEMP/readout-repo" show "$rev:$path" > native.yml
+          python - <<'RESTORE'
+          import textwrap
+          from pathlib import Path
+          s=Path('native.yml').read_text().split("cat > minimax.py <<'SPHERE'\n",1)[1].split('\n          SPHERE\n',1)[0]
+          Path('minimax.py').write_text(textwrap.dedent(s)+'\n')
+          RESTORE
+          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cp ../compiled/native393.py native393.py
+          python - <<'PRODUCT'
+          from pathlib import Path
+          import hashlib
+          def read(name,want):
+              s=Path('../parent',name).read_text().rstrip()+'\n'
+              assert hashlib.sha256(s.encode()).hexdigest()==want
+              return s
+          def save(name,s):
+              compile(s,name,'exec')
+              Path(name).write_text(s)
+          a=read('terminal.py','13f40e19fb1b72bb736ce56cc798ae6db05f5d658d63c5e390a19d5354ea53f2')
+          b=read('bound.py','39729d0794c2f5619a5e9419ea88f0e5d397d54adeb1bd40770fc2802f239cd6')
+          a=a[:a.index('def partition(level):')]+'partition=coarse\n'+a[a.index('def grid(level,'):]
+          a=a.replace('seam=180','seam=156')
+          a=a.replace('def vector_bounds(v):','def vector_bounds(v,scalar=False):').replace('rows=[];coeff=[];off=0\n    for i in range(3):','rows=[];coeff=[];off=0\n    for i in ([3] if scalar else range(3)):')
+          a=a.replace('        t=1 if i<2 else 3\n        coeff.extend','        t=0 if scalar else 1 if i<2 else 3\n        coeff.extend')
+          a=a.replace('and len(coeff)==5','and len(coeff)==(0 if scalar else 5)').replace('u.shape==(3,len(x)-1','u.shape==((1 if scalar else 3),len(x)-1')
+          a=a.replace('    sh=combine(*(u[:,:seam] for u in jets[:6]))','    sh=combine(*(u[:,:seam] for u in jets[:6]))\n    if scalar:\n        assert len(v)>0 and not v.reshape(n,m)[121:].any()\n        return sh*(1.+1.e-9)+1.e-6')
+          a=a[:a.index('def cert(v,k):')]+r'''def cert(v,k,h,n):
+              table=vector_bounds(v)
+              scalar=vector_bounds(h,True)
+              a,b,c=np.moveaxis(n[:156],-1,0)
+              d,e,f=np.moveaxis(scalar[:156],-1,0)
+              table[:156]+=np.stack([a*d,a*e+b*d,a*f+2*b*e+c*d],axis=-1)
+              table=table*(1.+1.e-10)+1.e-7
+              v=np.r_[v,h]
+          '''+a[a.index('    results=[]',a.index('def cert(v,k):')):]
+          a=a[:a.index('def insert(A,B,l,h):')]+r'''EXACT_CENTERS.extend([(.3439892662,.266778),(.3052133575,.20216529),(.30951055,.20129388),(.563622646,.358180659),(.0271104183,.16429128)])
+          count=121
+
+          class Product(Graph):
+              def __init__(self,mesh,k,source=None):
+                  super().__init__(mesh,k)
+                  Y,C=mesh.knot(k)
+                  W=self.W=np.linalg.inv(np.linalg.cholesky(mesh.I[:,1:3]@transpose(mesh.I[:,1:3])))
+                  n=np.cross(*(Y+C)[:,1:3].transpose(1,0,2));n/=np.linalg.norm(n,axis=1)[:,None]
+                  kn,qn=partition(2)
+                  U=edge_line(kn,mesh.x,False,None);V=edge_line(qn,mesh.q,False,False)
+                  self.columns=V[0].shape[1]
+                  self.dims=(U[0].shape[1],self.columns)
+                  def pair(i,j):return kron(U[i][:,:count],V[j],format='csr')
+                  A,Dr,Dq=pair(0,0),pair(1,0),pair(0,1)
+                  def wt(L,w):return L.multiply(w[:,None]).tocsr()
+                  B=wt(Dr,W[:,0,0]);C=wt(Dr,W[:,1,0])+wt(Dq,W[:,1,1])
+                  self.H=block_diag([self.H,1.e-5*(A.T@A)+1.e-7*(B.T@B+C.T@C)],format='csr')
+                  self.tensor=[];self.normal=[]
+                  for i in range(3):
+                      M0=nodal(2,mesh.x,mesh.q,i)[0]
+                      j,h=self.offset[i:i+2]
+                      if source is None:
+                          ct=1 if i<2 else 3
+                          F=M0[:,:-ct]
+                          Y=F.T@F+diags(np.full(F.shape[1],1.e-8))
+                          z=splu(Y.tocsc()).solve(F.T@n[:,i])
+                          u=np.r_[np.clip(z,-1.5,1.5),np.zeros(ct)]
+                      else:u=source[j:h]
+                      self.normal.append(u)
+                      L,R=self.ops[i]
+                      self.tensor.append((wt(A,L@u)+wt(B,M0@u),wt(A,R@u)+wt(C,M0@u)))
+                  self.normal=np.concatenate(self.normal)
+                  assert max(abs(self.normal))<2.
+
+              def gradient(self,x):
+                  off=self.offset[-1]
+                  base=super().gradient(x[:off])
+                  for i,terms in enumerate(self.tensor):
+                      for j,B in enumerate(terms):base[:,j,i]+=B@x[off:]
+                  return base
+              def jacobian(self,x):
+                  old=super().jacobian(x)
+                  Y=self.T+self.gradient(x)/PPB
+                  def wt(L,w):return L.multiply(w[:,None]).tocsr()
+                  return [hstack((Z,sum(wt(t[j],Y[:,i,a])+wt(t[i],Y[:,j,a]) for a,t in enumerate(self.tensor))),format='csr')
+                          for Z,(i,j) in zip(old,[(0,0),(0,1),(1,1)])]
+              def split(self,v):
+                  off=self.offset[-1]
+                  h=np.zeros(self.dims)
+                  h[:count]=v[off:].reshape(count,-1)
+                  return v[:off],h.ravel()
+
+          def main():
+              k=19
+              read_caps(next(Path('../early').rglob('early-shoulder-cap.json')),'0167bb50037cbe56cf2f726a41e7e00a378c42c7a0a9686078bcc2a70ebf33e7',True)
+              assert coverage(assets()[1]['time'],k)==[-1]
+              v=input_state()[19]
+              mesh=mesh_for(2,3,.427)
+              P=Product(mesh,k);normal=P.normal
+              ntable=vector_bounds(normal)
+              x=np.r_[v,np.zeros(count*P.columns)]
+              cost=lambda v:float(peak(P.price(v)).max())
+              def certificate(v):
+                  word,h=P.split(v)
+                  return cert(word,k,h,ntable)
+              print('PRODUCT_INPUT',len(x),len(mesh.a),cost(x),flush=True)
+              chk=[];trials=[x]
+              for j in range(2):
+                  u,record=step(P,x,j,steps=76)
+                  choices=[]
+                  for a in (1.,.5,.25,.125):
+                      z=x+a*u
+                      b,doc=certificate(z)
+                      z=z if b==1. else b*(1.-2.**-20)*z
+                      val,w=min((cost(x+t*(z-x)),t) for t in (1.,.875,.75,.5,.25,0.))
+                      choices.append((val,w,a,b,x+w*(z-x)))
+                      if b==1.:break
+                  val,w,a,b,x=min(choices,key=lambda z:z[0])
+                  ok,doc=certificate(x);assert ok==1.
+                  print('PRODUCT_TRAIN',j,val,w,a,b,float(abs(P.split(x)[1]).max()),doc[0]['test'],flush=True)
+                  trials.append(x)
+                  chk.append([record,doc,[z[:4] for z in choices]])
+              del P,mesh;Mesh.knot.cache_clear();gc.collect()
+              tests=[]
+              for i in range(2):
+                  mesh=Mesh(567,264,.331) if i==0 else mesh_for(2,3,.891)
+                  P=Product(mesh,k,normal)
+                  prices=[]
+                  for v in trials:
+                      r=peak(P.price(v));j=int(r.argmax())
+                      prices.append([float(r[j]),float(mesh.a[j]),float(mesh.b[j])])
+                  tests.append(prices)
+                  print('PRODUCT_GRID',i,prices,flush=True)
+                  if not i:
+                      del P,mesh;Mesh.knot.cache_clear();gc.collect()
+              upper,which=min((max(r[i][0] for r in tests),i) for i in range(len(trials)))
+              vec=trials[which]
+              word,h=P.split(vec)
+              ok,doc=certificate(vec);assert ok==1.
+              x,q=partition(2)
+              f=Path('central-vector.npz')
+              np.savez_compressed(f,x=x,q=q,word=word,normal=normal,height=h,clock=assets()[1]['time'])
+              g=Path('central-fit.json')
+              g.write_text(json.dumps(dict(trials=chk,grid=tests,selected=which,cert=doc,source=digest(f)),separators=(',',':'),allow_nan=False)+'\n')
+              print('PRODUCT_VECTOR',which,upper,doc[0]['test'],digest(f),digest(g),flush=True)
+              if upper<1.037:Path('worthwhile').touch()
+          if __name__=='__main__':main()
+          '''
+          save('terminal.py',a)
+          b=b.replace('144','72').replace('288','144').replace('range(145)','range(73)').replace('180','156').replace('181','157')
+          b=b.replace('552','276').replace('TAU=.90','TAU=.80').replace('TARGET=.901','TARGET=.801')
+          b=b.replace('+1.5e-16+add','+6.e-16+add')
+          b=b.replace('    # Angular harmonic sample table',r'''    normal=data['normal'];height=data['height']
+              aux=[];off=0
+              for i in range(4):
+                  n,U=expand(xx,i==2,None);m,V=expand(qq,i==1,i==0)
+                  if i<3:
+                      a=normal[off:off+n*m].reshape(n,m);off+=n*m
+                      ct=1 if i<2 else 3
+                      assert max(abs(a).ravel())<2 and not normal[off:off+ct].any()
+                      off+=ct;scale=arb(1)
+                  else:
+                      a=height.reshape(n,m)
+                      assert max(abs(height))<990 and not a[121:].any()
+                      scale=arb(1)/10**9
+                  aux.append(np.array([[nearest(s*t*ex(a[j,k])*scale) for k,t in V] for j,s in U]))
+              assert off==len(normal)
+              assert not aux[-1][156:].any()
+              controls=np.concatenate([controls,np.array(aux)[None]],axis=1)
+          '''+'    # Angular harmonic sample table')
+          b=b[:b.index('    a=E@W@B.swapaxes')]+r'''    if disk:
+                  assert not W[:,6].any()
+                  W=W[:,:3]
+              a=E@W@B.swapaxes(1,2)
+              b=A@W@D.swapaxes(1,2)
+              if not disk:
+                  z=A@W@B.swapaxes(1,2)
+                  def chain(r):
+                      return r[:,:3]+r[:,3:6]*z[:,6:7]+z[:,3:6]*r[:,6:7]
+                  a,b=chain(a),chain(b)
+                  def upper(t):return abs(t)@abs(W)@abs(B).swapaxes(1,2)
+                  val=upper(A)
+                  def charge(r):
+                      return r[:,:3]+r[:,3:6]*val[:,6:7]+val[:,3:6]*r[:,6:7]
+                  load=max(charge(upper(E)).max(),charge(abs(A)@abs(W)@abs(D).swapaxes(1,2)).max())
+              else:
+                  load=max((abs(E)@abs(W)@abs(B).swapaxes(1,2)).max(),(abs(A)@abs(W)@abs(D).swapaxes(1,2)).max())
+              assert load<.008,load
+          '''+b[b.index('    # Frames ['):]
+          save('bound.py',b)
+          PRODUCT
+          (python -u terminal.py && { if [[ -e worthwhile ]]; then python -u bound.py; fi; }) &
+          child=$!
+          while kill -0 "$child" 2>/dev/null; do
+            for j in $(seq 1 250); do
+              if ! kill -0 "$child" 2>/dev/null; then break; fi
+              sleep 9
+            done
+            if kill -0 "$child" 2>/dev/null; then
+              (
+                cd "$RUNNER_TEMP/readout-repo"
+                until git pull --rebase origin main; do sleep 10; done
+                git diff --exit-code 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6 origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+                echo "READ_HEAD $(git rev-parse origin/main)"
+              )
+            fi
+          done
+          wait "$child"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: product-19-393
+          path: |
+            ${{ runner.temp }}/data/terminal.py
+            ${{ runner.temp }}/data/bound.py
+            ${{ runner.temp }}/data/central-*
