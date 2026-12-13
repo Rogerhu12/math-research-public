@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3281（One prime in a fixed integral Hecke operator presents the whole cyclic winding test simultaneously at arbitrary depth）**。一个固定整数 Hecke 多项式只代入一枚可变良素数 $t$，其幂在原格上精确代替任意重所有旧 Hecke 差的像之和。所有竞争分量上它都是单位，在各标记线上可独立指定任意有限精度。可取同一 $t$ 兼顾有限多个惰素互异的共同升层。[完整证明](results/R3281-one-prime-in-a-fixed-integral-hecke-operator-presents-the-whole-cyclic-winding-test-simultaneously-at-arbitrary-depth.md)。
+
 - **R3280（A finite set of mutually compatible split primes forces integral divisibility of all higher mixed derivatives of the original points）**。有限多个兼容分裂辅助素数足以强迫原真点的所有更高混合导数整除。[完整证明](results/R3280-a-finite-set-of-mutually-compatible-split-primes-forces-integral-divisibility-of-all-higher-mixed-derivatives-of-the-original-points.md)。
 
 - **R3279（The global residual Selmer lines of the two genuine Heegner socles and an inert-prime test against the original rational points）**。两真 Heegner 行的最高非零野差分给出原全局剩余 Selmer 线。惰素数处可与原有理点进行比较。[完整证明](results/R3279-the-global-residual-selmer-lines-of-the-two-genuine-heegner-socles-and-an-inert-prime-test-against-the-original-rational-points.md)。

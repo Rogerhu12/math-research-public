@@ -38,10 +38,6 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 
 ## 新增数学结论
 
-### R3277：A single fixed path in an exact cyclic quotient by pairs of old Hecke differences at all the prescribed study primes
-
-在多素数共用的经典层，先除固定旧坏处降层子空间，取双新符号格。用所有旧 Hecke 差的 $b$ 重乘积和 $D^b$ 取商，得到恰为 $D^b$ 阶的循环群，固定路径阶为 $\prod p^{(ba_p-s_p)_+}$。$b=2$ 时一个非零路径即迫使原通常主部在所选某素数处有限。[完整证明](results/R3277-a-single-fixed-path-in-an-exact-cyclic-quotient-by-pairs-of-old-hecke-differences-at-all-the-prescribed-study-primes.md)。
-
 ### R3278：The first two full congruence depths on the entire Steinberg sign cube and separation of its true branches by preassigned good inert primes
 
 全惰升层每个符号的真好迹在两倍同余深度内有显式低次展开。预给小惰好素数即可在第一个新位分离全部真实符号。[完整证明](results/R3278-the-first-two-full-congruence-depths-on-the-entire-steinberg-sign-cube-and-separation-of-its-true-branches-by-preassigned-good-inert-primes.md)。
@@ -53,3 +49,7 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 ### R3280：A finite set of mutually compatible split primes forces integral divisibility of all higher mixed derivatives of the original points
 
 有限多个兼容分裂辅助素数足以强迫原真点的所有更高混合导数整除。[完整证明](results/R3280-a-finite-set-of-mutually-compatible-split-primes-forces-integral-divisibility-of-all-higher-mixed-derivatives-of-the-original-points.md)。
+
+### R3281：One prime in a fixed integral Hecke operator presents the whole cyclic winding test simultaneously at arbitrary depth
+
+一个固定整数 Hecke 多项式只代入一枚可变良素数 $t$，其幂在原格上精确代替任意重所有旧 Hecke 差的像之和。所有竞争分量上它都是单位，在各标记线上可独立指定任意有限精度。可取同一 $t$ 兼顾有限多个惰素互异的共同升层。[完整证明](results/R3281-one-prime-in-a-fixed-integral-hecke-operator-presents-the-whole-cyclic-winding-test-simultaneously-at-arbitrary-depth.md)。
