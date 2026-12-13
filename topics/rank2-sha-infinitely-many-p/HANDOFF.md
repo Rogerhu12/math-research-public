@@ -34,14 +34,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3157：One truncated third moment counts exactly how many split study primes have finite usual primary
-
-把每个外素上所有小高度本原提升的成功模数取最小公倍数 $D$，有 $D^3\mid\#A(\mathbf F_q)$。若有 $m$ 个分裂研究素数的通常主部有限，则 $\mathbf E[D^3;D\le Z]\sim C(\log Z)^{m+1/2}$；无穷多恰对应超过每个对数幂。[完整证明](results/R3157-one-truncated-third-moment-counts-exactly-how-many-split-study-primes-have-finite-usual-primary.md)。
-
-### R3158：Haar distribution of every wild coefficient of the direct point orbits at inert primes and the exact law of their local defects
-
-对已饱和的 $m\ge(1/2-o(1))|U|$ 个直接点角色，有标记惰 Frobenius 给出独立的 $(\mathbf Z/p^a)[[t]]$ Haar 向量。模 $p$ 缺陷有精确几何尾分布，至少一行从首层起全满的相对密度为 $1-p^{-m}$。尚未指定原角色。[完整证明](results/R3158-haar-distribution-of-every-wild-coefficient-of-the-direct-point-orbits-at-inert-primes-and-the-exact-law-of-their-local-defects.md)。
-
 ### R3159：An isogeny of exact degree and a symmetric integral duality on the rank-zero models of the original primary
 
 给出核为原 $A[p^m]$、次数恰 $p^{2m}$ 的有理自同源及整对称自对偶。所得奇主部完美交替配对使指定循环作用自伴，初等因子成对。[完整证明](results/R3159-an-isogeny-of-exact-degree-and-a-symmetric-integral-duality-on-the-rank-zero-models-of-the-original-primary.md)。
@@ -49,3 +41,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3160：The first surviving primitive pole gives the exact inert denominator slope of the physical rotation inverse
 
 在剩余生成的惯性处，真一阶旋转逆在通常主部有限时分母斜率恰 $p/(p^2-1)$。无限时由第一个未消本原极点决定。[完整证明](results/R3160-the-first-surviving-primitive-pole-gives-the-exact-inert-denominator-slope-of-the-physical-rotation-inverse.md)。
+
+### R3161：A nonzero first derivative reading of the original primary obstruction over the Eisenstein integers
+
+用 $J=-x/y$ 和单侧一阶导的相关表 $W_a=(b/\pi)\sum_{T\ne0}J(T)\partial G(aT)\in\mathcal O_K$。标号 $\omega$ 读数非零且赋值恰 $v_\pi C_p(p)$，下界为二加通常余秩。无偏取整与格点界给每 $m$ 一个非零旧域整数，模 $\pi^m$ 保读数，大小 $\ll p^{1+m/2}\log^{3/2}p$。用 $m=4$ 已足，仍须在无穷多处分辨整除。[完整证明](results/R3161-a-nonzero-first-derivative-reading-of-the-original-primary-obstruction-over-the-eisenstein-integers.md)。
