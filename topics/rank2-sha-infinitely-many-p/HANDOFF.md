@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2953：One fixed good Hecke kernel on the whole localized Artin space and its exact integral defect over the two old copies
-
-在保留原半长极值的正密度单素数族上，旧三次 Artin 系统的整个局部化权一尖点空间只取固定 $T_{11}$ 的核，便恰为两个旧副本加唯一循环扭项，不须指定任何 $U$。旧域单位和一枚惰性素理想给出两个独立的标准表示约束。[完整证明](results/R2953-one-fixed-good-hecke-kernel-on-the-whole-localized-artin-space-and-its-exact-integral-defect-over-the-two-old-copies.md)。
-
 ### R2954：Five fixed elliptic marks at every large prime and one fixed elliptic–toric pair for the full unramified Heisenberg tower
 
 五个固定椭圆标记覆盖充分大的两型研究素数，在所有深度给出全阶处处未分歧 Heisenberg 扩张并使研究位、坏处和反射处全裂。改用一枚固定椭圆标记和有理数二也足够，深度损失有无条件上界。[完整证明](results/R2954-five-fixed-elliptic-marks-at-every-large-prime-and-one-fixed-elliptic-toric-pair-for-the-full-unramified-heisenberg-tower.md)。
+
+### R2955：The original wild central order in one overconvergent weight-one CM reading at the study prime itself
+
+在普通研究素数自身的超收敛权一形式上，一次旧复乘取值判别原野角中心是否单零。形式本身非零尚不足够。[完整证明](results/R2955-the-original-wild-central-order-in-one-overconvergent-weight-one-cm-reading-at-the-study-prime-itself.md)。
