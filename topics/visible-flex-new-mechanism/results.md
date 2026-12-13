@@ -423,3 +423,5 @@
 - [低双极带的近弦实败与高带全部硬足的同一距离](results/R940-the-taller-two-pole-gate-has-one-common-all-phase-distance-for-every-hard-foot-and-short-chord-chain.md)。低带某对初弦<.057、后>1.55使e>.997。变真物后D₀<3.070、管>.323、材>.308D₀兼去标正；高.050负曲真腰与宽.40的两极及对侧肩刚带共享同一二维长度载体距离，任何相的短弦和所有混合链均过。
 
 - R940 已证明 [多极限标架](results/R940-varying-matrix-fields-in-the-double-material-test-for-a-Lipschitz-limit.md) 位置仅 Lipschitz，近似场导数乘位置差须消失。每个标架可各选两线，用四个矩在同一条件测度上除掉分裂。续处理强振荡。
+
+- 已证明 [双盖回弯1.10](results/R940-two-deeply-rounded-rotating-caps-with-over-two-thirds-of-the-area-and-strict-slack-in-every-end-tangent-chord-test.md) 同g硬盖占>67%，管>1、D₀<9.99、材>3.036且像正，跨盖弦与两端转向价全松>.03。待接动腰。
