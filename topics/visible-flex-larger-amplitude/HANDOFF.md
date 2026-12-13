@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 268e3a358296b8374ad93a2f3d4ad41b86c617a3
+Latest README comparison: e62b9f0b7c052a10da78ed8186aeed4c56857741
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/3a6fd04498c5da7ebdd71a9e0acdc4bb277c24bc/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -55,3 +55,5 @@ R2698 初面保二十七姿，R3358 全时 4.03<E<8.572 ppb。R3265 接回 L 后
 [R3454](results/R3454-isolate-the-two-remaining-peaks-on-the-refined-b-motion.md) 改晚峰的 62 段运动为 .52842466<M<.693 ppb，真峰只在 20 或 36。末段 .412<E<.493。
 
 [R3523](results/R3523-larger-image-displacement-and-how-early-the-motion-can-end.md) B 全程末态 δ_E>.133103。各级同截至 .9943，仍有材料位移 >.661391、δ_E>.132701 和十一次严格下降。原生时钟须跨过 [.05,.993]。
+
+[R3442](results/R3442-all-three-spatial-refinements-have-full-reach.md) 三档 26、38、62 段及改晚峰版均全时 reach>.3307，保留三次全程真降。
