@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2804（The liftable original Selmer classes inside a finite split norm kernel and bounded-order universal norms in the mixed tower）**。有限秩零范数核的同源核有原点、无限可提升类和全部剩余类的典范过滤。混合塔上每个通常类有有界阶相容范数原像。[完整证明](results/R2804-the-liftable-original-selmer-classes-inside-a-finite-split-norm-kernel-and-bounded-order-universal-norms-in-the-mixed-tower.md)。
+
 - **R2803（One integral good Hecke correspondence for the native Frobenius trace and a quadratically bounded shell formula without denominators）**。原 Frobenius 迹属于整好 Hecke 代数。用 $\ll q^2$ 的离水平壳，在 $q-1$ 的所有大素数部分无分母恢复原余数。[完整证明](results/R2803-one-integral-good-hecke-correspondence-for-the-native-frobenius-trace-and-a-quadratically-bounded-shell-formula-without-denominators.md)。
 
 - **R2802（A marked unramified cyclotomic square for all rational usual Selmer classes on their joint division field）**。有理通常 Selmer 的 $s$ 个满平移标记在联合除法域给 $s(s+1)/2$ 条圆分中心线。无局部有理 $p$ 挠时至多两条的生成数即可涵盖 $p$ 处分解群。[完整证明](results/R2802-a-marked-unramified-cyclotomic-square-for-all-rational-usual-selmer-classes-on-their-joint-division-field.md)。
