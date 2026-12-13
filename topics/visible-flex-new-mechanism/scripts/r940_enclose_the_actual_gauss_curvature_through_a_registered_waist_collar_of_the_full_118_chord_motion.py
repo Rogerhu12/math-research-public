@@ -1488,6 +1488,9 @@ def initial_mirror_sections(options,cfg,V,K,n,scale,shared,old,out):
 
 def main():
     cfg0=json.loads(Path(sys.argv[1]).read_text());root=Path(sys.argv[2]);out=Path(sys.argv[3]);out.mkdir(parents=True,exist_ok=True);ctx.prec=cfg0['precision']
+    if cfg0.get('short_movie_area'):
+        import r940_integrate_all_time_gram_energies_on_the_108_joint_cubic_sphere_spans as energies
+        return energies.run_short_movie(cfg0,root,out)
     if cfg0.get('fixed_seventeen_area'):
         import subprocess
         return subprocess.run([sys.executable,'seventeen_pose_area.py','controls.json',str(out.resolve())],
