@@ -21,3 +21,5 @@
 - [R3096](results/R3096-subclock-physical-decrease.md) R2151 保端点、全程 reach>.330655，6272 个小段的同一运动整球整时真峰低于 2.86133 ppb，比原峰低超过 .38255 ppb。
 
 - [R3070](results/R3070-two-interior-pressure-positions.md) R3018 同一五钟初面左内峰第五档整球严格降至 (1/132,.01) ppb，右峰 R3034 同时过线。
+
+- [R3085](results/R3085-extended-arc-in-the-whole-thick-motion.md) W13 的整段 R2641 连同两端接合纳入 R3054 全程十钟厚运动，扩展段 <.01 ppb，整程 <37.62 ppb。
