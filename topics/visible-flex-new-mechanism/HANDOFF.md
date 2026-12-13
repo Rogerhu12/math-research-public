@@ -32,15 +32,15 @@
 
 ## C exact jet extension
 
-当前做负段两族特征回归的相位与定幅。
+当前做负带锁相后的四阶共振与定幅。
+
+[负带特征二阶漂移与旋转数的独立锁定](results/R940-the-negative-belt-has-a-nonzero-quadratic-phase-drift-and-a-separate-control-for-the-rotation-number.md)。前 N 真配时原光程留正漂移 2de²，.0261<d<.0267。光程另调 −de²+O(e⁴) 可兼锁旋转数 1/4、一个四周点及其导数 1。
 
 [整半球真配任意前 N 频及指数尾闭合](results/R940-the-full-half-sphere-exactly-matches-any-first-N-waist-modes-and-closes-with-an-exponential-tail.md)。未截 PDE，|e|≤c N^−1.1，实腰前 N 频全闭。整球修在固定赤领，谱≤C|e|exp(−N)，管≥.34，材≥.90|e|。同阶系数相容。
 
 [一整半球非线性精确解](results/R940-a-whole-nonlinear-isometric-half-sphere-and-the-single-waist-equation-with-sharp-linear-order.md)。真实闭北半球直到赤道，任小解析输入，收缩<.46，固定 g 真非环境二模。闭反射只差一列 Q 腰值，零输入导数除共振外精确 −1/10 阶。
 
 [整正盘和直锥真接](results/R940-a-nonlinear-solution-from-the-flat-cone-through-the-parabolic-ramp-and-the-entire-ellipsoidal-pole.md)。沿核传角，非线性解贯穿直锥、全抛物坡直到椭球极。任偶模加权和≤.0014，收缩<.48，口部混项与角项比增一阶。
-
-[整椭球端全频真非线性解](results/R940-an-exact-nonlinear-boundary-map-on-the-entire-ellipsoidal-cap-with-all-even-frequencies.md)。共振转面正端输入加权≤.030，收缩<.51，极点二模真非圆，率<3.06。近参考接合只余一列非零偶模，均值由闭架自动相同。
 
 ## D cap　Bour 环面的共同度量
 

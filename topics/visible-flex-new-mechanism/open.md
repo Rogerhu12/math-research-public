@@ -37,6 +37,8 @@
 
 ## C exact jet extension
 
+[负带特征二阶漂移与旋转数的独立锁定](results/R940-the-negative-belt-has-a-nonzero-quadratic-phase-drift-and-a-separate-control-for-the-rotation-number.md)。前 N 真配时原光程留正漂移 2de²，.0261<d<.0267。光程另调 −de²+O(e⁴) 可兼锁旋转数 1/4、一个四周点及其导数 1。 续算非恒四阶共振和真反演。
+
 [整半球真配任意前 N 频及指数尾闭合](results/R940-the-full-half-sphere-exactly-matches-any-first-N-waist-modes-and-closes-with-an-exponential-tail.md)。未截 PDE，|e|≤c N^−1.1，实腰前 N 频全闭。整球修在固定赤领，谱≤C|e|exp(−N)，管≥.34，材≥.90|e|。同阶系数相容。 目前像恒、容幅随 N 缩。续控特征相位以求固定输入。
 
 [一整半球非线性精确解](results/R940-a-whole-nonlinear-isometric-half-sphere-and-the-single-waist-equation-with-sharp-linear-order.md)。真实闭北半球直到赤道，任小解析输入，收缩<.46，固定 g 真非环境二模。闭反射只差一列 Q 腰值，零输入导数除共振外精确 −1/10 阶。 续非零输入实解式(6)，及定幅收敛。
