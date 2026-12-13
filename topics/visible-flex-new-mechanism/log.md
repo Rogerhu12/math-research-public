@@ -270,3 +270,5 @@
 - 2026-12-13 09:50:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 [截面双转动](results/R940-paying-for-both-kinds-of-normal-turning-in-a-chord-section.md) 同付法向两分量，变宽负侧迫>2900 ppm、正侧独立>135 ppm；负侧k≥2.70仍>190 ppm。改行程和截面。
 
 - 2026-12-13 09:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 B 送出第二凸经圈与原螺线全时全部有号中心的逐层覆盖。`.github/workflows/second-convex-meridian-signed-center-cover.yml` 仅在本覆盖实配置变化时运行。保留尚未定号的物理纬/姿/法号地址，继续做中间钟的直接约束。
+
+- 2026-12-13 09:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 将回接截面与曲腿两条线的前项移至 [notes](notes/2026-12-13-0953-open-tapered-crossings-and-curved-legs.md)，保留当前缺口。
