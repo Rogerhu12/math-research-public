@@ -216,3 +216,5 @@
 - 2026-12-13 14:50:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[142段全时全材148 ppm](results/R940-a-complete-142-piece-closed-motion-at-148-ppm-with-marked-change-above-0-3000607.md) 真43线段换首隙重接28三次，另729108160叶过，D₀<2.98768、管≥.298773；末邻几乎处处材>.3000607D₀且像正。续新物和冻结精化。
 
 [整球双径函](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 15%母径角同调至采样.154928D、曲率半径.100366D、靶峰84.721 ppm；到.18465D时厚度失。续五次。
+
+- 2026-12-13 14:51:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[八个实弦中点](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 十七姿八层各隙定轴中值，14-16约100 ppm，首隙588 ppm焦1.126。续首隙实位。

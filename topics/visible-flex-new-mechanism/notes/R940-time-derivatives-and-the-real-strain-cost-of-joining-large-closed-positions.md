@@ -87,3 +87,35 @@ Fit the two free functions $A(v)=\langle |U|^2\rangle$, $C(v)=\langle |V|^2\rang
 |10|0.497167|2.88970|0.172048|0.0758518|0.282134|0.0000380689|0.000338271|
 
 Use position-0.npz SHA-256 5898184a9572e1341f0bc14b25697fd457b64d6b1f271625db97d260d52b2d98 for the first improvement, and position-6.npz SHA-256 3fb4e21ab88917f452b8a1b6a2e67e34306932ada68fa0c809364eb132b84638 for the largest sampled ratio among the block ends. The first field improves the marked ratio and retains sampled curvature and support margins, with the largest cost on the waist at angular index 2. Its peak of 84.721 ppm measures the static mismatch to the radial target. Large steps lose even the local curvature margin. The table does not bound the reach or spectral error on the continuum, prove convergence, or give an unmarked change. A follow-up uses quintic corrections with a clamped polar end to separate the waist discretization error from a branch obstruction.
+
+## Eight physical midpoints forced to take the arithmetic value of the mark
+
+**Numerical evidence.** Run [the constrained physical midpoint solver](https://github.com/Rogerhu12/math-research-public/blob/2f6aa9b1e7c8fb838a422373c982d0ae602acee5/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/2f6aa9b1e7c8fb838a422373c982d0ae602acee5/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49122334276, archive 16680187341 SHA-256 9fcd4de8bcfb901e3ff24a4a513e1e5e713bd4d26901f297b8491c527e30d53e. The two inputs on the seventeen-position branch are the original pivot and eight-level fields, with SHA-256 3ad625aa350f0408b60da92c38245fff10f91a4bc0d835a37107c69ffc2c0f6a and d49334e13657a16d52481af53c673f65d2dce29f1f09031d466fa5e3111db0f6. Compute one target from their seventeen pullbacks in the original middle frame with 26 steps. For a gap with endpoints $X,Y$ take $Z=(X+Y)/2$ and $V=(Y-X)/2$. Then
+$$
+                         G(Z)+G(V)=(G(X)+G(Y))/2
+$$
+exactly for the pullback Gram matrix. The first column of numbers below is the price of the missing term alone, in the middle frame. The new physical position adds a Cartesian tensor cubic and all three vertical polar variables to $Z$, imposing its same linear difference of the waist intercepts after each correction, including the second-order lift. All peaks are sampled. The after column compares the new position to the fixed pointwise estimate, in the same frame. The curvature column is dimensionless, using .298699.
+
+| gap | missing ppm | after ppm | rms ppm | focal factor |
+|---|---|---|---|---|
+|0–2|19803.2|588.35|52.29|1.126015|
+|2–4|7475.0|188.74|23.62|1.013758|
+|4–6|6218.1|139.42|17.83|1.006713|
+|6–9|5591.4|150.18|21.25|0.997429|
+|9–11|19274.7|497.99|30.76|1.009419|
+|11–14|15805.8|300.17|26.57|1.018848|
+|14–16|16154.6|100.19|14.36|0.996329|
+|16–18|14769.6|112.63|12.16|0.995757|
+
+The first gap and the one starting at 9 are especially costly. The positions are additional stills. A sampled factor above one violates the specified local target in floating-point evaluation. Even a passing midpoint does not guarantee a continuous gap.
+
+SHA-256 for the individual new fields
+
+- step-16.npz 4fbcda8fd255b7ec08f93c70fe366c32ce6c3047b5d31da68f772667296cffaa
+- step-0.npz f2c44609c035ac87811506f037e32382c058aa23362be40e00816586ef67dc1c
+- step-6.npz 4bbc2c6db980f848fbfa56e9083034ef00766447806d79fcaf450ca209dcf7d5
+- step-9.npz 7e5ae1682052a5830f23520f3161c6500af08eaab87c782d8033bb5eecc72754
+- step-2.npz 6a5b0ae0568a3dae16ca7b7f396fb97a49ccea2563ed9f7b25103340b7d93b86
+- step-14.npz d649541cc5eb90e53f3df9918e6e9d09926b1f9a126f31305a1cd1118d83a86c
+- step-4.npz 50e5a1906c4710715977c98c3abdce5cc6f7ffe4682e5a63cf9457d9e4b0c486
+- step-11.npz d1a517e5598f6a61d1cf8cdea4459a7302964dbf5edbd724f18cd7744b815737
