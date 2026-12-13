@@ -334,3 +334,5 @@
 - 2026-12-13 10:59:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任意有限多真闭等距球](results/R940-arbitrarily-many-pairwise-noncongruent-exact-embeddings-of-a-single-thick-sphere-metric.md) 任n可造一个g有n个两两不全等C²闭球嵌入，直径<2.80、管≥.34，偶n对姿材>.90e、像正。e须小且依n，非连续族。续消n依赖和增幅。
 
 [只改径向喷，时间可合流](results/R940-radial-metric-jets-alone-kill-the-stresses-including-coalescent-time-derivatives.md) 固定自由角喷，单靠轴对称g的高阶径向项即能消任有限姿和任有限阶时间喷应力。用径向控制的一列高幂导出整芽的合流插值。续整球多时高阶。
+
+- 2026-12-13 11:00:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [全中央隐点同赋值](results/R940-simultaneous-prices-at-all-junctions-in-both-central-rectangles-of-a-half-diameter-sphere.md) 新D₀<9.990、管>1、材>5.001、像>3.014，18姿两中央40.49面积任多隐点同赋位，三维向异高硬标单截双端均过。续真物形与双盘共靶。
