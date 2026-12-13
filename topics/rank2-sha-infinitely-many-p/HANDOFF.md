@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3014：One mixed graph on the original curve retains every prime-power denominator through all conductors on an infinite set
-
-固定 $E_{225}$ 上一个混合图的整数加权点在 $p^b\parallel N$ 处损失恰为其他素因子的显式迹因子赋值之和。可递归选无穷素数集，使任意混合导子、任意幂次同时零损失。[完整证明](results/R3014-one-mixed-graph-on-the-original-curve-retains-every-prime-power-denominator-through-all-conductors-on-an-infinite-set.md)。
-
 ### R3015：A single true mixed CM slope is a unit at positive-density study primes with arbitrary prescribed angular labels and depth
 
 固定一条混合斜率的真实反对称整读数，在正密度研究素数的任意角深度、任意两个指定标签上都有正密度单位见证。[完整证明](results/R3015-a-single-true-mixed-cm-slope-is-a-unit-at-positive-density-study-primes-with-arbitrary-prescribed-angular-labels-and-depth.md)。
+
+### R3016：Fixed old Hecke combinations generate the entire real coefficient field, separate inverse conductor angles and remove one primitive angular factor on actual point lattices
+
+固定旧 Hecke 组合给全实系数域生成与真实反向槽分离。同时减常数可在真点像格上降低一阶，精确解去一个原增广因子。[完整证明](results/R3016-fixed-old-hecke-combinations-generate-the-entire-real-coefficient-field-separate-inverse-conductor-angles-and-remove-one-primitive-angular-factor-on-actual-point-lattices.md)。
