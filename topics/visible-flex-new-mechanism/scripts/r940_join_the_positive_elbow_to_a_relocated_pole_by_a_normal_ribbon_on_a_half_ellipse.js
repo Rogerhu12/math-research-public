@@ -22,7 +22,11 @@ function prepare(g,spec=undefined){
  const T=u.map((q,j)=>div(add(mul(mul(a,q),st),mul(mul(b,v[j]),ct)),speed)),W=cross(T,B);
  let from=339,to=341;
  if(spec){const steps=polarBins/72;if(!Number.isInteger(steps)||spec.angles.length!==73)throw Error("ribbon subdivision");const j=Math.floor(i/steps),k=i%steps,p=spec.angles[j],d=spec.angles[j+1]-p;
-  const n0=p*steps+d*k,n1=n0+d;from=(Math.floor(8*Math.min(n0,n1)/steps)-1)/8;to=(Math.ceil(8*Math.max(n0,n1)/steps)+1)/8;}
+  const n0=p*steps+d*k,n1=n0+d;
+  if(spec.lastStationDegree!==undefined&&180*i>=polarBins*spec.lastStationDegree)continue;
+  const lower=spec.lowerAngles||spec.angles,lo=lower[j],dl=lower[j+1]-lo,low0=lo*steps+dl*k;
+  from=(Math.floor(8*Math.min(low0,low0+dl)/steps)-1)/8;
+  to=(Math.ceil(8*Math.max(n0,n1)/steps)+1)/8;}
  for(let j=from;j<to;j+=.5){const [ca,sa]=cs(j,Math.min(j+.5,to)),N=B.map((q,k)=>add(mul(q,ca),mul(W[k],sa)));
  probe=Math.min(probe,norm(diff(c.map((q,k)=>add(q,N[k])),y))[0]);
  for(let d=0;d<2;d++){const r=add(one,d?R:neg(R));rib[d].push(enclose(c.map((q,k)=>add(q,mul(r,N[k]))),[i,j]));}}}

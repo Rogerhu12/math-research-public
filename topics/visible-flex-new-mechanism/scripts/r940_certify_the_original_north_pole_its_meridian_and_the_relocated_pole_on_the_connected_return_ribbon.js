@@ -11,8 +11,8 @@ function children(ids,F,nb){
   for(let e=0;e<2;e++)for(let f=0;f<2;f++)out.push(2*(2*F+(2*k+e)*(2*nw)+2*j+f)+d);
  }return out;
 }
-function run(first=0,last=16){
- const {base,cfg}=certifiedBase(),{Q}=base.g,p=prepare(base.g,spec),cache=new Map(),out=[];
+function run(first=0,last=16,profile=spec){
+ const {base,cfg}=certifiedBase(),{Q}=base.g,p=prepare(base.g,profile),cache=new Map(),out=[];
  for(let g=first;g<last;g++){
   const a=cuts[g],b=cuts[g+1],n=Math.ceil((b-a)/20);
   const stats={band:g,passed:0,visits:0,boxes:0,deepest:0,minimum:Infinity,unresolved:0,example:null};
