@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3033（No global denominators for the normalized Heegner tensors and an integral trace-compatible pair over the original coefficient integers）**。原归一 Heegner 点张量在两行全层均无全局分母。参考行真生成整个整 Mordell–Weil 模，目标行在 $p^{b-1}>\lambda_p$ 本原。借严格剩余 Selmer 一致有界消去所有可能分母，并在原 $\mathbf Z_p$ 上给同时迹相容的一对点。[完整证明](results/R3033-no-global-denominators-for-the-normalized-heegner-tensors-and-an-integral-trace-compatible-pair-over-the-original-coefficient-integers.md)。
+
 - **R3032（Uniform sparsity in arbitrary angular cosets and central-value weighted equidistribution of the actual moving study Frobenius phases）**。短导子内任意角类中去短向量后，中心值和有幂节省。实际移动 Frobenius 相位在中心值加权下仍联合均匀，并独立于固定旧 Poisson 相位。[完整证明](results/R3032-uniform-sparsity-in-arbitrary-angular-cosets-and-central-value-weighted-equidistribution-of-the-actual-moving-study-frobenius-phases.md)。
 
 - **R3031（The exact fiber sum left out by every common-level slope comparison at an arbitrary number of successive conductors）**。共同斜率比较在任意多连续导子上的余项可于预先指定的全部斜率消失，但沿完整纤维下推恰给 $16^k$ 倍旧相关表。[完整证明](results/R3031-the-exact-fiber-sum-left-out-by-every-common-level-slope-comparison-at-an-arbitrary-number-of-successive-conductors.md)。
