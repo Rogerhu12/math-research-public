@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3122：Bounded residual Selmer forces finite-layer stabilization in locally finite Galois extensions, and the normal closure of a point-stable field
-
-处处局部次数有限的 Galois 扩张中若无 $p$ 挠且各有限正规层残余 Selmer 维数有界，则全通常 $p^\infty$-Selmer 在有限层稳定。强化 R2666 构造全实、逐处局部有限且有 Northcott 性质的可解极限正规闭包，389a1 每个大 $p$ 的残余 Selmer 即使取全群不变量仍无限维。[完整证明](results/R3122-bounded-residual-selmer-forces-finite-layer-stabilization-in-locally-finite-galois-extensions-and-the-normal-closure-of-a-point-stable-field.md)。
-
 ### R3123：A unit wild descent differential and an exact primitive-orbit norm for the ordinary point logarithms at every large depth
 
 野阶 $p^h$ 的真 CM 点微分以单位下降；当 $\varphi(p^h)>\lambda_p$，真对数各有赋值 $\lambda_p/\varphi(p^h)$，本原轨道乘积赋值恰为原反圆分 Katz 次数的一半 $\lambda_p$。[完整证明](results/R3123-a-unit-wild-descent-differential-and-an-exact-primitive-orbit-norm-for-the-ordinary-point-logarithms-at-every-large-depth.md)。
@@ -47,3 +43,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3125：A square logarithm lower bound for primitive ordinary primes with a prescribed CM relation and no shorter reduction
 
 给定固定 CM 射线和任意固定系数同余类，用四维约化格的最短向量分段求和，得 $\gg(\log X)^2$ 个 $e_p=0$ 的普通素数。最短关系长 $\asymp\sqrt{\log X}$，可同取 R3300 的实际半除平移关系，仍许全零。[完整证明](results/R3125-a-square-logarithm-lower-bound-for-primitive-ordinary-primes-with-a-prescribed-cm-relation-and-no-shorter-reduction.md)。
+
+### R3126：The optimal dimension of an index-square space on prescribed tame support and its injection into usual cyclic Tate–Shafarevich
+
+任意 $m\ge2$ 个所选完全分裂良处上构造 $2m-2$ 维 WC 空间，非零类加原 $\Sha[p]$ 后仍指数 $p^2$。此维数最优；一个循环 $p$ 次域即让它单射进通常 $\Sha[p]^G$，与原主部像零交。[完整证明](results/R3126-the-optimal-dimension-of-an-index-square-space-on-prescribed-tame-support-and-its-injection-into-usual-cyclic-tate-shafarevich.md)。
