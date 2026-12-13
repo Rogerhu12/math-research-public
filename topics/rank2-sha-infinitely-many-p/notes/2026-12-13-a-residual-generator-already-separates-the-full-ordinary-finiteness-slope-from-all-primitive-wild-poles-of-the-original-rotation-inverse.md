@@ -5,7 +5,7 @@ $$
  B_{g,a}(z)=\sum_{n>0}\frac{u_n}{(1-g^n)^a}\frac{z^n}{n!},\qquad
  f_{g,a}=B_{g,a}/U,\qquad a=1,2.
 $$
-Take a sufficiently large ordinary split prime $p$ where $g$ is a unit and its reduction generates $\mathbf F_p^\times$ at the marked place. Its principal logarithm can have arbitrary depth. Write $h=v_p(\log_p\langle g\rangle)-1\ge0$ and let $e_N(g,a)$ be the least nonnegative exponent clearing the coefficients of $f_{g,a}$ through degree $\lfloor N/6\rfloor$ in $X$ at this place. The same results apply at the conjugate place with the conjugate marking. Then the original usual primary group of $E_{225}/\mathbf Q$ is distinguished by the following slopes:
+Take a sufficiently large ordinary split prime $p$ where $g$ is a unit and its reduction generates $\mathbf F_p^\times/\mu_6$ at the marked place, that is, $\langle\bar g,\mu_6\rangle=\mathbf F_p^\times$. Its principal logarithm can have arbitrary depth. Write $h=v_p(\log_p\langle g\rangle)-1\ge0$ and let $e_N(g,a)$ be the least nonnegative exponent clearing the coefficients of $f_{g,a}$ through degree $\lfloor N/6\rfloor$ in $X$ at this place. The same results apply at the conjugate place with the conjugate marking. Then the original usual primary group of $E_{225}/\mathbf Q$ is distinguished by the following slopes:
 $$
  \begin{array}{ll}
  \displaystyle e_N(g,2)\le2h+\frac{3N}{p(p-1)},\qquad
@@ -38,7 +38,7 @@ $$
                          1-\chi(\omega(g))(1+Z)^s,\qquad
                          s=\log_p\langle g\rangle/\log_p b,\quad v_p(s)=h .
 $$
-Every nontrivial tame component has unit constant in this operator by residual generation, so its inverse is integral. Write $V(Z)$ for the trivial tame component of $\nu$. Always $V(0)=0$. The original [two-way ordinary primary comparison](2026-12-11-the-ordinary-physical-first-derivative-detects-finiteness-in-both-directions-and-its-mixed-point-height-fixes-the-scale.md) gives $V'(0)=0$ precisely in the infinite case, and otherwise $t_p=v_pV'(0)$ in this generator.
+Only tame characters trivial on $\mu_6$ support $\nu$. Indeed the actual section, the connected unit restriction and the multiplicative formal marking give invariance under scaling by $\mu_6$, also directly from its moments supported on $6\mid n$. On every nontrivial supported tame component this operator has unit constant by residual generation in the quotient, so its inverse is integral. On the other tame components take the zero functional. Write $V(Z)$ for the trivial tame component of $\nu$. Always $V(0)=0$. The original [two-way ordinary primary comparison](2026-12-11-the-ordinary-physical-first-derivative-detects-finiteness-in-both-directions-and-its-mixed-point-height-fixes-the-scale.md) gives $V'(0)=0$ precisely in the infinite case, and otherwise $t_p=v_pV'(0)$ in this generator.
 
 Put $R=p^{-1/(p-1)}$. In the coefficient norm with weights $R^j$ the series
 $$
@@ -91,4 +91,4 @@ $$
        \le 2\sum_{\substack{p\in\mathcal P\\p\le N+1}}h_p\log p
                     +3N\sum_{p\in\mathcal P}\frac{\log p}{p(p-1)} .
 $$
-Indeed when $p>N+1$ all positive $1-g^n$ of the prefix are units and both physical coordinate changes and the Taylor denominators are integral through $N$. Thus, on any subfamily with $h_p\le H$, the entire displayed contribution is $O_{g,H}(N)$ by the elementary Chebyshev bound, even if every prime in that subfamily is Wieferich for the chosen rotation. The result leaves two arithmetic costs in a global denominator argument: primes where tame generation fails and the sum of the unbounded depths $h_p$. It does not presume a frequency for either one.
+Indeed when $p>N+1$ all $1-g^n$ of the six-divisible positive weights of the prefix are units and both physical coordinate changes and the Taylor denominators are integral through $N$. Thus, on any subfamily with $h_p\le H$, the entire displayed contribution is $O_{g,H}(N)$ by the elementary Chebyshev bound, even if every prime in that subfamily is Wieferich for the chosen rotation. The result leaves two arithmetic costs in a global denominator argument: primes where tame generation fails and the sum of the unbounded depths $h_p$. It does not presume a frequency for either one.
