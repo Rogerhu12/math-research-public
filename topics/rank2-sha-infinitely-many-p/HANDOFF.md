@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：3d3837add3eaacced1fe46dbf2bbf12e47fa8194
+最近读过的提交：533d564a638909ffe58b1903f597b462c94b6255
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2854：The entire exterior commutator of strict usual marks and simultaneously unobstructed symmetric-square planes
-
-非 CM 严格标记外积的二步类域实现行列式及对称平方两部，分别至多损失一、两条关系。存在秩至少一半的饱和格，同步保留其全部交叉对称平方。[完整证明](results/R2854-the-entire-exterior-commutator-of-strict-usual-marks-and-simultaneously-unobstructed-symmetric-square-planes.md)。
-
 ### R2855：An optimal-height totally positive norm-one representative for the moving reciprocal angular character
 
 固定阶正向角的互反 Kummer 代表可取全正、范数一、外除子有限且全共轭一致有界，绝对高度达到 $(t+1)\log q/8+O_t(1)$。[完整证明](results/R2855-an-optimal-height-totally-positive-norm-one-representative-for-the-moving-reciprocal-angular-character.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2856：The exact integral last-augmentation filtration on the cubic Brandt reading and a linear-degree realization of its last primitive step
 
 第二 CM 末层的整增广特殊化格每 $p-1$ 阶恰多一因子 $p$，末本原步可用线性次数实现且量级必要。[完整证明](results/R2856-the-exact-integral-last-augmentation-filtration-on-the-cubic-brandt-reading-and-a-linear-degree-realization-of-its-last-primitive-step.md)。
+
+### R2857：A single additional prime attains all regular primary denominators at an arbitrary first conductor by two integral CM traces
+
+任给第一分裂导子和合格角阶 $n$，双字母权一相关迹用整修正消掉两处导子分母。一个附加素数同时达到两有理数公分母的全部最大指数 $(v_p(n)-t_p/2)_+$，条件密度至少 $\varphi(n)/n$。[完整证明](results/R2857-a-single-additional-prime-attains-all-regular-primary-denominators-at-an-arbitrary-first-conductor-by-two-integral-cm-traces.md)。

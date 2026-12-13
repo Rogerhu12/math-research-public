@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2857（A single additional prime attains all regular primary denominators at an arbitrary first conductor by two integral CM traces）**。任给第一分裂导子和合格角阶 $n$，双字母权一相关迹用整修正消掉两处导子分母。一个附加素数同时达到两有理数公分母的全部最大指数 $(v_p(n)-t_p/2)_+$，条件密度至少 $\varphi(n)/n$。[完整证明](results/R2857-a-single-additional-prime-attains-all-regular-primary-denominators-at-an-arbitrary-first-conductor-by-two-integral-cm-traces.md)。
+
 - **R2856（The exact integral last-augmentation filtration on the cubic Brandt reading and a linear-degree realization of its last primitive step）**。第二 CM 末层的整增广特殊化格每 $p-1$ 阶恰多一因子 $p$，末本原步可用线性次数实现且量级必要。[完整证明](results/R2856-the-exact-integral-last-augmentation-filtration-on-the-cubic-brandt-reading-and-a-linear-degree-realization-of-its-last-primitive-step.md)。
 
 - **R2855（An optimal-height totally positive norm-one representative for the moving reciprocal angular character）**。固定阶正向角的互反 Kummer 代表可取全正、范数一、外除子有限且全共轭一致有界，绝对高度达到 $(t+1)\log q/8+O_t(1)$。[完整证明](results/R2855-an-optimal-height-totally-positive-norm-one-representative-for-the-moving-reciprocal-angular-character.md)。
