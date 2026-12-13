@@ -29,3 +29,5 @@
 - [R3228](results/R3228-simultaneous-tube-on-the-wider-motion.md) 原球 393 钟中九十个非零姿全程保厚，34 个全步、56 个缩步；双网控制量约 1.052866 ppb。
 
 - [R3256](results/R3256-polynomial-test-for-the-complete-material-price.md) 用舒尔补和二次余量控制原球完整双号价格，空间次数 $14d$ 降至 $8d$，时间仍十九次。
+
+- [R3374](results/R3374-one-sided-codazzi-at-parabolic-tangencies.md) 允许孤立抛物切点在弧端聚集，给出内蕴充分条件及单侧 Codazzi 导数公式。
