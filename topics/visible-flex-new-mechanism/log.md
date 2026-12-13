@@ -544,3 +544,5 @@
 - 2026-12-13 14:03:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[双模五组曲率初筛](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 同时算直径及混合曲率，分离负带最佳样本线性预测.16014D，角率几乎用满。续多带真实闭合。
 
 - 2026-12-13 14:04:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 [单局部调双模](results/R940-a-single-localized-meridian-change-for-a-mixed-branch-and-its-sharp-tail-cost.md) 正侧f单鼓给两真支。极尾改B的最优首幅比约.37581，每单位二频代价从等幅9.1231降至1.5750。续多环。
+
+- 2026-12-13 14:05:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [正弧闭球上任意多负曲率横环独立换位](results/R940-closed-hyperbolic-transverse-annuli-with-independent-spatial-poses-on-the-two-turn-sphere.md) 保宏幅、整双帽与.10腰，N条真负K横环与腰直交，2N交口各有独立小SE3及p。保双法价、三积分，续余2(N+1)盘。

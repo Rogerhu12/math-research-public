@@ -416,3 +416,5 @@
 - [四次迭代的转圈门与实际末像分离](results/R940-opposite-quarter-turns-force-a-percent-scale-error-on-every-stationary-annulus-and-separate-the-actual-Airy-end-images.md)。任静止厚闭像的两硬边若在各自钟上作相反四分之一转，环的四次提升相差两个整圈；直径级硬盘强迫共同误差>1.069%。在β=.37的真初载体上，任1 ppm末补的物理Haus距必须>.04（原坐标），模所有刚动也有统一正下界。因而此初形的合格末补一旦实现即在末时同具双宏。
 
 - R940 已证明 [单局部调双模](results/R940-a-single-localized-meridian-change-for-a-mixed-branch-and-its-sharp-tail-cost.md) 正侧f单鼓给两真支。极尾改B的最优首幅比约.37581，每单位二频代价从等幅9.1231降至1.5750。续多环。
+
+- 已证明 [正弧闭球上任意多负曲率横环独立换位](results/R940-closed-hyperbolic-transverse-annuli-with-independent-spatial-poses-on-the-two-turn-sphere.md) 保宏幅、整双帽与.10腰，N条真负K横环与腰直交，2N交口各有独立小SE3及p。保双法价、三积分，续余2(N+1)盘。
