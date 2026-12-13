@@ -32,14 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2898：Exact Mordell–Weil and usual Selmer stability over all allowed pro-p layers of the common quadratic companion
-
-沿共同二次域保留的研究区间，所有允许分歧的有限 Galois $p$ 层上伴扭通常 Selmer 为零，原曲线在二次基变换前后整点群逐点相等、各层通常群下降。可同取非交换驯层及伴随 Mazur–Tate 单位。[完整证明](results/R2898-exact-mordell-weil-and-usual-selmer-stability-over-all-allowed-pro-p-layers-of-the-common-quadratic-companion.md)。
-
-### R2899：The full discriminant of the native totally real division field and its exact excess at the original ordinary prime
-
-原范数一角的 $q^h$ 开根给全实 $q^h$ 次域。完整判别式的驯部分由角迹既约分母给出，研究位对完全分裂基准的比为 $q^{2(q^{h-v}-1)/(q-1)}$，$v$ 为原普通一导的截断赋值。[完整证明](results/R2899-the-full-discriminant-of-the-native-totally-real-division-field-and-its-exact-excess-at-the-original-ordinary-prime.md)。
-
 ### R2900：Uniform vanishing of linear CM point traces on the entire bare split angular tower of the rank-two curve
 
 沿全部善分裂纯奇角塔，任意 CM 点差经真六次扭参数化再返回原曲线，对任意有限角层取迹都由同一固定整数消去；保留新角全群时结论仍成立。[完整证明](results/R2900-uniform-vanishing-of-linear-cm-point-traces-on-the-entire-bare-split-angular-tower-of-the-rank-two-curve.md)。
+
+### R2901：A single fixed comparison isogeny isolates the original first coefficient pointwise on the two one-line CM families
+
+固定一个分裂辅助同源，以正反两端减两倍原 Eisenstein 端，单轴差逐点等于原一导乘真 Eisenstein 二阶差。固定非水平线 $1$ 即可，遍取研究位的上方素位后，在相应正则导子上最低赋值为 $\min(a,v)$。覆盖两型所有充分大 $p$ 及每层，原斜率单位条件保持正密度可达。[完整证明](results/R2901-a-single-fixed-comparison-isogeny-isolates-the-original-first-coefficient-pointwise-on-the-two-one-line-cm-families.md)。
