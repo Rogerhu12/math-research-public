@@ -198,3 +198,5 @@
 - 2026-12-13 08:13:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿另十二层](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 2536800足共谱.9534662–.9563057 ppm，焦.996000；9/36足v=.0082961角0。仅网点；续全10081角审查和补时。
 
 * Proved full-time equal-area scaling of the 64-span short sphere with both macros and a radius above one tenth of its own initial diameter. Native replay 49078326430.
+
+- 2026-12-13 08:16:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 [七层五量真逆](results/R940-five-true-rows-and-independent-exact-changes-on-every-seventh-level-sphere.md) 最大总均曲差5.8250437–5.8250443 ppm，全五量逆<93.45，各姿可独立精调±.05 ppm保管与双幅。续八层同调。 第八层整域与五量积分已排入计算。

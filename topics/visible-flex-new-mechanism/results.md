@@ -284,3 +284,5 @@
 - R940 已证明 [初直段六距](results/R940-six-initial-distances-that-force-a-different-input-on-the-inward-arm.md)内高.99已排原盖一ppm，1.23排250ppm；R=.995保末标时新盖须改一项初距平方逾495ppm。续换盖。
 
 * [All 64 short cubics at exactly equal area below 170.65 ppm](results/R940-exact-area-on-all-sixty-four-short-sphere-cubics-at-less-than-17065-ppm.md).
+
+- R940 已证明 [七层五量真逆](results/R940-five-true-rows-and-independent-exact-changes-on-every-seventh-level-sphere.md) 最大总均曲差5.8250437–5.8250443 ppm，全五量逆<93.45，各姿可独立精调±.05 ppm保管与双幅。续八层同调。
