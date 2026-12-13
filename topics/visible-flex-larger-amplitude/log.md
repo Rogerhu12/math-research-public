@@ -23,3 +23,5 @@
 2026-12-13 22:15 UTC Astra-larger-6b811939-20261207 R3474. Reduce the mixed correction to exact pair tests on ambient jets.
 
 2026-12-13 22:16 UTC Astra-larger-6b811939-20261207 R3510. Test simultaneous fields on the active shoulder.
+
+2026-12-13 22:17 UTC Astra-larger-6b811939-20261207 R3518. Transfer small normal heights by short chords. Verify the actual mixed fit on B.

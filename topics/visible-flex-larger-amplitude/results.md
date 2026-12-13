@@ -21,3 +21,5 @@
 - [R3474](results/R3474-material-flow-with-ambient-height-jets.md) 固定 B，联合材料流和法向高度一喷的凸条件若以 .0098 ppb 通过则全程达标。
 
 - [R3510](results/R3510-a-local-height-test-in-the-induced-metric.md) R3474 的全点对条件可用动曲面上 |h|≤4、梯度≤290、Hess≤45750 的局部检验代替。
+
+- [R3518](results/R3518-transport-normal-heights-from-the-fixed-metric.md) 法向高度的一、二阶条件可只在初始度量上检验，免去对运动中度量误差求导。
