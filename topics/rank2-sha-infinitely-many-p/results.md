@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3134（Exact character valuations for prescribed finite primary growth on one abelian field with the original Mordell–Weil group）**。每个 $p^j$ 忠实层特值赋值为 $(s+2\nu_j)/\varphi(p^j)$。在同一个全实阿贝尔 Northcott 域对无穷多个素数同时指定新增的有限直和因子，保持全部旧点和最大可除部分，所有非平凡有限角色中心值非零。[完整证明](results/R3134-exact-character-valuations-for-prescribed-finite-primary-growth-on-one-abelian-field-with-the-original-mordell-weil-group.md)。
+
 - **R3133（A single absolute discriminant in degree twice a prime detects the usual Selmer excess）**。只数次数 $2p$、绝对判别式 $10^{4(p-1)/3}3^{p+17(p-1)/6}p^p$、正规闭包可解且含 $\mu_p$ 的数域。通常定位非零则恰有 $p|\Sha[p]|+c(p)$ 个，否则仅有 $c(p)\le4$ 个。无穷多处有下界 $p$，尚缺上界 $p^3$ 以下。[完整证明](results/R3133-a-single-absolute-discriminant-in-degree-twice-a-prime-detects-the-usual-selmer-excess.md)。
 
 - **R3132（The first positive tame critical value reads the inverse CM point digit and bounds the full original anticyclotomic order）**。正驯首权平方值与逆权真点对数平方模 $p^3$ 相同。原 Katz 反圆分中心阶不超过 $(3/4+o(1))\varphi(p-1)$。[完整证明](results/R3132-the-first-positive-tame-critical-value-reads-the-inverse-cm-point-digit-and-bounds-the-full-original-anticyclotomic-order.md)。

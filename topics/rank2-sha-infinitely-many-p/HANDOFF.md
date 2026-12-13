@@ -32,14 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3129：A first Fourier term proof of simple central zeros for the eleven auxiliary cubic twists
-
-CM 域为 $\mathbf Q(\sqrt{-3})$、符号负且 $9\mid N$ 时，若 $4\mid N\le24300$ 或 $N$ 奇且 $N\le6075$，首个傅里叶项严格压住一导尾和。R3117、3121 的十一条负号辅助曲线由此有单零，全部辅助输入免用低余秩逆定理。[完整证明](results/R3129-a-first-fourier-term-proof-of-simple-central-zeros-for-the-eleven-auxiliary-cubic-twists.md)。
-
-### R3130：Prescribing every new finite Tate–Shafarevich elementary divisor in a point-stable cyclic block with trivial Galois action
-
-一条点不增长的循环 $p^a$ 塔可任意指定新增有限 $B\oplus B$（指数小于 $p^a$）的每个初等因子及其各层长度，且 Galois 对整个通常 Selmer 作用平凡。[完整证明](results/R3130-prescribing-every-new-finite-tate-shafarevich-elementary-divisor-in-a-point-stable-cyclic-block-with-trivial-galois-action.md)。
-
 ### R3131：An integral global-to-local isomorphism for the reference point character on the entire anticyclotomic tower
 
 逆权参考角色在反圆分塔每层的通常主部为零，点模与单侧局部上同调整同构，并自由秩一于整群环。[完整证明](results/R3131-an-integral-global-to-local-isomorphism-for-the-reference-point-character-on-the-entire-anticyclotomic-tower.md)。
@@ -51,3 +43,7 @@ CM 域为 $\mathbf Q(\sqrt{-3})$、符号负且 $9\mid N$ 时，若 $4\mid N\le2
 ### R3133：A single absolute discriminant in degree twice a prime detects the usual Selmer excess
 
 只数次数 $2p$、绝对判别式 $10^{4(p-1)/3}3^{p+17(p-1)/6}p^p$、正规闭包可解且含 $\mu_p$ 的数域。通常定位非零则恰有 $p|\Sha[p]|+c(p)$ 个，否则仅有 $c(p)\le4$ 个。无穷多处有下界 $p$，尚缺上界 $p^3$ 以下。[完整证明](results/R3133-a-single-absolute-discriminant-in-degree-twice-a-prime-detects-the-usual-selmer-excess.md)。
+
+### R3134：Exact character valuations for prescribed finite primary growth on one abelian field with the original Mordell–Weil group
+
+每个 $p^j$ 忠实层特值赋值为 $(s+2\nu_j)/\varphi(p^j)$。在同一个全实阿贝尔 Northcott 域对无穷多个素数同时指定新增的有限直和因子，保持全部旧点和最大可除部分，所有非平凡有限角色中心值非零。[完整证明](results/R3134-exact-character-valuations-for-prescribed-finite-primary-growth-on-one-abelian-field-with-the-original-mordell-weil-group.md)。
