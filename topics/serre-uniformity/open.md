@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-uniform-height-cutoff-and-finite-decision-procedure-for-thirty-seven**](results/R2119-a-uniform-height-cutoff-and-finite-decision-procedure-for-thirty-seven.md) 已证明。对全部 p>37 的异常曲线证明 h(j)<T₀+8。采用近满消失与测试点余阶估计，给出判定最优界 37 的有限算法，未执行穷举。
+
+主目标已给出完整证明。显式界和判定程序不判断 C=37 的真值，也未处理任意数域。 整理主定理入口、完整依赖和陈述范围，检查证明源码与标记的适用性。
+
 [**R2119-an-explicit-absolute-bound-in-serre-uniformity-over-the-rationals**](results/R2119-an-explicit-absolute-bound-in-serre-uniformity-over-the-rationals.md) 已证明。给出绝对上界 C=10⁵T₀，其中 s=2^512000，k=2^(s^50)，T₀=2^(k³)。逐项控制截面、辅助分裂素及高度常数，使用已纳入的有效整数对数根基界。
 
 显式素界并不等于 37，尚需把所有较小异常素的有理点高度也压入可计算范围。 核对每个 p>37 的近满消失截面及总零点余量，推得统一高度和判定 37 的有限算法。

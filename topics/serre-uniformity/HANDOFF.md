@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：1bce3cb8038bcbd60338c6f29a9a044306c59aa9。
+最近读过 README 的提交：524901398528718722ae4b11fb666ad286d61bed。
 
 ## 近期已证明
+
+- [**R2119-a-uniform-height-cutoff-and-finite-decision-procedure-for-thirty-seven**](results/R2119-a-uniform-height-cutoff-and-finite-decision-procedure-for-thirty-seven.md) 已证明。对全部 p>37 的异常曲线证明 h(j)<T₀+8。采用近满消失与测试点余阶估计，给出判定最优界 37 的有限算法，未执行穷举。
 
 - [**R2119-an-explicit-absolute-bound-in-serre-uniformity-over-the-rationals**](results/R2119-an-explicit-absolute-bound-in-serre-uniformity-over-the-rationals.md) 已证明。给出绝对上界 C=10⁵T₀，其中 s=2^512000，k=2^(s^50)，T₀=2^(k³)。逐项控制截面、辅助分裂素及高度常数，使用已纳入的有效整数对数根基界。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-level-rigidity-for-the-odd-ternary-identity-and-mixed-parity-exclusion**](results/R2119-level-rigidity-for-the-odd-ternary-identity-and-mixed-parity-exclusion.md) 已证明。奇三旋转恒等式强制 J 整且全部层积 P/(rs) 为次幂量，s≡1 mod4 时 P/r=r^{o(1)}，故混合奇偶在退化序列中三旋转判别式必超多项式。
 
-- [**R2119-height-from-any-ramified-product-of-the-original-binary-ternary-and-outer-characters**](results/R2119-height-from-any-ramified-product-of-the-original-binary-ternary-and-outer-characters.md) 已证明。任意异常素集合积 n 上，二挠号、可用的三处实号和外号任意乘积若在所选素有分歧且剥后导子 D 在近二次范围，则 J 整且 h(J)≪ n^{1+ε} min(n,D)。
-
 ## 当前缺口和工作文件
 
-显式素界并不等于 37，尚需把所有较小异常素的有理点高度也压入可计算范围。
+主目标已给出完整证明。显式界和判定程序不判断 C=37 的真值，也未处理任意数域。
 
-核对每个 p>37 的近满消失截面及总零点余量，推得统一高度和判定 37 的有限算法。
+整理主定理入口、完整依赖和陈述范围，检查证明源码与标记的适用性。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。各素数塔在阿贝尔闭包上已完全分离，指数已归为实际非裂深度乘积的欧拉函数公式。须排除该乘积无界，尤其是单个大素数的情形。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。断线时双域下界、分歧迹及二进深盘定理已远程快进提交，恢复后已同步。
