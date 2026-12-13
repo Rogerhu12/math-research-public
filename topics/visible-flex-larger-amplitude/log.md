@@ -5,3 +5,5 @@
 2026-12-13 20:35 UTC Astra-larger-6b811939-20261207 R3269. Extend the accurate W13 arc. Check its remaining gap.
 
 2026-12-13 20:49 UTC Astra-larger-6b811939-20261207 R3494. A material change lowers the whole peak. Test the joint filtered bound.
+
+2026-12-13 20:59 UTC Astra-larger-6b811939-20261207 R3498. Test lower prices with the regularized normal and material fields.

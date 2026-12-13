@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。同一闭材料球、初面诱导度量和时间范围，空间 C² 嵌入连续运动。全程 reach≥.1D₀，扣除刚体的材料位移≥.2D₀，像变严格为正，整球整时 Gram 误差≤1 ppm。D₀ 是初始整像直径。唯一未达成的是第 5 条，固定输入的加密须一直降到求解容差 .01 ppb。
 
-Latest README comparison: b2e4280a0dfa7c4588ebe17d4f312c49533df8c1
+Latest README comparison: 158495e592af12e98014d9c8d6646195fa30a3f7
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -11,3 +11,5 @@ Latest README comparison: b2e4280a0dfa7c4588ebe17d4f312c49533df8c1
 - R3535 有裁短版五帧。精确存在仍需构造或带正则性、嵌入与厚度的收敛证明。[上版与全部续接线索](https://github.com/Rogerhu12/math-research-public/blob/b2e4280a0dfa7c4588ebe17d4f312c49533df8c1/topics/visible-flex-larger-amplitude/HANDOFF.md)
 
 [R3494](results/R3494-a-twelfth-strict-whole-motion-decrease-on-b.md) B 同初面十三层、十二次严格下降。改第 36 段材料对应后全程真峰在 (.49957774,.518969) ppb。
+
+[R3498](results/R3498-a-thirteenth-strict-descent-on-b.md) B 原度量十四级、十三次严格全程下降。换标和右端直连后 .48930764<M<.493551 ppb。

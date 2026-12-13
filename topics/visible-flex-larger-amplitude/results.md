@@ -7,3 +7,5 @@
 - [R3269](results/R3269-seven-sextics-joining-the-pressure-branch.md) R2698 达标弧 [ .65997878,.75]，半距降 >.05941。
 
 - [R3494](results/R3494-a-twelfth-strict-whole-motion-decrease-on-b.md) B 同初面十三层、十二次严格下降。改第 36 段材料对应后全程真峰在 (.49957774,.518969) ppb。
+
+- [R3498](results/R3498-a-thirteenth-strict-descent-on-b.md) B 原度量十四级、十三次严格全程下降。换标和右端直连后 .48930764<M<.493551 ppb。
