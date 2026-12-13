@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2949（Two fixed inert operators suffice at level three times two moving primes with no loss in the original primary test）**。在有正密度的逐次辅助素数族上，旧层三的 Eisenstein 局部化只用固定 $T_{11},T_{17}$ 和三个 $U=1$ 即切出原两维扭平面。加权素理想与两处惯性交换子使三处 Frobenius 检出余下的交叉项，同时保留通常主部全长极值。[完整证明](results/R2949-two-fixed-inert-operators-suffice-at-level-three-times-two-moving-primes-with-no-loss-in-the-original-primary-test.md)。
+
 - **R2948（A primitive horizontal toric pair has unit tame normalization and an exact product of reciprocal auxiliary primes）**。非标量辅助素数的比值塔上，原始水平环面周期和对偶的乘积给出孤立的真中心值、伴随值与辅助素数倒数的精确标度，驯归一为单位。[完整证明](results/R2948-a-primitive-horizontal-toric-pair-has-unit-tame-normalization-and-an-exact-product-of-reciprocal-auxiliary-primes.md)。
 
 - **R2947（Exact Hasse poles of the genuine angular weight-one forms on one fixed old modular curve）**。在导子素数自身的特征下，全体奇角权形式嵌入固定旧模曲线的亚纯权一空间，给出在超奇异除子上精确的 Hasse 极阶过滤及原整数读数的约化。[完整证明](results/R2947-exact-hasse-poles-of-the-genuine-angular-weight-one-forms-on-one-fixed-old-modular-curve.md)。
