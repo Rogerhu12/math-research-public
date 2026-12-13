@@ -402,3 +402,5 @@
 - 2026-12-13 12:07:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 [四行相位 Newton 定理](results/R940-a-phase-Newton-theorem-for-four-moving-rows-of-different-polar-orders.md) 变动四列具文中闭带余界即收敛；取 a=43P/6 分权，四块余阶1/3、1/6、1/4、1/12，解调保高低范，非零输入修正O(d^19/12)。续核真伴应力。
 
 - 2026-12-13 12:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 B [两张真折盘单对标迫材>3.23](results/R940-a-convex-thick-carrier-with-two-bending-disks-whose-marks-alone-move-over-three-diametric-tenths.md)。平行反置半径3.64与2.52，得真光滑凸闭球，初径<9.965、管>1，任晚邻有像正。相同硬摆位若求共g，即使任不凸接合，初同侧外延测地令内距<2.325、末弦>7.04，故误差>80%。 凸载体和任补的必要长度分别计价。续错轴外返。
+
+- 2026-12-13 12:10:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 [精确变像闭球](results/R940-an-exact-image-changing-continuous-isometric-motion-of-one-thick-Airy-sphere.md) 固定小 e,d≠0，全时真C²闭嵌同g，任s<t材>.52|e|(t−s)，像≥c|d|(t−s)，D<4.4、reach≥.53。四项全消，非零d固定解收敛。尚欠.3D宏幅与相应数值生成。
