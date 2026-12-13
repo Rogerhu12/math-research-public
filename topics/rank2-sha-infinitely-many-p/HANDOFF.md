@@ -51,3 +51,7 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 ### R3298：The explicit definite quaternion order, all signed norm theta series and a 128-cusp test for the four inert native central values
 
 四惰标记给显式定正阶 $\mathcal O_K\oplus90\mathcal O_Kj$ 及六十四项有号范数 theta。全新且原剩余投影系数的赋值是两侧通常长度和。某组两正两负投影模 $p$ 非零等价于原 $\Sha[p]=0$；在指定符号空间 Sturm 界缩小一百二十八倍。[完整证明](results/R3298-the-explicit-definite-quaternion-order-all-signed-norm-theta-series-and-a-128-cusp-test-for-the-four-inert-native-central-values.md)。
+
+### R3299：One unstabilized point on the original curve reads every strict Heegner digit at a full-order split Frobenius
+
+强分裂射线上选满阶 Frobenius 后，原曲线单个图顶点的固定旧投影读出严格 Heegner 特化的每一位，不需另对野层标记求和。[完整证明](results/R3299-one-unstabilized-point-on-the-original-curve-reads-every-strict-heegner-digit-at-a-full-order-split-frobenius.md)。
