@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3163（Normalizing the actual rank-zero block costs no primary order and the original Selmer dual is integrally free over the integers）**。强射线秩零块正规化不损失通常主部阶，反圆分对偶 $X$ 在 $\mathbf Z_p$ 上自由秩为逆支 Katz 次数 $d$。在 $p^a\ge d$ 的指定层真块主部为 $(\mathbf Z/p^m)^d$。[完整证明](results/R3163-normalizing-the-actual-rank-zero-block-costs-no-primary-order-and-the-original-selmer-dual-is-integrally-free-over-the-integers.md)。
+
 - **R3162（Honest simultaneous point norms from the product of the ordinary wild towers and complete local surjectivity at short inert primes over one fixed old field）**。固定阿贝尔旧域上的任意多个独立 CM 点差，是几乎所有分裂素数的野塔复合域内每个有限子域的真整范数。几乎所有研究素均有许多短惰素令旧域起每层局部点满。共同范数再迹到 $K$ 为挠。[完整证明](results/R3162-honest-simultaneous-point-norms-from-the-product-of-the-ordinary-wild-towers-and-complete-local-surjectivity-at-short-inert-primes-over-one-fixed-old-field.md)。
 
 - **R3161（A nonzero first derivative reading of the original primary obstruction over the Eisenstein integers）**。用 $J=-x/y$ 和单侧一阶导的相关表 $W_a=(b/\pi)\sum_{T\ne0}J(T)\partial G(aT)\in\mathcal O_K$。标号 $\omega$ 读数非零且赋值恰 $v_\pi C_p(p)$，下界为二加通常余秩。无偏取整与格点界给每 $m$ 一个非零旧域整数，模 $\pi^m$ 保读数，大小 $\ll p^{1+m/2}\log^{3/2}p$。用 $m=4$ 已足，仍须在无穷多处分辨整除。[完整证明](results/R3161-a-nonzero-first-derivative-reading-of-the-original-primary-obstruction-over-the-eisenstein-integers.md)。
