@@ -500,3 +500,5 @@
 - 2026-12-13 13:27:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 [分步的极应力检验与首轮极盘初形](notes/2026-12-13-1327-analytic-poles-mean-controls-and-whole-sphere-seeds.md)转笔记。继续求满足标幅及二型界的完整大球。
 
 - 2026-12-13 13:29:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 [正腰整负环线性解](results/R940-a-full-negative-belt-between-two-independent-positive-ends.md) 两抛物口各接正带，每频含两相位，异侧系数无需小，均值和半盘边界指标零。续材料角和实球。
+
+- 2026-12-13 13:31:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整负环单一移位](results/R940-a-single-shift-and-a-single-optical-row-between-two-simple-turns.md) 两相位算术移位相同，旋转参考V=−Schwarzian/2；两抛物口只需一光程均值。续正腰闭合。
