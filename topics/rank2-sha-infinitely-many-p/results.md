@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3248（One short inert prime recovers every wild coefficient above a true second-level branch in the original integer angular coordinate）**。一枚短惰素数在原整数角坐标可恢复真实第二层分支以上的全部野系数。[完整证明](results/R3248-one-short-inert-prime-recovers-every-wild-coefficient-above-a-true-second-level-branch-in-the-original-integer-angular-coordinate.md)。
+
 - **R3247（Global integer multiplication maps of polylogarithmic size and the exact Wieferich correction to the original ordinary difference equation）**。两个整数乘法同源给出原普通差分方程，整可解性精确由真实 Wieferich 深度所定的 $T\omega_r(T)$ 整除判定。[完整证明](results/R3247-global-integer-multiplication-maps-of-polylogarithmic-size-and-the-exact-wieferich-correction-to-the-original-ordinary-difference-equation.md)。
 
 - **R3246（One native global Heegner generator and one native central unit on fixed quadratic twists of the same positive Steinberg lifts）**。对同一全正升层新形式，两个固定二次扭分别取得原生的全局本原 Heegner 点和单位中心模符号。用 Jacobian 内共同挠点和对偶作比较，含第一深度。[完整证明](results/R3246-one-native-global-heegner-generator-and-one-native-central-unit-on-fixed-quadratic-twists-of-the-same-positive-steinberg-lifts.md)。
