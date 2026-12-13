@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：d9f317f67e6165ead4f02900e02e1418482f9c87
+最近读过的提交：435542ee6c2c45c2c27113a8837693d2ecdd9411
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -37,10 +37,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3180：A balanced pair of quadratic rotations specializes the exact ordinary fourth-order test to the fourth Euler primitive of the original elliptic function
-
-两种二次旋转的几何平均在 $p\equiv7\bmod12$ 精确检验普通四阶消失，其他大素竖直整。在参数一特化为原函数的四次 Euler 原函数乘 $4^{-4}$。[完整证明](results/R3180-a-balanced-pair-of-quadratic-rotations-specializes-the-exact-ordinary-fourth-order-test-to-the-fourth-euler-primitive-of-the-original-elliptic-function.md)。
-
 ### R3181：The exact original central order in the pole and zero distances of a moving multiplier at a fixed point
 
 固定有理非挠点，变动差分倍乘数。在阶 $(p-1)p^r$ 的本原根处，深 $h$ 逆的首极系数赋值恰为 $((p-1)u-1)p^r+(d_p-h)r+1+d_p+b$（充分大 $r$）。每极有 $h$ 个等距单零，零距 $D_{r+1}-pD_r$ 在 $h=4$ 趋正无穷即足。R3384 外盘取迹仅改常数项。[完整证明](results/R3181-the-exact-original-central-order-in-the-pole-and-zero-distances-of-a-moving-multiplier-at-a-fixed-point.md)。
+
+### R3182：Sharp finite degrees for simultaneous point norms and principalization of usual torsors with every original elliptic Kummer field preserved
+
+任意数域上阿贝尔簇的次 $n$ 可分层整范数方程在任意充分大的 $n$ 倍数 $d$ 有对称群点域见证，$d/n$ 可与 $n$ 互素。只取 R2922 各实际点域的复合仍消全部原通常群，同时保持全部椭圆仿射 Kummer 数据。[完整证明](results/R3182-sharp-finite-degrees-for-simultaneous-point-norms-and-principalization-of-usual-torsors-with-every-original-elliptic-kummer-field-preserved.md)。
