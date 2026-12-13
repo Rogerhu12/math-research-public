@@ -239,3 +239,31 @@ The run gives $q=1.06629212012$, pole height 1.83978846. The three break centers
 | 10 | 0.0249436 | 0.0882377 | 62.1585 | 554.6030 |
 
 Position-0.npz SHA-256 1c97b6a48945f0385c120bfad8959bd12e9ce1ef4ef6784d00d77ab0215fc96a misses the metric threshold even at the first step. Position-9.npz SHA-256 670ae162274096dec3e8413337f486c3c624e27c92b0a4968936d2d6636f6ec0 gives the largest reported axis gain but loses the focal margin. The fit did not include an exact infinitesimal mode in the physical basis, and the meridian knots do not track the short transition regions. Thus the observed early cost is not a lower bound on the fixed-metric problem.
+
+## Releasing the metric and then retaining the exact infinitesimal column
+
+**Numerical evidence.** Use the same smoothed four blocks and normalization as above.
+
+First release the rotational target in the [four-block solver](https://github.com/Rogerhu12/math-research-public/blob/fa37c80096f934c36ab8ca58858d0f36b1b1bdb7/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/fa37c80096f934c36ab8ca58858d0f36b1b1bdb7/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49127611650, archive 16682356327 SHA-256 55685e3b93d894547f7e65159c5dfad6ed6e08e7d0e32d48ab18cf9153ae7e2f. The new metric on the evaluation grid is obtained from angular averages on the fitting lines as in the direct fits. Field 0 gives marked .006454 with focal .10181 and peak 85.92 ppm. Field 3 gives .039237 with focal .10017 and peak 493.02 ppm. Field 10 (4f479db4f81716b505204014ee3cbcf867d32fadfccd4c7bf1256b67ab54f9ad for position-10.npz) reaches .167175 but the focal ratio falls to .09269 and peak rises to 3624.6 ppm. This release does not compete with the single-belt static fit.
+
+Next return to the original frozen metric and add one global analytic-form column to the position basis in the [exact tangent calculation](https://github.com/Rogerhu12/math-research-public/blob/af00fbaa284c3879ead89a271b202dc34e7dba96/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/af00fbaa284c3879ead89a271b202dc34e7dba96/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49128359563, archive 16682276856 SHA-256 89dea87d3119760ccceaf7e431f3fe85485f0f5b3a33797612e5fd124637ea40. Here $X=(e_r/f,z)$, $z'=1/f^2$, $f''=B f$ in the block variable, $F''=4BF$ with the even normalization and the decaying tail of the previous entry. Put
+$$
+ a=F/(3f),\qquad c=f'a-F'/12,\qquad
+ U=a\cos(2\theta)e_r-(a/2)\sin(2\theta)e_\theta +c\cos(2\theta)e_3 .
+$$
+Then $c'=f'a'$ and $c=f'a-(fa)'/4$. Substitution in the three first-form variations gives zero exactly. The waist difference derivative is $2/3$. The largest of the three contractions tested on the two grids is $2.23\cdot10^{-16}$ or less. This places the solver on a first-order branch without requiring the splines to resolve its rapid meridian changes.
+
+The following physical fields include all fitted corrections. Both errors are in ppm on 67332 sites, with the unchanged reference.
+
+| field | coefficient of $U$ | marked | focal ratio | RMS | peak |
+|---|---|---|---|---|---|
+| 0 | 0.00222156 | 0.000402507 | 0.107757 | 0.0021501 | 0.014159 |
+| 1 | 0.00551885 | 0.000999975 | 0.107456 | 0.013271 | 0.087406 |
+| 2 | 0.0110352 | 0.00199990 | 0.106956 | 0.053077 | 0.34982 |
+| 3 | 0.0220507 | 0.00399948 | 0.105968 | 0.21224 | 1.4020 |
+| 4 | 0.0439480 | 0.00799689 | 0.104043 | 0.84787 | 5.6456 |
+| 5 | 0.0761911 | 0.0139861 | 0.101280 | 2.5883 | 17.523 |
+| 6 | 0.110143 | 0.0205549 | 0.100275 | 13.283 | 115.72 |
+| 9 | 0.159939 | 0.0350683 | 0.0997407 | 159.91 | 858.57 |
+
+Position-2.npz SHA-256 51b69ce993d4be9e3fbfe2180e5871a7b2fed207ed4696855f5e9f20c61a6e65, position-5.npz SHA-256 bd451c84ddcf7db4f8faf885b212847df1ae99f4326d42d04d6f15c551fa2ce1. The approximately quadratic growth at first is consistent with a missing accurate second order field on the short transitions. A direct sample of this static branch is still far from the required amplitude. Neither physical computation verifies continuous time or image change.
