@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3020：The exact order and number of generators of the local Heegner quotient algebra and a power lower bound for distinct units on inverse-separated empty components
-
-真点商所生局部整阶为 $\mathbf Z_p+\pi^b O$，最少需 $b$ 个生成元。四个固定 Hecke 指数之一在双向分离的四空槽上有 $\gg(n\log\log q/\log q)^{4/7}$ 个不同单位。[完整证明](results/R3020-the-exact-order-and-number-of-generators-of-the-local-heegner-quotient-algebra-and-a-power-lower-bound-for-distinct-units-on-inverse-separated-empty-components.md)。
-
 ### R3021：A single top tame orbit gives the exact relative Heegner logarithm test at linear height in the depth
 
 只用顶层一个野标号上的驯轨道，保留所有低导子项。两条全局点的真对数轨道相对商长恰为 $\min(b,t_p)$。每个旧标记只需一个点坐标，固定研究素数时典范高度为 $O_p(1+b\log p)$。[完整证明](results/R3021-a-single-top-tame-orbit-gives-the-exact-relative-heegner-logarithm-test-at-linear-height-in-the-depth.md)。
+
+### R3022：A saturated lattice of all full-level isogeny maps and detection of every affine weight on the actual CM frames
+
+全级循环商到 $E_{225}$ 的几何同态在 $a_p^2\ne1\bmod p$ 时张成饱和自由格。在同一 CM 中心的全部框架间，任一本原仿射权的两次点读数之差可取满阶。近标记有精确第七槽。[完整证明](results/R3022-a-saturated-lattice-of-all-full-level-isogeny-maps-and-detection-of-every-affine-weight-on-the-actual-cm-frames.md)。
