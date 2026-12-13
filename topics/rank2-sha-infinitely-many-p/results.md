@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3322（The integral functional equation on the two-sided primitive ray quotient, its full reciprocal coefficient rectangle and the one-sided origins of the pure jets）**。完整双满射线商有整的互反函数方程，模 p 整个系数矩形逐项互反。完全分裂处两条主方向二次项互为负，纯轴由另一端的 Euler 因子及单侧原值给出。[完整证明](results/R3322-the-integral-functional-equation-on-the-two-sided-primitive-ray-quotient-its-full-reciprocal-coefficient-rectangle-and-the-one-sided-origins-of-the-pure-jets.md)。
+
 - **R3321（All partially singular split conductors and the exact rational distribution of the unrestricted second modular symbol）**。分裂辅助素数上不删 $q-1$ 的任何保留部分，求得二阶符号阶的精确有理分布。部分奇异时四阶行列式化为两独立随机阵与一条 Cartan 坐标组成的对称阵，对二元型分裂及各向异性两类分别算出全部深度。与惰性导子律一道覆盖所有良素导子。[完整证明](results/R3321-all-partially-singular-split-conductors-and-the-exact-rational-distribution-of-the-unrestricted-second-modular-symbol.md)。
 
 - **R3320（The full local division of the original Stickelberger point and the exact denominator digits left by the primitive torsion norm）**。原整点在研究位局部全可除，在全域的可除性仍是真问题。原始扭点范数给余下的精确分母位。[完整证明](results/R3320-the-full-local-division-of-the-original-stickelberger-point-and-the-exact-denominator-digits-left-by-the-primitive-torsion-norm.md)。

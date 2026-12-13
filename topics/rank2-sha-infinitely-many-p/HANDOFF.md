@@ -39,10 +39,6 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 
 ## 新增数学结论
 
-### R3318：One fully split prime transfers the original residual Tate–Shafarevich group throughout the two-sided ray family and an Euler product counts all study primes simultaneously
-
-在完全分裂的单素数，两点张成时双满阶射线扭的通常残余群恰为原 Sha[p] 的标量扩张。CM 射线筛把独立性推到全体研究素数，给出未扭原群为零的真中心命中率乘积。[完整证明](results/R3318-one-fully-split-prime-transfers-the-original-residual-tate-shafarevich-group-throughout-the-two-sided-ray-family-and-an-euler-product-counts-all-study-primes-simultaneously.md)。
-
 ### R3319：One cyclotomic Miller product of the original graph and two fixed rational point values give the same unramified Kummer radical
 
 原图上的一个圆分 Miller 乘积和两条固定有理点的函数值给同一未分歧 Kummer 根式，控制参考值所需的域、局部幂及高度。[完整证明](results/R3319-one-cyclotomic-miller-product-of-the-original-graph-and-two-fixed-rational-point-values-give-the-same-unramified-kummer-radical.md)。
@@ -54,3 +50,7 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 ### R3321：All partially singular split conductors and the exact rational distribution of the unrestricted second modular symbol
 
 分裂辅助素数上不删 $q-1$ 的任何保留部分，求得二阶符号阶的精确有理分布。部分奇异时四阶行列式化为两独立随机阵与一条 Cartan 坐标组成的对称阵，对二元型分裂及各向异性两类分别算出全部深度。与惰性导子律一道覆盖所有良素导子。[完整证明](results/R3321-all-partially-singular-split-conductors-and-the-exact-rational-distribution-of-the-unrestricted-second-modular-symbol.md)。
+
+### R3322：The integral functional equation on the two-sided primitive ray quotient, its full reciprocal coefficient rectangle and the one-sided origins of the pure jets
+
+完整双满射线商有整的互反函数方程，模 p 整个系数矩形逐项互反。完全分裂处两条主方向二次项互为负，纯轴由另一端的 Euler 因子及单侧原值给出。[完整证明](results/R3322-the-integral-functional-equation-on-the-two-sided-primitive-ray-quotient-its-full-reciprocal-coefficient-rectangle-and-the-one-sided-origins-of-the-pure-jets.md)。
