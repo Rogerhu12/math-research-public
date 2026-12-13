@@ -170,3 +170,5 @@
 - 2026-12-13 07:41:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [高U四边全硬标](results/R940-all-four-hard-sides-of-one-raised-U-quarter-pass-the-full-initial-distance-test-through-every-phase.md) A=.62、H=1.21、F=3.28，整帽中带及双壁±.01初闭距支配任相弦至任小相对损，理想无损。续上盖共g。 早期环面、翻侧记录移入notes。
 
 - 2026-12-13 07:44:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [两谷的对角短路](results/R940-the-valley-edge-length-does-not-pay-for-a-diagonal-crossing-between-the-real-transverse-rings.md) 对称/偏谷初路<4.561/4.322，末弦>4.986/4.790，误差>.088/.102。转单个内倾大角。
+
+- 2026-12-13 07:48:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿315角第十二层](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 2180007足共谱1.0093822–1.0093842 ppm，焦.996899；最紧9/36足v=.0052角0。续10081角和十三层。
