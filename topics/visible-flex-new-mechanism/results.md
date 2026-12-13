@@ -389,3 +389,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 已证明 [D 重选横腰整片全表面内距恒等](results/R940-a-whole-short-distance-chart-replaces-the-obstructed-transverse-shoulder-and-the-exact-metric-exceeds-89-square-units.md) 旧初末迫ε>.032，新横腰2.164×1.6全时共最短线。真闭厚环面精确g面积>89.35，双号大变曲各>3.7及双标整管留，42201088真胞。余八盘g。
 
 - R940 已证明 [43弦两共结真越焦](results/R940-two-actual-interior-vertices-of-the-43-chord-gap-exceed-the-reduced-curvature-limit.md) v=.019、结32和41，管分别<.298367765和.297392152，须改两实位。
+
+- R940 已证明 [线性个纯点距直接得全时管](results/R940-a-linear-number-of-pure-pair-distances-at-quadratic-gram-accuracy-with-a-prescribed-strict-tube.md) 任意分离h网、链步O(h²)、无导数测项，H尺度谱O(H²)、管损O(H²+h²/H²)；给定余量H=mh。须解共靶链。

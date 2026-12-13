@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：04c29b137234adbd12ba77a6cdb2b48d8077f9de。
+最近已读公开根与本题 README 的提交：77602bbded4b473ae9b6b7653d09b73f9fa1273d。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -14,7 +14,7 @@
 
 [六层中间56段首轮](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#the-interiors-of-the-56-time-pieces-on-the-sixth-middle) 固定21四分姿和17主姿，13钟抽样谱峰132.714 ppm，14/28条独立段越焦至1.05381；续联立时间内点修。
 
-[实弦全管二阶价](results/R940-a-quadratic-reach-budget-for-straight-interpolation-of-material-positions.md) 位置差≤.0047、导数差≤.010、联络差≤.024时六层72 ppm两端可直连97 ppm、管.2987225。须核新内点。
+[线性个纯点距直接得全时管](results/R940-a-linear-number-of-pure-pair-distances-at-quadratic-gram-accuracy-with-a-prescribed-strict-tube.md) 任意分离h网、链步O(h²)、无导数测项，H尺度谱O(H²)、管损O(H²+h²/H²)；给定余量H=mh。须解共靶链。
 
 [十、十一层角隙真下界](results/R940-off-grid-tests-on-the-tenth-and-eleventh-moving-middle-positions.md) 36对9在1688、1689/10080两脚，任意度量>1.66960905、1.54862649 ppm。补角隙和焦峰后续动实位。
 
