@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3124（A single prime-square Fourier coefficient in the opposite degree-p ray field has the exact original Katz pole and logarithmic height）**。对侧次数 $p$ 射线域中单个 $p^2$ 层 Fourier 系数 $s_i$ 高度 $\ll\log p$。在唯一对侧处 $\min(\operatorname{ord}(ps_i),p)=\min(\lambda+1,p)$，真极阶 $p-3$ 即给通常主部有限。[完整证明](results/R3124-a-single-prime-square-fourier-coefficient-in-the-opposite-degree-p-ray-field-has-the-exact-original-katz-pole-and-logarithmic-height.md)。
+
 - **R3123（A unit wild descent differential and an exact primitive-orbit norm for the ordinary point logarithms at every large depth）**。野阶 $p^h$ 的真 CM 点微分以单位下降；当 $\varphi(p^h)>\lambda_p$，真对数各有赋值 $\lambda_p/\varphi(p^h)$，本原轨道乘积赋值恰为原反圆分 Katz 次数的一半 $\lambda_p$。[完整证明](results/R3123-a-unit-wild-descent-differential-and-an-exact-primitive-orbit-norm-for-the-ordinary-point-logarithms-at-every-large-depth.md)。
 
 - **R3122（Bounded residual Selmer forces finite-layer stabilization in locally finite Galois extensions, and the normal closure of a point-stable field）**。处处局部次数有限的 Galois 扩张中若无 $p$ 挠且各有限正规层残余 Selmer 维数有界，则全通常 $p^\infty$-Selmer 在有限层稳定。强化 R2666 构造全实、逐处局部有限且有 Northcott 性质的可解极限正规闭包，389a1 每个大 $p$ 的残余 Selmer 即使取全群不变量仍无限维。[完整证明](results/R3122-bounded-residual-selmer-forces-finite-layer-stabilization-in-locally-finite-galois-extensions-and-the-normal-closure-of-a-point-stable-field.md)。

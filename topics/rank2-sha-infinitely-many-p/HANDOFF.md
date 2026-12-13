@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3120：Sharp linear height for the first anticyclotomic norm unit and quadratic height for its global Fermat quotient
-
-强旧射线上反圆分范数单位 $\epsilon_2$ 的对数高度恰 $\asymp p$，$V_2=\epsilon_2^p/\epsilon_1$ 与全局 Fermat 商 $(V_2-1)/p$ 均恰 $\asymp p^2$。[完整证明](results/R3120-sharp-linear-height-for-the-first-anticyclotomic-norm-unit-and-quadratic-height-for-its-global-fermat-quotient.md)。
-
 ### R3121：Exactly p plus twelve embeddable prime-degree fields or at least a cubic number at every large ordinary prime
 
 每个大分裂 $p$ 数能嵌入任意高层的 $p$ 次域。高层闭包亚阿贝尔，旧处分歧有固定限制，单侧极大不分歧底上为一根式代数且最小因子次数无界。总数在原通常主部有限时恰 $p+12$，否则至少 $p^3+p^2+p+12$。不要求局部本原。[完整证明](results/R3121-exactly-p-plus-twelve-embeddable-prime-degree-fields-or-at-least-a-cubic-number-at-every-large-ordinary-prime.md)。
@@ -47,3 +43,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3123：A unit wild descent differential and an exact primitive-orbit norm for the ordinary point logarithms at every large depth
 
 野阶 $p^h$ 的真 CM 点微分以单位下降；当 $\varphi(p^h)>\lambda_p$，真对数各有赋值 $\lambda_p/\varphi(p^h)$，本原轨道乘积赋值恰为原反圆分 Katz 次数的一半 $\lambda_p$。[完整证明](results/R3123-a-unit-wild-descent-differential-and-an-exact-primitive-orbit-norm-for-the-ordinary-point-logarithms-at-every-large-depth.md)。
+
+### R3124：A single prime-square Fourier coefficient in the opposite degree-p ray field has the exact original Katz pole and logarithmic height
+
+对侧次数 $p$ 射线域中单个 $p^2$ 层 Fourier 系数 $s_i$ 高度 $\ll\log p$。在唯一对侧处 $\min(\operatorname{ord}(ps_i),p)=\min(\lambda+1,p)$，真极阶 $p-3$ 即给通常主部有限。[完整证明](results/R3124-a-single-prime-square-fourier-coefficient-in-the-opposite-degree-p-ray-field-has-the-exact-original-katz-pole-and-logarithmic-height.md)。
