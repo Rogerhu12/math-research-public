@@ -375,3 +375,5 @@
 - R940 已证明 [缓弯长台整环](results/R940-a-thick-return-with-a-longer-gentle-bend-and-four-rigid-noncircular-crossings.md) 宽−.028至.012，主率<1.812边率<1.802，闭环面初径<2.699、管>.270、材>.824、像正。整负腰和四经环同g，续整时硬标与四盘。
 
 - R940 已证明 [五环全时全弦](results/R940-all-short-chord-comparisons-on-the-five-full-registered-annuli-of-the-gentle-return.md) 正宽负腰和四条完整刚经带任两标任两时，若d≤.54则另弦≤.54 asin(d/.54)。含双向、换轴和过渡。续法向加强与四盘。
+
+- 已证明 [过半幅再改初盘](results/R940-an-end-normal-obstruction-and-a-different-half-diameter-equator-passing-it-on-all-pairs.md) 原.518终最外标连法向迫>28000 ppm。换总角2.02→.9等，D₀<9.972材>5.012像>3.044管>1，整.10带全弦及全部两端横向法价过，最外对多>.14。续全向与高标。

@@ -286,3 +286,5 @@
 - 2026-12-13 10:07:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[56短段密角](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 七层同中面，799552足、段37时，峰85.96184 ppm，焦仍两段交换对超，9→11第二段1/18为1.00219251。续加早段时刻。
 
 - 2026-12-13 10:10:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 [五环全时全弦](results/R940-all-short-chord-comparisons-on-the-five-full-registered-annuli-of-the-gentle-return.md) 正宽负腰和四条完整刚经带任两标任两时，若d≤.54则另弦≤.54 asin(d/.54)。含双向、换轴和过渡。续法向加强与四盘。
+
+- 2026-12-13 10:12:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [过半幅再改初盘](results/R940-an-end-normal-obstruction-and-a-different-half-diameter-equator-passing-it-on-all-pairs.md) 原.518终最外标连法向迫>28000 ppm。换总角2.02→.9等，D₀<9.972材>5.012像>3.044管>1，整.10带全弦及全部两端横向法价过，最外对多>.14。续全向与高标。
