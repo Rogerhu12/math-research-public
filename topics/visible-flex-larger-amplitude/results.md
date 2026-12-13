@@ -61,3 +61,5 @@
 - [R3546](results/R3546-nineteen-over-forty-eight-on-the-closer-sphere.md) R3526 初面自有理层起再过 19/48，五姿及邻域，直弦 <.035511 ppb，十次真降不变。
 
 - [R3550](results/R3550-first-prescribed-position-on-the-closer-sphere.md) R3526 初面全列加过 .015225383132953851，十一层均五姿，自有理层起六姿，十次真降不变。
+
+- [R3554](results/R3554-one-missed-stretching-direction-on-the-revised-sphere.md) R3526 初面 133/256 的单增量双网漏峰，整球 .01000065<E<1/99.5 ppb，须改肩格 853 的一喷。
