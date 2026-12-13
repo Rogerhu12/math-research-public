@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: c620186abeb47e96c1cfd46802bf23457dda02c9
+Latest README comparison: 324f53bc515600639d90cbccfa8f4bcb8f4ee0d4
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/c8c15483ff608638a69a59e4fa9f28067276ce92/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -85,3 +85,5 @@ Latest README comparison: c620186abeb47e96c1cfd46802bf23457dda02c9
 [W4 相邻两钟](notes/2026-12-13-W4-octic-between-the-first-two-knots.md) 七个内部钟不约束腰宽的逐姿拟合在交错点从约 84 升至 699.61 ppb。
 
 [R3172](results/R3172-polynomial-gradient-semidefinite-prices.md) 393 钟真实移动弦容许变梯度，用 $n+1$ 个标量层的矩阵检验，成对高度误差至多 $25/n^2$ 纳单位。
+
+[R3176](results/R3176-two-sided-time-approximation.md) 给出 393 钟有限切向字典的整球整时上下界，时间差为显式 $O(1/N)$，不依赖极小标签间距。

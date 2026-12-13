@@ -37,3 +37,5 @@
 - [R3168](results/R3168-dense-radial-knots.md) 197 和 393 钟在固定快速衰减预算下容许稠密径向断点，得统一正下降率，尚无数值速率。
 
 - [R3172](results/R3172-polynomial-gradient-semidefinite-prices.md) 393 钟真实移动弦容许变梯度，用 $n+1$ 个标量层的矩阵检验，成对高度误差至多 $25/n^2$ 纳单位。
+
+- [R3176](results/R3176-two-sided-time-approximation.md) 给出 393 钟有限切向字典的整球整时上下界，时间差为显式 $O(1/N)$，不依赖极小标签间距。
