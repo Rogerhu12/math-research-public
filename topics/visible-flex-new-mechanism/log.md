@@ -300,3 +300,5 @@
 - 2026-12-13 15:44:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整径缩而腰差增](results/R940-increasing-the-absolute-and-normalized-waist-difference-while-decreasing-the-whole-diameter.md) 单负平腰球极点非最远或最远孤立时可精确a+t、b−t并严格线性减整径，允许连续最远集。续非孤立极点。
 
 - 2026-12-13 15:47 UTC. Global route. Two off-axis physical return holes exceed half the initial diameter with exact endpoint metrics and matched complete signed Gauss-direction distributions. The actual adjoining flat areas distinguish the two elliptic annuli. [Proof and generator](results/R940-two-nonrotational-thick-endpoints-match-all-three-signed-gauss-direction-measures-and-exceed-half-the-initial-diameter.md).
+
+- 2026-12-13 15:49:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任阶实物坐标](results/R940-explicit-inhomogeneous-position-equations-through-every-fixed-order-on-the-closed-resonant-sphere.md) 每个共振频一条闭合积分，非共振和均值直解，极端至多对数即平滑。续三段变密和二阶实幅。
