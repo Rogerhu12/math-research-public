@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：1e487eef002e6a4a5fbe54cfe68d44c6f6e896de
+最近读过的提交：3820b7f2a8994353949117c74ff57eab4a030c34
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -39,10 +39,6 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 
 ## 新增数学结论
 
-### R3317：An exact law for the untrimmed tame symbol at inert conductors and an identity between its densities and those at fully split conductors
-
-改在惰性素导子上取 $J_q$ 为原二阶符号模保留的 $q-1$ 部分的阶。$p^k\mid J_q$ 的精确条件密度为 $(1+p^{-2})(1-p^{-5})^{-1}p^{-t_p-k}$，有限多处独立；去掉每个素数首层后有全变差极限，其支撑恰为有限整个主部素数生成的乘法幺半群。与分裂导子的真密度成显式平方关系。[完整证明](results/R3317-an-exact-law-for-the-untrimmed-tame-symbol-at-inert-conductors-and-an-identity-between-its-densities-and-those-at-fully-split-conductors.md)。
-
 ### R3318：One fully split prime transfers the original residual Tate–Shafarevich group throughout the two-sided ray family and an Euler product counts all study primes simultaneously
 
 在完全分裂的单素数，两点张成时双满阶射线扭的通常残余群恰为原 Sha[p] 的标量扩张。CM 射线筛把独立性推到全体研究素数，给出未扭原群为零的真中心命中率乘积。[完整证明](results/R3318-one-fully-split-prime-transfers-the-original-residual-tate-shafarevich-group-throughout-the-two-sided-ray-family-and-an-euler-product-counts-all-study-primes-simultaneously.md)。
@@ -54,3 +50,7 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 ### R3320：The full local division of the original Stickelberger point and the exact denominator digits left by the primitive torsion norm
 
 原整点在研究位局部全可除，在全域的可除性仍是真问题。原始扭点范数给余下的精确分母位。[完整证明](results/R3320-the-full-local-division-of-the-original-stickelberger-point-and-the-exact-denominator-digits-left-by-the-primitive-torsion-norm.md)。
+
+### R3321：All partially singular split conductors and the exact rational distribution of the unrestricted second modular symbol
+
+分裂辅助素数上不删 $q-1$ 的任何保留部分，求得二阶符号阶的精确有理分布。部分奇异时四阶行列式化为两独立随机阵与一条 Cartan 坐标组成的对称阵，对二元型分裂及各向异性两类分别算出全部深度。与惰性导子律一道覆盖所有良素导子。[完整证明](results/R3321-all-partially-singular-split-conductors-and-the-exact-rational-distribution-of-the-unrestricted-second-modular-symbol.md)。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3321（All partially singular split conductors and the exact rational distribution of the unrestricted second modular symbol）**。分裂辅助素数上不删 $q-1$ 的任何保留部分，求得二阶符号阶的精确有理分布。部分奇异时四阶行列式化为两独立随机阵与一条 Cartan 坐标组成的对称阵，对二元型分裂及各向异性两类分别算出全部深度。与惰性导子律一道覆盖所有良素导子。[完整证明](results/R3321-all-partially-singular-split-conductors-and-the-exact-rational-distribution-of-the-unrestricted-second-modular-symbol.md)。
+
 - **R3320（The full local division of the original Stickelberger point and the exact denominator digits left by the primitive torsion norm）**。原整点在研究位局部全可除，在全域的可除性仍是真问题。原始扭点范数给余下的精确分母位。[完整证明](results/R3320-the-full-local-division-of-the-original-stickelberger-point-and-the-exact-denominator-digits-left-by-the-primitive-torsion-norm.md)。
 
 - **R3319（One cyclotomic Miller product of the original graph and two fixed rational point values give the same unramified Kummer radical）**。原图上的一个圆分 Miller 乘积和两条固定有理点的函数值给同一未分歧 Kummer 根式，控制参考值所需的域、局部幂及高度。[完整证明](results/R3319-one-cyclotomic-miller-product-of-the-original-graph-and-two-fixed-rational-point-values-give-the-same-unramified-kummer-radical.md)。
