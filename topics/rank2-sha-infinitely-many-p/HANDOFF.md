@@ -49,3 +49,7 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 ### R3267：The exact anticyclotomic field of the original logarithm tensors and integral descent of points by one diagonal involution
 
 确定原两套对数张量的精确反圆分域，并用一次对角对合整下降真点。[完整证明](results/R3267-the-exact-anticyclotomic-field-of-the-original-logarithm-tensors-and-integral-descent-of-points-by-one-diagonal-involution.md)。
+
+### R3268：Two independent strict rows and lossless ordinary specialization of every descending point at the same split auxiliary prime
+
+一枚真分裂辅助素数可同时实现任给的两条独立严格评价，并无损特化每个下降点。[完整证明](results/R3268-two-independent-strict-rows-and-lossless-ordinary-specialization-of-every-descending-point-at-the-same-split-auxiliary-prime.md)。
