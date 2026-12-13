@@ -41,24 +41,26 @@ def eliminate(x,n,odd,tail=False):
     if x>n:return (2*n-x,(-1)**(1-odd))
     return (x,1)
 def operators(knots,waves,center):
+    # X(-s,t)=Y(s,pi/2-t), Y(-s,t)=X(s,pi/2-t), Z(-s,t)=-Z(s,pi/2-t)
     h=len(knots)-1;m=waves
     index={};traces=[]
     for axis in range(3):
         r=[];c=[];w=[]
         for i in range(-2,h+3):
-            v=eliminate(i,h,axis==2,True)
-            if v is None:continue
+            if i>=h:continue
             for j in range(-2,m+3):
                 if axis==2:
                     f=(abs(j) if j<=m else 2*m-j,1)
                 else:f=eliminate(j,m,axis==1)
                 if f is None:continue
-                k=f[0];a=axis
-                if center:
-                    if axis==1:a=0;k=m-k
-                    if axis==2:k=min(k,m-k)
-                col=index.setdefault((v[0],a,k),len(index))
-                c.append(col);r.append((i+2)*(m+5)+j+2);w.append(v[1]*f[1])
+                k,t=f;a=axis
+                if i<0 or i==0 and (a==1 or a==2 and 2*k>m):
+                    if a<2:a=1-a
+                    else:t=-t
+                    k=m-k
+                if i==0 and a==2 and 2*k==m:continue
+                col=index.setdefault((abs(i),a,k),len(index))
+                c.append(col);r.append((i+2)*(m+5)+j+2);w.append(t)
         traces.append((w,r,c))
     return [sp.csr_matrix((np.asarray(w,dtype=float),(r,c)),shape=((h+5)*(m+5),len(index))) for w,r,c in traces]
 def factor(H):
@@ -95,36 +97,64 @@ def polar_rows(N):
         out.append(np.stack(cols,axis=-1))
     return np.asarray(out)
 
-import subprocess,os,tempfile
+
+def revolution(tgrid,angles,cfg):
+    from scipy.integrate import solve_ivp
+    from scipy.optimize import brentq
+    sigma=cfg["sigma"]
+    T=cfg["T"]
+    a=(1.5*pi/np.sqrt(8.))**(2./3.)
+    def rhs(t,y):
+        A,B,Z,S=y
+        m=1.+2.*(t+a)
+        fp=sigma*(m*B-2.*A)
+        return [B,t*A,1./(sigma*A*A),np.hypot(1.,fp)/(sigma*A*A)]
+    g=solve_ivp(rhs,(-a,T),[1.,2.,0.,0.],rtol=2.e-13,atol=2.e-15,dense_output=True,method="DOP853",max_step=.013)
+    F,Ft,Zt,S0=g.sol(T)
+    m=1+2.*(T+a)
+    f,fp=F/m,sigma*(m*Ft-2*F)
+    q=sigma*m*m*np.sqrt(T)
+    aa=(f+fp/q)/2.;bb=(f-fp/q)/2.
+    def tail(y,v):
+        u=1.-y
+        return [np.hypot(u,q*(aa-bb*u*u))/(q*(aa+bb*u*u)**2)]
+    r=solve_ivp(tail,(0.,1.),[S0],rtol=2.e-13,atol=2.e-15,dense_output=True,method='DOP853',max_step=.01)
+    L=float(r.sol(1.)[0])
+    def value(target):
+        if target<=S0:
+            t=brentq(lambda p:g.sol(p)[3]-target,-a,T,xtol=1.e-15)
+            F,dF,Z,S=g.sol(t)
+            m=1.+2.*(t+a)
+            f=F/m;fp=sigma*(m*dF-2.*F);k=sigma**2*m**4*t
+        else:
+            y=brentq(lambda p:r.sol(p)[0]-target,0.,1.,xtol=1.e-15)
+            u=1.-y
+            f=aa/u+bb*u;fp=q*(aa/u-bb*u)
+            Z=Zt+(1.-u*u)/(2.*q*(aa+bb)*(aa+bb*u*u))
+            k=q*q
+        G=np.hypot(1.,fp)
+        curv=k*(f/G)**3
+        return [1./f,Z,-fp/G,1./G,-curv/G,-curv*fp/G]
+    rho,z,a1,b1,a2,b2=np.asarray([value(s) for s in L*tgrid]).T
+    A=np.array([np.cos(angles),np.sin(angles),np.zeros_like(angles)])[:,None,:]
+    B=np.array([-np.sin(angles),np.cos(angles),np.zeros_like(angles)])[:,None,:]
+    X=np.array([Y[None,:,None]*U for Y,U in zip([rho,a1,rho,a2,a1,-rho],[A,A,B,A,B,A])])
+    X[0,2]=z[:,None];X[1,2]=b1[:,None];X[3,2]=b2[:,None]
+    target=-a*(1.-cfg['station'])**2
+    return X,L,g.sol(target)[3]/L
 from types import SimpleNamespace
 from math import pi
 def prepare(cfg):
     m=cfg["m"];h=cfg["h"];sub=cfg["sub"]
-    f=lambda x:x+.21*np.arctan((x-.21)/.14)+.058*np.arctan(x/.074)
-    from scipy.optimize import brentq
-    knots=np.array([brentq(lambda x:f(x)-v,0.,1.) for v in np.linspace(f(0.),f(1.),h+1)])
+    global target_index
+    knots=np.linspace(0.,1.,h+1)
     grid=(knots[:-1,None]+np.outer(np.diff(knots),np.arange(sub)/sub)).ravel()
-    b=np.linspace(0.,pi/2,m+1)
-    aknots=b-.13*np.sin(2*b)-.076*np.sin(4*b)
-    angles=np.r_[(aknots[:-1,None]+np.outer(np.diff(aknots),np.arange(sub)/sub)).ravel(),pi/2]
-    # Make no external call. Read the two archived coordinate evaluators.
-    body="""
-    const fs=require("fs"),[a,b]=process.argv.slice(1),g=require(a),source=require(b);
-    const q=JSON.parse(fs.readFileSync(0,"utf8")),M=g.model(source[q.level]||{}),nr=q.x.length,nc=q.y.length;
-    let buf=new Float64Array(1+18*nr*nc);buf[0]=M.L;
-    let j=1;
-    for(let x of q.x)for(let y of q.y){
-       let v=M.at(x*M.L,y);
-       buf.set(v,j);j+=18;
-    }
-    fs.writeFileSync(1,new Uint8Array(buf.buffer));
-    """
-    data=dict(level=cfg["level"],x=grid.tolist(),y=angles.tolist())
-    res=subprocess.run(["node","-e",body]+[os.path.abspath(x) for x in cfg["source"]],input=json.dumps(data).encode(),stdout=subprocess.PIPE,check=True)
-    raw=np.frombuffer(res.stdout,dtype="<f8")
-    L=raw[0]
+    aknots=np.linspace(0.,pi/2,m+1)
+    angles=np.linspace(0.,pi/2,m*sub+1)
+    X,L,target=revolution(grid,angles,cfg)
+    target_index=int(round(target*h*cfg['sub']/keep))*keep
+    log("SEED",L=L,probe=float(grid[target_index]),sigma=cfg['sigma'],entry=target_index)
     shp=(len(grid),len(angles))
-    X=raw[1:].reshape(*shp,6,3).transpose(2,3,0,1).copy()
     N=SimpleNamespace(L=L,C=1.,radial=(1.-grid)[:,None],phi=angles,pairs=[(0,0),(1,0),(0,1),(2,0),(1,1),(0,2)])
     zjet=polar_rows(N)
     P=operators(knots,m,False)
@@ -151,7 +181,6 @@ def prepare(cfg):
             A=sp.hstack((K@P[d],sp.csr_matrix(C.reshape(-1,4))),format="csr")
             A.eliminate_zeros();M.append(A)
         maps.append(M)
-    assert np.max(abs(X[0,:,0,0]-np.array([1.223892,0,0])))<2.e-4
     return X,maps,knots,grid,angles,L
 
 def apply(M,x,S):
@@ -174,19 +203,24 @@ def build(F,R,goal,price,bias):
     radius=float(np.max(r))
     curv=float(max(hi.max(),-lo.min()))
     p,q=np.unravel_index(np.argmax(eig),eig.shape)
-    gap=X[0,0,0]-X[1,0,-1]
+    dz=X[2,target_index,0]-X[2,target_index,-1]
+    dr=X[0,target_index,0]-X[1,target_index,-1]
+    gap=np.hypot(dr,dz)
+    hp=X[0,target_index,0]*X[1,target_index,-1]
+    cp=X[2,target_index,0]*X[2,target_index,-1]
+    Ht=X[2,-1,0]
     ratio=.5*gap/radius
     H=np.maximum(hi*R-4.982,0.)
     G=np.maximum(-lo*R-4.982,0.)
     W=np.maximum(r-R,0.)
-    Z=np.maximum(.21*R-support,0.)
+    Z=np.maximum(.035*R-support,0.)
     # Separate linearized last two quantities from the current maximum.
     norm=lambda x:float(np.sum(x*x))
     eq=norm(errs*scales)+len(a[0])*(C0[0,0]-1.)**2
     gg=max(0.,goal*2*R-gap)
     wc,wr,wg,ws=price
     cost=eq+wc**2*(norm(H)+norm(G))+wr**2*norm(W)+wg**2*gg**2+ws**2*norm(Z)
-    data=dict(gap=float(gap),diameter=2.*radius,marked=float(ratio),curvature=curv,
+    data=dict(gap=float(gap),dr=dr,dz=dz,hm=hp,cm=cp,hp=Ht,diameter=2.*radius,marked=float(ratio),curvature=curv,
        reachlocal=.5/(curv*radius),support=float(support.min()),peak=float(eig.max()),
        arg=[int(p),int(q)],rms=float(np.sqrt(np.mean(eig**2))),rate=float(np.sqrt(np.mean(errs**2))),
        cost=float(cost),R=float(R),meridian=float(a[:,0].min()),waist=float(np.sqrt(C0[0,0])))
@@ -228,18 +262,24 @@ def normal(M,F,R,aux,goal,price,Reg,mu):
         Z=sp.hstack((k*T,sp.csr_matrix(k*np.broadcast_to(rs,(m,))[:,None]),sp.csr_matrix((m,2*h))),format="csr")
         Z.eliminate_zeros()
         constraints.append(Z);vals.append(k*np.broadcast_to(g,(m,)))
-    attach(M[0][1][w-1]-M[0][0][0],2*R*goal-gap,2*goal,wg)
+    i=target_index
+    f=i*w;g=f+w-1
+    dz=X[2,i,0]-X[2,i,-1]
+    dr=X[0,i,0]-X[1,i,-1]
+    if gap<1.e-8:co,si=.916,-.401208
+    else:co,si=dr/gap,dz/gap
+    attach(co*(M[0][1][g]-M[0][0][f])+si*(M[0][2][g]-M[0][2][f]),2*R*goal-gap,2*goal,wg)
     mask=r>R-.012
     if mask.any():
         L=sum(P[mask.ravel()].multiply(z[:,None]) for P,z in zip(M[0],X[:,mask]/r[mask]))
         attach(L,r[mask]-R,-1.,wr)
-    mask=support<.21*R+.05
+    mask=support<.035*R+.05
     if mask.any():
         I=dot(X,U);K=dot(X,V)
         uu=(c*I-b*K)/det;vv=(a*K-b*I)/det
         rows=[-N[:,mask],N[:,mask]*uu[mask],N[:,mask]*vv[mask]]
         L=sum(P[mask.ravel()].multiply(z[:,None]) for mats,T in zip(M,rows) for P,z in zip(mats,T))
-        attach(L,.21*R-support[mask],.21,ws)
+        attach(L,.035*R-support[mask],.035,ws)
     for sign,T in [(1,hi),(-1,lo)]:
         hit=sign*R*T>4.869
         if not hit.any():continue
@@ -274,9 +314,7 @@ def normal(M,F,R,aux,goal,price,Reg,mu):
     return d[:nm],d[nm],lift[:nm],lift[nm]
 
 def costing(grid,angles):
-    a=np.exp(-grid[:,None]/.021)
-    b=np.exp(-angles[None,:]/.132)
-    return 1.+2.5*a+1.75*b+2.5*a*b
+    return 1.+.25*np.sin(angles[None,:]*4)**2+0.*grid[:,None]
 
 def main():
     global keep,scales
@@ -297,7 +335,7 @@ def main():
         for z in range(nsteps):
             d,a=build(Y,R,goal,price,0)
             u,r,v,s=normal(M,Y,R,a,goal,price,P,mu)
-            order=max(1.,float(np.sqrt(np.max(dot(apply(M,u,shape)[0],apply(M,u,shape)[0])))/.05))
+            order=max(1.,float(np.sqrt(np.max(dot(apply(M,u,shape)[0],apply(M,u,shape)[0])))/.18))
             best=d["cost"];step=0.
             for t in [1.,.7,.49,.315,.187,.11,.06,.033,.018,.01,.005,.0025,.0012]:
                 t=t/order
@@ -306,7 +344,7 @@ def main():
                 rh=R+t*r+t*t*s
                 try:q=build(F,rh,goal,price,0)[0]
                 except ValueError:continue
-                if q["meridian"]<.52:continue
+                if q["meridian"]<.46:continue
                 if q["cost"]<best:
                     best=q["cost"];step=t;record=(trial,rh,F,q)
                     if best<.93*d["cost"]:break
