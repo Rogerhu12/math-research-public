@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。同一闭材料球、初面诱导度量和时间范围，空间 C² 嵌入连续运动。全程 reach≥.1D₀，扣除刚体的材料位移≥.2D₀，像变严格为正，整球整时 Gram 误差≤1 ppm。D₀ 是初始整像直径。唯一未达成的是第 5 条，固定输入的加密须一直降到求解容差 .01 ppb。
 
-Latest README comparison: 5d6d3ef7be06441e20eb3d0ffe7385900552e857
+Latest README comparison: 048df918bcbabf3e72a958832070b7e5cb095098
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -21,3 +21,5 @@ Latest README comparison: 5d6d3ef7be06441e20eb3d0ffe7385900552e857
 [R3595](results/R3595-extend-the-accurate-interval-to-the-preceding-clock.md) B 的达标弧扩至 [29/48,5/8]，标记半距降 >.0140477，局部真峰降 >.2082677 ppb。
 
 [R3474](results/R3474-material-flow-with-ambient-height-jets.md) 固定 B，联合材料流和法向高度一喷的凸条件若以 .0098 ppb 通过则全程达标。
+
+[R3510](results/R3510-a-local-height-test-in-the-induced-metric.md) R3474 的全点对条件可用动曲面上 |h|≤4、梯度≤290、Hess≤45750 的局部检验代替。
