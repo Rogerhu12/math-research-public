@@ -212,3 +212,7 @@
 - 2026-12-13 14:47:55 UTC Global route. Closed rotation averages give a sharp guided convex metric certificate on the original target, and a unit-constant spherical gradient repair for curvature of the spatial one-form. [Proof](results/R940-a-linear-rotation-matrix-certificate-on-the-original-fixed-target-with-a-sharp-spherical-curl-repair.md).
 
 - 2026-12-13 14:48:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 [极点任阶显现](results/R940-every-vanishing-order-of-a-regular-polar-stress-has-an-explicit-high-frequency-column.md) 消失阶2d必有限或内盘恒零，首分数项有限正和，高频阶μ^m m^{-10/3}不变；偶应力正消失阶时静态四行逐频满。续动相。
+
+- 2026-12-13 14:50:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[142段全时全材148 ppm](results/R940-a-complete-142-piece-closed-motion-at-148-ppm-with-marked-change-above-0-3000607.md) 真43线段换首隙重接28三次，另729108160叶过，D₀<2.98768、管≥.298773；末邻几乎处处材>.3000607D₀且像正。续新物和冻结精化。
+
+[整球双径函](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 15%母径角同调至采样.154928D、曲率半径.100366D、靶峰84.721 ppm；到.18465D时厚度失。续五次。
