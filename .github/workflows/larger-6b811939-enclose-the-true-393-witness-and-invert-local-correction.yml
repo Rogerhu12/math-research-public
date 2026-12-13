@@ -1,0 +1,253 @@
+name: Check the true exterior peak and the inverse on repeated displacements
+on:
+  push:
+    branches: [larger-6b811939-physical-1049]
+    paths: [.github/workflows/larger-6b811939-enclose-the-true-393-witness-and-invert-local-correction.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  polar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_CORETYPE: Haswell
+      OPENBLAS_NUM_THREADS: 2
+      OMP_NUM_THREADS: 2
+    steps:
+      - name: Pull main and read the governing README differences
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff --exit-code "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: new-fit-input
+          run-id: 48899753979
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: actual-secant-movie-3
+          run-id: 48946298906
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/seed
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: canonical-393-physical-position-movie
+          run-id: 48971977412
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/upper
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: native-393-closed-basis
+          run-id: 48976802459
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/compiled
+      - uses: actions/download-artifact@v4
+        with:
+          name: sharper-stitched-393
+          run-id: 49142145579
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/stitched
+      - uses: actions/download-artifact@v4
+        with:
+          name: enclosed-393-eighths
+          run-id: 49159240939
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/eighths
+      - name: Invert displacement constraints and recover active true directions
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/data"
+          python - <<'INVERT'
+          import math,json,hashlib
+          from fractions import Fraction as F
+          from itertools import combinations
+          from pathlib import Path
+          def data(name,h):
+              p=Path(name)
+              assert hashlib.sha256(p.read_bytes()).hexdigest()==h
+              return json.loads(p.read_text())
+          a=data('../eighths/fine-clock.json','b228a21de20e066028e9e413d3f0b2c125e0ae58ab0c8a8cc9ce8aa87ef5d920')
+          scale=data('../stitched/stitched-393.json','6142c63eb6a7995899e027d22f69666b4be9825c30bd3ebed0e8acbcdc5f4ec6')['exterior']['qnum']
+          def lo(v):return math.nextafter(float(v),-math.inf)
+          def hi(v):return math.nextafter(float(v),math.inf)
+          def cross(v,w):return [v[i-2]*w[i-1]-w[i-2]*v[i-1] for i in (0,1,2)]
+          def dot(v,w):return sum(x*y for x,y in zip(v,w,strict=True))
+          def sub(v,w):return [x-y for x,y in zip(v,w,strict=True)]
+          def size(v):return sum(map(abs,v))
+          def sqrt(v):
+              den=2**90
+              t=math.isqrt(int(v*den**2))
+              return F(t,den),F(t+1,den)
+          def bilinear(z,err):
+              # For every pair of Euclidean unit directions, bound max |u' (J_i-J_0) v| below.
+              bits=49
+              eps=F('2.45')*(max(err)+err[0]+F(1,2**bits))
+              R=[[round(q*2**bits) for q in sub(line,z[0])] for line in z[1:]]
+              def add(p,q):return [x+y for x,y in zip(p,q,strict=True)]
+              def mul(p,q):
+                  f=[0]*(len(p)+len(q)-1)
+                  for i,x in enumerate(p):
+                      for j,y in enumerate(q):f[i+j]+=x*y
+                  return f
+              def positive(p):
+                  # The exact Bernstein coefficients on [-1,1], scaled by n!.
+                  n=len(p)-1
+                  b=[sum(p[i]*2**j*(-1)**(i-j)*math.comb(i,j) for i in range(j,n+1)) for j in range(n+1)]
+                  t=[sum(math.comb(i,j)*b[j]*math.factorial(j)*math.factorial(n-j) for j in range(i+1)) for i in range(n+1)]
+                  def descend(c,k):
+                      if min(c)>0:return True
+                      if min(c[0],c[-1])<=0 or k<=0:return False
+                      a=[];b=[]
+                      for j in range(n+1):
+                          a.append(c[0]<<(n-j));b.append(c[-1]<<(n-j))
+                          c=[x+y for x,y in zip(c,c[1:])]
+                      return descend(a,k-1) and descend(b[::-1],k-1)
+                  return descend(t,22)
+              def check(k):
+                  for branch in (0,3):
+                      def gram(i,j):
+                          vals=[mul([a[i+branch],a[i+3-branch]],[a[j+branch],a[j+3-branch]]) for a in R]
+                          g=list(map(sum,zip(*vals)))
+                          if i==j:g[0]-=2*len(R)*2**(2*(bits-k))
+                          return g
+                      a,b,c,d,e,f=[gram(i,j) for i,j in ((0,0),(0,1),(0,2),(1,1),(1,2),(2,2))]
+                      m2=sub(mul(a,d),mul(b,b))
+                      m3=sub(add(mul(f,m2),[2*x for x in mul(mul(b,c),e)]),add(mul(a,mul(e,e)),mul(d,mul(c,c))))
+                      if not all(positive(g) for g in (a,m2,m3)):return False
+                  return True
+              for k in range(2,42):
+                  if check(k):return k,lo(F(1,2**k)-eps)
+              return None
+
+          def certificate(d):
+              labels=a['anchor']
+              v=list(map(F,d['v']))
+              h=list(map(F,d['weight']))
+              b=[list(map(F,y)) for y in d['basis']]
+              z=[];w=[];r=[];err=[];p=[];ne=[];u=[]
+              for k,g,e in zip(labels,b,d['errors'],strict=True):
+                  q=F(scale[k],2**55)
+                  assert abs(q)<F('6e-9')
+                  B=[(1+q/2)*x for x in g]
+                  E=F(e)*(1+abs(q))+max(map(abs,g))*q*q/6
+                  z.append(B);err.append(E)
+                  t=[v[0]*B[j]+v[1]*B[j+3] for j in range(3)]
+                  w.append(t);r.append(size(v)*E)
+                  p.append(dot(t,t));ne.append(2*size(t)*r[-1]+3*r[-1]**2)
+              den=p[0]-ne[0];top=p[0]+ne[0]
+              assert den>0 and size(h)>0
+              dw=[sub(x,w[0]) for x in w]
+              gain=10**9*(abs(dot(h,[c-p[0] for c in p]))-dot(map(abs,h),[c+ne[0] for c in ne]))/size(h)/top
+              left=F(0)
+              for x in zip(*dw):left+=dot(h,x)**2
+              loss=2*10**9*(sqrt(left)[1]+F('1.733')*dot(map(abs,h),[x+r[0] for x in r]))/size(h)/sqrt(den)[0]
+              C=max(abs(x-p[0])+y+ne[0] for x,y in zip(p,ne))*10**9/den
+              A=max(r)+r[0]
+              best=None
+              for i,j,k in combinations(range(1,len(labels)),3):
+                  x,y,t=dw[i],dw[j],dw[k]
+                  co=[cross(y,t),cross(t,x),cross(x,y)]
+                  det=abs(dot(co[0],x))
+                  norm=max(size(col) for col in zip(*co))
+                  if det<=3*A*norm:continue
+                  coef=F('1.733')*norm*sqrt(top)[1]/(2*(det-3*A*norm)*10**9)
+                  if best is None or coef<best[0]:best=coef,[labels[h] for h in (i,j,k)]
+              if not best:return None
+              U=best[0]
+              tau=F(1,100)
+              start=next((j for j in range(2,12) if gain>loss*(1+j)+tau*j*j),None)
+              stop=0
+              if start:
+                  stop=int(1/(tau*U))-4
+                  if not(stop>start and all(m-1>U*(C+tau*m*m) for m in (start,stop))):stop=0
+              return dict(gamma=bilinear(z,err),L=lo(gain),K=hi(loss),C=hi(C),U=hi(U),minimum=stop,triple=best[1],start=start)
+          out=[certificate(x) for x in a['copy']]
+          for i,p in enumerate(out):print('INVERSE_CONSTRAINT',i,p,flush=True)
+          f=Path('initial-repetition.json')
+          f.write_text(json.dumps(dict(records=out),allow_nan=False,separators=(',',':'))+'\n')
+          print('INVERSE_DONE',hashlib.sha256(f.read_bytes()).hexdigest())
+          INVERT
+          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cp ../compiled/native393.py native393.py
+          python - <<'CONTACT'
+          from pathlib import Path
+          import hashlib
+          p=Path('../eighths/refine.py')
+          r=p.read_text().rstrip()+'\n'
+          assert hashlib.sha256(r.encode()).hexdigest()=='2bf9c6ad9af7f686630a59e577c42141101aeb96e2711dceae6a499495336bf5'
+          r=r[:r.index('def choose():')]+r[r.index('def copy_check('):]
+          r=r.replace('import collect,hashlib','import hashlib')
+          r=r[:r.index('                gap,parts=derivatives(V,eta')]+r'''                kappa=norm3(corr)+errG+2.e-13
+                          assert np.max(kappa)<.65
+                          # Previously the threshold was not subtracted in the node comparison. Here it is restored.
+                          rel=top3(V)-threshold-eta-2.e-17
+                          lower=(threshold+np.minimum(rel/(1.+kappa),rel/(1.-kappa)))*1.e9-1.e-7
+                          scl=((1.-u)*qnum[it]+u*qnum[it+1])/K
+                          a=np.minimum(np.arange(33)//4,7)
+                          v=(u-u[a*4])/(u[a*4+4]-u[a*4])
+                          tiny=((1.-v)*fine[8*it+a]+v*fine[8*it+a+1])/K
+                          for case,q in enumerate([scl,tiny]):
+                              score=(1.+q[:,None,None])*lower+sig*1.e9*q[:,None,None]-1.e-7
+                              for j in range(33):
+                                  k,m=map(int,np.unravel_index(score[j].argmax(),score[j].shape))
+                                  w=[float(score[j,k,m]),disk,i,it,j,k,m,si,float(u[j]),float(rr[k].mid()),NR,float(lower[j,k,m])]
+                                  records[case].append(w)
+                                  if not case:
+                                      key=(it,j,si)
+                                      lo=w[-1]
+                                      if key not in levels or levels[key][-1]<lo:levels[key]=w
+
+          file=Path('../eighths/fine-clock.json')
+          assert sha(file)=='b228a21de20e066028e9e413d3f0b2c125e0ae58ab0c8a8cc9ce8aa87ef5d920'
+          data=json.loads(file.read_text())
+          fine=np.array(data['full']['qnum'],dtype=np.int64)
+          rows={}
+          for d,i,r,active in data['pressure']:
+              todo=[int(t) for t in active if int(t) in (187,188,189,190,191,174,175,203,205)]
+              if not todo:continue
+              rows[d,i]=dict(r=r,todo=[(t,0) for t in todo],old={},aim={t:(1.07,1.07) for t in todo})
+          records=[[],[]];levels={}
+          for d in (0,1):run(rows,d,0)
+          pairs=[]
+          for (it,j,si),w in levels.items():
+              if si:continue
+              b=levels[it,j,1]
+              assert max(abs(w[-1]),abs(b[-1]))<25
+              pairs.append([.5*(w[-1]+b[-1])-1.e-6,w,b])
+          for case,ww in enumerate(records):
+              print('CHECKED_LOWER',case,sorted(ww,reverse=True)[:5],flush=True)
+          print('CHECKED_TWO_SIGNS',sorted(pairs,reverse=True)[:3],flush=True)
+          f=Path('outside-samples.json')
+          f.write_text(json.dumps(dict(records=records,pairs=sorted(pairs,reverse=True)[:32]),separators=(',',':'),allow_nan=False)+'\n')
+          print('CHECKED_DONE',sha(f),flush=True)
+          '''
+          compile(r,'contact.py','exec')
+          Path('contact.py').write_text(r)
+          CONTACT
+          python -u contact.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: time-samples-and-inverse
+          path: |
+            ${{ runner.temp }}/data/outside-samples.json
+            ${{ runner.temp }}/data/contact.py
+            ${{ runner.temp }}/data/initial-repetition.json
