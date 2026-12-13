@@ -1,0 +1,378 @@
+name: Verify the full 393 Cartesian product band with affine normal and scalar factors
+on:
+  push:
+    branches: [larger-6b811939-physical-1049]
+    paths: [.github/workflows/larger-6b811939-price-all-23-product-intervals-in-the-original-metric.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  polar:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2]
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      CHART: 0
+      PART: ${{ matrix.part }}
+      OPENBLAS_CORETYPE: 'Haswell'
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff --exit-code "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: early-393-wings
+          run-id: 49136079978
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/wings
+      - uses: actions/download-artifact@v4
+        with:
+          name: new-fit-input
+          run-id: 48899753979
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data
+      - uses: actions/download-artifact@v4
+        with:
+          name: actual-secant-movie-3
+          run-id: 48946298906
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/seed
+      - uses: actions/download-artifact@v4
+        with:
+          name: canonical-393-physical-position-movie
+          run-id: 48971977412
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/upper
+      - uses: actions/download-artifact@v4
+        with:
+          name: native-393-closed-basis
+          run-id: 48976802459
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/compiled
+      - uses: actions/download-artifact@v4
+        with:
+          name: fifteen-interval-dynamic-physical-393
+          run-id: 49076058217
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/band
+      - uses: actions/download-artifact@v4
+        with:
+          name: physical-and-implicit-at-early-393
+          run-id: 49098697757
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/project
+      - uses: actions/download-artifact@v4
+        with:
+          name: entire-polar-393-transfer
+          run-id: 49068234558
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/collar
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: compact-products-393-*
+          run-id: 49148466961
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/compact
+      - uses: actions/download-artifact@v4
+        with:
+          name: twenty-three-actual-intervals
+          run-id: 49139314878
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/pilot
+      - name: Price the actual positions over every interval, angular direction and radial chart
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/data"
+          cp ../compiled/native393.py native393.py
+          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          python - <<'WIDE'
+          from pathlib import Path
+          import hashlib
+          s=Path('../pilot/fifteen.py').read_text().rstrip()+'\n'
+          assert hashlib.sha256(s.encode()).hexdigest()=='eca8c6f0062c829a0cb37872ce1937fca23479c7a4bb2b7353e1927f574e0b10'
+          s=s[:s.index('    for v,scale in zip(co,scales):')]+r'''    records={}
+              delta={};height={};normal={}
+              for p in range(2):
+                  lo=10+11*p;hi=lo+11
+                  g=next(Path('../compact').rglob('proof-%d.json'%p))
+                  f=next(Path('../compact').rglob('compact-%d.npz'%p))
+                  assert sha(g)==['553992136f095cc5b6a355071063e2107f65b9ccdbbf587d5c0a38f2835a33d5','43d1b8c060211d2c076d6a8690ea7aeb72a706005b0c1909978729da28dda793'][p]
+                  doc=json.loads(g.read_text())
+                  assert doc['part']==p and doc['source']==sha(f)
+                  dat=np.load(f)
+                  assert np.array_equal(x,dat['x']) and doc['cut']==x[123]
+                  for k,n in enumerate(dat['normal'],lo-1):
+                      assert np.array_equal(normal.setdefault(k,n),n)
+                  for k in range(lo,hi):
+                      d=doc['info'][str(k)]['actual']
+                      assert d[0]['layer']==-1 and d[0]['step']==1.
+                      delta[k]=dat['delta'][k-lo]
+                      height[k]=dat['height'][k-lo]
+              assert set(normal)==set(range(9,33))
+              for k in (9,32):
+                  delta[k]=np.zeros_like(delta[10]);height[k]=np.zeros_like(height[10])
+              print('ALL_PLACEMENTS',len(normal),x[123],flush=True)
+              for k,(v,scale) in enumerate(zip(co,scales,strict=True),9):
+                  fields=[];polar=[];off=0
+                  nrm=normal[k];h=height[k];z=delta[k]
+                  assert len(nrm)==len(v)==len(z)
+                  for i in range(3):
+                      n,U=expand(xx,i==2,None);m,V=expand(qq,i==1,i==0)
+                      a=v[off:off+n*m].reshape(n,m)
+                      b=z[off:off+n*m].reshape(n,m)
+                      assert not b[121:].any()
+                      fields.append(np.array([[nearest(s*t*(ex(a[j,c])*scale+ex(b[j,c]))/10**9) for c,t in V] for j,s in U]))
+                      off+=n*m;ct=3 if i==2 else 1
+                      assert not z[off:off+ct].any()
+                      polar.extend(nearest(ex(val)*scale/10**9) for val in v[off:off+ct]);off+=ct
+                  assert off==len(v)
+                  off=0
+                  for i in range(4):
+                      n,U=expand(xx,i==2,None);m,V=expand(qq,i==1,i==0)
+                      if i<3:
+                          a=nrm[off:off+n*m].reshape(n,m);off+=n*m
+                          ct=1 if i<2 else 3
+                          assert abs(a).max()<2 and not nrm[off:off+ct].any()
+                          off+=ct;scale=arb(1)
+                      else:
+                          a=h.reshape(n,m)
+                          assert abs(h).max()<990 and not a[121:].any()
+                          scale=arb(1)/10**9
+                      fields.append(np.array([[nearest(s*t*ex(a[j,c])*scale) for c,t in V] for j,s in U]))
+                  assert off==len(nrm)
+                  controls.append(fields);tip.append(polar)
+              controls=np.array(controls);tip=np.array(tip)
+              assert max(abs(controls[:,:3]).max(),abs(tip).max())<2.1e-6
+          '''+s[s.index('    # Angular harmonic sample table'):]
+          s=s[:s.index('    a=E@W@B.swapaxes')]+r'''    assert not disk
+              def factors(a,b):
+                  return (a@W@b.swapaxes(1,2)).transpose(0,1,3,2,4).reshape(24,7,len(rr),-1)
+              def bound(a,b):
+                  return (abs(a)@abs(W)@abs(b).swapaxes(1,2)).max(axis=(2,3,4))
+              z=factors(A,B)
+              val=bound(A,B)
+              def row(a,b):
+                  g=factors(a,b)
+                  size=bound(a,b)
+                  for i,j in ((slice(None),slice(None)),(slice(1,None),slice(None,-1)),(slice(None,-1),slice(1,None))):
+                      load=size[i,:3]+size[j,3:6]*val[i,6:7]+val[j,3:6]*size[i,6:7]
+                      assert load.max()<.02,load.max()
+                  out=g[:,:3]+g[:,3:6]*z[:,6:7]+z[:,3:6]*g[:,6:7]
+                  # The correction to affine interpolation is u(1-u) times minus the product of the differences.
+                  cross=-np.diff(g[:,3:6],axis=0)*np.diff(z[:,6:7],axis=0)-np.diff(z[:,3:6],axis=0)*np.diff(g[:,6:7],axis=0)
+                  return out,cross
+              U,V=row(E,B)
+              Y,Z=row(A,D)
+              return np.concatenate((U,Y),axis=1),np.concatenate((V,Z),axis=1)
+          '''+s[s.index('def scalar_frame('):]
+          s=s.replace('U=tensor(rr,mid,hat,disk,i,cap)','U,delta2=tensor(rr,mid,hat,disk,i,cap)')
+          s=s.replace('            h=h*1.00000001','            h[1]+=.125*float(abs(delta2[it-9]).max())+1.e-13\n            h=h*1.00000001')
+          s=s.replace('            mag=float(np.sqrt((Y**2)','            Y+=(u*(1-u))[None,:,None,None]*delta2[it-9,:,None]\n            mag=float(np.sqrt((Y**2)')
+          s=s.replace('1.5e-16+add','2.e-15+add').replace('TAU=1.17','TAU=.969').replace('TARGET=1.1705','TARGET=.970')
+          s=s[:s.index('    probes=[')]+r'''    assert len(parts)==800 and disk==0
+              section=int(os.environ['PART'])
+              indices=[j for j,(l,r,d,*_) in enumerate(parts) if j%3==section and l<ex(hat[0].x[123])]
+              f=Path('central-%d.json'%section)
+              rows=[];t=time.monotonic()
+              for j in indices:
+                  rec=radial(*parts[j]);assert len(rec[3])==23
+                  rows.append([j,rec])
+                  high=max((max(z[0]),k,z[3],z[5]) for k,z in enumerate(rec[3],9))
+                  if len(rows)%30==0 or high[0]>1.04:
+                      print('DIRECT_WHOLE_STRIP',section,j,high,rec[:2],round(time.monotonic()-t,1),flush=True)
+                  if len(rows)%40==0:
+                      Path('central-%d-partial.json'%section).write_text(json.dumps(rows,separators=(',',':'),allow_nan=False)+'\n')
+              f.write_text(json.dumps(dict(rows=rows,section=section,cut=float(hat[0].x[123].mid())),separators=(',',':'),allow_nan=False)+'\n')
+              high=max((max(v[0]),j,k) for j,r in rows for k,v in enumerate(r[3],9))
+              print('PACKED_PRODUCTS',section,len(rows),high,sha(f),flush=True)
+          if __name__=='__main__':run()
+          '''
+          assert s.count('delta2[it-9')==2 and 'U,delta2=tensor' in s
+          compile(s,'alltime.py','exec')
+          Path('alltime.py').write_text(s)
+          WIDE
+          python -u alltime.py &
+          child=$!
+          while kill -0 "$child" 2>/dev/null; do
+            for j in $(seq 1 250); do
+              if ! kill -0 "$child" 2>/dev/null; then break; fi
+              sleep 9
+            done
+            if kill -0 "$child" 2>/dev/null; then
+              (
+                cd "$RUNNER_TEMP/readout-repo"
+                until git pull --rebase origin main; do sleep 10; done
+                git diff --exit-code 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6 origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+                echo "READ_HEAD $(git rev-parse origin/main)"
+              )
+            fi
+          done
+          wait "$child"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: product-bands-393-${{ matrix.part }}
+          path: |
+            ${{ runner.temp }}/data/central-*.json
+            ${{ runner.temp }}/data/alltime.py
+  collect:
+    needs: polar
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff --exit-code "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: actual-393-band-*
+          run-id: 49140068018
+          github-token: ${{ github.token }}
+          path: all/both
+      - uses: actions/download-artifact@v4
+        with:
+          name: certified-393-band
+          run-id: 49140068018
+          github-token: ${{ github.token }}
+          path: all/total
+      - uses: actions/download-artifact@v4
+        with:
+          name: sharper-stitched-393
+          run-id: 49142145579
+          github-token: ${{ github.token }}
+          path: all/outside
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: product-bands-393-*
+          path: all/new
+      - name: Verify both complete charts and cover all 392 intervals
+        run: |
+          set -euo pipefail
+          cat > combine.py <<'COMBINE'
+          from pathlib import Path
+          import json,hashlib,math
+          from fractions import Fraction as F
+          from math import nextafter,inf
+          def up(a):return nextafter(float(a),inf)
+          def down(a):return nextafter(float(a),-inf)
+          D=10**9
+          K=2**55
+          def solve(rows,lock=False):
+              pairs=[]
+              for k in range(393):
+                  a,b=[max(z) for z in zip(*rows[max(k-1,0):k+1],strict=True)]
+                  assert min(D-a,D+b)>0
+                  def cost(n):
+                      q=F(n,K)
+                      return max(a-q*(D-a),b+q*(D+b))
+                  center=K*(a-b)/(2*D+b-a)
+                  i=center.numerator//center.denominator
+                  pinned=k in (0,392)
+                  L=cost(0) if pinned else cost(center)
+                  choices=[0] if pinned else [i,i+1]
+                  best=min(choices,key=lambda j:(cost(j),abs(j)))
+                  assert abs(F(best,K))<F('6e-9')
+                  pairs.append([best,cost(best),L])
+              top=max(t for n,t,l in pairs)
+              lower=max(l for n,t,l in pairs)
+              # Reduce the count of changed poses, then their absolute amplitudes.
+              use=[];bounds=[]
+              for k,(n,z,l) in enumerate(pairs):
+                  a,b=[max(v) for v in zip(*rows[max(k-1,0):k+1],strict=True)]
+                  x=K*(a-top)/(D-a);y=K*(top-b)/(D+b)
+                  lo=-((-x.numerator)//x.denominator)
+                  hi=y.numerator//y.denominator
+                  assert lo<=n<=hi
+                  v=max(lo,min(0,hi))
+                  q=F(v,K)
+                  assert abs(q)<F('6e-9') and abs(v)<=abs(n)
+                  use.append(v)
+              assert use[0]==use[-1]==0
+              for j,(a,b) in enumerate(rows):
+                  values=[]
+                  for n in use[j:j+2]:
+                      q=F(n,K);values.extend((a-q*(D-a),b+q*(D+b)))
+                  bounds.append(max(values))
+              assert max(bounds)==top and lower<=top
+              return dict(upper=up(top),infimum=down(lower),gap=up(top-lower),qnum=use,
+                 maxnum=max(map(abs,use)),count=sum(n!=0 for n in use),
+                 largest=[[j,up(a),up(b),up(bounds[j]),use[j],use[j+1]] for j,(a,b) in
+                     sorted(enumerate(rows),key=lambda x:-bounds[x[0]])[:24]],pieces=[up(x) for x in bounds])
+
+
+
+          def sha(f):return hashlib.sha256(f.read_bytes()).hexdigest()
+          def restore(file,digest):
+              f=next(Path('all').rglob(file));assert sha(f)==digest
+              return json.loads(f.read_text())
+          old=restore('stitched-393.json','6142c63eb6a7995899e027d22f69666b4be9825c30bd3ebed0e8acbcdc5f4ec6')
+          stage=restore('signed-band-393.json','511d1bd9a85c61a582a344cc7be6f9105132be545da3397a2c5b91ff8f9e19de')
+          assert old['full'][9:32]==stage['table']
+          data={};spans={};proof={}
+          for d,n in enumerate((800,497)):
+              for p in range(3):
+                  name='band-%d-%d.json'%(d,p)
+                  item=restore(name,stage['proof'][name])
+                  for j,span,b,fresh in item['rows']:
+                      assert len(b)==23 and (d,j) not in data
+                      data[d,j]=b;spans[d,j]=span
+          assert len(data)==1297
+          fresh=set()
+          for p in range(3):
+              f=next(Path('all').rglob('central-%d.json'%p))
+              q=json.loads(f.read_text());assert q['section']==p
+              proof[f.name]=sha(f)
+              if not p:cut=q['cut']
+              assert cut==q['cut']
+              for j,rec in q['rows']:
+                  key=0,j;assert j%3==p and key not in fresh and rec[:3]==spans[key]
+                  data[key]=[v[0] for v in rec[3]];fresh.add(key)
+          assert fresh=={(0,i) for i in range(800) if spans[0,i][0]<cut}
+          assert all(len(b)==23 and all(len(v)==2 and all(map(math.isfinite,v)) for v in b) for b in data.values())
+          for selected in (False,True):
+              high=max((max(a),d,i,k,a) for (d,i),z in data.items() if ((d,i) in fresh)==selected for k,a in enumerate(z,9))
+              print('TRUE_WIDE_CELLS',selected,len(fresh),cut,high,flush=True)
+          band=[[max(z[k][s] for z in data.values()) for s in (0,1)] for k in range(23)]
+          full=old['full'].copy();full[9:32]=band
+          alltime=solve([[F(a),F(b)] for a,b in full])
+          print('TRUE_WIDE_SIGNED',band,flush=True)
+          print('TRUE_WIDE_GLOBAL',max(map(max,band)),alltime['upper'],alltime['count'],alltime['maxnum'],alltime['largest'][:8],flush=True)
+          f=Path('compact-complete-393.json')
+          f.write_text(json.dumps(dict(cut=cut,proof=proof,full=full,price=alltime,den=K),allow_nan=False,separators=(',',':'))+'\n')
+          print('TRUE_WIDE_DONE',sha(f),flush=True)
+          COMBINE
+          python -u combine.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: compact-complete-393
+          path: |
+            combine.py
+            compact-complete-393.json
