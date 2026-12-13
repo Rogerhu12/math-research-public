@@ -445,3 +445,5 @@
 - [底盘最短路首次出圈的切向价](results/R940-a-first-exit-angle-excludes-even-2700-ppm-on-the-realized-eighty-percent-Airy-initial-annulus.md)。β=.37 例所有硬材两足比较虽过，初路≤L+.2401而任下口至同上标≥L−.0001，导致末测地起向与位移相反。该实际初度量已排 2700 ppm，连同两端谐钟可调的任意小初修一并排除。
 
 - [整闭厚球全时精确保全部材料子午线元和分半真弦](results/R940-one-closed-thick-sphere-preserves-every-meridian-line-element-during-both-large-motions.md)。两刚盖反向转，实体初径<9.85、全管>1、同期材差>3.11、去标>1.49；147456有向盒过整时两主率。此物各真缝和纵线已全部接回，周向还须另改：现材标共同误差≥5/6，即使任意重配自由环仍≥25/47。
+
+- R940 已证明 [额外环位移观测](results/R940-an-exterior-displacement-integral-replaces-a-missing-central-stress-on-the-large-sphere.md) 单带大球转移只须偶正规应力的二阶喷含值不全零。缺极心值时补局域正则应力，空间仍用四控，实相五行。续去二喷限制。

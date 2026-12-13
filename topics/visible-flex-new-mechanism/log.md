@@ -198,3 +198,5 @@
 - 2026-12-13 14:36:48 UTC Global route. A physically closed two-step sphere keeps all longitudinal line elements, both true macroscopic motions and the entire normal tube; the angular loss is independently bounded for arbitrary free-annulus registrations. [Proof](results/R940-one-closed-thick-sphere-preserves-every-meridian-line-element-during-both-large-motions.md).
 
 - 2026-12-13 14:38:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[放开极点速度](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 十七姿第9号单位轴差速度全网应变率峰.021→.00167，极高速度约−.0946，中姿仍约.00071。续极高联动与实幅。 公共实位 workflow 切换到八个弦中点和整球双径函的计算。
+
+- 2026-12-13 14:42:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 [额外环位移观测](results/R940-an-exterior-displacement-integral-replaces-a-missing-central-stress-on-the-large-sphere.md) 单带大球转移只须偶正规应力的二阶喷含值不全零。缺极心值时补局域正则应力，空间仍用四控，实相五行。续去二喷限制。
