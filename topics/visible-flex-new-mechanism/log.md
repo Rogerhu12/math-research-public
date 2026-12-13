@@ -436,3 +436,5 @@
 - 2026-12-13 12:40:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [迁移帽斜退](results/R940-an-inclined-cut-through-the-migrating-cap-with-64-79-units-of-tested-negative-metric.md) 长.7515，限高1.97−x，连老标同g负面>64.79，过动缝双法。旧高矩形排4900 ppm。余四盘。
 
 - 2026-12-13 12:42 UTC 全局路线 [单刚顶盖的长负曲率公靶返环](results/R940-a-long-negatively-curved-return-metric-with-full-injectivity-on-the-sphere-with-one-moving-hairpin.md) 环长12.4、整靶面积<425、|K|≤1、inj≥π，两硬片本征距离和全部硬标二点弦管界均保。
+
+- 2026-12-13 12:42:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 [非平腰整球四函数](results/R940-an-exact-closed-sphere-reduction-with-no-planar-waist.md) 材图以两列正余弦复原，跨实腰的接缝全喷保持，换侧四次方消最后混合均值。续大幅鞍腰与有限核。
