@@ -37,3 +37,5 @@
 - [R3420](results/R3420-moving-the-knot-190-contact.md) 原球 393 钟全时 1.0478896<E<1.053452 ppb。
 
 - [R3526](results/R3526-ten-strict-descents-on-a-closer-reference.md) 距 B 小于 1/39.2 ppb 的另一初面，.972 和 1 同时过线，十次严格全程下降，.49694156<M<.512074。
+
+- [R3277](results/R3277-a-new-center-on-b-at-31-over-48.md) B 在 31/48 的指定姿态从大于 .300 降到小于 .115 ppb，插入的连接保持厚度与全程上界。
