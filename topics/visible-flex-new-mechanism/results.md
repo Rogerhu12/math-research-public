@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [第二完整凸经圈对真原螺全钟全纬](results/R940-the-entire-moving-screw-clears-the-complete-second-convex-meridian-through-the-full-pitch-clock.md) 。24组、18,952次钟访、9,488叶、3,695,506次纬号访，零遗留；.866两号过。原宽舌、三极及初内心径另已核，仍需实际正宽缝和两厚补片。
 - [闭复带全宽实非线性极端方程](results/R940-a-nonlinear-polar-equation-uniform-to-the-critical-complex-angle-with-the-value-at-the-pole-fixed.md)。固定极二型，近心复角至临界带，退化 Beltrami 可拉回平面 Cauchy。外环及两标量输出在闭带光滑，相导成本恰为静态材角导。
 - [极端联逆仅在 μ^{-m} 外付多项式](results/R940-the-two-phase-inverse-at-the-anisotropic-pole-costs-only-a-polynomial-beyond-its-geometric-factor.md)。在 m^{-P} 真极环内局部复改角至 (log(1/μ))/2−1/m，余项仍得 μ^m。整个该闭复带上的光滑相位表可由一套光滑静态经向项同时消两行。
 - [深槽平盘的真实补核与第二张精确大盘](results/R940-a-deep-material-core-a-second-exact-disk-and-an-area-test-for-the-hairpin-return.md)。缺盘必有同一材点距整 rim>4.2229，球的补面积>69.3499。相同有管闭母可保两张面积合计>128.72 的精确平盘，只余单环；未改变设计的原管首末总面积已排任材配准的 5.72 ppm。
