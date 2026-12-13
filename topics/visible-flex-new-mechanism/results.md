@@ -442,3 +442,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 已证明 [D 复续真正曲质量](results/R940-a-full-sphere-of-positive-curvature-must-survive-complex-continuation-of-a-closed-isometric-bending.md) 实部闭浸入须付4π与4πg的逐方向门；互倒共轭拼片切口须留真椭圆片，分离全积域Goursat已除。续八盘。
 
 - R940 已证明 [变倾带双正环接两整平领](results/R940-the-tilted-moving-belt-passes-through-positive-curvature-to-two-prescribed-flat-ends.md) 真实闭环面初径<2.625管>.263材>.89像正；共g过两次换号，双端f=1+.95v并有直纹公式。任1 ppm换回片迫材>.328D₀；仍缺外回程。
+
+- R940 已证明 [整带有限点实控](results/R940-an-exact-belt-control-of-finitely-many-exit-positions-and-frames-with-unchanged-end-metrics.md) 固入口和双端度量，带内单一调节使互异材角任给时刻各点的位置与标架六分量同时开调，半径≥cε³。续同角异时与整缝。
