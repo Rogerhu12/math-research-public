@@ -61,3 +61,5 @@
 - [R3154](results/R3154-positive-area-of-straight-contact-rays.md) R3114 的共同支撑条件下，若严格降峰受阻，则从双接触到同号重根的饱和直线段必须覆盖正面积。
 
 - [R3158](results/R3158-initial-jacobi-test-and-curvature-reversal.md) R3154 的正横测度族满足固定初度量的 Jacobi 端值条件，移动曲率由二次式给出，两曲率的加权差必须反号。
+
+- [R3162](results/R3162-whole-movie-price-below-25-81-with-fourteen-accurate-positions.md) 在 R2698 初面重标材料后，十四姿、末段和中央达标弧可同时保留，整程厚度不变，误差上界降至 25.81 ppb。
