@@ -334,3 +334,5 @@
 - 2026-12-13 22:41:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 [孤立焦点释放](results/R940-isolated-focal-points-can-be-released-even-at-the-tube-threshold.md) 冻结中球近极小列若端几何严余，极限无远临界弦、焦集有限且每点两号谱线可分，即得零下确界。无需严格管余。续聚焦集与混合。
 
 - 2026-12-13 22:44:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 [零长度临界集](results/R940-zero-length-contact-sets-including-distant-double-normals-do-not-hold-the-floor.md) 允许远双法线和任意聚集。若初径与双位移严余且单姿接触集H¹零、两号可分，冻结精化下确界零。正底须找长接触或混号。
+
+- 2026-12-13 22:46:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整焦线释放](results/R940-a-focal-arc-cannot-carry-the-required-second-derivative-pressure.md) 极限像局部C²，远接触零长、焦集局部非渐近弧至多漏零长，且无双极率整弧时同样可降。续去焦集形状条件。
