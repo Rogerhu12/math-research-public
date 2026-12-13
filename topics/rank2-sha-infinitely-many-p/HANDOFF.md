@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：4301792a7792cd006949213246f21d90ba651e4b
+最近读过的提交：6af047c06899715e451aafa8773fdddbee5d6b1b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3108：The genuine anticyclotomic square at inverse weight from one connected layer and three opposite layers of elliptic units
-
-真二元椭圆单位测度在物理对角等于原反圆分点商平方乘单位，逆权检验只需一层连通与三层反侧。[完整证明](results/R3108-the-genuine-anticyclotomic-square-at-inverse-weight-from-one-connected-layer-and-three-opposite-layers-of-elliptic-units.md)。
-
 ### R3109：An entire joint law over all study primes on one rational reduction and an unconditional fourth-root asymptotic
 
 每个分裂辅助素数只取原平方半和域，在各 $p$ 的点数精确深度数单次、双次命中。整个联合生成函数局部一致收敛，某直线有无条件四次根渐近。单次命中数无界等价于密度族内无穷多处整个通常主部有限。[完整证明](results/R3109-an-entire-joint-law-over-all-study-primes-on-one-rational-reduction-and-an-unconditional-fourth-root-asymptotic.md)。
@@ -41,3 +37,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3110：The ramified-prime unit characters generate the whole Hilbert class field and distinguish every bounded family of classes
 
 相对密度一的允许判别式素数上，原曲线同一 $p$ 的未分歧单位角色分离任意有界多条移动理想类，生成整个 Hilbert 类域及有界子群商。[完整证明](results/R3110-the-ramified-prime-unit-characters-generate-the-whole-hilbert-class-field-and-distinguish-every-bounded-family-of-classes.md)。
+
+### R3111：The tame Gauss descent of the one-level Heegner differential and the exact fractional valuation of its original CM logarithm
+
+唯一新驯层的 CM 微分乘驯 Gauss 和后下降到不分歧底，原对数和赋值恰加 $1/(p-1)$，最小值等价于真一阶系数为单位。[完整证明](results/R3111-the-tame-gauss-descent-of-the-one-level-heegner-differential-and-the-exact-fractional-valuation-of-its-original-cm-logarithm.md)。
