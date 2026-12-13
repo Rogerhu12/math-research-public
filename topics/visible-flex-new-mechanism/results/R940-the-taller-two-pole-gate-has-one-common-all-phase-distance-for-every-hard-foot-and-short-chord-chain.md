@@ -1,0 +1,44 @@
+# A taller rigid polar gate and a genuine saddle belt admit one common distance for every short-chord chain at all phases
+
+**Proved.** The [low stadium gate](R940-one-rigid-translating-strip-crosses-both-polar-faces-and-the-opposite-shoulders-of-the-thick-moving-saddle-sphere.md) has a short-chord obstruction to *any* small-strain closed completion retaining the original hard data. Changing the actual stadium, cylinder height and belt width removes this obstruction simultaneously for every material pair and every phase. The new closed sphere has $D_0<3.070$, reach $>.323$, and at the last phase $\delta_{\rm mat}>.308D_0$ and $\delta_{\rm E}>0$. It retains both whole polar-face crossings and the full pair of opposite shoulders. A single metric on the set of all hard material labels obeys the lower world-chord and upper short-chord requirements at radius $.323$, including every triangle and every finite chain of such constraints. Its distance comes from one compact two-dimensional length space.
+
+The common length space includes auxiliary sheets. The actual closed sphere still requires pointwise metric control on its complementary material disk.
+
+## The low gate fails on two actual labels
+
+In the low construction the rigid gate on the back vertical wall reaches $z=.205$. Take its initial $x=.29$ foot and the back-belt foot at the same initial $x$ and height $.149$. The gate moves toward decreasing $x$, the waist toward increasing $x$. At $t=.60$ their respective $x$ coordinates are $-.49$ and $1.07$, both still inside the true straight side. The six-saddle belt may be taken close enough that the initial world chord is less than $.057$ and the later one exceeds $1.55$; in the unmodified waist the values are $.056$ and at least $1.56$. The retained long and short opposite marks force the initial diameter to exceed $2.90$ in every closed completion. For any admissible radius $r\ge .1D_0>.29$, the fundamental short-chord inequality on a closed set of reach at least $r$ gives
+$$
+ d_{\Sigma_0}(p,q)\ \le\ \Phi_r(.057)\ \le\ \Phi_{.29}(.057)<.058,
+ \qquad \Phi_r(d)=2r\arcsin(d/(2r)).
+$$
+If both induced metrics are within $1\pm e$ of any one target on the hard material labels and the rest of the completion, then $1.55<.058\sqrt{(1+e)/(1-e)}$. This already requires $e>.997$. Changing the far return while keeping these two pairs of labelled positions and the target thickness cannot remove the obstruction.
+
+## The higher closed sphere
+
+In the construction with two straight sides change the semicircle radius to $a=.35$, the half straight-side length to $d=.95$, the shoulder inset to $b=.325$, and the cylinder height to $h=1.43$. Use a meridional shoulder as close to the radius-$.325$ quarter circle as desired, with turning rate below $1/.324$. The actual two curved plane ends are smoothed as in the low construction with radius of curvature above $.345$. The entire convex capsule before the moving dent has reach at least $.324$. Take the arclength motion to be $1.45t$. The marked half-chord change of the ideal stadium is
+$$
+ .95+.35-\sqrt{.35^2+(.95+\pi\cdot.35/2-1.45)^2}>.9464.
+$$
+Its initial diameter after rolling the shoulders is bounded, before arbitrarily small smoothing changes, by
+$$
+ .6506+\sqrt{\,4(.95+.35-.325)^2+1.43^2\,}<3.06874 .
+$$
+Keep the supplied strict windows after smoothing. On the front side take the initial rigid strip $x\in[.525,.925]$. Its translated interval stays in $[-.925,.925]\subset(-.95,.95)$ for all $0\le t\le1$. The strip runs from the opposite wall at $z=-.700$ around the front, across both polar faces and the two opposite shoulders, to the opposite wall at $z=.700$. Every foot of this strip off the **front vertical wall** has $|z|\ge .700$: the two shoulders start at $|z|=.715$. The intrinsic area Hamiltonian of the earlier construction moves the entire gate by $-1.45t e_x$ while running the full arclength clock on a central waist. Put the small asymmetric translated dent in this same rigid strip and retain the earlier strict tube and endpoint image margins.
+
+Carry out the exact six-saddle approximation on the complementary nonstraight oval arc, keeping an open straight material window containing the whole $.40$ gate width. For the **auxiliary** isometric annulus choose vertical half-width $.73$. In the closed physical surface keep this annulus exactly for $|z|\le .025$, with a slightly larger buffer followed by the smooth cutback to the original cylinder strictly before $|z|=.045$. Take the approximation in position closer than $.0002$ on the whole auxiliary domain. The same radius estimate, area correction on separated free cylindrical collars, and fixed-boundary area registration as in the low example give two complete embedded disks on the closed sphere, with reach strictly greater than $.323$ and one global material area form. The two displacements hold at the same last phase by the initial chord margin and the stable endpoint image separation of the marked dent. More than $.92$ of the area of the retained central belt may have strictly negative Gauss curvature: the unmodified straight interval can have length less than $.42$ out of a perimeter arbitrarily close to $3.8+.70\pi>5.99$.
+
+## A single length space, including the two opposed clocks
+
+The **whole auxiliary annulus**, including its free edges at $\pm.73$, can be chosen with reach greater than $.330$. Its flat reference is the complete stadium cylinder crossed with that closed height interval. This product has reach at least $.345$, by separate nearest-point projections. The approximants are uniformly close in $C^1$ and on every arclength-by-height cell their Euclidean directional second derivatives are bounded by $1/.345+o(1)$. For separated limiting nearest feet use compactness and the unique old projection. For coincident limiting feet join nearby labels by the straight segment in the lifted arclength-by-height chart, including at the two edges. The normal-cone first-order inequality and Taylor estimate give a doubled normal projection at most $(1/.345+o(1))|v|^2$, while the squared chord is $(1+o(1))|v|^2$ uniformly as the labels merge and the approximation tends to zero. This proves the asserted uniform margin for sufficiently close approximation. Its intrinsic metric is identical at every time.
+
+Take a second carrier, a rigid copy of the entire initial high capsule with the dent already included. It has reach greater than $.323$. At every time translate this rigid copy by $-1.45t e_x$; it contains the whole registered gate in its true position. Glue the abstract auxiliary annulus and this rigid surface along **only** the front-wall material rectangle of the gate at $|z|\le .715$, where they agree with the very same translated flat plate. Use the quotient path metric $d_*$ of the two compact length spaces. The Euclidean evaluation on this gluing is continuous and nonexpanding at every phase, since lengths on each sheet have their original physical values. Thus on all the hard labels, for all phases $t'$,
+$$
+                     |X_{t'}(p)-X_{t'}(q)|\le d_*(p,q).                \tag{1}
+$$
+There are no zero distances between distinct hard labels, by their embedding even at just the first phase. An unintended spatial crossing of a discarded auxiliary point and the back gate identifies no material labels.
+
+Suppose now that one phase has a hard pair with chord $d<2(.323)$. Two belt feet always have both representatives on the auxiliary annulus; two gate feet always have both representatives on the rigid surface. For a mixed pair the belt foot has physical height of absolute value at most $.0252$, so the gate foot must lie on its front vertical rectangle: all its other feet have height of absolute value at least $.700$. That rectangle belongs to the glued auxiliary annulus as well. In every case one carrier contains both true feet at the phase in question, has reach at least $.323$ and has its genuine intrinsic distances available as paths in the common gluing. The short-chord inequality on that carrier therefore gives
+$$
+                         d_*(p,q)\le\Phi_{.323}(d).                       \tag{2}
+$$
+All the upper and lower bounds apply to **one** $d_*$. Distances obtained by concatenating near chords from different phases or by adding lengths of already known hard-region paths consequently satisfy the required world lower bounds as well. This tests a metric-space requirement on the whole hard set. Embedding its auxiliary carriers jointly with the required closed-surface topology and controlling a smooth positive material tensor on the return remain separate conditions.

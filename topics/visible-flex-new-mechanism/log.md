@@ -246,3 +246,5 @@
 - 2026-12-13 21:13:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全压缩区免迹差](results/R940-compression-without-a-trace-gap-in-the-limiting-sphere-test.md) 连续上向对齐且对称导数≥l时，正极限必有同点每邻域本质迹下限2l、最大值上限u。续去极向对齐。
 
 - 2026-12-13 21:16:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 [双侧分量判据](results/R940-a-two-sided-test-of-limiting-frames-with-no-alignment-of-upper-or-lower-jets.md) C¹位置毋需图导数一致趋同，正逆材料位移相加只计有余量的成对分量，零项至多留两正交异号线。续去位置C¹。
+
+- 2026-12-13. [低双极带的近弦实败与高带全部硬足的同一距离](results/R940-the-taller-two-pole-gate-has-one-common-all-phase-distance-for-every-hard-foot-and-short-chord-chain.md)。低带某对初弦<.057、后>1.55使e>.997。变真物后D₀<3.070、管>.323、材>.308D₀兼去标正；高.050负曲真腰与宽.40的两极及对侧肩刚带共享同一二维长度载体距离，任何相的短弦和所有混合链均过。
