@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3035（The sharp augmentation ideal of all common-level Eisenstein chain images of the complete original linear angular moment）**。全部共同级 Eisenstein 链经任意允许的 $U$ 次幂得到的原一矩像空间恰为 $I^2\bar T$。两个比较素数与一个指标的变化已生成全空间。[完整证明](results/R3035-the-sharp-augmentation-ideal-of-all-common-level-eisenstein-chain-images-of-the-complete-original-linear-angular-moment.md)。
+
 - **R3034（Every faithful mark of each small tame subgroup is saturated on the entire wild tower and the native first moment over sublinear-degree fields）**。每个充分大分裂素数，在 $\varphi(h)\le(1-\epsilon)\log p/\log\log p$ 的驯子群上，全部忠实标记给所有野层饱和子格，限制后的整数第一矩有满阶。相对密度 $1-\delta$ 的素数允许基域次数至多 $(p-1)/\log^\delta p$。[完整证明](results/R3034-every-faithful-mark-of-each-small-tame-subgroup-is-saturated-on-the-entire-wild-tower-and-the-native-first-moment-over-sublinear-degree-fields.md)。
 
 - **R3033（No global denominators for the normalized Heegner tensors and an integral trace-compatible pair over the original coefficient integers）**。原归一 Heegner 点张量在两行全层均无全局分母。参考行真生成整个整 Mordell–Weil 模，目标行在 $p^{b-1}>\lambda_p$ 本原。借严格剩余 Selmer 一致有界消去所有可能分母，并在原 $\mathbf Z_p$ 上给同时迹相容的一对点。[完整证明](results/R3033-no-global-denominators-for-the-normalized-heegner-tensors-and-an-integral-trace-compatible-pair-over-the-original-coefficient-integers.md)。
