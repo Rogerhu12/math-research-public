@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：8c73e8ded9c8919e1abb08f79a585e86e1316b11。
+最近已读公开根与本题 README 的提交：b42f0bb784b5e22e37a1149bb3129ed0ee36cf4f。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -52,4 +52,4 @@
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
-[双法价方差余项](results/R940-a-variance-remainder-in-the-two-normal-price-and-the-short-outer-routes-on-the-long-bend.md) 切向方差与Poincaré给严格余量。长C横断至外壁近路通过，续整对。
+[长圆弯两盘全对](results/R940-all-projections-and-two-normal-prices-on-the-closed-long-bend-with-two-free-disks.md) 任初面真路径全钟任向双端法价均过，20699叶主余>.00015，终口等11行>.001；续斜盖与两盘共g。

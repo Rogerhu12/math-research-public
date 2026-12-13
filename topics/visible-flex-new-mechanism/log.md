@@ -418,3 +418,5 @@
 - 2026-12-13 17:34:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整带光程能量](results/R940-a-dirichlet-energy-for-the-change-of-optical-phase-on-a-full-negative-belt.md) 只用一阶谐波，短带Dirichlet正项。交替正腰β₂<−65；规范换行后外部强迫收敛。续极控和真动。
 
 - 2026-12-13 17:37:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 [正腰交替精确变像](results/R940-exact-change-of-image-for-an-alternating-geodesic-in-positive-curvature.md) D<2.001、管>.250、材>2.412|e|，去标≥cₑΔt。小幅，续实幅。限流恢复后四条已补。
+
+- 2026-12-13 17:38:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [长圆弯两盘全对](results/R940-all-projections-and-two-normal-prices-on-the-closed-long-bend-with-two-free-disks.md) 任初面真路径全钟任向双端法价均过，20699叶主余>.00015，终口等11行>.001；续斜盖与两盘共g。
