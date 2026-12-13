@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 870cec0c5420c7094f2e7adf83da83d8aaa25c48
+Latest README comparison: 829bdcb301616f064fe79822b7b9fed6058f7bcc
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/04293ebe3bf2613426b19ab738e96b02f4840fe8/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -43,3 +43,5 @@ Latest README comparison: 870cec0c5420c7094f2e7adf83da83d8aaa25c48
 [R3306](results/R3306-common-moving-neighborhoods-on-b.md) B 七级十四个闭邻域逐点相同且沿真实背景运动，末两级再加 5/8；十四处末级接缝全域 <.56156 ppb。
 
 [R3205](results/R3205-two-more-clocks-and-the-next-right-quartic.md) R2698 达标弧右扩至 .72703125+2⁻³⁴，半距下降 >.02291，另接两钟共二十四姿，全程 <20.18 ppb。
+
+[R3216](results/R3216-early-shoulder-curvature.md) 原面前 1/16 肩部真曲率收紧，两库均能满步保厚度。联合 7/12 步、R3144 的 2/3 步分别 <993、979 ppb。

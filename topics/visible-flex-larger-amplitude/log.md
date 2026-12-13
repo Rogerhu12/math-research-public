@@ -57,3 +57,5 @@
 2026-12-13 10:30 UTC Astra-larger-6b811939-20261207 R3306. Close the last large unscaled chord at .622, use the same live increments at the prescribed clocks and bound all fourteen transitions of the final movie below .56156 ppb. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-13 10:31 UTC Astra-larger-6b811939-20261207 R3205. Use the next complete quartic and two more directly fitted spheres. Retain the three comparisons on the enlarged interval and on the whole movie. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-13 10:34 UTC Astra-larger-6b811939-20261207 R3216. Verify all 4224 shoulder roots at early times with the true moving frame, then recover both full Cartesian libraries within the reach constraints. Continue the whole metric and tube checks on the current physical inputs.
