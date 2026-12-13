@@ -26,6 +26,8 @@ Consequently the exact native rank from the preceding note is unchanged. This pr
 
 ## A uniform small prime escaping the Teichmüller subgroup
 
+The [global ordinary difference operators](2026-12-13-global-integer-multiplication-maps-of-polylogarithmic-size-and-the-exact-wieferich-correction-to-the-original-ordinary-difference-equation.md) already use the small non-Wieferich inputs and cite a sharper unrestricted list bound. The elementary argument here also works within a fixed positive-density set of auxiliary primes. Its application below is the exact exponent of the ordinary determinantal ideal.
+
 For every sufficiently large $p$ there is a rational prime $a\le C(\log p)^2$ with $a^{p-1}\not\equiv1\bmod p^2$. Indeed put $L=\log p$, $l=\log L$, $y=C L^2$, and $k=\lfloor2L/\log y\rfloor$. If all primes through $y$ were Teichmüller units modulo $p^2$, then every squarefree product of $k$ of them would lie in the same subgroup. These products are distinct positive integers smaller than $p^2$, while the subgroup has only $p-1$ elements. Writing $m=\pi(y)$, the prime number theorem and Stirling's formula give
 $$
  \begin{aligned}
