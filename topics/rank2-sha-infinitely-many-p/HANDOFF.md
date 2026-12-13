@@ -38,14 +38,10 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 
 ## 新增数学结论
 
-### R3206：The original residual Tate–Shafarevich group alone on a doubly level-raised factor with primitive monodromy at both Steinberg places
-
-在正下对数密度研究素数上，共用一惰素与多个短普通素在两处提升水平。双正残余 Selmer 恰为原 $\Sha[p]$，两符号均为单个全分歧分支。除至多一个短素，两个 Steinberg 处的单值参数皆为一致化元。[完整证明](results/R3206-the-original-residual-tate-shafarevich-group-alone-on-a-doubly-level-raised-factor-with-primitive-monodromy-at-both-steinberg-places.md)。
-
-### R3207：The exact external denominator of the descended classical orbit quotient and its stabilization at every fixed external prime
-
-原两固定古典行的轨道商在每个旧素外异特征处的整分母指数，恰是各实际非零字符的代数中心值赋值差半数之正部的最大值。每个固定外素处随深度最终稳定。[完整证明](results/R3207-the-exact-external-denominator-of-the-descended-classical-orbit-quotient-and-its-stabilization-at-every-fixed-external-prime.md)。
-
 ### R3208：Small genuine diamond operators cut out the entire marked prime isogeny and the cost of converting one marked divisibility to scalar divisibility
 
 以至多对数多个绝对值不超过 $\lceil\sqrt p\rceil$ 的菱形差，在原模商上同时切出标记素理想的全核，合并映射的同源次数为 $p^2$。[完整证明](results/R3208-small-genuine-diamond-operators-cut-out-the-entire-marked-prime-isogeny-and-the-cost-of-converting-one-marked-divisibility-to-scalar-divisibility.md)。
+
+### R3209：The full factorial obstruction to changing the torus inverse, and simultaneous linear differential independence at all positive rational dilations
+
+R3205 的任意整矩修正都不能使加性逆成为整函数。以两个独立范数一元平滑，双型 Hankel 整除迫使乘子在真实六倍权上的阶乘下界。对次二次对数增长的修正，原截面、乘子及真逆的所有正有理伸缩与各阶导数在 $\mathbf C(z)$ 上同时线性独立。[完整证明](results/R3209-the-full-factorial-obstruction-to-changing-the-torus-inverse-and-simultaneous-linear-differential-independence-at-all-positive-rational-dilations.md)。
