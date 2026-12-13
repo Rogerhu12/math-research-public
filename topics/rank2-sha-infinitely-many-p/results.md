@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3291（Two inert residue tables recover the projective elliptic logarithm of the original rational basis with a common Frobenius marking）**。可只据原点在两个惰素数处的约化表预选共同标记。两行反解给严格特化的阶，非零时恢复原有理基的局部射影对数。[完整证明](results/R3291-two-inert-residue-tables-recover-the-projective-elliptic-logarithm-of-the-original-rational-basis-with-a-common-frobenius-marking.md)。
+
 - **R3290（Exact ordinary Tate–Shafarevich groups in every cyclotomic layer of a minimal native lift, including positive old mu and every primitive elementary divisor）**。最少正标记的原生提升在充分深同余下每一圆分有限层都秩零。按旧 $\mu=0,1$ 两种情形分别给出真实通常主部的全部初等因子和本原层公式。[完整证明](results/R3290-exact-ordinary-tate-shafarevich-groups-in-every-cyclotomic-layer-of-a-minimal-native-lift-including-positive-old-mu-and-every-primitive-elementary-divisor.md)。
 
 - **R3289（A uniform integral intersection of eight and a real lower bound for the simultaneous resolvents on growing levels）**。在共同层 $q,r\equiv-1\bmod13d$，逐一计算尖点闭合的两次交叉及内部六次交叉，得 $|\langle W,Y(1/13)\rangle|=8$。加固定的 $16$ 或 $32$ 倍奇符号后，同时在所有指定原生直线上为单位，交数仍为 $8\bmod16$ 且一致有界。尖点 Fourier 估计给 $|zI_t(z)-h_M|\ll t\log M/z$；可在保留精确两两最大公因数时强迫整个分母 $\gg t^2/n$。仍须在指定素数上证明分母非平凡。[完整证明](results/R3289-a-uniform-integral-intersection-of-eight-and-a-real-lower-bound-for-the-simultaneous-resolvents-on-growing-levels.md)。
