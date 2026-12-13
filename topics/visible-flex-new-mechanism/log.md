@@ -340,3 +340,5 @@
 - 2026-12-13 11:01:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 已证明 [整球多时任阶精确等距喷](results/R940-exact-common-metric-contact-to-arbitrary-orders-at-any-finite-set-of-times-on-thick-closed-spheres.md) 任给tᵢ,rᵢ,P，同一g闭球路径误≤Ceᴾ∏|t−tᵢ|ʳⁱ，指定时等距至rᵢ−1阶。整时速度法向非刚，任两时像不同、材>.90e|Δt|，管≥.34、D₀<2.80。续固定振幅与增幅。
 
 - 2026-12-13 11:06:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [末测地四标](results/R940-a-terminal-geodesic-excludes-the-joint-central-comparison-at-160-ppm-using-four-marks.md) 172ff8cf整中央网络虽全过，保初g、末四喷和管.9989仍迫>160 ppm。改初盘或四喷。
+
+2026-12-13　[第四球对两补环的面积成本](results/R940-the-two-annuli-of-the-three-pole-handle-have-distinct-mandatory-gauss-directions.md#area-forced-by-the-fourth-spherical-panel)在初姿给>58.3671。[任意有限个时刻和重数的同靶精确接触](results/R940-exact-common-metric-contact-to-arbitrary-orders-at-any-finite-set-of-times-on-thick-closed-spheres.md)把全时误差加强到 C εᴾ∏ᵢ|t−tᵢ|ʳⁱ，任意两刻的材幅>.90ε|t−s|、像不全等，任一时刻的法速均有非刚分量。时钟表可任意预给，固定正 ε 的统一估计仍是缺口。

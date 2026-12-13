@@ -58,3 +58,23 @@ Here and in the following angular integrals the differentials are radians. The p
 \]
 
 The south return's negative-curvature panels contribute a nonnegative \(e\)-projection of \(S_B+r^2W_B\) because \(N\cdot e=G(s)\ge0\) and \(1-.1r^2>0\). Write \(w=190\pi/180\), \(s=1.98\), \(H=\cosh(s/\sqrt{10})\), \(G=\sinh(s/\sqrt{10})/\sqrt{10}\). The south sphere has radius \(a=H/\sqrt{1-G^2}\). Its retained sector contributes exactly \(-w[H^2+r^2(1-G^2)]/2\) in that projection. The flat panel contributes at least \(-1.854\sqrt{1-.55^2}\), since its normals are perpendicular to \(E\). Finally \(\int_{\Omega_S}e\cdot n\,d\omega=-(170\pi/180)\cos^257^\circ/2\). Together the directed bounds give a south gain greater than \(3.83208685\). The same calculation leaves reference lower bounds of \(22.12921816\), \(34.25395745\), and \(56.38317561\) for the two areas and their sum. All three stated bounds in the first paragraph allow positive smoothing widths.
+
+## Area forced by the fourth spherical panel
+
+Retain the [larger fourth panel](R940-a-round-disk-of-angular-radius-eighteen-degrees-on-the-moving-fourth-pole-panel.md) on the south annulus, as well as the three earlier poles. At any pose and \(r=.866\), the south area must then exceed **23.1197** and the north area **34.2538**. At the initial pose the two exceed **23.6629** and **34.7042**, respectively, with sum greater than **58.3671**. If the marked annuli of an actual filling have relative Gram error at most \(\epsilon\) against a common metric, their areas for that metric exceed the initial bounds divided by \(1+\epsilon\). Their actual areas at all other times exceed the initial bounds times \((1-\epsilon)/(1+\epsilon)\).
+
+Let \(F\subset S^2\) be the normal directions of the fourth spherical patch before taking arbitrarily small inward smoothings. Its material area is \(a^2|F|\) with \(a=.9\), and its signed Gauss image is \(\mathbf1_F\,d\omega\). In its moving frame let \(E\) be the cylinder axis and \(n_c\) the normal at the central longitude at the equator. A longitude measured from this direction is denoted by \(\phi\), and latitude by \(\beta\). For each symmetric row \(-b\le\phi\le b\), \(u\le\beta\le v\) of the fourth-panel table, its solid angle \(f\) and the components \(Z,X\) of its first moment in the directions \(E,n_c\) are
+\[
+ f=2b(\sin v-\sin u),\quad Z=b(\sin^2v-\sin^2u),\quad
+ X=2\sin b\big[(v-u)/2+(\sin 2v-\sin 2u)/4\big].
+\]
+The other component vanishes by symmetry. The total values are enclosed by \( .896177<f<.896179,\ .611187<Z<.611190,\ .553269<X<.553271\).
+
+The [clock and band evaluation](../scripts/r940_integrate_the_fourth_spherical_panel_into_the_two_required_annular_areas.js) uses the six original physical convex profiles. Their normalized directed prefix lengths to the exposed vertex give the longitude at arclength 5.32. The physical frame is the frame already used for the three earlier polar regions. The 24 clock groups close in 232 visits and 128 accepted intervals. Throughout the motion,
+\[
+  -.632< E\cdot e<-.55,\quad n_c\cdot e>.19,\quad
+  f+Z(E\cdot e)+X(n_c\cdot e)>.635 .
+\]
+The last estimate uses both components at the same clock. In the rows with \(|\phi|\le50^\circ\), the component in the third direction has magnitude at most \(\sqrt{1-.55^2-.19^2}\). Thus \(e\cdot n>-.807>-\sin 57^\circ\) throughout these rows, by Cauchy–Schwarz in \((\sin\beta,\cos\beta)\). On the full polar row the lower bound is \(-.632-\sin(.5^\circ)\). Consequently \(F\) is disjoint from the south gap \(\Omega_S\).
+
+The preceding lower estimate for the south annulus tested the first moment against \(-e\). Adding the fourth spherical material to \(B\) increases the scalar area term by \((a^2+r^2)f\) and its projected first-moment term by \((a^2+r^2)\int_F e\cdot n\,d\omega\). The full earlier positive compensation on \(\Omega_S\) still applies. Together the increase exceeds **.99057205**. We omit the small extra stem from this accounting. At the initial pose the tester gives \(E\cdot e<-.610\), and the weighted solid angle exceeds .6437. In the common projection term this replaces .55 by .61 for both annuli, gaining \(.06(A_{\min}+\pi r^2)\) each. The projected bound on the area-1.854 panel also gains \(1.854(\sqrt{1-.55^2}-\sqrt{1-.61^2})\) for the south. The reference initial sum exceeds 58.36736628, leaving the stated allowance for smoothing.

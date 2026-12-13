@@ -196,6 +196,26 @@ function checker(angles=256,oldDegrees=1,panelSpecification=null) {
   const stats=(initial?[0]:[0,1]).map(d=>certifyPair(tree(result[d]),fixed[initial?0:1-d],initial,initial?6917700:1740010,false));
   return {lo,hi,den,steps,initial,stats,cap,waist,pending:(initial?Number(waist[0]>=6.9177):Number(Math.min(...waist)<=1.74001))+stats.reduce((s,t)=>s+t.pending,0)+(initial?Number(cap[0]>=6.9177):Number(Math.min(...cap)<=1.74001)),count};
  }
+ function fourthMarkerProjection(lo,hi,den,steps=160){
+  const pose=relative(timeRange(lo,hi,den),steps),[first,second,weight]=active(lo,hi,den);
+  const chosen=[0,0,0,2,4,8];
+  function prefixLength(profile){
+   const points=nc[profile];
+   const topRight=points.filter(v=>v[1]===0).sort((a,b)=>b[0]-a[0])[0];
+   let i=points.indexOf(topRight),length=I(topRight[0]);
+   while(i!==chosen[profile]){
+    const next=(i+points.length-1)%points.length;
+    const dx=points[next][0]-points[i][0],dy=points[next][1]-points[i][1];
+    length=add(length,root(I(dx*dx+dy*dy)));
+    i=next;
+   }
+   return mul(factors[profile],length);
+  }
+  const start=prefixLength(first),prefix=add(start,mul(weight,sub(prefixLength(second),start)));
+  const theta=div(sub(Q(532,100),prefix),a);
+  const centerNormal=add(mul(trig(theta,false),pose.e[0]),mul(trig(theta,true),pose.N[0]));
+  return {axis:cross(pose.N,pose.e)[0],centerNormal};
+ }
  function firstAxisProjection(lo,hi,den,steps=400){
   const pose=relative(timeRange(lo,hi,den),steps);
   return cross(pose.N,pose.e)[0];
@@ -355,7 +375,7 @@ function checker(angles=256,oldDegrees=1,panelSpecification=null) {
   return out;
  }
 
- return {run,firstAxisProjection,diskSeparation,referenceFlux,materialArcLimits,panelCenterBoxes,rigidArcLimits,fourthLocal,fourthPolar,fourthSelf};
+ return {run,fourthMarkerProjection,firstAxisProjection,diskSeparation,referenceFlux,materialArcLimits,panelCenterBoxes,rigidArcLimits,fourthLocal,fourthPolar,fourthSelf};
 }
 
 function coverGroup(group,maxDepth=12,steps=900,check=checker()){

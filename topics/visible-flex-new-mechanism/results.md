@@ -430,3 +430,5 @@
 - R940 已证明 [整球多时任阶精确等距喷](results/R940-exact-common-metric-contact-to-arbitrary-orders-at-any-finite-set-of-times-on-thick-closed-spheres.md) 任给tᵢ,rᵢ,P，同一g闭球路径误≤Ceᴾ∏|t−tᵢ|ʳⁱ，指定时等距至rᵢ−1阶。整时速度法向非刚，任两时像不同、材>.90e|Δt|，管≥.34、D₀<2.80。续固定振幅与增幅。
 
 - 已证明 [末测地四标](results/R940-a-terminal-geodesic-excludes-the-joint-central-comparison-at-160-ppm-using-four-marks.md) 172ff8cf整中央网络虽全过，保初g、末四喷和管.9989仍迫>160 ppm。改初盘或四喷。
+
+[第四球对两补环的面积成本](results/R940-the-two-annuli-of-the-three-pole-handle-have-distinct-mandatory-gauss-directions.md#area-forced-by-the-fourth-spherical-panel)在初姿给>58.3671。
