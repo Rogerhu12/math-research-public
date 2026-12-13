@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3275（One inert rational prime preserves the entire residual wild orbit of each original Heegner row at all deep levels）**。一枚有理惰素数可在所有充分深层保全指定原 Heegner 行的完整剩余野轨道。[完整证明](results/R3275-one-inert-rational-prime-preserves-the-entire-residual-wild-orbit-of-each-original-heegner-row-at-all-deep-levels.md)。
+
 - **R3274（Positive traces with moving Fricke marks, a unit in the actual original residual projection, and two separate weights after all fixed moments have stabilized）**。移动 Fricke 标记的正整迹有显式分母控制。忘掉两个标记时原剩余投影可为单位，固定全部有限 Hecke 矩后仍可有真权值的深浅分离。[完整证明](results/R3274-positive-traces-with-moving-fricke-marks-a-unit-in-the-actual-original-residual-projection-and-two-separate-weights-after-all-fixed-moments-have-stabilized.md)。
 
 - **R3273（A fixed inert prime and the relative density of minimal rank-zero central values in the entire split raising progression）**。先固定任一合格惰素 $r$，在整个原分裂升层条件内，真双正秩零中心达到完整最小值的 $q$ 有相对密度至少 $(1-1/p)^2(1-2/p)(1-2/(p-1))$（$a>\mu_E$）。两个有向迹独立，其余提升障碍为固定矩阵加均匀交替矩阵。[完整证明](results/R3273-a-fixed-inert-prime-and-the-relative-density-of-minimal-rank-zero-central-values-in-the-entire-split-raising-progression.md)。

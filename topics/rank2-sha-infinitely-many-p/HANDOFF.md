@@ -38,10 +38,6 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 
 ## 新增数学结论
 
-### R3271：Stable joint global divisibility of the two true Heegner rows and nearly full division fields of two actual points
-
-两真 Heegner 行的联合全局整除稳定，两个实际点的除点域具有统一的近满性。[完整证明](results/R3271-stable-joint-global-divisibility-of-the-two-true-heegner-rows-and-nearly-full-division-fields-of-two-actual-points.md)。
-
 ### R3272：Twice the study precision is exactly enough for a single split Kolyvagin derivative to return the full original point in both inertia groups
 
 单枚分裂 Kolyvagin 导数用两倍研究精度在两个惯性群中恢复全部原点，阈值精确。[完整证明](results/R3272-twice-the-study-precision-is-exactly-enough-for-a-single-split-kolyvagin-derivative-to-return-the-full-original-point-in-both-inertia-groups.md)。
@@ -53,3 +49,7 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 ### R3274：Positive traces with moving Fricke marks, a unit in the actual original residual projection, and two separate weights after all fixed moments have stabilized
 
 移动 Fricke 标记的正整迹有显式分母控制。忘掉两个标记时原剩余投影可为单位，固定全部有限 Hecke 矩后仍可有真权值的深浅分离。[完整证明](results/R3274-positive-traces-with-moving-fricke-marks-a-unit-in-the-actual-original-residual-projection-and-two-separate-weights-after-all-fixed-moments-have-stabilized.md)。
+
+### R3275：One inert rational prime preserves the entire residual wild orbit of each original Heegner row at all deep levels
+
+一枚有理惰素数可在所有充分深层保全指定原 Heegner 行的完整剩余野轨道。[完整证明](results/R3275-one-inert-rational-prime-preserves-the-entire-residual-wild-orbit-of-each-original-heegner-row-at-all-deep-levels.md)。
