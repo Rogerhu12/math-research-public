@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2903（Linear disjointness of the actual real division closures and the distribution of exterior root failures at a common strong prime）**。真实普通双差角的各实分裂域线性无交，群为全仿射群；共同外素处无根事件独立，密度 $\sum_{j=1}^h q^{1-2j}$，随任意增长窗口，无根次数依素密度概率趋于无穷。[完整证明](results/R2903-linear-disjointness-of-the-actual-real-division-closures-and-the-distribution-of-exterior-root-failures-at-a-common-strong-prime.md)。
+
 - **R2902（A rank-three curve with a narrow-class bound on the entire usual two-Selmer group and on odd-primary capitulation）**。固定秩三曲线在全实域的整个通常二 Selmer 维数至多 $2\rho^++s-1$。给出奇群逐角色界、循环主化所需窄类群下界及固定有限组奇素数的基本圆分联合塔上整点群、全二主 Selmer 与通常二主部的稳定。[完整证明](results/R2902-a-rank-three-curve-with-a-narrow-class-bound-on-the-entire-usual-two-selmer-group-and-on-odd-primary-capitulation.md)。
 
 - **R2901（A single fixed comparison isogeny isolates the original first coefficient pointwise on the two one-line CM families）**。固定一个分裂辅助同源，以正反两端减两倍原 Eisenstein 端，单轴差逐点等于原一导乘真 Eisenstein 二阶差。固定非水平线 $1$ 即可，遍取研究位的上方素位后，在相应正则导子上最低赋值为 $\min(a,v)$。覆盖两型所有充分大 $p$ 及每层，原斜率单位条件保持正密度可达。[完整证明](results/R2901-a-single-fixed-comparison-isogeny-isolates-the-original-first-coefficient-pointwise-on-the-two-one-line-cm-families.md)。
