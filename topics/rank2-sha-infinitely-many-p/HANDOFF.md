@@ -36,10 +36,6 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 
 ## 新增数学结论
 
-### R3196：Each actual ordinary modular image descends after CM splitting to the ring class conductor of its single horizontal translation
-
-每个真实模像经 CM 分拆并作固定尖点修正后，下降到其单一水平平移的原环类导子层。[完整证明](results/R3196-each-actual-ordinary-modular-image-descends-after-cm-splitting-to-the-ring-class-conductor-of-its-single-horizontal-translation.md)。
-
 ### R3197：Simultaneous differential independence of all Cartier iterates at all split primes, before and after either Euler deletion
 
 所有普通研究素、所有深度与抽取次数、无校正及两个标位的 Euler 校正同时微分代数独立。证明把多项式参数上的椭圆点放到独立乘积，仅在选定方向的常值挠除子取主部，覆盖抽取指数重合的情形。[完整证明](results/R3197-simultaneous-differential-independence-of-all-cartier-iterates-at-all-split-primes-before-and-after-either-euler-deletion.md)。
@@ -51,3 +47,7 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 ### R3199：The whole original ordinary derivative in the integral orbit lattice of a second fixed classical weight-one form
 
 两固定古典权一形式的同层驯和满足原 Mellin 商的整群环关系，实际参考轨道格自由秩一，在此格读取特征零原导。[完整证明](results/R3199-the-whole-original-ordinary-derivative-in-the-integral-orbit-lattice-of-a-second-fixed-classical-weight-one-form.md)。
+
+### R3200：Short global diamond lifts realize the exact ordinary primary index as the content of one point logarithm in the undifferenced reference lattice
+
+短菱形算子在原环类域给实际非挠点组。于未差分的参考对数格，其标记对数截至 $2b$ 的含量恰 $b+\min(b,t_p)$。[完整证明](results/R3200-short-global-diamond-lifts-realize-the-exact-ordinary-primary-index-as-the-content-of-one-point-logarithm-in-the-undifferenced-reference-lattice.md)。

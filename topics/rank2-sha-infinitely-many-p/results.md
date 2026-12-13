@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3200（Short global diamond lifts realize the exact ordinary primary index as the content of one point logarithm in the undifferenced reference lattice）**。短菱形算子在原环类域给实际非挠点组。于未差分的参考对数格，其标记对数截至 $2b$ 的含量恰 $b+\min(b,t_p)$。[完整证明](results/R3200-short-global-diamond-lifts-realize-the-exact-ordinary-primary-index-as-the-content-of-one-point-logarithm-in-the-undifferenced-reference-lattice.md)。
+
 - **R3199（The whole original ordinary derivative in the integral orbit lattice of a second fixed classical weight-one form）**。两固定古典权一形式的同层驯和满足原 Mellin 商的整群环关系，实际参考轨道格自由秩一，在此格读取特征零原导。[完整证明](results/R3199-the-whole-original-ordinary-derivative-in-the-integral-orbit-lattice-of-a-second-fixed-classical-weight-one-form.md)。
 
 - **R3198（Many short ordinary reduction primes detecting every small marked point and reversing the usual local condition in a bounded wild layer）**。每个大尺度上有 $\gg X^\theta/\log X$ 个研究素数，各有多项式多个小普通约化素数，反圆分 Frobenius 深度相同且有界。它们同时检测原两点的小系数盒；底层放松无增，高层全部上方处的放松增量精确算出。[完整证明](results/R3198-many-short-ordinary-reduction-primes-detecting-every-small-marked-point-and-reversing-the-usual-local-condition-in-a-bounded-wild-layer.md)。
