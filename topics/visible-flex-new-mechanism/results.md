@@ -433,3 +433,5 @@
 - R940 已证明 [全半径排对跖](results/R940-excluding-antipodal-normal-contacts-at-every-radius-in-the-price-problem.md) 新定中球变价加逐对弦门后，任半径球足角<3.136；若正底必有真共球短弧或异侧短弦相撞。
 
 - [真边圈的世界直径趋零足以补出同拓扑、同初形的真厚闭面](results/R940-small-moving-jordan-mouths-on-one-signed-surface-have-a-smooth-thick-closed-completion.md)。只验已知开面全时两侧异号心距≥2R与各口世界直径，闭补reach≥R−o(1)，外片可任意C¹接近；口数、总周长、材领下谱均不进厚度证明。再有Σd²+ΣdP→0及外片积分应变趋零，即对同一真初靶得到全谱趋零。
+
+- [带一倍真实材环的圆孔可直接补，真全域谱损≤C(e+h²)，不需总孔面积趋零](results/R940-a-uniform-linear-plus-quadratic-tensor-price-for-filling-many-round-material-holes.md)。任姿任孔数，外片只需C⁰谱误e及已知两号心距；变半径平面卷积逐尺度保近旋转，再回同一正规零面，保原初形及R−o(1)全管。每一保留标的世界位置误可取O((e+h²)h)+o(h)，二倍孔外注册可任意贴原。

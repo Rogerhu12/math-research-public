@@ -98,6 +98,8 @@
 
 [真边圈的世界直径趋零足以补出同拓扑、同初形的真厚闭面](results/R940-small-moving-jordan-mouths-on-one-signed-surface-have-a-smooth-thick-closed-completion.md)。只验已知开面全时两侧异号心距≥2R与各口世界直径，闭补reach≥R−o(1)，外片可任意C¹接近；口数、总周长、材领下谱均不进厚度证明。再有Σd²+ΣdP→0及外片积分应变趋零，即对同一真初靶得到全谱趋零。
 
+[带一倍真实材环的圆孔可直接补，真全域谱损≤C(e+h²)，不需总孔面积趋零](results/R940-a-uniform-linear-plus-quadratic-tensor-price-for-filling-many-round-material-holes.md)。任姿任孔数，外片只需C⁰谱误e及已知两号心距；变半径平面卷积逐尺度保近旋转，再回同一正规零面，保原初形及R−o(1)全管。每一保留标的世界位置误可取O((e+h²)h)+o(h)，二倍孔外注册可任意贴原。
+
 [任有限刚动描述中，每个真实反刚组件都必须以鞍足覆盖整法球](results/R940-every-genuinely-improper-piece-in-a-finite-rigid-endpoint-description-covers-the-normal-sphere-by-saddles.md)。只需逐材至少一种端点刚动，不预设接缝、图册或分片规则。不同刚动交界的真二喷自逼镜平面与零二型；每个非平反刚组件按每个普通法向至少贡献一个负高斯足。真初球 D₀≤10r 时此类组件至多17个，若有正球面积的方向无鞍足则只可能统一正刚。
 
 [全类宏动精化必须有一个整时共用的材料负高斯曲率矩](results/R940-one-finite-material-test-detects-negative-gauss-curvature-throughout-every-thick-macroscopic-refinement.md)。只固定管径比和正材幅，存在有限次数、严格负余和小误差阈，使某个初世界多项式平方在每姿对有号 KdA 的积分同时严格负；允许换靶和真物。对已选材料权另有双球面积卷积的显式 O(√ε) 误差，管归一且权值、梯度、初 Hessian≤1 时，1 ppm 两姿差<.007430 A₀。统一阈值尚无数值。
