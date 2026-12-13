@@ -34,14 +34,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3140：Two forbidden intervals for the full original Katz lambda from the first two pure wild orbits
-
-纯野阶 $p,p^2$ 两轨的中心值非零时，完整 Katz 次数分别至多 $(5/4+o(1))\varphi(p)$、$(3/2+o(1))\varphi(p^2)$，为零时均至少两倍相应轨道长再加二。[完整证明](results/R3140-two-forbidden-intervals-for-the-full-original-katz-lambda-from-the-first-two-pure-wild-orbits.md)。
-
-### R3141：The density exponent of small primitive lifts of the original point is three or four according to the entire usual primary
-
-真 $Y_b$ 模 $p^b$ 代表在小分裂多二次扩张上以高度 $\le\exp(40\sqrt{\log q})$ 约化至整点湮灭理想恰 $(p^b)$ 的外素密度为显式 $\delta_{p,b}$。$-\log_p(\delta_{p,b})/b$ 极限恰为三或四，分别对应原通常主部有限或无限。[完整证明](results/R3141-the-density-exponent-of-small-primitive-lifts-of-the-original-point-is-three-or-four-according-to-the-entire-usual-primary.md)。
-
 ### R3142：The full relative Tate–Shafarevich group and the exact shift of every old elementary divisor at small prime conductors
 
 忠实特化长度 $\ell<p-1$、分歧处无局部障碍时整通常群上 $N=p$，限制单、核限制满，原有限初等因子 $p^e$ 全升为 $p^{e+1}$，另加偶数 $\ell-s$ 个阶 $p$ 因子。合用 R3138 所指预印本的密度结论另依赖该输入。[完整证明](results/R3142-the-full-relative-tate-shafarevich-group-and-the-exact-shift-of-every-old-elementary-divisor-at-small-prime-conductors.md)。
@@ -49,3 +41,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3143：The entire infinite-layer usual Sha at inverse weight has the original excess corank and bounded capitulation
 
 逆权无穷层通常沙群的 $\tau-\gamma$ 核余秩恰是原曲线的通常沙群余秩。有限层核到无穷层的主化核一致有界。[完整证明](results/R3143-the-entire-infinite-layer-usual-sha-at-inverse-weight-has-the-original-excess-corank-and-bounded-capitulation.md)。
+
+### R3144：One fixed signed Hermite sequence approximates the genuine inverse Heegner point quotient at arbitrarily many primes
+
+同一固定 Hermite 物理导数比列在每个强分裂素数以固定比例、整支一个符号模 $p^n$ 逼近原点商的第 $n$ 权，并可同时用于任意有限多个素数。[完整证明](results/R3144-one-fixed-signed-hermite-sequence-approximates-the-genuine-inverse-heegner-point-quotient-at-arbitrarily-many-primes.md)。
