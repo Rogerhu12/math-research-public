@@ -324,3 +324,5 @@
 - 2026-12-13 22:30:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [贯通盘双向内距](results/R940-the-true-initial-distance-passes-both-chord-tests-on-an-entire-connected-disk-from-one-radial-tip-to-the-other.md) q=.63 初真G₀在整盘全时过上下两弦门，材>3.052、像>.487。续扩壁与余盘。
 
 - 2026-12-13 22:32:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 [原物积分转全谱](results/R940-turning-integrated-strain-into-uniform-strain-on-the-identical-physical-movie.md) 光滑全时同管仅需单侧伸长与面积亏积分I，显式重标保初形及全部实像、管，全谱与材移损O(√I)。续自由靶与真实作用量。
+
+- 2026-12-13 22:36:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[实插80站](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 首站旧样92.566换网101.601 ppm；余段控制83.644，首段内样249.105且11段焦超。弃此更新，改联动。

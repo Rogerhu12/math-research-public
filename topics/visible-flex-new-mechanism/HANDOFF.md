@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：27739fb557db7a64c0f12ea8047048330ac6d8d1。
+最近已读公开根与本题 README 的提交：56419f5b3156c039b52c260399a843fcb438e533。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -14,7 +14,7 @@
 
 [全142段106 ppm](results/R940-the-entire-fixed-middle-motion-is-within-106-ppm-including-all-56-cubics-at-96-ppm.md) 同一真中球；56三次段≤96 ppm，首末86段≤106 ppm，全时D₀<2.98768、管≥.298773，材>.3000607D₀且像正。待1 ppm与冻结精化。 [十五层实下界](results/R940-the-unpatched-fifteen-level-sphere-needs-1-01661543-ppm.md) 未补需>1.01661543 ppm；另一十六层修正降该对到.912771。执行器中断后已重启全域检验。
 
-[正权310段](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 冻结中球首轮采样控制94.992 ppm、焦<.99852。四轮站峰92.566，首段内部106.467，续分裂过峰实段。
+[实插80站](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 首站旧样92.566换网101.601 ppm；余段控制83.644，首段内样249.105且11段焦超。弃此更新，改联动。
 
 [锁中球加三层](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 1083875点二号50.832→46.294 ppm，焦仍1.004653，四号31.065且焦.998552。再处理二号真焦区。 [原物积分转全谱](results/R940-turning-integrated-strain-into-uniform-strain-on-the-identical-physical-movie.md) 光滑全时同管仅需单侧伸长与面积亏积分I，显式重标保初形及全部实像、管，全谱与材移损O(√I)。续自由靶与真实作用量。 [前项](notes/2026-12-13-1920-open-patches-and-a-new-seventeen-position-fit.md)。
 
