@@ -456,3 +456,5 @@
 - [同一静靶的四元数半正定矩阵与整球闭性证书](results/R940-a-linear-rotation-matrix-certificate-on-the-original-fixed-target-with-a-sharp-spherical-curl-repair.md)。无需W等某张实物的度量，给定转架导向后谱窗可由线性微分约束与4阶正矩阵担保；任合格物都有最佳极转提升。圆材图上旋度余修真实一喷的最优方向常数为1。双柱物当前标签的全时任靶最优误差已收紧到 .61058690。
 
 - R940 已证明 [极点任阶显现](results/R940-every-vanishing-order-of-a-regular-polar-stress-has-an-explicit-high-frequency-column.md) 消失阶2d必有限或内盘恒零，首分数项有限正和，高频阶μ^m m^{-10/3}不变；偶应力正消失阶时静态四行逐频满。续动相。
+
+- R940 已证明 [任阶双列分离](results/R940-two-independent-columns-at-every-regular-order-of-vanishing.md) 同阶两实方向由δ、2δ增量同时读出，缺侧首幂p−1或p+n+j，消项时两项仍同号。定阶双列统一一重指数。续多阶动相。

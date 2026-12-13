@@ -218,3 +218,5 @@
 [整球双径函](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 15%母径角同调至采样.154928D、曲率半径.100366D、靶峰84.721 ppm；到.18465D时厚度失。续五次。
 
 - 2026-12-13 14:51:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[八个实弦中点](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 十七姿八层各隙定轴中值，14-16约100 ppm，首隙588 ppm焦1.126。续首隙实位。
+
+- 2026-12-13 14:54:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任阶双列分离](results/R940-two-independent-columns-at-every-regular-order-of-vanishing.md) 同阶两实方向由δ、2δ增量同时读出，缺侧首幂p−1或p+n+j，消项时两项仍同号。定阶双列统一一重指数。续多阶动相。
