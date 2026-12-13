@@ -327,3 +327,5 @@
 - R940 已证明 [峰线碰撞二择](results/R940-only-collisions-of-peak-directions-matter-in-the-compact-spatial-limit.md) 严余量正极限须同一空间方向正负峰互换，或双号处逼近同号峰线分叉；斜交两线仍可解。续紧性实证。
 
 - [正腰小误差闭补的初下盘必有真负曲率](results/R940-every-small-strain-filling-of-the-positive-belt-has-negative-curvature-in-its-initial-lower-disk.md)。若两端管≥.303 且同一靶误差≤3.637%，则初态正腰的向下材料盘必须含K<0开集。它的跨姿投影和两端法向度迫初盘面积≥5.40845(1−e)/(1+e)，而K≥0假设嵌接凸上盘后，真40方向支撑与对径内球底限给下盘面积<5.02876。
+
+- R940 已证明 [142段分镜支撑](results/R940-the-actual-142-piece-movie-has-strict-support-on-each-mirror-half.md) 整球无中心，改上下±.68后全时全材支撑>.012，分片应力可用。续固定g优化。
