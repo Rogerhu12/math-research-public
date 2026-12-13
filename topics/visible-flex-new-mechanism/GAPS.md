@@ -26,6 +26,8 @@
 
 [一张真大宏闭球能用自由环上的两个开区控制全部有限谐钟](results/R940-a-single-physical-macroscopic-two-disk-sphere-can-control-all-finite-harmonic-rim-data-on-its-free-annulus.md)。在 β=.37 两盘物的真实平领加一个固定混合二喷小图，保 D₀<9.99、reach>1、材幅>3.01 和硬标距离测试。对每姿的真环模数与双边谐角，紧支法速像在除共同转角后的全光滑钟稠密，任有限观测可整时小幅精确指定。
 
+[反向两盘启动时的真法速与混合曲率](results/R940-a-smooth-start-of-the-large-opposite-disk-clocks-requires-initial-mixed-curvature-on-the-free-annulus.md)及[真刚圈细分的有限厚度代价](results/R940-arbitrarily-many-narrow-rigid-framed-rings-cannot-amplify-a-one-ppm-motion-into-the-required-large-displacement.md)。旋转实初形不能用材一喷时间 C¹ 启动相反线性角钟；对近旋转初环速度价按其偏差倒数增长。若用两真径刚圈逐节传姿，1 ppm 下误差累计为 O((1+D₀/a)L(e+h/R))；在 L≤5.61R、a≥1.8R、D₀≥9.3R 时，任意多宽≤.05R 的此类节只能传不足 .277D₀。
+
 [反相四角标把真实 Airy 球保留到南侧最宽纬](results/R940-two-opposite-clocks-keep-more-than-two-thirds-of-an-exact-Airy-sphere-in-a-macroscopic-thick-motion.md)。闭球含两条完整抛物圈、整个负带及南正曲率领，保留面积超过原精确球的三分之二；只替换原来的一张严格正曲率极帽。缩小至半径2.39的深盘仍有整负肩。十硬标迫材差>3.03，初径<9.97、管>1，同刻去标正。公靶还保留已删南帽1.23内径的度量、inj>π，并过全部硬标双向弦界；尚缺一条两端反相的实际补环。
 
 [南端外偏心圈的闭补通口](results/R940-the-southern-offset-circle-forces-a-passage-for-every-thick-closed-completion.md)。在这组放位中，上片若保到南椭圆角β=.87，闭补内心必穿越外偏圈的平盘，但平盘完全落入禁球，任拓扑均不能达到初径十分之一；保原相对朝向时β=.55已有直接异号球碰撞。

@@ -438,3 +438,5 @@
 - [一张真大宏闭球能用自由环上的两个开区控制全部有限谐钟](results/R940-a-single-physical-macroscopic-two-disk-sphere-can-control-all-finite-harmonic-rim-data-on-its-free-annulus.md)。在 β=.37 两盘物的真实平领加一个固定混合二喷小图，保 D₀<9.99、reach>1、材幅>3.01 和硬标距离测试。对每姿的真环模数与双边谐角，紧支法速像在除共同转角后的全光滑钟稠密，任有限观测可整时小幅精确指定。
 
 - R940 已证明 [双带真变像](results/R940-a-genuine-changing-image-across-three-parabolic-circles-on-each-hemisphere.md) 同g全时负正负正，三抛物口，D<4.15、管>.48，二四任指定非零小首幅，异时材和像均有正下界。续实幅。
+
+- [反向两盘启动时的真法速与混合曲率](results/R940-a-smooth-start-of-the-large-opposite-disk-clocks-requires-initial-mixed-curvature-on-the-free-annulus.md)及[真刚圈细分的有限厚度代价](results/R940-arbitrarily-many-narrow-rigid-framed-rings-cannot-amplify-a-one-ppm-motion-into-the-required-large-displacement.md)。旋转实初形不能用材一喷时间 C¹ 启动相反线性角钟；对近旋转初环速度价按其偏差倒数增长。若用两真径刚圈逐节传姿，1 ppm 下误差累计为 O((1+D₀/a)L(e+h/R))；在 L≤5.61R、a≥1.8R、D₀≥9.3R 时，任意多宽≤.05R 的此类节只能传不足 .277D₀。

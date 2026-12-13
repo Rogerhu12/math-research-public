@@ -184,3 +184,5 @@
 - 2026-12-13 14:19:06 UTC Global route. A single compact graph on the real lower plate and an unchanged nonumbilic shoulder control the physical modulus and finite rim clocks on the closed two-disk movie. [Proof](results/R940-a-single-physical-macroscopic-two-disk-sphere-can-control-all-finite-harmonic-rim-data-on-its-free-annulus.md).
 
 - 2026-12-13 14:23:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 [双带真变像](results/R940-a-genuine-changing-image-across-three-parabolic-circles-on-each-hemisphere.md) 同g全时负正负正，三抛物口，D<4.15、管>.48，二四任指定非零小首幅，异时材和像均有正下界。续实幅。
+
+- 2026-12-13 14:24:09 UTC Global route. Proved a finite first-jet cost for opposite hard-disk clocks and a near-isometric transfer bound through any number of rigid framed rings. [Start](results/R940-a-smooth-start-of-the-large-opposite-disk-clocks-requires-initial-mixed-curvature-on-the-free-annulus.md), [narrow rings](results/R940-arbitrarily-many-narrow-rigid-framed-rings-cannot-amplify-a-one-ppm-motion-into-the-required-large-displacement.md).
