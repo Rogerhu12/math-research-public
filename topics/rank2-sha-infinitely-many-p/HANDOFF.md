@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：b2b5e24e74fb08423e6f13757f8bf3d72539b075
+最近读过的提交：3ff585304ff03687895383512120267d36cd5191
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3083：One fixed sequence of holomorphic harmonic theta periods with half-factorial height detects the native ordinary derivative at every depth
-
-一个固定的全纯调和 theta 周期序列，高度至多 $\tfrac12s\log(s+1)+O(s+1)$，在 $2E(p-1)\mid s$ 的权上以阈值 $2v_p(s)+2$ 检测普通一导的所有精度。[完整证明](results/R3083-one-fixed-sequence-of-holomorphic-harmonic-theta-periods-with-half-factorial-height-detects-the-native-ordinary-derivative-at-every-depth.md)。
-
 ### R3084：One global inverse of an explicit geometric average tests the original characteristic-zero order at every prime in a fixed positive-density class
 
 对原单侧椭圆函数取显式几何平均的全局形式逆，在 $p\equiv7\bmod12$ 的两个普通处整性恰等价于真中心至少四重，其余大素数处自动整。[完整证明](results/R3084-one-global-inverse-of-an-explicit-geometric-average-tests-the-original-characteristic-zero-order-at-every-prime-in-a-fixed-positive-density-class.md)。
@@ -41,3 +37,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3085：Horizontal first-level detection on almost every projective frame at one short inert reduction for many different study primes
 
 固定 $E_{225}$，有 $\gg X^{667/1000}/\log X$ 个不同研究素数在一个短惯性素数处仅第一层就给 $\gg X^{1/1000}$ 个 Kummer 值。完整第一角矩在分裂与惯性两型几乎全部射影标架上非零，仍可能遗漏 CM 指定标架。[完整证明](results/R3085-horizontal-first-level-detection-on-almost-every-projective-frame-at-one-short-inert-reduction-for-many-different-study-primes.md)。
+
+### R3086：A square-root bound for all large primary factors of the complementary twists and growing families of clean study-prime axes
+
+两类素数的三个交叉辅助扭，整个大素数 Sha 因子 $\ll|d|^{5/6+\epsilon}$，单素因子 $\ll|d|^{5/12+\epsilon}$。几乎每个研究 $p$ 的全零伴随轴可覆盖几乎全部 $q\asymp p^{3-\eta}$。[完整证明](results/R3086-a-square-root-bound-for-all-large-primary-factors-of-the-complementary-twists-and-growing-families-of-clean-study-prime-axes.md)。

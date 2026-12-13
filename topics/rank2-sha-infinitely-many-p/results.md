@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3086（A square-root bound for all large primary factors of the complementary twists and growing families of clean study-prime axes）**。两类素数的三个交叉辅助扭，整个大素数 Sha 因子 $\ll|d|^{5/6+\epsilon}$，单素因子 $\ll|d|^{5/12+\epsilon}$。几乎每个研究 $p$ 的全零伴随轴可覆盖几乎全部 $q\asymp p^{3-\eta}$。[完整证明](results/R3086-a-square-root-bound-for-all-large-primary-factors-of-the-complementary-twists-and-growing-families-of-clean-study-prime-axes.md)。
+
 - **R3085（Horizontal first-level detection on almost every projective frame at one short inert reduction for many different study primes）**。固定 $E_{225}$，有 $\gg X^{667/1000}/\log X$ 个不同研究素数在一个短惯性素数处仅第一层就给 $\gg X^{1/1000}$ 个 Kummer 值。完整第一角矩在分裂与惯性两型几乎全部射影标架上非零，仍可能遗漏 CM 指定标架。[完整证明](results/R3085-horizontal-first-level-detection-on-almost-every-projective-frame-at-one-short-inert-reduction-for-many-different-study-primes.md)。
 
 - **R3084（One global inverse of an explicit geometric average tests the original characteristic-zero order at every prime in a fixed positive-density class）**。对原单侧椭圆函数取显式几何平均的全局形式逆，在 $p\equiv7\bmod12$ 的两个普通处整性恰等价于真中心至少四重，其余大素数处自动整。[完整证明](results/R3084-one-global-inverse-of-an-explicit-geometric-average-tests-the-original-characteristic-zero-order-at-every-prime-in-a-fixed-positive-density-class.md)。
