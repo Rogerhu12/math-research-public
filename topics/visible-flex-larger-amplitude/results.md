@@ -41,3 +41,5 @@
 - [R3176](results/R3176-two-sided-time-approximation.md) 给出 393 钟有限切向字典的整球整时上下界，时间差为显式 $O(1/N)$，不依赖极小标签间距。
 
 - [R3182](results/R3182-eleven-fixed-b-positions-on-three-joint-levels.md) B 上十一姿原位保留，九个整球达标，三档联合加密在整程和两窗各降两次且全厚；另一时间序列六档真实峰值不变。
+
+- [R3165](results/R3165-continuous-extension-through-the-right-knot.md) R2698 的全材料达标闭弧延至 $.7084375+2^{-44}$，整弧腰半距严格下降，保留十五姿、全程厚度与 21.80 ppb 上界。
