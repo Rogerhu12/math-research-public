@@ -274,3 +274,5 @@
 - 2026-12-13 21:40:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任意尺度平行直线](results/R940-every-chosen-scale-has-saturated-parallel-line-profiles-in-the-position-limit-set.md) 若几何有严余的正下确界存在，任给尺度必在同列C⁰位置极限中见全平面乘积的三线或正反抵消；不相容中心距远大于尺度。
 
 - 2026-12-13 21:45:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全向正度量波](results/R940-positive-waves-even-at-double-compression-with-arbitrarily-small-Hessian-cost.md) 曲率有共同模时，允许双压缩全部方向；近抛物随权换频，负区零线消线性项。续用热流提取混区方向。
+
+- 2026-12-13 21:46:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 [纯外形曲率判据](results/R940-a-positive-floor-with-slack-requires-spatial-curvature-oscillation-after-forgetting-the-labels.md) 放开三镜的同中球问题，有统一几何严余及形算子空间连续模的近最优列即迫误差下确界零，无材料导数或时间紧性要求。待除外形假设和活动管。
