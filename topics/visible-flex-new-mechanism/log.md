@@ -308,3 +308,5 @@
 - 2026-12-13 22:16:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 [冻结首末86段106 ppm](results/R940-the-repaired-first-and-last-43-pieces-are-within-106-ppm-of-the-frozen-middle.md) 同一真142段中球，首末整时整材已严至106 ppm，原全程128 ppm。续合56短三次段。
 
 - 2026-12-13 22:19:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [长臂贯通盘](results/R940-one-fixed-disk-from-tip-to-tip-of-the-long-radial-arms-with-a-saddle-strip-through-the-pinched-core.md) 真C²球R>1、D₀<9.9304，材>3.349、像>.784，同g一盘连两尖。续宽臂全硬弦和余盘。
+
+- 2026-12-13 22:20:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[锁中球加三层](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 1083875点二号50.832→46.294 ppm，焦仍1.004653，四号31.065且焦.998552。再处理二号真焦区。

@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：a329245405e902b47bd3c64c4a0e0e91a20524db。
+最近已读公开根与本题 README 的提交：3e493abebe1934c18e5a6a00a9a50f710a7b1f5a。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -16,7 +16,7 @@
 
 [正权310段](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 冻结中球首轮采样控制94.992 ppm、焦<.99852。四轮站峰92.566，首段内部106.467，续分裂过峰实段。
 
-[冻结十七姿再两层](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 同密网峰57.605→52.634→50.245 ppm，.298699焦积1.006852→1.002169，2、4仍越。改用联合硬约束。 [每标常数条边](results/R940-bounded-degree-chord-tests-and-one-remote-partner-per-material-site.md) 有界度近邻四次弦差加每标一个远搭档，去法向变量仍等价。局部线性重构给整球O(h²)误和有界Hessian。续实物离散延拓。 [前项](notes/2026-12-13-1920-open-patches-and-a-new-seventeen-position-fit.md)。
+[锁中球加三层](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 1083875点二号50.832→46.294 ppm，焦仍1.004653，四号31.065且焦.998552。再处理二号真焦区。 [每标常数条边](results/R940-bounded-degree-chord-tests-and-one-remote-partner-per-material-site.md) 有界度近邻四次弦差加每标一个远搭档，去法向变量仍等价。局部线性重构给整球O(h²)误和有界Hessian。续实物离散延拓。 [前项](notes/2026-12-13-1920-open-patches-and-a-new-seventeen-position-fit.md)。
 
 [正腰交替精确变像](results/R940-exact-change-of-image-for-an-alternating-geodesic-in-positive-curvature.md) D<2.001、管>.250、材>2.412|e|，去标≥cₑΔt。小幅，续实幅。限流恢复后四条已补。 [跨腰有号高度](results/R940-signed-height-across-the-alternating-waist-under-all-rigid-alignments.md) 正反配准共用一标量，保异侧高度与三维差；小交替真球得等式。续直接升腰。
 

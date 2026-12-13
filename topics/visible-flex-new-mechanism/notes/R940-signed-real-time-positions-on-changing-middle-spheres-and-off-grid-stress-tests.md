@@ -409,3 +409,19 @@ Output SHA-256 in order, layer-0.npy through layer-3.npy
 - cc2f64293b0a119ec3d10d181784df2bcf9da08522f90a20510dd45b76f5c5ae
 - cfd783f465f63a7dc9095fefa6aa5c753d69298c64b380a2fa3c1b6a2bd24fd6
 - 1a3da0d36a5a1c5252c891208051d6e95b2c7601aa538ce3e01bf52759bb9aa8
+
+## Fixed middle of the seventeen stills, three added levels on the two limiting labels
+
+Numerical evidence from [the fixed-target constrained correction](https://github.com/Rogerhu12/math-research-public/blob/995b16443db928ea83db5e07186b28375d00f256/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/995b16443db928ea83db5e07186b28375d00f256/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49164444988, archive 16700491202 SHA-256 6e4ecc1da72f797bd6a7506321c05daeaf165b5e72543547dc9254447291897b. The parent uses the same nine independent fields and the same archived annular corrections followed by two polar-enabled levels as in the preceding fixed-target test. Do not transfer the comparison of the eleven-layer free-center solve to this experiment. Here the central embedding and its metric are unchanged. The common quadrant grid for **all** rows consists of 325 radial intervals sampled at five fractions and 667 angles, 1083875 sites. On this grid changed sample locations raise the entering maxima, particularly the curvature for label 2. Peak denotes maximum absolute eigenvalue in ppm. Focal uses .298699 times absolute principal curvature.
+
+| angular intervals in added field | label 2 peak | label 2 focal | label 4 peak | label 4 focal |
+| ---: | ---: | ---: | ---: | ---: |
+| 0 | 50.83178 | 1.00965525 | 38.28069 | 1.00034422 |
+| 208 | 48.53386 | 1.00704216 | 32.63580 | 0.99905820 |
+| 238 | 47.63648 | 1.00599170 | 31.66445 | 0.99873741 |
+| 258 | 46.29397 | 1.00465271 | 31.06402 | 0.99855163 |
+
+Use the existing normal-equation proposal with both quadratic and linear step trials. The line test now rejects a metric peak increase or focal excess above the larger of .99918 and the incoming product, and also demands the height and cylinder margins. Label 4 recovers sampled headroom; 2 still exceeds the curvature guard. The latter has its final metric peak near $(.2347784,1.12267125)$, with 3514 and 3088 slots of the two respective signs above .94 of the peak. The metric and curvature maxima can occur at different sites. These numbers do not cover the other positions or times or the unsampled cells. Output hashes for the cumulative three new fields, tight-label-2.npz
+
+- 2 — 15cd1c46c35771e0cc77514383f0d2a72f1099dba5494d94216db6963d707bec
+- 4 — 7940333996c510fa78630beac59333c44cfab8d8cc8fa2ac6d054f9c0a3a1e63
