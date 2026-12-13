@@ -1,6 +1,6 @@
-# The two material annuli need more than 41.506 units of area together
+# The two material annuli need more than 56.382 units of area together
 
-Suppose a closed embedded torus of reach at least .866 retains the two marked simple closed geodesics at \(88/192\) and \(121/192\), with the orientations and complementary sides of the three-pole handle. Include the [width-.60 panel](R940-a-moving-rectangular-panel-of-area-1854-and-a-rigid-cylindrical-outlet-on-the-second-meridian.md), the retained south return and the [third capped disk](R940-the-two-original-poles-and-a-complete-third-hemisphere-are-joined-on-one-exactly-isometric-thick-handle.md). At every pose the annulus containing the south return needs **area greater than 18.2970**. The other annulus needs **area greater than 23.2096**. The sum exceeds **41.5066**. The small losses allow the original meridian to be the actual controlled geodesic and the rigid seams to be smoothed. At relative Gram error one part per million the same annuli for the comparison metric have areas greater than \(18.2970/1.000001\) and \(23.2096/1.000001\).
+Suppose a closed embedded torus of reach at least .866 retains the two marked simple closed geodesics at \(88/192\) and \(121/192\), with the orientations and complementary sides of the three-pole handle. Include the [width-.60 panel](R940-a-moving-rectangular-panel-of-area-1854-and-a-rigid-cylindrical-outlet-on-the-second-meridian.md), the retained south return and the [third capped disk](R940-the-two-original-poles-and-a-complete-third-hemisphere-are-joined-on-one-exactly-isometric-thick-handle.md). At every pose the annulus containing the south return needs **area greater than 22.1290**. The other annulus needs **area greater than 34.2538**. The sum exceeds **56.3828**. The small losses allow the original meridian to be the actual controlled geodesic and the rigid seams to be smoothed. At relative Gram error one part per million the same annuli for the comparison metric have areas greater than \(22.1290/1.000001\) and \(34.2538/1.000001\).
 
 ## Which signed Gaussian curvature the two annuli must supply
 
@@ -31,3 +31,30 @@ At \(r=.866\) the two bounds before the freely small regularizations are
  \end{aligned}
 \]
 The strict displayed conclusions retain slack for the modifications. Each changed seam has area tending uniformly to zero and curvature uniformly bounded by the rolling budget, so its signed Gauss mass tends to zero as well. These are necessary area bounds for the two actual closed annuli. Their construction with the requested reach and common first fundamental form remains open.
+
+## First normal moments of the same signed measures
+
+For any oriented patch \(D\), write \(S_D=\int_D N\,dA\) and \(W_D=\int_D NK\,dA\). The pushforward \(\mu_C=N_\#dA_C\) and the signed Gauss image \(\eta_C=N_\#(K\,dA_C)\) of the remaining material \(C=A\setminus B\) satisfy \(\mu_C\ge r^2|\eta_C|\) as measures. On a region \(\Omega\) where \(\eta_C\ge1\), the measure
+\[
+ \mu_C+r^2\eta_C-2r^2\mathbf1_\Omega\,d\omega
+\]
+is nonnegative. Its mass therefore dominates the length of its first vector moment. The extra term in the preceding area bound is at least
+\[
+ \left|S_A+r^2W_A-(S_B+r^2W_B)-2r^2\int_\Omega n\,d\omega\right|.
+\]
+If the Gauss homotopy strip contributes total variation \(\epsilon\), the displayed measure has negative mass at most \(2r^2\epsilon\). The first-moment estimate loses at most \(4r^2\epsilon\) in addition to the change in the displayed vector. This vanishes uniformly with the controlled crossing widths.
+
+Stokes' theorem gives \(S_{\rm south}=A_1E-\pi e\) up to the uniformly small first-jet error, where \(A_1\) is the planar area of the convex meridian at \(88/192\). Since it is a radius-\(.9\) outer parallel of a convex core and has perimeter 8.55, \(A_1\ge .9(8.55)-\pi(.9)^2=A_{\min}>5.15030\). Also \(W_{\rm south}=\pi(E-e)\) up to the same small error. On the north both signs reverse. Project the north moment onto \(e\), and the south one onto \(-e\). The common positive term is at least
+\[
+ C_*=\pi+.55A_{\min}+r^2\pi(1+.55).
+\]
+For the third capped disk the boundary vector area is \(\pi T_*\), so \(S_B=W_B=\pi T_*\) for that part. The \(e\)-projection of the elbow's \(S_B+r^2W_B\) is
+\[
+ P_b=\int_{86^\circ}^{224^\circ}\big[-2\sin x+(1+r^2)\sin^2x\big]\,dx .
+\]
+Here and in the following angular integrals the differentials are radians. The projection of the cap around \(e\) is \(\pi\sin^227^\circ\). Thus the north area bound gains at least
+\[
+ C_*-P_b-\pi(1+r^2)(e\cdot T_*)-2r^2\pi\sin^227^\circ>11.04424349 .
+\]
+
+The south return's negative-curvature panels contribute a nonnegative \(e\)-projection of \(S_B+r^2W_B\) because \(N\cdot e=G(s)\ge0\) and \(1-.1r^2>0\). Write \(w=190\pi/180\), \(s=1.98\), \(H=\cosh(s/\sqrt{10})\), \(G=\sinh(s/\sqrt{10})/\sqrt{10}\). The south sphere has radius \(a=H/\sqrt{1-G^2}\). Its retained sector contributes exactly \(-w[H^2+r^2(1-G^2)]/2\) in that projection. The flat panel contributes at least \(-1.854\sqrt{1-.55^2}\), since its normals are perpendicular to \(E\). Finally \(\int_{\Omega_S}e\cdot n\,d\omega=-(170\pi/180)\cos^257^\circ/2\). Together the directed bounds give a south gain greater than \(3.83208685\). The same calculation leaves reference lower bounds of \(22.12921816\), \(34.25395745\), and \(56.38317561\) for the two areas and their sum. All three stated bounds in the first paragraph allow positive smoothing widths.

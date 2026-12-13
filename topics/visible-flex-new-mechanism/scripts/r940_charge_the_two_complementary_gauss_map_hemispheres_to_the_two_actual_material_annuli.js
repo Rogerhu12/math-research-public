@@ -29,8 +29,20 @@ function evaluate(){
  const south=add(add(oldSouthBase,Q(1854,1000)),scale(mul(r2,uS),2));
  const elbowK=mul(scale(pi,.5),sub(trig(deg(224),true),trig(deg(86),true)));
  const north=add(add(Q(63271,10000),Q(120729,10000)),mul(r2,add(add(scale(pi,2),elbowK),scale(uN,2))));
+ const areaCore=add(mul(Q(9,10),Q(855,100)),scale(mul(pi,sq(Q(9,10))),-1));
+ const common=add(add(pi,mul(threshold,areaCore)),mul(r2,mul(pi,add(I(1),threshold))));
+ const sinIntegral=sub(trig(deg(86),true),trig(deg(224),true));
+ const sinSquare= sub(scale(deg(224-86),.5),scale(sub(trig(deg(448),false),trig(deg(172),false)),.25));
+ const projectedElbow=add(scale(sinIntegral,-2),mul(add(I(1),r2),sinSquare));
+ const northMoment=sub(sub(sub(common,projectedElbow),mul(mul(pi,add(I(1),r2)),tx)),scale(mul(mul(r2,pi),sq(s27)),2));
+ const kappa=root(Q(1,10)),x=mul(kappa,Q(198,100));let H=I(1),Gterm=x,G=x,Hterm=I(1);
+ for(let i=1;i<=8;i++){Hterm=div(mul(Hterm,sq(x)),I((2*i-1)*2*i));H=add(H,Hterm);Gterm=div(mul(Gterm,sq(x)),I((2*i)*(2*i+1)));G=add(G,Gterm);}
+ H=add(H,[0,1e-15]);G=mul(kappa,add(G,[0,1e-15]));
+ const sphericalMoment=scale(mul(deg(190),add(sq(H),mul(r2,sub(I(1),sq(G))))),.5);
+ const southMoment=sub(sub(sub(common,sphericalMoment),mul(Q(1854,1000),root(sub(I(1),sq(threshold))))),mul(r2,mul(deg(170),sq(cs57))));
+ const correctedSouth=add(south,southMoment),correctedNorth=add(north,northMoment);
  if(southAngle[0]<=0||northAngle[1]>=0)throw Error('uncovered directional caps');
- return {rows,southCap:uS,northCap:uN,southAngle,northAngle,tx,elbowK,south,north,both:add(south,north)};
+ return {rows,areaCore,projectedElbow,northMoment,southMoment,correctedSouth,correctedNorth,correctedTotal:add(correctedSouth,correctedNorth),southCap:uS,northCap:uN,southAngle,northAngle,tx,elbowK,south,north,both:add(south,north)};
 }
 if(require.main===module)console.log(JSON.stringify(evaluate()));
 module.exports={evaluate};

@@ -393,3 +393,5 @@
 - 已证明 [过半幅全带双端法向](results/R940-all-projections-with-both-terminal-normal-costs-on-the-half-diameter-equator.md) 管>1材>5.012同物，任双钟、任两标每一水平投影（同高任三维）由初闭内距支付。续上下盘同靶。
 
 - R940 已证明 [两侧各自必付的Gauss方向](results/R940-the-two-annuli-of-the-three-pole-handle-have-distinct-mandatory-gauss-directions.md)在.866管时南环>18.2970、北环>23.2096、共>41.5066；覆盖整钟790访407叶。 按同一三极柄材料两环定向与实际极盘计。
+
+- R940 已证明 [两侧各自必付的Gauss方向](results/R940-the-two-annuli-of-the-three-pole-handle-have-distinct-mandatory-gauss-directions.md)的有向面积矩把全时两环升至南>22.1290、北>34.2538、共>56.3828。
