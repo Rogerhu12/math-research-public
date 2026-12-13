@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: ee943fd4d4b34aef282165ef47d0f00211614100
+Latest README comparison: 979c77fcf09718267a069020c5ac8fd9c28e0791
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/4608c4be6b84ba75dda2d398227b287fb888e1ef/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -85,3 +85,5 @@ Latest README comparison: ee943fd4d4b34aef282165ef47d0f00211614100
 [R3126](results/R3126-full-terminal-arc-through-both-prescribed-endpoints.md) R3082 十三姿末档接入 R3066 的完整末段，保留全时 reach>.3307、整程 <30.48 及 [.972,1] <.409 ppb。
 
 [旧线性试算复现说明](notes/numerical-m2-tail-gate-nelder.md) 保留最优参数、原始输入和生成器。终端恢复后已续推。
+
+[R3130](results/R3130-curvature-tests-on-every-final-subsegment.md) 沿 R3114 饱和直线段，每个终段都有带符号的高斯曲率积分约束，整段有严格定量缺口。
