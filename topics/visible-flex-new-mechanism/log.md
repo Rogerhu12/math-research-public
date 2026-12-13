@@ -456,3 +456,5 @@
 - 2026-12-13 12:55:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 [鞍腰四独立行](results/R940-four-independent-stress-rows-for-the-alternating-height-geometry.md) 真解光程消幅后余强迫两行在极正则且独立，另两行极二型有独立奇部。任有限非零频与两偶均值同控。续全相位。
 
 - 2026-12-13 12:57 UTC 全局路线 [真角移 Airy 球的单一竖高有无穷材料角谱](results/R940-the-vertical-height-alone-has-infinite-material-angular-spectrum-on-the-exact-Airy-sphere.md)。最高实谐在两极间有一阶守恒量，度量半径斜率界迫有限竖高只容0、1模；双镜和真非圆腰排除此情形。
+
+- 2026-12-13 12:58:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 [非平腰精确变像闭球](results/R940-an-exact-image-changing-thick-sphere-with-alternating-heights-on-a-material-geodesic.md) 固定小e,d≠0全时同g，D<7.95，管≥.88，异时像≥c|d|Δt，离腰四标材>1.16|e| sin(πΔt/2)。仍欠.3D及达标脚本。
