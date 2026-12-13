@@ -382,3 +382,5 @@
 - 已证明 [真横链连十二标](results/R940-a-transverse-chain-of-true-moving-arcs-joins-the-two-rigid-caps-and-all-twelve-marks-on-the-twisted-sphere.md) 六鞍真弧每格跨1.35δ，正宽铰回程与两硬帽全标同g，初径<9.80310，管≥1，材>.3054D，像>.004。余一个开盘。
 
 - R940 已证明 [全材保面积真纵带](results/R940-a-single-material-area-form-and-total-curvature-through-a-twisting-sphere-with-a-whole-exact-strip.md) D初<9.8、管≥1、材>.302D、像>.00094；整球同面积形式及恒总均曲，纵带与十二小盘共g。余区仍有剪切和中间姿短路。
+
+- [同一真初靶、同一真闭像电影，仅三道任薄平环带承受全部谱误](results/R940-three-flat-transition-annuli-carry-all-gram-error-on-one-fixed-thick-sphere-with-large-motion-and-changing-images.md)。初径<3.12943、管>.318、末材>.3141D₀、去标正量与细化无关。整材面积精确，任有限次对数谱矩趋零、Gram的p<1/2次矩趋零；原环端框在1/2次矩已有非零下界。
