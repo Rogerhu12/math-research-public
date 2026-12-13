@@ -488,3 +488,5 @@
 - 2026-12-13 13:19:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 [大背景一偶标量](results/R940-one-scalar-test-at-the-pole-after-the-finite-closed-sphere-inverse.md) 加边线性逆后看两列极响应秩及一偶行极迹。奇正则行是真角导余子式，无须另验。续免预备带得到真同靶。
 
 - 2026-12-13 13:22:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任大静态球转真变像](results/R940-a-large-angular-background-yields-true-changing-images-without-a-prepared-meridian-band.md) 两种对称皆可，原帽无须粗糙准备。通过单球线性检验即在任意小极区改靶，真同g全时保留任意严格材幅和厚度余量。续静态球。
+
+- 2026-12-13 13:23:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [调和标架排末产品](results/R940-a-conformal-frame-excludes-the-terminal-product-in-the-delayed-turn-at-one-ppm.md) 三测地边强制平均余量>.809、1 ppm上界<.75。延迟弯道须改末直初形或其边界。
