@@ -39,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3045：The entire capitulation group is isotropic and the bottom global point detects simultaneous vanishing throughout the tower
 
 整个通常主部的主化核在每层为迷向子群，恰是无限层对偶的有限挠部在该层的像。指定真 Heegner 点在驯底层全局本原，等价于该伴随任一层、每一层或无限层的整个系数主部为零。[完整证明](results/R3045-the-entire-capitulation-group-is-isotropic-and-the-bottom-global-point-detects-simultaneous-vanishing-throughout-the-tower.md)。
+
+### R3046：The specified raw Heegner point generates the halfway orbit and its native first moment has full order over the quadratic base
+
+在同一密度 $1/64$ 集合，$X_1$ 的 $\theta^{1+(p-1)/2}$ 投影对数赋值为 $1/2+1/(p-1)$。指定原点在其野层生成整点格，原第一矩在 $K(\sqrt p)$ 的场群上限制后每层阶恰 $p^b$。[完整证明](results/R3046-the-specified-raw-heegner-point-generates-the-halfway-orbit-and-its-native-first-moment-has-full-order-over-the-quadratic-base.md)。

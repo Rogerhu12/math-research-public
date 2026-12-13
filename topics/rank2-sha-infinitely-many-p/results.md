@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3046（The specified raw Heegner point generates the halfway orbit and its native first moment has full order over the quadratic base）**。在同一密度 $1/64$ 集合，$X_1$ 的 $\theta^{1+(p-1)/2}$ 投影对数赋值为 $1/2+1/(p-1)$。指定原点在其野层生成整点格，原第一矩在 $K(\sqrt p)$ 的场群上限制后每层阶恰 $p^b$。[完整证明](results/R3046-the-specified-raw-heegner-point-generates-the-halfway-orbit-and-its-native-first-moment-has-full-order-over-the-quadratic-base.md)。
+
 - **R3045（The entire capitulation group is isotropic and the bottom global point detects simultaneous vanishing throughout the tower）**。整个通常主部的主化核在每层为迷向子群，恰是无限层对偶的有限挠部在该层的像。指定真 Heegner 点在驯底层全局本原，等价于该伴随任一层、每一层或无限层的整个系数主部为零。[完整证明](results/R3045-the-entire-capitulation-group-is-isotropic-and-the-bottom-global-point-detects-simultaneous-vanishing-throughout-the-tower.md)。
 
 - **R3044（The original one-sided isogeny quotient has residue degree divisible by the study prime at every point off the two diagonals）**。单侧表的同源比在两条对角线上恒一，短族其余每处剩余次数被研究素数整除，故对应差同时为单位。[完整证明](results/R3044-the-original-one-sided-isogeny-quotient-has-residue-degree-divisible-by-the-study-prime-at-every-point-off-the-two-diagonals.md)。
