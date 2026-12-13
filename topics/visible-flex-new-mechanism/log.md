@@ -380,3 +380,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-13 04:51:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [D 可双向弯曲斜壁的真闭环面](results/R940-a-full-curved-face-parameter-on-a-closed-rolling-torus-with-the-wide-material-crossings.md) 新增斜壁参数，全58644676胞交叠整锥管，参数区贯穿路径留>89.35共g、双标整管。余八盘g与面积方程。
 
 - 2026-12-13 04:51:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[24个同中间四分姿](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#all-24-junctions-now-use-the-same-sixth-middle) 首隙三姿细解抽样45.605、78.017、72.388 ppm，余21姿沿用。续修整段曲率和谱。 改 .github/workflows/arclength-oval-direct-physical-positions.yml 复用四分姿并加密首隙，另修五姿扇区下标。
+
+- 2026-12-13 04:56:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 [物理中面仅比位置，保全标](results/R940-true-labels-from-positions-alone-with-effective-whole-time-error-on-a-physical-target.md) 无导数比较，全时谱≤E+20u+152(E+7u)²、管≥R(1−u/2)，u=位差/R。足找C⁰连通合格姿集。
