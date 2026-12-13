@@ -25,3 +25,5 @@
 - [R3180](results/R3180-free-height-meridian-dual.md) 原球第 19 钟允许任意法高和角函数，整肩 95 次切向多项式仍不能达到所需价格。
 
 - [R3222](results/R3222-intrinsic-flatness-at-an-attached-bend.md) 在解析片内，光滑极限主动线的第一弯点只能在退化临界零曲率点。负曲率有理三角片只需有限阶。
+
+- [R3144](results/R3144-fifteen-interval-program.md) 以 14 个向量位移连接 15 个整时间段，保几何和全域 ppm 粗界，两持出网由 1.492808 降至 1.436121、1.436123 ppb。

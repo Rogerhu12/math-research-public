@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 12d10795b86b58f058b8519e5c3781c8400cd1a9
+Latest README comparison: 2aee75a84fb7c353a146f71b38c86b24aae69cb3
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/3ef53c913df7f8d6fdb62c5509e389a1823164c8/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -73,3 +73,5 @@ Latest README comparison: 12d10795b86b58f058b8519e5c3781c8400cd1a9
 [八压力时刻联立试算](notes/2026-12-13-eight-pressure-schur.md) 联立更新后仍超标，两网峰约 .02453 ppb。
 
 [R3222](results/R3222-intrinsic-flatness-at-an-attached-bend.md) 在解析片内，光滑极限主动线的第一弯点只能在退化临界零曲率点。负曲率有理三角片只需有限阶。
+
+[R3144](results/R3144-fifteen-interval-program.md) 以 14 个向量位移连接 15 个整时间段，保几何和全域 ppm 粗界，两持出网由 1.492808 降至 1.436121、1.436123 ppb。
