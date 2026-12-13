@@ -6,6 +6,8 @@
 
 ## 目前最接近的闭球
 
+[Airy 球整腰与负带可同姿配准](results/R940-all-waist-labels-and-the-negative-belt-of-the-Airy-sphere-stay-below-the-required-quarter-turn-motion.md)。双镜凸平腰在整段弧长钟下离半径 r+π(C−r)/4 的圆至多 π(C−r)/4，轴转配准所有角移；原极径>4.05，r=.53 时整腰误差<.18230D₀，负带及两极的 .90 内径邻域亦低于 .30D₀。
+
 [同一固定非零腰振幅的全阶闭球族](results/R940-one-all-orders-deformation-changing-the-images-around-a-fixed-exact-angular-motion.md)对同一 δ 族、同一时域给每阶误差 ≤Cₙ|δ|ⁿ，任两刻像距 ≥c|δ||t−s|，材幅 >.52|e||t−s|，初径<4.4、管≥.53。固定 δ≠0 的误差收敛和三成材幅仍缺。[严格正曲率区的角向指数衰减](results/R940-positive-curvature-of-a-rotational-C2-metric-forces-exponential-angular-decay-even-for-C2-embeddings.md)仅需 C² 旋转度量及 C² 实嵌入。紧正子带上的旋转应力不能给逐频幂次代价。若零曲率圈有逐频幂次迹下界，按频率向该圈缩小支持则可保全频光滑静态控制；真实闭球的该迹仍待证。
 
 [大幅动腰的全时间出口控制](results/R940-dense-simultaneous-control-of-an-entire-exit-circle-for-all-times-on-a-large-moving-belt.md)在同一真闭载体（初径<2.95、管>.300、材幅>.90403）上给出严格负带的一阶稠密性。外部两帽的同靶仍待闭合。[另一张精确 Airy 闭球](results/R940-an-exact-nonrotational-embedding-of-a-thick-rotational-sphere-and-a-continuous-material-motion.md)有非旋转厚嵌入，D<4.4、管≥.54，其连续等距角移保同一像。[正区粗径准备](results/R940-every-even-harmonic-of-the-rotational-bending-stress-on-one-closed-Airy-sphere.md)使旋转应力的所有非零偶模同时可控。[双分支消元及全频控制费用](results/R940-static-material-controls-detect-every-nonzero-phase-mode-of-each-visible-stress-on-the-exact-Airy-sphere.md)把它扩展到任意有限组在该控制区独立的应力。每一偶模的径向 Gram 矩阵正定；由其逆给出的全频最小能量可对光滑目标发散。打开真实等距路径须控制该闭球自身非线性余项的费用。
