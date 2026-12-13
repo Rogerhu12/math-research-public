@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：b34933864deee26d5e8a9e782d0e868c84f50b2b。
+最近已读公开根与本题 README 的提交：ffad0be79fb7a38c8806e957a928a1138f1c912a。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -16,7 +16,7 @@
 
 [实三次联合](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 一阶降至.0002983，末采样D达3.15476，.315焦检不足，时间窗缩小。续按实径拟合。
 
-[十七姿四隙](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 实三次24次升阶采点界125至278 ppm，焦全超。续分隙改中点。 [峰线碰撞二择](results/R940-only-collisions-of-peak-directions-matter-in-the-compact-spatial-limit.md) 严余量正极限须同一空间方向正负峰互换，或双号处逼近同号峰线分叉；斜交两线仍可解。续紧性实证。 [前项](notes/2026-12-13-1920-open-patches-and-a-new-seventeen-position-fit.md)。
+[十七姿四隙](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 实三次24次升阶采点界125至278 ppm，焦全超。续分隙改中点。 [两轮接全时](results/R940-two-passes-in-time-for-local-descent-rules-without-common-frames.md) 按时间帽奇偶逐轮重算，允许各极限图独立选频与方向，免跨图兼容。续混合材料修正。 [前项](notes/2026-12-13-1920-open-patches-and-a-new-seventeen-position-fit.md)。
 
 [正腰交替精确变像](results/R940-exact-change-of-image-for-an-alternating-geodesic-in-positive-curvature.md) D<2.001、管>.250、材>2.412|e|，去标≥cₑΔt。小幅，续实幅。限流恢复后四条已补。 [跨腰有号高度](results/R940-signed-height-across-the-alternating-waist-under-all-rigid-alignments.md) 正反配准共用一标量，保异侧高度与三维差；小交替真球得等式。续直接升腰。
 

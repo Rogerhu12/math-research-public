@@ -356,3 +356,5 @@
 - R940 已证明 [真平座连刚帽](results/R940-smooth-rotating-end-caps-with-connected-flat-entrances-and-full-reach.md) 扭盒磨光成C∞球，双刚帽直达平座，D初<9.80310、全管≥1、材>.3054D、像>.004。侧壁待等距。
 
 - R940 已证明 [真扭盒长带接口](results/R940-joining-a-thin-axial-helicoid-to-both-rotating-caps-on-the-true-shell.md) 纯螺面接两端平座，滚动框整长对数接壳；可换同领中央带，保全管和十二标。待补侧壁共同g。
+
+- R940 已证明 [两轮接全时](results/R940-two-passes-in-time-for-local-descent-rules-without-common-frames.md) 按时间帽奇偶逐轮重算，允许各极限图独立选频与方向，免跨图兼容。续混合材料修正。
