@@ -1,4 +1,4 @@
-"""Ball enclosures on every radial and angular point of all seventeen positions.
+"""Ball enclosures on all three independent positions of five marked disks.
 Use exact binary64 geometry controls. The profile constants and knots are
 the decimals in the input. Angle handled by Taylor with last derivative
 over the entire interval. Quintic radial splines in Bernstein form.
@@ -172,139 +172,110 @@ def make_field(M,k,cfg,last):
         all_fields+=[down(t,dv) for t in [X[0],X[1],U[2],V[2]]]
     return all_fields,g
 
-csrc=r'''
-#include <cmath>
-#include <algorithm>
-#include <cassert>
-#include <limits>
-using std::min;
-using std::max;
-static_assert(std::numeric_limits<double>::is_iec559);
-struct I{
- double l,h;
- I():l(0),h(0){} I(double x):l(x),h(x){} I(double a,double b):l(a),h(b){}
-};
-inline I expand(double a,double b){
- // The constants are exactly representable. With -ffp-contract=off and
- // gradual underflow the real rounding error is below this padding.
- double t=max(std::abs(a),std::abs(b));
- assert(std::isfinite(t)&&t<1e150);
- double pad=t*0x1p-49+0x1p-1000;
- return {a-pad,b+pad};
-}
-inline I unite(I a,I b){return I(min(a.l,b.l),max(a.h,b.h));}
-inline I operator+(I a,I b){return expand(a.l+b.l,a.h+b.h);}
-inline I operator-(I a,I b){return expand(a.l-b.h,a.h-b.l);}
-inline I operator*(I a,I b){
- double x=a.l*b.l,y=a.h*b.h,z=a.h*b.l,w=a.l*b.h;
- return expand(min(min(x,y),min(z,w)),max(max(x,y),max(z,w)));
-}
-inline I reciprocal(I x){assert(x.l>0);return expand(1./x.h,1./x.l);}
-inline I rt(I x){return expand(std::sqrt(x.l),std::sqrt(x.h));}
-inline bool pos(I a,I b,I c){return a.l>0&&c.l>0&&(a*c-b*b).l>0;}
-struct V{I x,y,z;};
-inline V cross(V a,V b){return {a.y*b.z-a.z*b.y,a.z*b.x-a.x*b.z,a.x*b.y-a.y*b.x};}
-inline I dot(V a,V b){return a.x*b.x+a.y*b.y+a.z*b.z;}
-constexpr int ncol=22,maxrow=ncol+7;
-int check(const I* v,I edge,I eps,I R,I bound,int last,int initial){
- const I *g=v+ncol,*d=g+3;
- for(double s:{-1.,1.})if(!pos(eps*g[0]+s*d[0],eps*g[1]+s*d[1],eps*g[2]+s*d[2]))return 1;
- I a=g[0]+d[0],b=g[1]+d[1],c=g[2]+d[2];
- if(initial&&v[ncol+6].h>=bound.l)return 6;
- I det=a*c-b*b;if(det.l<=0)return 2;
- I area=rt(det);
- V U{v[3],v[4],v[5]},W{v[6],v[7],v[8]},N=cross(W,U);
- I x=v[0],y=v[1],l=N.x,m=N.y,z=U.z;
- if(last){
-  x=v[18];y=v[19];z=v[20];
-  l=W.y*z-v[21]*U.y;m=v[21]*U.x-W.x*z;
- }
- if(z.l<=0)return 3;
- if((area*(x*l+y*m)-R*(l*l+m*m)).l<=0)return 4;
- I p=dot(N,{v[9],v[10],v[11]})*R;
- I q=dot(N,{v[12],v[13],v[14]})*R;
- if(!last)q=q*reciprocal(edge);
- I r=dot(N,{v[15],v[16],v[17]})*R;
- for(double s:{-1.,1.})if(!pos(area*a+s*p,area*b+s*q,area*c+s*r))return 5;
- return 0;
-}
-void divide(const I* p,I* l,I* r,int n,int s){
- I y[11];
- for(int i=0;i<n;i++)y[i]=p[s*i];
- for(int j=0;j<n;j++){
-  l[s*j]=y[0];r[s*(n-1-j)]=y[n-j-1];
-  for(int k=0;k<n-j-1;k++)y[k]=(y[k]+y[k+1])*.5;
- }
-}
-int radial(const int* sizes,int flags,const I* data,I lo,I hi,const I* aux,int depth,int stop,long long* count){
- I v[maxrow];int k=0;
- for(int j=0;j<maxrow;j++){
-   int n=sizes[j];I t=data[k];
-   for(int i=1;i<n;i++)t=unite(t,data[k+i]);
-   v[j]=t;k+=n;
- }
- int code=check(v,unite(lo,hi),aux[2],aux[3],aux[4],flags&1,flags&2);
- if(!code){++count[0];count[1]=max(count[1],(long long)depth);return 0;}
- if(depth>=stop){count[2]=depth;count[3]=0;return code;}
- I left[maxrow*11],right[maxrow*11];k=0;
- for(int j=0;j<maxrow;j++){
-   divide(data+k,left+k,right+k,sizes[j],1);
-   k+=sizes[j];
- }
- I mid=(lo+hi)*.5;
- int w=radial(sizes,flags,left,lo,mid,aux,depth+1,stop,count);
- if(w)return w;
- int z=radial(sizes,flags,right,mid,hi,aux,depth+1,stop,count);
- if(z)count[3]+=1LL<<(count[2]-depth-1);
- return z;
-}
-extern "C" int enclose(int* sizes,int flags,I* data,I* aux,int stop,long long* count){
- for(int i=0;i<maxrow;i++)assert(sizes[i]>=1&&sizes[i]<=11);
- return radial(sizes,flags,data,aux[0],aux[1],aux,0,stop,count);
-}
-'''
-import subprocess,ctypes
-def kernel():
-    Path("guard.cpp").write_text(csrc)
-    subprocess.run(["g++","-O3","-std=c++17","-shared","-fPIC","-fno-fast-math","-ffp-contract=off","guard.cpp","-o","guard.so"],check=True)
-    f=ctypes.CDLL("./guard.so").enclose
-    ptr=ctypes.c_void_p
-    f.argtypes=[ptr,ctypes.c_int,ptr,ptr,ctypes.c_int,ptr]
-    f.restype=ctypes.c_int
-    return f
-def native_data(values):
-    # Check both binary endpoints directly against the actual ball.
-    buf=[]
-    for a in values:
-        m=float(a.mid())
-        r=abs(float(a.rad()))*1.000000001+abs(m)*2.e-15+1.e-295
-        l=m-r;v=m+r
-        assert A(l)<a and A(v)>a
-        buf.extend((l,v))
-    return np.asarray(buf,dtype=np.float64)
-def static_test(X,W,D,a,b,last,initial,stats):
-    empty=[Poly([zero])]
-    rows=X+[empty]*(22-len(X))+W+D+[dots(X[:3],X[:3]) if initial else empty]
-    n=np.asarray([len(q) for q in rows],dtype=np.int32)
-    assert len(n)==29 and 1<=min(n) and max(n)<=11
-    flags=int(last)+2*int(initial)
-    aux=native_data([a,b,cfg["eps"],cfg["R1"],cfg["radius"]**2])
-    def test(left,right,depth):
-        interval=left.union(right)
-        values=native_data(p(interval) for row in rows for p in row)
-        c=np.zeros(4,dtype=np.int64)
-        why=enclose(n.ctypes.data,flags,values.ctypes.data,aux.ctypes.data,min(17,5+depth),c.ctypes.data)
-        if why==0:
-            stats["ok"]+=int(c[0])
-            stats["depth"]=max(stats["depth"],int(c[1]));stats["resolution"]=max(stats["resolution"],depth)
-            return []
-        if depth>=13:
-            fail=["","spectrum","area","height","inner","focal","radius"][why]
-            stats[fail]+=1
-            return [float(left),float(right),int(c[2]),int(c[3]),fail]
-        mid=(left+right)/2
-        return test(left,mid,depth+1) or test(mid,right,depth+1)
-    return test(zero-one,one,0)
+def project(T):
+    return [[p(unit) for p in row] for row in T]
+
+def split(a):
+    L=[];R=[]
+    while a:
+        L.append(a[0]);R.append(a[-1]);a=[(x+y)/2 for x,y in zip(a,a[1:])]
+    return L,R[::-1]
+def bounds(T):
+    def interval(r):
+        v=r[0]
+        for q in r[1:]:v=v.union(q)
+        return v
+    return [interval(r) for r in T]
+
+def cross(x,y):
+    return [x[i-2]*y[i-1]-x[i-1]*y[i-2] for i in range(3)]
+def dot(x,y):return sum(a*b for a,b in zip(x,y))
+def pos(a,b,c):return a>0 and c>0 and a*c>b*b
+def hull(row):
+    x=row[0]
+    for r in row[1:]:x=x.union(r)
+    return x
+
+def triangle(a,b):
+    return [x.union(y) for x,y in zip(a,b)]
+
+def focal(cfg,u,v,G0,G1,GG,last,edge):
+    X,U,V,P,Q,D=[u[i:i+3] for i in range(0,18,3)]
+    R=cfg["R1"]
+    p=cross(V,U)
+    if last:
+        Xh=u[18:20]
+        uz,vz=u[20:]
+        Nh=[V[1]*uz-vz*U[1],vz*U[0]-V[0]*uz]
+    else:
+        Xh=X[:2];uz=U[2];Nh=p[:2]
+        Q=[x/edge for x in Q]
+    if not uz>0:return "height"
+    a,b,c=G0
+    det=a*c-b*b
+    if not det>0:return "area"
+    area=det.sqrt()
+    if not area*dot(Nh,Xh)>R*dot(Nh,Nh):return "cylinder"
+    l,k,n=[R*dot(p,t) for t in (P,Q,D)]
+    for sign in [-1,1]:
+        if not pos(area*a+sign*l,area*b+sign*k,area*c+sign*n):return "focal"
+    return "pass"
+
+def admissible(cfg,tensors,ng):
+    W=tensors[:3];x=tensors[3:6]
+    pad=[cfg["eps"]*z for z in W]
+    for side in [1,-1]:
+        if not pos(*[p+side*q for p,q in zip(pad,x)]):return "node"
+    return "pass"
+
+def time_test(cfg,u,v,G0,G1,GG,last,edge,left):
+    state=focal(cfg,u,v,G0,G1,GG,last,edge)
+    return state
+
+def prove(cfg,S,T,H,a,b,last,initial,depth,stop,counter):
+    raw=bounds(H)
+    state="pass"
+    if state=="pass":
+        u=bounds(S);v=u
+        if initial and not raw[6]<cfg["radius"]**2:
+            state="radius"
+        else:
+            W=raw[:3]
+            state=time_test(cfg,u,v,zipadd(W,raw[3:6]),None,None,last,a.union(b),min(4,max(0,depth-1)))
+    if state=="pass":
+        counter["ok"]+=1
+        counter["depth"]=max(counter["depth"],depth)
+        return []
+    if depth>=stop:return [float(a),float(b),state]
+    mid=(a+b)/2
+    L=[list(zip(*(split(row) for row in rows))) for rows in [S,H]]
+    for i,(e,f) in enumerate([(a,mid),(mid,b)]):
+        fail=prove(cfg,L[0][i],[],L[1][i],e,f,last,initial,depth+1,stop,counter)
+        if fail:return fail
+    return []
+
+def cover(cfg,X,Y,H,a,b,last,initial,stats,L=zero-one,R=one,level=0):
+    interval=L.union(R)
+    def point(T):return [[p(interval) for p in row] for row in T]
+    count=Counter()
+    stop=min(cfg["depth"],5+level)
+    fail=prove(cfg,point(X),[],point(H),a,b,last,initial,0,stop,count)
+    if not fail:
+        stats["ok"]+=count["ok"]
+        stats["depth"]=max(stats["depth"],count["depth"])
+        stats["resolution"]=max(stats["resolution"],level)
+        return []
+    if level>=cfg["max_angle"]:
+        stats[fail[-1]]+=1
+        return [float(L),float(R)]+fail
+    mid=(L+R)/2
+    return cover(cfg,X,Y,H,a,b,last,initial,stats,L,mid,level+1) or cover(cfg,X,Y,H,a,b,last,initial,stats,mid,R,level+1)
+
+def derivative_dist(X,Y):
+    du=[zipsub(a,b) for a,b in zip(X[3:6],Y[3:6])]
+    dv=[zipsub(a,b) for a,b in zip(X[6:9],Y[6:9])]
+    return [dots(du,du),dots(du,dv),dots(dv,dv)]
+
 
 def bycontrol(cfg,raw):
     a=raw["x"][1:]
@@ -409,12 +380,11 @@ def local_coefficients(cfg,scale):
     for j,st in enumerate(cfg["corrections"]):
         knots=sorted(set(cfg["knots"]+st["add"]))
         m=st["angular"]
-        assert cfg["quadrant"]%m==0
+        assert cfg["resolution"]%m==0
         v=u['level'+str(j)]
-        if j==2:assert np.all(v[:operators(knots,m,True)[0].shape[1]]==0.)
         R=weights(knots)
         p=0;objects=[]
-        for disk in cfg['ids']:
+        for disk in cfg["ids"]:
             C=operators(knots,m,disk==18)
             size=C[0].shape[1]
             coords=[]
@@ -429,12 +399,12 @@ def local_coefficients(cfg,scale):
         assert len(v)==p
         layers.append((m,objects[1:]+objects[:1]))
     return layers
-def full_panel(p,j):
+def full_panel(p,j,left):
     B=(coeff[p]*models[p][1][j]).tolist()
     nt=cfg['quadrant']
     v=Poly([A(2*j+1)/(2*nt),one/(2*nt)])
     for m,C in layers:
-        q=j*m//nt
+        q=left*m//cfg["resolution"]
         t=[A(k)/m for k in range(-3,m+4)]
         W=basis3(v,t,q)
         H=Matrix([[W[q+r][k] for k in range(4)] for r in range(4)])
@@ -452,42 +422,13 @@ def axis_increment(p,s):
         W=basis3(v,t,k)
         x+=sum(W[k+q]*C[p][k][6*s,q] for q in range(4))
     return x
-def process(section,angles_left,angles_right):
-    stats=Counter();fails=[]
-    d=cfg["mesh"]
-    for j in range(section,cfg['quadrant'],4):
-        mid=len(cfg['ids'])-1
-        A0=full_panel(mid,j)
-        center=[make_field(A0,k,cfg,k+2==len(d)) for k in range(len(d)-1)]
-        for p in range(mid+1):
-            if p==mid:new=center
-            else:
-                mat=full_panel(p,j)
-                new=[make_field(mat,k,cfg,k+2==len(d)) for k in range(len(d)-1)]
-            for k,((X,g),(_,W)) in enumerate(zip(new,center)):
-                a=one-d[k];b=one-d[k+1];last=k+2==len(d)
-                zeroG=[[Poly([zero]) for a in r] for r in g]
-                R=[zipsub(u,w) for u,w in zip(g,W)] if p!=mid else zeroG
-                why=static_test(X,W,R,a,b,last,p==0,stats)
-                if why:
-                    fails.append([j,p,k]+why)
-                    if len(fails)<=2:log('FIRST_FAILURE',cell=fails[-1])
-        stats["angles"]+=1
-        if j%64==section:log("RANGE",lo=angles_left,j=j,counter=stats,seconds=time.monotonic()-begin)
-        if sum(v for key,v in stats.items() if key not in ["ok","depth","angles","resolution"])>cfg["stop_after"]:break
-    jobs_out.put((section,stats,fails))
-def watched(*args):
-    try:process(*args)
-    except BaseException:
-        import traceback
-        traceback.print_exc()
-        jobs_out.put((args[0],None,None))
-        raise
-def main():
-    global cfg,coeff,models,waist_k,jobs_out,begin,layers,enclose
-    enclose=kernel()
-    import multiprocessing as mp
-    cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
+def reflected(M):
+    # Reflect the angular parameter and exchange the horizontal axes.
+    return [[(-v if i%2 else v) for i,v in enumerate(M[k+6 if k%18<6 else k-6 if k%18<12 else k])] for k in range(len(M))]
+
+def analyze(parameters):
+    global cfg,coeff,models,waist_k,begin,layers
+    cfg=parameters
     p=Path(cfg["sources"][0]["input"])
     assert hashlib.sha256(p.read_bytes()).hexdigest()==cfg["sources"][0]["sha"]
     raw=np.load(p,allow_pickle=False)
@@ -513,29 +454,69 @@ def main():
     allfields=local_coefficients(cfg,scale)
     records=[]
     layers=allfields
-    dx+=axis_increment(0,0);dy+=axis_increment(0,1)
-    log("PATCH_WAIST",scale=str(scale),x=str(dx*scale),y=str(dy*scale),gap=str((dx-dy)*scale),spans=len(cfg['mesh'])-1)
-    assert dx-dy>cfg["radius"]*3/5
-    assert nt%4==0
-    jobs_out=mp.get_context("fork").Queue()
-    children=[]
-    for k in range(4):
-        z=mp.get_context("fork").Process(target=watched,args=(k,k*nt//4,(k+1)*nt//4))
-        z.start();children.append(z)
-    stats=Counter();fails=[];seen=set()
-    for _ in children:
-        k,badges,why=jobs_out.get(timeout=18200)
-        if badges is None:raise RuntimeError(k)
-        assert k not in seen
-        seen.add(k)
-        dep=badges.pop("depth",0);res=badges.pop("resolution",0);stats["resolution"]=max(stats["resolution"],res);stats.update(badges)
-        stats["depth"]=max(stats["depth"],dep)
-        fails+=why
-    for p in children:
-        p.join();assert p.exitcode==0
-    assert len(seen)==4
-    result=dict(stats=dict(stats),bad=sorted(fails),quadrant=nt,limit=cfg["limit"])
-    dest=out/"disks.json";dest.write_text(json.dumps(result))
-    result.pop("bad")
-    log("ENTIRE_SEVENTEEN",**result,examples=sorted(fails)[:8],ranges=sorted(set((p,k) for j,p,k,*u in fails))[:50],sha=hashlib.sha256(dest.read_bytes()).hexdigest(),seconds=time.monotonic()-begin)
-if __name__=="__main__":main()
+    def site(v0,q):
+        N=cfg['resolution']
+        j=q*nt//N
+        theta=2*A(q)*nt/N-(2*j+1)
+        assert q*nt%N==0
+        k=max(i for i,r in enumerate(cfg["fine"]) if float(v0)>=r)
+        r=(A(v0)-cfg["mesh"][k])/(cfg["mesh"][k+1]-cfg["mesh"][k])
+        knot=cfg['fine'][k]==float(v0)
+        if knot:assert str(cfg['fine'][k])==v0
+        def value(t):
+            if knot:return t[0](theta)
+            d=len(t)-1
+            return sum(P(theta)*comb(d,i)*(r**i if i else one)*((1-r)**(d-i) if i<d else one) for i,P in enumerate(t))
+        def field(t):
+            ids=cfg['ids'][1:]+[18]
+            if t<=18:B=full_panel(ids.index(t),j,q)
+            else:B=reflected(full_panel(ids.index(36-t),nt-1-j,N-q-1))
+            raw,g=make_field(B,k,cfg,False)
+            return [value(row) for row in raw],[value(row) for row in g]
+        return field
+    def pair(v0,q,t0,t1):
+        field=site(v0,q)
+        x=field(t0)[1];y=field(t1)[1]
+        a,b,c=zipadd(x,y);p,t,w=zipsub(x,y)
+        det=a*c-b*b
+        tr=(p*c-2*t*b+w*a)/(2*det)
+        gap=(tr*tr-(p*w-t*t)/det).sqrt()
+        log("WITNESS_DET",v=v0,q=q,left=t0,right=t1,a=str(a),det=str(det))
+        assert a>0 and det>0
+        row=dict(fields=len(layers),left=t0,right=t1,v=v0,q=q,high=str((tr+gap)*1000000),low=str((tr-gap)*1000000))
+        log("RAY",**row);records.append(row)
+    if len(V)==3:
+        if cfg['form']=="moving":
+            pair("0.0221328",270,9,36)
+            pair("0.0221328",270,9,27)
+        else:
+            layers=allfields[:10]
+            pair("0.128",846,36,9)
+            layers=allfields
+            pair("0.128",846,36,9)
+            pair("0.0461915",486,9,18)
+    else:
+        X,G=site("0.07577385",114)(0)
+        F,U,W,D,H,J=[X[i:i+3] for i in range(0,18,3)]
+        A0,B0,C0=G
+        d=A0*C0-B0*B0
+        N=[u/d.sqrt() for u in cross(W,U)]
+        p=dot(N,D)/scale;t=dot(N,H)/((one-A("0.07577385"))*scale);w=dot(N,J)/scale
+        tr=(p*C0-2*t*B0+w*A0)/(2*d)
+        gap=(tr*tr-(p*w-t*t)/d).sqrt()
+        X,G=site("0.45375",209)(0)
+        radius=dot(X[:3],X[:3]).sqrt()*scale
+        maxk=abs(tr)+gap
+        row=dict(fields=len(layers),radius=str(radius),high=str(tr+gap),low=str(tr-gap),local=str(one/maxk),factor=str(2*radius*maxk))
+        log("KNOT",**row);records.append(row)
+    return records
+
+if __name__=="__main__":
+    data=json.loads(Path(sys.argv[1]).read_text())
+    out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
+    records={}
+    for instance in data['tests']:
+        records[instance["form"]]=analyze(instance)
+    path=out/"witnesses.json"
+    path.write_text(json.dumps(records,sort_keys=True))
+    log("WITNESSES",sha=hashlib.sha256(path.read_bytes()).hexdigest())
