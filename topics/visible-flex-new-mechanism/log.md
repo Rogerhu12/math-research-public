@@ -136,3 +136,5 @@
 - 2026-12-13 06:59:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 [斜缝首四弯八维盒](results/R940-an-eight-parameter-exclusion-for-the-first-four-bends-with-complete-freedom-after-the-corner.md) 初末各自调前四弯曲率±.16，后段任改仍排100 ppm。须改变角向、长度或原臂。
 
 - 2026-12-13 07:00:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[17姿导数限步](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md) 第八层26.98万变量、60万足共谱抽样40.4102–40.4620 ppm，焦.994510。与前160角方案比较需同网离结点。 同母120角全网二阶正则43.5465–43.5509 ppm、焦.996152。
+
+- 2026-12-13 07:08:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [D 高U球两整真帽接成整环](results/R940-two-isometric-corridors-join-both-complete-caps-of-a-tall-closed-moving-U-through-one-negative-and-one-flat-side.md) D₀<5.20、全管>.53、双幅>1.61/.10，逐材面积、极距、体积、总均曲同守，整帽与负、平双廊精确；余两盘互镜。
