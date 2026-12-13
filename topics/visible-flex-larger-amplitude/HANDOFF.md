@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。同一闭材料球、初面诱导度量和时间范围，空间 C² 嵌入连续运动。全程 reach≥.1D₀，扣除刚体的材料位移≥.2D₀，像变严格为正，整球整时 Gram 误差≤1 ppm。D₀ 是初始整像直径。唯一未达成的是第 5 条，固定输入的加密须一直降到求解容差 .01 ppb。
 
-Latest README comparison: 71adcdb4260df54021da9ed5f3a2622b63b80f87
+Latest README comparison: 974ac6db2df25b73092939fa0752f32cd599fa8f
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -31,3 +31,5 @@ Latest README comparison: 71adcdb4260df54021da9ed5f3a2622b63b80f87
 [R3502](results/R3502-descent-after-material-relabelling.md) R3470 推至任意径向多项式换标，覆盖 R3494 后的新运动。
 
 [R3273](results/R3273-a-continuous-interval-through-the-third-position.md) R2698 的另一弧通至 .62903125，半距降 >.00473167。
+
+[R3396](results/R3396-a-further-strict-descent-on-the-entire-393-clock.md) R2151 的 393 钟全程降至 <1.095098034 ppb，真降 >.0534339。

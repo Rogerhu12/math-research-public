@@ -29,3 +29,5 @@
 - [R3502](results/R3502-descent-after-material-relabelling.md) R3470 推至任意径向多项式换标，覆盖 R3494 后的新运动。
 
 - [R3273](results/R3273-a-continuous-interval-through-the-third-position.md) R2698 的另一弧通至 .62903125，半距降 >.00473167。
+
+- [R3396](results/R3396-a-further-strict-descent-on-the-entire-393-clock.md) R2151 的 393 钟全程降至 <1.095098034 ppb，真降 >.0534339。
