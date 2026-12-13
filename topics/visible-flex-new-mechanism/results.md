@@ -368,3 +368,5 @@
 - R940 已证明 [两条真负曲率环口与返环必须承担的脐指标](results/R940-an-entire-moving-Airy-hemisphere-and-a-macroscopic-hairpin-share-one-thick-sphere-with-one-return-annulus.md#two-true-negative-boundary-circles-and-an-umbilic-that-a-return-must-carry)。3.65 整负肩的下口恰有四个简单渐近切点，完整 Airy 上口无渐近切点。两实盘仍在同一闭球，初径<9.97、管>1、六标>3.79。任何补环逐姿的无迹二型边界度为2，必有一连通脐点集横跨首末时间。
 
 - R940 已证明 [大背景一偶标量](results/R940-one-scalar-test-at-the-pole-after-the-finite-closed-sphere-inverse.md) 加边线性逆后看两列极响应秩及一偶行极迹。奇正则行是真角导余子式，无须另验。续免预备带得到真同靶。
+
+- R940 已证明 [任大静态球转真变像](results/R940-a-large-angular-background-yields-true-changing-images-without-a-prepared-meridian-band.md) 两种对称皆可，原帽无须粗糙准备。通过单球线性检验即在任意小极区改靶，真同g全时保留任意严格材幅和厚度余量。续静态球。
