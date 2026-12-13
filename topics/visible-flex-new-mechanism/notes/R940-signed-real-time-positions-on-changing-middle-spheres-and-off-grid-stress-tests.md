@@ -387,3 +387,25 @@ SHA-256 of the polar-label-1.npz outputs containing both extra fields, in table 
 - 4 — 844dc534ef43b5c3ec42acb27bed2afd10fcf1bd6aa86248a3d8cb00fdc8f137
 - 6 — 2fc880f8244f9a93271458c8c5771fda4cca73a41baa4f9edb56e851bcd9f704
 - 14 — 59c7c91efbc312f16ce3d9220ba6c70b3788c225503e997710d3ebc92ec8d9a7
+
+## Positive interpolation of the changes on 310 actual half-movie subintervals
+
+Numerical evidence, [positive interpolation and nodal hard guards](https://github.com/Rogerhu12/math-research-public/blob/e53afcb514f40b0d1615c30d482bfd111b048e91/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/e53afcb514f40b0d1615c30d482bfd111b048e91/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49163662059, archive 16699867212 SHA-256 331411c0e623fa51721adbfa0868d01304189ef975e00a1d3cbe68f2774473ac. Use the same original middle and repaired whole family as for 199 stations. Keep the old physical time curves exactly, add only corrections interpolated with the two nonnegative linear weights between consecutive new stations, and extend by the old exchange. Use two equal parts on each of 43 old affine pieces and eight on each of the 28 cubics. This makes 310 moving stations plus the unchanged middle. At each moving station use a new 14903-variable spline and regular polar field. On each pass reject changes increasing the sampled metric peak at that station or exceeding the separate allowance for focal product, cylinder inequality, height, initial supporting ball or marked gap.
+
+The common quadrant test has 147492 sites. All 310 movable stations accepted a change at each pass. Time controls use the tensor polynomial of degree two or six on each subinterval, via floating point Bernstein conversion. The focal product at radius .298773 is sampled at the times of the conversion. The original largest moving-station sample was 98.52681 ppm.
+
+| pass | new station ppm | max sampled within pieces ppm | time-control ppm | largest focal sample |
+| --- | ---: | ---: | ---: | ---: |
+| 1 | 94.99194 | 94.99194 | 94.99194 | 0.99851971 |
+| 2 | 93.75764 | 93.75764 | 99.38730 | 0.99916851 |
+| 3 | 93.27173 | 99.71483 | 119.00750 | 0.99910096 |
+| 4 | 92.56559 | 106.46770 | 133.59592 | 0.99905219 |
+
+At pass one the largest time control moved to the boundary of pieces 36 and 37 (zero based). The initial radius test was 1.493194721 rounded up, and the waist gap exceeded .6 times the radius by .000565892. At pass four the gain at the stations continued, but piece 0 had an interior **sample** above 106.467 ppm and a control above 133.595 ppm. Piece 7 also had a control above 108.83 ppm. This is consistent with a negative metric defect on an affine chord between two corrected stations. Even positive interpolation cannot be charged solely at its vertices. The cylinder and height diagnostics remained strictly favorable at all the times and sites tested in these four passes. No unsampled geometry or metric assertion follows. Next split the subintervals at genuine interior positions and charge the resulting time controls.
+
+Output SHA-256 in order, layer-0.npy through layer-3.npy
+
+- e9d42f4c7e05e75e15b9b99a64673cc2af7be50321e0fb5ceb9a5a269ba4bb84
+- cc2f64293b0a119ec3d10d181784df2bcf9da08522f90a20510dd45b76f5c5ae
+- cfd783f465f63a7dc9095fefa6aa5c753d69298c64b380a2fa3c1b6a2bd24fd6
+- 1a3da0d36a5a1c5252c891208051d6e95b2c7601aa538ce3e01bf52759bb9aa8

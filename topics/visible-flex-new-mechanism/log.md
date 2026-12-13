@@ -296,3 +296,5 @@
 - 2026-12-13 22:05:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 [有限弦球分量](results/R940-exact-thick-components-from-finite-chord-and-ball-tests-with-no-distances-to-integrate.md) 固定H有理样点仅检双向三次弦价、点法球；各级H分量的逆极限正是同g厚C¹,¹等距分量。宏观两姿无需跨层相容。续反向恢复全时。
 
 - 2026-12-13 22:07:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 [有限点到全时光滑球](results/R940-a-linear-lift-of-every-finite-thick-component-to-whole-smooth-movies.md) 网半径l³，弦容差l³、法球l⁴，固定线性卷积直接给整球误O(l²)和管损O(l^(2/3))，可钉住中球。续压缩有限条件。
+
+- 2026-12-13 22:09:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[正权310段](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 冻结中球首轮采样控制94.992 ppm、焦<.99852。四轮站峰92.566，首段内部106.467，续分裂过峰实段。
