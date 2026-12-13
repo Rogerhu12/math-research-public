@@ -39,10 +39,6 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 
 ## 新增数学结论
 
-### R3319：One cyclotomic Miller product of the original graph and two fixed rational point values give the same unramified Kummer radical
-
-原图上的一个圆分 Miller 乘积和两条固定有理点的函数值给同一未分歧 Kummer 根式，控制参考值所需的域、局部幂及高度。[完整证明](results/R3319-one-cyclotomic-miller-product-of-the-original-graph-and-two-fixed-rational-point-values-give-the-same-unramified-kummer-radical.md)。
-
 ### R3320：The full local division of the original Stickelberger point and the exact denominator digits left by the primitive torsion norm
 
 原整点在研究位局部全可除，在全域的可除性仍是真问题。原始扭点范数给余下的精确分母位。[完整证明](results/R3320-the-full-local-division-of-the-original-stickelberger-point-and-the-exact-denominator-digits-left-by-the-primitive-torsion-norm.md)。
@@ -58,3 +54,7 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 ### R3323：Two independent Arakelov torsion classes from the original rational basis and the exact order of the original graph in the Arakelov class group
 
 原有理基的两个 Miller 值给独立的 Arakelov 扭类，原图的相应类按严格特化读实际阶。[完整证明](results/R3323-two-independent-arakelov-torsion-classes-from-the-original-rational-basis-and-the-exact-order-of-the-original-graph-in-the-arakelov-class-group.md)。
+
+### R3324：The complete primitive reduction divisor of the original Heegner point has trivial two-sided CM Artin symbol at the entire predicted depth
+
+对每个原点同余类的本原约化总除子，完整预测深度的双侧 CM Artin 符号全平凡，不能据总乘积区分有限性。[完整证明](results/R3324-the-complete-primitive-reduction-divisor-of-the-original-heegner-point-has-trivial-two-sided-cm-artin-symbol-at-the-entire-predicted-depth.md)。
