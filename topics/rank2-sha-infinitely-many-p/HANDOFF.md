@@ -43,3 +43,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3191：One projective number from two fixed algebraic weight-one forms has the exact original primary degree as its ramification order
 
 两固定古典权一形式在同一代数同源上给一个射影数。导子 $p^3$ 时其赋值乘 $p^2$ 精确为 $m+\lceil m/(p-1)\rceil$，$m$ 为原一元次数。[完整证明](results/R3191-one-projective-number-from-two-fixed-algebraic-weight-one-forms-has-the-exact-original-primary-degree-as-its-ramification-order.md)。
+
+### R3192：Both ordinary Heegner rows admit prime-to-$p$ isogenies over one fixed old field with polynomial normalized degree
+
+两条实际普通 Heegner 模商在同一固定旧射线域上有素于 $p$ 的双向同源，归一化次数均为 $O(p^{14})$。[完整证明](results/R3192-both-ordinary-heegner-rows-admit-prime-to-p-isogenies-over-one-fixed-old-field-with-polynomial-normalized-degree.md)。

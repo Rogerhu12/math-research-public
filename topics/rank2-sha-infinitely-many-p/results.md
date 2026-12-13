@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3192（Both ordinary Heegner rows admit prime-to-$p$ isogenies over one fixed old field with polynomial normalized degree）**。两条实际普通 Heegner 模商在同一固定旧射线域上有素于 $p$ 的双向同源，归一化次数均为 $O(p^{14})$。[完整证明](results/R3192-both-ordinary-heegner-rows-admit-prime-to-p-isogenies-over-one-fixed-old-field-with-polynomial-normalized-degree.md)。
+
 - **R3191（One projective number from two fixed algebraic weight-one forms has the exact original primary degree as its ramification order）**。两固定古典权一形式在同一代数同源上给一个射影数。导子 $p^3$ 时其赋值乘 $p^2$ 精确为 $m+\lceil m/(p-1)\rceil$，$m$ 为原一元次数。[完整证明](results/R3191-one-projective-number-from-two-fixed-algebraic-weight-one-forms-has-the-exact-original-primary-degree-as-its-ramification-order.md)。
 
 - **R3190（The entire native Selmer group in a self-adjoint isogeny kernel of a rank-zero reflection variety）**。全部大分裂处，任意 $e>j\ge1$，原反射域 $F_k$ 的通常 $p^{e-j}$-Selmer 群同时等于同一有理秩零迹核簇的有限通常群在自伴旋转下的核。逐处范数给原局部条件，单步整环上为交替双份。[完整证明](results/R3190-the-entire-native-selmer-group-in-a-self-adjoint-isogeny-kernel-of-a-rank-zero-reflection-variety.md)。
