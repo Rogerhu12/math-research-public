@@ -808,7 +808,6 @@ def main():
         dst=out/f"local-{j}.npz"
         np.savez_compressed(dst,**{f"level{k}":b for k,(g,b) in enumerate(history)})
         for q in [0,21,60]:
-            del_unused = None
             evaluate(check,T,q,True)
         log("COUPLED_END",level=j,peak=hi,sha=hashlib.sha256(dst.read_bytes()).hexdigest(),
             seconds=time.monotonic()-started,memory=memory())
