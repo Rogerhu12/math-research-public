@@ -49,3 +49,5 @@
 - [R3148](results/R3148-compact-shoulder-price.md) 原 393 钟的 19 号结点两侧、整个肩部校正支撑实降 >.0010348 ppb。全程不增且厚度达标，须压低支撑外峰值。
 
 - [R3169](results/R3169-eighteen-accurate-maps-on-the-full-joint-refinement.md) R2698 上新增三处半宽 $2^{-34}$ 的达标邻域。十八姿在整程 <21.80 ppb 版与三档联合加密版中都保留，后者四个域各降两次。
+
+- [R3173](results/R3173-twenty-one.md) 同一 R2698 初面新增三处达标闭域，二十一姿和中央弧同保四域两降。
