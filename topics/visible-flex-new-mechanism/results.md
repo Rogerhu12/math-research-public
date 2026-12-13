@@ -430,3 +430,5 @@
 - [两张真实返环的共形模数、两端谐角及内域面积必须同步](results/R940-two-physical-annuli-must-match-their-boundary-harmonic-clocks-and-area-transport-at-one-ppm.md)。β=.37 大盘配对在 1 ppm 下，真环宽差和两端谐角均值差都须小于 0.000004241，两圈非恒角位移合计均方根小于 0.00000368 弧度；可先用少数谐模筛真实外形，再用同一谐扩展注册检验形变。
 
 - R940 已证明 [双带大球转移](results/R940-two-negative-intervals-one-analytic-pole-test-and-five-conditions-for-a-true-motion.md) 两光程五行和极中心、二喷测试给真变像，原极光滑可用，允许负腰。续双共振代入。
+
+- R940 已证明 [双带双共振母球](results/R940-a-negative-equator-a-positive-bridge-and-a-second-resonant-saddle-annulus.md) 负正负正三简单口，D<4.15、管>.48，光程矩阵行列式>.0002884，I₄<−.01629，两带算术齐备。续真变像。
