@@ -96,3 +96,30 @@ It loses exactly \(|t_\sigma-a_\sigma|^2\) on that side, and is exact to first o
              u_\sigma\cdot t_\sigma\ \ge\ \sqrt{2}\,|(w_i,w_j)|.
 \]
 This condition remains exact for changes of the magnitude of \(t_\sigma\) along its reference ray. Omit the tautological self-pairs. For the material derivative matrix \(D\) of each affine triangle, the upper Gram inequality \(D^\top D\preceq G_+\) is a Schur constraint. The lower one is implied by \(D_0^\top D+D^\top D_0-D_0^\top D_0\succeq G_-\), at the known reference matrix \(D_0\). Its exact buffer is \((D-D_0)^\top(D-D_0)\). At a fixed trial metric tolerance the choices \(G_\pm=(1\pm e)g\) are affine in the unknown common static form \(g\). The prism, material atlas, and true marked and unmarked tests still apply to the resulting physical positions.
+
+## Exact face metrics without a mesh-size error term
+
+Finite vertex data admit direct certification of the registered face Gram, including all times and all material directions. This can replace the estimate proportional to \(h^2/R^2\). Put \(a_i=p_i-w_i\) and use the extension of the preceding section. The convex conjugate of the function before minorization is
+\[
+          g^*(k)=|k|^2/4+\max_i\{k\cdot a_i/2-|a_i|^2/4+|w_i|^2/2\}.
+\]
+For each material evaluation write \(Z=x+zv\). Introduce a vector \(k\), a scalar \(m\) and convex weights \(\lambda_i\) such that
+\[
+\begin{gathered}
+ m\ge m_i=k\cdot a_i/2-|a_i|^2/4+|w_i|^2/2,\quad
+ \lambda_i\ge0,\quad \textstyle\sum_i\lambda_i=1,\quad
+ \lambda_i(m-m_i)=0,\\
+ k=2Z-\textstyle\sum_i\lambda_i a_i,\qquad
+ Z\cdot k-|k|^2/4-m-|Z|^2/2=0,\qquad |z|\le b .
+\end{gathered}
+\]
+Indeed \(k\) maximizes \(Z\cdot k-g^*(k)\), the last equality sets \(F=0\), and \(k\) is unique by strong convexity. Four nonzero weights suffice by Carathéodory in three dimensions. Different admissible weight choices give the same \(G=k-Z=\nabla F(Z)\). If the prism assumptions and slope test are used, the zero height and the positive denominator \(s_0=G\cdot v\) are also uniquely determined.
+
+For the two material columns set \(B=dx+z\,dv\) and \(C=s_0 B-vG^\top B\). Then the exact face Gram is \(C^\top C/s_0^2\). The tests against two material forms are precisely
+\[
+        C^\top C-s_0^2 g_-\succeq0,\qquad
+        s_0^2 g_+-C^\top C\succeq0 .
+\]
+They hold one-sided on all triangle boundaries. These constraints can be checked on each active subset or on the displayed system directly. With semialgebraic moving vertices, columns, and target forms this is an exact finite real-algebraic verification over the whole spatial and temporal domain. The same evaluation on two neighboring closed faces gives their complete differential jump for material smoothing. At any vertex, edge or mixed-cell tie \(G\) stays single-valued. For the geometric radius, it is sufficient to test \(|G|\ge r\) on all these prism roots. The previously derived [weighted skin mixed-cell formulas](R940-prescribed-interior-and-exterior-ball-centers-give-an-explicit-skin-with-exact-hard-contact-and-a-variance-price-for-every-free-normal.md) give an additional spatial test by power faces and focal values. The registered formula here evaluates the actual pullback tensor, which is needed for a single material metric.
+
+For an exactly specified analytic hard continuum the supremum over the additional sites must also be controlled. A finite active-site computation by itself proves the assertion for its finite input. Keeping an entire hard collar can instead use its true upper and lower obstacles with rigorous interval bounds.
