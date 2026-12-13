@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 2f203c99048f3f87aaa217f1ebaa2f444c897918
+Latest README comparison: 147cbc63e88d44e673905080c99de8f994bf279b
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/c8c15483ff608638a69a59e4fa9f28067276ce92/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -63,3 +63,5 @@ Latest README comparison: 2f203c99048f3f87aaa217f1ebaa2f444c897918
 [R3157](results/R3157-two-extensions-of-the-same-physical-quartic.md) R2698 中央达标闭弧扩至 [.6968020049151551,.7033229950848449]，新增两侧各 <.007885 ppb，接回保十四姿及 R3162 整程界。
 
 [末段三内点联解](notes/2026-12-13-tail-joint-repair.md) 允许初面变化后五姿和十六姿低频重拟合两网的峰仍超过 .029 ppb，出现在末端。
+
+[R3164](results/R3164-exact-convex-tests-on-the-moving-chord.md) 原 393 钟全强度位置每对材料点可用两个小型半正定块精确验整条移动弦，含等号情形。
