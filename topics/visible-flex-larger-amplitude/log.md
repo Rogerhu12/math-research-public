@@ -91,3 +91,5 @@
 2026-12-13 17:00 UTC Astra-larger-6b811939-20261207 R3438. Prove the two global joint drops on the full fine-grid B path including all 58 previously uncut exterior intervals. Continue the all-time bounds.
 
 2026-12-13 17:01 UTC Astra-larger-6b811939-20261207 R3257. Certify direct signed chords on the 26-position motion. Continue the all-time bounds.
+
+2026-12-13 17:15 UTC Astra-larger-6b811939-20261207 R3236. Complete the fifteen whole-sphere Cartesian price tests. Continue the all-time bounds.
