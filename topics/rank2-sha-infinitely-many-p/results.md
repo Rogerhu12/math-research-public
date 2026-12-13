@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2909（One nonliftable weight-one class at first-power level gives the original horizontal derivative with exact precision）**。三次 Frobenius 平凡时，一侧两支取差在一次水平下降为权一尖点形式。两个迹全零，Fricke 负号，整上同调障碍恰为 $p^a$ 阶。其单个水平 CM 取值在两型所有充分大研究素数处无损读原一导，最低赋值 $\min(a,v)$ 正密度可达。[完整证明](results/R2909-one-nonliftable-weight-one-class-at-first-power-level-gives-the-original-horizontal-derivative-with-exact-precision.md)。
+
 - **R2908（A Pfaffian of mixed residues of genuine CM points detects the first possible coefficient of the bounded cubic Brandt table at the same third prime）**。在同一第三正则分裂素数，惯性导数真点对的混合剩余 Pfaffian 检测整张三次 Brandt 表首个可能系数，覆盖全模 $p$ Selmer 基，且任意交错矩阵可在正密度族上规定。[完整证明](results/R2908-a-pfaffian-of-mixed-residues-of-genuine-cm-points-detects-the-first-possible-coefficient-of-the-bounded-cubic-brandt-table-at-the-same-third-prime.md)。
 
 - **R2907（A fixed cubic cyclotomic unit evaluates the entire original ordinary logarithm on its actual exterior prime divisors）**。以固定三次圆分单位在原真双差角的实际外素因子处取幂剩余之和，按每层精度无损读出原普通导数。[完整证明](results/R2907-a-fixed-cubic-cyclotomic-unit-evaluates-the-entire-original-ordinary-logarithm-on-its-actual-exterior-prime-divisors.md)。

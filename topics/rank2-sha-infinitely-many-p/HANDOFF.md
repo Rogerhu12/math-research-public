@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：aa406b7b3d45d66970f93d322f8e002babab0df3
+最近读过的提交：4ca6ec8dcd71054586366a6c03d7df44831f7b0e
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -32,14 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2906：A cross-prime exact sequence in a finite quadratic capitulation kernel on synchronized tame layers
-
-四旧处同步的 tame 层上，占比 $1-p^{-b}$ 的角色分量中两通常二 Selmer 子空间相同。原新点模二恰为有限伴随二主部的二次限制核，余商给原二挠。循环主化一项阶 $p^a$ 的类迫有限核至少有 $2^{p^a-1}$ 个元素。[完整证明](results/R2906-a-cross-prime-exact-sequence-in-a-finite-quadratic-capitulation-kernel-on-synchronized-tame-layers.md)。
-
-### R2907：A fixed cubic cyclotomic unit evaluates the entire original ordinary logarithm on its actual exterior prime divisors
-
-以固定三次圆分单位在原真双差角的实际外素因子处取幂剩余之和，按每层精度无损读出原普通导数。[完整证明](results/R2907-a-fixed-cubic-cyclotomic-unit-evaluates-the-entire-original-ordinary-logarithm-on-its-actual-exterior-prime-divisors.md)。
-
 ### R2908：A Pfaffian of mixed residues of genuine CM points detects the first possible coefficient of the bounded cubic Brandt table at the same third prime
 
 在同一第三正则分裂素数，惯性导数真点对的混合剩余 Pfaffian 检测整张三次 Brandt 表首个可能系数，覆盖全模 $p$ Selmer 基，且任意交错矩阵可在正密度族上规定。[完整证明](results/R2908-a-pfaffian-of-mixed-residues-of-genuine-cm-points-detects-the-first-possible-coefficient-of-the-bounded-cubic-brandt-table-at-the-same-third-prime.md)。
+
+### R2909：One nonliftable weight-one class at first-power level gives the original horizontal derivative with exact precision
+
+三次 Frobenius 平凡时，一侧两支取差在一次水平下降为权一尖点形式。两个迹全零，Fricke 负号，整上同调障碍恰为 $p^a$ 阶。其单个水平 CM 取值在两型所有充分大研究素数处无损读原一导，最低赋值 $\min(a,v)$ 正密度可达。[完整证明](results/R2909-one-nonliftable-weight-one-class-at-first-power-level-gives-the-original-horizontal-derivative-with-exact-precision.md)。
