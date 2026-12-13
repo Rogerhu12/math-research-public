@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3278（The first two full congruence depths on the entire Steinberg sign cube and separation of its true branches by preassigned good inert primes）**。全惰升层每个符号的真好迹在两倍同余深度内有显式低次展开。预给小惰好素数即可在第一个新位分离全部真实符号。[完整证明](results/R3278-the-first-two-full-congruence-depths-on-the-entire-steinberg-sign-cube-and-separation-of-its-true-branches-by-preassigned-good-inert-primes.md)。
+
 - **R3277（A single fixed path in an exact cyclic quotient by pairs of old Hecke differences at all the prescribed study primes）**。在多素数共用的经典层，先除固定旧坏处降层子空间，取双新符号格。用所有旧 Hecke 差的 $b$ 重乘积和 $D^b$ 取商，得到恰为 $D^b$ 阶的循环群，固定路径阶为 $\prod p^{(ba_p-s_p)_+}$。$b=2$ 时一个非零路径即迫使原通常主部在所选某素数处有限。[完整证明](results/R3277-a-single-fixed-path-in-an-exact-cyclic-quotient-by-pairs-of-old-hecke-differences-at-all-the-prescribed-study-primes.md)。
 
 - **R3276（The exact two-row Cassels–Tate determinant for the original split derivative and the cancellation of every strict rational test）**。原分裂导数的 Cassels–Tate 两行行列式可逐项写出，所有严格有理检验在其中相消。[完整证明](results/R3276-the-exact-two-row-cassels-tate-determinant-for-the-original-split-derivative-and-the-cancellation-of-every-strict-rational-test.md)。

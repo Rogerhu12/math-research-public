@@ -38,10 +38,6 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 
 ## 新增数学结论
 
-### R3274：Positive traces with moving Fricke marks, a unit in the actual original residual projection, and two separate weights after all fixed moments have stabilized
-
-移动 Fricke 标记的正整迹有显式分母控制。忘掉两个标记时原剩余投影可为单位，固定全部有限 Hecke 矩后仍可有真权值的深浅分离。[完整证明](results/R3274-positive-traces-with-moving-fricke-marks-a-unit-in-the-actual-original-residual-projection-and-two-separate-weights-after-all-fixed-moments-have-stabilized.md)。
-
 ### R3275：One inert rational prime preserves the entire residual wild orbit of each original Heegner row at all deep levels
 
 一枚有理惰素数可在所有充分深层保全指定原 Heegner 行的完整剩余野轨道。[完整证明](results/R3275-one-inert-rational-prime-preserves-the-entire-residual-wild-orbit-of-each-original-heegner-row-at-all-deep-levels.md)。
@@ -53,3 +49,7 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 ### R3277：A single fixed path in an exact cyclic quotient by pairs of old Hecke differences at all the prescribed study primes
 
 在多素数共用的经典层，先除固定旧坏处降层子空间，取双新符号格。用所有旧 Hecke 差的 $b$ 重乘积和 $D^b$ 取商，得到恰为 $D^b$ 阶的循环群，固定路径阶为 $\prod p^{(ba_p-s_p)_+}$。$b=2$ 时一个非零路径即迫使原通常主部在所选某素数处有限。[完整证明](results/R3277-a-single-fixed-path-in-an-exact-cyclic-quotient-by-pairs-of-old-hecke-differences-at-all-the-prescribed-study-primes.md)。
+
+### R3278：The first two full congruence depths on the entire Steinberg sign cube and separation of its true branches by preassigned good inert primes
+
+全惰升层每个符号的真好迹在两倍同余深度内有显式低次展开。预给小惰好素数即可在第一个新位分离全部真实符号。[完整证明](results/R3278-the-first-two-full-congruence-depths-on-the-entire-steinberg-sign-cube-and-separation-of-its-true-branches-by-preassigned-good-inert-primes.md)。
