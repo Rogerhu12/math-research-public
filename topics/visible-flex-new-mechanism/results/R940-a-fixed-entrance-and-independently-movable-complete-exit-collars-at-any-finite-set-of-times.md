@@ -1,0 +1,72 @@
+# Fixed entrance and independently movable complete exit collars at any finite set of times
+
+**Proved.** Start with the [moving negatively curved annulus](./R940-a-moving-noncharacteristic-belt-forces-both-displacements-under-any-isometric-return.md). Fix **any finite list of distinct times**, possibly including both endpoints. There is an arbitrarily small smooth preparation of the movie on a thinner annulus with the same metric. After that preparation the following data can be prescribed together.
+
+* At the entrance keep the **full annular collar in every pose**, with all positions fixed.
+* On an entire exit collar give a close smooth immersion for each selected pose, independently, subject only to their having one common first form there. That form can be the original one. In particular separate small ambient rigid motions of those whole collars are allowed.
+
+A single time-independent metric, unchanged near the entrance, then gives a movie isometric throughout the annulus for **all** times and agreeing exactly with the given poses near the whole exit circle. The positions have no monodromy. One may ask for any prescribed finite spatial regularity for the movie and continuity in that topology, with the smallness hypothesis in a sufficiently high finite norm. We use at least $C^2$. As usual, a collar prescription is on a slightly larger closed collar than the one where equality is claimed.
+
+Unlike [the open-patch result](./R940-matching-whole-open-exit-patches-at-any-finite-set-of-times-on-one-negative-belt.md), this leaves **no angular gaps** in the output. Unlike [whole-time attachment to a single annulus](./R940-exact-full-time-attachment-on-arbitrarily-many-open-arcs-of-one-negative-annulus.md), no response of the entrance is needed after preparation. The same argument works on any smooth negative Cauchy annulus with a time-compact smooth movie and a common noncharacteristic embedded seam, after width reduction. The supplied exits must themselves be genuine compatible collars. We do not obtain estimates uniform in the number of times, or prescribe the exits at unselected times.
+
+## Arranging the crossings
+
+For a finite list of $n\ge2$ poses use the preparation family of the [differential inverse theorem](./R940-a-support-preserving-differential-inverse-for-the-metric-differences-of-any-finite-list-of-poses.md). Keep its order $M$ fixed. In material coordinates $(s,v)$ at the closed seam $v=0$, write the two null lines of the second form at each selected time as
+$$
+                       d_i=\partial_v+q_i\partial_s
+$$
+with the index now ranging over $2n$ directions. The two roots at a given time are real, simple and finite. Their values are independent local coordinates of that time's second form subject to its determinant. Indeed that determinant fixes the magnitude of the angular coefficient from the root difference, and its sign is fixed locally.
+
+We may arrange that at the seam only one coincidence occurs at a time at a material point, each coincidence $q_i=q_j$ is a simple zero in $s$, and
+$$
+                    d_k(q_i-q_j)\ne0\qquad(1\le k\le2n) .              \tag{1}
+$$
+To check genericity, two different equalities already cost two independent value conditions. At one coincidence the change of first derivatives of $h_i$ (meaning the form of the pose carrying line $i$), at fixed values, includes the cube $\xi^3$ of a covector annihilating its **other** null line. This is (3) of the inverse theorem. Differentiating $h_i(d_i,d_i)=0$ shows that the change of $D q_i$ for any fixed direction $D$ is
+$$
+                 -\frac{\xi(D)\xi(d_i)^2}{2h_i(\partial_s,d_i)} .
+$$
+It is nonzero unless $D$ is that other line. For $D=\partial_s$ this always works. For $D=d_k$, if this variation fails, the corresponding variation of pose $j$ works since the two other lines are distinct. The direction $d_k$ itself stays fixed in this derivative test. Each extra equality excluded above thus costs a second independent condition. As in the dimension argument of the inverse theorem, projecting the incidence set over the one-dimensional seam into the parameter ball gives measure zero. Discard this exceptional set together with the one from that theorem. A single arbitrarily small preparation then gives all the conclusions simultaneously.
+
+The seam has only finitely many coincidence points by compactness and simplicity. Shrink the annulus so the entire coincidence set consists of disjoint smooth arcs $s=\gamma(v)$ crossing from the entrance to the exit. The sign separation and the implicit function theorem on the seam give precisely these arcs. By (1) **each arc is noncharacteristic for every selected pose** throughout. Every compact subset off these arcs has the stable differential right inverse of the cited theorem. The new ability to use the arcs as transverse Cauchy curves is what permits the entire seam to be treated. With $n=1$ one may omit all equations and interpolate directly as below.
+
+## First solve exactly in tubes about all crossing arcs
+
+Take a closed subannulus with the seam in its interior, leaving small neighborhoods beyond both boundaries. For now use the original metric in the interior, interpolating in a fixed collar to the prescribed common exit metric by a smooth cutoff. This temporary metric is strictly negative when the changes are sufficiently small.
+
+On one crossing arc and for one selected pose use the speed and geodesic curvature of that curve for this metric. The two free entries of the shape tensor are the tangent-tangent and tangent-conormal entries in the arc frame. They determine the remaining entry by Gauss. Interpolate the two inputs from the old ones to the prescribed ones near the exit, keeping an interior subinterval free for corrections. Prescribe the starting position and adapted frame as before. Integrate the curve and frame equations (1) of the [whole-time attachment proof](./R940-exact-full-time-attachment-on-arbitrarily-many-open-arcs-of-one-negative-annulus.md) in the transverse direction along the arc. The six rigid motion generators on the free subinterval have full rank since the normal curvature along the arc never vanishes. For recall, an annihilator would give a rigid field $A+B\times X$ normal along this subinterval. Differentiating its normal expression and dotting with the tangent gives zero normal multiplier by that nonzero curvature, then $B$ is parallel to all those tangents and the field vanishes identically. Compactly supported smooth controls and the ordinary implicit function theorem thus restore the required final position and frame. Both end subarcs now agree with the given data by ODE uniqueness.
+
+Use strictly hyperbolic Gauss-Codazzi with this curve as Cauchy line. If $L,M'$ are the two covariant coefficients with one tangential index, the last coefficient is $(K\det g+(M')^2)/L$. The two speeds of the principal flux are $(M'\pm\sqrt{-K\det g})/L$, with the transverse coordinate as evolution direction. This gives the solution in a tube of fixed smaller width for all sufficiently close inputs by the characteristic estimates in the same attachment proof. Here the Cauchy interval is extended slightly past both ends using the prescribed data, so the tube can include collars meeting both boundaries. On a smaller tube its ends agree with the entrance and exit immersions by uniqueness and finite propagation. The pose and frame equations integrate without periods in this tube. Repeat separately for every selected pose and each of the finitely many disjoint crossing tubes, using the same temporary metric.
+
+These choices are small perturbations in every required finite norm provided the fixed input smallness is imposed sufficiently many derivatives higher. In particular the tube **sizes can be fixed before** shrinking the allowed perturbations. We have solutions on the union of the tubes and end collars. Choose the neighborhoods so the respective prescriptions agree on the overlaps. Extend each immersion over the rest by adding its change from the prepared map multiplied by a fixed cutoff supported in this union and one on smaller tubes and collars. The resulting maps $X^0$ are arbitrarily close to the prepared maps, with first forms equal throughout the smaller tubes and collars. Their differences of first forms have compact support in the interior region of separated directions.
+
+## Removing the remaining differences without changing the exact tubes
+
+Use $\mathcal F(X)=\tfrac12(dX_i^T dX_i-dX_1^T dX_1)_{i=2}^n$. Its derivative is $\mathcal D_X$ of the inverse theorem. Work on a fixed open set with compact closure in the separated region, containing the initial support in its interior with a positive buffer. There is a right inverse $\mathcal R_X$ on fields supported there, by a finite cover and partition as in that proof. Its coefficients use derivatives of $X$ through $2M+2$, and the order on the source is at most $M$. It continues to be a right inverse while the maps have **different** metrics because the finite matrix uses their individual connections and normals.
+
+Here are details to deal with loss of derivatives. Let $d=2M+6$, choose $A\ge 2d+20$ as large as necessary for the desired final regularity, and put $B=A+40d$. Write $|\cdot|_a$ for a spatial $C^a$ norm on a fixed compact annulus. In a sufficiently small fixed $C^A$ neighborhood of the prepared tuple, for $h=-\mathcal R_X\mathcal F(X)$ we have
+$$
+        |h|_{A-d}\le C|\mathcal F(X)|_A,\qquad
+        |h|_{B-d}\le C(1+|X|_B).                                      \tag{2}
+$$
+The first bound follows by differentiating the formula for the right inverse, all its coefficients being uniformly bounded at the indicated orders. For the second, $h$ is locally a smooth function of the spatial point and derivatives of $X$ through order at most $d$, on a compact range avoiding singular matrices. Differentiating through order $B-d$ gives products of derivatives of this jet with sum of orders at most $B-d$. Interpolation between its bounded zeroth norm and its $C^{B-d}$ norm gives the second estimate by multiplying the corresponding powers. Equivalently one can obtain the interpolation bound by Taylor differences at scale $(1+|X|_B)^{-1/(B-d)}$ in a fixed finite atlas. The mixed derivative estimate follows from polarization of directional derivatives. The whole closed support of $h$ lies in the support of $\mathcal F(X)$.
+
+Use a smooth mollifier $S_N$ of support radius $N^{-1}$ in the cylindrical coordinates, periodic in angle, with moments zero through order $B$ except for unit integral. It can be made by a linear combination of distinct positive dilations of a compact bump, solving the finite Vandermonde equations for their powers. Use zero extension in the transverse direction. We use $|S_N h|_b\le C N^{b-a}|h|_a$ for $b\ge a$ and $|(1-S_N)h|_a\le C N^{a-b}|h|_b$ for $a\le b\le B$, by convolution derivatives and Taylor's formula.
+
+Start at sufficiently large $N_0$ and take the original changes small in a sufficiently high fixed finite norm, so that
+$$
+              |\mathcal F(X)|_A\le N^{-8d},\qquad
+                   1+|X|_B\le N^{24d}
+$$
+hold initially. Replace $X$ by $X+S_N h$ and $N$ by $N^{3/2}$. The change through order $A+1$ is at most $C N^{-7d+1}$. At order $B$ the change is at most $C N^{33d}$ by the first estimate of (2), which closes the high bound at the next step with exponent $36d$. Since $\mathcal D_X h=-\mathcal F(X)$, the new low residual is bounded by
+$$
+ C\left(N^{A+1-(B-d)+24d}+N^{-14d+2}\right)
+       = C\left(N^{-15d+1}+N^{-14d+2}\right)
+       \le N^{-12d}.
+$$
+Here the first term uses the high estimate of (2), while the second is the exact quadratic remainder in first derivatives. The bound of $\mathcal D_X$ from $C^{A+1}$ to $C^A$ uses a bounded $C^{A+1}$ norm of $X$, supplied by the summable low changes and bounded initial norm. Choose this bound one unit larger than needed initially and $N_0$ large enough to close it. All low changes can be made arbitrarily small and the total support expansion $\sum N^{-1}$ is less than the buffer. The iteration therefore converges in $C^{A+1}$ to the required tuple with a common metric, with exact agreement on smaller end collars and smaller crossing tubes. In particular the correction does not need control of the inverse constants as a direction crossing is approached.
+
+## One metric for the other times
+
+Use the resulting first form of pose 1 on this whole annulus. It is arbitrarily close in $C^A$ to the original and agrees with it near the entrance. Starting on the unchanged entrance with the prepared immersion of **each** time, integrate the Gauss-Codazzi system for this one metric along the original angular levels. The original transverse width is chosen short enough for the whole prepared movie. Its strict hyperbolicity and noncharacteristic bounds persist under these small changes. Concretely one can cover the compact time interval by finitely many data neighborhoods with common existence width, and choose the band before the crossing-tube and inverse constructions. The characteristic estimates with the new metric in a bounded low neighborhood give continuous dependence in every needed lower norm. The immersion and frame obtained from the initial periodic data are periodic by uniqueness and the frame compatibility equations. At each selected time they are exactly the tuple just constructed, by the same uniqueness. This gives the asserted full entrance and independent full exit prescriptions.
+
+On the tilted ring one can put the annulus inside the original exact region of the closed carrier. Extend the small changes to the carrier using fixed cutoffs outside a smaller strip that still contains both circles, solving first with collars slightly beyond those circles. The prepared changes can be taken arbitrarily small on a fixed initial working strip and extended with its own fixed cutoff **before** reducing the width for the finite list. Subsequent changes can be taken arbitrarily small for the new fixed widths. Thus the strict bounds $D_0<2.625$, reach $>.263$, final material displacement $>.89$ and positive final image change of the cited carrier persist by the same full two-foot and displacement estimates. The common metric conclusion only covers the constructed annulus. In particular the metric on the closed carrier's exterior and whole-time matching to a prescribed second side remain to be solved.

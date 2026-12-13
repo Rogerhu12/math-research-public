@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：abda14d4b565e71c83a3ec5cb543b68c67eda9db。
+最近已读公开根与本题 README 的提交：8c116a34b6fc5d45cb6cb2037d5a7318dbbb564c。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -20,7 +20,7 @@
 
 [五姿336角新实场](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 41678988项抽核，配对下界1.354309 ppm，焦.998873，最紧对改v=.102893角489。续280及315层离格核。
 
-[任有限姿局部微分逆](results/R940-a-support-preserving-differential-inverse-for-the-metric-differences-of-any-finite-list-of-poses.md) 固定负带g准备，任意n姿的2n条渐近线分开处，全部度量差的导数有不扩支持的右逆；同一准备遍及整带。续穿越重向点解整闭缝。
+[任有限姿整闭缝](results/R940-a-fixed-entrance-and-independently-movable-complete-exit-collars-at-any-finite-set-of-times.md) 全时固定整入口，一套g，任选有限时可独立接到整出口领的近邻共度量物片，无角隙。交线横向先接，分向区迭代。续全时指定出口或整外带。
 
 [56短段密角](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 六层同中面，799552足、段37时，峰85.96184 ppm，焦仍两段交换对超，9→11第二段1/18为1.00219251。续加早段时刻。 [首隙四短三次](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 8个三分点焦≤.99530，4条曲线内部都越焦，最高1.39459。续11时共修。
 

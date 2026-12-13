@@ -310,3 +310,5 @@
 - 2026-12-13 10:39:15 UTC B [两侧各自必付的Gauss方向](results/R940-the-two-annuli-of-the-three-pole-handle-have-distinct-mandatory-gauss-directions.md)的有向面积矩把全时两环升至南>22.1290、北>34.2538、共>56.3828。
 
 - 2026-12-13 10:41:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任有限姿局部微分逆](results/R940-a-support-preserving-differential-inverse-for-the-metric-differences-of-any-finite-list-of-poses.md) 固定负带g准备，任意n姿的2n条渐近线分开处，全部度量差的导数有不扩支持的右逆；同一准备遍及整带。续穿越重向点解整闭缝。
+
+- 2026-12-13 10:43:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任有限姿整闭缝](results/R940-a-fixed-entrance-and-independently-movable-complete-exit-collars-at-any-finite-set-of-times.md) 全时固定整入口，一套g，任选有限时可独立接到整出口领的近邻共度量物片，无角隙。交线横向先接，分向区迭代。续全时指定出口或整外带。
