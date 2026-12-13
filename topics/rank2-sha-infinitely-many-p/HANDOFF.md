@@ -30,10 +30,6 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 
 ## 新增数学结论
 
-### R3300：One CM linear relation on the two actual halving translations at logarithmically many primitive ordinary study primes
-
-沿本原定位的对数量级普通素数，在二分点全分裂下可迫使两个真正二除平移满足 $a+\omega b=0$，分裂于任选固定奇导子 CM 射线。[完整证明](results/R3300-one-cm-linear-relation-on-the-two-actual-halving-translations-at-logarithmically-many-primitive-ordinary-study-primes.md)。
-
 ### R3301：One integer at each split prime reads all usual primary lengths to the full first invariant factor of the reduction
 
 对每个分裂素数 $q$，以 $m$ 为约化群第一不变因子的保留部分，$H_q$ 为原经典模符号按原根排列的二阶整数矩。$D_q=m/\gcd(m,H_q)$ 在每个大素数（含超奇异处）的指数恰为 $(v_pm-t_p-2v_pB_q)_+$，其中 $t_p$ 是整个通常主部长度，$B_q$ 是两点在模 $m$ 约化群中的指数。所有双满惯性斜率同式。有限主部即使非零也在 $D_q$ 中出现任意高幂。[完整证明](results/R3301-one-integer-at-each-split-prime-reads-all-usual-primary-lengths-to-the-full-first-invariant-factor-of-the-reduction.md)。
@@ -53,3 +49,7 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 ### R3305：The full distribution of one-prime symbol integers and a density series with unit residues at exactly the finite usual primary squares
 
 只用约化第一不变因子 $m_q$ 与原模符号整数给出的 $D_q$，求得整对整数在分裂辅助素数上的全变差极限。显式消去两点指数后，多项式均值延拓为 $\sum_{t_p<\infty}(z/p^2)^{t_p}/(p^2-z)$；恰在整个通常主部有限的素数平方处有留数 $-1$ 的极点。须证该均值非有理。[完整证明](results/R3305-the-full-distribution-of-one-prime-symbol-integers-and-a-density-series-with-unit-residues-at-exactly-the-finite-usual-primary-squares.md)。
+
+### R3306：Exact mixed CM central valuations on the four marked definite vertices, their residual relation and propagation of a minimal pair
+
+四定正顶点的 CM 周期用另一辅助环类 Fourier 单位和纯反圆分精确赋值双向校准。六条互补边在模极大理想下只占二维，任一整对双最小迫使另一整对最小并消去原 Sha[p]。[完整证明](results/R3306-exact-mixed-cm-central-valuations-on-the-four-marked-definite-vertices-their-residual-relation-and-propagation-of-a-minimal-pair.md)。
