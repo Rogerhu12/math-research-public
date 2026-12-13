@@ -1,344 +1,149 @@
-# Retired Actions observations — scientific continuation and administrative history
+# Retired Actions observations
 
-Completed administrative identities and byte-recovery receipts are in the [whole preceding ledger][retirement-current] (64350B, Git3b0765bed74dec81318320109cf0e7f2ba89d216). All scientific paragraphs, numerical tables, original budgets, replay commands and unresolved obligations below are retained verbatim. Sources, independent inputs, original reports, restoration readers and previous commits are unchanged; no new data retirement. Historical uses of “current” refer to their recorded dates.
+The [complete ledger](https://github.com/Rogerhu12/math-research-public/blob/f63fddaf650341c0fefa4fbb146fef68a91fdbec/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md) preserves the reader and recovery commands, all scientific findings, original parameter choices, run numbers and output hashes by experiment. Its links to earlier versions remain live. The sections below point to that same record at the original line numbers. Scripts, parameters, inputs, downstream results and unresolved runs are unchanged. A completed calculation can report a failed surface. Cancelled or unknown suffixes stay open.
 
-[retirement-current]: https://github.com/Rogerhu12/math-research-public/blob/5aabc1e592e3a5f4cbf5f1bccc850556195c618b/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md
+In particular Run149 closed the .917 tube test in [R1185](../results/R1185-the-original-full-domain-interval-run-certifies-the-R1180-tenth-diameter-tube.md). The remaining .930 curvature check already had a negative witness. The Run143 fitting calls failed despite zero process exits. The Run145 and Run146 returns remain failed candidates. Run73, Run77 and Run81 cannot be certified from administrative terminal information alone.
 
-[identity-history]: https://github.com/Rogerhu12/math-research-public/blob/4b534ff244ce18eca4d58f7a010623c52527fa21/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md
-
-[retirement-full]: https://github.com/Rogerhu12/math-research-public/blob/1ff7f278044aa03e5fa17d266aea5db631280b82/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md
+For a local copy of every original field, run `git show f63fddaf650341c0fefa4fbb146fef68a91fdbec:topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md` from the repository.
 
 ## Two further completed numerical reports, 2026-12-07
 
-Both actual report bodies have `terminal: true` and child exit code zero. Their complete mathematical conclusions, failed Gram/curvature results, independent input definitions, all executable sources, complete request parameters, three fixed-field refinement records and 21 mesh identities per run remain available in the retained Markdown reports and source files listed below. No unfinished Run77, Run81 or Run98 report is removed. The nineteen earlier deletions in this note are unchanged and are not counted again.
+[Records and replay](https://github.com/Rogerhu12/math-research-public/blob/f63fddaf650341c0fefa4fbb146fef68a91fdbec/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md?plain=1#L11-L20) · 46210425774, 46212626407, 46199294994
 
-These identities refer to the current compact canonical JSONs, not the larger original terminal serializations whose separate identities are recorded in the retained reports. The complete original mathematics stays in [Run75's report](2026-11-29-run75-three-shells-continuous-support-and-finite-terminals.md), Git blob `fcc6fd4ec251866e99c09722e4879678ff02aa1c`, and [Run76's report](2026-11-29-run76-full-conformal-shell-terminal-conclusions.md), Git blob `96dee9c07efba839d66d84e4bcda9a3230788d3e`. Their bytes are unchanged by this deletion. Run75 completed run 46210425774/job 141182668374 at 2026-11-29 01:42:08 UTC; Run76 completed run 46212626407/job 141189507537 at 02:08:47 UTC. Each completed all 18 recorded phases. Neither attained ppm or the required reach; the old held-region results retain their historical meaning, without restoring that removed completion condition.
-
-Full Run75/76 requests remain at computations/run75-parity-gauss-kernel-shell-request.json and computations/run76-conformal-inverse-shell-request.json. Their independent parameter files are computations/codazzi-parity-kernel-shell-design-v1.json and computations/conformal-inverse-shell-design-v1.json. Original NumPy2.2.6/SciPy1.15.3 and sources under scripts/resume_20261129/ and scripts/resume_20261128/ remain; every source commit and whole byte/hash identity is in [the full ledger][retirement-current].
-
-Both original commands are the respective `codazzi_parity_finite_shell_phase.py` or `conformal_inverse_shell_phase.py` with `--params` set to the corresponding independent parameter file and `--out` to a runtime directory. The requests' source/input restoration protocol must run first. In particular, their unchanged R780 donor is run 46199294994/job 141147650982, artifact 15284672601: 106,371,761 bytes, ZIP SHA-256 `2d55cb1780e49c40b1d51605518f69d3ccd919505d0cc7d50bba3633c22de155`. Its independent binding remains `computations/run71-r780-paid-kernel-original-input.json` (Git blob `896d5c72213b9299f09babc56c2cd16886b57fd5`). Both consumers verified its unchanged full bytes before and after execution. No donor, independent input or scientific source is removed here. The two complete delivery Markdown files also remain.
+`2d55cb1780e49c40b1d51605518f69d3ccd919505d0cc7d50bba3633c22de155`
 
 ## Two further naturally completed finite shells
 
-Run71/74's actual terminal receipts and complete reports were read. Run73's cancelled unknown suffix, Run77/81/98 and all independent inputs remain unresolved where originally recorded. Full read/identity audit: [full administrative record][retirement-full].
+[Records and replay](https://github.com/Rogerhu12/math-research-public/blob/f63fddaf650341c0fefa4fbb146fef68a91fdbec/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md?plain=1#L21-L30) · 46208926705, 46209779968
 
-The unchanged complete reports are [Run71](2026-11-29-run71-three-original-finite-darboux-shell-terminals.md), blob `af04ca51af3b01ca0cbb0b8f1d22427a80150126`, and [Run74](2026-11-29-run74-three-shells-continuous-support-and-finite-terminals.md), blob `65737510830dc0114167afae01e2ac43ae167bb5`. They retain the full mathematical conclusions, actual failures, all three frozen-field refinement records, 21 mesh identities per run and original source/output identities. Run71 completed run 46208926705/job 141177988877 on 2026-11-29 at 01:19:21 UTC; Run74 completed run 46209779968/job 141180661358 at 01:34:20 UTC. Both completed 18 stages and 69 measured phases per family. Their Gram errors and curvatures fail the target; historical grip measurements do not reinstate a removed completion condition.
-
-The complete independent requests remain `computations/run71-darboux-finite-shell-request.json` (24,696 B, Git `e0dd3a65532b30031e60d1908b1f08fadfa9c9b6`, SHA-256 `921f0b7742dab64841db5b4b65eb1b888b6ec46365ce17e2ea5d4c712bd377ca`) and `computations/run74-full-angular-codazzi-shell-request.json` (27,943 B, Git `00dc24517f402e2bcc3aadc6bee5411d3189d3c9`, SHA-256 `d5dad650305643a79599cdfae88c1bb080dd4cb7087ec26f6f855d57fe696ed1`). Original independent designs are `darboux-finite-shell-design-v1.json` (Git `3e9d92c708ca10c4e1c992fc857ec7a5779c52a3`) and `codazzi-full-angular-shell-design-v1.json` (Git `cce24a55b3c9347f3788c59fd6accd5888f8ed26`), in `computations/`. The requests bind all scientific sources and the full runtime restoration protocol; all bound source paths remain.
-
-Original source commits are `6ac52b2dbf8090320a8f6d86548c44e16a53a578` and `5a36b446a953325fab21a13f0e17879a66c8e21e`. Entrypoints are `scripts/resume_20261129/darboux_finite_shell_phase.py` and `scripts/resume_20261129/codazzi_finite_shell_phase.py`, with `--params` the corresponding independent design and `--out` a runtime directory, after the request's restoration and source checks. Use Python 3.12.14, NumPy 2.2.6 and SciPy 1.15.3. The full R780 donor and independently retained binding are described above; neither is removed.
+`921f0b7742dab64841db5b4b65eb1b888b6ec46365ce17e2ea5d4c712bd377ca` `d5dad650305643a79599cdfae88c1bb080dd4cb7087ec26f6f855d57fe696ed1`
 
 ## Two naturally completed balanced-crown / longitude records
 
-Run65 run 46201968538/job 141155998190 completed on 2026-11-29 at 00:34:36 UTC: wrapper exit 0 and all four scientific processes completed 15 reports each with exit 0, giving 60 reports and 60 actual meshes. Run67 run 46202078993/job 141156338875 completed at 01:08:28 UTC: child exit 0, all 18 stages complete, 69 measured phases per family and 21 actual meshes. Their full failures are preserved in [Run65's mathematical report](2026-11-29-run65-balanced-crowns-whole-sphere-terminal.md) and [Run67's mathematical report](2026-11-29-run67-three-longitude-transport-tori-terminal.md). No convergence, metric or reach claim is strengthened by retiring their generated receipts.
-
-Requests: [Run65](../computations/run65-balanced-crowns-negative-waist-request.json), [Run67](../computations/run67-longitude-transport-request.json); all arguments, environments and source bindings remain.
-
-Run65 is reproduced by scripts/resume_20261128/run65_four_balanced_crowns.py with --params computations/run65-four-balanced-crowns-design-v1.json and --solver-source scripts/resume_20261126/solve_r808_balanced_caps_on_negative_waist.py. Run67 is reproduced by scripts/resume_20261128/longitude_transport_phase.py with --params computations/longitude-transport-design-v1.json, --geometry-source scripts/resume_20261126/r807_longitude_locked_normal_graph.py and --export-source scripts/resume_20261128/closed_torus_mesh_terminal.py. First apply each request's complete source/environment restoration; set --out to a runtime directory.
-
-Run73's unknown cancelled suffix and all independent donor/input records remain. Distinct larger original serializations and compact observations keep their separate identities in the [full administrative record][retirement-full].
+[Records and replay](https://github.com/Rogerhu12/math-research-public/blob/f63fddaf650341c0fefa4fbb146fef68a91fdbec/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md?plain=1#L31-L40) · 46201968538, 46202078993
 
 ## Naturally completed Run149 whole-domain tube record
 
-Run149's full terminal, five inputs and [R1185 proof](../results/R1185-the-original-full-domain-interval-run-certifies-the-R1180-tenth-diameter-tube.md) remain.
+[Records and replay](https://github.com/Rogerhu12/math-research-public/blob/f63fddaf650341c0fefa4fbb146fef68a91fdbec/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md?plain=1#L41-L50) · 46433859874
 
-The actual original run 46433859874/job 141900473622 used source commit b80e2c29443822473e94215554e77ec3b0b3c6b2, Python 3.12.14 and NumPy 2.2.6. Its PID 2551 returned naturally with exit 0 at 2026-11-30T14:01:04Z. All original split budgets 90,000 / 410,000 / 1,500,000 were used, for 2,000,000 splits and 2,814,464 evaluations in 128.579231008 seconds. R1185 retains all six final classifications, the full positive tube argument at .917, the actual negative .930 focal witness and the outstanding mixed-Gram defect. No unknown process suffix is being removed.
-
-Run149 [complete request](../computations/run149-r1180-full-signed-tube-interval-request.json) and delivery retain all original identities; [full ledger][retirement-current].
-
-After restoring the request's environment, reproduce with python -u scripts/resume_20261130/r1180_run149_signed_tube_interval.py --parameters computations/run149-r1180-full-signed-tube-interval-parameters.json --out RUNTIME. Exact retired JSON is recoverable by git show fd59c72cd96cdcc05c0c4460acac443597f3b261:topics/visible-flex-larger-amplitude/notes/run149-r1180-full-signed-tube-interval-46433859874-1.json into a runtime directory and checking the SHA above. The terminal certificate's separate original identity remains 5726 bytes / 7d2deb64d70f194922e05ab443a0b88eb834b227695936b9c29c8ad395883dd8. The final FIFO's 1,192,863 remaining records concern only .930 curvature, whose strict negative witness was already found; they do not represent an unpaid .917 tube domain. Full replay and the 62,028,876-byte FIFO identity remain in the request/proof/history.
+`7d2deb64d70f194922e05ab443a0b88eb834b227695936b9c29c8ad395883dd8`
 
 ## Naturally completed Run54 and Run56 scientific returns
 
-The full scientific records and the complete mathematical reports for [Run54](2026-11-29-run54-three-complete-prebent-waist-terminals.md) and [Run56](2026-11-29-run56-three-original-half-transfer-flare-terminals.md) have been read. Both scientific children returned naturally with exit 0 after all 18 stages, all three 71-phase exports and 21 actual meshes. Run54's outer Actions job was cancelled only during post-checkout, after the scientific/export step succeeded; that administrative cancellation is not relabeled as whole-job success. Its completed child has no unknown scientific suffix.
-
-Run56 is run 46188700000/job 141114328452, source e3267ada9a3fec4df947da7ff7dccb01fe270884, child 2890, returned 2026-11-29T01:16:45Z. Run54 is run 46184263875/job 141100511438, source 98df101c0538fa9d6e6a8efc035564c88a6cc8f8, child 3186, returned 2026-11-29T02:07:04Z; its completed scientific step ended at 02:07:08 UTC, before the outer cancellation at 02:07:25 UTC. All existing failure conclusions, including the large actual Gram defects, remain unchanged.
-
-After restoring each full request's environment, Run56's entry is scripts/resume_20261128/bent_half_transfer_flare_phase.py, with --params computations/bent-half-transfer-flare-phase-design-v1.json, --geometry-source scripts/resume_20261126/r793_prebent_transfer_and_shared_heads.py and --export-source scripts/resume_20261128/closed_body_mesh_r772_terminal.py. Run54 uses scripts/resume_20261128/bent_prebent_waist_phase.py, --params computations/bent-prebent-waist-phase-design-v1.json, --geometry-source scripts/resume_20261126/r791_prebent_lever_waist_two_jets.py and the same export-source. Set --out to a runtime directory and keep each request's complete original protocol.
-
-Run70/150/152 nonterminal records remain; none is called complete or retired here. Exact retired-output recovery is in the [full administrative record][retirement-full].
+[Records and replay](https://github.com/Rogerhu12/math-research-public/blob/f63fddaf650341c0fefa4fbb146fef68a91fdbec/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md?plain=1#L51-L60) · 46188700000, 46184263875
 
 ## Run39b: retire only its fully returned generated observation
 
-On 2026-12-07, root read the complete Run39b mathematical/failed-flow report, its full terminal observation, the original request and delivery, and the original-byte identity table. Run 46148134174/1, job 140988582395, source a38135aea53800ecf8dd1a31119cc08c02b683f1, scientific PID 2768 returned naturally with code 0 at 2026-11-28T13:18:38Z. All 148 prescribed material-path/tangent-map integrations returned, with no failed path and 52 actual chart crossings. This completed numerical experiment fails the metric requirement; its sampled maxima 2150.246171967102, 336.21278829858846 and 1245.8329312709147 and all interpretation limits remain in the unchanged full report.
-
-Run39b's complete launch note, computations/run39b-bent-body-flow-request.json, delivery and notes/2026-11-30-51-ended-primary-sources-exact-original-byte-identities.json remain.
-
-All thirteen science inputs were fetched from current main and individually matched in byte count, Git blob and SHA-256 against that whole request: the three actual-flow sources, full original Killing solver, both independent parameter files, actual atlas and ambient source, all four R740/R742/R744/R745 geometric sources, AND the entire original Run39 terminal observation. Run39's 75633-byte observation is specifically retained as a genuine scientific input to Run39b. No request, source, parameter, full mathematical conclusion or unknown original-run responsibility is deleted.
-
-Reproduce the complete experiment with the original request's Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and single BLAS threads, from the computations directory:
-~~~bash
-python -u ../scripts/resume_20261128/bent_body_flow_actual.py \
-  --params bent-body-actual-flow-design-v1.json \
-  --parent-params bent-body-killing-design-v1.json \
-  --geometry-source ../scripts/resume_20261126/r745_equal_meridian_jacobi_two_jets.py \
-  --parent-observation ../notes/run39-bent-body-killing-46146451800-1.json \
-  --out "$RUNTIME/run39b/field"
-~~~
-The full program first repeats all eleven original parent stages with the entire original budget, keeps their identities separate, and then runs every prescribed point and both full-time integrators. The actual 39b replay changed the original physical word; its report correctly treats the resulting fields as new input and leaves the original 39 finite flow unknown. A new replay must do the same comparison, never assume bitwise identity from floating-point repetition. Original raw bytes are recovered by the fixed history above; generated runtime fields and logs stay outside Git. The retained 13 inputs and original full report are sufficient to reproduce the scientific task without an artifact service.
-
-Inspected Run77 and Run81 records still have terminal=false and no returned child code; they are retained. No completion of those experiments is inferred from their partial scientific tables.
+[Records and replay](https://github.com/Rogerhu12/math-research-public/blob/f63fddaf650341c0fefa4fbb146fef68a91fdbec/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md?plain=1#L61-L81) · 46148134174, 46146451800
 
 ## Run156 complete derived observation
 
-Run46519269848/1's actual child108982 naturally returned0 at2026-12-01T02:21:18.901873+00:00, with all12 stages,256 physical iterations and21 material meshes completed. This was unsuccessful scientific refinement: all nine frozen/refit stages had zero accepted steps and the final doubled Gram was .08233166046527529. The complete mathematical failure report is retained at notes/2026-12-01-run156-complete-original-budget-and-unsuccessful-refinement.md. Root read it in full and checked every declared source/parameter against current main; current default-branch filename search found only this report's link, with no downstream scientific input use returned. No running or unknown record is retired.
+[Records and replay](https://github.com/Rogerhu12/math-research-public/blob/f63fddaf650341c0fefa4fbb146fef68a91fdbec/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md?plain=1#L82-L97) · 46519269848
 
-Run156 retains computations/run156-static-ellipse-request.json and computations/run156-static-ellipse-complete-delivery.json, all parameters and r1220 base. No generated state supplies its start; exact identities: [full ledger][retirement-current].
-
-Set LARGER_RESTORE to a runtime directory; exact original observation-byte recovery is in the [full administrative record][retirement-full]. A full mathematical recomputation uses the original Python3.12.14/NumPy2.2.6/SciPy1.15.3 and unchanged source/parameters, from the repository root:
-~~~sh
-OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1221_run156_static_ellipse.py \
-  --parameters topics/visible-flex-larger-amplitude/computations/run156-static-ellipse-parameters.json \
-  --output "$LARGER_RESTORE/full-scientific-replay" \
-  --source-commit c8679fd6782edf31091678283fa924faa130f31a \
-  --root-run manual-run156
-~~~
-If the original driver returns75 at its complete-iteration handoff, rerun this same command and the same output directory; it restores its entire continuation state and remaining original suffix. Do not replace the original256-iteration/12-stage budget by a short test. Mathematical reruns can differ in floating roundoff and execution identifiers, and are separate from exact byte recovery above. Official complete artifact15444643626, run156-full-46519269848-1,10184747B, SHA2564cb4b1d37b4cf5356ee5bde90ec73dcd1a44fad0ca902d2a677283d37f2daba0 was reported in the retained mathematical report. This retirement does not claim a fresh artifact download or new scientific computation.
+`2564cb4b1d37b4cf5356ee5bde90ec73dcd1a44fad0ca902d2a677283d37f2da`
 
 ### 完成范围与失败结论
 
-原公开run46332716721/attempt1、source ac6e6c89e7f44c7d0429468585cc23075aae4859、normal-reserve job141565998136。完整观察与保留的[官方三族逐项总表](2026-11-30-run134-mast-three-original-official-returns.json)实际给出本族6个训练阶段、3个冻结原字评估、3个固定目标refit、全部69相位和7个完整同材料mesh。family-return.json 19900B/SHA256 7a45cdff4445a72c53173cf46f476ad1b57a366e9466783ab2854e1796e47853是主科学函数最后写出的完整终项；终场系数SHA256 38dd38ae5d1c8ef59fb378f8a74013a1cf620558308bde5a27372856ed2c4d2b。实际完整末目录和mesh索引已由原总表记录。
+[Records and replay](https://github.com/Rogerhu12/math-research-public/blob/f63fddaf650341c0fefa4fbb146fef68a91fdbec/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md?plain=1#L98-L107) · 46332716721
 
-**外层job确为cancelled，观察的terminal=false、原child_returncode=null。** 原完整日志本次查询仍无内容，不能反称科学进程自然RC0；这里“全部返回”指实际收到的本族原科学预算，而非外层成功。另两族仅58/69与67/69相位、5/7与6/7网格，本次完全保留它们的观察和缺口。也保留完整17770B原request及18773B官方表，不把三个家族合报完成。
-
-本族自己的初始网格D=14.911901212996913，69相位最大原/本初始Gram均.04410984661615825（相位1.718058482431918）；最大采样主曲率2.078434416432964，最大反序法弦2.078393672250654，所得有限法半径/D=.03226492477233914，材料held/D=.25849676856223613，grip/D=.4962479226693314。有限PL像差下界最大.00012454952898721672；有限接触/重合计数均0，不当作全时连续无自交证明。固定字3级最大Gram为.04405420636417199、.0440892646604775、.0444627356462478；3次原目标refit为.04402340952225622、.04395571057318019、.043836136007107326。可见此路线没有付ppm或本题.1D厚度；不重跑它来冒充当前闭帽进展。
-
-[R1070完整正矩物理图](../results/R1070-a-global-positive-moment-chart-for-the-clamped-nonplanar-meridians-and-the-actual-poisson-clock.md)和[R1074两真刚性领的混合行障碍/修复证明](../results/R1074-rigid-collar-transport-removes-a-real-mixed-metric-floor-on-the-positive-mast-sphere.md)均保留。后者在原固定领给>1.7e−6的真实mixed下界，另构造只支付径向行及小领厚度延续，没宣称中间另两Gram行已解。此数值本族与上述连续条件证明的范围分开。
+`7a45cdff4445a72c53173cf46f476ad1b57a366e9466783ab2854e1796e47853` `38dd38ae5d1c8ef59fb378f8a74013a1cf620558308bde5a27372856ed2c4d2b`
 
 ### 全部独立输入仍在当前树
 
-14原源/参数及完整import闭包保持；前11源在scripts/resume_20261129/，两个closed_body源在scripts/resume_20261128/，参数在computations/。完整原身份表如下。
+[Records and replay](https://github.com/Rogerhu12/math-research-public/blob/f63fddaf650341c0fefa4fbb146fef68a91fdbec/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md?plain=1#L108-L123)
 
-原request `computations/run134-positive-clamped-mast-spheres-request.json` 17770B，SHA256 5edbc40906120e64c3cb16ac54b6da927ac92771a433697ca2b943f00cb6be00也保留；其中含完整参数预算、14输入、监督/回执程序及工作流身份。独立参数包含原三种子107007/107041/107093、全部四级训练/三级原目标refit、真Poisson donor参数及终端69相位/7网格；不需要下载某个未列出的初始场。当前文件索引搜索未返回该被退文件的命中；这不作为全仓无消费者的证明，任何旧读取者可按下面固定历史恢复原路径后继续。
-
-在仓库根，Python3.12.14、numpy2.2.6、scipy1.15.3、jax/jaxlib0.4.38，CPU双精度；运行完整原预算（由原参数控制，不删阶段）：
-~~~sh
-export PYTHONPATH=topics/visible-flex-larger-amplitude/scripts/resume_20261129:topics/visible-flex-larger-amplitude/scripts/resume_20261128
-export PYTHONDONTWRITEBYTECODE=1 PYTHONHASHSEED=0 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 JAX_PLATFORMS=cpu JAX_ENABLE_X64=true
-python -u topics/visible-flex-larger-amplitude/scripts/resume_20261129/r1070_run134_positive_mast_spheres.py \
- --parameters topics/visible-flex-larger-amplitude/computations/run134-positive-clamped-mast-spheres-parameters.json \
- --family normal-reserve --out /tmp/run134-normal-replay
-~~~
-原有限回执器 `scripts/resume_20261129/r1070_run134_positive_mast_receipt.py` 与监督源仍按request完整保留。重算产生的场、mesh及逐步观察留临时目录/Actions，不再加入Git。旧时间戳和取消状态由固定历史负责，不能从一次新计算伪造。
+`5edbc40906120e64c3cb16ac54b6da927ac92771a433697ca2b943f00cb6be00`
 
 ## Run158 已终止调度状态的派生快照
 
-The retired Run158 administrative snapshot and all14 task/artifact identities are recoverable from the [full administrative record][retirement-full]. The [original refinement failure/audit interruption](2026-12-01-run158-original-refinement-failure-and-audit-stride-error.md) and both complete read receipts remain; artifacts and science are unchanged.
+[Records and replay](https://github.com/Rogerhu12/math-research-public/blob/f63fddaf650341c0fefa4fbb146fef68a91fdbec/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md?plain=1#L124-L133)
 
-已实读原快照与完整失败全文：12个design和refine均实际完成，audit子进程真实RC1；A1三个33相位、A2的65相位已返，原17个normal-pair时点和5份全mesh未完成。此处没有声称audit原预算完成；Run160/162及其独立账本、原冻结F3输入、规则读取与继续责任全部保留。F1/F2/F3同g独立G为.5617630077607281/.5617615545927508/.5617568647688169，十二原分支均未过数值条件；原g SHA `08aab08f43f9546bff9186b1b2f0e383a2093de1dc26a57b737165bf855070d4` 不变。其科学失败不是整课题否证。
-
-从零重建依 [完整request](../computations/run158-spindle-core-request.json)（18140B，Git `492051b8d8fcb5a4c5f8d540abd8946cae70e0a9`，SHA256 `bf258e22d64c9df93ec03b053482ae39082e0b7ae8a0e709b4913ff52ea4f2db`）的原producer/execution逐次运行12个seed的D1/D2/D3、原排序freeze、原F1/F2/F3和完整audit；不得把一次worker返回当所有阶段完成。Python3.12.14、numpy1.26.4/scipy1.13.1/torch2.5.1+cpu/matplotlib3.9.2及完整预算均在request。原freeze record为21866B、SHA256 `a3aeec95726c4413c04fe7f81bf58acd5d43a2dafde8144e7ff8ccb00eccd022`，Git `773caa84d507501517af03b340d157ce8abfc2c3`；refine/audit完整工件与精确字节身份在保留全文中。
-
-完整源字节及SHA256原表仍在request。原科学源、契约、参数、失败报告与全部后续未完成记录保留；不从旧工件挑换科学输入。
+`08aab08f43f9546bff9186b1b2f0e383a2093de1dc26a57b737165bf855070d4` `bf258e22d64c9df93ec03b053482ae39082e0b7ae8a0e709b4913ff52ea4f2db` `a3aeec95726c4413c04fe7f81bf58acd5d43a2dafde8144e7ff8ccb00eccd022`
 
 ## 2026-12-07：Run157 已结束的行政观察快照
 
-该文件记载任务状态、取件身份和行政拉取历史；全部十二 design、唯一原输入的 F1–F3、17 相位全点对审计及五张材料网格已实际结束。此处不重新执行已结束的科学预算，也不删除科学输入或失败结论。
+[Records and replay](https://github.com/Rogerhu12/math-research-public/blob/f63fddaf650341c0fefa4fbb146fef68a91fdbec/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md?plain=1#L134-L141) · 46591744290, 46570754223, 46583103916
 
-完整原命令、环境和执行预算仍在 [原 request](../computations/run157-curved-cap-request.json)（4535 B，Git `26744c83ed870f9f23e2740790f594342bf3ae0c`，SHA256 `c7a75cc86e56700b0dddaabec604339af349c3aa689e43362532f9492929dae8`）；[完整真实失败报告](2026-12-01-run157-original-full-audit-failure-and-independent-inputs.md)、[原件 receipt](run157-original-reports-46591744290/original-retrieval-receipt.json) 和 [唯一冻结度量](run157-original-reports-46591744290/scientific/frozen/frozen_metric.json) 全部保留。冻结度量文件 23325 B，Git `c442b3104e1ec76f9436ad7dc7b45db9951f3d98`；整个科学输入标识 `e6c1c23a79d9a8b1bec8636ebec39c7c26f0e5df6f3c0049eed1920c95158f11` 不变。
-
-原科学提交 `7255a38d9031b52be2c1971e4ce256a00c78c9ec`；design run `46570754223/1`；完整 refine run `46583103916/1`、artifact `15460240170`（36296838 B，ZIP SHA256 `a2e0311bc4f891bce52d617889a0c76c03c9ab2ed0c0155b2bd911e0d6be06a2`）；完整 audit run `46591744290/1`、artifact `15460400173`（43974183 B，1700 members，ZIP SHA256 `b5d22702adff071c30457f06530d3a78c28aeb74e98460069a61f4c8623f57f2`）。原科学失败保持：共同 A1 上 F1/F2/F3 Gram 最大分量约 1.12750/1.12652/1.12595；有限法向弦商也失败。数值预算完成不等于本课题完成。
+`c7a75cc86e56700b0dddaabec604339af349c3aa689e43362532f9492929dae8` `e6c1c23a79d9a8b1bec8636ebec39c7c26f0e5df6f3c0049eed1920c95158f11` `a2e0311bc4f891bce52d617889a0c76c03c9ab2ed0c0155b2bd911e0d6be06a2` `b5d22702adff071c30457f06530d3a78c28aeb74e98460069a61f4c8623f57f2`
 
 ### 完整结论与范围
 
-该家族原6次训练和3次refit都遇到原callback重复keyword `optimization` 的TypeError；每次refit记录0 iterations、0 accepted、相对原场与前次场的六jet变化均为0。程序原有异常处理后，3个冻结评估、69个终相位和7张完整网格实际全部返回；本次完整读原记录核69/69、7/7且七张mesh的实际字节/vertex SHA均与原index相合。不能把自然RC0解释成优化或科学条件通过。
+[Records and replay](https://github.com/Rogerhu12/math-research-public/blob/f63fddaf650341c0fefa4fbb146fef68a91fdbec/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md?plain=1#L142-L149)
 
-原固定target SHA `ff1fa8175c068f00dfe5570b3c41be1f77e1dc4e61a1fee08e6f052c240f8b8d`，immutable原场係数SHA `b0501b84240498f6e58e98fc154ee10f8b3f84907aeaa40b726907e16c70224e`，末场係数SHA `11126758f41335029005a20871cbc70e130c81aa3d26ef436d13f39715ecec66`；末场NPZ 117892 B、SHA256 `5fc4bb539d7454a0853b8f34f7656a64c40cf3c7b09443d000f448f4982314e2`。全部系数由下面原字面源/参数的fallback路径再生，不是删除的观察文件输入。
-
-三次冻结native/doubled最大Gram依次 .6947827158396862/.6947827158396862、.6947827158396862/.696706420302057、.6956207931766504/.696121352630022。三个失败refit的对应数值相同。终69相位doubled最大Gram为.6965633151240641（t=1），原初始采样D=8.610517091852683；样本最大曲率1.0505463902414296、最大反法弦1.050516000551682，held/D峰.23079259928368942、有限像商下界峰.3643252910042185。有限接触/法球样本无异常，不等于连续reach、全时共同度量或完整非全等证明。该原输入未达ppm、精化容差，不能借给本轮双帽。
+`ff1fa8175c068f00dfe5570b3c41be1f77e1dc4e61a1fee08e6f052c240f8b8d` `b0501b84240498f6e58e98fc154ee10f8b3f84907aeaa40b726907e16c70224e` `11126758f41335029005a20871cbc70e130c81aa3d26ef436d13f39715ecec66` `5fc4bb539d7454a0853b8f34f7656a64c40cf3c7b09443d000f448f4982314e2`
 
 ### 独立完整输入与复算
 
-The unchanged Run143 [request](../computations/run143-r1152-moving-parallel-thick-spheres-request.json) retains all families, four training/three refit budgets and69 phases/7 meshes. The entry reads its declared parameters and creates its own starting field. All11 source identities were checked; the full audit is in the [full administrative record][retirement-full].
-
-在仓库根使用Python3.12.14、numpy2.2.6、scipy1.15.3；BLAS单线程，双精度：
-```sh
-export PYTHONPATH=topics/visible-flex-larger-amplitude/scripts/resume_20261130:topics/visible-flex-larger-amplitude/scripts/resume_20261129:topics/visible-flex-larger-amplitude/scripts/resume_20261128
-export PYTHONDONTWRITEBYTECODE=1 PYTHONHASHSEED=0 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
-python -u topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1152_run143_moving_parallel.py --parameters topics/visible-flex-larger-amplitude/computations/run143-r1152-moving-parallel-thick-spheres-parameters.json --family cap-and-rim --out /tmp/run143-cap-rim-original
-```
-这保留原callback失败和后续fallback预算；修callback是另外的科学输入，不能冒充原Run143。任何将来需要原逐字观察的读取者，先恢复：
-```sh
-git show 471034e0eb44bbf6423bb354ed37c05324e2bec5:topics/visible-flex-larger-amplitude/notes/run143-r1152-moving-parallel-thick-spheres-cap-and-rim-46397440638-1.json > /tmp/run143-cap-rim-original-observation.json
-```
-旧 [Run143派生总表恢复说明](2026-12-01-run143-derived-summary-complete-recovery.md) 和12958 B的完整恢复源继续保留；它使用固定Git输入，旧cap观察的不可变对象不变。未声称已对全仓所有历史消费者作新穷举。Run164仍有四种子的D2原预算未完成，Run151/122也有未知尾；这些文件本次不删、不改成完成。
+[Records and replay](https://github.com/Rogerhu12/math-research-public/blob/f63fddaf650341c0fefa4fbb146fef68a91fdbec/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md?plain=1#L150-L165) · 46397440638
 
 ## Run143 joint-cartesian and signed-sheets: complete returned failure, generated observations
 
-The original run is 46397440638, attempt 1. Both child processes returned zero, but **all six training-stage calls and all three refit calls failed before an optimization iteration could complete**: `dict() got multiple values for keyword argument 'optimization'`. Every decoded training row has zero iterations and zero accepted steps, and every refit is `numerical_failure`. The callback at the entry point supplies the `optimization` key a second time when receiving the inverse's progress dictionary. The requested iteration budgets were not executed. No numerical optimum, physical improvement, or completed nonlinear solve is inferred from the process exit. The zero-iteration failure is part of the retained conclusion.
-
-Each family nevertheless completed all three unchanged-word evaluations on the requested 17, 33 and 65 phases, then all **69/69** terminal native/doubled reports and **7/7** requested full meshes. Every mesh's actual byte/vertex hash agreed with its index; the terminal errors and phase-errors lists are empty. These are the actual completed evaluation scopes, not a replacement for the failed training scope. The finite metrics in both are: initial sampled diameter 8.610517091852683, doubled Gram maximum .6965633151240641, sampled principal-curvature maximum 1.0505463902414296, held ratio .23079259928368942 and finite quotient lower .3643252910042185. The large Gram error fails the topic by many orders of magnitude. These facts are unchanged failures, not new candidates or a continuous certificate.
-
-Regeneration uses the same complete eleven-source manifest and exact parameter JSON as the preceding cap-and-rim section. The runtime was Python 3.12.14, NumPy 2.2.6, SciPy 1.15.3, Linux x86_64, four logical CPUs. The source failure is deliberately preserved. For each family run from the repository root, with `RUN143_WORK` an external scratch directory:
-```sh
-python -u topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1152_run143_moving_parallel.py --parameters topics/visible-flex-larger-amplitude/computations/run143-r1152-moving-parallel-thick-spheres-parameters.json --family joint-cartesian --out "$RUN143_WORK/joint-cartesian"
-python -u topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1152_run143_moving_parallel.py --parameters topics/visible-flex-larger-amplitude/computations/run143-r1152-moving-parallel-thick-spheres-parameters.json --family signed-sheets --out "$RUN143_WORK/signed-sheets"
-```
-All six stage calls, all three frozen levels, all three original-g refits and all 69 terminal phases/seven meshes remain selected by the original parameters; no added wall-clock cutoff or changed source is hidden in this recipe. A future repaired optimization is a different experiment.
-
-Source/input and failure records are kept in the current tree; only the two generated observations above are retired. The full earlier recovery recipe and the small factual derived-summary record remain. All unrelated unfinished runs and their unknown tails remain untouched. Exact retired-output recovery: [full administrative record][retirement-full].
+[Records and replay](https://github.com/Rogerhu12/math-research-public/blob/f63fddaf650341c0fefa4fbb146fef68a91fdbec/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md?plain=1#L166-L180) · 46397440638
 
 ## Run145: two completed scientific observations with a complete independent source closure
 
-The original scientific result is a failed metric/thickness candidate, not a successful surface. Completed deletion history: [full administrative record][retirement-full].
+[Records and replay](https://github.com/Rogerhu12/math-research-public/blob/f63fddaf650341c0fefa4fbb146fef68a91fdbec/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md?plain=1#L181-L208) · 46402887409
 
-Original source/inputs and [Run145/146 scientific conclusions and recovery](2026-12-01-run145-run146-derived-summaries-complete-recovery.md) remain.
-
-Public run 46402887409, attempt 1, used joint-cartesian job 141793635164 and signed-sheets job 141793635476. Each original scientific child exited zero and returned 274 scalar lines. Each full six-stage table records accepted/attempted iterations 5/5, 5/5, 5/5, 6/6, 8/8, 10/10; each returned complete frozen-word checks at 17/33/65 phases with empty errors. The three fixed-metric refits accepted 6/8/10 steps. Each terminal index has all 69 phases, all 69 detailed entries, no phase errors, and seven meshes matching its index. No stage or terminal audit remains unread or pending in either of these two observations. This repaired Run145 really executed the scientific optimization; it is different from Run143's callback failure before its first iteration.
-
-Family|Final family-return bytes / SHA-256|Doubled maximum Gram|Sampled maximum curvature|Inverse normal-chord maximum|Held-ratio lower maximum|Maximum .865-ball shortfall
--|-|-:|-:|-:|-:|-:
-joint-cartesian|23178 / 3cfa3b1fef1e670e68d6551d3e92f89b542b97e2ecd648af9a78d570f52bfba2|.43578750024610224|18.899661492001798|6.229235876278731|.22858603426749274|.24733214850003704
-signed-sheets|23155 / e82aac24cf95d87b0c1a4ad912cf03d3544c1acd024d9bab2d24fef4677419bf|.4899819608053032|5.829598962966984|3.6505652406962|.23087070832034573|.0665115678339474
-
-The initial sampled diameter was 8.610517091852683. Both inputs failed the metric target and sampled curvature/thickness requirements.
-
-Run145 [request](../computations/run145-r1152-moving-parallel-callback-repair-request.json) retains10 Python files and independent parameters,113207B. The entry generates its later states; neither output is an input. Complete identities: [full ledger][retirement-current].
-
-The original runtime was Python 3.12.14, NumPy 2.2.6, SciPy 1.15.3, with single-threaded numerical libraries. From the repository root, each original family can be regenerated independently:
-
-    p=topics/visible-flex-larger-amplitude
-    export PYTHONPATH="$p/scripts/resume_20261130:$p/scripts/resume_20261129:$p/scripts/resume_20261128"
-    export PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 PYTHONHASHSEED=0 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
-    for fam in joint-cartesian signed-sheets; do
-      python -u "$p/scripts/resume_20261130/r1152_run145_moving_parallel.py" --parameters "$p/computations/run145-r1152-moving-parallel-callback-repair-parameters.json" --family "$fam" --out "/tmp/run145-replay-$fam"
-    done
-
-recover_completed_family_terminal_summaries.mjs --run145 uses fixed historical paths/hashes. Working-tree consumers must first restore the original files; this is no global consumer census.
+`3cfa3b1fef1e670e68d6551d3e92f89b542b97e2ecd648af9a78d570f52bfba2` `e82aac24cf95d87b0c1a4ad912cf03d3544c1acd024d9bab2d24fef4677419bf`
 
 ## Run145 cap-and-rim: the remaining completed derived observation
 
-This completed cap-and-rim addendum supersedes the earlier keep direction; all11 scientific input roles remain.
+[Records and replay](https://github.com/Rogerhu12/math-research-public/blob/f63fddaf650341c0fefa4fbb146fef68a91fdbec/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md?plain=1#L209-L218) · 46402887409
 
-Public run 46402887409/1, job 141793635548, source 4a6b902be0435d828ebd3b4034ddeda1a48f6693, scientific PID 4862 naturally exited zero at 2026-11-30T11:20:16Z. The full six-stage table has accepted/attempted steps 5/5,5/5,5/5,6/6,8/8,10/10. All frozen checks at 17/33/65 phases and all three original fixed-metric refits (6/8/10 accepted steps) returned complete, with empty errors. The terminal has 69/69 phases, 69 detail-file identities, seven whole meshes agreeing with their index, and no phase errors. These are actual completed budgets, not inferred from official job completion.
-
-Its final family-return is 23153 bytes, SHA-256 7c170b9f244aeb3e0ecb7a1e986017dafd76d8a27ce3252b3ee8c04ff16beb63. The terminal doubled-grid maximum fixed Gram defect is .4984754502262733, sampled maximum principal curvature 72.15901371838626, ordered inverse normal-chord maximum 26.79173522357252, held-ratio lower maximum .22779426426243066, and maximum .865-ball shortfall .30469898488968505. Initial sampled diameter is 8.610517091852683. This field fails the metric and thickness requirements. Zero sampled triangle contacts does not repair those failures or prove continuous embedding.
-
-Regenerate the numerical experiment using the unchanged command/environment above, with `fam=cap-and-rim`, the full original parameter JSON, and its entire six-stage/frozen/refit/terminal budget. The source, original request, parameters, mathematical conclusions and recovery program stay on main. No re-execution or new numerical outcome is asserted here. Run13/14's inspected official cancelled records have unreturned scientific suffixes and remain untouched.
+`7c170b9f244aeb3e0ecb7a1e986017dafd76d8a27ce3252b3ee8c04ff16beb63`
 
 ## Run146: two ended R1155-carrier observations, with original inputs retained
 
-Run146's complete twelve-role121450B source/parameter closure is retained, with its full original identity audit in the [full administrative record][retirement-full]. The entry reads its one full parameter JSON and listed imports, starts all three seeds from its literal carrier, and creates its later solver states within the same invocation. No unknown or running continuation is used as a parent.
+[Records and replay](https://github.com/Rogerhu12/math-research-public/blob/f63fddaf650341c0fefa4fbb146fef68a91fdbec/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md?plain=1#L219-L244) · 46414563513
 
-Run146 retains computations/run146-r1155-neutral-rail-request.json(18298B) and source10ecbad76a9e29bce0039d08d772eb194cc70ed8. Complete settings, command, source identities and whole hashes: [full ledger][retirement-current].
-
-Official run 46414563513/1 used jobs 141833825709 and 141833825294 respectively. Scientific PID3554 returned zero at 2026-11-30T12:58:34Z; PID2618 returned zero at 2026-11-30T13:11:07Z. Each six-stage table is complete with empty errors. Accepted/attempted counts are cap-and-rim **3/5,5/5,4/5,6/6,3/8,2/10** and joint-cartesian **5/5,5/5,5/5,5/6,2/8,3/10**. Both full frozen-word sequences returned 17/33/65 phases. Their fixed-metric refit counts are respectively **2/6,0/8,0/10** and **0/6,0/8,0/10**. Zero acceptance does not mean an unexecuted budget. Each final terminal returns 69/69 phases, all 69 detail identities, all seven whole meshes matching the index, and empty phase errors.
-
-Family|Terminal doubled Gram|Sampled maximum curvature|Ordered inverse maximum|Held lower ratio|Maximum .865-ball shortfall|Family-return bytes / SHA-256
--|-:|-:|-:|-:|-:|-
-cap-and-rim|0.389841314457528|5.79442102123641|1.3005552104207714|0.17751119182029793|0.00009426764405229271|23822 / 227e88837ef607f5d31c7c62060432df4477336c780e02e5d77b3c06a83b09b7
-joint-cartesian|0.38958736756507883|4.7812627961829905|3.0491078245377405|0.1774969423886577|0.00014411059351071565|23831 / d477409af2e2391b15215e588d62918eb13f613c0ca43811487fa4605bda0195
-
-Initial sampled diameter was 8.610517091852683. Both fields violate the metric requirement and show finite curvature/normal-ball failures; the held lower values do not determine the complete rigid-motion quotient. These outcomes and the third family's independent results remain in [the full Run145/146 recovery and conclusions](2026-12-01-run145-run146-derived-summaries-complete-recovery.md). That retained exact-summary recovery selects historical full first-hand observations and verifies their hashes. Restore the complete old report before an old working-tree consumer if needed; no universal consumer census is claimed.
-
-Regenerate either full numerical family from the repository root with Python3.12.14, NumPy2.2.6 and SciPy1.15.3:
-
-    p=topics/visible-flex-larger-amplitude
-    export PYTHONPATH="$p/scripts/resume_20261130:$p/scripts/resume_20261129:$p/scripts/resume_20261128"
-    export PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 PYTHONHASHSEED=0 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
-    for fam in cap-and-rim joint-cartesian; do
-      python -u "$p/scripts/resume_20261130/r1155_run146_neutral_rail.py" --parameters "$p/computations/run146-r1155-neutral-rail-parameters.json" --family "$fam" --out "/tmp/run146-replay-$fam"
-    done
-
-Use the entire original six-stage, three frozen-level, three refit and 69-phase terminal budget. This review did not rerun the numerical experiment or copy runtime arrays into Git. It preserves the complete mathematical/source inputs and actual finished failure. The completed administrative commit sequence is in the [full administrative record][retirement-full].
+`227e88837ef607f5d31c7c62060432df4477336c780e02e5d77b3c06a83b09b7` `d477409af2e2391b15215e588d62918eb13f613c0ca43811487fa4605bda0195`
 
 ## Run146 signed-sheets: remaining completed derived observation
 
-The same retained Run146 request and complete twelve-role121450B source/parameter closure apply. All twelve sources and literal parameters remain independent files. No additional frozen field, private artifact, fitted array or unknown tail is an input. Complete source/observation identity checks: [full administrative record][retirement-full].
+[Records and replay](https://github.com/Rogerhu12/math-research-public/blob/f63fddaf650341c0fefa4fbb146fef68a91fdbec/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md?plain=1#L245-L269) · 46414563513
 
-Use the full Run146 cold-source instructions above with family `signed-sheets`; the actual scientific command was Python 3.12.14, `-u scripts/resume_20261130/r1155_run146_neutral_rail.py --parameters computations/run146-r1155-neutral-rail-parameters.json --family signed-sheets --out LARGER_OUTPUT_DIRECTORY`, from the topic tree. NumPy 2.2.6 and SciPy 1.15.3 were returned, with four logical CPUs and affinity [0,1,2,3]. The complete request and parameter JSON supply every stage, sampling level, seed and iteration budget; they are retained, not replaced by this command synopsis.
-
-The original Actions run is 46414563513, attempt 1, signed-sheets matrix job. PID 3459 started at 2026-11-30 12:01:33 UTC and returned code 0 at 13:33:52 UTC. All six requested stages returned complete with empty errors:
-
-Stage|Accepted / attempted|Requested phases|Doubled-grid Gram
--:|-:|-:|-:
-0|5/5|11|0.3913480676445774
-1|5/5|11|0.39107724806844557
-2|5/5|11|0.3910862017211776
-3|0/6|17|0.3911000165818044
-4|0/8|33|0.3910862017211776
-5|0/10|65|0.3911059350477755
-
-The last three zero-acceptance stages still executed their full 6/8/10 budgets. The unchanged original target is SHA256 `ff1fa8175c068f00dfe5570b3c41be1f77e1dc4e61a1fee08e6f052c240f8b8d`, with original field word `90a4828f678baf8f381464a19609f5624a73c0447938c1c4863b50eaa0a05d78`. The three complete frozen checks have 17/33/65 phases in both actual grids and doubled Gram .3910862017211776, .39110464192856254 and .3911042830908593. The three fixed-target refits execute 6/8/10 steps, accept 2/2/2, and return doubled Gram .3908321948231115, .3905822246996166 and .39063287756852866. Every error list is empty.
-
-The final selection is `fixed-metric-refit-02`. All 69 requested phases, 69 geometry reports, 69 detail files and seven requested meshes returned. Each mesh's independently retained raw PLY byte count, SHA256 and little-endian vertex SHA256 agrees with its index. Both terminal error lists are empty. The doubled terminal maxima are Gram .3906338380949842, absolute principal curvature 2.3893935370393087, ordered inverse 1.5165293220546978, material held ratio .17748444145009795 and ball shortfall at radius .865 equal to .000018669042996855012. The maximum sampled diameter is 8.610517091852683. These are finite measurements with an explicit large metric failure; they supply no continuum completion.
-
-The23827B family-return,13713-coefficient final word,NPZ,229899B full stdout/stderr(274 scalar lines) and58586B terminal receipt retain all original SHA256 identities in [the full ledger][retirement-current].
-
-The independent current source/parameter closure remains available for scientific reproduction. Unknown and unfinished observations, including the previously listed Run13/14 cases, remain untouched. Exact retired-output byte recovery: [full administrative record][retirement-full].
+`ff1fa8175c068f00dfe5570b3c41be1f77e1dc4e61a1fee08e6f052c240f8b8d` `90a4828f678baf8f381464a19609f5624a73c0447938c1c4863b50eaa0a05d78`
 
 ## Completed Run54 identity companion, 2026-12-08
 
-Run54子3186于02:07:04自然0，科学step 02:07:08成功，外job 02:07:25取消。18 stages、3×71相位、21 meshes和各真实失败、32920B伴件完整历史身份/恢复、原共享读者及源请求见[完整终态及恢复](2026-11-29-run54-three-complete-prebent-waist-terminals.md)。旧派生报告字节不重复计，全部独立父/原预算保留。
+[Records and replay](https://github.com/Rogerhu12/math-research-public/blob/f63fddaf650341c0fefa4fbb146fef68a91fdbec/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md?plain=1#L270-L273)
 
 ## Completed Run56 identity companion, 2026-12-08
 
-Run56子2890于01:16:45自然0，job 01:16:52成功。18 stages+18 transfers、3×71相位、21 meshes、整球/最细transfer不同失败和25850B伴件历史身份/恢复见[完整终态及恢复](2026-11-29-run56-three-original-half-transfer-flare-terminals.md)。21原输入、32263B完整请求、原命令环境、两个通用读者均留。此前报告退役另计。
+[Records and replay](https://github.com/Rogerhu12/math-research-public/blob/f63fddaf650341c0fefa4fbb146fef68a91fdbec/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md?plain=1#L274-L277)
 
 ## Completed R787 index and identity companion, 2026-12-08
 
-The complete23650-byte R787 index and17365-byte companion were read after all original4 processes and24 reports were verified naturally complete. [The retained scientific report](2026-11-29-r787-complete-four-sphere-terminal-conclusions.md) preserves every original conclusion, all12 endpoint and4 full-phase rows, additional endpoint area/held fields and the3 unchanged guide levels; it binds both whole files at04bde172 with exact byte/Git/SHA256 identities and a complete restore command. All28 source inputs, original5950-byte workflow and1542-byte actual-pull ledger remain. No scientific parent, independent input, complete request, unknown work or unresolved tail is removed. The older1121980 retired output bytes are not counted again.
+[Records and replay](https://github.com/Rogerhu12/math-research-public/blob/f63fddaf650341c0fefa4fbb146fef68a91fdbec/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md?plain=1#L278-L281)
 
 ## Completed Run55 full index and companion, 2026-12-08
 
-Run55 4×3×3=36，13相位；32源、6523B workflow、41162B/209实读和共享读者保留。四家最细极值、24 stage/geometry和24 shooting端值、52–76及R794/57、R797/60依赖核验与索引/伴件整份恢复见[完整终态及恢复](2026-11-29-run55-full-rectifying-spheres-terminal-conclusions.md)。本批37805+13461B，原2059B正文扩写，先前1844044B不重复计。
+[Records and replay](https://github.com/Rogerhu12/math-research-public/blob/f63fddaf650341c0fefa4fbb146fef68a91fdbec/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md?plain=1#L282-L285)
 
 ## 2026-12-08 — completed Run58 whole identity retirement
 
-Run58 46193302572/job141128779705，四进程自然0、48件/13相位/3层；原56994B索引、13844B伴件和8776B正文已全读。[完整终态及恢复](2026-11-28-run58-bour-cap-terminal-conclusions-and-identities.md)保留48件全部结论、18组重复cap/guide/shoot字段、独立closed stages与完整相位极值。37源、7134B workflow、1418B读账保留。
-
-Run58's original restore commit65d4063526d90e25cfd125459b57b532c11eb1a0 and full byte account remain in its linked terminal table. Previous savings are not counted again; Run52/53/59 and unknown parents unchanged.
+[Records and replay](https://github.com/Rogerhu12/math-research-public/blob/f63fddaf650341c0fefa4fbb146fef68a91fdbec/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md?plain=1#L286-L291) · 46193302572
 
 ## 2026-12-08 — complete R769/R777 scientific retention
 
-Read both original indices in full, the12752B54-report identity companion, and both scientific conclusions. Their8original workers naturally succeeded, as independently recorded in the unchanged reports. A new literal Markdown scientific record preserves all24whole endpoint rows,24guide rows,6separate-cap rows and all4R769finest chart locations, including both signed volumes and every preband tuple component. The original R777 prose/extrema remain unchanged. The15/21source lists and both7964/11649Blaunch inventories, complete budgets, workflows and real read ledgers remain; no current/prepared input is touched.
-
-Retire only the two completed joint indices, the duplicate companion and the now-fully-retained R769final-report JSON, total49561B. Exact whole texts/bytes/hashes/Git identities are fixed at91de9742394e4602f6d351b76e886c9daf5cb0f2 and listed in notes/2026-12-08-r769-r777-complete-retained-terminal-tables.md. Its literal12853B table record was independently checked against the two old records before retirement. The already-retired2787598B runtime products are not counted again. This does not alter unknown/nonterminal parents or any solver budget.
+[Records and replay](https://github.com/Rogerhu12/math-research-public/blob/f63fddaf650341c0fefa4fbb146fef68a91fdbec/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md?plain=1#L292-L297)
 
 ## Completed Run60 and Run75/76 identity navigation, 2026-12-08
 
-Run60 4×3×5=60，13相位；[完整终态及恢复](2026-12-08-run60-complete-retained-terminal-tables.md)保留全部几何、stage、cap、shoot、双有号端、位置、空值、各相数/失败和独立拟合阶段，及40624B全索引 Git/SHA256 与精确恢复commit ee4265d3a003cca3912a27a65c180b306925c35a。43源、实际pull账、原driver及全部输入仍在；collector生成的索引没有充当坐标父。
-
-In completed Run75/76, only3×7mesh byte/hash tables per report become fixed whole-report links at that commit. All scientific rows, continuous proofs, actual source/input identities, parameters and budgets remain unchanged. The106371761B R780 input, both requests and readers are untouched. Restore either full old report with git show at its original path. Gross current-copy savings are Run60:40624−12283B, Run75:2601B, Run76:2634B before this ledger/navigation; previously retired outputs are not counted again. No unfinished task or unknown parent is retired.
+[Records and replay](https://github.com/Rogerhu12/math-research-public/blob/f63fddaf650341c0fefa4fbb146fef68a91fdbec/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md?plain=1#L298-L303)
 
 ## Seven ended delivery companions: exact whole-history recovery, 2026-12-08
 
-The actual conclusions and full observed budgets remain in the preceding sections and the independent scientific reports. Run143's original six training and three refit calls failed before their first completed optimization iteration; only its three frozen evaluations and all69 phases/seven meshes per family completed. This failure is not rewritten as executed optimization. The repaired Run145 is a distinct completed experiment. Run146 and Run156 executed their original full budgets, including zero-acceptance iterations. Run149's full certificate is retained in R1185. Run75/76's complete science remains in their mathematical reports, including Run75's historical Run74 failure; the 106371761-byte R780 input is not retired. Run134 has unfinished other families, so its delivery companion and all unknown parents remain untouched.
+[Records and replay](https://github.com/Rogerhu12/math-research-public/blob/f63fddaf650341c0fefa4fbb146fef68a91fdbec/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md?plain=1#L304-L307)
 
 ## Nine ended launch inventories: whole-file recovery, 2026-12-08
 
+[Records and replay](https://github.com/Rogerhu12/math-research-public/blob/f63fddaf650341c0fefa4fbb146fef68a91fdbec/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md?plain=1#L308-L309)
+
 ### Completed budgets and distinct failures retained
 
-- Run38,46145189191/job140979589435,PID2553,2026-11-28T12:33:02Z–12:40:13Z,return0: ten original designs, four full alternating stages and two fixed-target refinements,16 stages. Original independent Gram4.6303873878771675/9.607780255855785 and dense4.734943041299708/9.64107391752367 fail. The complete request12337B/Git19758fd6ad47d091b7ca50d53465d009578a4e6c and independent parameters6379B/Git941e52186d2c5880e2a7238b86c407d7340fed67 remain. Its original full scientific report and retained-output entry preserve all details.
-- Run40,46148644102/job140990119811,PID2569,2026-11-28T13:15:06Z–18:03:43Z,return0: five original coarse starts and all three4/8/16-time refinements,8 full stages and65 final phases/seven meshes. Its final Gram8.04008/6.96819/8.07053 and C275522.6 fail; precise unrounded science stays in the unchanged reports. Complete request16626B/Git6bdb6e6d065a586b07aee728fc7bb7776a885c9b remains.
-- Run41,46151180968/job140997950457,PID2553,2026-11-28T13:45:38Z–16:43:42Z,return0: five original starts plus all three4/8/16-time refinements,8 stages, all52/60/68/76 nfev and85/95/105/125 inner budgets. Final Gram.477201/.481521/.493470 and C266.499 fail; complete request18364B/Git0012caaefde888f2ce874cc180042f5090cbe792 and full science remain.
-- Run49,46174104900/job141068805488,PID3205,2026-11-28T18:07:43Z–18:57:06Z,return0: all12 stages with exact5/7/8/9 iteration budgets and both69-phase/seven-mesh terminal returns. Whole final Gram10.248033437304642/5.564214426416111 and C211074.56076197198/285.9170907162697 fail. Root now read its entire terminal Markdown and complete11829B scientific entry: analytic starts and in-memory promotion require no retired observation as a parent. Complete request23337B/Git5b12e635658602076ff5d3dd55eac297cbc884fe, independent parameters6707B/Gitfaab5b5fda8d50c98c31dbfff8fcf5d67a3ad531, all15 scientific inputs and the full14409B terminal Markdown remain. No Run49 raw state or unresolved consumer is removed by this inventory-only change.
-- Run54's scientific child3186 naturally returned0 at2026-11-29T02:07:04Z and its science step ended02:07:08Z, before the outer02:07:25Z cancellation. All18 stages,three71-phase terminal checks and21 meshes completed; every original scientific row remains in its report. Complete request26959B/Git9ea19201b3eb80bb84fca6f63cdaf7f6033da73d and independent parameters8716B/Git6d87f6ab7a1103d4ee5ca89eb03d924b79b7e307 remain.
-- Run65,46201968538/job141155998190: all four original science processes,15 full reports/meshes each,60 total,return0 by2026-11-29T00:34:36Z. Complete22335B request/Git5bbdcec2adafc836b24f1905d48df10f4e51e625 and all11 actual scientific input bindings remain unchanged.
-- Run67,46202078993/job141156338875: all18 stages,three69-phase checks and21 meshes,return0 by2026-11-29T01:08:28Z. Complete22275B request/Git224a1e084ef6e1226f16034ab4085505a2489498 and all10 actual scientific input bindings remain unchanged.
-- Run71's final46208926705/job141177988877 completed all18 stages,three69-phase checks and21 meshes by2026-11-29T01:19:21Z. The earlier46207270813 ended with a float-not-subscriptable error after three stages; its different source and unfinished budget remain explicitly recorded, not relabelled as the completed run. Complete24696B request/Gite0dd3a65532b30031e60d1908b1f08fadfa9c9b6 and all9 actual scientific input bindings remain.
-- Run74's final46209779968/job141180661358 completed all18 stages,three69-phase checks and21 meshes by2026-11-29T01:34:20Z. Earlier46209080987 failed before its first report on NumPy int64 JSON serialization. Its prior source/failure stays distinct. Complete27943B request/Git00dc24517f402e2bcc3aadc6bee5411d3189d3c9 and all11 actual scientific input bindings remain.
-
-The current tree comparisons distinguish the intentionally historical failed Run71/74 revisions from their completed-run inputs. The genuine106371761B R780 input remains untouched. All full actual scalar/mesh/scientific tables in the pre-existing mathematical reports remain verbatim; this section is navigation, not a replacement for them. Run39's real child parent, Run134's unfinished families, all prepared/nonterminal/unknown runs and all original budgets remain. Actual removal and net bytes are the ordinary main commits, not a declaration of new scientific completion.
+[Records and replay](https://github.com/Rogerhu12/math-research-public/blob/f63fddaf650341c0fefa4fbb146fef68a91fdbec/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md?plain=1#L310-L323) · 46145189191, 46148644102, 46151180968, 46174104900, 46201968538, 46202078993, 46208926705, 46207270813, 46209779968, 46209080987
 
 ## Three further ended administrative launch copies, 2026-12-08
 
-Run56's completed run46188700000/job141114328452,source e3267ada9a3fec4df947da7ff7dccb01fe270884,child2890 returned0 at2026-11-29T01:16:45Z; all18 stages,18 complete transfer reports,three71-phase families and21 meshes returned. The entire unchanged5312B terminal Markdown retains both the full-body failures (Gram.15251543057358513/254.5176546649099/180.8064278079206) and the separate finest-transfer failures/real outer-chord violation. Its21 actual inputs,10884B independent parameters,32263B request and source entry are still current. The prior report/companion retirements are different files and are not counted again.
-
-Run125's run46314558856/source df04d8ca30c062ea1990ee8da3f406cae061da2d, jobs141508366512/141508366745/141508366747, completed all18 training stages,nine same-field evaluations,nine fixed-metric refits,207 terminal phases and21 meshes. Own-initial Gram remains above1ppm in every family; the finite old.03-radius qualification of one family does not establish this topic's.1D reach. The three actual scientific inputs/families remain reproducible from their full source/parameters, including the genuine Run132 reuse. The earlier unexecuted nine-input declarations remain explicit in the restored whole inventory; they are not rewritten as run budgets.
-
-Run135's run46329533400/source0ca5c403d98700b40eeef42a046103faa2b235f3, jobs141555897316/141555897590/141555897651/141555897702, completed all60 original reports and84 full meshes. Keep its exact isolated eight-source root plus real `run135_one_complete_torus.py` adapter and the corrected `run135_geometry/r1034_cartesian_torus.py`; a broad import root that shadows the corrected module is not the original execution. The original uncorrected Run128 source and its negative-integer-power failure remain separately recorded. Full Run128 parameters, Run135 request, all original levels/phase/enrichment/solver budgets and the12978B scientific conclusion remain unchanged.
-
-Gross current inventory savings41717B are separate from all prior notes manifests and report retirements. The full science, true external inputs, readers, active native recovery and every nonterminal/unknown parent remain. This is administrative recovery, not a claim that a failed experiment met the mathematical goal.
-
-Run55/R792,Run58/R795,Run60/R797 launch descriptions retain every physical parameter, domain, time/grid/iteration budget, runtime and return contract, including Run60's collector. Only repeated source identities were replaced by ordered filenames and complete-history links.
-
-Completed audit budgets: two-ledger five immutable layers/both modes; twelve-catalog24 bodies/local+HTTP/six consumers/four refusal types; ten-publication40 modes/20 fallbacks/9698-name selection/44 legacy restorations. Prior repairs and savings are not counted again.
-
-Root read every retained and removed paragraph of the twelve notes. The compact notes identify their original historical date and retain each distinct scientific scope, budget, exclusion, failure and unknown state. In particular original03 and03b stay distinct; Run13/14 cancellation does not invent a final field; Run19's official success does not repair its normal-cost failure;20–24 unknown reasons and incomplete scientific returns remain unknown. Root restored six additional scope/budget paragraphs after review. Complete original commands, identities and repeated formatting explanations remain linked to the fixed whole notes.
-
-Only administrative `files` identities changed in10 publication manifests; all other bytes stayed literal. Selections remain six sets of1203 indices in the9698-name tree and four full ordered path columns. Scientific outputs/commands/failures remain. R82 and low46's numerical consumer were excluded.
-
-The corrected complete census at1a153953b044a654169dd8ac56db1dfd0fa7423f was200001888B, superseding the understated199999644B by2244B. That correction and the actual ordinary retirement commits, not any repeated declarations, are the accounting base.
-
-Native six-inventory48085575778/job147545016982 completed453177B originals,239263B archives,20962B ret65 directory,22914B Python archive; old/new/mixed modes and eight corrupt-object refusals. All641 identities, source pins and14:48:03Z rule pull: [full ledger][retirement-current]. Later: [continuation](2026-12-08-ended-inventory-restoration.md).
+[Records and replay](https://github.com/Rogerhu12/math-research-public/blob/f63fddaf650341c0fefa4fbb146fef68a91fdbec/topics/visible-flex-larger-amplitude/notes/2026-12-07-generated-actions-retirement.md?plain=1#L324-L344) · 46188700000, 46314558856, 46329533400, 48085575778
