@@ -34,10 +34,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3156：A residual generator already separates the full ordinary finiteness slope from all primitive wild poles of the original rotation inverse
-
-旋转只需生成剩余单位模六次根。原二阶逆在通常主部有限时分母斜率 $1/(p-1)$，无限时上斜率至多 $1/(p(p-1))$，无主单位深度条件。[完整证明](results/R3156-a-residual-generator-already-separates-the-full-ordinary-finiteness-slope-from-all-primitive-wild-poles-of-the-original-rotation-inverse.md)。
-
 ### R3157：One truncated third moment counts exactly how many split study primes have finite usual primary
 
 把每个外素上所有小高度本原提升的成功模数取最小公倍数 $D$，有 $D^3\mid\#A(\mathbf F_q)$。若有 $m$ 个分裂研究素数的通常主部有限，则 $\mathbf E[D^3;D\le Z]\sim C(\log Z)^{m+1/2}$；无穷多恰对应超过每个对数幂。[完整证明](results/R3157-one-truncated-third-moment-counts-exactly-how-many-split-study-primes-have-finite-usual-primary.md)。
@@ -45,3 +41,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3158：Haar distribution of every wild coefficient of the direct point orbits at inert primes and the exact law of their local defects
 
 对已饱和的 $m\ge(1/2-o(1))|U|$ 个直接点角色，有标记惰 Frobenius 给出独立的 $(\mathbf Z/p^a)[[t]]$ Haar 向量。模 $p$ 缺陷有精确几何尾分布，至少一行从首层起全满的相对密度为 $1-p^{-m}$。尚未指定原角色。[完整证明](results/R3158-haar-distribution-of-every-wild-coefficient-of-the-direct-point-orbits-at-inert-primes-and-the-exact-law-of-their-local-defects.md)。
+
+### R3159：An isogeny of exact degree and a symmetric integral duality on the rank-zero models of the original primary
+
+给出核为原 $A[p^m]$、次数恰 $p^{2m}$ 的有理自同源及整对称自对偶。所得奇主部完美交替配对使指定循环作用自伴，初等因子成对。[完整证明](results/R3159-an-isogeny-of-exact-degree-and-a-symmetric-integral-duality-on-the-rank-zero-models-of-the-original-primary.md)。
