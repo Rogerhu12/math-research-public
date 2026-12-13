@@ -8,9 +8,15 @@
 
 ## 固定曲线的剩余问题
 
+R3273、3704、3708 同一组 $q,r$ 在任意有限个分裂素数上同时达到最小长度。R3277、3281 令 $D=\prod p^{a_p}$，$a_p\ge2$，在这一个经典模曲线层上取双新符号格 $L$ 和[一个整算子](notes/2026-12-13-one-prime-in-a-fixed-integral-hecke-operator-presents-the-whole-cyclic-winding-test-simultaneously-at-arbitrary-depth.md) $R_t=P(T)(T_t-2)+3P(E)$。$L/(D^2 L+R_t^2 L)$ 为 $D^2$ 阶循环群，固定绕行路径 $w$ 的阶恰 $\prod p^{(2a_p-\ell\Sha[p^{a_p}])_+}$。仍须对任意有限删除集使支撑在其外的某个 $D$ 上 $w$ 非零。
+
+[单一路径的整格定义](notes/2026-12-13-a-single-fixed-path-in-an-exact-cyclic-quotient-by-pairs-of-old-hecke-differences-at-all-the-prescribed-study-primes.md)中可用所有旧 Hecke 差的二重乘积代替 $R_t^2$，不需要求出 $t$。R3712 有预给小分母的真单位闭路，也能指定小分母同时消失。R3266–78 证明固定标记的总整交数稳定，但同一剩余系统的两个不同本原项可一深一浅。需要在指定剩余系统和指定正符号上证明原路径不属于该像。
+ 
+另有 R3715–23 的[本原正 Hankel 阵](notes/2026-12-13-ordinary-finiteness-primes-as-actual-divisors-of-a-primitive-positive-hankel-matrix-and-the-exact-first-smith-index-of-every-inner-disk.md)。须迫使第四或第五 Smith 因子在有效范围内出现无穷多个不同的普通素因子。其最小子式严格为正，已知每个素数的最终斜率，均不直接给出所需的素支撑。
+
 R3265–69 [一对真 Steinberg 处](notes/2026-12-13-one-split-and-one-inert-steinberg-place-always-attain-the-full-minimum-and-realize-the-original-truncated-sha-as-an-entire-rank-zero-group.md)即给整个通常截群。每个大分裂 $p$、每个 $a\ge2$ 有无穷多组一分裂一惰性 $q,r$，使全正号新形式 $g$ 的整个 Selmer 群恰是原 $\Sha[p^a]$，两处单值化赋值恰 $a$。R3234、3700 给 $v_p L^{\rm alg}(g,1)=2a+\ell\Sha[p^a]$。须无穷多个 $p$ 各有一层真值 $<4a$。已知每个 $p$ 均能得到非零真值，单纯非零不足。
 
-[二步扩张的变形公式](notes/2026-12-13-a-two-step-galois-extension-and-the-exact-change-of-the-last-selmer-lifting-obstruction-under-genuine-steinberg-raising.md)以旧 $\operatorname{Sym}^2 E[p]$ 中心交换子控制最后一层提升障碍，短因子无影响。现查固定 $r$ 而变 $q$ 时的密度以及同一层同时实现多种研究素数的分布。R3218、3222、3226、3230 在真反圆层以原始点实现给定类，R3238、3242 已在有理数域的经典模 Jacobian 中特化可见，仍需排除可除子群。R3246 在固定二次扭有真原始全局 Heegner 生成元与单位中心。须转回原正号中心，控制其额外整除。
+[二步扩张的变形公式](notes/2026-12-13-a-two-step-galois-extension-and-the-exact-change-of-the-last-selmer-lifting-obstruction-under-genuine-steinberg-raising.md)以旧 $\operatorname{Sym}^2 E[p]$ 中心交换子控制最后一层提升障碍，短因子无影响。R3273 密度下界与 R3708 联合同层已证。R3218、3222、3226、3230 在真反圆层以原始点实现给定类，R3238、3242 已在有理数域的经典模 Jacobian 中特化可见，仍需排除可除子群。R3246 在固定二次扭有真原始全局 Heegner 生成元与单位中心。须转回原正号中心，控制其额外整除。
 
 R3261 [原热函数与整相容单位](notes/2026-12-13-two-actual-norm-compatible-units-of-the-heat-disk-and-the-exact-linear-term-of-their-twisted-division.md)在两个除法解的一次项精确给出 $t_p$。R3691–99 正权可控多数驯槽，同一原函数的四导数商有两两互素的外部支撑，R3703 给真二阶的整窗口，仍须原中心非零。
 
