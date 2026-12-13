@@ -697,17 +697,42 @@ def process(section,angles_left,angles_right):
     stats=Counter();fails=[]
     left=cfg["quadrant"]*cfg["region"][0]//(2*cfg["region"][1]) if False else cfg["quadrant"]*cfg["region"][0]//cfg["region"][1]
     right=cfg["quadrant"]*(cfg["region"][0]+1)//(2*cfg["region"][1]) if False else cfg["quadrant"]*(cfg["region"][0]+1)//cfg["region"][1]
-    total=[zero]*0;center=zero;dev=zero
+    total=[zero]*129;center=zero;dev=zero
     log('DOMAIN',section=section,left=left,right=right)
     d=cfg["mesh"]
     ids=cfg["ids"][1:]+[18]
     active=list(range(cfg["first"],cfg["last"]))
     needed=set([18]+sum([cfg['pairs'][i] for i in active],[]))
     for j in range(left+section,right,4):
-        panel=full_panel(len(ids)-1,j)
+        def fields(M,compute=True):
+            return [jets(M,k,compute) for k in range(len(d)-1)]
+        posed={i:fields(full_panel(p,j)) for p,i in enumerate(ids) if i in needed}
+        U,V=[fields(M,False) for M in panels(j,0,ports,2)]
+        aux=[fields(M,False) for M in panels(j,0,shorts,3)]
+        verts=[fields(M,False) for M in panels(j,0,lines,len(lines[1]))]
         for k in range(len(d)-1):
-            W=jets(panel,k,True)[1]
-            base,err,_=integrate(W,k,j,True)
+            X,g=posed[0][k];Y,h=posed[2][k];W=posed[18][k][1]
+            A0=U[k][0];B0=V[k][0]
+            first=X
+            counter=0
+            start=lincomb(X,Y,verts[0][k][0],zero)
+            mat=metric(start)
+            data=W[:]
+            for w in range(4):
+                finish=Y if w==3 else combine(X,Y,A0,B0,aux[w][k][0],A(w+1)/4)
+                for t in cfg['gridtime'][w][1:]:
+                    counter+=1
+                    end=lincomb(first,finish,verts[counter][k][0],t)
+                    if 13<=k<17 and (counter==32 and 2<=j<6 or counter==41 and 10<=j<14):
+                        end=push_vertex(j,k,counter,end,0)
+                    tensor=metric(end)
+                    data+=gram(start,end,W,mat,tensor)
+                    start,mat=end,tensor
+                first=finish
+            assert len(verts)==counter+1==44
+            base,err,v=integrate(data,k,j)
+            assert len(v)==len(total)
+            total=[a+b for a,b in zip(total,v)]
             center+=base;dev+=err
             stats["cells"]+=1
         if (j-left)%20==section:log("PROGRESS",j=j,center=str(center),dev=str(dev),cells=stats["cells"],seconds=time.monotonic()-begin)
@@ -757,7 +782,7 @@ def main():
     log("PATCH_WAIST",scale=str(scale),x=str(dx*scale),y=str(dy*scale),gap=str((dx-dy)*scale),spans=len(cfg['mesh'])-1)
     assert dx-dy>cfg["radius"]*3/5
     bounds=[native_data([A(v)/1000000,zero]) for v in cfg["ppm"]]
-    assert nt==240
+    assert nt==240 and cfg["first"]==0 and cfg["last"]==1
     cfg["full_area"]=8*2*cfg["h"]*L*C*scale**2
     assert one/2<scale<2 and one/2<L<4 and one/2<C<4
     transform,weights=radial_rules(cfg["subdiv"])
@@ -767,5 +792,5 @@ def main():
         z=mp.get_context("fork").Process(target=watched,args=(k,k*nt//4,(k+1)*nt//4))
         z.start();children.append(z)
     p0,n0=cfg["region"];count=nt//1
-    gather(out,jobs_out,children,0,(p0+1)*count//n0-p0*count//n0)
+    gather(out,jobs_out,children,129,(p0+1)*count//n0-p0*count//n0)
 if __name__=="__main__":main()
