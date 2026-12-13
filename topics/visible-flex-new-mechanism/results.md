@@ -1,5 +1,7 @@
 # results：当前结论与完整历史索引
 
+- [第二改母四个精确平口与二十四个刚姿坐标](results/R940-four-exact-planar-outlets-and-twenty-four-terminal-rigid-controls-on-the-thick-revised-screw.md)。原螺带的任何正长弧均不能保刚面一喷。两抛物站各向两边作直纹过渡，正宽短臂保整时同一精确度量，全部双号滚心半径 .87，初径 <8.655，双材标保留。全闭补仍开。
+
 - [双主率饱和的固定度量闭球只能作刚动](results/R940-a-critical-curvature-density-point-locks-its-sign-through-every-exact-thick-sphere-motion.md)。对任意空间 C¹,¹、材料 C¹ 连通的等距族，正极端曲率集的密度点锁住各姿的曲率号。凡共享同一 Lipschitz 度量且含一张双饱和球的全族都只有一个刚动轨道。无共同时间模的近等距电影也有连通精确极限，若同一极限含双饱和物，便不能保正材料幅。证明已由两人独立审查。
 
 - [闭球绝对焦饱和下的正则刚性](results/R940-a-closed-sphere-with-one-curvature-saturated-in-absolute-value-almost-everywhere-is-round-under-differentiable-gaussian-curvature.md)与[三镜粗球反例](results/R940-a-three-mirror-sphere-with-dense-changes-of-meridian-curvature-has-a-complete-normal-tube-and-no-smooth-patch.md)。C²嵌入且K可微时，几乎处处至少一主率绝对值等于1/R迫整球为R球；C¹,¹可有同管、全饱和、任意开片都非C²，甚至可C¹任近半径5R的圆球。并且[双主率a.e.饱和的粗极限在任意严格厚光滑母附近稠密](results/R940-both-principal-curvatures-can-saturate-almost-everywhere-in-limits-near-any-strictly-thick-smooth-closed-surface.md)，与峰的变分平衡分开。三镜五个真积分等值时，[C²,α材料图可保全球同面积及十二镜弧全部三Gram](results/R940-three-equal-area-material-forms-give-the-exact-static-metric-error-for-all-times.md#exact-registrations-at-the-regularity-of-a-piecewise-smooth-polar-sphere)。
