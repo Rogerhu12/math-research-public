@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[一张 C² 厚球的全阶二频实幅喷](results/R940-one-thick-second-mode-sphere-through-all-orders-by-a-polar-transfer-of-minus-sixteen-thirty-thirds.md)。极各向异性传输因子 $-16/33$，同一 $g$ 全阶、$D<2.13$、管 $>.218$、腰 $C>.73$。Borel 实族两端材幅 $≥2a/3-O(a^3)$，中间像幅 $≥a/3-o(a)$；误差对幅平坦，仍无固定幅收敛。 起始正腰，极区先升 $Q$ 再交替降到 $Q/8$ 和复升，后加目标负层。
+
 [一张 C² 厚球的全阶实幅喷](results/R940-one-C2-thick-rotation-sphere-with-a-real-third-waist-mode-integrable-to-every-formal-order.md)。基频三，平极积负层；同一 $g$、全部阶，$D<2.56$、管 $>.34$，Borel 实曲线材幅 $≥a/4-O(a^3)$、像幅 $≥a/8-o(a)$。误差对幅平坦，无固定幅收敛。 $Q$ 逐层乘 1.01，低级相对法场衰减，最高模另作次数重标。下一步研究可控实幅。
 
 [任意预定有限阶的实幅同度量喷](results/R940-every-prescribed-order-of-the-real-waist-amplitude-on-a-smooth-thick-sphere-of-diameter-below-275.md)。每阶各自 $D<2.75$、管 $>.28$，在任深极帽加负层，调第 $2k$ 模近共振消第 $2k-1$ 阶，前级方程保秩。阶间可换母，尚无固定幅收敛。 纯单负腰首相 .4，$1.862<b<1.865$。每次先保低行，最高同向源由极尾矩非零，互易返根；下一步控制极域高阶放大。
