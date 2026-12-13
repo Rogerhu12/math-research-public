@@ -177,3 +177,28 @@ Exactly 14 of the 28 independent rows have a sampled focal ratio above one. The 
 Together with the other 21 retained quarter poses this puts every fitted junction below 81.38 ppm on its respective sample. The mirror exchanges provide the opposite half. There is no implication yet for the interiors of the short intervals or for unsampled spatial points. The new fields have to enter the interior solve as actual endpoint positions.
 
 On the separate five-pose problem, [the first angular enrichment](https://github.com/Rogerhu12/math-research-public/blob/eb8911b0faa8320e040207842472abb292b2fcb7/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/eb8911b0faa8320e040207842472abb292b2fcb7/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49059609308 stopped before its first solve. The upper index of the added angular sector replaced the radial knot array by an integer. The corrected version uses distinct names.
+
+## Transferring the six independent missing poses from the seventeen-position sixth middle to the ninth five-position middle
+
+Failed numerical continuation. [Transfer and three independent corrections](https://github.com/Rogerhu12/math-research-public/blob/8c222eb5460dca74856ce65cd920ebc204d019f7/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/8c222eb5460dca74856ce65cd920ebc204d019f7/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49065932865, archive 16660471889 SHA-256 3674c61d3638cd85e3e43a8d746b590a6e940f903697160e0e3ebc9342690ec4. Output files onto-five-j.npz in order from zero have SHA-256
+
+- 4ffd8c964005281d2f47bf06f9fca15eb6c5e5c24f60894be7b0bd0f642180e1
+- c7a3f1f7c942ab82797e654f3f2100b8311f7d04ce047812843013c5713ce4bc
+- b212d9a40c2e169b12b4709b96a1e41101adafb53481b6b5a1c01bb8308e2f57
+
+Denote the two position lists by $Y$ (17) and $X$ (5), with labels in 36ths. For a new label $r$ between consecutive known positions $j,j+9$, take $t=(r-j)/9$ and start from
+$$
+              Y_r+(1-t)(X_j-Y_j)+t(X_{j+9}-Y_{j+9}).
+$$
+This keeps the old deviation from the chord and changes the chord itself. Whiten against the new physical $X_{18}$. Even $Y_{18}$ has maximum local error above .8538 against this comparison on the 531024 feet. The transport lowers the error to between .034 and .055 in the six cases. Now solve successively with 5646, 16548 and 36340 degrees of freedom separately per position. Final sampled errors in ppm and scaled absolute curvatures are
+
+| label | ppm | focal ratio |
+| --- | ---: | ---: |
+| 14 | 979.701 | 1.057033 |
+| 4 | 962.113 | 1.057606 |
+| 16 | 765.059 | 1.004906 |
+| 2 | 3586.015 | 1.339537 |
+| 11 | 655.654 | 1.190057 |
+| 6 | 665.448 | 1.027005 |
+
+Every position still fails the focal test. At labels 4, 16 and 6 the normalized height and cylindrical sufficient checks also fail. In particular the difference of two physically realized middle surfaces cannot be ignored here. The incoming chord model carries curvature in the angular and radial coordinates of the old motion. A continuation based solely on the new poses need not carry that defect.

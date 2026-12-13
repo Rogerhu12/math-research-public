@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：0bc7ab6b7801dfd0ac181c9c94b61ad97e46d5ea。
+最近已读公开根与本题 README 的提交：74095901d4654485ea43dbbbf361e4985e968245。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -14,7 +14,7 @@
 
 [17姿导数限步](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md) 第八层26.98万变量、60万足共谱抽样40.4102–40.4620 ppm，焦.994510。与前160角方案比较需同网离结点。 [七层总均曲初筛](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md#three-fifth-integrals-before-a-failed-positivity-check) 第9姿相差约4.997 ppm，六列首调162.05 ppm；第四姿正性判据未过，重算分区。
 
-[56短段双场同修](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md) 480角抽样139.152→91.560 ppm，独立越焦15→6段，余六峰全在训练角正中，续加倍。
+[56短段双场同修](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md) 480角抽样139.152→91.560 ppm，独立越焦15→6段，余六峰全在训练角正中，续加倍。 [五姿迁移](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 原十七姿弦差平移到五姿九层后三次修正，六姿仍全越焦。
 
 [未配准中面到单一g](results/R940-one-fixed-metric-from-unmarked-physical-targets-with-sharp-first-order-transfer-price.md) 位集合距/R=e≤1/2，移标长对数代价≤e+e³/(6−6e²)，一阶尖锐。整列0.9 ppm加换靶尾和≤4.9e−8即守1 ppm；待实证尾和。
 
