@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [固定厚母的纯时间幅四阶喷](results/R940-changing-the-real-waist-amplitude-on-a-fixed-thick-sphere-through-fourth-order.md)。$D<3.201$、管 $>.36$，腰幅 $e$ 实变，三阶二模阻碍恰为 $b^3(A+b^2Z)$，正根消后定靶误 $O(e^5)$，第四谐波系数 $.58488e^2+O(e^3)$。
 - [对径纵圈离开薄层的定量条件](results/R940-opposite-longitudes-on-a-thick-meridian-action-torus-must-escape-position-or-normal-flattening.md)。内压缩角轨的零剪切角齐环面，管 $r=D/10$，任对径纵圈有一点 $|z|>.015r$ 或 $|N_z|>.1$。
 - [过支撑点的纵向测地圈长](results/R940-a-longitudinal-geodesic-through-a-support-point-needs-more-than-nine-reach-radii.md)。管 $r$ 上与有界侧压缩圈横交奇次的真闭测地圈，若经过支撑点，则长 $>9.01r$。
 - [压缩经向镜面双圈的周长差](results/R940-a-mirror-across-the-compressing-circles-of-a-thick-torus-forces-a-twenty-percent-perimeter-gap.md)。管 $r=D/10$，内压缩经圈横切的真世界镜迫两条纵圈嵌套，内周至多外周 .8，故距角向无关靶误至少 $9/41$。

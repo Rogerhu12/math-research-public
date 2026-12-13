@@ -31,6 +31,8 @@
 
 ## C exact jet extension
 
+[固定厚母的纯时间幅四阶喷](results/R940-changing-the-real-waist-amplitude-on-a-fixed-thick-sphere-through-fourth-order.md)。$D<3.201$、管 $>.36$，腰幅 $e$ 实变，三阶二模阻碍恰为 $b^3(A+b^2Z)$，正根消后定靶误 $O(e^5)$，第四谐波系数 $.58488e^2+O(e^3)$。 零跳极限底 $25,-1,q^2$，相 $\log(31/20),\arctan(39/20)$，$q=1.25923508$、$b=.330393024$。继续时幅五阶。
+
 [对径纵圈离开薄层的定量条件](results/R940-opposite-longitudes-on-a-thick-meridian-action-torus-must-escape-position-or-normal-flattening.md)。内压缩角轨的零剪切角齐环面，管 $r=D/10$，任对径纵圈有一点 $|z|>.015r$ 或 $|N_z|>.1$。 若恰共面，则某直段须 $\int\sqrt{-K}\,ds>2.62$；负带有限时某非空有号光长和属 $\pi\mathbb Z$。
 
 [过支撑点的纵向测地圈长](results/R940-a-longitudinal-geodesic-through-a-support-point-needs-more-than-nine-reach-radii.md)。管 $r$ 上与有界侧压缩圈横交奇次的真闭测地圈，若经过支撑点，则长 $>9.01r$。 含斜周期时必 $L^2+Ld_\gamma^2/\int R^{-2}>(9.01r)^2$。
