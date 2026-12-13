@@ -412,3 +412,5 @@
 - [真初闭度量过全部两片硬材弦门](results/R940-a-true-initial-closed-metric-passes-all-hard-pair-distance-tests-with-over-eighty-percent-of-the-Airy-sphere.md)。下盘2.21从平面弱弯，上盘保留原Airy面积>80%，南椭圆β=.37。显式两圆弧补环的初子午路>5.5765，而任相两口极弦<5.419；公靶可直接取真初闭面，整硬域每对过弦下界和短路上界。初径<9.99、管>1、材差>3.01，同刻像差正。另β=.47版保面积>83%，但该版初返路<4.87、末弦>5.36，已排9%误差。β=.37版仍需在实际返环控制全点Gram。
 
 - R940 已证明 [双模真变像](results/R940-genuine-two-mode-motions-with-a-common-metric-and-two-simultaneous-material-gains.md) 二四任意非零首幅全时同g，D<2.01管>.230。等幅小e半程材>4.767|e|，全程>2.266|e|，像≥cΔt。续实幅。
+
+- [四次迭代的转圈门与实际末像分离](results/R940-opposite-quarter-turns-force-a-percent-scale-error-on-every-stationary-annulus-and-separate-the-actual-Airy-end-images.md)。任静止厚闭像的两硬边若在各自钟上作相反四分之一转，环的四次提升相差两个整圈；直径级硬盘强迫共同误差>1.069%。在β=.37的真初载体上，任1 ppm末补的物理Haus距必须>.04（原坐标），模所有刚动也有统一正下界。因而此初形的合格末补一旦实现即在末时同具双宏。

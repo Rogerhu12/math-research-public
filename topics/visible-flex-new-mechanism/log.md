@@ -538,3 +538,5 @@
 - 2026-12-13 13:58:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 [双模真变像](results/R940-genuine-two-mode-motions-with-a-common-metric-and-two-simultaneous-material-gains.md) 二四任意非零首幅全时同g，D<2.01管>.230。等幅小e半程材>4.767|e|，全程>2.266|e|，像≥cΔt。续实幅。
 
 - 2026-12-13 13:59:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 [双模、整球变像与旧数值入口](notes/2026-12-13-1359-two-mode-bifurcation-and-prior-closed-sphere-tests.md)。整合 A 单模及双模，续光程放大与整球离格计算。
+
+- 2026-12-13 14:03 UTC. A fourth iterate removes all unknown boundary conformal clocks and prices an opposite quarter turn on any stationary thick annulus. On the true long two-turn carrier, a one-ppm terminal repair must move the image a uniform positive Hausdorff distance modulo all rigid motions. [Proof](results/R940-opposite-quarter-turns-force-a-percent-scale-error-on-every-stationary-annulus-and-separate-the-actual-Airy-end-images.md).
