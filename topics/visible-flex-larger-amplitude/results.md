@@ -43,3 +43,5 @@
 - [R3182](results/R3182-eleven-fixed-b-positions-on-three-joint-levels.md) B 上十一姿原位保留，九个整球达标，三档联合加密在整程和两窗各降两次且全厚；另一时间序列六档真实峰值不变。
 
 - [R3165](results/R3165-continuous-extension-through-the-right-knot.md) R2698 的全材料达标闭弧延至 $.7084375+2^{-44}$，整弧腰半距严格下降，保留十五姿、全程厚度与 21.80 ppb 上界。
+
+- [R3186](results/R3186-intrinsic-curvature-test-for-uniform-relative-descent.md) 由固定初面曲率消去极限直母线。归一化应变预紧、支撑和结式条件下，充分小峰值可统一按比例下降，迭代不变性待证。
