@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：49ec63864c029764d19cdcff16f2a914f6524faf。
+最近已读公开根与本题 README 的提交：7beeab1dd5050aea5e5da7e12648c29d7ed6de43。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -18,7 +18,7 @@
 
 [十阶实位置](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 转坡.03时六八十阶触1 ppm轴差比.00933、.01258、.01371。时间系数界.01362，焦仍有余。续提实幅。 [双负带五行与曲率初筛](notes/2026-12-13-1413-curvature-filter-and-two-negative-regions.md)。
 
-[短弧正肩](results/R940-a-short-circular-arc-sets-the-full-curvature-budget-on-a-positive-shoulder.md) C³局部斜切片跨无限平转折；长弯共同外肩须R′²+R″²≤.598414²，缓肩可达，原圆截面不行。续变角向度量。
+[正腰奇共振](results/R940-a-compact-odd-resonance-between-an-elliptic-waist-and-a-regular-pole.md) D<2.001、管>.250，双隙，唯一奇二频，离腰两轴线性差>2.414|e|。续上下换侧精确非线性。
 
 [平腰自动转真变像](results/R940-automatic-transfer-to-changing-images-for-one-negative-belt-and-a-planar-waist.md) 单负带平腰光滑旋转度量球保图册、算术隙和非圆正极即可，免核和光程导数测试。光程退化时允许预改静母；全时同g。续大静母。
 

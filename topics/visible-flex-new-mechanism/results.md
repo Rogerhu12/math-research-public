@@ -412,3 +412,5 @@
 - 已证明 [长圆弯仅余两盘](results/R940-a-long-bend-with-one-whole-stationary-side-and-only-two-unpaid-disks.md) 新4.75弧度长C球，左1.10整盖，右3.65展至1.92，D₀<9.964、管>1、材>3.084、去标>1.611、三积恒。共同g面积>90，余单圆弯上下盘。
 
 - 已证明 [双法价方差余项](results/R940-a-variance-remainder-in-the-two-normal-price-and-the-short-outer-routes-on-the-long-bend.md) 切向方差与Poincaré给严格余量。长C横断至外壁近路通过，续整对。
+
+- R940 已证明 [正腰奇共振](results/R940-a-compact-odd-resonance-between-an-elliptic-waist-and-a-regular-pole.md) D<2.001、管>.250，双隙，唯一奇二频，离腰两轴线性差>2.414|e|。续上下换侧精确非线性。

@@ -410,3 +410,5 @@
 - 2026-12-13 17:23:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [双法价方差余项](results/R940-a-variance-remainder-in-the-two-normal-price-and-the-short-outer-routes-on-the-long-bend.md) 切向方差与Poincaré给严格余量。长C横断至外壁近路通过，续整对。
 
 - 2026-12-13 17:26:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十三阶续算](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 67次近零，64次焦过.1，最厚.11741、D约5.757。十五阶均正。续高精度。
+
+- 2026-12-13 17:30:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 [正腰奇共振](results/R940-a-compact-odd-resonance-between-an-elliptic-waist-and-a-regular-pole.md) D<2.001、管>.250，双隙，唯一奇二频，离腰两轴线性差>2.414|e|。续上下换侧精确非线性。
