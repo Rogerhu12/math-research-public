@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2859（An entrywise double reciprocity table on the same physical directions and a prime-supported real representative）**。在 $K(\mu_t)$ 的逐项互反表上，原正反角分别读两个指定特征；固定模 $q^h$ 的有理剩余类后，真实末因子的整张逆表仅受一个和式限制。相应全正范数一代表只支撑于 $q$ 上方且具有精确高度主项。[完整证明](results/R2859-an-entrywise-double-reciprocity-table-on-the-same-physical-directions-and-a-prime-supported-real-representative.md)。
+
 - **R2858（Strict symmetric-square classes in one-point division fields and a height bound for the first layer）**。在固定非 CM 秩二曲线的单点 $p^m$ 除点塔上，严格对称平方类长度至少为 $(r-1)m-\min(m,e_p(P))$，其中 $r$ 是原通常主部余秩。若原 $\Sha[p]$ 维数至少二，则一次除点域可取次数 $p^2$、生成点典范高 $O(1/p)$ 并有非零严格类。[完整证明](results/R2858-strict-symmetric-square-classes-in-one-point-division-fields-and-a-height-bound-for-the-first-layer.md)。
 
 - **R2857（A single additional prime attains all regular primary denominators at an arbitrary first conductor by two integral CM traces）**。任给第一分裂导子和合格角阶 $n$，双字母权一相关迹用整修正消掉两处导子分母。一个附加素数同时达到两有理数公分母的全部最大指数 $(v_p(n)-t_p/2)_+$，条件密度至少 $\varphi(n)/n$。[完整证明](results/R2857-a-single-additional-prime-attains-all-regular-primary-denominators-at-an-arbitrary-first-conductor-by-two-integral-cm-traces.md)。
