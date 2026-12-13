@@ -9,6 +9,15 @@ $$
 
 ## 原曲线与逆扭的全局检验
 
+R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026-12-13-a-single-rational-physical-theta-inverse-whose-denominator-primes-are-exactly-all-primes-of-finite-usual-primary-outside-a-fixed-set.md)，以范数一群的整值插值在普通处取二阶逆，在惯性处取一阶逆。除固定旧素，它的分母素支撑恰为 $E_{225}$ 整个通常主部有限的素数集。待证该支撑无限。
+
+设 $t_p$ 是两型原角导数的赋值，$r_p=p-\chi_{-3}(p)$，$m=\lfloor H/r_p\rfloor$。普通处记 $b_{H,p}=\max(\{0\}\cup\{j+v_p(j):1\le j\le m\})$，惯性处记 $b_{H,p}=m+v_p(m!)$。物理坐标前 $H$ 项的旧素外最小公分母为 $D_H=\prod p^{(b_{H,p}-t_p)_+}$。足够证明 $\log D_H/H$ 无界，或其极限不属于相应权重对数的任何有限子和。复 Gevrey 阶恰为一半，故不能直接套用收敛芽的代数化判据。
+
+R3197 全体 Cartier 迭代同时微分代数独立。R3201 原 $G$ 上的单一有理级数准确实现 R3400 每阶分母。R3404–12 须对任意有限删除集排除居中代表为零。R3154–58 控制大量真迹，但仍缺指定角色。R3595–99 旧 Fermat 项非零，须排低权抵消。
+
+本轮已消去两种局部模型分别选择乘子及外素误差的问题。仍须跨越同一条曲线上无穷多个不同素数的非消失门槛。
+
+
 R2110–13 逆扭两型的修正增量须小于二。R2121–R2134 须在三次角域循环盖总次数指数中无界节省 $4m$。
 
 R2232–96 须消严格核并压二槽与负号秩。
@@ -34,51 +43,7 @@ R1944 原矩只缺无穷多个研究素数在某精度同时保留整个真实�
 - [惯性原配对](notes/2026-12-10-a-weight-p-plus-three-supersingular-pairing-for-the-original-inert-logarithm.md)通过两次 Cartier 把 $p^2 n$ 项移到权 $p+3$ 的超奇异点求和，只需线性范围内的真 CM 乘积。[同一调和数矩阵](notes/2026-12-10-one-fixed-harmonic-cauchy-matrix-for-the-cubic-supersingular-trace.md)和[两条固定二项式部分和](notes/2026-12-10-two-fixed-binomial-prefixes-and-the-complete-supersingular-trace-without-a-moving-harmonic-matrix.md)精确给出三次分母的全部权向量。待证无穷多个惯性 $p$ 上保留原权的总和非零。
 - [负十一整标量](notes/2026-12-10-exact-original-length-in-the-inert-scalar-and-both-split-difference-denominators.md)在指定完全分裂素数处给原群总长度的一半。[整轨道的两次逆差分](notes/2026-12-10-independent-prime-divisors-of-the-same-integral-heegner-orbit-denominator.md)给只问一个真点的筛后判据。尚缺分母在无穷多个研究素数处出现，详见 [问题页](open.md)。
 
-## 分裂导子的二阶矩和点范数
-
-固定 $E=E_{225}$。令 $q$ 在 $K=\mathbf Q(\sqrt{-3})$ 分裂，$m=(q-1)/6$。取模单侧素理想的整条带标记射线轨道 $b_l$，先固定循环生成元，记 $V_i(q)=\sum_l\binom li b_l$。[同时整除](notes/2026-12-10-the-quadratic-marked-orbit-at-an-arbitrary-admissible-split-conductor-and-its-simultaneous-rational-divisors.md)给出所有充分大的 $p^j\parallel m$、$p\nmid\#E(\mathbf F_q)$ 中原通常主部无限者的乘积整除 $V_2,V_3$ 及其共轭，适用于普通和超奇异两型。[适配的正密度导子](notes/2026-12-10-the-exact-second-moment-of-the-marked-central-values-at-every-slope-and-the-whole-usual-primary.md)上二阶矩在模 $p^j$ 的赋值恰为原群总长度截至 $j$。
-
-**待证命题。** 无穷多个不同 $p$ 各有一个上述 $q$ 和一个 $p$ 上方位置使 $V_2(q)$ 或 $V_3(q)$ 不被 $p^j$ 整除。适配导子对每个 $p$ 存在，尚缺足以排除无穷长度的上界。仅在非平凡角色上非零不够。
-
-另取 $F=\mathbf Q(\sqrt{-71})$ 或 $\mathbf Q(\sqrt{-239})$，$p$ 充分大并在 $K,F$ 分裂。令 $T=\Sha(E/\mathbf Q)[p^\infty]$，$\delta$ 为其余秩，$s_i$ 为其模可除商的成对长度从小到大的部分和。在 $F$ 的平方自由环类导子上只用好素数 $q$，要求在 $F$ 分裂，$p^B\mid q-1$ 且 $p\nmid a_q-2$。[真实 Heegner 迹等式](notes/2026-12-10-the-actual-heegner-point-is-a-unit-times-the-integral-pfaffian-over-every-acyclic-split-field.md)适用于全群环。取次数 $p^B$ 的循环子域 $D/F$，$N$ 是全迹，$M_D=E(D)^\wedge_p$。以下各项在一个这样的 $p$ 上均与 $T$ 有限等价。
-
-1. 某深度某条满轨有 $[\ker(N|M_D):\mathbf Z_p[G]P_D]<p^{2B}$。满轨指导子迹 $P_D$ 的有理轨道维数为 $p^B-1$。[最小指数](notes/2026-12-10-the-minimum-index-of-one-actual-heegner-orbit-in-the-entire-cyclic-trace-kernel.md)的赋值在[每个深度](notes/2026-12-10-the-cyclotomic-filtration-of-the-minimum-orbit-index-and-every-cyclic-capitulation-factor.md)为 $B\delta+2\sum_i\min(B,s_i)$。
-2. 某深度的所有满轨域都有 $NE(D)\not\subset p^B E(F)$。[最大通常限制核](notes/2026-12-10-exact-largest-cyclic-capitulation-and-smallest-point-norm-at-every-depth.md)长度为 $B$ 和原总长度一半的较小值。
-3. 对某个 $B$，在导子只用 $q\le X$ 的全部相异次数 $p^B$ 循环域中，不要求满轨，满足上述点范数条件的[比例上极限](notes/2026-12-10-the-original-divisible-corank-from-the-frequency-of-one-nonzero-point-norm.md)大于 $1/2$。原群无限时每层至多 $(1+p^{-1}+p^{-2})/p^2$。[两导子四斜率](notes/2026-12-10-a-two-prime-density-gap-using-four-ordinary-point-norms.md)也有单独的密度间隔。
-
-**待证命题。** 对无穷多个研究素数实现其中任一项。[固定驯域的紧普遍范数](notes/2026-12-10-the-universal-compact-norm-and-the-entire-divisible-capitulation-kernel-in-a-fixed-wild-tower.md)及[野一阶矩](notes/2026-12-10-the-full-wild-first-moment-of-relative-points-at-linear-depth.md)能在反分圆塔中描述原可除限制核，还需在原点群控制迹。
-
-## 整个相对点格的双导数
-
-在 $F=\mathbf Q(\sqrt{-11})$，原曲线 $E=E_{225}$，取普通且各 $v\mid p$ 约化无 $p$ 挠的充分大素数，含在 $F$ 与 $\mathbf Q(\sqrt{-3})$ 全分裂的充分大素数。写 $T=\Sha(E/\mathbf Q)[p^\infty]$，$d=2+\dim T[p]$，原余秩 $\delta$，$w=\ell(T/T_{\rm div})/2$。若 $d=2$ 则该处已过。取精度 $b$，用[余维三构造](notes/2026-12-10-all-original-finite-level-selmer-classes-in-one-compact-orbit-over-a-deep-split-field.md)的分裂域 $D$ 及反分圆层 $F_m$，令 $L_m=DF_m$。任意足够大 $a$ 和 $m\ge a+b$，[一个实际点](notes/2026-12-10-one-high-wild-point-orbit-represents-every-original-selmer-class-at-each-prescribed-precision.md)的共轭模 $p^b$ 同时表示整个原 Selmer 群，包含有限项和可除项。域随精度变。
-
-**等价待证命题。** 无穷多个上述 $p$，各有一组精度、域、层及 $V\in E(L_m)$，$\operatorname{Tr}_{L_m/L_a}V=0$，使某个分裂坐标 $i$ 满足
-$
-  \sum_{\mathbf u,h}u_i\lfloor h/p^a\rfloor\,
-            \boldsymbol\sigma^{\mathbf u}\gamma^h V\ne0
-                 \quad\bmod p^b E(L_m).
-$
-这里 $\gamma$ 是野层生成元，$\boldsymbol\sigma$ 是驯层各生成元，各指数取最小非负代表。[全点格矩公式](notes/2026-12-10-the-exact-first-moment-of-the-entire-relative-point-lattice-and-a-double-derivative-test-for-usual-finiteness.md)给双导数的总像为 $p^w$ 倍有理点平面（$\delta=0$）或零（$\delta>0$）。$b>w$ 时首个有像的驯次数恰为 $\delta+1$。可以取任意实际相对点，不需要给定 Heegner 系统原始。缺的是无穷多个素数的驯一次实际非零。
-
-## 分裂导子与原通常群
-
-仍取 $E=E_{225}, F=\mathbf Q(\sqrt{-11})$，令 $S_a=\operatorname{Sel}_{p^a}(E/\mathbf Q)$，$M$ 为有理点平面，$T=\Sha(E/\mathbf Q)[p^\infty]$。在 $q$ 分裂于 $F$，$p^a\mid q-1$，$a_q-2$ 为单位时，可用次数 $p^a$ 的分裂导子域。其二次提升障碍与负号生成元配对给 $l_q$。用[任意泛函](notes/2026-12-10-arbitrary-ordinary-selmer-functionals-as-second-lift-obstructions-at-acyclic-split-conductors.md)取两处在 $M$ 上互为坐标行。双循环域的通常有限层 Selmer 群 $Y$ 有[交集等式](notes/2026-12-10-the-original-usual-primary-at-every-precision-as-an-intersection-of-two-rotated-field-selmer-groups.md)
-$
- z_1(Y[z_2])\cap z_2(Y[z_1])\simeq T[p^a].
-$
-**等价待证命题。** 无穷多处 $p$ 各有某一层 $a$ 使上述交集被 $p^{a-1}$ 杀掉。换不同的一对导子不改变该判据。
-
-[混合有限与奇异比较](notes/2026-12-10-the-split-tame-heegner-trace-reads-the-original-inert-scalar-at-every-precision.md)及[两导子极化](notes/2026-12-10-one-integral-split-scalar-and-simultaneous-square-divisibility-of-all-tame-traces.md)给出
-$
- \partial_z R_{J,v}=\eta_p\prod_{q\in J}(a_q-2)\cdot
-                 \mathcal J\big(\sum v_q l_q|_M\big),\qquad
-            v_p\eta_p=v_p\gamma_p.
-$
-这里 $R_{J,v}$ 是实际迹，$P_{J,v}$ 是其次数 $p^a$ 域内的整迹零点格。**充分待证命题。** 无穷多个 $p$ 各有一组导子与一个深度使 $R_{J,v}\notin z^2P_{J,v}$。[非挠的分裂迹](notes/2026-12-10-many-split-acyclic-conductors-with-nonzero-prime-order-traces-and-a-middle-derivative.md)给无穷多个 $p$、每个 $p$ 幂次多条 $q$ 使深度一的整除阶小于 $(p-1)/2$。这离阶至多一仍有距离。
-
-## 纯深环类域的点与可除群
-
-[R1683](results/R1683-a-perfect-finite-plane-in-the-pure-deep-tower.md)–[R1688](results/R1688-six-pairs-sharing-a-conductor-in-residual-dimension-four.md) 使 $n=\dim T[p]>0$，$n+2<p$ 时可取 $n$ 条惯性导子和深度 $a$，保留预定自由平面，并以斜率指定平面里的每条满阶线。迹零簇的可除 Selmer 对偶自由秩一，有限商为一对满深度因子。$R/z^n$ 的 Kummer 阶精确为 $p^{a-\min(a,c)}$。$c=0$ 时点群实际充满各层。待证的是原群 $T$ 没有无穷项；即使给定任意一条原类的限制消失域，也要区分其在 $T$ 中是否可除。
+[分裂导子、相对点格、通常群、纯深环类域的四项完整命题](open.md#分裂导子的二阶矩和点范数)共用同一清单。
 
 ## 较早有限层问题
 
