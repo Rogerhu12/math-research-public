@@ -398,3 +398,5 @@
 - [任有限刚动描述中，每个真实反刚组件都必须以鞍足覆盖整法球](results/R940-every-genuinely-improper-piece-in-a-finite-rigid-endpoint-description-covers-the-normal-sphere-by-saddles.md)。只需逐材至少一种端点刚动，不预设接缝、图册或分片规则。不同刚动交界的真二喷自逼镜平面与零二型；每个非平反刚组件按每个普通法向至少贡献一个负高斯足。真初球 D₀≤10r 时此类组件至多17个，若有正球面积的方向无鞍足则只可能统一正刚。
 
 - 已证明 [可动横柱真填四近盘](results/R940-four-whole-side-disks-filled-at-one-metric-by-a-moving-transverse-cylinder-and-four-controlled-flat-strips.md) 两新环角和足距真变，平展带六轴复位，连通平面积>87.60，保大双钟、双宏管三积分与M−O。经口与g换新，余四远盘。
+
+- [两个向内刚帽必须实际穿入平口；原三叉在 .65 管上即排任意初径](results/R940-two-inward-rigid-caps-must-pierce-a-planar-mouth-and-the-real-tube-limits-where-they-can-cross.md)。若两顶帽在首末都不穿两开口平盘，帽与平盘构成的两实体必反转严格包容关系，却各保体积。穿自己口需距口缘≥(1+√3)r；穿小异口要求另一真口缘距其口面≤a²/[2(a+r)]。实际三叉a<1.7242、异口距>1.8967，两刚帽在r≥.63111时不可能，容许其余材料非刚。

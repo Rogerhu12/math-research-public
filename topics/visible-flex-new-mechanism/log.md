@@ -394,3 +394,5 @@
 - 2026-12-13 17:11:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十一阶两近零](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 十二块四行延拓首例D=6.231，焦.10454，C=2.343，十三阶约.0069。续四维验证与十三阶。
 
 - 2026-12-13 17:12:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十阶实位置](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 转坡.03时六八十阶触1 ppm轴差比.00933、.01258、.01371。时间系数界.01362，焦仍有余。续提实幅。
+
+- 2026-12-13 UTC · Global route. Two inward caps force genuine piercing of a bounded planar mouth. The nearest-foot depth bound rules out a pair on the actual three-mouth carrier even without requiring a small initial diameter. [Proof](results/R940-two-inward-rigid-caps-must-pierce-a-planar-mouth-and-the-real-tube-limits-where-they-can-cross.md).
