@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：b8c6892416f89d2921d71824b2c0bb9ed63603f8。
+最近已读公开根与本题 README 的提交：00d64464aeb3d0124eb23cd793966224f45a611c。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -12,7 +12,7 @@
 
 [17姿全域74与四量精确](results/R940-seventeen-whole-thick-positions-with-four-exact-integrals-and-both-displacements.md) 七层29261358叶过；面积三镜精确版84.001 ppm，管>.1000074D₀，末材>.3000204D₀、去标正。续五量和全时。
 
-[24个同中间四分姿](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#all-24-junctions-now-use-the-same-sixth-middle) 首隙三姿细解抽样45.605、78.017、72.388 ppm，余21姿沿用。续修整段曲率和谱。
+[中央实腰六阶](notes/R940-physical-time-series-from-the-central-symmetric-sphere.md) 40/80/120角，h=.001真抽样谱3.2463→2.7368→1.9235 ppm，后两越焦；续中心和首奇场同动。
 
 [未配准中面到单一g](results/R940-one-fixed-metric-from-unmarked-physical-targets-with-sharp-first-order-transfer-price.md) 位集合距/R=e≤1/2，移标长对数代价≤e+e³/(6−6e²)，一阶尖锐。整列0.9 ppm加换靶尾和≤4.9e−8即守1 ppm；待实证尾和。
 

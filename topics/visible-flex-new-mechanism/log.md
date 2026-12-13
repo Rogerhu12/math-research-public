@@ -416,3 +416,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-13 05:53:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任1 ppm回接迫材>.328D₀](results/R940-three-intrinsic-distances-transport-the-rim-displacement-through-a-one-ppm-return.md) 整带初径<2.625管.263，三距离锁射线方向误<.0052；材>.861、像正同时，精确>.8625。仍需同g回接。
 
 - 2026-12-13 05:54:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [D 一条射影标架线](results/R940-one-projectively-rational-frame-line-forces-ambient-rotation-on-an-analytic-killing-torus.md) 解析Killing环面任一固定材料角的切线或法线逐圈射影有理即环境旋转；单位化可非有理。续非有理与八盘。
+
+- 2026-12-13 05:56:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[中央实腰六阶](notes/R940-physical-time-series-from-the-central-symmetric-sphere.md) 40/80/120角，h=.001真抽样谱3.2463→2.7368→1.9235 ppm，后两越焦；续中心和首奇场同动。 改 .github/workflows/arclength-oval-direct-physical-positions.yml 读六层实际母面并扫奇偶两类时间系数。
