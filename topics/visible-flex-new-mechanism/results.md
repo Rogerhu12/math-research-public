@@ -253,3 +253,5 @@
 - 已证明 [D 高U全帽与中环](results/R940-the-true-U-roof-excludes-the-original-full-cap-data-but-a-longer-leg-passes-all-cap-and-middle-ring-chords.md) 原两盖短路淘汰。A=.62、H=1.21、F=3.28 闭球 D₀<5.46、管>.547、幅≥1.64/去标>.01，初度量支配全时两帽与正宽中环间任弦。续接两纵廊及四盘。
 
 - R940 已证明 [四个独立单弧度短节](results/R940-four-independent-copies-of-one-translating-radian-sleeve-with-only-local-normal-tests.md) 整球初径<9.79、管>1、材>3.058、像>1.21，三整横环双帽双壁精确。任四钟只需一节上盘和三项平面管检验。
+
+- 已证明 [单节任转角分配仍须换初盖](results/R940-each-one-radian-cell-needs-a-different-roof-even-with-arbitrary-turn-distribution-and-a-new-fixed-cross-section.md) 原一弧度节初路<3.956、末弦>4.521，误差>.132，任替盘须在八路各避一空球半径.135。续变高。

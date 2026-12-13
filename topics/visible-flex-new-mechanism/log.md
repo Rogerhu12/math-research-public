@@ -160,3 +160,5 @@
 - 2026-12-13 07:31:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[八块同中面](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md) 同569504足首七层65.62 ppm，分开近端步44.6123、广义Hessian 62.1100，焦.993649/.995816。续密角。
 
 - 2026-12-13 07:32:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[双参数实四阶](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md) 释放双竖镜，第六中面轴/斜方向共射，斜步.0005最细抽样16.87 ppm伴焦1.19。需在解射时同付曲率。
+
+- 2026-12-13 07:37:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [单节任转角分配仍须换初盖](results/R940-each-one-radian-cell-needs-a-different-roof-even-with-arbitrary-turn-distribution-and-a-new-fixed-cross-section.md) 原一弧度节初路<3.956、末弦>4.521，误差>.132，任替盘须在八路各避一空球半径.135。续变高。
