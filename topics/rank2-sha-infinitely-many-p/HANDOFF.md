@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3127：The exact interchange of the two original Selmer conditions at every inverse-weight wild character
-
-强射线上的所有逆权野特征有同一剩余 Selmer 子空间，维数为 $s_A+\delta_p$，$\delta_p=\pm1$ 由原定位决定；全纯角色通常沙群的一阶维数是 $s_A-1+\delta_p$。[完整证明](results/R3127-the-exact-interchange-of-the-two-original-selmer-conditions-at-every-inverse-weight-wild-character.md)。
-
 ### R3128：A palindromic integer polynomial of logarithmic coefficient height reads the original half Katz degree at the study prime
 
 系数 $\ll p^{11}$ 的整数回文群环多项式，在 $v=g+g^{-1}-2$ 的模 $p$ 初次恰为半 Katz 次数（截于 $p$），一个平方加权整数即可判别 $\lambda=2$。[完整证明](results/R3128-a-palindromic-integer-polynomial-of-logarithmic-coefficient-height-reads-the-original-half-katz-degree-at-the-study-prime.md)。
@@ -51,3 +47,7 @@ CM 域为 $\mathbf Q(\sqrt{-3})$、符号负且 $9\mid N$ 时，若 $4\mid N\le2
 ### R3131：An integral global-to-local isomorphism for the reference point character on the entire anticyclotomic tower
 
 逆权参考角色在反圆分塔每层的通常主部为零，点模与单侧局部上同调整同构，并自由秩一于整群环。[完整证明](results/R3131-an-integral-global-to-local-isomorphism-for-the-reference-point-character-on-the-entire-anticyclotomic-tower.md)。
+
+### R3132：The first positive tame critical value reads the inverse CM point digit and bounds the full original anticyclotomic order
+
+正驯首权平方值与逆权真点对数平方模 $p^3$ 相同。原 Katz 反圆分中心阶不超过 $(3/4+o(1))\varphi(p-1)$。[完整证明](results/R3132-the-first-positive-tame-critical-value-reads-the-inverse-cm-point-digit-and-bounds-the-full-original-anticyclotomic-order.md)。

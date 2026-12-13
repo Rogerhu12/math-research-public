@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3132（The first positive tame critical value reads the inverse CM point digit and bounds the full original anticyclotomic order）**。正驯首权平方值与逆权真点对数平方模 $p^3$ 相同。原 Katz 反圆分中心阶不超过 $(3/4+o(1))\varphi(p-1)$。[完整证明](results/R3132-the-first-positive-tame-critical-value-reads-the-inverse-cm-point-digit-and-bounds-the-full-original-anticyclotomic-order.md)。
+
 - **R3131（An integral global-to-local isomorphism for the reference point character on the entire anticyclotomic tower）**。逆权参考角色在反圆分塔每层的通常主部为零，点模与单侧局部上同调整同构，并自由秩一于整群环。[完整证明](results/R3131-an-integral-global-to-local-isomorphism-for-the-reference-point-character-on-the-entire-anticyclotomic-tower.md)。
 
 - **R3130（Prescribing every new finite Tate–Shafarevich elementary divisor in a point-stable cyclic block with trivial Galois action）**。一条点不增长的循环 $p^a$ 塔可任意指定新增有限 $B\oplus B$（指数小于 $p^a$）的每个初等因子及其各层长度，且 Galois 对整个通常 Selmer 作用平凡。[完整证明](results/R3130-prescribing-every-new-finite-tate-shafarevich-elementary-divisor-in-a-point-stable-cyclic-block-with-trivial-galois-action.md)。
