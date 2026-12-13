@@ -261,8 +261,8 @@ class Image:
                 Z.append(scale*b)
         self.aux=dict(scale=float(scale),gap=float(gap),waist=float(gap),mark=[0.,0.],turn=[float(turn.min()),float(turn.max())],w=w.tolist())
         ruler=.986*N.C*scale/N.cfg['R']
-        lo=turn<.028;hi=turn>ruler
-        r=np.r_[turn[lo]-.028,turn[hi]-ruler]
+        lo=turn<.048;hi=turn>ruler
+        r=np.r_[turn[lo]-.048,turn[hi]-ruler]
         G=np.zeros((len(r),N.nh))
         G[:,N.ns:N.ns+N.nw]=np.column_stack([N.turn[:,lo],N.turn[:,hi]]).T
         G[np.count_nonzero(lo):,0]=-ruler
@@ -294,6 +294,13 @@ class Image:
                 G=np.vstack([G,gm*D])
                 r=np.r_[r,gm*(h0-cutoff)]
 
+        G[0:np.count_nonzero(lo)]*=37.
+        r[0:np.count_nonzero(lo)]*=37.
+        # Exclude flat or unbounded pole jets without a hard wall in the search.
+        for idx,a0,b0 in [(N.ns-1,-1.15,.96),(N.nh-1,-1.5,1.5)]:
+            if z[idx]<a0 or z[idx]>b0:
+                e=np.zeros((1,N.nh));e[0,idx]=4.
+                G=np.vstack([G,e]);r=np.r_[r,4.*(z[idx]-np.clip(z[idx],a0,b0))]
         G=G[:,self.h]
         self.dg=G;self.extra=None
         if self.end:
@@ -381,7 +388,7 @@ class Controller:
         gap=I.aux['waist']
         target=self.st['gap']
         deficit=min(0.,gap-target)
-        w=45.
+        w=self.st.get("wp",170.)
         h=np.r_[I.r,w*deficit]
         if not der:return h
         D=np.zeros((len(h),len(x)))
@@ -415,7 +422,7 @@ class Controller:
             info=N.residual(Y,Y,True,True,True)
             info.update(peak=peak(price),rms=float(np.sqrt((price**2).mean())),
                 weight=self.tolerance,score=loss,obstacle=float(barrier),opposite=float(I.aux["waist"]),
-                terms=[peak(abs(a)) for a in X],scale=I.aux["scale"],seam=I.aux['seamfocal'],turn=I.aux['turn'])
+                terms=[peak(abs(a)) for a in X],scale=I.aux["scale"],seam=I.aux['seamfocal'],turn=I.aux['turn'],pole=[float(x[N.ns-1]),float(x[N.nh-1])])
             return info
         if not der:return loss
         H=D.T@D;g=D.T@h;reg=np.zeros_like(H)
@@ -486,7 +493,12 @@ def main():
             if i==0:
                 p=direction(H,g,B,max(.001,mu))
                 w=min(1.e-4,.000001/(np.max(abs(p))+1.e-12))
-                chk=(sim.evaluate(x+w*p)-sim.evaluate(x-w*p))/(2.*w)
+                for test in range(40):
+                    try:
+                        chk=(sim.evaluate(x+w*p)-sim.evaluate(x-w*p))/(2.*w)
+                        break
+                    except ValueError:w*=.25
+                else:chk=0.
                 log("REVOLUTION_CHECK",diff=float(chk),analytic=float(2*g@p),step=float(w))
             gain=0.
             for trial in range(6):
