@@ -6,11 +6,15 @@
 
 ## 目前最接近的闭球
 
+[任两时像不全等的精确厚闭球](results/R940-an-exact-image-changing-continuous-isometric-motion-of-one-thick-Airy-sphere.md)。固定小 e≠0 与固定小 d≠0 后，全时真 C² 闭嵌严格诱导同一 g_d。全姿直径<4.4、reach≥.53，任 s<t 有材距>.52|e|(t−s)、像距≥c|d|(t−s)。尚缺该同一精确电影上的三成材幅。
+
+[两正交深盘与整圈刚环的真非凸闭壳](results/R940-a-closed-nonconvex-carrier-with-two-perpendicular-bending-disks-and-a-complete-fixed-metric-middle-annulus.md)。半径3.64、2.75整折盘和面积>5的整周刚环共一材度量；全闭球初径<9.933、管>1，单对硬标材>3.03、晚邻像正。该壳两余环初合有<5.10短路，末同标弦>9.599，需改其一。
+
 [深槽平盘的真实补核与第二张精确大盘](results/R940-a-deep-material-core-a-second-exact-disk-and-an-area-test-for-the-hairpin-return.md)。缺盘必有同一材点距整 rim>4.2229，球的补面积>69.3499。相同有管闭母可保两张面积合计>128.72 的精确平盘，只余单环；未改变设计的原管首末总面积已排任材配准的 5.72 ppm。 [两真测地排任搬宽背的4 ppm](results/R940-two-short-material-geodesics-rule-out-a-freely-placed-wide-back-to-the-deep-disk-even-at-four-ppm.md)。初两条3.22045短跨线与曲率≤1/3.031的完整宽背不相容，任末三维刚姿与凸开发片重配仍排。静背同角须长>6.2850。 [两张真折盘单对标迫材>3.23](results/R940-a-convex-thick-carrier-with-two-bending-disks-whose-marks-alone-move-over-three-diametric-tenths.md)。平行反置半径3.64与2.52，得真光滑凸闭球，初径<9.965、管>1，任晚邻有像正。相同硬摆位若求共g，即使任不凸接合，初同侧外延测地令内距<2.325、末弦>7.04，故误差>80%。
 
 [Airy 球整腰与负带可同姿配准](results/R940-all-waist-labels-and-the-negative-belt-of-the-Airy-sphere-stay-below-the-required-quarter-turn-motion.md)。双镜凸平腰在整段弧长钟下离半径 r+π(C−r)/4 的圆至多 π(C−r)/4，轴转配准所有角移；原极径>4.05，r=.53 时整腰误差<.18230D₀，负带及两极的 .90 内径邻域亦低于 .30D₀。
 
-[同一固定非零腰振幅的全阶闭球族](results/R940-one-all-orders-deformation-changing-the-images-around-a-fixed-exact-angular-motion.md)对同一 δ 族、同一时域给每阶误差 ≤Cₙ|δ|ⁿ，任两刻像距 ≥c|δ||t−s|，材幅 >.52|e||t−s|，初径<4.4、管≥.53。固定 δ≠0 的误差收敛和三成材幅仍缺。[严格正曲率区的角向指数衰减](results/R940-positive-curvature-of-a-rotational-C2-metric-forces-exponential-angular-decay-even-for-C2-embeddings.md)仅需 C² 旋转度量及 C² 实嵌入。紧正子带上的旋转应力不能给逐频幂次代价。若零曲率圈有逐频幂次迹下界，按频率向该圈缩小支持则可保全频光滑静态控制；真实闭球的该迹仍待证。
+[同一固定非零腰振幅的全阶闭球族](results/R940-one-all-orders-deformation-changing-the-images-around-a-fixed-exact-angular-motion.md)对同一 δ 族、同一时域给每阶误差 ≤Cₙ|δ|ⁿ，任两刻像距 ≥c|δ||t−s|，材幅 >.52|e||t−s|，初径<4.4、管≥.53。固定小 δ≠0 的真等距现已由上方 Airy 闭球证明；三成材幅仍缺。[严格正曲率区的角向指数衰减](results/R940-positive-curvature-of-a-rotational-C2-metric-forces-exponential-angular-decay-even-for-C2-embeddings.md)仅需 C² 旋转度量及 C² 实嵌入。紧正子带上的旋转应力不能给逐频幂次代价。若零曲率圈有逐频幂次迹下界，按频率向该圈缩小支持则可保全频光滑静态控制；真实闭球的该迹仍待证。
 
 [大幅动腰的全时间出口控制](results/R940-dense-simultaneous-control-of-an-entire-exit-circle-for-all-times-on-a-large-moving-belt.md)在同一真闭载体（初径<2.95、管>.300、材幅>.90403）上给出严格负带的一阶稠密性。外部两帽的同靶仍待闭合。[另一张精确 Airy 闭球](results/R940-an-exact-nonrotational-embedding-of-a-thick-rotational-sphere-and-a-continuous-material-motion.md)有非旋转厚嵌入，D<4.4、管≥.54，其连续等距角移保同一像。[正区粗径准备](results/R940-every-even-harmonic-of-the-rotational-bending-stress-on-one-closed-Airy-sphere.md)使旋转应力的所有非零偶模同时可控。[双分支消元及全频控制费用](results/R940-static-material-controls-detect-every-nonzero-phase-mode-of-each-visible-stress-on-the-exact-Airy-sphere.md)把它扩展到任意有限组在该控制区独立的应力。每一偶模的径向 Gram 矩阵正定；由其逆给出的全频最小能量可对光滑目标发散。打开真实等距路径须控制该闭球自身非线性余项的费用。
 

@@ -408,3 +408,5 @@
 - 2026-12-13 12:12:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 [142段全时全材148 ppm](results/R940-a-complete-142-piece-closed-motion-at-148-ppm-with-marked-change-above-0-3000607.md) 真43线段换首隙重接28三次，另729108160叶过，D₀<2.98768、管≥.298773；末邻几乎处处材>.3000607D₀且像正。续新物和冻结精化。
 
 - 2026-12-13 12:13:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 [十七姿77 ppm与五量真共](results/R940-seventeen-closed-positions-at-77-ppm-and-a-simultaneous-exact-five-integral-correction.md) 33717993叶全域管≥.29876、D₀<2.98708；再同解五量后113.004 ppm、管>.1000097D₀、材>.3000087D₀。续整时与精化。
+
+- 2026-12-13 12:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 B [两正交深盘与整圈刚环的真非凸闭壳](results/R940-a-closed-nonconvex-carrier-with-two-perpendicular-bending-disks-and-a-complete-fixed-metric-middle-annulus.md)。半径3.64、2.75整折盘和面积>5的整周刚环共一材度量；全闭球初径<9.933、管>1，单对硬标材>3.03、晚邻像正。该壳两余环初合有<5.10短路，末同标弦>9.599，需改其一。 正余中心体及各足两号、整周平台核。（GAPS 同步精确变像 Airy 闭球。）

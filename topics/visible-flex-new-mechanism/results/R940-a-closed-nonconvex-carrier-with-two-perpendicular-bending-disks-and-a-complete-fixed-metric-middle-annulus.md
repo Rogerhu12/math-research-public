@@ -1,0 +1,59 @@
+# Two perpendicular bending disks and a complete rigid annulus on a thick nonconvex sphere
+
+A smooth closed sphere movie has two complete exactly isometric material disks of radii \(a=3.64,\ b=2.75\) and a third exact piece, a complete separating annulus of area greater than five which moves rigidly. Four open sectors of the annulus have strictly negative Gaussian curvature. The initial diameter is less than \(9.933\), the reach is greater than one throughout, and one mark on each disk witnesses marked discrepancy \(>3.03>.30D_0\). In every sufficiently late open interval some of those poses have positive unmarked discrepancy. The two remaining material regions are annuli. A short initial path specific to the present carrier precludes a common metric on both of them without changing the construction.
+
+## A center solid that bends outward between the disks
+
+Use the [deep generators](R940-turning-a-flat-disk-across-a-deep-bend-forces-both-displacements-under-every-isometric-return.md), with the same \(u=1.018+.001t\) and the same material quarter turn on both disks. Place the lower disk with extrusion along \(y\), bottom height zero and bottom outward normal downward. Reflect the upper disk vertically and turn it by \(90^\circ\) around the vertical, so its extrusion is along \(x\) and its top outward normal is upward. Let \(R=1.003\), \(d=3.22\), and put the upper top at \(H=Z_a+Z_b+d\), where \(Z_v\) is the depth of the true radius-\(v\) disk from its bottom to its tips. In the zero turn-smoothing limit \(Z_v=v+u(1-\pi/2)\). A sufficiently small enlargement of the two protected radii before these choices gives each actual disk an open chart collar. All strict numerical estimates below persist under this enlargement and the original turn smoothing.
+
+Let \(s\) be the world height minus \(R\), \(s_L=Z_a-R,\ s_U=Z_b-R,\ h=s_L+s_U+d\). In particular the two innermost extreme levels of the center solid are \(0\) and \(h\). Use rectangular horizontal sections
+\[
+              K=\{0\le s\le h,\quad |x|\le f(s),\quad |y|\le j(s)\}.
+\]
+For \(0\le s\le s_L\) take \(f\) to be the actual horizontal radius of the inward center of the lower generator. It is concave, the horizontal derivative with respect to height being \(\cot\omega\), where \(\omega\) is the increasing turn from the horizontal. It becomes a constant \(\eta\) on the straight legs, with \(\eta=u-R+o(1)\). At the limiting sharp turn the bottom cap has radius \(u-R\) and \(\eta=u-R\). At the actual bottom the same circular cap is present because the turn rate is constant near the bottom. Extend above \(s_L\), putting \(w=s-s_L\), by
+\[
+        f(s)=\min\{b+.015,\ \eta+.17w^2-(\eta-\eta_0)\chi(w)\}.
+\]
+Here \(\eta_0\) is the initial \(\eta\), and \(\chi\) is zero up to 0, is \(10w^3-15w^4+6w^5\) on \([0,1]\), and is one afterwards. In particular \(|\chi''|<6\). Make \(j(s)\) by the same rule reflected about the upper end, exchanging the two radii. Its free variable is \(d-w\). The initial diameter and all estimates allow \(|\eta-\eta_0|<.0011\) uniformly.
+
+This rectangle contains every true inward center of the lower disk on its \(x\) boundary. On the central circular arc \(s\le \eta+o(1)\); here \(j(s)=a+.015\), since the other free variable is \(d+s_L-s>5.24\). For the upper circular arc its corresponding free variable is \(d+s_U-s_{\mathrm{local}}>4.35\), also sufficient to attain the cap \(b+.015\). For a lower leg foot at developed longitudinal coordinate \(|x_{\rm dev}|\), set \(t=a-|x_{\rm dev}|\). Then \(s_L-s=t\), and the required other half-width is \(\sqrt{2at-t^2}\). At zero turn smoothing,
+\[
+      \max_{t\ge0}\frac{t}{(d+t)^4}=\frac{27}{256d^3},
+      \qquad \frac{54a}{256d^3}<.17^2.
+\]
+Thus \(.17(d+t)^2\ge\sqrt{2at}\); the true width has further positive slack from the core radius or the cap. The formula with \(b\le a\) gives the upper leg. The small smoothing zones follow from uniform convergence to the unsmoothed compact family and this slack. On the true patches the inward centers are regular feet exposing the proper normal ray, as also follows from the next estimate.
+
+## Reach of the entire solid and size of its parallel
+
+The functions \(f(s)-.347s^2/2\) and \(j(s)-.347s^2/2\) are concave on \([0,h]\). Their smooth free pieces have second derivative at most \(.34+.0011\cdot6<.347\). At the constant truncations the first derivative jumps down; the quadratic tail meets the true straight part with zero first derivative. The free formula is increasing wherever it first reaches the constant cap. These observations prove the claimed global concavity after subtraction.
+
+At an interior-height boundary point, a unit outward proximal normal has horizontal components with absolute coefficients \(\lambda,\mu\ge0\) on the active side faces. The vertical component is \(-\lambda F-\mu G\), with \(F,G\) supporting slopes of \(f,j\) after allowance for their common quadratic upper remainder. One can see the normal cone by subtracting \(.347s^2/2\) in each active signed horizontal coordinate: the resulting two inequalities describe locally a convex intersection of hypographs with a strictly inward horizontal feasible direction. Hence for every \(q\in K\) and base point \(p\),
+\[
+                  n\cdot(q-p)
+       \le\frac{.347}{2}(\lambda+\mu)(q_s-p_s)^2
+       \le\frac{.347\sqrt2}{2}|q-p|^2 .
+\]
+At either extreme level the vanishing half-width opens as a positive multiple of the square root, and the other half-width is locally constant. Probing both signs of the square-root coordinate forces its component in an outward normal to vanish. The remaining extreme-height and cap supports give the same inequality. Every nearest-foot ray therefore stays unique out to distance \(1/(.347\sqrt2)>2.03>2R\). Conversely the side normals used for the two true disks satisfy the same inequality and thus give the stated distance rays. The boundary of \(K+B_R\) has two-sided reach at least \(R\) by the unique normal layers of \(K\). This bound concerns all pairs on the entire boundary, including the rounded portions over rectangular corners.
+
+The solid \(K\) is homeomorphic to the join of two closed intervals: the height sections are rectangles, collapsing one factor at the lower end and the other at the upper end. This join is a 3-ball. Its compact parallel body retracts to it by the nearest-foot homotopy. It is an orientable three-dimensional manifold with regular \(C^{1,1}\) boundary; its contractibility and relative duality imply that its boundary is a connected homology two-sphere, hence a sphere. 
+
+For the diameter of \(K\), two rectangular sections at heights \(s,t\) have farthest squared distance \((f(s)+f(t))^2+(j(s)+j(t))^2+(s-t)^2\). At the limiting initial generator \(h<6.445,\ s_L>2.054,\ s_U>1.164,\ \eta<.016\). On the entire height range, the bound by the truncated free quadratic with these outward-rounded constants holds even on the circular part. The [integer checker](../scripts/r940_bound_the_diameter_of_the_nonconvex_core_for_two_perpendicular_hairpins.js) partitions the upper height window into 1,289 closed cells and tests all 831,405 unordered pairs. Its upper bound for the squared diameter is \(62.748227<7.925^2\). Convexification is unnecessary: any Minkowski sum with the radius-\(R\) ball has diameter \(\operatorname{diam}K+2R\). Taking sufficiently small preparations leaves \(D_0<9.933\).
+
+## An entire material annulus and two terminal witnesses
+
+On \(1\le w\le d-1\), both the center walls and their angular normal cones depend only on \(w\) in a vertically translating frame. There the true half-widths are \(\eta_0+.17w^2\) and \(\eta_0+.17(d-w)^2\). The complete distance-\(R\) annulus over, for example, \(1.1\le w\le2.12\) moves rigidly and is disjoint from both protected disks. At each smooth corner sector write its core edge as \(C=(f,j,s)\) with a choice of signs and its unit outer normal as \(\nu\). Its angular curvature is \(1/R\), and its other principal curvature is
+\[
+            -\frac{\kappa_C\cdot\nu}{1-R\kappa_C\cdot\nu}.
+\]
+Here \(\kappa_C\) is the curvature vector in its arclength parameter. On an open angular interval \(\kappa_C\cdot\nu>0\): both absolute width second derivatives are \(.34\), and a relative-interior normal on the corner is a positive combination of the two oriented face normals. Thus each of the four corners has a true negative-curvature open patch. For an area bound the two pairs of faces give density per unit \(w\) at least \(4(f+j)(1-.34R)\). Each of the four normal cones has angle greater than \(\pi/2\), since the wall slopes have opposite signs. The tube over it has density at least \(R(\pi/2)(1-.34\sqrt2R)\) per corner per unit \(w\), by the arclength tube formula. Over the indicated \(1.02\) width the sum is greater than five.
+
+Smooth the signed distance on a thin open tube, keeping it exact in the enlarged smooth disk charts and in smaller compact smooth negative-curvature corner charts, and taking the same translation-invariant local preparation on the complete middle annulus. Equivalently convolve the signed distances in world space with a fixed Euclidean kernel: on a narrower full annulus their values are translates on a common neighborhood, as follows from unique feet there and compactness. The cutoffs protecting the other charts can be disjoint from it. At the face/corner seams this gives one smooth annular material surface in that moving frame. The usual uniform small signed-distance smoothing, graph recovery and short/long normal-ball test preserve a two-sided radius strictly greater than one and the initial diameter bound. The annular area estimates have slack for narrowing and smoothing. Registrations matching the two true flat disks and the rigid separating annulus exist on the resulting spheres: begin with their co-moving charts, extend the disk rotations in their own collars, and continue the two free annuli in local graph charts over successive short time intervals. Their first forms are the remaining common-metric problem.
+
+Take the positive longitudinal tip on each disk as initial hard marks. The two axes are perpendicular, so the initial spatial chord tends to \((2u(0)^2+d^2)^{1/2}<3.528\). At the terminal quarter rotation the marks lie on the lowest and highest center rulings, with perpendicular horizontal offsets \(a,b\). Their chord exceeds \(9.599\). This proves the claimed marked discrepancy using only the two exact disks. The circular open patch with physical curvature \(1/u(t)\) gives the late noncongruence assertion by the [countability argument](R940-turning-a-flat-disk-across-a-deep-bend-forces-both-displacements-under-every-isometric-return.md).
+
+The explicit middle return has a short initial route. Go along the \(x\)-wall at \(y=0\) to \(w=d/2\), then slide to the corner, run through its angular sector, slide to \(x=0\), and follow the \(y\)-wall to the opposite tip. Write \(T=d/2,\ F=.34T,\ m=u(0)-R+.17T^2\). Before the small preparations the path length is
+\[
+  2\left[\int_0^T\sqrt{1+(.34t)^2}\,dt-R\arctan F\right]
+                  +2m+R\arccos[-F^2/(1+F^2)]<5.090.
+\]
+The formula is the longitudinal length of a parallel to each free quadratic graph followed by its transverse wall and the true normal arc. Paths of length \(<5.10\) remain on the smooth approximating carrier by convergence in \(C^1\) on the glued annulus. For the same labels the terminal chord exceeds \(9.599\). This explicit carrier therefore has a large metric discrepancy in the parts left free, despite satisfying the whole tube, the two hard motions, and the complete rigid middle annulus.
