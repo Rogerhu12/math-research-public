@@ -274,3 +274,5 @@
 - 2026-12-13 09:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 将回接截面与曲腿两条线的前项移至 [notes](notes/2026-12-13-0953-open-tapered-crossings-and-curved-legs.md)，保留当前缺口。
 
 - 2026-12-13 09:56:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 [缓弯长台](results/R940-a-longer-plateau-at-much-lower-curvature-with-a-new-inclination-law.md) α=.83、R=.272、k<2.242，4608格闭合。宽−.032至.0125、带边率<1.836则芯管≥.543、初芯径<2.155，硬材>.824。续实现带宽和全标测试。
+
+- 2026-12-13 09:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 B [全钟三段旧纬](results/R940-the-complete-clock-of-the-second-convex-meridian-clears-27-fortieths-of-the-old-latitude-parameter.md)，另明确三极实际短控腰与参考圆的严格余传递。

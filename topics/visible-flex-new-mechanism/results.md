@@ -363,3 +363,5 @@
 - R940 已证明 [截面双转动](results/R940-paying-for-both-kinds-of-normal-turning-in-a-chord-section.md) 同付法向两分量，变宽负侧迫>2900 ppm、正侧独立>135 ppm；负侧k≥2.70仍>190 ppm。改行程和截面。
 
 - R940 已证明 [缓弯长台](results/R940-a-longer-plateau-at-much-lower-curvature-with-a-new-inclination-law.md) α=.83、R=.272、k<2.242，4608格闭合。宽−.032至.0125、带边率<1.836则芯管≥.543、初芯径<2.155，硬材>.824。续实现带宽和全标测试。
+
+- [全钟三段旧纬](results/R940-the-complete-clock-of-the-second-convex-meridian-clears-27-fortieths-of-the-old-latitude-parameter.md)的301,772个原材/法号比较全部过.866。整经圈保持同一套六型时钟。

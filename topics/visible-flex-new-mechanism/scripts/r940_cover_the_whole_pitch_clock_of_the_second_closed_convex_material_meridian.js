@@ -54,11 +54,29 @@ function run(group,maxDepth=10,seconds=8400){
  }
  return {group,levels,unresolved};
 }
-if(require.main===module){
+function outer(group){
+ const F=group>=20?1536:768,c=checker(F,12),keep=new Set(),stats={visited:0,leaves:0,depth:0,checked:0,minimum:[Infinity,Infinity]};
+ for(let i=0;i<F;i++){
+  // Include both closed cells at endpoints on a mesh line.
+  if(5*i<=F||(4*(i+1)>=F&&8*i<=3*F)||20*(i+1)>=13*F){keep.add(2*i);keep.add(2*i+1);}
+ }
+ function visit(lo,hi,den,depth){
+  stats.visited++;let q;try{q=c.run(lo,hi,den,false,false,true,keep,-1);}catch(e){if(!/division by zero|no interval unit/.test(e.message))throw e;}
+  if(q&&!q.bad){stats.leaves++;stats.depth=Math.max(stats.depth,depth);stats.checked+=q.visited;
+   for(const i of [0,1])stats.minimum[i]=Math.min(stats.minimum[i],q.minimum[i]);return;}
+  if(depth===14)throw Error('unresolved outer latitude range');
+  visit(2*lo,lo+hi,2*den,depth+1);visit(lo+hi,2*hi,2*den,depth+1);
+ }
+ visit(group,group+1,1,0);return {group,F,...stats};
+}
+if(require.main===module&&process.argv[2]==='outer'){
+ const group=Number(process.argv[3]);if(!Number.isInteger(group)||group<0||group>=24)throw Error('clock group required');
+ console.log(JSON.stringify(outer(group)));
+}else if(require.main===module){
  const fs=require('node:fs'),[group,depth,seconds]=process.argv.slice(2).map(Number);
  if(!Number.isInteger(group)||group<0||group>=24||!Number.isInteger(depth)||depth<0||depth>13||!Number.isFinite(seconds)||seconds<1)throw Error('group, maximum depth and time budget required');
  const out=run(group,depth,seconds);fs.mkdirSync('convex-crosscut-cover',{recursive:true});
  fs.writeFileSync('convex-crosscut-cover/group-'+group+'.json',JSON.stringify(out));
  console.log(JSON.stringify({group,levels:out.levels,unresolved:out.unresolved.length}));
 }
-module.exports={buildWorker,run};
+module.exports={buildWorker,run,outer};

@@ -86,10 +86,10 @@ function checker(F=384,subdivision=8,spans=16){
     }
    }
   }
-  if(bare&&!initial&&effort)for(const side of [-1,1])accurateCenters(side,4);
+  if(bare&&!initial&&effort>0)for(const side of [-1,1])accurateCenters(side,4);
   const nprime=new Map();
   function derivativeNormal(i){
-   if(!nprime.has(i)){const f=t.world[i],wi=[scale(t.dt,i)[0],scale(t.dt,i+1)[1]],dj=effort&&deflatedCenterJet(base,wi,t.H,f.phase,1);
+   if(!nprime.has(i)){const f=t.world[i],wi=[scale(t.dt,i)[0],scale(t.dt,i+1)[1]],dj=effort>0&&deflatedCenterJet(base,wi,t.H,f.phase,1);
     const m=dj?f.Np.map((x,j)=>[Math.max(x[0],dj.firstNormal[j][0]),Math.min(x[1],dj.firstNormal[j][1])]):f.Np;
     if(m.some(a=>a[0]>a[1]))throw Error('disjoint center derivative');nprime.set(i,m);}
    return nprime.get(i);
@@ -152,7 +152,7 @@ function checker(F=384,subdivision=8,spans=16){
     sumE=add(sumE,qstep);sumX=add(sumX,xstep);sumM=sumM.map((v,k)=>add(v,mstep[k]));
    }
   }
-  if(bare&&!initial&&effort)for(const sign of [-1,1])for(const side of [-1,1])advance(sign,side);
+  if(bare&&!initial&&effort>0)for(const sign of [-1,1])for(const side of [-1,1])advance(sign,side);
   function support(n){
     const [a,b,t]=indices;
     function val(i){let hi=-Infinity;for(const v of vert[i])hi=Math.max(hi,dot(v,n)[1]);return I(hi);}
@@ -173,7 +173,7 @@ function checker(F=384,subdivision=8,spans=16){
    return lower;
   }
   const bins=[];
-  if(bare&&effort)for(let j=0;j<96;j++){
+  if(bare&&effort>0)for(let j=0;j<96;j++){
    const a=mul(pi,[Q(j,48)[0],Q(j+1,48)[1]]),n=[trig(a,true),trig(a,false)];
    const av=n.map(mid);let ix=p[0],best=-Infinity;for(const v of p){const x=v[0]*av[0]+v[1]*av[1];if(x>best){best=x;ix=v;}}
    bins.push({n,k:ix.map(v=>I(v/S))});
@@ -184,7 +184,7 @@ function checker(F=384,subdivision=8,spans=16){
    if(!initial&&!range&&(i===88*F/192||i===88*F/192-1)&&t.dt[1]<1/256){visited++;observe.near++;return;}
    if(!initial&&!range&&near.has(i+':'+side)){visited++;observe.near++;return;}
    const f=t.world[i],d=side?1:-1,dr=mul(I(d),sub(R,Rold)),pos=f.v[side?1:2].map((v,k)=>add(v,mul(dr,f.N[k])));
-   let dst=pos,derivative=null,centerPos=null;if(!range&&!initial){
+   let dst=pos,derivative=null,centerPos=null;if(effort>=0&&!range&&!initial){
     const m=derivativeNormal(i),
      v=f.T.map((a,k)=>add(a,mul(scale(R,d),m[k]))),fm=t.midpoints[i];
     derivative=[dot(e,v),dot(N,v),dot(E,v)];centerPos=fm.v[side?1:2].map((x,k)=>add(x,mul(dr,fm.N[k])));
@@ -196,7 +196,7 @@ function checker(F=384,subdivision=8,spans=16){
    }else{
     const cc=q.slice(0,2).map(x=>Math.round(mid(x)*S)),err=add(dH,norm(q.slice(0,2).map((x,j)=>sub(x,I(cc[j]/S)))));
     const dm=planar(p,cc),sd=add(dm,[-err[1],err[1]]),rad=add(a,scale(R,-d)),low=norm([sub(sd,rad),q[2]])[0];
-    const lower=(!range&&side&&low<=2*R[1])?Math.max(low,distanceWitness(q,p,rad)):low;least[side]=Math.min(least[side],lower);
+    const lower=(effort>=0&&!range&&side&&low<=2*R[1])?Math.max(low,distanceWitness(q,p,rad)):low;least[side]=Math.min(least[side],lower);
     if(lower<=2*R[1]){
      let stationary=true;
      if(derivative&&bins.length){stationary=false;
