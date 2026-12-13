@@ -432,3 +432,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 已证明 [D 有理均曲排除](results/R940-a-complex-geodesic-period-excludes-rational-angular-mean-curvature-on-a-nonambient-killing-torus.md) 解析斜周期Killing环面逐圈角向均曲有理即环境旋转；Codazzi消元，复极点周期共振与移径。续八盘剪切。
 
 - R940 已证明 [任1 ppm回接迫材>.328D₀](results/R940-three-intrinsic-distances-transport-the-rim-displacement-through-a-one-ppm-return.md) 整带初径<2.625管.263，三距离锁射线方向误<.0052；材>.861、像正同时，精确>.8625。仍需同g回接。
+
+- 已证明 [D 一条射影标架线](results/R940-one-projectively-rational-frame-line-forces-ambient-rotation-on-an-analytic-killing-torus.md) 解析Killing环面任一固定材料角的切线或法线逐圈射影有理即环境旋转；单位化可非有理。续非有理与八盘。
