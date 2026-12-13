@@ -382,3 +382,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-13 00:41:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 [真偏管含原弧](results/R940-a-variable-axis-return-through-an-entire-old-arc-with-all-mixed-rolling-tests.md) ±.005整圈同法含旧弧，旧全脚双价≥1.74，93叶。整圈/原弧分别宽.0098/.0063共靶<.96 ppm，交点双固标>27000 ppm，须移切或改形。
 
 - 2026-12-12 22:26:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[17姿六层动靶](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#seventeen-real-positions-with-a-sixth-field-and-a-free-comparison-form) 真实中面和八代表同动，抽样46.5345–46.6790 ppm、焦.999597。须补角结和时隙。 更新物理盘流程用五层输入、六层实解。
+
+- 2026-12-13 00:59:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 [保原弧全标的实接头](results/R940-an-unflattened-material-crossing-with-a-fixed-six-unit-compressing-loop.md) 交叉块.220×.0056共靶<.87 ppm，改直交测地线并闭成长6定材压缩圈，整单孔环面<1 ppm、双价.87、初径<8.655，两材签保。缺厚盘和真精化。

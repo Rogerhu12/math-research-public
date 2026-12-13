@@ -385,3 +385,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - R940 已证明 [回圆实轴长管](results/R940-an-actual-curved-tube-through-the-entire-return-circle-with-a-shared-fermi-metric.md) 锚121/192沿真内心轴完整1.98长管自足reach≥.87，全时固定Fermi靶宽.00990内<.96 ppm。两端K异，需改物并接旧全脚。
 
 - R940 已证明 [真偏管含原弧](results/R940-a-variable-axis-return-through-an-entire-old-arc-with-all-mixed-rolling-tests.md) ±.005整圈同法含旧弧，旧全脚双价≥1.74，93叶。整圈/原弧分别宽.0098/.0063共靶<.96 ppm，交点双固标>27000 ppm，须移切或改形。
+
+- R940 已证明 [保原弧全标的实接头](results/R940-an-unflattened-material-crossing-with-a-fixed-six-unit-compressing-loop.md) 交叉块.220×.0056共靶<.87 ppm，改直交测地线并闭成长6定材压缩圈，整单孔环面<1 ppm、双价.87、初径<8.655，两材签保。缺厚盘和真精化。
