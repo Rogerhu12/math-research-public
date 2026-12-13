@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [两张真折盘单对标迫材>3.23](results/R940-a-convex-thick-carrier-with-two-bending-disks-whose-marks-alone-move-over-three-diametric-tenths.md)。平行反置半径3.64与2.52，得真光滑凸闭球，初径<9.965、管>1，任晚邻有像正。相同硬摆位若求共g，即使任不凸接合，初同侧外延测地令内距<2.325、末弦>7.04，故误差>80%。
 - [变动真闭球的四行同一极矩阵](results/R940-four-moving-stress-rows-have-a-common-polar-matrix-and-small-unscaled-errors-on-both-edges.md)。b 导数经可逆行变换，两个奇核及两个正核主部不随背景；临界双边未缩权余各 O(r^{-1/3})、O(r^{27/4})。解调后相导只付背景材角导。
 - [两真测地排任搬宽背的4 ppm](results/R940-two-short-material-geodesics-rule-out-a-freely-placed-wide-back-to-the-deep-disk-even-at-four-ppm.md)。初两条3.22045短跨线与曲率≤1/3.031的完整宽背不相容，任末三维刚姿与凸开发片重配仍排。静背同角须长>6.2850。
 - [变动背景的极端复带余项](results/R940-polar-expansions-uniform-on-the-closed-critical-strip-for-varying-metrics-and-codazzi-stresses.md)。在退化复角 W 上用 Cauchy 核作 Laurent 减项，真实齐次系数可提到闭临界带；正则应力余 r^{27/4}、奇应力余 r^{−1/3}。
