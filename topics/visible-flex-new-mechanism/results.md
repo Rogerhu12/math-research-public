@@ -353,3 +353,5 @@
 - R940 已证明 [真角移 Airy 球的单一竖高有无穷材料角谱](results/R940-the-vertical-height-alone-has-infinite-material-angular-spectrum-on-the-exact-Airy-sphere.md)。最高实谐在两极间有一阶守恒量，度量半径斜率界迫有限竖高只容0、1模；双镜和真非圆腰排除此情形。
 
 - R940 已证明 [非平腰精确变像闭球](results/R940-an-exact-image-changing-thick-sphere-with-alternating-heights-on-a-material-geodesic.md) 固定小e,d≠0全时同g，D<7.95，管≥.88，异时像≥c|d|Δt，离腰四标材>1.16|e| sin(πΔt/2)。仍欠.3D及达标脚本。
+
+- R940 已证明 [十七姿内标2](results/R940-pointwise-certificates-on-the-seventeen-position-physical-fields-at-seven-and-eight-levels.md) 新7、8场任靶至少50.6496、41.8716 ppm，标2在v=.0153的管上限.296820、.297014。续变动场。
