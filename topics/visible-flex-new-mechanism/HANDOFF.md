@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：4cd16e06399a37f5ec40d915b31f99f6b429c7c5。
+最近已读公开根与本题 README 的提交：d246abb95ee1170a91c663fd2c4093ea175c6592。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -18,7 +18,7 @@
 
 [五姿两层同足真越焦](results/R940-the-same-exact-knot-violates-the-focal-guard-on-two-refined-five-pose-fields.md) v=.0123、246/10080第9姿管<.296889216、.297592433；另两脚任靶误>1.66960905及1.54862649 ppm。续改实物。
 
-[三镜共形无标号连桥](results/R940-unmarked-hausdorff-steps-give-whole-time-links-in-mirror-conformal-coordinates.md) Hausdorff步长eR，保全标、整管R(1−e/2)、谱≤E+(1+E)e+O(e^(4/3))。物理靶仅比位置亦可。续求合格姿态连通集。
+[双向Goursat真交角](results/R940-an-exact-two-way-crossing-for-perpendicular-goursat-and-translation-bends.md) 两边正交换弯，第四角正K。闭方块边.32全时精确g、双号.14。续真周期。
 
 [43弦两共结真越焦](results/R940-two-actual-interior-vertices-of-the-43-chord-gap-exceed-the-reduced-curvature-limit.md) v=.019、结32和41，管分别<.298367765和.297392152，须改两实位。
 

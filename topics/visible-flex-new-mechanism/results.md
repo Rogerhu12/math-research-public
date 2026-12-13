@@ -412,3 +412,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - R940 已证明 [三镜共形无标号连桥](results/R940-unmarked-hausdorff-steps-give-whole-time-links-in-mirror-conformal-coordinates.md) Hausdorff步长eR，保全标、整管R(1−e/2)、谱≤E+(1+E)e+O(e^(4/3))。物理靶仅比位置亦可。续求合格姿态连通集。
 
 - 已证明 [D 共面积元及整圈加宽](results/R940-a-complete-wider-circumferential-crossing-on-the-closed-torus-with-fixed-material-area.md) 高.238整腰同g，连片共g>94.91，双K变率、正交换弯及管径标保。58644676宽域胞、2134886面积高格。余八盘剪切。
+
+- R940 已证明 [双向Goursat真交角](results/R940-an-exact-two-way-crossing-for-perpendicular-goursat-and-translation-bends.md) 两边正交换弯，第四角正K。闭方块边.32全时精确g、双号.14。续真周期。
