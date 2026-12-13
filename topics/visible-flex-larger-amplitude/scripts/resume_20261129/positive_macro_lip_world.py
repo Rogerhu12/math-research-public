@@ -170,31 +170,12 @@ class World(previous.World):
         return out
 
     def grid(self,side,local,qs,alpha):
-        e=(1,-1)[side];t=local if side==0 else 1-local
-        v,vt,vtt=control.clock(t)
-        h=self.step;dv=self.vstep
-        v0=np.maximum(0.,v-dv);v1=np.minimum(control.L,v+dv)
-        vs=np.r_[v,v0,v1];a=len(v)
-        qq=np.concatenate([qs+j*h for j in (-2,-1,0,1,2)]);n=len(qs)
-        p=Beam(self,side,qq,alpha,vs,self.radial_q)
-        self.max_root=max(self.max_root,p.error);self.min_root_singular=min(self.min_root_singular,p.minimum_singular)
-        f=p.pos[:a].reshape(a,5,n,3);u=p.tangent[:a].reshape(a,5,n,3)
-        c=2;f0=f[:,c];v0t=u[:,c];fx=e*vt[:,None,None]*v0t
-        fpp=(-f[:,4]+16*f[:,3]-30*f[:,2]+16*f[:,1]-f[:,0])/(12*h*h)
-        fp=(f[:,0]-8*f[:,1]+8*f[:,3]-f[:,4])/(12*h)
-        fxp=e*vt[:,None,None]*(u[:,0]-8*u[:,1]+8*u[:,3]-u[:,4])/(12*h)
-        ss=(p.tangent[2*a:,c*n:(c+1)*n]-p.tangent[a:2*a,c*n:(c+1)*n])/(v1-v0)[:,None,None]
-        ss[(v<1e-14)|(v>control.L-1e-14)]=0.
-        fxx=vtt[:,None,None]*v0t+vt[:,None,None]**2*ss
-        return np.stack((f0,fx,fp,fxx,fxp,fpp),axis=2)
+        return stencil.cartesian_lip_grid(Beam, control, self,side,local,qs,alpha)
 
 
 
 
 class Tile(stencil.Tile):
     def __init__(self,world,side,q,v,alpha,Ds):
-        self.b=Beam(world,side,q,alpha,v,world.radial_q);self.side=side
-        self.D,self.E,self.V=Ds;self.t=self.b.t
-        p=self.b.core;self.dp=tc.rotation(p[7],self.t,True);self.dd=tc.rotation(p[8],self.t,True)
-        self.tq=p[1][None,:,None];self.tqq=p[2][None,:,None];self.guide=self.make(self.b.local,self.b.U,True)
+        return stencil.initialize_core_tile(Beam, self,world,side,q,v,alpha,Ds)
 

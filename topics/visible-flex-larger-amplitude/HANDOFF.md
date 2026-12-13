@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。同一闭材料球、初面诱导度量和时间范围，空间 C² 嵌入连续运动。全程 reach≥.1D₀，扣除刚体的材料位移≥.2D₀，像变严格为正，整球整时 Gram 误差≤1 ppm。D₀ 是初始整像直径。唯一未达成的是第 5 条，固定输入的加密须一直降到求解容差 .01 ppb。
 
-Latest README comparison: ee6a6f852860fd6593ecdc227164f33a4a4d0140
+Latest README comparison: c7145dfb00ea7177dea0912febe7778b12975a86
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -22,3 +22,5 @@ R3526 已过 81/256，两内姿改用直弦。首姿和 .951 分别重解 491763
 [R3538](results/R3538-recover-the-interior-622-map-on-the-closer-initial-sphere.md) R3526 的同一初面已过 .622、.972、1 三姿及其邻域，十次全程真降保持，新增连接 <.038 ppb。
 
 [R3542](results/R3542-a-second-interior-recovery-and-shorter-joins.md) R3526 新初面加过 81/256，四姿及邻域同过线，两内姿均直弦连接 <.035511 ppb。
+
+原 B 已过 R3530。第 36、37 段联动检验 49178674481、49178674659。R3526 初面待核 [.622,.625] 弧，试算 49178524553。
