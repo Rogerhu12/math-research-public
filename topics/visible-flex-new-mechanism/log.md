@@ -320,3 +320,5 @@
 - 2026-12-13 10:47:29 UTC B [第四极扩展球扇](results/R940-a-round-disk-of-angular-radius-eighteen-degrees-on-the-moving-fourth-pole-panel.md)含内在半径.9π/10真圆盘，球面积>.7258、带柱>.7368；整螺574访299叶、全旧极108访66叶、原柱自足206访115叶，均零余。
 
 - 2026-12-13 10:47:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 [只改共同内禀喷](results/R940-one-shared-intrinsic-jet-removes-the-finite-stresses-with-power-bounds-near-coinciding-poses.md) 固定各姿自由Cauchy喷，单一g高喷可消任有限应力；一处形式非零子式给整个分向紧区幂次逆。续实闭共振球。
+
+- 2026-12-13 10:48:52 UTC B [第四极的整方位纬圈门](results/R940-a-true-old-screw-foot-limits-the-complete-axial-cap-on-the-fourth-pole.md)末姿.87/.866/.83分别排轴心3°/3.45°/7.1°；旧初真内心已迫D₀/10>.83。
