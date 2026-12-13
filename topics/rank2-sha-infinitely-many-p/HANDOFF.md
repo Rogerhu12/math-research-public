@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2914：One imaginary quadratic unramified extension from simultaneous actual torsor fibers and independent trace-zero points
-
-两两互素奇数阶的有限批实际通常类，在同一单对复嵌入的域中主化并增秩至少因子数 $s$。所得窄二秩至少 $\lceil(s-1)/2\rceil$，在单一虚二次域上有真处处未分歧的增广模半直积交错群扩张。[完整证明](results/R2914-one-imaginary-quadratic-unramified-extension-from-simultaneous-actual-torsor-fibers-and-independent-trace-zero-points.md)。
-
 ### R2915：A cyclotomic-unit radical for the actual exterior character and the exact local uniformizer kernel at every strong study prime
 
 原普通外素特征的圆分基变换由单个圆分单位的根生成；给出相对惯性、剩余次数与局部一致化元的精确核。[完整证明](results/R2915-a-cyclotomic-unit-radical-for-the-actual-exterior-character-and-the-exact-local-uniformizer-kernel-at-every-strong-study-prime.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2916：A seven-by-seven determinant of actual two-prime cubic Brandt moments tests finiteness of the whole original primary at arbitrary tame depth
 
 以固定三次标记 Brandt 整表的两素二阶混合矩组成七阶行列式，在任意角深度检验原通常主部有限性，无需预设剩余 Selmer 维数界。[完整证明](results/R2916-a-seven-by-seven-determinant-of-actual-two-prime-cubic-brandt-moments-tests-finiteness-of-the-whole-original-primary-at-arbitrary-tame-depth.md)。
+
+### R2917：The exact denominator of a bounded horizontal CM principal part in a cyclic integral Hecke quotient
+
+先于研究素数定义固定数量水平 CM 主部的整障碍。在一次水平模曲线权一上同调中除去惯性、好 Hecke 二次差、两个坏算子及一个尖点主部后，所得商精确同构于 $B_0/(q-1)_{\rm reg}$。指定主部的加法阶按每个素数精确读原一导的分母。[完整证明](results/R2917-the-exact-denominator-of-a-bounded-horizontal-cm-principal-part-in-a-cyclic-integral-hecke-quotient.md)。
