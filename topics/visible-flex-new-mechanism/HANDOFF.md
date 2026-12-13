@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：a63aa1634fbb866f6866d55bfd01e7b9ccb6a5c5。
+最近已读公开根与本题 README 的提交：7df7988ef738c331651a69a0c0685df6f9818b0e。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -18,7 +18,7 @@
 
 [五姿两层同足真越焦](results/R940-the-same-exact-knot-violates-the-focal-guard-on-two-refined-five-pose-fields.md) v=.0123、246/10080第9姿管<.296889216、.297592433；另两脚任靶误>1.66960905及1.54862649 ppm。续改实物。
 
-[平环换初末保四量](results/R940-both-direction-curves-move-at-fixed-volume-mean-curvature-area-form-and-parallel-length.md) 初径<2.583、管.2584、材>.79、像正；逐材等面积、逐圈等长、体积和总均曲全固；换回片仍迫材>.781。余剪切>.84。
+[变负曲真整环](results/R940-a-moving-noncharacteristic-belt-forces-both-displacements-under-any-isometric-return.md) 初径<2.625、管>.263、材>.89、像正，带K=−.94−v；任同g换回片同几何界仍迫材>.794、像正同时。余圆管回片误差>.64。
 
 [43弦两共结真越焦](results/R940-two-actual-interior-vertices-of-the-43-chord-gap-exceed-the-reduced-curvature-limit.md) v=.019、结32和41，管分别<.298367765和.297392152，须改两实位。
 
