@@ -490,3 +490,5 @@
 - 2026-12-13 13:22:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任大静态球转真变像](results/R940-a-large-angular-background-yields-true-changing-images-without-a-prepared-meridian-band.md) 两种对称皆可，原帽无须粗糙准备。通过单球线性检验即在任意小极区改靶，真同g全时保留任意严格材幅和厚度余量。续静态球。
 
 - 2026-12-13 13:23:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [调和标架排末产品](results/R940-a-conformal-frame-excludes-the-terminal-product-in-the-delayed-turn-at-one-ppm.md) 三测地边强制平均余量>.809、1 ppm上界<.75。延迟弯道须改末直初形或其边界。
+
+- 2026-12-13 13:25:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[极端软约束回升](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 原姿降至.44半宽差时14.599 ppm，升回.896偏差.04981，最大在v=.031474。续深极盘。 改 .github/workflows/arclength-oval-direct-physical-positions.yml 计算新极盘初值。
