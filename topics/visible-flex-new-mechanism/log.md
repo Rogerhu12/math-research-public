@@ -324,3 +324,5 @@
 - 2026-12-13 10:48:52 UTC B [第四极的整方位纬圈门](results/R940-a-true-old-screw-foot-limits-the-complete-axial-cap-on-the-fourth-pole.md)末姿.87/.866/.83分别排轴心3°/3.45°/7.1°；旧初真内心已迫D₀/10>.83。
 
 - 2026-12-13 10:50:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任意有限多真闭等距球](results/R940-arbitrarily-many-pairwise-noncongruent-exact-embeddings-of-a-single-thick-sphere-metric.md) 任n可造一个g有n个两两不全等C²闭球嵌入，直径<2.80、管≥.34，偶n对姿材>.90e、像正。e须小且依n，非连续族。续消n依赖和增幅。
+
+- 2026-12-13 10:51:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [三路共隐点](results/R940-three-initial-paths-exclude-the-half-diameter-input-even-after-every-pair-pays-both-normal-costs.md) 同物若保初三路1.30、8.90973两支及末三标一喷，.995管迫>6400 ppm，虽双端全过。换初盘。
