@@ -10,7 +10,7 @@
 
 - **R2987（One Eisenstein CM denominator identifies the genuine wild table with the actual Heegner point quotient up to its original augmentation）**。在正则分裂辅助导子，第一下降层的完整 Artin 表除以 Eisenstein 表精确恢复原点商至增广常数。第三层的归一化真导数只在平凡角色上另有显式修正。[完整证明](results/R2987-one-eisenstein-cm-denominator-identifies-the-genuine-wild-table-with-the-actual-heegner-point-quotient-up-to-its-original-augmentation.md)。
 
-- **R2986（The whole ordinary sextic character packet has at most eight simple surviving components and full opposite Frobenius on both axes）**。对相对密度一的普通素数，最大指数六驯商域的通常 $p$ 类群指数至多 $p$、秩至多八，二十个指定非平凡分量消失。在固定正密度射线可传零或循环生成到双野塔。[完整证明](results/R2986-the-whole-ordinary-sextic-character-packet-has-at-most-eight-simple-surviving-components-and-full-opposite-frobenius-on-both-axes.md)。
+- **R2986（The whole ordinary sextic character packet has at most eight simple surviving components and full opposite Frobenius on both axes）**。R2622 补注。二十个驯零位含平凡位，秩八界已知。新取 $p\equiv13\bmod36$ 令对侧 Frobenius 满阶六，同一正密度集在全部双野层的非平凡零位下界由二十三升至二十七。[完整证明](results/R2986-the-whole-ordinary-sextic-character-packet-has-at-most-eight-simple-surviving-components-and-full-opposite-frobenius-on-both-axes.md)。
 
 - **R2985（Fixed additive antiderivatives of two unary theta sections give independent elliptic logarithms at every connected division level）**。两条固定度三百六十截面的加法原函数，在每个连通除法层的全部驯加权和是代数点的椭圆对数的代数线性组合。两行共 $2p^{b-1}$ 个值与一在代数数域上线性无关，含低导子。[完整证明](results/R2985-fixed-additive-antiderivatives-of-two-unary-theta-sections-give-independent-elliptic-logarithms-at-every-connected-division-level.md)。
 
@@ -18,7 +18,7 @@
 
 - **R2983（A two-conductor algebraicity test for the original wild derivative in the fully labelled third CM layer）**。两个不同辅助导子上，任取各一个首边标号，第三下降层一导除以 Hecke 一导均代数等价于原一导为零。非零时至多例外一个导子。[完整证明](results/R2983-a-two-conductor-algebraicity-test-for-the-original-wild-derivative-in-the-fully-labelled-third-cm-layer.md)。
 
-- **R2982（All eight native cubic characters of the ordinary division field and the nonatomic relative class number distribution）**。对相对密度一的普通分裂素数，原生最大初等三次子域的整个通常理想 $p$ 类群为零。固定正密度射线内除密度零例外，八个指定非平凡三次权在全部双野层均为零。[完整证明](results/R2982-all-eight-native-cubic-characters-of-the-ordinary-division-field-and-the-nonatomic-relative-class-number-distribution.md)。
+- **R2982（All eight native cubic characters of the ordinary division field and the nonatomic relative class number distribution）**。R2622、R2614 补注。驯层与无原子论证已见旧稿。新取 $p\equiv4\bmod9$ 固定射线，用五处校正令对侧三次 Frobenius 非平凡，四个纯三次权亦在全部双野层消失。[完整证明](results/R2982-all-eight-native-cubic-characters-of-the-ordinary-division-field-and-the-nonatomic-relative-class-number-distribution.md)。
 
 - **R2981（The individual two-variable Artin and Eisenstein periods are translates of the actual physical unary tensor products）**。两个原二变量周期各自都是物理一元测度的张量积乘同一个同步平移与标量。用等总权比较消去全部周期，得到平移指数属于 $\mathbf Z_p$。对角上固定尖点行是真混合卷积。[完整证明](results/R2981-the-individual-two-variable-artin-and-eisenstein-periods-are-translates-of-the-actual-physical-unary-tensor-products.md)。
 
