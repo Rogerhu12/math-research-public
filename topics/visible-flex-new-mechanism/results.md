@@ -377,3 +377,5 @@
 - R940 已证明 [五环全时全弦](results/R940-all-short-chord-comparisons-on-the-five-full-registered-annuli-of-the-gentle-return.md) 正宽负腰和四条完整刚经带任两标任两时，若d≤.54则另弦≤.54 asin(d/.54)。含双向、换轴和过渡。续法向加强与四盘。
 
 - 已证明 [过半幅再改初盘](results/R940-an-end-normal-obstruction-and-a-different-half-diameter-equator-passing-it-on-all-pairs.md) 原.518终最外标连法向迫>28000 ppm。换总角2.02→.9等，D₀<9.972材>5.012像>3.044管>1，整.10带全弦及全部两端横向法价过，最外对多>.14。续全向与高标。
+
+- R940 已证明 [八层真五量](results/R940-an-eighth-physical-correction-brings-the-five-integrals-into-a-single-contraction-box.md) 17姿总均曲相差.109869–.109871 ppm，五量同靶首步<4.14515 ppm。若原管≥.29876则五量可真共，管>.2987424。续整域核。

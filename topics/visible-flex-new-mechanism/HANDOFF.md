@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：cda7f5f434d9d0ffc8e80214f3fe01394b03044b。
+最近已读公开根与本题 README 的提交：99d5581f4d9415a8d0577710a60367b9d52bada6。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -10,7 +10,7 @@
 
 [64段全时全材161 ppm](results/R940-one-complete-motion-at-161-ppm-after-joint-in-time-focal-repair-on-the-short-cubics.md) 同一g、5,132,410,382叶全过，D₀<2.986448，管≥.298648，1−.032887/72时材>.30000102474D₀、无标>.0000369372585D₀，七网同物。尚欠1 ppm和固定输入精化。
 
-[七层五量真逆](results/R940-five-true-rows-and-independent-exact-changes-on-every-seventh-level-sphere.md) 最大总均曲差5.8250437–5.8250443 ppm，全五量逆<93.45，各姿可独立精调±.05 ppm保管与双幅。续八层同调。
+[八层真五量](results/R940-an-eighth-physical-correction-brings-the-five-integrals-into-a-single-contraction-box.md) 17姿总均曲相差.109869–.109871 ppm，五量同靶首步<4.14515 ppm。若原管≥.29876则五量可真共，管>.2987424。续整域核。
 
 [八块同中面](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md) 同569504足首七层65.62 ppm，分开近端步44.6123、广义Hessian 62.1100，焦.993649/.995816。续密角。 [三姿逐点旋转弧](results/R940-even-a-single-intermediate-frame-exactly-on-the-pointwise-short-rotation-arc-is-rigid.md) 无时间正则假设，中标架逐点取短弧严格内点即全刚。共轴异姿需三种二阶碰合。续放转轴的实位插值。
 
