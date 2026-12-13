@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[完整行波球同面积形式、体积、总均曲和一整盘同g](results/R940-an-axial-strip-and-two-rigid-caps-on-one-C2-travelling-twist-with-fixed-volume-area-form-and-total-mean-curvature.md)。两帽十二标与全长负带真连，$C^2$，初径 $<9.946$，管 $≥1$，材 $>.303D_0$，像 $>.0058$。 余连通盘同面积，仍缺其形变张量。
+
 [固定宽深正负行波，所有平行体积恒定](results/R940-a-travelling-twist-on-a-fixed-box-preserves-every-parallel-volume-and-keeps-the-twelve-end-marks.md)。$a=1.74,H=2.9,k=1.25,b=1.01$，转率 $−.318\cos(πy/5.8+t)$，全时非凸，两刚帽十二标不改。$D_0<9.94541$，管 $≥1.01$，材 $>3.020$，像 $>.0063$。 当前是 C¹,¹ 平行面，接精确负带、保三积分光滑化及同g外壁。
 
 [扭盒真负曲三径排一百 ppm，任意重标](results/R940-a-four-point-test-on-the-twisted-face-rules-out-one-hundred-ppm-even-without-fixing-the-marks.md)。初扭面 $r=-.19$ 与中平盒各容 Hausdorff .0002、管 .97，三条长1.18邻距 $>2.04675$ 与凸比较冲突。两积分支 I、II 至 III 另各有短路。 需改造中途几何，拟固定宽深的正负率行波，保中途真实负区。
