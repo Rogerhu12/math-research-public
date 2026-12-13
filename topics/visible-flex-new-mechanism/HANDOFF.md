@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：51e13c86f6852fb6ce2bd2567df7a4ced294d8ef。
+最近已读公开根与本题 README 的提交：03ff99f05863544d54ee62e18c910ff33b597c0e。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -14,7 +14,7 @@
 
 [全142段106 ppm](results/R940-the-entire-fixed-middle-motion-is-within-106-ppm-including-all-56-cubics-at-96-ppm.md) 同一真中球；56三次段≤96 ppm，首末86段≤106 ppm，全时D₀<2.98768、管≥.298773，材>.3000607D₀且像正。待1 ppm与冻结精化。 [十六层五姿全管](results/R940-a-second-set-of-five-thick-spheres-from-sixteen-global-corrections.md) 1963332整区无漏，未补盘真形管≥.298654，D₀<2.98626，端材>.30019212D₀。同靶整域在验。
 
-[十七姿换网联动](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 旧解焦1.00406，十二层后.99847、同靶22.68935 ppm，活跃首尾 v=.26125。续细环。
+[620段真位置定表](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 全1826时控同表，14.7万材点92.273→91.426→90.863→89.789 ppm；焦样.99914。续换网复现初表与密验。
 
 [均面积全时厚弯](results/R940-a-continuous-thick-sphere-with-exact-material-area-and-sub-ppm-integrated-half-trace.md) 中球即靶，面积形式精确，积分半迹余<.562 ppm，D₀<2.986436、管>.10003271D₀、同刻材>.30018576D₀像正；缺全谱及冻结精化。 [全弦任意小损失](results/R940-exact-C1-motions-with-arbitrarily-little-chord-contraction-on-all-scales.md) 同一定中球得精确C¹连弯，离短胚导数<.074，任意τ全尺度弦≥(1−τ)短胚且≤1.000109原弦；光滑逐级有管，缺统一管与C²。 [外载只能落在极负K](results/R940-a-bounded-normal-load-can-only-act-at-maximal-negative-Gauss-curvature.md) 两号可比且无切应力，有界面积法载 h 满足 h(1+r²K)=0；得压与亏的局部乘积界。 [前项](notes/2026-12-13-1920-open-patches-and-a-new-seventeen-position-fit.md)。
 

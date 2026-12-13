@@ -400,3 +400,5 @@
 - 2026-12-13 23:52:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 [外载只能落在极负K](results/R940-a-bounded-normal-load-can-only-act-at-maximal-negative-Gauss-curvature.md) 两号可比且无切应力，有界面积法载 h 满足 h(1+r²K)=0；得压与亏的局部乘积界。
 
 - 2026-12-13 23:53:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 [均面积全时厚弯](results/R940-a-continuous-thick-sphere-with-exact-material-area-and-sub-ppm-integrated-half-trace.md) 中球即靶，面积形式精确，积分半迹余<.562 ppm，D₀<2.986436、管>.10003271D₀、同刻材>.30018576D₀像正；缺全谱及冻结精化。
+
+- 2026-12-13 23:54:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[620段真位置定表](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 全1826时控同表，14.7万材点92.273→91.426→90.863→89.789 ppm；焦样.99914。续换网复现初表与密验。
