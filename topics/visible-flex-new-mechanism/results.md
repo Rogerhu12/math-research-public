@@ -456,3 +456,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - R940 已证明 [负带连续时间六量有界右逆](results/R940-a-bounded-linear-right-inverse-for-continuous-position-and-frame-traces-in-a-moving-negative-belt.md) 每一时刻附近，有限材角整时段位置标架任线性迹可解，由真共g带导数逼近。已去平领时间限制；余非线性与整缝。
 
 - R940 已证明 [首43段全过108 ppm](results/R940-the-complete-43-link-gap-at-108-ppm-after-two-physical-vertex-changes.md) 只改第32、41实位，64整胞全换，初径<2.98768管.2988、初腰差>.89648556。续同靶中段和像量。
+
+- 已证明 [D 双极反序两端精确](results/R940-two-reversing-polar-profiles-on-a-closed-thick-sphere-with-exactly-isometric-endpoints.md) 新闭球D₀<9.985、管≥1.001、像>1.16、材>3.002或4.020，两端逐点共g；中程直标谱<.0651或.261，另有等面积与四盘外精确。
