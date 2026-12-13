@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3007（One rational mixed trace with no conductor denominator and the exact linear index of every regular order prime）**。真权一 Artin 与 Eisenstein 标签取混合迹消去所有导子极。一个有理数的分母仅除角阶，在每个合格阶素数的指数精确给出原一次项损失。[完整证明](results/R3007-one-rational-mixed-trace-with-no-conductor-denominator-and-the-exact-linear-index-of-every-regular-order-prime.md)。
+
 - **R3006（The unmollified first derivative on shrinking tame and wild character cylinders uniformly in the actual projective division tower）**。投影真除点塔的缩小角指数圆柱上，不加 mollifier 的中心一导均值有显式主项。密度一处分裂 $p$ 同时覆盖全部层和 $hB\le(\log p)^{1/2-\epsilon}$，固定 $p$ 可取 $hB\le c_p m/\log m$。[完整证明](results/R3006-the-unmollified-first-derivative-on-shrinking-tame-and-wild-character-cylinders-uniformly-in-the-actual-projective-division-tower.md)。
 
 - **R3005（The complete module of tame-equivariant formal maps over the prime field and the integral ordinary quotient）**。素域上全体驯等变形式映射精确分解为整数自同态线与真实参考约化映射生成的自由岩泽模。原约化映射的坐标是完整 $V/T$，故仅用两条约化映射即能恢复全部整系数。除去目标轨道和自同态线后秩为 $\lambda_p-1$，旋转行列式读一导。[完整证明](results/R3005-the-complete-module-of-tame-equivariant-formal-maps-over-the-prime-field-and-the-integral-ordinary-quotient.md)。
