@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。同一闭材料球、初面诱导度量和时间范围，空间 C² 嵌入连续运动。全程 reach≥.1D₀，扣除刚体的材料位移≥.2D₀，像变严格为正，整球整时 Gram 误差≤1 ppm。D₀ 是初始整像直径。唯一未达成的是第 5 条，固定输入的加密须一直降到求解容差 .01 ppb。
 
-Latest README comparison: 8a74e4862e5ea715e4adc2d7470d8836b93998af
+Latest README comparison: 8073715e7056c795e60ca73d0402eed58a7d89ba
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -20,3 +20,5 @@ Latest README comparison: 8a74e4862e5ea715e4adc2d7470d8836b93998af
 [R3462](results/R3462-refine-the-entire-terminal-piece-to-degree-sixteen.md) 末段单独加密至十六次，真峰从 >.412 降至 <.254 ppb，厚度保持。
 
 [R3455](results/R3455-a-lower-peak-on-b-piece-eight.md) B 第八段真峰从 >.4077 降至 <.325640 ppb。第十三段之外 <.430192。
+
+[R3269](results/R3269-seven-sextics-joining-the-pressure-branch.md) R2698 达标弧 [ .65997878,.75]，半距降 >.05941。
