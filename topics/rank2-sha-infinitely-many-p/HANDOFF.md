@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2789：Uniform square divisibility for torsion blocks up to three powers and the only two residual exceptions
-
-分裂 $p$、原周期 $p^m$ 的任意点域，设模挠块数 $e$、块大小 $b$、$\nu=(m-v_p(e))_+$。无任何域次数限制有 $v_p(b)\ge2\nu-3$。要低于 $2\nu$，原剩余类须在射影域前两野层主化，或落 R2785 唯一候选线。$p\nmid e$ 时只允许后者且各厚度可精确省一次。[完整证明](results/R2789-uniform-square-divisibility-for-torsion-blocks-up-to-three-powers-and-the-only-two-residual-exceptions.md)。
-
 ### R2790：Exponentially many independent minimal point fields at every height budget on one elliptic covering
 
 同一奇数阶通常覆盖和同一线丛，在 $H\ge C_E n\log n$ 的真像高度预算内有 $\log N\ge (1-O(1/n))H-O_E(n\log n)$ 的独立 $S_n$ 最小点域下界。固定正规闭包内以全重数约化控制短点数。[完整证明](results/R2790-exponentially-many-independent-minimal-point-fields-at-every-height-budget-on-one-elliptic-covering.md)。
+
+### R2791：Five integer sums of linearly bounded Hecke indices and a common rational projector with controlled height
+
+用线性大小的好素及其平方作指标，五个共用整系数 Hecke 和可同时分离整个移动窗上所有 $t\ge X^{2/5+\varepsilon}$ 的合格新旧系统，并给出投影高度控制。[完整证明](results/R2791-five-integer-sums-of-linearly-bounded-hecke-indices-and-a-common-rational-projector-with-controlled-height.md)。
