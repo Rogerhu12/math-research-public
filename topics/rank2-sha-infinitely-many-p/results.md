@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2820（A point-stable mixed CM tower with a prescribed coordinate at every sufficiently large degree prime）**。混合 CM 塔可预先指定每个充分大的次数素数及其深度。原有理点稳定，有限层通常群限制单射、可除部分相同且余限制满射。[完整证明](results/R2820-a-point-stable-mixed-cm-tower-with-a-prescribed-coordinate-at-every-sufficiently-large-degree-prime.md)。
+
 - **R2819（Exact addition of weak level-raising depths and the full old congruence module at several singular tame primes）**。多个奇异驯素数处的真旧同余模精确分解为 Fricke 符号的双份循环块。各符号的弱升层深度相加。[完整证明](results/R2819-exact-addition-of-weak-level-raising-depths-and-the-full-old-congruence-module-at-several-singular-tame-primes.md)。
 
 - **R2818（One mixed division point and a density-one growing interval of completely split primes in the class-group bound）**。混合单点域同时覆盖全部指定通常截断群，密度一组研究素数可剔除所有 $\ell\le X(\log\log X)^{1-\epsilon}$ 素理想类。虚单位整代表的根各嵌入绝对值 $\ll\sqrt{\operatorname{rd}}$。[完整证明](results/R2818-one-mixed-division-point-and-a-density-one-growing-interval-of-completely-split-primes-in-the-class-group-bound.md)。

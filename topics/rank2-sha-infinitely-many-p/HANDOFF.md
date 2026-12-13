@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：d1bed49f99041248de09e5d9e0f4419bf56374e8
+最近读过的提交：cdc650dc1fac6338df9c18acaa53809e55651767
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2817：A linear identity in characteristic zero between the bare horizontal Artin theta values and the downward Brandt table
-
-未扭环面上的裸权一 theta 水平值乘 $\bar b_q$ 后，在每个正则 $p$ 角群环中逐系数等于固定常数乘半反转平移的向下 Brandt 表，符号仅依赖 $p$。多导子只需显式加回缺槽 $(q-1)b_q/q$。[完整证明](results/R2817-a-linear-identity-in-characteristic-zero-between-the-bare-horizontal-artin-theta-values-and-the-downward-brandt-table.md)。
-
 ### R2818：One mixed division point and a density-one growing interval of completely split primes in the class-group bound
 
 混合单点域同时覆盖全部指定通常截断群，密度一组研究素数可剔除所有 $\ell\le X(\log\log X)^{1-\epsilon}$ 素理想类。虚单位整代表的根各嵌入绝对值 $\ll\sqrt{\operatorname{rd}}$。[完整证明](results/R2818-one-mixed-division-point-and-a-density-one-growing-interval-of-completely-split-primes-in-the-class-group-bound.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2819：Exact addition of weak level-raising depths and the full old congruence module at several singular tame primes
 
 多个奇异驯素数处的真旧同余模精确分解为 Fricke 符号的双份循环块。各符号的弱升层深度相加。[完整证明](results/R2819-exact-addition-of-weak-level-raising-depths-and-the-full-old-congruence-module-at-several-singular-tame-primes.md)。
+
+### R2820：A point-stable mixed CM tower with a prescribed coordinate at every sufficiently large degree prime
+
+混合 CM 塔可预先指定每个充分大的次数素数及其深度。原有理点稳定，有限层通常群限制单射、可除部分相同且余限制满射。[完整证明](results/R2820-a-point-stable-mixed-cm-tower-with-a-prescribed-coordinate-at-every-sufficiently-large-degree-prime.md)。
