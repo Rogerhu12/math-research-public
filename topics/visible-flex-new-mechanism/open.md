@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[同一三成正带可同时指定两镜任意有限阶径率喷](results/R940-prescribing-both-mirror-jets-to-any-finite-order-in-an-exact-thirty-three-percent-positive-annulus.md)。中心纬加竖分量 $b$，每阶按奇偶反解，角频修正保 $Q,b$ 各自 $C^1,C^2$ 任小。可全时命中两镜圆弧喷且保原零阶、厚度和两幅，带宽可随阶缩小。 适于重配分段常率的径向端数据，仍缺固定非小纬宽。
+
 [Jacobi 双镜原率的正曲率整纬带](results/R940-an-exact-positive-angular-band-at-thirty-three-percent-with-both-axial-rate-pairs-of-the-common-Jacobi-profile.md)。在原第 22 区间中央同时命中两轴各自二型，以角速率和精确方程得同 $g$ 运动，$D<2.97$、含边管 $≥.303$、材幅 $>.33D$ 且像变。只给正宽，未到两极。 中央平面卵形首末长短轴交换，原各段径向位置和延续要重配。
 
 [一张 C² 厚球的全阶二频实幅喷](results/R940-one-thick-second-mode-sphere-through-all-orders-by-a-polar-transfer-of-minus-sixteen-thirty-thirds.md)。极各向异性传输因子 $-16/33$，同一 $g$ 全阶、$D<2.13$、管 $>.218$、腰 $C>.73$。Borel 实族两端材幅 $≥2a/3-O(a^3)$，中间像幅 $≥a/3-o(a)$；误差对幅平坦，仍无固定幅收敛。 起始正腰，极区先升 $Q$ 再交替降到 $Q/8$ 和复升，后加目标负层。
