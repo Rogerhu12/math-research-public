@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3015（A single true mixed CM slope is a unit at positive-density study primes with arbitrary prescribed angular labels and depth）**。固定一条混合斜率的真实反对称整读数，在正密度研究素数的任意角深度、任意两个指定标签上都有正密度单位见证。[完整证明](results/R3015-a-single-true-mixed-cm-slope-is-a-unit-at-positive-density-study-primes-with-arbitrary-prescribed-angular-labels-and-depth.md)。
+
 - **R3014（One mixed graph on the original curve retains every prime-power denominator through all conductors on an infinite set）**。固定 $E_{225}$ 上一个混合图的整数加权点在 $p^b\parallel N$ 处损失恰为其他素因子的显式迹因子赋值之和。可递归选无穷素数集，使任意混合导子、任意幂次同时零损失。[完整证明](results/R3014-one-mixed-graph-on-the-original-curve-retains-every-prime-power-denominator-through-all-conductors-on-an-infinite-set.md)。
 
 - **R3013（The universal reference normal closure, its surviving center and the exact unramified part of the original normal closure）**。参考正规闭包是驯作用平凡且底域单位全为范数的最大指定指数扩张。其相对中心限制到目标闭包的阶为 $p^{(b-t)_+}$。目标单域全分歧，闭包的剩余次数却为 $p^{b-\min(1+r,t-r)}$，其中 $r$ 记录首野层零值。[完整证明](results/R3013-the-universal-reference-normal-closure-its-surviving-center-and-the-exact-unramified-part-of-the-original-normal-closure.md)。
