@@ -343,3 +343,5 @@
 - R940 已证明 [十五层五姿全材](results/R940-five-positions-on-the-whole-material-sphere-to-1-035-ppm.md) 288414面板共g误<1.035 ppm，仅v=.15625至.162内五面板及镜像未证1 ppm。续局部实修正和加姿。
 
 - 已证明 [双板间九带](results/R940-an-exact-translation-between-two-plates-joined-to-an-embedded-sphere-with-one-free-disk.md) 固定正宽，余一盘，六姿小球，D初<7.71、管>1，竖移v给两变化≥v/2。续补盘及放大。
+
+- R940 已证明 [五姿全材严过1 ppm](results/R940-five-physical-spheres-with-a-common-metric-strictly-within-one-ppm-everywhere.md) 十五层加紧支撑实场，684面板重证，单一光滑g，端标>.8964517327。待接时间、管、D及冻结精化。
