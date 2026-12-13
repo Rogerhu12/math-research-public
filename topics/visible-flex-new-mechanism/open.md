@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[反号横率单元的顶端检验](results/R940-tests-on-the-two-transverse-edges-of-the-moving-straight-station-fan.md)。内直站移动则固定斜截边也不可能刚配，等高口无整边支撑。保直站至首个正口须同一类全时 $l(H-1)≥2rχ$。中心配准时幂 $p$ 双侧需 $Y^p>.7$ 才能三成。 改为提前放开内站，或过渡曲率变号。
+
 [固定直线两端二喷内的反号横率单元](results/R940-a-transverse-rate-that-changes-sign-gives-exact-saddle-cells-with-moving-interior-straight-lines-and-fixed-outer-jets.md)。$K=-y^2$，任意正分割重配，全时中线逐点固定，外两直边各帧与二喷固定、内部真等距且变像。无零横率 Neumann 转接由作用量排，反号以特征收缩贴实片。 两条纵边仍自由。
 
 [四个全宽真负弯形成厚闭球的完整同度量环带](results/R940-four-full-width-saddle-bends-close-the-equator-of-a-thick-moving-sphere-with-an-exact-annular-metric.md)。全时真闭 $D<9.98$、管 $≥1$、材幅 $>.305D$、像幅 $>.019D$。共靶整圈 $20.4$ 宽 $3.8$、面积 $>77.52$，四直板和四负带。两个补盘是几何封面，缺其共靶。 端幅差以换长短轴与最小宽度同时见证。
