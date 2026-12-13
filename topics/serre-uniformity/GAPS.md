@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-the-binary-word-of-a-cm-path-at-three-forces-strict-characters**](results/R2119-the-binary-word-of-a-cm-path-at-three-forces-strict-characters.md) 已证明。p≡7 mod 24、2 扭好超奇异、p 落导子二 x′_a 且二挠符号在 3 分歧时，非零严格类在 ⟨a⟩ 上必须忠实。X₀(16) 的 2 单位模 3 剩余位沿定向同源链区分全部类
+
+忠实性本身尚不排除较大的严格类群
+
 [**R2119-integrality-and-height-on-the-odd-ternary-identity**](results/R2119-integrality-and-height-on-the-odd-ternary-identity.md) 已证明。立方 J 的真实三旋转号若为 λδ_r，r 为两大系数中一个三模四素数，则 n=r₁r₂ 充分大时 J 必整且 h(J)≪n^{2+ε}。三处旧 Steinberg 与两个尖系的扭后根数为正
 
 临界过后仍需压低高度至能排除另一系数的范围
