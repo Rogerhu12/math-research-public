@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：8a74e4862e5ea715e4adc2d7470d8836b93998af。
+最近已读公开根与本题 README 的提交：f746d2791027c1bcc5f62ba38e236b17072a4e9a。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -12,7 +12,7 @@
 
 [142段分镜支撑](results/R940-the-actual-142-piece-movie-has-strict-support-on-each-mirror-half.md) 整球无中心，改上下±.68后全时全材支撑>.012，分片应力可用。续固定g优化。
 
-[142段全时全材148 ppm](results/R940-a-complete-142-piece-closed-motion-at-148-ppm-with-marked-change-above-0-3000607.md) 真43线段换首隙重接28三次，另729108160叶过，D₀<2.98768、管≥.298773；末邻几乎处处材>.3000607D₀且像正。续新物和冻结精化。 [双刚帽真扭盒](results/R940-a-rounded-twisted-box-with-true-initial-diameter-and-two-sided-tube.md) r从−.19至.185，C¹,¹全管≥1.01，D初<9.79910，去标>.00824。续严验十二标与C²等距侧壁。
+[142段全时全材148 ppm](results/R940-a-complete-142-piece-closed-motion-at-148-ppm-with-marked-change-above-0-3000607.md) 真43线段换首隙重接28三次，另729108160叶过，D₀<2.98768、管≥.298773；末邻几乎处处材>.3000607D₀且像正。续新物和冻结精化。 [十二刚帽标](results/R940-twelve-rigid-end-marks-beat-all-reflections-on-a-twisted-shell.md) −.19至.185，形和点各容.002，D初<9.80310，材>.3054D、像>.004。续等距连接和光滑法管。
 
 [实三次联合](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 一阶降至.0002983，末采样D达3.15476，.315焦检不足，时间窗缩小。续按实径拟合。
 

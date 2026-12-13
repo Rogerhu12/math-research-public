@@ -348,3 +348,5 @@
 - R940 已证明 [五姿全材严过1 ppm](results/R940-five-physical-spheres-with-a-common-metric-strictly-within-one-ppm-everywhere.md) 十五层加紧支撑实场，684面板重证，单一光滑g，端标>.8964517327。待接时间、管、D及冻结精化。
 
 - R940 已证明 [双刚帽真扭盒](results/R940-a-rounded-twisted-box-with-true-initial-diameter-and-two-sided-tube.md) r从−.19至.185，C¹,¹全管≥1.01，D初<9.79910，去标>.00824。续严验十二标与C²等距侧壁。
+
+- R940 已证明 [十二刚帽标](results/R940-twelve-rigid-end-marks-beat-all-reflections-on-a-twisted-shell.md) −.19至.185，形和点各容.002，D初<9.80310，材>.3054D、像>.004。续等距连接和光滑法管。

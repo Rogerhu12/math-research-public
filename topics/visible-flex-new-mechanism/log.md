@@ -180,3 +180,5 @@
 - 2026-12-13 19:58:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[实三次联合](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 一阶降至.0002983，末采样D达3.15476，.315焦检不足，时间窗缩小。续按实径拟合。
 
 - 2026-12-13 20:02:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 [双刚帽真扭盒](results/R940-a-rounded-twisted-box-with-true-initial-diameter-and-two-sided-tube.md) r从−.19至.185，C¹,¹全管≥1.01，D初<9.79910，去标>.00824。续严验十二标与C²等距侧壁。
+
+- 2026-12-13 20:03:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 [十二刚帽标](results/R940-twelve-rigid-end-marks-beat-all-reflections-on-a-twisted-shell.md) −.19至.185，形和点各容.002，D初<9.80310，材>.3054D、像>.004。续等距连接和光滑法管。
