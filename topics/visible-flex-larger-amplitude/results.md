@@ -53,3 +53,5 @@
 - [R3342](results/R3342-seventeen-neighborhoods-across-the-refined-boundary.md) B 在 2/3 从 >.03778555 换到 <1/101 ppb，九级整程峰值均不变。末四级共同十七个运动邻域中十五达标。
 
 - [R3279](results/R3279-nine-decreases-through-a-refined-intermediate-arc.md) B 在 Y_* 与 U 之间插入整程峰值 (.9559,1.148224) 的实物加密，总计九次全时真峰严格下降，末五级保十七个指定姿态。
+
+- [R3213](results/R3213-third-verified-quartic-after-the-midpoint.md) R2698 同一初面达标弧已延至 .731015625+2^-34，腰标半距沿整弧严格下降 >.03374，保二十四姿和全时厚度。
