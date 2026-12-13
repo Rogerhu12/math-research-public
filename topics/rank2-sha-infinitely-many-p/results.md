@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3267（The exact anticyclotomic field of the original logarithm tensors and integral descent of points by one diagonal involution）**。确定原两套对数张量的精确反圆分域，并用一次对角对合整下降真点。[完整证明](results/R3267-the-exact-anticyclotomic-field-of-the-original-logarithm-tensors-and-integral-descent-of-points-by-one-diagonal-involution.md)。
+
 - **R3266（The old cubic normalizer, three integral winding paths and a stable positive first moment for the native CM base-change contributions）**。固定旧阶三正规化子给出原生两扭的整 Betti 比较。三条固定路径的总交数在固定同余类上最终常数；真正新谱的正一阶矩一致有界。[完整证明](results/R3266-the-old-cubic-normalizer-three-integral-winding-paths-and-a-stable-positive-first-moment-for-the-native-cm-base-change-contributions.md)。
 
 - **R3265（A two-step Galois extension and the exact change of the last Selmer lifting obstruction under genuine Steinberg raising）**。以 $\operatorname{Sym}^2 E[p]$ 值的二步扩张读出真 Steinberg 提升对最后一层 Selmer 障碍矩阵的改变量。短初等因子在配对中全部消失，中心读数可用交换子逐对指定，并保持原剩余除点域上的所有阿贝尔条件。[完整证明](results/R3265-a-two-step-galois-extension-and-the-exact-change-of-the-last-selmer-lifting-obstruction-under-genuine-steinberg-raising.md)。

@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：7cfeabce28f4b94251a65c3419dd88be75a5f19a
+最近读过的提交：c9d31c46684e6e88163310ff21ac53911c59c6f1
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -45,3 +45,7 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 ### R3266：The old cubic normalizer, three integral winding paths and a stable positive first moment for the native CM base-change contributions
 
 固定旧阶三正规化子给出原生两扭的整 Betti 比较。三条固定路径的总交数在固定同余类上最终常数；真正新谱的正一阶矩一致有界。[完整证明](results/R3266-the-old-cubic-normalizer-three-integral-winding-paths-and-a-stable-positive-first-moment-for-the-native-cm-base-change-contributions.md)。
+
+### R3267：The exact anticyclotomic field of the original logarithm tensors and integral descent of points by one diagonal involution
+
+确定原两套对数张量的精确反圆分域，并用一次对角对合整下降真点。[完整证明](results/R3267-the-exact-anticyclotomic-field-of-the-original-logarithm-tensors-and-integral-descent-of-points-by-one-diagonal-involution.md)。
