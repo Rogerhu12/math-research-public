@@ -362,3 +362,5 @@
 - 2026-12-13 11:25 UTC [C² 正曲率实带的角向解析与相位费用](results/R940-positive-curvature-of-a-rotational-C2-metric-forces-exponential-angular-decay-even-for-C2-embeddings.md)。单个 Codazzi 势化为仅一粗变量的椭圆散度方程，紧正带的旋转应力呈指数衰减。给出了控制支撑靠近零曲率圈时的充分幂次迹条件。 Koch–Nadirashvili 定理2的复梯度窗口与尺度已按源核，D独审。另录同一 Airy 坯固定腰幅与零点全平的未标宏族。
 
 - 2026-12-13 11:31:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 [深槽平盘](results/R940-turning-a-flat-disk-across-a-deep-bend-forces-both-displacements-under-every-isometric-return.md) 真闭球D₀<9.95、管>1、材>3.04像正。半径3.64实平盘同g，任闭等距返回若D₀≤10管≥1，延测地强迫材>3.03及像正。续穿越边缘接负肩。
+
+- 2026-12-13 11:34:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 [深槽全盘接严格负肩](results/R940-a-strictly-negative-collar-through-both-generator-tangencies-of-the-deep-flat-disk.md) 同一径向g全时到3.65，3.64内实平，跨双母线切点，V=M/(bL)阻尼控退化。D₀<9.95管>1材>3.04像正，任等距返过双宏。续外盘。

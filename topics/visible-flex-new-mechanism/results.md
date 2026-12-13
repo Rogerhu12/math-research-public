@@ -452,3 +452,5 @@
 - 已证明 [真中筒及全法价](results/R940-an-exact-middle-cylinder-and-all-spatial-end-normal-inequalities-on-four-free-disks.md) G=1.26，初径<9.990、管>1、末材>3.384像>1.397，三积分及定面积元。全纬宽.10与真中筒宽.48共g，互间全初路两端法价过，光顺可任小加损。续真测地、四盘。
 
 - R940 已证明 [深槽平盘](results/R940-turning-a-flat-disk-across-a-deep-bend-forces-both-displacements-under-every-isometric-return.md) 真闭球D₀<9.95、管>1、材>3.04像正。半径3.64实平盘同g，任闭等距返回若D₀≤10管≥1，延测地强迫材>3.03及像正。续穿越边缘接负肩。
+
+- R940 已证明 [深槽全盘接严格负肩](results/R940-a-strictly-negative-collar-through-both-generator-tangencies-of-the-deep-flat-disk.md) 同一径向g全时到3.65，3.64内实平，跨双母线切点，V=M/(bL)阻尼控退化。D₀<9.95管>1材>3.04像正，任等距返过双宏。续外盘。

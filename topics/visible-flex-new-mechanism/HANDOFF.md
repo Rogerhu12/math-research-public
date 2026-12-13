@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：b2b5e24e74fb08423e6f13757f8bf3d72539b075。
+最近已读公开根与本题 README 的提交：7daaef0deceea94b4805394aa924f5208ec695fc。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -20,7 +20,7 @@
 
 [五姿336角新实场](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 41678988项抽核，配对下界1.354309 ppm，焦.998873，最紧对改v=.102893角489。续280及315层离格核。
 
-[深槽平盘](results/R940-turning-a-flat-disk-across-a-deep-bend-forces-both-displacements-under-every-isometric-return.md) 真闭球D₀<9.95、管>1、材>3.04像正。半径3.64实平盘同g，任闭等距返回若D₀≤10管≥1，延测地强迫材>3.03及像正。续穿越边缘接负肩。
+[深槽全盘接严格负肩](results/R940-a-strictly-negative-collar-through-both-generator-tangencies-of-the-deep-flat-disk.md) 同一径向g全时到3.65，3.64内实平，跨双母线切点，V=M/(bL)阻尼控退化。D₀<9.95管>1材>3.04像正，任等距返过双宏。续外盘。
 
 [固定背景全时全阶变形](results/R940-one-all-orders-deformation-changing-the-images-around-a-fixed-exact-angular-motion.md) 固定小e，单一闭球族gδ的全时全域误差对δ平坦（任N为O(|δ|ᴺ)），任两时像≥c|δ|Δt、材>.52|e|Δt，管≥.53、D<4.4。待固定非零δ及大幅。 [首隙四短三次](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 8个三分点焦≤.99530，4条曲线内部都越焦，最高1.39459。续11时共修。
 
