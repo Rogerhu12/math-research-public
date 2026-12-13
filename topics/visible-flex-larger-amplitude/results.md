@@ -33,3 +33,5 @@
 - [R3122](results/R3122-uniform-descent-under-simultaneous-spatial-refinement.md) B 整程在给定加权系数预算内有统一降幅，频率、步数不限。降幅依赖预算，尚须控制几何余量与累计收益。
 
 - [R3215](results/R3215-thick-join-using-only-first-derivative-differences.md) 若位置差 ≤35×10⁻⁶、一阶差 ≤.0005 且两端 reach≥1/3.0238，有向距离零层接合保 reach>1/3.023801，额外度量费 ≤33 ppb，无需差场二喷。
+
+- [R3126](results/R3126-full-terminal-arc-through-both-prescribed-endpoints.md) R3082 十三姿末档接入 R3066 的完整末段，保留全时 reach>.3307、整程 <30.48 及 [.972,1] <.409 ppb。
