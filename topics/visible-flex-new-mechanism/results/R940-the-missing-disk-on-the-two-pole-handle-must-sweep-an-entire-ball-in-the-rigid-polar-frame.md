@@ -1,0 +1,30 @@
+# The missing disk itself has to sweep a half-unit ball between the two rigidly joined poles
+
+Consider the actual [two-pole punctured torus with the enlarged rigid sector](R940-one-rigid-disk-on-the-moving-two-pole-handle-and-the-curvature-and-area-still-required-outside-it.md). In its common rigid frame put
+$$
+                  x=(.277,\,4.017,\,2.780).
+$$
+In **every** continuously moving closed embedded completion satisfying $\operatorname{reach}\ge D_0/10$, every point of $B_{.50}(x)$ must be crossed by the added material. This statement concerns the one missing disk in a genus-one closure. The same result concerns the new material together in a completion of another topology. The crossing time may depend on the point. The original screw and both polar portions avoid $B_{.55}(x)$ throughout. One time therefore has an intrinsic open disk of radius $.55$ wholly in the added material. Its physical area exceeds $.916$. There is material of physical area greater than $.194$ that moves at least $.25$ in the rigid polar frame between this time and **each** endpoint. These statements allow arbitrary fixed comparison metrics and material registrations.
+
+## Initial radius is forced for either orientation
+
+Write $X_i$ and $N_i$ for the old screw at material latitude $w=4\pi(i+1/2)/384$ and zero longitudinal coordinate. For the two possible signs of the inward normal, respectively, the actual initial center distances at radius $.83$ are
+$$
+ \begin{aligned}
+ |(X_{262}-.83N_{262})-(X_{31}-.83N_{31})|&>6.70538,\\
+ |(X_{266}+.83N_{266})-(X_{30}+.83N_{30})|&>7.58181 .
+ \end{aligned}
+$$
+Both exceed $8(.83)=6.64$. In a closed body the diameter is at least the distance between any two inward centers plus twice the rolling radius: the two inner open balls belong to the bounded side, whose closure has the boundary's diameter. If $r=D_0/10\le .83$, moving the two centers from radius $.83$ to $r$ loses at most $2(.83-r)$. Adding $2r$ still gives a strict lower bound greater than $10r$. This contradiction proves $D_0/10>.83$. We may use two-sided balls of radius $.83$ at all material times. The inequalities persist for the earlier small physical preparations.
+
+## Two endpoint balls with opposite signs, uniformly away from the old material
+
+At the actual initial pitch $-.245$, $x$ belongs to the rolling ball with center $X_{320}+.83N_{320}$, with clearance greater than $.52765$ inside its boundary. At the actual final pitch $1.557$ it belongs to the ball with center $X_{321}-.83N_{321}$, with clearance greater than $.54121$. The signs of these balls relative to the bounded enclosed domain are opposite in every coherent choice of global orientation. The moving closed surface can be put in the anchor frame at each time by a continuous rigid motion. Both true endpoint surfaces therefore miss the entire ball $B_{.52}(x)$ and place it on opposite sides. The small genuine crossing geometry and frame error can be chosen within these strict margins.
+
+For all intermediate times, compute the true screw position in that same frame on each material latitude cell by projecting its midpoint and adding its entire enclosed first derivative times the signed half-cell interval. The calculation uses the original full screw integral and the same $121/192$ anchor. Over the twelve physical pitch blocks the closed subdivisions accepted respectively 8, 16, 16, 16, 10, 25, 13, 5, 8, 4, 4 and 2 intervals. The complete 127 accepted leaves in 144 visits gave distance at least $.55538588$, with zero unresolved boxes. This estimate is on the centerline; after taking the positive screw width, pulse and crossing adjustments sufficiently small it gives distance greater than $.55$ on the physical band. The remaining prescribed waist and polar material has $N_*$-coordinate below 1.4: the round waist has radius one, the negative neck and cap have radius at most 1.24, and the positive elbow and cap have absolute second coordinate at most one. Their small join adjustments keep this bound. The probe's second coordinate is 4.017. [Directed endpoint and continuous pitch checks](../scripts/r940_enclose_a_ball_swept_by_the_missing_disk_in_the_frame_of_the_two_moving_poles.js)
+
+At each fixed $y\in B_{.50}(x)$ the interior membership changes between the ends. The signed distance to an embedded continuous family is continuous, by local isotopy and compactness, so the surface passes through $y$. All prescribed material stays outside the larger ball. In particular pick a material point $p$ and time $t_*$ with $F_{t_*}(p)=x$. Its intrinsic distance to the seam is greater than $.55$ by the Euclidean chord bound. Throughout the intrinsic disk of radius $.25$ about $p$ at $t_*$, positions lie within $.25$ of $x$ and all endpoint positions lie outside $B_{.52}(x)$. Each one of these same material points travels more than $.27$ relative to the joint polar frame to either endpoint.
+
+A closed embedded surface of two-sided reach $r$ has $|K|\le r^{-2}$ and injectivity radius at least $\pi r$. The conjugate-radius comparison and the injectivity alternative give this from the length of the shortest closed geodesic: the latter is at least $2\pi r$ by the ambient curvature bound and total curvature of a closed space curve. For $C^2$ embeddings one may approximate in $C^2$, retaining any strictly smaller radius by short graph and far chord estimates, and transfer the strict inner disk and its area back by convergence of the metrics. Geodesic polar comparison up to $s<\pi r$ gives area at least $2\pi r^2(1-\cos(s/r))$. Using $.83$ gives $.9160621$ at $s=.55$ and $.1948695$ at $s=.25$. For a movie with relative tensor window $1\pm\epsilon$, the same material subdisk has area at every time at least $(1-\epsilon)/(1+\epsilon)$ times this lower bound. For a piecewise smooth spacetime motion the total integral of the absolute normal velocity over added material is at least the swept volume $4\pi(.50)^3/3>.52359$ by the area formula applied in the polar frame.
+
+These requirements apply to the filling itself. They do not assume that the filling is parallel to the screw or that it stays on any fixed reference sphere.
