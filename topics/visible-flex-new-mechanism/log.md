@@ -418,3 +418,5 @@
 - 2026-12-13 12:23:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 [大系数整带降有限维](results/R940-the-large-coefficient-Airy-system-has-only-a-finite-obstruction-off-one-shifted-arithmetic-set.md) 二次无理光长比，一个均值积分移开离散共振即可，双奇偶、任大低阶项与有界出射回传。续大背景、有限核和一致估计。
 
 - 2026-12-13 12:27:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任大椭圆端](results/R940-the-positive-strip-can-have-arbitrary-elliptic-coefficients.md) 整带只需正定及边界主反射模≤1，谱移与指标零不变。续真盘与一致界。
+
+- 2026-12-13 12:30:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任意正二型的真极盘](results/R940-a-small-elliptical-polar-disk-gives-the-required-return-for-any-fixed-positive-pole-tensor.md) 椭圆切盘后真非线性盘给出的回传恰合整带指标条件。续全相位与有限核。
