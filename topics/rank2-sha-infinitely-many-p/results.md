@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2858（Strict symmetric-square classes in one-point division fields and a height bound for the first layer）**。在固定非 CM 秩二曲线的单点 $p^m$ 除点塔上，严格对称平方类长度至少为 $(r-1)m-\min(m,e_p(P))$，其中 $r$ 是原通常主部余秩。若原 $\Sha[p]$ 维数至少二，则一次除点域可取次数 $p^2$、生成点典范高 $O(1/p)$ 并有非零严格类。[完整证明](results/R2858-strict-symmetric-square-classes-in-one-point-division-fields-and-a-height-bound-for-the-first-layer.md)。
+
 - **R2857（A single additional prime attains all regular primary denominators at an arbitrary first conductor by two integral CM traces）**。任给第一分裂导子和合格角阶 $n$，双字母权一相关迹用整修正消掉两处导子分母。一个附加素数同时达到两有理数公分母的全部最大指数 $(v_p(n)-t_p/2)_+$，条件密度至少 $\varphi(n)/n$。[完整证明](results/R2857-a-single-additional-prime-attains-all-regular-primary-denominators-at-an-arbitrary-first-conductor-by-two-integral-cm-traces.md)。
 
 - **R2856（The exact integral last-augmentation filtration on the cubic Brandt reading and a linear-degree realization of its last primitive step）**。第二 CM 末层的整增广特殊化格每 $p-1$ 阶恰多一因子 $p$，末本原步可用线性次数实现且量级必要。[完整证明](results/R2856-the-exact-integral-last-augmentation-filtration-on-the-cubic-brandt-reading-and-a-linear-degree-realization-of-its-last-primitive-step.md)。
