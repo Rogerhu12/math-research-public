@@ -494,3 +494,5 @@
 - 2026-12-13 13:25:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[极端软约束回升](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 原姿降至.44半宽差时14.599 ppm，升回.896偏差.04981，最大在v=.031474。续深极盘。 改 .github/workflows/arclength-oval-direct-physical-positions.yml 计算新极盘初值。
 
 - 2026-12-13 13:27:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 [光滑极点已足](results/R940-smooth-polar-backgrounds-suffice-for-the-large-image-changing-theorem.md) 初始极曲率可解析。实域先放极比，径向修正加入非零分数项，重固定后全相位变像。续光滑大球。
+
+- 2026-12-13 13:27 UTC 全局路线 [反相四角标把真实 Airy 球保留到南侧最宽纬](results/R940-two-opposite-clocks-keep-more-than-two-thirds-of-an-exact-Airy-sphere-in-a-macroscopic-thick-motion.md)。闭球含两条完整抛物圈、整个负带及南正曲率领，保留面积超过原精确球的三分之二；只替换原来的一张严格正曲率极帽。缩小至半径2.39的深盘仍有整负肩。十硬标迫材差>3.03，初径<9.97、管>1，同刻去标正。公靶还保留已删南帽1.23内径的度量、inj>π，并过全部硬标双向弦界；尚缺一条两端反相的实际补环。
