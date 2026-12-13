@@ -63,3 +63,5 @@
 - [R3346](results/R3346-preserve-the-late-decrease-with-both-accurate-ends.md) R3199 整弧两端换为 5/8、2/3 达标姿态，保真峰严格下降及末价 (.52694479,.54547573) ppb，右过渡 <.501。
 
 - [R3350](results/R3350-two-more-strict-drops-on-the-whole-thirteenth-piece.md) B 在 [.622,2/3] 完整接入两级，整段从 >.625 经 (.55265660,.60116688) 降至 (.52694479,.54547573) ppb，保十七姿。整程不增。
+
+- [R3354](results/R3354-two-joint-decreases-on-five-full-domains.md) R2698 终段中档接回全时。相同三条运动在五个时域各两降，终段由 >3.471223 经 (.55384,2.15) 到 <.409 ppb，保二十四姿。
