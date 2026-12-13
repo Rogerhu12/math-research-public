@@ -55,3 +55,5 @@
 - [R3307](results/R3307-two-complete-blocks-on-b.md) B 从 U 换第 3、4、8、9 段，以 W 作为第九次严格下降，全时峰在 (.625,.753051) ppb。第 13 段外 <.521321 ppb，保原十七姿和 R3334 整弧。
 
 - [R3387](results/R3387-three-more-common-positions-and-a-full-early-block.md) B 的第 3–5 段全域 <.324485 ppb。新增 1/8、3/16、1/4 三处共用的达标邻域，末五级二十姿中十八达标。
+
+- [R3398](results/R3398-eleven-strict-decreases-on-one-b-movie-with-twenty-positions.md) B 初面十二级、十一次整程真降。末三档峰在 (.625,.753051)、(.55265660,.60116688)、(.52694479,.54547573) ppb。末七级共同二十处运动邻域中十八达标。

@@ -4,11 +4,11 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: e9e0b4c0cd2933da36b016801a93ed602c18f443
+Latest README comparison: d69b283c6af1b02136d5434ebb996600c40b42fa
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/4a39b88ba6fbb37a307a4a80499e4afbc0344ae3/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
-唯一未完成项是第 5 条。各序列分别固定初面、度量、材料和时域，目标整球整时 .01 ppb。B 初面 R3231、R3279 十级九次真峰下降，R3338 全时厚度齐，末档 .625<E<.796 ppb。R3342 末五级共同十七个运动邻域中十五达标，R3334 [.697,.703125] 整段达标，.972、1 仍超标。R2698 另一初面保二十六姿，R3358 动态位移版整程 4.03<E<8.572 ppb。R3237 新增 5/8 两侧的达标邻域，R3233 已接通 [.669087146256279,.742734375]，腰标半距严格下降 >.04860。R2151 原球网格 R2163，R3184 的 393 钟 <1.508408 ppb，局部修正兼缩放 <1.491365 ppb。R3002、R3018、R3127 各自的度量互异，见缺口清单。
+唯一未完成项是第 5 条。各序列分别固定初面、度量、材料和时域，目标整球整时 .01 ppb。B 初面 R3398 十二级十一次全时真峰下降，末级 .52694479<E<.54547573 ppb，仅第 13 段达此峰，段外 <.521321。R3387 末七级共享二十个运动邻域，十八处达标，R3334 [.697,.703125] 整段达标，.972 和 1 仍超标。R2698 另一初面保二十六姿，R3358 动态位移版整程 4.03<E<8.572 ppb。R3237 新增 5/8 两侧的达标邻域，R3233 已接通 [.669087146256279,.742734375]，腰标半距严格下降 >.04860。R2151 原球网格 R2163，R3184 的 393 钟 <1.508408 ppb，局部修正兼缩放 <1.491365 ppb。R3002、R3018、R3127 各自的度量互异，见缺口清单。
 
 
 
@@ -79,3 +79,5 @@ Latest README comparison: e9e0b4c0cd2933da36b016801a93ed602c18f443
 [R3307](results/R3307-two-complete-blocks-on-b.md) B 从 U 换第 3、4、8、9 段，以 W 作为第九次严格下降，全时峰在 (.625,.753051) ppb。第 13 段外 <.521321 ppb，保原十七姿和 R3334 整弧。
 
 [R3387](results/R3387-three-more-common-positions-and-a-full-early-block.md) B 的第 3–5 段全域 <.324485 ppb。新增 1/8、3/16、1/4 三处共用的达标邻域，末五级二十姿中十八达标。
+
+[R3398](results/R3398-eleven-strict-decreases-on-one-b-movie-with-twenty-positions.md) B 初面十二级、十一次整程真降。末三档峰在 (.625,.753051)、(.55265660,.60116688)、(.52694479,.54547573) ppb。末七级共同二十处运动邻域中十八达标。
