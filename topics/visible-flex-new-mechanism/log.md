@@ -536,3 +536,5 @@
 - 2026-12-13. [正腰小误差闭补的初下盘必有真负曲率](results/R940-every-small-strain-filling-of-the-positive-belt-has-negative-curvature-in-its-initial-lower-disk.md)。若两端管≥.303 且同一靶误差≤3.637%，则初态正腰的向下材料盘必须含K<0开集。它的跨姿投影和两端法向度迫初盘面积≥5.40845(1−e)/(1+e)，而K≥0假设嵌接凸上盘后，真40方向支撑与对径内球底限给下盘面积<5.02876。
 
 - 2026-12-13 19:41:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 [142段分镜支撑](results/R940-the-actual-142-piece-movie-has-strict-support-on-each-mirror-half.md) 整球无中心，改上下±.68后全时全材支撑>.012，分片应力可用。续固定g优化。
+
+- 2026-12-13. [负高斯曲率荷控制任闭浸球与凸壳的面积误差](results/R940-negative-gauss-curvature-prices-the-area-error-of-the-convex-hull-even-for-immersed-spheres.md)。若像落半径B球内，则 |A−A_hull|≤1.5B²∫K₋；即使浸球自交也成立。|S|≤1/r还保证凸壳本身为凸内芯+r球。
