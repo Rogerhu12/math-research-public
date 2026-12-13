@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2880：A residual original-point chain beyond half the faithful angle at the same study prime, with simultaneous two-slot bounds and short regular conductors
-
-固定深同余盖的真 CM 点像在 $\ell^b\mid q-1$ 且 $\ell>C\log(2q)$ 时，模同一 $\ell$ 的一槽 Jordan 长度超过 $\varphi(\ell^b)/2$，分裂两槽和超过其六分之五。各充分大研究素数均可配短正则导子。[完整证明](results/R2880-a-residual-original-point-chain-beyond-half-the-faithful-angle-at-the-same-study-prime-with-simultaneous-two-slot-bounds-and-short-regular-conductors.md)。
-
 ### R2881：Recovering the full Artin list and every antisymmetric correlation from actual CM evaluations of one square-level new form
 
 在保留短族上，除 $O_\theta(X^{3(1-\theta)}/\log X)$ 项外，同一 $q^2$ 新形式在同一 CM 源仅换两条轴，即可从有限非零轴的真值恢复整张 Artin 表；轴轨道和恢复所有反对称相关值及原一导。三次旋转相减读出二阶行列式，三项单位根乘积排除所有不可除标量。[完整证明](results/R2881-recovering-the-full-artin-list-and-every-antisymmetric-correlation-from-actual-cm-evaluations-of-one-square-level-new-form.md)。
+
+### R2882：The ramified prime ideals split off and give the sharp depth of the original genus-character lifts
+
+在逆标记上加入独立的整类，令分歧素理想上的属特征值组成单位三角矩阵。每层的真素理想给未分歧提升的精确上界，并由中心截断达到；满因子情形第 $m+j$ 层恰多 $j$ 位。[完整证明](results/R2882-the-ramified-prime-ideals-split-off-and-give-the-sharp-depth-of-the-original-genus-character-lifts.md)。
