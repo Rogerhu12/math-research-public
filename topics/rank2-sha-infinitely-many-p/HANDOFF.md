@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2933：A bare product identity with trivial inducing character and the original rank-two toric test
-
-三次 Frobenius 平凡的任意角支撑上，平凡诱导的同一裸 theta 族分别取原秩二与秩零测试，其周期之积等于原 Artin 裸周期与反标号周期之积乘固定比例，符号不随支撑及深度改变。秩零行为单位，原行的二素混合项无损检测两个原一导之积。[完整证明](results/R2933-a-bare-product-identity-with-trivial-inducing-character-and-the-original-rank-two-toric-test.md)。
-
 ### R2934：Two fixed conjugate inert CM point fields and a whole projective family with the same local ramified algebras
 
 固定两个共轭非实 CM 点标记在所有大惯性素数和各深度给出全局无交、当地相同的分点域，复合在两边均处处未分歧。整张射影线中 $p^{2a}$ 个斜率的非正规根域有完全相同的分歧处局部代数和判别式。[完整证明](results/R2934-two-fixed-conjugate-inert-cm-point-fields-and-a-whole-projective-family-with-the-same-local-ramified-algebras.md)。
+
+### R2935：A primitive weight-one form with trivial diamonds gives the native CM derivative on canonical horizontal subgroups
+
+当三次 Frobenius 非平凡，两一侧支再次删根并取差，在平方水平得平凡新菱形的本原权一形式，标记水平素数平方核即可读原一导及准确 Euler 半因子。[完整证明](results/R2935-a-primitive-weight-one-form-with-trivial-diamonds-gives-the-native-cm-derivative-on-canonical-horizontal-subgroups.md)。
