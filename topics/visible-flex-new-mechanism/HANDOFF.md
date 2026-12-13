@@ -36,6 +36,8 @@
 
 ## C exact jet extension
 
+[第二改母四个平口](results/R940-four-exact-planar-outlets-and-twenty-four-terminal-rigid-controls-on-the-thick-revised-screw.md)在 π、3π 各向两边开精确同度量短臂，二十四个终刚姿坐标独立。全时双号滚心 .87，初径 <8.655，原双材标保留。目标是用这四臂接回整经圈和两补盘。
+
 The [two moving rigid meridians](results/R940-two-disjoint-complete-meridians-divide-the-moving-thick-screw-into-two-disk-filling-problems.md) and [their spherical and saddle panels](results/R940-oppositely-curved-rigid-panels-and-flat-edge-extensions-on-the-two-disk-screw-surface.md) give a genus-one two-boundary surface with initial D<8.655, R=.87 and any positive common-metric tolerance. The rigid panels add area >2.62 and integrated K of both signs (>.64 and >2.38 in magnitude). Four developable strips extend >7.1986 of actual edge length. Original rolling took 14,360,428 visits (49036682817); two handles took 83 and 288 leaves; all wings took 861 leaves plus 118 for the exterior line. Two thin closed disk fillings meet the whole metric and both macros, but their reach is at most half their spacing. Two thick fillings remain open. The six-control arm and both convex compression disks survive.
 
 Fifth sphere run 49036268762 / A16647776343 supplied two true jet fields: the quarter reduced focal/contact to 1.062029/1.044985, the attained center reduced Gram/waist to .562923/1.002252. Run 49047991090 fits two independent continuous time gains.
