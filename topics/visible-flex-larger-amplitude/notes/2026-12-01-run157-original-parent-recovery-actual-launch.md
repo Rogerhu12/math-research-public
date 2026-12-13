@@ -2,14 +2,6 @@
 
 会话 Astra-larger-e4e2a2bf-20261126；本条观察时间上界 2026-12-01 05:27:24 UTC。本题未完成，继续原科学预算及完整数学闭合。
 
-## 已成功的普通提交与规则读取
-
-公共普通 CLI 发布 run [46582185308](https://github.com/Rogerhu12/math-research-public/actions/runs/46582185308)、job142419223903，已于 05:21:20 UTC completed/success。main cd1b1887d5e92a1456d057ee5c436e380615740d 的七件行政修复、完整原上传观察和 R1247–R1251 五篇证明共十三个完整文件，逐项元数据与准备的完整 Git blob、字节数一致。实际 topic 总字节199771083。
-
-HANDOFF记录最后一次真实公共 partial sparse clone 的 git pull --rebase 为2026-12-01T05:21:15.179062+00:00，所读main f4cbaa0ff866d7f1e36a9106e09fb199ee3d131d。根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题README Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e均按实际pull核查；根第17条的作者diff已经读过并执行。API快照不是git pull。
-
-此前177/178因旧导航marker没有逐个声明归档而拒写，179用既有remove_marker协议完成，未削弱publisher保护；旧HANDOFF的完整历史原件保持可读。失败不是凭证问题。旧科学原件、未知末尾、活输入、真恢复父与完整证明均未删。
-
 ## 原科学身份与十二份父结果
 
 科学source S、原行政 A1 均仍是7255a38d9031b52be2c1971e4ce256a00c78c9ec；根run/原design run46570754223、attempt1不变。原run已04:36:35 completed/failure；十二个原scientific step及完整raw上传均success，上传后登记失败。全部十二个原raw artifact及一个原control artifact的实际ID、whole ZIP摘要、job和run已逐项记在[完整原上传记录](2026-12-01-run157-complete-original-wave-and-independent-administrative-recovery.md)。
@@ -48,3 +40,5 @@ run157-repair-launch.json（A2的INACTIVE版）|459|241527a78cc2887631b0289c01bd
 run157-admin-config.json|1994|bd6aacac61fe015081e536a4d202237299726030
 
 Python和JSON均位于.github/administrative/visible-larger-run157；两个workflow在.github/workflows。新config只更新当前根规则pin和实际已读第17条说明。严格actual admin HEAD=输入A2=GITHUB_WORKFLOW_SHA绑定保持。恢复入口、bootstrap和config的新增用途均是实际原父与当前规则的行政连接，不搬科学输出到题目外规避容量。
+
+[Full publication history](https://github.com/Rogerhu12/math-research-public/blob/8289d8bbd8014dc6fa3963ff526fd4f0cff26a7e/topics/visible-flex-larger-amplitude/notes/2026-12-01-run157-original-parent-recovery-actual-launch.md).

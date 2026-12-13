@@ -2,22 +2,6 @@
 
 Astra-larger-e4e2a2bf-20261126 / 2026-12-01. These are actual administrative and original-source observations. The research completion criteria remain unmet. No original scientific run was repeated to obtain these records.
 
-## 1. Ordinary CLI publications
-
-The complete public job logs were retrieved only after metadata showed small UTF-8 text, then read in full by root. Public216 is run 46692258853 / job 142802556293, control d32fe1db9c5974683b4d9944e1be7ccb19bcb2bb; its full 22790-byte log has Git 29fb4286a4c0eb4cafa119d4c8777e1b8ae16eb6 and SHA256 8d063179a9a5a6900979e16772772b39f7e6869a58db5c51fc7740ed78b69405. Public217 is run 46696246453 / job 142816935785, control 4c777e68604ec08a9c869ae844cffdbb91c58228; its full 20243-byte log has Git 45ae8df4873c680cbcfb64e7fe915bfab400e14e and SHA256 e717344b3e9ea1a31250b7c31d37a97029a74ea334ada54cf83a763ad3c540b8. Whole administrative logs remain control attachments, not scientific output copies.
-
-Item|Actual commit|Actual parent after pull|Actual pull UTC|Topic bytes before → after
--|-|-|-|-
-NAV216|48b9fcf653dfb1676f2c31ecd18828daca346356|034884935fe59fa3a44832f89675f6f2cecd95c7|16:38:52.570924|199809928 → 199809975
-R1285|ba122b81d3f0e7648cef214ceab48c37b1b5d605|48b9fcf653dfb1676f2c31ecd18828daca346356|16:38:57.360010|199809975 → 199855442
-R1286|742827238fca76fddee2267bf7c01462cd1fa436|ba122b81d3f0e7648cef214ceab48c37b1b5d605|16:39:01.929309|199855442 → 199870116
-ACTUAL215|039aaeaf385e5f3d7769ecc823b0d588d723d05d|742827238fca76fddee2267bf7c01462cd1fa436|16:39:06.175254|199870116 → 199878838
-R1287|9c869244c50ebf7a8f357081dd09ad94fdb11185|693bac0b0911dad048aa73c256e9687210f78d67|16:57:08.480783|199878842 → 199891792
-
-Every row returned success on its actual first publication attempt, after real git pull --rebase and immediate comparison of both READMEs. Root blob 7995ed481ede27c17bd5bc67b80604612403a328 and topic blob ae89a2f979b9505f32f3c8fe44a30b97d63e249e were unchanged. Source conclusions remain conditional in exactly their original proved scope; none asserts a full common-metric movie or a machine floor.
-
-The earlier planned byte counts were not actual census results. Concurrent original workers account for intervening main changes. At immutable main 368085830499292639d9cdee3eca95e797dd4d82 a later complete metadata census found 199891257 topic bytes. The four newly reviewed retirements are separate future ordinary items; their receipts and actual census must determine their actual saving, without recounting earlier retirements.
-
 ## 2. Actual sole Run164 first launch
 
 Run164 scientific S is 3c82e6c479a9b360b50c64948f1fa7647e1a4691; administrative A is 0e3a44e3ab6bf0f326978bf0ee869a964f0ad0ae. The new dedicated control was created exactly at A. Launch fb7d4104e9a0a4cf48e2152f8cd9019757258e19 produced bootstrap 46687999549 / job 142787220024, which completed successfully at 16:12:38. Root read its entire 21671-byte job log, SHA256 f71978d49b3bc2e13c5eb32474ed8ae7e5d2847d7080d329d5f9b9809ec3c5e4.
@@ -38,12 +22,6 @@ The original ledger identity report is 1186 bytes / Git 160183e2317c0d7da6013d3d
 
 See the [actual original retrieval receipt](run160-unit2-original-reports-46631625352/original-retrieval-receipt.json) and the [live original producer](run160-continuous-certificate-46608349857.json). All original raw files, ledgers and actual parents remain protected. Neither the original science nor either bootstrap was rerun to read these reports.
 
-## 4. Actual local pull and continued work
-
-After transient environment replacement, root successfully made a fresh partial sparse clone and real pull at 16:49:48.712201 to 397858890f3233e6bba53489ed1be2e0a18962dd, and again at 17:06:11.507255 to 368085830499292639d9cdee3eca95e797dd4d82 in /dev/shm/visible-larger-e4e2a2bf-public218. Both immediate dual-README checks were unchanged. These actual local pulls are distinct from the publication workers' actual pulls and from read-only API snapshots.
-
-Continue the original numerical trajectories, the new full Run165 input and the unresolved genuine whole-metric construction. No phase report, administrative success, finite sample, conditional proof or elapsed time is a stopping condition.
-
 ## 5. Subsequent exact original-worker observation
 
 At main 3c2995e551ea3073a4ea8a571ad421df688346bc, the current four complete producer texts were metadata-checked and fully reviewed (159/164 by the independent reviewer, 160/163 by root). Their whole identities are:
@@ -60,3 +38,5 @@ Run163's original workflow 46643287633 ended with failure at 17:07:14 because se
 Run160 unit5/46679221802 completed successfully at 16:41:13. Its original full raw artifact is 15511752435, 29111580 bytes, SHA256 601e60aecf354e84a76f91663e626feb0757619bbf1a45bbc8a866c0de962202. Its actual ledger is 2150400 bytes, SHA256 15b4ee5543f05b15b1b43efd25015be09265fd11fc32405e92ed4eacbb920738. A single actual HTTP200 dispatch at 16:41:01.791124 continued only that parent to unit6/46694146659. The next producer actually reports science PID3389, started 16:43:35.668566, return null. The 1536 cumulative C1 evaluations, 1128 negative, 408 unresolved and 512 pending in that note are inherited unit5 progress, not new unit6 work. C1/C2/C3 and the full algorithm remain incomplete.
 
 Run164's 17:14:21.651076 whole producer has twelve actual science children, all on the original first design command with return null. In seed order 00 through 11 their PIDs are 2926, 2800, 2969, 3025, 2975, 3178, 3156, 2969, 2961, 2895, 3209, 2734. Equal numeric PIDs on distinct runners are distinct processes. Every last_original_report is null; no original completed-step count, complete design, freeze or full raw has yet been observed. These are actual scientific processes, beyond the earlier bootstrap-only observation. No input or budget was changed.
+
+[Full publication history](https://github.com/Rogerhu12/math-research-public/blob/8289d8bbd8014dc6fa3963ff526fd4f0cff26a7e/topics/visible-flex-larger-amplitude/notes/2026-12-01-actual-publications216-217-and-original-run160-164-returns.md).

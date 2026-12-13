@@ -54,8 +54,4 @@ seed-11|4422|2026-12-01T12:23:19.410607+00:00|D1 32/96
 
 实际新原笔录逐件绑定原七 Python/合同/参数依赖与单独完整 request，分别保 S、A 和真实 workflow head。finite frame 不冒解析 Bishop frame，R1267 的解析 reach 与 δE 不自动赋予当前有限字。R1270 的全时厚度接口及 R1271 的完整横向体积后验均另保持其条件；没有实际 F3 就不运行假父证书。
 
-## 3. 本轮实际 pull 与未完责任
-
-本机环境恢复后，root 新建 partial sparse clone，真实 git pull --rebase 于2026-12-01 12:35:55 UTC核至 e5f2f1e4d7b7178bc0c5f290cd64687aec58f2a5。HEAD 与 origin/main 的根 README 均仍 Git7995ed481ede27c17bd5bc67b80604612403a328，本题 README 均仍 Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e。此次无新规则差异；API 快照没有充作 pull。
-
-继续 Run159 的原完整设计/冻结/精化/审计与 Run163 的原完整独立输入。Run160 unit2 的原科学 rc0/完整 raw 与实际绑定失败已另登记；A2修复只接其真实 unit3，不重做unit2。Run161 等真实159 F3。完整非线性全横向 bank、一个固定 g、全相连续 Gram/normal product、宏材料位移与像不全等，以及同一原输入至求解/机器容差的真精化仍须实际完成。
+[Full publication history](https://github.com/Rogerhu12/math-research-public/blob/8289d8bbd8014dc6fa3963ff526fd4f0cff26a7e/topics/visible-flex-larger-amplitude/notes/2026-12-01-actual-run159-recovery-and-run163-scientific-launch.md).

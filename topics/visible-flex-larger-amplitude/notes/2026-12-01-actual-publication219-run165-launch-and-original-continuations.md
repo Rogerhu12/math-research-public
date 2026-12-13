@@ -2,28 +2,6 @@
 
 Astra-larger-e4e2a2bf-20261126 / 2026-12-01。**本题未完成，继续。** 本条记录完整原件及实际事件，不把外层success、API接受、父计数或准备代码当科学达标。
 
-## 1. 219的六条实际普通CLI提交
-
-原公共run [46707187416](https://github.com/Rogerhu12/math-research-public/actions/runs/46707187416)，job142856439415，执行控制fe343f82ef81a2f9137a6d3809cfa76f2816f7f8。先在实际API/无凭据storage HEAD核完整text/plain与62198B，再整取完整原log；完整SHA256 a53a1a5e2246bdbbc70644c7e306838233d3af7b6d94c62c19e256f65a866533。root读完全文，包括首次显示因展示上限漏掉的中段重新完整补读，没有从未知/大型或二进制截取片段。
-
-条目|实际main提交|成功尝试|实际整题字节前→后
--|-|-:|-
-NAV219|99ae4402df1d741aaae198ab185cc3ba5dd1f116|1|199813595 → 199813590
-ADMIN165|3d7c6d8267eb38764f2658dc20238c0598672e27|67|199814264 → 199815576
-R1289|0027675ae05efe0c8efbef33beedff04ed82ae13|2|199815576 → 199833600
-R1290|d3481c3ccf0868a2d14f91d14c6cbd5c52c3d3ef|1|199833600 → 199845368
-R1291|f543c08184a85ebb43ed252f833fa5faa36a55c4|1|199845368 → 199862129
-ACTUAL218|02ce2b5b2201464e13d8e193efe22b87093fc911|1|199862129 → 199879446
-
-ADMIN165实际66次NFF、R1289一次；全67次均紧接真实pull --rebase与双README检查，未改成API写main或force。73条实际pull均核根7995ed481ede27c17bd5bc67b80604612403a328及本题ae89a2f979b9505f32f3c8fe44a30b97d63e249e未变。该批结束topic199879446B，各条中间上游变化另计，不拿准备时计划值替代真实census，也不重复计算218退件收益。
-
-220的公共run46714389989/job142882344757于18:25:47外层success。根已从实际main提交元数据及当前完整tree核实以下四个独立提交，且三份证明的全部Git/字节与主审版本逐一一致；**220原job log的metadata及全文尚待恢复CLI后读取**，这里不声称已读或虚报其NFF次数：
-
-- math(visible-larger): R1294 complete proof with exact full-surface scope retained：69750810573235c5a22e21cc5c5777fe2c5559a6；原committer 2026-12-01T18:25:41Z。
-- math(visible-larger): R1293 complete proof with exact full-surface scope retained：7a458bd8c31c159f3db0e1e5388fc80c50a6f796；原committer 2026-12-01T18:25:37Z。
-- math(visible-larger): R1292 complete proof with exact full-surface scope retained：64ff613e63329f27730d321ecc5f5beafdb94ba3；原committer 2026-12-01T18:25:32Z。
-- docs(visible-larger): preserve complete history and current original continuation before new proofs：c9041a08f527a0ef3de2e3adc912b41674e5e665；原committer 2026-12-01T18:25:26Z。
-
 ## 2. Run165实际独立S/A和唯一首次派发
 
 真实S为2d1ef93eab63b63fc9ae9751b0b72ac724137d1b，独立行政A为3d7c6d8267eb38764f2658dc20238c0598672e27（parent44cf7526adbadea6dd15a35544503587c0c26b28，treecd1e5d7651c36d180192587ec158295fe5a97222）。S的11完整源参与A的11行政件均已核完整身份。main首启request继续DO_NOT_START；新control指向精确A，新launch1d8a1827c1adc115c38872eccbfed241b5681564只有已审过的首派授权变动，不动其他旧控制ref。
@@ -102,13 +80,4 @@ seed-11|5168|2026-12-01T18:27:59.333481+00:00|D1 64/96
 
 A2只授权从相同原S ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e完整重建缺失00的D1–3，先在公共Actions整核十一原ZIP，随后软交接只接真实新00父；十二真完才派原standard refine并唯一冻g。主分支spec始终INACTIVE。这里尚未记实际A2提交或首派；必须在ordinary发布后以真实commit/CLI返回另记。无本地科学、AST、fixture、缩预算或新数值准入。
 
-## 7. 本条完整源证据与规则连续性
-
-四份producer均先metadata、后整取完整小文本。root已读全部原记录；160/164后续仅有已读底稿上的完整差分，逐一核每个变化字段，未从大文件裁片段。以下不可变main 4a2562c1470c4aa8e83335e5c70bdfe92e9b052d 保存对应身份：
-
-- Run159，实际观察2026-12-01T17:52:05.387317+00:00：[完整producer](https://github.com/Rogerhu12/math-research-public/blob/4a2562c1470c4aa8e83335e5c70bdfe92e9b052d/topics/visible-flex-larger-amplitude/notes/run159-free-caps-46596944893.json)；28835B/Gitae1c84c063fb8390a6d5ca0d0bae914d3e5b9656/SHA256269744c710158b48c98488d14130ec309e4cc01bf3c7d15a9bf6a9ccde1340c3。
-- Run160，实际观察2026-12-01T18:30:21.701049+00:00：[完整producer](https://github.com/Rogerhu12/math-research-public/blob/4a2562c1470c4aa8e83335e5c70bdfe92e9b052d/topics/visible-flex-larger-amplitude/notes/run160-continuous-certificate-46608349857.json)；23019B/Gitdbc417daf162824ca47a02da92bc1d54815e8f9d/SHA256ee93fc969a20a766d3f71f05ac138ff646d21b87ea2a434aae8f44fbc7114d49。
-- Run164，实际观察2026-12-01T18:28:46.065740+00:00：[完整producer](https://github.com/Rogerhu12/math-research-public/blob/4a2562c1470c4aa8e83335e5c70bdfe92e9b052d/topics/visible-flex-larger-amplitude/notes/run164-rank-one-torus-46688370893.json)；31863B/Gite69166faa3a7aa1620810e7eff1558b088ff6e9a/SHA2562f7c097b323473bde016f0432bcff801ff747f0e39be37209df0abed7f9ae4e5。
-- Run165，实际观察2026-12-01T17:57:53.859425+00:00：[完整producer](https://github.com/Rogerhu12/math-research-public/blob/4a2562c1470c4aa8e83335e5c70bdfe92e9b052d/topics/visible-flex-larger-amplitude/notes/run165-closed-laurent-sections-46708577809.json)；29256B/Gitf2bdf344c4e42e23dd549a3a913c2751b340d012/SHA256b76c4a4af5cfe9f5bb4fa2d0cfd1874593c7a2e65aba85b709a33fb4338cc22e。
-
-root本机18:17:09.704357真实partial clone/pull至1aac51dd9bb0084a977baa240375d8e270588dd8后双README不变；后续环境再次失联，18:31的pwd真实失败不算pull。正在退避重试，同时继续公开发布、原科学和完整数学；不是停止理由。每次真实pull立即核两份README，有变只读实际差异并立即执行；API快照不冒pull。所有旧失败、未知、prepared、活父、原数值预算和未决数学缺口保留；没有因新的部分正结论降低全题完成标准。
+[Full publication history](https://github.com/Rogerhu12/math-research-public/blob/8289d8bbd8014dc6fa3963ff526fd4f0cff26a7e/topics/visible-flex-larger-amplitude/notes/2026-12-01-actual-publication219-run165-launch-and-original-continuations.md).

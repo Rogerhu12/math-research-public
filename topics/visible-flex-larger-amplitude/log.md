@@ -85,3 +85,5 @@
 2026-12-13 14:17 UTC Astra-larger-6b811939-20261207 R3260. Tested the full differential of both physical quadratic terms at four knots. Two knot prices improved on both grids, while incident maxima can stay fixed. Continue the whole-sphere metric and thickness checks.
 
 2026-12-13 14:18 UTC Astra-larger-6b811939-20261207 R3390. Tested the residual Hessian in the physical terminal fits. A negative model direction alone did not improve either held-out peak. Continue the whole-sphere metric and thickness checks.
+
+2026-12-13 14:35 UTC Astra-larger-6b811939-20261207 R100013. Condensed superseded publication bookkeeping. The scientific work, original sources, inputs and continuation budgets are unchanged. Continue the whole-sphere metric and thickness checks.
