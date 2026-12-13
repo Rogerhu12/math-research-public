@@ -30,6 +30,8 @@
 
 ## C exact jet extension
 
+当前待解两开扇群的共同度量。正曲率帽须先验共轭绕数，现查任意垂直法足。保当前真腰的一阶边迹时，仅改窄波不足以保现极。较早路线见 open.md C。
+
 [正盘共轭量的双负绕与两端径帽排除](results/R940-a-conjugate-pair-with-a-negative-double-winding-rules-out-even-nonradial-positive-fillings-near-the-two-pole-motion.md)。整腰边绕数−2，均面差商排除保现有上极位置附近的一切正帽共同 g，含非径及仅 C² 连续时间。两端同径延拓自动镜对称、极高均须>1.75，与管比冲突。
 
 [极点中心投影的椭圆方程与强轴自碰](results/R940-a-scalar-reciprocal-equation-links-the-whole-mirror-to-the-rim-and-a-centered-collision-reverses-the-required-sign.md)。q=(X−P)水平/z 上，f=(X−P)·B/z 满足 div(cof D²(1/z)∇f)=0。旧整边距离导正排除任意正支撑镜帽。新自碰真翻边符号，G,F 度9,12，仍保全阶真条和整时管；弱镜尚须改过边比值。
@@ -37,26 +39,6 @@
 [共 Jacobi 真条装上全时厚球，四镜整经全阶合 g](results/R940-the-common-jacobi-strips-fit-on-a-moving-thick-sphere-and-the-metric-agrees-to-all-orders-on-every-mirror.md)。实腰与两类镜经的中心双向支撑已付，K、J 固定的七参校正保三 Gram 全阶，去任意短总经长可实合开条。整时 D<2.908、reach≥.291、双标>.882、去标正，实物总面积总均曲固定。
 
 [一条正径 Jacobi 解同时满足两种镜经与六坐标凸包](results/R940-a-single-positive-jacobi-profile-pays-both-planar-mirrors-the-codazzi-moment-and-the-six-coordinate-hull.md)。L=1.824，九个端值及 Codazzi 积分条件通过内映盒；新增四处剪波，八个实边点及反射严格包住整镜两场。全镜三 Gram 合至所有阶，除任意短段可取真等距开条。
-
-[薄平领放大真环水平转场](results/R940-two-thin-waves-and-a-flat-strip-enlarge-the-rotation-hull-of-the-four-mirror-motion.md)。原 |ω_x|<.85，新低、高 ω_z 各有 ω_x<−1.22、<−1.15。保持北极 G/F 度 7/10，实闭球四镜从极到正口同长 1.820；全管、共面积与总均曲、宏均保。
-
-[镜经切线截距迫 G≥7、F≥6，双碰合真达 7,10](results/R940-a-planar-meridian-forces-pole-degrees-at-least-seven-and-six-and-the-same-waist-can-reach-seven-and-ten.md)。η/x 对 z/x 的二导与 G 横分量同号。强镜截距<1，沿镜必再过零。任有限 d 对齐后同物可置 4d−1,4d+2，完整正帽共 g 仍欠。
-
-[强镜中心弧与 Jacobi 比较](results/R940-a-jacobi-bound-from-the-inward-center-length-and-a-longer-four-mirror-closure-passing-it.md)。原同极度 3,6 的物理帽经长约 1.77329、内心弧余 <.00054，不能径向配准。新增对称支撑点后实长 1.7840–1.7847 过整族比较，保原腰、极、全管和双标，余两过渡环。
-
-[解析闭球的角有理 II 必随环境旋转](results/R940-rational-angular-second-forms-on-an-analytic-killing-sphere-force-ambient-rotation.md)。仅开柱联合解析、逐纬有理，无需统一次数。任阶非实角极速度 v′=−(J′/J)v(1+v²)，双端与实轴禁带排尽活动极、常极和顶傅里叶模。
-
-[强区双特征碰合的北极两绕数](results/R940-two-characteristics-change-the-pole-degrees-of-the-same-thick-four-mirror-waist-to-three-and-six.md)。正径极同点 H=1.3162，原 G,F 为 −1,2，新为 3,6；非脐极圆度量两局部度 3,2。保持常负腰、四等镜经、逐点等面积、总均曲和原管宏。两过渡环共 g 待解。
-
-[四镜经线等长的常负腰真闭球](results/R940-equal-meridian-lengths-on-all-four-mirrors-of-a-thick-sphere-with-the-exact-negative-waist.md)。全时 D<2.908、reach≥.291，双材标>.882、去标正。含过零与正领的整腰及极盘精确同 g；四镜经等长、总均曲固定、逐点等面积，移动镜线上三 Gram 全合。余两过渡环。
-
-[常负曲率宽腰与滚心支撑](results/R940-a-constant-negative-waist-with-four-long-geodesic-mirrors-and-a-supported-curve-of-inward-centers.md)。整 |ℓ|≤.332 在同一精确 g，双半弦差>.8833。8192×4001 波方程含舍入，.292 内心全对支持过 753+951 块，|Y|+.292<1.453。能过零至正肩，待付两帽。
-
-[解析腰与两凹极盘同一真闭球](results/R940-the-analytic-waist-and-two-dimpled-polar-disks-share-one-closed-thick-motion-with-only-two-transition-annuli-unmatched.md)。D₀∈[2.837,2.838)，整时 reach≥.284，末径<2.8342、双材标>.858。整 .62 腰及两整极同度量，各极真有开负区；余两过渡环仍须改实物并付共同 g。
-
-[每张外盘都须再过零并有开负区](results/R940-each-missing-disk-beyond-the-two-positive-collars-must-have-an-open-negative-curvature-region.md)。同一精确 g、初径≤2.84、主率≤1/.27 时，若整帽 K≥0，真边高差限制全帽高差，短轴投影最多涨 1.14，实际须涨 >1.69。适用非径向帽及平区。
-
-[第三整极盘](results/R940-three-whole-polar-disks-on-the-two-boundary-exact-screw-surface.md)。第二回环 .88 圆柱扇区接 34° 弯管及真半球极盘，两刚片合计面积 >25.65、正 Gauss >9.216。原螺带 137 叶、首双极 82 叶均过，最小异号距 >1.740009。全时精确共同度量、初径 <8.6578、双材标。余两张外补盘。
 
 ## D cap　Bour 环面的共同度量
 
