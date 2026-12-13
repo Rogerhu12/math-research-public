@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [固定厚母的实时间幅八阶喷](results/R940-three-simultaneous-waist-amplitude-equations-and-an-eighth-order-fixed-metric-jet.md)。$D<4.553$、管 $>.56$，同时消三、五、七阶二模阻碍，三行导数可逆，误 $O(e^9)$。
 - [固定厚母的实时间幅六阶喷](results/R940-a-sixth-order-change-of-signed-waist-amplitude-on-one-thick-smooth-closed-sphere.md)。$D<3.661$、管 $>.39$，同时消三、五阶二模阻碍，定靶误 $O(e^7)$，第四谐波系数 $C e^2+O(e^3)$，$1.003<C<1.007$。
 - [固定厚母的纯时间幅四阶喷](results/R940-changing-the-real-waist-amplitude-on-a-fixed-thick-sphere-through-fourth-order.md)。$D<3.201$、管 $>.36$，腰幅 $e$ 实变，三阶二模阻碍恰为 $b^3(A+b^2Z)$，正根消后定靶误 $O(e^5)$，第四谐波系数 $.58488e^2+O(e^3)$。
 - [对径纵圈离开薄层的定量条件](results/R940-opposite-longitudes-on-a-thick-meridian-action-torus-must-escape-position-or-normal-flattening.md)。内压缩角轨的零剪切角齐环面，管 $r=D/10$，任对径纵圈有一点 $|z|>.015r$ 或 $|N_z|>.1$。
