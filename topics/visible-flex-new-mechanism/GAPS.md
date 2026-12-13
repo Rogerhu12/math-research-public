@@ -26,6 +26,8 @@
 
 [任意内登记的共形因子逐点必要门](results/R940-nearly-isometric-physical-annuli-with-identical-entire-clocks-must-also-match-their-interior-conformal-densities.md)及[两枚真实高 .0011 鼓包](results/R940-growing-two-small-bulges-detects-more-than-six-ppm-with-the-outer-clocks-exactly-fixed.md)。两外环全部真钟和模数相等时，任共同e登记于每一内盘都要过真实面积上下窗；平面主解的Harnack界给每个固定内紧区的密度差O(e log(1/e))。实际放大两鼓后全外钟仍恒、整管与双宏仍在；内盘真面积已排任两外圈保标登记≤6ppm；另以内禀极对定位加正K小球面积排所有全闭球登记≤2ppm。
 
+[两枚同号真硬盘、材差超过 .665D₀ 的精确等距双端](results/R940-two-exactly-isometric-thick-spheres-have-two-same-signed-hard-disks-and-more-than-sixty-six-percent-marked-displacement.md)。下盘固定，内盘整块平移13.14，两盘各有向外凸正曲开片；初D₀<9.879690、双端reach≥1.001、去标差>.2687D₀，提供双端脚本。其余环带中仅面积<4.4%的一枚正K转弯翻凸号，正K总量2π(1−cos t)。该逐点符号已排这两原标的连续精确路径。待改的是移动返环，硬盘同号、两端全静靶和双端大幅已有同一实物。
+
 [整闭厚球全时精确保全部材料子午线元和分半真弦](results/R940-one-closed-thick-sphere-preserves-every-meridian-line-element-during-both-large-motions.md)。两刚盖反向转，实体初径<9.85、全管>1、同期材差>3.11、去标>1.49；147456有向盒过整时两主率。此物各真缝和纵线已全部接回，周向还须另改：现材标共同误差≥5/6，即使任意重配自由环仍≥25/47。
 
 [真初闭度量过全部两片硬材弦门](results/R940-a-true-initial-closed-metric-passes-all-hard-pair-distance-tests-with-over-eighty-percent-of-the-Airy-sphere.md)。下盘2.21从平面弱弯，上盘保留原Airy面积>80%，南椭圆β=.37。显式两圆弧补环的初子午路>5.5765，而任相两口极弦<5.419；公靶可直接取真初闭面，整硬域每对过弦下界和短路上界。初径<9.99、管>1、材差>3.01，同刻像差正。另β=.47版保面积>83%，但该版初返路<4.87、末弦>5.36，已排9%误差。[真实底盘的首出圈绕行](results/R940-a-first-exit-angle-excludes-even-2700-ppm-on-the-realized-eighty-percent-Airy-initial-annulus.md)另排β=.37版及一切邻近初度量的0.27%误差；两实盘再用须改初返路或末足。

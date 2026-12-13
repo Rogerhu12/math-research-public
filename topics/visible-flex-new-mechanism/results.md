@@ -363,3 +363,5 @@
 - R940 已证明 [免延入正领](results/R940-the-positive-collar-can-be-dropped-from-the-optical-test.md) 截到末抛物圈，光程像空间不变；正侧临圈直应变的伴随延拓给出等号。单负腰只需闭负带，续腰线射击。
 
 - R940 已证明 [单负腰反传](results/R940-one-backward-propagation-from-the-parabolic-circle-tests-the-entire-negative-waist.md) 抛物圈零值伴随向腰传播一次，扣唯一旋转周期即真变像检验；平腰只需rU/s非常数。续平腰显式化。
+
+- [两枚同号真硬盘、材差超过 .665D₀ 的精确等距双端](results/R940-two-exactly-isometric-thick-spheres-have-two-same-signed-hard-disks-and-more-than-sixty-six-percent-marked-displacement.md)。下盘固定，内盘整块平移13.14，两盘各有向外凸正曲开片；初D₀<9.879690、双端reach≥1.001、去标差>.2687D₀，提供双端脚本。其余环带中仅面积<4.4%的一枚正K转弯翻凸号，正K总量2π(1−cos t)。该逐点符号已排这两原标的连续精确路径。待改的是移动返环，硬盘同号、两端全静靶和双端大幅已有同一实物。
