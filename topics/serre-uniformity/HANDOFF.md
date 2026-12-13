@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：0de92a116032f168ad49af41443aec0e2cf88c03。
+最近读过 README 的提交：ea6c759e6024d9f26b0748e1e75b3fa0ca9233b6。
 
 ## 近期已证明
+
+- [**R2119-primitive-five-variable-spheres-retain-the-entire-graph**](results/R2119-primitive-five-variable-spheres-retain-the-entire-graph.md) 已证明。超奇异两步路径消去中间曲线，逐个完整 p-图化为本原五元二次型球面，权变换为 σ₁(d)/d² 且可逆。
 
 - [**R2119-one-determinant-matrix-on-a-moret-bailly-line**](results/R2119-one-determinant-matrix-on-a-moret-bailly-line.md) 已证明。同一 Moret–Bailly 直线全部可分解点的角计数由同一椭圆范数向量经 det(v_l,v_s)^{(p−3)(p+1)} 矩阵给出。精确秩 (p−2)²、核维 4p−3 及幂基
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-central-twist-of-the-ternary-action-at-the-two-determinant-threshold**](results/R2119-a-central-twist-of-the-ternary-action-at-the-two-determinant-threshold.md) 已证明。双行列式退化的立方 J 分支，辅助号为偶时三旋转域判别式必超任意幂。为奇且该域多项式大时，其角色只能是 λδ_r，r 是选中三模四系数且有真实四次惯性。中心扭保留全部分母
 
-- [**R2119-both-ordinary-branches-force-the-full-elementary-ray-quotient**](results/R2119-both-ordinary-branches-force-the-full-elementary-ray-quotient.md) 已证明。相同坏素数须在 H 的模 4p 射线类群全部相关初等二商分裂，秩恰为 2r_a。用连接二挠到 Lie 的同构穿过非约化 Hecke 环，两个分支的惯性限制给满 H¹
-
 ## 当前缺口和工作文件
 
-尚缺不可分解点上的关系，整矩阵的秩未给出实际范数向量的非消失
+只得到带符号本原表示数恒等式，尚不能从其角向缺失判定消去泛函为零。
 
-按 Hecke 乘法律去掉双同源分解重数，改成单个五元格的带角计数
+把本原解解释为积曲面中嵌入的椭圆曲线，在 p 处保留图的第二参数。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。各素数塔在阿贝尔闭包上已完全分离，指数已归为实际非裂深度乘积的欧拉函数公式。须排除该乘积无界，尤其是单个大素数的情形。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。断线时双域下界、分歧迹及二进深盘定理已远程快进提交，恢复后已同步。
