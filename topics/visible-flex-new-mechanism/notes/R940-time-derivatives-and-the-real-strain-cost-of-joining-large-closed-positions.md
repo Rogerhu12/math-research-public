@@ -333,3 +333,18 @@ The cell selection uses thirteen meridian offsets on the union of the radial par
 * The sampled first radius is 1.49301527 and the gap is 0.89645173. Against radius parameter .298654 the highest sampled focal product is .99584640. The pole-regularized height and cylindrical tests have positive sampled margins.
 
 The selected set depends on the **previous** field. The spatial supremum of the new field, a single frozen target under further refinement, and the intervening movie are all still open. The next physical level changes the angular scale and samples the cells again.
+
+## Velocity and higher coefficients about the actual seventeen-position middle
+
+**Numerical evidence.** [Frozen middle and velocity solve](https://github.com/Rogerhu12/math-research-public/blob/276ceb8eee98f1f6ad0f2ede60237fbb0c5a3744/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/276ceb8eee98f1f6ad0f2ede60237fbb0c5a3744/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49133219328, archive 16683838946 SHA-256 92fb2ccec2f1c0bcabe1e7daf687d12317e62889428d074b1144ae8da9b9e7b5. The reference tensor is exactly the Gram field of the input middle position. The same weighted linear solve sets the first coefficient to unit axis difference and the higher coefficients to zero axis difference, fitting the nonlinear Gram right sides through fifth order. Five regularization and reweighting choices are applied to the sparse position fields including independent Cartesian polar coefficients. This construction has no fitted variation of the target tensor.
+
+On the 480168 check points, group **all** coefficients by total degree in the time variable and sum their pointwise operator norms times the corresponding absolute time powers. For the focal check use the unnormalized cross product normal, multiply by .298699, and compare the bound with the square of one minus the metric price. These are continuous-time triangle estimates in floating arithmetic at sampled material points only.
+
+The best half-interval in this comparison is choice 3. It gives first metric coefficient .001310351 and first whitened differential norm 1.96131. Using two, three and five coefficients gives half lengths .000448862, .000448723 and .000448711. The cubic Gram coefficient falls from 111.119 to 8.15301 after adding the third correction. It hardly changes the limiting test here. The degree-five price is .588963 ppm at the indicated half length and the focal test is nearly tight. With the direct sampled diameter 3.1344145 the two-sided **change of axis difference** is only .00028631 of the diameter, and even .298699 is below a tenth of that diameter. This does not give a reach or marked certificate. It also shows why improving the high-order time terms alone around this particular frozen middle is unpromising. Both the linearized error and the focal restriction must be addressed.
+
+* polynomial.json SHA-256 3e94b971751bfd5b01780d58d9cb31ce39bc26cf1e43b686a817758398f524f9.
+* polynomial0.npz SHA-256 21929a58db42331bdd577ea7744d5e4de577f25d56b357d761e2af016d1cd543.
+* polynomial1.npz SHA-256 6e0c74ecc4b32feb70662b9b3061ca7c5cf1a2d891b7fa8a4d594dfa58fe783a.
+* polynomial2.npz SHA-256 4ee71ada9fd259ce726267b8575c241a62827397e248ca77b5d9eb5b97becfee.
+* polynomial3.npz SHA-256 d3e5804a0f58561cb7d629a4b72e500f73e505af7f036f3c41747d64776b8941.
+* polynomial4.npz SHA-256 6a9104734b5f8a0d133aab382ce03c4a6055603b02b8c92d4666da72c08dbbd6.
