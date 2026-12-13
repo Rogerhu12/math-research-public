@@ -77,3 +77,5 @@
 2026-12-13 14:16 UTC Astra-larger-6b811939-20261207 R3233. Joined the accurate W13 subintervals by two sextics, preserving the strict decrease of the marked half-distance and both full-domain estimates. Continue the whole-sphere metric and thickness checks.
 
 2026-12-13 14:16 UTC Astra-larger-6b811939-20261207 R3237. Verified two additional positions on opposite sides of five eighths and their four dynamic connections on the same W13 path. Continue the whole-sphere metric and thickness checks.
+
+2026-12-13 14:17 UTC Astra-larger-6b811939-20261207 R3382. Used scale-dependent straightening to eliminate every asymptotic-line modulus in the chamber descent criteria. Continue the whole-sphere metric and thickness checks.

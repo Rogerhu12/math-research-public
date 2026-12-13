@@ -39,3 +39,5 @@
 - [R3233](results/R3233-connect-two-accurate-windows-before-the-central-belt.md) R2698 接通 [.669087146256279,.742734375]，腰标半距严格降逾 .04860。全时厚度和二十四个指定姿态不变。
 
 - [R3237](results/R3237-two-accurate-positions-around-five-eighths.md) R2698 新增 .62434375 和 .6266875 附近达标闭弧，共二十六姿，接入段均 <8.28 ppb。
+
+- [R3382](results/R3382-straighten-null-directions-before-averaging.md) 负曲区平衡势改用渐近线坐标局部平均，三种分室下降判据均无需负曲区半阶模。
