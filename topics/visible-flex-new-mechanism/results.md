@@ -380,3 +380,5 @@
 - R940 已证明 [平腰双径独立](results/R940-both-waist-radii-and-arbitrary-finite-planar-waist-data-are-locally-free.md) 固定腰长的真闭静球可独立调长短轴与任有限腰标、法角喷，光程退化仍可；未给可行邻域大小。续管与整径。
 
 - R940 已证明 [极高独立](results/R940-lifting-the-poles-by-an-order-one-amount-in-the-differential-with-vanishing-exterior-cost.md) 缩圈径向加载，极外一阶位移趋零而极点法移趋∫w/s除2√detA。续整径。
+
+- R940 已证明 [腰标极高与盖标同调](results/R940-independent-control-of-the-waist-positive-cap-positions-and-polar-height-on-the-same-sphere.md) 双轴、任有限腰标、外正盖任有限点和极距同时独立。线性可同时逼近分离的正盘。续整径。
