@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：05957593b01eba3cb3260c738c49e6b622a9865a。
+最近已读公开根与本题 README 的提交：8cd6ea2f3b6b6b1d595621a43835fca2a236335f。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -48,4 +48,4 @@
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
-[越迁移缝的22面积](results/R940-more-than-22-units-of-one-negative-metric-including-the-moving-change-of-seam.md) 过零移至共直静鞍，活动纬宽.10四墙至1.97共负g，除两短口恒−μ²，低纬与中筒全双法价过。续高墙长距、四盘。
+[四高墙整域双端法价](results/R940-full-two-end-tests-on-all-four-tall-negative-walls-of-the-same-sphere.md) 四墙至1.97全标与>22活动负区全材，同一光顺球全初路全投影双端法价零损，8弯跨球及5直接比较过。续四盘。

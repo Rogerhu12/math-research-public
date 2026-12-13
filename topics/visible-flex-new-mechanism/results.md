@@ -483,3 +483,5 @@
 - R940 已证明 [非线性混均闭合](results/R940-the-missing-mixed-mean-is-forced-nonlinearly-by-two-periods-of-the-waist.md) 只保π周期，腰半周转心有界，整周平移由转差控制；接盘混均差d造O(d²)转及≥c|d|平移，故真方程自动d=0。续整姿。
 
 - R940 已证明 [闭球非线性归四函数](results/R940-four-analytic-scalar-functions-on-the-critical-strip-suffice-for-the-whole-nonlinear-closed-sphere.md) 全姿真实C²闭球，极二型与材图光程锁定。除准备带四个固定张量系数外共g；四系数在临界闭复带上解析依赖静态载荷，零点导数四行已联逆。续变动逆与非零解。
+
+- 已证明 [四高墙整域双端法价](results/R940-full-two-end-tests-on-all-four-tall-negative-walls-of-the-same-sphere.md) 四墙至1.97全标与>22活动负区全材，同一光顺球全初路全投影双端法价零损，8弯跨球及5直接比较过。续四盘。
