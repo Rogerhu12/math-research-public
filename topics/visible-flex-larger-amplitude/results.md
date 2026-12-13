@@ -17,3 +17,5 @@
 - [R3539](results/R3539-a-second-accurate-arc-on-b.md) B 的 [.622,.625] 整段 <.009992 ppb，局部真降 >.2082677。
 
 - [R3595](results/R3595-extend-the-accurate-interval-to-the-preceding-clock.md) B 的达标弧扩至 [29/48,5/8]，标记半距降 >.0140477，局部真峰降 >.2082677 ppb。
+
+- [R3474](results/R3474-material-flow-with-ambient-height-jets.md) 固定 B，联合材料流和法向高度一喷的凸条件若以 .0098 ppb 通过则全程达标。
