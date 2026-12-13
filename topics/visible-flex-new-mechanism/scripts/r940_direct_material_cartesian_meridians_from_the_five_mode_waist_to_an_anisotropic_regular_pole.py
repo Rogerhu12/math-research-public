@@ -646,57 +646,101 @@ def evaluate(D,Y,steps=0,log_info=False):
     rms=np.sqrt(sum(q["rms"]**2 for q in old)/len(old))
     return float(.76*peak+.22*ratio+.32*rms+.0031*max(0.,high-.996)+.005*max(0.,high-.9983))
 
-class Local:
-    def __init__(self,D,i,Y,mu):
-        self.shape=D.shape
-        H,self.B,e,self.W,k,w=D.normal(i,Y)
-        self.work=factor(H+mu*D.reg+sp.eye(D.n,format="csr")*1.e-16)
-        self.e=e
-        self.k=k
-        self.WT=self.W.T.tocsr()
-        self.z=e.copy();self.h=k.copy()
-        self.w=w
-    def adj(self,q):return sum(P.T@a.ravel() for P,a in zip(self.B,q))
-    def step(self,r,g,relax):
-        p=np.minimum(self.h,self.w*g)
-        d=self.work(self.adj(2*r-self.z-self.e)+self.WT@(2*p-self.h-self.k))
-        self.h+=relax*(self.k+self.W@d-p)
-        z=self.e+np.asarray([(P@d).reshape(self.shape) for P in self.B])
-        self.z+=relax*(z-r)
-        self.d=d
-    def lift(self,D):
-        a,b=whiten(D.apply(self.d),D.mult)
-        return self.work(-self.adj(quad(a,b)))
-
-def propose(train,central,Y,mu,goal,cycles,guard):
-    bases=[train]*(len(Y)-1)+[central]
+def pull(B,x):
+    return np.asarray([a@x for a in B])
+def adj(B,x):
+    return sum(P.T@y for P,y in zip(B,x))
+def congruence(Q,E):
+    return np.einsum('abd,bd->ad',Q,E,optimize=False)
+def dual(Q,E):
+    return np.einsum('abd,ad->bd',Q,E,optimize=False)
+def hinge(E,cap,rho):
+    a,b,c=E.reshape(3,-1)
+    x=.5*(a-c);y=b/np.sqrt(2.);t=.5*(a+c)
+    r=np.hypot(x,y)
+    u=np.divide(x,r,out=np.ones_like(x),where=r>1.e-16)
+    v=np.divide(y,r,out=np.zeros_like(y),where=r>1.e-16)
+    v/=np.sqrt(2.)
+    Q=np.array([[(1+u)*.5,v,(1-u)*.5],[-v,u,v],[(1-u)*.5,-v,(1+u)*.5]])
+    l=t+r;k=t-r
+    f=l-np.clip(l,-cap,cap);g=k-np.clip(k,-cap,cap)
+    middle=np.divide(f-g,2*r,out=(abs(t)>cap).astype(float),where=r>1.e-16)
+    weights=np.sqrt(rho+np.array([(abs(l)>cap).astype(float),np.clip(middle,0.,1.),(abs(k)>cap).astype(float)]))
+    b=np.stack([f+rho*l,np.zeros_like(t),g+rho*k])/weights
+    assert np.max(np.abs(congruence(Q,E.reshape(3,-1))-np.array([l,np.zeros_like(t),k])))<1.e-11
+    return Q*weights[:,None,:],b
+def trans(B,m):
+    return [sum(P.multiply(a[:,None]) for P,a in zip(B,v)).tocsr() for v in m]
+def gram_sparse(B):
+    return sum(P.T@P for P in B)
+def penal(D,B,W,k,w,guard,mu,price,center=False):
+    # W and k include the actual curvature, diameter, marked gap, height and cylinder tests.
+    slack=k-w*guard
+    h=price*np.where(slack>0.,1.,.014)
+    A=W.T@W.multiply(h[:,None])
+    b=price*(W.T@np.maximum(slack,0.))
+    scale=5. if center else 1.
+    return scale*(A+mu*D.reg),scale*b
+def stabilized(A):
+    return factor(A+sp.diags(2.e-12*np.maximum(1.e-9,A.diagonal())+3.e-16))
+class Leaf:
+    def __init__(self,D,i,Y,C0,mu,cap,rho,guard,price):
+        H,B,e,W,k,w=D.normal(i,Y)
+        del H
+        self.M,self.b=hinge(e-C0,cap,rho)
+        self.L=trans(B,self.M)
+        del B,e
+        P,g=penal(D,self.L,W,k,w,guard,mu,price)
+        self.solve=stabilized(gram_sparse(self.L)+P)
+        self.base=self.solve(-g-adj(self.L,self.b))
+        self.step=self.base.copy()
+    def at_zero(self):
+        return dual(self.M,self.b+pull(self.L,self.base))
+    def apply(self,u):
+        R=congruence(self.M,u)
+        self.p=self.solve(adj(self.L,R))
+        return dual(self.M,R-pull(self.L,self.p))
+def propose(train,central,Y,mu,goal,iters,guard,rho,price):
     train.mult=central.mult=create(train.N,Y[-1])
-    rows=[Local(D,i,F,mu) for i,(D,F) in enumerate(zip(bases,Y))]
-    # One transformed central Gram per leaf. The sole central coefficient
-    # vector sees the average of their reflected points, not eight copies
-    # of a free target field. Focal projection is included on every pose.
-    q=rows[-1]
-    C=[q.z.copy() for row in rows[:-1]]
-    gamma=1.58
-    for z in range(cycles):
-        R=[]
-        for j,row in enumerate(rows[:-1]):
-            d=row.z-C[j]
-            v=.5*(d-project(d,goal))
-            R.append(C[j]+v)
-            row.step(row.z-v,guard,gamma)
-        bar=sum(R)/len(R)
-        saved=q.z.copy()
-        q.step(bar,guard,gamma)
-        update=q.z-saved
-        for state,proj in zip(C,R):
-            state+=update+gamma*(bar-proj)
-        if z in [0,cycles-1]:
-            delta=max(float(abs(sum(C)/len(C)-q.z).max()),0.)
-            assert delta<2.e-10
-            log("STAR_STEP",at=z,goal=goal,check=delta,maxdual=max(float(abs(p.z).max()) for p in rows),
-                memory=memory(),seconds=time.monotonic()-started)
-    return [row.d for row in rows],[row.lift(D) for row,D in zip(rows,bases)]
+    H,C,e,W,k,w=central.normal(-1,Y[-1])
+    del H
+    P,g=penal(central,C,W,k,w,guard,mu,price,True)
+    del W,k
+    assert abs(e).max()<1.e-11
+    leaves=[]
+    G=np.zeros((3,3,e[0].size))
+    for j,F in enumerate(Y[:-1]):
+        row=Leaf(train,j,F,e,mu,goal,rho,guard,price)
+        leaves.append(row)
+        G+=np.einsum('aid,ajd->ijd',row.M,row.M)
+    HH=P.copy()
+    for a in range(3):
+        M=sum(B.multiply(v[:,None]) for B,v in zip(C,G[a])).tocsr()
+        HH+=C[a].T@M
+    del G,M
+    pre=stabilized(HH)
+    del HH
+    r=adj(C,sum(row.at_zero() for row in leaves))-g
+    x=np.zeros_like(r)
+    z=pre(r);p=z.copy();h=z@r
+    log("HESSIAN",goal=goal,mu=mu,rho=rho,price=price,initial=h,memory=memory(),seconds=time.monotonic()-started)
+    result=[]
+    for j in range(1,max(iters)+1):
+        u=pull(C,p)
+        y=P@p+adj(C,sum(row.apply(u) for row in leaves))
+        den=p@y
+        if den<=0.:break
+        alpha=h/den
+        x+=alpha*p
+        for row in leaves:row.step+=alpha*row.p
+        r-=alpha*y
+        z=pre(r);q=z@r
+        if j in iters:
+            result.append((j,np.concatenate([x]+[row.step for row in leaves])))
+            log("REDUCED",iter=j,den=float(den),energy=float(q),alpha=alpha,change=float(np.linalg.norm(x)),memory=memory(),seconds=time.monotonic()-started)
+        if q<=0.:break
+        p=z+(q/h)*p;h=q
+    return result
 
 def marks(check,Y,cfg,clock):
     # One pair comprises azimuth j and its exchanged material azimuth.
@@ -797,24 +841,35 @@ def main():
         hi=evaluate(check,T,5,True)
         log("ALL_NINE",n=check.n,peak=hi)
         assert np.isfinite(hi)
-        for cycle,(mu,ratio,nsteps) in enumerate(cfg["schedule"]):
+        for cycle,(mu,ratio,rho,price) in enumerate(cfg["schedule"]):
             I,J=marks(check,T,cfg,cycle)
             train,Y=sampled(check,T,I,J)
             TC,_=sampled(XC,[],I,J)
-            a,b=propose(train,TC,Y,mu,ratio*min(hi,.000078),nsteps,st["guard"])
+            steps=cfg["pcg"]
+            peak=max(float(normop(err(*whiten(p,train.mult))).max()) for p in Y)
+            values=propose(train,TC,Y,mu,ratio*peak,steps,st['guard'],rho,price)
+            candidates=[]
+            for count,d in values:
+                V=[train.apply(d[test.sizes[i+1]:test.sizes[i+2]]) for i in range(len(Y)-1)]+[TC.apply(d[:test.sizes[1]])]
+                def preview(t):
+                    ref=create(train.N,Y[-1]+t*V[-1])
+                    A=[normop(err(*whiten(p+t*q,ref))) for p,q in zip(Y[:-1],V[:-1])]
+                    mx=max(float(x.max()) for x in A)
+                    rms=np.sqrt(sum(float((x*x).mean()) for x in A)/len(A))
+                    return .79*mx+.49*rms
+                scores=sorted((preview(r),r) for r in [1.,.735,.516,.334,.202,.116,.067,.032,.013,.006])
+                candidates.extend((p,count,r,d) for p,r in scores[:3])
+                del V
             del train,Y,TC
-            push=np.concatenate(a[-1:]+a[:-1])
-            lift=np.concatenate(b[-1:]+b[:-1])
             rate=hi;winner=None
-            for r in [1.,.68,.425,.245,.14,.079,.037,.017,.008,.0035]:
-                v=x+r*push+r*r*lift
+            for merit,count,r,d in sorted(candidates,key=lambda x:x[0])[:7]:
+                v=x+r*d
                 cost2=evaluate(check,position(v),5)
-                log("CENTER_LINE",cycle=cycle,scale=r,value=cost2)
+                log("CENTER_LINE",cycle=cycle,scale=r,iter=count,model=merit,value=cost2)
                 if cost2<rate:
                     rate=cost2
                     winner=v,r
-                    if r==1. or rate<hi*.89:break
-                elif winner is not None:break
+                    if rate<hi*.957:break
             if winner is None:
                 log("CENTER_REJECT",cycle=cycle,peak=hi)
                 continue
