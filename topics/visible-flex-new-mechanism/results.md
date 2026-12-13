@@ -314,3 +314,5 @@
 - R940 已证明 [固定中球全时非线性下降](results/R940-whole-time-nonlinear-descent-and-loss-of-C2-compactness-at-a-positive-floor.md) 严几何余量下若高峰单姿C²序列紧则极限零，不限解析、星形或接触，免时间模。仍需构造该列并验精化。
 
 - R940 已证明 [空间C¹正秩一](results/R940-spatial-rank-one-release-for-a-merely-C1-limiting-parametrization.md) 仅需C¹材图和连续g，镜线横向正通量给条带质量O(s)，空间测试解开任意应力。续无需二导紧性实造。
+
+- R940 已证明 [短线一致相消](results/R940-short-line-cancellation-on-a-whole-movie-at-one-fixed-ratio-of-scales.md) 空间局部独立变量对整族时空短线可一次压均值，长度倍数独立网细和时间格数。续实位移。
