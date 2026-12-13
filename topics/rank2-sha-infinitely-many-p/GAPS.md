@@ -9,6 +9,8 @@ $$
 
 ## 原曲线与逆扭的全局检验
 
+R3265–69 [一对真 Steinberg 处](notes/2026-12-13-one-split-and-one-inert-steinberg-place-always-attain-the-full-minimum-and-realize-the-original-truncated-sha-as-an-entire-rank-zero-group.md)即给整个通常截群。每个大分裂 $p$、每个 $a\ge2$ 有无穷多组一分裂一惰性 $q,r$，使全正号新形式 $g$ 的整个 Selmer 群恰是原 $\Sha[p^a]$，两处单值化赋值恰 $a$。R3234、3700 给 $v_p L^{\rm alg}(g,1)=2a+\ell\Sha[p^a]$。须无穷多个 $p$ 各有一层真值 $<4a$。已知每个 $p$ 均能得到非零真值，单纯非零不足。
+
 R3249–57 普通处有[精确二步迹](notes/2026-12-13-a-weight-four-eigenvalue-for-the-exact-frobenius-trace-and-recovery-of-the-entire-ordinary-angular-obstruction-from-arbitrarily-sparse-cartier-extractions.md) $T^2 dV=c\,dV$，$a_{p^2n}\equiv c a_n\bmod p^{1+v_p(n)}$。任意稀疏的 Cartier 抽取乃至归一极限经反向真迹都恢复 $h+\min(h,t_p)$。待在无穷多个 $p$ 各找一个 $h$ 使之小于 $2h$。R3198、3202、3206、3210、3214 把通常 $\Sha[p^a]$ 单独实现为双 Steinberg 正号新形式的截断 Selmer，仍须压低其长度。R3472–88、3675–87 真二阶有 $\gg\sqrt p$ 个非零驯角；可用固定低次源、短同源路及两个纯伴随，仍须平凡角。
 
 阶乘权及热迹给两条同一原导数的检验。普通处令 $R_{h,b}$ 为 R3257 的有限标量，$h\ge1$，$b$ 可任意大。因 $v_p(R_{h,b})$ 截至 $2h$ 恰是 $h+\min(h,t_p)$，故需 $\exists^\infty p\, \exists h\ge1:\ v_p(R_{h,b})<2h$。另一充分命题是存在无穷多不同 $p$，在 R3214 的双正分支上模 $p$ 的通常 Selmer 维数至多一。这里只剩原 $\Sha[p]$，两条有理点均已除去。R3476–3488 排除全部驯角一起消失，并控制任一短子群上的限制。R3683 的 $S_2$ 全部复嵌入有平方根量级，但指定嵌入之外在研究素处有真分母。尚无结论能在这些非零角中指定平凡角色。
