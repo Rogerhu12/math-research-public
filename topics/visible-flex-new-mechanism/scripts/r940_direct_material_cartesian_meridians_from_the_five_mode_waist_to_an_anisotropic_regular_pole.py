@@ -596,7 +596,7 @@ class Dual:
         if hit.any():
             wa=.00069
             grad.append(maps[1][2][hit.ravel()].multiply((-wa/radial[hit])[:,None]).tocsr())
-            foci.append(w*.9921+wa*(.0305-floor[hit]))
+            foci.append(w*.9921+wa*(.0075-floor[hit]))
         cyl=(dot(F[:2],N[:2])-R*dot(N[:2],N[:2]))/radial**2
         hit=cyl<.105
         if hit.any():
@@ -608,7 +608,7 @@ class Dual:
             nn=N[:,hit];t=nn.copy();t[2]=0.
             vals=[t,-x*nn,-y*nn]
             grad.append(sum(P[h].multiply((-wc*u/r2)[:,None]) for row,matrix in zip(vals,maps[:3]) for u,P in zip(row,matrix)).tocsr())
-            foci.append(w*.9921+wc*(.060-cyl[hit]))
+            foci.append(w*.9921+wc*(.014-cyl[hit]))
         if i==0:
             grad.append(-.8*self.mark)
             foci.append(np.array([.8*(.896468-(F[0,0,0]-F[1,0,-1]))+w*.9934]))
@@ -819,7 +819,7 @@ def solve(M,Y,first,cfg,stage,index):
     def delta(d):return e+np.array([(Q@d).reshape(D.shape) for Q in B])
     z=delta(d);u=k+W@d
     start=float(normop(e).max())
-    tol=min(8.82e-5,max(2.1e-6,frac*start))
+    tol=max(2.1e-6,frac*start)
     for _ in range(steps):
         p=project(z,tol)
         q=np.minimum(u,g)
@@ -828,11 +828,11 @@ def solve(M,Y,first,cfg,stage,index):
         u+=1.6*(W@d+k-q)
     A0,B0=whiten(D.apply(d),D.mult)
     dd=F(-adj(quad(A0,B0)))
+    base=measure(M,Y,first)
     def cost(v):
         a,f,h,r,z,d,g=v
-        val=.86*a+.14*z
-        return val+.003*max(0.,f-.9994)+.057*max(0.,f-.99993)+.008*max(0.,h+.01,r+.015)+.22*max(0.,d-1.493837,g+.000095)
-    base=measure(M,Y,first)
+        if a>base[0] or f>max(base[1],.99924) or h>max(-.0031,base[2]) or r>max(-.0052,base[3]) or d>max(1.49381,base[5]) or g>max(-.000092,base[6]):return np.inf
+        return .93*a+.07*z+.00052*max(0.,f-.9983)
     best=cost(base)
     win=np.zeros(M.n);options=[0.,0.];summary=base
     for amount in [1.,.64,.39,.21,.107,.052,.021,.007,.0021]:
@@ -846,8 +846,12 @@ def solve(M,Y,first,cfg,stage,index):
 
 def cardinals(nodes,t):
     return np.array([np.prod([(t-b)/(a-b) for b in nodes if b!=a]) for a in nodes])
-def indices(j):return list(range(2*j,2*j+3)) if j<43 else list(range(86+(j-43)*4,91+(j-43)*4))
-def times(j):return [0.,.5,1.] if j<43 else [0.,.15625,.5,.84375,1.]
+parts=(2,8)
+def indices(j):
+    n=parts[int(j>=43)]
+    start=min(j,43)*2+max(0,j-43)*8
+    return list(range(start,start+n+1))
+def times(j):return np.linspace(0.,1.,parts[int(j>=43)]+1)
 def weights(n,parts):
     grid=np.linspace(0.,1.,n+1)
     def rows(t):return np.stack([comb(n,j)*t**j*(1.-t)**(n-j) for j in range(n+1)],axis=1)
@@ -867,7 +871,8 @@ def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
     M,pieces=opening(cfg)
     log("SOURCE",variables=M.n,sites=int(np.prod(M.shape)),seconds=time.monotonic()-started)
-    x=np.zeros((199,M.n))
+    count=indices(70)[-1]+1
+    x=np.zeros((count,M.n))
     for stage in range(len(cfg['iterations'])):
         u=x.copy()
         seen=set()
@@ -875,23 +880,24 @@ def main():
             for idx,t in zip(indices(j),times(j)):
                 if idx in seen:continue
                 seen.add(idx)
-                if idx==198:continue
+                if idx==count-1:continue
                 Y=curve(C,t)+M.apply(x[idx])
                 if stage==0:assert measure(M,Y,False)[0]<.0001281
                 u[idx]+=solve(M,Y,idx==0,cfg,stage,idx)
-        assert seen==set(range(199))
+        assert seen==set(range(count))
         f=out/("layer-%d.npy"%stage)
         np.save(f,u)
         log("SAVED",stage=stage,sha=hashlib.sha256(f.read_bytes()).hexdigest(),seconds=time.monotonic()-started)
         for j,C in pieces():
             nodes=times(j)
             A=[M.apply(u[i]) for i in indices(j)]
-            marker=0
-            for ts,W in weights(2*(len(nodes)-1),cfg["parts"]):
-                def body(t):return curve(C,t)+sum(a*q for a,q in zip(cardinals(nodes,t),A))
-                v=stats((body(t) for t in ts),ts,W,M,j==0 and not marker)
-                marker+=1
-                r=v if marker==1 else np.maximum(r,v).tolist()
+            n=len(A)-1
+            for i,(ts,W) in enumerate(weights(2 if j<43 else 6,n)):
+                def body(t):
+                    h=t*n-i
+                    return curve(C,t)+(1.-h)*A[i]+h*A[i+1]
+                v=stats((body(t) for t in ts),ts,W,M,j==0 and i==0)
+                r=v if i==0 else np.maximum(r,v).tolist()
             log("RENEWED",stage=stage,j=j,values=r,seconds=time.monotonic()-started,memory=memory())
         x=u
 if __name__=="__main__":main()
