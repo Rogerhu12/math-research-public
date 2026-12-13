@@ -334,3 +334,15 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-13 03:06:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [D 固定内壁、两整肩环与四根外凹斜顶动臂](results/R940-a-rigid-inner-wall-two-fixed-shoulders-and-four-full-bending-arms-with-common-distances-through-a-large-torus-opening.md) 联合实管1.001、初径<9.966、标>3.014；内区与任同轴两臂全时共距离，短弦余外腰对动臂，续补八盘。
 
 - 2026-12-13 03:19:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [D 全部硬片每对材点全时共弦长窗](results/R940-common-whole-motion-chord-intervals-on-all-the-prescribed-pieces-of-the-bending-arm-torus.md) 外腰对四臂155438盒，r=1.001，极限活跃平方余>10⁻¹²，可取充分小正磨宽；续切向及八盘。
+
+- 2026-12-13 01:48:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿真中面十一层](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#the-eleventh-coupled-correction-moves-the-active-mirror-foot-out-of-the-waist-layer) 新脚十层≥1.35840 ppm。十一层171万脚1.01896–1.02652 ppm，管焦.99601，9及36在v=.330612紧。续十二层和接时。 修改 .github/workflows/arclength-oval-direct-physical-positions.yml 衔接十、十一层真实位形和十二层加密。
+
+- 2026-12-13 01:57:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[真中面十一层171万脚1.01896–1.02652](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#the-eleventh-coupled-correction-moves-the-active-mirror-foot-out-of-the-waist-layer) 十层1.369全域70靶10焦未决；转10081角逐足找峰和十二层联动。 修改 .github/workflows/arclength-oval-direct-physical-positions.yml 恢复真档并为十、十一层定点球算。
+
+- 2026-12-13 02:11:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 [十层9及36真下界](results/R940-the-tenth-moving-five-positions-need-more-than-1-29500537-ppm-even-on-one-directional-test.md) 原标任靶>1.29500537 ppm。十一层171万脚1.01896–1.02652，续10081角、径结直接取端及十二层。 另支径结断言停在取值，改 .github/workflows/arclength-oval-direct-physical-positions.yml 以原端点重算。
+
+- 2026-12-13 02:35:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十一层在新增角结点漏峰](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#the-280-sector-knots-expose-a-missed-ray-in-the-eleven-level-result) .111827、846/5040脚9与36下估1.480952 ppm，9号焦.999591超搜索护栏，十二层零步停。保终检改罚再动三实位。
+
+- 2026-12-13 03:02:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 [十、十一层角隙真下界](results/R940-off-grid-tests-on-the-tenth-and-eleventh-moving-middle-positions.md) 36对9在1688、1689/10080两脚，任意度量>1.66960905、1.54862649 ppm。补角隙和焦峰后续动实位。 改 .github/workflows/arclength-oval-direct-physical-positions.yml 加宽角扫与单脚定向验证。
+
+- 2026-12-13 00:19:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿固定中物十一层](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#new-feet-outside-the-old-test-tables-and-an-eleventh-physical-solve) 扩至256万脚，原十层漏点>1.75741，续改至1.40484–1.49229 ppm。17姿动靶六层漏焦1.000557，须修物。 修改 .github/workflows/arclength-oval-direct-physical-positions.yml 以在各自真实母档上重建四分点、三镜约束和局部门。

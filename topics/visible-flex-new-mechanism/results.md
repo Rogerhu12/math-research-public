@@ -358,3 +358,7 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 已证明 [D 固定内壁、两整肩环与四根外凹斜顶动臂](results/R940-a-rigid-inner-wall-two-fixed-shoulders-and-four-full-bending-arms-with-common-distances-through-a-large-torus-opening.md) 联合实管1.001、初径<9.966、标>3.014；内区与任同轴两臂全时共距离，短弦余外腰对动臂，续补八盘。
 
 - 已证明 [D 全部硬片每对材点全时共弦长窗](results/R940-common-whole-motion-chord-intervals-on-all-the-prescribed-pieces-of-the-bending-arm-torus.md) 外腰对四臂155438盒，r=1.001，极限活跃平方余>10⁻¹²，可取充分小正磨宽；续切向及八盘。
+
+- R940 已证明 [十层9及36真下界](results/R940-the-tenth-moving-five-positions-need-more-than-1-29500537-ppm-even-on-one-directional-test.md) 原标任靶>1.29500537 ppm。十一层171万脚1.01896–1.02652，续10081角、径结直接取端及十二层。
+
+- R940 已证明 [十、十一层角隙真下界](results/R940-off-grid-tests-on-the-tenth-and-eleventh-moving-middle-positions.md) 36对9在1688、1689/10080两脚，任意度量>1.66960905、1.54862649 ppm。补角隙和焦峰后续动实位。

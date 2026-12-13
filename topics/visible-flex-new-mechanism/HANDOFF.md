@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：e2716302d5cd7a65f7c2de5db8d55d2ea5ed0ba4。
+最近已读公开根与本题 README 的提交：47b38dc8ebb3d6fd4f59bb00a368eb586a4a9c85。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -10,7 +10,7 @@
 
 [重造两实姿后五姿全域2.418](results/R940-below-every-static-center-of-the-eighth-positions-by-moving-the-two-physical-blocks-at-five-times.md) 4714098叶过，五姿均靶严低于原八层任何靶2.42942802，管≥.298654。改靶另线，仍欠整时。
 
-[五姿真中面十层联动](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#releasing-the-middle-embedding-at-the-tenth-adaptive-correction) 131万脚1.29500–1.29616 ppm，管焦.99661，两时下估取9及36。续近腰与时隙。
+[十、十一层角隙真下界](results/R940-off-grid-tests-on-the-tenth-and-eleventh-moving-middle-positions.md) 36对9在1688、1689/10080两脚，任意度量>1.66960905、1.54862649 ppm。补角隙和焦峰后续动实位。
 
 [17姿角结修焦](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#angular-knots-and-the-physical-seventh-correction-for-seventeen-positions) 七层57.5万变量，漏焦1.000557→.996146，抽样50.5126–50.5171 ppm。五姿旧十层1.649有34未过盒。
 
@@ -24,7 +24,7 @@
 
 [八层同靶四路实续步](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#four-attempts-to-continue-the-five-position-metric-at-a-prescribed-waist-speed) 硬腰差一阶和二三阶校正，4–16小步仅付所需腰差.207%–.930%，焦逼.99758。需联动离散姿。
 
-[七网与首短三次体积](results/R940-the-first-short-cubic-has-a-positive-volume-slope-and-seven-synchronized-meshes.md) 以s=72(1−t)≤.032887，体积增量>.07877518s，材差>.3000000059D₀，嵌入时无标>.0011217sD₀。中面无标>.0149872958D₀。
+[五姿固定中物十一层](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#new-feet-outside-the-old-test-tables-and-an-eleventh-physical-solve) 扩至256万脚，原十层漏点>1.75741，续改至1.40484–1.49229 ppm。17姿动靶六层漏焦1.000557，须修物。
 
 [17姿真实面积](results/R940-complete-area-integrals-for-the-seventeen-physical-maps-after-the-coupled-area-solve.md) 全积分相对中面差<.02022 ppm，最坏为4及反相，标量等面积校正代价<.020221 ppm。待同物谱和全时。
 
