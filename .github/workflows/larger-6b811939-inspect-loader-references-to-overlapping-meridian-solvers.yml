@@ -1,0 +1,104 @@
+name: Check direct program dependencies of the duplicate meridian routines
+on:
+  push:
+    branches: [larger-6b811939-physical-1049]
+    paths: ['.github/workflows/larger-6b811939-inspect-loader-references-to-overlapping-meridian-solvers.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  spherical:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0]
+      max-parallel: 2
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      WORD: '0'
+      SECTION: ${{ matrix.part }}
+      PART: waist
+      ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
+      LAST_READ: 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Partial pull, compare all three rules, and restore exact source
+        shell: bash
+        run: |
+          set -euo pipefail
+          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+          GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf '%s' "x-access-token:$GH_TOKEN" | base64 -w0)"
+          export GIT_CONFIG_VALUE_0
+          git clone --quiet --depth=32 --filter=blob:none --sparse --no-checkout "https://github.com/$GITHUB_REPOSITORY.git" source
+          python - <<'PY'
+          import hashlib,json,os,pathlib,subprocess
+          from base64 import b64decode
+          from urllib.request import Request,urlopen
+          def fetch(oid):
+              req=Request("https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/git/blobs/"+oid,
+                          headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              with urlopen(req,timeout=60) as f: obj=json.load(f)
+              assert 0<obj["size"]<100000,(oid,obj["size"])
+              raw=b64decode(obj["content"])
+              assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==oid
+              return raw
+          rules={"README.md":"6ca87415936647a893e6ea85735f96498077e27f","topics/visible-flex-larger-amplitude/README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          rules["README.md"]="aaab1fabd751117ca136844e2163e6442ee15917"
+          pathlib.Path("rules.json").write_text(json.dumps(rules))
+          pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
+          PY
+          python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
+          import json
+          for path in json.load(open("rules.json")): print("/"+path)
+          PY
+          git -C source checkout --quiet main
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin "$(cat old-read)"
+          cat > read_rules.py <<'PY'
+          import datetime,json,pathlib,subprocess
+          def git(*a): return subprocess.check_output(["git","-C","source",*a],text=True).strip()
+          old=pathlib.Path("old-read").read_text().strip()
+          git("pull","--quiet","--rebase","origin","main")
+          new=git("rev-parse","HEAD")
+          rules=json.load(open("rules.json"))
+          for path,expected in rules.items():
+              actual=git("rev-parse",new+":"+path)
+              diff=git("diff",old,new,"--",path)
+              if diff: print(diff,flush=True)
+              assert actual==git("rev-parse",old+":"+path) and actual.startswith(expected),(path,actual,expected)
+          print("native-read",datetime.datetime.now(datetime.UTC).isoformat(),new,"three-rule-comparison",flush=True)
+          pathlib.Path("old-read").write_text(new+"\n")
+          PY
+          python read_rules.py
+          python - <<'PY'
+          import json,os,re,subprocess,urllib.request
+          folder='topics/visible-flex-larger-amplitude'
+          def git(*a):return subprocess.check_output(['git','-C','source',*a],text=True).strip()
+          rev=git('rev-parse','HEAD')
+          tree=git('rev-parse',rev+':'+folder)
+          import collections,hashlib,pathlib
+          names=["consistent_prefix_rotating_inverse","protected_anchor_rotating_inverse","reserved_rotating_lip_inverse","safe_moment_rotating_inverse","consistent_prefix_true_section_metrics","mixed_type_lip_facts","protected_anchor_lip_system","reserved_mixed_type_lip_system","safe_moment_mixed_type_system","consistent_prefix_mixed_type_system","mixed_type_lip_inverse"]
+          rows=git("ls-tree","-r","--name-only","HEAD","--",folder+"/scripts/",folder+"/computations/",".github/workflows/").splitlines()
+          paths=[s for s in rows if (s.endswith(('.py','.sh','.js','.mjs')) or s.startswith('.github/workflows/') and s.endswith(('.yaml','.yml')) and re.search(r'large|dwell|annul|anchor|prefix|waist',s))]
+          print("REFERENCE_COUNT",len(paths),flush=True)
+          assert 0<len(paths)<15000
+          counts=collections.Counter()
+          for l in range(0,len(paths),1000):
+              files=paths[l:l+1000]
+              subprocess.run(['git','-C','source','checkout','--ignore-skip-worktree-bits','HEAD','--',*files],check=True)
+              for f in files:
+                  body=(pathlib.Path("source")/f).read_text(errors='replace')
+                  for name in names:
+                      if name not in body:continue
+                      counts[name]+=1
+                      lines=[i.strip() for i in body.splitlines() if name in i]
+                      mode="standalone" if any(re.search(r"\.py|sha256|manifest|sys\.modules|spec_from_file|exec\(|runpy\.|compile\(",i) for i in lines) else "module"
+                      print("REFERENCE_SITE",name,mode,f.rsplit("/",1)[1],len(lines),flush=True)
+          print('DIRECT_DEPENDENCIES',dict(counts),flush=True)
+          PY
