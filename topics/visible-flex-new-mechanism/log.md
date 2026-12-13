@@ -446,3 +446,5 @@
 - 2026-12-13 12:49 UTC 全局路线 [有限型平圆缝的真实两号轴锁定](results/R940-a-finite-order-planar-circular-seam-preserves-its-rotation-axis-on-both-curvature-signs.md)。正K以整数径升维、强唯一延拓及轴对称调和吹起排有限正则余项，负K用有阻尼的整圈能量。若K初生阶为2m−3且材图C^{m+4}，两边允许号均留原真轴；换轴须离开这些条件。
 
 - 2026-12-13 12:50:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 [鞍腰真光程斜率](results/R940-a-nonzero-optical-derivative-on-the-actual-alternating-height-spheres.md) 实解混合腰射击的双程光学变分=2eC+o(e)，−.084678<C<−.084677，可用光程代腰幅。续消强迫及验证全相位。
+
+- 2026-12-13 12:51 UTC 全局路线 [无限平圆缝仍排固定材料角带宽](results/R940-an-infinitely-flat-round-port-still-cannot-change-axis-at-any-fixed-material-angular-bandwidth.md)。高度最高模的二倍频自乘给标量微分不等式，C¹,¹ 真解有界角阶时全圈锁轴，任K号与无限阶出生均容许。
