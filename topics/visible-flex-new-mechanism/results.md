@@ -458,3 +458,5 @@
 - R940 已证明 [压力分叉九倍隙](results/R940-a-common-frame-a-factor-nine-slope-gap-and-no-tangential-splitting-at-a-pressure-junction.md) 无载汇点各臂共一主框，象限内异臂斜率比≥9，五阶排同切线分叉；两号均占>1/10时至多四臂。
 
 - [平腰整πR/2法领与短U四自由盘的真实面积费](results/R940-a-full-quarter-turn-normal-collar-and-the-complex-boundary-area-price-on-the-short-U.md)。两个姿态的水平复混合边积分与完整法领的半Pr可相加，半球取等；共同靶1ppm仍加>.495Pr。对短入弯真U，四盘总初面积严格须>86.5（精确）或>86.2（1ppm），仅加密原横带仍留下定长横截。
+
+- R940 已证明 [两号压逐点维数一](results/R940-the-two-sided-pressure-has-pointwise-dimension-exactly-one.md) 局部两号比有界即μ几乎处处 logμ(Bᵣ)/log r→1；每档精度密度一尺度仅两线。余证可求长与实际传递。
