@@ -38,10 +38,6 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 
 ## 新增数学结论
 
-### R3244：Almost every ordinary study prime has a short inert reduction with many actual Kummer values in every large set of first directions
-
-强射线相对密度一的研究素数各有 $p^{19/10}<q\ll p^{25/13}$ 的惰约化素数，同一 $q$ 上各大方向集均有大量真 Kummer 值。[完整证明](results/R3244-almost-every-ordinary-study-prime-has-a-short-inert-reduction-with-many-actual-kummer-values-in-every-large-set-of-first-directions.md)。
-
 ### R3245：The first denominator of the actual period primitive is quadratic at inert primes
 
 惯性处原周期原函数直到 $M=p(p+1)$ 前所有系数都整，第 $M$ 项赋值恰为 $-1$。在固定代数曲线上以真 theta 的平方指标证 Cartier 输出归一后为 $p$ 次幂。第二周期与 Hasse 多项式之比为 $p$ 次幂的范围恰覆盖所有所需共振项。[完整证明](results/R3245-the-first-denominator-of-the-actual-period-primitive-is-quadratic-at-inert-primes.md)。
@@ -49,3 +45,7 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 ### R3246：One native global Heegner generator and one native central unit on fixed quadratic twists of the same positive Steinberg lifts
 
 对同一全正升层新形式，两个固定二次扭分别取得原生的全局本原 Heegner 点和单位中心模符号。用 Jacobian 内共同挠点和对偶作比较，含第一深度。[完整证明](results/R3246-one-native-global-heegner-generator-and-one-native-central-unit-on-fixed-quadratic-twists-of-the-same-positive-steinberg-lifts.md)。
+
+### R3247：Global integer multiplication maps of polylogarithmic size and the exact Wieferich correction to the original ordinary difference equation
+
+两个整数乘法同源给出原普通差分方程，整可解性精确由真实 Wieferich 深度所定的 $T\omega_r(T)$ 整除判定。[完整证明](results/R3247-global-integer-multiplication-maps-of-polylogarithmic-size-and-the-exact-wieferich-correction-to-the-original-ordinary-difference-equation.md)。
