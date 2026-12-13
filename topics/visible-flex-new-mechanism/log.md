@@ -388,3 +388,5 @@
 - 2026-12-13 17:06:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 已证明 [固定厚球十阶](results/R940-a-tenth-order-real-amplitude-isometric-jet-on-one-smooth-closed-sphere-with-reach-above-0-70.md) 九阶三维区间真零，D<5.245、管>.70、C在3.82与3.83间，定靶误O(e¹¹)。续实际位置与十一阶。
 
 - 2026-12-13 UTC · Global route. Finite endpoint rigid motions force flat switches and a whole signed covering of the normal sphere by each nonplanar improperly placed piece. The tube permits at most seventeen on the initial sphere. [Proof](results/R940-every-genuinely-improper-piece-in-a-finite-rigid-endpoint-description-covers-the-normal-sphere-by-saddles.md).
+
+- 2026-12-13 17:09:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [可动横柱真填四近盘](results/R940-four-whole-side-disks-filled-at-one-metric-by-a-moving-transverse-cylinder-and-four-controlled-flat-strips.md) 两新环角和足距真变，平展带六轴复位，连通平面积>87.60，保大双钟、双宏管三积分与M−O。经口与g换新，余四远盘。
