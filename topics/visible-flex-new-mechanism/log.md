@@ -386,3 +386,5 @@
 - 2026-12-13 11:56:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [越迁移缝的22面积](results/R940-more-than-22-units-of-one-negative-metric-including-the-moving-change-of-seam.md) 过零移至共直静鞍，活动纬宽.10四墙至1.97共负g，除两短口恒−μ²，低纬与中筒全双法价过。续高墙长距、四盘。
 
 - 2026-12-13 11:56:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[首四段联修](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 六层首四段36等分重扫峰<108 ppm，两段焦1.021604与1.002997仍越，位置v=.025与.0222。续释边界共修。
+
+- 2026-12-13 11:58:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 [极方向与主率比全频分离](results/R940-pole-direction-and-eigenvalue-ratio-separate-at-the-first-fractional-order-of-the-singular-stresses.md) Z⁻² 奇应力正高频首项零，r^{−2/3} 阶用单号尾差给 μᵐ/poly(m) 下界；同一真闭球一静态径项同时控四行整复带，角移与极方向均值零。续变动逆。
