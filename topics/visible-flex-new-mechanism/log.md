@@ -210,3 +210,5 @@
 - 2026-12-13 08:31:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 [三姿逐点旋转弧](results/R940-even-a-single-intermediate-frame-exactly-on-the-pointwise-short-rotation-arc-is-rigid.md) 无时间正则假设，中标架逐点取短弧严格内点即全刚。共轴异姿需三种二阶碰合。续放转轴的实位插值。 旋转初猜允许梯度投影改轴，与两极三喷一起求。
 
 - 2026-12-13 08:33:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [变高罩母线](results/R940-flat-face-propagation-and-the-cost-of-cutting-both-rulings-on-a-variable-height-inward-arm.md) 正宽平墙传到肩脚后，u=2.30..3.44 的πb肩横测地任坡度均不足；非单次ppm排除。续改竖墙或截面。
+
+* Completed the all-latitude directed curvature transfer on the actual screw and applied it to a two-level boundary construction on the three-pole handle. Verified the complete 4π cover a second time and isolated the finite pitch exceptions to the saddle requirement on smooth winding seams.

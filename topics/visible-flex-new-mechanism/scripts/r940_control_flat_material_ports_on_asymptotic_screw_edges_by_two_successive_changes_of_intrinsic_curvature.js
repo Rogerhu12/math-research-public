@@ -4,7 +4,7 @@ const {localTongueFrame}=require('./r940_attach_a_positive_width_material_arm_wi
 const {deflatedCenterJet}=require('./r940_certify_two_disjoint_complete_material_meridians_and_two_compression_disks_on_the_same_rolling_screw.js');
 
 // Angles are in half degrees, latitudes in hundredths of pi, and stage factors in thousandths.
-function verifyPorts(cases,maxDepth=16){
+function verifyPorts(cases,maxDepth=16,sharpen=false){
   const {base,cfg}=certifiedBase();
   const {Q,I,pi,zero,one,add,sub,div,mul,sq,scale,neg,root,trig}=base.g;
   const abs=v=>[Math.max(0,v[0],-v[1]),Math.max(-v[0],v[1])];
@@ -57,6 +57,11 @@ function verifyPorts(cases,maxDepth=16){
           const discriminant=sub(sq(trace),scale(k1,4)); 
           middle=scale(add(abs(trace),root([Math.max(0,discriminant[0]),discriminant[1]])),.5)[1];
           flat=Math.min(abs(sub(trace,div(k1,a2)))[1],div(add(sq(qr),sq(lr)),abs(a2))[1]);
+          if(sharpen){
+            // The update is rank one. On a semidefinite intermediate form, a Rayleigh quotient of S_1^2 against |S_1| cannot exceed its norm.
+            middle=Math.min(middle,add(I(wall),abs(dq))[1]);
+            if(k1[0]>=0)flat=Math.min(flat,middle);
+          }
         }
       }
       if(trn>.001&&middle<1.13&&flat<1.13){

@@ -298,3 +298,5 @@
 - R940 已证明 [三姿逐点旋转弧](results/R940-even-a-single-intermediate-frame-exactly-on-the-pointwise-short-rotation-arc-is-rigid.md) 无时间正则假设，中标架逐点取短弧严格内点即全刚。共轴异姿需三种二阶碰合。续放转轴的实位插值。
 
 - 已证明 [变高罩母线](results/R940-flat-face-propagation-and-the-cost-of-cutting-both-rulings-on-a-variable-height-inward-arm.md) 正宽平墙传到肩脚后，u=2.30..3.44 的πb肩横测地任坡度均不足；非单次ppm排除。续改竖墙或截面。
+
+* [Flat collars cover all but arbitrarily short parts of the free screw banks](results/R940-flat-intrinsic-collars-cover-all-but-an-arbitrarily-short-part-of-the-free-screw-banks.md).
