@@ -502,3 +502,5 @@
 - 2026-12-13 13:29:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 [正腰整负环线性解](results/R940-a-full-negative-belt-between-two-independent-positive-ends.md) 两抛物口各接正带，每频含两相位，异侧系数无需小，均值和半盘边界指标零。续材料角和实球。
 
 - 2026-12-13 13:31:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整负环单一移位](results/R940-a-single-shift-and-a-single-optical-row-between-two-simple-turns.md) 两相位算术移位相同，旋转参考V=−Schwarzian/2；两抛物口只需一光程均值。续正腰闭合。
+
+- 2026-12-13 13:32:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[换侧腰离腰续算](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 标纬从.199移至.413；比.29915处距等纬.07723，柱投影与焦检亦失。续正腰。
