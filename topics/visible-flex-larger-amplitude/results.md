@@ -41,3 +41,5 @@
 - [R3212](results/R3212-implicit-geometry-full-polar-motion.md) R2151 的十四姿平均隐式法图全程 reach>.330655、整域 <221 ppb，两个背景均成立。十五段两张独立检查网的控制价均 <1.459017 ppb。
 
 - [R3290](results/R3290-open-double-patches-and-single-lines.md) R3274 另一判据允许双接触有内点。分区支撑下每号全投影仅一线、线方向模 o(√h) 且双线正交即足。
+
+- [R3192](results/R3192-projected-active-band.md) 原面十四步两方案全时整面 <119.656 ppb，持出峰未降。
