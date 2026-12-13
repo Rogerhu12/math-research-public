@@ -37,10 +37,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3183：One absolute valuation on any wild label recovers the original unary degree up to the first cyclotomic threshold
-
-任一至少二层野标签的原普通对数和，一次绝对赋值读出 $\min(\lambda_p,p-1)$。其最小值等价于原一元导数为单位。[完整证明](results/R3183-one-absolute-valuation-on-any-wild-label-recovers-the-original-unary-degree-up-to-the-first-cyclotomic-threshold.md)。
-
 ### R3184：A Mahler measure removes the ordinary inverse's accumulating local poles and gives an exact complex natural boundary
 
 稀疏 Mahler 矩保留原普通竖直四阶判据，并使端点附近各素数的无极半径损失可求和。相应有理系数特化以复单位圆为自然边界。[完整证明](results/R3184-a-mahler-measure-removes-the-ordinary-inverses-accumulating-local-poles-and-gives-an-exact-complex-natural-boundary.md)。
+
+### R3185：Independent point evaluations over the bounded parameter field and survival of the central order under arbitrary polynomial combinations
+
+固定有理非扭点的不同素数倍，每点任取一个逆深度和一个参数导数。所得函数在有界幂级数分式域上代数独立，任意非恒定多项式的最高极系数仍按显式斜率读取原中心阶。一般有界系数对相对比例趋一的本原根成立，有限扩域内系数给逐根精确式。[完整证明](results/R3185-independent-point-evaluations-over-the-bounded-parameter-field-and-survival-of-the-central-order-under-arbitrary-polynomial-combinations.md)。
