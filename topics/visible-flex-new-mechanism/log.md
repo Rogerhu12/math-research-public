@@ -300,3 +300,5 @@
 - 2026-12-13 22:09:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[正权310段](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 冻结中球首轮采样控制94.992 ppm、焦<.99852。四轮站峰92.566，首段内部106.467，续分裂过峰实段。
 
 - 2026-12-13 22:12:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 [冻结电影的有理有限图](results/R940-one-finite-rational-graph-per-scale-for-the-whole-frozen-time-problem.md) 单个固定H，任意细图有两条达标链 ⇔ 厚等距分量达标 ⇔ 固定g全时误趋零（宏量容消失损）。有理分片提升，整边误O(n⁻²)。缺实达标链。
+
+- 2026-12-13. [同轴两极与大幅动腰已有一张光滑球靶，同时实现所有双端续测地内距上限](results/R940-the-two-co-rotating-returns-admit-one-smooth-spherical-distance-satisfying-every-two-ended-tangent-extension.md)。真实闭球全时短嵌，硬标签包括整腰、穿过两肩的窄转区及两个半径 .018 极盘，三组两足在同一靶内各有相应的短路。72,177 个区间节点封住混合肩价；余两盘的双向谱和靶曲率仍待。

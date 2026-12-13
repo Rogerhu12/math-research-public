@@ -53,13 +53,15 @@ function overhang(chi,A) {
   const aa=scalar(Math.max(0,Math.min(A,chi.ch[0])));
   return Math.max(0,sub(sub(chi.s,sin(aa)),mul(chi.c,sub(chi.ch,aa)))[1]);
 }
-function check(box) {
+function check(box,corridor) {
   const [th,l,v,zq]=box,c=cos(th),s=sin(th),cv=cos(v),sv=sin(v);
   const delta=scale(shoulder,sub(scalar(1),cv)), pp=sub(scalar(a),delta);
   const Z=sub(add(scalar(halfHeight),scale(shoulder,sv)),zq);
   const hx=add(sub(pp,scale(a,c)),mul(l,s)), hy=add(scale(a,s),mul(l,c));
   const d=hyp(hyp(hx,hy),Z);
-  const totalM=hyp(hyp(add(scale(a,th),l),delta),Z);
+  const along=add(scale(a,th),l);
+  const totalM=corridor ? hyp(along,sub(add(scalar(halfHeight),scale(shoulder,v)),zq))
+                        : hyp(hyp(along,delta),Z);
   const na=abs(add(mul(cv,hx),mul(sv,Z))), nb=sub(scalar(a),mul(pp,c));
   const sa=Math.max(0,Math.min(1,na[0]/d[1]-pad));
   const sb=Math.max(0,Math.min(1,nb[0]/d[1]-pad));
@@ -80,11 +82,11 @@ function check(box) {
   }
   return 0;
 }
-function verify() {
+function verify(corridor=false) {
   let stack=[[[0,3.38],[0,2.051],[0,1.571],[-.0251,.0251]]];
   let visits=0,escapes=0,prices=0;
   while(stack.length) {
-    const box=stack.pop(),mode=check(box);visits++;
+    const box=stack.pop(),mode=check(box,corridor);visits++;
     if(mode===1){escapes++;continue}
     if(mode===2){prices++;continue}
     const weights=[.65,1,.55,1];
@@ -125,5 +127,5 @@ function design() {
   return {length,shift,window:sub(big,shift),first,last,halfGain:scale(.5,sub(last,first)),
           diameter:add(scalar(.6406),hyp(scalar(L+a+b-.640),scalar(1.10)))};
 }
-if (typeof require!=='undefined'&&require.main===module) console.log(JSON.stringify({design:design(),all:verify()}));
+if (typeof require!=='undefined'&&require.main===module) console.log(JSON.stringify({design:design(),all:verify(process.argv.includes('--corridor'))}));
 if (typeof module!=='undefined')module.exports={design,verify};
