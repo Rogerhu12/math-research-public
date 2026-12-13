@@ -47,7 +47,8 @@ function checker(F=384,subdivision=8,spans=16){
   }
   return scale(positive?[bestLo,bestHi]:[-bestHi,-bestLo],1/S);
  }
- function run(lo,hi,den,initial=false,wide=true,bare=false){
+ function run(lo,hi,den,initial=false,wide=true,bare=false,selection=null,effort=1){
+  const wanted=(i,side)=>!selection||selection.has(2*i+side);
   const c=j=>Q(-245*24*den+1802*j,24000*den),t=relativeTongueTable(b,cfg,c(lo)[0],c(hi)[1],F,subdivision,88,192),{p,dH}=polygon(lo,hi,den);
   const N=t.anchor.N,T=t.anchor.T,np=t.anchor.Np,V=unit(T.map((x,i)=>sub(x,mul(Rold,np[i])))),U=cross(V,N),
    E=V.map((x,i)=>add(mul(cs,x),mul(sn,U[i]))),e=U.map((x,i)=>sub(mul(cs,x),mul(sn,V[i]))),center=t.anchor.v[0].map((x,i)=>sub(x,mul(a,N[i])));
@@ -61,7 +62,9 @@ function checker(F=384,subdivision=8,spans=16){
   function accurateCenters(orientation,quarter){
    const w0=88*F/192,dx=scale(t.dt,orientation/quarter),anchor=t.anchor,af=localTongueFrame(base,cfg,t.H,scale(t.dt,w0)),limit=Q(100,92);
    let U=zero,Z=zero;
-   for(let k=0;k<Math.min(F/2,Math.ceil(F*.20));k++){
+   let last=Math.min(F/2,Math.ceil(F*.20))-1;
+   while(last>=0){const i=(w0+(orientation>0?last:-1-last)+F)%F;if(wanted(i,0)||wanted(i,1))break;last--;}
+   for(let k=0;k<=last;k++){
     const i=(w0+(orientation>0?k:-1-k)+F)%F;
     const edges=[scale(t.dt,i)[0],scale(t.dt,i+1)[1]],whole=base.analytic.evaluate(edges),rk=root(whole.K),gap=sub(sq(whole.j),t.H.h2);
     const gammaBound=add(div(I(maxAbs(whole.Kp)),scale(rk,2)),mul(whole.K,limit));
@@ -71,7 +74,7 @@ function checker(F=384,subdivision=8,spans=16){
      const gamma=add(f.zp,mul(t.H.h,f.up));
      const du=scale(mul(sq(dx),azimuthBound),.25)[1],dz=scale(mul(sq(dx),gammaBound),.25)[1];
      U=add(U,add(mul(dx,f.up),[-du,du]));Z=add(Z,add(mul(dx,gamma),[-dz,dz]));
-     if(q+1===quarter/2){
+     if(q+1===quarter/2&&(wanted(i,0)||wanted(i,1))){
       const mid=localTongueFrame(base,cfg,t.H,scale(t.dt,i+.5)),dl=sub(mid.L,af.L),phi=mul(t.H.om,add(U,dl)),co=trig(phi,true),si=trig(phi,false),
        rad=add(sub(mid.r,af.r),scale(mul(mid.r,sq(trig(scale(phi,.5),false))),-2)),
        dp=[rad,mul(mid.r,si),add(Z,mul(t.H.h,dl))],
@@ -83,10 +86,10 @@ function checker(F=384,subdivision=8,spans=16){
     }
    }
   }
-  if(bare&&!initial)for(const side of [-1,1])accurateCenters(side,4);
+  if(bare&&!initial&&effort)for(const side of [-1,1])accurateCenters(side,4);
   const nprime=new Map();
   function derivativeNormal(i){
-   if(!nprime.has(i)){const f=t.world[i],wi=[scale(t.dt,i)[0],scale(t.dt,i+1)[1]],dj=deflatedCenterJet(base,wi,t.H,f.phase,1);
+   if(!nprime.has(i)){const f=t.world[i],wi=[scale(t.dt,i)[0],scale(t.dt,i+1)[1]],dj=effort&&deflatedCenterJet(base,wi,t.H,f.phase,1);
     const m=dj?f.Np.map((x,j)=>[Math.max(x[0],dj.firstNormal[j][0]),Math.min(x[1],dj.firstNormal[j][1])]):f.Np;
     if(m.some(a=>a[0]>a[1]))throw Error('disjoint center derivative');nprime.set(i,m);}
    return nprime.get(i);
@@ -95,7 +98,9 @@ function checker(F=384,subdivision=8,spans=16){
   function advance(sign,side){
    const j=88*F/192,lambda=scale(R,sign),b0=add(a,lambda);
    const slices=[]; let sumE=zero,sumX=zero,sumM=[zero,zero,zero],sumY=zero;
-   for(let k=0;k<Math.ceil(F*.09);k++){
+   let last=Math.ceil(F*.09)-1;
+   while(last>=0&&!wanted((j+(side>0?last:-1-last)+F)%F,Number(sign>0)))last--;
+   for(let k=0;k<=last;k++){
     const i=(j+(side>0?k:-1-k)+F)%F,f=t.world[i];
     const m=derivativeNormal(i),v=f.T.map((x,k)=>add(x,mul(lambda,m[k]))),mstep=sumM.map((x,k)=>mul(t.dt,m[k])),qstep=mul(t.dt,dot(v,E)),xstep=mul(t.dt,dot(v,e));
     slices.push({T:f.T,M:m});const K=dot(v,m),err=dot(v,sumM);
@@ -103,12 +108,12 @@ function checker(F=384,subdivision=8,spans=16){
     // The normal displacement -double integral has the same sign for either orientation.
     const derivative=add(err,mul(mul(t.dt,[0,1]),K));
     const minWidth=scale(t.dt,k),maxWidth=scale(t.dt,k+1),u=[minWidth[0],maxWidth[1]],u2=sq(u);
-    if(k===0){
+    if(k===0&&wanted(i,Number(sign>0))){
      const x=scale(mul([0,t.dt[1]],dot(e,v)),side),yb=add(b0,scale(mul(sq([0,t.dt[1]]),K),-.5));
      const dm=dot(f.T,m),c=sub(sub(sub(f.T.map(sq).reduce(add),mul(sq(R),m.map(sq).reduce(add))),sq(dot(e,v))),mul(R,sub(I(dm[1]),I(dm[0]))));
      if(c[0]>0&&((sign>0&&yb[0]>sub(a,R)[1])||(sign<0&&yb[0]>0&&x[0]>=-flat[0]&&x[1]<=flat[1])))near.set(i+':'+(sign>0?1:0),c[0]);
     }
-    if(k>=1){
+    if(k>=1&&wanted(i,Number(sign>0))){
      // Numerators divided by u are stabilised by intersecting the current last partial step with [0,dt].
      const frac=mul(t.dt,[0,1]),Eav=div(add(sumE,mul(frac,dot(v,E))),u),Xav=scale(div(add(sumX,mul(frac,dot(v,e))),u),side),
       Y=scale(div(add(sumY,mul(frac,derivative)),u2),-1);
@@ -147,7 +152,7 @@ function checker(F=384,subdivision=8,spans=16){
     sumE=add(sumE,qstep);sumX=add(sumX,xstep);sumM=sumM.map((v,k)=>add(v,mstep[k]));
    }
   }
-  if(bare&&!initial)for(const sign of [-1,1])for(const side of [-1,1])advance(sign,side);
+  if(bare&&!initial&&effort)for(const sign of [-1,1])for(const side of [-1,1])advance(sign,side);
   function support(n){
     const [a,b,t]=indices;
     function val(i){let hi=-Infinity;for(const v of vert[i])hi=Math.max(hi,dot(v,n)[1]);return I(hi);}
@@ -168,7 +173,7 @@ function checker(F=384,subdivision=8,spans=16){
    return lower;
   }
   const bins=[];
-  if(bare)for(let j=0;j<96;j++){
+  if(bare&&effort)for(let j=0;j<96;j++){
    const a=mul(pi,[Q(j,48)[0],Q(j+1,48)[1]]),n=[trig(a,true),trig(a,false)];
    const av=n.map(mid);let ix=p[0],best=-Infinity;for(const v of p){const x=v[0]*av[0]+v[1]*av[1];if(x>best){best=x;ix=v;}}
    bins.push({n,k:ix.map(v=>I(v/S))});
@@ -194,7 +199,7 @@ function checker(F=384,subdivision=8,spans=16){
     const lower=(!range&&side&&low<=2*R[1])?Math.max(low,distanceWitness(q,p,rad)):low;least[side]=Math.min(least[side],lower);
     if(lower<=2*R[1]){
      let stationary=true;
-     if(derivative){stationary=false;
+     if(derivative&&bins.length){stationary=false;
       for(const {n,k} of bins){
        const ub=add(dH,dot(n,q.slice(0,2).map((v,j)=>sub(v,k[j]))));
        if(ub[1]<sd[0])continue;
@@ -209,7 +214,7 @@ function checker(F=384,subdivision=8,spans=16){
   }
   if(wide)for(let k=0;k<spans;k++){const range=mul(Q(805,1000),[Q(k,spans)[0],Q(k+1,spans)[1]]);
    for(let i=311*F/384;i<348*F/384;i++)for(let side=0;side<=(initial?0:1);side++)look(i,side,k,range);}
-  if(bare)for(let i=0;i<F;i++)for(let side=0;side<=(initial?0:1);side++)look(i,side,-1,null);
+  if(bare)for(let i=0;i<F;i++)for(let side=0;side<=(initial?0:1);side++)if(wanted(i,side))look(i,side,-1,null);
   return{lo,hi,den,initial,visited,minimum:least,diameter,bad:bad.length,example:bad,observe};
  }
  return{run};

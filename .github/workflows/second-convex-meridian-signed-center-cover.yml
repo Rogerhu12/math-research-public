@@ -1,0 +1,47 @@
+name: Cover the second complete convex meridian over the true screw pitch clock
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261213-second-convex-meridian-whole-clock.json'
+permissions:
+  contents: read
+jobs:
+  cover:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 320
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_attach_a_positive_width_material_arm_with_six_terminal_rigid_motion_controls_to_the_revised_screw.js
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_a_separately_bendable_return_sheet_inside_the_exterior_channel_of_the_revised_screw.js
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_circular_material_return_and_its_compression_disk_on_the_revised_screw.js
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_two_disjoint_complete_material_meridians_and_two_compression_disks_on_the_same_rolling_screw.js
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_initial_screw_pitch_and_the_physical_meridian_after_the_four_ball_failure.js
+            /topics/visible-flex-new-mechanism/scripts/r940_check_the_complete_nonlocal_ordinary_and_opposite_rolling_balls_of_the_revised_screw_meridian.js
+            /topics/visible-flex-new-mechanism/scripts/r940_compare_complete_clocked_convex_profiles_to_the_original_screw_and_the_wide_sweeping_material_tongue.js
+            /topics/visible-flex-new-mechanism/scripts/r940_cover_the_whole_pitch_clock_of_the_second_closed_convex_material_meridian.js
+            /topics/visible-flex-new-mechanism/scripts/r940_keep_a_straight_exterior_channel_through_a_real_compact_inner_rolling_body_over_every_revised_screw_pitch.js
+            /topics/visible-flex-new-mechanism/scripts/r940_six_explicit_equal_perimeter_convex_profiles_for_the_second_closed_meridian_on_the_three_pole_handle.js
+            /topics/visible-flex-new-mechanism/computations/20261213-second-convex-meridian-whole-clock.json
+          sparse-checkout-cone-mode: false
+      - name: Enclose all signed centers in the 24 original clock intervals
+        run: |
+          python3 - <<'PY'
+          import json, subprocess
+          from concurrent.futures import ThreadPoolExecutor
+          from pathlib import Path
+
+          config = json.loads(Path('topics/visible-flex-new-mechanism/computations/20261213-second-convex-meridian-whole-clock.json').read_text())
+          def solve(group):
+              subprocess.run(['node', 'topics/visible-flex-new-mechanism/scripts/r940_cover_the_whole_pitch_clock_of_the_second_closed_convex_material_meridian.js', str(group), str(config['maximum_depth']), str(config['seconds_per_group'])], check=True)
+          with ThreadPoolExecutor(max_workers=config['processes']) as executor:
+              list(executor.map(solve, config['clock_groups']))
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: convex-crosscut-cover-${{ github.run_id }}
+          path: convex-crosscut-cover/
+          retention-days: 30
