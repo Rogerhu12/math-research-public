@@ -368,3 +368,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 已证明 [D 双向共动负曲角](results/R940-positive-area-negative-curvature-with-exact-reciprocal-corners-in-the-opening-torus.md) 改平角为八块全程负曲角，面积>.95。联合双号1.001，初径<9.992，材>3.009、去标>1.055。待八盘。
 
 - R940 已证明 [解析标架有理钟真分枝已除](results/R940-rigidity-of-branched-rational-material-frame-clocks.md) 任亏格、任阶、无须极标号；仅需解析多项式表示有一个共同正则时刻。改用非有理时间延拓。
+
+- 已证明 [D 负角两独立直升段](results/R940-changing-both-straight-rises-cannot-close-the-reciprocal-saddle-corners.md) 首版负角放开中末两直段独调仍排.009。续改腰或回弯。
