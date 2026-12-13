@@ -1,4 +1,4 @@
-name: Steering the physical movie by separately weighted near-maximum equations
+name: Recover the true pressure at shifted physical labels and fit intervening sextics
 on:
   push:
     branches: [larger-6b811939-physical-1049]
@@ -1313,235 +1313,159 @@ jobs:
                   assert U.shape==(7,2) and np.array_equal(U[1:,0],U[:-1,1]) and U[0,0]==.3701171875 and U[-1,1]==.4391670227050781
               del raw,meta,binary
               FIRST_NEW=5
-              Winit+=WW[:FIRST_NEW].sum(axis=(0,1));zinit0+=ZZ[:FIRST_NEW].sum(axis=(0,1))
-              j=FIRST_NEW-1
-              incoming=(WW[j].copy(),ZZ[j].copy(),float(U[j,1]-U[j,0]))
-              origin=float(U[j,1])
-              del WW,ZZ,U
-              from scipy.optimize import linprog
-              pairs=[(i,j) for i in range(5) for j in range(i+1)]
-              # Direction 0 changes the waist. Directions 1,2,3 and 4 preserve the waist.
-              # Directions 1,2,4 can act again in the second-order term.
-              def select_speed(R,columns,quadratic):
-                  # Each row is a physical symmetric form [Gxx,sqrt(2)Gxy,Gyy].
-                  # At h in [0,1], the quadratic model uses the two-step polarization of these rows.
-                  source=[R]+columns+quadratic
-                  def weights(x,h):
-                      v=[1]+list(h*x[:5])+[h*h*x[i]*x[j] for i,j in pairs]
-                      u=np.array(v)
-                      u[2]+=h*h*x[5];u[3]+=h*h*x[6];u[5]+=h*h*x[7]
-                      return u
-                  def derivative(x,h):
-                      g=np.zeros((len(source),8));g[1:6,:5]=h*np.eye(5)
-                      for k,(i,j) in enumerate(pairs,6):
-                          g[k,i]+=h*h*x[j];g[k,j]+=h*h*x[i]
-                      g[2,5]=h*h;g[3,6]=h*h;g[5,7]=h*h
-                      return g
-                  selected=[]
-                  X0=np.array([.125,.05,0.,0.,.42,0.,0.,0.])
-                  scales=np.array([.11,.42,1.3,.12,.50,.32,.55,.36])
-                  lo=np.array([.03125,-1.,-5.,-.8,-.8,-1.5,-2.,-1.5])
-                  hi=np.array([1.,2.,5.,.8,2.,1.5,2.,1.5])
-                  def supplement(x):
-                      vals=[]
-                      for h in (.25,.5,.75,1.):
-                          v=weights(x,h)
-                          r=np.zeros_like(R)
-                          for a,c0 in zip(v,source):
-                              if a:r+=a*c0
-                          p=pk(r).ravel()
-                          selected.extend(np.argpartition(p,-120)[-120:])
-                          vals.append(float(p.max())*1.e11+.035*h)
-                      return vals
-                  for y in source:
-                      p=pk(y).ravel()
-                      selected.extend(np.argpartition(p,-64)[-64:])
-                  def on_set(x0,keep_incoming):
-                      idx=np.unique(selected)
-                      base=np.array([c.reshape(-1,3)[idx] for c in source])*1e11
-                      def charge(x):
-                          z=max(float(pk(np.einsum('k,kij->ij',weights(x,t),base)).max())+.035*t for t in (.25,.5,.75,1.))
-                          return max(.925,z)-.052*x[0]
-                      radius=.75
-                      x=x0.copy();score=charge(x)
-                      for trial in range(14):
-                          rows=[];rhs=[]
-                          for t in (.25,.5,.75,1.):
-                              v=np.einsum('k,kij->ij',weights(x,t),base)
-                              cur=pk(v);ids=np.argpartition(cur,-64)[-64:]
-                              a,b,c=v[ids].T
-                              d=np.maximum(1.e-28,np.hypot(a-c,np.sqrt(2.)*b))
-                              sign=np.where(a+c>=0,1.,-1.)
-                              grad=np.stack([.5*(sign+(a-c)/d),b/d,.5*(sign-(a-c)/d)],axis=1)
-                              M=np.einsum('pq,kpq->pk',grad,base[:,ids])@derivative(x,t)
-                              rows.extend(np.c_[M,-np.ones(len(ids))]);rhs.extend(M@x-cur[ids]-.035*t)
-                          bounds=list(zip(np.maximum(lo,x-radius*scales),np.minimum(hi,x+radius*scales)))+[(.925,None)]
-                          if not keep_incoming:bounds[3]=(0.,0.)
-                          fit=linprog([-.052,0,0,0,0,0,0,0,1.],A_ub=rows,b_ub=rhs,bounds=bounds,method='highs')
-                          if not fit.success:break
-                          dx=fit.x[:-1]-x
-                          probes=[x+v*dx for v in (1.,.5,.25,.125)]
-                          cand=min(probes,key=charge);s=charge(cand)
-                          if s<score-1.e-6:
-                              x=cand;score=s;radius=min(radius*1.15,1.8)
-                          else:
-                              radius*=.45
-                          if radius<.009:break
-                      return x
-                  ref=supplement(X0)
-                  tested=[(max(.925,max(ref))-.052*X0[0],X0,ref)]
-                  dead=on_set(X0,False);v=supplement(dead)
-                  tested.append((max(.925,max(v))-.052*dead[0],dead,v))
-                  for _ in range(4):
-                      seed=min(tested,key=lambda z:z[0])[1]
-                      live=on_set(seed,True);v=supplement(live)
-                      tested.append((max(.925,max(v))-.052*live[0],live,v))
-                      if len(tested)>3 and abs(tested[-1][0]-tested[-2][0])<1.e-5:break
-                  score,x,v=min(tested,key=lambda z:z[0])
-                  h=np.floor(x[0]*1024.)/(1024.*x[0])
-                  x=x.copy();x[:5]*=h;x[5:]*=h*h
-                  print('RETAINED_DIRECTION_COMPARISON',[(a,b.tolist(),c) for a,b,c in tested],x.tolist(),flush=True)
-                  return x
-              def lift(A,I,X,m,W,z,step,old):
-                  Y=combo(W,X)+disp(A,z);R=gvec(Y-I,Y+I);J=jac(A,Y)
-                  metric=pk(R);amp=metric.max();beta=1.+5.*(metric/max(amp,1.e-15))**3
-                  # A second physical projection, with much larger weight on the active
-                  # region, is independent of the ordinary correction and the incoming tangent.
-                  hot=1.+36.*(metric/max(amp,1.e-15))**6
-                  hotJ=J*hot[:,:,None,None,None]
-                  for mu in (1.4e-14,8.e-14,6.e-13,3.e-12):
-                      try:solve_peak=A.solve(hotJ,mu);break
+              FIFTH=[16672503180,'3224079c6edc851d3c9a6317072307a1eea275c0656adc228e78a621c6e1781a','cc144651fbd7d7551a9c8fd138bacbda72fa16f2ce5032994883ed9ec9943e6c','3cf730cf0fe10bfc67519f86dad9c37fb0ca5c75cd9faf7a0678e974bc9cc80c']
+              raw=get_file(*FIFTH[:2]);meta=raw.read('coupled-report.json');binary=raw.read('coupled-state.npz')
+              assert [hashlib.sha256(z).hexdigest() for z in (meta,binary)]==FIFTH[2:]
+              audit=json.loads(meta)
+              assert [audit[k] for k in ('previous','second','third','fourth','start')]==[PREVIOUS,SECOND,THIRD,FOURTH,5]
+              with np.load(io.BytesIO(binary)) as prior:
+                  for key,val in (('ts',ts),('x',xnew),('y',ynew),('cfg',cfg),('w',w)):assert np.array_equal(prior[key],val)
+                  U=np.concatenate([U[:5],prior['U']])
+                  WW=np.concatenate([WW[:5],prior['W']])
+                  ZZ=np.concatenate([ZZ[:5],prior['Z']])
+                  assert U.shape==(21,2) and np.array_equal(U[1:,0],U[:-1,1]) and U[-1,1]==.491455078125
+              del raw,binary,meta
+              # A new motion is specified by differences from the exact Q18 position.
+              # The search uses its numerical image only. All final coefficients are saved separately.
+              anchors=[0,2,3,5,6,7,8,21]
+              dW={j:WW[:j].sum(axis=(0,1)) for j in anchors}
+              dZ={j:ZZ[:j].sum(axis=(0,1)) for j in anchors}
+              progress={j:float(U[j-1,1] if j else U[0,0]) for j in anchors}
+              del WW,ZZ
+              import mpmath as mp
+              mp.mp.dps=70
+              T=mp.matrix([[mp.mpf(i)**j/mp.mpf(6)**j for j in range(7)] for i in range(7)])**-1
+              change=np.array(T.tolist(),float)
+              def residual(I,Y):return gvec(Y-I,Y+I)
+              def maximum(r):return float(pk(r).max())*1e9
+              def clock():return time.monotonic()-start
+              def pieces(n):
+                  return np.array([[float(sum(comb(k,j)*Fr(l,n)**(k-j)*Fr(1,n)**j*Fr(comb(i,j),comb(12,j)) for j in range(min(i,k)+1))) for k in range(13)] for l in range(n) for i in range(13)])
+              Kbern=pieces(8)
+              def test(A,I,X,base,w0,w1,fields):
+                  F=change@(fields-fields[0])
+                  F[0]=fields[0]
+                  Y=[base+combo(w0,X)+disp(A,F[0]),combo(w1-w0,X)+disp(A,F[1])]+[disp(A,v) for v in F[2:]]
+                  return price(tensor(I,Y),1.)
+              start=time.monotonic()
+              peak=-1.
+              A,I,X,m=frame(5,.473)
+              del A.raw
+              base=combo(Winit,X)+disp(A,zinit0)
+              def physical(i):return base+combo(dW[i],X)+disp(A,dZ[i])
+              def solve(A,Y,wt,mu):
+                  J=jac(A,Y)
+                  J*=wt[:,:,None,None,None]
+                  for shift in (mu,8.e-14,4.e-13,1.e-12):
+                      try:return A.solve(J,shift)
                       except np.linalg.LinAlgError:gc.collect()
-                  else:raise ArithmeticError('active material Hessian')
-                  err=R*hot[:,:,None];ez=np.zeros(A.n)
-                  for _ in range(6):
-                      dpeak=solve_peak(err)
-                      inc=2*gvec(Y,disp(A,dpeak))*hot[:,:,None]
-                      gain=-np.einsum('ijk,ijk->',err,inc)/max(1.e-60,np.einsum('ijk,ijk->',inc,inc))
-                      if gain<=0:break
-                      ez+=gain*dpeak;err+=gain*inc
-                  E=disp(A,ez)
-                  print('ACTIVE_PROJECTION',amp*1e9,float(pk(R+2*gvec(Y,E)).max())*1e9,flush=True)
-                  del hot,hotJ,err,dpeak,inc,solve_peak
-                  gc.collect()
-                  J*=beta[:,:,None,None,None]
-                  for mu in (3.5e-15,1.4e-14,8.e-14,6.e-13):
-                      try:solve=A.solve(J,mu);break
-                      except np.linalg.LinAlgError:gc.collect()
-                  else:raise ArithmeticError('projected material Hessian')
-                  del J
-                  def response(r,iters):
-                      weighted=r*beta[:,:,None]
-                      def dot(a,b):return float(np.einsum('ijk,ijk->',a,b))
-                      init=dot(weighted,weighted)
-                      prev=0.;d=0.;Ad=0.;total=np.zeros(A.n)
-                      for n in range(iters):
-                          p=solve(weighted)
-                          Ap=2*gvec(Y,disp(A,p))*beta[:,:,None]
-                          gamma=-dot(weighted,Ap)
-                          if gamma<=init*1.e-26:break
-                          h=0. if n==0 else gamma/prev
-                          d=p+h*d;Ad=Ap+h*Ad
-                          alpha=-dot(weighted,Ad)/dot(Ad,Ad)
-                          if alpha<=0:break
-                          before=dot(weighted,weighted)
-                          total+=alpha*d;weighted+=alpha*Ad
-                          assert dot(weighted,weighted)<=before*(1.+1.e-12)
-                          prev=gamma
-                      return total
-                  dm=m[1]-m[0];ratio=dm/(m[2]-m[0]);assert abs(dm)>1.e-5 and 1e-8<abs(ratio)<1e4
-                  e=step*np.array([-1.,1.,0.]);f=step*np.array([1.-ratio,-1.,ratio])
-                  D=combo(e,X);S=combo(f,X)
-                  d=response(2*gvec(Y,D),4);D+=disp(A,d)
-                  rz=response(R,5);P=disp(A,rz)
-                  wz=response(2*gvec(Y,S),4);S+=disp(A,wz)
-                  F=2*gvec(Y,S)
-                  oldW,oldZ,span=old
-                  scale=step/span
-                  dW=scale*(np.arange(1,7)@oldW)-e
-                  dZ=scale*(np.arange(1,7)@oldZ)-d
-                  assert abs(dW@m+A.b@dZ)<1.e-9
-                  J=combo(dW,X)+disp(A,dZ)
-                  basis=[D,P,S,J,E]
-                  qsolve=[];qprice=[]
-                  for i,j in pairs:
-                      r=(1 if i==j else 2)*gvec(basis[i],basis[j])
-                      c0=response(r,3 if i+j<3 else 2)
-                      qsolve.append(c0)
-                      qprice.append(r+2*gvec(Y,disp(A,c0)))
-                  coords=select_speed(R,[2*gvec(Y,H) for H in basis],qprice)
-                  a,b,c,r0,p0,r1,r2,p1=coords
-                  v=a*d+b*rz+c*wz+r0*dZ+p0*ez
-                  T=a*D+b*P+c*S+r0*J+p0*E
-                  z2=sum(coords[i]*coords[j]*p for (i,j),p in zip(pairs,qsolve))+r1*rz+r2*wz+p1*ez
-                  U=disp(A,z2)+r2*combo(f,X)
-                  fields=[z,v,z2];weights=[W,a*e+c*f+r0*dW,r2*f];V=[Y,T,U]
-                  res=R+2*gvec(Y,T);V2=2*gvec(Y,U)+gvec(T,T)
-                  trace=[float(amp)*1e9,float(pk(res).max())*1e9,float(pk(res+V2).max())*1e9]
-                  del D,P,d,rz,qsolve,qprice,dW,dZ,basis,J,U,V2,E,ez
-                  for k in range(3,degree+1):
-                      rhs=np.zeros_like(R)
-                      for i in range(1,k//2+1):rhs+=(1 if 2*i==k else 2)*gvec(V[i],V[k-i])
-                      z0=response(rhs,3 if k<=3 else 2)
-                      G=disp(A,z0);A0=rhs+2*gvec(Y,G)
-                      # Minimize the pressure at the endpoint, using the exact first-order
-                      # effect of the one mark-preserving secant still available.
-                      target=A0 if k>2 else A0+R+2*gvec(Y,T)
-                      cap=min(1.,10.*step)*a*a
-                      lo,hi=-cap,cap
-                      def worst(rate):return float(pk(target+rate*F).max())
-                      for _ in range(12):
-                          x1=(2.*lo+hi)/3.;x2=(lo+2.*hi)/3.
-                          if worst(x1)<worst(x2):hi=x2
-                          else:lo=x1
-                      s=min([0.,lo,hi,.5*(lo+hi)],key=worst)
-                      weights.append(s*f);fields.append(z0+s*wz);V.append(G+s*S)
-                      trace.append(float(pk(A0+s*F).max())*1e9)
-                  assert abs(weights[1]@m+fields[1]@A.b-a*step*dm)<1e-9
-                  assert max(abs(v@A.b) for v in fields[2:])<1e-10
-                  del response,solve,F,S,wz
-                  G=tensor(I,V);del V
-                  return np.array(weights),np.array(fields),G,trace,step*a
-              if part==0:
-                  guides=[frame(4,s,net(m,n,a,s)) for m,n,a,s in ((83,57,67,.397),(115,74,93,.739))]
-                  A,I,X,m=frame(7,.5);del A.raw;gc.collect()
-                  W,z=Winit.copy(),zinit0.copy()
-                  WW=[];ZZ=[];ranges=[];history=[];u=origin
-                  def save():
-                      # The preceding route is pinned separately. Extend it by directions only.
-                      np.savez_compressed('coupled-state.npz',ts=ts,w=w,cfg=cfg,x=xnew,y=ynew,U=ranges,W=np.array(WW)[:,1:],Z=np.array(ZZ)[:,1:],previous=PREVIOUS[0],second=SECOND[0],third=THIRD[0],fourth=FOURTH[0],start=FIRST_NEW,source_mark=m)
-                      Path('coupled-progress.json').write_text(json.dumps(history)+'\n')
-                  deadline=time.monotonic()+4.75*3600
-                  for it in range(22):
-                      if u>=.72 or time.monotonic()>deadline:break
-                      target=min(.0625,1.-u)
-                      W1,Z1,T,trace,target=lift(A,I,X,m,W,z,target,incoming)
-                      low=[material_terms(B,J,H,W1,Z1) for B,J,H,_ in guides]
-                      candidates=[];best=None
-                      for h0 in (1.,.75,.5,.375,.25,.1875,.125,.0625,.03125,.015625):
-                          prices=[price(b,h0) for b in low]
-                          if max(prices)<.00969:prices.append(price(T,h0))
-                          candidates.append([h0,prices])
-                          if max(prices)<.00969:
-                              best=h0;break
-                      del T,low
-                      print('SEXTIC_W13_STEP_TEST',it,u,target,trace,candidates,flush=True)
-                      if best is None:break
-                      scale=best**np.arange(7)[:,None];W1*=scale;Z1*=scale
-                      W=W1.sum(axis=0);z=Z1.sum(axis=0)
-                      WW.append(W1);ZZ.append(Z1);ranges.append([u,u+best*target]);u+=best*target
-                      mark=float(W@m+A.b@z)
-                      rec=dict(stage=it,u=u,radius=mark,derivative_residual=trace,chosen=best,tests=candidates)
-                      incoming=(W1[1:],Z1[1:],best*target)
-                      history.append(rec);save()
-                      print('SEXTIC_W13_PROGRESS',it,u,mark,candidates[-1],flush=True)
+                  raise ArithmeticError('pressure normal')
+              # Solve the actual maximum-norm problem on a grid containing all stored knots.
+              def repair(j):
+                  Y=physical(j)
+                  z=dZ[j].copy()
+                  r=residual(I,Y);best=maximum(r)
+                  saved=z.copy();hist=[best]
+                  for it,(p,mu) in enumerate(((2.,2.e-14),(2.8,1.e-14),(4.,2.e-14),(5.8,6.e-14),(7.8,9.e-14))):
+                      q=pk(r)
+                      wt=np.minimum(200.,(1.+q*q/(float((q*q).mean())+1.e-26))**(.25*p-.5))
+                      del q
+                      if it:
+                          # Give a near-active label weight even when the mean strain is locally large.
+                          wt*=1.+4.*(pk(r)/max(1.e-14,maximum(r)*1.e-9))**6
+                      inv=solve(A,Y,wt,mu)
+                      dz=inv(r*wt[:,:,None])
+                      dv=disp(A,dz)
+                      dz+=inv(residual(I,Y+dv)*wt[:,:,None])
+                      del inv,dv
+                      d=disp(A,dz)
+                      U,V=2*gvec(Y,d),gvec(d,d)
+                      def trial(h):
+                          v=pk(r+h*(U+h*V))*1.e9
+                          score=float(v.max())
+                          # The first two iterates also explore descent of the bulk strain.
+                          return score+(.45 if it<2 else .03)*float(np.mean(v*v))**.5
+                      h=min((0.,.0625,.125,.25,.375,.5,.75,1.),key=trial)
+                      if h==0. and it<2:h=.25
+                      z+=h*dz
+                      Y+=h*d
+                      r=residual(I,Y)
+                      fee=maximum(r);hist.append(fee)
+                      if fee<best:best=fee;saved=z.copy()
+                      del U,V,d,dz,wt
                       gc.collect()
-                  if not WW:
-                      np.savez_compressed('coupled-state.npz',previous=PREVIOUS[0],U=[],W=[],Z=[])
-                  p=Path('coupled-report.json')
-                  p.write_text(json.dumps(dict(previous=PREVIOUS,second=SECOND,third=THIRD,fourth=FOURTH,start=FIRST_NEW,steps=history,u=u),allow_nan=False)+'\n')
-                  print('SEXTIC_W13_SPEED_ARCHIVE',len(WW),u,hashlib.sha256(p.read_bytes()).hexdigest(),hashlib.sha256(Path('coupled-state.npz').read_bytes()).hexdigest(),flush=True)
-                  return
+                      if best<.00910:break
+                  dZ[j]=saved
+                  print('KNOT_PRESSURE',j,progress[j],hist,best,float(dW[j]@m+saved@A.b),clock(),flush=True)
+                  return hist,best
+              def fill(i,j):
+                  P=physical(i);Q=physical(j)
+                  lo=residual(I,P);hi=residual(I,Q)
+                  fields=[dZ[i]]
+                  history=[]
+                  for k in range(1,6):
+                      u=k/6.
+                      Y=(1.-u)*P+u*Q
+                      target=(1.-u)*lo+u*hi
+                      r=residual(I,Y)-target
+                      wt=1.+5*(pk(target)/max(maximum(target)*1.e-9,1.e-13))**4
+                      inv=solve(A,Y,wt,1.e-14)
+                      z=np.zeros(A.n)
+                      traj=[maximum(r)]
+                      for _ in range(6):
+                          z+=inv(r*wt[:,:,None])
+                          r=residual(I,Y+disp(A,z))-target
+                          traj.append(maximum(r))
+                          if traj[-1]<.00003:break
+                      del inv
+                      fields.append((1.-u)*dZ[i]+u*dZ[j]+z)
+                      history.append(traj)
+                      print('KNOT_LIFT',i,j,k,traj,clock(),flush=True)
+                      del Y,target,r,z,wt
+                      gc.collect()
+                  fields.append(dZ[j])
+                  return np.array(fields),history
+              log=[];edges=[];laws=[];lift=[]
+              for i,j in zip(anchors,anchors[1:]):
+                  if clock()>3.95*3600:break
+                  rec,best=repair(j);log.append([j,rec,best])
+                  if best>.0102:
+                      print('KNOT_DIAGNOSTIC_STOP',i,j,best,flush=True)
+                      break
+                  F,history=fill(i,j)
+                  h=test(A,I,X,base,dW[i],dW[j],F)
+                  print('KNOT_SEXTIC',i,j,h,clock(),flush=True)
+                  laws.append(F);edges.append([i,j]);lift.append([history,h])
+                  if h>.012:break
+              del A,I,X,base
+              gc.collect()
+              np.savez_compressed('coupled-state.npz',ts=ts,w=w,cfg=cfg,x=xnew,y=ynew,progress=[progress[j] for j in anchors],anchors=anchors,W=np.array([dW[j] for j in anchors]),Z=np.array([dZ[j] for j in anchors]),edges=edges,laws=laws)
+              state=hashlib.sha256(Path('coupled-state.npz').read_bytes()).hexdigest()
+              doc=dict(previous=PREVIOUS,second=SECOND,third=THIRD,fourth=FOURTH,fifth=FIFTH,logs=log,edges=edges,anchor=anchors,archive=state,lifts=lift,held=[])
+              path=Path('coupled-report.json')
+              path.write_text(json.dumps(doc,allow_nan=False)+'\n')
+              print('KNOT_PRESSURE_SAVED',state,hashlib.sha256(path.read_bytes()).hexdigest(),flush=True)
+              for phase in (.317,.863):
+                  peak=-1.;xs,ys,angles=native(*cfg,9,phase)
+                  result=np.zeros(len(edges));endpoint=np.zeros(len(log)+1);count=0
+                  for p,(xx,yy) in enumerate(zip(np.array_split(xs[1:],24),np.array_split(ys[1:],24))):
+                      if clock()>5.4*3600:
+                          print('PARTIAL_HOLD_ONLY',phase,p,flush=True)
+                          return
+                      A,I,X,m=frame(9,phase,(np.r_[0.,xx],np.r_[0.,yy],angles))
+                      base=combo(Winit,X)+disp(A,zinit0)
+                      for h,j in enumerate(anchors[:len(log)+1]):
+                          endpoint[h]=max(endpoint[h],maximum(residual(I,physical(j))))
+                      for k,(i,j) in enumerate(edges):
+                          result[k]=max(result[k],test(A,I,X,base,dW[i],dW[j],laws[k]))
+                      count+=(len(xx)+len(yy)+2*int(p==0))*len(angles)
+                      del A,I,X,base
+                      gc.collect()
+                      if p%8==0:print('KNOT_PRESSURE_PASS',phase,p,endpoint.tolist(),result.tolist(),flush=True)
+                  assert count==(len(xs)+len(ys))*len(angles)
+                  doc['held'].append(dict(phase=phase,count=int(count),endpoint=endpoint.tolist(),cost=result.tolist()))
+                  path.write_text(json.dumps(doc,allow_nan=False)+'\n')
+                  print('KNOT_PRESSURE_RESULT',phase,count,endpoint.tolist(),result.tolist(),hashlib.sha256(path.read_bytes()).hexdigest(),flush=True)
           if __name__=='__main__':run(int(os.environ['SECTION']))
           INLINE_PROGRAM
           python -m py_compile coupled.py directed_geometry.py actual_endpoints.py
@@ -1562,7 +1486,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: w13-local-peak-control-${{ matrix.part }}
+          name: drive-shifted-pressure-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
