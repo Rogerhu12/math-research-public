@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: aed8c30395b33de20429857b22d9d946fa7e539c
+Latest README comparison: e81440fcfed6adcaeedb3a9b68c8527a62b450c4
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/57543c4586e59faec6a2c41ddd4c1432cedc246e/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -41,3 +41,5 @@ Latest README comparison: aed8c30395b33de20429857b22d9d946fa7e539c
 [R3034](results/R3034-a-passing-interior-time-on-the-joint-five-reference.md) R3018 同一五钟初面，.650625 整球全方向真峰从 >1/35 降到 (1/119,.01) ppb。左侧 .6378843750000001 还要改。
 
 [R3038](results/R3038-two-joint-drops-on-the-whole-movie-by-adaptive-replacement.md) 在同一 B 初面、同一整球整时域，自适应增加径向网格、角频率和时间分辨率，真峰由 >566.448 经 (321.785,520) 降到 <72 ppb。两段以外共用 R3006 厚运动。
+
+[R3042](results/R3042-joint-whole-time-refinement-through-thirteen-accurate-positions.md) R2698 同一初面，固定十三个正钟精确物面，两个主峰区同步加密使整球全程真峰由 >1279 经 (224.94,616.85) 降至 <168.85 ppb。可同时把短弧由二次升至四次。
