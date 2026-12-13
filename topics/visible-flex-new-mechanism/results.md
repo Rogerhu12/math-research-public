@@ -455,3 +455,5 @@
 - R940 已证明 [深槽平盘](results/R940-turning-a-flat-disk-across-a-deep-bend-forces-both-displacements-under-every-isometric-return.md) 真闭球D₀<9.95、管>1、材>3.04像正。半径3.64实平盘同g，任闭等距返回若D₀≤10管≥1，延测地强迫材>3.03及像正。续穿越边缘接负肩。
 
 - R940 已证明 [深槽全盘接严格负肩](results/R940-a-strictly-negative-collar-through-both-generator-tangencies-of-the-deep-flat-disk.md) 同一径向g全时到3.65，3.64内实平，跨双母线切点，V=M/(bL)阻尼控退化。D₀<9.95管>1材>3.04像正，任等距返过双宏。续外盘。
+
+- 已证明 [双端穿肩](results/R940-two-terminal-sectors-through-both-shoulders-and-exact-projection-bounds-on-smooth-spheres.md) 四盘球添宽1.26双端通高实扇穿肩入球，共靶增>9.73面积，等号路径分类使光顺闭物全初路三维双法价零损。D₀<9.990管>1材>3.384像>1.397。续四盘。
