@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2874：One inert auxiliary prime for an inverse marking and exact class-group coinvariants at every finite depth
-
-分裂 CM 逆标记可仅在一枚全惰辅助素位全驯分歧，所有旧野处及有限指定处全裂。次数 $p^m$ 的补域普通类群仍商出完整严格群，正规闭包的类群余不变子经范数与原扭域类群同构。[完整证明](results/R2874-one-inert-auxiliary-prime-for-an-inverse-marking-and-exact-class-group-coinvariants-at-every-finite-depth.md)。
-
 ### R2875：An archimedean bounded Euler exponential with the exact ordinary radii of the original norm-one sequence
 
 原范数一序列的 Möbius 差给复系数绝对值不超过一的指数族及倒数。强素处以真角剩余阶、普通一导赋值确定首个非整下标 $q^e$ 及精确半径，对数导数及有理迹均不满足线性微分方程。[完整证明](results/R2875-an-archimedean-bounded-euler-exponential-with-the-exact-ordinary-radii-of-the-original-norm-one-sequence.md)。
+
+### R2876：A fixed congruence cover of the switched Brandt curve carrying the original elliptic curve through a rational rank-two cubic twist, and faithful consecutive CM orbits
+
+在携带原表的同一换位 Shimura 曲线上，经加深分歧处水平的固定同余盖和有限阿贝尔基变换，可由有理秩至少二的真三次扭得到至原曲线的非常值映射，亦可同时容纳任意有限多个独立三次特征。[完整证明](results/R2876-a-fixed-congruence-cover-of-the-switched-brandt-curve-carrying-the-original-elliptic-curve-through-a-rational-rank-two-cubic-twist-and-faithful-consecutive-cm-orbits.md)。
