@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：9e22cbc5f54a0140a894065876f01682fe531e70。
+最近已读公开根与本题 README 的提交：b57d629c001b2f52caca6c305946019629e91de4。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -24,7 +24,7 @@
 
 [六层中间56段首轮](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#the-interiors-of-the-56-time-pieces-on-the-sixth-middle) 固定21四分姿和17主姿，13钟抽样谱峰132.714 ppm，14/28条独立段越焦至1.05381；续联立时间内点修。
 
-[全亏格解析标号碰极已除](results/R940-transverse-pole-collisions-have-zero-spatial-periods.md) 横交处Gauss消尽径向主项，单层小环积分为零，闭叶可绕全部碰极；解析有理标架全局标号任阶皆刚。续真分枝。
+[解析标架有理钟真分枝已除](results/R940-rigidity-of-branched-rational-material-frame-clocks.md) 任亏格、任阶、无须极标号；仅需解析多项式表示有一个共同正则时刻。改用非有理时间延拓。
 
 [总均曲真混合二变式](results/R940-the-mixed-second-variation-of-integrated-mean-curvature-and-the-fifth-ambient-row.md) 闭面D²M(V,W)=∫cof(dN)(w_V,w_W)，只用位移一阶导。五量六列全时校正Q≤6.2可保原常数。续七层有向五量及八层40行。
 

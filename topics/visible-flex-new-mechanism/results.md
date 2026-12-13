@@ -366,3 +366,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - R940 已证明 [46.679试姿真管比不足](results/R940-true-initial-reach-ratio-below-0-099963402-and-two-fixed-middle-pair-tests.md) 六层非中央首姿reach/D₀<.099963402；另一条固定中五姿十、十一层任g>1.75741668、1.40484129 ppm。续七层后实位修正。
 
 - 已证明 [D 双向共动负曲角](results/R940-positive-area-negative-curvature-with-exact-reciprocal-corners-in-the-opening-torus.md) 改平角为八块全程负曲角，面积>.95。联合双号1.001，初径<9.992，材>3.009、去标>1.055。待八盘。
+
+- R940 已证明 [解析标架有理钟真分枝已除](results/R940-rigidity-of-branched-rational-material-frame-clocks.md) 任亏格、任阶、无须极标号；仅需解析多项式表示有一个共同正则时刻。改用非有理时间延拓。
