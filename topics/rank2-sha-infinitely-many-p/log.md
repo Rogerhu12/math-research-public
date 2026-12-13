@@ -357,3 +357,5 @@
 2026-12-13 12:56:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R3102。固定 $389\mathrm a1$ 在 $\mathbf Q(\sqrt{-p})$ 有 $\gg p^{1/1057-\epsilon}$ 个未分歧单位支，允许同时对固定分裂理想的 Frobenius 做整 Laurent 多项式检验。普通非异常时二维塔全部相应中心非零。
 
 2026-12-13 12:56:23 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R3103。原 Artin 和 Eisenstein 两行在连通逆权乘全部有限野字符处的值，合起来在 $\overline{\mathbf Q}$ 上线性无关。原普通点商在所有这些点超越。
+
+2026-12-13 12:56:28 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R3104。实际逆权 CM 点商的 $\lambda$ 是反圆分 Katz 的一半。野深足够大时每个反侧权上的真对数赋值完全由该半长给出。
