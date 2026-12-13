@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [双反对称长带在同一厚闭球](results/R940-two-long-odd-turns-on-a-thick-sphere-with-exact-transfer-across-every-straight-window-of-the-returns.md)。已证两块10.10×.40精确 g 混曲角网及上下整圈，管≥.995、D₀<9.91、末材>3.00、去标>1.08。每个回头 M 个横窗同移，剩隙宽3.184/(M+1)误差二阶，余两盖。
 - [配对反弯四边与有真共轭周期的厚闭球](results/R940-a-closed-sphere-with-a-true-conjugate-period-four-paired-turns-and-two-open-metric-disks.md)。已证 D₀<9.82、管≥1、终材>3.04、去标>1.10；中带共 g，窄翻沿同保面积>69.2，余两盘。整翻沿同保>117.9但满长端点排除，附闭网格。
 - [三圈闭壳全盘网格及宽度上界](results/R940-a-common-triangulation-of-the-three-oval-shell-and-a-quantitative-limit-on-the-widths-retained-in-an-isometric-replacement.md)。已证八盘各为指定点放射图，附全闭 OBJ 程序。保原站标换盘时，误差≤.001 强制 W+w<.80，原 .79/.33 所需误差>.17。
 - [整闭厚球含三条正宽动环](results/R940-a-closed-thick-sphere-carrying-three-full-moving-ovals-and-more-than-sixty-seven-units-of-common-metric.md)。已证 R² 中单凹肩外达2可在空间与另一凸肩求交，整单位偏球壳相对磨光保共 g 面积>67.29、D₀<9.64、reach≥.97；295/324 材≥2.95，去标>.05。
