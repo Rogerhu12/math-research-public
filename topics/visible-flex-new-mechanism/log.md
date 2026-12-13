@@ -466,3 +466,5 @@
 - 2026-12-13 13:06:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[9至11实接缝](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 两内控分调，144等分峰78.067 ppm，焦1.001142在v=.038。续改物。
 
 - 2026-12-13 13:07:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[旋转初值加极端自由](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 五姿间六缺姿三层后首中点仍12970 ppm，须调共同靶。
+
+- 2026-12-13 13:07:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[大端姿投影](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 原端改等纬最小二乘仍.07635、焦1.36。续从等纬真射击初形推大。
