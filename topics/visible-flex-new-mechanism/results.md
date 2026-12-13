@@ -359,3 +359,5 @@
 - R940 已证明 [任意极异性四行](results/R940-two-regular-phase-stresses-separate-for-every-positive-polar-anisotropy.md) 固定0<μ<1，两正则高频行列式≍μ^{2m}m^{-20/3}，全级数归一导数由Euler积分定号。续任大真背景的非恒像。
 
 - R940 已证明 [整张真动 Airy 北半球与大幅深盘只留一个返环](results/R940-an-entire-moving-Airy-hemisphere-and-a-macroscopic-hairpin-share-one-thick-sphere-with-one-return-annulus.md)。上盘从非圆动腰、完整负环一直到正曲率极盘，可取固定非零扰动使各姿半盘彼此不全等。两盘的钟独立；闭球初径<9.95、全管>1，六个硬标材幅>3.79，晚邻同刻像距正。角移版有12.4长的公靶返环，贴合两端真实度量领、inj≥π；仍须匹配两条整圈的空间位置和二型。
+
+- R940 已证明 [奇异行全频定号](results/R940-the-singular-polar-pair-separates-at-every-mode-including-a-radial-mean-test.md) 任意0<μ<1，首个分数项在每个非负频非零，含均值；真极盘独控两偶均值。续放宽准备条件。

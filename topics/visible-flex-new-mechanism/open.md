@@ -18,7 +18,7 @@
 
 [两套十二层离格硬点](results/R940-two-off-grid-obstructions-for-twelfth-fields-in-the-five-position-search.md) 240场全局至少1.2450187 ppm且管≤.09904892D₀，315场至少1.0560046 ppm。须改实场。 [十七姿内标2](results/R940-pointwise-certificates-on-the-seventeen-position-physical-fields-at-seven-and-eight-levels.md) 新7、8场任靶至少50.6496、41.8716 ppm，标2在v=.0153的管上限.296820、.297014。续变动场。
 
-[两种对称性的相位证明、五量同步与实际变形](notes/2026-12-13-1310-the-moving-sphere-and-the-two-nonlinear-inverse-proofs.md)。下一步在三镜或换侧实球上求等纬度量，保持真实极点与腰口二喷，沿同一实物的合格点对继续放大，达到阈值后须在对应背景上落实非恒像相位解。另一方向调中间实位与共同靶，核算离格焦点并验证固定输入收敛。 [任意极异性四行](results/R940-two-regular-phase-stresses-separate-for-every-positive-polar-anisotropy.md) 固定0<μ<1，两正则高频行列式≍μ^{2m}m^{-20/3}，全级数归一导数由Euler积分定号。续任大真背景的非恒像。
+[两种对称性的相位证明、五量同步与实际变形](notes/2026-12-13-1310-the-moving-sphere-and-the-two-nonlinear-inverse-proofs.md)。下一步在三镜或换侧实球上求等纬度量，保持真实极点与腰口二喷，沿同一实物的合格点对继续放大，达到阈值后须在对应背景上落实非恒像相位解。另一方向调中间实位与共同靶，核算离格焦点并验证固定输入收敛。 [奇异行全频定号](results/R940-the-singular-polar-pair-separates-at-every-mode-including-a-radial-mean-test.md) 任意0<μ<1，首个分数项在每个非负频非零，含均值；真极盘独控两偶均值。续放宽准备条件。 [任意极异性四行](results/R940-two-regular-phase-stresses-separate-for-every-positive-polar-anisotropy.md) 固定0<μ<1，两正则高频行列式≍μ^{2m}m^{-20/3}，全级数归一导数由Euler积分定号。续任大真背景的非恒像。
 
 ## B global：有向大幅变腰与两帽的全局延拓
 
