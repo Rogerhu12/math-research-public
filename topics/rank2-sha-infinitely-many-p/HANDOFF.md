@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：6b54bce8ab750048dd6fd6df3944d61327f1b237
+最近读过的提交：9f542afda8dbeb4a5f4d76e8013e26d33b5f6f6b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2950：Ten extra point directions with the original division resolvent and the exact original marked discriminant after one cubic base change
-
-固定三次基变换后有至少 $n^{10}$ 个度 $n=p^{2a}$ 的真除点域，正规线性域、指定原标记判别式、所有可能分歧处局部代数相同。非原成员均不下降。实三次版本有 $n^5$ 个。[完整证明](results/R2950-ten-extra-point-directions-with-the-original-division-resolvent-and-the-exact-original-marked-discriminant-after-one-cubic-base-change.md)。
-
 ### R2951：All-precision old CM jets and the exact conductor valuation of each genuine horizontal reading
 
 导子自身的水平复乘取值，在保留的导子上赋值恰为两个真实增广簇对应主群长度的半和，并有任意精度的旧复乘展开。[完整证明](results/R2951-all-precision-old-cm-jets-and-the-exact-conductor-valuation-of-each-genuine-horizontal-reading.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2952：The squared horizontal old-packet reading recovers the native integral ideal on every tame conductor stratum
 
 在普通强分裂处和非标量辅助素数上，旧环面的真正水平读数平方经角倍乘后给出完整有挠群环中原表平方的理想，包括所有降导子分量。[完整证明](results/R2952-the-squared-horizontal-old-packet-reading-recovers-the-native-integral-ideal-on-every-tame-conductor-stratum.md)。
+
+### R2953：One fixed good Hecke kernel on the whole localized Artin space and its exact integral defect over the two old copies
+
+在保留原半长极值的正密度单素数族上，旧三次 Artin 系统的整个局部化权一尖点空间只取固定 $T_{11}$ 的核，便恰为两个旧副本加唯一循环扭项，不须指定任何 $U$。旧域单位和一枚惰性素理想给出两个独立的标准表示约束。[完整证明](results/R2953-one-fixed-good-hecke-kernel-on-the-whole-localized-artin-space-and-its-exact-integral-defect-over-the-two-old-copies.md)。
