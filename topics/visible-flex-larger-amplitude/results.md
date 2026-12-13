@@ -55,3 +55,5 @@
 - [R3542](results/R3542-a-second-interior-recovery-and-shorter-joins.md) R3526 新初面加过 81/256，四姿及邻域同过线，两内姿均直弦连接 <.035511 ppb。
 
 - [R3475](results/R3475-lower-the-common-b-exterior.md) 原 B 第 21 段真降 >.06551 ppb，替换后第 13 段以外全程 <.406238。
+
+- [R3739](results/R3739-unchanged-b-from-two-thirds-through-the-sixteenth-piece.md) 原 B 第 14–16 段含截接 <.371 ppb，均低于第 10、11 段的已证下界。
