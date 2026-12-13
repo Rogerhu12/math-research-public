@@ -314,3 +314,5 @@
 - R940 已证明 [任大椭圆端](results/R940-the-positive-strip-can-have-arbitrary-elliptic-coefficients.md) 整带只需正定及边界主反射模≤1，谱移与指标零不变。续真盘与一致界。
 
 - R940 已证明 [任意正二型的真极盘](results/R940-a-small-elliptical-polar-disk-gives-the-required-return-for-any-fixed-positive-pole-tensor.md) 椭圆切盘后真非线性盘给出的回传恰合整带指标条件。续全相位与有限核。
+
+- R940 已证明 [椭圆口全临界相带](results/R940-the-elliptical-terminal-solve-with-static-polar-loads-on-the-whole-critical-phase-strip.md) 原圆角静载与任意固定各向异性椭圆极口相容，回传差的高阶项任小。续整球。

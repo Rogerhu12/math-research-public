@@ -420,3 +420,5 @@
 - 2026-12-13 12:27:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任大椭圆端](results/R940-the-positive-strip-can-have-arbitrary-elliptic-coefficients.md) 整带只需正定及边界主反射模≤1，谱移与指标零不变。续真盘与一致界。
 
 - 2026-12-13 12:30:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任意正二型的真极盘](results/R940-a-small-elliptical-polar-disk-gives-the-required-return-for-any-fixed-positive-pole-tensor.md) 椭圆切盘后真非线性盘给出的回传恰合整带指标条件。续全相位与有限核。
+
+- 2026-12-13 12:32:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 [椭圆口全临界相带](results/R940-the-elliptical-terminal-solve-with-static-polar-loads-on-the-whole-critical-phase-strip.md) 原圆角静载与任意固定各向异性椭圆极口相容，回传差的高阶项任小。续整球。
