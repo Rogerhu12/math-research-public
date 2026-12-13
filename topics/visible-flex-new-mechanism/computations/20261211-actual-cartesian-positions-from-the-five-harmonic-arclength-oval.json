@@ -69,7 +69,7 @@
   0.958,
   1
  ],
- "continuation": "Use only the actual initial map in the 142-piece motion, including the first link spline. Bound its radius independently of any subsequent trajectory.",
+ "continuation": "Short coarse derivative certificate. Bound every radial base control, Taylor-mode coefficient, and all additional spline data on the entire actual 142 pieces.",
  "perimeter_scale": 1.0477,
  "arclength_modes": [
   1.2862,
@@ -84,7 +84,7 @@
  "first_motion": 0,
  "start_eta": 0,
  "modes": 27,
- "outer": 1.493215,
+ "outer": 1.49384,
  "speed_knots": [
   0,
   0.032,
@@ -111,10 +111,10 @@
    "zip": "fad7e5d01e0619bb986432f6276e5362b39d607fcd2115370d8d4a848a382ea7"
   },
   {
-   "id": 16620128550,
+   "id": 16616091789,
    "input": "annulus/local-0.npz",
-   "sha": "9fc656368ca501aac102a496956fbac899ac980b30d701db7304a7bba2089a77",
-   "zip": "132c44cc279ee8ffecd83669fb6b069736f2e7ea57d98bac9105504a8fed0d5d"
+   "sha": "614038f44aca8fe6b670021bbe94e1c11a74f5561c396517e326ef49c28d8d1e",
+   "zip": "4e5a6bb9ca6f85038411001d005dc68c71f598bb5b65568240f4bea10342eecb"
   }
  ],
  "gap": 0.896736,
@@ -191,7 +191,7 @@
  "order": 17,
  "trial_depth": 22,
  "mark_tolerance": 1e-10,
- "stop_after": 200,
+ "stop_after": 300,
  "waist": 12,
  "point_pressure": 112,
  "introduce": false,
@@ -528,5 +528,110 @@
   "5a09f1bca3592d7619d2d1cdde2c77e1f94403a53e8f575012fb48897c2315a6",
   "2a7d923374b8ac3164ad7c0965ece526bfca31caa5ed358f7879ecd0a741de09"
  ],
- "gram": "multiply by an exact half"
+ "gram": "multiply by an exact half",
+ "bumps": [
+  {
+   "knots": [
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "amp": [
+    2.65e-8,
+    4.72e-8
+   ]
+  },
+  {
+   "knots": [
+    12,
+    14,
+    15,
+    16,
+    18
+   ],
+   "amp": [
+    3.64e-8,
+    6.92e-8
+   ]
+  },
+  {
+   "knots": [
+    11,
+    13,
+    15,
+    17,
+    19
+   ],
+   "amp": [
+    1.04e-7,
+    1.94e-7
+   ]
+  }
+ ],
+ "directions": [
+  [
+   0.99959,
+   0.02311,
+   -0.01671
+  ],
+  [
+   0.99956,
+   0.02741,
+   -0.01157
+  ]
+ ],
+ "refine": 3,
+ "depth_max": 10,
+ "ppm": [
+  77,
+  80,
+  83,
+  86,
+  88,
+  90,
+  92,
+  94,
+  96,
+  98,
+  100,
+  102,
+  104,
+  106,
+  108
+ ],
+ "subdiv": 12,
+ "certified": 106,
+ "degree": 2,
+ "budgets": [
+  1,
+  3,
+  5,
+  10,
+  15,
+  20,
+  25,
+  30,
+  33,
+  45,
+  55,
+  65,
+  100
+ ],
+ "region": [
+  0,
+  1
+ ],
+ "shortfiles": [
+  "ff044b86e967f652aea54e2f1e19594ab9dd5d8effc1dd811831e72f310c4a5c",
+  "b86b8136a31ca3d41fcfab2bcc3a29a43cd829bf589c1668d070dd8cab6d9198",
+  "04cc06985a3ba2fefe47960d39698267b65e276fc1dc51cabff0360a1289c366",
+  "bfd48acf256ef7029094021a4eef89e4b2113bf9683769f7c8df1ba6b6258709",
+  "9f808954aa5eec513ed175086b4391f262c0234a85591507fcf06268b61d7868",
+  "e793d564a4d727f71a64c5f33b2edd878f2dede602a25c25a496a112859b4c5d",
+  "eee063d58283b567ebfc15e76181987bf804d0d4fd12c26a0aa24f63c362b0f4",
+  "d8ce430d54349ddedce8d02b125b01271c03919c5d0e97c34f3e3748b2f783b8"
+ ],
+ "joinfile": "9fc656368ca501aac102a496956fbac899ac980b30d701db7304a7bba2089a77"
 }
