@@ -39,3 +39,7 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 ### R3295：Two extra wild layers detect the exact global Heegner vanishing order and its first nonzero original strict class at every study prime
 
 两层附加野深度检测真实整体 Heegner 消失阶，在每个研究素数处得到首个非零的原严格类。[完整证明](results/R3295-two-extra-wild-layers-detect-the-exact-global-heegner-vanishing-order-and-its-first-nonzero-original-strict-class-at-every-study-prime.md)。
+
+### R3296：Almost all height in each primitive Miller shift is squarefree and its rational primes read the original cyclotomic Frobenius digit
+
+用所引随底域变化的 sharp higher abc 形式化结论，原始 Miller 平移的单重因子占几乎全部高度，底下每个有理素数都满足 $q^{p-1}\equiv1\bmod p^{1+t_b}$。整群无限将迫使极大的有理素因子。此条保留该外部输入，主目标不依赖它。[完整证明](results/R3296-almost-all-height-in-each-primitive-miller-shift-is-squarefree-and-its-rational-primes-read-the-original-cyclotomic-frobenius-digit.md)。
