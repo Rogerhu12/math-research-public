@@ -38,10 +38,6 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 
 ## 新增数学结论
 
-### R3275：One inert rational prime preserves the entire residual wild orbit of each original Heegner row at all deep levels
-
-一枚有理惰素数可在所有充分深层保全指定原 Heegner 行的完整剩余野轨道。[完整证明](results/R3275-one-inert-rational-prime-preserves-the-entire-residual-wild-orbit-of-each-original-heegner-row-at-all-deep-levels.md)。
-
 ### R3276：The exact two-row Cassels–Tate determinant for the original split derivative and the cancellation of every strict rational test
 
 原分裂导数的 Cassels–Tate 两行行列式可逐项写出，所有严格有理检验在其中相消。[完整证明](results/R3276-the-exact-two-row-cassels-tate-determinant-for-the-original-split-derivative-and-the-cancellation-of-every-strict-rational-test.md)。
@@ -53,3 +49,7 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 ### R3278：The first two full congruence depths on the entire Steinberg sign cube and separation of its true branches by preassigned good inert primes
 
 全惰升层每个符号的真好迹在两倍同余深度内有显式低次展开。预给小惰好素数即可在第一个新位分离全部真实符号。[完整证明](results/R3278-the-first-two-full-congruence-depths-on-the-entire-steinberg-sign-cube-and-separation-of-its-true-branches-by-preassigned-good-inert-primes.md)。
+
+### R3279：The global residual Selmer lines of the two genuine Heegner socles and an inert-prime test against the original rational points
+
+两真 Heegner 行的最高非零野差分给出原全局剩余 Selmer 线。惰素数处可与原有理点进行比较。[完整证明](results/R3279-the-global-residual-selmer-lines-of-the-two-genuine-heegner-socles-and-an-inert-prime-test-against-the-original-rational-points.md)。
