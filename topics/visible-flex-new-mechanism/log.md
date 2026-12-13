@@ -182,3 +182,5 @@
 - 2026-12-13 07:59:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[首隙四短三次](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 8个三分点焦≤.99530，4条曲线内部都越焦，最高1.39459。续11时共修。
 
 - 2026-12-13 07:59:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[三物场时间二次](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md) 共移中面、一阶、二阶同求，步.008抽样38.68→27.29 ppm，.02细层越焦。
+
+- 2026-12-13 08:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 B 已证 [真实渐近方向沿边扫过，逐点固定缺盘全部法向喷](results/R940-the-moving-asymptotic-directions-fix-every-boundary-jet-and-exclude-one-analytic-disk-on-the-three-pole-handle.md)。1024整时胞及每弧256纬胞，单侧仅共一喷亦强制gauss法喷；逐相按空间稠密避免求任意高阶时导。继续用双曲入射带作内接缝。

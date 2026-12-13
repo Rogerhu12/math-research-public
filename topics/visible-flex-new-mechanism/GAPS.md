@@ -52,6 +52,8 @@
 
 * [三极实柄两岸同时加宽的公共平片](results/R940-a-fixed-flat-region-of-area-over-008735-on-the-thick-moving-three-pole-handle.md#the-opposite-bank-can-be-widened-at-the-same-time)在纬504–514新增固定平度量面积合计>.15661，负/正Fermi高度分别趋近.158/.118。两侧143/126个整时区间、互岸凸支撑共同证全柄滚球半径.87，初径<8.6578。剩余整张闭补盘仍须同度量且同管。
 
+* [真实渐近方向沿边扫过，逐点固定缺盘全部法向喷](results/R940-the-moving-asymptotic-directions-fix-every-boundary-jet-and-exclude-one-analytic-disk-on-the-three-pole-handle.md)。两处每相被迫负K<−.25986923/−.13981813，固定两小弧要求任何共靶光滑接盘逐阶吻合原螺面。覆盖原岸和负极小圆的单张空间解析盘由螺运动切向性严排；余盘需内部真接缝、光滑非解析过渡，或在精化时失去统一解析控制。
+
 ## 独立运动与已知硬限制
 
 * [三积分等面积闭球](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#the-complete-marked-equiareal-three-integral-sphere-attains-the-required-normal-radius)已有全时管≥.815286、同相两宏和逐材等面积。另一个42步双积分球的[任意无标配准误差>.0037](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#every-unmarked-registration-of-the-complete-two-integral-sphere-has-error-greater-than-00037)，该母需要改变物形。不同实体间的几何和能量界分见两卷。

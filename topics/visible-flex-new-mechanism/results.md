@@ -269,3 +269,5 @@
 - R940 已证明 [内倾大弯的转动负肩](results/R940-a-rotating-rigid-saddle-on-both-roofs-of-an-inward-turning-U.md) B2.24、角1.95、H1.30，初径<9.97管>1材>3.014像>1.75。内壁上初角1.84–1.90至|v|1.401同g转>1.788，实接上下双肩。续全硬距。
 
 - R940 已证明 [负肩至全部四边](results/R940-the-whole-inward-arm-boundary-distance-test-extends-to-the-moving-saddle-on-both-roofs.md) 初角1.84–1.90，|v|≤H+.026 含真弯片。21828叶、8385点，新增硬标不损初闭距全时端弦门。续扩大可支付的曲片。
+
+- R940 已证明 [真实渐近方向沿边扫过，逐点固定缺盘全部法向喷](results/R940-the-moving-asymptotic-directions-fix-every-boundary-jet-and-exclude-one-analytic-disk-on-the-three-pole-handle.md)。两处每相被迫负K<−.25986923/−.13981813，固定两小弧要求任何共靶光滑接盘逐阶吻合原螺面。覆盖原岸和负极小圆的单张空间解析盘由螺运动切向性严排；余盘需内部真接缝、光滑非解析过渡，或在精化时失去统一解析控制。
