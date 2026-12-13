@@ -38,10 +38,6 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 
 ## 新增数学结论
 
-### R3280：A finite set of mutually compatible split primes forces integral divisibility of all higher mixed derivatives of the original points
-
-有限多个兼容分裂辅助素数足以强迫原真点的所有更高混合导数整除。[完整证明](results/R3280-a-finite-set-of-mutually-compatible-split-primes-forces-integral-divisibility-of-all-higher-mixed-derivatives-of-the-original-points.md)。
-
 ### R3281：One prime in a fixed integral Hecke operator presents the whole cyclic winding test simultaneously at arbitrary depth
 
 一个固定整数 Hecke 多项式只代入一枚可变良素数 $t$，其幂在原格上精确代替任意重所有旧 Hecke 差的像之和。所有竞争分量上它都是单位，在各标记线上可独立指定任意有限精度。可取同一 $t$ 兼顾有限多个惰素互异的共同升层。[完整证明](results/R3281-one-prime-in-a-fixed-integral-hecke-operator-presents-the-whole-cyclic-winding-test-simultaneously-at-arbitrary-depth.md)。
@@ -49,3 +45,7 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 ### R3282：The exact denominator of every individual native sign projector in the good Hecke algebra, all higher Walsh divisibilities, and effective joint Galois independence
 
 $m=2h$ 个标记的符号立方上，每一真单支好 Hecke 投影及全导理想的精确分母都是 $p^{ha}$。证明高阶 Walsh 整除和联合 Galois 像的有效主同余深度。[完整证明](results/R3282-the-exact-denominator-of-every-individual-native-sign-projector-in-the-good-hecke-algebra-all-higher-walsh-divisibilities-and-effective-joint-galois-independence.md)。
+
+### R3283：The characteristic-zero strict class on the original curve and an inert finite-field criterion for finiteness of the entire usual primary
+
+严格特化给原曲线上的特征零类，可由惯性处有限域比较检验整个通常主部有限性。[完整证明](results/R3283-the-characteristic-zero-strict-class-on-the-original-curve-and-an-inert-finite-field-criterion-for-finiteness-of-the-entire-usual-primary.md)。
