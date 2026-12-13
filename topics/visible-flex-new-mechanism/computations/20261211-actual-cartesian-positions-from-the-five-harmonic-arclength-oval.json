@@ -5,7 +5,7 @@
  "start_K": -0.25,
  "pole_curvature": 1.4904758947841807,
  "length": 2.285732426255858,
- "R": 0.298773,
+ "R": 0.298732,
  "knots": [
   0,
   0.008,
@@ -69,7 +69,7 @@
   0.958,
   1
  ],
- "continuation": "Use the true start and exchange end of the repaired 43 links, including the new one-tenth diameter. Enclose the actual initial marked x velocity, identify the three shared fields and test all 28 interior cubics and their reflections with the increased tube radius at 148 ppm.",
+ "continuation": "Repair the two 120-panel interior fields at once on the 28 short first-half arcs and their exchanges. Use the signed principal curvature and the hot full Gram inequalities at eleven interior times. Select a line-search step using the independent 24-subdivision test and price the result on 36 subdivisions.",
  "perimeter_scale": 1.0477,
  "arclength_modes": [
   1.2862,
@@ -84,7 +84,7 @@
  "first_motion": 0,
  "start_eta": 0,
  "modes": 27,
- "outer": 1.49384,
+ "outer": 1.49314,
  "speed_knots": [
   0,
   0.032,
@@ -111,10 +111,10 @@
    "zip": "fad7e5d01e0619bb986432f6276e5362b39d607fcd2115370d8d4a848a382ea7"
   },
   {
-   "id": 16616091789,
+   "id": 16636607032,
    "input": "annulus/local-0.npz",
-   "sha": "614038f44aca8fe6b670021bbe94e1c11a74f5561c396517e326ef49c28d8d1e",
-   "zip": "4e5a6bb9ca6f85038411001d005dc68c71f598bb5b65568240f4bea10342eecb"
+   "sha": "26e3edce00de500c7a6c47f5ae05843496fc3d7f45376748a7a4d597f8c9c2c6",
+   "zip": "3f2f6a47eb155cf0334c742cf2ccb61e8f5eefbd419a551a77f4025e52b9951f"
   }
  ],
  "gap": 0.896736,
@@ -134,7 +134,7 @@
   0.972,
   1
  ],
- "odd_terms": 0,
+ "odd_terms": 5,
  "chunk": 380,
  "tolerance": 2e-8,
  "center": 0.5,
@@ -146,28 +146,15 @@
  ],
  "radial_bound": 1.49112,
  "check": {
-  "az": 247,
-  "shift": 0.331,
   "off": [
    0,
-   0.00008,
-   0.022266666666666667,
-   0.08893333333333334,
-   0.15560000000000002,
-   0.22226666666666667,
-   0.2889333333333333,
-   0.35559999999999997,
-   0.4222666666666666,
-   0.48893333333333333,
-   0.5556,
-   0.6222666666666666,
-   0.6889333333333333,
-   0.7555999999999999,
-   0.8222666666666666,
-   0.8889333333333334,
-   0.9556,
-   0.994,
-   0.9995
+   0.034,
+   0.135,
+   0.3,
+   0.47,
+   0.644,
+   0.815,
+   0.963
   ]
  },
  "seam_order": 7,
@@ -183,19 +170,53 @@
   16
  ],
  "fit": [],
- "limit": 0.000148,
- "ng": 1,
- "quadrant": 240,
- "depth": 17,
- "max_angle": 12,
- "order": 17,
- "trial_depth": 22,
- "mark_tolerance": 1e-10,
- "stop_after": 850,
  "waist": 12,
  "point_pressure": 112,
  "introduce": false,
- "corrections": [
+ "split": true,
+ "insert": [
+  [
+   4,
+   2
+  ],
+  [
+   9,
+   6
+  ],
+  [
+   14,
+   11
+  ],
+  [
+   18,
+   16
+  ]
+ ],
+ "old": [
+  18,
+  0,
+  9,
+  14,
+  4
+ ],
+ "repair": true,
+ "probe": {
+  "az": 112,
+  "shift": 0.5,
+  "off": [
+   0,
+   0.012,
+   0.095,
+   0.265,
+   0.434,
+   0.568,
+   0.741,
+   0.872,
+   0.986
+  ]
+ },
+ "full": 960,
+ "past": [
   {
    "angular": 24,
    "az": 117,
@@ -311,71 +332,134 @@
    "ratio": 0.71,
    "guard": 0.993,
    "dual": 86
+  },
+  {
+   "angular": 120,
+   "az": 360,
+   "off": [
+    0,
+    0.113,
+    0.336,
+    0.525,
+    0.745,
+    0.934,
+    0.999
+   ],
+   "add": [
+    0.0521185,
+    0.11699999999999999,
+    0.15644999999999998,
+    0.19807,
+    0.26033300000000004,
+    0.42105000000000004,
+    0.002,
+    0.0045,
+    0.0105,
+    0.0145,
+    0.023,
+    0.027,
+    0.031,
+    0.036,
+    0.044,
+    0.073,
+    0.104,
+    0.139,
+    0.177,
+    0.203,
+    0.214,
+    0.22,
+    0.23,
+    0.246,
+    0.292,
+    0.354,
+    0.515,
+    0.69,
+    0.001,
+    0.003,
+    0.006,
+    0.0074,
+    0.0093,
+    0.0116,
+    0.013,
+    0.0153,
+    0.017,
+    0.0198,
+    0.021,
+    0.025,
+    0.028,
+    0.033,
+    0.038,
+    0.0395,
+    0.047,
+    0.061,
+    0.081,
+    0.0856,
+    0.097,
+    0.12,
+    0.1446,
+    0.164,
+    0.191,
+    0.2073,
+    0.225,
+    0.309,
+    0.42,
+    0.574,
+    0.78,
+    0.95
+   ],
+   "mu": 0.000016,
+   "steps": 18,
+   "ratio": 0.703,
+   "guard": 0.9934,
+   "dual": 101
+  },
+  {
+   "angular": 40,
+   "add": [
+    0.0521185,
+    0.11699999999999999,
+    0.15644999999999998,
+    0.19807,
+    0.26033300000000004,
+    0.42105000000000004
+   ],
+   "az": 160,
+   "off": [
+    0,
+    0.235,
+    0.55,
+    0.86
+   ],
+   "guard": 0.9924
+  },
+  {
+   "az": 240,
+   "angular": 60,
+   "add": [
+    0.0521185,
+    0.11699999999999999,
+    0.15644999999999998,
+    0.19807,
+    0.26033300000000004,
+    0.42105000000000004,
+    0.0145,
+    0.073,
+    0.139,
+    0.177,
+    0.246,
+    0.27,
+    0.275,
+    0.292
+   ],
+   "off": [
+    0,
+    0.31,
+    0.69
+   ],
+   "guard": 0.99265
   }
  ],
- "split": true,
- "insert": [
-  [
-   4,
-   2
-  ],
-  [
-   9,
-   6
-  ],
-  [
-   14,
-   11
-  ],
-  [
-   18,
-   16
-  ]
- ],
- "old": [
-  18,
-  0,
-  9,
-  14,
-  4
- ],
- "repair": true,
- "probe": {
-  "az": 112,
-  "shift": 0.5,
-  "off": [
-   0,
-   0.012,
-   0.095,
-   0.265,
-   0.434,
-   0.568,
-   0.741,
-   0.872,
-   0.986
-  ]
- },
- "full": 241,
- "witnesses": [
-  [
-   0.028228,
-   0.336953155274615
-  ],
-  [
-   0.000956,
-   0.19325254493691155
-  ]
- ],
- "arcfiles": [
-  "b2dbf6b9b7adf49a39dcec1b4282ba0cd063fa64c277c3f73879ee52abb23e3e",
-  "d741d8dfb1d561742d87c298a0255749028043b776d5fb0f5eb1b1233adb0d53",
-  "7546832f679b5057a8b44d5e64fbbe216e7fa6e0ac65da0f32d95c8650331a57",
-  "d61e849e9ae67b3f44b22da2c6c12e002c62ec40dc65204a12f1267390290ba8",
-  "c35e222f9528057654f22ac1a987b547ea74539a843797c9504a51cb8c2420af",
-  "306ef463834d81799759ea5456bbd79db43dbc152266440597cf2522295f0592",
-  "23955dfc8737495537cfe2edcfd89a72d5606392692cc09817a198183f78bb5e",
-  "ab3f2d5cc20eb3d1acb6f75851ef9f18735cce3d6a1b3a7e6a4d330f9104efee"
- ],
+ "slices": 36,
  "pairs": [
   [
    0,
@@ -410,65 +494,16 @@
    9
   ]
  ],
- "original": [
-  [
-   9,
-   11
-  ],
-  [
-   16,
-   18
-  ],
-  [
-   0,
-   2
-  ],
-  [
-   6,
-   9
-  ],
-  [
-   2,
-   4
-  ],
-  [
-   4,
-   6
-  ],
-  [
-   11,
-   14
-  ],
-  [
-   14,
-   16
-  ]
- ],
- "subfiles": [
-  "a54c2818b11197238313824407440bedd3324844db1cda410ea3cfc391859df0",
-  "12b21254c8e24654426e112e8e432bd7f4bb55a8b0890a9feb71767adf87bd12",
-  "53cdef1c9cb86579a165a4f637aba967335670c15157bbb46408b9c08e068556",
-  "7db425c1f8625efb19758da6abbe609a5282a9750c0175d9f19d2dc5fdca6639",
-  "af36922be839e3a5dcad12b6ef3b5406bcb390d22fed90d3aa7305670fb492e6",
-  "a9588453e3ec2da0505ba3c407edb54dabf1945bfa513d3b74fe408fcffa4a3a",
-  "3e42d13ba465d005be5b801ee274235c549ed76c6976a87135a104274cba566e",
-  "b267f2f710553a2118739bcce065a6173c1775d01611a84f36763178bfb938b4"
- ],
- "first": 1,
- "last": 8,
- "shortfiles": [
-  "ff044b86e967f652aea54e2f1e19594ab9dd5d8effc1dd811831e72f310c4a5c",
-  "b86b8136a31ca3d41fcfab2bcc3a29a43cd829bf589c1668d070dd8cab6d9198",
-  "04cc06985a3ba2fefe47960d39698267b65e276fc1dc51cabff0360a1289c366",
-  "bfd48acf256ef7029094021a4eef89e4b2113bf9683769f7c8df1ba6b6258709",
-  "9f808954aa5eec513ed175086b4391f262c0234a85591507fcf06268b61d7868",
-  "e793d564a4d727f71a64c5f33b2edd878f2dede602a25c25a496a112859b4c5d",
-  "eee063d58283b567ebfc15e76181987bf804d0d4fd12c26a0aa24f63c362b0f4",
-  "d8ce430d54349ddedce8d02b125b01271c03919c5d0e97c34f3e3748b2f783b8"
- ],
- "restart": "Supply the missing de Casteljau routine in the initial diameter test. No changes to any positions or thresholds.",
- "extra": {
+ "arc": {
   "angular": 120,
+  "az": 480,
+  "off": [
+   0,
+   0.197,
+   0.406,
+   0.623,
+   0.85
+  ],
   "add": [
    0.0521185,
    0.11699999999999999,
@@ -530,8 +565,183 @@
    0.574,
    0.78,
    0.95
-  ]
+  ],
+  "mu": 0.00175,
+  "steps": 5,
+  "ratio": 0.39,
+  "guard": 0.99,
+  "dual": 41
  },
- "joinfile": "9fc656368ca501aac102a496956fbac899ac980b30d701db7304a7bba2089a77",
- "affine": "3fea7bb908468b2d53824bcfcee8d9536aeafda66fe6560ae56b5641dbf3f6f7"
+ "arcfiles": [
+  "b2dbf6b9b7adf49a39dcec1b4282ba0cd063fa64c277c3f73879ee52abb23e3e",
+  "d741d8dfb1d561742d87c298a0255749028043b776d5fb0f5eb1b1233adb0d53",
+  "7546832f679b5057a8b44d5e64fbbe216e7fa6e0ac65da0f32d95c8650331a57",
+  "d61e849e9ae67b3f44b22da2c6c12e002c62ec40dc65204a12f1267390290ba8",
+  "c35e222f9528057654f22ac1a987b547ea74539a843797c9504a51cb8c2420af",
+  "306ef463834d81799759ea5456bbd79db43dbc152266440597cf2522295f0592",
+  "23955dfc8737495537cfe2edcfd89a72d5606392692cc09817a198183f78bb5e",
+  "ab3f2d5cc20eb3d1acb6f75851ef9f18735cce3d6a1b3a7e6a4d330f9104efee"
+ ],
+ "arc_archive": 16611555276,
+ "arc_digest": "5d7100df2503b853b3180d8feacbe20504fc678f218cc7e4b1054c09da853fb6",
+ "original": [
+  [
+   9,
+   11
+  ],
+  [
+   16,
+   18
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   6,
+   9
+  ],
+  [
+   2,
+   4
+  ],
+  [
+   4,
+   6
+  ],
+  [
+   11,
+   14
+  ],
+  [
+   14,
+   16
+  ]
+ ],
+ "div": 4,
+ "subfiles": [
+  "a54c2818b11197238313824407440bedd3324844db1cda410ea3cfc391859df0",
+  "12b21254c8e24654426e112e8e432bd7f4bb55a8b0890a9feb71767adf87bd12",
+  "53cdef1c9cb86579a165a4f637aba967335670c15157bbb46408b9c08e068556",
+  "7db425c1f8625efb19758da6abbe609a5282a9750c0175d9f19d2dc5fdca6639",
+  "af36922be839e3a5dcad12b6ef3b5406bcb390d22fed90d3aa7305670fb492e6",
+  "a9588453e3ec2da0505ba3c407edb54dabf1945bfa513d3b74fe408fcffa4a3a",
+  "3e42d13ba465d005be5b801ee274235c549ed76c6976a87135a104274cba566e",
+  "b267f2f710553a2118739bcce065a6173c1775d01611a84f36763178bfb938b4"
+ ],
+ "solveSteps": [
+  [
+   0.000071,
+   0.41,
+   42
+  ],
+  [
+   0.000012,
+   0.536,
+   55
+  ],
+  [
+   0.0000024,
+   0.65,
+   69
+  ],
+  [
+   6e-7,
+   0.72,
+   91
+  ],
+  [
+   0.000004,
+   0.63,
+   71
+  ]
+ ],
+ "centerfiles": [
+  "3aef3ae2fd177de96117036313869f5cadd588504cd8df791bbf698cd7479467",
+  "4764d6bcb22b42e138f11c3fd8b827dfa8769d0347ce995fadeb60e190bd9969",
+  "1da86648bcd9cdcdc4a3aeb0dc75b3f145ff0d968083c92be9a6623daa9ceaa7",
+  "6f1ef5a50883a42f082f15f53cd512686a106118ed00579108f7d9579b9d935e",
+  "dc033a86303e5e34fb293e0f0c6af2928cf8fe2c2a801492aec25976d22bf33c",
+  "76b4be79224d010b10b751268873ea384529a4e4e58d4661d071f535b9739bd6",
+  "24e48ee6c2054fe3d2ff4b0a105ba7cb5e7cc7e4dd733b8d4cb51ca9fe7ee903",
+  "96c14b8e72ff06b14876d1bdd30a5689b0ea52a8045a66f931d38f176fbcced8",
+  "a39dffc2d58005fbad7842e93155786b75f7d5372675bb579326040121b93536",
+  "e7e44cd77df66310359ee19f758b827fce6c34a7e9269e02037b9b55833159a7",
+  "192595c9334f69db6f3d55243ad574f3e5997582e231895662e012f68d3f1fa0",
+  "692ec2bbec2e3c4ab900506556b9163a863dcdce0c5cc27a2c7c6c583fa179e1",
+  "01029e8f4fdcd68712f277dbb9749271799fa0e96d4839aa4e2c59980086e9b9",
+  "e6d168e5010d659fdf38c7b208197ec8b757733475850d0479b9adb9fba0cfb5",
+  "72a577720247a6a11d1dfe42c41c0df70df99c514243991f1b7eed302e5c74d5",
+  "013a46b435820765746a3e22a42c0a5a5541ca55f699734656a980fdccb4af62",
+  "81972d000b8777ca54d74c2ce70ce6f9d772e7ebae7935188951544d2858bf78",
+  "b9acd3c6e60e0846dc64fa75b8730d5b2c531836341f181c7f152f2fa613ae25",
+  "315233b5bc5d743379828549392e93e4b7254db740baedd268e0cc73a9048a88",
+  "fb3a4498e38f67ebbb661b929f125fe54a3fb4d171fe6ccca0e7cc1df94c7a2e",
+  "c862538d06e927a6e350bbb033f3b54f440def825e4436daa24bb5cf16a55916",
+  "482a6c47b01e1bcd5ad8ede030d4470414cf3e206f9a46398728a37b05d80f6d",
+  "7119fb51c7b522988b6d0f76042cce905f6c721bf97884b2491f7436500385ee",
+  "96f060b9a460d68eddf412e1b16decd706adb8696dc1023744dbb80d08468f8a"
+ ],
+ "shortfiles": [
+  "cc7c7497f6efa73a1d60fb4bcd813ace03d8018bcac810f506b497d2ee1c2671",
+  "b86b8136a31ca3d41fcfab2bcc3a29a43cd829bf589c1668d070dd8cab6d9198",
+  "04cc06985a3ba2fefe47960d39698267b65e276fc1dc51cabff0360a1289c366",
+  "bfd48acf256ef7029094021a4eef89e4b2113bf9683769f7c8df1ba6b6258709",
+  "9f808954aa5eec513ed175086b4391f262c0234a85591507fcf06268b61d7868",
+  "e793d564a4d727f71a64c5f33b2edd878f2dede602a25c25a496a112859b4c5d",
+  "eee063d58283b567ebfc15e76181987bf804d0d4fd12c26a0aa24f63c362b0f4",
+  "d8ce430d54349ddedce8d02b125b01271c03919c5d0e97c34f3e3748b2f783b8"
+ ],
+ "centerId": 16651042087,
+ "centerZip": "6b930d33f348742109fd4beba50b507f3d7a8dea58a1f6cb07012a7c339d5e1b",
+ "samples": 12,
+ "innerfiles": [
+  "843ec9d29bcf96b3fb945cd5c6e9efddbd212079427d20111642d9dc3d5d4fee",
+  "002c62089640a71236eefbcd911288d528df9ce8a5c40d59e881b1430b61902c",
+  "03a8ccc60524034c546bb08cec7fd270b46141b1de632d7c75fbfbc9ea474cd3",
+  "7d39121fb3f753cdcefc5b2466ed454e0cbf0cf316266a46a9e94bb4cccdd835",
+  "359a537f7263707315f2370fa352b0a1f67e9544745aca521783825536b54a54",
+  "efdf89556c270fe0ff5876ab4edb52c11b040c06f7a05087a2cbd962820fc726",
+  "456c0cea35a78a8b0551109f39db49cdf6dabe3a5daf89eec78af58fe1ecb687"
+ ],
+ "inner_id": 16654563604,
+ "inner_digest": "3021e828b4b046c01d965d679e46fc4b2e4bab7bfffe93944499238d5a87d78a",
+ "cap": 4200,
+ "pairsteps": [
+  [
+   0.031,
+   0.000017,
+   0.994,
+   0.000082,
+   108
+  ],
+  [
+   0.0067,
+   0.0000039,
+   0.9936,
+   0.000078,
+   144
+  ],
+  [
+   0.0016,
+   5.9e-7,
+   0.993,
+   0.000081,
+   165
+  ],
+  [
+   0.026,
+   1.84e-7,
+   0.9934,
+   0.000085,
+   182
+  ],
+  [
+   0.0005,
+   7e-8,
+   0.9929,
+   0.000085,
+   193
+  ]
+ ]
 }
