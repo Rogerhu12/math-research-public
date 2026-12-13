@@ -29,6 +29,8 @@
 
 ## C exact jet extension
 
+[全角移只算每纬两种直径](results/R940-the-whole-shift-amplitude-between-two-diameters-on-each-material-parallel.md)。每纬 (水平半径,高) 的合格点对给真实时相的材距下界，反转材料角的三维曲线直径给整时上界。 续真球固定参数精测。
+
 [镜球角移材距的最优刚配](results/R940-sharp-rigid-registration-of-the-mirror-sphere-and-a-circle-test-at-any-shift.md)。平腰四分之一转全局对齐精确，鞍腰合标在同号高处可取全弦，任角在阈内只须验一个圆周角。 续奇腰各纬射击和振幅优化。
 
 [四分之一转并上下反射的奇腰共振](results/R940-a-waist-resonance-with-alternating-heights-and-two-arithmetic-gaps-on-a-thick-Airy-sphere.md)。已证 D<7.95、reach≥.90，腰实解析偶，唯一 j=2 虚变对两轴腰高反号。γ=π/√8，光滑化的两相位和全高模 Green 估计均保。 续查大幅的各纬竖向与径向合标及实际双号。
