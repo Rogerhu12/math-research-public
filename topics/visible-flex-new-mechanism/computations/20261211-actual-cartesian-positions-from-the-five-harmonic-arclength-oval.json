@@ -69,7 +69,7 @@
   0.958,
   1
  ],
- "continuation": "Enclose the middle area by integrating the supporting linear form of the determinant root and its full spectral spread.",
+ "continuation": "Find a sufficient initial radius for the time-dependent area normalization. Rebuild exact initial positions, then test an increasing list on any panels exceeding the tightest target.",
  "perimeter_scale": 1.0477,
  "arclength_modes": [
   1.2862,
@@ -84,7 +84,7 @@
  "first_motion": 0,
  "start_eta": 0,
  "modes": 27,
- "outer": 1.49384,
+ "outer": 1.493839,
  "speed_knots": [
   0,
   0.032,
@@ -191,7 +191,7 @@
  "order": 17,
  "trial_depth": 22,
  "mark_tolerance": 1e-10,
- "stop_after": 300,
+ "stop_after": 200,
  "waist": 12,
  "point_pressure": 112,
  "introduce": false,
@@ -529,98 +529,15 @@
   "2a7d923374b8ac3164ad7c0965ece526bfca31caa5ed358f7879ecd0a741de09"
  ],
  "gram": "multiply by an exact half",
- "bumps": [
-  {
-   "knots": [
-    13,
-    14,
-    15,
-    16,
-    17
-   ],
-   "amp": [
-    2.65e-8,
-    4.72e-8
-   ]
-  },
-  {
-   "knots": [
-    12,
-    14,
-    15,
-    16,
-    18
-   ],
-   "amp": [
-    3.64e-8,
-    6.92e-8
-   ]
-  },
-  {
-   "knots": [
-    11,
-    13,
-    15,
-    17,
-    19
-   ],
-   "amp": [
-    1.04e-7,
-    1.94e-7
-   ]
-  }
- ],
- "directions": [
-  [
-   0.99959,
-   0.02311,
-   -0.01671
-  ],
-  [
-   0.99956,
-   0.02741,
-   -0.01157
-  ]
- ],
- "refine": 3,
- "depth_max": 10,
- "ppm": [
-  77,
-  80,
-  83,
-  86,
-  88,
-  90,
-  92,
-  94,
-  96,
-  98,
-  100,
-  102,
-  104,
-  106,
-  108
- ],
- "subdiv": 12,
- "certified": 106,
- "degree": 2,
- "budgets": [
-  1,
-  3,
-  5,
-  10,
-  15,
-  20,
-  25,
-  30,
-  33,
-  45,
-  55,
-  65,
-  100
- ],
- "region": [
-  0,
-  1
+ "rtests": [
+  1.493218,
+  1.49339,
+  1.49362,
+  1.493705,
+  1.49377,
+  1.4938,
+  1.49382,
+  1.493839,
+  1.49384
  ]
 }
