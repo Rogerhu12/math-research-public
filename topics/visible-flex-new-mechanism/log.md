@@ -380,3 +380,5 @@
 - 2026-12-13 16:58:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[八阶整球实算](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 三转坡宽.04，二四六八阶端点采样触1 ppm时轴差比.00129、.00539、.00980、.01342，末焦.11172。续同幅精化。
 
 - 2026-12-13 UTC · Global route. The Beltrami chart and its logarithmic Jacobian give explicit linear-error bounds for signed curvature tested against fixed material weights. [Proof](results/R940-signed-material-curvature-tests-have-linear-metric-error-in-an-initial-isothermal-disk.md).
+
+- 2026-12-13 17:00:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[软经速实改](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) .18055D、焦.09197D、1372 ppm，末.15921D、焦.09810D、41 ppm。续离腰三维换轴。 九阶中心验算变量同名已改，重算中。

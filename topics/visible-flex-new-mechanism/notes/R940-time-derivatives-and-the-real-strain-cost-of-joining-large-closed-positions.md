@@ -401,3 +401,13 @@ The signed half-chord difference between opposite amplitudes is represented by t
 - fields0.json SHA-256 ca5ca98454d32c61547d06525d1cd7b6510cdf8f6dc34372f91409dda65f6fff.
 - fields2.json SHA-256 7f3686eca3bf2cb69157bfbab3a6bbdc23da1e7ff5615804a0b60c648beb0fd6.
 - fields1.json SHA-256 af572531b1152a51dd404ceb140816db8a0844e7fa6d30eab3fbd2c0161b7959.
+
+## Releasing the hard meridian speed constraint
+
+**Numerical evidence.** [A soft two-sided meridian penalty](https://github.com/Rogerhu12/math-research-public/blob/c7a5f68064e2930fadd128a5a3f68341960e945d/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/c7a5f68064e2930fadd128a5a3f68341960e945d/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49135659122, archive 16686077189 SHA-256 e7122fd559d43c1aea51e80fe4919b6cfeca57d0b7a29a4b132d2d9d5c4f0be3. Replace the previous .52 cutoff on meridian speed squared with quadratic penalties below .37 and above 1.85, leaving a low immersion safeguard .035. Increase the weight on focal excesses and use 44 angular and 59 radial spans with the old positive-part fit on the shoulder curvature. This is a new search over actual position maps.
+
+* At the first block the denser holdout gives .152494 of the diameter on the axis test, .100367 on the local focal test and a peak 5.6262 ppm.
+* The highest observed axis ratio is .180550 at block 11, meridian minimum .19486. The focal ratio is only .091974, the peak 1372.18 ppm. The corresponding position-11.npz SHA-256 is 7d9ab89d07e3bb3b77c3b4997c79c5632c1c07624ee28ffe1450c8ce7ce7629a.
+* The final block recovers .159209, .0980951 and 40.989 ppm, with minimum .35971. Its position-14.npz SHA-256 is e2049dab0e9d4e38fd0eb2685b6f47f71c3921e15f51a54cb8c33fe731ef703a.
+
+The coordinate restriction was active and hindered further changes in the old search. Its release did not retain a thick almost rotational metric on this branch. Further static searches use actual three-dimensional off-waist material differences, including reflected off-axis labels.
