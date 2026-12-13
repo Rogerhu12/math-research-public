@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：69fd1cade69123210b26e5c6adf98ae44f75bb1c
+最近读过的提交：3d3837add3eaacced1fe46dbf2bbf12e47fa8194
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2853：Every regular first conductor tests the whole primary with one additional involution prime and the exact joint law of the two coefficients
-
-第一导子可任取正则分裂素数。用原首项和一枚对合列混合项生成的理想，其最小赋值恰为通常群截断半长。依首项精度缩放旧变量而不缩放两个输入，得任意多行的独立截断密度律。[完整证明](results/R2853-every-regular-first-conductor-tests-the-whole-primary-with-one-additional-involution-prime-and-the-exact-joint-law-of-the-two-coefficients.md)。
-
 ### R2854：The entire exterior commutator of strict usual marks and simultaneously unobstructed symmetric-square planes
 
 非 CM 严格标记外积的二步类域实现行列式及对称平方两部，分别至多损失一、两条关系。存在秩至少一半的饱和格，同步保留其全部交叉对称平方。[完整证明](results/R2854-the-entire-exterior-commutator-of-strict-usual-marks-and-simultaneously-unobstructed-symmetric-square-planes.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2855：An optimal-height totally positive norm-one representative for the moving reciprocal angular character
 
 固定阶正向角的互反 Kummer 代表可取全正、范数一、外除子有限且全共轭一致有界，绝对高度达到 $(t+1)\log q/8+O_t(1)$。[完整证明](results/R2855-an-optimal-height-totally-positive-norm-one-representative-for-the-moving-reciprocal-angular-character.md)。
+
+### R2856：The exact integral last-augmentation filtration on the cubic Brandt reading and a linear-degree realization of its last primitive step
+
+第二 CM 末层的整增广特殊化格每 $p-1$ 阶恰多一因子 $p$，末本原步可用线性次数实现且量级必要。[完整证明](results/R2856-the-exact-integral-last-augmentation-filtration-on-the-cubic-brandt-reading-and-a-linear-degree-realization-of-its-last-primitive-step.md)。

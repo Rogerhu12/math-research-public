@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2856（The exact integral last-augmentation filtration on the cubic Brandt reading and a linear-degree realization of its last primitive step）**。第二 CM 末层的整增广特殊化格每 $p-1$ 阶恰多一因子 $p$，末本原步可用线性次数实现且量级必要。[完整证明](results/R2856-the-exact-integral-last-augmentation-filtration-on-the-cubic-brandt-reading-and-a-linear-degree-realization-of-its-last-primitive-step.md)。
+
 - **R2855（An optimal-height totally positive norm-one representative for the moving reciprocal angular character）**。固定阶正向角的互反 Kummer 代表可取全正、范数一、外除子有限且全共轭一致有界，绝对高度达到 $(t+1)\log q/8+O_t(1)$。[完整证明](results/R2855-an-optimal-height-totally-positive-norm-one-representative-for-the-moving-reciprocal-angular-character.md)。
 
 - **R2854（The entire exterior commutator of strict usual marks and simultaneously unobstructed symmetric-square planes）**。非 CM 严格标记外积的二步类域实现行列式及对称平方两部，分别至多损失一、两条关系。存在秩至少一半的饱和格，同步保留其全部交叉对称平方。[完整证明](results/R2854-the-entire-exterior-commutator-of-strict-usual-marks-and-simultaneously-unobstructed-symmetric-square-planes.md)。
