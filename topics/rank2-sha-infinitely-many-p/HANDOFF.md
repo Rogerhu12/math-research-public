@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：6af047c06899715e451aafa8773fdddbee5d6b1b
+最近读过的提交：c0243f02e13e58e0e220d4bd26dc3527d7095a92
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3115：The exact deep local divisibility of the tame CM point after its unique formal torsion correction
-
-唯一形式挠点修正把原驯 CM 点送到指数收敛域。确定其深层定位可除性，包括积分微分的比较指标。[完整证明](results/R3115-the-exact-deep-local-divisibility-of-the-tame-cm-point-after-its-unique-formal-torsion-correction.md)。
-
 ### R3116：One global integer in the pure degree-p anticyclotomic layer reads the original Katz degree at the marked prime
 
 真范数一单位的 Fermat 商在两研究处均整，一个纯反圆分次数 $p$ 层的代数整数及其范数精确给出 $\min(\lambda,p-1)$。[完整证明](results/R3116-one-global-integer-in-the-pure-degree-p-anticyclotomic-layer-reads-the-original-katz-degree-at-the-marked-prime.md)。
@@ -41,3 +37,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3117：Counting metabelian fields with one local radical recovers the usual primary without a prescribed global character
 
 在 $K=\mathbf Q(\sqrt{-3})$ 数 $p^b$ 次域，闭包亚阿贝尔，旧处经固定根式扩张后不分歧且在二处驯，单侧研究处在极大不分歧底上为纯根式域。不指定全局特征。在 $e_p=0$ 族，数目恰 $p^b|\Sha[p^b]|+c(p)$，$0\le c(p)\le26$ 为低秩扭曲的固定贡献。[完整证明](results/R3117-counting-metabelian-fields-with-one-local-radical-recovers-the-usual-primary-without-a-prescribed-global-character.md)。
+
+### R3118：Minimal tame ramification with prescribed Hilbert classes in the point-stable cyclic growth theorem
+
+承 R2666、R2674 的逐层增长，在每个充分大全像 $p$、任意深度的同一塔中同时达到忠实残余 Selmer 为零所需最少的 $\lceil s/2\rceil$ 个驯分歧处、指定 Hilbert 类及相应忠实零分支；直接证明整层通常 Selmer 的群作用平凡，含超奇异情形。[完整证明](results/R3118-every-old-finite-tate-shafarevich-elementary-divisor-gains-one-exponent-per-layer-in-a-single-tame-cyclic-tower.md)。
