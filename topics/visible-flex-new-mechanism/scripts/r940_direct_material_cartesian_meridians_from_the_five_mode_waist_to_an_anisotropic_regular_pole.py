@@ -137,7 +137,7 @@ def revolution(tgrid,angles,cfg):
         return [np.hypot(u,q*(aa-bb*u*u))/(q*(aa+bb*u*u)**2)]
     r=solve_ivp(tail,(0.,1.),[S0],rtol=2.e-13,atol=2.e-15,dense_output=True,method='DOP853',max_step=.01)
     L=float(r.sol(1.)[0])
-    log('TUNED',q=q,defect=G+2*q*F,stations=[float(g(u)[3]/L) for u in phase],height=Zt+1./(2.*q*(aa+bb)*aa))
+    log('TUNED',q=q,defect=G+2*q*F,stations=[float(g(u)[3]/L) for u in phase],starts=[float(g(u-v)[3]/L) for u,v in zip(phase,widths)],ends=[float(g(u+v)[3]/L) for u,v in zip(phase,widths)],height=Zt+1./(2.*q*(aa+bb)*aa))
     def value(target):
         if target<=S0:
             t=brentq(lambda p:g(p)[3]-target,0.,T,xtol=1.e-15)
@@ -184,10 +184,12 @@ def prepare(cfg):
     global target_index,refC,lock
     lock=cfg["freeze"]
     knots=np.linspace(0.,1.,h+1)
-    knots=knots-.074*np.sin(2*pi*knots)
+    Q=np.linspace(0.,1.,8193)
+    cdf=np.cumsum(1.+sum(4.3*np.exp(-((Q-r)/w)**2) for r,w in ((.06735,.043),(.23661,.044),(.51370,.049))))
+    knots=np.interp(knots,(cdf-cdf[0])/(cdf[-1]-cdf[0]),Q)
     grid=(knots[:-1,None]+np.outer(np.diff(knots),np.arange(sub)/sub)).ravel()
     aknots=np.linspace(0.,pi/2,m+1)
-    aknots=aknots-.108*np.sin(4*aknots)
+    aknots=aknots-.015*np.sin(4*aknots)
     angles=np.r_[(aknots[:-1,None]+np.outer(np.diff(aknots),np.arange(sub)/sub)).ravel(),pi/2]
     X,L,mode=revolution(grid,angles,cfg)
     target=0.
