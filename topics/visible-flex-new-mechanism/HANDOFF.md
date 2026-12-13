@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：b2f78e626edefa1c553c25209c9c6210d1f070c4。
+最近已读公开根与本题 README 的提交：b6c232777d61ed2c331e54c8675d21b3ee589a84。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -12,7 +12,7 @@
 
 [原首姿真支撑](results/R940-three-stations-of-the-long-movie-have-no-star-center.md#the-actual-linked-initial-position-and-a-necessary-separation-of-the-mirror-centers) 加首点120角修正后−.169152278，整半球各有余b的中心须相距>.33830455+2b。续全时分验。
 
-[142段全时全材148 ppm](results/R940-a-complete-142-piece-closed-motion-at-148-ppm-with-marked-change-above-0-3000607.md) 真43线段换首隙重接28三次，另729108160叶过，D₀<2.98768、管≥.298773；末邻几乎处处材>.3000607D₀且像正。续新物和冻结精化。 [真142段转固定中球](results/R940-one-polynomial-middle-sphere-and-a-stress-alternative-for-global-best-errors.md) 冻结一个有理多项式中姿和g，全时最佳有限阶峰正且<148 ppm。若正极限且严几何余量，必有坏单姿紧性或非解析极限应力，无需时间模。续定量。
+[142段全时全材148 ppm](results/R940-a-complete-142-piece-closed-motion-at-148-ppm-with-marked-change-above-0-3000607.md) 真43线段换首隙重接28三次，另729108160叶过，D₀<2.98768、管≥.298773；末邻几乎处处材>.3000607D₀且像正。续新物和冻结精化。 [固定中球全时非线性下降](results/R940-whole-time-nonlinear-descent-and-loss-of-C2-compactness-at-a-positive-floor.md) 严几何余量下若高峰单姿C²序列紧则极限零，不限解析、星形或接触，免时间模。仍需构造该列并验精化。
 
 [实二次时窗](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 半径.315，一阶峰.00033394，整时间系数上界在330408点支撑比例.00056739。焦为限。续三次联合和大幅。
 

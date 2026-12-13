@@ -310,3 +310,5 @@
 - R940 已证明 [正秩一释放应力](results/R940-releasing-every-equilibrium-by-rank-one-additions-off-the-mirrors.md) C²任峰允许加有限正秩一即可严格降，支撑可限双号邻域且离全部镜线、重根，两个相位方向导数皆非零。续实造。
 
 - R940 已证明 [C²真改形降任意峰](results/R940-a-strict-peak-decrease-by-actual-arbitrarily-small-C2-changes-of-the-surface.md) 法波n⁻²、切补n⁻³同时消两特征线的所有和差振荡，含应力、镜与重根，保严管。续全时与极限。
+
+- R940 已证明 [固定中球全时非线性下降](results/R940-whole-time-nonlinear-descent-and-loss-of-C2-compactness-at-a-positive-floor.md) 严几何余量下若高峰单姿C²序列紧则极限零，不限解析、星形或接触，免时间模。仍需构造该列并验精化。
