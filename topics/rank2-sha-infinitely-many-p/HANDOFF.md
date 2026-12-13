@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：a97694146ee8ad5778063b767b151cb2ba3df2c6
+最近读过的提交：ebe51ebe1c614f691704da27b4e419e0fa21262c
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -32,14 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2970：A primitive cubic-twist point inside the original division fields and vanishing of the whole class group on their native cubic wild tower
-
-在定量无穷多惰性研究素数上，原除法域的三次子域含形式参数为一致化元的真三次扭点，且扭曲除法域相同。该三次子域和它在原除法域内的整个双变量野塔全无 $p$ 类群。[完整证明](results/R2970-a-primitive-cubic-twist-point-inside-the-original-division-fields-and-vanishing-of-the-whole-class-group-on-their-native-cubic-wild-tower.md)。
-
-### R2971：The exact supersingular pole of the original wild weight-one derivative at every large ordinary prime
-
-原野一导权一形式在固定旧模曲线的超奇异除子上，最大极阶在非标量和标量两种情形分别精确等于 $p+2$ 和 $p+1$。[完整证明](results/R2971-the-exact-supersingular-pole-of-the-original-wild-weight-one-derivative-at-every-large-ordinary-prime.md)。
-
 ### R2972：An exact global toric norm for the auxiliary Tate–Shafarevich group and three quarters empty components at its ramified conductor
 
 原辅助增广簇在 CM 域上的整个通常群阶由真实环面表范数平方和固定周期因子给出。在短辅助素数族上，导子处全主群空分量比例严格超过四分之三。[完整证明](results/R2972-an-exact-global-toric-norm-for-the-auxiliary-tate-shafarevich-group-and-three-quarters-empty-components-at-its-ramified-conductor.md)。
+
+### R2973：A global trace-compatible measure on the opposite wild ray with decaying complex mean square and its unique trace-zero first primitive
+
+固定尖点测度的全部质量在真对侧单射线塔逐层按迹相容，复均方根为 $O(p^{1-b/2})$。其唯一零迹差分原像在标记处的分母指数恰为原导数的截断缺口，对侧与原质量至多差一个整数指数。生成元平均后的原像复均方仅为 $O(p)$。[完整证明](results/R2973-a-global-trace-compatible-measure-on-the-opposite-wild-ray-with-decaying-complex-mean-square-and-its-unique-trace-zero-first-primitive.md)。

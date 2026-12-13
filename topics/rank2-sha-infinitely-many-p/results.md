@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2973（A global trace-compatible measure on the opposite wild ray with decaying complex mean square and its unique trace-zero first primitive）**。固定尖点测度的全部质量在真对侧单射线塔逐层按迹相容，复均方根为 $O(p^{1-b/2})$。其唯一零迹差分原像在标记处的分母指数恰为原导数的截断缺口，对侧与原质量至多差一个整数指数。生成元平均后的原像复均方仅为 $O(p)$。[完整证明](results/R2973-a-global-trace-compatible-measure-on-the-opposite-wild-ray-with-decaying-complex-mean-square-and-its-unique-trace-zero-first-primitive.md)。
+
 - **R2972（An exact global toric norm for the auxiliary Tate–Shafarevich group and three quarters empty components at its ramified conductor）**。原辅助增广簇在 CM 域上的整个通常群阶由真实环面表范数平方和固定周期因子给出。在短辅助素数族上，导子处全主群空分量比例严格超过四分之三。[完整证明](results/R2972-an-exact-global-toric-norm-for-the-auxiliary-tate-shafarevich-group-and-three-quarters-empty-components-at-its-ramified-conductor.md)。
 
 - **R2971（The exact supersingular pole of the original wild weight-one derivative at every large ordinary prime）**。原野一导权一形式在固定旧模曲线的超奇异除子上，最大极阶在非标量和标量两种情形分别精确等于 $p+2$ 和 $p+1$。[完整证明](results/R2971-the-exact-supersingular-pole-of-the-original-wild-weight-one-derivative-at-every-large-ordinary-prime.md)。
