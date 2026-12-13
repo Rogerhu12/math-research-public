@@ -314,3 +314,5 @@
 - 2026-12-13 22:23:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 [无预定材料面的有限点集](results/R940-a-free-closed-material-surface-from-sampled-balls-and-local-spanning.md) 初点集只需法球和近邻投影凸包覆盖，任意Hausdorff极限自成无边C¹,¹厚闭面。续把各级真实外形与共同靶一起求。
 
 - 2026-12-13 22:24:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全142段106 ppm](results/R940-the-entire-fixed-middle-motion-is-within-106-ppm-including-all-56-cubics-at-96-ppm.md) 同一真中球；56三次段≤96 ppm，首末86段≤106 ppm，全时D₀<2.98768、管≥.298773，材>.3000607D₀且像正。待1 ppm与冻结精化。
+
+- 2026-12-13 22:26:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 [度量与属都可自由](results/R940-the-metric-and-genus-can-both-be-free-in-the-finite-component-search.md) 各级初点集可全换，短弦双向三次、两号球、近邻填满及位置链若任细成功即有厚C¹,¹等距分量，能在一个冻结g恢复光滑全时逼近。缺实链。
