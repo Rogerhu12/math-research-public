@@ -335,3 +335,5 @@
 - R940 已证明 [Airy 全球子午二型差的幅度门](results/R940-the-Airy-angular-motion-needs-a-directional-shape-operator-change-above-point-four-eight-for-macroscopic-motion.md)。同轴角移若要材幅>.30D₀，须在某根半子午有 |(S₁−S₀)γ′|>.48；半子午长<2.85，极和腰用同一刚姿。
 
 - R940 已证明 [非平腰真闭球](results/R940-a-genuine-nonplanar-waist-on-a-thick-rotational-metric.md) 固定小e≠0真同g，腰高−e cos2θ/6+O(|e|^1.5)，D₀<7.95，管≥.89，材>.33|e|。现为恒像。续变像及放大。
+
+- R940 已证明 [有限型平圆缝的真实两号轴锁定](results/R940-a-finite-order-planar-circular-seam-preserves-its-rotation-axis-on-both-curvature-signs.md)。正K以整数径升维、强唯一延拓及轴对称调和吹起排有限正则余项，负K用有阻尼的整圈能量。若K初生阶为2m−3且材图C^{m+4}，两边允许号均留原真轴；换轴须离开这些条件。
