@@ -434,3 +434,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-13 06:12:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 [平领同角多时六量实控](results/R940-one-conformal-control-steers-arbitrary-finite-spacetime-frames-through-a-moving-flat-collar.md) 任有限互异角时对，取微相位后一个共形调节由零开调全部位置和标架；连续时线性响应D·∂tw=0。续整缝。
 
 - 2026-12-13 06:14:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[七层总均曲初筛](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md#three-fifth-integrals-before-a-failed-positivity-check) 第9姿相差约4.997 ppm，六列首调162.05 ppm；第四姿正性判据未过，重算分区。 改 .github/workflows/arclength-oval-direct-physical-positions.yml 恢复七层积分输入和七八层17姿3841射线离网复验输入。
+
+- 2026-12-13 06:15:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整带连续响应](results/R940-continuous-angle-and-time-response-of-the-flat-collar-by-cone-ray-moments.md) 锥线积分Cᵏ闭包全解，斜率微调无理后仅角均值须为偶；位置标架一致逼近须同一线函数，仍无整缝有界逆。 另改 .github/workflows/arclength-oval-direct-physical-positions.yml 在七层五量实积分中逐分区存表。

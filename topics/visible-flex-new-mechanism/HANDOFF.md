@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：7293eb9baba4f8b48849a3b1dd04695509e57afb。
+最近已读公开根与本题 README 的提交：a97694146ee8ad5778063b767b151cb2ba3df2c6。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -20,7 +20,7 @@
 
 [五姿两层同足真越焦](results/R940-the-same-exact-knot-violates-the-focal-guard-on-two-refined-five-pose-fields.md) v=.0123、246/10080第9姿管<.296889216、.297592433；另两脚任靶误>1.66960905及1.54862649 ppm。续改实物。
 
-[平领同角多时六量实控](results/R940-one-conformal-control-steers-arbitrary-finite-spacetime-frames-through-a-moving-flat-collar.md) 任有限互异角时对，取微相位后一个共形调节由零开调全部位置和标架；连续时线性响应D·∂tw=0。续整缝。
+[整带连续响应](results/R940-continuous-angle-and-time-response-of-the-flat-collar-by-cone-ray-moments.md) 锥线积分Cᵏ闭包全解，斜率微调无理后仅角均值须为偶；位置标架一致逼近须同一线函数，仍无整缝有界逆。
 
 [43弦两共结真越焦](results/R940-two-actual-interior-vertices-of-the-43-chord-gap-exceed-the-reduced-curvature-limit.md) v=.019、结32和41，管分别<.298367765和.297392152，须改两实位。
 

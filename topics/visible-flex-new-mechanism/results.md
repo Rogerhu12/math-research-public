@@ -449,3 +449,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 已证明 [D 五面真物跨盘门](results/R940-a-cross-disk-test-forces-seventeen-percent-strain-or-eight-missing-balls-at-the-outer-shoulder.md) 保腰与x臂两标误差>.17；换八盘须在每象限的17探足中空出至少一足的.18闭球。续改物。
 
 - R940 已证明 [平领同角多时六量实控](results/R940-one-conformal-control-steers-arbitrary-finite-spacetime-frames-through-a-moving-flat-collar.md) 任有限互异角时对，取微相位后一个共形调节由零开调全部位置和标架；连续时线性响应D·∂tw=0。续整缝。
+
+- R940 已证明 [整带连续响应](results/R940-continuous-angle-and-time-response-of-the-flat-collar-by-cone-ray-moments.md) 锥线积分Cᵏ闭包全解，斜率微调无理后仅角均值须为偶；位置标架一致逼近须同一线函数，仍无整缝有界逆。
