@@ -307,3 +307,5 @@
 * [A fixed comparison tensor on the same material handle, with at most countably many exceptional free-boundary points](results/R940-flat-intrinsic-collars-cover-all-but-an-arbitrarily-short-part-of-the-free-screw-banks.md#a-single-fixed-comparison-tensor-and-a-countable-exceptional-boundary-set).
 
 - 已证明 [低曲椭圆尾](results/R940-a-rounded-elliptical-U-with-no-active-straight-tail-and-actual-framed-geodesics-at-every-station.md) 动站两肩初K异号，管>1、初径<9.94、材>3.019像>1.29、三积分守。1050625格付d<3.44扭<1.23，真长双端全架测地带逐站有。续同g整联。
+
+- R940 已证明 [全时段固定入口](results/R940-resetting-the-asymptotic-directions-for-independent-fixed-entrance-control-through-the-entire-movie.md) 任有限角先重置二型，原位置架不变，整圈入口固定后单一g实控各出口位置架整段[0,1]。全管双宏在，余回带。
