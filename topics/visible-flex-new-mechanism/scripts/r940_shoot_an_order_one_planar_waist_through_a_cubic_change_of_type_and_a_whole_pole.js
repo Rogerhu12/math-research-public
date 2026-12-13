@@ -1,0 +1,295 @@
+// Numerical experiment, no interval certification.
+// Run with node and no dependencies. The default case solves three truncations.
+// Pass --two for the first two fits only, or --parameters to print each waist.
+'use strict';
+function newsolver(o={}){
+ let {n=6,N=20,b=1,q=2.2,S=40,Nt=30,Nit=20,smallM=n,LL=0,Lr=.01,Nr=6,K=2*n+2}=o, ne=N+1, step=Math.PI/(2*N), pi=Math.PI, max=Math.max, abs=Math.abs;
+ function buf(n){return new Float64Array(n)}
+ let D=buf(2*ne*ne);
+ for(let i=0;i<=N;i++)for(let j=0;j<=N;j++)for(let k=1;k<N;k++){
+ let w=4*k/N; D[i*ne+j]-=w*Math.sin(pi*k*i/N)*Math.cos(pi*k*j/N)*(j==0||j==N?.5:1);D[ne*ne+i*ne+j]+=w*Math.cos(pi*k*i/N)*Math.sin(pi*k*j/N)
+ }
+ // The initial parameter eta is the turning angle. Preserve theta as a state.
+ let count=0;
+ let points=[];
+function centerline(c,y){
+ for(let i=0;i<=N;i++){
+  let eta=i*step,p=4*ne+8+12*i,C=Math.cos(eta),S=Math.sin(eta);
+  y[p]=C;y[p+1]=S;
+  for(let k=0;k<n;k++){
+    let a=2*(k+1),w=c[k]*.5;
+    y[p]+=w*(Math.cos((1+a)*eta)/(1+a)+Math.cos((1-a)*eta)/(1-a));
+    y[p+1]+=w*(Math.sin((1+a)*eta)/(1+a)+Math.sin((1-a)*eta)/(1-a))
+  }
+  y[p+5]=1;y[p+6]=-S;y[p+7]=C;y[p+9]=C;y[p+10]=S;
+ }
+}
+function waist(c,derived=false){
+ let y=buf(4*ne+8+(derived?12*ne:0)),C=[1,1];
+ for(let k=0;k<n;k++){let j=2*(k+1);C[0]+=c[k]/(1-j*j);C[1]+=c[k]*(-1)**(k+1)/(1-j*j)}
+ for(let i=0;i<=N;i++){
+ let x=step*i,w=1,t=x;
+ for(let k=0;k<n;k++){let j=2*(k+1);w+=c[k]*Math.cos(j*x);t+=c[k]*Math.sin(j*x)/j}
+ y[4*i]=w;y[4*i+1]=0;y[4*i+2]=1;y[4*i+3]=t;
+ }
+ y[4*ne+0]=C[0]; y[4*ne+3]=C[1];if(derived)centerline(c,y);return y;
+ }
+ // Transport on the negative part and through the cubic ramp.
+ function neg(c,derived=false){
+ count++;
+ let beta=c[n], X=beta/b-Lr/2, y=waist(c,derived), z=buf(y.length),k1=buf(y.length),k2=buf(y.length),k3=buf(y.length),k4=buf(y.length),peak=0,wmin=99,hmin=99,ax=[y[4*ne],y[4*ne+3]],a=0;
+ function deriv(x,y,dy,B){
+ let f,p;if(Array.isArray(B)){[f,p,B]=B}else if(B==0){p=-b*Math.sin(beta);f=Math.cos(beta)+(x-X)*p}else{f=Math.cos(x*b);p=-b*Math.sin(x*b)}
+ let g=1+p*p,S=p*f/g,A=Math.sqrt(g);
+ for(let i=0;i<=N;i++){
+ let W=y[4*i],V=y[4*i+1],H=y[4*i+2],dW=0,dV=0;
+ for(let j=0;j<=N;j++){dW+=D[i*ne+j]*y[4*j];dV+=D[ne*ne+i*ne+j]*y[4*j+1]}
+ let J=S*(B-B*W*W-V*V);
+ dy[4*i]=-dV/H-W*J;dy[4*i+1]=B*dW/H+S*V*(B+B*W*W+V*V);dy[4*i+2]=H*J;dy[4*i+3]=-V;
+ if(W<wmin)wmin=W;if(H<hmin)hmin=H;
+ if(i==0||i==N||derived){
+ if(derived){
+ let pt=4*ne+8+12*i,v=A/(f*f),w=V/f,C=B*W*f/g,D=V*p/A;
+ for(let j=pt;j<pt+3;j++){
+  dy[j]=v*y[j+3]-w*y[j+6];
+  dy[j+3]=D*y[j+6]-C*y[j+9];
+  dy[j+6]=-D*y[j+3];dy[j+9]=C*y[j+3]
+ }
+}
+ // m=V f²/(g W), n=f/(A W), k=f³/(A³)*(B W+V²/W)
+ let k=f**3/(A*g)*(B*W+V*V/W),m=V*f*f/(g*W),l=f/(A*W),peak0=(abs(k+l)+Math.sqrt((k-l)**2+4*m*m))/2;
+ peak=max(peak,peak0)
+ if(i==0||i==N){
+ let t=4*ne+(i==0?0:3),v=A/(f*f),phi=y[t+2];dy[t]=-v*Math.sin(phi);dy[t+1]=v*Math.cos(phi);dy[t+2]=v*k;
+ ax[i==0?0:1]=max(ax[i==0?0:1],y[t]);
+ }
+ }
+ }
+ }
+ if(derived)points=[y.slice()];let G=[],ff=Math.cos(X*b),pp=-b*Math.sin(X*b),dx0=Lr/(2*Nr);
+ function profile(t){return -b*b+(q*q+b*b)*t*t*(3-2*t)}
+ for(let i=0;i<=2*Nr;i++){
+ let B0=profile(i/(2*Nr)), B1=profile((i+.5)/(2*Nr)), B2=profile((i+1)/(2*Nr)),d=dx0;
+ G.push([ff,pp,B0]);
+ let g1=B0*ff,f2=pp+g1*d/2,g2=B1*(ff+pp*d/2),f3=pp+g2*d/2,g3=B1*(ff+f2*d/2),f4=pp+g3*d,g4=B2*(ff+f3*d);
+ ff+=d*(pp+2*f2+2*f3+f4)/6;pp+=d*(g1+2*g2+2*g3+g4)/6
+ }
+ for(let part=0;part<(Lr>0?2:1);part++){
+ let L=part==0?X:Lr, start=part==0?0:X, cnt=part==0?S:Nr,dx=L/cnt,B=part==0?-b*b:0;
+ for(let k=0;k<cnt;k++){
+ let x=start+dx*k;
+ deriv(x,y,k1,part?G[2*k]:B); for(let i=0;i<y.length;i++)z[i]=y[i]+k1[i]*(dx/2)
+ deriv(x+dx/2,z,k2,part?G[2*k+1]:B);for(let i=0;i<y.length;i++)z[i]=y[i]+k2[i]*(dx/2)
+ deriv(x+dx/2,z,k3,part?G[2*k+1]:B);for(let i=0;i<y.length;i++)z[i]=y[i]+k3[i]*dx
+ deriv(x+dx,z,k4,part?G[2*k+2]:B);for(let i=0;i<y.length;i++)y[i]+=(k1[i]+2*k2[i]+2*k3[i]+k4[i])*dx/6
+ if(derived)points.push(y.slice());
+ if(wmin<=0||hmin<=0||!isFinite(y[0]))return {wmin,hmin,peak:Infinity}
+ }
+ }
+ let [f,p]=G[2*Nr],g=1+p*p,alpha=(f+p/q)/2,bet=(f-p/q)/2;
+ let U=buf(n+1),V=buf(n+1),A=buf(n+1),B0=buf(n+1);
+ for(let i=0;i<=N;i++){
+ let W=y[4*i],v=y[4*i+1],H=y[4*i+2],t=y[4*i+3],w=(i==0||i==N?1:2)*H/N/g;
+ for(let j=0;j<=n;j++){U[j]+=w*(1-W)*Math.cos(2*j*t);V[j]+=w*v*Math.sin(2*j*t)/q}
+ }
+ U[0]*=.5;
+ for(let j=0;j<=n;j++){A[j]=(U[j]-V[j])*.5;B0[j]=(U[j]+V[j])*.5}
+ return {points,y,peak,wmin,hmin,ax,A,B0,U,V,p,f,g,alpha,bet}
+ }
+ let ci=buf((n+1)*(K+1)),si=buf(ci.length);
+ for(let k=0;k<=n;k++) for(let j=0;j<=K;j++){ci[j*(n+1)+k]=Math.cos(pi*k*j/K);si[j*(n+1)+k]=Math.sin(pi*k*j/K)}
+ // Cubic Lagrange panel weights for the exact integrating factors.
+ let bf=buf(6*(n+1)*(Nt+1)),br=buf(bf.length);
+ for(let sign of [-1,1])for(let k=0;k<=n;k++)for(let i=0;i<=Nt;i++){
+ let m=n+1,j=2*k;if(sign<0&&i==0||sign>0&&(i==Nt||k==0))continue;
+ let idx=(i*m+k)*6,bg=sign<0?bf:br,u=sign<0?j+2:j-2,t=sign<0?(i-1)/i:i/(i+1),a=t**u;
+ bg[idx]=a;
+ let off=sign<0?(i==1?-2:i==Nt?0:-1):(i==0?0:i==Nt-1?-2:-1);
+ bg[idx+1]=i+sign*off;
+ let M=[u==0?(i==0?0:Math.log1p(1/i)):(1-a)/u];
+ for(let d=1;d<=3;d++){
+ if(i==0){M[d]=u==0?1/d:0; continue}
+ M[d]=u==sign*d?i*i*(Math.log1p(1/i)-2/(i+1)+(1-t*t)/2):(d*i*M[d-1]-a)/(u-sign*d)
+ }
+ if(i==0&&u>0)M[0]=0;
+ for(let l=0;l<4;l++){
+ let P=[1];for(let m=0;m<4;m++)if(l!=m){
+ let K=Array(P.length+1).fill(0);for(let v=0;v<P.length;v++){K[v+1]+=P[v]/(l-m);K[v]-=P[v]*(m+off)/(l-m)}P=K
+ }
+ bg[idx+2+l]=M.reduce((s,v,d)=>s+v*P[d],0)
+ }
+ }
+ // Damped variables U,V are regular at y=0. The two Fourier signs
+ // have opposite directions of integration. The free data are A_j(1).
+ function cap(outer){
+ let {alpha,bet,A}=outer;if(!(alpha>0))return null;
+ let M=Nt,m=n+1,d=buf(M+1),gm=buf(M+1),r=buf(M+1),p=buf(m*(M+1)),b=buf(m*(M+1)),c=buf(M+1),T=buf(m*(M+1)),peak=outer.peak;
+ for(let i=0;i<=M;i++){
+ let y=i/M;r[i]=y;d[i]=y*y+q*q*(alpha-bet*y*y)**2;gm[i]=q*q*(alpha*alpha-bet*bet*y**4)
+ for(let k=1;k<=n;k++)p[i*m+k]=A[k]*y**(2*k-2)
+ }
+ let err;
+ for(let iter=0;iter<Nit;iter++){
+ T.fill(0);
+ for(let i=0;i<=M;i++)for(let j=0;j<=K;j++){
+ let u=c[i],v=0;
+ for(let k=1;k<=n;k++){u+=(p[i*m+k]+b[i*m+k])*ci[j*m+k];v+=(b[i*m+k]-p[i*m+k])*si[j*m+k]}
+ let w=(j==0||j==K?1:2)/K*(u*u+v*v)/(1+d[i]*u);
+ for(let k=0;k<=n;k++)T[i*m+k]+=w*ci[j*m+k]*(k==0?.5:1)
+ }
+ err=0;
+ let relax=1;
+ for(let k=0;k<=n;k++){
+ let j=2*k;
+ let bs=0;
+ if(k==0)bs=gm[0]*T[0]/2;
+ for(let i=1;i<=M;i++){
+ let idx=(i*m+k)*6;bs*=bf[idx];let ii=bf[idx+1];for(let v=2;v<6;v++){let ix=ii+2-v;bs+=bf[idx+v]*(gm[ix]+j*d[ix])*T[ix*m+k]*(k?.5:1)}
+ if(k){err=max(err,abs(bs-b[i*m+k]));b[i*m+k]+=relax*(bs-b[i*m+k])}
+ else{err=max(err,abs(bs-c[i]));c[i]+=relax*(bs-c[i])}
+ }
+ if(k==0)continue;
+ let ps=A[k];
+ for(let i=M-1;i>=0;i--){
+ let idx=(i*m+k)*6;ps*=br[idx];let ii=br[idx+1];for(let v=2;v<6;v++){let ix=ii+v-2;ps-=br[idx+v]*(gm[ix]-j*d[ix])*T[ix*m+k]*.5}
+ err=max(err,abs(ps-p[i*m+k]));p[i*m+k]+=relax*(ps-p[i*m+k])
+ }
+ }
+ c[0]=d[0]*p[1]**2/(1+Math.sqrt(1+d[0]**2*p[1]**2));
+ if(!isFinite(err)||err<2e-14)break;
+ }
+ return {p,b,c,err,T,d,gm}
+ }
+ function ev(c,extra=false){
+ let u=neg(c,extra);if(!u.A)return null;let v=cap(u);if(!v||!isFinite(v.err))return null;
+ let M=Nt,m=n+1,F=buf(n);for(let i=1;i<=n;i++)F[i-1]=u.B0[i]-v.b[m*M+i];
+ return {u,v,F}
+ }
+ return {waist,neg,cap,ev}
+}
+// Fix the second mode. Vary all other waist coefficients and the ramp center.
+function continuation(S,c0,targets,maxit=12){
+ const max=Math.max,abs=Math.abs;
+ function solve(A,b){
+ let n=b.length,x=Array(n).fill(0);
+ for(let k=0;k<n;k++){
+ let best=k;for(let i=k;i<n;i++)if(abs(A[i][k])>abs(A[best][k]))best=i;
+ [A[k],A[best]]=[A[best],A[k]];[b[k],b[best]]=[b[best],b[k]];
+ if(abs(A[k][k])<1e-14)return null;
+ for(let i=k+1;i<n;i++){let t=A[i][k]/A[k][k];for(let j=k+1;j<n;j++)A[i][j]-=t*A[k][j];b[i]-=t*b[k]}
+ }
+ for(let i=n-1;i>=0;i--){let y=b[i];for(let j=i+1;j<n;j++)y-=x[j]*A[i][j];x[i]=y/A[i][i]}
+ return x
+ }
+ function norm(e){if(!e||!(e.v.err<1e-3))return Infinity;return max(...Array.from(e.F).map(abs))}
+ let ans=[],c=c0.slice(),n=c.length-1;
+ for(let t of targets){
+ let init=c.slice();c[0]=-t;
+ let e=S.ev(c),err=norm(e);
+ for(let iter=0;iter<maxit&&isFinite(err)&&err>2e-12;iter++){
+ let A=Array.from({length:n},()=>Array(n)),b=Array.from(e.F);
+ for(let i=0;i<n;i++){
+ let p=c.slice(),eps=1e-6;p[i+1]+=eps;let e1=S.ev(p);if(!e1)return ans;for(let k=0;k<n;k++)A[k][i]=(e1.F[k]-e.F[k])/eps
+ }
+ let u=solve(A,b);if(!u)break;
+ let ok=false;
+ for(let j=0;j<12;j++){
+ let p=c.slice();for(let i=0;i<n;i++)p[i+1]-=u[i]/2**j;
+ let e1=S.ev(p),n1=norm(e1);if(n1<err){err=n1;c=p;e=e1;ok=true;break}
+ }
+ if(!ok)break;
+ }
+ if(!isFinite(err)||err>1e-6)break;
+ e=S.ev(c,true);let waist=S.waist(c),i=waist.length-8;
+ ans.push({c:c.slice(),err,cap:e.v.err,wmin:e.u.wmin,peak:e.u.peak,a:waist[i],b:waist[i+3],ax:e.u.ax,H:e.u.y[i+1],p:e.u.y[i+2]})
+ }
+ return ans
+}
+// Propagate positions and the orthonormal frame. Check the two terminal
+// second form traces, all meridian endpoints, and sampled normal distances.
+function inspect(S,c,o,details=false){
+ let e=S.ev(c,true);
+ if(!e)throw Error('invalid solution');
+ let {u:a,v:b,F}=e,{N,n,Nt:M,q}=o,ne=N+1,h=1/M;
+ let ends=[],grid=[],D=0,peak=a.peak,minn=100,traceerr=0,negtrace=0;
+ function record(p){ D=Math.max(D,2*Math.hypot(p[0],p[1],p[2]));grid.push([p[0],p[1],p[2],p[9],p[10],p[11]]) }
+ function calc(i,t){
+ let y=i*h,ff=a.alpha+a.bet*y*y,A=Math.sqrt(b.d[i]),g=A*A,ds=A/(q*ff*ff),u=b.c[i],v=0;
+ for(let k=1;k<=n;k++){let p=b.p[i*(n+1)+k],q=b.b[i*(n+1)+k];u+=(p+q)*Math.cos(2*k*t);v+=(q-p)*Math.sin(2*k*t)}
+ let l=ff/A*(1+g*u),m=q*ff*ff*v,K=q*q*ff**4/(g*g),k=(K+m*m)/l;
+ peak=Math.max(peak,(Math.abs(k+l)+Math.sqrt((k-l)**2+4*m*m))*.5);minn=Math.min(minn,l);
+ return [ds,k,m,l,u,v];
+ }
+ function deriv(x,b,z){
+  let [s,k,m]=b;
+  for(let i=0;i<3;i++){z[i]=s*x[i+3];z[i+3]=-s*k*x[i+9];z[i+6]=-s*m*x[i+9];z[i+9]=s*(k*x[i+3]+m*x[i+6])}
+ }
+ for(let i=0;i<ne;i++){
+  let idx=4*ne+8+12*i;
+  for(let j=0;j<a.points.length;j++){let p=a.points[j].subarray(idx,idx+12);D=Math.max(D,2*Math.hypot(...p.subarray(0,3)));if(j%Math.max(1,Math.floor(o.S/18))==0)record(p)}
+  // Fixed material angle on the polar cap, fourth-order Lobatto panels.
+  let p=a.y.slice(idx,idx+12),t=a.y[4*i+3],a1=calc(M,t),W=a.y[4*i],V=a.y[4*i+1];
+  traceerr=Math.max(traceerr,Math.abs(a1[4]-(1/W-1)/a.g),Math.abs(a1[5]-V/(a.g*W*q)));
+  let r=new Float64Array(12),s=new Float64Array(12),u=new Float64Array(12),v=new Float64Array(12),w=new Float64Array(12);
+  for(let j=M;j>0;j-=2){
+   let b1=calc(j-1,t),b2=calc(j-2,t);
+   deriv(p,a1,u);v.set(u);w.set(u);
+   for(let it=0;it<9;it++){
+    for(let k=0;k<12;k++){r[k]=p[k]+h/12*(5*u[k]+8*v[k]-w[k]);s[k]=p[k]+h/3*(u[k]+4*v[k]+w[k])}
+    deriv(r,b1,v);deriv(s,b2,w)
+   }
+   p.set(s);a1=b2;
+   D=Math.max(D,2*Math.hypot(...p.subarray(0,3)));if(j>2&&j%Math.max(2,2*Math.floor(M/48))==0)record(p)
+  }
+  ends.push({p,t});
+ }
+ let ref=ends[0].p,z=ref[2],def=0,xyz=0;
+ for(let {p,t} of ends){
+ let vals=[0,0,z,-Math.cos(t),-Math.sin(t),0,-Math.sin(t),Math.cos(t),0,0,0,1];
+ for(let i=0;i<12;i++) def=Math.max(def,Math.abs(vals[i]-p[i]));
+ xyz=Math.max(xyz,Math.hypot(p[0],p[1],p[2]-z));
+ }
+ let minR=1/peak,w=S.waist(c),amp=w[w.length-8]-w[w.length-5];
+ if(details){
+ grid.push([0,0,z,0,0,1]);
+ // Test all pairs in the first octant against all eight sign reflections.
+ for(let i=0;i<grid.length;i++){
+ let v=grid[i];for(let sign of [-1,1]){
+ let x=Math.abs(v[0]+sign*minR*v[3]),y=Math.abs(v[1]+sign*minR*v[4]),z=Math.abs(v[2]+sign*minR*v[5]);
+ for(let j=0;j<grid.length;j++){
+ let u=grid[j],dx=x-Math.abs(u[0]),dy=y-Math.abs(u[1]),dz=z-Math.abs(u[2]);
+ if(dx*dx+dy*dy+dz*dz+1e-12<minR*minR){
+ for(let k=0;k<8;k++){
+ let a=v[0]-(k&1?1:-1)*u[0],b=v[1]-(k&2?1:-1)*u[1],c=v[2]-(k&4?1:-1)*u[2],d2=a*a+b*b+c*c;
+ if(d2>1e-12)minR=Math.min(minR,d2/(2*Math.abs(a*v[3]+b*v[4]+c*v[5])))
+ }
+ x=Math.abs(v[0]+sign*minR*v[3]);y=Math.abs(v[1]+sign*minR*v[4]);z=Math.abs(v[2]+sign*minR*v[5]);
+ }
+ }
+ }
+ }
+ }
+ return {n,N,M,beta:c.at(-1),norm:Math.max(...F.map(Math.abs)),mean:Math.abs(b.c[M]-a.U[0]),last:b.err,traceerr,wmin:a.wmin,hmin:a.hmin,minn,xyz,def,z,D,peak,minR,reachRatio:minR/D,amp,ampRatio:amp/D,points:grid.length};
+}
+function run(options){
+  let settings=[
+    {b:1,q:2,Nt:40,N:32,S:56,n:12,Nit:24,Nr:6},
+    {b:1,q:2,Nt:60,N:56,S:100,n:20,Nit:32,Nr:10},
+    {b:1,q:2,Nt:90,N:80,S:160,n:28,Nit:36,Nr:18}
+  ];
+  if(options.includes('--two'))settings.pop();
+  let c=[Math.atan(2)/2];
+  for(let o of settings){
+    const S=newsolver(o);
+    c.splice(-1,0,...Array(o.n+1-c.length).fill(0));
+    const fit=continuation(S,c,[.6]);
+    if(!fit.length)throw new Error('waist solve did not converge at '+o.n);
+    c=fit.at(-1).c;
+    console.log(JSON.stringify({fit:inspect(S,c,o,true)}));
+    if(options.includes('--parameters'))console.log(JSON.stringify(c));
+  }
+  let fine={b:1,q:2,Nt:160,N:124,S:280,n:40,Nit:40,Nr:30};
+  c.splice(-1,0,...Array(fine.n+1-c.length).fill(0));
+  console.log(JSON.stringify({frozen:inspect(newsolver(fine),c,fine,false)}));
+}
+run(process.argv.slice(2));

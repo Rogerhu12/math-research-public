@@ -29,6 +29,8 @@
 
 ## C exact jet extension
 
+[大幅腰首模 −.60 的整极射击](notes/R940-a-shooting-test-at-an-order-one-waist-mode-with-polar-and-two-sided-normal-checks.md)。数值 28 模，固定输入加至 40 模，极端位置与标架误 3.51e−9，采样材标 .12034D、曲率半径 .11762D，缺严闭、宏幅及实变像。 续改 K 剖面以激发多腰模。
+
 [变动真闭球的四行同一极矩阵](results/R940-four-moving-stress-rows-have-a-common-polar-matrix-and-small-unscaled-errors-on-both-edges.md)。b 导数经可逆行变换，两个奇核及两个正核主部不随背景；临界双边未缩权余各 O(r^{-1/3})、O(r^{27/4})。解调后相导只付背景材角导。 续联结相位逆与真变形。
 
 [变动背景的极端复带余项](results/R940-polar-expansions-uniform-on-the-closed-critical-strip-for-varying-metrics-and-codazzi-stresses.md)。在退化复角 W 上用 Cauchy 核作 Laurent 减项，真实齐次系数可提到闭临界带；正则应力余 r^{27/4}、奇应力余 r^{−1/3}。 续外环观测与四行逆。
