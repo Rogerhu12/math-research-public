@@ -768,13 +768,17 @@ def opening(cfg):
                         edge+=1
                 start=end
         assert edge==71
-    return test,pieces
+    XC=Dual(obj,design,False,True)
+    XC.design=design
+    XC.whole=whole_penalty(XC,cfg["whole"])
+    XC.failed=np.zeros(0,dtype=int)
+    return test,pieces,XC
 
 def curve(C,t):
     return (1.-t)*C[0]+t*C[1] if len(C)==2 else segment(C,t)
 def locations(D,F,k,cfg):
     v,w=D.shape
-    cost=normop(err(*whiten(F,D.mult)))
+    cost=normop(err(*whiten(F,D.mult))-D.goal)
     _,A,B,C,E,G=F
     a,b,c=dot(A,A),dot(A,B),dot(B,B)
     N=cross(B,A)/np.sqrt(a*c-b*b)
@@ -800,6 +804,9 @@ def locations(D,F,k,cfg):
 def measure(M,Y,first):
     d=M.price(1,Y)
     v=[d[k][0] for k in ("peak","focus","height","cylinder")]+[d["rms"]]
+    E=err(*whiten(Y,M.mult))-M.goal
+    v[0]=float(normop(E).max())
+    v[4]=float(np.sqrt(np.mean(E*E)))
     return v+[d['radius'][0] if first else 0.,.6*d['radius'][0]-d['gap'] if first else -100.]
 
 def solve(M,Y,first,cfg,stage,index):
@@ -807,6 +814,7 @@ def solve(M,Y,first,cfg,stage,index):
     I,J=locations(M,Y,stage,cfg)
     D,P=sampled(M,[Y],I,J)
     H,B,e,W,k,w=D.normal(0 if first else 1,P[0])
+    e-=M.goal[:,I,J]
     H+=8.*(W.T@W)
     W=W*3.;k=k*3.;w=w*3.
     H=H+mu*D.reg+sp.eye(D.n,format="csr")*2.e-16
@@ -857,78 +865,183 @@ def weights(n,parts):
     def rows(t):return np.stack([comb(n,j)*t**j*(1.-t)**(n-j) for j in range(n+1)],axis=1)
     W=np.linalg.inv(rows(grid))
     return [(np.linspace(k/parts,(k+1)/parts,n+1),W) for k in range(parts)]
-def stats(Y,t,W,M,first):
-    metrics=[];notes=[]
-    for y in Y:
-        metrics.append(err(*whiten(y,M.mult)))
-        notes.append(measure(M,y,first and not len(notes)))
-    controls=W@np.stack(metrics).reshape(len(W),-1)
-    worst=max(float(normop(v.reshape(metrics[0].shape)).max()) for v in controls)
-    return [worst]+list(np.max(notes,axis=0))
+import ctypes,subprocess
+def build():
+    Path('plane.cc').write_text(r"""#include <cmath>
+#include <algorithm>
+using namespace std;
+extern "C" void center(int h,int w,int l,int steps,double** E,double* B){
+ int n=h*w,t=(w+1)/2;
+ #pragma omp parallel for num_threads(4) schedule(dynamic,128)
+ for(int ix=0;ix<h*t;ix++){
+   const int i=ix/t,j=ix-i*t,k=i*w+j,r=i*w+w-1-j;
+   double a[4096],b[4096],d[4096],x=0,y=0;
+   int m=0;
+   for(int g=0;g<l;g++){
+      for(int side=0;side<2;side++){
+         int u=side?r:k;
+         double p=E[g][u],q=E[g][2*n+u];
+         a[m]=(p+q)*.5;b[m]=(p-q)*.5;d[m]=(side?-1.:1.)*E[g][n+u]*sqrt(.5);
+         x+=b[m];y+=d[m];m++;
+      }
+   }
+   x/=m;y/=m;
+   double R=1.e-40;
+   for(int u=0;u<m;u++)R=max(R,(x-b[u])*(x-b[u])+(y-d[u])*(y-d[u]));
+   double ex=1,ey=1,ez=0,scale=sqrt(R);
+   double best=1.e50,bx=0,by=0,bt=0;
+   for(int it=0;it<steps;it++){
+      if(k==r)y=0.;
+      int ip=0,iz=0;double plus=-1.e50,minus=plus,di=0,dj=0;
+      for(int u=0;u<m;u++){
+         double f=x-b[u],g=y-d[u];
+         double D=sqrt(f*f+g*g);
+         if(D+a[u]>plus){plus=D+a[u];ip=u;di=D;}
+         if(D-a[u]>minus){minus=D-a[u];iz=u;dj=D;}
+      }
+      if(plus+minus<best){
+          best=plus+minus;bx=x;by=y;bt=.5*(plus-minus);
+      }
+      if(best-(a[ip]-a[iz]+hypot(b[ip]-b[iz],d[ip]-d[iz]))<2.e-15)break;
+      di=di>0?1./di:0.;dj=dj>0?1./dj:0.;
+      double gx=(x-b[ip])*di+(x-b[iz])*dj;
+      double gy=(y-d[ip])*di+(y-d[iz])*dj;
+      if(k==r)gy=0.;
+      double u=ex*gx+ez*gy,v=ez*gx+ey*gy,L=gx*u+gy*v;
+      if(L<1.e-24)break;
+      L=1./sqrt(L);
+      u*=L;v*=L;
+      x-=(scale/3)*u;y-=(scale/3)*v;
+      ex=(ex-2./3*u*u)*(4./3);ey=(ey-2./3*v*v)*(4./3);
+      ez=(ez-2./3*u*v)*(4./3);
+   }
+   B[k]=B[r]=bt+bx; B[2*n+k]=B[2*n+r]=bt-bx;
+   B[n+k]=by*sqrt(2.); B[n+r]=-B[n+k];
+ }
+}""")
+    subprocess.run(['g++','-march=native','-std=c++17','-O3','-fopenmp','-shared','-fPIC','plane.cc','-o','plane.so'],check=True)
+    lib=ctypes.CDLL('./plane.so')
+    fn=lib.center
+    fn.argtypes=[ctypes.c_int]*4+[ctypes.POINTER(ctypes.c_void_p),ctypes.c_void_p]
+    fn.restype=None
+    return fn
+fast=build()
+def center_field(vals,n):
+    if not n:return unified(vals)
+    data=[np.ascontiguousarray(q,dtype='d') for q in vals]
+    _,h,w=data[0].shape
+    out=np.empty_like(data[0])
+    assert 1<len(data)<2048
+    a=(ctypes.c_void_p*len(data))(*[y.ctypes.data for y in data])
+    fast(h,w,len(data),n,a,out.ctypes.data)
+    assert np.isfinite(out).all()
+    return out
+
+def arcdata(M,pieces,XC,x,c):
+    for j,C in pieces():
+        ids=indices(j)
+        def apply(i):
+            return XC.apply(c) if i==310 else M.apply(x[i])
+        A=[apply(i) for i in ids]
+        n=len(A)-1
+        for i,(ts,W) in enumerate(weights(2 if j<43 else 6,n)):
+            def body(t):
+                h=t*n-i
+                return curve(C,t)+(1.-h)*A[i]+h*A[i+1]
+            yield j,ids[i],W,[body(t) for t in ts]
+
+def coeffs(E,W):
+    return (W@np.stack(E).reshape(len(W),-1)).reshape((len(W),)+E[0].shape)
+
+def census(M,pieces,XC,x,c,stage):
+    data=[];peak=[];orig=0.
+    for j,i,W,ys in arcdata(M,pieces,XC,x,c):
+        v=[err(*whiten(y,M.mult)) for y in ys]
+        orig=max(orig,max(float(normop(a).max()) for a in v))
+        A=coeffs(v,W)
+        data.extend(list(A))
+        peak.append(np.max([measure(M,y,i==0 and k==0) for k,y in enumerate(ys)],axis=0))
+        if (i+1)%50==0:
+            log("SPACE",step=stage,segment=i,cost=orig,memory=memory(),seconds=time.monotonic()-started)
+    assert len(data)==86*3+224*7
+    log('ALL_CONTROLS',count=len(data),memory=memory(),seconds=time.monotonic()-started)
+    t=center_field(data,64)
+    def price(c):
+        best=np.array([float(normop(v-c).max()) for v in data])
+        idx=int(best.argmax())
+        r=normop(data[idx]-c)
+        a,b=np.unravel_index(np.argmax(r),r.shape)
+        return [float(best.max()/(1.-normop(c).max())),idx,float(M.N.v[a]),float(M.N.phi[b])]
+    a=price(t)
+    val=price(M.goal)
+    G=np.max(peak,axis=0)
+    log("CENSUS",stage=stage,first=orig,geometry=G.tolist(),ref=float(normop(t).max()),proposed=a,kept=val,memory=memory(),seconds=time.monotonic()-started)
+    return t
+
+def dynamic(M,pieces,XC,x,c,dx,dc,stage,levels):
+    weightsz=np.array(levels)
+    n=len(levels)
+    assert levels[0]==0.
+    cost=np.zeros((311,n));pred=np.zeros((311,n),dtype=int)
+    cap=np.zeros((311,n))
+    scaled=1.e-4
+    for j,i,W,ys in arcdata(M,pieces,XC,x,c):
+        w0=whiten(M.apply(dx[i]),M.mult)
+        w1=whiten(M.apply(dx[i+1]) if i<309 else XC.apply(dc),M.mult)
+        y=[whiten(v,M.mult) for v in ys]
+        local=np.empty((n,n))
+        for m,r in enumerate(levels):
+            for k,s in enumerate(levels):
+                E=[]
+                for h,(u,v) in enumerate(y):
+                    b=h/(len(W)-1)
+                    E.append(err(u+(1.-b)*r*w0[0]+b*s*w1[0],v+(1.-b)*r*w0[1]+b*s*w1[1])-M.goal)
+                E=coeffs(E,W)
+                local[m,k]=max(float(normop(e).max()) for e in E)
+        q=cost[i,:,None]+(local/scaled)**40
+        pred[i+1]=q.argmin(axis=0)
+        cost[i+1]=np.min(q,axis=0)
+        cap[i+1]=np.maximum(cap[i,pred[i+1]],local[pred[i+1],np.arange(n)])
+        if (i+1)%20==0:log("CHAIN",stage=stage,idx=i,worst=cap[i+1].tolist(),memory=memory(),seconds=time.monotonic()-started)
+    winners=np.zeros(311,dtype=int);winners[-1]=cost[-1].argmin()
+    for i in range(310,0,-1):winners[i-1]=pred[i,winners[i]]
+    alpha=weightsz[winners]
+    log("OPTIMUM",stage=stage,cost=float(cost[-1].min()),peak=float(cap[-1,winners[-1]]),counts=np.bincount(winners,minlength=n).tolist(),middle=float(alpha[-1]),seconds=time.monotonic()-started)
+    return x+alpha[:-1,None]*dx,c+alpha[-1]*dc
 
 def main():
     global started
     started=time.monotonic()
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
-    M,pieces=opening(cfg)
-    p=Path('layer-3.npy')
+    M,pieces,XC=opening(cfg)
+    p=Path('layer-0.npy')
     assert hashlib.sha256(p.read_bytes()).hexdigest()==cfg['positive']
     x=np.load(p,allow_pickle=False)
     assert x.shape==(311,M.n) and not x[-1].any()
-    log("SOURCE",variables=M.n,sites=int(np.prod(M.shape)),seconds=time.monotonic()-started)
-    seen=set()
-    for j,C in pieces():
-        if j>=43:break
-        for idx,t in zip(indices(j),times(j)):
-            if idx in seen:continue
-            seen.add(idx)
-            for stage in range(cfg['nodal']):
-                Y=curve(C,t)+M.apply(x[idx])
-                r=measure(M,Y,idx==0)
-                if r[0]<cfg['stop'] and r[1]<.99945: break
-                x[idx]+=solve(M,Y,idx==0,cfg,stage,idx)
-            log("VTX",idx=idx,diagnostics=measure(M,curve(C,t)+M.apply(x[idx]),idx==0))
-    assert seen==set(range(87))
-    cuts={}
-    inv2=weights(2,1)[0][1]
-    def evaluate(A,B,first):
-        return stats((A,(A+B)/2.,B),None,inv2,M,first)
-    def descend(j,C,l,r,v,w,A,B,depth):
-        bound=evaluate(A,B,j==0 and l==0)
-        if depth>=cfg["maxsplit"] or bound[0]<=cfg["target"] and bound[2]<.99952:
-            return [bound]
-        center=(v+w)*.5
-        Q=(A+B)*.5
-        m=(l+r)*.5
-        old=measure(M,Q,False)
-        for stage in cfg["insert_stages"]:
-            slot=measure(M,Q,False)
-            if slot[0]<=cfg["stop"] and slot[1]<.99945:break
-            z=solve(M,Q,False,cfg,stage,100000*j+round(4096*m))
-            Q+=M.apply(z);center+=z
-        value=measure(M,Q,False)
-        assert np.max(abs(Q-curve(C,m)-M.apply(center)))<1.e-8
-        log("FRACTION",piece=j,t=m,depth=depth,start=bound[0],old=old,new=value)
-        cuts[(j,m)]=center
-        return descend(j,C,l,m,v,center,A,Q,depth+1)+descend(j,C,m,r,center,w,Q,B,depth+1)
-    for j,C in pieces():
-        nodes=times(j)
-        ids=indices(j)
-        A=[M.apply(x[i]) for i in ids]
-        n=len(A)-1
-        record=[]
-        for i,(ts,W) in enumerate(weights(2 if j<43 else 6,n)):
-            def body(t):
-                h=t*n-i
-                return curve(C,t)+(1.-h)*A[i]+h*A[i+1]
-            if j<43:
-                l,r=nodes[i:i+2]
-                record+=descend(j,C,l,r,x[ids[i]],x[ids[i+1]],body(l),body(r),0)
-            else:
-                record.append(stats((body(t) for t in ts),ts,W,M,False))
-        log("ARC",piece=j,segments=len(record),worst=np.max(record,axis=0).tolist(),seconds=time.monotonic()-started,memory=memory())
-        if j in (42,70):
-            f=out/("renewed-%d.npz"%j)
-            np.savez(f,x=x,keys=np.array(list(cuts.keys())),cuts=np.array(list(cuts.values())))
-            log("STORED",piece=j,stations=len(cuts)+len(x),sha=hashlib.sha256(f.read_bytes()).hexdigest(),seconds=time.monotonic()-started)
+    x=x[:-1].copy()
+    c=np.zeros(XC.n)
+    M.goal=XC.goal=np.zeros((3,)+M.shape)
+    log("SOURCE",variables=M.n,middle=XC.n,sites=int(np.prod(M.shape)),seconds=time.monotonic()-started)
+    M.goal=XC.goal=census(M,pieces,XC,x,c,-1)
+    f=out/'target.npy';np.save(f,M.goal)
+    log('TARGET',sha=hashlib.sha256(f.read_bytes()).hexdigest())
+    for stage in range(len(cfg['iterations'])):
+        dx=np.zeros_like(x);seen=set()
+        for j,C in pieces():
+            for idx,t in zip(indices(j),times(j)):
+                if idx in seen:continue
+                seen.add(idx)
+                if idx==310:
+                    Y=curve(C,t)+XC.apply(c)
+                    dc=solve(XC,Y,False,cfg,stage,idx)
+                else:
+                    Y=curve(C,t)+M.apply(x[idx])
+                    dx[idx]=solve(M,Y,idx==0,cfg,stage,idx)
+        assert seen==set(range(311))
+        x,c=dynamic(M,pieces,XC,x,c,dx,dc,stage,cfg['states'][stage])
+        f=out/("modified-%d.npz"%stage)
+        np.savez(f,x=x,c=c)
+        log("SAVED",stage=stage,sha=hashlib.sha256(f.read_bytes()).hexdigest(),seconds=time.monotonic()-started)
+        t=census(M,pieces,XC,x,c,stage)
+        assert np.isfinite(t).all()
 if __name__=="__main__":main()
