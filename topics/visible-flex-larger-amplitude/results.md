@@ -45,3 +45,5 @@
 - [R3142](results/R3142-uniform-similarity-obstruction-at-two-joint-inputs.md) R2958 与 R3002 上直接沿用原 B 标签的 Y_R，逐时任意相似变换后仍处处在时间上超过 316.05 ppb。达标所需附加导数至少 1.58×10⁻⁷。
 
 - [R3120](results/R3120-compact-world-control.md) 原 393 钟整程在紧支撑环境位移的共同预算下保持 reach>.330655。单个修正仍留下相邻高点。
+
+- [R3132](results/R3132-high-cross-product.md) 全强度 393 钟七点插值及两种原生时间律在所述非对称角向更新后仍可严格续降，未证无界精化收益。
