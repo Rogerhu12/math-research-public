@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-an-exact-relative-two-part-index-of-the-marked-sixteen-isogeny-units**](results/R2119-an-exact-relative-two-part-index-of-the-marked-sixteen-isogeny-units.md) 已证明。X₀(16) 链的二单位在 t 和任意子群 A 均非平凡的投影上生成相对单位子格，准确二部指数等于 H 类群同一投影的二部阶。
+
+相对指标本身尚未纳入 p 射线方向。
+
 [**R2119-inert-bad-primes-and-binary-words-of-supersingular-paths**](results/R2119-inert-bad-primes-and-binary-words-of-supersingular-paths.md) 已证明。导子二顶点处，所有惰性且 3 或 5 模 8 的实际坏素 q 均满足 q≥2|A_a|+1，A_a 由严格类群的共同核给出。三、五两处均强制忠实性。
 
 需在不计算每个严格类群的情况下刻画共同核，并限制惰性坏素。
