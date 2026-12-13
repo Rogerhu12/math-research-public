@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3060（One study-prime elliptic-unit logarithm at inverse weight bounds the original usual corank and gives the augmentation of every angular table）**。一个逆权椭圆单位对数在两型研究处均超越，给全部角表的增广。普通处赋值至少是二加原通常余秩，故至多三即够。[完整证明](results/R3060-one-study-prime-elliptic-unit-logarithm-at-inverse-weight-bounds-the-original-usual-corank-and-gives-the-augmentation-of-every-angular-table.md)。
+
 - **R3059（A Gauss-free weight-zero value at one horizontal cyclic CM subgroup gives the entire genuine Heegner-point quotient）**。在一个水平 CM 循环子群上取两条同一有理扭曲的权一值之比，Gauss 因子完全消去。所得权零值在整群环中给原 Heegner 点映射之商，含平凡分量。[完整证明](results/R3059-a-gauss-free-weight-zero-value-at-one-horizontal-cyclic-cm-subgroup-gives-the-entire-genuine-heegner-point-quotient.md)。
 
 - **R3058（Two separately Selmer-zero towers for one fixed curve and the full rational descent in their mixed kernel）**。在固定秩零扭曲 $B$，正密度研究素数上两条反分圆塔各自的通常 Selmer 群恒零。两反射域合成上的完整同时核为原 $\operatorname{Sel}_{p^{\min(n,m)}}(A/\mathbf Q)$，在两处的惯性为对角与反对角。[完整证明](results/R3058-two-separately-selmer-zero-towers-for-one-fixed-curve-and-the-full-rational-descent-in-their-mixed-kernel.md)。
