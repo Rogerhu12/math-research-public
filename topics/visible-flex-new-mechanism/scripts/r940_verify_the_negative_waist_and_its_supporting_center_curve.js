@@ -47,7 +47,7 @@ function model(M,trace){
   let r=t.slice();for(let l=0;l<3;l++){r[3+l]=c*t[3+l]-s*t[6+l];r[6+l]=s*t[3+l]+c*t[6+l];}
   return [...r,Y,g,e,k,q,n,u]
  }
- let lmin=99,amin=99,amax=-99,rad=0,flowmin=99,N=0,tail=0,finish=99,az=99;
+ let lmin=99,amin=99,amax=-99,rad=0,flowmin=99,N=0,tail=0,finish=99,az=99,yAlias=0;
  for(let j=1;j<=J;j++){
   let S=v(),B=v(),r2=v(),l2=v();
   for(let i=0;i<=M;i++){
@@ -83,6 +83,7 @@ function model(M,trace){
    q[j0+12]+=w*y0+v*zz;q[j0+13]-=sn*de;q[j0+14]+=cs*de;
    const c0=cos(E[i]),s0=sin(E[i]),V=c0*q[j0+14]-s0*q[j0+13];
    lmin=min(lmin,V);if(j===J)finish=min(finish,q[j0+12]);if(q[j0+12]<goal+.001){
+    if(i*h+y>2.12)yAlias=max(yAlias,y);
     let xx=q[j0]-R*q[j0+9],yy=q[j0+1]-R*q[j0+10],z0=q[j0+2]-R*q[j0+11];
     rad=max(rad,sqrt(xx*xx+yy*yy+z0*z0)+R);flowmin=min(flowmin,xx*q[j0+9]+yy*q[j0+10]+flow*z0*q[j0+11]);
     if(abs(q[j0+12]-goal)<=.00032){end[i].push(sample(i,y,A[i],E[i]));N++;tail=y;}
@@ -94,7 +95,7 @@ function model(M,trace){
  for(let qq of end)for(let q of qq){
   let k=q[18],m=q[19];tg=min(tg,k);ga=min(ga,k-R*(k*k+m*m));nz=max(nz,q[11]);az=min(az,k*q[8]-m*q[5]);
  }
- return {z,lmin,amin,amax,rad,flowmin,N,tail,tg,ga,nz,az,finish,goal,weak:end[0][0],strong:end[M][0],end:trace?end:null}
+ return {z,lmin,amin,amax,rad,flowmin,N,tail,tg,ga,nz,az,finish,goal,yAlias,weak:end[0][0],strong:end[M][0],end:trace?end:null}
 }
 
 function ring(end){
@@ -161,4 +162,5 @@ function report(s){
  demand(v[12][0]>.114 && v[13][0]>.096 && v[14][0]>.255 && v[15][0]>.303 && v[16][1]<1.0246);
  return {z,lmin,amin,amax,rad,flowmin,N,tail,finish,goal,ring:b};
 }
-console.log(JSON.stringify(report(model(8192,true))));
+module.exports={model,report,sin,cos,tan,d};
+if(require.main===module)console.log(JSON.stringify(report(model(8192,true))));

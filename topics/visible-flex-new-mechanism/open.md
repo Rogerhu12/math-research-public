@@ -31,6 +31,8 @@
 
 ## C exact jet extension
 
+[强区双特征碰合的北极两绕数](results/R940-two-characteristics-change-the-pole-degrees-of-the-same-thick-four-mirror-waist-to-three-and-six.md)。正径极同点 H=1.3162，原 G,F 为 −1,2，新为 3,6；非脐极圆度量两局部度 3,2。保持常负腰、四等镜经、逐点等面积、总均曲和原管宏。两过渡环共 g 待解。 续核所有平移值和联合面积限制，并从新极与旧领双侧续正解。
+
 [四镜经线等长的常负腰真闭球](results/R940-equal-meridian-lengths-on-all-four-mirrors-of-a-thick-sphere-with-the-exact-negative-waist.md)。全时 D<2.908、reach≥.291，双材标>.882、去标正。含过零与正领的整腰及极盘精确同 g；四镜经等长、总均曲固定、逐点等面积，移动镜线上三 Gram 全合。余两过渡环。 北正极仍需通过两绕数和完整正帽度量，续改强区形状。
 
 [常负曲率宽腰与滚心支撑](results/R940-a-constant-negative-waist-with-four-long-geodesic-mirrors-and-a-supported-curve-of-inward-centers.md)。整 |ℓ|≤.332 在同一精确 g，双半弦差>.8833。8192×4001 波方程含舍入，.292 内心全对支持过 753+951 块，|Y|+.292<1.453。能过零至正肩，待付两帽。 用两镜经方向的支撑函数积分凑等长，并检验正帽完整共 g。
