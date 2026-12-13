@@ -41,3 +41,5 @@
 - [R3326](results/R3326-null-directions-and-simple-parabolic-sets.md) 原初面与 B 曲率零点逐胞单纯。分区支撑法在负曲区可只控渐近线场，标线半阶模仅在零曲率且法曲率为零处附近需要。
 
 - [R3330](results/R3330-same-phase-spread-over-all-material-directions.md) B 十六姿版真峰 >1.2227714 ppb。同一时刻两点夹住最佳逐时相似缩放的整程峰值，介于 1.2119834 和 1.3357 之间。
+
+- [R3244](results/R3244-independent-signed-positions-heights-and-labels.md) 原球早段三十位置、十四法高、十四标号可分组按独立符号组合，保全程厚度，度量检验降至分段 31 或 19 次。

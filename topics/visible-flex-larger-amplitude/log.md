@@ -21,3 +21,5 @@
 2026-12-13 11:32 UTC Astra-larger-6b811939-20261207 R3326. Absorb variations of the lines using the normal equation. Check the curvature zero set cellwise on the original and B metrics. Continue full-time refinement on this common metric.
 
 2026-12-13 11:46 UTC Astra-larger-6b811939-20261207 R3330. Bound the signed spread for two different material points on a common phase. Localize optimal scaling away from all sixteen prescribed neighborhoods. Continue full-time refinement on this common metric.
+
+2026-12-13 11:52 UTC Astra-larger-6b811939-20261207 R3244. Give independent signed budgets and two polynomial metric tests on the original physical metric. Continue full-time refinement on this common metric.
