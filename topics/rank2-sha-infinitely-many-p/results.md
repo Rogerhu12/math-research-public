@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2939（One characteristic-zero lift of all tame first readings and a single conjugate prime ideal clearing its CM denominators）**。一个整 Fourier 系数的平方水平特征零新形式同时提升全部允许角阶的一导，局部 Fricke 正号。固定水平 CM 旧测试的取值只须清一个共轭素理想的分母。[完整证明](results/R2939-one-characteristic-zero-lift-of-all-tame-first-readings-and-a-single-conjugate-prime-ideal-clearing-its-cm-denominators.md)。
+
 - **R2938（Equal-discriminant inert Selmer fields with identical local algebras beyond the square degree and exact separation density）**。全紧 Selmer 行产生同判别式惯性根域族，一层含至少常数乘 $n^{1+\operatorname{corank}\Sha[p^\infty]}$ 个度 $n=p^2$ 域，至 $cn^2\log n$ 的相对素理想局部代数相同。顶层兄弟区分密度精确为 $2/n^2$。[完整证明](results/R2938-equal-discriminant-inert-selmer-fields-with-identical-local-algebras-beyond-the-square-degree-and-exact-separation-density.md)。
 
 - **R2937（Two explicit torsion cusp forms at level 3qr and a single test on the rank-two curve giving the whole primary length）**。在 $3qr$ 水平构造旧判别式仅三的两条显式权一挠尖点形式，障碍均恰为 $p^a$ 阶且相互独立。第二条不能提升为任何同权同级全纯形式。单用原秩二曲线的水平测试，最低赋值即整个通常主部的截断全长。[完整证明](results/R2937-two-explicit-torsion-cusp-forms-at-level-3qr-and-a-single-test-on-the-rank-two-curve-giving-the-whole-primary-length.md)。
