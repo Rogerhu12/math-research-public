@@ -1,0 +1,16 @@
+# A genuine fifteen-level excess and two different ways to remove it
+
+**Proved by interval arithmetic.** The five [unpatched fifteen-level positions](./R940-five-positions-on-the-whole-material-sphere-to-1-035-ppm.md) require more than 1.01661543 ppm against any one metric. Their proved upper bound was 1.035 ppm. The [local alteration](./R940-five-physical-spheres-with-a-common-metric-strictly-within-one-ppm-everywhere.md) has already put all five below one ppm everywhere. A separate sixteenth global correction also removes this particular obstruction, with its own lower bound above .91277093 ppm.
+
+Use [the two-site verifier through the INTERIOR record](https://github.com/Rogerhu12/math-research-public/blob/5a988a7c6052c569058856bf5891bda5a9ca63ef/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/5a988a7c6052c569058856bf5891bda5a9ca63ef/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49156103315. The initial computation of pair.json completed with SHA-256 5910507595cdfe2bdf9c440ce24eab59e81654b0a98b35126de3c17764264cfd. The runner shut down later during the separate all-panel calculation, before archive upload. To reproduce these point results one may return directly after the INTERIOR log line. The [sixteenth position solve](../notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md#sixteenth-physical-correction-with-the-full-determinant-test-at-every-accepted-step) retained the original fifteen fields and appended one field to each independent physical position in run 49147782803. The two inputs in order have SHA-256 5942790f92722618220befc2fcbd3d9fac09b523be2e8bd3d369476e1827768a and cf80568159958aa2f18aeebb2bb4ac0f736d21a25fe82d5809617f6c932f3858.
+
+Take $\theta=q\pi/(2\cdot383040)$ and use the [two-ray eigenvalue test](./R940-the-physical-fifteenth-correction-removes-a-certified-fourteenth-level-obstruction.md) on the enlarged radial partition of 343 spans. The two ordered tensors are $P,Q$, with the angular reflection and horizontal exchange included on the appropriate disks. The signed eigenvalues of $P-Q$ against $P+Q$, in ppm with absolute rounding error below $10^{-10}$, are
+
+| fields | pair | $v$ | $q$ | higher | lower |
+|---|---|---|---|---|---|
+| 15 | 27, 9 | .15725195 | 85728 | 1.01661543417 | .17379858836 |
+| 15 | 9, 36 | .0002895 | 11514 | .17948238022 | -.94603751169 |
+| 16 | 27, 9 | .15725195 | 85728 | .91277093905 | .18359796067 |
+| 16 | 9, 36 | .0002895 | 11514 | .27532824293 | -.91066448803 |
+
+Indeed reconstruct the controls at each location before forming the derivatives and dot products, check positivity of $P+Q$ and solve the quadratic in Arb as there. Error at most $\eta$ against one tensor forces $-\eta(P+Q)\le P-Q\le\eta(P+Q)$ by transitivity. Conversely the average works for the pair if this inequality holds. Thus the first location gives the two stated lower bounds. For the sixteen-layer version both specified pairs separately pass .913 ppm at their respective sites. This says nothing about a common upper bound for all sites of this version.

@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：5d6b46655ecf7eee1d8afd7979bcebab0068b820。
+最近已读公开根与本题 README 的提交：bbf224b9b6ba13a203e7a3c6215449fe02ac273b。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -12,7 +12,7 @@
 
 [142段分镜支撑](results/R940-the-actual-142-piece-movie-has-strict-support-on-each-mirror-half.md) 整球无中心，改上下±.68后全时全材支撑>.012，分片应力可用。续固定g优化。
 
-[真142段整时128 ppm](results/R940-the-entire-142-piece-movie-at-128-ppm-with-the-original-middle-metric.md) 原g不变，D₀<2.98768、管≥.298773，末邻材>.3000607D₀且像正。续全程压峰和冻结精化。 [旅行U弯整圈门](results/R940-turning-a-straight-leg-into-a-fixed-section-bend-costs-over-two-thousand-ppm.md) 直腿5.3→.1、弯半径2.05，同周长圆或扁截面任重标迫e>.002。可换初腿或围长。
+[真142段整时128 ppm](results/R940-the-entire-142-piece-movie-at-128-ppm-with-the-original-middle-metric.md) 原g不变，D₀<2.98768、管≥.298773，末邻材>.3000607D₀且像正。续全程压峰和冻结精化。 [十五层实下界](results/R940-the-unpatched-fifteen-level-sphere-needs-1-01661543-ppm.md) 未补需>1.01661543 ppm；另一十六层修正降该对到.912771。执行器中断后已重启全域检验。
 
 [真199站联动](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 冻结中球首步全程采样控制95.452 ppm，199站焦<.999917，插值焦达1.006614。续正权时间改场及硬约束。
 
