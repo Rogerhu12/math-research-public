@@ -282,3 +282,5 @@
 - 已证明 [内倾U实刚鞍](results/R940-a-tapered-saddle-along-nearly-the-entire-common-turn-with-a-strict-exit-comparison.md) 扩至角1.79..1.94、|v|≤H+1.05(1.95−φ)，肩深.168，全时硬弦过，角1.90直伸.10至末环失败。续端切与余盘。
 
 - R940 已证明 [初直段六距](results/R940-six-initial-distances-that-force-a-different-input-on-the-inward-arm.md)内高.99已排原盖一ppm，1.23排250ppm；R=.995保末标时新盖须改一项初距平方逾495ppm。续换盖。
+
+* [All 64 short cubics at exactly equal area below 170.65 ppm](results/R940-exact-area-on-all-sixty-four-short-sphere-cubics-at-less-than-17065-ppm.md).
