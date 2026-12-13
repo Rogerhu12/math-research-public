@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2993（A single local norm of the base CM generator detects the entire usual primary in cyclic extensions of full degree）**。以两条实际局部点的 $\pi^b$ 次除法造循环扩张。底域元 $\pi$ 在范数商的阶于参考行为 $p^b$，于原行为 $p^{(b-t_p)_+}$。两扩张在所有 $b\ge3$ 都有满次数，须无穷多处使原行某层非范数。[完整证明](results/R2993-a-single-local-norm-of-the-base-cm-generator-detects-the-entire-usual-primary-in-cyclic-extensions-of-full-degree.md)。
+
 - **R2992（One real Heegner point quotient generates the square root of the relative usual Tate–Shafarevich order ideal at all large coefficient places）**。短导子族的一枚实 Heegner 点商在所有大系数素位同时生成两个增广簇的通常主部相对阶理想的平方根，包含导子和角阶两处。[完整证明](results/R2992-one-real-heegner-point-quotient-generates-the-square-root-of-the-relative-usual-tate-shafarevich-order-ideal-at-all-large-coefficient-places.md)。
 
 - **R2991（One Artin CM value, its full Artin–Schreier degree, and the exact order-prime index of the original point quotient）**。单个 Artin 复乘数在非分歧代数的约化多项式次数 $d$ 与原点商在角阶素数处的指标精确互补。短导子族 $d$ 超过五分之三倍群阶，顶次 $p-2$ 足以使原通常主部为零。[完整证明](results/R2991-one-artin-cm-value-its-full-artin-schreier-degree-and-the-exact-order-prime-index-of-the-original-point-quotient.md)。
