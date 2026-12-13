@@ -426,3 +426,5 @@
 - R940 已证明 [多极限标架](results/R940-varying-matrix-fields-in-the-double-material-test-for-a-Lipschitz-limit.md) 位置仅 Lipschitz，近似场导数乘位置差须消失。每个标架可各选两线，用四个矩在同一条件测度上除掉分裂。续处理强振荡。
 
 - 已证明 [双盖回弯1.10](results/R940-two-deeply-rounded-rotating-caps-with-over-two-thirds-of-the-area-and-strict-slack-in-every-end-tangent-chord-test.md) 同g硬盖占>67%，管>1、D₀<9.99、材>3.036且像正，跨盖弦与两端转向价全松>.03。待接动腰。
+
+- R940 已证明 [整圈轴速界](results/R940-a-quantitative-closed-circle-bound-on-the-axial-velocity-of-a-near-isometric-cylinder.md) 半径≤1.011、管≥.9988 的近等距细柱，短弧内距保留时轴速扣去圈均值均方根<.196。可验深回弯双盖。
