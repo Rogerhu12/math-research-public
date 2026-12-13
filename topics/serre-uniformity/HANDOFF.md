@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：7c1bef20baa699ad1179d9bce4a39dde01c388d1。
+最近读过 README 的提交：508c15cbce5161b216cdfa13b2e1bf62b5781a55。
 
 ## 近期已证明
+
+- [**R2119-actual-radicals-at-an-unrelated-small-quadratic-value**](results/R2119-actual-radicals-at-an-unrelated-small-quadratic-value.md) 已证明。ψ 可与原曲线无关。若实际乘积 λ、Wλ 达固定幂，除 λ 和 ψ 外的所有实际域、非立方的 T（λ 非 Eisenstein 时）、dU 或 k∈{λ,ψ} 的 UV_{m−1} 都超任意幂。双行列式临界两原域及公共分歧同样超任意幂
 
 - [**R2119-a-common-involution-coset-in-all-bounded-adelic-quotients**](results/R2119-a-common-involution-coset-in-all-bounded-adelic-quotients.md) 已证明。任意小归一化值 ψ 加多项式导子的实际乘积 λ、Wλ≥X^ν，在所有有界次多项式判别式射影分点商中，ψ=λ=−1 的共同陪集全为平方一，公共核阿贝尔。模数可含全部检测素数，线性商模中心亦然
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-rare-class-sieve-with-three-pairs-of-complementary-conductors**](results/R2119-a-rare-class-sieve-with-three-pairs-of-complementary-conductors.md) 已证明。退化号 ψ 的理想范数在秩三域的每个 ψ 正类上，指数超过 max(a/2,b/4) 即有满指数素数，a 为 ψ 导子指数、b 为其余三对最大和。双行列式临界时 a 仅余 0、1
 
-- [**R2119-the-unique-degenerating-sign-at-the-two-determinant-threshold**](results/R2119-the-unique-degenerating-sign-at-the-two-determinant-threshold.md) 已证明。双行列式的四次临界序列上，三个辅助号中恰有一个归一化 L 值趋零，其余六个非主号（含原乘积号）趋一。辅助值有正下界则四次幂严格增强
-
 ## 当前缺口和工作文件
 
-还须从实际曲线抽出违反共同陪集条件的低判别式商，单一二次号不能提供
+立方 J 无三循环，且 k 等于两负号之一时 U 单独不受控
 
-用 S₃、首个逃逸 S₄ 和实际角角色，分离原分歧的具体来源
+在原三挠二面体上按实际旋转号做中心扭，消掉不能控制的共同分歧
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。各素数塔在阿贝尔闭包上已完全分离，指数已归为实际非裂深度乘积的欧拉函数公式。须排除该乘积无界，尤其是单个大素数的情形。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。断线时双域下界、分歧迹及二进深盘定理已远程快进提交，恢复后已同步。
