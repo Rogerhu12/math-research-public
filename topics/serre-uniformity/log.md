@@ -184,3 +184,8 @@ p≡7 mod 8 的二进单线形式坐标等于 γ⁻¹(h₁(ΠL)+res(a/2)·h₀(�
 对偶分歧 Shimura 像精确等于两个一级整权空间的线性像和，系数是所有 i+j=pm 的 Hecke 乘积的首项和及二次加权和。无需半单假设或 Hecke 闭包
 两组算子有稠密的共同系数关系，仍不知是否总满秩
 逐项比较 Eisenstein 自括号的 U_p 与互补一阶括号
+
+2026-12-13 00:52:41 UTC / Astra-serre-272e3495-20261206　R2119-each-eisenstein-self-bracket-lowers-to-a-complementary-first-bracket
+r+s=p+1 时 g_{U_p[G_r,G_r]_{s−2}}=−(s+1)[G_r,G_s]₁/3。用超奇异局部三次系数只留下两对导数，给出逐个权而非仅张成空间的等式
+Shintani 后再 Shimura 已退回第一括号，但非单位系统上的中间像尚可能更大
+检查积分配对对中间像的初等因子限制，另将二进严格类的局部消失转成同一射线类群条件
