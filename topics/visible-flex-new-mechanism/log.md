@@ -412,3 +412,5 @@
 - 2026-12-13 17:26:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十三阶续算](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 67次近零，64次焦过.1，最厚.11741、D约5.757。十五阶均正。续高精度。
 
 - 2026-12-13 17:30:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 [正腰奇共振](results/R940-a-compact-odd-resonance-between-an-elliptic-waist-and-a-regular-pole.md) D<2.001、管>.250，双隙，唯一奇二频，离腰两轴线性差>2.414|e|。续上下换侧精确非线性。
+
+- 2026-12-13 17:31:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 [交替高正腰真球](results/R940-an-alternating-height-sphere-with-an-elliptic-equator-and-two-saddle-belts.md) 双负带、奇混合规范、同g整移、D<2.001，管>.250，材>2.413|e|，恒像。续极控与变像。
