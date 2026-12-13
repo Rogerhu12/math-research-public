@@ -1,4 +1,3 @@
-# Spatial and temporal proof pass in a fresh Python process.
 """Certify all real affine and cubic time parameters at once on the closed control spheres."""
 from flint import arb as A,arb_mat as Matrix,arb_poly as Poly,ctx
 from pathlib import Path
@@ -276,6 +275,7 @@ def local_coefficients(cfg,scale,extra=False):
     layers=[]
     for j,st in enumerate(cfg["corrections"]):
         if extra and j!=extra:continue
+        if not extra and j==3:continue
         knots=sorted(set(cfg["knots"]+st["add"]))
         m=st["angular"]
         assert cfg["quadrant"]%m==0
@@ -293,16 +293,29 @@ def local_coefficients(cfg,scale,extra=False):
                 if extra==1:
                     x=read("port-%d.npz"%a,cfg["arcfiles"][a])
                     L.extend(np.split(x,2))
-                else:
+                elif extra==2:
                     z=read("quarters-%d.npz"%l,cfg["subfiles"][l])
-                    data=read("ports-repaired.npz" if l==0 else "short-%d.npz"%l,cfg["shortfiles"][l])
                     assert len(z)==5 and not z[0].any() and not z[4].any()
-                    assert len(data)==4
-                    if not l and "replace" in cfg:
-                        data[3,1:]=read("fourth-0.npz",cfg["replace"])
                     L.extend(z[1:4])
-                    for vector in data:
-                        L.extend(vector[1:])
+                else:
+                    cfg["gridtime"]=[]
+                    for w in range(4):
+                        f=Path("link-%d.npz"%w)
+                        co=read(f,cfg["linkfiles"][w])
+                        with np.load(f,allow_pickle=False) as dat:
+                            assert int(dat["w"])==w
+                            t=dat["t"]
+                            assert t[0]==0 and t[-1]==1 and np.min(np.diff(t))>0.
+                            assert len(t)==len(co)
+                            cfg["gridtime"].append([exact(x) for x in t])
+                        if w:
+                            assert np.array_equal(L[-1],co[0])
+                            L.extend(co[1:])
+                        else:
+                            size=operators(knots,m,True)[0].shape[1]
+                            assert np.array_equal(u["level3"][size:size+len(co[0])],co[0])
+                            L.extend(co)
+                    assert not L[-1].any()
             v=np.concatenate(L)
         else:
             v=u['level'+str(j)]
@@ -348,11 +361,6 @@ def axis_increment(p,s):
         W=basis3(v,t,k)
         x+=sum(W[k+q]*C[p][k][6*s,q] for q in range(4))
     return x
-def reflected(M):
-    # Reflect the angular parameter and exchange the horizontal axes.
-    return [[(-v if i%2 else v) for i,v in enumerate(M[k+6 if k%18<6 else k-6 if k%18<12 else k])] for k in range(len(M))]
-
-
 csrc=r'''
 #include <cmath>
 #include <algorithm>
@@ -383,6 +391,46 @@ inline I operator*(I a,I b){
 inline I reciprocal(I x){assert(x.l>0);return expand(1./x.h,1./x.l);}
 inline I rt(I x){return expand(std::sqrt(x.l),std::sqrt(x.h));}
 inline bool pos(I a,I b,I c){return a.l>0&&c.l>0&&(a*c-b*b).l>0;}
+struct V{I x,y,z;};
+inline V cross(V a,V b){return {a.y*b.z-a.z*b.y,a.z*b.x-a.x*b.z,a.x*b.y-a.y*b.x};}
+inline I dot(V a,V b){return a.x*b.x+a.y*b.y+a.z*b.z;}
+constexpr int ncol=22, maxrow=2*ncol+12;
+struct T{
+ I f[2*ncol],g[3*3];
+};
+struct D{
+ I w[3];
+ I R,eps,edge;
+ int last;
+};
+int check(const D& d,const T& t){
+ I a[3]={t.g[(0)*3+(0)],t.g[(0)*3+(1)],t.g[(0)*3+(2)]};
+ for(int j=0;j<3;j++){
+   for(int k=0;k<3;k++)a[k]=unite(a[k],t.g[(j)*3+(k)]);
+   for(double s:{-1.,1.})if(!pos(d.eps*d.w[0]+s*t.g[(j)*3+(0)],d.eps*d.w[1]+s*t.g[(j)*3+(1)],d.eps*d.w[2]+s*t.g[(j)*3+(2)]))return 1;
+ }
+ for(int k=0;k<3;k++)a[k]=a[k]+d.w[k];
+ I det=a[0]*a[2]-a[1]*a[1];
+ if(det.l<=0)return 2;
+ I area=rt(det);
+ I B[ncol];
+ for(int j=0;j<ncol;j++)B[j]=unite(t.f[j],t.f[ncol+j]);
+ V U{B[3],B[4],B[5]},W{B[6],B[7],B[8]};
+ V N=cross(W,U);
+ I x=B[0],y=B[1],l=N.x,m=N.y,z=U.z;
+ if(d.last){
+  x=B[18];y=B[19];z=B[20];
+  l=W.y*z-B[21]*U.y;m=B[21]*U.x-W.x*z;
+ }
+ if(z.l<=0)return 3;
+ if((area*(x*l+y*m)-d.R*(l*l+m*m)).l<=0)return 4;
+ I p=dot(N,{B[9],B[10],B[11]})*d.R;
+ I q=dot(N,{B[12],B[13],B[14]})*d.R;
+ if(!d.last)q=q*reciprocal(d.edge);
+ I r=dot(N,{B[15],B[16],B[17]})*d.R;
+ for(double s:{-1.,1.})if(!pos(area*a[0]+s*p,area*a[1]+s*q,area*a[2]+s*r))return 5;
+ return 0;
+}
 void divide(const I* p,I* l,I* r,int n,int s){
  I y[11];
  for(int i=0;i<n;i++)y[i]=p[s*i];
@@ -391,113 +439,55 @@ void divide(const I* p,I* l,I* r,int n,int s){
   for(int k=0;k<n-j-1;k++)y[k]=(y[k]+y[k+1])*.5;
  }
 }
+int inTime(const D& d,const T& t,int depth,long long* count){
+ int f=check(d,t);
+ if(!f){++count[0];count[1]=max(count[1],(long long)depth);return 0;}
+ if(depth>=10)return f;
+ T b,c;
+ for(int j=0;j<ncol;j++)divide(&t.f[(0)*ncol+(j)],&b.f[j],&c.f[j],2,ncol);
+ for(int j=0;j<3;j++)divide(&t.g[(0)*3+(j)],&b.g[j],&c.g[j],3,3);
+ int m=inTime(d,b,depth+1,count);
+ return m?m:inTime(d,c,depth+1,count);
+}
+int radial(const int* sizes,int last,const I* data,I lo,I hi,I eps,I R,int depth,int stop,long long* count){
+ T t; D d;
+ d.last=last;d.edge=unite(lo,hi);d.R=R;d.eps=eps;
+ const I* p=data;
+ for(int j=0;j<maxrow;j++){
+   int n=sizes[j];I u=p[0];
+   for(int k=1;k<n;k++)u=unite(u,p[k]);
+   p+=n;
+   if(j<2*ncol)t.f[(j/ncol)*ncol+(j%ncol)]=u;
+   else if(j<2*ncol+3)d.w[j-2*ncol]=u;
+   else t.g[((j-2*ncol-3)/3)*3+((j-2*ncol-3)%3)]=u;
+ }
+ long long local[2]={0,0};
+ int f=inTime(d,t,0,local);
+ if(!f){count[0]+=local[0];count[1]=max(count[1],local[1]);count[2]=max(count[2],(long long)depth);return 0;}
+ if(depth>=stop)return f;
+ I left[maxrow*11],right[maxrow*11];
+ int k=0;
+ for(int j=0;j<maxrow;j++){
+   divide(data+k,left+k,right+k,sizes[j],1);
+   k+=sizes[j];
+ }
+ I mid=(lo+hi)*.5;
+ int w=radial(sizes,last,left,lo,mid,eps,R,depth+1,stop,count);
+ return w?w:radial(sizes,last,right,mid,hi,eps,R,depth+1,stop,count);
+}
+extern "C" int enclose(int* sizes,int last,I* data,I* aux,int stop,long long* count){
+ for(int i=0;i<maxrow;i++)assert(sizes[i]>=1&&sizes[i]<=11);
+ return radial(sizes,last,data,aux[0],aux[1],aux[2],aux[3],0,stop,count);
+}
 
-struct Sym{double a,b,c;};
-struct B{I a,b,c;};
-inline double mid(I x){return .5*(x.l+x.h);}
-#include <vector>
-constexpr int steps=56,size=33*(1+steps*7);
-inline B mean(B x,B y){return {(x.a+y.a)*.5,(x.b+y.b)*.5,(x.c+y.c)*.5};}
-struct Block{
-  I eps;
-  B W,T,S;
-  double a,b,c,u,q,z;
-  Sym Y{0.,0.,0.};
-  double radius=0.;
-  Sym target{0.,0.,0.};
-  int who=-1;
-  int arc;
-  long long* count;
-  Sym local(const B& v)const{
-    double d=mid(v.a)/a,e=(mid(v.b)/u-d*q)/z,f=(mid(v.c)-q*(d*q+2*e*z))/(z*z);
-    return {(d+f)*.5,(d-f)*.5,e};
-  }
-  void move(Sym V,double margin){
-    double t=Y.a-V.a,s=Y.b-V.b,w=Y.c-V.c;
-    double d=std::hypot(s,w);
-    double hi=t+d,lo=t-d;
-    double l=margin;
-    auto clip=[&](double a){return max(-l,min(l,a));};
-    double A=clip(hi),D=clip(lo);
-    double f=d<1.e-30?0.:(A-D)*.5/d;
-    Y={V.a+.5*(A+D),V.b+f*s,V.c+f*w};
-  }
-  bool both(B v)const{
-     B D{v.a-T.a,v.b-T.b,v.c-T.c};
-     return pos(S.a-D.a,S.b-D.b,S.c-D.c)&&pos(S.a+D.a,S.b+D.b,S.c+D.c);
-  }
-  inline void record(B v){
-    auto x=local(v);
-    double p=std::abs(x.a-Y.a)+std::hypot(x.b-Y.b,x.c-Y.c);
-    if(p>radius){radius=p;target=x;who=arc;}
-  }
-  bool continuous(const B* p,int level){
-     bool L=both(p[0]),R=both(p[6]);
-     if(!L||!R){if(!L)record(p[0]);if(!R)record(p[6]);return false;}
-     int j=1;
-     while(j<6&&both(p[j]))j++;
-     if(j==6){count[2]=max(count[2],(long long)level);return true;}
-     if(level>=9){record(p[j]);return false;}
-     B f[7],g[7],temp[7];
-     for(int k=0;k<7;k++)temp[k]=p[k];
-     for(int k=0;k<7;k++){
-       f[k]=temp[0];g[6-k]=temp[6-k];
-       for(int i=0;i<6-k;i++)temp[i]=mean(temp[i],temp[i+1]);
-     }
-     return continuous(f,level+1)&&continuous(g,level+1);
-  }
-  bool verify(const I* v,int j,I old){
-    auto read=[&](int i)->B{const I* p=v+i*33+j;return {p[0],p[11],p[22]};};
-    W=read(0);a=mid(W.a);b=mid(W.b);c=mid(W.c);
-    if(a<=0.||c<=0.||a*c<=b*b||!pos(W.a,W.b,W.c))return false;
-    u=std::sqrt(a);q=b/u;z=std::sqrt(c-q*q);
-    B H[steps][7];
-    for(int k=0;k<steps;k++)for(int j=0;j<7;j++)H[k][j]=read(1+7*k+j);
-    Y={0.,0.,0.};
-    for(int trial=0;trial<1;trial++){
-       double d=Y.a+Y.b,f=Y.a-Y.b;
-       T={d*a,(q*d+z*Y.c)*u,q*(q*d+2*z*Y.c)+z*z*f};
-       S={eps*(W.a+T.a),eps*(W.b+T.b),eps*(W.c+T.c)};
-       I k=eps-old,l=eps+1.,r=eps-1.;
-       bool small=pos(k*W.a+l*T.a,k*W.b+l*T.b,k*W.c+l*T.c)
-                  &&pos(k*W.a+r*T.a,k*W.b+r*T.b,k*W.c+r*T.c);
-       radius=-1.;who=-1;
-       bool ok=true;
-       for(arc=0;arc<steps;arc++)if(!continuous(H[arc],0))ok=false;
-       if(ok&&small){count[3]=max(count[3],(long long)trial);return true;}
-       if(!ok&&who>=0)move(target,eps.l*(trial<3?.925:(trial<13?.982:.9985)));
-       move({0.,0.,0.},(eps.l-old.h)*(trial<7?.946:(trial<19?.987:.9987)));
-       if(trial>=5&&radius<eps.l*.925&&small&&who>=0)break;
-    }
-    return false;
-  }
-};
-int radial(const I* p,I eps,I old,int depth,int stop,long long* ct){
-  Block b;b.eps=eps;b.count=ct;
-  int bad=-1;
-  for(int j:{0,10,5,2,7,1,9,4,6,8,3})if(!b.verify(p,j,old)){bad=j;break;}
-  if(bad<0){++ct[0];ct[1]=max(ct[1],(long long)depth);return 0;}
-  if(depth>=stop||bad==0||bad==10){ct[4]=b.who;ct[5]=bad;return 1;}
-  std::vector<I> m(size*2);
-  for(int i=0;i<size;i+=11)divide(p+i,m.data()+i,m.data()+size+i,11,1);
-  return radial(m.data(),eps,old,depth+1,stop,ct)||radial(m.data()+size,eps,old,depth+1,stop,ct);
-}
-extern "C" int enclose(const double* ptr,const double* eps,int stop,long long* ct){
-    std::vector<I> v(size);
-    for(int i=0;i<size;i++){
-       assert(std::isfinite(ptr[2*i])&&std::isfinite(ptr[2*i+1])&&ptr[2*i]<=ptr[2*i+1]);
-       v[i]=I(ptr[2*i],ptr[2*i+1]);
-    }
-    return radial(v.data(),I(eps[0],eps[1]),I(eps[2],eps[3]),0,stop,ct);
-}
 '''
-import ctypes,subprocess
+import subprocess,ctypes
 def kernel():
     Path("guard.cpp").write_text(csrc)
     subprocess.run(["g++","-O3","-std=c++17","-shared","-fPIC","-fno-fast-math","-ffp-contract=off","guard.cpp","-o","guard.so"],check=True)
     f=ctypes.CDLL("./guard.so").enclose
     ptr=ctypes.c_void_p
-    f.argtypes=[ptr,ptr,ctypes.c_int,ptr]
+    f.argtypes=[ptr,ctypes.c_int,ptr,ptr,ctypes.c_int,ptr]
     f.restype=ctypes.c_int
     return f
 def native_data(values):
@@ -510,35 +500,66 @@ def native_data(values):
         assert A(l)<a and A(v)>a
         buf.extend((l,v))
     return np.asarray(buf,dtype=np.float64)
-
-def uniform(v):
-    assert 1<=len(v)<=11
-    while len(v)<11:v=elevate(v)
-    return v
-def controls(X,Y,U,V):
-    def curve(f,g,a,b,sgn):
-        return [[(2*p+q+4*(w+sgn*z))*(one/3) for p,q,w,z in zip(r,s,u,v)] for r,s,u,v in zip(f,g,a,b)]
-    return [X,curve(X,Y,U,V,-1),curve(Y,X,U,V,1),Y]
-def bridgegram(F,W,g0,g1):
-    # Interpolate the degree-six polynomial exactly on seven distinct
-    # time arguments. Subtract the reference in the spatial basis.
-    def difference(P):return [zipsub(x,w) for x,w in zip(P,W)]
-    samples=[difference(g0)]
-    for weights in evaluation:
-        UV=[[sum(F[j][k][m]*weights[j] for j in range(4)) for m in range(len(F[0][k]))] for k in range(3,9)]
-        U=UV[:3];V=UV[3:]
-        samples.append(difference([dots(U,U),dots(U,V),dots(V,V)]))
-    samples.append(difference(g1))
-    out=samples[0][:]
-    for row in inverse[1:6]:
-        for k in range(3):out.append([sum(samples[j][k][m]*row[j] for j in range(7)) for m in range(len(W[k]))])
-    return out+samples[6]
+def capsule(F,W,H,a,b,last,stats):
+    empty=[Poly([zero])]
+    rows=[r for f in F for r in f+[empty]*(22-len(f))]+W+H
+    n=np.asarray([len(q) for q in rows],dtype=np.int32)
+    assert len(n)==56 and 1<=min(n) and max(n)<=11
+    aux=native_data([a,b,cfg["eps"],cfg["R1"]])
+    def test(left,right,depth):
+        interval=left.union(right)
+        values=native_data(p(interval) for row in rows for p in row)
+        c=np.zeros(3,dtype=np.int64)
+        why=enclose(n.ctypes.data,int(last),values.ctypes.data,aux.ctypes.data,min(16,6+depth),c.ctypes.data)
+        if why==0:
+            stats["ok"]+=int(c[0]);stats["time_depth"]=max(stats["time_depth"],int(c[1]))
+            stats["depth"]=max(stats["depth"],int(c[2]));stats["resolution"]=max(stats["resolution"],depth)
+            return []
+        if depth>=13:
+            fail=["","spectrum","area","height","inner","focal"][why]
+            stats[fail]+=1
+            return [float(left),float(right),fail]
+        mid=(left+right)/2
+        return test(left,mid,depth+1) or test(mid,right,depth+1)
+    return test(zero-one,one,0)
 def prepare():
-    global enclose,inverse,evaluation
+    global enclose
     enclose=kernel()
-    def B(x,n):return [comb(n,j)*x**j*(one-x)**(n-j) for j in range(n+1)]
-    inverse=Matrix([B(A(j)/6,6) if 0<j<6 else [A(int(j==k)) for k in range(7)] for j in range(7)]).inv().tolist()
-    evaluation=[B(A(j)/6,3) for j in range(1,6)]
+def metric(F):
+    U,V=F[3:6],F[6:9]
+    return [dots(U,U),dots(U,V),dots(V,V)]
+def lincomb(X,Y,D,t):
+    return [[(1-t)*x+t*y+d for x,y,d in zip(r,s,w)] for r,s,w in zip(X,Y,D)]
+def gram(P,Q,W,G,H):
+    # Middle Bernstein coefficient of affine-time Gram.
+    delta=[zipsub(b,a) for a,b in zip(P,Q)]
+    q=metric(delta)
+    a=[zipsub(b,c) for b,c in zip(G,W)]
+    b=[zipsub(d,c) for d,c in zip(H,W)]
+    mid=[[(u+v-w)*(one/2) for u,v,w in zip(x,y,z)] for x,y,z in zip(a,b,q)]
+    return a+mid+b
+def split(row):
+    left=[];right=[]
+    while row:
+        left.append(row[0]);right.append(row[-1])
+        row=[(u+v)/2 for u,v in zip(row,row[1:])]
+    return left,right[::-1]
+def radius(F,k,stats):
+    lim=cfg["radius"]**2
+    p=dots(F[:3],F[:3])
+    def test(row,level):
+        if all(q<lim for q in row):return True
+        if level==14:return False
+        a,b=split(row)
+        return test(a,level+1) and test(b,level+1)
+    def cover(l,r,depth):
+        if test([v(l.union(r)) for v in p],0):return True
+        if depth==12:return False
+        m=(l+r)/2
+        return cover(l,m,depth+1) and cover(m,r,depth+1)
+    assert cover(-one,one,0)
+    stats["radius"]+=1
+
 def panels(j,p,which,n):
     m,C=which
     nt=cfg['quadrant'];q=j*m//nt
@@ -551,168 +572,23 @@ def combine(X,Y,A0,B0,D,t):
     U=4*t*(1-t);V=U*(2*t-1)
     return [[(1-t)*x+t*y+U*a+V*b+d for x,y,a,b,d in zip(r,s,g,h,w)]
             for r,s,g,h,w in zip(X,Y,A0,B0,D)]
-
-def jets(B,k,compute=False):
-    U=cfg['mesh'];dv=U[k+1]-U[k]
-    X=[[Poly(r) for r in B[18*k+6*i:18*k+6*(i+1)]] for i in range(3)]
-    for row in X:
-        for f in row:
-            assert abs(f(unit))<A("1e14") and abs(f.derivative()(unit))<A("1e14") and abs(f.derivative().derivative()(unit))<A("1e14")
-    F=[[zero]]*3+[[t*(one/cfg['L']) for t in grad(x,dv)] for x in X]
-    for f in X:
-        d=[p.derivative()*(one/(cfg["h"]*cfg["C"])) for p in f]
-        if k==len(U)-2:d=down(d,dv)
-        F.append(d)
-    return F,metric(F) if compute else None
-def metric(F):
-    U,V=F[3:6],F[6:9]
-    return [dots(U,U),dots(U,V),dots(V,V)]
-def radial_rules(n):
-    # Degree-ten Bernstein subdivision matrices from collocation.
-    def B(x):return [comb(10,i)*x**i*(one-x)**(10-i) for i in range(11)]
-    vals=[A(2*i+1)/22 for i in range(11)]
-    inverse=Matrix([B(x) for x in vals]).inv()
-    transform=[inverse*Matrix([B((x+i)/n) for x in vals]) for i in range(n)]
-    T=Matrix([r for M in transform for r in M.tolist()])
-    H=Matrix([[one/11]*11])
-    K=Matrix([[(one-(A(i)+A(k+1)/12)/n)/11 for k in range(11)] for i in range(n)])
-    rules=[[],[]]
-    for i,M in enumerate(transform):
-        rules[0].append((H*M).tolist()[0])
-        rules[1].append((Matrix([K.tolist()[i]])*M).tolist()[0])
-    return T,rules
-def extrema(Y):
-    a=Y[0]
-    for x in Y[1:]:a=a.union(x)
-    return a
-def integrate(data,k,j,mid_only=False):
-    d=cfg['mesh'];span=d[k+1]-d[k]
-    last=k==len(d)-2
-    assert span>A('1e-10') and cfg['h']>A('1e-5')
-    n=cfg['subdiv']
-    w=cfg["full_area"]*span*(span if last else one)/n
-    H=[uniform(r) for r in data[:3]]
-    T=transform*Matrix([[H[k0][j0](unit) for k0 in range(3)] for j0 in range(11)])
-    Z=T.tolist()
-    center=zero;deviation=zero
-    mats=[]
-    for ix in range(n):
-        a,b,c=[extrema(z) for z in zip(*Z[ix*11:ix*11+11])]
-        det=a*c-b*b
-        assert a>A('1e-12') and det>A('1e-18') and a+c<A('1e8'),(j,k,ix,a,b,c)
-        aa=a.mid();bb=b.mid();cc=c.mid()
-        root=(aa*cc-bb*bb).sqrt()
-        mats.append([cc/(2*root),-bb/root,aa/(2*root)])
-        e=abs(a*cc-c*aa).upper()**2+4*abs(cc*b-bb*c).upper()*abs(aa*b-bb*a).upper()
-        weight=w*(one-(A(ix)+one/2)/n if last else one)
-        center+=weight*det.sqrt()
-        deviation+=weight*e.sqrt()/(2*root)
-    if mid_only:return center,deviation,[]
-    alpha=(Matrix([list(row) for row in zip(*mats)])*Matrix(weights[int(last)])).tolist()
-    out=[]
-    for idx in range(3,len(data),3):
-        # The frequency remainder in a Taylor coefficient may depend
-        # on angle. Integrating over both half intervals separately
-        # preserves the sign of every monomial.
-        z=zero
-        for comp,row in enumerate(data[idx:idx+3]):
-            P=Poly([zero])
-            for f,coeff0 in zip(uniform(row),alpha[comp]):
-                P+=f*coeff0
-            Q=P.integral()
-            z+=Q(one)-Q(-one)
-        out.append(z*(w/2))
-    return center,deviation,out
-def pack(total,center,deviation,section):
-    return [str(a) for a in [center,deviation]+total]
-def gather(out,jobs_out,children,n,nt):
-    seen=set()
-    rows=[zero]*(n+2)
-    cells=0
-    for _ in children:
-        i,stats,value=jobs_out.get(timeout=20400)
-        if stats is None:
-            for p in children:p.terminate()
-            raise ValueError("angular domain")
-        assert i not in seen and len(value)==n+2
-        seen.add(i);cells+=stats['cells']
-        rows=[x+A(z) for x,z in zip(rows,value)]
-    for p in children:p.join();assert p.exitcode==0
-    assert len(seen)==4 and cells==(len(cfg['mesh'])-1)*nt
-    center,deviation,*controls=rows
-    assert center>0
-    if not n:
-        assert center>A("1") and center<A("35")
-        f=out/"middle.json"
-        f.write_text(json.dumps(dict(center=str(center),deviation=str(deviation),cells=cells)))
-        log("MIDDLE_AREA",center=str(center),deviation=str(deviation),cells=cells,sha=hashlib.sha256(f.read_bytes()).hexdigest(),seconds=time.monotonic()-begin)
-        return
-    eps=A(cfg['certified'])/1000000
-    loss=eps*deviation+center*eps**2/(2*(one-eps))
-    width=cfg['degree']+1
-    def high(v):return max(float(x.upper()) for x in v)
-    def low(v):return min(float(x.lower()) for x in v)
-    top=max(range(n),key=lambda i:float(controls[i].upper()))
-    bot=min(range(n),key=lambda i:float(controls[i].lower()))
-    first=controls[0]
-    data0=dict(center=str(center),deviation=str(deviation),all=[str(x) for x in controls],loss=str(loss),cells=cells)
-    target=out/"integrated.json";target.write_text(json.dumps(data0,sort_keys=True))
-    def bounds0(v):
-        x=max(v,key=lambda p:float(p.upper()));y=min(v,key=lambda p:float(p.lower()))
-        return [str(y.lower()-loss),str(x.upper()+loss)]
-    budget=[A(k)/1000000 for k in cfg['budgets']]
-    proof_cent=[all(t+loss<p*center for t in controls) for p in budget]
-    proof_first=[all((t+loss)-(first-loss)<p*(center+first-loss) for t in controls) for p in budget]
-    log("INTEGRATED",center=str(center),deviation=str(deviation),loss=str(loss),first=str(first),maximum=str(controls[top]),minimum=str(controls[bot]),last=str(controls[-1]),high=top,low=bot,volume=cells,n=n,ppm_cent=proof_cent,ppm_first=proof_first,sha=hashlib.sha256(target.read_bytes()).hexdigest(),seconds=time.monotonic()-begin)
-
 def process(section,angles_left,angles_right):
     stats=Counter();fails=[]
-    left=cfg["quadrant"]*cfg["region"][0]//(2*cfg["region"][1]) if True else cfg["quadrant"]*cfg["region"][0]//cfg["region"][1]
-    right=cfg["quadrant"]*(cfg["region"][0]+1)//(2*cfg["region"][1]) if True else cfg["quadrant"]*(cfg["region"][0]+1)//cfg["region"][1]
-    total=[zero]*196;center=zero;dev=zero
-    log('DOMAIN',section=section,left=left,right=right)
     d=cfg["mesh"]
     ids=cfg["ids"][1:]+[18]
     active=list(range(cfg["first"],cfg["last"]))
     needed=set([18]+sum([cfg['pairs'][i] for i in active],[]))
-    def panel(j,rev):
-        transform=reflected if rev else (lambda a:a)
-        poses={i:transform(full_panel(p,j)) for p,i in enumerate(ids) if i in needed}
-        extra=[]
-        for key in range(len(active)):
-            extra.append([transform(M) for M in panels(j,key,ports,2)+panels(j,key,shorts,11)])
-        return poses,extra
-    for j in range(left+section,right,4):
-        start= time.monotonic()
-        sets=[panel(j,False),panel(cfg['quadrant']-j-1,True)]
+    for j in range(section,cfg["quadrant"],4):
+        layers.append(lines)
+        B=full_panel(0,j)
+        layers.pop()
         for k in range(len(d)-1):
-            W=jets(sets[0][0][18],k,True)[1]
-            rows=W[:]
-            for pose,extra in sets:
-                posed={i:jets(M,k,True) for i,M in pose.items()}
-                for key,p in enumerate(active):
-                    i,r=cfg["pairs"][p]
-                    U,V,*aux=[jets(M,k)[0] for M in extra[key]]
-                    X,g=posed[i];Y,h=posed[r]
-                    first,mat=X,g
-                    for w in range(4):
-                        if w==3:last,tensor=Y,h
-                        else:
-                            last=combine(X,Y,U,V,aux[w],A(w+1)/4)
-                            tensor=metric(last)
-                        F=controls(first,last,aux[3+2*w],aux[4+2*w])
-                        rows+=bridgegram(F,W,mat,tensor)
-                        first,mat=last,tensor
-            assert len(rows)==3+2*3*196
-            rows=W+[[x+y for x,y in zip(r,s)] for r,s in zip(rows[3:3+588],rows[3+588:])]
-            base,err,v=integrate(rows,k,j)
-            base*=2;err*=2
-            assert len(v)==len(total)
-            total=[a+b for a,b in zip(total,v)]
-            center+=base;dev+=err
-            stats["cells"]+=1
-        if (j-left)%20==section:log("PROGRESS",j=j,center=str(center),dev=str(dev),cells=stats["cells"],seconds=time.monotonic()-begin)
-    jobs_out.put((section,stats,pack(total,center,dev,section)))
+            P=[[Poly(r) for r in B[18*k+6*i:18*k+6*i+6]] for i in range(3)]
+            radius(P,k,stats)
+        stats["angles"]+=1
+        if j%16==section:log("SWEEP",j=j,counter=stats,seconds=time.monotonic()-begin)
+        if len(fails)>cfg["stop_after"]:break
+    jobs_out.put((section,stats,fails))
 def watched(*args):
     try:process(*args)
     except BaseException:
@@ -721,8 +597,7 @@ def watched(*args):
         jobs_out.put((args[0],None,None))
         raise
 def main():
-    global transform,weights
-    global cfg,coeff,models,waist_k,jobs_out,begin,layers,ports,shorts,bounds
+    global cfg,coeff,models,waist_k,jobs_out,begin,layers,ports,shorts,lines
     prepare()
     import multiprocessing as mp
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
@@ -751,19 +626,36 @@ def main():
     layers=local_coefficients(cfg,scale)
     ports=local_coefficients(cfg,scale,1)
     shorts=local_coefficients(cfg,scale,2)
+    lines=local_coefficients(cfg,scale,3)
+    layers.append(lines)
     dx+=axis_increment(0,0);dy+=axis_increment(0,1)
+    layers.pop()
     log("PATCH_WAIST",scale=str(scale),x=str(dx*scale),y=str(dy*scale),gap=str((dx-dy)*scale),spans=len(cfg['mesh'])-1)
-
-    bounds=[native_data([A(v)/1000000,A(0)/1000000]) for v in cfg['ppm']]
-    assert nt%8==0 and cfg['first']==1 and cfg['last']==8
-    cfg["full_area"]=8*2*cfg["h"]*L*C*scale**2
-    assert one/2<scale<2 and one/2<L<4 and one/2<C<4
-    transform,weights=radial_rules(cfg["subdiv"])
+    assert dx-dy>cfg["radius"]*3/5
+    assert nt%4==0
     jobs_out=mp.get_context("fork").Queue()
     children=[]
     for k in range(4):
         z=mp.get_context("fork").Process(target=watched,args=(k,k*nt//4,(k+1)*nt//4))
         z.start();children.append(z)
-    p0,n0=cfg["region"];count=nt//2
-    gather(out,jobs_out,children,196,(p0+1)*count//n0-p0*count//n0)
+    stats=Counter();fails=[];seen=set()
+    for _ in children:
+        k,badges,why=jobs_out.get(timeout=20000)
+        if badges is None:
+            for p in children:p.terminate()
+            raise AssertionError(k)
+        assert k not in seen
+        seen.add(k)
+        stats["time_depth"]=max(stats["time_depth"],badges.pop("time_depth",0))
+        dep=badges.pop("depth",0);res=badges.pop("resolution",0);stats["resolution"]=max(stats["resolution"],res);stats.update(badges)
+        stats["depth"]=max(stats["depth"],dep)
+        fails+=why
+    for p in children:
+        p.join();assert p.exitcode==0
+    assert len(seen)==4
+    assert stats["radius"]==nt*(len(cfg["mesh"])-1)
+    result=dict(outer=cfg["outer"],first=cfg["first"],last=cfg["last"],stats=dict(stats),bad=sorted(fails),quadrant=nt,limit=cfg["limit"])
+    dest=out/"disks.json";dest.write_text(json.dumps(result))
+    result.pop("bad")
+    log("RADIUS_ONLY",**result,examples=sorted(fails)[:8],ranges=sorted(set((p,k,w) for j,p,k,w,*u in fails))[:50],sha=hashlib.sha256(dest.read_bytes()).hexdigest(),seconds=time.monotonic()-begin)
 if __name__=="__main__":main()
