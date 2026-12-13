@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：54a29b2093f416a699e7f9898a07b93363616519。
+最近已读公开根与本题 README 的提交：37527ffe320fe9c2b19e993b917b480a038ae015。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -60,4 +60,4 @@
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
-[D 整环逐时逐点同面积元](results/R940-a-fixed-area-form-at-every-material-point-of-the-closed-large-motion-torus.md) 实改八盘，4313时间格828395高格夹值，相对体积流统一行列式。保D₀<9.996、全管≥1.0005、两位移>3.003/1.046及真同g>89.35。八盘余剪切。
+[D 同片直交换弯](results/R940-switching-between-perpendicular-bending-directions-on-the-same-material-rectangle-of-the-closed-torus.md) 新支撑面解旧物10 ppm真距阻对，同一1×.8矩形沿正交方向换弯，整片真最短距不变；共g>90.89、首径管标及同面积元均保。余八盘剪切。

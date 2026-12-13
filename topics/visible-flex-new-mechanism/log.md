@@ -388,3 +388,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-13 05:00:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 归拢 [此前开口](notes/2026-12-13-033-open-time-controls-and-the-rigid-branches.md)。改 .github/workflows/arclength-oval-direct-physical-positions.yml 载入首隙新三结与七层四量姿，分别实求首四段和全九独立姿的共享中面；先筛谱和焦再核全域。
 
 - 2026-12-13 05:02:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 [未配准中面到单一g](results/R940-one-fixed-metric-from-unmarked-physical-targets-with-sharp-first-order-transfer-price.md) 位集合距/R=e≤1/2，移标长对数代价≤e+e³/(6−6e²)，一阶尖锐。整列0.9 ppm加换靶尾和≤4.9e−8即守1 ppm；待实证尾和。
+
+- 2026-12-13 05:05:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [D 同片直交换弯](results/R940-switching-between-perpendicular-bending-directions-on-the-same-material-rectangle-of-the-closed-torus.md) 新支撑面解旧物10 ppm真距阻对，同一1×.8矩形沿正交方向换弯，整片真最短距不变；共g>90.89、首径管标及同面积元均保。余八盘剪切。

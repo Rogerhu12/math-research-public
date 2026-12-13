@@ -405,3 +405,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 已证明 [D 整环逐时逐点同面积元](results/R940-a-fixed-area-form-at-every-material-point-of-the-closed-large-motion-torus.md) 实改八盘，4313时间格828395高格夹值，相对体积流统一行列式。保D₀<9.996、全管≥1.0005、两位移>3.003/1.046及真同g>89.35。八盘余剪切。
 
 - R940 已证明 [未配准中面到单一g](results/R940-one-fixed-metric-from-unmarked-physical-targets-with-sharp-first-order-transfer-price.md) 位集合距/R=e≤1/2，移标长对数代价≤e+e³/(6−6e²)，一阶尖锐。整列0.9 ppm加换靶尾和≤4.9e−8即守1 ppm；待实证尾和。
+
+- 已证明 [D 同片直交换弯](results/R940-switching-between-perpendicular-bending-directions-on-the-same-material-rectangle-of-the-closed-torus.md) 新支撑面解旧物10 ppm真距阻对，同一1×.8矩形沿正交方向换弯，整片真最短距不变；共g>90.89、首径管标及同面积元均保。余八盘剪切。
