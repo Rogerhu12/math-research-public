@@ -37,37 +37,28 @@ jobs:
         run: |
           for delay in 0 75 150 300 600 900 1200 1800; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16602995023/zip" > parent.zip; then break; fi
-          done
-          echo '9c3c7c1691024be582eb9a39143ac84eeab883ac36e9ce1fde05c12c5165da55  parent.zip' | sha256sum -c -
-          mkdir -p annulus
-          unzip -p parent.zip 'pivot-1.npz' > 'annulus/pivot-1.npz'
-          echo '5942790f92722618220befc2fcbd3d9fac09b523be2e8bd3d369476e1827768a  annulus/pivot-1.npz' | sha256sum -c -
-          id=16688502071
-          for delay in 0 60 180 420 960 1800; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > previous.zip; then break; fi
-          done
-          echo '0728d188d7cc8a6c535dd1f6bb1d17d614b950e632883bef0136951fee1fa622  previous.zip' | sha256sum -c -
-          unzip -p previous.zip 'local-0.npz' > 'annulus/local-0.npz'
-          printf '%s  %s\n' 'bd2de8b85cafff438ff164147b1f5e67c9ee8c873b187cc772ce14052ad4b746' 'annulus/local-0.npz' | sha256sum -c -
-          for delay in 0 75 150 300 600 900 1200 1800; do
-            sleep "$delay"
             if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16600086573/zip" > parent.zip; then break; fi
           done
           echo 'fad7e5d01e0619bb986432f6276e5362b39d607fcd2115370d8d4a848a382ea7  parent.zip' | sha256sum -c -
           mkdir -p annulus
           unzip -p parent.zip 'pivot-3.npz' > 'annulus/pivot-3.npz'
           echo '3ad625aa350f0408b60da92c38245fff10f91a4bc0d835a37107c69ffc2c0f6a  annulus/pivot-3.npz' | sha256sum -c -
-          id=16679514160
+          id=16659999733
           for delay in 0 60 180 420 960 1800; do
             sleep "$delay"
             if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > previous.zip; then break; fi
           done
-          echo 'fe8c14d279da6cc947589ee8d003034c7d5b8530d19fda271f7e0a420885a6e0  previous.zip' | sha256sum -c -
-          unzip -p previous.zip 'local-0.npz' > 'annulus/seventeen.npz'
-          printf '%s  %s\n' 'b56fb9c7d476a2ac0782c4ba81bcaf0b80fa9302aed32ccee7a383a8451a0b60' 'annulus/seventeen.npz' | sha256sum -c -
-      - name: Transport two genuine shapes from the seventeen-position fit onto the fine five-position common field
+          echo 'a94cb272b1f6525ca45a7fb00f431acb7aed361053222409be4d4eb6375fd2fa  previous.zip' | sha256sum -c -
+          unzip -p previous.zip 'local-0.npz' > 'annulus/local-0.npz'
+          printf '%s  %s\n' 'd49334e13657a16d52481af53c673f65d2dce29f1f09031d466fa5e3111db0f6' 'annulus/local-0.npz' | sha256sum -c -
+          for delay in 0 60 180 420 960 1800; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16691266692/zip" > jet.zip; then break; fi
+          done
+          echo 'dd75fb3fd8f10e506fd1e53c193d7fcdb767ee359259faad748a558d6ba62fba  jet.zip' | sha256sum -c -
+          unzip -p jet.zip 'step-0-26.npz' > 'annulus/step-0-26.npz'
+          echo '6285bdd865d19a3e5fabacc531c0fc5b8d535f762164411073e5f6bb771b0a94  annulus/step-0-26.npz' | sha256sum -c -
+      - name: A cubic shape with two exact gap equations and simultaneous geometry and motion corrections
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
