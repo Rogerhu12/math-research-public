@@ -134,3 +134,5 @@
 - 2026-12-13 06:53:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 [四斜缝共切向禁门](results/R940-a-common-midpoint-tangent-excludes-every-thick-closed-filling-of-the-four-diagonal-strips.md) 第四弯末与同臂11π/48两足，初径迫管>.93，末姿两法联合二次式迫任闭补相对误差>.034。改斜带控制。
 
 - 2026-12-13 06:59:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 [斜缝首四弯八维盒](results/R940-an-eight-parameter-exclusion-for-the-first-four-bends-with-complete-freedom-after-the-corner.md) 初末各自调前四弯曲率±.16，后段任改仍排100 ppm。须改变角向、长度或原臂。
+
+- 2026-12-13 07:00:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[17姿导数限步](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md) 第八层26.98万变量、60万足共谱抽样40.4102–40.4620 ppm，焦.994510。与前160角方案比较需同网离结点。 同母120角全网二阶正则43.5465–43.5509 ppm、焦.996152。
