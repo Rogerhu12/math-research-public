@@ -1121,8 +1121,8 @@ jobs:
                       return P+(1-v)*E[0]+v*E[1]+A.real(d8(v)@bows[side],True)
                   return A,body,H
               def slices(p,shift,nang,block=None):
-                  global new_grid
-                  orig=new_grid;x,y,_=orig(*cfg,p,shift);qv=np.r_[0.,(np.arange(nang)+shift)/nang,1.]*np.pi/2
+                  global new_grid,peak
+                  peak=-1.;orig=new_grid;x,y,_=orig(*cfg,p,shift);qv=np.r_[0.,(np.arange(nang)+shift)/nang,1.]*np.pi/2
                   if block is not None:qv=np.array_split(qv,4)[block]
                   new_grid=lambda *args:(x,y,qv)
                   try:return raw_grid(p,shift)
