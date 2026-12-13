@@ -194,3 +194,5 @@
 - 2026-12-13 20:12:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 [转角与材料混合下降](results/R940-material-and-spatial-descent-despite-jumps-of-both-principal-stretches.md) 严余量正极限若每个一致极限C¹，则某拉伸峰方向转角损失至少补齐该向伸长亏且微分改变。压缩峰免查，允许两伸长跳。续实测。
 
 - 2026-12-13 20:13:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十七姿冻结中球](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 同g峰63.603→58.740→55.562→53.331 ppm，最差从9转2。续细化极方向和实位置。
+
+- 2026-12-13 20:17:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 [真142段整时128 ppm](results/R940-the-entire-142-piece-movie-at-128-ppm-with-the-original-middle-metric.md) 原g不变，D₀<2.98768、管≥.298773，末邻材>.3000607D₀且像正。续全程压峰和冻结精化。

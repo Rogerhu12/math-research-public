@@ -363,3 +363,5 @@
 - [原大卵弧长腰的两张完整返盘同时保同一材料面积形式](results/R940-two-complete-thick-disks-on-the-actual-large-oval-motion-have-one-material-area-form-and-an-exact-wide-cylindrical-waist.md)。改水平法，双盘各面积>6.4498，腰高.50真共g，D₀<3.12943、管≥.319、同刻材>.3141D₀且像变。肩上全谱归为一个显式剪项，整盘的共g仍待解。
 
 - R940 已证明 [转角与材料混合下降](results/R940-material-and-spatial-descent-despite-jumps-of-both-principal-stretches.md) 严余量正极限若每个一致极限C¹，则某拉伸峰方向转角损失至少补齐该向伸长亏且微分改变。压缩峰免查，允许两伸长跳。续实测。
+
+- R940 已证明 [真142段整时128 ppm](results/R940-the-entire-142-piece-movie-at-128-ppm-with-the-original-middle-metric.md) 原g不变，D₀<2.98768、管≥.298773，末邻材>.3000607D₀且像正。续全程压峰和冻结精化。

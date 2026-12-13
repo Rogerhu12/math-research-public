@@ -1,0 +1,25 @@
+# The entire 142-piece movie at 128 ppm with the original middle metric
+
+**Proved by interval arithmetic.** Use exactly the [142-piece closed sphere motion](./R940-a-complete-142-piece-closed-motion-at-148-ppm-with-marked-change-above-0-3000607.md), including the changed initial pose, the two interior vertex repairs, the same 56 cubics and the physical middle tensor $g=F_{1/2}^*e$. Then everywhere, throughout all 142 pieces,
+$$
+                 (1-.000128)g<F_t^*e<(1+.000128)g.
+$$
+In particular the same family of $C^2$ embeddings still has $D_0<2.98768$, reach at least .298773 at all times and simultaneous marked change above $.3000607D_0$ and positive rigid Hausdorff change near the final time. No comparison tensor change was needed. The stricter one-ppm limit and fixed-input convergence have not been proved.
+
+## Computation
+
+Use [the joint time and radial coefficient test](https://github.com/Rogerhu12/math-research-public/blob/070307f5b5379a76de184c67832a403ec6e52769/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/070307f5b5379a76de184c67832a403ec6e52769/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49147799081, archive 16694528122 SHA-256 777ccf84c8de09c6389e07ce6c9d87c4ae8bffdda1b15376267525ece1e5f449. Output clock.json SHA-256 4417625b419ae2ac95f884a681b1fe65601d10a0c05c750a2f70e41f0e8ef979. Use the same data and definitions as in the linked proof. In particular entries 1 through 7 of the pairs array in file order use their port file by the original pair index, their own quarter file for the three internal vertices and their short file for the two free fields of each quarter. The first and last 43 affine pieces are already covered by [the 108 ppm proof](./R940-the-complete-43-link-gap-at-108-ppm-after-two-physical-vertex-changes.md) and its exchange. The unmodified label 0 displayed by PATCH_WAIST is outside this cubic check and is not used to give the actual initial diameter. All geometric and joining conclusions follow from the first link above.
+
+Here is the separate metric test. Use the same 17th order angular Taylor enclosures on 240 panels per quadrant, exact quintic radial reconstruction on 70 spans, and regular angular derivative at the pole as in the linked moving calculation. Write $W$ for the physical central tensor in the common scaled frame. At an angular panel and its reversed, exchanged partner compute all 28 independent short cubics and their copies. With vertices $A,B$ and fields $U,V$ the four position controls are
+$$
+      A,\quad (2A+B+4(U-V))/3,\quad (A+2B+4(U+V))/3,\quad B .
+$$
+The differentiated controls use this same linear formula. The Gram residual relative to $W$ is a polynomial of degree at most six in local time. Evaluate its coefficients in the spatial basis at $j/6$ for $0\le j\le6$, including the two known endpoint tensors, and invert the Bernstein evaluation matrix with Arb. Unisolvence follows from the seven distinct nodes. Elevate every radial component to degree ten. The first tensor in a block is $W$ and the other $56\cdot7$ are time controls of differences. There are $33(1+56\cdot7)$ scalar entries before refinement.
+
+For each radial index use the common tolerance $\epsilon=128/10^6$. The verifier can propose one symmetric offset $T$ per radial coefficient in order to cover the time curves together. It **starts at zero** for every index. At this first trial its only relevant tests on the cubics are positive definiteness of $W$ and both signs of
+$$
+                         \epsilon W\ \pm\ V_{ij},
+$$
+where $V_{ij}$ denotes each time control of the Gram residual, possibly after dyadic time subdivision. The additional old-gap checks then reduce to positivity of $(\epsilon-108/10^6)W$. Determinants and diagonal tests use the [outward binary interval arithmetic](./R940-a-common-metric-on-the-entire-material-sphere-for-five-fourteenth-level-positions.md) after checking both exterior endpoints of each Arb ball. The interval tests use the same coefficient at both time endpoints and throughout any time subdivision for that radial index. The time subdivisions may differ between radial indices because the conclusion for each one holds on its entire time interval. De Casteljau subdivision in radius applies to the reference and all residual controls together.
+
+All $120\cdot70=8400$ initial cells were checked, giving 8436 accepted radial leaves, no misses, with additional depths at most one in angle, two in radius and two in time. The maximum successful projection index was **zero** and the maximum tolerance index was **zero**. In particular each accepted test used the original $W$. Nonnegative Bernstein weights first in time and then in radius give strict inequalities everywhere, including the common boundaries. The exchange and the three mirrors supply the rest of the material domain. This completes the tighter whole-movie estimate.
