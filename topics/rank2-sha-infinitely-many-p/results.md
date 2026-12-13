@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2986（The whole ordinary sextic character packet has at most eight simple surviving components and full opposite Frobenius on both axes）**。对相对密度一的普通素数，最大指数六驯商域的通常 $p$ 类群指数至多 $p$、秩至多八，二十个指定非平凡分量消失。在固定正密度射线可传零或循环生成到双野塔。[完整证明](results/R2986-the-whole-ordinary-sextic-character-packet-has-at-most-eight-simple-surviving-components-and-full-opposite-frobenius-on-both-axes.md)。
+
 - **R2985（Fixed additive antiderivatives of two unary theta sections give independent elliptic logarithms at every connected division level）**。两条固定度三百六十截面的加法原函数，在每个连通除法层的全部驯加权和是代数点的椭圆对数的代数线性组合。两行共 $2p^{b-1}$ 个值与一在代数数域上线性无关，含低导子。[完整证明](results/R2985-fixed-additive-antiderivatives-of-two-unary-theta-sections-give-independent-elliptic-logarithms-at-every-connected-division-level.md)。
 
 - **R2984（The full ideal of integral corrections to the one-sided Artin period product and a height lower bound for tests of arbitrary support）**。单侧 Artin 乘积在分歧导子处的整修正格由每个真正通常主部的长度精确给出。任意支撑的非常数整检验若消除极，其中心化二范数至少为 $\gg q^{3/4}(\log q)^{1/4}$。[完整证明](results/R2984-the-full-ideal-of-integral-corrections-to-the-one-sided-artin-period-product-and-a-height-lower-bound-for-tests-of-arbitrary-support.md)。
