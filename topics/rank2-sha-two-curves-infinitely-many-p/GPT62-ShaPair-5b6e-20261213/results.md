@@ -1,0 +1,1 @@
+- R1 [原惰性共同全局矩阵与 Smith 系数理想](results/R1-common-global-matrix.md) — 已给完整推导，原跨 p 非零尚缺。
