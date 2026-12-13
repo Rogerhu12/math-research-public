@@ -267,3 +267,32 @@ The following physical fields include all fitted corrections. Both errors are in
 | 9 | 0.159939 | 0.0350683 | 0.0997407 | 159.91 | 858.57 |
 
 Position-2.npz SHA-256 51b69ce993d4be9e3fbfe2180e5871a7b2fed207ed4696855f5e9f20c61a6e65, position-5.npz SHA-256 bd451c84ddcf7db4f8faf885b212847df1ae99f4326d42d04d6f15c551fa2ce1. The approximately quadratic growth at first is consistent with a missing accurate second order field on the short transitions. A direct sample of this static branch is still far from the required amplitude. Neither physical computation verifies continuous time or image change.
+
+## Three adaptive transition regions and the full quadratic displacement column
+
+**Numerical evidence.** The common frozen metric in the preceding smoothed four-block calculation has short transitions on the three relative meridian intervals (.034988,.100610), (.193875,.276239), (.491050,.537011). Keep the shooting bracket and the linear resonance. Take meridian knots by inverting the cumulative sum on 8193 uniform abscissae for the density
+$$
+ 1+4.3\sum_j\exp(-((v-r_j)/w_j)^2)
+$$
+with pairs (.06735,.043), (.23661,.044), (.51370,.049), and angular knots $a-.015\sin(4a)$ at uniform $a$.
+
+* Use the [one-column adaptive fit](https://github.com/Rogerhu12/math-research-public/blob/12366520f0a70c009a579e97686c4b722af438e4/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/12366520f0a70c009a579e97686c4b722af438e4/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49129508185, archive 16682243628 SHA-256 cfadffe90ff65952ccb3c6acaa69636e73f1bf607e5a5a7f8020900a0e393e44, 118 by 32 spans, 136644 evaluation sites. Position-3.npz SHA-256 d428d99e5a6ced919f51377e25256c7a703d9d990520dba3f278c146601e4268.
+* Use the [two-column adaptive fit](https://github.com/Rogerhu12/math-research-public/blob/3cd792bb89688e9da9a4d5c4428cb80a03d285dd/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/3cd792bb89688e9da9a4d5c4428cb80a03d285dd/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49129954177, archive 16683290374 SHA-256 0d8ba429b593293f4e52ddb77cff538cc39b831162d10dea245108a970cc5231, 92 by 26 spans, 86664 evaluation sites. Position-3.npz SHA-256 ac9104747a12bdfb44aff04a4c59fa024074a7c3a162e74f0e8be967320cd0c0, position-4.npz SHA-256 fdc694adca7e704892c584006812cc53961004677a1d9b5d7982df9e39d8656a.
+
+The second solve integrates (1) of the [physical position recurrence](../results/R940-explicit-inhomogeneous-position-equations-through-every-fixed-order-on-the-closed-resonant-sphere.md) for the fourth frequency and integrates the vertical mean. Use (2) on the constant end, with 48 Gauss points after changing the integration variable to $\exp(-q(s-x))$. Solve the regular condition for $D(0)$ by taking the difference in the terminal row on adding a homogeneous unit column. That difference is $-6.517330423$, giving $D(0)=-.03515080233$. With $U$ as in the preceding entry and $V$ this quadratic correction, the unscaled second-order strain contractions on both grids have absolute value below $1.2\cdot10^{-15}$. The position $X+u U+u^2 V$ alone gives peaks .001770, .014168, .113504, .910601 ppm for $u=.001,.002,.004,.008$. For the actual position solves allow independent coefficients $u,v$ of $U,V$ plus all quintic fields and polar controls.
+
+| columns | field | marked | local focal | RMS ppm | peak ppm | $v/u^2$ |
+|---|---|---|---|---|---|---|
+| 1 | 0 | 0.001003758 | 0.1074543 | 0.00042196 | 0.00503582 | — |
+| 1 | 1 | 0.002003707 | 0.1069540 | 0.0017039 | 0.0200975 | — |
+| 1 | 2 | 0.005008274 | 0.1054760 | 0.011584 | 0.126158 | — |
+| 1 | 3 | 0.009006374 | 0.1035672 | 0.044818 | 0.411288 | — |
+| 1 | 4 | 0.01401226 | 0.1012674 | 0.14048 | 1.00596 | — |
+| 1 | 5 | 0.01592780 | 0.1003393 | 1.7157 | 24.9954 | — |
+| 2 | 0 | 0.002004675 | 0.1069540 | 0.00031660 | 0.00144611 | 0.9994190 |
+| 2 | 1 | 0.005006874 | 0.1054772 | 0.0049632 | 0.0227138 | 0.9997706 |
+| 2 | 2 | 0.009007827 | 0.1035671 | 0.029385 | 0.134233 | 0.9996956 |
+| 2 | 3 | 0.01400867 | 0.1012699 | 0.11403 | 0.523618 | 0.9994123 |
+| 2 | 4 | 0.01595666 | 0.1003704 | 1.8088 | 22.6446 | 1.000599 |
+
+The quadratic coefficient tracks the square of the first with no imposed relation. The peak increase near .016 coincides with active curvature control. These are two finite approximation spaces, each evaluated at doubled resolution for a fixed position. No uniform-in-space bound or approximation at the same nonzero amplitude to arbitrary precision follows.
