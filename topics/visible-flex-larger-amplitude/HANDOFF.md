@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 99b0e8dba7fcb633a8edeaf7d5cbefcea6c32cb0
+Latest README comparison: 799d4ad40ce1cb04b959e397195a9c1b8317da06
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/c8c15483ff608638a69a59e4fa9f28067276ce92/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -77,3 +77,5 @@ Latest README comparison: 99b0e8dba7fcb633a8edeaf7d5cbefcea6c32cb0
 [R3178](results/R3178-two-thick-joint-refinements-with-fifteen-marked-positions.md) B 和 R2698 各有三档全程保厚的联合加密。后者同十五姿，整程和三个完整闭区间各自连续两次严格降峰，末档整程 <44 ppb。
 
 [R3108](results/R3108-static-separation.md) 消去角变量并实测 393 钟的物理校正，最密网仍有 1.812546 ppb。
+
+[R3140](results/R3140-entire-meridian-hats.md) 两钟整张极盘校正后全程厚度达标，三段持出网 1.450951 ppb。
