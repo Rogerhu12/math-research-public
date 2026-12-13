@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：102da66112d83b7608d38ffc3cb29f7a383e75e2
+最近读过的提交：bf0ddcbb6f0a2ebd3f577dda2d9ad6e649b80d6b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -34,10 +34,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3151：Every sufficiently deep rank-zero twist has the same full elementary primary group and reads the whole opposite socle
-
-充分深的秩零扭曲其整个通常主部均被 $p$ 杀且对偶同构于固定 $X/pX$。每个对应的平移核等于该层整个 $p$ 挠群。[完整证明](results/R3151-every-sufficiently-deep-rank-zero-twist-has-the-same-full-elementary-primary-group-and-reads-the-whole-opposite-socle.md)。
-
 ### R3152：Adelic contraction on the original CM elliptic quotient forces periodicity and the sharp complex radius of an integral Bernoulli pole
 
 原 CM 商上几乎处处积分且各处有正半径的有理芽，若沿复均匀化在全平面亚纯，则经有限倍映射成为该商上有理函数。[完整证明](results/R3152-adelic-contraction-on-the-original-cm-elliptic-quotient-forces-periodicity-and-the-sharp-complex-radius-of-an-integral-bernoulli-pole.md)。
@@ -45,3 +41,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3153：No density loss at polylogarithmic height and degree by using nonfaithful traces at a single auxiliary prime
 
 非忠实固定角 $j$ 的真迹轨道在 $\ell\equiv1\bmod3j$ 上秩至少 $\varphi((\ell-1)/j)$。每个可用阶提供相同分裂质量；只用一处的 Frobenius 固定域，次数及高度仍为 $(\log q)^{1+\epsilon},(\log q)^{3+\epsilon}$，且完全恢复 R3141 密度。[完整证明](results/R3153-no-density-loss-at-polylogarithmic-height-and-degree-by-using-nonfaithful-traces-at-a-single-auxiliary-prime.md)。
+
+### R3154：The exact defect at every punctured first-layer fiber on the wild tower and a uniform geometric improvement at short inert primes
+
+从 $L_1$ 单位起全部 $p^j$ 个后继的真点像为 $(t^{\nu_j}R_j)^2$，$\nu_j$ 单调稳定且至多 $p-2$。删位涉及 $b$ 个二层父位后余维恰 $2\max(\nu_j-b,0)$。若 $p^{1+\delta}<q=o(p^{3/2})$ 则全满。[完整证明](results/R3154-the-exact-defect-at-every-punctured-first-layer-fiber-on-the-wild-tower-and-a-uniform-geometric-improvement-at-short-inert-primes.md)。

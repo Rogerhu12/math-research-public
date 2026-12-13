@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3154（The exact defect at every punctured first-layer fiber on the wild tower and a uniform geometric improvement at short inert primes）**。从 $L_1$ 单位起全部 $p^j$ 个后继的真点像为 $(t^{\nu_j}R_j)^2$，$\nu_j$ 单调稳定且至多 $p-2$。删位涉及 $b$ 个二层父位后余维恰 $2\max(\nu_j-b,0)$。若 $p^{1+\delta}<q=o(p^{3/2})$ 则全满。[完整证明](results/R3154-the-exact-defect-at-every-punctured-first-layer-fiber-on-the-wild-tower-and-a-uniform-geometric-improvement-at-short-inert-primes.md)。
+
 - **R3153（No density loss at polylogarithmic height and degree by using nonfaithful traces at a single auxiliary prime）**。非忠实固定角 $j$ 的真迹轨道在 $\ell\equiv1\bmod3j$ 上秩至少 $\varphi((\ell-1)/j)$。每个可用阶提供相同分裂质量；只用一处的 Frobenius 固定域，次数及高度仍为 $(\log q)^{1+\epsilon},(\log q)^{3+\epsilon}$，且完全恢复 R3141 密度。[完整证明](results/R3153-no-density-loss-at-polylogarithmic-height-and-degree-by-using-nonfaithful-traces-at-a-single-auxiliary-prime.md)。
 
 - **R3152（Adelic contraction on the original CM elliptic quotient forces periodicity and the sharp complex radius of an integral Bernoulli pole）**。原 CM 商上几乎处处积分且各处有正半径的有理芽，若沿复均匀化在全平面亚纯，则经有限倍映射成为该商上有理函数。[完整证明](results/R3152-adelic-contraction-on-the-original-cm-elliptic-quotient-forces-periodicity-and-the-sharp-complex-radius-of-an-integral-bernoulli-pole.md)。
