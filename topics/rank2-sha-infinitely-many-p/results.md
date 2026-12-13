@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2831（Two consecutive original shells generate the entire native local image and a nearly linear index for global relations）**。强射线上 $q^k\mid n$ 的全壳乘积模 $\mathfrak q^k$ 由连续两纯幂生成。其商循环指数由重复壳对数和底阶显式给出。[完整证明](results/R2831-two-consecutive-original-shells-generate-the-entire-native-local-image-and-a-nearly-linear-index-for-global-relations.md)。
+
 - **R2830（One norm of extended ideal classes in a covector field recovers the usual primary group）**。本原余向量域普通类群除一次三角旗标域的扩理想范数，删标记处后负部对偶恢复非 CM 全严格群，可加任意扭深。固定秩二例逐层向上取偶得整个通常群的因子数。[完整证明](results/R2830-one-norm-of-extended-ideal-classes-in-a-covector-field-recovers-the-usual-primary-group.md)。
 
 - **R2829（One scalar for all split conductors including mixed orders, wild powers and singular deletions）**。裸水平权一读数与向下 Brandt 表的固定标度等式延至所有大素数支撑的混合角、任意分裂导子幂，包括不正则删除。逐次去最小阶素数，导子与阶同素时用 $p-1$ 条首次回边。[完整证明](results/R2829-one-scalar-for-all-split-conductors-including-mixed-orders-wild-powers-and-singular-deletions.md)。
