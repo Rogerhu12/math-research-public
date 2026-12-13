@@ -31,7 +31,9 @@
 
 ## C exact jet extension
 
-[第二改母四个平口](results/R940-four-exact-planar-outlets-and-twenty-four-terminal-rigid-controls-on-the-thick-revised-screw.md)在 π、3π 各向两边开精确同度量短臂，二十四个终刚姿坐标独立。全时双号滚心 .87，初径 <8.655，原双材标保留。目标是用这四臂接回整经圈和两补盘。
+[扩大双极与第二平坦回环共存](results/R940-both-rigid-polar-disks-and-a-second-exact-flat-return-on-one-thick-screw-surface.md)。刚盘面积 >23.84、正 Gauss 量 >7.82，23 螺距叶，第二回环中心至首轴及肘线 >4.27242、>3.81858。整时同一精确度量、双号滚心 .87、初径 <8.6578、双材标。仍须补两自由边。
+
+[两条精确平坦回环](results/R940-two-disjoint-flat-annuli-on-one-exactly-isometric-thick-two-boundary-screw.md)。第二站 322 访、253 正叶，余零。两个内压缩盘不填两张外边。
 
 第五球冻结114真初面 $g_*=F_0^*e$、$D_0<2.083491$。同腰可达 $t=.1575$，双宏下界 $.10034990/.0155556$；预定 $t=1$ 为 $.637142/.291349$。48469693882/J148890481403 在原6+10时泡与新12个分段真步上再收12个全时物步，87独立时选第11步，三Gram峰 $.0362741\to.0324271$，端 $.029896$，样本焦 $.993412$。整时空三Gram/管及宏终物待齐。原3eda42另物有全管。 [完整物场和固定初g](results/R940-the-fifth-sphere-has-a-macroscopic-equal-perimeter-waist-with-a-working-normal-tube-and-an-intrinsically-admissible-width.md).[Γ20独立物](results/R940-one-unknown-polar-frame-and-pole-give-a-directed-lower-bound-on-the-common-meridian-length-of-the-gamma20-cap.md)。
 
