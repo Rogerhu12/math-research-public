@@ -39,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2907：A fixed cubic cyclotomic unit evaluates the entire original ordinary logarithm on its actual exterior prime divisors
 
 以固定三次圆分单位在原真双差角的实际外素因子处取幂剩余之和，按每层精度无损读出原普通导数。[完整证明](results/R2907-a-fixed-cubic-cyclotomic-unit-evaluates-the-entire-original-ordinary-logarithm-on-its-actual-exterior-prime-divisors.md)。
+
+### R2908：A Pfaffian of mixed residues of genuine CM points detects the first possible coefficient of the bounded cubic Brandt table at the same third prime
+
+在同一第三正则分裂素数，惯性导数真点对的混合剩余 Pfaffian 检测整张三次 Brandt 表首个可能系数，覆盖全模 $p$ Selmer 基，且任意交错矩阵可在正密度族上规定。[完整证明](results/R2908-a-pfaffian-of-mixed-residues-of-genuine-cm-points-detects-the-first-possible-coefficient-of-the-bounded-cubic-brandt-table-at-the-same-third-prime.md)。
