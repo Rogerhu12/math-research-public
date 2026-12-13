@@ -35,3 +35,5 @@
 - [R3227](results/R3227-six-global-decreases-with-spatial-and-temporal-refinement.md) B 的十一段改进版已证全程第六次严格降峰至 (1.20,1.496067) ppb，保五帧与全时厚度，任意正步均真降。
 
 - [R3234](results/R3234-thirteen-positions-through-the-sixth-global-drop.md) B 的七档整程同时保留十三姿，十一姿及其邻域达标。末档同步加密后仍有 1.20<M<1.496067 ppb，全时 reach>.3307。
+
+- [R3238](results/R3238-thick-terminal-refinement-with-twenty-one-prescribed-maps.md) R2698 的二十一姿加密另在整个 [.972,1] 保两端、真峰从 >3.471223 降至 <.409 ppb，已证中档内部厚度。
