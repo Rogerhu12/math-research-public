@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3001（The full finite centralizer of a principal rotation and an exact characteristic-p field test for the original derivative）**。完整求出特征 $p$ 下主旋转在 $t^{p^m}$ 截断的交换解。原形式差分方程在 $\mathbf F_{p^d}$ 有解恰当 $v_p(d)+t_p\ge m-1$，解数为 $p^{m-1+dm(p-1)}$。仅用约化映射即可读全精度。[完整证明](results/R3001-the-full-finite-centralizer-of-a-principal-rotation-and-an-exact-characteristic-p-field-test-for-the-original-derivative.md)。
+
 - **R3000（Simultaneous avoidance of two prescribed residues by the actual Heegner point quotient on common empty conductor components）**。真 Heegner 商在同空方向可同时避两指定余数，至少 $\gg p\log\log q/\log q$ 个方向可用。对单值可取渐近四分之一。[完整证明](results/R3000-simultaneous-avoidance-of-two-prescribed-residues-by-the-actual-heegner-point-quotient-on-common-empty-conductor-components.md)。
 
 - **R2999（One rational norm of a one-sided ray period at each conductor and the exact denominator at every regular order prime）**。依每个辅助 $q$ 一次构造两个单侧射线数，有理范数分母在所有正则阶素数的赋值同时精确给出原 Artin 首矩的截断缺口。[完整证明](results/R2999-one-rational-norm-of-a-one-sided-ray-period-at-each-conductor-and-the-exact-denominator-at-every-regular-order-prime.md)。

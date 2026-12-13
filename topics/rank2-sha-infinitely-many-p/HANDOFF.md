@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2998：Complementary one-prime class fields in the actual scalar-weight-one packet and a full regular translation quotient at every wild depth
-
-标量权一混合角普通类群维数 $d$ 与两单侧射线生成元满足 $\{r,s\}=\{d,d+1\}$、$r=2\lceil d/2\rceil$。$d=0$ 等价于 $p\nmid u_j$，此时两方向所有同余高权的中心 Bloch–Kato 群分别为零和一条可除线。[完整证明](results/R2998-complementary-one-prime-class-fields-in-the-actual-scalar-weight-one-packet-and-a-full-regular-translation-quotient-at-every-wild-depth.md)。
-
 ### R2999：One rational norm of a one-sided ray period at each conductor and the exact denominator at every regular order prime
 
 依每个辅助 $q$ 一次构造两个单侧射线数，有理范数分母在所有正则阶素数的赋值同时精确给出原 Artin 首矩的截断缺口。[完整证明](results/R2999-one-rational-norm-of-a-one-sided-ray-period-at-each-conductor-and-the-exact-denominator-at-every-regular-order-prime.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3000：Simultaneous avoidance of two prescribed residues by the actual Heegner point quotient on common empty conductor components
 
 真 Heegner 商在同空方向可同时避两指定余数，至少 $\gg p\log\log q/\log q$ 个方向可用。对单值可取渐近四分之一。[完整证明](results/R3000-simultaneous-avoidance-of-two-prescribed-residues-by-the-actual-heegner-point-quotient-on-common-empty-conductor-components.md)。
+
+### R3001：The full finite centralizer of a principal rotation and an exact characteristic-p field test for the original derivative
+
+完整求出特征 $p$ 下主旋转在 $t^{p^m}$ 截断的交换解。原形式差分方程在 $\mathbf F_{p^d}$ 有解恰当 $v_p(d)+t_p\ge m-1$，解数为 $p^{m-1+dm(p-1)}$。仅用约化映射即可读全精度。[完整证明](results/R3001-the-full-finite-centralizer-of-a-principal-rotation-and-an-exact-characteristic-p-field-test-for-the-original-derivative.md)。
