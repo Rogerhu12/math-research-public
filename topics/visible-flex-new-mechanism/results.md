@@ -298,3 +298,5 @@
 - R940 已证明 [四行相位 Newton 定理](results/R940-a-phase-Newton-theorem-for-four-moving-rows-of-different-polar-orders.md) 变动四列具文中闭带余界即收敛；取 a=43P/6 分权，四块余阶1/3、1/6、1/4、1/12，解调保高低范，非零输入修正O(d^19/12)。续核真伴应力。
 
 - R940 已证明 [精确变像闭球](results/R940-an-exact-image-changing-continuous-isometric-motion-of-one-thick-Airy-sphere.md) 固定小 e,d≠0，全时真C²闭嵌同g，任s<t材>.52|e|(t−s)，像≥c|d|(t−s)，D<4.4、reach≥.53。四项全消，非零d固定解收敛。尚欠.3D宏幅与相应数值生成。
+
+- R940 已证明 [142段全时全材148 ppm](results/R940-a-complete-142-piece-closed-motion-at-148-ppm-with-marked-change-above-0-3000607.md) 真43线段换首隙重接28三次，另729108160叶过，D₀<2.98768、管≥.298773；末邻几乎处处材>.3000607D₀且像正。续新物和冻结精化。

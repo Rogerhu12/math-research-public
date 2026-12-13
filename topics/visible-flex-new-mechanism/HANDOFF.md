@@ -2,13 +2,13 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：7021c3dae4d63471b274d50e2a7aa77077686554。
+最近已读公开根与本题 README 的提交：3393c11d59b13cb41dc4b90d93ad2e3c6a004c6b。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
 ## A root　整盘真实共同度量
 
-[64段全时全材154 ppm](results/R940-the-entire-sixty-four-piece-path-at-154-ppm-by-a-degree-nine-time-test.md) 同一g及七网，九次时间控制共1059657436叶，D₀<2.986448，管≥.298655，1−.032887/72时材>.30000102474D₀、无标>.0000369372585D₀。续改轨迹并作固定输入精化。
+[142段全时全材148 ppm](results/R940-a-complete-142-piece-closed-motion-at-148-ppm-with-marked-change-above-0-3000607.md) 真43线段换首隙重接28三次，另729108160叶过，D₀<2.98768、管≥.298773；末邻几乎处处材>.3000607D₀且像正。续新物和冻结精化。
 
 [八层真五量](results/R940-an-eighth-physical-correction-brings-the-five-integrals-into-a-single-contraction-box.md) 17姿总均曲相差.109869–.109871 ppm，五量同靶首步<4.14515 ppm。若原管≥.29876则五量可真共，管>.2987424。续整域核。
 
