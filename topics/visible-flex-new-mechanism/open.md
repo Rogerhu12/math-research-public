@@ -31,6 +31,8 @@
 
 ## C exact jet extension
 
+[薄平领放大真环水平转场](results/R940-two-thin-waves-and-a-flat-strip-enlarge-the-rotation-hull-of-the-four-mirror-motion.md)。原 |ω_x|<.85，新低、高 ω_z 各有 ω_x<−1.22、<−1.15。保持北极 G/F 度 7/10，实闭球四镜从极到正口同长 1.820；全管、共面积与总均曲、宏均保。 余两过渡环全 g，续共 Jacobi 函数的镜经转场与角矩条件。
+
 [镜经切线截距迫 G≥7、F≥6，双碰合真达 7,10](results/R940-a-planar-meridian-forces-pole-degrees-at-least-seven-and-six-and-the-same-waist-can-reach-seven-and-ten.md)。η/x 对 z/x 的二导与 G 横分量同号。强镜截距<1，沿镜必再过零。任有限 d 对齐后同物可置 4d−1,4d+2，完整正帽共 g 仍欠。 续全角 Jacobi–Codazzi 与强弱经线配合。
 
 [强镜中心弧与 Jacobi 比较](results/R940-a-jacobi-bound-from-the-inward-center-length-and-a-longer-four-mirror-closure-passing-it.md)。原同极度 3,6 的物理帽经长约 1.77329、内心弧余 <.00054，不能径向配准。新增对称支撑点后实长 1.7840–1.7847 过整族比较，保原腰、极、全管和双标，余两过渡环。 续多经耦合，需同一 J 与完整正径帽。
