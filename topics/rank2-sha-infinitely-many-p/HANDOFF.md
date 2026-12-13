@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2973：A global trace-compatible measure on the opposite wild ray with decaying complex mean square and its unique trace-zero first primitive
-
-固定尖点测度的全部质量在真对侧单射线塔逐层按迹相容，复均方根为 $O(p^{1-b/2})$。其唯一零迹差分原像在标记处的分母指数恰为原导数的截断缺口，对侧与原质量至多差一个整数指数。生成元平均后的原像复均方仅为 $O(p)$。[完整证明](results/R2973-a-global-trace-compatible-measure-on-the-opposite-wild-ray-with-decaying-complex-mean-square-and-its-unique-trace-zero-first-primitive.md)。
-
 ### R2974：An absolute deficit in the tame ray class length at every inert and split prime, with the identical support at all wild depths
 
 纯射线域保留完整 Minkowski 常数，得到对每个大研究素数的类数长度严格节省。分裂时超半数分量为空，惰性时也有 $\gg p^2/\log p$ 个空权；纯塔的空权在所有野深度一致。[完整证明](results/R2974-an-absolute-deficit-in-the-tame-ray-class-length-at-every-inert-and-split-prime-with-the-identical-support-at-all-wild-depths.md)。
+
+### R2975：Unbounded algebraic linear rank of the original wild first derivative on fixed old CM isogeny divisors
+
+对单个固定标记复乘点的无穷多个固定 Hecke 差除子，实际野权一导数的取值在所有充分大普通素数处均为代数数域上线性无关的无穷族。[完整证明](results/R2975-unbounded-algebraic-linear-rank-of-the-original-wild-first-derivative-on-fixed-old-cm-isogeny-divisors.md)。
