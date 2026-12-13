@@ -69,7 +69,7 @@
   0.958,
   1
  ],
- "continuation": "Break the two vertical mirrors on the physical sixth central embedding. Solve a bivariate jet in axial and diagonal waist changes. Reflection changes the sign of the diagonal parameter, exchange changes the sign of the axial parameter. Include the sin(2 phi) polar quadratic. Fix both first coefficients and require all mixed and higher Gram coefficients through total degree four, retaining both signs in the tests.",
+ "continuation": "Polarize the true Cartesian Gram difference for the complete time quadratic with its own moving central metric, three physical fields at once. Prescribe its actual waist half-chord derivative and fix the exchange sign. Fit the normal radius inequalities in the same solve and test 33 times on a denser grid after each gap change.",
  "perimeter_scale": 1.0477,
  "arclength_modes": [
   1.2862,
@@ -148,14 +148,11 @@
  "check": {
   "off": [
    0,
-   0.075,
-   0.166,
-   0.35,
-   0.536,
-   0.738,
-   0.875,
-   0.971,
-   0.9997
+   0.141,
+   0.361,
+   0.64,
+   0.841,
+   0.995
   ]
  },
  "seam_order": 7,
@@ -419,21 +416,231 @@
   }
  ],
  "schedule": [
-  [
-   1.4e-7,
-   40,
-   0.42
-  ],
-  [
-   1e-9,
-   90,
-   0.47
-  ],
-  [
-   1e-11,
-   135,
-   0.54
-  ]
+  {
+   "gap": 0.001,
+   "steps": [
+    [
+     0.00002,
+     0.23,
+     27
+    ],
+    [
+     0.000002,
+     0.51,
+     53
+    ],
+    [
+     3e-7,
+     0.46,
+     76
+    ],
+    [
+     3e-8,
+     0.59,
+     104
+    ],
+    [
+     7e-9,
+     0.65,
+     143
+    ],
+    [
+     9e-10,
+     0.75,
+     121
+    ],
+    [
+     1.3e-10,
+     0.8,
+     170
+    ],
+    [
+     1e-7,
+     0.57,
+     62
+    ],
+    [
+     1e-8,
+     0.6,
+     90
+    ],
+    [
+     6e-10,
+     0.7,
+     115
+    ],
+    [
+     3e-11,
+     0.79,
+     145
+    ]
+   ]
+  },
+  {
+   "gap": 0.003,
+   "steps": [
+    [
+     0.000002,
+     0.51,
+     53
+    ],
+    [
+     3e-7,
+     0.46,
+     76
+    ],
+    [
+     3e-8,
+     0.59,
+     104
+    ],
+    [
+     7e-9,
+     0.65,
+     143
+    ],
+    [
+     9e-10,
+     0.75,
+     121
+    ],
+    [
+     1.3e-10,
+     0.8,
+     170
+    ],
+    [
+     1e-7,
+     0.57,
+     62
+    ],
+    [
+     1e-8,
+     0.6,
+     90
+    ],
+    [
+     6e-10,
+     0.7,
+     115
+    ],
+    [
+     3e-11,
+     0.79,
+     145
+    ]
+   ]
+  },
+  {
+   "gap": 0.008,
+   "steps": [
+    [
+     0.000002,
+     0.51,
+     53
+    ],
+    [
+     3e-7,
+     0.46,
+     76
+    ],
+    [
+     3e-8,
+     0.59,
+     104
+    ],
+    [
+     7e-9,
+     0.65,
+     143
+    ],
+    [
+     9e-10,
+     0.75,
+     121
+    ],
+    [
+     1.3e-10,
+     0.8,
+     170
+    ],
+    [
+     1e-7,
+     0.57,
+     62
+    ],
+    [
+     1e-8,
+     0.6,
+     90
+    ],
+    [
+     6e-10,
+     0.7,
+     115
+    ],
+    [
+     3e-11,
+     0.79,
+     145
+    ]
+   ]
+  },
+  {
+   "gap": 0.02,
+   "steps": [
+    [
+     0.000002,
+     0.51,
+     53
+    ],
+    [
+     3e-7,
+     0.46,
+     76
+    ],
+    [
+     3e-8,
+     0.59,
+     104
+    ],
+    [
+     7e-9,
+     0.65,
+     143
+    ],
+    [
+     9e-10,
+     0.75,
+     121
+    ],
+    [
+     1.3e-10,
+     0.8,
+     170
+    ],
+    [
+     1e-7,
+     0.57,
+     62
+    ],
+    [
+     1e-8,
+     0.6,
+     90
+    ],
+    [
+     6e-10,
+     0.7,
+     115
+    ],
+    [
+     3e-11,
+     0.79,
+     145
+    ]
+   ]
+  }
  ],
  "grids": [
   {
@@ -479,85 +686,30 @@
     0.515,
     0.69
    ]
-  },
-  {
-   "angular": 120,
-   "add": [
-    0.0521185,
-    0.11699999999999999,
-    0.15644999999999998,
-    0.19807,
-    0.26033300000000004,
-    0.42105000000000004,
-    0.002,
-    0.0045,
-    0.0105,
-    0.0145,
-    0.023,
-    0.027,
-    0.031,
-    0.036,
-    0.044,
-    0.073,
-    0.104,
-    0.139,
-    0.177,
-    0.203,
-    0.214,
-    0.22,
-    0.23,
-    0.246,
-    0.292,
-    0.354,
-    0.515,
-    0.69,
-    0.001,
-    0.003,
-    0.006,
-    0.0074,
-    0.0093,
-    0.0116,
-    0.013,
-    0.0153,
-    0.017,
-    0.0198,
-    0.021,
-    0.025,
-    0.028,
-    0.033,
-    0.038,
-    0.0395,
-    0.047,
-    0.061,
-    0.081,
-    0.0856,
-    0.097,
-    0.12,
-    0.1446,
-    0.164,
-    0.191,
-    0.2073,
-    0.225,
-    0.309,
-    0.42,
-    0.574,
-    0.78,
-    0.95
-   ]
   }
- ],
- "degree": 4,
- "times": [
-  0.0005,
-  0.0025,
-  0.01,
-  0.03,
-  0.065
  ],
  "train": [
   0,
-  0.274,
-  0.693
+  0.48
  ],
- "az": 480
+ "az": 360,
+ "start_mu": 0.00002,
+ "cap": 0.9928,
+ "focal_weight": 0.00032,
+ "middle_scale": 0.0032,
+ "penalty": 0.0017,
+ "minimum": 1.9e-8,
+ "sample_times": [
+  0.3826834324,
+  0.74090142,
+  1
+ ],
+ "search_times": [
+  0,
+  0.36,
+  0.71,
+  0.91,
+  1
+ ],
+ "audit_times": 33
 }
