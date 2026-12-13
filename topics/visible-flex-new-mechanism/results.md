@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [Airy伴变量、均值和极区扰动联逆](results/R940-the-coupled-Airy-inverse-including-the-mean-resonance-and-elliptic-side-terms.md)。正侧主项差在抛物纬消三阶即可，j²G由t³吸收。添第2频一标量源及真腰幅标，允许极区低范数小、任固定高阶的耦合终算子。
 - [双小分母同时有界的厚 Airy 闭球](results/R940-a-thick-Airy-sphere-with-two-simultaneous-arithmetic-gaps-and-a-bounded-geometric-Green-operator.md)。2γ/π=(√89−9)/2，线性过零再接极，直径<4.4、reach≥.55。两方程均有全频 c/j 缺，唯一第2模横穿。几何 Green 算子 L² 无损且正侧指数衰减。
 - [负带变分消去全部变系数主项与一阶项](results/R940-a-fixed-principal-operator-for-the-moving-belt-and-a-separate-inverse-for-the-material-angles.md)。取 II=ρ(kdt²+dz²)，几何变分化 p_tt+k p_zz=Vp+Wq。材图恢复另解两条定速运输，过单零光滑，|sin(jγ)|≥c/j 时只余一个光程平均条件。
 - [第八频角共振变号和双四周点](results/R940-the-first-angular-resonance-can-be-controlled-and-two-reversible-orbits-locked-on-thick-half-spheres.md)。原轮廓单锁后余 −.00387964e⁴cos8θ；改 b=1、q=1.75…1.9 与光程兼调，同时真配前 N 腰模和两条可逆四周轨，整四返余 O(e⁸)。
