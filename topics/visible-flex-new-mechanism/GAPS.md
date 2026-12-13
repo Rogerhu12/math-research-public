@@ -58,6 +58,8 @@
 
 [正曲共度量大幅腰带已整圈接入真实厚闭球及两个静止平极盘](results/R940-a-thick-closed-sphere-with-the-exact-positive-moving-belt-and-two-fixed-flat-polar-disks.md)。初径<3.026，全时双侧管>.303，同刻材差>.324D₀、去标距正。265760 个有向盒证实全部内球心被原法支撑，保留正宽腰带的完整原喷与同一真 g，两个极盘半径 .05。可在极盘旁加入负 K 片。全闭球的外侧材料度量仍待联动。
 
+[正曲宏腰的两盘有跨姿面积与整球法向余项](results/R940-the-two-caps-of-the-positive-belt-need-more-area-than-the-closed-convex-extension-provides.md)。任何1ppm同靶闭补要求各姿面积>10.89327；两个固定极的实凸壳可取中相面积<10.37541，任意外盘注册仍有>2.43%全谱误差。
+
 [任有限刚动描述中，每个真实反刚组件都必须以鞍足覆盖整法球](results/R940-every-genuinely-improper-piece-in-a-finite-rigid-endpoint-description-covers-the-normal-sphere-by-saddles.md)。只需逐材至少一种端点刚动，不预设接缝、图册或分片规则。不同刚动交界的真二喷自逼镜平面与零二型；每个非平反刚组件按每个普通法向至少贡献一个负高斯足。真初球 D₀≤10r 时此类组件至多17个，若有正球面积的方向无鞍足则只可能统一正刚。
 
 [全类宏动精化必须有一个整时共用的材料负高斯曲率矩](results/R940-one-finite-material-test-detects-negative-gauss-curvature-throughout-every-thick-macroscopic-refinement.md)。只固定管径比和正材幅，存在有限次数、严格负余和小误差阈，使某个初世界多项式平方在每姿对有号 KdA 的积分同时严格负；允许换靶和真物。对已选材料权另有双球面积卷积的显式 O(√ε) 误差，管归一且权值、梯度、初 Hessian≤1 时，1 ppm 两姿差<.007430 A₀。统一阈值尚无数值。

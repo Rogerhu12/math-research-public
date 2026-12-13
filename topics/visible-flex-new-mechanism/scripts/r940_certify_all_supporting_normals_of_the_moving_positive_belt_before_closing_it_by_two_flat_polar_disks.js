@@ -238,4 +238,4 @@ if (require.main === module) {
   console.log(JSON.stringify(result));
   if (result.counts[0]) process.exitCode=1;
 }
-module.exports={main};
+module.exports={main,profile,sin};

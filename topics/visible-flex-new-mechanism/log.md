@@ -476,3 +476,5 @@
 - 2026-12-13 18:52:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [平唇间真动直特征](results/R940-a-moving-straight-characteristic-between-two-fixed-mirrors-at-a-flat-material-lip.md) p≥3退化负带一侧整平直唇及静领，镜间任移站。续装长弯实壳。
 
 - 2026-12-13 18:52:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 腾出新结果索引空间，镜球最优刚配至圆帽边形导及本轮同靶降峰条目分别按原文移至 notes，保留所有入口。续核原142段全时正支撑和两组加姿。
+
+- 2026-12-13. [正曲宏腰的两盘有跨姿面积与整球法向余项](results/R940-the-two-caps-of-the-positive-belt-need-more-area-than-the-closed-convex-extension-provides.md)。任何1ppm同靶闭补要求各姿面积>10.89327；两个固定极的实凸壳可取中相面积<10.37541，任意外盘注册仍有>2.43%全谱误差。
