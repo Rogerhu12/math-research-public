@@ -57,3 +57,5 @@
 - [R3387](results/R3387-three-more-common-positions-and-a-full-early-block.md) B 的第 3–5 段全域 <.324485 ppb。新增 1/8、3/16、1/4 三处共用的达标邻域，末五级二十姿中十八达标。
 
 - [R3398](results/R3398-eleven-strict-decreases-on-one-b-movie-with-twenty-positions.md) B 初面十二级、十一次整程真降。末三档峰在 (.625,.753051)、(.55265660,.60116688)、(.52694479,.54547573) ppb。末七级共同二十处运动邻域中十八达标。
+
+- [R3240](results/R3240-choosing-amplitudes-on-the-full-393-clock.md) 原球共用一条运动，整时两张空间网格的控制上界由 1.052866 降至 1.020803 ppb，直接取样 <1.012135 ppb。
