@@ -30,10 +30,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3090：The quadratic Teichmüller component is a unit on the original 389a1 Hida family and gives every odd-step classical center
-
-密度 $1/16$ 的 $p$ 上，固定 $389\mathrm a1$ 的二次 Teichmüller 分量为 Hida 单位，所有奇步权未扭中心和偶步权 $\chi_{-p}$ 中心非零；对色 $q$ 的伴随两扭在全权同时非零。[完整证明](results/R3090-the-quadratic-teichmuller-component-is-a-unit-on-the-original-389a1-hida-family-and-gives-every-odd-step-classical-center.md)。
-
 ### R3091：One negative ideal weight gives actual CM point logarithms on primitive weight-two quotients and a depth-independent two-digit test
 
 原二权 Artin 周期在一个负理想权上是本原权二商上的实际 CM 点对数，任一野深处只须其赋值小于二。[完整证明](results/R3091-one-negative-ideal-weight-gives-actual-cm-point-logarithms-on-primitive-weight-two-quotients-and-a-depth-independent-two-digit-test.md)。
@@ -41,3 +37,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3092：Unit mu and an effective finite level for the genuine opposite ordinary ray at fixed connected inverse weight
 
 固定连通逆权的反侧普通真射线，在所有平凡于 $\mu_6$ 的驯分量上 $\mu=0$，平凡支有 $n\le(1/6+o(1))p$ 使 $\lambda<p^{n-1}$。[完整证明](results/R3092-unit-mu-and-an-effective-finite-level-for-the-genuine-opposite-ordinary-ray-at-fixed-connected-inverse-weight.md)。
+
+### R3093：The two quadratic halves of the actual graph have identical division fields at the study places and a global intersection of exact degree
+
+密度 $1/64$ 族的两个平方类半和给两条循环除点塔，在 $\pi$ 同域全分歧，$\bar\pi$ 全裂。单侧下降上跳点为 $1,3,\ldots,2b-1$，全局交次数恰 $p^{\min(b,k_p)}$；无限塔相同恰当原通常主部无限。[完整证明](results/R3093-the-two-quadratic-halves-of-the-actual-graph-have-identical-division-fields-at-the-study-places-and-a-global-intersection-of-exact-degree.md)。

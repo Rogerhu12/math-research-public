@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3093（The two quadratic halves of the actual graph have identical division fields at the study places and a global intersection of exact degree）**。密度 $1/64$ 族的两个平方类半和给两条循环除点塔，在 $\pi$ 同域全分歧，$\bar\pi$ 全裂。单侧下降上跳点为 $1,3,\ldots,2b-1$，全局交次数恰 $p^{\min(b,k_p)}$；无限塔相同恰当原通常主部无限。[完整证明](results/R3093-the-two-quadratic-halves-of-the-actual-graph-have-identical-division-fields-at-the-study-places-and-a-global-intersection-of-exact-degree.md)。
+
 - **R3092（Unit mu and an effective finite level for the genuine opposite ordinary ray at fixed connected inverse weight）**。固定连通逆权的反侧普通真射线，在所有平凡于 $\mu_6$ 的驯分量上 $\mu=0$，平凡支有 $n\le(1/6+o(1))p$ 使 $\lambda<p^{n-1}$。[完整证明](results/R3092-unit-mu-and-an-effective-finite-level-for-the-genuine-opposite-ordinary-ray-at-fixed-connected-inverse-weight.md)。
 
 - **R3091（One negative ideal weight gives actual CM point logarithms on primitive weight-two quotients and a depth-independent two-digit test）**。原二权 Artin 周期在一个负理想权上是本原权二商上的实际 CM 点对数，任一野深处只须其赋值小于二。[完整证明](results/R3091-one-negative-ideal-weight-gives-actual-cm-point-logarithms-on-primitive-weight-two-quotients-and-a-depth-independent-two-digit-test.md)。
