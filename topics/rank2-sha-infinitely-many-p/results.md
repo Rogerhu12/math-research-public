@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2946（The full reflection quotient and an unramified integral Heisenberg tower from three fixed CM point marks）**。精确计算全 Selmer 对称中心在反射素集的完整商。三个固定 CM 点标记中，每个充分大惯性素数都有一枚实现各深度相容的未分歧 Heisenberg 塔，且在研究位、旧坏处和所有反射辅助素数处完全分裂。[完整证明](results/R2946-the-full-reflection-quotient-and-an-unramified-integral-heisenberg-tower-from-three-fixed-cm-point-marks.md)。
+
 - **R2945（Every regular squarefree level at old level three and the exact minimum for the original horizontal CM functional）**。去掉三次与交叉角标限制。在所有正则的 $s$ 素一次水平上，旧水平三的指定整个全纯权一解空间，取原秩二水平 CM 测试后，最低赋值精确为 $\min(a,2E_{k-\min(k,\lfloor s/2\rfloor)})$。最少非零素因子数为通常 Selmer 余秩，最少单位素因子数为其剩余维数。[完整证明](results/R2945-every-regular-squarefree-level-at-old-level-three-and-the-exact-minimum-for-the-original-horizontal-cm-functional.md)。
 
 - **R2944（The full integral torus-ratio tower at non-scalar split primes is exhausted by CM forms, with a fixed old packet for the isolated native central value）**。对任意多个非标量分裂素数，局部化整环面比值塔由 CM 形式穷尽，在角群环上自由。用固定旧测试和标记方向孤立原中心值。[完整证明](results/R2944-the-full-integral-torus-ratio-tower-at-non-scalar-split-primes-is-exhausted-by-cm-forms-with-a-fixed-old-packet-for-the-isolated-native-central-value.md)。
