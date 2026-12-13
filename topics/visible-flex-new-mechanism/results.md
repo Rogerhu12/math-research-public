@@ -308,3 +308,5 @@
 - 已证明 [两整内壁共负度量](results/R940-both-complete-inner-walls-with-over-60-units-of-negative-metric-and-full-spatial-tests.md) 穿初弯及全部末直到6.40603，高±1.97；连原硬标同g>60.15，含实领>65.92，动缝等纵速分部，全时零损双法投影。续四盘。
 
 - R940 已证明 [改靶同五量](results/R940-recentering-one-integral-and-using-the-null-direction-on-seventeen-closed-positions.md) 只移积分平均曲率目标−.0442229150444 ppm，精确同五量后十七姿<89.966 ppm、管>.1000145D₀、材>.3000190D₀。全自由89.794 ppm。续整时。
+
+- R940 已证明 [大系数整带降有限维](results/R940-the-large-coefficient-Airy-system-has-only-a-finite-obstruction-off-one-shifted-arithmetic-set.md) 二次无理光长比，一个均值积分移开离散共振即可，双奇偶、任大低阶项与有界出射回传。续大背景、有限核和一致估计。
