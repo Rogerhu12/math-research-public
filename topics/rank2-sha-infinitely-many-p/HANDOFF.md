@@ -38,10 +38,10 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 
 ## 新增数学结论
 
-### R3205：A single rational physical theta inverse whose denominator primes are exactly all primes of finite usual primary outside a fixed set
-
-在范数一群上同时拼合普通二阶及惯性一阶逆，得到单一有理 theta 级数。除固定有限集外，分母素数恰好是固定曲线整个通常主部有限的全部素数。每个截断精确读出两型原导数厚度的分母指数，局部增长均为线性。给出原坐标下精确的半阶 Gevrey 常数。[完整证明](results/R3205-a-single-rational-physical-theta-inverse-whose-denominator-primes-are-exactly-all-primes-of-finite-usual-primary-outside-a-fixed-set.md)。
-
 ### R3206：The original residual Tate–Shafarevich group alone on a doubly level-raised factor with primitive monodromy at both Steinberg places
 
 在正下对数密度研究素数上，共用一惰素与多个短普通素在两处提升水平。双正残余 Selmer 恰为原 $\Sha[p]$，两符号均为单个全分歧分支。除至多一个短素，两个 Steinberg 处的单值参数皆为一致化元。[完整证明](results/R3206-the-original-residual-tate-shafarevich-group-alone-on-a-doubly-level-raised-factor-with-primitive-monodromy-at-both-steinberg-places.md)。
+
+### R3207：The exact external denominator of the descended classical orbit quotient and its stabilization at every fixed external prime
+
+原两固定古典行的轨道商在每个旧素外异特征处的整分母指数，恰是各实际非零字符的代数中心值赋值差半数之正部的最大值。每个固定外素处随深度最终稳定。[完整证明](results/R3207-the-exact-external-denominator-of-the-descended-classical-orbit-quotient-and-its-stabilization-at-every-fixed-external-prime.md)。
