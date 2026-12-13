@@ -261,3 +261,5 @@
 2026-12-13 10:27:59 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R3054。固定合适的秩零扭曲 $B$，反射子域 $J_n$ 上整个通常 Selmer 的 $u=((\gamma-\gamma^{-1})/2)^2$ 核同构于 $\operatorname{Sel}_{p^n}(A/\mathbf Q)$。在有限约化通常主部上核的对数阶增量最终为 $2+\operatorname{corank}\Sha[p^\infty]$。
 
 2026-12-13 10:28:04 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R3055。在单条完全水平标记 CM 曲线上，以同一个有理 Dirichlet 扭与一个 Gauss 因子实现未去项的整个原 Artin 第一边表，保留每个核标签和旧标。
+
+2026-12-13 10:28:09 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R3056。两条固定椭圆函数的对数导给原单侧行。角平移差生成一群真实整体单位，有理模由六次旋转及全范数两项给出精确表示。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3056（The full character module of the elliptic units whose common translation derivative recovers the original one-sided period）**。两条固定椭圆函数的对数导给原单侧行。角平移差生成一群真实整体单位，有理模由六次旋转及全范数两项给出精确表示。[完整证明](results/R3056-the-full-character-module-of-the-elliptic-units-whose-common-translation-derivative-recovers-the-original-one-sided-period.md)。
+
 - **R3055（One completely horizontal marked CM curve and one rational Dirichlet twist realize the whole undepleted Artin table）**。在单条完全水平标记 CM 曲线上，以同一个有理 Dirichlet 扭与一个 Gauss 因子实现未去项的整个原 Artin 第一边表，保留每个核标签和旧标。[完整证明](results/R3055-one-completely-horizontal-marked-cm-curve-and-one-rational-dirichlet-twist-realize-the-whole-undepleted-artin-table.md)。
 
 - **R3054（The entire second augmentation kernel of a rank-zero twist recovers usual rational descent at every depth）**。固定合适的秩零扭曲 $B$，反射子域 $J_n$ 上整个通常 Selmer 的 $u=((\gamma-\gamma^{-1})/2)^2$ 核同构于 $\operatorname{Sel}_{p^n}(A/\mathbf Q)$。在有限约化通常主部上核的对数阶增量最终为 $2+\operatorname{corank}\Sha[p^\infty]$。[完整证明](results/R3054-the-entire-second-augmentation-kernel-of-a-rank-zero-twist-recovers-usual-rational-descent-at-every-depth.md)。
