@@ -284,3 +284,5 @@
 - 2026-12-13 21:56:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 [浅图两套波](results/R940-two-planar-wave-formulas-for-a-graph-with-merely-bounded-Hessian.md) 好格同时保全向，任意格同一标量波可后选正交线及其切向原函数。下一步正应力统一选切向修正，并使整盘连续开关。
 
 - 2026-12-13 21:57:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任意有界 Hessian 图的全向开关](results/R940-continuously-switchable-full-expansion-on-every-bounded-Hessian-graph.md) 变半径保坏格与环边正应力，尾端缩小后才衰减，全向增益和开关损失可分别指定，尺度比有界。续拼任意全时厚球。
+
+- 2026-12-13 21:59:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 [只余几何活动约束](results/R940-only-active-geometry-can-support-a-positive-floor-on-the-fixed-middle-sphere.md) 放开三镜的同中球全时问题，任意正误差与固定几何严余下有一致下降量，近极小列保严余即迫下确界零。已去掉曲率连续模。待控活动法管、端幅与冻结收敛。
