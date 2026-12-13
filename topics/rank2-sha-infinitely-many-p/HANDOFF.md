@@ -30,10 +30,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3091：One negative ideal weight gives actual CM point logarithms on primitive weight-two quotients and a depth-independent two-digit test
-
-原二权 Artin 周期在一个负理想权上是本原权二商上的实际 CM 点对数，任一野深处只须其赋值小于二。[完整证明](results/R3091-one-negative-ideal-weight-gives-actual-cm-point-logarithms-on-primitive-weight-two-quotients-and-a-depth-independent-two-digit-test.md)。
-
 ### R3092：Unit mu and an effective finite level for the genuine opposite ordinary ray at fixed connected inverse weight
 
 固定连通逆权的反侧普通真射线，在所有平凡于 $\mu_6$ 的驯分量上 $\mu=0$，平凡支有 $n\le(1/6+o(1))p$ 使 $\lambda<p^{n-1}$。[完整证明](results/R3092-unit-mu-and-an-effective-finite-level-for-the-genuine-opposite-ordinary-ray-at-fixed-connected-inverse-weight.md)。
@@ -45,3 +41,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3094：A unit genus period on the fixed 389 Brandt set and finitely many mixed central zeros over the ramified quadratic field
 
 固定 $389\mathrm a1$ 的整 Brandt 属周期为研究 $p$ 单位。伴随扭在分歧二次域两轴无零，混合有限字符仅有限例外，最大仅 $p$ 分歧 pro-$p$ 塔中任意有限层的通常 Selmer 全零。[完整证明](results/R3094-a-unit-genus-period-on-the-fixed-389-brandt-set-and-finitely-many-mixed-central-zeros-over-the-ramified-quadratic-field.md)。
+
+### R3095：The unit Eisenstein factor removes the entire opposite weight and gives the same valuation for every primitive CM point logarithm
+
+原 Eisenstein 周期为二变量单位，和真 Artin 周期的商完全消掉反侧权。各真本原权二 CM 点的指定对数和有相同赋值。[完整证明](results/R3095-the-unit-eisenstein-factor-removes-the-entire-opposite-weight-and-gives-the-same-valuation-for-every-primitive-cm-point-logarithm.md)。
