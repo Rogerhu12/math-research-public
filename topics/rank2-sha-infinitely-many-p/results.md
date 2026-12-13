@@ -4,4 +4,6 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2914（One imaginary quadratic unramified extension from simultaneous actual torsor fibers and independent trace-zero points）**。两两互素奇数阶的有限批实际通常类，在同一单对复嵌入的域中主化并增秩至少因子数 $s$。所得窄二秩至少 $\lceil(s-1)/2\rceil$，在单一虚二次域上有真处处未分歧的增广模半直积交错群扩张。[完整证明](results/R2914-one-imaginary-quadratic-unramified-extension-from-simultaneous-actual-torsor-fibers-and-independent-trace-zero-points.md)。
+
 - **R2913（Killing the inert Hecke operators leaves exactly one cyclic torsion summand of order the full p-part of q minus one）**。一次水平、三次 Frobenius 平凡时，仅局部化于剩余 Artin 系并令所有惯性 Hecke 算子及 $U_3,U_q-1$ 为零，任意精度的权一空间恰为旧线加一个循环挠分量，后者极限阶恰为 $p^{v_p(q-1)}$。远处 Hecke 代数为 $z^2=(q-1)z=0$ 的精确商。[完整证明](results/R2913-killing-the-inert-hecke-operators-leaves-exactly-one-cyclic-torsion-summand-of-order-the-full-p-part-of-q-minus-one.md)。
