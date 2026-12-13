@@ -12,7 +12,7 @@
 
 [此前的实腰与共同球面](notes/R940-earlier-moving-waist-choices-before-the-six-integral-and-nine-position-tests.md)。五个姿态已证116 ppm。整球标量式须以实位验算非径向帽，离散实盘须接整段时间。
 
-正宽回接要同时检查内带谱和外带焦。 [十七姿六层、全时第一轮与双号压力的开口记录](notes/2026-12-13-027-open-sixth-disk-full-first-motion-and-the-two-sided-pressures.md)
+正宽回接要同时检查内带谱和外带焦。 [两真极同置](results/R940-two-genuine-polar-disks-on-the-same-exactly-isometric-thick-punctured-torus.md) 同一厚单孔环面折轴回片面积>21.98、∫K₊>6.865；539136全距比较、9216初径比较过，双价.87、初D<8.655、材>.3D₀。尚须补长边及角隙。 [精确负腰已达正曲真极](results/R940-an-exact-positive-curvature-pole-and-more-than-15-27-units-of-return-area-on-the-same-moving-handle.md) 同一厚单孔环面负侧整极邻域，回片面积>15.27、球片∫K>4.016；938610访全过，双价.87、初D<8.655、材>.3D₀。仍余角口及长边。 [精确厚单孔环面加7.537面积](results/R940-more-than-7-537-units-of-exact-return-area-on-the-rolling-punctured-torus.md) 负腰整宽3.10自reach≥.99，7区对全旧足1257984项过，整片同g精确、双价.87、D₀<8.655、材>.3D₀，独立多路真曲率。缺厚盘。 [负腰整宽3.10精确延拓](results/R940-the-exact-hyperbolic-return-continues-through-a-full-width-of-3-10-with-reach-at-least-0-99.md) 共g恒K=−.10，面积>20.267，自身含边reach≥.99。原[精确单孔环面](results/R940-an-exactly-isometric-thick-punctured-torus-with-a-closed-hyperbolic-return.md) 材>.3D₀、双价.87。须裁接旧脚与补厚盘。 [十七姿六层、全时第一轮与双号压力的开口记录](notes/2026-12-13-027-open-sixth-disk-full-first-motion-and-the-two-sided-pressures.md)
 
 五姿同中面和十七姿同中面是两个不同的g。前者须证明间隙中真实进度，后者须在同一全时间域继续降峰。118段曲腰实物已可在腰和两极精确，尚欠两环的固定精化。
 

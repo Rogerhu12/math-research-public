@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：f5e1f1464aca8730de6d6b808457f132c1830555。
+最近已读公开根与本题 README 的提交：8b79fc5445ab1073cd869f0426f5fdc9d85d2e9e。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -14,7 +14,7 @@
 
 [17姿角结修焦](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#angular-knots-and-the-physical-seventh-correction-for-seventeen-positions) 七层57.5万变量，漏焦1.000557→.996146，抽样50.5126–50.5171 ppm。五姿旧十层1.649有34未过盒。
 
-[精确共g厚单孔环面](results/R940-an-exactly-isometric-thick-punctured-torus-with-a-closed-hyperbolic-return.md) 锚121/192改K为−.10，直交闭测地长2π，负K整圈正宽精确续回，初径<8.655，双材签>.3D₀，双价.87。余一真厚盘。
+[两真极同置](results/R940-two-genuine-polar-disks-on-the-same-exactly-isometric-thick-punctured-torus.md) 同一厚单孔环面折轴回片面积>21.98、∫K₊>6.865；539136全距比较、9216初径比较过，双价.87、初D<8.655、材>.3D₀。尚须补长边及角隙。
 
 [同一受力峰物双主率全饱和](results/R940-the-selected-thick-peak-can-be-forced-to-have-both-principal-curvatures-extremal-almost-everywhere.md) 新增双偏置相位并用余行列式挡异号压力，保原频率，迫a.e. S²=k²I。仅余正负球值与双饱和鞍值的可测混合。
 

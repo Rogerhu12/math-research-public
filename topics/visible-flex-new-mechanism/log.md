@@ -304,3 +304,11 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-13 01:21:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[17姿角结修焦](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#angular-knots-and-the-physical-seventh-correction-for-seventeen-positions) 七层57.5万变量，漏焦1.000557→.996146，抽样50.5126–50.5171 ppm。五姿旧十层1.649有34未过盒。 计算入口 .github/workflows/arclength-oval-direct-physical-positions.yml。继续联合实物和整域。
 
 - 2026-12-13 03:18:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 移存双肩真弯肘和十七姿的旧记录，保留原问题与证明入口。
+
+- 2026-12-13 01:25:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 [负腰整宽3.10精确延拓](results/R940-the-exact-hyperbolic-return-continues-through-a-full-width-of-3-10-with-reach-at-least-0-99.md) 共g恒K=−.10，面积>20.267，自身含边reach≥.99。原[精确单孔环面](results/R940-an-exactly-isometric-thick-punctured-torus-with-a-closed-hyperbolic-return.md) 材>.3D₀、双价.87。须裁接旧脚与补厚盘。
+
+- 2026-12-13 01:33:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 [精确厚单孔环面加7.537面积](results/R940-more-than-7-537-units-of-exact-return-area-on-the-rolling-punctured-torus.md) 负腰整宽3.10自reach≥.99，7区对全旧足1257984项过，整片同g精确、双价.87、D₀<8.655、材>.3D₀，独立多路真曲率。缺厚盘。
+
+- 2026-12-13 01:39:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 [精确负腰已达正曲真极](results/R940-an-exact-positive-curvature-pole-and-more-than-15-27-units-of-return-area-on-the-same-moving-handle.md) 同一厚单孔环面负侧整极邻域，回片面积>15.27、球片∫K>4.016；938610访全过，双价.87、初D<8.655、材>.3D₀。仍余角口及长边。
+
+- 2026-12-13 01:47:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 [两真极同置](results/R940-two-genuine-polar-disks-on-the-same-exactly-isometric-thick-punctured-torus.md) 同一厚单孔环面折轴回片面积>21.98、∫K₊>6.865；539136全距比较、9216初径比较过，双价.87、初D<8.655、材>.3D₀。尚须补长边及角隙。

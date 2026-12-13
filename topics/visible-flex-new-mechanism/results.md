@@ -329,3 +329,11 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - R940 已证明 [保原弧全标的实接头](results/R940-an-unflattened-material-crossing-with-a-fixed-six-unit-compressing-loop.md) 交叉块.220×.0056共靶<.87 ppm，改直交测地线并闭成长6定材压缩圈，整单孔环面<1 ppm、双价.87、初径<8.655，两材签保。缺厚盘和真精化。
 
 - R940 已证明 [精确共g厚单孔环面](results/R940-an-exactly-isometric-thick-punctured-torus-with-a-closed-hyperbolic-return.md) 锚121/192改K为−.10，直交闭测地长2π，负K整圈正宽精确续回，初径<8.655，双材签>.3D₀，双价.87。余一真厚盘。
+
+- R940 已证明 [负腰整宽3.10精确延拓](results/R940-the-exact-hyperbolic-return-continues-through-a-full-width-of-3-10-with-reach-at-least-0-99.md) 共g恒K=−.10，面积>20.267，自身含边reach≥.99。原[精确单孔环面](results/R940-an-exactly-isometric-thick-punctured-torus-with-a-closed-hyperbolic-return.md) 材>.3D₀、双价.87。须裁接旧脚与补厚盘。
+
+- R940 已证明 [精确厚单孔环面加7.537面积](results/R940-more-than-7-537-units-of-exact-return-area-on-the-rolling-punctured-torus.md) 负腰整宽3.10自reach≥.99，7区对全旧足1257984项过，整片同g精确、双价.87、D₀<8.655、材>.3D₀，独立多路真曲率。缺厚盘。
+
+- R940 已证明 [精确负腰已达正曲真极](results/R940-an-exact-positive-curvature-pole-and-more-than-15-27-units-of-return-area-on-the-same-moving-handle.md) 同一厚单孔环面负侧整极邻域，回片面积>15.27、球片∫K>4.016；938610访全过，双价.87、初D<8.655、材>.3D₀。仍余角口及长边。
+
+- R940 已证明 [两真极同置](results/R940-two-genuine-polar-disks-on-the-same-exactly-isometric-thick-punctured-torus.md) 同一厚单孔环面折轴回片面积>21.98、∫K₊>6.865；539136全距比较、9216初径比较过，双价.87、初D<8.655、材>.3D₀。尚须补长边及角隙。
