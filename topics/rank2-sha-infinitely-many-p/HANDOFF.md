@@ -28,10 +28,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3046：The specified raw Heegner point generates the halfway orbit and its native first moment has full order over the quadratic base
-
-在同一密度 $1/64$ 集合，$X_1$ 的 $\theta^{1+(p-1)/2}$ 投影对数赋值为 $1/2+1/(p-1)$。指定原点在其野层生成整点格，原第一矩在 $K(\sqrt p)$ 的场群上限制后每层阶恰 $p^b$。[完整证明](results/R3046-the-specified-raw-heegner-point-generates-the-halfway-orbit-and-its-native-first-moment-has-full-order-over-the-quadratic-base.md)。
-
 ### R3047：The complete original angular derivative as a difference of two horizontal values of a rational Dirichlet logarithmic twist
 
 有限旧元素满足幂剩余条件时，完整第一边角矩模 $p^b$ 为有理 Dirichlet 对数扭的两个水平值之差的固定旧组合。[完整证明](results/R3047-the-complete-original-angular-derivative-as-a-difference-of-two-horizontal-values-of-a-rational-dirichlet-logarithmic-twist.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3049：The square of the full global Heegner orbit index equals the entire usual coefficient-primary order in every layer
 
 核对 Katz 的理想作用、对偶与扭转方向后，无限层真通常群对偶的特征理想为 $(h^2)$。每一层的整个系数主部阶恰等于指定全局 Heegner 轨道在实际整点格中指数的平方，含全部主化修正。[完整证明](results/R3049-the-square-of-the-full-global-heegner-orbit-index-equals-the-entire-usual-coefficient-primary-order-in-every-layer.md)。
+
+### R3050：One fixed Robert unit generates three two-variable cohomology components and exact cubic descent persists in nonabelian p-extensions
+
+同一平滑理想 $(91)$ 的 Robert 单位在两个三分角及联合集的半程角同时生成整双变量全局上同调，定位至 $\pi$ 为同构。有限非阿贝尔 $p$ 扩张上两三次扭通常 Selmer 仍零，原曲线到添 $\sqrt[3]p$ 的限制仍为同构。[完整证明](results/R3050-one-fixed-robert-unit-generates-three-two-variable-cohomology-components-and-exact-cubic-descent-persists-in-nonabelian-p-extensions.md)。
