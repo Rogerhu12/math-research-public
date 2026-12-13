@@ -403,3 +403,5 @@
 - [六鞍接头装入完整双返盘，任意有限真实卵站的竖线与端架全时字面精确](results/R940-a-fixed-metric-saddle-belt-has-all-prescribed-oval-generators-inside-two-complete-thick-disks.md)。中央高.60环的同一真g可令负K覆盖>1−η；两个完整盘同一材料面积形式，D₀<3.130，管>.318，末材>.314D₀兼去标正。外盘余环还需全谱。
 
 - R940 已证明 [反向配准双混合矩](results/R940-reciprocal-material-displacement-separates-the-two-mixed-peak-moments-on-a-sphere.md) 球面正底排除三线逼近、镜上冲突后，必有公共线两号有向原像各自凸包含零。任一号在开半圆即可解此碰撞。
+
+- R940 已证明 [任意分叉下降](results/R940-smoothing-the-material-test-allows-arbitrary-branching-of-spatial-peak-lines.md) 双峰邻域上峰对齐，极限图对称微分≥l且迹离2l，镜上两号各一且异线，则严余量正底不可能。免C¹极限与线数限制。
