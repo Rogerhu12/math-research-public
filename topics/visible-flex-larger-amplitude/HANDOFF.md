@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: b1ec560f98aac41e4af60d619d2b5ec728eadf99
+Latest README comparison: d5ada984a2b38547e7117030154e911acc63d26c
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/57543c4586e59faec6a2c41ddd4c1432cedc246e/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -31,3 +31,5 @@ Latest README comparison: b1ec560f98aac41e4af60d619d2b5ec728eadf99
 [R3022](results/R3022-ten-accurate-positions-with-a-continuum-of-thick-motions.md) R2698 同一初面已将十个指定精确姿态和 R2994 达标短弧接入整段 reach>.3307 的运动。全时误差有理档 <183 ppb，十六次至有理的同伦 <517 ppb。
 
 [R3026](results/R3026-tangential-transport-for-the-fifth-strict-drop.md) R2698 初面在十六次档 (>125.77 ppb) 后，有理插值加切向运动把全程真峰降至 <113.2 ppb。十姿及达标短弧版保留全时厚度。须实现流及进一步联合加密。
+
+[R2641](results/R2641-a-longer-thick-arc-at-solver-tolerance-on-the-fixed-r2698-sphere.md) R2698 同一初面上，四次改正的整球达标区间已扩至 [.696991765,.703133238]，全段 reach>.3307，对侧腰标严格靠近。
