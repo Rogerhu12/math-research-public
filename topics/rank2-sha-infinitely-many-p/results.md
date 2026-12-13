@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3309（One common integral scalar for the actual prime-conductor second symbols and the squared Weil pairings at all identity Frobenius primes）**。在所有 Frobenius 为恒等的单素数导子及全部深度，真实二阶整数模符号等于一个只依赖 $p$ 的整标量乘两条约化 Kummer 平移之 Weil 配对离散对数的平方。借同一更高精度正则导子比较不同非正则层的单位常数，标量赋值为整个通常主部长度。尚须排除该标量在几乎所有 $p$ 上为零。[完整证明](results/R3309-one-common-integral-scalar-for-the-actual-prime-conductor-second-symbols-and-the-squared-weil-pairings-at-all-identity-frobenius-primes.md)。
+
 - **R3308（A uniform two-point denominator gcd bound on the original CM curve from the independently checked four-term height inequality）**。以所引四坐标 sharp higher abc 为输入，在原曲线上得随底域变化的两点分母最大公因子上界；固定有限秩群中例外由有限多个点及椭圆子群平移覆盖。[完整证明](results/R3308-a-uniform-two-point-denominator-gcd-bound-on-the-original-cm-curve-from-the-independently-checked-four-term-height-inequality.md)。
 
 - **R3307（The density of zero reductions of the original graph vertices detects the entire usual primary and the exact central multiplicity）**。对一个真正图顶点在指定分裂 Frobenius 开集上的零约化求密度。某一固定子开集的零约化密度为 O(p⁻ᵇ) 当且仅当原整个通常主部有限。[完整证明](results/R3307-the-density-of-zero-reductions-of-the-original-graph-vertices-detects-the-entire-usual-primary-and-the-exact-central-multiplicity.md)。

@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：6491ef3b802d5cf92ad457887d508a2300fe9029
+最近读过的提交：2d6bd95326e62dfe60593091fbf28258e78511da
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,14 +30,6 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 
 ## 新增数学结论
 
-### R3302：The exact congruence depth of every signed old CM vector with the entire genuinely new lattice at arbitrary inert marks
-
-任意有限惰标记和有号真新整格到原旧向量的逐系数同余深度恰为最小 $v_p(q+1)$（普通非例外处）。通用权一 CM 及积分 Eisenstein 乘积同时给唯一分支上每个野角色的普通投影单位与扭中心非零。[完整证明](results/R3302-the-exact-congruence-depth-of-every-signed-old-cm-vector-with-the-entire-genuinely-new-lattice-at-arbitrary-inert-marks.md)。
-
-### R3303：The exact distribution of the missing digits of one original graph point at a fixed split prime through the entire wild tower
-
-固定同一分裂辅助素数贯穿野塔，给原图顶点的丢位数与 Frobenius 坐标的联合分布；所选开集内几乎处处丢位数有限而不依赖深度。[完整证明](results/R3303-the-exact-distribution-of-the-missing-digits-of-one-original-graph-point-at-a-fixed-split-prime-through-the-entire-wild-tower.md)。
-
 ### R3304：Torsion translates couple the two actual halving obstructions to any prescribed depth of the linear CM Frobenius
 
 扭点平移可把两条真实二除障碍同任意深的线性 CM Frobenius 首个未定数位相联，在指定射线上仍有对数量级的本原定位素数。[完整证明](results/R3304-torsion-translates-couple-the-two-actual-halving-obstructions-to-any-prescribed-depth-of-the-linear-cm-frobenius.md)。
@@ -57,3 +49,7 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 ### R3308：A uniform two-point denominator gcd bound on the original CM curve from the independently checked four-term height inequality
 
 以所引四坐标 sharp higher abc 为输入，在原曲线上得随底域变化的两点分母最大公因子上界；固定有限秩群中例外由有限多个点及椭圆子群平移覆盖。[完整证明](results/R3308-a-uniform-two-point-denominator-gcd-bound-on-the-original-cm-curve-from-the-independently-checked-four-term-height-inequality.md)。
+
+### R3309：One common integral scalar for the actual prime-conductor second symbols and the squared Weil pairings at all identity Frobenius primes
+
+在所有 Frobenius 为恒等的单素数导子及全部深度，真实二阶整数模符号等于一个只依赖 $p$ 的整标量乘两条约化 Kummer 平移之 Weil 配对离散对数的平方。借同一更高精度正则导子比较不同非正则层的单位常数，标量赋值为整个通常主部长度。尚须排除该标量在几乎所有 $p$ 上为零。[完整证明](results/R3309-one-common-integral-scalar-for-the-actual-prime-conductor-second-symbols-and-the-squared-weil-pairings-at-all-identity-frobenius-primes.md)。
