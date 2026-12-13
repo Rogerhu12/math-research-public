@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2938：Equal-discriminant inert Selmer fields with identical local algebras beyond the square degree and exact separation density
-
-全紧 Selmer 行产生同判别式惯性根域族，一层含至少常数乘 $n^{1+\operatorname{corank}\Sha[p^\infty]}$ 个度 $n=p^2$ 域，至 $cn^2\log n$ 的相对素理想局部代数相同。顶层兄弟区分密度精确为 $2/n^2$。[完整证明](results/R2938-equal-discriminant-inert-selmer-fields-with-identical-local-algebras-beyond-the-square-degree-and-exact-separation-density.md)。
-
 ### R2939：One characteristic-zero lift of all tame first readings and a single conjugate prime ideal clearing its CM denominators
 
 一个整 Fourier 系数的平方水平特征零新形式同时提升全部允许角阶的一导，局部 Fricke 正号。固定水平 CM 旧测试的取值只须清一个共轭素理想的分母。[完整证明](results/R2939-one-characteristic-zero-lift-of-all-tame-first-readings-and-a-single-conjugate-prime-ideal-clearing-its-cm-denominators.md)。
+
+### R2940：The old projection of the mixed edge lift recovers the original first moment at a fixed place, and a square-root lower bound for genuine new-space annihilators
+
+真混合边提升在一个固定处的旧投影恢复原首矩；别处分离纯新空间的 Hecke 消去子需要至少平方根量级的指标。[完整证明](results/R2940-the-old-projection-of-the-mixed-edge-lift-recovers-the-original-first-moment-at-a-fixed-place-and-a-square-root-lower-bound-for-genuine-new-space-annihilators.md)。
