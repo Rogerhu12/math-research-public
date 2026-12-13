@@ -347,3 +347,5 @@
 - 三极柄[同一经圈与扫球宽舌](results/R940-the-closed-convex-meridian-clears-the-entire-sweeping-tongue-of-the-three-pole-handle.md)整时全材两号过，初态对原圈和宽舌内心径<6.54291652。
 
 - R940 已证明 [非对称脊径包](results/R940-asymmetric-room-at-the-core-and-a-longer-short-arc-test-for-the-rounded-tube.md) 允许负.034、正.015，若带及边曲率<1.854则芯管≥.533、初芯径<2.115。续变宽实带。
+
+- 已证明 [四动壁同靶负曲](results/R940-full-mixed-curvature-windows-on-both-complete-moving-walls-of-a-single-thick-closed-sphere.md) K=−.037，任有限站独立实取混合二型严格全窗，低弯渐近扫±84°。守全弦、管、双宏、三积分，余四盘。
