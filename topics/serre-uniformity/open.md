@@ -1,76 +1,8 @@
 # 尚未完成的 Serre 一致性问题
 
-[**R2119-all-frobenius-classes-at-a-vanishing-normalized-quadratic-value**](results/R2119-all-frobenius-classes-at-a-vanishing-normalized-quadratic-value.md) 已证明。归一化 L(1,λ) 趋零时，含该二次域的任意有界次多项式判别式 Galois 扩张，在每个固定正幂窗的 Frobenius 倒数质量恰按负陪集均匀分布。无高维 Artin 全纯假设
+[**R2119-superpolynomial-separation-of-every-other-actual-field-at-small-normalized-residue**](results/R2119-superpolynomial-separation-of-every-other-actual-field-at-small-normalized-residue.md) 已证明。归一化二次 L 值趋零且最小负层积是导子 D 的固定正幂以上时，所有异号实际域判别式都超任意 D 幂，含有界系数。非立方时 T 也超任意幂，后者仅需限制 M 上的负层积
 
-极小归一化留数的分支可处理任意有限探针，其余留数仍可能有一般素数偏差 用于真实曲线的三次分割、二挠和首脱层，同时比较其他实际旋转域
-
-[**R2119-a-fourth-power-for-the-ternary-radical-alone-at-a-small-normalized-quadratic-residue**](results/R2119-a-fourth-power-for-the-ternary-radical-alone-at-a-small-normalized-quadratic-residue.md) 已证明。非立方 j，任意实际符号乘积在 M 上非平凡，log D=O(log W) 且归一化 L 值趋零或 (1−β)log D→0 时，T 单独超过 W^(4+b)。任意大 D 给显式 A log A 损失
-
-归一化 L 值不小时仍需控制与实际三循环素数同时出现的短负素数 追查同一旋转域分裂比例与三循环核的联合限制，比较四分之一次幂以上的其他证据
-
-[**R2119-a-linear-logarithmic-profile-at-all-but-boundedly-many-dyadic-scales**](results/R2119-a-linear-logarithmic-profile-at-all-but-boundedly-many-dyadic-scales.md) 已证明。实际增强乘积指数 θ≥1/4+ξ 时，除有界个二倍尺度外，归一化 log|L| 在任意固定圆盘上接近 b(−Re z)₊，零点沿虚轴密度 b/(2π)，2θ−1/2+cξ≤b≤1/4。上端还可改成因子差分阈值
-
-该分布仍符合整体解析增长上界，尚须从真实旋转域找独立约束 比较不同尺度的斜率及强制字符大和，另处理近平面实零点下的三次探针
-
-[**R2119-the-odd-period-obstruction-is-a-ramified-quadratic-central-symbol**](results/R2119-the-odd-period-obstruction-is-a-ramified-quadratic-central-symbol.md) 已证明。权 p−1 奇周期上的唯一互补括号障碍恰为导子 p 二次扭中央符号经 T_p 逆变换。显式公式 𝒟(λ)=2(−1)^(h−1)L(T_p P) 在整个模 p 格成立
-
-分歧 Shimura 系数和奇周期有相同的中央扭来源，但归一化和局部重数可能不同 比较二者的格和 Hecke 重数，寻找对惰性一阶核的新限制
-
-[**R2119-many-nonreal-zeros-at-every-scale-above-the-enhanced-quarter-power**](results/R2119-many-nonreal-zeros-at-every-scale-above-the-enhanced-quarter-power.md) 已证明。实际增强乘积 P≥D^(1/4+ξ) 迫每个 C/log D≤r≤1/8 上至少 cr log D 个计重非实零点，ar≤|Imρ|≤r 且 1−Reρ<η|Imρ|，η 任意固定。也排除距离 1 为 o(1/log D) 的实零点
-
-尚无逐个判别式的零点密度上界能排除所有尺度的线性下界 研究固定小高度的零点分布与 Burgess 短和，比较能否从零点推出实际域的额外约束
-
-[**R2119-a-second-dyadic-test-from-four-blocks-of-p-lines**](results/R2119-a-second-dyadic-test-from-four-blocks-of-p-lines.md) 已证明。p≡7 mod 8 在 2 可扭好超奇异且 p 在导子二非高斯块时，若无相应严格类，两个相邻半块的模四坐标须等于给定 CM 迹，所有角色共用一次交换。用同一惰性元的平方区分列
-
-未排除 CM 标定值与实际模四标记在全部无严格类角色上相等 将两列改写为特征二超奇异标记上的可分离函数，追查剩余的角标记
-
-[**R2119-testing-the-whole-plus-space-gives-exactly-the-ramified-shimura-obstruction**](results/R2119-testing-the-whole-plus-space-gives-exactly-the-ramified-shimura-obstruction.md) 已证明。全部权 p−1/2 的 tame plus 测试精确等价于权 p/2 的分歧 Shimura 测试。证明两权均可提升、U_p 互换，额外整权导数分量的留数和自动消失
-
-扩大到同层同支持的全部互补权形式没有新条件 需改用带额外结构的迹或求分歧 Shimura 像在各局部 Hecke 环上的大小
-
-[**R2119-a-small-normalized-quadratic-residue-supplies-split-primes-immediately-past-the-square-root**](results/R2119-a-small-normalized-quadratic-residue-supplies-split-primes-immediately-past-the-square-root.md) 已证明。任意负基本判别式，L(1,χ) 相对截断欧拉积足够小时，√D·D^ε 至 D 的每个二倍区间有满指数分裂素数。实际增强乘积超过 D^(1/4+δ) 则比值有正下界，L(1,χ)≫1/log D
-
-常规大小留数仍允许 √D 以上的短分裂空隙，需排除早段极限测度来处理 用有界归一化留数分析素数测度极限及其 Mellin 变换零点，寻求无条件四分之一次幂
-
-[**R2119-a-dyadic-obstruction-from-sums-over-half-the-lines**](results/R2119-a-dyadic-obstruction-from-sums-over-half-the-lines.md) 已证明。p≡7 mod 8，二次扭后在 2 好超奇异，p 处非高斯且 Frobenius 在二挠标量，则 H(⁴√−p) 模二上素理想的类群二秩至少 2h/3−h/ord(𝔭₂)。用两半线集，不需模四 CM 接触
-
-p 处另一类点的二挠上 Frobenius 非标量，半和的两个局部坐标可能都与 CM 迹成比例 在 Q(√−p) 上用四分之一线集区分两种坐标并与指定 CM 轨道比较
-
-[**R2119-a-ramified-shimura-coefficient-obstruction-for-the-inert-first-lift-kernel**](results/R2119-a-ramified-shimura-coefficient-obstruction-for-the-inert-first-lift-kernel.md) 已证明。惰性一阶核与判别式 p* 的 Shimura 像在超奇异自对偶配对下正交。每个剩余系统维数至多对应 Shimura 核维数，存在该系统的非零正空间本征向量满足 b_p=0
-
-尚未排除该模 p 半整权本征向量的分歧系数为零 把分歧 Shimura 核与互补权 Rankin 括号的正交条件合并
-
-[**R2119-common-ramification-needed-to-lower-the-real-quadratic-conductor**](results/R2119-common-ramification-needed-to-lower-the-real-quadratic-conductor.md) 已证明。双实际域的乘积导子 D 与共同分歧 M 满足 log_U D+C log M loglog U/log² U≥8√e−o(1)。允许短负素数在指数 a 以下完全任意，Vinogradov 指数只损 O(a)。
-
-共同分歧可以远大于 exp(log² U/loglog U)，且单一实际域没有非平凡偶符号 用两系数行列式条件研究不依赖共同分歧的实二次导子下界
-
-[**R2119-full-scalar-depth-and-counting-small-ordinary-frobenius-fields**](results/R2119-full-scalar-depth-and-counting-small-ordinary-frobenius-fields.md) 已证明。任意多域与任意大判别式，普通模型真迹 a 和判别式分解 −Db² 在外陪集与非惰性旋转处分担完整层数。全部 D≤Z 且所收层积≥U 的素数计数≪3^ω(P) X√Z/U。
-
-单个 p 在短素数区间仍可能所有普通 Frobenius 域都让 p 惰，且原商号全正 把完整标量深度与增长次角特征估计合用，缩小低判别式普通约化的剩余支撑
-
-[**R2119-split-trace-zero-sparsity-beyond-every-fixed-power-of-the-attained-level**](results/R2119-split-trace-zero-sparsity-beyond-every-fixed-power-of-the-attained-level.md) 已证明。单个或同域多层 N 在 log D≤(2a−ε) log X log N/loglog N 时，X^a 至 X^b 的分裂真零迹素数倒数和节省对数幂。判别式可超过任意固定幂。
-
-同域分裂零迹已在超多项式判别式范围稀疏，仍需识别迫使它们出现的全局输入 把增长次乘法估计用于两个判别式的大公因子，比较实际商号乘积与异常素数
-
-[**R2119-ordinary-primes-with-a-prescribed-moving-frobenius-field**](results/R2119-ordinary-primes-with-a-prescribed-moving-frobenius-field.md) 已证明。实际 Cartan 层增长且判别式为多项式时，普通素数具有任一指定不同 Frobenius 域的倒数质量趋零，层≥Y^δ 时有幂节省，可同时排除小判别式域。含潜在好与 K 惰支。
-
-尚无普通 Frobenius 域必须频繁很小的反向估计，单个大分歧素数仍可负担整个导子 在短区间同时限制普通域的类群和分歧支撑，尝试用指定实际 CM 约化与单个大素数形成矛盾
-
-[**R2119-the-least-degree-of-a-cm-contact-in-a-deep-dyadic-marked-disc**](results/R2119-the-least-degree-of-a-cm-contact-in-a-deep-dyadic-marked-disc.md) 已证明。二进深三倍数且有效稳定子平凡的盘中，模四接触的最低 CM 次数由一个二元格与二进同余刻画，几乎所有标记需 p^(1/2+o(1)) 次，定次数不足
-
-已知低度 CM 接触的精确障碍，需从高次数轨道中保留单个标记的信息，或改用半轨除子 考察 p≡7 mod 8 时非分裂标记给出的两半线集及在 J₀(p) 上的局部 Kummer 类
-
-[**R2119-vanishing-of-all-the-ramified-coefficients-of-a-first-lift-zagier-representative**](results/R2119-vanishing-of-all-the-ramified-coefficients-of-a-first-lift-zagier-representative.md) 已证明。惰性一阶核可取二阶多项式代表，使全部 p 倍判别式的 CM 迹模 p² 也为零，对应 Zagier 形式模 p 在全部超奇异点消失
-
-惰性与分歧处的同一代表均已消失，仍需控制其主部或推回原 f 为零 对除以 H 后的弱形式计算所有互补权的主部阻碍，追查 Shimura 提升的平方系数
-
-[**R2119-two-determinant-tests-remove-the-common-ramification-of-two-actual-signs**](results/R2119-two-determinant-tests-remove-the-common-ramification-of-two-actual-signs.md) 已证明。任意两个不同实际域，两层积较小者 U 满足 U⁴≪(r₁r₂D₁₂)^(1+ε)，只付符号乘积导子，双 3 mod 4 还可取最小公倍数。亦适用于扩大选择后的最小负积。双 1 mod 4 异域已由 R1927 排除。
-
-共同分歧不再影响该双系数界，但尚可只有一个大实际系数 从单系数与实际低阶投影中寻找同样可抵消任意共同分歧的迹条件
-
-[**R2119-an-eight-root-e-conductor-gap-for-any-two-large-actual-fields**](results/R2119-an-eight-root-e-conductor-gap-for-any-two-large-actual-fields.md) 已证明。任意立方类及分母，两实际域较小层积 U 迫 V≫U^(8√e−ε)。秩 r≥2 改乘 2−2^(2−r)，且所有偶字符有最小负权导子界，秩可增长。
-
-已压缩多个大域共存与相互判别式抵消的可能性。无第二实际域时尚需用同一系数或几何输入产生另一种限制。 检验旋转稀疏性与三挠投影合用能否控制一个大实际域，继续处理二进深盘
+仍可能只有一个实际商域，且实际高度、三次分歧和分母都无界 对二挠、首脱层和负陪集行列式条件继续去掉多项式判别式代价
 
 ## 1. 对全部实际曲线给出全局排除
 
@@ -225,3 +157,5 @@ B2 已有[判别式下界](results/R2119-a-uniform-four-cycle-prime-and-discrimi
 [此前逐条记录和开放项索引](open-before-the-eisenstein-sign-is-forced-with-polynomial-separation-fro-20261212.md)。
 
 [此前逐条记录和开放项索引](open-before-an-eight-root-e-conductor-gap-for-any-two-large-actual-field-20261212.md)。
+
+[此前逐条记录和开放项索引](open-before-superpolynomial-separation-of-every-other-actual-field-at-sm-20261213.md)。
