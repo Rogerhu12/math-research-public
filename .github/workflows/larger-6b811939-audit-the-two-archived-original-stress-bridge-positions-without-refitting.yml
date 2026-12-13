@@ -1146,7 +1146,7 @@ jobs:
                   Tmix=arch['T'].copy();saved=arch['states'].copy()
               assert len(saved)==4
               global new_grid
-              orig_grid=new_grid;records=[]
+              peak=-1.;orig_grid=new_grid;records=[]
               for shift in (.317,.863):
                   x,y,qa=orig_grid(*cfg,7,shift);us=np.unique(np.r_[knots(32),(np.arange(27)+shift)/27,u0])
                   peaks=np.zeros((len(us),len(saved)))
