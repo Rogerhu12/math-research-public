@@ -351,3 +351,5 @@
 - R940 已证明 [双刚帽真扭盒](results/R940-a-rounded-twisted-box-with-true-initial-diameter-and-two-sided-tube.md) r从−.19至.185，C¹,¹全管≥1.01，D初<9.79910，去标>.00824。续严验十二标与C²等距侧壁。
 
 - R940 已证明 [十二刚帽标](results/R940-twelve-rigid-end-marks-beat-all-reflections-on-a-twisted-shell.md) −.19至.185，形和点各容.002，D初<9.80310，材>.3054D、像>.004。续等距连接和光滑法管。
+
+- R940 已证明 [真平座连刚帽](results/R940-smooth-rotating-end-caps-with-connected-flat-entrances-and-full-reach.md) 扭盒磨光成C∞球，双刚帽直达平座，D初<9.80310、全管≥1、材>.3054D、像>.004。侧壁待等距。
