@@ -8,6 +8,10 @@
 
 ## 固定曲线的剩余问题
 
+R3221 [有理二项式](notes/2026-12-13-one-irreducible-family-of-rational-binomials-reads-the-native-contacts-simultaneously-at-all-ordinary-primes.md)在同一权读出每个 $p-1\mid k$ 的大分裂素数处的原接触。须无穷多处使 $Z_k$ 不是局部 $p^{4v_p(k)+3}$ 次幂，允许 $k$ 变化。R3213–17 整权原尺度根均在半径四十五外，固定代数曲线只中有限个整权标记点。R3209 任意整矩修正不能把逆改成整函数。
+
+R3416–36 非挠平移首核的联合射影高度在 $R\le p^{1/4-\varepsilon}$ 内对密度一同时渐近可加，仍缺原二阶非零。R3607–31 真源有单位横向，辅助塔可精确保存完整层并压低平均复对数，尚须排原迹相消。R3162–78 整范数可经一次与整个可解闭包不交的无限基变换在指定塔上全层实现，有限见证次数须吸收 $p^{e-1}$，须排除降回原域的损失。
+
 R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026-12-13-a-single-rational-physical-theta-inverse-whose-denominator-primes-are-exactly-all-primes-of-finite-usual-primary-outside-a-fixed-set.md)，以范数一群的整值插值在普通处取二阶逆，在惯性处取一阶逆。除固定旧素，它的分母素支撑恰为 $E_{225}$ 整个通常主部有限的素数集。待证该支撑无限。
 
 设 $t_p$ 是两型原角导数的赋值，$r_p=p-\chi_{-3}(p)$，$m=\lfloor H/r_p\rfloor$。普通处记 $b_{H,p}=\max(\{0\}\cup\{j+v_p(j):1\le j\le m\})$，惯性处记 $b_{H,p}=m+v_p(m!)$。物理坐标前 $H$ 项的旧素外最小公分母为 $D_H=\prod p^{(b_{H,p}-t_p)_+}$。足够证明 $\log D_H/H$ 无界，或其极限不属于相应权重对数的任何有限子和。复 Gevrey 阶恰为一半，故不能直接套用收敛芽的代数化判据。
