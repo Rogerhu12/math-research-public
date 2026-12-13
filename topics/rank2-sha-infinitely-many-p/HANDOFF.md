@@ -38,10 +38,6 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 
 ## 新增数学结论
 
-### R3272：Twice the study precision is exactly enough for a single split Kolyvagin derivative to return the full original point in both inertia groups
-
-单枚分裂 Kolyvagin 导数用两倍研究精度在两个惯性群中恢复全部原点，阈值精确。[完整证明](results/R3272-twice-the-study-precision-is-exactly-enough-for-a-single-split-kolyvagin-derivative-to-return-the-full-original-point-in-both-inertia-groups.md)。
-
 ### R3273：A fixed inert prime and the relative density of minimal rank-zero central values in the entire split raising progression
 
 先固定任一合格惰素 $r$，在整个原分裂升层条件内，真双正秩零中心达到完整最小值的 $q$ 有相对密度至少 $(1-1/p)^2(1-2/p)(1-2/(p-1))$（$a>\mu_E$）。两个有向迹独立，其余提升障碍为固定矩阵加均匀交替矩阵。[完整证明](results/R3273-a-fixed-inert-prime-and-the-relative-density-of-minimal-rank-zero-central-values-in-the-entire-split-raising-progression.md)。
@@ -53,3 +49,7 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 ### R3275：One inert rational prime preserves the entire residual wild orbit of each original Heegner row at all deep levels
 
 一枚有理惰素数可在所有充分深层保全指定原 Heegner 行的完整剩余野轨道。[完整证明](results/R3275-one-inert-rational-prime-preserves-the-entire-residual-wild-orbit-of-each-original-heegner-row-at-all-deep-levels.md)。
+
+### R3276：The exact two-row Cassels–Tate determinant for the original split derivative and the cancellation of every strict rational test
+
+原分裂导数的 Cassels–Tate 两行行列式可逐项写出，所有严格有理检验在其中相消。[完整证明](results/R3276-the-exact-two-row-cassels-tate-determinant-for-the-original-split-derivative-and-the-cancellation-of-every-strict-rational-test.md)。

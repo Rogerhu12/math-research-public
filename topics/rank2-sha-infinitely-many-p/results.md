@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3276（The exact two-row Cassels–Tate determinant for the original split derivative and the cancellation of every strict rational test）**。原分裂导数的 Cassels–Tate 两行行列式可逐项写出，所有严格有理检验在其中相消。[完整证明](results/R3276-the-exact-two-row-cassels-tate-determinant-for-the-original-split-derivative-and-the-cancellation-of-every-strict-rational-test.md)。
+
 - **R3275（One inert rational prime preserves the entire residual wild orbit of each original Heegner row at all deep levels）**。一枚有理惰素数可在所有充分深层保全指定原 Heegner 行的完整剩余野轨道。[完整证明](results/R3275-one-inert-rational-prime-preserves-the-entire-residual-wild-orbit-of-each-original-heegner-row-at-all-deep-levels.md)。
 
 - **R3274（Positive traces with moving Fricke marks, a unit in the actual original residual projection, and two separate weights after all fixed moments have stabilized）**。移动 Fricke 标记的正整迹有显式分母控制。忘掉两个标记时原剩余投影可为单位，固定全部有限 Hecke 矩后仍可有真权值的深浅分离。[完整证明](results/R3274-positive-traces-with-moving-fricke-marks-a-unit-in-the-actual-original-residual-projection-and-two-separate-weights-after-all-fixed-moments-have-stabilized.md)。
