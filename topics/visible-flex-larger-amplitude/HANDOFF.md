@@ -4,11 +4,11 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: dca450ae826ee0630173d14d19a5c93555604f15
+Latest README comparison: cc90bbe4157c61a29ec55842e66c04ca3632e9a7
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/e5fe157ee4ab0d39cd6bbcbbc3712e00c24f1e88/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
-正在压低全材料全时间的真实峰值，目标 .01 ppb。各序列保持自己的同一初面、度量、材料标号和时域。R2151 原球五帧网格 R2163，R3116 的 393 钟整程 <2.01889939 ppb。B 初面 R3227 第六次整程真峰下降。R3275 收紧至 1.20<E<1.348765 ppb，除 9、13 段外均 <.84。R3234 七档均保十三姿，其中十一姿达标。R2698 另一初面 R3181 保二十二姿，R3177 在中央闭弧加密达标，R3218 整程 <20.18 ppb，核查 R3143 动态位移与新接缝。R3002 四姿、R3018 及 R3127 五姿的度量互异，不混计。详见缺口清单。
+正在压低全材料全时间的真实峰值，目标 .01 ppb。各序列保持自己的同一初面、度量、材料标号和时域。R2151 原球五帧网格 R2163，R3116 的 393 钟整程 <2.01889939 ppb。B 初面 R3227 第六次整程真峰下降。R3275 收紧至 1.20<E<1.348765 ppb，除 9、13 段外均 <.84。R3246 给末两档加 5/8，十四姿中十二姿达标，末档 <1.424。R2698 另一初面保二十二姿，R3177、R3185 两条完整闭弧达标，R3218 整程 <20.18 ppb。R3002 四姿、R3018 及 R3127 五姿的度量互异，不混计。详见缺口清单。
 
 [R3222](results/R3222-intrinsic-flatness-at-an-attached-bend.md) 在解析片内，光滑极限主动线的第一弯点只能在退化临界零曲率点。负曲率有理三角片只需有限阶。
 
@@ -47,3 +47,5 @@ Latest README comparison: dca450ae826ee0630173d14d19a5c93555604f15
 [R3185](results/R3185-full-accuracy-through-the-next-waist-position.md) R2698 的 [.735,.73546875+2⁻⁵¹] 全域达标，新增部分 <.009904 ppb，二十二姿、三档与另一个达标区间都保留。
 
 [R3246](results/R3246-twelve-accurate-poses-on-the-last-two-b-refinements.md) 将 5/8 加入 B 末两档，十四姿中十二姿及邻域达标，保六次全时真降与厚度，末级 1.20<M<1.424 ppb。
+
+[六段时间系数](notes/2026-12-13-time-interpolation-on-six-physical-pieces.md) 第 13 段用 119 个实际位移场和 72 阶时间插值，两张持出网 <.64306 ppb，待整段验证。
