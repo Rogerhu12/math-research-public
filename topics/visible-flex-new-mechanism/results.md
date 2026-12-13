@@ -387,3 +387,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - R940 已证明 [真偏管含原弧](results/R940-a-variable-axis-return-through-an-entire-old-arc-with-all-mixed-rolling-tests.md) ±.005整圈同法含旧弧，旧全脚双价≥1.74，93叶。整圈/原弧分别宽.0098/.0063共靶<.96 ppm，交点双固标>27000 ppm，须移切或改形。
 
 - R940 已证明 [保原弧全标的实接头](results/R940-an-unflattened-material-crossing-with-a-fixed-six-unit-compressing-loop.md) 交叉块.220×.0056共靶<.87 ppm，改直交测地线并闭成长6定材压缩圈，整单孔环面<1 ppm、双价.87、初径<8.655，两材签保。缺厚盘和真精化。
+
+- R940 已证明 [精确共g厚单孔环面](results/R940-an-exactly-isometric-thick-punctured-torus-with-a-closed-hyperbolic-return.md) 锚121/192改K为−.10，直交闭测地长2π，负K整圈正宽精确续回，初径<8.655，双材签>.3D₀，双价.87。余一真厚盘。

@@ -384,3 +384,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-12 22:26:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[17姿六层动靶](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#seventeen-real-positions-with-a-sixth-field-and-a-free-comparison-form) 真实中面和八代表同动，抽样46.5345–46.6790 ppm、焦.999597。须补角结和时隙。 更新物理盘流程用五层输入、六层实解。
 
 - 2026-12-13 00:59:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 [保原弧全标的实接头](results/R940-an-unflattened-material-crossing-with-a-fixed-six-unit-compressing-loop.md) 交叉块.220×.0056共靶<.87 ppm，改直交测地线并闭成长6定材压缩圈，整单孔环面<1 ppm、双价.87、初径<8.655，两材签保。缺厚盘和真精化。
+
+- 2026-12-13 01:19:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 [精确共g厚单孔环面](results/R940-an-exactly-isometric-thick-punctured-torus-with-a-closed-hyperbolic-return.md) 锚121/192改K为−.10，直交闭测地长2π，负K整圈正宽精确续回，初径<8.655，双材签>.3D₀，双价.87。余一真厚盘。
