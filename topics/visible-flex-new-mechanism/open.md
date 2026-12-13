@@ -33,6 +33,8 @@
 
 ## C exact jet extension
 
+[变动背景的极端复带余项](results/R940-polar-expansions-uniform-on-the-closed-critical-strip-for-varying-metrics-and-codazzi-stresses.md)。在退化复角 W 上用 Cauchy 核作 Laurent 减项，真实齐次系数可提到闭临界带；正则应力余 r^{27/4}、奇应力余 r^{−1/3}。 续外环观测与四行逆。
+
 [非线性全极盘与两项极心返回](results/R940-the-full-nonlinear-Airy-disk-with-a-translated-material-perturbation-on-the-closed-critical-strip.md)。原极盘仅添一待消外环源；h=0 对任边输入完全保原响应。闭复带真材扰返回两常值，清零等价于整盘含极心共 g，极边最高模增益仍小。 续攻实相位四行局部逆。
 
 [闭复带全宽实非线性极端方程](results/R940-a-nonlinear-polar-equation-uniform-to-the-critical-complex-angle-with-the-value-at-the-pole-fixed.md)。固定极二型，近心复角至临界带，退化 Beltrami 可拉回平面 Cauchy。外环及两标量输出在闭带光滑，相导成本恰为静态材角导。 续接原极外环与余核。
