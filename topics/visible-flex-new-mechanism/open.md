@@ -31,6 +31,8 @@
 
 ## C exact jet extension
 
+[同一厚母的二四双共振](results/R940-two-independent-resonances-of-a-single-thick-rotational-reference-and-a-nonzero-quadratic-coupling.md)。$D<2.01$，管≥.231，$\gamma/\pi=\sqrt{2/75}$，两移相隙，两独立调节，$I_4>849$；沿二频共振侧第四项二阶系数可任意大正负。 厚母和标量成立，幅度有限的双模射击另做。
+
 [正腰双正域完整射击与 C² 闭插值](notes/R940-shooting-through-a-positive-waist-and-a-whole-negative-belt-with-a-moving-angular-grid.md)。负带内见证约 $5.458\%D$，大于腰径差 $3.154\%D$，固定输入采样 Gram 误 $1.82\cdot10^{-6}\to2.19\cdot10^{-7}\to4.04\cdot10^{-8}$。 柱投影层所用水平支持比采样约 .63559，局率半径比 .11766，未验整域。
 
 [正腰、双负带的新旋转母球](results/R940-a-positive-waist-between-two-analytic-saddle-belts-with-a-large-favorable-second-order-coefficient.md)。$\gamma/\pi=7\sqrt5/100$，光学及几何两隙，二频唯一共振，$D<2.13$、管 $>.218$；第四项二阶系数 $>.73$。 负段和两正口解析，三次变换调 Schwarzian，正侧有限碰模同校。继续双正域射击。
