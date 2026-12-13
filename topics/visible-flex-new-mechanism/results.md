@@ -343,3 +343,5 @@
 - R940 已证明 [鞍腰真光程斜率](results/R940-a-nonzero-optical-derivative-on-the-actual-alternating-height-spheres.md) 实解混合腰射击的双程光学变分=2eC+o(e)，−.084678<C<−.084677，可用光程代腰幅。续消强迫及验证全相位。
 
 - R940 已证明 [无限平圆缝仍排固定材料角带宽](results/R940-an-infinitely-flat-round-port-still-cannot-change-axis-at-any-fixed-material-angular-bandwidth.md)。高度最高模的二倍频自乘给标量微分不等式，C¹,¹ 真解有界角阶时全圈锁轴，任K号与无限阶出生均容许。
+
+- R940 已证明 [鞍腰改极与免三阶](results/R940-preparing-the-true-saddle-waist-and-removing-the-waist-variable-by-the-optical-row.md) 保负光长，动带可解析，正带双枝和分数极点并立。固定光程消腰幅时新增强迫趋零。续四行极应力。
