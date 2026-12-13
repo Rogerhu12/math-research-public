@@ -458,3 +458,5 @@
 - R940 已证明 [极点任阶显现](results/R940-every-vanishing-order-of-a-regular-polar-stress-has-an-explicit-high-frequency-column.md) 消失阶2d必有限或内盘恒零，首分数项有限正和，高频阶μ^m m^{-10/3}不变；偶应力正消失阶时静态四行逐频满。续动相。
 
 - R940 已证明 [任阶双列分离](results/R940-two-independent-columns-at-every-regular-order-of-vanishing.md) 同阶两实方向由δ、2δ增量同时读出，缺侧首幂p−1或p+n+j，消项时两项仍同号。定阶双列统一一重指数。续多阶动相。
+
+- 已证明 [实析环的直段判据](results/R940-a-straight-segment-in-the-geodesic-development-of-an-analytic-oval.md) 平椭圆型正曲率实析腰的常负K环，任处有直段必初足f′=0且2f″=f(f²+μ²)。双特征初标积解析演化无需一致解析半径，可同时排极小曲率纵边。续中央柱及余盘。
