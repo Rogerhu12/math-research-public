@@ -138,6 +138,73 @@ def revolution(tgrid,angles,cfg):
     r=solve_ivp(tail,(0.,1.),[S0],rtol=2.e-13,atol=2.e-15,dense_output=True,method='DOP853',max_step=.01)
     L=float(r.sol(1.)[0])
     log('TUNED',q=q,defect=G+2*q*F,stations=[float(g(u)[3]/L) for u in phase],starts=[float(g(u-v)[3]/L) for u,v in zip(phase,widths)],ends=[float(g(u+v)[3]/L) for u,v in zip(phase,widths)],height=Zt+1./(2.*q*(aa+bb)*aa))
+    def forcing(f,p,k,F,G):
+        u=F/(3*f)
+        v=(G/3.-p*u)/f
+        a=k*F/f-2.*p*v/f
+        w=p*u-G/12.
+        r=p*v
+        l=k*f*v+p*a
+        t=2.25*u*u+4*w*w
+        tk=4.5*u*v+8*w*r
+        tkk=4.5*(v*v+u*a)+8*(r*r+w*l)
+        H=f*t/4.
+        H1=(p*t+f*tk)/4.
+        H2=(k*f*t+2*p*tk+f*tkk)/4.
+        dv=f*v;dd=p*v+f*a
+        L4=-dv*dv*(p*p+.75)/4.
+        L0=L4-dv*dv/8.
+        L41=-dv*(dd*(p*p+.75)+dv*p*k*f)/2.
+        L01=L41-dv*dd/4.
+        M=.5*f*dv*(1.5*u+2*p*w)
+        M1=.5*(p*dv+f*dd)*(1.5*u+2*p*w)+.5*f*dv*(1.5*v+2*k*f*w+2*p*r)
+        return H,H1,H2,M,M1,L4,L41,L0,L01
+    def data(x):
+        f,p,_,_,F,G=g(x)
+        return f,p,rate(x,q),F,G
+    def end(u):
+        return aa/u+bb*u,q*(aa/u-bb*u),q*q,Ft*u*u,-2*q*Ft*u*u
+    ga,gw=np.polynomial.legendre.leggauss(48)
+    ga=(ga+1.)/2.;gw=gw*ga**3/(2.*q)
+    def regular(u):
+        f,p,k,F,G=end(u*ga)
+        H,_,_,M,_,L4,*_=forcing(f,p,k,F,G)
+        return -16.*(gw@(k*f*H-L4-q*M))
+    def second(x,y):
+        f,p,k,F,G=data(x)
+        H,H1,_,M,_,L4,_,L0,_=forcing(f,p,k,F,G)
+        d,w,d0,w0,h=y
+        return w-4*M,16.*(k*(d+f*H)-L4),w0,16.*k*d0,L0-p*H1
+    sc=solve_ivp(second,(0.,T),[0.,0.,1.,0.,0.],rtol=4.e-13,atol=5.e-16,method='DOP853',max_step=min(widths)/6,dense_output=True)
+    d,w,d0,w0,h=sc.y[:,-1]
+    dinit=(regular(1.)-w-4*q*d)/(w0+4*q*d0)
+    dtail=d+dinit*d0
+    log("FOURTH",D0=dinit,den=w0+4*q*d0,D1=dtail,h1=h)
+    def flow(x,y):
+        u=np.exp(-q*x)
+        f,p,k,F,G=end(u)
+        H,H1,_,M,_,_,_,L0,_=forcing(f,p,k,F,G)
+        return -4.*q*y[0]+regular(u)-4.*M,L0-p*H1
+    ec=solve_ivp(flow,(0.,18./q),[dtail,h],rtol=4.e-13,atol=2.e-20,method='DOP853',dense_output=True,max_step=.05/q)
+    assert ec.success and sc.success
+    def correction(f,p,k,F,G,t,tail):
+        H,H1,H2,M,M1,L4,L41,L0,L01=forcing(f,p,k,F,G)
+        if tail:
+            D,h=ec.sol(-np.log(t)/q)
+            W=regular(t)-4.*q*D
+        else:
+            d,w,d0,w0,h=sc.sol(t)
+            D=d+dinit*d0;W=w+dinit*w0
+        D1=W-4*M
+        D2=16.*(k*(D+f*H)-L4)-4*M1
+        V=D/f;V1=(D1-p*V)/f;V2=(D2-2*p*V1-k*f*V)/f
+        J=H+V;J1=H1+V1;J2=H2+V2
+        def arc(u,v,w):
+            m=f*f/np.hypot(1.,p)
+            return u,m*v,m*m*(w+v*(2*p/f-p*k*f/(1+p*p)))
+        return [*arc(-H,-H1,-H2),*arc(h,L0-p*H1,L01-k*f*H1-p*H2),
+                *arc(J,J1,J2),*arc(-V/4.,-V1/4.,-V2/4.),
+                *arc(p*J-W/16.,L4+p*J1,L41+k*f*J1+p*J2)]
     def value(target):
         if target<=S0:
             t=brentq(lambda p:g(p)[3]-target,0.,T,xtol=1.e-15)
@@ -158,8 +225,10 @@ def revolution(tgrid,angles,cfg):
         a1=(Fp*f-F*fp)/(3.*G)
         a2=(f*f/G)*(k*f*F/G-a1*fp*k*f/(G*G))
         c1=fp*a1;c2=k*(f**3)*a1/G+fp*a2
-        return [1./f,Z,-fp/G,1./G,-curv/G,-curv*fp/G,a0,a1,a2,c0,c1,c2]
-    rho,z,a1,b1,a2,b2,U0,U1,U2,W0,W1,W2=np.asarray([value(s) for s in L*tgrid]).T
+        return [1./f,Z,-fp/G,1./G,-curv/G,-curv*fp/G,a0,a1,a2,c0,c1,c2,*correction(f,fp,k,F,Fp,t if target<=S0 else u,target>S0)]
+    Ajet=np.asarray([value(s) for s in L*tgrid]).T
+    rho,z,a1,b1,a2,b2,U0,U1,U2,W0,W1,W2=Ajet[:12]
+    extra=Ajet[12:]
     A=np.array([np.cos(angles),np.sin(angles),np.zeros_like(angles)])[:,None,:]
     B=np.array([-np.sin(angles),np.cos(angles),np.zeros_like(angles)])[:,None,:]
     X=np.array([Y[None,:,None]*U for Y,U in zip([rho,a1,rho,a2,a1,-rho],[A,A,B,A,B,A])])
@@ -176,7 +245,24 @@ def revolution(tgrid,angles,cfg):
     e=max(abs(dot(X[1],K[1])).max(),abs(dot(X[1],K[2])+dot(X[2],K[1])).max(),abs(dot(X[2],K[2])).max())
     log("INFINITESIMAL",strain=e,gap=K[0,0,0,0]-K[0,1,0,-1])
     assert e<5.e-11
-    return X,L,K
+    def wave2(i,j):
+        a,h,u,v,z=extra[i::3,None,:].reshape(5,-1,1)
+        def f(k):return k**j*np.cos(k*angles+j*pi/2)
+        def g(k):return k**j*np.sin(k*angles+j*pi/2)
+        return np.array([a*f(1)+.5*(u+v)*f(5)+.5*(u-v)*f(3),
+                 a*g(1)+.5*(u+v)*g(5)-.5*(u-v)*g(3),
+                 h*f(0)+z*f(4)])
+    V=np.array([wave2(i,j) for i,j in [(0,0),(1,0),(0,1),(2,0),(1,1),(0,2)]])
+    Q=gram(K)
+    e2=max(abs(dot(X[1],V[1])*2+Q[0]).max(),abs(dot(X[1],V[2])+dot(X[2],V[1])+Q[1]).max(),abs(dot(X[2],V[2])*2+Q[2]).max())
+    log("QUADRATIC",strain=e2,gap=V[0,0,0,0]-V[0,1,0,-1])
+    assert e2<1.e-9
+    for u in [.001,.002,.004,.008,.016,.032,.064,.08,.096,.12]:
+        Y=X+u*K+u*u*V
+        Z=gram(X)
+        a,b,c,s,t=pencil(Z,gram(Y)-Z)
+        log("RAW_JET",u=u,peak=max(s.max(),-t.min()),gap=Y[0,0,0,0]-Y[0,1,0,-1])
+    return X,L,K,V
 from types import SimpleNamespace
 from math import pi
 def prepare(cfg):
@@ -191,7 +277,7 @@ def prepare(cfg):
     aknots=np.linspace(0.,pi/2,m+1)
     aknots=aknots-.015*np.sin(4*aknots)
     angles=np.r_[(aknots[:-1,None]+np.outer(np.diff(aknots),np.arange(sub)/sub)).ravel(),pi/2]
-    X,L,mode=revolution(grid,angles,cfg)
+    X,L,mode,V2=revolution(grid,angles,cfg)
     target=0.
     target_index=int(round(target*h*cfg['sub']/keep))*keep
     log("SEED",L=L,probe=float(grid[target_index]),scale=cfg['dilation'],entry=target_index)
@@ -216,11 +302,12 @@ def prepare(cfg):
         p=q[:,None]/L**a/(N.C*N.radial)**b
         M=[]
         for d in range(3):
-            C=np.zeros((*shp,5))
+            C=np.zeros((*shp,6))
+            C[:,:,5]=V2[j,d]/(N.C*N.radial)**b
             C[:,:,4]=mode[j,d]/(N.C*N.radial)**b
             if d==2:C[:,:,:3]=zjet[j]
             else:C[:,:,3]=p*np.cos(angles+(b-d)*pi/2)
-            A=sp.hstack((K@P[d],sp.csr_matrix(C.reshape(-1,5))),format="csr")
+            A=sp.hstack((K@P[d],sp.csr_matrix(C.reshape(-1,6))),format="csr")
             A.eliminate_zeros();M.append(A)
         maps.append(M)
     refC=dot(X[2],X[2])[:,0:1]
@@ -404,7 +491,7 @@ def main():
             if z%5==0:log("CLIMB",block=j,it=z,goal=goal,step=step,mu=mu,price=w,detail=d,seconds=time.monotonic()-started)
         f=dst/f"position-{j}.npz"
         np.savez_compressed(f,x=x,R=R,knots=knots)
-        log('PHYSICAL',j=j,mode=float(x[-1]),goal=goal,detail=d,sha=hashlib.sha256(f.read_bytes()).hexdigest(),seconds=time.monotonic()-started,memory=memory())
+        log('PHYSICAL',j=j,mode=float(x[-2]),secondary=float(x[-1]),goal=goal,detail=d,sha=hashlib.sha256(f.read_bytes()).hexdigest(),seconds=time.monotonic()-started,memory=memory())
     del base,M,P
     keep=2
     base,M,knots,grid,angles,L=prepare(dict(cfg,sub=cfg["sub"]*keep))
