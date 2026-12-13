@@ -318,3 +318,5 @@
 - R940 已证明 [椭圆口全临界相带](results/R940-the-elliptical-terminal-solve-with-static-polar-loads-on-the-whole-critical-phase-strip.md) 原圆角静载与任意固定各向异性椭圆极口相容，回传差的高阶项任小。续整球。
 
 - R940 已证明 [大背景整球四行核检验](results/R940-a-four-row-kernel-test-for-a-large-closed-background.md) 任大负带和正盖，一均值避共振及有限核条件下得四个真解析函数；斜口漏项须按面积元投影。续构造达标底球与检核。
+
+- R940 已证明 [单动深盘的六标与完整平环](results/R940-a-single-moving-hairpin-and-a-rigid-upper-disk-force-a-379-unit-marked-displacement-on-a-thick-sphere.md) 四个盘缘标、盘心和顶极迫材差>3.79。完整公共刚顶盖只余一环，原返路亦实证太短。

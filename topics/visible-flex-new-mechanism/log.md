@@ -426,3 +426,5 @@
 - 2026-12-13 12:35:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 [大背景整球四行核检验](results/R940-a-four-row-kernel-test-for-a-large-closed-background.md) 任大负带和正盖，一均值避共振及有限核条件下得四个真解析函数；斜口漏项须按面积元投影。续构造达标底球与检核。
 
 - 2026-12-13 12:37:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 已将整带和负壁的前期问题移入 notes。GitHub 读写短期限流已恢复，五条整带结论已补推；续异类腰和全角细网。
+
+- 2026-12-13 12:38 UTC 全局路线 [单动深盘的六标与完整平环](results/R940-a-single-moving-hairpin-and-a-rigid-upper-disk-force-a-379-unit-marked-displacement-on-a-thick-sphere.md) 四个盘缘标、盘心和顶极迫材差>3.79。完整公共刚顶盖只余一环，原返路亦实证太短。
