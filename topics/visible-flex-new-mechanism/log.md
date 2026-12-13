@@ -270,3 +270,5 @@
 - 2026-12-13 21:37:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 [只查位置极限集](results/R940-only-uniform-position-limits-need-be-tested-at-each-selected-resolution.md) 最优列任一固定高误差带的C⁰极限集不能在C¹紧，原列毋需导数紧；可在任选一致渐仿射尺度重做两线检验。续去集合条件。
 
 - 2026-12-13 21:39:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 [平面热流等号](results/R940-saturation-of-the-planar-diffeomorphism-heat-flow-forces-an-entire-product.md) 正时触一端拉伸就沿全平面恒定一对标架分解，重根则仿射。续直接放大所有未平滑位置极限。
+
+- 2026-12-13 21:40:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任意尺度平行直线](results/R940-every-chosen-scale-has-saturated-parallel-line-profiles-in-the-position-limit-set.md) 若几何有严余的正下确界存在，任给尺度必在同列C⁰位置极限中见全平面乘积的三线或正反抵消；不相容中心距远大于尺度。
