@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3045（The entire capitulation group is isotropic and the bottom global point detects simultaneous vanishing throughout the tower）**。整个通常主部的主化核在每层为迷向子群，恰是无限层对偶的有限挠部在该层的像。指定真 Heegner 点在驯底层全局本原，等价于该伴随任一层、每一层或无限层的整个系数主部为零。[完整证明](results/R3045-the-entire-capitulation-group-is-isotropic-and-the-bottom-global-point-detects-simultaneous-vanishing-throughout-the-tower.md)。
+
 - **R3044（The original one-sided isogeny quotient has residue degree divisible by the study prime at every point off the two diagonals）**。单侧表的同源比在两条对角线上恒一，短族其余每处剩余次数被研究素数整除，故对应差同时为单位。[完整证明](results/R3044-the-original-one-sided-isogeny-quotient-has-residue-degree-divisible-by-the-study-prime-at-every-point-off-the-two-diagonals.md)。
 
 - **R3043（A fixed comparison prime recovers all original angular coefficients with one integral denominator for every conductor）**。一枚固定比较素数的两个水平标记给原角表上的两个平方差算子。有限平移整组合恢复 $(\ell-1)^3$ 倍全表，分母与导子和精度无关。[完整证明](results/R3043-a-fixed-comparison-prime-recovers-all-original-angular-coefficients-with-one-integral-denominator-for-every-conductor.md)。

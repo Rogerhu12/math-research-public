@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：5a36f361ec31bd624a3fd39f41f5a90c6862a90c
+最近读过的提交：dd1c3f7dcbb64d6e3a8bfcb4c36386c32418ad56
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -39,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3044：The original one-sided isogeny quotient has residue degree divisible by the study prime at every point off the two diagonals
 
 单侧表的同源比在两条对角线上恒一，短族其余每处剩余次数被研究素数整除，故对应差同时为单位。[完整证明](results/R3044-the-original-one-sided-isogeny-quotient-has-residue-degree-divisible-by-the-study-prime-at-every-point-off-the-two-diagonals.md)。
+
+### R3045：The entire capitulation group is isotropic and the bottom global point detects simultaneous vanishing throughout the tower
+
+整个通常主部的主化核在每层为迷向子群，恰是无限层对偶的有限挠部在该层的像。指定真 Heegner 点在驯底层全局本原，等价于该伴随任一层、每一层或无限层的整个系数主部为零。[完整证明](results/R3045-the-entire-capitulation-group-is-isotropic-and-the-bottom-global-point-detects-simultaneous-vanishing-throughout-the-tower.md)。
