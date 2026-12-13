@@ -264,3 +264,5 @@
 - 2026-12-13 15:17:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 压缩 open 的 A 段，移双带至截断光程入口入 notes/2026-12-13-1516-from-two-belts-to-the-truncated-optical-test.md，续末变号圈内的光程测试。
 
 - 2026-12-13 15:17:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 [免延入正领](results/R940-the-positive-collar-can-be-dropped-from-the-optical-test.md) 截到末抛物圈，光程像空间不变；正侧临圈直应变的伴随延拓给出等号。单负腰只需闭负带，续腰线射击。
+
+- 2026-12-13 15:19:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 [单负腰反传](results/R940-one-backward-propagation-from-the-parabolic-circle-tests-the-entire-negative-waist.md) 抛物圈零值伴随向腰传播一次，扣唯一旋转周期即真变像检验；平腰只需rU/s非常数。续平腰显式化。
