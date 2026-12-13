@@ -422,3 +422,5 @@
 - R940 已证明 [多段负环](results/R940-any-finite-number-of-separated-saddle-annuli-on-one-hemisphere.md) 正桥双向回传为负交换，增长端矩阵可逆。任有限负环含负腰可分验算术，各一光程行。续实射击。
 
 - [闭面上差形算子秩至多一的两姿必全局刚同](results/R940-rank-one-relative-shape-change-on-a-closed-C11-surface-forces-a-single-rigid-motion.md)。任亏格C¹,¹精确等距闭嵌入均适用。仅有开环时，若两边的相对刚帧可由一个线性观测分开，真秩二变化必在环内占正面积；固定正宏且有共同C¹,¹紧性时有一致正的行列式积分代价。
+
+- R940 已证明 [第五极观测](results/R940-a-fifth-polar-observation-from-a-quadratic-regular-jet.md) 中心零且二喷非零的正则应力在δ+2阶为Θ(μ^m m^−δ)，偶均值因子a(a+1)μ²(1−μ²)²。续五行。

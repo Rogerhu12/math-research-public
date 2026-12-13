@@ -550,3 +550,5 @@
 - 2026-12-13 14:07:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 [多段负环](results/R940-any-finite-number-of-separated-saddle-annuli-on-one-hemisphere.md) 正桥双向回传为负交换，增长端矩阵可逆。任有限负环含负腰可分验算术，各一光程行。续实射击。
 
 - 2026-12-13 14:08 UTC. A closed rank-one relative rotation cannot change the marked isometric embedding. Almost every nontrivial level loop has one relative rigid motion, and differentiation on countably many transverse parameter graphs puts the whole space loop in an affine line. This covers C1,1 limits at any genus. [Proof](results/R940-rank-one-relative-shape-change-on-a-closed-C11-surface-forces-a-single-rigid-motion.md).
+
+- 2026-12-13 14:10:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 [第五极观测](results/R940-a-fifth-polar-observation-from-a-quadratic-regular-jet.md) 中心零且二喷非零的正则应力在δ+2阶为Θ(μ^m m^−δ)，偶均值因子a(a+1)μ²(1−μ²)²。续五行。
