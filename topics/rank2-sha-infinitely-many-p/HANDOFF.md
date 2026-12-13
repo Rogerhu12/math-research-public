@@ -32,14 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3003：The exact tame slopes of the single old Artin CM label after one-sided Gaussian transfer and a pole at only one conductor place
-
-单个 Artin 标签在导子处的 Gauss 变换给精确两侧斜率。单侧射线原函数在分歧端有真极，另一端整。[完整证明](results/R3003-the-exact-tame-slopes-of-the-single-old-artin-cm-label-after-one-sided-gaussian-transfer-and-a-pole-at-only-one-conductor-place.md)。
-
-### R3004：Archimedean separation of the two true Heegner sources and residue avoidance for arbitrary small integral angular functions
-
-同角中心值的谱测度渐近分离。真点商可同时避开两枚随角变化、全共轭小于给定对数幂的整模型。[完整证明](results/R3004-archimedean-separation-of-the-two-true-heegner-sources-and-residue-avoidance-for-arbitrary-small-integral-angular-functions.md)。
-
 ### R3005：The complete module of tame-equivariant formal maps over the prime field and the integral ordinary quotient
 
 素域上全体驯等变形式映射精确分解为整数自同态线与真实参考约化映射生成的自由岩泽模。原约化映射的坐标是完整 $V/T$，故仅用两条约化映射即能恢复全部整系数。除去目标轨道和自同态线后秩为 $\lambda_p-1$，旋转行列式读一导。[完整证明](results/R3005-the-complete-module-of-tame-equivariant-formal-maps-over-the-prime-field-and-the-integral-ordinary-quotient.md)。
+
+### R3006：The unmollified first derivative on shrinking tame and wild character cylinders uniformly in the actual projective division tower
+
+投影真除点塔的缩小角指数圆柱上，不加 mollifier 的中心一导均值有显式主项。密度一处分裂 $p$ 同时覆盖全部层和 $hB\le(\log p)^{1/2-\epsilon}$，固定 $p$ 可取 $hB\le c_p m/\log m$。[完整证明](results/R3006-the-unmollified-first-derivative-on-shrinking-tame-and-wild-character-cylinders-uniformly-in-the-actual-projective-division-tower.md)。
