@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3110（The ramified-prime unit characters generate the whole Hilbert class field and distinguish every bounded family of classes）**。相对密度一的允许判别式素数上，原曲线同一 $p$ 的未分歧单位角色分离任意有界多条移动理想类，生成整个 Hilbert 类域及有界子群商。[完整证明](results/R3110-the-ramified-prime-unit-characters-generate-the-whole-hilbert-class-field-and-distinguish-every-bounded-family-of-classes.md)。
+
 - **R3109（An entire joint law over all study primes on one rational reduction and an unconditional fourth-root asymptotic）**。每个分裂辅助素数只取原平方半和域，在各 $p$ 的点数精确深度数单次、双次命中。整个联合生成函数局部一致收敛，某直线有无条件四次根渐近。单次命中数无界等价于密度族内无穷多处整个通常主部有限。[完整证明](results/R3109-an-entire-joint-law-over-all-study-primes-on-one-rational-reduction-and-an-unconditional-fourth-root-asymptotic.md)。
 
 - **R3108（The genuine anticyclotomic square at inverse weight from one connected layer and three opposite layers of elliptic units）**。真二元椭圆单位测度在物理对角等于原反圆分点商平方乘单位，逆权检验只需一层连通与三层反侧。[完整证明](results/R3108-the-genuine-anticyclotomic-square-at-inverse-weight-from-one-connected-layer-and-three-opposite-layers-of-elliptic-units.md)。
