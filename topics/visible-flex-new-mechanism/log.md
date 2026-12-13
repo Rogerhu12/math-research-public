@@ -328,3 +328,5 @@
 - 2026-12-13 10:51:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [三路共隐点](results/R940-three-initial-paths-exclude-the-half-diameter-input-even-after-every-pair-pays-both-normal-costs.md) 同物若保初三路1.30、8.90973两支及末三标一喷，.995管迫>6400 ppm，虽双端全过。换初盘。
 
 - 2026-12-13 10:54:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 [64段全时全材154 ppm](results/R940-the-entire-sixty-four-piece-path-at-154-ppm-by-a-degree-nine-time-test.md) 同一g及七网，九次时间控制共1059657436叶，D₀<2.986448，管≥.298655，1−.032887/72时材>.30000102474D₀、无标>.0000369372585D₀。续改轨迹并作固定输入精化。
+
+2026-12-13　[带任意阶振幅误差的连续厚球](results/R940-a-continuous-thick-sphere-motion-through-arbitrarily-many-exact-poses-with-any-prescribed-amplitude-order.md)给出任意有限精确姿，另将[64段等面积实物](results/R940-exact-area-on-all-sixty-four-short-sphere-cubics-at-less-than-17065-ppm.md#the-154-ppm-certificate-on-the-same-positions)的全时谱上界收至163.649 ppm、半径提高至>.29865405986。

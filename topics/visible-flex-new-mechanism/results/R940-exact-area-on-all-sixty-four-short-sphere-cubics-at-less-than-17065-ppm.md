@@ -1,4 +1,4 @@
-# An exactly equal-area thick sphere motion below 170.65 ppm
+# An exactly equal-area thick sphere motion below 163.649 ppm
 
 The [sphere on 64 short cubics](R940-one-complete-motion-at-161-ppm-after-joint-in-time-focal-repair-on-the-short-cubics.md) admits an exactly equal-area physical correction on the whole time interval. Put \(Y_t=d_tX_t\), \(d_t=\sqrt{A_0/A_t}\), using the common center of the three mirrors. Then \(Y_0=X_0\), \(D_0<2.986448\), and
 \[
@@ -29,3 +29,12 @@ The intervals include every interpolated time. The exact scalar is continuous si
 The replay bounds \(d_t^2(1-e)\) from below and \(d_t^2(1+e)\) from above. Use the outward constants \(L=.99983271179,\ U=1.00017399870\). With \(g_*=(L+U)W/2\), the relative error is at most \((U-L)/(U+L)<.00017065\). The original radius multiplies by \(d_t\), and the outward lower product before reporting the scale rounded to decimal is \(>.2986470598948\).
 
 For either displacement functional, uniformly scaling both positions scales the functional, and moving each initial point by at most \(b\) changes it by at most \(b\). The initial image is centrally symmetric, so \(\max |X_0|=D_0/2\). Consequently the corrected displacement is at least \(d_t\) times its original value minus \(|d_t-1|D_0/2\). Apply this at the indicated time to the original signed material bounds \(>.30002116121D_0\) and the unmarked bound \(>.0000332548178D_0\). The centered positive scale preserves the same material marking, the symmetries and \(C^2\) continuity in time (with values in spatial \(C^2\)).
+
+## The 154 ppm certificate on the same positions
+
+The [degree-nine certificate](R940-the-entire-sixty-four-piece-path-at-154-ppm-by-a-degree-nine-time-test.md) proves the undilated inequalities with \(e=.000154\) on the identical positions and with the identical central \(W\). The full radius is at least .298655. Retain the previously directed area computations and their scalar window above. Multiplication gives
+\[
+ L=.99983970521<.99999685212^2(1-.000154),\qquad
+ U=1.00016700333>1.00000650064^2(1+.000154).
+\]
+The equal-area sphere now has one fixed material metric \((L+U)W/2\) and relative error less than .00016364852 on the whole material and time domain. Its radius exceeds \(.298655\cdot .99999685212>.29865405986\). Its actual normalized positions are precisely those in the preceding sections, so the two displacement tests above apply at the same stated time. These bounds use the existing directed scalar window with its conservative 161 ppm integral remainder.
