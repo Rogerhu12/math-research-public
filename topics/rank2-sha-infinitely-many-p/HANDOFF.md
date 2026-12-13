@@ -38,10 +38,6 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 
 ## 新增数学结论
 
-### R3285：Two fixed cusp arcs on full integral homology and the exact common denominator of rational resolvent intersections
-
-两条固定端点路径在全正 Betti 同调上给有理交数。取同一个好素数算子及其偶次幂，两个整行列式比的既约分母最大公因数恰是 $\prod p^{(2ba_p-\ell\Sha[p^{a_p}])_+}$。无需新旧格分解参与计算。$b=1$ 时每个公因子素数均给原通常主部有限。[完整证明](results/R3285-two-fixed-cusp-arcs-on-full-integral-homology-and-the-exact-common-denominator-of-rational-resolvent-intersections.md)。
-
 ### R3286：The integral cyclotomic Tamagawa quotient, all higher Fitting ideals and recovery of the full original Iwasawa module from one native Steinberg matrix
 
 全圆分 Iwasawa 伴随模满射到各个正标记的局部 Tamagawa 模之和。新形式基域 Selmer 零时，一枚整表示矩阵扣除局部因子后模 $p^a$ 恢复原整圆分模。[完整证明](results/R3286-the-integral-cyclotomic-tamagawa-quotient-all-higher-fitting-ideals-and-recovery-of-the-full-original-iwasawa-module-from-one-native-steinberg-matrix.md)。
@@ -49,3 +45,7 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 ### R3287：Preselecting one inert prime from two original rational points detects the exact order of every genuine Heegner digit
 
 只据原两点的有限读数与当地对数比，可预选一枚惰素数测定各个真实 Heegner 位的精确阶。[完整证明](results/R3287-preselecting-one-inert-prime-from-two-original-rational-points-detects-the-exact-order-of-every-genuine-heegner-digit.md)。
+
+### R3288：Primitive rational localization on infinitely many ordinary primes splitting in any fixed CM ray class field
+
+使用仓库内整数根基不等式的证明与 CM 理想筛，在任一固定完全分裂射线上给出至少根号对数量级的原有理点本原定位素数。[完整证明](results/R3288-primitive-rational-localization-on-infinitely-many-ordinary-primes-splitting-in-any-fixed-cm-ray-class-field.md)。
