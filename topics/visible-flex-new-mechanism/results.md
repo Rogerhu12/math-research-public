@@ -394,3 +394,5 @@
 - [两处偏轴深返盖的 .514D₀ 精确等距双端与完整有向Gauss方向荷](results/R940-two-nonrotational-thick-endpoints-match-all-three-signed-gauss-direction-measures-and-exceed-half-the-initial-diameter.md)。两物均非旋转，D₀<9.826728，整条真实连接reach≥1.001；δmat>.5140238D₀，δE>.1622580D₀。凸、凹、鞍三类的整套法向球测度在同一半转下完全相同，两正K换号环本身也字面等距。邻接它们的真平锥区面积分别>23与<.24，仍禁止真实端等距映射交换它们。新返环还须能配准正曲分支的内在邻域。
 
 - R940 已证明 [任阶实物坐标](results/R940-explicit-inhomogeneous-position-equations-through-every-fixed-order-on-the-closed-resonant-sphere.md) 每个共振频一条闭合积分，非共振和均值直解，极端至多对数即平滑。续三段变密和二阶实幅。
+
+- 已证明 [凹高新球](results/R940-a-concave-end-taper-and-65-units-of-one-hyperbolic-metric-on-the-two-turn-sphere.md) 凹高芯板保轴管，双弯球初径<9.964、管>1、材>3.022、像>1.517。共负度量面积>65.1，双端整帽及三积分保留。余四盘。
