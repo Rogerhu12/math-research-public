@@ -300,3 +300,5 @@
 - 已证明 [变高罩母线](results/R940-flat-face-propagation-and-the-cost-of-cutting-both-rulings-on-a-variable-height-inward-arm.md) 正宽平墙传到肩脚后，u=2.30..3.44 的πb肩横测地任坡度均不足；非单次ppm排除。续改竖墙或截面。
 
 * [Flat collars cover all but arbitrarily short parts of the free screw banks](results/R940-flat-intrinsic-collars-cover-all-but-an-arbitrarily-short-part-of-the-free-screw-banks.md).
+
+- R940 已证明 [双壁起伏](results/R940-opposite-wall-graphs-cut-flat-propagation-at-every-station-with-exact-volume-area-and-mean-curvature.md) 同向峰高.0395，初末直每站从.12即非平，硬弦与整管、双宏、面积形体积总均曲不失。续新盖横测地和共g。
