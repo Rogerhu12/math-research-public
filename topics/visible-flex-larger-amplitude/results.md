@@ -57,3 +57,5 @@
 - [R3422](results/R3422-finite-dirichlet-energy-of-the-limiting-directions.md) 归一化应变只需一致预紧，极限简单接触处的一阶弱导数平方可积。双标和重标分别须严格正、负支撑。标线还可含临界半阶项，无曲率检验。
 
 - [R3434](results/R3434-reach-of-the-middle-rational-motion.md) B 的完整 38 段有理运动和它与八次版的任意逐时凸混合均保厚度。全时真峰由 >321.785 降至 <31 ppb。
+
+- [R3426](results/R3426-centering-the-five-position-joins.md) R3127 初面五姿运动全时真峰从 >410 降至 <368.022 ppb，保留 R3267 达标整弧。

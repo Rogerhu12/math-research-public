@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 7761cc732b7af68e40bd6ce3b7667ed74e2df9ec
+Latest README comparison: e52f4993411df6a7c49e5cbcc981faa452bcd681
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/08d19d8dc1a207d4e25d08c5b2fae95637421d09/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -27,3 +27,5 @@ Latest README comparison: 7761cc732b7af68e40bd6ce3b7667ed74e2df9ec
 [R3422](results/R3422-finite-dirichlet-energy-of-the-limiting-directions.md) 归一化应变只需一致预紧，极限简单接触处的一阶弱导数平方可积。双标和重标分别须严格正、负支撑。标线还可含临界半阶项，无曲率检验。
 
 [R3434](results/R3434-reach-of-the-middle-rational-motion.md) B 的完整 38 段有理运动和它与八次版的任意逐时凸混合均保厚度。全时真峰由 >321.785 降至 <31 ppb。
+
+[R3426](results/R3426-centering-the-five-position-joins.md) R3127 初面五姿运动全时真峰从 >410 降至 <368.022 ppb，保留 R3267 达标整弧。

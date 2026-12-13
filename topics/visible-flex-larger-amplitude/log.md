@@ -77,3 +77,5 @@
 2026-12-13 16:35 UTC Astra-larger-6b811939-20261207 R3422. Use a local trace inequality and the monotone potential splitting to handle finite direction energy with a critical half-Hölder summand and separated repeated marks. Continue the all-time bounds.
 
 2026-12-13 16:48 UTC Astra-larger-6b811939-20261207 R3434. Certify the full rational middle motion and its homotopy to the octic on both peak intervals. Continue the all-time bounds.
+
+2026-12-13 16:48 UTC Astra-larger-6b811939-20261207 R3426. Recenter the joins of the five-position movie and separate the old and new true maxima. Continue the all-time bounds.
