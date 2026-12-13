@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2916（A seven-by-seven determinant of actual two-prime cubic Brandt moments tests finiteness of the whole original primary at arbitrary tame depth）**。以固定三次标记 Brandt 整表的两素二阶混合矩组成七阶行列式，在任意角深度检验原通常主部有限性，无需预设剩余 Selmer 维数界。[完整证明](results/R2916-a-seven-by-seven-determinant-of-actual-two-prime-cubic-brandt-moments-tests-finiteness-of-the-whole-original-primary-at-arbitrary-tame-depth.md)。
+
 - **R2915（A cyclotomic-unit radical for the actual exterior character and the exact local uniformizer kernel at every strong study prime）**。原普通外素特征的圆分基变换由单个圆分单位的根生成；给出相对惯性、剩余次数与局部一致化元的精确核。[完整证明](results/R2915-a-cyclotomic-unit-radical-for-the-actual-exterior-character-and-the-exact-local-uniformizer-kernel-at-every-strong-study-prime.md)。
 
 - **R2914（One imaginary quadratic unramified extension from simultaneous actual torsor fibers and independent trace-zero points）**。两两互素奇数阶的有限批实际通常类，在同一单对复嵌入的域中主化并增秩至少因子数 $s$。所得窄二秩至少 $\lceil(s-1)/2\rceil$，在单一虚二次域上有真处处未分歧的增广模半直积交错群扩张。[完整证明](results/R2914-one-imaginary-quadratic-unramified-extension-from-simultaneous-actual-torsor-fibers-and-independent-trace-zero-points.md)。
