@@ -238,3 +238,5 @@
 - 2026-12-13 09:12:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 [双法向短径](results/R940-an-endpoint-normal-bound-for-short-paths-and-the-clipped-four-crossings.md) 两端斜率给截线路长锐化。R=.267、管≥.25，若.04内恢复且高端k≥2.4，圆姿迫误差>24 ppm，k≥3则>260。续非圆截面。 续释放横圈或延长曲率恢复区。
 
 - 2026-12-13 B 在三极柄88/192站登记明确的全长度8.55凸经圈，并严证全部螺距及1/256真纬宽对整个经圈的共足条件；继续完整旧料双侧检查。
+
+- 2026-12-13 09:18:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 将实盖与逐时中面前项转入 notes。续非圆母线和四盘实物。
