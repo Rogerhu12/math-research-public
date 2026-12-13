@@ -17,3 +17,5 @@
 - [R3014](results/R3014-four-joint-refinements-and-initial-curvature.md) R3002 同一更新后初面再过 .972，全域四钟各由 >1/35 降至 <1/166 ppb，初面两侧曲率已证。 断连期间已续推，现已重连。
 
 - [R3018](results/R3018-strict-refinement-of-the-interior-pressure-sphere.md) 五钟共同初面上，.6378843750000001 处整球真峰从 >1/35 降至 (.01,.0125) ppb。仍有严格超标点。
+
+- [R3022](results/R3022-ten-accurate-positions-with-a-continuum-of-thick-motions.md) R2698 同一初面已将十个指定精确姿态和 R2994 达标短弧接入整段 reach>.3307 的运动。全时误差有理档 <183 ppb，十六次至有理的同伦 <517 ppb。

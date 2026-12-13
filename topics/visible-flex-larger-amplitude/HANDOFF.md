@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 0113bf74f53b8cba83ff3c5dbeed150426c14e52
+Latest README comparison: 5d6c155e62d4bdcd308dedece87aac27ce81d50d
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/57543c4586e59faec6a2c41ddd4c1432cedc246e/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -27,3 +27,5 @@ Latest README comparison: 0113bf74f53b8cba83ff3c5dbeed150426c14e52
 [R3014](results/R3014-four-joint-refinements-and-initial-curvature.md) R3002 同一更新后初面再过 .972，全域四钟各由 >1/35 降至 <1/166 ppb，初面两侧曲率已证。 断连期间已续推，现已重连。
 
 [R3018](results/R3018-strict-refinement-of-the-interior-pressure-sphere.md) 五钟共同初面上，.6378843750000001 处整球真峰从 >1/35 降至 (.01,.0125) ppb。仍有严格超标点。
+
+[R3022](results/R3022-ten-accurate-positions-with-a-continuum-of-thick-motions.md) R2698 同一初面已将十个指定精确姿态和 R2994 达标短弧接入整段 reach>.3307 的运动。全时误差有理档 <183 ppb，十六次至有理的同伦 <517 ppb。
