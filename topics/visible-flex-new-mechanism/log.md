@@ -188,3 +188,5 @@
 - 2026-12-13 14:24:09 UTC Global route. Proved a finite first-jet cost for opposite hard-disk clocks and a near-isometric transfer bound through any number of rigid framed rings. [Start](results/R940-a-smooth-start-of-the-large-opposite-disk-clocks-requires-initial-mixed-curvature-on-the-free-annulus.md), [narrow rings](results/R940-arbitrarily-many-narrow-rigid-framed-rings-cannot-amplify-a-one-ppm-motion-into-the-required-large-displacement.md).
 
 - 2026-12-13 14:26:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 旧的 C 条目转存到[单幅试射、极盘与双相位、早期闭面喷](notes/2026-12-13-1426-from-order-one-shooting-to-the-early-closed-jet-data.md)，给整时段实物和新机制留空间。调公开 .github/workflows/arclength-oval-direct-physical-positions.yml，取两套实幅闭球比较不同钟和运动支。
+
+- 2026-12-13 14:29:42 UTC Global route. The first exit of a genuine minimizing arc on the weak cylindrical hard disk rules out the realized long initial annulus of the 80-percent Airy sphere at 2700 ppm, including arbitrary terminal free geometry. [Proof](results/R940-a-first-exit-angle-excludes-even-2700-ppm-on-the-realized-eighty-percent-Airy-initial-annulus.md).

@@ -440,3 +440,5 @@
 - R940 已证明 [双带真变像](results/R940-a-genuine-changing-image-across-three-parabolic-circles-on-each-hemisphere.md) 同g全时负正负正，三抛物口，D<4.15、管>.48，二四任指定非零小首幅，异时材和像均有正下界。续实幅。
 
 - [反向两盘启动时的真法速与混合曲率](results/R940-a-smooth-start-of-the-large-opposite-disk-clocks-requires-initial-mixed-curvature-on-the-free-annulus.md)及[真刚圈细分的有限厚度代价](results/R940-arbitrarily-many-narrow-rigid-framed-rings-cannot-amplify-a-one-ppm-motion-into-the-required-large-displacement.md)。旋转实初形不能用材一喷时间 C¹ 启动相反线性角钟；对近旋转初环速度价按其偏差倒数增长。若用两真径刚圈逐节传姿，1 ppm 下误差累计为 O((1+D₀/a)L(e+h/R))；在 L≤5.61R、a≥1.8R、D₀≥9.3R 时，任意多宽≤.05R 的此类节只能传不足 .277D₀。
+
+- [底盘最短路首次出圈的切向价](results/R940-a-first-exit-angle-excludes-even-2700-ppm-on-the-realized-eighty-percent-Airy-initial-annulus.md)。β=.37 例所有硬材两足比较虽过，初路≤L+.2401而任下口至同上标≥L−.0001，导致末测地起向与位移相反。该实际初度量已排 2700 ppm，连同两端谐钟可调的任意小初修一并排除。
