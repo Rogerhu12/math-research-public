@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2832：One rational Frobenius realizes both full-depth auxiliary functionals and the exact slope of one strict localization kernel
-
-一个标记分裂 Frobenius 等分布实现全深度一对真有限 Kummer 泛函。单处严格核最小对数阶的斜率恰为原通常可除余秩。[完整证明](results/R2832-one-rational-frobenius-realizes-both-full-depth-auxiliary-functionals-and-the-exact-slope-of-one-strict-localization-kernel.md)。
-
 ### R2833：All tame coefficients of the native wild measure are independent over the field of finite translations even at singular letters
 
 在研究素数本身的野轴，任意分裂驯 $p$ 群的全部角系数在有限平移分式域上线性无关，含奇异字母和裸水平值。所有固定有限平移的末纤维差矩阵最终满列秩。[完整证明](results/R2833-all-tame-coefficients-of-the-native-wild-measure-are-independent-over-the-field-of-finite-translations-even-at-singular-letters.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2834：Exact specialization degrees for every Galois subgroup in one elliptic family of minimal zero-cycles
 
 给每个最小零循环构造同一椭圆参数族，全解消曲线的几何 gonality 与算术无限点最低次数均精确。不可约 $E[p]$ 下任意椭圆参数族平移约回同一线性系。[完整证明](results/R2834-exact-specialization-degrees-for-every-galois-subgroup-in-one-elliptic-family-of-minimal-zero-cycles.md)。
+
+### R2835：Eliminating exterior prime directions by genuine multiples up to a set smaller than every logarithmic density bound
+
+固定 $q,k$ 的真整倍数逐个消去外素方向，除去数目对每个 $A$ 都为 $O(X/\log^A X)$ 的例外。旧表给统一首系数。[完整证明](results/R2835-eliminating-exterior-prime-directions-by-genuine-multiples-up-to-a-set-smaller-than-every-logarithmic-density-bound.md)。
