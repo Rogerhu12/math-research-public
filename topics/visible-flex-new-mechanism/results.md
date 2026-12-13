@@ -390,3 +390,5 @@
 - 已证明 [球面圆铅笔全排](results/R940-no-nonconstant-circular-pencil-on-a-smooth-sphere-even-with-an-arbitrary-flat-set.md) 任意平点集亦刚；收缩补分量及分支Hopf延拓，含多口。续实消近端盘。
 
 - [初态等温真盘上固定材料权的有号曲率差只有线性谱价](results/R940-signed-material-curvature-tests-have-linear-metric-error-in-an-initial-isothermal-disk.md)。主 Beltrami 坐标的位移和新面积下的 log 导率都显式可控，无须末材图导数。1 ppm、单位真平盘且末态 |K|≤1，若测试权梯度与 Laplace 上界均为1，积分绝对差<.000013445；完整等温图组可分片相加。
+
+- R940 已证明 [全角换轴实增](results/R940-exact-exchange-distance-on-the-whole-sphere-and-simultaneous-ascent-with-normalized-thickness.md) 三镜球取全材三维差最大值正好等于换轴最优标距；有限活动下与归一管及腰差真同增。续离轴最优形。
