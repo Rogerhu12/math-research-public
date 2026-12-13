@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3183（One absolute valuation on any wild label recovers the original unary degree up to the first cyclotomic threshold）**。任一至少二层野标签的原普通对数和，一次绝对赋值读出 $\min(\lambda_p,p-1)$。其最小值等价于原一元导数为单位。[完整证明](results/R3183-one-absolute-valuation-on-any-wild-label-recovers-the-original-unary-degree-up-to-the-first-cyclotomic-threshold.md)。
+
 - **R3182（Sharp finite degrees for simultaneous point norms and principalization of usual torsors with every original elliptic Kummer field preserved）**。任意数域上阿贝尔簇的次 $n$ 可分层整范数方程在任意充分大的 $n$ 倍数 $d$ 有对称群点域见证，$d/n$ 可与 $n$ 互素。只取 R2922 各实际点域的复合仍消全部原通常群，同时保持全部椭圆仿射 Kummer 数据。[完整证明](results/R3182-sharp-finite-degrees-for-simultaneous-point-norms-and-principalization-of-usual-torsors-with-every-original-elliptic-kummer-field-preserved.md)。
 
 - **R3181（The exact original central order in the pole and zero distances of a moving multiplier at a fixed point）**。固定有理非挠点，变动差分倍乘数。在阶 $(p-1)p^r$ 的本原根处，深 $h$ 逆的首极系数赋值恰为 $((p-1)u-1)p^r+(d_p-h)r+1+d_p+b$（充分大 $r$）。每极有 $h$ 个等距单零，零距 $D_{r+1}-pD_r$ 在 $h=4$ 趋正无穷即足。R3384 外盘取迹仅改常数项。[完整证明](results/R3181-the-exact-original-central-order-in-the-pole-and-zero-distances-of-a-moving-multiplier-at-a-fixed-point.md)。
