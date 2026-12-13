@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[真实轨道有限时结点的三角弹簧检验](results/R940-a-finite-cotangent-test-for-the-fixed-physical-motion-with-free-vertex-registrations-at-the-time-knots.md)。任意目标顶点，免定向，按块累计余、最小时面积、顶点跳量即得同真像全谱。准匀网保顶点标。固定轨道极限充要，含 142 段原标保形能<5.619·10⁻⁹。 续变物与结点配合。
+
 [同一真像轨道的近登记换连续 C² 精确登记](results/R940-uniformly-near-isometries-on-a-fixed-physical-movie-can-be-replaced-by-exact-ones-with-their-marked-tracks.md)。全谱误趋零即每项材迹可 C⁰ 逼近，保严格宏标。仅需固定 C² 像，免跨级时间模及初等距群离散。 续真像上的有限弹簧法。
 
 [弱标量能量与总面积转全谱](results/R940-weak-scalar-energy-and-total-area-recover-uniform-metrics-even-from-folded-degree-one-maps.md)。任折叠度一图，非负 Lip 测试只查半迹上余与总面积下亏 δ，同真物重标得全谱 O(δ¹ᐟ³)，材位 L² 同阶，原嵌入保 C⁰。直径 h 材块半迹积分后再取正部总计，代 δ+h²。 续真实离散顶点版。
