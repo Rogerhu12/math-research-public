@@ -32,15 +32,15 @@
 
 ## C exact jet extension
 
-当前在三圈闭球的较窄版本上补共同度量。
+当前做配对反弯四边闭球的两个等距极盘。
+
+[配对反弯四边与有真共轭周期的厚闭球](results/R940-a-closed-sphere-with-a-true-conjugate-period-four-paired-turns-and-two-open-metric-disks.md)。已证 D₀<9.82、管≥1、终材>3.04、去标>1.10；中带共 g，窄翻沿同保面积>69.2，余两盘。整翻沿同保>117.9但满长端点排除，附闭网格。
 
 [三圈闭壳全盘网格及宽度上界](results/R940-a-common-triangulation-of-the-three-oval-shell-and-a-quantitative-limit-on-the-widths-retained-in-an-isometric-replacement.md)。已证八盘各为指定点放射图，附全闭 OBJ 程序。保原站标换盘时，误差≤.001 强制 W+w<.80，原 .79/.33 所需误差>.17。
 
 [整闭厚球含三条正宽动环](results/R940-a-closed-thick-sphere-carrying-three-full-moving-ovals-and-more-than-sixty-seven-units-of-common-metric.md)。已证 R² 中单凹肩外达2可在空间与另一凸肩求交，整单位偏球壳相对磨光保共 g 面积>67.29、D₀<9.64、reach≥.97；295/324 材≥2.95，去标>.05。
 
 [三正交动卵形与六轴平交](results/R940-three-orthogonal-ovals-sharing-six-flat-crossings-move-with-one-metric-on-a-thick-octahedral-neighborhood.md)。已证同 g 八个三角洞，闭带宽 .50/.20/.20、面积>21.89、全时异号 r=.97。初 D<9.63，25/27 同姿两宏≥3 和>.19，终材≥3.24；附焊合 OBJ 脚本。
-
-[第 5 弯与臂间同一条测地线排除长引版](results/R940-one-geodesic-between-the-fifth-bend-and-the-arm-obstructs-the-long-lead-filling-at-the-forced-radius.md)。已证初径迫 r>.923，第 5 弯 19/20 对臂 .35 在初及 17/24 两姿由十套四元数矩阵给同长同角全排，592 叶，余量>.00012。
 
 ## D cap　Bour 环面的共同度量
 
