@@ -234,3 +234,5 @@
 - 2026-12-13 21:00:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十七姿近最优靶](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 第十一层全姿自由，采样33.033→27.376 ppm，9与2下价27.3728。续移动真弧。
 
 - 2026-12-13 21:02:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 [去掉全部镜线例外](results/R940-tangential-squares-through-a-mirror-remove-the-wall-exception-in-the-sphere-tests.md) 反向双矩、任意分叉判据均免镜面测试，法向格点配对给切平方。续排压双饱和。
+
+- 2026-12-13 21:03:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[真199站联动](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 冻结中球首步全程采样控制95.452 ppm，199站焦<.999917，插值焦达1.006614。续正权时间改场及硬约束。

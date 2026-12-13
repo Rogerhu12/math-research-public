@@ -337,3 +337,23 @@ Update the trial center by ellipsoid cuts using the two attaining displacement d
 | 12 | 27.372874 | 27.375673 |
 
 The final pair attaining the lower test has labels 9 and 2 at $v=.2044663,\theta=.96796878910$. Recomputing with up to 140 cuts gives the same final upper estimate, while the mean tensor costs 49.25543 ppm. The initial label's sampled intercept difference 0.89649397721 divided by twice its sampled maximum radius 1.49320439456 gives 0.30019131. The largest sampled focal product with .298699 was .997786 rounded up. This refinement changes real positions and the comparison tensor. Neither convergence at a frozen metric nor an intervening motion follows from the seventeen tests.
+
+## Simultaneous physical changes at 199 stations of the fixed-middle path
+
+**Numerical evidence, missed focal bound.** [199-node whole movie correction](https://github.com/Rogerhu12/math-research-public/blob/d0798eb20750f13994550d1f598a44497a6921a8/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/d0798eb20750f13994550d1f598a44497a6921a8/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49162612348, archive 16697031677 SHA-256 f2904e52625900ffd844e798e74f202f5ec3372a7ecb0d2fb13d941f7865a338. The initial launch 49162414606 stopped on the first report because the RMS entry is scalar. The working script reads it separately.
+
+Reconstruct the [actual 142-piece family](../results/R940-the-entire-142-piece-movie-at-128-ppm-with-the-original-middle-metric.md) with both compact position repairs and all original clocks. The old comparison is the induced metric of the unmodified central configuration. Use the first half only, extending the second by exchange. Add a spatial field at each old affine endpoint and midpoint, and at local times $0,5/32,1/2,27/32,1$ on each cubic. Count shared endpoints once, giving $43\cdot2+28\cdot4+1=199$ positions. Hold position 198 unchanged. At each other position solve with 9959 spatial variables including the polar corrections, then interpolate the displacement in local time by the unique quadratic or quartic. At the initial station the solver also charges loss of intercept gap or excess radius.
+
+Test on 78744 sites of the material quadrant. Every time polynomial on both halves of each single piece is priced by its Bernstein control norms, of degree four or eight for the tensor residual. This last step uses an ordinary floating inverse, and all numbers are numerical diagnostics. The focal column checks the time interpolation nodes of the Bernstein conversion at radius .298773. Each row concerns all pieces of that type on the first half, plus their copies by symmetry.
+
+| update | original pieces | max time-site ppm | time-control ppm | focal |
+| --- | --- | ---: | ---: | ---: |
+| 1 | affine | 95.45107 | 95.45107 | 1.00071026 |
+| 1 | cubic | 76.42212 | 79.06961 | 1.00661380 |
+| 2 | affine | 103.65125 | 103.65125 | 1.01092355 |
+| 2 | cubic | 74.60860 | 76.51968 | 1.00271503 |
+
+Before the first change the maximum sampled at the movable stations was 97.20690 ppm and the maximum focal product there .99840066. After the first change all these station products were below .999917 but intermediate times already lose the bound. At the second change the vertex merit trading height and focal headroom against strain let the error rise on the first links. These two defects suggest using positive piecewise linear interpolation of the correction with a denser clock and a separate hard restriction on the metric peak. Output SHA-256 for layer-0.npy and layer-1.npy respectively
+
+- 71c3ace2b6ef4fe63932d1c60509381b02b709c6657736dc6f58ae17aa1c511f
+- 746f24ea7e99722bcd3a8b2bc612e7d81aa833359a6883cd1b6361f8bd1651c5
