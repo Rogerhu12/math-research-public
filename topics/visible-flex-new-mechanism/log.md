@@ -370,3 +370,5 @@
 - 2026-12-13 11:35:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [双端穿肩](results/R940-two-terminal-sectors-through-both-shoulders-and-exact-projection-bounds-on-smooth-spheres.md) 四盘球添宽1.26双端通高实扇穿肩入球，共靶增>9.73面积，等号路径分类使光顺闭物全初路三维双法价零损。D₀<9.990管>1材>3.384像>1.397。续四盘。
 
 - 2026-12-13 11:40:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 [负曲率整盘独立边弧](results/R940-independent-space-motions-and-Cauchy-data-on-whole-arcs-of-a-deep-negatively-curved-disk.md) 固定g全时到3.65，横投影分离的各弧可独立改两二型量及六维起位，整邻域可各作真刚动。管>1、D₀<9.95、材>3.04像正，任等距返过双宏。续对边。
+
+- 2026-12-13 11:42 UTC [深槽平盘的真实补核与第二张精确大盘](results/R940-a-deep-material-core-a-second-exact-disk-and-an-area-test-for-the-hairpin-return.md)。缺盘必有同一材点距整 rim>4.2229，球的补面积>69.3499。相同有管闭母可保两张面积合计>128.72 的精确平盘，只余单环；未改变设计的原管首末总面积已排任材配准的 5.72 ppm。 对应前盘真实物理钟和余环宽度均取原闭母。

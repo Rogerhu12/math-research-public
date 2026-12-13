@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [深槽平盘的真实补核与第二张精确大盘](results/R940-a-deep-material-core-a-second-exact-disk-and-an-area-test-for-the-hairpin-return.md)。缺盘必有同一材点距整 rim>4.2229，球的补面积>69.3499。相同有管闭母可保两张面积合计>128.72 的精确平盘，只余单环；未改变设计的原管首末总面积已排任材配准的 5.72 ppm。
 - [真厚闭球上全相位单指数右逆](results/R940-the-closed-Airy-sphere-admits-a-common-static-right-inverse-of-single-exponential-phase-cost.md)。在已闭 Airy 球改极端 k，光程应力延拓到极心且乘 ε 后趋于非零第2模，与角应力在极心独立。所有偶频共一静态经向项同时命中两行，固定阶代价≤Ce^{Cm}。
 - [极点两应力高频代价至多单指数](results/R940-a-single-exponential-price-for-two-phase-rows-at-a-pole-with-fractional-radial-curvature.md)。局部 K 有非零 r^{10/3} 项，极处小各向异性且两应力独立时，首阶高模共线，次阶 Hessian 行列式给分离量 μ^{2m}m^{-20/3}。
 - [Airy 球整腰与负带可同姿配准](results/R940-all-waist-labels-and-the-negative-belt-of-the-Airy-sphere-stay-below-the-required-quarter-turn-motion.md)。双镜凸平腰在整段弧长钟下离半径 r+π(C−r)/4 的圆至多 π(C−r)/4，轴转配准所有角移；原极径>4.05，r=.53 时整腰误差<.18230D₀，负带及两极的 .90 内径邻域亦低于 .30D₀。

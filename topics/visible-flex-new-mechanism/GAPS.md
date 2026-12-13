@@ -6,6 +6,8 @@
 
 ## 目前最接近的闭球
 
+[深槽平盘的真实补核与第二张精确大盘](results/R940-a-deep-material-core-a-second-exact-disk-and-an-area-test-for-the-hairpin-return.md)。缺盘必有同一材点距整 rim>4.2229，球的补面积>69.3499。相同有管闭母可保两张面积合计>128.72 的精确平盘，只余单环；未改变设计的原管首末总面积已排任材配准的 5.72 ppm。
+
 [Airy 球整腰与负带可同姿配准](results/R940-all-waist-labels-and-the-negative-belt-of-the-Airy-sphere-stay-below-the-required-quarter-turn-motion.md)。双镜凸平腰在整段弧长钟下离半径 r+π(C−r)/4 的圆至多 π(C−r)/4，轴转配准所有角移；原极径>4.05，r=.53 时整腰误差<.18230D₀，负带及两极的 .90 内径邻域亦低于 .30D₀。
 
 [同一固定非零腰振幅的全阶闭球族](results/R940-one-all-orders-deformation-changing-the-images-around-a-fixed-exact-angular-motion.md)对同一 δ 族、同一时域给每阶误差 ≤Cₙ|δ|ⁿ，任两刻像距 ≥c|δ||t−s|，材幅 >.52|e||t−s|，初径<4.4、管≥.53。固定 δ≠0 的误差收敛和三成材幅仍缺。[严格正曲率区的角向指数衰减](results/R940-positive-curvature-of-a-rotational-C2-metric-forces-exponential-angular-decay-even-for-C2-embeddings.md)仅需 C² 旋转度量及 C² 实嵌入。紧正子带上的旋转应力不能给逐频幂次代价。若零曲率圈有逐频幂次迹下界，按频率向该圈缩小支持则可保全频光滑静态控制；真实闭球的该迹仍待证。
