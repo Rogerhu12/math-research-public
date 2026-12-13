@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2858：Strict symmetric-square classes in one-point division fields and a height bound for the first layer
-
-在固定非 CM 秩二曲线的单点 $p^m$ 除点塔上，严格对称平方类长度至少为 $(r-1)m-\min(m,e_p(P))$，其中 $r$ 是原通常主部余秩。若原 $\Sha[p]$ 维数至少二，则一次除点域可取次数 $p^2$、生成点典范高 $O(1/p)$ 并有非零严格类。[完整证明](results/R2858-strict-symmetric-square-classes-in-one-point-division-fields-and-a-height-bound-for-the-first-layer.md)。
-
 ### R2859：An entrywise double reciprocity table on the same physical directions and a prime-supported real representative
 
 在 $K(\mu_t)$ 的逐项互反表上，原正反角分别读两个指定特征；固定模 $q^h$ 的有理剩余类后，真实末因子的整张逆表仅受一个和式限制。相应全正范数一代表只支撑于 $q$ 上方且具有精确高度主项。[完整证明](results/R2859-an-entrywise-double-reciprocity-table-on-the-same-physical-directions-and-a-prime-supported-real-representative.md)。
+
+### R2860：Actual norms through every wild ring-class depth and the complete local CM sphere with a study-unit original Brandt reading
+
+第二 CM 域的扇区及整球给出贯穿所有野层的实际范数；整球读原 Brandt 差的倍数模 $p$ 为 $h a_p^{a-2}(a_p^2-1)$，密度 $1/4$ 的研究素数在全部 $a\ge2$ 同时保单位，并能连同原角合成域一起取全局范数。[完整证明](results/R2860-actual-norms-through-every-wild-ring-class-depth-and-the-complete-local-cm-sphere-with-a-study-unit-original-brandt-reading.md)。
