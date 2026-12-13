@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3304（Torsion translates couple the two actual halving obstructions to any prescribed depth of the linear CM Frobenius）**。扭点平移可把两条真实二除障碍同任意深的线性 CM Frobenius 首个未定数位相联，在指定射线上仍有对数量级的本原定位素数。[完整证明](results/R3304-torsion-translates-couple-the-two-actual-halving-obstructions-to-any-prescribed-depth-of-the-linear-cm-frobenius.md)。
+
 - **R3303（The exact distribution of the missing digits of one original graph point at a fixed split prime through the entire wild tower）**。固定同一分裂辅助素数贯穿野塔，给原图顶点的丢位数与 Frobenius 坐标的联合分布；所选开集内几乎处处丢位数有限而不依赖深度。[完整证明](results/R3303-the-exact-distribution-of-the-missing-digits-of-one-original-graph-point-at-a-fixed-split-prime-through-the-entire-wild-tower.md)。
 
 - **R3302（The exact congruence depth of every signed old CM vector with the entire genuinely new lattice at arbitrary inert marks）**。任意有限惰标记和有号真新整格到原旧向量的逐系数同余深度恰为最小 $v_p(q+1)$（普通非例外处）。通用权一 CM 及积分 Eisenstein 乘积同时给唯一分支上每个野角色的普通投影单位与扭中心非零。[完整证明](results/R3302-the-exact-congruence-depth-of-every-signed-old-cm-vector-with-the-entire-genuinely-new-lattice-at-arbitrary-inert-marks.md)。

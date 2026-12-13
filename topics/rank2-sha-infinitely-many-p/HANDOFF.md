@@ -45,3 +45,7 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 ### R3303：The exact distribution of the missing digits of one original graph point at a fixed split prime through the entire wild tower
 
 固定同一分裂辅助素数贯穿野塔，给原图顶点的丢位数与 Frobenius 坐标的联合分布；所选开集内几乎处处丢位数有限而不依赖深度。[完整证明](results/R3303-the-exact-distribution-of-the-missing-digits-of-one-original-graph-point-at-a-fixed-split-prime-through-the-entire-wild-tower.md)。
+
+### R3304：Torsion translates couple the two actual halving obstructions to any prescribed depth of the linear CM Frobenius
+
+扭点平移可把两条真实二除障碍同任意深的线性 CM Frobenius 首个未定数位相联，在指定射线上仍有对数量级的本原定位素数。[完整证明](results/R3304-torsion-translates-couple-the-two-actual-halving-obstructions-to-any-prescribed-depth-of-the-linear-cm-frobenius.md)。
