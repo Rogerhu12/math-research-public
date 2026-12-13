@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [整闭厚球含三条正宽动环](results/R940-a-closed-thick-sphere-carrying-three-full-moving-ovals-and-more-than-sixty-seven-units-of-common-metric.md)。已证 R² 中单凹肩外达2可在空间与另一凸肩求交，整单位偏球壳相对磨光保共 g 面积>67.29、D₀<9.64、reach≥.97；295/324 材≥2.95，去标>.05。
 - [三正交动卵形与六轴平交](results/R940-three-orthogonal-ovals-sharing-six-flat-crossings-move-with-one-metric-on-a-thick-octahedral-neighborhood.md)。已证同 g 八个三角洞，闭带宽 .50/.20/.20、面积>21.89、全时异号 r=.97。初 D<9.63，25/27 同姿两宏≥3 和>.19，终材≥3.24；附焊合 OBJ 脚本。
 - [第 5 弯与臂间同一条测地线排除长引版](results/R940-one-geodesic-between-the-fifth-bend-and-the-arm-obstructs-the-long-lead-filling-at-the-forced-radius.md)。已证初径迫 r>.923，第 5 弯 19/20 对臂 .35 在初及 17/24 两姿由十套四元数矩阵给同长同角全排，592 叶，余量>.00012。
 - [同一条材测地线的四元数端角二次型](results/R940-quaternion-endpoint-forms-for-one-material-geodesic-with-fixed-chord-and-frame-in-each-pose.md)。已证弦给四元数两复分量正交，Bessel 约束配连续 Green 余项，消去内点成四阶矩阵，对同两材角同长度作全姿检验。
