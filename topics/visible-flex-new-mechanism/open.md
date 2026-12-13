@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[142 段的全像保留与二次积分修正](results/R940-the-fixed-142-piece-sphere-admits-a-quadratic-scalar-energy-correction-preserving-every-image-and-the-axis-marks.md)。同三镜轴标，归一半迹正部全时积分<1.473 ppm，若 A≤23.35 则<.599 ppm。任度一，另有粗导界时本身即嵌入。未给全谱达标。 续全时面积与粗导实界、保管归一。
+
 [真实轨道有限时结点的三角弹簧检验](results/R940-a-finite-cotangent-test-for-the-fixed-physical-motion-with-free-vertex-registrations-at-the-time-knots.md)。任意目标顶点，免定向，按块累计余、最小时面积、顶点跳量即得同真像全谱。准匀网保顶点标。固定轨道极限充要，含 142 段原标保形能<5.619·10⁻⁹。 续变物与结点配合。
 
 [同一真像轨道的近登记换连续 C² 精确登记](results/R940-uniformly-near-isometries-on-a-fixed-physical-movie-can-be-replaced-by-exact-ones-with-their-marked-tracks.md)。全谱误趋零即每项材迹可 C⁰ 逼近，保严格宏标。仅需固定 C² 像，免跨级时间模及初等距群离散。 续真像上的有限弹簧法。
