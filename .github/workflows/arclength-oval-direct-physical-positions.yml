@@ -51,7 +51,23 @@ jobs:
           echo 'a94cb272b1f6525ca45a7fb00f431acb7aed361053222409be4d4eb6375fd2fa  previous.zip' | sha256sum -c -
           unzip -p previous.zip 'local-0.npz' > 'annulus/local-0.npz'
           printf '%s  %s\n' 'd49334e13657a16d52481af53c673f65d2dce29f1f09031d466fa5e3111db0f6' 'annulus/local-0.npz' | sha256sum -c -
-      - name: Correct the seventeen poses on all new knots and midpoints with spectral trace balancing
+          for delay in 0 75 150 300 600 900 1200 1800; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16602995023/zip" > parent.zip; then break; fi
+          done
+          echo '9c3c7c1691024be582eb9a39143ac84eeab883ac36e9ce1fde05c12c5165da55  parent.zip' | sha256sum -c -
+          mkdir -p annulus
+          unzip -p parent.zip 'pivot-1.npz' > 'annulus/five-pivot-1.npz'
+          echo '5942790f92722618220befc2fcbd3d9fac09b523be2e8bd3d369476e1827768a  annulus/five-pivot-1.npz' | sha256sum -c -
+          id=16663266795
+          for delay in 0 60 180 420 960 1800; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > previous.zip; then break; fi
+          done
+          echo '0e03dd2638fa95a32fa8c7bac829bef6a3b919f1c1bb98729354b574aec7c688  previous.zip' | sha256sum -c -
+          unzip -p previous.zip 'local-0.npz' > 'annulus/five-local-0.npz'
+          printf '%s  %s\n' 'cda9c84f973b025f7d4aaa68a4a581d538ffd24dd12a34d64f9963e2dbd0dc5c' 'annulus/five-local-0.npz' | sha256sum -c -
+      - name: Compare time interpolants and full spatial jet distributions on two distinct branches
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
