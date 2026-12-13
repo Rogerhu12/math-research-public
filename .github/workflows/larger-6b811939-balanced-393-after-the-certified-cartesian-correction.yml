@@ -1,0 +1,137 @@
+name: Balance the complete signed 393 record after Cartesian correction on fifteen intervals
+on:
+  push:
+    branches: [larger-6b811939-physical-1049]
+    paths: [.github/workflows/larger-6b811939-balanced-393-after-the-certified-cartesian-correction.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  polar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Pull main and read the governing README differences
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff --exit-code "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: all-393-signed-and-variance-reduction
+          run-id: 49118422933
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: archive
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: recovered-early-signed-prices
+          run-id: 49125180160
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: early
+      - name: Verify all incident pairs using exact rational arithmetic
+        run: |
+          set -euo pipefail
+          cat > balance.py <<'BALANCE'
+          from pathlib import Path
+          from fractions import Fraction as F
+          from math import nextafter,inf,isfinite
+          import hashlib,json
+
+          def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+          def up(f):return nextafter(float(f),inf)
+          def down(f):return nextafter(float(f),-inf)
+          D=10**9
+          K=2**55
+          first=next(Path('archive').rglob('all-393-comparison.json'))
+          added=next(Path('early').rglob('early-signed-prices.json'))
+          assert sha(first)=='42160f25a2e6d0eb331bd88c05de30218ff4d756168e6d7e8679fbf28cfac3c4'
+          assert sha(added)=='c0ccbfebc05c4f525533d0816b006b8342973bb3381dee402f9159a391b625d7'
+          old=json.loads(first.read_text());new=json.loads(added.read_text())
+          assert new['selection']=='de64b1efacacd9d406e1f711165a7b43ac2fc102598f0db35ea3c971bb829620'
+          p=old['whole']
+          u=new['prices']['2']
+          assert len(p)==392 and len(u)==15 and max(map(max,u))==new['upper']
+          assert all(pair==[max(a,b) for a,b in zip(w,y)] for pair,w,y in zip(u,new['prices']['0'],new['prices']['1'],strict=True))
+          assert all(len(x)==2 and max(map(abs,x))<10 for x in p+u)
+          base=[[F(a),F(b)] for a,b in p[:12]+u+p[27:]]
+          assert max(max(r) for k,r in enumerate(base) if k<12 or k>=27)==old['flags']['exterior']
+
+          def solve(rows,lock=False):
+              pairs=[]
+              for k in range(393):
+                  a,b=[max(z) for z in zip(*rows[max(k-1,0):k+1],strict=True)]
+                  assert min(D-a,D+b)>0
+                  def cost(n):
+                      q=F(n,K)
+                      return max(a-q*(D-a),b+q*(D+b))
+                  center=K*(a-b)/(2*D+b-a)
+                  i=center.numerator//center.denominator
+                  pinned=k in (0,392) or lock and 12<=k<=27
+                  L=cost(0) if pinned else cost(center)
+                  choices=[0] if pinned else [i,i+1]
+                  best=min(choices,key=lambda j:(cost(j),abs(j)))
+                  assert abs(F(best,K))<F('6e-9')
+                  pairs.append([best,cost(best),L])
+              top=max(t for n,t,l in pairs)
+              lower=max(l for n,t,l in pairs)
+              # Reduce the count of changed poses, then their absolute amplitudes.
+              use=[];bounds=[]
+              for k,(n,z,l) in enumerate(pairs):
+                  a,b=[max(v) for v in zip(*rows[max(k-1,0):k+1],strict=True)]
+                  x=K*(a-top)/(D-a);y=K*(top-b)/(D+b)
+                  lo=-((-x.numerator)//x.denominator)
+                  hi=y.numerator//y.denominator
+                  assert lo<=n<=hi
+                  v=max(lo,min(0,hi))
+                  q=F(v,K)
+                  assert abs(q)<F('6e-9') and abs(v)<=abs(n)
+                  use.append(v)
+              assert use[0]==use[-1]==0
+              for j,(a,b) in enumerate(rows):
+                  values=[]
+                  for n in use[j:j+2]:
+                      q=F(n,K);values.extend((a-q*(D-a),b+q*(D+b)))
+                  bounds.append(max(values))
+              assert max(bounds)==top and lower<=top
+              return dict(upper=up(top),infimum=down(lower),gap=up(top-lower),qnum=use,
+                 maxnum=max(map(abs,use)),count=sum(n!=0 for n in use),
+                 largest=[[j,up(a),up(b),up(bounds[j]),use[j],use[j+1]] for j,(a,b) in
+                     sorted(enumerate(rows),key=lambda x:-bounds[x[0]])[:24]],pieces=[up(x) for x in bounds])
+
+          paths=[]
+          for native in (False,True):
+              tick=F('.000166') if native else F(0)
+              rows=[[x+tick for x in r] for r in base]
+              for lock in (False,True):
+                  doc=solve(rows,lock)
+                  z=F(doc['upper'])
+                  assert z<2
+                  correction=F('.00000003')
+                  g1=F('1.49281027626')-z-correction-F('.01177')
+                  g2=F('1.48150946718')-z-correction-F('.01245')
+                  doc.update(native=native,lock=lock,gain_original=down(g1),gain_compact=down(g2))
+                  paths.append(doc)
+                  print('BALANCED_CLOCK',native,lock,doc['upper'],doc['infimum'],doc['gap'],doc['count'],doc['maxnum'],doc['gain_original'],doc['gain_compact'],flush=True)
+                  print('BALANCED_LIMITS',doc['largest'][:8],flush=True)
+          print('UNSCALED_LIMITS',[(i,[up(q) for q in r]) for i,r in sorted(enumerate(base),key=lambda x:-max(x[1]))[:15]],flush=True)
+          out=Path('balanced-393.json')
+          out.write_text(json.dumps(dict(original=sha(first),steps=sha(added),den=K,paths=paths),separators=(',',':'),allow_nan=False)+'\n')
+          print('BALANCED_ALL',sha(out),flush=True)
+          BALANCE
+          python3 balance.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: balanced-signed-393
+          path: |
+            balanced-393.json
+            balance.py
