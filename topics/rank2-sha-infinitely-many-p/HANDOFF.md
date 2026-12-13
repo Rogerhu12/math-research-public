@@ -37,10 +37,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3175：One fixed ordinary modular logarithm for the entire inverse-weight diagonal and the exact Gauss cost at every wild depth
-
-强射线每个适用研究素上用一固定普通权二形式，在整条逆权对角上将原 Artin 行表示成模商对数有限和，逐个野深给出 Gauss 因子代价。[完整证明](results/R3175-one-fixed-ordinary-modular-logarithm-for-the-entire-inverse-weight-diagonal-and-the-exact-gauss-cost-at-every-wild-depth.md)。
-
 ### R3176：The geometric average has a complex slit continuation but true horizontal poles approach its factorial specialization at every prime
 
 几何平均逆在复平面有割线延拓，但每个有限素处均有真实横向极点趋向阶乘特化。[完整证明](results/R3176-the-geometric-average-has-a-complex-slit-continuation-but-true-horizontal-poles-approach-its-factorial-specialization-at-every-prime.md)。
+
+### R3177：Differential independence of all mixed prime inverses and the precise local pole filtration of the original source
+
+原 $G$ 在任意多个不同 CM 素理想处的各种混合差分逆，经部分分式去掉平凡关系后，在全部同源函数域加 $z$ 上微分代数独立。各生成元模 $p^2$ 本原时，带 Laurent 分子 $P$ 的混合逆在 Néron 参数整，当且仅当总深度减 $P$ 沿真对数方向的阶不超过原中心阶。[完整证明](results/R3177-differential-independence-of-all-mixed-prime-inverses-and-the-precise-local-pole-filtration-of-the-original-source.md)。
