@@ -357,3 +357,5 @@
 - 已证明 [四段完整实壁](results/R940-full-signed-longitudinal-curvature-control-on-unshrinking-ruled-walls-of-the-rounded-sphere.md) 固定宽.19、面积>4.82。仅动p六轴复位，固定负K直纹靶，任有限站独立实取纵率全窗及整段小C⁰变化。保管宏弦三积分，接四盘。
 
 - [整圈对三极及两实压缩盘](results/R940-the-second-convex-meridian-clears-all-three-poles-and-its-compression-disk-stays-on-one-side-of-the-first.md)全时严证两号.87及盘内部分离。余原螺线与新圈全时全纬。
+
+- [首末两个非零钟窗内整旧螺线](results/R940-the-entire-old-screw-and-the-second-convex-meridian-pass-both-center-tests-on-two-positive-pitch-windows.md)对第二闭经圈全周的两号0余，同一凸芯钟和同一实物。
