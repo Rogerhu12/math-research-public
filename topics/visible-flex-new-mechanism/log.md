@@ -486,3 +486,5 @@
 - 2026-12-13 18:59:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [长弯两墙动直线与同靶出口](results/R940-two-flat-entries-with-moving-straight-lines-and-a-common-exit-around-the-long-bend.md) 两站.60→.30，面积>90、三积分及宏管过，整平口内活动线跨C³。续两远盘。
 
 - 2026-12-13 19:00:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[实二次时窗](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 半径.315，一阶峰.00033394，整时间系数上界在330408点支撑比例.00056739。焦为限。续三次联合和大幅。
+
+- 2026-12-13. [同一厚闭球上的第二个完整大幅动平柱](results/R940-a-second-complete-moving-flat-cylinder-on-the-same-thick-sphere-as-the-positive-macroscopic-belt.md)。保原正曲共g腰与两固定平极，再保高 .13、周长 2πR+.033 的整平柱全时同一确切产品度量；平柱自身材差>.315D₀，正腰>.326D₀，同刻去标距正。初径<3.01，全时管>.303。两条动环和固定极盘之间的自由补料尚须配同一靶。

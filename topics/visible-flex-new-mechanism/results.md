@@ -281,3 +281,5 @@
 - R940 已证明 [直段曲率代价](results/R940-the-curvature-cost-of-a-saturated-straight-geodesic-at-positive-limiting-error.md) C²停滞段从标量端出发须任近有σ(Kg−r²KA)<0，伸长差至多二次量。续较弱正则及宏幅。
 
 - 已证明 [长弯两墙动直线与同靶出口](results/R940-two-flat-entries-with-moving-straight-lines-and-a-common-exit-around-the-long-bend.md) 两站.60→.30，面积>90、三积分及宏管过，整平口内活动线跨C³。续两远盘。
+
+- [同一厚闭球上的第二个完整大幅动平柱](results/R940-a-second-complete-moving-flat-cylinder-on-the-same-thick-sphere-as-the-positive-macroscopic-belt.md)。保原正曲共g腰与两固定平极，再保高 .13、周长 2πR+.033 的整平柱全时同一确切产品度量；平柱自身材差>.315D₀，正腰>.326D₀，同刻去标距正。初径<3.01，全时管>.303。两条动环和固定极盘之间的自由补料尚须配同一靶。
