@@ -454,3 +454,5 @@
 - R940 已证明 [无载压力弧](results/R940-a-free-Lipschitz-pressure-arc-is-analytic-and-advances-along-a-fixed-axis.md) 只设C¹,¹面及局部Lipschitz图支撑，平移旋转两守恒量迫弧实解析且沿定轴前进，不能闭或无限绕。余分叉及非孤立压。
 
 - R940 已证明 [全时真面积输运](results/R940-the-actual-142-piece-sphere-has-exact-area-registration-and-integrated-half-trace-under-0562-ppm.md) A中<23.061359、全时<23.064，142真像保轴等比面积，均面积后全时同形式且积分半迹余<.562 ppm。续缩放管与全谱。
+
+- R940 已证明 [压力分叉九倍隙](results/R940-a-common-frame-a-factor-nine-slope-gap-and-no-tangential-splitting-at-a-pressure-junction.md) 无载汇点各臂共一主框，象限内异臂斜率比≥9，五阶排同切线分叉；两号均占>1/10时至多四臂。
