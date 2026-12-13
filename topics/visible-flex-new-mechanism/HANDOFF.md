@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：7b6325e0885c4253ec028e422173057786100ccd。
+最近已读公开根与本题 README 的提交：ab680a5663744f95d0bc860ca87d3a14e715a52c。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -56,4 +56,4 @@
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
-[D 全部硬片每对材点全时共弦长窗](results/R940-common-whole-motion-chord-intervals-on-all-the-prescribed-pieces-of-the-bending-arm-torus.md) 外腰对四臂155438盒，r=1.001，极限活跃平方余>10⁻¹²，可取充分小正磨宽；续切向及八盘。
+[D 两端切平面改进短弦上界](results/R940-an-endpoint-normal-improvement-of-the-short-chord-bound-rules-out-the-first-fixed-shoulder-filling.md) 首版整肩过全部普通弦窗，.68相弦>2.355、终相内距<2.34，仍排.006，续改外肩。

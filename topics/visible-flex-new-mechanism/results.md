@@ -394,3 +394,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - R940 已证明 [任阶有理标架全刚](results/R940-rational-material-frame-rigidity-for-arbitrary-pole-orders-without-collisions.md) 无碰撞定阶、任亏格，以守恒测度取闭测地叶，单个复旋转消去叶上全部极阶，闭合矛盾。续碰撞和消极。
 
 - R940 已证明 [任改输入的有限时秩门](results/R940-a-uniform-rank-test-on-separated-observations-even-when-the-metric-and-surface-vary.md) 保向2^r+1个等材幅级，在足够小应变时任逐姿去刚，第r+1个位置Gram特征值有统一正下界。可换M、g与全部空间基。
+
+- 已证明 [D 两端切平面改进短弦上界](results/R940-an-endpoint-normal-improvement-of-the-short-chord-bound-rules-out-the-first-fixed-shoulder-filling.md) 首版整肩过全部普通弦窗，.68相弦>2.355、终相内距<2.34，仍排.006，续改外肩。
