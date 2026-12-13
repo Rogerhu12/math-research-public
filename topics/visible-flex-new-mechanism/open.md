@@ -10,7 +10,7 @@
 
 ## A root　同一真实闭球上的两向度量
 
-[全时破对称解前的几条并行路线](notes/2026-12-13-1122-open-before-the-whole-time-perturbation-of-the-Airy-sphere.md)。下面继续在同一套输入上检查整时解。
+[全时破对称解前的几条并行路线](notes/2026-12-13-1122-open-before-the-whole-time-perturbation-of-the-Airy-sphere.md)。下面继续在同一套输入上检查整时解。 [深槽平盘](results/R940-turning-a-flat-disk-across-a-deep-bend-forces-both-displacements-under-every-isometric-return.md) 真闭球D₀<9.95、管>1、材>3.04像正。半径3.64实平盘同g，任闭等距返回若D₀≤10管≥1，延测地强迫材>3.03及像正。续穿越边缘接负肩。
 
 [固定背景全时全阶变形](results/R940-one-all-orders-deformation-changing-the-images-around-a-fixed-exact-angular-motion.md) 固定小e，单一闭球族gδ的全时全域误差对δ平坦（任N为O(|δ|ᴺ)），任两时像≥c|δ|Δt、材>.52|e|Δt，管≥.53、D<4.4。待固定非零δ及大幅。 一条光滑径向背景已同时具有全部偶频应力响应。要做的是在非零形变量上控制无穷列应力矩的反演费用，同时锁定材图光程和角共振。仅仅固定母面的e并不能代替固定δ。
 
