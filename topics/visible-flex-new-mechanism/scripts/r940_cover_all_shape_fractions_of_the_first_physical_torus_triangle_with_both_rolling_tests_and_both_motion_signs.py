@@ -95,7 +95,67 @@ def rolling_fractions(first,other,common,den,cap_a,cap_b,stop,report,save):
     save()
 
 
-def all_signed_marks(first,second,terminal,den,raw,cap):
+def exact_rigid_sweep(first,other,terminal,den,records,cap_a,cap_b):
+    """Certify both true marked rigid minima on the entire interval of initial shapes."""
+    cert=law.parent.certified;cert.DEN=den
+    def dot(x,y):return sum(a*b for a,b in zip(x,y))
+    def homogeneous_rotation(q,x):
+        s=q[0];v=q[1:];h=s*s-dot(v,v);m=2*dot(v,x)
+        return [h*x[j]+m*v[j]+2*s*(v[(j+1)%3]*x[(j+2)%3]-v[(j+2)%3]*x[(j+1)%3]) for j in range(3)]
+    def center(points,weights):
+        mean=[sum(w*x[k] for w,x in zip(weights,points)) for k in range(3)]
+        return [[a-b for a,b in zip(x,mean)] for x in points]
+    def matrix(A,B,weights):
+        energy=sum(w*(dot(a,a)+dot(b,b)) for a,b,w in zip(A,B,weights))
+        def scalar(q):
+            return dot(q,q)*energy-2*sum(w*dot(homogeneous_rotation(q,a),b) for a,b,w in zip(A,B,weights))
+        basis=[[int(i==j) for i in range(4)] for j in range(4)]
+        h=[[F(0) for j in range(4)] for i in range(4)]
+        for i in range(4):h[i][i]=scalar(basis[i])
+        for i in range(4):
+            for j in range(i):
+                t=scalar([v+w for v,w in zip(basis[i],basis[j])])
+                h[i][j]=h[j][i]=(t-h[i][i]-h[j][j])/2
+        return h
+    def positive(source):
+        a=[row.copy() for row in source]
+        for k in range(4):
+            if a[k][k]<=0:return False
+            for i in range(k+1,4):
+                t=a[i][k]/a[k][k]
+                for j in range(k+1,4):a[i][j]-=t*a[k][j]
+        return True
+    def average(a,b):
+        return [[(u+v)/2 for u,v in zip(x,y)] for x,y in zip(a,b)]
+    def all_positive(a,m,b,depth):
+        if not positive(a) or not positive(b):return False
+        if positive(m):return True
+        if depth==0:return False
+        l=average(a,m);r=average(m,b);c=average(l,r)
+        return all_positive(a,l,c,depth-1) and all_positive(c,r,b,depth-1)
+    rows=[]
+    for sign,record in zip((1,-1),records):
+        weights=[F(int(w),sum(map(int,record['weights']))) for w in record['weights']]
+        if sum(weights)!=1 or min(weights)<0 or len(weights)!=len(record['points']):raise ValueError('invalid signed witness')
+        charts=[center([cert.exact_point(net,q,0,0) for q in record['points']],weights) for net in (first,other,terminal)]
+        A,B,Y=charts;Y=[[sign*x[0],x[1],x[2]] for x in Y]
+        mid=[[(u+v)/2 for u,v in zip(a,b)] for a,b in zip(A,B)]
+        node=[matrix(x,Y,weights) for x in (A,mid,B)]
+        caps=[cap_a,(cap_a+cap_b)/2,cap_b]
+        def certifies(ratio):
+            v=[[[a-(ratio*cap)**2*int(i==j) for j,a in enumerate(row)] for i,row in enumerate(z)] for z,cap in zip(node,caps)]
+            a,m,b=v;control=[[2*m[i][j]-(a[i][j]+b[i][j])/2 for j in range(4)] for i in range(4)]
+            return all_positive(a,control,b,10)
+        lo=F(0);hi=F(1)
+        for _ in range(18):
+            ratio=(lo+hi)/2
+            if certifies(ratio):lo=ratio
+            else:hi=ratio
+        rows.append(dict(sign=sign,uniform_normalized_lower=str(lo),minimum_three_tenths=certifies(F(3,10))))
+    return dict(complete=bool(len(rows)==2 and all(v['minimum_three_tenths'] for v in rows)),witnesses=rows)
+
+
+def all_signed_marks(first,second,terminal,den,raw,cap,other_cap):
     cert=law.parent.certified
     law.DEN=den;cert.DEN=den
     variances=[]
@@ -127,6 +187,7 @@ def all_signed_marks(first,second,terminal,den,raw,cap):
         image=min(arb(v['image']).lower() for v in marks)
         if min(low)>arb(3)/10 and image>0:break
     if not marks:raise ArithmeticError('could not generate exact intermediate marked nets')
-    return dict(complete=bool(min(low)>arb(3)/10 and image>0),grid=len(marks)-1,
+    exact=exact_rigid_sweep(first,second,terminal,den,raw['weighted_marks'],cap,other_cap)
+    return dict(complete=bool((min(low)>arb(3)/10 or exact['complete']) and image>0),grid=len(marks)-1,quaternion=exact,
                 signed_lower=list(map(str,low)),unmarked_world_lower=str(image),
                 centered_rates=list(map(str,rates)),stations=marks)

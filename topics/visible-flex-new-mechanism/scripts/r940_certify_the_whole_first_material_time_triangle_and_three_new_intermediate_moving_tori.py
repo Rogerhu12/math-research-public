@@ -100,6 +100,7 @@ def main():
             if not np.array_equal(a[key],b[key]):raise ValueError('different fixed material target or clock')
         ref=a['reference_controls'];rd=int(a['reference_spatial_denominator']);pr=a['initial_product']
         f=a['log_metric'];fd=int(a['log_metric_denominator'])
+    K=K.astype(np.int64,copy=False);Y=Y.astype(np.int64,copy=False)
     w=F(int(pr[0]),8);c=F(int(pr[1]),int(pr[2]));eps=F(171,512)
     raw=json.loads((p/law.parent.OUT).read_text())
     initial_report=json.loads((p/'integral_cartesian_shift_updates_at_the_true_peak_times_of_the_certified_conformal_torus.json').read_text())
@@ -158,7 +159,7 @@ def main():
         out['all_embedded_fractions_separation']=dict(common_radius=str(rcommon),area_upper=str(area),
             exact_volume_coefficient=str(slope),hausdorff_coefficient=str(lo),
             law='lower times (1-first_edge_time) times abs(mixture1-mixture2)');save()
-    out['marks_on_all_fractions']=all_signed_marks(K[0],Y[0],K[-1],d,raw,cap);save()
+    out['marks_on_all_fractions']=all_signed_marks(K[0],Y[0],K[-1],d,raw,cap,other);save()
     out['first_edge_radius_by_shape_fraction']={};save()
     rolling_fractions(K[0],Y[0],K[1],d,cap,other,stop,out['first_edge_radius_by_shape_fraction'],save)
     out['all_fractions_all_435_and_marks']=bool(left==0 and out['marks_on_all_fractions']['complete']
