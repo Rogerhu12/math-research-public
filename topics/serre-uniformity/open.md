@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-an-explicit-absolute-bound-in-serre-uniformity-over-the-rationals**](results/R2119-an-explicit-absolute-bound-in-serre-uniformity-over-the-rationals.md) 已证明。给出绝对上界 C=10⁵T₀，其中 s=2^512000，k=2^(s^50)，T₀=2^(k³)。逐项控制截面、辅助分裂素及高度常数，使用已纳入的有效整数对数根基界。
+
+显式素界并不等于 37，尚需把所有较小异常素的有理点高度也压入可计算范围。 核对每个 p>37 的近满消失截面及总零点余量，推得统一高度和判定 37 的有限算法。
+
 [**R2119-serre-uniformity-over-the-rationals-by-a-common-radical-estimate**](results/R2119-serre-uniformity-over-the-rationals-by-a-common-radical-estimate.md) 已证明。对所有无 CM 的有理椭圆曲线证明存在绝对异常素数上界。用同一非裂正规化子标记集合覆盖两类椭圆值，推出全高度 5/6，再接仓库中的整数根基证明，得到 11/12 的矛盾。
 
 主目标的论证已闭合，尚需列明显式常数与精确的适用范围。未证明最优界 37。 写明截面代价、分裂素供给、三重参数和全部异常有理高度的显式上界。

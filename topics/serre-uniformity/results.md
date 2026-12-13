@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-an-explicit-absolute-bound-in-serre-uniformity-over-the-rationals**](results/R2119-an-explicit-absolute-bound-in-serre-uniformity-over-the-rationals.md) 已证明。给出绝对上界 C=10⁵T₀，其中 s=2^512000，k=2^(s^50)，T₀=2^(k³)。逐项控制截面、辅助分裂素及高度常数，使用已纳入的有效整数对数根基界。
+
 - [**R2119-serre-uniformity-over-the-rationals-by-a-common-radical-estimate**](results/R2119-serre-uniformity-over-the-rationals-by-a-common-radical-estimate.md) 已证明。对所有无 CM 的有理椭圆曲线证明存在绝对异常素数上界。用同一非裂正规化子标记集合覆盖两类椭圆值，推出全高度 5/6，再接仓库中的整数根基证明，得到 11/12 的矛盾。
 
 - [**R2119-integer-radical-inequalities-with-the-full-formal-proof-sources**](results/R2119-integer-radical-inequalities-with-the-full-formal-proof-sources.md) 已证明。已收齐并纳入整数 abc 经典版和有效版两套 Lean 证明的全部 585 个非 Mathlib 依赖源文件，明确指数 11/10 和对数阈值特化。
