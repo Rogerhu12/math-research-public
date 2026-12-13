@@ -55,3 +55,5 @@
 - [R3250](results/R3250-weighted-projection-test-for-marked-directions.md) 单一投影在双接触逐点可分时，无须方向场光滑或曲率假设，即有显式全时位移和各正峰的降幅判据。
 
 - [R3208](results/R3208-ball-average-material-graph.md) 球平均避免估计物面的曲率导数，保留两项梯度平方。足够小的价和局部曲率界待核。
+
+- [R3185](results/R3185-full-accuracy-through-the-next-waist-position.md) R2698 的 [.735,.73546875+2⁻⁵¹] 全域达标，新增部分 <.009904 ppb，二十二姿、三档与另一个达标区间都保留。
