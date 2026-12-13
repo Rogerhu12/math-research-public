@@ -358,3 +358,5 @@
 - [任意内登记的共形因子逐点必要门](results/R940-nearly-isometric-physical-annuli-with-identical-entire-clocks-must-also-match-their-interior-conformal-densities.md)及[两枚真实高 .0011 鼓包](results/R940-growing-two-small-bulges-detects-more-than-six-ppm-with-the-outer-clocks-exactly-fixed.md)。两外环全部真钟和模数相等时，任共同e登记于每一内盘都要过真实面积上下窗；平面主解的Harnack界给每个固定内紧区的密度差O(e log(1/e))。实际放大两鼓后全外钟仍恒、整管与双宏仍在；内盘真面积已排任两外圈保标登记≤6ppm；另以内禀极对定位加正K小球面积排所有全闭球登记≤2ppm。
 
 - R940 已证明 [只验截断光程](results/R940-an-optical-variation-on-a-truncated-sphere-suffices-for-exact-image-change.md) 每段光程在截极球面的一阶等距变化下能独立改变，即自动可选全部空间控制并转真变像。单负腰只须一条局部变化。续免验延入正领。
+
+- R940 已证明 [免延入正领](results/R940-the-positive-collar-can-be-dropped-from-the-optical-test.md) 截到末抛物圈，光程像空间不变；正侧临圈直应变的伴随延拓给出等号。单负腰只需闭负带，续腰线射击。

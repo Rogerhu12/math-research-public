@@ -10,7 +10,7 @@
 
 ## A root　大幅静母和实际整条运动
 
-续调深极盘或非平腰整球的两轴射影和高度差，核查冻结后的整球误差与同一实物的全时法管。
+续调深极盘或非平腰整球的两轴射影和高度差，核查冻结后的整球误差与同一实物的全时法管。 [免延入正领](results/R940-the-positive-collar-can-be-dropped-from-the-optical-test.md) 截到末抛物圈，光程像空间不变；正侧临圈直应变的伴随延拓给出等号。单负腰只需闭负带，续腰线射击。
 
 [只验截断光程](results/R940-an-optical-variation-on-a-truncated-sphere-suffices-for-exact-image-change.md) 每段光程在截极球面的一阶等距变化下能独立改变，即自动可选全部空间控制并转真变像。单负腰只须一条局部变化。续免验延入正领。 [外加密静母](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 143232点.155108D时峰.75504 ppm，焦半径.100359D，未证域内且角移恒像。续非平腰和再扩幅。 非平鞍腰星形余量版碰子午速度下限，改弧长。 [两隙逐步改形](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 十七姿0–2、9–11中点锁焦后峰8971、5860 ppm。先前联合峰36.224 ppm仍优。续换初物或联合路径。 [双带至截断光程的旧入口](notes/2026-12-13-1516-from-two-belts-to-the-truncated-optical-test.md)。
 
