@@ -39,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2955：The original wild central order in one overconvergent weight-one CM reading at the study prime itself
 
 在普通研究素数自身的超收敛权一形式上，一次旧复乘取值判别原野角中心是否单零。形式本身非零尚不足够。[完整证明](results/R2955-the-original-wild-central-order-in-one-overconvergent-weight-one-cm-reading-at-the-study-prime-itself.md)。
+
+### R2956：Unsquaring the actual horizontal toric reading and attaining the exact primary length with nonscalar auxiliary Frobenius
+
+在强普通射线上，非标量辅助素数的真水平读数在整群环上去掉平方后仍给原 Pfaffian 理想。一阶项在正密度的非标量辅助素数上达到通常主群半长。[完整证明](results/R2956-unsquaring-the-actual-horizontal-toric-reading-and-attaining-the-exact-primary-length-with-nonscalar-auxiliary-frobenius.md)。
