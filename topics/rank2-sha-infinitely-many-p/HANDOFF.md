@@ -32,14 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2786：Stretched-exponentially many independent low-height point fields on the same elliptic covering
-
-同一奇数阶通常覆盖、同一线丛至少有 $\exp(c\sqrt n\log n/\log\log n)$ 个恰度 $n$ 的有理基域点域，正规群 $S_n$，在最大可解域以 $A_n$ 联合线性不交。像零迹且高 $O_E(n\log n)$，每个非零倍仍生成原度 $n$ 域。[完整证明](results/R2786-stretched-exponentially-many-independent-low-height-point-fields-on-the-same-elliptic-covering.md)。
-
-### R2787：Five good primes and one integer Hecke denominator for every native row in a moving window
-
-五枚共同好素数给整数 Hecke 分母，整分离移动窗内所有 $t\ge X^{2/5+\varepsilon}$ 的允许行，例外素数组相对密度有固定幂节省。分母判据在每个大素数的全深度同时适用。[完整证明](results/R2787-five-good-primes-and-one-integer-hecke-denominator-for-every-native-row-in-a-moving-window.md)。
-
 ### R2788：One sign on all regular split supports and the exact first coefficient of the bounded cubic table in the true Heegner point quotient
 
 所有正则分裂支集及角深度共用一个符号。有界三次表首项与真两源 Heegner 点商首项由固定标量和参考表联系，单素任意深度不需修正。[完整证明](results/R2788-one-sign-on-all-regular-split-supports-and-the-exact-first-coefficient-of-the-bounded-cubic-table-in-the-true-heegner-point-quotient.md)。
+
+### R2789：Uniform square divisibility for torsion blocks up to three powers and the only two residual exceptions
+
+分裂 $p$、原周期 $p^m$ 的任意点域，设模挠块数 $e$、块大小 $b$、$\nu=(m-v_p(e))_+$。无任何域次数限制有 $v_p(b)\ge2\nu-3$。要低于 $2\nu$，原剩余类须在射影域前两野层主化，或落 R2785 唯一候选线。$p\nmid e$ 时只允许后者且各厚度可精确省一次。[完整证明](results/R2789-uniform-square-divisibility-for-torsion-blocks-up-to-three-powers-and-the-only-two-residual-exceptions.md)。
