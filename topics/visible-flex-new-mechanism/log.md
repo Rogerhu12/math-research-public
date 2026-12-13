@@ -284,3 +284,5 @@
 - 2026-12-13 15:33 UTC. Global route. Constructed a continuous globally thick physical path for the two signed deep disks. Both directional lengths are exact. The midpoint area and outward elliptic mass price the remaining return. [Proof and generator](results/R940-the-deep-same-signed-disks-have-a-continuous-thick-return-and-an-intrinsic-area-price-for-its-flat-midpoint.md).
 
 - 2026-12-13 15:40 UTC. Global route. Proved marked rigidity whenever two poses are rotational, even with arbitrary intervening embeddings, by the ordering of four actual meridian feet. [Proof](results/R940-two-rotational-poses-in-any-exactly-isometric-closed-movie-must-be-the-same-marked-rigid-shape.md).
+
+- 2026-12-13 15:33:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 [平腰双径独立](results/R940-both-waist-radii-and-arbitrary-finite-planar-waist-data-are-locally-free.md) 固定腰长的真闭静球可独立调长短轴与任有限腰标、法角喷，光程退化仍可；未给可行邻域大小。续管与整径。
