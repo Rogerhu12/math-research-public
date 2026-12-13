@@ -27,43 +27,64 @@ def pencil(X,P):
 
 shooting=r''''use strict';
 function newsolver(o={}){
- let {n=6,N=20,b=1,q=2.2,S=40,Nt=30,Nit=20,smallM=n,LL=0,Lr=.01,Nr=6,K=2*n+2}=o, ne=N+1, step=Math.PI/(2*N), pi=Math.PI, max=Math.max, abs=Math.abs;
+ let {n=6,N=20,S=40,Nt=30,Nit=20,K=2*n+2}=o, ne=N+1, step=Math.PI/(2*N), pi=Math.PI, max=Math.max, abs=Math.abs;
  function buf(n){return new Float64Array(n)}
  let D=buf(2*ne*ne);
  for(let i=0;i<=N;i++)for(let j=0;j<=N;j++)for(let k=1;k<N;k++){
  let w=4*k/N; D[i*ne+j]-=w*Math.sin(pi*k*i/N)*Math.cos(pi*k*j/N)*(j==0||j==N?.5:1);D[ne*ne+i*ne+j]+=w*Math.cos(pi*k*i/N)*Math.sin(pi*k*j/N)
  }
- // The initial parameter eta is the turning angle. Preserve theta as a state.
- let count=0;
+ // The initial parameter eta is the horizontal projected turning angle. Preserve theta as a state.
+ let q;
  let points=[];
-function centerline(c,y){
- for(let i=0;i<=N;i++){
-  let eta=i*step,p=4*ne+8+12*i,C=Math.cos(eta),S=Math.sin(eta);
-  y[p]=C;y[p+1]=S;
-  for(let k=0;k<n;k++){
-    let a=2*(k+1),w=c[k]*.5;
-    y[p]+=w*(Math.cos((1+a)*eta)/(1+a)+Math.cos((1-a)*eta)/(1-a));
-    y[p+1]+=w*(Math.sin((1+a)*eta)/(1+a)+Math.sin((1-a)*eta)/(1-a))
-  }
-  y[p+5]=1;y[p+6]=-S;y[p+7]=C;y[p+9]=C;y[p+10]=S;
+
+function raw(c,eta) {
+ let C=Math.cos(eta),S=Math.sin(eta),w=1,t=eta,v=0,v1=0,v2=0;
+ for(let k=0;k<n;k++){
+ let j=2*(k+1),co=Math.cos(j*eta),si=Math.sin(j*eta),u=c[k];
+ if(k%2===1){w+=u*co;t+=u*si/j}
+ else {v+=u*si;v1+=u*j*co;v2-=u*j*j*si}
  }
+ let a=Math.cos(v),d=Math.sin(v),J=Math.hypot(a,v1),n0=J/w,A=a*v2+d*v1*v1,D=J*J,B=A/D+d,Q=-B/J;
+ // Frames of the geodesic
+ let R=[C,S,0],E=[-S*a,C*a,d],P=[S*d,-C*d,a],T=R.map((x,i)=>(x*v1+P[i]*a)/J),N0=R.map((x,i)=>(x*a-P[i]*v1)/J);
+ return {w,t,a,v,v1,n0,J,Q,C,S,E,T,N0}
 }
 function waist(c,derived=false){
- let y=buf(4*ne+8+(derived?12*ne:0)),C=[1,1];
- for(let k=0;k<n;k++){let j=2*(k+1);C[0]+=c[k]/(1-j*j);C[1]+=c[k]*(-1)**(k+1)/(1-j*j)}
+ let y=buf(4*ne+8+(derived?12*ne:0)),xl=0,zl=0;
+ if(derived){
+ let O=buf(3*ne),NQ=4;
+ for(let i=0;i<N;i++){
+ let off=i*3;for(let v=0;v<3;v++)O[off+3+v]=O[off+v];
+ for(let j=0;j<NQ;j++){
+ let x=(i+(j+.5)/NQ)*step,d=step/(2*NQ);
+ for(let k of [-1,1])for(let l of [-1,1]){
+ let q=l<0?.3399810435848563:.8611363115940526,z=l<0?.6521451548625461:.34785484513745385;
+ let o=raw(c,x+d*q*k);
+ for(let v=0;v<3;v++)O[off+3+v]+=z*d*o.w*o.E[v]
+ }
+ }
+ }
+ xl=-O[3*N];zl=-O[3*N+2]/2;
  for(let i=0;i<=N;i++){
- let x=step*i,w=1,t=x;
- for(let k=0;k<n;k++){let j=2*(k+1);w+=c[k]*Math.cos(j*x);t+=c[k]*Math.sin(j*x)/j}
- y[4*i]=w;y[4*i+1]=0;y[4*i+2]=1;y[4*i+3]=t;
+ let p=4*ne+8+12*i;
+ y[p]=O[3*i]+xl;y[p+1]=O[3*i+1];y[p+2]=O[3*i+2]+zl;
  }
- y[4*ne+0]=C[0]; y[4*ne+3]=C[1];if(derived)centerline(c,y);return y;
  }
- // Transport on the negative part and through the cubic ramp.
+ 
+ for(let i=0;i<=N;i++){
+ let o=raw(c,i*step),{n0,J,Q,T,E,N0}=o,p=4*ne+8+12*i;
+ y[i*4]=1/n0;y[i*4+1]=Q;y[i*4+2]=J;y[i*4+3]=o.t;
+ if(derived)for(let k=0;k<3;k++){y[p+3+k]=T[k];y[p+6+k]=E[k];y[p+9+k]=N0[k]}
+
+ }
+ return y;
+}
+ // Transport on the negative part and across the simple Airy zero.
  function neg(c,derived=false){
- count++;
- let beta=c[n], X=beta/b-Lr/2, y=waist(c,derived), z=buf(y.length),k1=buf(y.length),k2=buf(y.length),k3=buf(y.length),k4=buf(y.length),peak=0,wmin=99,hmin=99,ax=[y[4*ne],y[4*ne+3]],a=0;
+ 
+ let beta=c[n], y=waist(c,derived), z=buf(y.length),k1=buf(y.length),k2=buf(y.length),k3=buf(y.length),k4=buf(y.length),peak=0,wmin=1e8,hmin=99;
  function deriv(x,y,dy,B){
- let f,p;if(Array.isArray(B)){[f,p,B]=B}else if(B==0){p=-b*Math.sin(beta);f=Math.cos(beta)+(x-X)*p}else{f=Math.cos(x*b);p=-b*Math.sin(x*b)}
+ let f,p;[f,p,B]=B;
  let g=1+p*p,S=p*f/g,A=Math.sqrt(g);
  for(let i=0;i<=N;i++){
  let W=y[4*i],V=y[4*i+1],H=y[4*i+2],dW=0,dV=0;
@@ -83,34 +104,34 @@ function waist(c,derived=false){
  // m=V f²/(g W), n=f/(A W), k=f³/(A³)*(B W+V²/W)
  let k=f**3/(A*g)*(B*W+V*V/W),m=V*f*f/(g*W),l=f/(A*W),peak0=(abs(k+l)+Math.sqrt((k-l)**2+4*m*m))/2;
  peak=max(peak,peak0)
- if(i==0||i==N){
- let t=4*ne+(i==0?0:3),v=A/(f*f),phi=y[t+2];dy[t]=-v*Math.sin(phi);dy[t+1]=v*Math.cos(phi);dy[t+2]=v*k;
- ax[i==0?0:1]=max(ax[i==0?0:1],y[t]);
+
  }
  }
  }
- }
- if(derived)points=[y.slice()];let G=[],ff=Math.cos(X*b),pp=-b*Math.sin(X*b),dx0=Lr/(2*Nr);
- function profile(t){return -b*b+(q*q+b*b)*t*t*(3-2*t)}
- for(let i=0;i<=2*Nr;i++){
- let B0=profile(i/(2*Nr)), B1=profile((i+.5)/(2*Nr)), B2=profile((i+1)/(2*Nr)),d=dx0;
- G.push([ff,pp,B0]);
+ if(derived)points.push(y.slice());
+ let m=o.m??2,sigma=o.sigma??.3,a=((o.gamma??pi/Math.sqrt(8))*1.5)**(2/3),T=beta;
+ if(T<=0)return {peak:Infinity};
+ let G=[],ff=1,pp=m,dx0=(T+a)/(2*S);
+ q=sigma*(1+m*(a+T))**2*Math.sqrt(T);
+ for(let i=0;i<=2*S;i++){
+ let x=-a+dx0*i,B0=x,B1=x+dx0*.5,B2=x+dx0,d=dx0,M=1+i*dx0*m;
+ G.push([ff/M,sigma*(M*pp-m*ff),sigma**2*M**4*x,1/(sigma*M*M)]);
  let g1=B0*ff,f2=pp+g1*d/2,g2=B1*(ff+pp*d/2),f3=pp+g2*d/2,g3=B1*(ff+f2*d/2),f4=pp+g3*d,g4=B2*(ff+f3*d);
  ff+=d*(pp+2*f2+2*f3+f4)/6;pp+=d*(g1+2*g2+2*g3+g4)/6
  }
- for(let part=0;part<(Lr>0?2:1);part++){
- let L=part==0?X:Lr, start=part==0?0:X, cnt=part==0?S:Nr,dx=L/cnt,B=part==0?-b*b:0;
+ {
+ let cnt=S,dx=2*dx0;
  for(let k=0;k<cnt;k++){
- let x=start+dx*k;
- deriv(x,y,k1,part?G[2*k]:B); for(let i=0;i<y.length;i++)z[i]=y[i]+k1[i]*(dx/2)
- deriv(x+dx/2,z,k2,part?G[2*k+1]:B);for(let i=0;i<y.length;i++)z[i]=y[i]+k2[i]*(dx/2)
- deriv(x+dx/2,z,k3,part?G[2*k+1]:B);for(let i=0;i<y.length;i++)z[i]=y[i]+k3[i]*dx
- deriv(x+dx,z,k4,part?G[2*k+2]:B);for(let i=0;i<y.length;i++)y[i]+=(k1[i]+2*k2[i]+2*k3[i]+k4[i])*dx/6
+ let x=-a+dx*k,t=G[2*k],u=G[2*k+1],v=G[2*k+2];
+ deriv(x,y,k1,t); for(let i=0;i<y.length;i++)z[i]=y[i]+k1[i]*t[3]*(dx/2)
+ deriv(x+dx/2,z,k2,u);for(let i=0;i<y.length;i++)z[i]=y[i]+k2[i]*u[3]*(dx/2)
+ deriv(x+dx/2,z,k3,u);for(let i=0;i<y.length;i++)z[i]=y[i]+k3[i]*u[3]*dx
+ deriv(x+dx,z,k4,v);for(let i=0;i<y.length;i++)y[i]+=(k1[i]*t[3]+2*k2[i]*u[3]+2*k3[i]*u[3]+k4[i]*v[3])*dx/6
  if(derived)points.push(y.slice());
  if(wmin<=0||hmin<=0||!isFinite(y[0]))return {wmin,hmin,peak:Infinity}
  }
  }
- let [f,p]=G[2*Nr],g=1+p*p,alpha=(f+p/q)/2,bet=(f-p/q)/2;
+ let [f,p]=G[2*S],g=1+p*p,alpha=(f+p/q)/2,bet=(f-p/q)/2;
  let U=buf(n+1),V=buf(n+1),A=buf(n+1),B0=buf(n+1);
  for(let i=0;i<=N;i++){
  let W=y[4*i],v=y[4*i+1],H=y[4*i+2],t=y[4*i+3],w=(i==0||i==N?1:2)*H/N/g;
@@ -118,7 +139,7 @@ function waist(c,derived=false){
  }
  U[0]*=.5;
  for(let j=0;j<=n;j++){A[j]=(U[j]-V[j])*.5;B0[j]=(U[j]+V[j])*.5}
- return {points,y,peak,wmin,hmin,ax,A,B0,U,V,p,f,g,alpha,bet}
+ return {q,points,y,peak,wmin,hmin,A,B0,U,V,p,f,g,alpha,bet}
  }
  let ci=buf((n+1)*(K+1)),si=buf(ci.length);
  for(let k=0;k<=n;k++) for(let j=0;j<=K;j++){ci[j*(n+1)+k]=Math.cos(pi*k*j/K);si[j*(n+1)+k]=Math.sin(pi*k*j/K)}
@@ -194,9 +215,9 @@ function waist(c,derived=false){
 function inspect(S,c,o,details=false){
  let e=S.ev(c,true);
  if(!e)throw Error('invalid solution');
- let {u:a,v:b,F}=e,{N,n,Nt:M,q}=o,ne=N+1,h=1/M;
+ let {u:a,v:b,F}=e,{N,n,Nt:M}=o,q=a.q,ne=N+1,h=1/M;
  let rec=[],ends=[],grid=[],D=0,peak=a.peak,minn=100,traceerr=0,negtrace=0;
- function record(p){ D=Math.max(D,2*Math.hypot(p[0],p[1],p[2]));grid.push([p[0],p[1],p[2],p[9],p[10],p[11]]) }
+ function record(p,t){ D=Math.max(D,2*Math.hypot(p[0],p[1],p[2]));grid.push([p[0],p[1],p[2],p[9],p[10],p[11],t]) }
  function calc(i,t){
  let y=i*h,ff=a.alpha+a.bet*y*y,A=Math.sqrt(b.d[i]),g=A*A,ds=A/(q*ff*ff),u=b.c[i],v=0;
  for(let k=1;k<=n;k++){let p=b.p[i*(n+1)+k],q=b.b[i*(n+1)+k];u+=(p+q)*Math.cos(2*k*t);v+=(q-p)*Math.sin(2*k*t)}
@@ -223,7 +244,7 @@ function inspect(S,c,o,details=false){
     deriv(r,b1,v);deriv(s,b2,w)
    }
    p.set(s);a1=b2;rec.push([a.points.length-1+(M-j+2)/2,i,t,...s.slice(0,3)]);
-   D=Math.max(D,2*Math.hypot(...p.subarray(0,3)));if(j>2&&j%Math.max(2,2*Math.floor(M/48))==0)record(p)
+   D=Math.max(D,2*Math.hypot(...p.subarray(0,3)));if(j>2&&j%Math.max(2,2*Math.floor(M/48))==0)record(p,t)
   }
   ends.push({p,t});
  }
@@ -235,7 +256,7 @@ import subprocess,resource
 from scipy.linalg import null_space
 from scipy.optimize import brentq
 def memory():return int(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024)
-# Seed only. The formulae in r940_shoot_an_order_one_planar_waist_...
+# Seed only. The formulae in r940_shoot_the_alternating_height_waist_...
 # are used with the full arrays retained, instead of extrema.
 def reference(cfg):
     setting=cfg["shoot"]
@@ -367,7 +388,7 @@ class Controller:
             rr=slice(n*r,n*r+n)
             ids=np.flatnonzero(np.any(self.basis[0][rr]!=0.,axis=0))
             self.blocks.append((rr,ids))
-        self.Jgap=self.basis[0][0]*(self.ang[0][0,D.loc,0]-self.ang[0][1,D.loc,-1])
+
         self.tolerance=stage["rms"]
     def body(self,x):
         return np.stack([np.einsum("vk,ckp->cvp",(b*x)@self.D.T,self.ang[j],optimize=True) for b,(_,j) in zip(self.basis,self.pairs)])
@@ -391,7 +412,7 @@ class Controller:
         def pos(z):return np.where(z.real>0.,z,0.)
         g=self.st['cap'];w=self.st['weight']
         return np.stack([w*pos(kh-g),w*pos(-kl-g),.7*pos(.045-vert),.3*pos(.072-cyl),
-            4.*pos(rad-self.cfg["outer"]),.12*pos(a-1.16),.12*pos(.84-a),.08*pos(.19-c)])
+            4.*pos(rad-self.cfg["outer"]),.12*pos(a-1.45),.12*pos(.55-a),.08*pos(.19-c)])
     def deriv(self,Y):
         r=self.penalty(Y)
         g=np.zeros((len(r),*Y.shape))
@@ -404,8 +425,19 @@ class Controller:
     def evaluate(self,x,der=False,report=False):
         N=self
         Y=self.body(x)
-        gap=self.Jgap@x
-        z=self.st.get('wp',115.)
+        # For the glide reflection the same marked station on the two
+        # mirror meridians has opposite horizontal and vertical shifts.
+        # The positive-height branch is an unconditional four-point bound.
+        X=Y[0,0,:,0];U=Y[0,1,:,-1];P=Y[0,2,:,0];Q=Y[0,2,:,-1]
+        dist=np.hypot(X-U,P-Q)
+        mask=(P*Q>0.)&(X*U>0.)
+        idx=np.argmax(np.where(mask,dist,0.))
+        gap=dist[idx]
+        if gap<=1.e-10:raise ValueError('gap')
+        hx=self.ang[0][0,self.D.loc,0]-self.ang[0][1,self.D.loc,-1]
+        hz=self.ang[0][2,self.D.loc,0]-self.ang[0][2,self.D.loc,-1]
+        self.Jgap=self.basis[0][idx]*((X[idx]-U[idx])*hx+(P[idx]-Q[idx])*hz)/gap
+        z=self.st.get('wp',32.)
         h=np.array([min(0.,gap-self.st['gap'])*z])
         if der:
             D=(z*float(h[0]<0.)*self.Jgap)[None,:]
@@ -427,7 +459,7 @@ class Controller:
             price=np.abs(u+w)*.5+np.sqrt(.25*(u-w)**2+.5*v**2)
             info=self.penalty(Y,True)
             info.update(peak=peak(price),rms=float(np.sqrt((price**2).mean())),
-                weight=self.tolerance,score=loss,obstacle=float(barrier),opposite=float(gap),
+                waist=[float(X[0]),float(P[0])],winner=[float(self.v[idx]),float(X[idx]),float(U[idx]),float(P[idx]),float(Q[idx])],weight=self.tolerance,score=loss,obstacle=float(barrier),opposite=float(gap),
                 terms=[peak(abs(a)) for a in X],ratio=float(gap/(2*info["radius"][0])),station=peak(np.sqrt((Y[0,0,:,0]-Y[0,1,:,-1])**2+(Y[0,2,:,0]-Y[0,2,:,-1])**2)[:,None]))
             return info
         if not der:return loss
