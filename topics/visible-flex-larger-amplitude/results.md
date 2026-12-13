@@ -27,3 +27,5 @@
 - [R3203](results/R3203-fifteen-b-intervals-below-point-eighty-four.md) B 原有理运动保留的 15 段全材料、全时间上界从 1.519 降至 .84 ppb。其余 11 段待换。
 
 - [R3118](results/R3118-all-four-joint-positions-in-one-thick-motion.md) R3002、R3014 四姿及其达标闭邻域全部接回同一运动。全程 reach>.3307，误差 <196.4 ppb，邻域之间待贯通。
+
+- [R3143](results/R3143-dynamic-transfer-on-the-thirteen-position-metric.md) 同一 R2698 初面加动态位移，解 53 钟后另测含钟间点的两网，早步全残差峰值 <4.145 ppb。尚未给出全域界，未保留全部指定姿。
