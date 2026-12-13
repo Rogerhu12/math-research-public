@@ -404,3 +404,5 @@
 - 2026-12-13 17:20:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[互补角离腰重算](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 三支24次最大值都在腰轴，最高.18455时焦.08242、1955 ppm。改破平腰对称。
 
 - 2026-12-13 UTC · Global route. Solved a signed-distance equation on every vertical line through a planar mouth of inradius below 2r. The resulting actual disk gives a sharp height bound and an explicit first fundamental form. A rounded closed sphere realizes a positive and negative endpoint pair above .303 of its initial diameter at full thickness. [Proof](results/R940-a-planar-mouth-of-inradius-below-two-tube-radii-has-a-canonical-scalar-disk-and-a-sharp-height.md).
+
+- 2026-12-13 17:14:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [长圆弯仅余两盘](results/R940-a-long-bend-with-one-whole-stationary-side-and-only-two-unpaid-disks.md) 新4.75弧度长C球，左1.10整盖，右3.65展至1.92，D₀<9.964、管>1、材>3.084、去标>1.611、三积恒。共同g面积>90，余单圆弯上下盘。

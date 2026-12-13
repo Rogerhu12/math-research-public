@@ -406,3 +406,5 @@
 - R940 已证明 [短弧正肩](results/R940-a-short-circular-arc-sets-the-full-curvature-budget-on-a-positive-shoulder.md) C³局部斜切片跨无限平转折；长弯共同外肩须R′²+R″²≤.598414²，缓肩可达，原圆截面不行。续变角向度量。
 
 - [内径小于两倍管半径的平口有唯一标量盘，且锐高可在真宏球上达到极限](results/R940-a-planar-mouth-of-inradius-below-two-tube-radii-has-a-canonical-scalar-disk-and-a-sharp-height.md)。在任意亏格，真签距给出同口内侧整盘的唯一坐标 ζ，其真度量为 (I−2ζ Hessζ/(1+|∇ζ|²))²。最高绝对高度≤2r−√(4r²−a²)。一张平顶闭球的双弯口在 a<2r、初径<6.496r、全程管≥r 下有精确等距双端及同刻材幅>.303D₀和正像差。中心正曲率翻号阻止原标的连续精确等距，强拓扑门本身仍容许三成宏幅。
+
+- 已证明 [长圆弯仅余两盘](results/R940-a-long-bend-with-one-whole-stationary-side-and-only-two-unpaid-disks.md) 新4.75弧度长C球，左1.10整盖，右3.65展至1.92，D₀<9.964、管>1、材>3.084、去标>1.611、三积恒。共同g面积>90，余单圆弯上下盘。
