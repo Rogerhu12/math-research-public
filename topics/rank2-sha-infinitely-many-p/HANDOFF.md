@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：3ff585304ff03687895383512120267d36cd5191
+最近读过的提交：03016464aa691e3a547fa2d1f29a1c50bfe0b8a3
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3087：The two independent ideal weights of the genuine old Artin period have rank one and preserve the original transverse vanishing order
-
-原 Artin 周期的两个独立主单位权满足未平方的秩一恒等式。沿原单侧权的消失阶等于真对角权的，某个反侧权上的横向一导非零就够。[完整证明](results/R3087-the-two-independent-ideal-weights-of-the-genuine-old-artin-period-have-rank-one-and-preserve-the-original-transverse-vanishing-order.md)。
-
 ### R3088：A bounded rational multiplier at every native weight and an integer growth exponent counting the small original ordinary orders
 
 每个原生权上乘一个 $[1,2)$ 内的有理因子。前 $N$ 项约分分母最小公倍数的对数增长指数，恰为所有指定普通处的 $\sum_p(4-s_p)_+$，其中 $s_p$ 为原中心阶。[完整证明](results/R3088-a-bounded-rational-multiplier-at-every-native-weight-and-an-integer-growth-exponent-counting-the-small-original-ordinary-orders.md)。
@@ -41,3 +37,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3089：Exact orders of the original sixfold projection on moving projective frames, including the entire forward CM residue class
 
 原六次投影在正向 CM 剩余类的精确缺损为 $\min(b,k_p,6v_p(a))$。其余除反向类外最多损失一位，移入单位的零点所删纤维在第七分量恰损一位。惯性第一层正规化子外每一标架均原始。[完整证明](results/R3089-exact-orders-of-the-original-sixfold-projection-on-moving-projective-frames-including-the-entire-forward-cm-residue-class.md)。
+
+### R3090：The quadratic Teichmüller component is a unit on the original 389a1 Hida family and gives every odd-step classical center
+
+密度 $1/16$ 的 $p$ 上，固定 $389\mathrm a1$ 的二次 Teichmüller 分量为 Hida 单位，所有奇步权未扭中心和偶步权 $\chi_{-p}$ 中心非零；对色 $q$ 的伴随两扭在全权同时非零。[完整证明](results/R3090-the-quadratic-teichmuller-component-is-a-unit-on-the-original-389a1-hida-family-and-gives-every-odd-step-classical-center.md)。
