@@ -1,4 +1,4 @@
-name: Refit interior fields against actual adjacent Gram tensors on the W13 left extension
+name: Resolve the first two physical clock intervals after .622 with Gram interpolation and independent factorizations
 on:
   push:
     branches: [larger-6b811939-physical-1049]
@@ -1217,7 +1217,7 @@ jobs:
               native=new_grid
               prior,origin=map(Fr,(.622,.697))
               width=(origin-prior)/8
-              def tick(k):return origin-width*k/4
+              def tick(k):return prior+width*k/4
               def frame(p,phase,grid=None,full=False):
                   global new_grid
                   if grid is not None:new_grid=lambda *args:grid
@@ -1248,17 +1248,17 @@ jobs:
               def card(x,T):
                   if x in T:return [mp.mpf(x==t) for t in T]
                   return [mp.fprod((x-a)/(t-a) for a in T if a!=t) for t in T]
-              SOURCE=[16654577993,"64efc784c4977722895dd25803e818b8e263b893d4b5466ea192a41f5e8e9717","0229914e12ca34a85c804bd7c23776ec799f72a98231e9291328975c099a1dfc","9f155450d00df3b9b35a0984797927f92ac9ff5f0fd54319fd38cded9a367ac4"]
+              SOURCE=[16671002464,"7cf61063cbc01a68ec23a2e756210a09ea0bf6a2c2eef4b52ab034607142ebdb","d174fc704fd302de6e9ead2a808e97b1fde045372f76a53e597e49fde82ec26e","12946ffc1294156e06ac66648b03882622a55a7e0e0a5d9a498b57d0deea35fd"]
               box=get_file(*SOURCE[:2]);rep=box.read('coupled-report.json');raw=box.read('coupled-state.npz')
               assert [hashlib.sha256(x).hexdigest() for x in (rep,raw)]==SOURCE[2:]
               with np.load(io.BytesIO(raw)) as data:
                   for k,v in [('cfg',cfg),('x',xnew),('y',ynew),('w',w),('ends',[.622,.697])]:assert np.array_equal(data[k],v)
-                  clocks=list(map(Fr,map(str,data['exact'])));assert clocks==[tick(i) for i in range(13)]
-                  Z=data['Z'].copy();assert not Z[0].any() and Z.shape==(13,553104)
+                  clocks=list(map(Fr,map(str,data['exact'])));assert clocks==[tick(i) for i in range(22)]
+                  Z=data['Z'].copy();assert not Z[0].any() and Z.shape==(22,553104)
               del box,raw,rep
               # Match the actual adjacent residual tensors on the same fixed clock.
               # Every internal shape is solved in XYZ with an independent factorization.
-              D=6;M=11;begin=time.monotonic()
+              D=8;M=2;begin=time.monotonic()
               A,I,S=frame(6,.5,None,True)
               O=A.O
               del I,A.raw
@@ -1266,36 +1266,50 @@ jobs:
                   Y=S(tick(k))+A.real(z)
                   O.baseline.cache_clear()
                   return Y
-              def relax(k,seed,target):
-                  base=actual(k,seed)
-                  r,J=O.residual(base,True)
-                  w=dot(target,target)
+              def relax(k,seeds,target):
+                  Y=S(tick(k));O.baseline.cache_clear()
+                  def rank(z):
+                      rr=stats(O.residual(Y+A.real(z))-target)
+                      return rr[0]+rr[1]
+                  seed=min(seeds,key=rank).copy()
+                  base=Y+A.real(seed)
+                  rec=[];w=dot(target,target)
                   beta=np.minimum(12.,1.+w/(w.mean()+1.e-25))
-                  V=J*beta[:,:,None,None,None]
-                  del J,w
-                  try:solve=A.solve(V,8.e-14)
-                  except np.linalg.LinAlgError:solve=A.solve(V,4.e-13)
-                  del V
-                  dz=np.zeros(A.n)
-                  rec=[[stats(r),stats(r-target)]]
-                  for _ in range(3):
-                      dz+=solve((r-target)*beta[:,:,None])
-                      r=O.residual(base+A.real(dz))
+                  del w
+                  for step,shift in enumerate((5.e-14,1.e-14,6.e-15,2.e-14)):
+                      r,J=O.residual(base,True)
                       rec.append([stats(r),stats(r-target)])
-                  del solve
-                  print('CLOCK_PHASE_REPAIR',str(k),float(tick(k)),rec[0],rec[-1],float(A.b@dz),time.monotonic()-begin,flush=True)
-                  return seed+dz,rec
+                      if step>=2 and rec[-1][1][0]<2.e-13:break
+                      V=J*beta[:,:,None,None,None];del J
+                      try:solve=A.solve(V,shift)
+                      except np.linalg.LinAlgError:solve=A.solve(V,4.e-13)
+                      del V
+                      dz=np.zeros(A.n)
+                      for _ in range(4):
+                          dz+=solve((r-target)*beta[:,:,None])
+                          r=O.residual(base+A.real(dz))
+                      del solve
+                      trial=[seed+a*dz for a in (0.,.25,.5,1.)]
+                      seed=min(trial,key=rank)
+                      base=Y+A.real(seed)
+                      del trial,dz
+                      gc.collect()
+                  r=O.residual(base)
+                  rec.append([stats(r),stats(r-target)])
+                  print('CLOCK_PHASE_REPAIR',str(k),float(tick(k)),rec[0],rec[-1],float(A.b@seed),time.monotonic()-begin,flush=True)
+                  return seed,rec
               Z1=[Z[0]];log=[]
               r0=O.residual(actual(0,Z[0]))
               f=Path('coupled-report.json')
               for j in range(M):
                   r1=O.residual(actual(j+1,Z[j+1]))
-                  p=max(0,min(6,j-2))
-                  stencil=Z[p:p+7].reshape(7,-1)
+                  p=0
                   for v in range(1,D):
                       x=Fr(v,D);t=Fr(j)+x
-                      bary=np.array(card(mp.mpf(j)+mp.mpf(v)/D,list(map(mp.mpf,range(p,p+7)))),float)
-                      init=bary@stencil
+                      init=[]
+                      for count in (3,4,5,6,7,8):
+                          bary=np.array(card(mp.mpf(j)+mp.mpf(v)/D,list(map(mp.mpf,range(count)))),float)
+                          if np.sum(np.abs(bary))<16:init.append(bary@Z[:count])
                       z,rec=relax(t,init,(1.-float(x))*r0+float(x)*r1)
                       Z1.append(z);log.append([str(t),str(tick(t)),p,rec])
                       del z,init
@@ -1314,11 +1328,11 @@ jobs:
               print('FITTED_PHASE_ARCHIVE',archive,flush=True)
               report=dict(source=SOURCE,origin=str(origin),prior=str(prior),steps=M,degree=D,history=log,archive=archive,held=[])
               f.write_text(json.dumps(report,allow_nan=False)+'\n')
-              G=16;K=2*G;support=mpnodes(G);nodes=mpnodes(K)
+              G=10;K=2*G;support=mpnodes(G);nodes=mpnodes(K)
               V=mp.matrix([[comb(K,j)*x**j*(1-x)**(K-j) for j in range(K+1)] for x in nodes])**-1
               controls=np.vstack([np.array((V*mp.matrix([card((i+x)/2,nodes) for x in nodes])).tolist(),dtype=float) for i in range(2)])
               tab=np.array([[card((j+x)/M,support)[1:] for x in nodes] for j in range(M)],float)
-              cor={d:np.array([card(x,[mp.mpf(i)/d for i in range(d+1)]) for x in nodes],float) for d in (3,6)}
+              cor={d:np.array([card(x,[mp.mpf(i)/d for i in range(d+1)]) for x in nodes],float) for d in (4,8)}
               def check(I,F,H,d):
                   V=F+cor[d]@H[::D//d]
                   vals=num(V.reshape(K+1,*I.shape),I).reshape(K+1,-1,3)
@@ -1347,7 +1361,7 @@ jobs:
                       for j in range(M):
                           H=np.array([white_delta(B,z).reshape(-1) for z in Z1[D*j:D*j+D+1]])
                           F=base[0]+tab[j]@base[1:]
-                          for h,d in enumerate((3,6)):
+                          for h,d in enumerate((4,8)):
                               peaks[j,h]=np.maximum(peaks[j,h],check(I,F,H,d))
                           del F,H
                       total+=(len(xx)+len(yy)+2*int(ix==0))*len(th)
@@ -1380,7 +1394,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: w13-left-refit-${{ matrix.part }}
+          name: w13-from-622-phase-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
