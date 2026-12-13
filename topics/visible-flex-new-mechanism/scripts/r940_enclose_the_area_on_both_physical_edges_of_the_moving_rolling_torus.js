@@ -24,16 +24,18 @@ function atan(z) {
   y*=x;if(b>.414)y+=pi/4;if(a>1)y=pi/2-y;
   return z<0?-y:y;
 }
-function setup(t,T,side) {
+function setup(t,T,side,plane) {
   const box=envelope(t,T,side);
   const {x,y,m,M,d,D,c,B,k,K}=box;
-  const o=[k,K],r=[m,M],b=[c,B],w=[d,D],u=wide(x.x+.005,x.X+.005),det=sub(one,mul(o,r));
+  let o=[k,K],u=wide(x.x+.005,x.X+.005);
+  if(plane)({o,u}=plane(t,T,box,{o,u,wide,sub,add,mul,I}));
+  const r=[m,M],b=[c,B],w=[d,D],det=sub(one,mul(o,r));
   function axial(a){
     return {h:wide(a.h,a.g),z:[a.z,a.Z],a:wide(a.a,a.b),f:[a.x,a.X],
      slope:div(wide(a.x-A,a.X-A),wide(H-a.Z,H-a.z))};
   }
   const xx=axial(x),yy=axial(y),qO=root(add(one,sq(o))),qD=root(add(one,sq(r)));
-  if(!(k>.035&&K<.48&&m>.44&&M<.84&&ab(w)<.32&&x.X<5.15&&y.X<5.15&&xx.slope[1]<50&&yy.slope[1]<50))throw Error("range");
+  if(!(o[0]>.035&&o[1]<.64&&det[0]>.58&&m>.44&&M<.84&&ab(w)<.32&&x.X<5.15&&y.X<5.15&&xx.slope[1]<50&&yy.slope[1]<50))throw Error("range");
   function curve(a,j,z) {
     if(!j)return [a.a,zero,1];
     if(j===2)return [add(I(A),mul(sub(I(H),z),a.slope)),sc(a.slope,-1),1];
@@ -163,13 +165,13 @@ function setup(t,T,side) {
   }
   return integral;
 }
-function certify(n=1024){
+function certify(n=1024,plane,first=0){
   let total=0,mixed=0,smallest=1,leaves=0,maxCells=0,intervals=0;
   const ranges=[[1e9,-1e9],[1e9,-1e9]];
   function bound(t,T,side) {
     intervals++;
     const precision=lo(.025,40*(T-t));
-    const {acc:[low,high],cells,mixed:m}=setup(t,T,side)(precision);
+    const {acc:[low,high],cells,mixed:m}=setup(t,T,side,plane)(precision);
     if(!(low>20&&high<45&&cells<20000))throw Error([t,T,side,cells,low,high].join(","));
     if(side===1?high>target-.0001:low<target+.0001) {
       if(T-t<1e-7)throw Error("unresolved");
@@ -182,7 +184,7 @@ function certify(n=1024){
       p[0]=lo(low,p[0]);p[1]=hi(high,p[1]);
     }
   }
-  for(let i=0;i<n;i++)for(let side of [1,2])bound(i/n,(i+1)/n,side);
+  for(let i=first;i<n;i++)for(let side of [1,2])bound(i/n,(i+1)/n,side);
   return {n,total,mixed,maxCells,intervals,leaves,smallest,ranges};
 }
 if(require.main===module)console.log(JSON.stringify(certify()));
