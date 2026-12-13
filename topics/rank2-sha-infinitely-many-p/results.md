@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3108（The genuine anticyclotomic square at inverse weight from one connected layer and three opposite layers of elliptic units）**。真二元椭圆单位测度在物理对角等于原反圆分点商平方乘单位，逆权检验只需一层连通与三层反侧。[完整证明](results/R3108-the-genuine-anticyclotomic-square-at-inverse-weight-from-one-connected-layer-and-three-opposite-layers-of-elliptic-units.md)。
+
 - **R3107（One tame-level CM divisor with a unit Euler factor realizes the nonzero inverse-weight value and its exact valuation）**。原逆权非零读数可由单侧导子的一个 CM 除子对数给出，含一个整单位 Euler 因子，在平凡野角色只需驯层。[完整证明](results/R3107-one-tame-level-cm-divisor-with-a-unit-euler-factor-realizes-the-nonzero-inverse-weight-value-and-its-exact-valuation.md)。
 
 - **R3106（Vanishing of the usual Selmer components at the ramified discriminant prime on every descended pro-p layer）**。容许 $p$ 分歧的 Longo–Vigni 下降。R3102 所得原曲线未分歧单位支在同一 $p$ 的整个通常 Selmer 为零，普通非异常时保持到每个从二次底下降的 pro-$p$ 层。[完整证明](results/R3106-vanishing-of-the-usual-selmer-components-at-the-ramified-discriminant-prime-on-every-descended-pro-p-layer.md)。
