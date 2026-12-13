@@ -374,3 +374,5 @@
 - 2026-12-13. [真边圈的世界直径趋零足以补出同拓扑、同初形的真厚闭面](results/R940-small-moving-jordan-mouths-on-one-signed-surface-have-a-smooth-thick-closed-completion.md)。只验已知开面全时两侧异号心距≥2R与各口世界直径，闭补reach≥R−o(1)，外片可任意C¹接近；口数、总周长、材领下谱均不进厚度证明。再有Σd²+ΣdP→0及外片积分应变趋零，即对同一真初靶得到全谱趋零。
 
 - 2026-12-13. [带一倍真实材环的圆孔可直接补，真全域谱损≤C(e+h²)，不需总孔面积趋零](results/R940-a-uniform-linear-plus-quadratic-tensor-price-for-filling-many-round-material-holes.md)。任姿任孔数，外片只需C⁰谱误e及已知两号心距；变半径平面卷积逐尺度保近旋转，再回同一正规零面，保原初形及R−o(1)全管。每一保留标的世界位置误可取O((e+h²)h)+o(h)，二倍孔外注册可任意贴原。
+
+- 2026-12-13 23:24:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全弦任意小损失](results/R940-exact-C1-motions-with-arbitrarily-little-chord-contraction-on-all-scales.md) 同一定中球得精确C¹连弯，离短胚导数<.074，任意τ全尺度弦≥(1−τ)短胚且≤1.000109原弦；光滑逐级有管，缺统一管与C²。
