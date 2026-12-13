@@ -340,3 +340,5 @@
 - 2026-12-13 16:29:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 [动极点秩](results/R940-the-poles-of-an-isometric-quadratic-rational-motion-cannot-vary-in-two-independent-directions.md) 一般实二次分母的中心和宽度在运动点必相关，自由函数的曲率三阶极项迫其仿射又迫正曲率。续沿秩一层闭合。
 
 - 2026-12-13 16:30:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 [实二次时间全类](results/R940-a-single-conjugate-pair-of-time-poles-on-a-closed-surface-is-rigid.md) 任意一对简单共轭极点，闭面仅刚体。换双旋转乘积或多极点。
+
+- 2026-12-13 16:33:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任意有限维位置空间](results/R940-finite-spatial-span-permits-only-finitely-many-marked-isometries-of-any-closed-surface.md) 任意闭面固定g在任意有限维空间仅有限个保标刚体类，含复规范解。真弯必无限秩；留加密新场。
