@@ -34,13 +34,13 @@
 
 当前做闭球的实相位非线性控制。
 
+[非线性全极盘与两项极心返回](results/R940-the-full-nonlinear-Airy-disk-with-a-translated-material-perturbation-on-the-closed-critical-strip.md)。原极盘仅添一待消外环源；h=0 对任边输入完全保原响应。闭复带真材扰返回两常值，清零等价于整盘含极心共 g，极边最高模增益仍小。
+
 [闭复带全宽实非线性极端方程](results/R940-a-nonlinear-polar-equation-uniform-to-the-critical-complex-angle-with-the-value-at-the-pole-fixed.md)。固定极二型，近心复角至临界带，退化 Beltrami 可拉回平面 Cauchy。外环及两标量输出在闭带光滑，相导成本恰为静态材角导。
 
 [极端联逆仅在 μ^{-m} 外付多项式](results/R940-the-two-phase-inverse-at-the-anisotropic-pole-costs-only-a-polynomial-beyond-its-geometric-factor.md)。在 m^{-P} 真极环内局部复改角至 (log(1/μ))/2−1/m，余项仍得 μ^m。整个该闭复带上的光滑相位表可由一套光滑静态经向项同时消两行。
 
 [真厚闭球上全相位单指数右逆](results/R940-the-closed-Airy-sphere-admits-a-common-static-right-inverse-of-single-exponential-phase-cost.md)。在已闭 Airy 球改极端 k，光程应力延拓到极心且乘 ε 后趋于非零第2模，与角应力在极心独立。所有偶频共一静态经向项同时命中两行，固定阶代价≤Ce^{Cm}。
-
-[极点两应力高频代价至多单指数](results/R940-a-single-exponential-price-for-two-phase-rows-at-a-pole-with-fractional-radial-curvature.md)。局部 K 有非零 r^{10/3} 项，极处小各向异性且两应力独立时，首阶高模共线，次阶 Hessian 行列式给分离量 μ^{2m}m^{-20/3}。
 
 ## D cap　Bour 环面的共同度量
 

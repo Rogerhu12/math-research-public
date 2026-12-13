@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [非线性全极盘与两项极心返回](results/R940-the-full-nonlinear-Airy-disk-with-a-translated-material-perturbation-on-the-closed-critical-strip.md)。原极盘仅添一待消外环源；h=0 对任边输入完全保原响应。闭复带真材扰返回两常值，清零等价于整盘含极心共 g，极边最高模增益仍小。
 - [第二完整凸经圈对真原螺全钟全纬](results/R940-the-entire-moving-screw-clears-the-complete-second-convex-meridian-through-the-full-pitch-clock.md) 。24组、18,952次钟访、9,488叶、3,695,506次纬号访，零遗留；.866两号过。原宽舌、三极及初内心径另已核，仍需实际正宽缝和两厚补片。
 - [闭复带全宽实非线性极端方程](results/R940-a-nonlinear-polar-equation-uniform-to-the-critical-complex-angle-with-the-value-at-the-pole-fixed.md)。固定极二型，近心复角至临界带，退化 Beltrami 可拉回平面 Cauchy。外环及两标量输出在闭带光滑，相导成本恰为静态材角导。
 - [极端联逆仅在 μ^{-m} 外付多项式](results/R940-the-two-phase-inverse-at-the-anisotropic-pole-costs-only-a-polynomial-beyond-its-geometric-factor.md)。在 m^{-P} 真极环内局部复改角至 (log(1/μ))/2−1/m，余项仍得 μ^m。整个该闭复带上的光滑相位表可由一套光滑静态经向项同时消两行。
