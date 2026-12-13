@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：c01c01db2f4e3cc5d4a787d9c3d5831ee8d96f22。
+最近已读公开根与本题 README 的提交：3390b44fc2772712c21e0654c96828c120acbf6a。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -42,4 +42,4 @@
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
-[交环高频一阶收敛与定宽](results/R940-fixed-width-for-oscillating-curvatures-on-the-intersecting-closed-annuli.md) 曲率质量坐标证有界弱解对光滑解唯一，2N交口可指定任紧正曲率窗及独立空间姿，固定重叠中任倍主率变动面积下界、解宽与姿窗不随频率减小。续2(N+1)盘。
+[双弯内壁升至整高](results/R940-a-unit-height-on-the-moving-inner-walls-of-the-two-turn-sphere.md) 内±1、外±.10，四壁共同负曲面积>27.8，硬标全端法向价、双宏管及三积同在，可叠独立交环。外壁到.25时指定双标与旧初路即迫>1300 ppm。余四盘须改初距。
