@@ -73,3 +73,5 @@
 - [R3236](results/R3236-a-complete-two-chart-price-for-the-recovered-fifteen-physical-intervals.md) 原球 393 钟的 15 段笛卡尔修正已过整域，整条 P+U 真峰 <1.405964 ppb。
 
 - [R3252](results/R3252-simultaneous-steps-through-the-clocks-and-the-later-cartesian-correction.md) 原球 393 钟的两种背景与新位移可共同插值，给出严格降幅。
+
+- [R3328](results/R3328-balancing-after-the-fifteen-cartesian-intervals.md) 原球同步修正后只动两钟的比例，整程 <1.405704399 ppb。

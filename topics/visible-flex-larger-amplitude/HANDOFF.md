@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 2be6f9d7080ee70a87b699c8ab5b302fffd55fe0
+Latest README comparison: 30d73d4c1b78f3a7ccefe00014dbf99f7e431dce
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/3a6fd04498c5da7ebdd71a9e0acdc4bb277c24bc/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -29,3 +29,5 @@ R2698 初面保二十六姿，R3358 全时 4.03<E<8.572 ppb。R3257 接回 L 后
 [R3236](results/R3236-a-complete-two-chart-price-for-the-recovered-fifteen-physical-intervals.md) 原球 393 钟的 15 段笛卡尔修正已过整域，整条 P+U 真峰 <1.405964 ppb。
 
 [R3252](results/R3252-simultaneous-steps-through-the-clocks-and-the-later-cartesian-correction.md) 原球 393 钟的两种背景与新位移可共同插值，给出严格降幅。
+
+[R3328](results/R3328-balancing-after-the-fifteen-cartesian-intervals.md) 原球同步修正后只动两钟的比例，整程 <1.405704399 ppb。
