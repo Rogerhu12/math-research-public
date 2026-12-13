@@ -384,3 +384,11 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - R940 已证明 [有限维实位仅有限刚类](results/R940-a-finite-dimensional-position-space-contains-only-finitely-many-rigid-classes-at-one-metric.md) 任闭面、同g、C¹,¹，即使逐姿去刚、换空间基、时无共同模，有厚有幅精化必有效时间秩→∞。固定64段三次最多193场，必须加真时自由度。
 
 - R940 已证明 [秩r刚类数锋利界](results/R940-sharp-count-of-rigid-classes-at-fixed-position-rank-even-with-the-required-reach.md) 保向≤2^r，容反≤2^(r−1)，任r厚径比.105光滑球可全取等。续不同输入整族的定量分秩。
+
+- R940 已证明 [局部转轴必变向](results/R940-changing-the-local-rotation-axis-is-necessary-already-in-the-second-isometric-jet.md) 任闭C²浸入，二阶等距若逐点角加速度平行角速度则一阶纯刚；切轴集以弱Stokes消项。续可转轴二阶方程。
+
+- R940 已证明 [任意多简单动极的闭球标架全刚](results/R940-no-motion-of-a-closed-sphere-with-simple-moving-poles-in-the-material-frame.md) Codazzi与符号积分使每极秩≤1，动极必出闭测地叶且复切向周期非零。球面矛盾，高亏格续查周期。
+
+- R940 已证明 [任亏格有理标架全刚](results/R940-the-outermost-pole-eliminates-rational-frame-motions-in-every-genus.md) 对每点任多无碰撞简单动极，最外值邻近的闭测地叶消去本极，其余极不能隔断到实轴的周期恒等式。续变阶、重极和碰撞。
+
+- R940 已证明 [任阶有理标架全刚](results/R940-rational-material-frame-rigidity-for-arbitrary-pole-orders-without-collisions.md) 无碰撞定阶、任亏格，以守恒测度取闭测地叶，单个复旋转消去叶上全部极阶，闭合矛盾。续碰撞和消极。
