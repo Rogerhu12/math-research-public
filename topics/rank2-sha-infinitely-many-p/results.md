@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2833（All tame coefficients of the native wild measure are independent over the field of finite translations even at singular letters）**。在研究素数本身的野轴，任意分裂驯 $p$ 群的全部角系数在有限平移分式域上线性无关，含奇异字母和裸水平值。所有固定有限平移的末纤维差矩阵最终满列秩。[完整证明](results/R2833-all-tame-coefficients-of-the-native-wild-measure-are-independent-over-the-field-of-finite-translations-even-at-singular-letters.md)。
+
 - **R2832（One rational Frobenius realizes both full-depth auxiliary functionals and the exact slope of one strict localization kernel）**。一个标记分裂 Frobenius 等分布实现全深度一对真有限 Kummer 泛函。单处严格核最小对数阶的斜率恰为原通常可除余秩。[完整证明](results/R2832-one-rational-frobenius-realizes-both-full-depth-auxiliary-functionals-and-the-exact-slope-of-one-strict-localization-kernel.md)。
 
 - **R2831（Two consecutive original shells generate the entire native local image and a nearly linear index for global relations）**。强射线上 $q^k\mid n$ 的全壳乘积模 $\mathfrak q^k$ 由连续两纯幂生成。其商循环指数由重复壳对数和底阶显式给出。[完整证明](results/R2831-two-consecutive-original-shells-generate-the-entire-native-local-image-and-a-nearly-linear-index-for-global-relations.md)。
