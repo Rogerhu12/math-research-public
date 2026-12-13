@@ -368,3 +368,5 @@
 - 2026-12-13 23:11:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[全时面积浮估](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) A₀≈23.060861623，A中≈23.060866797，三档半迹全时估计−9.27922至2.56361 ppm；均面积保管余足，待区间。
 
 - 2026-12-13 23:17:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全尺度弦门](results/R940-a-fixed-short-seed-can-retain-a-lower-chord-test-at-every-spatial-scale.md) 新中球放大1.000055固定，此后任意精度正管起点全时保 d≥max(.995d原,d原−1e−8)，双宏严余；管未统一。
+
+- 2026-12-13 23:18:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全半径排对跖](results/R940-excluding-antipodal-normal-contacts-at-every-radius-in-the-price-problem.md) 新定中球变价加逐对弦门后，任半径球足角<3.136；若正底必有真共球短弧或异侧短弦相撞。
