@@ -391,3 +391,5 @@
 - R940 已证明 [腰原函数与零面积](results/R940-detecting-zero-area-spectral-levels-from-the-independent-waist-integrals.md) 非零转角原函数在含角与指数的域上全独立，缺一腰的比较靶即排除整片等伸长。续用原142段。
 
 - R940 已证明 [最优共靶跨时真下降](results/R940-free-common-metric-descent-even-with-networks-of-maximizing-material-arcs.md) 各时任取、无须最优靶连续。峰集落有限图则直线网各符号力分别平衡矛盾。续落到五姿与十七姿。
+
+- R940 已证明 [不同原腰的实形共靶](results/R940-the-true-free-metric-peak-is-a-finite-graph-on-independent-waist-positions.md) 每姿两径向项全代数独立，四向判别式非恒零，最优峰必落有限图，可反复改真形。续实姿。
