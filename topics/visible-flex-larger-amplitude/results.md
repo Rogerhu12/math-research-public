@@ -27,3 +27,5 @@
 - [R3100](results/R3100-finite-time-and-material-program.md) R3092 严格可行情形等价于加密后各闭段独立的有限线性规划严格可行，待实算。
 
 - [R3104](results/R3104-thirteen-static-controls.md) R2308 的 393 钟改用六次时间律保持全程厚度与端点，误差<2.883 ppb，每段 13 个静态问题足以检验逆标条件。
+
+- [R3074](results/R3074-signed-transport-on-the-whole-initial-sphere.md) R3058 全初面有号价在 (−16.26,12.28) ppb，居中后两条五降全时界改进至 55.28 与 30.48 ppb，保留 R3085 扩张。
