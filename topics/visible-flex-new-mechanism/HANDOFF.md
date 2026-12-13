@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：e4c9b8ca7373a3e7e3dc889b8a9137541e7fb61e。
+最近已读公开根与本题 README 的提交：73d29be8069c7e93e8217dc23b93663da3d25232。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -48,4 +48,4 @@
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
-[D 双极反序两端精确](results/R940-two-reversing-polar-profiles-on-a-closed-thick-sphere-with-exactly-isometric-endpoints.md) 新闭球D₀<9.985、管≥1.001、像>1.16、材>3.002或4.020，两端逐点共g；中程直标谱<.0651或.261，另有等面积与四盘外精确。
+[D 七附帽双极反序](results/R940-seven-lateral-disks-balance-area-and-total-mean-curvature-throughout-a-large-exact-endpoint-reversal.md) 新闭球D₀<9.976，R>1，材>3.005、像>.63；端点逐点精确同度量，全时总均曲和每点面积均恒，七口轮换和双峰补偿解两标量，仍欠中间谱。
