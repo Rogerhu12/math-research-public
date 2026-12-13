@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3171（The second wild layer already detects every rational primary thickness in the opposite rank-one Sha tower）**。逆权秩一沙群塔从第二野层起单个平移算子已读出全部 $p$ 幂过滤。相应局部像与底层被 $p$ 杀的子群维数在全范围恒定。[完整证明](results/R3171-the-second-wild-layer-already-detects-every-rational-primary-thickness-in-the-opposite-rank-one-sha-tower.md)。
+
 - **R3170（A finite-index subgroup of the rational Mordell–Weil group consists of actual norms from every mixed flag field at a positive density of ordinary primes）**。同一非 CM 模点的整 Hecke 轨在普通非异常处迹系数公因子为 $\gcd(a_p,p+1)$。在其等于一的正密度集上，混合旗域的每个有限子域均以真点范数覆盖同一有限指标有理子格。[完整证明](results/R3170-a-finite-index-subgroup-of-the-rational-mordell-weil-group-consists-of-actual-norms-from-every-mixed-flag-field-at-a-positive-density-of-ordinary-primes.md)。
 
 - **R3169（Arbitrary center shifts preserving old principal parts, positive jets, first derivative nonvanishing and a prescribed initial tame table）**。仅在一个辅助素数处增加极点，能同时保留所有指定旧扭点主部和正阶展开、原一导全部匹配特征非零及同一 $J$ 的任意长指定表头，而使所有大普通处的中心阶精确增加任意给定整数。新源没有原曲线的本原导子，不产生原 Selmer 类。[完整证明](results/R3169-arbitrary-center-shifts-preserving-old-principal-parts-positive-jets-first-derivative-nonvanishing-and-a-prescribed-initial-tame-table.md)。
