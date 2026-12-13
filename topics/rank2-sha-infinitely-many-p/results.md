@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2830（One norm of extended ideal classes in a covector field recovers the usual primary group）**。本原余向量域普通类群除一次三角旗标域的扩理想范数，删标记处后负部对偶恢复非 CM 全严格群，可加任意扭深。固定秩二例逐层向上取偶得整个通常群的因子数。[完整证明](results/R2830-one-norm-of-extended-ideal-classes-in-a-covector-field-recovers-the-usual-primary-group.md)。
+
 - **R2829（One scalar for all split conductors including mixed orders, wild powers and singular deletions）**。裸水平权一读数与向下 Brandt 表的固定标度等式延至所有大素数支撑的混合角、任意分裂导子幂，包括不正则删除。逐次去最小阶素数，导子与阶同素时用 $p-1$ 条首次回边。[完整证明](results/R2829-one-scalar-for-all-split-conductors-including-mixed-orders-wild-powers-and-singular-deletions.md)。
 
 - **R2828（Two actual Heegner point quotients and the exact asymptotic index of their equivariant images in the finite auxiliary group）**。$t$ 份真 Heegner 点商映入有限范数核群的最小等变余长斜率显式。特别两份时斜率恰为原通常可除余秩。[完整证明](results/R2828-two-actual-heegner-point-quotients-and-the-exact-asymptotic-index-of-their-equivariant-images-in-the-finite-auxiliary-group.md)。
