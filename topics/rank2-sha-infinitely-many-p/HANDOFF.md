@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2861：Simultaneous unit pairs at prescribed positions in the full two-conductor sum with its exact conditional primary law
-
-完整双导子相关表须按同一 $\mu_3$ 对角取商。第二素数在固定权二系统作用为 $-I$ 时，真实固定斜率读数模 $p^a$ 变成首导子的 $-4$ 倍。对任意固定 $h$，正密度普通 $p$ 的每层都可指定 $h$ 对相反方向的位置并使各对和合计均贡献单位，同时完整和在这些限制下仍满足 R2853 的精确条件律。[完整证明](results/R2861-simultaneous-unit-pairs-at-prescribed-positions-in-the-full-two-conductor-sum-with-its-exact-conditional-primary-law.md)。
-
 ### R2862：A single obstruction for several fixed division points and unconditional strict symmetric-square classes
 
 固定 $k$ 个独立有理点的共同除点域，对称平方严格投影的核由对称矩阵精确给出。秩二双点域上严格群长度至少 $(2r-1)m-2e_m$，原 $\Sha[p]$ 维数至少二则首层非零；秩六实例仅一个固定点域即在全部充分大 $p$ 和各层有两枚独立满阶严格类。[完整证明](results/R2862-a-single-obstruction-for-several-fixed-division-points-and-unconditional-strict-symmetric-square-classes.md)。
+
+### R2863：The nonstrong native prime layer of the fixed global sequence and an unbounded rank of rational correction factors
+
+对非强旧型的分裂素壳，真实复合读数分解出正有理范数修正。固定一个旧型即有任意多乘法独立的修正因子，模大素数次幂亦独立，未修正的非零读数可完全来自这些因子。[完整证明](results/R2863-the-nonstrong-native-prime-layer-of-the-fixed-global-sequence-and-an-unbounded-rank-of-rational-correction-factors.md)。
