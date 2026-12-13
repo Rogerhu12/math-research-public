@@ -1,0 +1,168 @@
+'use strict';
+const {records,hull}=require('./r940_six_explicit_equal_perimeter_convex_profiles_for_the_second_closed_meridian_on_the_three_pole_handle.js');
+const {certifiedBase}=require('./r940_check_the_complete_nonlocal_ordinary_and_opposite_rolling_balls_of_the_revised_screw_meridian.js');
+const {localTongueFrame}=require('./r940_attach_a_positive_width_material_arm_with_six_terminal_rigid_motion_controls_to_the_revised_screw.js');
+const {tree}=require('./r940_turn_the_actual_circular_throat_outward_through_negative_curvature_to_two_flat_material_wings.js');
+const {prepare:makeRibbon}=require('./r940_join_the_positive_elbow_to_a_relocated_pole_by_a_normal_ribbon_on_a_half_ellipse.js');
+const {prepare:makeHemisphere}=require('./r940_close_every_meridian_angle_of_the_stationary_return_into_a_complete_unit_geodesic_circle_and_hemisphere.js');
+const {spec}=require('./r940_certify_the_original_north_pole_its_meridian_and_the_relocated_pole_on_the_connected_return_ribbon.js');
+
+function certifyPair(A,B,upper,cut,allowUpwardMotion=false){
+ let val=upper?0:Infinity,visits=0,pending=0,example=null;const cut2=cut*cut;
+ function quantity(a,b){let d=0;for(let i=0;i<3;i++){let t;
+  if(upper)t=Math.max(Math.abs(a[i]-b[i+3]),Math.abs(a[i+3]-b[i]));
+  else t=allowUpwardMotion&&i===2?Math.max(0,b[i]-a[i+3]):Math.max(0,b[i]-a[i+3],a[i]-b[i+3]);
+  d+=t*t;}return d;}
+ function positive(d){return upper?d<cut2:d>cut2;}
+ function keep(d){val=upper?Math.max(val,d):Math.min(val,d);}
+ function go(a,b){if(pending)return;visits++;const d=quantity(a.b,b.b);if(positive(d)){keep(d);return;}
+  if(a.rows&&b.rows){for(let x of a.rows)for(let y of b.rows){const z=quantity(x,y);keep(z);if(!positive(z)){pending++;if(example===null)example=[Math.sqrt(z)*1e-6,x[6],y[6]];return;}}return;}
+  if(!a.rows&&(b.rows||a.size>=b.size)){go(a.left,b);go(a.right,b);}else{go(a,b.left);go(a,b.right);}
+ }
+ go(A,B);return {visits,pending,bound:Math.sqrt(val)*1e-6,example};
+}
+
+function checker(angles=256,oldDegrees=1) {
+ const {base,cfg}=certifiedBase(),g=base.g;
+ const {I,Q,one,zero,pi,add,sub,mul,div,scale,sq,root,trig}=g;
+ const R=Q(87,100),a=Q(9,10),sine=trig(div(pi,I(60)),false),cosine=trig(div(pi,I(60)),true);
+ const dot=(x,y)=>x.map((v,i)=>mul(v,y[i])).reduce(add),norm=x=>root(x.map(sq).reduce(add));
+ const vsub=(x,y)=>x.map((v,i)=>sub(v,y[i])),unit=x=>x.map(v=>div(v,norm(x)));
+ const cross=(x,y)=>x.map((_,j)=>sub(mul(x[(j+1)%3],y[(j+2)%3]),mul(x[(j+2)%3],y[(j+1)%3])));
+ function integerBox(x,tag){
+  const out=[...x.map(s=>Math.floor(1e6*s[0])-1),...x.map(s=>Math.ceil(1e6*s[1])+1),tag];
+  if(out.slice(0,6).some(v=>!Number.isSafeInteger(v)||Math.abs(v)>23e6))throw Error('integer coordinate range');return out;
+ }
+ const nc=records.map(r=>hull(r.vertices));const factors=nc.map(v=>{
+  const p=v.map((x,i)=>{const q=v[(i+1)%v.length],s=(x[0]-q[0])**2+(x[1]-q[1])**2;if(!Number.isSafeInteger(s))throw Error('nonintegral squared edge');return root(I(s));}).reduce(add);
+  return div(sub(Q(855,100),mul(pi,Q(18,10))),p);
+ });
+ const cells=[];
+ for(let j=0;j<angles;j++){const t=mul(pi,[Q(2*j,angles)[0],Q(2*j+2,angles)[1]]),sn=trig(t,false),cs=trig(t,true),heads=[];
+  const mid=mul(pi,Q(2*j+1,angles)),ms=trig(mid,false),mc=trig(mid,true),delta=mul(pi,[-Q(1,angles)[1],Q(1,angles)[1]]);
+  for(let i=0;i<nc.length;i++){const verts=nc[i];
+   const possible=verts.filter((p,k)=>[verts[(k+1)%verts.length],verts[(k+verts.length-1)%verts.length]].every(q=>add(scale(sn,p[0]-q[0]),scale(cs,p[1]-q[1]))[1]>=0));
+   if(!possible.length)throw Error('empty exposed set');
+   const coords=possible.map(p=>[sub(scale(mc,p[0]),scale(ms,p[1])),add(scale(ms,p[0]),scale(mc,p[1]))]);
+   heads.push([0,1].map(k=>mul(factors[i],[Math.min(...coords.map(p=>p[k][0])),Math.max(...coords.map(p=>p[k][1]))])));
+  }cells.push({sn:trig(delta,false),cs:trig(delta,true),ms,mc,heads});
+ }
+ const polar=makeRibbon(g,spec),old=polar.rigid(oldDegrees,true),hem=makeHemisphere(g);
+ for(let x=84;x<226;x+=oldDegrees)for(let y=0;y<90;y+=oldDegrees){
+  const t=mul(pi,[Q(x,180)[0],Q(Math.min(226,x+oldDegrees),180)[1]]),z=mul(pi,[Q(y,180)[0],Q(Math.min(90,y+oldDegrees),180)[1]]);
+  const n=[scale(mul(trig(t,false),trig(z,true)),-1),mul(trig(t,true),trig(z,true)),trig(z,false)];
+  for(const side of [0,1]){const rad=add(one,scale(R,side?1:-1));old[side].push(integerBox(n.map((v,k)=>add(I(k===1?0:2),mul(rad,v))),['north',x,y]));}
+ }
+ const fixed=old.map((v,i)=>tree(v.filter(x=>x[6][0]!=='waist').concat(polar.ribbonCenters[i])));
+ const omegaCache=new Map();
+ function tighten(f,H,w){
+  const j=base.analytic.evaluate(w),A=sq(j.j),gap=sub(A,H.h2),groot=root(gap),d=div(j.jp,root(j.K));
+  const dw=div(sub(j.jpp,div(mul(j.jp,j.Kp),scale(j.K,2))),root(j.K));
+  const tm=I((H.h2[0]+H.h2[1])/2),mid=base.analytic.extrema(root(tm)),Dh=sub(one,div(mul(A,sq(d)),mul(sq(mid.omega),sub(A,tm))));
+  const peakA=sq(base.analytic.evaluate(H.peak).j);
+  const slope=mul(div(mul(A,sq(d)),mul(sq(H.om),gap)),sub(div(one,sub(peakA,H.h2)),div(one,gap)));
+  const D=add(Dh,mul(slope,sub(H.h2,tm)));
+  const sign=trig(scale(sub(w,H.peak),.5),false);if(D[0]<=0||sign[0]*sign[1]<=0)return f;
+  const nr=scale(root(D),sign[0]>0?1:-1),nf=div(mul(H.h,d),mul(H.om,groot)),nz=scale(div(d,H.om),-1),nzp=scale(div(dw,H.om),-1);
+  const nfp=div(mul(H.h,sub(dw,div(mul(d,mul(j.j,j.jp)),gap))),mul(H.om,groot)),nrp=scale(div(add(mul(nf,nfp),mul(nz,nzp)),nr),-1),rate=div(f.T[1],f.r);
+  function meet(x,y){const z=[Math.max(x[0],y[0]),Math.min(x[1],y[1])];if(z[0]>z[1])throw Error('disjoint physical frames');return z;}
+  const n=[nr,nf,nz],np=[sub(nrp,mul(rate,nf)),add(nfp,mul(rate,nr)),nzp];return {...f,n:f.n.map((x,j)=>meet(x,n[j])),Np:f.Np.map((x,j)=>meet(x,np[j]))};
+ }
+ function timeRange(lo,hi,den){const c=(j)=>Q(-245*24*den+1802*j,24000*den),h=[c(lo)[0],c(hi)[1]];
+  const ab=Math.max(0,h[0],-h[1]),bb=Math.max(Math.abs(h[0]),Math.abs(h[1]));function ex(t){if(!omegaCache.has(t))omegaCache.set(t,base.analytic.extrema(I(t)));return omegaCache.get(t);}
+  const A=ex(ab),B=ex(bb);return{h,h2:sq(h),om:[A.omega[0],B.omega[1]],peak:[B.peak[0],A.peak[1]]};
+ }
+ function relative(H,steps){
+  const dw=mul(pi,Q(4*(88-121),192*steps)),originW=mul(pi,Q(121,48));let U=zero,Z=zero;const absmax=x=>Math.max(-x[0],x[1]),cap=Q(100,92);
+  for(let i=0;i<steps;i++){
+   const w=[add(originW,scale(dw,i+1))[0],add(originW,scale(dw,i))[1]],mid=add(originW,scale(dw,i+.5)),f=localTongueFrame(base,cfg,H,mid),wide=base.analytic.evaluate(w),rk=root(wide.K),gap=sub(sq(wide.j),H.h2);
+   const B=add(div(I(absmax(wide.Kp)),scale(rk,2)),mul(wide.K,cap)),Up=mul(I(absmax(H.h)),add(div(B,gap),div(mul(scale(wide.j,2),mul(I(absmax(wide.jp)),rk)),sq(gap))));
+   const zPrime=add(f.zp,mul(H.h,f.up)),errZ=scale(mul(sq(dw),B),.25)[1],errU=scale(mul(sq(dw),Up),.25)[1];
+   U=add(U,add(mul(dw,f.up),[-errU,errU]));Z=add(Z,add(mul(dw,zPrime),[-errZ,errZ]));
+  }
+  const currentW=mul(pi,Q(11,6));
+  const old=tighten(localTongueFrame(base,cfg,H,originW),H,originW),now=tighten(localTongueFrame(base,cfg,H,currentW),H,currentW);
+  const clk=add(sub(now.L,old.L),U),ph=mul(H.om,clk),c=trig(ph,true),s=trig(ph,false),rot=v=>[sub(mul(c,v[0]),mul(s,v[1])),add(mul(s,v[0]),mul(c,v[1])),v[2]];
+  const rawP=rot([now.r,zero,add(Z,mul(H.h,sub(now.L,old.L)))]),N=rot(now.n),C=rawP.map((v,k)=>sub(v,mul(a,N[k])));
+  const V=rot(unit(now.T.map((v,k)=>sub(v,mul(R,now.Np[k]))))),W=cross(V,N),e=W.map((v,k)=>sub(mul(cosine,v),mul(sine,V[k])));
+  const A=unit(old.T),axes=[A,old.n,cross(A,old.n)],origin=vsub([old.r,zero,zero],old.n);
+  return {C:axes.map(v=>dot(v,vsub(C,origin))),e:axes.map(v=>dot(v,e)),N:axes.map(v=>dot(v,N))};
+ }
+ function active(lo,hi,den){
+  for(let j=1;j<records.length;j++)if(lo>=records[j].first*den&&hi<=records[j-1].last*den){
+   const k=records[j-1].last-records[j].first;return[j-1,j,[Q(lo-records[j].first*den,k*den)[0],Q(hi-records[j].first*den,k*den)[1]]];}
+  const j=records.findIndex((v,i)=>lo>=(i?records[i-1].last:0)*den&&hi<=(i+1<records.length?records[i+1].first:24)*den);
+  if(j<0)throw Error('split at a profile knot');return [j,j,zero];
+ }
+ function run(lo,hi,den,steps=700,initial=false){
+  const H=timeRange(lo,hi,den),pose=relative(H,steps),[ia,ib,t]=active(lo,hi,den),result=[[],[]],waist=[initial?0:Infinity,initial?0:Infinity],cap=[initial?0:Infinity,initial?0:Infinity];let count=0;
+  if(!initial&&[...pose.C,...pose.e,...pose.N].some(v=>v[1]-v[0]>.16))return {pending:1};
+  for(const d of initial?[0]:[0,1])for(const cell of cells){const rad=add(a,scale(R,d?1:-1)),vv=cell.heads[ia].map((v,j)=>ia===ib?v:add(mul(sub(one,t),v),mul(t,cell.heads[ib][j])));
+   const xx=add(vv[0],mul(rad,cell.sn)),yy=add(vv[1],mul(rad,cell.cs));
+   const split=(z,n)=>Array.from({length:n},(_,i)=>[z[0]+(z[1]-z[0])*i/n-1e-12,z[0]+(z[1]-z[0])*(i+1)/n+1e-12]);
+   const e=pose.e.map((v,j)=>sub(mul(cell.mc,v),mul(cell.ms,pose.N[j]))),n=pose.N.map((v,j)=>add(mul(cell.mc,v),mul(cell.ms,pose.e[j])));
+   for(const x of split(xx,Math.max(1,Math.ceil((xx[1]-xx[0])/.025))))for(const y of split(yy,Math.max(1,Math.ceil((yy[1]-yy[0])/.025)))){
+    const box=pose.C.map((v,j)=>add(v,add(mul(x,e[j]),mul(y,n[j]))));
+    const radial=root(add(sq(box[1]),sq(box[2]))),oldR=add(one,scale(R,initial||d?-1:1));
+    const waistD=root(add(sq(box[0]),sq(initial?add(radial,oldR):sub(radial,oldR))));
+    waist[d]=initial?Math.max(waist[d],waistD[1]):Math.min(waist[d],waistD[0]);
+    result[d].push(integerBox(box,[ia,ib,count++]));const bound=hem.compare(box,d?1:-1,initial);
+    cap[d]=initial?Math.max(cap[d],bound):Math.min(cap[d],bound);
+   }
+  }
+  if(initial){cap[0]=0;for(const v of nc[0]){const p=pose.C.map((c,j)=>add(c,add(mul(pose.e[j],mul(factors[0],I(v[0]))),mul(pose.N[j],mul(factors[0],I(v[1]))))));cap[0]=Math.max(cap[0],hem.compare(p,-1,true,sub(a,R)));}}
+  const stats=(initial?[0]:[0,1]).map(d=>certifyPair(tree(result[d]),fixed[initial?0:1-d],initial,initial?6917700:1740010,false));
+  return {lo,hi,den,steps,initial,stats,cap,waist,pending:(initial?Number(waist[0]>=6.9177):Number(Math.min(...waist)<=1.74001))+stats.reduce((s,t)=>s+t.pending,0)+(initial?Number(cap[0]>=6.9177):Number(Math.min(...cap)<=1.74001)),count};
+ }
+ function diskSeparation(lo,hi,den,steps=300){
+  const pose=relative(timeRange(lo,hi,den),steps),[ia,ib,t]=active(lo,hi,den);
+  function support(i){let v=-Infinity;for(const p of nc[i]){const z=mul(factors[i],add(scale(pose.e[0],p[0]),scale(pose.N[0],p[1])));v=Math.max(v,z[1]);}return I(v);}
+  const ha=support(ia),hb=support(ib);
+  const val=add(add(pose.C[0],add(ha,mul(t,sub(hb,ha)))),mul(a,root(add(sq(pose.e[0]),sq(pose.N[0])))));
+  return val[1];
+ }
+ return {run,diskSeparation};
+}
+
+function coverGroup(group,maxDepth=12,steps=900,check=checker()){
+ if(!Number.isInteger(group)||group<0||group>=24)throw Error('group is an integer from 0 through 23');
+ const leaves=[],stats={visited:0,leafCount:0,maxDepth:0,compared:0,worstRigid:[Infinity,Infinity],worstCap:[Infinity,Infinity]};
+ function visit(lo,hi,den,depth){
+  stats.visited++;
+  let q;
+  try{q=check.run(lo,hi,den,steps);}
+  catch(err){if(!/division by zero|no interval unit|disjoint physical frames/.test(err.message))throw err;}
+  if(q&&!q.pending){
+   stats.leafCount++;stats.maxDepth=Math.max(stats.maxDepth,depth);stats.compared+=q.count;
+   for(const d of [0,1]){stats.worstRigid[d]=Math.min(stats.worstRigid[d],q.stats[d].bound,q.waist[d]);
+    stats.worstCap[d]=Math.min(stats.worstCap[d],q.cap[d]);}
+   leaves.push([lo,hi,den]);return;
+  }
+  if(depth>=maxDepth)throw Error('unresolved physical cell '+JSON.stringify({lo,hi,den,stats:q?.stats,cap:q?.cap}));
+  visit(2*lo,lo+hi,2*den,depth+1);visit(lo+hi,2*hi,2*den,depth+1);
+ }
+ visit(group,group+1,1,0);
+ const initial=group===0?check.run(0,0,1,steps,true):null;
+ if(initial?.pending)throw Error('initial diameter');
+ return {group,stats,initial,leaves};
+}
+function allCompressionDisks(){
+ const c=checker(64,1),rows=[];
+ for(let group=0;group<24;group++){
+  let visited=0,leaves=0,maxDepth=0,bound=-Infinity;
+  function visit(lo,hi,den,depth){
+   visited++;let value=Infinity;
+   try{value=c.diskSeparation(lo,hi,den,320);}catch(e){if(!/division by zero|no interval unit|disjoint physical frames/.test(e.message))throw e;}
+   if(value<-.15){leaves++;maxDepth=Math.max(maxDepth,depth);bound=Math.max(bound,value);return;}
+   if(depth>12)throw Error('unresolved disk plane');
+   visit(2*lo,lo+hi,2*den,depth+1);visit(lo+hi,2*hi,2*den,depth+1);
+  }
+  visit(group,group+1,1,0);rows.push({group,visited,leaves,maxDepth,bound});
+ }
+ return rows;
+}
+if(require.main===module){
+ const input=process.argv[2],out=input==='disks'?allCompressionDisks():coverGroup(Number(input));
+ console.log(JSON.stringify(out));
+}
+module.exports={checker,coverGroup,allCompressionDisks};
