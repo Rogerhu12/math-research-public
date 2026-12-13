@@ -67,3 +67,5 @@
 - [R3463](results/R3463-narrow-the-price-on-the-rest-of-the-b-sphere-motion.md) B 末三级第 8、13 段外全程 <.430192，再排除 21 则 <.406238 ppb。第 21 段 >.400510。
 
 - [R3438](results/R3438-whole-metric-on-the-other-fifty-eight-fine-intervals.md) B 未切开的 62 段细网全程真峰在 (.78190,9.86) ppb，除两处峰区外 58 段 <1.131，去末段后 <.508。
+
+- [R3257](results/R3257-tight-chords-through-all-twenty-six-positions.md) R2698 保二十六姿的全时上界压至 2.217 ppb，仍待外段厚度。两延伸端若达标可同价接入。
