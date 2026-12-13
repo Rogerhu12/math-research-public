@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2942（The exact inert-prime quotient of the whole CM Selmer translation field and its real-kernel classification）**。在全紧 Selmer 标记分点域中，令所有惰性辅助素分裂后，非实单行上剩余的最大全平移商精确为 $\mathcal O/p^j$，与 Selmer 秩无关。实核完全分类惰性处的局部代数并给异核区分密度。[完整证明](results/R2942-the-exact-inert-prime-quotient-of-the-whole-cm-selmer-translation-field-and-its-real-kernel-classification.md)。
+
 - **R2941（The entire inert-zero space at level three times a squarefree product is cuspidal and dual to the even angular algebra）**。固定旧水平三，在任意分裂平方自由辅助水平上无需剩余局部化。令全部惯性 Hecke 为零且坏处 $U=1$，全部全纯权一解自动尖点化，远处代数恰为角代数的偶部。两个互分裂素数时仅有前述两条截面。[完整证明](results/R2941-the-entire-inert-zero-space-at-level-three-times-a-squarefree-product-is-cuspidal-and-dual-to-the-even-angular-algebra.md)。
 
 - **R2940（The old projection of the mixed edge lift recovers the original first moment at a fixed place, and a square-root lower bound for genuine new-space annihilators）**。真混合边提升在一个固定处的旧投影恢复原首矩；别处分离纯新空间的 Hecke 消去子需要至少平方根量级的指标。[完整证明](results/R2940-the-old-projection-of-the-mixed-edge-lift-recovers-the-original-first-moment-at-a-fixed-place-and-a-square-root-lower-bound-for-genuine-new-space-annihilators.md)。
