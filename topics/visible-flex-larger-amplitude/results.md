@@ -27,3 +27,5 @@
 - [R2987](results/R2987-tube-radius-of-the-joined-fine-b-arcs.md) 原 B 第36、37段七场改进的整球路径及三种左弧连续凸混合，连同恢复有理本体，已证全段 reach>.3307。
 
 - [R3030](results/R3030-a-normal-projection-with-no-loss-of-regularity.md) 同一材料的球平均法向投影给出无须积分流的修正，R3010 的整程上界降至 180.2 ppb，R3026 末档可取 113.05 ppb。两组均保留其全部像、两端与指定姿态。
+
+- [R3034](results/R3034-a-passing-interior-time-on-the-joint-five-reference.md) R3018 同一五钟初面，.650625 整球全方向真峰从 >1/35 降到 (1/119,.01) ppb。左侧 .6378843750000001 还要改。
