@@ -256,3 +256,5 @@
 - 2026-12-13 09:35:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 [非对称脊径包](results/R940-asymmetric-room-at-the-core-and-a-longer-short-arc-test-for-the-rounded-tube.md) 允许负.034、正.015，若带及边曲率<1.854则芯管≥.533、初芯径<2.115。续变宽实带。 续按脊弧长在不利坡段收窄。
 
 - 2026-12-13 09:36:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [四动壁同靶负曲](results/R940-full-mixed-curvature-windows-on-both-complete-moving-walls-of-a-single-thick-closed-sphere.md) K=−.037，任有限站独立实取混合二型严格全窗，低弯渐近扫±84°。守全弦、管、双宏、三积分，余四盘。
+
+- 2026-12-13 09:39:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 [非对称变宽实物](results/R940-an-asymmetric-return-with-four-broad-flat-crossings-on-a-tapered-ribbon.md) 负侧.034收至.003，正.012，四整环接负腰，初径<2.650，管>.265，材>.83，像正。原三对均过。续整时全硬标和四盘。 续全程硬标之间的最短路及芯带外各段。
