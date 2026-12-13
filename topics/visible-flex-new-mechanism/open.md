@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[四负弯使纵轴平座真转且轴距不变](results/R940-four-saddle-pulses-turn-a-flat-seat-around-a-longitudinal-axis-without-changing-its-axial-position.md)。每格轴长 $ε$，实际转角 $ωε$，$|ω|≤.20$，$K=-64d^6/H$，全宽 $2c_0ε$，曲率 $<.80$，管 $≥1$。六个归一末端方程无余。 纵测地长度 $ε+O(ε^3)$ 不变，允许逐格独立转角。接回真扭盒并求余盘。
+
 [只保最初正则水平圈仍分居平行平面就全刚](results/R940-preserving-only-the-regular-horizontal-circles-as-parallel-planar-levels-forces-a-rigid-motion.md)。各圈高度可各变，角标自由，临界层不预设。平面转数锁每圈高度导数，平开块以 Hessian 行列式及粗边截断消去。 试扭盒须使一段平行圈在真实三维中脱离该材料分层。
 
 [六个真负弯精确替换任意变角圆弧的两端位姿](results/R940-six-sliding-saddles-exactly-realize-the-end-frames-of-a-variable-circular-arc-at-unit-limiting-curvature-cost.md)。正负角、过零、同长、任意全宽，无轴移，全时同 $g$。局部最大曲率可任近原圆弧，负区面积比任近一，可直接替换整环多弧。 先以预扭和反装精消两种移位，再用三对的角差解除以二次小量的弦长方程，端框完全保真。侧边仍待闭。
