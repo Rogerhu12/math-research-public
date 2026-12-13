@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [两整极盘与四条纵带共同 g](results/R940-two-complete-polar-disks-and-four-meridian-strips-of-fixed-metric-open-by-six-on-a-closed-thick-sphere.md)。同一闭球初径<9.65，全管≥.99，材幅≥3.12、无标>.53。曲带滑动使两极距增加6.24；四张角补盘的现有填法总面积不恒。
 - [四次角势真接整平环和四可弯柱扇](results/R940-an-analytic-polar-disk-joins-a-full-flat-annulus-and-four-independent-cylindrical-sectors-at-quadratic-parabolic-contact.md)。正盘抛物口满足 W=2τ，核线四处相切，转率比趋零，射线区和四柱扇真 C² 平接。整圈宽 .005，四独立纵弯和真平开窗，非刚、任给管半径可达。
 - [平方根角势精确混型极盘](results/R940-an-exact-angular-square-root-disk-crosses-from-negative-to-positive-curvature-with-a-whole-rolling-tube.md)。非环境真角作用，解析极点双主率 1,−.05，整r≤.5由负过零到整正纬，K_t>.234，reach≥1/1.46；含无穷角模和非实平方根分点。单支振荡量严格增，须换接续。
 - [空间刚扫与弯经线副法向流](results/R940-spatial-rigid-sweeps-and-sliding-closed-geodesics-force-ambient-motion-but-flexing-meridians-give-a-binormal-flow.md)。任意非直空间经线逐标刚扫只能环境刚动。闭测地经线任滑标同像合同样只剩环境刚动。变经改用定速副法向流三式，含挠率过零与双周期。
