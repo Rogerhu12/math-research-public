@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3187（One absolute field valuation of a conductor $p$-cubed ordinary Heegner logarithm gives the entire original unary degree）**。强射线的每个野标记，单一导子 $p^3$ Heegner 对数去迹后的域赋值乘 $\varphi(p^3)/p$ 取下整，恰为原一元 Weierstrass 次数。[完整证明](results/R3187-one-absolute-field-valuation-of-a-conductor-p-cubed-ordinary-heegner-logarithm-gives-the-entire-original-unary-degree.md)。
+
 - **R3186（The exact Gaussian correction along supersingular Frobenius translates and a linear-degree interpolation of the original first digit）**。惯性处 $[a]+F$ 的真拉回至 $p+1$ 阶恰为原 $C(az)$ 乘 $\exp(-45\kappa az^2)$。所有 $0<Na<p$ 中至多 $(p-5)/2$ 个拉回首位为零，任取 $(p+1)/6$ 个互异立方标记即能恢复原首位和全部低权。[完整证明](results/R3186-the-exact-gaussian-correction-along-supersingular-frobenius-translates-and-a-linear-degree-interpolation-of-the-original-first-digit.md)。
 
 - **R3185（Independent point evaluations over the bounded parameter field and survival of the central order under arbitrary polynomial combinations）**。固定有理非扭点的不同素数倍，每点任取一个逆深度和一个参数导数。所得函数在有界幂级数分式域上代数独立，任意非恒定多项式的最高极系数仍按显式斜率读取原中心阶。一般有界系数对相对比例趋一的本原根成立，有限扩域内系数给逐根精确式。[完整证明](results/R3185-independent-point-evaluations-over-the-bounded-parameter-field-and-survival-of-the-central-order-under-arbitrary-polynomial-combinations.md)。
