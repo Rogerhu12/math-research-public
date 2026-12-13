@@ -134,3 +134,33 @@ Interpolate the Cartesian placements in the gap divided by its outer value, with
 |164|0.71508440|0.65483188|0.004182184|1.446959|40c415bcb7a9033270608a154f3add01bddb191b490741f0a1e7d9efd26d1ffc|
 
 Even the first added pair misses both tests by large margins. This initial polynomial in the gap poorly tracks the surface in the interior. Use independent nearby physical positions as seeds, and transport changes of the base shape before refitting. No exclusion of intermediate placements or of any motion follows.
+
+## Fitting the actual quadratic clock and the reference surface together
+
+Numerical evidence, [solver](https://github.com/Rogerhu12/math-research-public/blob/459af8cd7ff89a2b59681f5b413343aac99d4441/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/459af8cd7ff89a2b59681f5b413343aac99d4441/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49148455313, archive 16691266692 SHA-256 dd75fb3fd8f10e506fd1e53c193d7fcdb767ee359259faad748a558d6ba62fba. Use .315 as the radius in all focal tests, also recomputing the diameter of each trial starting surface by twice the largest sampled distance from the origin, using inversion symmetry. Apply even and odd exchange projections to get $X+tV+t^2W$ with signed waist intercept gap $t$. The time scale in the solve is .00175. The four Gram coefficients enter the same normal equations, including variation of $X$. Impose linearized focal and meridian conditions at zero and both signs of the time scale with actual focal line search. This fit is followed by the older recursive linearized metric solve for the terms of degrees three to five. Each checkpoint uses its own center metric, then keeps that metric for its whole short symmetric time test.
+
+For the 330408 spatial samples evaluate a majorant of the complete polynomial in time. At each site bound the whitened Gram change by summing the spectral norms coefficient by coefficient with weights $u^j$ for $|t|\le u$. Bound .315 times the normal numerator of the second form in the same way, using the unnormalized cross product of the whitened tangents. The correction factor for the cross-product norm and the inverse first form together is at most $(1-\text{Gram bound})^{-2}$. The table gives the material scale $u/D_{-u}$, not the full change in the difference of intercepts. Under any alignment the change of a single antipodal axis distance forces error at least $u$. Both degree tests fix the same gap.
+
+|step|first peak|quadratic scale|fifth scale|quadratic Gram bound ppm|quadratic .315 / diameter|
+|---|---|---|---|---|---|
+|0|0.00146594|0.00000|0.00000|9.40704e-10|0.1004972|
+|2|0.000917540|0.000346763|0.000346966|1.00000|0.1004891|
+|5|0.000783747|0.000367975|0.000367949|0.906690|0.1004853|
+|8|0.000667540|0.000332460|0.000332448|0.698407|0.1004844|
+|12|0.000546758|0.000400338|0.000400246|0.695653|0.1004808|
+|17|0.000407154|0.000532657|0.000528591|0.710757|0.1004388|
+|22|0.000339895|0.000558516|0.000556428|0.622376|0.1002708|
+|26|0.000333941|0.000567389|0.000566003|0.625559|0.1001439|
+
+Step zero fails even the static focal condition. At step 26 the quadratic test has $u=.00178470615$ and the full first derivative of velocity has sampled norm 1.29092. The third metric coefficient drops from 10.4422 to 1.97974 after the higher extension but the focal check tightens slightly. No reach conclusion follows for unsampled locations or for distant pairs. We still need a much larger window at a single metric.
+
+Output SHA-256, velocity-0.json 08e64084fe44330038e48ddf2cc07c1471647aad9edb633b0964000c2efd6aa4. Coefficients in each corresponding npz
+
+- step-0-0 307d503bf546de711578efc3b4a5f0b005f3d5631a808ae94b75d58edfaae453
+- step-0-2 90398eafe61de4122b2abdc2884915903096c88f49cf66e1b493eba7176ddb83
+- step-0-5 841a9e5c8476e61291e906084468ec610157306d875e8d69c2d15cfab436f0c1
+- step-0-8 c7e989a14a316d0949634916a620686f35b88ac27116d868f8131b4893b875f3
+- step-0-12 dd7b1dcb7d23e947b445046a7a33d38977f07fff191d52f43689fdb38cf1a777
+- step-0-17 c3b7b25b83a13cef26680a0d489d18fe94e8b35d56026b70f12913601265d4af
+- step-0-22 01dc9d24c56618d7b6b0a46fce374e795a245f7edac3f1796b3c02de29b8c37b
+- step-0-26 6285bdd865d19a3e5fabacc531c0fc5b8d535f762164411073e5f6bb771b0a94

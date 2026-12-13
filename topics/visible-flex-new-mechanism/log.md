@@ -484,3 +484,5 @@
 - 2026-12-13 18:59:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直段曲率代价](results/R940-the-curvature-cost-of-a-saturated-straight-geodesic-at-positive-limiting-error.md) C²停滞段从标量端出发须任近有σ(Kg−r²KA)<0，伸长差至多二次量。续较弱正则及宏幅。
 
 - 2026-12-13 18:59:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [长弯两墙动直线与同靶出口](results/R940-two-flat-entries-with-moving-straight-lines-and-a-common-exit-around-the-long-bend.md) 两站.60→.30，面积>90、三积分及宏管过，整平口内活动线跨C³。续两远盘。
+
+- 2026-12-13 19:00:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[实二次时窗](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 半径.315，一阶峰.00033394，整时间系数上界在330408点支撑比例.00056739。焦为限。续三次联合和大幅。
