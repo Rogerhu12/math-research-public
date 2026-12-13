@@ -12,6 +12,8 @@
 
 [大系数整带降有限维](results/R940-the-large-coefficient-Airy-system-has-only-a-finite-obstruction-off-one-shifted-arithmetic-set.md)与[任固定正极二型的极盘](results/R940-a-small-elliptical-polar-disk-gives-the-required-return-for-any-fixed-positive-pole-tensor.md)已接入[大背景整球四行核检验](results/R940-a-four-row-kernel-test-for-a-large-closed-background.md)。仍须在达标振幅的具体背景上避开共振并验证有限核。
 
+[真初闭度量过全部两片硬材弦门](results/R940-a-true-initial-closed-metric-passes-all-hard-pair-distance-tests-with-over-eighty-percent-of-the-Airy-sphere.md)。下盘2.21从平面弱弯，上盘保留原Airy面积>80%，南椭圆β=.37。显式两圆弧补环的初子午路>5.5765，而任相两口极弦<5.419；公靶可直接取真初闭面，整硬域每对过弦下界和短路上界。初径<9.99、管>1、材差>3.01，同刻像差正。另β=.47版保面积>83%，但该版初返路<4.87、末弦>5.36，已排9%误差。β=.37版仍需在实际返环控制全点Gram。
+
 [两条完整 Airy 渐变带与深弯盘同置](results/R940-the-entire-elliptic-to-hyperbolic-transitions-on-both-sides-of-the-Airy-sphere-fit-the-macroscopic-hairpin.md)。上盘越过南北两处真实极帽接缝，保留原球面积超过71%，南端停在椭圆β=.155，剩下的参考极帽完全位于一片椭圆上。下盘半径2.35及整负肩实存。闭载体初径<9.97、管>1，十标材差>3且近末同刻像差正。以八段曲率分配留出真实斜口；公靶还保留1.16长原椭圆领、inj>π及硬点双向弦界。单条运动返环的同靶实现待解。
 
 [初末两张真实法图强迫返环双重覆盖](results/R940-two-true-normal-maps-force-double-coverage-and-a-fourteen-square-radius-return-annulus-at-one-ppm.md)。当前材料粘接下，两时法角图在下口绕方形、上口同号再绕其内域。即使只要求1 ppm，任厚补环首、末真面积均须大于14R²。精确返环另须满足∫|det(S₁−S₀)|>9.84，面积大于2.46R²的部分要同时改变两个形算子方向。

@@ -532,3 +532,5 @@
 - 2026-12-13 13:55:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 [真混模闭球](results/R940-prescribing-all-resonant-waist-harmonics-at-once-on-genuine-closed-spheres.md) 有限共振各取任意非零首幅，正侧独立调靶。二四共振第四谐波在一阶已独立可选，D<2.01管>.230。续变像。
 
 - 2026-12-13 13:56:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 [双模两光程系数](results/R940-positive-optical-coefficients-of-both-resonances-and-the-two-meridian-gains.md) C₂∈(18.16,18.18)，C₄∈(192.85,192.86)，两截面增益同证。续变像。
+
+- 2026-12-13 13:57 UTC. Two circular meridian turns give a closed physical initial annulus with all hard-pair distances certified on its very own metric. Two independent clocks retain more than eighty percent of the exact Airy surface. A deeper cut retains over eighty-three percent, but its actual short initial arc already obstructs a nine-percent bound. [Full calculation](results/R940-a-true-initial-closed-metric-passes-all-hard-pair-distance-tests-with-over-eighty-percent-of-the-Airy-sphere.md).
