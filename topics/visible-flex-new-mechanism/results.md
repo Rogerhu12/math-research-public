@@ -381,3 +381,5 @@
 - R940 已证明 [跨腰有号高度](results/R940-signed-height-across-the-alternating-waist-under-all-rigid-alignments.md) 正反配准共用一标量，保异侧高度与三维差；小交替真球得等式。续直接升腰。
 
 - R940 已证明 [共靶形导数和唯一靶](results/R940-a-common-metric-by-pairwise-determinants-and-one-scalar-test-per-two-pairs.md) 四姿定价沿用在先R940，补含并列的整族形导数、真四向唯一靶及全格检验。续算新物形。
+
+- R940 已证明 [固定解析靶真下降](results/R940-strict-physical-descent-on-the-entire-time-interval-at-one-fixed-analytic-metric.md) 解析闭球任正峰<1有同一时空多项式严格降全时峰，保严几何余量，可定低峰姿。步长未控。限流恢复，四计算已补交。
