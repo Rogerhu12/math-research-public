@@ -45,3 +45,7 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 ### R3207：The exact external denominator of the descended classical orbit quotient and its stabilization at every fixed external prime
 
 原两固定古典行的轨道商在每个旧素外异特征处的整分母指数，恰是各实际非零字符的代数中心值赋值差半数之正部的最大值。每个固定外素处随深度最终稳定。[完整证明](results/R3207-the-exact-external-denominator-of-the-descended-classical-orbit-quotient-and-its-stabilization-at-every-fixed-external-prime.md)。
+
+### R3208：Small genuine diamond operators cut out the entire marked prime isogeny and the cost of converting one marked divisibility to scalar divisibility
+
+以至多对数多个绝对值不超过 $\lceil\sqrt p\rceil$ 的菱形差，在原模商上同时切出标记素理想的全核，合并映射的同源次数为 $p^2$。[完整证明](results/R3208-small-genuine-diamond-operators-cut-out-the-entire-marked-prime-isogeny-and-the-cost-of-converting-one-marked-divisibility-to-scalar-divisibility.md)。
