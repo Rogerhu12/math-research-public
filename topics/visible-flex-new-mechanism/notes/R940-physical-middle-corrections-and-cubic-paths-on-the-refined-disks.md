@@ -417,3 +417,29 @@ The held-out meridian uses nine offsets per interval and the quadrant has 167 eq
 9 | 0.3910357 | 0.3612470 | 0.1714787 | 0.1344320 | 0.0009937 | 1.0531913
 
 At level two both components remain substantial. The ratio .301239 coexists with a severe failure of both the metric and the focal test. Even the smaller gap at level eight has peak strain .00216. Independent sampling uses nine longitudinal offsets per interval and 243 angular stations per quadrant. The SHA-256 for radial-2.npz is 4cce75e7ca7f7133d5698fd34edf098f7c1cbe3f40ba6eac3e8deaeae26de1f3. This descent from a bent disk does not itself reach the large-amplitude regime at the required tolerance.
+
+## Exact double phase at the block level, with a two-mode curvature filter
+
+**Numerical evidence, a linear design diagnostic.** Run [the block search](../scripts/r940_search_resonant_blocks_with_two_mode_normal_curvature_and_meridian_gains.js) with Node. The inputs at the bottom of the script are fixed initial vectors from preliminary scans. For each signed speed $k$ and optical width $w$ in layers take $B=k|k|$ and length $w/|k|$. The free final negative block has speed $d>0$ in absolute value. With incoming pairs $(Y_l,V_l)=(Y_l,Y_l'/l)$ use the angles $\alpha_l=\arg(dY_l+iV_l)$ for $l=2,4$. A negative block subtracts $l w$ from this angle, hence the choice $w=(\alpha_4-\alpha_2\bmod\pi)/2$ makes the two logarithmic derivatives agree after division by the frequency. Keep $q=-d\tan(\alpha_2-2w)>0$ and append $B=q^2$ to infinity. Only the two resonances are imposed.
+
+Use the actual block-limit reference for radius, height and both meridian gains. Give the angular field cosine amplitudes $e,me$. For $c=f/\sqrt G$, $k_0=B c^3$ the estimated shape operator is
+$$
+  \begin{pmatrix}
+    k_0(1-A)& M\\ M&c(1+A)
+  \end{pmatrix},\quad
+ A=eG(Y_2\cos2\theta+mY_4\cos4\theta),\quad
+ M=e f^2 (V_2\sin2\theta +mV_4\sin4\theta).
+$$
+Use the linear variation of the spatial norm at each station, maximizing the resulting quadratic in $\cos2\theta$. Twice the resulting maximum, also including the original reference maximum, is the predicted diameter. Bound $e$ by positivity ($A\ge-.999$) and the spectral radius of the displayed tensor times that diameter below ten. Use the better gain from a quarter shift and the two signs of the half-time vector $M_2\pm 2m M_4$ in the notation of the [two-station proof](../results/R940-positive-optical-coefficients-of-both-resonances-and-the-two-meridian-gains.md). The search uses an elementary differential evolution update on signed blocks with 9280 trials per sign list and fixed seed. Check the winning parameters with 96 intervals in each block (exponential coordinate in the tail) and 88 intervals in the angular quadrant. The sign list in the table excludes the fitted last negative and infinite positive blocks.
+
+| preceding signs | $m$ | $q$ | predicted diameter | $e$ | maximum $-A$ | predicted ratio |
+|---|---|---|---|---|---|---|
++ − | 0.01559234 | 0.36779604 | 2.15812435 | 0.12488349 | 0.99802441 | 0.10959071
+− − | -0.15057134 | 1.82633738 | 5.74128394 | 0.86675357 | 0.99726181 | 0.10064573
+− + − | -0.02373804 | 1.84169289 | 4.09895630 | 0.87733920 | 0.89816551 | 0.14269311
++ − + − | 0.02770623 | 1.89261451 | 4.25255839 | 1.02149620 | 0.99321962 | 0.16014137
++ − − | 0.02676470 | 0.37981692 | 2.08940832 | 0.12136946 | 0.99802441 | 0.11210694
+
+For platform-independent direct checks the complete parameters for the last two-belt row with positive first sign are [[0.7259899852209716,0.003153569812596869],[-1.0679340637058152,0.3322781795257795],[1.2942088363528934,0.3587381426303835],[-1.3722204702473397,0.4422660381239934],[-0.36360097055758545,0.003822649257315902]], $q=1.89261451266615$. Its last negative block is very short. The purely negative-waist two-belt row uses [[-1.1015130320562876,0.4239825295728054],[1.5472292945507728,0.5395462901775543],[-1.6378408300892398,0.37614870692888325],[-0.8907089071110158,0.02204943208240273]]. Its coarser predicted ratio .15856 falls to .14269. For the original single-belt double reference and $m=.5$, the large polar and meridian curvature changes already reduce this estimate to roughly .01.
+
+The filter includes only the nonrotational part of the first variation at the reference. In particular it omits the separate radial metric detuning, all higher orders, smoothing, the global reach and full-surface residual. These are not finite-amplitude spheres. The diagnostic motivates solving the actual inverse across more than one separated negative interval.

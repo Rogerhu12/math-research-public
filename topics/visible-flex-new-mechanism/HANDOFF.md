@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：b25838f8756e497dd7af5ac426dfa9daeec630c1。
+最近已读公开根与本题 README 的提交：74e3884048ad9048735ac9d6f50b1c2c41bb4b7e。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -12,7 +12,7 @@
 
 [142段全时全材148 ppm](results/R940-a-complete-142-piece-closed-motion-at-148-ppm-with-marked-change-above-0-3000607.md) 真43线段换首隙重接28三次，另729108160叶过，D₀<2.98768、管≥.298773；末邻几乎处处材>.3000607D₀且像正。续新物和冻结精化。
 
-[两套十二层离格硬点](results/R940-two-off-grid-obstructions-for-twelfth-fields-in-the-five-position-search.md) 240场全局至少1.2450187 ppm且管≤.09904892D₀，315场至少1.0560046 ppm。须改实场。
+[双模五组曲率初筛](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 同时算直径及混合曲率，分离负带最佳样本线性预测.16014D，角率几乎用满。续多带真实闭合。
 
 [正腰大位移转移](results/R940-from-a-static-sphere-with-an-elliptic-waist-to-changing-images.md) 两口四行及极秩和一标量足够，任大静球严材管余量传至真变像。续代入实母。
 

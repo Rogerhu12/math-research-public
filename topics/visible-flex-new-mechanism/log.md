@@ -540,3 +540,5 @@
 - 2026-12-13 13:59:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 [双模、整球变像与旧数值入口](notes/2026-12-13-1359-two-mode-bifurcation-and-prior-closed-sphere-tests.md)。整合 A 单模及双模，续光程放大与整球离格计算。
 
 - 2026-12-13 14:03 UTC. A fourth iterate removes all unknown boundary conformal clocks and prices an opposite quarter turn on any stationary thick annulus. On the true long two-turn carrier, a one-ppm terminal repair must move the image a uniform positive Hausdorff distance modulo all rigid motions. [Proof](results/R940-opposite-quarter-turns-force-a-percent-scale-error-on-every-stationary-annulus-and-separate-the-actual-Airy-end-images.md).
+
+- 2026-12-13 14:03:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[双模五组曲率初筛](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 同时算直径及混合曲率，分离负带最佳样本线性预测.16014D，角率几乎用满。续多带真实闭合。
