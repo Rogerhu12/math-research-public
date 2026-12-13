@@ -28,10 +28,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3070：Arbitrarily many independent reflection towers for the same two curves with every proper product Selmer-zero
-
-固定两曲线与一个无限初等多二次扩张，非平凡二次扭中心均非零。任意偶维取反射塔，真子塔全部通常 Selmer 为零，整塔的联合核为原有限精度下降。在密度一的普通处可令维数趋于无穷。[完整证明](results/R3070-arbitrarily-many-independent-reflection-towers-for-the-same-two-curves-with-every-proper-product-selmer-zero.md)。
-
 ### R3071：The original ordinary wild derivative is the weight derivative of the same fixed old Artin CM form that reads the tame spectrum
 
 同一条固定旧 Artin 形式在原 CM 点的普通权导数检测整个通常主部有限。其与平凡角参考值的商在原整测度上恢复共同目标的真实点商。[完整证明](results/R3071-the-original-ordinary-wild-derivative-is-the-weight-derivative-of-the-same-fixed-old-artin-cm-form-that-reads-the-tame-spectrum.md)。
@@ -39,3 +35,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3072：One physical elliptic-unit logarithm generates the integral primitive cyclotomic reading at every wild depth
 
 单枚真实椭圆单位对数在每个野深度给原测度的整本原读数，使用一条驯投影和固定坐标标量。[完整证明](results/R3072-one-physical-elliptic-unit-logarithm-generates-the-integral-primitive-cyclotomic-reading-at-every-wild-depth.md)。
+
+### R3073：An exact joint density for two whole nonreturn sums separates the first and seventh moments without choosing a Kummer witness
+
+标架 $Mp^s,2Mp^s$ 的两次完整非返回椭圆点和，深度 $12s$ 同时为零的相对密度恰 $p^{-6s-(12s-k_p)_+}$，其中 $k_p=e_p+\ell\Sha[p^\infty]/2$。两项的分离不需预选 Kummer 见证，两个完整 Hecke 算子均为零。[完整证明](results/R3073-an-exact-joint-density-for-two-whole-nonreturn-sums-separates-the-first-and-seventh-moments-without-choosing-a-kummer-witness.md)。
