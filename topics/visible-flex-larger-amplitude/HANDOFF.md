@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: a9cb96bdddd65fcce434d86a954bc34834c3e5d7
+Latest README comparison: aed8c30395b33de20429857b22d9d946fa7e539c
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/57543c4586e59faec6a2c41ddd4c1432cedc246e/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -39,3 +39,5 @@ Latest README comparison: a9cb96bdddd65fcce434d86a954bc34834c3e5d7
 [R3030](results/R3030-a-normal-projection-with-no-loss-of-regularity.md) 同一材料的球平均法向投影给出无须积分流的修正，R3010 的整程上界降至 180.2 ppb，R3026 末档可取 113.05 ppb。两组均保留其全部像、两端与指定姿态。
 
 [R3034](results/R3034-a-passing-interior-time-on-the-joint-five-reference.md) R3018 同一五钟初面，.650625 整球全方向真峰从 >1/35 降到 (1/119,.01) ppb。左侧 .6378843750000001 还要改。
+
+[R3038](results/R3038-two-joint-drops-on-the-whole-movie-by-adaptive-replacement.md) 在同一 B 初面、同一整球整时域，自适应增加径向网格、角频率和时间分辨率，真峰由 >566.448 经 (321.785,520) 降到 <72 ppb。两段以外共用 R3006 厚运动。
