@@ -38,13 +38,13 @@
 
 当前做移动 U 的双横带外接与多站扩带。
 
+[两张参考偏面保真带闭管](results/R940-preserving-exact-surface-patches-in-a-closed-tube-by-adding-two-reference-offsets.md)。新 R 两心互离 2R，且各距旧同号 R 心≤η，旧管>R+η，补整面管可达 $R+η−√(4Rη+2η²)$ 以下。任意光滑供区保开领。
+
 [移动 U 上下两条真同 g 跨墙带](results/R940-two-complete-isometric-transverse-crossings-of-the-moving-U-with-both-rolling-ball-signs.md)。全环与双横带同 g 并严过两号，内外角差 .95，各长 8.0373。D初<9.980，材>3.059，像>.805。余四盘已闭嵌，管和 g 待接。
 
 [扭弯测地带的双号球](results/R940-logarithmic-switches-preserve-both-rolling-ball-signs-on-a-twisting-geodesic-strip.md)。非负 a 分支可连同两号球严格分离一起保留。脉端及混项换号用对数过渡，控制全短段 k 平均振荡。
 
 [空间测地线同时真扭真弯](results/R940-turning-and-twisting-a-whole-geodesic-strip-with-prescribed-end-frames-at-unit-curvature-cost.md)。$a≥0,a²+m²<B²$ 非直三架族可做同 g 正宽鞍带，精确两端位姿，保曲率、管严余。异号可用两半圆盘定权和。
-
-[穿 U 脊的任意空间路径](results/R940-the-wide-U-must-release-its-core-or-enter-the-central-gap-even-with-two-marks.md)。前件全弦虽过，真内距仍迫误>.027。只保末两点且避 .90 中孔及半宽 2.4 真芯的单位邻域也迫>.004。
 
 ## D cap　Bour 环面的共同度量
 
