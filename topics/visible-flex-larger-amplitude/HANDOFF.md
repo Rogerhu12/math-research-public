@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 7fa80774e7a10f125c8f30280de9677dd25c3e79
+Latest README comparison: 7f01fb78b21dfa7e833ed2d0ba2ac453ae86b731
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/3ef53c913df7f8d6fdb62c5509e389a1823164c8/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -57,3 +57,5 @@ Latest README comparison: 7fa80774e7a10f125c8f30280de9677dd25c3e79
 [R3202](results/R3202-singular-transverse-force.md) 修正 R3154、R3158、R3186、R3190。横向跳变若产生奇异力，则双接触集有整段零平均曲率弯弧。
 
 [R3206](results/R3206-all-thirteen-native-b-positions.md) B 的十三个 R2718 原位姿已在两序列同时接入，十个达标，六档真峰不变，联合三档全厚。
+
+[R3210](results/R3210-straight-entry-into-an-asymptotic-arc.md) R3202 第二种障碍必须沿同一条轨道从重根直达双接触后才弯曲，第一弯点平均曲率和活动测地曲率俱零。

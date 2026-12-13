@@ -1,0 +1,29 @@
+# R3210. A straight approach to the zero mean curvature arc
+
+**Proved.** Under the support hypotheses of R3202, suppose there is no strict descent and its positive-area alternative fails. In the remaining case one can require a single trajectory of one active sign with the following properties. Time on it means physical arclength, separate from the motion clock.
+
+* It starts at $I_\sigma$. Its image is straight up to some point $p\in K$, and has length at least the spatial distance of $X(I_\sigma)$ from $X(K)$. It may pass through other points of $K$ on this straight part.
+* Through $p$ it is a regular $C^2$ curve, asymptotic throughout. On every sufficiently short continuation beyond $p$ there is an open subarc of the type in R3202. In particular at $p$ both active normal curvatures vanish, the mean curvature vanishes and the active geodesic curvature is zero.
+* On the whole straight part it is a geodesic of the initial metric up to constant speed, with the one-sided interpretation at the ends. In the limiting-pair problem of R3186 this holds by isometry.
+
+It follows that in R3186 one can replace the R3202 arc exclusion by the absence of these **attached** configurations. A bent asymptotic arc entirely within a double patch, without such a straight approach from a repeated contact, does not by itself obstruct the conclusion. The intrinsic resultant test is still needed to rule out the first alternative.
+
+## Keep singular fibers until they actually reach a repeated contact
+
+Use the original full equilibrium, with common nonzero divergence $D$ supported on $K$. On the complement of $I$ consider each sign separately, with unit physical direction $U$ and material preimage $u$ where that sign is active. Use local orientations. Take the area-singular part of its scalar mass. Near $K$ this part satisfies
+$$
+ \operatorname{div}(u m_{\rm sing})=0,\qquad h(U,U)m_{\rm sing}=0
+$$
+by the first part of R3202, writing $h$ here for the second fundamental form. The same equations hold off $K\cup I$ by R3114. Consequently this mass is locally a product of physical time with a transverse measure along the **complete simple-line flow**, even on crossing $K$. In particular, this time its trajectories are continued through double points. The active line extends locally across the closed active set since the corresponding eigenvalue is simple there. Local extension choices can use the eigenspace itself. The product structure implies that the full local orbit of every support point is in the closed active set and in the relative support. Physical time and unoriented line continuation agree on overlaps. Its ambient velocity has derivative the geodesic curvature vector, since the normal curvature vanishes everywhere on this support by continuity.
+
+Where the derivative is nonzero the trajectory lies locally in $K$ and both active normal curvatures vanish by R3202. This uses that every such support point belongs to the support of the singular transverse force there. Outside $K$ the trajectory is straight. A finite endpoint in the complement of $I$ permits continuation by bounded material speed, closedness and simplicity. Thus any trajectory reaching $I$ in finite time reaches $I_\sigma$.
+
+If such a trajectory ever bends, start at that endpoint and take the infimum of times with nonzero derivative of the velocity. Separation of $I$ from $K$ gives a positive straight interval. The first point $p$ obtained in this way has the stated properties by continuity and openness of nonvanishing. For the initial geodesic assertion use the saturated straight-line argument of R3114. Equivalently, the semidefinite metric difference $\sigma((1+\sigma E)g-X^*e)$ annihilates the tangent all along this interval. Its first length-energy variation there is zero on compactly supported variations, by nonnegativity and attainment of zero. The physical straight segment is stationary, hence the original curve is stationary for $g$ as well.
+
+## Why there must be a bend
+
+Suppose instead that every such singular trajectory reaching $I$ stays straight on its whole maximal interval outside $I$. It then has finite length at most the image diameter, with **both** ends in $I$. Discard just these singular trajectories. Their ambient divergence on the complement of $I$ is zero, including at $K$: they are entire straight trajectories with constant physical velocity and product mass. The restriction is measurable since a finite endpoint is tested by the maximal existence time in the open simple region of the corresponding eigenline, using either orientation. One can use the twofold orientation cover. In each flow box the restriction selects entire fibers. Equivalently use countably many transverse sections as in R3154.
+
+Off $K\cup I$ discard also the area-absolutely continuous mass on the open straight rays with both ends in $I$. These are maximal while avoiding $K\cup I$. This restriction too has zero divergence off $I$ by integration along the complete segments as in R3154, even if they accumulate at $K$. The area-absolutely continuous mass on rays from $K$ to $I$ is zero by hypothesis. Thus the remaining two measures still have divergence $D$ off $I$, without discarding any curved singular force there.
+
+The remaining mass off $K\cup I$ is carried by straight segments with both endpoints in $K$. Indeed an open branch entering $I$ from $K$ reaches it in finite physical time and hence its singular part was already discarded. Extend by zero on $I$. Test with a cutoff identically one near $K$ and zero near $I$ as in R3154. Each retained segment gives exactly the same endpoint difference with or without the cutoff. This proves that both divergences on the entire sphere are $D$. The Lipschitz line estimate near $I$ in R3154 and the integral argument of R2962 or R3190 now contradict equilibrium. This proves the necessity of the attached bend.

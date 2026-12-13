@@ -65,3 +65,5 @@
 - [R3202](results/R3202-singular-transverse-force.md) 修正 R3154、R3158、R3186、R3190。横向跳变若产生奇异力，则双接触集有整段零平均曲率弯弧。
 
 - [R3206](results/R3206-all-thirteen-native-b-positions.md) B 的十三个 R2718 原位姿已在两序列同时接入，十个达标，六档真峰不变，联合三档全厚。
+
+- [R3210](results/R3210-straight-entry-into-an-asymptotic-arc.md) R3202 第二种障碍必须沿同一条轨道从重根直达双接触后才弯曲，第一弯点平均曲率和活动测地曲率俱零。
