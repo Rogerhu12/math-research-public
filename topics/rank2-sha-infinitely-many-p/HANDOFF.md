@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2883：Two bounded rational Euler products with disjoint exterior denominator sets and the exact native prefix gcd at every depth
-
-两个系数有界的有理 Euler 乘积有互不相交的外分母素集，且可令各自对数权和任意小。前缀因子分母的最大公因数在全部截止处精确读强素数的原普通一导估值；超任意固定幂增长即对应无穷多处非零。[完整证明](results/R2883-two-bounded-rational-euler-products-with-disjoint-exterior-denominator-sets-and-the-exact-native-prefix-gcd-at-every-depth.md)。
-
 ### R2884：Complete regular original-point modules from exact split Hecke differences with prescribed nonzero CM trace ends
 
 固定深盖中任取预定多独立 CM 点差作旧行，原角扩张上的真实点迹恰为 $(a_q(A)-2)D_i$。在正则分裂角上给模研究素数的完整自由正则子模，两 CM 槽同保，亦可与原有理点共同独立。[完整证明](results/R2884-complete-regular-original-point-modules-from-exact-split-hecke-differences-with-prescribed-nonzero-cm-trace-ends.md)。
+
+### R2885：Moving just one horizontal line gives an exact order drop and recovers the complete prime-angle Artin projection
+
+只移动原 CM 水平轴中的一条，将两种保留方式的差按整个阶 $p$ 标签求和。所得列表增广恰为原值的 $2q$ 倍，非零时增广阶恰比原 Artin 表低一，且已知 Eisenstein 读数即能三角反求原投影。适用于所有正则 $p\mid q-1$，短族不再有三项单位根例外。[完整证明](results/R2885-moving-just-one-horizontal-line-gives-an-exact-order-drop-and-recovers-the-complete-prime-angle-artin-projection.md)。
