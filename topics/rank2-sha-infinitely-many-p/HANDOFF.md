@@ -36,10 +36,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3193：Exact Cartier expansion of the genuine fourth inverse and the common degree-p residual field of all its possible leading terms
-
-原四次逆的校正系数抽取有精确收敛的 Cartier 展开，首指数 $d_p-4$，无穷多个特征值实际出现。两次 Euler 导数后的所有可能首项模 $p$ 生成同一个次数 $p$ 的函数域，满足 $V(1-V)^{p-1}=-a_pX$ 的是其原生成元。[完整证明](results/R3193-exact-cartier-expansion-of-the-genuine-fourth-inverse-and-the-common-degree-p-residual-field-of-all-its-possible-leading-terms.md)。
-
 ### R3194：One small good Hecke polynomial gives both native ray coordinates and the exact global old congruence ideal
 
 绝大多数多对数范围内的分裂辅助素数，其两 Frobenius 同时给真实双射线整基。一个 good Hecke 多项式即给整参数。原同余理想在秩零非正规阶上商恰 $\mathbf Z/p^{e-j}$，各本原正规化上却仅深一。整个通常群的共同 Hecke 核给出原有限 Selmer。[完整证明](results/R3194-one-small-good-hecke-polynomial-gives-both-native-ray-coordinates-and-the-exact-global-old-congruence-ideal.md)。
+
+### R3195：A single tame sum of integral values of one fixed cusp form on strictly descending CM isogenies suffices at conductor $p$ cubed
+
+单个固定权一尖形式在 $p-1$ 个严格下降 CM 同源上的驯和清旧常数后为整，读原一元次数，无需移动参考分母。[完整证明](results/R3195-a-single-tame-sum-of-integral-values-of-one-fixed-cusp-form-on-strictly-descending-cm-isogenies-suffices-at-conductor-p-cubed.md)。
