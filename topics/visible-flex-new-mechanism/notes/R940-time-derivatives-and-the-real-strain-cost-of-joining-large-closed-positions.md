@@ -221,3 +221,21 @@ The new field has 264564 unknowns per noncentral label. On the 2355381 evaluatio
 | 18 | 1.5689959734 | 0.0000000000 | 0.9858416279 |
 
 Using twice the first sampled radius gives a marked ratio .30021513. All sampled height and cylindrical tests in evaluate pass. The margins are narrow and the previous level had a rigorous failure between sites. This is a new set of five positions. It has no between-site, connecting-time or frozen-target convergence claim. In particular a fresh common tensor estimate after a change of the physical fields is not a fixed-input refinement test.
+
+## Physical continuation from a smoothed four-block profile with the metric frozen
+
+**Numerical evidence.** Use [the planar four-block coordinate solver](https://github.com/Rogerhu12/math-research-public/blob/e600aeee7adbc084807e8cd0df259f61cf7a75eb/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/e600aeee7adbc084807e8cd0df259f61cf7a75eb/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49127605694, archive 16681712906 SHA-256 67fc72ac0a3b3dff89845fd252d6c32326147ffd503cad9d3dd70f518ec4447f. Runs 49127249188 and 49127258028 had stopped at an obsolete sigma diagnostic after the resonance solve. The repaired version logs the actual dilation instead. Start from the parameters of the [sixth-order waist calculation](../results/R940-a-sixth-order-change-of-signed-waist-amplitude-on-one-thick-smooth-closed-sphere.md), with third phase .895566581899 and scale .9075344. At each break use the polynomial $35v^4-84v^5+70v^6-20v^7$ in the affinely normalized transition coordinate. The half-width in the undilated variable is the smaller of .085 and .47 times the length of the block on its left. Recalculate the physical terminal rate by zeroing $F'+2qF$ at the last smooth transition for $F''=4BF$, $F(0)=1$, $F'(0)=0$. This only retunes the **linear** resonance. No cubic or quintic cancellation is used after smoothing.
+
+The run gives $q=1.06629212012$, pole height 1.83978846. The three break centers are at relative meridian lengths .06735, .23661 and .51370. Add planar reflected quintic Cartesian fields, with 62 by 30 spans, nonuniform in both directions, including the polar variables from the earlier physical fits. Measure each first form against that of the same rotational reference in meridian arclength. The doubled evaluation grid has 67332 sites.
+
+| field | marked ratio | local focal ratio | RMS ppm | peak ppm |
+|---|---|---|---|---|
+| 0 | 0.0059363 | 0.1050724 | 11.7812 | 99.8737 |
+| 1 | 0.0161851 | 0.1008395 | 32.4439 | 296.8613 |
+| 2 | 0.0239695 | 0.1001703 | 58.3144 | 509.0531 |
+| 3 | 0.0282301 | 0.1001458 | 90.0828 | 657.1058 |
+| 5 | 0.0381621 | 0.0990244 | 221.2947 | 1036.4362 |
+| 9 | 0.0584401 | 0.0965135 | 913.5507 | 3536.5662 |
+| 10 | 0.0249436 | 0.0882377 | 62.1585 | 554.6030 |
+
+Position-0.npz SHA-256 1c97b6a48945f0385c120bfad8959bd12e9ce1ef4ef6784d00d77ab0215fc96a misses the metric threshold even at the first step. Position-9.npz SHA-256 670ae162274096dec3e8413337f486c3c624e27c92b0a4968936d2d6636f6ec0 gives the largest reported axis gain but loses the focal margin. The fit did not include an exact infinitesimal mode in the physical basis, and the meridian knots do not track the short transition regions. Thus the observed early cost is not a lower bound on the fixed-metric problem.

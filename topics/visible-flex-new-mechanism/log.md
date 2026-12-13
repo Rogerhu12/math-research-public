@@ -278,3 +278,5 @@
 - 2026-12-13 15:29:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十三层真五姿](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 2355381点共靶峰.96527 ppm、材.300215D、焦.99511。离格与时间未验。续离格和实连接。
 
 - 2026-12-13 15:30:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 [真静母有限调形](results/R940-finite-observations-can-be-varied-on-actual-rotational-metric-spheres-near-either-negative-waist.md) 镜偶带内任意零光程方向可由实际角齐球逼近且任有限测量精确；退化时内带度量只须二阶起一径函。续大腰增幅。
+
+- 2026-12-13 15:31:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[双负带实幅](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 平滑后重调线性共振q=1.06629212，冻靶.00594D处99.9 ppm。平腰单带.155108D采样.755 ppm仍优。续加真一阶位移。
