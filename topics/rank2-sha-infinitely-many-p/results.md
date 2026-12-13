@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3053（The original strict Heegner class has exact content equal to the usual half-length plus the rational localization index）**。原严格 Heegner 类在本原有理点关系上的含量，恰为通常主部半长加两点定位指数。无限层与有限层主化各贡献一次有限修正。深度 $m$ 的预选惰性读数阶若为 $p^a>1$，则整个通常主部长度为 $2(m-a-e_p)$。[完整证明](results/R3053-the-original-strict-heegner-class-has-exact-content-equal-to-the-usual-half-length-plus-the-rational-localization-index.md)。
+
 - **R3052（Genuine off-diagonal CM readings give a full block of independent logarithms at every place and transcendental quotients by the original Euler logarithm）**。各短导子任取一个非对角真比，去掉一个角共轭的 Galois 差连同每个 Euler 比在所有导子上乘法独立，其任一素位对数在代数数上独立。[完整证明](results/R3052-genuine-off-diagonal-cm-readings-give-a-full-block-of-independent-logarithms-at-every-place-and-transcendental-quotients-by-the-original-euler-logarithm.md)。
 
 - **R3051（One fixed old weight-one cusp form removes every power-residue restriction from the horizontal Dirichlet-twist formula for the native derivative）**。固定旧全层权一尖点形式的有限组分在共同周期基中给出原角导数的水平差公式，去掉全部旧元素幂剩余条件。[完整证明](results/R3051-one-fixed-old-weight-one-cusp-form-removes-every-power-residue-restriction-from-the-horizontal-dirichlet-twist-formula-for-the-native-derivative.md)。
