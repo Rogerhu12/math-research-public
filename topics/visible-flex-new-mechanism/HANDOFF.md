@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：8f2c3119ee3b921c9d153fb5e4538f5288f78d3d。
+最近已读公开根与本题 README 的提交：1fb66da3b61b1cc512519159a5fb21e0805bce6f。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -52,4 +52,4 @@
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
-[复Codazzi核传播](results/R940-a-complex-kernel-and-a-bounded-constant-mean-curvature-surface-for-the-spherical-pencil.md) 圆铅笔变化支U必A=0，K<0，dW=dX∘JQ，Z=N±W为两率0..1和1的真CMC，边dZ=dN=0。续延拓。
+[球面圆铅笔全排](results/R940-no-nonconstant-circular-pencil-on-a-smooth-sphere-even-with-an-arbitrary-flat-set.md) 任意平点集亦刚；收缩补分量及分支Hopf延拓，含多口。续实消近端盘。
