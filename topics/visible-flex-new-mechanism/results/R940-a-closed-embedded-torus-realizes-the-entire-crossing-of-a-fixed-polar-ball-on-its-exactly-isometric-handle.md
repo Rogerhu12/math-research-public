@@ -1,0 +1,51 @@
+# A closed embedded torus keeps the exact two-pole handle and leaves the entire crossing of a fixed ball to its known material
+
+The [widened screw and its two genuine poles](R940-the-actual-widened-screw-supplies-the-full-signed-half-unit-ball-sweep-with-both-rolling-sides.md) admit a continuous family of **closed embedded** physical tori. The original positive-width material, its exact common metric, both physical poles, and its moving two-jets are retained. The added disk stays completely outside the fixed closed ball of radius **.34** about `y=(.277,4.017,2.780)` in the common polar frame, at every time. All physical crossings of that ball are therefore realized by the prescribed material. The ball goes from the exterior of the initial closed body to the interior of the terminal one. The initial diameter can be kept below 8.6578. Both marked bounds exceed .30 times that actual diameter at the same late time as a strictly positive unmarked change.
+
+This gives a positive uniform reach for a chosen smooth closing family by compactness. The numerical .87 rolling bound belongs to the prescribed material tested against itself. The added disk still needs a quantitative tenth-diameter tube and a one-ppm common tensor on the whole closed movie.
+
+## The physically enclosed normal layers
+
+Use the profile and the full pitch interval of the preceding certificate. The time interval from .770 to 1.265 is the central portion. On this interval take the actual spatial normal-layer map
+
+$$
+ (w,s,z)\longmapsto X_h(s,w)+zN_h(s,w),\qquad |z|\le .83,
+$$
+
+on the entire polygonal widened material region. Its Jacobian is nonsingular by the true .92 focal bound. It is injective by the two ordinary .87 inequalities on the prescribed material. In detail, for a different material foot $q$ and $x=p+zN_p$, the inequality gives
+
+$$
+ |x-q|^2-|x-p|^2\ \ge\ (1-|z|/.87)|q-p|^2>0.
+$$
+
+Thus $p$ is the unique nearest foot, also when the retained material has boundary. This proves injectivity even between distinct normal depths. The existing strict margins permit the same small physical preparation as for the widened screw.
+
+The [normal-layer and exterior-time certificate](../scripts/r940_bound_a_whole_polar_frame_ball_in_the_normal_layers_and_collar_of_the_widened_handle.js) uses 768 latitude cells per period, 16 integration subintervals and 40 longitudinal subintervals in the central interval. Every lateral face of the material polygon was tested against the entire straight normal line. The norm of the cross product of its unit normal with the vector from its foot to the probe bounds the distance from below. The two physical normal faces at depths +.83 and −.83 use their actual Cartesian vectors. Midpoint positions and normals retain their full latitude-derivative error. On 41 accepted time cells in 81 visits, with 244,944 material enclosures, the three lower bounds are:
+
+| Face | Distance from the probe exceeds |
+| --- | ---: |
+| Lateral material boundary at any tested depth | .34207346 |
+| Positive normal face | .40194966 |
+| Negative normal face | .40414644 |
+
+On every earlier time interval a true .83 positive-normal ball contains the probe with clearance greater than .34285. Throughout the later intervals a true negative-normal ball contains it with clearance greater than .34399. These are true material sites at longitudinal coordinates between .14 and .56. The certificate accepted 36 exterior time cells. The ordinary bounds imply that no prescribed foot can enter either open ball.
+
+The degree-one physical sweep supplies a time when the probe is on the actual widened screw. The exterior time calculations put this time in the central interval. The probe is then in the interior of the embedded normal box, since its lateral boundary has positive distance from it. The degree of the box at the probe is consequently either +1 or −1. Both the pitch and the target point can now vary. Its entire boundary stays more than .34207 away, so every point of the closed .34 ball is in the embedded normal box at **every** central time.
+
+## Constructing the added disk as a true embedded cap
+
+Write $A_h$ for the prescribed punctured torus. Give its inward normal layer a depth that is .84 when $|p-y|\le1.20$, tapers smoothly, and is a fixed small positive $\delta$ when $|p-y|\ge1.40$. Take $\delta$ sufficiently small for the original compression disk. All depths are below .87, so the one-sided product over $A_h$ is embedded by the unique-foot inequality above. If $x$ lies in the closed .34 ball, its representation in the central normal box has $|z|<.83$. The representing foot is less than $1.17$ from the probe. Any additional point of the back or lateral wall there would have to have exactly the same normal foot and the same depth. The back over that foot has depth .84, and its latitude and longitudinal coordinates are in the interior of the swept window. Consequently neither the back nor an edge wall meets the ball. The same observation shows that any genuine admissible closed completion agreeing with the handle must coincide with it inside this ball: all points off the handle are in a strict ordinary ball of one of its interior feet, or in one of the exterior-time balls.
+
+The unrounded boundary of the product consists of two copies of a punctured torus and an annulus joining their edges. To retain the prescribed surface all the way to its true boundary, extend it by a sufficiently short collar before rounding the product edges. The polygon is contained in the protected material, and its two tapering neighborhoods can be chosen small after the strict boundary estimates. The product is uniformly embedded with a strict focal margin. A compact embedded $C^1$ back obtained from a $C^2$ original through its normal can be smoothed in $C^1$ on the unprescribed material. One keeps a smaller $C^2$ continuation collar at the original edge fixed. Compactness, the strict clearance from the closed ball, and the strict margins at the compression disk allow one common choice of the smoothing size for the whole central interval.
+
+On the bottom copy use the [true nonseparating compressing circle and its inward disk](R940-an-exactly-isometric-thick-punctured-torus-with-a-closed-hyperbolic-return.md). That disk is a small perturbation of the unit disk around the polar origin $O$. The probe has $|y|>4.89$. Even after moving a point of the thickened portion inward by .84, points of that portion remain at distance greater than $4.89-1.40-.84>2.64$ from $O$. Near the compressing disk the layer has only its original arbitrarily small thickness. Transfer the boundary of the compressing disk to the bottom copy using the transverse collar at its rim. Its interior is disjoint from the thin layer after shortening the collar. Attach a narrow two-handle along that curve and smooth its two disk faces. The curve is nonseparating on the genus-two double. Compression gives a connected genus-one boundary. The complement of the retained top copy is a disk: on the other punctured torus the compression removes its one handle, leaving one boundary circle. This entire cap avoids the closed .34 ball. The attached two-handle is far from the ball as well.
+
+At central time .770 the entire ball is in an exterior positive-normal ball. Its points have positive normal depth in the central product. At time 1.265 they lie in an inward ball, hence have negative depth and belong to the interior of the filled body. The two signs here follow directly from the disjointness of genuine opposite balls. All intervening crossings inside the ball belong to $A_h$.
+
+## Both remaining time intervals and the initial diameter
+
+Before .770 the whole prescribed surface misses the closed .34 ball, and after 1.265 it misses it again. On each of those intervals extend the specified material isotopy in the open ambient complement of the ball, beginning at the corresponding central closed body. The ambient maps can equal the identity near the closed ball. A direct construction uses a finite partition in time and $C^2$ extension charts around the known embedded material, including its boundary collar. Extend each sufficiently small increment of its position as a compactly supported ambient displacement there. A spatial first-derivative norm less than one gives a diffeomorphism. This construction needs only spatial $C^2$ and time continuity in that norm. Applying it backwards on the initial interval and forwards on the terminal interval preserves the same cap, the original material map, the topology and the exact exclusion of the ball.
+
+At the initial pitch the directed new screw-to-ball distance bound is below 4.709, including the radius .34. The negative polar neck and sphere have first coordinate of magnitude less than 3.6 and transverse radius less than 1.25. The positive elbow and unit hemisphere lie in the rectangular box with first and third coordinates between −1 and 3 and second coordinate between −1 and 1. These estimates put both polar parts and their small preparations at distance less than 8.1 from the whole ball. It follows that the convex hull of the actual initial prescribed surface together with this ball still has diameter below 8.6578. Choose two smooth strictly convex neighborhoods inside that diameter bound, with the smaller containing the hull in its interior. A smooth increasing radial change about an interior point fixes the smaller neighborhood and compresses the compact initial closed surface into the larger. It can be joined back to the identity over a short initial time while keeping both the prescribed material and the ball fixed.
+
+The same true endpoint material witnesses thus give both strict marked bounds with the new physical diameter. In a terminal time neighborhood both remain strict. On the retained open screw the absolute pitch divided by angular speed takes infinitely many distinct values there. The [area-packing theorem for embedded closed completions](R940-an-area-packing-rule-for-unmarked-motion-with-arbitrarily-thin-screw-data.md) applied to the finite area of the actual initial torus leaves only finitely many of these values congruent to its initial image. Choosing any other time in this neighborhood gives both marked witnesses and strictly positive unmarked Hausdorff separation in one actual pose.
