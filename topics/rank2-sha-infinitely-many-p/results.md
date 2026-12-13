@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2922（One locally finite Northcott field splits every usual elliptic torsor with arbitrarily sparse tame ramification）**。同一全实、各处局部次数有限的 Northcott 伽罗瓦域主化全部有理椭圆曲线的整个通常群，分歧单换位可任意稀疏。相同群上整自由模仍可有局部全零的 $H^1=\mathbf Q/\mathbf Z$。[完整证明](results/R2922-one-locally-finite-northcott-field-splits-every-usual-elliptic-torsor-with-arbitrarily-sparse-tame-ramification.md)。
+
 - **R2921（Exact squarefree weight-one Hecke algebras and the least moving level carrying a nonzero horizontal principal part）**。在互相角分裂的 $s$ 个一次辅助水平上，指定权一空间对偶的远处 Hecke 代数恰为 $s$ 个各自平方为零的自由交换变量代数。限于二步幂零域的对合素数，一个水平 CM 主部的最少非零素因子数为 $2+\operatorname{corank}\Sha[p^\infty]$，各偶数长度恢复全部初等长度。[完整证明](results/R2921-exact-squarefree-weight-one-hecke-algebras-and-the-least-moving-level-carrying-a-nonzero-horizontal-principal-part.md)。
 
 - **R2920（The first conductor-private binomial reading of the genuine CM values and exact old-field descent for the centered first logarithm）**。真实 CM 单位值的二项式乘积在第 $k+1$ 阶首次给出各角导子独有的标记坐标，独立标记在全部深度提供独立 Kummer 坐标；中心首对数另有精确的旧域下降。[完整证明](results/R2920-the-first-conductor-private-binomial-reading-of-the-genuine-cm-values-and-exact-old-field-descent-for-the-centered-first-logarithm.md)。
