@@ -458,3 +458,5 @@
 - R940 已证明 [坏格与圆边上的正应力](results/R940-planar-positive-stresses-in-bad-squares-and-at-the-edge-of-a-moving-disk.md) 任意平面正平衡应力在小面积等尺度坏格上的积分次特征值总和小，窄外圈径向分量也小。可逐应力选线后统一分离。续作连续开关。
 
 - R940 已证明 [同时控所有半径](results/R940-a-good-scale-and-center-for-every-radius-without-a-curvature-modulus.md) 任意有界 Hessian 的图在固定次数二分内有一尺度与一中心，任意半径坏格面积代价≤ξR²。次数不依赖起始尺度。续作圆盘开关。
+
+- R940 已证明 [浅图两套波](results/R940-two-planar-wave-formulas-for-a-graph-with-merely-bounded-Hessian.md) 好格同时保全向，任意格同一标量波可后选正交线及其切向原函数。下一步正应力统一选切向修正，并使整盘连续开关。
