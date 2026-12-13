@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: f5831480c6e21d3e34e01a10410e56dbf4ccac7e
+Latest README comparison: 4feb17f9c18a9790ef7b2ee941d7275aad191600
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/4a39b88ba6fbb37a307a4a80499e4afbc0344ae3/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -51,3 +51,5 @@ Latest README comparison: f5831480c6e21d3e34e01a10410e56dbf4ccac7e
 [R3225](results/R3225-a-cubic-between-direct-and-autonomous-positions.md) 同一 R2698 运动另从 $.669087146256279$ 至 $t_{11}$ 整弧达标，腰标半距下降。两端接入 R3358，R3221 长弧保留。
 
 [R3228](results/R3228-simultaneous-tube-on-the-wider-motion.md) 原球 393 钟中九十个非零姿全程保厚，34 个全步、56 个缩步；双网控制量约 1.052866 ppb。
+
+[R3256](results/R3256-polynomial-test-for-the-complete-material-price.md) 用舒尔补和二次余量控制原球完整双号价格，空间次数 $14d$ 降至 $8d$，时间仍十九次。
