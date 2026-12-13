@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 43149aaeb83c256829df267934b41e1eac37e63c
+Latest README comparison: 397e156ba815ebb95d3ada8acf9bcaef890ef1f6
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/4a39b88ba6fbb37a307a4a80499e4afbc0344ae3/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -55,3 +55,5 @@ Latest README comparison: 43149aaeb83c256829df267934b41e1eac37e63c
 [R3256](results/R3256-polynomial-test-for-the-complete-material-price.md) 用舒尔补和二次余量控制原球完整双号价格，空间次数 $14d$ 降至 $8d$，时间仍十九次。
 
 [R3374](results/R3374-one-sided-codazzi-at-parabolic-tangencies.md) 允许孤立抛物切点在弧端聚集，给出内蕴充分条件及单侧 Codazzi 导数公式。
+
+[R3378](results/R3378-vanishing-normal-trace-on-parabolic-tangencies.md) 分室支撑下，极限第二基本形式若在抛物核相切处两侧局部 Lipschitz，免去横截或相切孤立性。
