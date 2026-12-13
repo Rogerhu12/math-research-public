@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2814（One known division point bounds every elementary divisor of the usual primary group at all large primes）**。非 CM 曲线上单点加单位根域的标记类群在无局部有理 $p$ 挠时满射整个 $\Sha[p^m]$，其余大素数也满射 $p\Sha[p^m]$。固定有理二挠秩二例全部大素数无损。[完整证明](results/R2814-one-known-division-point-bounds-every-elementary-divisor-of-the-usual-primary-group-at-all-large-primes.md)。
+
 - **R2813（Each Artin period generates the native integral ideal at both types of study prime by a generic Pfaffian）**。两型全部大研究素数、任意标记素积上，分别有 $(P)=(P^*)=([2]T)$。任一系数处的单份权一周期首导某层非零即充要，有限时任深可达通常半长。证明用普遍 Pf 的几何不可约性及旧群环的有限长商下降。[完整证明](results/R2813-each-artin-period-generates-the-native-integral-ideal-at-both-types-of-study-prime-by-a-generic-pfaffian.md)。
 
 - **R2812（All denominators of the iterated norm-zero inverses of one true Heegner point on a mixed split orbit）**。每个混合分裂轨道上真 Heegner 点的各阶范数零逆分母都有确式。其最终增长斜率及截距读首个非零角层和赋值。[完整证明](results/R2812-all-denominators-of-the-iterated-norm-zero-inverses-of-one-true-heegner-point-on-a-mixed-split-orbit.md)。
