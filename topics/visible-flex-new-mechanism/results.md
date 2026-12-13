@@ -383,3 +383,5 @@
 - R940 已证明 [正腰整负环线性解](results/R940-a-full-negative-belt-between-two-independent-positive-ends.md) 两抛物口各接正带，每频含两相位，异侧系数无需小，均值和半盘边界指标零。续材料角和实球。
 
 - R940 已证明 [整负环单一移位](results/R940-a-single-shift-and-a-single-optical-row-between-two-simple-turns.md) 两相位算术移位相同，旋转参考V=−Schwarzian/2；两抛物口只需一光程均值。续正腰闭合。
+
+- R940 已证明 [正腰真嵌入](results/R940-genuine-thick-spheres-with-positive-physical-waist-and-a-separated-negative-belt.md) 两口算术与单二频共振下，正腰与两条分离负带得真闭球。极异性非零，固定小e材≥2|e|/3−O(e²)。续实母与变像。

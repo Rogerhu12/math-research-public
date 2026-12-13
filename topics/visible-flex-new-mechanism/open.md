@@ -16,7 +16,7 @@
 
 [142段全时全材148 ppm](results/R940-a-complete-142-piece-closed-motion-at-148-ppm-with-marked-change-above-0-3000607.md) 真43线段换首隙重接28三次，另729108160叶过，D₀<2.98768、管≥.298773；末邻几乎处处材>.3000607D₀且像正。续新物和冻结精化。
 
-续调深极盘或非平腰整球的两轴射影和高度差，核查冻结后的整球误差与同一实物的全时法管。 [换侧腰离腰续算](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 标纬从.199移至.413；比.29915处距等纬.07723，柱投影与焦检亦失。续正腰。 [整负环单一移位](results/R940-a-single-shift-and-a-single-optical-row-between-two-simple-turns.md) 两相位算术移位相同，旋转参考V=−Schwarzian/2；两抛物口只需一光程均值。续正腰闭合。 [正腰整负环线性解](results/R940-a-full-negative-belt-between-two-independent-positive-ends.md) 两抛物口各接正带，每频含两相位，异侧系数无需小，均值和半盘边界指标零。续材料角和实球。
+续调深极盘或非平腰整球的两轴射影和高度差，核查冻结后的整球误差与同一实物的全时法管。 [正腰真嵌入](results/R940-genuine-thick-spheres-with-positive-physical-waist-and-a-separated-negative-belt.md) 两口算术与单二频共振下，正腰与两条分离负带得真闭球。极异性非零，固定小e材≥2|e|/3−O(e²)。续实母与变像。 [换侧腰离腰续算](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 标纬从.199移至.413；比.29915处距等纬.07723，柱投影与焦检亦失。续正腰。 [整负环单一移位](results/R940-a-single-shift-and-a-single-optical-row-between-two-simple-turns.md) 两相位算术移位相同，旋转参考V=−Schwarzian/2；两抛物口只需一光程均值。续正腰闭合。 [正腰整负环线性解](results/R940-a-full-negative-belt-between-two-independent-positive-ends.md) 两抛物口各接正带，每频含两相位，异侧系数无需小，均值和半盘边界指标零。续材料角和实球。
 
 ## B global：有向大幅变腰与两帽的全局延拓
 

@@ -504,3 +504,5 @@
 - 2026-12-13 13:31:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整负环单一移位](results/R940-a-single-shift-and-a-single-optical-row-between-two-simple-turns.md) 两相位算术移位相同，旋转参考V=−Schwarzian/2；两抛物口只需一光程均值。续正腰闭合。
 
 - 2026-12-13 13:32:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[换侧腰离腰续算](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 标纬从.199移至.413；比.29915处距等纬.07723，柱投影与焦检亦失。续正腰。
+
+- 2026-12-13 13:36:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 [正腰真嵌入](results/R940-genuine-thick-spheres-with-positive-physical-waist-and-a-separated-negative-belt.md) 两口算术与单二频共振下，正腰与两条分离负带得真闭球。极异性非零，固定小e材≥2|e|/3−O(e²)。续实母与变像。
