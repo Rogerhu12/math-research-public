@@ -1,0 +1,60 @@
+# A whole-time descent family with any finite prescribed list of actual positions
+
+**Proved.** Take a $C^2$ movie of embedded material spheres, continuous in that topology and piecewise polynomial in time, on finitely many polar rectangles with polynomial dependence on signed latitude $s$ and angular coefficients rational in $\theta$ and real analytic $2\pi$-periodic functions. Assume denominators nonzero near each closed angular interval on which the formula is used. Different pieces may use different formulas. This includes the [142-piece motion](./R940-a-complete-142-piece-closed-motion-at-148-ppm-with-marked-change-above-0-3000607.md) as regards the type of functions. In particular the waist primitives extend periodically since their derivatives reverse sign after a half turn.
+
+Fix any nonempty finite set $J$ of times. Let $T_J$ denote the optimal common ratio of the poses at those times only, in the notation of [free-metric descent](./R940-free-common-metric-descent-even-with-networks-of-maximizing-material-arcs.md). There is an explicit arbitrarily small $C^2$ perturbation, vanishing at those times, such that **after every further additive polynomial correction** in time and the auxiliary material embedding $B$ of the [finite-position theorem](./R940-the-true-free-metric-peak-is-a-finite-graph-on-independent-waist-positions.md), also vanishing at $J$, the following holds whenever we still have a movie of embeddings.
+
+* Either its exact optimum over all feet and times equals $T_J$ or it can be decreased strictly to first order by another such polynomial correction. Strict geometric margins survive sufficiently small steps.
+
+The perturbation itself may raise the old optimum slightly. If there is an old strict upper bound, the perturbation can preserve it, as well as all strict geometric margins. Coordinate mirrors and the axis exchange with reversed time can be kept, taking $J$ invariant. No conclusion of uniform decrease or convergence to $T_J$ is implicit. Here the comparison metric can be reoptimized. The theorem lets a fixed finite sample remain physically unchanged throughout a search for its continuous extension.
+
+## Spatial perturbation
+
+Work in each hemisphere on angular sectors, subdividing so that the given formulas apply throughout each open rectangle. For symmetries work first on a fundamental sector in one hemisphere, for instance $0<\theta<\pi/4$ with both the mirrors and the exchange, and extend by symmetry. On a rectangle $(a,b)\times(c,d)$ in $(s,\theta)$ use
+$$
+ L=(s-a)^3(b-s)^3,\quad R=(\theta-c)^3(d-\theta)^3,\quad
+ J_0(t)=\prod_{\tau\in J}(t-\tau).
+$$
+Add to the $i$th spatial coordinate
+$$
+       \eta L R J_0(t)\sum_{k=0}^3 t^k
+                      \left(e^{\lambda_{ik1}\theta}
+                           +e^{\lambda_{ik2}\theta}\right).
+$$
+Take the 24 positive exponents linearly independent over the rationals, for example the powers $1,\rho,\ldots,\rho^{23}$ with $\rho=2^{1/24}$ by Eisenstein's criterion. Here $\eta\ne0$ can be arbitrarily small. The two-jets vanish on all seams. At the pole an angular derivative costs one inverse radius in Cartesian differentiation, so derivatives through order two still tend to zero. The correction is globally $C^2$. The stated symmetry extension on the other sectors also has this property.
+
+The 24 exponentials are algebraically independent over the field of rational expressions in the angle and real analytic periodic functions of the stated period. Indeed clear denominators and group a putative relation by the distinct exponential rates, leaving coefficients polynomial in the angle with periodic analytic coefficients. The cleared identity extends along the real axis. At $\theta_0+2\pi n$ all terms become exponentials times polynomials in $n$. Divide by the fastest rate and take $n$ to positive infinity to eliminate its polynomial, then continue. This works at every $\theta_0$. On reflected sectors the exponents have the opposite signs or the same signs with constant factors, which gives the same independence.
+
+## Why there is no two-dimensional region at the highest ratio above the fixed sample
+
+Fix a particular further correction of the indicated kind. Suppose the full ratio $T$ is strictly above $T_J$. At a foot the assertion $T(p)=T$ can be expressed as a finite Boolean combination of polynomial sign tests in the entries of the coefficients of the first differentials in time. We give the elementary elimination detail below. Indeed use the balanced column formula, expressing that every ratio is at most $T$ and one attains $T$, taking each of the four independent time choices on the finitely many closed intervals. Normalize the common trace to one in the interior frame. All conditions on vectors, times, balance and the ratios are polynomial after multiplying by the positive denominator.
+
+Regard each of the 24 exponentials as an independent **real variable**, including when evaluating first derivatives by the displayed formula. Each sign polynomial becomes a polynomial in these variables and $s$ with angle-dependent coefficients from the above field. Whenever its evaluation at the actual variables vanishes identically on an open rectangle, the formal polynomial is zero, first by polynomial dependence in $s$, then by algebraic independence. Every remaining sign polynomial is a nonidentically zero analytic function, polynomial in $s$, on this element.
+
+Suppose a maximizing foot lies off the zero sets of all the remaining polynomials and off $L'=0$. The signs persist under all small independent changes of the 24 real variables, with the foot fixed. Hence the optimum there must stay equal to $T$. This is impossible. At fixed $(i,k)$ the two columns of the first differential with respect to $s,\theta$ contributed by the two variables, after factoring out $\eta J_0(t)t^k$, are
+$$
+                  (L'R,\ L(R'+\lambda_{ikj}R)),\qquad j=1,2 .
+$$
+They span the plane. Thus at any at most four distinct times outside $J$ one can vary all pose differentials independently, by cubic interpolation after dividing by $J_0$. Time reversal on a reflected sector has the same property. All differentials remain immersive on this foot for sufficiently small changes.
+
+Take an attaining balance. At least one nonzero slot is outside $J$. Group the slot projectors at that time into the signed matrix $S=P_+-TP_-$. As in (2) of free-metric descent the positive and negative ranges are orthogonal for the first form of that time. Hence $S\ne0$. With the other differentials in the balance fixed, the derivative of the numerator minus $T$ times the denominator is the pairing of $S$ with the change in the first form. Every symmetric change is obtainable since for a full-rank differential $D$ we may set $\dot D=D(D^tD)^{-1}\dot A/2$. This gives a positive derivative for some choice. The same ratio then exceeds $T$, contradicting constancy.
+
+It follows that the entire maximizing locus lies on the finitely many nonidentical polynomial zero sets, the midlines $L'=0$ and the seams. The square-free graph argument of the finite-position theorem applies unchanged. It yields a finite graph for the **continuous** time objective.
+
+## Holding the prescribed poses fixed in the descent step
+
+Run the separation proof of free-metric descent using only variations polynomial in $B,t$ and divisible by $J_0(t)$. They approximate continuous-in-time $C^1$ material tests supported in time off $J$, by first dividing such a test by $J_0$ and then approximating. The equilibrium equation holds away from $J$. The same argument removing vertex masses and forcing support along each open edge applies to these times. There is a small point to address: material balance also involves slots at $J$, so formula (3) of that proof need not follow from the tangent directions of just the moving slots.
+
+Disintegrate the full slot measures over the material foot, normalizing each projected trace to one. Let $\omega$ be the sum of the two conditional trace masses outside $J$. There is a uniform lower bound $\omega\ge c>0$ at almost every such foot. Indeed use a comparison tensor with uniform strict slack at ratio $T$ for the prescribed times alone, available by $T>T_J$ and compactness. Sum the deficits against the conditional slots. The result is zero by balance and maximizing equality. Slots at $J$ contribute at least their mass times a positive constant, and the other contributions are bounded in absolute value by a constant times $\omega$. This proves the bound. In particular nonzero stress remains off $J$.
+
+On the open edge, at almost every foot in this disintegration the outside slots have just the tangent line. If both signs occur there, (3) of free-metric descent follows as before. If only one sign occurs then all these slots give the same directional extremum on the tangent, maximum for plus or minimum for minus. Fix the endpoint, any feasible $Y$ there and extend it continuously in a frame. At feet tending to the endpoint every slot deficit computed with this extension is bounded below by $-o(1)$ times its trace, uniformly in time. The conditional sum of deficits is still exactly zero by balance and equality, regardless of the extension. In the one-sign case the common signed deficit per unit trace among the outside slots must therefore tend to zero by $\omega\ge c$. In the two-sign case the directional squeeze from (3) gives the same conclusion. This argument applies for every choice of the feasible endpoint tensor since the balance and equality are tensor and scalar identities independent of this choice.
+
+For almost every moving time carrying edge force the preceding contact conclusions hold at almost every parameter on the edge by the product representation of its force. The limiting line at the vertex exists at that time as in the cited proof. Passing to the endpoint along this full-measure set shows the same kernel membership there, so the separate force balances and the contradiction at a top vertex follow unchanged. All time measure arguments can first be restricted to compact subintervals off $J$ and exhausted. This proves the asserted strict descent with the prescribed poses unchanged. Average variations over the stated finite symmetries if used.
+
+## Polynomial sign elimination used above
+
+For completeness, eliminate one quantified real scalar $x$ at a time. Branch on degrees and identically zero polynomials in $x$. For the product $P$ of the nonconstant polynomials, a Boolean combination of signs need only be tested at the two infinite ends using leading coefficients and at all real zeros of $P P'$. Indeed every bounded intervening interval contains a root of $P'$ by Rolle's theorem. Constant cases are immediate. Use square-free reduction of $P P'$ by Euclidean division to obtain $Q$, branching on vanishing leading coefficients; only finitely many degree choices arise. For any product $f$ of the tested polynomials with individual exponents zero, one or two, form the trace pairing on $\mathbb R[x]/(Q)$ given by
+$$
+                   (u,v)\longmapsto \operatorname{Tr}(m_{fuv}),
+$$
+where $m$ denotes multiplication. Its signature equals the sum of the signs of $f$ at all distinct real roots. Indeed the real algebra splits over simple real roots and conjugate pairs. A real factor contributes its sign, a complex factor gives a zero form or a two-dimensional form with opposite signs. These signatures recover the count of every sign pattern by tensor products of the invertible three-point evaluation matrix for $1,x,x^2$ at $-1,0,1$. Signatures themselves are computed by symmetric elimination with branching on zero pivots. If all diagonal entries vanish and an off-diagonal entry is nonzero, add the corresponding two basis vectors to obtain a nonzero quadratic value. All arithmetic uses only rational operations and sign tests on coefficients, so denominators can be cleared on each branch. This eliminates an existential quantifier, and complementation handles a universal one. Iteration proves the finite sign assertion without regularity assumptions on the optimizer.

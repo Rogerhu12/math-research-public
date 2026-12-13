@@ -393,3 +393,5 @@
 - R940 已证明 [最优共靶跨时真下降](results/R940-free-common-metric-descent-even-with-networks-of-maximizing-material-arcs.md) 各时任取、无须最优靶连续。峰集落有限图则直线网各符号力分别平衡矛盾。续落到五姿与十七姿。
 
 - R940 已证明 [不同原腰的实形共靶](results/R940-the-true-free-metric-peak-is-a-finite-graph-on-independent-waist-positions.md) 每姿两径向项全代数独立，四向判别式非恒零，最优峰必落有限图，可反复改真形。续实姿。
+
+- R940 已证明 [锁任意有限姿的全时真降峰](results/R940-whole-time-physical-descent-keeping-any-finite-list-of-actual-positions.md) 任小角指数扰动后保有限个原姿，含后续任意多项式实修，最优共靶峰若高于所锁下界必可严格续降。步长未控。
