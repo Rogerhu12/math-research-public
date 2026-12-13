@@ -49,3 +49,5 @@
 - [R3087](results/R3087-implicit-ambient-height.md) R3006、R3010、R3046 加世界坐标的 35 项低频隐式法图保持全时 reach>.330696，二喷度量预测误差小于 .000001 ppb。
 
 - [R2645](results/R2645-next-thirteen-position-midpoint.md) 同一初面、同一度量下，.703125 到 .735 的中点整球所有方向误差小于 1/180 ppb。终端断线后已恢复部分克隆。
+
+- [R3088](results/R3088-height-intervals.md) R2151 到 R2308 的全时环境高度可用两点区间充分条件实现，度量代价增加不到 .00005 ppb，须实现所需区间。
