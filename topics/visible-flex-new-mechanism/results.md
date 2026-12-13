@@ -265,3 +265,5 @@
 - 已证明 [高U四边全硬标](results/R940-all-four-hard-sides-of-one-raised-U-quarter-pass-the-full-initial-distance-test-through-every-phase.md) A=.62、H=1.21、F=3.28，整帽中带及双壁±.01初闭距支配任相弦至任小相对损，理想无损。续上盖共g。
 
 - 已证明 [两谷的对角短路](results/R940-the-valley-edge-length-does-not-pay-for-a-diagonal-crossing-between-the-real-transverse-rings.md) 对称/偏谷初路<4.561/4.322，末弦>4.986/4.790，误差>.088/.102。转单个内倾大角。
+
+- R940 已证明 [内倾大弯的转动负肩](results/R940-a-rotating-rigid-saddle-on-both-roofs-of-an-inward-turning-U.md) B2.24、角1.95、H1.30，初径<9.97管>1材>3.014像>1.75。内壁上初角1.84–1.90至|v|1.401同g转>1.788，实接上下双肩。续全硬距。

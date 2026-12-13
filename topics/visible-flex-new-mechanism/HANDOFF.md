@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：109d0964f7d0de3ac2e1da34311e591887388bd2。
+最近已读公开根与本题 README 的提交：fb9c9a0da501ec37955031d971a2ee0be8ecf496。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -14,7 +14,7 @@
 
 [八块同中面](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md) 同569504足首七层65.62 ppm，分开近端步44.6123、广义Hessian 62.1100，焦.993649/.995816。续密角。 [双参数实四阶](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md) 释放双竖镜，第六中面轴/斜方向共射，斜步.0005最细抽样16.87 ppm伴焦1.19。需在解射时同付曲率。
 
-[四节定谷新初盖](results/R940-a-longitudinal-valley-on-the-core-of-four-equal-sleeves-and-a-two-sided-rolling-rule-for-its-thickening.md) 单侧曲率判据保底片管2.015，沿弧增>.37，厚球D₀<9.89管>1、材>3.002、像>1.39。底片同g，壳双壁整环双帽同g，面积形体积总均曲同守；余式(2)。
+[内倾大弯的转动负肩](results/R940-a-rotating-rigid-saddle-on-both-roofs-of-an-inward-turning-U.md) B2.24、角1.95、H1.30，初径<9.97管>1材>3.014像>1.75。内壁上初角1.84–1.90至|v|1.401同g转>1.788，实接上下双肩。续全硬距。
 
 [未配准中面到单一g](results/R940-one-fixed-metric-from-unmarked-physical-targets-with-sharp-first-order-transfer-price.md) 位集合距/R=e≤1/2，移标长对数代价≤e+e³/(6−6e²)，一阶尖锐。整列0.9 ppm加换靶尾和≤4.9e−8即守1 ppm；待实证尾和。
 
