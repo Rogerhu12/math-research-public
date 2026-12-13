@@ -1,0 +1,91 @@
+# R2828 — Two actual Heegner point quotients and the exact asymptotic index of their equivariant images in the finite auxiliary group
+
+**状态：已证明（本文明确陈述的中间结论）；主目标尚未完成。**
+
+完整原稿见 [来源笔记](../notes/2026-12-12-two-actual-heegner-point-quotients-and-the-exact-asymptotic-index-of-their-equivariant-images-in-the-finite-auxiliary-group.md)。以下保留全部证明正文。
+
+# Two actual Heegner point quotients and the exact asymptotic index of their equivariant images in the finite auxiliary group
+
+Let $A,B,C$ be the curves of coefficients $225,2025,25$ and let $K=\mathbf Q(\sqrt{-3})$. Fix a sufficiently large $p$ of either splitting type and a completed CM coefficient ring $O$ above $p$. Write $D=\Sha(A/\mathbf Q)[p^\infty]$, let $c=2+\operatorname{corank}_{\mathbf Z_p}D$, and let $m_e$ be the even multiplicity of the positive elementary length $e$ in $D/D_{\rm div}$. Set $d=c+\sum_e m_e$. For any $a\ge1$ choose a single regular split conductor $s$ with an angular coordinate of order $n=p^a$, field $L/K$, group $G=\langle\sigma\rangle$ and real reflection field $k$. Put $R=O[G]$, $X=\sigma-1$ and $N=\sum_{g\in G}g$. Work with the same marked Artin orientation as the integral point–Pfaffian comparison.
+
+Use the actual exchanged point $U'$ and unexchanged point $U$ on $B(L)$ and the abelian variety $H=\ker(\operatorname{Res}_{k/\mathbf Q}A\to A)$. Compare the two actual finite modules
+$$
+ J_a=(B(L)\otimes_{\mathcal O_K}O)/
+             (R U+B(K)\otimes_{\mathcal O_K}O),\qquad
+ C_a=\Sha(H/\mathbf Q)[p^\infty]^\vee\otimes_{\mathbf Z_p}O .
+$$
+For the chosen $s$ both are finite, and the full usual $\Sha(H/\mathbf Q)$ is finite. Fixed old point normalizations are $p$-units. On $C_a$ use the real rotation of [the integral slope decomposition](../notes/2026-12-12-integral-slope-summands-for-the-true-rotation-on-full-tame-selmer-groups-and-finite-norm-kernel-groups.md) extended to $O$, equivalently the corresponding marked $X$ through the integral change of parameter. The scalar extension is part of the statement at an inert coefficient prime.
+
+For an integer $t\ge1$ let $I_t(a,s)$ be the minimum $O$-length of the cokernel of all $R$-linear maps $J_a^t\to C_a$. There is a positive-density Chebotarev choice of $s$ at each depth $a$ on which, **for all $t$**,
+$$
+  a\,b_t\ \le I_t(a,s)\ \le a\,b_t+C_p,\qquad
+       b_t=\max(c-t,0)+\max(2-t,0)\sum_e m_e/2 .                        \tag{1}
+$$
+The constant depends on the finite list of original elementary lengths and on $d$ only; it is independent of $a,s,t$. In particular
+$$
+              I_2(a,s)=a\,\operatorname{corank}_{\mathbf Z_p}D+O_p(1).
+                                                                            \tag{2}
+$$
+Thus the complete original usual primary is finite precisely when two copies of the genuine Heegner orbit quotient admit rotation-equivariant maps of uniformly bounded cokernel length on this unbounded sequence of finite auxiliary groups. Positive original finite elementary lengths contribute to the constant in (2). The maps in the minimum are arbitrary homomorphisms of the indicated finite modules; the result does not assert a geometric correspondence producing them.
+
+## The point quotient is a cyclic annihilator module
+
+At all regular conductors under consideration $B(L)\otimes_{\mathcal O_K}O=R U'$ freely and $U=\Theta U'$. The actual norm of $U'$ is $(a_s(A)-\delta_s-\bar\delta_s)Q$ with $Q=(-9,36)$, a basis of the old completed CM point group up to a unit. The scalar is a $p$-unit by simultaneous regularity, which will hold with original residual Frobenius $-1$. Therefore
+$$
+                           J_a=R/(N,\Theta).                              \tag{3}
+$$
+At every primitive order dividing $p^a$ the chosen full residual tangent will be invertible. The primitive $A$ central values are all nonzero by the [rank-zero converse](../notes/2026-12-12-a-rank-zero-converse-produces-single-prime-toric-periods-of-exact-selmer-order-without-a-prior-successful-direction.md); the two-source formula gives nonzero $\Theta$ on those branches. This proves finiteness of (3).
+
+By [the actual unsquared comparison](../notes/2026-12-12-the-integral-pfaffian-of-the-two-source-point-quotient-on-arbitrary-simultaneously-regular-ring-class-groups.md), $\Theta$ is associated in $R$ to the Pfaffian of the genuine alternating matrix $\mathcal N$ of size $d$ for the angular Selmer complex. The ordinary adjugate by signed Pfaffian minors gives $\mathcal N\,\operatorname{adj}_{\rm Pf}(\mathcal N)=\operatorname{Pf}(\mathcal N)I_d$. This polynomial identity holds integrally even when the matrix is singular. Project to $R/(N)$: the cokernel is $C_a$ by the integral norm-lattice and duality calculation in the slope theorem. This proves $\Theta C_a=0$. In particular an arbitrary element $y\in C_a$ defines a genuine homomorphism from (3) by sending the class of $U'$ to $y$, and every equivariant homomorphism arises this way. We will control the index of a submodule generated by $t$ such images.
+
+## Prescribing the tangent on each finite length
+
+At the exact augmentation let $S_{\ge e}$ be the reduction of the classes liftable to $\operatorname{Sel}_{p^e}(A/\mathbf Q)$, inside the rational residual Selmer space $S$. Include $S_\infty$ from the compact Selmer group. The grade $G_e=S_{\ge e}/S_{\ge e+1}$ has dimension $m_e$. Besides its dimension it has a nondegenerate alternating form over $\mathbf F_p$, the exact-length linking form of the augmented complex. We recall its rationality to justify the simultaneous Frobenius prescription at inert $p$.
+
+In the original rational compact complex over $\mathbf Z_p$, evaluate the length-$e$ connecting map by lifting a residual bottom class to modulus $p^e$, dividing its integral differential by $p^e$, reducing modulo $p$, and pairing with a liftable dual class. In a constant Smith basis this descends to the exact length-$e$ grades: changing the lift by $p$ times a lower lift changes the result by a class paired trivially with a dual length-$e$ lift, and the longer and free coordinates pair to zero. Equivalently apply the elementary linking form of the finite reduced Cassels–Tate pairing on its exact length-$e$ symplectic planes, taking the top residue on each plane. Both descriptions are over the rational residue field and give a perfect form. To see the alternating normalization in the chosen CM complex, put its augmentation into skew Smith form. On this grade the pairing is precisely the reduction of $p^{-e}$ times the corresponding constant skew block, up to a common nonzero pairing scalar and the rational-to-CM basis change. Indeed the constant duality identification carries a divided differential to the corresponding residual dual functional. Terms in a change of its integral lift divisible by $p$ vanish after pairing the divided differential modulo $p$. The rational and CM residual functionals agree up to the fixed scalar of restriction, conjugation and the chosen Weil generator as in [the paired angular presentation](../notes/2026-12-12-an-integral-alternating-presentation-of-the-actual-angular-selmer-complex-over-every-regular-group-ring.md). The skew presentation there uses the difference with the transposed duality map, whose residual row identification is twice the original one when the tangent is invertible. This changes just the nonzero scalar in this comparison. Thus on each $G_e$ the constant skew form after CM scalar extension is proportional to the rational form, and is nonsingular. The case $m_e=0$ needs no prescription.
+
+Choose a splitting of the nested rational residual flag as a vector space. Let $\ell_e=m_e/2$. On the grade $G_e$ take a rational symplectic basis for the constant form so its matrix is $\left(\begin{smallmatrix}0&I\\-I&0\end{smallmatrix}\right)$. Choose an invertible $\ell_e$ by $\ell_e$ companion matrix $D_e$ whose characteristic polynomial is irreducible over $\mathbf F_p$ with nonzero constant; finite fields have such a polynomial in every degree. Prescribe the alternating first tangent on this grade as
+$$
+                 \begin{pmatrix}0&D_e^{-1}\\-D_e^{-t}&0\end{pmatrix}.
+$$
+On $S_\infty$ prescribe a nonsingular alternating form. Prescribe orthogonality between the chosen successive grade complements. The [single-prime flag construction](../notes/2026-12-12-one-mixed-split-heegner-point-reads-all-original-primary-elementary-divisors-at-any-prescribed-finite-set-of-primes.md) realizes this entire rational alternating matrix up to the harmless common scalar, at any requested depth. In particular all the earlier flag conditions hold, so the stability, nonzero central values, and full finite norm group required above follow. The construction is valid when $\ell_e\ge p$ as well. After unramified coefficient extension, an irreducible residue polynomial may split; its roots stay distinct. Only separability and its total degree matter below.
+
+## The rotation algebra on the nonzero slopes
+
+Lift the actual alternating $\mathcal N$ to an alternating matrix in $O[[X]]$ with the exact constant augmentation, and put $P=\operatorname{Pf}(\widetilde{\mathcal N})$. The argument of the integral slope theorem gives a free $O$-module $W=\operatorname{coker}\widetilde{\mathcal N}$ of rank $d$ and $X$ acts on it by a matrix $Z\in pM_d(O)$. The formal computation works either in $X$ in the marked CM component or in the real parameter. The determinant is $P^2$, and the polynomial identity with the Pfaffian adjugate shows that $P(Z)=0$ on $W$. If $P_0$ is the monic Weierstrass polynomial of $P$, then
+$$
+      \det(XI-Z)=P_0(X)^2,\qquad P_0(Z)=0,\qquad
+      W=W_\infty\oplus\bigoplus_e W_e,\qquad C_a=W/p^aW .
+$$
+On the infinite summand $Z=0$ and its rank is $c$; $Z/p^e$ is an integral automorphism on $W_e$ of rank $m_e$. The factor $N= ((1+X)^{p^a}-1)/X$ at $Z$ is $p^a$ times an integral automorphism as in the real calculation.
+
+The half-polynomial $P_0$ has $\ell_e$ roots of valuation $e$, counted with multiplicity. The chosen tangent makes their residues after division by $p^e$ **distinct and nonzero**. Here are the details of the initial form at that slope. Substitute $X=p^e T$ in the skew constant basis. In the lowest possible $p$-weight, all blocks shorter than $e$ contribute their paired constant entries. At the lengths $\ge e$ only their length-$e$ constants and the linear tangent survive after factoring one $p^e$ per pair; higher powers of $X$ cost more since $e>0$. The longer and zero blocks supply a power of $T$ times their nonzero tangent Pfaffian. One can compute on a tangent-orthogonal complement of that longer space; its quotient is $G_e$, with the descended constant form and the prescribed tangent there. This gives, up to a nonzero scalar and the power of $T$, the residual polynomial $\det(D_e+uT I)$ for some nonzero residue scalar $u$. The formula follows from the Pfaffian of the two opposite rectangular blocks. This initial-form computation is independent of the choice of lifts of the graded basis: filtering by the shorter constant pairs first and then restricting to the longer subspace gives the same quotient forms. The Weierstrass unit reduces at $p^eT$ to a nonzero constant. The residual polynomial is separable, proving the assertion.
+
+Let $f_e(X)$ be the monic factor of $P_0$ having exactly the roots of valuation $e$; it belongs to $O[X]$ by Galois invariance and integrality. Set $g_e(Y)=p^{-e\ell_e}f_e(p^eY)$. This is monic integral and its reduction is separable with nonzero constant, by the initial-form calculation. On $W_e$ the other factors of $P_0(Z)$ are invertible rationally, so $f_e(Z)=0$ integrally there. Hence $V_e=Z/p^e$ gives an action of the finite étale algebra
+$$
+                  \mathcal D_e=O[Y]/g_e(Y)
+$$
+on $W_e$. It is a product of unramified discrete valuation rings, of total degree $\ell_e$. The equality of characteristic polynomials makes $W_e$ of rational rank two over each field factor. On splitting by the integral idempotents, torsion-freeness over each associated unramified ring and finite generation give **freeness of rank two over $\mathcal D_e$**. Thus on this lattice $Z$ acts as $p^e$ times the single unit $Y$. This strengthens the unit-automorphism assertion of the slope decomposition in the precise way needed for two generators.
+
+## Uniform comparison of the image orders
+
+On $W$ the larger algebra
+$$
+                   \mathcal B= O\times\prod_e\mathcal D_e
+$$
+acts by scalars on $W_\infty$ and by the indicated étale action on the other summands. There is an integer $b$ depending only on $d$ and the original elementary lengths with
+$$
+                         p^b\mathcal B\ \subseteq O[Z]\subseteq\mathcal B
+                                                                         \tag{4}
+$$
+as acting operators. On the $e$-th coordinate alone, the powers of $Y$ through $\ell_e-1$ are a basis, so the image of $O[p^eY]$ contains $p^{e(\ell_e-1)}\mathcal D_e$. To isolate this coordinate use $Z\prod_{f\ne e} f_f(Z)$, zero on all other coordinates and of valuation
+$$
+                     b'_e=e+\sum_{f\ne e}\ell_f\min(e,f)
+$$
+on every embedding of this coordinate, because the root valuations are distinct across slopes. Its value divided by $p^{b'_e}$ is a unit of $\mathcal D_e$. Combining the isolation with the power-basis estimate includes the pure submodule $p^{b'_e+e(\ell_e-1)}\mathcal D_e$ in $O[Z]$. On the zero coordinate $\prod_e f_e(Z)$ isolates the scalar of valuation $\sum_e e\ell_e$. Taking the maximum of these finitely many bounds proves (4), with zero cost when the list is empty. This gives a uniform bound even though the conductor and lift change with $a$.
+
+For any $t$ vectors of $W/p^aW$, the projected $\mathcal B$-span in the zero component is generated by at most $t$ scalars' vectors of an $O/p^a$-space of rank $c$. Its length is at most $a\min(t,c)$. On each finite slope the projected span has at most $\min(t,2)$ free generators' worth of length over each component of $\mathcal D_e/p^a$. Its $O$-length is at most $a\ell_e\min(t,2)$. Adding these bounds proves the lower inequality in (1), since $R$ acts through the smaller algebra $O[Z]$.
+
+For the upper inequality choose $t$ vectors in $W$ with $t$ independent standard coordinate entries on the zero block up to its rank; on each finite component use as many of its two $\mathcal D_e$-basis vectors as $t$ permits. These component choices can be assembled in the same $t$ vectors. Their $\mathcal B$-span is a direct summand of rank $d-b_t$ over $O$. Their $O[Z]$-span contains $p^b$ times that direct summand by (4). After reduction modulo $p^a$ their cokernel therefore has length at most $ab_t+bd$. The $O[Z]$-span in the finite target is the actual rotation span, and by (3) each vector is the image of the true $U'$-coordinate under a map from $J_a$. This proves (1)–(2).
+
+This comparison reduces the two-copy finite-index question to the original divisible corank with a bounded cost depending on its finite reduced elementary divisors. A uniform arithmetic construction of two maps with bounded cokernel at infinitely many distinct study primes, with the depth unbounded separately at each of them, would give the requested original infinitude.
