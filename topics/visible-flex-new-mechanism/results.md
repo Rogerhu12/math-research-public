@@ -370,3 +370,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - R940 已证明 [解析标架有理钟真分枝已除](results/R940-rigidity-of-branched-rational-material-frame-clocks.md) 任亏格、任阶、无须极标号；仅需解析多项式表示有一个共同正则时刻。改用非有理时间延拓。
 
 - 已证明 [D 负角两独立直升段](results/R940-changing-both-straight-rises-cannot-close-the-reciprocal-saddle-corners.md) 首版负角放开中末两直段独调仍排.009。续改腰或回弯。
+
+- R940 已证明 [17姿全域74与四量精确](results/R940-seventeen-whole-thick-positions-with-four-exact-integrals-and-both-displacements.md) 七层29261358叶过；面积三镜精确版84.001 ppm，管>.1000074D₀，末材>.3000204D₀、去标正。续五量和全时。
