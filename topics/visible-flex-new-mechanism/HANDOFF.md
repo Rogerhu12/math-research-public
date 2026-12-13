@@ -32,15 +32,15 @@
 
 ## C exact jet extension
 
-当前做角相位余核定量及全时间扰动。
+当前做角相位余核的实际非线性控制。
+
+[角移与光程两应力逐频独立](results/R940-two-independent-stresses-control-both-the-optical-and-geometric-rows-at-every-nonzero-even-phase-mode.md)。已闭 Airy 实物 d=.002951889647…，正区轴扰强迫真腰和光程。任意正准备子带的一项静态径扰可同时命中每非零偶相频的奇偶两行及光程均值。
 
 [真闭球奇扇仅一个应力条件](results/R940-one-odd-stress-test-for-the-closed-Airy-sphere-including-the-full-polar-disk.md)。对镜面对称上下半球的正区共靶度量扰动，线性兼容恰为角移应力矩。奇混合均值由闭期迫消，含整极及逐阶已知源。两扇高角范数的低小量可与阶无关。
 
 [偶扇真腰幅横穿及三阶系数](results/R940-a-certified-cubic-coefficient-removes-the-even-obstruction-on-the-exact-Airy-sphere.md)。已闭小非零幅球固定g下，偶扇几何逆不再有相容条件。整经圈含极的有向系数 .00074674<C<.00074695，m2标量代价 O(e^−2)。
 
 [真非旋转厚闭球与连续精确角移](results/R940-an-exact-nonrotational-embedding-of-a-thick-rotational-sphere-and-a-continuous-material-motion.md)。任意足够小固定 e≠0，整球精确共 g，D<4.4、reach≥.54、材>.52|e|。同 g 另有非全等旋转嵌入。连续角移像恒，未达宏幅。
-
-[真 Airy 半球及极帽的微分拟逆](results/R940-an-approximate-differential-inverse-for-the-actual-Airy-sphere-with-a-scalar-residual.md)。负侧未知材图，正侧另加平滑二型，极端整盘无截频。添一标量Ω与真腰幅，反演差仅原残差一阶乘修正。变正侧剖面使 Ω 对幅首导变号。
 
 ## D cap　Bour 环面的共同度量
 

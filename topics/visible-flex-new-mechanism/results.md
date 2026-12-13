@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [角移与光程两应力逐频独立](results/R940-two-independent-stresses-control-both-the-optical-and-geometric-rows-at-every-nonzero-even-phase-mode.md)。已闭 Airy 实物 d=.002951889647…，正区轴扰强迫真腰和光程。任意正准备子带的一项静态径扰可同时命中每非零偶相频的奇偶两行及光程均值。
 - [C² 正曲率实带的角向解析与相位费用](results/R940-positive-curvature-of-a-rotational-C2-metric-forces-exponential-angular-decay-even-for-C2-embeddings.md)。单个 Codazzi 势化为仅一粗变量的椭圆散度方程，紧正带的旋转应力呈指数衰减。给出了控制支撑靠近零曲率圈时的充分幂次迹条件。
 - [真闭球奇扇仅一个应力条件](results/R940-one-odd-stress-test-for-the-closed-Airy-sphere-including-the-full-polar-disk.md)。对镜面对称上下半球的正区共靶度量扰动，线性兼容恰为角移应力矩。奇混合均值由闭期迫消，含整极及逐阶已知源。两扇高角范数的低小量可与阶无关。
 - [精确 Airy 闭球上静态材控的逐频协同与能量](results/R940-static-material-controls-detect-every-nonzero-phase-mode-of-each-visible-stress-on-the-exact-Airy-sphere.md)。正曲率层的双分支应力经六个独立有理三角项分离，每个非零偶频均可独立配置有限组相容荷；无限频的实际最小能量由正定径向 Gram 矩阵给定。
