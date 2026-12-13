@@ -291,8 +291,83 @@ def run(options,root,out):
     print('COMPLETE JT54 AREA FROM THE TRUE GRAM CONTROLS',json.dumps(report),flush=True)
 
 
+def replay_short_areas(options, root, out):
+    """Price all archived physical Gram differences against the exact middle parent."""
+    import hashlib
+    import subprocess
+    import zipfile
+    import numpy as np
+
+    spec=options['short_movie_area']['replay']
+    archive=root/'short-area-rows.zip'
+    with archive.open('wb') as output:
+        subprocess.run(['gh','api','repos/Rogerhu12/math-research-public/actions/artifacts/'+str(spec['id'])+'/zip'],
+                       stdout=output,check=True)
+    if hashlib.sha256(archive.read_bytes()).hexdigest()!=spec['sha256']:
+        raise ValueError('wrong short energy archive')
+    controls=json.loads((root/'controls.json').read_text())
+    source=controls['sources'][0]
+    path=root/source['input']
+    if hashlib.sha256(path.read_bytes()).hexdigest()!=source['sha']:
+        raise ValueError('wrong actual scale archive')
+    num,den=float(np.load(path,allow_pickle=False)['x'][0]).as_integer_ratio()
+    scale=(A(num)/den).exp()
+    config=json.loads(subprocess.check_output(['git','show','2ae295ce22ee74aa7e5a85495323b78b65333fd9:topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json']))['rigorous']
+    factor=4*scale**2*A(str(config['length']))*A(str(config['perimeter_scale']))*A.pi()/(4*config['quadrant'])
+    anchors={0:A('[23.060870316 +/- 3.19e-10]'),2:A('[23.060903714 +/- 5.90e-10]'),
+             4:A('[23.060893023 +/- 2.00e-10]'),6:A('[23.060863109 +/- 5.01e-10]'),
+             9:A('[23.060853840 +/- 4.30e-10]'),11:A('[23.060859769 +/- 2.03e-10]'),
+             14:A('[23.060848193 +/- 5.59e-10]'),16:A('[23.060858955 +/- 1.28e-10]'),
+             18:A('[23.060866797 +/- 3.07e-10]')}
+    e=A('.000161')
+    def bound(row,depth):
+        if depth:
+            left,right=bisect_bernstein(row)
+            return bound(left,depth-1).union(bound(right,depth-1))
+        result=row[0]
+        for term in row[1:]:
+            result=result.union(term)
+        return result
+    window=anchors[0]
+    bounds=[]
+    with zipfile.ZipFile(archive) as data:
+        for first in range(0,8,2):
+            records=[]
+            for j in range(4):
+                suffix='actual-blocks-%d-%d/section-%d.json'%(first,first+2,j)
+                names=[name for name in data.namelist() if name.endswith(suffix)]
+                if len(names)!=1:
+                    raise ValueError('missing or duplicate physical quarter')
+                records.append(json.loads(data.read(names[0])))
+            assert sum(z['angles'] for z in records)==config['quadrant']
+            spread=(factor*sum(A(z['spread']) for z in records)).upper()
+            assert spread<A('.586923')
+            gap=anchors[18].upper()*e**2/(2*(1-e))
+            for n,p in enumerate(range(first,first+2)):
+                left,right=config['pairs'][p]
+                rows=[[factor*sum(A(z['energy'][n][w][m]) for z in records) for m in range(7)] for w in range(4)]
+                for w,row in enumerate(rows):
+                    raw=bound(row,6)
+                    # The stored bridge already subtracts W=G18 before spatial integration.
+                    area=anchors[18]+raw+A(0,e*spread)+ZERO.union(-gap)
+                    for anchor,energy in [(left,rows[0][0]),(right,rows[-1][-1])]:
+                        area=area.intersection(anchors[anchor]+raw-energy+A(0,2*e*spread+gap))
+                    bounds.append([p,w,str(area.lower()),str(area.upper())])
+                    window=window.union(area)
+    ratio=anchors[0]/window
+    prices={str(r):str((A(r)*ratio.sqrt()).lower()) for r in ['.298648','.298655']}
+    report=dict(count=len(bounds),bounds=bounds,change=[str((window-anchors[0]).lower()),str((window-anchors[0]).upper())],
+                scale=[str(ratio.sqrt().lower()),str(ratio.sqrt().upper())],tube=prices,
+                spectrum=[str(((1-e)*ratio).lower()),str(((1+e)*ratio).upper())])
+    assert len(bounds)==32
+    (out/'replayed-short-area.json').write_text(json.dumps(report,indent=2))
+    print('REPLAY OF ALL TRUE SHORT AREAS',json.dumps(report),flush=True)
+
+
 def run_short_movie(options, root, out):
     """Integrate the actual 32 forward short cubics, followed by their physical exchange."""
+    if options['short_movie_area'].get('replay'):
+        return replay_short_areas(options,root,out)
     import hashlib
     import subprocess
     import time

@@ -1,25 +1,11 @@
 {
   "precision": 184,
   "fixed_seventeen_area": true,
-  "description": "Integrate each short physical cubic of the 161 ppm movie using both of its independently enclosed anchor areas.",
+  "description": "Reprice all 32 archived whole Gram differences directly against the measured middle pose, retaining each directed endpoint.",
   "short_movie_area": {
-    "parts": [
-      [
-        0,
-        2
-      ],
-      [
-        2,
-        4
-      ],
-      [
-        4,
-        6
-      ],
-      [
-        6,
-        8
-      ]
-    ]
+    "replay": {
+      "id": 16661360097,
+      "sha256": "b5e5547f536a43a6fbdfed455df0b116ab014e05df2bfb2ef3abc662abfd50ca"
+    }
   }
 }
