@@ -276,3 +276,5 @@
 - 2026-12-13 21:45:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全向正度量波](results/R940-positive-waves-even-at-double-compression-with-arbitrarily-small-Hessian-cost.md) 曲率有共同模时，允许双压缩全部方向；近抛物随权换频，负区零线消线性项。续用热流提取混区方向。
 
 - 2026-12-13 21:46:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 [纯外形曲率判据](results/R940-a-positive-floor-with-slack-requires-spatial-curvature-oscillation-after-forgetting-the-labels.md) 放开三镜的同中球问题，有统一几何严余及形算子空间连续模的近最优列即迫误差下确界零，无材料导数或时间紧性要求。待除外形假设和活动管。
+
+- 2026-12-13 21:53:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 [坏格与圆边上的正应力](results/R940-planar-positive-stresses-in-bad-squares-and-at-the-edge-of-a-moving-disk.md) 任意平面正平衡应力在小面积等尺度坏格上的积分次特征值总和小，窄外圈径向分量也小。可逐应力选线后统一分离。续作连续开关。
