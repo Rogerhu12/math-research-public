@@ -88,7 +88,7 @@ jobs:
           print("TOPIC_SIZE",pathlib.Path("old-read").read_text().strip(),sum(x for x,p in rows),len(rows))
           import re,collections,hashlib
           names=[p for x,p in rows if 6000<x<100000 and p.startswith('notes/') and p.endswith('.md')]
-          subprocess.run(['git','-C','source','sparse-checkout','add','--no-cone','--stdin'],input=''.join('/'+T+'/'+p+'\\n' for p in names).replace('\\n','\n'),text=True,check=True)
+          subprocess.run(['git','-C','source','sparse-checkout','add','--stdin'],input=''.join('/'+T+'/'+p+'\\n' for p in names).replace('\\n','\n'),text=True,check=True)
           paragraphs=collections.defaultdict(list)
           for p in names:
               raw=(pathlib.Path("source")/T/p).read_bytes()
