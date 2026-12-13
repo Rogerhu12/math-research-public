@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2893（Integral diagonalization of the one-line transformation and its complete list of precision losses）**。普通处单轴公式由真 Gauss 单位的整数次幂在模 $p^a$ 整环中对角化。若 $s$ 为两幂剩余线性组合的截断赋值，零增广输入的精确核长为 $\sum_{j=1}^{s}(p^{a-j}-1)$，各初等因子逐标确定。每种 $s$ 在固定深度均有正密度正则导子实现。[完整证明](results/R2893-integral-diagonalization-of-the-one-line-transformation-and-its-complete-list-of-precision-losses.md)。
+
 - **R2892（A uniform integral annihilator for the native traces of all CM point packets on every rank-two rational sextic twist）**。六次扭与反射扭的解析秩和至少二时，所有 CM 点差经真 Shimura 参数化与扭同构再迹回 $K$，由只依赖原曲线和 $K$ 的固定整数消去，与水平、导子、域及特征无关。[完整证明](results/R2892-a-uniform-integral-annihilator-for-the-native-traces-of-all-cm-point-packets-on-every-rank-two-rational-sextic-twist.md)。
 
 - **R2891（The exact relation lattice of every finite native cofactor package and its height on almost every strong ray prime）**。任意固定余因子包的全部真乘法关系在几乎所有强素 $q$ 上恰由 Möbius 二次卷积的整线性核给出，核外高度由非零支撑系数绝对值之和统一下界。[完整证明](results/R2891-the-exact-relation-lattice-of-every-finite-native-cofactor-package-and-its-height-on-almost-every-strong-ray-prime.md)。
