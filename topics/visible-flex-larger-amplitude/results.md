@@ -35,3 +35,5 @@
 - [R3412](results/R3412-time-subdivision-and-one-common-displacement-field.md) R2151 的 393 钟全时 <1.076529687 ppb，再真降 >.0098714。复制同一个位移场有伸长障碍。
 
 - [R3420](results/R3420-moving-the-knot-190-contact.md) 原球 393 钟全时 1.0478896<E<1.053452 ppb。
+
+- [R3526](results/R3526-ten-strict-descents-on-a-closer-reference.md) 距 B 小于 1/39.2 ppb 的另一初面，.972 和 1 同时过线，十次严格全程下降，.49694156<M<.512074。
