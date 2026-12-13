@@ -380,3 +380,24 @@ The ninth residual is markedly reduced, but **all thirteen** next residuals are 
 - high3.json SHA-256 0e64da3e6681e7d298312282b505040728fb34bda8b92b1dec9efa35cd0a4d98.
 - high1.json SHA-256 b2cebc86e7bbde473b0136df6d9ee3943034cef896a2e78af6e9a69c0b9e17ca.
 - high2.json SHA-256 3e8902acd9b166ce052f593d73dc1deeacd433991055126544bc8c79fc35d709.
+
+## Actual material position fields from the eighth-order equations
+
+**Numerical evidence.** [Three finite ramp continuation and meridian integration](https://github.com/Rogerhu12/math-research-public/blob/423a3b33f586037751a3a387795074be6b7006ea/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/423a3b33f586037751a3a387795074be6b7006ea/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49137030817, archive 16686385081 SHA-256 6efca273d795e945e939c240683572efed05600a594e3e9838543b233c454cf9. For each ramp half-width in undilated distance, solve for the first signed rate, third phase, dilation and physical terminal rate. This enforces the four odd mode-two rows at orders one, three, five and seven. Use piecewise Chebyshev integration through degree eight in amplitude, the finite pole polynomials, a frame relative to the reference, and the actual position from integrated meridian velocity. The seventh-degree step polynomial in the coefficient ramp has three vanishing derivatives at the ends. It gives numerical models separate from the existence proof with arbitrarily short smooth transitions.
+
+To describe the embedding calculation, let the columns be the unit meridian tangent $E$, angular tangent $T$ and outward normal $N$. The meridian derivative per arclength is given by $E'=-kN$, $T'=-mN$, $N'=kE+mT$. If $U_0$ is the reference frame and the moving frame is $P U_0$, then $P'=P U_0 (J-J_0)U_0^T$ with $J$ the skew matrix of the above rates in frame coordinates. The difference has zero constant term. Consequently at each new order only an ordinary integral is needed. At the waist the angle comes from the angular primitive of the curvature change, and integrating its tangent periodically with zero mean gives the starting positions. On the pole the rates use $u/y^2,v/y^2,H/y^4$ with the corresponding powers of $y$ absorbed in the background. After truncation the physical differential columns are the polynomials for $E,T$. For each normal coefficient take the dot product of the actual normalized cross product with the truncated polynomial for $kN,mN,nN$, respectively.
+
+For seed 0 and width .04 the 22-degree solve gives $(-1.5988189893900786,.865792220947623,.7830640240734997,.847853249643168)$. Re-evaluated with radial degree 32, the four rows have absolute values below $8$ times $10^{-13}$, unweighted coefficient mismatch at the pole join below $8.1$ times $10^{-10}$, and position-coefficient scatter at the pole below $6.71$ times $10^{-9}$. We obtain $C=5.69613764$ and reference diameter $4.427573$. Use 96 angles and compare the endpoint tests against the **fixed reference** Gram field, with the same profile at every degree.
+
+| retained degree | half-amplitude at sampled one ppm threshold | axis difference / endpoint diameter | focal / diameter |
+|---|---|---|---|
+| 2 | .0085980 | .0012946 | .12078 |
+| 4 | .0358642 | .0053916 | .11787 |
+| 6 | .0654393 | .0098026 | .11456 |
+| 8 | .0900007 | .0134221 | .11172 |
+
+The signed half-chord difference between opposite amplitudes is represented by the axis difference at one endpoint, by exchange symmetry. At radial degree 20 the last ratio was .0134413. None of the thresholds certifies intervening times, unsampled material points, or global reach. These are order comparisons on one fixed profile, **not** evidence of convergence at a fixed amplitude to all orders. The degree-eight construction supplies a physical initial family for stronger time bases.
+
+- fields0.json SHA-256 ca5ca98454d32c61547d06525d1cd7b6510cdf8f6dc34372f91409dda65f6fff.
+- fields2.json SHA-256 7f3686eca3bf2cb69157bfbab3a6bbdc23da1e7ff5615804a0b60c648beb0fd6.
+- fields1.json SHA-256 af572531b1152a51dd404ceb140816db8a0844e7fa6d30eab3fbd2c0161b7959.
