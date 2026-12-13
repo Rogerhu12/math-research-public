@@ -1,10 +1,12 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：3a335a6609e72a59881a944af5d77851c78cf3f2
+最近读过的提交：91268a31397b199fad9c4f3a205ac854756306e7
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
 ## 当前直接入口
+
+R3265–69 [一对真 Steinberg 处](notes/2026-12-13-one-split-and-one-inert-steinberg-place-always-attain-the-full-minimum-and-realize-the-original-truncated-sha-as-an-entire-rank-zero-group.md)即给整个通常截群。每个大分裂 $p$、每个 $a\ge2$ 有无穷多组一分裂一惰性 $q,r$，使全正号新形式 $g$ 的整个 Selmer 群恰是原 $\Sha[p^a]$，两处单值化赋值恰 $a$。R3234、3700 给 $v_p L^{\rm alg}(g,1)=2a+\ell\Sha[p^a]$。须无穷多个 $p$ 各有一层真值 $<4a$。已知每个 $p$ 均能得到非零真值，单纯非零不足。
 
 R3249–57 普通处有[精确二步迹](notes/2026-12-13-a-weight-four-eigenvalue-for-the-exact-frobenius-trace-and-recovery-of-the-entire-ordinary-angular-obstruction-from-arbitrarily-sparse-cartier-extractions.md) $T^2 dV=c\,dV$，$a_{p^2n}\equiv c a_n\bmod p^{1+v_p(n)}$。任意稀疏的 Cartier 抽取乃至归一极限经反向真迹都恢复 $h+\min(h,t_p)$。待在无穷多个 $p$ 各找一个 $h$ 使之小于 $2h$。R3198、3202、3206、3210、3214 把通常 $\Sha[p^a]$ 单独实现为双 Steinberg 正号新形式的截断 Selmer，仍须压低其长度。R3472–88、3675–87 真二阶有 $\gg\sqrt p$ 个非零驯角；可用固定低次源、短同源路及两个纯伴随，仍须平凡角。
 
@@ -26,9 +28,7 @@ R3169–77 混合逆微分代数独立。R3181–93、3384–96 须在无穷多�
 
 R3157 须截断三阶矩超过任一对数幂。R3161–65 的一导整数非零，须无穷多处 $\pi^4\nmid H_4$。R3519–27 对侧 Hermitian 表在指定实处赋值小于九亦够。
 
-R3053–81 原点余类阶为 $p^{(b-k_p)_+}$，$k_p$ 为有理点定位指标加原主部半长，R3113–25 各射线有无穷多处定位指标零。R3117–29 数可嵌入域。所有大分裂 $p$ 上，嵌入域数 $B_1$ 恰 $p+12$ 当且仅当整个通常主部有限，否则至少 $p^3+p^2+p+12$。须无穷多处 $B_1<p^3$。R3133 绝对判别式计数 $U(p)$ 只差上界，$p\le U(p)<p^3$ 够。R3137–53 真实余类在次数与高度均为对数幂、全本原约化的密度指数为三（有限）或四（无限），须无穷多处取三。R3316–28 须原平移单素不全裂 $K(A[p^{2b}])$，有向单标的完整乘积也恒盲。
-
-R3085–3109 多数标架非零，须证原标记。断线、限流时暂存证明，恢复后补推。
+R3053–3129 原域与主化计数、R3085–3109 多数标架均见问题页。限流、断线后已补传。R3261 范数相容单位的除法解一次项测原角导。R3218–30、3238、3242 在真点域与经典模 Jacobian 实现可见性。
 
 - 置 $A=C$，$K=\mathbf Q(\sqrt{-3})$。R1944 用秩零 $R_+=R$，在两型研究素数及所有深度以原二元矩生成通常群的第零 Fitting 理想。须无穷多处原矩非零。
 - R1996–2351 的原曲线惯性端点、路径点下降、射线扭、反圆分饱和、点与群作用、主化指数和准周期相消见问题页及索引。
@@ -37,14 +37,6 @@ R3085–3109 多数标架非零，须证原标记。断线、限流时暂存证�
 R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–Tate 和类群路线见问题页及索引。
 
 ## 新增数学结论
-
-### R3235：Every wild residue class of the original ordinary quotient and relative normal bases from one deep central value
-
-真普通商在各野余类上的 Mellin 变换代数独立。任意固定的层差下，一枚充分深的本原中心商生成相对正规基。[完整证明](results/R3235-every-wild-residue-class-of-the-original-ordinary-quotient-and-relative-normal-bases-from-one-deep-central-value.md)。
-
-### R3236：Prescribed inert Kolyvagin lines separate the six supersingular returns individually and the old frame forces a second inert zero
-
-任意指定的惰 Kolyvagin 线组中恰有六个同步六根标记可使指定次数返回，每个仅一次，旧标架还强迫另一惰零。[完整证明](results/R3236-prescribed-inert-kolyvagin-lines-separate-the-six-supersingular-returns-individually-and-the-old-frame-forces-a-second-inert-zero.md)。
 
 ### R3237：A common heat primitive for the supersingular graph polynomials and paired terminal coefficients at both types
 
