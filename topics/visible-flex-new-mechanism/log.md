@@ -198,3 +198,5 @@
 - 2026-12-13 20:17:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 [真142段整时128 ppm](results/R940-the-entire-142-piece-movie-at-128-ppm-with-the-original-middle-metric.md) 原g不变，D₀<2.98768、管≥.298773，末邻材>.3000607D₀且像正。续全程压峰和冻结精化。
 
 - 2026-12-13 20:18:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [N铰与返桥整列](results/R940-a-uniform-Hessian-bound-for-a-transverse-sequence-of-circular-hinges-and-return-strips.md) l=1.35，铰桥正半宽.002，含两端刚帽与扇形，归一Hess≤.98。续真物同g接入扭壳。
+
+- 2026-12-13 20:19:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 [真扭盒平行体积](results/R940-the-exact-parallel-volume-and-area-cost-of-twisting-the-two-rigid-ends.md) 固宽深面积151.455915到直盒146.268057，窄带不足。续改宽深恒面积与总均曲。
