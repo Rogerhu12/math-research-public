@@ -362,3 +362,5 @@
 - 2026-12-13 16:39:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 集中正腰、双负带与极控的36条索引，保留逐项原链接。十五层已启动，续动二型与更大幅度闭球。
 
 - 2026-12-13 16:40:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 [球面圆锥二型](results/R940-no-circular-pencil-of-second-forms-on-a-sphere-with-no-flat-points.md) 球面无全平点时任意正余弦二型族恒定。使用定号传播、负次数与支撑直线。续全平过渡。
+
+- 2026-12-13 16:47:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [双弯全长正K](results/R940-a-smooth-elliptic-and-hyperbolic-material-prescription-along-every-changing-turn.md) 两臂内外整弯同g正区>53.65，连通同g>76.96，内壁1.65外.70，双宏管三积分旧M−O均保。余四盘。

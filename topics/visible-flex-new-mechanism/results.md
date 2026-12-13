@@ -374,3 +374,5 @@
 - 已证明 [真动弯再跨两整经](results/R940-a-second-and-third-complete-transverse-annulus-crossing-the-changing-bends-of-the-thick-sphere.md) 保65.1负同g与双宏管三积分，首弯内外反号实墙各添长>16.30闭测地环带。原高标不锁，余八盘。
 
 - R940 已证明 [球面圆锥二型](results/R940-no-circular-pencil-of-second-forms-on-a-sphere-with-no-flat-points.md) 球面无全平点时任意正余弦二型族恒定。使用定号传播、负次数与支撑直线。续全平过渡。
+
+- 已证明 [双弯全长正K](results/R940-a-smooth-elliptic-and-hyperbolic-material-prescription-along-every-changing-turn.md) 两臂内外整弯同g正区>53.65，连通同g>76.96，内壁1.65外.70，双宏管三积分旧M−O均保。余四盘。
