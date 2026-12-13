@@ -378,3 +378,5 @@
 - 2026-12-13 23:24:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全弦任意小损失](results/R940-exact-C1-motions-with-arbitrarily-little-chord-contraction-on-all-scales.md) 同一定中球得精确C¹连弯，离短胚导数<.074，任意τ全尺度弦≥(1−τ)短胚且≤1.000109原弦；光滑逐级有管，缺统一管与C²。
 
 - 2026-12-13 23:26:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 [十六层五姿全管](results/R940-a-second-set-of-five-thick-spheres-from-sixteen-global-corrections.md) 1963332整区无漏，未补盘真形管≥.298654，D₀<2.98626，端材>.30019212D₀。同靶整域在验。
+
+- 2026-12-13 23:31:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 [粗球心定位](results/R940-rolling-centers-localize-pure-pressure-even-at-C11-regularity.md) C¹,¹ 无双足则正负压力位置支撑全同；球心导数均方 O(η²)，相邻异号配对方向内积均方 O(η²)，含奇异压力。
