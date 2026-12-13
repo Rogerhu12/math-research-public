@@ -4,6 +4,7 @@ from pathlib import Path
 from math import isqrt
 import json
 import numpy as np
+import exact_physical_moments as inertia
 import actual_harmonic_period_worlds as fit
 import retained_period_ellipsoid_window as window
 from exact_world_perturbation import full_bound,reference_lower,ceiling_sqrt
@@ -117,6 +118,11 @@ def main():
         bounds=list(map(max,bounds,norms))
     M=max(derivative_norms(base[k],d)[2] for k in {k for j in slabs for k in (j,j+1)})
     v,a,b=bounds[0],bounds[1]/m,(bounds[2]+bounds[1]*M/m)/(m*m)
+    inertia.validate()
+    similarity=inertia.compare(base[9],Y[9],d,d)
+    if [similarity[k][0] for k in ('first','second')]!=[57006,63185]:
+        raise ArithmeticError('the degree-24 moment calculation changed the actual knot-nine volumes')
+    print('whole-domain enclosed moments under arbitrary similarities',similarity,flush=True)
     poly,widths,mods=sample_polynomial(base[9],Y[9],d)
     first=next(i for i in range(1,4) if poly[i])
     delta=F(1)
@@ -140,7 +146,7 @@ def main():
     report=dict(finished=True,inputs=[fit.hash_net(base),sha],active=active,physical_radius=str(R),reference_error=str(U),
         matrix_transfer_full=fresh,common_full_metric_error=str(error),m=str(m),base_second=str(M),perturbation=[str(x) for x in (v,a,b)],
         lambda_max=str(delta),scale_excess=str(excess),sample_knot=9,cubic=[str(x) for x in poly],first_nonconstant=first,
-        CRT=mods,extreme_separation=sep,endpoint=ep,independent_time_functions=free)
+        CRT=mods,similarity_invariant=similarity,extreme_separation=sep,endpoint=ep,independent_time_functions=free)
     (o/OUT).write_text(json.dumps(report))
     np.savez_compressed(o/PAR,material_clock=meta['clock'],world_hashes=np.array(report['inputs']),active_knots=active,
         max_parameter=str(delta),scale_excess=str(excess),site=9)

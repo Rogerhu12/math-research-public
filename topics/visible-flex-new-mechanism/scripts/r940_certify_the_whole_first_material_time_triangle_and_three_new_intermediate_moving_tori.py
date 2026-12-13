@@ -12,6 +12,7 @@ import saved_first_chord_spectrum as parent
 from localized_focal_scale_repairs import law
 import physical_bottleneck as geometric
 from exact_product_metric_window import complete_window
+import exact_physical_moments as inertia
 from recovered_geometric_volume import recover
 from first_triangle_rolling import all_signed_marks,rolling_fractions
 
@@ -112,6 +113,9 @@ def main():
     save()
     if 3*max(int(np.abs(K[0]).max()),int(np.abs(Y[0]).max()),int(np.abs(K[1]).max()))>=2**62:
         raise OverflowError('triangle cubics exceed signed integer coordinates')
+    inertia.validate()
+    out['similarity_at_first_edge_midpoint']=inertia.compare(K[0]+K[1],Y[0]+K[1],2*d,2*d)
+    print('first-edge midpoint exact physical moment comparison',out['similarity_at_first_edge_midpoint'],flush=True);save()
     out['physical_volume_cubic']=volume_polynomial(K[0],Y[0],K[1],d)
     print('signed volume derivative over the whole material-time triangle',
           out['physical_volume_cubic']['scaled_shape_derivative_lower'],
