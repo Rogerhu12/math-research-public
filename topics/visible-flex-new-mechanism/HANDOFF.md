@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：1422de31a8c09a2633da40292075831ce1de557a。
+最近已读公开根与本题 README 的提交：b0dfbf5c70a15c6750e0bb4744aa12af504f78a6。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -52,4 +52,4 @@
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
-[双端整帽贯通](results/R940-both-entire-terminal-caps-of-the-long-arms-pass-the-true-initial-distance-test-with-a-negative-band-before-each-cylinder.md) x≥6.61 满柱和半球各面积>10.73 留同g连盘，真初d₀全时两弦门均过。改近臂内肩短路。
+[双侧叶恒平行体积](results/R940-two-lateral-plates-pay-all-three-parallel-volume-coefficients-on-the-pinched-strip-with-two-long-arms.md) q=.63 长杆添两圆拱，C¹,¹满管闭球保两实尖与整帽，三量全时恒。续C²接轴与同靶。

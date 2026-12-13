@@ -421,3 +421,5 @@
 - R940 已证明 [极限双触或异号相撞](results/R940-a-positive-floor-requires-double-feet-or-colliding-opposite-balls-in-the-limit-images.md) 变价准极小列的真极限像必须有双足球或同姿异侧临界短弦共聚，否则固定中球精化误差趋零。无正则及观测余量假设。
 
 - R940 已证明 [闭合斜鞍线](results/R940-the-exceptional-saturation-forces-a-closed-oblique-saddle-curve-and-linked-frenet-equations.md) 光滑无双足的正管价迫闭合双饱和线处处斜交，球心两闭线互为曲率中心、扭率同号积1/(4r²)，球上链数零。
+
+- 已证明 [双侧叶恒平行体积](results/R940-two-lateral-plates-pay-all-three-parallel-volume-coefficients-on-the-pinched-strip-with-two-long-arms.md) q=.63 长杆添两圆拱，C¹,¹满管闭球保两实尖与整帽，三量全时恒。续C²接轴与同靶。
