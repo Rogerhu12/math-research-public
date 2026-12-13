@@ -390,3 +390,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-13 05:02:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 [未配准中面到单一g](results/R940-one-fixed-metric-from-unmarked-physical-targets-with-sharp-first-order-transfer-price.md) 位集合距/R=e≤1/2，移标长对数代价≤e+e³/(6−6e²)，一阶尖锐。整列0.9 ppm加换靶尾和≤4.9e−8即守1 ppm；待实证尾和。
 
 - 2026-12-13 05:05:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [D 同片直交换弯](results/R940-switching-between-perpendicular-bending-directions-on-the-same-material-rectangle-of-the-closed-torus.md) 新支撑面解旧物10 ppm真距阻对，同一1×.8矩形沿正交方向换弯，整片真最短距不变；共g>90.89、首径管标及同面积元均保。余八盘剪切。
+
+- 2026-12-13 05:11:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 [三镜共形无标号连桥](results/R940-unmarked-hausdorff-steps-give-whole-time-links-in-mirror-conformal-coordinates.md) Hausdorff步长eR，保全标、整管R(1−e/2)、谱≤E+(1+E)e+O(e^(4/3))。物理靶仅比位置亦可。续求合格姿态连通集。

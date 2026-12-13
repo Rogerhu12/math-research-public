@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：773d2a191a5a3541ace12b1484378d66c1b31397。
+最近已读公开根与本题 README 的提交：68aa85bf63ec6debf14d59b5049a549bc60961e7。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -18,7 +18,7 @@
 
 [五姿两层同足真越焦](results/R940-the-same-exact-knot-violates-the-focal-guard-on-two-refined-five-pose-fields.md) v=.0123、246/10080第9姿管<.296889216、.297592433；另两脚任靶误>1.66960905及1.54862649 ppm。续改实物。
 
-[物理中面仅比位置，保全标](results/R940-true-labels-from-positions-alone-with-effective-whole-time-error-on-a-physical-target.md) 无导数比较，全时谱≤E+20u+152(E+7u)²、管≥R(1−u/2)，u=位差/R。足找C⁰连通合格姿集。
+[三镜共形无标号连桥](results/R940-unmarked-hausdorff-steps-give-whole-time-links-in-mirror-conformal-coordinates.md) Hausdorff步长eR，保全标、整管R(1−e/2)、谱≤E+(1+E)e+O(e^(4/3))。物理靶仅比位置亦可。续求合格姿态连通集。
 
 [43弦两共结真越焦](results/R940-two-actual-interior-vertices-of-the-43-chord-gap-exceed-the-reduced-curvature-limit.md) v=.019、结32和41，管分别<.298367765和.297392152，须改两实位。
 
