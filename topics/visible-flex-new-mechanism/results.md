@@ -326,3 +326,5 @@
 - R940 已证明 [两套十二层离格硬点](results/R940-two-off-grid-obstructions-for-twelfth-fields-in-the-five-position-search.md) 240场全局至少1.2450187 ppm且管≤.09904892D₀，315场至少1.0560046 ppm。须改实场。
 
 - 已证明 [迁移帽斜退](results/R940-an-inclined-cut-through-the-migrating-cap-with-64-79-units-of-tested-negative-metric.md) 长.7515，限高1.97−x，连老标同g负面>64.79，过动缝双法。旧高矩形排4900 ppm。余四盘。
+
+- R940 已证明 [单刚顶盖的长负曲率公靶返环](results/R940-a-long-negatively-curved-return-metric-with-full-injectivity-on-the-sphere-with-one-moving-hairpin.md) 环长12.4、整靶面积<425、|K|≤1、inj≥π，两硬片本征距离和全部硬标二点弦管界均保。

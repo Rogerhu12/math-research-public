@@ -10,7 +10,7 @@
 
 [大系数整带降有限维](results/R940-the-large-coefficient-Airy-system-has-only-a-finite-obstruction-off-one-shifted-arithmetic-set.md)与[任固定正极二型的极盘](results/R940-a-small-elliptical-polar-disk-gives-the-required-return-for-any-fixed-positive-pole-tensor.md)已接入[大背景整球四行核检验](results/R940-a-four-row-kernel-test-for-a-large-closed-background.md)。仍须在达标振幅的具体背景上避开共振并验证有限核。
 
-[单动深盘和整刚顶盖的六标下界](results/R940-a-single-moving-hairpin-and-a-rigid-upper-disk-force-a-379-unit-marked-displacement-on-a-thick-sphere.md)。整闭初径<9.96、全管>1，同一姿六硬标排任刚动至3.79以上，晚邻像正。全部顶盖与一完整平柱环共同刚动，只余一条返环；本体初短路<4.32、末同标高度差>6.61。改用双转盘时，原两条<.40短桥另排任非凸平面末柱截线与任角钟的8.5%误差。
+[单动深盘和整刚顶盖的六标下界](results/R940-a-single-moving-hairpin-and-a-rigid-upper-disk-force-a-379-unit-marked-displacement-on-a-thick-sphere.md)。整闭初径<9.96、全管>1，同一姿六硬标排任刚动至3.79以上，晚邻像正。全部顶盖与一完整平柱环共同刚动，只余一条返环；本体初短路<4.32、末同标高度差>6.61。改用双转盘时，原两条<.40短桥另排任非凸平面末柱截线与任角钟的8.5%误差。 [单刚顶盖的长负曲率公靶返环](results/R940-a-long-negatively-curved-return-metric-with-full-injectivity-on-the-sphere-with-one-moving-hairpin.md) 环长12.4、整靶面积<425、|K|≤1、inj≥π，两硬片本征距离和全部硬标二点弦管界均保。 须在长环的两端真位置与二型之间作整时同靶嵌入。
 
 [两正交深盘与整圈刚环的真非凸闭壳](results/R940-a-closed-nonconvex-carrier-with-two-perpendicular-bending-disks-and-a-complete-fixed-metric-middle-annulus.md)。半径3.64、2.75整折盘和面积>5的整周刚环共一材度量；全闭球初径<9.933、管>1，单对硬标材>3.03、晚邻像正。该壳两余环初合有<5.10短路，末同标弦>9.599，需改其一。
 
