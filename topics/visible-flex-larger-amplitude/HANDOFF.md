@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 80cf041dd69310efd90259d844b62f5ad92c1500
+Latest README comparison: d118f60e9ef3825075c778288f4d68b80cc1906f
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/3a6fd04498c5da7ebdd71a9e0acdc4bb277c24bc/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -39,3 +39,5 @@ R2698 初面保二十六姿，R3358 全时 4.03<E<8.572 ppb。R3257 接回 L 后
 [R3491](results/R3491-common-normal-height-and-a-convex-whole-time-test.md) B 的 .972 姿用任意纯法图且初度量改动 ≤.00413 ppb 都过不了 .01。共用初面、逐钟的凸条件若可行则整程 <.009796。
 
 [R3446](results/R3446-the-entire-early-window-on-the-62-piece-b-grid.md) B 细网早峰全域 <.737 ppb。仅改晚峰后全程 <1.131，去末段 <.737。
+
+[R3352](results/R3352-a-wider-cartesian-band-and-three-whole-sphere-knot-tests.md) 原球旧全时峰 >1.36595682。第 27 钟降到 <1.101，第 19 钟 <1.107633，可与 R3348 同时接回。
