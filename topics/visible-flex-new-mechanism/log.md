@@ -442,3 +442,5 @@
 - 2026-12-13 18:35:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 已证明 [共靶形导数和唯一靶](results/R940-a-common-metric-by-pairwise-determinants-and-one-scalar-test-per-two-pairs.md) 四姿定价沿用在先R940，补含并列的整族形导数、真四向唯一靶及全格检验。续算新物形。 发现早先同一行列式判据，已归回原证，移去重复部分。
 
 - 2026-12-13 18:09:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 [固定解析靶真下降](results/R940-strict-physical-descent-on-the-entire-time-interval-at-one-fixed-analytic-metric.md) 解析闭球任正峰<1有同一时空多项式严格降全时峰，保严几何余量，可定低峰姿。步长未控。限流恢复，四计算已补交。
+
+- 2026-12-13 18:12:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 [真142段转固定中球](results/R940-one-polynomial-middle-sphere-and-a-stress-alternative-for-global-best-errors.md) 冻结一个有理多项式中姿和g，全时最佳有限阶峰正且<148 ppm。若正极限且严几何余量，必有坏单姿紧性或非解析极限应力，无需时间模。续定量。
