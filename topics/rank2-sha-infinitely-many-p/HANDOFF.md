@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2834：Exact specialization degrees for every Galois subgroup in one elliptic family of minimal zero-cycles
-
-给每个最小零循环构造同一椭圆参数族，全解消曲线的几何 gonality 与算术无限点最低次数均精确。不可约 $E[p]$ 下任意椭圆参数族平移约回同一线性系。[完整证明](results/R2834-exact-specialization-degrees-for-every-galois-subgroup-in-one-elliptic-family-of-minimal-zero-cycles.md)。
-
 ### R2835：Eliminating exterior prime directions by genuine multiples up to a set smaller than every logarithmic density bound
 
 固定 $q,k$ 的真整倍数逐个消去外素方向，除去数目对每个 $A$ 都为 $O(X/\log^A X)$ 的例外。旧表给统一首系数。[完整证明](results/R2835-eliminating-exterior-prime-directions-by-genuine-multiples-up-to-a-set-smaller-than-every-logarithmic-density-bound.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2836：The exact smallest one-prime strict kernel and the cumulative elementary lengths of the original finite primary
 
 一个分裂有理探针的真严格核最小群型由原通常群的累积初等长度显式给出，可对任意有限组研究素数与深度同时取到。[完整证明](results/R2836-the-exact-smallest-one-prime-strict-kernel-and-the-cumulative-elementary-lengths-of-the-original-finite-primary.md)。
+
+### R2837：Simultaneous residual independence at every deep primitive angle and exact residue conductor of the tame moments
+
+固定研究素数及任意分裂驯标记，在另一分裂塔每个足够深的本原角上，所有角系数连同任定有限平移及低阶扭同时剩余线性无关。每个非零检验含首矩均生成完整剩余塔层。[完整证明](results/R2837-simultaneous-residual-independence-at-every-deep-primitive-angle-and-exact-residue-conductor-of-the-tame-moments.md)。
