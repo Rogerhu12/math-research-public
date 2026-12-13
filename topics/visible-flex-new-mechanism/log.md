@@ -356,3 +356,5 @@
 - 2026-12-13 16:38:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十四层五姿实改](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 1231682点含十三层漏峰，实改后.95291 ppm，焦乘.99585。续全格改选和中间姿。 账户限流期所保留的六条证明已按序补交，计算恢复。
 
 - 2026-12-13 16:38:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[冻中姿五阶](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 48万点位置解，一阶谱.001310，三阶降13倍但管卡半时.000449，.298699不足中姿直径一成。续换中姿。
+
+- 2026-12-13 16:39:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[腰峰外推](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 腰K降到−.37，内侧谷−2.035，.15963D、焦.09741D、11.18 ppm，人工经速底.52活动。续放宽经速。
