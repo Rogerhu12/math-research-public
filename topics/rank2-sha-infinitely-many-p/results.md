@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3004（Archimedean separation of the two true Heegner sources and residue avoidance for arbitrary small integral angular functions）**。同角中心值的谱测度渐近分离。真点商可同时避开两枚随角变化、全共轭小于给定对数幂的整模型。[完整证明](results/R3004-archimedean-separation-of-the-two-true-heegner-sources-and-residue-avoidance-for-arbitrary-small-integral-angular-functions.md)。
+
 - **R3003（The exact tame slopes of the single old Artin CM label after one-sided Gaussian transfer and a pole at only one conductor place）**。单个 Artin 标签在导子处的 Gauss 变换给精确两侧斜率。单侧射线原函数在分歧端有真极，另一端整。[完整证明](results/R3003-the-exact-tame-slopes-of-the-single-old-artin-cm-label-after-one-sided-gaussian-transfer-and-a-pole-at-only-one-conductor-place.md)。
 
 - **R3002（A rank-one faithful companion at the study prime itself with finite Tate–Shafarevich group and the exact residual defect of the original curve）**。研究素数自身的忠实伴随在密度一分裂处有显式中心导数首矩。全体充分大分裂处的同一有理因子秩为维数、全 Sha 有限，指定剩余维数与原曲线相同或多二，许多其他系数位整个主部为零。强射线上互换见 R3127。[完整证明](results/R3002-a-rank-one-faithful-companion-at-the-study-prime-itself-with-finite-tate-shafarevich-group-and-the-exact-residual-defect-of-the-original-curve.md)。

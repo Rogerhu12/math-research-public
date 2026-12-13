@@ -39,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3003：The exact tame slopes of the single old Artin CM label after one-sided Gaussian transfer and a pole at only one conductor place
 
 单个 Artin 标签在导子处的 Gauss 变换给精确两侧斜率。单侧射线原函数在分歧端有真极，另一端整。[完整证明](results/R3003-the-exact-tame-slopes-of-the-single-old-artin-cm-label-after-one-sided-gaussian-transfer-and-a-pole-at-only-one-conductor-place.md)。
+
+### R3004：Archimedean separation of the two true Heegner sources and residue avoidance for arbitrary small integral angular functions
+
+同角中心值的谱测度渐近分离。真点商可同时避开两枚随角变化、全共轭小于给定对数幂的整模型。[完整证明](results/R3004-archimedean-separation-of-the-two-true-heegner-sources-and-residue-avoidance-for-arbitrary-small-integral-angular-functions.md)。
