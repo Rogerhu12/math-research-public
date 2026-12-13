@@ -13,3 +13,5 @@
 - [R3450](results/R3450-a-filtered-norming-inequality-and-a-third-strict-whole-motion-drop.md) 62 段原运动 >.78190，换晚两段后全时 <.7805 ppb。以四组滤波值约束整条末段，第三次全时真降。
 
 - [R3368](results/R3368-pricing-the-wider-cartesian-band-over-all-393-knots.md) 原球 393 钟全程 <1.199955137 ppb，较 R3344 真降 >.166001，保留末态 <.628306。
+
+- [R3515](results/R3515-can-two-accurate-arcs-share-an-image.md) 六个初面精确互不等距。保三反射时，任两面若共用全等姿，至少一方误差 >.022 ppb，不能直接拼达标弧。

@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 5ffed0e468ba476b74ab28b1f4625e4d3e1757fb
+Latest README comparison: 1ccc39d817c1fcb6ee41ea0b2ec7292445f779a4
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/3a6fd04498c5da7ebdd71a9e0acdc4bb277c24bc/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -45,3 +45,5 @@ R2698 初面保二十六姿，R3358 全时 4.03<E<8.572 ppb。R3257 接回 L 后
 [R3450](results/R3450-a-filtered-norming-inequality-and-a-third-strict-whole-motion-drop.md) 62 段原运动 >.78190，换晚两段后全时 <.7805 ppb。以四组滤波值约束整条末段，第三次全时真降。
 
 [R3368](results/R3368-pricing-the-wider-cartesian-band-over-all-393-knots.md) 原球 393 钟全程 <1.199955137 ppb，较 R3344 真降 >.166001，保留末态 <.628306。
+
+[R3515](results/R3515-can-two-accurate-arcs-share-an-image.md) 六个初面精确互不等距。保三反射时，任两面若共用全等姿，至少一方误差 >.022 ppb，不能直接拼达标弧。
