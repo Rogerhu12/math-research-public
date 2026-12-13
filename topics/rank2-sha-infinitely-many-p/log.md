@@ -165,3 +165,5 @@
 2026-12-13 08:01:33 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R3006。投影真除点塔的缩小角指数圆柱上，不加 mollifier 的中心一导均值有显式主项。密度一处分裂 $p$ 同时覆盖全部层和 $hB\le(\log p)^{1/2-\epsilon}$，固定 $p$ 可取 $hB\le c_p m/\log m$。
 
 2026-12-13 08:01:39 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R3007。真权一 Artin 与 Eisenstein 标签取混合迹消去所有导子极。一个有理数的分母仅除角阶，在每个合格阶素数的指数精确给出原一次项损失。
+
+2026-12-13 08:01:43 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R3008。真 Heegner 商的总 Weil 高度加两辅助通常群的公共理想项至多 $\frac14\log q-(\frac14-\eta)\log\log q+O(1)$，且有全处重合深度界。

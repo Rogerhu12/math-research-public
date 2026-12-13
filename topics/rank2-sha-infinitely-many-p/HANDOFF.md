@@ -39,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3007：One rational mixed trace with no conductor denominator and the exact linear index of every regular order prime
 
 真权一 Artin 与 Eisenstein 标签取混合迹消去所有导子极。一个有理数的分母仅除角阶，在每个合格阶素数的指数精确给出原一次项损失。[完整证明](results/R3007-one-rational-mixed-trace-with-no-conductor-denominator-and-the-exact-linear-index-of-every-regular-order-prime.md)。
+
+### R3008：A global height bound for the real Heegner point quotient including the common auxiliary Sha divisor and projective coincidence depths
+
+真 Heegner 商的总 Weil 高度加两辅助通常群的公共理想项至多 $\frac14\log q-(\frac14-\eta)\log\log q+O(1)$，且有全处重合深度界。[完整证明](results/R3008-a-global-height-bound-for-the-real-heegner-point-quotient-including-the-common-auxiliary-sha-divisor-and-projective-coincidence-depths.md)。
