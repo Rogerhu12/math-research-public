@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2899（The full discriminant of the native totally real division field and its exact excess at the original ordinary prime）**。原范数一角的 $q^h$ 开根给全实 $q^h$ 次域。完整判别式的驯部分由角迹既约分母给出，研究位对完全分裂基准的比为 $q^{2(q^{h-v}-1)/(q-1)}$，$v$ 为原普通一导的截断赋值。[完整证明](results/R2899-the-full-discriminant-of-the-native-totally-real-division-field-and-its-exact-excess-at-the-original-ordinary-prime.md)。
+
 - **R2898（Exact Mordell–Weil and usual Selmer stability over all allowed pro-p layers of the common quadratic companion）**。沿共同二次域保留的研究区间，所有允许分歧的有限 Galois $p$ 层上伴扭通常 Selmer 为零，原曲线在二次基变换前后整点群逐点相等、各层通常群下降。可同取非交换驯层及伴随 Mazur–Tate 单位。[完整证明](results/R2898-exact-mordell-weil-and-usual-selmer-stability-over-all-allowed-pro-p-layers-of-the-common-quadratic-companion.md)。
 
 - **R2897（The nonscalar curvature at inert study primes and a uniformly bounded residual defect at arbitrary angular depth）**。惰性处单轴算子的 $p$ 次幂减自身为显式中心元 $Z$。若两水平比不在素域且 $\bar\ell(p)\ne0$，则任意深度的剩余核维数至多 $p-1$，并无损恢复低一层整个剩余投影。一般核维数由 $Z$ 在 $X^p$ 的精确阶给出，所需条件有正密度。[完整证明](results/R2897-the-nonscalar-curvature-at-inert-study-primes-and-a-uniformly-bounded-residual-defect-at-arbitrary-angular-depth.md)。
