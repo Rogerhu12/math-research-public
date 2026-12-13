@@ -1,0 +1,79 @@
+# Fixed-metric refinement on the entire closed torus keeps the prescribed half-unit ball crossing
+
+Take the [closed two-pole torus that realizes the complete crossing of the half-unit ball](R940-a-closed-embedded-torus-realizes-the-entire-crossing-of-a-fixed-polar-ball-on-its-exactly-isometric-handle.md). There is a **single material torus, comparison metric, pitch interval and protected handle**, and a sequence of spatially \(C^2\), continuously moving closed embeddings on this input with full, all-time relative metric error tending to zero. The sequence can converge in spatial \(C^1\), uniformly in time, to a genuine closed \(C^1\) isometric movie. The whole ball \(B=\overline B_{.50}(.277,4.017,2.780)\) is still swept solely by the original exactly isometric screw material. Its initial and final sides, both true poles, an open screw strip, the marked amplitudes and simultaneous positive unmarked change persist. The true initial diameter stays below 8.6578 after allocating the strict diameter margin. A quantitative lower bound on whole-surface reach during this refinement is still missing. The local inequalities below give necessary prices for such a bound and rule out a high-frequency shortcut with vanishing position changes and fixed excess metric.
+
+## Fixed material and protected sites
+
+Write \(X_t\) for the previously constructed complete topological movie. The added material is disjoint from the closed \(B\) at all times, and the actual boundary of the protected crossing region stays strictly clear of it. The union of all material feet mapping into \(B\), over the whole compact time interval, is a compact subset of the interior of the known exactly isometric material. Take two nested neighborhoods of these feet, the required labeled sites, both poles, and an interior open screw patch, with compact closures in the isometric material. One can keep a slightly trimmed two-pole handle: the original outer fringe is free, and the compact crossing data and witness sites are unchanged. A common positive margin separates the part on which positions will change from \(B\) throughout the motion.
+
+Let \(G_t=X_t^*e\), let \(k\) be a smooth background metric, and choose \(Ck>G_t\) uniformly. Choose a smooth cutoff \(0\le\psi\le1\) vanishing on the smaller protected region and equal to one outside the larger one, with the zero region contained in exact material. Set
+\[
+        g=Ck+(1-\psi^2)(G_0-Ck).
+\]
+Where \(\psi<1\), the physical Gram equals \(G_0\) at every time. Consequently \(g-G_t=\psi^2(Ck-G_t)\). This positive tensor vanishes on exactly the protected portion and is strictly positive on its open complement. The choice of \(C,k,\psi\) is made once. The target has the regularity of the common material metric on the protected part and can be smooth wherever that prescribed metric is smooth. Spatial approximation on the free part only needs its continuity. The construction admits other fixed dominating tensors with the same strictness properties.
+
+Fix one late time of the old movie giving both strict macroscopic bounds. A nonzero unmarked gap exists there by the area-packing argument for distinct screw pitches. Optimized Hausdorff distance between two images changes by at most the sum of their respective uniform position perturbations. The permitted total size of all subsequent changes can thus be fixed below one quarter of that gap, below the distance of the free support to \(B\), and below half the available initial-diameter margin. All protected labels remain literally at the same positions. This ensures one common witnessing time for the sequence and its limit. An isotopy fixing the initial and terminal excluded ball on the free support preserves both endpoint side designations.
+
+## Smooth stages and a relative \(C^1\) limit
+
+The primitive step is the codimension-one corrugation of Conti, De Lellis and Székelyhidi, [*h-Principle and Rigidity for \(C^{1,\alpha}\) Isometric Embeddings*](https://arxiv.org/abs/0905.0370). Here one only needs finitely many smooth steps per prescribed error, a compact external time parameter, and exact agreement with the protected material. The following details give the relative and time quantifiers.
+
+For a smooth current map \(U\), a desired primitive increment \(a^2d\phi^2\) in a chart is implemented as follows. Put \(r_1=1/|d\phi|_{G_U}\), and let \(T\) be the unit image tangent of the \(G_U\)-dual of \(d\phi\), with \(N\) its oriented surface normal. The material direction dual to the clock, normalized to have \(d\phi=1\), has old image \(r_1T\). In its plane with \(N\), take a periodic smooth vector loop of norm \(\sqrt{r_1^2+a^2}\) and mean \(r_1 T\). A small primitive permits a loop in the open positive \(T\) half-plane. For example use angles \(\theta=b\sin u\) and take the branch at \(b=0\) solving \(\operatorname{avg}\cos(b\sin u)=r_1/\sqrt{r_1^2+a^2}\). Its \(b\) is smooth in the signed small amplitude \(a/r_1\), since the average equals \(1-b^2/4+O(b^4)\). Subtract the old vector and integrate the zero-mean loop periodically in \(u\). Add this primitive divided by \(\lambda\), evaluated at \(u=\lambda\phi\), to \(U\). The leading derivative replaces \(r_1T\) by the loop and preserves the orthogonal image column. Its Gram increases by precisely \(a^2d\phi^2\). The full derivative error on each fixed compact smooth stage is \(O(\lambda^{-1})\), its position error is arbitrarily small, and its derivative change is \(O(|a\,d\phi|)\) in a fixed metric. All choices are continuous in physical time. Where the amplitude is identically zero the position is unchanged.
+
+Each such small step is an embedding. The nearest projection to the preceding smooth compact surface, composed with the new map, has positive derivative determinant: its leading tangential clock component is a positive multiple of \(T\), and the discarded derivative and nearest-projection errors tend uniformly to zero. Its degree is one by the short straight homotopy followed by projection. It is a diffeomorphism, proving injectivity of the new map. A finite initial large increment can be divided into small positive primitives before this test. All frequency choices are common to all physical times, using the uniform strictness and compactness of the single stage. If a map is only \(C^2\), first smooth it spatially on a neighborhood of the support of that step, as closely in \(C^1\) as needed. Its strict shortness on that compact support absorbs this error. A relative spatial cutoff keeps all previous exact regions unchanged.
+
+For completeness one can choose a sequence of stages with summable derivative changes. Given a strictly positive residual tensor \(D=g-G_U\) on the free part, use a cutoff supported a positive distance inside it and equal to one wherever the residual exceeds a chosen small uniform tolerance. The residual is uniformly small near the protected set. On the active compact set approximate positive tensors smoothly as closely as needed. In sufficiently small space-time neighborhoods a positive matrix is a positive combination of three fixed rank-one forms in its material chart. This follows by taking three directions at angles \(0,2\pi/3,4\pi/3\) in a frame adapted to the central matrix. A square partition of unity localizes the decomposition. Its maximum overlap has an absolute dimension bound: refine a triangulation of the compact three-dimensional parameter space so each open vertex star lies in one admissible neighborhood, and use functions supported in these stars. This leaves a bounded number of primitives at any single point independently of the condition numbers. Each amplitude times its covector is bounded by a constant times \(\sqrt{\sup|D|}\), as its positive rank-one tensor lies below a fixed multiple of \(D\).
+
+Correct the localized residual up to an arbitrarily small positive fraction. Throughout the active compact neighborhood the retained positive fraction has a positive smallest eigenvalue; the finitely many spatial smoothings and frequency remainders can amount to less than half that margin. Outside the support the previous shortness persists. Choosing the outside tolerance, retained fraction, and remainders sufficiently small makes the next residual uniformly less than, for example, \(16^{-n}\) at stage \(n\). Once residuals are small the metric of every intermediate map stays uniformly equivalent to \(g\), giving a fixed constant in the square-root derivative bound. Thus the total derivative changes are summable. The positions can in addition change by any specified summable sequence. To ensure injectivity of the limit, at stage \(n\) take the positive minimum separation, over time, of image pairs at material distance at least \(1/n\). Reserve a total future position change smaller than a quarter of that minimum. A decreasing geometric sequence of tolerances satisfies all earlier reservations. The limit is spatially \(C^1\), continuous in this topology in time, has exact Gram \(g\) and is injective. Every finite-stage movie is continuous in spatial \(C^2\) and has a positive time-uniform reach of its own. The argument supplies no positive limit for those reaches.
+
+At every stage there is nevertheless a uniform quantitative rolling window involving the actual crossing. For any \(0<a<.50\), any material foot in \(\overline B_a(y)\), and any other closed-surface foot, both ordered normal-chord tests hold at radius \((.50-a)/2\). If the other foot is also in the protected material, use its genuine .87 rolling bounds. Otherwise it lies outside \(B\) and the chord has length at least \(.50-a\), which pays both inequalities irrespective of the free normal. For example one gets radius .125 on all ordered pairs having either foot in the central quarter-unit ball, uniformly over all stages and times.
+
+## A localized energy and mean-curvature test for the proposed comparison metric
+
+Let \(X,Y\) be two smooth maps in the same material registration, \(Y\) embedded with \(G=Y^*e\), and suppose \((1-e)g\le G\le(1+e)g\). Take a smooth nonnegative weight \(\chi\) supported in a material disk, or a weight on the closed surface. Write \(\alpha=\sqrt{1-e},\ \beta=\sqrt{1+e},\ A_\chi=\int\chi\,dA_g\) and let \(\eta\) bound \(|Y-X|\) on the support. The complete material trace obeys
+\[
+\begin{split}
+  \int\chi\big[\,2(1-e)-|dX|_g^2
+        -(\beta-\alpha)(\|dX\|_*+\beta-\alpha)\,\big]\,dA_g
+ \ \le\ \eta\left[
+    2\int\chi |H_Y|\,dA_G
+    +\|\operatorname{div}_g(\chi\,dX)\|_{L^1(g)}
+    +\beta\|d\chi\|_{L^1(g)}\right].
+\end{split}
+\]
+Here the norm with a star is the sum of the two material singular values, the squared norm is their squared sum, and \(H\) is the signed half trace of the shape operator. The divergence and norms only require the corresponding integrable derivatives on the support. If \(Y\) has reach at least \(r\), the first term in brackets is at most \(2(1+e)A_\chi/r\). Thus a candidate target with a positive left side requires a definite displacement on that particular disk. Alternatively the same formula gives a lower bound on its integrated absolute mean curvature. The bound uses the true registration and assumes no control of derivatives of the metric error.
+
+To prove it, use the conductivity \(C=\sqrt{\det(g^{-1}G)}(g^{-1}G)^{-1}\) on the material tangent plane. If the two singular values of \(dY\) are \(s_1,s_2\), those of \(dY\,C\) are \(s_2,s_1\) in the same frames. The matrix \(dY(I-C)\) has both singular values \(\sigma=|s_1-s_2|\) and inner product \(\sigma^2\) with \(dY\). Set \(Z=Y-X\). Decompose the trace difference
+\[
+    |dY|^2-|dX|^2=\langle dY\,C+dX,dZ\rangle
+                     +\langle dY(I-C),dY-dX\rangle .
+\]
+After multiplication by \(\chi\), the first term integrates by parts. In \(g\)-area units the divergence of \(dY\,C\) is the mean curvature vector of magnitude \(2|H_Y|\) times \(dA_G/dA_g\). The additional cutoff term is bounded by \(\beta|d\chi|\). The second term is at most \(\sigma^2+\sigma\|dX\|_*\) by matrix norm duality. Use \(|dY|^2\ge2(1-e)\) and \(\sigma\le\beta-\alpha\). In particular the true integrated trace surplus cannot be supplied by vanishing-amplitude wrinkles on a fixed support while retaining fixed curvature bounds.
+
+There is a point-pair test on the same registration. If \(L=d_g(p,q)\) and \(Y\) has reach at least \(r\), its intrinsic lower length \(\alpha L\), together with the reach chord–arc inequality, gives
+\[
+             2r\sin\!\left(\min\{\alpha L/(2r),\pi/2\}\right)
+                            \ \le\ |X(p)-X(q)|+2\eta .
+\]
+Here \(\eta\) is only needed at the two endpoints. For example, if on the relevant lengths the reference chords are at most \(u\alpha L\), with \(0\le u<1\), the optimal available test length is \(2r\arccos(u)/\alpha\). At that length a registration-preserving correction needs
+\[
+                  \eta\ge r\{\sqrt{1-u^2}-u\arccos u\}.
+\]
+On a shorter available interval evaluate the preceding sine bound at its best actual pair.
+
+## Global area capacity and choice of a short target
+
+For this torus, a closed embedded surface \(S\) of reach at least \(r\) has two-sided tube volume \(2\tau A_S\) at every \(0<\tau<r\). This uses the exact normal Jacobian and Gauss–Bonnet. Hence if \(Y\) is within Hausdorff distance \(\eta\) of a fixed smooth reference torus \(X\) of reach \(r_0>\eta\), the inclusion of the \(\tau\)-tube of \(Y\) in the \((\tau+\eta)\)-tube of \(X\) implies
+\[
+ \frac{(1-e)A_g}{A_X}\le 1+\frac{\eta}{\min(r,r_0-\eta)}.
+\]
+A strict positive area surplus about a fixed base movie therefore prevents uniform quantitative reach if the allowed drift tends to zero. In the relative construction the total permitted position change can be fixed instead when refining the metric; its size and \(\chi\)-weighted local energy prices must then be reconciled with the real radius budget.
+
+Independently, at the initial pose the diameter of the \(\tau\)-tube is at most \(D_0+2\tau\). The three-dimensional isodiametric inequality at \(r=D_0/10\) gives
+\[
+         (1-e)A_g\le A_0\le \frac{\pi(D_0+2r)^3}{12r}
+                      =.144\pi\,10\,D_0^2 .
+\]
+At \(D_0<8.6578\) this is \(A_0<339.100\). For the full original half-width .046, the [physical screw area bound](R940-an-area-packing-rule-for-unmarked-motion-with-arbitrarily-thin-screw-data.md) gives at most 122 distinct zero-unmarked positive phases for a torus with \(D_0\le8.7\). The area bound remains at least as strong for a sphere. For arbitrary genus normal injectivity gives \(V(T_{\lambda r})\ge 2\lambda r(1-\lambda^2/3)A_0\) for \(0<\lambda<1\). The isodiametric bound at \(\lambda=(\sqrt{26}-1)/5\) gives \(A_0<491.21\) and fewer than 176 such phases at that same width.
+
+For a known reference movie there is a less expensive area choice than a large constant multiple of a background metric. At each material point maximize \(\log\det W\) for \(0<W\le G_t^{-1}\) at every time. The strictly concave objective gives one maximizer, and its inverse is the determinant-minimizing metric dominating every \(G_t\). The feasible sets are compact after restricting to determinants above any fixed uniform positive feasible value. Strict interior feasible matrices and rescaling give continuity of the unique optimizer in the material point. The choice is coordinate invariant. Its integrated area is the least possible for any correction that starts by making this entire reference movie short. Smooth upward approximation and strict slack away from the protected portion can be added at arbitrarily small extra area. The area, local trace and chord tests must still hold for the amount of physical motion available on the actual free disk. No complete registered disk satisfying the tenth-diameter tube has yet been certified.
