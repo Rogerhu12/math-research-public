@@ -462,3 +462,5 @@
 - 2026-12-13 13:02:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 [十七姿内标2](results/R940-pointwise-certificates-on-the-seventeen-position-physical-fields-at-seven-and-eight-levels.md) 新7、8场任靶至少50.6496、41.8716 ppm，标2在v=.0153的管上限.296820、.297014。续变动场。
 
 - 2026-12-13 13:06:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[修四接头后43弦](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 密扫峰142.805 ppm，16点与22段越焦，最大在26号v=.0074。须换实际接法。 本轮改 .github/workflows/arclength-oval-direct-physical-positions.yml，用已有公开计算加载整四接头及旧顶点，另用于新平腰极坐标续解。
+
+- 2026-12-13 13:06:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[9至11实接缝](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 两内控分调，144等分峰78.067 ppm，焦1.001142在v=.038。续改物。
