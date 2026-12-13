@@ -13,3 +13,5 @@
 - [R3006](results/R3006-whole-time-reach-of-the-rational-B-motion.md) B 初面 26 段的有理末档和十六次档，以及任意逐时连续凸组合，已证全时 reach>.3307。末档全时整球误差 <16.2 ppb，仍须联合加密。
 
 - [R3010](results/R3010-full-geometry-and-metric-transfer-on-the-joint-sphere.md) R2958 初面及 1/3、31/48 两个精确至求解容差的姿态已入同一整球全时运动，reach>.3307，度量误差 <.417 ppm。
+
+- [R3014](results/R3014-four-joint-refinements-and-initial-curvature.md) R3002 同一更新后初面再过 .972，全域四钟各由 >1/35 降至 <1/166 ppb，初面两侧曲率已证。 断连期间已续推，现已重连。
