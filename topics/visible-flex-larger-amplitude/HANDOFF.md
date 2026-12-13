@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 50a5c6b39bec2f4679fa7a1bc50c2c5af2810b96
+Latest README comparison: d2dbe982637ddd0a46613da12b35dd0492492bc5
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/4a39b88ba6fbb37a307a4a80499e4afbc0344ae3/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -39,3 +39,5 @@ Latest README comparison: 50a5c6b39bec2f4679fa7a1bc50c2c5af2810b96
 [R3383](results/R3383-sixteen-complete-intervals-below-half-a-ppb.md) B 初面十五段和第 21 段合计真峰在 $(.364248,.495)$ ppb，原十四接入区 $<.495002$。
 
 [R3248](results/R3248-signed-positions-heights-and-labels-across-the-former-endpoint.md) 原球 12 至 34 钟全时几何通过，双网时间控制价 $<.980821$ ppb，26–27 段降至 $<.711599$。
+
+[R3358](results/R3358-full-moving-displacement-through-twenty-four-positions.md) R2698 保二十四姿和 R3217 达标弧。动态位移整球整时真峰在 $(4.03,8.572)$ ppb，全程 reach $>.3307$。
