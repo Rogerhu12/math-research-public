@@ -404,3 +404,5 @@
 - 已证明 [两正弯道在保整双端帽的闭球上互换](results/R940-two-positive-turns-swap-through-a-thick-marked-sphere-with-both-whole-ends.md) 双弧角1.605/.345交替，D₀<9.982、管>1、材>3.022、像>1.509。整双端帽、.20中筒与.10腰同靶，另版八带K±越.05各>.40面积，换主率保三积分。续四侧盘。
 
 - R940 已证明 [双模互易](results/R940-exact-reciprocity-for-a-resonant-frequency-and-its-double.md) j与2j投影精确比(j²−1)/(4j²−1)，二四比1:5。真共振一阶变分同相满秩、反相仅角移。续实球。
+
+- R940 已证明 [真混模闭球](results/R940-prescribing-all-resonant-waist-harmonics-at-once-on-genuine-closed-spheres.md) 有限共振各取任意非零首幅，正侧独立调靶。二四共振第四谐波在一阶已独立可选，D<2.01管>.230。续变像。
