@@ -354,3 +354,5 @@
 - 2026-12-13 11:22 UTC 独立核过正区六项消元，[精确 Airy 闭球上静态材控的逐频协同与能量](results/R940-static-material-controls-detect-every-nonzero-phase-mode-of-each-visible-stress-on-the-exact-Airy-sphere.md)。正曲率层的双分支应力经六个独立有理三角项分离，每个非零偶频均可独立配置有限组相容荷；无限频的实际最小能量由正定径向 Gram 矩阵给定。 另给有限接触闭球固定振幅时的解析余量判据和首级 Hermite 插值代价。
 
 - 2026-12-13 11:21:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 [固定背景全时全阶变形](results/R940-one-all-orders-deformation-changing-the-images-around-a-fixed-exact-angular-motion.md) 固定小e，单一闭球族gδ的全时全域误差对δ平坦（任N为O(|δ|ᴺ)），任两时像≥c|δ|Δt、材>.52|e|Δt，管≥.53、D<4.4。待固定非零δ及大幅。
+
+- 2026-12-13 11:22:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [真中筒及全法价](results/R940-an-exact-middle-cylinder-and-all-spatial-end-normal-inequalities-on-four-free-disks.md) G=1.26，初径<9.990、管>1、末材>3.384像>1.397，三积分及定面积元。全纬宽.10与真中筒宽.48共g，互间全初路两端法价过，光顺可任小加损。续真测地、四盘。
