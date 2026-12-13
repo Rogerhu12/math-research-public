@@ -39,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2942：The exact inert-prime quotient of the whole CM Selmer translation field and its real-kernel classification
 
 在全紧 Selmer 标记分点域中，令所有惰性辅助素分裂后，非实单行上剩余的最大全平移商精确为 $\mathcal O/p^j$，与 Selmer 秩无关。实核完全分类惰性处的局部代数并给异核区分密度。[完整证明](results/R2942-the-exact-inert-prime-quotient-of-the-whole-cm-selmer-translation-field-and-its-real-kernel-classification.md)。
+
+### R2943：A rational integer line for the true CM readings with one uniform denominator at all old primes
+
+选固定共轭符号的旧测试。真实水平读数乘有界旧分母及一个共轭导子生成元后，落到有限批固定有理整数直线上，标量同适用于所有允许角阶。[完整证明](results/R2943-a-rational-integer-line-for-the-true-cm-readings-with-one-uniform-denominator-at-all-old-primes.md)。
