@@ -328,3 +328,5 @@
 - 2026-12-13 22:36:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[实插80站](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 首站旧样92.566换网101.601 ppm；余段控制83.644，首段内样249.105且11段焦超。弃此更新，改联动。
 
 - 2026-12-13 22:37:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 [短靶总面积](results/R940-area-alone-under-pairwise-shortness-and-the-frozen-input-limit.md) 每时只需与初姿同短，最优面积密度max(1,s,J)，总亏L给原物全谱O(√L)。连输入都可变，若严余且L→0则可恢复单靶精化。
+
+- 2026-12-13. [大幅双肩改用有正负曲率、注入半径和面积控制的同一球靶](results/R940-a-signed-curvature-and-injectivity-controlled-spherical-target-passes-the-hard-distance-tests-and-admits-continuous-short-fillings.md)。十边形锥商把全部硬弦下界与双端续测地上界放入同一个真内距，|K|<6、inj≥π·.318、面积<44.4，各姿有连续选取的1-Lipschitz填图。硬部沿用达管大幅真闭物；这张受控靶的软部填图仍须正则、嵌入、达管并补面积。
