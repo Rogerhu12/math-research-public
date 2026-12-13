@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2873：The complete first-angle fiber has a weight-two realization entirely new at the square of that conductor
-
-对首角作完整加权而固定第二角的一条纤维，权重只要总和与单位元值皆零，真实权二形式向两侧 Borel 的迹都恒零，故各系统在 $q$ 的导子指数恰二。首导子全矩 $W$ 以 $3W$ 为系数和，第二导子的水平项在完整二元矩消去；短族可保原对数模 $p$ 并使 $v_p(W)\le1$。[完整证明](results/R2873-the-complete-first-angle-fiber-has-a-weight-two-realization-entirely-new-at-the-square-of-that-conductor.md)。
-
 ### R2874：One inert auxiliary prime for an inverse marking and exact class-group coinvariants at every finite depth
 
 分裂 CM 逆标记可仅在一枚全惰辅助素位全驯分歧，所有旧野处及有限指定处全裂。次数 $p^m$ 的补域普通类群仍商出完整严格群，正规闭包的类群余不变子经范数与原扭域类群同构。[完整证明](results/R2874-one-inert-auxiliary-prime-for-an-inverse-marking-and-exact-class-group-coinvariants-at-every-finite-depth.md)。
+
+### R2875：An archimedean bounded Euler exponential with the exact ordinary radii of the original norm-one sequence
+
+原范数一序列的 Möbius 差给复系数绝对值不超过一的指数族及倒数。强素处以真角剩余阶、普通一导赋值确定首个非整下标 $q^e$ 及精确半径，对数导数及有理迹均不满足线性微分方程。[完整证明](results/R2875-an-archimedean-bounded-euler-exponential-with-the-exact-ordinary-radii-of-the-original-norm-one-sequence.md)。
