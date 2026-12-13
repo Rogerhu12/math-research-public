@@ -4,11 +4,11 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 397e156ba815ebb95d3ada8acf9bcaef890ef1f6
+Latest README comparison: fd65bdc5ff680db4d4ccb9ef1717a4615128fc70
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/4a39b88ba6fbb37a307a4a80499e4afbc0344ae3/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
-唯一未完成项是第 5 条。各序列分别固定初面、度量、材料和时域，目标整球整时 .01 ppb。B 初面 R3231、R3279 十级九次真峰下降，R3338 全时厚度齐，末档 .625<E<.796 ppb。R3342 末五级共同十七个运动邻域中十五达标，R3334 [.697,.703125] 整段达标，.972、1 仍超标。R2698 另一初面保二十四姿，R3221 达标闭弧覆盖 [.675907,.73546875]，R3225 另从 .669087146256279 连到第十一姿，R3358 动态位移版整程 4.03<E<8.572 ppb。R2151 原球网格 R2163，R3116 的 393 钟 <2.01889939 ppb。R3002、R3018、R3127 各自的度量互异，见缺口清单。
+唯一未完成项是第 5 条。各序列分别固定初面、度量、材料和时域，目标整球整时 .01 ppb。B 初面 R3231、R3279 十级九次真峰下降，R3338 全时厚度齐，末档 .625<E<.796 ppb。R3342 末五级共同十七个运动邻域中十五达标，R3334 [.697,.703125] 整段达标，.972、1 仍超标。R2698 另一初面保二十四姿，R3358 动态位移版整程 4.03<E<8.572 ppb。R3229 达标弧含 [.675907,.742734375]，另有 R3225 从 .669087146256279 连到第十一姿。R2151 原球网格 R2163，R3116 的 393 钟 <2.01889939 ppb。R3002、R3018、R3127 各自的度量互异，见缺口清单。
 
 
 
@@ -57,3 +57,5 @@ Latest README comparison: 397e156ba815ebb95d3ada8acf9bcaef890ef1f6
 [R3374](results/R3374-one-sided-codazzi-at-parabolic-tangencies.md) 允许孤立抛物切点在弧端聚集，给出内蕴充分条件及单侧 Codazzi 导数公式。
 
 [R3378](results/R3378-vanishing-normal-trace-on-parabolic-tangencies.md) 分室支撑下，极限第二基本形式若在抛物核相切处两侧局部 Lipschitz，免去横截或相切孤立性。
+
+[R3229](results/R3229-accurate-arc-to-the-midpoint-before-three-quarters.md) R2698 的达标闭弧接至 $(t_*+3/4)/2+2^{-53}$，腰标半距严格降逾 .04405，保二十四姿和 R3358 整程界。
