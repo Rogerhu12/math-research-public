@@ -46,6 +46,8 @@
 
 [单个反射刚帽已把三叉载体的真闭合初径推出预算](results/R940-even-one-rigid-cap-on-the-three-mouth-saddle-junction-forces-an-oversized-closed-initial-diameter.md)。向内盘的模二指标延至载体每脚两侧的完整开切球；由球内定向射线强迫真初帽脚。原三叉留一刚帽即 D₀/r>10.0406，两帽>11.7726，容许其余件非刚。任二向内刚帽的闭平盘严格避开彼此的口平面；另有平衡口法的双幅下界。
 
+[任有限刚动描述中，每个真实反刚组件都必须以鞍足覆盖整法球](results/R940-every-genuinely-improper-piece-in-a-finite-rigid-endpoint-description-covers-the-normal-sphere-by-saddles.md)。只需逐材至少一种端点刚动，不预设接缝、图册或分片规则。不同刚动交界的真二喷自逼镜平面与零二型；每个非平反刚组件按每个普通法向至少贡献一个负高斯足。真初球 D₀≤10r 时此类组件至多17个，若有正球面积的方向无鞍足则只可能统一正刚。
+
 [全类宏动精化必须有一个整时共用的材料负高斯曲率矩](results/R940-one-finite-material-test-detects-negative-gauss-curvature-throughout-every-thick-macroscopic-refinement.md)。只固定管径比和正材幅，存在有限次数、严格负余和小误差阈，使某个初世界多项式平方在每姿对有号 KdA 的积分同时严格负；允许换靶和真物。对已选材料权另有双球面积卷积的显式 O(√ε) 误差，管归一且权值、梯度、初 Hessian≤1 时，1 ppm 两姿差<.007430 A₀。统一阈值尚无数值。
 
 [初态等温真盘上固定材料权的有号曲率差只有线性谱价](results/R940-signed-material-curvature-tests-have-linear-metric-error-in-an-initial-isothermal-disk.md)。主 Beltrami 坐标的位移和新面积下的 log 导率都显式可控，无须末材图导数。1 ppm、单位真平盘且末态 |K|≤1，若测试权梯度与 Laplace 上界均为1，积分绝对差<.000013445；完整等温图组可分片相加。
