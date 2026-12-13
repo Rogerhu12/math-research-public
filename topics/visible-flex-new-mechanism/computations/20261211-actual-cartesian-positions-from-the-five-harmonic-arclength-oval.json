@@ -525,5 +525,6 @@
   "cap": 0.993,
   "floor": 1e-10,
   "rimfactor": 0.25
- }
+ },
+ "version": "keep the axis pair separate from the full strain array"
 }
