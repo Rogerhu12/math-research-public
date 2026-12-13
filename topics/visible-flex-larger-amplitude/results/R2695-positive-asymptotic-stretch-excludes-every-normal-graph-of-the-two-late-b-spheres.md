@@ -15,7 +15,7 @@ The other asymptotic ratios at these points are approximately −.00285007 and +
 
 **No positive self-balanced asymptotic chain.** For an arbitrary ambient center $O$, $H=|Y-O|^2/2$ satisfies $\nabla_g^2H=g+((Y-O)\cdot n)II$. A positive stress measure $S$ carried by asymptotic directions and having mass $M=\int\mathrm{tr}_gS$ therefore obeys $-\langle\mathrm{div}S,\nabla H\rangle=M$. If its divergence is a finite vector measure and $R=\sup|Y-O|$, then $\|\mathrm{div}S\|_{TV}\ge M/R$. The bound becomes $(1-R\eta)M/R$ when the unit generating directions satisfy $|II(v,v)|\le\eta$. This includes the distributed curvature force on nongeodesic edges. The tangible descent field $-\nabla H$ has strain −2 on every unit asymptotic direction. R2675 tests new actual positions across both signs, and R2715/R2719 implement global and localized ambient potentials against the competing negative contacts.
 
-[Exact verification](https://github.com/Rogerhu12/math-research-public/blob/c0adcae53ae9baf6a284caa92c6d345bf6955048/.github/workflows/larger-6b811939-locate-exact-positive-asymptotic-stretch-that-survives-all-normal-graphs-of-the-late-b-spheres.yml) · [run 48972613208](https://github.com/Rogerhu12/math-research-public/actions/runs/48972613208). Report SHA-256 in time order, shoulder then disk:
+[Exact verification, run 48972613208](https://github.com/Rogerhu12/math-research-public/commit/c0adcae53ae9baf6a284caa92c6d345bf6955048). Report SHA-256 in time order, shoulder then disk:
 
 - `7241140850d47352b09b9ec4a6127f3512f53be75808b63a7b15f0d4cd5f78b9`
 - `f2ad140b9cc430b101f1056224eca6b466285d937fb77e07328c4cfb2973b3f3`

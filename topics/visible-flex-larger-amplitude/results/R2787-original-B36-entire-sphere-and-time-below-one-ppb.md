@@ -14,7 +14,7 @@ $$
 
 整球的 1234 个肩、802 个帽径段并入初面、两端与全部控制的结点。65 个时间余弦节点上逐段精算 $g_B\pm M(g_8-g_B)$，公开程序保留两真实半正定条件的正余量、极点归一、量化与径角舍入账。所有节点 $M\ge 1.25\times10^9$。固定单位材料方向的误差是时间余弦次数 $\le16$ 的偶三角多项式。由 Bernstein 强导数不等式，从绝对峰至最近节点至多 $\pi/128$，全时峰至多节点界乘 $\sec(\pi/8)$。R2835 对同一原生位置的插值余项先消去有理分子，盘 Jacobi 移到 Chebyshev 后再定界。八、十六次转回有理 $P$ 的谱代价各 $<.00443028,\ 3.759\,10^{-12}$ ppb。后者结合十六次圈下界给原生下界。
 
-不可变程序见 [R2779](https://github.com/Rogerhu12/math-research-public/blob/904cef19f0cff9cdc591d076b6fd190b81ee5f15/.github/workflows/larger-6b811939-certify-whole-material-rings-and-every-time-of-full-cartesian-position-bridges.yml)、[R2787](https://github.com/Rogerhu12/math-research-public/blob/57307e23f8472b2c05a713727ef6bf44ab5c8aa0/.github/workflows/larger-6b811939-certify-original-b-on-its-whole-material-sphere-through-hard-time-interval-36.yml)、[R2835](https://github.com/Rogerhu12/math-research-public/blob/5a4b04d9d01666b8b9e075540d425485071d8094/.github/workflows/larger-6b811939-signed-zernike-and-native-bernstein-errors-of-the-true-hard-b-bridge.yml)。原报告 SHA256 依次为 run 48984121354 的腰圈及肩圈、48984766984 的分片 0 至 7、48995874588 的第 36 段。
+不可变程序见 [R2779](https://github.com/Rogerhu12/math-research-public/commit/904cef19f0cff9cdc591d076b6fd190b81ee5f15)、[R2787](https://github.com/Rogerhu12/math-research-public/commit/57307e23f8472b2c05a713727ef6bf44ab5c8aa0)、[R2835](https://github.com/Rogerhu12/math-research-public/commit/5a4b04d9d01666b8b9e075540d425485071d8094)。原报告 SHA256 依次为 run 48984121354 的腰圈及肩圈、48984766984 的分片 0 至 7、48995874588 的第 36 段。
 
 ```
 47e2c1d9e79542466e7a315f6b4e534c349f21b721c5ddbbf4eda3c46b83d454

@@ -9,7 +9,7 @@ Start at R2663 candidate 3 with its original B initial metric. Write the whitene
 
 Each pair uses the independent full-material .317 and .863 nine-probe meshes. For .972 select checkpoint 1. For 1 select checkpoint 3, with the zero-based order in the output state. The strongest .972 held contacts are on the disk near normalized radius .758 and angle .029. The last .0092 stage does not improve on the retained members. Both 72-pair held peaks lie below the rigorous R2695 lower bounds for *every* material normal graph of the starting R2663 embeddings. These new peaks are sampled. The earlier continuous upper bounds in R2671 belong to the starting positions.
 
-[Workflow, split and input hashes](https://github.com/Rogerhu12/math-research-public/blob/1fc062119f174ff71951706c9ea3813a40a5fa1e/.github/workflows/larger-6b811939-project-the-true-unanchored-b-position-onto-the-full-spectral-ball-at-two-late-clocks.yml) · [run 48971519335](https://github.com/Rogerhu12/math-research-public/actions/runs/48971519335). The spatial state and report SHA-256 follow.
+[Workflow, split and input hashes, run 48971519335](https://github.com/Rogerhu12/math-research-public/commit/1fc062119f174ff71951706c9ea3813a40a5fa1e). The spatial state and report SHA-256 follow.
 
 | Time / pairs | State | Report |
 |---|---|---|

@@ -19,7 +19,7 @@ All components are evaluated in the original B metric. The next table reports tw
 
 On the .863 mesh the old signed contact of $-.01821585$ improves to $-.01525782,-.01527630,-.01526746$, respectively. At the three new contacts the signed mean terms are $-.02244323,-.02221198,-.02175916$. The quadratic variance adds to each negative error. The largest full-mesh discrepancy between direct and decomposed Gram evaluation is below .0000017 ppb at the eighth iterates. No tested nonzero opposite-branch average at the four saved checkpoints lowers the two-mesh peak below the original .01814954/.01821585 ppb. This is a test of these specific averages with their original labels; R2671 supplies the independent whole-sphere upper bound for $Y$.
 
-[Exact workflow, initialization and all input hashes](https://github.com/Rogerhu12/math-research-public/blob/fe8d185fff4bfdd06e1747755dc8a345ba7bb4b2/.github/workflows/larger-6b811939-recover-the-original-b-initial-surface-by-averaging-opposite-solved-physical-perturbations.yml) · [public run 48970194844](https://github.com/Rogerhu12/math-research-public/actions/runs/48970194844). The `coupled-state.npz` and `coupled-report.json` SHA-256 values are
+[Exact workflow, initialization and all input hashes, run 48970194844](https://github.com/Rogerhu12/math-research-public/commit/fe8d185fff4bfdd06e1747755dc8a345ba7bb4b2). The `coupled-state.npz` and `coupled-report.json` SHA-256 values are
 
 | $s$ | State | Report |
 |---:|---|---|

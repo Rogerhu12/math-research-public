@@ -19,7 +19,7 @@ At $x=.25$, use the length-normalized R2603 curve $\beta=\gamma P_t(\psi(q))$ an
 
 Reconstruct the native jets separately at the independent shifted angles $(j+.371)2\pi/N_q$ and at every radial quarter step. Differentiate the actual Cartesian interpolant there. Compute the original Cholesky-whitened spectral Gram norm for both the complete developed layer and its physically tapered version. No cone projection or per-node choice changes the reported norm. A single interpolation estimate does not establish the continuum spatial maximum or the metric at intermediate clocks.
 
-[Public run 48959029753](https://github.com/Rogerhu12/math-research-public/actions/runs/48959029753) · [Immutable program](https://github.com/Rogerhu12/math-research-public/blob/ac49425b01306234dcf1c848307b05980c21540d/.github/workflows/larger-6b811939-real-nonlinear-full-circle-cauchy-development-at-three-time-roots.yml). Each JSON contains the six nested radii on each side at both resolutions, the original error, taper, and actual displacement and gradient charges. SHA-256 in row order:
+[Public run 48959029753](https://github.com/Rogerhu12/math-research-public/actions/runs/48959029753) · [Immutable program](https://github.com/Rogerhu12/math-research-public/commit/ac49425b01306234dcf1c848307b05980c21540d). Each JSON contains the six nested radii on each side at both resolutions, the original error, taper, and actual displacement and gradient charges. SHA-256 in row order:
 
 ```
 64fde404dbf549cb5532eb1a62d8255a15275b2e941602db541ba479cd8f5a53

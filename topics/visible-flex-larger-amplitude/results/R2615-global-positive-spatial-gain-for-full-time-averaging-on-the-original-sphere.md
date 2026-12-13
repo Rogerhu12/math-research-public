@@ -19,7 +19,7 @@ Try the raw minors, then individual mean-value bounds, then project the center r
 
 The 190 recorded inputs were replaced by **240 strictly certified leaves in 290 tests**. Three leaves used an actual combined minor. The other 237 were accepted by individual tests. Shards 0–3 respectively processed 132, 3, 55 and 0 inputs, with 180, 3, 57 and 0 accepted leaves. No unresolved input or descendant remains. Apply the near/far averaging argument of R2571 and its finite-cover conclusion. This proves existence of a positive exponent. The $1/1632$ exponent available locally on some nonexceptional patches is not asserted globally here.
 
-[Immutable verifier](https://github.com/Rogerhu12/math-research-public/blob/6aa1547da5b4220bf17130aa5eeab451232d0fed/.github/workflows/larger-6b811939-spatial-derivative-separation-for-persistent-null-vectors.yml) · [Four public archives and execution logs](https://github.com/Rogerhu12/math-research-public/actions/runs/48961259960) · [Source boxes](https://github.com/Rogerhu12/math-research-public/actions/runs/48957520823). Each output contains the identified originals, dyadic addresses, strict margins and any witness coefficient vectors. SHA-256 values in shard order:
+[Immutable verifier, run 48961259960](https://github.com/Rogerhu12/math-research-public/commit/6aa1547da5b4220bf17130aa5eeab451232d0fed) · [Source boxes](https://github.com/Rogerhu12/math-research-public/actions/runs/48957520823). Each output contains the identified originals, dyadic addresses, strict margins and any witness coefficient vectors. SHA-256 values in shard order:
 
 ```
 a829095fdce0ba08492f4612b533545b2f0fd149a0cdde9864e4e9a33b3da0d0

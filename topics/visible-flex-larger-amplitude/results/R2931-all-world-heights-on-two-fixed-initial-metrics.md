@@ -15,7 +15,7 @@ $$D_p(e)=\det_g(\nabla_g^2z)-K_g(1-|dz|_g^2).$$
 
 在每一标签 $D(e)$ 是 $e$ 的二次型。两镜四点平均消全部交叉项。用整数权 $w_j$ 对各平均型作和，再除以 $\sum|w_j|$；其三个对角分量用 Arb 有向验证均大于表中数。因此对每个 $e$ 至少一个真实标签达到该价。报告逐钟保存坐标、整数权和三个区间。
 
-[A 程序](https://github.com/Rogerhu12/math-research-public/blob/b1b320e0e0670d6d421df2e8e75d97f88813a7d4/.github/workflows/larger-6b811939-arb-all-world-planes-via-the-intrinsic-height-equation.yml)，run 49016395550；[B 程序](https://github.com/Rogerhu12/math-research-public/blob/a6ae3d4604ac98ecbb194f2db00655f399980119/.github/workflows/larger-6b811939-directed-darboux-tensors-on-both-real-original-b-surfaces.yml)，run 49016506586。原 JSON SHA256，按 A 两片、B 两钟排序：
+[A 程序](https://github.com/Rogerhu12/math-research-public/commit/b1b320e0e0670d6d421df2e8e75d97f88813a7d4)，run 49016395550；[B 程序](https://github.com/Rogerhu12/math-research-public/commit/a6ae3d4604ac98ecbb194f2db00655f399980119)，run 49016506586。原 JSON SHA256，按 A 两片、B 两钟排序：
 
 ```
 1a9599d18a83201b021a40bb6b10ba4ce75c94eeda950e8ff7d3595859225d27

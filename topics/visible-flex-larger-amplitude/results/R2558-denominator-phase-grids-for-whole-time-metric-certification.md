@@ -27,4 +27,4 @@ $$
 $$
 Thus R2259 prices the subtracted term by $.0077$ ppm at every time, including all phase nodes. Restoring it gives at most $\sqrt2(.69+.0077)+.0077<1$ ppm. Applying both arguments along every real unit vector proves the spectral bounds. One can instead certify the signed difference directly at the first grid and pay the subtracted term only once.
 
-[Construction and interval verifier for the phase clocks](https://github.com/Rogerhu12/math-research-public/blob/f6e8e946db7cee79e913bc2821e95b37a0813157/.github/workflows/larger-6b811939-verified-common-phase-grids-for-the-physical-position-movie.yml). The analytic implication above is independent of the numerical grid generation.
+[Construction and interval verifier for the phase clocks](https://github.com/Rogerhu12/math-research-public/commit/f6e8e946db7cee79e913bc2821e95b37a0813157). The analytic implication above is independent of the numerical grid generation.

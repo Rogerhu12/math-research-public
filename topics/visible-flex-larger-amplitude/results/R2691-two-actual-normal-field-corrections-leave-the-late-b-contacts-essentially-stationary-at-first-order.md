@@ -9,7 +9,7 @@ At the original B times .972 and 1, start at the R2663 candidate-3 sphere $Y$. W
 
 All metric entries are in ppb. For a scalar height the linear term is $-2hII$. The physical test projects $h n_Y$ as three actual position functions into the complete native 92-pair quintic Cartesian spline space, imposing all reflection, pole and rim relations, and recomputes the three Gram entries on independent nine-probe meshes. Large derivatives of the reconstructed field can alter the final price. An exact Gram line search over the listed combinations in the workflow accepts zero at its first step at both times. The small change in the pointwise model motivates solving for the two material tangent components as well. Neither these sampled values nor the selected finite fields are a lower bound for arbitrary nonlinear normal graphs.
 
-[Workflow and input hashes](https://github.com/Rogerhu12/math-research-public/blob/d110f46e7960212586798bd9844517993ebf4199/.github/workflows/larger-6b811939-integrate-the-optimal-full-sphere-normal-heights-on-the-last-two-original-b-members.yml) · [public run 48972308408](https://github.com/Rogerhu12/math-research-public/actions/runs/48972308408). SHA-256 for each pair of output files follows.
+[Workflow and input hashes, run 48972308408](https://github.com/Rogerhu12/math-research-public/commit/d110f46e7960212586798bd9844517993ebf4199). SHA-256 for each pair of output files follows.
 
 | Time | Spatial fields | Full report |
 |---:|---|---|

@@ -23,7 +23,7 @@ $$
 $$
 Use eight further angular updates. Interpolate the resulting actual $fn$ and $f_xn+fn_x$ by radial quintics with shared second derivatives. This gives spatial $C^2$ even when the surface normal of the piecewise native body has less regularity at a radial knot. The stored tables include the pure-normal candidate, two .03-core tapers, and eight alternatives that either taper the Cauchy field directly or pass through this normal field. Within the eight alternatives the .005-core direct gate has the smallest complete-ring fine maximum at every listed positive clock. All gates are applied to true 3D positions before computing their Gram matrices. Each reported path here is a finite-clock physical candidate, with no continuum bound on the resulting exterior correction.
 
-Reconstruct with angular counts 144 and 224 and 48 and 96 steps per radial side. Audit at the shifted angles and all radial quarter steps as in R2611. [Public run](https://github.com/Rogerhu12/math-research-public/actions/runs/48960595757) · [Immutable program](https://github.com/Rogerhu12/math-research-public/blob/aff004ea813c4fca95db7bb464e1ef020a8b58dd/.github/workflows/larger-6b811939-surface-normal-and-cauchy-gluing-on-a-full-physical-ring.yml). The eight JSON SHA-256 values in table order are
+Reconstruct with angular counts 144 and 224 and 48 and 96 steps per radial side. Audit at the shifted angles and all radial quarter steps as in R2611. [Public run](https://github.com/Rogerhu12/math-research-public/actions/runs/48960595757) · [Immutable program](https://github.com/Rogerhu12/math-research-public/commit/aff004ea813c4fca95db7bb464e1ef020a8b58dd). The eight JSON SHA-256 values in table order are
 
 ```
 0cf58ce60c807e4e032ff45d6efb839de367cfae0794854e129f9df1dc2a61fd
