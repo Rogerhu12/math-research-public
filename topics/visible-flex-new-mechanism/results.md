@@ -431,3 +431,5 @@
 - R940 已证明 [全尺度弦门](results/R940-a-fixed-short-seed-can-retain-a-lower-chord-test-at-every-spatial-scale.md) 新中球放大1.000055固定，此后任意精度正管起点全时保 d≥max(.995d原,d原−1e−8)，双宏严余；管未统一。
 
 - R940 已证明 [全半径排对跖](results/R940-excluding-antipodal-normal-contacts-at-every-radius-in-the-price-problem.md) 新定中球变价加逐对弦门后，任半径球足角<3.136；若正底必有真共球短弧或异侧短弦相撞。
+
+- [真边圈的世界直径趋零足以补出同拓扑、同初形的真厚闭面](results/R940-small-moving-jordan-mouths-on-one-signed-surface-have-a-smooth-thick-closed-completion.md)。只验已知开面全时两侧异号心距≥2R与各口世界直径，闭补reach≥R−o(1)，外片可任意C¹接近；口数、总周长、材领下谱均不进厚度证明。再有Σd²+ΣdP→0及外片积分应变趋零，即对同一真初靶得到全谱趋零。
