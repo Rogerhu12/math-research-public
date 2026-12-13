@@ -31,3 +31,5 @@
 - [R3314](results/R3314-physical-moving-piece-on-w13.md) 在二十四姿原运动上保全时厚度，将 [.856,.916] 含两端达标姿态改至 4.03–7.80 ppb，给出全域移动位移的二阶界与接入费。
 
 - [R3171](results/R3171-whole-time-five-position-movie.md) R3127 的同一初面上接入五姿及 R3267 整弧，全时整面 <950 ppb、reach >.3307。
+
+- [R3318](results/R3318-separate-both-signs-on-the-critical-interval.md) 第 13 段全域半特征差 <1.02 ppb，正负 1.16 的区域分离，保十六处不动可继续严格降整程真峰。
