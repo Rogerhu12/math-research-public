@@ -1,26 +1,42 @@
 {
- "title": "转入非凸旋转环面的两阶闭合及实际管径",
+ "title": "Certify the tenth moving branch obstruction from the actual 9 versus 36 quadratic pencil",
  "edits": [
   {
+   "path": "results/R940-the-tenth-moving-five-positions-need-more-than-1-29500537-ppm-even-on-one-directional-test.md",
+   "text": "# The tenth moving five positions need more than 1.29500537 ppm even on one directional test\n\n**Proved.** On the [tenth moving-middle correction](../notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#releasing-the-middle-embedding-at-the-tenth-adaptive-correction), with material labels fixed, every common metric must pay strictly more than $1.29500537$ ppm relative Gram error. This holds for positions 9 and 36 alone. Their physical images and material labels are part of this statement. It does not apply to the eleventh coupled correction or to unrelated registrations.\n\nUse [the exact point evaluator](https://github.com/Rogerhu12/math-research-public/blob/4dfc4e5ddd48293052f3fd1d06adb4331b846eb4/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/4dfc4e5ddd48293052f3fd1d06adb4331b846eb4/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49044954774, first input with form moving. The tenth output was local-0.npz from run 49029054373 with SHA-256 50f369eb91825d39edc261fea5f527faf170ee86beeb46d587cbbcd248eeb59e. Two lines tagged RAY completed before the independent frozen-middle input stopped on an assertion at its radial knot. Only the completed first input is used. To reproduce separately restrict tests in the input JSON to its first entry. The material point is\n$$\n   v=.0221328,\\qquad \\phi=\\frac{270\\pi}{10080}.\n$$\nUse all ten Cartesian corrections, including the symmetric central change. The construction of the fields is the same [directed Taylor and Bernstein evaluation as on the full nine-level disks](./R940-ninth-level-five-entire-embeddings-strictly-below-2-648-ppm-on-the-unchanged-middle.md), with both the correction count and the angular partition set by this input. For clarity the analytic sheet is on panel 135 of 2520 using normalized argument $-1$. For a level of $m$ angular intervals the local panel is $\\lfloor270m/5040\\rfloor$ on the direct side and $\\lfloor(5040-270-1)m/5040\\rfloor$ on the reflected side. The latter evaluates the reflected initial embedding for 36 and the reflected label 9 for 27, reversing the normalized angular variable and exchanging the two horizontal components. The local cubic polynomials can be evaluated even when their panel ends strictly inside a Taylor panel since only this single angular value is used. In the radial direction form the union of the knot sets, restrict the analytic and cubic terms to the containing span and evaluate the Bernstein data of the actual Gram there. All of these are away from the polar singularity. The input decimal coordinate and knot values are interpreted as written, with binary64 control entries representing exact dyadics. The two Grams use the same frame factors.\n\nLet $A$ be the form at 9 and $B$ the other form. For any candidate metric $g$ with budget $e<1$ one necessarily has\n$$\n      -e(A+B)\\le A-B\\le e(A+B),\n$$\nby combining $(1-e)A\\le (1+e)B$ and its reverse with the labels switched. Write $A+B=(a,b,c)$, $A-B=(p,t,w)$ in symmetric entry order. Put\n$$\n D=ac-b^2,\\qquad m=\\frac{pc-2tb+wa}{2D},\\qquad\n       \\lambda_\\pm=m\\pm\\sqrt{m^2-(pw-t^2)/D}.\n$$\nThe checker uses 184-bit ball arithmetic, verifies $a,D>0$, and obtains the following intervals widened outward in ppm.\n\n|Other label|$10^6\\lambda_+$|$10^6\\lambda_-$|\n|---|---:|---:|\n|36|$(1.29500537762,1.29500537763)$|$(-.70217707781,-.70217707780)$|\n|27|$(.79011427320,.79011427321)$|$(-.11844420182,-.11844420181)$|\n\nThe first positive eigenvalue supplies the lower bound. The weaker test from 27 cannot supply this value at the given point. The difference from the previously recorded sampled lower number is expected because that calculation bounded the denominator by a matrix norm in the middle frame.",
+   "op": "create",
+   "old": null
+  },
+  {
+   "path": "results.md",
+   "text": "- R940 已证明 [十层9及36真下界](results/R940-the-tenth-moving-five-positions-need-more-than-1-29500537-ppm-even-on-one-directional-test.md) 原标任靶>1.29500537 ppm。十一层171万脚1.01896–1.02652，续10081角、径结直接取端及十二层。",
+   "op": "append",
+   "old": null
+  },
+  {
    "path": "HANDOFF.md",
-   "text": "[非凸旋转母线双射击](notes/2026-12-13-two-angular-equations-on-a-new-nonconvex-meridian-and-the-mean-geometry-of-its-torus.md) 单一母线二角模一喷与四角模二喷，4096步根在独立双网残差2.68e−10，裸环面采样管径比.10048773。待证根、整管和非零振幅。",
+   "text": "[十层9及36真下界](results/R940-the-tenth-moving-five-positions-need-more-than-1-29500537-ppm-even-on-one-directional-test.md) 原标任靶>1.29500537 ppm。十一层171万脚1.01896–1.02652，续10081角、径结直接取端及十二层。",
    "op": "replace",
-   "old": "[时空矩阵改形与精确围体积](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#a-spatial-matrix-transfer-changes-the-enclosed-volume-of-a-certified-rolling-torus)逐段复验17条、承继418条。两真父第285结点及新物与直接父第9结点的绝对围体积精确不同；新物同靶独网.316943，双签>.30930785/.57783886D₀。[整数移位及矩阵弦两物](results/R940-a-continuum-of-distinct-rolling-torus-movies-in-one-certified-material-metric-window.md#a-second-pair-of-whole-domain-certified-movies-differs-throughout-the-complete-first-interval)同靶均165/512<E≤171/512，整个首边刚姿距离>.0000958(1−t)，0≤t<1。[等体积、等质心的第八环面族](results/R940-independent-changes-of-a-closed-torus-at-fixed-enclosed-volume-and-centroid-survive-all-rigid-motions-and-similarities.md)在同一时刻可经任意相似严格区分，435段原靶E<.329102，首末不动；任意有限N个独立谐矩时间荷可在任小误差余量内实现。1 ppm与机器精度未达。"
+   "old": "[真中面十一层171万脚1.01896–1.02652](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#the-eleventh-coupled-correction-moves-the-active-mirror-foot-out-of-the-waist-layer) 十层1.369全域70靶10焦未决；转10081角逐足找峰和十二层联动。"
   },
   {
    "path": "open.md",
-   "text": "## D cap　Bour 闭环的全局共同度量\n\n[非凸旋转母线双射击](notes/2026-12-13-two-angular-equations-on-a-new-nonconvex-meridian-and-the-mean-geometry-of-its-torus.md) 单一母线二角模一喷与四角模二喷，4096步根在独立双网残差2.68e−10，裸环面采样管径比.10048773。待证根、整管和非零振幅。",
+   "text": "正宽回接要同时检查内带谱和外带焦。 [十层9及36真下界](results/R940-the-tenth-moving-five-positions-need-more-than-1-29500537-ppm-even-on-one-directional-test.md) 原标任靶>1.29500537 ppm。十一层171万脚1.01896–1.02652，续10081角、径结直接取端及十二层。",
    "op": "replace",
-   "old": "## D cap　Bour 闭环的全局共同度量"
+   "old": "正宽回接要同时检查内带谱和外带焦。"
   },
   {
    "path": "log.md",
-   "text": "- 2026-12-13 02:10:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 数值证据 [非凸旋转母线双射击](notes/2026-12-13-two-angular-equations-on-a-new-nonconvex-meridian-and-the-mean-geometry-of-its-torus.md) 单一母线二角模一喷与四角模二喷，4096步根在独立双网残差2.68e−10，裸环面采样管径比.10048773。待证根、整管和非零振幅。",
+   "text": "- 2026-12-13 02:11:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 [十层9及36真下界](results/R940-the-tenth-moving-five-positions-need-more-than-1-29500537-ppm-even-on-one-directional-test.md) 原标任靶>1.29500537 ppm。十一层171万脚1.01896–1.02652，续10081角、径结直接取端及十二层。 另支径结断言停在取值，改 .github/workflows/arclength-oval-direct-physical-positions.yml 以原端点重算。",
    "op": "append",
    "old": null
   }
  ],
  "predecessors": [
-  "5ebb02616c6d5da8c1a1ee5840f302c5b73087d7"
+  "75c8d891cc4033c818684e45bcd19a04416bdd67",
+  "52a0456c8d9a8ea2b69e84d15b0de846a2ef7ee8",
+  "19b4592a6996a1cc6c4f5566d61f967edfe2b2db",
+  "333ca04a2776e0c9a99425e7d2ec8943730869c8",
+  "06b76266d1f41381bc668052180fd224b16a1278"
  ]
 }
