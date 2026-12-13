@@ -379,3 +379,5 @@
 - 已证明 [长弯同向内外径波](results/R940-two-nested-radial-waves-with-mixed-curvature-and-common-metric-on-the-long-bend.md) 真共区>128.3，正负各>10.3，原硬标全价过，小定ε保三积。续新标与两盘。
 
 - R940 已证明 [跨腰有号高度](results/R940-signed-height-across-the-alternating-waist-under-all-rigid-alignments.md) 正反配准共用一标量，保异侧高度与三维差；小交替真球得等式。续直接升腰。
+
+- R940 已证明 [共靶行列式公式](results/R940-a-common-metric-by-pairwise-determinants-and-one-scalar-test-per-two-pairs.md) 任紧姿集两两半正定外每两对仅一标量，免搜方向和拟心。真四向活跃时显式唯一靶。续实面。

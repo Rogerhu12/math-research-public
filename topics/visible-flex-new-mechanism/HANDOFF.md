@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：c3da9c30a2fc8a1b4328e01c835a58ed691e4c13。
+最近已读公开根与本题 README 的提交：268e3a358296b8374ad93a2f3d4ad41b86c617a3。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -10,7 +10,7 @@
 
 [固定厚球十二阶](results/R940-four-simultaneous-amplitude-matches-and-a-degree-twelve-smooth-thick-sphere.md) 四维区间非退化零，D<6.232、管>.64、C约2.343，误O(e¹³)。续高精与实幅。
 
-[十三阶续算](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 67次近零，64次焦过.1，最厚.11741、D约5.757。十五阶均正。续高精度。
+[共靶行列式公式](results/R940-a-common-metric-by-pairwise-determinants-and-one-scalar-test-per-two-pairs.md) 任紧姿集两两半正定外每两对仅一标量，免搜方向和拟心。真四向活跃时显式唯一靶。续实面。
 
 [142段全时全材148 ppm](results/R940-a-complete-142-piece-closed-motion-at-148-ppm-with-marked-change-above-0-3000607.md) 真43线段换首隙重接28三次，另729108160叶过，D₀<2.98768、管≥.298773；末邻几乎处处材>.3000607D₀且像正。续新物和冻结精化。
 

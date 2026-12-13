@@ -434,3 +434,5 @@
 - 2026-12-13 17:57:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十五层五姿](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 在.16041875重见旧峰1.15896，1289666点实改后.946603 ppm。续全材料与加姿。
 
 - 2026-12-13 17:57:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[同时改中姿和速度](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 120角一阶降至.000533，中心焦1.174，位移一导过22。续锁焦和速度一导。
+
+- 2026-12-13 18:03:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 [共靶行列式公式](results/R940-a-common-metric-by-pairwise-determinants-and-one-scalar-test-per-two-pairs.md) 任紧姿集两两半正定外每两对仅一标量，免搜方向和拟心。真四向活跃时显式唯一靶。续实面。
