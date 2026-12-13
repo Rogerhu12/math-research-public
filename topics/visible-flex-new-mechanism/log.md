@@ -204,3 +204,5 @@
 - 2026-12-13 14:43:07 UTC Global route. Paired physical cylinders preserve both marked directional spectra, all three global moments, the actual annulus modulus and local ball distributions through a strict macroscopic sphere motion. [Proof](results/R940-both-marked-coordinate-line-elements-three-physical-moments-and-the-annular-modulus-are-constant-in-one-large-thick-sphere-motion.md).
 
 - 2026-12-13 14:43:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [双弯内壁升至整高](results/R940-a-unit-height-on-the-moving-inner-walls-of-the-two-turn-sphere.md) 内±1、外±.10，四壁共同负曲面积>27.8，硬标全端法向价、双宏管及三积同在，可叠独立交环。外壁到.25时指定双标与旧初路即迫>1300 ppm。余四盘须改初距。
+
+- 2026-12-13 14:43:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十七姿共同靶36.224 ppm](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 第九物理场在525252点同网41.668→36.230，65步靶36.224，双点价36.216，焦.997174。续全时和形修正。
