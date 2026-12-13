@@ -55,3 +55,7 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 ### R3299：One unstabilized point on the original curve reads every strict Heegner digit at a full-order split Frobenius
 
 强分裂射线上选满阶 Frobenius 后，原曲线单个图顶点的固定旧投影读出严格 Heegner 特化的每一位，不需另对野层标记求和。[完整证明](results/R3299-one-unstabilized-point-on-the-original-curve-reads-every-strict-heegner-digit-at-a-full-order-split-frobenius.md)。
+
+### R3300：One CM linear relation on the two actual halving translations at logarithmically many primitive ordinary study primes
+
+沿本原定位的对数量级普通素数，在二分点全分裂下可迫使两个真正二除平移满足 $a+\omega b=0$，分裂于任选固定奇导子 CM 射线。[完整证明](results/R3300-one-cm-linear-relation-on-the-two-actual-halving-translations-at-logarithmically-many-primitive-ordinary-study-primes.md)。
