@@ -39,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2971：The exact supersingular pole of the original wild weight-one derivative at every large ordinary prime
 
 原野一导权一形式在固定旧模曲线的超奇异除子上，最大极阶在非标量和标量两种情形分别精确等于 $p+2$ 和 $p+1$。[完整证明](results/R2971-the-exact-supersingular-pole-of-the-original-wild-weight-one-derivative-at-every-large-ordinary-prime.md)。
+
+### R2972：An exact global toric norm for the auxiliary Tate–Shafarevich group and three quarters empty components at its ramified conductor
+
+原辅助增广簇在 CM 域上的整个通常群阶由真实环面表范数平方和固定周期因子给出。在短辅助素数族上，导子处全主群空分量比例严格超过四分之三。[完整证明](results/R2972-an-exact-global-toric-norm-for-the-auxiliary-tate-shafarevich-group-and-three-quarters-empty-components-at-its-ramified-conductor.md)。
