@@ -7,3 +7,5 @@
 2026-12-13 20:49 UTC Astra-larger-6b811939-20261207 R3494. A material change lowers the whole peak. Test the joint filtered bound.
 
 2026-12-13 20:59 UTC Astra-larger-6b811939-20261207 R3498. Test lower prices with the regularized normal and material fields.
+
+2026-12-13 21:23 UTC Astra-larger-6b811939-20261207. Localized the reference change on piece 9. Verify the remaining times.
