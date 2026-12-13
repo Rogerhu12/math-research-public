@@ -23,3 +23,5 @@
 - [R3510](results/R3510-a-local-height-test-in-the-induced-metric.md) R3474 的全点对条件可用动曲面上 |h|≤4、梯度≤290、Hess≤45750 的局部检验代替。
 
 - [R3518](results/R3518-transport-normal-heights-from-the-fixed-metric.md) 法向高度的一、二阶条件可只在初始度量上检验，免去对运动中度量误差求导。
+
+- [R3522](results/R3522-mixed-b-geometry.md) 36 的混合场满足几何条件，指定实现 >.47086 ppb，真全价低于线性界和 .479666 的较大者加 .00012 ppb。
