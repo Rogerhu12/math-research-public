@@ -43,3 +43,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3046：The specified raw Heegner point generates the halfway orbit and its native first moment has full order over the quadratic base
 
 在同一密度 $1/64$ 集合，$X_1$ 的 $\theta^{1+(p-1)/2}$ 投影对数赋值为 $1/2+1/(p-1)$。指定原点在其野层生成整点格，原第一矩在 $K(\sqrt p)$ 的场群上限制后每层阶恰 $p^b$。[完整证明](results/R3046-the-specified-raw-heegner-point-generates-the-halfway-orbit-and-its-native-first-moment-has-full-order-over-the-quadratic-base.md)。
+
+### R3047：The complete original angular derivative as a difference of two horizontal values of a rational Dirichlet logarithmic twist
+
+有限旧元素满足幂剩余条件时，完整第一边角矩模 $p^b$ 为有理 Dirichlet 对数扭的两个水平值之差的固定旧组合。[完整证明](results/R3047-the-complete-original-angular-derivative-as-a-difference-of-two-horizontal-values-of-a-rational-dirichlet-logarithmic-twist.md)。
