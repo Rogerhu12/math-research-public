@@ -416,3 +416,5 @@
 - R940 已证明 [正腰奇共振](results/R940-a-compact-odd-resonance-between-an-elliptic-waist-and-a-regular-pole.md) D<2.001、管>.250，双隙，唯一奇二频，离腰两轴线性差>2.414|e|。续上下换侧精确非线性。
 
 - R940 已证明 [交替高正腰真球](results/R940-an-alternating-height-sphere-with-an-elliptic-equator-and-two-saddle-belts.md) 双负带、奇混合规范、同g整移、D<2.001，管>.250，材>2.413|e|，恒像。续极控与变像。
+
+- R940 已证明 [整带光程能量](results/R940-a-dirichlet-energy-for-the-change-of-optical-phase-on-a-full-negative-belt.md) 只用一阶谐波，短带Dirichlet正项。交替正腰β₂<−65；规范换行后外部强迫收敛。续极控和真动。
