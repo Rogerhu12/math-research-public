@@ -248,3 +248,5 @@
 - 2026-12-13 15:09:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[外加密静母](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 143232点.155108D时峰.75504 ppm，焦半径.100359D，未证域内且角移恒像。续非平腰和再扩幅。
 
 - 2026-12-13 15:09:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[八个实弦中点](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 十七姿八层各隙定轴中值，14-16约100 ppm，首隙588 ppm焦1.126。续首隙实位。 联立共靶Krylov的均方根下降、峰反升至48.25 ppm。
+
+- 2026-12-13 15:12:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [同一常负K双整圈](results/R940-one-hyperbolic-metric-through-both-complete-crossing-geodesics-and-all-four-moving-walls.md) 连通域穿整赤道、两终帽、两内±1与中横闭环，面积>32.8。二正交交点、主率窗、独立双臂、全价、真宏管三积同在。每个直角双边域总K=π，续四盘。
