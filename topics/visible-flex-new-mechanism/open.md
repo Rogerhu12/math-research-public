@@ -27,6 +27,10 @@
 
 ## C exact jet extension
 
+[移站负带真跨零翻弯的三成二厚板](results/R940-sliding-saddle-joints-pass-through-zero-turn-and-bend-a-thick-plate-by-more-than-thirty-two-percent.md)。调双坡 $\sup|B′|<1.59$，多件刚接，整宽 $2.4$ 的端转角 $\pi/100\to-\pi$，同 $g$ 真正跨零，活动负区占弯面任近全部。初径 $<9.96$，管 $\ge1$，材幅 $>.321D$、像幅 $>.167D$。 尚待两侧封环。
+
+[平直整板经移站真负带驱动另一刚螺面](results/R940-a-sliding-straight-line-drives-a-rigid-helicoid-from-a-fixed-flat-plate-through-an-exact-saddle-strip.md)。$b=\epsilon t^\ell e^{-f(t)}$，调一积分，奇级数真收敛。初端逐标全平，末口正宽按平移乘反螺旋刚动。固定窗口保全时管 $>.1D$、非零转角与材幅不随 $\epsilon$ 消失。 仍有侧边，D 接双桥，C 试跨零全宽串接。
+
 [两圆口倾转须付整环正曲率](results/R940-the-positive-curvature-required-to-tilt-two-flat-circular-mouths-across-an-arbitrary-middle-region.md)。端负领到测地腰，$-K$ 单增，余中段任意。$H_i=(-K)_{腰}\int R ds\le2$ 且两口成直角时 $\int K_+dA/(2\pi)\ge(1-1/\sqrt2)/(\sqrt5+1/\sqrt2)$。任意提前切位亦有球帽重叠式。 非旋转刚端接合须另付腰的非圆面积差，余式可按实际法域校核。
 
 [双平圆口的整负环必共轴旋转](results/R940-two-round-flat-tangent-mouths-force-a-saddle-annulus-to-be-coaxial-by-rearranging-its-normal-area.md)。径齐、$C^2$、两口向内，$-K$ 一端单增或容定量振荡。法图单叶，纬投影面积亏损与法球帽矩亏损按 $-K/2$ 反向传播，迫全零。单口梯度度 $1+d$，角变率另给两口轴夹角上界。 与 D 的局部同号门配合，改接时须换收口或插变号层。
@@ -39,25 +43,7 @@
 
 [反号横率单元的顶端检验](results/R940-tests-on-the-two-transverse-edges-of-the-moving-straight-station-fan.md)。内直站移动则固定斜截边也不可能刚配，等高口无整边支撑。保直站至首个正口须同一类全时 $l(H-1)≥2rχ$。中心配准时幂 $p$ 双侧需 $Y^p>.7$ 才能三成。 改为提前放开内站，或过渡曲率变号。
 
-[固定直线两端二喷内的反号横率单元](results/R940-a-transverse-rate-that-changes-sign-gives-exact-saddle-cells-with-moving-interior-straight-lines-and-fixed-outer-jets.md)。$K=-y^2$，任意正分割重配，全时中线逐点固定，外两直边各帧与二喷固定、内部真等距且变像。无零横率 Neumann 转接由作用量排，反号以特征收缩贴实片。 两条纵边仍自由。
-
-[四个全宽真负弯形成厚闭球的完整同度量环带](results/R940-four-full-width-saddle-bends-close-the-equator-of-a-thick-moving-sphere-with-an-exact-annular-metric.md)。全时真闭 $D<9.98$、管 $≥1$、材幅 $>.305D$、像幅 $>.019D$。共靶整圈 $20.4$ 宽 $3.8$、面积 $>77.52$，四直板和四负带。两个补盘是几何封面，缺其共靶。 端幅差以换长短轴与最小宽度同时见证。
-
-[两直切整板间任意全宽的同度量真负弯](results/R940-a-full-width-saddle-bend-between-two-straight-flat-edges-with-exact-plate-poses-and-thirty-eight-percent-motion.md)。任正径率平弯，两端共高阶消失，真实板位姿保原值，另有六控。显例 $D<9.96$、含边管 $≥1$、材幅 $>.38D$、像幅 $>.19D$，尚有边界。 余外侧需闭。
-
-[严格凸整平切口的外负肩对任何度量都不可能](results/R940-a-strictly-convex-flat-tangent-loop-cannot-have-an-exterior-saddle-collar-for-any-metric.md)。图梯度塌口到零，反向有限覆盖的逆 Legendre 势吹起后有双向直特征。极梯度有向面积恒等式与反向冲突。不要求角齐或幂退化。 只排完整严格负领。
-
-[严格凸整平切口接任意幂正肩迫两姿一致](results/R940-a-flat-tangent-strictly-convex-loop-determines-the-positive-side-for-any-power-law-metric-at-C2.md)。$C^2$、$K\asymp s^q>0$，含口上两主率均零，任意度量。平均图高的线性化与流函数逐层缩放，凸图只需一阶幂界。 同侧在整个正区一致，整平圆盘进径齐正领迫旋转。
-
-[常正块内镜经圆弧迫整纬展开率为一](results/R940-a-circular-meridian-on-an-open-constant-positive-block-forces-unit-angular-development-even-in-thick-limits.md)。开段即迫 $R'^2+KR^2=1$，两垂直镜经均有圆弧更迫整块为球。固定物质宽、统一正管时仅需度量与圆弧位置一致收敛，故 Jacobi 第 22 块原常率不能整段续成整纬。 未排短缩喷、变率或固定 ppm。
-
-[同一三成正带可同时指定两镜任意有限阶径率喷](results/R940-prescribing-both-mirror-jets-to-any-finite-order-in-an-exact-thirty-three-percent-positive-annulus.md)。中心纬加竖分量 $b$，每阶按奇偶反解，角频修正保 $Q,b$ 各自 $C^1,C^2$ 任小。可全时命中两镜圆弧喷且保原零阶、厚度和两幅，带宽可随阶缩小。 适于重配分段常率的径向端数据，仍缺固定非小纬宽。
-
-[Jacobi 双镜原率的正曲率整纬带](results/R940-an-exact-positive-angular-band-at-thirty-three-percent-with-both-axial-rate-pairs-of-the-common-Jacobi-profile.md)。在原第 22 区间中央同时命中两轴各自二型，以角速率和精确方程得同 $g$ 运动，$D<2.97$、含边管 $≥.303$、材幅 $>.33D$ 且像变。只给正宽，未到两极。 中央平面卵形首末长短轴交换，原各段径向位置和延续要重配。
-
-[一张 C² 厚球的全阶二频实幅喷](results/R940-one-thick-second-mode-sphere-through-all-orders-by-a-polar-transfer-of-minus-sixteen-thirty-thirds.md)。极各向异性传输因子 $-16/33$，同一 $g$ 全阶、$D<2.13$、管 $>.218$、腰 $C>.73$。Borel 实族两端材幅 $≥2a/3-O(a^3)$，中间像幅 $≥a/3-o(a)$；误差对幅平坦，仍无固定幅收敛。 起始正腰，极区先升 $Q$ 再交替降到 $Q/8$ 和复升，后加目标负层。
-
-[一张 C² 厚球的全阶实幅喷](results/R940-one-C2-thick-rotation-sphere-with-a-real-third-waist-mode-integrable-to-every-formal-order.md)。基频三，平极积负层；同一 $g$、全部阶，$D<2.56$、管 $>.34$，Borel 实曲线材幅 $≥a/4-O(a^3)$、像幅 $≥a/8-o(a)$。误差对幅平坦，无固定幅收敛。 $Q$ 逐层乘 1.01，低级相对法场衰减，最高模另作次数重标。下一步研究可控实幅。
+[负带平直口、正腰与厚球全阶喷](notes/2026-12-13-1937-flat-entries-and-positive-annular-interfaces.md)。
 
 [固定幅高阶喷、整圈刚性和单负带角向筛](notes/2026-12-13-1816-fixed-angle-frequency-tests-and-closed-amplitude-jets.md)。
 

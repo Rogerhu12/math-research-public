@@ -36,15 +36,15 @@
 
 ## C exact jet extension
 
-当前转平口负环与正区的异型接头。
+当前做跨零弯接合的横向闭合。
+
+[移站负带真跨零翻弯的三成二厚板](results/R940-sliding-saddle-joints-pass-through-zero-turn-and-bend-a-thick-plate-by-more-than-thirty-two-percent.md)。调双坡 $\sup|B′|<1.59$，多件刚接，整宽 $2.4$ 的端转角 $\pi/100\to-\pi$，同 $g$ 真正跨零，活动负区占弯面任近全部。初径 $<9.96$，管 $\ge1$，材幅 $>.321D$、像幅 $>.167D$。
+
+[平直整板经移站真负带驱动另一刚螺面](results/R940-a-sliding-straight-line-drives-a-rigid-helicoid-from-a-fixed-flat-plate-through-an-exact-saddle-strip.md)。$b=\epsilon t^\ell e^{-f(t)}$，调一积分，奇级数真收敛。初端逐标全平，末口正宽按平移乘反螺旋刚动。固定窗口保全时管 $>.1D$、非零转角与材幅不随 $\epsilon$ 消失。
 
 [两圆口倾转须付整环正曲率](results/R940-the-positive-curvature-required-to-tilt-two-flat-circular-mouths-across-an-arbitrary-middle-region.md)。端负领到测地腰，$-K$ 单增，余中段任意。$H_i=(-K)_{腰}\int R ds\le2$ 且两口成直角时 $\int K_+dA/(2\pi)\ge(1-1/\sqrt2)/(\sqrt5+1/\sqrt2)$。任意提前切位亦有球帽重叠式。
 
 [双平圆口的整负环必共轴旋转](results/R940-two-round-flat-tangent-mouths-force-a-saddle-annulus-to-be-coaxial-by-rearranging-its-normal-area.md)。径齐、$C^2$、两口向内，$-K$ 一端单增或容定量振荡。法图单叶，纬投影面积亏损与法球帽矩亏损按 $-K/2$ 反向传播，迫全零。单口梯度度 $1+d$，角变率另给两口轴夹角上界。
-
-[一个移动角形不能驱动非旋转双极球](results/R940-a-moving-angular-profile-of-meridian-curvature-cannot-generate-a-nonrotational-killing-sphere.md)。径率去平均角形固定则 $C^2$ 全球必旋转，频谱任意。正极及有限幂零处允许任意移相，光滑归一形紧则非旋转必须逼近单一 $j\ge2$ 波。角导插值排平纬初发。
-
-[负带绕数限制缩径转正，含全平零](results/R940-the-winding-of-a-saddle-belt-controls-which-positive-caps-can-close-it-even-at-flat-points.md)。任 $C^2$ Fermi 领，$d=\deg(n+im)>0$ 若简单转正，必某点 $n=m=0,\ R_s k^2\ge R K_s>0$。负区各外口绕数和 $2\chi$，故圆口 $2j$ 个反号楔经整负环必须用扩径口。
 
 ## D cap　Bour 环面的共同度量
 
