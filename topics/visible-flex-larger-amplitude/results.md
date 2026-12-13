@@ -35,3 +35,5 @@
 - [R3249](results/R3249-remaining-interfaces-for-the-twenty-six-prescribed-positions.md) R2698 二十六姿接入 R3362 的新外运动，整球整时度量误差 <2.315 ppb，保 R3241 达标弧。已算全部接缝降额，待外段厚度。
 
 - [R3292](results/R3292-recovering-the-marked-mesh-after-an-inverse-label-change.md) 原球 R3288 新末段以逆标号重建六帧，每帧 1,528,228 字节，切向残差实测低于 $8.1\cdot10^{-16}$，给出由残差到物点位置的严格估计。
+
+- [R3284](results/R3284-new-physical-midpoints-with-a-common-spectral-threshold.md) 原球第 174、178 段各插入一个实物中点，保留旧 393 个时间。395 钟整时两网控制值降至 .854205 和 .886189 ppb 以下，空间网间仍待证。
