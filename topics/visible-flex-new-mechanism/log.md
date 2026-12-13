@@ -144,3 +144,5 @@
 - 2026-12-13 07:13:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 [高U再插固定整横环](results/R940-a-rigid-transverse-annulus-and-a-plane-of-independent-end-translations-on-the-tall-U.md) 左右帽相对中央环精确平移，右端(1.6125t,0,−1.6125t)，另开二维平移小窗。D₀<5.20、管>.53、双幅≥1.6125和>.11，余四镜盘只补一块。
 
 - 2026-12-13 07:14:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [D 高U球两整真帽接成整环](results/R940-two-isometric-corridors-join-both-complete-caps-of-a-tall-closed-moving-U-through-one-negative-and-one-flat-side.md) D₀<5.20、全管>.53、双幅>1.61/.10，逐材面积、极距、体积、总均曲同守，整帽与负、平双廊精确；余两盘互镜。 [高U整圈正宽环全弦](results/R940-all-two-time-chord-tests-pass-on-an-open-annulus-around-the-entire-tall-U-profile-including-both-poles.md) 含双极的正宽环对任源相真闭最短距支配任他相端弦，过高肩者余>.10。
+
+- 2026-12-13 07:16:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 [高U实宽双壁](results/R940-macroscopic-exact-walls-up-to-the-roof-of-the-U-by-uniform-hyperbolic-scaling.md) A=.62、H=.96，内负外平精确宽可达1.80，双帽加整横带精确，D₀<5.18、管>.53、材≥1.6125、像>.12。余单个上盖四分盘。
