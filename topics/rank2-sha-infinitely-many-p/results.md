@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2898（Exact Mordell–Weil and usual Selmer stability over all allowed pro-p layers of the common quadratic companion）**。沿共同二次域保留的研究区间，所有允许分歧的有限 Galois $p$ 层上伴扭通常 Selmer 为零，原曲线在二次基变换前后整点群逐点相等、各层通常群下降。可同取非交换驯层及伴随 Mazur–Tate 单位。[完整证明](results/R2898-exact-mordell-weil-and-usual-selmer-stability-over-all-allowed-pro-p-layers-of-the-common-quadratic-companion.md)。
+
 - **R2897（The nonscalar curvature at inert study primes and a uniformly bounded residual defect at arbitrary angular depth）**。惰性处单轴算子的 $p$ 次幂减自身为显式中心元 $Z$。若两水平比不在素域且 $\bar\ell(p)\ne0$，则任意深度的剩余核维数至多 $p-1$，并无损恢复低一层整个剩余投影。一般核维数由 $Z$ 在 $X^p$ 的精确阶给出，所需条件有正密度。[完整证明](results/R2897-the-nonscalar-curvature-at-inert-study-primes-and-a-uniformly-bounded-residual-defect-at-arbitrary-angular-depth.md)。
 
 - **R2896（An integral retraction of the original Poincaré biextension on a fixed diagonal Shimura quotient）**。换位曲线的固定同余盖上，将两份来源以同一个覆叠变换平移再张量，原 Poincaré 双扩张降至对角商并在极化对偶上由固定正倍数整收回。[完整证明](results/R2896-an-integral-retraction-of-the-original-poincare-biextension-on-a-fixed-diagonal-shimura-quotient.md)。
