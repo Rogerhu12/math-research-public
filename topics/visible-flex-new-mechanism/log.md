@@ -552,3 +552,5 @@
 - 2026-12-13 14:08 UTC. A closed rank-one relative rotation cannot change the marked isometric embedding. Almost every nontrivial level loop has one relative rigid motion, and differentiation on countably many transverse parameter graphs puts the whole space loop in an affine line. This covers C1,1 limits at any genus. [Proof](results/R940-rank-one-relative-shape-change-on-a-closed-C11-surface-forces-a-single-rigid-motion.md).
 
 - 2026-12-13 14:10:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 [第五极观测](results/R940-a-fifth-polar-observation-from-a-quadratic-regular-jet.md) 中心零且二喷非零的正则应力在δ+2阶为Θ(μ^m m^−δ)，偶均值因子a(a+1)μ²(1−μ²)²。续五行。
+
+- 2026-12-13 14:12:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 [五行相位迭代](results/R940-five-moving-phase-rows-with-one-additional-quadratic-polar-jet.md) 第五行权173P/24，高出P/24吸收时变二喷，三偶均值和高频同控。续两环真变像。
