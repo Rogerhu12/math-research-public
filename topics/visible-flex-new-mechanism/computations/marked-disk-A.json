@@ -1,40 +1,42 @@
 {
- "title": "接入两整肩环和四根外凹动臂的共同距离",
+ "title": "同度量r维实位刚类数的锋利上界及厚球面全取等",
  "edits": [
   {
+   "path": "results/R940-sharp-count-of-rigid-classes-at-fixed-position-rank-even-with-the-required-reach.md",
+   "text": "# Sharp count of rigid classes at fixed position rank even with the required reach\n\n**Proved.** In a real $r$-dimensional linear space of $C^{1,1}$ vector positions on a connected closed surface, the number of classes inducing one positive Lipschitz metric, with the material points fixed, is at most\n$$\n\\begin{array}{ll}\n 2^{r}   & \\text{for proper Euclidean motions},\\\\\n 2^{r-1} & \\text{for all Euclidean motions}\n\\end{array}\n\\qquad(r\\ge1).\n$$\nBoth are sharp for every $r$, even among smooth embedded spheres with diameter exactly 2 and reach at least .21. The upper bound allows arbitrary immersions. One application is a finite number of separated marked observations sufficient to require a further independent position field. In particular, a list of 17 distinct proper rigid classes of exactly isometric closed maps must have rank at least five in any independently registered proper placements. The examples show why this kind of count by itself says little about whether the intervening times can be supplied.\n\n## Count\n\nUse the polynomial system in the [finite position space theorem](./R940-a-finite-dimensional-position-space-contains-only-finitely-many-rigid-classes-at-one-metric.md). The proof of that theorem in fact proves **finiteness of the image of the second form on the entire complex solution set**. To see this directly, assume that complex image is infinite and start with an infinite-image polynomial coordinate there. The countable-field argument needs only infinitely many attained values. It gives unbounded complex solutions for that coordinate. The pointwise and global frame arguments use only the complex bilinear metric identities and compactness of the real domain. They give the same contradiction. Over a nonorientable domain apply the argument on the orientation cover.\n\nThe complex system consists of quadratics in $r$ variables with fixed constant terms. Every irreducible component has constant second form since its polynomial image is finite. The number of components is at most $2^r$, regardless of the number of equations. Here is the degree argument. Start with affine $r$-space and intersect in turn with each equation. An irreducible piece $Z$ already contained in the new zero set stays unchanged. Otherwise replace it by the irreducible components of its intersection, omitting the empty intersection. Each has dimension at most $\\dim Z-1$ and the sum of their degrees is at most $2\\deg Z$ by the affine Bézout inequality. Thus the sum of $2^{\\dim Z}\\deg Z$ over the list never increases, starting at $2^r$. Keeping repeated pieces in the list can only increase the final count compared with decomposing the union.\n\nFor the degree convention and inequality, see J. Heintz, *Definability and fast quantifier elimination in algebraically closed fields*, 1983, Theorem 1, and T. Krick, L. M. Pardo and M. Sombra, [*Sharp estimates for the arithmetic Nullstellensatz*](https://mate.dm.uba.ar/~krick/KrPaSo01.pdf#page=13), 2001, §1.2.1. The sum over components of every dimension is essential here.\n\nReal positions with the same second form are equivalent under proper motions by the frame equation. The involution $X\\mapsto-X$ preserves the space and changes the sign of the second form. It has no fixed proper rigid class. Indeed the second form cannot vanish identically since that would make the position weakly harmonic and hence constant. The two classes in each pair give one class upon allowing reflections. This proves both counts.\n\n## Attainment at positive thickness\n\nBegin with the unit sphere. In the top graph $z=\\sqrt{1-\\rho^2}$ over the horizontal plane, $\\rho^2=x^2+y^2$, modify the part $\\rho<b=.12$ as follows. Put $a=.04$ and take a smooth nondecreasing $\\chi$ which is zero through $a$ and one from $b$ on, with $0\\le\\chi'\\le25$. For instance convolve the continuous ramp going linearly from 0 to 1 on $[.05,.11]$ with a nonnegative smooth even kernel of mass one supported in $[-.005,.005]$. Take the height\n$$\n            h(\\rho)=\\sqrt{1-b^2}\n              +\\int_\\rho^b \\chi(t)t(1-t^2)^{-1/2}\\,dt .\n$$\nThis is constant on the inner disk and coincides with the sphere near $b$. The absolute radial and circumferential Hessian eigenvalues throughout the changed part are bounded by\n$$\n        (1-b^2)^{-3/2}+25 b (1-b^2)^{-1/2}<4.1.\n$$\nSelect $r-1$ disjoint small disks in $\\rho<a/2$ with disjoint closures there. In each take a nonzero smooth scalar bump $f_i$ of compact support with Hessian norm below 1 and sup norm below $.0001$. The positions are the modified sphere $X$ plus the signed vertical bumps,\n$$\n              X+\\sum_{i=1}^{r-1}\\epsilon_i f_i e_3,\\qquad \\epsilon_i=\\pm1,\n$$\ntogether with their negatives. All maps use the original horizontal graph coordinates in the changed zone. The bumps vanish elsewhere. The $r$ displayed generating fields are independent by their supports and their values off the inner disk. In the bump disks the base graph is constant in height, so the only change of metric there is $df_i\\otimes df_i$, independent of sign. All maps are smooth embeddings. The original spherical height exceeds the constant height on the bump region by at least $\\int_{.02}^{.04}t\\,dt=.0006$. Thus the new maps remain inside the unit ball with an unchanged equator as a set.\n\nFor the reach, consider a chord with length less than .42. If neither endpoint is in the changed top patch, use the unit sphere inequality. Otherwise, first take the unnegated maps. Both endpoints are on the top graph with $\\rho<.54$, since the one in the patch has height above .99. The graph Hessian on that disk has norm below 4.1, by the displayed estimate, disjoint bump supports on the planar part, and the bound $(1-.54^2)^{-3/2}$ on the unmodified part. Taylor's formula therefore bounds the absolute normal projection of the chord by $4.1/2$ times its squared length. For lengths at least .42 the trivial bound by length suffices for the same rolling test of radius .21. Negation preserves the two inequalities. The two-sided chord test gives reach at least .21 by the nearest-foot squared-distance comparison.\n\nFinally, any motion identifying two of the unnegated maps must fix the unchanged open spherical patch pointwise and is therefore the identity. For comparison with a negated map the transformation is necessarily central inversion. The signs on the disjoint bumps now distinguish all the claimed classes. These are isolated choices in this position space. They supply neither a path through the signs nor a positive uniform lower bound on the separation of the classes as $r$ grows.",
+   "op": "create",
+   "old": null
+  },
+  {
    "path": "results.md",
-   "text": "- 已证明 [D 固定内壁、两整肩环与四根外凹斜顶动臂](results/R940-a-rigid-inner-wall-two-fixed-shoulders-and-four-full-bending-arms-with-common-distances-through-a-large-torus-opening.md) 联合实管1.001、初径<9.966、标>3.014；内区与任同轴两臂全时共距离，短弦余外腰对动臂，续补八盘。",
+   "text": "- R940 已证明 [秩r刚类数锋利界](results/R940-sharp-count-of-rigid-classes-at-fixed-position-rank-even-with-the-required-reach.md) 保向≤2^r，容反≤2^(r−1)，任r厚径比.105光滑球可全取等。续不同输入整族的定量分秩。",
    "op": "append",
    "old": null
   },
   {
    "path": "HANDOFF.md",
-   "text": "[D 固定内壁、两整肩环与四根外凹斜顶动臂](results/R940-a-rigid-inner-wall-two-fixed-shoulders-and-four-full-bending-arms-with-common-distances-through-a-large-torus-opening.md) 联合实管1.001、初径<9.966、标>3.014；内区与任同轴两臂全时共距离，短弦余外腰对动臂，续补八盘。",
+   "text": "[秩r刚类数锋利界](results/R940-sharp-count-of-rigid-classes-at-fixed-position-rank-even-with-the-required-reach.md) 保向≤2^r，容反≤2^(r−1)，任r厚径比.105光滑球可全取等。续不同输入整族的定量分秩。",
    "op": "replace",
-   "old": "[六开圆柱任双墙高的固定边界距离](results/R940-the-two-material-distance-tests-on-the-six-torus-cylinders-rule-out-every-choice-of-the-two-wall-heights.md) 保两腰、矩形转角与原径任意八盘补面，外近标和内邻经端切向距离迫共同误差>.002。正改物理线型。"
+   "old": "[有限维实位仅有限刚类](results/R940-a-finite-dimensional-position-space-contains-only-finitely-many-rigid-classes-at-one-metric.md) 任闭面、同g、C¹,¹，即使逐姿去刚、换空间基、时无共同模，有厚有幅精化必有效时间秩→∞。固定64段三次最多193场，必须加真时自由度。"
   },
   {
    "path": "open.md",
-   "text": "[六开圆柱任双墙高的固定边界距离](results/R940-the-two-material-distance-tests-on-the-six-torus-cylinders-rule-out-every-choice-of-the-two-wall-heights.md) 保两腰、矩形转角与原径任意八盘补面，外近标和内邻经端切向距离迫共同误差>.002。正改物理线型。 [D 固定内壁、两整肩环与四根外凹斜顶动臂](results/R940-a-rigid-inner-wall-two-fixed-shoulders-and-four-full-bending-arms-with-common-distances-through-a-large-torus-opening.md) 联合实管1.001、初径<9.966、标>3.014；内区与任同轴两臂全时共距离，短弦余外腰对动臂，续补八盘。",
+   "text": "正宽回接要同时检查内带谱和外带焦。 [秩r刚类数锋利界](results/R940-sharp-count-of-rigid-classes-at-fixed-position-rank-even-with-the-required-reach.md) 保向≤2^r，容反≤2^(r−1)，任r厚径比.105光滑球可全取等。续不同输入整族的定量分秩。",
    "op": "replace",
-   "old": "[六开圆柱任双墙高的固定边界距离](results/R940-the-two-material-distance-tests-on-the-six-torus-cylinders-rule-out-every-choice-of-the-two-wall-heights.md) 保两腰、矩形转角与原径任意八盘补面，外近标和内邻经端切向距离迫共同误差>.002。正改物理线型。"
+   "old": "正宽回接要同时检查内带谱和外带焦。"
   },
   {
    "path": "log.md",
-   "text": "- 2026-12-13 03:06:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [D 固定内壁、两整肩环与四根外凹斜顶动臂](results/R940-a-rigid-inner-wall-two-fixed-shoulders-and-four-full-bending-arms-with-common-distances-through-a-large-torus-opening.md) 联合实管1.001、初径<9.966、标>3.014；内区与任同轴两臂全时共距离，短弦余外腰对动臂，续补八盘。",
+   "text": "- 2026-12-13 03:08:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 [秩r刚类数锋利界](results/R940-sharp-count-of-rigid-classes-at-fixed-position-rank-even-with-the-required-reach.md) 保向≤2^r，容反≤2^(r−1)，任r厚径比.105光滑球可全取等。续不同输入整族的定量分秩。 ",
    "op": "append",
    "old": null
   }
  ],
  "predecessors": [
-  "5ebb02616c6d5da8c1a1ee5840f302c5b73087d7",
-  "ffd016077b8e7234d8d787a0df9a90173e190437",
-  "098912c8a051fcd774902ab86f396b98820f6e9a",
-  "fc9be003257e0d991ba8e42b90e5a0e2f3b01e2b",
-  "b39ffe4c6f3b7b3752bebc2dc1b367f9be732c63",
-  "d812e205371adb0dbda2dd007b7ea55e3f1185c4",
-  "4e5ba430c67e37fb95b4c6ec34aa9946a6abc131",
-  "8df2e070f137e88a2c31e958aa9aff274d932a18",
-  "ab11971668b6dc55a719b8ca91e64d8a4944e51c"
+  "ca19bb36e20950bd59cbf6b05810c8de5846a1d4",
+  "44780ad55c4ccc1c35fe4b37c7f5aac68e3e8f0f",
+  "d94f8c16c206ab82b6e5c7926a6411c7146b50dd",
+  "fc9eb3eb1a8bc12959c77e4ad92e80a94da424d3",
+  "63bd87c0334e7ad979be35c1122a754ffca265d7"
  ]
 }
