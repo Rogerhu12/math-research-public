@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3160（The first surviving primitive pole gives the exact inert denominator slope of the physical rotation inverse）**。在剩余生成的惯性处，真一阶旋转逆在通常主部有限时分母斜率恰 $p/(p^2-1)$。无限时由第一个未消本原极点决定。[完整证明](results/R3160-the-first-surviving-primitive-pole-gives-the-exact-inert-denominator-slope-of-the-physical-rotation-inverse.md)。
+
 - **R3159（An isogeny of exact degree and a symmetric integral duality on the rank-zero models of the original primary）**。给出核为原 $A[p^m]$、次数恰 $p^{2m}$ 的有理自同源及整对称自对偶。所得奇主部完美交替配对使指定循环作用自伴，初等因子成对。[完整证明](results/R3159-an-isogeny-of-exact-degree-and-a-symmetric-integral-duality-on-the-rank-zero-models-of-the-original-primary.md)。
 
 - **R3158（Haar distribution of every wild coefficient of the direct point orbits at inert primes and the exact law of their local defects）**。对已饱和的 $m\ge(1/2-o(1))|U|$ 个直接点角色，有标记惰 Frobenius 给出独立的 $(\mathbf Z/p^a)[[t]]$ Haar 向量。模 $p$ 缺陷有精确几何尾分布，至少一行从首层起全满的相对密度为 $1-p^{-m}$。尚未指定原角色。[完整证明](results/R3158-haar-distribution-of-every-wild-coefficient-of-the-direct-point-orbits-at-inert-primes-and-the-exact-law-of-their-local-defects.md)。

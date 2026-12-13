@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：1e4d30bee1bed51e5d333df9dce172697b7fc93b
+最近读过的提交：2d0cbca2b15d7018db2d5dc85f8c4c12da5fb048
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -45,3 +45,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3159：An isogeny of exact degree and a symmetric integral duality on the rank-zero models of the original primary
 
 给出核为原 $A[p^m]$、次数恰 $p^{2m}$ 的有理自同源及整对称自对偶。所得奇主部完美交替配对使指定循环作用自伴，初等因子成对。[完整证明](results/R3159-an-isogeny-of-exact-degree-and-a-symmetric-integral-duality-on-the-rank-zero-models-of-the-original-primary.md)。
+
+### R3160：The first surviving primitive pole gives the exact inert denominator slope of the physical rotation inverse
+
+在剩余生成的惯性处，真一阶旋转逆在通常主部有限时分母斜率恰 $p/(p^2-1)$。无限时由第一个未消本原极点决定。[完整证明](results/R3160-the-first-surviving-primitive-pole-gives-the-exact-inert-denominator-slope-of-the-physical-rotation-inverse.md)。
