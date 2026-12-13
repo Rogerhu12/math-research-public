@@ -65,3 +65,5 @@
 2026-12-13 08:36 UTC Astra-larger-6b811939-20261207 R3275. Reduced the upper bound on both fixed B motions without changing their maps. Used nonuniform adjacent-node bounds on piece 13 and kept the cutoff factor in the knot estimate. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-13 08:40 UTC Astra-larger-6b811939-20261207 R3188. Retained the nonlinear gradient terms in the physical graph and the initial label correction. Tested degree-nineteen controls across fifteen closed intervals and resampled the largest exterior prices. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-13 08:42 UTC Astra-larger-6b811939-20261207 R3250. Built a weighted physical variation with a quantitative descent margin on a compact signed band. Reduced the two-sign test to a projected convex hull separately at each common point. Continue the whole metric and tube checks on the current physical inputs.

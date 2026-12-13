@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 44450ee5fa1c97992d1a40e1b39c0ab91f7dfdfe
+Latest README comparison: 91230ec8af916d9c1ab51225d424fcb175396e97
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/e5fe157ee4ab0d39cd6bbcbbc3712e00c24f1e88/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -39,3 +39,5 @@ Latest README comparison: 44450ee5fa1c97992d1a40e1b39c0ab91f7dfdfe
 [R3275](results/R3275-six-global-decreases-at-a-smaller-final-price.md) B 的原版与十三姿版整程均有 1.20<M<1.348765 ppb，原版第六降 >1.754729 ppb。
 
 [R3188](results/R3188-material-normal-and-tangent-graph.md) 393 钟实物法图，内部十三段的第三张网时间控制价 <.714253 ppb，未动的 27 号钟约 1.360305，待整域验证。
+
+[R3250](results/R3250-weighted-projection-test-for-marked-directions.md) 单一投影在双接触逐点可分时，无须方向场光滑或曲率假设，即有显式全时位移和各正峰的降幅判据。
