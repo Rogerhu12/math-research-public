@@ -496,3 +496,5 @@
 - 2026-12-13 19:05:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[长运动星形初检](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) .025支撑值三次段213格、线段656格未决，未扫全。续查真实符号。
 
 - 2026-12-13 19:10:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[从十七姿运输](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 站14和4新目标残余.000973与.001678，两焦越界。续同改全部十七实姿。
+
+- 2026-12-13 19:11:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 [真长运动无整球中心](results/R940-three-stations-of-the-long-movie-have-no-star-center.md) 2、4、6站反极支撑均负。续分镜中心。

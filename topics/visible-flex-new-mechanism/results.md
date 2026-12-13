@@ -286,3 +286,5 @@
 - [同一厚闭球上的第二个完整大幅动平柱](results/R940-a-second-complete-moving-flat-cylinder-on-the-same-thick-sphere-as-the-positive-macroscopic-belt.md)。保原正曲共g腰与两固定平极，再保高 .13、周长 2πR+.033 的整平柱全时同一确切产品度量；平柱自身材差>.315D₀，正腰>.326D₀，同刻去标距正。初径<3.01，全时管>.303。两条动环和固定极盘之间的自由补料尚须配同一靶。
 
 - R940 已证明 [分支消去端点项](results/R940-branching-or-linear-opening-at-the-end-of-a-saturated-segment.md) C¹,¹极姿两端固定变分。上号非负Kg领或下号Kg≤−r²/R²领迫饱和出口唯一且伸长差线性开。续排应力。
+
+- R940 已证明 [真长运动无整球中心](results/R940-three-stations-of-the-long-movie-have-no-star-center.md) 2、4、6站反极支撑均负。续分镜中心。
