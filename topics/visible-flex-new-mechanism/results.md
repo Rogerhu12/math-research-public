@@ -381,3 +381,5 @@
 - [单个反射刚帽已把三叉载体的真闭合初径推出预算](results/R940-even-one-rigid-cap-on-the-three-mouth-saddle-junction-forces-an-oversized-closed-initial-diameter.md)。向内盘的模二指标延至载体每脚两侧的完整开切球；由球内定向射线强迫真初帽脚。原三叉留一刚帽即 D₀/r>10.0406，两帽>11.7726，容许其余件非刚。任二向内刚帽的闭平盘严格避开彼此的口平面；另有平衡口法的双幅下界。
 
 - R940 已证明 [保厚固定八阶实变幅](results/R940-a-fixed-thick-sphere-with-a-genuine-change-of-amplitude-through-degree-eight.md) 三个非线性行同时为零，D<4.54、管>.56、C在5.65与5.66间，实闭球定靶误O(e⁹)。续九阶及实幅。
+
+- 已证明 [复Codazzi核传播](results/R940-a-complex-kernel-and-a-bounded-constant-mean-curvature-surface-for-the-spherical-pencil.md) 圆铅笔变化支U必A=0，K<0，dW=dX∘JQ，Z=N±W为两率0..1和1的真CMC，边dZ=dN=0。续延拓。

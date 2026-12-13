@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：0a6754e3d7e36068591de01a07522c0fda30ea99。
+最近已读公开根与本题 README 的提交：3da5c04aac1050540fac5762faedfdd4799c5c1f。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -52,4 +52,4 @@
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
-[双弯全长正K](results/R940-a-smooth-elliptic-and-hyperbolic-material-prescription-along-every-changing-turn.md) 两臂内外整弯同g正区>53.65，连通同g>76.96，内壁1.65外.70，双宏管三积分旧M−O均保。余四盘。
+[复Codazzi核传播](results/R940-a-complex-kernel-and-a-bounded-constant-mean-curvature-surface-for-the-spherical-pencil.md) 圆铅笔变化支U必A=0，K<0，dW=dX∘JQ，Z=N±W为两率0..1和1的真CMC，边dZ=dN=0。续延拓。
