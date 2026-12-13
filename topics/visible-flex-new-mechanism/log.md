@@ -430,3 +430,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-13 06:09:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整带有限点实控](results/R940-an-exact-belt-control-of-finitely-many-exit-positions-and-frames-with-unchanged-end-metrics.md) 固入口和双端度量，带内单一调节使互异材角任给时刻各点的位置与标架六分量同时开调，半径≥cε³。续同角异时与整缝。
 
 - 2026-12-13 06:10:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [D 五面真物跨盘门](results/R940-a-cross-disk-test-forces-seventeen-percent-strain-or-eight-missing-balls-at-the-outer-shoulder.md) 保腰与x臂两标误差>.17；换八盘须在每象限的17探足中空出至少一足的.18闭球。续改物。
+
+- 2026-12-13 06:12:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 [平领同角多时六量实控](results/R940-one-conformal-control-steers-arbitrary-finite-spacetime-frames-through-a-moving-flat-collar.md) 任有限互异角时对，取微相位后一个共形调节由零开调全部位置和标架；连续时线性响应D·∂tw=0。续整缝。
