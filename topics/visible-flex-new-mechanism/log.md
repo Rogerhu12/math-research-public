@@ -428,3 +428,5 @@
 - 2026-12-13 12:37:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 已将整带和负壁的前期问题移入 notes。GitHub 读写短期限流已恢复，五条整带结论已补推；续异类腰和全角细网。
 
 - 2026-12-13 12:38 UTC 全局路线 [单动深盘的六标与完整平环](results/R940-a-single-moving-hairpin-and-a-rigid-upper-disk-force-a-379-unit-marked-displacement-on-a-thick-sphere.md) 四个盘缘标、盘心和顶极迫材差>3.79。完整公共刚顶盖只余一环，原返路亦实证太短。
+
+- 2026-12-13 12:38:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 [鞍腰双列谱移](results/R940-a-second-family-of-Airy-phases-for-a-waist-interchanging-the-two-sides.md) 换侧四分移两类频率可同时降有限维，第二列相移由5/72和同一体积分给出。续非平腰整球。

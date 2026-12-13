@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：c58a0b69fc05bf05d6d0255b902a6e43047bf002。
+最近已读公开根与本题 README 的提交：83afeb0d8f5c18bee36b410012d2c15e5f0a8707。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -22,7 +22,7 @@
 
 [接近半周独立双边](results/R940-independent-opposite-arcs-over-arbitrarily-close-to-half-the-rim-of-a-single-saddle-disk.md) 同一严格负盘全时两向解，成对同投影弧任配二型和六维整姿，合计占周长>1/2−δ。真闭球两盘同g面积>128.95，管>1、D₀<9.95、材>3.04像正。续余环。
 
-[大背景整球四行核检验](results/R940-a-four-row-kernel-test-for-a-large-closed-background.md) 任大负带和正盖，一均值避共振及有限核条件下得四个真解析函数；斜口漏项须按面积元投影。续构造达标底球与检核。 [首隙四短三次](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 8个三分点焦≤.99530，4条曲线内部都越焦，最高1.39459。续11时共修。
+[鞍腰双列谱移](results/R940-a-second-family-of-Airy-phases-for-a-waist-interchanging-the-two-sides.md) 换侧四分移两类频率可同时降有限维，第二列相移由5/72和同一体积分给出。续非平腰整球。 [首隙四短三次](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 8个三分点焦≤.99530，4条曲线内部都越焦，最高1.39459。续11时共修。
 
 ## B global　固定材料度量与闭补
 

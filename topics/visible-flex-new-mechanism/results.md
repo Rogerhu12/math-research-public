@@ -320,3 +320,5 @@
 - R940 已证明 [大背景整球四行核检验](results/R940-a-four-row-kernel-test-for-a-large-closed-background.md) 任大负带和正盖，一均值避共振及有限核条件下得四个真解析函数；斜口漏项须按面积元投影。续构造达标底球与检核。
 
 - R940 已证明 [单动深盘的六标与完整平环](results/R940-a-single-moving-hairpin-and-a-rigid-upper-disk-force-a-379-unit-marked-displacement-on-a-thick-sphere.md) 四个盘缘标、盘心和顶极迫材差>3.79。完整公共刚顶盖只余一环，原返路亦实证太短。
+
+- R940 已证明 [鞍腰双列谱移](results/R940-a-second-family-of-Airy-phases-for-a-waist-interchanging-the-two-sides.md) 换侧四分移两类频率可同时降有限维，第二列相移由5/72和同一体积分给出。续非平腰整球。
