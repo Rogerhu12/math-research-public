@@ -1,0 +1,230 @@
+name: B peak with individual radial degrees and adjacent rational phases
+on:
+  push:
+    branches: [larger-6b811939-physical-1049]
+    paths: ['.github/workflows/larger-6b811939-local-clock-bernstein.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  spherical:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0]
+      max-parallel: 2
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      WORD: '0'
+      SECTION: ${{ matrix.part }}
+      PART: waist
+      ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
+      LAST_READ: 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Partial pull, compare all three rules, and restore exact source
+        shell: bash
+        run: |
+          set -euo pipefail
+          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+          GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf '%s' "x-access-token:$GH_TOKEN" | base64 -w0)"
+          export GIT_CONFIG_VALUE_0
+          git clone --quiet --depth=32 --filter=blob:none --sparse --no-checkout "https://github.com/$GITHUB_REPOSITORY.git" source
+          python - <<'PY'
+          import hashlib,json,os,pathlib,subprocess
+          from base64 import b64decode
+          from urllib.request import Request,urlopen
+          def fetch(oid):
+              req=Request("https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/git/blobs/"+oid,
+                          headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              with urlopen(req,timeout=60) as f: obj=json.load(f)
+              assert 0<obj["size"]<100000,(oid,obj["size"])
+              raw=b64decode(obj["content"])
+              assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==oid
+              return raw
+          rules={"README.md":"6ca87415936647a893e6ea85735f96498077e27f","topics/visible-flex-larger-amplitude/README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          rules["README.md"]="aaab1fabd751117ca136844e2163e6442ee15917"
+          pathlib.Path("rules.json").write_text(json.dumps(rules))
+          pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
+          PY
+          python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
+          import json
+          for path in json.load(open("rules.json")): print("/"+path)
+          PY
+          git -C source checkout --quiet main
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin "$(cat old-read)"
+          cat > read_rules.py <<'PY'
+          import datetime,json,pathlib,subprocess
+          def git(*a): return subprocess.check_output(["git","-C","source",*a],text=True).strip()
+          old=pathlib.Path("old-read").read_text().strip()
+          git("pull","--quiet","--rebase","origin","main")
+          new=git("rev-parse","HEAD")
+          rules=json.load(open("rules.json"))
+          for path,expected in rules.items():
+              actual=git("rev-parse",new+":"+path)
+              diff=git("diff",old,new,"--",path)
+              if diff: print(diff,flush=True)
+              assert actual==git("rev-parse",old+":"+path) and actual.startswith(expected),(path,actual,expected)
+          print("native-read",datetime.datetime.now(datetime.UTC).isoformat(),new,"three-rule-comparison",flush=True)
+          pathlib.Path("old-read").write_text(new+"\n")
+          PY
+          python read_rules.py
+      - name: Verify the archived B prices
+        shell: bash
+        run: |
+          set -eu
+          cat > coupled.py <<'INLINE_PROGRAM'
+          import os,time,hashlib,json,io,zipfile,urllib.request
+          from pathlib import Path
+          from functools import lru_cache
+          @lru_cache(maxsize=24)
+          def get_file(which,sha):
+              for delay in (7,22,65,None):
+                  try:return original_file(which,sha)
+                  except (OSError,TimeoutError):
+                      if delay is None:raise
+                      time.sleep(delay)
+          def original_file(which,sha):
+              req=urllib.request.Request("https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/%d/zip"%which,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"]})
+              class RemoveAuth(urllib.request.HTTPRedirectHandler):
+                  def redirect_request(self,*a,**k):
+                      r=super().redirect_request(*a,**k)
+                      if r:r.remove_header("Authorization")
+                      return r
+              with urllib.request.build_opener(RemoveAuth()).open(req,timeout=120) as resp:data=resp.read()
+              assert hashlib.sha256(data).hexdigest()==sha
+              return zipfile.ZipFile(io.BytesIO(data))
+          
+          certificates=[[16613393495,"af7850327ed5a7f905c0d6bcd5aef1876b0370cc324743440766f4383982d129","3c762fee7364df76f56c7b961da435b78a20509a14a1c6dff4115310fed8933a"],[16613995229,"33812ef2583ab92bc52305ca08e66de9667ee60b013b26694bbadc1ac1a48f00","f5d1d9978272c1e96af97527055dca2a4879e784fc1a9f3178f753144730e743"]]
+          parents={13:(16659691125,'a8a4a87f824b9bda53c44a676b42b89180ecec17ef6b075b950689397929915c','9338b21ca05b8a17d4dbd2490413a2256e0e4df79d3445ac84afefa0b58b7e21')}
+          from flint import arb,ctx
+          ctx.prec=192
+          def q(x):
+              n,d=float(x).as_integer_ratio()
+              return arb(n)/d
+          def getrow(t,name):
+              i,z,s=t
+              x=get_file(i,z).read(name)
+              assert hashlib.sha256(x).hexdigest()==s
+              return json.loads(x)
+          def up(x):
+              y=float(x)*1.000000000001+1.e-13
+              assert q(y)>x
+              return y
+          def maxi(a,b):
+              return a if a>b else b if b>a else max(a.upper(),b.upper())
+          def mini(a,b):return a if a<b else b
+          def outer_bound(t,degree):
+              r=getrow(t,'coupled-report.json')[4]
+              assert r['line'][:3]==[3,0,16]
+              h=[q(y) for y in r['p']]
+              assert len(h)==17
+              lev=8192
+              top=arb(degree)
+              for i in range(lev):
+                  z=arb(str(2*i+1)+' +/- 1')*pi/(2*lev)
+                  c=[v*(j*z).cos() for j,v in enumerate(h)]
+                  s=[v*(j*z).sin() for j,v in enumerate(h)]
+                  d=sum(c)**2+sum(s)**2
+                  if not d>0:return 10000000
+                  x=degree-4*(sum(c)*sum(j*v for j,v in enumerate(c))+sum(s)*sum(j*v for j,v in enumerate(s)))/d
+                  top=maxi(top,x)
+              return up(top.upper())
+          def radial(row):
+              a,b=map(q,row[2:4])
+              C=abs(-1+(a+b)/q(3.2))+arb('1e-13')
+              h=(b-a)/q(3.2)+arb('1e-13')
+              assert h>0
+              dm,ds=22,32
+              for R0 in [9,12,15.5,18,22,27,30,35,40,48,56,64,80,100,130,180,260,400,700,1000,2000,5000]:
+                  R=q(R0)
+                  x=C+h*(R+1/R)/2
+                  y=h*(R-1/R)/2
+                  D=mini(((1+x)**2+y*y).sqrt()+((1-x)**2+y*y).sqrt(),2+h*(R+1/R-2))
+                  if not D>2:continue
+                  s=(D+(D*D-4).sqrt())/2
+                  f=2*arb('.03')*s**120/(1-1/R)
+                  g=6*arb('.03')**2*s**240/(1-1/R)
+                  while dm>5 and f<arb('3e-16')*R**dm:dm-=1
+                  while ds>10 and g<arb('9e-15')*R**ds:ds-=1
+              return max(dm+5,ds,10)
+          def pair(a,b):
+              if a*cosd>b:return a
+              if b*cosd>a:return b
+              return (a*a+((b-a*cosd)/sind)**2).sqrt()
+          def extension(new,ratio):
+              def node(x):
+                  y=q(x)*10**9+arb('1e-9')
+                  f=ratio*y+(1-ratio)*arb('.0023')
+                  return maxi(f,y-arb('.0276'))+arb('.000201')
+              v=list(map(node,new))
+              assert len(v)==961
+              top=arb(0)
+              for a,b in zip(v,v[1:]):top=maxi(top,pair(a,b))
+              return top*K+arb('.000201')
+          pi=arb.pi()
+          eps=arb('1e-6')
+          K=((1+eps/10)/(1-eps/10))**2
+          delta=pi/6+2*eps
+          cosd,sind=delta.cos(),delta.sin()
+          delta0=pi*160/384+2*eps
+          B=outer_bound(certificates[1],160)
+          assert B>160
+          scale=K/(delta0*(1-43/q(B))/2).cos()
+          print('OUTER_RATE',B,up(scale))
+          old=getrow(parents[13],'coupled-report-13.json')
+          extra=getrow((16662367078,'d294540b5abe74a20370fa4c323381a7b022a1db9c0295dab50e37f5c151670b','5b2f0dcac70669e72ec06e1160e43341b9c5ca77f9a7d590dd71d7daa37178db'),'coupled-report-13.json')
+          samples=dict(extra['samples']);assert len(samples)==214
+          assert old['complete']==len(old['rows'])==981
+          res=[]
+          for i,row in enumerate(old['rows']):
+              assert row[0]==i and row[4]<1.91 and row[5]<.01301 and row[6]<4.70
+              L=radial(row)
+              f=1/((L*pi/224).cos()*(294*pi/1728).cos())
+              assert f<arb('1.32')
+              m=q(row[7])*10**9;k=q(row[8])
+              raw=(f*(m+arb('.013'))+arb('.002'))/(1-f*(k+arb('2e-7')))
+              base=raw+arb('.000201')
+              original=arb('1.262')*base+arb('.000201')
+              half=arb('.01655')
+              t=scale*(base+half)+half+arb('.000201')
+              fresh=extension(samples[i],f/arb('1.32')) if i in samples else arb(999)
+              cost=mini(fresh,mini(t,original))
+              res.append([i,L,up(f),up(original),up(t),up(fresh),up(cost)])
+          for label,bunch in [('active',[r for r in res if r[0] in samples]),('retained',[r for r in res if r[0] not in samples])]:
+              print('NEW_MAX',label,len(bunch),sorted(bunch,key=lambda r:-r[-1])[:6])
+          r=Path('coupled-report-13.json')
+          r.write_text(json.dumps(dict(rate=B,costs=res),allow_nan=False)+'\n')
+          print('DIRECTED_TOTAL',max(x[-1] for x in res),hashlib.sha256(r.read_bytes()).hexdigest())
+          INLINE_PROGRAM
+          python -m py_compile coupled.py
+          pip --disable-pip-version-check --quiet install python-flint==0.8.0
+      - name: Bound the same physical peak using smaller polynomial degrees
+        run: |
+          set -eu
+          python -u coupled.py &
+          pid=$!
+          while kill -0 "$pid" 2>/dev/null; do
+            for i in $(seq 1 300); do
+              if ! kill -0 "$pid" 2>/dev/null; then break; fi
+              sleep 8
+            done
+            if kill -0 "$pid" 2>/dev/null; then python read_rules.py; fi
+          done
+          wait "$pid"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cell-price-r3275-${{ matrix.part }}
+          path: |
+            coupled-state.npz
+            coupled-progress.json
+            coupled-report-*.json
+          retention-days: 30
