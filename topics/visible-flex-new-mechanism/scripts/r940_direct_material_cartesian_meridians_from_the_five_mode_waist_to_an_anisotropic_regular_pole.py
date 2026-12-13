@@ -607,12 +607,36 @@ def diagnose(N,A,K):
                 log('SPLINE',n=len(s),j=s[j].item(),clock=flag,order=order,peak=r,focus=max(v[4] for v in vals),worstRms=max(v[1] for v in vals))
     return mult
 
+def polar_rows(N):
+    # Three true additional pole controls. They have identically zero
+    # two-jet on v<=.58, and are quadratic polynomials in local Cartesian
+    # pole coordinates for v>=.91.
+    r=np.polynomial.Polynomial([1.,-1.]);v=1.-N.radial[:,0]
+    L=N.L
+    w=np.polynomial.Polynomial([-.58/.33,1./.33])
+    J=10*w**3-15*w**4+6*w**5
+    out=[]
+    for a,b in N.pairs:
+        cols=[]
+        for power,k in [(0,0),(2,0),(2,2)]:
+            p=(r*L)**power/(2. if power else 1.)
+            d=(p*J).deriv(a)(v)
+            d[v<=.58]=0.
+            d[v>=.91]=p.deriv(a)(v[v>=.91])
+            z=(k**b)*np.cos(k*N.phi+b*np.pi/2.)
+            cols.append(((d/L**a)[:,None]*z)/(N.radial*N.C)**b)
+        out.append(np.stack(cols,axis=-1))
+    return np.asarray(out)
 def velocity_probe(N,A,cfg,n,trial,offset):
     knots=cfg["velocity_knots"]
     shapes=(len(N.v),len(N.phi))
     st=dict(knots=knots,angular=n)
     obj=object.__new__(Sheet);obj.N=N;obj.ids=[0]
     maps=obj.basis(st,True)[0]
+    pole=polar_rows(N)
+    for a,T in enumerate(maps):
+        rows=pole[a].reshape(-1,3)
+        maps[a]=[sp.hstack((M,sp.csr_matrix(rows) if axis==2 else sp.csr_matrix((len(rows),3))),format='csr') for axis,M in enumerate(T)]
     mark=maps[0][0][0]-maps[0][1][len(N.phi)-1]
     X=A[18];more=np.array(N.v)<.32
     shape=shapes
@@ -646,7 +670,7 @@ def velocity_probe(N,A,cfg,n,trial,offset):
             rms=lambda x: float(np.sqrt((x*x).mean()))
             log('TANGENT',n=n,case=offset,j=i,mu=mu,train=rms(cost.ravel()[mask]),rms=rms(cost),peak=cost[p,q],uinner=float(cost[more].max()),uouter=float(cost[~more].max()),
                 arg=[N.v[p],N.phi[q]],inner=rms(cost[more]),outer=rms(cost[~more]),motion=float(np.sqrt(dot(V[0],V[0])).max()),
-                jet=float(slope.max()),memory=memory())
+                jet=float(slope.max()),polar=V0[-3:].tolist(),memory=memory())
             del solve
         del H,B
 
