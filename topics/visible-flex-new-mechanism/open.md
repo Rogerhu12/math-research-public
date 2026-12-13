@@ -12,7 +12,7 @@
 
 [此前的实腰与共同球面](notes/R940-earlier-moving-waist-choices-before-the-six-integral-and-nine-position-tests.md)。五个姿态已证116 ppm。整球标量式须以实位验算非径向帽，离散实盘须接整段时间。
 
-[此前回接和截面试验](notes/2026-12-13-0953-open-tapered-crossings-and-curved-legs.md)。正宽回接要同时检查内带谱和外带焦。 [缓弯长台](results/R940-a-longer-plateau-at-much-lower-curvature-with-a-new-inclination-law.md) α=.83、R=.272、k<2.242，4608格闭合。宽−.032至.0125、带边率<1.836则芯管≥.543、初芯径<2.155，硬材>.824。续实现带宽和全标测试。 [截面双转动](results/R940-paying-for-both-kinds-of-normal-turning-in-a-chord-section.md) 同付法向两分量，变宽负侧迫>2900 ppm、正侧独立>135 ppm；负侧k≥2.70仍>190 ppm。改行程和截面。 [五姿补六位](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 九层弦起步另添三层仍467–12145 ppm；六焦均超，首段两峰内移至.094及.123。改全三姿梯度。
+[此前回接和截面试验](notes/2026-12-13-0953-open-tapered-crossings-and-curved-legs.md)。正宽回接要同时检查内带谱和外带焦。 [缓弯长台整环](results/R940-a-thick-return-with-a-longer-gentle-bend-and-four-rigid-noncircular-crossings.md) 宽−.028至.012，主率<1.812边率<1.802，闭环面初径<2.699、管>.270、材>.824、像正。整负腰和四经环同g，续整时硬标与四盘。 [缓弯长台](results/R940-a-longer-plateau-at-much-lower-curvature-with-a-new-inclination-law.md) α=.83、R=.272、k<2.242，4608格闭合。宽−.032至.0125、带边率<1.836则芯管≥.543、初芯径<2.155，硬材>.824。续实现带宽和全标测试。 [截面双转动](results/R940-paying-for-both-kinds-of-normal-turning-in-a-chord-section.md) 同付法向两分量，变宽负侧迫>2900 ppm、正侧独立>135 ppm；负侧k≥2.70仍>190 ppm。改行程和截面。 [五姿补六位](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 九层弦起步另添三层仍467–12145 ppm；六焦均超，首段两峰内移至.094及.123。改全三姿梯度。
 
 [实盖与逐时中面的前项](notes/2026-12-13-0918-open-physical-caps-and-moving-midpoints.md)。五姿新十二层2536800足的选中面上界为.95631 ppm。须做真实离格审计和接入其余时刻。17姿另检极点自由度、五个积分与过渡焦距。
 

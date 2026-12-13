@@ -369,3 +369,5 @@
 - [全钟三段旧纬](results/R940-the-complete-clock-of-the-second-convex-meridian-clears-27-fortieths-of-the-old-latitude-parameter.md)的301,772个原材/法号比较全部过.866。整经圈保持同一套六型时钟。
 
 - 已证明 [过半直径行程](results/R940-over-half-diameter-travel-with-all-equatorial-chords-and-a-fixed-width-negative-metric-almost-around-the-sphere.md) 总角2.02→.77，帽标跨缝，D₀<9.96管>1，材>.518D₀、像>.327D₀。.10赤带固定g过全弦，任短留窗外全负直纹独控有号率，守三积分。余双盖。
+
+- R940 已证明 [缓弯长台整环](results/R940-a-thick-return-with-a-longer-gentle-bend-and-four-rigid-noncircular-crossings.md) 宽−.028至.012，主率<1.812边率<1.802，闭环面初径<2.699、管>.270、材>.824、像正。整负腰和四经环同g，续整时硬标与四盘。
