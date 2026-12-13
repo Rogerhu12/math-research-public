@@ -286,3 +286,5 @@
 - 2026-12-13 15:40 UTC. Global route. Proved marked rigidity whenever two poses are rotational, even with arbitrary intervening embeddings, by the ordering of four actual meridian feet. [Proof](results/R940-two-rotational-poses-in-any-exactly-isometric-closed-movie-must-be-the-same-marked-rigid-shape.md).
 
 - 2026-12-13 15:33:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 [平腰双径独立](results/R940-both-waist-radii-and-arbitrary-finite-planar-waist-data-are-locally-free.md) 固定腰长的真闭静球可独立调长短轴与任有限腰标、法角喷，光程退化仍可；未给可行邻域大小。续管与整径。
+
+- 2026-12-13 15:35:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 [极高独立](results/R940-lifting-the-poles-by-an-order-one-amount-in-the-differential-with-vanishing-exterior-cost.md) 缩圈径向加载，极外一阶位移趋零而极点法移趋∫w/s除2√detA。续整径。

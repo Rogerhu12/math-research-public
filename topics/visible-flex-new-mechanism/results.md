@@ -378,3 +378,5 @@
 - [任意精确闭电影的两张旋转端面必须按原标刚性全等](results/R940-two-rotational-poses-in-any-exactly-isometric-closed-movie-must-be-the-same-marked-rigid-shape.md)。不要求中间形状有轴，也无Morse、解析或有限颈条件。端部等距自动匹配全部纬圈，正K凸凹支沿真电影保持；径超水平子弧的Jordan端高次序还唯一钉住每一个纯负颈的升降。球与环面均适用。固定光滑靶的C¹连通C¹,¹真厚极限也保正区签。去旋转或连续改变形状的实端必须保有非轴部分。
 
 - R940 已证明 [平腰双径独立](results/R940-both-waist-radii-and-arbitrary-finite-planar-waist-data-are-locally-free.md) 固定腰长的真闭静球可独立调长短轴与任有限腰标、法角喷，光程退化仍可；未给可行邻域大小。续管与整径。
+
+- R940 已证明 [极高独立](results/R940-lifting-the-poles-by-an-order-one-amount-in-the-differential-with-vanishing-exterior-cost.md) 缩圈径向加载，极外一阶位移趋零而极点法移趋∫w/s除2√detA。续整径。
