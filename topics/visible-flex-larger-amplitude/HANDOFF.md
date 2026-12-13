@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 339fa0faafd641d011fd19aeb4fc754b3812fcd8
+Latest README comparison: 12b82128c39178ae041bf783cf880cd23f55cd3f
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/4608c4be6b84ba75dda2d398227b287fb888e1ef/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -41,3 +41,5 @@ Latest README comparison: 339fa0faafd641d011fd19aeb4fc754b3812fcd8
 [R3086](results/R3086-static-strain-for-the-entire-projection.md) R2698 全程可用同一初面位移微调材料投影，仿射有号公式至真物面全时误差 <.0057 ppb，达标弧及十三姿不动。
 
 [R3090](results/R3090-two-uncut-refinements-on-the-full-clock.md) B 两个完整闭区间及整程同步两降，末档整程 <36.7 ppb，四处外接缝的厚度归到区间本身。终端重连后已重新部分克隆并核对规则。
+
+[R3107](results/R3107-rational-peak-and-shared-clock-changes.md) B 的有理末档真峰 >3.10349449 ppb；保留 .697、.703125 原姿的任意缩放仍超标，需改变共享位置。
