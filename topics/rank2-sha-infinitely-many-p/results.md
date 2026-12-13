@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3084（One global inverse of an explicit geometric average tests the original characteristic-zero order at every prime in a fixed positive-density class）**。对原单侧椭圆函数取显式几何平均的全局形式逆，在 $p\equiv7\bmod12$ 的两个普通处整性恰等价于真中心至少四重，其余大素数处自动整。[完整证明](results/R3084-one-global-inverse-of-an-explicit-geometric-average-tests-the-original-characteristic-zero-order-at-every-prime-in-a-fixed-positive-density-class.md)。
+
 - **R3083（One fixed sequence of holomorphic harmonic theta periods with half-factorial height detects the native ordinary derivative at every depth）**。一个固定的全纯调和 theta 周期序列，高度至多 $\tfrac12s\log(s+1)+O(s+1)$，在 $2E(p-1)\mid s$ 的权上以阈值 $2v_p(s)+2$ 检测普通一导的所有精度。[完整证明](results/R3083-one-fixed-sequence-of-holomorphic-harmonic-theta-periods-with-half-factorial-height-detects-the-native-ordinary-derivative-at-every-depth.md)。
 
 - **R3082（Two complementary prime-twist classes for 389a1 with a clean ramified axis and opposite parities of all local breaks）**。$389\mathrm a1$ 有两类各密度 $1/32$ 的素数 $q,p$。三伴随扭的二下降同时全零，固定 $q$ 后除密度零外三者整个研究 $p$ 主 Selmer 同时为零，两轴惯性全满，正深度混合导子指数恰 $\max(2n+1,2m)$。[完整证明](results/R3082-two-complementary-prime-twist-classes-for-389a1-with-a-clean-ramified-axis-and-opposite-parities-of-all-local-breaks.md)。
