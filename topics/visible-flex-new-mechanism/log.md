@@ -458,3 +458,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-13 06:37:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[17姿导数限步](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md) 第八层26.98万变量、60万足共谱抽样40.4102–40.4620 ppm，焦.994510。与前160角方案比较需同网离结点。
 
 - 2026-12-13 06:38:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[56短段双场同修](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md) 480角抽样139.152→91.560 ppm，独立越焦15→6段，余六峰全在训练角正中，续加倍。 [五姿迁移](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 原十七姿弦差平移到五姿九层后三次修正，六姿仍全越焦。 改 .github/workflows/arclength-oval-direct-physical-positions.yml 为两套母面和加细场同时读入。
+
+- 2026-12-13 06:41:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十七姿四十积分差](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md) 总均曲差异网抽样5.8251→.10964 ppm，谱65.16161，焦.995550。续高阶分区积分和实修。 改 .github/workflows/arclength-oval-direct-physical-positions.yml 读入四十量新场，在同一材料分区算五个积分。
