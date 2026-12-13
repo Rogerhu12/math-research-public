@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2907（A fixed cubic cyclotomic unit evaluates the entire original ordinary logarithm on its actual exterior prime divisors）**。以固定三次圆分单位在原真双差角的实际外素因子处取幂剩余之和，按每层精度无损读出原普通导数。[完整证明](results/R2907-a-fixed-cubic-cyclotomic-unit-evaluates-the-entire-original-ordinary-logarithm-on-its-actual-exterior-prime-divisors.md)。
+
 - **R2906（A cross-prime exact sequence in a finite quadratic capitulation kernel on synchronized tame layers）**。四旧处同步的 tame 层上，占比 $1-p^{-b}$ 的角色分量中两通常二 Selmer 子空间相同。原新点模二恰为有限伴随二主部的二次限制核，余商给原二挠。循环主化一项阶 $p^a$ 的类迫有限核至少有 $2^{p^a-1}$ 个元素。[完整证明](results/R2906-a-cross-prime-exact-sequence-in-a-finite-quadratic-capitulation-kernel-on-synchronized-tame-layers.md)。
 
 - **R2905（Two horizontal evaluations at level q to the first power with a fixed auxiliary trace that is a unit on the short family）**。以固定权一尖点形式收缩单轴差，得到随 $q$ 只带 $\Gamma_0(q)$ 水平的权三尖点形式。两个水平 CM 取值之差等于原一导乘固定权二 Hecke 迹；该迹在保留短族几乎处处于某个研究位为单位，且对任一充分大 $p$ 每层都能保留原半长的正密度精确可达性。[完整证明](results/R2905-two-horizontal-evaluations-at-level-q-to-the-first-power-with-a-fixed-auxiliary-trace-that-is-a-unit-on-the-short-family.md)。
