@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-integer-radical-inequalities-with-the-full-formal-proof-sources**](results/R2119-integer-radical-inequalities-with-the-full-formal-proof-sources.md) 已证明。已收齐并纳入整数 abc 经典版和有效版两套 Lean 证明的全部 585 个非 Mathlib 依赖源文件，明确指数 11/10 和对数阈值特化。
+
+需把两项已给源码的整数不等式接到全部原曲线的局部估计，并核实截面与常数。
+
 [**R2119-an-exact-relative-two-part-index-of-the-marked-sixteen-isogeny-units**](results/R2119-an-exact-relative-two-part-index-of-the-marked-sixteen-isogeny-units.md) 已证明。X₀(16) 链的二单位在 t 和任意子群 A 均非平凡的投影上生成相对单位子格，准确二部指数等于 H 类群同一投影的二部阶。
 
 相对指标本身尚未纳入 p 射线方向。

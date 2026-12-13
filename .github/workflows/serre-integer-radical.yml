@@ -1,0 +1,41 @@
+name: Serre integer radical proof
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/serre-uniformity/proofs/integer-abc/**'
+      - '.github/workflows/serre-integer-radical.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      LEAN_NUM_THREADS: '3'
+      GIT_TERMINAL_PROMPT: '0'
+    steps:
+      - name: Check out only the proof sources
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/serre-uniformity/proofs/integer-abc
+          persist-credentials: false
+          fetch-depth: 1
+      - name: Replay the two radical inequalities
+        working-directory: topics/serre-uniformity/proofs/integer-abc
+        run: |
+          set -euo pipefail
+          curl -sSfL --retry 4 https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          export PATH="$HOME/.elan/bin:$PATH"
+          lean --version
+          lake update
+          lake exe cache get
+          df -h .
+          lake build SerreIntegerBound
+          lake env lean SerreIntegerBound.lean | tee "$RUNNER_TEMP/axioms.log"
+          grep -F "SerreUniformity.integer_bound" "$RUNNER_TEMP/axioms.log"
+          grep -F "SerreUniformity.logarithmic_bound" "$RUNNER_TEMP/axioms.log"
+          if grep -F sorryAx "$RUNNER_TEMP/axioms.log"; then exit 1; fi

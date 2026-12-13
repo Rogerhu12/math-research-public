@@ -1,80 +1,8 @@
 # 尚未完成的 Serre 一致性问题
 
-[**R2119-an-exact-relative-two-part-index-of-the-marked-sixteen-isogeny-units**](results/R2119-an-exact-relative-two-part-index-of-the-marked-sixteen-isogeny-units.md) 已证明。X₀(16) 链的二单位在 t 和任意子群 A 均非平凡的投影上生成相对单位子格，准确二部指数等于 H 类群同一投影的二部阶。
+[**R2119-integer-radical-inequalities-with-the-full-formal-proof-sources**](results/R2119-integer-radical-inequalities-with-the-full-formal-proof-sources.md) 已证明。已收齐并纳入整数 abc 经典版和有效版两套 Lean 证明的全部 585 个非 Mathlib 依赖源文件，明确指数 11/10 和对数阈值特化。
 
-相对指标本身尚未纳入 p 射线方向。 在 p 上做二次剩余的群行列式，把普通类群和 p 部分合为一个可逆性判据。
-
-[**R2119-inert-bad-primes-and-binary-words-of-supersingular-paths**](results/R2119-inert-bad-primes-and-binary-words-of-supersingular-paths.md) 已证明。导子二顶点处，所有惰性且 3 或 5 模 8 的实际坏素 q 均满足 q≥2|A_a|+1，A_a 由严格类群的共同核给出。三、五两处均强制忠实性。
-
-需在不计算每个严格类群的情况下刻画共同核，并限制惰性坏素。 用 X₀(16) 的二单位相对指标把严格类群的检验转到 p 上的二次符号。
-
-[**R2119-two-local-ramification-tables-for-the-critical-ternary-rotation-field**](results/R2119-two-local-ramification-tables-for-the-critical-ternary-rotation-field.md) 已证明。临界且立方三旋转判别式多项式时，仅余两张分歧表。小指数时 r,s 均在 F 惰性且 两素数的指数和一，大指数时均为 7 模 12、在 F 分歧且等尺度。其余层积均为次幂量。
-
-两表同样满足局部 Frobenius 迹零检验，需利用额外的三扭字段或剩余判别式的素因子。 研究原单素三处分歧的导子门槛和两表中较小层的整高度。
-
-[**R2119-level-rigidity-for-the-odd-ternary-identity-and-mixed-parity-exclusion**](results/R2119-level-rigidity-for-the-odd-ternary-identity-and-mixed-parity-exclusion.md) 已证明。奇三旋转恒等式强制 J 整且全部层积 P/(rs) 为次幂量，s≡1 mod4 时 P/r=r^{o(1)}，故混合奇偶在退化序列中三旋转判别式必超多项式。
-
-两个系数均为 3 模 4 时还可能各自承受正比例权重，缺少无条件的单素降层。 用单素三处分歧和二挠号的共同约束限制两系数支撑。
-
-[**R2119-height-from-any-ramified-product-of-the-original-binary-ternary-and-outer-characters**](results/R2119-height-from-any-ramified-product-of-the-original-binary-ternary-and-outer-characters.md) 已证明。任意异常素集合积 n 上，二挠号、可用的三处实号和外号任意乘积若在所选素有分歧且剥后导子 D 在近二次范围，则 J 整且 h(J)≪ n^{1+ε} min(n,D)。
-
-跨域导子小可限制整个异常层积，但单素处若所有分歧乘积导子均大则尚无矛盾。 应用于三旋转域在一个系数处分歧及两域阈值的奇角色。
-
-[**R2119-many-simple-central-zeros-for-every-negative-sign-type**](results/R2119-many-simple-central-zeros-for-every-negative-sign-type.md) 已证明。同一近二次导子范围任取负号指定型，精确解析秩一的不同复系统数也至少常数乘 max(1,n^{1−ε}/D)。
-
-一阶导数非零给出大量秩一比较对象，尚无这些投影上异常点与已知点的统一比较。 利用正号重数和尖型重叠先压低原曲线立方情形高度。
-
-[**R2119-near-linear-multiplicity-for-every-regular-type-with-bounded-twist**](results/R2119-near-linear-multiplicity-for-every-regular-type-with-bounded-twist.md) 已证明。任意平方自由 n=MR 指定全部正则局部型，正号且 D 在近二次范围时中心非零不同复系统数至少 max(1,n^{1−ε}/D) 乘常数。
-
-小扭时对每个型有近线性多个秩零系统，尚缺单素实际大导子时的非零性或替代下降。 先处理负号一阶导数，再把正号重数放进三次旋转域与短对应的高度界。
-
-[**R2119-a-quantitative-regular-cuspidal-line-at-any-specified-cusp**](results/R2119-a-quantitative-regular-cuspidal-line-at-any-specified-cusp.md) 已证明。任意指定原始频率、任一正规化子外号，存在正则尖型使复重叠平方至少 c/s，允许行列式扭。
-
-给出单个局部尖型的最佳量级，尚需同一指定型上足够多中心值非零的不同特征系统。 用向量形式条带积分控制指定型二阶矩，与既有统一一阶矩结合。
-
-[**R2119-primitive-angular-points-are-all-elliptic-subvarieties-of-the-marked-quotient**](results/R2119-primitive-angular-points-are-all-elliptic-subvarieties-of-the-marked-quotient.md) 已证明。固定 p-图的本原五元解逐一对应主极化商上全部度 g 的椭圆子曲线，微分条件自动，正交互补恰好等权配对。
-
-标记商上的几何计数仍须排除不同 g 的模 p 相消。 考察直线上各切向范数和高阶 jet 对本原计数的限制。
-
-[**R2119-primitive-five-variable-spheres-retain-the-entire-graph**](results/R2119-primitive-five-variable-spheres-retain-the-entire-graph.md) 已证明。超奇异两步路径消去中间曲线，逐个完整 p-图化为本原五元二次型球面，权变换为 σ₁(d)/d² 且可逆。
-
-只得到带符号本原表示数恒等式，尚不能从其角向缺失判定消去泛函为零。 把本原解解释为积曲面中嵌入的椭圆曲线，在 p 处保留图的第二参数。
-
-[**R2119-one-determinant-matrix-on-a-moret-bailly-line**](results/R2119-one-determinant-matrix-on-a-moret-bailly-line.md) 已证明。同一 Moret–Bailly 直线全部可分解点的角计数由同一椭圆范数向量经 det(v_l,v_s)^{(p−3)(p+1)} 矩阵给出。精确秩 (p−2)²、核维 4p−3 及幂基
-
-尚缺不可分解点上的关系，整矩阵的秩未给出实际范数向量的非消失 按 Hecke 乘法律去掉双同源分解重数，改成单个五元格的带角计数
-
-[**R2119-angular-counts-as-elliptic-norms-on-a-line-of-principal-polarizations**](results/R2119-angular-counts-as-elliptic-norms-on-a-line-of-principal-polarizations.md) 已证明。固定角 z 的度数和 pm 双同源计数逐项化为同一 Moret–Bailly 直线除一个点外 p² 个主极化曲面上范数 m 的椭圆映射计数，保留微分权。用反等距图的 p² 种提升穷尽直线
-
-单点计数仍可能很大，同一直线上有多个分解点可比较 把沿不同分解点的角分布同时写成行列式幂核，并计算有限域矩阵的核与秩
-
-[**R2119-three-angular-harmonics-on-every-pair-of-supersingular-curves**](results/R2119-three-angular-harmonics-on-every-pair-of-supersingular-curves.md) 已证明。任何杀分歧 Shimura 像的线性泛函给出所有超奇异曲线对上度数和 pm 的双同源角分布恰为 A+Bz²+Cz⁻²，端项由短 Hecke 路径决定。升权使整个超奇异模块可见
-
-尚须用双同源几何或未控常数项消去非零线性泛函 把每个角的全计数转成固定切向的主极化邻居上度数 m 的椭圆映射
-
-[**R2119-the-binary-word-of-a-cm-path-at-three-forces-strict-characters**](results/R2119-the-binary-word-of-a-cm-path-at-three-forces-strict-characters.md) 已证明。p≡7 mod 24、2 扭好超奇异、p 落导子二 x′_a 且二挠符号在 3 分歧时，非零严格类在 ⟨a⟩ 上必须忠实。X₀(16) 的 2 单位模 3 剩余位沿定向同源链区分全部类
-
-忠实性本身尚不排除较大的严格类群 推广到更多原始坏素数，比较不同词的 Fourier 支撑并提高严格类的维数下界
-
-[**R2119-integrality-and-height-on-the-odd-ternary-identity**](results/R2119-integrality-and-height-on-the-odd-ternary-identity.md) 已证明。立方 J 的真实三旋转号若为 λδ_r，r 为两大系数中一个三模四素数，则 n=r₁r₂ 充分大时 J 必整且 h(J)≪n^{2+ε}。三处旧 Steinberg 与两个尖系的扭后根数为正
-
-临界过后仍需压低高度至能排除另一系数的范围 用分裂对角不变向量的范数和精确首项重叠，提高尖系非零系统的数目
-
-[**R2119-simultaneous-trace-zero-lifts-through-complete-odd-towers**](results/R2119-simultaneous-trace-zero-lifts-through-complete-odd-towers.md) 已证明。一处实际四次惯性在辅助域和一批奇系数旋转域上均消失时，任一同时外号元素可保持辅助值、全部剩余矩阵和圆分角色，同时在所有选定完整塔上迹为零。故立方奇退化支不能仅靠加深三幂强迫非零迹
-
-全深度相容不提供实际素数分布，须用另外的全局输入 在奇退化角色关系上用三个局部型的中央非零性排除非整分母
-
-[**R2119-a-central-twist-of-the-ternary-action-at-the-two-determinant-threshold**](results/R2119-a-central-twist-of-the-ternary-action-at-the-two-determinant-threshold.md) 已证明。双行列式退化的立方 J 分支，辅助号为偶时三旋转域判别式必超任意幂。为奇且该域多项式大时，其角色只能是 λδ_r，r 是选中三模四系数且有真实四次惯性。中心扭保留全部分母
-
-奇退化号本身等于三旋转号时，其负陪集全为反射 检验所有三幂塔能否在任意多项式判别式辅助域上强迫非零迹，再考察中央值
-
-[**R2119-both-ordinary-branches-force-the-full-elementary-ray-quotient**](results/R2119-both-ordinary-branches-force-the-full-elementary-ray-quotient.md) 已证明。相同坏素数须在 H 的模 4p 射线类群全部相关初等二商分裂，秩恰为 2r_a。用连接二挠到 Lie 的同构穿过非约化 Hecke 环，两个分支的惯性限制给满 H¹
-
-尚需从给定几何有理点强制某个原素数不满足相应分裂 研究原 2 进标记的 theta 一阶矩阵和 3 上带方向的 CM 单位
-
-[**R2119-a-common-elementary-extension-at-all-bad-primes-of-a-dyadic-source**](results/R2119-a-common-elementary-extension-at-all-bad-primes-of-a-dyadic-source.md) 已证明。p≡7 mod 8 在 2 扭好超奇异、p 落导子二非高斯块时，所有真极点、两种符号的奇分歧及不满足高斯表示的普通接触均须在同一 H 上初等二扩张全分裂。给出固定类中的精确比例和严格类秩二择一
-
-分裂类若生成类群则自动通过，且仅使用简单分支可能丢掉一半射线类 在非约化 Hecke 局部环比较连接二挠与特殊切空间，使两支合取全部相关射线类
+需把两项已给源码的整数不等式接到全部原曲线的局部估计，并核实截面与常数。 给出正规化子共轭基的统一证明和显式常数，逐步闭合绝对素界。
 
 ## 1. 对全部实际曲线给出全局排除
 
@@ -233,3 +161,5 @@ B2 已有[判别式下界](results/R2119-a-uniform-four-cycle-prime-and-discrimi
 [此前逐条记录和开放项索引](open-before-superpolynomial-separation-of-every-other-actual-field-at-sm-20261213.md)。
 
 [此前逐条记录和开放项索引](open-before-a-common-elementary-extension-at-all-bad-primes-of-a-dyadic--20261213.md)。
+
+[此前逐条记录和开放项索引](open-before-integer-radical-inequalities-with-the-full-formal-proof-sour-20261213.md)。
