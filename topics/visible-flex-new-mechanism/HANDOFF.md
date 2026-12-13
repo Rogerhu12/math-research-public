@@ -30,7 +30,9 @@
 
 ## C exact jet extension
 
-当前缺闭补扇群的共同度量。常负宽腰的正帽和真手性径帽已排尽，须改一阶边迹或穿入新负区。此前路线见 open.md C。
+当前推进变形空间经线的副法向流。常负宽腰正帽和手性正径帽已排；更早路线见 open.md C。
+
+[空间刚扫与弯经线副法向流](results/R940-spatial-rigid-sweeps-and-sliding-closed-geodesics-force-ambient-motion-but-flexing-meridians-give-a-binormal-flow.md)。任意非直空间经线逐标刚扫只能环境刚动。闭测地经线任滑标同像合同样只剩环境刚动。变经改用定速副法向流三式，含挠率过零与双周期。
 
 [真手性抛物边也排除双正径帽](results/R940-no-positive-radial-disk-can-fill-both-true-chiral-parabolic-ports-with-the-required-reach.md)。B 的整个解析开类（自由腰角与负曲率剖面），全域管门下两帽不能同为正径。H≤1.43 另得共轭绕数−2，对近轴顶的真角弯曲，非径正盘亦排。
 
