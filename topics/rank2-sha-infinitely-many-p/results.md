@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2889（A scalar curvature formula at every angular depth and lossless recovery from one moving line on a positive-density set）**。普通 $p$ 的任意阶 $p^a$ 角上，单轴变换的微分算子满足 $\bar\nabla^p-\bar\nabla=(t+\bar\eta\,\bar\ell(p))\mathrm{Id}$。标量非零时模 $p^a$ 无损恢复全表，零时剩余线性核恰有 $p^{a-1}-1$ 维。两种情况均可用独立 Kummer 位置在正密度正则导子上实现。[完整证明](results/R2889-a-scalar-curvature-formula-at-every-angular-depth-and-lossless-recovery-from-one-moving-line-on-a-positive-density-set.md)。
+
 - **R2888（Independent Poincaré centers for simultaneous angular shifts of actual original CM points over the fixed old field）**。原角中极化点的全部平移降到同一旧域，独立 Poincaré 中心按共同角标记逐项计算；固定独立迹端点所给混合及对角读数后，剩余平移中心仍可变化。[完整证明](results/R2888-independent-poincare-centers-for-simultaneous-angular-shifts-of-actual-original-cm-points-over-the-fixed-old-field.md)。
 
 - **R2887（Private exterior primes of the full native multiples and a height bound uniform in all product exponents）**。固定多枚强素余因子时，几乎所有强素 $q$ 的真复合层各自有只在该行出现的外素赋值，所有整数指数同时有 $q(\log q)^{(2+\sqrt3)/6-1}$ 乘指数绝对值之和的高度下界。[完整证明](results/R2887-private-exterior-primes-of-the-full-native-multiples-and-a-height-bound-uniform-in-all-product-exponents.md)。
