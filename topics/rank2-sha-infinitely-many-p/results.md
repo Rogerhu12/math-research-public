@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2843（Full rational rank of the native prime-angle counts on every odd local quotient）**。固定强素数的整倍数在任一奇阶局部商上给出满有理秩的外素方向计数。其整指标仍须上界。[完整证明](results/R2843-full-rational-rank-of-the-native-prime-angle-counts-on-every-odd-local-quotient.md)。
+
 - **R2842（All tame characters in the full cyclotomic tower and a cubic-conductor bound for its rank）**。任意固定有理椭圆曲线在全圆分塔的点群从 $\mathbf Q(\mu_{p^3})$ 起不再增长，整塔秩 $\ll p^{29/13+\epsilon}$，所有有限新层相对迹零因子的完整通常群有限。[完整证明](results/R2842-all-tame-characters-in-the-full-cyclotomic-tower-and-a-cubic-conductor-bound-for-its-rank.md)。
 
 - **R2841（A class-two Frobenius condition kills every first obstruction and a single new prime prescribes all mixed pairings at full depth）**。固定扭域上仅许旧处分歧的二步幂零扩张，Frobenius 取对合即在全深度消去整个通常 Selmer 群的单轴障碍。一枚新素数通过三重交换子同时任意指定各旧轴与它的混合配对，在紧致 Selmer 像上保留全精度。[完整证明](results/R2841-a-class-two-frobenius-condition-kills-every-first-obstruction-and-a-single-new-prime-prescribes-all-mixed-pairings-at-full-depth.md)。

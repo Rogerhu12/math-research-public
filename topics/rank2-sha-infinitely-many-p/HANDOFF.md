@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2840：One study-place localization row and the lower central groups of an actual unramified class field in the tame tower
-
-一行函数给出惯性与普通处严格核。在实际非分歧类域上，下中心列第 $j+1$ 项为 $z^jV$，原有限因子产生无界幂零类。[完整证明](results/R2840-one-study-place-localization-row-and-the-lower-central-groups-of-an-actual-unramified-class-field-in-the-tame-tower.md)。
-
 ### R2841：A class-two Frobenius condition kills every first obstruction and a single new prime prescribes all mixed pairings at full depth
 
 固定扭域上仅许旧处分歧的二步幂零扩张，Frobenius 取对合即在全深度消去整个通常 Selmer 群的单轴障碍。一枚新素数通过三重交换子同时任意指定各旧轴与它的混合配对，在紧致 Selmer 像上保留全精度。[完整证明](results/R2841-a-class-two-frobenius-condition-kills-every-first-obstruction-and-a-single-new-prime-prescribes-all-mixed-pairings-at-full-depth.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2842：All tame characters in the full cyclotomic tower and a cubic-conductor bound for its rank
 
 任意固定有理椭圆曲线在全圆分塔的点群从 $\mathbf Q(\mu_{p^3})$ 起不再增长，整塔秩 $\ll p^{29/13+\epsilon}$，所有有限新层相对迹零因子的完整通常群有限。[完整证明](results/R2842-all-tame-characters-in-the-full-cyclotomic-tower-and-a-cubic-conductor-bound-for-its-rank.md)。
+
+### R2843：Full rational rank of the native prime-angle counts on every odd local quotient
+
+固定强素数的整倍数在任一奇阶局部商上给出满有理秩的外素方向计数。其整指标仍须上界。[完整证明](results/R2843-full-rational-rank-of-the-native-prime-angle-counts-on-every-odd-local-quotient.md)。
