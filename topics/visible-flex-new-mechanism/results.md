@@ -382,3 +382,5 @@
 - 已证明 [过半幅再改初盘](results/R940-an-end-normal-obstruction-and-a-different-half-diameter-equator-passing-it-on-all-pairs.md) 原.518终最外标连法向迫>28000 ppm。换总角2.02→.9等，D₀<9.972材>5.012像>3.044管>1，整.10带全弦及全部两端横向法价过，最外对多>.14。续全向与高标。
 
 - R940 已证明 [八层真五量](results/R940-an-eighth-physical-correction-brings-the-five-integrals-into-a-single-contraction-box.md) 17姿总均曲相差.109869–.109871 ppm，五量同靶首步<4.14515 ppm。若原管≥.29876则五量可真共，管>.2987424。续整域核。
+
+- R940 已证明 [整图负曲](results/R940-one-strictly-negative-metric-around-all-twelve-edges-and-six-vertices-of-a-thick-moving-sphere.md) 十二边六顶正宽同一严格负曲g，三闭测地相交，面面积形及各面总均曲固定。D₀<2.989384管>.29919材>.89706像正。半周群只余两类盘须补全谱。
