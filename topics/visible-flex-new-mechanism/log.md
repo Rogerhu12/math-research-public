@@ -210,3 +210,5 @@
 - 2026-12-13 14:44:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[静球整形](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 改极点及全部笛卡尔场、解两径向度量函数，首试角分母多L已定位。续正确归一。 全时148 ppm 原结果继续有效。
 
 - 2026-12-13 14:47:55 UTC Global route. Closed rotation averages give a sharp guided convex metric certificate on the original target, and a unit-constant spherical gradient repair for curvature of the spatial one-form. [Proof](results/R940-a-linear-rotation-matrix-certificate-on-the-original-fixed-target-with-a-sharp-spherical-curl-repair.md).
+
+- 2026-12-13 14:48:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 [极点任阶显现](results/R940-every-vanishing-order-of-a-regular-polar-stress-has-an-explicit-high-frequency-column.md) 消失阶2d必有限或内盘恒零，首分数项有限正和，高频阶μ^m m^{-10/3}不变；偶应力正消失阶时静态四行逐频满。续动相。

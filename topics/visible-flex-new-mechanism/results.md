@@ -454,3 +454,5 @@
 - 已证明 [双弯内壁升至整高](results/R940-a-unit-height-on-the-moving-inner-walls-of-the-two-turn-sphere.md) 内±1、外±.10，四壁共同负曲面积>27.8，硬标全端法向价、双宏管及三积同在，可叠独立交环。外壁到.25时指定双标与旧初路即迫>1300 ppm。余四盘须改初距。
 
 - [同一静靶的四元数半正定矩阵与整球闭性证书](results/R940-a-linear-rotation-matrix-certificate-on-the-original-fixed-target-with-a-sharp-spherical-curl-repair.md)。无需W等某张实物的度量，给定转架导向后谱窗可由线性微分约束与4阶正矩阵担保；任合格物都有最佳极转提升。圆材图上旋度余修真实一喷的最优方向常数为1。双柱物当前标签的全时任靶最优误差已收紧到 .61058690。
+
+- R940 已证明 [极点任阶显现](results/R940-every-vanishing-order-of-a-regular-polar-stress-has-an-explicit-high-frequency-column.md) 消失阶2d必有限或内盘恒零，首分数项有限正和，高频阶μ^m m^{-10/3}不变；偶应力正消失阶时静态四行逐频满。续动相。
