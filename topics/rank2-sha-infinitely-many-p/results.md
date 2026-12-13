@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3051（One fixed old weight-one cusp form removes every power-residue restriction from the horizontal Dirichlet-twist formula for the native derivative）**。固定旧全层权一尖点形式的有限组分在共同周期基中给出原角导数的水平差公式，去掉全部旧元素幂剩余条件。[完整证明](results/R3051-one-fixed-old-weight-one-cusp-form-removes-every-power-residue-restriction-from-the-horizontal-dirichlet-twist-formula-for-the-native-derivative.md)。
+
 - **R3050（One fixed Robert unit generates three two-variable cohomology components and exact cubic descent persists in nonabelian p-extensions）**。同一平滑理想 $(91)$ 的 Robert 单位在两个三分角及联合集的半程角同时生成整双变量全局上同调，定位至 $\pi$ 为同构。有限非阿贝尔 $p$ 扩张上两三次扭通常 Selmer 仍零，原曲线到添 $\sqrt[3]p$ 的限制仍为同构。[完整证明](results/R3050-one-fixed-robert-unit-generates-three-two-variable-cohomology-components-and-exact-cubic-descent-persists-in-nonabelian-p-extensions.md)。
 
 - **R3049（The square of the full global Heegner orbit index equals the entire usual coefficient-primary order in every layer）**。核对 Katz 的理想作用、对偶与扭转方向后，无限层真通常群对偶的特征理想为 $(h^2)$。每一层的整个系数主部阶恰等于指定全局 Heegner 轨道在实际整点格中指数的平方，含全部主化修正。[完整证明](results/R3049-the-square-of-the-full-global-heegner-orbit-index-equals-the-entire-usual-coefficient-primary-order-in-every-layer.md)。

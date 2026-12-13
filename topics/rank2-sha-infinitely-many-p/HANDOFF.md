@@ -28,10 +28,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3047：The complete original angular derivative as a difference of two horizontal values of a rational Dirichlet logarithmic twist
-
-有限旧元素满足幂剩余条件时，完整第一边角矩模 $p^b$ 为有理 Dirichlet 对数扭的两个水平值之差的固定旧组合。[完整证明](results/R3047-the-complete-original-angular-derivative-as-a-difference-of-two-horizontal-values-of-a-rational-dirichlet-logarithmic-twist.md)。
-
 ### R3048：Pairwise products of original CM trace conjugates span the entire residue field and one Galois difference realizes the original additive frame
 
 短导子上单侧真迹共轭的两两乘积张满整个剩余域，任意非零权三重迹矩阵秩至少 $p-2u$，并以单个 Galois 差恢复原加法标架。[完整证明](results/R3048-pairwise-products-of-original-cm-trace-conjugates-span-the-entire-residue-field-and-one-galois-difference-realizes-the-original-additive-frame.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3050：One fixed Robert unit generates three two-variable cohomology components and exact cubic descent persists in nonabelian p-extensions
 
 同一平滑理想 $(91)$ 的 Robert 单位在两个三分角及联合集的半程角同时生成整双变量全局上同调，定位至 $\pi$ 为同构。有限非阿贝尔 $p$ 扩张上两三次扭通常 Selmer 仍零，原曲线到添 $\sqrt[3]p$ 的限制仍为同构。[完整证明](results/R3050-one-fixed-robert-unit-generates-three-two-variable-cohomology-components-and-exact-cubic-descent-persists-in-nonabelian-p-extensions.md)。
+
+### R3051：One fixed old weight-one cusp form removes every power-residue restriction from the horizontal Dirichlet-twist formula for the native derivative
+
+固定旧全层权一尖点形式的有限组分在共同周期基中给出原角导数的水平差公式，去掉全部旧元素幂剩余条件。[完整证明](results/R3051-one-fixed-old-weight-one-cusp-form-removes-every-power-residue-restriction-from-the-horizontal-dirichlet-twist-formula-for-the-native-derivative.md)。
