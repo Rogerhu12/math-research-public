@@ -43,3 +43,5 @@
 - [R3285](results/R3285-direct-transition-at-two-thirds-on-b.md) 原 B 在 2/3 的冻结直弦整条 <.039 ppb，reach>.3307。
 
 - [R3281](results/R3281-the-interval-after-the-native-break-to-776.md) R2698 初面的连续达标弧扩至 [.6599787790940888,.776]，标记半距严格降幅 >.07624。
+
+- [R3534](results/R3534-the-disk-on-the-fourth-octic.md) 原 B 第 36 段在 R3199 第四条运动的盘上全时 <.4521 ppb，R3522 的真峰在肩。
