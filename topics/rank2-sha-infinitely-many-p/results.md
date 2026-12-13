@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2822（Almost quadratic intervals of completely split rational primes for the whole usual group on known point fields）**。密度一的研究素数上，圆分层加深后配合固定多二次域和固定点，使已知点域保留整通常群且所有 $\ell\le p^{2-\epsilon}$ 处理想类都可剔除。[完整证明](results/R2822-almost-quadratic-intervals-of-completely-split-rational-primes-for-the-whole-usual-group-on-known-point-fields.md)。
+
 - **R2821（One sign across all study primes and a linear identity of the canonical wild CM measure with the ordinary Brandt measure）**。用第三分裂素数的反圆分塔和两型外素 Rankin 非零，把 R2817 的全部符号统一为一个常数。每个充分大分裂素数自身的典范权一 CM 测度与普通 Brandt 测度也精确相差同一常数。[完整证明](results/R2821-one-sign-across-all-study-primes-and-a-linear-identity-of-the-canonical-wild-cm-measure-with-the-ordinary-brandt-measure.md)。
 
 - **R2820（A point-stable mixed CM tower with a prescribed coordinate at every sufficiently large degree prime）**。混合 CM 塔可预先指定每个充分大的次数素数及其深度。原有理点稳定，有限层通常群限制单射、可除部分相同且余限制满射。[完整证明](results/R2820-a-point-stable-mixed-cm-tower-with-a-prescribed-coordinate-at-every-sufficiently-large-degree-prime.md)。
