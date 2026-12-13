@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [三镜只余极窄径窗](results/R940-three-mirrors-force-a-nearly-maximal-diameter-and-a-narrow-common-passage-for-all-interior-center-loops.md)。管归一，D>9.99059，5.04249<L≤5π/3。每条绕轴内心圈都须过同一横径<.389 的支撑区。
 - [厚环面单位正交纵线的镜复制上限](results/R940-at-most-three-dihedral-mirrors-on-a-thick-torus-with-orthogonal-unit-longitudes.md)。初态即排 n≥4 等角镜，允许 J 随两参变。向轴扫内心遇每个子午，以镜距及两壁切向估计排第四镜。
 - [变号整环上下两横带全物管](results/R940-a-closed-thick-U-carries-both-complete-isometric-transverse-crossings-into-the-turn.md)。D初<8.398，管>.850，材>2.571，像>1.402。两带各长 4.6573 真进弯，端相对转动>.024。更小非零角可兼保全域面积形式、体积总均曲。余四盘需同 g。
 - [两张参考偏面保真带闭管](results/R940-preserving-exact-surface-patches-in-a-closed-tube-by-adding-two-reference-offsets.md)。新 R 两心互离 2R，且各距旧同号 R 心≤η，旧管>R+η，补整面管可达 $R+η−√(4Rη+2η²)$ 以下。任意光滑供区保开领。
