@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 4608c4be6b84ba75dda2d398227b287fb888e1ef
+Latest README comparison: 6fc1a0c32534c628fc3eff838d389fa14f83513b
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/4608c4be6b84ba75dda2d398227b287fb888e1ef/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -23,3 +23,5 @@ Latest README comparison: 4608c4be6b84ba75dda2d398227b287fb888e1ef
 [R3104](results/R3104-thirteen-static-controls.md) R2308 的 393 钟改用六次时间律保持全程厚度与端点，误差<2.883 ppb，每段 13 个静态问题足以检验逆标条件。
 
 [R3074](results/R3074-signed-transport-on-the-whole-initial-sphere.md) R3058 全初面有号价在 (−16.26,12.28) ppb，居中后两条五降全时界改进至 55.28 与 30.48 ppb，保留 R3085 扩张。
+
+[R3089](results/R3089-simultaneous-strict-time-drops.md) R2698 十钟同三档，扩张闭弧真峰由 >182.4 经 (2,26.2) 至 <.01 ppb，整程由 >182.4 经 (31.83,182.2) 至 <30.48 ppb，三档全时厚。
