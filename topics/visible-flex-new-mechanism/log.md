@@ -190,3 +190,5 @@
 - 2026-12-13 08:05:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整内壁扩大至宽2.478](results/R940-a-2478-thousandths-wide-inner-wall-with-the-entire-closed-initial-chord-test.md) 内±1.239、外±.10与两片负肩、双帽中央环均同g，全部硬标真初距过全时弦门。2146689格、37828叶。续初始整盘。 续整盘。
 
 - 2026-12-13 08:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 B 已核 [两条返抵原岸的真渐近线、闭补至少五张解析面](results/R940-the-moving-asymptotic-directions-fix-every-boundary-jet-and-exclude-one-analytic-disk-on-the-three-pole-handle.md#two-returning-characteristic-arcs-on-the-true-material)。两岸各有B-A-B-A-B次序，首次给补盘所需解析块数下界；真实两弧横穿又返抵，导数全域有号。
+
+- 2026-12-13 08:11:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [内倾U实刚鞍](results/R940-a-tapered-saddle-along-nearly-the-entire-common-turn-with-a-strict-exit-comparison.md) 扩至角1.79..1.94、|v|≤H+1.05(1.95−φ)，肩深.168，全时硬弦过，角1.90直伸.10至末环失败。续端切与余盘。
