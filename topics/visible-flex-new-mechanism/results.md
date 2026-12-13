@@ -369,3 +369,5 @@
 - R940 已证明 [径向极控稠密](results/R940-radial-polar-loads-alone-approximate-the-entire-mirror-even-bending-space-on-the-closed-belt.md) 任小极圈只改一径向分量，实位移在全闭负带逼近任一镜偶无穷小等距变化，有限项可精确。续实球路径。
 
 - R940 已证明 [退化光程的径向横截](results/R940-a-radial-metric-direction-transverse-to-the-optical-row-at-a-stationary-waist.md) 末变号圈前宽ε的纬半径脉冲，光程直接项主阶√ε，二型项O(ε²)，可换解析输入。续真静母变化。
+
+- R940 已证明 [真静母有限调形](results/R940-finite-observations-can-be-varied-on-actual-rotational-metric-spheres-near-either-negative-waist.md) 镜偶带内任意零光程方向可由实际角齐球逼近且任有限测量精确；退化时内带度量只须二阶起一径函。续大腰增幅。
