@@ -28,10 +28,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3074：One anticyclotomic lambda invariant bounds every mixed Selmer fiber and determines the high trace kernels on 389a1
-
-固定 $389\mathrm a1$ 第一条反分圆轴，通常 $\mu=0$ 给任意维混合模在其余变量环自由秩 $l=\lambda_{PW}/2$。每固定其余特征的全纤维有理重数至多 $l$，高主动区间真正取迹簇的整个通常主部有齐次初等因子。[完整证明](results/R3074-one-anticyclotomic-lambda-invariant-bounds-every-mixed-selmer-fiber-and-determines-the-high-trace-kernels-on-389a1.md)。
-
 ### R3075：Polynomially many distinct conductor residues of the unmodified real Heegner quotient on its initial empty components
 
 许多短导子的同时空初段上，固定同余进程的真实相邻点商比两两不同。原实 Heegner 商的导子剩余值数和有理域次数均有幂次下界。[完整证明](results/R3075-polynomially-many-distinct-conductor-residues-of-the-unmodified-real-heegner-quotient-on-its-initial-empty-components.md)。
@@ -39,3 +35,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3076：One global unit modulo $p$ at a single deep division point determines the characteristic-zero original Taylor jet to arbitrary precision
 
 单枚深层连通挠点上一枚整体单位模有理素数的剩余值，确定原单侧测度任意系数精度与前至多 $p-1$ 个 Taylor 系数。[完整证明](results/R3076-one-global-unit-modulo-p-at-a-single-deep-division-point-determines-the-characteristic-zero-original-taylor-jet-to-arbitrary-precision.md)。
+
+### R3077：The direct ordinary Heegner logarithm generates the half-Katz ideal on every sufficiently large split prime without an old ray
+
+所有充分大分裂素数上，直接普通 Heegner 点在完整局部比值域点格中的坐标平方生成原 Katz 理想。实际 Frobenius 生成元令旧特征平凡，逐层标架指数为 $\bar\pi^{2i}$，不再要求旧射线完全分裂。[完整证明](results/R3077-the-direct-ordinary-heegner-logarithm-generates-the-half-katz-ideal-on-every-sufficiently-large-split-prime-without-an-old-ray.md)。
