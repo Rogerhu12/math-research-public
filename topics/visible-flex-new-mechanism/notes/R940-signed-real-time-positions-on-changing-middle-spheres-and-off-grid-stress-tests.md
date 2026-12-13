@@ -449,3 +449,17 @@ Output SHA-256 for focal-2-0.npz and focal-2-1.npz respectively
 
 - 6adee067e740670ad1252af4bc57efa2de8fbacd4ceddefb6a19a05c5431b421
 - 8856ccbf9126f0b3f713199e48f4d9f9ddefc72f41a972e59e32212e7f782243
+
+## Pairwise area decreases while a denser independent focal test still fails
+
+Numerical evidence, [the physical quadrature and peak sweep](https://github.com/Rogerhu12/math-research-public/blob/779977f70f1b0c202b11a09a29722c2699e982fc/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/779977f70f1b0c202b11a09a29722c2699e982fc/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49174897034, archive 16700854726 SHA-256 0af9e43a0bb940cad914dce92ce6c0ef5c7b6953b5b42053f7f983a0526fb6ac. Output area.json SHA-256 72d685e1ee134665a9375f4070658bc394bc4ccd7659d82a433530937185e664. Reconstruct the three preceding iterates of position 2 and the unchanged central embedding. Use 3376 angular intervals on the quadrant and a composite trapezoid in angle. Use Gauss rules of 5 and 11 nodes on each of the 325 radial spans, with the left endpoints additionally tested at zero weight. The volume element in code is the actual area element of the middle, restoring the two derivative normalizations and multiplying by eight for the symmetry copies. Compare the other position to that one, not to a refitted average. The SAMPLE field off prints the final polar indexing offset 26, as the local name was reused after construction of the grid. The actual quadrature node enters Sheet before this reuse. Use the reported physical coordinates of peak sites. Elapsed time there is per single radial fraction.
+
+Use $s\ge q$ for singular values, $J=sq$, $m=\max(1,s,J)$. Integrate $L=\int(2m-1-J)$ and $I=\int((s-1)_++(1-J)_+)$ as in the [short area estimate](../results/R940-area-alone-under-pairwise-shortness-and-the-frozen-input-limit.md). The 11-node estimate of the middle area is 23.06091200.
+
+| added fields | peak ppm | .298699 focal | $10^6 L$ | $10^6 I$ | $10^6\int (J-1)$ |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 0 | 46.30689 | 1.00460742 | 274.8295 | 194.5890 | 17.5098 |
+| 1 | 46.60567 | 1.00449337 | 196.2521 | 148.6535 | 10.3669 |
+| 2 | 46.50022 | 1.00240149 | 188.4342 | 143.5628 | 10.1290 |
+
+The five-node estimate of the final $10^6 L$ is 188.42525. The peak rose slightly but $L$ fell by about 31.4 percent. The last dense focal peak at $(.147683735,.500644801)$ exceeds one. This disproves the practical sufficiency of the preceding sampled slack, subject to numerical precision. Even the location is far from the old coarser peak. No all-material upper bound, time interval or convergence statement follows. Keep both off-grid focal sites and knot lines in subsequent optimization.
