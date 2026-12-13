@@ -37,6 +37,8 @@
 
 ## C exact jet extension
 
+[负带变分消去全部变系数主项与一阶项](results/R940-a-fixed-principal-operator-for-the-moving-belt-and-a-separate-inverse-for-the-material-angles.md)。取 II=ρ(kdt²+dz²)，几何变分化 p_tt+k p_zz=Vp+Wq。材图恢复另解两条定速运输，过单零光滑，|sin(jγ)|≥c/j 时只余一个光程平均条件。 续定同一厚球的Airy及运输双缺、正侧闭合与定幅。
+
 [第八频角共振变号和双四周点](results/R940-the-first-angular-resonance-can-be-controlled-and-two-reversible-orbits-locked-on-thick-half-spheres.md)。原轮廓单锁后余 −.00387964e⁴cos8θ；改 b=1、q=1.75…1.9 与光程兼调，同时真配前 N 腰模和两条可逆四周轨，整四返余 O(e⁸)。 有向Taylor脚本见内。续查更高频的全控与固定幅限。
 
 [负带特征二阶漂移与旋转数的独立锁定](results/R940-the-negative-belt-has-a-nonzero-quadratic-phase-drift-and-a-separate-control-for-the-rotation-number.md)。前 N 真配时原光程留正漂移 2de²，.0261<d<.0267。光程另调 −de²+O(e⁴) 可兼锁旋转数 1/4、一个四周点及其导数 1。 续算非恒四阶共振和真反演。
