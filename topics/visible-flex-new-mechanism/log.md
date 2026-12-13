@@ -292,3 +292,5 @@
 - 2026-12-13 22:00:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [双长端尖弦](results/R940-a-twisted-strip-with-two-long-radial-ends-and-a-true-tube-has-over-six-units-of-tip-chord-gain.md) C¹,¹ 满管体尖弦差>6.7001，D₀<9.9303，材>3.35、像>.784。待释放肩足、光滑及装配。
 
 - 2026-12-13 22:03:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 [只查去标极限管](results/R940-only-the-unmarked-Hausdorff-limit-family-needs-a-uniform-tube-margin.md) 径与两位移保严余时，即使每层焦半径触底，只要全部去标 Hausdorff 极限的管有统一余量仍迫下确界零。再分离活跃体与材料。
+
+- 2026-12-13 22:05:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 [有限弦球分量](results/R940-exact-thick-components-from-finite-chord-and-ball-tests-with-no-distances-to-integrate.md) 固定H有理样点仅检双向三次弦价、点法球；各级H分量的逆极限正是同g厚C¹,¹等距分量。宏观两姿无需跨层相容。续反向恢复全时。
