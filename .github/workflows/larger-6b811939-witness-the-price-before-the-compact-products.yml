@@ -1,0 +1,134 @@
+name: Certify actual contact lower bounds on the pre-product motion
+on:
+  push:
+    branches: [larger-6b811939-physical-1049]
+    paths: [.github/workflows/larger-6b811939-witness-the-price-before-the-compact-products.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  polar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      CHART: 0
+      OPENBLAS_CORETYPE: 'Haswell'
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff --exit-code "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: early-393-wings
+          run-id: 49136079978
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/wings
+      - uses: actions/download-artifact@v4
+        with:
+          name: new-fit-input
+          run-id: 48899753979
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data
+      - uses: actions/download-artifact@v4
+        with:
+          name: actual-secant-movie-3
+          run-id: 48946298906
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/seed
+      - uses: actions/download-artifact@v4
+        with:
+          name: canonical-393-physical-position-movie
+          run-id: 48971977412
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/upper
+      - uses: actions/download-artifact@v4
+        with:
+          name: native-393-closed-basis
+          run-id: 48976802459
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/compiled
+      - uses: actions/download-artifact@v4
+        with:
+          name: fifteen-interval-dynamic-physical-393
+          run-id: 49076058217
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/band
+      - uses: actions/download-artifact@v4
+        with:
+          name: physical-and-implicit-at-early-393
+          run-id: 49098697757
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/project
+      - uses: actions/download-artifact@v4
+        with:
+          name: entire-polar-393-transfer
+          run-id: 49068234558
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/collar
+      - uses: actions/download-artifact@v4
+        with:
+          name: twenty-three-actual-intervals
+          run-id: 49139314878
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/pilot
+      - name: Price the actual positions over every interval, angular direction and radial chart
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/data"
+          cp ../compiled/native393.py native393.py
+          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          python - <<'CERTIFY'
+          from pathlib import Path
+          import hashlib
+          s=Path('../pilot/fifteen.py').read_text().rstrip()+'\n'
+          assert hashlib.sha256(s.encode()).hexdigest()=='eca8c6f0062c829a0cb37872ce1937fca23479c7a4bb2b7353e1927f574e0b10'
+          s=s.replace('range(9,32)','(19,24)')
+          s=s[:s.index('            results.append([*directions')]+r'''            if it in (19,24):
+                          X=norm(V[:,0].transpose(1,2,0))
+                          top=1.+norm(G0.transpose(1,2,0))+np.repeat(errG,NQ+1)[None]
+                          low=(X-np.repeat(eps,NQ+1)[None])/top-1.e-6
+                          a,b=np.unravel_index(np.argmax(low),low.shape)
+                          s,p=divmod(int(b),NQ+1)
+                          angle=(arb.pi()/144)*(s+(1-(arb.pi()*p/NQ).cos())/2)
+                          results.append([float(low[a,b]),it,int(a),s,p,float(rr[a].mid()),float(angle.mid()),float(X[a,b]),float(top[a,b])])
+          '''+s[s.index('        return [float(l.mid()),float(r.mid()),dr,results]'):]
+          s=s[:s.index('    probes=[')]+r'''    assert len(parts)==800 and disk==0
+              targets=[.023134275446070218,.027110418337091425,.3182,.3439892662,.45118,.563622646,.934301902,1.3792675637464469,1.841268035]
+              ids=sorted({j for t in targets for j,(l,r,*_) in enumerate(parts) if float(l.mid())<=t<=float(r.mid())})
+              rows=[]
+              for j in ids:
+                  rec=radial(*parts[j])
+                  assert [v[1] for v in rec[3]]==[19,24]
+                  rows.append((j,rec))
+              f=Path('wide-contacts.json')
+              f.write_text(json.dumps(rows,separators=(',',':'),allow_nan=False)+'\n')
+              for i in range(2):
+                  best=max((a[3][i],j,a[:3]) for j,a in rows)
+                  print('EXACT_OLD_CONTACT',best,sha(f),flush=True)
+          if __name__=='__main__':run()
+          '''
+          compile(s,'contacts.py','exec')
+          Path('contacts.py').write_text(s)
+          CERTIFY
+          python -u contacts.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wide-physical-contacts
+          path: |
+            ${{ runner.temp }}/data/contacts.py
+            ${{ runner.temp }}/data/wide-contacts.json
