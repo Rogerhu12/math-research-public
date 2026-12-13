@@ -399,3 +399,5 @@
 - [初末两张真实法图强迫返环双重覆盖](results/R940-two-true-normal-maps-force-double-coverage-and-a-fourteen-square-radius-return-annulus-at-one-ppm.md)。当前材料粘接下，两时法角图在下口绕方形、上口同号再绕其内域。即使只要求1 ppm，任厚补环首、末真面积均须大于14R²。精确返环另须满足∫|det(S₁−S₀)|>9.84，面积大于2.46R²的部分要同时改变两个形算子方向。
 
 - R940 已证明 [离腰增益与极压](results/R940-a-monotone-quantity-for-the-meridian-gain-and-the-price-at-the-pole.md) 各模(fV)^(j+1)/U^(j−1)在末同正段单增，定极限制高差；无结单调径只需查负环内一点。续二四共振。
+
+- 已证明 [两正弯道在保整双端帽的闭球上互换](results/R940-two-positive-turns-swap-through-a-thick-marked-sphere-with-both-whole-ends.md) 双弧角1.605/.345交替，D₀<9.982、管>1、材>3.022、像>1.509。整双端帽、.20中筒与.10腰同靶，另版八带K±越.05各>.40面积，换主率保三积分。续四侧盘。

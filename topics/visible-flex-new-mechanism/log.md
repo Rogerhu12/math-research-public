@@ -524,3 +524,5 @@
 - 2026-12-13 13:47 UTC. Used the actual two normal angle observations and the orientation of both hard material ends. The missing annulus pays more than fourteen square radii in true area even at one ppm. Its exact shape change must sweep almost a full square in the relative rotation group. [Proof](results/R940-two-true-normal-maps-force-double-coverage-and-a-fourteen-square-radius-return-annulus-at-one-ppm.md).
 
 - 2026-12-13 13:51:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 [离腰增益与极压](results/R940-a-monotone-quantity-for-the-meridian-gain-and-the-price-at-the-pole.md) 各模(fV)^(j+1)/U^(j−1)在末同正段单增，定极限制高差；无结单调径只需查负环内一点。续二四共振。
+
+- 2026-12-13 13:52:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [两正弯道在保整双端帽的闭球上互换](results/R940-two-positive-turns-swap-through-a-thick-marked-sphere-with-both-whole-ends.md) 双弧角1.605/.345交替，D₀<9.982、管>1、材>3.022、像>1.509。整双端帽、.20中筒与.10腰同靶，另版八带K±越.05各>.40面积，换主率保三积分。续四侧盘。
