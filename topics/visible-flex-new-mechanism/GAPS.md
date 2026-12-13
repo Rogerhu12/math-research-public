@@ -68,6 +68,8 @@
 
 [负高斯曲率荷控制任闭浸球与凸壳的面积误差](results/R940-negative-gauss-curvature-prices-the-area-error-of-the-convex-hull-even-for-immersed-spheres.md)。若像落半径B球内，则 |A−A_hull|≤1.5B²∫K₋；即使浸球自交也成立。|S|≤1/r还保证凸壳本身为凸内芯+r球。
 
+[初下盘不仅要有鞍点，还需同一正量的总负K与鞍区面积](results/R940-the-lower-material-disk-of-the-positive-belt-needs-a-uniform-positive-amount-of-negative-gauss-curvature.md)。固定正宽实腰、D上界及e≤.03637时，一切合格两端的初下材料盘满足∫K₋≥η>0。只作凸壳紧性，利用固定上盘的局部正峰及浸球凸壳面积价，不需假充二喷强收敛。
+
 [任有限刚动描述中，每个真实反刚组件都必须以鞍足覆盖整法球](results/R940-every-genuinely-improper-piece-in-a-finite-rigid-endpoint-description-covers-the-normal-sphere-by-saddles.md)。只需逐材至少一种端点刚动，不预设接缝、图册或分片规则。不同刚动交界的真二喷自逼镜平面与零二型；每个非平反刚组件按每个普通法向至少贡献一个负高斯足。真初球 D₀≤10r 时此类组件至多17个，若有正球面积的方向无鞍足则只可能统一正刚。
 
 [全类宏动精化必须有一个整时共用的材料负高斯曲率矩](results/R940-one-finite-material-test-detects-negative-gauss-curvature-throughout-every-thick-macroscopic-refinement.md)。只固定管径比和正材幅，存在有限次数、严格负余和小误差阈，使某个初世界多项式平方在每姿对有号 KdA 的积分同时严格负；允许换靶和真物。对已选材料权另有双球面积卷积的显式 O(√ε) 误差，管归一且权值、梯度、初 Hessian≤1 时，1 ppm 两姿差<.007430 A₀。统一阈值尚无数值。
