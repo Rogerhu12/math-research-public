@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3106（Vanishing of the usual Selmer components at the ramified discriminant prime on every descended pro-p layer）**。容许 $p$ 分歧的 Longo–Vigni 下降。R3102 所得原曲线未分歧单位支在同一 $p$ 的整个通常 Selmer 为零，普通非异常时保持到每个从二次底下降的 pro-$p$ 层。[完整证明](results/R3106-vanishing-of-the-usual-selmer-components-at-the-ramified-discriminant-prime-on-every-descended-pro-p-layer.md)。
+
 - **R3105（Absolute zeta independence at all primes and depths, and the rational prime law of one original half field）**。同一局部完成下仅 $x,-x$ 给同一绝对域，去符号后全部研究素数、全部深度的 Dedekind zeta 素数系数同时线性独立。原平方半域与正规参照域的一次系数差在指定有理素数上的三值分布精确恢复原分母。[完整证明](results/R3105-absolute-zeta-independence-at-all-primes-and-depths-and-the-rational-prime-law-of-one-original-half-field.md)。
 
 - **R3104（The true inverse-weight CM point logarithms measure exactly half the anticyclotomic Katz lambda invariant）**。实际逆权 CM 点商的 $\lambda$ 是反圆分 Katz 的一半。野深足够大时每个反侧权上的真对数赋值完全由该半长给出。[完整证明](results/R3104-the-true-inverse-weight-cm-point-logarithms-measure-exactly-half-the-anticyclotomic-katz-lambda-invariant.md)。
