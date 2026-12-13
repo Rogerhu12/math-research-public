@@ -44,6 +44,8 @@
 
 [任意亏格反刚双口、同心球面截和有效新增口的管半径代价](results/R940-invariant-sphere-cuts-and-the-true-inradius-price-of-an-extra-planar-mouth.md)。三个口镜共过一点则整球截真实转数可验；一截连通且穿至少两真口即排。三叉作X/(1+εz)的全部正则倾角仍排。小于R内径的真平口必是全局图盘，真高≤R−√(R²−d²)，两端都可无冲突平填，不能修复原三口。单反刚载体若真变，任意亏格g均需至少三内口、负曲总量≥4π(g+2)。
 
+[单个反射刚帽已把三叉载体的真闭合初径推出预算](results/R940-even-one-rigid-cap-on-the-three-mouth-saddle-junction-forces-an-oversized-closed-initial-diameter.md)。向内盘的模二指标延至载体每脚两侧的完整开切球；由球内定向射线强迫真初帽脚。原三叉留一刚帽即 D₀/r>10.0406，两帽>11.7726，容许其余件非刚。任二向内刚帽的闭平盘严格避开彼此的口平面；另有平衡口法的双幅下界。
+
 [整闭厚球全时精确保全部材料子午线元和分半真弦](results/R940-one-closed-thick-sphere-preserves-every-meridian-line-element-during-both-large-motions.md)。两刚盖反向转，实体初径<9.85、全管>1、同期材差>3.11、去标>1.49；147456有向盒过整时两主率。此物各真缝和纵线已全部接回，周向还须另改：现材标共同误差≥5/6，即使任意重配自由环仍≥25/47。
 
 [真初闭度量过全部两片硬材弦门](results/R940-a-true-initial-closed-metric-passes-all-hard-pair-distance-tests-with-over-eighty-percent-of-the-Airy-sphere.md)。下盘2.21从平面弱弯，上盘保留原Airy面积>80%，南椭圆β=.37。显式两圆弧补环的初子午路>5.5765，而任相两口极弦<5.419；公靶可直接取真初闭面，整硬域每对过弦下界和短路上界。初径<9.99、管>1、材差>3.01，同刻像差正。另β=.47版保面积>83%，但该版初返路<4.87、末弦>5.36，已排9%误差。[真实底盘的首出圈绕行](results/R940-a-first-exit-angle-excludes-even-2700-ppm-on-the-realized-eighty-percent-Airy-initial-annulus.md)另排β=.37版及一切邻近初度量的0.27%误差；两实盘再用须改初返路或末足。

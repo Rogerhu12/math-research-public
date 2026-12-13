@@ -376,3 +376,5 @@
 - R940 已证明 [球面圆锥二型](results/R940-no-circular-pencil-of-second-forms-on-a-sphere-with-no-flat-points.md) 球面无全平点时任意正余弦二型族恒定。使用定号传播、负次数与支撑直线。续全平过渡。
 
 - 已证明 [双弯全长正K](results/R940-a-smooth-elliptic-and-hyperbolic-material-prescription-along-every-changing-turn.md) 两臂内外整弯同g正区>53.65，连通同g>76.96，内壁1.65外.70，双宏管三积分旧M−O均保。余四盘。
+
+- [单个反射刚帽已把三叉载体的真闭合初径推出预算](results/R940-even-one-rigid-cap-on-the-three-mouth-saddle-junction-forces-an-oversized-closed-initial-diameter.md)。向内盘的模二指标延至载体每脚两侧的完整开切球；由球内定向射线强迫真初帽脚。原三叉留一刚帽即 D₀/r>10.0406，两帽>11.7726，容许其余件非刚。任二向内刚帽的闭平盘严格避开彼此的口平面；另有平衡口法的双幅下界。
