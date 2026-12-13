@@ -406,3 +406,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 已证明 [D 修订双尖的两向实弯平角与八条加宽肩返](results/R940-two-moving-flat-corners-on-each-half-waist-and-eight-wide-shoulder-returns-on-the-revised-torus.md) 修外尖实弯角及宽肩增>9.47共g面积，续盘。
 
 - R940 已证明 [容消极及碰撞的实物标架](results/R940-collisions-and-cancellations-of-labeled-poles-on-closed-material-surfaces.md) C²全局标号无平台、几乎处处实阶时，非零Euler类全刚。环面须不同测地线场在同叶碰极，外边值重合正长。续真分枝。
+
+- 已证明 [D 中切两分量联合弦及端法矢量界](results/R940-a-joint-chord-and-normal-vector-bound-on-a-geodesic-excludes-the-large-flat-corner.md) 修订角区过高，.65相内距>2.473、终相<2.464584，排任何 .003 完成。续释放角高。
