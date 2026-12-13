@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2821（One sign across all study primes and a linear identity of the canonical wild CM measure with the ordinary Brandt measure）**。用第三分裂素数的反圆分塔和两型外素 Rankin 非零，把 R2817 的全部符号统一为一个常数。每个充分大分裂素数自身的典范权一 CM 测度与普通 Brandt 测度也精确相差同一常数。[完整证明](results/R2821-one-sign-across-all-study-primes-and-a-linear-identity-of-the-canonical-wild-cm-measure-with-the-ordinary-brandt-measure.md)。
+
 - **R2820（A point-stable mixed CM tower with a prescribed coordinate at every sufficiently large degree prime）**。混合 CM 塔可预先指定每个充分大的次数素数及其深度。原有理点稳定，有限层通常群限制单射、可除部分相同且余限制满射。[完整证明](results/R2820-a-point-stable-mixed-cm-tower-with-a-prescribed-coordinate-at-every-sufficiently-large-degree-prime.md)。
 
 - **R2819（Exact addition of weak level-raising depths and the full old congruence module at several singular tame primes）**。多个奇异驯素数处的真旧同余模精确分解为 Fricke 符号的双份循环块。各符号的弱升层深度相加。[完整证明](results/R2819-exact-addition-of-weak-level-raising-depths-and-the-full-old-congruence-module-at-several-singular-tame-primes.md)。
