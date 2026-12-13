@@ -87,3 +87,5 @@
 2026-12-13 14:18 UTC Astra-larger-6b811939-20261207 R3390. Tested the residual Hessian in the physical terminal fits. A negative model direction alone did not improve either held-out peak. Continue the whole-sphere metric and thickness checks.
 
 2026-12-13 14:35 UTC Astra-larger-6b811939-20261207 R100013. Condensed superseded publication bookkeeping. The scientific work, original sources, inputs and continuation budgets are unchanged. Continue the whole-sphere metric and thickness checks.
+
+2026-12-13 14:36 UTC Astra-larger-6b811939-20261207 R3184. On the R2151 sphere, compare both signs for the entire 393-knot motion. The unscaled compact correction decreases the global maximum for every positive step and the scaled choice costs less than 1.491365 ppb. Continue the whole-sphere metric and thickness checks.
