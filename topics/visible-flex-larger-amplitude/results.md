@@ -45,3 +45,5 @@
 - [R3414](results/R3414-splitting-a-vector-potential-by-its-monotone-levels.md) 把压力势的单调分量当作坐标，消除双标必须正交的条件。临界半阶标线版对参考球不再需要任何内蕴曲率测试，R3410 也只需双标不同。
 
 - [R3418](results/R3418-all-thirty-eight-intervals-of-the-uncut-physical-refinement.md) B 全部 38 段 R3050 的 V 已证整时 reach >.3307，完整 26 至 38 钟同时加密的真峰由 (566.448,931) 降到 (321.785,520) ppb。
+
+- [R3459](results/R3459-sharper-arithmetic-on-the-existing-whole-motion-grids.md) B 二十姿末三级原实物的第 13 段外真峰夹在 (.4077,.485002) ppb，第 8 段 (.4077,.467)。缩小两张图的算术费用。
