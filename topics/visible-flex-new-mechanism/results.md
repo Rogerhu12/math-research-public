@@ -387,3 +387,5 @@
 - 已证明 [初外壁通量](results/R940-transport-of-the-tangent-planes-rules-out-the-initial-outer-product-of-the-two-turn-sphere-at-one-ppm.md) 双正弯球硬标过端法价，切面通量>.00619超过1 ppm预算.00533。仅锁原初g、高度.10及两中带标。续改初盖。
 
 - R940 已证明 [极点出路](results/R940-the-north-pole-can-escape-the-other-farthest-points-of-a-planar-waist-sphere.md) 单负平腰球最远集除极点外任紧子集不能封住极点。续放大并减整径。
+
+- R940 已证明 [整径缩而腰差增](results/R940-increasing-the-absolute-and-normalized-waist-difference-while-decreasing-the-whole-diameter.md) 单负平腰球极点非最远或最远孤立时可精确a+t、b−t并严格线性减整径，允许连续最远集。续非孤立极点。

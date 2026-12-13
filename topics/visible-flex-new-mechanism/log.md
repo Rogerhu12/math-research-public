@@ -296,3 +296,5 @@
 - 2026-12-13 15:43:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 [极点出路](results/R940-the-north-pole-can-escape-the-other-farthest-points-of-a-planar-waist-sphere.md) 单负平腰球最远集除极点外任紧子集不能封住极点。续放大并减整径。 接口限流后恢复，已补交双轴、极高、盖标与初外壁通量。
 
 - 2026-12-13 15:44:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[双负带实幅](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 放靶.167D丢管且峰3625 ppm。冻靶加入精确一阶后.002D峰.35 ppm，.014D峰17.52。续三区变密及二阶。
+
+- 2026-12-13 15:44:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整径缩而腰差增](results/R940-increasing-the-absolute-and-normalized-waist-difference-while-decreasing-the-whole-diameter.md) 单负平腰球极点非最远或最远孤立时可精确a+t、b−t并严格线性减整径，允许连续最远集。续非孤立极点。
