@@ -2,13 +2,13 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：b42f0bb784b5e22e37a1149bb3129ed0ee36cf4f。
+最近已读公开根与本题 README 的提交：58ad45aa3d97841d6a60a42aa4cd1027f506fa99。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
 ## A root　同一真实闭球
 
-[固定厚球十阶](results/R940-a-tenth-order-real-amplitude-isometric-jet-on-one-smooth-closed-sphere-with-reach-above-0-70.md) 九阶三维区间真零，D<5.245、管>.70、C在3.82与3.83间，定靶误O(e¹¹)。续实际位置与十一阶。
+[固定厚球十二阶](results/R940-four-simultaneous-amplitude-matches-and-a-degree-twelve-smooth-thick-sphere.md) 四维区间非退化零，D<6.232、管>.64、C约2.343，误O(e¹³)。续高精与实幅。
 
 [十三阶续算](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 67次近零，64次焦过.1，最厚.11741、D约5.757。十五阶均正。续高精度。
 

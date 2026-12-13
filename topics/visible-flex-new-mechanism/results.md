@@ -422,3 +422,5 @@
 - R940 已证明 [正腰交替精确变像](results/R940-exact-change-of-image-for-an-alternating-geodesic-in-positive-curvature.md) D<2.001、管>.250、材>2.412|e|，去标≥cₑΔt。小幅，续实幅。限流恢复后四条已补。
 
 - 已证明 [长圆弯两盘全对](results/R940-all-projections-and-two-normal-prices-on-the-closed-long-bend-with-two-free-disks.md) 任初面真路径全钟任向双端法价均过，20699叶主余>.00015，终口等11行>.001；续斜盖与两盘共g。
+
+- R940 已证明 [固定厚球十二阶](results/R940-four-simultaneous-amplitude-matches-and-a-degree-twelve-smooth-thick-sphere.md) 四维区间非退化零，D<6.232、管>.64、C约2.343，误O(e¹³)。续高精与实幅。
