@@ -31,3 +31,5 @@
 - [R3074](results/R3074-signed-transport-on-the-whole-initial-sphere.md) R3058 全初面有号价在 (−16.26,12.28) ppb，居中后两条五降全时界改进至 55.28 与 30.48 ppb，保留 R3085 扩张。
 
 - [R3089](results/R3089-simultaneous-strict-time-drops.md) R2698 十钟同三档，扩张闭弧真峰由 >182.4 经 (2,26.2) 至 <.01 ppb，整程由 >182.4 经 (31.83,182.2) 至 <30.48 ppb，三档全时厚。
+
+- [R3112](results/R3112-exact-bounded-height-interpolation.md) R3088 的有界高度插值改为含梯度的充要条件，可精确转为锥约束并与 R3104 的连续时间检验合并。
