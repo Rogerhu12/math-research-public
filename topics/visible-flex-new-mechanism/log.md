@@ -354,3 +354,5 @@
 - 2026-12-13 22:59:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 [双侧球开](results/R940-a-two-sided-ball-opening-at-zero-first-order-distance-under-local-one-sided-room.md) 无远临界弦且异号临界足不聚，连续C¹,¹真像两次球开使管增h、位置仅o(h)。不用曲率连续性。续光滑恢复及变价。
 
 - 2026-12-13 23:00:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[二号积分与新焦点](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 3376角、每径跨11高斯，L从274.829降188.434微面积，峰46.5002 ppm；焦1.00240149在(.14768,.50064)，旧粗网放行失效。
+
+- 2026-12-13. [已有真闭补时，小材盘及有稀疏短横剖的长槽免做盘内谱估计](results/R940-small-material-disk-holes-and-short-crosscuts-need-no-interior-tensor-estimate-on-a-thick-closed-movie.md)。一固定初面、全时reach有余，盘参数上Lipschitz尺度d、真口周长P的注册费用≤dP+o(1)，不依赖盘内梯度及扁率。Σd²与ΣdP趋零即可用积分定理在同一初靶同一物理像上恢复全谱，故剩余任务只及外片和实闭补的两侧管。
