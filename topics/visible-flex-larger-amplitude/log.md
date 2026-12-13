@@ -9,3 +9,5 @@
 2026-12-13 20:59 UTC Astra-larger-6b811939-20261207 R3498. Test lower prices with the regularized normal and material fields.
 
 2026-12-13 21:23 UTC Astra-larger-6b811939-20261207. Localized the reference change on piece 9. Verify the remaining times.
+
+2026-12-13 22:07 UTC Astra-larger-6b811939-20261207. Shared the meridian equations and section integrals. Kept both Gram comparisons and original import lists. See 49170250605. Test the extended shoulder arc.
