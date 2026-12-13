@@ -1,245 +1,407 @@
-# Position series from a fixed three-ramp sphere, floating-point exploration
 from pathlib import Path
-import numpy as np
-from numpy.polynomial import chebyshev as cheb
-from scipy.linalg import lu_factor,lu_solve,block_diag
-from scipy.optimize import root
-import sys,hashlib,json,time
-def log(tag,**kw):
-    print(tag,json.dumps(kw),flush=True)
-def weights(n):
-    x=-np.cos(np.pi*np.arange(n+1)/n)
-    v=cheb.chebvander(x,n)
-    f=cheb.chebint(np.linalg.inv(v),axis=0)
-    y=cheb.chebvander(x,n+1)@f
-    return .5*(x+1.),.5*(y-y[:1])
-def integrate(blocks):
-    W=block_diag(*blocks)
-    z=0
-    for M in blocks:
-        z+=len(M)
-        W[z:,z-len(M):z]=M[-1,:]
-    return W
-def profile(x,n,width,base):
-    a,t,b,q=x
-    rates=np.array([a,base[0],-1.,q/b])*b
-    phases=np.array([base[1],base[2],t])
-    lengths=phases/np.abs(rates[:3])
-    u,J=weights(n)
-    ramps=(u**4*(35.-84.*u+70.*u*u-20.*u**3)).clip(0.,1.)
-    vals=rates*abs(rates)
-    w=width/b
-    matrices=[];B=[]
-    for j in range(3):
-        L=lengths[j]-w*(1 if j==0 else 2)
-        assert L>0.
-        B.extend([vals[j]*np.ones_like(u),vals[j]+(vals[j+1]-vals[j])*ramps])
-        matrices.extend([J*L,J*(2*w)])
-    W=integrate(matrices)
-    B=np.concatenate(B)
-    I=np.eye(len(B));ones=I[:,0]*0.+1.
-    L=W@(W*B)
-    f=np.linalg.solve(I-L,ones)
-    p=W@(B*f)
-    return f,p,W,B,I,L,q
-def poly(a,b):
-    return np.convolve(a,b)[:len(a)]
-def jets(x,n,width,base,N=7,all_fields=False):
-    f,p,W,B,I,L,q=profile(x,n,width,base)
-    R=2*N+3
-    def end(*d):
-        v=np.zeros(R);v[:len(d)]=d;return v
-    def shift(a):return np.r_[a[1:],0.]
-    alpha,beta=.5*(f[-1]+p[-1]/q),.5*(f[-1]-p[-1]/q)
-    assert alpha>0.
-    v0=1+p*p
-    fp=f*p
-    Yg=end((q*alpha)**2,1.-2*q*q*alpha*beta,(q*beta)**2)
-    Yfp=end(q*alpha**2,0.,-q*beta**2)
-    info={};T={}
-    for k in range(1,(N if all_fields else (N+1)//2)+1):
-        l=2*k
-        factor=lu_factor(I-l*l*L)
-        F=lu_solve(factor,np.ones(len(f)))
-        G=l*(W@(B*F))
-        T[k]=(factor,F,G)
-    test=[];gap=[];waist=[]
-    for d in range(1,N+1):
-        for k in range(d%2,(d if all_fields else min(d,N+1-d))+1,2):
-            H=f*0.;Z=end();M=f*0.;P=end()
-            for j in range(1,d):
-                for i in range(-j,j+1,2):
-                    m=k-i
-                    if abs(m)>d-j:continue
-                    a,b,_,c,g,_=info[j,abs(i)]
-                    r,s,h,t,w,u=info[d-j,abs(m)]
-                    z=np.sign(i*m)
-                    H+=B*a*r-z*b*s
-                    Z+=q*q*poly(c,t)-z*poly(g,w)
-                    if d-j>1:
-                        M+=a*h;P+=poly(c,u)
-            H-=v0*M;Z-=shift(poly(Yg,P))
-            Z[:2]=0.
-            l=2*k
-            A=-fp*H;E=-l*v0*H
-            AT=-shift(poly(Yfp,Z));ET=-l*shift(poly(Yg,Z))
-            w=end();z=end()
-            j=np.arange(1,R)
-            w[1:]=-(ET[1:]+q*AT[1:])/(q*(2*j+l))
-            j=j[j!=k];z[j]=(q*AT[j]-ET[j])/(q*(2*j-l))
-            U=(w-z)/2./q;V=(w+z)/2.
-            if k:
-                factor,F,G=T[k]
-                u=lu_solve(factor,W@(A+l*(W@E)))
-                v=W@(E+l*B*u)
-                den=G[-1]+q*F[-1]
-                if d==k:gap.append(den)
-                delta=v[-1]+q*u[-1]-w.sum()
-                if k==1:
-                    inc=-.5 if d==1 else 0.
-                    test.append(delta+inc*den)
-                else:inc=-delta/den
-                u+=inc*F;v+=inc*G
-                tail=u[-1]-U.sum()
-                U[k]+=tail;V[k]-=q*tail
-                if d==k:waist.append(inc)
-            else:
-                u=W@A;v=f*0.
-            info[d,k]=u,v,H,U,V,Z
-    if not all_fields:return np.array(test)
-    miss=max(max(abs(u[-1]-U.sum()),abs(v[-1]-V.sum())) for u,v,_,U,V,_ in info.values())
-    return info,(f,p,W,B,q,alpha,beta),dict(match=float(miss),rows=test,den=gap,leading=waist,C=1.-2*waist[1])
-def series(d,W):
-    # definite integral over the meridian
-    return (W@d.reshape(len(W),-1)).reshape(d.shape)
-def compose(a,b,N):
-    return np.stack([sum(a[i]*b[j-i] for i in range(j+1)) for j in range(N+1)])
-def polyeval(x,A):
-    z=A[-1].copy()
-    for a in A[-2::-1]:z=a+x*z
-    return z
-def dot(a,b):return (a*b).sum(axis=-1)
-def prepare(info,head,angles,n,N=8):
-    f,p,W,B,q,alpha,beta=head
-    u,I=weights(n)
-    y=1.-u
-    fy=alpha+beta*y*y;py=q*(alpha-beta*y*y)
-    gy=np.hypot(y,py);g=np.hypot(1.,p)
-    rate=np.r_[g/f**2,gy/(q*fy*fy)]
-    Wtot=integrate([W,I])*rate
-    mer=Wtot.sum(axis=1)
-    c=np.r_[p/g,py/gy];s=np.r_[1./g,y/gy]
-    cone=np.r_[f/g,fy/gy]
-    C=np.r_[B,y*0.+q*q]
-    th=np.arange(angles)*(2.*np.pi/angles)
-    rows=np.zeros((N+1,len(mer),angles))
-    kn=rows.copy();kt=rows.copy();km=rows.copy()
-    kn[0]=cone[:,None];kt[0]=(cone**3*C)[:,None]
-    arc=np.zeros((N+1,angles))
-    for (d,k),(a,b,h,A,B,H) in info.items():
-        # u*g0, v*f^2 and H*g0^2 without any angular pole singularities
-        cm=np.cos(2*k*th)*(1 if k==0 else 2)
-        sm=2*np.sin(2*k*th)
-        U=np.r_[a*g**2,gy**2*np.polynomial.polynomial.polyval(y*y,A[1:])]
-        V=np.r_[b*f**2,fy**2*np.polynomial.polynomial.polyval(y*y,B[1:])]
-        Z=np.r_[h*g**4,gy**4*np.polynomial.polynomial.polyval(y*y,H[2:])]
-        kn[d]+=np.outer(cone*U,cm)
-        kt[d]+=np.outer(cone**3*(Z-C*U),cm)
-        km[d]+=np.outer(V,sm)
-        if k:arc[d]+=a[0]*sm/(2*k)
-    # The waist tangent angle is theta plus arc(e).  Use the formal exponential.
-    az=np.zeros(arc.shape,dtype=complex);az[0]=np.exp(1j*th)
-    for d in range(1,N+1):
-        az[d]=sum(j*1j*arc[j]*az[d-j] for j in range(1,d+1))/d
-    # Column order in the meridian system is E,T,N.
-    er=np.column_stack((np.cos(th),np.sin(th),th*0.))
-    et=np.column_stack((-np.sin(th),np.cos(th),th*0.))
-    ez=np.broadcast_to(np.array([0.,0.,1.]),er.shape)
-    E=-c[:,None,None]*er+s[:,None,None]*ez
-    T=np.broadcast_to(et,E.shape)
-    Y=s[:,None,None]*er+c[:,None,None]*ez
-    U=np.stack((E,T,Y),axis=-1)
-    # Integrate the world-frame rotation by coefficient, using its
-    # skew logarithmic derivative expressed in the undeformed frame.
-    A=E[...,None]*Y[...,None,:];A=A-A.swapaxes(-1,-2)
-    B=T[...,None]*Y[...,None,:];B=B-B.swapaxes(-1,-2)
-    coeff=[None]+[kt[d,...,None,None]*A+km[d,...,None,None]*B for d in range(1,N+1)]
-    P=[np.broadcast_to(np.eye(3),U.shape)]
-    for d in range(1,N+1):
-        z=az[d]*np.exp(-1j*th)
-        J=np.zeros((angles,3,3));J[:,0,0]=J[:,1,1]=z.real;J[:,0,1]=-z.imag;J[:,1,0]=z.imag
-        v=sum(P[d-j]@coeff[j] for j in range(1,d+1))
-        P.append(J+series(v,Wtot))
-    del coeff
-    R=np.asarray([D@U for D in P])
-    del P
-    E=R[...,0];T=R[...,1];Y=R[...,2]
-    # Set the horizontal centering of the waist by periodic integration.
-    freq=np.fft.fftfreq(angles,1./angles);freq[0]=1.
-    waist=np.fft.ifft(np.fft.fft(T[:,0],axis=1)/(1j*freq[None,:,None]),axis=1).real
-    X=np.array([series(X,Wtot) for X in E])+waist[:,None]
-    K=[compose(H[...,None],Y,N) for H in (kt,km,kn)]
-    vals=dict(diam=2*np.sqrt(dot(X[0],X[0])).max(),L=mer[-1],
-       pole=max(abs(X[:,-1,:,:]-X[:,-1,0:1,:]).max(),abs(X[:,-1,:,:2]).max()),
-       anchor=(X[:,0,0,0]-X[:,0,angles//4,1]).tolist())
-    return [X,E,T,*K],vals
-def measure(fields,z,d):
-    X,E,T,A,B,C=[polyeval(z,F[:d+1]) for F in fields]
-    a,b,c=dot(E,E),dot(E,T),dot(T,T)
-    det=a*c-b*b
-    if det.min()<1e-5:return None
-    N=np.cross(T,E)/np.sqrt(det)[...,None]
-    u,v,w=dot(N,A),dot(N,B),dot(N,C)
-    p=.5*(u*c-2*b*v+w*a)/det
-    t=np.sqrt(np.maximum(0.,p*p-(u*w-v*v)/det))
-    curv=np.max(np.abs(p)+t)
-    peak=np.max(.5*np.abs(a+c-2)+np.hypot(b,.5*(a-c)))
-    D=2.*np.sqrt(dot(X,X)).max()
-    gap=abs(X[0,0,0]-X[0,X.shape[1]//4,1])
-    return dict(z=z,d=d,D=D,gap=gap,amp=gap/D,reach=1/(D*curv),peak=peak,sup=float(dot(X,N).min()))
+import sys,subprocess,hashlib,time,concurrent.futures,json
+search=r"""
+'use strict';
+const S=10n**180n,D=115,Z=0n;
+function I(x){return typeof x==='number'?BigInt(x)*S:x}
+function plus(x,y){return I(x)+I(y)}
+function neg(x){return -I(x)}
+function sub(x,y){return I(x)-I(y)}
+function mul(x,y,...others){let z=I(x)*I(y)/S;for(let t of others)z=z*I(t)/S;return z}
+function div(x,y){return I(x)*S/I(y)}
+function root(x){let v=x*S,w=v;for(;;){let z=(w+v/w)/2n;if(z>=w)return w;w=z}}
+function series(){return Array(D+1).fill(Z)}
+function total(x){let u=0n;for(let a of x)u+=a;return u}
+function scale(a,t){return a.map(v=>mul(v,t))}
+function add(a,b){return a.map((v,j)=>v+b[j])}
+function conv(a,b,shift=0){
+ let x=series();
+ let k=D,l=D;while(k>0&&!a[k])k--;while(l>0&&!b[l])l--;
+ for(let j=shift;j<=Math.min(D,k+l);j++){
+   let v=0n;
+   for(let i=Math.max(0,j-l);i<=Math.min(j,k);i++)v+=a[i]*b[j-i];
+   x[j-shift]=v/S
+ }
+ return x
+}
+function ode(j,L,r,u0,v0,a=series(),b=series()){
+ // derivatives j*h*v + h*a and j*h*L*u + h*b
+ const x=series(),y=series(),J=mul(j,r),K=mul(J,L);
+ x[0]=I(u0);y[0]=I(v0);
+ for(let l=1;l<=D;l++){
+   x[l]=div(plus(mul(J,y[l-1]),mul(r,a[l-1])),l);
+   y[l]=div(plus(mul(K,x[l-1]),mul(r,b[l-1])),l);
+ }
+return [x,y]}
+function run(t,b,N,detail=false){
+ const h=div(14369191,100000000);
+ const cells=[[t[0],div(1075,10000),1],[div(-15736263,10000000),div(1075,10000),1],
+    [div(185,100),div(63,100),4],[-1,h,1],[t[2],h,1],[-1,mul(3,h),3],[-1,t[1],1]];
+ let finite=[],blocks=[],F=I(1),P=Z,z=Z,w=I(1),v=Z;
+ function forward(x,y,c,s,L){
+   return [plus(mul(x,c),mul(y,div(s,L))),plus(mul(y,c),mul(x,s))]
+ }
+ for(let [a,d,k] of cells){
+   let l=mul(a,b);let dir=l>0n?1:-1;l=mul(l,dir);
+   let L=mul(dir,l,l),r=div(d,mul(l,k));
+   for(let i=0;i<k;i++){
+     let [f,p]=ode(1,L,r,F,P),[c,s]=ode(1,L,r,1,0);
+     let h={L,r,g:conv(p,p),fp:conv(f,p),basis:[],data:[]};
+     h.g[0]=plus(h.g[0],1);
+     let f1=total(f),p1=total(p);
+     z=plus(z,div(total(s),mul(L,F,f1)));
+     F=f1;P=p1;
+     for(let j=1;j<=(detail?10:Math.ceil(N/2));j++){
+       let [a,b]=ode(2*j,L,r,1,0);h.basis[j]=[a,b,total(a),total(b)];
+     }
+     [w,v]=forward(w,v,...h.basis[1].slice(2),L);
+     finite.push(h);
+     if(i===k-1)blocks.push([F,P,z])
+   }
+ }
+ let q=div(neg(v),w),Q=mul(q,q);
+ if(q<=0n)throw Error("end");
+ let a=div(plus(F,div(P,q)),2),c=div(sub(F,div(P,q)),2);
+ let tail={L:Q,fp:series(),g:series(),data:[],end:true};
+ tail.g[0]=mul(Q,a,a);tail.g[1]=sub(1,mul(2,Q,a,c));tail.g[2]=mul(Q,c,c);
+ tail.fp[0]=mul(q,a,a);tail.fp[2]=mul(-1,q,c,c);
+ function source(h,d,k){
+  let H=series(),qH=series(),r=h.end?1:0;
+  for(let e=1;e<d;e++)for(let i=-e;i<=e;i+=2){
+    let j=k-i,f=d-e;if(Math.abs(j)>f)continue;
+    let x=h.data[e][Math.abs(i)],y=h.data[f][Math.abs(j)];
+    H=add(H,scale(conv(x.U,y.U),h.L));
+    if(i&&j)H=add(H,scale(conv(x.V,y.V),-Math.sign(i*j)));
+    if(f>1)qH=add(qH,conv(x.U,y.H))
+  }
+  if(d>2)H=add(H,scale(conv(h.g,qH,r),-1));
 
-def run(spec):
-    import traceback
-    from scipy.optimize import least_squares
-    i,base,x=spec
-    t0=time.monotonic();data=[]
-    for w in cfg['widths']:
-        try:
-            n=cfg['n']
-            def rows(x):
-                v=jets(x,n,w,base)
-                return v*np.array([1.,1.,.4,.02])
-            for trial in range(3):
-                sol=root(rows,x,options=dict(xtol=5e-12,eps=2e-15,factor=.004))
-                if np.linalg.norm(rows(sol.x))<np.linalg.norm(rows(x)):x=sol.x
-                if np.linalg.norm(rows(x))<1e-9:break
-                res=least_squares(rows,x,x_scale='jac',ftol=1.e-13,xtol=1.e-13,gtol=1.e-13,max_nfev=50)
-                x=res.x
-            log("TUNING",idx=i,w=w,x=list(x),rows=rows(x).tolist(),seconds=time.monotonic()-t0)
-            if np.linalg.norm(rows(x))>2e-6:continue
-            for n in cfg["checks"]:
-                info,grid,rec=jets(x,n,w,base,8,True)
-                fields,quality=prepare(info,grid,cfg['angles'],n,8)
-                table=[]
-                for d in (2,4,6,8):
-                    lo=0.;hi=.42
-                    for step in range(26):
-                        z=.5*(lo+hi);v=measure(fields,z,d)
-                        if v and v['peak']<1e-6 and v['reach']>.1:lo=z
-                        else:hi=z
-                    table.append(measure(fields,lo,d))
-                extra=[measure(fields,p,8) for p in cfg['at']]
-                log("ACTUAL_EIGHT",idx=i,w=w,n=n,profile=rec,quality=quality,poss=table,seconds=time.monotonic()-t0)
-                data.append(dict(w=w,x=list(x),n=n,profile=rec,quality=quality,table=table,extra=extra))
-                del fields
-        except Exception as e:
-            traceback.print_exc();log("MISS",idx=i,w=w,why=str(e))
-    f=dst/f'fields{i}.json'
-    f.write_text(json.dumps(data,sort_keys=True))
-    log('MOTION_DATA',idx=i,sha=hashlib.sha256(f.read_bytes()).hexdigest(),count=len(data))
-if __name__=="__main__":
-    import concurrent.futures
+  return {H,A:scale(conv(h.fp,H,r),-1),B:scale(conv(h.g,H,r),-2*k)}
+ }
+ let J=Z,C=Z,M=Z,R=Z,T=Z;
+ for(let d=1;d<=N;d++){
+   for(let h of [...finite,tail])h.data[d]=[];
+   for(let k=d%2;k<=Math.min(d,N+1-d);k+=2){
+     let x=d===1?div(-1,2):Z,y=Z,l=2*k,m=I(1),n=Z;
+     for(let h of finite){
+       let {H,A,B}=source(h,d,k),[U,V]=ode(l,h.L,h.r,x,y,A,B);
+       h.data[d][k]={U,V,H};x=total(U);y=total(V);
+       if(k>1)[m,n]=forward(m,n,...h.basis[k].slice(2),h.L)
+     }
+     let {H,A,B}=source(tail,d,k),U=series(),V=series();
+     for(let j=1;j<D;j++){
+       let w=div(neg(plus(B[j],mul(q,A[j]))),mul(q,2*j+l));
+       let zz=sub(mul(q,A[j]),B[j]);
+
+       let v=j===k?Z:div(zz,mul(q,2*j-l));
+       U[j]=div(sub(w,v),mul(2,q));V[j]=div(plus(w,v),2);
+     }
+     let delta=sub(plus(y,mul(q,x)),plus(total(V),mul(q,total(U))));
+     let s=k>1?div(neg(delta),plus(n,mul(q,m))):Z;
+     let inc=sub(plus(x,mul(m,s)),total(U));
+     if(k>0){U[k]=plus(U[k],inc);V[k]=sub(V[k],mul(q,inc))}
+     tail.data[d][k]={U,V,H};
+     if(k>1){
+       let X=s,Y=Z;
+       for(let h of finite){
+         let z=h.data[d][k],[A,B,c,dd]=h.basis[k];
+         z.U=add(z.U,add(scale(A,X),scale(B,div(Y,h.L))));
+         z.V=add(z.V,add(scale(A,Y),scale(B,X)));
+         [X,Y]=forward(X,Y,c,dd,h.L)
+       }
+     }
+     if(d===2&&k===2)C=sub(1,mul(2,s));
+     if(d===3&&k===1)M=delta;
+     if(d===N&&k===1)J=delta;if(d===5&&k===1)R=delta;if(d===7&&k===1)T=delta;
+   }
+ }
+ const out={q,b,C,M,J,R,T};
+ if(detail){
+  let top=plus(z,div(1,mul(F,plus(P,mul(q,F)))));
+  Object.assign(out,{top,phi:w});
+  blocks.forEach(([f,p,z],i)=>{out['f'+i]=f;out['p'+i]=p;out['z'+i]=z});
+  for(let j=2;j<=10;j++){
+   let a=I(1),c=Z;
+   for(let h of finite)[a,c]=forward(a,c,...h.basis[j].slice(2),h.L);
+   out['d'+(2*j)]=plus(c,mul(q,a))
+  }
+ }
+ return out
+}
+
+function solve(t,details=false){
+ const A=run(t,1,3).M,B=mul(8,run(t,div(1,2),3).M);
+ let b=root(sub(1,div(mul(3,A),mul(4,sub(A,B)))));
+ return {...run(t,b,9,details),A,B}
+}
+
+function read(s){return BigInt(s.replace('.',''))*(S/(10n**BigInt(s.split('.')[1].length)))}
+function val(x){let a=solve(x);return [a.R,a.T,a.J]}
+function inverse(A){
+ const ret=[];
+ for(let i=0;i<3;i++){
+   let a=A[(i+1)%3],b=A[(i+2)%3],w=a.map((z,l)=>a[(l+1)%3]*b[(l+2)%3]-a[(l+2)%3]*b[(l+1)%3]);
+   let det=total(w.map((y,j)=>A[i][j]*y));
+   ret.push(w.map(y=>y*S*S/det))
+ }
+ return ret
+}
+function refine(){
+ let x=['-1.582251919191293','0.10760261773357285','-1.3393799768769832'].map(read);
+ let A=[["-0.2762753937","5.2536938444","-20.4279498917"],["0.1721373932","-1.5187598690","13.8596580079"],["-0.0082232998","0.0044515813","0.2469734994"]].map(r=>r.map(read))
+ let C=inverse(A);
+ for(let it=0;it<11;it++){
+   let v=val(x);
+   let error=Math.max(...v.map(j=>Math.abs(Number(j)/Number(S))));
+   console.error('RESIDUAL '+JSON.stringify({it,error}));
+   if(error<1.e-115)return {x:x.map(String),C:C.map(r=>r.map(String)),v:v.map(String)}
+   if(it===2||it===5){
+     let h=S/(10n**(it===2?31n:79n));
+     A=x.map((_,i)=>{
+       let w=val(x.map((z,j)=>i===j?z+h:z));
+       return w.map((z,j)=>(z-v[j])*S/h)
+     })
+     C=inverse(A)
+   }
+   x=x.map((y,i)=>y-total(v.map((z,j)=>z*C[i][j]))/S)
+ }
+ throw Error('refine');
+}
+console.log(JSON.stringify(refine()));
+
+"""
+bound=r"""
+'use strict';
+// No dependencies. Work at the discontinuous block limit.
+// All variables are intervals of integers in units of 10^(-216).
+const S=10n**216n,D=118;
+const core_I=n=>Array.isArray(n)?n:[BigInt(n)*S,BigInt(n)*S],core_Z=core_I(0);
+const abs=n=>n<0n?-n:n;
+function floor(x,d){if(d<0n)return floor(-x,-d);return x/d-(x%d<0n?1n:0n)}
+function core_plus(a,b){a=core_I(a);b=core_I(b);return [a[0]+b[0],a[1]+b[1]]}
+function core_neg(a){a=core_I(a);return [-a[1],-a[0]]}
+function core_sub(a,b){return core_plus(a,core_neg(b))}
+function core_prod(a,b){
+ let [x,y]=a,[u,v]=b;
+ if(x>=0n)return u>=0n?[x*u,y*v]:v<=0n?[y*u,x*v]:[y*u,y*v];
+ if(y<=0n)return u>=0n?[x*v,y*u]:v<=0n?[y*v,x*u]:[x*v,x*u];
+ if(u>=0n)return [x*v,y*v];
+ if(v<=0n)return [y*u,x*u];
+ let lo=x*v,hi=x*u,b1=y*u,b2=y*v;return [lo<b1?lo:b1,hi>b2?hi:b2]
+}
+function core_round([x,y]){return [floor(x,S),-floor(-y,S)]}
+function core_mul(a,b,...t){let r=core_round(core_prod(core_I(a),core_I(b)));for(let v of t)r=core_round(core_prod(r,core_I(v)));return r}
+function core_div(a,b){
+ let [x,y]=core_I(b);if(x<=0n&&y>=0n)throw Error("zero denominator");
+ return core_mul(a,[floor(S*S,y),-floor(-S*S,x)])
+}
+function core_root(x){
+ function r(v){if(v<0n)throw Error("negative");if(!v)return v;let a=v,b;while((b=(a+v/a)>>1n)<a)a=b;return a}
+ return [r(S*x[0]),r(S*x[1])+1n]
+}
+function core_upper(a){a=core_I(a);return -a[0]>a[1]?-a[0]:a[1]}
+function core_sym(a){let t=core_upper(a);return [-t,t]}
+
+// A two-entry jet carries a value interval and one partial derivative.
+// Unrounded products in convolution have the same layout.
+
+const I=n=>Array.isArray(n)?n:[core_I(n),core_Z], Z=I(0);
+function plus(a,b){a=I(a);b=I(b);return [core_plus(a[0],b[0]),core_plus(a[1],b[1])]}
+function neg(a){a=I(a);return [core_neg(a[0]),core_neg(a[1])]}
+function sub(a,b){return plus(a,neg(b))}
+function prod(a,b){return [core_prod(a[0],b[0]),core_plus(core_prod(a[0],b[1]),core_prod(a[1],b[0]))]}
+function round(a){return [core_round(a[0]),core_round(a[1])]}
+function mul(a,b,...t){let r=round(prod(I(a),I(b)));for(let v of t)r=round(prod(r,I(v)));return r}
+function div(a,b){
+ a=I(a);b=I(b);let z=core_div(a[0],b[0]);
+ return [z,core_div(core_sub(a[1],core_mul(z,b[1])),b[0])]
+}
+function root(a){
+ let w=core_root(a[0]);return [w,core_div(a[1],core_mul(2,w))]
+}
+function sym(a){a=I(a);return a.map(core_sym)}
+function nz(a){return core_upper(a[0])||core_upper(a[1])}
+function series(){return Array(D+1).fill(Z)}
+function add(a,b){return a.map((v,j)=>plus(v,b[j]))}
+function scale(a,t){return a.map(v=>mul(v,t))}
+function total(a){return a.reduce(plus,Z)}
+
+function conv(a,b,shift=0){
+ let z=series(),tail=Z,partial=Z;
+ let A=D,B=D;while(A>0&&!nz(a[A]))A--;while(B>0&&!nz(b[B]))B--;
+ if(shift&&A+B>=D)throw Error("pole degree");
+ for(let j=0;j<=D;j++){
+   if(j>=shift&&j<D){
+    let p=Z;
+    for(let i=Math.max(0,j-B);i<=Math.min(j,A);i++){
+      let u=a[i],v=b[j-i];if(u===Z||v===Z)continue;
+      p=plus(p,prod(u,v))
+    }
+    z[j-shift]=round(p)
+   }
+   if(!shift){partial=plus(partial,sym(b[D-j]));tail=plus(tail,prod(sym(a[j]),partial))}
+ }
+ z[D]=sym(round(tail));return z
+}
+function ode(j,L,r,u0,v0,a=series(),b=series()){
+ // derivatives j*h*v + h*a and j*h*L*u + h*b
+ const x=series(),y=series(),J=mul(j,r),K=mul(J,L);
+ x[0]=I(u0);y[0]=I(v0);
+ for(let l=1;l<=D;l++){
+   x[l]=div(plus(mul(J,y[l-1]),mul(r,a[l-1])),l);
+   y[l]=div(plus(mul(K,x[l-1]),mul(r,b[l-1])),l);
+ }
+ let m=div(sym(J),D),n=div(sym(K),D),den=sub(1,mul(m,n));
+ if(den[0][0]<=0n)throw Error("step");
+ let p=plus(sym(x[D]),sym(div(mul(r,a[D]),D+1))),q=plus(sym(y[D]),sym(div(mul(r,b[D]),D+1)));
+ x[D]=div(plus(p,mul(m,q)),den);y[D]=div(plus(q,mul(n,p)),den);
+ return [x,y]
+}
+function run(t,b,N,detail=false){
+ const h=div(14369191,100000000);
+ const cells=[[t[0],div(1075,10000),1],[div(-15736263,10000000),div(1075,10000),1],
+    [div(185,100),div(63,100),4],[-1,h,1],[t[2],h,1],[-1,mul(3,h),3],[-1,t[1],1]];
+ let finite=[],blocks=[],F=I(1),P=Z,z=Z,w=I(1),v=Z;
+ function forward(x,y,c,s,L){
+   return [plus(mul(x,c),mul(y,div(s,L))),plus(mul(y,c),mul(x,s))]
+ }
+ for(let [a,d,k] of cells){
+   let l=mul(a,b);let dir=l[0][0]>0n?1:-1;l=mul(l,dir);
+   let L=mul(dir,l,l),r=div(d,mul(l,k));
+   for(let i=0;i<k;i++){
+     let [f,p]=ode(1,L,r,F,P),[c,s]=ode(1,L,r,1,0);
+     let h={L,r,g:conv(p,p),fp:conv(f,p),basis:[],data:[]};
+     h.g[0]=plus(h.g[0],1);
+     let f1=total(f),p1=total(p);
+     z=plus(z,div(total(s),mul(L,F,f1)));
+     F=f1;P=p1;
+     for(let j=1;j<=(detail?10:Math.ceil(N/2));j++){
+       let [a,b]=ode(2*j,L,r,1,0);h.basis[j]=[a,b,total(a),total(b)];
+     }
+     [w,v]=forward(w,v,...h.basis[1].slice(2),L);
+     finite.push(h);
+     if(i===k-1)blocks.push([F,P,z])
+   }
+ }
+ let q=div(neg(v),w),Q=mul(q,q);
+ if(q[0][0]<=0n)throw Error("end");
+ let a=div(plus(F,div(P,q)),2),c=div(sub(F,div(P,q)),2);
+ let tail={L:Q,fp:series(),g:series(),data:[],end:true};
+ tail.g[0]=mul(Q,a,a);tail.g[1]=sub(1,mul(2,Q,a,c));tail.g[2]=mul(Q,c,c);
+ tail.fp[0]=mul(q,a,a);tail.fp[2]=mul(-1,q,c,c);
+ function source(h,d,k){
+  let H=series(),qH=series(),r=h.end?1:0;
+  for(let e=1;e<d;e++)for(let i=-e;i<=e;i+=2){
+    let j=k-i,f=d-e;if(Math.abs(j)>f)continue;
+    let x=h.data[e][Math.abs(i)],y=h.data[f][Math.abs(j)];
+    H=add(H,scale(conv(x.U,y.U),h.L));
+    if(i&&j)H=add(H,scale(conv(x.V,y.V),-Math.sign(i*j)));
+    if(f>1)qH=add(qH,conv(x.U,y.H))
+  }
+  if(d>2)H=add(H,scale(conv(h.g,qH,r),-1));
+  if(h.end&&(nz(H[0])||nz(H[1])))throw Error("source degree");
+  return {H,A:scale(conv(h.fp,H,r),-1),B:scale(conv(h.g,H,r),-2*k)}
+ }
+ let J=Z,C=Z,M=Z,R=Z,T=Z;
+ for(let d=1;d<=N;d++){
+   for(let h of [...finite,tail])h.data[d]=[];
+   for(let k=d%2;k<=Math.min(d,N+1-d);k+=2){
+     let x=d===1?div(-1,2):Z,y=Z,l=2*k,m=I(1),n=Z;
+     for(let h of finite){
+       let {H,A,B}=source(h,d,k),[U,V]=ode(l,h.L,h.r,x,y,A,B);
+       h.data[d][k]={U,V,H};x=total(U);y=total(V);
+       if(k>1)[m,n]=forward(m,n,...h.basis[k].slice(2),h.L)
+     }
+     let {H,A,B}=source(tail,d,k),U=series(),V=series();
+     for(let j=1;j<D;j++){
+       let w=div(neg(plus(B[j],mul(q,A[j]))),mul(q,2*j+l));
+       let zz=sub(mul(q,A[j]),B[j]);
+       if(j===k&&(zz.some(u=>u[0]>0n||u[1]<0n)))throw Error("log term");
+       let v=j===k?Z:div(zz,mul(q,2*j-l));
+       U[j]=div(sub(w,v),mul(2,q));V[j]=div(plus(w,v),2);
+     }
+     let delta=sub(plus(y,mul(q,x)),plus(total(V),mul(q,total(U))));
+     let s=k>1?div(neg(delta),plus(n,mul(q,m))):Z;
+     let inc=sub(plus(x,mul(m,s)),total(U));
+     if(k>0){U[k]=plus(U[k],inc);V[k]=sub(V[k],mul(q,inc))}
+     tail.data[d][k]={U,V,H};
+     if(k>1){
+       let X=s,Y=Z;
+       for(let h of finite){
+         let z=h.data[d][k],[A,B,c,dd]=h.basis[k];
+         z.U=add(z.U,add(scale(A,X),scale(B,div(Y,h.L))));
+         z.V=add(z.V,add(scale(A,Y),scale(B,X)));
+         [X,Y]=forward(X,Y,c,dd,h.L)
+       }
+     }
+     if(d===2&&k===2)C=sub(1,mul(2,s));
+     if(d===3&&k===1)M=delta;
+     if(d===N&&k===1)J=delta;if(d===5&&k===1)R=delta;if(d===7&&k===1)T=delta;
+   }
+ }
+ const out={q,b,C,M,J,R,T};
+ if(detail){
+  let top=plus(z,div(1,mul(F,plus(P,mul(q,F)))));
+  Object.assign(out,{top,phi:w});
+  blocks.forEach(([f,p,z],i)=>{out['f'+i]=f;out['p'+i]=p;out['z'+i]=z});
+  for(let j=2;j<=10;j++){
+   let a=I(1),c=Z;
+   for(let h of finite)[a,c]=forward(a,c,...h.basis[j].slice(2),h.L);
+   out['d'+(2*j)]=plus(c,mul(q,a))
+  }
+ }
+ return out
+}
+
+function solve(t,details=false){
+ const A=run(t,1,3).M,B=mul(8,run(t,div(1,2),3).M);
+ let b=root(sub(1,div(mul(3,A),mul(4,sub(A,B)))));
+ return {...run(t,b,9,details),A,B}
+}
+
+const fs=require("fs"),data=JSON.parse(fs.readFileSync(process.argv[2],"utf8")),col=+process.argv[3];
+function point(x){let z=BigInt(x)*10n**36n;return [z,z]}
+const center=data.x.map(point);
+const C=data.C.map(row=>row.map(point));
+const radius=10n**(216n-BigInt(process.argv[4]));
+function image(j){
+ const t=center.map(([x],k)=>[[j<0?x:x-radius,j<0?x:x+radius],core_I(k===j?1:0)]);
+ return solve(t,j>=0);
+}
+let results=image(col);
+let rows=['R','T','J'].map(k=>results[k][Number(col>=0)]);
+let bound=C.map((row,i)=>{
+  let z=core_I(i===col?1:0);
+  for(let k=0;k<3;k++)z=core_sub(z,core_mul(row[k],rows[k]));
+  return core_upper(z)
+});
+let scale=col<0?radius:S;
+let ok=bound.every(x=>x*16n<scale);
+let vals=Object.fromEntries(Object.entries(results).map(([k,x])=>[k,x[0].map(y=>[floor(y,10n**207n).toString(),(-floor(-y,10n**207n)).toString()])]));
+let report={col,ok,units:'1e-9',vals,rows:rows.map(r=>r.map(y=>Number(y)/Number(S))),rel:bound.map(z=>Number(z)/Number(scale))};
+console.log(JSON.stringify(report));
+
+"""
+def check(j):
+    c=subprocess.run(["node","tenbound.js",str(d/"point.json"),str(j),str(cfg["decimals"])],capture_output=True,text=True)
+    if c.returncode:
+        print(c.stderr,flush=True)
+        raise ValueError("box")
+    result=json.loads(c.stdout)
+    f=d/f'column{j}.json'
+    f.write_text(c.stdout)
+    print("CROSS",json.dumps(dict(j=j,passes=result["ok"],rel=result["rel"],rows=result["rows"],sha=hashlib.sha256(f.read_bytes()).hexdigest(),seconds=time.monotonic()-start)),flush=True)
+    if j==0:
+        for k,v in result['vals'].items():
+            print("GEOM",json.dumps(dict(name=k,lo=v[0][0],hi=v[1][1])),flush=True)
+if __name__=='__main__':
     cfg=json.loads(Path(sys.argv[1]).read_text())
-    dst=Path(sys.argv[2]);dst.mkdir(exist_ok=True)
-    with concurrent.futures.ThreadPoolExecutor(3) as pool:
-        list(pool.map(run,[(j,base,np.array(x)) for j,(base,x) in enumerate(cfg['seeds'])]))
+    start=time.monotonic()
+    d=Path(sys.argv[2]);d.mkdir(exist_ok=True)
+    Path("tenbound.js").write_text(bound)
+    Path("tenpoint.js").write_text(search)
+    f=d/"point.json"
+    f.write_bytes(subprocess.run(["node","tenpoint.js"],check=True,stdout=subprocess.PIPE).stdout)
+    print("REFINE",json.dumps(dict(sha=hashlib.sha256(f.read_bytes()).hexdigest(),seconds=time.monotonic()-start)),flush=True)
+    with concurrent.futures.ThreadPoolExecutor(4) as pool:
+        list(pool.map(check,[-1,0,1,2]))
