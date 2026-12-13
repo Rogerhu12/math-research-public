@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3186（The exact Gaussian correction along supersingular Frobenius translates and a linear-degree interpolation of the original first digit）**。惯性处 $[a]+F$ 的真拉回至 $p+1$ 阶恰为原 $C(az)$ 乘 $\exp(-45\kappa az^2)$。所有 $0<Na<p$ 中至多 $(p-5)/2$ 个拉回首位为零，任取 $(p+1)/6$ 个互异立方标记即能恢复原首位和全部低权。[完整证明](results/R3186-the-exact-gaussian-correction-along-supersingular-frobenius-translates-and-a-linear-degree-interpolation-of-the-original-first-digit.md)。
+
 - **R3185（Independent point evaluations over the bounded parameter field and survival of the central order under arbitrary polynomial combinations）**。固定有理非扭点的不同素数倍，每点任取一个逆深度和一个参数导数。所得函数在有界幂级数分式域上代数独立，任意非恒定多项式的最高极系数仍按显式斜率读取原中心阶。一般有界系数对相对比例趋一的本原根成立，有限扩域内系数给逐根精确式。[完整证明](results/R3185-independent-point-evaluations-over-the-bounded-parameter-field-and-survival-of-the-central-order-under-arbitrary-polynomial-combinations.md)。
 
 - **R3184（A Mahler measure removes the ordinary inverse's accumulating local poles and gives an exact complex natural boundary）**。稀疏 Mahler 矩保留原普通竖直四阶判据，并使端点附近各素数的无极半径损失可求和。相应有理系数特化以复单位圆为自然边界。[完整证明](results/R3184-a-mahler-measure-removes-the-ordinary-inverses-accumulating-local-poles-and-gives-an-exact-complex-natural-boundary.md)。
