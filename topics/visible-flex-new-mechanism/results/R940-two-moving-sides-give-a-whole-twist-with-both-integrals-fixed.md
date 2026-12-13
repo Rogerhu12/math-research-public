@@ -31,7 +31,7 @@ Indeed $\sin\alpha(p)=L(p)/(f(a)f(p))$ and $L(p)\partial_a\alpha(p)=p h'(a)$. Th
 Run [the self-contained interval script](../scripts/r940_twisted_box_with_two_integrals.js) with Node or another binary64 JavaScript engine. It requires no external data. For $j=0,\ldots,4095$ use the closed intervals $.19[j,j+1]/4096$. In each interval choose a point $z$ of the $(a,k)$ plane by six Newton predictions at the approximate midpoint. This predictor and the proposed preconditioning matrix $C$ are just binary numbers. Their accuracy is not assumed.
 
 Write $F$ for the two differences above and $\Delta=1/128$. On the square of radius $\Delta$ in maximum norm the script encloses $F(r,z)$ and the full derivative $F_{a,k}$, verifies $\det C<0$ and $\det F_{a,k}<-95$, and bounds for each row $i$
-$
+$$
          \|I-CF_{a,k}\|_\infty<.25,\qquad
          |(CF(r,z))_i|+\Delta\sum_j |(I-CF_{a,k})_{ij}|<.48\Delta .
 $$

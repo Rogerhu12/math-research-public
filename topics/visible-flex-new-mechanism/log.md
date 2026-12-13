@@ -204,3 +204,5 @@
 - 2026-12-13. [双完整盘、恒面积卵及四个滑行曲率段](results/R940-two-large-oval-disks-preserve-both-shoulder-metric-entries-and-every-small-ball-law-while-their-closed-images-change.md)。闭球任两姿像异，D₀<3.12943，管≥.319，末材>.3141D₀；体积、两盘材料面积形式、真正半径的局部球律全恒，且两整肩在同一注册只余一剪，柱高.900真共g。
 
 - 2026-12-13 20:22:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 [真扭盒恒两积分](results/R940-two-moving-sides-give-a-whole-twist-with-both-integrals-fixed.md) 固H,b，改a,k，4096区间证实解析整支，管≥1.01。续同支端标与共同材料面积。
+
+- 2026-12-13 20:24:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 [两积分支十二小刚盘](results/R940-twelve-local-rigid-disks-still-give-both-changes-on-the-equal-integral-twist.md) 随a,k改标记位置，容.0002给D初<9.8，材>.302D且像>.00094。续接负带、整盘面积和光滑化。
