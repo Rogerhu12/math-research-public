@@ -141,39 +141,7 @@ def stage(job,family,prm,sp,design,z,parent,num):
 
 
 def evaluate_frozen(world,times,nx,nq,x,q,ref_times):
-    failures=[]
-    def measured(label,call):
-        try:return call()
-        except (ArithmeticError,ValueError,np.linalg.LinAlgError) as e:
-            failures.append(dict(where=label,**exception(e)))
-            return None
-    world.stored_prefix=measured("independent actual prefix and collars",
-        lambda:probe.independent_prefix_and_collars(world,times,nq))
-    world.stored_endpoint_domain=measured("whole-angular physical endpoint moment domain",
-        lambda:probe.endpoint_moment_domain(world,times,nq))
-    world.stored_width=measured("actual complete matching width on this particular initial field",lambda:probe.whole_shoulder_domain(world,times,nq))
-    data=measured("independent fixed-field Cartesian six-jets",
-        lambda:np.stack([world.read(x,q,t) for t in ref_times]))
-    actual=measured("full measured frozen field on the requested physical phase grid",
-        lambda:probe.measure(world,times,nx,nq))
-    row=dict(success=data is not None and actual is not None,phase_count=len(times),errors=failures,
-             director=world.donor.material,actual_stencil_step=world.step,
-             consistent_prefix_and_stencil=world.stored_prefix,positive_endpoint_domain=world.stored_endpoint_domain,
-             independent_complete_matching_width=world.stored_width)
-    if data is not None:row["sampled_sixjet_sha256"]=sha(raw(data))
-    if actual is not None:
-        keep=("maximum_gram","independent_closed_lip_rows","density_moments","full_second_form",
-              "unpaid_normal_pairs","signed_normal_flow","physical_sections","central_height_transport",
-              "full_width_curvature_transport","central_nonplanar_gram_addresses","curved_interval_three_material_labels","shared_world_rotating_flow","positive_packet_period",
-              "true_cauchy_collars","cartesian_collar_against_prescribed_metric","initial_angular_dependence_and_K",
-              "maximum_endpoint_quadrature_residual","minimum_observed_endpoint_matrix_singular",
-              "hard_transverse_metric_relative","maximum_curvature","maximum_normal_chord","minimum_area")
-        row.update({key:actual[key] for key in keep if key in actual})
-        row["actual_pieces"]=actual["pieces"]
-    clean,invalid=finite_record(row)
-    if invalid:
-        clean.update(success=False,nonfinite_numerical_fields=invalid)
-    return clean,data
+    return terminal.measure_fixed_curved_annulus(exception, finite_record, probe, raw, sha, world, times, nx, nq, x, q, ref_times)
 
 def refine(cur,family,dest,cfg):
     sp=cur["spec"];words=cur["z"];rows=[];sampled=[];final=None
