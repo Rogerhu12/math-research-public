@@ -19,3 +19,5 @@
 - [R3214](results/R3214-intrinsic-bending-law.md) 精确极限在负曲率弯弧满足 $\sqrt{-k}\,g$ 测地线律，第一弯点排除正则零曲率。
 
 - [R3218](results/R3218-remove-the-two-late-dilations.md) B 十三姿与 R2698 二十一姿的联合加密末档整程峰值分别严格降逾 15.04、5.64 ppb，现 <12.19、20.18 ppb。
+
+- [R3160](results/R3160-guided-height-controls.md) 393 钟引导高度检验。第 19 到 20 钟的两张网加入两点预算后费用约 50 ppb。
