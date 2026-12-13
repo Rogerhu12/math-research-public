@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3009（All upper ramification jumps of the actual cyclic norm extensions and the exact unary degree）**。两条实际局部循环扩张自第三层起全部上分歧跳跃为 $p^b-j_D+i(p-1)p^{b-1}$，其中 $j_D=1+(p-1)(\lambda_D+\lceil\lambda_D/(p-1)\rceil)$。相对判别式指数相等恰读原一元度一。[完整证明](results/R3009-all-upper-ramification-jumps-of-the-actual-cyclic-norm-extensions-and-the-exact-unary-degree.md)。
+
 - **R3008（A global height bound for the real Heegner point quotient including the common auxiliary Sha divisor and projective coincidence depths）**。真 Heegner 商的总 Weil 高度加两辅助通常群的公共理想项至多 $\frac14\log q-(\frac14-\eta)\log\log q+O(1)$，且有全处重合深度界。[完整证明](results/R3008-a-global-height-bound-for-the-real-heegner-point-quotient-including-the-common-auxiliary-sha-divisor-and-projective-coincidence-depths.md)。
 
 - **R3007（One rational mixed trace with no conductor denominator and the exact linear index of every regular order prime）**。真权一 Artin 与 Eisenstein 标签取混合迹消去所有导子极。一个有理数的分母仅除角阶，在每个合格阶素数的指数精确给出原一次项损失。[完整证明](results/R3007-one-rational-mixed-trace-with-no-conductor-denominator-and-the-exact-linear-index-of-every-regular-order-prime.md)。
