@@ -30,10 +30,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3092：Unit mu and an effective finite level for the genuine opposite ordinary ray at fixed connected inverse weight
-
-固定连通逆权的反侧普通真射线，在所有平凡于 $\mu_6$ 的驯分量上 $\mu=0$，平凡支有 $n\le(1/6+o(1))p$ 使 $\lambda<p^{n-1}$。[完整证明](results/R3092-unit-mu-and-an-effective-finite-level-for-the-genuine-opposite-ordinary-ray-at-fixed-connected-inverse-weight.md)。
-
 ### R3093：The two quadratic halves of the actual graph have identical division fields at the study places and a global intersection of exact degree
 
 密度 $1/64$ 族的两个平方类半和给两条循环除点塔，在 $\pi$ 同域全分歧，$\bar\pi$ 全裂。单侧下降上跳点为 $1,3,\ldots,2b-1$，全局交次数恰 $p^{\min(b,k_p)}$；无限塔相同恰当原通常主部无限。[完整证明](results/R3093-the-two-quadratic-halves-of-the-actual-graph-have-identical-division-fields-at-the-study-places-and-a-global-intersection-of-exact-degree.md)。
@@ -45,3 +41,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3095：The unit Eisenstein factor removes the entire opposite weight and gives the same valuation for every primitive CM point logarithm
 
 原 Eisenstein 周期为二变量单位，和真 Artin 周期的商完全消掉反侧权。各真本原权二 CM 点的指定对数和有相同赋值。[完整证明](results/R3095-the-unit-eisenstein-factor-removes-the-entire-opposite-weight-and-gives-the-same-valuation-for-every-primitive-cm-point-logarithm.md)。
+
+### R3096：A single old elliptic-unit reference descends the opposite-ray ratio and every primitive ratio is transcendental
+
+在 $K(A[11])$ 完全分裂的普通处，单个固定旧椭圆单位使反侧测度商下降至 $\mathbf Z_p[[Y]]$。剩余商非有理，每个本原野字符处的值超越。[完整证明](results/R3096-a-single-old-elliptic-unit-reference-descends-the-opposite-ray-ratio-and-every-primitive-ratio-is-transcendental.md)。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3096（A single old elliptic-unit reference descends the opposite-ray ratio and every primitive ratio is transcendental）**。在 $K(A[11])$ 完全分裂的普通处，单个固定旧椭圆单位使反侧测度商下降至 $\mathbf Z_p[[Y]]$。剩余商非有理，每个本原野字符处的值超越。[完整证明](results/R3096-a-single-old-elliptic-unit-reference-descends-the-opposite-ray-ratio-and-every-primitive-ratio-is-transcendental.md)。
+
 - **R3095（The unit Eisenstein factor removes the entire opposite weight and gives the same valuation for every primitive CM point logarithm）**。原 Eisenstein 周期为二变量单位，和真 Artin 周期的商完全消掉反侧权。各真本原权二 CM 点的指定对数和有相同赋值。[完整证明](results/R3095-the-unit-eisenstein-factor-removes-the-entire-opposite-weight-and-gives-the-same-valuation-for-every-primitive-cm-point-logarithm.md)。
 
 - **R3094（A unit genus period on the fixed 389 Brandt set and finitely many mixed central zeros over the ramified quadratic field）**。固定 $389\mathrm a1$ 的整 Brandt 属周期为研究 $p$ 单位。伴随扭在分歧二次域两轴无零，混合有限字符仅有限例外，最大仅 $p$ 分歧 pro-$p$ 塔中任意有限层的通常 Selmer 全零。[完整证明](results/R3094-a-unit-genus-period-on-the-fixed-389-brandt-set-and-finitely-many-mixed-central-zeros-over-the-ramified-quadratic-field.md)。
