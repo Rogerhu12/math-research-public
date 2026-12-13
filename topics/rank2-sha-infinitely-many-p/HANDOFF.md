@@ -28,10 +28,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3061：One ordinary integral Stickelberger numerator on the fixed elliptic curve and its exact division depth
-
-在固定 $A=E_{225}$，去掉全部驯野投影和稳定化后，整数和 $\sum[a]\sigma_{a^{-1}}X_b$ 模 $p^b$ 的阶恰 $p^{(b-e_p-\ell\Sha[p^\infty]/2)_+}$。在极大阿贝尔扩张与预选惯性剩余域中同阶。[完整证明](results/R3061-one-ordinary-integral-stickelberger-numerator-on-the-fixed-elliptic-curve-and-its-exact-division-depth.md)。
-
 ### R3062：Rank-zero mixed trace kernels in native wild layers with exact full primary orders and all rational descent depths
 
 固定 $B$ 两条通常 Selmer 恒零的野轴，分离区间的双重取迹核 $P$ 及对偶解析秩、代数秩都零。$\Sha(P^\vee)[p^\infty]$ 有限且长度有精确公式，其双算子全核恰为原曲线的任意精度下降群。[完整证明](results/R3062-rank-zero-mixed-trace-kernels-in-native-wild-layers-with-exact-full-primary-orders-and-all-rational-descent-depths.md)。
@@ -39,3 +35,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3063：Exact conductor lengths and ordinary CM differential values for every character of the horizontal Heegner quotient
 
 对短分裂导子上原水平商的每个非平凡特征，选定处两个真实权一值乘 $q$ 后的赋值分别为两通常分量长度的均值及参考分量的长度。普通 CM 微分算子给商的任意精度。[完整证明](results/R3063-exact-conductor-lengths-and-ordinary-cm-differential-values-for-every-character-of-the-horizontal-heegner-quotient.md)。
+
+### R3064：The exact wild valuation of one physical tame logarithm and a single global unit detecting both small original Iwasawa degrees
+
+取一枚二层连通挠点，只做驯投影。低阶时原对数的野赋值恰 $(p-1)\lambda_p+p$，一枚整体单位可区分 $\lambda_p=2,3$ 与更高阶。[完整证明](results/R3064-the-exact-wild-valuation-of-one-physical-tame-logarithm-and-a-single-global-unit-detecting-both-small-original-iwasawa-degrees.md)。
