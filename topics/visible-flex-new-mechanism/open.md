@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[纵轴扭铰达锐曲率价](results/R940-a-longitudinal-twist-between-two-flat-seats-has-sharp-unit-curvature-cost.md)。任 $W<B$ 可取正宽同度量，转率 $[-W,W]$，管大于 $1/B$，六个端条件及两平座精确。 内脉冲用正负交替和微偏守长度，八块号消二次矩。接偏心腰及两刚端。
+
 [单一同度量盘占任意接近全面积](results/R940-one-exact-material-disk-of-arbitrarily-near-full-area-on-a-thick-sphere-moving-over-forty-percent.md)。径小于 9.906、管大于 1，材动大于 .408D，像变正。整球保面积形式及平行体积，余盘伸长超额积分却必大于 400。 八标跨端一切姿全程余 .20。续改为有限非平扭带，放开邻圈滑差。
 
 [任意重标都迫平圆跨越正肩](results/R940-two-side-marks-force-a-flat-circle-across-the-positive-shoulder-of-the-flared-shell.md)。增宽壳只留两侧标仍排 100 ppm，标容 .01，壳容 3 微单位。 由短径把同一平带上的两点迫到正带两边，续改两侧姿态以消此跨越。
