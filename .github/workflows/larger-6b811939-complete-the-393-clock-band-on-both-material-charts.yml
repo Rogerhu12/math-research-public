@@ -1,0 +1,315 @@
+name: Complete both closed charts for 23 physical intervals
+on:
+  push:
+    branches: [larger-6b811939-physical-1049]
+    paths: [.github/workflows/larger-6b811939-complete-the-393-clock-band-on-both-material-charts.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  polar:
+    strategy:
+      fail-fast: false
+      matrix:
+        chart: [0, 1]
+        part: [0, 1, 2]
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    env:
+      CHART: ${{ matrix.chart }}
+      PART: ${{ matrix.part }}
+      OPENBLAS_CORETYPE: 'Haswell'
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff --exit-code "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: early-393-wings
+          run-id: 49136079978
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/wings
+      - uses: actions/download-artifact@v4
+        with:
+          name: new-fit-input
+          run-id: 48899753979
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data
+      - uses: actions/download-artifact@v4
+        with:
+          name: actual-secant-movie-3
+          run-id: 48946298906
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/seed
+      - uses: actions/download-artifact@v4
+        with:
+          name: canonical-393-physical-position-movie
+          run-id: 48971977412
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/upper
+      - uses: actions/download-artifact@v4
+        with:
+          name: native-393-closed-basis
+          run-id: 48976802459
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/compiled
+      - uses: actions/download-artifact@v4
+        with:
+          name: fifteen-interval-dynamic-physical-393
+          run-id: 49076058217
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/band
+      - uses: actions/download-artifact@v4
+        with:
+          name: physical-and-implicit-at-early-393
+          run-id: 49098697757
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/project
+      - uses: actions/download-artifact@v4
+        with:
+          name: entire-polar-393-transfer
+          run-id: 49068234558
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/collar
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: all-closed-early-*
+          run-id: 49103891532
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/prior/full
+      - uses: actions/download-artifact@v4
+        with:
+          name: all-closed-early-0-1
+          run-id: 49125180160
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/prior/odd
+      - uses: actions/download-artifact@v4
+        with:
+          name: twenty-three-actual-intervals
+          run-id: 49139314878
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/pilot
+      - name: Price the actual positions over every interval, angular direction and radial chart
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/data"
+          cp ../compiled/native393.py native393.py
+          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          python - <<'RESTORE'
+          from pathlib import Path
+          import hashlib
+          src=Path('../pilot/fifteen.py').read_text().rstrip()+'\n'
+          assert hashlib.sha256(src.encode()).hexdigest()=='eca8c6f0062c829a0cb37872ce1937fca23479c7a4bb2b7353e1927f574e0b10'
+          src=src[:src.index('    probes=[')]
+          src=src.replace('    def radial(l,r,d,i,cap):','    def radial(l,r,d,i,cap,work):')
+          src=src.replace('        for it in range(9,32):\n            base=', '        for it in work:\n            base=')
+          assert src.count('for it in work:')==1 and src.count('i,cap,work):')==1
+          src+=r'''    part=int(os.environ['PART'])
+              assert len(parts)==[800,497][disk] and part in range(3)
+              prior={};sources={}
+              tags=[['0e22f320fa16a09843560d28cb1cbad38c9dc95c974d31eed4c45cf19c570250','fde48a1ca6d475906debd34c6a8289187ac3fef323cf7a1b692ced9a18bb4dba'],
+                    ['420ff760c0f198f6a211f828f21e1061f944094decf1a27631d7da7c466ce52c','d81bd19b8e77229d3692f6bf161dc4a05427ba6fbb825725099726f47c71867e']]
+              def restore(f,expected):
+                  s=sha(f);assert s==expected
+                  sources[f.name]=s
+                  return json.loads(f.read_text())
+              for p in range(2):
+                  f=next(Path('../prior').rglob('all-closed-early-%d-%d-certified.json'%(disk,p)))
+                  payload=restore(f,tags[disk][p])
+                  assert payload['chart']==disk and payload['part']==p
+                  for i,(l,r,d,vals) in payload['rows']:
+                      assert i not in prior and i%2==p and len(vals)==15
+                      prior[i]=([l,r,d],{k:v[0] for k,v in enumerate(vals,12) if 13<=k<26})
+              assert len(prior)==len(parts)
+              fit=restore(Path('../pilot/wing-strips-%d.json'%disk),['92c90dec040db1de1abb4d7c65ff1aff466404b947d9d12bf805b611872aa407','27e8d5d2fb78406e997532bbb62ae9a9c66ab8c39d7c4c58eb84f6c3cfe1063e'][disk])
+              assert fit['chart']==disk
+              pilot=dict(fit['rows'])
+              out=[];start=time.monotonic();done=0
+              name='band-%d-%d'%(disk,part)
+              for j in range(part,len(parts),3):
+                  l,r,d,*_=parts[j];span=[float(l.mid()),float(r.mid()),2*d]
+                  oldspan,old=prior[j];assert span==oldspan
+                  if j in pilot:
+                      rec=pilot[j]
+                      assert rec[:3]==span and len(rec[3])==23
+                      fresh=dict(enumerate(rec[3],9))
+                  else:
+                      work=[k for k in range(9,32) if k not in old or max(old[k])>TARGET]
+                      rec=radial(*parts[j],work)
+                      assert rec[:3]==span
+                      fresh=dict(zip(work,rec[3],strict=True))
+                      done+=len(fresh)
+                  bounds=[]
+                  for k in range(9,32):
+                      assert k in old or k in fresh
+                      pairs=([old[k]] if k in old else [])+([fresh[k][0]] if k in fresh else [])
+                      bounds.append([min(v) for v in zip(*pairs,strict=True)])
+                  high=max((max(a),k,a) for k,a in enumerate(bounds,9))
+                  out.append([j,span,bounds,fresh if j not in pilot else 'pilot'])
+                  if len(out)%20==0 or high[0]>TARGET+.001:
+                      print('BAND_STRIP',disk,part,j,len(out),high,done,round(time.monotonic()-start,1),flush=True)
+                  if len(out)%30==0:
+                      Path(name+'-partial.json').write_text(json.dumps(out,separators=(',',':'),allow_nan=False)+'\n')
+              f=Path(name+'.json')
+              f.write_text(json.dumps(dict(chart=disk,part=part,sources=sources,rows=out),separators=(',',':'),allow_nan=False)+'\n')
+              print('BAND_WORKER',disk,part,len(out),done,max((max(a),j,k) for j,span,b,_ in out for k,a in enumerate(b,9)),sha(f),flush=True)
+          if __name__=='__main__':run()
+          '''
+          compile(src,'band.py','exec')
+          Path('band.py').write_text(src)
+          RESTORE
+          python -u band.py &
+          child=$!
+          while kill -0 "$child" 2>/dev/null; do
+            for j in $(seq 1 250); do
+              if ! kill -0 "$child" 2>/dev/null; then break; fi
+              sleep 9
+            done
+            if kill -0 "$child" 2>/dev/null; then
+              (
+                cd "$RUNNER_TEMP/readout-repo"
+                until git pull --rebase origin main; do sleep 10; done
+                git diff --exit-code 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6 origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+                echo "READ_HEAD $(git rev-parse origin/main)"
+              )
+            fi
+          done
+          wait "$child"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: actual-393-band-${{ matrix.chart }}-${{ matrix.part }}
+          path: |
+            ${{ runner.temp }}/data/band-*.json
+            ${{ runner.temp }}/data/band.py
+  collect:
+    needs: polar
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff --exit-code "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: actual-393-band-*
+          path: all
+      - name: Verify all chart indices and balance the 23 signed bounds
+        run: |
+          set -euo pipefail
+          cat > collect.py <<'SUMMARY'
+          from pathlib import Path
+          import json,hashlib,math
+          from fractions import Fraction as F
+          from math import nextafter,inf
+          def up(a):return nextafter(float(a),inf)
+          def down(a):return nextafter(float(a),-inf)
+          D=10**9
+          K=2**55
+          def solve(rows,lock=False):
+              pairs=[]
+              for k in range(393):
+                  a,b=[max(z) for z in zip(*rows[max(k-1,0):k+1],strict=True)]
+                  assert min(D-a,D+b)>0
+                  def cost(n):
+                      q=F(n,K)
+                      return max(a-q*(D-a),b+q*(D+b))
+                  center=K*(a-b)/(2*D+b-a)
+                  i=center.numerator//center.denominator
+                  pinned=k<=9 or k>=32
+                  L=cost(0) if pinned else cost(center)
+                  choices=[0] if pinned else [i,i+1]
+                  best=min(choices,key=lambda j:(cost(j),abs(j)))
+                  assert abs(F(best,K))<F('6e-9')
+                  pairs.append([best,cost(best),L])
+              top=max(t for n,t,l in pairs)
+              lower=max(l for n,t,l in pairs)
+              # Reduce the count of changed poses, then their absolute amplitudes.
+              use=[];bounds=[]
+              for k,(n,z,l) in enumerate(pairs):
+                  a,b=[max(v) for v in zip(*rows[max(k-1,0):k+1],strict=True)]
+                  x=K*(a-top)/(D-a);y=K*(top-b)/(D+b)
+                  lo=-((-x.numerator)//x.denominator)
+                  hi=y.numerator//y.denominator
+                  assert lo<=n<=hi
+                  v=max(lo,min(0,hi))
+                  q=F(v,K)
+                  assert abs(q)<F('6e-9') and abs(v)<=abs(n)
+                  use.append(v)
+              assert use[0]==use[-1]==0
+              for j,(a,b) in enumerate(rows):
+                  values=[]
+                  for n in use[j:j+2]:
+                      q=F(n,K);values.extend((a-q*(D-a),b+q*(D+b)))
+                  bounds.append(max(values))
+              assert max(bounds)==top and lower<=top
+              return dict(upper=up(top),infimum=down(lower),gap=up(top-lower),qnum=use,
+                 maxnum=max(map(abs,use)),count=sum(n!=0 for n in use),
+                 largest=[[j,up(a),up(b),up(bounds[j]),use[j],use[j+1]] for j,(a,b) in
+                     sorted(enumerate(rows),key=lambda x:-bounds[x[0]])[:24]],pieces=[up(x) for x in bounds])
+
+
+          rows={};proof={};inputs={}
+          for d,n in enumerate((800,497)):
+              for p in range(3):
+                  f=next(Path('all').rglob('band-%d-%d.json'%(d,p)))
+                  doc=json.loads(f.read_text())
+                  assert doc['chart']==d and doc['part']==p
+                  proof[f.name]=hashlib.sha256(f.read_bytes()).hexdigest()
+                  for k,v in doc['sources'].items():
+                      assert inputs.setdefault(k,v)==v
+                  assert [v[0] for v in doc['rows']]==list(range(p,n,3))
+                  for j,span,b,fresh in doc['rows']:
+                      assert len(b)==23 and all(len(z)==2 and all(map(math.isfinite,z)) for z in b)
+                      rows[d,j]=b
+                      if fresh=='pilot':continue
+                      for t in range(9,32):
+                          if t<13 or t>=26:
+                              assert fresh[str(t)][0]==b[t-9]
+              peak=max((max(a),i,t,a) for i in range(n) for t,a in enumerate(rows[d,i],9))
+              print('BAND_CHART',d,n,peak,flush=True)
+          assert len(rows)==1297
+          raw=[[max(b[i][s] for b in rows.values()) for s in (0,1)] for i in range(23)]
+          unscaled=max(map(max,raw))
+          grid=[[F(0),F(0)] for _ in range(392)]
+          grid[9:32]=[[F(a),F(b)] for a,b in raw]
+          opt=solve(grid)
+          assert not any(opt['qnum'][:10]+opt['qnum'][32:])
+          print('BAND_SIGNS',raw,flush=True)
+          print('BAND_BALANCE',unscaled,opt['upper'],opt['count'],opt['maxnum'],opt['largest'][:6],flush=True)
+          f=Path('signed-band-393.json')
+          f.write_text(json.dumps(dict(table=raw,unscaled=unscaled,balanced=opt,den=K,proof=proof,inputs=inputs),allow_nan=False,separators=(',',':'))+'\n')
+          print('BAND_DONE',len(rows),len(proof),len(inputs),hashlib.sha256(f.read_bytes()).hexdigest(),flush=True)
+          SUMMARY
+          python -u collect.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: certified-393-band
+          path: |
+            collect.py
+            signed-band-393.json
