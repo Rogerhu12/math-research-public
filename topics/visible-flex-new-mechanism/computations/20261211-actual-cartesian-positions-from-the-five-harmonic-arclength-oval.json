@@ -69,7 +69,7 @@
   0.958,
   1
  ],
- "continuation": "Use the decreasing polar coordinate in de Casteljau subdivision. The left child starts at the larger 1-v. Check every angular and radial span for the physical map. Resume after interruption of run 49164042389. On identical physical positions certify consecutive region 2 of three across the quadrant.",
+ "continuation": "Use the decreasing polar coordinate in de Casteljau subdivision. The left child starts at the larger 1-v. Check every angular and radial span for the physical map. Resume after interruption of run 49164042389. On identical physical positions certify consecutive region 3 of three across the quadrant.",
  "perimeter_scale": 1.0477,
  "arclength_modes": [
   1.2862,
@@ -2267,5 +2267,5 @@
   0.000001015,
   0.000001035
  ],
- "slice": 1
+ "slice": 2
 }
