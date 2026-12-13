@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2795（The exact integral Hecke denominator of the original CM projector at every large divisor of the tame level minus one）**。每个大 $t\mid q-1$ 上旧 CM 投影在两种整 Hecke 代数与整上同调格的分母理想完全相同，恰为 $((q+1)^2-a_q(B)^2)\mathbf Z_t$，含升层处。[完整证明](results/R2795-the-exact-integral-hecke-denominator-of-the-original-cm-projector-at-every-large-divisor-of-the-tame-level-minus-one.md)。
+
 - **R2794（Integral small resolvents for the actual Weil radicals of every usual Selmer lift）**。任意通常 lift 的真实 Weil 坐标有整代表 $a=\beta^n$，所有共轭 $|\beta|\le(2n)^{C_E}$。非零坐标在全挠域上所有代表的高度至少 $c_E n$，上下界只差对数。[完整证明](results/R2794-integral-small-resolvents-for-the-actual-weil-radicals-of-every-usual-selmer-lift.md)。
 
 - **R2793（Exact square divisibility over arbitrary inert point fields from the two complementary angular rank patterns）**。在 $E_{225}$ 的任意大惯素 $p$，原周期 $p^m$、任意点域及任意模挠块系，块数 $e$ 与大小 $b$ 无条件满足 $v_p(b)\ge2(m-v_p(e))_+$，无素外次数限制。纯野秩零层与图上逆扭点的奇层支撑互补，首野层无需秩假设。亦得源像次数的精确下界。[完整证明](results/R2793-exact-square-divisibility-over-arbitrary-inert-point-fields-from-the-two-complementary-angular-rank-patterns.md)。
