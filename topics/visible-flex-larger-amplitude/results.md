@@ -59,3 +59,5 @@
 - [R3098](results/R3098-first-secant-thickness-on-both-fixed-metrics.md) R2874 首档及其十三姿版本 R2970 已有全程 reach >.3307。
 
 - [R3102](results/R3102-whole-motion-on-the-four-clock-metric.md) R3002 初面与 1/3、31/48 两姿接回整程，reach >.3307，误差 <196.4 ppb。
+
+- [R3111](results/R3111-fifteen-retained-intervals-of-the-rational-b-motion.md) B 有 15 个原闭段真峰 <1.519 ppb，整程降峰只余 11 段须重估或替换。
