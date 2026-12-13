@@ -91,4 +91,17 @@ function visit(u, v, q, d) {
   for (const a of [0,d/2]) for (const b of [0,d/2]) for (const c of [0,d/2]) visit(u+a,v+b,q+c,d/2);
 }
 visit(0,0,0,n);
-console.log(JSON.stringify({old,n,boxes,leaves,tables:tables.size,minimum100000:Math.floor(1e5*least)}));
+let opposite = 100;
+for (let i = 0; i <= n; i += 8) for (let j = 0; j <= n; j += 8) {
+  const chord = hypot(F/2+R[2*i], A+R[2*j], Y[2*i]+Y[2*j]);
+  opposite = Math.min(opposite, hypot(ell+pi*b/2,(2*n-i-j)*mesh)-chord);
+  for (let r = Math.max(i,j); r <= n; r += 8) {
+    const val = hypot(ell+pi*R[2*r]/2,(2*r-Math.abs(i-j))*mesh);
+    opposite = Math.min(opposite,val-chord);
+  }
+}
+if (!(opposite > .26)) throw Error('opposite sides');
+console.log(JSON.stringify({
+  old,n,boxes,leaves,tables:tables.size,minimum100000:Math.floor(1e5*least),
+  oppositeGrid100000:Math.floor(1e5*opposite)
+}));
