@@ -516,3 +516,5 @@
 - 2026-12-13 19:22:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 [弯曲渐近弧必带直纹条](results/R940-a-curved-asymptotic-arc-with-an-orthogonally-ruled-strip-at-a-stalled-peak.md) 无双饱和开片时最远支撑点任近有H=0渐近弧，向其主法方向出一整饱和直纹条并有Jacobi曲率价。续用实物。
 
 - 2026-12-13 19:24:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 [正秩一释放应力](results/R940-releasing-every-equilibrium-by-rank-one-additions-off-the-mirrors.md) C²任峰允许加有限正秩一即可严格降，支撑可限双号邻域且离全部镜线、重根，两个相位方向导数皆非零。续实造。
+
+- 2026-12-13 19:26:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 [C²真改形降任意峰](results/R940-a-strict-peak-decrease-by-actual-arbitrarily-small-C2-changes-of-the-surface.md) 法波n⁻²、切补n⁻³同时消两特征线的所有和差振荡，含应力、镜与重根，保严管。续全时与极限。
