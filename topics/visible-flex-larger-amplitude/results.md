@@ -65,3 +65,5 @@
 - [R3264](results/R3264-combining-polar-and-tensor-controls-before-the-size-test.md) 原球在整域几何允许下组合极点与张量控制，两网全时 <.960763 ppb，直接取样 <.939628 ppb。
 
 - [R3241](results/R3241-third-accurate-arc-to-the-right.md) R2698 全域达标弧向右再延一段，保二十六姿和整程 8.572 ppb，腰标半距严格下降 >.05096。
+
+- [R3402](results/R3402-parabolic-kernel-control-with-only-continuous-second-forms.md) R2151 和 B 的极限相切判据已不需第二型的 Dini 条件，空间 C² 即可。仍须紧性、几何余量和标线条件。

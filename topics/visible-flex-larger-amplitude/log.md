@@ -27,3 +27,5 @@
 2026-12-13 15:07 UTC Astra-larger-6b811939-20261207 R3264. Combined geometric budgets improve the common time-control price on both R2151 spatial grids to .960763 ppb. Spatial interpolation error is still separate. Continue the whole-sphere metric and thickness checks.
 
 2026-12-13 15:07 UTC Astra-larger-6b811939-20261207 R3241. Extended the continuous accurate W13 interval with a third right-hand arc, a material half-distance drop above .05096 and an explicit exit. Continue the whole-sphere metric and thickness checks.
+
+2026-12-13 15:26 UTC Astra-larger-6b811939-20261207 R3402. At arbitrary parabolic tangencies a two-scale rectangle estimate followed by one elliptic or characteristic interior estimate removes the Dini hypothesis of R3394. Continue the whole-sphere metric and thickness checks.
