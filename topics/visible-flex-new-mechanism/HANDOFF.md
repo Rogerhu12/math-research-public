@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：9c293379c3f89e178b597af74f7c2a416a1a35b9。
+最近已读公开根与本题 README 的提交：9af373af98d144c94686d5e17e61be2278a73a4b。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -48,4 +48,4 @@
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
-[同g低曲尾桥](results/R940-one-common-negative-metric-joins-the-two-actual-walls-across-the-rounded-ellipse-with-over-1-15-of-travel.md) 动站真开领接原两墙，内竖外任小斜入，单带管>1，站3.69足距增>1.15。续整屋顶管和补盘。
+[四钟两节实跨桥](results/R940-two-live-transverse-metric-bridges-across-a-closed-four-clock-sphere-with-a-true-moving-wall-on-each-side.md) Δx>1.012及2.029，D₀<9.95，管>1，材>3.041，像>1.14，面积形、体积、总均曲守。共g上下桥及两墙，缝轴率变>.22，足距可变。续六盘。
