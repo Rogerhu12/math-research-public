@@ -12,11 +12,11 @@ function tree(rows,depth=0){
  const k=[0,1,2].sort((i,j)=>(b[j+3]-b[j])-(b[i+3]-b[i]))[0];rows.sort((a,b)=>(a[k]+a[k+3])-(b[k]+b[k+3]));
  const m=rows.length>>1;return {b,size:rows.length,left:tree(rows.slice(0,m),depth+1),right:tree(rows.slice(m),depth+1)};
 }
-function test(A,B,upper,cut){
+function test(A,B,upper,cut,allowUpwardMotion=true){
  let val=upper?0:Infinity,visits=0,pending=0,example=null;const cut2=cut*cut;
  function quantity(a,b){let d=0;for(let i=0;i<3;i++){let t;
   if(upper)t=Math.max(Math.abs(a[i]-b[i+3]),Math.abs(a[i+3]-b[i]));
-  else t=i===2?Math.max(0,b[i]-a[i+3]):Math.max(0,b[i]-a[i+3],a[i]-b[i+3]);
+  else t=allowUpwardMotion&&i===2?Math.max(0,b[i]-a[i+3]):Math.max(0,b[i]-a[i+3],a[i]-b[i+3]);
   d+=t*t;}return d;}
  function positive(d){return upper?d<cut2:d>cut2;}
  function keep(d){val=upper?Math.max(val,d):Math.min(val,d);}
@@ -98,4 +98,4 @@ function verify(F=1536,subdivision=20,nb=48,angular=1){
   newInnerOldOuter:test(outer,inside,false,1745000),newOuterOldInner:test(inner,outside,false,1745000),initialDiameter:test(inner,inside,true,6917000)};
 }
 if(require.main===module){const v=verify();console.log(JSON.stringify(v,null,2));if(v.newInnerOldOuter.pending||v.newOuterOldInner.pending||v.initialDiameter.pending)throw Error('unresolved flare');}
-module.exports={verify,sectors};
+module.exports={verify,sectors,tree,test};
