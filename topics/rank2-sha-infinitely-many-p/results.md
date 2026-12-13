@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3147（All deep translates of the inverse-weight kernel in one usual Sha tower stabilize at rank-zero central components）**。真逆权沙群第 $j$ 个野平移核的大小，是原平移 Selmer 阶数除以局部像阶的平方。所有 $j\ge3$ 核在深层稳定为有限群。[完整证明](results/R3147-all-deep-translates-of-the-inverse-weight-kernel-in-one-usual-sha-tower-stabilize-at-rank-zero-central-components.md)。
+
 - **R3146（Simultaneous isolation of every usual primary group in all subfields of one cyclic field with many comparable prime factors）**。引用 R3138 所指素数分布预印本，无穷多个尺度可取同区间 $\gg\log Y/\log\log Y$ 个点稳定素导子域 $K_i$。在合成域任一子域 $L$，整个通常 $p_i$ 主部及 Selmer 均来自 $K_i\cap L$，原初等因子只在自己的轴上升一级。[完整证明](results/R3146-simultaneous-isolation-of-every-usual-primary-group-in-all-subfields-of-one-cyclic-field-with-many-comparable-prime-factors.md)。
 
 - **R3145（A square root diameter bound for every finite Eisenstein module with a unit-stable generating set）**。任意有限 Eisenstein 模 $H$，若 $S$ 含零、六单位稳定且生成，$R=|H|/|S|$，则相加 $O(\sqrt R\log(2R))$ 次覆盖整个群。平方根指数最优，可把真约化像大小直接换成高度损失。[完整证明](results/R3145-a-square-root-diameter-bound-for-every-finite-eisenstein-module-with-a-unit-stable-generating-set.md)。

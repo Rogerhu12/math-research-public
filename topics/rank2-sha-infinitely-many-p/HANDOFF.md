@@ -34,10 +34,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3143：The entire infinite-layer usual Sha at inverse weight has the original excess corank and bounded capitulation
-
-逆权无穷层通常沙群的 $\tau-\gamma$ 核余秩恰是原曲线的通常沙群余秩。有限层核到无穷层的主化核一致有界。[完整证明](results/R3143-the-entire-infinite-layer-usual-sha-at-inverse-weight-has-the-original-excess-corank-and-bounded-capitulation.md)。
-
 ### R3144：One fixed signed Hermite sequence approximates the genuine inverse Heegner point quotient at arbitrarily many primes
 
 同一固定 Hermite 物理导数比列在每个强分裂素数以固定比例、整支一个符号模 $p^n$ 逼近原点商的第 $n$ 权，并可同时用于任意有限多个素数。[完整证明](results/R3144-one-fixed-signed-hermite-sequence-approximates-the-genuine-inverse-heegner-point-quotient-at-arbitrarily-many-primes.md)。
@@ -49,3 +45,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3146：Simultaneous isolation of every usual primary group in all subfields of one cyclic field with many comparable prime factors
 
 引用 R3138 所指素数分布预印本，无穷多个尺度可取同区间 $\gg\log Y/\log\log Y$ 个点稳定素导子域 $K_i$。在合成域任一子域 $L$，整个通常 $p_i$ 主部及 Selmer 均来自 $K_i\cap L$，原初等因子只在自己的轴上升一级。[完整证明](results/R3146-simultaneous-isolation-of-every-usual-primary-group-in-all-subfields-of-one-cyclic-field-with-many-comparable-prime-factors.md)。
+
+### R3147：All deep translates of the inverse-weight kernel in one usual Sha tower stabilize at rank-zero central components
+
+真逆权沙群第 $j$ 个野平移核的大小，是原平移 Selmer 阶数除以局部像阶的平方。所有 $j\ge3$ 核在深层稳定为有限群。[完整证明](results/R3147-all-deep-translates-of-the-inverse-weight-kernel-in-one-usual-sha-tower-stabilize-at-rank-zero-central-components.md)。
