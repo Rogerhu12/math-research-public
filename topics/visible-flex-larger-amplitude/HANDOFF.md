@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 4b74bbea396e0ce57e0e36df9aa29e1f899b25ab
+Latest README comparison: 478a4d61a242bb2987ffc80eaa613ec7968dba83
 
 重建部分克隆仍在进行，离线期间沿用公开 Actions。
 
@@ -79,3 +79,5 @@ Latest README comparison: 4b74bbea396e0ce57e0e36df9aa29e1f899b25ab
 [R3334](results/R3334-one-accurate-physical-arc-on-every-b-level.md) 固定 B 初面在 [.697,.703125] 整球真峰由 >100 经 (2,26.2) 到 <.00973 ppb。三档厚度通过，末档已可接入七级全时运动。
 
 [R3231](results/R3231-eight-strict-global-decreases-with-sixteen-positions-on-b.md) B 上换第 13、9 段，整程真峰再两降至 (.844,.948890)、(.625,.796) ppb。保十六处共同时段和 R3334 整弧，已更正并重算肩接缝。
+
+[R3338](results/R3338-octic-thickness-and-six-thick-transported-levels.md) Y8 全时厚度通过。B 的九级全程及 R2698 保二十四姿的六级全程均保 reach >.3307，各相邻级真峰严格下降。
