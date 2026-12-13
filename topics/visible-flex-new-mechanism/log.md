@@ -528,3 +528,5 @@
 - 2026-12-13 19:33:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 [升降法波的短线误差](results/R940-normal-perturbations-with-short-line-control-and-a-bounded-spatial-Hessian.md) 管下界给世界法向延拓，实波Hessian可控，无曲率模仍同时有所有短线余项均值界。续点态。
 
 - 2026-12-13 19:34:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 [短原函数逐点解振荡](results/R940-pointwise-metric-control-from-short-primitives-near-a-C1-compact-set.md) C¹紧姿集邻域固定直交架分片，空间补偿导数受控，两伸长方向点态实现目标，二导扰动可小。续闭族下确界。
+
+- 2026-12-13 19:36:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 [峰旁空间张量必振荡](results/R940-a-positive-limiting-error-forces-spatial-oscillation-of-the-stretch-tensor.md) 严几何余量下近峰单姿C¹紧就够，∇A有界即零下确界，免星形或二导紧。续查实际固定g列与余量。
