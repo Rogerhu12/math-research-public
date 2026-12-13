@@ -256,3 +256,5 @@
 - 2026-12-13 21:23:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整圈轴速界](results/R940-a-quantitative-closed-circle-bound-on-the-axial-velocity-of-a-near-isometric-cylinder.md) 半径≤1.011、管≥.9988 的近等距细柱，短弧内距保留时轴速扣去圈均值均方根<.196。可验深回弯双盖。
 
 - 2026-12-13 21:24:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 [深盖整圈限制](results/R940-the-whole-neck-excludes-the-deep-caps-even-after-changing-the-final-annulus.md) 保初细柱与末两圈即需均方>6.210，供给<6.196，逐条跨盖转向价足却无任意末盘。须改初腰或动圈。
+
+- 2026-12-13. [高双极带的共距可用一张无分枝闭球靶度量实现](results/R940-the-high-two-pole-gate-has-one-unbranched-spherical-target-realizing-all-hard-short-chord-bounds.md)。g可取为真实初张量的共形扩大，所有硬足、所有姿的弦给下界，短于.646的硬弦给Φ_.323上界；全真闭电影是该g的短映射且管幅过线。自由盘上仍须补足目标，尚无g曲率统一价。

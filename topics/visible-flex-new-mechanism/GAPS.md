@@ -82,6 +82,8 @@
 
 [低双极带的近弦实败与高带全部硬足的同一距离](results/R940-the-taller-two-pole-gate-has-one-common-all-phase-distance-for-every-hard-foot-and-short-chord-chain.md)。低带某对初弦<.057、后>1.55使e>.997。变真物后D₀<3.070、管>.323、材>.308D₀兼去标正；高.050负曲真腰与宽.40的两极及对侧肩刚带共享同一二维长度载体距离，任何相的短弦和所有混合链均过。
 
+[高双极带的共距可用一张无分枝闭球靶度量实现](results/R940-the-high-two-pole-gate-has-one-unbranched-spherical-target-realizing-all-hard-short-chord-bounds.md)。g可取为真实初张量的共形扩大，所有硬足、所有姿的弦给下界，短于.646的硬弦给Φ_.323上界；全真闭电影是该g的短映射且管幅过线。自由盘上仍须补足目标，尚无g曲率统一价。
+
 [任有限刚动描述中，每个真实反刚组件都必须以鞍足覆盖整法球](results/R940-every-genuinely-improper-piece-in-a-finite-rigid-endpoint-description-covers-the-normal-sphere-by-saddles.md)。只需逐材至少一种端点刚动，不预设接缝、图册或分片规则。不同刚动交界的真二喷自逼镜平面与零二型；每个非平反刚组件按每个普通法向至少贡献一个负高斯足。真初球 D₀≤10r 时此类组件至多17个，若有正球面积的方向无鞍足则只可能统一正刚。
 
 [全类宏动精化必须有一个整时共用的材料负高斯曲率矩](results/R940-one-finite-material-test-detects-negative-gauss-curvature-throughout-every-thick-macroscopic-refinement.md)。只固定管径比和正材幅，存在有限次数、严格负余和小误差阈，使某个初世界多项式平方在每姿对有号 KdA 的积分同时严格负；允许换靶和真物。对已选材料权另有双球面积卷积的显式 O(√ε) 误差，管归一且权值、梯度、初 Hessian≤1 时，1 ppm 两姿差<.007430 A₀。统一阈值尚无数值。
