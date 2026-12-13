@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：f5a7ff9de5484c8b3fa4d44dfd463f86d2a2fffe
+最近读过的提交：8607134252373f04343845826965f5c559b01832
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -47,3 +47,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3134：Exact character valuations for prescribed finite primary growth on one abelian field with the original Mordell–Weil group
 
 每个 $p^j$ 忠实层特值赋值为 $(s+2\nu_j)/\varphi(p^j)$。在同一个全实阿贝尔 Northcott 域对无穷多个素数同时指定新增的有限直和因子，保持全部旧点和最大可除部分，所有非平凡有限角色中心值非零。[完整证明](results/R3134-exact-character-valuations-for-prescribed-finite-primary-growth-on-one-abelian-field-with-the-original-mordell-weil-group.md)。
+
+### R3135：The exact size of the liftable inverse-weight subgroup of usual Sha in every anticyclotomic layer
+
+在反圆分 $p^n$ 层取逆权角色的可提升通常沙群子群，真阶为 $p^{2b_m-2m}|\operatorname{Sel}_{p^m}(A/\mathbf Q)|$，$m=n+1$。其中 $b_m$ 是原定位指标。[完整证明](results/R3135-the-exact-size-of-the-liftable-inverse-weight-subgroup-of-usual-sha-in-every-anticyclotomic-layer.md)。
