@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3249（Every denominator jump of the other period primitive at split primes and the two-digit return of the original angular moment）**。另一个有理周期原函数在分裂处每个奇、偶分母深度的首次出现分别为 $3p^{2b}+p^{2b-1}$ 和 $4p^{2b}$ 次。由三次初零得到整乘法坐标，在每一尺度按 $p^{2b}$ 抽取可模 $p^2$ 恢复原单位壳首导检验。[完整证明](results/R3249-every-denominator-jump-of-the-other-period-primitive-at-split-primes-and-the-two-digit-return-of-the-original-angular-moment.md)。
+
 - **R3248（One short inert prime recovers every wild coefficient above a true second-level branch in the original integer angular coordinate）**。一枚短惰素数在原整数角坐标可恢复真实第二层分支以上的全部野系数。[完整证明](results/R3248-one-short-inert-prime-recovers-every-wild-coefficient-above-a-true-second-level-branch-in-the-original-integer-angular-coordinate.md)。
 
 - **R3247（Global integer multiplication maps of polylogarithmic size and the exact Wieferich correction to the original ordinary difference equation）**。两个整数乘法同源给出原普通差分方程，整可解性精确由真实 Wieferich 深度所定的 $T\omega_r(T)$ 整除判定。[完整证明](results/R3247-global-integer-multiplication-maps-of-polylogarithmic-size-and-the-exact-wieferich-correction-to-the-original-ordinary-difference-equation.md)。
