@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2881：Recovering the full Artin list and every antisymmetric correlation from actual CM evaluations of one square-level new form
-
-在保留短族上，除 $O_\theta(X^{3(1-\theta)}/\log X)$ 项外，同一 $q^2$ 新形式在同一 CM 源仅换两条轴，即可从有限非零轴的真值恢复整张 Artin 表；轴轨道和恢复所有反对称相关值及原一导。三次旋转相减读出二阶行列式，三项单位根乘积排除所有不可除标量。[完整证明](results/R2881-recovering-the-full-artin-list-and-every-antisymmetric-correlation-from-actual-cm-evaluations-of-one-square-level-new-form.md)。
-
 ### R2882：The ramified prime ideals split off and give the sharp depth of the original genus-character lifts
 
 在逆标记上加入独立的整类，令分歧素理想上的属特征值组成单位三角矩阵。每层的真素理想给未分歧提升的精确上界，并由中心截断达到；满因子情形第 $m+j$ 层恰多 $j$ 位。[完整证明](results/R2882-the-ramified-prime-ideals-split-off-and-give-the-sharp-depth-of-the-original-genus-character-lifts.md)。
+
+### R2883：Two bounded rational Euler products with disjoint exterior denominator sets and the exact native prefix gcd at every depth
+
+两个系数有界的有理 Euler 乘积有互不相交的外分母素集，且可令各自对数权和任意小。前缀因子分母的最大公因数在全部截止处精确读强素数的原普通一导估值；超任意固定幂增长即对应无穷多处非零。[完整证明](results/R2883-two-bounded-rational-euler-products-with-disjoint-exterior-denominator-sets-and-the-exact-native-prefix-gcd-at-every-depth.md)。
