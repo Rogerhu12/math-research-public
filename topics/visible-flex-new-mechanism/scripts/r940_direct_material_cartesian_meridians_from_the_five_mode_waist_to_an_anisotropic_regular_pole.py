@@ -492,13 +492,13 @@ def support(P,stats):
         F=[enclosure(sum([list(v) for v in A],[])) for A in zip(*Q)]
         X,U,V=F[:3],F[3:6],F[6:9]
         W=[V[i-2]*U[i-1]-V[i-1]*U[i-2] for i in range(3)]
-        h=sum(x*z for x,z in zip(X,W))-A(cfg['shift'])*W[2]/actual
+        h=sum(x*z for x,z in zip(X,W))
         upper=sum(abs(x).upper()**2 for x in W).sqrt()
         if h>0 and h*actual>cut*upper:
             stats["verified"]+=1
             stats["depth"]=max(stats["depth"],n)
             return True
-        if n>=11:return False
+        if n>=8:return False
         sub=split_rad if n%3!=1 else split_time
         return all(spatial(y,n+1) for y in sub(Q))
     def test(a,b,k):
@@ -513,57 +513,28 @@ def support(P,stats):
     return test(-one,one,0)
 def process(section):
     stats=Counter()
-    fails=[]
+    cases=[]
     d=cfg["mesh"];ids=cfg['ids'][1:]+[18]
-    for j in range(section,cfg["quadrant"],4):
-        def run(k,i,w,F):
-            stats['cells']+=1
-            if not support(F,stats):
-                fails.append([j,k,i,w])
-                if len(fails)<5:log('MISS',last=fails[-1])
-        def fields(M):
-            return [make_field(M,k,cfg,k+2==len(d),False)[0] for k in range(len(d)-1)]
-        if cfg["links"]:
-            X=fields(full_panel(ids.index(0),j));Y=fields(full_panel(ids.index(2),j))
-            U,V=[fields(M) for M in panels(j,0,ports,2)]
-            aux=[fields(M) for M in panels(j,0,shorts,3)]
-            verts=[fields(M) for M in panels(j,0,lines,len(lines[1]))]
-            assert len(verts)==44
+    winners={}
+    for j in range(232+section,cfg['quadrant'],4):
+        for p,v in [(0,0)]:
+            M=full_panel(p,j)
+            add=panels(j,0,lines,1)[0]
             for k in range(len(d)-1):
-                first=X[k];counter=0
-                start=lincomb(X[k],Y[k],verts[0][k],zero)
-                for w in range(4):
-                    finish=Y[k] if w==3 else combine(X[k],Y[k],U[k],V[k],aux[w][k],A(w+1)/4)
-                    for t in cfg["gridtime"][w][1:]:
-                        counter+=1
-                        end=lincomb(first,finish,verts[counter][k],t)
-                        if counter in (32,41) and 13<=k<17:
-                            v=4 if counter==32 else 12
-                            if v-2<=j<v+2:end=push_vertex(j,k,counter,end,0)
-                        run(k,0,counter-1,[start,end])
-                        start=end
-                    first=finish
-                assert counter==43
-            del verts
-        else:
-            poses={label:fields(full_panel(p,j)) for p,label in enumerate(ids)}
-            for key in range(7):
-                i,r=cfg['pairs'][key+1]
-                X=poses[i];Y=poses[r]
-                U,V=[fields(M) for M in panels(j,key,ports,2)]
-                aux=[fields(M) for M in panels(j,key,shorts,11)]
-                for k in range(len(d)-1):
-                    first=X[k]
-                    for w in range(4):
-                        finish=Y[k] if w==3 else combine(X[k],Y[k],U[k],V[k],aux[w][k],A(w+1)/4)
-                        F=controls(first,finish,aux[3+2*w][k],aux[4+2*w][k])
-                        run(k,key+1,w,F)
-                        first=finish
-            del poses
-        stats["angles"]+=1
-        if j%32==section:log("SWEEP",j=j,count=stats,seconds=time.monotonic()-begin)
-        if len(fails)>30:break
-    jobs_out.put((section,stats,fails))
+                if cfg["fine"][k]<.16 or cfg["fine"][k]>.25:continue
+                m=make_field(M,k,cfg,False,False)[0]
+                delta=make_field(add,k,cfg,False,False)[0]
+                m=[zipadd(a,b) for a,b in zip(m,delta)]
+                F=[sum(P(zero)*comb(len(row)-1,i) for i,P in enumerate(row))/(2**(len(row)-1)) for row in m]
+                X,U,V=F[:3],F[3:6],F[6:9]
+                W=[V[i-2]*U[i-1]-V[i-1]*U[i-2] for i in range(3)]
+                n=sum(w*w for w in W)
+                assert n>0
+                h=actual*sum(x*z for x,z in zip(X,W))/n.sqrt()
+                if v not in winners or float(h)<winners[v]["s"]:
+                    winners[v]=dict(pose=v,j=j,k=k,v=str((d[k]+d[k+1])/2),span=cfg["fine"][k:k+2],s=float(h),support=str(h))
+                stats["cells"]+=1
+    jobs_out.put((section,stats,list(winners.values())))
 def watched(*args):
     try:process(*args)
     except BaseException:
@@ -624,7 +595,7 @@ def solve(cfg0):
         p.join()
         assert p.exitcode==0
     return dict(cut=cfg["minimum"],links=cfg["links"],angles=nt,spans=len(cfg["mesh"])-1,
-        stats=dict(stats),bad=sorted(bad))
+        stats=dict(stats),bad=sorted(bad,key=lambda r:r['s']))
 if __name__=="__main__":
     pars=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
     for i,cfg0 in enumerate(pars["segments"]):
@@ -632,5 +603,5 @@ if __name__=="__main__":
         f=out/("support%d.json"%i)
         f.write_text(json.dumps(result,sort_keys=True))
         fails=result.pop("bad")
-        log("SUPPORT",**result,miss=len(fails),examples=fails[:4],sha=hashlib.sha256(f.read_bytes()).hexdigest(),
+        log('TEST',mins=[min((r for r in fails if r['pose']==v),key=lambda r:r['s']) for v in [0]]);log("SUPPORT",**result,miss=len(fails),examples=sorted(fails,key=lambda r:r["s"])[:6],sha=hashlib.sha256(f.read_bytes()).hexdigest(),
             seconds=time.monotonic()-begin)
