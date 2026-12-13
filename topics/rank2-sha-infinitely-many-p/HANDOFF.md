@@ -30,10 +30,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3098：All mixed centers and their exact discriminant valuation in the ramified complementary 389 tower
-
-在 R3086 的互补中心单位及 $p\nmid(q-1)((q+1)^2-a_q^2)$ 下，$389\mathrm a1$ 的负 $q$ 扭在 $\mathbf Q(\sqrt{-p})$ 整个二维塔的每个混合中心非零，Néron 估值恰 $-(s+1)/2$，有限层秩零 BSD 的 $p$ 部成立。[完整证明](results/R3098-all-mixed-centers-and-their-exact-discriminant-valuation-in-the-ramified-complementary-389-tower.md)。
-
 ### R3099：The actual ordinary point quotient is nonzero at every inverse-weight wild character by a holomorphic rank-one CM point
 
 在固定强射线上，原普通真点商在连通逆权与每个野字符的积处非零。证明用全纯秩一 CM 点。[完整证明](results/R3099-the-actual-ordinary-point-quotient-is-nonzero-at-every-inverse-weight-wild-character-by-a-holomorphic-rank-one-cm-point.md)。
@@ -41,3 +37,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3100：A cyclotomic codifferent shortens the detection depth of the true opposite CM measure at infinitely many study primes
 
 对侧普通测度的检测深度用圆分余不同缩至 $2+d\log_p(Cmd/R)$，无穷多处分裂素数可取 $(e^{-\gamma}/2+o(1))p/\log\log p$。[完整证明](results/R3100-a-cyclotomic-codifferent-shortens-the-detection-depth-of-the-true-opposite-cm-measure-at-infinitely-many-study-primes.md)。
+
+### R3101：Sharp minimum splitting density in a family of degree prime-power fields and the exact size of the families attaining it
+
+次数 $N=p^b$ 且同判别式的一族仿射域，两两分解型差异密度的最小正值为普遍锐界 $2/N^2$。可无限提升且两两取等的最大族有 $p^{1+\operatorname{corank}\Sha[p^\infty]}$ 个域。原两半域的差异密度由 $k_p$ 精确给出。[完整证明](results/R3101-sharp-minimum-splitting-density-in-a-family-of-degree-prime-power-fields-and-the-exact-size-of-the-families-attaining-it.md)。
