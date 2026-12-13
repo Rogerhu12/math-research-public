@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-three-angular-harmonics-on-every-pair-of-supersingular-curves**](results/R2119-three-angular-harmonics-on-every-pair-of-supersingular-curves.md) 已证明。任何杀分歧 Shimura 像的线性泛函给出所有超奇异曲线对上度数和 pm 的双同源角分布恰为 A+Bz²+Cz⁻²，端项由短 Hecke 路径决定。升权使整个超奇异模块可见
+
+尚须用双同源几何或未控常数项消去非零线性泛函 把每个角的全计数转成固定切向的主极化邻居上度数 m 的椭圆映射
+
 [**R2119-the-binary-word-of-a-cm-path-at-three-forces-strict-characters**](results/R2119-the-binary-word-of-a-cm-path-at-three-forces-strict-characters.md) 已证明。p≡7 mod 24、2 扭好超奇异、p 落导子二 x′_a 且二挠符号在 3 分歧时，非零严格类在 ⟨a⟩ 上必须忠实。X₀(16) 的 2 单位模 3 剩余位沿定向同源链区分全部类
 
 忠实性本身尚不排除较大的严格类群 推广到更多原始坏素数，比较不同词的 Fourier 支撑并提高严格类的维数下界
