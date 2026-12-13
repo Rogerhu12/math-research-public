@@ -400,3 +400,5 @@
 - 2026-12-13 17:13:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[离腰两轴重算](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 指定站.245和.395末比.12742和.07941，焦均未过；内角倒序不互补已弃，续镜角重解。
 
 - 2026-12-13 17:19:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 [短弧正肩](results/R940-a-short-circular-arc-sets-the-full-curvature-budget-on-a-positive-shoulder.md) C³局部斜切片跨无限平转折；长弯共同外肩须R′²+R″²≤.598414²，缓肩可达，原圆截面不行。续变角向度量。
+
+- 2026-12-13 17:20:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[互补角离腰重算](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 三支24次最大值都在腰轴，最高.18455时焦.08242、1955 ppm。改破平腰对称。
