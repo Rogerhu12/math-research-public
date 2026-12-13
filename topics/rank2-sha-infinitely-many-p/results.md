@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2970（A primitive cubic-twist point inside the original division fields and vanishing of the whole class group on their native cubic wild tower）**。在定量无穷多惰性研究素数上，原除法域的三次子域含形式参数为一致化元的真三次扭点，且扭曲除法域相同。该三次子域和它在原除法域内的整个双变量野塔全无 $p$ 类群。[完整证明](results/R2970-a-primitive-cubic-twist-point-inside-the-original-division-fields-and-vanishing-of-the-whole-class-group-on-their-native-cubic-wild-tower.md)。
+
 - **R2969（A single integral opposite-ray congruence for every digit of the ordinary derivative using only the fixed cusp form）**。固定尖点行各层的零迹一次差分原像全局整。与圆分根作对角和，利用两处分别为 Ramanujan 和与 Kloosterman 和，得到对侧单射线真代数整数。到深 $b$ 的一条同余精确判别原导数的全部前 $b-1$ 位是否消失，不需除参考值，二层所有复共轭为 $O(p^3)$。[完整证明](results/R2969-a-single-integral-opposite-ray-congruence-for-every-digit-of-the-ordinary-derivative-using-only-the-fixed-cusp-form.md)。
 
 - **R2968（One local Artin period detects the usual primary at a positive-density set of inert study primes, with arbitrarily long unchanged Fourier prefixes）**。单边 Artin 周期和对偶的乘积在完整群环给出原表平方。在正密度的惯性研究位，一个局部周期即可检测有限性，而任意长的固定傅里叶前缀不能判定首个可能非零项。[完整证明](results/R2968-one-local-artin-period-detects-the-usual-primary-at-a-positive-density-set-of-inert-study-primes-with-arbitrarily-long-unchanged-fourier-prefixes.md)。
