@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3219（Reciprocal Gauss cancellation and the local different reduce the height of integral augmentation-one denominators to linear depth）**。利用互反 Gauss 乘积、逐层不同理想和局部校准，真轨道商可取增广一的整表示，所有复嵌入的分子与分母系数同时为 $O(bp^{b+2}\log p)$。[完整证明](results/R3219-reciprocal-gauss-cancellation-and-the-local-different-reduce-the-height-of-integral-augmentation-one-denominators-to-linear-depth.md)。
+
 - **R3218（Two inert primes determine every original residual anticyclotomic elementary divisor from the exact Katz degree distribution）**。两枚惰素的除惯性 Katz 次数分布经几何分布反卷积恢复全部原反圆分剩余初等因子。任取成对 Smith 块的子集均可由指定评价切除，并在充分深的全部野层确定留下的真主部。[完整证明](results/R3218-two-inert-primes-determine-every-original-residual-anticyclotomic-elementary-divisor-from-the-exact-katz-degree-distribution.md)。
 
 - **R3217（All algebraic scale roots lie strictly outside the circle of radius 45, with uniform spacing and only finite intersections with algebraic curves）**。每个大普通 $p$、每个正的 $p-1$ 倍权 $k$，真尺度多项式有 $k$ 个简单根。所有共轭都满足 $k\log(|n|/45)=(\nu/2)\log p+O(1)>0$，相邻辐角差 $2\pi/k+O(k^{-2})$。以共轭分支之积及其绕零单值性，将固定代数曲线与原标整数权分支相交的密度零加强到有限。[完整证明](results/R3217-all-algebraic-scale-roots-lie-strictly-outside-the-circle-of-radius-45-with-uniform-spacing-and-only-finite-intersections-with-algebraic-curves.md)。

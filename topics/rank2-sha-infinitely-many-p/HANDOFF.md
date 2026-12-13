@@ -45,3 +45,7 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 ### R3218：Two inert primes determine every original residual anticyclotomic elementary divisor from the exact Katz degree distribution
 
 两枚惰素的除惯性 Katz 次数分布经几何分布反卷积恢复全部原反圆分剩余初等因子。任取成对 Smith 块的子集均可由指定评价切除，并在充分深的全部野层确定留下的真主部。[完整证明](results/R3218-two-inert-primes-determine-every-original-residual-anticyclotomic-elementary-divisor-from-the-exact-katz-degree-distribution.md)。
+
+### R3219：Reciprocal Gauss cancellation and the local different reduce the height of integral augmentation-one denominators to linear depth
+
+利用互反 Gauss 乘积、逐层不同理想和局部校准，真轨道商可取增广一的整表示，所有复嵌入的分子与分母系数同时为 $O(bp^{b+2}\log p)$。[完整证明](results/R3219-reciprocal-gauss-cancellation-and-the-local-different-reduce-the-height-of-integral-augmentation-one-denominators-to-linear-depth.md)。
