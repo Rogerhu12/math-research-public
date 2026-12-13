@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。同一闭材料球、初面诱导度量和时间范围，空间 C² 嵌入连续运动。全程 reach≥.1D₀，扣除刚体的材料位移≥.2D₀，像变严格为正，整球整时 Gram 误差≤1 ppm。D₀ 是初始整像直径。唯一未达成的是第 5 条，固定输入的加密须一直降到求解容差 .01 ppb。
 
-Latest README comparison: 1759d018e6bb1f477ee1a951dac1601f2f5df981
+Latest README comparison: d7a8a3210d958b01993ad4a2ab72104fbdf2df74
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -15,3 +15,5 @@ Latest README comparison: 1759d018e6bb1f477ee1a951dac1601f2f5df981
 [R3514](results/R3514-fourteen-strict-decreases-on-b.md) 原 B 同初面十五级、十四次严格下降。整球全时 .483713841<M<.486563 ppb。
 
 [R3506](results/R3506-both-late-poses-on-a-single-revised-physical-reference.md) 修改 B 初面后 .972、1 同时整球 <1/100.1 ppb，厚度、位移和九次严格全程下降保持。
+
+[R3539](results/R3539-a-second-accurate-arc-on-b.md) B 的 [.622,.625] 整段 <.009992 ppb，局部真降 >.2082677。
