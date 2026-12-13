@@ -214,3 +214,5 @@
 * Completed the all-latitude directed curvature transfer on the actual screw and applied it to a two-level boundary construction on the three-pole handle. Verified the complete 4π cover a second time and isolated the finite pitch exceptions to the saddle requirement on smooth winding seams.
 
 - 2026-12-13 08:39:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 [双壁起伏](results/R940-opposite-wall-graphs-cut-flat-propagation-at-every-station-with-exact-volume-area-and-mean-curvature.md) 同向峰高.0395，初末直每站从.12即非平，硬弦与整管、双宏、面积形体积总均曲不失。续新盖横测地和共g。 换输入后撤回高内壁固定标，仍保负肩。
+
+* Constructed common-metric direct curvature jumps and uniform auxiliary graphs on nested teeth, with fixed-input spatial smoothing and radius .869 on the retained material.

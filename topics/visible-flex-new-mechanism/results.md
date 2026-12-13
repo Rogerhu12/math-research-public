@@ -302,3 +302,5 @@
 * [Flat collars cover all but arbitrarily short parts of the free screw banks](results/R940-flat-intrinsic-collars-cover-all-but-an-arbitrarily-short-part-of-the-free-screw-banks.md).
 
 - R940 已证明 [双壁起伏](results/R940-opposite-wall-graphs-cut-flat-propagation-at-every-station-with-exact-volume-area-and-mean-curvature.md) 同向峰高.0395，初末直每站从.12即非平，硬弦与整管、双宏、面积形体积总均曲不失。续新盖横测地和共g。
+
+* [A fixed comparison tensor on the same material handle, with at most countably many exceptional free-boundary points](results/R940-flat-intrinsic-collars-cover-all-but-an-arbitrarily-short-part-of-the-free-screw-banks.md#a-single-fixed-comparison-tensor-and-a-countable-exceptional-boundary-set).

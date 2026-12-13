@@ -54,7 +54,7 @@
 
 * [真实渐近方向沿边扫过，逐点固定缺盘全部法向喷](results/R940-the-moving-asymptotic-directions-fix-every-boundary-jet-and-exclude-one-analytic-disk-on-the-three-pole-handle.md)。两处每相被迫负K<−.25986923/−.13981813，固定两小弧要求任何共靶光滑接盘逐阶吻合原螺面。覆盖原岸和负极小圆的单张空间解析盘由螺运动切向性严排；余盘需内部真接缝、光滑非解析过渡，或在精化时失去统一解析控制。 [两条返抵原岸的真渐近线、闭补至少五张解析面](results/R940-the-moving-asymptotic-directions-fix-every-boundary-jet-and-exclude-one-analytic-disk-on-the-three-pole-handle.md#two-returning-characteristic-arcs-on-the-true-material)。在两个强制负K窗，ds/dw沿w分别严格递减、递增，真螺面相对岸的返抵经度深度>.000594/.001035。保留圆整的原平口和两岸扫弧后，任固定解析面划分至少五片，几何与共同度量仍须同时核。
 * [四个锁喷纬段皆可按有限个指定站开出精确平口](results/R940-exact-flat-ports-with-independent-terminal-poses-on-all-four-asymptotic-arcs-of-the-three-pole-screw.md)。在原岸外分别取一次或两次不同方向的本征曲率转接，有向全时上界1.13，后四子段9,008访零余。每一新口可独立小改六维终姿，同一三极柄保原.87、初径及宏幅。整张缺盘的剩余边界仍须拼接。
-* [整条自由螺岸除任意小总弧长外均有真平度量开领](results/R940-flat-intrinsic-collars-cover-all-but-an-arbitrarily-short-part-of-the-free-screw-banks.md)。全4π及全时用97区间、106564访、67250正叶零余统一择方向；在同一原柄外两级改折边后再转K，原.87、初径、三极和宏幅均保。任何光滑绕数d的整螺圈每时至少有2|d|个零法弯，避零紧螺距仅有限姿可有抛物例外；尚缺角部与剩余整盘同时接合。
+* [整条自由螺岸除任意小总弧长外均有真平度量开领](results/R940-flat-intrinsic-collars-cover-all-but-an-arbitrarily-short-part-of-the-free-screw-banks.md)。全4π及全时用97区间、106564访、67250正叶零余统一择方向；在同一原柄外两级改折边后再转K，原.87、初径、三极和宏幅均保。任何光滑绕数d的整螺圈每时至少有2|d|个零法弯，避零紧螺距仅有限姿可有抛物例外；尚缺角部与剩余整盘同时接合。 [固定同一材域与C¹,¹静靶的加强](results/R940-flat-intrinsic-collars-cover-all-but-an-arbitrarily-short-part-of-the-free-screw-banks.md#a-single-fixed-comparison-tensor-and-a-countable-exceptional-boundary-set)将例外出露点压至可数，光顺的C²运动保持.869双号与两宏并使全柄相对谱误趋零。源域自由缘可有角，光顺覆盖固定见证材域；不含余盘。
 
 ## 独立运动与已知硬限制
 
