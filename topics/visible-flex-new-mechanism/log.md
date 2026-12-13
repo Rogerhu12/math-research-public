@@ -336,3 +336,5 @@
 [只改径向喷，时间可合流](results/R940-radial-metric-jets-alone-kill-the-stresses-including-coalescent-time-derivatives.md) 固定自由角喷，单靠轴对称g的高阶径向项即能消任有限姿和任有限阶时间喷应力。用径向控制的一列高幂导出整芽的合流插值。续整球多时高阶。
 
 - 2026-12-13 11:00:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [全中央隐点同赋值](results/R940-simultaneous-prices-at-all-junctions-in-both-central-rectangles-of-a-half-diameter-sphere.md) 新D₀<9.990、管>1、材>5.001、像>3.014，18姿两中央40.49面积任多隐点同赋位，三维向异高硬标单截双端均过。续真物形与双盘共靶。
+
+- 2026-12-13 11:01:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 已证明 [整球多时任阶精确等距喷](results/R940-exact-common-metric-contact-to-arbitrary-orders-at-any-finite-set-of-times-on-thick-closed-spheres.md) 任给tᵢ,rᵢ,P，同一g闭球路径误≤Ceᴾ∏|t−tᵢ|ʳⁱ，指定时等距至rᵢ−1阶。整时速度法向非刚，任两时像不同、材>.90e|Δt|，管≥.34、D₀<2.80。续固定振幅与增幅。

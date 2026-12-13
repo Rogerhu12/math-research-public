@@ -422,8 +422,8 @@
 
 [带任意阶振幅误差的连续厚球](results/R940-a-continuous-thick-sphere-motion-through-arbitrarily-many-exact-poses-with-any-prescribed-amplitude-order.md)给出任意有限精确姿，另将[64段等面积实物](results/R940-exact-area-on-all-sixty-four-short-sphere-cubics-at-less-than-17065-ppm.md#the-154-ppm-certificate-on-the-same-positions)的全时谱上界收至163.649 ppm、半径提高至>.29865405986。
 
-- R940 已证明 [任意有限多真闭等距球](results/R940-arbitrarily-many-pairwise-noncongruent-exact-embeddings-of-a-single-thick-sphere-metric.md) 任n可造一个g有n个两两不全等C²闭球嵌入，直径<2.80、管≥.34，偶n对姿材>.90e、像正。e须小且依n，非连续族。续消n依赖和增幅。
-
-[只改径向喷，时间可合流](results/R940-radial-metric-jets-alone-kill-the-stresses-including-coalescent-time-derivatives.md) 固定自由角喷，单靠轴对称g的高阶径向项即能消任有限姿和任有限阶时间喷应力。用径向控制的一列高幂导出整芽的合流插值。续整球多时高阶。
+- R940 已证明 [只改径向喷，时间可合流](results/R940-radial-metric-jets-alone-kill-the-stresses-including-coalescent-time-derivatives.md) 固定自由角喷，单靠轴对称g的高阶径向项即能消任有限姿和任有限阶时间喷应力。用径向控制的一列高幂导出整芽的合流插值。续整球多时高阶。
 
 - 已证明 [全中央隐点同赋值](results/R940-simultaneous-prices-at-all-junctions-in-both-central-rectangles-of-a-half-diameter-sphere.md) 新D₀<9.990、管>1、材>5.001、像>3.014，18姿两中央40.49面积任多隐点同赋位，三维向异高硬标单截双端均过。续真物形与双盘共靶。
+
+- R940 已证明 [整球多时任阶精确等距喷](results/R940-exact-common-metric-contact-to-arbitrary-orders-at-any-finite-set-of-times-on-thick-closed-spheres.md) 任给tᵢ,rᵢ,P，同一g闭球路径误≤Ceᴾ∏|t−tᵢ|ʳⁱ，指定时等距至rᵢ−1阶。整时速度法向非刚，任两时像不同、材>.90e|Δt|，管≥.34、D₀<2.80。续固定振幅与增幅。

@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：bafe43edf4ddde3c971e5b5bc57f10c53345cb30。
+最近已读公开根与本题 README 的提交：a2cfb44764240cc58bbb732778ca784af12ce6f1。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -20,9 +20,7 @@
 
 [五姿336角新实场](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 41678988项抽核，配对下界1.354309 ppm，焦.998873，最紧对改v=.102893角489。续280及315层离格核。
 
-[任意有限多真闭等距球](results/R940-arbitrarily-many-pairwise-noncongruent-exact-embeddings-of-a-single-thick-sphere-metric.md) 任n可造一个g有n个两两不全等C²闭球嵌入，直径<2.80、管≥.34，偶n对姿材>.90e、像正。e须小且依n，非连续族。续消n依赖和增幅。
-
-[只改径向喷，时间可合流](results/R940-radial-metric-jets-alone-kill-the-stresses-including-coalescent-time-derivatives.md) 固定自由角喷，单靠轴对称g的高阶径向项即能消任有限姿和任有限阶时间喷应力。用径向控制的一列高幂导出整芽的合流插值。续整球多时高阶。
+[整球多时任阶精确等距喷](results/R940-exact-common-metric-contact-to-arbitrary-orders-at-any-finite-set-of-times-on-thick-closed-spheres.md) 任给tᵢ,rᵢ,P，同一g闭球路径误≤Ceᴾ∏|t−tᵢ|ʳⁱ，指定时等距至rᵢ−1阶。整时速度法向非刚，任两时像不同、材>.90e|Δt|，管≥.34、D₀<2.80。续固定振幅与增幅。
 
 [56短段密角](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 六层同中面，799552足、段37时，峰85.96184 ppm，焦仍两段交换对超，9→11第二段1/18为1.00219251。续加早段时刻。 [首隙四短三次](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 8个三分点焦≤.99530，4条曲线内部都越焦，最高1.39459。续11时共修。
 
