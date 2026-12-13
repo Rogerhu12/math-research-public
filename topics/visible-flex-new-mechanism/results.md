@@ -366,3 +366,5 @@
 - 已证明 [定角迟弯与整双端帽](results/R940-delaying-a-fixed-turn-with-both-whole-terminal-caps-and-all-spatial-tests.md) 双臂各迟0至2.20，D₀<9.953、管>1、材>3.014、像>1.643。双端帽、中筒和低带同靶且任路付两端法角，另负墙>43.93。余四侧盘。
 
 - R940 已证明 [两条真负曲率环口与返环必须承担的脐指标](results/R940-an-entire-moving-Airy-hemisphere-and-a-macroscopic-hairpin-share-one-thick-sphere-with-one-return-annulus.md#two-true-negative-boundary-circles-and-an-umbilic-that-a-return-must-carry)。3.65 整负肩的下口恰有四个简单渐近切点，完整 Airy 上口无渐近切点。两实盘仍在同一闭球，初径<9.97、管>1、六标>3.79。任何补环逐姿的无迹二型边界度为2，必有一连通脐点集横跨首末时间。
+
+- R940 已证明 [大背景一偶标量](results/R940-one-scalar-test-at-the-pole-after-the-finite-closed-sphere-inverse.md) 加边线性逆后看两列极响应秩及一偶行极迹。奇正则行是真角导余子式，无须另验。续免预备带得到真同靶。

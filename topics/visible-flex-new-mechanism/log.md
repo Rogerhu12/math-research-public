@@ -484,3 +484,5 @@
 - 2026-12-13 13:18:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十七姿九层真实极端](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 放26极值，719576足共同中心42.045 ppm，下标对41.74597，焦.996913。续全域和中间姿。
 
 - 2026-12-13 13:18 UTC 全局路线 [两条真负曲率环口与返环必须承担的脐指标](results/R940-an-entire-moving-Airy-hemisphere-and-a-macroscopic-hairpin-share-one-thick-sphere-with-one-return-annulus.md#two-true-negative-boundary-circles-and-an-umbilic-that-a-return-must-carry)。3.65 整负肩的下口恰有四个简单渐近切点，完整 Airy 上口无渐近切点。两实盘仍在同一闭球，初径<9.97、管>1、六标>3.79。任何补环逐姿的无迹二型边界度为2，必有一连通脐点集横跨首末时间。
+
+- 2026-12-13 13:19:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 [大背景一偶标量](results/R940-one-scalar-test-at-the-pole-after-the-finite-closed-sphere-inverse.md) 加边线性逆后看两列极响应秩及一偶行极迹。奇正则行是真角导余子式，无须另验。续免预备带得到真同靶。
