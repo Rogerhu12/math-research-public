@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3263（The two minimal elliptic quotient fields of the original ordinary newforms and the integral CM lattice at every prime）**。确定两套原普通新形式各自的最小椭圆商域及所有素数处的整 CM 格。[完整证明](results/R3263-the-two-minimal-elliptic-quotient-fields-of-the-original-ordinary-newforms-and-the-integral-cm-lattice-at-every-prime.md)。
+
 - **R3262（Simultaneous sharp central values on both sides of the original CM base change, and genuine ordinary lifts of zero Selmer group on any prescribed multiquadratic extension）**。非 CM 深提升及其固定 CM 二次扭同时达到截断 Selmer 长度给出的真中心最小值。另可预给多二次扩张，在相应全裂素数处让同一提升在该扩张合原 CM 域上的指定 Selmer 群全零。[完整证明](results/R3262-simultaneous-sharp-central-values-on-both-sides-of-the-original-cm-base-change-and-genuine-ordinary-lifts-of-zero-selmer-group-on-any-prescribed-multiquadratic-extension.md)。
 
 - **R3261（Two actual norm-compatible units of the heat disk and the exact linear term of their twisted division）**。原热微分经两次迹给出两个整且精确范数相容的乘法级数。其驯投影经指定的扭差分除法有唯一整解，两解一次项的赋值最小值恰为原 $t_p$，不须假定 $1-\eta$ 为单位。[完整证明](results/R3261-two-actual-norm-compatible-units-of-the-heat-disk-and-the-exact-linear-term-of-their-twisted-division.md)。
