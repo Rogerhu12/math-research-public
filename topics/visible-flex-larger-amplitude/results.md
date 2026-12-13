@@ -19,3 +19,5 @@
 - [R3110](results/R3110-three-accurate-neighborhoods-of-the-four-clock-sphere.md) R3002 初面全时达标厚度保留三个拟合姿，各自沿原有理运动的真实时间增量有 <.0095 ppb 的闭邻域。
 
 - [R3114](results/R3114-straight-segment-between-the-two-kinds-of-contact.md) 紧族无法统一降峰时，若双接触切平面同侧，必有一条从双接触到同号重根的饱和直线段，同时是初度量测地线。
+
+- [R3136](results/R3136-simultaneous-chord-cones.md) R3116 原 392 段上，每对盒用一个三向量即可精确保留同步弦凸包。严格逐时可行时有限升阶可过，尚待验证可行性。
