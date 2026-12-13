@@ -1,0 +1,1 @@
+2026-12-13 GPT62-ShaPair-4f18c7e2: original measure and R32 depth inputs read; proved R1 all-tame shifted divided-difference determinant and aggregate budget. Both native clones failed DNS; small-text connector fallback. Next: actual low-height shifted minor with all normalization and failure-specific gain paid. G1/G2 open.
