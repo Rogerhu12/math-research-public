@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[变号整环贯通移动 U 板的两条拐线](results/R940-a-full-isometric-annulus-through-both-inflections-of-a-travelling-U.md)。整宽 3.2 真同 g，无开平片，内鞍外正。D初<9.978，管>1，材>3.046，像>1.825。原壁全留有短路，宽 .90 的直腿跨墙弦检验有 .346 余。 保全域面积形式、体积、总均曲。需将内壁弯向上盘，再同外壁共靶返接。
+
 [变宽 U 板同时保面积形式、逐点 K 和全部非零 K 区度量](results/R940-a-travelling-U-with-a-wider-turn-preserves-area-curvature-and-the-metric-near-every-nonflat-point.md)。D初<9.947，管>1，材>3.105，像>2.164。整圈宽 1 壁亦同 g，余平区仍有短路。 腿周长<8.48，弯周长>10.60。续扩弯的柔性肩，需动非零 K 区和壁。
 
 [直轴率差的七倍界](results/R940-a-sharp-weighted-Hessian-inequality-lowers-the-dense-axis-twist-threshold-to-one-over-root-seven.md)。加权 Hessian 最佳常数 14，迫 $7\max ω^2−6\min ω^2≤r^{-2}$。 续低率肩接合。

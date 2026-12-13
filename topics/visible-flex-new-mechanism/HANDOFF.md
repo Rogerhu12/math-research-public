@@ -36,15 +36,15 @@
 
 ## C exact jet extension
 
-当前做移动变宽 U 板的肩部柔性接合。
+当前做变号整环上口的真横向转弯。
+
+[变号整环贯通移动 U 板的两条拐线](results/R940-a-full-isometric-annulus-through-both-inflections-of-a-travelling-U.md)。整宽 3.2 真同 g，无开平片，内鞍外正。D初<9.978，管>1，材>3.046，像>1.825。原壁全留有短路，宽 .90 的直腿跨墙弦检验有 .346 余。
 
 [变宽 U 板同时保面积形式、逐点 K 和全部非零 K 区度量](results/R940-a-travelling-U-with-a-wider-turn-preserves-area-curvature-and-the-metric-near-every-nonflat-point.md)。D初<9.947，管>1，材>3.105，像>2.164。整圈宽 1 壁亦同 g，余平区仍有短路。
 
 [直轴率差的七倍界](results/R940-a-sharp-weighted-Hessian-inequality-lowers-the-dense-axis-twist-threshold-to-one-over-root-seven.md)。加权 Hessian 最佳常数 14，迫 $7\max ω^2−6\min ω^2≤r^{-2}$。
 
 [整球的稠密直轴率门](results/R940-a-dense-row-of-flat-seats-imposes-a-stricter-limit-on-the-twist-of-any-thick-completion.md)。两姿极限扭率平方差 ≤$1/(3r^2)$。实际偏心腰只留轴上离散站的位置法线，任意自由补面仍排 2 ppm。
-
-[偏心腰两帽和一根同度量高率带](results/R940-the-two-eccentric-caps-are-joined-by-a-single-exact-saddle-strip-at-high-twist-rate.md)。$C^3$ 闭球管大于 1，径初小于 9.977，材动大于 3.034。近轴凸延拓容任率小于 $\sqrt3/2$，原余盘面积仍排 .0098。
 
 ## D cap　Bour 环面的共同度量
 
