@@ -45,3 +45,7 @@ R3135 的精确大小公式涵盖整个逆权核；全体真点的单侧定位�
 ### R3141：The density exponent of small primitive lifts of the original point is three or four according to the entire usual primary
 
 真 $Y_b$ 模 $p^b$ 代表在小分裂多二次扩张上以高度 $\le\exp(40\sqrt{\log q})$ 约化至整点湮灭理想恰 $(p^b)$ 的外素密度为显式 $\delta_{p,b}$。$-\log_p(\delta_{p,b})/b$ 极限恰为三或四，分别对应原通常主部有限或无限。[完整证明](results/R3141-the-density-exponent-of-small-primitive-lifts-of-the-original-point-is-three-or-four-according-to-the-entire-usual-primary.md)。
+
+### R3142：The full relative Tate–Shafarevich group and the exact shift of every old elementary divisor at small prime conductors
+
+忠实特化长度 $\ell<p-1$、分歧处无局部障碍时整通常群上 $N=p$，限制单、核限制满，原有限初等因子 $p^e$ 全升为 $p^{e+1}$，另加偶数 $\ell-s$ 个阶 $p$ 因子。合用 R3138 所指预印本的密度结论另依赖该输入。[完整证明](results/R3142-the-full-relative-tate-shafarevich-group-and-the-exact-shift-of-every-old-elementary-divisor-at-small-prime-conductors.md)。
