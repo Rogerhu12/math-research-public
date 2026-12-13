@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。同一闭材料球、初面诱导度量和时间范围，空间 C² 嵌入连续运动。全程 reach≥.1D₀，扣除刚体的材料位移≥.2D₀，像变严格为正，整球整时 Gram 误差≤1 ppm。D₀ 是初始整像直径。唯一未达成的是第 5 条，固定输入的加密须一直降到求解容差 .01 ppb。
 
-Latest README comparison: 56419f5b3156c039b52c260399a843fcb438e533
+Latest README comparison: 57129606df6d969f70cdc3431f5b9ac13b18e594
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -41,3 +41,5 @@ Latest README comparison: 56419f5b3156c039b52c260399a843fcb438e533
 [R3526](results/R3526-ten-strict-descents-on-a-closer-reference.md) 距 B 小于 1/39.2 ppb 的另一初面，.972 和 1 同时过线，十次严格全程下降，.49694156<M<.512074。
 
 [R3277](results/R3277-a-new-center-on-b-at-31-over-48.md) B 在 31/48 的指定姿态从大于 .300 降到小于 .115 ppb，插入的连接保持厚度与全程上界。
+
+[R3285](results/R3285-direct-transition-at-two-thirds-on-b.md) 原 B 在 2/3 的冻结直弦整条 <.039 ppb，reach>.3307。
