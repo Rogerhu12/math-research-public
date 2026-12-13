@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [偏心凹腰与整根轴线相切](results/R940-two-broad-rotating-caps-connected-by-an-eccentric-tube-tangent-to-the-entire-twist-axis.md)。半径 1.005 真管，D初<9.977，两端八标动>3.035，像差>.0011，轴线扭率<.84。
 - [纵轴扭铰达锐曲率价](results/R940-a-longitudinal-twist-between-two-flat-seats-has-sharp-unit-curvature-cost.md)。任 $W<B$ 可取正宽同度量，转率 $[-W,W]$，管大于 $1/B$，六个端条件及两平座精确。
 - [单一同度量盘占任意接近全面积](results/R940-one-exact-material-disk-of-arbitrarily-near-full-area-on-a-thick-sphere-moving-over-forty-percent.md)。径小于 9.906、管大于 1，材动大于 .408D，像变正。整球保面积形式及平行体积，余盘伸长超额积分却必大于 400。
 - [任意重标都迫平圆跨越正肩](results/R940-two-side-marks-force-a-flat-circle-across-the-positive-shoulder-of-the-flared-shell.md)。增宽壳只留两侧标仍排 100 ppm，标容 .01，壳容 3 微单位。
