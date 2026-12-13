@@ -58,7 +58,7 @@ function prepare(g,spec=undefined){
   if(labels)labels.forEach(check);else for(let i=0;i<2*(F+nw*nb);i++)check(i);
   return {unresolved,visits,passed,minimum:Math.sqrt(minimum)*1e-6};
  }
- function rigid(angular=1){
+ function rigid(angular=1,rowsOnly=false){
  const old=[[],[]],coord=v=>v;
  const negative=[[0,30,86],[30,48,83],[48,53,77],[53,58,-10],[58,260,-13],[260,265,-10],[265,273,77],[273,292,83],[292,360,86]];
  const two=I(2),negCenter=[Q(-2225913,1000000)[0],Q(-2225563,1000000)[1]],negativeRadius=[Q(123025,100000)[0],Q(123027,100000)[1]];
@@ -85,8 +85,9 @@ function prepare(g,spec=undefined){
   }
  }
 
+ if(rowsOnly)return old;
  return {size:old.map(x=>x.length),check:price(old),initial:price(old,true),probe,ribbon:rib[0].length,inwardSelf:test(trees[0],trees[0],true,6917000,false)};}
- return {moving,rigid,classify};
+ return {moving,rigid,classify,ribbonCenters:rib};
 }
 function movingRange(first=0,last=16,F=768,subdivision=16,nb=48,maxStep=20,spec=undefined){
  const {base,cfg}=certifiedBase(),{Q}=base.g,shared=makeSharedLatitudeTable(base,F,subdivision),p=prepare(base.g,spec),cuts=[-245,-100,0,150,300,450,600,750,900,1050,1150,1250,1350,1420,1480,1520,1557],out=[];

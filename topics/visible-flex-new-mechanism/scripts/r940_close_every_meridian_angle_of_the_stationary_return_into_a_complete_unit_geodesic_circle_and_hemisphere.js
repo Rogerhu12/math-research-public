@@ -43,7 +43,7 @@ function prepare(g,firstDegree=155){
    const price=compare(v,s,initial);if(initial)ceiling=Math.max(ceiling,price);else{const k=s<0?0:1;rows[k]=Math.min(rows[k],price);}count++;
   }return {rows,ceiling,count};
  }
- return {fixed,moving};
+ return {fixed,moving,compare};
 }
 function runRange(first=0,last=16,F=768,subdivision=16,nb=48,maxStep=20,firstDegree=155){
  const {cfg,base}=certifiedBase(),{Q}=base.g,shared=makeSharedLatitudeTable(base,F,subdivision),{moving}=prepare(base.g,firstDegree),rows=[];

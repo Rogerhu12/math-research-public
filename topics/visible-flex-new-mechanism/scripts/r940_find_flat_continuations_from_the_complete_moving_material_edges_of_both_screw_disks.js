@@ -121,4 +121,4 @@ function verify() {
   return {curvature,arcs:lengthOfTransverseStrips(base,cfg,selected),regression:priceRegression(base,cfg,768,96),turning:boundaryTurning(base,cfg,768*16,selected)};
 }
 if(require.main===module) console.log(JSON.stringify(verify()));
-module.exports={verify};
+module.exports={verify,normalAcceleration,boundaryTurning,lengthOfTransverseStrips};

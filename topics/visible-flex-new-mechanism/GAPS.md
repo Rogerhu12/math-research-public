@@ -50,6 +50,8 @@
 
 在同一固定靶上，若临界闭球本身为C²、内蕴K可微、几乎每点至少一条主率的绝对值为1/R，则[整球必圆](results/R940-a-closed-sphere-with-one-curvature-saturated-in-absolute-value-almost-everywhere-is-round-under-differentiable-gaussian-curvature.md)。[回转三镜C¹,¹反例](results/R940-a-three-mirror-sphere-with-dense-changes-of-meridian-curvature-has-a-complete-normal-tube-and-no-smooth-patch.md)有精确R、几乎处处焦饱和和任意接近10R的直径，却没有任何C²开片。[双主率同时a.e.饱和](results/R940-both-principal-curvatures-can-saturate-almost-everywhere-in-limits-near-any-strictly-thick-smooth-closed-surface.md)的C¹,¹极限甚至在任一严格厚光滑母的C¹附近稠密，可保初形与镜标并对整时极限做到。不同权的正则性和饱和性仍不能合用。已在十八次物自身G₀与全时固定W上[分别评价正负Gauss质量及30个解析片的结式](results/R940-an-intrinsic-focal-test-and-negative-gauss-mass-obstruct-almost-everywhere-saturation-of-a-thick-sphere.md#three-physical-grids-on-the-eighteenth-degree-sphere)，网格质量未过原双负质量门。有常总面积和三个镜周的C²,α实际球，则可[精确拉齐全球面积并令十二镜弧全部三Gram相同](results/R940-three-equal-area-material-forms-give-the-exact-static-metric-error-for-all-times.md#exact-registrations-at-the-regularity-of-a-piecewise-smooth-polar-sphere)，八面内的剪切须另证。
 
+* [三极实柄原负岸加宽的公共平片](results/R940-a-fixed-flat-region-of-area-over-008735-on-the-thick-moving-three-pole-handle.md)对原螺带纬504–514给出固定平度量新材料面积>.08735、Fermi高度趋近.158。143个真时间区间证全柄两号滚球半径.87，初径<8.6578。其余整张补盘的材料和法管仍须与该柄统一。
+
 ## 独立运动与已知硬限制
 
 * [三积分等面积闭球](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#the-complete-marked-equiareal-three-integral-sphere-attains-the-required-normal-radius)已有全时管≥.815286、同相两宏和逐材等面积。另一个42步双积分球的[任意无标配准误差>.0037](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#every-unmarked-registration-of-the-complete-two-integral-sphere-has-error-greater-than-00037)，该母需要改变物形。不同实体间的几何和能量界分见两卷。
