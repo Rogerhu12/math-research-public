@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：a5fcc3ae2cac9221ac3c3b7d1ba36d9bbecf3844。
+最近读过 README 的提交：b9c263111ccb68642bd168c451ec650a5014e27e。
 
 ## 近期已证明
+
+- [**R2119-height-from-any-ramified-product-of-the-original-binary-ternary-and-outer-characters**](results/R2119-height-from-any-ramified-product-of-the-original-binary-ternary-and-outer-characters.md) 已证明。任意异常素集合积 n 上，二挠号、可用的三处实号和外号任意乘积若在所选素有分歧且剥后导子 D 在近二次范围，则 J 整且 h(J)≪ n^{1+ε} min(n,D)。
 
 - [**R2119-many-simple-central-zeros-for-every-negative-sign-type**](results/R2119-many-simple-central-zeros-for-every-negative-sign-type.md) 已证明。同一近二次导子范围任取负号指定型，精确解析秩一的不同复系统数也至少常数乘 max(1,n^{1−ε}/D)。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-angular-counts-as-elliptic-norms-on-a-line-of-principal-polarizations**](results/R2119-angular-counts-as-elliptic-norms-on-a-line-of-principal-polarizations.md) 已证明。固定角 z 的度数和 pm 双同源计数逐项化为同一 Moret–Bailly 直线除一个点外 p² 个主极化曲面上范数 m 的椭圆映射计数，保留微分权。用反等距图的 p² 种提升穷尽直线
 
-- [**R2119-three-angular-harmonics-on-every-pair-of-supersingular-curves**](results/R2119-three-angular-harmonics-on-every-pair-of-supersingular-curves.md) 已证明。任何杀分歧 Shimura 像的线性泛函给出所有超奇异曲线对上度数和 pm 的双同源角分布恰为 A+Bz²+Cz⁻²，端项由短 Hecke 路径决定。升权使整个超奇异模块可见
-
 ## 当前缺口和工作文件
 
-一阶导数非零给出大量秩一比较对象，尚无这些投影上异常点与已知点的统一比较。
+跨域导子小可限制整个异常层积，但单素处若所有分歧乘积导子均大则尚无矛盾。
 
-利用正号重数和尖型重叠先压低原曲线立方情形高度。
+应用于三旋转域在一个系数处分歧及两域阈值的奇角色。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。各素数塔在阿贝尔闭包上已完全分离，指数已归为实际非裂深度乘积的欧拉函数公式。须排除该乘积无界，尤其是单个大素数的情形。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。断线时双域下界、分歧迹及二进深盘定理已远程快进提交，恢复后已同步。

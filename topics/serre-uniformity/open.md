@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-height-from-any-ramified-product-of-the-original-binary-ternary-and-outer-characters**](results/R2119-height-from-any-ramified-product-of-the-original-binary-ternary-and-outer-characters.md) 已证明。任意异常素集合积 n 上，二挠号、可用的三处实号和外号任意乘积若在所选素有分歧且剥后导子 D 在近二次范围，则 J 整且 h(J)≪ n^{1+ε} min(n,D)。
+
+跨域导子小可限制整个异常层积，但单素处若所有分歧乘积导子均大则尚无矛盾。 应用于三旋转域在一个系数处分歧及两域阈值的奇角色。
+
 [**R2119-many-simple-central-zeros-for-every-negative-sign-type**](results/R2119-many-simple-central-zeros-for-every-negative-sign-type.md) 已证明。同一近二次导子范围任取负号指定型，精确解析秩一的不同复系统数也至少常数乘 max(1,n^{1−ε}/D)。
 
 一阶导数非零给出大量秩一比较对象，尚无这些投影上异常点与已知点的统一比较。 利用正号重数和尖型重叠先压低原曲线立方情形高度。
