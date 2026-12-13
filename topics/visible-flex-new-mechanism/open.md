@@ -29,6 +29,8 @@
 
 ## C exact jet extension
 
+[镜球角移材距的最优刚配](results/R940-sharp-rigid-registration-of-the-mirror-sphere-and-a-circle-test-at-any-shift.md)。平腰四分之一转全局对齐精确，鞍腰合标在同号高处可取全弦，任角在阈内只须验一个圆周角。 续奇腰各纬射击和振幅优化。
+
 [四分之一转并上下反射的奇腰共振](results/R940-a-waist-resonance-with-alternating-heights-and-two-arithmetic-gaps-on-a-thick-Airy-sphere.md)。已证 D<7.95、reach≥.90，腰实解析偶，唯一 j=2 虚变对两轴腰高反号。γ=π/√8，光滑化的两相位和全高模 Green 估计均保。 续查大幅的各纬竖向与径向合标及实际双号。
 
 [平腰双对点大幅所容负带](results/R940-a-negative-belt-length-limit-for-the-two-opposed-waist-markers-on-a-mirror-sphere.md)。三镜平腰若两半宽差≥.3D、reach≥.1D，负腰首段弧长 s* 必有 √|K₀| s*<√(2/7)，故余弦首相<.491，另含精细判别。 此只筛这对标，需改负带及考察别处位相。
