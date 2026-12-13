@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: ddd6cb257aeb8a2b78a54e99b99a6259f2b8e1ea
+Latest README comparison: 01ffe4f91754210860ec2b823a805211c3bccc18
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/3ef53c913df7f8d6fdb62c5509e389a1823164c8/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -49,3 +49,5 @@ Latest README comparison: ddd6cb257aeb8a2b78a54e99b99a6259f2b8e1ea
 [R3198](results/R3198-twenty-ppb-relabel.md) R2698 二十一姿全程降至 <20.18 ppb，原达标区间、位移和全程厚度都保留。
 
 [R3150](results/R3150-signed-variance-on-the-four-clock-sphere.md) 同一 R3002 初面全程上界从 196.4 降至 81.96 ppb，保四钟邻域和厚度。
+
+[左侧九格](notes/2026-12-13-left-window-holdouts.md) R2698 中央达标弧向左做分段试验，独立两网均 <.009914 ppb。
