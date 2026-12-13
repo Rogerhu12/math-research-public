@@ -402,3 +402,5 @@
 - 2026-12-13 17:19:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 [短弧正肩](results/R940-a-short-circular-arc-sets-the-full-curvature-budget-on-a-positive-shoulder.md) C³局部斜切片跨无限平转折；长弯共同外肩须R′²+R″²≤.598414²，缓肩可达，原圆截面不行。续变角向度量。
 
 - 2026-12-13 17:20:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[互补角离腰重算](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 三支24次最大值都在腰轴，最高.18455时焦.08242、1955 ppm。改破平腰对称。
+
+- 2026-12-13 UTC · Global route. Solved a signed-distance equation on every vertical line through a planar mouth of inradius below 2r. The resulting actual disk gives a sharp height bound and an explicit first fundamental form. A rounded closed sphere realizes a positive and negative endpoint pair above .303 of its initial diameter at full thickness. [Proof](results/R940-a-planar-mouth-of-inradius-below-two-tube-radii-has-a-canonical-scalar-disk-and-a-sharp-height.md).

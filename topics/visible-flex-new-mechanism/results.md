@@ -404,3 +404,5 @@
 - [两个向内刚帽必须实际穿入平口；原三叉在 .65 管上即排任意初径](results/R940-two-inward-rigid-caps-must-pierce-a-planar-mouth-and-the-real-tube-limits-where-they-can-cross.md)。若两顶帽在首末都不穿两开口平盘，帽与平盘构成的两实体必反转严格包容关系，却各保体积。穿自己口需距口缘≥(1+√3)r；穿小异口要求另一真口缘距其口面≤a²/[2(a+r)]。实际三叉a<1.7242、异口距>1.8967，两刚帽在r≥.63111时不可能，容许其余材料非刚。
 
 - R940 已证明 [短弧正肩](results/R940-a-short-circular-arc-sets-the-full-curvature-budget-on-a-positive-shoulder.md) C³局部斜切片跨无限平转折；长弯共同外肩须R′²+R″²≤.598414²，缓肩可达，原圆截面不行。续变角向度量。
+
+- [内径小于两倍管半径的平口有唯一标量盘，且锐高可在真宏球上达到极限](results/R940-a-planar-mouth-of-inradius-below-two-tube-radii-has-a-canonical-scalar-disk-and-a-sharp-height.md)。在任意亏格，真签距给出同口内侧整盘的唯一坐标 ζ，其真度量为 (I−2ζ Hessζ/(1+|∇ζ|²))²。最高绝对高度≤2r−√(4r²−a²)。一张平顶闭球的双弯口在 a<2r、初径<6.496r、全程管≥r 下有精确等距双端及同刻材幅>.303D₀和正像差。中心正曲率翻号阻止原标的连续精确等距，强拓扑门本身仍容许三成宏幅。

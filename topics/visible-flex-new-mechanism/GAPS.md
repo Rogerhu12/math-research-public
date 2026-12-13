@@ -48,6 +48,8 @@
 
 [两个向内刚帽必须实际穿入平口；原三叉在 .65 管上即排任意初径](results/R940-two-inward-rigid-caps-must-pierce-a-planar-mouth-and-the-real-tube-limits-where-they-can-cross.md)。若两顶帽在首末都不穿两开口平盘，帽与平盘构成的两实体必反转严格包容关系，却各保体积。穿自己口需距口缘≥(1+√3)r；穿小异口要求另一真口缘距其口面≤a²/[2(a+r)]。实际三叉a<1.7242、异口距>1.8967，两刚帽在r≥.63111时不可能，容许其余材料非刚。
 
+[内径小于两倍管半径的平口有唯一标量盘，且锐高可在真宏球上达到极限](results/R940-a-planar-mouth-of-inradius-below-two-tube-radii-has-a-canonical-scalar-disk-and-a-sharp-height.md)。在任意亏格，真签距给出同口内侧整盘的唯一坐标 ζ，其真度量为 (I−2ζ Hessζ/(1+|∇ζ|²))²。最高绝对高度≤2r−√(4r²−a²)。一张平顶闭球的双弯口在 a<2r、初径<6.496r、全程管≥r 下有精确等距双端及同刻材幅>.303D₀和正像差。中心正曲率翻号阻止原标的连续精确等距，强拓扑门本身仍容许三成宏幅。
+
 [任有限刚动描述中，每个真实反刚组件都必须以鞍足覆盖整法球](results/R940-every-genuinely-improper-piece-in-a-finite-rigid-endpoint-description-covers-the-normal-sphere-by-saddles.md)。只需逐材至少一种端点刚动，不预设接缝、图册或分片规则。不同刚动交界的真二喷自逼镜平面与零二型；每个非平反刚组件按每个普通法向至少贡献一个负高斯足。真初球 D₀≤10r 时此类组件至多17个，若有正球面积的方向无鞍足则只可能统一正刚。
 
 [全类宏动精化必须有一个整时共用的材料负高斯曲率矩](results/R940-one-finite-material-test-detects-negative-gauss-curvature-throughout-every-thick-macroscopic-refinement.md)。只固定管径比和正材幅，存在有限次数、严格负余和小误差阈，使某个初世界多项式平方在每姿对有号 KdA 的积分同时严格负；允许换靶和真物。对已选材料权另有双球面积卷积的显式 O(√ε) 误差，管归一且权值、梯度、初 Hessian≤1 时，1 ppm 两姿差<.007430 A₀。统一阈值尚无数值。
