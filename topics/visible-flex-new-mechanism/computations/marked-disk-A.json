@@ -1,27 +1,27 @@
 {
- "title": "登记斜周期环面的有限角均曲率共振刚性与无限模逆方程",
+ "title": "Separate the first gap after paying all twenty-four true quarter positions on the sixth central target",
  "edits": [
   {
-   "path": "results.md",
-   "text": "- [斜周期环面的均曲率共振与无限模逆构造](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 已证有限角均曲率必环境旋转；自由高模重建仅留零均角方程、零点和双刚姿周期。",
+   "path": "notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md",
+   "text": "## Twenty-four actual quarter positions on the sixth physical middle\n\nNumerical evidence. Use [the actual physical junction solve](https://github.com/Rogerhu12/math-research-public/blob/e8bfcba2ef6b2c67015839bd1c72b01055be8472/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/e8bfcba2ef6b2c67015839bd1c72b01055be8472/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49043927317, archive 16651042087 SHA-256 6b930d33f348742109fd4beba50b507f3d7a8dea58a1f6cb07012a7c339d5e1b. The individual output hashes in index order are also embedded as centerfiles in [the new short-interval input calculation](https://github.com/Rogerhu12/math-research-public/blob/28441d262dd45f20e446893a15715803742f8f61/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/28441d262dd45f20e446893a15715803742f8f61/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json). The middle stays the same as in the [complete seventeen-area computation](../results/R940-complete-area-integrals-for-the-seventeen-physical-maps-after-the-coupled-area-solve.md). The terminal pair of each row refers to the original label in units of $1/36$.\n\nKeep all nine independent positions on that target, including the middle. Transfer the two coarse time coefficients for each of the eight gaps and the former three 80-interval junction fields. Add a new 120-interval vector field at each actual quarter position individually, using 36,340 variables per correction. Hold both endpoints fixed. Each linearization uses the spectral projection in the central frame and focal cuts at .9934, with a quadratic lift from the true derivative Gram. Take the step only after comparing on 600,288 feet, penalizing focal excess above .9972 and the two embedding tests. The old positions inserted directly into the new gap need not even have the curvature margin. For example the first new junction starts at 1643.68 ppm and focal ratio 1.11368.\n\n|Gap|Quarter ppm|Half ppm|Three quarters ppm|Largest focal ratio|\n|---|---:|---:|---:|---:|\n|0 to 2|120.6213|175.6362|137.1442|0.9973447|\n|2 to 4|70.3181|64.2195|63.1581|0.9990122|\n|11 to 14|62.2727|69.0558|81.3753|0.9985985|\n|9 to 11|60.3627|76.5691|58.2501|0.9972303|\n|4 to 6|58.7569|62.4186|57.7183|0.9942225|\n|16 to 18|46.1884|45.7050|39.3419|0.9941127|\n|14 to 16|61.3530|69.4622|53.2053|0.9945748|\n|6 to 9|55.7609|49.0264|57.4472|0.9947178|\n\nThe reported metric numbers are sampled suprema against the same actual central immersion. The radius in the focal column is .298732. The half point of the very first gap is worse than the entire previous 161 ppm construction, which has a different metric. At this point the last five accepted steps only lower the peak from 201.44 to 175.64 ppm near $v=.2684$, between angles .6119 and .6186. The remaining 21 quarter positions have sampled peaks below 81.38 ppm. We keep these 21 for the interior third-point solves and return separately to the large first gap. No interpolation estimate follows from the junction numbers alone.",
    "op": "append",
    "old": null
   },
   {
    "path": "HANDOFF.md",
-   "text": "[斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。",
+   "text": "[六层靶24个四分姿](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#twenty-four-actual-quarter-positions-on-the-sixth-physical-middle) 六十万脚首隙三姿120.62/175.64/137.14 ppm，余21姿<81.38。单修首隙，续中间56段。",
    "op": "replace",
-   "old": "[8号半密度环面](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#the-eighth-half-density-torus-satisfies-the-whole-surface-error-bound-3371024)对同一靶有 .32726264495<E≤337/1024=.3291015625，原形E>.33748661233。37个原余盒全部补闭。"
+   "old": "[八层同靶四路实续步](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#four-attempts-to-continue-the-five-position-metric-at-a-prescribed-waist-speed) 硬腰差一阶和二三阶校正，4–16小步仅付所需腰差.207%–.930%，焦逼.99758。需联动离散姿。"
   },
   {
    "path": "open.md",
-   "text": "## D cap　Bour 闭环的全局共同度量\n\n[斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。",
+   "text": "正宽回接要同时检查内带谱和外带焦。 [六层靶24个四分姿](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#twenty-four-actual-quarter-positions-on-the-sixth-physical-middle) 六十万脚首隙三姿120.62/175.64/137.14 ppm，余21姿<81.38。单修首隙，续中间56段。",
    "op": "replace",
-   "old": "## D cap　Bour 闭环的全局共同度量"
+   "old": "正宽回接要同时检查内带谱和外带焦。"
   },
   {
    "path": "log.md",
-   "text": "- 2026-12-13 01:59:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。",
+   "text": "- 2026-12-13 02:07:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[六层靶24个四分姿](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#twenty-four-actual-quarter-positions-on-the-sixth-physical-middle) 六十万脚首隙三姿120.62/175.64/137.14 ppm，余21姿<81.38。单修首隙，续中间56段。 修改 .github/workflows/arclength-oval-direct-physical-positions.yml 接上实际四分与内三分控制场。",
    "op": "append",
    "old": null
   }
