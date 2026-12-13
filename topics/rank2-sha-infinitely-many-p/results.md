@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2974（An absolute deficit in the tame ray class length at every inert and split prime, with the identical support at all wild depths）**。纯射线域保留完整 Minkowski 常数，得到对每个大研究素数的类数长度严格节省。分裂时超半数分量为空，惰性时也有 $\gg p^2/\log p$ 个空权；纯塔的空权在所有野深度一致。[完整证明](results/R2974-an-absolute-deficit-in-the-tame-ray-class-length-at-every-inert-and-split-prime-with-the-identical-support-at-all-wild-depths.md)。
+
 - **R2973（A global trace-compatible measure on the opposite wild ray with decaying complex mean square and its unique trace-zero first primitive）**。固定尖点测度的全部质量在真对侧单射线塔逐层按迹相容，复均方根为 $O(p^{1-b/2})$。其唯一零迹差分原像在标记处的分母指数恰为原导数的截断缺口，对侧与原质量至多差一个整数指数。生成元平均后的原像复均方仅为 $O(p)$。[完整证明](results/R2973-a-global-trace-compatible-measure-on-the-opposite-wild-ray-with-decaying-complex-mean-square-and-its-unique-trace-zero-first-primitive.md)。
 
 - **R2972（An exact global toric norm for the auxiliary Tate–Shafarevich group and three quarters empty components at its ramified conductor）**。原辅助增广簇在 CM 域上的整个通常群阶由真实环面表范数平方和固定周期因子给出。在短辅助素数族上，导子处全主群空分量比例严格超过四分之三。[完整证明](results/R2972-an-exact-global-toric-norm-for-the-auxiliary-tate-shafarevich-group-and-three-quarters-empty-components-at-its-ramified-conductor.md)。
