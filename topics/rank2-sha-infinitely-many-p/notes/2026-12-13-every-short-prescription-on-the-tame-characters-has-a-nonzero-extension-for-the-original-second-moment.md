@@ -1,0 +1,33 @@
+# Every short prescription on the tame characters has a nonzero extension for the original second moment
+
+Let $p=\pi\lambda$ be a sufficiently large ordinary prime of $A:y^2=x^3+225$ and let $\Delta=\mathbf F_p^\times/\mu_6$. On $\Delta$ use the complete second logarithmic contribution $W(u)$ of the [true native quadratic moment](2026-12-13-at-least-a-square-root-of-the-tame-characters-have-a-nonzero-genuine-second-ordinary-moment-at-every-large-split-prime.md), with the original unshifted coordinate. Its character readings, multiplied by six, are the reductions of $\int\chi(x)(\log_{1+p}\langle x\rangle)^2d\nu_G(x)$. We prove two consequences for **arbitrarily selected** translates, whose positions can depend on $p$.
+
+* For any $\epsilon>0$, every nonzero linear combination of at most $(1-\epsilon)\log p/\log\log p$ distinct translates of $W$ is nonzero. Uniformly for this entire collection of vectors, their zero entries occupy $o(1)$ of $\Delta$ as $p\to\infty$.
+* Let $H\subset\Delta$ have order $m$ in this range. Every character of $H$, including its trivial character, extends to a character of $\Delta$ with nonzero native second moment modulo $p$. For a fixed $m$, every such prescription has $\gg_m p^{1/(2d)}$ distinct nonzero extensions, where $d=[\mathbf Q(\mu_{6m}):\mathbf Q(\sqrt{-3})]$.
+
+All statements also hold with any center $\beta$ in the residue field for the second logarithmic weight. In the second assertion the group with prescribed character has small order. For the trivial prescription the order of a resulting character can still grow with $p$.
+
+## A common elliptic denominator for any selected translates
+
+Write $K=\mathbf Q(\sqrt{-3})$ and $v(a)=\bar a\bmod\pi$ for the étale scalar of an integer $a\in\mathcal O_K$. Fix representatives $h_1,\ldots,h_m\in\mathbf F_p^\times$ of distinct desired classes. In $\mathcal O_K^m$ impose the condition
+$$
+                  (v(a_1),\ldots,v(a_m))
+                            \in\mathbf F_p(h_1,\ldots,h_m).
+$$
+The index is $p^{m-1}$. Let $D_K$ denote the fixed covolume of the Eisenstein integer lattice in $\mathbf C$. The product of $m$ complex disks of squared radius $R^2$ has volume $(\pi_{\mathbf R} R^2)^m$, where $\pi_{\mathbf R}$ is the real circular constant. Minkowski's convex body theorem therefore gives a nonzero such tuple with
+$$
+                     Na_i\le C p^{1-1/m}\quad(1\le i\le m)             \tag{1}
+$$
+for any fixed $C>4D_K/\pi_{\mathbf R}$. The constant is independent of $m$. In the stated range the right side is $o(p)$. The common multiplier cannot be zero, since if it were, every coordinate would belong to $(\lambda)$, whose least positive norm is $p$. Thus $v(a_i)=v_0 h_i$ with $v_0\ne0$ and every $a_i$ is nonzero and prime to both marks. Their ideals are distinct since their residue classes modulo the six units are distinct. In particular
+$$
+              \sum_i Na_i\ll m p^{1-1/m}=o(p)                         \tag{2}
+$$
+uniformly for $m\le(1-\epsilon)\log p/\log\log p$.
+
+For any nonzero weights the function $\sum_i b_i W(h_i u)$ differs by an invertible common change of the argument from $\sum_i b_i W(v(a_i)u)$. The latter is represented on the actual triples $(Y_u,u,y_u)$ by a polynomial equation of degrees $(O(\sum_i Na_i),2,2)$ for its zeros, exactly as in the cited triple incidence estimate. The top coefficient is $\sum_i b_i g([a_i]Y)$. Among the contributing ideals choose one of greatest norm, say $(a)$. A point with annihilator $(90a)$ is an old primitive pole after $[a]$; after $[a_i]$ it can be an old pole only if $a\mid a_i$. Thus the coefficient does not vanish identically. The cited incidence bound and (2) now prove the first assertion. For a subgroup $H$ of admissible order apply this to the $H$-character projector, whose coefficients on $H$ are all nonzero. Its translation span is supported precisely on the nonvanishing character readings with the designated restriction, with the usual inverse choice in the projector.
+
+## Quantitative multiplicity for a fixed subgroup
+
+The preceding argument also gives a lower bound for the full translation span of every such filtered vector. Suppose the translates have been represented by distinct CM ideals with total norm $D$. For a small fixed $c>0$, multiply the combination by all translates $W(u)\mapsto W(v(b)u)$ from one representative per ideal $Nb\le B=c\sqrt{p/D}$. If $B$ grows there are $\gg B$ of these. Their further linear combination corresponds to products $a_i b$ of total norm $O(DB^2)$, counting repetitions. Combine like ideals, since associated CM integers give the same translate. The resulting combination has a nonzero coefficient on at least one ideal. Indeed the two formal sums of distinct nonzero ideals multiply in the monoid algebra of integral ideals over $\overline{\mathbf F}_p$, which is a domain by unique prime-ideal factorization. Its nonzero product has a maximal-norm ideal with the private old pole just used. Taking $c$ small enough for the triple incidence bound proves linear independence of the further translates. The norm of each such product is $\ll DB^2<p$, so the corresponding isogenies and old marks are étale. The argument permits collisions of scalars from distinct ideals: if such a collision caused cancellation on the whole table, the same nonzero equation and incidence bound would contradict it. In particular (1) alone gives multiplicity $\gg_m p^{1/(2m)}$ for fixed $m$.
+
+For the subgroup use its full inverse image $\mu_{6m}$ in $\mathbf F_p^\times$. The split prime satisfies $6m\mid p-1$. There is a reduction of $\mathbf Z[\mu_{6m}]$ to $\mathbf F_p$ extending $v$ on $\mathcal O_K$; choose a primitive $\zeta$ and denote its image by $r$. With $d=[K(\zeta):K]$, expand each $\zeta^j$, $0\le j<m$, as an $\mathcal O_K$-linear combination of $1,\zeta,\ldots,\zeta^{d-1}$. The coefficients belong to $\mathcal O_K$ by reduction modulo the monic minimal polynomial, and are bounded in complex absolute value for fixed $m$. Apply the common-denominator construction to the $d$ marks $1,r,\ldots,r^{d-1}$ (distinctness modulo the six units is unnecessary for this lattice step). Taking the corresponding linear combinations of the $d$ short integers gives simultaneous lifts of $v_0r^j$ of norm $O_m(p^{1-1/d})$. They are prime to both marks for $p$ large and their $m$ ideals are distinct. Thus $D\ll_m p^{1-1/d}$, so the span bound for each projected vector is $\gg_m p^{1/(2d)}$. Fourier diagonalization on $\Delta$ converts it into the stated number of extensions. Taking $m=1$ recovers the square-root count. Prescribing triviality on the full $\Delta$ would require a different bound.
