@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3133：A single absolute discriminant in degree twice a prime detects the usual Selmer excess
-
-只数次数 $2p$、绝对判别式 $10^{4(p-1)/3}3^{p+17(p-1)/6}p^p$、正规闭包可解且含 $\mu_p$ 的数域。通常定位非零则恰有 $p|\Sha[p]|+c(p)$ 个，否则仅有 $c(p)\le4$ 个。无穷多处有下界 $p$，尚缺上界 $p^3$ 以下。[完整证明](results/R3133-a-single-absolute-discriminant-in-degree-twice-a-prime-detects-the-usual-selmer-excess.md)。
-
 ### R3134：Exact character valuations for prescribed finite primary growth on one abelian field with the original Mordell–Weil group
 
 每个 $p^j$ 忠实层特值赋值为 $(s+2\nu_j)/\varphi(p^j)$。在同一个全实阿贝尔 Northcott 域对无穷多个素数同时指定新增的有限直和因子，保持全部旧点和最大可除部分，所有非平凡有限角色中心值非零。[完整证明](results/R3134-exact-character-valuations-for-prescribed-finite-primary-growth-on-one-abelian-field-with-the-original-mordell-weil-group.md)。
@@ -47,3 +43,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3136：Positive weights of short tame order bound the full original Katz multiplicity on a density-one set and recover every inverse point digit
 
 用短驯阶正权控制原 Katz 中心重数，强旧射线内相对密度一处上界 $(1/2+o(1))\varphi(p-1)$，可同时恢复真逆权点的任意固定精度。[完整证明](results/R3136-positive-weights-of-short-tame-order-bound-the-full-original-katz-multiplicity-on-a-density-one-set-and-recover-every-inverse-point-digit.md)。
+
+### R3137：Subpower height representatives for every reduction in a growing split multiquadratic group on the original curve
+
+固定 $L$ 及原点群，在 $\asymp\sqrt{\log q}$ 个全裂辅助二次域加点。除 $O_B(X/\log^B X)$ 个外素外，每个原模 $N$ 类中每种可实现的约化均有高度 $\le N^2\exp(C\sqrt{\log q})$ 的代表，保持全部奇阶原类。[完整证明](results/R3137-subpower-height-representatives-for-every-reduction-in-a-growing-split-multiquadratic-group-on-the-original-curve.md)。

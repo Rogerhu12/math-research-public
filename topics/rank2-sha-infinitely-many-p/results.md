@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3137（Subpower height representatives for every reduction in a growing split multiquadratic group on the original curve）**。固定 $L$ 及原点群，在 $\asymp\sqrt{\log q}$ 个全裂辅助二次域加点。除 $O_B(X/\log^B X)$ 个外素外，每个原模 $N$ 类中每种可实现的约化均有高度 $\le N^2\exp(C\sqrt{\log q})$ 的代表，保持全部奇阶原类。[完整证明](results/R3137-subpower-height-representatives-for-every-reduction-in-a-growing-split-multiquadratic-group-on-the-original-curve.md)。
+
 - **R3136（Positive weights of short tame order bound the full original Katz multiplicity on a density-one set and recover every inverse point digit）**。用短驯阶正权控制原 Katz 中心重数，强旧射线内相对密度一处上界 $(1/2+o(1))\varphi(p-1)$，可同时恢复真逆权点的任意固定精度。[完整证明](results/R3136-positive-weights-of-short-tame-order-bound-the-full-original-katz-multiplicity-on-a-density-one-set-and-recover-every-inverse-point-digit.md)。
 
 - **R3135（The exact size of the liftable inverse-weight subgroup of usual Sha in every anticyclotomic layer）**。在反圆分 $p^n$ 层取逆权角色的可提升通常沙群子群，真阶为 $p^{2b_m-2m}|\operatorname{Sel}_{p^m}(A/\mathbf Q)|$，$m=n+1$。其中 $b_m$ 是原定位指标。[完整证明](results/R3135-the-exact-size-of-the-liftable-inverse-weight-subgroup-of-usual-sha-in-every-anticyclotomic-layer.md)。
