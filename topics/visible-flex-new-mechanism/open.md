@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[双镜自由扭转、角拱及两条独立截面](notes/2026-12-13-2254-search-for-a-compressing-circle-action-on-a-torus-with-two-orthogonal-mirrors.md)。162 世界系数五起点误>.54，仅启发式失败。换变速纵线。
+
 [三镜只余极窄径窗](results/R940-three-mirrors-force-a-nearly-maximal-diameter-and-a-narrow-common-passage-for-all-interior-center-loops.md)。管归一，D>9.99059，5.04249<L≤5π/3。每条绕轴内心圈都须过同一横径<.389 的支撑区。 试双镜及变速纵线。
 
 [厚环面单位正交纵线的镜复制上限](results/R940-at-most-three-dihedral-mirrors-on-a-thick-torus-with-orthogonal-unit-longitudes.md)。初态即排 n≥4 等角镜，允许 J 随两参变。向轴扫内心遇每个子午，以镜距及两壁切向估计排第四镜。 余低阶镜、斜接及变速纵线。
