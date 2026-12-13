@@ -38,10 +38,6 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 
 ## 新增数学结论
 
-### R3273：A fixed inert prime and the relative density of minimal rank-zero central values in the entire split raising progression
-
-先固定任一合格惰素 $r$，在整个原分裂升层条件内，真双正秩零中心达到完整最小值的 $q$ 有相对密度至少 $(1-1/p)^2(1-2/p)(1-2/(p-1))$（$a>\mu_E$）。两个有向迹独立，其余提升障碍为固定矩阵加均匀交替矩阵。[完整证明](results/R3273-a-fixed-inert-prime-and-the-relative-density-of-minimal-rank-zero-central-values-in-the-entire-split-raising-progression.md)。
-
 ### R3274：Positive traces with moving Fricke marks, a unit in the actual original residual projection, and two separate weights after all fixed moments have stabilized
 
 移动 Fricke 标记的正整迹有显式分母控制。忘掉两个标记时原剩余投影可为单位，固定全部有限 Hecke 矩后仍可有真权值的深浅分离。[完整证明](results/R3274-positive-traces-with-moving-fricke-marks-a-unit-in-the-actual-original-residual-projection-and-two-separate-weights-after-all-fixed-moments-have-stabilized.md)。
@@ -53,3 +49,7 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 ### R3276：The exact two-row Cassels–Tate determinant for the original split derivative and the cancellation of every strict rational test
 
 原分裂导数的 Cassels–Tate 两行行列式可逐项写出，所有严格有理检验在其中相消。[完整证明](results/R3276-the-exact-two-row-cassels-tate-determinant-for-the-original-split-derivative-and-the-cancellation-of-every-strict-rational-test.md)。
+
+### R3277：A single fixed path in an exact cyclic quotient by pairs of old Hecke differences at all the prescribed study primes
+
+在多素数共用的经典层，先除固定旧坏处降层子空间，取双新符号格。用所有旧 Hecke 差的 $b$ 重乘积和 $D^b$ 取商，得到恰为 $D^b$ 阶的循环群，固定路径阶为 $\prod p^{(ba_p-s_p)_+}$。$b=2$ 时一个非零路径即迫使原通常主部在所选某素数处有限。[完整证明](results/R3277-a-single-fixed-path-in-an-exact-cyclic-quotient-by-pairs-of-old-hecke-differences-at-all-the-prescribed-study-primes.md)。
