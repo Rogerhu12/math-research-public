@@ -46,3 +46,24 @@ At positive pitch a simultaneous screw motion reduces the two longitude coordina
 Each unresolved interior box receives four latitude children and two longitude children. Each longitude endpoint remains fixed. The seven-condition mask passes down each unresolved comparison. Consequently the **complete terminal strip**, including its two boundary circles, is embedded, satisfies both ordered surface-normal ball inequalities at .905 and has every pair of opposite centers separated by at least 1.81. The preceding section established the same properties at the initial pose. Both terminal macro bounds therefore hold on the same surface as the full two-foot estimate. A closed completion still needs the intervening pitches, all many-foot constraints, its own initial diameter and a common full metric. [Full-width terminal replay](../scripts/r940_certify_the_full_width_terminal_normal_balls_of_the_truncated_screw.js)
 
 Running the same checker on the **closed pitch interval \([1.55499,1.555]\)** replaces each time-dependent coefficient by its full interval enclosure before testing the spatial boxes. The three levels inspect 513600, 40300 and 88 boxes. They leave 6858, 21 and zero, respectively. Thus the complete terminal two-foot result has an explicit positive time width. The intrinsic path bound uses the same global .95 curvature price. The replay option is `--time-neighborhood`. The remaining pitch slabs have their own [all-time cover run](https://github.com/Rogerhu12/math-research-public/actions/runs/49038794144).
+
+## The entire positive-width strip throughout every pitch
+
+The full native calculation returned **32 of 32 closed pitch blocks, zero unresolved cases and certified time fraction one**. The same material strip \(|s|\le.09,\ w\bmod4\pi\) is embedded for every \(0\le h\le1.555\). At radius .905 every ordered point-to-normal-center distance is at least .905 and both assignments of opposite signed centers have distance at least 1.810. These statements include both longitudinal endpoints and every circle angle. The exact common first form, the initial inward-center diameter bound \(<7.225533<8(.905)\), and the two terminal marked bounds \(>2.72262647,\ >2.90471514\) belong to this same strip.
+
+| Pitch bisection depth | Time subintervals tested | Spatial pair boxes inspected | Comparisons requiring children |
+|---:|---:|---:|---:|
+| 0 | 32 | 893952 | 237432 |
+| 1 | 64 | 1899456 | 540479 |
+| 2 | 128 | 5995664 | 1016617 |
+| 3 | 256 | 2033234 | 1237405 |
+| 4 | 512 | 13632096 | 667308 |
+| 5 | 1024 | 1334616 | 243167 |
+| 6 | 2048 | 2082760 | 860 |
+| 7 | 134 | 1720 | 0 |
+
+The last column counts surviving pair boxes with at least one remaining condition. The total visit count is **27,873,498**. The checker first reduces the simultaneous screw symmetry to \(\Delta s\in[-.18,.18]\). It includes the two fixed endpoints in addition to the longitude bins. When a pair is subdivided, both material latitude cells split and an interior longitude bin splits by the indicated integer factor. A fixed longitude endpoint remains fixed. The child inherits the mask of comparisons still unproved on the parent. Time intervals are closed outward-rounded dyadic intervals inside their coarse block. On acceptance their exact dyadic weights sum to one in each block. The .95 curvature certificate on the fully extended immersion supplies the short-intrinsic-path branch at every one of those times.
+
+The surface has boundary. A closed completion would still have to carry the same fixed metric across the added material, satisfy all joint constraints from its interior and exterior balls including contacts with the added material, and meet the diameter test on its own initial closed image. In particular, seven pairwise tests on this strip do not suffice to construct its complement. This full-time enclosure replaces the previously open intervening-pitch test for the retained strip.
+
+Run **49038794144**, job **150839949809**, artifact **16646117305**, ZIP SHA-256 **7bb2f96ca8861348e238d7c143983f681ca0bfaa70bafbd5b69859ad83838563**. [Pinned physical parameters](https://github.com/Rogerhu12/math-research-public/blob/7078e3f67ed02658e9ad58d545fddc0942f7f96b/topics/visible-flex-new-mechanism/computations/20261212-closed-longitudinal-ball-tests-throughout-the-truncated-screw.json) · [Native computation](https://github.com/Rogerhu12/math-research-public/actions/runs/49038794144)
