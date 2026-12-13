@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：87db89202fa3e4a3857092fa3851a73f1ad7872e。
+最近已读公开根与本题 README 的提交：92efd947f2856f305b1690aab2c4bb1a65df6ad1。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -16,7 +16,7 @@
 
 [实插80站](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 首站旧样92.566换网101.601 ppm；余段控制83.644，首段内样249.105且11段焦超。弃此更新，改联动。
 
-[全时面积浮估](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) A₀≈23.060861623，A中≈23.060866797，三档半迹全时估计−9.27922至2.56361 ppm；均面积保管余足，待区间。 [闭合斜鞍线](results/R940-the-exceptional-saturation-forces-a-closed-oblique-saddle-curve-and-linked-frenet-equations.md) 光滑无双足的正管价迫闭合双饱和线处处斜交，球心两闭线互为曲率中心、扭率同号积1/(4r²)，球上链数零。 [前项](notes/2026-12-13-1920-open-patches-and-a-new-seventeen-position-fit.md)。
+[全时面积浮估](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) A₀≈23.060861623，A中≈23.060866797，三档半迹全时估计−9.27922至2.56361 ppm；均面积保管余足，待区间。 [全尺度弦门](results/R940-a-fixed-short-seed-can-retain-a-lower-chord-test-at-every-spatial-scale.md) 新中球放大1.000055固定，此后任意精度正管起点全时保 d≥max(.995d原,d原−1e−8)，双宏严余；管未统一。 [前项](notes/2026-12-13-1920-open-patches-and-a-new-seventeen-position-fit.md)。
 
 [正腰交替精确变像](results/R940-exact-change-of-image-for-an-alternating-geodesic-in-positive-curvature.md) D<2.001、管>.250、材>2.412|e|，去标≥cₑΔt。小幅，续实幅。限流恢复后四条已补。 [跨腰有号高度](results/R940-signed-height-across-the-alternating-waist-under-all-rigid-alignments.md) 正反配准共用一标量，保异侧高度与三维差；小交替真球得等式。续直接升腰。
 

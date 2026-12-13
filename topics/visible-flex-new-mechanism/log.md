@@ -366,3 +366,5 @@
 - 2026-12-13 23:10:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [同面积长臂真球](results/R940-all-parallel-volumes-the-whole-area-form-and-the-exact-tip-to-tip-disk-on-one-smooth-long-arm-sphere.md) q=.63 全域面积形式与A/M/V恒，C²管>1、D₀<9.9304、材>3.052、像>.487，精确贯通盘含两整帽。余补盘去剪。
 
 - 2026-12-13 23:11:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[全时面积浮估](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) A₀≈23.060861623，A中≈23.060866797，三档半迹全时估计−9.27922至2.56361 ppm；均面积保管余足，待区间。
+
+- 2026-12-13 23:17:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全尺度弦门](results/R940-a-fixed-short-seed-can-retain-a-lower-chord-test-at-every-spatial-scale.md) 新中球放大1.000055固定，此后任意精度正管起点全时保 d≥max(.995d原,d原−1e−8)，双宏严余；管未统一。

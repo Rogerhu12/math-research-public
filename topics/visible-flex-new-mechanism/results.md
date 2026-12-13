@@ -426,3 +426,5 @@
 - 已证明 [双侧叶恒平行体积](results/R940-two-lateral-plates-pay-all-three-parallel-volume-coefficients-on-the-pinched-strip-with-two-long-arms.md) q=.63 长杆添两圆拱，C¹,¹满管闭球保两实尖与整帽，三量全时恒。续C²接轴与同靶。
 
 - 已证明 [同面积长臂真球](results/R940-all-parallel-volumes-the-whole-area-form-and-the-exact-tip-to-tip-disk-on-one-smooth-long-arm-sphere.md) q=.63 全域面积形式与A/M/V恒，C²管>1、D₀<9.9304、材>3.052、像>.487，精确贯通盘含两整帽。余补盘去剪。
+
+- R940 已证明 [全尺度弦门](results/R940-a-fixed-short-seed-can-retain-a-lower-chord-test-at-every-spatial-scale.md) 新中球放大1.000055固定，此后任意精度正管起点全时保 d≥max(.995d原,d原−1e−8)，双宏严余；管未统一。
