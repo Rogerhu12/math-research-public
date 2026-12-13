@@ -506,3 +506,5 @@
 - 2026-12-13 19:18:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 [停滞迫真开片](results/R940-an-equilibrium-of-the-maximal-strain-forces-an-open-patch-of-saturated-directions.md) C²任拓扑，双号点附近必有双饱和开片或饱和直纹测地开片。允许无内点正面积集。续逼近极姿。
 
 - 2026-12-13 19:19:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 [零均曲支撑凸包](results/R940-the-support-hull-at-zero-mean-curvature-in-the-absence-of-two-sign-interior.md) 无双饱和开片时两号共同支撑两法曲皆零、无限多点，其凸包包住全应力。续实物上查。
+
+- 2026-12-13 19:20:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 [原首姿真支撑](results/R940-three-stations-of-the-long-movie-have-no-star-center.md#the-actual-linked-initial-position-and-a-necessary-separation-of-the-mirror-centers) 加首点120角修正后−.169152278，整半球各有余b的中心须相距>.33830455+2b。续全时分验。
