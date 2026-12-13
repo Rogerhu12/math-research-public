@@ -394,3 +394,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-13 03:33:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 [总均曲真混合二变式](results/R940-the-mixed-second-variation-of-integrated-mean-curvature-and-the-fifth-ambient-row.md) 闭面D²M(V,W)=∫cof(dN)(w_V,w_W)，只用位移一阶导。五量六列全时校正Q≤6.2可保原常数。续七层有向五量及八层40行。 改 .github/workflows/arclength-oval-direct-physical-positions.yml 同源积分实际二阶导、均曲和六列高斯响应。
 
 - 2026-12-13 03:38:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [D 修订双尖的两向实弯平角与八条加宽肩返](results/R940-two-moving-flat-corners-on-each-half-waist-and-eight-wide-shoulder-returns-on-the-revised-torus.md) 修外尖实弯角及宽肩增>9.47共g面积，续盘。
+
+- 2026-12-13 03:46:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 [容消极及碰撞的实物标架](results/R940-collisions-and-cancellations-of-labeled-poles-on-closed-material-surfaces.md) C²全局标号无平台、几乎处处实阶时，非零Euler类全刚。环面须不同测地线场在同叶碰极，外边值重合正长。续真分枝。
