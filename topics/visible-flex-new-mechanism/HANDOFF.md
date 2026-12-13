@@ -36,6 +36,8 @@
 
 ## C exact jet extension
 
+[每张外盘都须再过零并有开负区](results/R940-each-missing-disk-beyond-the-two-positive-collars-must-have-an-open-negative-curvature-region.md)。同一精确 g、初径≤2.84、主率≤1/.27 时，若整帽 K≥0，真边高差限制全帽高差，短轴投影最多涨 1.14，实际须涨 >1.69。适用非径向帽及平区。
+
 [精确整腰越两道抛物圈并进入两整周正帽](results/R940-a-moving-entire-annulus-crosses-two-parabolic-circles-and-turns-into-positive-curvature-on-one-exact-metric.md)。实际 .62 宽，K 由负过零至 +1/4，末端 J′<−.0012。整时同一精确 g，D<2.8，双号球 .292，计自由边 reach≥.284。t=.99–.995 双材标>.858，任意闭补仅有限相可失去无标。余两极盘。
 
 [第三整极盘](results/R940-three-whole-polar-disks-on-the-two-boundary-exact-screw-surface.md)。第二回环 .88 圆柱扇区接 34° 弯管及真半球极盘，两刚片合计面积 >25.65、正 Gauss >9.216。原螺带 137 叶、首双极 82 叶均过，最小异号距 >1.740009。全时精确共同度量、初径 <8.6578、双材标。余两张外补盘。
