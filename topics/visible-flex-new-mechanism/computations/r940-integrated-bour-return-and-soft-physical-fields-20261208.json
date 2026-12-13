@@ -1,5 +1,5 @@
 {
-  "entry": "r940_connect_the_two_distinct_rolling_matrix_tori_by_a_continuum_with_one_certified_metric_and_pairwise_distinct_volumes.py",
+  "entry": "r940_certify_the_whole_first_material_time_triangle_and_three_new_intermediate_moving_tori.py",
   "programs": {
     "continue_from_the_accepted_three_sixteenths.py": [
       "@/r940_continue_the_third_accepted_physical_and_material_torus_step_using_its_recorded_direction_and_fixed_gram_tensor.py",
@@ -1917,33 +1917,77 @@
       "@/r940_bind_the_two_separately_accepted_435_span_tori_produced_by_scalar_knot_clocks_and_full_spatial_gain_fields.py",
       "318f340b60476fb1bfd2ebba963b0df135c8b176"
     ],
-    "r940_change_the_two_fully_rolling_tori_using_the_harmonic_area_halfdensity_spectrum_and_its_actual_periodic_poisson_shape_derivatives.py": [
-      "@/r940_change_the_two_fully_rolling_tori_using_the_harmonic_area_halfdensity_spectrum_and_its_actual_periodic_poisson_shape_derivatives.py",
-      "0694c5e41610d51236cd4c5c0366ead82b4e4aec"
+    "actual_nine_matrix_shape_loads.py": [
+      "@/r940_free_all_nine_spatial_changes_of_the_initial_and_terminal_frozen_metric_torus_and_couple_them_to_the_second_actual_world.py",
+      "de758dc1f3505e1bbfa15c8a59740329ea1c12d6"
+    ],
+    "local_core_repair.hpp": [
+      "@/r940_refine_the_saved_quintic_focal_box_addresses_and_recheck_the_two_adjusted_nonlocal_reach_slabs.hpp",
+      "1e4da1f4219d57a6e14b097cd722c81049d39ab0"
     ],
     "selected_harmonic_and_unfinished_matrix_runs.py": [
       "@/r940_bind_the_harmonic_shape_half_step_and_the_two_late_unresolved_slabs_of_the_nine_matrix_bank.py",
       "4cb43ad70c00f8db1ca152f857d2627bb3be8938"
     ],
+    "r940_repair_the_two_actual_late_focal_slabs_of_the_harmonic_and_anisotropic_world_candidates_by_a_positive_local_spatial_scale.py": [
+      "@/r940_repair_the_two_actual_late_focal_slabs_of_the_harmonic_and_anisotropic_world_candidates_by_a_positive_local_spatial_scale.py",
+      "1409bc2f3aeeef2c9652d499b0f205cc3c986b4b"
+    ],
     "halfdensity_shape_loads.py": [
+      "@/r940_change_the_two_fully_rolling_tori_using_the_harmonic_area_halfdensity_spectrum_and_its_actual_periodic_poisson_shape_derivatives.py",
+      "dbd864f5147fcb7bb31e642b987cec1a8bd6eb0a"
+    ],
+    "localized_focal_scale_repairs.py": [
+      "@/r940_repair_the_two_actual_late_focal_slabs_of_the_harmonic_and_anisotropic_world_candidates_by_a_positive_local_spatial_scale.py",
+      "1409bc2f3aeeef2c9652d499b0f205cc3c986b4b"
+    ],
+    "prior_conformal_metric_rays.py": [
+      "@/r940_enclose_the_static_conformal_curvature_measure_and_full_physical_torus_strain_against_the_one_returned_spatial_log_factor.py",
+      "269265cc9a9e03be12104b64c8350ac9564c5ef6"
+    ],
+    "r940_continue_the_saved_physical_halfdensity_torus_rows_and_repair_the_seven_thousand_remaining_late_focal_boxes.py": [
+      "@/r940_continue_the_saved_physical_halfdensity_torus_rows_and_repair_the_seven_thousand_remaining_late_focal_boxes.py",
+      "9db0484afa3e2b23f1e831856b5249adaff846df"
+    ],
+    "r940_change_true_peak_time_worlds_by_exact_material_translations_and_bound_the_initial_diameter_by_their_real_cartesian_variance.py": [
+      "@/r940_change_true_peak_time_worlds_by_exact_material_translations_and_bound_the_initial_diameter_by_their_real_cartesian_variance.py",
+      "e5e39a540aec5a24216a4b5ce211e73ecd044b17"
+    ],
+    "corrected_crossover_window.py": [
+      "@/r940_bind_the_verified_second_order_cover_of_the_actual_log_conformal_crossover_for_new_cartesian_shift_modes.py",
+      "c968bfe5c47f26f8b4bbf7cd9e28b01b4832bee4"
+    ],
+    "attained_conformal_window.py": [
+      "@/r940_bind_the_returned_full_curvature_proof_and_eighty_six_spacetime_addresses_of_the_conformal_crossover.py",
+      "e02a9f1de4c1f3f29765fe34a03f578894008f4a"
+    ],
+    "integral_shift_physical_torus.py": [
+      "@/r940_change_true_peak_time_worlds_by_exact_material_translations_and_bound_the_initial_diameter_by_their_real_cartesian_variance.py",
+      "e5e39a540aec5a24216a4b5ce211e73ecd044b17"
+    ],
+    "actual_selected_shift_controls.py": [
+      "@/r940_bind_the_selected_cartesian_shift_torus_its_changed_spacetime_intervals_and_integer_coordinates.py",
+      "ba7ad07bf3e5e975430b54806d23009d13ca43e9"
+    ],
+    "r940_bound_the_full_fixed_metric_of_the_changed_integer_shift_torus_and_inherit_only_the_exactly_unmodified_time_intervals.py": [
+      "@/r940_bound_the_full_fixed_metric_of_the_changed_integer_shift_torus_and_inherit_only_the_exactly_unmodified_time_intervals.py",
+      "4f4bfbd1dbab7c22e08dd108ecc35090e5cc2562"
+    ],
+    "returned_integer_shift_window.py": [
+      "@/r940_bound_the_full_fixed_metric_of_the_changed_integer_shift_torus_and_inherit_only_the_exactly_unmodified_time_intervals.py",
+      "4f4bfbd1dbab7c22e08dd108ecc35090e5cc2562"
+    ],
+    "original_eighth_rectangle_repair.py": [
+      "@/r940_finish_the_thirty_seven_original_registered_tensor_boxes_on_the_accepted_eighth_halfdensity_torus.py",
+      "6226b1c2ce321b42437489b702398b4f86c99240"
+    ],
+    "r940_change_the_two_fully_rolling_tori_using_the_harmonic_area_halfdensity_spectrum_and_its_actual_periodic_poisson_shape_derivatives.py": [
       "@/r940_change_the_two_fully_rolling_tori_using_the_harmonic_area_halfdensity_spectrum_and_its_actual_periodic_poisson_shape_derivatives.py",
       "0694c5e41610d51236cd4c5c0366ead82b4e4aec"
     ],
     "r940_change_the_selected_fully_rolling_harmonic_torus_by_resolving_four_anchored_flat_density_bands_on_its_actual_material_chart.py": [
       "@/r940_change_the_selected_fully_rolling_harmonic_torus_by_resolving_four_anchored_flat_density_bands_on_its_actual_material_chart.py",
       "a74edf2c9fb30a5666f22e6c186529f1637c47d9"
-    ],
-    "prior_conformal_metric_rays.py": [
-      "@/r940_enclose_the_static_conformal_curvature_measure_and_full_physical_torus_strain_against_the_one_returned_spatial_log_factor.py",
-      "269265cc9a9e03be12104b64c8350ac9564c5ef6"
-    ],
-    "attained_conformal_window.py": [
-      "@/r940_bind_the_returned_full_curvature_proof_and_eighty_six_spacetime_addresses_of_the_conformal_crossover.py",
-      "e02a9f1de4c1f3f29765fe34a03f578894008f4a"
-    ],
-    "corrected_crossover_window.py": [
-      "@/r940_bind_the_verified_second_order_cover_of_the_actual_log_conformal_crossover_for_new_cartesian_shift_modes.py",
-      "c968bfe5c47f26f8b4bbf7cd9e28b01b4832bee4"
     ],
     "actual_anchored_density_world.py": [
       "@/r940_change_the_selected_fully_rolling_harmonic_torus_by_resolving_four_anchored_flat_density_bands_on_its_actual_material_chart.py",
@@ -1955,79 +1999,71 @@
     ],
     "r940_enclose_the_whole_fixed_metric_and_reprice_both_physical_spectra_of_the_new_anchored_density_torus.py": [
       "@/r940_enclose_the_whole_fixed_metric_and_reprice_both_physical_spectra_of_the_new_anchored_density_torus.py",
-      "a41b036046b7c6d76dfb40c41302a732558e0413"
+      "a3840fe8b9049ce698958e4243cb52b486303802"
     ],
-    "r940_change_the_anchored_torus_using_independent_period_and_area_loads_supported_away_from_its_active_material_strain.py": [
-      "@/r940_change_the_anchored_torus_using_independent_period_and_area_loads_supported_away_from_its_active_material_strain.py",
-      "41c2cea599fae0b4705ff934ab9c1419b9599b15"
+    "independent_registered_window.py": [
+      "@/r940_enclose_the_whole_fixed_metric_and_reprice_both_physical_spectra_of_the_new_anchored_density_torus.py",
+      "a3840fe8b9049ce698958e4243cb52b486303802"
     ],
-    "marked_period_rank_on_a_real_torus.py": [
-      "@/r940_certify_two_independent_marked_period_changes_and_the_area_response_at_every_time_of_the_actual_rolling_torus.py",
-      "c4552a2df0394bba98f2f28a17b16887fc922d53"
+    "r940_enclose_the_complete_frozen_metric_of_the_eighth_halfdensity_torus_and_compare_its_true_rays_with_the_locally_dilated_fourth_world.py": [
+      "@/r940_enclose_the_complete_frozen_metric_of_the_eighth_halfdensity_torus_and_compare_its_true_rays_with_the_locally_dilated_fourth_world.py",
+      "e4c59361b40df62f516b5c48b8df3d6c7cd531c6"
     ],
-    "saved_intrinsic_pressure_candidates.py": [
-      "@/r940_change_the_anchored_torus_using_independent_period_and_area_loads_supported_away_from_its_active_material_strain.py",
-      "41c2cea599fae0b4705ff934ab9c1419b9599b15"
+    "old_eighth_halfdensity_window.py": [
+      "@/r940_enclose_the_complete_frozen_metric_of_the_eighth_halfdensity_torus_and_compare_its_true_rays_with_the_locally_dilated_fourth_world.py",
+      "e4c59361b40df62f516b5c48b8df3d6c7cd531c6"
     ],
-    "r940_join_verified_intervals_of_the_saved_period_and_area_loaded_tori_then_recertify_the_actual_new_integer_net.py": [
-      "@/r940_join_verified_intervals_of_the_saved_period_and_area_loaded_tori_then_recertify_the_actual_new_integer_net.py",
-      "5a6d4688390ebbb941703e1ca00c03d74f5bb518"
+    "centered_conformal_minors.hpp": [
+      "@/r940_enclose_the_two_log_conformal_material_strain_minors_with_the_derivative_of_the_fixed_scalar_factor.hpp",
+      "6a56c5193782dbe12961facb040cc423658a18e2"
     ],
-    "accepted_period_area_path.py": [
-      "@/r940_join_verified_intervals_of_the_saved_period_and_area_loaded_tori_then_recertify_the_actual_new_integer_net.py",
-      "5a6d4688390ebbb941703e1ca00c03d74f5bb518"
+    "r940_finish_the_thirty_seven_original_registered_tensor_boxes_on_the_accepted_eighth_halfdensity_torus.py": [
+      "@/r940_finish_the_thirty_seven_original_registered_tensor_boxes_on_the_accepted_eighth_halfdensity_torus.py",
+      "6226b1c2ce321b42437489b702398b4f86c99240"
+    ],
+    "r940_finish_the_unresolved_second_and_third_spectral_windows_on_the_actual_integer_shift_torus.py": [
+      "@/r940_finish_the_unresolved_second_and_third_spectral_windows_on_the_actual_integer_shift_torus.py",
+      "8f51895faadc9b71016d869e03ee69c29f216b18"
     ],
     "exact_quintic_volume.py": [
       "@/r940_exact_signed_volume_of_a_periodic_integer_quintic_torus_modulo_a_prime.py",
       "5c2665bf6d7942416c260c0ec5a5125771829ab0"
     ],
-    "r940_change_the_rolling_period_loaded_torus_using_spatially_local_matrix_fields_of_its_harmonic_transport_sibling.py": [
-      "@/r940_change_the_rolling_period_loaded_torus_using_spatially_local_matrix_fields_of_its_harmonic_transport_sibling.py",
-      "9c27ca05288ebebc686b25e140749a3eba5de88e"
-    ],
-    "actual_harmonic_period_worlds.py": [
-      "@/r940_change_the_rolling_period_loaded_torus_using_spatially_local_matrix_fields_of_its_harmonic_transport_sibling.py",
-      "9c27ca05288ebebc686b25e140749a3eba5de88e"
-    ],
-    "exact_world_perturbation.py": [
-      "@/r940_bound_the_full_metric_of_a_different_quintic_torus_using_its_exact_integer_derivatives_and_a_rolling_reference.py",
-      "fc6669172653928b256f91baef953afb8e617607"
-    ],
     "recovered_geometric_volume.py": [
       "@/r940_recover_exact_enclosed_torus_volumes_and_a_rigid_image_separation_from_integer_cardinal_controls.py",
       "b233744ce28b5f4e5d303dc116081bb4ef56ee4d"
     ],
-    "r940_use_the_actual_intervalwise_radius_slack_to_change_the_spatial_ellipsoids_of_the_period_loaded_torus.py": [
-      "@/r940_use_the_actual_intervalwise_radius_slack_to_change_the_spatial_ellipsoids_of_the_period_loaded_torus.py",
-      "5d0e4f77a6abd30dc49a569b4173dd46857e5dee"
+    "r940_bound_the_single_changed_spectral_interval_and_exact_volume_polynomial_of_the_matrix_chord_torus.py": [
+      "@/r940_bound_the_single_changed_spectral_interval_and_exact_volume_polynomial_of_the_matrix_chord_torus.py",
+      "6d211898540c3dfb7cd229245775c59e6005760a"
     ],
-    "retained_period_ellipsoid_window.py": [
-      "@/r940_use_the_actual_intervalwise_radius_slack_to_change_the_spatial_ellipsoids_of_the_period_loaded_torus.py",
-      "5d0e4f77a6abd30dc49a569b4173dd46857e5dee"
+    "saved_first_chord_spectrum.py": [
+      "@/r940_bound_the_single_changed_spectral_interval_and_exact_volume_polynomial_of_the_matrix_chord_torus.py",
+      "6d211898540c3dfb7cd229245775c59e6005760a"
     ],
-    "r940_connect_the_two_distinct_rolling_matrix_tori_by_a_continuum_with_one_certified_metric_and_pairwise_distinct_volumes.py": [
-      "@/r940_connect_the_two_distinct_rolling_matrix_tori_by_a_continuum_with_one_certified_metric_and_pairwise_distinct_volumes.py",
-      "34b61ba0bf36c6cc690877d56a89e6af2ccbd4f2"
+    "r940_certify_the_whole_first_material_time_triangle_and_three_new_intermediate_moving_tori.py": [
+      "@/r940_certify_the_whole_first_material_time_triangle_and_three_new_intermediate_moving_tori.py",
+      "a23b9a777c0b34b770f73aecccdcf990b81c4726"
+    ],
+    "first_material_triangle.hpp": [
+      "@/r940_certify_the_complete_convex_hull_of_three_real_material_gradient_frames_on_a_periodic_quintic_cell.hpp",
+      "42d967932ae727130016c640765cf037e95326ad"
+    ],
+    "first_triangle_rolling.py": [
+      "@/r940_cover_all_shape_fractions_of_the_first_physical_torus_triangle_with_both_rolling_tests_and_both_motion_signs.py",
+      "015d8e69300f26ea975c0535fe9fdaa4e9e9ef7a"
     ],
     "exact_physical_moments.py": [
       "@/r940_separate_physical_torus_images_up_to_arbitrary_similarities_by_exact_enclosed_centroid_and_inertia_moments.py",
-      "db4277ed5bca169740540741518ce61a3bc0c9e8"
+      "b96e157e01be9d09924ddbba828a78fff81ede5a"
     ]
   },
   "previous": [
     16608483279,
     "c75d3f28135f43fcd478dcdb51ff431db07835d9b5ceff8f788ccf3a0818ec13"
   ],
-  "subject": "Construct and quantify a full continuum of genuinely different rolling torus movies on one frozen tensor",
+  "subject": "Prove a complete first-edge metric simplex and test three new real initial tori with their own rolling first slabs",
   "additional_previous": [
-    [
-      16621292180,
-      "6e3df2e4458b1f1ac5f4b0a7954f5ef4739348c3647d5d094a57a3270bb34bac"
-    ],
-    [
-      16624682810,
-      "d03b6505fb815ab354e3400ebf64b8d9e04581b296d0931bfd874acc97b956b9"
-    ],
     [
       16614810046,
       "6147037b817a562b4a5dbfbe49569079cfcb770e4dd1d1f7b800dfd6650f6c8e"
@@ -2041,24 +2077,24 @@
       "b90a3fecc056bc19c00735f356880fe01a74202c56173fed0e681ecd36f55bc3"
     ],
     [
-      16631837451,
-      "a97f0f698704343ab86ac40fb9a5b621e525c9ad02a6396b29aad42a11d7026d"
+      16628120575,
+      "eb36f2dedfcb3d28923570ed42bb0db45083930b3e1834928ff508aa6624f291"
     ],
     [
-      16638891655,
-      "9dc15dce7334cf0072fa672fb67f8b8de817565b015f57b1215191f03b5890f0"
+      16634398066,
+      "dad1711d60dfd6b975077a9e66068b6365ee2e81d3652df7c5b4179204cf19d9"
     ],
     [
-      16638957362,
-      "6e24b5fcccb3fcfa5210ca6cf94c85c8c73f0f77e441f1a6a7f134bf7412352c"
+      16640707772,
+      "885a81ebcf7e7a43f16bbfd256e6c2f5077ac3e4c87d622e9b16783596375ab1"
     ],
     [
-      16644158274,
-      "180bc238ab00d4beaee6278fad00023462906f9505ca8a22df76cfc3a125f542"
+      16641658193,
+      "c12a36bfc46af2e3737af1fa8c851b47566cf9c56dc6349007a14425993d25b7"
     ],
     [
-      16643611064,
-      "c4833b20165b8eae9f1dd0847a01bad4db6f2466aaf8adfcb29b43fd6caf489b"
+      16644929421,
+      "392fb74f61cde43b644742a014970f2a5e9b188fdc2795f23870c1b59beb6617"
     ]
   ],
   "restore_members": [],
@@ -2067,14 +2103,6 @@
       "independent_dyadic_quintic_reconstruction_and_true_full_slab_geometry_of_the_repaired_terminal_support_torus.json": "independent_dyadic_quintic_reconstruction_and_true_full_slab_geometry_of_the_repaired_terminal_support_torus.json",
       "dyadic_quintic_control_movie_sampled_from_the_genuine_repaired_registered_support_torus.npz": "dyadic_quintic_control_movie_sampled_from_the_genuine_repaired_registered_support_torus.npz"
     },
-    "16621292180": [
-      "true_normal_harmonic_and_area_loads_against_the_frozen_conformal_metric_on_the_complete_rolling_patch_torus.json",
-      "actual_torus_controls_after_coupling_intrinsic_period_pressure_to_two_spectral_and_two_ball_signs.npz"
-    ],
-    "16624682810": [
-      "four_marked_flat_density_bands_driving_the_actual_harmonic_loaded_torus.json",
-      "accepted_torus_with_marked_flat_density_band_normal_loads.npz"
-    ],
     "16614810046": [
       "new_physical_crossover_and_one_smooth_curvature_controlled_conformal_metric_on_the_closed_torus.json",
       "complete_candidate_world_and_fixed_periodic_log_metric_coefficients_after_two_field_selection.npz"
@@ -2085,30 +2113,25 @@
     "16619275730": [
       "positive_material_minors_and_directed_violations_on_the_last_conformal_crossover_rectangles.json"
     ],
-    "16631837451": [
-      "period_and_area_responses_away_from_active_strain_and_the_actual_complete_changed_torus.json",
-      "off-peak-period-shape-7-continuous-new-full-step-slab-counts.txt",
-      "off-peak-period-shape-11-continuous-new-full-step-slab-counts.txt",
-      "off-peak-period-shape-8-continuous-new-full-step-slab-counts.txt",
-      "off-peak-period-shape-4-continuous-new-full-step-slab-counts.txt",
-      "off-peak-period-shape-1-continuous-new-full-step-slab-counts.txt",
-      "off-peak-period-shape-5-continuous-new-full-step-slab-counts.txt",
-      "off-peak-period-shape-2-continuous-new-full-step-slab-counts.txt"
+    "16628120575": [
+      "integral_cartesian_shift_updates_at_the_true_peak_times_of_the_certified_conformal_torus.json",
+      "selected_cartesian_torus_with_a_strict_initial_variance_diameter_reduction_and_its_physical_knot_controls.npz"
     ],
-    "16638891655": [
-      "true_auxiliary_flat_chart_and_independent_harmonic_transport_world_changes_of_the_anchored_torus.json",
-      "new_closed_torus_from_a_certified_auxiliary_flat_chart_and_true_normal_density_displacement.npz"
+    "16634398066": {
+      "complete_spatial_and_temporal_fixed_metric_windows_on_the_genuinely_changed_cartesian_shift_torus.json": "complete_spatial_and_temporal_fixed_metric_windows_on_the_genuinely_changed_cartesian_shift_torus.json",
+      "all-final-material-grade-counts.txt": "shift-original-grades.txt",
+      "true-three-level-strain-boxes.txt": "shift-original-boxes.txt",
+      "continuous-joined-material-tile-counts.txt": "shift-original-tile-counts.txt"
+    },
+    "16640707772": [
+      "complete_two_wider_tolerances_of_the_variance_reducing_integer_shift_torus.json"
     ],
-    "16638957362": [
-      "bottleneck_paths_through_the_actual_period_and_area_loaded_torus_knots.json",
-      "selected_xyz_intrinsic_pressure_path_with_a_positive_early_physical_scale.npz"
+    "16641658193": [
+      "directed_geometry_of_saved_matrix_chords_with_representable_diameter_arguments.json",
+      "accepted_saved_integer_matrix_chord_world_with_its_own_diameter_and_focal_cover.npz"
     ],
-    "16644158274": [
-      "exact_volumes_and_intervalwise_rolling_spatial_ellipsoids_on_the_period_loaded_torus.json"
-    ],
-    "16643611064": [
-      "local_world_matrix_transfer_from_the_harmonic_transport_surface_to_the_period_loaded_torus.json",
-      "new_physical_controls_on_the_period_loaded_torus_with_its_exact_original_scale.npz"
+    "16644929421": [
+      "single_changed_matrix_chord_spectral_interval_and_exact_volume_difference_polynomial.json"
     ]
   },
   "common_source_directory": "topics/visible-flex-new-mechanism/scripts"
