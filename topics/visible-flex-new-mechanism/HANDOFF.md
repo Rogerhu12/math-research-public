@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：002d0d5ae2d4c4e7dcaaa678c061625123d6b284。
+最近已读公开根与本题 README 的提交：791e8d31bc6adf2eaadf74cceac457f3ddd752bb。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -18,7 +18,7 @@
 
 [五姿两层同足真越焦](results/R940-the-same-exact-knot-violates-the-focal-guard-on-two-refined-five-pose-fields.md) v=.0123、246/10080第9姿管<.296889216、.297592433；另两脚任靶误>1.66960905及1.54862649 ppm。续改实物。
 
-[真交角回接](results/R940-planar-development-and-three-moments-for-the-first-closed-crossing-strip.md) .32正方、.14管、精确g；原直角行不能整闭，斜行须平展闭合且两号同平面重心。改接续律。
+[平环真厚闭环面](results/R940-a-flat-annulus-on-a-smooth-thick-torus-forces-the-material-gap-even-after-changing-the-return.md) 初径<2.506，管.251，材>.791，像>.075，r=.974…1整圈精确g。等距换回片仍迫材>.763；原回片谱>.77。
 
 [43弦两共结真越焦](results/R940-two-actual-interior-vertices-of-the-43-chord-gap-exceed-the-reduced-curvature-limit.md) v=.019、结32和41，管分别<.298367765和.297392152，须改两实位。
 
