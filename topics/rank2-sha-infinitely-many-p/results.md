@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2806（The ordinary class group on one division point and roots of unity detects every extra rational Selmer direction）**。只用一个已知点的 $n$ 除点和单位根即可。此域次数至多 $n^2\varphi(n)$，标记通常类群有 $s-2$ 个长度至少 $m-c(P,p)$ 的循环商。[完整证明](results/R2806-the-ordinary-class-group-on-one-division-point-and-roots-of-unity-detects-every-extra-rational-selmer-direction.md)。
+
 - **R2805（A height gap for the ordinary points of every small alternating splitting field and rigidity of its torsor）**。有理 CM 挠子的周期和交错或对称点域的次数同为 $n$ 时，中心高度满足 $H_RH_Q\gg n^{-1-\epsilon}$，$Q$ 遍历该域所有新椭圆点。$H_R\le n^{-1/2-\delta}$ 的挠子点模有理平移至多一个。[完整证明](results/R2805-a-height-gap-for-the-ordinary-points-of-every-small-alternating-splitting-field-and-rigidity-of-its-torsor.md)。
 
 - **R2804（The liftable original Selmer classes inside a finite split norm kernel and bounded-order universal norms in the mixed tower）**。有限秩零范数核的同源核有原点、无限可提升类和全部剩余类的典范过滤。混合塔上每个通常类有有界阶相容范数原像。[完整证明](results/R2804-the-liftable-original-selmer-classes-inside-a-finite-split-norm-kernel-and-bounded-order-universal-norms-in-the-mixed-tower.md)。
