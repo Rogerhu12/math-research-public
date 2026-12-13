@@ -389,3 +389,5 @@
 - [同一真初靶、同一真闭像电影，仅三道任薄平环带承受全部谱误](results/R940-three-flat-transition-annuli-carry-all-gram-error-on-one-fixed-thick-sphere-with-large-motion-and-changing-images.md)。初径<3.12943、管>.318、末材>.3141D₀、去标正量与细化无关。整材面积精确，任有限次对数谱矩趋零、Gram的p<1/2次矩趋零；原环端框在1/2次矩已有非零下界。
 
 - R940 已证明 [球面三重应力](results/R940-on-a-sphere-the-two-peak-pressures-and-their-mixed-moment-can-vanish-only-with-oriented-cancellation.md) 严余量正底须有三条空间线逼双峰、镜上分叉或碰撞、或同线两向原像的缩放凸包交。无需C¹极限，容两线合流。续测有向峰。
+
+- R940 已证明 [底面两标短路](results/R940-the-lower-diagonal-is-too-short-on-the-initial-box-even-for-a-travelling-twist.md) 行波初<6.963末弦>9.290，等速初<6.33末弦>8.921。初壁及两标容.1、管≥.97仍排10%。须改初壁或放开III。

@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：0fa5d64316f8ea419175dfc3311f58b087d4874b。
+最近已读公开根与本题 README 的提交：29a970ab238cb5c0b983ba66b42bccf34df646c1。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -12,7 +12,7 @@
 
 [142段分镜支撑](results/R940-the-actual-142-piece-movie-has-strict-support-on-each-mirror-half.md) 整球无中心，改上下±.68后全时全材支撑>.012，分片应力可用。续固定g优化。
 
-[真142段整时128 ppm](results/R940-the-entire-142-piece-movie-at-128-ppm-with-the-original-middle-metric.md) 原g不变，D₀<2.98768、管≥.298773，末邻材>.3000607D₀且像正。续全程压峰和冻结精化。 [真扭盒长带接口](results/R940-joining-a-thin-axial-helicoid-to-both-rotating-caps-on-the-true-shell.md) 纯螺面接两端平座，滚动框整长对数接壳；可换同领中央带，保全管和十二标。待补侧壁共同g。
+[真142段整时128 ppm](results/R940-the-entire-142-piece-movie-at-128-ppm-with-the-original-middle-metric.md) 原g不变，D₀<2.98768、管≥.298773，末邻材>.3000607D₀且像正。续全程压峰和冻结精化。 [底面两标短路](results/R940-the-lower-diagonal-is-too-short-on-the-initial-box-even-for-a-travelling-twist.md) 行波初<6.963末弦>9.290，等速初<6.33末弦>8.921。初壁及两标容.1、管≥.97仍排10%。须改初壁或放开III。
 
 [四缺口十六短弧](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 基姿32.651ppm，新增三内点后中段全时采样价74.794，焦乘1.01193，外段362.481。续联合约束真实弧。
 

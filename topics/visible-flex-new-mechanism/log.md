@@ -216,3 +216,5 @@
 - 2026-12-13 20:34:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[四缺口十六短弧](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 基姿32.651ppm，新增三内点后中段全时采样价74.794，焦乘1.01193，外段362.481。续联合约束真实弧。
 
 - 2026-12-13 20:36:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 [球面三重应力](results/R940-on-a-sphere-the-two-peak-pressures-and-their-mixed-moment-can-vanish-only-with-oriented-cancellation.md) 严余量正底须有三条空间线逼双峰、镜上分叉或碰撞、或同线两向原像的缩放凸包交。无需C¹极限，容两线合流。续测有向峰。
+
+- 2026-12-13 20:39:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 [底面两标短路](results/R940-the-lower-diagonal-is-too-short-on-the-initial-box-even-for-a-travelling-twist.md) 行波初<6.963末弦>9.290，等速初<6.33末弦>8.921。初壁及两标容.1、管≥.97仍排10%。须改初壁或放开III。
