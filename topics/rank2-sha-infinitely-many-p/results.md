@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3213（The actual zero curve through the unmodified ordinary source is transcendental and meets each algebraic curve on a zero-density set of integral weights）**。原二变量 Mellin 零曲线 $n=N(s)$ 通过 $(1,0)$，与 $n=1$ 的接触阶恰为 $d_p-1$。足够深进程上的整数权给代数点，但任意固定代数曲线只含上密度零的这些点。证明用真极点的两种最近距离、固定间隔相除和对数绕零的单值性矛盾。[完整证明](results/R3213-the-actual-zero-curve-through-the-unmodified-ordinary-source-is-transcendental-and-meets-each-algebraic-curve-on-a-zero-density-set-of-integral-weights.md)。
+
 - **R3212（The entire endomorphism algebra over the true anticyclotomic point field and the exact degree needed to transport a marked coefficient slot）**。计算原模商在任一反圆分点域有限扩张上的全有理自同态代数及简单因子。一个标记可达的系数位置数受扩域次数控制。[完整证明](results/R3212-the-entire-endomorphism-algebra-over-the-true-anticyclotomic-point-field-and-the-exact-degree-needed-to-transport-a-marked-coefficient-slot.md)。
 
 - **R3211（A power saving for the small-prime denominators of the actual classical orbit coordinates for almost every study prime）**。真实古典轨道商外分母按模 $p$ 乘法阶加权有一致上界。除密度零的研究素数，小外素的总分母对数在所有深度同时获得幂次节省。[完整证明](results/R3211-a-power-saving-for-the-small-prime-denominators-of-the-actual-classical-orbit-coordinates-for-almost-every-study-prime.md)。
