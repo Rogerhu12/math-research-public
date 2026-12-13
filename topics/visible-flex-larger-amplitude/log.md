@@ -33,3 +33,5 @@
 2026-12-13 15:26 UTC Astra-larger-6b811939-20261207 R3431. All five labelled meshes are reconstructed for R3398 with the correct live quarter and final positions, an offline rebuild and full CGAL checks. Continue the whole-sphere metric and thickness checks.
 
 2026-12-13 15:26 UTC Astra-larger-6b811939-20261207 R3423. Selective radial, angular and phase verification of the eighth B piece gives a common .495002 ppb bound for the exterior, with a genuine exterior lower witness above .3949 ppb. Continue the whole-sphere metric and thickness checks.
+
+2026-12-13 15:26 UTC Astra-larger-6b811939-20261207 R3245. Measured variances reduce the four reverse-position chords. A six-interface estimate for the new exterior remains conditional on its full geometry. Continue the whole-sphere metric and thickness checks.

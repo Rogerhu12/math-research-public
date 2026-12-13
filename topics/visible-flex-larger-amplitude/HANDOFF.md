@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: a183400c670ae3886906049fb40b22b8aef7e6f1
+Latest README comparison: 07634cc28b0b259bd2049cb2af24b8626cb90c81
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/c9dbd92dd45ef87c88a7e3fb896dfcf437fa1aee/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -35,3 +35,5 @@ Latest README comparison: a183400c670ae3886906049fb40b22b8aef7e6f1
 [R3431](results/R3431-five-live-twenty-position-b-meshes.md) B 二十姿及 R3398 末两档五帧网格已重建。1/4、1 是新物理位置，另三帧与 R2862 相同，五帧均通过 CGAL。
 
 [R3423](results/R3423-bound-the-b-exterior-below-half-a-ppb.md) 原运动不动，补验第 8 段肩的 32 胞后，R3398 末三档在第 13 段外的真实峰在 (.3949,.495002) ppb。
+
+[R3245](results/R3245-small-variances-at-six-physical-attachments.md) R2698 两个逆向姿态的四处接缝实测方差允许中心改为 1.5。新外运动若达 2.217 ppb 且过厚度，六接 <2.315 ppb。
