@@ -12,6 +12,8 @@
 
 [大系数整带降有限维](results/R940-the-large-coefficient-Airy-system-has-only-a-finite-obstruction-off-one-shifted-arithmetic-set.md)与[任固定正极二型的极盘](results/R940-a-small-elliptical-polar-disk-gives-the-required-return-for-any-fixed-positive-pole-tensor.md)已接入[大背景整球四行核检验](results/R940-a-four-row-kernel-test-for-a-large-closed-background.md)。仍须在达标振幅的具体背景上避开共振并验证有限核。
 
+[固定真负曲率的全高换号](results/R940-an-exact-change-of-sign-on-a-fixed-height-hyperbolic-wall.md)使`dv²+cosh²(μv)dx²`墙可在任指定有限高度由一号纵曲率换到另一号，原端胚保留，μ取足小；尚需将复合墙与两极和宏标沿整边接回。[有管厚球上改变有号实腰幅至四阶](results/R940-changing-the-real-waist-amplitude-on-a-fixed-thick-sphere-through-fourth-order.md)已在一固定g与固定材图上消去三次相容障碍，得到整张量误差O(e⁵)和四阶腰频系数 .584<C<.586；真实固定幅度仍须解五阶及以后相容或另得非线性实证。
+
 [同一大宏厚闭球精确保两坐标线元、A/M/V和整环模数](results/R940-both-marked-coordinate-line-elements-three-physical-moments-and-the-annular-modulus-are-constant-in-one-large-thick-sphere-motion.md)。两真柱配对交换高度，所有材点的两主率及高斯曲率测度不变。D₀<9.69、reach>1、末材差>3.11、末像不全等。仅两圆柱混合Gram随时变，谱有真上界.645；允许自由环任配后，对转两谐钟仍排共同误差≤.428。
 
 [同一静靶的四元数半正定矩阵与整球闭性证书](results/R940-a-linear-rotation-matrix-certificate-on-the-original-fixed-target-with-a-sharp-spherical-curl-repair.md)。无需W等某张实物的度量，给定转架导向后谱窗可由线性微分约束与4阶正矩阵担保；任合格物都有最佳极转提升。圆材图上旋度余修真实一喷的最优方向常数为1。双柱物当前标签的全时任靶最优误差已收紧到 .61058690。
@@ -44,7 +46,7 @@
 
 [南端外偏心圈的闭补通口](results/R940-the-southern-offset-circle-forces-a-passage-for-every-thick-closed-completion.md)。在这组放位中，上片若保到南椭圆角β=.87，闭补内心必穿越外偏圈的平盘，但平盘完全落入禁球，任拓扑均不能达到初径十分之一；保原相对朝向时β=.55已有直接异号球碰撞。
 
-[大背景角移球的变像约化](results/R940-a-large-angular-background-yields-true-changing-images-without-a-prepared-meridian-band.md)及[光滑正极版本](results/R940-smooth-polar-backgrounds-suffice-for-the-large-image-changing-theorem.md)。在指定镜对称、换侧、全带加边逆、两列极点秩及偶行观测条件下，可把单个角移背景的严格材差与管余转成真共靶变像电影；正极可从解析径向正曲率及不等主率出发。
+[任意大角背景的单一加边核检验](results/R940-a-single-bordered-kernel-test-transfers-an-arbitrary-smooth-large-angular-sphere.md)。旋转内蕴背景若有指定镜对称或换侧、真嵌入、正极的非脐张量和解析径向曲率胚，只须在勘定结构中验证一个带全部控制和观测的零阶核为零；独立极列秩及应力喷条件已由空间逆推出。此时可将同一背景角移的严格管、材幅转成真实同靶且任两时像分离。仍缺具体达三成的静态背景及其单一空间核证书。
 
 [整张真动 Airy 北半球与大幅深盘只留一个返环](results/R940-an-entire-moving-Airy-hemisphere-and-a-macroscopic-hairpin-share-one-thick-sphere-with-one-return-annulus.md)。上盘从非圆动腰、完整负环一直到正曲率极盘，可取固定非零扰动使各姿半盘彼此不全等。两盘的钟独立；闭球初径<9.95、全管>1，六个硬标材幅>3.79，晚邻同刻像距正。角移版有12.4长的公靶返环，贴合两端真实度量领、inj≥π；仍须匹配两条整圈的空间位置和二型。 [两条真负曲率环口与返环必须承担的脐指标](results/R940-an-entire-moving-Airy-hemisphere-and-a-macroscopic-hairpin-share-one-thick-sphere-with-one-return-annulus.md#two-true-negative-boundary-circles-and-an-umbilic-that-a-return-must-carry)。3.65 整负肩的下口恰有四个简单渐近切点，完整 Airy 上口无渐近切点。两实盘仍在同一闭球，初径<9.97、管>1、六标>3.79。任何补环逐姿的无迹二型边界度为2，必有一连通脐点集横跨首末时间。
 

@@ -242,3 +242,5 @@
 - 2026-12-13 15:06:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [整高真转号](results/R940-an-exact-change-of-sign-on-a-fixed-height-hyperbolic-wall.md) 任给正高、任短轴段，−kμ→kμ真跨零，K=−μ²恒，整高两头常值、内区无直线，μ足小。续升墙环接。
 
 - 2026-12-13 15:07:44 UTC, global route. The new four-cylinder closed physical sphere has both full outer harmonic clocks and the modulus exactly fixed, tiny unmarked-registration tensor error, and large marked motion on its original labels. Every one-ppm registration, even changing the polar disks and all rings, loses the marked threshold. [Motion](results/R940-one-large-thick-sphere-passes-both-entire-harmonic-clock-tests-but-a-hard-middle-circle-excludes-every-one-ppm-registration.md), [unrestricted proof](results/R940-arbitrary-one-ppm-registrations-of-the-entire-four-cylinder-sphere-cannot-retain-its-large-marked-motion.md).
+
+- 2026-12-13 15:09:09 UTC, global route. Updated the completion ledger with the single bordered large-background inverse, the full-height exact constant-negative sign change, and the fourth-order signed waist amplitude result. Their static macro witness, global join, and fixed-amplitude continuation remain separate obligations.
