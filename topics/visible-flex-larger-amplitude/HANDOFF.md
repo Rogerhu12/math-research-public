@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 799d4ad40ce1cb04b959e397195a9c1b8317da06
+Latest README comparison: b14eb760d9d7f7e126e2a3edbfff2557f2522352
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/c8c15483ff608638a69a59e4fa9f28067276ce92/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -79,3 +79,5 @@ Latest README comparison: 799d4ad40ce1cb04b959e397195a9c1b8317da06
 [R3108](results/R3108-static-separation.md) 消去角变量并实测 393 钟的物理校正，最密网仍有 1.812546 ppb。
 
 [R3140](results/R3140-entire-meridian-hats.md) 两钟整张极盘校正后全程厚度达标，三段持出网 1.450951 ppb。
+
+[R3168](results/R3168-dense-radial-knots.md) 197 和 393 钟在固定快速衰减预算下容许稠密径向断点，得统一正下降率，尚无数值速率。
