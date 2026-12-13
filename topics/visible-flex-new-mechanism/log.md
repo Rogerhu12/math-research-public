@@ -368,3 +368,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-13 04:26:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [D 真闭环面四肩改为双曲率动片](results/R940-positive-and-negative-moving-Gaussian-curvature-on-the-wide-shoulders-of-the-smooth-closed-rolling-torus.md) 连通精确g面积>84，K>.38及K<−.38各>3.7，材主率端倍率>1.70与<.59。固定充分高频成立，初径<9.996、管≥1.0005、双标>3.003/>1.046。余八盘g。
 
 - 2026-12-13 04:34:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [D 重选横腰整片全表面内距恒等](results/R940-a-whole-short-distance-chart-replaces-the-obstructed-transverse-shoulder-and-the-exact-metric-exceeds-89-square-units.md) 旧初末迫ε>.032，新横腰2.164×1.6全时共最短线。真闭厚环面精确g面积>89.35，双号大变曲各>3.7及双标整管留，42201088真胞。余八盘g。
+
+- 2026-12-13 04:35:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 [43弦两共结真越焦](results/R940-two-actual-interior-vertices-of-the-43-chord-gap-exceed-the-reduced-curvature-limit.md) v=.019、结32和41，管分别<.298367765和.297392152，须改两实位。 改 .github/workflows/arclength-oval-direct-physical-positions.yml，恢复真实端点与修正文件，另开固定五姿迁移、整时九次及全角分簇求解。
