@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3204（Integral twisted traces of every order detect the whole central vanishing order and are simultaneously close to ordinary global trace）**。任意阶归一扭迹都是整群环元素，可读整个中心消失阶。模 $p^{\lceil k(1-1/(p-1))\rceil}$ 时它与普通迹仅差单位倍数。[完整证明](results/R3204-integral-twisted-traces-of-every-order-detect-the-whole-central-vanishing-order-and-are-simultaneously-close-to-ordinary-global-trace.md)。
+
 - **R3203（Global descent of the classical orbit quotients and the exact local index of the genuine Eisenstein reference lattice）**。古典驯和商的全部轨道坐标在一个固定数域。逐层算出实际 Eisenstein 参考轨道格在局部极大整环的精确指数。[完整证明](results/R3203-global-descent-of-the-classical-orbit-quotients-and-the-exact-local-index-of-the-genuine-eisenstein-reference-lattice.md)。
 
 - **R3202（A unique integral Steinberg branch at many short primes, its exact residual Selmer drop and independent inner-twist traces at every precision）**。各短 $q$ 的正 Steinberg 泛环为唯一全分歧 DVR，惰性参数为一致化元，新残余 Selmer 恰少一维。内扭给反变参数，分裂迹生成固定环，多个短素数处的允许迹按每层独立均匀。[完整证明](results/R3202-a-unique-integral-steinberg-branch-at-many-short-primes-its-exact-residual-selmer-drop-and-independent-inner-twist-traces-at-every-precision.md)。
