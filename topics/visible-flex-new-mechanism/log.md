@@ -318,3 +318,5 @@
 - 2026-12-13 22:26:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 [度量与属都可自由](results/R940-the-metric-and-genus-can-both-be-free-in-the-finite-component-search.md) 各级初点集可全换，短弦双向三次、两号球、近邻填满及位置链若任细成功即有厚C¹,¹等距分量，能在一个冻结g恢复光滑全时逼近。缺实链。
 
 - 2026-12-13 22:28:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 [积分价控制全部弦](results/R940-integrated-one-sided-stretch-and-area-loss-control-every-chord-in-both-directions.md) 同管下只需∫[(最大拉伸−1)₊+(1−面积比)₊]，任意点对双向弦价余量O(√I)。不需逐点先验或形变二导。续转全时谱。
+
+- 2026-12-13 22:29:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 [五姿同靶1 ppm与全管](results/R940-five-one-ppm-spheres-with-a-simultaneous-tenth-diameter-normal-tube.md) 全材严过，五姿管≥.298654>.10000937D₀，D₀<2.98626，端材>.30019212D₀。端像全等，仍缺连时与冻结精化。
