@@ -324,3 +324,5 @@
 - R940 已证明 [鞍腰双列谱移](results/R940-a-second-family-of-Airy-phases-for-a-waist-interchanging-the-two-sides.md) 换侧四分移两类频率可同时降有限维，第二列相移由5/72和同一体积分给出。续非平腰整球。
 
 - R940 已证明 [两套十二层离格硬点](results/R940-two-off-grid-obstructions-for-twelfth-fields-in-the-five-position-search.md) 240场全局至少1.2450187 ppm且管≤.09904892D₀，315场至少1.0560046 ppm。须改实场。
+
+- 已证明 [迁移帽斜退](results/R940-an-inclined-cut-through-the-migrating-cap-with-64-79-units-of-tested-negative-metric.md) 长.7515，限高1.97−x，连老标同g负面>64.79，过动缝双法。旧高矩形排4900 ppm。余四盘。

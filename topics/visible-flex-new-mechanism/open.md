@@ -99,7 +99,7 @@
 
 [环面与翻侧旧记录](notes/2026-12-13-0741-torus-turnovers-and-early-roof-inputs.md)。双射击二阶物及七帽翻侧已在各自障碍内，双槽环余八盘，换单节圆顶须离开定截面。
 
-[全带归约与负壁前项](notes/2026-12-13-1237-open-to-the-full-elliptic-strip-and-inner-walls.md)。[两整内壁共负度量](results/R940-both-complete-inner-walls-with-over-60-units-of-negative-metric-and-full-spatial-tests.md) 穿初弯及全部末直到6.40603，高±1.97；连原硬标同g>60.15，含实领>65.92，动缝等纵速分部，全时零损双法投影。续四盘。
+[全带归约与负壁前项](notes/2026-12-13-1237-open-to-the-full-elliptic-strip-and-inner-walls.md)。[两整内壁共负度量](results/R940-both-complete-inner-walls-with-over-60-units-of-negative-metric-and-full-spatial-tests.md) 穿初弯及全部末直到6.40603，高±1.97；连原硬标同g>60.15，含实领>65.92，动缝等纵速分部，全时零损双法投影。续四盘。 [迁移帽斜退](results/R940-an-inclined-cut-through-the-migrating-cap-with-64-79-units-of-tested-negative-metric.md) 长.7515，限高1.97−x，连老标同g负面>64.79，过动缝双法。旧高矩形排4900 ppm。余四盘。
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
