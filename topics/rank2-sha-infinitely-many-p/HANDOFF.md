@@ -47,3 +47,7 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 ### R3198：Many short ordinary reduction primes detecting every small marked point and reversing the usual local condition in a bounded wild layer
 
 每个大尺度上有 $\gg X^\theta/\log X$ 个研究素数，各有多项式多个小普通约化素数，反圆分 Frobenius 深度相同且有界。它们同时检测原两点的小系数盒；底层放松无增，高层全部上方处的放松增量精确算出。[完整证明](results/R3198-many-short-ordinary-reduction-primes-detecting-every-small-marked-point-and-reversing-the-usual-local-condition-in-a-bounded-wild-layer.md)。
+
+### R3199：The whole original ordinary derivative in the integral orbit lattice of a second fixed classical weight-one form
+
+两固定古典权一形式的同层驯和满足原 Mellin 商的整群环关系，实际参考轨道格自由秩一，在此格读取特征零原导。[完整证明](results/R3199-the-whole-original-ordinary-derivative-in-the-integral-orbit-lattice-of-a-second-fixed-classical-weight-one-form.md)。
