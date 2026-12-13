@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：9e3c278c75738395e25f40f0c78381f4d4896b72。
+最近已读公开根与本题 README 的提交：89ca3b5ceed68009f06e0f2aad7429bc57060f95。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -48,4 +48,4 @@
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
-[两谷的对角短路](results/R940-the-valley-edge-length-does-not-pay-for-a-diagonal-crossing-between-the-real-transverse-rings.md) 对称/偏谷初路<4.561/4.322，末弦>4.986/4.790，误差>.088/.102。转单个内倾大角。
+[长中梁U整边全硬标](results/R940-all-hard-labels-of-the-long-bar-U-with-inward-turn-1-95-pass-the-initial-closed-distance-test.md) B2.24、角1.95、H1.30，双帽整中带双壁±.10真初闭距支配全相弦至任小相对损。1.90矮例6.7141/6.7424淘汰。续实肩。

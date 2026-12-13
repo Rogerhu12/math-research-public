@@ -271,3 +271,5 @@
 - R940 已证明 [负肩至全部四边](results/R940-the-whole-inward-arm-boundary-distance-test-extends-to-the-moving-saddle-on-both-roofs.md) 初角1.84–1.90，|v|≤H+.026 含真弯片。21828叶、8385点，新增硬标不损初闭距全时端弦门。续扩大可支付的曲片。
 
 - R940 已证明 [真实渐近方向沿边扫过，逐点固定缺盘全部法向喷](results/R940-the-moving-asymptotic-directions-fix-every-boundary-jet-and-exclude-one-analytic-disk-on-the-three-pole-handle.md)。两处每相被迫负K<−.25986923/−.13981813，固定两小弧要求任何共靶光滑接盘逐阶吻合原螺面。覆盖原岸和负极小圆的单张空间解析盘由螺运动切向性严排；余盘需内部真接缝、光滑非解析过渡，或在精化时失去统一解析控制。
+
+- 已证明 [长中梁U整边全硬标](results/R940-all-hard-labels-of-the-long-bar-U-with-inward-turn-1-95-pass-the-initial-closed-distance-test.md) B2.24、角1.95、H1.30，双帽整中带双壁±.10真初闭距支配全相弦至任小相对损。1.90矮例6.7141/6.7424淘汰。续实肩。
