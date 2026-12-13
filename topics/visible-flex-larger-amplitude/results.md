@@ -19,3 +19,5 @@
 - [R3066](results/R3066-second-joint-drop-on-the-whole-terminal-arc.md) R2698 同初面整球 [.972,1]，三档径向、角频和时间同步加密的真峰从 >3.471 经 (.55384,2.15) 降至 <.409 ppb。
 
 - [R3096](results/R3096-subclock-physical-decrease.md) R2151 保端点、全程 reach>.330655，6272 个小段的同一运动整球整时真峰低于 2.86133 ppb，比原峰低超过 .38255 ppb。
+
+- [R3070](results/R3070-two-interior-pressure-positions.md) R3018 同一五钟初面左内峰第五档整球严格降至 (1/132,.01) ppb，右峰 R3034 同时过线。
