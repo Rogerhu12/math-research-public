@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-continuous-convolutions-beyond-the-largest-individual-burgess-cutoff**](results/R2119-continuous-convolutions-beyond-the-largest-individual-burgess-cutoff.md) 已证明。秩 m≥3 多二次域任意非恒等 g，令 H 为在 g 取负的角色导子积。若正列非主归一化 L 值有正下界，g 的素数在 H^δ 至 H^(1/4−δ) 有固定正质量。竖线平移比和两个 L² 因子给出最大单项支撑以后连续性
+
 - [**R2119-the-two-division-sign-and-the-first-escaping-dyadic-level-at-small-normalized-residue**](results/R2119-the-two-division-sign-and-the-first-escaping-dyadic-level-at-small-normalized-residue.md) 已证明。单个原域 D，层积≥D^δ，归一化 L 值趋零。二挠号异域时 dU 超任意 D 幂，同域时 U 与实际首脱层极点根基 V_{m−1} 的乘积超任意幂，整 j 时同域仅付正分子 U
 
 - [**R2119-superpolynomial-separation-of-every-other-actual-field-at-small-normalized-residue**](results/R2119-superpolynomial-separation-of-every-other-actual-field-at-small-normalized-residue.md) 已证明。归一化二次 L 值趋零且最小负层积是导子 D 的固定正幂以上时，所有异号实际域判别式都超任意 D 幂，含有界系数。非立方时 T 也超任意幂，后者仅需限制 M 上的负层积

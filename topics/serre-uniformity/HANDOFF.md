@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：400c5bdec6258a9a8eb5bc920739cfd2161901e2。
+最近读过 README 的提交：f3b4f1fc0ddce75731d97377bbc55db5eed78920。
 
 ## 近期已证明
+
+- [**R2119-continuous-convolutions-beyond-the-largest-individual-burgess-cutoff**](results/R2119-continuous-convolutions-beyond-the-largest-individual-burgess-cutoff.md) 已证明。秩 m≥3 多二次域任意非恒等 g，令 H 为在 g 取负的角色导子积。若正列非主归一化 L 值有正下界，g 的素数在 H^δ 至 H^(1/4−δ) 有固定正质量。竖线平移比和两个 L² 因子给出最大单项支撑以后连续性
 
 - [**R2119-the-two-division-sign-and-the-first-escaping-dyadic-level-at-small-normalized-residue**](results/R2119-the-two-division-sign-and-the-first-escaping-dyadic-level-at-small-normalized-residue.md) 已证明。单个原域 D，层积≥D^δ，归一化 L 值趋零。二挠号异域时 dU 超任意 D 幂，同域时 U 与实际首脱层极点根基 V_{m−1} 的乘积超任意幂，整 j 时同域仅付正分子 U
 
@@ -20,12 +22,10 @@
 
 - [**R2119-many-nonreal-zeros-at-every-scale-above-the-enhanced-quarter-power**](results/R2119-many-nonreal-zeros-at-every-scale-above-the-enhanced-quarter-power.md) 已证明。实际增强乘积 P≥D^(1/4+ξ) 迫每个 C/log D≤r≤1/8 上至少 cr log D 个计重非实零点，ar≤|Imρ|≤r 且 1−Reρ<η|Imρ|，η 任意固定。也排除距离 1 为 o(1/log D) 的实零点
 
-- [**R2119-a-second-dyadic-test-from-four-blocks-of-p-lines**](results/R2119-a-second-dyadic-test-from-four-blocks-of-p-lines.md) 已证明。p≡7 mod 8 在 2 可扭好超奇异且 p 在导子二非高斯块时，若无相应严格类，两个相邻半块的模四坐标须等于给定 CM 迹，所有角色共用一次交换。用同一惰性元的平方区分列
-
 ## 当前缺口和工作文件
 
-二挠同号时首脱层极点或三次分子可能承担任意大分歧，异号二挠域本身也可很大
+正列某 L 值趋零时目标素数质量确会趋零，仍可能有满指数供给
 
-用实际其他旋转号与行列式排除近实零点在多个域上同时生成的可能性
+用于双行列式检验，在四次临界点识别唯一可能退化的辅助二次号
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。各素数塔在阿贝尔闭包上已完全分离，指数已归为实际非裂深度乘积的欧拉函数公式。须排除该乘积无界，尤其是单个大素数的情形。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。断线时双域下界、分歧迹及二进深盘定理已远程快进提交，恢复后已同步。
