@@ -303,3 +303,5 @@
 - R940 已证明 [142段全时全材148 ppm](results/R940-a-complete-142-piece-closed-motion-at-148-ppm-with-marked-change-above-0-3000607.md) 真43线段换首隙重接28三次，另729108160叶过，D₀<2.98768、管≥.298773；末邻几乎处处材>.3000607D₀且像正。续新物和冻结精化。
 
 - R940 已证明 [十七姿77 ppm与五量真共](results/R940-seventeen-closed-positions-at-77-ppm-and-a-simultaneous-exact-five-integral-correction.md) 33717993叶全域管≥.29876、D₀<2.98708；再同解五量后113.004 ppm、管>.1000097D₀、材>.3000087D₀。续整时与精化。
+
+- 已证明 [两整内壁共负度量](results/R940-both-complete-inner-walls-with-over-60-units-of-negative-metric-and-full-spatial-tests.md) 穿初弯及全部末直到6.40603，高±1.97；连原硬标同g>60.15，含实领>65.92，动缝等纵速分部，全时零损双法投影。续四盘。
