@@ -264,3 +264,33 @@ The continuous-time comparison at 330408 sampled spatial sites bounds each polyn
 | 7 through 33 | .000298275 | .015616 | 3.21403 | .001260036 | 3.154761 | .00039941 |
 
 Step 3 fails even at the middle. The last Gram comparison is .380013 ppm at the listed half-time. The final twice-radius already exceeds 3.15, so this fixed focal test does not even cover one tenth of the final diameter estimate. The total change of the intercept difference is $2h$, while the exchanged opposite pair gives only $h$ as a marked lower estimate. The first coefficient improved but the admissible time decreased, and the final 26 proposals gave no further improvement. A diameter-scaled curvature constraint throughout the trial interval is needed for this approach.
+
+## A single frozen middle on all seventeen positions and a comparison of the two peak directions
+
+**Numerical evidence.** [Frozen-middle fit with spatial directions](https://github.com/Rogerhu12/math-research-public/blob/fb7edb20161808b2477b659a301f1940a0700c9f/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/fb7edb20161808b2477b659a301f1940a0700c9f/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49154784896, archive 16694501977 SHA-256 079c9a9fe74680353826a0fc80c51199db346945b1700b49d2196d79f6cf371d. Use the tenth physical middle with its actual polar correction from the earlier free comparison fit. Fix its induced tensor, all baseline coefficients and clocks. Refit only the eight independent noncentral positions, and copy by symmetry. The evaluation grid has 213 radial spans, five offsets in each, and 373 angular samples in a quadrant. No change of comparison tensor is made anywhere in this experiment.
+
+The sampled operator norm maxima in ppm for the individual labels are as follows. The last column is the final maximum sampled absolute principal curvature times .298699.
+
+| label | before | 64 | 112 | 136 | focal |
+| --- | --- | --- | --- | --- | --- |
+| 2 | 62.68997 | 58.73996 | 55.56168 | 53.33031 | 0.998964 |
+| 11 | 60.84617 | 49.23823 | 42.23805 | 38.25345 | 0.997181 |
+| 0 | 63.21682 | 53.79683 | 47.63963 | 44.50874 | 0.998230 |
+| 9 | 63.60230 | 54.87890 | 48.09945 | 47.37795 | 0.997007 |
+| 16 | 58.95745 | 36.64558 | 28.44851 | 23.28141 | 0.997784 |
+| 4 | 62.77041 | 49.49187 | 42.29391 | 38.06801 | 0.997952 |
+| 6 | 61.23723 | 41.93488 | 34.49032 | 30.64327 | 0.998354 |
+| 14 | 61.80440 | 44.25863 | 38.74351 | 37.64125 | 0.997601 |
+
+The sampled maximum over the whole set changes from 63.60231 to 53.33032 ppm with 58.73997 and 55.56168 as the two intermediate upper roundings. The worst station changed from 9 to 2. The final station 2 maximum occurs at $v=.236902,\theta=1.1443166789$. The sampled first marked gap .89649345082 divided by twice its sampled radius gives .30019240. The final fixed-label-2.npz files include the lower levels. In table order their SHA-256 values are
+
+- 2 — 978b7a544ff9bbffdd94258d69f8376c341b2c4adcce5ca77dd4056b59058e18
+- 11 — ad3afa99428d6c22c5a75473c619f127405bde99b27f5401079dfeefc0712aa8
+- 0 — ba1d133e31c3e74829053ee2f1930182b84000ce8dfe0d747f88caeab916f32c
+- 9 — dbd973853ad4732d87872e6db9233a5ab602ec6da0d2607201392ffb14f4d29b
+- 16 — 88fe275057f1c1a01caede9d18e18955d066ff1c4ac046bcad6ea4017be72649
+- 4 — c36ef2def5b7da847e088cebf5673ab14633316d55fa7d63ba1053474fc134c9
+- 6 — 7c9e33ccf1c7e03f13cd44fd8cad4343c12372f084c53d7d088590d537eed7c7
+- 14 — 692053b4cc38e55d27954d6ef6a32997357fd169b95c4bba7b890580b02418cd
+
+At each position separately select the signed eigenvectors reaching 94 percent of its own peak. Map each vector forward and normalize it in space. At the last resolution, station 2 gives 1216 upper and 999 lower slots, whose minimum opposite distance is .00221092. At station 9 all four selected slots are upper. At station 0 the two lists of lengths 4679 and 4262 do intersect in base points, but the largest absolute cosine found among opposite directions up to .001 apart is .018555 rounded up. These comparisons search only up to 64 nearest neighbors per query and use the sampled quadrant. At an 80 percent cutoff station 2 already has both signs at common points and a maximum observed opposite cosine above .999999 at distance up to .01. These finite scales do not establish any limiting collision, nor equicontinuity, nor a reach bound. The whole sequence remains far above the required tolerance and is still discrete in time.
