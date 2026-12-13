@@ -1,4 +1,4 @@
-name: Bound all 406 additional fine B controls on both charts
+name: Complete the thirteen remaining control checks on the fine B grid
 on:
   push:
     branches: [larger-6b811939-physical-1049]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0,1,2,3]
+        part: [0]
       max-parallel: 2
     runs-on: ubuntu-latest
     timeout-minutes: 240
@@ -278,7 +278,7 @@ jobs:
               K=[list(map(q,a)) for a in (X,Y)]
               return [estimate(z,cfg,K,u) for u in (0,1)]
           
-          bridges=[[16654672147,"e54ddfdebec311e333b739354126175d1a49efd9924bbc2cf827be5c17bf6d9c",5,"6f2e821756831da2bbb409c90d48d5eee46f5448a9dfd995157e57fc8d7622d4"],[16655941986,"df726ad97b678590a7c335aa0453ce7ecc117c219363e6dceb1ed7647c201b8e",5,"b36241d94206f964f1ac4256269e3fd2c06849d1f98aba3ac5b6c67d23013c0c"],[16660032097,"4c038aeb43736ed4b0da81836111d926904c64e0b971f83f2530612b0c54ac4b",5,"72c4603563d45dd374baf34790699b9547afc572d9fae7c13f44b3f1f7cf1fc1"],[16661064430,"7f7e6f685796622228a89046d4c7469a32f6a88a6726b495eef12180e43f927c",5,"4815a2dfd85933f3e455b49a9b6dbc8a83986a9503f1408265bdefbf95c36fc5"],[16664046723,"90068b95a7ab4b43324e5069f537379f46d916114880be7c395a8b4b962f05ef",5,"b2097969b2fe93659fe8988313a1ed4d25c32f3b09b426a07fe66db12fba102a"],[16666682232,"d79e52a501d8c35f8264a2fc51243fdd80e7e67dd90cd5b8a12be1269622ba8e",5,"80e96b1e55d5ee817384c0339fa3c86526f20a92321b37df6af9fcab6047caf9"],[16668981622,"e5e805dba190e1794e6979b4723e1d4f2c2a783f52330a03a3e333c097fe76cd",5,"f0b3dc387fe5565a4cd6c604e4a6198902a63aced81a40fd102edcb2154ed147"],[16670769434,"6cd02a1be14841573b4a84a04bad14fcda765de15505b453e6d9e125865ce3fb",5,"b093d8505c7601943250936119b3d4f5471302f537fc796b0b81e99900c799d7"],[16672406870,"43bd4ade148e2dda43d1a8f90d28fc4dbb9cb54138979d6484a28bcb09490ed2",5,"1e2424d2f381c3c26f8062484c21f81256f24f4af1926a37d7383b6fae894535"]]
+          bridges=[[16654672147,"e54ddfdebec311e333b739354126175d1a49efd9924bbc2cf827be5c17bf6d9c",5,"6f2e821756831da2bbb409c90d48d5eee46f5448a9dfd995157e57fc8d7622d4"],[16655941986,"df726ad97b678590a7c335aa0453ce7ecc117c219363e6dceb1ed7647c201b8e",5,"b36241d94206f964f1ac4256269e3fd2c06849d1f98aba3ac5b6c67d23013c0c"],[16660032097,"4c038aeb43736ed4b0da81836111d926904c64e0b971f83f2530612b0c54ac4b",5,"72c4603563d45dd374baf34790699b9547afc572d9fae7c13f44b3f1f7cf1fc1"],[16661064430,"7f7e6f685796622228a89046d4c7469a32f6a88a6726b495eef12180e43f927c",5,"4815a2dfd85933f3e455b49a9b6dbc8a83986a9503f1408265bdefbf95c36fc5"],[16664046723,"90068b95a7ab4b43324e5069f537379f46d916114880be7c395a8b4b962f05ef",5,"b2097969b2fe93659fe8988313a1ed4d25c32f3b09b426a07fe66db12fba102a"],[16666682232,"d79e52a501d8c35f8264a2fc51243fdd80e7e67dd90cd5b8a12be1269622ba8e",5,"80e96b1e55d5ee817384c0339fa3c86526f20a92321b37df6af9fcab6047caf9"],[16668981622,"e5e805dba190e1794e6979b4723e1d4f2c2a783f52330a03a3e333c097fe76cd",5,"f0b3dc387fe5565a4cd6c604e4a6198902a63aced81a40fd102edcb2154ed147"],[16670769434,"6cd02a1be14841573b4a84a04bad14fcda765de15505b453e6d9e125865ce3fb",5,"b093d8505c7601943250936119b3d4f5471302f537fc796b0b81e99900c799d7"],[16672406870,"43bd4ade148e2dda43d1a8f90d28fc4dbb9cb54138979d6484a28bcb09490ed2",5,"1e2424d2f381c3c26f8062484c21f81256f24f4af1926a37d7383b6fae894535"],[16674295526,"bc1905099373fa33bdc4075e963293da904bffbae809d309ac15198ac2a4bba1",5,"29ff4f79c021d5b47de98708e45ea9a65babaad47e4594b32072f04f7250a44f"],[16675439526,"233f2eb89f573bddd7ae008ba383e159eddb54d87e2565a1207dc564c0835b56",4,"56df986979a98cc55cc5e131b45f596f24d487c0cdd85d8da05038b888599d6b"],[16674728827,"edb4da5e53eb74729ed4b214f4079bc1e4915c9270f384d781872954b75a5c5a",4,"fb58d01773a6829cc6af4f4a7a5cea99ff7e9337905bd38cea32986a112286d8"]]
           def run(idx):
               master=fetch(third[0])
               cfg=master["cfg"].tolist()
@@ -286,7 +286,7 @@ jobs:
               intervals=[i for i in range(62) if i not in (20,21,36,37)]
               out=[]
               for i,src in enumerate(bridges):
-                  if i%4!=idx:continue
+                  if i<9:continue
                   d=fetch(src)
                   assert np.array_equal(master["xk"],d["x"]) and np.array_equal(master["yk"],d["y"])
                   assert sorted(list(d["ids"]))==intervals[i::12]
@@ -296,6 +296,7 @@ jobs:
                       print('CONTROL_TUBE',cfg,int(j),np.max(b,axis=0).tolist(),flush=True)
                       out.append([int(j),b])
               print("GEOMETRY_SUMMARY",idx,len(out),np.max([r[1] for r in out],axis=(0,1)).tolist(),flush=True)
+              assert len(out)==13
               path=Path("coupled-report.json")
               path.write_text(json.dumps(out)+'\n')
               print("RIGIDITY_SHA",hashlib.sha256(path.read_bytes()).hexdigest(),flush=True)
