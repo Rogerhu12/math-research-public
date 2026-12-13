@@ -296,3 +296,5 @@
 - 2026-12-13 10:21:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整图负曲](results/R940-one-strictly-negative-metric-around-all-twelve-edges-and-six-vertices-of-a-thick-moving-sphere.md) 十二边六顶正宽同一严格负曲g，三闭测地相交，面面积形及各面总均曲固定。D₀<2.989384管>.29919材>.89706像正。半周群只余两类盘须补全谱。
 
 - 2026-12-13 10:24:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 更正五姿第十二层的角格说明，上一层240，新层280，参数和计算不变。
+
+- 2026-12-13 10:32:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 [五环整时加权法转](results/R940-the-weighted-geodesic-normal-test-on-five-entire-annuli-of-the-gentle-return.md) 全部两标过任意次测地法变迭代，原混合比<.889，腰腰<.943。余截面与四盘。
