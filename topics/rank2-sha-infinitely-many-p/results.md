@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2886（A quadratic sign center for prescribed splitting of the entire usual group without extra marking depth）**。虚二次符号中心配逆标记，在次数 $2p^{2m}$ 的单域普通类群中保留完整 $\Sha[p^m]$ 之商，全部 $q\le2p-4\sqrt p$ 及坏处可同层全裂；放宽二处时还保留一枚满阶旧点因子。[完整证明](results/R2886-a-quadratic-sign-center-for-prescribed-splitting-of-the-entire-usual-group-without-extra-marking-depth.md)。
+
 - **R2885（Moving just one horizontal line gives an exact order drop and recovers the complete prime-angle Artin projection）**。只移动原 CM 水平轴中的一条，将两种保留方式的差按整个阶 $p$ 标签求和。所得列表增广恰为原值的 $2q$ 倍，非零时增广阶恰比原 Artin 表低一，且已知 Eisenstein 读数即能三角反求原投影。适用于所有正则 $p\mid q-1$，短族不再有三项单位根例外。[完整证明](results/R2885-moving-just-one-horizontal-line-gives-an-exact-order-drop-and-recovers-the-complete-prime-angle-artin-projection.md)。
 
 - **R2884（Complete regular original-point modules from exact split Hecke differences with prescribed nonzero CM trace ends）**。固定深盖中任取预定多独立 CM 点差作旧行，原角扩张上的真实点迹恰为 $(a_q(A)-2)D_i$。在正则分裂角上给模研究素数的完整自由正则子模，两 CM 槽同保，亦可与原有理点共同独立。[完整证明](results/R2884-complete-regular-original-point-modules-from-exact-split-hecke-differences-with-prescribed-nonzero-cm-trace-ends.md)。
