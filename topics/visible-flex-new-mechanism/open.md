@@ -31,6 +31,8 @@
 
 ## C exact jet extension
 
+[强镜中心弧与 Jacobi 比较](results/R940-a-jacobi-bound-from-the-inward-center-length-and-a-longer-four-mirror-closure-passing-it.md)。原同极度 3,6 的物理帽经长约 1.77329、内心弧余 <.00054，不能径向配准。新增对称支撑点后实长 1.7840–1.7847 过整族比较，保原腰、极、全管和双标，余两过渡环。 续多经耦合，需同一 J 与完整正径帽。
+
 [解析闭球的角有理 II 必随环境旋转](results/R940-rational-angular-second-forms-on-an-analytic-killing-sphere-force-ambient-rotation.md)。仅开柱联合解析、逐纬有理，无需统一次数。任阶非实角极速度 v′=−(J′/J)v(1+v²)，双端与实轴禁带排尽活动极、常极和顶傅里叶模。 仍可用一般无限谱，或正帽仅角解析、经向光滑。
 
 [强区双特征碰合的北极两绕数](results/R940-two-characteristics-change-the-pole-degrees-of-the-same-thick-four-mirror-waist-to-three-and-six.md)。正径极同点 H=1.3162，原 G,F 为 −1,2，新为 3,6；非脐极圆度量两局部度 3,2。保持常负腰、四等镜经、逐点等面积、总均曲和原管宏。两过渡环共 g 待解。 续核所有平移值和联合面积限制，并从新极与旧领双侧续正解。

@@ -30,6 +30,8 @@
 
 ## C exact jet extension
 
+[强镜中心弧与 Jacobi 比较](results/R940-a-jacobi-bound-from-the-inward-center-length-and-a-longer-four-mirror-closure-passing-it.md)。原同极度 3,6 的物理帽经长约 1.77329、内心弧余 <.00054，不能径向配准。新增对称支撑点后实长 1.7840–1.7847 过整族比较，保原腰、极、全管和双标，余两过渡环。
+
 [解析闭球的角有理 II 必随环境旋转](results/R940-rational-angular-second-forms-on-an-analytic-killing-sphere-force-ambient-rotation.md)。仅开柱联合解析、逐纬有理，无需统一次数。任阶非实角极速度 v′=−(J′/J)v(1+v²)，双端与实轴禁带排尽活动极、常极和顶傅里叶模。
 
 [强区双特征碰合的北极两绕数](results/R940-two-characteristics-change-the-pole-degrees-of-the-same-thick-four-mirror-waist-to-three-and-six.md)。正径极同点 H=1.3162，原 G,F 为 −1,2，新为 3,6；非脐极圆度量两局部度 3,2。保持常负腰、四等镜经、逐点等面积、总均曲和原管宏。两过渡环共 g 待解。
@@ -42,15 +44,7 @@
 
 [每张外盘都须再过零并有开负区](results/R940-each-missing-disk-beyond-the-two-positive-collars-must-have-an-open-negative-curvature-region.md)。同一精确 g、初径≤2.84、主率≤1/.27 时，若整帽 K≥0，真边高差限制全帽高差，短轴投影最多涨 1.14，实际须涨 >1.69。适用非径向帽及平区。
 
-[精确整腰越两道抛物圈并进入两整周正帽](results/R940-a-moving-entire-annulus-crosses-two-parabolic-circles-and-turns-into-positive-curvature-on-one-exact-metric.md)。实际 .62 宽，K 由负过零至 +1/4，末端 J′<−.0012。整时同一精确 g，D<2.8，双号球 .292，计自由边 reach≥.284。t=.99–.995 双材标>.858，任意闭补仅有限相可失去无标。余两极盘。
-
 [第三整极盘](results/R940-three-whole-polar-disks-on-the-two-boundary-exact-screw-surface.md)。第二回环 .88 圆柱扇区接 34° 弯管及真半球极盘，两刚片合计面积 >25.65、正 Gauss >9.216。原螺带 137 叶、首双极 82 叶均过，最小异号距 >1.740009。全时精确共同度量、初径 <8.6578、双材标。余两张外补盘。
-
-[扩大双极与第二平坦回环共存](results/R940-both-rigid-polar-disks-and-a-second-exact-flat-return-on-one-thick-screw-surface.md)。刚盘面积 >23.84、正 Gauss 量 >7.82，23 螺距叶，第二回环中心至首轴及肘线 >4.27242、>3.81858。整时同一精确度量、双号滚心 .87、初径 <8.6578、双材标。仍须补两自由边。
-
-[两条精确平坦回环](results/R940-two-disjoint-flat-annuli-on-one-exactly-isometric-thick-two-boundary-screw.md)。第一站 121π/48 斜切正宽柱口，第二站 π/192 螺向接平口后转 81° 至 .88 体育场。属一双边，整时同一精确度量、双号滚心 .87、初径 <8.655，双材标。两个内压缩盘互离，待补两张外盘。
-
-[早期两经圈](results/R940-two-disjoint-complete-meridians-divide-the-moving-thick-screw-into-two-disk-filling-problems.md)的两薄闭盘厚度不够。第五球 49036268762/A16647776343、49047991090 仍欠共同度量与全管。
 
 ## D cap　Bour 环面的共同度量
 
