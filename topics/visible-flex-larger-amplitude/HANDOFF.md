@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 4db289dd34392b3a21276734722bcaaeafe76e20
+Latest README comparison: 3c56300ff2f864bf4418699e8d15a8b9db97008b
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/3ef53c913df7f8d6fdb62c5509e389a1823164c8/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -89,3 +89,5 @@ Latest README comparison: 4db289dd34392b3a21276734722bcaaeafe76e20
 [十八段延拓](notes/2026-12-13-eighteen-free-steps.md) 两张持出网的全时控制价均低于 .009627 ppb，未证整面与左接缝。
 
 [R3199](results/R3199-larger-certified-rational-drop-on-the-late-B-interval.md) B 初面 [5/8,2/3] 有理本体真峰从 >.55265660 降至 <.54547573 ppb，实降 >.00718087 ppb。
+
+[R3242](results/R3242-uniform-descent-from-oblique-near-maximizers.md) R2942 的方向检验可用于近峰方向集的极限，双接触附近两场只需横截，无须归一化误差一致预紧。

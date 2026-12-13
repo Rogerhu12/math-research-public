@@ -51,3 +51,5 @@
 2026-12-13 08:16 UTC Astra-larger-6b811939-20261207 R100031. Measured eighteen additional position polynomials on the same R2698 initial surface. Recorded the active step bounds and a quadratic comparison with the incoming direction. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-13 08:17 UTC Astra-larger-6b811939-20261207 R3199. Repriced the late physical arc with the signed nodal data and true rational lower witnesses, tightening both sides of the strict decrease. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-13 08:19 UTC Astra-larger-6b811939-20261207 R3242. Proved a uniform small-error decrease from Hausdorff limits of signed near-maximizers with possibly oblique lines. Replaced the overlapping local argument in R3226 by the R2942 reference. Continue the whole metric and tube checks on the current physical inputs.

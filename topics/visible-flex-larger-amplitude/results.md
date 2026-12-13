@@ -39,3 +39,5 @@
 - [R3238](results/R3238-thick-terminal-refinement-with-twenty-one-prescribed-maps.md) R2698 的二十一姿加密另在整个 [.972,1] 保两端、真峰从 >3.471223 降至 <.409 ppb，已证中档内部厚度。
 
 - [R3199](results/R3199-larger-certified-rational-drop-on-the-late-B-interval.md) B 初面 [5/8,2/3] 有理本体真峰从 >.55265660 降至 <.54547573 ppb，实降 >.00718087 ppb。
+
+- [R3242](results/R3242-uniform-descent-from-oblique-near-maximizers.md) R2942 的方向检验可用于近峰方向集的极限，双接触附近两场只需横截，无须归一化误差一致预紧。
