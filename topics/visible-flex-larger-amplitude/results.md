@@ -37,3 +37,5 @@
 - [R2959](results/R2959-a-third-physical-octic-on-both-original-b-pressure-intervals.md) 原 B 的 [5/8,2/3] 两段新实物在同一初面、三端姿下，有理本体整段真峰 <.60577 ppb，较未改七场下降 >.17575 ppb。全段 reach>.3307。
 
 - [R3046](results/R3046-a-thick-full-motion-retaining-the-complete-improved-late-b-interval.md) 同一 B 初面，在全部 [5/8,2/3] 保留 R2959 的 <.60577 ppb 实物，向外过渡。整球整时域 reach>.3307，误差 <36.7 ppb，原幅度和五帧不变。
+
+- [R2308](results/R2308-a-single-certified-position-step-drops-the-marked-whole-movie-error-by-more-than-03687-ppb.md) 同一 R2151 初面和度量上，393 钟整程统一步长 19/30，使真实最大误差下降 >.3687 ppb 至 <2.882 ppb。全时 reach>.330655，两项位移仍达标。

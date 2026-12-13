@@ -1,0 +1,22 @@
+# R2308. A single full-time position step lowers the original marked movie error by more than .3687 ppb
+
+For the original R2151 physical path $F$, retain its material sphere, initial position, metric $g_*=F_0^*e$ and clock $0\le t\le1$. Use the full 393-knot position $P$ of [R2300](R2300-a-whole-movie-decrease-on-the-same-marked-R2151-sphere.md) on all 392 intervals. The single constant step
+$$
+s=19/30,\qquad Z_t=(1-s)F_t+sP_t
+$$
+gives a continuous path in $C^2$ with $E(Z)<2.882$ and $E(F)-E(Z)>.3687$ ppb for the all-time, all-material relative squared-length error. Its reach exceeds $.330655>D_0/10$, $\delta_{\rm mat}>.6626545>.2D_0$, and $\delta_{\rm E}>.0643545$. The last surface is within $.001$ of $F_1$ at every material label. The bound still exceeds the $.01$ ppb refinement target.
+
+**The same differential in both estimates.** Write $P=Q_6F+C$, where $Q_6F$ is the seven-position time interpolant and $C$ is the linear interpolation of the two complete frozen position corrections on each knot interval. The 64 reports in R2300 include every strip on both charts, with all material directions and all times. Their quantity $j$ bounds the Frobenius norm of $dC$ in the initial metric. The code takes the larger endpoint bound, multiplies by the radial and angular secant factors, and divides by $\sqrt{1-k}$ for $\|Wg_*W-I\|\le k$. The maximum reported covariance $0.00872826308081511$ ppb includes a nonnegative extra scale allowance inside the square. Therefore $\|dC\|_{g_*}<2.955\,10^{-6}$. The independent 392-interval comparison gives $\|d(Q_6F-F)\|_{g_*}<8.588\,10^{-8}$ (the same bound still holds after the $1+10^{-8}$ conversion from the moving frame). Consequently $J=10^9\|d(P-F)\|_{g_*}^2<.0093$ everywhere. For each unit material direction $v$ the exact Gram identity subtracts $s(1-s)|d(P-F)v|^2$ from the linear interpolation of the two Grams. Hence
+$$
+E(Z)\le(1-s)E(F)+sE(P)+s(1-s)J .
+$$
+Insert $2.6201420158<E(F)\le4.33733415$ and $E(P)<2.03454379$ from R2300. Subtracting from the **same** $E(F)$ gives the decrease above.
+
+**Geometry of this step.** On every original root let $\sigma,\Gamma,k$ bound the least stretch from below and the connection and curvature from above. Bound $\|d(P-F)\|_{\rm flat}$ by $D$, its flat Hessian by $H$, and its position by $p$, using the frozen corrections plus the measured first and second derivatives of $Q_6F-F$ separately on both charts. Central symmetry bounds the position remainder by integrating its differential to the antipodal material point. For every knot interval bisect $a$ on the $2^{-30}$ grid subject to
+$$
+k+a(H+\Gamma D)/\sigma^2<3.02424(1-aD/\sigma)^2,\quad
+aD/\sigma<1,\quad aD<.008,\quad ap<.001 .
+$$
+The least polynomial-body numerator on the 20,736 roots is $680583744>2^{30}s$. All four inequalities hold at $s$ by monotonicity. R2300's normal chord bound $.0352$ therefore applies. The position and normal losses in the radius-$.3308$ support test are below $.001+.0352(1.805447+2\cdot.3308)<.088$, within the $.11476$ surplus. The two-sided offset proof gives embedding and reach at least $\min(.3308,1/3.02424)$. With $Z_0=F_0$, each terminal displacement loses at most $.001$ by the triangle inequality before the rigid-motion infimum.
+
+**Reproduction.** The fixed knot and coefficient file is $\texttt{canonical-physical-393.npz}$, SHA-256 $\texttt{f8d90c0571abd83b687a54009efb7496c28731dbfc262269b6e1b46d6f056a39}$. The [root program](https://github.com/Rogerhu12/math-research-public/blob/1f3a8146dc5a857f5dd630c61f1f93199ba91861/.github/workflows/larger-6b811939-transfer-root-curvature-to-393-true-positions.yml) produced $\texttt{rootwise-physical-393-safety.json}$ in [run 49042834457](https://github.com/Rogerhu12/math-research-public/actions/runs/49042834457), SHA-256 $\texttt{3ee28cc5591d13b1d5929b1d2741d14fce698935368b55ee7aff093b30952dab}$. The [covariance program](https://github.com/Rogerhu12/math-research-public/commit/9637746ffc666b7d7e4f1ca27342a45647b87e38) produced $\texttt{whole-time-genuine-393-position-descent.json}$ in run 49007821063, SHA-256 $\texttt{3837d09c65c8d72de46f52d7952bdb5ee865afd4165480f93345377605b4a430}$. The [time differential program](https://github.com/Rogerhu12/math-research-public/commit/ad3bbf6b80d80eaea138852f0d0cf547b2db5197) produced $\texttt{whole393-true-differential.json}$ in run 48977807956, SHA-256 $\texttt{decb15ba0e1c5e940f01320400257fc3936ec8d5e2ac7a49d5ffcacdbecd60ae}$.
