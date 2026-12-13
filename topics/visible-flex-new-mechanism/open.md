@@ -10,7 +10,7 @@
 
 ## A root　大幅静母和实际整条运动
 
-续调深极盘或非平腰整球的两轴射影和高度差，核查冻结后的整球误差与同一实物的全时法管。 [单变速有理族](results/R940-exact-variable-speed-rational-motions-are-ruled-at-every-moving-regular-level.md) 时间分母1+exp(2h)t²，变速区显式为正螺面或平面，闭面运动分支内h必常。续一般移相分母。 [负带变谱](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 五参调制.16484D、焦.09938D，加密后极端缺.00609，.210D正四次分量分支极端缺.390。续换负带分布和全坐标。 [前期进展](notes/2026-12-13-1637-spatial-and-temporal-sphere-tests.md)。
+续调深极盘或非平腰整球的两轴射影和高度差，核查冻结后的整球误差与同一实物的全时法管。 [单变速刚性](results/R940-a-single-real-quadratic-clock-on-a-closed-immersed-surface-gives-a-rigid-motion.md) 旋转轴导数迹零对称，二维投影能量迫全局定轴，含驻点分隔情形。续移相。 [单变速有理族](results/R940-exact-variable-speed-rational-motions-are-ruled-at-every-moving-regular-level.md) 时间分母1+exp(2h)t²，变速区显式为正螺面或平面，闭面运动分支内h必常。续一般移相分母。 [负带变谱](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 五参调制.16484D、焦.09938D，加密后极端缺.00609，.210D正四次分量分支极端缺.390。续换负带分布和全坐标。 [前期进展](notes/2026-12-13-1637-spatial-and-temporal-sphere-tests.md)。
 
 ## B global：有向大幅变腰与两帽的全局延拓
 

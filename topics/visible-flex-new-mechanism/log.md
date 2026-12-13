@@ -334,3 +334,5 @@
 - 2026-12-13 UTC · Global route. Paired each rigid disk with its own mouth reflection. The mod-two winding proves the oblique two-cap obstruction, an odd-mouth rule and an individual shadow cost for every inward cap. [Proof](results/R940-the-parity-of-planar-mouths-rules-out-any-two-rigid-caps-around-an-improperly-moving-exact-neck.md).
 
 - 2026-12-13 16:24:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 [单变速有理族](results/R940-exact-variable-speed-rational-motions-are-ruled-at-every-moving-regular-level.md) 时间分母1+exp(2h)t²，变速区显式为正螺面或平面，闭面运动分支内h必常。续一般移相分母。
+
+- 2026-12-13 16:25:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 [单变速刚性](results/R940-a-single-real-quadratic-clock-on-a-closed-immersed-surface-gives-a-rigid-motion.md) 旋转轴导数迹零对称，二维投影能量迫全局定轴，含驻点分隔情形。续移相。

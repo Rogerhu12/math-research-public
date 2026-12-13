@@ -2,13 +2,13 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：5276bcdc85cfcf8e2fd23694954620eed4059d59。
+最近已读公开根与本题 README 的提交：14cb102c0f89863a728db2ebf1e3ff0f4187b062。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
 ## A root　同一真实闭球
 
-[单变速有理族](results/R940-exact-variable-speed-rational-motions-are-ruled-at-every-moving-regular-level.md) 时间分母1+exp(2h)t²，变速区显式为正螺面或平面，闭面运动分支内h必常。续一般移相分母。
+[单变速刚性](results/R940-a-single-real-quadratic-clock-on-a-closed-immersed-surface-gives-a-rigid-motion.md) 旋转轴导数迹零对称，二维投影能量迫全局定轴，含驻点分隔情形。续移相。
 
 [142段全时全材148 ppm](results/R940-a-complete-142-piece-closed-motion-at-148-ppm-with-marked-change-above-0-3000607.md) 真43线段换首隙重接28三次，另729108160叶过，D₀<2.98768、管≥.298773；末邻几乎处处材>.3000607D₀且像正。续新物和冻结精化。
 
