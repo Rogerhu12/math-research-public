@@ -85,3 +85,17 @@ Fifteen accepted changes and three refusals. Sampled pair lower estimate 50.6479
 - [Spectral Hessian](https://github.com/Rogerhu12/math-research-public/blob/23c3654aa26611d3f525c915d5e73f7428088012/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/23c3654aa26611d3f525c915d5e73f7428088012/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49069909056, archive 16661972911 SHA-256 21e4ee92d290535bd6ce86a1dca7c348963f8d205627f1191ee05ad64f52367e, local-0.npz SHA-256 1fcc6b115d17e3c6f47a534e2b4a7626952dfd5a4ef775b0dd809e1fd0793dbb.
 
 Neither improves the other eighth-layer samples near 40.4 ppm. The split update kept the better sampled curvature margin of these two. Compare at the actual inter-knot angles before seeking a continuous certificate.
+
+## Releasing the two reflecting planes in a bivariate expansion
+
+**Numerical evidence.** [Bivariate waist prescription](https://github.com/Rogerhu12/math-research-public/blob/773d2a191a5a3541ace12b1484378d66c1b31397/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/773d2a191a5a3541ace12b1484378d66c1b31397/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49070172030, archive 16662428733 SHA-256 87ab3d1fe9aec59b7239cd0e563830224160355a04d6671113f4204d67fd8f62. The sixth central position is fixed. The free physical fields use four parity choices, axial coefficient of unit axial waist change and diagonal coefficient of unit diagonal waist change. Reflection can now reverse the diagonal coefficient, and an angle-dependent quadratic term is admitted at the pole. At total degree $n$ solve against the sum of known products of strictly lower positive degrees. Store all 14 nonconstant coefficients of total degrees one through four.
+
+With the last regularization at each resolution, check 450216 sites in the chart and use the larger value over material signs. The baseline focal product at radius .298732 is .9921211. The first coefficient columns below are maximum absolute normalized Gram derivatives for unit mark, with no time scaling.
+
+| layer | axial | diagonal | ppm at diagonal .0005 | focal product | bivariate-*-2.npz SHA-256 |
+| --- | --- | --- | --- | --- | --- |
+| 0 | 0.003598580 | 0.088149379 | 44.175740 | 1.0186748 | 1e2b26e49bc8aa75cffebc828424d71f2f90435f5a52794e31d87f9f770ac324 |
+| 1 | 0.002316501 | 0.051069620 | 26.176036 | 1.0995840 | 7f36f53e39973f0f88f125ab48b9fb5c1c16b4f54780b4cd473f53924e5fb824 |
+| 2 | 0.002002609 | 0.033790428 | 16.873192 | 1.1908696 | 522e4cb6f0243adec3a02e3e1eaa6b5d3a7fe6b65c87bdb5f61efd5a0d63aaef |
+
+The mixed step (.0004,.0003) in the last row gives 10.17962 ppm and 1.2113711 focal product. The smaller first-order residual is bought by a much larger bending cost. At diagonal .0025 the last row already gives 555.20 ppm and product 1.72006. A continuation in these directions needs the curvature inequality during the fit. The terms are least-error coefficients, without an exact jet assertion.

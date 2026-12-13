@@ -158,3 +158,5 @@
 - 2026-12-13 07:30:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 [四个独立单弧度短节](results/R940-four-independent-copies-of-one-translating-radian-sleeve-with-only-local-normal-tests.md) 整球初径<9.79、管>1、材>3.058、像>1.21，三整横环双帽双壁精确。任四钟只需一节上盘和三项平面管检验。 续解一段长4.234的盘。
 
 - 2026-12-13 07:31:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[八块同中面](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md) 同569504足首七层65.62 ppm，分开近端步44.6123、广义Hessian 62.1100，焦.993649/.995816。续密角。
+
+- 2026-12-13 07:32:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[双参数实四阶](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md) 释放双竖镜，第六中面轴/斜方向共射，斜步.0005最细抽样16.87 ppm伴焦1.19。需在解射时同付曲率。
