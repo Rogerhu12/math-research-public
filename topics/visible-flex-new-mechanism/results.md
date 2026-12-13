@@ -402,3 +402,5 @@
 - 已证明 [可动横柱真填四近盘](results/R940-four-whole-side-disks-filled-at-one-metric-by-a-moving-transverse-cylinder-and-four-controlled-flat-strips.md) 两新环角和足距真变，平展带六轴复位，连通平面积>87.60，保大双钟、双宏管三积分与M−O。经口与g换新，余四远盘。
 
 - [两个向内刚帽必须实际穿入平口；原三叉在 .65 管上即排任意初径](results/R940-two-inward-rigid-caps-must-pierce-a-planar-mouth-and-the-real-tube-limits-where-they-can-cross.md)。若两顶帽在首末都不穿两开口平盘，帽与平盘构成的两实体必反转严格包容关系，却各保体积。穿自己口需距口缘≥(1+√3)r；穿小异口要求另一真口缘距其口面≤a²/[2(a+r)]。实际三叉a<1.7242、异口距>1.8967，两刚帽在r≥.63111时不可能，容许其余材料非刚。
+
+- R940 已证明 [短弧正肩](results/R940-a-short-circular-arc-sets-the-full-curvature-budget-on-a-positive-shoulder.md) C³局部斜切片跨无限平转折；长弯共同外肩须R′²+R″²≤.598414²，缓肩可达，原圆截面不行。续变角向度量。
