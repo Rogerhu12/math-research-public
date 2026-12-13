@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：c03d49526477ecc772942f50ebaa6eaa66ae2de2
+最近读过的提交：d4f9bc11334aad51d9abfab625fc7957aef4c833
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -28,10 +28,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3071：The original ordinary wild derivative is the weight derivative of the same fixed old Artin CM form that reads the tame spectrum
-
-同一条固定旧 Artin 形式在原 CM 点的普通权导数检测整个通常主部有限。其与平凡角参考值的商在原整测度上恢复共同目标的真实点商。[完整证明](results/R3071-the-original-ordinary-wild-derivative-is-the-weight-derivative-of-the-same-fixed-old-artin-cm-form-that-reads-the-tame-spectrum.md)。
-
 ### R3072：One physical elliptic-unit logarithm generates the integral primitive cyclotomic reading at every wild depth
 
 单枚真实椭圆单位对数在每个野深度给原测度的整本原读数，使用一条驯投影和固定坐标标量。[完整证明](results/R3072-one-physical-elliptic-unit-logarithm-generates-the-integral-primitive-cyclotomic-reading-at-every-wild-depth.md)。
@@ -39,3 +35,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3073：An exact joint density for two whole nonreturn sums separates the first and seventh moments without choosing a Kummer witness
 
 标架 $Mp^s,2Mp^s$ 的两次完整非返回椭圆点和，深度 $12s$ 同时为零的相对密度恰 $p^{-6s-(12s-k_p)_+}$，其中 $k_p=e_p+\ell\Sha[p^\infty]/2$。两项的分离不需预选 Kummer 见证，两个完整 Hecke 算子均为零。[完整证明](results/R3073-an-exact-joint-density-for-two-whole-nonreturn-sums-separates-the-first-and-seventh-moments-without-choosing-a-kummer-witness.md)。
+
+### R3074：One anticyclotomic lambda invariant bounds every mixed Selmer fiber and determines the high trace kernels on 389a1
+
+固定 $389\mathrm a1$ 第一条反分圆轴，通常 $\mu=0$ 给任意维混合模在其余变量环自由秩 $l=\lambda_{PW}/2$。每固定其余特征的全纤维有理重数至多 $l$，高主动区间真正取迹簇的整个通常主部有齐次初等因子。[完整证明](results/R3074-one-anticyclotomic-lambda-invariant-bounds-every-mixed-selmer-fiber-and-determines-the-high-trace-kernels-on-389a1.md)。
