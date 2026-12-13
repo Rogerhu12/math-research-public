@@ -290,3 +290,5 @@
 - R940 已证明 [真长运动无整球中心](results/R940-three-stations-of-the-long-movie-have-no-star-center.md) 2、4、6站反极支撑均负。续分镜中心。
 
 - R940 已证明 [镜面分切应力](results/R940-different-support-centers-on-opposite-sides-of-a-material-mirror.md) 对称化后镜线边界项恒零，允许半球或卦限各选中心，只查双号点；C¹,¹直段和分支二择全保留。续原运动。
+
+- [正腰与完整平柱可关于同一赤道用单盘复制闭成厚球](results/R940-a-thick-doubled-disk-with-two-positive-moving-belts-and-one-complete-flat-equator.md)。初径<3.023，管>.303，两正曲腰各给>.325D₀、中央平柱给>.314D₀。若同一张补盘能在共g下保开放竖柱领与盘内滚球，单脚高度 p_z+r|N_z|≤镜高 即全付跨镜足；已实现所有这些几何门，余在此一盘的全局共同度量。
