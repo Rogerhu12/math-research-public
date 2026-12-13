@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3214（Arbitrarily deep strong double level raising with rational p-adic coefficients, exact tame depths and the entire original truncated usual Sha）**。任一大分裂 $p$、任意 $a$ 有双 Steinberg 强提升，两个特征零分支的整系数环均恰为 $\mathbf Z_p$。模 $p^a$ 表示与原曲线同构，正号 Selmer 精确为原 $\Sha[p^a]$，负号多一个循环直和项。[完整证明](results/R3214-arbitrarily-deep-strong-double-level-raising-with-rational-p-adic-coefficients-exact-tame-depths-and-the-entire-original-truncated-usual-sha.md)。
+
 - **R3213（The actual zero curve through the unmodified ordinary source is transcendental and meets each algebraic curve on a zero-density set of integral weights）**。原二变量 Mellin 零曲线 $n=N(s)$ 通过 $(1,0)$，与 $n=1$ 的接触阶恰为 $d_p-1$。足够深进程上的整数权给代数点，但任意固定代数曲线只含上密度零的这些点。证明用真极点的两种最近距离、固定间隔相除和对数绕零的单值性矛盾。[完整证明](results/R3213-the-actual-zero-curve-through-the-unmodified-ordinary-source-is-transcendental-and-meets-each-algebraic-curve-on-a-zero-density-set-of-integral-weights.md)。
 
 - **R3212（The entire endomorphism algebra over the true anticyclotomic point field and the exact degree needed to transport a marked coefficient slot）**。计算原模商在任一反圆分点域有限扩张上的全有理自同态代数及简单因子。一个标记可达的系数位置数受扩域次数控制。[完整证明](results/R3212-the-entire-endomorphism-algebra-over-the-true-anticyclotomic-point-field-and-the-exact-degree-needed-to-transport-a-marked-coefficient-slot.md)。
