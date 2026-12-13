@@ -435,3 +435,5 @@
 - R940 已证明 [任意有限维位置空间](results/R940-finite-spatial-span-permits-only-finitely-many-marked-isometries-of-any-closed-surface.md) 任意闭面固定g在任意有限维空间仅有限个保标刚体类，含复规范解。真弯必无限秩；留加密新场。
 
 - R940 已证明 [有限维二型上界](results/R940-curvature-coefficients-stay-bounded-in-every-fixed-finite-dimensional-space-on-a-closed-surface.md) 闭面固定g有限维C¹二型空间整族有界；球面二型多项式恒定。续有界圆锥。
+
+- [真实三口非正曲率三叉，R=.65 与内球初径<6.03172，三帽同截转角过量](results/R940-a-thick-three-mouth-saddle-junction-has-eight-pi-of-negative-curvature-and-a-planar-section-tests-all-three-rigid-caps.md)。凹倒圆、平顶近圆横截与三条喇叭在同一嵌入三孔件上实现−8π，初径<5.70115，整域两号普通球及异号球心均过。共面臂的三扇截弧总转−4π，三个刚接帽若各绕自己的口面反射，两个所谓Jordan截总转的平均不可能达到该值。下一项须改三口位形或加入真变形接件。

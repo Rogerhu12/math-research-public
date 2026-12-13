@@ -40,6 +40,8 @@
 
 [反刚载体与正刚帽的平口奇偶定律，任意斜口的双帽鞍环无解](results/R940-the-parity-of-planar-mouths-rules-out-any-two-rigid-caps-around-an-improperly-moving-exact-neck.md)。将整末形扣除反刚动后，逐帽与其口面镜像的模2绕数钉住载体两侧。球上真正变动的单反刚载体至少有三个向内口、负曲率积分至少8π，每顶内口帽独自覆盖载体在其口面的整投影。双刚盘的唯一可能是全环真平且端物逐标刚合；倾口、异形纬与非凸盖均不豁免。
 
+[真实三口非正曲率三叉，R=.65 与内球初径<6.03172，三帽同截转角过量](results/R940-a-thick-three-mouth-saddle-junction-has-eight-pi-of-negative-curvature-and-a-planar-section-tests-all-three-rigid-caps.md)。凹倒圆、平顶近圆横截与三条喇叭在同一嵌入三孔件上实现−8π，初径<5.70115，整域两号普通球及异号球心均过。共面臂的三扇截弧总转−4π，三个刚接帽若各绕自己的口面反射，两个所谓Jordan截总转的平均不可能达到该值。下一项须改三口位形或加入真变形接件。
+
 [整闭厚球全时精确保全部材料子午线元和分半真弦](results/R940-one-closed-thick-sphere-preserves-every-meridian-line-element-during-both-large-motions.md)。两刚盖反向转，实体初径<9.85、全管>1、同期材差>3.11、去标>1.49；147456有向盒过整时两主率。此物各真缝和纵线已全部接回，周向还须另改：现材标共同误差≥5/6，即使任意重配自由环仍≥25/47。
 
 [真初闭度量过全部两片硬材弦门](results/R940-a-true-initial-closed-metric-passes-all-hard-pair-distance-tests-with-over-eighty-percent-of-the-Airy-sphere.md)。下盘2.21从平面弱弯，上盘保留原Airy面积>80%，南椭圆β=.37。显式两圆弧补环的初子午路>5.5765，而任相两口极弦<5.419；公靶可直接取真初闭面，整硬域每对过弦下界和短路上界。初径<9.99、管>1、材差>3.01，同刻像差正。另β=.47版保面积>83%，但该版初返路<4.87、末弦>5.36，已排9%误差。[真实底盘的首出圈绕行](results/R940-a-first-exit-angle-excludes-even-2700-ppm-on-the-realized-eighty-percent-Airy-initial-annulus.md)另排β=.37版及一切邻近初度量的0.27%误差；两实盘再用须改初返路或末足。

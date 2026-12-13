@@ -344,3 +344,5 @@
 - 2026-12-13 16:33:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任意有限维位置空间](results/R940-finite-spatial-span-permits-only-finitely-many-marked-isometries-of-any-closed-surface.md) 任意闭面固定g在任意有限维空间仅有限个保标刚体类，含复规范解。真弯必无限秩；留加密新场。
 
 - 2026-12-13 16:35:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 [有限维二型上界](results/R940-curvature-coefficients-stay-bounded-in-every-fixed-finite-dimensional-space-on-a-closed-surface.md) 闭面固定g有限维C¹二型空间整族有界；球面二型多项式恒定。续有界圆锥。
+
+- 2026-12-13 UTC · Global route. Built the three-mouth thick saddle carrier, bounded both normal-ball signs and its initial center hull, and ruled out its coplanar-arm rigid caps by the actual common section. [Proof](results/R940-a-thick-three-mouth-saddle-junction-has-eight-pi-of-negative-curvature-and-a-planar-section-tests-all-three-rigid-caps.md).
