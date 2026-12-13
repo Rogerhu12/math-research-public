@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 40a5b35439ed2892c00d300936e4cd31324108cf
+Latest README comparison: 6ab19ef54fc78469d1b45aeedc97dd7d7ae3055a
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/e5fe157ee4ab0d39cd6bbcbbc3712e00c24f1e88/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -61,3 +61,5 @@ Latest README comparison: 40a5b35439ed2892c00d300936e4cd31324108cf
 [R3262](results/R3262-common-force-and-normal-curvature.md) 近峰双接触只需每号一线且横截。共同力只能在两法曲率同号非零区的内点闭包或同时为零处；该余集可用不同投影逐块排除。
 
 [R3197](results/R3197-a-left-witness-for-the-late-window.md) 5/8 左侧独立给出旧运动真峰 B>24.16、R2698>22.76 ppb。允许改动 2/3，保二十二姿并在整程与 R3193 全弧同时三降，首末同步加密。
+
+[R3266](results/R3266-asymptotic-coordinates-with-rough-marks.md) 以渐近坐标和两标量测度的弱导数排除负曲率光滑片上的共同力。双接触无内点、正交、附近每号至多一线，二阶模 o(√h)，不求方向导数。
