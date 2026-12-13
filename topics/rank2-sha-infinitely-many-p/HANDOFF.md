@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2882：The ramified prime ideals split off and give the sharp depth of the original genus-character lifts
-
-在逆标记上加入独立的整类，令分歧素理想上的属特征值组成单位三角矩阵。每层的真素理想给未分歧提升的精确上界，并由中心截断达到；满因子情形第 $m+j$ 层恰多 $j$ 位。[完整证明](results/R2882-the-ramified-prime-ideals-split-off-and-give-the-sharp-depth-of-the-original-genus-character-lifts.md)。
-
 ### R2883：Two bounded rational Euler products with disjoint exterior denominator sets and the exact native prefix gcd at every depth
 
 两个系数有界的有理 Euler 乘积有互不相交的外分母素集，且可令各自对数权和任意小。前缀因子分母的最大公因数在全部截止处精确读强素数的原普通一导估值；超任意固定幂增长即对应无穷多处非零。[完整证明](results/R2883-two-bounded-rational-euler-products-with-disjoint-exterior-denominator-sets-and-the-exact-native-prefix-gcd-at-every-depth.md)。
+
+### R2884：Complete regular original-point modules from exact split Hecke differences with prescribed nonzero CM trace ends
+
+固定深盖中任取预定多独立 CM 点差作旧行，原角扩张上的真实点迹恰为 $(a_q(A)-2)D_i$。在正则分裂角上给模研究素数的完整自由正则子模，两 CM 槽同保，亦可与原有理点共同独立。[完整证明](results/R2884-complete-regular-original-point-modules-from-exact-split-hecke-differences-with-prescribed-nonzero-cm-trace-ends.md)。
