@@ -38,10 +38,10 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 
 ## 新增数学结论
 
-### R3257：A weight-four eigenvalue for the exact Frobenius trace and recovery of the entire ordinary angular obstruction from arbitrarily sparse Cartier extractions
-
-真实周期微分在二次 Frobenius 迹下为精确特征向量，故所有 $n$ 上 $a_{p^2n}\equiv c a_n\bmod p^{1+v_p(n)}$。归一 Cartier 抽取一致收敛到非零特征微分。任意稀疏的整次抽取或极限本身，经反向真迹在深度 $h$ 读出 $\min(h,t_p)$，不需要局部周期。[完整证明](results/R3257-a-weight-four-eigenvalue-for-the-exact-frobenius-trace-and-recovery-of-the-entire-ordinary-angular-obstruction-from-arbitrarily-sparse-cartier-extractions.md)。
-
 ### R3258：Every even principal Pfaffian in the true-point table from central values at one native level, and isometric realization of the original finite Sha factors
 
 同一层各符号截群恰为真点交替矩阵对应主子矩阵的核。偶数阶子矩阵的 Pfaffian 截断赋值由真中心值读取，可由真新形式等距实现原有限商的任意正交双曲直和。[完整证明](results/R3258-every-even-principal-pfaffian-in-the-true-point-table-from-central-values-at-one-native-level-and-isometric-realization-of-the-original-finite-sha-factors.md)。
+
+### R3259：Single global points with no growing external denominator for the two ordinary division logarithm lattices
+
+两套普通除点对数格均由单个全局代数点及与深度无关的代数微分实现，不发生增长的外部分母。[完整证明](results/R3259-single-global-points-with-no-growing-external-denominator-for-the-two-ordinary-division-logarithm-lattices.md)。
