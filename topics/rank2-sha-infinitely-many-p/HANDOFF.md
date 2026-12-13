@@ -38,10 +38,6 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 
 ## 新增数学结论
 
-### R3222：Every original Selmer line becomes a primitive global point on all deep wild layers and adds at most one dimension to the entire capitulation kernel
-
-一个固定驯 $C_p^2$ 扩张的不同方向可将指定的一组原 Selmer 基向量在所有深层实现为真原始点。每条循环轴上全 Weil–Châtelet 群新增主化核至多一维，标记真点为最高一步范数。[完整证明](results/R3222-every-original-selmer-line-becomes-a-primitive-global-point-on-all-deep-wild-layers-and-adds-at-most-one-dimension-to-the-entire-capitulation-kernel.md)。
-
 ### R3223：A strict three-quarter exponent for the simultaneous archimedean coefficients of an integral unit-augmentation presentation
 
 以实际本原商的联合高度控制 Fourier 逆变换后的同时取整，原整表示的所有嵌入系数同时为 $O(p^{3b/4}(1+b\log p))$。[完整证明](results/R3223-a-strict-three-quarter-exponent-for-the-simultaneous-archimedean-coefficients-of-an-integral-unit-augmentation-presentation.md)。
@@ -49,3 +45,7 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 ### R3224：Six actual supersingular returns on the fixed quaternionic curve give a nonzero original angular digit at every depth
 
 在指定惰辅助素数列和固定标记下，原四元数曲线的超奇异中心有恰六条给定次数的循环返回，算出它们对每层标架的真角作用。[完整证明](results/R3224-six-actual-supersingular-returns-on-the-fixed-quaternionic-curve-give-a-nonzero-original-angular-digit-at-every-depth.md)。
+
+### R3225：The wild inertia and absolute discriminant of small radicals of the native ordinary moments
+
+取阶乘权的真有理矩根式，根高至多 $m^{-1/2+o(1)}$，仿射群全满。绝对域判别式在次数各素因子的超额精确给出相对野惯性阶。归一超额为 $O(j^{-3})$，其 $j$ 次方根极限恰为 $d_p<4$ 各处 $p^{-d_p/(p-1)}$ 的上确界。[完整证明](results/R3225-the-wild-inertia-and-absolute-discriminant-of-small-radicals-of-the-native-ordinary-moments.md)。

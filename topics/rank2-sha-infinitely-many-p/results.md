@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3225（The wild inertia and absolute discriminant of small radicals of the native ordinary moments）**。取阶乘权的真有理矩根式，根高至多 $m^{-1/2+o(1)}$，仿射群全满。绝对域判别式在次数各素因子的超额精确给出相对野惯性阶。归一超额为 $O(j^{-3})$，其 $j$ 次方根极限恰为 $d_p<4$ 各处 $p^{-d_p/(p-1)}$ 的上确界。[完整证明](results/R3225-the-wild-inertia-and-absolute-discriminant-of-small-radicals-of-the-native-ordinary-moments.md)。
+
 - **R3224（Six actual supersingular returns on the fixed quaternionic curve give a nonzero original angular digit at every depth）**。在指定惰辅助素数列和固定标记下，原四元数曲线的超奇异中心有恰六条给定次数的循环返回，算出它们对每层标架的真角作用。[完整证明](results/R3224-six-actual-supersingular-returns-on-the-fixed-quaternionic-curve-give-a-nonzero-original-angular-digit-at-every-depth.md)。
 
 - **R3223（A strict three-quarter exponent for the simultaneous archimedean coefficients of an integral unit-augmentation presentation）**。以实际本原商的联合高度控制 Fourier 逆变换后的同时取整，原整表示的所有嵌入系数同时为 $O(p^{3b/4}(1+b\log p))$。[完整证明](results/R3223-a-strict-three-quarter-exponent-for-the-simultaneous-archimedean-coefficients-of-an-integral-unit-augmentation-presentation.md)。
