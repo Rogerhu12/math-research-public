@@ -36,10 +36,6 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 
 ## 新增数学结论
 
-### R3197：Simultaneous differential independence of all Cartier iterates at all split primes, before and after either Euler deletion
-
-所有普通研究素、所有深度与抽取次数、无校正及两个标位的 Euler 校正同时微分代数独立。证明把多项式参数上的椭圆点放到独立乘积，仅在选定方向的常值挠除子取主部，覆盖抽取指数重合的情形。[完整证明](results/R3197-simultaneous-differential-independence-of-all-cartier-iterates-at-all-split-primes-before-and-after-either-euler-deletion.md)。
-
 ### R3198：Many short ordinary reduction primes detecting every small marked point and reversing the usual local condition in a bounded wild layer
 
 每个大尺度上有 $\gg X^\theta/\log X$ 个研究素数，各有多项式多个小普通约化素数，反圆分 Frobenius 深度相同且有界。它们同时检测原两点的小系数盒；底层放松无增，高层全部上方处的放松增量精确算出。[完整证明](results/R3198-many-short-ordinary-reduction-primes-detecting-every-small-marked-point-and-reversing-the-usual-local-condition-in-a-bounded-wild-layer.md)。
@@ -51,3 +47,7 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 ### R3200：Short global diamond lifts realize the exact ordinary primary index as the content of one point logarithm in the undifferenced reference lattice
 
 短菱形算子在原环类域给实际非挠点组。于未差分的参考对数格，其标记对数截至 $2b$ 的含量恰 $b+\min(b,t_p)$。[完整证明](results/R3200-short-global-diamond-lifts-realize-the-exact-ordinary-primary-index-as-the-content-of-one-point-logarithm-in-the-undifferenced-reference-lattice.md)。
+
+### R3201：A single rational diagonal inverse of optimal Gevrey order one half with exactly the original jet denominators
+
+在分裂和惯性处分别按剩余域大小作整值多项式插值，得到一个有理对角乘子。作用于原 $G$ 后每阶 Néron 截断的旧素外分母恰等于原喷射类的阶 $L_H$。复 Gevrey 阶降至 $1/2$，并用双边 Hankel 整除及复极点证明单一平滑下的匹配下界。[完整证明](results/R3201-a-single-rational-diagonal-inverse-of-optimal-gevrey-order-one-half-with-exactly-the-original-jet-denominators.md)。
