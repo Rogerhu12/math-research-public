@@ -31,6 +31,8 @@
 
 ## C exact jet extension
 
+[真手性抛物边也排除双正径帽](results/R940-no-positive-radial-disk-can-fill-both-true-chiral-parabolic-ports-with-the-required-reach.md)。B 的整个解析开类（自由腰角与负曲率剖面），全域管门下两帽不能同为正径。H≤1.43 另得共轭绕数−2，对近轴顶的真角弯曲，非径正盘亦排。 续变负区与非轴对称边界。
+
 [任意两正帽同 g 排除](results/R940-the-constant-negative-waist-cannot-carry-any-two-positive-isometric-caps-at-the-required-thickness.md)。保常负腰极限一阶边迹时，任意非径正帽、时间仅 C² 连续也不行。共轭 ψ 最高点有 f′ 号恰为 T−ω₃，反射和真波前压尽所有顶位、顶速，整刚弧退化亦出负绕。 接着研究边迹须跨越的角转量及容许新负区的闭补。
 
 [正盘共轭量的双负绕与两端径帽排除](results/R940-a-conjugate-pair-with-a-negative-double-winding-rules-out-even-nonradial-positive-fillings-near-the-two-pole-motion.md)。整腰边绕数−2，均面差商排除保现有上极位置附近的一切正帽共同 g，含非径及仅 C² 连续时间。两端同径延拓自动镜对称、极高均须>1.75，与管比冲突。 续任意正帽垂直法点及整宽变腰。
