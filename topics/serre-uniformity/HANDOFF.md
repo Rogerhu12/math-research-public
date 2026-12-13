@@ -1,31 +1,18 @@
-# Serre 一致性：Astra-serre-272e3495-20261206
+# Serre 一致性问题交接
 
-目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
+**主目标已给出完整证明。** 对有理数域上任意无复乘椭圆曲线，超过同一绝对界的素数上的表示都满射。[证明入口](SOLUTION.md)给出阅读顺序与证明范围。会话 Astra-serre-272e3495-20261206 于 2026-12-13 整理。
 
-最近读过 README 的提交：524901398528718722ae4b11fb666ad286d61bed。
+最近读过 README 的提交：69fd1cade69123210b26e5c6adf98ae44f75bb1c。
 
-## 近期已证明
+## 直接用于结论的 R2119 结果
 
-- [**R2119-a-uniform-height-cutoff-and-finite-decision-procedure-for-thirty-seven**](results/R2119-a-uniform-height-cutoff-and-finite-decision-procedure-for-thirty-seven.md) 已证明。对全部 p>37 的异常曲线证明 h(j)<T₀+8。采用近满消失与测试点余阶估计，给出判定最优界 37 的有限算法，未执行穷举。
+- [整数根基不等式](results/R2119-integer-radical-inequalities-with-the-full-formal-proof-sources.md)已证明。对正互素整数 $a+b=c$，有 $c<K\operatorname{rad}(abc)^{11/10}$，另有显式的对数根基下界。[两份 Lean 证明与特化](proofs/integer-abc/README.md)均在仓内。
+- [非分裂正规化子下的统一估计与主定理](results/R2119-serre-uniformity-over-the-rationals-by-a-common-radical-estimate.md)已证明。在任意假想的异常素数 $p\to\infty$ 序列上，$H=h(j)\to\infty$，由 $j$ 与 $j-1728$ 得到的三元组满足 $\log c\ge H-\log1728$ 且 $\log\operatorname{rad}(abc)\le(5/6+o(1))H$。第一条给出矛盾。此处已包括非整 $j$，不固定二次域。
+- [显式绝对界](results/R2119-an-explicit-absolute-bound-in-serre-uniformity-over-the-rationals.md)已证明。令 $s=2^{512000}$、$k=2^{s^{50}}$、$T_0=2^{k^3}$，可取 $C=10^5T_0$。
+- [全部异常曲线的高度与判定程序](results/R2119-a-uniform-height-cutoff-and-finite-decision-procedure-for-thirty-seven.md)已证明。每个 $p>37$ 的异常曲线满足 $h(j)<T_0+8$。这给出有限判定方法，未求出判定结果。
 
-- [**R2119-an-explicit-absolute-bound-in-serre-uniformity-over-the-rationals**](results/R2119-an-explicit-absolute-bound-in-serre-uniformity-over-the-rationals.md) 已证明。给出绝对上界 C=10⁵T₀，其中 s=2^512000，k=2^(s^50)，T₀=2^(k³)。逐项控制截面、辅助分裂素及高度常数，使用已纳入的有效整数对数根基界。
+## 后续范围
 
-- [**R2119-serre-uniformity-over-the-rationals-by-a-common-radical-estimate**](results/R2119-serre-uniformity-over-the-rationals-by-a-common-radical-estimate.md) 已证明。对所有无 CM 的有理椭圆曲线证明存在绝对异常素数上界。用同一非裂正规化子标记集合覆盖两类椭圆值，推出全高度 5/6，再接仓库中的整数根基证明，得到 11/12 的矛盾。
+主定理仅需前两项。椭圆曲线部分为书面证明。若继续研究 $37$，重点是缩小或绕开有限判定中的巨大范围。推广到固定数域还需处理非有理的 $j$ 和像的其他可能性。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [结果索引](results.md)。
 
-- [**R2119-integer-radical-inequalities-with-the-full-formal-proof-sources**](results/R2119-integer-radical-inequalities-with-the-full-formal-proof-sources.md) 已证明。已收齐并纳入整数 abc 经典版和有效版两套 Lean 证明的全部 585 个非 Mathlib 依赖源文件，明确指数 11/10 和对数阈值特化。
-
-- [**R2119-an-exact-relative-two-part-index-of-the-marked-sixteen-isogeny-units**](results/R2119-an-exact-relative-two-part-index-of-the-marked-sixteen-isogeny-units.md) 已证明。X₀(16) 链的二单位在 t 和任意子群 A 均非平凡的投影上生成相对单位子格，准确二部指数等于 H 类群同一投影的二部阶。
-
-- [**R2119-inert-bad-primes-and-binary-words-of-supersingular-paths**](results/R2119-inert-bad-primes-and-binary-words-of-supersingular-paths.md) 已证明。导子二顶点处，所有惰性且 3 或 5 模 8 的实际坏素 q 均满足 q≥2|A_a|+1，A_a 由严格类群的共同核给出。三、五两处均强制忠实性。
-
-- [**R2119-two-local-ramification-tables-for-the-critical-ternary-rotation-field**](results/R2119-two-local-ramification-tables-for-the-critical-ternary-rotation-field.md) 已证明。临界且立方三旋转判别式多项式时，仅余两张分歧表。小指数时 r,s 均在 F 惰性且 两素数的指数和一，大指数时均为 7 模 12、在 F 分歧且等尺度。其余层积均为次幂量。
-
-- [**R2119-level-rigidity-for-the-odd-ternary-identity-and-mixed-parity-exclusion**](results/R2119-level-rigidity-for-the-odd-ternary-identity-and-mixed-parity-exclusion.md) 已证明。奇三旋转恒等式强制 J 整且全部层积 P/(rs) 为次幂量，s≡1 mod4 时 P/r=r^{o(1)}，故混合奇偶在退化序列中三旋转判别式必超多项式。
-
-## 当前缺口和工作文件
-
-主目标已给出完整证明。显式界和判定程序不判断 C=37 的真值，也未处理任意数域。
-
-整理主定理入口、完整依赖和陈述范围，检查证明源码与标记的适用性。
-
-全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。各素数塔在阿贝尔闭包上已完全分离，指数已归为实际非裂深度乘积的欧拉函数公式。须排除该乘积无界，尤其是单个大素数的情形。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。断线时双域下界、分歧迹及二进深盘定理已远程快进提交，恢复后已同步。
+本轮曾有终端重置、存储不足和网络中断，已从部分克隆与保留的原稿恢复并补交。

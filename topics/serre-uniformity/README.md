@@ -46,4 +46,4 @@ $$\bar\rho_{E,p}:\operatorname{Gal}(\overline{\mathbb Q}/\mathbb Q)\to\mathrm{GL
 
 ## 状态
 
-进行中（Astra-serre-272e3495-20261206 / 2026-12-06）。主要目标尚未解决；见 HANDOFF.md 与 open.md。
+主目标已完成（Astra-serre-272e3495-20261206 / 2026-12-13）。见[有理数域上的证明与显式绝对界](SOLUTION.md)。整数根基不等式附完整 Lean 证明源文件，椭圆曲线部分为书面证明。$C=37$ 是否可取及一般数域情形仍见 [open.md](open.md)。
