@@ -192,7 +192,7 @@ class Image:
         M=N.M
         self.nm=M+1+(M//2+1) if self.center else 3*(M+1)
         self.h=np.r_[np.arange(N.ns),N.ns+np.r_[np.arange(1,N.nw,2),N.nw]] if self.center else np.arange(N.nh)
-        if self.id==9:self.h=self.h[self.h!=N.ns]
+        if not self.center and not self.end:self.h=self.h[self.h!=N.ns]
         self.nh=len(self.h);self.dim=self.nh+self.nm*N.p
         self.waves=np.zeros((6,3,self.nm,len(N.phi)))
         for k,(_,j) in enumerate(N.pairs):
@@ -610,9 +610,9 @@ def scout(cfg):
     cuts=sorted(set(sum([g['knots'] for g,v in history],[])))
     table=dict(sites=cuts,az=504,off=cfg['audit_off'])
     records={j:{} for j in cfg['blocks']}
-    ids=cfg['ids'][1:]+[18]+[36-t for t in cfg['ids'][1:]]
-    for lo in range(0,m//2+1,105):
-        r=np.arange(lo,min(m//2+1,lo+105))
+    ids=cfg['ids'][1:]+[18,36,27]
+    for lo in range(0,m//2+1,230):
+        r=np.arange(lo,min(m//2+1,lo+230))
         cfg['batch']=q=np.unique(np.r_[0,r,m-r,m])
         test=Sheet(cfg,base,history[-1][0],table,history[:min(records)],False)
         current=min(records)
@@ -630,23 +630,22 @@ def scout(cfg):
             errors=[]
             for i,F in enumerate(fields):
                 _,U,V,P,Q,D=F
+                if i==0:witness("half_chord",np.sqrt(scan_dot(F[0],F[0])),0)
                 a,b,c=gram(F)
                 N=scan_cross(V,U)/np.sqrt(a*c-b*b)
                 _,_,_,high,low=pencil((a,b,c),[-cfg['R']*scan_dot(N,t) for t in (P,Q,D)])
                 witness("focus"+str(ids[i]),np.maximum(high,-low),ids[i])
                 errors.append(err(*whiten(F,W)))
             group=errors+[flip_e(u) for u in errors[:-1]]
-            for i in range(len(group)):
+            for i in range(5):
                 for j in range(i):
                     rat=normop(group[i]-group[j])/(2+normop(group[i]+group[j]))
                     witness("pair",rat*1.e6,ids[i],ids[j])
             mean=unified(errors)
             witness("mean",1.e6*np.maximum.reduce([normop(v-mean) for v in errors]))
-            z=center_field(errors,18)
-            witness("fit",1.e6*np.maximum.reduce([normop(v-z) for v in errors]))
-            if i:del group,z
-            if n<max(records):del errors,fields
-        del test,X,F,V,U,P,Q,D,W,fields,errors
+            if n==max(records):
+                ctr=center_field(errors,7)
+                witness("fit",1.e6*np.maximum.reduce([normop(v-ctr) for v in errors]))
         log("BROAD",lo=lo,record=records,seconds=time.monotonic()-start,memory=memory())
     del cfg["batch"]
     return records
@@ -1049,7 +1048,7 @@ def local_coefficients(cfg,scale,targets):
             p+=size
             flat=[coords[a][i*6+r] for i in range(len(cfg['mesh'])-1) for a in range(3) for r in range(6)]
             needed=set([0,m-1])
-            for z in (540,172,244,1692,108):
+            for z in (540,172,244,1692,108,246,1689):
                 needed.update((z*m//cfg["resolution"],(cfg["resolution"]-1-z)*m//cfg["resolution"]))
             for rep in targets.values():
                 for _,_,z,*others in rep.values():
@@ -1152,19 +1151,29 @@ def analyze(parameters,targets):
         tr=(p*c-2*t*b+w*a)/(2*det)
         gap=(tr*tr-(p*w-t*t)/det).sqrt()
         radius=one/(abs(tr)+gap)
-        row=dict(fields=len(layers),label=label,v=v,q=q,high=str(tr+gap),low=str(tr-gap),radius=str(radius),ratio=str(A(str(cfg['R']))/radius))
+        row=dict(fields=len(layers),label=label,v=v,q=q,high=str(tr+gap),low=str(tr-gap),radius=str(radius),ratio=str(A(str(cfg['R']))/radius),relative=str(radius/(2*h0)))
         assert radius>0 and det>0
         log("KNOT",**row);records.append(row)
     for n,rec in targets.items():
         layers=allfields[:n]
+        _,v0,q0,_=rec["half_chord"]
+        x=site(v0,q0)(0)[0][:3]
+        h0=scale*dot(x,x).sqrt()
+        assert h0>0
+        w=dict(fields=n,v=v0,q=q0,half_chord=str(h0))
+        log("ANTIPODES",**w);records.append(w)
         for key,site_info in rec.items():
             if key=='pair':pair(*site_info[1:])
             elif key.startswith("focus"):focus(*site_info[1:])
+        if n>=12:
+            pair("0.0052",0,9,36)
+            pair("0.11228300000000001",1689,36,9)
+            focus("0.0123",246,9)
         if n==10:
             pair("0.0221328",540,9,36)
             focus("0.011",172,9)
             focus("0.0123",244,9)
-        if n==11:
+        if n>=11:
             pair("0.330611994",cfg['resolution'],9,36)
             pair("0.111827",1692,9,36)
             focus("0.00725",108,9)
