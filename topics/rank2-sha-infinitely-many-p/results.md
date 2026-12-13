@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2823（Independent genuine mixed angular values on every squarefree subset even with zero self readings at arbitrary study primes）**。任意预定的大研究素数序列与精度下，可以让所有真自身标量均零，同时独立指定每个非空既往平方自由子集在新行的混合指标。[完整证明](results/R2823-independent-genuine-mixed-angular-values-on-every-squarefree-subset-even-with-zero-self-readings-at-arbitrary-study-primes.md)。
+
 - **R2822（Almost quadratic intervals of completely split rational primes for the whole usual group on known point fields）**。密度一的研究素数上，圆分层加深后配合固定多二次域和固定点，使已知点域保留整通常群且所有 $\ell\le p^{2-\epsilon}$ 处理想类都可剔除。[完整证明](results/R2822-almost-quadratic-intervals-of-completely-split-rational-primes-for-the-whole-usual-group-on-known-point-fields.md)。
 
 - **R2821（One sign across all study primes and a linear identity of the canonical wild CM measure with the ordinary Brandt measure）**。用第三分裂素数的反圆分塔和两型外素 Rankin 非零，把 R2817 的全部符号统一为一个常数。每个充分大分裂素数自身的典范权一 CM 测度与普通 Brandt 测度也精确相差同一常数。[完整证明](results/R2821-one-sign-across-all-study-primes-and-a-linear-identity-of-the-canonical-wild-cm-measure-with-the-ordinary-brandt-measure.md)。
