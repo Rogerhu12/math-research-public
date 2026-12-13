@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：bd7580ee2f779a8cc7c213232e79bd5a3d8f7a7f。
+最近已读公开根与本题 README 的提交：b426d9ecd318ccda9724a206a235961110c94593。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -24,7 +24,7 @@
 
 [六层靶24个四分姿](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#twenty-four-actual-quarter-positions-on-the-sixth-physical-middle) 六十万脚首隙三姿120.62/175.64/137.14 ppm，余21姿<81.38。单修首隙，续中间56段。
 
-[五姿固定中物十一层](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#new-feet-outside-the-old-test-tables-and-an-eleventh-physical-solve) 扩至256万脚，原十层漏点>1.75741，续改至1.40484–1.49229 ppm。17姿动靶六层漏焦1.000557，须修物。
+[秩r刚类数锋利界](results/R940-sharp-count-of-rigid-classes-at-fixed-position-rank-even-with-the-required-reach.md) 保向≤2^r，容反≤2^(r−1)，任r厚径比.105光滑球可全取等。续不同输入整族的定量分秩。
 
 [六层三镜长与面积全积分](results/R940-integrated-mirror-lengths-force-over-fourteen-ppm-after-the-area-solve.md) 保镜任重标与任g>14.98815 ppm，逐姿任换三镜仍>10.2769。六列逆界38.60，续七层真积分。
 

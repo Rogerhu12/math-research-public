@@ -364,3 +364,13 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-13 02:34:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任移盘同峰双号压力](results/R940-uniform-two-sided-focal-estimates-on-moving-disks-including-singular-centers.md) 给任慢ω↓0，P为总压除t²。半盘有固定鞍比例则两号各≥t²min(ω,(1+P)^(−8−ε))，无须圆心可微。总压每盘≥t²ω。长块上界仍属异峰。
 
 - 2026-12-13 02:26:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 [鞍极偏差尖锐下界](results/R940-a-sharp-quadratic-lower-bound-for-the-mean-gauss-deficit-on-every-small-disk.md) 双饱和峰在每个小r盘必有≥cr⁴面积的球值。任意管面平均K+k²≥cr²，环面内腰示阶尖锐。续查双号压力。
+
+- 2026-12-13 02:45:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 [平行材料层刚性](results/R940-common-material-levels-in-parallel-planes-force-a-rigid-orbit-even-for-a-connected-limit.md) 任闭M、任固定C¹,¹材高，每姿只要各等高分支在一组平行平面内，C¹连通等距族必刚，含竖柱与奇层。固定精化不能使层误同趋零。
+
+- 2026-12-13 02:50:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 [斜交内在钟](results/R940-a-skew-intrinsic-circle-action-with-meridians-in-a-pencil-of-half-planes-is-a-spatial-rotation.md) 若经线留在共轴半平面且方位沿钟严格转，非匀角也只余刚转，含球与环，匀角可C¹,¹。[平行层](results/R940-common-material-levels-in-parallel-planes-force-a-rigid-orbit-even-for-a-connected-limit.md) 保材料环也刚。续非平面经线。
+
+- 2026-12-13 02:53:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 [有限位置角谱即刚转](results/R940-finite-angular-spectra-force-an-intrinsic-circle-action-on-a-closed-carrier-to-be-rigid.md) 含斜钟环面和球，C¹,¹任非平经线。独立排[共轴非匀经面](results/R940-a-skew-intrinsic-circle-action-with-meridians-in-a-pencil-of-half-planes-is-a-spatial-rotation.md)和[平行材层](results/R940-common-material-levels-in-parallel-planes-force-a-rigid-orbit-even-for-a-connected-limit.md)。续无限角有理曲率。
+
+- 2026-12-13 02:57:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 [有限维实位仅有限刚类](results/R940-a-finite-dimensional-position-space-contains-only-finitely-many-rigid-classes-at-one-metric.md) 任闭面、同g、C¹,¹，即使逐姿去刚、换空间基、时无共同模，有厚有幅精化必有效时间秩→∞。固定64段三次最多193场，必须加真时自由度。
+
+- 2026-12-13 03:08:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 [秩r刚类数锋利界](results/R940-sharp-count-of-rigid-classes-at-fixed-position-rank-even-with-the-required-reach.md) 保向≤2^r，容反≤2^(r−1)，任r厚径比.105光滑球可全取等。续不同输入整族的定量分秩。
