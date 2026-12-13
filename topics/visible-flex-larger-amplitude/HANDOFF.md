@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 19e977d4ee837e2f2eccf216bbef7726c22a855e
+Latest README comparison: 96a5710ee3d14034417ad8c3c5e26df261c7b652
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/57543c4586e59faec6a2c41ddd4c1432cedc246e/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -57,3 +57,5 @@ Latest README comparison: 19e977d4ee837e2f2eccf216bbef7726c22a855e
 [R3058](results/R3058-six-samples-and-signed-cost.md) 以六点距离代替积分，R2698 的投影代价逐方向等于有号法高乘二倍法曲率，余项小于 .0001 ppb。
 
 [R3087](results/R3087-implicit-ambient-height.md) R3006、R3010、R3046 加世界坐标的 35 项低频隐式法图保持全时 reach>.330696，二喷度量预测误差小于 .000001 ppb。
+
+[R2645](results/R2645-next-thirteen-position-midpoint.md) 同一初面、同一度量下，.703125 到 .735 的中点整球所有方向误差小于 1/180 ppb。终端断线后已恢复部分克隆。
