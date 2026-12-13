@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[同一真像轨道的近登记换连续 C² 精确登记](results/R940-uniformly-near-isometries-on-a-fixed-physical-movie-can-be-replaced-by-exact-ones-with-their-marked-tracks.md)。全谱误趋零即每项材迹可 C⁰ 逼近，保严格宏标。仅需固定 C² 像，免跨级时间模及初等距群离散。 续真像上的有限弹簧法。
+
 [弱标量能量与总面积转全谱](results/R940-weak-scalar-energy-and-total-area-recover-uniform-metrics-even-from-folded-degree-one-maps.md)。任折叠度一图，非负 Lip 测试只查半迹上余与总面积下亏 δ，同真物重标得全谱 O(δ¹ᐟ³)，材位 L² 同阶，原嵌入保 C⁰。直径 h 材块半迹积分后再取正部总计，代 δ+h²。 续真实离散顶点版。
 
 [双镜自由扭转、角拱及两条独立截面](notes/2026-12-13-2254-search-for-a-compressing-circle-action-on-a-torus-with-two-orthogonal-mirrors.md)。162 世界系数五起点误>.54，仅启发式失败。换变速纵线。
