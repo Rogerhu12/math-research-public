@@ -530,3 +530,5 @@
 - 2026-12-13 13:52:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 [双模互易](results/R940-exact-reciprocity-for-a-resonant-frequency-and-its-double.md) j与2j投影精确比(j²−1)/(4j²−1)，二四比1:5。真共振一阶变分同相满秩、反相仅角移。续实球。
 
 - 2026-12-13 13:55:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 [真混模闭球](results/R940-prescribing-all-resonant-waist-harmonics-at-once-on-genuine-closed-spheres.md) 有限共振各取任意非零首幅，正侧独立调靶。二四共振第四谐波在一阶已独立可选，D<2.01管>.230。续变像。
+
+- 2026-12-13 13:56:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 [双模两光程系数](results/R940-positive-optical-coefficients-of-both-resonances-and-the-two-meridian-gains.md) C₂∈(18.16,18.18)，C₄∈(192.85,192.86)，两截面增益同证。续变像。

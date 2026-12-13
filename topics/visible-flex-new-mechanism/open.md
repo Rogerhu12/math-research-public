@@ -14,7 +14,7 @@
 
 [142段全时全材148 ppm](results/R940-a-complete-142-piece-closed-motion-at-148-ppm-with-marked-change-above-0-3000607.md) 真43线段换首隙重接28三次，另729108160叶过，D₀<2.98768、管≥.298773；末邻几乎处处材>.3000607D₀且像正。续新物和冻结精化。
 
-续调深极盘或非平腰整球的两轴射影和高度差，核查冻结后的整球误差与同一实物的全时法管。 [真混模闭球](results/R940-prescribing-all-resonant-waist-harmonics-at-once-on-genuine-closed-spheres.md) 有限共振各取任意非零首幅，正侧独立调靶。二四共振第四谐波在一阶已独立可选，D<2.01管>.230。续变像。 [双模互易](results/R940-exact-reciprocity-for-a-resonant-frequency-and-its-double.md) j与2j投影精确比(j²−1)/(4j²−1)，二四比1:5。真共振一阶变分同相满秩、反相仅角移。续实球。 [离腰增益与极压](results/R940-a-monotone-quantity-for-the-meridian-gain-and-the-price-at-the-pole.md) 各模(fV)^(j+1)/U^(j−1)在末同正段单增，定极限制高差；无结单调径只需查负环内一点。续二四共振。
+续调深极盘或非平腰整球的两轴射影和高度差，核查冻结后的整球误差与同一实物的全时法管。 [双模两光程系数](results/R940-positive-optical-coefficients-of-both-resonances-and-the-two-meridian-gains.md) C₂∈(18.16,18.18)，C₄∈(192.85,192.86)，两截面增益同证。续变像。 [真混模闭球](results/R940-prescribing-all-resonant-waist-harmonics-at-once-on-genuine-closed-spheres.md) 有限共振各取任意非零首幅，正侧独立调靶。二四共振第四谐波在一阶已独立可选，D<2.01管>.230。续变像。 [双模互易](results/R940-exact-reciprocity-for-a-resonant-frequency-and-its-double.md) j与2j投影精确比(j²−1)/(4j²−1)，二四比1:5。真共振一阶变分同相满秩、反相仅角移。续实球。 [离腰增益与极压](results/R940-a-monotone-quantity-for-the-meridian-gain-and-the-price-at-the-pole.md) 各模(fV)^(j+1)/U^(j−1)在末同正段单增，定极限制高差；无结单调径只需查负环内一点。续二四共振。
 
 ## B global：有向大幅变腰与两帽的全局延拓
 
