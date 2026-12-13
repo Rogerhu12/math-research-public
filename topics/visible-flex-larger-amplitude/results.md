@@ -23,3 +23,5 @@
 - [R3160](results/R3160-guided-height-controls.md) 393 钟引导高度检验。第 19 到 20 钟的两张网加入两点预算后费用约 50 ppb。
 
 - [R3180](results/R3180-free-height-meridian-dual.md) 原球第 19 钟允许任意法高和角函数，整肩 95 次切向多项式仍不能达到所需价格。
+
+- [R3222](results/R3222-intrinsic-flatness-at-an-attached-bend.md) 在解析片内，光滑极限主动线的第一弯点只能在退化临界零曲率点。负曲率有理三角片只需有限阶。

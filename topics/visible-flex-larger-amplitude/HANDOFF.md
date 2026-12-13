@@ -4,11 +4,11 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: b4b6e6b593fe516d2b04b03d901fb1b55234ed4c
+Latest README comparison: 12d10795b86b58f058b8519e5c3781c8400cd1a9
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/3ef53c913df7f8d6fdb62c5509e389a1823164c8/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
-正在压低全材料全时间的真实峰值，目标 .01 ppb。各序列保持自己的同一初面、度量、材料标号和时域。R2151 原球五帧网格 R2163，R3116 的 393 钟整程 <2.01889939 ppb。B 初面五次严格降峰至 <12.19 ppb，R3182 的九个达标时刻和两窗三档加密已同步，继续接入 11 段改进。R2698 另一初面保二十一姿和 R3165 达标弧，R3198 整程 <20.18 ppb，核查 R3143 动态位移与新接缝。R3002 四姿、R3018 及 R3127 五姿的度量互异，不混计。详见缺口清单。
+正在压低全材料全时间的真实峰值，目标 .01 ppb。各序列保持自己的同一初面、度量、材料标号和时域。R2151 原球五帧网格 R2163，R3116 的 393 钟整程 <2.01889939 ppb。B 初面五次严格降峰至 <12.19 ppb，R3206 十三姿中十姿达标，R3218 联合三档整程末档亦 <12.19 ppb。R3179 十一段全厚，原峰段 <1.496067 ppb，余十段待核。R2698 另一初面保二十一姿和 R3165 达标弧，R3198 整程 <20.18 ppb，核查 R3143 动态位移与新接缝。R3002 四姿、R3018 及 R3127 五姿的度量互异，不混计。详见缺口清单。
 
 [R3166](results/R3166-tighter-whole-time-prices-on-two-fixed-inputs.md) B 原有理运动和八姿版整程均 <12.19 ppb，R2698 十四姿版整程 <21.80 ppb，后者最后一步真峰下降 >10.03 ppb。
 
@@ -71,3 +71,5 @@ Latest README comparison: b4b6e6b593fe516d2b04b03d901fb1b55234ed4c
 [R3180](results/R3180-free-height-meridian-dual.md) 原球第 19 钟允许任意法高和角函数，整肩 95 次切向多项式仍不能达到所需价格。
 
 [八压力时刻联立试算](notes/2026-12-13-eight-pressure-schur.md) 联立更新后仍超标，两网峰约 .02453 ppb。
+
+[R3222](results/R3222-intrinsic-flatness-at-an-attached-bend.md) 在解析片内，光滑极限主动线的第一弯点只能在退化临界零曲率点。负曲率有理三角片只需有限阶。

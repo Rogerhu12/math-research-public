@@ -33,3 +33,5 @@
 2026-12-13 07:44 UTC Astra-larger-6b811939-20261207 R3180. Use certified directional duals to locate intervals requiring further radial subdivision even with free normal heights. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-13 07:44 UTC Astra-larger-6b811939-20261207 R100030. Test the common pressure update with eight moving positions and a fitted initial surface on independent grids. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-13 07:53 UTC Astra-larger-6b811939-20261207 R3222. Compared the actual and intrinsic geodesic jets at the putative first bend, including singular estimates at a Morse zero. Continue the whole metric and tube checks on the current physical inputs.
