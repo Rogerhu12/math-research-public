@@ -326,3 +326,5 @@
 - 2026-12-13 16:12:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 [双极率同降](results/R940-decreasing-both-polar-curvatures-with-vanishing-effect-on-the-exterior.md) 真静球极内改变中心K，腰标和极距不动，极外代价趋零；两主率导数皆严格负。续焦点与整径。
 
 - 2026-12-13 16:14:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 [材管同增](results/R940-simultaneous-ascent-of-marked-ratio-and-normalized-reach-at-a-planar-static-sphere.md) 平腰球最远点、正帽活动点有限且最远点非瓶颈足时，腰差、归一腰差和归一管半径均线性增大，不须管余量；负带活动集任意。续放宽活动集。
+
+- 2026-12-13 16:15:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[负带变谱](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 五参调制.16484D、焦.09938D，加密后极端缺.00609，.210D正四次分量分支极端缺.390。续换负带分布和全坐标。

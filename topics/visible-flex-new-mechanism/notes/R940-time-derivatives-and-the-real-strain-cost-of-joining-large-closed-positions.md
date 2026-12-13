@@ -296,3 +296,29 @@ The second solve integrates (1) of the [physical position recurrence](../results
 | 2 | 4 | 0.01595666 | 0.1003704 | 1.8088 | 22.6446 | 1.000599 |
 
 The quadratic coefficient tracks the square of the first with no imposed relation. The peak increase near .016 coincides with active curvature control. These are two finite approximation spaces, each evaluated at doubled resolution for a fixed position. No uniform-in-space bound or approximation at the same nonzero amplitude to arbitrary precision follows.
+
+## Solving for the waist and a free negative profile at the same time
+
+**Numerical evidence.** Use [the simultaneous transport and terminal solver](https://github.com/Rogerhu12/math-research-public/blob/483151dc0347ec78ccd3699a9e349f401d278f7f/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/483151dc0347ec78ccd3699a9e349f401d278f7f/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49132384682, archive 16683927776 SHA-256 b275fa67680908aa2483066de1dc62c125278bccd02051c9bb7eb37f019de556. The script contains the initial coefficients and coordinate solver. On $0\le x\le X=\beta/b-L_r/2$ use
+$$
+       B(x)=-b^2\exp\left(\sum_{j=1}^5 d_j
+                   (1-(-1)^j\cos(j\pi x/X))/2\right).
+$$
+Integrate $f''=Bf$ along with the transport. At $X$ the value of $B$ is $-b^2$. The cubic ramp and the constant positive cap use $b,q,L_r$ varied in the same least squares solve as $\beta$, all five $d_j$, all waist Fourier coefficients and the diameter variable. The objective includes the angular mismatch at the cut, sectional curvature pressure through the largest absolute principal value, the common origin-radius bound, the waist gap and the extra penalties in fun. The three paths put progressively more weight on reducing $|B(0)|$ relative to $b^2$ and use three different pressure schedules. The jointly varied variables have no requirement to satisfy the closing equations exactly.
+
+Fit eight and then twelve normal-angle harmonics. At the last twelve-mode field evaluate also with nineteen harmonics by padding zeros without refitting the waist. The column $F$ is the maximum mismatch of the retained angular equations at the mixed boundary. The last column bounds the observed error of the transported terminal points and frame entries against the common pole frame by taking the maximum coordinate difference. The focal column uses reciprocal sampled peak curvature divided by the sampled enclosing diameter. Here the amplitude is the lower-witness diagnostic of the meridian calculation on the sampled fields. It is not an amplitude certificate for an embedding.
+
+| path | modes | amplitude | focal | $F$ | terminal |
+|---|---|---|---|---|---|
+| 0 | 12 | 0.154583 | 0.0994111 | 2.77475e-7 | 0.00148556 |
+| 0 | 19 | 0.154554 | 0.0993923 | 0.000934827 | 0.00182562 |
+| 1 | 12 | 0.164875 | 0.0995601 | 0.00000305775 | 0.00369048 |
+| 1 | 19 | 0.164840 | 0.0993823 | 0.00345186 | 0.00609471 |
+| 2 | 12 | 0.154339 | 0.0990105 | 0.0000413327 | 0.00145162 |
+| 2 | 19 | 0.154322 | 0.0989993 | 0.00102594 | 0.00187867 |
+
+On path 1 the final twelve-mode waist coefficients start with $-.72631069,-.07375415$. The mid-ramp tuning gives $b=1.78150367$, $q=2.26814565$, $X=.26888455$ and $\log(b^2/|B(0)|)=.43569982$. Its terminal fixed point update is below $6\cdot10^{-9}$, but its full angular trace error is .06671. On path 2 the earlier eight-mode step 3 with positive fourth coefficient .116 reaches about .210 on the amplitude diagnostic with a terminal defect about .390. The positive fourth term is lost on paying for improved closure. These profiles neither close accurately nor retain the full focal margin. They give no upper bound for other negative profiles.
+
+* ray-0.json SHA-256 aa9465af51e41d0614974db48e02124fbb396296e1d9329d3b7837f135825ec9.
+* ray-1.json SHA-256 34955793a86ee94ea80bf4d92a2fd7d32f28ac95a07236d97e45053557c46552.
+* ray-2.json SHA-256 b10c53acd5c7bf210a8315941fe1872ec5f25f8958a10245b1ceaa3b59044a77.
