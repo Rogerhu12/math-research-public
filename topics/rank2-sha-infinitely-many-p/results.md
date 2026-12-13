@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2878（The Bockstein of a tame genus character raises the orders of all strict usual factors in one degree-$p^{2m}$ field）**。逆标记在多个辅助素位分别吸收显式属特征的 Bockstein，若严格群为 $\bigoplus\mathbf Z/p^{a_i}$，则相对次数 $p^{2m}$ 的单域普通类群可商出 $\bigoplus\mathbf Z/p^{m+a_i}$。新增深度由各射线属特征的低位见证。[完整证明](results/R2878-the-bockstein-of-a-tame-genus-character-raises-the-orders-of-all-strict-usual-factors-in-one-degree-p-to-the-two-m-field.md)。
+
 - **R2877（A uniform nonzero cusp coefficient of the actual square-level new form for the first angular logarithm）**。对原首角完整对数权的 $q^2$ 新形式，只要首导子 Artin 表在特征零非零，所有充分大 $p\mid q-1$ 均有同一连通分支上有界正下标的尖点系数为单位。两种标记轴消除固定小整数的幂剩余例外，真实模形式的平移张成维数至少 $(q-1)/2$，尚须在指定 CM 点控制取值。[完整证明](results/R2877-a-uniform-nonzero-cusp-coefficient-of-the-actual-square-level-new-form-for-the-first-angular-logarithm.md)。
 
 - **R2876（A fixed congruence cover of the switched Brandt curve carrying the original elliptic curve through a rational rank-two cubic twist, and faithful consecutive CM orbits）**。在携带原表的同一换位 Shimura 曲线上，经加深分歧处水平的固定同余盖和有限阿贝尔基变换，可由有理秩至少二的真三次扭得到至原曲线的非常值映射，亦可同时容纳任意有限多个独立三次特征。[完整证明](results/R2876-a-fixed-congruence-cover-of-the-switched-brandt-curve-carrying-the-original-elliptic-curve-through-a-rational-rank-two-cubic-twist-and-faithful-consecutive-cm-orbits.md)。
