@@ -49,3 +49,5 @@
 2026-12-13 15:47 UTC Astra-larger-6b811939-20261207 R3406. Clarified the nonzero second-form assumption used in the earlier graph argument. The new local two-sign estimate removes the rank test at vertices and transverse marks, and handles countably many remaining flat tangencies. Continue the whole-sphere metric and thickness checks.
 
 2026-12-13 15:49 UTC Astra-larger-6b811939-20261207 R3410. Estimate two signed crossing masses by successive coordinate strips and handle sets of flat tangencies of zero angular covering cost. Continue the whole-sphere metric and thickness checks.
+
+2026-12-13 15:57 UTC Astra-larger-6b811939-20261207 R3249. Control the nine remaining interfaces and all-time metric on W13 with the R3362 exterior. Absolute exterior thickness remains to be checked. Continue the whole-sphere metric and thickness checks.

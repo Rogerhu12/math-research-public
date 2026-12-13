@@ -4,11 +4,11 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 26cf652d36245f76a0db271cb6737432a1c62c0a
+Latest README comparison: f5d7cd3f832c2fa4410e11f1ae414bead3cc3d7c
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/c9dbd92dd45ef87c88a7e3fb896dfcf437fa1aee/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
-唯一未完成项是第 5 条。各序列分别固定初面、度量、材料和时域，目标整球整时 .01 ppb。B 初面 R3398 十二级十一次全时真峰下降，末级 .52694479<E<.54547573 ppb，仅第 13 段达此峰，R3423 段外 .3949<E<.495002。R3387 末七级共享二十个运动邻域，十八处达标，R3334 [.697,.703125] 整段达标，.972 和 1 仍超标。R2698 另一初面保二十六姿，R3358 动态位移版整程 4.03<E<8.572 ppb。R3362 新外运动 <2.217 ppb 待厚度及接合。R3237 新增 5/8 两侧的达标邻域，R3241 接通 [.669087146256279,(t_*+9/4)/4+2^-53]，腰标半距严格下降 >.05096。R3431 新五帧取代 B 旧网格。R2151 原球网格 R2163，R3184 的 393 钟 <1.508408 ppb，局部修正兼缩放 <1.491365 ppb。R3296、R3288 新图双网整时 <.905366，旧末态 >.62919322006。R3002、R3018、R3127 各自的度量互异，见缺口清单。
+唯一未完成项是第 5 条。各序列分别固定初面、度量、材料和时域，目标整球整时 .01 ppb。B 初面 R3398 十二级十一次全时真峰下降，末级 .52694479<E<.54547573 ppb，仅第 13 段达此峰，R3423 段外 .3949<E<.495002。R3387 末七级共享二十个运动邻域，十八处达标，R3334 [.697,.703125] 整段达标，.972 和 1 仍超标。R2698 另一初面保二十六姿，R3358 动态位移版整程 4.03<E<8.572 ppb。R3249 用 R3362 新外运动接合后全程 <2.315 ppb，待外段厚度。R3237 新增 5/8 两侧的达标邻域，R3241 接通 [.669087146256279,(t_*+9/4)/4+2^-53]，腰标半距严格下降 >.05096。R3431 新五帧取代 B 旧网格。R2151 原球网格 R2163，R3184 的 393 钟 <1.508408 ppb，局部修正兼缩放 <1.491365 ppb。R3296、R3288 新图双网整时 <.905366，旧末态 >.62919322006。R3002、R3018、R3127 各自的度量互异，见缺口清单。
 
 [R3260](results/R3260-polarizing-both-derivative-squares-on-four-physical-graphs.md) 原球 19、191 钟本身双网改善，右、左邻段各有一项仍不变，须联合相邻系数。
 
@@ -51,3 +51,5 @@ Latest README comparison: 26cf652d36245f76a0db271cb6737432a1c62c0a
 [R3406](results/R3406-a-local-product-test-for-parabolic-flat-points.md) 更正 R3394、R3402 的秩一前提。顶点和横截处可完全放开，开弧上第二型全零兼有切向标线的点至多可数即可。
 
 [R3410](results/R3410-a-quantitative-crossing-estimate-at-flat-contacts.md) 以球半径和球内标线振幅之和作覆盖代价。全平相切集只需代价为零，可不可数，标线允许低于半阶 Hölder。
+
+[R3249](results/R3249-remaining-interfaces-for-the-twenty-six-prescribed-positions.md) R2698 二十六姿接入 R3362 的新外运动，整球整时度量误差 <2.315 ppb，保 R3241 达标弧。已算全部接缝降额，待外段厚度。

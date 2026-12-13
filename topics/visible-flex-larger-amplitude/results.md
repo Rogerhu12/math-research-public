@@ -31,3 +31,5 @@
 - [R3406](results/R3406-a-local-product-test-for-parabolic-flat-points.md) 更正 R3394、R3402 的秩一前提。顶点和横截处可完全放开，开弧上第二型全零兼有切向标线的点至多可数即可。
 
 - [R3410](results/R3410-a-quantitative-crossing-estimate-at-flat-contacts.md) 以球半径和球内标线振幅之和作覆盖代价。全平相切集只需代价为零，可不可数，标线允许低于半阶 Hölder。
+
+- [R3249](results/R3249-remaining-interfaces-for-the-twenty-six-prescribed-positions.md) R2698 二十六姿接入 R3362 的新外运动，整球整时度量误差 <2.315 ppb，保 R3241 达标弧。已算全部接缝降额，待外段厚度。
