@@ -36,15 +36,15 @@
 
 ## C exact jet extension
 
-当前做固定宽深扭盒的正负行波和中途负曲储备。
+当前做行波扭壳的同g带、三积分和外壁。
+
+[固定宽深正负行波，所有平行体积恒定](results/R940-a-travelling-twist-on-a-fixed-box-preserves-every-parallel-volume-and-keeps-the-twelve-end-marks.md)。$a=1.74,H=2.9,k=1.25,b=1.01$，转率 $−.318\cos(πy/5.8+t)$，全时非凸，两刚帽十二标不改。$D_0<9.94541$，管 $≥1.01$，材 $>3.020$，像 $>.0063$。
 
 [扭盒真负曲三径排一百 ppm，任意重标](results/R940-a-four-point-test-on-the-twisted-face-rules-out-one-hundred-ppm-even-without-fixing-the-marks.md)。初扭面 $r=-.19$ 与中平盒各容 Hausdorff .0002、管 .97，三条长1.18邻距 $>2.04675$ 与凸比较冲突。两积分支 I、II 至 III 另各有短路。
 
 [真横周期 Bour 壁在定轴速或穿零转率时的限制](results/R940-a-transversely-periodic-screw-wall-cannot-change-its-turn-at-fixed-axial-speed-or-through-zero-turn.md)。允许任材料剪位。一条截圈在生成元长度极值站固定高度导数就锁轴速，非零转率全刚，穿零必整段为零。
 
 [两扭帽间正宽整带及并联负带](results/R940-the-two-twisting-caps-are-joined-by-a-whole-strip-of-fixed-metric-with-independently-turning-stations-and-parallel-saddle-bands.md)。两帽含十二标与全长竖带同一真 $g$，独调任意多整平座。整球 $D_0<9.80310$，管 $≥1$，材 $>.3054D_0$，像 $>.004$，余一盘待补。
-
-[四负弯使纵轴平座真转且轴距不变](results/R940-four-saddle-pulses-turn-a-flat-seat-around-a-longitudinal-axis-without-changing-its-axial-position.md)。每格轴长 $ε$，实际转角 $ωε$，$|ω|≤.20$，$K=-64d^6/H$，全宽 $2c_0ε$，曲率 $<.80$，管 $≥1$。六个归一末端方程无余。
 
 ## D cap　Bour 环面的共同度量
 
