@@ -4,13 +4,13 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 2e1492434fb4f98a81bef7469c3702ee4f4cd1be
+Latest README comparison: 4301792a7792cd006949213246f21d90ba651e4b
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/4a39b88ba6fbb37a307a4a80499e4afbc0344ae3/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
 唯一未完成项是第 5 条。各序列分别固定初面、度量、材料和时域，目标整球整时 .01 ppb。B 初面 R3231、R3279 十级九次真峰下降，R3338 全时厚度齐，末档 .625<E<.796 ppb。R3342 末五级共同十七个运动邻域中十五达标，R3334 [.697,.703125] 整段达标，.972、1 仍超标。R2698 另一初面保二十四姿，R3217 中央达标闭弧覆盖 [.675907,.731015625]，R3185 另有一弧达标，R3218 整程 <20.18 ppb。R2151 原球网格 R2163，R3116 的 393 钟 <2.01889939 ppb。R3002、R3018、R3127 各自的度量互异，见缺口清单。
 
-终端恢复部分对象，重连时按当前主分支接续。
+终端重连期间按远端改动接续，数值验证仍在公开 Actions 运行。
 
 [R3244](results/R3244-independent-signed-positions-heights-and-labels.md) 原球早段三十位置、十四法高、十四标号可分组按独立符号组合，保全程厚度，度量检验降至分段 31 或 19 次。
 
@@ -29,3 +29,5 @@ Latest README comparison: 2e1492434fb4f98a81bef7469c3702ee4f4cd1be
 [R3204](results/R3204-simultaneous-activation-over-the-393-clock.md) 原球 393 钟同时解九十一处，半步两空间网的全钟控制价 <1.038971 ppb。尚需整面和光滑映射检验。
 
 [R3217](results/R3217-three-physical-stencils-for-a-longer-accurate-arc.md) R2698 用三段直接位置插值使达标弧覆盖 [.675907,.731015625]，腰标半距严格下降 >.03639。保二十四姿及全程厚度。
+
+[R3346](results/R3346-preserve-the-late-decrease-with-both-accurate-ends.md) R3199 整弧两端换为 5/8、2/3 达标姿态，保真峰严格下降及末价 (.52694479,.54547573) ppb，右过渡 <.501。

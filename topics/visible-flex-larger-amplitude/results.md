@@ -59,3 +59,5 @@
 - [R3204](results/R3204-simultaneous-activation-over-the-393-clock.md) 原球 393 钟同时解九十一处，半步两空间网的全钟控制价 <1.038971 ppb。尚需整面和光滑映射检验。
 
 - [R3217](results/R3217-three-physical-stencils-for-a-longer-accurate-arc.md) R2698 用三段直接位置插值使达标弧覆盖 [.675907,.731015625]，腰标半距严格下降 >.03639。保二十四姿及全程厚度。
+
+- [R3346](results/R3346-preserve-the-late-decrease-with-both-accurate-ends.md) R3199 整弧两端换为 5/8、2/3 达标姿态，保真峰严格下降及末价 (.52694479,.54547573) ppb，右过渡 <.501。
