@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2962（One primitive quadratic point and a single auxiliary theta field which splits the local restrictions of an entire usual Selmer Heisenberg group）**。指定判别式 $O(p^3)$ 的二次辅助点及其单标记 theta 域给出与未知 Selmer 秩无关的共同基底。整个通常紧 Selmer 标记群的全部平移与中心在其上完整、未分歧且在研究位和坏处全裂。[完整证明](results/R2962-one-primitive-quadratic-point-and-a-single-auxiliary-theta-field-which-splits-the-local-restrictions-of-an-entire-usual-selmer-heisenberg-group.md)。
+
 - **R2961（A non-dihedral torsion companion with prescribed inert coefficients and the original half-length in one fixed mixed kernel）**。非二面体扭伴随形式的全部素系数由固定 $S_3$ 域单位和理想生成元的留数给出。任意有限组惰性系数可以逐项指定。固定 $T_7+1\mp T_{11}$ 的完整核经旧二次投影仍达到原通常半长，所有这些指定互不妨碍。[完整证明](results/R2961-a-non-dihedral-torsion-companion-with-prescribed-inert-coefficients-and-the-original-half-length-in-one-fixed-mixed-kernel.md)。
 
 - **R2960（The true horizontal first moment needs just one norm-prime step and two compact changes of flag）**。用一个范数为辅助素数的对应和两次有限旗标变换，可免去水平真首矩测量中随素数变动的局部化投影。[完整证明](results/R2960-the-true-horizontal-first-moment-needs-just-one-norm-prime-step-and-two-compact-changes-of-flag.md)。
