@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2816：One mixed split Heegner point reads all original primary elementary divisors at any prescribed finite set of primes
-
-同一混合分裂域中一个 Heegner 点的迭代范数零逆，在任意有限组研究素数同时读原通常可除余秩及有限初等因子。[完整证明](results/R2816-one-mixed-split-heegner-point-reads-all-original-primary-elementary-divisors-at-any-prescribed-finite-set-of-primes.md)。
-
 ### R2817：A linear identity in characteristic zero between the bare horizontal Artin theta values and the downward Brandt table
 
 未扭环面上的裸权一 theta 水平值乘 $\bar b_q$ 后，在每个正则 $p$ 角群环中逐系数等于固定常数乘半反转平移的向下 Brandt 表，符号仅依赖 $p$。多导子只需显式加回缺槽 $(q-1)b_q/q$。[完整证明](results/R2817-a-linear-identity-in-characteristic-zero-between-the-bare-horizontal-artin-theta-values-and-the-downward-brandt-table.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2818：One mixed division point and a density-one growing interval of completely split primes in the class-group bound
 
 混合单点域同时覆盖全部指定通常截断群，密度一组研究素数可剔除所有 $\ell\le X(\log\log X)^{1-\epsilon}$ 素理想类。虚单位整代表的根各嵌入绝对值 $\ll\sqrt{\operatorname{rd}}$。[完整证明](results/R2818-one-mixed-division-point-and-a-density-one-growing-interval-of-completely-split-primes-in-the-class-group-bound.md)。
+
+### R2819：Exact addition of weak level-raising depths and the full old congruence module at several singular tame primes
+
+多个奇异驯素数处的真旧同余模精确分解为 Fricke 符号的双份循环块。各符号的弱升层深度相加。[完整证明](results/R2819-exact-addition-of-weak-level-raising-depths-and-the-full-old-congruence-module-at-several-singular-tame-primes.md)。
