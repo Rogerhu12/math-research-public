@@ -326,3 +326,5 @@
 - 2026-12-13 22:32:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 [原物积分转全谱](results/R940-turning-integrated-strain-into-uniform-strain-on-the-identical-physical-movie.md) 光滑全时同管仅需单侧伸长与面积亏积分I，显式重标保初形及全部实像、管，全谱与材移损O(√I)。续自由靶与真实作用量。
 
 - 2026-12-13 22:36:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[实插80站](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 首站旧样92.566换网101.601 ppm；余段控制83.644，首段内样249.105且11段焦超。弃此更新，改联动。
+
+- 2026-12-13 22:37:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 [短靶总面积](results/R940-area-alone-under-pairwise-shortness-and-the-frozen-input-limit.md) 每时只需与初姿同短，最优面积密度max(1,s,J)，总亏L给原物全谱O(√L)。连输入都可变，若严余且L→0则可恢复单靶精化。

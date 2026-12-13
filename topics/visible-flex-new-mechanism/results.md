@@ -387,3 +387,5 @@
 - 已证明 [贯通盘双向内距](results/R940-the-true-initial-distance-passes-both-chord-tests-on-an-entire-connected-disk-from-one-radial-tip-to-the-other.md) q=.63 初真G₀在整盘全时过上下两弦门，材>3.052、像>.487。续扩壁与余盘。
 
 - R940 已证明 [原物积分转全谱](results/R940-turning-integrated-strain-into-uniform-strain-on-the-identical-physical-movie.md) 光滑全时同管仅需单侧伸长与面积亏积分I，显式重标保初形及全部实像、管，全谱与材移损O(√I)。续自由靶与真实作用量。
+
+- R940 已证明 [短靶总面积](results/R940-area-alone-under-pairwise-shortness-and-the-frozen-input-limit.md) 每时只需与初姿同短，最优面积密度max(1,s,J)，总亏L给原物全谱O(√L)。连输入都可变，若严余且L→0则可恢复单靶精化。
