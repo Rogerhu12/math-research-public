@@ -464,3 +464,5 @@
 - R940 已证明 [负曲率整盘独立边弧](results/R940-independent-space-motions-and-Cauchy-data-on-whole-arcs-of-a-deep-negatively-curved-disk.md) 固定g全时到3.65，横投影分离的各弧可独立改两二型量及六维起位，整邻域可各作真刚动。管>1、D₀<9.95、材>3.04像正，任等距返过双宏。续对边。
 
 - R940 已证明 [接近半周独立双边](results/R940-independent-opposite-arcs-over-arbitrarily-close-to-half-the-rim-of-a-single-saddle-disk.md) 同一严格负盘全时两向解，成对同投影弧任配二型和六维整姿，合计占周长>1/2−δ。真闭球两盘同g面积>128.95，管>1、D₀<9.95、材>3.04像正。续余环。
+
+- 已证明 [三球排高标](results/R940-a-fourth-material-point-rules-out-the-raised-sector-data-even-at-55000-ppm.md) 原四盘初距与三末标误差>55000ppm。只升至高.65亦>350ppm，高标1ppm排t=1.26..1.59；保两弧须改侧初距7.656→>8.2476。续换末肩与高标。

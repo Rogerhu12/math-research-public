@@ -374,3 +374,5 @@
 - 2026-12-13 11:42 UTC [深槽平盘的真实补核与第二张精确大盘](results/R940-a-deep-material-core-a-second-exact-disk-and-an-area-test-for-the-hairpin-return.md)。缺盘必有同一材点距整 rim>4.2229，球的补面积>69.3499。相同有管闭母可保两张面积合计>128.72 的精确平盘，只余单环；未改变设计的原管首末总面积已排任材配准的 5.72 ppm。 对应前盘真实物理钟和余环宽度均取原闭母。
 
 - 2026-12-13 11:44:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 [接近半周独立双边](results/R940-independent-opposite-arcs-over-arbitrarily-close-to-half-the-rim-of-a-single-saddle-disk.md) 同一严格负盘全时两向解，成对同投影弧任配二型和六维整姿，合计占周长>1/2−δ。真闭球两盘同g面积>128.95，管>1、D₀<9.95、材>3.04像正。续余环。
+
+- 2026-12-13 11:45:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [三球排高标](results/R940-a-fourth-material-point-rules-out-the-raised-sector-data-even-at-55000-ppm.md) 原四盘初距与三末标误差>55000ppm。只升至高.65亦>350ppm，高标1ppm排t=1.26..1.59；保两弧须改侧初距7.656→>8.2476。续换末肩与高标。
