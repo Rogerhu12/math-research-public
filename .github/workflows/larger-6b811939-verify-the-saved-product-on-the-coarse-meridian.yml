@@ -1,0 +1,215 @@
+name: Close both charts on the saved Cartesian product at knot nineteen
+on:
+  push:
+    branches: [larger-6b811939-physical-1049]
+    paths: [.github/workflows/larger-6b811939-verify-the-saved-product-on-the-coarse-meridian.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  polar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      OPENBLAS_CORETYPE: Haswell
+      OPENBLAS_NUM_THREADS: 2
+      OMP_NUM_THREADS: 2
+    steps:
+      - name: Pull main and read the governing README differences
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff --exit-code "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: new-fit-input
+          run-id: 48899753979
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: actual-secant-movie-3
+          run-id: 48946298906
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/seed
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: canonical-393-physical-position-movie
+          run-id: 48971977412
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/upper
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: native-393-closed-basis
+          run-id: 48976802459
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/compiled
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: spatial-fourth-195-*
+          run-id: 48881638158
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/curv
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: physical393-geometry-*
+          run-id: 48985324151
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/oldgeo
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: early-shoulder-curvature-393
+          run-id: 49095028801
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/early
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: fifteen-interval-dynamic-physical-393
+          run-id: 49076058217
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/band
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: physical-and-implicit-at-early-393
+          run-id: 49098697757
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/project
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: entire-polar-393-transfer
+          run-id: 49068234558
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/collar
+      - uses: actions/download-artifact@v4
+        with:
+          name: local-19-393
+          run-id: 49136707964
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/parent
+      - uses: actions/download-artifact@v4
+        with:
+          name: product-19-393
+          run-id: 49141460955
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/saved
+      - name: Restore the immutable whole-sphere evaluator for physical time stepping
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          cd "$RUNNER_TEMP/data"
+          rev=91818e69d566ef0311d66fa72cbace7b492cd2b4
+          path=.github/workflows/larger-6b811939-osc-'frozen-metric.yml'
+          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$rev"
+          git -C "$RUNNER_TEMP/readout-repo" show "$rev:$path" > native.yml
+          python - <<'RESTORE'
+          import textwrap
+          from pathlib import Path
+          s=Path('native.yml').read_text().split("cat > minimax.py <<'SPHERE'\n",1)[1].split('\n          SPHERE\n',1)[0]
+          Path('minimax.py').write_text(textwrap.dedent(s)+'\n')
+          RESTORE
+          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cp ../compiled/native393.py native393.py
+          python - <<'PRODUCT'
+          from pathlib import Path
+          import hashlib
+          def read(name,want):
+              s=Path('../parent',name).read_text().rstrip()+'\n'
+              assert hashlib.sha256(s.encode()).hexdigest()==want
+              return s
+          def save(name,s):
+              compile(s,name,'exec')
+              Path(name).write_text(s)
+          b=read('bound.py','39729d0794c2f5619a5e9419ea88f0e5d397d54adeb1bd40770fc2802f239cd6')
+          b=b.replace('144','72').replace('288','144').replace('range(145)','range(73)').replace('180','156').replace('181','157')
+          b=b.replace('552','276').replace('TAU=.90','TAU=.80').replace('TARGET=.901','TARGET=.801')
+          b=b.replace('+1.5e-16+add','+6.e-16+add')
+          b=b.replace('    # Angular harmonic sample table',r'''    normal=data['normal'];height=data['height']
+              aux=[];off=0
+              for i in range(4):
+                  n,U=expand(xx,i==2,None);m,V=expand(qq,i==1,i==0)
+                  if i<3:
+                      a=normal[off:off+n*m].reshape(n,m);off+=n*m
+                      ct=1 if i<2 else 3
+                      assert max(abs(a).ravel())<2 and not normal[off:off+ct].any()
+                      off+=ct;scale=arb(1)
+                  else:
+                      a=height.reshape(n,m)
+                      assert max(abs(height))<990 and not a[121:].any()
+                      scale=arb(1)/10**9
+                  aux.append(np.array([[nearest(s*t*ex(a[j,k])*scale) for k,t in V] for j,s in U]))
+              assert off==len(normal)
+              assert not aux[-1][156:].any()
+              controls=np.concatenate([controls,np.array(aux)[None]],axis=1)
+          '''+'    # Angular harmonic sample table')
+          b=b[:b.index('    a=E@W@B.swapaxes')]+r'''    if disk:
+                  assert not W[:,6].any()
+                  W=W[:,:3]
+              a=E@W@B.swapaxes(1,2)
+              b=A@W@D.swapaxes(1,2)
+              if not disk:
+                  z=A@W@B.swapaxes(1,2)
+                  def chain(r):
+                      return r[:,:3]+r[:,3:6]*z[:,6:7]+z[:,3:6]*r[:,6:7]
+                  a,b=chain(a),chain(b)
+                  def upper(t):return abs(t)@abs(W)@abs(B).swapaxes(1,2)
+                  val=upper(A)
+                  def charge(r):
+                      return r[:,:3]+r[:,3:6]*val[:,6:7]+val[:,3:6]*r[:,6:7]
+                  load=max(charge(upper(E)).max(),charge(abs(A)@abs(W)@abs(D).swapaxes(1,2)).max())
+              else:
+                  load=max((abs(E)@abs(W)@abs(B).swapaxes(1,2)).max(),(abs(A)@abs(W)@abs(D).swapaxes(1,2)).max())
+              assert load<.008,load
+          '''+b[b.index('    # Frames ['):]
+          b=b.replace("len(old['x2'])+24==len(x)","len(old['x2'])==len(x)")
+          assert "len(old['x2'])==len(x)" in b
+          for fname,want in [('central-vector.npz','e43d2b80a550a5878a120f66320bae6426880d9a56cafc3683edb325d5649968'),('central-fit.json','c096619de4164db3d65b59c37b852d1735df4e18355028bc4cc80ac733d06f73')]:
+              payload=Path('../saved',fname).read_bytes()
+              assert hashlib.sha256(payload).hexdigest()==want
+              Path(fname).write_bytes(payload)
+          save('bound.py',b)
+          PRODUCT
+          python -u bound.py &
+          child=$!
+          while kill -0 "$child" 2>/dev/null; do
+            for j in $(seq 1 250); do
+              if ! kill -0 "$child" 2>/dev/null; then break; fi
+              sleep 9
+            done
+            if kill -0 "$child" 2>/dev/null; then
+              (
+                cd "$RUNNER_TEMP/readout-repo"
+                until git pull --rebase origin main; do sleep 10; done
+                git diff --exit-code 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6 origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+                echo "READ_HEAD $(git rev-parse origin/main)"
+              )
+            fi
+          done
+          wait "$child"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: verified-product-19-393
+          path: |
+            ${{ runner.temp }}/data/bound.py
+            ${{ runner.temp }}/data/central-*
