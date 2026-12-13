@@ -78,7 +78,7 @@
 
 [环面与翻侧旧记录](notes/2026-12-13-0741-torus-turnovers-and-early-roof-inputs.md)。双射击二阶物及七帽翻侧已在各自障碍内，双槽环余八盘，换单节圆顶须离开定截面。
 
-[两壁长弯到刚帽的待解细目](notes/2026-12-13-2018-from-the-fixed-material-movie-to-the-rigid-end-shell.md)。 [双板间九带](results/R940-an-exact-translation-between-two-plates-joined-to-an-embedded-sphere-with-one-free-disk.md) 固定正宽，余一盘，六姿小球，D初<7.71、管>1，竖移v给两变化≥v/2。续补盘及放大。 [N铰与返桥整列](results/R940-a-uniform-Hessian-bound-for-a-transverse-sequence-of-circular-hinges-and-return-strips.md) l=1.35，铰桥正半宽.002，含两端刚帽与扇形，归一Hess≤.98。续真物同g接入扭壳。
+[两壁长弯到刚帽的待解细目](notes/2026-12-13-2018-from-the-fixed-material-movie-to-the-rigid-end-shell.md)。 [双板间九带](results/R940-an-exact-translation-between-two-plates-joined-to-an-embedded-sphere-with-one-free-disk.md) 固定正宽，余一盘，六姿小球，D初<7.71、管>1，竖移v给两变化≥v/2。续补盘及放大。 [N铰与返桥整列](results/R940-a-uniform-Hessian-bound-for-a-transverse-sequence-of-circular-hinges-and-return-strips.md) l=1.35，铰桥正半宽.002，含两端刚帽与扇形，归一Hess≤.98。续真物同g接入扭壳。 [真横链连十二标](results/R940-a-transverse-chain-of-true-moving-arcs-joins-the-two-rigid-caps-and-all-twelve-marks-on-the-twisted-sphere.md) 六鞍真弧每格跨1.35δ，正宽铰回程与两硬帽全标同g，初径<9.80310，管≥1，材>.3054D，像>.004。余一个开盘。
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 

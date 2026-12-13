@@ -206,3 +206,5 @@
 - 2026-12-13 20:22:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 [真扭盒恒两积分](results/R940-two-moving-sides-give-a-whole-twist-with-both-integrals-fixed.md) 固H,b，改a,k，4096区间证实解析整支，管≥1.01。续同支端标与共同材料面积。
 
 - 2026-12-13 20:24:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 [两积分支十二小刚盘](results/R940-twelve-local-rigid-disks-still-give-both-changes-on-the-equal-integral-twist.md) 随a,k改标记位置，容.0002给D初<9.8，材>.302D且像>.00094。续接负带、整盘面积和光滑化。
+
+- 2026-12-13 20:27:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [真横链连十二标](results/R940-a-transverse-chain-of-true-moving-arcs-joins-the-two-rigid-caps-and-all-twelve-marks-on-the-twisted-sphere.md) 六鞍真弧每格跨1.35δ，正宽铰回程与两硬帽全标同g，初径<9.80310，管≥1，材>.3054D，像>.004。余一个开盘。
