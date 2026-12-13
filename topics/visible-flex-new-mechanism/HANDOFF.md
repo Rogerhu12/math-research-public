@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：7d3935c8719549982649152d7f23cb5052628b0b。
+最近已读公开根与本题 README 的提交：cc8e160a35486ace5b98039bc4c1d9f4bcede8ae。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -22,7 +22,7 @@
 
 [平腰自动转真变像](results/R940-automatic-transfer-to-changing-images-for-one-negative-belt-and-a-planar-waist.md) 单负带平腰光滑旋转度量球保图册、算术隙和非圆正极即可，免核和光程导数测试。光程退化时允许预改静母；全时同g。续大静母。
 
-[十五层五姿](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 在.16041875重见旧峰1.15896，1289666点实改后.946603 ppm。续全材料与加姿。 [固定解析靶真下降](results/R940-strict-physical-descent-on-the-entire-time-interval-at-one-fixed-analytic-metric.md) 解析闭球任正峰<1有同一时空多项式严格降全时峰，保严几何余量，可定低峰姿。步长未控。限流恢复，四计算已补交。 [腰原函数与零面积](results/R940-detecting-zero-area-spectral-levels-from-the-independent-waist-integrals.md) 非零转角原函数在含角与指数的域上全独立，缺一腰的比较靶即排除整片等伸长。续用原142段。
+[十五层五姿](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 在.16041875重见旧峰1.15896，1289666点实改后.946603 ppm。续全材料与加姿。 [固定解析靶真下降](results/R940-strict-physical-descent-on-the-entire-time-interval-at-one-fixed-analytic-metric.md) 解析闭球任正峰<1有同一时空多项式严格降全时峰，保严几何余量，可定低峰姿。步长未控。限流恢复，四计算已补交。 [最优共靶跨时真下降](results/R940-free-common-metric-descent-even-with-networks-of-maximizing-material-arcs.md) 各时任取、无须最优靶连续。峰集落有限图则直线网各符号力分别平衡矛盾。续落到五姿与十七姿。
 
 [任意有限维位置空间](results/R940-finite-spatial-span-permits-only-finitely-many-marked-isometries-of-any-closed-surface.md) 任意闭面固定g在任意有限维空间仅有限个保标刚体类，含复规范解。真弯必无限秩；留加密新场。
 

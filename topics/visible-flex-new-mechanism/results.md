@@ -389,3 +389,5 @@
 - R940 已证明 [零面积峰真下降](results/R940-straight-segments-cannot-hold-a-zero-area-peak-of-the-fixed-metric-error.md) 任亏格C²，双号同点附近活跃并集零面积就有全时下降。直段也可；续全时逐片判据。
 
 - R940 已证明 [腰原函数与零面积](results/R940-detecting-zero-area-spectral-levels-from-the-independent-waist-integrals.md) 非零转角原函数在含角与指数的域上全独立，缺一腰的比较靶即排除整片等伸长。续用原142段。
+
+- R940 已证明 [最优共靶跨时真下降](results/R940-free-common-metric-descent-even-with-networks-of-maximizing-material-arcs.md) 各时任取、无须最优靶连续。峰集落有限图则直线网各符号力分别平衡矛盾。续落到五姿与十七姿。
