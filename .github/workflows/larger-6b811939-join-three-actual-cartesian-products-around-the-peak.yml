@@ -1,0 +1,269 @@
+name: Join three Cartesian products on the old 393 clock with a larger derivative allowance
+on:
+  push:
+    branches: [larger-6b811939-physical-1049]
+    paths: [.github/workflows/larger-6b811939-join-three-actual-cartesian-products-around-the-peak.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  polar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      OPENBLAS_CORETYPE: Haswell
+      OPENBLAS_NUM_THREADS: 2
+      OMP_NUM_THREADS: 2
+    steps:
+      - name: Pull main and read the governing README differences
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff --exit-code "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: new-fit-input
+          run-id: 48899753979
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: actual-secant-movie-3
+          run-id: 48946298906
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/seed
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: canonical-393-physical-position-movie
+          run-id: 48971977412
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/upper
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: native-393-closed-basis
+          run-id: 48976802459
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/compiled
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: spatial-fourth-195-*
+          run-id: 48881638158
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/curv
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: physical393-geometry-*
+          run-id: 48985324151
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/oldgeo
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: early-shoulder-curvature-393
+          run-id: 49095028801
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/early
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: fifteen-interval-dynamic-physical-393
+          run-id: 49076058217
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/band
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: physical-and-implicit-at-early-393
+          run-id: 49098697757
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/project
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: entire-polar-393-transfer
+          run-id: 49068234558
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/collar
+      - uses: actions/download-artifact@v4
+        with:
+          name: product-19-393
+          run-id: 49141460955
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/parent
+      - name: Restore the immutable whole-sphere evaluator for physical time stepping
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          cd "$RUNNER_TEMP/data"
+          rev=91818e69d566ef0311d66fa72cbace7b492cd2b4
+          path=.github/workflows/larger-6b811939-osc-'frozen-metric.yml'
+          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$rev"
+          git -C "$RUNNER_TEMP/readout-repo" show "$rev:$path" > native.yml
+          python - <<'RESTORE'
+          import textwrap
+          from pathlib import Path
+          s=Path('native.yml').read_text().split("cat > minimax.py <<'SPHERE'\n",1)[1].split('\n          SPHERE\n',1)[0]
+          Path('minimax.py').write_text(textwrap.dedent(s)+'\n')
+          RESTORE
+          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          python - <<'THREE'
+          from pathlib import Path
+          import hashlib
+          a=Path('../parent/terminal.py').read_text().rstrip()+'\n'
+          assert hashlib.sha256(a.encode()).hexdigest()=='f33872fbe11925af22f38e853372f2e73f06cff376be9a12f506a3fa3cb1c790'
+          a=a[:a.index('def main():')].replace('L0<7400.','L0<16384.')
+          assert a.count('L0<16384.')==1
+          a+=r'''def train(k):
+              assert coverage(assets()[1]['time'],k)==[-1]
+              v=input_state()[k]
+              mesh=mesh_for(2,3,.427)
+              P=Product(mesh,k);normal=P.normal
+              ntable=vector_bounds(normal)
+              x=np.r_[v,np.zeros(count*P.columns)]
+              cost=lambda v:float(peak(P.price(v)).max())
+              def certificate(v):
+                  word,h=P.split(v)
+                  return cert(word,k,h,ntable)
+              print('PRODUCT_INPUT',len(x),len(mesh.a),cost(x),flush=True)
+              chk=[];trials=[x]
+              for j in range(2):
+                  u,record=step(P,x,j,steps=76)
+                  choices=[]
+                  for a in (1.,.5,.25,.125):
+                      z=x+a*u
+                      b,doc=certificate(z)
+                      z=z if b==1. else b*(1.-2.**-20)*z
+                      val,w=min((cost(x+t*(z-x)),t) for t in (1.,.875,.75,.5,.25,0.))
+                      choices.append((val,w,a,b,x+w*(z-x)))
+                      if b==1.:break
+                  val,w,a,b,x=min(choices,key=lambda z:z[0])
+                  ok,doc=certificate(x);assert ok==1.
+                  print('PRODUCT_TRAIN',j,val,w,a,b,float(abs(P.split(x)[1]).max()),doc[0]['test'],flush=True)
+                  trials.append(x)
+                  chk.append([record,doc,[z[:4] for z in choices]])
+              data=[P.split(v) for v in trials]
+              return normal,data,chk
+          def coframe(mesh,k):
+              E=mesh.I[:,1:3];W=geometry(mesh.I,mesh.I)[0]
+              nodes=.5*(1-np.cos(np.pi*np.arange(7)/6));nodes[[0,-1]]=0.,1.
+              P0,C0=[z[:,1:3] for z in mesh.knot(k)];P1,C1=[z[:,1:3] for z in mesh.knot(k+1)]
+              samples=np.stack([model(F,mesh.x,mesh.q)[:,1:3].copy() for F in stamps(k)])
+              err=float(max(abs(samples[0]-P0).max(),abs(samples[-1]-P1).max()))
+              assert err<2.e-7,err
+              samples[0]=P0;samples[-1]=P1
+              Q=np.linalg.solve(bmatrix(6,nodes),(samples-P0).reshape(7,-1)).reshape(samples.shape)
+              del samples
+              for i in range(7):Q[i]+=P0+(1-i/6)*C0+(i/6)*C1
+              G=multiply(Q,Q,lambda u,v:(u-E)@transpose(v)+E@transpose(v-E))
+              G=arr3(W@((G+transpose(G))*.5)@transpose(W))*PPB
+              T=multiply(W@Q,np.ones(6),lambda t,a:t*a)
+              assert len(T)==12 and len(G)==13
+              return W,Q,G,T
+
+          from itertools import product
+          def costs(mesh,k,A,B):
+              W,Q,G,T=coframe(mesh,k)
+              def sym(X,Y):return arr3(X@transpose(Y)+Y@transpose(X))
+              prices=np.zeros((len(A),len(B)))
+              for i,X in enumerate(A):
+                  H=arr3(X@transpose(X))/PPB
+                  for j,Y in enumerate(B):
+                      K=arr3(Y@transpose(Y))/PPB
+                      L=sym(X,Y)/PPB
+                      for p in range(13):
+                          val=G[p]+(1-p/12)*sym(T[min(11,p)],X)+(p/12)*sym(T[max(p-1,0)],Y)
+                          val+=((12-p)*(11-p)*H+p*(12-p)*L+p*(p-1)*K)/132
+                          prices[i,j]=max(prices[i,j],float(peak(val).max()))
+              print('THREE_EDGE',k,prices.tolist(),flush=True)
+              return prices
+          def main():
+              read_caps(next(Path('../early').rglob('early-shoulder-cap.json')),'0167bb50037cbe56cf2f726a41e7e00a378c42c7a0a9686078bcc2a70ebf33e7',True)
+              old=input_state()
+              x,q=partition(2)
+              fits={}
+              for k in range(20,23):
+                  n,D,c=train(k)
+                  fits[k]=(n,D,c)
+                  f=Path('trials-%d.npz'%k)
+                  np.savez_compressed(f,x=x,q=q,normal=n,word=np.stack([v for v,h in D]),height=np.stack([h for v,h in D]))
+                  print('THREE_FIT',k,digest(f),flush=True)
+                  Mesh.knot.cache_clear();gc.collect()
+              runs=[]
+              for idx in range(2):
+                  mesh=Mesh(563,261,.333) if not idx else mesh_for(2,2,.866)
+                  grads={}
+                  for k in range(19,24):
+                      if k in fits:
+                          n,D,_=fits[k]
+                          P=Product(mesh,k,n)
+                          grads[k]=[P.gradient(np.r_[u,h[:count*P.columns]]) for u,h in D]
+                      else:
+                          P=Graph(mesh,k)
+                          grads[k]=[P.gradient(old[k])]
+                      del P;gc.collect()
+                  tabs=[costs(mesh,k,grads[k],grads[k+1]) for k in range(19,23)]
+                  runs.append(tabs)
+                  del mesh,grads;Mesh.knot.cache_clear();gc.collect()
+              opts=[]
+              for choices in product(range(3),repeat=3):
+                  jj=[0,*choices,0]
+                  p=[[float(T[i][jj[i],jj[i+1]]) for i in range(4)] for T in runs]
+                  opts.append((max(max(r[1:3]) for r in p),max(map(max,p)),sum(map(sum,p)),jj,p))
+              chosen=min(z for z in opts if z[1]<1.169) if any(z[1]<1.169 for z in opts) else min(opts,key=lambda z:(z[1],z[0]))
+              print('THREE_CHOICE',opts[0],chosen,flush=True)
+              words=[];heights=[];normals=[]
+              for k,j in enumerate(chosen[3][1:-1],20):
+                  n,D,c=fits[k]
+                  words.append(D[j][0]);heights.append(D[j][1]);normals.append(n)
+              f=Path('three-product.npz')
+              np.savez_compressed(f,x=x,q=q,normal=np.stack(normals),word=np.stack(words),height=np.stack(heights))
+              g=Path('three-product.json')
+              g.write_text(json.dumps(dict(cert={k:c for k,(n,D,c) in fits.items()},base=opts[0],choice=chosen,prices=[[p.tolist() for p in a] for a in runs],source=digest(f)),allow_nan=False,separators=(',',':'))+'\n')
+              print('THREE_DONE',digest(f),digest(g),flush=True)
+          if __name__=='__main__':main()
+          '''
+          compile(a,'fit.py','exec')
+          Path('fit.py').write_text(a)
+          THREE
+          python -u fit.py &
+          child=$!
+          while kill -0 "$child" 2>/dev/null; do
+            for j in $(seq 1 250); do
+              if ! kill -0 "$child" 2>/dev/null; then break; fi
+              sleep 9
+            done
+            if kill -0 "$child" 2>/dev/null; then
+              (
+                cd "$RUNNER_TEMP/readout-repo"
+                until git pull --rebase origin main; do sleep 10; done
+                git diff --exit-code 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6 origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+                echo "READ_HEAD $(git rev-parse origin/main)"
+              )
+            fi
+          done
+          wait "$child"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: three-products-393
+          path: |
+            ${{ runner.temp }}/data/fit.py
+            ${{ runner.temp }}/data/trials-*.npz
+            ${{ runner.temp }}/data/three-product.*

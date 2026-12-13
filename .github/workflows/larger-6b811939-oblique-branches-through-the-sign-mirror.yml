@@ -1,0 +1,506 @@
+name: Test oblique bending through the two coordinate mirrors
+on:
+  push:
+    branches: [larger-6b811939-physical-1049]
+    paths: ['.github/workflows/larger-6b811939-oblique-branches-through-the-sign-mirror.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  spherical:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0]
+      max-parallel: 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      WORD: '0'
+      SECTION: ${{ matrix.part }}
+      PART: waist
+      ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
+      LAST_READ: 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Partial pull, compare all three rules, and restore exact source
+        shell: bash
+        run: |
+          set -euo pipefail
+          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+          GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf '%s' "x-access-token:$GH_TOKEN" | base64 -w0)"
+          export GIT_CONFIG_VALUE_0
+          git clone --quiet --depth=32 --filter=blob:none --sparse --no-checkout "https://github.com/$GITHUB_REPOSITORY.git" source
+          python - <<'PY'
+          import hashlib,json,os,pathlib,subprocess
+          from base64 import b64decode
+          from urllib.request import Request,urlopen
+          def fetch(oid):
+              req=Request("https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/git/blobs/"+oid,
+                          headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              with urlopen(req,timeout=60) as f: obj=json.load(f)
+              assert 0<obj["size"]<100000,(oid,obj["size"])
+              raw=b64decode(obj["content"])
+              assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==oid
+              return raw
+          rules={"README.md":"6ca87415936647a893e6ea85735f96498077e27f","topics/visible-flex-larger-amplitude/README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          rules["README.md"]="aaab1fabd751117ca136844e2163e6442ee15917"
+          pathlib.Path("rules.json").write_text(json.dumps(rules))
+          pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
+          PY
+          python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
+          import json
+          for path in json.load(open("rules.json")): print("/"+path)
+          PY
+          git -C source checkout --quiet main
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin "$(cat old-read)"
+          cat > read_rules.py <<'PY'
+          import datetime,json,pathlib,subprocess
+          def git(*a): return subprocess.check_output(["git","-C","source",*a],text=True).strip()
+          old=pathlib.Path("old-read").read_text().strip()
+          git("pull","--quiet","--rebase","origin","main")
+          new=git("rev-parse","HEAD")
+          rules=json.load(open("rules.json"))
+          for path,expected in rules.items():
+              actual=git("rev-parse",new+":"+path)
+              diff=git("diff",old,new,"--",path)
+              if diff: print(diff,flush=True)
+              assert actual==git("rev-parse",old+":"+path) and actual.startswith(expected),(path,actual,expected)
+          print("native-read",datetime.datetime.now(datetime.UTC).isoformat(),new,"three-rule-comparison",flush=True)
+          pathlib.Path("old-read").write_text(new+"\n")
+          PY
+          python read_rules.py
+      - name: Prepare the physical solver
+        shell: bash
+        run: |
+          set -eu
+          cat > coupled.py <<'INLINE_PROGRAM'
+          """Opposite waist radii of the native degree-25 rational input."""
+          import numpy as np, os,time,hashlib,json,math,io
+          from pathlib import Path
+          from scipy.special import eval_jacobi
+          from scipy.linalg import cho_factor,cho_solve,solve_triangular,null_space
+          from numpy.polynomial import Chebyshev
+          import zipfile,urllib.request
+          from types import SimpleNamespace
+          def get_file(which,sha):
+              req=urllib.request.Request("https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/%d/zip"%which,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"]})
+              class RemoveAuth(urllib.request.HTTPRedirectHandler):
+                  def redirect_request(self,*a,**k):
+                      r=super().redirect_request(*a,**k)
+                      if r:r.remove_header("Authorization")
+                      return r
+              with urllib.request.build_opener(RemoveAuth()).open(req,timeout=120) as resp:data=resp.read()
+              assert hashlib.sha256(data).hexdigest()==sha
+              return zipfile.ZipFile(io.BytesIO(data))
+          
+          def loadbody():
+              z=get_file(16543322183,"ebbae2b69afa2132ad617b2dc6773b6df560281108322727570ef6e013d74f60").read('coupled-state.npz')
+              assert hashlib.sha256(z).hexdigest()=="99623fed03fa4cb0b78a59c644280d4961e297b03cecf613bbe167d6c8cd65e6"
+              with np.load(io.BytesIO(z),allow_pickle=False) as f:
+                  x,y,U,V,wt,seam=tuple(np.ascontiguousarray(f[k]) for k in ["x","y","U","V","wt","seam"])
+              assert np.min(wt)>.8 and np.max(wt)<4
+              assert np.array_equal(U[1:,0],U[:-1,-1]) and np.array_equal(V[1:,0],V[:-1,-1])
+              assert np.all(U[:,:,0,0,::2,:]==0) and np.all(U[:,:,0,1,1::2,:]==0) and np.all(U[:,:,0,2,::2,:]==0)
+              for Q0 in (U,V):
+                  assert np.all(Q0[:,:,:,:,::2,:2]==0) and np.all(Q0[:,:,:,:,1::2,2]==0)
+              return x,y,U,V,wt,seam
+          
+          xk,yk,U0,V0,wt,seam=loadbody()
+          X=xk[-1];geom=SimpleNamespace(R=yk[-1])
+          a,b=seam
+          U0[:,:,-1,0]=V0[:,:,-1,0]
+          U0[:,:,-1,1]=a*V0[:,:,-1,1]
+          U0[:,:,-1,2]=a*a*V0[:,:,-1,2]+b*V0[:,:,-1,1]
+          def movie(t):
+              knot=[0.,.25,.75,1.]
+              i=min(2,np.searchsorted(knot,t,side='right')-1)
+              z=(t-knot[i])/(knot[i+1]-knot[i])
+              s=wt[i]*np.array([math.comb(25,k)*z**k*(1-z)**(25-k) for k in range(26)])
+              s=s/s.sum()
+              return tuple((s@p[i].reshape(26,-1)).reshape(p.shape[2:]) for p in (U0,V0))
+          def sample(knots,P,r,disk):
+              assert len(P)==len(knots) and np.all(np.diff(knots)>0.)
+              j=np.clip(np.searchsorted(knots,r,side='right')-1,0,len(knots)-2)
+              a,b,c=np.moveaxis(P[j],1,0);d,e,f=np.moveaxis(P[j+1],1,0)
+              h=(knots[j+1]-knots[j])[:,None,None];z=(r[:,None,None]-knots[j,None,None])/h
+              b=h*b;c=(h*h/2)*c
+              i=(d-a)-b-c;k=h*e-b-2*c;l=h*h*f/2-c
+              d=10*i-4*k+l;e=-15*i+7*k-2*l;f=6*i-3*k+l
+              p=a+z*(b+z*(c+z*(d+z*(e+z*f))))
+              s=(b+z*(2*c+z*(3*d+z*(4*e+5*z*f))))/h
+              u=(2*c+z*(6*d+z*(12*e+20*z*f)))/h**2
+              m=np.arange(26)[None,:,None]
+              if not disk:return np.stack((p,s,p,u,s,-m*m*p),axis=1)
+              R=np.where(r>0,r,1)[:,None,None]
+              q=p/R;v=(s-q)/R;w=(s-m*m*q)/R
+              z0=j==0
+              # At the pole remove constant and linear terms before differentiation.
+              q[z0]=((b+z*(c+z*(d+z*(e+z*f))))/h)[z0]
+              v[z0]=((c+z*(2*d+z*(3*e+4*z*f)))/h**2)[z0]
+              w[z0]=(((2-m*m)*c+z*((3-m*m)*d+z*((4-m*m)*e+z*(5-m*m)*f)))/h**2)[z0]
+              return np.stack((p,s,q,u,v,w),axis=1)
+          def basejet(x,y,q,t):
+              return material_jet(x,y,q,*movie(t))
+          def material_jet(x,y,q,U,V):
+              C=np.concatenate([sample(xk,U,x,False),sample(yk,V,y*geom.R,True)])
+              F=np.empty((len(C),len(q),6,3))
+              m=np.arange(26)
+              c=np.cos(m[:,None]*q);s=np.sin(m[:,None]*q)
+              for k in range(3):
+                  for b in range(6):
+                      B=s if k==1 else c
+                      if b in (2,4): B=m[:,None]*(c if k==1 else -s)
+                      F[:,:,b,k]=C[:,b,:,k]@B
+              return F
+          def dot(x,y):return np.sum(x*y,axis=-1)
+          def togram(A):
+              u=A[...,1,:];v=A[...,2,:]
+              return np.stack((dot(u,u),dot(u,v),dot(v,v)),axis=-1)
+          class Operator:
+              def residual(self,A,deriv=False):
+                  Y=A[:,:,1];Z=A[:,:,2]
+                  u=self.a[:,:,None]*Y;v=self.d[:,:,None]*(Z-self.c[:,:,None]*Y)
+                  r=np.stack((dot(u,u)-1,np.sqrt(2.)*dot(u,v),dot(v,v)-1),axis=-1)
+                  if not deriv:return r
+                  M=np.zeros(r.shape+(3,2))
+                  M[:,:,0,:,0]=2*self.a[:,:,None]*u
+                  M[:,:,1,:,1]=np.sqrt(2.)*self.d[:,:,None]*u
+                  M[:,:,2,:,1]=2*self.d[:,:,None]*v
+                  M[:,:,1,:,0]=np.sqrt(2.)*self.a[:,:,None]*v-self.c[:,:,None]*M[:,:,1,:,1]
+                  M[:,:,2,:,0]=-self.c[:,:,None]*M[:,:,2,:,1]
+                  return r,M
+          import ctypes,subprocess
+          from scipy.sparse import csr_matrix,hstack
+          from scipy.linalg import cholesky_banded,cho_solve_banded
+          from scipy.interpolate import BSpline
+          PACK=r"""
+          #include <stdint.h>
+          #include <stdlib.h>
+          void scatter(int N,int L,int f,int g,int first,int width,double *D,double *T,int32_t *M,double *S){
+              int K=3*L,nw=8*K;
+              for(int n=0;n<N;n++) for(int d=0;d<8 && n+d<N;d++){
+                  for(int i=first;i<first+width;i++){
+                      int r=(n+d)*K+f*L+i;
+                      if(!S[r])continue;
+                      for(int j=0;j<L;j++){
+                          int c=n*K+g*L+j;
+                          if(r<c || !S[c])continue;
+                          int a=M[r],b=M[c];
+                          if(b>a){int z=a;a=b;b=z;}
+                          if(a-b>=nw || b<0 || a>=N*K)abort();
+                          D[(long)b*nw+(a-b)]+=S[r]*S[c]*T[(((long)n*8+d)*width+(i-first))*L+j]*(a==b && r!=c ? 2.:1.);
+                      }
+                  }
+              }
+          }
+          """
+          def build():
+              Path('pack.c').write_text(PACK)
+              subprocess.run(['gcc','-O3','-std=c11','-march=native','-fPIC','-shared','pack.c','-o','pack.so'],check=True)
+              f=ctypes.CDLL('./pack.so').scatter
+              f.argtypes=[ctypes.c_int]*6+[ctypes.c_void_p]*4;f.restype=None
+              return f
+          scatter=build()
+          def geom_knots(n,R):
+              s=np.arange(n+1)/n
+              x=(s-.38*np.sin(2*np.pi*s)/(2*np.pi))*R
+              x[[0,-1]]=0.,R
+              return x
+          def new_grid(nx,ny,L,p,shift):
+              xx=geom_knots(nx,X);yy=geom_knots(ny,geom.R)
+              def nodes(x):
+                  v=(np.arange(p)+shift)/p
+                  return np.r_[0.,(x[:-1,None]+np.diff(x)[:,None]*v).ravel(),x[-1]]
+              a=L*3+5 if shift==.5 else L*4+9
+              return nodes(xx),nodes(yy)/geom.R,np.r_[0.,(np.arange(a)+shift)/a,1.]*np.pi/2
+          def spline(e):return BSpline(np.r_[np.zeros(5),e,np.full(5,e[-1])],np.eye(len(e)+4),5)
+          def rawbasis(nx,ny,L,grid):
+              x,y,q=grid;R=geom.R
+              ex=geom_knots(nx,X);ey=geom_knots(ny,R)
+              S=spline(ex);D=spline(ey)
+              def J(F,t):return np.stack([F(t,nu=u) for u in range(3)])
+              a,b=seam
+              A=np.array([[1,0,0],[0,a,0],[0,b,a*a]])
+              J1=J(S,X)[:,-3:];J2=J(D,R)[:,::-1][:,:3]
+              M=np.linalg.solve(J1,A@J2)
+              N=nx+ny+7
+              I=np.arange(N*3*L,dtype=np.int32).reshape(N,3,L)
+              loc=I.copy();mult=np.ones_like(I,dtype=float)
+              # Collapse the two endpoint jets towards the interior of the band.
+              loc[0,:2]=I[1,:2]
+              mult[0,2]=0.;loc[1,2]=I[2,2];mult[1,2]=ex[1]/(ex[1]+ex[2])
+              mult[-3:]=0.
+              mult[-3,:2,0]=1.;mult[-2,:2,0]=ey[1]/(ey[1]+ey[2])
+              loc[-2,:2,0]=I[-3,:2,0]
+              mult[-1,2,0]=mult[-2,2,0]=mult[-3,2,0]=mult[-3,2,1]=1.
+              loc[-1,2,0]=I[-2,2,0]
+              assert L%2==0
+              p=L//2
+              mult[-3,:2,p]=1.;mult[-2,:2,p]=ey[1]/(ey[1]+ey[2])
+              loc[-2,:2,p]=I[-3,:2,p]
+              mult[:,2,p]=0.
+              mult[-3,2,p+1]=1.
+              funcs=[]
+              for h in range(3):
+                  t=S(x,nu=h);out=np.zeros((len(x)+len(y),N))
+                  out[:len(x),:nx+2]=t[:,:-3]
+                  out[:len(x),nx+2:nx+5]=t[:,-3:]@M
+                  out[len(x):,nx+2:]=D(y*R,nu=h)[:,::-1]
+                  funcs.append(out)
+              return funcs,loc.ravel(),mult.ravel()
+          class Band:
+              def __init__(self,cfg,grid):
+                  self.grid=grid
+                  nx,ny,L=cfg
+                  self.L=L
+                  U,self.loc,self.mult=rawbasis(nx,ny,L,grid)
+                  x,y,q=grid
+                  self.N=U[0].shape[1];self.n=self.N*3*L
+                  self.raw=U
+                  s=len(x)
+                  V=U[0].copy()
+                  V[s+1:]/=(y[1:,None]*geom.R)
+                  V[s]=U[1][s]
+                  self.D=[csr_matrix(e) for e in [U[1],V]]
+                  self.Q=[];self.mm=[]
+                  for h in range(3):
+                      m=np.tile(np.arange(int(h!=2),L,2),2)[:,None];w=m*q
+                      sine=(np.arange(L)[:,None]<L//2)==(h==1)
+                      self.Q.append([np.where(sine,np.sin(w),np.cos(w)),m*np.where(sine,np.cos(w),-np.sin(w))])
+                      self.mm.append(m)
+                  self.b=self.reduce(np.outer(U[0][0],np.r_[np.ones(L),np.zeros(2*L)]).ravel())
+                  self.O=None
+              def reduce(self,g):
+                  return np.bincount(self.loc,weights=self.mult*g,minlength=self.n)
+              def real(self,z,full=False):
+                  x,y,q=self.grid
+                  Z=(z[self.loc]*self.mult).reshape(self.N,3,self.L)
+                  out=np.zeros((len(x)+len(y),len(q),6,3))
+                  for h in range(3):
+                      b,c=self.Q[h]
+                      m=self.mm[h].T
+                      d,e=[T@Z[:,h] for T in self.D]
+                      out[:,:,1,h]=d@b;out[:,:,2,h]=e@c
+                      if full:
+                          U,_,W=self.raw
+                          p=U@Z[:,h];v=W@Z[:,h]
+                          s=len(x);u=d.copy();w=-p*m*m
+                          r=y[1:,None]*geom.R
+                          u[s+1:]=(d[s+1:]-e[s+1:])/r
+                          w[s+1:]=(d[s+1:]-m*m*e[s+1:])/r
+                          u[s]=v[s]/2;w[s]=(1.-m*m/2)*v[s]
+                          out[:,:,0,h]=p@b;out[:,:,3,h]=v@b
+                          out[:,:,4,h]=u@c;out[:,:,5,h]=w@b
+                  return out
+              def adj(self,V):
+                  rhs=np.zeros((self.N,3,self.L))
+                  for h in range(3):
+                      for l in range(2):
+                          rhs[:,h]+=self.D[l].T@(V[:,:,h,l]@self.Q[h][l].T)
+                  return self.reduce(rhs.ravel())
+              def blocks(self):
+                  # Four radial products per entry on each of the eight block diagonals including rim fill.
+                  I=np.arange(self.N)[:,None]+np.arange(8)[None,:]
+                  bases=[]
+                  for a in self.D:
+                      for b in self.D:
+                          left=a[:,np.minimum(I.ravel(),self.N-1)]
+                          right=b[:,np.repeat(np.arange(self.N),8)]
+                          bases.append(left.multiply(right).T)
+                  return hstack(bases,format='csr')
+              def form(self,V):
+                  W=self.blocks()
+                  L=self.L
+                  ab=np.zeros((self.n,24*L))
+                  for f in range(3):
+                      for g in range(3):
+                          n=V.shape[0]
+                          mats=[np.einsum('ijr,ijr->ij',V[:,:,:,f,u],V[:,:,:,g,v]) for u in range(2) for v in range(2)]
+                          for first in range(0,L,12):
+                              width=min(L-first,12)
+                              mom=np.empty((4,n,width,L))
+                              for slot,k in enumerate(mats):
+                                  u,v=divmod(slot,2)
+                                  for j in range(0,n,96):
+                                      h=k[j:j+96,None,:]
+                                      mom[slot,j:j+96]=(self.Q[f][u][first:first+width]*h)@self.Q[g][v].T
+                              R=np.ascontiguousarray(W@mom.reshape(4*n,-1))
+                              scatter(self.N,L,f,g,first,width,ab.ctypes.data,R.ctypes.data,self.loc.ctypes.data,self.mult.ctypes.data)
+                              del R,mom
+                          del h,mats,k
+                  return ab.T
+          def stats(r):
+              a,b,c=r.transpose(2,0,1)
+              z=.5*(abs(a+c)+np.hypot(a-c,np.sqrt(2)*b))
+              ix=np.unravel_index(z.argmax(),z.shape)
+              return [float(z.max()),float(np.sqrt(np.mean(dot(r,r)))),int(ix[0]),int(ix[1])]
+          
+          def fullk(A,B,ref):
+              E,F,G=np.moveaxis(togram(B),-1,0)
+              D=E*G-F**2
+              u=np.cross(B[:,:,1],B[:,:,2])/np.sqrt(D)[:,:,None]
+              l,m,n=[dot(u,B[:,:,i]) for i in (3,4,5)]
+              t=(l*G-2*m*F+n*E)/(2*D)
+              k=abs(t)+np.sqrt(np.maximum(0,t*t-(l*n-m*m)/D))
+              i,j=np.unravel_index(k.argmax(),k.shape)
+              x,y,q=A.grid
+              return [float(k[i,j]),int(i<len(x)),float(np.r_[x,y][i]),float(q[j])]
+          def make(t,cfg,held):
+              xx,yy,_=new_grid(*cfg,5 if held else 3,.25 if held else .5)
+              M=8*cfg[-1] if held else 8*((5*cfg[-1]+7)//8)
+              q=np.arange(M)*np.pi/M
+              grid=xx,yy,q
+              Y=basejet(*grid,t)
+              A=Band(cfg,grid)
+              O=object.__new__(Operator)
+              O.grid=grid
+              O.ref=togram(Y)
+              e,f,g=np.moveaxis(O.ref,-1,0)
+              O.c=f/e;O.a=1/np.sqrt(e);O.d=1/np.sqrt(g-f*O.c)
+              A.O=O
+              return Y,A
+          
+          def contrast(A,Y,theta):
+              i=int(round(len(A.grid[2])*theta))
+              j=(-i)%len(A.grid[2])
+              r,u=Y[0,i,0],Y[0,j,0]
+              p,n=np.linalg.norm(r),np.linalg.norm(u)
+              Z=np.zeros((A.N,3,A.L))
+              for h in range(3):
+                  Q=A.Q[h][0]
+                  Z[:,h,:]=A.raw[0][0,:,None]*(r[h]/p*Q[:,i]-u[h]/n*Q[:,j])/2
+              return (p-n)/2,A.reduce(Z.ravel())
+          
+          def pin(A):
+              Z=np.zeros((A.N,3,A.L))
+              Z[:,1,:]=A.raw[0][0,:,None]*A.Q[1][0][:,0]
+              return A.reduce(Z.ravel())
+          
+          def price(Y,A):
+              O=A.O
+              k=fullk(A,Y,None)[0]
+              d=2*float(np.max(np.linalg.norm(Y[:,:,0],axis=-1)))
+              r=np.linalg.norm(Y[0,:,0],axis=1)
+              diff=r-np.roll(r[::-1],1)
+              i=int(np.argmax(diff))
+              return stats(O.residual(Y))[:2]+[d,k,float(diff[i]),i/len(r),k*d/10.]
+          
+          def factor(Y,A,mu):
+              r,J=A.O.residual(Y,True)
+              H=A.form(J)
+              diag=np.maximum(H[0],1.e-4)
+              H[0]+=mu*diag
+              L=cholesky_banded(H,lower=True,overwrite_ab=True,check_finite=False)
+              def solve(z):
+                  return cho_solve_banded((L,True),z,check_finite=False)
+              a=pin(A)
+              v=solve(a)
+              def invert(b):
+                  z=solve(b)
+                  return z-v*((a@z)/(a@v))
+              q=-A.adj(np.einsum('ijr,ijrhl->ijhl',r,J))
+              return invert,invert(q),J
+          def variation(J,U):return np.einsum("ijrhl,ijlh->ijr",J,U[:,:,1:3])
+          
+          def test(t,cfg):
+              Y,A=make(t,cfg,False)
+              B,H=make(t,cfg,True)
+              _,JH=H.O.residual(B,True)
+              print('SKEW_BASE',t,cfg,price(B,H),flush=True)
+              rows=[]
+              for mu in (2.e-9,1.e-12):
+                  inv,_,J=factor(Y,A,mu)
+                  for theta in (1./8,1./4,3./8):
+                      gap,b=contrast(A,Y,theta)
+                      z=inv(b)
+                      z*=.34/(b@z)
+                      U=H.real(z,True)
+                      err=stats(variation(JH,U))
+                      cost=stats(variation(J,A.real(z)))
+                      w=np.linalg.norm(U,axis=-1).max(axis=(0,1))
+                      row=[t,cfg,mu,theta,cost[:2],err[:2],w.tolist()]
+                      print('SKEW_LINEAR',row,flush=True)
+                      rows.append(row)
+                  del inv
+              return min(rows,key=lambda r:r[5][0]+3*r[5][1])
+          
+          def sweep(t,cfg,theta):
+              Y,A=make(t,cfg,False)
+              B,H=make(t,cfg,True)
+              z=np.zeros(A.n)
+              path=[];trace=[]
+              for target in (.00025,.005,.03,.08,.15,.24,.34):
+                  # Fixed contrast Gauss-Newton followed by a merit line search.
+                  for it in range(7):
+                      U=Y+A.real(z,True)
+                      gap,b=contrast(A,U,theta)
+                      inv,r,J=factor(U,A,3.e-11 if it<3 else 8.e-13)
+                      w=inv(b)
+                      dz=r+w*((target-gap-b@r)/(b@w))
+                      D=A.real(dz,True)
+                      def merit(s):
+                          V=U+s*D
+                          a=contrast(A,V,theta)[0]
+                          return np.mean(dot(A.O.residual(V),A.O.residual(V)))+4*(target-a)**2
+                      scale=min([1.,.6,.25,.1,0.],key=merit)
+                      del inv
+                      if scale==0:break
+                      z+=scale*dz
+                  V=B+H.real(z,True)
+                  gap=contrast(H,V,theta)[0]
+                  row=[t,cfg,theta,target,float(gap),price(V,H),price(Y+A.real(z,True),A)]
+                  print('SKEW_BRANCH',row,flush=True)
+                  trace.append(row);path.append(z.copy())
+              return np.array(path),trace
+          
+          def run():
+              summary=[]
+              for t in (0.,.25,.40570690587444774,.5,.75,1.):
+                  summary.append(test(t,[32,22,24]))
+              ordered=sorted(summary,key=lambda r:r[5][0]+3*r[5][1])
+              picked=[ordered[0],next(r for r in ordered if (r[0]==0)!=(ordered[0][0]==0))]
+              states={}
+              for i,row in enumerate(picked):
+                  t=row[0]
+                  refined=test(t,[60,40,36])
+                  summary.append(refined)
+                  path,report=sweep(t,[36,24,24],refined[3])
+                  states['path_'+str(i)]=path
+                  states['choice_'+str(i)]=np.array([t,refined[3]])
+                  summary.extend(report)
+                  np.savez_compressed('coupled-state.npz',**states)
+                  Path('coupled-report.json').write_text(json.dumps(summary,allow_nan=False)+'\n')
+                  print('SKEW_SEAL',i,*[hashlib.sha256(Path(f).read_bytes()).hexdigest() for f in ('coupled-state.npz','coupled-report.json')],flush=True)
+          if __name__=='__main__':run()
+          INLINE_PROGRAM
+          python -m py_compile coupled.py
+          pip --disable-pip-version-check --quiet install python-flint==0.8.0 numpy==2.2.6 scipy==1.15.3
+      - name: Measure oblique linear bending and continue at fixed opposite radii
+        run: |
+          set -eu
+          python -u coupled.py &
+          pid=$!
+          while kill -0 "$pid" 2>/dev/null; do
+            for i in $(seq 1 300); do
+              if ! kill -0 "$pid" 2>/dev/null; then break; fi
+              sleep 8
+            done
+            if kill -0 "$pid" 2>/dev/null; then python read_rules.py; fi
+          done
+          wait "$pid"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: oblique-r3527-${{ matrix.part }}
+          path: |
+            coupled-state.npz
+            coupled-report.json
+            coupled-progress.json
+          retention-days: 30
