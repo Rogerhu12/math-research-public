@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：b60ab2d057077aeb38c22d171a19c7258dcdee2d。
+最近已读公开根与本题 README 的提交：7a23deb28909cc8a43e6adc5f523e57b8f8369d5。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -22,7 +22,7 @@
 
 [平腰自动转真变像](results/R940-automatic-transfer-to-changing-images-for-one-negative-belt-and-a-planar-waist.md) 单负带平腰光滑旋转度量球保图册、算术隙和非圆正极即可，免核和光程导数测试。光程退化时允许预改静母；全时同g。续大静母。
 
-[十四层真下界](results/R940-the-physical-fifteenth-correction-removes-a-certified-fourteenth-level-obstruction.md) .16041875处需1.15896610，十五层同对降至.932525，另点仍需.94603751 ppm。续全材。 [原142段真降峰](results/R940-physical-descent-at-the-original-fixed-metric-on-the-actual-142-piece-motion.md) 十七腰与五腰两组内均独立。原g与中心不改可任有限次严格降全时峰，保三成和全管。缺定量。
+[十五层五姿全材](results/R940-five-positions-on-the-whole-material-sphere-to-1-035-ppm.md) 288414面板共g误<1.035 ppm，仅v=.15625至.162内五面板及镜像未证1 ppm。续局部实修正和加姿。 [原142段真降峰](results/R940-physical-descent-at-the-original-fixed-metric-on-the-actual-142-piece-motion.md) 十七腰与五腰两组内均独立。原g与中心不改可任有限次严格降全时峰，保三成和全管。缺定量。
 
 [任意有限维位置空间](results/R940-finite-spatial-span-permits-only-finitely-many-marked-isometries-of-any-closed-surface.md) 任意闭面固定g在任意有限维空间仅有限个保标刚体类，含复规范解。真弯必无限秩；留加密新场。
 

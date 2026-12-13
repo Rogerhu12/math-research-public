@@ -548,3 +548,5 @@
 - 2026-12-13 19:45:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十七姿四隙](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 实三次24次升阶采点界125至278 ppm，焦全超。续分隙改中点。
 
 - 2026-12-13 19:46:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 [十四层真下界](results/R940-the-physical-fifteenth-correction-removes-a-certified-fourteenth-level-obstruction.md) .16041875处需1.15896610，十五层同对降至.932525，另点仍需.94603751 ppm。续全材。
+
+- 2026-12-13 19:47:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 [十五层五姿全材](results/R940-five-positions-on-the-whole-material-sphere-to-1-035-ppm.md) 288414面板共g误<1.035 ppm，仅v=.15625至.162内五面板及镜像未证1 ppm。续局部实修正和加姿。

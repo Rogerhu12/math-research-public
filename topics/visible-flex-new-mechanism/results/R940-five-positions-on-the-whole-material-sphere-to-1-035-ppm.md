@@ -1,0 +1,14 @@
+# Five positions on the whole material sphere to 1.035 ppm
+
+**Proved by interval arithmetic.** For the physical fifteen-layer positions in [the two-ray test](./R940-the-physical-fifteenth-correction-removes-a-certified-fourteenth-level-obstruction.md) a single smooth metric suffices for strict relative error **below 1.035 ppm** everywhere. Moreover an error strictly below 1 ppm is possible simultaneously outside the symmetry copies of just five small initial panels. Temporal interpolation and tube bounds are separate requirements.
+
+Use [the full simultaneous verifier](https://github.com/Rogerhu12/math-research-public/blob/c3da9c30a2fc8a1b4328e01c835a58ed691e4c13/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/c3da9c30a2fc8a1b4328e01c835a58ed691e4c13/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49144070215, archive 16693063923 SHA-256 2c7639ff863595c04fe6186e285cdec8745bfadc268e0de67862adc8fba42f29. The input controls are exactly those in the linked result. Its zones.json output has SHA-256 d9cfe7a85255e285d3b36f4454c9fa89328877146e62cfdf7bf471b0665b1427. Apply the [fourteenth-level proof](./R940-a-common-metric-on-the-entire-material-sphere-for-five-fourteenth-level-positions.md) with the following changes.
+
+The new field has 190 angular pieces per quadrant. Take the union of breakpoints on the angular grid $\theta=q\pi/(2\cdot191520)$, retaining the 1260 background panels per quadrant and Taylor order 14. The last field is included in each position before differentiating. It leaves the two-jet at the pole unchanged. The union radial grid still has 327 intervals. The four workers covered 882 angular intervals on half a quadrant and all 288414 initial panels. The maximum radial and angular bisection depths were 7 and 9 respectively. The accepted leaf counts for tolerances 1, 1.015, 1.035 ppm were 380401, 857 and 107, with no exhausted panel. The five increased-tolerance cases all have radial index 224, i.e. $v\in[.15625,.162]$. The angular ranges in order are
+
+$$
+[42560,42712],\quad [42712,42864],\quad [42864,43016],\quad
+[43016,43092],\quad [43092,43168].
+$$
+
+Thus even the union of the five fits inside a single small rectangle. Reflect it by all prescribed symmetries. To obtain both bounds simultaneously take, on the union of the closed initial panels requiring only 1 ppm, local smooth tests with the sharper strict inequality. Cover the remaining points by tests for 1.035 ppm supported off that closed union. A partition of unity and symmetrization preserve both bounds. Failure to obtain 1 ppm with the indicated search on the five exceptional panels gives no lower bound there.
