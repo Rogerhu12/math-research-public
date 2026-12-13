@@ -373,3 +373,5 @@
 - 已证明 [过半直径行程](results/R940-over-half-diameter-travel-with-all-equatorial-chords-and-a-fixed-width-negative-metric-almost-around-the-sphere.md) 总角2.02→.77，帽标跨缝，D₀<9.96管>1，材>.518D₀、像>.327D₀。.10赤带固定g过全弦，任短留窗外全负直纹独控有号率，守三积分。余双盖。
 
 - R940 已证明 [缓弯长台整环](results/R940-a-thick-return-with-a-longer-gentle-bend-and-four-rigid-noncircular-crossings.md) 宽−.028至.012，主率<1.812边率<1.802，闭环面初径<2.699、管>.270、材>.824、像正。整负腰和四经环同g，续整时硬标与四盘。
+
+- R940 已证明 [五环全时全弦](results/R940-all-short-chord-comparisons-on-the-five-full-registered-annuli-of-the-gentle-return.md) 正宽负腰和四条完整刚经带任两标任两时，若d≤.54则另弦≤.54 asin(d/.54)。含双向、换轴和过渡。续法向加强与四盘。

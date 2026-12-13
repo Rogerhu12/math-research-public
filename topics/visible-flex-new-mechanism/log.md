@@ -284,3 +284,5 @@
 - 2026-12-13 10:01:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 [缓弯长台整环](results/R940-a-thick-return-with-a-longer-gentle-bend-and-four-rigid-noncircular-crossings.md) 宽−.028至.012，主率<1.812边率<1.802，闭环面初径<2.699、管>.270、材>.824、像正。整负腰和四经环同g，续整时硬标与四盘。
 
 - 2026-12-13 10:07:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[56短段密角](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 七层同中面，799552足、段37时，峰85.96184 ppm，焦仍两段交换对超，9→11第二段1/18为1.00219251。续加早段时刻。
+
+- 2026-12-13 10:10:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 [五环全时全弦](results/R940-all-short-chord-comparisons-on-the-five-full-registered-annuli-of-the-gentle-return.md) 正宽负腰和四条完整刚经带任两标任两时，若d≤.54则另弦≤.54 asin(d/.54)。含双向、换轴和过渡。续法向加强与四盘。
