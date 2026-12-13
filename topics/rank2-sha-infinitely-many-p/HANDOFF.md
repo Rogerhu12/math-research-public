@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2893：Integral diagonalization of the one-line transformation and its complete list of precision losses
-
-普通处单轴公式由真 Gauss 单位的整数次幂在模 $p^a$ 整环中对角化。若 $s$ 为两幂剩余线性组合的截断赋值，零增广输入的精确核长为 $\sum_{j=1}^{s}(p^{a-j}-1)$，各初等因子逐标确定。每种 $s$ 在固定深度均有正密度正则导子实现。[完整证明](results/R2893-integral-diagonalization-of-the-one-line-transformation-and-its-complete-list-of-precision-losses.md)。
-
 ### R2894：Prime-discriminant auxiliary fields with no new rank and sublinear total usual primary growth
 
 沿无穷多个区间可选同一个素判别式的辅助虚二次域。扭曲的二下降与秩零定理给不增秩且整个扭曲群有限，新增通常主部与辅助类数在全块上的总对数代价为 $O(Y/\log_3 Y)$，故块中密度一的研究素数连有限部分都原样保留。[完整证明](results/R2894-prime-discriminant-auxiliary-fields-with-no-new-rank-and-sublinear-total-usual-primary-growth.md)。
+
+### R2895：The actual native Kummer extensions at prime-power indices and their exact inertia at the ordinary prime
+
+固定多枚素幂深度和余因子，几乎所有强素 $q$ 的原生 Kummer 扩张由真实外因子惯性生成满秩。两枚 $q$ 位的分解群却是全分歧单循环，阶恰 $q^{(h-\tau_q)_+}$，由普通一导乘显式向量生成。[完整证明](results/R2895-the-actual-native-kummer-extensions-at-prime-power-indices-and-their-exact-inertia-at-the-ordinary-prime.md)。
