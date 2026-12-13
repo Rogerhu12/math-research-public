@@ -400,3 +400,5 @@
 - R940 已证明 [任有限姿局部微分逆](results/R940-a-support-preserving-differential-inverse-for-the-metric-differences-of-any-finite-list-of-poses.md) 固定负带g准备，任意n姿的2n条渐近线分开处，全部度量差的导数有不扩支持的右逆；同一准备遍及整带。续穿越重向点解整闭缝。
 
 - R940 已证明 [任有限姿整闭缝](results/R940-a-fixed-entrance-and-independently-movable-complete-exit-collars-at-any-finite-set-of-times.md) 全时固定整入口，一套g，任选有限时可独立接到整出口领的近邻共度量物片，无角隙。交线横向先接，分向区迭代。续全时指定出口或整外带。
+
+- 已证明 [十八片独立刚位](results/R940-eighteen-independently-positioned-patches-and-six-controlled-transverse-geodesics-on-one-thick-sphere.md) 材>5.012同带，六廊三层各.24×.003，十八片可任小SE(3)，六横测地任小C⁰法曲率或有限标取±.98。续双盘。
