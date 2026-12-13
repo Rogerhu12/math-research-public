@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：e9629a02981ea5db55d559c83dff3ccd1d6b1d8b。
+最近已读公开根与本题 README 的提交：1a8f76ec52e785840be0c34f0de44498d9e77d6b。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -16,7 +16,7 @@
 
 [实二次时窗](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 半径.315，一阶峰.00033394，整时间系数上界在330408点支撑比例.00056739。焦为限。续三次联合和大幅。
 
-[十阶实位置](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 转坡.03时六八十阶触1 ppm轴差比.00933、.01258、.01371。时间系数界.01362，焦仍有余。续提实幅。 [双负带五行与曲率初筛](notes/2026-12-13-1413-curvature-filter-and-two-negative-regions.md)。
+[十七姿再拟](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 620256点32.53751 ppm，峰转站2与11在.1782649，材比采样.30019。续换实基和钟。 [零均曲支撑凸包](results/R940-the-support-hull-at-zero-mean-curvature-in-the-absence-of-two-sign-interior.md) 无双饱和开片时两号共同支撑两法曲皆零、无限多点，其凸包包住全应力。续实物上查。 [前项](notes/2026-12-13-1920-open-patches-and-a-new-seventeen-position-fit.md)。
 
 [正腰交替精确变像](results/R940-exact-change-of-image-for-an-alternating-geodesic-in-positive-curvature.md) D<2.001、管>.250、材>2.412|e|，去标≥cₑΔt。小幅，续实幅。限流恢复后四条已补。 [跨腰有号高度](results/R940-signed-height-across-the-alternating-waist-under-all-rigid-alignments.md) 正反配准共用一标量，保异侧高度与三维差；小交替真球得等式。续直接升腰。
 

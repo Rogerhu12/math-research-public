@@ -508,3 +508,5 @@
 - 2026-12-13 19:19:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 [零均曲支撑凸包](results/R940-the-support-hull-at-zero-mean-curvature-in-the-absence-of-two-sign-interior.md) 无双饱和开片时两号共同支撑两法曲皆零、无限多点，其凸包包住全应力。续实物上查。
 
 - 2026-12-13 19:20:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 [原首姿真支撑](results/R940-three-stations-of-the-long-movie-have-no-star-center.md#the-actual-linked-initial-position-and-a-necessary-separation-of-the-mirror-centers) 加首点120角修正后−.169152278，整半球各有余b的中心须相距>.33830455+2b。续全时分验。
+
+- 2026-12-13 19:20:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全时运动与停滞开片的在研入口](notes/2026-12-13-1920-open-patches-and-a-new-seventeen-position-fit.md)。十七姿进入同时改整段内控，分镜查支撑，实际初姿计入120角修正。
