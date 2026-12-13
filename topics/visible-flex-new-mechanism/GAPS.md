@@ -100,6 +100,16 @@
 
 [带一倍真实材环的圆孔可直接补，真全域谱损≤C(e+h²)，不需总孔面积趋零](results/R940-a-uniform-linear-plus-quadratic-tensor-price-for-filling-many-round-material-holes.md)。任姿任孔数，外片只需C⁰谱误e及已知两号心距；变半径平面卷积逐尺度保近旋转，再回同一正规零面，保原初形及R−o(1)全管。每一保留标的世界位置误可取O((e+h²)h)+o(h)，二倍孔外注册可任意贴原。
 
+[平腰整πR/2法领与短U四自由盘的真实面积费](results/R940-a-full-quarter-turn-normal-collar-and-the-complex-boundary-area-price-on-the-short-U.md)。两个姿态的水平复混合边积分与完整法领的半Pr可相加，半球取等；共同靶1ppm仍加>.495Pr。对短入弯真U，四盘总初面积严格须>86.5（精确）或>86.2（1ppm），仅加密原横带仍留下定长横截。
+
+[同一闭球的精确C¹电影可使一切尺度弦长相对短胚的缩损任意小](results/R940-exact-C1-motions-with-arbitrarily-little-chord-contraction-on-all-scales.md)，逐级有正管，统一十分之一直径管待证。
+
+[真142物面积配准后全时积分半迹低于.562 ppm](results/R940-the-actual-142-piece-sphere-has-exact-area-registration-and-integrated-half-trace-under-0562-ppm.md)；均匀算子误差及缩放后达标管仍须各自实证。
+
+[第二组十六层实体五姿已独证整球双管与材料双签](results/R940-a-second-set-of-five-thick-spheres-from-sixteen-global-corrections.md)；共同靶全材谱及五姿之间的完整电影另计。
+
+[无面积外载的Lipschitz压力弧解析且沿一固定轴前进](results/R940-a-free-Lipschitz-pressure-arc-is-analytic-and-advances-along-a-fixed-axis.md)，有限闭压力环由此排除。
+
 [任有限刚动描述中，每个真实反刚组件都必须以鞍足覆盖整法球](results/R940-every-genuinely-improper-piece-in-a-finite-rigid-endpoint-description-covers-the-normal-sphere-by-saddles.md)。只需逐材至少一种端点刚动，不预设接缝、图册或分片规则。不同刚动交界的真二喷自逼镜平面与零二型；每个非平反刚组件按每个普通法向至少贡献一个负高斯足。真初球 D₀≤10r 时此类组件至多17个，若有正球面积的方向无鞍足则只可能统一正刚。
 
 [全类宏动精化必须有一个整时共用的材料负高斯曲率矩](results/R940-one-finite-material-test-detects-negative-gauss-curvature-throughout-every-thick-macroscopic-refinement.md)。只固定管径比和正材幅，存在有限次数、严格负余和小误差阈，使某个初世界多项式平方在每姿对有号 KdA 的积分同时严格负；允许换靶和真物。对已选材料权另有双球面积卷积的显式 O(√ε) 误差，管归一且权值、梯度、初 Hessian≤1 时，1 ppm 两姿差<.007430 A₀。统一阈值尚无数值。

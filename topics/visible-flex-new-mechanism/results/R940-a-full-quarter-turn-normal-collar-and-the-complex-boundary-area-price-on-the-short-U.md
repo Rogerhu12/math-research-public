@@ -1,0 +1,49 @@
+# A full quarter-turn normal collar and the boundary area price on the short U
+
+A plane Jordan edge of a closed surface of reach \(r\), with its inward unit conormal equal everywhere to a fixed perpendicular vector, has an injective one-sided intrinsic normal collar of every width \(h<\pi r/2\). The bound is sharp on a round hemisphere. Using both horizontal coordinates from each of two poses gives a sharp **additional** area cost \(Pr/2\) beyond a complex boundary integral, where \(P\) is the edge length. At one ppm the additional cost still exceeds \(.495Pr\).
+
+On the actual [short-entry closed U with both complete transverse strips](R940-a-closed-thick-U-carries-both-complete-isometric-transverse-crossings-into-the-turn.md), the four complementary disks need **more than \(86.5\) initial area units** for exact common metric, or **more than \(86.2\)** at one ppm. These statements hold for sufficiently close smooth choices in that construction with sufficiently narrow crossings, with the strict reach bound \(r=.85\). The area is a necessary payment on the four physical disks. The existing thick realization supplies no common metric there.
+
+## The global width of the Fermi collar
+
+First suppose the surface and edge are smooth. Rescale to \(r=1\). Write \(s\) for edge arclength and \(u\) for arclength along its inward normal geodesic. The edge is intrinsically geodesic because its spatial curvature vector belongs to its plane and has zero component in the conormal direction. The Jacobi factor \(J\) satisfies \(J(0)=1,J_u(0)=0\), \(J_{uu}=-KJ\). Thus \(\cos u\le J\le\cosh u\), \(|J_u|\le\sinh u\) while \(0\le u<\pi/2\). The Fermi map is locally invertible there. The height in the conormal direction on each ray is at least \(\sin u\), because its unit tangent turns at speed at most one. In particular a ray cannot come back to the edge in this interval.
+
+Suppose the normal map has a first global overlap before \(\pi/2\), using the smallest maximum of the two arrival times on a compact subinterval. A usual small tubular collar is already one-to-one. Compactness gives two distinct inverse branches at the first overlap: a common limiting parameter would contradict the local inverse theorem. If one time were smaller, move slightly backwards along the longer branch, still in the shorter branch's interior image. Both times would be below the alleged first overlap. If the times agree and the two arriving unit velocities are not opposite, choose a tangent vector having negative scalar product with both. The two arrival-time functions have exactly those velocities as gradients by Gauss's lemma. Following that vector locally again gives an earlier overlap. Thus the arrival velocities are opposite. Follow the first ray to the overlap and the second backwards to its edge. The joined geodesic has initial space tangent \(e\), final tangent \(-e\), and curvature at most one. The tangent on the unit sphere must travel at least \(\pi\), whereas the joined length is strictly below \(\pi\). This contradiction proves injectivity. First variation of a shortest path to the edge now gives that \(u\) is intrinsic distance there. The argument works also for two rays with the same foot; a common regular parameter is the only local diagonal excluded.
+
+For a \(C^2\) realization with a \(C^3\) germ along the edge, as on the application below, one can smooth in \(C^2\) away from a smaller edge neighborhood, keeping that germ. Curvature and metric errors tend uniformly to zero, and the classical geodesic arguments need only \(C^2\) coefficients of the metric. All estimates on a fixed \(h<\pi/2\) pass to the original lengths and areas. Only the limit \(h\uparrow\pi/2\) is used at exact metric equality.
+
+## The two-pose area integral
+
+Give the two edge planes independently chosen oriented Euclidean coordinates, and denote the horizontal complex position functions of the two surfaces by \(z_0,z_1\). Assume the respective metrics on the same cap \(D\) satisfy \(k^{-2}G_0\le G_1\le k^2G_0\). Let
+\[
+ A_0=\operatorname{area}_{G_0}(D),\qquad
+ B=\tfrac12\big|\int_{\partial D}\overline z_0\,dz_1\big|.
+\]
+The map \(Y=(z_0,z_1/k)/\sqrt2\) has operator norm at most one from the initial metric to \(\mathbb R^4\). The two-form \(\operatorname{Re}(e^{i\phi}\,d\bar w_0\wedge dw_1)\) on the target has comass one: in orthonormal real coordinates its skew matrix is orthogonal. Its phase may be chosen so that the signed boundary primitive is \(B/k\). These choices allow independent planar translations and rigid frame rotations.
+
+On the initial normal collar choose the inward unit vector \(E_0\) as second frame vector. At \(k=1\) the two intrinsic distance gradients coincide. Both horizontal speeds of the normal geodesics are bounded by \(\sin u\); hence \(|dY(E_0)|\le\sin u\), with the first frame speed at most one. Stokes and the nonnegative deficit of this two-form from the true area yield
+\[
+ A_0\ \ge\ B+Pr\int_0^{\pi/2}(1-\sin u)\cos u\,du
+       =B+\tfrac12Pr .
+\]
+For a hemisphere in identical poses, \(B=\pi r^2\), \(Pr=2\pi r^2\), and equality holds. More generally for any finite collection of exact poses one can put the horizontally projected coordinates in a single weighted Euclidean direct sum with weights whose squares sum to one. Any constant two-form of comass one on that sum permits the same full additive collar.
+
+For the small metric-error version use \(h=1.56\), after rescaling \(r=1\), and let \(d_j,E_j\) be intrinsic distance and its unit gradient in pose \(j\). For \(k\le1.00000101\), \(d_1\le ku<\pi/2\) throughout this collar. The [distance-gradient integral estimate](R940-mixed-projections-of-the-marked-boundary-add-a-full-collar-cost-even-at-one-ppm.md) applies with this larger \(h\), by the injectivity just proved in both poses. In the norm of \(G_0\) it gives
+\[
+ \int_{\mathcal C}(|E_1-E_0|+(k-1)u)dA_0\le P b_k,\qquad
+ b_k=\sqrt{D_k\sinh h}+[k(k^2-1)+(k-1)h]\sinh h,
+\]
+where \(D_k=(k^2-1)\sinh h+2(k-1)h(2\cosh h-1)\). The first term comes from integrating \(\|\nabla_0(d_1-u)\|^2\) by parts using \(|J_u|\le\sinh u\); the second pays the change of inverse metric and the distance error. The second component \(dz_1(E_0)/k\) has norm at most \(\sin u+|E_1-E_0|+(k-1)u\). The norm of the two-component vector \(dY(E_0)\) is thus at most \(\sin u\) plus this last error divided by \(\sqrt2\). Since \(b_k<.00625\),
+\[
+ A_0\ge B/k+Pr\{\sin h-\tfrac12\sin^2h-b_k/\sqrt2\}
+              > B/k+.495Pr .
+\]
+Common relative Gram error at most \(10^{-6}\) allows this \(k\). No derivative of the comparison error enters.
+
+## The real U waist and its four disks
+
+The material midcurve \(u=0\) on the short U is exactly planar, unit speed, with the two unit vertical conormals. Its first and last arclength parametrizations approximate the following two specific boundary curves in \(C^1\). Use \(a=2.23,b=1.005,H=3.25\), left leg height \(l=H\) initially and \(l=.04\) finally. Put \(R=a+b,r_i=a-b\). Traverse the outside wall from the top-left tip attachment down one straight leg, along the lower radius-\(R\) semicircle and up the right leg. Following the right radius-\(b\) terminal semicircle, return along the inside radius-\(r_i\) wall in reverse, then along the left terminal semicircle. The total period is \(P=4H+2\pi(a+b)>33.32\). The registration starts at the same true junction at each time.
+
+The [directed midpoint calculation](../scripts/r940_price_the_two_complete_planar_waist_curves_of_the_short_moving_U.js) gives \(\int\bar z_0\,dz_1\) within \(.00530\) in complex norm of \(-24.26624324+56.59438204\,i\). In particular \(B>30.78\). It uses \(524288\) equal cells. The integrand is globally 10-Lipschitz since \(|z_0|<9\), \(|z'_0|=|z'_1|=1\), \(|z''_1|\le1\) on all smooth portions, with matching first derivatives at joins. The midpoint quadrature error is therefore at most \(10P^2/(4\cdot524288)\). For the floating-point enclosure, midpoint and local arclength argument errors are below \(10^{-12}\) from the displayed bounded formulas. An uncertain junction choice within this tolerance costs at most \(2\cdot10^{-12}\) in position and tangent, by their matching values and local Lipschitz bounds. Degree-41 Taylor evaluation on \(|x|<3.142\) uses absolute term sum \(\le e^{3.142}<24\), truncation below \(3.142^{42}/42!\), and accumulated rounding below \(10^{-11}\) per sine or cosine. Even \(10^{-9}\) per complex integrand gives less than \(4\cdot10^{-8}\) after integration. Summing the floating values costs at most \(2\cdot10^{-7}\) in complex norm by the standard \(\gamma_N=Nu/(1-Nu)\) bound for binary64 with \(u=2^{-53}\); the program allows \(10^{-6}\) in addition to quadrature. The strict inequalities on \(B,P\) persist on the actual smooth waist curves.
+
+Apply the area estimate on each side of the waist, with \(r=.85\). Each side has area greater than \(30.78+.5(.85)(33.32)>44.94\) at exact equality and greater than \(30.78/1.00000101+.495(.85)(33.32)>44.79\) at one ppm. At the reference limit the hard half-annulus on each side has area \(.05P\). Its actual area tends to this value, since the exact material metric there is \((1-(\lambda u)^6\psi^5)^2ds^2+du^2\). The added positive-width crossings can be chosen arbitrarily narrow after the common parameters are fixed, so their areas tend to zero. Subtracting these actual hard areas, and choosing the approximations inside the strict margins, gives total area of the four free disks \(>86.5\) for exact equality or \(>86.2\) at one ppm. These estimates price the existing labels and geometry; adding a grid of new isometric pieces could move some of this area into the known part. Merely subdividing the section by additional outside-to-inside strips still leaves aperture diameters of order its transverse width.
