@@ -294,3 +294,23 @@ The sampled maximum over the whole set changes from 63.60231 to 53.33032 ppm wit
 - 14 — 692053b4cc38e55d27954d6ef6a32997357fd169b95c4bba7b890580b02418cd
 
 At each position separately select the signed eigenvectors reaching 94 percent of its own peak. Map each vector forward and normalize it in space. At the last resolution, station 2 gives 1216 upper and 999 lower slots, whose minimum opposite distance is .00221092. At station 9 all four selected slots are upper. At station 0 the two lists of lengths 4679 and 4262 do intersect in base points, but the largest absolute cosine found among opposite directions up to .001 apart is .018555 rounded up. These comparisons search only up to 64 nearest neighbors per query and use the sampled quadrant. At an 80 percent cutoff station 2 already has both signs at common points and a maximum observed opposite cosine above .999999 at distance up to .01. These finite scales do not establish any limiting collision, nor equicontinuity, nor a reach bound. The whole sequence remains far above the required tolerance and is still discrete in time.
+
+## Four real arcs after adding three independently resolved inside positions to each gap
+
+**Numerical evidence, unsuccessful.** [Free midpoints and four cubic bridges per gap](https://github.com/Rogerhu12/math-research-public/blob/0b8bb7204b5de41dee59651c024597c9d4fc6d06/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/0b8bb7204b5de41dee59651c024597c9d4fc6d06/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49156053521, archive 16695835213 SHA-256 19e1d76197df4d0ce1c6902d36017bd3ee2829fe5354aa593b03476719903817. Use the same seventeen base positions and the pointwise 86-step middle comparison, sampled price 32.650772 ppm on 135408 sites. In each of the four gaps, use the preceding fitted cubic as a seed at one, two and three quarters. Add separate position corrections there. Keeping those positions and the endpoints fixed, fit two physical fields for each of the four subarcs. Initialize them by exact cubic restriction before allowing separate updates.
+
+| labels | largest new vertex residual | highest vertex focal product | highest interior residual | highest interior focal product | continuous price at degrees 6, 12, 24 |
+| --- | ---: | ---: | ---: | ---: | --- |
+| 16 to 18 | 61.921 | 0.9962522 | 72.773 | 1.0119300 | 175.952, 76.854, 74.793 |
+| 9 to 11 | 132.317 | 1.0078573 | 167.783 | 1.0153442 | 319.271, 179.578, 173.050 |
+| 2 to 4 | 83.585 | 1.0028710 | 117.676 | 1.0044154 | 383.067, 139.913, 125.750 |
+| 0 to 2 | 196.339 | 1.0216516 | 350.591 | 1.0311007 | 616.168, 374.908, 362.480 |
+
+Residuals and prices are in ppm. The vertex and interior residuals use the original whitened operator norm of the difference from the chosen comparison. The interior columns sample 39 interior times per subarc. The focal product uses .298699. The last column includes endpoints and takes maxima of the time Bernstein control norms, with the comparison denominator bounded below by one minus the maximum comparison correction norm. This covers time only on the spatial grid and up to arithmetic errors. Even on the middle gap where all three added positions pass the sampled focal test the second and fourth subarcs lose it. On the outermost gap all three new positions already fail. The low error on the seventeen bases does not transfer to this refinement. New fits need to constrain curvature at the added positions and strictly inside the intervening arcs simultaneously.
+
+The SHA-256 values of short-left-right.npz in row order are
+
+- 8a905733dbb08cfcaa6986ff1f31e958b039be106ca1c3fc7b24157d9f44cb14
+- 3ba98262f4b673445a03fa38f07dc82ede6f80c09258d789f82a19e058842acd
+- 9cb530cabb0a2cc44996df39f72be19dbad9d2166711432e605befbf665bff5c
+- 0f54ae698c816e294b949b4a2a0c1b8f5715b505cf7055b25e7e29cd7e0cb25a
