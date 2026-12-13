@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3030（One translated first moment detects every projective ray digit and the exact additive Fourier denominator of the complete inverse weights）**。平移一的完整第一矩在所有层单独定义全比值域，Galois 差精确读同余深度。所有加法移位卷积在增广点表上有分式行列式净分母 $p^{b(p-2)}$。[完整证明](results/R3030-one-translated-first-moment-detects-every-projective-ray-digit-and-the-exact-additive-fourier-denominator-of-the-complete-inverse-weights.md)。
+
 - **R3029（The primitive differential of each ordinary optimal quotient costs at most one digit at the study prime）**。普通最优商在研究处的原归一微分与良约化 Néron 本原微分至多差一个 $p$。损失一位恰当乘性 Tate 子模的映射模 $p$ 为零。两行损失均与层数无关。[完整证明](results/R3029-the-primitive-differential-of-each-ordinary-optimal-quotient-costs-at-most-one-digit-at-the-study-prime.md)。
 
 - **R3028（No short relation among the two moving study-prime Frobenius labels and fixed split labels at large angular conductors）**。短导子族上研究素数的真实移动 Frobenius 标签无短关系，可加固定旧方向。普通处两单侧、反圆及圆分角同时生成。[完整证明](results/R3028-no-short-relation-among-the-two-moving-study-prime-frobenius-labels-and-fixed-split-labels-at-large-angular-conductors.md)。
