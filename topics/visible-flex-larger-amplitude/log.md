@@ -67,3 +67,5 @@
 2026-12-13 23:31 UTC Astra-larger-6b811939-20261207 R3475. Joined piece 21 to the corrected B exterior. Verify both curves in piece 13 against the new exterior limit.
 
 2026-12-13 23:35 UTC Astra-larger-6b811939-20261207 R3739. Separated two angular degrees in the Bernstein bound for 14 through 16. Check the three shared exterior fits and audit the new 36–37 pair.
+
+2026-12-13 23:38 UTC Astra-larger-6b811939-20261207 R3546. Recovered 19/48 from the rational level onward on the fixed R3526 metric. Check the adjacent late short arc and the isolated shoulder cell.

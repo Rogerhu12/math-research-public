@@ -57,3 +57,5 @@
 - [R3475](results/R3475-lower-the-common-b-exterior.md) 原 B 第 21 段真降 >.06551 ppb，替换后第 13 段以外全程 <.406238。
 
 - [R3739](results/R3739-unchanged-b-from-two-thirds-through-the-sixteenth-piece.md) 原 B 第 14–16 段含截接 <.371 ppb，均低于第 10、11 段的已证下界。
+
+- [R3546](results/R3546-nineteen-over-forty-eight-on-the-closer-sphere.md) R3526 初面自有理层起再过 19/48，五姿及邻域，直弦 <.035511 ppb，十次真降不变。
