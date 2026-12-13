@@ -69,7 +69,7 @@
   0.958,
   1
  ],
- "continuation": "Lift the whole 142-piece motion in a common space with a single frozen physical middle, using all joins, midpoints and two more interior interpolation nodes per cubic. Reprice each corrected time polynomial in the same material frame. Report the RMS separately from extremum coordinates.",
+ "continuation": "Retain the 142-piece real path and its metric as baseline. Add a positive linear interpolation of the true corrections on 310 subarcs of the first half. Preserve geometry and the old nodal norm as hard restrictions.",
  "perimeter_scale": 1.0477,
  "arclength_modes": [
   1.2862,
@@ -610,7 +610,7 @@
   "2a7d923374b8ac3164ad7c0965ece526bfca31caa5ed358f7879ecd0a741de09"
  ],
  "grid": {
-  "angular": 48,
+  "angular": 72,
   "add": [
    0.0521185,
    0.11699999999999999,
@@ -642,8 +642,8 @@
    0.69
   ]
  },
- "strata": 2550,
- "select": 1660,
+ "strata": 3190,
+ "select": 2460,
  "whole": [
   0.001,
   0.66,
@@ -654,24 +654,41 @@
  ],
  "offsets": [
   0,
-  0.214,
-  0.531,
-  0.852
+  0.137,
+  0.383,
+  0.596,
+  0.837,
+  0.9992
  ],
- "angular": 192,
- "parts": 2,
+ "angular": 240,
+ "parts": [
+  2,
+  8
+ ],
  "iterations": [
   [
-   0.0000019,
-   17,
-   0.73,
-   0.99895
+   0.0000013,
+   20,
+   0.765,
+   0.9981
   ],
   [
-   3.1e-7,
-   32,
-   0.76,
-   0.9991
+   9e-8,
+   36,
+   0.803,
+   0.99834
+  ],
+  [
+   6e-9,
+   55,
+   0.827,
+   0.99854
+  ],
+  [
+   1e-9,
+   62,
+   0.886,
+   0.99872
   ]
  ]
 }
