@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[弱标量能量与总面积转全谱](results/R940-weak-scalar-energy-and-total-area-recover-uniform-metrics-even-from-folded-degree-one-maps.md)。任折叠度一图，非负 Lip 测试只查半迹上余与总面积下亏 δ，同真物重标得全谱 O(δ¹ᐟ³)，材位 L² 同阶，原嵌入保 C⁰。直径 h 材块半迹积分后再取正部总计，代 δ+h²。 续真实离散顶点版。
+
 [双镜自由扭转、角拱及两条独立截面](notes/2026-12-13-2254-search-for-a-compressing-circle-action-on-a-torus-with-two-orthogonal-mirrors.md)。162 世界系数五起点误>.54，仅启发式失败。换变速纵线。
 
 [三镜只余极窄径窗](results/R940-three-mirrors-force-a-nearly-maximal-diameter-and-a-narrow-common-passage-for-all-interior-center-loops.md)。管归一，D>9.99059，5.04249<L≤5π/3。每条绕轴内心圈都须过同一横径<.389 的支撑区。 试双镜及变速纵线。
