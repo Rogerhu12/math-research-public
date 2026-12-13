@@ -37,3 +37,5 @@
 - [R3126](results/R3126-full-terminal-arc-through-both-prescribed-endpoints.md) R3082 十三姿末档接入 R3066 的完整末段，保留全时 reach>.3307、整程 <30.48 及 [.972,1] <.409 ppb。
 
 - [R3130](results/R3130-curvature-tests-on-every-final-subsegment.md) 沿 R3114 饱和直线段，每个终段都有带符号的高斯曲率积分约束，整段有严格定量缺口。
+
+- [R3134](results/R3134-eight-changed-b-positions-on-the-full-refinement.md) B 初面保留 R2874 五次全程严格下降，同时改动 R3107 两障碍姿态及另六姿。末档全程 reach>.3307，误差 <16.2 ppb。
