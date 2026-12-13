@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[任意重标都迫平圆跨越正肩](results/R940-two-side-marks-force-a-flat-circle-across-the-positive-shoulder-of-the-flared-shell.md)。增宽壳只留两侧标仍排 100 ppm，标容 .01，壳容 3 微单位。 由短径把同一平带上的两点迫到正带两边，续改两侧姿态以消此跨越。
+
 [增宽中段的平行扭壳](results/R940-a-flared-twisted-shell-passes-every-cross-end-chord-test-on-the-twelve-moving-marks.md) 仍有十二刚标、全时管大于 1 与 .303D。两端 36 对标任意两姿全路长大于另一姿弦长加 .05。 需处理中央大圆柱的材料旋转与两侧衔接。
 
 [四上标已迫行波中腰负曲率不匹配](results/R940-four-upper-marks-force-a-local-curvature-mismatch-and-prevent-transport-by-the-full-travelling-wave.md)。初中各容 Hausdorff 3 微单位，任意余标仍排 100 ppm，整程沿侧壁等距轴移也过长。 仅改底面不够，尚需上表实负区或换材标。
