@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3153（No density loss at polylogarithmic height and degree by using nonfaithful traces at a single auxiliary prime）**。非忠实固定角 $j$ 的真迹轨道在 $\ell\equiv1\bmod3j$ 上秩至少 $\varphi((\ell-1)/j)$。每个可用阶提供相同分裂质量；只用一处的 Frobenius 固定域，次数及高度仍为 $(\log q)^{1+\epsilon},(\log q)^{3+\epsilon}$，且完全恢复 R3141 密度。[完整证明](results/R3153-no-density-loss-at-polylogarithmic-height-and-degree-by-using-nonfaithful-traces-at-a-single-auxiliary-prime.md)。
+
 - **R3152（Adelic contraction on the original CM elliptic quotient forces periodicity and the sharp complex radius of an integral Bernoulli pole）**。原 CM 商上几乎处处积分且各处有正半径的有理芽，若沿复均匀化在全平面亚纯，则经有限倍映射成为该商上有理函数。[完整证明](results/R3152-adelic-contraction-on-the-original-cm-elliptic-quotient-forces-periodicity-and-the-sharp-complex-radius-of-an-integral-bernoulli-pole.md)。
 
 - **R3151（Every sufficiently deep rank-zero twist has the same full elementary primary group and reads the whole opposite socle）**。充分深的秩零扭曲其整个通常主部均被 $p$ 杀且对偶同构于固定 $X/pX$。每个对应的平移核等于该层整个 $p$ 挠群。[完整证明](results/R3151-every-sufficiently-deep-rank-zero-twist-has-the-same-full-elementary-primary-group-and-reads-the-whole-opposite-socle.md)。

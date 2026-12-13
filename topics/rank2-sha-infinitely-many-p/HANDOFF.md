@@ -34,14 +34,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3149：Polylogarithmic height and degree in the exact density test for the genuine Heegner point
-
-把原 $Y_b$ 余类真正全本原约化的精确密度保留固定正因子，同时将扩张次数压到 $(\log q)^{1+\epsilon}$、高度压到 $(\log q)^{3+\epsilon}$。证明用另一分裂素数处的同曲线点轨道、全标记上碰撞计数与 R3145。[完整证明](results/R3149-polylogarithmic-height-and-degree-in-the-exact-density-test-for-the-genuine-heegner-point.md)。
-
-### R3150：One genuine norm-kernel twist on the entire wild tower and every transverse support in a two-place wreath extension
-
-在野塔上以单一真范数核的 $\pi$-Selmer 群实现全部指定子位的严格核，差由范数相容真点剖分。每层另在一处及一辅助处允许分歧的圈积扩张中，所有支撑同时由真扭实现，维数各降两倍支撑大小，仍满射原 $\Sha[p]$。[完整证明](results/R3150-one-genuine-norm-kernel-twist-on-the-entire-wild-tower-and-every-transverse-support-in-a-two-place-wreath-extension.md)。
-
 ### R3151：Every sufficiently deep rank-zero twist has the same full elementary primary group and reads the whole opposite socle
 
 充分深的秩零扭曲其整个通常主部均被 $p$ 杀且对偶同构于固定 $X/pX$。每个对应的平移核等于该层整个 $p$ 挠群。[完整证明](results/R3151-every-sufficiently-deep-rank-zero-twist-has-the-same-full-elementary-primary-group-and-reads-the-whole-opposite-socle.md)。
@@ -49,3 +41,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3152：Adelic contraction on the original CM elliptic quotient forces periodicity and the sharp complex radius of an integral Bernoulli pole
 
 原 CM 商上几乎处处积分且各处有正半径的有理芽，若沿复均匀化在全平面亚纯，则经有限倍映射成为该商上有理函数。[完整证明](results/R3152-adelic-contraction-on-the-original-cm-elliptic-quotient-forces-periodicity-and-the-sharp-complex-radius-of-an-integral-bernoulli-pole.md)。
+
+### R3153：No density loss at polylogarithmic height and degree by using nonfaithful traces at a single auxiliary prime
+
+非忠实固定角 $j$ 的真迹轨道在 $\ell\equiv1\bmod3j$ 上秩至少 $\varphi((\ell-1)/j)$。每个可用阶提供相同分裂质量；只用一处的 Frobenius 固定域，次数及高度仍为 $(\log q)^{1+\epsilon},(\log q)^{3+\epsilon}$，且完全恢复 R3141 密度。[完整证明](results/R3153-no-density-loss-at-polylogarithmic-height-and-degree-by-using-nonfaithful-traces-at-a-single-auxiliary-prime.md)。
