@@ -282,3 +282,5 @@
 - 2026-12-13 21:54:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 [同时控所有半径](results/R940-a-good-scale-and-center-for-every-radius-without-a-curvature-modulus.md) 任意有界 Hessian 的图在固定次数二分内有一尺度与一中心，任意半径坏格面积代价≤ξR²。次数不依赖起始尺度。续作圆盘开关。
 
 - 2026-12-13 21:56:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 [浅图两套波](results/R940-two-planar-wave-formulas-for-a-graph-with-merely-bounded-Hessian.md) 好格同时保全向，任意格同一标量波可后选正交线及其切向原函数。下一步正应力统一选切向修正，并使整盘连续开关。
+
+- 2026-12-13 21:57:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任意有界 Hessian 图的全向开关](results/R940-continuously-switchable-full-expansion-on-every-bounded-Hessian-graph.md) 变半径保坏格与环边正应力，尾端缩小后才衰减，全向增益和开关损失可分别指定，尺度比有界。续拼任意全时厚球。
