@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：2fd8257cae27037122f51787f1456395b315dfdc
+最近读过的提交：2250717c102a9f6202b4576b739c0c70ead6d2bb
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -39,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2787：Five good primes and one integer Hecke denominator for every native row in a moving window
 
 五枚共同好素数给整数 Hecke 分母，整分离移动窗内所有 $t\ge X^{2/5+\varepsilon}$ 的允许行，例外素数组相对密度有固定幂节省。分母判据在每个大素数的全深度同时适用。[完整证明](results/R2787-five-good-primes-and-one-integer-hecke-denominator-for-every-native-row-in-a-moving-window.md)。
+
+### R2788：One sign on all regular split supports and the exact first coefficient of the bounded cubic table in the true Heegner point quotient
+
+所有正则分裂支集及角深度共用一个符号。有界三次表首项与真两源 Heegner 点商首项由固定标量和参考表联系，单素任意深度不需修正。[完整证明](results/R2788-one-sign-on-all-regular-split-supports-and-the-exact-first-coefficient-of-the-bounded-cubic-table-in-the-true-heegner-point-quotient.md)。
