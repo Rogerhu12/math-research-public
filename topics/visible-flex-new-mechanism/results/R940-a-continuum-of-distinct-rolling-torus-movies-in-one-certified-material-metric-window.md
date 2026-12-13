@@ -123,3 +123,17 @@ Three bounded-domain moments give a stronger test at an actual material time. Fo
 The last integral has degree at most 24 in each material variable on a quintic cell. A tensor product of two 25-point prime-field quadratures evaluates all five scalar moments of the original physical control nets exactly modulo 65521. The resulting cross product $W_1^3V_0^8-W_0^3V_1^8$ certifies different similarity classes if its residue is nonzero. A small independently calibrated torus checks the sign and all three transformation laws using a reflection, translation and dilation in one test.
 
 For the parameterized movies this invariant is rational in $\lambda$ near the certified initial parameter, since $V,M,I$ have degrees at most 3, 4 and 5. A nonzero endpoint cross product makes this rational function nonconstant. There is then a positive subinterval of the certified shape window on which its derivative has a fixed strict sign. The same holds in a positive time neighborhood by continuity. Independent shape choices confined to this smaller rectangle yield different similarity classes wherever they differ. The universal rolling dilation does not affect the test. The code tests knot 9 of the two period-transfer worlds and the midpoint of the first edge of the two initial-chord worlds separately.
+
+
+### A quantitative distance to the similarity orbit at an embedded time
+
+At each of the two certified midpoint images all five integrals have a common integer denominator dividing $60(14400d)^5\operatorname{lcm}(1,\ldots,25)^2$, where $d$ is the common rational control denominator. Each bounded domain lies in the rectangular box of its control extrema. Its box volume, the maxima of the three coordinate magnitudes and their squared sum give componentwise bounds for the five signed integrals. Chinese remainder reconstruction followed by an extra prime then gives their exact rational values. For the separate six-by-six calibration surface, direct one-dimensional polynomial antiderivatives give the five residues $(14947,0,0,54246,45312)$ modulo 65521.
+
+Let $S$ be the source image, $T$ the other image, and take an arbitrary positive similarity of $T$ at Hausdorff distance $h$ from $S$. Write $a$ for its scale and $r$ for a lower bound on both original reaches. A source diameter lower bound $d_-$ and target diameter upper bound $D_T$ give $a\ge(d_--2h)/D_T$. If $h<\min(r,ar)$, the two bounded domains differ only in the closed $h$-tube of $S$. This follows by testing the two connected deep components on either side of $S$ and the interior rolling ball of the target. The symmetric difference has volume at most $2h A_S$ on a torus.
+
+Put $v=\min(|V_S|,a^3|V_T|)$ and let $D_S$ bound the source diameter. The total variation of the normalized volume measures is at most $2h A_S/v$. The minimum expected squared distance to a point is attained at the centroid, and a centroid of either domain is within $D_S+2h$ of both domains. It follows from this variation bound and the derivative of $V^{-2/3}$ that
+\[
+\left|\frac{W_S}{|V_S|^{8/3}}-\frac{W_T}{|V_T|^{8/3}}\right|
+\le\frac{5}{3}(D_S+2h)^2\frac{2hA_S}{v^{5/3}} .
+\]
+Rational cube-root brackets and bisection give a distance bound with the first shape kept at its original scale and any similarity fitted to the second. Reversing the roles gives the corresponding bound in the other physical units. These comparisons use the original Euclidean volume distribution and allow arbitrary material registrations.

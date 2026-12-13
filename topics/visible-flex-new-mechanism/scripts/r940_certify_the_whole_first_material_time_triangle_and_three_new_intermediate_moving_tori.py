@@ -116,6 +116,11 @@ def main():
     inertia.validate()
     out['similarity_at_first_edge_midpoint']=inertia.compare(K[0]+K[1],Y[0]+K[1],2*d,2*d)
     print('first-edge midpoint exact physical moment comparison',out['similarity_at_first_edge_midpoint'],flush=True);save()
+    midmoment=inertia.separation_after_similarity(K[0]+K[1],Y[0]+K[1],2*d,2*d,min(cap,other)/10,out['similarity_at_first_edge_midpoint'])
+    out['exact_midpoint_inertia_and_similarity_distances']=midmoment
+    print('exact normalized inertia difference and two directed distances to the similarity orbit',
+          float(F(midmoment['normalized_second_moment_difference_lower'])),
+          [float(F(x)) for x in midmoment['source_world_Hausdorff_lower']],flush=True);save()
     out['physical_volume_cubic']=volume_polynomial(K[0],Y[0],K[1],d)
     print('signed volume derivative over the whole material-time triangle',
           out['physical_volume_cubic']['scaled_shape_derivative_lower'],
