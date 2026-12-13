@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 6f0648c03ceb51968ebd3df8a353cc1164c1463e
+Latest README comparison: c67d45e2bb2364cb21dcb034a35d4e14acecd919
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/4608c4be6b84ba75dda2d398227b287fb888e1ef/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -45,3 +45,5 @@ Latest README comparison: 6f0648c03ceb51968ebd3df8a353cc1164c1463e
 [R3107](results/R3107-rational-peak-and-shared-clock-changes.md) B 的有理末档真峰 >3.10349449 ppb；保留 .697、.703125 原姿的任意缩放仍超标，需改变共享位置。
 
 [R3094](results/R3094-thick-fine-motion-with-both-windows.md) B 不裁剪两段的末档全时 reach>.3307、峰 <36.7 ppb。另一 R2698 初面保留十三姿与扩张弧，三档全厚，整程真峰两降均 >13.5 ppb。
+
+[R3099](results/R3099-reopening-the-rational-interiors.md) B 有理段 8、9、13 保持旧锚点，分段三次新位移的双网峰分别 <.448、.872、.996 ppb，尚未覆盖连续域。
