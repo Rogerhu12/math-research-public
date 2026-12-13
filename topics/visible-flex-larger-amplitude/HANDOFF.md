@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 9c46128e739aa6aa2662e271669c146c7651d9ad
+Latest README comparison: 6f80616267e46c35efce99c8bd6e95f2b27cf3c0
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/4608c4be6b84ba75dda2d398227b287fb888e1ef/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -27,3 +27,5 @@ Latest README comparison: 9c46128e739aa6aa2662e271669c146c7651d9ad
 [R3089](results/R3089-simultaneous-strict-time-drops.md) R2698 十钟同三档，扩张闭弧真峰由 >182.4 经 (2,26.2) 至 <.01 ppb，整程由 >182.4 经 (31.83,182.2) 至 <30.48 ppb，三档全时厚。
 
 [R3112](results/R3112-exact-bounded-height-interpolation.md) R3088 的有界高度插值改为含梯度的充要条件，可精确转为锥约束并与 R3104 的连续时间检验合并。
+
+[R3071](results/R3071-fixed-material-direction-through-the-whole-motion.md) R2698 和 R3018 度量下分别有全时同方向欠长。R3074 同一初面整时真峰比未传输的有理版本低超过 115.179 ppb。

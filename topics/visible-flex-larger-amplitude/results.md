@@ -33,3 +33,5 @@
 - [R3089](results/R3089-simultaneous-strict-time-drops.md) R2698 十钟同三档，扩张闭弧真峰由 >182.4 经 (2,26.2) 至 <.01 ppb，整程由 >182.4 经 (31.83,182.2) 至 <30.48 ppb，三档全时厚。
 
 - [R3112](results/R3112-exact-bounded-height-interpolation.md) R3088 的有界高度插值改为含梯度的充要条件，可精确转为锥约束并与 R3104 的连续时间检验合并。
+
+- [R3071](results/R3071-fixed-material-direction-through-the-whole-motion.md) R2698 和 R3018 度量下分别有全时同方向欠长。R3074 同一初面整时真峰比未传输的有理版本低超过 115.179 ppb。
