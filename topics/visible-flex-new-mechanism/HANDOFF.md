@@ -2,13 +2,13 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：5a988a7c6052c569058856bf5891bda5a9ca63ef。
+最近已读公开根与本题 README 的提交：7d9412a063e5b99a1a8dc7111a2bf7808a483cb2。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
 ## A root　同一真实闭球
 
-[十四阶厚球](results/R940-five-simultaneous-amplitude-matches-on-a-smooth-sphere-with-a-067-tube.md) 五维区间真零，D<5.758、管>.67、C约2.699，误O(e¹⁵)。续实幅。 [实端改纬圈g](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 十五层首姿联拟后剩.558，焦积2.001，轴比.297。续角变g。
+[十四阶厚球](results/R940-five-simultaneous-amplitude-matches-on-a-smooth-sphere-with-a-067-tube.md) 五维区间真零，D<5.758、管>.67、C约2.699，误O(e¹⁵)。续实幅。 [十六层实更新](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 四项行列式66088897次取样.961985 ppm，焦积.99710。续区间及全管。
 
 [142段分镜支撑](results/R940-the-actual-142-piece-movie-has-strict-support-on-each-mirror-half.md) 整球无中心，改上下±.68后全时全材支撑>.012，分片应力可用。续固定g优化。
 

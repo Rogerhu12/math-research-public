@@ -172,3 +172,5 @@
 - 2026-12-13 19:47:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 [十五层五姿全材](results/R940-five-positions-on-the-whole-material-sphere-to-1-035-ppm.md) 288414面板共g误<1.035 ppm，仅v=.15625至.162内五面板及镜像未证1 ppm。续局部实修正和加姿。
 
 - 2026-12-13 19:47:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [双板间九带](results/R940-an-exact-translation-between-two-plates-joined-to-an-embedded-sphere-with-one-free-disk.md) 固定正宽，余一盘，六姿小球，D初<7.71、管>1，竖移v给两变化≥v/2。续补盘及放大。
+
+- 2026-12-13 19:54:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十六层实更新](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 四项行列式66088897次取样.961985 ppm，焦积.99710。续区间及全管。

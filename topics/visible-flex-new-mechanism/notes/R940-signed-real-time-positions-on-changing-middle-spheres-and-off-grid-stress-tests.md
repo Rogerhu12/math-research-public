@@ -234,3 +234,19 @@ In central orthonormal coordinates the trial target is $I+T$. Divide the maximum
 | 0 to 2 | 792.374 | 331.838 | 277.275 | 243.600 | 1.058575 | 1ff81e11cc1eaabc8364d185efe033c3a523d953306844da86f6e3cb96c75c5a |
 
 The fit misses the focal threshold in all four gaps. The long first interval has the largest Gram excursion. A design using additional movable intermediate positions and short arcs can redistribute both costs.
+
+## Sixteenth physical correction with the full determinant test at every accepted step
+
+**Numerical evidence.** [Physical fit and complete determinant prices](https://github.com/Rogerhu12/math-research-public/blob/eee2f36125fc431c914a2914126273580ac5dadb/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/eee2f36125fc431c914a2914126273580ac5dadb/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49147782803, archive 16693264218 SHA-256 e78a14a5646914ec71dbfbfd685e11c8b918650ad3c71596169b5345ff00be19. Use the fifteen-layer controls of the [all-material certificate](../results/R940-five-positions-on-the-whole-material-sphere-to-1-035-ppm.md). The additional regular three-coordinate cubic grid uses 192 angular intervals, the specified 117 additional radial knots and an independent exchange-symmetric change of the middle. Output local-0.npz SHA-256 cf80568159958aa2f18aeebb2bb4ac0f736d21a25fe82d5809617f6c932f3858.
+
+For each point reprice the five actual tensors in the same frame. The test first maximizes the absolute pencil eigenvalues for pairs $(G_i-G_j,G_i+G_j)$. It also compares
+$$
+ (1-\eta^2)\sqrt{-\det(G_i-G_j)}\sqrt{-\det(G_k-G_l)}
+ \quad\text{with}\quad h_{ik}h_{jl}+h_{il}h_{jk},
+ \quad h_{ik}=\sqrt{\det(\eta(G_i+G_k)-(G_i-G_k))},
+$$
+for the unordered indefinite pairs in the code and bisects above the pair maximum if the former exceeds the latter. The code scales prices by a million. This is a floating diagnostic. The step merit, including physical penalties, ended at .913213 in ppm units and is not an upper bound.
+
+At 1421390 fit sites, ten updates take the largest determinant price from 1.01661543 to .91584038 ppm. The last worst site has $v=.00221954$, angle .08648730 and indices $(1,4,1,3)$ in the order $0,9,18,36,27$. At this site the pairwise price alone was .91069817. Even at $v=.20495712$, angle .50349632, a pairwise price .77354667 becomes .89965219. The independent comparison by 60 iterations of spectral projections gives a sampled upper estimate .93256104 ppm. The fitted gap .896451732697 divided by twice the sampled initial radius 1.493014336832 gives .30021538 to within .000001.
+
+Repeat the angular sweep over the 10080 subdivisions of one quadrant, with both ends and the exchange axis included in the batches, at 19 radial offsets per span. Counts include repeated axes. Each sweep evaluated 66088897 prices. Before the change there were 256 above one ppm, peaking at $v=.15725195$, $\theta=2256\pi/20160$, between 27 and 9. Afterwards none exceeded one. The largest was .96198468 ppm between 0 and 36 at $v=.20916,\theta=.6047877524$. 29380427 evaluations exceeded the pairwise diagnostic by more than .00001 ppm. The maximum reported focal product for .298654 was .99709979. Full interval verification, the other time positions and a frozen target sequence are still needed.
