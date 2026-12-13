@@ -75,3 +75,5 @@
 - [R3252](results/R3252-simultaneous-steps-through-the-clocks-and-the-later-cartesian-correction.md) 原球 393 钟的两种背景与新位移可共同插值，给出严格降幅。
 
 - [R3328](results/R3328-balancing-after-the-fifteen-cartesian-intervals.md) 原球同步修正后只动两钟的比例，整程 <1.405704399 ppb。
+
+- [R3344](results/R3344-sharpening-the-unchanged-exterior-of-the-cartesian-correction.md) 原球 393 钟修正后，整程 <1.380495 ppb，调两钟后 <1.380489366。
