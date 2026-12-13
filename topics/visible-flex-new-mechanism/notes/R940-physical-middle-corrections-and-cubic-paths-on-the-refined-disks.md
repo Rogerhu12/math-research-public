@@ -398,3 +398,22 @@ At 719576 test sites the pair difference in the whitened frame divided by two pl
 | 24 | 0.4128020 | 2.3243051 | 0.2890664 | 0.056428515 | 1.1283092 |
 
 The held-out meridian uses nine offsets per interval and the quadrant has 167 equal angular intervals. At level 23 both the height and the horizontal support checks fail near the pole and the strain maximum lies near meridian .29215. At the last level the curvature failure is larger. These are diagnostics of fitted single surfaces only. At level zero the off-waist difference .111998 exceeds three times the full waist height swing .030969. This gain over testing only the waist does not persist with sufficiently small residuals in this direct continuation. SHA-256 of radial-0.npz and radial-23.npz are 7e809e07c81aebcdcd18ebb6def91c71d597e139bd2096061b75a951041e1d99 and 7726c3838b8eec4f4b7e44dd0619dc4b23c993e31e42c8295bb750c0b56c6228.
+
+## Optimizing a bent polar disk on the complete reflected sphere
+
+**Numerical evidence.** Use [the Cartesian meridian fit](https://github.com/Rogerhu12/math-research-public/blob/4eb4949368013eb390da59e497512434c55c2be2/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/4eb4949368013eb390da59e497512434c55c2be2/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49115151810, archive 16676303463 SHA-256 9819ba828fe3347f9e632c682f5595ba202cc007156b8540edd99b540853c55d. Initialize with intrinsic disk radius 2.58, cylindrical bend of radius 1.06 at the pole and height 4.08, then interpolate by cubics to a 4.31 by 3.58 pair of axial radii at the mirror. The position scale is 3.36. Use planar reflection through the mirror and no interchange. Clamp the mixed polar jet. Vary the full meridian functions in 28 quintic intervals with angular modes through 31, fitting a common diagonal axisymmetric metric with the same height-sensitive gap pressure as in the interchanging test. Each level uses the preceding output and the station is free. Divide the axial difference in space by twice the sampled maximum norm.
+
+| level | station from waist | horizontal difference | unsigned height difference | ratio | peak relative strain | focal product |
+|---|---|---|---|---|---|---|
+0 | 0.4267500 | 0.8248916 | 0.3582117 | 0.3019561 | 0.0776542 | 1.0831849
+1 | 0.4217500 | 0.8259689 | 0.3546688 | 0.3015613 | 0.0719132 | 1.0962997
+2 | 0.4217500 | 0.8267150 | 0.3516311 | 0.3012391 | 0.0682440 | 1.0905198
+3 | 0.4126071 | 0.7878495 | 0.3406664 | 0.2877993 | 0.0568689 | 1.1048940
+4 | 0.4126071 | 0.7114111 | 0.3166738 | 0.2612159 | 0.0392049 | 1.0819922
+5 | 0.3986428 | 0.6355829 | 0.2909326 | 0.2344052 | 0.0290371 | 1.1011110
+6 | 0.3986428 | 0.5522031 | 0.2580966 | 0.2046341 | 0.0169895 | 0.9981845
+7 | 0.4073214 | 0.4511069 | 0.2154003 | 0.1680891 | 0.0071157 | 1.0021662
+8 | 0.3910357 | 0.3915528 | 0.1893290 | 0.1462517 | 0.0021647 | 0.9949781
+9 | 0.3910357 | 0.3612470 | 0.1714787 | 0.1344320 | 0.0009937 | 1.0531913
+
+At level two both components remain substantial. The ratio .301239 coexists with a severe failure of both the metric and the focal test. Even the smaller gap at level eight has peak strain .00216. Independent sampling uses nine longitudinal offsets per interval and 243 angular stations per quadrant. The SHA-256 for radial-2.npz is 4cce75e7ca7f7133d5698fd34edf098f7c1cbe3f40ba6eac3e8deaeae26de1f3. This descent from a bent disk does not itself reach the large-amplitude regime at the required tolerance.
