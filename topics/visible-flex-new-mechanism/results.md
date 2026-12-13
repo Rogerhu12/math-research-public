@@ -398,3 +398,5 @@
 - 已证明 [真物横翼](results/R940-physical-width-wings-at-prescribed-interior-stations-of-the-twisted-sphere-with-one-free-disk.md) 任有限预选内站可伸出与总格数无关的两侧共g刚翼，连接十二标，余一盘。需换低壁增加内距。
 
 - R940 已证明 [侧标排整条底边](results/R940-one-side-mark-excludes-the-entire-opposite-lower-rounding-of-the-travelling-box.md) 保一侧时对端底圆角全域e>.0036，七标中心足>.221，均容.002。须改初壁或整段移足。
+
+- [六鞍接头装入完整双返盘，任意有限真实卵站的竖线与端架全时字面精确](results/R940-a-fixed-metric-saddle-belt-has-all-prescribed-oval-generators-inside-two-complete-thick-disks.md)。中央高.60环的同一真g可令负K覆盖>1−η；两个完整盘同一材料面积形式，D₀<3.130，管>.318，末材>.314D₀兼去标正。外盘余环还需全谱。
