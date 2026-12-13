@@ -1,0 +1,519 @@
+name: Enclose the short-time exterior conflicts and test common displacements
+on:
+  push:
+    branches: [larger-6b811939-physical-1049]
+    paths: [.github/workflows/larger-6b811939-subdivide-active-exterior-cells-and-test-a-common-initial-field.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  polar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 42
+    env:
+      OPENBLAS_CORETYPE: Haswell
+      OPENBLAS_NUM_THREADS: 2
+      OMP_NUM_THREADS: 2
+    steps:
+      - name: Pull main and read the governing README differences
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff --exit-code "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: new-fit-input
+          run-id: 48899753979
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: actual-secant-movie-3
+          run-id: 48946298906
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/seed
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: canonical-393-physical-position-movie
+          run-id: 48971977412
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/upper
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: native-393-closed-basis
+          run-id: 48976802459
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/compiled
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: spatial-fourth-195-*
+          run-id: 48881638158
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/curv
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: whole-native-197-gram-*
+          run-id: 49073264300
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/archive
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: closed393-*-*-*
+          run-id: 48985260262
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/archive
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: all-prolonged-393-*
+          run-id: 49040615146
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/archive
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: geometric-middle-197-*
+          run-id: 49062628275
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/archive
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: precision-393-exterior-*
+          run-id: 49118422933
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/prior
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: all-393-signed-and-variance-reduction
+          run-id: 49118422933
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/prior
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: sharper-exterior-393-*
+          run-id: 49133562262
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/second
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: balanced-393-full-exterior
+          run-id: 49133562262
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/second
+      - uses: actions/download-artifact@v4
+        with:
+          name: closed-393-outside-9-32
+          run-id: 49139314805
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/outside
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: outside-signs-393-*
+          run-id: 49139314805
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/marks
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: trimmed-signs-393-*
+          run-id: 49142145579
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/trimmed
+      - uses: actions/download-artifact@v4
+        with:
+          name: sharper-stitched-393
+          run-id: 49142145579
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/stitched
+      - name: Enclose all time blocks and evaluate the common-field obstruction
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          cd "$RUNNER_TEMP/data"
+          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cp ../compiled/native393.py native393.py
+          python - <<'WRITE'
+          from pathlib import Path
+          import hashlib
+          def read(directory,name,expected):
+              f=next(Path('../'+directory).rglob(name))
+              source=f.read_text().rstrip()+'\n'
+              assert hashlib.sha256(source.encode()).hexdigest()==expected
+              return source
+          def save(name,s):
+              compile(s,name,'exec')
+              Path(name).write_text(s)
+          s=read('outside','collect.py','fe7d1a492212ae2e9dc72f44c14265894a29685a02b0b1554dcfe9772241a0ff')
+          save('collect.py',s.replace('def read():','def old():')+'\n'+r'''def read():
+              from bisect import bisect_left,bisect_right
+              rows,sources,checks=old()
+              file=next(Path('../outside').rglob('outside-393.json'))
+              assert sha(file)=='7aa8f948ae38482cea826da590b146cfd58483449561281f47f20db9e649858d'
+              baseline=json.loads(file.read_text());assert baseline['sources']==sources
+              for p in range(4):
+                  f=next(Path('../marks').rglob('outer-patch-393-%d.json'%p))
+                  assert sha(f)==baseline['proof'][f.name]
+                  q=json.loads(f.read_text());assert q['sources']==sources and q['part']==p
+                  for d,i,r,vals in q['patch']:
+                      x=rows[d,i];assert r==x['r']
+                      for j,(price,b,*_) in vals.items():
+                          t=int(j);x['todo'].remove((t,p))
+                          assert price==min(x['old'][t],max(b))
+                          x['signed'][t]=[min(z,s+x.get('extra',0.)) for z,s in zip(x['signed'][t],b,strict=True)]
+              assert all(not x['todo'] for x in rows.values())
+              sources.update(baseline['proof']);sources[file.name]=sha(file)
+              bins=[[] for _ in range(392)]
+              for (d,i),r in rows.items():
+                  for t,(a,b) in r['signed'].items():
+                      bins[t].append((d,i,a,b))
+              assert baseline['full']==[[max(a for _,_,a,b in g),max(b for _,_,a,b in g)] for g in bins]
+              ext=[k for k in range(392) if k<9 or k>=32]
+              def threshold(T):
+                  scale=[]
+                  for k in range(393):
+                      if k in (0,392) or 9<=k<=32:
+                          scale.append(0.);continue
+                      trials=bins[k-1]+bins[k]
+                      if max(max(a,b) for _,_,a,b in trials)<=T:
+                          scale.append(0.);continue
+                      lo=max(-.36,max(a-T for d,i,a,b in trials if d))
+                      hi=min(.36,min(T-b for d,i,a,b in trials if d))
+                      if lo>hi:return None
+                      intervals=[(max(lo,a-T),min(hi,T-b)) for d,i,a,b in trials if not d and a+b<=2*T and a-T<=hi and T-b>=lo]
+                      L=sorted(a for a,b in intervals);R=sorted(b for a,b in intervals)
+                      def score(q):return (-bisect_right(L,q)+bisect_left(R,q),abs(q),q)
+                      scale.append(min([lo,hi,max(lo,min(0.,hi)),*L,*R],key=score))
+                  todo=[]
+                  for t in ext:
+                      mn,mx=min(scale[t:t+2]),max(scale[t:t+2])
+                      for d,i,a,b in bins[t]:
+                          w=max(a-mn,b+mx)
+                          if w>T+1.e-10:
+                              if d:return None
+                              todo.append((-w,d,i,t,T+mn-.009,T-mx-.009))
+                  return scale,todo
+              for j in [102,104,106,107,108,109,110,112,114,116,117]:
+                  probe=threshold(j/100-.00001)
+                  if probe is None:continue
+                  scale,todo=probe
+                  print('OUTSIDE_NEEDS',j,len(todo),sum(q!=0. for q in scale),flush=True)
+                  if len(todo)<=1090:break
+              assert len(todo)<=1090
+              groups={}
+              for _,d,i,t,a,b in sorted(todo):
+                  groups.setdefault((d,i),[]).append(t)
+                  rows[d,i].setdefault('aim',{})[t]=(max(a,.65),max(b,.65))
+              occupied=[0,0,0]
+              for key,clocks in sorted(groups.items(),key=lambda pair:-len(pair[1])):
+                  p=min(range(3),key=occupied.__getitem__)
+                  occupied[p]+=len(clocks)+1
+                  rows[key]['todo']=[(t,p) for t in clocks]
+              print('PACKED_STRIPES',len(groups),len(todo),occupied,flush=True)
+              print('PLANNED_EXTERIOR',j,len(todo),sorted(todo)[:8],flush=True)
+              return rows,sources,checks''')
+          r=read('marks','refine.py','c1bd84c1c2c3e1dd34fbea38da46838d52028432b5352c58e30d29e456afdc6b')
+          l=r.index('def corrections_shoulder(');h=r.index('def cap_maps(')
+          r=r[:l]+r[l:h].replace('393','len(anchors)')+r[h:]
+          r=r.replace('        else:C,_=corrections_shoulder(rr,mid,ck,kfields,anchor)',r'''        else:
+                      assert l>=native[jm] and r<=native[jm+1]
+                      ks=sorted(set(todo)|{t+1 for t in todo})
+                      values,_=corrections_shoulder(rr,mid,ck,[v[ks] for v in kfields],anchor[ks])
+                      C=dict(zip(ks,values,strict=True))''')
+          r=r.replace('C[it,:,None]','C[it][:,None]').replace('C[it+1,:,None]','C[it+1][:,None]')
+          r=r.replace('ef+=2.3e-15','ef+=1.6e-14').replace('Y=splitdot(coeff.reshape(6,-1,129),Q)','Y=(coeff.reshape(6,-1,129)@Q)')
+          r=r.replace('outer-patch-393-','trim-393-')
+          assert 'dict(zip(ks' in r and 'Y=(coeff.reshape' in r and 'ef+=1.6e-14' in r
+          r=r.replace('set(todo)|{t+1 for t in todo}','set(todo)|set(anchors)|{t+1 for t in todo}')
+          r=r.replace('if len(indices)==0:return float(C.max()),','slots=np.minimum(C,threshold).reshape(8,4,-1).max((1,2))\n    if len(indices)==0:return slots,')
+          r=r.replace('        worst=max(worst,keep)','        slots[b0[0]]=max(slots[b0[0]],keep)\n        worst=max(worst,keep)')
+          r=r.replace('return max(safe,worst)+2e-18','return slots+2e-18')
+          r=r[:r.index("                details['second_order_only_ppb']")]+r'''                bounds=[threshold+(w-threshold+2.e-16)/(1.-kk if w-threshold+2.e-16>=0 else 1.+kk) for w in mx]
+                          answers.append([float(x*1.e9+1.e-7) for x in bounds])
+                          # Lower bound against the original metric for each sampled direction.
+                          node=top3(V)
+                          rel=node-eta-2.e-17
+                          lower=(threshold+np.minimum(rel/(1.+kk),rel/(1.-kk)))*1.e9-1.e-7
+                          scl=((1.-u)*qnum[it]+u*qnum[it+1])/K
+                          actual=(1.+scl[:,None,None])*lower+sig*1.e9*scl[:,None,None]-1.e-7
+                          at=tuple(map(int,np.unravel_index(actual.argmax(),actual.shape)))
+                          k,r0,h=at
+                          witness=[float(actual[at]),disk,i,it,si,k,r0,h,float(rr[r0].mid()),float(u[k]),NR,float(lower[at])]
+                          witnesses.append(witness)
+                          for j in range(33):
+                              key=(it,j,si)
+                              levels[key]=max(levels.get(key,-100.),float(lower[j].max()))
+                          if not disk and (si==0 or witness[0]>.87):
+                              study=copy_check(A,AE,C,es,end,Q,W,i,rr,NR,r0,h)
+                              if study:
+                                  winner=max(study,key=lambda q:q['margin'])
+                                  copies.append(winner)
+                                  if winner['margin']>max([o['margin'] for o in copies[:-1]],default=-2.):
+                                      print('COPY_DIRECTION',i,it,r0,h,winner['v'],winner['low'],winner['loss'],winner['margin'],flush=True)
+                      rec['proof'][it]=list(zip(*answers,strict=True))
+                      nchecked+=1
+                      if nchecked%18==0:print('FINE_TIME',disk,nchecked,max(witnesses),flush=True)
+              return [[disk,i,v['r'],v['proof']] for i,v in oldrows.items() if v['proof']]
+
+          '''
+          r=r'''from pathlib import Path
+          from fractions import Fraction as F
+          from bisect import bisect_left,bisect_right
+          import collect,hashlib,json,math
+          def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+          D=10**9
+          K=2**55
+          def up(v):return math.nextafter(float(v),math.inf)
+          def down(v):return math.nextafter(float(v),-math.inf)
+          f=next(Path('../stitched').rglob('stitched-393.json'))
+          assert sha(f)=='6142c63eb6a7995899e027d22f69666b4be9825c30bd3ebed0e8acbcdc5f4ec6'
+          doc=json.loads(f.read_text())
+          assert doc['den']==K
+          qnum=doc['exterior']['qnum']
+          assert not any(qnum[9:33])
+          anchors=sorted({0,1,6,8,32,188,189,190,203,221,228,392,*range(38,390,23)})
+          def choose():
+              rows,sources,checks=collect.read()
+              assert sources==doc['sources']
+              for p in range(3):
+                  f=next(Path('../trimmed').rglob('trim-393-%d.json'%p))
+                  assert sha(f)==doc['proof'][f.name]
+                  o=json.loads(f.read_text());assert o['part']==p and o['sources']==sources
+                  for d,i,r,vals in o['patch']:
+                      rec=rows[d,i]
+                      assert rec['r']==r
+                      for j,(price,b,*_) in vals.items():
+                          t=int(j);rec['todo'].remove((t,p))
+                          assert price==min(rec['old'][t],max(b))
+                          rec['signed'][t]=[min(z,y+rec.get('extra',0.)) for z,y in zip(rec['signed'][t],b,strict=True)]
+              bins=[[] for _ in range(392)]
+              for (d,i),rec in rows.items():
+                  assert not rec['todo']
+                  for t,(a,b) in rec['signed'].items():
+                      bins[t].append((d,i,t,a,b))
+              assert doc['table']==[[max(g[3] for g in z),max(g[4] for g in z)] for z in bins]
+              for t in range(9,32):bins[t]=[]
+              def plan(T):
+                  qs=[]
+                  for k in range(393):
+                      sample=[p for z in bins[max(0,k-1):k+1] for p in z]
+                      if k in (0,392) or 9<=k<=32 or max(max(a,b) for d,i,t,a,b in sample)<=T:
+                          qs.append(0.);continue
+                      pairs=[(a-T,T-b) for d,i,t,a,b in sample if a+b<=2*T]
+                      L=sorted(z[0] for z in pairs);R=sorted(z[1] for z in pairs)
+                      def score(v):
+                          return bisect_left(R,v)-bisect_right(L,v),abs(v),v
+                      qs.append(min([0.,*L,*R],key=score))
+                  todo=[]
+                  for z in bins:
+                      for d,i,t,a,b in z:
+                          x,y=qs[t:t+2];u,v=a-min(x,y),b+max(x,y)
+                          if max(u,v)>T+1.e-10:todo.append((d,i,t,T+min(x,y),T-max(x,y),max(u,v)))
+                  return todo
+              selected={}
+              for target in [1.092,1.089,1.085,1.081,1.078,1.073,1.067,1.061,1.055,1.049]:
+                  todo=plan(target-.00001)
+                  print('LOCAL_PRESSURE',target,len(todo),sum(d for d,*_ in todo),flush=True)
+                  for d,i,t,a,b,w in sorted(todo,key=lambda o:-o[-1]):
+                      key=(d,i,t)
+                      if key in selected or len(selected)<125:selected[key]=(max(.61,a-.016),max(.61,b-.016))
+                  if len(selected)==125:break
+              print('FIRST_CONFLICTS',list(selected.items())[:16],flush=True)
+              for d,i,t in selected:
+                  rows[d,i]['todo'].append((t,0));rows[d,i].setdefault('aim',{})[t]=selected[d,i,t]
+              return rows,selected
+
+          def copy_check(A,AE,C,es,end,Q,W,i,rr,nt,rad,ang):
+              from scipy.optimize import linprog
+              result=[]
+              base=[];err=[]
+              for k in anchors:
+                  s=es[k]
+                  a=A[s][:,rad]
+                  B=end[k,:,None]
+                  z=splitdot(a,B)[...,0]
+                  e=float((AE[s][:,rad]@abs(B)+1.7e-15*(abs(a)@abs(B))+1.e-28).sum(1).max())
+                  co=C[k][:,rad,:].copy();co[:,:58]+=z
+                  mass=float(abs(co).sum(1).max());assert mass<32.
+                  raw=splitdot(co[:,None,:],Q[:,:,ang:ang+1])[:,0,0]
+                  assert abs(raw).max()<8
+                  base.append(raw)
+                  err.append(e+2.5e-15*mass+5.e-15)
+              base=np.asarray(base)
+              m=np.sqrt(1.+np.array([qnum[k] for k in anchors])/K)
+              for v in [(1.,0.),(0.,1.),(1.,1.),(1.,-1.)]:
+                  vec=m[:,None]*(v[0]*base[:,:3]+v[1]*base[:,3:])
+                  val=(vec.astype(np.longdouble)**2).sum(1)
+                  rhs=np.asarray((val-val[0])*D,dtype=float)
+                  delta=vec-vec[0];norm=np.maximum(abs(delta).max(0),1.e-24)
+                  mat=np.c_[delta.T,-delta.T]/norm[:,None];c=np.r_[-rhs,rhs]
+                  L=len(base)
+                  lp=linprog(c,A_eq=np.vstack((mat,np.ones(2*L))),b_eq=[0.,0.,0.,1.],method='highs')
+                  if not lp.success:continue
+                  weight=lp.x[:L]-lp.x[L:]
+                  assert abs(weight).sum()<=1.00001
+                  # Direct interval evaluation on the exact binary64 witness.
+                  def direction(k,r):
+                      b=base[k];j=anchors[k]
+                      return (1+arb(qnum[j])/K).sqrt()*(v[0]*ex(b[r])+v[1]*ex(b[3+r]))
+                  y=[[direction(k,r) for r in range(3)] for k in range(L)]
+                  def length(z):return sum(t*t for t in z).sqrt()
+                  r=[length(z) for z in y]
+                  e=[(abs(v[0])+abs(v[1]))*ex(c)*arb('1.734') for c in err]
+                  a=r[0]-e[0];b=r[0]+e[0]
+                  if not a>arb('.0001'):continue
+                  w=list(map(ex,weight))
+                  h=sum(abs(x) for x in w)
+                  if not h>arb('.05'):continue
+                  offset=sum(x*(t*t-r[0]*r[0]) for x,t in zip(w,r))
+                  defect=sum(abs(x)*((2*t+u)*u+(2*r[0]+e[0])*e[0]) for x,t,u in zip(w,r,e))
+                  L0=D*(abs(offset)-defect)/(h*b*b)
+                  if not L0>0:continue
+                  dg=[sum(x*(z[j]-y[0][j]) for x,z in zip(w,y)) for j in range(3)]
+                  rem=sum(abs(x)*(u+e[0]) for x,u in zip(w,e))
+                  # M is the stretch of the new initial vector relative to the old one.
+                  M0=2*D*(length(dg)+rem)/(h*a)
+                  low=down(L0.lower());loss=up(M0.upper())
+                  if not math.isfinite(loss):continue
+                  result.append(dict(radial=rad,angle=ang,r=float(rr[rad].mid()),strip=i,order=nt,v=v,low=low,loss=loss,
+                                     margin=low-5*loss-.16,weight=weight.tolist(),basis=base.tolist(),errors=err))
+              return result
+
+          '''+r+r'''def solve(rows,lock=False):
+              pairs=[]
+              for k in range(8*392+1):
+                  a,b=[max(z) for z in zip(*rows[max(k-1,0):k+1],strict=True)]
+                  assert min(D-a,D+b)>0
+                  def cost(n):
+                      q=F(n,K)
+                      return max(a-q*(D-a),b+q*(D+b))
+                  center=K*(a-b)/(2*D+b-a)
+                  i=center.numerator//center.denominator
+                  pinned=k in (0,392*8) or 9*8<=k<=32*8
+                  L=cost(0) if pinned else cost(center)
+                  choices=[0] if pinned else [i,i+1]
+                  best=min(choices,key=lambda j:(cost(j),abs(j)))
+                  assert abs(F(best,K))<F('6e-9')
+                  pairs.append([best,cost(best),L])
+              top=max(t for n,t,l in pairs)
+              lower=max(l for n,t,l in pairs)
+              # Reduce the count of changed poses, then their absolute amplitudes.
+              use=[];bounds=[]
+              for k,(n,z,l) in enumerate(pairs):
+                  a,b=[max(v) for v in zip(*rows[max(k-1,0):k+1],strict=True)]
+                  x=K*(a-top)/(D-a);y=K*(top-b)/(D+b)
+                  lo=-((-x.numerator)//x.denominator)
+                  hi=y.numerator//y.denominator
+                  assert lo<=n<=hi
+                  v=max(lo,min(0,hi))
+                  q=F(v,K)
+                  assert abs(q)<F('6e-9') and abs(v)<=abs(n)
+                  use.append(v)
+              assert use[0]==use[-1]==0
+              for j,(a,b) in enumerate(rows):
+                  values=[]
+                  for n in use[j:j+2]:
+                      q=F(n,K);values.extend((a-q*(D-a),b+q*(D+b)))
+                  bounds.append(max(values))
+              assert max(bounds)==top and lower<=top
+              return dict(upper=up(top),infimum=down(lower),gap=up(top-lower),qnum=use,
+                 maxnum=max(map(abs,use)),count=sum(n!=0 for n in use),
+                 largest=[[j,up(a),up(b),up(bounds[j]),use[j],use[j+1]] for j,(a,b) in
+                     sorted(enumerate(rows),key=lambda x:-bounds[x[0]])[:24]],pieces=[up(x) for x in bounds])
+
+
+          rows,selected=choose()
+          witnesses=[];levels={};copies=[]
+          details=run(rows,0,0)+run(rows,1,0)
+          print('FINE_WITNESSES',sorted(witnesses,reverse=True)[:8],flush=True)
+          if copies:
+              v=max(copies,key=lambda o:o['margin'])
+              print('STRONGEST_COPY',{k:o for k,o in v.items() if k not in ('weight','basis','errors')},flush=True)
+          guard={}
+          for (t,j,sig),value in levels.items():
+              if sig:continue
+              upper=levels[t,j,1]
+              if value+upper<=0.:continue
+              assert max(abs(value),abs(upper))<25.
+              guard[t,j]=((value+upper)*.5-1.e-6,value,upper,t,j)
+          print('ANY_SCALING_SAMPLE',sorted(guard.values(),reverse=True)[:10],flush=True)
+          improvements={}
+          for d,i,r,proof in details:
+              for t,ans in proof.items():
+                  assert len(ans)==8 and (d,i,t) not in improvements
+                  improvements[d,i,t]=ans
+          assert set(improvements)==set(selected)
+          table=[[[-10.,-10.] for _ in range(8)] for t in range(392)]
+          for (d,i),z in rows.items():
+              for t,(a,b) in z['signed'].items():
+                  if 9<=t<32:continue
+                  change=improvements.get((d,i,t))
+                  for j,line in enumerate(table[t]):
+                      if change is None:
+                          x,y=a,b
+                      else:
+                          left,right=change[j];extra=z.get('extra',0.)
+                          x=min(a,left+extra);y=min(b,right+extra)
+                      line[0]=max(line[0],x);line[1]=max(line[1],y)
+          flat=[[F(x),F(y)] if t<9 or t>=32 else [F(0),F(0)] for t,g in enumerate(table) for x,y in g]
+          sol=solve(flat)
+          print('CLOSED_FINE_CLOCK',sol['upper'],sol['count'],sol['maxnum'],sol['largest'][:6],flush=True)
+          limit=[]
+          for j in range(len(flat)+1):
+              a,b=[max(v) for v in zip(*flat[max(0,j-1):j+1],strict=True)]
+              cost=max(a,b) if j in (0,392*8) or 9*8<=j<=32*8 else D*(a+b)/(2*D+b-a)
+              limit.append((float(cost),j,float(a),float(b)))
+          print('FINE_LIMITING_PAIRS',sorted(limit,reverse=True)[:10],flush=True)
+          f=Path('fine-clock.json')
+          obj=dict(anchor=anchors,full=sol,table=table,pressure=details,copy=sorted(copies,key=lambda o:-o['margin'])[:10],witness=witnesses,guard=sorted(guard.values(),reverse=True)[:40])
+          f.write_text(json.dumps(obj,allow_nan=False,separators=(',',':'))+'\n')
+          print('FINE_CLOCK_DONE',sha(f),flush=True)'''
+          assert 'set(anchors)' in r and 'slots[b0' in r and 'return slots+2e-18' in r
+          save('refine.py',r)
+          WRITE
+          python -m py_compile refine.py collect.py
+          python -u refine.py &
+          child=$!
+          while kill -0 "$child" 2>/dev/null; do
+            for j in $(seq 1 250); do
+              if ! kill -0 "$child" 2>/dev/null; then break; fi
+              sleep 9
+            done
+            if kill -0 "$child" 2>/dev/null; then
+              (
+                cd "$RUNNER_TEMP/readout-repo"
+                until git pull --rebase origin main; do sleep 10; done
+                git diff --exit-code 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6 origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+                echo "READ_HEAD $(git rev-parse origin/main)"
+              )
+            fi
+          done
+          wait "$child"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: enclosed-393-eighths
+          path: |
+            ${{ runner.temp }}/data/fine-clock.json
+            ${{ runner.temp }}/data/refine.py
+            ${{ runner.temp }}/data/collect.py
