@@ -53,3 +53,5 @@
 - [R3188](results/R3188-material-normal-and-tangent-graph.md) 393 钟实物法图，内部十三段的第三张网时间控制价 <.714253 ppb，未动的 27 号钟约 1.360305，待整域验证。
 
 - [R3250](results/R3250-weighted-projection-test-for-marked-directions.md) 单一投影在双接触逐点可分时，无须方向场光滑或曲率假设，即有显式全时位移和各正峰的降幅判据。
+
+- [R3208](results/R3208-ball-average-material-graph.md) 球平均避免估计物面的曲率导数，保留两项梯度平方。足够小的价和局部曲率界待核。
