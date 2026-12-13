@@ -459,7 +459,7 @@ class Controller:
             price=np.abs(u+w)*.5+np.sqrt(.25*(u-w)**2+.5*v**2)
             info=self.penalty(Y,True)
             info.update(peak=peak(price),rms=float(np.sqrt((price**2).mean())),
-                waist=[float(X[0]),float(P[0])],winner=[float(self.v[idx]),float(X[idx]),float(U[idx]),float(P[idx]),float(Q[idx])],weight=self.tolerance,score=loss,obstacle=float(barrier),opposite=float(gap),
+                waist=[float(Y[0,0,0,0]),float(P[0])],winner=[float(self.v[idx]),float(Y[0,0,idx,0]),float(U[idx]),float(P[idx]),float(Y[0,2,idx,-1])],weight=self.tolerance,score=loss,obstacle=float(barrier),opposite=float(gap),
                 terms=[peak(abs(a)) for a in X],ratio=float(gap/(2*info["radius"][0])),station=peak(np.sqrt((Y[0,0,:,0]-Y[0,1,:,-1])**2+(Y[0,2,:,0]-Y[0,2,:,-1])**2)[:,None]))
             return info
         if not der:return loss
