@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3245（The first denominator of the actual period primitive is quadratic at inert primes）**。惯性处原周期原函数直到 $M=p(p+1)$ 前所有系数都整，第 $M$ 项赋值恰为 $-1$。在固定代数曲线上以真 theta 的平方指标证 Cartier 输出归一后为 $p$ 次幂。第二周期与 Hasse 多项式之比为 $p$ 次幂的范围恰覆盖所有所需共振项。[完整证明](results/R3245-the-first-denominator-of-the-actual-period-primitive-is-quadratic-at-inert-primes.md)。
+
 - **R3244（Almost every ordinary study prime has a short inert reduction with many actual Kummer values in every large set of first directions）**。强射线相对密度一的研究素数各有 $p^{19/10}<q\ll p^{25/13}$ 的惰约化素数，同一 $q$ 上各大方向集均有大量真 Kummer 值。[完整证明](results/R3244-almost-every-ordinary-study-prime-has-a-short-inert-reduction-with-many-actual-kummer-values-in-every-large-set-of-first-directions.md)。
 
 - **R3243（All iterated cyclic interval sums of a global integral presentation and the cost of recovering the original derivative）**。全层相容的真轨道商整表示可使任意固定阶的循环区间和同时满足深度指数 $1/4$ 的系数界。[完整证明](results/R3243-all-iterated-cyclic-interval-sums-of-a-global-integral-presentation-and-the-cost-of-recovering-the-original-derivative.md)。
