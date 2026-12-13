@@ -485,3 +485,24 @@ Output SHA-256 for the files areas-N.json
 - 480 — 30028576bab11a8da234bb801ac2eb577e6d42fef222c3a9a9b5c0b799305378
 - 1200 — 19eda3530e1afb4b8fcdc695e4794ed4d90803632aba2ee8dd542a1e9f3c6403
 - 1920 — 1df1e49952562fec391fd0b25fc141cb3b65cc3f8d57cec21ea45988f87b37c7
+
+## A twelfth correction to all seventeen positions on a displaced angular grid
+
+**Numerical evidence.** Use [the simultaneous derivative constrained solver](https://github.com/Rogerhu12/math-research-public/blob/4149937a6fe110b6ba4a87a5348726ebeb295fab/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/4149937a6fe110b6ba4a87a5348726ebeb295fab/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49165945004, archive 16702294214 SHA-256 955f0fec31fec0e247e28b00c44041117f31844abf962bfba702cb4bf5cc0f7f. The resulting local-0.npz SHA-256 is 9fd47f45db061929d188061ebfda8acbacdf3224beaa7ef336aa6151a64a5508. Use the eleven fields of the preceding 27.375673 ppm fit, add a new control layer with 152 angular intervals on each quadrant, and keep the two polar variables for the central sphere and three for each other independent disk. The training problem includes bounds on first and second derivatives of increments in the reflected spline basis, plus focal cuts at the most severe sites from the previous full trial step. All nine independent disks move. Test 693966 material sites per quadrant on a lattice with 532 angular intervals and a union of the radial grids, using the new offsets in the configuration. On **this** test the input violates the focal target. Use the pair and joint tensor prices of the preceding seventeen-position calculation, here with 66 cuts. Each row is an evaluation on the actual corrected positions.
+
+| accepted steps | pair ppm | joint ppm | maximal .298699 focal product |
+| ---: | ---: | ---: | ---: |
+| 0 | 28.704373 | 29.186001 | 1.00405732 |
+| 1 | 31.091510 | 31.095078 | 1.00278632 |
+| 2 | 28.403495 | 28.407615 | 1.00133794 |
+| 3 | 26.956659 | 26.961227 | 0.99976005 |
+| 4 | 26.259490 | 26.263705 | 0.99847723 |
+| 6 | 25.438560 | 25.442671 | 0.99882446 |
+| 8 | 24.243001 | 24.247335 | 0.99883558 |
+| 10 | 23.296106 | 23.300309 | 0.99861429 |
+| 12 | 22.880349 | 22.884622 | 0.99838989 |
+| 14 | 22.685087 | 22.689349 | 0.99846962 |
+
+The last limiting pair of the lower test is the initial shape and its exchange (indices 0 and 9 in the 17-element working list), at $v=.261251883$, $\theta=.5964301842341525$. Using up to 140 center cuts there is no appreciable change in the final joint test. The arithmetic mean comparison costs 41.673867 ppm. The sampled first disk has intercept difference .89648635399 and maximum radius 1.49319839774. All observations here are finite evaluations. The common comparison changes in this fit and the focal product needs a spatial enclosure. The revised active annulus and displaced focal errors motivate refining physical positions there before fitting intervening times.
+
+Separately the [initial-radius attempt](https://github.com/Rogerhu12/math-research-public/blob/9f4d9ebe36d1e20f9943f5518d06bc25adb71804/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) with [radius 1.493215](https://github.com/Rogerhu12/math-research-public/blob/9f4d9ebe36d1e20f9943f5518d06bc25adb71804/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49177284618 for the original 142-piece input stopped at the angular subdivision assertion with no radius file. This is no certified lower bound. Use multiple sufficient thresholds and the all-time area comparison for that movie.

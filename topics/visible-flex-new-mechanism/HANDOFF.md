@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：c87181a27e8336d77084c471e98df5b3acf70b19。
+最近已读公开根与本题 README 的提交：7d10aa45a61f4cafab77267db5e03f5d0b8532a3。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -14,9 +14,9 @@
 
 [全142段106 ppm](results/R940-the-entire-fixed-middle-motion-is-within-106-ppm-including-all-56-cubics-at-96-ppm.md) 同一真中球；56三次段≤96 ppm，首末86段≤106 ppm，全时D₀<2.98768、管≥.298773，材>.3000607D₀且像正。待1 ppm与冻结精化。 [十六层五姿全管](results/R940-a-second-set-of-five-thick-spheres-from-sixteen-global-corrections.md) 1963332整区无漏，未补盘真形管≥.298654，D₀<2.98626，端材>.30019212D₀。同靶整域在验。
 
-[实插80站](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 首站旧样92.566换网101.601 ppm；余段控制83.644，首段内样249.105且11段焦超。弃此更新，改联动。
+[十七姿换网联动](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 旧解焦1.00406，十二层后.99847、同靶22.68935 ppm，活跃首尾 v=.26125。续细环。
 
-[全时面积浮估](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) A₀≈23.060861623，A中≈23.060866797，三档半迹全时估计−9.27922至2.56361 ppm；均面积保管余足，待区间。 [粗球心定位](results/R940-rolling-centers-localize-pure-pressure-even-at-C11-regularity.md) C¹,¹ 无双足则正负压力位置支撑全同；球心导数均方 O(η²)，相邻异号配对方向内积均方 O(η²)，含奇异压力。(notes/2026-12-13-1920-open-patches-and-a-new-seventeen-position-fit.md)。
+[全时面积浮估](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) A₀≈23.060861623，A中≈23.060866797，三档半迹全时估计−9.27922至2.56361 ppm；均面积保管余足，待区间。 [全弦任意小损失](results/R940-exact-C1-motions-with-arbitrarily-little-chord-contraction-on-all-scales.md) 同一定中球得精确C¹连弯，离短胚导数<.074，任意τ全尺度弦≥(1−τ)短胚且≤1.000109原弦；光滑逐级有管，缺统一管与C²。 [粗球心定位](results/R940-rolling-centers-localize-pure-pressure-even-at-C11-regularity.md) C¹,¹ 无双足则正负压力位置支撑全同；球心导数均方 O(η²)，相邻异号配对方向内积均方 O(η²)，含奇异压力。 [前项](notes/2026-12-13-1920-open-patches-and-a-new-seventeen-position-fit.md)。
 
 [正腰交替精确变像](results/R940-exact-change-of-image-for-an-alternating-geodesic-in-positive-curvature.md) D<2.001、管>.250、材>2.412|e|，去标≥cₑΔt。小幅，续实幅。限流恢复后四条已补。 [跨腰有号高度](results/R940-signed-height-across-the-alternating-waist-under-all-rigid-alignments.md) 正反配准共用一标量，保异侧高度与三维差；小交替真球得等式。续直接升腰。
 
