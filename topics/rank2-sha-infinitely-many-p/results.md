@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2920（The first conductor-private binomial reading of the genuine CM values and exact old-field descent for the centered first logarithm）**。真实 CM 单位值的二项式乘积在第 $k+1$ 阶首次给出各角导子独有的标记坐标，独立标记在全部深度提供独立 Kummer 坐标；中心首对数另有精确的旧域下降。[完整证明](results/R2920-the-first-conductor-private-binomial-reading-of-the-genuine-cm-values-and-exact-old-field-descent-for-the-centered-first-logarithm.md)。
+
 - **R2919（A same-sign integral Steinberg cycle for every bounded nonzero horizontal source and the two alternatives at a genus packet）**。任何支撑一致有界且模相应深度非零的水平源，都有同 Fricke 符号的整 Steinberg 环，配对保留最小赋值。说明消去某个指定投影仍不能排除整个同号新格。[完整证明](results/R2919-a-same-sign-integral-steinberg-cycle-for-every-bounded-nonzero-horizontal-source-and-the-two-alternatives-at-a-genus-packet.md)。
 
 - **R2918（Simultaneous capitulation of entire truncated usual groups and the full mixed central unramified lift）**。任意有限截断的整个通常群可在同一带对称正规闭包的域中真主化。可令窄二秩任意大，且在虚二次域上把全部不同块间点积交换子同时提升为普通处处未分歧的中心扩张。[完整证明](results/R2918-simultaneous-capitulation-of-entire-truncated-usual-groups-and-the-full-mixed-central-unramified-lift.md)。

@@ -39,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2919：A same-sign integral Steinberg cycle for every bounded nonzero horizontal source and the two alternatives at a genus packet
 
 任何支撑一致有界且模相应深度非零的水平源，都有同 Fricke 符号的整 Steinberg 环，配对保留最小赋值。说明消去某个指定投影仍不能排除整个同号新格。[完整证明](results/R2919-a-same-sign-integral-steinberg-cycle-for-every-bounded-nonzero-horizontal-source-and-the-two-alternatives-at-a-genus-packet.md)。
+
+### R2920：The first conductor-private binomial reading of the genuine CM values and exact old-field descent for the centered first logarithm
+
+真实 CM 单位值的二项式乘积在第 $k+1$ 阶首次给出各角导子独有的标记坐标，独立标记在全部深度提供独立 Kummer 坐标；中心首对数另有精确的旧域下降。[完整证明](results/R2920-the-first-conductor-private-binomial-reading-of-the-genuine-cm-values-and-exact-old-field-descent-for-the-centered-first-logarithm.md)。
