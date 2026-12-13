@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：6e4362370cc3a7c4df56f38aa27461d1ab608208。
+最近已读公开根与本题 README 的提交：31be60f18047f345ee7861ea3394de8866bfe2eb。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -26,7 +26,7 @@
 
 [精确变像闭球](results/R940-an-exact-image-changing-continuous-isometric-motion-of-one-thick-Airy-sphere.md) 固定小 e,d≠0，全时真C²闭嵌同g，任s<t材>.52|e|(t−s)，像≥c|d|(t−s)，D<4.4、reach≥.53。四项全消，非零d固定解收敛。尚欠.3D宏幅与相应数值生成。 [任大静态球转真变像](results/R940-a-large-angular-background-yields-true-changing-images-without-a-prepared-meridian-band.md) 两种对称皆可，原帽无须粗糙准备。通过单球线性检验即在任意小极区改靶，真同g全时保留任意严格材幅和厚度余量。续静态球。
 
-共享配额限写时推导未停，恢复后已补交。[正腰大位移转移](results/R940-from-a-static-sphere-with-an-elliptic-waist-to-changing-images.md) 两口四行及极秩和一标量足够，任大静球严材管余量传至真变像。续代入实母。
+共享配额限写时推导未停，恢复后已补交。[正腰精确变像](results/R940-exact-image-change-on-a-thick-sphere-with-an-elliptic-equator.md) 固定小e≠0得同g全时D<2.13、管>.218、材>1.774|e|sin(πΔt/2)、像≥cΔt。离腰截面取负环230/512。续大幅。
 
 ## B global　固定材料度量与闭补
 
