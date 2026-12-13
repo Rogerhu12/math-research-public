@@ -314,3 +314,26 @@ The SHA-256 values of short-left-right.npz in row order are
 - 3ba98262f4b673445a03fa38f07dc82ede6f80c09258d789f82a19e058842acd
 - 9cb530cabb0a2cc44996df39f72be19dbad9d2166711432e605befbf665bff5c
 - 0f54ae698c816e294b949b4a2a0c1b8f5715b505cf7055b25e7e29cd7e0cb25a
+
+## Near-optimal pointwise repricing of seventeen actual positions after an eleventh layer
+
+**Numerical evidence.** [Position changes and planar minimization of the largest absolute eigenvalue](https://github.com/Rogerhu12/math-research-public/blob/0a1eda9640cc301947b64e3f9478e17088692c6d/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/0a1eda9640cc301947b64e3f9478e17088692c6d/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49151180273, archive 16696258737 SHA-256 1e07c78c1be9a10a0f7d00e052e5b0e6f838b5741bbb28c65a6ca83126a01044. The output local-0.npz SHA-256 is 867aaab930eb1d16f7dedd99d989dd7b47db63d734dc30879c584fbda554d16c. On a grid of 550228 sites in a quadrant, including both axes, refit the nine independent positions with 136 angular intervals and 116 additional radial knots over the base grid. Retain the polar freedoms. Use the reflected counterparts of all eight noncentral ones in the pointwise fit. All positions, including the central one, can move.
+
+In the whitening of the input central position, represent each tensor difference from the identity by its half trace $a_i$ and the pair $b_i$ consisting of its half diagonal difference and its off-diagonal entry. At a trial traceless center $x$ the optimal choice of trace costs
+$$
+        (\max_i(a_i+|b_i-x|)+\max_i(-a_i+|b_i-x|))/2.
+$$
+Update the trial center by ellipsoid cuts using the two attaining displacement directions, with at most 66 steps. Test the resulting comparison against every tensor, dividing the maximum difference norm by one minus the largest norm of the comparison correction. A lower test for any comparison at a site with two differences $E_i,E_j$ is $\|E_i-E_j\|/(2+\|E_i+E_j\|)$ by applying both signs to the pair. The table gives these two estimates in ppm. It uses the actual bound in CENTER_EVAL. The quantity called peak in COUPLED_END is an objective combining the supremum, a 48th power mean and focal penalties.
+
+| accepted updates | pair test | common comparison |
+| ---: | ---: | ---: |
+| 0 | 33.030929 | 33.032733 |
+| 1 | 32.160415 | 32.162254 |
+| 2 | 30.698754 | 30.700724 |
+| 4 | 29.558412 | 29.560718 |
+| 6 | 28.268635 | 28.271135 |
+| 8 | 27.850341 | 27.852806 |
+| 10 | 27.585836 | 27.588286 |
+| 12 | 27.372874 | 27.375673 |
+
+The final pair attaining the lower test has labels 9 and 2 at $v=.2044663,\theta=.96796878910$. Recomputing with up to 140 cuts gives the same final upper estimate, while the mean tensor costs 49.25543 ppm. The initial label's sampled intercept difference 0.89649397721 divided by twice its sampled maximum radius 1.49320439456 gives 0.30019131. The largest sampled focal product with .298699 was .997786 rounded up. This refinement changes real positions and the comparison tensor. Neither convergence at a frozen metric nor an intervening motion follows from the seventeen tests.

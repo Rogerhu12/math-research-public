@@ -230,3 +230,5 @@
 - 2026-12-13 20:55:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 [反向配准双混合矩](results/R940-reciprocal-material-displacement-separates-the-two-mixed-peak-moments-on-a-sphere.md) 球面正底排除三线逼近、镜上冲突后，必有公共线两号有向原像各自凸包含零。任一号在开半圆即可解此碰撞。
 
 - 2026-12-13 20:59:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任意分叉下降](results/R940-smoothing-the-material-test-allows-arbitrary-branching-of-spatial-peak-lines.md) 双峰邻域上峰对齐，极限图对称微分≥l且迹离2l，镜上两号各一且异线，则严余量正底不可能。免C¹极限与线数限制。
+
+- 2026-12-13 21:00:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十七姿近最优靶](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 第十一层全姿自由，采样33.033→27.376 ppm，9与2下价27.3728。续移动真弧。

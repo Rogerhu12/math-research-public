@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：158495e592af12e98014d9c8d6646195fa30a3f7。
+最近已读公开根与本题 README 的提交：7c896c2ecd8488abf98c8e2be3defbe1f6a88699。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -14,7 +14,7 @@
 
 [真142段整时128 ppm](results/R940-the-entire-142-piece-movie-at-128-ppm-with-the-original-middle-metric.md) 原g不变，D₀<2.98768、管≥.298773，末邻材>.3000607D₀且像正。续全程压峰和冻结精化。 [侧标排整条底边](results/R940-one-side-mark-excludes-the-entire-opposite-lower-rounding-of-the-travelling-box.md) 保一侧时对端底圆角全域e>.0036，七标中心足>.221，均容.002。须改初壁或整段移足。
 
-[四缺口十六短弧](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 基姿32.651ppm，新增三内点后中段全时采样价74.794，焦乘1.01193，外段362.481。续联合约束真实弧。
+[十七姿近最优靶](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 第十一层全姿自由，采样33.033→27.376 ppm，9与2下价27.3728。续移动真弧。
 
 [十七姿冻结中球](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 同g峰63.603→58.740→55.562→53.331 ppm，最差从9转2。续细化极方向和实位置。 [任意分叉下降](results/R940-smoothing-the-material-test-allows-arbitrary-branching-of-spatial-peak-lines.md) 双峰邻域上峰对齐，极限图对称微分≥l且迹离2l，镜上两号各一且异线，则严余量正底不可能。免C¹极限与线数限制。 [前项](notes/2026-12-13-1920-open-patches-and-a-new-seventeen-position-fit.md)。
 
