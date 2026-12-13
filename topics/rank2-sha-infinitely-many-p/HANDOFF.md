@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2961：A non-dihedral torsion companion with prescribed inert coefficients and the original half-length in one fixed mixed kernel
-
-非二面体扭伴随形式的全部素系数由固定 $S_3$ 域单位和理想生成元的留数给出。任意有限组惰性系数可以逐项指定。固定 $T_7+1\mp T_{11}$ 的完整核经旧二次投影仍达到原通常半长，所有这些指定互不妨碍。[完整证明](results/R2961-a-non-dihedral-torsion-companion-with-prescribed-inert-coefficients-and-the-original-half-length-in-one-fixed-mixed-kernel.md)。
-
 ### R2962：One primitive quadratic point and a single auxiliary theta field which splits the local restrictions of an entire usual Selmer Heisenberg group
 
 指定判别式 $O(p^3)$ 的二次辅助点及其单标记 theta 域给出与未知 Selmer 秩无关的共同基底。整个通常紧 Selmer 标记群的全部平移与中心在其上完整、未分歧且在研究位和坏处全裂。[完整证明](results/R2962-one-primitive-quadratic-point-and-a-single-auxiliary-theta-field-which-splits-the-local-restrictions-of-an-entire-usual-selmer-heisenberg-group.md)。
+
+### R2963：Periodic signs in the unsquared comparison of the fixed old CM weights with the original Hermite coefficients
+
+原旧复乘正权序列与真实度九十 Hermite 导数去平方后仅差固定几何因子和周期符号，全部正六倍权均非零。[完整证明](results/R2963-periodic-signs-in-the-unsquared-comparison-of-the-fixed-old-cm-weights-with-the-original-hermite-coefficients.md)。
