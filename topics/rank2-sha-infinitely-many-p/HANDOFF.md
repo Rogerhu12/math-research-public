@@ -28,10 +28,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3056：The full character module of the elliptic units whose common translation derivative recovers the original one-sided period
-
-两条固定椭圆函数的对数导给原单侧行。角平移差生成一群真实整体单位，有理模由六次旋转及全范数两项给出精确表示。[完整证明](results/R3056-the-full-character-module-of-the-elliptic-units-whose-common-translation-derivative-recovers-the-original-one-sided-period.md)。
-
 ### R3057：Direct points on the fixed coefficient-225 curve generate the specified global Heegner orbit at every wild depth
 
 固定四元数曲线到原 $E_{225}$ 的直接 Heegner 点按原驯角投影并普通稳定化后，与指定归一全局点系相差同一个岩泽单位。全部野层的整轨道完全相同，故原曲线上的直接点本身给出每层指数平方及通常主部的全局判据。[完整证明](results/R3057-direct-points-on-the-fixed-coefficient-225-curve-generate-the-specified-global-heegner-orbit-at-every-wild-depth.md)。
@@ -39,3 +35,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3058：Two separately Selmer-zero towers for one fixed curve and the full rational descent in their mixed kernel
 
 在固定秩零扭曲 $B$，正密度研究素数上两条反分圆塔各自的通常 Selmer 群恒零。两反射域合成上的完整同时核为原 $\operatorname{Sel}_{p^{\min(n,m)}}(A/\mathbf Q)$，在两处的惯性为对角与反对角。[完整证明](results/R3058-two-separately-selmer-zero-towers-for-one-fixed-curve-and-the-full-rational-descent-in-their-mixed-kernel.md)。
+
+### R3059：A Gauss-free weight-zero value at one horizontal cyclic CM subgroup gives the entire genuine Heegner-point quotient
+
+在一个水平 CM 循环子群上取两条同一有理扭曲的权一值之比，Gauss 因子完全消去。所得权零值在整群环中给原 Heegner 点映射之商，含平凡分量。[完整证明](results/R3059-a-gauss-free-weight-zero-value-at-one-horizontal-cyclic-cm-subgroup-gives-the-entire-genuine-heegner-point-quotient.md)。
