@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3210（Both signed double Steinberg deformation rings are exactly the rational p-adic integers and their Galois images contain the entire first principal congruence subgroup）**。双 Steinberg 处的交叉迹导数同时为单位，故两号的系数环都恰是 $\mathbf Z_p$。两处单值本原时完整像是分裂 Cartan 正规化子的全逆像。[完整证明](results/R3210-both-signed-double-steinberg-deformation-rings-are-exactly-the-rational-p-adic-integers-and-their-galois-images-contain-the-entire-first-principal-congruence-subgroup.md)。
+
 - **R3209（The full factorial obstruction to changing the torus inverse, and simultaneous linear differential independence at all positive rational dilations）**。R3205 的任意整矩修正都不能使加性逆成为整函数。以两个独立范数一元平滑，双型 Hankel 整除迫使乘子在真实六倍权上的阶乘下界。对次二次对数增长的修正，原截面、乘子及真逆的所有正有理伸缩与各阶导数在 $\mathbf C(z)$ 上同时线性独立。[完整证明](results/R3209-the-full-factorial-obstruction-to-changing-the-torus-inverse-and-simultaneous-linear-differential-independence-at-all-positive-rational-dilations.md)。
 
 - **R3208（Small genuine diamond operators cut out the entire marked prime isogeny and the cost of converting one marked divisibility to scalar divisibility）**。以至多对数多个绝对值不超过 $\lceil\sqrt p\rceil$ 的菱形差，在原模商上同时切出标记素理想的全核，合并映射的同源次数为 $p^2$。[完整证明](results/R3208-small-genuine-diamond-operators-cut-out-the-entire-marked-prime-isogeny-and-the-cost-of-converting-one-marked-divisibility-to-scalar-divisibility.md)。
