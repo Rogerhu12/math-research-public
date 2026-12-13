@@ -51,3 +51,5 @@
 - [R3146](results/R3146-whole-time-thickness-of-the-quadratic-level.md) B 的二次档全时 reach>.3307，连同八姿替换版与 R2698 十三姿版均有四档全厚、三次真峰下降。
 
 - [R3152](results/R3152-nonlinear-ambient-composition.md) 393 钟整程交替采用单轨道非线性复合及低次位置修正后仍可严格续降。只重复原环境位移不保证单调。
+
+- [R3153](results/R3153-accurate-neighborhood-at-three-quarters.md) R2698 同一初面加 3/4 和两根 2⁻²¹ 接弦，保留十三姿、全程厚度，中心半宽 2⁻⁴⁹ 内全部达标。
