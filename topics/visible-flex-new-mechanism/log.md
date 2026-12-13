@@ -320,3 +320,5 @@
 - 2026-12-13 22:28:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 [积分价控制全部弦](results/R940-integrated-one-sided-stretch-and-area-loss-control-every-chord-in-both-directions.md) 同管下只需∫[(最大拉伸−1)₊+(1−面积比)₊]，任意点对双向弦价余量O(√I)。不需逐点先验或形变二导。续转全时谱。
 
 - 2026-12-13 22:29:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 [五姿同靶1 ppm与全管](results/R940-five-one-ppm-spheres-with-a-simultaneous-tenth-diameter-normal-tube.md) 全材严过，五姿管≥.298654>.10000937D₀，D₀<2.98626，端材>.30019212D₀。端像全等，仍缺连时与冻结精化。
+
+- 2026-12-13 22:30:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [贯通盘双向内距](results/R940-the-true-initial-distance-passes-both-chord-tests-on-an-entire-connected-disk-from-one-radial-tip-to-the-other.md) q=.63 初真G₀在整盘全时过上下两弦门，材>3.052、像>.487。续扩壁与余盘。
