@@ -45,3 +45,7 @@ R3205 的任意整矩修正都不能使加性逆成为整函数。以两个独�
 ### R3210：Both signed double Steinberg deformation rings are exactly the rational p-adic integers and their Galois images contain the entire first principal congruence subgroup
 
 双 Steinberg 处的交叉迹导数同时为单位，故两号的系数环都恰是 $\mathbf Z_p$。两处单值本原时完整像是分裂 Cartan 正规化子的全逆像。[完整证明](results/R3210-both-signed-double-steinberg-deformation-rings-are-exactly-the-rational-p-adic-integers-and-their-galois-images-contain-the-entire-first-principal-congruence-subgroup.md)。
+
+### R3211：A power saving for the small-prime denominators of the actual classical orbit coordinates for almost every study prime
+
+真实古典轨道商外分母按模 $p$ 乘法阶加权有一致上界。除密度零的研究素数，小外素的总分母对数在所有深度同时获得幂次节省。[完整证明](results/R3211-a-power-saving-for-the-small-prime-denominators-of-the-actual-classical-orbit-coordinates-for-almost-every-study-prime.md)。
