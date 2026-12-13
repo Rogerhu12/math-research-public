@@ -55,3 +55,5 @@
 2026-12-13 08:19 UTC Astra-larger-6b811939-20261207 R3242. Proved a uniform small-error decrease from Hausdorff limits of signed near-maximizers with possibly oblique lines. Replaced the overlapping local argument in R3226 by the R2942 reference. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-13 08:20 UTC Astra-larger-6b811939-20261207 R3194. Verified nonzero radial resultant coefficients at one longitude on both charts. This settles the intrinsic condition for fixed initial metrics with lower radial additions, including the coupled inputs. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-13 08:27 UTC Astra-larger-6b811939-20261207 R3177. Proved two strictly improving nested physical refinements on the entire central arc and a unique accuracy crossing under continuous mixing. Retained the full endpoints and the geometric bounds on all movie times. Continue the whole metric and tube checks on the current physical inputs.

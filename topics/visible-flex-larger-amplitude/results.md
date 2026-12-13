@@ -43,3 +43,5 @@
 - [R3242](results/R3242-uniform-descent-from-oblique-near-maximizers.md) R2942 的方向检验可用于近峰方向集的极限，双接触附近两场只需横截，无须归一化误差一致预紧。
 
 - [R3194](results/R3194-the-intrinsic-resultant-on-the-fixed-physical-spheres.md) 初度量结式已在 R2151、B、R2698 等实际初面几乎处处非零。排除任意精确等距极限上的 C¹ 直纹开片。
+
+- [R3177](results/R3177-joint-refinements-to-solver-accuracy-on-the-core.md) R2698 的 R3165 整条闭弧已同步加密至达标，核心存在唯一阈值且之前严格降峰；整程峰也连降两次，保二十一姿。
