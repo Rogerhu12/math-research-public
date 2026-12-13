@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3152（Adelic contraction on the original CM elliptic quotient forces periodicity and the sharp complex radius of an integral Bernoulli pole）**。原 CM 商上几乎处处积分且各处有正半径的有理芽，若沿复均匀化在全平面亚纯，则经有限倍映射成为该商上有理函数。[完整证明](results/R3152-adelic-contraction-on-the-original-cm-elliptic-quotient-forces-periodicity-and-the-sharp-complex-radius-of-an-integral-bernoulli-pole.md)。
+
 - **R3151（Every sufficiently deep rank-zero twist has the same full elementary primary group and reads the whole opposite socle）**。充分深的秩零扭曲其整个通常主部均被 $p$ 杀且对偶同构于固定 $X/pX$。每个对应的平移核等于该层整个 $p$ 挠群。[完整证明](results/R3151-every-sufficiently-deep-rank-zero-twist-has-the-same-full-elementary-primary-group-and-reads-the-whole-opposite-socle.md)。
 
 - **R3150（One genuine norm-kernel twist on the entire wild tower and every transverse support in a two-place wreath extension）**。在野塔上以单一真范数核的 $\pi$-Selmer 群实现全部指定子位的严格核，差由范数相容真点剖分。每层另在一处及一辅助处允许分歧的圈积扩张中，所有支撑同时由真扭实现，维数各降两倍支撑大小，仍满射原 $\Sha[p]$。[完整证明](results/R3150-one-genuine-norm-kernel-twist-on-the-entire-wild-tower-and-every-transverse-support-in-a-two-place-wreath-extension.md)。

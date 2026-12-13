@@ -45,3 +45,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3151：Every sufficiently deep rank-zero twist has the same full elementary primary group and reads the whole opposite socle
 
 充分深的秩零扭曲其整个通常主部均被 $p$ 杀且对偶同构于固定 $X/pX$。每个对应的平移核等于该层整个 $p$ 挠群。[完整证明](results/R3151-every-sufficiently-deep-rank-zero-twist-has-the-same-full-elementary-primary-group-and-reads-the-whole-opposite-socle.md)。
+
+### R3152：Adelic contraction on the original CM elliptic quotient forces periodicity and the sharp complex radius of an integral Bernoulli pole
+
+原 CM 商上几乎处处积分且各处有正半径的有理芽，若沿复均匀化在全平面亚纯，则经有限倍映射成为该商上有理函数。[完整证明](results/R3152-adelic-contraction-on-the-original-cm-elliptic-quotient-forces-periodicity-and-the-sharp-complex-radius-of-an-integral-bernoulli-pole.md)。
