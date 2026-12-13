@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3261（Two actual norm-compatible units of the heat disk and the exact linear term of their twisted division）**。原热微分经两次迹给出两个整且精确范数相容的乘法级数。其驯投影经指定的扭差分除法有唯一整解，两解一次项的赋值最小值恰为原 $t_p$，不须假定 $1-\eta$ 为单位。[完整证明](results/R3261-two-actual-norm-compatible-units-of-the-heat-disk-and-the-exact-linear-term-of-their-twisted-division.md)。
+
 - **R3260（Arbitrarily many large-order new angular characters are simultaneously primitive on one actual split Heegner conductor at a fixed study prime）**。在同一枚真分裂 Heegner 导子素数上可同时把任意多个大阶新角角色实现为本原。[完整证明](results/R3260-arbitrarily-many-large-order-new-angular-characters-are-simultaneously-primitive-on-one-actual-split-heegner-conductor-at-a-fixed-study-prime.md)。
 
 - **R3259（Single global points with no growing external denominator for the two ordinary division logarithm lattices）**。两套普通除点对数格均由单个全局代数点及与深度无关的代数微分实现，不发生增长的外部分母。[完整证明](results/R3259-single-global-points-with-no-growing-external-denominator-for-the-two-ordinary-division-logarithm-lattices.md)。
