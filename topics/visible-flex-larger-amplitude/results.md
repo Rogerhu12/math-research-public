@@ -69,3 +69,5 @@
 - [R3210](results/R3210-straight-entry-into-an-asymptotic-arc.md) R3202 第二种障碍必须沿同一条轨道从重根直达双接触后才弯曲，第一弯点平均曲率和活动测地曲率俱零。
 
 - [R3179](results/R3179-eleven-interval-geometry-and-the-old-peak.md) B 十一段同时加密，整程及任意时间混合全厚。原峰段第 13 段严格下降 >1.6074 ppb 至 <1.496067 ppb，余十段待验。
+
+- [R3214](results/R3214-intrinsic-bending-law.md) 精确极限在负曲率弯弧满足 $\sqrt{-k}\,g$ 测地线律，第一弯点排除正则零曲率。
