@@ -278,3 +278,5 @@
 - 2026-12-13 09:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 B [全钟三段旧纬](results/R940-the-complete-clock-of-the-second-convex-meridian-clears-27-fortieths-of-the-old-latitude-parameter.md)，另明确三极实际短控腰与参考圆的严格余传递。
 
 - 2026-12-13 10:01:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [过半直径行程](results/R940-over-half-diameter-travel-with-all-equatorial-chords-and-a-fixed-width-negative-metric-almost-around-the-sphere.md) 总角2.02→.77，帽标跨缝，D₀<9.96管>1，材>.518D₀、像>.327D₀。.10赤带固定g过全弦，任短留窗外全负直纹独控有号率，守三积分。余双盖。
+
+- B 逐端计算三极柄两经圈的有向面积与整边距离。初末边距>1.83508936、1.75292389。若补成管.866的环面，端姿两侧各>14.14170。见[证明与实算](results/R940-two-homologous-marked-geodesics-force-area-on-both-sides-of-the-three-pole-handle.md)。

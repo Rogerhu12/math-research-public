@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [三极柄两经圈分出的每个材环面积](results/R940-two-homologous-marked-geodesics-force-area-on-both-sides-of-the-three-pole-handle.md)。末姿管.866时各>14.14170，1ppm同靶各>14.14169。整圈有向面积与两个边领分别计入。
 - [五模整腰与真宽双曲领](results/R940-a-fixed-width-hyperbolic-waist-and-two-complete-caps-on-one-thick-folding-sphere.md)。原五模闭成真球，D₀<2.97、reach≥.301、同末材>.90403且像变。K=−.04 的 Fermi |r|≤.20 全带真共 g，脚本整球及带内精化。
 - [同倾角三种整面刚性](results/R940-a-shared-material-normal-angle-to-a-direction-a-center-or-an-axis-forces-rigidity.md)。共 g 闭面若同一方向、中心或直轴的法投影绝对值逐材跨时固定，只余刚动。C¹ 度量同梯长函数连续族的微分必同。
 - [跨姿交弧迫绕行](results/R940-crossing-paths-in-different-poses-force-a-positive-detour-on-any-thick-cap-of-the-balanced-fold.md)。保等截面带时，初 x 末 y 交错弧在至少一盖的加权绕行必 >.621，抗 ppm，排单调高顶且无需对称。

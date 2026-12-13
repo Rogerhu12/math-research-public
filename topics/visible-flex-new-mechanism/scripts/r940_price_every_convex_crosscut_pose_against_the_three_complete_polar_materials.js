@@ -121,7 +121,28 @@ function checker(angles=256,oldDegrees=1) {
   const val=add(add(pose.C[0],add(ha,mul(t,sub(hb,ha)))),mul(a,root(add(sq(pose.e[0]),sq(pose.N[0])))));
   return val[1];
  }
- return {run,diskSeparation};
+ function referenceFlux(group,steps=6000){
+  if(group!==0&&group!==24)throw Error('one of the two constant endpoint profiles is required');
+  const pose=relative(timeRange(group,group,1),steps),j=group===0?0:records.length-1;
+  let shoelace=0;for(let i=0;i<nc[j].length;i++){const x=nc[j][i],y=nc[j][(i+1)%nc[j].length];
+   const det=x[0]*y[1]-x[1]*y[0];shoelace+=det;if(!Number.isSafeInteger(det)||!Number.isSafeInteger(shoelace))throw Error('polygon signed area');}
+  if(shoelace<=0)throw Error('polygon orientation');
+  const P=Q(855,100),corePerimeter=sub(P,scale(mul(pi,a),2)),
+   area=add(mul(scale(mul(factors[j],I(shoelace)),.5),factors[j]),add(mul(a,corePerimeter),mul(pi,sq(a)))),
+   axis=cross(pose.N,pose.e),flux=root(sub(add(sq(pi),sq(area)),scale(mul(pi,mul(area,axis[0])),2)));let separation=Infinity;
+  for(const cell of cells){const vv=cell.heads[j],xx=add(vv[0],mul(a,cell.sn)),yy=add(vv[1],mul(a,cell.cs));
+   const split=z=>{const n=Math.max(1,Math.ceil((z[1]-z[0])/.006));return Array.from({length:n},(_,i)=>[z[0]+(z[1]-z[0])*i/n-1e-12,z[0]+(z[1]-z[0])*(i+1)/n+1e-12]);};
+   const e=pose.e.map((v,k)=>sub(mul(cell.mc,v),mul(cell.ms,pose.N[k]))),n=pose.N.map((v,k)=>add(mul(cell.mc,v),mul(cell.ms,pose.e[k])));
+   for(const x of split(xx))for(const y of split(yy)){
+    const q=pose.C.map((v,k)=>add(v,add(mul(x,e[k]),mul(y,n[k]))));
+    separation=Math.min(separation,root(add(sq(q[0]),sq(sub(root(add(sq(q[1]),sq(q[2]))),one))))[0]);
+   }
+  }
+  const sn=trig(Q(99,100),false),gain=mul(scale(add(P,scale(pi,2)),2),sub(sn,scale(sq(sn),.5)));
+  const sum=r=>add(scale(flux,2),mul(r,gain));
+  return {group,area,axisDot:axis[0],flux,separation,gain,areaAt866:sum(Q(866,1000)),areaAt830:sum(Q(83,100))};
+ }
+ return {run,diskSeparation,referenceFlux};
 }
 
 function coverGroup(group,maxDepth=12,steps=900,check=checker()){
@@ -162,7 +183,7 @@ function allCompressionDisks(){
  return rows;
 }
 if(require.main===module){
- const input=process.argv[2],out=input==='disks'?allCompressionDisks():coverGroup(Number(input));
+ const input=process.argv[2],out=input==='disks'?allCompressionDisks():input==='flux'?[0,24].map(x=>checker(512,1).referenceFlux(x)):coverGroup(Number(input));
  console.log(JSON.stringify(out));
 }
 module.exports={checker,coverGroup,allCompressionDisks};
