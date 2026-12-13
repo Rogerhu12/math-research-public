@@ -294,3 +294,5 @@
 - B 实核三极柄新矩形柱翼2.42≤s≤5.51、0≤v≤.60，整体共欧氏靶。两组全钟162访93叶、244访134叶，无余；434个实棱方向排除固定圆弧内的直边。见[源码与证明](results/R940-a-moving-rectangular-panel-of-area-1854-and-a-rigid-cylindrical-outlet-on-the-second-meridian.md)。
 
 - 2026-12-13 10:21:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整图负曲](results/R940-one-strictly-negative-metric-around-all-twelve-edges-and-six-vertices-of-a-thick-moving-sphere.md) 十二边六顶正宽同一严格负曲g，三闭测地相交，面面积形及各面总均曲固定。D₀<2.989384管>.29919材>.89706像正。半周群只余两类盘须补全谱。
+
+- 2026-12-13 10:24:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 更正五姿第十二层的角格说明，上一层240，新层280，参数和计算不变。
