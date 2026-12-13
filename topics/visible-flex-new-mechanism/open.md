@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[双压邻域的局部二次亏](results/R940-a-local-quadratic-bound-for-the-saddle-deficit-around-mutually-dominating-pressures.md)。两号可比时以 |H|≤1+K 和局部 Newton 核迭代得任多项式增长爆破的亏测度满足 ν(B)σ(B)≤Cr⁴Σ cⱼν(8·32ʲ B)，系数超几何衰减。 续爆破压力的双特征线。
+
 [两中心图的四次门](results/R940-the-two-rolling-centers-and-a-fourth-order-comparison-of-opposite-pressures.md)。无真双足时两球心上有混合伴随二阶式。若 |a−b′|²−4≥κ|b−b′|⁴，则 μ₊≤(C/κ)μ₋，双向四次门迫两号同零集且纯奇异，任一侧比一致发散即两消。 续同支奇压与真双足。
 
 [异号焦压无共同面积](results/R940-opposite-focal-pressures-have-no-common-area-part-on-a-C11-limit-surface.md)。任正管 C¹,¹ 面在每小盘有 ∫(1+r²K)≥cρ⁴/r²；环境压力方程使焦压平均亏 O(ρ²)，两尺度密度论证排除双号共同绝连续部分。 续消奇异公共压。
