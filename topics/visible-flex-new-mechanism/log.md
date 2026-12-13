@@ -216,3 +216,5 @@
 - 2026-12-13 08:39:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 [双壁起伏](results/R940-opposite-wall-graphs-cut-flat-propagation-at-every-station-with-exact-volume-area-and-mean-curvature.md) 同向峰高.0395，初末直每站从.12即非平，硬弦与整管、双宏、面积形体积总均曲不失。续新盖横测地和共g。 换输入后撤回高内壁固定标，仍保负肩。
 
 * Constructed common-metric direct curvature jumps and uniform auxiliary graphs on nested teeth, with fixed-input spatial smoothing and radius .869 on the retained material.
+
+- 2026-12-13 08:45:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [低曲椭圆尾](results/R940-a-rounded-elliptical-U-with-no-active-straight-tail-and-actual-framed-geodesics-at-every-station.md) 动站两肩初K异号，管>1、初径<9.94、材>3.019像>1.29、三积分守。1050625格付d<3.44扭<1.23，真长双端全架测地带逐站有。续同g整联。
