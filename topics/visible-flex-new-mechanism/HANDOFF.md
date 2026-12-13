@@ -38,13 +38,13 @@
 
 当前做变号整环上的真实横接测地线。
 
+[扭弯测地带的双号球](results/R940-logarithmic-switches-preserve-both-rolling-ball-signs-on-a-twisting-geodesic-strip.md)。非负 a 分支可连同两号球严格分离一起保留。脉端及混项换号用对数过渡，控制全短段 k 平均振荡。
+
 [空间测地线同时真扭真弯](results/R940-turning-and-twisting-a-whole-geodesic-strip-with-prescribed-end-frames-at-unit-curvature-cost.md)。$a≥0,a²+m²<B²$ 非直三架族可做同 g 正宽鞍带，精确两端位姿，保曲率、管严余。异号可用两半圆盘定权和。
 
 [穿 U 脊的任意空间路径](results/R940-the-wide-U-must-release-its-core-or-enter-the-central-gap-even-with-two-marks.md)。前件全弦虽过，真内距仍迫误>.027。只保末两点且避 .90 中孔及半宽 2.4 真芯的单位邻域也迫>.004。
 
 [较短双腿的全路径弦检验](results/R940-every-path-between-two-marked-points-of-a-wide-U-passes-the-chord-test-in-every-other-pose.md)。D初<9.980，管>1，材>3.059，像>1.413。变号整环宽 .60，任意两材两相所有源路均长于或等于目标弦，出领多 .03。
-
-[变号整环贯通移动 U 板的两条拐线](results/R940-a-full-isometric-annulus-through-both-inflections-of-a-travelling-U.md)。整宽 3.2 真同 g，无开平片，内鞍外正。D初<9.978，管>1，材>3.046，像>1.825。原壁全留有短路，宽 .90 的直腿跨墙弦检验有 .346 余。
 
 ## D cap　Bour 环面的共同度量
 

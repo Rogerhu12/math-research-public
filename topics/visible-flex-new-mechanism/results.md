@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [扭弯测地带的双号球](results/R940-logarithmic-switches-preserve-both-rolling-ball-signs-on-a-twisting-geodesic-strip.md)。非负 a 分支可连同两号球严格分离一起保留。脉端及混项换号用对数过渡，控制全短段 k 平均振荡。
 - [空间测地线同时真扭真弯](results/R940-turning-and-twisting-a-whole-geodesic-strip-with-prescribed-end-frames-at-unit-curvature-cost.md)。$a≥0,a²+m²<B²$ 非直三架族可做同 g 正宽鞍带，精确两端位姿，保曲率、管严余。异号可用两半圆盘定权和。
 - [穿 U 脊的任意空间路径](results/R940-the-wide-U-must-release-its-core-or-enter-the-central-gap-even-with-two-marks.md)。前件全弦虽过，真内距仍迫误>.027。只保末两点且避 .90 中孔及半宽 2.4 真芯的单位邻域也迫>.004。
 - [较短双腿的全路径弦检验](results/R940-every-path-between-two-marked-points-of-a-wide-U-passes-the-chord-test-in-every-other-pose.md)。D初<9.980，管>1，材>3.059，像>1.413。变号整环宽 .60，任意两材两相所有源路均长于或等于目标弦，出领多 .03。
