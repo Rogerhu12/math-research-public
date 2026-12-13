@@ -137,3 +137,7 @@ Put $v=\min(|V_S|,a^3|V_T|)$ and let $D_S$ bound the source diameter. The total 
 \le\frac{5}{3}(D_S+2h)^2\frac{2hA_S}{v^{5/3}} .
 \]
 Rational cube-root brackets and bisection give a distance bound with the first shape kept at its original scale and any similarity fitted to the second. Reversing the roles gives the corresponding bound in the other physical units. These comparisons use the original Euclidean volume distribution and allow arbitrary material registrations.
+
+## An entire rigid material cell on the recovered parent
+
+In a separate physical trial, all 36 integer controls on a complete quintic material patch were fitted to a rational rigid copy on the original integer parent at early and late times. The best fully moved independently sampled pair of squared stretches was $[0.365970454901448,1.8689841614677891]$, giving sampled error $0.8689841614677891$ against $0.3341219822914083$ on the true parent. The sampled attenuated candidates also failed to improve that parent. Four late candidates retained respectively 7,805, 48,932, 38,205 and 36,929 focal boxes on edge 431. The native selection returned no new certified candidate from this bank. These are measurements of these particular patch and transition choices. Source `6dc96056`, input `026082cd`, run 49038669163, job 150839532401, artifact 16647522415, SHA-256 `5bbce7b06e5ada0bf525e62bed2ac362fab03a9bce8ccac6e152d1c08c1da25e`.
