@@ -29,6 +29,8 @@
 
 ## C exact jet extension
 
+[内在圆环面全频闭合门](results/R940-a-quantitative-all-frequency-closure-test-for-meridian-orbits-of-a-Killing-torus.md)。$r=D/10$，轨线平均法曲率定号，最短轨长≤$2\pi\,1.9r$（横截压缩盘情形放到 $2\pi\,2.78r$），某轨须 $\operatorname{Var}n+\langle m^2\rangle>(.22\langle n\rangle)^2$。 斜周期不限，面积方向导数有二次界。
+
 [双鞍带正桥全域联射](notes/R940-two-independent-waist-harmonics-and-a-positive-region-between-two-saddle-belts-in-the-whole-sphere-shot.md)。平腰直接固定 $c_1=-.53,c_2=.075$ 后调两带宽，幅约 $.09514D$，另一组 $-.4,.1$ 留厚较高，细网采样 Gram 仍约 $4.83\cdot10^{-5}$。 未验整域，极端联缝主导误差。
 
 [同一厚母的二四双共振](results/R940-two-independent-resonances-of-a-single-thick-rotational-reference-and-a-nonzero-quadratic-coupling.md)。$D<2.01$，管≥.231，$\gamma/\pi=\sqrt{2/75}$，两移相隙，两独立调节，$I_4>849$；沿二频共振侧第四项二阶系数可任意大正负。 厚母和标量成立，幅度有限的双模射击另做。

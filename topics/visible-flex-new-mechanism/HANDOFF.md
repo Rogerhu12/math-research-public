@@ -26,15 +26,15 @@
 
 ## C exact jet extension
 
-当前做真闭球扩大材幅。
+当前做真闭球增幅和静态内在圆环面。
+
+[内在圆环面全频闭合门](results/R940-a-quantitative-all-frequency-closure-test-for-meridian-orbits-of-a-Killing-torus.md)。$r=D/10$，轨线平均法曲率定号，最短轨长≤$2\pi\,1.9r$（横截压缩盘情形放到 $2\pi\,2.78r$），某轨须 $\operatorname{Var}n+\langle m^2\rangle>(.22\langle n\rangle)^2$。
 
 [双鞍带正桥全域联射](notes/R940-two-independent-waist-harmonics-and-a-positive-region-between-two-saddle-belts-in-the-whole-sphere-shot.md)。平腰直接固定 $c_1=-.53,c_2=.075$ 后调两带宽，幅约 $.09514D$，另一组 $-.4,.1$ 留厚较高，细网采样 Gram 仍约 $4.83\cdot10^{-5}$。
 
 [同一厚母的二四双共振](results/R940-two-independent-resonances-of-a-single-thick-rotational-reference-and-a-nonzero-quadratic-coupling.md)。$D<2.01$，管≥.231，$\gamma/\pi=\sqrt{2/75}$，两移相隙，两独立调节，$I_4>849$；沿二频共振侧第四项二阶系数可任意大正负。
 
 [正腰双正域完整射击与 C² 闭插值](notes/R940-shooting-through-a-positive-waist-and-a-whole-negative-belt-with-a-moving-angular-grid.md)。负带内见证约 $5.458\%D$，大于腰径差 $3.154\%D$，固定输入采样 Gram 误 $1.82\cdot10^{-6}\to2.19\cdot10^{-7}\to4.04\cdot10^{-8}$。
-
-[正腰、双负带的新旋转母球](results/R940-a-positive-waist-between-two-analytic-saddle-belts-with-a-large-favorable-second-order-coefficient.md)。$\gamma/\pi=7\sqrt5/100$，光学及几何两隙，二频唯一共振，$D<2.13$、管 $>.218$；第四项二阶系数 $>.73$。
 
 ## D cap　Bour 环面的共同度量
 
