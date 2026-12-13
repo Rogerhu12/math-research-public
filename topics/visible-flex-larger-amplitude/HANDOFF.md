@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: e774e0fdba918ff22253760708bbbe31de573c7f
+Latest README comparison: ad1fa70716f345c9967a7eb3ecdbe71516d1d314
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/3ef53c913df7f8d6fdb62c5509e389a1823164c8/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -77,3 +77,5 @@ Latest README comparison: e774e0fdba918ff22253760708bbbe31de573c7f
 [R3144](results/R3144-fifteen-interval-program.md) 以 14 个向量位移连接 15 个整时间段，保几何和全域 ppm 粗界，两持出网由 1.492808 降至 1.436121、1.436123 ppb。
 
 [R3226](results/R3226-a-strip-of-active-directions.md) 初度量结式检验成立时，归一化误差只需一致预紧、极限双接触无内点且附近线场 C¹，即有小误差统一比例降峰，无须支撑点或弯弧排除。
+
+[R3230](results/R3230-an-eleventh-accurate-pose-on-both-B-sequences.md) R2671 的 .916 接回 B 两套整程加密，十三姿中十一姿及各自邻域达标。亦接入 R3179，真峰不变。

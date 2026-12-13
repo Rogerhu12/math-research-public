@@ -29,3 +29,5 @@
 - [R3144](results/R3144-fifteen-interval-program.md) 以 14 个向量位移连接 15 个整时间段，保几何和全域 ppm 粗界，两持出网由 1.492808 降至 1.436121、1.436123 ppb。
 
 - [R3226](results/R3226-a-strip-of-active-directions.md) 初度量结式检验成立时，归一化误差只需一致预紧、极限双接触无内点且附近线场 C¹，即有小误差统一比例降峰，无须支撑点或弯弧排除。
+
+- [R3230](results/R3230-an-eleventh-accurate-pose-on-both-B-sequences.md) R2671 的 .916 接回 B 两套整程加密，十三姿中十一姿及各自邻域达标。亦接入 R3179，真峰不变。
