@@ -37,20 +37,20 @@ jobs:
         run: |
           for delay in 0 75 150 300 600 900 1200 1800; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16602995023/zip" > parent.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16600086573/zip" > parent.zip; then break; fi
           done
-          echo '9c3c7c1691024be582eb9a39143ac84eeab883ac36e9ce1fde05c12c5165da55  parent.zip' | sha256sum -c -
+          echo 'fad7e5d01e0619bb986432f6276e5362b39d607fcd2115370d8d4a848a382ea7  parent.zip' | sha256sum -c -
           mkdir -p annulus
-          unzip -p parent.zip 'pivot-1.npz' > 'annulus/pivot-1.npz'
-          echo '5942790f92722618220befc2fcbd3d9fac09b523be2e8bd3d369476e1827768a  annulus/pivot-1.npz' | sha256sum -c -
-          id=16664062735
+          unzip -p parent.zip 'pivot-3.npz' > 'annulus/pivot-3.npz'
+          echo '3ad625aa350f0408b60da92c38245fff10f91a4bc0d835a37107c69ffc2c0f6a  annulus/pivot-3.npz' | sha256sum -c -
+          id=16659999733
           for delay in 0 60 180 420 960 1800; do
             sleep "$delay"
             if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > previous.zip; then break; fi
           done
-          echo '937265d9f06d97d13d6fd3ce90c00d047b3fce3afa3ba3d34ca59f643c44bdc6  previous.zip' | sha256sum -c -
+          echo 'a94cb272b1f6525ca45a7fb00f431acb7aed361053222409be4d4eb6375fd2fa  previous.zip' | sha256sum -c -
           unzip -p previous.zip 'local-0.npz' > 'annulus/local-0.npz'
-          printf '%s  %s\n' '423368dede28fdd948a6d79c28aa324e0a57904864511fc5f8f65809d7029402' 'annulus/local-0.npz' | sha256sum -c -
+          printf '%s  %s\n' 'd49334e13657a16d52481af53c673f65d2dce29f1f09031d466fa5e3111db0f6' 'annulus/local-0.npz' | sha256sum -c -
       - name: Fit local physical cubics at the real equator and both disks
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
