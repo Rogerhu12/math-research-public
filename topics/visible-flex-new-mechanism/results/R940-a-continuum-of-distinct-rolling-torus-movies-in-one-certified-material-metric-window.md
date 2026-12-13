@@ -96,3 +96,21 @@ For a closed interval of initial fractions $[a,b]$, form the two actual initial 
 The required diameter cap on each interval is the larger endpoint value of the linear interpolation of the two known caps. This follows from convexity of every initial material chord norm. The following 434 physical slabs coincide for all fractions and are already certified at the larger parent cap. For each signed set of endpoint marks, the square root of the weighted variance of the initial displacement is a Lipschitz constant for the minimized root-mean-square rigid discrepancy in the fraction. It can be evaluated with the exact integer mark weights and rational cardinal values. Evaluation at a rational grid therefore yields a signed lower bound for the entire interval. The terminal diameter witness uses the same final image and the larger initial cap throughout.
 
 If the metric, tube and marks all pass on the full interval, the cubic derivative above gives a uniform distance between its members. Take the smaller certified radius $r$, larger initial cap $D$ and full metric error $e$. Every initial tube of radius $r$ has volume $2rA_0$ and lies in a cube of side $D+2r$. Consequently the area bound $A=(D+2r)^3(1+e)/(2r(1-e))$ holds throughout the first edge. For every $c<r$ satisfying $A c(1+c/r)<m$, the Hausdorff distance after any rigid motion exceeds $c(1-t)|s-s'|$ for distinct certified fractions and $t<1$. This statement also applies to individually certified fractions if the full family test has unresolved regions.
+
+
+### Independent shape choices over a positive time interval of two actual torus motions
+
+For the two period and matrix-transfer motions with identical marked endpoints, the new family also admits independent choices of its shape parameter at different times. The periodic spline at knot 9 has a nonconstant signed volume polynomial $P(\lambda)$, certified by its two different endpoint residues. If its first nonzero nonconstant coefficient is $c_j$, then after reducing $\delta>0$ as needed, throughout $[\delta/2,\delta]$ the derivative has fixed sign and absolute value at least
+\[
+m=(\delta/2)^{j-1}\left(j|c_j|-\sum_{i>j}i|c_i|\delta^{i-j}\right)>0.
+\]
+The same choice can put the full metric error below $431/1000$, since the limiting period motion has certified error below $0.430271$, and the common compensating dilation tends to one with $\delta$.
+
+Use the original linear blend coordinate $\tau$ on the physical edge from knot 9 to knot 10. For the unscaled map $Z=X+\lambda V$, periodic integration by parts gives
+\[
+\partial_\tau\partial_\lambda\operatorname{Vol}(Z)
+=\int V_\tau\cdot(Z_u\times Z_v)+V\cdot(Z_{\tau u}\times Z_v+Z_u\times Z_{\tau v}).
+\]
+A bound $B$ on its absolute value follows from the two endpoint nets of each motion by the cardinal first differences. Thus the volume derivative in $\lambda$ keeps its sign and magnitude at least $m/2$ on a time interval of blend width $\min(1,m/(2B))$, using width one when $B=0$. Both original physical scales equal one at these knots. Multiplying by the common compensating dilation preserves this bound since the dilation is at least one and independent of $\lambda$.
+
+On this interval choose any continuous function $\lambda(\tau)\in[\delta/2,\delta]$ which equals $\delta/2$ at its ends, and use that constant on the remaining movie. The focal, two-point and common metric bounds are pointwise in time and hold for every such choice. All these movies have exactly the same initial and final maps, including the original two signed motion witnesses and terminal unmarked witness. At every time of the free interval, two choices have absolute volume difference at least $(m/2)|\lambda-\widetilde\lambda|$. If $A$ bounds the area and $r$ is the common radius, their Hausdorff distance after any rigid motion exceeds $\min(r/\delta,m/(5A))|\lambda-\widetilde\lambda|$ wherever their choices differ. Here one can take $A=(D_0^{\mathrm{cap}}+2r)^3(1+e)/(2r(1-e))$ from the initial tube and the common metric window. Arbitrarily many independent smooth functions with disjoint time supports are permitted. The native calculation evaluates the width and distance coefficient from the saved physical arrays.

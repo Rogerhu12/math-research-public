@@ -57,6 +57,27 @@ def sample_polynomial(base,other,d):
     return coefficients,widths,mods
 
 
+def independent_shape_interval(base,other,den,poly,first,delta,radius,diameter,metric_error):
+    """Give a full time interval on which arbitrary continuous shape choices stay distinguishable."""
+    j=9
+    v0=other[j]-base[j];v1=other[j+1]-base[j+1]
+    load=max(derivative_norms(v,den)[0] for v in (v0,v1))
+    load_time=derivative_norms(v1-v0,den)[0]
+    frame=max(derivative_norms(v,den)[1] for v in (base[j],base[j+1],other[j],other[j+1]))
+    frame_time=max(derivative_norms(x[j+1]-x[j],den)[1] for x in (base,other))
+    mixed=load_time*frame*frame+2*load*frame*frame_time
+    leading=first*abs(poly[first])-sum(i*abs(poly[i])*delta**(i-first) for i in range(first+1,4))
+    margin=(delta/2)**(first-1)*leading
+    if margin<=0:raise ArithmeticError('no uniform volume derivative on the positive shape interval')
+    width=min(F(1),margin/(2*mixed)) if mixed else F(1)
+    area=(diameter+2*radius)**3/(2*radius)*(1+metric_error)/(1-metric_error)
+    # The global scale is at least one and is common to both shape choices at this time.
+    gap=min(radius/delta,margin/(5*area))
+    return dict(shape_interval=[str(delta/2),str(delta)],time_edge=[j,j+1],
+                monotone_blend_interval=[str(0),str(width)],knot_derivative_lower=str(margin),
+                mixed_derivative_upper=str(mixed),area_upper=str(area),
+                unmarked_world_distance_per_unit_shape_difference=str(gap))
+
 def main():
     p=Path('previous');o=Path('world');o.mkdir(exist_ok=True)
     base,_,meta,ep,cap=fit.read_worlds(p)
@@ -102,7 +123,8 @@ def main():
     while True:
         if 2*delta*a<F(1,2) and delta*v/R<F(1,2):
             excess=max((1+4*delta*(R*b+a))/(1-2*delta*a)**2,1/(1-delta*v/R))-1
-            if (excess<F(1,2048) and sum(abs(poly[i])*delta**i for i in range(1,4))<abs(poly[0]) and
+            graded=max(1-(1-U)*(1-delta*a)**2,(1+U)*((1+excess)*(1+delta*a))**2-1)
+            if (excess<F(1,2048) and graded<F(431,1000) and sum(abs(poly[i])*delta**i for i in range(1,4))<abs(poly[0]) and
                     sum(i*abs(poly[i])*delta**(i-first) for i in range(first+1,4))<first*abs(poly[first])):
                 break
         delta/=2
@@ -113,14 +135,16 @@ def main():
     bound1=[scale*(u*(1-delta)+v*delta) for u,v in zip(widths[0],widths[-1])]
     sep=separation(end0,end1,[scale*x for x in widths[0]],bound1,R)
     error=max(1-(1-U)*(1-delta*a)**2,(1+U)*(scale*(1+delta*a))**2-1)
+    free=independent_shape_interval(base,Y,d,poly,first,delta,R,F(*ep['D_rational']),error)
     if not 0<F(sep['absolute_volume_difference']) or not 0<delta<=1 or error>=1:raise ValueError('continuum did not meet its verified windows')
     report=dict(finished=True,inputs=[fit.hash_net(base),sha],active=active,physical_radius=str(R),reference_error=str(U),
         matrix_transfer_full=fresh,common_full_metric_error=str(error),m=str(m),base_second=str(M),perturbation=[str(x) for x in (v,a,b)],
         lambda_max=str(delta),scale_excess=str(excess),sample_knot=9,cubic=[str(x) for x in poly],first_nonconstant=first,
-        CRT=mods,extreme_separation=sep,endpoint=ep)
+        CRT=mods,extreme_separation=sep,endpoint=ep,independent_time_functions=free)
     (o/OUT).write_text(json.dumps(report))
     np.savez_compressed(o/PAR,material_clock=meta['clock'],world_hashes=np.array(report['inputs']),active_knots=active,
         max_parameter=str(delta),scale_excess=str(excess),site=9)
+    print('independent continuous physical shape control on the true time interval',free,flush=True)
     print('full error of the transferred rolling torus',fresh['full_error'],flush=True)
     print('new rolling family with a common registered metric and strictly monotone true volume',
         delta,float(excess),float(error),first,float(F(sep['absolute_volume_difference'])),float(F(sep['unmarked_hausdorff_lower'])),flush=True)
