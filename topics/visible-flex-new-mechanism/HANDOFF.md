@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：4bde6cdc04333fdffed2100fda96744763ee9bf5。
+最近已读公开根与本题 README 的提交：6f5427badbfa3aafb6d3883a1a32bc6f985e9405。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -46,4 +46,4 @@
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
-[D 真实腰臂弦另迫误>.0015](results/R940-a-projected-length-deficit-across-the-transverse-corner-of-the-wide-belt-torus.md) 同面积元、.238宽整腰及共g>94.91保，盘内重标无效，续换圆角。
+[D 新五面整角](results/R940-a-fifth-face-carries-a-translating-transverse-round-and-real-distances-through-the-corner.md) 保母站.54材距1.08、腰2.18高.118，改发向。跨角真测地同长；59048808胞、2051119面积格，同面积元与共g>96.87，管径标保。余八盘剪切。

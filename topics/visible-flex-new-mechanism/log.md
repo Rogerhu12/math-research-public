@@ -404,3 +404,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-13 05:34:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 [平环真厚闭环面](results/R940-a-flat-annulus-on-a-smooth-thick-torus-forces-the-material-gap-even-after-changing-the-return.md) 初径<2.506，管.251，材>.791，像>.075，r=.974…1整圈精确g。等距换回片仍迫材>.763；原回片谱>.77。
 
 - 2026-12-13 05:38:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 [平环换初末保四量](results/R940-both-direction-curves-move-at-fixed-volume-mean-curvature-area-form-and-parallel-length.md) 初径<2.583、管.2584、材>.79、像正；逐材等面积、逐圈等长、体积和总均曲全固；换回片仍迫材>.781。余剪切>.84。
+
+- 2026-12-13 05:40:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [D 新五面整角](results/R940-a-fifth-face-carries-a-translating-transverse-round-and-real-distances-through-the-corner.md) 保母站.54材距1.08、腰2.18高.118，改发向。跨角真测地同长；59048808胞、2051119面积格，同面积元与共g>96.87，管径标保。余八盘剪切。
