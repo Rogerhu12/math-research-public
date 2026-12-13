@@ -145,3 +145,21 @@ The alternate peak is now on label 4 at $v=.2970503162$, $\phi=.79521564$. Initi
 |11|14 and 15|40 and 41|focal|
 
 Both groups straddle normalized radius .019. Each search stops at the first failed descendant, so the full original cells need to be covered again. A failure here gives no actual curvature lower bound. [The reduced-radius calculation](https://github.com/Rogerhu12/math-research-public/blob/f5624b7f15625babaec982f009f2de9b4bce542e/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) keeps the same shape and checks exactly those cells, as well as the shared endpoint curvatures. Its radius .298769 still exceeds 1.49384/5. No positive full-interval conclusion at either radius yet.
+
+## The interiors of the 56 time pieces on the sixth middle
+
+**Numerical evidence.** Use [the independent third-point fits](https://github.com/Rogerhu12/math-research-public/blob/28441d262dd45f20e446893a15715803742f8f61/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/28441d262dd45f20e446893a15715803742f8f61/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49054594307, archive 16654563604 SHA-256 3021e828b4b046c01d965d679e46fc4b2e4bab7bfffe93944499238d5a87d78a. Keep the [72 ppm poses](../results/R940-seventeen-complete-thick-spheres-below-72-ppm-with-a-physical-sixth-level-middle.md) and the 21 new junctions outside the first gap in the preceding quarter trial. On each of the 28 short intervals retain the original two interior fields on the 80-cell angular mesh and add two physical fields on the 120-cell mesh. The positions at one and two thirds of the interval are solved separately by a finite penalty sequence with spectral and focal projections and a quadratic lift. If their corrections are $a,b$, the new terms are $4s(1-s)[9(a+b)/16+(2s-1)27(b-a)/16]$. All 28 reflected intervals use the exchange rule.
+
+At each of $s=0,1/12,\ldots,1$ use 262808 sites, $R=.298732$ and the same actual middle as the sole metric. Entries give one peak in ppm per interval, the largest absolute focal ratio across the four and the SHA-256 of inner-j.npz, in file order starting at 1. Values are rounded.
+
+|Labels in units of 1/36|First|Second|Third|Fourth|Focal|SHA-256|
+|---|---:|---:|---:|---:|---:|---|
+|2 to 4|78.346|129.186|97.547|72.214|1.007052|c418d593a0ff41dae480fd8160bfd4e0f60a23dee480c104cd1719f5b79d0672|
+|11 to 14|73.149|72.487|132.714|118.557|1.052829|832765009bdb13d7c14f8d6e48e1d7676f5d6d051d6c753e333dcc86f1382159|
+|9 to 11|61.414|75.844|96.045|63.541|1.053808|72652dde2161c12d618be7d8b41a22844dcd147a26f672a92e5f4137796ccdd2|
+|4 to 6|64.417|96.018|70.743|56.773|1.020620|47d523e033a64f10465268fd4895aa9c3df52ef0efbc43432be07c01b8a57a38|
+|16 to 18|51.950|45.720|43.977|40.309|0.994931|359a537f7263707315f2370fa352b0a1f67e9544745aca521783825536b54a54|
+|14 to 16|60.868|66.829|66.829|64.133|1.005121|516b0ecbc2a57f014f58bd1a1f59f75fc9f75a681ead40eb905abbfd74f1be78|
+|6 to 9|56.633|53.246|60.736|64.070|0.999285|0cb86c55c2c3180bd9ce415cdba93a44bea242962f35eadaa33ebf6c7d8da5ae|
+
+Exactly 14 of the 28 independent rows have a sampled focal ratio above one. The largest is 1.053808 on the second short interval from 9 to 11. The largest sampled spectral cost is 132.71357 ppm on the third short interval from 11 to 14 at $s=1/6$, $v=.1637888$, $\phi=.53232542186$. Neither sample is at a fitted third. The two interior fields must now be repaired jointly under the constraints from the whole interval. These results do not cover the outermost gaps, nor are the 13 times a continuous certificate.

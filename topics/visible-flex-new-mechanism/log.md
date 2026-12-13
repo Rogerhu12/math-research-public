@@ -344,3 +344,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-13 03:50:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 [46.679试姿真管比不足](results/R940-true-initial-reach-ratio-below-0-099963402-and-two-fixed-middle-pair-tests.md) 六层非中央首姿reach/D₀<.099963402；另一条固定中五姿十、十一层任g>1.75741668、1.40484129 ppm。续七层后实位修正。 同步修正 .github/workflows/arclength-oval-direct-physical-positions.yml 所用输入，按三组真系数计算确切角结和径结。
 
 - 2026-12-13 03:51:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 将早期整盘焦压力、固定初度量下降及标架登记移入分卷，保留真曲面和时间缺口。
+
+- 2026-12-13 03:55:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[六层中间56段首轮](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#the-interiors-of-the-56-time-pieces-on-the-sixth-middle) 固定21四分姿和17主姿，13钟抽样谱峰132.714 ppm，14/28条独立段越焦至1.05381；续联立时间内点修。 在 .github/workflows/arclength-oval-direct-physical-positions.yml 读取真实新四分姿、既有内场及中央球面。

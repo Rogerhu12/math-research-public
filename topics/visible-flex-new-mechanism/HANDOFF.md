@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：234ce3d95913d27977c675d475a1e7e6c9e451e8。
+最近已读公开根与本题 README 的提交：c8135e3af8911ae4dfb3e62944ba2aeb468c7bd4。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -22,7 +22,7 @@
 
 [任移盘同峰双号压力](results/R940-uniform-two-sided-focal-estimates-on-moving-disks-including-singular-centers.md) 给任慢ω↓0，P为总压除t²。半盘有固定鞍比例则两号各≥t²min(ω,(1+P)^(−8−ε))，无须圆心可微。总压每盘≥t²ω。长块上界仍属异峰。
 
-[六层靶24个四分姿](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#twenty-four-actual-quarter-positions-on-the-sixth-physical-middle) 六十万脚首隙三姿120.62/175.64/137.14 ppm，余21姿<81.38。单修首隙，续中间56段。
+[六层中间56段首轮](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#the-interiors-of-the-56-time-pieces-on-the-sixth-middle) 固定21四分姿和17主姿，13钟抽样谱峰132.714 ppm，14/28条独立段越焦至1.05381；续联立时间内点修。
 
 [全亏格解析标号碰极已除](results/R940-transverse-pole-collisions-have-zero-spatial-periods.md) 横交处Gauss消尽径向主项，单层小环积分为零，闭叶可绕全部碰极；解析有理标架全局标号任阶皆刚。续真分枝。
 
