@@ -32,14 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2910：Actual minimal torsor splitting fields with an unramified augmentation extension over a quartic field
-
-固定秩三曲线任一实际通常阶 $n=p^a$ 类都产生无穷多相互线性无交的全实最小主化域，可指定有限批惰性素数。正规闭包群 $S_n$，符号域至多 $4n+1$ 个分歧素数。一个四次底域上得到处处未分歧的完美群扩张，次数至少 $2^{n-1}n!/2$。[完整证明](results/R2910-actual-minimal-torsor-splitting-fields-with-an-unramified-augmentation-extension-over-a-quartic-field.md)。
-
-### R2911：Near-full residue support in the genuine critical exterior sum and a single native cofactor whose entire sum always vanishes
-
-真双差角的外素和在临界深度已有近乎全体的剩余支撑；原余因子读普通导数，另一个固定原生余因子的总和却在每层恒零。[完整证明](results/R2911-near-full-residue-support-in-the-genuine-critical-exterior-sum-and-a-single-native-cofactor-whose-entire-sum-always-vanishes.md)。
-
 ### R2912：A single scalar for all initial cubic Brandt moments and their genuine CM Poincaré Pfaffians at arbitrary tame depth
 
 固定研究素数后，全部角支撑和深度上的三次 Brandt 表首个可能齐次项共用一个标量，乘以原惯性 CM 真点 Poincaré 交错读数的 Pfaffian。无需限制通常模 $p$ Selmer 维数。[完整证明](results/R2912-a-single-scalar-for-all-initial-cubic-brandt-moments-and-their-genuine-cm-poincare-pfaffians-at-arbitrary-tame-depth.md)。
+
+### R2913：Killing the inert Hecke operators leaves exactly one cyclic torsion summand of order the full p-part of q minus one
+
+一次水平、三次 Frobenius 平凡时，仅局部化于剩余 Artin 系并令所有惯性 Hecke 算子及 $U_3,U_q-1$ 为零，任意精度的权一空间恰为旧线加一个循环挠分量，后者极限阶恰为 $p^{v_p(q-1)}$。远处 Hecke 代数为 $z^2=(q-1)z=0$ 的精确商。[完整证明](results/R2913-killing-the-inert-hecke-operators-leaves-exactly-one-cyclic-torsion-summand-of-order-the-full-p-part-of-q-minus-one.md)。
