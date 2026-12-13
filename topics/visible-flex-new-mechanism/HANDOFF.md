@@ -34,13 +34,13 @@
 
 当前做真闭球扩大材幅。
 
+[平腰全正区和极的联合边值](notes/R940-matching-the-positive-ramp-and-the-pole-as-one-boundary-problem-at-the-fifteen-percent-waist.md)。前项固定输入改算法，N=48/72/114 后极二喷修正的采样 Gram 谱误 4.88e−6→4.74e−7→2.38e−8，联缝至 5.23e−9。采样幅 .15004D，仍欠宏、变像及连续验证。
+
 [平腰约 .15005D 的半球两喷初值](notes/R940-a-northern-frame-and-both-material-derivatives-at-the-fifteen-percent-waist.md)。导出 145×49 点弧长、材角和全标架。采样厚 .10005D，固定输入联缝在 N=72 升至 .113，未收敛。
 
 [鞍腰射击与全角移双直径](notes/R940-shooting-an-alternating-height-waist-and-scanning-the-whole-shift-by-parallel-diameters.md)。数值首仰角 −.032，16 模固定至 22 模，整极误 1.51e−8，联缝停在 3.76e−8。采样两直径同得 .1121，腰高差仅 .03092，幅比 .0142、厚比 .1133。
 
 [全角移只算每纬两种直径](results/R940-the-whole-shift-amplitude-between-two-diameters-on-each-material-parallel.md)。每纬 (水平半径,高) 的合格点对给真实时相的材距下界，反转材料角的三维曲线直径给整时上界。
-
-[镜球角移材距的最优刚配](results/R940-sharp-rigid-registration-of-the-mirror-sphere-and-a-circle-test-at-any-shift.md)。平腰四分之一转全局对齐精确，鞍腰合标在同号高处可取全弦，任角在阈内只须验一个圆周角。
 
 ## D cap　Bour 环面的共同度量
 

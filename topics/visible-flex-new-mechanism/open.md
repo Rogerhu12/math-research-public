@@ -29,6 +29,8 @@
 
 ## C exact jet extension
 
+[平腰全正区和极的联合边值](notes/R940-matching-the-positive-ramp-and-the-pole-as-one-boundary-problem-at-the-fifteen-percent-waist.md)。前项固定输入改算法，N=48/72/114 后极二喷修正的采样 Gram 谱误 4.88e−6→4.74e−7→2.38e−8，联缝至 5.23e−9。采样幅 .15004D，仍欠宏、变像及连续验证。 续做实际 C² 物与增幅。
+
 [平腰约 .15005D 的半球两喷初值](notes/R940-a-northern-frame-and-both-material-derivatives-at-the-fifteen-percent-waist.md)。导出 145×49 点弧长、材角和全标架。采样厚 .10005D，固定输入联缝在 N=72 升至 .113，未收敛。 续用边值法处理全正区。
 
 [鞍腰射击与全角移双直径](notes/R940-shooting-an-alternating-height-waist-and-scanning-the-whole-shift-by-parallel-diameters.md)。数值首仰角 −.032，16 模固定至 22 模，整极误 1.51e−8，联缝停在 3.76e−8。采样两直径同得 .1121，腰高差仅 .03092，幅比 .0142、厚比 .1133。 续多翼和重振幅分支。
