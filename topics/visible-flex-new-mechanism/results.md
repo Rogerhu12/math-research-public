@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [二三混合全阶形式支与极轴偏移](results/R940-even-and-odd-waist-resonances-and-their-quadratic-displacement-of-the-polar-axis.md)。$D<5.926$、管 $>.987$，仅二三次共振，保两镜。腰角均心与极心连线二阶横漂系数在 $(.0408,.0417)$。
 - [固定厚母的实时间幅八阶喷](results/R940-three-simultaneous-waist-amplitude-equations-and-an-eighth-order-fixed-metric-jet.md)。$D<4.553$、管 $>.56$，同时消三、五、七阶二模阻碍，三行导数可逆，误 $O(e^9)$。
 - [固定厚母的实时间幅六阶喷](results/R940-a-sixth-order-change-of-signed-waist-amplitude-on-one-thick-smooth-closed-sphere.md)。$D<3.661$、管 $>.39$，同时消三、五阶二模阻碍，定靶误 $O(e^7)$，第四谐波系数 $C e^2+O(e^3)$，$1.003<C<1.007$。
 - [固定厚母的纯时间幅四阶喷](results/R940-changing-the-real-waist-amplitude-on-a-fixed-thick-sphere-through-fourth-order.md)。$D<3.201$、管 $>.36$，腰幅 $e$ 实变，三阶二模阻碍恰为 $b^3(A+b^2Z)$，正根消后定靶误 $O(e^5)$，第四谐波系数 $.58488e^2+O(e^3)$。

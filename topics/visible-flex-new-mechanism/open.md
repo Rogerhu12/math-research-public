@@ -29,6 +29,8 @@
 
 ## C exact jet extension
 
+[二三混合全阶形式支与极轴偏移](results/R940-even-and-odd-waist-resonances-and-their-quadratic-displacement-of-the-polar-axis.md)。$D<5.926$、管 $>.987$，仅二三次共振，保两镜。腰角均心与极心连线二阶横漂系数在 $(.0408,.0417)$。 一模由整圈闭架和腰平移自动支付。形式支的径向度量可随 e 变，同一 e 的角移共靶，恒像。续实射击。
+
 [固定厚母的实时间幅八阶喷](results/R940-three-simultaneous-waist-amplitude-equations-and-an-eighth-order-fixed-metric-jet.md)。$D<4.553$、管 $>.56$，同时消三、五、七阶二模阻碍，三行导数可逆，误 $O(e^9)$。 复盘 Cauchy 约束高阶，$h=.22085,t=.86393,b=.76088$，$C≈5.658$ 偏大。续九阶及实幅。
 
 [固定厚母的实时间幅六阶喷](results/R940-a-sixth-order-change-of-signed-waist-amplitude-on-one-thick-smooth-closed-sphere.md)。$D<3.661$、管 $>.39$，同时消三、五阶二模阻碍，定靶误 $O(e^7)$，第四谐波系数 $C e^2+O(e^3)$，$1.003<C<1.007$。 任阶极端用多项式精算，负正负正四块根末相 $\tau\in(.8955665818,.8955665820)$。继续锁七、九阶。
