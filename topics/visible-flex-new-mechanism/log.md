@@ -470,3 +470,5 @@
 - 2026-12-13 18:44:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 [星形球测度应力](results/R940-a-signed-area-test-for-peak-stresses-on-a-strictly-star-shaped-sphere.md) 同靶真停滞必有非椭圆同号双饱和。转架平均和特征平方估计适用奇异质量。续核实物。
 
 - 2026-12-13 18:47:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 [停滞必有直测地桥](results/R940-a-saturated-straight-geodesic-must-join-the-two-types-of-contact.md) 星形C²球同靶应力迫一条真空间直段既为靶测地又连两种接触，长≥2e/L。续实物检验。
+
+- 2026-12-13 18:51:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 [限制真实度量一导](results/R940-the-saturated-chord-alternative-with-only-bounded-first-derivatives-of-the-material-tensors.md) 星形最优列保严几何余量且∇A有界，正极限迫C¹,¹极姿有连接两饱和的直测地段。续定量。
