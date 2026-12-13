@@ -463,3 +463,25 @@ Use $s\ge q$ for singular values, $J=sq$, $m=\max(1,s,J)$. Integrate $L=\int(2m-
 | 2 | 46.50022 | 1.00240149 | 188.4342 | 143.5628 | 10.1290 |
 
 The five-node estimate of the final $10^6 L$ is 188.42525. The peak rose slightly but $L$ fell by about 31.4 percent. The last dense focal peak at $(.147683735,.500644801)$ exceeds one. This disproves the practical sufficiency of the preceding sampled slack, subject to numerical precision. Even the location is far from the old coarser peak. No all-material upper bound, time interval or convergence statement follows. Keep both off-grid focal sites and knot lines in subsequent optimization.
+
+## Total area on the actual 142-piece motion, with all time powers of the half trace
+
+Numerical evidence, [fixed-motion quadrature](https://github.com/Rogerhu12/math-research-public/blob/707fb0682cea827b4ca8869eb355a7673cd8baf8/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/707fb0682cea827b4ca8869eb355a7673cd8baf8/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49176614582, archive 16702247897 SHA-256 b81d5752dd051865fcba2cfd6e84d3543f71e2060f0d49b21b3c4d73d77e09ba. Use the [unaltered 106 ppm positions](../results/R940-the-entire-fixed-middle-motion-is-within-106-ppm-including-all-56-cubics-at-96-ppm.md), including changes at 32 and 41, with the real middle as reference. Write $A_0,A_c$ for initial and center areas and
+$$
+   U(t)=\frac{1}{A_0}\left(A_c+\int\tfrac12\mathrm{tr}_{g_c}(g_t-g_c)\,dA_c\right)-1 .
+$$
+The pointwise arithmetic-geometric mean inequality gives $A_t/A_0-1\le U(t)$. The integrand is a polynomial of degree two on each affine piece and six on each cubic. Recover the Bernstein controls and compute critical points including both ends. Only the half motion is needed by exchange. Spatial integration uses angular trapezoids on the quadrant and Gauss rules in each radial span.
+
+| angle count | Gauss | $A_0$ | $A_c$ | first 43 maximum | next 28 maximum | joint minimum |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 480 | 4 | 23.06086163144 | 23.06086680747 | 1.82629304 | 2.56363614 | -9.27921549 |
+| 1200 | 6 | 23.06086162320 | 23.06086679717 | 1.82626961 | 2.56360841 | -9.27921860 |
+| 1920 | 10 | 23.06086162320 | 23.06086679716 | 1.82626961 | 2.56360847 | -9.27921857 |
+
+The last three columns are ppm of $U$. The maximum Bernstein ordinate on the fine grid agrees with the polynomial maximum, 2.56360847 ppm, at the end of the first cubic in the new ordering. The maximum of the direct area samples there gives 2.56279412 ppm. The difference between area and the middle half-trace proxy reached .00189305 ppm rounded up at the sampled times. Applied to all poses, a true upper ratio below $(.298773/.298768)^2$ would allow equalizing areas about the origin without violating the tube estimate, retaining each endpoint because their areas agree. The numbers are favorable for this operation but are not certified by floating quadrature. The operation by itself would not match the metric tensor.
+
+Output SHA-256 for the files areas-N.json
+
+- 480 — 30028576bab11a8da234bb801ac2eb577e6d42fef222c3a9a9b5c0b799305378
+- 1200 — 19eda3530e1afb4b8fcdc695e4794ed4d90803632aba2ee8dd542a1e9f3c6403
+- 1920 — 1df1e49952562fec391fd0b25fc141cb3b65cc3f8d57cec21ea45988f87b37c7
