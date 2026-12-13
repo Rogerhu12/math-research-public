@@ -4,11 +4,11 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 18ba68ca40ba555b10c8a11889992ba134f2b3f2
+Latest README comparison: a183400c670ae3886906049fb40b22b8aef7e6f1
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/c9dbd92dd45ef87c88a7e3fb896dfcf437fa1aee/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
-唯一未完成项是第 5 条。各序列分别固定初面、度量、材料和时域，目标整球整时 .01 ppb。B 初面 R3398 十二级十一次全时真峰下降，末级 .52694479<E<.54547573 ppb，仅第 13 段达此峰，段外 <.521321。R3387 末七级共享二十个运动邻域，十八处达标，R3334 [.697,.703125] 整段达标，.972 和 1 仍超标。R2698 另一初面保二十六姿，R3358 动态位移版整程 4.03<E<8.572 ppb。R3237 新增 5/8 两侧的达标邻域，R3241 接通 [.669087146256279,(t_*+9/4)/4+2^-53]，腰标半距严格下降 >.05096。R3431 新五帧取代 B 旧网格。R2151 原球网格 R2163，R3184 的 393 钟 <1.508408 ppb，局部修正兼缩放 <1.491365 ppb。R3002、R3018、R3127 各自的度量互异，见缺口清单。
+唯一未完成项是第 5 条。各序列分别固定初面、度量、材料和时域，目标整球整时 .01 ppb。B 初面 R3398 十二级十一次全时真峰下降，末级 .52694479<E<.54547573 ppb，仅第 13 段达此峰，R3423 段外 .3949<E<.495002。R3387 末七级共享二十个运动邻域，十八处达标，R3334 [.697,.703125] 整段达标，.972 和 1 仍超标。R2698 另一初面保二十六姿，R3358 动态位移版整程 4.03<E<8.572 ppb。R3237 新增 5/8 两侧的达标邻域，R3241 接通 [.669087146256279,(t_*+9/4)/4+2^-53]，腰标半距严格下降 >.05096。R3431 新五帧取代 B 旧网格。R2151 原球网格 R2163，R3184 的 393 钟 <1.508408 ppb，局部修正兼缩放 <1.491365 ppb。R3002、R3018、R3127 各自的度量互异，见缺口清单。
 
 [R3260](results/R3260-polarizing-both-derivative-squares-on-four-physical-graphs.md) 原球 19、191 钟本身双网改善，右、左邻段各有一项仍不变，须联合相邻系数。
 
@@ -33,3 +33,5 @@ Latest README comparison: 18ba68ca40ba555b10c8a11889992ba134f2b3f2
 [R3402](results/R3402-parabolic-kernel-control-with-only-continuous-second-forms.md) R2151 和 B 的极限相切判据已不需第二型的 Dini 条件，空间 C² 即可。仍须紧性、几何余量和标线条件。
 
 [R3431](results/R3431-five-live-twenty-position-b-meshes.md) B 二十姿及 R3398 末两档五帧网格已重建。1/4、1 是新物理位置，另三帧与 R2862 相同，五帧均通过 CGAL。
+
+[R3423](results/R3423-bound-the-b-exterior-below-half-a-ppb.md) 原运动不动，补验第 8 段肩的 32 胞后，R3398 末三档在第 13 段外的真实峰在 (.3949,.495002) ppb。

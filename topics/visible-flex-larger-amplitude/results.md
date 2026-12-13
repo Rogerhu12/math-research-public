@@ -13,3 +13,5 @@
 - [R3402](results/R3402-parabolic-kernel-control-with-only-continuous-second-forms.md) R2151 和 B 的极限相切判据已不需第二型的 Dini 条件，空间 C² 即可。仍须紧性、几何余量和标线条件。
 
 - [R3431](results/R3431-five-live-twenty-position-b-meshes.md) B 二十姿及 R3398 末两档五帧网格已重建。1/4、1 是新物理位置，另三帧与 R2862 相同，五帧均通过 CGAL。
+
+- [R3423](results/R3423-bound-the-b-exterior-below-half-a-ppb.md) 原运动不动，补验第 8 段肩的 32 胞后，R3398 末三档在第 13 段外的真实峰在 (.3949,.495002) ppb。
