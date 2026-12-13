@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2957：The entire localized weight-one torsion at one auxiliary prime has two equal branches with a perfect cross pairing
-
-在保留半长极值的辅助素数族上，整个局部化权一上同调扭群是同一个有限局部环的两份，交叉配对完美。好 Hecke 代数经至多非分歧二次扩张后是两个相同增广环的纤维积。余切商恰为两份 $O/(q-1)$，原测试读指定的一份。[完整证明](results/R2957-the-entire-localized-weight-one-torsion-at-one-auxiliary-prime-has-two-equal-branches-with-a-perfect-cross-pairing.md)。
-
 ### R2958：Three unshifted marks at every large prime and the optimal local elliptic depth even after all rational multiplicative radicals
 
 任意三个固定整数标记在每个充分大的两型研究素数处必有一个给出完整的未分歧塔。分裂处单标记椭圆深度损失降至 $O(p/\log p)$，即使附加所有有理乘法根仍有相应的必要下界。[完整证明](results/R2958-three-unshifted-marks-at-every-large-prime-and-the-optimal-local-elliptic-depth-even-after-all-rational-multiplicative-radicals.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2959：One fixed old CM weight sequence and the divided congruence for the original wild derivative
 
 一个与研究素数无关的旧复乘权序列给出普通真野一导的整除判据。相反序列在全部正六倍权消失。[完整证明](results/R2959-one-fixed-old-cm-weight-sequence-and-the-divided-congruence-for-the-original-wild-derivative.md)。
+
+### R2960：The true horizontal first moment needs just one norm-prime step and two compact changes of flag
+
+用一个范数为辅助素数的对应和两次有限旗标变换，可免去水平真首矩测量中随素数变动的局部化投影。[完整证明](results/R2960-the-true-horizontal-first-moment-needs-just-one-norm-prime-step-and-two-compact-changes-of-flag.md)。
