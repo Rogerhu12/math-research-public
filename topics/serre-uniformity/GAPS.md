@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-a-rare-class-sieve-with-three-pairs-of-complementary-conductors**](results/R2119-a-rare-class-sieve-with-three-pairs-of-complementary-conductors.md) 已证明。退化号 ψ 的理想范数在秩三域的每个 ψ 正类上，指数超过 max(a/2,b/4) 即有满指数素数，a 为 ψ 导子指数、b 为其余三对最大和。双行列式临界时 a 仅余 0、1
+
+a=1 时余因子恰在 Burgess 界下，a=0 时必有两个几乎全导子的扭
+
 [**R2119-the-unique-degenerating-sign-at-the-two-determinant-threshold**](results/R2119-the-unique-degenerating-sign-at-the-two-determinant-threshold.md) 已证明。双行列式的四次临界序列上，三个辅助号中恰有一个归一化 L 值趋零，其余六个非主号（含原乘积号）趋一。辅助值有正下界则四次幂严格增强
 
 唯一退化号正好在检测元素上为正，普通正质量论证失效
