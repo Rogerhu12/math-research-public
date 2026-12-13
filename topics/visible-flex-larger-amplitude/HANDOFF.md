@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: eb9c7b819f96370cb7da83ee620236cb84000313
+Latest README comparison: 87980d7eb72bc45ac8af8405d34eb310280d6ed7
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/57543c4586e59faec6a2c41ddd4c1432cedc246e/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -35,3 +35,5 @@ Latest README comparison: eb9c7b819f96370cb7da83ee620236cb84000313
 [R2641](results/R2641-a-longer-thick-arc-at-solver-tolerance-on-the-fixed-r2698-sphere.md) R2698 同一初面上，四次改正的整球达标区间已扩至 [.696991765,.703133238]，全段 reach>.3307，对侧腰标严格靠近。
 
 [R2987](results/R2987-tube-radius-of-the-joined-fine-b-arcs.md) 原 B 第36、37段七场改进的整球路径及三种左弧连续凸混合，连同恢复有理本体，已证全段 reach>.3307。
+
+[R3030](results/R3030-a-normal-projection-with-no-loss-of-regularity.md) 同一材料的球平均法向投影给出无须积分流的修正，R3010 的整程上界降至 180.2 ppb，R3026 末档可取 113.05 ppb。两组均保留其全部像、两端与指定姿态。
