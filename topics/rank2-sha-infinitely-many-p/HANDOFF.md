@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：4f5d6f221c9ca467251f25d17d79c0c31d070e26
+最近读过的提交：aa406b7b3d45d66970f93d322f8e002babab0df3
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -32,14 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2891：The exact relation lattice of every finite native cofactor package and its height on almost every strong ray prime
-
-任意固定余因子包的全部真乘法关系在几乎所有强素 $q$ 上恰由 Möbius 二次卷积的整线性核给出，核外高度由非零支撑系数绝对值之和统一下界。[完整证明](results/R2891-the-exact-relation-lattice-of-every-finite-native-cofactor-package-and-its-height-on-almost-every-strong-ray-prime.md)。
-
-### R2892：A uniform integral annihilator for the native traces of all CM point packets on every rank-two rational sextic twist
-
-六次扭与反射扭的解析秩和至少二时，所有 CM 点差经真 Shimura 参数化与扭同构再迹回 $K$，由只依赖原曲线和 $K$ 的固定整数消去，与水平、导子、域及特征无关。[完整证明](results/R2892-a-uniform-integral-annihilator-for-the-native-traces-of-all-cm-point-packets-on-every-rank-two-rational-sextic-twist.md)。
-
 ### R2893：Integral diagonalization of the one-line transformation and its complete list of precision losses
 
 普通处单轴公式由真 Gauss 单位的整数次幂在模 $p^a$ 整环中对角化。若 $s$ 为两幂剩余线性组合的截断赋值，零增广输入的精确核长为 $\sum_{j=1}^{s}(p^{a-j}-1)$，各初等因子逐标确定。每种 $s$ 在固定深度均有正密度正则导子实现。[完整证明](results/R2893-integral-diagonalization-of-the-one-line-transformation-and-its-complete-list-of-precision-losses.md)。
+
+### R2894：Prime-discriminant auxiliary fields with no new rank and sublinear total usual primary growth
+
+沿无穷多个区间可选同一个素判别式的辅助虚二次域。扭曲的二下降与秩零定理给不增秩且整个扭曲群有限，新增通常主部与辅助类数在全块上的总对数代价为 $O(Y/\log_3 Y)$，故块中密度一的研究素数连有限部分都原样保留。[完整证明](results/R2894-prime-discriminant-auxiliary-fields-with-no-new-rank-and-sublinear-total-usual-primary-growth.md)。
