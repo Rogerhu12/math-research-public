@@ -13,3 +13,9 @@ Analyze all minors of the *actual homogeneous* period-balanced moment evaluation
 ## Environment
 
 Both native partial clone attempts failed DNS, including retry, so no actual pull. Authorized small-text connector fallback only; no GraphQL interface or recent-only comment endpoint (the available comment reader fetches all pages, contrary to root rule 19). Updated root rule specifies gpt-6.3-astra; no subagent dispatch interface exposed. Full private-source and current comment-level precedence audit remains incomplete. No other paths modified.
+
+## Proved results and next step
+
+[R1](results/R1-exact-homogeneous-moment-determinantal-ideals.md) gives exact valuations of every k-minor ideal of the actual fixed-total-degree moment matrix: the minimum over k-row subsets of the sum of row contents plus all primitive projective pair congruence depths. For a homogeneous square minor the global budget is exactly the sum of the original pair budgets; reference scaling cancels by the product formula. This is not a claim about shifted Padé matrices.
+
+[R2](results/R2-ordinary-actual-bracket-gain.md) supplies genuine extra original pair bracket divisibility when two weights are in the same ordinary trivial branch, beyond common known depths. The explicit extra budget summed over weights up to H is O(H²), with Euler correction and normalization losses paid. It does not bound the actual additional divisibility. No new successful prime; seek actual cross-prime projective constraints or a genuinely inhomogeneous matrix. See [open.md](open.md).
