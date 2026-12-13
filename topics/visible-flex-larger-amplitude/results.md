@@ -15,3 +15,5 @@
 - [R3368](results/R3368-pricing-the-wider-cartesian-band-over-all-393-knots.md) 原球 393 钟全程 <1.199955137 ppb，较 R3344 真降 >.166001，保留末态 <.628306。
 
 - [R3515](results/R3515-can-two-accurate-arcs-share-an-image.md) 六个初面精确互不等距。保三反射时，任两面若共用全等姿，至少一方误差 >.022 ppb，不能直接拼达标弧。
+
+- [R3261](results/R3261-through-both-reverse-positions-on-one-accurate-interval.md) R2698 在 [.622,.6266875] 整球整弧 <.01 ppb，标记半距严格降 >.00315514。可接至 R3257。
