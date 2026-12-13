@@ -29,6 +29,8 @@
 
 ## C exact jet extension
 
+[平腰约 .15005D 的半球两喷初值](notes/R940-a-northern-frame-and-both-material-derivatives-at-the-fifteen-percent-waist.md)。导出 145×49 点弧长、材角和全标架。采样厚 .10005D，固定输入联缝在 N=72 升至 .113，未收敛。 续用边值法处理全正区。
+
 [鞍腰射击与全角移双直径](notes/R940-shooting-an-alternating-height-waist-and-scanning-the-whole-shift-by-parallel-diameters.md)。数值首仰角 −.032，16 模固定至 22 模，整极误 1.51e−8，联缝停在 3.76e−8。采样两直径同得 .1121，腰高差仅 .03092，幅比 .0142、厚比 .1133。 续多翼和重振幅分支。
 
 [全角移只算每纬两种直径](results/R940-the-whole-shift-amplitude-between-two-diameters-on-each-material-parallel.md)。每纬 (水平半径,高) 的合格点对给真实时相的材距下界，反转材料角的三维曲线直径给整时上界。 续真球固定参数精测。
