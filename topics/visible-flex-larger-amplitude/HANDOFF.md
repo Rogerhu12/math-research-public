@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: f52a23a1a9ea6ad0287b97eab5b83618efafb2a8
+Latest README comparison: 43fdca7975c5d1864f4214284f4b3c978be8dae0
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/4a39b88ba6fbb37a307a4a80499e4afbc0344ae3/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -69,3 +69,5 @@ Latest README comparison: f52a23a1a9ea6ad0287b97eab5b83618efafb2a8
 [曲率零线的数值检查](notes/2026-12-13-screen-the-intrinsic-ratio.md) R3374 的内蕴充分条件在两初面均有比值超过 1 的数值迹象，R3378 不需要它。
 
 [R3260](results/R3260-polarizing-both-derivative-squares-on-four-physical-graphs.md) 原球 19、191 钟本身双网改善，右、左邻段各有一项仍不变，须联合相邻系数。
+
+[末姿二阶拟合](notes/2026-12-13-stress-ritz-terminal-checks.md) 出现负曲率方向，但 28 步后两独立网的峰值均未改善。
