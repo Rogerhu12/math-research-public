@@ -36,6 +36,8 @@
 
 ## C exact jet extension
 
+[解析闭球的角有理 II 必随环境旋转](results/R940-rational-angular-second-forms-on-an-analytic-killing-sphere-force-ambient-rotation.md)。仅开柱联合解析、逐纬有理，无需统一次数。任阶非实角极速度 v′=−(J′/J)v(1+v²)，双端与实轴禁带排尽活动极、常极和顶傅里叶模。
+
 [强区双特征碰合的北极两绕数](results/R940-two-characteristics-change-the-pole-degrees-of-the-same-thick-four-mirror-waist-to-three-and-six.md)。正径极同点 H=1.3162，原 G,F 为 −1,2，新为 3,6；非脐极圆度量两局部度 3,2。保持常负腰、四等镜经、逐点等面积、总均曲和原管宏。两过渡环共 g 待解。
 
 [四镜经线等长的常负腰真闭球](results/R940-equal-meridian-lengths-on-all-four-mirrors-of-a-thick-sphere-with-the-exact-negative-waist.md)。全时 D<2.908、reach≥.291，双材标>.882、去标正。含过零与正领的整腰及极盘精确同 g；四镜经等长、总均曲固定、逐点等面积，移动镜线上三 Gram 全合。余两过渡环。
