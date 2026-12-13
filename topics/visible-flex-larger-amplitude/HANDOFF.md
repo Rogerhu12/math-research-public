@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 260af1ec5fb5c5a5c639d0422833f55599b74e6d
+Latest README comparison: c620186abeb47e96c1cfd46802bf23457dda02c9
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/c8c15483ff608638a69a59e4fa9f28067276ce92/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -83,3 +83,5 @@ Latest README comparison: 260af1ec5fb5c5a5c639d0422833f55599b74e6d
 [R3168](results/R3168-dense-radial-knots.md) 197 和 393 钟在固定快速衰减预算下容许稠密径向断点，得统一正下降率，尚无数值速率。
 
 [W4 相邻两钟](notes/2026-12-13-W4-octic-between-the-first-two-knots.md) 七个内部钟不约束腰宽的逐姿拟合在交错点从约 84 升至 699.61 ppb。
+
+[R3172](results/R3172-polynomial-gradient-semidefinite-prices.md) 393 钟真实移动弦容许变梯度，用 $n+1$ 个标量层的矩阵检验，成对高度误差至多 $25/n^2$ 纳单位。

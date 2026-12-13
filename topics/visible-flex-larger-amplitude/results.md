@@ -35,3 +35,5 @@
 - [R3140](results/R3140-entire-meridian-hats.md) 两钟整张极盘校正后全程厚度达标，三段持出网 1.450951 ppb。
 
 - [R3168](results/R3168-dense-radial-knots.md) 197 和 393 钟在固定快速衰减预算下容许稠密径向断点，得统一正下降率，尚无数值速率。
+
+- [R3172](results/R3172-polynomial-gradient-semidefinite-prices.md) 393 钟真实移动弦容许变梯度，用 $n+1$ 个标量层的矩阵检验，成对高度误差至多 $25/n^2$ 纳单位。
