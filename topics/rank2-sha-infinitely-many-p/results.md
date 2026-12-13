@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3191（One projective number from two fixed algebraic weight-one forms has the exact original primary degree as its ramification order）**。两固定古典权一形式在同一代数同源上给一个射影数。导子 $p^3$ 时其赋值乘 $p^2$ 精确为 $m+\lceil m/(p-1)\rceil$，$m$ 为原一元次数。[完整证明](results/R3191-one-projective-number-from-two-fixed-algebraic-weight-one-forms-has-the-exact-original-primary-degree-as-its-ramification-order.md)。
+
 - **R3190（The entire native Selmer group in a self-adjoint isogeny kernel of a rank-zero reflection variety）**。全部大分裂处，任意 $e>j\ge1$，原反射域 $F_k$ 的通常 $p^{e-j}$-Selmer 群同时等于同一有理秩零迹核簇的有限通常群在自伴旋转下的核。逐处范数给原局部条件，单步整环上为交替双份。[完整证明](results/R3190-the-entire-native-selmer-group-in-a-self-adjoint-isogeny-kernel-of-a-rank-zero-reflection-variety.md)。
 
 - **R3189（The exact inner Newton polygon and local fields of the zeros of a single fixed fourth inverse on the original curve）**。取固定倍乘二的四次差分逆的平凡驯投影。原中心阶 $d<4$ 等价于第一扭半径内有无穷零；此时每个充分晚的圈 $v=1/e+(4-d)/(e^2p^r)$ 上恰有 $e^2p^r$ 个单零，给出各圈的一或两个 Galois 轨道及精确分歧和剩余次数。无本原根限制。[完整证明](results/R3189-the-exact-inner-newton-polygon-and-local-fields-of-the-zeros-of-a-single-fixed-fourth-inverse-on-the-original-curve.md)。
