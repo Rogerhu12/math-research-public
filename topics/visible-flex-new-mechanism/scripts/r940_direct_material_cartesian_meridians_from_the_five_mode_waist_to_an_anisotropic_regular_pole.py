@@ -171,7 +171,7 @@ def prepare(cfg):
     angles=np.r_[(aknots[:-1,None]+np.outer(np.diff(aknots),np.arange(sub)/sub)).ravel(),pi/2]
     X,L,target=revolution(grid,angles,cfg)
     target_index=int(round(target*h*cfg['sub']/keep))*keep
-    log("SEED",L=L,probe=float(grid[target_index]),sigma=cfg['sigma'],entry=target_index)
+    log("SEED",L=L,probe=float(grid[target_index]),scale=cfg['dilation'],entry=target_index)
     shp=(len(grid),len(angles))
     N=SimpleNamespace(L=L,C=1.,radial=(1.-grid)[:,None],phi=angles,pairs=[(0,0),(1,0),(0,1),(2,0),(1,1),(0,2)])
     zjet=polar_rows(N)
