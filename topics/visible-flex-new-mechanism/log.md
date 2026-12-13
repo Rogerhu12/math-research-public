@@ -358,3 +358,5 @@
 - 2026-12-13. [已有真闭补时，小材盘及有稀疏短横剖的长槽免做盘内谱估计](results/R940-small-material-disk-holes-and-short-crosscuts-need-no-interior-tensor-estimate-on-a-thick-closed-movie.md)。一固定初面、全时reach有余，盘参数上Lipschitz尺度d、真口周长P的注册费用≤dP+o(1)，不依赖盘内梯度及扁率。Σd²与ΣdP趋零即可用积分定理在同一初靶同一物理像上恢复全谱，故剩余任务只及外片和实闭补的两侧管。
 
 - 2026-12-13 23:01:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 [极限双触或异号相撞](results/R940-a-positive-floor-requires-double-feet-or-colliding-opposite-balls-in-the-limit-images.md) 变价准极小列的真极限像必须有双足球或同姿异侧临界短弦共聚，否则固定中球精化误差趋零。无正则及观测余量假设。
+
+- 2026-12-13 23:05:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 [闭合斜鞍线](results/R940-the-exceptional-saturation-forces-a-closed-oblique-saddle-curve-and-linked-frenet-equations.md) 光滑无双足的正管价迫闭合双饱和线处处斜交，球心两闭线互为曲率中心、扭率同号积1/(4r²)，球上链数零。
