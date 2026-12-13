@@ -438,3 +438,5 @@
 - [带一倍真实材环的圆孔可直接补，真全域谱损≤C(e+h²)，不需总孔面积趋零](results/R940-a-uniform-linear-plus-quadratic-tensor-price-for-filling-many-round-material-holes.md)。任姿任孔数，外片只需C⁰谱误e及已知两号心距；变半径平面卷积逐尺度保近旋转，再回同一正规零面，保原初形及R−o(1)全管。每一保留标的世界位置误可取O((e+h²)h)+o(h)，二倍孔外注册可任意贴原。
 
 - R940 已证明 [全弦任意小损失](results/R940-exact-C1-motions-with-arbitrarily-little-chord-contraction-on-all-scales.md) 同一定中球得精确C¹连弯，离短胚导数<.074，任意τ全尺度弦≥(1−τ)短胚且≤1.000109原弦；光滑逐级有管，缺统一管与C²。
+
+- R940 已证明 [十六层五姿全管](results/R940-a-second-set-of-five-thick-spheres-from-sixteen-global-corrections.md) 1963332整区无漏，未补盘真形管≥.298654，D₀<2.98626，端材>.30019212D₀。同靶整域在验。
