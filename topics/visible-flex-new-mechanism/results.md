@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [四斜缝全局异号滚心](results/R940-a-global-two-sided-rolling-ball-check-on-all-four-nine-bend-strips-and-the-connected-two-pole-surface.md)。R=.944，6145姿、10685696访，八孔球全程任两足异号中心距≥1.888。原物另有短弦障碍，续改初末相对位置。
 - [两极四臂横向实接](results/R940-four-diagonal-transverse-strips-close-exactly-through-the-entire-opening-of-the-two-pole-meridians.md)。6144 时盒隐函数严证四条正宽斜缝，各半九弯。初 D<9.4，δmat>2.89、δE>.20、主率<1.015；全时 C² 嵌入共 g，八孔球。
 - [两极四纵带兼具正负侧片](results/R940-four-moving-meridians-with-exact-positive-and-negative-sides-and-transverse-geodesics-on-an-opening-sphere.md)。全时八条 K<0 真领，接中纬有显式非渐近测地弧。初径<9.75，闭球全管≥.99、δmat>3.17、δE>.1；四角共 g 待补。
 - [两整极盘与四条纵带共同 g](results/R940-two-complete-polar-disks-and-four-meridian-strips-of-fixed-metric-open-by-six-on-a-closed-thick-sphere.md)。同一闭球初径<9.65，全管≥.99，材幅≥3.12、无标>.53。曲带滑动使两极距增加6.24；四张角补盘的现有填法总面积不恒。
