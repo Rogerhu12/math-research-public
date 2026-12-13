@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3034：Every faithful mark of each small tame subgroup is saturated on the entire wild tower and the native first moment over sublinear-degree fields
-
-每个充分大分裂素数，在 $\varphi(h)\le(1-\epsilon)\log p/\log\log p$ 的驯子群上，全部忠实标记给所有野层饱和子格，限制后的整数第一矩有满阶。相对密度 $1-\delta$ 的素数允许基域次数至多 $(p-1)/\log^\delta p$。[完整证明](results/R3034-every-faithful-mark-of-each-small-tame-subgroup-is-saturated-on-the-entire-wild-tower-and-the-native-first-moment-over-sublinear-degree-fields.md)。
-
 ### R3035：The sharp augmentation ideal of all common-level Eisenstein chain images of the complete original linear angular moment
 
 全部共同级 Eisenstein 链经任意允许的 $U$ 次幂得到的原一矩像空间恰为 $I^2\bar T$。两个比较素数与一个指标的变化已生成全空间。[完整证明](results/R3035-the-sharp-augmentation-ideal-of-all-common-level-eisenstein-chain-images-of-the-complete-original-linear-angular-moment.md)。
+
+### R3036：The exact symplectic Fourier self-duality of the original elliptic function and its unit at every nonzero additive frequency
+
+原有理椭圆函数在完整加法挠点网格上有显式辛 Fourier 自对偶。短导子族每个非零频率在研究素数处为单位，卷积在加法增广分量上可逆。[完整证明](results/R3036-the-exact-symplectic-fourier-self-duality-of-the-original-elliptic-function-and-its-unit-at-every-nonzero-additive-frequency.md)。
