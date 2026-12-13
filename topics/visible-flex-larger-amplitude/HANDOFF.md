@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 73e3b72c84a5cd3ee8c56e039fbb2a8f89dbff22
+Latest README comparison: e9e0b4c0cd2933da36b016801a93ed602c18f443
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/4a39b88ba6fbb37a307a4a80499e4afbc0344ae3/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -77,3 +77,5 @@ Latest README comparison: 73e3b72c84a5cd3ee8c56e039fbb2a8f89dbff22
 [R3394](results/R3394-dini-second-forms-at-arbitrary-parabolic-contacts.md) R2151、B 的极限等距面在抛物弧相切处只需第二型 Dini 连续。部分勒让德变换控制核方向，局部有符号积分排除任意相切集上的集中。仍须紧性、支撑及标线等条件。
 
 [R3307](results/R3307-two-complete-blocks-on-b.md) B 从 U 换第 3、4、8、9 段，以 W 作为第九次严格下降，全时峰在 (.625,.753051) ppb。第 13 段外 <.521321 ppb，保原十七姿和 R3334 整弧。
+
+[R3387](results/R3387-three-more-common-positions-and-a-full-early-block.md) B 的第 3–5 段全域 <.324485 ppb。新增 1/8、3/16、1/4 三处共用的达标邻域，末五级二十姿中十八达标。
