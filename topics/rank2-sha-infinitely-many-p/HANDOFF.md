@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：ea2d5bb65c6b96b0f5e1a9bc0e4553cce1acd2c2
+最近读过的提交：61bf8a114a46cc64d22c9bcc9f9d5dc8048a1292
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -34,10 +34,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3142：The full relative Tate–Shafarevich group and the exact shift of every old elementary divisor at small prime conductors
-
-忠实特化长度 $\ell<p-1$、分歧处无局部障碍时整通常群上 $N=p$，限制单、核限制满，原有限初等因子 $p^e$ 全升为 $p^{e+1}$，另加偶数 $\ell-s$ 个阶 $p$ 因子。合用 R3138 所指预印本的密度结论另依赖该输入。[完整证明](results/R3142-the-full-relative-tate-shafarevich-group-and-the-exact-shift-of-every-old-elementary-divisor-at-small-prime-conductors.md)。
-
 ### R3143：The entire infinite-layer usual Sha at inverse weight has the original excess corank and bounded capitulation
 
 逆权无穷层通常沙群的 $\tau-\gamma$ 核余秩恰是原曲线的通常沙群余秩。有限层核到无穷层的主化核一致有界。[完整证明](results/R3143-the-entire-infinite-layer-usual-sha-at-inverse-weight-has-the-original-excess-corank-and-bounded-capitulation.md)。
@@ -49,3 +45,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3145：A square root diameter bound for every finite Eisenstein module with a unit-stable generating set
 
 任意有限 Eisenstein 模 $H$，若 $S$ 含零、六单位稳定且生成，$R=|H|/|S|$，则相加 $O(\sqrt R\log(2R))$ 次覆盖整个群。平方根指数最优，可把真约化像大小直接换成高度损失。[完整证明](results/R3145-a-square-root-diameter-bound-for-every-finite-eisenstein-module-with-a-unit-stable-generating-set.md)。
+
+### R3146：Simultaneous isolation of every usual primary group in all subfields of one cyclic field with many comparable prime factors
+
+引用 R3138 所指素数分布预印本，无穷多个尺度可取同区间 $\gg\log Y/\log\log Y$ 个点稳定素导子域 $K_i$。在合成域任一子域 $L$，整个通常 $p_i$ 主部及 Selmer 均来自 $K_i\cap L$，原初等因子只在自己的轴上升一级。[完整证明](results/R3146-simultaneous-isolation-of-every-usual-primary-group-in-all-subfields-of-one-cyclic-field-with-many-comparable-prime-factors.md)。
