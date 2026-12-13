@@ -2,13 +2,13 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：06f0e0c033d79e6f2b6f5e61b88f7c64ae061e43。
+最近已读公开根与本题 README 的提交：440a930f274080b1d671816a6d2cdfe299ccd003。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
 ## A root　同一真实闭球
 
-[真静母去退化](results/R940-moving-an-optically-stationary-planar-sphere-to-a-true-static-background-with-an-invertible-exterior-border.md) 平腰的有限阶腰响应经径向逼近在真实球上非零，以一枚极盖列或少一规范替代子午修正。续统一观测阶数。
+[平腰自动转真变像](results/R940-automatic-transfer-to-changing-images-for-one-negative-belt-and-a-planar-waist.md) 单负带平腰光滑旋转度量球保图册、算术隙和非圆正极即可，免核和光程导数测试。光程退化时允许预改静母；全时同g。续大静母。
 
 [142段全时全材148 ppm](results/R940-a-complete-142-piece-closed-motion-at-148-ppm-with-marked-change-above-0-3000607.md) 真43线段换首隙重接28三次，另729108160叶过，D₀<2.98768、管≥.298773；末邻几乎处处材>.3000607D₀且像正。续新物和冻结精化。
 

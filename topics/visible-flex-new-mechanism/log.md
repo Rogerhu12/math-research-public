@@ -316,3 +316,5 @@
 - 2026-12-13 16:00:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [外高全程](results/R940-the-entire-raised-middle-to-outer-rim-test-across-the-tapered-shoulder.md) 凹高球中切到外高.70，四盘任初程及全相端法角预算足，含越斜尾往返和旧通量站。续查余配对。
 
 - 2026-12-13 16:02:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 [真静母去退化](results/R940-moving-an-optically-stationary-planar-sphere-to-a-true-static-background-with-an-invertible-exterior-border.md) 平腰的有限阶腰响应经径向逼近在真实球上非零，以一枚极盖列或少一规范替代子午修正。续统一观测阶数。
+
+- 2026-12-13 16:03:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 [平腰自动转真变像](results/R940-automatic-transfer-to-changing-images-for-one-negative-belt-and-a-planar-waist.md) 单负带平腰光滑旋转度量球保图册、算术隙和非圆正极即可，免核和光程导数测试。光程退化时允许预改静母；全时同g。续大静母。
