@@ -178,3 +178,5 @@
 - 2026-12-13 07:52:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 [内倾大弯的转动负肩](results/R940-a-rotating-rigid-saddle-on-both-roofs-of-an-inward-turning-U.md) B2.24、角1.95、H1.30，初径<9.97管>1材>3.014像>1.75。内壁上初角1.84–1.90至|v|1.401同g转>1.788，实接上下双肩。续全硬距。 续新增片至硬边。
 
 - 2026-12-13 07:57:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 [负肩至全部四边](results/R940-the-whole-inward-arm-boundary-distance-test-extends-to-the-moving-saddle-on-both-roofs.md) 初角1.84–1.90，|v|≤H+.026 含真弯片。21828叶、8385点，新增硬标不损初闭距全时端弦门。续扩大可支付的曲片。 续进入更深负肩。
+
+- 2026-12-13 07:59:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[首隙四短三次](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 8个三分点焦≤.99530，4条曲线内部都越焦，最高1.39459。续11时共修。

@@ -239,3 +239,16 @@ First ten links pass sampled 71 ppm with sampled focal product below .998. The l
 The loss used in the line search (COUPLED_END.peak, .9862083 in ppm units) is a weighted combination of the peak, an averaged power and the guard cost. Only the comparison with a single fixed center, printed in CENTER_EVAL, supplies an upper estimate. The individual pair at zero angle and axial parameter .0052 is position 9 and exchanged position 0, i.e. label 36. Sampled initial radius 1.493015594, mark .896451733. The upper and lower estimates have no interval rounding or off-grid guarantee. Recheck the entire lattice including the angular interiors and the earlier offending sites.
 
 In the next correction an early parameter write attached the new 20 radial knots to both levels. Use [the corrected parameters](https://github.com/Rogerhu12/math-research-public/blob/109d0964f7d0de3ac2e1da34311e591887388bd2/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) with the archived 219 additions at level twelve and the larger list only at level thirteen. The preceding 17-pose angular scan stopped at waist unpacking in run 49075044564. The 17-pose input has only one frozen noncentral first angle, at pose 9. Its corrected scan uses this same mask in ordinary and interval calculations.
+
+## First four cubics after the three junction changes
+
+**Numerical evidence.** [Separate physical reconstruction of eight intermediate marks](https://github.com/Rogerhu12/math-research-public/blob/6ac2658ad3b0d7fb7e9c05a412849ad66338057f/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/6ac2658ad3b0d7fb7e9c05a412849ad66338057f/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49068794978, archive 16663682526 SHA-256 bb68c7033f4061c87666ccdfb0bb2a4bc8b624b272736c67b7c073c19cd796bf. The field pair per cubic in inner-0.npz has SHA-256 aaa6d572ff02c5b7fabc4f09e03effd71e832ea4632e61567058ba0a248f7695 for the four together. These keep both endpoint positions shared with the rest of the sixth physical center, and the earlier 80-interval pair under the finer 160-interval changes. A solve at each third point individually gives focal products at most .995296 for radius .298732. On fitting the two missing cubic fields through those changes, the 24-subdivision check on 962962 material sites gives the following peaks.
+
+| piece | error in ppm | time of error in piece | focal product |
+| --- | --- | --- | --- |
+| 0 | 71.05464 | 0.125000 | 1.0745378 |
+| 1 | 122.74399 | 0.833333 | 1.3945849 |
+| 2 | 159.06303 | 0.500000 | 1.2476447 |
+| 3 | 94.25554 | 0.125000 | 1.0969745 |
+
+All four have a curvature failure between fitted marks. The four univariate fits require a joint correction of both physical fields at additional interior times.
