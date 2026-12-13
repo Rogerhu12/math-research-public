@@ -274,3 +274,5 @@
 - 2026-12-13 15:24:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 [径向极控稠密](results/R940-radial-polar-loads-alone-approximate-the-entire-mirror-even-bending-space-on-the-closed-belt.md) 任小极圈只改一径向分量，实位移在全闭负带逼近任一镜偶无穷小等距变化，有限项可精确。续实球路径。
 
 - 2026-12-13 15:27:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 [退化光程的径向横截](results/R940-a-radial-metric-direction-transverse-to-the-optical-row-at-a-stationary-waist.md) 末变号圈前宽ε的纬半径脉冲，光程直接项主阶√ε，二型项O(ε²)，可换解析输入。续真静母变化。
+
+- 2026-12-13 15:29:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十三层真五姿](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 2355381点共靶峰.96527 ppm、材.300215D、焦.99511。离格与时间未验。续离格和实连接。

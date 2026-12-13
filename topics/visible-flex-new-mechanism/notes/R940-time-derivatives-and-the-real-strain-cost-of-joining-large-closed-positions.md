@@ -207,3 +207,17 @@ The two new deficits measure the physical chord midpoint errors from the quadrat
 | 11 | 0.0317905 | 0.137272 | -0.081137 | 0.0966139 | 13.7938 | 113.7344 |
 
 Position-4.npz SHA-256 fb62eb681a22cc2efb217d8023f2d793a832e987a615973ff9e816bd40a1c933 still has a sampled focal ratio just above .1 but misses the metric tolerance by over two orders of magnitude. Position-10.npz SHA-256 8f476ced6258fd3b6b314474f313cdc65311b45ede6a204b17270efeade7cd08 moves the marks further with much larger metric and focal cost. The final low amplitude penalty gives up more than half this ratio. In this branch the signed support is already negative at field 0, so using it as a sufficient global tube test would need a different shape. No global tube test follows from the local radii here.
+
+## Thirteenth physical correction on the five-position branch
+
+**Numerical evidence.** Use [the coupled 315-interval continuation](https://github.com/Rogerhu12/math-research-public/blob/109d0964f7d0de3ac2e1da34311e591887388bd2/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/109d0964f7d0de3ac2e1da34311e591887388bd2/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49083673555, archive 16681557913 SHA-256 9beb85947fe046a15e76405d58ca73bc36cadf38b1e6a1dff0d518a2a029dfd1, local-0.npz SHA-256 f993885b2cf41b9bec279236436b1b9565cd63dded9d4984e62912458e85b95c. The two inputs have SHA-256 5942790f92722618220befc2fcbd3d9fac09b523be2e8bd3d369476e1827768a and cda9c84f973b025f7d4aaa68a4a581d538ffd24dd12a34d64f9963e2dbd0dc5c. This adds a new physical level to the second 315 case of the [two off-grid obstructions](../results/R940-two-off-grid-obstructions-for-twelfth-fields-in-the-five-position-search.md). It changes the embedding at each independent label. Use ids 18, 0 and 9 in the input, then the two exchanged positions. Use all thirteen levels in the output. The outer radius and focal diagnostics below use the physical units with the fixed scale as in price.
+
+The new field has 264564 unknowns per noncentral label. On the 2355381 evaluation points the 22-step common tensor estimate decreased from 1.033999665 to .966002783 ppm. The 60-step estimate at the output is .965268816 ppm. This uses the maximum spectral distance in the old middle frame from one exchange-equivariant center divided by one minus its maximum shift, the latter being 1.007861697 ppm. The pairwise diagnostic is .962121087 ppm at $v=.001$, $\theta=.01589496283$, labels 9 and 36. The raw maximum at the initial pose against the old reference alone is 1.969979980 ppm. The final line search score .962021761 ppm is a weighted objective.
+
+| label | maximum origin radius | axis difference | focal factor at .298654 |
+|---|---|---|---|
+| 0 | 1.4930155937 | 0.8964517327 | 0.9951000000 |
+| 9 | 1.5403347788 | 0.5337364953 | 0.9950998718 |
+| 18 | 1.5689959734 | 0.0000000000 | 0.9858416279 |
+
+Using twice the first sampled radius gives a marked ratio .30021513. All sampled height and cylindrical tests in evaluate pass. The margins are narrow and the previous level had a rigorous failure between sites. This is a new set of five positions. It has no between-site, connecting-time or frozen-target convergence claim. In particular a fresh common tensor estimate after a change of the physical fields is not a fixed-input refinement test.

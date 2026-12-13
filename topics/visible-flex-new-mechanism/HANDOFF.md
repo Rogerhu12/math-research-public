@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：d5d171073cc31dc6fcd5c8aceb8a914cfc4fef78。
+最近已读公开根与本题 README 的提交：8c44366172830350564d7c5dd096828dce47ad15。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -14,7 +14,7 @@
 
 [平腰及鞍腰直改](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 平腰.155108D，143232点峰.75504 ppm、焦半径.100359D。鞍腰统一子午速度.04331D时峰138 ppm。均恒像。续六阶腰幅母直接改形。
 
-[两隙逐步改形](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 十七姿0–2、9–11中点锁焦后峰8971、5860 ppm。先前联合峰36.224 ppm仍优。续换初物或联合路径。 [双负带五行与曲率初筛](notes/2026-12-13-1413-curvature-filter-and-two-negative-regions.md)。
+[十三层真五姿](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 2355381点共靶峰.96527 ppm、材.300215D、焦.99511。离格与时间未验。续离格和实连接。 [双负带五行与曲率初筛](notes/2026-12-13-1413-curvature-filter-and-two-negative-regions.md)。
 
 [大球单一加边核检验](results/R940-a-single-bordered-kernel-test-transfers-an-arbitrary-smooth-large-angular-sphere.md) 光滑极无需自由极核或应力喷测试。整链实域预备后以零点绕数保秩，得等距真变像和严格材管转移。续找大静母。
 
