@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：92b1186f3742417503cd7c53bfcbdad46f9eaccd。
+最近已读公开根与本题 README 的提交：ec4924ed909671417b69f198081ebdd14b00586e。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -14,7 +14,7 @@
 
 [首大隙43条真弦](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#forty-three-actual-chords-connecting-the-fourth-initial-embedding-to-the-third-second-label) 在同中面靶新升39个内姿，首隙四分的弦原达1781 ppm，现抽样最大100.616、焦.997654，须过全域。
 
-[短螺片去标见证](results/R940-a-short-open-screw-patch-forces-a-quantitative-unmarked-gap-after-arbitrary-closed-completions.md) 同一短片五法定螺距，分离足够的末段任意闭补均有一刻δE≥10⁻¹⁴⁰。可换远端，仍须管与共同g。
+[任薄正宽螺片自动去标](results/R940-an-area-packing-rule-for-unmarked-motion-with-arbitrarily-thin-screw-data.md) 任意闭补同初像的不同绝对螺距≤初面积/片面积，第二改母全宽末段例外≤350。保严格材宏即有同刻双宏。
 
 [同一受力峰物双主率全饱和](results/R940-the-selected-thick-peak-can-be-forced-to-have-both-principal-curvatures-extremal-almost-everywhere.md) 新增双偏置相位并用余行列式挡异号压力，保原频率，迫a.e. S²=k²I。仅余正负球值与双饱和鞍值的可测混合。
 
