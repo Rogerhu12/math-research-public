@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2961（A non-dihedral torsion companion with prescribed inert coefficients and the original half-length in one fixed mixed kernel）**。非二面体扭伴随形式的全部素系数由固定 $S_3$ 域单位和理想生成元的留数给出。任意有限组惰性系数可以逐项指定。固定 $T_7+1\mp T_{11}$ 的完整核经旧二次投影仍达到原通常半长，所有这些指定互不妨碍。[完整证明](results/R2961-a-non-dihedral-torsion-companion-with-prescribed-inert-coefficients-and-the-original-half-length-in-one-fixed-mixed-kernel.md)。
+
 - **R2960（The true horizontal first moment needs just one norm-prime step and two compact changes of flag）**。用一个范数为辅助素数的对应和两次有限旗标变换，可免去水平真首矩测量中随素数变动的局部化投影。[完整证明](results/R2960-the-true-horizontal-first-moment-needs-just-one-norm-prime-step-and-two-compact-changes-of-flag.md)。
 
 - **R2959（One fixed old CM weight sequence and the divided congruence for the original wild derivative）**。一个与研究素数无关的旧复乘权序列给出普通真野一导的整除判据。相反序列在全部正六倍权消失。[完整证明](results/R2959-one-fixed-old-cm-weight-sequence-and-the-divided-congruence-for-the-original-wild-derivative.md)。

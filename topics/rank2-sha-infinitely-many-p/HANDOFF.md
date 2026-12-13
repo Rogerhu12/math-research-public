@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：9f542afda8dbeb4a5f4d76e8013e26d33b5f6f6b
+最近读过的提交：a97694146ee8ad5778063b767b151cb2ba3df2c6
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2958：Three unshifted marks at every large prime and the optimal local elliptic depth even after all rational multiplicative radicals
-
-任意三个固定整数标记在每个充分大的两型研究素数处必有一个给出完整的未分歧塔。分裂处单标记椭圆深度损失降至 $O(p/\log p)$，即使附加所有有理乘法根仍有相应的必要下界。[完整证明](results/R2958-three-unshifted-marks-at-every-large-prime-and-the-optimal-local-elliptic-depth-even-after-all-rational-multiplicative-radicals.md)。
-
 ### R2959：One fixed old CM weight sequence and the divided congruence for the original wild derivative
 
 一个与研究素数无关的旧复乘权序列给出普通真野一导的整除判据。相反序列在全部正六倍权消失。[完整证明](results/R2959-one-fixed-old-cm-weight-sequence-and-the-divided-congruence-for-the-original-wild-derivative.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2960：The true horizontal first moment needs just one norm-prime step and two compact changes of flag
 
 用一个范数为辅助素数的对应和两次有限旗标变换，可免去水平真首矩测量中随素数变动的局部化投影。[完整证明](results/R2960-the-true-horizontal-first-moment-needs-just-one-norm-prime-step-and-two-compact-changes-of-flag.md)。
+
+### R2961：A non-dihedral torsion companion with prescribed inert coefficients and the original half-length in one fixed mixed kernel
+
+非二面体扭伴随形式的全部素系数由固定 $S_3$ 域单位和理想生成元的留数给出。任意有限组惰性系数可以逐项指定。固定 $T_7+1\mp T_{11}$ 的完整核经旧二次投影仍达到原通常半长，所有这些指定互不妨碍。[完整证明](results/R2961-a-non-dihedral-torsion-companion-with-prescribed-inert-coefficients-and-the-original-half-length-in-one-fixed-mixed-kernel.md)。
