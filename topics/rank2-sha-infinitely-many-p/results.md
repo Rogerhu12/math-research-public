@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3040（Every noncentral entry of the genuine one-sided Fourier table is a study-prime unit on the short-conductor family）**。短分裂导子族排除幂节省例外后，原单侧 Fourier 表在中心为零，其余每项在所有研究素位同时为单位，含两种取向。[完整证明](results/R3040-every-noncentral-entry-of-the-genuine-one-sided-fourier-table-is-a-study-prime-unit-on-the-short-conductor-family.md)。
+
 - **R3039（One comparison prime and one Hecke return separate every label of the exact original CM linear moment）**。仅一枚比较素数和一次 $U_\ell$ 即可由初值相同的两种提升分离完整原线性矩的任意标签子集，差乘子在研究素数处为单位。[完整证明](results/R3039-one-comparison-prime-and-one-hecke-return-separate-every-label-of-the-exact-original-cm-linear-moment.md)。
 
 - **R3038（The prescribed halfway conjugate has zero entire usual Sha and is the full local point lattice through every wild layer）**。对 $p\equiv1\bmod12$ 且 $L(A^{(p)},1)\ne0$ 的大素数（含密度 $1/32$），指定半移角色每层通常主部为零，整点轨道给全部局部格。原曲线野层到添 $\sqrt p$ 的通常 Selmer 与主部限制为同构。[完整证明](results/R3038-the-prescribed-halfway-conjugate-has-zero-entire-usual-sha-and-is-the-full-local-point-lattice-through-every-wild-layer.md)。
