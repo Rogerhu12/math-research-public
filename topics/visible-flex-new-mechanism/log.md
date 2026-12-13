@@ -376,3 +376,5 @@
 - 2026-12-13 11:44:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 [接近半周独立双边](results/R940-independent-opposite-arcs-over-arbitrarily-close-to-half-the-rim-of-a-single-saddle-disk.md) 同一严格负盘全时两向解，成对同投影弧任配二型和六维整姿，合计占周长>1/2−δ。真闭球两盘同g面积>128.95，管>1、D₀<9.95、材>3.04像正。续余环。
 
 - 2026-12-13 11:45:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [三球排高标](results/R940-a-fourth-material-point-rules-out-the-raised-sector-data-even-at-55000-ppm.md) 原四盘初距与三末标误差>55000ppm。只升至高.65亦>350ppm，高标1ppm排t=1.26..1.59；保两弧须改侧初距7.656→>8.2476。续换末肩与高标。
+
+- 2026-12-13 11:52:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 [极心主率比第三行](results/R940-the-logarithmic-pole-ratio-has-an-independent-singular-stress-on-the-closed-Airy-sphere.md) 真闭 Airy 球第三核首项 r⁻⁴、余 O(r⁻²)，去心延拓穿终环；一静态径项任给有限偶频三表及两均值，配角移规范固定整极二型。续同带宽与复相位。
