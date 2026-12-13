@@ -34,10 +34,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3152：Adelic contraction on the original CM elliptic quotient forces periodicity and the sharp complex radius of an integral Bernoulli pole
-
-原 CM 商上几乎处处积分且各处有正半径的有理芽，若沿复均匀化在全平面亚纯，则经有限倍映射成为该商上有理函数。[完整证明](results/R3152-adelic-contraction-on-the-original-cm-elliptic-quotient-forces-periodicity-and-the-sharp-complex-radius-of-an-integral-bernoulli-pole.md)。
-
 ### R3153：No density loss at polylogarithmic height and degree by using nonfaithful traces at a single auxiliary prime
 
 非忠实固定角 $j$ 的真迹轨道在 $\ell\equiv1\bmod3j$ 上秩至少 $\varphi((\ell-1)/j)$。每个可用阶提供相同分裂质量；只用一处的 Frobenius 固定域，次数及高度仍为 $(\log q)^{1+\epsilon},(\log q)^{3+\epsilon}$，且完全恢复 R3141 密度。[完整证明](results/R3153-no-density-loss-at-polylogarithmic-height-and-degree-by-using-nonfaithful-traces-at-a-single-auxiliary-prime.md)。
@@ -45,3 +41,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3154：The exact defect at every punctured first-layer fiber on the wild tower and a uniform geometric improvement at short inert primes
 
 从 $L_1$ 单位起全部 $p^j$ 个后继的真点像为 $(t^{\nu_j}R_j)^2$，$\nu_j$ 单调稳定且至多 $p-2$。删位涉及 $b$ 个二层父位后余维恰 $2\max(\nu_j-b,0)$。若 $p^{1+\delta}<q=o(p^{3/2})$ 则全满。[完整证明](results/R3154-the-exact-defect-at-every-punctured-first-layer-fiber-on-the-wild-tower-and-a-uniform-geometric-improvement-at-short-inert-primes.md)。
+
+### R3155：One rational isogeny on a rank-zero abelian variety realizes every original finite Selmer group inside usual Sha
+
+在秩零、通常沙群有限的两个相隔 $m$ 层的实反圆分 Weil 限制之商上，以同一有理同源的核实现 $A[p^m]$，其沙群中相应核恰为原整个有限 Selmer 群。[完整证明](results/R3155-one-rational-isogeny-on-a-rank-zero-abelian-variety-realizes-every-original-finite-selmer-group-inside-usual-sha.md)。
