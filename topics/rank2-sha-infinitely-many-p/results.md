@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3102（Polynomially many unramified unit branches on the original 389 curve with simultaneous tests at split ideals）**。固定 $389\mathrm a1$ 在 $\mathbf Q(\sqrt{-p})$ 有 $\gg p^{1/1057-\epsilon}$ 个未分歧单位支，允许同时对固定分裂理想的 Frobenius 做整 Laurent 多项式检验。普通非异常时二维塔全部相应中心非零。[完整证明](results/R3102-polynomially-many-unramified-unit-branches-on-the-original-389-curve-with-simultaneous-tests-at-split-ideals.md)。
+
 - **R3101（Sharp minimum splitting density in a family of degree prime-power fields and the exact size of the families attaining it）**。次数 $N=p^b$ 且同判别式的一族仿射域，两两分解型差异密度的最小正值为普遍锐界 $2/N^2$。可无限提升且两两取等的最大族有 $p^{1+\operatorname{corank}\Sha[p^\infty]}$ 个域。原两半域的差异密度由 $k_p$ 精确给出。[完整证明](results/R3101-sharp-minimum-splitting-density-in-a-family-of-degree-prime-power-fields-and-the-exact-size-of-the-families-attaining-it.md)。
 
 - **R3100（A cyclotomic codifferent shortens the detection depth of the true opposite CM measure at infinitely many study primes）**。对侧普通测度的检测深度用圆分余不同缩至 $2+d\log_p(Cmd/R)$，无穷多处分裂素数可取 $(e^{-\gamma}/2+o(1))p/\log\log p$。[完整证明](results/R3100-a-cyclotomic-codifferent-shortens-the-detection-depth-of-the-true-opposite-cm-measure-at-infinitely-many-study-primes.md)。
