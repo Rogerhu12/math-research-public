@@ -333,3 +333,5 @@
 - [负高斯曲率荷控制任闭浸球与凸壳的面积误差](results/R940-negative-gauss-curvature-prices-the-area-error-of-the-convex-hull-even-for-immersed-spheres.md)。若像落半径B球内，则 |A−A_hull|≤1.5B²∫K₋；即使浸球自交也成立。|S|≤1/r还保证凸壳本身为凸内芯+r球。
 
 - [初下盘不仅要有鞍点，还需同一正量的总负K与鞍区面积](results/R940-the-lower-material-disk-of-the-positive-belt-needs-a-uniform-positive-amount-of-negative-gauss-curvature.md)。固定正宽实腰、D上界及e≤.03637时，一切合格两端的初下材料盘满足∫K₋≥η>0。只作凸壳紧性，利用固定上盘的局部正峰及浸球凸壳面积价，不需假充二喷强收敛。
+
+- R940 已证明 [十四层五姿全材](results/R940-a-common-metric-on-the-entire-material-sphere-for-five-fourteenth-level-positions.md) 258984面板给共同光滑g误<1.20 ppm。续十五层及连续时间。
