@@ -63,17 +63,26 @@ function priceCircularAttachment(b,t,aLine,bLine,from,to,initial=false){
  const {I,Q,zero,one,add,sub,mul,div,sq,root,neg,scale,trig}=b.g,R=Q(87,100),a=Q(90,100),delta=sub(a,R),range=[from,to];
  const plus=(u,v)=>u.map((q,i)=>add(q,v[i])),minus=(u,v)=>u.map((q,i)=>sub(q,v[i])),mulv=(c,v)=>v.map(q=>mul(c,q)),dot=(u,v)=>u.reduce((s,q,i)=>add(s,mul(q,v[i])),zero),n2=u=>u.reduce((s,q)=>add(s,sq(q)),zero),unit=u=>mulv(div(one,root(n2(u))),u),cross=(a,b)=>[sub(mul(a[1],b[2]),mul(a[2],b[1])),sub(mul(a[2],b[0]),mul(a[0],b[2])),sub(mul(a[0],b[1]),mul(a[1],b[0]))];
  const T=t.anchor.T,len=root(n2(T)),e=mulv(div(one,len),T),S=mulv(neg(div(one,len)),t.anchor.Np),E=unit(minus(T,mulv(R,t.anchor.Np))),N=t.anchor.N,D=cross(E,N),beta=dot(e,D);
- let minDet=Infinity,minimumDiag=Infinity;
+ const corners=[];let minDet=Infinity,minimumDiag=Infinity;
  for(const left of [0,1])for(const right of [0,1])for(const sig of [-1,1]){
   const old=mulv(I(left),S),q=div(I(-right),a),kx=dot(old,D),aa=sub(one,mul(sq(R),n2(old))),cc=sub(one,mul(sq(R),sq(q))),bb=add(add(neg(beta),mul(mul(sq(R),q),kx)),mul(scale(R,sig),sub(kx,mul(q,beta))));
-  minimumDiag=Math.min(minimumDiag,aa[0],cc[0]);minDet=Math.min(minDet,sub(mul(aa,cc),sq(bb))[0]);
+  corners.push([left,right,sig,sub(mul(aa,cc),sq(bb))[0]]);minimumDiag=Math.min(minimumDiag,aa[0],cc[0]);minDet=Math.min(minDet,sub(mul(aa,cc),sq(bb))[0]);
  }
  const O=minus(t.anchor.v[0],mulv(a,N)),blend=(a,b)=>add(Q(a,1000),mul(range,Q(b-a,1000))),ax=aLine.e.map((v,i)=>blend(v,bLine.e[i])),p=aLine.p.map((v,i)=>blend(v,bLine.p[i])),cs=trig(t.absPose.angle,true),sn=trig(t.absPose.angle,false),W=[sub(mul(cs,O[0]),mul(sn,O[1])),add(mul(sn,O[0]),mul(cs,O[1])),add(t.absPose.z,O[2])],bore=sub(root(div(n2(cross(minus(W,p),ax)),n2(ax))),delta)[0];
  let maxD=0;if(initial)for(const q of t.world)maxD=Math.max(maxD,add(root(n2(minus(q.v[2],O))),delta)[1]);
- return {det:minDet,diagonal:minimumDiag,edgeProjection:dot(E,e)[0],bore,maxD};
+ return {corners,det:minDet,diagonal:minimumDiag,edgeProjection:dot(E,e)[0],bore,maxD};
 }
 
-undefined
+function repricePhysicalArm(b,t){
+ const {Q,I,zero,add,sub,mul,div,scale,sq,root}=b.g,R=Q(87,100),a=Q(90,100),len=Q(6,5),O=t.anchor.v[0].map((x,i)=>sub(x,mul(a,t.anchor.N[i]))),C=t.world;
+ const dot=(x,y)=>x.reduce((s,v,i)=>add(s,mul(v,y[i])),zero),n2=x=>x.reduce((s,v)=>add(s,sq(v)),zero),unit=x=>{const z=root(n2(x));return x.map(v=>div(v,z));},cross=(x,y)=>[sub(mul(x[1],y[2]),mul(x[2],y[1])),sub(mul(x[2],y[0]),mul(x[0],y[2])),sub(mul(x[0],y[1]),mul(x[1],y[0]))],E=unit(t.anchor.T.map((x,i)=>sub(x,mul(R,t.anchor.Np[i])))),N=t.anchor.N,J=cross(E,N);
+ const idx=73*C.length/96,l=C[idx-1],r=C[idx],meet=(a,b)=>a.map((x,i)=>[Math.max(x[0],b[i][0]),Math.min(x[1],b[i][1])]),D=meet(l.D,r.D);let least=Infinity,maxDiam=0;
+ for(const sign of [-1,1]){
+  const k=sign===1?1:2,q=meet(l.v[k],r.v[k]),rad=sub(a,scale(R,sign));
+  for(let z=0;z<32;z++){const interval=mul(len,[z/32,(z+1)/32]),v=q.map((x,i)=>add(sub(x,O[i]),mul(interval,D[i]))),ax=dot(v,E),rr=add(sq(dot(v,N)),sq(dot(v,J))),amp=root([Math.max(0,rr[0]),rr[1]]),d2=add(sq(ax),sq(sub(amp,rad)));least=Math.min(least,root([Math.max(0,d2[0]),d2[1]])[0]);if(sign===-1)maxDiam=Math.max(maxDiam,add(root(n2(v)),sub(a,R))[1]);}
+ }
+ return {least,maxDiam};
+}
 
 function circleCover(start,end){
 const {base,cfg}=w.certifiedBase(),cache=new Map(),out=[],get=(F,s)=>{const k=F+'x'+s;if(!cache.has(k))cache.set(k,w.makeSharedLatitudeTable(base,F,s));return cache.get(k);};
@@ -98,4 +107,4 @@ for(let ix=start;ix<=end;ix++){let leaves=[],fail=[];const ca=controls[ix],cb=co
 
 function initialDiameter(){const {base,cfg}=w.certifiedBase(),F=2304,s=40,B=w.makeSharedLatitudeTable(base,F,s),h=B.g.Q(cfg.h0,1000),t=relativeTongueTable(B,cfg,h[0],h[1],F,s,121,192);return {...priceCircularAttachment(B,t,controls[0],controls[1],0,0,true),arm:repricePhysicalArm(B,t)};}
 if(require.main===module){checkMother();const mode=process.argv[2]||'circle',start=Number(process.argv[3]||0),end=Number(process.argv[4]||11);if(mode==='initial')console.log(JSON.stringify(initialDiameter()));else if(mode==='circle'||mode==='arm')console.log(JSON.stringify((mode==='circle'?circleCover:priceAllAttachedArms)(start,end)));else throw Error('expected circle, initial or arm');}
-module.exports={circleCover,priceAllAttachedArms,initialDiameter};
+module.exports={priceCircularAttachment,repricePhysicalArm,circleCover,priceAllAttachedArms,initialDiameter};

@@ -32,7 +32,7 @@ function relativeTongueTable(b,cfg,hLower,hUpper,F=384,subdivision=32,anchorNume
     const i=first+(side>0?ii:subdivision-1-ii),u=scale(dt,i),v=scale(dt,i+1),a=localTongueFrame(b,cfg,H,[u[0],v[1]]),step=side>0?dt:neg(dt);
     U=add(U,mul(step,a.up));Z=add(Z,mul(step,a.zp));ub=hull(ub,U);zb=hull(zb,Z);if(ii+1===subdivision/2){um=U;zm=Z;}
    }
-   if(side>0&&idx===F-1){const delta=sub(anchor.L,U);absPose={angle:mul(H.om,delta),z:sub(mul(H.h,delta),Z)};}
+   if((side>0&&idx===F-1)||(side<0&&idx===0)){const delta=sub(anchor.L,U);absPose={angle:mul(H.om,delta),z:sub(mul(H.h,delta),Z)};}
    const u=scale(dt,first),v=scale(dt,first+subdivision),x=localTongueFrame(b,cfg,H,[u[0],v[1]]),t=add(sub(x.L,anchor.L),ub);cells[idx]=full(x,mul(H.om,t),add(zb,mul(H.h,t)));const center=localTongueFrame(b,cfg,H,scale(dt,first+subdivision/2)),mt=add(sub(center.L,anchor.L),um);midpoints[idx]=full(center,mul(H.om,mt),add(zm,mul(H.h,mt)));
   }
  }
