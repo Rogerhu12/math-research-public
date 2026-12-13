@@ -59,3 +59,5 @@
 - [R3198](results/R3198-twenty-ppb-relabel.md) R2698 二十一姿全程降至 <20.18 ppb，原达标区间、位移和全程厚度都保留。
 
 - [R3150](results/R3150-signed-variance-on-the-four-clock-sphere.md) 同一 R3002 初面全程上界从 196.4 降至 81.96 ppb，保四钟邻域和厚度。
+
+- [R3163](results/R3163-five-poses-on-one-schur-reference.md) R3127 同一初面五个指定正钟全部整球 <1/108 ppb，尚须接合。
