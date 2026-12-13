@@ -236,3 +236,5 @@
 - 2026-12-13 21:02:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 [去掉全部镜线例外](results/R940-tangential-squares-through-a-mirror-remove-the-wall-exception-in-the-sphere-tests.md) 反向双矩、任意分叉判据均免镜面测试，法向格点配对给切平方。续排压双饱和。
 
 - 2026-12-13 21:03:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[真199站联动](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 冻结中球首步全程采样控制95.452 ppm，199站焦<.999917，插值焦达1.006614。续正权时间改场及硬约束。
+
+- 2026-12-13. [共同真材料盘从负曲腰穿过上下两张极面及其对侧肩](results/R940-one-rigid-translating-strip-crosses-both-polar-faces-and-the-opposite-shoulders-of-the-thick-moving-saddle-sphere.md)。完整闭球D₀<2.966、管>.318，末材>.318D₀兼去标正；宽.80刚带整移1.30，负曲共g腰高.30，整面另保同一面积形式。其余只需一张盘的全谱；对壁受件须付2.60相对平移。

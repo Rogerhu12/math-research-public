@@ -409,3 +409,5 @@
 - R940 已证明 [任意分叉下降](results/R940-smoothing-the-material-test-allows-arbitrary-branching-of-spatial-peak-lines.md) 双峰邻域上峰对齐，极限图对称微分≥l且迹离2l，镜上两号各一且异线，则严余量正底不可能。免C¹极限与线数限制。
 
 - R940 已证明 [去掉全部镜线例外](results/R940-tangential-squares-through-a-mirror-remove-the-wall-exception-in-the-sphere-tests.md) 反向双矩、任意分叉判据均免镜面测试，法向格点配对给切平方。续排压双饱和。
+
+- [共同真材料盘从负曲腰穿过上下两张极面及其对侧肩](results/R940-one-rigid-translating-strip-crosses-both-polar-faces-and-the-opposite-shoulders-of-the-thick-moving-saddle-sphere.md)。完整闭球D₀<2.966、管>.318，末材>.318D₀兼去标正；宽.80刚带整移1.30，负曲共g腰高.30，整面另保同一面积形式。其余只需一张盘的全谱；对壁受件须付2.60相对平移。
