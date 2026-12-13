@@ -38,14 +38,10 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 
 ## 新增数学结论
 
-### R3203：Global descent of the classical orbit quotients and the exact local index of the genuine Eisenstein reference lattice
-
-古典驯和商的全部轨道坐标在一个固定数域。逐层算出实际 Eisenstein 参考轨道格在局部极大整环的精确指数。[完整证明](results/R3203-global-descent-of-the-classical-orbit-quotients-and-the-exact-local-index-of-the-genuine-eisenstein-reference-lattice.md)。
-
-### R3204：Integral twisted traces of every order detect the whole central vanishing order and are simultaneously close to ordinary global trace
-
-任意阶归一扭迹都是整群环元素，可读整个中心消失阶。模 $p^{\lceil k(1-1/(p-1))\rceil}$ 时它与普通迹仅差单位倍数。[完整证明](results/R3204-integral-twisted-traces-of-every-order-detect-the-whole-central-vanishing-order-and-are-simultaneously-close-to-ordinary-global-trace.md)。
-
 ### R3205：A single rational physical theta inverse whose denominator primes are exactly all primes of finite usual primary outside a fixed set
 
 在范数一群上同时拼合普通二阶及惯性一阶逆，得到单一有理 theta 级数。除固定有限集外，分母素数恰好是固定曲线整个通常主部有限的全部素数。每个截断精确读出两型原导数厚度的分母指数，局部增长均为线性。给出原坐标下精确的半阶 Gevrey 常数。[完整证明](results/R3205-a-single-rational-physical-theta-inverse-whose-denominator-primes-are-exactly-all-primes-of-finite-usual-primary-outside-a-fixed-set.md)。
+
+### R3206：The original residual Tate–Shafarevich group alone on a doubly level-raised factor with primitive monodromy at both Steinberg places
+
+在正下对数密度研究素数上，共用一惰素与多个短普通素在两处提升水平。双正残余 Selmer 恰为原 $\Sha[p]$，两符号均为单个全分歧分支。除至多一个短素，两个 Steinberg 处的单值参数皆为一致化元。[完整证明](results/R3206-the-original-residual-tate-shafarevich-group-alone-on-a-doubly-level-raised-factor-with-primitive-monodromy-at-both-steinberg-places.md)。
