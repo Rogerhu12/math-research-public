@@ -63,3 +63,5 @@
 - [R3163](results/R3163-five-poses-on-one-schur-reference.md) R3127 同一初面五个指定正钟全部整球 <1/108 ppb，尚须接合。
 
 - [R3202](results/R3202-singular-transverse-force.md) 修正 R3154、R3158、R3186、R3190。横向跳变若产生奇异力，则双接触集有整段零平均曲率弯弧。
+
+- [R3206](results/R3206-all-thirteen-native-b-positions.md) B 的十三个 R2718 原位姿已在两序列同时接入，十个达标，六档真峰不变，联合三档全厚。

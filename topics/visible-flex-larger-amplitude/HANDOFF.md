@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 153ef444cf54dbc4e1e074ac803115b05e219881
+Latest README comparison: 7fa80774e7a10f125c8f30280de9677dd25c3e79
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/3ef53c913df7f8d6fdb62c5509e389a1823164c8/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -55,3 +55,5 @@ Latest README comparison: 153ef444cf54dbc4e1e074ac803115b05e219881
 [R3163](results/R3163-five-poses-on-one-schur-reference.md) R3127 同一初面五个指定正钟全部整球 <1/108 ppb，尚须接合。
 
 [R3202](results/R3202-singular-transverse-force.md) 修正 R3154、R3158、R3186、R3190。横向跳变若产生奇异力，则双接触集有整段零平均曲率弯弧。
+
+[R3206](results/R3206-all-thirteen-native-b-positions.md) B 的十三个 R2718 原位姿已在两序列同时接入，十个达标，六档真峰不变，联合三档全厚。
