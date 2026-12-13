@@ -69,6 +69,26 @@ jobs:
               revision='69148cc02bfbdcb6bc6d35a0183bcb8dc946a8d8'
               relative='topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py'
               (root/'t18-certified-source.py').write_bytes(subprocess.check_output(['git','show',revision+':'+relative]))
+          if options.get('fixed_seventeen_area'):
+              revision='f4d2307b86482de57560c4bd4c259aec35a70e91'
+              relative='topics/visible-flex-new-mechanism/'
+              source='scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py'
+              config='computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json'
+              subprocess.run(['git','fetch','--no-tags','--depth=1','--filter=blob:none','origin',revision],check=True)
+              (root/'seventeen_pose_area.py').write_bytes(subprocess.check_output(['git','show',revision+':'+relative+source]))
+              data=json.loads(subprocess.check_output(['git','show',revision+':'+relative+config]))
+              physical='2ae295ce22ee74aa7e5a85495323b78b65333fd9'
+              subprocess.run(['git','fetch','--no-tags','--depth=1','--filter=blob:none','origin',physical],check=True)
+              true=json.loads(subprocess.check_output(['git','show',physical+':'+relative+config]))['rigorous']
+              data['corrections']=data['corrections'][:3]
+              data['sources'][1]=true['sources'][1]
+              assert data['sources'][1]['sha']=='614038f44aca8fe6b670021bbe94e1c11a74f5561c396517e326ef49c28d8d1e'
+              for key in ('knots','modes','ids','sources'):
+                  assert data[key]==true[key],key
+              for a,b in zip(data['corrections'],true['corrections']):
+                  for key in ('angular','add'):
+                      assert a[key]==b[key],key
+              (root/'controls.json').write_text(json.dumps(data))
           corr=options.get('calibration_archive')
           continuation=options.get('continued_moment_archive') or options.get('mirror_moment_archive') or options.get('constrained_moment_archive') or options.get('priced_constrained_archive') or options.get('joint_time_sections',{}).get('correction')
           sample=options.get('joint_time_sections',{}).get('area_extrema_archive')
