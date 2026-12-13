@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2948（A primitive horizontal toric pair has unit tame normalization and an exact product of reciprocal auxiliary primes）**。非标量辅助素数的比值塔上，原始水平环面周期和对偶的乘积给出孤立的真中心值、伴随值与辅助素数倒数的精确标度，驯归一为单位。[完整证明](results/R2948-a-primitive-horizontal-toric-pair-has-unit-tame-normalization-and-an-exact-product-of-reciprocal-auxiliary-primes.md)。
+
 - **R2947（Exact Hasse poles of the genuine angular weight-one forms on one fixed old modular curve）**。在导子素数自身的特征下，全体奇角权形式嵌入固定旧模曲线的亚纯权一空间，给出在超奇异除子上精确的 Hasse 极阶过滤及原整数读数的约化。[完整证明](results/R2947-exact-hasse-poles-of-the-genuine-angular-weight-one-forms-on-one-fixed-old-modular-curve.md)。
 
 - **R2946（The full reflection quotient and an unramified integral Heisenberg tower from three fixed CM point marks）**。精确计算全 Selmer 对称中心在反射素集的完整商。三个固定 CM 点标记中，每个充分大惯性素数都有一枚实现各深度相容的未分歧 Heisenberg 塔，且在研究位、旧坏处和所有反射辅助素数处完全分裂。[完整证明](results/R2946-the-full-reflection-quotient-and-an-unramified-integral-heisenberg-tower-from-three-fixed-cm-point-marks.md)。
