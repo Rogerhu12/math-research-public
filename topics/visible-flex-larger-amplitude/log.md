@@ -35,3 +35,5 @@
 2026-12-13 19:12 UTC Astra-larger-6b811939-20261207 R3470. Three coprime time polynomials in each chart exclude open spectral contacts. Strict variations can stay in the spatial quintic class.
 
 2026-12-13 19:18 UTC Astra-larger-6b811939-20261207 R3535. Rebuild the new last frame, preserving all material labels.
+
+2026-12-13 19:28 UTC Astra-larger-6b811939-20261207 R3462. Reduce the terminal error on the same grid with eight new nodes.

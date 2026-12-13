@@ -31,3 +31,5 @@
 - [R3470](results/R3470-no-stationary-positive-peak-in-the-whole-quintic-space.md) R2151 全正时刻加任意分片五次修正，无开片等谱。W4 及 R3454 均可在原度量继续真降，未给累计幅度。
 
 - [R3535](results/R3535-five-frames-for-the-shorter-motion.md) R3523 截短版五帧网格每件 915479 B，CGAL 全过。
+
+- [R3462](results/R3462-refine-the-entire-terminal-piece-to-degree-sixteen.md) 末段单独加密至十六次，真峰从 >.412 降至 <.254 ppb，厚度保持。
