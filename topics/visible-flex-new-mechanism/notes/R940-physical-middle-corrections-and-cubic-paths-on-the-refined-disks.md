@@ -281,3 +281,19 @@ Use CENTER_EVAL, with a pointwise common tensor relative to the inherited middle
 | 63 | 1414.81 | 950.52 | 736.18 | 1.0489871 |
 
 The two uncorrected midpoints start at 110113 and 147449 ppm. The best final metric estimate over the six positions still exceeds 467 ppm and all six have focal violations at actual test sites in floating point. In the first interval the two worst poses have their curvature peaks at axial .093781 and .1228, away from the seam itself. This tests one initialization and refinement. The independent rotation-based initialization uses gradients from all three poses and changes polar jets as well.
+
+## A second angular cover of the 56 central short cubics
+
+**Numerical evidence.** [Both interior fields on the denser angle lattice](https://github.com/Rogerhu12/math-research-public/blob/deec02abfffecd7612894a27f9c8d9c74b5699e2/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/deec02abfffecd7612894a27f9c8d9c74b5699e2/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49077285158, archive 16668507864 SHA-256 d35d5118753b7f048d983ffe93f76c06f06b2c326ad6e200a984661f0791ddf9. Use the seventh-level middle, the altered quarter positions and the preceding fitted fields. Radius .298732, 799552 material sites, 960 angular intervals, 37 equally spaced times including both ends for each of the 28 independent cubics. Below are the results after correction, with the maximum of the four short pieces in each row. Use exchange for the other 28. The first separate gap and its exchange are outside this computation.
+
+| labels in 36ths | maximum ppm | maximum focus | paired file SHA-256 |
+|---|---|---|---|
+| 2 to 4 | 78.18633 | 0.999012240 | 76dafca31f99b26a3201479d590b35312f27e6faec8f65371f0eed7d9ed1a083 |
+| 11 to 14 | 83.15256 | 0.998598482 | 73fc54f6484377935d1931e980995e4d085fa7f9553e03682bb335ce45e419c0 |
+| 9 to 11 | 85.61789 | 1.002192506 | 9007b9f11c277b5d82489c6fbfe3e662d5b73bbe4c02577c6be547daa055cfda |
+| 4 to 6 | 85.96183 | 0.996235420 | 7d39121fb3f753cdcefc5b2466ed454e0cbf0cf316266a46a9e94bb4cccdd835 |
+| 16 to 18 | 51.98718 | 0.994932197 | 359a537f7263707315f2370fa352b0a1f67e9544745aca521783825536b54a54 |
+| 14 to 16 | 69.14800 | 0.996530466 | efdf89556c270fe0ff5876ab4edb52c11b040c06f7a05087a2cbd962820fc726 |
+| 6 to 9 | 67.69827 | 0.996990722 | 456c0cea35a78a8b0551109f39db49cdf6dabe3a5daf89eec78af58fe1ecb687 |
+
+Of six independent starting positions of the cubic fields with sampled focus above one, five are corrected below one. The remaining violation is on the second piece of the gap from 9 to 11, local time 1/18, radial label .0198, angle .13744467859455345, product 1.0021925065. The worst metric ratio is 85.96184 ppm rounded up, on the second piece from 4 to 6 at local time 5/36. All sampled height and cylinder tests remain strictly negative. The peak in focus falls between the first two times of the linearized fit. Add early interior inequalities on this particular cubic before checking between the lattice sites.
