@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：20ed4557b1f61692b7a6b52355272bfe5d61572d。
+最近已读公开根与本题 README 的提交：84242e30a09d12eba9bf586eb7ac92d62dd37d9b。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -12,7 +12,7 @@
 
 [十、十一层角隙真下界](results/R940-off-grid-tests-on-the-tenth-and-eleventh-moving-middle-positions.md) 36对9在1688、1689/10080两脚，任意度量>1.66960905、1.54862649 ppm。补角隙和焦峰后续动实位。
 
-[17姿角结修焦](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#angular-knots-and-the-physical-seventh-correction-for-seventeen-positions) 七层57.5万变量，漏焦1.000557→.996146，抽样50.5126–50.5171 ppm。五姿旧十层1.649有34未过盒。
+[46.679试姿真管比不足](results/R940-true-initial-reach-ratio-below-0-099963402-and-two-fixed-middle-pair-tests.md) 六层非中央首姿reach/D₀<.099963402；另一条固定中五姿十、十一层任g>1.75741668、1.40484129 ppm。续七层后实位修正。
 
 [两真极同置](results/R940-two-genuine-polar-disks-on-the-same-exactly-isometric-thick-punctured-torus.md) 同一厚单孔环面折轴回片面积>21.98、∫K₊>6.865；539136全距比较、9216初径比较过，双价.87、初D<8.655、材>.3D₀。尚须补长边及角隙。
 
