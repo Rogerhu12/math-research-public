@@ -49,7 +49,7 @@ Divide the last six integrals by the first in each row. For the resulting matrix
 |6|25.684|21.875|
 |9|25.760|34.319|
 |11|31.162|15.017|
-|14|5.173|23.601|
+|14|35.173|23.601|
 |16|37.757|30.571|
 |18|38.597|0 exactly|
 
