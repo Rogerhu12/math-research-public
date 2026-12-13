@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：56556e3342e5d66137666b075815560728bdc6cb。
+最近已读公开根与本题 README 的提交：b34933864deee26d5e8a9e782d0e868c84f50b2b。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -12,7 +12,7 @@
 
 [142段分镜支撑](results/R940-the-actual-142-piece-movie-has-strict-support-on-each-mirror-half.md) 整球无中心，改上下±.68后全时全材支撑>.012，分片应力可用。续固定g优化。
 
-[142段全时全材148 ppm](results/R940-a-complete-142-piece-closed-motion-at-148-ppm-with-marked-change-above-0-3000607.md) 真43线段换首隙重接28三次，另729108160叶过，D₀<2.98768、管≥.298773；末邻几乎处处材>.3000607D₀且像正。续新物和冻结精化。 [真平座连刚帽](results/R940-smooth-rotating-end-caps-with-connected-flat-entrances-and-full-reach.md) 扭盒磨光成C∞球，双刚帽直达平座，D初<9.80310、全管≥1、材>.3054D、像>.004。侧壁待等距。
+[142段全时全材148 ppm](results/R940-a-complete-142-piece-closed-motion-at-148-ppm-with-marked-change-above-0-3000607.md) 真43线段换首隙重接28三次，另729108160叶过，D₀<2.98768、管≥.298773；末邻几乎处处材>.3000607D₀且像正。续新物和冻结精化。 [真扭盒长带接口](results/R940-joining-a-thin-axial-helicoid-to-both-rotating-caps-on-the-true-shell.md) 纯螺面接两端平座，滚动框整长对数接壳；可换同领中央带，保全管和十二标。待补侧壁共同g。
 
 [实三次联合](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 一阶降至.0002983，末采样D达3.15476，.315焦检不足，时间窗缩小。续按实径拟合。
 
