@@ -45,3 +45,5 @@
 - [R3194](results/R3194-the-intrinsic-resultant-on-the-fixed-physical-spheres.md) 初度量结式已在 R2151、B、R2698 等实际初面几乎处处非零。排除任意精确等距极限上的 C¹ 直纹开片。
 
 - [R3177](results/R3177-joint-refinements-to-solver-accuracy-on-the-core.md) R2698 的 R3165 整条闭弧已同步加密至达标，核心存在唯一阈值且之前严格降峰；整程峰也连降两次，保二十一姿。
+
+- [R3181](results/R3181-a-twenty-second-accurate-position.md) R2698 又加第 22 个达标姿态和 2⁻⁵¹ 邻域，保全时厚度和 20.18 ppb，未连续接通至 .697。
