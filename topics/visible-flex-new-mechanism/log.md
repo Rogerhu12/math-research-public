@@ -342,3 +342,5 @@
 - 2026-12-13 22:49:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[二号单解焦](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 1217125点冻结中球46.308→46.458 ppm，.298699焦1.00245→.999091。焦在(.0153,.0882)，余小于换网波动，待交错复验。
 
 - 2026-12-13. [任定实物电影的最小共同短靶面积及任重标平柱的精确价](results/R940-the-least-area-of-a-common-short-target-has-a-three-contact-formula-and-an-exact-registration-free-flat-collar-price.md)。点密度由不超过三条实际协向量取极值；任姿赴仿射边值的混合二维子式积分给真实最优。薄柱相对滑程Δ、周长L的极限费用为LΔ，旧三薄环中的两柱合费>22.13；圆肩平行钟另有>.469 世界面积缺口。新积分路线须改这些硬位置或真过渡。
+
+- 2026-12-13 22:51:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 [不限焦集维数](results/R940-principal-and-asymptotic-transport-on-arbitrary-closed-contact-sets.md) 平滑极限中按球心可消脐点等真焦压；若J、双极率和抛物集零长，正区无内片、负区无渐近弧，严余及两号可分即逼零。

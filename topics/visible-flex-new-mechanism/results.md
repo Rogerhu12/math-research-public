@@ -402,3 +402,5 @@
 - 已证明 [双端整帽贯通](results/R940-both-entire-terminal-caps-of-the-long-arms-pass-the-true-initial-distance-test-with-a-negative-band-before-each-cylinder.md) x≥6.61 满柱和半球各面积>10.73 留同g连盘，真初d₀全时两弦门均过。改近臂内肩短路。
 
 - [任定实物电影的最小共同短靶面积及任重标平柱的精确价](results/R940-the-least-area-of-a-common-short-target-has-a-three-contact-formula-and-an-exact-registration-free-flat-collar-price.md)。点密度由不超过三条实际协向量取极值；任姿赴仿射边值的混合二维子式积分给真实最优。薄柱相对滑程Δ、周长L的极限费用为LΔ，旧三薄环中的两柱合费>22.13；圆肩平行钟另有>.469 世界面积缺口。新积分路线须改这些硬位置或真过渡。
+
+- R940 已证明 [不限焦集维数](results/R940-principal-and-asymptotic-transport-on-arbitrary-closed-contact-sets.md) 平滑极限中按球心可消脐点等真焦压；若J、双极率和抛物集零长，正区无内片、负区无渐近弧，严余及两号可分即逼零。
