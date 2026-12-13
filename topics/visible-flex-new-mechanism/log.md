@@ -436,3 +436,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-13 06:14:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[七层总均曲初筛](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md#three-fifth-integrals-before-a-failed-positivity-check) 第9姿相差约4.997 ppm，六列首调162.05 ppm；第四姿正性判据未过，重算分区。 改 .github/workflows/arclength-oval-direct-physical-positions.yml 恢复七层积分输入和七八层17姿3841射线离网复验输入。
 
 - 2026-12-13 06:15:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整带连续响应](results/R940-continuous-angle-and-time-response-of-the-flat-collar-by-cone-ray-moments.md) 锥线积分Cᵏ闭包全解，斜率微调无理后仅角均值须为偶；位置标架一致逼近须同一线函数，仍无整缝有界逆。 另改 .github/workflows/arclength-oval-direct-physical-positions.yml 在七层五量实积分中逐分区存表。
+
+- 2026-12-13 06:18:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 [负带连续时间六量有界右逆](results/R940-a-bounded-linear-right-inverse-for-continuous-position-and-frame-traces-in-a-moving-negative-belt.md) 每一时刻附近，有限材角整时段位置标架任线性迹可解，由真共g带导数逼近。已去平领时间限制；余非线性与整缝。

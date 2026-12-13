@@ -452,3 +452,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - R940 已证明 [平领同角多时六量实控](results/R940-one-conformal-control-steers-arbitrary-finite-spacetime-frames-through-a-moving-flat-collar.md) 任有限互异角时对，取微相位后一个共形调节由零开调全部位置和标架；连续时线性响应D·∂tw=0。续整缝。
 
 - R940 已证明 [整带连续响应](results/R940-continuous-angle-and-time-response-of-the-flat-collar-by-cone-ray-moments.md) 锥线积分Cᵏ闭包全解，斜率微调无理后仅角均值须为偶；位置标架一致逼近须同一线函数，仍无整缝有界逆。
+
+- R940 已证明 [负带连续时间六量有界右逆](results/R940-a-bounded-linear-right-inverse-for-continuous-position-and-frame-traces-in-a-moving-negative-belt.md) 每一时刻附近，有限材角整时段位置标架任线性迹可解，由真共g带导数逼近。已去平领时间限制；余非线性与整缝。
