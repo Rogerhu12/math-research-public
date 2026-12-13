@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2949：Two fixed inert operators suffice at level three times two moving primes with no loss in the original primary test
-
-在有正密度的逐次辅助素数族上，旧层三的 Eisenstein 局部化只用固定 $T_{11},T_{17}$ 和三个 $U=1$ 即切出原两维扭平面。加权素理想与两处惯性交换子使三处 Frobenius 检出余下的交叉项，同时保留通常主部全长极值。[完整证明](results/R2949-two-fixed-inert-operators-suffice-at-level-three-times-two-moving-primes-with-no-loss-in-the-original-primary-test.md)。
-
 ### R2950：Ten extra point directions with the original division resolvent and the exact original marked discriminant after one cubic base change
 
 固定三次基变换后有至少 $n^{10}$ 个度 $n=p^{2a}$ 的真除点域，正规线性域、指定原标记判别式、所有可能分歧处局部代数相同。非原成员均不下降。实三次版本有 $n^5$ 个。[完整证明](results/R2950-ten-extra-point-directions-with-the-original-division-resolvent-and-the-exact-original-marked-discriminant-after-one-cubic-base-change.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2951：All-precision old CM jets and the exact conductor valuation of each genuine horizontal reading
 
 导子自身的水平复乘取值，在保留的导子上赋值恰为两个真实增广簇对应主群长度的半和，并有任意精度的旧复乘展开。[完整证明](results/R2951-all-precision-old-cm-jets-and-the-exact-conductor-valuation-of-each-genuine-horizontal-reading.md)。
+
+### R2952：The squared horizontal old-packet reading recovers the native integral ideal on every tame conductor stratum
+
+在普通强分裂处和非标量辅助素数上，旧环面的真正水平读数平方经角倍乘后给出完整有挠群环中原表平方的理想，包括所有降导子分量。[完整证明](results/R2952-the-squared-horizontal-old-packet-reading-recovers-the-native-integral-ideal-on-every-tame-conductor-stratum.md)。
