@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3109（An entire joint law over all study primes on one rational reduction and an unconditional fourth-root asymptotic）**。每个分裂辅助素数只取原平方半和域，在各 $p$ 的点数精确深度数单次、双次命中。整个联合生成函数局部一致收敛，某直线有无条件四次根渐近。单次命中数无界等价于密度族内无穷多处整个通常主部有限。[完整证明](results/R3109-an-entire-joint-law-over-all-study-primes-on-one-rational-reduction-and-an-unconditional-fourth-root-asymptotic.md)。
+
 - **R3108（The genuine anticyclotomic square at inverse weight from one connected layer and three opposite layers of elliptic units）**。真二元椭圆单位测度在物理对角等于原反圆分点商平方乘单位，逆权检验只需一层连通与三层反侧。[完整证明](results/R3108-the-genuine-anticyclotomic-square-at-inverse-weight-from-one-connected-layer-and-three-opposite-layers-of-elliptic-units.md)。
 
 - **R3107（One tame-level CM divisor with a unit Euler factor realizes the nonzero inverse-weight value and its exact valuation）**。原逆权非零读数可由单侧导子的一个 CM 除子对数给出，含一个整单位 Euler 因子，在平凡野角色只需驯层。[完整证明](results/R3107-one-tame-level-cm-divisor-with-a-unit-euler-factor-realizes-the-nonzero-inverse-weight-value-and-its-exact-valuation.md)。
