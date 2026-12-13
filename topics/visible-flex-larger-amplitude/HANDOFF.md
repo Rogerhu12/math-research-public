@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: aec230b44ba6dfb834b1d3eb9b12dc1847645a21
+Latest README comparison: 7504bb5f526fa61d7d9d245413f68d91b9518177
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/c9dbd92dd45ef87c88a7e3fb896dfcf437fa1aee/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -63,3 +63,5 @@ Latest README comparison: aec230b44ba6dfb834b1d3eb9b12dc1847645a21
 [R3300](results/R3300-adaptive-spatial-correction-at-the-terminal-knot.md) 原球新末帧在三张空间网格上分别降至 .521968、.531529、.528274 ppb 以下。最后一段两网 <.694，兼容 R3284，未验空间网间。
 
 [R3414](results/R3414-splitting-a-vector-potential-by-its-monotone-levels.md) 把压力势的单调分量当作坐标，消除双标必须正交的条件。临界半阶标线版对参考球不再需要任何内蕴曲率测试，R3410 也只需双标不同。
+
+[R3418](results/R3418-all-thirty-eight-intervals-of-the-uncut-physical-refinement.md) B 全部 38 段 R3050 的 V 已证整时 reach >.3307，完整 26 至 38 钟同时加密的真峰由 (566.448,931) 降到 (321.785,520) ppb。
