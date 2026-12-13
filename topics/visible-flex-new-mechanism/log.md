@@ -246,3 +246,5 @@
 - 2026-12-13 15:09:09 UTC, global route. Updated the completion ledger with the single bordered large-background inverse, the full-height exact constant-negative sign change, and the fourth-order signed waist amplitude result. Their static macro witness, global join, and fixed-amplitude continuation remain separate obligations.
 
 - 2026-12-13 15:09:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[外加密静母](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 143232点.155108D时峰.75504 ppm，焦半径.100359D，未证域内且角移恒像。续非平腰和再扩幅。
+
+- 2026-12-13 15:09:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[八个实弦中点](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 十七姿八层各隙定轴中值，14-16约100 ppm，首隙588 ppm焦1.126。续首隙实位。 联立共靶Krylov的均方根下降、峰反升至48.25 ppm。
