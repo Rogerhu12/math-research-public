@@ -49,3 +49,5 @@
 - [R3294](results/R3294-two-late-replacements.md) B 七级与两窗序列同时换入 R2707 末两姿，整程峰保留，.972 低于 1/66、1 低于 1/82，仍均超标。
 
 - [R3298](results/R3298-critical-direction-traces.md) 双接触允许有内点的分区支撑判据放宽至 1/2-Hölder，临界尺度单线切片上的一阶方向变化由平衡消去。
+
+- [R3302](results/R3302-fifteen-positions-along-the-refinement.md) B 末两级保共同十五姿，任意时变混合均全厚，任意正常权从前级严格降峰，末级 <1.406 ppb。
