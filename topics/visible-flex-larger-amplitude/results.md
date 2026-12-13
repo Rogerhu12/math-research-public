@@ -41,3 +41,5 @@
 - [R3277](results/R3277-a-new-center-on-b-at-31-over-48.md) B 在 31/48 的指定姿态从大于 .300 降到小于 .115 ppb，插入的连接保持厚度与全程上界。
 
 - [R3285](results/R3285-direct-transition-at-two-thirds-on-b.md) 原 B 在 2/3 的冻结直弦整条 <.039 ppb，reach>.3307。
+
+- [R3281](results/R3281-the-interval-after-the-native-break-to-776.md) R2698 初面的连续达标弧扩至 [.6599787790940888,.776]，标记半距严格降幅 >.07624。
