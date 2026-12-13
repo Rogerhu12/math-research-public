@@ -178,3 +178,5 @@
 - 2026-12-13 14:14:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 [双带大球转移](results/R940-two-negative-intervals-one-analytic-pole-test-and-five-conditions-for-a-true-motion.md) 两光程五行和极中心、二喷测试给真变像，原极光滑可用，允许负腰。续双共振代入。
 
 - 2026-12-13 14:17:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 [双带双共振母球](results/R940-a-negative-equator-a-positive-bridge-and-a-second-resonant-saddle-annulus.md) 负正负正三简单口，D<4.15、管>.48，光程矩阵行列式>.0002884，I₄<−.01629，两带算术齐备。续真变像。
+
+- 2026-12-13 14:18:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [交环高频一阶收敛与定宽](results/R940-fixed-width-for-oscillating-curvatures-on-the-intersecting-closed-annuli.md) 曲率质量坐标证有界弱解对光滑解唯一，2N交口可指定任紧正曲率窗及独立空间姿，固定重叠中任倍主率变动面积下界、解宽与姿窗不随频率减小。续2(N+1)盘。
