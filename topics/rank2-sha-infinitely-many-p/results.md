@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3233（The maximal order index of one Chebyshev field and a sharp obstruction from everywhere unramified small units）**。一条整 Chebyshev 多项式的全整环指数精确扣除外素后给出 $R_j=O(1/j)$，其 $j$ 次方根极限等于一当且仅当固定曲线满足目标。另有全次数、处处不分歧且次数上全裂的单位根式，绝对高仅 $\asymp\log m/m$，故一般高度障碍不足。[完整证明](results/R3233-the-maximal-order-index-of-one-chebyshev-field-and-a-sharp-obstruction-from-everywhere-unramified-small-units.md)。
+
 - **R3232（On every prescribed inert Hecke ball the entire supersingular kernel of the variable correspondence is the same six permutations）**。预先给定的任意固定半径惰 Hecke 球上，可以选辅助素数列使变次数对应在整个球内的核恰为六个带标记的置换之和。[完整证明](results/R3232-on-every-prescribed-inert-hecke-ball-the-entire-supersingular-kernel-of-the-variable-correspondence-is-the-same-six-permutations.md)。
 
 - **R3231（A uniform linear-depth barrier for bounded-support presentations of the genuine ordinary orbit quotient）**。标记处增广为单位的真轨道商整表示，若两部分总支撑至多固定的 $r$，则深度 $b\le C_r p$，不依赖系数域扩张。[完整证明](results/R3231-a-uniform-linear-depth-barrier-for-bounded-support-presentations-of-the-genuine-ordinary-orbit-quotient.md)。
