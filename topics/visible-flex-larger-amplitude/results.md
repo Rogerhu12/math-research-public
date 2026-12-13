@@ -25,3 +25,5 @@
 - [R3232](results/R3232-gradient-square-and-height-controls.md) 原初面十六套平均法图任意半步凸组合保全时厚度，1/7 步整面全时 <965 ppb。
 
 - [R3310](results/R3310-sixteen-on-the-last-b-pair.md) 19/48 的第四档姿态接入末两级，十六处共同邻域中十四达标。保全时厚度和末档真实峰值。
+
+- [R3209](results/R3209-four-more-sextic-arcs-on-w13.md) 达标弧左端延至 .6798893852589063，腰标半距严格降逾 .03113，保二十四姿与全时厚度。

@@ -4,11 +4,11 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 8bd3ac59a20d9e3d15f0833251ed5f8ee9f680b4
+Latest README comparison: fdf566f54b28e89ce2a5f0c850a119fce77db6cb
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/04293ebe3bf2613426b19ab738e96b02f4840fe8/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
-正在压低全材料全时间的真实峰值，目标 .01 ppb。各序列保持自己的同一初面、度量、材料标号和时域。R2151 原球五帧网格 R2163，R3116 的 393 钟整程 <2.01889939 ppb。B 初面 R3227 第六次整程真峰下降。R3275 收紧至 1.20<E<1.348765 ppb，除 9、13 段外均 <.84。R3310 末两档共同十六个运动邻域中十四达标，末档所有接入区 <.707，真峰与无插入版相等。R2698 另一初面保二十四姿，R3205 中央达标闭弧覆盖 [.692272,.72703125]，R3185 另有一弧达标，R3218 整程 <20.18 ppb。R3002 四姿、R3018 及 R3127 五姿的度量互异，不混计。详见缺口清单。
+正在压低全材料全时间的真实峰值，目标 .01 ppb。各序列保持自己的同一初面、度量、材料标号和时域。R2151 原球五帧网格 R2163，R3116 的 393 钟整程 <2.01889939 ppb。B 初面 R3227 第六次整程真峰下降。R3275 收紧至 1.20<E<1.348765 ppb，除 9、13 段外均 <.84。R3310 末两档共同十六个运动邻域中十四达标，末档所有接入区 <.707，真峰与无插入版相等。R2698 另一初面保二十四姿，R3209 中央达标闭弧覆盖 [.679890,.72703125]，R3185 另有一弧达标，R3218 整程 <20.18 ppb。R3002 四姿、R3018 及 R3127 五姿的度量互异，不混计。详见缺口清单。
 
 [R3299](results/R3299-fifteen-retained-b-intervals.md) B 未改十五段与第 21 段整面全时均 <.578582 ppb，第 10、11 段各 >.364248，附十五段肩部双边界。
 
@@ -55,3 +55,5 @@ Latest README comparison: 8bd3ac59a20d9e3d15f0833251ed5f8ee9f680b4
 [R3232](results/R3232-gradient-square-and-height-controls.md) 原初面十六套平均法图任意半步凸组合保全时厚度，1/7 步整面全时 <965 ppb。
 
 [R3310](results/R3310-sixteen-on-the-last-b-pair.md) 19/48 的第四档姿态接入末两级，十六处共同邻域中十四达标。保全时厚度和末档真实峰值。
+
+[R3209](results/R3209-four-more-sextic-arcs-on-w13.md) 达标弧左端延至 .6798893852589063，腰标半距严格降逾 .03113，保二十四姿与全时厚度。
