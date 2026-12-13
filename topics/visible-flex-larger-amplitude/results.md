@@ -53,3 +53,5 @@
 - [R3173](results/R3173-twenty-one.md) 同一 R2698 初面新增三处达标闭域，二十一姿和中央弧同保四域两降。
 
 - [R3167、R3219](notes/2026-12-13-inner-right-schur-cubics.md) 新五姿初面的右内段两种三次运动在两张独立网达标，待整域证明。
+
+- [R3190](results/R3190-mirror-centers.md) R3154 和 R3186 可以逐闭镜区独立选支撑点，包含镜面奇异应力。

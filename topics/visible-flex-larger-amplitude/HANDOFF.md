@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: fe576dccad6b18be931eef417212dca1edb24ddb
+Latest README comparison: b1afa8f45eb77c374e5eb88956fad50d1c41f9ca
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/3ef53c913df7f8d6fdb62c5509e389a1823164c8/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -43,3 +43,5 @@ Latest README comparison: fe576dccad6b18be931eef417212dca1edb24ddb
 [R3173](results/R3173-twenty-one.md) 同一 R2698 初面新增三处达标闭域，二十一姿和中央弧同保四域两降。
 
 [R3167、R3219](notes/2026-12-13-inner-right-schur-cubics.md) 新五姿初面的右内段两种三次运动在两张独立网达标，待整域证明。
+
+[R3190](results/R3190-mirror-centers.md) R3154 和 R3186 可以逐闭镜区独立选支撑点，包含镜面奇异应力。
