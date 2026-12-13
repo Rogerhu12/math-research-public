@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：a05e7c0dfcba0e74950de359bd0387022c43bcab。
+最近已读公开根与本题 README 的提交：119a83907c6200c4bd4f37b9fd274d8cd797aaa0。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -12,7 +12,7 @@
 
 [142段全时全材148 ppm](results/R940-a-complete-142-piece-closed-motion-at-148-ppm-with-marked-change-above-0-3000607.md) 真43线段换首隙重接28三次，另729108160叶过，D₀<2.98768、管≥.298773；末邻几乎处处材>.3000607D₀且像正。续新物和冻结精化。
 
-[单局部调双模](results/R940-a-single-localized-meridian-change-for-a-mixed-branch-and-its-sharp-tail-cost.md) 正侧f单鼓给两真支。极尾改B的最优首幅比约.37581，每单位二频代价从等幅9.1231降至1.5750。续多环。
+[多段负环](results/R940-any-finite-number-of-separated-saddle-annuli-on-one-hemisphere.md) 正桥双向回传为负交换，增长端矩阵可逆。任有限负环含负腰可分验算术，各一光程行。续实射击。
 
 [正腰大位移转移](results/R940-from-a-static-sphere-with-an-elliptic-waist-to-changing-images.md) 两口四行及极秩和一标量足够，任大静球严材管余量传至真变像。续代入实母。
 

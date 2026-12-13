@@ -546,3 +546,5 @@
 - 2026-12-13 14:04:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 [单局部调双模](results/R940-a-single-localized-meridian-change-for-a-mixed-branch-and-its-sharp-tail-cost.md) 正侧f单鼓给两真支。极尾改B的最优首幅比约.37581，每单位二频代价从等幅9.1231降至1.5750。续多环。
 
 - 2026-12-13 14:05:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [正弧闭球上任意多负曲率横环独立换位](results/R940-closed-hyperbolic-transverse-annuli-with-independent-spatial-poses-on-the-two-turn-sphere.md) 保宏幅、整双帽与.10腰，N条真负K横环与腰直交，2N交口各有独立小SE3及p。保双法价、三积分，续余2(N+1)盘。
+
+- 2026-12-13 14:07:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 [多段负环](results/R940-any-finite-number-of-separated-saddle-annuli-on-one-hemisphere.md) 正桥双向回传为负交换，增长端矩阵可逆。任有限负环含负腰可分验算术，各一光程行。续实射击。
