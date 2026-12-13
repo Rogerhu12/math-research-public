@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2958（Three unshifted marks at every large prime and the optimal local elliptic depth even after all rational multiplicative radicals）**。任意三个固定整数标记在每个充分大的两型研究素数处必有一个给出完整的未分歧塔。分裂处单标记椭圆深度损失降至 $O(p/\log p)$，即使附加所有有理乘法根仍有相应的必要下界。[完整证明](results/R2958-three-unshifted-marks-at-every-large-prime-and-the-optimal-local-elliptic-depth-even-after-all-rational-multiplicative-radicals.md)。
+
 - **R2957（The entire localized weight-one torsion at one auxiliary prime has two equal branches with a perfect cross pairing）**。在保留半长极值的辅助素数族上，整个局部化权一上同调扭群是同一个有限局部环的两份，交叉配对完美。好 Hecke 代数经至多非分歧二次扩张后是两个相同增广环的纤维积。余切商恰为两份 $O/(q-1)$，原测试读指定的一份。[完整证明](results/R2957-the-entire-localized-weight-one-torsion-at-one-auxiliary-prime-has-two-equal-branches-with-a-perfect-cross-pairing.md)。
 
 - **R2956（Unsquaring the actual horizontal toric reading and attaining the exact primary length with nonscalar auxiliary Frobenius）**。在强普通射线上，非标量辅助素数的真水平读数在整群环上去掉平方后仍给原 Pfaffian 理想。一阶项在正密度的非标量辅助素数上达到通常主群半长。[完整证明](results/R2956-unsquaring-the-actual-horizontal-toric-reading-and-attaining-the-exact-primary-length-with-nonscalar-auxiliary-frobenius.md)。
