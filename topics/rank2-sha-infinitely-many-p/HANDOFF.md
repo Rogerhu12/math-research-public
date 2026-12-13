@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：74243aa27191ec6161077b8ce7227eeda27431d3
+最近读过的提交：63f81b35366b4383e9983bb09b4bb44e75096850
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -43,3 +43,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3121：Exactly p plus twelve embeddable prime-degree fields or at least a cubic number at every large ordinary prime
 
 每个大分裂 $p$ 数能嵌入任意高层的 $p$ 次域。高层闭包亚阿贝尔，旧处分歧有固定限制，单侧极大不分歧底上为一根式代数且最小因子次数无界。总数在原通常主部有限时恰 $p+12$，否则至少 $p^3+p^2+p+12$。不要求局部本原。[完整证明](results/R3121-exactly-p-plus-twelve-embeddable-prime-degree-fields-or-at-least-a-cubic-number-at-every-large-ordinary-prime.md)。
+
+### R3122：Bounded residual Selmer forces finite-layer stabilization in locally finite Galois extensions, and the normal closure of a point-stable field
+
+处处局部次数有限的 Galois 扩张中若无 $p$ 挠且各有限正规层残余 Selmer 维数有界，则全通常 $p^\infty$-Selmer 在有限层稳定。强化 R2666 构造全实、逐处局部有限且有 Northcott 性质的可解极限正规闭包，389a1 每个大 $p$ 的残余 Selmer 即使取全群不变量仍无限维。[完整证明](results/R3122-bounded-residual-selmer-forces-finite-layer-stabilization-in-locally-finite-galois-extensions-and-the-normal-closure-of-a-point-stable-field.md)。
