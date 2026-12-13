@@ -30,10 +30,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3086：A square-root bound for all large primary factors of the complementary twists and growing families of clean study-prime axes
-
-两类素数的三个交叉辅助扭，整个大素数 Sha 因子 $\ll|d|^{5/6+\epsilon}$，单素因子 $\ll|d|^{5/12+\epsilon}$。几乎每个研究 $p$ 的全零伴随轴可覆盖几乎全部 $q\asymp p^{3-\eta}$。[完整证明](results/R3086-a-square-root-bound-for-all-large-primary-factors-of-the-complementary-twists-and-growing-families-of-clean-study-prime-axes.md)。
-
 ### R3087：The two independent ideal weights of the genuine old Artin period have rank one and preserve the original transverse vanishing order
 
 原 Artin 周期的两个独立主单位权满足未平方的秩一恒等式。沿原单侧权的消失阶等于真对角权的，某个反侧权上的横向一导非零就够。[完整证明](results/R3087-the-two-independent-ideal-weights-of-the-genuine-old-artin-period-have-rank-one-and-preserve-the-original-transverse-vanishing-order.md)。
@@ -41,3 +37,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3088：A bounded rational multiplier at every native weight and an integer growth exponent counting the small original ordinary orders
 
 每个原生权上乘一个 $[1,2)$ 内的有理因子。前 $N$ 项约分分母最小公倍数的对数增长指数，恰为所有指定普通处的 $\sum_p(4-s_p)_+$，其中 $s_p$ 为原中心阶。[完整证明](results/R3088-a-bounded-rational-multiplier-at-every-native-weight-and-an-integer-growth-exponent-counting-the-small-original-ordinary-orders.md)。
+
+### R3089：Exact orders of the original sixfold projection on moving projective frames, including the entire forward CM residue class
+
+原六次投影在正向 CM 剩余类的精确缺损为 $\min(b,k_p,6v_p(a))$。其余除反向类外最多损失一位，移入单位的零点所删纤维在第七分量恰损一位。惯性第一层正规化子外每一标架均原始。[完整证明](results/R3089-exact-orders-of-the-original-sixfold-projection-on-moving-projective-frames-including-the-entire-forward-cm-residue-class.md)。
