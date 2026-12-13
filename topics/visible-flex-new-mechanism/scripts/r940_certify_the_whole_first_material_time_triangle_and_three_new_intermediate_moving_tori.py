@@ -13,6 +13,7 @@ from localized_focal_scale_repairs import law
 import physical_bottleneck as geometric
 from exact_product_metric_window import complete_window
 from recovered_geometric_volume import recover
+from first_triangle_rolling import all_signed_marks,rolling_fractions
 
 OUT='all_convex_first_material_chords_and_three_intermediate_physical_initial_shapes.json'
 
@@ -143,6 +144,25 @@ def main():
     good=[z for z in out['intermediates'] if z.get('complete_rolling')]
     if len(good)>1 and len({abs(F(z['initial_volume'])) for z in good})!=len(good):
         print('some certified new initial images have the same absolute enclosed volume',flush=True)
+    bounds=out['physical_volume_cubic'];slope=F(bounds['minimum_absolute_derivative'])
+    rcommon=min(cap,other)/10
+    if left==0 and slope>0:
+        # The initial tube has volume 2rA on a torus and fits in a cube of side D+2r.
+        # All areas on a certified shared metric window multiply by at most (1+e)/(1-e).
+        area=(cap+2*rcommon)**3/(2*rcommon)*(1+eps)/(1-eps)
+        lo=F(0);hi=rcommon
+        for _ in range(90):
+            mid=(lo+hi)/2
+            if area*mid*(1+mid/rcommon)<slope:lo=mid
+            else:hi=mid
+        out['all_embedded_fractions_separation']=dict(common_radius=str(rcommon),area_upper=str(area),
+            exact_volume_coefficient=str(slope),hausdorff_coefficient=str(lo),
+            law='lower times (1-first_edge_time) times abs(mixture1-mixture2)');save()
+    out['marks_on_all_fractions']=all_signed_marks(K[0],Y[0],K[-1],d,raw,cap);save()
+    out['first_edge_radius_by_shape_fraction']={};save()
+    rolling_fractions(K[0],Y[0],K[1],d,cap,other,stop,out['first_edge_radius_by_shape_fraction'],save)
+    out['all_fractions_all_435_and_marks']=bool(left==0 and out['marks_on_all_fractions']['complete']
+        and out['first_edge_radius_by_shape_fraction']['complete'])
     out['finished']=True;out['complete_new_movies']=[z['lambda_value'] for z in good];save()
 
 if __name__=='__main__':main()
