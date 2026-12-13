@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [增宽中段的平行扭壳](results/R940-a-flared-twisted-shell-passes-every-cross-end-chord-test-on-the-twelve-moving-marks.md) 仍有十二刚标、全时管大于 1 与 .303D。两端 36 对标任意两姿全路长大于另一姿弦长加 .05。
 - [四上标已迫行波中腰负曲率不匹配](results/R940-four-upper-marks-force-a-local-curvature-mismatch-and-prevent-transport-by-the-full-travelling-wave.md)。初中各容 Hausdorff 3 微单位，任意余标仍排 100 ppm，整程沿侧壁等距轴移也过长。
 - [完整行波球同面积形式、体积、总均曲和一整盘同g](results/R940-an-axial-strip-and-two-rigid-caps-on-one-C2-travelling-twist-with-fixed-volume-area-form-and-total-mean-curvature.md)。两帽十二标与全长负带真连，$C^2$，初径 $<9.946$，管 $≥1$，材 $>.303D_0$，像 $>.0058$。
 - [固定宽深正负行波，所有平行体积恒定](results/R940-a-travelling-twist-on-a-fixed-box-preserves-every-parallel-volume-and-keeps-the-twelve-end-marks.md)。$a=1.74,H=2.9,k=1.25,b=1.01$，转率 $−.318\cos(πy/5.8+t)$，全时非凸，两刚帽十二标不改。$D_0<9.94541$，管 $≥1.01$，材 $>3.020$，像 $>.0063$。
