@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2985：Fixed additive antiderivatives of two unary theta sections give independent elliptic logarithms at every connected division level
-
-两条固定度三百六十截面的加法原函数，在每个连通除法层的全部驯加权和是代数点的椭圆对数的代数线性组合。两行共 $2p^{b-1}$ 个值与一在代数数域上线性无关，含低导子。[完整证明](results/R2985-fixed-additive-antiderivatives-of-two-unary-theta-sections-give-independent-elliptic-logarithms-at-every-connected-division-level.md)。
-
 ### R2986：The whole ordinary sextic character packet has at most eight simple surviving components and full opposite Frobenius on both axes
 
 对相对密度一的普通素数，最大指数六驯商域的通常 $p$ 类群指数至多 $p$、秩至多八，二十个指定非平凡分量消失。在固定正密度射线可传零或循环生成到双野塔。[完整证明](results/R2986-the-whole-ordinary-sextic-character-packet-has-at-most-eight-simple-surviving-components-and-full-opposite-frobenius-on-both-axes.md)。
+
+### R2987：One Eisenstein CM denominator identifies the genuine wild table with the actual Heegner point quotient up to its original augmentation
+
+在正则分裂辅助导子，第一下降层的完整 Artin 表除以 Eisenstein 表精确恢复原点商至增广常数。第三层的归一化真导数只在平凡角色上另有显式修正。[完整证明](results/R2987-one-eisenstein-cm-denominator-identifies-the-genuine-wild-table-with-the-actual-heegner-point-quotient-up-to-its-original-augmentation.md)。
