@@ -240,3 +240,5 @@
 - 2026-12-13. [共同真材料盘从负曲腰穿过上下两张极面及其对侧肩](results/R940-one-rigid-translating-strip-crosses-both-polar-faces-and-the-opposite-shoulders-of-the-thick-moving-saddle-sphere.md)。完整闭球D₀<2.966、管>.318，末材>.318D₀兼去标正；宽.80刚带整移1.30，负曲共g腰高.30，整面另保同一面积形式。其余只需一张盘的全谱；对壁受件须付2.60相对平移。
 
 - 2026-12-13 21:09:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 [五姿同靶嵌入](results/R940-marked-displacement-and-embedding-for-the-five-one-ppm-spheres.md) 全材严过1 ppm，D₀<2.98626、端材>.30019212D₀。首轮混项舍弃，管另验，待接时间与冻结精化。
+
+- 2026-12-13 21:10:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[冻结十七姿再两层](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 同密网峰57.605→52.634→50.245 ppm，.298699焦积1.006852→1.002169，2、4仍越。改用联合硬约束。

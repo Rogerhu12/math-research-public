@@ -357,3 +357,33 @@ Before the first change the maximum sampled at the movable stations was 97.20690
 
 - 71c3ace2b6ef4fe63932d1c60509381b02b709c6657736dc6f58ae17aa1c511f
 - 746f24ea7e99722bcd3a8b2bc612e7d81aa833359a6883cd1b6361f8bd1651c5
+
+## Two further refinements and the rotation of the loaded derivative
+
+Numerical evidence from [the fixed comparison and polar transport experiment](https://github.com/Rogerhu12/math-research-public/blob/4b49cd2d6c815cfd3445f9779256df3a956167d9/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/4b49cd2d6c815cfd3445f9779256df3a956167d9/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49158330944, archive 16696927423 SHA-256 fd4dc826d21bc1b9605f288508185bf3c3ab25a2d241836835b4763666d70172. Keep the preceding eight independent noncentral positions, their symmetry copies and the same physical middle metric. Rebuild the three local resolutions from fixed-*-2.npz before adding the 158- and 192-piece angular fields. The check now uses 277 radial spans, five offsets and 481 longitudes per quadrant. Re-evaluating the 136-piece output on this new grid gives 57.60418 ppm and focal product 1.006852 (upper roundings). Thus refinement of the checks matters even at the previous last step.
+
+| label | previous on finer grid, ppm | 158 | 192 | final focal product |
+|---|---|---|---|---|
+| 2 | 57.60417 | 52.63363 | 50.24414 | 1.0014638 |
+| 11 | 38.62591 | 36.74419 | 35.20933 | 0.9988558 |
+| 0 | 47.09194 | 44.89649 | 43.97061 | 0.9989901 |
+| 9 | 47.39487 | 45.40140 | 43.26431 | 0.9999950 |
+| 16 | 25.41880 | 25.28556 | 21.85110 | 0.9979296 |
+| 4 | 39.15803 | 35.14690 | 34.27751 | 1.0021688 |
+| 6 | 31.85761 | 29.94639 | 26.71368 | 0.9998761 |
+| 14 | 38.43081 | 32.72746 | 30.97067 | 0.9987943 |
+
+Focal product is .298699 times maximum absolute principal curvature on this grid. The peak on the final grid is at label 2 and $(v,\theta)=(.2347784,1.1224648752)$ approximately. Labels 2 and 4 still violate this guard on the samples. The global maximum focal product fell to 1.003905 and then 1.002169, rounded up. The new gap at label 0 is .89649334377 for sampled diameter 2.98639631576.
+
+In the common orthonormal material frame write $A$ for the finer and $B$ for the preceding differential, $Q$ for the polar isometry of $B$. At the 83 upper slots of label 2 at 97.5 percent of its last peak take the maximizing material unit vector $v$. The maximum of $|Av|-\langle Av,Qv\rangle$ was below $1.066\cdot10^{-7}$. Replacing $Qv$ by its transport under the shortest rotation of the old oriented normal into the new reduced this maximum below $2.713\cdot10^{-9}$. Yet $\langle Av-Bv,Qv\rangle$ was negative on all 83 slots, with minimum about $-1.106\cdot10^{-6}$. The previous map itself therefore supplies no uniform positive directional reserve there. This gives neither a limiting frame nor a continuous-time estimate.
+
+SHA-256 of the polar-label-1.npz outputs containing both extra fields, in table order
+
+- 2 — 0e5f4c3426f7c61561c102ed45712fee12415e831c2b549e562746699a33fd00
+- 11 — 68d6b334c7f9729ad0db7666527a4b47b1109c99f109618f90a6ec20c0d49ff3
+- 0 — fd90eef18d4583082312be139eea3ecba40909b20a90dd33440275a3f86e8d04
+- 9 — f57f510d35087d1e6d03318d32efe2e95b6983ba796c16cce63970eff17a8186
+- 16 — 60281ad89838a4eb07c219982f7d2f2b8ddaab818b77f6692ea5b6670427c8c0
+- 4 — 844dc534ef43b5c3ec42acb27bed2afd10fcf1bd6aa86248a3d8cb00fdc8f137
+- 6 — 2fc880f8244f9a93271458c8c5771fda4cca73a41baa4f9edb56e851bcd9f704
+- 14 — 59c7c91efbc312f16ce3d9220ba6c70b3788c225503e997710d3ebc92ec8d9a7
