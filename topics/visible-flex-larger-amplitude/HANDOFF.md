@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: cc90bbe4157c61a29ec55842e66c04ca3632e9a7
+Latest README comparison: fb040a9239bab7f5c5c252c2a1928a9310af4e2a
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/e5fe157ee4ab0d39cd6bbcbbc3712e00c24f1e88/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -49,3 +49,5 @@ Latest README comparison: cc90bbe4157c61a29ec55842e66c04ca3632e9a7
 [R3246](results/R3246-twelve-accurate-poses-on-the-last-two-b-refinements.md) 将 5/8 加入 B 末两档，十四姿中十二姿及邻域达标，保六次全时真降与厚度，末级 1.20<M<1.424 ppb。
 
 [六段时间系数](notes/2026-12-13-time-interpolation-on-six-physical-pieces.md) 第 13 段用 119 个实际位移场和 72 阶时间插值，两张持出网 <.64306 ppb，待整段验证。
+
+[R3258](results/R3258-support-throughout-the-eight-physical-chambers.md) 全部 20736 个时空区域证实 R3190 分区支撑，覆盖 R3116、R3179、R3246 及共同邻域。仍须排除两类活动轨道。

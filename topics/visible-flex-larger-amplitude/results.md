@@ -59,3 +59,5 @@
 - [R3185](results/R3185-full-accuracy-through-the-next-waist-position.md) R2698 的 [.735,.73546875+2⁻⁵¹] 全域达标，新增部分 <.009904 ppb，二十二姿、三档与另一个达标区间都保留。
 
 - [R3246](results/R3246-twelve-accurate-poses-on-the-last-two-b-refinements.md) 将 5/8 加入 B 末两档，十四姿中十二姿及邻域达标，保六次全时真降与厚度，末级 1.20<M<1.424 ppb。
+
+- [R3258](results/R3258-support-throughout-the-eight-physical-chambers.md) 全部 20736 个时空区域证实 R3190 分区支撑，覆盖 R3116、R3179、R3246 及共同邻域。仍须排除两类活动轨道。
