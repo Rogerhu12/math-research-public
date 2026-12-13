@@ -338,3 +338,5 @@
 - 2026-12-13 22:46:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整焦线释放](results/R940-a-focal-arc-cannot-carry-the-required-second-derivative-pressure.md) 极限像局部C²，远接触零长、焦集局部非渐近弧至多漏零长，且无双极率整弧时同样可降。续去焦集形状条件。
 
 - 2026-12-13 22:48:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [双端整帽贯通](results/R940-both-entire-terminal-caps-of-the-long-arms-pass-the-true-initial-distance-test-with-a-negative-band-before-each-cylinder.md) x≥6.61 满柱和半球各面积>10.73 留同g连盘，真初d₀全时两弦门均过。改近臂内肩短路。
+
+- 2026-12-13 22:49:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[二号单解焦](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 1217125点冻结中球46.308→46.458 ppm，.298699焦1.00245→.999091。焦在(.0153,.0882)，余小于换网波动，待交错复验。
