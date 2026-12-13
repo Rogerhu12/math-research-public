@@ -1,0 +1,35 @@
+# Fixed middle and all observations at arbitrary accuracy with a free positive tube
+
+**Proved.** In choosing the rational constants of the [fixed polynomial middle problem](./R940-one-polynomial-middle-sphere-and-a-stress-alternative-for-global-best-errors.md), take $b$ so small that the initial polynomial seed has unmarked displacement greater than $3b$. Drop the mirrors as in the [uniform descent problem](./R940-only-active-geometry-can-support-a-positive-floor-on-the-fixed-middle-sphere.md), retaining the reversed-time exchange. Keep all these choices, in particular $H$, $g=H^*e$, the interval, selected times and diameter and both displacement bounds. Write $R_0=.298772$.
+
+There is a single $\eta>0$ such that for every $\delta>0$ there is a polynomial movie with exact middle $H$ and error less than $\delta$, with some strictly positive all-time reach $r_\delta$ and
+$$
+ D_0< 2.98768-\eta,\qquad
+ d_{\rm mat}>.300060 D_0+\eta,\qquad
+ d_{\rm E}> b+\eta .
+$$
+There is **no** claimed uniform lower bound on $r_\delta$. This gives an input for studying sensitivity over the interval of positive tubes. Replacing the tube threshold in the actual problem by this free positive radius would not solve it.
+
+## Making the deficit positive
+
+Work on the first half of the seed $X_t$. Let $E_t$ be its maximum relative metric error at that time. Start from $Y_t=X_t/\sqrt{1+2E_t}$, keeping the middle. Its deficit $P=g-Y_t^*e$ lies between $E_tg/(1+2E_t)$ and $3E_tg/(1+2E_t)$. At a zero of $E_t$ nothing needs correction. This prescription respects the exchange. By taking $t_*$ sufficiently near one in the original choice, these scaled poses still have strict observation margins with a fixed $b$ as above, decreased at the initial choice if necessary. Here is the detail for the unmarked test, where the displacement at the exact terminal time is zero. One may use **the same scale** at $0,t_*$ and $1$ by replacing $E_t$ throughout this paragraph by a continuous majorant $e_t$ symmetric about the middle, equal to the maximum of $E_0,E_{t_*}$ at these three times and zero at the middle. For example take the maximum with a continuous piecewise linear function equal to this common value at those times and zero at the middle. The two bounds on $P$ then use $e_t$ instead. We use this common-scale prescription. The diameter decreases and the two displacements scale by a common factor greater than $.9998$. Thus both tests retain fixed strict margins. Choose $\eta>0$ smaller than one quarter of all three margins.
+
+We give the finite smooth corrugation argument so the time regularity, embedding and fixed-middle details of this use of the short seed are explicit. Cut off $P$ by a continuous squared time factor between zero and one that vanishes for $e_t\le\zeta$ and is one for $e_t\ge2\zeta$, with $6\zeta<\delta/4$. The discarded part is bounded by $6\zeta g$. The retained part is a finite sum
+$$
+                         \sum_j a_j^2\,d\phi_j^2
+$$
+in regular material charts, with smooth spatial coefficients continuous in time in all derivative norms, supported inside the charts and zero near the middle. Indeed near each positive definite matrix choose three fixed covectors whose squares are a basis with strictly positive coordinates for that matrix. For the identity use unit vectors at angles $0,\pi/3,2\pi/3$, then transform by a square root. Positivity persists on a neighborhood. Cover the compact time-space set with $e_t\ge\zeta$ by finitely many such charts and time neighborhoods. Use squared smooth spatial and continuous time bumps divided by the sum of their squares on a neighborhood of this set. Each linear coordinate form $d\phi_j$ is exact on the chart. Multiplying the square roots of the positive coefficients by the normalized bumps and by the time factor gives the assertion. Extend by zero using supports compactly inside the positive charts.
+
+## One addition
+
+Use the current immersion $Z$ with induced metric $G$. Put $p=d\phi$, $z=1/|p|_G$, $T=dZ(\nabla_G\phi)/|p|_G$ and let $N$ be a smooth unit normal. Then $dZ$ has $T$ component $zp$. To add $a^2p^2$, replace this component in the leading derivative by the two components in $T,N$ given by
+$$
+       \sqrt{z^2+a^2}\,(\cos(\theta\sin q),\ \sin(\theta\sin q))p .
+$$
+Take the average of the cosine to be $z/\sqrt{z^2+a^2}$. This can be done smoothly with $|\theta|<1$ and $\theta=0$ for $a=0$. Indeed keep the accumulated errors of earlier steps below $.0001 g$ as well as the desired tolerance. Thus $G\ge.999 g$ and $a^2|p|_G^2<.001$ by the upper bound on the total deficit. The average cosine decreases strictly from one to below $.9$ as $\theta$ goes from zero to one, by differentiation and the Taylor upper bound at one. It is analytic in $\theta^2$ with derivative $-1/4$ there at zero. Solve for $\theta^2$ and take the smooth signed root proportional to $a/z$ near zero. The sine has average zero.
+
+The difference of the vector coefficient from $zT$ has zero average and therefore a smooth periodic primitive in $q$, vanishing identically when $a=0$ by taking zero mean. Add this primitive evaluated at $q=L\phi$ divided by $L$ to $Z$, extending by zero. Its derivative implements the indicated replacement with a uniform $O(1/L)$ remainder by compactness at this step. The new metric differs from $G+a^2p^2$ by $O(1/L)$ uniformly. Choose the finitely many frequencies successively so the total errors are less than $\min(.0001,\delta/4)$ relative to $g$ and the total position change is as small as desired. Each old derivative bound needed at a step concerns only previously chosen finite frequencies.
+
+Each step remains embedded. The old movie has a positive uniform tube by compactness in $C^2$ and embeddedness. This also follows by separating nonlocal chords and using a finite regular chart cover for local normal-ball bounds. Project each new image back to its corresponding old surface. The leading derivative under tangential projection has determinant relative to $dZ$ equal to $\sqrt{z^2+a^2}\cos(\theta\sin q)/z\ge\cos(1)>0$. The smooth nearest projection near the old surface changes this computation by $o(1)$ for large $L$, uniformly at this step. The projected map is thus a local diffeomorphism homotopic to the old parametrization by projected straight segments. It is a one-sheeted covering by degree. This implies the asserted embedding. Time continuity in the smooth topology and the unchanged middle follow directly from the finite formulas.
+
+Reflect the first half by the prescribed exchange. Take the position tolerance small enough for all three strict inequalities with margin $2\eta$ by the triangle inequality. Approximate by polynomials in space and time in the spatial $C^2$ norm with exact middle and exchange, as in the fixed-middle proof (subtract the interpolated middle error and symmetrize). A sufficiently fine approximation preserves some positive uniform tube and all claimed inequalities. This proves the result at the same comparison for every tolerance.
