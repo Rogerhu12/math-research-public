@@ -266,3 +266,5 @@
 - 2026-12-13 15:17:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 [免延入正领](results/R940-the-positive-collar-can-be-dropped-from-the-optical-test.md) 截到末抛物圈，光程像空间不变；正侧临圈直应变的伴随延拓给出等号。单负腰只需闭负带，续腰线射击。
 
 - 2026-12-13 15:19:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 [单负腰反传](results/R940-one-backward-propagation-from-the-parabolic-circle-tests-the-entire-negative-waist.md) 抛物圈零值伴随向腰传播一次，扣唯一旋转周期即真变像检验；平腰只需rU/s非常数。续平腰显式化。
+
+- 2026-12-13 15:20:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[平腰及鞍腰直改](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 平腰.155108D，143232点峰.75504 ppm、焦半径.100359D。鞍腰统一子午速度.04331D时峰138 ppm。均恒像。续六阶腰幅母直接改形。

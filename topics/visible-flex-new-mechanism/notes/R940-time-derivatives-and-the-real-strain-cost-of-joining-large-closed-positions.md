@@ -190,3 +190,20 @@ On the doubled grid the final position-11.npz SHA-256 c85e693cc002db601f8d455fb7
 |9–11|19275.70|5859.48|1342.85|.996090|5078.12|4945.78|
 
 The two new deficits measure the physical chord midpoint errors from the quadratic term alone. There were 79 accepted steps in 80 trials but the sum of accepted line fractions on the two paths was only 4.398. Both discrete curvature prices are inside one. Their metric errors are much worse than in the less constrained direct midpoint correction. Use step-0.npz SHA-256 6365aec82e0380a1ae5ca1c5a55aaefd7fdcf573d310abccb39180c761dcd511 and step-9.npz SHA-256 c8b4562550e0d2c1a1cb7de2731d09ecb1cc09bdc6d2ebae9a5c03d4ead84917. No complete time interval is certified by these stills.
+
+## Alternating belt in a common arclength coordinate
+
+**Numerical evidence.** Use [the single meridian scale fit](https://github.com/Rogerhu12/math-research-public/blob/41c178118cf30c358d24c1a20b5702471c400472/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/41c178118cf30c358d24c1a20b5702471c400472/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49126383469, archive 16681432348 SHA-256 7d7eed286f42fef3572eef70b43c6ae0aef8e79eb5bf8bc82eb439022a0ac0ef. Use the same unsmoothed rotational input and the same exchanged Cartesian coefficient conditions. Free the lower support term down to $-1.25R$. Fit a single squared meridian speed for the entire physical grid. In each new line trial take it as the overall mean of the first Gram entry, the angular target still being a function of the meridian station alone. Use 48 by 32 spans, fit with thirds and evaluate with sixths at 55584 sites. At $v=29/144$ the product of the two heights stays positive in the reported tests.
+
+| field | marked ratio | radius difference | height difference | local focal ratio | rms ppm | peak ppm |
+|---|---|---|---|---|---|---|
+| 0 | 0.0119650 | 0.084675 | -0.036978 | 0.1198892 | 3.5807 | 36.0396 |
+| 1 | 0.0219446 | 0.153364 | -0.068939 | 0.1025824 | 6.2482 | 64.3581 |
+| 2 | 0.0309011 | 0.210207 | -0.101917 | 0.1003554 | 8.3370 | 76.9641 |
+| 4 | 0.0433140 | 0.266677 | -0.144674 | 0.1000839 | 15.3455 | 138.1449 |
+| 5 | 0.0527504 | 0.288376 | -0.175642 | 0.0999280 | 25.6517 | 245.1655 |
+| 7 | 0.0621191 | 0.300558 | -0.157092 | 0.0979103 | 71.5562 | 527.7230 |
+| 10 | 0.0679321 | 0.320020 | -0.167958 | 0.0970540 | 280.3561 | 2937.2970 |
+| 11 | 0.0317905 | 0.137272 | -0.081137 | 0.0966139 | 13.7938 | 113.7344 |
+
+Position-4.npz SHA-256 fb62eb681a22cc2efb217d8023f2d793a832e987a615973ff9e816bd40a1c933 still has a sampled focal ratio just above .1 but misses the metric tolerance by over two orders of magnitude. Position-10.npz SHA-256 8f476ced6258fd3b6b314474f313cdc65311b45ede6a204b17270efeade7cd08 moves the marks further with much larger metric and focal cost. The final low amplitude penalty gives up more than half this ratio. In this branch the signed support is already negative at field 0, so using it as a sufficient global tube test would need a different shape. No global tube test follows from the local radii here.
