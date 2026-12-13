@@ -21,3 +21,5 @@
 - [R3114](results/R3114-straight-segment-between-the-two-kinds-of-contact.md) 紧族无法统一降峰时，若双接触切平面同侧，必有一条从双接触到同号重根的饱和直线段，同时是初度量测地线。
 
 - [R3136](results/R3136-simultaneous-chord-cones.md) R3116 原 392 段上，每对盒用一个三向量即可精确保留同步弦凸包。严格逐时可行时有限升阶可过，尚待验证可行性。
+
+- [R3124](results/R3124-tapered-hat-transfer.md) 原 393 钟前四分之一时段三张实际位移场的连续凸组合可保 reach>.330655、E<195.802 ppb。单钟改进未降下相邻实峰。
