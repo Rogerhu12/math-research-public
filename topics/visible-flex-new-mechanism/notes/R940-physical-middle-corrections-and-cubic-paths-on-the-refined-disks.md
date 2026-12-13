@@ -163,3 +163,17 @@ At each of $s=0,1/12,\ldots,1$ use 262808 sites, $R=.298732$ and the same actual
 |6 to 9|56.633|53.246|60.736|64.070|0.999285|0cb86c55c2c3180bd9ce415cdba93a44bea242962f35eadaa33ebf6c7d8da5ae|
 
 Exactly 14 of the 28 independent rows have a sampled focal ratio above one. The largest is 1.053808 on the second short interval from 9 to 11. The largest sampled spectral cost is 132.71357 ppm on the third short interval from 11 to 14 at $s=1/6$, $v=.1637888$, $\phi=.53232542186$. Neither sample is at a fitted third. The two interior fields must now be repaired jointly under the constraints from the whole interval. These results do not cover the outermost gaps, nor are the 13 times a continuous certificate.
+
+## All 24 junctions now use the same sixth middle
+
+**Numerical evidence.** For the missing three poses inside $[0,2]/36$ add a fresh physical correction on top of the [previous quarter poses](#the-interiors-of-the-56-time-pieces-on-the-sixth-middle). Keep the 17 poses and the comparison tensor of [the sixth middle](../results/R940-seventeen-complete-thick-spheres-below-72-ppm-with-a-physical-sixth-level-middle.md) fixed. Use [the independent physical refit](https://github.com/Rogerhu12/math-research-public/blob/5a0a257d575da6b64faf61fbdbc8fdc0b62abb86/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/5a0a257d575da6b64faf61fbdbc8fdc0b62abb86/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49054802377, archive 16657315751 SHA-256 b3e14823e0bd82a3d968a9f22e7674d28902e9e784b3e45be7d519d2c06ca79d. The new 160-cell angular space with 86419 unknowns per pose includes 79 extra radial breaks concentrated in part around $.2684$. Use the twenty listed regularizations and active tolerances in solveSteps, with segment search on the lifted update. The check grid has 962962 sites, including angular breaks, radial breaks and eleven radial offsets per cell. It is used by the step selection.
+
+|Fraction in this gap|Old Gram peak on this check, ppm|New, ppm|New largest absolute curvature times $.298732$|Radial coordinate of new Gram peak|
+|---:|---:|---:|---:|---:|
+|1/4|121.4594|45.60441|.99350687|.344738592|
+|1/2|176.2384|78.01618|.99423626|.057605|
+|3/4|137.7595|72.38702|.99468270|.344738592|
+
+Together with the other 21 retained quarter poses this puts every fitted junction below 81.38 ppm on its respective sample. The mirror exchanges provide the opposite half. There is no implication yet for the interiors of the short intervals or for unsampled spatial points. The new fields have to enter the interior solve as actual endpoint positions.
+
+On the separate five-pose problem, [the first angular enrichment](https://github.com/Rogerhu12/math-research-public/blob/eb8911b0faa8320e040207842472abb292b2fcb7/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/eb8911b0faa8320e040207842472abb292b2fcb7/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49059609308 stopped before its first solve. The upper index of the added angular sector replaced the radial knot array by an integer. The corrected version uses distinct names.
