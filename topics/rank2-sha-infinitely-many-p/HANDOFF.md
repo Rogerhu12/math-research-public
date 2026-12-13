@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：9c4a1903868ba5e061fbf770eff8494c244907bd
+最近读过的提交：6b54bce8ab750048dd6fd6df3944d61327f1b237
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -32,14 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2922：One locally finite Northcott field splits every usual elliptic torsor with arbitrarily sparse tame ramification
-
-同一全实、各处局部次数有限的 Northcott 伽罗瓦域主化全部有理椭圆曲线的整个通常群，分歧单换位可任意稀疏。相同群上整自由模仍可有局部全零的 $H^1=\mathbf Q/\mathbf Z$。[完整证明](results/R2922-one-locally-finite-northcott-field-splits-every-usual-elliptic-torsor-with-arbitrarily-sparse-tame-ramification.md)。
-
-### R2923：A nonzero fixed oriented CM divisor and the distribution of its residual Weyl marking on the bare norm-prime arrows
-
-将真实三次 CM 测试和旧投影移到靶端，得到逐顶点次数零而至少一处非零的固定有向 CM 除子，刻画其在实际范数素数箭头上的剩余 Weyl 标记分布。[完整证明](results/R2923-a-nonzero-fixed-oriented-cm-divisor-and-the-distribution-of-its-residual-weyl-marking-on-the-bare-norm-prime-arrows.md)。
-
 ### R2924：A fixed CM function with the original Brandt valuations and independent first-logarithm norm rows at every large study prime
 
 一个固定 CM 函数在原处给定 Brandt 赋值，在任意有限个另选惯性处的真实一导范数行对所有大研究素数皆能取到可逆矩阵。[完整证明](results/R2924-a-fixed-cm-function-with-the-original-brandt-valuations-and-independent-first-logarithm-norm-rows-at-every-large-study-prime.md)。
+
+### R2925：The exact weight-one quotient without mutual splitting and a simultaneous sign average at every squarefree level
+
+完全去掉互相角分裂条件。令 $w_i=\prod_{j\ne i}(1+h_j(\pi_i)z_j)-1$，则一次水平的指定权一空间的远处 Hecke 代数精确由 $z_i^2=z_iw_i=w_i^2=0$ 给出。全符号平均实现所有关系，水平主部为原平移表像乘单位。两素混合层恰保留双向分裂深度的最小值。[完整证明](results/R2925-the-exact-weight-one-quotient-without-mutual-splitting-and-a-simultaneous-sign-average-at-every-squarefree-level.md)。
