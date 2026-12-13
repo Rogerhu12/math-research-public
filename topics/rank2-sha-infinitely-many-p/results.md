@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2905（Two horizontal evaluations at level q to the first power with a fixed auxiliary trace that is a unit on the short family）**。以固定权一尖点形式收缩单轴差，得到随 $q$ 只带 $\Gamma_0(q)$ 水平的权三尖点形式。两个水平 CM 取值之差等于原一导乘固定权二 Hecke 迹；该迹在保留短族几乎处处于某个研究位为单位，且对任一充分大 $p$ 每层都能保留原半长的正密度精确可达性。[完整证明](results/R2905-two-horizontal-evaluations-at-level-q-to-the-first-power-with-a-fixed-auxiliary-trace-that-is-a-unit-on-the-short-family.md)。
+
 - **R2904（Two genuine inert CM derivatives recover the original Poincaré center at a third regular prime with exact total order）**。若通常模 $p$ Selmer 维数 $2k<2p$，两惯性真 CM 的 $k$ 次导数点在第三正则处分辨原 Poincaré 中心，最低总阶恰为 $2k$，并可同时令有限列低次读数为零。[完整证明](results/R2904-two-genuine-inert-cm-derivatives-recover-the-original-poincare-center-at-a-third-regular-prime-with-exact-total-order.md)。
 
 - **R2903（Linear disjointness of the actual real division closures and the distribution of exterior root failures at a common strong prime）**。真实普通双差角的各实分裂域线性无交，群为全仿射群；共同外素处无根事件独立，密度 $\sum_{j=1}^h q^{1-2j}$，随任意增长窗口，无根次数依素密度概率趋于无穷。[完整证明](results/R2903-linear-disjointness-of-the-actual-real-division-closures-and-the-distribution-of-exterior-root-failures-at-a-common-strong-prime.md)。
