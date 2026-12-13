@@ -470,3 +470,21 @@ The prescribed marks at the two ends of the quadrant in branches 0 and 1 do form
 | 2 | 7 | 0.1207231 | 0.1701062 | 0.0879842 | 232.032 |
 
 In every one of the 24 retests the maximizing sampled label remains the waist at the first axis. The largest exchange is still below .185, at a substantial cost in focal ratio and strain. Branch 1 stagnates even when the goal penalty decreases. Thus increasing the weight on a single displaced label in this neighborhood did not move the maximum off the equator. This says nothing about nonplanar waists or about other components of the admissible shape space.
+
+## Thirteen signed degrees after continuation in twelve blocks
+
+**Numerical evidence.** [Four higher continuations](https://github.com/Rogerhu12/math-research-public/blob/a165e350cb3e639e39b8cfafce4114723acc36a8/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/a165e350cb3e639e39b8cfafce4114723acc36a8/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49138763932, archive 16686997143 SHA-256 3a9e4a6ec94869f4b7b4ab2427376aa74452769225754c1a829e5ab1343620d4. Unzip the high files of the previous eleventh-row run (archive 16686870282 SHA-256 a5cf5f3f03eff98f6530b6a27b9f02884a167ffed5dfc91eb0b4fedcf243f67a) first. Use the sole hit with sampled focal ratio above .1001. Choose four dependent parameters by the scaled Jacobian determinant, continue along the corrected tangents, and solve again for rows 5 through 11. Apply a bracketing correction for row 13 before increasing radial order to 39 to recompute through degree 15. This procedure reports 67 hits, with no claim that they are distinct. Of these 64 have sampled focal ratios above .1.
+
+| track | trial | row | diameter | sampled focal ratio | C | row 13 | row 15 |
+|---|---|---|---|---|---|---|---|
+| 2 | 82 | 95 | 5.756910 | 0.1174109 | 2.698644 | 0.00001208409 | 0.2496562 |
+| 3 | 61 | 71 | 5.928254 | 0.1162121 | 2.680377 | -0.000005168519 | 0.1765096 |
+| 1 | 83 | 99 | 5.940962 | 0.1160285 | 2.595653 | 0.00003472208 | 0.1670625 |
+| 0 | 52 | 61 | 6.319771 | 0.1016011 | 2.275128 | 4.384852e-7 | 0.05050448 |
+
+On track 2 trial 82 the four earlier residuals after the degree increase have absolute values below $2.1$e−10, $2.4$e−9, $2.3$e−8 and $9.5$e−8. For a five-coordinate integer test retain the signed rates in blocks 8 and 10 and phases in blocks 11, 0 and 7, numbering from zero. The fifteenth row is positive at all 67 samples, from .05050 to 2.686. The present search has only floating precision, in particular the large factor between the degree 13 and 15 residuals needs a higher precision check. Nothing here shows convergence on a fixed amplitude interval.
+
+- high0.json SHA-256 8924ca5bcba289b82020c0972582b74a18139ed67c596746b5a6eb9aeb258db7.
+- high1.json SHA-256 a27b67eec65031cb2c9495b25bd65c0bacfd62f3b5cd42fa92b39d52ad057d2c.
+- high2.json SHA-256 43562b99df6036e347ade345f0e92377cb9af85231913a990ac75a0361eb17c7.
+- high3.json SHA-256 dc9c06b983b27e5d09266fcac6b44c31836028ac4d157cacc49149acd8a70819.

@@ -408,3 +408,5 @@
 - 2026-12-13 17:14:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [长圆弯仅余两盘](results/R940-a-long-bend-with-one-whole-stationary-side-and-only-two-unpaid-disks.md) 新4.75弧度长C球，左1.10整盖，右3.65展至1.92，D₀<9.964、管>1、材>3.084、去标>1.611、三积恒。共同g面积>90，余单圆弯上下盘。
 
 - 2026-12-13 17:23:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [双法价方差余项](results/R940-a-variance-remainder-in-the-two-normal-price-and-the-short-outer-routes-on-the-long-bend.md) 切向方差与Poincaré给严格余量。长C横断至外壁近路通过，续整对。
+
+- 2026-12-13 17:26:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十三阶续算](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 67次近零，64次焦过.1，最厚.11741、D约5.757。十五阶均正。续高精度。
