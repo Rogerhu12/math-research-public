@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 52f77f646ff3005642f4cc713715c35cd635ad0b
+Latest README comparison: 84de27bb7ebe24aa4ff62b0eca06b6ea51cb107f
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/57543c4586e59faec6a2c41ddd4c1432cedc246e/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -67,3 +67,5 @@ Latest README comparison: 52f77f646ff3005642f4cc713715c35cd635ad0b
 [R3095](results/R3095-inverse-normal-reference.md) R2698 十钟版改动支撑外，可直接在 B 标号定价，保留法向高度的梯度平方项，误差小于 .000010 ppb。
 
 [R3062](results/R3062-all-three-joint-positions-in-a-thick-motion.md) R2958 初面已有三钟同时达标，嵌入同一全程 reach>.3307、误差<180.2 ppb 的物面运动。
+
+[R3066](results/R3066-second-joint-drop-on-the-whole-terminal-arc.md) R2698 同初面整球 [.972,1]，三档径向、角频和时间同步加密的真峰从 >3.471 经 (.55384,2.15) 降至 <.409 ppb。
