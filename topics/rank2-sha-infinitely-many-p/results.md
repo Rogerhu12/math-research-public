@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2870（Inverse translation markings put all strict usual classes in one ordinary class group of pure prime-power degree）**。取原表示的线性对偶整标记，常值中心的全局二次障碍消失，野分歧用阿贝尔特征消去。单稳定子域普通类群直接商出 $\mathbf Z/p^m\oplus\Sha[p^m]$，非 CM 绝对次数 $p^{2m}$，分裂 CM 仅 $2p^m$，标记来自仿射上同调。[完整证明](results/R2870-inverse-translation-markings-put-all-strict-usual-classes-in-one-ordinary-class-group-of-pure-prime-power-degree.md)。
+
 - **R2869（At short first conductors all but one of arbitrarily many fixed unit pairs admit independent second-prime values）**。在 $p=P^+(q-1)>X^\theta,\ \theta>2/3$ 的保留短族，除 $o(X/\log X)$ 项外，任意预定数目的固定方向对可同时给出互异非零位置与首导子单位；其中至多舍弃一对，其余在第二枚对合素数上可独立指定真值，完整和仍服从原条件律。关键先以两新部的行列式消去共同水平分母，再用平方根界。[完整证明](results/R2869-at-short-first-conductors-all-but-one-of-arbitrarily-many-fixed-unit-pairs-admit-independent-second-prime-values.md)。
 
 - **R2868（Full Kummer rank of fixed non-genus CM readings over the entire field unramified at one prime, with independent calibration in the original split angle）**。非属支固定 CM 比值的 $w$ 个平移在所有于 $w$ 未分歧扩张的合成域之上，仍在每个充分大素数处有满秩 $w-1$ 的 Kummer 像；原正则角上的像群几乎处处有接近一次幂的阶下界。[完整证明](results/R2868-full-kummer-rank-of-fixed-non-genus-cm-readings-over-the-entire-field-unramified-at-one-prime-with-independent-calibration-in-the-original-split-angle.md)。
