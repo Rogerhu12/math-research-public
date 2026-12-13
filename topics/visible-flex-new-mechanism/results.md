@@ -406,3 +406,5 @@
 - R940 已证明 [第四个真球极](results/R940-a-fourth-genuine-spherical-pole-at-the-second-meridian-of-the-moving-three-pole-handle.md)在第二经圈固圆口上，成片面积另增>.0561；全旧螺及宽舌608访316叶，两号距>1.74004497625/1.74001067605，原三极106访65叶，初混径<6.904783。
 
 - R940 已证明 [第四极扩展球扇](results/R940-a-round-disk-of-angular-radius-eighteen-degrees-on-the-moving-fourth-pole-panel.md)含内在半径.9π/10真圆盘，球面积>.7258、带柱>.7368；整螺574访299叶、全旧极108访66叶、原柱自足206访115叶，均零余。
+
+- R940 已证明 [只改共同内禀喷](results/R940-one-shared-intrinsic-jet-removes-the-finite-stresses-with-power-bounds-near-coinciding-poses.md) 固定各姿自由Cauchy喷，单一g高喷可消任有限应力；一处形式非零子式给整个分向紧区幂次逆。续实闭共振球。
