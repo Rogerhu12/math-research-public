@@ -123,7 +123,7 @@ def prepare(cfg):
     L=raw[0]
     shp=(len(grid),len(angles))
     X=raw[1:].reshape(*shp,6,3).transpose(2,3,0,1).copy()
-    N=SimpleNamespace(L=L,C=L,radial=(1.-grid)[:,None],phi=angles,pairs=[(0,0),(1,0),(0,1),(2,0),(1,1),(0,2)])
+    N=SimpleNamespace(L=L,C=1.,radial=(1.-grid)[:,None],phi=angles,pairs=[(0,0),(1,0),(0,1),(2,0),(1,1),(0,2)])
     zjet=polar_rows(N)
     P=operators(knots,m,False)
     maps=[]
@@ -132,15 +132,15 @@ def prepare(cfg):
     w=np.polynomial.Polynomial([-.58/.33,1./.33])
     poly=10*w**3-15*w**4+6*w**5
     for j,(a,b) in enumerate(N.pairs):
-        X[j]/=(L*N.radial)**b
-        U=matrix_basis(knots,grid,a)/(L**a*(L*N.radial)**b)
+        X[j]/=(N.C*N.radial)**b
+        U=matrix_basis(knots,grid,a)/(L**a*(N.C*N.radial)**b)
         V=matrix_basis(np.linspace(0.,pi/2,m+1),angles,b)
         K=sp.kron(sp.csr_matrix(U),sp.csr_matrix(V),format="csr")
         # Horizontal correction agrees in both Cartesian directions.
         q=(L*r*poly).deriv(a)(grid)
         q[grid<=.58]=0.
         q[grid>=.91]=(L*r).deriv(a)(grid[grid>=.91])
-        p=q[:,None]/L**a/(L*N.radial)**b
+        p=q[:,None]/L**a/(N.C*N.radial)**b
         M=[]
         for d in range(3):
             C=np.zeros((*shp,4))
