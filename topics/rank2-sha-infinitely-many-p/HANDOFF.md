@@ -39,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2935：A primitive weight-one form with trivial diamonds gives the native CM derivative on canonical horizontal subgroups
 
 当三次 Frobenius 非平凡，两一侧支再次删根并取差，在平方水平得平凡新菱形的本原权一形式，标记水平素数平方核即可读原一导及准确 Euler 半因子。[完整证明](results/R2935-a-primitive-weight-one-form-with-trivial-diamonds-gives-the-native-cm-derivative-on-canonical-horizontal-subgroups.md)。
+
+### R2936：An exact private Hecke valuation formula for complete lifts of the original angular residue with no third-point correction
+
+利用另一虚二次域在新辅助素数处惰性的特征线，完整边乘积无第三点修正，并给出原角剩余提升的独有 Hecke 赋值公式。[完整证明](results/R2936-an-exact-private-hecke-valuation-formula-for-complete-lifts-of-the-original-angular-residue-with-no-third-point-correction.md)。

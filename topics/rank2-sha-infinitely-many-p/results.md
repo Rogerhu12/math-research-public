@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2936（An exact private Hecke valuation formula for complete lifts of the original angular residue with no third-point correction）**。利用另一虚二次域在新辅助素数处惰性的特征线，完整边乘积无第三点修正，并给出原角剩余提升的独有 Hecke 赋值公式。[完整证明](results/R2936-an-exact-private-hecke-valuation-formula-for-complete-lifts-of-the-original-angular-residue-with-no-third-point-correction.md)。
+
 - **R2935（A primitive weight-one form with trivial diamonds gives the native CM derivative on canonical horizontal subgroups）**。当三次 Frobenius 非平凡，两一侧支再次删根并取差，在平方水平得平凡新菱形的本原权一形式，标记水平素数平方核即可读原一导及准确 Euler 半因子。[完整证明](results/R2935-a-primitive-weight-one-form-with-trivial-diamonds-gives-the-native-cm-derivative-on-canonical-horizontal-subgroups.md)。
 
 - **R2934（Two fixed conjugate inert CM point fields and a whole projective family with the same local ramified algebras）**。固定两个共轭非实 CM 点标记在所有大惯性素数和各深度给出全局无交、当地相同的分点域，复合在两边均处处未分歧。整张射影线中 $p^{2a}$ 个斜率的非正规根域有完全相同的分歧处局部代数和判别式。[完整证明](results/R2934-two-fixed-conjugate-inert-cm-point-fields-and-a-whole-projective-family-with-the-same-local-ramified-algebras.md)。
