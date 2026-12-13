@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。同一闭材料球、初面诱导度量和时间范围，空间 C² 嵌入连续运动。全程 reach≥.1D₀，扣除刚体的材料位移≥.2D₀，像变严格为正，整球整时 Gram 误差≤1 ppm。D₀ 是初始整像直径。唯一未达成的是第 5 条，固定输入的加密须一直降到求解容差 .01 ppb。
 
-Latest README comparison: 44e67cb282a75ccd7bbda9f899c6c94effbcd2d8
+Latest README comparison: 40c36ea65179c40629df7e9240c8c0930d8914cc
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -27,3 +27,5 @@ Latest README comparison: 44e67cb282a75ccd7bbda9f899c6c94effbcd2d8
 [R3518](results/R3518-transport-normal-heights-from-the-fixed-metric.md) 法向高度的一、二阶条件可只在初始度量上检验，免去对运动中度量误差求导。
 
 [R3522](results/R3522-mixed-b-geometry.md) 36 的混合场满足几何条件，指定实现 >.47086 ppb，真全价低于线性界和 .479666 的较大者加 .00012 ppb。
+
+[R3502](results/R3502-descent-after-material-relabelling.md) R3470 推至任意径向多项式换标，覆盖 R3494 后的新运动。
