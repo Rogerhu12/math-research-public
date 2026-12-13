@@ -200,3 +200,5 @@
 * Proved full-time equal-area scaling of the 64-span short sphere with both macros and a radius above one tenth of its own initial diameter. Native replay 49078326430.
 
 - 2026-12-13 08:16:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 [七层五量真逆](results/R940-five-true-rows-and-independent-exact-changes-on-every-seventh-level-sphere.md) 最大总均曲差5.8250437–5.8250443 ppm，全五量逆<93.45，各姿可独立精调±.05 ppm保管与双幅。续八层同调。 第八层整域与五量积分已排入计算。
+
+- 2026-12-13 08:20:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 [换初盖](results/R940-a-raised-input-preserving-all-hard-chords-with-a-strict-intrinsic-gain-on-the-diagnosed-diagonal.md) 抬高.023守原整内壁与硬弦、管宏及三积分，第二对真初距>D+.0013，任中点至少一端平方改>600ppm。仍欠新角价和盘。 续角向约束及释放端标。

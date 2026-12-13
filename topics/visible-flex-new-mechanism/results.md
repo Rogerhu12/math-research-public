@@ -286,3 +286,5 @@
 * [All 64 short cubics at exactly equal area below 170.65 ppm](results/R940-exact-area-on-all-sixty-four-short-sphere-cubics-at-less-than-17065-ppm.md).
 
 - R940 已证明 [七层五量真逆](results/R940-five-true-rows-and-independent-exact-changes-on-every-seventh-level-sphere.md) 最大总均曲差5.8250437–5.8250443 ppm，全五量逆<93.45，各姿可独立精调±.05 ppm保管与双幅。续八层同调。
+
+- R940 已证明 [换初盖](results/R940-a-raised-input-preserving-all-hard-chords-with-a-strict-intrinsic-gain-on-the-diagnosed-diagonal.md) 抬高.023守原整内壁与硬弦、管宏及三积分，第二对真初距>D+.0013，任中点至少一端平方改>600ppm。仍欠新角价和盘。

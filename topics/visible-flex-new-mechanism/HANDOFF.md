@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：636b9189b7089e191189fd7d396d7914754eb128。
+最近已读公开根与本题 README 的提交：885e2d93ec5421e4d6f577a07c82e63c099d043b。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -14,7 +14,7 @@
 
 [八块同中面](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md) 同569504足首七层65.62 ppm，分开近端步44.6123、广义Hessian 62.1100，焦.993649/.995816。续密角。 [三物场时间二次](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md) 共移中面、一阶、二阶同求，步.008抽样38.68→27.29 ppm，.02细层越焦。
 
-[初直段六距](results/R940-six-initial-distances-that-force-a-different-input-on-the-inward-arm.md)内高.99已排原盖一ppm，1.23排250ppm；R=.995保末标时新盖须改一项初距平方逾495ppm。续换盖。
+[换初盖](results/R940-a-raised-input-preserving-all-hard-chords-with-a-strict-intrinsic-gain-on-the-diagnosed-diagonal.md) 抬高.023守原整内壁与硬弦、管宏及三积分，第二对真初距>D+.0013，任中点至少一端平方改>600ppm。仍欠新角价和盘。
 
 [未配准中面到单一g](results/R940-one-fixed-metric-from-unmarked-physical-targets-with-sharp-first-order-transfer-price.md) 位集合距/R=e≤1/2，移标长对数代价≤e+e³/(6−6e²)，一阶尖锐。整列0.9 ppm加换靶尾和≤4.9e−8即守1 ppm；待实证尾和。
 
