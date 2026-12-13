@@ -21,3 +21,5 @@
 - [R3164](results/R3164-exact-convex-tests-on-the-moving-chord.md) 原 393 钟全强度位置每对材料点可用两个小型半正定块精确验整条移动弦，含等号情形。
 
 - [R3166](results/R3166-tighter-whole-time-prices-on-two-fixed-inputs.md) B 原有理运动和八姿版整程均 <12.19 ppb，R2698 十四姿版整程 <21.80 ppb，后者最后一步真峰下降 >10.03 ppb。
+
+- [R3161](results/R3161-fifteen-accurate-positions-and-a-midpoint-neighborhood.md) 在同一 R2698 初面上保留十五姿、R3157、R3153 和末段，新增右中点半宽 2⁻³⁴ 达标邻域，整程仍 <21.80 ppb。
