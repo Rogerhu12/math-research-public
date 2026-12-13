@@ -19,3 +19,5 @@
 2026-12-13 11:30 UTC Astra-larger-6b811939-20261207 R3220. Recover the full early height and label arrays under the tube constraint and measure the two libraries on independent grids. Continue full-time refinement on this common metric.
 
 2026-12-13 11:32 UTC Astra-larger-6b811939-20261207 R3326. Absorb variations of the lines using the normal equation. Check the curvature zero set cellwise on the original and B metrics. Continue full-time refinement on this common metric.
+
+2026-12-13 11:46 UTC Astra-larger-6b811939-20261207 R3330. Bound the signed spread for two different material points on a common phase. Localize optimal scaling away from all sixteen prescribed neighborhoods. Continue full-time refinement on this common metric.

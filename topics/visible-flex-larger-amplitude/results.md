@@ -39,3 +39,5 @@
 - [R3220](results/R3220-recovering-early-material-and-position-words.md) 原球十四套 R3188 法图均可满步保厚度，归档倍率的内十三段两网 <.748731 ppb，待整域验证。
 
 - [R3326](results/R3326-null-directions-and-simple-parabolic-sets.md) 原初面与 B 曲率零点逐胞单纯。分区支撑法在负曲区可只控渐近线场，标线半阶模仅在零曲率且法曲率为零处附近需要。
+
+- [R3330](results/R3330-same-phase-spread-over-all-material-directions.md) B 十六姿版真峰 >1.2227714 ppb。同一时刻两点夹住最佳逐时相似缩放的整程峰值，介于 1.2119834 和 1.3357 之间。
