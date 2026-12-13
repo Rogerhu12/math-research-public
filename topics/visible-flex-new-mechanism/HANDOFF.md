@@ -30,13 +30,13 @@
 
 当前做奇偶混合闭球射击与实幅。
 
+[抛物纬一号与负腰径加速度界排三成双轴](results/R940-a-single-nonsteepening-negative-waist-with-one-rim-shear-sign-cannot-reach-thirty-percent-on-the-axes.md)。三镜单负平腰后正帽，若 $R″\le R″(0)$ 且抛物纬第一象限 $m\le0$，两轴半宽差严格 $<.3D$。65536 整数盒上界超额小于 $-.006r$。
+
 [完整二三奇偶射击](notes/R940-shooting-even-and-odd-waist-data-and-matching-a-tilted-pole-on-the-whole-sphere.md)。两镜 $C^2$ 倾极整球，$c_2=c_3=-.1$，同靶采样峰 $1.613, .268, .066, .096$ ppm，末级回升。极腰横漂约 .00040836，腰差仅 .01214D，恒像。
 
 [总绝对曲率八π的角齐环面必旋转](results/R940-a-tight-torus-with-a-material-circle-action-and-simple-parabolic-circles-must-be-a-surface-of-revolution.md)。任 $C^2$ 嵌入，$R\in C^3$，$K$ 仅有限变号零且至少一处简单，若 $\int|K|=8\pi$ 则角移为刚体旋转，斜周期为零。
 
 [三镜平腰两主子午的最小转角差](results/R940-a-minimum-turning-angle-gap-for-a-large-displacement-on-the-planar-waist.md)。单负腰后正帽，腰两轴半宽差 $\ge3r$ 迫最大转角差 $>.62336$ 弧度。若抛物纬第一象限 $m\le0$，负带还须 $\int(r^{-1}-r|K|)ds>.62336$。
-
-[二三混合全阶形式支与极轴偏移](results/R940-even-and-odd-waist-resonances-and-their-quadratic-displacement-of-the-polar-axis.md)。$D<5.926$、管 $>.987$，仅二三次共振，保两镜。腰角均心与极心连线二阶横漂系数在 $(.0408,.0417)$。
 
 ## D cap　Bour 环面的共同度量
 
