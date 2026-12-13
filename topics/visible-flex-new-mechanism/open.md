@@ -33,6 +33,8 @@
 
 ## C exact jet extension
 
+[极点两应力高频代价至多单指数](results/R940-a-single-exponential-price-for-two-phase-rows-at-a-pole-with-fractional-radial-curvature.md)。局部 K 有非零 r^{10/3} 项，极处小各向异性且两应力独立时，首阶高模共线，次阶 Hessian 行列式给分离量 μ^{2m}m^{-20/3}。 续在真 Airy 闭球落实极端条件和无限频。
+
 [角移与光程两应力逐频独立](results/R940-two-independent-stresses-control-both-the-optical-and-geometric-rows-at-every-nonzero-even-phase-mode.md)。已闭 Airy 实物 d=.002951889647…，正区轴扰强迫真腰和光程。任意正准备子带的一项静态径扰可同时命中每非零偶相频的奇偶两行及光程均值。 无高频统一代价，续攻实际非线性。
 
 [真闭球奇扇仅一个应力条件](results/R940-one-odd-stress-test-for-the-closed-Airy-sphere-including-the-full-polar-disk.md)。对镜面对称上下半球的正区共靶度量扰动，线性兼容恰为角移应力矩。奇混合均值由闭期迫消，含整极及逐阶已知源。两扇高角范数的低小量可与阶无关。 续估角相位余核定量及全时间扰动。

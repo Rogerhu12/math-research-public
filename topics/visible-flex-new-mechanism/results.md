@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [极点两应力高频代价至多单指数](results/R940-a-single-exponential-price-for-two-phase-rows-at-a-pole-with-fractional-radial-curvature.md)。局部 K 有非零 r^{10/3} 项，极处小各向异性且两应力独立时，首阶高模共线，次阶 Hessian 行列式给分离量 μ^{2m}m^{-20/3}。
 - [Airy 球整腰与负带可同姿配准](results/R940-all-waist-labels-and-the-negative-belt-of-the-Airy-sphere-stay-below-the-required-quarter-turn-motion.md)。双镜凸平腰在整段弧长钟下离半径 r+π(C−r)/4 的圆至多 π(C−r)/4，轴转配准所有角移；原极径>4.05，r=.53 时整腰误差<.18230D₀，负带及两极的 .90 内径邻域亦低于 .30D₀。
 - [角移与光程两应力逐频独立](results/R940-two-independent-stresses-control-both-the-optical-and-geometric-rows-at-every-nonzero-even-phase-mode.md)。已闭 Airy 实物 d=.002951889647…，正区轴扰强迫真腰和光程。任意正准备子带的一项静态径扰可同时命中每非零偶相频的奇偶两行及光程均值。
 - [C² 正曲率实带的角向解析与相位费用](results/R940-positive-curvature-of-a-rotational-C2-metric-forces-exponential-angular-decay-even-for-C2-embeddings.md)。单个 Codazzi 势化为仅一粗变量的椭圆散度方程，紧正带的旋转应力呈指数衰减。给出了控制支撑靠近零曲率圈时的充分幂次迹条件。
