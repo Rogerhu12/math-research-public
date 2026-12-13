@@ -409,3 +409,5 @@
 - R940 已证明 [真静母去退化](results/R940-moving-an-optically-stationary-planar-sphere-to-a-true-static-background-with-an-invertible-exterior-border.md) 平腰的有限阶腰响应经径向逼近在真实球上非零，以一枚极盖列或少一规范替代子午修正。续统一观测阶数。
 
 - R940 已证明 [平腰自动转真变像](results/R940-automatic-transfer-to-changing-images-for-one-negative-belt-and-a-planar-waist.md) 单负带平腰光滑旋转度量球保图册、算术隙和非圆正极即可，免核和光程导数测试。光程退化时允许预改静母；全时同g。续大静母。
+
+- R940 已证明 [鞍腰自动转移](results/R940-a-nonplanar-waist-with-the-quarter-turn-exchange-also-transfers-without-a-kernel-test.md) 上下交换且物理腰角二型正时亦免核和光程导数，实腰返回角2γ−π/2。续找高差静母。
