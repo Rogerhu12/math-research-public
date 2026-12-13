@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2868（Full Kummer rank of fixed non-genus CM readings over the entire field unramified at one prime, with independent calibration in the original split angle）**。非属支固定 CM 比值的 $w$ 个平移在所有于 $w$ 未分歧扩张的合成域之上，仍在每个充分大素数处有满秩 $w-1$ 的 Kummer 像；原正则角上的像群几乎处处有接近一次幂的阶下界。[完整证明](results/R2868-full-kummer-rank-of-fixed-non-genus-cm-readings-over-the-entire-field-unramified-at-one-prime-with-independent-calibration-in-the-original-split-angle.md)。
+
 - **R2867（A calibration-free six-shell ordinary derivative on an active nonstrong ray）**。在非强活跃旧型上，连续两组三壳的对数相减，消去有理范数修正及高层校正，模 $l^{r-1}$ 读出原普通一导的显式倍数。驯角每第三层无需修正。[完整证明](results/R2867-a-calibration-free-six-shell-ordinary-derivative-on-an-active-nonstrong-ray.md)。
 
 - **R2866（The complete usual group in a class field of one twisted division point and a totally real abelian field）**。固定负六扭点 $(-6,36)$，以虚二次类域论将紧障碍压为一维。通常 $\Sha[p^m]$ 整层是次数 $p^{2b}\varphi(p^b)$ 的单扭点与实阿贝尔域合成域的普通类群之商；$b=m+j$ 时可令至 $2p^{j+1}-4p^{(j+1)/2}$ 的素数全分裂。[完整证明](results/R2866-the-complete-usual-group-in-a-class-field-of-one-twisted-division-point-and-a-totally-real-abelian-field.md)。

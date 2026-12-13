@@ -39,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2867：A calibration-free six-shell ordinary derivative on an active nonstrong ray
 
 在非强活跃旧型上，连续两组三壳的对数相减，消去有理范数修正及高层校正，模 $l^{r-1}$ 读出原普通一导的显式倍数。驯角每第三层无需修正。[完整证明](results/R2867-a-calibration-free-six-shell-ordinary-derivative-on-an-active-nonstrong-ray.md)。
+
+### R2868：Full Kummer rank of fixed non-genus CM readings over the entire field unramified at one prime, with independent calibration in the original split angle
+
+非属支固定 CM 比值的 $w$ 个平移在所有于 $w$ 未分歧扩张的合成域之上，仍在每个充分大素数处有满秩 $w-1$ 的 Kummer 像；原正则角上的像群几乎处处有接近一次幂的阶下界。[完整证明](results/R2868-full-kummer-rank-of-fixed-non-genus-cm-readings-over-the-entire-field-unramified-at-one-prime-with-independent-calibration-in-the-original-split-angle.md)。
