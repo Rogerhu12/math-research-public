@@ -33,6 +33,8 @@
 
 ## C exact jet extension
 
+[闭复带全宽实非线性极端方程](results/R940-a-nonlinear-polar-equation-uniform-to-the-critical-complex-angle-with-the-value-at-the-pole-fixed.md)。固定极二型，近心复角至临界带，退化 Beltrami 可拉回平面 Cauchy。外环及两标量输出在闭带光滑，相导成本恰为静态材角导。 续接原极外环与余核。
+
 [极端联逆仅在 μ^{-m} 外付多项式](results/R940-the-two-phase-inverse-at-the-anisotropic-pole-costs-only-a-polynomial-beyond-its-geometric-factor.md)。在 m^{-P} 真极环内局部复改角至 (log(1/μ))/2−1/m，余项仍得 μ^m。整个该闭复带上的光滑相位表可由一套光滑静态经向项同时消两行。 续联接实际非线性及其余项的复带。
 
 [真厚闭球上全相位单指数右逆](results/R940-the-closed-Airy-sphere-admits-a-common-static-right-inverse-of-single-exponential-phase-cost.md)。在已闭 Airy 球改极端 k，光程应力延拓到极心且乘 ε 后趋于非零第2模，与角应力在极心独立。所有偶频共一静态经向项同时命中两行，固定阶代价≤Ce^{Cm}。 续改实逆权与非线性相位残差。
