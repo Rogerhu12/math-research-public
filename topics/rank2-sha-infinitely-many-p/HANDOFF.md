@@ -32,14 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2966：Cubic prime values give a p-rational quadratic auxiliary point field, principal squares over p, and the whole unshifted Selmer theta group
-
-二元三次素值分别给两型无穷多个研究素数。此时辅助二次域判别式 $O(p^{4/3})$，两个研究素理想平方显式主化，固定多二次基变换后仍无 $p$ 类群。未分歧标记群保全至全部深度，不需加深。[完整证明](results/R2966-cubic-prime-values-give-a-p-rational-quadratic-auxiliary-point-field-principal-squares-over-p-and-the-whole-unshifted-selmer-theta-group.md)。
-
-### R2967：A single complex theta dilation for all old CM weights and its exact degree scale
-
-单次数旧复乘轨道的真正正权读数与度九十截面由一个固定复伸缩相接，没有周期符号，伸缩尺度由旧同源次数确定。[完整证明](results/R2967-a-single-complex-theta-dilation-for-all-old-cm-weights-and-its-exact-degree-scale.md)。
-
 ### R2968：One local Artin period detects the usual primary at a positive-density set of inert study primes, with arbitrarily long unchanged Fourier prefixes
 
 单边 Artin 周期和对偶的乘积在完整群环给出原表平方。在正密度的惯性研究位，一个局部周期即可检测有限性，而任意长的固定傅里叶前缀不能判定首个可能非零项。[完整证明](results/R2968-one-local-artin-period-detects-the-usual-primary-at-a-positive-density-set-of-inert-study-primes-with-arbitrarily-long-unchanged-fourier-prefixes.md)。
+
+### R2969：A single integral opposite-ray congruence for every digit of the ordinary derivative using only the fixed cusp form
+
+固定尖点行各层的零迹一次差分原像全局整。与圆分根作对角和，利用两处分别为 Ramanujan 和与 Kloosterman 和，得到对侧单射线真代数整数。到深 $b$ 的一条同余精确判别原导数的全部前 $b-1$ 位是否消失，不需除参考值，二层所有复共轭为 $O(p^3)$。[完整证明](results/R2969-a-single-integral-opposite-ray-congruence-for-every-digit-of-the-ordinary-derivative-using-only-the-fixed-cusp-form.md)。
