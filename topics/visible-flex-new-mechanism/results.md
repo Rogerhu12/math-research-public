@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [三成双轴的负带加权积分与正帽欠量](results/R940-a-weighted-acceleration-test-and-a-required-positive-cap-integral-for-a-thirty-percent-waist.md)。单负带长 S，若 $\int(1.23-.23s/S)R″\le1.112S R″(0)$，则轴差 $3r$ 迫长轴正帽转角积分补 $>.012r$，整面仅 $C^2$。
 - [抛物纬一号与负腰径加速度界排三成双轴](results/R940-a-single-nonsteepening-negative-waist-with-one-rim-shear-sign-cannot-reach-thirty-percent-on-the-axes.md)。三镜单负平腰后正帽，若 $R″\le R″(0)$ 且抛物纬第一象限 $m\le0$，两轴半宽差严格 $<.3D$。65536 整数盒上界超额小于 $-.006r$。
 - [总绝对曲率八π的角齐环面必旋转](results/R940-a-tight-torus-with-a-material-circle-action-and-simple-parabolic-circles-must-be-a-surface-of-revolution.md)。任 $C^2$ 嵌入，$R\in C^3$，$K$ 仅有限变号零且至少一处简单，若 $\int|K|=8\pi$ 则角移为刚体旋转，斜周期为零。
 - [三镜平腰两主子午的最小转角差](results/R940-a-minimum-turning-angle-gap-for-a-large-displacement-on-the-planar-waist.md)。单负腰后正帽，腰两轴半宽差 $\ge3r$ 迫最大转角差 $>.62336$ 弧度。若抛物纬第一象限 $m\le0$，负带还须 $\int(r^{-1}-r|K|)ds>.62336$。
