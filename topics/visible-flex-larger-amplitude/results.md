@@ -71,3 +71,5 @@
 - [R3257](results/R3257-tight-chords-through-all-twenty-six-positions.md) R2698 保二十六姿的全时上界压至 2.217 ppb，仍待外段厚度。两延伸端若达标可同价接入。
 
 - [R3236](results/R3236-a-complete-two-chart-price-for-the-recovered-fifteen-physical-intervals.md) 原球 393 钟的 15 段笛卡尔修正已过整域，整条 P+U 真峰 <1.405964 ppb。
+
+- [R3252](results/R3252-simultaneous-steps-through-the-clocks-and-the-later-cartesian-correction.md) 原球 393 钟的两种背景与新位移可共同插值，给出严格降幅。
