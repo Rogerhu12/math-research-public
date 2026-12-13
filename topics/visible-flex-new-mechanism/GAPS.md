@@ -30,6 +30,8 @@
 
 [两枚同号硬盘的连续保管闭球路径和中面面积价](results/R940-the-deep-same-signed-disks-have-a-continuous-thick-return-and-an-intrinsic-area-price-for-its-flat-midpoint.md)。仍取同一 .665D₀ 精确等距双端，现全时 reach≥1.001、任两时的材差≥1.0029|Δt|、去标差>.0073|Δt|，经纬两方向各自全时字面保长。实际平中面面积少39.565，任注册同靶误差>.0846029。两端向外椭圆总高斯量相差2π(1−cos T)，改注册亦不能把这两张原像连成精确等距路径。自由返环须在端物上消除这一差量。
 
+[任意精确闭电影的两张旋转端面必须按原标刚性全等](results/R940-two-rotational-poses-in-any-exactly-isometric-closed-movie-must-be-the-same-marked-rigid-shape.md)。不要求中间形状有轴，也无Morse、解析或有限颈条件。端部等距自动匹配全部纬圈，正K凸凹支沿真电影保持；径超水平子弧的Jordan端高次序还唯一钉住每一个纯负颈的升降。球与环面均适用。固定光滑靶的C¹连通C¹,¹真厚极限也保正区签。去旋转或连续改变形状的实端必须保有非轴部分。
+
 [整闭厚球全时精确保全部材料子午线元和分半真弦](results/R940-one-closed-thick-sphere-preserves-every-meridian-line-element-during-both-large-motions.md)。两刚盖反向转，实体初径<9.85、全管>1、同期材差>3.11、去标>1.49；147456有向盒过整时两主率。此物各真缝和纵线已全部接回，周向还须另改：现材标共同误差≥5/6，即使任意重配自由环仍≥25/47。
 
 [真初闭度量过全部两片硬材弦门](results/R940-a-true-initial-closed-metric-passes-all-hard-pair-distance-tests-with-over-eighty-percent-of-the-Airy-sphere.md)。下盘2.21从平面弱弯，上盘保留原Airy面积>80%，南椭圆β=.37。显式两圆弧补环的初子午路>5.5765，而任相两口极弦<5.419；公靶可直接取真初闭面，整硬域每对过弦下界和短路上界。初径<9.99、管>1、材差>3.01，同刻像差正。另β=.47版保面积>83%，但该版初返路<4.87、末弦>5.36，已排9%误差。[真实底盘的首出圈绕行](results/R940-a-first-exit-angle-excludes-even-2700-ppm-on-the-realized-eighty-percent-Airy-initial-annulus.md)另排β=.37版及一切邻近初度量的0.27%误差；两实盘再用须改初返路或末足。

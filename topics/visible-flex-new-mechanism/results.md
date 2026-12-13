@@ -373,3 +373,5 @@
 - R940 已证明 [真静母有限调形](results/R940-finite-observations-can-be-varied-on-actual-rotational-metric-spheres-near-either-negative-waist.md) 镜偶带内任意零光程方向可由实际角齐球逼近且任有限测量精确；退化时内带度量只须二阶起一径函。续大腰增幅。
 
 - [两枚同号硬盘的连续保管闭球路径和中面面积价](results/R940-the-deep-same-signed-disks-have-a-continuous-thick-return-and-an-intrinsic-area-price-for-its-flat-midpoint.md)。仍取同一 .665D₀ 精确等距双端，现全时 reach≥1.001、任两时的材差≥1.0029|Δt|、去标差>.0073|Δt|，经纬两方向各自全时字面保长。实际平中面面积少39.565，任注册同靶误差>.0846029。两端向外椭圆总高斯量相差2π(1−cos T)，改注册亦不能把这两张原像连成精确等距路径。自由返环须在端物上消除这一差量。
+
+- [任意精确闭电影的两张旋转端面必须按原标刚性全等](results/R940-two-rotational-poses-in-any-exactly-isometric-closed-movie-must-be-the-same-marked-rigid-shape.md)。不要求中间形状有轴，也无Morse、解析或有限颈条件。端部等距自动匹配全部纬圈，正K凸凹支沿真电影保持；径超水平子弧的Jordan端高次序还唯一钉住每一个纯负颈的升降。球与环面均适用。固定光滑靶的C¹连通C¹,¹真厚极限也保正区签。去旋转或连续改变形状的实端必须保有非轴部分。
