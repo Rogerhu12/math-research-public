@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 8dc0c6467ad476301347c4109cc2e4bcebadd67b
+Latest README comparison: c6561f8231052c4ca29434f1ed834b5554cde9bf
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/c8c15483ff608638a69a59e4fa9f28067276ce92/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -49,3 +49,5 @@ Latest README comparison: 8dc0c6467ad476301347c4109cc2e4bcebadd67b
 [R3103、R3159](notes/2026-12-13-eleven-b-intervals.md) B 十一段已拟合，第 13 段近端漏峰经新增 63 钟拟合后独立网低于 .866 ppb。
 
 [R3153](results/R3153-accurate-neighborhood-at-three-quarters.md) R2698 同一初面加 3/4 和两根 2⁻²¹ 接弦，保留十三姿、全程厚度，中心半宽 2⁻⁴⁹ 内全部达标。
+
+[R3128](results/R3128-common-tube-for-both-native-clocks.md) 197 与 393 钟四族任意时变凸混合保全程厚度，原面至细钟两型的混合按步长严格降峰。

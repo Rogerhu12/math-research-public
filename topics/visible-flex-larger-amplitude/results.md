@@ -53,3 +53,5 @@
 - [R3152](results/R3152-nonlinear-ambient-composition.md) 393 钟整程交替采用单轨道非线性复合及低次位置修正后仍可严格续降。只重复原环境位移不保证单调。
 
 - [R3153](results/R3153-accurate-neighborhood-at-three-quarters.md) R2698 同一初面加 3/4 和两根 2⁻²¹ 接弦，保留十三姿、全程厚度，中心半宽 2⁻⁴⁹ 内全部达标。
+
+- [R3128](results/R3128-common-tube-for-both-native-clocks.md) 197 与 393 钟四族任意时变凸混合保全程厚度，原面至细钟两型的混合按步长严格降峰。
