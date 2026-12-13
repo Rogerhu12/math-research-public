@@ -470,3 +470,5 @@
 - 已证明 [三球排高标](results/R940-a-fourth-material-point-rules-out-the-raised-sector-data-even-at-55000-ppm.md) 原四盘初距与三末标误差>55000ppm。只升至高.65亦>350ppm，高标1ppm排t=1.26..1.59；保两弧须改侧初距7.656→>8.2476。续换末肩与高标。
 
 - R940 已证明 [极心主率比第三行](results/R940-the-logarithmic-pole-ratio-has-an-independent-singular-stress-on-the-closed-Airy-sphere.md) 真闭 Airy 球第三核首项 r⁻⁴、余 O(r⁻²)，去心延拓穿终环；一静态径项任给有限偶频三表及两均值，配角移规范固定整极二型。续同带宽与复相位。
+
+- R940 已证明 [三行同临界复带](results/R940-a-common-sharp-strip-for-the-two-closing-rows-and-the-pole-ratio.md) 固定真闭 Airy 球，一静态径项同时命中角移、光程、极主率比全相位，两均值独立；同一 μ⁻ᵐ poly(m) 代价，支撑半径 m⁻ᴾ 可任取足够大 P。续负带和非线性。
