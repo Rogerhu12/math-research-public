@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[移站刚接头可定四个任意解析函数](results/R940-four-free-functions-for-a-rigid-ruled-receiver-of-a-sliding-straight-station.md)。角变 $g$，初整平直板和末刚直纹面。可独给接收线弧速 $r$、$R_s=p$、混项 $b_1$ 和直站总转角 $χ$。七径向自由量解五代数与两微分式，实收敛并有整管。 适于沿真实刚线小段调瞬轴，未付大幅与两侧封闭。
+
 [滑站串接成真跨零的闭赤道](results/R940-a-closed-equatorial-chain-of-counter-sliding-helicoids-with-arbitrarily-large-active-area-fraction.md)。每件静消同一份轴漂，半程精确垂移加半转。整环周期 $23.8$、宽 $.5$，同 $g$ 负区面积比任近一且每件都过零。闭球全时管 $\ge1$、初径 $<9.78$，材幅 $>.302D$、像幅正。 几何两盘仍欠共同度量。
 
 [移站负带真跨零翻弯的三成二厚板](results/R940-sliding-saddle-joints-pass-through-zero-turn-and-bend-a-thick-plate-by-more-than-thirty-two-percent.md)。调双坡 $\sup|B′|<1.59$，多件刚接，整宽 $2.4$ 的端转角 $\pi/100\to-\pi$，同 $g$ 真正跨零，活动负区占弯面任近全部。初径 $<9.96$，管 $\ge1$，材幅 $>.321D$、像幅 $>.167D$。 尚待两侧封环。
