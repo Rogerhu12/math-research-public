@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2816（One mixed split Heegner point reads all original primary elementary divisors at any prescribed finite set of primes）**。同一混合分裂域中一个 Heegner 点的迭代范数零逆，在任意有限组研究素数同时读原通常可除余秩及有限初等因子。[完整证明](results/R2816-one-mixed-split-heegner-point-reads-all-original-primary-elementary-divisors-at-any-prescribed-finite-set-of-primes.md)。
+
 - **R2815（A multilevel branch discriminant and one bounded Hecke array for the genuine diagonals at several moving conductors）**。同一好 Hecke 数组处理多个移动导子。多层退化分支判别式给全部好下标上界 $\lceil(I/6)\prod q_i(q_i+1)/(q_i-1)\rceil$。[完整证明](results/R2815-a-multilevel-branch-discriminant-and-one-bounded-hecke-array-for-the-genuine-diagonals-at-several-moving-conductors.md)。
 
 - **R2814（One known division point bounds every elementary divisor of the usual primary group at all large primes）**。非 CM 曲线上单点加单位根域的标记类群在无局部有理 $p$ 挠时满射整个 $\Sha[p^m]$，其余大素数也满射 $p\Sha[p^m]$。固定有理二挠秩二例全部大素数无损。[完整证明](results/R2814-one-known-division-point-bounds-every-elementary-divisor-of-the-usual-primary-group-at-all-large-primes.md)。
