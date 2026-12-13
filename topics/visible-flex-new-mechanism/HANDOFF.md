@@ -32,15 +32,15 @@
 
 ## C exact jet extension
 
-当前做单零Airy变分的整半球反演。
+当前做Airy整半球微分逆及非线性延拓。
+
+[双小分母同时有界的厚 Airy 闭球](results/R940-a-thick-Airy-sphere-with-two-simultaneous-arithmetic-gaps-and-a-bounded-geometric-Green-operator.md)。2γ/π=(√89−9)/2，线性过零再接极，直径<4.4、reach≥.55。两方程均有全频 c/j 缺，唯一第2模横穿。几何 Green 算子 L² 无损且正侧指数衰减。
 
 [负带变分消去全部变系数主项与一阶项](results/R940-a-fixed-principal-operator-for-the-moving-belt-and-a-separate-inverse-for-the-material-angles.md)。取 II=ρ(kdt²+dz²)，几何变分化 p_tt+k p_zz=Vp+Wq。材图恢复另解两条定速运输，过单零光滑，|sin(jγ)|≥c/j 时只余一个光程平均条件。
 
 [第八频角共振变号和双四周点](results/R940-the-first-angular-resonance-can-be-controlled-and-two-reversible-orbits-locked-on-thick-half-spheres.md)。原轮廓单锁后余 −.00387964e⁴cos8θ；改 b=1、q=1.75…1.9 与光程兼调，同时真配前 N 腰模和两条可逆四周轨，整四返余 O(e⁸)。
 
 [负带特征二阶漂移与旋转数的独立锁定](results/R940-the-negative-belt-has-a-nonzero-quadratic-phase-drift-and-a-separate-control-for-the-rotation-number.md)。前 N 真配时原光程留正漂移 2de²，.0261<d<.0267。光程另调 −de²+O(e⁴) 可兼锁旋转数 1/4、一个四周点及其导数 1。
-
-[整半球真配任意前 N 频及指数尾闭合](results/R940-the-full-half-sphere-exactly-matches-any-first-N-waist-modes-and-closes-with-an-exponential-tail.md)。未截 PDE，|e|≤c N^−1.1，实腰前 N 频全闭。整球修在固定赤领，谱≤C|e|exp(−N)，管≥.34，材≥.90|e|。同阶系数相容。
 
 ## D cap　Bour 环面的共同度量
 
