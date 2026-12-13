@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：083cb1c254af42572f7fe4193584c323b2956043。
+最近已读公开根与本题 README 的提交：492b7f8af6d4406f91633cd4af343ad5901367ed。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -52,4 +52,4 @@
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
-[长圆弯两盘全对](results/R940-all-projections-and-two-normal-prices-on-the-closed-long-bend-with-two-free-disks.md) 任初面真路径全钟任向双端法价均过，20699叶主余>.00015，终口等11行>.001；续斜盖与两盘共g。
+[长弯同向内外径波](results/R940-two-nested-radial-waves-with-mixed-curvature-and-common-metric-on-the-long-bend.md) 真共区>128.3，正负各>10.3，原硬标全价过，小定ε保三积。续新标与两盘。

@@ -430,3 +430,5 @@
 - [整枚平口真盘可连续压平及反射并保显式双管](results/R940-flattening-a-whole-planar-mouth-disk-by-a-scalar-contraction-preserves-an-explicit-two-sided-tube.md)。真帽所有法层的横投影均在同一口内，能接完整外平面。把规范ζ乘 s 从1走到−1，a≤r时保r，r<a<2r时至少保√(a(2r−a))；全程是真实位置和双侧球。平载体或已给净空的闭壳均可用。该特定标签钟在1ppm下自身最多给 .002829D₀ 位移。
 
 - [双动盘在非旋转厚闭球上保住同号硬盘、体积、总均曲及首末主率全分布](results/R940-paired-moving-disks-on-one-thick-closed-sphere-match-the-full-endpoint-curvature-distribution-above-thirty-percent-amplitude.md)。初径<6.26921、全时管≥1，首末原标精确等距，同一末刻任刚配准材差>1.89334>.302D₀，去标距正。两硬盘的正曲率区全时只平移；上下图的有号主率对随面积的整分布在端点互换归同，整时体积与总均曲均恒。返环逐点椭圆号仍翻，尚需改该部分材料几何。
+
+- 已证明 [长弯同向内外径波](results/R940-two-nested-radial-waves-with-mixed-curvature-and-common-metric-on-the-long-bend.md) 真共区>128.3，正负各>10.3，原硬标全价过，小定ε保三积。续新标与两盘。
