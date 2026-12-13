@@ -2,13 +2,13 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：47b38dc8ebb3d6fd4f59bb00a368eb586a4a9c85。
+最近已读公开根与本题 README 的提交：11b714a5e8e870236400e9159667ce7daf8f4766。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
 ## A root　整盘真实共同度量
 
-[重造两实姿后五姿全域2.418](results/R940-below-every-static-center-of-the-eighth-positions-by-moving-the-two-physical-blocks-at-five-times.md) 4714098叶过，五姿均靶严低于原八层任何靶2.42942802，管≥.298654。改靶另线，仍欠整时。
+[43实弦全域余八焦盒](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#eight-surviving-focal-boxes-on-the-43-chord-first-interval) 首隙108 ppm和.2988管共89.238亿叶过，余 .019 两侧、角3和11，须补四条弦中的8整胞。
 
 [十、十一层角隙真下界](results/R940-off-grid-tests-on-the-tenth-and-eleventh-moving-middle-positions.md) 36对9在1688、1689/10080两脚，任意度量>1.66960905、1.54862649 ppm。补角隙和焦峰后续动实位。
 
@@ -22,11 +22,11 @@
 
 [鞍相双号压力任慢下限](results/R940-focal-masses-on-the-saddle-phase-above-area-times-any-prescribed-vanishing-factor.md) 先给ω↓0，再选同一双饱和峰物，a.e.鞍点各号所有小t都有μ±(Bₜ)≥t²ω(t)。分格归零相位，竖向真图变分。须排这种受力极限。
 
-[八层同靶四路实续步](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#four-attempts-to-continue-the-five-position-metric-at-a-prescribed-waist-speed) 硬腰差一阶和二三阶校正，4–16小步仅付所需腰差.207%–.930%，焦逼.99758。需联动离散姿。
+[六层靶24个四分姿](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#twenty-four-actual-quarter-positions-on-the-sixth-physical-middle) 六十万脚首隙三姿120.62/175.64/137.14 ppm，余21姿<81.38。单修首隙，续中间56段。
 
 [五姿固定中物十一层](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#new-feet-outside-the-old-test-tables-and-an-eleventh-physical-solve) 扩至256万脚，原十层漏点>1.75741，续改至1.40484–1.49229 ppm。17姿动靶六层漏焦1.000557，须修物。
 
-[17姿真实面积](results/R940-complete-area-integrals-for-the-seventeen-physical-maps-after-the-coupled-area-solve.md) 全积分相对中面差<.02022 ppm，最坏为4及反相，标量等面积校正代价<.020221 ppm。待同物谱和全时。
+[六层三镜长与面积全积分](results/R940-integrated-mirror-lengths-force-over-fourteen-ppm-after-the-area-solve.md) 保镜任重标与任g>14.98815 ppm，逐姿任换三镜仍>10.2769。六列逆界38.60，续七层真积分。
 
 ## B global　固定材料度量与闭补
 

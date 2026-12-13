@@ -346,3 +346,15 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-13 03:02:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 [十、十一层角隙真下界](results/R940-off-grid-tests-on-the-tenth-and-eleventh-moving-middle-positions.md) 36对9在1688、1689/10080两脚，任意度量>1.66960905、1.54862649 ppm。补角隙和焦峰后续动实位。 改 .github/workflows/arclength-oval-direct-physical-positions.yml 加宽角扫与单脚定向验证。
 
 - 2026-12-13 00:19:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿固定中物十一层](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#new-feet-outside-the-old-test-tables-and-an-eleventh-physical-solve) 扩至256万脚，原十层漏点>1.75741，续改至1.40484–1.49229 ppm。17姿动靶六层漏焦1.000557，须修物。 修改 .github/workflows/arclength-oval-direct-physical-positions.yml 以在各自真实母档上重建四分点、三镜约束和局部门。
+
+- 2026-12-13 02:07:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[六层靶24个四分姿](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#twenty-four-actual-quarter-positions-on-the-sixth-physical-middle) 六十万脚首隙三姿120.62/175.64/137.14 ppm，余21姿<81.38。单修首隙，续中间56段。 修改 .github/workflows/arclength-oval-direct-physical-positions.yml 接上实际四分与内三分控制场。
+
+- 2026-12-13 02:07:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十七姿初付32行](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#thirty-two-line-and-area-conditions-on-nine-moving-physical-disks) 七层中面同动，另网67.805 ppm、面积差.000557 ppm、三镜长差.02920 ppm。续真积分及六列校正。 修改 .github/workflows/arclength-oval-direct-physical-positions.yml 接入32行联立、积分和独立径向认证。
+
+- 2026-12-13 02:10:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全时四量六列校正](results/R940-a-six-column-ambient-correction-with-full-time-control-of-area-and-three-mirror-lengths.md) 同一姿及全时以六列面积/三镜长矩求精确解，显式保管、谱与双位移代价。七层32行另网67.805 ppm，六七层都续真积分。
+
+- 2026-12-13 02:44:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[43实弦全域余八焦盒](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#eight-surviving-focal-boxes-on-the-43-chord-first-interval) 首隙108 ppm和.2988管共89.238亿叶过，余 .019 两侧、角3和11，须补四条弦中的8整胞。 改 .github/workflows/arclength-oval-direct-physical-positions.yml 取43条实际弦系数重构连续时间。
+
+- 2026-12-13 03:02:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 [17整姿严过72](results/R940-seventeen-complete-thick-spheres-below-72-ppm-with-a-physical-sixth-level-middle.md) 同六层中面65.55247920<E<72 ppm，30108823叶过。管.298732，材>.30001431，等面积版<72.021。续实时间隙与七层四量。 改 .github/workflows/arclength-oval-direct-physical-positions.yml 装入两份物形系数作整域包围。
+
+- 2026-12-13 03:05:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 [六层三镜长与面积全积分](results/R940-integrated-mirror-lengths-force-over-fourteen-ppm-after-the-area-solve.md) 保镜任重标与任g>14.98815 ppm，逐姿任换三镜仍>10.2769。六列逆界38.60，续七层真积分。 改 .github/workflows/arclength-oval-direct-physical-positions.yml 以整域正权规则验四量与导数。

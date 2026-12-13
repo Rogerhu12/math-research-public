@@ -362,3 +362,9 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - R940 已证明 [十层9及36真下界](results/R940-the-tenth-moving-five-positions-need-more-than-1-29500537-ppm-even-on-one-directional-test.md) 原标任靶>1.29500537 ppm。十一层171万脚1.01896–1.02652，续10081角、径结直接取端及十二层。
 
 - R940 已证明 [十、十一层角隙真下界](results/R940-off-grid-tests-on-the-tenth-and-eleventh-moving-middle-positions.md) 36对9在1688、1689/10080两脚，任意度量>1.66960905、1.54862649 ppm。补角隙和焦峰后续动实位。
+
+- R940 已证明 [全时四量六列校正](results/R940-a-six-column-ambient-correction-with-full-time-control-of-area-and-three-mirror-lengths.md) 同一姿及全时以六列面积/三镜长矩求精确解，显式保管、谱与双位移代价。七层32行另网67.805 ppm，六七层都续真积分。
+
+- R940 已证明 [17整姿严过72](results/R940-seventeen-complete-thick-spheres-below-72-ppm-with-a-physical-sixth-level-middle.md) 同六层中面65.55247920<E<72 ppm，30108823叶过。管.298732，材>.30001431，等面积版<72.021。续实时间隙与七层四量。
+
+- R940 已证明 [六层三镜长与面积全积分](results/R940-integrated-mirror-lengths-force-over-fourteen-ppm-after-the-area-solve.md) 保镜任重标与任g>14.98815 ppm，逐姿任换三镜仍>10.2769。六列逆界38.60，续七层真积分。

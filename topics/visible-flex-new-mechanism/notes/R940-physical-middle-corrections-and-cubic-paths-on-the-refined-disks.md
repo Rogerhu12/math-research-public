@@ -92,3 +92,56 @@ The independent nine-position input from [the 17-label six-field free comparison
 In the separate 17-label area-adjusted branch, [the first quarter transfer](https://github.com/Rogerhu12/math-research-public/blob/85237fd8dea48ef2aab2aff2a0cb86f9cb7733be/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/85237fd8dea48ef2aab2aff2a0cb86f9cb7733be/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49035093632 reconstructed the 600,288-site test table but reused the logging argument name for the pair, exiting before any trial. [The successor](https://github.com/Rogerhu12/math-research-public/blob/e8bfcba2ef6b2c67015839bd1c72b01055be8472/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/e8bfcba2ef6b2c67015839bd1c72b01055be8472/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49043927317 uses a separate argument. The 36,340 displacement variables and actual quarter seeds are unchanged.
 
 [A common directed witness calculation](https://github.com/Rogerhu12/math-research-public/blob/4dfc4e5ddd48293052f3fd1d06adb4331b846eb4/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/4dfc4e5ddd48293052f3fd1d06adb4331b846eb4/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49044954774 requests the local tests in the correct group orders. With the central map variable, the order in the active list is $0,9,18,36,27$; with the middle held at the whitening reference it is $0,36,9,27,18$. The full feasible center routine always compares all five tensors.
+
+## Twenty-four actual quarter positions on the sixth physical middle
+
+Numerical evidence. Use [the actual physical junction solve](https://github.com/Rogerhu12/math-research-public/blob/e8bfcba2ef6b2c67015839bd1c72b01055be8472/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/e8bfcba2ef6b2c67015839bd1c72b01055be8472/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49043927317, archive 16651042087 SHA-256 6b930d33f348742109fd4beba50b507f3d7a8dea58a1f6cb07012a7c339d5e1b. The individual output hashes in index order are also embedded as centerfiles in [the new short-interval input calculation](https://github.com/Rogerhu12/math-research-public/blob/28441d262dd45f20e446893a15715803742f8f61/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/28441d262dd45f20e446893a15715803742f8f61/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json). The middle stays the same as in the [complete seventeen-area computation](../results/R940-complete-area-integrals-for-the-seventeen-physical-maps-after-the-coupled-area-solve.md). The terminal pair of each row refers to the original label in units of $1/36$.
+
+Keep all nine independent positions on that target, including the middle. Transfer the two coarse time coefficients for each of the eight gaps and the former three 80-interval junction fields. Add a new 120-interval vector field at each actual quarter position individually, using 36,340 variables per correction. Hold both endpoints fixed. Each linearization uses the spectral projection in the central frame and focal cuts at .9934, with a quadratic lift from the true derivative Gram. Take the step only after comparing on 600,288 feet, penalizing focal excess above .9972 and the two embedding tests. The old positions inserted directly into the new gap need not even have the curvature margin. For example the first new junction starts at 1643.68 ppm and focal ratio 1.11368.
+
+|Gap|Quarter ppm|Half ppm|Three quarters ppm|Largest focal ratio|
+|---|---:|---:|---:|---:|
+|0 to 2|120.6213|175.6362|137.1442|0.9973447|
+|2 to 4|70.3181|64.2195|63.1581|0.9990122|
+|11 to 14|62.2727|69.0558|81.3753|0.9985985|
+|9 to 11|60.3627|76.5691|58.2501|0.9972303|
+|4 to 6|58.7569|62.4186|57.7183|0.9942225|
+|16 to 18|46.1884|45.7050|39.3419|0.9941127|
+|14 to 16|61.3530|69.4622|53.2053|0.9945748|
+|6 to 9|55.7609|49.0264|57.4472|0.9947178|
+
+The reported metric numbers are sampled suprema against the same actual central immersion. The radius in the focal column is .298732. The half point of the very first gap is worse than the entire previous 161 ppm construction, which has a different metric. At this point the last five accepted steps only lower the peak from 201.44 to 175.64 ppm near $v=.2684$, between angles .6119 and .6186. The remaining 21 quarter positions have sampled peaks below 81.38 ppm. We keep these 21 for the interior third-point solves and return separately to the large first gap. No interpolation estimate follows from the junction numbers alone.
+
+## Thirty-two line and area conditions on nine moving physical disks
+
+Numerical evidence. Start at the [sixth physical middle](../results/R940-complete-area-integrals-for-the-seventeen-physical-maps-after-the-coupled-area-solve.md), different from the free comparison-tensor branch. Use [the joint seventh field](https://github.com/Rogerhu12/math-research-public/blob/57543c4586e59faec6a2c41ddd4c1432cedc246e/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/57543c4586e59faec6a2c41ddd4c1432cedc246e/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49042731155, local-0.npz SHA-256 6dfad8232a62c4751a44d6d31e953431c56038243f3350fee1d58e16810356b4, archive 16651200464 SHA-256 c224ff46191e38762af77ab2beea2588504f84b0ab2ec38171870c93baeabe85.
+
+The new field uses 60 angular intervals and 28 radial additions. Use eight free physical positions and their symmetric middle itself as the ninth variable, with the three reflection cuts kept fixed on the material. At every update integrate the norms along the two meridians and along the waist, and integrate actual area on each independent disk. Subtract the middle values and normalize by those same values. For the resulting 32 rows $J$ use the coupled positive matrix $B$ of the regularized Gram and active curvature problem to form
+$$
+         Z=B^{-1}J^T(JB^{-1}J^T)^{-1}.
+$$
+Project the first step by this right inverse, including the existing mismatch, and use the true quadratic terms of lengths and areas on the displacement for the second. For instance the area-density coefficient of order two for vector area $A+tB_1+t^2C$ is
+$$
+       \frac{A\cdot C+\tfrac12(|B_1|^2-(A\cdot B_1)^2/|A|^2)}{|A|}.
+$$
+Both sides of each difference use these variations. On the last solve the largest entry of $JZ-I$ is below $1.1\cdot 10^{-14}$ in double precision.
+
+The main table uses 122,670 feet with three radial Gauss sites per span plus knots and added extremal probes, and a 240-interval trapezoidal rule along each azimuthal range. The alternate table uses 438,672 feet with seven radial Gauss sites plus knots and 480 angular intervals.
+
+|Table|Gram peak ppm|Focal ratio at .298745|Largest unsigned area discrepancy ppm|Largest unsigned line discrepancy ppm|
+|---|---:|---:|---:|---:|
+|train|48.822189|0.99255000|4.92356e-11|2.22045e-10|
+|check|67.804550|0.99439191|0.000556982|0.0291949|
+
+The alternate peak is now on label 4 at $v=.2970503162$, $\phi=.79521564$. Initial gap and radius on this table are .8962098875 and 1.493342240. The 32 equalities on the main table do not justify exact integral equalities. The full integral calculation will instead differentiate the physical integrals in six ambient directions per pose after the solve and test a bounded right inverse. The peak must also be checked on all feet separately.
+
+## Eight surviving focal boxes on the 43-chord first interval
+
+**Numerical evidence with interval tests.** [The 43 true affine chords](https://github.com/Rogerhu12/math-research-public/blob/9f9719d3898f56d4c37b9b38c5575c4ab24d11ad/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/9f9719d3898f56d4c37b9b38c5575c4ab24d11ad/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49033511807, archive 16652446827 SHA-256 815ccbd7887a339baf1d14709acb8bbaa9adc328442107e86c8792d81493ced9, disks.json SHA-256 81b6693004a3a11192058b1c3fc164926175d73a142c999e237b30d04ce2d380. The time motion on each link is affine. The Gram residual has three Bernstein controls, its middle one equal to half the sum of the endpoints minus half the metric of the chord difference. Use the old third-level middle at label 18. The initial endpoint has the fourth adjustment. At angular count 240, 102 radial panels and 43 links, all 24,480 initial radius checks pass at 1.49384. The two intercepts differ by more than .89648556. The verifier returned 8,923,859,662 positive leaves with eight undecided original cells for the joint spectral and rolling test at 108 ppm and radius .2988.
+
+|Angular panel (from zero)|Radial panels|Links (from zero)|First undecided test|
+|---|---|---|---|
+|3|14 and 15|31 and 32|focal|
+|11|14 and 15|40 and 41|focal|
+
+Both groups straddle normalized radius .019. Each search stops at the first failed descendant, so the full original cells need to be covered again. A failure here gives no actual curvature lower bound. [The reduced-radius calculation](https://github.com/Rogerhu12/math-research-public/blob/f5624b7f15625babaec982f009f2de9b4bce542e/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) keeps the same shape and checks exactly those cells, as well as the shared endpoint curvatures. Its radius .298769 still exceeds 1.49384/5. No positive full-interval conclusion at either radius yet.
