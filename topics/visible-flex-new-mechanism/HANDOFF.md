@@ -38,13 +38,13 @@
 
 当前做固定中球的积分松弛与极限像正面积问题。
 
+[两中心图的四次门](results/R940-the-two-rolling-centers-and-a-fourth-order-comparison-of-opposite-pressures.md)。无真双足时两球心上有混合伴随二阶式。若 |a−b′|²−4≥κ|b−b′|⁴，则 μ₊≤(C/κ)μ₋，双向四次门迫两号同零集且纯奇异，任一侧比一致发散即两消。
+
 [异号焦压无共同面积](results/R940-opposite-focal-pressures-have-no-common-area-part-on-a-C11-limit-surface.md)。任正管 C¹,¹ 面在每小盘有 ∫(1+r²K)≥cρ⁴/r²；环境压力方程使焦压平均亏 O(ρ²)，两尺度密度论证排除双号共同绝连续部分。
 
 [极限坏集正面积](results/R940-a-positive-floor-forces-positive-area-of-double-contacts-or-opposite-saturation-in-the-limit-family.md)。固定中球若有正误差底，积分变管问题的任意准极小列在某个极限像上必有统一正面积的真双触闭包或同姿异号相撞点。过渡亏管用双球开回补，切向仅付投影二阶。
 
 [142 段精确等密度流与归一积分半迹](results/R940-transporting-the-Poisson-source-gives-exact-area-forms-and-sub-ppm-integrated-trace-on-the-normalized-movie.md)。若 A≤23.35、粗导≤exp1500，则保轴标、输运 Poisson 源使真物归一全时同面积形式，积分半迹余<.60 ppm。另验初径或面积比保全管，尚无全谱。
-
-[142 段的全像保留与二次积分修正](results/R940-the-fixed-142-piece-sphere-admits-a-quadratic-scalar-energy-correction-preserving-every-image-and-the-axis-marks.md)。同三镜轴标，归一半迹正部全时积分<1.473 ppm，若 A≤23.35 则<.599 ppm。任度一，另有粗导界时本身即嵌入。未给全谱达标。
 
 ## D cap　Bour 环面的共同度量
 

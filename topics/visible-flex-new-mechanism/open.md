@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[两中心图的四次门](results/R940-the-two-rolling-centers-and-a-fourth-order-comparison-of-opposite-pressures.md)。无真双足时两球心上有混合伴随二阶式。若 |a−b′|²−4≥κ|b−b′|⁴，则 μ₊≤(C/κ)μ₋，双向四次门迫两号同零集且纯奇异，任一侧比一致发散即两消。 续同支奇压与真双足。
+
 [异号焦压无共同面积](results/R940-opposite-focal-pressures-have-no-common-area-part-on-a-C11-limit-surface.md)。任正管 C¹,¹ 面在每小盘有 ∫(1+r²K)≥cρ⁴/r²；环境压力方程使焦压平均亏 O(ρ²)，两尺度密度论证排除双号共同绝连续部分。 续消奇异公共压。
 
 [极限坏集正面积](results/R940-a-positive-floor-forces-positive-area-of-double-contacts-or-opposite-saturation-in-the-limit-family.md)。固定中球若有正误差底，积分变管问题的任意准极小列在某个极限像上必有统一正面积的真双触闭包或同姿异号相撞点。过渡亏管用双球开回补，切向仅付投影二阶。 续去正面积粗饱和。
