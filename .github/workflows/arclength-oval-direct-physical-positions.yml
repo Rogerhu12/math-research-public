@@ -43,29 +43,15 @@ jobs:
           mkdir -p annulus
           unzip -p parent.zip 'pivot-3.npz' > 'annulus/pivot-3.npz'
           echo '3ad625aa350f0408b60da92c38245fff10f91a4bc0d835a37107c69ffc2c0f6a  annulus/pivot-3.npz' | sha256sum -c -
-          id=16691427999
+          id=16696258737
           for delay in 0 60 180 420 960 1800; do
             sleep "$delay"
             if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > previous.zip; then break; fi
           done
-          echo '7162def789121762600e5b102a9aac53ab2e85cb41ac33a067527a3619262ebb  previous.zip' | sha256sum -c -
+          echo '1e07c78c1be9a10a0f7d00e052e5b0e6f838b5741bbb28c65a6ca83126a01044  previous.zip' | sha256sum -c -
           unzip -p previous.zip 'local-0.npz' > 'annulus/local-0.npz'
-          printf '%s  %s\n' 'e62bad7f91cb809323e25d3b79f27ee6a0166ebb3a190a5e46663dd227139e24' 'annulus/local-0.npz' | sha256sum -c -
-          id=16694501977
-          for delay in 0 60 180 420 960 1800; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > poses.zip; then break; fi
-          done
-          echo '079c9a9fe74680353826a0fc80c51199db346945b1700b49d2196d79f6cf371d  poses.zip' | sha256sum -c -
-          unzip poses.zip 'fixed-*-2.npz' -d annulus
-          id=16696927423
-          for delay in 0 60 180 420 960 1800; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > polar.zip; then break; fi
-          done
-          echo 'fd4dc826d21bc1b9605f288508185bf3c3ab25a2d241836835b4763666d70172  polar.zip' | sha256sum -c -
-          unzip polar.zip 'polar-*-1.npz' -d annulus
-      - name: Joint safety and metric refinement of the physical second and fourth stations
+          printf '%s  %s\n' '867aaab930eb1d16f7dedd99d989dd7b47db63d734dc30879c584fbda554d16c' 'annulus/local-0.npz' | sha256sum -c -
+      - name: Refine the nine independent physical positions with a derivative trust region and off-lattice curvature feedback
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
