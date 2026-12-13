@@ -36,10 +36,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3165：Prescribing arbitrary fixed entries of the true tame table independently of its formal jet
-
-给任意固定 $n,l$，在一条正密度射线上以单个旧有理函数 $J$ 同时任意指定 R3161 未清分母表的前 $n$ 项为 $1,\pi,\bar\pi,\pi^2$ 的任意 $K$ 线性组合，且独立给出原点任意 $l$ 阶无常数喷射。可得前段完全相同、指定特征赋值却相差至少一的两表。[完整证明](results/R3165-prescribing-arbitrary-fixed-entries-of-the-true-tame-table-independently-of-its-formal-jet.md)。
-
 ### R3166：Exponent-three old fields with common integral point norms at every split study prime and descent to all real reflection fields
 
 显式三初等域及其实反射子域有 $2^{t-1}$ 个独立真点，是所有分裂 $p\ge7$ 野塔复合域在每个有限层的共同整范数。立方扭曲的有理三挠和 Hasse 界消去例外素数。迹回原底域为零。[完整证明](results/R3166-exponent-three-old-fields-with-common-integral-point-norms-at-every-split-study-prime-and-descent-to-all-real-reflection-fields.md)。
@@ -47,3 +43,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3167：One fixed ordinary weight-two quotient and a norm-compatible Heegner point for all the genuine inverse-weight characters
 
 每个适用分裂研究素上用一个固定普通权二商和有界范数相容的 CM 点系，对真逆权的全部野角（含平凡角）有非零投影。[完整证明](results/R3167-one-fixed-ordinary-weight-two-quotient-and-a-norm-compatible-heegner-point-for-all-the-genuine-inverse-weight-characters.md)。
+
+### R3168：The origin and one primitive torsion value determine the polar residue of an ordinary Bernoulli kernel
+
+普通 Bernoulli 核的一次平滑若有界，所选有限角色上的分子值可用有限加性 Fourier 和计算。生成情形仅需原点和一个本原一层挠点即可得极点留数。[完整证明](results/R3168-the-origin-and-one-primitive-torsion-value-determine-the-polar-residue-of-an-ordinary-bernoulli-kernel.md)。

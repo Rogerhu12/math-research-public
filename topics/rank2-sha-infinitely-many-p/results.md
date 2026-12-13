@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3168（The origin and one primitive torsion value determine the polar residue of an ordinary Bernoulli kernel）**。普通 Bernoulli 核的一次平滑若有界，所选有限角色上的分子值可用有限加性 Fourier 和计算。生成情形仅需原点和一个本原一层挠点即可得极点留数。[完整证明](results/R3168-the-origin-and-one-primitive-torsion-value-determine-the-polar-residue-of-an-ordinary-bernoulli-kernel.md)。
+
 - **R3167（One fixed ordinary weight-two quotient and a norm-compatible Heegner point for all the genuine inverse-weight characters）**。每个适用分裂研究素上用一个固定普通权二商和有界范数相容的 CM 点系，对真逆权的全部野角（含平凡角）有非零投影。[完整证明](results/R3167-one-fixed-ordinary-weight-two-quotient-and-a-norm-compatible-heegner-point-for-all-the-genuine-inverse-weight-characters.md)。
 
 - **R3166（Exponent-three old fields with common integral point norms at every split study prime and descent to all real reflection fields）**。显式三初等域及其实反射子域有 $2^{t-1}$ 个独立真点，是所有分裂 $p\ge7$ 野塔复合域在每个有限层的共同整范数。立方扭曲的有理三挠和 Hasse 界消去例外素数。迹回原底域为零。[完整证明](results/R3166-exponent-three-old-fields-with-common-integral-point-norms-at-every-split-study-prime-and-descent-to-all-real-reflection-fields.md)。
