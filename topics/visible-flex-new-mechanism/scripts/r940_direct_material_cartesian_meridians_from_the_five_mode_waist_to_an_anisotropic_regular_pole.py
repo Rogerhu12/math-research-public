@@ -366,6 +366,7 @@ class Controller:
         N=self.N=j.N
         N.guard=stage['cap']
         N.smoothing=.00005
+        N.threshold=.001;N.spec=1.
         N.guard_w=stage["weight"]
         self.cfg=cfg
         self.M=I=j.ims[1]
@@ -424,7 +425,7 @@ class Controller:
             J[...,:I.nh]=I.Z[:,:,rr]
             for v,basis in enumerate(B):
                 J[v,...,I.nh:]=(
-                    np.einsum("si,cjp->cspij",basis,I.waves[v],optimize=True).reshape(3,len(basis),len(N.phi),-1))
+                    I.scale*np.einsum("si,cjp->cspij",basis,I.waves[v],optimize=True).reshape(3,len(basis),len(N.phi),-1))
             # Differential of the diagonal radial mean at all angles.
             a,b=Y[1:3,:,rr]
             U,V=J[1:3]
