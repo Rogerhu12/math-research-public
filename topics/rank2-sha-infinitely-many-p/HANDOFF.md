@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：0da917e0d36c927e8d6a672eb46740eccc8a0187
+最近读过的提交：d40838dd6655f436b4e8cc045225e275d0e0a667
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -43,3 +43,7 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 ### R3197：Simultaneous differential independence of all Cartier iterates at all split primes, before and after either Euler deletion
 
 所有普通研究素、所有深度与抽取次数、无校正及两个标位的 Euler 校正同时微分代数独立。证明把多项式参数上的椭圆点放到独立乘积，仅在选定方向的常值挠除子取主部，覆盖抽取指数重合的情形。[完整证明](results/R3197-simultaneous-differential-independence-of-all-cartier-iterates-at-all-split-primes-before-and-after-either-euler-deletion.md)。
+
+### R3198：Many short ordinary reduction primes detecting every small marked point and reversing the usual local condition in a bounded wild layer
+
+每个大尺度上有 $\gg X^\theta/\log X$ 个研究素数，各有多项式多个小普通约化素数，反圆分 Frobenius 深度相同且有界。它们同时检测原两点的小系数盒；底层放松无增，高层全部上方处的放松增量精确算出。[完整证明](results/R3198-many-short-ordinary-reduction-primes-detecting-every-small-marked-point-and-reversing-the-usual-local-condition-in-a-bounded-wild-layer.md)。

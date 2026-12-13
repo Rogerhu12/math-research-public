@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3198（Many short ordinary reduction primes detecting every small marked point and reversing the usual local condition in a bounded wild layer）**。每个大尺度上有 $\gg X^\theta/\log X$ 个研究素数，各有多项式多个小普通约化素数，反圆分 Frobenius 深度相同且有界。它们同时检测原两点的小系数盒；底层放松无增，高层全部上方处的放松增量精确算出。[完整证明](results/R3198-many-short-ordinary-reduction-primes-detecting-every-small-marked-point-and-reversing-the-usual-local-condition-in-a-bounded-wild-layer.md)。
+
 - **R3197（Simultaneous differential independence of all Cartier iterates at all split primes, before and after either Euler deletion）**。所有普通研究素、所有深度与抽取次数、无校正及两个标位的 Euler 校正同时微分代数独立。证明把多项式参数上的椭圆点放到独立乘积，仅在选定方向的常值挠除子取主部，覆盖抽取指数重合的情形。[完整证明](results/R3197-simultaneous-differential-independence-of-all-cartier-iterates-at-all-split-primes-before-and-after-either-euler-deletion.md)。
 
 - **R3196（Each actual ordinary modular image descends after CM splitting to the ring class conductor of its single horizontal translation）**。每个真实模像经 CM 分拆并作固定尖点修正后，下降到其单一水平平移的原环类导子层。[完整证明](results/R3196-each-actual-ordinary-modular-image-descends-after-cm-splitting-to-the-ring-class-conductor-of-its-single-horizontal-translation.md)。
