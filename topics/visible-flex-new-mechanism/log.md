@@ -448,3 +448,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-13 06:29:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任有限时刻真开片精确接入](results/R940-matching-whole-open-exit-patches-at-any-finite-set-of-times-on-one-negative-belt.md) 一套固定度量，出口整弧自由给两条二形函数与一点位姿；负带双向唯一性付开片。全时段变动部分仍共g，余连续时缝。
 
 - 2026-12-13 06:33:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [D 七附帽双极反序](results/R940-seven-lateral-disks-balance-area-and-total-mean-curvature-throughout-a-large-exact-endpoint-reversal.md) 新闭球D₀<9.976，R>1，材>3.005、像>.63；端点逐点精确同度量，全时总均曲和每点面积均恒，七口轮换和双峰补偿解两标量，仍欠中间谱。
+
+- 2026-12-13 06:34:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[56短段双场同修](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md) 480角抽样139.152→91.560 ppm，独立越焦15→6段，余六峰全在训练角正中，续加倍。 改 .github/workflows/arclength-oval-direct-physical-positions.yml 为七个中间时间隙读入两组三次修正和四分姿，另为新43弦拼入旧母面和中间56段。
