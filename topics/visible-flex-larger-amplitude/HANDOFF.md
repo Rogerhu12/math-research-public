@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 4301792a7792cd006949213246f21d90ba651e4b
+Latest README comparison: 198ae7d995ed95ebd228575fe41d8a7c60410ba5
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/4a39b88ba6fbb37a307a4a80499e4afbc0344ae3/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -31,3 +31,5 @@ Latest README comparison: 4301792a7792cd006949213246f21d90ba651e4b
 [R3217](results/R3217-three-physical-stencils-for-a-longer-accurate-arc.md) R2698 用三段直接位置插值使达标弧覆盖 [.675907,.731015625]，腰标半距严格下降 >.03639。保二十四姿及全程厚度。
 
 [R3346](results/R3346-preserve-the-late-decrease-with-both-accurate-ends.md) R3199 整弧两端换为 5/8、2/3 达标姿态，保真峰严格下降及末价 (.52694479,.54547573) ppb，右过渡 <.501。
+
+[R3350](results/R3350-two-more-strict-drops-on-the-whole-thirteenth-piece.md) B 在 [.622,2/3] 完整接入两级，整段从 >.625 经 (.55265660,.60116688) 降至 (.52694479,.54547573) ppb，保十七姿。整程不增。

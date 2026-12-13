@@ -61,3 +61,5 @@
 - [R3217](results/R3217-three-physical-stencils-for-a-longer-accurate-arc.md) R2698 用三段直接位置插值使达标弧覆盖 [.675907,.731015625]，腰标半距严格下降 >.03639。保二十四姿及全程厚度。
 
 - [R3346](results/R3346-preserve-the-late-decrease-with-both-accurate-ends.md) R3199 整弧两端换为 5/8、2/3 达标姿态，保真峰严格下降及末价 (.52694479,.54547573) ppb，右过渡 <.501。
+
+- [R3350](results/R3350-two-more-strict-drops-on-the-whole-thirteenth-piece.md) B 在 [.622,2/3] 完整接入两级，整段从 >.625 经 (.55265660,.60116688) 降至 (.52694479,.54547573) ppb，保十七姿。整程不增。
