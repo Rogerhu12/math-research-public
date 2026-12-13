@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-integrality-and-height-on-the-odd-ternary-identity**](results/R2119-integrality-and-height-on-the-odd-ternary-identity.md) 已证明。立方 J 的真实三旋转号若为 λδ_r，r 为两大系数中一个三模四素数，则 n=r₁r₂ 充分大时 J 必整且 h(J)≪n^{2+ε}。三处旧 Steinberg 与两个尖系的扭后根数为正
+
 - [**R2119-simultaneous-trace-zero-lifts-through-complete-odd-towers**](results/R2119-simultaneous-trace-zero-lifts-through-complete-odd-towers.md) 已证明。一处实际四次惯性在辅助域和一批奇系数旋转域上均消失时，任一同时外号元素可保持辅助值、全部剩余矩阵和圆分角色，同时在所有选定完整塔上迹为零。故立方奇退化支不能仅靠加深三幂强迫非零迹
 
 - [**R2119-a-central-twist-of-the-ternary-action-at-the-two-determinant-threshold**](results/R2119-a-central-twist-of-the-ternary-action-at-the-two-determinant-threshold.md) 已证明。双行列式退化的立方 J 分支，辅助号为偶时三旋转域判别式必超任意幂。为奇且该域多项式大时，其角色只能是 λδ_r，r 是选中三模四系数且有真实四次惯性。中心扭保留全部分母
