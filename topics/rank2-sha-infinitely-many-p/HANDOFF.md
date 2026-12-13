@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：2d0cbca2b15d7018db2d5dc85f8c4c12da5fb048
+最近读过的提交：d1f13cf9009b763d1b88de8d72c8718beb45a07a
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -43,3 +43,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3161：A nonzero first derivative reading of the original primary obstruction over the Eisenstein integers
 
 用 $J=-x/y$ 和单侧一阶导的相关表 $W_a=(b/\pi)\sum_{T\ne0}J(T)\partial G(aT)\in\mathcal O_K$。标号 $\omega$ 读数非零且赋值恰 $v_\pi C_p(p)$，下界为二加通常余秩。无偏取整与格点界给每 $m$ 一个非零旧域整数，模 $\pi^m$ 保读数，大小 $\ll p^{1+m/2}\log^{3/2}p$。用 $m=4$ 已足，仍须在无穷多处分辨整除。[完整证明](results/R3161-a-nonzero-first-derivative-reading-of-the-original-primary-obstruction-over-the-eisenstein-integers.md)。
+
+### R3162：Honest simultaneous point norms from the product of the ordinary wild towers and complete local surjectivity at short inert primes over one fixed old field
+
+固定阿贝尔旧域上的任意多个独立 CM 点差，是几乎所有分裂素数的野塔复合域内每个有限子域的真整范数。几乎所有研究素均有许多短惰素令旧域起每层局部点满。共同范数再迹到 $K$ 为挠。[完整证明](results/R3162-honest-simultaneous-point-norms-from-the-product-of-the-ordinary-wild-towers-and-complete-local-surjectivity-at-short-inert-primes-over-one-fixed-old-field.md)。
