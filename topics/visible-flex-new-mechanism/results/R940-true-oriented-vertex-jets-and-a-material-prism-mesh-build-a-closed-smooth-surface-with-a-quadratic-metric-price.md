@@ -55,3 +55,44 @@ A compact time family of the resulting components with strict geometric margins 
 For clarity, a separate finite clock for *material smoothing* can be used with any chosen smooth material atlas and smooth static metric \(g\). Suppose the pre-smoothed, orientation-preserving face maps already have Gram in \([(1-e)g,(1+e)g]\). In a small material neighborhood express their one-sided differentials in the same fixed frames. Let \(J\) be a uniform upper bound on the diameter of the set of limiting differentials at every edge or vertex, in \(g\)-orthonormal source units and world Euclidean units. This includes their full values in the surrounding three-space. Continuous traces on each closed face and compactness give diameter \(J+o(1)\) on every sufficiently small convolution neighborhood. Smooth the position maps in fixed material charts with a positive spatial kernel and a fixed smooth partition of unity. The derivative is a convex average of the local differentials up to \(o(1)\), from the chart and partition derivatives. For each fixed unit material direction the variance identity bounds the loss in the squared norm of this average by \((J+o(1))^2/2\). The upper Gram bound is unchanged up to \(o(1)\). Nearest projection back to the already smooth physical surface changes the derivative by \(o(1)\), since the tangent planes of that one smooth component vary continuously in the small neighborhood. The resulting smooth maps are positive local diffeomorphisms if \(1-e-J^2/2>0\) and the original orientation branch is maintained. For example, this branch is maintained whenever the local derivative diameter is strictly below \(\sqrt{1-e}\). The smoothed maps are homotopic to the former homeomorphisms by projection of the short straight interpolation, hence are global diffeomorphisms. One obtains a genuine smooth-material movie on the very same smoothed images with lower Gram bound \(1-e-J^2/2-o(1)\). The compared source Gram can also be a certified smooth tensor in the same atlas. Strictly separated finite marked points may be restored after the first world smoothing by an arbitrarily small position tolerance in their witnesses.
 
 A complete smooth candidate with strict radius and spectral margins admits meshes of this type at sufficiently small size. In smooth material charts choose shape-regular triangulations with uniformly good affine interpolation of the identity and continuous normals taken from the physical candidate. The piecewise prism maps are piecewise \(C^1\)-close to the smooth normal coordinates on the thin box after identifying the source with a fixed material collar. Local coordinate charts give injectivity for neighboring material points by the common near-identity derivative bound, and the existing embedding and compactness separate nonlocal material pairs. The limiting differential jump in these charts tends uniformly to zero. The reconstructed tangential metrics and tube estimates therefore approach the original ones. This gives a finite sufficient formulation of the missing-disk problem. On the [actual closed topological realization](R940-a-closed-embedded-torus-realizes-the-entire-crossing-of-a-fixed-polar-ball-on-its-exactly-isometric-handle.md) the exact handle and both signs through the half-unit ball are known. A closed, registered set of disk triangles passing the opposite-center, prism and metric conditions at the required radius is the outstanding geometric input.
+
+## A convex determination of all missing normal jets
+
+For a fixed candidate mesh the unknown vertex normals can be found by convex optimization. Let \(w_i\) be unrestricted vectors in length units, intended as gradients of a world function whose gradient has Lipschitz constant one. For \(d=p_i-p_j\) impose
+\[
+   |w_i-w_j|^2+2|(w_i+w_j)\cdot d|\le |d|^2 .                 \tag{1}
+\]
+For each sign this is a \(4\)-by-\(4\) positive-semidefinite constraint, with lower block \(I_3\), off-diagonal \(w_i-w_j\), and upper entry \(|d|^2\pm2(w_i+w_j)\cdot d\). Hard physical jets can be fixed by \(w_i=RN_i\). A common upper bound \(|w_i|\le W\) is a second-order cone constraint.
+
+These inequalities have precisely the required world extension. Define upper quadratics \(U_i(y)=w_i\cdot(y-p_i)+|y-p_i|^2/2\) and lower quadratics \(L_i(y)=w_i\cdot(y-p_i)-|y-p_i|^2/2\). Completing the square gives \(L_j\le U_i\) on all of space for all ordered pairs exactly when (1) holds. The greatest convex minorant of \(\inf_i U_i+|y|^2/2\), minus \(|y|^2/2\), is a \(C^{1,1}\) extension with \(\operatorname{Lip}\nabla F\le1\). Indeed the function before minorization has upper second difference \(2|v|^2\), and translating a nearly minimizing convex combination by \(\pm v\) preserves this bound for the minorant. The functions \(L_i+|y|^2/2\) are affine and lie below that minorant. Thus \(L_i\le F\le U_i\), giving the exact zero values and gradients \(w_i\). This proof also applies to compact supplementary data. For continuous time data in a bounded region the convex envelopes vary continuously on compact sets: minimizing convex combinations with barycenter in a compact set have uniformly bounded second moment by the common coercive quadratic lower bound. A Hausdorff perturbation of the jets changes their upper obstacles there by at most a constant times the perturbation times \(1+|y|\), which integrates uniformly over the combinations. The common derivative bound then gives local \(C^1\) continuity.
+
+Fix known prism directors \(v_i\), \(|v_i|\le1\), with \(v=\sum_i w_i^{\rm bar}v_i\) for the barycentric coordinates \(w_i^{\rm bar}\). Use the columns \(x+zv\) in the embedding test above, and maximize a single \(L\) under all the constraints
+\[
+             w_i\cdot v_j\ge L \qquad (i,j\text{ in the same triangle}).
+\]
+For all \(|z|\le b\), the difference between \(\nabla F(x+zv)\) and the barycentric average of the \(w_i\) is at most \(\eta=h/\sqrt3+b\). Indeed (1) includes \(|w_i-w_j|\le|p_i-p_j|\), and one can apply the barycentric variance estimate directly to the difference with \(\nabla F(x)\). Consequently \(\partial_zF\ge L-\eta\). If
+\[
+                    r_*=L-\eta>0,\qquad b r_*>h^2/6,
+\]
+the same prism constructs a closed zero component of reach at least \(r_*\). The branch orientation, vertex interpolation, relative hard-patch result, and parameter smoothing are as above. A vertex of the new surface has true outward unit normal \(w_i/|w_i|\) for the chosen orientation. No unit-sphere constraint enters the optimization.
+
+The relative metric price can be computed with the chosen directors. In a physical face let \(D_v=\|dv\|\), \(\tau=\max_i|P_Tw_i|\), and \(\zeta=\max_i|P_Tv_i|\). One may bound \(\tau\le h/\rho\) directly by the quadratic jet obstacles or impose a sharper projected cone bound. In the above estimate for \(e_{\rm mesh}\) replace \(a,q,s/\rho\), respectively, by
+\[
+         bD_v,\qquad \frac{\tau+\eta+(W+\eta)bD_v}{r_*},\qquad \zeta .
+\]
+The metric and tube bounds therefore admit separate per-face refinements. Known polynomial paths of positions and directors give time-dependent inequalities still convex in the coefficients of polynomial unknown jets. Uniform positivity can be certified by Bernstein subdivision or exact univariate polynomial inequalities.
+
+The world positions and common static face forms can also move in one convex step. For \(i\ne j\) set \(t_\sigma=d+\sigma(w_i+w_j)\). The two exact inequalities in (1) are equivalent to
+\[
+              |t_\sigma|^2\ge 2(|w_i|^2+|w_j|^2),\qquad \sigma=\pm1.
+\]
+Fix \(a_\sigma\) at its reference value \(t_\sigma\), then impose the convex constraint
+\[
+      2a_\sigma\cdot t_\sigma-|a_\sigma|^2
+            \ \ge\ 2(|w_i|^2+|w_j|^2).
+\]
+It loses exactly \(|t_\sigma-a_\sigma|^2\) on that side, and is exact to first order there. An alternative second-order cone uses the fixed unit reference direction \(u_\sigma=a_\sigma/|a_\sigma|\) whenever \(a_\sigma\ne0\):
+\[
+             u_\sigma\cdot t_\sigma\ \ge\ \sqrt{2}\,|(w_i,w_j)|.
+\]
+This condition remains exact for changes of the magnitude of \(t_\sigma\) along its reference ray. Omit the tautological self-pairs. For the material derivative matrix \(D\) of each affine triangle, the upper Gram inequality \(D^\top D\preceq G_+\) is a Schur constraint. The lower one is implied by \(D_0^\top D+D^\top D_0-D_0^\top D_0\succeq G_-\), at the known reference matrix \(D_0\). Its exact buffer is \((D-D_0)^\top(D-D_0)\). At a fixed trial metric tolerance the choices \(G_\pm=(1\pm e)g\) are affine in the unknown common static form \(g\). The prism, material atlas, and true marked and unmarked tests still apply to the resulting physical positions.
