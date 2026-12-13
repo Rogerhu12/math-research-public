@@ -384,3 +384,5 @@
 - 2026-12-13 17:00:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[软经速实改](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) .18055D、焦.09197D、1372 ppm，末.15921D、焦.09810D、41 ppm。续离腰三维换轴。 九阶中心验算变量同名已改，重算中。
 
 - 2026-12-13 17:01:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全角换轴实增](results/R940-exact-exchange-distance-on-the-whole-sphere-and-simultaneous-ascent-with-normalized-thickness.md) 三镜球取全材三维差最大值正好等于换轴最优标距；有限活动下与归一管及腰差真同增。续离轴最优形。
+
+- 2026-12-13 17:06:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 已证明 [固定厚球十阶](results/R940-a-tenth-order-real-amplitude-isometric-jet-on-one-smooth-closed-sphere-with-reach-above-0-70.md) 九阶三维区间真零，D<5.245、管>.70、C在3.82与3.83间，定靶误O(e¹¹)。续实际位置与十一阶。
