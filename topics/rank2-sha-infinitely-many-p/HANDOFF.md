@@ -36,10 +36,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3195：A single tame sum of integral values of one fixed cusp form on strictly descending CM isogenies suffices at conductor $p$ cubed
-
-单个固定权一尖形式在 $p-1$ 个严格下降 CM 同源上的驯和清旧常数后为整，读原一元次数，无需移动参考分母。[完整证明](results/R3195-a-single-tame-sum-of-integral-values-of-one-fixed-cusp-form-on-strictly-descending-cm-isogenies-suffices-at-conductor-p-cubed.md)。
-
 ### R3196：Each actual ordinary modular image descends after CM splitting to the ring class conductor of its single horizontal translation
 
 每个真实模像经 CM 分拆并作固定尖点修正后，下降到其单一水平平移的原环类导子层。[完整证明](results/R3196-each-actual-ordinary-modular-image-descends-after-cm-splitting-to-the-ring-class-conductor-of-its-single-horizontal-translation.md)。
+
+### R3197：Simultaneous differential independence of all Cartier iterates at all split primes, before and after either Euler deletion
+
+所有普通研究素、所有深度与抽取次数、无校正及两个标位的 Euler 校正同时微分代数独立。证明把多项式参数上的椭圆点放到独立乘积，仅在选定方向的常值挠除子取主部，覆盖抽取指数重合的情形。[完整证明](results/R3197-simultaneous-differential-independence-of-all-cartier-iterates-at-all-split-primes-before-and-after-either-euler-deletion.md)。
