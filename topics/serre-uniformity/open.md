@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-inert-bad-primes-and-binary-words-of-supersingular-paths**](results/R2119-inert-bad-primes-and-binary-words-of-supersingular-paths.md) 已证明。导子二顶点处，所有惰性且 3 或 5 模 8 的实际坏素 q 均满足 q≥2|A_a|+1，A_a 由严格类群的共同核给出。三、五两处均强制忠实性。
+
+需在不计算每个严格类群的情况下刻画共同核，并限制惰性坏素。 用 X₀(16) 的二单位相对指标把严格类群的检验转到 p 上的二次符号。
+
 [**R2119-two-local-ramification-tables-for-the-critical-ternary-rotation-field**](results/R2119-two-local-ramification-tables-for-the-critical-ternary-rotation-field.md) 已证明。临界且立方三旋转判别式多项式时，仅余两张分歧表。小指数时 r,s 均在 F 惰性且 两素数的指数和一，大指数时均为 7 模 12、在 F 分歧且等尺度。其余层积均为次幂量。
 
 两表同样满足局部 Frobenius 迹零检验，需利用额外的三扭字段或剩余判别式的素因子。 研究原单素三处分歧的导子门槛和两表中较小层的整高度。
