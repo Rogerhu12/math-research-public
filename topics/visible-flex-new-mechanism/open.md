@@ -37,6 +37,8 @@
 
 ## C exact jet extension
 
+[一整半球非线性精确解](results/R940-a-whole-nonlinear-isometric-half-sphere-and-the-single-waist-equation-with-sharp-linear-order.md)。真实闭北半球直到赤道，任小解析输入，收缩<.46，固定 g 真非环境二模。闭反射只差一列 Q 腰值，零输入导数除共振外精确 −1/10 阶。 续非零输入实解式(6)，及定幅收敛。
+
 [整正盘和直锥真接](results/R940-a-nonlinear-solution-from-the-flat-cone-through-the-parabolic-ramp-and-the-entire-ellipsoidal-pole.md)。沿核传角，非线性解贯穿直锥、全抛物坡直到椭球极。任偶模加权和≤.0014，收缩<.48，口部混项与角项比增一阶。 续式(12)负带传回及两列谱与角配准。
 
 [整椭球端全频真非线性解](results/R940-an-exact-nonlinear-boundary-map-on-the-entire-ellipsoidal-cap-with-all-even-frequencies.md)。共振转面正端输入加权≤.030，收缩<.51，极点二模真非圆，率<3.06。近参考接合只余一列非零偶模，均值由闭架自动相同。 续负带和锥段非线性传递，逼解整列。

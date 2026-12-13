@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [一整半球非线性精确解](results/R940-a-whole-nonlinear-isometric-half-sphere-and-the-single-waist-equation-with-sharp-linear-order.md)。真实闭北半球直到赤道，任小解析输入，收缩<.46，固定 g 真非环境二模。闭反射只差一列 Q 腰值，零输入导数除共振外精确 −1/10 阶。
 - [整正盘和直锥真接](results/R940-a-nonlinear-solution-from-the-flat-cone-through-the-parabolic-ramp-and-the-entire-ellipsoidal-pole.md)。沿核传角，非线性解贯穿直锥、全抛物坡直到椭球极。任偶模加权和≤.0014，收缩<.48，口部混项与角项比增一阶。
 - [第二经圈的1.854真共材料面积与.81长刚性出口](results/R940-a-moving-rectangular-panel-of-area-1854-and-a-rigid-cylindrical-outlet-on-the-second-meridian.md)。全钟对原完整螺纬、.805宽舌、三极和返带均过.87两号，留出完整圆柱二喷。
 - [整椭球端全频真非线性解](results/R940-an-exact-nonlinear-boundary-map-on-the-entire-ellipsoidal-cap-with-all-even-frequencies.md)。共振转面正端输入加权≤.030，收缩<.51，极点二模真非圆，率<3.06。近参考接合只余一列非零偶模，均值由闭架自动相同。
