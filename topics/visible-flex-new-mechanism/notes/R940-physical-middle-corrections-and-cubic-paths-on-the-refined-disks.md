@@ -334,3 +334,18 @@ The largest vertex strain sample is 106.126 ppm at vertex 22. Link 23 at 7/12 at
 ## Releasing both interior controls near the last cut of the 9 to 11 bridge
 
 **Numerical evidence.** Use [the two-control test](https://github.com/Rogerhu12/math-research-public/blob/b9b9054b6f4788ebef2ac02bbf5df6627166ffab/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/b9b9054b6f4788ebef2ac02bbf5df6627166ffab/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49096545434, archive 16674680026 SHA-256 089d1592b7e5cc5247d1dc0f4005927d3cf75284ce2d4a39d803f99488975271, paired-3.npz SHA-256 c09f6c0e180c6f90d8e4c52c83007dcb114df5eabae89608ac70c307bbe20555. The input designations and their SHA-256 values are in the pinned configuration and workflow. At piece 1 solve for the sum and difference of the independent interior positions. Keep the endpoints unchanged. Impose the active curvature rows along with the metric rows, compare accepted steps at 48 time subdivisions, then evaluate at 144. The input tests at 48 give peak 78.0363 ppm and focal factor 1.002312. At the final sample count the corresponding numbers are 78.0664 ppm at 124/144 and 1.0011414 at 77/144. The latter is at meridian .038, angle .13962634. This interior failure remains even though the largest strain sample is below 79 ppm. No uniform conclusion is inferred from sampling.
+
+## Spatial integration of the short rotations and three additional pole data
+
+**Numerical evidence.** Use [the gradient seed and local solves](https://github.com/Rogerhu12/math-research-public/blob/6193d9b7889a701054c0c8ea4a75a3af3b35e17d/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/6193d9b7889a701054c0c8ea4a75a3af3b35e17d/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49087153651, archive 16674215930 SHA-256 64f052a56f0870017b31e0f2fc943a7d53158e4861814527d524185db544fc4b, within-five-2.npz SHA-256 591c500c4d3c61ef947d164e36a6585cc6ad066fb1ba1048ad75e7e52446121a. The input designations and their SHA-256 values are in the pinned configuration and workflow. At the six requested poses use least squares to integrate the short rotations between the two bracketing differential fields. Accept the full rotation seed at all except 27 where the mixture with the midpoint correction wins. Include the three polar freedoms in the subsequent local physical corrections. Unlike an exact pointwise rotation hypothesis the final differentials are allowed to leave the rotation arcs. After three stages the independent grid gives the following results.
+
+| index | peak ppm | maximum normalized curvature |
+|---|---|---|
+| 18 | 12969.7661 | 1.08757089 |
+| 54 | 1057.0270 | 0.99552627 |
+| 9 | 1199.8383 | 0.99915723 |
+| 27 | 674.4856 | 1.06028032 |
+| 45 | 790.7598 | 0.99814934 |
+| 63 | 815.3717 | 0.99612500 |
+
+The first midpoint (18) is still much worse than the rest. The index here is the script's finer parameter, so 18 does not denote the stationary middle of the 17-position table. Polar freedom and rotation integration do not recover the missing positions at the accuracy of the five-position fit.
