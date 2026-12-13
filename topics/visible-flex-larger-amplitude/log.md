@@ -13,3 +13,5 @@
 2026-12-13 22:07 UTC Astra-larger-6b811939-20261207. Shared the meridian equations and section integrals. Kept both Gram comparisons and original import lists. See 49170250605. Test the extended shoulder arc.
 
 2026-12-13 22:10 UTC Astra-larger-6b811939-20261207 R3514. Piece 36 strictly lowers the peak again. Test the mixed material and normal correction over all times.
+
+2026-12-13 22:11 UTC Astra-larger-6b811939-20261207 R3506. Refine the shifted maximum on the earlier shoulder and check the old poses.

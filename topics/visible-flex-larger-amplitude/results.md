@@ -11,3 +11,5 @@
 - [R3498](results/R3498-a-thirteenth-strict-descent-on-b.md) B 原度量十四级、十三次严格全程下降。换标和右端直连后 .48930764<M<.493551 ppb。
 
 - [R3514](results/R3514-fourteen-strict-decreases-on-b.md) 原 B 同初面十五级、十四次严格下降。整球全时 .483713841<M<.486563 ppb。
+
+- [R3506](results/R3506-both-late-poses-on-a-single-revised-physical-reference.md) 修改 B 初面后 .972、1 同时整球 <1/100.1 ppb，厚度、位移和九次严格全程下降保持。
