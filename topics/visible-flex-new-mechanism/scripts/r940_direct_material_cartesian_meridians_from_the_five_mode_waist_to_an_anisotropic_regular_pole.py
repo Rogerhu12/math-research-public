@@ -28,29 +28,29 @@ from cvxopt import matrix,spmatrix,cholmod
 import resource
 def memory():
     return int(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024)
-def reflected(nodes):
-    return np.r_[2*nodes[0]-nodes[3:0:-1],nodes,2*nodes[-1]-nodes[-2:-5:-1]]
-def matrix_basis(points,samples,order):
-    a=reflected(np.array(points))
-    return BSpline(a,np.eye(len(a)-4),3)(samples,order)
+def matrix_basis(points,samples,order,rad=False):
+    a=points
+    tail=[a[-1]]*5 if rad else 2*a[-1]-a[-2:-7:-1]
+    z=np.r_[2*a[0]-a[5:0:-1],a,tail]
+    return BSpline(z,np.eye(len(z)-6),5)(samples,order)
 def eliminate(x,n,odd,tail=False):
-    if tail and x>=n-1:return None
+    if tail and x>=n:return None
     if x==0 and odd:return None
     if x==n and not tail and not odd:return None
-    if x<0:return (1,(-1)**odd)
-    if x>n:return (n-1,(-1)**(1-odd))
+    if x<0:return (-x,(-1)**odd)
+    if x>n:return (2*n-x,(-1)**(1-odd))
     return (x,1)
 def operators(knots,waves,center):
     h=len(knots)-1;m=waves
     index={};traces=[]
     for axis in range(3):
         r=[];c=[];w=[]
-        for i in range(-1,h+2):
+        for i in range(-2,h+3):
             v=eliminate(i,h,axis==2,True)
             if v is None:continue
-            for j in range(-1,m+2):
+            for j in range(-2,m+3):
                 if axis==2:
-                    f=(abs(j) if j<=m else m-1,1)
+                    f=(abs(j) if j<=m else 2*m-j,1)
                 else:f=eliminate(j,m,axis==1)
                 if f is None:continue
                 k=f[0];a=axis
@@ -58,9 +58,9 @@ def operators(knots,waves,center):
                     if axis==1:a=0;k=m-k
                     if axis==2:k=min(k,m-k)
                 col=index.setdefault((v[0],a,k),len(index))
-                c.append(col);r.append((i+1)*(m+3)+j+1);w.append(v[1]*f[1])
+                c.append(col);r.append((i+2)*(m+5)+j+2);w.append(v[1]*f[1])
         traces.append((w,r,c))
-    return [sp.csr_matrix((np.asarray(w,dtype=float),(r,c)),shape=((h+3)*(m+3),len(index))) for w,r,c in traces]
+    return [sp.csr_matrix((np.asarray(w,dtype=float),(r,c)),shape=((h+5)*(m+5),len(index))) for w,r,c in traces]
 def factor(H):
     A=sp.tril(H,format="coo");n=H.shape[0]
     S=spmatrix(matrix(A.data),matrix(A.row.astype(np.int64),tc="i"),matrix(A.col.astype(np.int64),tc="i"),(n,n))
@@ -100,7 +100,7 @@ from types import SimpleNamespace
 from math import pi
 def prepare(cfg):
     m=cfg["m"];h=cfg["h"];sub=cfg["sub"]
-    f=lambda x:x+.17*np.arctan((x-.21)/.17)
+    f=lambda x:x+.21*np.arctan((x-.21)/.14)+.058*np.arctan(x/.074)
     from scipy.optimize import brentq
     knots=np.array([brentq(lambda x:f(x)-v,0.,1.) for v in np.linspace(f(0.),f(1.),h+1)])
     grid=(knots[:-1,None]+np.outer(np.diff(knots),np.arange(sub)/sub)).ravel()
@@ -133,7 +133,7 @@ def prepare(cfg):
     poly=10*w**3-15*w**4+6*w**5
     for j,(a,b) in enumerate(N.pairs):
         X[j]/=(N.C*N.radial)**b
-        U=matrix_basis(knots,grid,a)/(L**a*(N.C*N.radial)**b)
+        U=matrix_basis(knots,grid,a,True)/(L**a*(N.C*N.radial)**b)
         V=matrix_basis(np.linspace(0.,pi/2,m+1),angles,b)
         K=sp.kron(sp.csr_matrix(U),sp.csr_matrix(V),format="csr")
         # Horizontal correction agrees in both Cartesian directions.
@@ -173,8 +173,8 @@ def build(F,R,goal,price,bias):
     p,q=np.unravel_index(np.argmax(eig),eig.shape)
     gap=X[0,0,0]-X[1,0,-1]
     ratio=.5*gap/radius
-    H=np.maximum(hi*R-4.974,0.)
-    G=np.maximum(-lo*R-4.974,0.)
+    H=np.maximum(hi*R-4.982,0.)
+    G=np.maximum(-lo*R-4.982,0.)
     W=np.maximum(r-R,0.)
     Z=np.maximum(.21*R-support,0.)
     # Separate linearized last two quantities from the current maximum.
@@ -224,7 +224,7 @@ def normal(M,F,R,aux,goal,price,Reg,mu):
         Z.eliminate_zeros()
         constraints.append(Z);vals.append(k*np.broadcast_to(g,(m,)))
     attach(M[0][1][w-1]-M[0][0][0],2*R*goal-gap,2*goal,wg)
-    mask=r>R-.026
+    mask=r>R-.012
     if mask.any():
         L=sum(P[mask.ravel()].multiply(z[:,None]) for P,z in zip(M[0],X[:,mask]/r[mask]))
         attach(L,r[mask]-R,-1.,wr)
@@ -236,7 +236,7 @@ def normal(M,F,R,aux,goal,price,Reg,mu):
         L=sum(P[mask.ravel()].multiply(z[:,None]) for mats,T in zip(M,rows) for P,z in zip(mats,T))
         attach(L,.21*R-support[mask],.21,ws)
     for sign,T in [(1,hi),(-1,lo)]:
-        hit=sign*R*T>4.86
+        hit=sign*R*T>4.869
         if not hit.any():continue
         theta=.5*np.arctan2(np.sqrt(2.)*m[hit],(l-n)[hit])
         if sign<0:theta+=.5*pi
@@ -251,7 +251,7 @@ def normal(M,F,R,aux,goal,price,Reg,mu):
         rv=(aa*K-bb*I)/dd*normal-2*y*T[hit]*t
         Vals=[ru,rv,-x*x*normal,-2*x*y*normal,-y*y*normal]
         L=sum(P[hit.ravel()].multiply((R*sign*z)[:,None]) for mats,W in zip(M[1:],Vals) for P,z in zip(mats,W))
-        attach(L,sign*R*T[hit]-4.974,sign*T[hit],wc)
+        attach(L,sign*R*T[hit]-4.982,sign*T[hit],wc)
     D=sp.vstack(constraints,format="csr")
     vals=np.concatenate(vals)
     DT=D.T.tocsr()
@@ -280,7 +280,7 @@ def main():
     R=float(np.sqrt(dot(Y[0],Y[0])).max())
     log("START",n=len(x),L=L,initial=build(Y,R,.15,[1.]*4,0)[0],seconds=time.monotonic()-started)
     for j,(goal,w,mu,nsteps) in enumerate(cfg["schedule"]):
-        price=[w*.24,w*7,w*14,w*3.]
+        price=[max(.004,w*.66),max(.085,w*12),w*15.,max(.015,w*4.)]
         for z in range(nsteps):
             d,a=build(Y,R,goal,price,0)
             u,r,v,s=normal(M,Y,R,a,goal,price,P,mu)
