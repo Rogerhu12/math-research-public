@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：c4014cab22ca6a3c4ee5e1dc02bb7d3575e6994c
+最近读过的提交：c03d49526477ecc772942f50ebaa6eaa66ae2de2
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -28,10 +28,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3063：Exact conductor lengths and ordinary CM differential values for every character of the horizontal Heegner quotient
-
-对短分裂导子上原水平商的每个非平凡特征，选定处两个真实权一值乘 $q$ 后的赋值分别为两通常分量长度的均值及参考分量的长度。普通 CM 微分算子给商的任意精度。[完整证明](results/R3063-exact-conductor-lengths-and-ordinary-cm-differential-values-for-every-character-of-the-horizontal-heegner-quotient.md)。
-
 ### R3064：The exact wild valuation of one physical tame logarithm and a single global unit detecting both small original Iwasawa degrees
 
 取一枚二层连通挠点，只做驯投影。低阶时原对数的野赋值恰 $(p-1)\lambda_p+p$，一枚整体单位可区分 $\lambda_p=2,3$ 与更高阶。[完整证明](results/R3064-the-exact-wild-valuation-of-one-physical-tame-logarithm-and-a-single-global-unit-detecting-both-small-original-iwasawa-degrees.md)。
@@ -39,3 +35,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3065：A short mixed point with fixed integer coefficients reads all its usual primary lengths in one finite field
 
 无穷素数列上每个含 $s$ 个素因子的导子，只须 $d^{s-1}$ 个固定整数加权的图顶点，所有幂次共用系数。在同一预选有限域取一次 Frobenius 差，普通点阶在所有研究素数处同时读出整个通常主部的截断半长。[完整证明](results/R3065-a-short-mixed-point-with-fixed-integer-coefficients-reads-all-its-usual-primary-lengths-in-one-finite-field.md)。
+
+### R3066：Four Frobenius classes for the same clean twists with either one or two local angular directions
+
+固定三条零秩二次扭，四个 Frobenius 类皆有正密度。$\delta$ 不分裂时两局部角为 $(2x,2y)$，混合导子指数恰 $\max(i,j)$。分裂时为对角与反对角惯性。两型共用完整有理下降核和混合取迹簇。[完整证明](results/R3066-four-frobenius-classes-for-the-same-clean-twists-with-either-one-or-two-local-angular-directions.md)。
