@@ -65,3 +65,5 @@
 - [R3106](results/R3106-normal-freedom-in-the-material-labels.md) R3086 的三维标记场可去掉大法分量，只需紧控切向位移、应变与面内转动。
 
 - [R3119](results/R3119-middle-of-the-original-five-position-input.md) 原 R3018 五姿初面的 31/48 也过整球 .01 ppb，连同 R3034、R3070 有三个相邻指定姿达标。 终端短暂中断期间公开计算继续，现已重连。
+
+- [R3110](results/R3110-three-accurate-neighborhoods-of-the-four-clock-sphere.md) R3002 初面全时达标厚度保留三个拟合姿，各自沿原有理运动的真实时间增量有 <.0095 ppb 的闭邻域。
