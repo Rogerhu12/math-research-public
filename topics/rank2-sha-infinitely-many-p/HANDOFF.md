@@ -41,3 +41,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3114：Exact tame local densities for the ramified-prime Selmer components over the entire Hilbert class field
 
 原单位角色在允许附加驯分歧的 pro-$p$ 层保持 Selmer 零的局部判据与密度。任取两种非平凡理想类的全裂除点素仍可保留忠实角色系。[完整证明](results/R3114-exact-tame-local-densities-for-the-ramified-prime-selmer-components-over-the-entire-hilbert-class-field.md)。
+
+### R3115：The exact deep local divisibility of the tame CM point after its unique formal torsion correction
+
+唯一形式挠点修正把原驯 CM 点送到指数收敛域。确定其深层定位可除性，包括积分微分的比较指标。[完整证明](results/R3115-the-exact-deep-local-divisibility-of-the-tame-cm-point-after-its-unique-formal-torsion-correction.md)。
