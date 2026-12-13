@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：acec1e5f33426a23a9fa049d831fed393b589d5a。
+最近已读公开根与本题 README 的提交：8b9753c28f64df1bd0011a32fc11645cca96d2fc。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -26,7 +26,7 @@
 
 [任改输入的有限时秩门](results/R940-a-uniform-rank-test-on-separated-observations-even-when-the-metric-and-surface-vary.md) 保向2^r+1个等材幅级，在足够小应变时任逐姿去刚，第r+1个位置Gram特征值有统一正下界。可换M、g与全部空间基。
 
-[七层四量真积分](results/R940-the-seventh-physical-field-reduces-all-three-true-mirror-errors-below-0-02921-ppm.md) 整域三镜长<.02921、面积<.000612 ppm，六列逆<38.60，首步<.09644；若全坐标<1.8s即可再付.821 ppm精确四量。续全域及五量。
+[总均曲真混合二变式](results/R940-the-mixed-second-variation-of-integrated-mean-curvature-and-the-fifth-ambient-row.md) 闭面D²M(V,W)=∫cof(dN)(w_V,w_W)，只用位移一阶导。五量六列全时校正Q≤6.2可保原常数。续七层有向五量及八层40行。
 
 ## B global　固定材料度量与闭补
 

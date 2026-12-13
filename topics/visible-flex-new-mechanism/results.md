@@ -398,3 +398,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 已证明 [D 两端切平面改进短弦上界](results/R940-an-endpoint-normal-improvement-of-the-short-chord-bound-rules-out-the-first-fixed-shoulder-filling.md) 首版整肩过全部普通弦窗，.68相弦>2.355、终相内距<2.34，仍排.006，续改外肩。
 
 - R940 已证明 [七层四量真积分](results/R940-the-seventh-physical-field-reduces-all-three-true-mirror-errors-below-0-02921-ppm.md) 整域三镜长<.02921、面积<.000612 ppm，六列逆<38.60，首步<.09644；若全坐标<1.8s即可再付.821 ppm精确四量。续全域及五量。
+
+- R940 已证明 [总均曲真混合二变式](results/R940-the-mixed-second-variation-of-integrated-mean-curvature-and-the-fifth-ambient-row.md) 闭面D²M(V,W)=∫cof(dN)(w_V,w_W)，只用位移一阶导。五量六列全时校正Q≤6.2可保原常数。续七层有向五量及八层40行。

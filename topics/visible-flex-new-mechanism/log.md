@@ -390,3 +390,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-13 03:28:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 修正[六层积分](results/R940-integrated-mirror-lengths-force-over-fourteen-ppm-after-the-area-solve.md)表内十四号逆界为35.173，原移录时将无方括号的数首位3漏读；统一上界38.60与所有几何结论不变。
 
 - 2026-12-13 03:30:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 [七层四量真积分](results/R940-the-seventh-physical-field-reduces-all-three-true-mirror-errors-below-0-02921-ppm.md) 整域三镜长<.02921、面积<.000612 ppm，六列逆<38.60，首步<.09644；若全坐标<1.8s即可再付.821 ppm精确四量。续全域及五量。 改 .github/workflows/arclength-oval-direct-physical-positions.yml 换入第七层档案核四量。
+
+- 2026-12-13 03:33:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 [总均曲真混合二变式](results/R940-the-mixed-second-variation-of-integrated-mean-curvature-and-the-fifth-ambient-row.md) 闭面D²M(V,W)=∫cof(dN)(w_V,w_W)，只用位移一阶导。五量六列全时校正Q≤6.2可保原常数。续七层有向五量及八层40行。 改 .github/workflows/arclength-oval-direct-physical-positions.yml 同源积分实际二阶导、均曲和六列高斯响应。
