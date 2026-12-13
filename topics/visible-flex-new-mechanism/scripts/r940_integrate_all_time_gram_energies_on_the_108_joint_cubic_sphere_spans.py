@@ -289,3 +289,135 @@ def run(options,root,out):
       physical_input='JT54 full 108-span 457 ppm spatial tensor; 54 forward spans and exact complement symmetry')
     (out/'complete-jt54-area-window.json').write_text(json.dumps(report,indent=2))
     print('COMPLETE JT54 AREA FROM THE TRUE GRAM CONTROLS',json.dumps(report),flush=True)
+
+
+def run_short_movie(options, root, out):
+    """Integrate the actual 32 forward short cubics, followed by their physical exchange."""
+    import hashlib
+    import subprocess
+    import time
+    import types
+    import zipfile
+    import numpy as np
+
+    root=root.resolve()
+    out=out.resolve()
+    revision='2ae295ce22ee74aa7e5a85495323b78b65333fd9'
+    prefix=revision+':topics/visible-flex-new-mechanism/'
+    def frozen(path):
+        return subprocess.check_output(['git','show',prefix+path]).decode()
+
+    cfg=json.loads(frozen('computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json'))['rigorous']
+    source=frozen('scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py')
+    assert cfg['limit']==.000161 and cfg['order']==17 and cfg['quadrant']==240
+    assert cfg['sources'][1]['sha']=='614038f44aca8fe6b670021bbe94e1c11a74f5561c396517e326ef49c28d8d1e'
+    repo='repos/Rogerhu12/math-research-public/actions/artifacts/'
+    def restore(number,digest,files):
+        archive=root/f'{number}.zip'
+        for delay in (0,60,180,420,900):
+            if delay:
+                time.sleep(delay)
+            with archive.open('wb') as f:
+                command=subprocess.run(['gh','api',repo+str(number)+'/zip'],stdout=f)
+            if command.returncode==0:
+                break
+        command.check_returncode()
+        assert hashlib.sha256(archive.read_bytes()).hexdigest()==digest
+        with zipfile.ZipFile(archive) as data:
+            for file in files:
+                matches=[name for name in data.namelist() if Path(name).name==Path(file).name]
+                assert len(matches)==1
+                dest=root/file
+                dest.parent.mkdir(parents=True,exist_ok=True)
+                dest.write_bytes(data.read(matches[0]))
+    restore(16611555276,'5d7100df2503b853b3180d8feacbe20504fc678f218cc7e4b1054c09da853fb6',[f'port-{i}.npz' for i in range(8)])
+    restore(16619333440,'3333b3aa54d91bd271804064e4bac09fb368306274a1f5eb7440bd337c95a633',[f'quarters-{i}.npz' for i in range(8)])
+    restore(16622131412,'a8d11ffbabd1fce24ea5c53b3ce4e3d02ffb09e4345b115c36d2f8d4c8ef148c',[f'short-{i}.npz' for i in range(1,8)])
+    restore(16641631773,'b134f35e590c1a7a48f923e58e13cacd2b222013c042a60613173f181d2f2508',['reports/ports-repaired.npz'])
+    repair=root/'reports/ports-repaired.npz'
+    assert hashlib.sha256(repair.read_bytes()).hexdigest()=='ff044b86e967f652aea54e2f1e19594ab9dd5d8effc1dd811831e72f310c4a5c'
+    def replace(old,new):
+        nonlocal source
+        assert source.count(old)==1,old
+        source=source.replace(old,new)
+    # All seven remaining blocks keep their own unchanged short arrays. Only the
+    # first block had a focal repair. Each row is checked by its own member hash.
+    replace('from cvxopt import matrix,spmatrix,cholmod','# Floating-point optimizers are never called by this fixed-control replay.')
+    replace('                    assert l==0\n                    data=read("reports/ports-repaired.npz",cfg["shortfiles"][l])',
+            '                    data=read("reports/ports-repaired.npz" if l==0 else "short-%d.npz"%l,cfg["shortfiles"][l])')
+    replace('    for j in range(section,cfg["quadrant"],4):\n        def fields',
+            '    sums=[[[zero]*7 for _ in range(4)] for p in active]\n    spread_total=zero\n    degree=2*cfg["order"]+2\n    for j in range(section,cfg["quadrant"],4):\n        def fields')
+    replace('        if 0 in posed:\n            for k,(X,w) in enumerate(posed[0]):radius(X,k,stats)',
+            '        kernels=[]\n        for k,(_,W) in enumerate(posed[18]):\n            weights,leaves,spread=make_weights(W,degree,one-d[k],one-d[k+1],k+2==len(d))\n            kernels.append(weights)\n            spread_total+=(d[k+1]-d[k])*spread\n            stats["weight_boxes"]+=leaves')
+    replace('                    why=capsule(F,W,H,one-d[k],one-d[k+1],k+2==len(d),stats)\n                    if why:\n                        fails.append([j,p,k,w]+why)\n                        if len(fails)<=2:log("FIRST_FAILURE",example=fails[-1])',
+            '                    for n,v in enumerate(integrate(kernels[k],H,degree)):\n                        sums[key][w][n]+=(d[k+1]-d[k])*v')
+    replace('    jobs_out.put((section,stats,fails))','    (where/f"section-{section}.json").write_text(json.dumps(dict(angles=stats["angles"],spread=str(spread_total.upper()),energy=[[[str(z) for z in row] for row in block] for block in sums])))\n    jobs_out.put((section,stats,fails))')
+    jt=types.ModuleType('frozen_short_positions')
+    exec(compile(source,'frozen_short_positions.py','exec'),jt.__dict__)
+    jt.kernel=lambda:None
+    jt.make_weights=build_weights
+    jt.integrate=apply_weights
+    e=A('.000161')
+    anchor={i:A(value) for i,value in [
+        (0,'[23.060870316 +/- 3.19e-10]'),(2,'[23.060903714 +/- 5.90e-10]'),
+        (4,'[23.060893023 +/- 2.00e-10]'),(6,'[23.060863109 +/- 5.01e-10]'),
+        (9,'[23.060853840 +/- 4.30e-10]'),(11,'[23.060859769 +/- 2.03e-10]'),
+        (14,'[23.060848193 +/- 5.59e-10]'),(16,'[23.060858955 +/- 1.28e-10]'),
+        (18,'[23.060866797 +/- 3.07e-10]')]}
+    fixed_area=anchor[18]
+    def time_bound(row,depth=3):
+        if depth:
+            a,b=bisect_bernstein(row)
+            return time_bound(a,depth-1).union(time_bound(b,depth-1))
+        box=row[0]
+        for entry in row[1:]:
+            box=box.union(entry)
+        return box
+    origin=Path.cwd()
+    previous_argv=sys.argv
+    all_bounds={}
+    try:
+        os.chdir(root)
+        for first,last in options['short_movie_area']['parts']:
+            dest=out/f'actual-blocks-{first}-{last}'
+            dest.mkdir(exist_ok=True)
+            (dest/'ports-repaired.npz').write_bytes(repair.read_bytes())
+            jt.where=dest
+            cfg.update(first=first,last=last)
+            control=root/'short-area-controls.json'
+            control.write_text(json.dumps(dict(rigorous=cfg)))
+            sys.argv=['frozen_short_positions.py',str(control),str(dest)]
+            jt.main()
+            scale=jt.exact(np.load(cfg['sources'][0]['input'],allow_pickle=False)['x'][0]).exp()
+            factor=4*scale**2*jt.cfg['L']*jt.cfg['C']*jt.cfg['h']
+            records=[json.loads((dest/f'section-{i}.json').read_text()) for i in range(4)]
+            assert sum(z['angles'] for z in records)==cfg['quadrant']
+            spread=(factor*sum(A(z['spread']) for z in records)).upper()
+            budget=(e*spread+fixed_area.upper()*e**2/(2*(1-e))).upper()
+            for n,p in enumerate(range(first,last)):
+                assert p not in all_bounds
+                left,right=cfg['pairs'][p]
+                rows=[[factor*sum(A(z['energy'][n][w][m]) for z in records) for m in range(7)] for w in range(4)]
+                span_bounds=[]
+                for row in rows:
+                    raw=time_bound(row)
+                    from_left=anchor[left]+(raw-rows[0][0])+A(0,budget)
+                    from_right=anchor[right]+(raw-rows[-1][-1])+A(0,budget)
+                    span_bounds.append(from_left.intersection(from_right))
+                all_bounds[p]=[str(v) for v in span_bounds]
+                print('TRUE SHORT CUBICS',p,left,right,all_bounds[p],str(spread),flush=True)
+    finally:
+        os.chdir(origin)
+        sys.argv=previous_argv
+    report=dict(area_by_parent=all_bounds,physical_radius='.298648',comparison='.000161')
+    if sorted(all_bounds)==list(range(8)):
+        window=anchor[0]
+        for block in all_bounds.values():
+            for result in block:
+                window=window.union(A(result))
+        multiplier=anchor[0]/window
+        report.update(raw_area=str(window),raw_change=str(window-anchor[0]),
+            exact_area_minimum_tube=str((A('.298648')*multiplier.sqrt()).lower()),
+            exact_area_spectrum=str((1-e)*multiplier.lower())+' through '+str((1+e)*multiplier.upper()))
+    (out/'actual-short-cubic-area.json').write_text(json.dumps(report,indent=2))
+    print('ALL SUPPLIED TRUE SHORT CUBICS',json.dumps(report),flush=True)
