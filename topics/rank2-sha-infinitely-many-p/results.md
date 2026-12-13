@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3079（The genuine ordinary derivative is the fixed old CM period of the difference of the two irregular CM Hida tangents）**。原普通一导是两条在同一权一 Artin 形式处相交的 CM Hida 族之切向差取旧 CM 周期，再乘显式非零因子。[完整证明](results/R3079-the-genuine-ordinary-derivative-is-the-fixed-old-cm-period-of-the-difference-of-the-two-irregular-cm-hida-tangents.md)。
+
 - **R3078（The zero layers form an initial interval in ramified prime-conductor toric towers, and the clean companion has no zero layer）**。研究素数分歧且底判别式为 $O(p)$ 的定号塔，真周期测度 $\mu=0$。精确阶 $p^n$ 的中心非零等价于 $\lambda_\Theta<\varphi(p^n)$，零层只能是初段。伴随扭曲在第一轴所有层中心均非零。[完整证明](results/R3078-the-zero-layers-form-an-initial-interval-in-ramified-prime-conductor-toric-towers-and-the-clean-companion-has-no-zero-layer.md)。
 
 - **R3077（The direct ordinary Heegner logarithm generates the half-Katz ideal on every sufficiently large split prime without an old ray）**。所有充分大分裂素数上，直接普通 Heegner 点在完整局部比值域点格中的坐标平方生成原 Katz 理想。实际 Frobenius 生成元令旧特征平凡，逐层标架指数为 $\bar\pi^{2i}$，不再要求旧射线完全分裂。[完整证明](results/R3077-the-direct-ordinary-heegner-logarithm-generates-the-half-katz-ideal-on-every-sufficiently-large-split-prime-without-an-old-ray.md)。
