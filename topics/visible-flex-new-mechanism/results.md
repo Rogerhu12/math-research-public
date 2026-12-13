@@ -343,3 +343,5 @@
 - R940 已证明 [平脊厚环面](results/R940-four-noncircular-crossings-on-the-boundary-of-a-thickened-flat-ribbon.md) 初径<2.645，管>.265，硬材>.83，像正，非圆四整环与负腰同g，前两对过。续全硬弦及四盘。
 
 - R940 已证明 [测地法转方差界](results/R940-weighted-normal-turning-along-a-geodesic-and-a-third-comparison-for-the-flat-spine-tube.md) .012等宽版第三对(σ=.21,v=−.17)迫误差>2400 ppm。改负侧宽，保留平脊正宽与硬标。
+
+- 三极柄[同一经圈与扫球宽舌](results/R940-the-closed-convex-meridian-clears-the-entire-sweeping-tongue-of-the-three-pole-handle.md)整时全材两号过，初态对原圈和宽舌内心径<6.54291652。
