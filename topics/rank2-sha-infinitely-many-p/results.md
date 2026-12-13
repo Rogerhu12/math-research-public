@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3269（One split and one inert Steinberg place always attain the full minimum and realize the original truncated Sha as an entire rank-zero group）**。每个大分裂 $p$、每一深度 $a$ 只需一分裂一惰性两个正号 Steinberg 处，就能令新形式整个通常 Selmer 群恰为原 $\Sha[p^a]$。两处单值化赋值都恰 $a$。当 $a>\mu_E$ 时实际非零中心值赋值恰为原 $p^a$-Selmer 长度，无须按旧余秩增加辅助素数。[完整证明](results/R3269-one-split-and-one-inert-steinberg-place-always-attain-the-full-minimum-and-realize-the-original-truncated-sha-as-an-entire-rank-zero-group.md)。
+
 - **R3268（Two independent strict rows and lossless ordinary specialization of every descending point at the same split auxiliary prime）**。一枚真分裂辅助素数可同时实现任给的两条独立严格评价，并无损特化每个下降点。[完整证明](results/R3268-two-independent-strict-rows-and-lossless-ordinary-specialization-of-every-descending-point-at-the-same-split-auxiliary-prime.md)。
 
 - **R3267（The exact anticyclotomic field of the original logarithm tensors and integral descent of points by one diagonal involution）**。确定原两套对数张量的精确反圆分域，并用一次对角对合整下降真点。[完整证明](results/R3267-the-exact-anticyclotomic-field-of-the-original-logarithm-tensors-and-integral-descent-of-points-by-one-diagonal-involution.md)。

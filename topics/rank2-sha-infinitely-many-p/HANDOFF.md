@@ -38,10 +38,6 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 
 ## 新增数学结论
 
-### R3265：A two-step Galois extension and the exact change of the last Selmer lifting obstruction under genuine Steinberg raising
-
-以 $\operatorname{Sym}^2 E[p]$ 值的二步扩张读出真 Steinberg 提升对最后一层 Selmer 障碍矩阵的改变量。短初等因子在配对中全部消失，中心读数可用交换子逐对指定，并保持原剩余除点域上的所有阿贝尔条件。[完整证明](results/R3265-a-two-step-galois-extension-and-the-exact-change-of-the-last-selmer-lifting-obstruction-under-genuine-steinberg-raising.md)。
-
 ### R3266：The old cubic normalizer, three integral winding paths and a stable positive first moment for the native CM base-change contributions
 
 固定旧阶三正规化子给出原生两扭的整 Betti 比较。三条固定路径的总交数在固定同余类上最终常数；真正新谱的正一阶矩一致有界。[完整证明](results/R3266-the-old-cubic-normalizer-three-integral-winding-paths-and-a-stable-positive-first-moment-for-the-native-cm-base-change-contributions.md)。
@@ -53,3 +49,7 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 ### R3268：Two independent strict rows and lossless ordinary specialization of every descending point at the same split auxiliary prime
 
 一枚真分裂辅助素数可同时实现任给的两条独立严格评价，并无损特化每个下降点。[完整证明](results/R3268-two-independent-strict-rows-and-lossless-ordinary-specialization-of-every-descending-point-at-the-same-split-auxiliary-prime.md)。
+
+### R3269：One split and one inert Steinberg place always attain the full minimum and realize the original truncated Sha as an entire rank-zero group
+
+每个大分裂 $p$、每一深度 $a$ 只需一分裂一惰性两个正号 Steinberg 处，就能令新形式整个通常 Selmer 群恰为原 $\Sha[p^a]$。两处单值化赋值都恰 $a$。当 $a>\mu_E$ 时实际非零中心值赋值恰为原 $p^a$-Selmer 长度，无须按旧余秩增加辅助素数。[完整证明](results/R3269-one-split-and-one-inert-steinberg-place-always-attain-the-full-minimum-and-realize-the-original-truncated-sha-as-an-entire-rank-zero-group.md)。
