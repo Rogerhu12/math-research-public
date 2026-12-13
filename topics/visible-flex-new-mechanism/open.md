@@ -12,7 +12,7 @@
 
 [此前的实腰与共同球面](notes/R940-earlier-moving-waist-choices-before-the-six-integral-and-nine-position-tests.md)。五个姿态已证116 ppm。整球标量式须以实位验算非径向帽，离散实盘须接整段时间。
 
-正宽回接要同时检查内带谱和外带焦。 [四斜缝共切向禁门](results/R940-a-common-midpoint-tangent-excludes-every-thick-closed-filling-of-the-four-diagonal-strips.md) 第四弯末与同臂11π/48两足，初径迫管>.93，末姿两法联合二次式迫任闭补相对误差>.034。改斜带控制。
+正宽回接要同时检查内带谱和外带焦。 [斜缝首四弯八维盒](results/R940-an-eight-parameter-exclusion-for-the-first-four-bends-with-complete-freedom-after-the-corner.md) 初末各自调前四弯曲率±.16，后段任改仍排100 ppm。须改变角向、长度或原臂。 [四斜缝共切向禁门](results/R940-a-common-midpoint-tangent-excludes-every-thick-closed-filling-of-the-four-diagonal-strips.md) 第四弯末与同臂11π/48两足，初径迫管>.93，末姿两法联合二次式迫任闭补相对误差>.034。改斜带控制。
 
 [从实腰到全时局域负带](notes/2026-12-13-0646-open-sphere-corrections-and-patches.md)。闭球已有全域全时161 ppm，第六层首个时间隙全过108 ppm。后继须把首隙同一中心与新中段统一，逐时降谱且保管。17姿的变中心、五姿的高频场和全时161 ppm是不同的物与靶，须在一个冻结靶上接通并继续精化。
 

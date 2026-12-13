@@ -132,3 +132,5 @@
 - 2026-12-13 06:51:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [D 翻侧必失](results/R940-a-short-material-loop-cannot-reverse-across-its-central-tangent-plane.md) 投影绕中心的材料圈若整圈相对中心切面翻侧，则 P≥4πRλ sin(λs/2R)。七帽双极任路径 ε>.027，普通两翻帽任路径分别>.014、>.038，重开无翻侧物。 [任转平面与变号面速](results/R940-planar-orbits-of-a-rotation-metric-on-a-whole-annulus-force-a-coaxial-immersion-or-a-cylinder.md) 单幅旋转度量若全轨道为平面圈，则只余共轴圆或直柱；另造真空间圈。
 
 - 2026-12-13 06:53:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 [四斜缝共切向禁门](results/R940-a-common-midpoint-tangent-excludes-every-thick-closed-filling-of-the-four-diagonal-strips.md) 第四弯末与同臂11π/48两足，初径迫管>.93，末姿两法联合二次式迫任闭补相对误差>.034。改斜带控制。
+
+- 2026-12-13 06:59:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 [斜缝首四弯八维盒](results/R940-an-eight-parameter-exclusion-for-the-first-four-bends-with-complete-freedom-after-the-corner.md) 初末各自调前四弯曲率±.16，后段任改仍排100 ppm。须改变角向、长度或原臂。
