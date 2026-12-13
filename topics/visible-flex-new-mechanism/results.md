@@ -366,3 +366,5 @@
 - R940 已证明 [缓弯长台](results/R940-a-longer-plateau-at-much-lower-curvature-with-a-new-inclination-law.md) α=.83、R=.272、k<2.242，4608格闭合。宽−.032至.0125、带边率<1.836则芯管≥.543、初芯径<2.155，硬材>.824。续实现带宽和全标测试。
 
 - [全钟三段旧纬](results/R940-the-complete-clock-of-the-second-convex-meridian-clears-27-fortieths-of-the-old-latitude-parameter.md)的301,772个原材/法号比较全部过.866。整经圈保持同一套六型时钟。
+
+- 已证明 [过半直径行程](results/R940-over-half-diameter-travel-with-all-equatorial-chords-and-a-fixed-width-negative-metric-almost-around-the-sphere.md) 总角2.02→.77，帽标跨缝，D₀<9.96管>1，材>.518D₀、像>.327D₀。.10赤带固定g过全弦，任短留窗外全负直纹独控有号率，守三积分。余双盖。

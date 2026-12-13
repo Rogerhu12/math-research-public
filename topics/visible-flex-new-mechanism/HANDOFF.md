@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：10d8e850279e34ffa799878e2e2478e9b64930c7。
+最近已读公开根与本题 README 的提交：ef3c594a5e79659194a87e860fb65f0c48b11146。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -48,4 +48,4 @@
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
-[四段完整实壁](results/R940-full-signed-longitudinal-curvature-control-on-unshrinking-ruled-walls-of-the-rounded-sphere.md) 固定宽.19、面积>4.82。仅动p六轴复位，固定负K直纹靶，任有限站独立实取纵率全窗及整段小C⁰变化。保管宏弦三积分，接四盘。
+[过半直径行程](results/R940-over-half-diameter-travel-with-all-equatorial-chords-and-a-fixed-width-negative-metric-almost-around-the-sphere.md) 总角2.02→.77，帽标跨缝，D₀<9.96管>1，材>.518D₀、像>.327D₀。.10赤带固定g过全弦，任短留窗外全负直纹独控有号率，守三积分。余双盖。

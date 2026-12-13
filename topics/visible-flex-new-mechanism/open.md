@@ -57,7 +57,7 @@
 
 [环面与翻侧旧记录](notes/2026-12-13-0741-torus-turnovers-and-early-roof-inputs.md)。双射击二阶物及七帽翻侧已在各自障碍内，双槽环余八盘，换单节圆顶须离开定截面。
 
-[曲腿和上盖的前项](notes/2026-12-13-0953-open-tapered-crossings-and-curved-legs.md)。[四动壁同靶负曲](results/R940-full-mixed-curvature-windows-on-both-complete-moving-walls-of-a-single-thick-closed-sphere.md) K=−.037，任有限站独立实取混合二型严格全窗，低弯渐近扫±84°。守全弦、管、双宏、三积分，余四盘。 [四段完整实壁](results/R940-full-signed-longitudinal-curvature-control-on-unshrinking-ruled-walls-of-the-rounded-sphere.md) 固定宽.19、面积>4.82。仅动p六轴复位，固定负K直纹靶，任有限站独立实取纵率全窗及整段小C⁰变化。保管宏弦三积分，接四盘。
+[曲腿和上盖的前项](notes/2026-12-13-0953-open-tapered-crossings-and-curved-legs.md)。[四动壁同靶负曲](results/R940-full-mixed-curvature-windows-on-both-complete-moving-walls-of-a-single-thick-closed-sphere.md) K=−.037，任有限站独立实取混合二型严格全窗，低弯渐近扫±84°。守全弦、管、双宏、三积分，余四盘。 [四段完整实壁](results/R940-full-signed-longitudinal-curvature-control-on-unshrinking-ruled-walls-of-the-rounded-sphere.md) 固定宽.19、面积>4.82。仅动p六轴复位，固定负K直纹靶，任有限站独立实取纵率全窗及整段小C⁰变化。保管宏弦三积分，接四盘。 [过半直径行程](results/R940-over-half-diameter-travel-with-all-equatorial-chords-and-a-fixed-width-negative-metric-almost-around-the-sphere.md) 总角2.02→.77，帽标跨缝，D₀<9.96管>1，材>.518D₀、像>.327D₀。.10赤带固定g过全弦，任短留窗外全负直纹独控有号率，守三积分。余双盖。
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
