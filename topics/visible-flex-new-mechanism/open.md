@@ -31,6 +31,8 @@
 
 ## C exact jet extension
 
+[完整二三奇偶射击](notes/R940-shooting-even-and-odd-waist-data-and-matching-a-tilted-pole-on-the-whole-sphere.md)。两镜 $C^2$ 倾极整球，$c_2=c_3=-.1$，同靶采样峰 $1.613, .268, .066, .096$ ppm，末级回升。极腰横漂约 .00040836，腰差仅 .01214D，恒像。 无一模自由极常数，末一模未配仍在 $10^{-10}$ 量级。
+
 [总绝对曲率八π的角齐环面必旋转](results/R940-a-tight-torus-with-a-material-circle-action-and-simple-parabolic-circles-must-be-a-surface-of-revolution.md)。任 $C^2$ 嵌入，$R\in C^3$，$K$ 仅有限变号零且至少一处简单，若 $\int|K|=8\pi$ 则角移为刚体旋转，斜周期为零。 正带支撑迫抛物圈圆，$\Phi_s=Rk,\Phi_\theta=R^2m$ 作势。负带以 $\Phi$ 作独立变量，非齐 $H^{-1}$ 能量从退化圈唯一。
 
 [三镜平腰两主子午的最小转角差](results/R940-a-minimum-turning-angle-gap-for-a-large-displacement-on-the-planar-waist.md)。单负腰后正帽，腰两轴半宽差 $\ge3r$ 迫最大转角差 $>.62336$ 弧度。若抛物纬第一象限 $m\le0$，负带还须 $\int(r^{-1}-r|K|)ds>.62336$。 由帽内混项的椭圆最大原理，把负带最大差与旧宽度上界叠加。
