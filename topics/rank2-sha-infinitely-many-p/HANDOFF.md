@@ -47,3 +47,7 @@ CM 域为 $\mathbf Q(\sqrt{-3})$、符号负且 $9\mid N$ 时，若 $4\mid N\le2
 ### R3130：Prescribing every new finite Tate–Shafarevich elementary divisor in a point-stable cyclic block with trivial Galois action
 
 一条点不增长的循环 $p^a$ 塔可任意指定新增有限 $B\oplus B$（指数小于 $p^a$）的每个初等因子及其各层长度，且 Galois 对整个通常 Selmer 作用平凡。[完整证明](results/R3130-prescribing-every-new-finite-tate-shafarevich-elementary-divisor-in-a-point-stable-cyclic-block-with-trivial-galois-action.md)。
+
+### R3131：An integral global-to-local isomorphism for the reference point character on the entire anticyclotomic tower
+
+逆权参考角色在反圆分塔每层的通常主部为零，点模与单侧局部上同调整同构，并自由秩一于整群环。[完整证明](results/R3131-an-integral-global-to-local-isomorphism-for-the-reference-point-character-on-the-entire-anticyclotomic-tower.md)。

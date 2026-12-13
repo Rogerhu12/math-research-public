@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3131（An integral global-to-local isomorphism for the reference point character on the entire anticyclotomic tower）**。逆权参考角色在反圆分塔每层的通常主部为零，点模与单侧局部上同调整同构，并自由秩一于整群环。[完整证明](results/R3131-an-integral-global-to-local-isomorphism-for-the-reference-point-character-on-the-entire-anticyclotomic-tower.md)。
+
 - **R3130（Prescribing every new finite Tate–Shafarevich elementary divisor in a point-stable cyclic block with trivial Galois action）**。一条点不增长的循环 $p^a$ 塔可任意指定新增有限 $B\oplus B$（指数小于 $p^a$）的每个初等因子及其各层长度，且 Galois 对整个通常 Selmer 作用平凡。[完整证明](results/R3130-prescribing-every-new-finite-tate-shafarevich-elementary-divisor-in-a-point-stable-cyclic-block-with-trivial-galois-action.md)。
 
 - **R3129（A first Fourier term proof of simple central zeros for the eleven auxiliary cubic twists）**。CM 域为 $\mathbf Q(\sqrt{-3})$、符号负且 $9\mid N$ 时，若 $4\mid N\le24300$ 或 $N$ 奇且 $N\le6075$，首个傅里叶项严格压住一导尾和。R3117、3121 的十一条负号辅助曲线由此有单零，全部辅助输入免用低余秩逆定理。[完整证明](results/R3129-a-first-fourier-term-proof-of-simple-central-zeros-for-the-eleven-auxiliary-cubic-twists.md)。
