@@ -196,3 +196,5 @@
 - 2026-12-13 14:33:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[两实支定极切向](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 单位轴差速度，136阶十七姿中央选取速度场全采样应变率峰.000711，五姿中央.01925。续自由极与弦中点。 更新实位 workflow 检验每个样条区间。
 
 - 2026-12-13 14:36:48 UTC Global route. A physically closed two-step sphere keeps all longitudinal line elements, both true macroscopic motions and the entire normal tube; the angular loss is independently bounded for arbitrary free-annulus registrations. [Proof](results/R940-one-closed-thick-sphere-preserves-every-meridian-line-element-during-both-large-motions.md).
+
+- 2026-12-13 14:38:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[放开极点速度](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 十七姿第9号单位轴差速度全网应变率峰.021→.00167，极高速度约−.0946，中姿仍约.00071。续极高联动与实幅。 公共实位 workflow 切换到八个弦中点和整球双径函的计算。

@@ -43,3 +43,18 @@ The following numbers are rms spectral norms of $E$ on the evaluation points wit
 |5|18|0.002291|0.001151|0.0006609|0.0005024|12.69|
 
 The smallest discrete cost occurs at the middle of the seventeen-position branch. There, at $n=136$, the full peak is .000710409 and the peak outside $v<.32$ is .000082957. With penalty $2\cdot10^{-8}$ they are .000686603 and .000080604. The corresponding peak for the five-position middle at the smaller penalty is .019247, despite the more accurate stills on that branch. This comparison concerns the particular velocities. It does not prove a lower bound on infinitesimal strains. The short near-equator oscillations in the fitted positions and the fixed pole may both affect this test.
+
+## Releasing the true height and curvature parameters at the pole
+
+**Numerical evidence.** Use [the free-pole calculation](https://github.com/Rogerhu12/math-research-public/blob/f6b156d272a7207c81cf3a9f7c11eda591b511f8/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/f6b156d272a7207c81cf3a9f7c11eda591b511f8/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49122054393, archive 16679437427 SHA-256 14cdb2ee55db175bb47f7b183d67bd75efbe4bfd6cc877dac103a47f27ebbc2b, temporal.json SHA-256 46079a82b65cbf16ff4b74d25832d31e071e73dbbafda78d7a5c89dfdac6b596, on exactly the same inputs and velocity meshes. Add to the vertical component the free constant, isotropic quadratic and diagonal trace-free quadratic in the local polar coordinates. Each is multiplied by the same quintic cutoff, zero through .58 and one from .91. The basis functions in between have the full derivatives of the product. The unit gap functional is unchanged. Here are the estimates at 136 intervals and penalty $3\cdot10^{-11}$. Values from the fixed-pole column come from the preceding run.
+
+| positions | label | rms | peak fixed | peak free | peak at $v\ge .32$ free | height velocity | gradient |
+|---|---|---|---|---|---|---|---|
+|17|0|0.0004565|0.01111|0.007301|0.001067|-0.1548|6.822|
+|17|9|0.0001110|0.02096|0.001665|0.0001955|-0.09462|2.379|
+|17|18|0.00006460|0.0007104|0.0007104|0.00008296|-0.000001333|2.654|
+|5|0|0.0007303|0.02735|0.02205|0.0002304|-0.1003|26.02|
+|5|9|0.0001731|0.008111|0.002518|0.00009357|-0.09803|4.109|
+|5|18|0.0005024|0.01925|0.01925|0.00007236|-0.00003162|12.69|
+
+There is a large reduction at label 9 on both branches, with nearly matching height velocities there. At the exchange-symmetric middle the fitted height derivative is close to zero. Its release does not appreciably reduce the strain. At the initial position the gradients are still large, in particular on the five-position example. These are estimates of individual velocities. Neither integrability along a finite path nor a lower bound on the strains follows from this test. The new intermediate-position solve includes all three polar variables.
