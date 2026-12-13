@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2981（The individual two-variable Artin and Eisenstein periods are translates of the actual physical unary tensor products）**。两个原二变量周期各自都是物理一元测度的张量积乘同一个同步平移与标量。用等总权比较消去全部周期，得到平移指数属于 $\mathbf Z_p$。对角上固定尖点行是真混合卷积。[完整证明](results/R2981-the-individual-two-variable-artin-and-eisenstein-periods-are-translates-of-the-actual-physical-unary-tensor-products.md)。
+
 - **R2980（The exact ramified tame pole of each individual CM value and of every low-degree moment of the true one-sided period product）**。在分歧辅助素数处，单项复乘值及真单边周期乘积的低次矩有精确极阶，特征零一次矩非零。该处极阶仍不能排除角阶素数整除。[完整证明](results/R2980-the-exact-ramified-tame-pole-of-each-individual-cm-value-and-of-every-low-degree-moment-of-the-true-one-sided-period-product.md)。
 
 - **R2979（A fixed split prime with a simple zero in the purely descending CM trace for the original wild derivative）**。在一枚固定分裂素数处，纯下降复乘迹的原导数因子有单零。原行和参考行有同一迹多项式，参考的未变形周期非零。[完整证明](results/R2979-a-fixed-split-prime-with-a-simple-zero-in-the-purely-descending-cm-trace-for-the-original-wild-derivative.md)。
