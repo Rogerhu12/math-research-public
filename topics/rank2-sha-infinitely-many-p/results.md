@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3052（Genuine off-diagonal CM readings give a full block of independent logarithms at every place and transcendental quotients by the original Euler logarithm）**。各短导子任取一个非对角真比，去掉一个角共轭的 Galois 差连同每个 Euler 比在所有导子上乘法独立，其任一素位对数在代数数上独立。[完整证明](results/R3052-genuine-off-diagonal-cm-readings-give-a-full-block-of-independent-logarithms-at-every-place-and-transcendental-quotients-by-the-original-euler-logarithm.md)。
+
 - **R3051（One fixed old weight-one cusp form removes every power-residue restriction from the horizontal Dirichlet-twist formula for the native derivative）**。固定旧全层权一尖点形式的有限组分在共同周期基中给出原角导数的水平差公式，去掉全部旧元素幂剩余条件。[完整证明](results/R3051-one-fixed-old-weight-one-cusp-form-removes-every-power-residue-restriction-from-the-horizontal-dirichlet-twist-formula-for-the-native-derivative.md)。
 
 - **R3050（One fixed Robert unit generates three two-variable cohomology components and exact cubic descent persists in nonabelian p-extensions）**。同一平滑理想 $(91)$ 的 Robert 单位在两个三分角及联合集的半程角同时生成整双变量全局上同调，定位至 $\pi$ 为同构。有限非阿贝尔 $p$ 扩张上两三次扭通常 Selmer 仍零，原曲线到添 $\sqrt[3]p$ 的限制仍为同构。[完整证明](results/R3050-one-fixed-robert-unit-generates-three-two-variable-cohomology-components-and-exact-cubic-descent-persists-in-nonabelian-p-extensions.md)。

@@ -28,10 +28,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3048：Pairwise products of original CM trace conjugates span the entire residue field and one Galois difference realizes the original additive frame
-
-短导子上单侧真迹共轭的两两乘积张满整个剩余域，任意非零权三重迹矩阵秩至少 $p-2u$，并以单个 Galois 差恢复原加法标架。[完整证明](results/R3048-pairwise-products-of-original-cm-trace-conjugates-span-the-entire-residue-field-and-one-galois-difference-realizes-the-original-additive-frame.md)。
-
 ### R3049：The square of the full global Heegner orbit index equals the entire usual coefficient-primary order in every layer
 
 核对 Katz 的理想作用、对偶与扭转方向后，无限层真通常群对偶的特征理想为 $(h^2)$。每一层的整个系数主部阶恰等于指定全局 Heegner 轨道在实际整点格中指数的平方，含全部主化修正。[完整证明](results/R3049-the-square-of-the-full-global-heegner-orbit-index-equals-the-entire-usual-coefficient-primary-order-in-every-layer.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3051：One fixed old weight-one cusp form removes every power-residue restriction from the horizontal Dirichlet-twist formula for the native derivative
 
 固定旧全层权一尖点形式的有限组分在共同周期基中给出原角导数的水平差公式，去掉全部旧元素幂剩余条件。[完整证明](results/R3051-one-fixed-old-weight-one-cusp-form-removes-every-power-residue-restriction-from-the-horizontal-dirichlet-twist-formula-for-the-native-derivative.md)。
+
+### R3052：Genuine off-diagonal CM readings give a full block of independent logarithms at every place and transcendental quotients by the original Euler logarithm
+
+各短导子任取一个非对角真比，去掉一个角共轭的 Galois 差连同每个 Euler 比在所有导子上乘法独立，其任一素位对数在代数数上独立。[完整证明](results/R3052-genuine-off-diagonal-cm-readings-give-a-full-block-of-independent-logarithms-at-every-place-and-transcendental-quotients-by-the-original-euler-logarithm.md)。
