@@ -386,3 +386,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-13 00:59:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 [保原弧全标的实接头](results/R940-an-unflattened-material-crossing-with-a-fixed-six-unit-compressing-loop.md) 交叉块.220×.0056共靶<.87 ppm，改直交测地线并闭成长6定材压缩圈，整单孔环面<1 ppm、双价.87、初径<8.655，两材签保。缺厚盘和真精化。
 
 - 2026-12-13 01:19:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 [精确共g厚单孔环面](results/R940-an-exactly-isometric-thick-punctured-torus-with-a-closed-hyperbolic-return.md) 锚121/192改K为−.10，直交闭测地长2π，负K整圈正宽精确续回，初径<8.655，双材签>.3D₀，双价.87。余一真厚盘。
+
+- 2026-12-13 01:21:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[17姿角结修焦](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#angular-knots-and-the-physical-seventh-correction-for-seventeen-positions) 七层57.5万变量，漏焦1.000557→.996146，抽样50.5126–50.5171 ppm。五姿旧十层1.649有34未过盒。 计算入口 .github/workflows/arclength-oval-direct-physical-positions.yml。继续联合实物和整域。
