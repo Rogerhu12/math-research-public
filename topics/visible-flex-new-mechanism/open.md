@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[固定轴纯铰的曲率代价小于 $2.632$](results/R940-a-2632-curvature-factor-for-the-exact-fixed-axis-plate-hinge.md)。轴位 $.1622<c<.1624$，同长度内细分 $N$ 个闭式纯转，局部最大率 $≤2.632\,Θ/L+o(1)$，含真平板连接段。 纯转和小轴移的厚度代价不同，整环仍须单独计避碰及补盘。
+
 [两整平板间任意内轴的精确正负铰](results/R940-an-exact-fixed-axis-hinge-at-any-interior-station-between-two-flat-plates-with-a-strict-saddle-transition.md)。轴 $c e_1+\mathbb R e_2$ 任取 $0<c<1$，真负带后刚板仅绕该轴转，任意预给线长。每站 $x$ 于 $β=εx$ 瞬间全直。角窗、双幅正下界不随 $ε$ 消失，含边管 $≥.1D$。 保原刚架铰链运动，仍要处理铰线端头及闭补。
 
 [移站刚接头可定四个任意解析函数](results/R940-four-free-functions-for-a-rigid-ruled-receiver-of-a-sliding-straight-station.md)。角变 $g$，初整平直板和末刚直纹面。可独给接收线弧速 $r$、$R_s=p$、混项 $b_1$ 和直站总转角 $χ$。七径向自由量解五代数与两微分式，实收敛并有整管。 适于沿真实刚线小段调瞬轴，未付大幅与两侧封闭。
