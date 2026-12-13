@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2796（One infinite mixed ring class tower with exact rational point stability, injective Weil–Châtelet restriction and unchanged divisible primary groups）**。同一无限混合环类塔内原曲线和参考曲线点群稳定，Weil–Châtelet 限制单射。原曲线在每个有限层的通常群与基域相比只有有限总余核，可除部分完全相同。[完整证明](results/R2796-one-infinite-mixed-ring-class-tower-with-exact-rational-point-stability-injective-weil-chatelet-restriction-and-unchanged-divisible-primary-groups.md)。
+
 - **R2795（The exact integral Hecke denominator of the original CM projector at every large divisor of the tame level minus one）**。每个大 $t\mid q-1$ 上旧 CM 投影在两种整 Hecke 代数与整上同调格的分母理想完全相同，恰为 $((q+1)^2-a_q(B)^2)\mathbf Z_t$，含升层处。[完整证明](results/R2795-the-exact-integral-hecke-denominator-of-the-original-cm-projector-at-every-large-divisor-of-the-tame-level-minus-one.md)。
 
 - **R2794（Integral small resolvents for the actual Weil radicals of every usual Selmer lift）**。任意通常 lift 的真实 Weil 坐标有整代表 $a=\beta^n$，所有共轭 $|\beta|\le(2n)^{C_E}$。非零坐标在全挠域上所有代表的高度至少 $c_E n$，上下界只差对数。[完整证明](results/R2794-integral-small-resolvents-for-the-actual-weil-radicals-of-every-usual-selmer-lift.md)。
