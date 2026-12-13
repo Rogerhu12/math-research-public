@@ -330,3 +330,5 @@
 - 2026-12-13 16:15:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[负带变谱](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 五参调制.16484D、焦.09938D，加密后极端缺.00609，.210D正四次分量分支极端缺.390。续换负带分布和全坐标。
 
 - 2026-12-13 16:15:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [双弯全墙平滑可展翼](results/R940-switching-smoothly-to-ruled-wings-on-over-76-units-of-the-two-turn-sphere.md) 渐低闭球守管宏、三积分，连通同g面积>146.5，含65.1负曲及>76.1光顺可展翼。新高标与余四盘共g待接。
+
+- 2026-12-13 UTC · Global route. Paired each rigid disk with its own mouth reflection. The mod-two winding proves the oblique two-cap obstruction, an odd-mouth rule and an individual shadow cost for every inward cap. [Proof](results/R940-the-parity-of-planar-mouths-rules-out-any-two-rigid-caps-around-an-improperly-moving-exact-neck.md).
