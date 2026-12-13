@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3002（A rank-one faithful companion at the study prime itself with finite Tate–Shafarevich group and the exact residual defect of the original curve）**。研究素数自身的忠实伴随在密度一分裂处有显式中心导数首矩。全体充分大分裂处的同一有理因子秩为维数、全 Sha 有限，指定剩余维数与原曲线相同或多二，许多其他系数位整个主部为零。强射线上互换见 R3127。[完整证明](results/R3002-a-rank-one-faithful-companion-at-the-study-prime-itself-with-finite-tate-shafarevich-group-and-the-exact-residual-defect-of-the-original-curve.md)。
+
 - **R3001（The full finite centralizer of a principal rotation and an exact characteristic-p field test for the original derivative）**。完整求出特征 $p$ 下主旋转在 $t^{p^m}$ 截断的交换解。原形式差分方程在 $\mathbf F_{p^d}$ 有解恰当 $v_p(d)+t_p\ge m-1$，解数为 $p^{m-1+dm(p-1)}$。仅用约化映射即可读全精度。[完整证明](results/R3001-the-full-finite-centralizer-of-a-principal-rotation-and-an-exact-characteristic-p-field-test-for-the-original-derivative.md)。
 
 - **R3000（Simultaneous avoidance of two prescribed residues by the actual Heegner point quotient on common empty conductor components）**。真 Heegner 商在同空方向可同时避两指定余数，至少 $\gg p\log\log q/\log q$ 个方向可用。对单值可取渐近四分之一。[完整证明](results/R3000-simultaneous-avoidance-of-two-prescribed-residues-by-the-actual-heegner-point-quotient-on-common-empty-conductor-components.md)。
