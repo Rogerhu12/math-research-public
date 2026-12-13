@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：21d10261005e9c8063c41fef031494d47e993fde。
+最近已读公开根与本题 README 的提交：66df43e2e87561fb0aab7a72662da9b7ef489ee4。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -27,6 +27,8 @@
 [解析标架有理钟真分枝已除](results/R940-rigidity-of-branched-rational-material-frame-clocks.md) 任亏格、任阶、无须极标号；仅需解析多项式表示有一个共同正则时刻。改用非有理时间延拓。
 
 [17姿全域74与四量精确](results/R940-seventeen-whole-thick-positions-with-four-exact-integrals-and-both-displacements.md) 七层29261358叶过；面积三镜精确版84.001 ppm，管>.1000074D₀，末材>.3000204D₀、去标正。续五量和全时。
+
+[任非圆球六量开调](results/R940-independent-volume-area-mean-curvature-and-mirror-lengths-on-every-nonround-sphere.md) 1,H,K独立，含退化线性Weingarten；离镜保五量可改体积。
 
 ## B global　固定材料度量与闭补
 
