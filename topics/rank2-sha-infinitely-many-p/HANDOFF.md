@@ -30,10 +30,6 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 
 ## 新增数学结论
 
-### R3305：The full distribution of one-prime symbol integers and a density series with unit residues at exactly the finite usual primary squares
-
-只用约化第一不变因子 $m_q$ 与原模符号整数给出的 $D_q$，求得整对整数在分裂辅助素数上的全变差极限。显式消去两点指数后，多项式均值延拓为 $\sum_{t_p<\infty}(z/p^2)^{t_p}/(p^2-z)$；恰在整个通常主部有限的素数平方处有留数 $-1$ 的极点。须证该均值非有理。[完整证明](results/R3305-the-full-distribution-of-one-prime-symbol-integers-and-a-density-series-with-unit-residues-at-exactly-the-finite-usual-primary-squares.md)。
-
 ### R3306：Exact mixed CM central valuations on the four marked definite vertices, their residual relation and propagation of a minimal pair
 
 四定正顶点的 CM 周期用另一辅助环类 Fourier 单位和纯反圆分精确赋值双向校准。六条互补边在模极大理想下只占二维，任一整对双最小迫使另一整对最小并消去原 Sha[p]。[完整证明](results/R3306-exact-mixed-cm-central-valuations-on-the-four-marked-definite-vertices-their-residual-relation-and-propagation-of-a-minimal-pair.md)。
@@ -53,3 +49,7 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 ### R3310：The exact single CM Selmer length, the least number of inert marks attaining the local lower bound and the density of the true two-prime minima
 
 一枚真实 CM 中心扣除各惰标记的分量长后，余量乘分歧指数等于完整通常长度。达到基线的最少标记数等于原残余 Selmer 维数，双惰标记达到时两条残余行恰张成且原 Sha[p] 为零。[完整证明](results/R3310-the-exact-single-cm-selmer-length-the-least-number-of-inert-marks-attaining-the-local-lower-bound-and-the-density-of-the-true-two-prime-minima.md)。
+
+### R3311：The complete affine Galois group of the usual division points of the original Stickelberger numerator and one fixed split prime selecting its smallest field
+
+真 Stickelberger 整点的通常全除点纤维有完整仿射群，平移在单一 CM 线上，交换子群阶为原严格接触深度的余量。[完整证明](results/R3311-the-complete-affine-galois-group-of-the-usual-division-points-of-the-original-stickelberger-numerator-and-one-fixed-split-prime-selecting-its-smallest-field.md)。
