@@ -186,3 +186,5 @@
 - 2026-12-13 14:23:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 [双带真变像](results/R940-a-genuine-changing-image-across-three-parabolic-circles-on-each-hemisphere.md) 同g全时负正负正，三抛物口，D<4.15、管>.48，二四任指定非零小首幅，异时材和像均有正下界。续实幅。
 
 - 2026-12-13 14:24:09 UTC Global route. Proved a finite first-jet cost for opposite hard-disk clocks and a near-isometric transfer bound through any number of rigid framed rings. [Start](results/R940-a-smooth-start-of-the-large-opposite-disk-clocks-requires-initial-mixed-curvature-on-the-free-annulus.md), [narrow rings](results/R940-arbitrarily-many-narrow-rigid-framed-rings-cannot-amplify-a-one-ppm-motion-into-the-required-large-displacement.md).
+
+- 2026-12-13 14:26:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 旧的 C 条目转存到[单幅试射、极盘与双相位、早期闭面喷](notes/2026-12-13-1426-from-order-one-shooting-to-the-early-closed-jet-data.md)，给整时段实物和新机制留空间。调公开 .github/workflows/arclength-oval-direct-physical-positions.yml，取两套实幅闭球比较不同钟和运动支。
