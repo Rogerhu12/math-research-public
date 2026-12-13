@@ -360,3 +360,5 @@
 - 2026-12-13 16:39:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[腰峰外推](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 腰K降到−.37，内侧谷−2.035，.15963D、焦.09741D、11.18 ppm，人工经速底.52活动。续放宽经速。
 
 - 2026-12-13 16:39:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 集中正腰、双负带与极控的36条索引，保留逐项原链接。十五层已启动，续动二型与更大幅度闭球。
+
+- 2026-12-13 16:40:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 [球面圆锥二型](results/R940-no-circular-pencil-of-second-forms-on-a-sphere-with-no-flat-points.md) 球面无全平点时任意正余弦二型族恒定。使用定号传播、负次数与支撑直线。续全平过渡。

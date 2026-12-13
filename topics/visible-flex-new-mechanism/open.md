@@ -10,7 +10,7 @@
 
 ## A root　大幅静母和实际整条运动
 
-续调深极盘或非平腰整球的两轴射影和高度差，核查冻结后的整球误差与同一实物的全时法管。 [十四层五姿实改](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 1231682点含十三层漏峰，实改后.95291 ppm，焦乘.99585。续全格改选和中间姿。 [任意有限维位置空间](results/R940-finite-spatial-span-permits-only-finitely-many-marked-isometries-of-any-closed-surface.md) 任意闭面固定g在任意有限维空间仅有限个保标刚体类，含复规范解。真弯必无限秩；留加密新场。 [平腰自动转真变像](results/R940-automatic-transfer-to-changing-images-for-one-negative-belt-and-a-planar-waist.md) 单负带平腰光滑旋转度量球保图册、算术隙和非圆正极即可，免核和光程导数测试。光程退化时允许预改静母；全时同g。续大静母。 [前期进展](notes/2026-12-13-1640-one-pair-motions-finite-span-and-sphere-prices.md)。
+续调深极盘或非平腰整球的两轴射影和高度差，核查冻结后的整球误差与同一实物的全时法管。 [球面圆锥二型](results/R940-no-circular-pencil-of-second-forms-on-a-sphere-with-no-flat-points.md) 球面无全平点时任意正余弦二型族恒定。使用定号传播、负次数与支撑直线。续全平过渡。 [十四层五姿实改](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 1231682点含十三层漏峰，实改后.95291 ppm，焦乘.99585。续全格改选和中间姿。 [任意有限维位置空间](results/R940-finite-spatial-span-permits-only-finitely-many-marked-isometries-of-any-closed-surface.md) 任意闭面固定g在任意有限维空间仅有限个保标刚体类，含复规范解。真弯必无限秩；留加密新场。 [平腰自动转真变像](results/R940-automatic-transfer-to-changing-images-for-one-negative-belt-and-a-planar-waist.md) 单负带平腰光滑旋转度量球保图册、算术隙和非圆正极即可，免核和光程导数测试。光程退化时允许预改静母；全时同g。续大静母。 [前期进展](notes/2026-12-13-1640-one-pair-motions-finite-span-and-sphere-prices.md)。
 
 ## B global：有向大幅变腰与两帽的全局延拓
 

@@ -372,3 +372,5 @@
 - 已证明 [全有向法路球价](results/R940-the-angular-momentum-of-the-normal-path-adds-a-real-shoulder-length-cost.md) 两弯实翼原钟全向价<3.15，初路<3.19416而末强迫>3.2330，原上肩谱>12000 ppm。保末标须改初盖。
 
 - 已证明 [真动弯再跨两整经](results/R940-a-second-and-third-complete-transverse-annulus-crossing-the-changing-bends-of-the-thick-sphere.md) 保65.1负同g与双宏管三积分，首弯内外反号实墙各添长>16.30闭测地环带。原高标不锁，余八盘。
+
+- R940 已证明 [球面圆锥二型](results/R940-no-circular-pencil-of-second-forms-on-a-sphere-with-no-flat-points.md) 球面无全平点时任意正余弦二型族恒定。使用定号传播、负次数与支撑直线。续全平过渡。
