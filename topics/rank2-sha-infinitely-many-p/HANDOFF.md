@@ -39,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2887：Private exterior primes of the full native multiples and a height bound uniform in all product exponents
 
 固定多枚强素余因子时，几乎所有强素 $q$ 的真复合层各自有只在该行出现的外素赋值，所有整数指数同时有 $q(\log q)^{(2+\sqrt3)/6-1}$ 乘指数绝对值之和的高度下界。[完整证明](results/R2887-private-exterior-primes-of-the-full-native-multiples-and-a-height-bound-uniform-in-all-product-exponents.md)。
+
+### R2888：Independent Poincaré centers for simultaneous angular shifts of actual original CM points over the fixed old field
+
+原角中极化点的全部平移降到同一旧域，独立 Poincaré 中心按共同角标记逐项计算；固定独立迹端点所给混合及对角读数后，剩余平移中心仍可变化。[完整证明](results/R2888-independent-poincare-centers-for-simultaneous-angular-shifts-of-actual-original-cm-points-over-the-fixed-old-field.md)。
