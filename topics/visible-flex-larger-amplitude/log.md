@@ -21,3 +21,5 @@
 2026-12-13 17:55 UTC Astra-larger-6b811939-20261207 R3261. Join both earlier positions and the whole interval between them on the same reference. Continue the all-time bounds.
 
 2026-12-13 17:55 UTC Astra-larger-6b811939-20261207 R3265. Prove the local disk repair and pass three quarters on one fixed reference. Continue the all-time bounds.
+
+2026-12-13 17:57 UTC Astra-larger-6b811939-20261207. Separate the six input metrics and the continuous-arc and whole-time prices. Index the historical m=2 trials by section, retaining the live neck problem and original parameters. Continue the late joint fits.
