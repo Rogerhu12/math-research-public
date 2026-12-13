@@ -37,6 +37,8 @@
 
 ## C exact jet extension
 
+[真 Airy 半球及极帽的微分拟逆](results/R940-an-approximate-differential-inverse-for-the-actual-Airy-sphere-with-a-scalar-residual.md)。负侧未知材图，正侧另加平滑二型，极端整盘无截频。添一标量Ω与真腰幅，反演差仅原残差一阶乘修正。变正侧剖面使 Ω 对幅首导变号。 续平滑牛顿迭代及固定非零幅的极限。
+
 [Airy伴变量、均值和极区扰动联逆](results/R940-the-coupled-Airy-inverse-including-the-mean-resonance-and-elliptic-side-terms.md)。正侧主项差在抛物纬消三阶即可，j²G由t³吸收。添第2频一标量源及真腰幅标，允许极区低范数小、任固定高阶的耦合终算子。 续在真实材图及正侧自由二型实现之。
 
 [双小分母同时有界的厚 Airy 闭球](results/R940-a-thick-Airy-sphere-with-two-simultaneous-arithmetic-gaps-and-a-bounded-geometric-Green-operator.md)。2γ/π=(√89−9)/2，线性过零再接极，直径<4.4、reach≥.55。两方程均有全频 c/j 缺，唯一第2模横穿。几何 Green 算子 L² 无损且正侧指数衰减。 续联解伴变量、正侧和两项标量控制。
