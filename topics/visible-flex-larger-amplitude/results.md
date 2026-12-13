@@ -41,3 +41,5 @@
 - [R3078](results/R3078-two-label-stretch-ratio.md) R2698 整程任意时变相似重标度仍有 >109.702 ppb，任意达标重参数化必须在指定两向产生 >219.38 ppb 的平方伸长比差。
 
 - [R3083](results/R3083-fourth-left-interior-update-tube.md) R2959 左段七场第四次更新已在八次和原有理背景全闭区间通过 reach>.3307，可替入 R3046，度量仍待验。
+
+- [R3082](results/R3082-all-thirteen-positions-on-the-whole-thick-motion.md) R2698 原十三姿已全部纳入 R3022、R3074 和 R3089 的厚运动，保留两次整球整时真峰下降，末档 <30.48 ppb，十三姿及整个扩张弧 <.01 ppb。
