@@ -30,10 +30,6 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 
 ## 新增数学结论
 
-### R3309：One common integral scalar for the actual prime-conductor second symbols and the squared Weil pairings at all identity Frobenius primes
-
-在所有 Frobenius 为恒等的单素数导子及全部深度，真实二阶整数模符号等于一个只依赖 $p$ 的整标量乘两条约化 Kummer 平移之 Weil 配对离散对数的平方。借同一更高精度正则导子比较不同非正则层的单位常数，标量赋值为整个通常主部长度。尚须排除该标量在几乎所有 $p$ 上为零。[完整证明](results/R3309-one-common-integral-scalar-for-the-actual-prime-conductor-second-symbols-and-the-squared-weil-pairings-at-all-identity-frobenius-primes.md)。
-
 ### R3310：The exact single CM Selmer length, the least number of inert marks attaining the local lower bound and the density of the true two-prime minima
 
 一枚真实 CM 中心扣除各惰标记的分量长后，余量乘分歧指数等于完整通常长度。达到基线的最少标记数等于原残余 Selmer 维数，双惰标记达到时两条残余行恰张成且原 Sha[p] 为零。[完整证明](results/R3310-the-exact-single-cm-selmer-length-the-least-number-of-inert-marks-attaining-the-local-lower-bound-and-the-density-of-the-true-two-prime-minima.md)。
@@ -53,3 +49,7 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 ### R3314：Supersingular inert-mark minima and independent exact CM central values along the same prime arithmetic progressions at distinct study primes
 
 有限平坦比较把达到局部基线的最少标记数和精确行分布扩到超奇异素数。有限多研究素数的命中率在同一等差素数列和可容的有限复杂度星座中仍独立。[完整证明](results/R3314-supersingular-inert-mark-minima-and-independent-exact-cm-central-values-along-the-same-prime-arithmetic-progressions-at-distinct-study-primes.md)。
+
+### R3315：All original Stickelberger division fields descend from one-sided unramified strict Kummer extensions of the two fixed rational points
+
+原整点的所有通常除点域从两条固定原点的单侧严格 Kummer 扩张下降。[完整证明](results/R3315-all-original-stickelberger-division-fields-descend-from-one-sided-unramified-strict-kummer-extensions-of-the-two-fixed-rational-points.md)。

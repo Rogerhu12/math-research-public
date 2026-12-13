@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3315（All original Stickelberger division fields descend from one-sided unramified strict Kummer extensions of the two fixed rational points）**。原整点的所有通常除点域从两条固定原点的单侧严格 Kummer 扩张下降。[完整证明](results/R3315-all-original-stickelberger-division-fields-descend-from-one-sided-unramified-strict-kummer-extensions-of-the-two-fixed-rational-points.md)。
+
 - **R3314（Supersingular inert-mark minima and independent exact CM central values along the same prime arithmetic progressions at distinct study primes）**。有限平坦比较把达到局部基线的最少标记数和精确行分布扩到超奇异素数。有限多研究素数的命中率在同一等差素数列和可容的有限复杂度星座中仍独立。[完整证明](results/R3314-supersingular-inert-mark-minima-and-independent-exact-cm-central-values-along-the-same-prime-arithmetic-progressions-at-distinct-study-primes.md)。
 
 - **R3313（The complete prime-conductor second symbol is one fixed semiabelian Frobenius determinant times the same local scalar without any reduction-group exclusions）**。固定原曲线按两有理点作双环面 Poincaré 扩张及两个整提升。对任意 $p^a\mid q-1$，整个二阶整数符号等于 R3309 同一标量乘这个固定 1-动机上的四阶 Frobenius 行列式。约化群不需任何条件，含惰性导子及 $\Phi-1$ 部分奇异的全部深度。在满分裂端恰为 Weil 对数平方，另一端为约化群阶乘环面行列式。[完整证明](results/R3313-the-complete-prime-conductor-second-symbol-is-one-fixed-semiabelian-frobenius-determinant-times-the-same-local-scalar-without-any-reduction-group-exclusions.md)。
