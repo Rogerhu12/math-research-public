@@ -38,10 +38,6 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 
 ## 新增数学结论
 
-### R3225：The wild inertia and absolute discriminant of small radicals of the native ordinary moments
-
-取阶乘权的真有理矩根式，根高至多 $m^{-1/2+o(1)}$，仿射群全满。绝对域判别式在次数各素因子的超额精确给出相对野惯性阶。归一超额为 $O(j^{-3})$，其 $j$ 次方根极限恰为 $d_p<4$ 各处 $p^{-d_p/(p-1)}$ 的上确界。[完整证明](results/R3225-the-wild-inertia-and-absolute-discriminant-of-small-radicals-of-the-native-ordinary-moments.md)。
-
 ### R3226：The exact usual and unrestricted capitulation on every native layer in each point direction, with a single elementary extension killing the entire native socle
 
 沿每条所选真点方向，整个 Weil–Châtelet 群的主化核与通常主化核长分别为 $m-d_i$ 与 $\min(b_i,m)-d_i$。固定的驯基变换在无穷原生塔上主化全部 $\Sha[p]$。[完整证明](results/R3226-the-exact-usual-and-unrestricted-capitulation-on-every-native-layer-in-each-point-direction-with-a-single-elementary-extension-killing-the-entire-native-socle.md)。
@@ -49,3 +45,7 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 ### R3227：Compatible global integral presentations of the original orbit quotients with a quarter exponent at every depth
 
 真轨道商可在全部深度取相容的增广一整表示，分子分母逐系数的同时复上界降至深度指数 $1/4$，仍保留完整的增广一导。[完整证明](results/R3227-compatible-global-integral-presentations-of-the-original-orbit-quotients-with-a-quarter-exponent-at-every-depth.md)。
+
+### R3228：Every nonzero fixed-curve Hecke reading propagates with its specified flag test to at least a fourth root of the supersingular centers
+
+固定曲线上在 CM 中心非零的 Hecke 读数将同一指定检验沿短路传到至少 $\gg q^{1/4}$ 个不同的超奇异中心。常数与标架深度和系数特征无关。[完整证明](results/R3228-every-nonzero-fixed-curve-hecke-reading-propagates-with-its-specified-flag-test-to-at-least-a-fourth-root-of-the-supersingular-centers.md)。
