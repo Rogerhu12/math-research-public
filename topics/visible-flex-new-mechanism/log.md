@@ -446,3 +446,5 @@
 - 2026-12-13 18:12:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 [真142段转固定中球](results/R940-one-polynomial-middle-sphere-and-a-stress-alternative-for-global-best-errors.md) 冻结一个有理多项式中姿和g，全时最佳有限阶峰正且<148 ppm。若正极限且严几何余量，必有坏单姿紧性或非解析极限应力，无需时间模。续定量。
 
 - 2026-12-13 18:15:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 [零面积峰真下降](results/R940-straight-segments-cannot-hold-a-zero-area-peak-of-the-fixed-metric-error.md) 任亏格C²，双号同点附近活跃并集零面积就有全时下降。直段也可；续全时逐片判据。
+
+- 2026-12-13 18:20:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 [腰原函数与零面积](results/R940-detecting-zero-area-spectral-levels-from-the-independent-waist-integrals.md) 非零转角原函数在含角与指数的域上全独立，缺一腰的比较靶即排除整片等伸长。续用原142段。
