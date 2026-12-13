@@ -178,3 +178,5 @@
 - 2026-12-13 19:57:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 [五姿全材严过1 ppm](results/R940-five-physical-spheres-with-a-common-metric-strictly-within-one-ppm-everywhere.md) 十五层加紧支撑实场，684面板重证，单一光滑g，端标>.8964517327。待接时间、管、D及冻结精化。
 
 - 2026-12-13 19:58:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[实三次联合](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 一阶降至.0002983，末采样D达3.15476，.315焦检不足，时间窗缩小。续按实径拟合。
+
+- 2026-12-13 20:02:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 [双刚帽真扭盒](results/R940-a-rounded-twisted-box-with-true-initial-diameter-and-two-sided-tube.md) r从−.19至.185，C¹,¹全管≥1.01，D初<9.79910，去标>.00824。续严验十二标与C²等距侧壁。

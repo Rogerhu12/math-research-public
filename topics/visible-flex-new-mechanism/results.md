@@ -346,3 +346,5 @@
 - 已证明 [双板间九带](results/R940-an-exact-translation-between-two-plates-joined-to-an-embedded-sphere-with-one-free-disk.md) 固定正宽，余一盘，六姿小球，D初<7.71、管>1，竖移v给两变化≥v/2。续补盘及放大。
 
 - R940 已证明 [五姿全材严过1 ppm](results/R940-five-physical-spheres-with-a-common-metric-strictly-within-one-ppm-everywhere.md) 十五层加紧支撑实场，684面板重证，单一光滑g，端标>.8964517327。待接时间、管、D及冻结精化。
+
+- R940 已证明 [双刚帽真扭盒](results/R940-a-rounded-twisted-box-with-true-initial-diameter-and-two-sided-tube.md) r从−.19至.185，C¹,¹全管≥1.01，D初<9.79910，去标>.00824。续严验十二标与C²等距侧壁。
