@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2864（A fixed non-genus CM reading fails the first local norm test on a positive-density Frobenius class and its reflections generate almost linear tame obstruction）**。固定非属支 CM 比值在一个正密度 Frobenius 类的首个驯层已非局部范数。取足够大的固定辅助素数，反射比值生成的剩余群在该类几乎处处超过 $p^{1-\epsilon}$，与整球变换给出的全局范数区分开。[完整证明](results/R2864-a-fixed-non-genus-cm-reading-fails-the-first-local-norm-test-on-a-positive-density-frobenius-class-and-its-reflections-generate-almost-linear-tame-obstruction.md)。
+
 - **R2863（The nonstrong native prime layer of the fixed global sequence and an unbounded rank of rational correction factors）**。对非强旧型的分裂素壳，真实复合读数分解出正有理范数修正。固定一个旧型即有任意多乘法独立的修正因子，模大素数次幂亦独立，未修正的非零读数可完全来自这些因子。[完整证明](results/R2863-the-nonstrong-native-prime-layer-of-the-fixed-global-sequence-and-an-unbounded-rank-of-rational-correction-factors.md)。
 
 - **R2862（A single obstruction for several fixed division points and unconditional strict symmetric-square classes）**。固定 $k$ 个独立有理点的共同除点域，对称平方严格投影的核由对称矩阵精确给出。秩二双点域上严格群长度至少 $(2r-1)m-2e_m$，原 $\Sha[p]$ 维数至少二则首层非零；秩六实例仅一个固定点域即在全部充分大 $p$ 和各层有两枚独立满阶严格类。[完整证明](results/R2862-a-single-obstruction-for-several-fixed-division-points-and-unconditional-strict-symmetric-square-classes.md)。
