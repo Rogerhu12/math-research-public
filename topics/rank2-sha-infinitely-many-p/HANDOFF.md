@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：8b3c8de9648f6ef113988faffb27e69257e1ecd3
+最近读过的提交：06c7d947f9c136f800837a6b8ed20f32028745fd
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -38,14 +38,10 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 
 ## 新增数学结论
 
-### R3215：An augmentation-one integral polynomial removes all external denominators of the true orbit quotient at polynomial height
-
-在每个野层都能用增广恰一的整群环多项式同时清掉真正轨道商的全部外分母，乘子与积的对数高度均为 $O(b\log p)$，首个增广位保全至整层。[完整证明](results/R3215-an-augmentation-one-integral-polynomial-removes-all-external-denominators-of-the-true-orbit-quotient-at-polynomial-height.md)。
-
-### R3216：Every integral lift of the fixed-curve Stickelberger division has large Fourier mass on each genuinely occupied conductor shell
-
-固定曲线真点在指定驯共轭半轨道的各个野壳全部占据。即使任改整提升，Stickelberger 除法的每壳 Fourier 二次质量也有统一下界，不能据此得到小算子。[完整证明](results/R3216-every-integral-lift-of-the-fixed-curve-stickelberger-division-has-large-fourier-mass-on-each-genuinely-occupied-conductor-shell.md)。
-
 ### R3217：All algebraic scale roots lie strictly outside the circle of radius 45, with uniform spacing and only finite intersections with algebraic curves
 
 每个大普通 $p$、每个正的 $p-1$ 倍权 $k$，真尺度多项式有 $k$ 个简单根。所有共轭都满足 $k\log(|n|/45)=(\nu/2)\log p+O(1)>0$，相邻辐角差 $2\pi/k+O(k^{-2})$。以共轭分支之积及其绕零单值性，将固定代数曲线与原标整数权分支相交的密度零加强到有限。[完整证明](results/R3217-all-algebraic-scale-roots-lie-strictly-outside-the-circle-of-radius-45-with-uniform-spacing-and-only-finite-intersections-with-algebraic-curves.md)。
+
+### R3218：Two inert primes determine every original residual anticyclotomic elementary divisor from the exact Katz degree distribution
+
+两枚惰素的除惯性 Katz 次数分布经几何分布反卷积恢复全部原反圆分剩余初等因子。任取成对 Smith 块的子集均可由指定评价切除，并在充分深的全部野层确定留下的真主部。[完整证明](results/R3218-two-inert-primes-determine-every-original-residual-anticyclotomic-elementary-divisor-from-the-exact-katz-degree-distribution.md)。
