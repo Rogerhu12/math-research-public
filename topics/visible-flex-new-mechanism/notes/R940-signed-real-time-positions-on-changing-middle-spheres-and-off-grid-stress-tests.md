@@ -189,3 +189,18 @@ In [support search](https://github.com/Rogerhu12/math-research-public/blob/3d79c
 
 - support0.json SHA-256 fa35e622f1dc71d90eefd1b9339334900666009792f15b0bed47568b2c3717c1
 - support1.json SHA-256 ce8fa5c393e1663d7fe9bd123c156b2c017f3f02b6cb04aaef162fc65279cfe0
+
+## Carrying the two missing interior shapes from the seventeen-position branch
+
+Numerical evidence, [solver](https://github.com/Rogerhu12/math-research-public/blob/80362cc612454e1248d13fcfebfd2c232da92a06/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/80362cc612454e1248d13fcfebfd2c232da92a06/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49149979987, archive 16690424978 SHA-256 994956eb41e68984cd85aa5fbfad380141dd64ce0b416b00578044b64d415ff6. Take the earlier actual seventeen poses with their polar coefficients and the independent five poses at level fifteen. For each of the two new stations 14 and 4 retain the old seventeen-branch position, then add the linearly interpolated difference of the new and old enclosing stations in Cartesian coordinates. These differences are taken at stations 9 and 18 for the first, 0 and 9 for the second. The new desired intercept gaps are .25863319064 and .67566098047. Refit each inserted surface to the frozen five-pose comparison tensor as in the gap interpolation test, with a stronger gap penalty and focal weight. On 674900 check sites the two initial spectral maxima in the whitening of the new middle are .05378184 and .04520519.
+
+|angular|station|recovered gap|peak|focal|refill output SHA-256|
+|---|---|---|---|---|---|
+|64|14|0.25937776|0.001435159|1.397195|344711450d7815a924cb512ef4f048d05f92c879fffc8859019827b136a13322|
+|64|4|0.64874219|0.002120414|1.379845|2e79884cf1e28b3d8a123297e29d43ef64f059e9644be27d14fab6b2ee688afd|
+|112|14|0.25884800|0.0009989423|1.148938|31f3fe090c684ad2457e4b26cc273b4856281b8c58da4aac8b9b3a57113415a2|
+|112|4|0.64865406|0.001682487|1.273786|8366deaded63416d251e1f389ba35b94e989224e49df3d5c3fed9a780f6626f0|
+|164|14|0.25883299|0.0009731877|1.138370|85f068651f35b237369f1f013e29f78cd1c3c61aa3cbd6c6c80c1ac1893dcdca|
+|164|4|0.64884640|0.001677515|1.271228|f9975d4d9a2b72f5a39ca37f791ad0065b3f82d924c4b3989835c16b0135674d|
+
+The two errors on the final grid improve over the direct gap interpolation experiment, with the different gap targets indicated above. Both still exceed 970 ppm and fail the focal test. No continuation between the two branches follows. The two groups of anchors differ enough that merely interpolating the change of shape at the known stations is inadequate for this fit. Continue with all positions free to move.
