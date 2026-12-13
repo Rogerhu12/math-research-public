@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3271（Stable joint global divisibility of the two true Heegner rows and nearly full division fields of two actual points）**。两真 Heegner 行的联合全局整除稳定，两个实际点的除点域具有统一的近满性。[完整证明](results/R3271-stable-joint-global-divisibility-of-the-two-true-heegner-rows-and-nearly-full-division-fields-of-two-actual-points.md)。
+
 - **R3270（Independent prescription of both entire finite Sha groups on fixed CM quadratic twists and arbitrarily separated positive atoms at one deeply congruent native level）**。给定任意两有限辛 $p$ 群，可让同一非 CM 新形式及其 CM 二次扭分别以二者为完整通常主部。即使在同水平、同剩余系统的真谱内也有深浅任意分离的两项。[完整证明](results/R3270-independent-prescription-of-both-entire-finite-sha-groups-on-fixed-cm-quadratic-twists-and-arbitrarily-separated-positive-atoms-at-one-deeply-congruent-native-level.md)。
 
 - **R3269（One split and one inert Steinberg place always attain the full minimum and realize the original truncated Sha as an entire rank-zero group）**。每个大分裂 $p$、每一深度 $a$ 只需一分裂一惰性两个正号 Steinberg 处，就能令新形式整个通常 Selmer 群恰为原 $\Sha[p^a]$。两处单值化赋值都恰 $a$。当 $a>\mu_E$ 时实际非零中心值赋值恰为原 $p^a$-Selmer 长度，无须按旧余秩增加辅助素数。[完整证明](results/R3269-one-split-and-one-inert-steinberg-place-always-attain-the-full-minimum-and-realize-the-original-truncated-sha-as-an-entire-rank-zero-group.md)。
