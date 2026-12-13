@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：e397130090e466b092a612132b8c02e3f3fa5740。
+最近已读公开根与本题 README 的提交：e3fb0ef625c7c28bb40309eda7cd799ffaed8c17。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -26,7 +26,7 @@
 
 [任改输入的有限时秩门](results/R940-a-uniform-rank-test-on-separated-observations-even-when-the-metric-and-surface-vary.md) 保向2^r+1个等材幅级，在足够小应变时任逐姿去刚，第r+1个位置Gram特征值有统一正下界。可换M、g与全部空间基。
 
-[六层三镜长与面积全积分](results/R940-integrated-mirror-lengths-force-over-fourteen-ppm-after-the-area-solve.md) 保镜任重标与任g>14.98815 ppm，逐姿任换三镜仍>10.2769。六列逆界38.60，续七层真积分。
+[七层四量真积分](results/R940-the-seventh-physical-field-reduces-all-three-true-mirror-errors-below-0-02921-ppm.md) 整域三镜长<.02921、面积<.000612 ppm，六列逆<38.60，首步<.09644；若全坐标<1.8s即可再付.821 ppm精确四量。续全域及五量。
 
 ## B global　固定材料度量与闭补
 

@@ -388,3 +388,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-13 03:25:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [D 两端切平面改进短弦上界](results/R940-an-endpoint-normal-improvement-of-the-short-chord-bound-rules-out-the-first-fixed-shoulder-filling.md) 首版整肩过全部普通弦窗，.68相弦>2.355、终相内距<2.34，仍排.006，续改外肩。
 
 - 2026-12-13 03:28:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 修正[六层积分](results/R940-integrated-mirror-lengths-force-over-fourteen-ppm-after-the-area-solve.md)表内十四号逆界为35.173，原移录时将无方括号的数首位3漏读；统一上界38.60与所有几何结论不变。
+
+- 2026-12-13 03:30:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 [七层四量真积分](results/R940-the-seventh-physical-field-reduces-all-three-true-mirror-errors-below-0-02921-ppm.md) 整域三镜长<.02921、面积<.000612 ppm，六列逆<38.60，首步<.09644；若全坐标<1.8s即可再付.821 ppm精确四量。续全域及五量。 改 .github/workflows/arclength-oval-direct-physical-positions.yml 换入第七层档案核四量。

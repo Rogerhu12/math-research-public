@@ -396,3 +396,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - R940 已证明 [任改输入的有限时秩门](results/R940-a-uniform-rank-test-on-separated-observations-even-when-the-metric-and-surface-vary.md) 保向2^r+1个等材幅级，在足够小应变时任逐姿去刚，第r+1个位置Gram特征值有统一正下界。可换M、g与全部空间基。
 
 - 已证明 [D 两端切平面改进短弦上界](results/R940-an-endpoint-normal-improvement-of-the-short-chord-bound-rules-out-the-first-fixed-shoulder-filling.md) 首版整肩过全部普通弦窗，.68相弦>2.355、终相内距<2.34，仍排.006，续改外肩。
+
+- R940 已证明 [七层四量真积分](results/R940-the-seventh-physical-field-reduces-all-three-true-mirror-errors-below-0-02921-ppm.md) 整域三镜长<.02921、面积<.000612 ppm，六列逆<38.60，首步<.09644；若全坐标<1.8s即可再付.821 ppm精确四量。续全域及五量。
