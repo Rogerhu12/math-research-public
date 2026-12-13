@@ -22,6 +22,60 @@ function certifyPair(A,B,upper,cut,allowUpwardMotion=false){
  go(A,B);return {visits,pending,bound:Math.sqrt(val)*1e-6,example};
 }
 
+
+function polarOutletGeometry(g,interval,roundedBox=false){
+ const {I,Q,pi,scale,add,sub,mul,div,root,sq,trig}=g;
+ const {records,hull}=require('./r940_six_explicit_equal_perimeter_convex_profiles_for_the_second_closed_meridian_on_the_three_pole_handle.js');
+ const vertexIndex=[0,0,0,2,4,8],width=Q(82,100),a=Q(9,10),R=Q(87,100),s0=Q(5295,1000),s1=Q(5345,1000);
+ const data=records.map((r,j)=>{
+  const p=hull(r.vertices),length=(u,v)=>root(I((v[0]-u[0])**2+(v[1]-u[1])**2));
+  const per=p.reduce((s,u,k)=>add(s,length(u,p[(k+1)%p.length])),I(0));
+  const f=div(sub(Q(855,100),mul(pi,Q(18,10))),per);
+  let i=p.indexOf(p.filter(z=>z[1]===0).sort((a,b)=>b[0]-a[0])[0]),d=I(p[i][0]);
+  while(i!==vertexIndex[j]){const prev=(i+p.length-1)%p.length;d=add(d,length(p[i],p[prev]));i=prev;}
+  const prefix=mul(f,d);
+  for(let k=0;k<96;k++){
+   const sAt=m=>add(s0,mul(sub(s1,s0),Q(m,96)));
+   const theta=[div(sub(sAt(k),prefix),a)[0],div(sub(sAt(k+1),prefix),a)[1]];
+   const nx=trig(theta,false),ny=trig(theta,true);
+   for(let j=0;j<p.length;j++)if(j!==i){
+    const support=add(scale(nx,p[i][0]-p[j][0]),scale(ny,p[i][1]-p[j][1]));
+    if(support[0]<=0)throw Error('fourth-pole vertex is not exposed on the material interval');
+   }
+  }
+  return {vertex:p[i].map(x=>scale(f,x)),prefix};
+ });
+ const blend=(x,y,t)=>add(x,mul(t,sub(y,x)));
+ return function boxes(lo,hi,den,initial=false){
+  const [j,k,t]=interval(lo,hi,den),v=data[j].vertex.map((x,i)=>blend(x,data[k].vertex[i],t)),b=blend(data[j].prefix,data[k].prefix,t);
+  const tlo=div(sub(s0,b),a),thi=div(sub(s1,b),a),rows=[[],[]];
+  const cut=(x,y,n,q)=>add(x,div(scale(sub(y,x),q),I(n)));
+  function rays(theta,lat,side,tag,z0){
+   const rad=add(a,scale(R,side?1:-1)),hor=mul(rad,trig(lat,true));
+   const out=[add(v[0],mul(hor,trig(theta,false))),add(v[1],mul(hor,trig(theta,true))),add(z0,mul(rad,trig(lat,false)))];
+   rows[side].push(roundedBox?roundedBox(out,tag):out);
+  }
+  for(const d of initial?[0]:[0,1]){
+   for(let ti=0;ti<6;ti++){
+    const theta=[cut(tlo,thi,6,ti)[0],cut(tlo,thi,6,ti+1)[1]];
+    for(let k=0;k<11;k++){
+     const z=[Q(60+2*k,100)[0],Q(62+2*k,100)[1]];
+     rays(theta,I(0),d,['stem',ti,k],z);
+    }
+    for(let k=0;k<90;k++){
+     const be=[mul(pi,Q(k,180))[0],mul(pi,Q(k+1,180))[1]];
+     rays(theta,be,d,['wedge',ti,k],width);
+    }
+   }
+   const cb=trig(mul(pi,Q(179,360)),true),rb=mul(add(a,scale(R,d?1:-1)),[0,cb[1]]);
+   const z=add(width,mul(add(a,scale(R,d?1:-1)),[trig(mul(pi,Q(179,360)),false)[0],1]));
+   const polar=[add(v[0],[-rb[1],rb[1]]),add(v[1],[-rb[1],rb[1]]),z];
+   rows[d].push(roundedBox?roundedBox(polar,['pole']):polar);
+  }
+  return rows;
+ };
+}
+
 function checker(angles=256,oldDegrees=1,panelSpecification=null) {
  const [startAngle,endAngle,widthMilli]=panelSpecification??[70,220,600];
  if(!(0<startAngle&&startAngle<endAngle&&endAngle<360&&Number.isSafeInteger(widthMilli)&&widthMilli>=0))throw Error("invalid panel range");
@@ -158,6 +212,28 @@ function checker(angles=256,oldDegrees=1,panelSpecification=null) {
   return {group,area,axisDot:axis[0],flux,separation,gain,areaAt866:sum(Q(866,1000)),areaAt830:sum(Q(83,100))};
  }
 
+
+ const fourth=polarOutletGeometry(g,active);
+ function fourthLocal(lo,hi,den,initial=false){
+  return fourth(lo,hi,den,initial).map(list=>list.map((row,i)=>integerBox(row,i)));
+ }
+ function fourthPolar(lo,hi,den,steps=700,initial=false){
+  const pose=relative(timeRange(lo,hi,den),steps),axis=cross(pose.N,pose.e),local=fourth(lo,hi,den,initial);
+  const cap=[initial?0:Infinity,initial?0:Infinity],waist=[...cap],boxes=[[],[]];
+  for(const side of initial?[0]:[0,1]){
+   for(const xyz of local[side]){
+    const q=pose.C.map((w,i)=>add(w,add(mul(xyz[0],pose.e[i]),add(mul(xyz[1],pose.N[i]),mul(xyz[2],axis[i])))));
+    const z=hem.compare(q,side?1:-1,initial),rad=root(add(sq(q[1]),sq(q[2]))),oldR=add(one,scale(R,initial||side?-1:1));
+    const wd=root(add(sq(q[0]),sq(initial?add(rad,oldR):sub(rad,oldR))));
+    cap[side]=initial?Math.max(cap[side],z):Math.min(cap[side],z);
+    waist[side]=initial?Math.max(waist[side],wd[1]):Math.min(waist[side],wd[0]);
+    boxes[side].push(integerBox(q,boxes[side].length));
+   }
+  }
+  const stats=(initial?[0]:[0,1]).map(d=>certifyPair(tree(boxes[d]),fixed[initial?0:1-d],initial,initial?6917700:1740010));
+  const worst=initial?Math.max(cap[0],waist[0]):Math.min(...cap,...waist);
+  return {stats,waist,cap,pending:stats.some(v=>v.pending)||(initial?worst>=6.9177:worst<=1.74001)};
+ }
  function materialArcLimits(){
   const anglesAt=[startAngle,endAngle];
   return nc.map((points,i)=>anglesAt.map((angle,b)=>{
@@ -204,7 +280,7 @@ function checker(angles=256,oldDegrees=1,panelSpecification=null) {
    for(const v of edgeLists[j]){const d=cmp(v,n);if(d<0)a0=add(a0,v.length);else if(d===0)extra=add(extra,v.length);}
    return [a0[0],add(a0,extra)[1]];
   }
-  const gaps=[[2.45,3.28],[3.38,3.46]].map(x=>({target:x,left:-Infinity,right:Infinity}));
+  const gaps=[[2.45,3.28],[3.38,3.46],[5.295,5.345]].map(x=>({target:x,left:-Infinity,right:Infinity}));
   let count=0;
   for(let j=0;j+1<edgeLists.length;j++)for(const n of [...edgeLists[j],...edgeLists[j+1]]){
    const theta=angle(n),b=[range(j,n,theta),range(j+1,n,theta)],l=Math.min(b[0][0],b[1][0]),u=Math.max(b[0][1],b[1][1]);
@@ -235,7 +311,7 @@ function checker(angles=256,oldDegrees=1,panelSpecification=null) {
   return out;
  }
 
- return {run,firstAxisProjection,diskSeparation,referenceFlux,materialArcLimits,panelCenterBoxes,rigidArcLimits};
+ return {run,firstAxisProjection,diskSeparation,referenceFlux,materialArcLimits,panelCenterBoxes,rigidArcLimits,fourthLocal,fourthPolar};
 }
 
 function coverGroup(group,maxDepth=12,steps=900,check=checker()){

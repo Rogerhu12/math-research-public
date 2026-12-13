@@ -4,7 +4,7 @@ const {certifiedBase,makeSharedLatitudeTable}=require('./r940_check_the_complete
 const {relativeTongueTable}=require('./r940_attach_a_positive_width_material_arm_with_six_terminal_rigid_motion_controls_to_the_revised_screw.js');
 const {tree}=require('./r940_turn_the_actual_circular_throat_outward_through_negative_curvature_to_two_flat_material_wings.js');
 
-function screwChecker(F=768,steps=10,angles=180,specification=[70,220,600]){
+function screwChecker(F=768,steps=10,angles=180,specification=[70,220,600],outlet=false){
  const {base,cfg}=certifiedBase(),g=base.g,{I,Q,pi,add,sub,mul,div,scale,sq,root,trig}=g;
  const b=makeSharedLatitudeTable(base,F,steps),panels=polar(angles,1,specification),rad=Q(87,100),a=Q(9,10);
  const sn=trig(div(pi,I(60)),false),cs=trig(div(pi,I(60)),true);
@@ -22,12 +22,24 @@ function screwChecker(F=768,steps=10,angles=180,specification=[70,220,600]){
   const A=unit(t.anchor.T.map((x,j)=>sub(x,mul(rad,t.anchor.Np[j])))),U=cross(A,N);
   const E=A.map((v,j)=>add(mul(cs,v),mul(sn,U[j]))),e=A.map((v,j)=>sub(mul(cs,U[j]),mul(sn,v)));
   const C=t.anchor.v[0].map((v,j)=>sub(v,mul(a,N[j])));
-  const boxes=[[],[]],newBoxes=panels.panelCenterBoxes(lo,hi,den,initial);
-  function put(v,side,tag){
-   const d=v.map((x,j)=>sub(x,C[j]));boxes[side].push(integerBox([dot(e,d),dot(N,d),dot(E,d)],tag));
-  }
+  const boxes=[[],[]],newBoxes=outlet?panels.fourthLocal(lo,hi,den,initial):panels.panelCenterBoxes(lo,hi,den,initial);
+  function project(v){const q=v.map((x,j)=>sub(x,C[j]));return [dot(e,q),dot(N,q),dot(E,q)];}
+  function put(v,side,tag){boxes[side].push(integerBox(project(v),tag));}
   for(const side of initial?[0]:[0,1]){
-   for(let i=0;i<F;i++)put(t.world[i].v[side?1:2],side,[i,-1]);
+   for(let i=0;i<F;i++){
+    const old=t.world[i],mid=t.midpoints[i],sign=side?1:-1;
+    if(!outlet){put(old.v[side?1:2],side,[i,-1]);continue;}
+    const q=project(old.v[side?1:2]),qm=project(mid.v[side?1:2]);
+    const cap=div(root(old.T.map(sq).reduce(add)),Q(92,100))[1];
+    const dn=old.Np.map(x=>[Math.max(-cap,x[0]),Math.min(cap,x[1])]);
+    if(dn.some(x=>x[0]>x[1]))throw Error('normal-derivative range');
+    const derivative=old.T.map((x,j)=>add(x,mul(scale(rad,sign),dn[j])));
+    const deriv=[e,N,E].map(a=>dot(a,derivative)),ds=mul(t.dt,[-.5,.5]);
+    const centered=qm.map((x,j)=>add(x,mul(ds,deriv[j])));
+    const bound=q.map((x,j)=>[Math.max(x[0],centered[j][0]),Math.min(x[1],centered[j][1])]);
+    if(bound.some(x=>x[0]>x[1]))throw Error('inconsistent centered projection');
+    boxes[side].push(integerBox(bound,[i,-1]));
+   }
    for(let k=0;k<24;k++){
     const s=mul(Q(805,1000),[Q(k,24)[0],Q(k+1,24)[1]]),ph=mul(t.H.om,s),co=trig(ph,true),si=trig(ph,false);
     for(let i=311*F/384;i<348*F/384;i++){
@@ -66,9 +78,16 @@ if(require.main===module){
   const p=polar(180,1,[70,220,600]);
   console.log(JSON.stringify({arc:p.materialArcLimits(),circular:p.rigidArcLimits()}));
  }
- else if(mode==='fixed'||mode==='screw'){
-  const j=Number(process.argv[3]),test=mode==='fixed'?polar(180,1,[70,220,600]):screwChecker(j<17?768:1536,j<17?10:12);
-  console.log(JSON.stringify(cover(j,mode,test)));
- }else throw Error('choose arc, fixed or screw');
+ else if(['fixed','screw','outlet-fixed','outlet-screw'].includes(mode)){
+  const j=Number(process.argv[3]),outlet=mode.startsWith('outlet-'),kind=outlet?mode.slice(7):mode;
+  let test;
+  if(kind==='fixed'){
+   const p=polar(outlet?90:180,1,[70,220,600]);
+   test=outlet?{run:(lo,hi,den,steps,init)=>p.fourthPolar(lo,hi,den,steps,init)}:p;
+  }else if(outlet){
+   test=screwChecker(j<21?1536:3072,j<12?10:j<21?12:16,90,[70,220,600],true);
+  }else test=screwChecker(j<17?768:1536,j<17?10:12);
+  console.log(JSON.stringify(cover(j,kind,test)));
+ }else throw Error('choose arc, fixed, screw, outlet-fixed or outlet-screw');
 }
 module.exports={screwChecker,cover};
