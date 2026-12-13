@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：47533244f1ea8d8067a4cbc4940ea09eae2c3c9b。
+最近已读公开根与本题 README 的提交：c91ece80b56ce99ba8cd49b7a5d41133d65fd28a。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -14,7 +14,7 @@
 
 [八块同中面](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md) 同569504足首七层65.62 ppm，分开近端步44.6123、广义Hessian 62.1100，焦.993649/.995816。续密角。 [三姿逐点旋转弧](results/R940-even-a-single-intermediate-frame-exactly-on-the-pointwise-short-rotation-arc-is-rigid.md) 无时间正则假设，中标架逐点取短弧严格内点即全刚。共轴异姿需三种二阶碰合。续放转轴的实位插值。
 
-[十七姿内标2](results/R940-pointwise-certificates-on-the-seventeen-position-physical-fields-at-seven-and-eight-levels.md) 新7、8场任靶至少50.6496、41.8716 ppm，标2在v=.0153的管上限.296820、.297014。续变动场。
+[三镜样条整纬](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 射击初形续至材比采样.300249，径向靶偏差.04087，.297焦因子1.0843；.16293处仍204 ppm。续异侧标。
 
 [未配准中面到单一g](results/R940-one-fixed-metric-from-unmarked-physical-targets-with-sharp-first-order-transfer-price.md) 位集合距/R=e≤1/2，移标长对数代价≤e+e³/(6−6e²)，一阶尖锐。整列0.9 ppm加换靶尾和≤4.9e−8即守1 ppm；待实证尾和。
 

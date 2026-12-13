@@ -478,3 +478,5 @@
 - 2026-12-13 13:16:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 [奇异行全频定号](results/R940-the-singular-polar-pair-separates-at-every-mode-including-a-radial-mean-test.md) 任意0<μ<1，首个分数项在每个非负频非零，含均值；真极盘独控两偶均值。续放宽准备条件。
 
 - 2026-12-13 13:16:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [定角迟弯与整双端帽](results/R940-delaying-a-fixed-turn-with-both-whole-terminal-caps-and-all-spatial-tests.md) 双臂各迟0至2.20，D₀<9.953、管>1、材>3.014、像>1.643。双端帽、中筒和低带同靶且任路付两端法角，另负墙>43.93。余四侧盘。
+
+- 2026-12-13 13:17:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[三镜样条整纬](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 射击初形续至材比采样.300249，径向靶偏差.04087，.297焦因子1.0843；.16293处仍204 ppm。续异侧标。 改本仓库 .github/workflows/arclength-oval-direct-physical-positions.yml 用同一控制组直接生成平腰与换侧初形并计算真实各纬。
