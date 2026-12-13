@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 8bb4d74bed6da28a57d366e0b4297f5d039a0c70
+Latest README comparison: 4dcd1e75dfc1ee0b659d50d8c394b1d2cf053c34
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/c8c15483ff608638a69a59e4fa9f28067276ce92/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -59,3 +59,5 @@ Latest README comparison: 8bb4d74bed6da28a57d366e0b4297f5d039a0c70
 [R3158](results/R3158-initial-jacobi-test-and-curvature-reversal.md) R3154 的正横测度族满足固定初度量的 Jacobi 端值条件，移动曲率由二次式给出，两曲率的加权差必须反号。
 
 [R3162](results/R3162-whole-movie-price-below-25-81-with-fourteen-accurate-positions.md) 在 R2698 初面重标材料后，十四姿、末段和中央达标弧可同时保留，整程厚度不变，误差上界降至 25.81 ppb。
+
+[R3157](results/R3157-two-extensions-of-the-same-physical-quartic.md) R2698 中央达标闭弧扩至 [.6968020049151551,.7033229950848449]，新增两侧各 <.007885 ppb，接回保十四姿及 R3162 整程界。
