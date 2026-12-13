@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-common-ramification-needed-to-lower-the-real-quadratic-conductor**](results/R2119-common-ramification-needed-to-lower-the-real-quadratic-conductor.md) 已证明。双实际域的乘积导子 D 与共同分歧 M 满足 log_U D+C log M loglog U/log² U≥8√e−o(1)。允许短负素数在指数 a 以下完全任意，Vinogradov 指数只损 O(a)。
+
+共同分歧可以远大于 exp(log² U/loglog U)，且单一实际域没有非平凡偶符号 用两系数行列式条件研究不依赖共同分歧的实二次导子下界
+
 [**R2119-full-scalar-depth-and-counting-small-ordinary-frobenius-fields**](results/R2119-full-scalar-depth-and-counting-small-ordinary-frobenius-fields.md) 已证明。任意多域与任意大判别式，普通模型真迹 a 和判别式分解 −Db² 在外陪集与非惰性旋转处分担完整层数。全部 D≤Z 且所收层积≥U 的素数计数≪3^ω(P) X√Z/U。
 
 单个 p 在短素数区间仍可能所有普通 Frobenius 域都让 p 惰，且原商号全正 把完整标量深度与增长次角特征估计合用，缩小低判别式普通约化的剩余支撑
