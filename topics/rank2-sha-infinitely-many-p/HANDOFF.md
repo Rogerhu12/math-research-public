@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：2250717c102a9f6202b4576b739c0c70ead6d2bb
+最近读过的提交：f0c539ad8a7e8b991155ffbb706eae21e5dd7e16
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2806：The ordinary class group on one division point and roots of unity detects every extra rational Selmer direction
-
-只用一个已知点的 $n$ 除点和单位根即可。此域次数至多 $n^2\varphi(n)$，标记通常类群有 $s-2$ 个长度至少 $m-c(P,p)$ 的循环商。[完整证明](results/R2806-the-ordinary-class-group-on-one-division-point-and-roots-of-unity-detects-every-extra-rational-selmer-direction.md)。
-
 ### R2807：Only boundedly many long angular shells per primary factor and a cubic height bound for the exact original self reading
 
 原自值由 $O(q\omega(L))$ 个壳恢复，超线性下标至多 $O(\omega(L))$ 个。真实代数乘积高度 $O_\epsilon(q^{3+\epsilon})$。[完整证明](results/R2807-only-boundedly-many-long-angular-shells-per-primary-factor-and-a-cubic-height-bound-for-the-exact-original-self-reading.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2808：One signed identity of actual Heegner points on every mixed conductor in an infinite tower
 
 在无限混合塔所有混合导子上，真 Heegner 点的关系共有一个符号、相容平移与固定整清分母，含低导子角色的整 Euler 修正。[完整证明](results/R2808-one-signed-identity-of-actual-heegner-points-on-every-mixed-conductor-in-an-infinite-tower.md)。
+
+### R2809：Many distinct minimal fields at the quarter-height threshold with simultaneous discriminant and new-point gaps
+
+固定有界幂次 $n=p^a$ 的有理 CM 非零通常类（周期 $n$），在像高 $\frac14 n\log n+O_E(n)$ 和根判别式 $O_E(n)$ 同时成立时仍有指数多个独立最小点域，每域所有新椭圆点高度 $\gg_\epsilon n^{-\epsilon}$。[完整证明](results/R2809-many-distinct-minimal-fields-at-the-quarter-height-threshold-with-simultaneous-discriminant-and-new-point-gaps.md)。
