@@ -247,3 +247,5 @@
 - R940 已证明 [高U实宽双壁](results/R940-macroscopic-exact-walls-up-to-the-roof-of-the-U-by-uniform-hyperbolic-scaling.md) A=.62、H=.96，内负外平精确宽可达1.80，双帽加整横带精确，D₀<5.18、管>.53、材≥1.6125、像>.12。余单个上盖四分盘。
 
 - [斜周期环面的均曲率共振与无限模逆构造](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 已证有限角均曲率必环境旋转；自由高模重建仅留零均角方程、零点和双刚姿周期。
+
+- R940 已证明 [上盖转向预算](results/R940-charging-the-conormal-turn-along-a-material-diagonal-through-the-U-roof.md) 测地线法向同转价，1 ppm 仍强制原初盖 A=.62 两组 τ>.450、.475。取较窄壁并重做初上盖。

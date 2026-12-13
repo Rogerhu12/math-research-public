@@ -148,3 +148,5 @@
 - 2026-12-13 07:16:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 [高U实宽双壁](results/R940-macroscopic-exact-walls-up-to-the-roof-of-the-U-by-uniform-hyperbolic-scaling.md) A=.62、H=.96，内负外平精确宽可达1.80，双帽加整横带精确，D₀<5.18、管>.53、材≥1.6125、像>.12。余单个上盖四分盘。
 
 - 2026-12-13 01:59:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
+
+- 2026-12-13 07:24:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 [上盖转向预算](results/R940-charging-the-conormal-turn-along-a-material-diagonal-through-the-U-roof.md) 测地线法向同转价，1 ppm 仍强制原初盖 A=.62 两组 τ>.450、.475。取较窄壁并重做初上盖。 续推进整体上盖。
