@@ -38,10 +38,6 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 
 ## 新增数学结论
 
-### R3241：Cancellation of one Picard–Fuchs solution in the original heat primitive and the exact two local radii
-
-原热函数换到 $y^2=x^3+tx+1$ 的周期坐标后除掉第一周期平方根即为代数函数。原热原函数的 Euler 右端只剩第二周期的 $-3/2$ 次幂，普通和惯性的精确半径分别是 $p^{-1/(p-1)}$ 和 $p^{-1/(p(p+1))}$。原惯性首位由共振系数的第二位及其下项精确恢复。[完整证明](results/R3241-cancellation-of-one-picard-fuchs-solution-in-the-original-heat-primitive-and-the-exact-two-local-radii.md)。
-
 ### R3242：Simultaneous higher-level visibility of the entire original truncated Sha inside classical modular Jacobians and one compatible tower
 
 固定最优同源代表嵌入一个经典模 Jacobian 可使原通常截群全部可见。可在同一塔同时处理指定分裂素数组的全部深度，组外每个大素数上的核有限。[完整证明](results/R3242-simultaneous-higher-level-visibility-of-the-entire-original-truncated-sha-inside-classical-modular-jacobians-and-one-compatible-tower.md)。
@@ -49,3 +45,7 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 ### R3243：All iterated cyclic interval sums of a global integral presentation and the cost of recovering the original derivative
 
 全层相容的真轨道商整表示可使任意固定阶的循环区间和同时满足深度指数 $1/4$ 的系数界。[完整证明](results/R3243-all-iterated-cyclic-interval-sums-of-a-global-integral-presentation-and-the-cost-of-recovering-the-original-derivative.md)。
+
+### R3244：Almost every ordinary study prime has a short inert reduction with many actual Kummer values in every large set of first directions
+
+强射线相对密度一的研究素数各有 $p^{19/10}<q\ll p^{25/13}$ 的惰约化素数，同一 $q$ 上各大方向集均有大量真 Kummer 值。[完整证明](results/R3244-almost-every-ordinary-study-prime-has-a-short-inert-reduction-with-many-actual-kummer-values-in-every-large-set-of-first-directions.md)。
