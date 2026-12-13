@@ -402,3 +402,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - R940 已证明 [物理中面仅比位置，保全标](results/R940-true-labels-from-positions-alone-with-effective-whole-time-error-on-a-physical-target.md) 无导数比较，全时谱≤E+20u+152(E+7u)²、管≥R(1−u/2)，u=位差/R。足找C⁰连通合格姿集。
 
 - 已证明 [D 整环逐时逐点同面积元](results/R940-a-fixed-area-form-at-every-material-point-of-the-closed-large-motion-torus.md) 实改八盘，4313时间格828395高格夹值，相对体积流统一行列式。保D₀<9.996、全管≥1.0005、两位移>3.003/1.046及真同g>89.35。八盘余剪切。
+
+- R940 已证明 [未配准中面到单一g](results/R940-one-fixed-metric-from-unmarked-physical-targets-with-sharp-first-order-transfer-price.md) 位集合距/R=e≤1/2，移标长对数代价≤e+e³/(6−6e²)，一阶尖锐。整列0.9 ppm加换靶尾和≤4.9e−8即守1 ppm；待实证尾和。

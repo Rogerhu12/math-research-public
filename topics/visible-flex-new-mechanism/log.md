@@ -386,3 +386,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-13 04:58:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [D 整环逐时逐点同面积元](results/R940-a-fixed-area-form-at-every-material-point-of-the-closed-large-motion-torus.md) 实改八盘，4313时间格828395高格夹值，相对体积流统一行列式。保D₀<9.996、全管≥1.0005、两位移>3.003/1.046及真同g>89.35。八盘余剪切。
 
 - 2026-12-13 05:00:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 归拢 [此前开口](notes/2026-12-13-033-open-time-controls-and-the-rigid-branches.md)。改 .github/workflows/arclength-oval-direct-physical-positions.yml 载入首隙新三结与七层四量姿，分别实求首四段和全九独立姿的共享中面；先筛谱和焦再核全域。
+
+- 2026-12-13 05:02:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 [未配准中面到单一g](results/R940-one-fixed-metric-from-unmarked-physical-targets-with-sharp-first-order-transfer-price.md) 位集合距/R=e≤1/2，移标长对数代价≤e+e³/(6−6e²)，一阶尖锐。整列0.9 ppm加换靶尾和≤4.9e−8即守1 ppm；待实证尾和。
