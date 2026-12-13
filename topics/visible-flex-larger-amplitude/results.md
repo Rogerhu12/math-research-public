@@ -43,3 +43,5 @@
 - [R3330](results/R3330-same-phase-spread-over-all-material-directions.md) B 十六姿版真峰 >1.2227714 ppb。同一时刻两点夹住最佳逐时相似缩放的整程峰值，介于 1.2119834 和 1.3357 之间。
 
 - [R3244](results/R3244-independent-signed-positions-heights-and-labels.md) 原球早段三十位置、十四法高、十四标号可分组按独立符号组合，保全程厚度，度量检验降至分段 31 或 19 次。
+
+- [R3334](results/R3334-one-accurate-physical-arc-on-every-b-level.md) 固定 B 初面在 [.697,.703125] 整球真峰由 >100 经 (2,26.2) 到 <.00973 ppb。三档厚度通过，末档已可接入七级全时运动。
