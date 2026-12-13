@@ -1,5 +1,7 @@
 # All eight native cubic characters of the ordinary division field and the nonatomic relative class number distribution
 
+This is a supplement to R2622 and R2614. R2622 already proves density-one vanishing of the whole exponent-three tame subgroup and the propagation for genuinely mixed characters, inside its stronger, auxiliary-marked sextic theorem. R2614 already proves the nonatomic Euler-product and discrete-value argument, including the density-one class-number conclusion for $K T_p$. The proofs of these statements below are included for verification. The additional input here is the fixed class with $p\equiv4\bmod9$ on which the **actual CM unit correction at 5** makes the opposite cubic Frobenius nontrivial. R2622 uses $p\equiv1\bmod36$ and obtains trivial opposite cubic Frobenius. This difference removes the four pure cubic positions on both entire wild axes and gives the transfer identification for the whole cubic packet at every pair of wild depths.
+
 Let $K=\mathbf Q(\zeta_3)$ and $E:y^2=x^3+225$. For a large split rational prime $p=\pi\bar\pi$, put $D_{a,b}=K(E[\pi^a],E[\bar\pi^b])$. Let $J\subset D_{1,1}$ be the maximal elementary abelian cubic subextension over $K$. Then
 
 1. For relative natural density one of these $p$, the **entire ordinary ideal $p$-class group of $J$ is zero**. Consequently all eight nontrivial tame characters of its group $C_3^2$ have zero component in the $p$-class group of $D_{1,1}$.
