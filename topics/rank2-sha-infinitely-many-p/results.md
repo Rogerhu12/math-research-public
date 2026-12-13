@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2854（The entire exterior commutator of strict usual marks and simultaneously unobstructed symmetric-square planes）**。非 CM 严格标记外积的二步类域实现行列式及对称平方两部，分别至多损失一、两条关系。存在秩至少一半的饱和格，同步保留其全部交叉对称平方。[完整证明](results/R2854-the-entire-exterior-commutator-of-strict-usual-marks-and-simultaneously-unobstructed-symmetric-square-planes.md)。
+
 - **R2853（Every regular first conductor tests the whole primary with one additional involution prime and the exact joint law of the two coefficients）**。第一导子可任取正则分裂素数。用原首项和一枚对合列混合项生成的理想，其最小赋值恰为通常群截断半长。依首项精度缩放旧变量而不缩放两个输入，得任意多行的独立截断密度律。[完整证明](results/R2853-every-regular-first-conductor-tests-the-whole-primary-with-one-additional-involution-prime-and-the-exact-joint-law-of-the-two-coefficients.md)。
 
 - **R2852（One global norm from an entire original angular compositum for a study-unit multiple of the cubic Brandt reading）**。固定 CM 函数之比在保留全原角域时，还可成为任意给定分裂角合成域的真全局范数，固定处仍读出单位倍原表。[完整证明](results/R2852-one-global-norm-from-an-entire-original-angular-compositum-for-a-study-unit-multiple-of-the-cubic-brandt-reading.md)。
