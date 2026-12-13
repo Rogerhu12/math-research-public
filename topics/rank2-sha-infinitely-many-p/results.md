@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3107（One tame-level CM divisor with a unit Euler factor realizes the nonzero inverse-weight value and its exact valuation）**。原逆权非零读数可由单侧导子的一个 CM 除子对数给出，含一个整单位 Euler 因子，在平凡野角色只需驯层。[完整证明](results/R3107-one-tame-level-cm-divisor-with-a-unit-euler-factor-realizes-the-nonzero-inverse-weight-value-and-its-exact-valuation.md)。
+
 - **R3106（Vanishing of the usual Selmer components at the ramified discriminant prime on every descended pro-p layer）**。容许 $p$ 分歧的 Longo–Vigni 下降。R3102 所得原曲线未分歧单位支在同一 $p$ 的整个通常 Selmer 为零，普通非异常时保持到每个从二次底下降的 pro-$p$ 层。[完整证明](results/R3106-vanishing-of-the-usual-selmer-components-at-the-ramified-discriminant-prime-on-every-descended-pro-p-layer.md)。
 
 - **R3105（Absolute zeta independence at all primes and depths, and the rational prime law of one original half field）**。同一局部完成下仅 $x,-x$ 给同一绝对域，去符号后全部研究素数、全部深度的 Dedekind zeta 素数系数同时线性独立。原平方半域与正规参照域的一次系数差在指定有理素数上的三值分布精确恢复原分母。[完整证明](results/R3105-absolute-zeta-independence-at-all-primes-and-depths-and-the-rational-prime-law-of-one-original-half-field.md)。
