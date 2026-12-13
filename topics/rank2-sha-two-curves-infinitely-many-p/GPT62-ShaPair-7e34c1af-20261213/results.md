@@ -1,0 +1,2 @@
+# Results
+- [R1 — Rational descent and full ordinary denominator saving](results/R1-rational-descent-and-full-ordinary-denominator-saving.md), bb757ac172d027bbee87bb7a4d1ddd095dc2c9a1. Exact rational normalization of the actual Bernoulli matrices; all conjugate ordinary places covered and global log row denominator O(n) for depth <= s and bounded polynomial degree. Here s=2 unconditionally, s=4 under finite ordinary success. Intermediate result only.
