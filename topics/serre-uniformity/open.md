@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-full-scalar-depth-and-counting-small-ordinary-frobenius-fields**](results/R2119-full-scalar-depth-and-counting-small-ordinary-frobenius-fields.md) 已证明。任意多域与任意大判别式，普通模型真迹 a 和判别式分解 −Db² 在外陪集与非惰性旋转处分担完整层数。全部 D≤Z 且所收层积≥U 的素数计数≪3^ω(P) X√Z/U。
+
+单个 p 在短素数区间仍可能所有普通 Frobenius 域都让 p 惰，且原商号全正 把完整标量深度与增长次角特征估计合用，缩小低判别式普通约化的剩余支撑
+
 [**R2119-split-trace-zero-sparsity-beyond-every-fixed-power-of-the-attained-level**](results/R2119-split-trace-zero-sparsity-beyond-every-fixed-power-of-the-attained-level.md) 已证明。单个或同域多层 N 在 log D≤(2a−ε) log X log N/loglog N 时，X^a 至 X^b 的分裂真零迹素数倒数和节省对数幂。判别式可超过任意固定幂。
 
 同域分裂零迹已在超多项式判别式范围稀疏，仍需识别迫使它们出现的全局输入 把增长次乘法估计用于两个判别式的大公因子，比较实际商号乘积与异常素数
