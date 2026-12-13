@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：328ff8d8fa2e32077ab4bb609bb93854cb486bc6。
+最近已读公开根与本题 README 的提交：5ca26bbe56b83d64629cb0ad131ee5bf5d4740cb。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -48,4 +48,4 @@
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
-[双桥中央短路](results/R940-the-opposite-live-bridges-require-a-longer-central-disk-even-after-releasing-all-high-end-labels.md) 四钟实桥间初路<8.94、末高标距>9.766，放开两头仍须改中央盘或节。续单桥。
+[低曲尾单活桥全硬弦](results/R940-one-live-middle-bridge-and-all-hard-chords-on-a-rounded-U-with-an-active-low-curvature-tail.md) 两帽两墙和非刚桥共g，轴率变.45，整时对初内距弦价任小，D₀<9.98 管>1 材>3.023 像>1.08，面积形、体积、总均曲守。余四盘。
