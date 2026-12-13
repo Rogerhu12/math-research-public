@@ -55,3 +55,5 @@
 - [R3092](results/R3092-independent-static-inverse-labels.md) 初面切向逆标和 R3088 可逐时独立选取，给出达到 .01 ppb 的仿射充分条件，尚待求解。
 
 - [R3095](results/R3095-inverse-normal-reference.md) R2698 十钟版改动支撑外，可直接在 B 标号定价，保留法向高度的梯度平方项，误差小于 .000010 ppb。
+
+- [R3062](results/R3062-all-three-joint-positions-in-a-thick-motion.md) R2958 初面已有三钟同时达标，嵌入同一全程 reach>.3307、误差<180.2 ppb 的物面运动。
