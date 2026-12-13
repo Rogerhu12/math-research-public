@@ -1,4 +1,11 @@
 {
- "decimals": 92,
- "entry": "outward-rounded dual columns for the ninth row"
+ "input": [
+  "1270d293871b52997ff88093e3fc470f7d5541f93f9e3de7d1abc358afd42a71",
+  "b2cebc86e7bbde473b0136df6d9ee3943034cef896a2e78af6e9a69c0b9e17ca",
+  "3e8902acd9b166ce052f593d73dc1deeacd433991055126544bc8c79fc35d709",
+  "0e64da3e6681e7d298312282b505040728fb34bda8b92b1dec9efa35cd0a4d98"
+ ],
+ "trials": 119,
+ "steps": 48,
+ "seconds": 7000
 }
