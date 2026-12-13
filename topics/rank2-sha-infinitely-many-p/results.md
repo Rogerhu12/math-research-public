@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3286（The integral cyclotomic Tamagawa quotient, all higher Fitting ideals and recovery of the full original Iwasawa module from one native Steinberg matrix）**。全圆分 Iwasawa 伴随模满射到各个正标记的局部 Tamagawa 模之和。新形式基域 Selmer 零时，一枚整表示矩阵扣除局部因子后模 $p^a$ 恢复原整圆分模。[完整证明](results/R3286-the-integral-cyclotomic-tamagawa-quotient-all-higher-fitting-ideals-and-recovery-of-the-full-original-iwasawa-module-from-one-native-steinberg-matrix.md)。
+
 - **R3285（Two fixed cusp arcs on full integral homology and the exact common denominator of rational resolvent intersections）**。两条固定端点路径在全正 Betti 同调上给有理交数。取同一个好素数算子及其偶次幂，两个整行列式比的既约分母最大公因数恰是 $\prod p^{(2ba_p-\ell\Sha[p^{a_p}])_+}$。无需新旧格分解参与计算。$b=1$ 时每个公因子素数均给原通常主部有限。[完整证明](results/R3285-two-fixed-cusp-arcs-on-full-integral-homology-and-the-exact-common-denominator-of-rational-resolvent-intersections.md)。
 
 - **R3284（The opposite part of a true inert derivative is the unique ramified class of one fixed weight-four form at every study precision）**。一个真正惰性导数的相反分量在各个研究精度下实现为同一个固定权四形式的唯一指定分歧类。[完整证明](results/R3284-the-opposite-part-of-a-true-inert-derivative-is-the-unique-ramified-class-of-one-fixed-weight-four-form-at-every-study-precision.md)。
