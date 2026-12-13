@@ -49,3 +49,5 @@
 - [R3436](results/R3436-three-simultaneous-changes-to-the-full-motion.md) R2151 原球 393 钟全程 1.02220125<E<1.035890958 ppb，真峰再降 >.0119986。
 
 - [R3530](results/R3530-fifteen-strict-decreases-on-the-original-b-metric.md) 原 B 同初面十六级、十五次全程严格下降，.47086<M<.476451 ppb，真降 >.007262。
+
+- [R3538](results/R3538-recover-the-interior-622-map-on-the-closer-initial-sphere.md) R3526 的同一初面已过 .622、.972、1 三姿及其邻域，十次全程真降保持，新增连接 <.038 ppb。
