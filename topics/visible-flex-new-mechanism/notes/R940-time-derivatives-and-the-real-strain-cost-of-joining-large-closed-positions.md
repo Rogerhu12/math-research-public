@@ -140,3 +140,22 @@ At 147 by 133 sites use the same two measured functions and scaled derivatives a
 |10|0.156116|0.100313|0.315750|0.00607667|1.38937|13.0629|
 
 The best peak comes from position-3.npz SHA-256 ce14876e5acd7a40012cc1af643e900dae5a164f9d9d3f80cf6c9c80db637da1. At the larger amplitude of position-8.npz, SHA-256 0e4b508b5bc693eb0761c466c1f329c6f47d3b164827efcdeb854ef20c934f5c, the sampled focal radius is again adequate but the metric peak is over 150 ppm. At the terminal position-10.npz SHA-256 c80920dce160c421a259059e2096f3905821625c700c3f9d3c2aa9d158d60171 the squared meridian speed drops below .0061. The last decrease in the cost uses severe compression of the meridian coordinate. The largest deviation in fields 3, 6 and 10 occurs at the waist near the first axis. These results motivate the denser angular knots there, a floor on meridian speed and evaluation with new sites. Neither a continuous check nor a genuine change of unmarked image has been made here.
+
+## Static quadrant passing one ppm at all 143232 evaluation sites
+
+**Numerical evidence.** Use [the waist-refined Cartesian sphere fit](https://github.com/Rogerhu12/math-research-public/blob/462fee956c658e4df349c7742044178bc4afc7cc/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/462fee956c658e4df349c7742044178bc4afc7cc/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49124493499, archive 16679999478 SHA-256 47684ab1641fab0e311217341731f9b5c422143adf1dd60ffe32864729c00b44. Use the same fine JS input as in the previous quintic solver. Fit 11909 variables with 64 meridian and 62 quadrant intervals. If $u$ is the equispaced angular knot in radians, use $u-.13\sin(2u)-.076\sin(4u)$. Use the nonuniform meridian knots in prepare. The fitting grid uses thirds of both sets of spans. Penalize the three Gram entries with the common amplitude $1+2.5a+1.75b+2.5ab$, $a=\exp(-v/.021)$, $b=\exp(-\theta/.132)$, and reject squared meridian speed below .52 on the first axis. The evaluation grid uses sixths of every span. The Gram comparison on each additional radial line uses the same angular thirds to evaluate the metric functions there. Thus the comparison tensor for each fitted shape can be defined at every $v$ independently of evaluation mesh. All numbers below are on the larger grid.
+
+| field | marked / diameter | local focal / diameter | min support | RMS ppm | max ppm |
+|---|---|---|---|---|---|
+| 0 | 0.15408859 | 0.10035649 | 0.3470689 | 0.499315 | 3.112367 |
+| 1 | 0.15509589 | 0.10035876 | 0.3457054 | 0.363554 | 2.105937 |
+| 2 | 0.15509787 | 0.10035747 | 0.3454221 | 0.159887 | 1.025207 |
+| 3 | 0.15511246 | 0.10035876 | 0.3450794 | 0.115203 | 0.760797 |
+| 4 | 0.15510825 | 0.10035927 | 0.3449783 | 0.098120 | 0.755037 |
+| 5 | 0.15697950 | 0.10035735 | 0.3431970 | 0.561913 | 4.218436 |
+| 6 | 0.15693273 | 0.10040548 | 0.3431101 | 0.229656 | 1.545901 |
+| 7 | 0.15666788 | 0.10041361 | 0.3436738 | 0.152505 | 1.153171 |
+| 8 | 0.15927139 | 0.10031553 | 0.3373720 | 1.801029 | 12.158125 |
+| 9 | 0.15896221 | 0.10030974 | 0.3372378 | 1.042529 | 7.427828 |
+
+Field 4 is position-4.npz SHA-256 e00cff379148ece9d9d0da52c2da277bf984f7d0997e1f37bedf0abc04919398. Its axis difference is .45268920726 and sampled enclosing diameter 2.91853718052. The largest error occurs at $(v,\theta)=(.1231405483742,.4176567010849)$. Field 3, position-3.npz SHA-256 55744480d84ba91bd2140b95800fc82c92624f48e454eaa45332e5b277ad2ee1, has a slightly larger marked ratio and also passes at these sites. The endpoint pole itself is omitted. This is a check on frozen fields only at the indicated sites. There is no supremum or tube certificate and no fixed-metric refinement evidence. The quarter translation of one such shape would still have identical unmarked image and about half the required marked motion. The nearby higher target 7 still fails the sampled tolerance.
