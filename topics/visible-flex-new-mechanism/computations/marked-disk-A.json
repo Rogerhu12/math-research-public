@@ -1,34 +1,36 @@
 {
- "title": "把二阶闭合做成真实小幅运动并验三阶均量",
+ "title": "用Hopf系数的弱一次误差给每小盘负端高斯亏的尖锐二次下界",
  "edits": [
   {
+   "path": "results/R940-a-sharp-quadratic-lower-bound-for-the-mean-gauss-deficit-on-every-small-disk.md",
+   "text": "# The mean deficit from the extreme negative Gauss curvature is at least quadratic\n\n**Proved.** Work on a compact subpatch of a conformal $C^{1,1}$ immersion in space with $G=e^{2\\lambda}|dz|^2$, $\\lambda$ Lipschitz, and $-kI\\le S\\le kI$ a.e., $k>0$. Uniformly on sufficiently small coordinate disks,\n$$\n             \\dashint_{B_r} (K+k^2)\\,dx\\,dy \\ \\ge\\ c r^2.               \\tag{1}\n$$\nThe constants can be taken from the local upper and lower metric bounds, the Lipschitz bound and $k$. Physical area gives an equivalent bound. Contained comparable coordinate disks give the same order for small intrinsic balls. This estimate needs neither equilibrium nor saturation. The power is sharp even for smooth closed surfaces with reach $1/k$.\n\nFor a [doubly saturated selection](./R940-the-selected-thick-peak-can-be-forced-to-have-both-principal-curvatures-extremal-almost-everywhere.md) one has $K+k^2=2k^2{\\bf1}_{\\{S=\\pm kI\\}}$. Consequently **every** such disk contains area at least $c' r^4$ of the two spherical values combined. This applies to the same surfaces as the pressure tests, without any new choice of the objective. The set of those values need not contain a spherical open piece by this argument.\n\n## Weak equations at the disk scale\n\nTake $B=GS$ and define\n$$\n      H=\\tfrac12\\operatorname{tr}S,\\qquad\n      q=\\tfrac12(B_{11}-B_{22})-i B_{12},\\qquad D=k^2+K .\n$$\nFor the two principal curvatures in $[-k,k]$, multiplication of their two distances to the same endpoint shows that\n$$\n     2k|H|\\le D,\\qquad 0\\le k-e^{-2\\lambda}|q|\\le D/k .\n$$\nIndeed $e^{-4\\lambda}|q|^2=H^2-K$. With $\\partial=(\\partial_x-i\\partial_y)/2$ and its conjugate $\\bar\\partial$, the equations are\n$$\n     \\bar\\partial q=e^{2\\lambda}\\partial H,\\qquad\n     \\Delta\\lambda=-e^{2\\lambda}K.\n$$\nFor the first, the ordinary Codazzi differences are $B_{11,y}-B_{12,x}=2e^{2\\lambda}H\\lambda_y$ and $B_{22,x}-B_{12,y}=2e^{2\\lambda}H\\lambda_x$. The equations hold distributionally. In local smooth approximations by convolution the second derivatives converge strongly in every finite $L^p$ and stay bounded. Pass first in Gauss and Codazzi in general coordinates (connection derivatives taken distributionally), then use the conformal connection for the limiting metric. Products of Lipschitz coefficients with differentiated bounded functions are taken by the product rule.\n\nPull $q,H,\\lambda,D,K$ back as functions to the unit disk by $z=z_0+r w$, with no component scaling. The first equation stays the same, while the right side of the second acquires $r^2$. Put $m=\\int_{|w|<1}D(w)\\,dw$ with plane area understood. In what follows constants do not depend on the disk. We can assume $m$ is smaller than a fixed positive threshold, since otherwise (1) is immediate for $r\\le1$.\n\n## Holomorphic replacement with a linear weak error\n\nFix a smooth cutoff $\\chi$ supported in the unit disk and equal to one on the disk of radius $3/4$. Set\n$$\n      F=\\chi e^{2\\lambda}H,\\quad J=-\\partial(\\chi e^{2\\lambda})H,\n      \\qquad v=\\partial P*F+P*J,\\qquad P(w)=1/(\\pi w).\n$$\nHere $P$ is the fundamental solution of $\\bar\\partial$ (integrate on the complement of a shrinking centered disk). The functions $F,J$ have summed $L^1$ norm at most $Cm$ and are bounded by $C$, so their $L^2$ norms are at most $C\\sqrt m$. Thus on the disk of radius $3/4$, $f=q-v$ is holomorphic and\n$$\n \\|v\\|_2^2\\le C m,\\qquad\n \\left|\\int v\\psi\\right|\\le C m\\|\\psi\\|_{C^1}\n                    \\quad(\\psi\\in C^1_c(B_{3/4})).                     \\tag{2}\n$$\nIn detail, $\\partial P*$ has Fourier multiplier of modulus one off the origin, and the other kernel can be restricted to the integrable part $|w|\\le 2$ for the local $L^2$ estimate. For the second bound move the derivative onto $\\psi$ and use that same integrability. Holomorphy follows by mollifying the weak equation and taking the interior limit using the local $L^2$ bound.\n\nIn particular $f$ and its first derivatives are uniformly bounded on $B_{2/3}$ by the interior holomorphic estimates. Its modulus on $B_{1/2}$ is bounded below by a fixed positive constant for small $m$. Indeed\n$$\n          \\int_{B_{2/3}} (|f|-k e^{2\\lambda})^2\\le C m .\n$$\nA violation of the lower bound would force a fixed-size disk with discrepancy bounded below, using the derivative bound and the fixed positive lower bound on $k e^{2\\lambda}$.\n\n## Testing the logarithm\n\nFix any nonnegative nonzero $\\eta\\in C^\\infty_c(B_{1/2})$. The bounded scalar $a=k e^{2\\lambda}$ and $|f|$ are both separated from zero. Uniformly on this smaller disk,\n$$\n  \\log a-\\log|f|=\\operatorname{Re}(v/f)+O(|v|^2+D).\n$$\nFor example expand $\\tfrac12\\log(a^2/|f|^2)$ at ratio one, substitute $a^2=|f+v|^2+O(D)$ and use boundedness. No logarithm of the actual Hopf coefficient at its zeros is needed. Test against $\\Delta\\eta$. The term linear in $v$ costs $O(m)$ by (2) with $\\psi=(\\Delta\\eta)/f$, and the rest costs $O(m)$ as well. Since $\\log|f|$ is harmonic there, the rescaled Gauss equation gives\n$$\n  C m\\ \\ge\\ \\left|\\int (\\Delta\\eta)(\\log k+2\\lambda)\\right|\n         =2r^2\\left|\\int\\eta e^{2\\lambda}(k^2-D)\\right|\n         \\ \\ge\\ c_0 r^2 .\n$$\nThe last step holds upon decreasing the fixed threshold on $m$. This proves (1). Keeping the weak bound in (2) avoids a loss from estimating a singular integral by an absolute first moment.\n\n## Sharpness\n\nTake the torus of revolution with generating circle of radius $R=1/k$ centered at cylindrical radius $2R$, height zero. A point off the axis with cylindrical coordinates $(s,\\theta,z)$ has unique nearest point unless $(s-2R,z)=(0,0)$, by first minimizing in azimuth and then in the generating plane. The exception has distance $R$ and the axis has distance at least $R$. Thus the reach is $R$. At meridian angle $\\alpha$ from the outward horizontal radius,\n$$\n             K+k^2=k^2\\,\\frac{2(1+\\cos\\alpha)}{2+\\cos\\alpha}.\n$$\nThis vanishes quadratically at the inner equator. In smooth regular conformal coordinates the mean there is $O(r^2)$. This example fixes the exponent in the general inequality only. It is not a doubly saturated immersion or a motion.\n",
+   "op": "create",
+   "old": null
+  },
+  {
    "path": "results.md",
-   "text": "- 已证明 [双射击环面材一阶、无标二阶与三阶相容](results/R940-first-and-second-order-marked-and-unmarked-motion-on-the-shot-torus-and-the-next-angular-mean-condition.md) 真全管小幅族材差>30ε、去标>15ε²，谱误O(ε³)；同相二喷增益的三阶均量不合，换实物。",
+   "text": "- R940 已证明 [鞍极偏差尖锐下界](results/R940-a-sharp-quadratic-lower-bound-for-the-mean-gauss-deficit-on-every-small-disk.md) 双饱和峰在每个小r盘必有≥cr⁴面积的球值。任意管面平均K+k²≥cr²，环面内腰示阶尖锐。续查双号压力。",
    "op": "append",
    "old": null
   },
   {
    "path": "HANDOFF.md",
-   "text": "[双射击环面材一阶、无标二阶与三阶相容](results/R940-first-and-second-order-marked-and-unmarked-motion-on-the-shot-torus-and-the-next-angular-mean-condition.md) 真全管小幅族材差>30ε、去标>15ε²，谱误O(ε³)；同相二喷增益的三阶均量不合，换实物。",
+   "text": "[鞍极偏差尖锐下界](results/R940-a-sharp-quadratic-lower-bound-for-the-mean-gauss-deficit-on-every-small-disk.md) 双饱和峰在每个小r盘必有≥cr⁴面积的球值。任意管面平均K+k²≥cr²，环面内腰示阶尖锐。续查双号压力。",
    "op": "replace",
-   "old": "[同一厚环面二、四角谐波耦合严解](results/R940-a-validated-second-and-fourth-angular-return-on-one-thick-nonconvex-torus.md) 10⁻¹¹ 三维盒内唯一匹配，真 C² 物位移二阶度量无角依赖，外腰真一喷>15。 裸环D<11.852、reach≥1.187。续高阶、整管与非零幅。"
+   "old": "[同一受力峰物双主率全饱和](results/R940-the-selected-thick-peak-can-be-forced-to-have-both-principal-curvatures-extremal-almost-everywhere.md) 新增双偏置相位并用余行列式挡异号压力，保原频率，迫a.e. S²=k²I。仅余正负球值与双饱和鞍值的可测混合。"
   },
   {
    "path": "open.md",
-   "text": "[同一厚环面二、四角谐波耦合严解](results/R940-a-validated-second-and-fourth-angular-return-on-one-thick-nonconvex-torus.md) 10⁻¹¹ 三维盒内唯一匹配，真 C² 物位移二阶度量无角依赖，外腰真一喷>15。 裸环D<11.852、reach≥1.187。续高阶、整管与非零幅。 [双射击环面材一阶、无标二阶与三阶相容](results/R940-first-and-second-order-marked-and-unmarked-motion-on-the-shot-torus-and-the-next-angular-mean-condition.md) 真全管小幅族材差>30ε、去标>15ε²，谱误O(ε³)；同相二喷增益的三阶均量不合，换实物。",
+   "text": "正宽回接要同时检查内带谱和外带焦。 [鞍极偏差尖锐下界](results/R940-a-sharp-quadratic-lower-bound-for-the-mean-gauss-deficit-on-every-small-disk.md) 双饱和峰在每个小r盘必有≥cr⁴面积的球值。任意管面平均K+k²≥cr²，环面内腰示阶尖锐。续查双号压力。",
    "op": "replace",
-   "old": "[同一厚环面二、四角谐波耦合严解](results/R940-a-validated-second-and-fourth-angular-return-on-one-thick-nonconvex-torus.md) 10⁻¹¹ 三维盒内唯一匹配，真 C² 物位移二阶度量无角依赖，外腰真一喷>15。 裸环D<11.852、reach≥1.187。续高阶、整管与非零幅。"
+   "old": "正宽回接要同时检查内带谱和外带焦。"
   },
   {
    "path": "log.md",
-   "text": "- 2026-12-13 02:19:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [双射击环面材一阶、无标二阶与三阶相容](results/R940-first-and-second-order-marked-and-unmarked-motion-on-the-shot-torus-and-the-next-angular-mean-condition.md) 真全管小幅族材差>30ε、去标>15ε²，谱误O(ε³)；同相二喷增益的三阶均量不合，换实物。",
+   "text": "- 2026-12-13 02:26:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 [鞍极偏差尖锐下界](results/R940-a-sharp-quadratic-lower-bound-for-the-mean-gauss-deficit-on-every-small-disk.md) 双饱和峰在每个小r盘必有≥cr⁴面积的球值。任意管面平均K+k²≥cr²，环面内腰示阶尖锐。续查双号压力。 ",
    "op": "append",
    "old": null
   }
  ],
- "predecessors": [
-  "5ebb02616c6d5da8c1a1ee5840f302c5b73087d7",
-  "ffd016077b8e7234d8d787a0df9a90173e190437",
-  "098912c8a051fcd774902ab86f396b98820f6e9a"
- ]
+ "predecessors": []
 }
