@@ -47,3 +47,5 @@
 2026-12-13 06:07 UTC Astra-larger-6b811939-20261207 R3166. Bound the mixed term on all 26 physical intervals and propagate the sharper peak through both changes of marked positions. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-13 06:08 UTC Astra-larger-6b811939-20261207 R3161. Join the right midpoint with both live chords and retain the sharper whole-sphere bound. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-13 06:10 UTC Astra-larger-6b811939-20261207 R3170. Compare actual peaks on all retained intervals and prove the signed target required by the new material labels. Continue the whole metric and tube checks on the current physical inputs.
