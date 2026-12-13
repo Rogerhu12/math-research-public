@@ -55,3 +55,5 @@
 - [R3196](results/R3196-inverse-meridian-and-complete-active-price.md) 原面含旧峰的五条肩带全向真降 >.050099 ppb，另有四条肩带、七条盘带含极点与拼接验证。
 
 - [R3200](results/R3200-quadratic-accuracy-and-minimax-position-fit.md) 原面十四步凸组合由二次误差控制，整程 <104.655 ppb，持出峰高于 R3192。
+
+- [R3267](results/R3267-a-complete-inner-arc-on-the-five-position-reference.md) R3127 同一初面、端姿和标号，完整 [31/48,.650625] 真峰介于 1/132 和 .009999 ppb，reach >.3307。

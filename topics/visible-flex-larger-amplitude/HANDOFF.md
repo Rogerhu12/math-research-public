@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 198310a7278c2b433d61f1aa809bee248b3b0294
+Latest README comparison: 627f220105938c185f1b5c14494c158db742cc06
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/04293ebe3bf2613426b19ab738e96b02f4840fe8/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -37,3 +37,5 @@ Latest README comparison: 198310a7278c2b433d61f1aa809bee248b3b0294
 [R3196](results/R3196-inverse-meridian-and-complete-active-price.md) 原面含旧峰的五条肩带全向真降 >.050099 ppb，另有四条肩带、七条盘带含极点与拼接验证。
 
 [R3200](results/R3200-quadratic-accuracy-and-minimax-position-fit.md) 原面十四步凸组合由二次误差控制，整程 <104.655 ppb，持出峰高于 R3192。
+
+[R3267](results/R3267-a-complete-inner-arc-on-the-five-position-reference.md) R3127 同一初面、端姿和标号，完整 [31/48,.650625] 真峰介于 1/132 和 .009999 ppb，reach >.3307。
