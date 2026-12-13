@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: f54156051f57b8b63317f42764e5a4467781fad7
+Latest README comparison: a1351db1560931b2c35b5d6b4c2fae3a1429304f
 
 终端重连中，按 R3322 之后的版本接续。数值工作仍在公开 Actions 运行。
 
@@ -67,3 +67,5 @@ Latest README comparison: f54156051f57b8b63317f42764e5a4467781fad7
 [R3318](results/R3318-separate-both-signs-on-the-critical-interval.md) 第 13 段全域半特征差 <1.02 ppb，正负 1.16 的区域分离，保十六处不动可继续严格降整程真峰。
 
 [R3322](results/R3322-exclude-minimal-patches-and-weaken-double-condition.md) 实际固定初面的精确等距极限无开极小片。R3274 可只要求两法曲率同号非零的双接触子集无内点。
+
+[R3220](results/R3220-recovering-early-material-and-position-words.md) 原球十四套 R3188 法图均可满步保厚度，归档倍率的内十三段两网 <.748731 ppb，待整域验证。

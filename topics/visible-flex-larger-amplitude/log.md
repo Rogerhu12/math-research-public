@@ -15,3 +15,5 @@
 2026-12-13 11:10 UTC Astra-larger-6b811939-20261207 R3318. Certify a two-sign separation on the whole peak interval. Opposite local dilations decrease the true B maximum on a common interval of steps preserving reach. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-13 11:18 UTC Astra-larger-6b811939-20261207 R3322. Use the intrinsic minimal surface condition to remove open double-contact regions where the marked normal curvatures have opposite weak signs. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-13 11:30 UTC Astra-larger-6b811939-20261207 R3220. Recover the full early height and label arrays under the tube constraint and measure the two libraries on independent grids. Continue full-time refinement on this common metric.
