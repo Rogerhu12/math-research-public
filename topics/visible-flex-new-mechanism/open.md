@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[负带绕数限制缩径转正，含全平零](results/R940-the-winding-of-a-saddle-belt-controls-which-positive-caps-can-close-it-even-at-flat-points.md)。任 $C^2$ Fermi 领，$d=\deg(n+im)>0$ 若简单转正，必某点 $n=m=0,\ R_s k^2\ge R K_s>0$。负区各外口绕数和 $2\chi$，故圆口 $2j$ 个反号楔经整负环必须用扩径口。 原始口 $R_s=-1$，故需经过实际腰线，或开拓扑分口、非常规退化。
+
 [整平圆口内侧真反号负楔可实变像](results/R940-an-inward-saddle-annulus-can-change-image-under-a-fixed-flat-circular-rim-by-moving-straight-radial-lines.md)。$R(0)=1,R′(0)=-1,R″=s^2R$，任偶数径向直站可移动，整外平片逐标固定含二喷。楔宽 $\sim\sqrt{6s}$，其余弧是相反的真旋转片。横向传输得同 $g$、整圈 $C^2$，未定正宽和宏幅。 与外鞍领禁令方向相反。待延到真实内极。
 
 [反号横率单元的顶端检验](results/R940-tests-on-the-two-transverse-edges-of-the-moving-straight-station-fan.md)。内直站移动则固定斜截边也不可能刚配，等高口无整边支撑。保直站至首个正口须同一类全时 $l(H-1)≥2rχ$。中心配准时幂 $p$ 双侧需 $Y^p>.7$ 才能三成。 改为提前放开内站，或过渡曲率变号。
