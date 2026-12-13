@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-small-normalized-quadratic-residue-supplies-split-primes-immediately-past-the-square-root**](results/R2119-a-small-normalized-quadratic-residue-supplies-split-primes-immediately-past-the-square-root.md) 已证明。任意负基本判别式，L(1,χ) 相对截断欧拉积足够小时，√D·D^ε 至 D 的每个二倍区间有满指数分裂素数。实际增强乘积超过 D^(1/4+δ) 则比值有正下界，L(1,χ)≫1/log D
+
+常规大小留数仍允许 √D 以上的短分裂空隙，需排除早段极限测度来处理 用有界归一化留数分析素数测度极限及其 Mellin 变换零点，寻求无条件四分之一次幂
+
 [**R2119-a-dyadic-obstruction-from-sums-over-half-the-lines**](results/R2119-a-dyadic-obstruction-from-sums-over-half-the-lines.md) 已证明。p≡7 mod 8，二次扭后在 2 好超奇异，p 处非高斯且 Frobenius 在二挠标量，则 H(⁴√−p) 模二上素理想的类群二秩至少 2h/3−h/ord(𝔭₂)。用两半线集，不需模四 CM 接触
 
 p 处另一类点的二挠上 Frobenius 非标量，半和的两个局部坐标可能都与 CM 迹成比例 在 Q(√−p) 上用四分之一线集区分两种坐标并与指定 CM 轨道比较
