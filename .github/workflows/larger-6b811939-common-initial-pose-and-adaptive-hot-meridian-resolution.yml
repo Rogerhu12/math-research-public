@@ -1,0 +1,375 @@
+name: Joint minimax control of the actual hot meridians with one common initial surface
+on:
+  push:
+    branches: [larger-6b811939-physical-1049]
+    paths: [.github/workflows/larger-6b811939-common-initial-pose-and-adaptive-hot-meridian-resolution.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  polar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      OPENBLAS_CORETYPE: Haswell
+      OPENBLAS_NUM_THREADS: 2
+      OMP_NUM_THREADS: 2
+    steps:
+      - name: Pull main and read the governing README differences
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff --exit-code "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: new-fit-input
+          run-id: 48899753979
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: actual-secant-movie-3
+          run-id: 48946298906
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/seed
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: canonical-393-physical-position-movie
+          run-id: 48971977412
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/upper
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: native-393-closed-basis
+          run-id: 48976802459
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/compiled
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: physical-and-implicit-at-early-393
+          run-id: 49098697757
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/project
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: fifteen-interval-dynamic-physical-393
+          run-id: 49076058217
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/band
+      - uses: actions/download-artifact@v4
+        with:
+          name: product-19-393
+          run-id: 49141460955
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/parent
+      - uses: actions/download-artifact@v4
+        with:
+          name: early-393-wings
+          run-id: 49136079978
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/wings
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: compact-products-393-*
+          run-id: 49148466961
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/compact
+      - uses: actions/download-artifact@v4
+        with:
+          name: two-cartesian-collars-393
+          run-id: 49172850878
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/pair
+      - uses: actions/download-artifact@v4
+        with:
+          name: both-changes-enclosed
+          run-id: 49174665263
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/outer
+      - name: Restore the immutable whole-sphere evaluator for physical time stepping
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          cd "$RUNNER_TEMP/data"
+          rev=91818e69d566ef0311d66fa72cbace7b492cd2b4
+          path=.github/workflows/larger-6b811939-osc-'frozen-metric.yml'
+          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$rev"
+          git -C "$RUNNER_TEMP/readout-repo" show "$rev:$path" > native.yml
+          python - <<'RESTORE'
+          import textwrap
+          from pathlib import Path
+          s=Path('native.yml').read_text().split("cat > minimax.py <<'SPHERE'\n",1)[1].split('\n          SPHERE\n',1)[0]
+          Path('minimax.py').write_text(textwrap.dedent(s)+'\n')
+          RESTORE
+          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          python - <<'MATERIAL'
+          from pathlib import Path
+          import hashlib
+          a=Path('../parent/terminal.py').read_text().rstrip()+'\n'
+          assert hashlib.sha256(a.encode()).hexdigest()=='f33872fbe11925af22f38e853372f2e73f06cff376be9a12f506a3fa3cb1c790'
+          a=a[:a.index('def main():')]
+          Path('material.py').write_text(a)
+          b=a.replace('count=121','count=20')
+          assert 'count=20' in b
+          Path('refined.py').write_text(b)
+          MATERIAL
+          cat > active.py <<'SOLVE'
+          from material import *
+          import material as Legacy
+          import gc
+          from scipy.sparse import hstack,vstack,block_diag,csr_matrix,diags
+          from scipy.sparse.linalg import splu
+          def axes(U):return U[..., [0,1,1,2]].reshape(U.shape[:-1]+(2,2))
+          def arr3(F):return F[..., [0,0,1],[0,1,1]]
+          def transpose(F):return F.swapaxes(-1,-2)
+          events=[19,31,175,187,225]
+          def read(path,h):
+              f=Path(path)
+              assert digest(f)==h
+              return json.loads(f.read_text())
+          price=read('../outer/revised-outer.json','04706d21de82369b67efe9be572e4add36fa7cc7503ff98160ce3ad1c68fea4a')['full']
+          actual=read('../pair/both-changes.json','170719aa34cf7a3b55a499df5f077af6b6bb59ff4e7b9a0f028e89949383bb2f')
+          assert actual['choice']==[175,225]
+          def recorded(path,h):
+              f=next(Path(path).rglob('*.npz')) if not isinstance(path,tuple) else next(Path(path[0]).rglob(path[1]))
+              assert digest(f)==h
+              return np.load(f)
+          lib=[recorded(('../compact','compact-%d.npz'%i),h) for i,h in enumerate(['54e5b361bbb5e0bca4521b91e2c1b42d561d7e56edb8ab0c1d3b7acab4265a49','634e82c5b8215e4cbf2388a0a42b48fccafa58fca710ac2fda29d3bf2eae5281'])]
+          band=Legacy.input_state()
+          wings=recorded(('../wings','wings-393.npz'),'adf598a71b3d4639aecd5c5c51ae9148cd47443e4cedc313ba6dd670f873ca0a')
+          profile={}
+          for center in [175,225]:
+              f=next(p for p in Path('../pair').rglob('radial-contact.npz') if digest(p)==actual['claims'][str(center)][0])
+              profile[center]=np.load(f)['v']
+          D=20
+          x0,q0=Legacy.partition(2)
+          xk=np.r_[0.,.004,.008,.012,.015,.018,.020,.0215,.023,.0245,.026,.028,.031,.035,.04,.045,.052,.063,.078,.099,.128,.175,.24,x0[x0>.247]]
+          qk=np.pi/288*np.r_[np.arange(36),np.arange(36,145,2)]
+          qk[-1]=np.pi/2
+          cut=xk[D+2]
+          assert abs(cut-.24)<1.e-12 and qk[-1]==np.pi/2
+          def exact_old(m,k):
+              P,C=m.knot(k);old=P+C
+              if k in (19,31):
+                  lo=10 if k==19 else 21
+                  z=lib[0 if k==19 else 1]
+                  assert np.array_equal(z['x'],x0)
+                  base=band[19] if k==19 else wings['weights'][22]*.5
+                  v=1. if k==19 else .5
+                  G=Legacy.Product(m,k,z['normal'][k-lo+1])
+                  grad=G.gradient(np.r_[base+v*z['delta'][k-lo],v*z['height'][k-lo].reshape(G.dims)[:121].ravel()])
+              elif k in profile:
+                  G=Legacy.Graph(m,k);grad=G.gradient(profile[k])
+              else:grad=np.zeros_like(old[:,1:3])
+              W=np.linalg.inv(np.linalg.cholesky(m.I[:,1:3]@transpose(m.I[:,1:3])))
+              correction=np.linalg.solve(W,grad)
+              number=(-227101 if k==31 else price['qnum'][8*k])
+              old[:,1:3]+=correction/PPB
+              old[:,1:3]*=np.sqrt(1.+number/2**55)
+              return P,old-P
+          class Poses:
+              def __init__(self,phase,n):
+                  m=Mesh.__new__(Mesh)
+                  def fill(a):
+                      f=(np.arange(n)+phase)/n
+                      return np.unique(np.r_[a,(a[:-1,None]+np.diff(a)[:,None]*f).ravel()])
+                  m.x=np.unique(np.r_[fill(xk[:D+3]),.02294873548735502,.022969536292948563,.02296028220170392,.022999641715831003,.027506031429344463,.0271104183,M.END-.00018])
+                  m.q=np.unique(np.r_[fill(qk),np.pi*np.r_[9,39,43,55]/768,.16457533904507327,.16429128])
+                  m.a,m.b=[v.ravel() for v in np.meshgrid(m.x,m.q,indexing='ij')]
+                  m.initial=assets()[-1];m.I=model(m.initial,m.x,m.q)
+                  self.__dict__.update(m.__dict__)
+                  self.frame={k:exact_old(m,k) for k in [0]+events}
+                  Mesh.knot.cache_clear()
+              def knot(self,k):return self.frame[k]
+          class Word:
+              def __init__(self,m,k,n=None):
+                  from refined import Product
+                  P=Product(m,k,n)
+                  self.normal=P.normal
+                  cols=[]
+                  for i in range(3):
+                      side,_=expand(list(map(ex,qk)),i==1,i==0)
+                      cols.extend(range(P.offset[i],P.offset[i]+D*side))
+                  ix=np.r_[np.array(cols),np.arange(P.offset[-1],P.H.shape[0])]
+                  self.H=P.H[ix,:][:,ix]
+                  self.R=P.R;self.T=P.T
+                  self.mass=P.columns
+                  self.rows=[]
+                  for i in range(3):
+                      lead=sum(v<P.offset[i] for v in cols)
+                      span=sum(P.offset[i]<=v<P.offset[i+1] for v in cols)
+                      tail=len(cols)-lead-span
+                      def blank(n):return csr_matrix((len(self.R),n))
+                      self.rows.append([hstack((blank(lead),A[:,:span],blank(tail),B),format='csr')
+                               for A,B in zip(P.ops[i],P.tensor[i],strict=True)])
+                  assert self.rows[0][0].shape[1]==len(ix)
+              def grad(self,x):
+                  return np.stack([np.stack([A@x for A in pair],axis=-1) for pair in self.rows],axis=-1)
+              def price(self,x):
+                  U=self.grad(x)
+                  return self.R+arr3(self.T@transpose(U)+U@transpose(self.T)+U@transpose(U)/PPB)
+              def square(self,x):
+                  U=self.grad(x)
+                  return arr3(U@transpose(U))/PPB
+              def jacobian(self,x):
+                  Y=self.T+self.grad(x)/PPB
+                  def term(a,b):return sum(G[a].multiply(Y[:,b,i,None]) for i,G in enumerate(self.rows))
+                  return [(term(a,b)+term(b,a)).tocsr() for a,b in ((0,0),(0,1),(1,1))]
+          class Together:
+              def __init__(self,m,B,free):
+                  self.model=B;self.free=free
+                  self.k=-1-int(free)
+                  self.H=block_diag([x.H for x in B[1-int(free):]],format='csr')
+                  self.live=m.a<=cut
+                  self.n=B[0].H.shape[0]
+              def blocks(self,x):
+                  z=x.reshape(-1,self.n)
+                  return z if self.free else np.vstack((np.zeros((1,self.n)),z))
+              def relative(self,x,name):
+                  frames=[getattr(B,name)(v)[self.live] for B,v in zip(self.model,self.blocks(x),strict=True)]
+                  return np.concatenate([u-frames[0] for u in frames[1:]])
+              def price(self,x):return self.relative(x,'price')
+              def square(self,x):return self.relative(x,'square')
+              def jacobian(self,x):
+                  blocks=[ [q[self.live,:] for q in B.jacobian(v)] for B,v in zip(self.model,self.blocks(x),strict=True)]
+                  def part(i):
+                      t=block_diag([B[i] for B in blocks[1:]],format='csr')
+                      if self.free:t=hstack((vstack([-blocks[0][i]]*len(events)),t),format='csr')
+                      return t
+                  return [part(i) for i in range(3)]
+          def allowance(a):
+              return .32*np.clip((a-.045)/.07,0,1)+.80*np.clip((a-.115)/.11,0,1)
+          def project(R,mass,slack):
+              a,b,c=R.T
+              t=.5*(a+c);g=np.hypot(.5*(a-c),b)
+              z=np.r_[abs(t+g)-slack,abs(t-g)-slack]
+              tau=0.
+              while len(z):
+                  v=(float(z.sum())-mass)/len(z)
+                  if v<=tau:break
+                  tau=v;hi=z>tau
+                  if hi.all():break
+                  z=z[hi]
+              cap=slack+tau
+              p=np.clip(t+g,-cap,cap);n=np.clip(t-g,-cap,cap)
+              d=.5*(p-n)/np.maximum(g,1.e-25)
+              return R*d[:,None]+(.5*(p+n)-t*d)[:,None]*np.array([1.,0.,1.])
+          def iterate(G,x,stage):
+              slack=np.tile(allowance(G.radius),len(events))
+              cost=lambda r:float(np.max(peak(r)-slack))
+              Z=G.price(x);J=G.jacobian(x)
+              dx=np.sin(np.arange(len(x))*.4821)*.01
+              err=float(np.max(abs(G.price(x+dx)-Z-action(J,dx)-G.square(dx))))
+              assert err<1.e-5
+              H=(.005,.00005)[stage]*G.H
+              for j,w in enumerate([1.,2.,1.]):H=H+w*(J[j].T@J[j])
+              H.sum_duplicates();H.eliminate_zeros()
+              d=1./np.sqrt(np.maximum(1.e-24,H.diagonal()))
+              S=diags(d);H=(S@H@S+diags(np.full(len(d),[4.e-11,4.e-12][stage]))).tocsc()
+              del S;gc.collect()
+              lu=splu(.5*(H+H.T),permc_spec='MMD_AT_PLUS_A',diag_pivot_thresh=.001)
+              print('JOINT_MATRIX',G.free,stage,len(x),H.nnz,lu.nnz,err,flush=True)
+              del H;gc.collect()
+              base=best=cost(Z)
+              old=Z.copy();dual=np.zeros_like(old);step=np.zeros_like(x)
+              log=[]
+              for it in range(80):
+                  if it%20==0:
+                      mass=len(Z)*base*.0025*.20**(it//20)
+                      dual*=.5
+                  Y=old-dual-Z
+                  rhs=sum(w*(J[j].T@Y[:,j]) for j,w in enumerate([1.,2.,1.]))
+                  v=d*lu.solve(d*rhs)
+                  linear=action(J,v);model=Z+linear
+                  if it%4==0 or it==79:
+                      sq=G.square(v)
+                      for t in (1.,.875,.75,.625,.5,.375,.25,.125,.0625):
+                          value=cost(Z+t*linear+t*t*sq)
+                          if value<best:best=value;step=t*v
+                      log.append([it,cost(model),float(peak(sq).max()),best,float(abs(step).max())])
+                  T=1.53*model-.53*old+dual
+                  old=project(T,mass,slack)
+                  dual=T-old
+              assert abs(cost(G.price(x+step))-best)<1.e-6
+              print('JOINT_MAXIMUM',G.free,stage,base,best,log[-1],flush=True)
+              return x+step
+          def examine(G,B,x,test,tag):
+              coeff=G.blocks(x);records=[]
+              for k,b,v in zip([0]+events,B,coeff,strict=True):
+                  V=Word(test,k,b.normal)
+                  raw=V.R
+                  p=V.price(v)
+                  if k==0:
+                      ini=p
+                      W=np.linalg.inv(np.linalg.cholesky(np.eye(2)+axes(ini)/PPB))
+                      print('INITIAL_METRIC_CHANGE',tag,float(peak(ini).max()),flush=True)
+                      del V;continue
+                  actual=peak(arr3(W@axes(p-ini)@transpose(W)))
+                  old=peak(raw)
+                  core=test.a<=.045
+                  where=np.argmax(np.where(core,actual,-1))
+                  record=[k,float(old[core].max()),float(actual[core].max()),float(actual[test.a<=.09].max()),float(actual[test.a<=cut].max()),float((actual-allowance(test.a))[test.a<=cut].max()),float(test.a[where]),float(test.b[where])]
+                  records.append(record)
+                  del V
+              print('EXACT_JOINT_GRID',tag,float(abs(coeff).max()),records,flush=True)
+              np.savez_compressed('hot-%s.npz'%tag,corrections=coeff,normals=np.stack([z.normal for z in B]),events=np.array([0]+events),x=xk,q=qk,records=np.array(records))
+              return records
+          def go():
+              import refined
+              refined.partition=lambda level:(xk,qk)
+              m=Poses(.481,1);n=Poses(.843,3)
+              print('FINE_MESH',len(m.a),len(n.a),xk[D+2],len(qk),flush=True)
+              B=[Word(m,k) for k in [0]+events]
+              warm=None
+              for free in (False,True):
+                  G=Together(m,B,free);G.radius=m.a[G.live]
+                  y=np.zeros(G.H.shape[0]) if warm is None else np.r_[np.zeros(G.n),warm]
+                  for stage in range(2):
+                      y=iterate(G,y,stage)
+                      inspect=examine(G,B,y,n,'test-%d-%d'%(free,stage))
+                      gc.collect()
+                  warm=y.copy()
+                  del G;gc.collect()
+          go()
+          SOLVE
+          python -u active.py &
+          child=$!
+          while kill -0 "$child" 2>/dev/null; do
+            for j in $(seq 1 250); do
+              if ! kill -0 "$child" 2>/dev/null; then break; fi
+              sleep 9
+            done
+            if kill -0 "$child" 2>/dev/null; then
+              (
+                cd "$RUNNER_TEMP/readout-repo"
+                until git pull --rebase origin main; do sleep 10; done
+                git diff --exit-code 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6 origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+                echo "READ_HEAD $(git rev-parse origin/main)"
+              )
+            fi
+          done
+          wait "$child"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: common-initial-active-meridian
+          path: |
+            ${{ runner.temp }}/data/active.py
+            ${{ runner.temp }}/data/hot-*.npz
