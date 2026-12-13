@@ -30,10 +30,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3097：The entire usual primary at every precision from two consecutive conductor counts and one completion of a cyclic field
-
-取单侧域上指定作用的循环 $p^b$ 次扩张，记导子指数 $2b,2b+1$ 的域数为 $a_b,c_b$，指定一个局部域的重数为 $j_b$。则 $|\Sha[p^b]|=j_b^2/(p^b\max(a_b,c_b))$，某层 $j_b<p^{2b}$ 即等价于通常主部有限。[完整证明](results/R3097-the-entire-usual-primary-at-every-precision-from-two-consecutive-conductor-counts-and-one-completion-of-a-cyclic-field.md)。
-
 ### R3098：All mixed centers and their exact discriminant valuation in the ramified complementary 389 tower
 
 在 R3086 的互补中心单位及 $p\nmid(q-1)((q+1)^2-a_q^2)$ 下，$389\mathrm a1$ 的负 $q$ 扭在 $\mathbf Q(\sqrt{-p})$ 整个二维塔的每个混合中心非零，Néron 估值恰 $-(s+1)/2$，有限层秩零 BSD 的 $p$ 部成立。[完整证明](results/R3098-all-mixed-centers-and-their-exact-discriminant-valuation-in-the-ramified-complementary-389-tower.md)。
@@ -41,3 +37,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3099：The actual ordinary point quotient is nonzero at every inverse-weight wild character by a holomorphic rank-one CM point
 
 在固定强射线上，原普通真点商在连通逆权与每个野字符的积处非零。证明用全纯秩一 CM 点。[完整证明](results/R3099-the-actual-ordinary-point-quotient-is-nonzero-at-every-inverse-weight-wild-character-by-a-holomorphic-rank-one-cm-point.md)。
+
+### R3100：A cyclotomic codifferent shortens the detection depth of the true opposite CM measure at infinitely many study primes
+
+对侧普通测度的检测深度用圆分余不同缩至 $2+d\log_p(Cmd/R)$，无穷多处分裂素数可取 $(e^{-\gamma}/2+o(1))p/\log\log p$。[完整证明](results/R3100-a-cyclotomic-codifferent-shortens-the-detection-depth-of-the-true-opposite-cm-measure-at-infinitely-many-study-primes.md)。
