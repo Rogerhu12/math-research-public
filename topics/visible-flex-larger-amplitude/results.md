@@ -33,3 +33,5 @@
 - [R3535](results/R3535-five-frames-for-the-shorter-motion.md) R3523 截短版五帧网格每件 915479 B，CGAL 全过。
 
 - [R3462](results/R3462-refine-the-entire-terminal-piece-to-degree-sixteen.md) 末段单独加密至十六次，真峰从 >.412 降至 <.254 ppb，厚度保持。
+
+- [R3455](results/R3455-a-lower-peak-on-b-piece-eight.md) B 第八段真峰从 >.4077 降至 <.325640 ppb。第十三段之外 <.430192。
