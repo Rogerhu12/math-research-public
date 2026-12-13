@@ -20,6 +20,8 @@
 
 [初末两张真实法图强迫返环双重覆盖](results/R940-two-true-normal-maps-force-double-coverage-and-a-fourteen-square-radius-return-annulus-at-one-ppm.md)。当前材料粘接下，两时法角图在下口绕方形、上口同号再绕其内域。即使只要求1 ppm，任厚补环首、末真面积均须大于14R²。精确返环另须满足∫|det(S₁−S₀)|>9.84，面积大于2.46R²的部分要同时改变两个形算子方向。
 
+[闭面上差形算子秩至多一的两姿必全局刚同](results/R940-rank-one-relative-shape-change-on-a-closed-C11-surface-forces-a-single-rigid-motion.md)。任亏格C¹,¹精确等距闭嵌入均适用。仅有开环时，若两边的相对刚帧可由一个线性观测分开，真秩二变化必在环内占正面积；固定正宏且有共同C¹,¹紧性时有一致正的行列式积分代价。
+
 [反相四角标把真实 Airy 球保留到南侧最宽纬](results/R940-two-opposite-clocks-keep-more-than-two-thirds-of-an-exact-Airy-sphere-in-a-macroscopic-thick-motion.md)。闭球含两条完整抛物圈、整个负带及南正曲率领，保留面积超过原精确球的三分之二；只替换原来的一张严格正曲率极帽。缩小至半径2.39的深盘仍有整负肩。十硬标迫材差>3.03，初径<9.97、管>1，同刻去标正。公靶还保留已删南帽1.23内径的度量、inj>π，并过全部硬标双向弦界；尚缺一条两端反相的实际补环。
 
 [南端外偏心圈的闭补通口](results/R940-the-southern-offset-circle-forces-a-passage-for-every-thick-closed-completion.md)。在这组放位中，上片若保到南椭圆角β=.87，闭补内心必穿越外偏圈的平盘，但平盘完全落入禁球，任拓扑均不能达到初径十分之一；保原相对朝向时β=.55已有直接异号球碰撞。

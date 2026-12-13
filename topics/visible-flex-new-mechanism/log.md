@@ -548,3 +548,5 @@
 - 2026-12-13 14:05:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [正弧闭球上任意多负曲率横环独立换位](results/R940-closed-hyperbolic-transverse-annuli-with-independent-spatial-poses-on-the-two-turn-sphere.md) 保宏幅、整双帽与.10腰，N条真负K横环与腰直交，2N交口各有独立小SE3及p。保双法价、三积分，续余2(N+1)盘。
 
 - 2026-12-13 14:07:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 [多段负环](results/R940-any-finite-number-of-separated-saddle-annuli-on-one-hemisphere.md) 正桥双向回传为负交换，增长端矩阵可逆。任有限负环含负腰可分验算术，各一光程行。续实射击。
+
+- 2026-12-13 14:08 UTC. A closed rank-one relative rotation cannot change the marked isometric embedding. Almost every nontrivial level loop has one relative rigid motion, and differentiation on countably many transverse parameter graphs puts the whole space loop in an affine line. This covers C1,1 limits at any genus. [Proof](results/R940-rank-one-relative-shape-change-on-a-closed-C11-surface-forces-a-single-rigid-motion.md).
