@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2843：Full rational rank of the native prime-angle counts on every odd local quotient
-
-固定强素数的整倍数在任一奇阶局部商上给出满有理秩的外素方向计数。其整指标仍须上界。[完整证明](results/R2843-full-rational-rank-of-the-native-prime-angle-counts-on-every-odd-local-quotient.md)。
-
 ### R2844：A fixed rational function with ramified CM divisor for the cubic Brandt table and two exact imaginary quadratic norms
 
 切换的紧 Shimura 曲线上有固定有理函数，仅有第二虚二次域的 CM 零极，其在原 CM 点的固定处赋值恢复原有界 Brandt 表的统一整倍。[完整证明](results/R2844-a-fixed-rational-function-with-ramified-cm-divisor-for-the-cubic-brandt-table-and-two-exact-imaginary-quadratic-norms.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2845：One mixed Brandt entry on two axes with zero first terms detects the whole usual primary and has an exact density law
 
 二步幂零域上取对合的两素数，单轴首项全为零，原 Brandt 表的一枚混合项非零即证通常主部有限。固定任意行，最小赋值恰为截断半长；多行赋值独立且密度显式。有限时任意阶行列式无需平移。[完整证明](results/R2845-one-mixed-brandt-entry-on-two-axes-with-zero-first-terms-detects-the-whole-usual-primary-and-has-an-exact-density-law.md)。
+
+### R2846：Projective line fields in low-cofactor torsion extensions and intervals excluding every other division prime
+
+非 CM 全扭域的 $p^a d$ 次低余因子域仅需阿贝尔 $p$ 子域与少数同源线场。固定 $a,d$ 时线场在密度一处消失。可在任意近一的下密度上同时排除其余 $\ell\ll p\log p$。[完整证明](results/R2846-projective-line-fields-in-low-cofactor-torsion-extensions-and-intervals-excluding-every-other-division-prime.md)。
