@@ -370,3 +370,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-12 23:01:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 [17姿真实面积](results/R940-complete-area-integrals-for-the-seventeen-physical-maps-after-the-coupled-area-solve.md) 全积分相对中面差<.02022 ppm，最坏为4及反相，标量等面积校正代价<.020221 ppm。待同物谱和全时。 修改 .github/workflows/arclength-oval-direct-physical-positions.yml 以载入联调物形，在240个角单元上积分。
 
 - 2026-12-12 23:06:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 移存实位移场的早期研究记录与焦压力极限问题，保留各原入口。
+
+- 2026-12-12 23:07:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿真中面十层联动](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#releasing-the-middle-embedding-at-the-tenth-adaptive-correction) 131万脚1.29500–1.29616 ppm，管焦.99661，峰在9及其互换。续近腰与时隙。 修改 .github/workflows/arclength-oval-direct-physical-positions.yml，按真实九层数据和本轮输出先后续接第十及第十一层。
