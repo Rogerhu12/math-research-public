@@ -1,0 +1,31 @@
+# R3114. A saturated straight segment connecting the two kinds of contact
+
+**Descent test.** In the fixed-metric sphere problem of R2902 let $0<E<1$ be the dimensionless peak, $X$ a frame, $h=X^*e$. Write $K$ for the points with both extreme eigenvalues $1-E,1+E$ relative to $g$, and $I_\sigma$ for the points with $h=(1+\sigma E)g$, $\sigma=\pm1$. Use the same $E$ for every frame.
+
+Suppose at each positive peak time there is a point $p$ and a continuous choice of normal with $(X-p)\cdot n>0$ on $K$. **No sign is imposed on either $I_\sigma$.** If there is no strictly descending first variation, some such frame has an entire nonconstant straight segment on the image, from $K$ to $I_\sigma$, on which its tangent is saturated at $1+\sigma E$. Its interior avoids all three sets. In particular
+
+* In material coordinates the segment is a geodesic of $g$, at constant speed. For $\sigma=+1$ it minimizes $g$-length globally between its ends.
+* Its physical length is at least $2E/\sup |d(\operatorname{tr}_g h)|_h$. A zero denominator excludes it.
+* It lies in the convex hull of the world positions of $K$.
+
+Thus even large patches of isotropic contacts on the same side as $K$ need not obstruct descent. R2942 also allows an open double patch as an alternative to a ruled one. Here a segment is necessary under the indicated support condition even if open double patches exist.
+
+**Proof.** Take the nonzero signed equilibrium of R2902 at one positive time. Work with its closed unsigned support $S$. R2962 yields a contradiction if $S$ misses $I=I_+\cup I_-$. Indeed the averaging proof there only uses neighborhoods of the supports of the two masses. Away from $K$, on $S$ the active lines are simple if $S$ misses $I$. Compactness then gives the same estimates with no isotropic term.
+
+At a point of $S$ outside $K\cup I$ only one sign occurs locally, on a simple $C^1$ line field. Orient the unit physical line by $u$, and let $v$ be its material preimage. Locally the equilibrium reads
+$$
+ \int u\cdot dV(v)\,dm=0
+$$
+for a positive measure $m$. Test with $V=\phi u$, using smooth approximation as in R2906. This gives $\int d\phi(v)\,dm=0$. In a flow box for $v$ the pushforward of $m$ is a product of Lebesgue measure in flow time with a transverse measure, by the vanishing distributional time derivative. Testing with $\phi$ times each constant vector now gives $D_vu=0$ on the support by continuity. Hence complete local trajectories through $S$ are in $S$ and have straight images of unit speed.
+
+Continue each such trajectory both ways until it reaches $K\cup I$. Each direction has finite length by boundedness of the image. There is a unique limiting label by compactness and embedding, and a simple endpoint outside the three sets would permit continuation. A trajectory of sign $\sigma$ can end only at $K$ or $I_\sigma$ by continuity. The segment has the convex hull property by R2902.
+
+Suppose there is no segment of the claimed type. Partition $S$ into the following three classes. Start with its intersections with $K,I_+,I_-$ respectively and attach each remaining open trajectory to the class containing both its endpoints. Each class is compact. In fact for a convergent sequence in one class, appeal to compactness of the endpoint pairs and of the unit image directions, allowing collapse to a point. The limiting segment is in $X(S)$ and retains saturation if it has positive length. If it meets a different endpoint class, taking the last hit on the first closed set before the first hit on the other would give the forbidden segment. Otherwise all its simple points are in the original class by local uniqueness of their lines. This proves closedness, including when a limit acquires extra interior contacts.
+
+The three disjoint compact classes can be separated by smooth cutoffs. Each isotropic class carries only one sign, so testing with $X$ times a cutoff identically one near that class and zero near the others kills its entire mass. This contradicts $S\cap I\ne\varnothing$ since the classes are relatively open in $S$.
+
+Let $\gamma$ denote the resulting segment in material coordinates with physical arc length parameter. The energy of $(1+\sigma E)g-h$ on $\gamma$ vanishes and has one sign on every comparison curve. Its first variation vanishes. The $h$-energy is stationary since the image is straight, proving the geodesic claim. In the positive case every other curve costs at least the physical chord length divided by $\sqrt{1+E}$ in $g$-length. Finally the relative trace changes from $2$ to $2+2\sigma E$, proving the quantitative length bound.
+
+**Uniform version for the refinement problem.** Fix the initial metric and a compact set of spatial $C^2$ embeddings with strict geometric margins. Suppose each member with its own peak in $[\epsilon,b]$, $0<\epsilon<b<1$, passes the support test and has no such segment. There is a finite list of spatial variations of $C^2$ norm at most one and constants $c,\delta>0$ such that at each such frame one list member has derivative at most $-c$ on **all** signed directions within $\delta$ of its peak. Indeed use static separation as in R2902 followed by the proof above. Normalize a successful variation. By compactness of the unit direction bundle, negativity persists on near-maximizers in a neighborhood of the frame. Take a finite subcover and minimum positive constants. Symmetric inputs allow symmetry averaging and the spatial approximation of R2966 before shrinking the neighborhoods.
+
+For any continuous movie in that set of peak in $[2\epsilon,b]$, combine these variations by a continuous time partition on the portion of peak at least $\epsilon$. Include zero on the open portion below $3\epsilon/2$ and take $\delta<\epsilon/2$. This fixes the initial map. On the whole $\delta$-active set the derivative is at most $-c$. On all directions the absolute linear and quadratic coefficients are bounded uniformly by compactness. A sufficiently small **common** positive step gives a uniform strict drop by the exact quadratic expansion, preserving the strict geometric margins. This does not show that the updated frames remain in the compact set. In particular R2151's weighted support alone does not establish the unweighted support sign here. Obtaining an invariant family or a quantitative substitute remains essential.
