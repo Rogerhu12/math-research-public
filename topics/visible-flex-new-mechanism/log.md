@@ -232,3 +232,5 @@
 - 2026-12-13 09:06:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 [经圆重配四整环](results/R940-four-complete-rigid-meridional-annuli-on-a-moving-tilted-waist-through-a-round-member.md) 闭环面初径<2.625、管>.263，整负腰和四条整子午带精确同g，硬标材>.89，像变，9216格严证整时。余四盘。 续真正四盘的短弦条件和填充。
 
 - 2026-12-13 09:06:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [双桥中央短路](results/R940-the-opposite-live-bridges-require-a-longer-central-disk-even-after-releasing-all-high-end-labels.md) 四钟实桥间初路<8.94、末高标距>9.766，放开两头仍须改中央盘或节。续单桥。
+
+- 2026-12-13 09:09:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 [四环短弦](results/R940-a-two-mark-test-on-the-round-trip-requires-releasing-one-of-the-two-registered-arcs.md) 原.015端与圆姿两标已迫误差>250 ppm，与余盘无关。改端坡及子午线。 续换端坡保留同g四整环。
