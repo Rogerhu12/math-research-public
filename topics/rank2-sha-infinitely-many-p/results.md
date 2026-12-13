@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3156（A residual generator already separates the full ordinary finiteness slope from all primitive wild poles of the original rotation inverse）**。旋转只需生成剩余单位模六次根。原二阶逆在通常主部有限时分母斜率 $1/(p-1)$，无限时上斜率至多 $1/(p(p-1))$，无主单位深度条件。[完整证明](results/R3156-a-residual-generator-already-separates-the-full-ordinary-finiteness-slope-from-all-primitive-wild-poles-of-the-original-rotation-inverse.md)。
+
 - **R3155（One rational isogeny on a rank-zero abelian variety realizes every original finite Selmer group inside usual Sha）**。在秩零、通常沙群有限的两个相隔 $m$ 层的实反圆分 Weil 限制之商上，以同一有理同源的核实现 $A[p^m]$，其沙群中相应核恰为原整个有限 Selmer 群。[完整证明](results/R3155-one-rational-isogeny-on-a-rank-zero-abelian-variety-realizes-every-original-finite-selmer-group-inside-usual-sha.md)。
 
 - **R3154（The exact defect at every punctured first-layer fiber on the wild tower and a uniform geometric improvement at short inert primes）**。从 $L_1$ 单位起全部 $p^j$ 个后继的真点像为 $(t^{\nu_j}R_j)^2$，$\nu_j$ 单调稳定且至多 $p-2$。删位涉及 $b$ 个二层父位后余维恰 $2\max(\nu_j-b,0)$。若 $p^{1+\delta}<q=o(p^{3/2})$ 则全满。[完整证明](results/R3154-the-exact-defect-at-every-punctured-first-layer-fiber-on-the-wild-tower-and-a-uniform-geometric-improvement-at-short-inert-primes.md)。
