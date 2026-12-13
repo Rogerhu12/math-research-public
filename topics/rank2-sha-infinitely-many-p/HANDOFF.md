@@ -38,10 +38,6 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 
 ## 新增数学结论
 
-### R3234：The minimum absolute central-value valuation of genuine Steinberg lifts is the entire original truncated Selmer length
-
-固定原曲线在每个大分裂处，$a>\mu_E$ 时全正 Steinberg 真提升的绝对中心值赋值最小为 $\ell S_a=2a+\ell\Sha[p^a]$。按 $p^{a-1}S_a$ 的维数取新增素数给出实际达到者。[完整证明](results/R3234-the-minimum-absolute-central-value-valuation-of-genuine-steinberg-lifts-is-the-entire-original-truncated-selmer-length.md)。
-
 ### R3235：Every wild residue class of the original ordinary quotient and relative normal bases from one deep central value
 
 真普通商在各野余类上的 Mellin 变换代数独立。任意固定的层差下，一枚充分深的本原中心商生成相对正规基。[完整证明](results/R3235-every-wild-residue-class-of-the-original-ordinary-quotient-and-relative-normal-bases-from-one-deep-central-value.md)。
@@ -49,3 +45,7 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 ### R3236：Prescribed inert Kolyvagin lines separate the six supersingular returns individually and the old frame forces a second inert zero
 
 任意指定的惰 Kolyvagin 线组中恰有六个同步六根标记可使指定次数返回，每个仅一次，旧标架还强迫另一惰零。[完整证明](results/R3236-prescribed-inert-kolyvagin-lines-separate-the-six-supersingular-returns-individually-and-the-old-frame-forces-a-second-inert-zero.md)。
+
+### R3237：A common heat primitive for the supersingular graph polynomials and paired terminal coefficients at both types
+
+惯性图拉回多项式倒序并缩放后，恰为同一有理热原函数截断。再作两次固定 Euler 逆，在两型素数处至 $2r$ 均整，$r,2r$ 两项相差显式单位、同测原首导单位性，中间整块由低块恢复，紧随一项必恰有一位分母。三函数有同一复自然边界。[完整证明](results/R3237-a-common-heat-primitive-for-the-supersingular-graph-polynomials-and-paired-terminal-coefficients-at-both-types.md)。
