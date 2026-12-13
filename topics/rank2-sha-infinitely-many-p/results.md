@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3148（Distinct polynomial weights of the original Hermite quotient and the genuine ordinary point function satisfy no algebraic recurrence）**。固定 Hermite 物理商在不同多项式权上不满足代数递推。在相应进程条件下，真普通点商的这些解析代入在 $\mathbf C_p(s,\gamma^s)$ 上代数独立。[完整证明](results/R3148-distinct-polynomial-weights-of-the-original-hermite-quotient-and-the-genuine-ordinary-point-function-satisfy-no-algebraic-recurrence.md)。
+
 - **R3147（All deep translates of the inverse-weight kernel in one usual Sha tower stabilize at rank-zero central components）**。真逆权沙群第 $j$ 个野平移核的大小，是原平移 Selmer 阶数除以局部像阶的平方。所有 $j\ge3$ 核在深层稳定为有限群。[完整证明](results/R3147-all-deep-translates-of-the-inverse-weight-kernel-in-one-usual-sha-tower-stabilize-at-rank-zero-central-components.md)。
 
 - **R3146（Simultaneous isolation of every usual primary group in all subfields of one cyclic field with many comparable prime factors）**。引用 R3138 所指素数分布预印本，无穷多个尺度可取同区间 $\gg\log Y/\log\log Y$ 个点稳定素导子域 $K_i$。在合成域任一子域 $L$，整个通常 $p_i$ 主部及 Selmer 均来自 $K_i\cap L$，原初等因子只在自己的轴上升一级。[完整证明](results/R3146-simultaneous-isolation-of-every-usual-primary-group-in-all-subfields-of-one-cyclic-field-with-many-comparable-prime-factors.md)。

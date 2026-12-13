@@ -34,10 +34,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3144：One fixed signed Hermite sequence approximates the genuine inverse Heegner point quotient at arbitrarily many primes
-
-同一固定 Hermite 物理导数比列在每个强分裂素数以固定比例、整支一个符号模 $p^n$ 逼近原点商的第 $n$ 权，并可同时用于任意有限多个素数。[完整证明](results/R3144-one-fixed-signed-hermite-sequence-approximates-the-genuine-inverse-heegner-point-quotient-at-arbitrarily-many-primes.md)。
-
 ### R3145：A square root diameter bound for every finite Eisenstein module with a unit-stable generating set
 
 任意有限 Eisenstein 模 $H$，若 $S$ 含零、六单位稳定且生成，$R=|H|/|S|$，则相加 $O(\sqrt R\log(2R))$ 次覆盖整个群。平方根指数最优，可把真约化像大小直接换成高度损失。[完整证明](results/R3145-a-square-root-diameter-bound-for-every-finite-eisenstein-module-with-a-unit-stable-generating-set.md)。
@@ -49,3 +45,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3147：All deep translates of the inverse-weight kernel in one usual Sha tower stabilize at rank-zero central components
 
 真逆权沙群第 $j$ 个野平移核的大小，是原平移 Selmer 阶数除以局部像阶的平方。所有 $j\ge3$ 核在深层稳定为有限群。[完整证明](results/R3147-all-deep-translates-of-the-inverse-weight-kernel-in-one-usual-sha-tower-stabilize-at-rank-zero-central-components.md)。
+
+### R3148：Distinct polynomial weights of the original Hermite quotient and the genuine ordinary point function satisfy no algebraic recurrence
+
+固定 Hermite 物理商在不同多项式权上不满足代数递推。在相应进程条件下，真普通点商的这些解析代入在 $\mathbf C_p(s,\gamma^s)$ 上代数独立。[完整证明](results/R3148-distinct-polynomial-weights-of-the-original-hermite-quotient-and-the-genuine-ordinary-point-function-satisfy-no-algebraic-recurrence.md)。
