@@ -55,3 +55,5 @@
 - [R3308](results/R3308-terminal-shoulder-test-on-the-geometry-roots-selected-by-actual-fields.md) 原球末端 21 个肩部区块加密核验后，半步三网 .509354/.518349/.500130 ppb，瓶颈转至盘面，空间网间仍待验证。
 
 - [R3422](results/R3422-finite-dirichlet-energy-of-the-limiting-directions.md) 归一化应变只需一致预紧，极限简单接触处的一阶弱导数平方可积。双标和重标分别须严格正、负支撑。标线还可含临界半阶项，无曲率检验。
+
+- [R3434](results/R3434-reach-of-the-middle-rational-motion.md) B 的完整 38 段有理运动和它与八次版的任意逐时凸混合均保厚度。全时真峰由 >321.785 降至 <31 ppb。
