@@ -38,10 +38,6 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 
 ## 新增数学结论
 
-### R3237：A common heat primitive for the supersingular graph polynomials and paired terminal coefficients at both types
-
-惯性图拉回多项式倒序并缩放后，恰为同一有理热原函数截断。再作两次固定 Euler 逆，在两型素数处至 $2r$ 均整，$r,2r$ 两项相差显式单位、同测原首导单位性，中间整块由低块恢复，紧随一项必恰有一位分母。三函数有同一复自然边界。[完整证明](results/R3237-a-common-heat-primitive-for-the-supersingular-graph-polynomials-and-paired-terminal-coefficients-at-both-types.md)。
-
 ### R3238：Simultaneous rank-one modular visibility over the rationals of the entire original usual Sha at any finite depth
 
 指定的整个原截群初等基在同层的单负号秩一模因子上由有理点逐项实现。通过同源粘合得固定曲线闭嵌入，使通常群的核恰为原 $\Sha[p^a]$。[完整证明](results/R3238-simultaneous-rank-one-modular-visibility-over-the-rationals-of-the-entire-original-usual-sha-at-any-finite-depth.md)。
@@ -49,3 +45,7 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 ### R3239：The inverse ordinary point quotient is transcendental over all positive angular tests and the stable primitive field index is odd
 
 在所有正角检验生成的亚纯函数域上，负向真商超越，未取商的两种反向行线性独立。[完整证明](results/R3239-the-inverse-ordinary-point-quotient-is-transcendental-over-all-positive-angular-tests-and-the-stable-primitive-field-index-is-odd.md)。
+
+### R3240：Prescribed original flag transforms on genuine returns with exactly two Kolyvagin conductor primes and no uncontrolled Euler factor
+
+原四元数曲线的真实返回可用恰两枚 Kolyvagin 导子素数实现指定标架的变换，不须保留未控的 Euler 因子。[完整证明](results/R3240-prescribed-original-flag-transforms-on-genuine-returns-with-exactly-two-kolyvagin-conductor-primes-and-no-uncontrolled-euler-factor.md)。
