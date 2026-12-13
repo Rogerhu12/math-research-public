@@ -50,7 +50,7 @@ function positiveSector(b){
 }
 
 const panels=[[29,129,-199,-1],[29,129,0,13],[29,129,13,91],[29,129,91,103],[0,180,100,103]];
-function negativeSector(b){
+function negativeSector(b,allAzimuths=false){
  const {I,Q,one,zero,pi,scale,add,sub,neg,div,mul,root,sq,trig}=b.g,
     R=Q(87,100),min=sq(Q(1742,1000))[1],max=sq(Q(6958,1000))[0],
     hull=(a,b)=>[Math.min(a[0],b[0]),Math.max(a[1],b[1])],
@@ -106,7 +106,7 @@ function negativeSector(b){
            dist=W=>add(sq(sub(n,mul(R,W[0]))),sq(sub(j,mul(R,W[1])))),
            radial=initial?add(p,R):sub(p,R);
          let y=sq(radial);
-         if(outside&&k!==grid.length-1){
+         if(outside&&!allAzimuths&&k!==grid.length-1){
            let u=dist(q.U),v=dist(q.V);
            y=initial?[0,Math.min(y[1],Math.max(u[1],v[1]))]:[Math.max(y[0],Math.min(u[0],v[0])),10000]
          }
@@ -155,4 +155,4 @@ function check() {
  return {initialPositiveDiameter:first[0].worstD,initialNegativeDiameterSquared:first[1].worstD,rows};
 }
 if(require.main===module)console.log(JSON.stringify(check(),null,2));
-module.exports={check};
+module.exports={check,positiveSector,negativeSector};
