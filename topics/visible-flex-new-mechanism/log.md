@@ -504,3 +504,5 @@
 - 2026-12-13. [正腰与完整平柱可关于同一赤道用单盘复制闭成厚球](results/R940-a-thick-doubled-disk-with-two-positive-moving-belts-and-one-complete-flat-equator.md)。初径<3.023，管>.303，两正曲腰各给>.325D₀、中央平柱给>.314D₀。若同一张补盘能在共g下保开放竖柱领与盘内滚球，单脚高度 p_z+r|N_z|≤镜高 即全付跨镜足；已实现所有这些几何门，余在此一盘的全局共同度量。
 
 - 2026-12-13 19:18:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 [停滞迫真开片](results/R940-an-equilibrium-of-the-maximal-strain-forces-an-open-patch-of-saturated-directions.md) C²任拓扑，双号点附近必有双饱和开片或饱和直纹测地开片。允许无内点正面积集。续逼近极姿。
+
+- 2026-12-13 19:19:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 [零均曲支撑凸包](results/R940-the-support-hull-at-zero-mean-curvature-in-the-absence-of-two-sign-interior.md) 无双饱和开片时两号共同支撑两法曲皆零、无限多点，其凸包包住全应力。续实物上查。
