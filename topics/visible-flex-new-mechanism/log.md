@@ -356,3 +356,5 @@
 - 2026-12-13 11:21:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 [固定背景全时全阶变形](results/R940-one-all-orders-deformation-changing-the-images-around-a-fixed-exact-angular-motion.md) 固定小e，单一闭球族gδ的全时全域误差对δ平坦（任N为O(|δ|ᴺ)），任两时像≥c|δ|Δt、材>.52|e|Δt，管≥.53、D<4.4。待固定非零δ及大幅。
 
 - 2026-12-13 11:22:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [真中筒及全法价](results/R940-an-exact-middle-cylinder-and-all-spatial-end-normal-inequalities-on-four-free-disks.md) G=1.26，初径<9.990、管>1、末材>3.384像>1.397，三积分及定面积元。全纬宽.10与真中筒宽.48共g，互间全初路两端法价过，光顺可任小加损。续真测地、四盘。
+
+- 2026-12-13 11:22:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 将此前有限时间、全时负带、整球实位置等开口移入 notes，当前聚焦静靶全角调节和整动谱误。
