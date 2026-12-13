@@ -505,3 +505,24 @@ At $R=.298654$ the guard allows a small excess over .9975 but adds a penalty the
 - b6bdbcad4ddfc121599e86b3753b4160b6438ab7d1250610ada1c6b31f38ebf7
 - a680ded214aa1acabb4c79a53a1f32ec4dd0bb300c25bfefad32bf955151569f
 - 13ab0c0b959bbbc74bd019650fa7a23710e2db73c91b825c4b966ad8e56461ba
+
+## Scattered spectral and focal tests on the tenth physical position block
+
+**Numerical evidence.** [The repaired polar and scattered solve](https://github.com/Rogerhu12/math-research-public/blob/0dbe501cbc649d053c34eaecdacbaec1e0f238f0/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/0dbe501cbc649d053c34eaecdacbaec1e0f238f0/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49022234450, archive 16641079086 SHA-256 5cc969ba4df46b02a974bc6c57170ed1de320ec23d8a06b06912c6350269e4f4, local-0.npz SHA-256 e6df381ce6838b9497bf745f16384c0c0ee3fbfa9a2fdc91b17e1c4ff95a00f2. Use the preceding five-position projection at level nine with its actual common middle held fixed in space. Add a level with 168 angular intervals per quadrant and 139 extra radial knots, keeping all old displacement blocks. The other two physical positions and their reflected copies move. On the training subset attach independent copies of the comparison tensor as before. The comparison itself is free to change. At every cycle pair each azimuth with its reflection. Combine 104000 uniform index strata with the largest 58000 mirrored spectral and 19333 mirrored focal residuals, merge duplicates and build sparse derivative matrices there. The last resolve used 331782 sites. The actual step is accepted on the full 1570840-site table. The last sparse versus tensor test of a random displacement in the same basis differed by less than $6\cdot10^{-15}$ in these computed jets.
+
+|cycle|accepted multiplier|8-step upper estimate in ppm|
+|---:|---:|---:|
+|start|0|1.85150258|
+|0|1|1.82187964|
+|1|0.23|1.73355557|
+|2|0.14|1.66552834|
+|3|0.14|1.61514148|
+|4|0.14|1.58321677|
+|5|0.14|1.56427792|
+|6|0.23|1.55916851|
+|7|0.017|1.55684337|
+|8|0.079|1.55204858|
+|9|0.037|1.54839473|
+|10|0.23|1.53482097|
+
+The last proposal, cycle 11, was rejected. The terminal 60-step center gives 1.534820952 ppm against a pair lower estimate of 1.428677465 at $(.160269,.2649160471777107)$ on the two intermediate exchanged positions, while the arithmetic mean gives 2.13482279. The initial measured radius is 1.49301538, the gap .896451741, and the focal maximum at $R=.298654$ is .995015813. These are floating point tests, with all five positions included on the table. A feasible common metric on entire tangent planes still needs a continuous-domain proof. The time gaps remain open.
