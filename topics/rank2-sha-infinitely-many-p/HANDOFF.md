@@ -28,10 +28,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3059：A Gauss-free weight-zero value at one horizontal cyclic CM subgroup gives the entire genuine Heegner-point quotient
-
-在一个水平 CM 循环子群上取两条同一有理扭曲的权一值之比，Gauss 因子完全消去。所得权零值在整群环中给原 Heegner 点映射之商，含平凡分量。[完整证明](results/R3059-a-gauss-free-weight-zero-value-at-one-horizontal-cyclic-cm-subgroup-gives-the-entire-genuine-heegner-point-quotient.md)。
-
 ### R3060：One study-prime elliptic-unit logarithm at inverse weight bounds the original usual corank and gives the augmentation of every angular table
 
 一个逆权椭圆单位对数在两型研究处均超越，给全部角表的增广。普通处赋值至少是二加原通常余秩，故至多三即够。[完整证明](results/R3060-one-study-prime-elliptic-unit-logarithm-at-inverse-weight-bounds-the-original-usual-corank-and-gives-the-augmentation-of-every-angular-table.md)。
@@ -39,3 +35,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3061：One ordinary integral Stickelberger numerator on the fixed elliptic curve and its exact division depth
 
 在固定 $A=E_{225}$，去掉全部驯野投影和稳定化后，整数和 $\sum[a]\sigma_{a^{-1}}X_b$ 模 $p^b$ 的阶恰 $p^{(b-e_p-\ell\Sha[p^\infty]/2)_+}$。在极大阿贝尔扩张与预选惯性剩余域中同阶。[完整证明](results/R3061-one-ordinary-integral-stickelberger-numerator-on-the-fixed-elliptic-curve-and-its-exact-division-depth.md)。
+
+### R3062：Rank-zero mixed trace kernels in native wild layers with exact full primary orders and all rational descent depths
+
+固定 $B$ 两条通常 Selmer 恒零的野轴，分离区间的双重取迹核 $P$ 及对偶解析秩、代数秩都零。$\Sha(P^\vee)[p^\infty]$ 有限且长度有精确公式，其双算子全核恰为原曲线的任意精度下降群。[完整证明](results/R3062-rank-zero-mixed-trace-kernels-in-native-wild-layers-with-exact-full-primary-orders-and-all-rational-descent-depths.md)。
