@@ -438,3 +438,5 @@
 - 2026-12-13 12:42 UTC 全局路线 [单刚顶盖的长负曲率公靶返环](results/R940-a-long-negatively-curved-return-metric-with-full-injectivity-on-the-sphere-with-one-moving-hairpin.md) 环长12.4、整靶面积<425、|K|≤1、inj≥π，两硬片本征距离和全部硬标二点弦管界均保。
 
 - 2026-12-13 12:42:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 [非平腰整球四函数](results/R940-an-exact-closed-sphere-reduction-with-no-planar-waist.md) 材图以两列正余弦复原，跨实腰的接缝全喷保持，换侧四次方消最后混合均值。续大幅鞍腰与有限核。
+
+- 2026-12-13 12:43 UTC 全局路线 [Airy 全球子午二型差的幅度门](results/R940-the-Airy-angular-motion-needs-a-directional-shape-operator-change-above-point-four-eight-for-macroscopic-motion.md)。同轴角移若要材幅>.30D₀，须在某根半子午有 |(S₁−S₀)γ′|>.48；半子午长<2.85，极和腰用同一刚姿。
