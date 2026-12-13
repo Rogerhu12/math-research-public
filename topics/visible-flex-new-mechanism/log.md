@@ -420,3 +420,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-13 05:56:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[中央实腰六阶](notes/R940-physical-time-series-from-the-central-symmetric-sphere.md) 40/80/120角，h=.001真抽样谱3.2463→2.7368→1.9235 ppm，后两越焦；续中心和首奇场同动。 改 .github/workflows/arclength-oval-direct-physical-positions.yml 读六层实际母面并扫奇偶两类时间系数。
 
 - 2026-12-13 06:01:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 [逐纬任球心二阶门](results/R940-spherical-parallels-with-free-centers-fail-at-second-order-on-a-warped-belt.md) 变倾带相邻纬到任球误≥cv²；f′或K非零即迫圆或全径向，K稠密非零整球纬必旋转。续非球纬。
+
+- 2026-12-13 06:01:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [D 复续真正曲质量](results/R940-a-full-sphere-of-positive-curvature-must-survive-complex-continuation-of-a-closed-isometric-bending.md) 实部闭浸入须付4π与4πg的逐方向门；互倒共轭拼片切口须留真椭圆片，分离全积域Goursat已除。续八盘。

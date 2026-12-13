@@ -437,3 +437,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 已证明 [D 一条射影标架线](results/R940-one-projectively-rational-frame-line-forces-ambient-rotation-on-an-analytic-killing-torus.md) 解析Killing环面任一固定材料角的切线或法线逐圈射影有理即环境旋转；单位化可非有理。续非有理与八盘。
 
 - R940 已证明 [逐纬任球心二阶门](results/R940-spherical-parallels-with-free-centers-fail-at-second-order-on-a-warped-belt.md) 变倾带相邻纬到任球误≥cv²；f′或K非零即迫圆或全径向，K稠密非零整球纬必旋转。续非球纬。
+
+- 已证明 [D 复续真正曲质量](results/R940-a-full-sphere-of-positive-curvature-must-survive-complex-continuation-of-a-closed-isometric-bending.md) 实部闭浸入须付4π与4πg的逐方向门；互倒共轭拼片切口须留真椭圆片，分离全积域Goursat已除。续八盘。

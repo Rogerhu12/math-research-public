@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：d177a55771d2b9d26dd17b01095a5eb7cc416a15。
+最近已读公开根与本题 README 的提交：bba0c409009a1ef239b00dc6e539afe09341493d。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -46,4 +46,4 @@
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
-[D 一条射影标架线](results/R940-one-projectively-rational-frame-line-forces-ambient-rotation-on-an-analytic-killing-torus.md) 解析Killing环面任一固定材料角的切线或法线逐圈射影有理即环境旋转；单位化可非有理。续非有理与八盘。
+[D 复续真正曲质量](results/R940-a-full-sphere-of-positive-curvature-must-survive-complex-continuation-of-a-closed-isometric-bending.md) 实部闭浸入须付4π与4πg的逐方向门；互倒共轭拼片切口须留真椭圆片，分离全积域Goursat已除。续八盘。
