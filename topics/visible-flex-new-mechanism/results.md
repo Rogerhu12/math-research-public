@@ -385,3 +385,5 @@
 - R940 已证明 [整负环单一移位](results/R940-a-single-shift-and-a-single-optical-row-between-two-simple-turns.md) 两相位算术移位相同，旋转参考V=−Schwarzian/2；两抛物口只需一光程均值。续正腰闭合。
 
 - R940 已证明 [正腰真嵌入](results/R940-genuine-thick-spheres-with-positive-physical-waist-and-a-separated-negative-belt.md) 两口算术与单二频共振下，正腰与两条分离负带得真闭球。极异性非零，固定小e材≥2|e|/3−O(e²)。续实母与变像。
+
+- [南端外偏心圈的闭补通口](results/R940-the-southern-offset-circle-forces-a-passage-for-every-thick-closed-completion.md)。在这组放位中，上片若保到南椭圆角β=.87，闭补内心必穿越外偏圈的平盘，但平盘完全落入禁球，任拓扑均不能达到初径十分之一；保原相对朝向时β=.55已有直接异号球碰撞。
