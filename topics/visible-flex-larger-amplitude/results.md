@@ -37,3 +37,5 @@
 - [R3282](results/R3282-thick-quartic-on-both-spheres.md) 补齐 Y₄ 全时厚度。B 十四姿及 R2698 二十二姿两序列均得到 1、2、4、16、R 五档全时厚度与四次严格降峰，后者每档保两条达标闭弧。
 
 - [R3286](results/R3286-a-fourth-map-at-nineteen-over-forty-eight.md) B 的 19/48 在同一参考度量下由 >.03722759 降至 <1/101 ppb，第四档全域曲率符号已过，待验连接。
+
+- [R3212](results/R3212-implicit-geometry-full-polar-motion.md) R2151 的十四姿平均隐式法图全程 reach>.330655、整域 <221 ppb，两个背景均成立。十五段两张独立检查网的控制价均 <1.459017 ppb。

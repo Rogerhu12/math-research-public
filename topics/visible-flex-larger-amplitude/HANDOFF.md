@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: d51487f8f267b869b1a3f548ed15030dfded0647
+Latest README comparison: ae1d7c13dfd96cb271556b357125d8876e9c07dd
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/e5fe157ee4ab0d39cd6bbcbbc3712e00c24f1e88/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -77,3 +77,5 @@ Latest README comparison: d51487f8f267b869b1a3f548ed15030dfded0647
 [R3282](results/R3282-thick-quartic-on-both-spheres.md) 补齐 Y₄ 全时厚度。B 十四姿及 R2698 二十二姿两序列均得到 1、2、4、16、R 五档全时厚度与四次严格降峰，后者每档保两条达标闭弧。
 
 [R3286](results/R3286-a-fourth-map-at-nineteen-over-forty-eight.md) B 的 19/48 在同一参考度量下由 >.03722759 降至 <1/101 ppb，第四档全域曲率符号已过，待验连接。
+
+[R3212](results/R3212-implicit-geometry-full-polar-motion.md) R2151 的十四姿平均隐式法图全程 reach>.330655、整域 <221 ppb，两个背景均成立。十五段两张独立检查网的控制价均 <1.459017 ppb。
