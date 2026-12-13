@@ -310,3 +310,5 @@
 - 2026-12-13 15:54:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 已证明 [十三层离格](results/R940-two-of-the-five-thirteenth-level-positions-require-more-than-one-ppm-at-a-new-interior-point.md) 五姿9与0在v=.1575035、q=7942迫一切共靶峰>1.05766658 ppm。续每小格选峰实改。 旧点缓存缺项改为新点单验。A前期腰标与光程入口移入 2026-12-13-1553-static-diameters-and-higher-resonant-position-fields.md。
 
 - 2026-12-13 15:59 UTC. Global route. Whole projected apparent contours of height-reversing endpoints require degenerate supporting folds. Four explicit ordinary cusps on a genuine negative annulus match the support rule, but the complete quadratic seed exceeds the initial diameter budget. [Proof](results/R940-a-closed-isometric-height-reversal-must-have-degenerate-vertical-folds-supporting-its-entire-apparent-contour.md).
+
+- 2026-12-13 16:00:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 [光程有限阶必解退化](results/R940-optical-stationarity-cannot-persist-to-every-order-on-a-planar-negative-waist.md) 平腰光程修正若全阶不见腰线，局部脉冲迫所有带权曲率半径偶矩不变，矛盾。续转真整球。
