@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3184（A Mahler measure removes the ordinary inverse's accumulating local poles and gives an exact complex natural boundary）**。稀疏 Mahler 矩保留原普通竖直四阶判据，并使端点附近各素数的无极半径损失可求和。相应有理系数特化以复单位圆为自然边界。[完整证明](results/R3184-a-mahler-measure-removes-the-ordinary-inverses-accumulating-local-poles-and-gives-an-exact-complex-natural-boundary.md)。
+
 - **R3183（One absolute valuation on any wild label recovers the original unary degree up to the first cyclotomic threshold）**。任一至少二层野标签的原普通对数和，一次绝对赋值读出 $\min(\lambda_p,p-1)$。其最小值等价于原一元导数为单位。[完整证明](results/R3183-one-absolute-valuation-on-any-wild-label-recovers-the-original-unary-degree-up-to-the-first-cyclotomic-threshold.md)。
 
 - **R3182（Sharp finite degrees for simultaneous point norms and principalization of usual torsors with every original elliptic Kummer field preserved）**。任意数域上阿贝尔簇的次 $n$ 可分层整范数方程在任意充分大的 $n$ 倍数 $d$ 有对称群点域见证，$d/n$ 可与 $n$ 互素。只取 R2922 各实际点域的复合仍消全部原通常群，同时保持全部椭圆仿射 Kummer 数据。[完整证明](results/R3182-sharp-finite-degrees-for-simultaneous-point-norms-and-principalization-of-usual-torsors-with-every-original-elliptic-kummer-field-preserved.md)。
