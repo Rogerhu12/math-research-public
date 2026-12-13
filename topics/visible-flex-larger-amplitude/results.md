@@ -59,3 +59,5 @@
 - [R3434](results/R3434-reach-of-the-middle-rational-motion.md) B 的完整 38 段有理运动和它与八次版的任意逐时凸混合均保厚度。全时真峰由 >321.785 降至 <31 ppb。
 
 - [R3426](results/R3426-centering-the-five-position-joins.md) R3127 初面五姿运动全时真峰从 >410 降至 <368.022 ppb，保留 R3267 达标整弧。
+
+- [R3320](results/R3320-whole-sphere-cartesian-test-at-the-free-terminal-position.md) 原球旧末态 P392 真峰 >.74525380 ppb，笛卡尔位移兼缩放后末态 <.74216，全段另待证。
