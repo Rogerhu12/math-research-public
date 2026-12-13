@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [常负曲率宽腰与滚心支撑](results/R940-a-constant-negative-waist-with-four-long-geodesic-mirrors-and-a-supported-curve-of-inward-centers.md)。整 |ℓ|≤.332 在同一精确 g，双半弦差>.8833。8192×4001 波方程含舍入，.292 内心全对支持过 753+951 块，|Y|+.292<1.453。能过零至正肩，待付两帽。
 - [解析腰与两凹极盘同一真闭球](results/R940-the-analytic-waist-and-two-dimpled-polar-disks-share-one-closed-thick-motion-with-only-two-transition-annuli-unmatched.md)。D₀∈[2.837,2.838)，整时 reach≥.284，末径<2.8342、双材标>.858。整 .62 腰及两整极同度量，各极真有开负区；余两过渡环仍须改实物并付共同 g。
 
 - [每张外盘都须再过零并有开负区](results/R940-each-missing-disk-beyond-the-two-positive-collars-must-have-an-open-negative-curvature-region.md)。同一精确 g、初径≤2.84、主率≤1/.27 时，若整帽 K≥0，真边高差限制全帽高差，短轴投影最多涨 1.14，实际须涨 >1.69。适用非径向帽及平区。
