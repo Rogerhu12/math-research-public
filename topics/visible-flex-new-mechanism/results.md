@@ -430,3 +430,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - R940 已证明 [变负曲真整环](results/R940-a-moving-noncharacteristic-belt-forces-both-displacements-under-any-isometric-return.md) 初径<2.625、管>.263、材>.89、像正，带K=−.94−v；任同g换回片同几何界仍迫材>.794、像正同时。余圆管回片误差>.64。
 
 - 已证明 [D 有理均曲排除](results/R940-a-complex-geodesic-period-excludes-rational-angular-mean-curvature-on-a-nonambient-killing-torus.md) 解析斜周期Killing环面逐圈角向均曲有理即环境旋转；Codazzi消元，复极点周期共振与移径。续八盘剪切。
+
+- R940 已证明 [任1 ppm回接迫材>.328D₀](results/R940-three-intrinsic-distances-transport-the-rim-displacement-through-a-one-ppm-return.md) 整带初径<2.625管.263，三距离锁射线方向误<.0052；材>.861、像正同时，精确>.8625。仍需同g回接。

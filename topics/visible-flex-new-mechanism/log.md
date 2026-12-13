@@ -412,3 +412,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-13 05:50:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [D 有理均曲排除](results/R940-a-complex-geodesic-period-excludes-rational-angular-mean-curvature-on-a-nonambient-killing-torus.md) 解析斜周期Killing环面逐圈角向均曲有理即环境旋转；Codazzi消元，复极点周期共振与移径。续八盘剪切。
 
 - 2026-12-13 05:51:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 归拢[局部等距带与真姿连线](notes/2026-12-13-035-open-linked-positions-and-local-belts.md)。保留现有五姿、十七姿与整带换回片测试的入口，续做共同回片。
+
+- 2026-12-13 05:53:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任1 ppm回接迫材>.328D₀](results/R940-three-intrinsic-distances-transport-the-rim-displacement-through-a-one-ppm-return.md) 整带初径<2.625管.263，三距离锁射线方向误<.0052；材>.861、像正同时，精确>.8625。仍需同g回接。
