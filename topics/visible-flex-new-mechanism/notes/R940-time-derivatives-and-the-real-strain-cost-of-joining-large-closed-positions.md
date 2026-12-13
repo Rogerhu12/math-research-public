@@ -429,3 +429,23 @@ At trial 71 the fifth, seventh and ninth absolute residuals are respectively bel
 - high1.json SHA-256 93bd203112b023625d3fe1e516e9145aff5fbfe915ee48af034d5ed2b4da826e.
 - high2.json SHA-256 c461ee86221c2dca566ecf5f5ba9a448b8d46f1ae0f8be1beb2e62cd54c763b2.
 - high3.json SHA-256 b145ff73dec43c791756867f1cfed181d7b299c8c612c8402fa90a8a8f9950f0.
+
+## Real position amplitudes from the tenth-order sphere
+
+**Numerical evidence.** [Five coupled matches and tenth-degree position reconstruction](https://github.com/Rogerhu12/math-research-public/blob/1f41e247a996796befe733715f18b0f851575e05/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/1f41e247a996796befe733715f18b0f851575e05/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49138605640, archive 16686252503 SHA-256 dc86b6ed1d76d7f91a42cd363c52f5669bcb2989b91353f3e211adbded63727d. The output fields0.json has SHA-256 b7cb9cb23b6d01f75d825efd07cf5521b72c582300b49acd53316a088702ca21. The six jumps of the [ten-jet](../results/R940-a-tenth-order-real-amplitude-isometric-jet-on-one-smooth-closed-sphere-with-reach-above-0-70.md) are rounded with the degree-seven monotone transition with vanishing first three derivatives at both ends. Use undilated half-width $w$, solve the five rows on degree 14 Lobatto grids and evaluate the same input at degrees 17 and 25 and 96 azimuths. Reconstruct the entire material position, first derivatives and covariant second derivatives by truncated integration. Only the reference is used as target at each fixed width. Varying width changes it.
+
+The following values are on the degree 25 check. The first three columns after the width are the axis gap divided by sampled diameter at the estimated first positive endpoint where the sampled principal strain reaches one ppm, with focal-ratio cutoff .1. Degrees refer to the position polynomial. For the final two columns sum the pointwise operator norms of all the polynomial metric coefficients times the corresponding absolute powers. Also sum the bounds on the normal numerators of the second form and use the metric bound for both the unit normal and shape operator. Use a cutoff $1/.525$ for this absolute curvature estimate and one ppm for the strain. This estimate includes the intermediate amplitudes at each sampled material point up to floating point error.
+
+| $w$ | sixth | eighth | tenth | time majorant amplitude | axis ratio there |
+|---|---|---|---|---|---|
+| 0.00002 | 0.0091901 | 0.0117612 | 0.0123780 | 0.0975390 | 0.0123104 |
+| 0.001 | 0.0091902 | 0.0117594 | 0.0123721 | 0.0974904 | 0.0123046 |
+| 0.004 | 0.0091928 | 0.0117312 | 0.0122843 | 0.0967670 | 0.0122183 |
+| 0.009 | 0.0092042 | 0.0115858 | 0.0118658 | 0.0933434 | 0.0118065 |
+| 0.014 | 0.0092236 | 0.0111595 | 0.0108202 | 0.0849946 | 0.0107854 |
+| 0.02 | 0.0092562 | 0.0099692 | 0.0086128 | 0.0673512 | 0.0085949 |
+| 0.03 | 0.0093308 | 0.0125792 | 0.0137133 | 0.1063858 | 0.0136197 |
+
+At $w=.03$ the five parameters in order $a,\tau,c,b,q$ are approximately -1.60082409363, 0.109751626937, -1.34087374275, 0.682994007081, 0.724693068856. The positive endpoint $e=.10712896$ has sampled absolute gap .07075584, diameter 5.1596621 and focal ratio .122783. For a simple unconditional marked lower bound on this grid use the pair of opposite first-axis labels and the two signs of $e$. Their half-distance change equals that gap by quarter-turn exchange. The maximum coefficient-wise pole discrepancy is about $7.2$e−8 before weighting by powers of $e$.
+
+An even scalar denominator of degree ten, with numerator obtained by truncating its product with the position and refitting against the eleventh metric coefficient, reduces that leading price from about 46192 to 27652 in the unweighted fit at $w=.03$. But the same absolute time estimate now reaches the curvature cutoff at $e=.06563$, earlier than the polynomial. A gain at leading order by itself is insufficient. These are sampled estimates for the floating polynomial fields. They are far below .3, and neither global normal injectivity at these endpoints nor a convergent fixed-metric sequence at finite amplitude follows.

@@ -10,7 +10,7 @@
 
 ## A root　大幅静母和实际整条运动
 
-续调深极盘或非平腰整球的两轴射影和高度差，核查冻结后的整球误差与同一实物的全时法管。 [十一阶两近零](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 十二块四行延拓首例D=6.231，焦.10454，C=2.343，十三阶约.0069。续四维验证与十三阶。 [固定厚球十阶](results/R940-a-tenth-order-real-amplitude-isometric-jet-on-one-smooth-closed-sphere-with-reach-above-0-70.md) 九阶三维区间真零，D<5.245、管>.70、C在3.82与3.83间，定靶误O(e¹¹)。续实际位置与十一阶。 [全角换轴实增](results/R940-exact-exchange-distance-on-the-whole-sphere-and-simultaneous-ascent-with-normalized-thickness.md) 三镜球取全材三维差最大值正好等于换轴最优标距；有限活动下与归一管及腰差真同增。续离轴最优形。 [平腰自动转真变像](results/R940-automatic-transfer-to-changing-images-for-one-negative-belt-and-a-planar-waist.md) 单负带平腰光滑旋转度量球保图册、算术隙和非圆正极即可，免核和光程导数测试。光程退化时允许预改静母；全时同g。续大静母。 [前期进展](notes/2026-12-13-1706-positions-and-off-axis-ascent.md)。
+续调深极盘或非平腰整球的两轴射影和高度差，核查冻结后的整球误差与同一实物的全时法管。 [十阶实位置](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 转坡.03时六八十阶触1 ppm轴差比.00933、.01258、.01371。时间系数界.01362，焦仍有余。续提实幅。 [十一阶两近零](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 十二块四行延拓首例D=6.231，焦.10454，C=2.343，十三阶约.0069。续四维验证与十三阶。 [固定厚球十阶](results/R940-a-tenth-order-real-amplitude-isometric-jet-on-one-smooth-closed-sphere-with-reach-above-0-70.md) 九阶三维区间真零，D<5.245、管>.70、C在3.82与3.83间，定靶误O(e¹¹)。续实际位置与十一阶。 [全角换轴实增](results/R940-exact-exchange-distance-on-the-whole-sphere-and-simultaneous-ascent-with-normalized-thickness.md) 三镜球取全材三维差最大值正好等于换轴最优标距；有限活动下与归一管及腰差真同增。续离轴最优形。 [平腰自动转真变像](results/R940-automatic-transfer-to-changing-images-for-one-negative-belt-and-a-planar-waist.md) 单负带平腰光滑旋转度量球保图册、算术隙和非圆正极即可，免核和光程导数测试。光程退化时允许预改静母；全时同g。续大静母。 [前期进展](notes/2026-12-13-1706-positions-and-off-axis-ascent.md)。
 
 ## B global：有向大幅变腰与两帽的全局延拓
 

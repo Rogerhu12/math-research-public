@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：a165e350cb3e639e39b8cfafce4114723acc36a8。
+最近已读公开根与本题 README 的提交：490657126e150e97a5e10446d4a8d4c2ce6d1905。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -16,7 +16,7 @@
 
 [全角换轴实增](results/R940-exact-exchange-distance-on-the-whole-sphere-and-simultaneous-ascent-with-normalized-thickness.md) 三镜球取全材三维差最大值正好等于换轴最优标距；有限活动下与归一管及腰差真同增。续离轴最优形。
 
-[八阶整球实算](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 三转坡宽.04，二四六八阶端点采样触1 ppm时轴差比.00129、.00539、.00980、.01342，末焦.11172。续同幅精化。 [双负带五行与曲率初筛](notes/2026-12-13-1413-curvature-filter-and-two-negative-regions.md)。
+[十阶实位置](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 转坡.03时六八十阶触1 ppm轴差比.00933、.01258、.01371。时间系数界.01362，焦仍有余。续提实幅。 [双负带五行与曲率初筛](notes/2026-12-13-1413-curvature-filter-and-two-negative-regions.md)。
 
 [大球单一加边核检验](results/R940-a-single-bordered-kernel-test-transfers-an-arbitrary-smooth-large-angular-sphere.md) 光滑极无需自由极核或应力喷测试。整链实域预备后以零点绕数保秩，得等距真变像和严格材管转移。续找大静母。
 
