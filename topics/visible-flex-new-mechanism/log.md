@@ -372,3 +372,5 @@
 - 2026-12-13 16:53:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [复Codazzi核传播](results/R940-a-complex-kernel-and-a-bounded-constant-mean-curvature-surface-for-the-spherical-pencil.md) 圆铅笔变化支U必A=0，K<0，dW=dX∘JQ，Z=N±W为两率0..1和1的真CMC，边dZ=dN=0。续延拓。
 
 - 2026-12-13 16:55:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[九阶十三近零](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 十二层调形取三条余式近零，十二处焦过.1D，十一阶均正。续三维区间和新六模过零。
+
+- 2026-12-13 UTC · Global route. A bounded-degree material test detects strictly negative signed curvature at every pose in each sufficiently accurate macroscopic refinement. A finite-radius kernel prices signed curvature observables directly at one ppm. [Proof](results/R940-one-finite-material-test-detects-negative-gauss-curvature-throughout-every-thick-macroscopic-refinement.md).
