@@ -63,3 +63,5 @@
 - [R3268](results/R3268-shared-signed-fields-on-the-full-clock.md) 原球三组邻钟联合选取独立符号场，全时两网 <.963484 ppb。空间连续误差仍待证。
 
 - [R3264](results/R3264-combining-polar-and-tensor-controls-before-the-size-test.md) 原球在整域几何允许下组合极点与张量控制，两网全时 <.960763 ppb，直接取样 <.939628 ppb。
+
+- [R3241](results/R3241-third-accurate-arc-to-the-right.md) R2698 全域达标弧向右再延一段，保二十六姿和整程 8.572 ppb，腰标半距严格下降 >.05096。

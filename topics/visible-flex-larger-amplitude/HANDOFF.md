@@ -4,11 +4,11 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 146119cafdcf631e8b5df8410558d449c6e2eafc
+Latest README comparison: 229c7103186e6d42d4a148854b5b323e448e20ca
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/c9dbd92dd45ef87c88a7e3fb896dfcf437fa1aee/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
-唯一未完成项是第 5 条。各序列分别固定初面、度量、材料和时域，目标整球整时 .01 ppb。B 初面 R3398 十二级十一次全时真峰下降，末级 .52694479<E<.54547573 ppb，仅第 13 段达此峰，段外 <.521321。R3387 末七级共享二十个运动邻域，十八处达标，R3334 [.697,.703125] 整段达标，.972 和 1 仍超标。R2698 另一初面保二十六姿，R3358 动态位移版整程 4.03<E<8.572 ppb。R3237 新增 5/8 两侧的达标邻域，R3233 已接通 [.669087146256279,.742734375]，腰标半距严格下降 >.04860。R2151 原球网格 R2163，R3184 的 393 钟 <1.508408 ppb，局部修正兼缩放 <1.491365 ppb。R3002、R3018、R3127 各自的度量互异，见缺口清单。
+唯一未完成项是第 5 条。各序列分别固定初面、度量、材料和时域，目标整球整时 .01 ppb。B 初面 R3398 十二级十一次全时真峰下降，末级 .52694479<E<.54547573 ppb，仅第 13 段达此峰，段外 <.521321。R3387 末七级共享二十个运动邻域，十八处达标，R3334 [.697,.703125] 整段达标，.972 和 1 仍超标。R2698 另一初面保二十六姿，R3358 动态位移版整程 4.03<E<8.572 ppb。R3237 新增 5/8 两侧的达标邻域，R3241 接通 [.669087146256279,(t_*+9/4)/4+2^-53]，腰标半距严格下降 >.05096。R2151 原球网格 R2163，R3184 的 393 钟 <1.508408 ppb，局部修正兼缩放 <1.491365 ppb。R3002、R3018、R3127 各自的度量互异，见缺口清单。
 
 [R3260](results/R3260-polarizing-both-derivative-squares-on-four-physical-graphs.md) 原球 19、191 钟本身双网改善，右、左邻段各有一项仍不变，须联合相邻系数。
 
@@ -27,3 +27,5 @@ Latest README comparison: 146119cafdcf631e8b5df8410558d449c6e2eafc
 [R3268](results/R3268-shared-signed-fields-on-the-full-clock.md) 原球三组邻钟联合选取独立符号场，全时两网 <.963484 ppb。空间连续误差仍待证。
 
 [R3264](results/R3264-combining-polar-and-tensor-controls-before-the-size-test.md) 原球在整域几何允许下组合极点与张量控制，两网全时 <.960763 ppb，直接取样 <.939628 ppb。
+
+[R3241](results/R3241-third-accurate-arc-to-the-right.md) R2698 全域达标弧向右再延一段，保二十六姿和整程 8.572 ppb，腰标半距严格下降 >.05096。
