@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3140（Two forbidden intervals for the full original Katz lambda from the first two pure wild orbits）**。纯野阶 $p,p^2$ 两轨的中心值非零时，完整 Katz 次数分别至多 $(5/4+o(1))\varphi(p)$、$(3/2+o(1))\varphi(p^2)$，为零时均至少两倍相应轨道长再加二。[完整证明](results/R3140-two-forbidden-intervals-for-the-full-original-katz-lambda-from-the-first-two-pure-wild-orbits.md)。
+
 - **R3139（The entire inverse-weight kernel in usual Sha and a linear local divisibility law for every global point）**。R3135 的精确大小公式涵盖整个逆权核；全体真点的单侧定位理想 $I_n$ 满足 $R_n/(I_n,\tau-\gamma)$ 循环且阶在 $p^{m-b_m}$ 与 $p^m$ 之间。[完整证明](results/R3139-the-entire-inverse-weight-kernel-in-usual-sha-and-a-linear-local-divisibility-law-for-every-global-point.md)。
 
 - **R3138（A half-linear bound on the entire original residual Selmer dimension from the first tame character at small prime conductors）**。非 CM 曲线在 $q-1=ph$ 的真忠实特值非零时，整体忠实特化长度和原残余维数均不超过 $(p-1)(1/2+\log_p(C_E h\log(2q)))$。连同文内指明的 PD(1) 预印本输入，可在正下对数密度处对有限条曲线同时取半线性界；该密度推论依赖该输入。[完整证明](results/R3138-a-half-linear-bound-on-the-entire-original-residual-selmer-dimension-from-the-first-tame-character-at-small-prime-conductors.md)。

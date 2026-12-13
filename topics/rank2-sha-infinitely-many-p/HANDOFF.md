@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：b4f059615c74475c8adcf7c3724a5b35afa1d961
+最近读过的提交：ea2d5bb65c6b96b0f5e1a9bc0e4553cce1acd2c2
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -34,10 +34,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3136：Positive weights of short tame order bound the full original Katz multiplicity on a density-one set and recover every inverse point digit
-
-用短驯阶正权控制原 Katz 中心重数，强旧射线内相对密度一处上界 $(1/2+o(1))\varphi(p-1)$，可同时恢复真逆权点的任意固定精度。[完整证明](results/R3136-positive-weights-of-short-tame-order-bound-the-full-original-katz-multiplicity-on-a-density-one-set-and-recover-every-inverse-point-digit.md)。
-
 ### R3137：Subpower height representatives for every reduction in a growing split multiquadratic group on the original curve
 
 固定 $L$ 及原点群，在 $\asymp\sqrt{\log q}$ 个全裂辅助二次域加点。除 $O_B(X/\log^B X)$ 个外素外，每个原模 $N$ 类中每种可实现的约化均有高度 $\le N^2\exp(C\sqrt{\log q})$ 的代表，保持全部奇阶原类。[完整证明](results/R3137-subpower-height-representatives-for-every-reduction-in-a-growing-split-multiquadratic-group-on-the-original-curve.md)。
@@ -49,3 +45,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3139：The entire inverse-weight kernel in usual Sha and a linear local divisibility law for every global point
 
 R3135 的精确大小公式涵盖整个逆权核；全体真点的单侧定位理想 $I_n$ 满足 $R_n/(I_n,\tau-\gamma)$ 循环且阶在 $p^{m-b_m}$ 与 $p^m$ 之间。[完整证明](results/R3139-the-entire-inverse-weight-kernel-in-usual-sha-and-a-linear-local-divisibility-law-for-every-global-point.md)。
+
+### R3140：Two forbidden intervals for the full original Katz lambda from the first two pure wild orbits
+
+纯野阶 $p,p^2$ 两轨的中心值非零时，完整 Katz 次数分别至多 $(5/4+o(1))\varphi(p)$、$(3/2+o(1))\varphi(p^2)$，为零时均至少两倍相应轨道长再加二。[完整证明](results/R3140-two-forbidden-intervals-for-the-full-original-katz-lambda-from-the-first-two-pure-wild-orbits.md)。
