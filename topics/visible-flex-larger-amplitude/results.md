@@ -57,3 +57,5 @@
 - [R3190](results/R3190-mirror-centers.md) R3154 和 R3186 可以逐闭镜区独立选支撑点，包含镜面奇异应力。
 
 - [R3198](results/R3198-twenty-ppb-relabel.md) R2698 二十一姿全程降至 <20.18 ppb，原达标区间、位移和全程厚度都保留。
+
+- [R3150](results/R3150-signed-variance-on-the-four-clock-sphere.md) 同一 R3002 初面全程上界从 196.4 降至 81.96 ppb，保四钟邻域和厚度。
