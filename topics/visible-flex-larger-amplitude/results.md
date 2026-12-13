@@ -35,3 +35,5 @@
 - [R3378](results/R3378-vanishing-normal-trace-on-parabolic-tangencies.md) 分室支撑下，极限第二基本形式若在抛物核相切处两侧局部 Lipschitz，免去横截或相切孤立性。
 
 - [R3229](results/R3229-accurate-arc-to-the-midpoint-before-three-quarters.md) R2698 的达标闭弧接至 $(t_*+3/4)/2+2^{-53}$，腰标半距严格降逾 .04405，保二十四姿和 R3358 整程界。
+
+- [R3233](results/R3233-connect-two-accurate-windows-before-the-central-belt.md) R2698 接通 [.669087146256279,.742734375]，腰标半距严格降逾 .04860。全时厚度和二十四个指定姿态不变。
