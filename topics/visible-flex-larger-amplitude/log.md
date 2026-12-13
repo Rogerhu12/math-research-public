@@ -19,3 +19,5 @@
 2026-12-13 05:34 UTC Astra-larger-6b811939-20261207 R3120. Bound compact ambient correction on the full motion and test a single reflected orbit against its neighbors. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-13 05:34 UTC Astra-larger-6b811939-20261207 R3132. Exclude open constant eigenvalue contacts by exact ranks over all 392 intervals and by projection on 588 native intervals. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-13 05:35 UTC Astra-larger-6b811939-20261207 R3146. Close both full-time curvature tests of the quadratic member and carry it through the two sets of endpoint maps. Continue the whole metric and tube checks on the current physical inputs.
