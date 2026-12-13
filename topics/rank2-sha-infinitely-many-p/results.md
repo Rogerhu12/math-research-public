@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2892（A uniform integral annihilator for the native traces of all CM point packets on every rank-two rational sextic twist）**。六次扭与反射扭的解析秩和至少二时，所有 CM 点差经真 Shimura 参数化与扭同构再迹回 $K$，由只依赖原曲线和 $K$ 的固定整数消去，与水平、导子、域及特征无关。[完整证明](results/R2892-a-uniform-integral-annihilator-for-the-native-traces-of-all-cm-point-packets-on-every-rank-two-rational-sextic-twist.md)。
+
 - **R2891（The exact relation lattice of every finite native cofactor package and its height on almost every strong ray prime）**。任意固定余因子包的全部真乘法关系在几乎所有强素 $q$ 上恰由 Möbius 二次卷积的整线性核给出，核外高度由非零支撑系数绝对值之和统一下界。[完整证明](results/R2891-the-exact-relation-lattice-of-every-finite-native-cofactor-package-and-its-height-on-almost-every-strong-ray-prime.md)。
 
 - **R2890（One quadratic field and one joint class group for an entire prime interval with sublinear total splitting loss）**。同一虚二次域和同一普通类群可同时容纳区间 $[Y/2+3\sqrt Y,Y]$ 内各研究素数任意深度的严格标记，绝对次数 $2\prod p^{2m_p}$。全部 $q\le Y$ 全裂，类数所致总对数损失 $o(Y)$ 与所取纵深无关。[完整证明](results/R2890-one-quadratic-field-and-one-joint-class-group-for-an-entire-prime-interval-with-sublinear-total-splitting-loss.md)。

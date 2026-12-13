@@ -39,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2891：The exact relation lattice of every finite native cofactor package and its height on almost every strong ray prime
 
 任意固定余因子包的全部真乘法关系在几乎所有强素 $q$ 上恰由 Möbius 二次卷积的整线性核给出，核外高度由非零支撑系数绝对值之和统一下界。[完整证明](results/R2891-the-exact-relation-lattice-of-every-finite-native-cofactor-package-and-its-height-on-almost-every-strong-ray-prime.md)。
+
+### R2892：A uniform integral annihilator for the native traces of all CM point packets on every rank-two rational sextic twist
+
+六次扭与反射扭的解析秩和至少二时，所有 CM 点差经真 Shimura 参数化与扭同构再迹回 $K$，由只依赖原曲线和 $K$ 的固定整数消去，与水平、导子、域及特征无关。[完整证明](results/R2892-a-uniform-integral-annihilator-for-the-native-traces-of-all-cm-point-packets-on-every-rank-two-rational-sextic-twist.md)。
