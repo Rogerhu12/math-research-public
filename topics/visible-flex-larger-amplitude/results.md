@@ -29,3 +29,5 @@
 - [R3174](results/R3174-moving-displacement-price-on-the-late-interval.md) R2698 初面另一条随时间变化的位移在 [.856,.916] 真峰介于 4.03 和 7.80 ppb，逐时比未传输版低 >121.65 ppb。
 
 - [R3178](results/R3178-two-thick-joint-refinements-with-fifteen-marked-positions.md) B 和 R2698 各有三档全程保厚的联合加密。后者同十五姿，整程和三个完整闭区间各自连续两次严格降峰，末档整程 <44 ppb。
+
+- [R3108](results/R3108-static-separation.md) 消去角变量并实测 393 钟的物理校正，最密网仍有 1.812546 ppb。
