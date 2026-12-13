@@ -63,3 +63,5 @@
 - [R3258](results/R3258-support-throughout-the-eight-physical-chambers.md) 全部 20736 个时空区域证实 R3190 分区支撑，覆盖 R3116、R3179、R3246 及共同邻域。仍须排除两类活动轨道。
 
 - [R3189](results/R3189-one-accurate-arc-through-the-next-midpoint.md) R2698 上整段 [.6968020049151551,m+2⁻³⁴] 达标，m≈.7190625，新八次弧 <.00906157 ppb。二十二钟保原图二十张，另两张随新弧。
+
+- [R3254](results/R3254-two-more-whole-sphere-crossings-and-four-strict-failures.md) 29/48 与 5/8 均从第三档超标严格降至第四档达标，另四钟给出超标真下界。
