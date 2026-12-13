@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3026：The constant kernel on all projective CM frames and exact congruence detection by the complete native first moment
-
-完整射影线在原 CM 中心的框架差评价核恰常数，相对方向全部饱和。完整第一矩函数的相对变化最大阶为 $p^{b-s(h)}$，可识别每一级标量同余。[完整证明](results/R3026-the-constant-kernel-on-all-projective-cm-frames-and-exact-congruence-detection-by-the-complete-native-first-moment.md)。
-
 ### R3027：A two-digit bound for the complete original index-weighted sums at short conductors and the exact residual degree of all their integral lifts
 
 短导子处原相关的投影有增广阶 $1\le j<3(p-1)/8$。若原一矩模 $p$ 为零，各起点的一矩除 $p$ 后阶恰降一，至少 $j$ 个起点赋值为一。[完整证明](results/R3027-a-two-digit-bound-for-the-complete-original-index-weighted-sums-at-short-conductors-and-the-exact-residual-degree-of-all-their-integral-lifts.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3028：No short relation among the two moving study-prime Frobenius labels and fixed split labels at large angular conductors
 
 短导子族上研究素数的真实移动 Frobenius 标签无短关系，可加固定旧方向。普通处两单侧、反圆及圆分角同时生成。[完整证明](results/R3028-no-short-relation-among-the-two-moving-study-prime-frobenius-labels-and-fixed-split-labels-at-large-angular-conductors.md)。
+
+### R3029：The primitive differential of each ordinary optimal quotient costs at most one digit at the study prime
+
+普通最优商在研究处的原归一微分与良约化 Néron 本原微分至多差一个 $p$。损失一位恰当乘性 Tate 子模的映射模 $p$ 为零。两行损失均与层数无关。[完整证明](results/R3029-the-primitive-differential-of-each-ordinary-optimal-quotient-costs-at-most-one-digit-at-the-study-prime.md)。
