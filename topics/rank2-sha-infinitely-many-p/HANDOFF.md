@@ -45,3 +45,7 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 ### R3215：An augmentation-one integral polynomial removes all external denominators of the true orbit quotient at polynomial height
 
 在每个野层都能用增广恰一的整群环多项式同时清掉真正轨道商的全部外分母，乘子与积的对数高度均为 $O(b\log p)$，首个增广位保全至整层。[完整证明](results/R3215-an-augmentation-one-integral-polynomial-removes-all-external-denominators-of-the-true-orbit-quotient-at-polynomial-height.md)。
+
+### R3216：Every integral lift of the fixed-curve Stickelberger division has large Fourier mass on each genuinely occupied conductor shell
+
+固定曲线真点在指定驯共轭半轨道的各个野壳全部占据。即使任改整提升，Stickelberger 除法的每壳 Fourier 二次质量也有统一下界，不能据此得到小算子。[完整证明](results/R3216-every-integral-lift-of-the-fixed-curve-stickelberger-division-has-large-fourier-mass-on-each-genuinely-occupied-conductor-shell.md)。
