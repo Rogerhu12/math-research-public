@@ -234,3 +234,5 @@
 - R940 已证明 [斜缝首四弯八维盒](results/R940-an-eight-parameter-exclusion-for-the-first-four-bends-with-complete-freedom-after-the-corner.md) 初末各自调前四弯曲率±.16，后段任改仍排100 ppm。须改变角向、长度或原臂。
 
 - 已证明 [D 高U球两整真帽接成整环](results/R940-two-isometric-corridors-join-both-complete-caps-of-a-tall-closed-moving-U-through-one-negative-and-one-flat-side.md) D₀<5.20、全管>.53、双幅>1.61/.10，逐材面积、极距、体积、总均曲同守，整帽与负、平双廊精确；余两盘互镜。
+
+- R940 已证明 [七投影中标架](results/R940-a-tilted-midpoint-excludes-all-thick-closed-fillings-of-the-revised-bends-at-one-thousand-ppm.md) 改角 .47 版在 0、17/24 仍排任闭补 .001。斜五弯中点对臂 5π/16，10793 叶无余；更换引带为 .60。
