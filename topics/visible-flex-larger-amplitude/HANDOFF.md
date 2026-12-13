@@ -4,29 +4,15 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: ef0fea02ead9e88cff69962926ceff1748508633
+Latest README comparison: c935a6fed723a1bbc6d05cb5c1f916b20e77dd8d
 
-[旧交接](https://github.com/Rogerhu12/math-research-public/blob/08d19d8dc1a207d4e25d08c5b2fae95637421d09/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
+[旧交接](https://github.com/Rogerhu12/math-research-public/blob/3a6fd04498c5da7ebdd71a9e0acdc4bb277c24bc/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
-唯一未完成项是第 5 条。各序列分别固定初面、度量、材料和时域，目标整球整时 .01 ppb。B 初面 R3398 十二级十一次全时真峰下降，末级 .52694479<E<.54547573 ppb，仅第 13 段达此峰，R3459 段外 .4077<E<.485002。R3387 末七级共享二十个运动邻域，十八处达标，R3334 [.697,.703125] 整段达标，.972 和 1 仍超标。R2698 另一初面保二十六姿，R3358 动态位移版整程 4.03<E<8.572 ppb。R3249 用 R3362 新外运动接合后全程 <2.315 ppb，待外段厚度。R3237 新增 5/8 两侧的达标邻域，R3241 接通 [.669087146256279,(t_*+9/4)/4+2^-53]，腰标半距严格下降 >.05096。R3431 新五帧取代 B 旧网格。R2151 原球网格 R2163，R3184 的 393 钟 <1.508408 ppb，局部修正兼缩放 <1.491365 ppb。R3272 三轴方案双网整时 <.857169，旧末态 >.62919322006。R3316 十一帧，R3300 末态仍 >.51913476。R3002、R3018、R3127 各自的度量互异，见缺口清单。
+唯一未完成项是第 5 条。每条序列须固定初面、度量、材料和时域，目标整球整时 .01 ppb。
 
-[R3300](results/R3300-adaptive-spatial-correction-at-the-terminal-knot.md) 原球新末帧在三张空间网格上分别降至 .521968、.531529、.528274 ppb 以下。最后一段两网 <.694，兼容 R3284，未验空间网间。
+B 初面 R3398 十二级十一次全时真峰下降，末级 .52694479<E<.54547573 ppb。第 13 段外 <.467，第 8、13 段外 <.430192。末七级共享二十个运动邻域，其中十八处达标。R3334 [.697,.703125] 整段达标，.972 和 1 仍超标。R3431 已重建五帧。另一组 26、38、62 钟的全网同步加密见 R3438，细网 58 段的厚度待完。R3434 中档有理版已过全程厚度。
 
-[R3414](results/R3414-splitting-a-vector-potential-by-its-monotone-levels.md) 把压力势的单调分量当作坐标，消除双标必须正交的条件。临界半阶标线版对参考球不再需要任何内蕴曲率测试，R3410 也只需双标不同。
-
-[R3418](results/R3418-all-thirty-eight-intervals-of-the-uncut-physical-refinement.md) B 全部 38 段 R3050 的 V 已证整时 reach >.3307，完整 26 至 38 钟同时加密的真峰由 (566.448,931) 降到 (321.785,520) ppb。
-
-[R3459](results/R3459-sharper-arithmetic-on-the-existing-whole-motion-grids.md) B 二十姿末三级原实物的第 13 段外真峰夹在 (.4077,.485002) ppb，第 8 段 (.4077,.467)。缩小两张图的算术费用。
-
-[R3316](results/R3316-axial-393-motion-with-the-refined-terminal-graph-in-marked-labels.md) 原球三轴版与 R3300 末态合并，重建十一帧。旧肩峰实降，腰部另有 >.51913476 ppb 的真实下界。
-
-[R3304](results/R3304-remaining-label-budget-at-the-waist-and-terminal-knot.md) R3296 的独立标号修正分支在两网全时 <.883277/.886075 ppb。单纯换标号的末态仍高于 R3300。
-
-[R3308](results/R3308-terminal-shoulder-test-on-the-geometry-roots-selected-by-actual-fields.md) 原球末端 21 个肩部区块加密核验后，半步三网 .509354/.518349/.500130 ppb，瓶颈转至盘面，空间网间仍待验证。
-
-[R3422](results/R3422-finite-dirichlet-energy-of-the-limiting-directions.md) 归一化应变只需一致预紧，极限简单接触处的一阶弱导数平方可积。双标和重标分别须严格正、负支撑。标线还可含临界半阶项，无曲率检验。
-
-[R3434](results/R3434-reach-of-the-middle-rational-motion.md) B 的完整 38 段有理运动和它与八次版的任意逐时凸混合均保厚度。全时真峰由 >321.785 降至 <31 ppb。
+R2698 初面保二十六姿，R3358 全时 4.03<E<8.572 ppb。R3257 接回 L 后整程 <2.217 ppb，待外段厚度。R3241 达标主弧半距已降 >.05096。R3127 五姿初面全时真降见 R3426。R2151 原球网格见 R2163，R3184 的 393 钟整程 <1.508408 ppb。R3320 原末帧 >.74525380，改后 <.74216。严格存在的剩余命题见全局清单。
 
 [R3426](results/R3426-centering-the-five-position-joins.md) R3127 初面五姿运动全时真峰从 >410 降至 <368.022 ppb，保留 R3267 达标整弧。
 
