@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: d9ab907824ba7b31f14b9c5d30242ca2256a7648
+Latest README comparison: 8ca99b39d11b76a7edcdbd47d5c9add4405a7b4e
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/57543c4586e59faec6a2c41ddd4c1432cedc246e/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -63,3 +63,5 @@ Latest README comparison: d9ab907824ba7b31f14b9c5d30242ca2256a7648
 [R3088](results/R3088-height-intervals.md) R2151 到 R2308 的全时环境高度可用两点区间充分条件实现，度量代价增加不到 .00005 ppb，须实现所需区间。
 
 [R3092](results/R3092-independent-static-inverse-labels.md) 初面切向逆标和 R3088 可逐时独立选取，给出达到 .01 ppb 的仿射充分条件，尚待求解。
+
+[R3095](results/R3095-inverse-normal-reference.md) R2698 十钟版改动支撑外，可直接在 B 标号定价，保留法向高度的梯度平方项，误差小于 .000010 ppb。
