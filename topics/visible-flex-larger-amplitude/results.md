@@ -29,3 +29,5 @@
 - [R3118](results/R3118-all-four-joint-positions-in-one-thick-motion.md) R3002、R3014 四姿及其达标闭邻域全部接回同一运动。全程 reach>.3307，误差 <196.4 ppb，邻域之间待贯通。
 
 - [R3143](results/R3143-dynamic-transfer-on-the-thirteen-position-metric.md) 同一 R2698 初面加动态位移，解 53 钟后另测含钟间点的两网，早步全残差峰值 <4.145 ppb。尚未给出全域界，未保留全部指定姿。
+
+- [R3122](results/R3122-uniform-descent-under-simultaneous-spatial-refinement.md) B 整程在给定加权系数预算内有统一降幅，频率、步数不限。降幅依赖预算，尚须控制几何余量与累计收益。
