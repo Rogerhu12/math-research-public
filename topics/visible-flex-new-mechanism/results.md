@@ -411,3 +411,5 @@
 - R940 已证明 [去掉全部镜线例外](results/R940-tangential-squares-through-a-mirror-remove-the-wall-exception-in-the-sphere-tests.md) 反向双矩、任意分叉判据均免镜面测试，法向格点配对给切平方。续排压双饱和。
 
 - [共同真材料盘从负曲腰穿过上下两张极面及其对侧肩](results/R940-one-rigid-translating-strip-crosses-both-polar-faces-and-the-opposite-shoulders-of-the-thick-moving-saddle-sphere.md)。完整闭球D₀<2.966、管>.318，末材>.318D₀兼去标正；宽.80刚带整移1.30，负曲共g腰高.30，整面另保同一面积形式。其余只需一张盘的全谱；对壁受件须付2.60相对平移。
+
+- R940 已证明 [五姿同靶嵌入](results/R940-marked-displacement-and-embedding-for-the-five-one-ppm-spheres.md) 全材严过1 ppm，D₀<2.98626、端材>.30019212D₀。首轮混项舍弃，管另验，待接时间与冻结精化。
