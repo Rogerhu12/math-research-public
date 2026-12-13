@@ -39,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2963：Periodic signs in the unsquared comparison of the fixed old CM weights with the original Hermite coefficients
 
 原旧复乘正权序列与真实度九十 Hermite 导数去平方后仅差固定几何因子和周期符号，全部正六倍权均非零。[完整证明](results/R2963-periodic-signs-in-the-unsquared-comparison-of-the-fixed-old-cm-weights-with-the-original-hermite-coefficients.md)。
+
+### R2964：A classical one-sided Artin theta series at fixed CM elliptic curves gives the exact native central-value product on every tame face
+
+固定复乘椭圆曲线上的经典单边 Artin theta 级数，在所有驯导子分量上给出分离后的原中心值与固定秩零伴随值之积。[完整证明](results/R2964-a-classical-one-sided-artin-theta-series-at-fixed-cm-elliptic-curves-gives-the-exact-native-central-value-product-on-every-tame-face.md)。
