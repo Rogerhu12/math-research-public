@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：e8bfcba2ef6b2c67015839bd1c72b01055be8472。
+最近读过 README 的提交：3e4b026b595fa9d02a98d51dfbaa78b5b9230764。
 
 ## 近期已证明
+
+- [**R2119-a-dyadic-obstruction-from-sums-over-half-the-lines**](results/R2119-a-dyadic-obstruction-from-sums-over-half-the-lines.md) 已证明。p≡7 mod 8，二次扭后在 2 好超奇异，p 处非高斯且 Frobenius 在二挠标量，则 H(⁴√−p) 模二上素理想的类群二秩至少 2h/3−h/ord(𝔭₂)。用两半线集，不需模四 CM 接触
 
 - [**R2119-a-ramified-shimura-coefficient-obstruction-for-the-inert-first-lift-kernel**](results/R2119-a-ramified-shimura-coefficient-obstruction-for-the-inert-first-lift-kernel.md) 已证明。惰性一阶核与判别式 p* 的 Shimura 像在超奇异自对偶配对下正交。每个剩余系统维数至多对应 Shimura 核维数，存在该系统的非零正空间本征向量满足 b_p=0
 
@@ -20,12 +22,10 @@
 
 - [**R2119-vanishing-of-all-the-ramified-coefficients-of-a-first-lift-zagier-representative**](results/R2119-vanishing-of-all-the-ramified-coefficients-of-a-first-lift-zagier-representative.md) 已证明。惰性一阶核可取二阶多项式代表，使全部 p 倍判别式的 CM 迹模 p² 也为零，对应 Zagier 形式模 p 在全部超奇异点消失
 
-- [**R2119-two-determinant-tests-remove-the-common-ramification-of-two-actual-signs**](results/R2119-two-determinant-tests-remove-the-common-ramification-of-two-actual-signs.md) 已证明。任意两个不同实际域，两层积较小者 U 满足 U⁴≪(r₁r₂D₁₂)^(1+ε)，只付符号乘积导子，双 3 mod 4 还可取最小公倍数。亦适用于扩大选择后的最小负积。双 1 mod 4 异域已由 R1927 排除。
-
 ## 当前缺口和工作文件
 
-尚未排除该模 p 半整权本征向量的分歧系数为零
+p 处另一类点的二挠上 Frobenius 非标量，半和的两个局部坐标可能都与 CM 迹成比例
 
-把分歧 Shimura 核与互补权 Rankin 括号的正交条件合并
+在 Q(√−p) 上用四分之一线集区分两种坐标并与指定 CM 轨道比较
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。各素数塔在阿贝尔闭包上已完全分离，指数已归为实际非裂深度乘积的欧拉函数公式。须排除该乘积无界，尤其是单个大素数的情形。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。断线时双域下界、分歧迹及二进深盘定理已远程快进提交，恢复后已同步。

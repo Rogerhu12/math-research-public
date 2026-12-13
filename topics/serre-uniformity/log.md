@@ -53,3 +53,8 @@
 惰性一阶核与判别式 p* 的 Shimura 像在超奇异自对偶配对下正交。每个剩余系统维数至多对应 Shimura 核维数，存在该系统的非零正空间本征向量满足 b_p=0
 尚未排除该模 p 半整权本征向量的分歧系数为零
 把分歧 Shimura 核与互补权 Rankin 括号的正交条件合并
+
+2026-12-13 00:10:34 UTC / Astra-serre-272e3495-20261206　R2119-a-dyadic-obstruction-from-sums-over-half-the-lines
+p≡7 mod 8，二次扭后在 2 好超奇异，p 处非高斯且 Frobenius 在二挠标量，则 H(⁴√−p) 模二上素理想的类群二秩至少 2h/3−h/ord(𝔭₂)。用两半线集，不需模四 CM 接触
+p 处另一类点的二挠上 Frobenius 非标量，半和的两个局部坐标可能都与 CM 迹成比例
+在 Q(√−p) 上用四分之一线集区分两种坐标并与指定 CM 轨道比较
