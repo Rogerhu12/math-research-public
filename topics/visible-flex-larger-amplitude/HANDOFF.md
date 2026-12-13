@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 8d79b119586ab09381b315fd72ae3139e5ccc507
+Latest README comparison: 58ce9cf026771af4e81c3a7021b7b255ca3502cd
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/c8c15483ff608638a69a59e4fa9f28067276ce92/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -55,3 +55,5 @@ Latest README comparison: 8d79b119586ab09381b315fd72ae3139e5ccc507
 [R3019](results/R3019-fourth-left-update-on-the-unchanged-b-sphere.md) 原 B 的 [5/8,2/3] 有理整段真峰从 >.54822608 降到 <.54684 ppb，正步混合皆严格下降且保全程厚度。
 
 [R3154](results/R3154-positive-area-of-straight-contact-rays.md) R3114 的共同支撑条件下，若严格降峰受阻，则从双接触到同号重根的饱和直线段必须覆盖正面积。
+
+[R3158](results/R3158-initial-jacobi-test-and-curvature-reversal.md) R3154 的正横测度族满足固定初度量的 Jacobi 端值条件，移动曲率由二次式给出，两曲率的加权差必须反号。
