@@ -39,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2975：Unbounded algebraic linear rank of the original wild first derivative on fixed old CM isogeny divisors
 
 对单个固定标记复乘点的无穷多个固定 Hecke 差除子，实际野权一导数的取值在所有充分大普通素数处均为代数数域上线性无关的无穷族。[完整证明](results/R2975-unbounded-algebraic-linear-rank-of-the-original-wild-first-derivative-on-fixed-old-cm-isogeny-divisors.md)。
+
+### R2976：Opposite angular values give the exact Fitting ideal at every real cyclotomic place including the ramified conductor
+
+短辅助域的真通常群在实圆分整数环上的第零 Fitting 理想由相反角原值的乘积生成，包括角阶素数和分歧导子上所有素位。[完整证明](results/R2976-opposite-angular-values-give-the-exact-fitting-ideal-at-every-real-cyclotomic-place-including-the-ramified-conductor.md)。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2976（Opposite angular values give the exact Fitting ideal at every real cyclotomic place including the ramified conductor）**。短辅助域的真通常群在实圆分整数环上的第零 Fitting 理想由相反角原值的乘积生成，包括角阶素数和分歧导子上所有素位。[完整证明](results/R2976-opposite-angular-values-give-the-exact-fitting-ideal-at-every-real-cyclotomic-place-including-the-ramified-conductor.md)。
+
 - **R2975（Unbounded algebraic linear rank of the original wild first derivative on fixed old CM isogeny divisors）**。对单个固定标记复乘点的无穷多个固定 Hecke 差除子，实际野权一导数的取值在所有充分大普通素数处均为代数数域上线性无关的无穷族。[完整证明](results/R2975-unbounded-algebraic-linear-rank-of-the-original-wild-first-derivative-on-fixed-old-cm-isogeny-divisors.md)。
 
 - **R2974（An absolute deficit in the tame ray class length at every inert and split prime, with the identical support at all wild depths）**。纯射线域保留完整 Minkowski 常数，得到对每个大研究素数的类数长度严格节省。分裂时超半数分量为空，惰性时也有 $\gg p^2/\log p$ 个空权；纯塔的空权在所有野深度一致。[完整证明](results/R2974-an-absolute-deficit-in-the-tame-ray-class-length-at-every-inert-and-split-prime-with-the-identical-support-at-all-wild-depths.md)。
