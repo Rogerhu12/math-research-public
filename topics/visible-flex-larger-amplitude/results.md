@@ -55,3 +55,5 @@
 - [R3153](results/R3153-accurate-neighborhood-at-three-quarters.md) R2698 同一初面加 3/4 和两根 2⁻²¹ 接弦，保留十三姿、全程厚度，中心半宽 2⁻⁴⁹ 内全部达标。
 
 - [R3128](results/R3128-common-tube-for-both-native-clocks.md) 197 与 393 钟四族任意时变凸混合保全程厚度，原面至细钟两型的混合按步长严格降峰。
+
+- [R3019](results/R3019-fourth-left-update-on-the-unchanged-b-sphere.md) 原 B 的 [5/8,2/3] 有理整段真峰从 >.54822608 降到 <.54684 ppb，正步混合皆严格下降且保全程厚度。
