@@ -6,39 +6,11 @@ import consistent_prefix_true_section_metrics as true_metrics
 from prescribed_exit_torus_facts import independent_prefix_and_collars,whole_angular,donor_bound,identity,measure_flow,material
 
 def derivatives(w,side,t,q):
-    # Direction of the entire actual temporal/angular/radial coefficient array,
-    # checked independently at material points on the represented shell.
-    z=w.z[side]
-    d=np.sin(.73+.791*np.arange(z.size)).reshape(z.shape)/np.sqrt(z.size)
-    angles=np.unique(np.mod([q,q+.017],2*np.pi))
-    l=w.edge+w.central*np.array([.018,.147,.458,.711,.983])
-    tile=field.Tile(w,side,angles,l,t,None)
-    j=tile.words(z)
-    direction=tile.mat(d)
-    f=np.cos(.4+.937*np.arange(j.size)).reshape(j.shape)/np.sqrt(j.size)
-    left=float(np.sum(f*direction));right=float(np.sum(tile.adj(f)*d))
-    errors=[]
-    for h in (2.e-5,1.e-5):
-        sec=(tile.words(z+h*d)-tile.words(z-h*d))/(2*h)
-        errors.append(np.max(abs(sec-direction),axis=(0,1,3)).tolist())
-    return dict(maximum_same_position_JVP_real_secant_gap=float(np.max(errors[-1])),
-                full_and_half_step_six_jet_errors=errors,maximum_true_JVP_magnitude=float(np.max(abs(direction))),
-                maximum_same_position_transpose_contraction_gap=abs(left-right),first_real_material_angle=float(q))
+    return original._check_tile_derivatives(field, w, side, t, q)
 
 
 def addressed(w,side,t,q,check=True):
-    shell=w.shell(side,t);r=whole_angular(shell.collar)
-    m=shell.model(q);n=w.radial_q
-    a=m.stats(n);b=m.stats(2*n)
-    h=m.horizontal.v;ix=np.argmin(h)
-    r.update(b,minimum_sampled_horizontal=float(h[ix]),sampled_horizontal_witness=float(q[ix]),
-             physical_sample_count=len(q),maximum_covariance_quadrature_disagreement=abs(
-             a["minimum_unscaled_covariance_around_returned_mean"]-b["minimum_unscaled_covariance_around_returned_mean"]))
-    if check:
-        try:r.update(derivatives(w,side,t,float(q[ix])))
-        except (ArithmeticError,ValueError,np.linalg.LinAlgError) as e:
-            r["derivative_error"]={"type":type(e).__name__,"message":str(e)}
-    return r
+    return original._measure_addressed_point(derivatives, whole_angular, w, side, t, q, check)
 
 
 def endpoint_moment_domain(w,phases,angular_count):
@@ -136,17 +108,7 @@ def addressed_gram(w,side,item):
 
 
 def measure(w,phases,nx,nq):
-    data=original.measure(w,phases,nx,nq)
-    addr={}
-    for side,name in enumerate(("outer","inner")):
-        row=data["physical_sections"]["worst_operator"][side][2]
-        try:
-            addr[name]=addressed_gram(w,side,row)
-            addr[name]["componentwise_section_maxima"]=data["physical_sections"]["maxima"][side][2]
-        except (ValueError,ArithmeticError,np.linalg.LinAlgError) as e:
-            addr[name]=dict(original_address=row,error=dict(type=type(e).__name__,message=str(e)))
-    data["central_nonplanar_gram_addresses"]=addr
-    return data
+    return original._measure_tail_gram(addressed_gram, original, w, phases, nx, nq)
 
 
 def certificate(w):

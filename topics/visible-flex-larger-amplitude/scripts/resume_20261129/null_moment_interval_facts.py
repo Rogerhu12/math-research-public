@@ -8,39 +8,11 @@ import consistent_prefix_true_section_metrics as true_metrics
 from prescribed_exit_torus_facts import independent_prefix_and_collars,whole_angular,donor_bound,identity,measure_flow,material
 
 def derivatives(w,side,t,q):
-    # Direction of the entire actual temporal/angular/radial coefficient array,
-    # checked independently at material points on the represented shell.
-    z=w.z[side]
-    d=np.sin(.73+.791*np.arange(z.size)).reshape(z.shape)/np.sqrt(z.size)
-    angles=np.unique(np.mod([q,q+.017],2*np.pi))
-    l=w.edge+w.central*np.array([.018,.147,.458,.711,.983])
-    tile=field.Tile(w,side,angles,l,t,None)
-    j=tile.words(z)
-    direction=tile.mat(d)
-    f=np.cos(.4+.937*np.arange(j.size)).reshape(j.shape)/np.sqrt(j.size)
-    left=float(np.sum(f*direction));right=float(np.sum(tile.adj(f)*d))
-    errors=[]
-    for h in (2.e-5,1.e-5):
-        sec=(tile.words(z+h*d)-tile.words(z-h*d))/(2*h)
-        errors.append(np.max(abs(sec-direction),axis=(0,1,3)).tolist())
-    return dict(maximum_same_position_JVP_real_secant_gap=float(np.max(errors[-1])),
-                full_and_half_step_six_jet_errors=errors,maximum_true_JVP_magnitude=float(np.max(abs(direction))),
-                maximum_same_position_transpose_contraction_gap=abs(left-right),first_real_material_angle=float(q))
+    return original._check_tile_derivatives(field, w, side, t, q)
 
 
 def addressed(w,side,t,q,check=True):
-    shell=w.shell(side,t);r=whole_angular(shell.collar)
-    m=shell.model(q);n=w.radial_q
-    a=m.stats(n);b=m.stats(2*n)
-    h=m.horizontal.v;ix=np.argmin(h)
-    r.update(b,minimum_sampled_horizontal=float(h[ix]),sampled_horizontal_witness=float(q[ix]),
-             physical_sample_count=len(q),maximum_covariance_quadrature_disagreement=abs(
-             a["minimum_unscaled_covariance_around_returned_mean"]-b["minimum_unscaled_covariance_around_returned_mean"]))
-    if check:
-        try:r.update(derivatives(w,side,t,float(q[ix])))
-        except (ArithmeticError,ValueError,np.linalg.LinAlgError) as e:
-            r["derivative_error"]={"type":type(e).__name__,"message":str(e)}
-    return r
+    return original._measure_addressed_point(derivatives, whole_angular, w, side, t, q, check)
 
 
 def endpoint_moment_domain(w,phases,angular_count):
@@ -151,21 +123,7 @@ def addressed_gram(w,side,item):
 
 
 def measure(w,phases,nx,nq):
-    data=original.measure(w,phases,nx,nq)
-    addr={}
-    for side,name in enumerate(("outer","inner")):
-        row=data["physical_sections"]["worst_operator"][side][2]
-        try:
-            addr[name]=addressed_gram(w,side,row)
-            addr[name]["componentwise_section_maxima"]=data["physical_sections"]["maxima"][side][2]
-        except (ValueError,ArithmeticError,np.linalg.LinAlgError) as e:
-            addr[name]=dict(original_address=row,error=dict(type=type(e).__name__,message=str(e)))
-    data["central_nonplanar_gram_addresses"]=addr
-    try:
-        data["straight_interval_three_site_bounds"]=three_sites(w,phases,nq)
-    except (ArithmeticError,ValueError,np.linalg.LinAlgError) as err:
-        data["straight_interval_three_site_bounds"]=dict(error=dict(type=type(err).__name__,message=str(err)))
-    return data
+    return original._measure_three_sites(addressed_gram, original, three_sites, w, phases, nx, nq)
 
 
 def certificate(w):
@@ -177,31 +135,4 @@ def certificate(w):
     return out
 
 def three_sites(w,phases,nq):
-    q=np.unique(np.r_[2*np.pi*(np.arange(nq)+.17)/nq,.003,.009,.013,
-                3.174972075534185,w.donor.center,w.donor.center+w.donor.shift,
-                [r["psi"] for r in w.sp["additional_actual_material_sites"]]])
-    out={}
-    for side,name in ((0,"outer"),(1,"inner")):
-        report=dict(requested_phases=len(phases),returned_phases=0,angles=len(q),
-                    evaluated_dwell_longitudes=0,zero_width=0,
-                    positive_but_three_distinct_labels_unrepresentable=0,worst={},errors=[])
-        out[name]=report
-        try:
-            base=w.shell(side,0.).model(q)
-        except (ArithmeticError,ValueError,np.linalg.LinAlgError) as e:
-            report["initial_error"]=dict(type=type(e).__name__,message=str(e))
-            continue
-        for t in phases:
-            try:
-                data=dwell_bounds(w,side,q,float(t),base)
-            except (ArithmeticError,ValueError,np.linalg.LinAlgError) as e:
-                report["errors"].append(dict(phase=float(t),type=type(e).__name__,message=str(e)))
-                continue
-            report["returned_phases"]+=1
-            for key in ("evaluated_dwell_longitudes","zero_width","positive_but_three_distinct_labels_unrepresentable"):
-                report[key]+=data[key]
-            for key,row in data["worst"].items():
-                old=report["worst"].get(key)
-                if old is None or row["value"]>old["value"]:
-                    report["worst"][key]=row
-    return out
+    return original._compare_dwell_sites(dwell_bounds, w, phases, nq)

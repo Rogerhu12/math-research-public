@@ -36,39 +36,11 @@ def whole_angular(collar):
     return dict(whole_material_horizontal_lower=lower,p_at_least_point72_for_this_entire_angle=lower is not None and lower>=.72,
                 applies_to_all_material_angles_and_all_phases=True)
 def derivatives(w,side,t,q):
-    # Direction of the entire actual temporal/angular/radial coefficient array,
-    # checked independently at material points on the represented shell.
-    z=w.z[side]
-    d=np.sin(.73+.791*np.arange(z.size)).reshape(z.shape)/np.sqrt(z.size)
-    angles=np.unique(np.mod([q,q+.017],2*np.pi))
-    l=w.edge+w.central*np.array([.018,.147,.458,.711,.983])
-    tile=field.Tile(w,side,angles,l,t,None)
-    j=tile.words(z)
-    direction=tile.mat(d)
-    f=np.cos(.4+.937*np.arange(j.size)).reshape(j.shape)/np.sqrt(j.size)
-    left=float(np.sum(f*direction));right=float(np.sum(tile.adj(f)*d))
-    errors=[]
-    for h in (2.e-5,1.e-5):
-        sec=(tile.words(z+h*d)-tile.words(z-h*d))/(2*h)
-        errors.append(np.max(abs(sec-direction),axis=(0,1,3)).tolist())
-    return dict(maximum_same_position_JVP_real_secant_gap=float(np.max(errors[-1])),
-                full_and_half_step_six_jet_errors=errors,maximum_true_JVP_magnitude=float(np.max(abs(direction))),
-                maximum_same_position_transpose_contraction_gap=abs(left-right),first_real_material_angle=float(q))
+    return _check_tile_derivatives(field, w, side, t, q)
 
 
 def addressed(w,side,t,q,check=True):
-    shell=w.shell(side,t);r=whole_angular(shell.collar)
-    m=shell.model(q);n=w.radial_q
-    a=m.stats(n);b=m.stats(2*n)
-    h=m.horizontal.v;ix=np.argmin(h)
-    r.update(b,minimum_sampled_horizontal=float(h[ix]),sampled_horizontal_witness=float(q[ix]),
-             physical_sample_count=len(q),maximum_covariance_quadrature_disagreement=abs(
-             a["minimum_unscaled_covariance_around_returned_mean"]-b["minimum_unscaled_covariance_around_returned_mean"]))
-    if check:
-        try:r.update(derivatives(w,side,t,float(q[ix])))
-        except (ArithmeticError,ValueError,np.linalg.LinAlgError) as e:
-            r["derivative_error"]={"type":type(e).__name__,"message":str(e)}
-    return r
+    return _measure_addressed_point(derivatives, whole_angular, w, side, t, q, check)
 
 
 def endpoint_moment_domain(w,phases,angular_count):
@@ -210,3 +182,226 @@ def whole_shoulder_domain(w,phases,nq):
        fixed_radius_scope="Reciprocal of the named fixed radius only; no whole-surface diameter upper bound or README reach is inferred.",
        width_scope="Complete developed transverse coordinate for each frozen input angular endpoint tuple. Outward operations enclose its real polynomial, conditioned on those evaluated endpoint and angular derivative tuples. Native CK integration and angular and phase interpolation are not enclosed by this check.",
        true_global_native_CK_exists_verified=False,whole_surface_metric_through_arbitrary_refinement_verified=False)
+
+
+# Dwell models share these measurements. The caller supplies its own physical
+# field, angle fit and comparison functions at the time of evaluation.
+def _check_tile_derivatives(field, w,side,t,q):
+    # Direction of the entire actual temporal/angular/radial coefficient array,
+    # checked independently at material points on the represented shell.
+    z=w.z[side]
+    d=np.sin(.73+.791*np.arange(z.size)).reshape(z.shape)/np.sqrt(z.size)
+    angles=np.unique(np.mod([q,q+.017],2*np.pi))
+    l=w.edge+w.central*np.array([.018,.147,.458,.711,.983])
+    tile=field.Tile(w,side,angles,l,t,None)
+    j=tile.words(z)
+    direction=tile.mat(d)
+    f=np.cos(.4+.937*np.arange(j.size)).reshape(j.shape)/np.sqrt(j.size)
+    left=float(np.sum(f*direction));right=float(np.sum(tile.adj(f)*d))
+    errors=[]
+    for h in (2.e-5,1.e-5):
+        sec=(tile.words(z+h*d)-tile.words(z-h*d))/(2*h)
+        errors.append(np.max(abs(sec-direction),axis=(0,1,3)).tolist())
+    return dict(maximum_same_position_JVP_real_secant_gap=float(np.max(errors[-1])),
+                full_and_half_step_six_jet_errors=errors,maximum_true_JVP_magnitude=float(np.max(abs(direction))),
+                maximum_same_position_transpose_contraction_gap=abs(left-right),first_real_material_angle=float(q))
+
+
+def _measure_addressed_point(derivatives, whole_angular, w,side,t,q,check=True):
+    shell=w.shell(side,t);r=whole_angular(shell.collar)
+    m=shell.model(q);n=w.radial_q
+    a=m.stats(n);b=m.stats(2*n)
+    h=m.horizontal.v;ix=np.argmin(h)
+    r.update(b,minimum_sampled_horizontal=float(h[ix]),sampled_horizontal_witness=float(q[ix]),
+             physical_sample_count=len(q),maximum_covariance_quadrature_disagreement=abs(
+             a["minimum_unscaled_covariance_around_returned_mean"]-b["minimum_unscaled_covariance_around_returned_mean"]))
+    if check:
+        try:r.update(derivatives(w,side,t,float(q[ix])))
+        except (ArithmeticError,ValueError,np.linalg.LinAlgError) as e:
+            r["derivative_error"]={"type":type(e).__name__,"message":str(e)}
+    return r
+
+
+def _fit_angular_columns(Fl,Fq,target,columns):
+    """Free physical slopes at this one material site, holding position and tangent fixed."""
+    B=np.asarray(columns,dtype=float).T
+    a=Fl@B
+    c=float(target[0,1]-Fl@Fq)
+    _,sv,vh=np.linalg.svd(a[None,:],full_matrices=True)
+    nonzero=bool(sv[0]>64*np.finfo(float).eps*max(1.,np.linalg.norm(B)))
+    if not nonzero and abs(c)>64*np.finfo(float).eps*max(1.,abs(target[0,1])):
+        return dict(mixed_constraint_resolved=False,singular_values_of_mixed_row=sv.tolist())
+    initial=(a*c/(a@a)) if nonzero else np.zeros(B.shape[1])
+    ker=vh[1:].T if nonzero else vh.T
+    H=B@ker
+    z,_,rank,singular=np.linalg.lstsq(H,-(Fq+B@initial),rcond=None)
+    slopes=initial+ker@z
+    qq=Fq+B@slopes
+    minimum=float(qq@qq)
+    return dict(mixed_constraint_resolved=True,mixed_residual=float(Fl@qq-target[0,1]),
+                minimum_angular_squared_norm=minimum,target_initial_angular_squared_norm=float(target[1,1]),
+                target_minus_minimum=float(target[1,1]-minimum),required_free_slope_at_minimum=slopes.tolist(),
+                remaining_position_rank=int(rank),remaining_position_singular_values=singular.tolist(),
+                local_angular_squared_norm_unbounded_above=bool(rank))
+
+
+def _measure_three_sites(addressed_gram, original, three_sites, w,phases,nx,nq):
+    data=original.measure(w,phases,nx,nq)
+    addr={}
+    for side,name in enumerate(("outer","inner")):
+        row=data["physical_sections"]["worst_operator"][side][2]
+        try:
+            addr[name]=addressed_gram(w,side,row)
+            addr[name]["componentwise_section_maxima"]=data["physical_sections"]["maxima"][side][2]
+        except (ValueError,ArithmeticError,np.linalg.LinAlgError) as e:
+            addr[name]=dict(original_address=row,error=dict(type=type(e).__name__,message=str(e)))
+    data["central_nonplanar_gram_addresses"]=addr
+    try:
+        data["straight_interval_three_site_bounds"]=three_sites(w,phases,nq)
+    except (ArithmeticError,ValueError,np.linalg.LinAlgError) as err:
+        data["straight_interval_three_site_bounds"]=dict(error=dict(type=type(err).__name__,message=str(err)))
+    return data
+
+
+def _compare_dwell_sites(dwell_bounds, w,phases,nq):
+    q=np.unique(np.r_[2*np.pi*(np.arange(nq)+.17)/nq,.003,.009,.013,
+                3.174972075534185,w.donor.center,w.donor.center+w.donor.shift,
+                [r["psi"] for r in w.sp["additional_actual_material_sites"]]])
+    out={}
+    for side,name in ((0,"outer"),(1,"inner")):
+        report=dict(requested_phases=len(phases),returned_phases=0,angles=len(q),
+                    evaluated_dwell_longitudes=0,zero_width=0,
+                    positive_but_three_distinct_labels_unrepresentable=0,worst={},errors=[])
+        out[name]=report
+        try:
+            base=w.shell(side,0.).model(q)
+        except (ArithmeticError,ValueError,np.linalg.LinAlgError) as e:
+            report["initial_error"]=dict(type=type(e).__name__,message=str(e))
+            continue
+        for t in phases:
+            try:
+                data=dwell_bounds(w,side,q,float(t),base)
+            except (ArithmeticError,ValueError,np.linalg.LinAlgError) as e:
+                report["errors"].append(dict(phase=float(t),type=type(e).__name__,message=str(e)))
+                continue
+            report["returned_phases"]+=1
+            for key in ("evaluated_dwell_longitudes","zero_width","positive_but_three_distinct_labels_unrepresentable"):
+                report[key]+=data[key]
+            for key,row in data["worst"].items():
+                old=report["worst"].get(key)
+                if old is None or row["value"]>old["value"]:
+                    report["worst"][key]=row
+    return out
+
+
+def _project_annulus_gram(Jet, field, local_angular_fit, w,side,item):
+    chart=side*2+1
+    x=np.asarray([item["material_x"]-chart])
+    q=np.asarray([item["psi"]])
+    alpha=item["phase"]
+    same=w.chart(chart,x,q,alpha).reshape(6,3)
+    base=w.chart(chart,x,q,0.).reshape(6,3)
+    F=same[1:3]
+    B=base[1:3]
+    gram=F@F.T
+    gram0=B@B.T
+    lower=np.linalg.cholesky(gram0)
+    fac=np.linalg.solve(lower,gram-gram0)
+    relative=np.linalg.solve(lower,fac.T).T
+    roots=np.linalg.eigvalsh(relative)
+    N=np.cross(F[0],F[1])
+    area=np.linalg.norm(N)
+    if not area>0:
+        raise ArithmeticError("singular physical field at reported central Gram maximum")
+    N=N/area
+    second=same[3:]@N
+    signed_clock=field.control.clock(x if side==0 else 1-x)[1][0]*(1 if side==0 else -1)
+    material_F=np.stack((F[0]/signed_clock,F[1]))
+    material_B=np.stack((B[0]/signed_clock,B[1]))
+    g_material=material_F@material_F.T
+    g0_material=material_B@material_B.T
+    physical_difference=g_material-g0_material
+    ll=float(item["upper_to_lower_arclength"])
+    shell=w.shell(side,alpha)
+    model=shell.model(q)
+    local=ll-w.edge
+    n=next((j for j,(s,_,m,_,_) in enumerate(model.segments) if local<float((s+m).v[0])),10)
+    start,_,mass,arc,_=model.segments[n]
+    diagnostics={"endpoint_dwell_ratios":[float(a.v[0]) for a in model.end_ratios],
+                 "R950_actual_four_moment_fibre":model.fibre_at(0),
+                 "R950_two_true_dwell_slope_directions":model.arclength_site_response(0,local)}
+    response=diagnostics["R950_two_true_dwell_slope_directions"]["R971_common_rotation_and_two_physical_lengths"]
+    columns=response["actual_physical_response_columns"]
+    diagnostics["two_length_slope_local_angular_fit"]=local_angular_fit(*material_F,g0_material,columns[:2])
+    diagnostics["two_lengths_and_roll_local_angular_fit"]=local_angular_fit(*material_F,g0_material,columns)
+    if n%2:
+        v,inverse_error=arc.inverse_lift_clock(Jet(np.array([local]))-start,np.array([0]))
+        at=np.array([0])
+        diagnostics.update(
+            normalized_new_turn_parameter=float(v.v[0]),actual_added_word_scale=float(arc.gamma.v[0]),
+            old_word_scale=float(arc.beta.v[0]),squared_slope_room=float(arc.squared_room.v[0]),
+            signed_cross_integral=float(arc.cross_integral.v[0]),added_squared_integral=float(arc.added_square.v[0]),
+            four_scale_denominator_terms=[float(a[0]) for a in arc.response_terms],
+            signed_total_out_of_plane_height=float((2*arc.c*arc.J(v,at)).v[0]),
+            material_inverse_residual=inverse_error)
+    else:
+        at=np.array([0]);s=arc.scale.v[0]
+        diagnostics["R974_curved_interval"]=dict(actual_integral_B=float(arc.B.v[0]),
+            direction_retention=float(arc.k.v[0]),true_length=float(mass.v[0]),
+            normalized_inverse=(float(arc.normalized_inverse(np.array([(local-start.v[0])/s]),at)[0]) if s>0 else None),
+            transverse_curvature_bound=float(arc.analytic_curvature_bound.v[0]))
+    return dict(**item,symmetric_response_at_this_material_site=diagnostics,original_physical_interval=n,segment_kind="turn" if n%2 else "curved_dwell",
+           turn_or_dwell_index=n//2,material_distance_from_segment_start=local-float(start.v[0]),
+           segment_length=float(mass.v[0]),initial_gram_xx_xq_qq=[float(gram0[0,0]),float(gram0[0,1]),float(gram0[1,1])],
+           signed_gram_change_xx_xq_qq=[float(gram[0,0]-gram0[0,0]),float(gram[0,1]-gram0[0,1]),float(gram[1,1]-gram0[1,1])],
+           signed_physical_gram_change_ll_lq_qq=[float(physical_difference[0,0]),float(physical_difference[0,1]),float(physical_difference[1,1])],
+           signed_own_initial_orthonormal_change=[float(relative[0,0]),float(relative[0,1]),float(relative[1,1])],
+           signed_relative_eigenvalues=roots.tolist(),signed_coordinate_second_form=second.tolist(),
+           coordinate_scope="xx,xq,qq above are evaluated in true chart x,psi; upper_to_lower_arclength is the actual lip material label")
+
+
+def _straight_dwell_reference(SimpleNamespace, dwell_bounds, w,phases,q):
+    actual=w
+    def shell(side,t):
+        parent=actual.shell(side,t)
+        return SimpleNamespace(model=lambda angle:parent.model(angle).straight)
+    w=SimpleNamespace(shell=shell,edge=actual.edge)
+    out={}
+    for side,name in ((0,"outer"),(1,"inner")):
+        report=dict(requested_phases=len(phases),returned_phases=0,angles=len(q),
+                    evaluated_dwell_longitudes=0,zero_width=0,
+                    positive_but_three_distinct_labels_unrepresentable=0,worst={},errors=[])
+        out[name]=report
+        try:
+            base=w.shell(side,0.).model(q)
+        except (ArithmeticError,ValueError,np.linalg.LinAlgError) as e:
+            report["initial_error"]=dict(type=type(e).__name__,message=str(e))
+            continue
+        for t in phases:
+            try:
+                data=dwell_bounds(w,side,q,float(t),base)
+            except (ArithmeticError,ValueError,np.linalg.LinAlgError) as e:
+                report["errors"].append(dict(phase=float(t),type=type(e).__name__,message=str(e)))
+                continue
+            report["returned_phases"]+=1
+            for key in ("evaluated_dwell_longitudes","zero_width","positive_but_three_distinct_labels_unrepresentable"):
+                report[key]+=data[key]
+            for key,row in data["worst"].items():
+                old=report["worst"].get(key)
+                if old is None or row["value"]>old["value"]:
+                    report["worst"][key]=row
+    return out
+
+
+def _measure_tail_gram(addressed_gram, original, w,phases,nx,nq):
+    data=original.measure(w,phases,nx,nq)
+    addr={}
+    for side,name in enumerate(("outer","inner")):
+        row=data["physical_sections"]["worst_operator"][side][2]
+        try:
+            addr[name]=addressed_gram(w,side,row)
+            addr[name]["componentwise_section_maxima"]=data["physical_sections"]["maxima"][side][2]
+        except (ValueError,ArithmeticError,np.linalg.LinAlgError) as e:
+            addr[name]=dict(original_address=row,error=dict(type=type(e).__name__,message=str(e)))
+    data["central_nonplanar_gram_addresses"]=addr
+    return data
