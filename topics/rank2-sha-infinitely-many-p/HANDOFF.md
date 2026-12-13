@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3128：A palindromic integer polynomial of logarithmic coefficient height reads the original half Katz degree at the study prime
-
-系数 $\ll p^{11}$ 的整数回文群环多项式，在 $v=g+g^{-1}-2$ 的模 $p$ 初次恰为半 Katz 次数（截于 $p$），一个平方加权整数即可判别 $\lambda=2$。[完整证明](results/R3128-a-palindromic-integer-polynomial-of-logarithmic-coefficient-height-reads-the-original-half-katz-degree-at-the-study-prime.md)。
-
 ### R3129：A first Fourier term proof of simple central zeros for the eleven auxiliary cubic twists
 
 CM 域为 $\mathbf Q(\sqrt{-3})$、符号负且 $9\mid N$ 时，若 $4\mid N\le24300$ 或 $N$ 奇且 $N\le6075$，首个傅里叶项严格压住一导尾和。R3117、3121 的十一条负号辅助曲线由此有单零，全部辅助输入免用低余秩逆定理。[完整证明](results/R3129-a-first-fourier-term-proof-of-simple-central-zeros-for-the-eleven-auxiliary-cubic-twists.md)。
@@ -51,3 +47,7 @@ CM 域为 $\mathbf Q(\sqrt{-3})$、符号负且 $9\mid N$ 时，若 $4\mid N\le2
 ### R3132：The first positive tame critical value reads the inverse CM point digit and bounds the full original anticyclotomic order
 
 正驯首权平方值与逆权真点对数平方模 $p^3$ 相同。原 Katz 反圆分中心阶不超过 $(3/4+o(1))\varphi(p-1)$。[完整证明](results/R3132-the-first-positive-tame-critical-value-reads-the-inverse-cm-point-digit-and-bounds-the-full-original-anticyclotomic-order.md)。
+
+### R3133：A single absolute discriminant in degree twice a prime detects the usual Selmer excess
+
+只数次数 $2p$、绝对判别式 $10^{4(p-1)/3}3^{p+17(p-1)/6}p^p$、正规闭包可解且含 $\mu_p$ 的数域。通常定位非零则恰有 $p|\Sha[p]|+c(p)$ 个，否则仅有 $c(p)\le4$ 个。无穷多处有下界 $p$，尚缺上界 $p^3$ 以下。[完整证明](results/R3133-a-single-absolute-discriminant-in-degree-twice-a-prime-detects-the-usual-selmer-excess.md)。
