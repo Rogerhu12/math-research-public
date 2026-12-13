@@ -424,3 +424,5 @@
 - 2026-12-13 12:32:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 [椭圆口全临界相带](results/R940-the-elliptical-terminal-solve-with-static-polar-loads-on-the-whole-critical-phase-strip.md) 原圆角静载与任意固定各向异性椭圆极口相容，回传差的高阶项任小。续整球。
 
 - 2026-12-13 12:35:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 [大背景整球四行核检验](results/R940-a-four-row-kernel-test-for-a-large-closed-background.md) 任大负带和正盖，一均值避共振及有限核条件下得四个真解析函数；斜口漏项须按面积元投影。续构造达标底球与检核。
+
+- 2026-12-13 12:37:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 已将整带和负壁的前期问题移入 notes。GitHub 读写短期限流已恢复，五条整带结论已补推；续异类腰和全角细网。
