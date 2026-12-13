@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[变号整环上下两横带全物管](results/R940-a-closed-thick-U-carries-both-complete-isometric-transverse-crossings-into-the-turn.md)。D初<8.398，管>.850，材>2.571，像>1.402。两带各长 4.6573 真进弯，端相对转动>.024。更小非零角可兼保全域面积形式、体积总均曲。余四盘需同 g。 续加宽和延展扭转、盘面过渡。
+
 [两张参考偏面保真带闭管](results/R940-preserving-exact-surface-patches-in-a-closed-tube-by-adding-two-reference-offsets.md)。新 R 两心互离 2R，且各距旧同号 R 心≤η，旧管>R+η，补整面管可达 $R+η−√(4Rη+2η²)$ 以下。任意光滑供区保开领。 续接 U 小角。
 
 [移动 U 上下两条真同 g 跨墙带](results/R940-two-complete-isometric-transverse-crossings-of-the-moving-U-with-both-rolling-ball-signs.md)。全环与双横带同 g 并严过两号，内外角差 .95，各长 8.0373。D初<9.980，材>3.059，像>.805。余四盘已闭嵌，管和 g 待接。 纵向两端主要用平座。续保真管闭补，扩横带数及站域。
