@@ -14,13 +14,18 @@ def primes():
         p -= 2
 
 
-def recover(net, den):
+def recover(net, den, *, embedded=True):
     # Both cardinal directions contribute a factor 120 in each coordinate.
     den = int(den)
     Q = 3*(14400*den)**3*lcm(*range(1,16))**2
     widths = [F(int(net[:,:,i].max())-int(net[:,:,i].min()),den) for i in range(3)]
     # The enclosed bounded domain lies in the convex hull of its boundary.
     limit = Q*prod(widths)
+    if not embedded:
+        # Translate each component to its control minimum. The two derivative bounds
+        # are nx*width and ny*width, including every cardinal cell on the unit torus.
+        # The six alternating terms in the signed volume integral each carry 1/3.
+        limit *= 2*net.shape[0]*net.shape[1]
     x = 0
     modulus = 1
     archive = []

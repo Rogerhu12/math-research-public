@@ -39,7 +39,7 @@ def sample_polynomial(base,other,d):
     for x in xs:
         u,v=x.numerator,x.denominator
         net=(v-u)*base+u*other
-        value,width,ledger=recover(net,v*d)
+        value,width,ledger=recover(net,v*d,embedded=False)
         volumes.append(value);widths.append(width);mods.append(ledger)
     coefficients=[F(0)]*4
     for j,x in enumerate(xs):

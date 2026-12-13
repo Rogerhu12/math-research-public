@@ -1,7 +1,7 @@
 """Close a convex material-time triangle and separately price three genuine intermediate initial shapes."""
 from fractions import Fraction as F
 from pathlib import Path
-from math import isqrt, lcm, prod
+from math import isqrt
 import hashlib
 import json
 import os
@@ -12,8 +12,7 @@ import saved_first_chord_spectrum as parent
 from localized_focal_scale_repairs import law
 import physical_bottleneck as geometric
 from exact_product_metric_window import complete_window
-from recovered_geometric_volume import primes
-import exact_quintic_volume as quadrature
+from recovered_geometric_volume import recover
 
 OUT='all_convex_first_material_chords_and_three_intermediate_physical_initial_shapes.json'
 
@@ -45,33 +44,6 @@ def triangle(Y,ref,w,c,d,rd,eps):
     try:return complete_window(Y,ref,w,c,eps,net_den=d,reference_den=rd)
     finally:header.write_text(s);raw.write_text(q)
 
-def unrestricted_volume(net,den):
-    """Exact signed volume with a bound that also covers nonembedded parameterizations."""
-    den=int(den)
-    q=3*(14400*den)**3*lcm(*range(1,16))**2
-    widths=[F(int(net[:,:,i].max())-int(net[:,:,i].min()),den) for i in range(3)]
-    # Translate each component by its control minimum. On the unit torus its two
-    # derivatives have magnitude at most nx*width and ny*width by cardinal differencing.
-    # The six determinant terms divided by three give the stated absolute integral bound.
-    bound=2*q*net.shape[0]*net.shape[1]*prod(widths)
-    value=0;modulus=1;ledger=[];old=quadrature.PRIME
-    try:
-        for prime in primes():
-            if q%prime==0:continue
-            quadrature.PRIME=prime
-            residue=quadrature.volume(net,den);target=q*residue%prime
-            ledger.append([prime,residue])
-            if modulus>2*bound:
-                if value>modulus//2:value-=modulus
-                if abs(value)>bound or value%prime!=target:
-                    raise ArithmeticError('independent prime or signed parametrized-volume bound failed')
-                return F(value,q),ledger
-            value+=modulus*((target-value)*pow(modulus,-1,prime)%prime)
-            modulus*=prime
-    finally:
-        quadrature.PRIME=old
-    raise ArithmeticError('not enough distinct invertible primes')
-
 def volume_polynomial(first,second,common,den):
     """Integrate and differentiate the cubic volume on the complete triangle."""
     basis=[(i,j) for i in range(4) for j in range(4-i)]
@@ -79,7 +51,7 @@ def volume_polynomial(first,second,common,den):
     for i,j in basis:
         x,y=F(i,3),F(j,3)
         net=(3-i-j)*first+i*second+j*common
-        volume,residues=unrestricted_volume(net,3*den)
+        volume,_,residues=recover(net,3*den,embedded=False)
         matrix.append([x**a*y**b for a,b in basis]+[volume])
         ledger.append(dict(x=str(x),y=str(y),volume=str(volume),residues=residues))
     for k in range(len(basis)):
@@ -158,7 +130,7 @@ def main():
         # The common parent cap suffices by convexity and is exactly representable as the same two integer arguments.
         law.DEN=den;cover.DEN=den;cert.DEN=den
         ep=law.endpoints(M,raw,cap)
-        volume,residues=unrestricted_volume(M[0],den)
+        volume,_,residues=recover(M[0],den,embedded=False)
         row=dict(lambda_value=str(x),world=hashlib.sha256(M.tobytes()).hexdigest(),endpoint=ep,initial_volume=str(volume),volume_residues=residues)
         out['intermediates'].append(row);save()
         if not ep['valid']:continue
