@@ -239,3 +239,5 @@
 - R940 已证明 [七投影中标架](results/R940-a-tilted-midpoint-excludes-all-thick-closed-fillings-of-the-revised-bends-at-one-thousand-ppm.md) 改角 .47 版在 0、17/24 仍排任闭补 .001。斜五弯中点对臂 5π/16，10793 叶无余；更换引带为 .60。
 
 - R940 已证明 [高U再插固定整横环](results/R940-a-rigid-transverse-annulus-and-a-plane-of-independent-end-translations-on-the-tall-U.md) 左右帽相对中央环精确平移，右端(1.6125t,0,−1.6125t)，另开二维平移小窗。D₀<5.20、管>.53、双幅≥1.6125和>.11，余四镜盘只补一块。
+
+- 已证明 [D 高U球两整真帽接成整环](results/R940-two-isometric-corridors-join-both-complete-caps-of-a-tall-closed-moving-U-through-one-negative-and-one-flat-side.md) D₀<5.20、全管>.53、双幅>1.61/.10，逐材面积、极距、体积、总均曲同守，整帽与负、平双廊精确；余两盘互镜。 [高U整圈正宽环全弦](results/R940-all-two-time-chord-tests-pass-on-an-open-annulus-around-the-entire-tall-U-profile-including-both-poles.md) 含双极的正宽环对任源相真闭最短距支配任他相端弦，过高肩者余>.10。
