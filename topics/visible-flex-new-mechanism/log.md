@@ -362,3 +362,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-13 04:12:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [D 两槽交切真闭厚环面](results/R940-a-smooth-closed-rolling-torus-keeps-the-inner-shoulders-both-waists-and-four-complete-through-arms-exactly-isometric.md) 初径<9.996、整管≥1.0005，材>3.003、去标>1.046，四贯臂、整腰柱、全内墙和双肩平领同一精确g。八盘已封，余八盘g。
 
 - 2026-12-13 04:15:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 [实弦全管二阶价](results/R940-a-quadratic-reach-budget-for-straight-interpolation-of-material-positions.md) 位置差≤.0047、导数差≤.010、联络差≤.024时六层72 ppm两端可直连97 ppm、管.2987225。须核新内点。
+
+- 2026-12-13 04:22:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [D 同一真闭环面精确共g面积>84.10](results/R940-the-through-arms-and-fixed-shoulders-of-the-closed-rolling-torus-carry-more-than-84-square-units-of-one-exact-metric.md) 宽肩口3.170/2.416、另一活动弯腰宽1.88，42303488全时全站胞，全管双标保留，余八盘。
