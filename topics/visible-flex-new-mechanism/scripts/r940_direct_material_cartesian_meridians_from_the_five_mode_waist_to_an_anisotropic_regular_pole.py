@@ -460,36 +460,12 @@ def certify(B,k,left,right,stats,id):
         m=(l+r)/2
         return test(l,m,lev+1) or test(m,r,lev+1)
     return test(left,right,0)
-
-def displace(D,j,left):
-    # Reconstruct the exact dyadic solution, multiplied by 10^-9 in the pivot units.
-    nt=cfg["quadrant"];N=cfg["resolution"]
-    v=Poly([A(N*(2*j+1))/(2*nt),A(N)/(2*nt)])
-    l=max(i for i,u in enumerate(az) if u<=left)
-    W=basis3(v,[A(az[0]+152*(i-3)) for i in range(len(az)+6)],l)
-    s=[A(str(i)) for i in rad]
-    t=[s[0]+(s[1]-s[0])*j for j in (-3,-2,-1)]+s+[s[-1]+(s[-1]-s[-2])*j for j in (1,2,3)]
-    u=[A(2*i+1)/12 for i in range(6)]
-    H=Matrix([[comb(5,i)*z**i*(1-z)**(5-i) for i in range(6)] for z in u]).inv()
-    for k in range(k0,k1):
-        a=cfg["mesh"][k];b=cfg["mesh"][k+1]
-        h=max(i for i,u0 in enumerate(rad) if u0<=cfg["fine"][k])
-        assert rad[h+1]>=cfg["fine"][k+1] and az[l+1]>left
-        Z=[basis3(a+(b-a)*w,t,h) for w in u]
-        R=H*Matrix([[q.get(i,zero) for i in range(h,h+4)] for q in Z])
-        for g in range(5):
-            for c in range(3):
-                x=Matrix([[exact(candidate[i-3,r-3,g,c])/1000000000 if 3<=i<len(rad)-1 and 3<=r<len(az)-1 else zero for r in range(l,l+4)] for i in range(h,h+4)])
-                T=R*x*Matrix([[W[r][i] for i in range(4)] for r in range(l,l+4)])
-                for i,row in enumerate(T.tolist()):
-                    for z,d in enumerate(row):D[g][18*k+6*c+i][z]+=d
-
 def scan(worker):
     N=cfg["resolution"];nt=cfg["quadrant"]
     stats=Counter();failed=[]
-    # Five disks on the first half-quadrant.
+    # Three unreflected disks over the full quadrant.
     assert not nt%2 and all(N%m==0 for m in [nt]+[w[0] for w in layers])
-    angles=sorted(set(i*N//m for m in [nt]+[w[0] for w in layers] for i in range(m+1) if 2*i<=m))
+    angles=sorted(set(i*N//m for m in [nt]+[w[0] for w in layers] for i in range(m+1)))
     for l in range(worker,len(angles)-1,4):
         a,b=angles[l:l+2]
         j=a*nt//N
@@ -498,15 +474,12 @@ def scan(worker):
             assert (a*m//N)==((b-1)*m//N)
         t0=2*A(a)*nt/N-(2*j+1)
         t1=2*A(b)*nt/N-(2*j+1)
-        D=[full_panel(p,j,a) for p in [2,0,1]]+[reflected(full_panel(p,nt-1-j,N-b)) for p in [0,1]]
-        if az[0]<=a<az[-1]:
-            assert b<=az[-1]
-            displace(D,j,a)
-        for i,B in enumerate(D):
+        for i in range(3):
+            B=full_panel(i,j,a)
             for k in range(len(cfg["mesh"])-1):
-                why=certify(B,k,t0,t1,stats,[2,0,1,0,1][i])
+                why=certify(B,k,t0,t1,stats,i)
                 if why:
-                    failed.append([a,b,k,i]+why)
+                    failed.append([a,b,k]+why)
                     stats["bad"+str(why[1])]+=1
                     if len(failed)<5:log("MISSED",worker=worker,j=j,location=failed[-1])
                 stats["panels"]+=1
@@ -523,20 +496,15 @@ def watched(worker):
         raise
 def analyze(parameters,targets,out):
     global jobs_out,enclose,bounds
-    global cfg,coeff,models,waist_k,begin,layers,k0,k1,rad,az,candidate
-    rad=parameters["rad"];az=parameters["az"]
-    assert all(b-a==152 for a,b in zip(az,az[1:]))
-    assert hashlib.sha256(Path("annulus/island.npy").read_bytes()).hexdigest()==parameters["island"]
-    candidate=np.load("annulus/island.npy",allow_pickle=False)
+    global cfg,coeff,models,waist_k,begin,layers
     cfg=parameters
     p=Path(cfg["sources"][0]["input"])
     assert hashlib.sha256(p.read_bytes()).hexdigest()==cfg["sources"][0]["sha"]
     raw=np.load(p,allow_pickle=False)
     V,waist_k,K,n=bycontrol(cfg,raw)
     L=cfg["L"]=A(str(cfg["length"]));C=cfg["C"]=A(str(cfg["perimeter_scale"]))
-    cfg["fine"]=sorted(set(cfg["knots"]+rad+sum([s["add"] for s in cfg["corrections"]],[])))
+    cfg["fine"]=sorted(set(cfg["knots"]+sum([s["add"] for s in cfg["corrections"]],[])))
     cfg["mesh"]=[A(str(z)) for z in cfg["fine"]]
-    k0=cfg["fine"].index(rad[0]);k1=cfg["fine"].index(rad[-1])
     cfg["k0"]=one
     scale=exact(raw["x"][0]).exp()
     cfg["R1"]=A(str(cfg["R"]))/scale
