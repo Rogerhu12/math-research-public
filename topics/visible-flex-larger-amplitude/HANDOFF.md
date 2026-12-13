@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: bcbc36f8e5e89dd29f39a4f1b76193ad775e72d9
+Latest README comparison: b26f663808bdfae523b993b90307f030a464870d
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/4608c4be6b84ba75dda2d398227b287fb888e1ef/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -55,3 +55,5 @@ Latest README comparison: bcbc36f8e5e89dd29f39a4f1b76193ad775e72d9
 [R3102](results/R3102-whole-motion-on-the-four-clock-metric.md) R3002 初面与 1/3、31/48 两姿接回整程，reach >.3307，误差 <196.4 ppb。
 
 [R3111](results/R3111-fifteen-retained-intervals-of-the-rational-b-motion.md) B 有 15 个原闭段真峰 <1.519 ppb，整程降峰只余 11 段须重估或替换。
+
+[R3106](results/R3106-normal-freedom-in-the-material-labels.md) R3086 的三维标记场可去掉大法分量，只需紧控切向位移、应变与面内转动。
