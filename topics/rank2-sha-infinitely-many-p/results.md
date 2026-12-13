@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3223（A strict three-quarter exponent for the simultaneous archimedean coefficients of an integral unit-augmentation presentation）**。以实际本原商的联合高度控制 Fourier 逆变换后的同时取整，原整表示的所有嵌入系数同时为 $O(p^{3b/4}(1+b\log p))$。[完整证明](results/R3223-a-strict-three-quarter-exponent-for-the-simultaneous-archimedean-coefficients-of-an-integral-unit-augmentation-presentation.md)。
+
 - **R3222（Every original Selmer line becomes a primitive global point on all deep wild layers and adds at most one dimension to the entire capitulation kernel）**。一个固定驯 $C_p^2$ 扩张的不同方向可将指定的一组原 Selmer 基向量在所有深层实现为真原始点。每条循环轴上全 Weil–Châtelet 群新增主化核至多一维，标记真点为最高一步范数。[完整证明](results/R3222-every-original-selmer-line-becomes-a-primitive-global-point-on-all-deep-wild-layers-and-adds-at-most-one-dimension-to-the-entire-capitulation-kernel.md)。
 
 - **R3221（One irreducible family of rational binomials reads the native contacts simultaneously at all ordinary primes）**。一族固定有理二项式 $X^{3k}-Z_k$ 不可约，分裂域仿射群指数至多二，根高至多 $\tfrac12\log k+O(1)$。所有 $p-1\mid k$ 的大普通素数同时有唯一主单位根，距一赋值精确为原权值赋值减 $v_p(k)$。任意有限多个 $d_p<4$ 的素数在同一权有局部幂失败。[完整证明](results/R3221-one-irreducible-family-of-rational-binomials-reads-the-native-contacts-simultaneously-at-all-ordinary-primes.md)。
