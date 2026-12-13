@@ -39,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3022：A saturated lattice of all full-level isogeny maps and detection of every affine weight on the actual CM frames
 
 全级循环商到 $E_{225}$ 的几何同态在 $a_p^2\ne1\bmod p$ 时张成饱和自由格。在同一 CM 中心的全部框架间，任一本原仿射权的两次点读数之差可取满阶。近标记有精确第七槽。[完整证明](results/R3022-a-saturated-lattice-of-all-full-level-isogeny-maps-and-detection-of-every-affine-weight-on-the-actual-cm-frames.md)。
+
+### R3023：The fixed weight-two system at every squarefree conductor and the exact new-prime residue of an entire old angular moment
+
+固定斜率的真混合相关在任意平方自由导子上共享权二谱。添新素后旧值保留为精确新素留数，适用于完整有理一矩。[完整证明](results/R3023-the-fixed-weight-two-system-at-every-squarefree-conductor-and-the-exact-new-prime-residue-of-an-entire-old-angular-moment.md)。
