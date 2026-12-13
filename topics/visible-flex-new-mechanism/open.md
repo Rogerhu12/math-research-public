@@ -37,6 +37,8 @@
 
 ## C exact jet extension
 
+[厚转面整球的全阶形式分支](results/R940-one-formal-branch-to-all-orders-breaks-ambient-rotation-on-the-thick-sphere-with-the-isolated-second-mode.md)。锥长各阶解唯一阻碍，二模破环境旋转，角向度量到任意阶不变，含真两极。未证定幅收敛。 续估计阶增长，实际大幅与非恒像形变仍需补。
+
 [厚转面的唯一偶模共振](results/R940-a-thick-sphere-with-one-transverse-waist-resonance-and-a-uniform-gap-for-every-higher-even-mode.md)。x=∫dz/R²，f=1/R，D=切向模/R，f″=Bf、D″=m²BD。D₀<2.80、管≥.35，三镜 m=2 横截，全部更高偶频相隔>5e−6。 续全阶共振核消除，非线性收敛与大幅仍待证。
 
 [五模整腰与真宽双曲领](results/R940-a-fixed-width-hyperbolic-waist-and-two-complete-caps-on-one-thick-folding-sphere.md)。原五模闭成真球，D₀<2.97、reach≥.301、同末材>.90403且像变。K=−.04 的 Fermi |r|≤.20 全带真共 g，脚本整球及带内精化。 续两盖同 g，交弧直接测真实 Fermi 标。
