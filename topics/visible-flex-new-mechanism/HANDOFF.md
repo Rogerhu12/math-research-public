@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：1f7ecd689570d754cea3bac98b8013598a9f9977。
+最近已读公开根与本题 README 的提交：dbd410b3f5a6b931f2d15d7027897977f6cc0dac。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -52,4 +52,4 @@
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
-[长圆弯仅余两盘](results/R940-a-long-bend-with-one-whole-stationary-side-and-only-two-unpaid-disks.md) 新4.75弧度长C球，左1.10整盖，右3.65展至1.92，D₀<9.964、管>1、材>3.084、去标>1.611、三积恒。共同g面积>90，余单圆弯上下盘。
+[双法价方差余项](results/R940-a-variance-remainder-in-the-two-normal-price-and-the-short-outer-routes-on-the-long-bend.md) 切向方差与Poincaré给严格余量。长C横断至外壁近路通过，续整对。
