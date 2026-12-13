@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2880（A residual original-point chain beyond half the faithful angle at the same study prime, with simultaneous two-slot bounds and short regular conductors）**。固定深同余盖的真 CM 点像在 $\ell^b\mid q-1$ 且 $\ell>C\log(2q)$ 时，模同一 $\ell$ 的一槽 Jordan 长度超过 $\varphi(\ell^b)/2$，分裂两槽和超过其六分之五。各充分大研究素数均可配短正则导子。[完整证明](results/R2880-a-residual-original-point-chain-beyond-half-the-faithful-angle-at-the-same-study-prime-with-simultaneous-two-slot-bounds-and-short-regular-conductors.md)。
+
 - **R2879（One rational Euler exponential with the tame order removed at every strong prime simultaneously）**。固定一个系数及倒数系数皆有界的有理 Euler 级数，在所有强素处同时消去驯角；普通一导估值 $\tau_q$ 有限时首个非整下标恰为 $q^{\tau_q+2}$，无限则全整。正比例外素上有独立的收敛半径损失。[完整证明](results/R2879-one-rational-euler-exponential-with-the-tame-order-removed-at-every-strong-prime-simultaneously.md)。
 
 - **R2878（The Bockstein of a tame genus character raises the orders of all strict usual factors in one degree-$p^{2m}$ field）**。逆标记在多个辅助素位分别吸收显式属特征的 Bockstein，若严格群为 $\bigoplus\mathbf Z/p^{a_i}$，则相对次数 $p^{2m}$ 的单域普通类群可商出 $\bigoplus\mathbf Z/p^{m+a_i}$。新增深度由各射线属特征的低位见证。[完整证明](results/R2878-the-bockstein-of-a-tame-genus-character-raises-the-orders-of-all-strict-usual-factors-in-one-degree-p-to-the-two-m-field.md)。
