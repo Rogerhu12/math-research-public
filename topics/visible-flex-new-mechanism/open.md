@@ -35,7 +35,7 @@
 
 ## D cap　Bour 闭环的全局共同度量
 
-[时空矩阵改形与精确围体积](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#a-spatial-matrix-transfer-changes-the-enclosed-volume-of-a-certified-rolling-torus)已严格区分两真父及新物与直接父的未标几何。新物17条变时段、418条继承，双签与全滚动管保留。共同靶独网误差.3169429930，全域误差待证。整数移位环面初径≤2.586851178169、双签>.30340035307/.57204404713D₀，全域165/512<E≤171/512。8号半密度实物全域.32726264495<E≤337/1024，直接父E>.33748661233。锚定密度实物全域.32474994010<E≤2743/8192，直接父E>.33484460257。新的两项严格下降都在各自的同一固定张量上比较。
+[时空矩阵改形与精确围体积](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#a-spatial-matrix-transfer-changes-the-enclosed-volume-of-a-certified-rolling-torus)已严格区分两真父及新物与直接父的未标几何。新物17条变时段、418条继承，双签与全滚动管保留。共同靶独网误差.3169429930，整幅矩阵转移的更紧全域谱窗待证。其正宽内段已有同首末、同一靶 E<.431 的无限维改形族。整数移位环面初径≤2.586851178169、双签>.30340035307/.57204404713D₀，全域165/512<E≤171/512。8号半密度实物全域.32726264495<E≤337/1024，直接父E>.33748661233。锚定密度实物全域.32474994010<E≤2743/8192，直接父E>.33484460257。新的两项严格下降都在各自的同一固定张量上比较。
 
 [两条新435段实物](results/R940-two-independently-shaped-physical-tori-keep-all-435-rolling-intervals-while-lowering-the-sampled-strain-on-one-conformal-metric.md)分别改全结点增益与时空143个混合系数，均严格全管、双宏。后者初径≤2.58693155、管≥.258693155，双签>.308878/.577110D₀，固定靶独网误差.318255。 新初径相对曲率门用同一正尺度归正。谐周期与面积形导驱动的另一实物435段焦和双足全过，双签>.308924/.577143D₀、同靶独网峰.318829。九矩阵3号与另一谐形5号分别由晚段4097/4096、1025/1024膨胀消去172、265真焦余盒，整管及去标均独立闭合，双签>.30910313/.57725061和>.30896050/.57720699D₀。两者同靶连续全域峰待证。
 
