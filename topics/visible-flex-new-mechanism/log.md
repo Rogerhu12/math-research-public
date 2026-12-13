@@ -384,3 +384,5 @@
 - 2026-12-13 23:32:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十七姿换网联动](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 旧解焦1.00406，十二层后.99847、同靶22.68935 ppm，活跃首尾 v=.26125。续细环。 142段初径1.493215未过，转逐片九档。
 
 - 2026-12-13 23:33:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全时雅可比导界](results/R940-a-global-inverse-frame-and-Lipschitz-Jacobian-bound-on-the-142-real-pieces.md) 真142段含极点及修正短弦，R Lip<10²⁵⁰，面积输运另待面积与初径。
+
+- 2026-12-13 23:33:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [长臂精确大盘](results/R940-a-common-disk-of-area-over-28-on-the-long-arms-with-both-inner-returns-and-all-parallel-volumes.md) 同g盘面积>28.37含双内返半柱、末帽及平区，A/M/V与面积形式恒，管>1、D₀<9.9304、材>3.052、像>.487。续补盘。

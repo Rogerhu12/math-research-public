@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：33173e60d9c5291a20c9f47d566bc5c25fafdb6e。
+最近已读公开根与本题 README 的提交：cdcfc8a27d8f2cf3c8eb747388c0ff703505cfb6。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -52,4 +52,4 @@
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
-[同面积长臂真球](results/R940-all-parallel-volumes-the-whole-area-form-and-the-exact-tip-to-tip-disk-on-one-smooth-long-arm-sphere.md) q=.63 全域面积形式与A/M/V恒，C²管>1、D₀<9.9304、材>3.052、像>.487，精确贯通盘含两整帽。余补盘去剪。
+[长臂精确大盘](results/R940-a-common-disk-of-area-over-28-on-the-long-arms-with-both-inner-returns-and-all-parallel-volumes.md) 同g盘面积>28.37含双内返半柱、末帽及平区，A/M/V与面积形式恒，管>1、D₀<9.9304、材>3.052、像>.487。续补盘。
