@@ -429,3 +429,5 @@
 - 已证明 [双盖回弯1.10](results/R940-two-deeply-rounded-rotating-caps-with-over-two-thirds-of-the-area-and-strict-slack-in-every-end-tangent-chord-test.md) 同g硬盖占>67%，管>1、D₀<9.99、材>3.036且像正，跨盖弦与两端转向价全松>.03。待接动腰。
 
 - R940 已证明 [整圈轴速界](results/R940-a-quantitative-closed-circle-bound-on-the-axial-velocity-of-a-near-isometric-cylinder.md) 半径≤1.011、管≥.9988 的近等距细柱，短弧内距保留时轴速扣去圈均值均方根<.196。可验深回弯双盖。
+
+- R940 已证明 [深盖整圈限制](results/R940-the-whole-neck-excludes-the-deep-caps-even-after-changing-the-final-annulus.md) 保初细柱与末两圈即需均方>6.210，供给<6.196，逐条跨盖转向价足却无任意末盘。须改初腰或动圈。
