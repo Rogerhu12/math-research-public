@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: c5c5f1cac9f074ae70c32b98f3989233a9b7c615
+Latest README comparison: 02dc9e1c48b81247336cc5bd9ac64ae8ae99d5a3
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/4608c4be6b84ba75dda2d398227b287fb888e1ef/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -71,3 +71,5 @@ Latest README comparison: c5c5f1cac9f074ae70c32b98f3989233a9b7c615
 [R3203](results/R3203-fifteen-b-intervals-below-point-eighty-four.md) B 原有理运动保留的 15 段全材料、全时间上界从 1.519 降至 .84 ppb。其余 11 段待换。
 
 [R3118](results/R3118-all-four-joint-positions-in-one-thick-motion.md) R3002、R3014 四姿及其达标闭邻域全部接回同一运动。全程 reach>.3307，误差 <196.4 ppb，邻域之间待贯通。
+
+终端断线后已重建部分克隆，公开运行仍在继续。早期记录共用 notes/resource_scope.py 中已有的监控说明，命令、参数、结果原位保留。
