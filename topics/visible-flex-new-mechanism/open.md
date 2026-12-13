@@ -31,6 +31,8 @@
 
 ## C exact jet extension
 
+[两极四纵带兼具正负侧片](results/R940-four-moving-meridians-with-exact-positive-and-negative-sides-and-transverse-geodesics-on-an-opening-sphere.md)。全时八条 K<0 真领，接中纬有显式非渐近测地弧。初径<9.75，闭球全管≥.99、δmat>3.17、δE>.1；四角共 g 待补。 续相邻纵带间的横经与负曲横领。
+
 [两整极盘与四条纵带共同 g](results/R940-two-complete-polar-disks-and-four-meridian-strips-of-fixed-metric-open-by-six-on-a-closed-thick-sphere.md)。同一闭球初径<9.65，全管≥.99，材幅≥3.12、无标>.53。曲带滑动使两极距增加6.24；四张角补盘的现有填法总面积不恒。 续同口四角共 g。
 
 [四次角势真接整平环和四可弯柱扇](results/R940-an-analytic-polar-disk-joins-a-full-flat-annulus-and-four-independent-cylindrical-sectors-at-quadratic-parabolic-contact.md)。正盘抛物口满足 W=2τ，核线四处相切，转率比趋零，射线区和四柱扇真 C² 平接。整圈宽 .005，四独立纵弯和真平开窗，非刚、任给管半径可达。 续四角长翼与两个完整极盘间的实回接。
