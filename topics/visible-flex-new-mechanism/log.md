@@ -180,3 +180,5 @@
 - 2026-12-13 07:57:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 [负肩至全部四边](results/R940-the-whole-inward-arm-boundary-distance-test-extends-to-the-moving-saddle-on-both-roofs.md) 初角1.84–1.90，|v|≤H+.026 含真弯片。21828叶、8385点，新增硬标不损初闭距全时端弦门。续扩大可支付的曲片。 续进入更深负肩。
 
 - 2026-12-13 07:59:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[首隙四短三次](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 8个三分点焦≤.99530，4条曲线内部都越焦，最高1.39459。续11时共修。
+
+- 2026-12-13 07:59:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[三物场时间二次](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md) 共移中面、一阶、二阶同求，步.008抽样38.68→27.29 ppm，.02细层越焦。

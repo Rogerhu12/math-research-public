@@ -99,3 +99,20 @@ With the last regularization at each resolution, check 450216 sites in the chart
 | 2 | 0.002002609 | 0.033790428 | 16.873192 | 1.1908696 | 522e4cb6f0243adec3a02e3e1eaa6b5d3a7fe6b65c87bdb5f61efd5a0d63aaef |
 
 The mixed step (.0004,.0003) in the last row gives 10.17962 ppm and 1.2113711 focal product. The smaller first-order residual is bought by a much larger bending cost. At diagonal .0025 the last row already gives 555.20 ppm and product 1.72006. A continuation in these directions needs the curvature inequality during the fit. The terms are least-error coefficients, without an exact jet assertion.
+
+## Moving the physical base in the quadratic expansion
+
+**Numerical evidence.** [Coupled Cartesian coefficients with the polarized Gram operator](https://github.com/Rogerhu12/math-research-public/blob/e73fb8ec15ded94b6e700067f867a6e40bf312a7/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/e73fb8ec15ded94b6e700067f867a6e40bf312a7/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49074309220, archive 16663127502 SHA-256 10d373fe1d96f539e4276707cdcd8a565b672398b1edb6592f23f8a672176dc7. The physical family $X+t(T+tA)$ is assessed against the Gram of $X$ itself. Solve for changes of all three fields at each step, keeping the exchanged sign and an actual axial waist derivative. The initial input for the next span comes from the preceding solve. Radius in the curvature check is .298732. The error column is the observed maximum over 33 test times and the dense spatial check, with time measured from the physical center.
+
+| field grid | prescribed derivative | ppm | focal product | turn-level-index.npz SHA-256 |
+| --- | --- | --- | --- | --- |
+| 40 | 0.001 | 4.047633 | 0.99356265 | 64bb2be2ed21d829e9b8a6a5573cdbfaa8c5a6a3e02f310d7891dcede0b9a7ca |
+| 40 | 0.003 | 12.760091 | 0.99484609 | eb746a03f2359ed356d169e133804ded81e5f57ef073ea957da8b0c9f272e634 |
+| 40 | 0.008 | 38.680931 | 0.99407779 | cb107b5b04d1d43020fe5d447544596489895ecab5f1ff472b719a18ddb1a611 |
+| 40 | 0.02 | 143.036601 | 0.99895655 | 6afae739a3beb92f0f305d6acde4f711be097464e4362d66f2dc87cd35c04583 |
+| 80 | 0.001 | 3.410989 | 0.99371311 | d35522198db7bad2bab86175198c852447441cf7e45a50c235fe6d4bac7343a5 |
+| 80 | 0.003 | 10.133449 | 0.99371162 | 7a755857e57d2cce99d2505ee2c4450e051a033b6b182755d8ab03674ad882d5 |
+| 80 | 0.008 | 27.287529 | 0.99301965 | ad53e912147c43674ef3ca6796714311c04b3412b5029b6501df84797fc3dc31 |
+| 80 | 0.02 | 112.432844 | 1.00316739 | 3ab1b43df94ebd04d8280faac4ed250f838d1d2418f690b3f70ddba5cfe2eeff |
+
+The finer fit reduced the sampled peaks at all four sizes, but for .020 the absolute principal curvature already exceeds the tested limit at the temporal endpoint. Even the .001 derivative costs more than 3.4 ppm in this particular fit. The physical reference differs across fitted spans. These values do not constitute fixed-input refinement.
