@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3124：A single prime-square Fourier coefficient in the opposite degree-p ray field has the exact original Katz pole and logarithmic height
-
-对侧次数 $p$ 射线域中单个 $p^2$ 层 Fourier 系数 $s_i$ 高度 $\ll\log p$。在唯一对侧处 $\min(\operatorname{ord}(ps_i),p)=\min(\lambda+1,p)$，真极阶 $p-3$ 即给通常主部有限。[完整证明](results/R3124-a-single-prime-square-fourier-coefficient-in-the-opposite-degree-p-ray-field-has-the-exact-original-katz-pole-and-logarithmic-height.md)。
-
 ### R3125：A square logarithm lower bound for primitive ordinary primes with a prescribed CM relation and no shorter reduction
 
 给定固定 CM 射线和任意固定系数同余类，用四维约化格的最短向量分段求和，得 $\gg(\log X)^2$ 个 $e_p=0$ 的普通素数。最短关系长 $\asymp\sqrt{\log X}$，可同取 R3300 的实际半除平移关系，仍许全零。[完整证明](results/R3125-a-square-logarithm-lower-bound-for-primitive-ordinary-primes-with-a-prescribed-cm-relation-and-no-shorter-reduction.md)。
@@ -47,3 +43,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3127：The exact interchange of the two original Selmer conditions at every inverse-weight wild character
 
 强射线上的所有逆权野特征有同一剩余 Selmer 子空间，维数为 $s_A+\delta_p$，$\delta_p=\pm1$ 由原定位决定；全纯角色通常沙群的一阶维数是 $s_A-1+\delta_p$。[完整证明](results/R3127-the-exact-interchange-of-the-two-original-selmer-conditions-at-every-inverse-weight-wild-character.md)。
+
+### R3128：A palindromic integer polynomial of logarithmic coefficient height reads the original half Katz degree at the study prime
+
+系数 $\ll p^{11}$ 的整数回文群环多项式，在 $v=g+g^{-1}-2$ 的模 $p$ 初次恰为半 Katz 次数（截于 $p$），一个平方加权整数即可判别 $\lambda=2$。[完整证明](results/R3128-a-palindromic-integer-polynomial-of-logarithmic-coefficient-height-reads-the-original-half-katz-degree-at-the-study-prime.md)。
