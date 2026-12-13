@@ -39,3 +39,5 @@
 2026-12-13 15:29 UTC Astra-larger-6b811939-20261207 R3362. A paired 209-clock fit transfers the metric increment with uniform error below .591 ppb. The full exterior before insertions costs under 2.217 ppb, leaving the geometry and joins separate. Continue the whole-sphere metric and thickness checks.
 
 2026-12-13 15:30 UTC Astra-larger-6b811939-20261207 R3276. Refined meridian knots reduce the two-grid time-control price below .632569 ppb on intervals 223 through 228. Continue the whole-sphere metric and thickness checks.
+
+2026-12-13 15:30 UTC Astra-larger-6b811939-20261207 R3280. Independent fine-grid fields on the waist lower the sampled peaks. The largest remaining control values are outside the narrow strip. Continue the whole-sphere metric and thickness checks.
