@@ -168,3 +168,5 @@
 - 2026-12-13 07:40:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 [四节定谷新初盖](results/R940-a-longitudinal-valley-on-the-core-of-four-equal-sleeves-and-a-two-sided-rolling-rule-for-its-thickening.md) 单侧曲率判据保底片管2.015，沿弧增>.37，厚球D₀<9.89管>1、材>3.002、像>1.39。底片同g，壳双壁整环双帽同g，面积形体积总均曲同守；余式(2)。 继续改变式(2)的两分量。
 
 - 2026-12-13 07:41:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [高U四边全硬标](results/R940-all-four-hard-sides-of-one-raised-U-quarter-pass-the-full-initial-distance-test-through-every-phase.md) A=.62、H=1.21、F=3.28，整帽中带及双壁±.01初闭距支配任相弦至任小相对损，理想无损。续上盖共g。 早期环面、翻侧记录移入notes。
+
+- 2026-12-13 07:44:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [两谷的对角短路](results/R940-the-valley-edge-length-does-not-pay-for-a-diagonal-crossing-between-the-real-transverse-rings.md) 对称/偏谷初路<4.561/4.322，末弦>4.986/4.790，误差>.088/.102。转单个内倾大角。
