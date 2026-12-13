@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: bd3954a156a82b8a7798a507b13abe9fc4704599
+Latest README comparison: 4411693aad06d584066c015927af3cbb09c40007
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/c9dbd92dd45ef87c88a7e3fb896dfcf437fa1aee/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -59,3 +59,5 @@ Latest README comparison: bd3954a156a82b8a7798a507b13abe9fc4704599
 [R3284](results/R3284-new-physical-midpoints-with-a-common-spectral-threshold.md) 原球第 174、178 段各插入一个实物中点，保留旧 393 个时间。395 钟整时两网控制值降至 .854205 和 .886189 ppb 以下，空间网间仍待证。
 
 [R3272](results/R3272-three-axial-corrections-in-the-degree-nineteen-signed-comparison.md) 原球 R3264 的 27 段采用三轴修正，保 393 钟全程两网控制价 <.838072/.857169 ppb。连续空间误差仍待验。
+
+[R3300](results/R3300-adaptive-spatial-correction-at-the-terminal-knot.md) 原球新末帧在三张空间网格上分别降至 .521968、.531529、.528274 ppb 以下。最后一段两网 <.694，兼容 R3284，未验空间网间。

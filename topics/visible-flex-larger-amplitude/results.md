@@ -39,3 +39,5 @@
 - [R3284](results/R3284-new-physical-midpoints-with-a-common-spectral-threshold.md) 原球第 174、178 段各插入一个实物中点，保留旧 393 个时间。395 钟整时两网控制值降至 .854205 和 .886189 ppb 以下，空间网间仍待证。
 
 - [R3272](results/R3272-three-axial-corrections-in-the-degree-nineteen-signed-comparison.md) 原球 R3264 的 27 段采用三轴修正，保 393 钟全程两网控制价 <.838072/.857169 ppb。连续空间误差仍待验。
+
+- [R3300](results/R3300-adaptive-spatial-correction-at-the-terminal-knot.md) 原球新末帧在三张空间网格上分别降至 .521968、.531529、.528274 ppb 以下。最后一段两网 <.694，兼容 R3284，未验空间网间。
