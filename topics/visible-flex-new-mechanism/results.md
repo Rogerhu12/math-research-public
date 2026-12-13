@@ -411,3 +411,5 @@
 - R940 已证明 [十四阶厚球](results/R940-five-simultaneous-amplitude-matches-on-a-smooth-sphere-with-a-067-tube.md) 五维区间真零，D<5.758、管>.67、C约2.699，误O(e¹⁵)。续实幅。
 
 - R940 已证明 [星形球测度应力](results/R940-a-signed-area-test-for-peak-stresses-on-a-strictly-star-shaped-sphere.md) 同靶真停滞必有非椭圆同号双饱和。转架平均和特征平方估计适用奇异质量。续核实物。
+
+- R940 已证明 [停滞必有直测地桥](results/R940-a-saturated-straight-geodesic-must-join-the-two-types-of-contact.md) 星形C²球同靶应力迫一条真空间直段既为靶测地又连两种接触，长≥2e/L。续实物检验。

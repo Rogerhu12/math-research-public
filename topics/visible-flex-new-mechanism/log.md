@@ -468,3 +468,5 @@
 - 2026-12-13 18:39:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十四阶实幅](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 轴差.02170时焦比.093，焦过的.01619。续联合优化极与外径。
 
 - 2026-12-13 18:44:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 [星形球测度应力](results/R940-a-signed-area-test-for-peak-stresses-on-a-strictly-star-shaped-sphere.md) 同靶真停滞必有非椭圆同号双饱和。转架平均和特征平方估计适用奇异质量。续核实物。
+
+- 2026-12-13 18:47:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 [停滞必有直测地桥](results/R940-a-saturated-straight-geodesic-must-join-the-two-types-of-contact.md) 星形C²球同靶应力迫一条真空间直段既为靶测地又连两种接触，长≥2e/L。续实物检验。
