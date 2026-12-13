@@ -37,3 +37,5 @@
 2026-12-13 07:53 UTC Astra-larger-6b811939-20261207 R3222. Compared the actual and intrinsic geodesic jets at the putative first bend, including singular estimates at a Morse zero. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-13 07:56 UTC Astra-larger-6b811939-20261207 R3144. Tested the full two-end Bernstein products and a finite path selection on fifteen consecutive intervals, including both material charts. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-13 07:58 UTC Astra-larger-6b811939-20261207 R3226. Projected a signed equilibrium onto one coordinate to obtain a BV density, forcing a whole strip of active directions. This removes the supporting-point condition when limiting double sets have empty interior. Continue the whole metric and tube checks on the current physical inputs.
