@@ -37,3 +37,5 @@
 - [R3071](results/R3071-fixed-material-direction-through-the-whole-motion.md) R2698 和 R3018 度量下分别有全时同方向欠长。R3074 同一初面整时真峰比未传输的有理版本低超过 115.179 ppb。
 
 - [R3116](results/R3116-full-strength-sector-reach.md) R2151 同度量 393 钟满步与居中相似体已过全程 reach>.33066，真峰比原运动下降 >.60124 ppb，整面整时 <2.01889939 ppb。
+
+- [R3078](results/R3078-two-label-stretch-ratio.md) R2698 整程任意时变相似重标度仍有 >109.702 ppb，任意达标重参数化必须在指定两向产生 >219.38 ppb 的平方伸长比差。
