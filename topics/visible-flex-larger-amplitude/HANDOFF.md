@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。同一闭材料球、初面诱导度量和时间范围，空间 C² 嵌入连续运动。全程 reach≥.1D₀，扣除刚体的材料位移≥.2D₀，像变严格为正，整球整时 Gram 误差≤1 ppm。D₀ 是初始整像直径。唯一未达成的是第 5 条，固定输入的加密须一直降到求解容差 .01 ppb。
 
-Latest README comparison: d1ed764a01e0f103e5ffba4e44590f04d9bb362c
+Latest README comparison: 0bf9b930265e36662c95265e1f22b5b608bb6045
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -12,3 +12,5 @@ Latest README comparison: d1ed764a01e0f103e5ffba4e44590f04d9bb362c
 - [上版及其他列、旧预算与交接链接](https://github.com/Rogerhu12/math-research-public/blob/d1ed764a01e0f103e5ffba4e44590f04d9bb362c/topics/visible-flex-larger-amplitude/HANDOFF.md) 全部保留。
 
 [R3534](results/R3534-the-disk-on-the-fourth-octic.md) 原 B 第 36 段在 R3199 第四条运动的盘上全时 <.4521 ppb，R3522 的真峰在肩。
+
+[R3436](results/R3436-three-simultaneous-changes-to-the-full-motion.md) R2151 原球 393 钟全程 1.02220125<E<1.035890958 ppb，真峰再降 >.0119986。

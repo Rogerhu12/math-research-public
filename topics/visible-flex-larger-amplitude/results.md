@@ -45,3 +45,5 @@
 - [R3281](results/R3281-the-interval-after-the-native-break-to-776.md) R2698 初面的连续达标弧扩至 [.6599787790940888,.776]，标记半距严格降幅 >.07624。
 
 - [R3534](results/R3534-the-disk-on-the-fourth-octic.md) 原 B 第 36 段在 R3199 第四条运动的盘上全时 <.4521 ppb，R3522 的真峰在肩。
+
+- [R3436](results/R3436-three-simultaneous-changes-to-the-full-motion.md) R2151 原球 393 钟全程 1.02220125<E<1.035890958 ppb，真峰再降 >.0119986。
