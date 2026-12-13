@@ -89,3 +89,31 @@ SHA-256 for velocity-0.json 52e1349e6177c7f1aa6d12ab473cf8a435c53bbf95b2e74ba03d
 - step-0-10.npz 71869d05f8d7f2af29cec7c92f1ebf072ff0124f6ca281da8113a6116c0cc370
 - step-0-13.npz 511313a1dadc44cdacad69f5383c51eda203e7e5e417e5041e566582a11ef27c
 - step-0-17.npz 36c5ec22f61c09a6507710e175148dff2b022a2af81c7905ffeacd397d78a517
+
+## Real amplitudes from the fourteen-degree match
+
+**Numerical evidence.** [Real-width ramp solve, moving-frame integration and time refit](https://github.com/Rogerhu12/math-research-public/blob/880ec38d8e0fbd6d80dacc4b063b598353b94e82/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/880ec38d8e0fbd6d80dacc4b063b598353b94e82/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49143991077, archive 16689625005 SHA-256 4b64dd4b0608ec611e9ba6e2278e61264e0f1af0b2b972561d6caa20f086ec62. Start from the block data of the [five-variable proof](../results/R940-five-simultaneous-amplitude-matches-on-a-smooth-sphere-with-a-067-tube.md). Replace the jumps by flat-ended seventh-degree ramps and approximately refit the seven compatibility rows at the finite transition widths in the parameters. The check uses 19 Chebyshev intervals per block or ramp and 96 equiangular sites for reconstruction. Coefficients of the positions through degree fourteen come from the frame equation with the skew logarithmic derivative written in the reference frame. Each truncation is tested with simple powers of the signed amplitude or with independent higher weights chosen by a least-squares projection of the actual metric. Both use degree 22 Chebyshev interpolation in time, including parity and the exact center. Evaluate the quadratic metric residual and the cubic focal numerator at 67 time arguments and sum the operator norms of their Chebyshev coefficients at each spatial site. The reported focal ratio divides one minus the Gram majorant squared in the form $(1-e)^2$ by the product of diameter and maximal numerator majorant.
+
+| ramp input | order | refitted weights | amplitude | gap / D | Gram majorant ppm | focal ratio |
+|---|---|---|---|---|---|---|
+| 0.014 | 10 | no | 0.1316187 | 0.0151248 | 0.849482 | 0.1002923 |
+| 0.014 | 12 | no | 0.1403312 | 0.0161078 | 0.355148 | 0.0989642 |
+| 0.014 | 14 | no | 0.1544292 | 0.0176915 | 0.307688 | 0.0968625 |
+| 0.014 | 10 | yes | 0.1457391 | 0.0167164 | 0.464868 | 0.0981511 |
+| 0.014 | 12 | yes | 0.1683347 | 0.0192446 | 0.437842 | 0.0948447 |
+| 0.014 | 14 | yes | 0.1904906 | 0.0216998 | 0.392527 | 0.0917366 |
+| 0.025 | 10 | no | 0.1321862 | 0.0151959 | 0.847430 | 0.1015978 |
+| 0.025 | 12 | no | 0.1409673 | 0.0161872 | 0.355162 | 0.1002408 |
+| 0.025 | 14 | no | 0.1551153 | 0.0177774 | 0.307593 | 0.0981035 |
+| 0.025 | 10 | yes | 0.1462497 | 0.0167820 | 0.462603 | 0.0994358 |
+| 0.025 | 12 | yes | 0.1687220 | 0.0192982 | 0.394354 | 0.0961033 |
+| 0.025 | 14 | yes | 0.1903703 | 0.0216995 | 0.381200 | 0.0930271 |
+
+The gap used here is the computed difference of the two axial half-chords. The highest value in all four runs with the focal majorant ratio above .1 is .0161872 at the .025 input in degree twelve. With the modified weights in degree fourteen it reaches .021700 but misses the focal threshold. The interval selection first bisects on a coarse Gram test and takes at most six further reductions, so this is no optimum assertion. The estimates are floating and sampled in space. In particular the full list of unweighted pole coefficients still has a discrepancy about .000022 at input .025, and these calculations cannot serve as a closed-surface certificate.
+
+SHA-256 for the four reported position-weight archives
+
+- paths-0.npz 01d3c9d5aa7d93dd44893c5a3840023b43f83c4c37de11a0c63199617cd26143
+- paths-3.npz 102409d13521ca4a018d116f17dacc74e15cf9eff81edb2a1cfbcf926037c955
+- paths-6.npz 182814613a6033533a0f8d1574af41fd858201a8756c5c85ca1c81e268e51abc
+- paths-8.npz cf28933d8d010495fd675090503d7814e56a694c3e47a703c496ea8edabac8eb
