@@ -37,6 +37,8 @@
 
 ## C exact jet extension
 
+[跨姿交弧迫绕行](results/R940-crossing-paths-in-different-poses-force-a-positive-detour-on-any-thick-cap-of-the-balanced-fold.md)。保等截面带时，初 x 末 y 交错弧在至少一盖的加权绕行必 >.621，抗 ppm，排单调高顶且无需对称。 续试同时改变两条交弧及其穿越位置。
+
 [混投影面积与闭边领增量](results/R940-mixed-projections-of-the-marked-boundary-add-a-full-collar-cost-even-at-one-ppm.md)。已证含1ppm，A₀(D)≥|∮x₁dy₀|/k+.274 Pr，另有全姿联合二式。平衡物原中带迫完整初面积>155.5，实际<100。 续改两张初盖几何与面积，或重排截框运动。
 
 [截面整面积分布固定的反弯闭球](results/R940-a-balanced-folding-sphere-with-fixed-section-areas-fixed-volume-and-a-common-material-area-form.md)。已证 D₀<9.86、管≥1、末材>3、去标>1.08。全高各截面积周长与整物面积体积总均曲恒，逐材面积元、各层弧长固定。中带和两回头共 g，余双盖与单剪切。 续在两盘上消去剪切，改造角段。

@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [跨姿交弧迫绕行](results/R940-crossing-paths-in-different-poses-force-a-positive-detour-on-any-thick-cap-of-the-balanced-fold.md)。保等截面带时，初 x 末 y 交错弧在至少一盖的加权绕行必 >.621，抗 ppm，排单调高顶且无需对称。
 - [混投影面积与闭边领增量](results/R940-mixed-projections-of-the-marked-boundary-add-a-full-collar-cost-even-at-one-ppm.md)。已证含1ppm，A₀(D)≥|∮x₁dy₀|/k+.274 Pr，另有全姿联合二式。平衡物原中带迫完整初面积>155.5，实际<100。
 - [截面整面积分布固定的反弯闭球](results/R940-a-balanced-folding-sphere-with-fixed-section-areas-fixed-volume-and-a-common-material-area-form.md)。已证 D₀<9.86、管≥1、末材>3、去标>1.08。全高各截面积周长与整物面积体积总均曲恒，逐材面积元、各层弧长固定。中带和两回头共 g，余双盖与单剪切。
 - [整族等长非平面闭测地线穿过两号曲率](results/R940-a-whole-annulus-of-equal-length-closed-geodesics-crossing-both-curvature-signs-on-a-moving-thick-sphere.md)。已证斜入共 g 网的等时波前可扫两条静回头，满环真等距面积>13.4，只余两盘。任一条闭线穿两号 K 且自身材>3，整球 D₀<9.91、管≥.995、去标>1.08。
