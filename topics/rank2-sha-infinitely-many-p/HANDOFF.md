@@ -28,10 +28,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3064：The exact wild valuation of one physical tame logarithm and a single global unit detecting both small original Iwasawa degrees
-
-取一枚二层连通挠点，只做驯投影。低阶时原对数的野赋值恰 $(p-1)\lambda_p+p$，一枚整体单位可区分 $\lambda_p=2,3$ 与更高阶。[完整证明](results/R3064-the-exact-wild-valuation-of-one-physical-tame-logarithm-and-a-single-global-unit-detecting-both-small-original-iwasawa-degrees.md)。
-
 ### R3065：A short mixed point with fixed integer coefficients reads all its usual primary lengths in one finite field
 
 无穷素数列上每个含 $s$ 个素因子的导子，只须 $d^{s-1}$ 个固定整数加权的图顶点，所有幂次共用系数。在同一预选有限域取一次 Frobenius 差，普通点阶在所有研究素数处同时读出整个通常主部的截断半长。[完整证明](results/R3065-a-short-mixed-point-with-fixed-integer-coefficients-reads-all-its-usual-primary-lengths-in-one-finite-field.md)。
@@ -39,3 +35,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3066：Four Frobenius classes for the same clean twists with either one or two local angular directions
 
 固定三条零秩二次扭，四个 Frobenius 类皆有正密度。$\delta$ 不分裂时两局部角为 $(2x,2y)$，混合导子指数恰 $\max(i,j)$。分裂时为对角与反对角惯性。两型共用完整有理下降核和混合取迹簇。[完整证明](results/R3066-four-frobenius-classes-for-the-same-clean-twists-with-either-one-or-two-local-angular-directions.md)。
+
+### R3067：A polynomial-length initial interval of simultaneous empty conductor components starting with the smallest Teichmüller exponent
+
+许多短分裂导子处，从最小正 Teichmüller 指数起的多项式长连续初段，每个角上两条真增广簇的导子处通常主分量均零。[完整证明](results/R3067-a-polynomial-length-initial-interval-of-simultaneous-empty-conductor-components-starting-with-the-smallest-teichmuller-exponent.md)。
