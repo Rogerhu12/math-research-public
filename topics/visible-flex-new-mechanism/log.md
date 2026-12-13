@@ -368,3 +368,5 @@
 - 2026-12-13 11:35 UTC [Airy 球整腰与负带可同姿配准](results/R940-all-waist-labels-and-the-negative-belt-of-the-Airy-sphere-stay-below-the-required-quarter-turn-motion.md)。双镜凸平腰在整段弧长钟下离半径 r+π(C−r)/4 的圆至多 π(C−r)/4，轴转配准所有角移；原极径>4.05，r=.53 时整腰误差<.18230D₀，负带及两极的 .90 内径邻域亦低于 .30D₀。 参与角夹、两端 W′ 与图侧正退化独审。
 
 - 2026-12-13 11:35:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [双端穿肩](results/R940-two-terminal-sectors-through-both-shoulders-and-exact-projection-bounds-on-smooth-spheres.md) 四盘球添宽1.26双端通高实扇穿肩入球，共靶增>9.73面积，等号路径分类使光顺闭物全初路三维双法价零损。D₀<9.990管>1材>3.384像>1.397。续四盘。
+
+- 2026-12-13 11:40:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 [负曲率整盘独立边弧](results/R940-independent-space-motions-and-Cauchy-data-on-whole-arcs-of-a-deep-negatively-curved-disk.md) 固定g全时到3.65，横投影分离的各弧可独立改两二型量及六维起位，整邻域可各作真刚动。管>1、D₀<9.95、材>3.04像正，任等距返过双宏。续对边。

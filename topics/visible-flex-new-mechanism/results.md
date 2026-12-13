@@ -459,3 +459,5 @@
 - R940 已证明 [深槽全盘接严格负肩](results/R940-a-strictly-negative-collar-through-both-generator-tangencies-of-the-deep-flat-disk.md) 同一径向g全时到3.65，3.64内实平，跨双母线切点，V=M/(bL)阻尼控退化。D₀<9.95管>1材>3.04像正，任等距返过双宏。续外盘。
 
 - 已证明 [双端穿肩](results/R940-two-terminal-sectors-through-both-shoulders-and-exact-projection-bounds-on-smooth-spheres.md) 四盘球添宽1.26双端通高实扇穿肩入球，共靶增>9.73面积，等号路径分类使光顺闭物全初路三维双法价零损。D₀<9.990管>1材>3.384像>1.397。续四盘。
+
+- R940 已证明 [负曲率整盘独立边弧](results/R940-independent-space-motions-and-Cauchy-data-on-whole-arcs-of-a-deep-negatively-curved-disk.md) 固定g全时到3.65，横投影分离的各弧可独立改两二型量及六维起位，整邻域可各作真刚动。管>1、D₀<9.95、材>3.04像正，任等距返过双宏。续对边。
