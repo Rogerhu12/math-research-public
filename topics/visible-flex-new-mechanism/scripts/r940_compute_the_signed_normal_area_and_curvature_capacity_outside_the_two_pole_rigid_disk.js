@@ -99,5 +99,70 @@ function report(){
  for(const j of [83,87]){const s=budget(Q(j,100));ans[j]={signedGauss:fmt(s.K),weightedNormal:s.U.map(fmt),meanCurvatureVector:s.V.map(fmt),outsideArea:fmt(s.areaOutside)};}
  return ans;
 }
-if(require.main===module)console.log(JSON.stringify(report(),null,2));
-module.exports={report};
+
+function supportCapacity(N=1024,M=2048){
+ if(!Number.isInteger(N)||!Number.isInteger(M)||N<16||M<32||N>4096||M>8192)throw Error('unsupported grid');
+ const F=2**20, FB=BigInt(F), lower=x=>Number(floor(x[0]*FB,W)),upper=x=>Number(ceil(x[1]*FB,W));
+ // Integer trigonometric representatives have absolute error at most one unit.
+ function unit(x){
+  const lo=lower(x);if(upper(x)-lo!==1&&upper(x)!==lo)throw Error('grid trigonometry too wide');
+  return lo;
+ }
+ const {S,H,G,c,a}=constants(), nZ=128;
+ let projectionLow=I(0),projectionHigh=I(0);
+ for(let i=0;i<=nZ;i++){
+  const v=div(scale(S,i),I(nZ)), t=div(sq(v),I(10));let term=div(v,I(10)),g=term;
+  for(let k=1;k<=16;k++){term=div(mul(term,t),I(2*k*(2*k+1)));g=add(g,term);}
+  const gBox=pad(g,ab(term)), proj=sqrtI(sub(I(1),sq(gBox)));
+  if(i>0)projectionLow=add(projectionLow,proj);
+  if(i<nZ)projectionHigh=add(projectionHigh,proj);
+ }
+ const axialZ=mul(div(S,I(nZ)),[projectionLow[0],projectionHigh[1]]);
+ const center=neg(add(axialZ,mul(a,G))), tip=sub(center,a);
+ const cl=lower(center),cu=upper(center),tl=lower(tip),tu=upper(tip);
+ if(Math.max(-cl,cu)>=3*F||Math.max(-tl,tu)>=4*F)throw Error('pole image bound');
+ const au=upper(a),growth=upper(G),negFull=-lower(sin(deg(87))),posFull=lower(sin(deg(84))),elbowY=upper(cos(deg(230)));
+ const c84=unit(cos(deg(84))),s84=unit(sin(deg(84))),c254=unit(cos(deg(254))),s254=unit(sin(deg(254)));
+ // Angular half-width plus rounding in the integer Cartesian center. π<22/7.
+ const D=Math.ceil(F*(22*M+44*N)/(14*N*M))+7;
+ const longitude=Array.from({length:M},(_,j)=>{
+  const b=div(scale(pi,2*j+1),I(M));
+  return [unit(cos(b)),unit(sin(b)),360*j<=260*M&&360*(j+1)>=58*M];
+ });
+ const circ=div(scale(pi,2),I(M));
+ let count=0,solid=I(0),weighted=I(0),prev=neg(I(1));
+ for(let i=0;i<N;i++){
+  const b=mul(pi,Q(2*i+1-N,2*N)),q=unit(sin(b)),rho=unit(cos(b));
+  const next=i+1===N?I(1):sin(mul(pi,Q(2*i+2-N,2*N)));
+  const cellArea=mul(circ,sub(next,prev)); prev=next;
+  const negativeMax=Math.ceil(Math.max(cl*q,cu*q)/F)+au+3*D;
+  const tipMin=Math.floor(Math.min(tl*q,tu*q)/F)-4*D;
+  let countRow=0,weightRow=0;
+  for(const [co,si,oldSector] of longitude){
+   const n=Math.floor(rho*co/F),j=Math.floor(rho*si/F);
+   const ballMin=Math.floor((500*F+277*q+4017*n+2780*j)/1000)-5*D;
+   const knownMin=Math.max(ballMin,tipMin,2*q+3*j-4*D);
+   if(q-D<=growth&&(oldSector||q-D<=negFull)&&negativeMax>=knownMin)continue;
+   const posSector=-c84*q-s84*n>=-(D+3)*F && s254*n+c254*q>=-(D+3)*F;
+   if(j+D>=0&&(j+D>=posFull||posSector)&&F+2*(q+j)+3*D>=knownMin)continue;
+   if(q+D>=0&&j-D<=0&&n-D<=elbowY){
+    const z=q*q+j*j;let rad=Math.ceil(Math.sqrt(z));while(rad*rad<z)rad++;
+    if(F+2*(j+rad)+4*D>=knownMin)continue;
+   }
+   countRow++;
+   weightRow+=Math.max(0,1000*(F-D)-164*q-915*n+368*j);
+  }
+  count+=countRow;solid=add(solid,scale(cellArea,countRow));
+  weighted=add(weighted,mul(cellArea,Q(weightRow,1000*F)));
+ }
+ const ans={};
+ for(const index of [83,87]){
+  const r=Q(index,100),r2=sq(r),{K,U}=budget(r);
+  const dot=div(sum(U.map((u,i)=>scale(u,[164,915,-368][i]))),I(1000));
+  ans[index]=fmt(add(sub(mul(r2,K),dot),scale(mul(r2,weighted),2)));
+ }
+ return {N,M,count,solidAngleLower:fmt(solid)[0],weightedLower:fmt(weighted)[0],necessaryAreaLower:ans,negativeSphereCenter:fmt(center)};
+}
+
+if(require.main===module)console.log(JSON.stringify({flux:report(),support:supportCapacity()},null,2));
+module.exports={report,supportCapacity};
