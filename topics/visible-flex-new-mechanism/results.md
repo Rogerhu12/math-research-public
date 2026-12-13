@@ -388,3 +388,5 @@
 - [全类宏动精化必须有一个整时共用的材料负高斯曲率矩](results/R940-one-finite-material-test-detects-negative-gauss-curvature-throughout-every-thick-macroscopic-refinement.md)。只固定管径比和正材幅，存在有限次数、严格负余和小误差阈，使某个初世界多项式平方在每姿对有号 KdA 的积分同时严格负；允许换靶和真物。对已选材料权另有双球面积卷积的显式 O(√ε) 误差，管归一且权值、梯度、初 Hessian≤1 时，1 ppm 两姿差<.007430 A₀。统一阈值尚无数值。
 
 - 已证明 [球面圆铅笔全排](results/R940-no-nonconstant-circular-pencil-on-a-smooth-sphere-even-with-an-arbitrary-flat-set.md) 任意平点集亦刚；收缩补分量及分支Hopf延拓，含多口。续实消近端盘。
+
+- [初态等温真盘上固定材料权的有号曲率差只有线性谱价](results/R940-signed-material-curvature-tests-have-linear-metric-error-in-an-initial-isothermal-disk.md)。主 Beltrami 坐标的位移和新面积下的 log 导率都显式可控，无须末材图导数。1 ppm、单位真平盘且末态 |K|≤1，若测试权梯度与 Laplace 上界均为1，积分绝对差<.000013445；完整等温图组可分片相加。

@@ -48,6 +48,8 @@
 
 [全类宏动精化必须有一个整时共用的材料负高斯曲率矩](results/R940-one-finite-material-test-detects-negative-gauss-curvature-throughout-every-thick-macroscopic-refinement.md)。只固定管径比和正材幅，存在有限次数、严格负余和小误差阈，使某个初世界多项式平方在每姿对有号 KdA 的积分同时严格负；允许换靶和真物。对已选材料权另有双球面积卷积的显式 O(√ε) 误差，管归一且权值、梯度、初 Hessian≤1 时，1 ppm 两姿差<.007430 A₀。统一阈值尚无数值。
 
+[初态等温真盘上固定材料权的有号曲率差只有线性谱价](results/R940-signed-material-curvature-tests-have-linear-metric-error-in-an-initial-isothermal-disk.md)。主 Beltrami 坐标的位移和新面积下的 log 导率都显式可控，无须末材图导数。1 ppm、单位真平盘且末态 |K|≤1，若测试权梯度与 Laplace 上界均为1，积分绝对差<.000013445；完整等温图组可分片相加。
+
 [整闭厚球全时精确保全部材料子午线元和分半真弦](results/R940-one-closed-thick-sphere-preserves-every-meridian-line-element-during-both-large-motions.md)。两刚盖反向转，实体初径<9.85、全管>1、同期材差>3.11、去标>1.49；147456有向盒过整时两主率。此物各真缝和纵线已全部接回，周向还须另改：现材标共同误差≥5/6，即使任意重配自由环仍≥25/47。
 
 [真初闭度量过全部两片硬材弦门](results/R940-a-true-initial-closed-metric-passes-all-hard-pair-distance-tests-with-over-eighty-percent-of-the-Airy-sphere.md)。下盘2.21从平面弱弯，上盘保留原Airy面积>80%，南椭圆β=.37。显式两圆弧补环的初子午路>5.5765，而任相两口极弦<5.419；公靶可直接取真初闭面，整硬域每对过弦下界和短路上界。初径<9.99、管>1、材差>3.01，同刻像差正。另β=.47版保面积>83%，但该版初返路<4.87、末弦>5.36，已排9%误差。[真实底盘的首出圈绕行](results/R940-a-first-exit-angle-excludes-even-2700-ppm-on-the-realized-eighty-percent-Airy-initial-annulus.md)另排β=.37版及一切邻近初度量的0.27%误差；两实盘再用须改初返路或末足。

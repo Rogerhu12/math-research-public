@@ -378,3 +378,5 @@
 - 2026-12-13 16:57:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [球面圆铅笔全排](results/R940-no-nonconstant-circular-pencil-on-a-smooth-sphere-even-with-an-arbitrary-flat-set.md) 任意平点集亦刚；收缩补分量及分支Hopf延拓，含多口。续实消近端盘。
 
 - 2026-12-13 16:58:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[八阶整球实算](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 三转坡宽.04，二四六八阶端点采样触1 ppm时轴差比.00129、.00539、.00980、.01342，末焦.11172。续同幅精化。
+
+- 2026-12-13 UTC · Global route. The Beltrami chart and its logarithmic Jacobian give explicit linear-error bounds for signed curvature tested against fixed material weights. [Proof](results/R940-signed-material-curvature-tests-have-linear-metric-error-in-an-initial-isothermal-disk.md).
