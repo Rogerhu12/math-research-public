@@ -32,14 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3131：An integral global-to-local isomorphism for the reference point character on the entire anticyclotomic tower
-
-逆权参考角色在反圆分塔每层的通常主部为零，点模与单侧局部上同调整同构，并自由秩一于整群环。[完整证明](results/R3131-an-integral-global-to-local-isomorphism-for-the-reference-point-character-on-the-entire-anticyclotomic-tower.md)。
-
-### R3132：The first positive tame critical value reads the inverse CM point digit and bounds the full original anticyclotomic order
-
-正驯首权平方值与逆权真点对数平方模 $p^3$ 相同。原 Katz 反圆分中心阶不超过 $(3/4+o(1))\varphi(p-1)$。[完整证明](results/R3132-the-first-positive-tame-critical-value-reads-the-inverse-cm-point-digit-and-bounds-the-full-original-anticyclotomic-order.md)。
-
 ### R3133：A single absolute discriminant in degree twice a prime detects the usual Selmer excess
 
 只数次数 $2p$、绝对判别式 $10^{4(p-1)/3}3^{p+17(p-1)/6}p^p$、正规闭包可解且含 $\mu_p$ 的数域。通常定位非零则恰有 $p|\Sha[p]|+c(p)$ 个，否则仅有 $c(p)\le4$ 个。无穷多处有下界 $p$，尚缺上界 $p^3$ 以下。[完整证明](results/R3133-a-single-absolute-discriminant-in-degree-twice-a-prime-detects-the-usual-selmer-excess.md)。
@@ -51,3 +43,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3135：The exact size of the liftable inverse-weight subgroup of usual Sha in every anticyclotomic layer
 
 在反圆分 $p^n$ 层取逆权角色的可提升通常沙群子群，真阶为 $p^{2b_m-2m}|\operatorname{Sel}_{p^m}(A/\mathbf Q)|$，$m=n+1$。其中 $b_m$ 是原定位指标。[完整证明](results/R3135-the-exact-size-of-the-liftable-inverse-weight-subgroup-of-usual-sha-in-every-anticyclotomic-layer.md)。
+
+### R3136：Positive weights of short tame order bound the full original Katz multiplicity on a density-one set and recover every inverse point digit
+
+用短驯阶正权控制原 Katz 中心重数，强旧射线内相对密度一处上界 $(1/2+o(1))\varphi(p-1)$，可同时恢复真逆权点的任意固定精度。[完整证明](results/R3136-positive-weights-of-short-tame-order-bound-the-full-original-katz-multiplicity-on-a-density-one-set-and-recover-every-inverse-point-digit.md)。

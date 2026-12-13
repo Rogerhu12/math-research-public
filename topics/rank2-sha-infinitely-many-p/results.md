@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3136（Positive weights of short tame order bound the full original Katz multiplicity on a density-one set and recover every inverse point digit）**。用短驯阶正权控制原 Katz 中心重数，强旧射线内相对密度一处上界 $(1/2+o(1))\varphi(p-1)$，可同时恢复真逆权点的任意固定精度。[完整证明](results/R3136-positive-weights-of-short-tame-order-bound-the-full-original-katz-multiplicity-on-a-density-one-set-and-recover-every-inverse-point-digit.md)。
+
 - **R3135（The exact size of the liftable inverse-weight subgroup of usual Sha in every anticyclotomic layer）**。在反圆分 $p^n$ 层取逆权角色的可提升通常沙群子群，真阶为 $p^{2b_m-2m}|\operatorname{Sel}_{p^m}(A/\mathbf Q)|$，$m=n+1$。其中 $b_m$ 是原定位指标。[完整证明](results/R3135-the-exact-size-of-the-liftable-inverse-weight-subgroup-of-usual-sha-in-every-anticyclotomic-layer.md)。
 
 - **R3134（Exact character valuations for prescribed finite primary growth on one abelian field with the original Mordell–Weil group）**。每个 $p^j$ 忠实层特值赋值为 $(s+2\nu_j)/\varphi(p^j)$。在同一个全实阿贝尔 Northcott 域对无穷多个素数同时指定新增的有限直和因子，保持全部旧点和最大可除部分，所有非平凡有限角色中心值非零。[完整证明](results/R3134-exact-character-valuations-for-prescribed-finite-primary-growth-on-one-abelian-field-with-the-original-mordell-weil-group.md)。
