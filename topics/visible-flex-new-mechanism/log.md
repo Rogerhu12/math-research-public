@@ -266,3 +266,5 @@
 - 2026-12-13 21:33:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 [厚球材料热流](results/R940-a-uniform-short-time-material-heat-flow-for-all-the-nearly-isometric-thick-spheres.md) 任光滑实物短时形和管不变，误多Ct，C⁰近C¹极限可调成导数一致近，毋需曲率导数界。续接全时下降。
 
 - 2026-12-13 21:34:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 [十五层实下界](results/R940-the-unpatched-fifteen-level-sphere-needs-1-01661543-ppm.md) 未补需>1.01661543 ppm；另一十六层修正降该对到.912771。执行器中断后已重启全域检验。
+
+- 2026-12-13 21:37:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 [只查位置极限集](results/R940-only-uniform-position-limits-need-be-tested-at-each-selected-resolution.md) 最优列任一固定高误差带的C⁰极限集不能在C¹紧，原列毋需导数紧；可在任选一致渐仿射尺度重做两线检验。续去集合条件。
