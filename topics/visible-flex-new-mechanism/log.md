@@ -524,3 +524,5 @@
 - 2026-12-13 19:30:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 [空间C¹正秩一](results/R940-spatial-rank-one-release-for-a-merely-C1-limiting-parametrization.md) 仅需C¹材图和连续g，镜线横向正通量给条带质量O(s)，空间测试解开任意应力。续无需二导紧性实造。
 
 - 2026-12-13 19:32:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 [短线一致相消](results/R940-short-line-cancellation-on-a-whole-movie-at-one-fixed-ratio-of-scales.md) 空间局部独立变量对整族时空短线可一次压均值，长度倍数独立网细和时间格数。续实位移。
+
+- 2026-12-13 19:33:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 [升降法波的短线误差](results/R940-normal-perturbations-with-short-line-control-and-a-bounded-spatial-Hessian.md) 管下界给世界法向延拓，实波Hessian可控，无曲率模仍同时有所有短线余项均值界。续点态。
