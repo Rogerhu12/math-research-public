@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[常正块内镜经圆弧迫整纬展开率为一](results/R940-a-circular-meridian-on-an-open-constant-positive-block-forces-unit-angular-development-even-in-thick-limits.md)。开段即迫 $R'^2+KR^2=1$，两垂直镜经均有圆弧更迫整块为球。固定物质宽、统一正管时仅需度量与圆弧位置一致收敛，故 Jacobi 第 22 块原常率不能整段续成整纬。 未排短缩喷、变率或固定 ppm。
+
 [同一三成正带可同时指定两镜任意有限阶径率喷](results/R940-prescribing-both-mirror-jets-to-any-finite-order-in-an-exact-thirty-three-percent-positive-annulus.md)。中心纬加竖分量 $b$，每阶按奇偶反解，角频修正保 $Q,b$ 各自 $C^1,C^2$ 任小。可全时命中两镜圆弧喷且保原零阶、厚度和两幅，带宽可随阶缩小。 适于重配分段常率的径向端数据，仍缺固定非小纬宽。
 
 [Jacobi 双镜原率的正曲率整纬带](results/R940-an-exact-positive-angular-band-at-thirty-three-percent-with-both-axial-rate-pairs-of-the-common-Jacobi-profile.md)。在原第 22 区间中央同时命中两轴各自二型，以角速率和精确方程得同 $g$ 运动，$D<2.97$、含边管 $≥.303$、材幅 $>.33D$ 且像变。只给正宽，未到两极。 中央平面卵形首末长短轴交换，原各段径向位置和延续要重配。
