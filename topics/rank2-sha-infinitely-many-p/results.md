@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3274（Positive traces with moving Fricke marks, a unit in the actual original residual projection, and two separate weights after all fixed moments have stabilized）**。移动 Fricke 标记的正整迹有显式分母控制。忘掉两个标记时原剩余投影可为单位，固定全部有限 Hecke 矩后仍可有真权值的深浅分离。[完整证明](results/R3274-positive-traces-with-moving-fricke-marks-a-unit-in-the-actual-original-residual-projection-and-two-separate-weights-after-all-fixed-moments-have-stabilized.md)。
+
 - **R3273（A fixed inert prime and the relative density of minimal rank-zero central values in the entire split raising progression）**。先固定任一合格惰素 $r$，在整个原分裂升层条件内，真双正秩零中心达到完整最小值的 $q$ 有相对密度至少 $(1-1/p)^2(1-2/p)(1-2/(p-1))$（$a>\mu_E$）。两个有向迹独立，其余提升障碍为固定矩阵加均匀交替矩阵。[完整证明](results/R3273-a-fixed-inert-prime-and-the-relative-density-of-minimal-rank-zero-central-values-in-the-entire-split-raising-progression.md)。
 
 - **R3272（Twice the study precision is exactly enough for a single split Kolyvagin derivative to return the full original point in both inertia groups）**。单枚分裂 Kolyvagin 导数用两倍研究精度在两个惯性群中恢复全部原点，阈值精确。[完整证明](results/R3272-twice-the-study-precision-is-exactly-enough-for-a-single-split-kolyvagin-derivative-to-return-the-full-original-point-in-both-inertia-groups.md)。
