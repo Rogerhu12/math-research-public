@@ -162,6 +162,23 @@ function verifyBlocks(first=0,last=16){
  return {initial,rows};
 }
 
-if(require.main===module){const z=verifyBlocks();const p=checkPoles();console.log(JSON.stringify({z,p}));if(z.initial.unresolved||z.rows.some(v=>v.unresolved))throw Error('missing material pairs');}
-module.exports={checkStrip,refine,stripCells,projectedStrip,checkPoles,verifyBlocks};
+
+function fixedMarksAndArea(){
+ const {testNewClouds,enclosureOfNewPhase,materialWeights}=require('./r940_change_the_initial_screw_pitch_and_the_physical_meridian_after_the_four_ball_failure.js');
+ const {base}=certifiedBase(),{I,Q,pi,zero,add,sub,mul,div,neg,scale,root}=base.g,indices=materialWeights.flatMap(row=>row.entries.map(x=>x[0]));
+ const end=[-245,1557].map((h,k)=>enclosureOfNewPhase(base,Q(h,1000),{N:k?98304:196608,F:96,latitudes:2048,width:zero,R:Q(87,100),normalSign:-1,indices,checkHull:false}));
+ const marks=testNewClouds(base,end[0].points,end[1].points,materialWeights);
+ let area=zero,negative=zero;const d=Q(603,1000),dw=mul(pi,Q(4,384*256));
+ for(let i=0;i<12*256;i++){
+   const lo=mul(pi,Q(4*(322*256+i),384*256)),hi=add(lo,dw),j=base.analytic.evaluate([lo[0],hi[1]]);
+   const element=mul(dw,mul(j.j,root(j.K)));
+   const k=neg(div(sub(j.jpp,div(mul(j.jp,j.Kp),scale(j.K,2))),mul(j.j,j.K)));
+   if(k[1]>=0)throw Error('curvature sign');
+   area=add(area,element);negative=add(negative,mul(element,neg(k)));
+ }
+ return {marks,area:mul(area,d),negative:mul(negative,d)};
+}
+
+if(require.main===module){const z=verifyBlocks();const p=checkPoles(),marks=fixedMarksAndArea();console.log(JSON.stringify({z,p,marks}));if(z.initial.unresolved||z.rows.some(v=>v.unresolved))throw Error('missing material pairs');}
+module.exports={checkStrip,refine,stripCells,projectedStrip,checkPoles,verifyBlocks,fixedMarksAndArea};
 
