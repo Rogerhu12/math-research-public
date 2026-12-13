@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 49aa6ce434de858f113df9cd57768c9f43038b40
+Latest README comparison: 2be9cadff17b40b866d9b7e96c41ca1f97accc9e
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/c9dbd92dd45ef87c88a7e3fb896dfcf437fa1aee/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -69,3 +69,5 @@ Latest README comparison: 49aa6ce434de858f113df9cd57768c9f43038b40
 [R3459](results/R3459-sharper-arithmetic-on-the-existing-whole-motion-grids.md) B 二十姿末三级原实物的第 13 段外真峰夹在 (.4077,.485002) ppb，第 8 段 (.4077,.467)。缩小两张图的算术费用。
 
 [R3316](results/R3316-axial-393-motion-with-the-refined-terminal-graph-in-marked-labels.md) 原球三轴版与 R3300 末态合并，重建十一帧。旧肩峰实降，腰部另有 >.51913476 ppb 的真实下界。
+
+[R3304](results/R3304-remaining-label-budget-at-the-waist-and-terminal-knot.md) R3296 的独立标号修正分支在两网全时 <.883277/.886075 ppb。单纯换标号的末态仍高于 R3300。
