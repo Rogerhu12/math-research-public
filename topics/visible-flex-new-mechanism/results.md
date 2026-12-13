@@ -443,3 +443,5 @@
 - R940 已证明 [十六层五姿全管](results/R940-a-second-set-of-five-thick-spheres-from-sixteen-global-corrections.md) 1963332整区无漏，未补盘真形管≥.298654，D₀<2.98626，端材>.30019212D₀。同靶整域在验。
 
 - R940 已证明 [粗球心定位](results/R940-rolling-centers-localize-pure-pressure-even-at-C11-regularity.md) C¹,¹ 无双足则正负压力位置支撑全同；球心导数均方 O(η²)，相邻异号配对方向内积均方 O(η²)，含奇异压力。
+
+- R940 已证明 [全时雅可比导界](results/R940-a-global-inverse-frame-and-Lipschitz-Jacobian-bound-on-the-142-real-pieces.md) 真142段含极点及修正短弦，R Lip<10²⁵⁰，面积输运另待面积与初径。

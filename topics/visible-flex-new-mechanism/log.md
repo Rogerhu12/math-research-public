@@ -382,3 +382,5 @@
 - 2026-12-13 23:31:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 [粗球心定位](results/R940-rolling-centers-localize-pure-pressure-even-at-C11-regularity.md) C¹,¹ 无双足则正负压力位置支撑全同；球心导数均方 O(η²)，相邻异号配对方向内积均方 O(η²)，含奇异压力。
 
 - 2026-12-13 23:32:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十七姿换网联动](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 旧解焦1.00406，十二层后.99847、同靶22.68935 ppm，活跃首尾 v=.26125。续细环。 142段初径1.493215未过，转逐片九档。
+
+- 2026-12-13 23:33:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全时雅可比导界](results/R940-a-global-inverse-frame-and-Lipschitz-Jacobian-bound-on-the-142-real-pieces.md) 真142段含极点及修正短弦，R Lip<10²⁵⁰，面积输运另待面积与初径。
