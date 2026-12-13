@@ -334,3 +334,5 @@
 * [同一三极柄第二定长凸经圈的真实有限接窗](results/R940-a-second-full-length-meridian-on-the-three-pole-screw-has-a-uniform-finite-contact-window.md)，附六个精确凸芯和额外连续核所需材料数据。
 
 - R940 已证明 [平脊预留](results/R940-the-shortened-tilted-trip-has-room-for-a-ribbon-at-the-spine.md) 改取t≤.997，初脊径<2.084，全时脊弧≥1.645则弦>1.11，非圆候选硬标>.83。续展带。
+
+- R940 已证明 [实宽平脊](results/R940-a-flat-spine-ribbon-of-prescribed-width-with-bounded-surface-and-edge-curvature.md) 有符号内距±.012，主率<1.85，边曲率<1.82，改常台不费曲率导数。续全管及真实圆角。

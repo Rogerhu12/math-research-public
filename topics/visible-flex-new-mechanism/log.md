@@ -242,3 +242,5 @@
 - 2026-12-13 09:18:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 将实盖与逐时中面前项转入 notes。续非圆母线和四盘实物。
 
 - 2026-12-13 09:20:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 [平脊预留](results/R940-the-shortened-tilted-trip-has-room-for-a-ribbon-at-the-spine.md) 改取t≤.997，初脊径<2.084，全时脊弧≥1.645则弦>1.11，非圆候选硬标>.83。续展带。 续真实加宽和圆角，圆截面仍排除。
+
+- 2026-12-13 09:22:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 [实宽平脊](results/R940-a-flat-spine-ribbon-of-prescribed-width-with-bounded-surface-and-edge-curvature.md) 有符号内距±.012，主率<1.85，边曲率<1.82，改常台不费曲率导数。续全管及真实圆角。 续胶囊截面与平行体边界。
