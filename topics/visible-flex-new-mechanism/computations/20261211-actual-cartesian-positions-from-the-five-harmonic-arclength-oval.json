@@ -69,7 +69,7 @@
   0.958,
   1
  ],
- "continuation": "Cover the entire material sphere in three consecutive angular regions after the second loss of a runner. The middle region contains the hard contact of the fifteenth layer. Check part 1 of three.",
+ "continuation": "Cover the entire material sphere in three consecutive angular regions after the second loss of a runner. The middle region contains the hard contact of the fifteenth layer. Check part 3 of three.",
  "perimeter_scale": 1.0477,
  "arclength_modes": [
   1.2862,
@@ -2267,5 +2267,5 @@
   0.000001015,
   0.000001035
  ],
- "slice": 0
+ "slice": 2
 }
