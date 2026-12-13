@@ -23,3 +23,5 @@
 - [R3197](results/R3197-a-left-witness-for-the-late-window.md) 5/8 左侧独立给出旧运动真峰 B>24.16、R2698>22.76 ppb。允许改动 2/3，保二十二姿并在整程与 R3193 全弧同时三降，首末同步加密。
 
 - [R3266](results/R3266-asymptotic-coordinates-with-rough-marks.md) 以渐近坐标和两标量测度的弱导数排除负曲率光滑片上的共同力。双接触无内点、正交、附近每号至多一线，二阶模 o(√h)，不求方向导数。
+
+- [R3156](results/R3156-ordered-native-refinement.md) R2151 原时钟上 197 钟细化真峰在 (1.5262737387,2.530153) ppb，每个正步长相对原面严格降，步长不超过 .005 时再走向任何更大步也严格降。
