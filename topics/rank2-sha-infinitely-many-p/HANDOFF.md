@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：61bf8a114a46cc64d22c9bcc9f9d5dc8048a1292
+最近读过的提交：3ae772e94f19849ee699d7e5d651bcf5094dd081
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -34,10 +34,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3147：All deep translates of the inverse-weight kernel in one usual Sha tower stabilize at rank-zero central components
-
-真逆权沙群第 $j$ 个野平移核的大小，是原平移 Selmer 阶数除以局部像阶的平方。所有 $j\ge3$ 核在深层稳定为有限群。[完整证明](results/R3147-all-deep-translates-of-the-inverse-weight-kernel-in-one-usual-sha-tower-stabilize-at-rank-zero-central-components.md)。
-
 ### R3148：Distinct polynomial weights of the original Hermite quotient and the genuine ordinary point function satisfy no algebraic recurrence
 
 固定 Hermite 物理商在不同多项式权上不满足代数递推。在相应进程条件下，真普通点商的这些解析代入在 $\mathbf C_p(s,\gamma^s)$ 上代数独立。[完整证明](results/R3148-distinct-polynomial-weights-of-the-original-hermite-quotient-and-the-genuine-ordinary-point-function-satisfy-no-algebraic-recurrence.md)。
@@ -45,3 +41,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3149：Polylogarithmic height and degree in the exact density test for the genuine Heegner point
 
 把原 $Y_b$ 余类真正全本原约化的精确密度保留固定正因子，同时将扩张次数压到 $(\log q)^{1+\epsilon}$、高度压到 $(\log q)^{3+\epsilon}$。证明用另一分裂素数处的同曲线点轨道、全标记上碰撞计数与 R3145。[完整证明](results/R3149-polylogarithmic-height-and-degree-in-the-exact-density-test-for-the-genuine-heegner-point.md)。
+
+### R3150：One genuine norm-kernel twist on the entire wild tower and every transverse support in a two-place wreath extension
+
+在野塔上以单一真范数核的 $\pi$-Selmer 群实现全部指定子位的严格核，差由范数相容真点剖分。每层另在一处及一辅助处允许分歧的圈积扩张中，所有支撑同时由真扭实现，维数各降两倍支撑大小，仍满射原 $\Sha[p]$。[完整证明](results/R3150-one-genuine-norm-kernel-twist-on-the-entire-wild-tower-and-every-transverse-support-in-a-two-place-wreath-extension.md)。

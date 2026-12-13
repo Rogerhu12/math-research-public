@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3150（One genuine norm-kernel twist on the entire wild tower and every transverse support in a two-place wreath extension）**。在野塔上以单一真范数核的 $\pi$-Selmer 群实现全部指定子位的严格核，差由范数相容真点剖分。每层另在一处及一辅助处允许分歧的圈积扩张中，所有支撑同时由真扭实现，维数各降两倍支撑大小，仍满射原 $\Sha[p]$。[完整证明](results/R3150-one-genuine-norm-kernel-twist-on-the-entire-wild-tower-and-every-transverse-support-in-a-two-place-wreath-extension.md)。
+
 - **R3149（Polylogarithmic height and degree in the exact density test for the genuine Heegner point）**。把原 $Y_b$ 余类真正全本原约化的精确密度保留固定正因子，同时将扩张次数压到 $(\log q)^{1+\epsilon}$、高度压到 $(\log q)^{3+\epsilon}$。证明用另一分裂素数处的同曲线点轨道、全标记上碰撞计数与 R3145。[完整证明](results/R3149-polylogarithmic-height-and-degree-in-the-exact-density-test-for-the-genuine-heegner-point.md)。
 
 - **R3148（Distinct polynomial weights of the original Hermite quotient and the genuine ordinary point function satisfy no algebraic recurrence）**。固定 Hermite 物理商在不同多项式权上不满足代数递推。在相应进程条件下，真普通点商的这些解析代入在 $\mathbf C_p(s,\gamma^s)$ 上代数独立。[完整证明](results/R3148-distinct-polynomial-weights-of-the-original-hermite-quotient-and-the-genuine-ordinary-point-function-satisfy-no-algebraic-recurrence.md)。
