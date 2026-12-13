@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [正盘共轭量的双负绕与两端径帽排除](results/R940-a-conjugate-pair-with-a-negative-double-winding-rules-out-even-nonradial-positive-fillings-near-the-two-pole-motion.md)。整腰边绕数−2，均面差商排除保现有上极位置附近的一切正帽共同 g，含非径及仅 C² 连续时间。两端同径延拓自动镜对称、极高均须>1.75，与管比冲突。
 - [极点中心投影的椭圆方程与强轴自碰](results/R940-a-scalar-reciprocal-equation-links-the-whole-mirror-to-the-rim-and-a-centered-collision-reverses-the-required-sign.md)。q=(X−P)水平/z 上，f=(X−P)·B/z 满足 div(cof D²(1/z)∇f)=0。旧整边距离导正排除任意正支撑镜帽。新自碰真翻边符号，G,F 度9,12，仍保全阶真条和整时管；弱镜尚须改过边比值。
 - [共 Jacobi 真条装上全时厚球，四镜整经全阶合 g](results/R940-the-common-jacobi-strips-fit-on-a-moving-thick-sphere-and-the-metric-agrees-to-all-orders-on-every-mirror.md)。实腰与两类镜经的中心双向支撑已付，K、J 固定的七参校正保三 Gram 全阶，去任意短总经长可实合开条。整时 D<2.908、reach≥.291、双标>.882、去标正，实物总面积总均曲固定。
 - [一条正径 Jacobi 解同时满足两种镜经与六坐标凸包](results/R940-a-single-positive-jacobi-profile-pays-both-planar-mirrors-the-codazzi-moment-and-the-six-coordinate-hull.md)。L=1.824，九个端值及 Codazzi 积分条件通过内映盒；新增四处剪波，八个实边点及反射严格包住整镜两场。全镜三 Gram 合至所有阶，除任意短段可取真等距开条。
