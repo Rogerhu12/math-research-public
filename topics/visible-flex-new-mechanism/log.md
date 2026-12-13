@@ -502,3 +502,5 @@
 - 2026-12-13 19:12:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 [镜面分切应力](results/R940-different-support-centers-on-opposite-sides-of-a-material-mirror.md) 对称化后镜线边界项恒零，允许半球或卦限各选中心，只查双号点；C¹,¹直段和分支二择全保留。续原运动。
 
 - 2026-12-13. [正腰与完整平柱可关于同一赤道用单盘复制闭成厚球](results/R940-a-thick-doubled-disk-with-two-positive-moving-belts-and-one-complete-flat-equator.md)。初径<3.023，管>.303，两正曲腰各给>.325D₀、中央平柱给>.314D₀。若同一张补盘能在共g下保开放竖柱领与盘内滚球，单脚高度 p_z+r|N_z|≤镜高 即全付跨镜足；已实现所有这些几何门，余在此一盘的全局共同度量。
+
+- 2026-12-13 19:18:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 [停滞迫真开片](results/R940-an-equilibrium-of-the-maximal-strain-forces-an-open-patch-of-saturated-directions.md) C²任拓扑，双号点附近必有双饱和开片或饱和直纹测地开片。允许无内点正面积集。续逼近极姿。
