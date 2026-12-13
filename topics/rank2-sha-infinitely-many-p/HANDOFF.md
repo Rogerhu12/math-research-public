@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：ded9f801bcb9370902e65fb990f05b08ed01ae7b
+最近读过的提交：f5a7ff9de5484c8b3fa4d44dfd463f86d2a2fffe
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3126：The optimal dimension of an index-square space on prescribed tame support and its injection into usual cyclic Tate–Shafarevich
-
-任意 $m\ge2$ 个所选完全分裂良处上构造 $2m-2$ 维 WC 空间，非零类加原 $\Sha[p]$ 后仍指数 $p^2$。此维数最优；一个循环 $p$ 次域即让它单射进通常 $\Sha[p]^G$，与原主部像零交。[完整证明](results/R3126-the-optimal-dimension-of-an-index-square-space-on-prescribed-tame-support-and-its-injection-into-usual-cyclic-tate-shafarevich.md)。
-
 ### R3127：The exact interchange of the two original Selmer conditions at every inverse-weight wild character
 
 强射线上的所有逆权野特征有同一剩余 Selmer 子空间，维数为 $s_A+\delta_p$，$\delta_p=\pm1$ 由原定位决定；全纯角色通常沙群的一阶维数是 $s_A-1+\delta_p$。[完整证明](results/R3127-the-exact-interchange-of-the-two-original-selmer-conditions-at-every-inverse-weight-wild-character.md)。
@@ -47,3 +43,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3129：A first Fourier term proof of simple central zeros for the eleven auxiliary cubic twists
 
 CM 域为 $\mathbf Q(\sqrt{-3})$、符号负且 $9\mid N$ 时，若 $4\mid N\le24300$ 或 $N$ 奇且 $N\le6075$，首个傅里叶项严格压住一导尾和。R3117、3121 的十一条负号辅助曲线由此有单零，全部辅助输入免用低余秩逆定理。[完整证明](results/R3129-a-first-fourier-term-proof-of-simple-central-zeros-for-the-eleven-auxiliary-cubic-twists.md)。
+
+### R3130：Prescribing every new finite Tate–Shafarevich elementary divisor in a point-stable cyclic block with trivial Galois action
+
+一条点不增长的循环 $p^a$ 塔可任意指定新增有限 $B\oplus B$（指数小于 $p^a$）的每个初等因子及其各层长度，且 Galois 对整个通常 Selmer 作用平凡。[完整证明](results/R3130-prescribing-every-new-finite-tate-shafarevich-elementary-divisor-in-a-point-stable-cyclic-block-with-trivial-galois-action.md)。
