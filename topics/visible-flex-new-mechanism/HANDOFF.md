@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：493bbeb82f9b32313ec603903c67030ca5b2c7ed。
+最近已读公开根与本题 README 的提交：c75f2af1f60b4035918a4df19e4672997efaabc6。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -11,6 +11,8 @@
 [64段全时全材161 ppm](results/R940-one-complete-motion-at-161-ppm-after-joint-in-time-focal-repair-on-the-short-cubics.md) 同一g、5,132,410,382叶全过，D₀<2.986448，管≥.298648，1−.032887/72时材>.30000102474D₀、无标>.0000369372585D₀，七网同物。尚欠1 ppm和固定输入精化。
 
 [17姿全域74与四量精确](results/R940-seventeen-whole-thick-positions-with-four-exact-integrals-and-both-displacements.md) 七层29261358叶过；面积三镜精确版84.001 ppm，管>.1000074D₀，末材>.3000204D₀、去标正。续五量和全时。
+
+[17姿第八层](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md) 74.7万变量，70.8万足共谱抽样40.6484–40.7027 ppm、焦.994801，续离网及真峰。
 
 [中央实腰六阶](notes/R940-physical-time-series-from-the-central-symmetric-sphere.md) 40/80/120角，h=.001真抽样谱3.2463→2.7368→1.9235 ppm，后两越焦；续中心和首奇场同动。
 

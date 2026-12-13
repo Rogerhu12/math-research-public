@@ -424,3 +424,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-13 06:01:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [D 复续真正曲质量](results/R940-a-full-sphere-of-positive-curvature-must-survive-complex-continuation-of-a-closed-isometric-bending.md) 实部闭浸入须付4π与4πg的逐方向门；互倒共轭拼片切口须留真椭圆片，分离全积域Goursat已除。续八盘。
 
 - 2026-12-13 06:05:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 [变倾带双正环接两整平领](results/R940-the-tilted-moving-belt-passes-through-positive-curvature-to-two-prescribed-flat-ends.md) 真实闭环面初径<2.625管>.263材>.89像正；共g过两次换号，双端f=1+.95v并有直纹公式。任1 ppm换回片迫材>.328D₀；仍缺外回程。
+
+- 2026-12-13 06:06:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[17姿第八层](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md) 74.7万变量，70.8万足共谱抽样40.6484–40.7027 ppm、焦.994801，续离网及真峰。 归拢[此前开口](notes/2026-12-13-036-open-moving-reference-and-two-flat-collars.md)。改 .github/workflows/arclength-oval-direct-physical-positions.yml 恢复七层17姿实场，另读中央姿同求奇偶前两项。
