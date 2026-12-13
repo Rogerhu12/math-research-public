@@ -65,3 +65,5 @@
 - [R3430](results/R3430-changing-the-initial-and-terminal-positions-on-b.md) B 允许初面度量改动 .025 ppb 仍有四次真降，.0035 ppb 仍有六次。给出只用一喷和端点 reach 的 .01 ppb 初始连接。
 
 - [R3463](results/R3463-narrow-the-price-on-the-rest-of-the-b-sphere-motion.md) B 末三级第 8、13 段外全程 <.430192，再排除 21 则 <.406238 ppb。第 21 段 >.400510。
+
+- [R3438](results/R3438-whole-metric-on-the-other-fifty-eight-fine-intervals.md) B 未切开的 62 段细网全程真峰在 (.78190,9.86) ppb，除两处峰区外 58 段 <1.131，去末段后 <.508。

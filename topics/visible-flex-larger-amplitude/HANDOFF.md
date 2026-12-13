@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 58a64d7fdffea57dce382dadcf93f47fd472e9a1
+Latest README comparison: cfb270981bc53e3bdcbbbba62c0d39edd6d7125c
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/08d19d8dc1a207d4e25d08c5b2fae95637421d09/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -35,3 +35,5 @@ Latest README comparison: 58a64d7fdffea57dce382dadcf93f47fd472e9a1
 [R3430](results/R3430-changing-the-initial-and-terminal-positions-on-b.md) B 允许初面度量改动 .025 ppb 仍有四次真降，.0035 ppb 仍有六次。给出只用一喷和端点 reach 的 .01 ppb 初始连接。
 
 [R3463](results/R3463-narrow-the-price-on-the-rest-of-the-b-sphere-motion.md) B 末三级第 8、13 段外全程 <.430192，再排除 21 则 <.406238 ppb。第 21 段 >.400510。
+
+[R3438](results/R3438-whole-metric-on-the-other-fifty-eight-fine-intervals.md) B 未切开的 62 段细网全程真峰在 (.78190,9.86) ppb，除两处峰区外 58 段 <1.131，去末段后 <.508。
