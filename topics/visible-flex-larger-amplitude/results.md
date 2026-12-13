@@ -59,3 +59,5 @@
 - [R3267](results/R3267-a-complete-inner-arc-on-the-five-position-reference.md) R3127 同一初面、端姿和标号，完整 [31/48,.650625] 真峰介于 1/132 和 .009999 ppb，reach >.3307。
 
 - [R3306](results/R3306-common-moving-neighborhoods-on-b.md) B 七级十四个闭邻域逐点相同且沿真实背景运动，末两级再加 5/8；十四处末级接缝全域 <.56156 ppb。
+
+- [R3205](results/R3205-two-more-clocks-and-the-next-right-quartic.md) R2698 达标弧右扩至 .72703125+2⁻³⁴，半距下降 >.02291，另接两钟共二十四姿，全程 <20.18 ppb。
