@@ -32,7 +32,7 @@
 
 [闭球刚性](results/R940-a-critical-curvature-density-point-locks-its-sign-through-every-exact-thick-sphere-motion.md)。在同一 Lipschitz 度量、同一管半径的 C¹ 连通等距族中，若一相两主率 a.e. 双饱和，整族只作刚动。正极端 Gauss 曲率的密度点锁住凹凸号，无需时间模。单个受力峰须另证落在共享度量的连通极限内。
 
-[T18改形](results/R940-a-closed-thick-sphere-movie-holds-area-total-mean-curvature-and-both-vertical-mirror-perimeters-exactly.md)全时精确共面积、总均曲与两垂镜周，初径<2.989587、管>.29921598、末双签>.8970684、体积差>.000329。可重标使全球面积密度、两完整垂镜的全部三Gram相同。五量联调待原腰真能量。[截短等距螺带](results/R940-the-truncated-exact-screw-keeps-both-terminal-marks-and-the-whole-two-sided-focal-window.md)至h=1.555、R=.905，初正宽异号双心及末正宽时间窗的七项全过。全全球共同1 ppm仍开。[全局缺口](GAPS.md)。
+[T18五量](results/R940-a-thick-closed-sphere-movie-holds-all-five-integrals-and-the-tensor-on-all-three-mirror-circles.md)全时等面积、等总均曲、三镜等周；初径<2.989383255，管>.299191547，末双签>.89706823，去标>5.99×10⁻⁷。可另配准全面积及十二镜弧的三Gram，整域1 ppm仍开。[截短等距螺带](results/R940-the-truncated-exact-screw-keeps-both-terminal-marks-and-the-whole-two-sided-focal-window.md)至h=1.555、R=.905，原正宽全过程七足零余、两材幅均过3R，多心/闭补未证。[全局缺口](GAPS.md)。
 
 ## C exact jet extension
 
