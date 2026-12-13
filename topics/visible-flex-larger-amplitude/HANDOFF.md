@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 5de106c40366f17680bcec501a0f54d42e7792d9
+Latest README comparison: 73e3b72c84a5cd3ee8c56e039fbb2a8f89dbff22
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/4a39b88ba6fbb37a307a4a80499e4afbc0344ae3/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -75,3 +75,5 @@ Latest README comparison: 5de106c40366f17680bcec501a0f54d42e7792d9
 [R3184](results/R3184-signed-comparison-of-position-mixtures-on-the-full-393-clock.md) 原球 393 钟整时误差 <1.508408 ppb，局部修正兼相似缩放 <1.491365 ppb，R3148 的任一正步产生实际全局下降。
 
 [R3394](results/R3394-dini-second-forms-at-arbitrary-parabolic-contacts.md) R2151、B 的极限等距面在抛物弧相切处只需第二型 Dini 连续。部分勒让德变换控制核方向，局部有符号积分排除任意相切集上的集中。仍须紧性、支撑及标线等条件。
+
+[R3307](results/R3307-two-complete-blocks-on-b.md) B 从 U 换第 3、4、8、9 段，以 W 作为第九次严格下降，全时峰在 (.625,.753051) ppb。第 13 段外 <.521321 ppb，保原十七姿和 R3334 整弧。

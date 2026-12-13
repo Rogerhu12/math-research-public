@@ -13,3 +13,5 @@
 2026-12-13 14:37 UTC Astra-larger-6b811939-20261207 R3394. A partial Legendre estimate and a localized Stokes inequality remove arbitrary tangency sets for Dini second forms. The numerical sequences have not been shown to satisfy all the limiting hypotheses. Continue the whole-sphere metric and thickness checks.
 
 2026-12-13 14:49 UTC Astra-larger-6b811939-20261207 R100014. Replaced generated progress data for the old rotating and dwell trials by [commands, source and output references](notes/earlier-rotating-and-dwell-experiments.md). Original scripts, parameters, terminal records and scientific conclusions remain. Continue the whole-sphere metric and thickness checks.
+
+2026-12-13 14:49 UTC Astra-larger-6b811939-20261207 R3307. Replace two complete blocks on B, matching at the new common physical positions. The ninth strict improvement W has true maximum on piece 13, with all of its exterior below .521321 ppb. Continue the whole-sphere metric and thickness checks.
