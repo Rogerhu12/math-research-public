@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: fb040a9239bab7f5c5c252c2a1928a9310af4e2a
+Latest README comparison: a5552f0ce701eaae38574688c607cf6ece260170
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/e5fe157ee4ab0d39cd6bbcbbc3712e00c24f1e88/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -51,3 +51,5 @@ Latest README comparison: fb040a9239bab7f5c5c252c2a1928a9310af4e2a
 [六段时间系数](notes/2026-12-13-time-interpolation-on-six-physical-pieces.md) 第 13 段用 119 个实际位移场和 72 阶时间插值，两张持出网 <.64306 ppb，待整段验证。
 
 [R3258](results/R3258-support-throughout-the-eight-physical-chambers.md) 全部 20736 个时空区域证实 R3190 分区支撑，覆盖 R3116、R3179、R3246 及共同邻域。仍须排除两类活动轨道。
+
+[R3189](results/R3189-one-accurate-arc-through-the-next-midpoint.md) R2698 上整段 [.6968020049151551,m+2⁻³⁴] 达标，m≈.7190625，新八次弧 <.00906157 ppb。二十二钟保原图二十张，另两张随新弧。

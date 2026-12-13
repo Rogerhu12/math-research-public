@@ -61,3 +61,5 @@
 - [R3246](results/R3246-twelve-accurate-poses-on-the-last-two-b-refinements.md) 将 5/8 加入 B 末两档，十四姿中十二姿及邻域达标，保六次全时真降与厚度，末级 1.20<M<1.424 ppb。
 
 - [R3258](results/R3258-support-throughout-the-eight-physical-chambers.md) 全部 20736 个时空区域证实 R3190 分区支撑，覆盖 R3116、R3179、R3246 及共同邻域。仍须排除两类活动轨道。
+
+- [R3189](results/R3189-one-accurate-arc-through-the-next-midpoint.md) R2698 上整段 [.6968020049151551,m+2⁻³⁴] 达标，m≈.7190625，新八次弧 <.00906157 ppb。二十二钟保原图二十张，另两张随新弧。
