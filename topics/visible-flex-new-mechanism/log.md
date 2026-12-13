@@ -404,3 +404,5 @@
 - 2026-12-13 23:54:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[620段真位置定表](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 全1826时控同表，14.7万材点92.273→91.426→90.863→89.789 ppm；焦样.99914。续换网复现初表与密验。
 
 - 2026-12-13 23:58:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 [双偏移变价](results/R940-charging-the-two-parallel-domains-removes-the-extreme-saddle-load-in-the-fixed-metric-problem.md) 正底迫真双足，或非零有界法载受1+r²K控制，在非极鞍正面积处失两侧四次门。已排仅极鞍承力。
+
+- 2026-12-13 23:58:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [长臂双K恒](results/R940-both-Gauss-curvature-masses-and-all-parallel-volumes-are-fixed-on-the-long-arm-sphere.md) [整帽展至5.90](results/R940-complete-round-sleeves-from-590-and-two-variable-width-plates-leave-one-disk-to-fill-on-the-long-arm-sphere.md)，精确盘>31，K负19.5正19.5+4π，A/M/V与面积形式恒，管>1、D₀<9.9304、材>3.052、像>.487。续补盘。

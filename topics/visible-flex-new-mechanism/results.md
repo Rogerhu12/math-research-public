@@ -469,3 +469,5 @@
 - R940 已证明 [均面积全时厚弯](results/R940-a-continuous-thick-sphere-with-exact-material-area-and-sub-ppm-integrated-half-trace.md) 中球即靶，面积形式精确，积分半迹余<.562 ppm，D₀<2.986436、管>.10003271D₀、同刻材>.30018576D₀像正；缺全谱及冻结精化。
 
 - R940 已证明 [双偏移变价](results/R940-charging-the-two-parallel-domains-removes-the-extreme-saddle-load-in-the-fixed-metric-problem.md) 正底迫真双足，或非零有界法载受1+r²K控制，在非极鞍正面积处失两侧四次门。已排仅极鞍承力。
+
+- 已证明 [长臂双K恒](results/R940-both-Gauss-curvature-masses-and-all-parallel-volumes-are-fixed-on-the-long-arm-sphere.md) [整帽展至5.90](results/R940-complete-round-sleeves-from-590-and-two-variable-width-plates-leave-one-disk-to-fill-on-the-long-arm-sphere.md)，精确盘>31，K负19.5正19.5+4π，A/M/V与面积形式恒，管>1、D₀<9.9304、材>3.052、像>.487。续补盘。
