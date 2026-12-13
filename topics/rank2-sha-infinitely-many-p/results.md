@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2805（A height gap for the ordinary points of every small alternating splitting field and rigidity of its torsor）**。有理 CM 挠子的周期和交错或对称点域的次数同为 $n$ 时，中心高度满足 $H_RH_Q\gg n^{-1-\epsilon}$，$Q$ 遍历该域所有新椭圆点。$H_R\le n^{-1/2-\delta}$ 的挠子点模有理平移至多一个。[完整证明](results/R2805-a-height-gap-for-the-ordinary-points-of-every-small-alternating-splitting-field-and-rigidity-of-its-torsor.md)。
+
 - **R2804（The liftable original Selmer classes inside a finite split norm kernel and bounded-order universal norms in the mixed tower）**。有限秩零范数核的同源核有原点、无限可提升类和全部剩余类的典范过滤。混合塔上每个通常类有有界阶相容范数原像。[完整证明](results/R2804-the-liftable-original-selmer-classes-inside-a-finite-split-norm-kernel-and-bounded-order-universal-norms-in-the-mixed-tower.md)。
 
 - **R2803（One integral good Hecke correspondence for the native Frobenius trace and a quadratically bounded shell formula without denominators）**。原 Frobenius 迹属于整好 Hecke 代数。用 $\ll q^2$ 的离水平壳，在 $q-1$ 的所有大素数部分无分母恢复原余数。[完整证明](results/R2803-one-integral-good-hecke-correspondence-for-the-native-frobenius-trace-and-a-quadratically-bounded-shell-formula-without-denominators.md)。
