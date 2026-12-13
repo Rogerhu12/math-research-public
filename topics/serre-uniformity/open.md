@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-one-determinant-matrix-on-a-moret-bailly-line**](results/R2119-one-determinant-matrix-on-a-moret-bailly-line.md) 已证明。同一 Moret–Bailly 直线全部可分解点的角计数由同一椭圆范数向量经 det(v_l,v_s)^{(p−3)(p+1)} 矩阵给出。精确秩 (p−2)²、核维 4p−3 及幂基
+
+尚缺不可分解点上的关系，整矩阵的秩未给出实际范数向量的非消失 按 Hecke 乘法律去掉双同源分解重数，改成单个五元格的带角计数
+
 [**R2119-angular-counts-as-elliptic-norms-on-a-line-of-principal-polarizations**](results/R2119-angular-counts-as-elliptic-norms-on-a-line-of-principal-polarizations.md) 已证明。固定角 z 的度数和 pm 双同源计数逐项化为同一 Moret–Bailly 直线除一个点外 p² 个主极化曲面上范数 m 的椭圆映射计数，保留微分权。用反等距图的 p² 种提升穷尽直线
 
 单点计数仍可能很大，同一直线上有多个分解点可比较 把沿不同分解点的角分布同时写成行列式幂核，并计算有限域矩阵的核与秩
