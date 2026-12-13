@@ -38,10 +38,6 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 
 ## 新增数学结论
 
-### R3270：Independent prescription of both entire finite Sha groups on fixed CM quadratic twists and arbitrarily separated positive atoms at one deeply congruent native level
-
-给定任意两有限辛 $p$ 群，可让同一非 CM 新形式及其 CM 二次扭分别以二者为完整通常主部。即使在同水平、同剩余系统的真谱内也有深浅任意分离的两项。[完整证明](results/R3270-independent-prescription-of-both-entire-finite-sha-groups-on-fixed-cm-quadratic-twists-and-arbitrarily-separated-positive-atoms-at-one-deeply-congruent-native-level.md)。
-
 ### R3271：Stable joint global divisibility of the two true Heegner rows and nearly full division fields of two actual points
 
 两真 Heegner 行的联合全局整除稳定，两个实际点的除点域具有统一的近满性。[完整证明](results/R3271-stable-joint-global-divisibility-of-the-two-true-heegner-rows-and-nearly-full-division-fields-of-two-actual-points.md)。
@@ -49,3 +45,7 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 ### R3272：Twice the study precision is exactly enough for a single split Kolyvagin derivative to return the full original point in both inertia groups
 
 单枚分裂 Kolyvagin 导数用两倍研究精度在两个惯性群中恢复全部原点，阈值精确。[完整证明](results/R3272-twice-the-study-precision-is-exactly-enough-for-a-single-split-kolyvagin-derivative-to-return-the-full-original-point-in-both-inertia-groups.md)。
+
+### R3273：A fixed inert prime and the relative density of minimal rank-zero central values in the entire split raising progression
+
+先固定任一合格惰素 $r$，在整个原分裂升层条件内，真双正秩零中心达到完整最小值的 $q$ 有相对密度至少 $(1-1/p)^2(1-2/p)(1-2/(p-1))$（$a>\mu_E$）。两个有向迹独立，其余提升障碍为固定矩阵加均匀交替矩阵。[完整证明](results/R3273-a-fixed-inert-prime-and-the-relative-density-of-minimal-rank-zero-central-values-in-the-entire-split-raising-progression.md)。
