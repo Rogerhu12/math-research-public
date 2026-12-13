@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-serre-uniformity-over-the-rationals-by-a-common-radical-estimate**](results/R2119-serre-uniformity-over-the-rationals-by-a-common-radical-estimate.md) 已证明。对所有无 CM 的有理椭圆曲线证明存在绝对异常素数上界。用同一非裂正规化子标记集合覆盖两类椭圆值，推出全高度 5/6，再接仓库中的整数根基证明，得到 11/12 的矛盾。
+
+主目标的论证已闭合，尚需列明显式常数与精确的适用范围。未证明最优界 37。 写明截面代价、分裂素供给、三重参数和全部异常有理高度的显式上界。
+
 [**R2119-integer-radical-inequalities-with-the-full-formal-proof-sources**](results/R2119-integer-radical-inequalities-with-the-full-formal-proof-sources.md) 已证明。已收齐并纳入整数 abc 经典版和有效版两套 Lean 证明的全部 585 个非 Mathlib 依赖源文件，明确指数 11/10 和对数阈值特化。
 
 需把两项已给源码的整数不等式接到全部原曲线的局部估计，并核实截面与常数。 给出正规化子共轭基的统一证明和显式常数，逐步闭合绝对素界。
