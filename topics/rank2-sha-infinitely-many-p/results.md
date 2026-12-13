@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3238（Simultaneous rank-one modular visibility over the rationals of the entire original usual Sha at any finite depth）**。指定的整个原截群初等基在同层的单负号秩一模因子上由有理点逐项实现。通过同源粘合得固定曲线闭嵌入，使通常群的核恰为原 $\Sha[p^a]$。[完整证明](results/R3238-simultaneous-rank-one-modular-visibility-over-the-rationals-of-the-entire-original-usual-sha-at-any-finite-depth.md)。
+
 - **R3237（A common heat primitive for the supersingular graph polynomials and paired terminal coefficients at both types）**。惯性图拉回多项式倒序并缩放后，恰为同一有理热原函数截断。再作两次固定 Euler 逆，在两型素数处至 $2r$ 均整，$r,2r$ 两项相差显式单位、同测原首导单位性，中间整块由低块恢复，紧随一项必恰有一位分母。三函数有同一复自然边界。[完整证明](results/R3237-a-common-heat-primitive-for-the-supersingular-graph-polynomials-and-paired-terminal-coefficients-at-both-types.md)。
 
 - **R3236（Prescribed inert Kolyvagin lines separate the six supersingular returns individually and the old frame forces a second inert zero）**。任意指定的惰 Kolyvagin 线组中恰有六个同步六根标记可使指定次数返回，每个仅一次，旧标架还强迫另一惰零。[完整证明](results/R3236-prescribed-inert-kolyvagin-lines-separate-the-six-supersingular-returns-individually-and-the-old-frame-forces-a-second-inert-zero.md)。
