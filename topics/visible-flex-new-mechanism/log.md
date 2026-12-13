@@ -140,3 +140,5 @@
 - 2026-12-13 07:08:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [D 高U球两整真帽接成整环](results/R940-two-isometric-corridors-join-both-complete-caps-of-a-tall-closed-moving-U-through-one-negative-and-one-flat-side.md) D₀<5.20、全管>.53、双幅>1.61/.10，逐材面积、极距、体积、总均曲同守，整帽与负、平双廊精确；余两盘互镜。
 
 - 2026-12-13 07:09:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 [七投影中标架](results/R940-a-tilted-midpoint-excludes-all-thick-closed-fillings-of-the-revised-bends-at-one-thousand-ppm.md) 改角 .47 版在 0、17/24 仍排任闭补 .001。斜五弯中点对臂 5π/16，10793 叶无余；更换引带为 .60。
+
+- 2026-12-13 07:13:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 [高U再插固定整横环](results/R940-a-rigid-transverse-annulus-and-a-plane-of-independent-end-translations-on-the-tall-U.md) 左右帽相对中央环精确平移，右端(1.6125t,0,−1.6125t)，另开二维平移小窗。D₀<5.20、管>.53、双幅≥1.6125和>.11，余四镜盘只补一块。
