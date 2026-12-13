@@ -38,10 +38,6 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 
 ## 新增数学结论
 
-### R3218：Two inert primes determine every original residual anticyclotomic elementary divisor from the exact Katz degree distribution
-
-两枚惰素的除惯性 Katz 次数分布经几何分布反卷积恢复全部原反圆分剩余初等因子。任取成对 Smith 块的子集均可由指定评价切除，并在充分深的全部野层确定留下的真主部。[完整证明](results/R3218-two-inert-primes-determine-every-original-residual-anticyclotomic-elementary-divisor-from-the-exact-katz-degree-distribution.md)。
-
 ### R3219：Reciprocal Gauss cancellation and the local different reduce the height of integral augmentation-one denominators to linear depth
 
 利用互反 Gauss 乘积、逐层不同理想和局部校准，真轨道商可取增广一的整表示，所有复嵌入的分子与分母系数同时为 $O(bp^{b+2}\log p)$。[完整证明](results/R3219-reciprocal-gauss-cancellation-and-the-local-different-reduce-the-height-of-integral-augmentation-one-denominators-to-linear-depth.md)。
@@ -49,3 +45,7 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 ### R3220：An exact norm-$p$ denominator on every faithful Stickelberger shell and an archimedean regulator bound for the fixed Heegner points
 
 每一真实忠实壳的 Stickelberger 标量的既约分母恰一枚范数 $p$ 的素理想。由此得到固定曲线真点高度的各壳几何均值下界和全局整除下的附加因子。[完整证明](results/R3220-an-exact-norm-p-denominator-on-every-faithful-stickelberger-shell-and-an-archimedean-regulator-bound-for-the-fixed-heegner-points.md)。
+
+### R3221：One irreducible family of rational binomials reads the native contacts simultaneously at all ordinary primes
+
+一族固定有理二项式 $X^{3k}-Z_k$ 不可约，分裂域仿射群指数至多二，根高至多 $\tfrac12\log k+O(1)$。所有 $p-1\mid k$ 的大普通素数同时有唯一主单位根，距一赋值精确为原权值赋值减 $v_p(k)$。任意有限多个 $d_p<4$ 的素数在同一权有局部幂失败。[完整证明](results/R3221-one-irreducible-family-of-rational-binomials-reads-the-native-contacts-simultaneously-at-all-ordinary-primes.md)。
