@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2885：Moving just one horizontal line gives an exact order drop and recovers the complete prime-angle Artin projection
-
-只移动原 CM 水平轴中的一条，将两种保留方式的差按整个阶 $p$ 标签求和。所得列表增广恰为原值的 $2q$ 倍，非零时增广阶恰比原 Artin 表低一，且已知 Eisenstein 读数即能三角反求原投影。适用于所有正则 $p\mid q-1$，短族不再有三项单位根例外。[完整证明](results/R2885-moving-just-one-horizontal-line-gives-an-exact-order-drop-and-recovers-the-complete-prime-angle-artin-projection.md)。
-
 ### R2886：A quadratic sign center for prescribed splitting of the entire usual group without extra marking depth
 
 虚二次符号中心配逆标记，在次数 $2p^{2m}$ 的单域普通类群中保留完整 $\Sha[p^m]$ 之商，全部 $q\le2p-4\sqrt p$ 及坏处可同层全裂；放宽二处时还保留一枚满阶旧点因子。[完整证明](results/R2886-a-quadratic-sign-center-for-prescribed-splitting-of-the-entire-usual-group-without-extra-marking-depth.md)。
+
+### R2887：Private exterior primes of the full native multiples and a height bound uniform in all product exponents
+
+固定多枚强素余因子时，几乎所有强素 $q$ 的真复合层各自有只在该行出现的外素赋值，所有整数指数同时有 $q(\log q)^{(2+\sqrt3)/6-1}$ 乘指数绝对值之和的高度下界。[完整证明](results/R2887-private-exterior-primes-of-the-full-native-multiples-and-a-height-bound-uniform-in-all-product-exponents.md)。
