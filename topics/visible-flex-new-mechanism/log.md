@@ -498,3 +498,5 @@
 - 2026-12-13 19:10:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[从十七姿运输](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 站14和4新目标残余.000973与.001678，两焦越界。续同改全部十七实姿。
 
 - 2026-12-13 19:11:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 [真长运动无整球中心](results/R940-three-stations-of-the-long-movie-have-no-star-center.md) 2、4、6站反极支撑均负。续分镜中心。
+
+- 2026-12-13 19:12:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 [镜面分切应力](results/R940-different-support-centers-on-opposite-sides-of-a-material-mirror.md) 对称化后镜线边界项恒零，允许半球或卦限各选中心，只查双号点；C¹,¹直段和分支二择全保留。续原运动。

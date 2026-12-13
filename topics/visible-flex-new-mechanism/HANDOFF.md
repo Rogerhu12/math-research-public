@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：1b04ab721d4cb981d92856b38e83e7b13fbaa582。
+最近已读公开根与本题 README 的提交：f5f5872e5c036fed5a6aac6c03c4d185b2fc6fbb。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -22,7 +22,7 @@
 
 [平腰自动转真变像](results/R940-automatic-transfer-to-changing-images-for-one-negative-belt-and-a-planar-waist.md) 单负带平腰光滑旋转度量球保图册、算术隙和非圆正极即可，免核和光程导数测试。光程退化时允许预改静母；全时同g。续大静母。
 
-[十五层五姿](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 在.16041875重见旧峰1.15896，1289666点实改后.946603 ppm。续全材料与加姿。 [分支消去端点项](results/R940-branching-or-linear-opening-at-the-end-of-a-saturated-segment.md) C¹,¹极姿两端固定变分。上号非负Kg领或下号Kg≤−r²/R²领迫饱和出口唯一且伸长差线性开。续排应力。 [原142段真降峰](results/R940-physical-descent-at-the-original-fixed-metric-on-the-actual-142-piece-motion.md) 十七腰与五腰两组内均独立。原g与中心不改可任有限次严格降全时峰，保三成和全管。缺定量。
+[十五层五姿](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 在.16041875重见旧峰1.15896，1289666点实改后.946603 ppm。续全材料与加姿。 [镜面分切应力](results/R940-different-support-centers-on-opposite-sides-of-a-material-mirror.md) 对称化后镜线边界项恒零，允许半球或卦限各选中心，只查双号点；C¹,¹直段和分支二择全保留。续原运动。 [原142段真降峰](results/R940-physical-descent-at-the-original-fixed-metric-on-the-actual-142-piece-motion.md) 十七腰与五腰两组内均独立。原g与中心不改可任有限次严格降全时峰，保三成和全管。缺定量。
 
 [任意有限维位置空间](results/R940-finite-spatial-span-permits-only-finitely-many-marked-isometries-of-any-closed-surface.md) 任意闭面固定g在任意有限维空间仅有限个保标刚体类，含复规范解。真弯必无限秩；留加密新场。
 

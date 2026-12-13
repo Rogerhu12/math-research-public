@@ -288,3 +288,5 @@
 - R940 已证明 [分支消去端点项](results/R940-branching-or-linear-opening-at-the-end-of-a-saturated-segment.md) C¹,¹极姿两端固定变分。上号非负Kg领或下号Kg≤−r²/R²领迫饱和出口唯一且伸长差线性开。续排应力。
 
 - R940 已证明 [真长运动无整球中心](results/R940-three-stations-of-the-long-movie-have-no-star-center.md) 2、4、6站反极支撑均负。续分镜中心。
+
+- R940 已证明 [镜面分切应力](results/R940-different-support-centers-on-opposite-sides-of-a-material-mirror.md) 对称化后镜线边界项恒零，允许半球或卦限各选中心，只查双号点；C¹,¹直段和分支二择全保留。续原运动。
