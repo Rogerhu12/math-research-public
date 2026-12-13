@@ -37,6 +37,8 @@
 
 ## C exact jet extension
 
+[混投影面积与闭边领增量](results/R940-mixed-projections-of-the-marked-boundary-add-a-full-collar-cost-even-at-one-ppm.md)。已证含1ppm，A₀(D)≥|∮x₁dy₀|/k+.274 Pr，另有全姿联合二式。平衡物原中带迫完整初面积>155.5，实际<100。 续改两张初盖几何与面积，或重排截框运动。
+
 [截面整面积分布固定的反弯闭球](results/R940-a-balanced-folding-sphere-with-fixed-section-areas-fixed-volume-and-a-common-material-area-form.md)。已证 D₀<9.86、管≥1、末材>3、去标>1.08。全高各截面积周长与整物面积体积总均曲恒，逐材面积元、各层弧长固定。中带和两回头共 g，余双盖与单剪切。 续在两盘上消去剪切，改造角段。
 
 [整族等长非平面闭测地线穿过两号曲率](results/R940-a-whole-annulus-of-equal-length-closed-geodesics-crossing-both-curvature-signs-on-a-moving-thick-sphere.md)。已证斜入共 g 网的等时波前可扫两条静回头，满环真等距面积>13.4，只余两盘。任一条闭线穿两号 K 且自身材>3，整球 D₀<9.91、管≥.995、去标>1.08。 续让波前转向盖中，闭合两张欠盘。
