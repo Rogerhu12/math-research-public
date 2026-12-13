@@ -43,15 +43,15 @@ jobs:
           mkdir -p annulus
           unzip -p parent.zip 'pivot-3.npz' > 'annulus/pivot-3.npz'
           echo '3ad625aa350f0408b60da92c38245fff10f91a4bc0d835a37107c69ffc2c0f6a  annulus/pivot-3.npz' | sha256sum -c -
-          id=16659617444
+          id=16651200464
           for delay in 0 60 180 420 960 1800; do
             sleep "$delay"
             if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > previous.zip; then break; fi
           done
-          echo '9e9bee972287c60731d8e7c94a526f8ffdbd78b5b03e3ce1186d48e86c4da00b  previous.zip' | sha256sum -c -
+          echo 'c224ff46191e38762af77ab2beea2588504f84b0ab2ec38171870c93baeabe85  previous.zip' | sha256sum -c -
           unzip -p previous.zip 'local-0.npz' > 'annulus/local-0.npz'
-          printf '%s  %s\n' '4b8bb2ac014e5caa0019bccaa40c7c76fe58de144c1cf622fda9bb3b6d782468' 'annulus/local-0.npz' | sha256sum -c -
-      - name: Resolve both focal signs and the actual seventeen-pose metric obstruction after both coupled corrections
+          printf '%s  %s\n' '6dfad8232a62c4751a44d6d31e953431c56038243f3350fee1d58e16810356b4' 'annulus/local-0.npz' | sha256sum -c -
+      - name: Enclose mean curvature, area and mirror periods with a full first variation
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
