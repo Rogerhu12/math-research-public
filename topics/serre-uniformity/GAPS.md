@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-the-dyadic-half-line-test-by-a-weight-one-theta-derivative**](results/R2119-the-dyadic-half-line-test-by-a-weight-one-theta-derivative.md) 已证明。p≡7 mod 8 的二进单线形式坐标等于 γ⁻¹(h₁(ΠL)+res(a/2)·h₀(ΠL))，h₀,h₁ 只用特征二权一 theta 形式，在深盘只需其一阶项
+
+须从所有 p 直线的一阶系数中读出同一标记的各半和关系
+
 [**R2119-one-calibration-for-all-dyadic-sources-in-the-conductor-two-block**](results/R2119-one-calibration-for-all-dyadic-sources-in-the-conductor-two-block.md) 已证明。p≡7 mod 8 在 2 扭好超奇异，若严格类为零，导子二块的全部三列必按 eχ(a) 比例变化，高斯点全零。至多 log₃h 个 CM 迹即可统一校准
 
 相邻两列是否真带来独立约束须在同一个 2 进特殊纤维上验证

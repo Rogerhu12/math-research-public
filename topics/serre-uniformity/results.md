@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-the-dyadic-half-line-test-by-a-weight-one-theta-derivative**](results/R2119-the-dyadic-half-line-test-by-a-weight-one-theta-derivative.md) 已证明。p≡7 mod 8 的二进单线形式坐标等于 γ⁻¹(h₁(ΠL)+res(a/2)·h₀(ΠL))，h₀,h₁ 只用特征二权一 theta 形式，在深盘只需其一阶项
+
 - [**R2119-one-calibration-for-all-dyadic-sources-in-the-conductor-two-block**](results/R2119-one-calibration-for-all-dyadic-sources-in-the-conductor-two-block.md) 已证明。p≡7 mod 8 在 2 扭好超奇异，若严格类为零，导子二块的全部三列必按 eχ(a) 比例变化，高斯点全零。至多 log₃h 个 CM 迹即可统一校准
 
 - [**R2119-simultaneous-support-of-a-small-value-on-actual-coefficient-pairs**](results/R2119-simultaneous-support-of-a-small-value-on-actual-coefficient-pairs.md) 已证明。有实际偶号 λ=χ₁χ₂、Wλ≥X^ν 且 Dλ 多项式时，每个多项式系数对的两行列式正核必须包含小归一化值的角色。两域各有两系数即无此退化，一域有两系数则另一域被钉住
