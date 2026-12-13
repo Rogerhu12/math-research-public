@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3029：The primitive differential of each ordinary optimal quotient costs at most one digit at the study prime
-
-普通最优商在研究处的原归一微分与良约化 Néron 本原微分至多差一个 $p$。损失一位恰当乘性 Tate 子模的映射模 $p$ 为零。两行损失均与层数无关。[完整证明](results/R3029-the-primitive-differential-of-each-ordinary-optimal-quotient-costs-at-most-one-digit-at-the-study-prime.md)。
-
 ### R3030：One translated first moment detects every projective ray digit and the exact additive Fourier denominator of the complete inverse weights
 
 平移一的完整第一矩在所有层单独定义全比值域，Galois 差精确读同余深度。所有加法移位卷积在增广点表上有分式行列式净分母 $p^{b(p-2)}$。[完整证明](results/R3030-one-translated-first-moment-detects-every-projective-ray-digit-and-the-exact-additive-fourier-denominator-of-the-complete-inverse-weights.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3031：The exact fiber sum left out by every common-level slope comparison at an arbitrary number of successive conductors
 
 共同斜率比较在任意多连续导子上的余项可于预先指定的全部斜率消失，但沿完整纤维下推恰给 $16^k$ 倍旧相关表。[完整证明](results/R3031-the-exact-fiber-sum-left-out-by-every-common-level-slope-comparison-at-an-arbitrary-number-of-successive-conductors.md)。
+
+### R3032：Uniform sparsity in arbitrary angular cosets and central-value weighted equidistribution of the actual moving study Frobenius phases
+
+短导子内任意角类中去短向量后，中心值和有幂节省。实际移动 Frobenius 相位在中心值加权下仍联合均匀，并独立于固定旧 Poisson 相位。[完整证明](results/R3032-uniform-sparsity-in-arbitrary-angular-cosets-and-central-value-weighted-equidistribution-of-the-actual-moving-study-frobenius-phases.md)。
