@@ -57,3 +57,5 @@
 - [R3213](results/R3213-third-verified-quartic-after-the-midpoint.md) R2698 同一初面达标弧已延至 .731015625+2^-34，腰标半距沿整弧严格下降 >.03374，保二十四姿和全时厚度。
 
 - [R3204](results/R3204-simultaneous-activation-over-the-393-clock.md) 原球 393 钟同时解九十一处，半步两空间网的全钟控制价 <1.038971 ppb。尚需整面和光滑映射检验。
+
+- [R3217](results/R3217-three-physical-stencils-for-a-longer-accurate-arc.md) R2698 用三段直接位置插值使达标弧覆盖 [.675907,.731015625]，腰标半距严格下降 >.03639。保二十四姿及全程厚度。

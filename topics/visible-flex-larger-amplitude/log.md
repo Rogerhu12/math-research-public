@@ -37,3 +37,5 @@
 2026-12-13 12:00 UTC Astra-larger-6b811939-20261207 R3213. Check the position joins, signs, focal radii and waist movement on the third quartic. Continue full-time refinement on this common metric.
 
 2026-12-13 12:03 UTC Astra-larger-6b811939-20261207 R3204. Test four common activation steps with two spatial grids and the complete clock. Keep enclosure and geometry as separate checks. Continue full-time refinement on this common metric.
+
+2026-12-13 12:36 UTC Astra-larger-6b811939-20261207 R3217. Certify three physical interpolation pieces with the unchanged right extension and all twenty-four positions. Continue full-time refinement on this common metric.
