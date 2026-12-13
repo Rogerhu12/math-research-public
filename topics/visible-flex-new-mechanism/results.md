@@ -322,3 +322,5 @@
 - R940 已证明 [单动深盘的六标与完整平环](results/R940-a-single-moving-hairpin-and-a-rigid-upper-disk-force-a-379-unit-marked-displacement-on-a-thick-sphere.md) 四个盘缘标、盘心和顶极迫材差>3.79。完整公共刚顶盖只余一环，原返路亦实证太短。
 
 - R940 已证明 [鞍腰双列谱移](results/R940-a-second-family-of-Airy-phases-for-a-waist-interchanging-the-two-sides.md) 换侧四分移两类频率可同时降有限维，第二列相移由5/72和同一体积分给出。续非平腰整球。
+
+- R940 已证明 [两套十二层离格硬点](results/R940-two-off-grid-obstructions-for-twelfth-fields-in-the-five-position-search.md) 240场全局至少1.2450187 ppm且管≤.09904892D₀，315场至少1.0560046 ppm。须改实场。
