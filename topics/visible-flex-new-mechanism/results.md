@@ -424,3 +424,5 @@
 - [All moving original and return pieces share a connected outer boundary throughout the screw motion](./results/R940-a-positive-width-material-arm-with-six-terminal-rigid-motion-controls-attaches-to-the-revised-screw.md#the-complete-original-rolling-test-has-returned). Native 49036682817 passed all sixteen original pitch sections and 14,360,428 pair visits. The single positive material width is uniform over all time. The closed common-metric completion remains open.
 
 - R940 已证明 [64段全时全材161 ppm](results/R940-one-complete-motion-at-161-ppm-after-joint-in-time-focal-repair-on-the-short-cubics.md) 同一g、5,132,410,382叶全过，D₀<2.986448，管≥.298648，1−.032887/72时材>.30000102474D₀、无标>.0000369372585D₀，七网同物。尚欠1 ppm和固定输入精化。
+
+- [同一厚闭球全程精确保持五个积分量](results/R940-a-thick-closed-sphere-movie-holds-all-five-integrals-and-the-tensor-on-all-three-mirror-circles.md)。初径<2.989383255、整管>.299191547，末双材幅>.89706823、去标>5.99×10⁻⁷。完整面积密度与十二条镜弧的全部度量可在同一材料图上精确配准。另一[截短螺带](results/R940-the-truncated-exact-screw-keeps-both-terminal-marks-and-the-whole-two-sided-focal-window.md)以32个连续时间区、27,873,498访证实整条正宽开带的七项全过；闭补待证。
