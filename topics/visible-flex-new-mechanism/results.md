@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [一处真圆穿任多正负带](results/R940-one-round-orbit-propagates-across-every-simple-change-of-curvature-on-a-C2-closed-surface.md)。$C^2$ 闭球或斜环面，任多简单变号口，或 $|R′|<1$ 的单调缓接零与平段。单个圆纬或正区圆弧使整角钟成为空间旋转。
 - [四分转腰高差低于 .27D](results/R940-one-sign-of-waist-torsion-keeps-the-alternating-height-axes-below-twenty-seven-percent.md)。一负带、腰投影凸，腰混项在一象限单号即成立，不限抛物圈号、子午上行。若腰高差达 .3D，反号扭率加权双积分须 $>.08D$。
 - [一处真圆迫整钟刚](results/R940-one-round-orbit-or-a-round-positive-subarc-forces-the-entire-circle-action-to-be-rigid.md)。$C^2$ 等距闭球或环面，内在转钟仅一负带、两简单抛物圈。任一整纬为真圆，或正区一纬含开圆弧，即整钟是空间旋转。
 - [三成双轴的负带加权积分与正帽欠量](results/R940-a-weighted-acceleration-test-and-a-required-positive-cap-integral-for-a-thirty-percent-waist.md)。单负带长 S，若 $\int(1.23-.23s/S)R″\le1.112S R″(0)$，则轴差 $3r$ 迫长轴正帽转角积分补 $>.012r$，整面仅 $C^2$。
