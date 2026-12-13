@@ -441,3 +441,5 @@
 - [任意亏格反刚双口、同心球面截和有效新增口的管半径代价](results/R940-invariant-sphere-cuts-and-the-true-inradius-price-of-an-extra-planar-mouth.md)。三个口镜共过一点则整球截真实转数可验；一截连通且穿至少两真口即排。三叉作X/(1+εz)的全部正则倾角仍排。小于R内径的真平口必是全局图盘，真高≤R−√(R²−d²)，两端都可无冲突平填，不能修复原三口。单反刚载体若真变，任意亏格g均需至少三内口、负曲总量≥4π(g+2)。
 
 - 已证明 [全有向法路球价](results/R940-the-angular-momentum-of-the-normal-path-adds-a-real-shoulder-length-cost.md) 两弯实翼原钟全向价<3.15，初路<3.19416而末强迫>3.2330，原上肩谱>12000 ppm。保末标须改初盖。
+
+- 已证明 [真动弯再跨两整经](results/R940-a-second-and-third-complete-transverse-annulus-crossing-the-changing-bends-of-the-thick-sphere.md) 保65.1负同g与双宏管三积分，首弯内外反号实墙各添长>16.30闭测地环带。原高标不锁，余八盘。
