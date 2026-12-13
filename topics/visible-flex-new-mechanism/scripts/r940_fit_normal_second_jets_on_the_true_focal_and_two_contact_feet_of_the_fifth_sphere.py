@@ -402,6 +402,9 @@ def run(orig, winner, grid, contact, r, folder):
         return normals[t]
     def change(t,W,co):
         return np.einsum('pkj,k,ka->pja',W,hull.temporal(t,knots)@co,directions(t),optimize=True)
+    if json.loads(settings.read_text()).get('combine_the_two_attained_principal_worlds_with_independent_time_gains'):
+        from r940_combine_the_two_attained_principal_covector_worlds_of_the_fifth_sphere_by_independent_time_gains import run as combine_time_gains
+        return combine_time_gains(orig,grid,contact,r,folder,archive_root,design,mode,knots,times,labels,patch_basis,change)
     def candidates(t,q,co,g):
         return orig(t,q)+g*change(t,patch_basis(q,design),co)
     path=Path(folder)/'fifth-sphere-free-normal-jets-on-the-actual-ordered-foot-eighth-step.json'

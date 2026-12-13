@@ -201,6 +201,10 @@
     {
       "id": 16641045343,
       "sha256": "cb1ac67716580fc9bff14c7a54095bc5de075848e6b7b369fbd625421c3e7f54"
+    },
+    {
+      "id": 16647776343,
+      "sha256": "7ec840b265b56df1ed1d670953ab1c317928ca3c5824470e674418a0419baab1"
     }
   ],
   "repair_broad_physical_sites": true,
@@ -369,6 +373,10 @@
     {
       "id": 16641045343,
       "sha256": "cb1ac67716580fc9bff14c7a54095bc5de075848e6b7b369fbd625421c3e7f54"
+    },
+    {
+      "id": 16647776343,
+      "sha256": "7ec840b265b56df1ed1d670953ab1c317928ca3c5824470e674418a0419baab1"
     }
   ],
   "restored_environment_layers": 35,
@@ -407,5 +415,6 @@
   "couple_all_cap_values_and_first_jets_at_the_fifth_sphere_cylinder_feet": true,
   "use_attained_cylinder_sixteenth_and_sparse_bounded_world_jets": true,
   "continue_the_plain_sparse_full_gain_with_cubic_neighboring_world_jets": true,
-  "continue_the_recentered_cubic_world_on_its_attained_principal_focal_covectors": true
+  "continue_the_recentered_cubic_world_on_its_attained_principal_focal_covectors": true,
+  "combine_the_two_attained_principal_worlds_with_independent_time_gains": true
 }
