@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3041：A purely global Heegner divisibility criterion and the two localization factors in the original Selmer module
-
-单独的全局 Heegner 指数因子 $T\nmid h$ 即等价原通常主部有限，即真迹相容点在整个全局迹模中不被 $s-\gamma$ 整除。原 Selmer 对偶有两端 $\Lambda/g$ 与 $J/g$ 的整过滤，中间通常群对偶的秩和中心长度分别为 $2\lambda(h)$ 和 $2\operatorname{ord}_T h$。[完整证明](results/R3041-a-purely-global-heegner-divisibility-criterion-and-the-two-localization-factors-in-the-original-selmer-module.md)。
-
 ### R3042：Simultaneous central units for the original quadratic twist and the weight-four CM companion on a Chebotarev set of density one sixty-fourth
 
 权 $5/2$ 的显式 theta 级数以高斯奇坐标的模三条件给 $\eta(3z)^8$ 的二次扭中央值非零。结合亚凸、环类域与二下降，在密度 $1/64$ 的集合上该中央值和原曲线二次扭中央值同时为研究素数单位。[完整证明](results/R3042-simultaneous-central-units-for-the-original-quadratic-twist-and-the-weight-four-cm-companion-on-a-chebotarev-set-of-density-one-sixty-fourth.md)。
+
+### R3043：A fixed comparison prime recovers all original angular coefficients with one integral denominator for every conductor
+
+一枚固定比较素数的两个水平标记给原角表上的两个平方差算子。有限平移整组合恢复 $(\ell-1)^3$ 倍全表，分母与导子和精度无关。[完整证明](results/R3043-a-fixed-comparison-prime-recovers-all-original-angular-coefficients-with-one-integral-denominator-for-every-conductor.md)。
