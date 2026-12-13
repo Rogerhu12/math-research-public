@@ -438,3 +438,5 @@
 - R940 已证明 [旅行U弯整圈门](results/R940-turning-a-straight-leg-into-a-fixed-section-bend-costs-over-two-thousand-ppm.md) 直腿5.3→.1、弯半径2.05，同周长圆或扁截面任重标迫e>.002。可换初腿或围长。
 
 - [让两端切方向先走真测地可把近弦窗推至√12 r，并严排当前高滑闸](results/R940-opposed-tangent-extensions-create-an-intrinsic-shortcut-beyond-two-radii-and-exclude-the-high-translating-gate.md)。高带两标初内距<.833、后弦>1.055，故任同g误差>.23。所有原始硬脚的短弦链曾经同时通过，缺盘内强制出现的新足仍须计；应改受件或换刚转共同端。
+
+- R940 已证明 [厚球材料热流](results/R940-a-uniform-short-time-material-heat-flow-for-all-the-nearly-isometric-thick-spheres.md) 任光滑实物短时形和管不变，误多Ct，C⁰近C¹极限可调成导数一致近，毋需曲率导数界。续接全时下降。
