@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3174（A common procyclic extension carrying primitive regular point modules from every original rational direction at all ordinary nonexceptional primes）**。同一循环群在首邻纤维上单传递，在各非异常大普通素数的每层用有理点整范数给出满秩正则点子模，有有限数域见证。无限共同基域保持原点整饱和与原通常 Selmer 平移群。[完整证明](results/R3174-a-common-procyclic-extension-carrying-primitive-regular-point-modules-from-every-original-rational-direction-at-all-ordinary-nonexceptional-primes.md)。
+
 - **R3173（Rigidity of the primitive source and the exact single-prime cost of a spurious central order）**。满足所有旧分配律的有理函数自动只有简单扭点极，恰为原 $G$ 在许可素理想生成元下的膨胀多项式，支撑限于 $A[90]$ 时仅原直线。额外中心阶由增广精确读取至二，两变量时任意阶均准确。只增一素理想且保旧主部与前 $d$ 阶正展开时，多出 $h$ 阶中心零的最小额外导子指数为 $h+d$。[完整证明](results/R3173-rigidity-of-the-primitive-source-and-the-exact-single-prime-cost-of-a-spurious-central-order.md)。
 
 - **R3172（A single ordinary smoothing and summable inert radius loss still force the full archimedean Gevrey order of a genuine CM pole）**。普通处仅一次整平滑，惯性处允许可求和的半径损失，仍迫使真正的 CM 极点的 Hurwitz 矩有至少一阶的复 Gevrey 增长。[完整证明](results/R3172-a-single-ordinary-smoothing-and-summable-inert-radius-loss-still-force-the-full-archimedean-gevrey-order-of-a-genuine-cm-pole.md)。
