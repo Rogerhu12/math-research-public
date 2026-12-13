@@ -263,4 +263,4 @@
 
 - 2026-12-13 09:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 B [整圈对三极及两实压缩盘](results/R940-the-second-convex-meridian-clears-all-three-poles-and-its-compression-disk-stays-on-one-side-of-the-first.md)。新圈对三极余0、两盘净分离>.15050719；正接原螺线全部物理站。
 
-- 2026-12-13 09:45:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿补六位](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md.md) 九层弦起步另添三层仍467–12145 ppm；六焦均超，首段两峰内移至.094及.123。改全三姿梯度。
+- 2026-12-13 09:45:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿补六位](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 九层弦起步另添三层仍467–12145 ppm；六焦均超，首段两峰内移至.094及.123。改全三姿梯度。
