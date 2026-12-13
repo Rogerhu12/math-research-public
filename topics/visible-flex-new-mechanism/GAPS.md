@@ -24,6 +24,8 @@
 
 [两张真实返环的共形模数、两端谐角及内域面积必须同步](results/R940-two-physical-annuli-must-match-their-boundary-harmonic-clocks-and-area-transport-at-one-ppm.md)。β=.37 大盘配对在 1 ppm 下，真环宽差和两端谐角均值差都须小于 0.000004241，两圈非恒角位移合计均方根小于 0.00000368 弧度；可先用少数谐模筛真实外形，再用同一谐扩展注册检验形变。
 
+[一张真大宏闭球能用自由环上的两个开区控制全部有限谐钟](results/R940-a-single-physical-macroscopic-two-disk-sphere-can-control-all-finite-harmonic-rim-data-on-its-free-annulus.md)。在 β=.37 两盘物的真实平领加一个固定混合二喷小图，保 D₀<9.99、reach>1、材幅>3.01 和硬标距离测试。对每姿的真环模数与双边谐角，紧支法速像在除共同转角后的全光滑钟稠密，任有限观测可整时小幅精确指定。
+
 [反相四角标把真实 Airy 球保留到南侧最宽纬](results/R940-two-opposite-clocks-keep-more-than-two-thirds-of-an-exact-Airy-sphere-in-a-macroscopic-thick-motion.md)。闭球含两条完整抛物圈、整个负带及南正曲率领，保留面积超过原精确球的三分之二；只替换原来的一张严格正曲率极帽。缩小至半径2.39的深盘仍有整负肩。十硬标迫材差>3.03，初径<9.97、管>1，同刻去标正。公靶还保留已删南帽1.23内径的度量、inj>π，并过全部硬标双向弦界；尚缺一条两端反相的实际补环。
 
 [南端外偏心圈的闭补通口](results/R940-the-southern-offset-circle-forces-a-passage-for-every-thick-closed-completion.md)。在这组放位中，上片若保到南椭圆角β=.87，闭补内心必穿越外偏圈的平盘，但平盘完全落入禁球，任拓扑均不能达到初径十分之一；保原相对朝向时β=.55已有直接异号球碰撞。
