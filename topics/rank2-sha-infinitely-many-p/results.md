@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3312（Asymptotically all primitive denominator weight at a specified CM order is simple and the other original point has unbounded residual order）**。在指定 CM 湮灭理想，单重本原分母占渐近全部权重，并可要求另一独立原点模第一点所生模的阶趋于无穷。保留所引高度输入。[完整证明](results/R3312-asymptotically-all-primitive-denominator-weight-at-a-specified-cm-order-is-simple-and-the-other-original-point-has-unbounded-residual-order.md)。
+
 - **R3311（The complete affine Galois group of the usual division points of the original Stickelberger numerator and one fixed split prime selecting its smallest field）**。真 Stickelberger 整点的通常全除点纤维有完整仿射群，平移在单一 CM 线上，交换子群阶为原严格接触深度的余量。[完整证明](results/R3311-the-complete-affine-galois-group-of-the-usual-division-points-of-the-original-stickelberger-numerator-and-one-fixed-split-prime-selecting-its-smallest-field.md)。
 
 - **R3310（The exact single CM Selmer length, the least number of inert marks attaining the local lower bound and the density of the true two-prime minima）**。一枚真实 CM 中心扣除各惰标记的分量长后，余量乘分歧指数等于完整通常长度。达到基线的最少标记数等于原残余 Selmer 维数，双惰标记达到时两条残余行恰张成且原 Sha[p] 为零。[完整证明](results/R3310-the-exact-single-cm-selmer-length-the-least-number-of-inert-marks-attaining-the-local-lower-bound-and-the-density-of-the-true-two-prime-minima.md)。

@@ -30,10 +30,6 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 
 ## 新增数学结论
 
-### R3306：Exact mixed CM central valuations on the four marked definite vertices, their residual relation and propagation of a minimal pair
-
-四定正顶点的 CM 周期用另一辅助环类 Fourier 单位和纯反圆分精确赋值双向校准。六条互补边在模极大理想下只占二维，任一整对双最小迫使另一整对最小并消去原 Sha[p]。[完整证明](results/R3306-exact-mixed-cm-central-valuations-on-the-four-marked-definite-vertices-their-residual-relation-and-propagation-of-a-minimal-pair.md)。
-
 ### R3307：The density of zero reductions of the original graph vertices detects the entire usual primary and the exact central multiplicity
 
 对一个真正图顶点在指定分裂 Frobenius 开集上的零约化求密度。某一固定子开集的零约化密度为 O(p⁻ᵇ) 当且仅当原整个通常主部有限。[完整证明](results/R3307-the-density-of-zero-reductions-of-the-original-graph-vertices-detects-the-entire-usual-primary-and-the-exact-central-multiplicity.md)。
@@ -53,3 +49,7 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 ### R3311：The complete affine Galois group of the usual division points of the original Stickelberger numerator and one fixed split prime selecting its smallest field
 
 真 Stickelberger 整点的通常全除点纤维有完整仿射群，平移在单一 CM 线上，交换子群阶为原严格接触深度的余量。[完整证明](results/R3311-the-complete-affine-galois-group-of-the-usual-division-points-of-the-original-stickelberger-numerator-and-one-fixed-split-prime-selecting-its-smallest-field.md)。
+
+### R3312：Asymptotically all primitive denominator weight at a specified CM order is simple and the other original point has unbounded residual order
+
+在指定 CM 湮灭理想，单重本原分母占渐近全部权重，并可要求另一独立原点模第一点所生模的阶趋于无穷。保留所引高度输入。[完整证明](results/R3312-asymptotically-all-primitive-denominator-weight-at-a-specified-cm-order-is-simple-and-the-other-original-point-has-unbounded-residual-order.md)。
