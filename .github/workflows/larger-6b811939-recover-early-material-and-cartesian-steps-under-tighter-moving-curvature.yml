@@ -1,0 +1,264 @@
+name: Recover early material and Cartesian steps under tighter moving curvature
+on:
+  push:
+    branches: [larger-6b811939-physical-1049]
+    paths: [.github/workflows/larger-6b811939-recover-early-material-and-cartesian-steps-under-tighter-moving-curvature.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  polar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env:
+      OPENBLAS_CORETYPE: Haswell
+      OPENBLAS_NUM_THREADS: 2
+      OMP_NUM_THREADS: 2
+    steps:
+      - name: Pull main and read the governing README differences
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff --exit-code "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: new-fit-input
+          run-id: 48899753979
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: actual-secant-movie-3
+          run-id: 48946298906
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/seed
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: canonical-393-physical-position-movie
+          run-id: 48971977412
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/upper
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: native-393-closed-basis
+          run-id: 48976802459
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/compiled
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: material-normal-motion-all-393
+          run-id: 49078374181
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/normal
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: spatial-fourth-195-*
+          run-id: 48881638158
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/curv
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: physical393-geometry-*
+          run-id: 48985324151
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/oldgeo
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: fifteen-interval-dynamic-physical-393
+          run-id: 49076058217
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/cubic
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: ball-average-geometry-393
+          run-id: 49089352545
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/avg
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: early-shoulder-curvature-393
+          run-id: 49095028801
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/early
+      - name: Restore the immutable whole-sphere evaluator for physical time stepping
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          cd "$RUNNER_TEMP/data"
+          rev=91818e69d566ef0311d66fa72cbace7b492cd2b4
+          path=.github/workflows/larger-6b811939-osc-'frozen-metric.yml'
+          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$rev"
+          git -C "$RUNNER_TEMP/readout-repo" show "$rev:$path" > native.yml
+          python - <<'RESTORE'
+          import textwrap
+          from pathlib import Path
+          s=Path('native.yml').read_text().split("cat > minimax.py <<'SPHERE'\n",1)[1].split('\n          SPHERE\n',1)[0]
+          Path('minimax.py').write_text(textwrap.dedent(s)+'\n')
+          RESTORE
+          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cp ../cubic/material393.py cubic.py
+          python - <<'IMPORTS'
+          from pathlib import Path
+          f=Path('../avg/material393.py').read_text()
+          old='cost=max((b+conn*a)/sigma**2 for _,_,a,b in strips[j])'
+          assert f.count(old)==1
+          Path('average.py').write_text(f.replace(old,'assert layer==0;prior=min(prior,early[j,k]);'+old))
+          IMPORTS
+          cat > rates.py <<'RATES'
+          """R3216 caps against both saved R3144 physical and R3188 implicit arrays."""
+          from pathlib import Path
+          import hashlib,json
+          import numpy as np
+          import average as A
+          import cubic as C
+          from average import digest, M
+
+          def check_curvature():
+              f=Path('../early/early-shoulder-cap.json')
+              assert digest(f)=='0167bb50037cbe56cf2f726a41e7e00a378c42c7a0a9686078bcc2a70ebf33e7'
+              z=json.loads(f.read_text())['roots']
+              caps={}
+              for side,j,t,q,checks,passed,nopen,depth,low,_,attempts in z:
+                  assert side==t==0 and depth<=16
+                  K,*tr=attempts[-1]
+                  assert tr==[checks,passed,nopen,depth,low]
+                  assert K in (3.009,3.015,3.018)
+                  if not nopen:
+                      assert passed>0 and low>0.
+                      caps[j,q]=K+.000001
+                  else:caps[j,q]=3.0229
+              assert len(caps)==len(z) and set(caps)=={(j,u) for j in range(len(M.S.xk)-1) for u in range(12)}
+              return caps
+
+          def rates(v):
+              q,charts=C.tables(2,v)
+              table=np.concatenate([a[2] for a in charts],axis=0)
+              rows,keys,_,_,_=A.geometry_roots(0)
+              starts,cells=A.mapping(0)
+              P,D,H=np.maximum.reduceat(table.reshape(-1,3)[cells],starts,axis=0).T
+              P,D,H=[f*(1.+1.e-9)+1.e-6 for f in (P,D,H)]
+              sigma,conn,cap=rows[:,4:].T
+              d=D/sigma
+              h=(H+conn*D)/sigma**2
+              def costs(s):
+                  B=s*d/1.e9
+                  m=.99999999
+                  k=(cap+(s*h/1.e9+6.4*B/(m-B))/(m*m))/(1.-B/m)**2+1.e-9
+                  top=int(k.argmax())
+                  l=s*1.00001*float(max(d))
+                  return [float(max(k)),float(s*max(P)),l,2.035+2.001*l+l*l/1.e9,keys[top],float(cap[top]),float(h[top])]
+              def search(ceiling):
+                  lo=0;den=2**24;hi=den
+                  while lo<hi:
+                      mid=(lo+hi+1)//2
+                      k,p,l,e,*_=costs(mid/den)
+                      if k<3.02429 and p<1.e4 and l<7400. and e<ceiling:lo=mid
+                      else:hi=mid-1
+                  return [lo/den,costs(lo/den)]
+              return dict(moderate=search(999.99),loose=search(20000.),full=costs(1.))
+
+          def main():
+              caps=check_curvature()
+              A.early=caps
+              f=Path('../cubic/actual-band.npz')
+              assert digest(f)=='7a3d2abfa7c9d700462ab1ca69edb538780c2ebaed57d6fdbd1e2d6afa56a55a'
+              Z=np.load(f)
+              v=Z['weights']
+              assert len(v)==14 and np.array_equal(C.partition(2)[0],Z['x'])
+              assert np.array_equal(C.partition(2)[0],A.partition(2)[0])
+              assert np.array_equal(C.partition(2)[1],A.partition(2)[1])
+              assert np.max(Z['clock'])<.0625
+              src=next(Path('../normal').rglob('full-normal-band.npz'))
+              assert digest(src)=='ec308c6549a41c71cb7152c76bfed85db86fec585b49c028a84ce8cc62b2dd44'
+              S=np.load(src);w=S['coeff']
+              assert len(w)==16 and np.max(S['clock'])<.0625 and np.all(w[[0,-1]]==0.)
+              docs=[];scales=[];steps=[];path=Path('early-libraries.json')
+              for j,u in enumerate(v):
+                  a=rates(u)
+                  b=A.checks(A.bounds(2,w[1+j]),0)
+                  docs.append(dict(cubic=a,implicit=b))
+                  scales.append(a['loose'][0])
+                  steps.append(b['loose'][0])
+                  print('EARLY_CUBIC_ACCEPTED',13+j,a['loose'],a['moderate'][0],flush=True)
+                  print('EARLY_IMPLICIT_ACCEPTED',13+j,b['loose'],b['standard'][0],b['moderate'][0],flush=True)
+                  path.write_text(json.dumps(dict(cubic=digest(f),implicit=digest(src),diagnostics=docs,
+                                                 scales=scales,steps=steps),allow_nan=False,separators=(',',':'))+'\n')
+              print('EARLY_LIBRARIES',scales,steps,digest(path),flush=True)
+              z=np.zeros_like(v[0]);data=[z]+[s*u for s,u in zip(scales,v)]+[z]
+              costs,sizes=C.edges(data,C.mesh_for(2,2,.883))
+              seq=C.shortest(costs)
+              out=Path('early-chain.json')
+              out.write_text(json.dumps(dict(archive=digest(path),counts=sizes,edges=costs.tolist(),
+                                             num=seq,den=C.N),separators=(',',':'))+'\n')
+              print('EARLY_CHAIN_CHOSEN',digest(out),flush=True)
+              for j in range(2):
+                  data0=C.held(data,C.Mesh(567,264,.331) if j==0 else C.mesh_for(2,3,.271),seq)
+                  doc=Path('early-held-%d.json'%j)
+                  doc.write_text(json.dumps(dict(selection=digest(out),held=data0),separators=(',',':'))+'\n')
+                  print('EARLY_PHYSICAL_REPLAY',j,digest(doc),flush=True)
+              if min(steps)==1.:return
+              scaled=w.copy();scaled[1:-1]*=np.array(steps)[:,None]
+              file=Path('early-implicit-held.json')
+              report=[]
+              for j in range(2):
+                  mesh=A.Mesh(347,163,.213) if j==0 else A.mesh_for(2,3,.451)
+                  L=A.interpret(mesh,scaled[0],S['sz']);rows=[]
+                  for k in range(12,27):
+                      R=A.interpret(mesh,scaled[k+1-12],S['sz'])
+                      rows.append(A.analyze(mesh,k,L,R));L=R
+                  A.Mesh.knot.cache_clear()
+                  stats=[max(y['summary'][1] for y in rows)]+[np.max([y['summary'][i] for y in rows],axis=0).tolist() for i in range(2,6)]
+                  inside=max(y['summary'][2][-1] for y in rows[1:-1])
+                  report.append(dict(stats=stats,inside=inside,rows=rows))
+                  file.write_text(json.dumps(dict(geometry=digest(path),report=report),separators=(',',':'))+'\n')
+                  print('EARLY_IMPLICIT_REPLAY',j,stats,inside,digest(file),flush=True)
+          if __name__=='__main__':main()
+          RATES
+          python -m py_compile rates.py average.py cubic.py
+          python -u rates.py &
+          child=$!
+          while kill -0 "$child" 2>/dev/null; do
+            for j in $(seq 1 250); do
+              if ! kill -0 "$child" 2>/dev/null; then break; fi
+              sleep 9
+            done
+            if kill -0 "$child" 2>/dev/null; then
+              (
+                cd "$RUNNER_TEMP/readout-repo"
+                until git pull --rebase origin main; do sleep 10; done
+                git diff --exit-code 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6 origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+                echo "READ_HEAD $(git rev-parse origin/main)"
+              )
+            fi
+          done
+          wait "$child"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: physical-and-implicit-at-early-393
+          path: |
+            ${{ runner.temp }}/data/early-*
+            ${{ runner.temp }}/data/rates.py
+            ${{ runner.temp }}/data/average.py
+            ${{ runner.temp }}/data/cubic.py
