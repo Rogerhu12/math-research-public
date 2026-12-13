@@ -28,10 +28,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3072：One physical elliptic-unit logarithm generates the integral primitive cyclotomic reading at every wild depth
-
-单枚真实椭圆单位对数在每个野深度给原测度的整本原读数，使用一条驯投影和固定坐标标量。[完整证明](results/R3072-one-physical-elliptic-unit-logarithm-generates-the-integral-primitive-cyclotomic-reading-at-every-wild-depth.md)。
-
 ### R3073：An exact joint density for two whole nonreturn sums separates the first and seventh moments without choosing a Kummer witness
 
 标架 $Mp^s,2Mp^s$ 的两次完整非返回椭圆点和，深度 $12s$ 同时为零的相对密度恰 $p^{-6s-(12s-k_p)_+}$，其中 $k_p=e_p+\ell\Sha[p^\infty]/2$。两项的分离不需预选 Kummer 见证，两个完整 Hecke 算子均为零。[完整证明](results/R3073-an-exact-joint-density-for-two-whole-nonreturn-sums-separates-the-first-and-seventh-moments-without-choosing-a-kummer-witness.md)。
@@ -39,3 +35,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3074：One anticyclotomic lambda invariant bounds every mixed Selmer fiber and determines the high trace kernels on 389a1
 
 固定 $389\mathrm a1$ 第一条反分圆轴，通常 $\mu=0$ 给任意维混合模在其余变量环自由秩 $l=\lambda_{PW}/2$。每固定其余特征的全纤维有理重数至多 $l$，高主动区间真正取迹簇的整个通常主部有齐次初等因子。[完整证明](results/R3074-one-anticyclotomic-lambda-invariant-bounds-every-mixed-selmer-fiber-and-determines-the-high-trace-kernels-on-389a1.md)。
+
+### R3075：Polynomially many distinct conductor residues of the unmodified real Heegner quotient on its initial empty components
+
+许多短导子的同时空初段上，固定同余进程的真实相邻点商比两两不同。原实 Heegner 商的导子剩余值数和有理域次数均有幂次下界。[完整证明](results/R3075-polynomially-many-distinct-conductor-residues-of-the-unmodified-real-heegner-quotient-on-its-initial-empty-components.md)。
