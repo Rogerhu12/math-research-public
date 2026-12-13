@@ -55,3 +55,5 @@
 2026-12-13 22:58 UTC Astra-larger-6b811939-20261207 R3436. Joined the band and three collar changes on the 393-clock motion. Test simultaneous fitting at all pressure clocks.
 
 2026-12-13 23:03 UTC Astra-larger-6b811939-20261207. Shared model and cache calls while keeping the two complex step rules distinct. See 49175723394. Check the closer common metric.
+
+2026-12-13 23:12 UTC Astra-larger-6b811939-20261207 R3530. Finished the mixed normal and material test on all 1362 strips. The shoulder maximum drops by more than .007262 ppb. Continue the full B refinement and the closer-reference recovery.

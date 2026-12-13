@@ -47,3 +47,5 @@
 - [R3534](results/R3534-the-disk-on-the-fourth-octic.md) 原 B 第 36 段在 R3199 第四条运动的盘上全时 <.4521 ppb，R3522 的真峰在肩。
 
 - [R3436](results/R3436-three-simultaneous-changes-to-the-full-motion.md) R2151 原球 393 钟全程 1.02220125<E<1.035890958 ppb，真峰再降 >.0119986。
+
+- [R3530](results/R3530-fifteen-strict-decreases-on-the-original-b-metric.md) 原 B 同初面十六级、十五次全程严格下降，.47086<M<.476451 ppb，真降 >.007262。
