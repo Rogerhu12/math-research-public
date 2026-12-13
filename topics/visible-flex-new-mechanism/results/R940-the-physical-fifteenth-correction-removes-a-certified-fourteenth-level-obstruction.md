@@ -1,0 +1,16 @@
+# The physical fifteenth correction removes a certified fourteenth-level obstruction
+
+**Proved by interval arithmetic.** For the five [fourteenth-level positions](./R940-a-common-metric-on-the-entire-material-sphere-for-five-fourteenth-level-positions.md) the best possible maximum relative Gram error on the material sphere is between 1.15896610 and 1.20 ppm. The next physical correction removes this obstruction at the offending site. A different site still requires more than .94603751 ppm after this change.
+
+Run [the exact two-ray and full-sphere verifier](https://github.com/Rogerhu12/math-research-public/blob/c3da9c30a2fc8a1b4328e01c835a58ed691e4c13/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/c3da9c30a2fc8a1b4328e01c835a58ed691e4c13/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49144070215, archive 16693063923 SHA-256 2c7639ff863595c04fe6186e285cdec8745bfadc268e0de67862adc8fba42f29. Use the same pivot as in the linked proof, local-0.npz SHA-256 bd2de8b85cafff438ff164147b1f5e67c9ee8c873b187cc772ce14052ad4b746 and output pair.json SHA-256 dd7aacfb29158cb59c75f281fc20aaa18da4c28b60433e656d91704df3bfca21. Use its first fourteen levels for the first two rows, adding the fifteenth for the last two. The first fourteen are unchanged since the [preceding shape solve](../notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) loads and retains them as fixed controls.
+
+Take $P,Q$ to be the respective Gram tensors of the ordered pair, including the reflected material label for disk 36. With $\theta=q\pi/(2\cdot191520)$ and exact decimal $v$, evaluate using the linked Taylor and Bernstein reconstruction at the given point. In both cases the reflected angular basis is read in the interval incident to the reflected coordinate. At an internal knot either side gives the same first derivatives. Put $A=P+Q,\ B=P-Q$. The ball test checks $A_{11},\det A>0$ and evaluates $t\pm\sqrt{t^2-\det B/\det A}$ for $t=\mathrm{tr}(A^{-1}B)/2$. The following eigenvalues in ppm have absolute error less than $10^{-10}$.
+
+| Levels | Pair | $v$ | $q$ | Higher | Lower |
+| --- | --- | --- | --- | --- | --- |
+| 14 | 0, 9 | 0.16041875 | 148371 | 1.15896610317 | -0.84704668524 |
+| 14 | 9, 36 | 0.0002895 | 5757 | 0.15919881035 | -0.94630819772 |
+| 15 | 0, 9 | 0.16041875 | 148371 | 0.93252441055 | -0.84187238272 |
+| 15 | 9, 36 | 0.0002895 | 5757 | 0.17948238022 | -0.94603751169 |
+
+For relative error $\eta$ against one target, $(1-\eta)P\le(1+\eta)Q$ and the reverse with $P,Q$ exchanged. Thus $-\eta A\le B\le\eta A$. Use the first and last rows to get the strict lower bounds, the first linked result for the upper bound. The third row also gives an explicit common metric $(P+Q)/2$ for that pair at that point within .933 ppm. This last pointwise choice does not establish a bound for the other three tensors.
