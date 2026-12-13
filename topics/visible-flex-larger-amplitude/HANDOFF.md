@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: ddd765d154bd8d467b9d44b2690068f17b91d301
+Latest README comparison: 5caf2f7f95602e4ccfc3727140f53e56b0195322
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/04293ebe3bf2613426b19ab738e96b02f4840fe8/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -39,3 +39,5 @@ Latest README comparison: ddd765d154bd8d467b9d44b2690068f17b91d301
 [R3200](results/R3200-quadratic-accuracy-and-minimax-position-fit.md) 原面十四步凸组合由二次误差控制，整程 <104.655 ppb，持出峰高于 R3192。
 
 [R3267](results/R3267-a-complete-inner-arc-on-the-five-position-reference.md) R3127 同一初面、端姿和标号，完整 [31/48,.650625] 真峰介于 1/132 和 .009999 ppb，reach >.3307。
+
+[R3306](results/R3306-common-moving-neighborhoods-on-b.md) B 七级十四个闭邻域逐点相同且沿真实背景运动，末两级再加 5/8；十四处末级接缝全域 <.56156 ppb。
