@@ -395,3 +395,5 @@
 - R940 已证明 [正腰大位移转移](results/R940-from-a-static-sphere-with-an-elliptic-waist-to-changing-images.md) 两口四行及极秩和一标量足够，任大静球严材管余量传至真变像。续代入实母。
 
 - R940 已证明 [正腰精确变像](results/R940-exact-image-change-on-a-thick-sphere-with-an-elliptic-equator.md) 固定小e≠0得同g全时D<2.13、管>.218、材>1.774|e|sin(πΔt/2)、像≥cΔt。离腰截面取负环230/512。续大幅。
+
+- [初末两张真实法图强迫返环双重覆盖](results/R940-two-true-normal-maps-force-double-coverage-and-a-fourteen-square-radius-return-annulus-at-one-ppm.md)。当前材料粘接下，两时法角图在下口绕方形、上口同号再绕其内域。即使只要求1 ppm，任厚补环首、末真面积均须大于14R²。精确返环另须满足∫|det(S₁−S₀)|>9.84，面积大于2.46R²的部分要同时改变两个形算子方向。
