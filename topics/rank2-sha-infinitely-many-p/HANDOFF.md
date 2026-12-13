@@ -30,14 +30,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3113：Superlogarithmically many primitive ordinary localizations in every fixed split CM ray
-
-使用高维截断 Vojta 不等式，在原秩二格加入 CM 系数，排除惯性素数。任一固定完全分裂 CM 射线内 $e_p=0$ 的普通素数计数除以 $(\log X)^{3/2}$ 趋于无穷。两固定有理点的 CM 约化子模阶除以 $(\log N\mathfrak p)^2$ 也趋于无穷。[完整证明](results/R3113-superlogarithmically-many-primitive-ordinary-localizations-in-every-fixed-split-cm-ray.md)。
-
-### R3114：Exact tame local densities for the ramified-prime Selmer components over the entire Hilbert class field
-
-原单位角色在允许附加驯分歧的 pro-$p$ 层保持 Selmer 零的局部判据与密度。任取两种非平凡理想类的全裂除点素仍可保留忠实角色系。[完整证明](results/R3114-exact-tame-local-densities-for-the-ramified-prime-selmer-components-over-the-entire-hilbert-class-field.md)。
-
 ### R3115：The exact deep local divisibility of the tame CM point after its unique formal torsion correction
 
 唯一形式挠点修正把原驯 CM 点送到指数收敛域。确定其深层定位可除性，包括积分微分的比较指标。[完整证明](results/R3115-the-exact-deep-local-divisibility-of-the-tame-cm-point-after-its-unique-formal-torsion-correction.md)。
@@ -45,3 +37,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3116：One global integer in the pure degree-p anticyclotomic layer reads the original Katz degree at the marked prime
 
 真范数一单位的 Fermat 商在两研究处均整，一个纯反圆分次数 $p$ 层的代数整数及其范数精确给出 $\min(\lambda,p-1)$。[完整证明](results/R3116-one-global-integer-in-the-pure-degree-p-anticyclotomic-layer-reads-the-original-katz-degree-at-the-marked-prime.md)。
+
+### R3117：Counting metabelian fields with one local radical recovers the usual primary without a prescribed global character
+
+在 $K=\mathbf Q(\sqrt{-3})$ 数 $p^b$ 次域，闭包亚阿贝尔，旧处经固定根式扩张后不分歧且在二处驯，单侧研究处在极大不分歧底上为纯根式域。不指定全局特征。在 $e_p=0$ 族，数目恰 $p^b|\Sha[p^b]|+c(p)$，$0\le c(p)\le26$ 为低秩扭曲的固定贡献。[完整证明](results/R3117-counting-metabelian-fields-with-one-local-radical-recovers-the-usual-primary-without-a-prescribed-global-character.md)。

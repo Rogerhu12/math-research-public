@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3117（Counting metabelian fields with one local radical recovers the usual primary without a prescribed global character）**。在 $K=\mathbf Q(\sqrt{-3})$ 数 $p^b$ 次域，闭包亚阿贝尔，旧处经固定根式扩张后不分歧且在二处驯，单侧研究处在极大不分歧底上为纯根式域。不指定全局特征。在 $e_p=0$ 族，数目恰 $p^b|\Sha[p^b]|+c(p)$，$0\le c(p)\le26$ 为低秩扭曲的固定贡献。[完整证明](results/R3117-counting-metabelian-fields-with-one-local-radical-recovers-the-usual-primary-without-a-prescribed-global-character.md)。
+
 - **R3116（One global integer in the pure degree-p anticyclotomic layer reads the original Katz degree at the marked prime）**。真范数一单位的 Fermat 商在两研究处均整，一个纯反圆分次数 $p$ 层的代数整数及其范数精确给出 $\min(\lambda,p-1)$。[完整证明](results/R3116-one-global-integer-in-the-pure-degree-p-anticyclotomic-layer-reads-the-original-katz-degree-at-the-marked-prime.md)。
 
 - **R3115（The exact deep local divisibility of the tame CM point after its unique formal torsion correction）**。唯一形式挠点修正把原驯 CM 点送到指数收敛域。确定其深层定位可除性，包括积分微分的比较指标。[完整证明](results/R3115-the-exact-deep-local-divisibility-of-the-tame-cm-point-after-its-unique-formal-torsion-correction.md)。
