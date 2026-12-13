@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：335d2ba92c51d790733aa5575992931af7c32604。
+最近读过 README 的提交：92bc7e8054bc45cb2ad45ec98cc6526071ec2f61。
 
 ## 近期已证明
+
+- [**R2119-a-second-order-obstruction-from-the-integral-ramified-central-symbol**](results/R2119-a-second-order-obstruction-from-the-integral-ramified-central-symbol.md) 已证明。角向第一提升核 K 在中央扭符号 Z 的约化零化子上满足任意提升 xyZ∈p²T。由积分双 Shintani 配对得维数≤Smith 阶至少二的数目加阶一数目的一半向下取整
 
 - [**R2119-why-the-ordered-four-block-test-duplicates-the-half-line-test**](results/R2119-why-the-ordered-four-block-test-duplicates-the-half-line-test.md) 已证明。纠正四块检验的独立性预期。满级对称基下的单线测试落在二次剩余自对偶码，两个相邻半和恒为 0 和原半和。p 的首项匹配保 Weil 配对，故原比较自动推出两列比较
 
@@ -20,12 +22,10 @@
 
 - [**R2119-continuous-convolutions-beyond-the-largest-individual-burgess-cutoff**](results/R2119-continuous-convolutions-beyond-the-largest-individual-burgess-cutoff.md) 已证明。秩 m≥3 多二次域任意非恒等 g，令 H 为在 g 取负的角色导子积。若正列非主归一化 L 值有正下界，g 的素数在 H^δ 至 H^(1/4−δ) 有固定正质量。竖线平移比和两个 L² 因子给出最大单项支撑以后连续性
 
-- [**R2119-the-two-division-sign-and-the-first-escaping-dyadic-level-at-small-normalized-residue**](results/R2119-the-two-division-sign-and-the-first-escaping-dyadic-level-at-small-normalized-residue.md) 已证明。单个原域 D，层积≥D^δ，归一化 L 值趋零。二挠号异域时 dU 超任意 D 幂，同域时 U 与实际首脱层极点根基 V_{m−1} 的乘积超任意幂，整 j 时同域仅付正分子 U
-
 ## 当前缺口和工作文件
 
-四块标量检验没有增加约束，保留原半和及其严格类，转而考察后者在实际坏素数的局部限制
+单个一阶因子已不可能贡献，但高阶或多重因子仍未排除
 
-证明有非零严格类时全部极点及分歧是否必须同时在固定扩张分裂
+从混合基本判别式的积分闭测地线配对找模 p 全张成或映射下界
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。各素数塔在阿贝尔闭包上已完全分离，指数已归为实际非裂深度乘积的欧拉函数公式。须排除该乘积无界，尤其是单个大素数的情形。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。断线时双域下界、分歧迹及二进深盘定理已远程快进提交，恢复后已同步。
