@@ -226,3 +226,5 @@
 - 2026-12-13 14:56 UTC, global route. On a single prepared large thick closed sphere all true boundary clock modes through N and the modulus have physical right inverses with a fixed-disk exponential price and a full-collar polynomial price. The two unchanged collars for the polynomial construction have width of order N⁻². [Disk](results/R940-one-large-thick-sphere-controls-both-harmonic-rims-through-degree-N-at-single-exponential-physical-cost.md), [collars](results/R940-measuring-two-complete-free-collars-prices-both-harmonic-rims-at-polynomial-cost-on-a-large-closed-sphere.md).
 
 - 2026-12-13 14:56:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五次坐标形修](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 整母.15445D处采样8.184 ppm、曲率半径.10031D，腰第一轴敏感。续独立格。
+
+- 2026-12-13 15:01:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任有限极喷动相](results/R940-a-phase-inverse-for-any-finite-list-of-complete-regular-jets-at-one-pole.md) 取分母足大的首分数幂，逐阶双列归一和分级权得到闭临界带相位逆，允许形状喷变化。续去大球喷秩条件。

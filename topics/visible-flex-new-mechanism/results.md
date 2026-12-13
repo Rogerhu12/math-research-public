@@ -464,3 +464,5 @@
 - 已证明 [实析环的直段判据](results/R940-a-straight-segment-in-the-geodesic-development-of-an-analytic-oval.md) 平椭圆型正曲率实析腰的常负K环，任处有直段必初足f′=0且2f″=f(f²+μ²)。双特征初标积解析演化无需一致解析半径，可同时排极小曲率纵边。续中央柱及余盘。
 
 - [固定圆盘指数费用](results/R940-one-large-thick-sphere-controls-both-harmonic-rims-through-degree-N-at-single-exponential-physical-cost.md)及[两条整柱领多项式费用](results/R940-measuring-two-complete-free-collars-prices-both-harmonic-rims-at-polynomial-cost-on-a-large-closed-sphere.md)作用于同一件真实大幅闭球，初径<9.69、整管>1、两签材幅>3.11及末相去标为正。对每个N，两端真谐角通过N次的全部Fourier荷、相对均角及模数可在整个物理时间逐时精确校正。仅准固定鼓包内支撑时局部球≥exp(−C(N+1))；另准在两真硬口外完整柱领作用并留宽c(N+1)⁻²旧领时，实际C²物理右逆费及全时球的倒数至多多项式，可取数据半径c(N+1)⁻³⁸。全张量一ppm还须内区共形密度和真实半周相差的价格。
+
+- R940 已证明 [任有限极喷动相](results/R940-a-phase-inverse-for-any-finite-list-of-complete-regular-jets-at-one-pole.md) 取分母足大的首分数幂，逐阶双列归一和分级权得到闭临界带相位逆，允许形状喷变化。续去大球喷秩条件。

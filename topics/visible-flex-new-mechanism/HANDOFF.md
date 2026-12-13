@@ -2,13 +2,13 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：2c8ccee2b81837af162a97ec48cf0c1826828b85。
+最近已读公开根与本题 README 的提交：74456603e802615e7c58ac99e53a79e930d744d8。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
 ## A root　同一真实闭球
 
-[任阶双列分离](results/R940-two-independent-columns-at-every-regular-order-of-vanishing.md) 同阶两实方向由δ、2δ增量同时读出，缺侧首幂p−1或p+n+j，消项时两项仍同号。定阶双列统一一重指数。续多阶动相。
+[任有限极喷动相](results/R940-a-phase-inverse-for-any-finite-list-of-complete-regular-jets-at-one-pole.md) 取分母足大的首分数幂，逐阶双列归一和分级权得到闭临界带相位逆，允许形状喷变化。续去大球喷秩条件。
 
 [142段全时全材148 ppm](results/R940-a-complete-142-piece-closed-motion-at-148-ppm-with-marked-change-above-0-3000607.md) 真43线段换首隙重接28三次，另729108160叶过，D₀<2.98768、管≥.298773；末邻几乎处处材>.3000607D₀且像正。续新物和冻结精化。
 
