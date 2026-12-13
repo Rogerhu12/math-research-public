@@ -358,3 +358,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-13 04:06:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任非圆球六量开调](results/R940-independent-volume-area-mean-curvature-and-mirror-lengths-on-every-nonround-sphere.md) 1,H,K独立，含退化线性Weingarten；离镜保五量可改体积。
 
 - 2026-12-13 04:06:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 更新全时球、静态十七姿和实际击穿项的入口。用 .github/workflows/arclength-oval-direct-physical-positions.yml 延拓六阶腰差并在十一内时钟联合修正两内场；.github/workflows/actual-dual-partial-pull-continuation.yml 继续两仓部分拉取。
+
+- 2026-12-13 04:12:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [D 两槽交切真闭厚环面](results/R940-a-smooth-closed-rolling-torus-keeps-the-inner-shoulders-both-waists-and-four-complete-through-arms-exactly-isometric.md) 初径<9.996、整管≥1.0005，材>3.003、去标>1.046，四贯臂、整腰柱、全内墙和双肩平领同一精确g。八盘已封，余八盘g。

@@ -376,3 +376,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - R940 已证明 [17姿全域74与四量精确](results/R940-seventeen-whole-thick-positions-with-four-exact-integrals-and-both-displacements.md) 七层29261358叶过；面积三镜精确版84.001 ppm，管>.1000074D₀，末材>.3000204D₀、去标正。续五量和全时。
 
 - R940 已证明 [任非圆球六量开调](results/R940-independent-volume-area-mean-curvature-and-mirror-lengths-on-every-nonround-sphere.md) 1,H,K独立，含退化线性Weingarten；离镜保五量可改体积。
+
+- 已证明 [D 两槽交切真闭厚环面](results/R940-a-smooth-closed-rolling-torus-keeps-the-inner-shoulders-both-waists-and-four-complete-through-arms-exactly-isometric.md) 初径<9.996、整管≥1.0005，材>3.003、去标>1.046，四贯臂、整腰柱、全内墙和双肩平领同一精确g。八盘已封，余八盘g。

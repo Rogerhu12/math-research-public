@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：1a35796c7ec19de900f33d732c90ba4fe6c99fa1。
+最近已读公开根与本题 README 的提交：55b91770c1ab9a6146d2d7442bbe851718a90ba7。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -54,4 +54,4 @@
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
-[D 负角两独立直升段](results/R940-changing-both-straight-rises-cannot-close-the-reciprocal-saddle-corners.md) 首版负角放开中末两直段独调仍排.009。续改腰或回弯。
+[D 两槽交切真闭厚环面](results/R940-a-smooth-closed-rolling-torus-keeps-the-inner-shoulders-both-waists-and-four-complete-through-arms-exactly-isometric.md) 初径<9.996、整管≥1.0005，材>3.003、去标>1.046，四贯臂、整腰柱、全内墙和双肩平领同一精确g。八盘已封，余八盘g。
