@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：7cf591d10b38eb2752e275c722e8c4833116aea5。
+最近已读公开根与本题 README 的提交：7ca7aafd6c7e59f6b0cf022949ef035a0f5c80ea。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -18,7 +18,7 @@
 
 [未配准中面到单一g](results/R940-one-fixed-metric-from-unmarked-physical-targets-with-sharp-first-order-transfer-price.md) 位集合距/R=e≤1/2，移标长对数代价≤e+e³/(6−6e²)，一阶尖锐。整列0.9 ppm加换靶尾和≤4.9e−8即守1 ppm；待实证尾和。
 
-[五姿两层同足真越焦](results/R940-the-same-exact-knot-violates-the-focal-guard-on-two-refined-five-pose-fields.md) v=.0123、246/10080第9姿管<.296889216、.297592433；另两脚任靶误>1.66960905及1.54862649 ppm。续改实物。
+[五姿两层同足真越焦](results/R940-the-same-exact-knot-violates-the-focal-guard-on-two-refined-five-pose-fields.md) v=.0123、246/10080第9姿管<.296889216、.297592433；另两脚任靶误>1.66960905及1.54862649 ppm。续改实物。 [两次稀疏场](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 先按面板峰选足再改实物，回扫全角仍越焦1.01609、1.01097，续交叉结点。
 
 [整弧全时真接合](results/R940-exact-full-time-attachment-on-arbitrarily-many-open-arcs-of-one-negative-annulus.md) 任意多个分离开片全时独立给，原负环同g、两侧真接合；两转轴消元给六维满秩，允许两边响应，仍欠外回带。
 

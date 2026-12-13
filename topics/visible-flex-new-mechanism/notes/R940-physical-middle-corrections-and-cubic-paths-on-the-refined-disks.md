@@ -202,3 +202,20 @@ This keeps the old deviation from the chord and changes the chord itself. Whiten
 | 6 | 665.448 | 1.027005 |
 
 Every position still fails the focal test. At labels 4, 16 and 6 the normalized height and cylindrical sufficient checks also fail. In particular the difference of two physically realized middle surfaces cannot be ignored here. The incoming chord model carries curvature in the angular and radial coordinates of the old motion. A continuation based solely on the new poses need not carry that defect.
+
+## Repricing a local five-pose solve on the full angular table
+
+Numerical evidence. [Sparse physical solve and full scan](https://github.com/Rogerhu12/math-research-public/blob/2f4bde1804bc62e78b0d24aaead89e20cc8b8bee/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/2f4bde1804bc62e78b0d24aaead89e20cc8b8bee/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49066947927, archive 16659779679 SHA-256 00b7b12e0e82a7613b24788e70ca66a1bcda4514f6f4a5167ef59745325cc623. File SHA-256 for local-0.npz and local-1.npz respectively
+
+- 0f8fd9ffa6a91f4d922b7a2487d30c7f32a7f02cd6f4628afe217e8369dd6cd0
+- 14ede8d5c9d46f1b03706636fe4eb6a331b89aa73bb0f9ed6fa6620c364bac3e
+
+From the eleventh field, allow new 504-angle and then 420-angle physical spline corrections, including motion of the actual central surface. For each stage scan 10080 angular subdivisions on the quadrant. Store a check set using per-panel extrema of a pair lower estimate, center error and scaled curvature, one stratified sample, the special axes, and all reflections. Restrict the main system successively to coefficients visible to the most expensive feet. The input to each stage is the actual preceding output, with the retained feet selected anew.
+
+| physical level | full scan entries counting reflection | dense pair test in ppm | maximum scaled curvature | angular index of curvature witness up to reflection |
+| --- | ---: | ---: | ---: | ---: |
+| 11 | 28854684 | 1.5486765 | 1.00356719 | 246 |
+| 12 | 32060760 | 1.4664497 | 1.01608736 | 274 |
+| 13 | 41678988 | 1.6916452 | 1.01096452 | 670 |
+
+On 583500 retained feet the first correction gives sampled bounds 1.34610 to 1.34749 ppm. But the new dense pass finds ratio 1.016087 at $v=.01213$, index 274, and pair value 1.466449 ppm near $v=.098141$, index 1588. The second stage gives 1.54848 to 1.54880 ppm on 493730 retained feet. Repricing over its entire table finds 1.691645 ppm near $v=.012198$, index 4564, and focal ratio 1.010964 at $v=.03018$, index 670. The radial subdivisions differ between scans as specified in the parameters. The compressed set selects maxima of the incoming map. It need not even contain the active angular knots of the output. Neither stage passes the full focal test.
