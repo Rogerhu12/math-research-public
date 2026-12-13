@@ -2,17 +2,7 @@
   "scope": "Actual read-only merge with an explicit bridge for the two new verified provenance records. Every old physical-input key remains exactly equal. Original complete arrays, half gates and core-exchange arithmetic unchanged; original failed merger is preserved.",
   "created_utc": "2026-11-13T15:54:02.785803+00:00",
   "cwd": "/workspace/scratch/d1aa462cfc02/strong-work/full-tangent-runtime/topics/visible-flex-larger-amplitude",
-  "command": [
-    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
-    "-u",
-    "computations/strong_merge_completed_six_missing_two_identity.py",
-    "--partial-six",
-    "notes/2026-11-13-strong-q122-m28-completed-six-recovery-r1.json",
-    "--missing-two",
-    "notes/2026-11-13-strong-q122-m28-missing-frontload-vd-response-r2.json",
-    "--out-prefix",
-    "notes/2026-11-13-strong-q122-m28-eight-control-assembled-r2"
-  ],
+  "command_from": "2026-11-13-strong-q122-m28-eight-control-assembled-r2-resource.json",
   "owned_command": [
     "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
     "-u",

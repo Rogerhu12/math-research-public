@@ -1,18 +1,7 @@
 {
   "author": "tail_refinement (GPT-6 Astra Pro, AI-assisted)",
   "status": "Prepared same-candidate exact rational R77 full-leaf postprocessing",
-  "command": [
-    "python",
-    "computations/tail_outer_mean_constraint_stream.py",
-    "--summary",
-    "notes/2026-11-12-tail-outer-cell0-seg3-span2-centeredJ-r3.json",
-    "--resource",
-    "notes/2026-11-12-tail-outer-cell0-seg3-span2-centeredJ-r3-resource.json",
-    "--stream-check",
-    "notes/2026-11-12-tail-outer-cell0-seg3-span2-centeredJ-r3-streamcheck.json",
-    "--out",
-    "notes/2026-11-12-tail-r77-seg3-mean-constraint-r1.json"
-  ],
+  "command_from": "2026-11-12-tail-r77-seg3-mean-constraint-r1-resource.json",
   "resource_output": "notes/2026-11-12-tail-r77-seg3-mean-constraint-r1-resource.json",
   "input_source_hashes": {
     "computations/tail_outer_mean_constraint_stream.py": "7c838e9f703bd47ee958223b0f8e814ad81b2f9f68452a3edd3a5cff2cc09ca1",

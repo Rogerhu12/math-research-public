@@ -36,17 +36,5 @@
   "complete_request_H_bits_equal": true,
   "original_job_changed": false,
   "tail_or_whole_BVP_accepted": false,
-  "command": [
-    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
-    "-u",
-    "/workspace/scratch/d1aa462cfc02/strong-work/full-tangent-runtime/topics/visible-flex-larger-amplitude/computations/strong_exact_stage_recovery_binding.py",
-    "--checkpoint",
-    "notes/2026-11-13-strong-q126-m32-tail2-initial-tail-iteration02-recovery-r1.json.gz",
-    "--trace",
-    "notes/2026-11-13-strong-q126-m32-tail2-initial-tail-iteration02-recovery-r1-trace.jsonl",
-    "--source-topic",
-    "/workspace/scratch/d1aa462cfc02/strong-work/pinned-source/topics/visible-flexible-closed-surface",
-    "--out",
-    "notes/2026-11-13-strong-q126-m32-tail2-initial-tail-iteration02-recovery-r1-binding.json"
-  ]
+  "command_from": "2026-11-13-strong-q126-m32-tail2-initial-tail-iteration02-recovery-r1-resource.json"
 }

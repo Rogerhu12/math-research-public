@@ -1,24 +1,7 @@
 {
   "author": "tail_refinement (GPT-6 Astra Pro, AI-assisted)",
   "status": "Prepared fresh complete-weight retry of the exact same original 292-leaf candidate",
-  "command": [
-    "python",
-    "computations/tail_outer_original_piece_finite_j_v2.py",
-    "--cell-manifest",
-    "notes/2026-11-12-tail-outer-positive-moments-cell0-stream-r1-manifest.json",
-    "--nodes",
-    "notes/2026-11-12-tail-outer-cell0-segment-nodes-r1.json",
-    "--ready",
-    "notes/2026-11-12-closure-scaled-endpoint-q003-m8-d12-f225-exclusive-ready.json",
-    "--prior",
-    "notes/2026-11-12-tail-outer-cell0-remaining-segment-bounds-r1.json",
-    "--segments",
-    "1",
-    "--rss-limit-mib",
-    "40",
-    "--out",
-    "notes/2026-11-12-tail-outer-cell0-seg1-original-finiteJ-r2.json"
-  ],
+  "command_from": "2026-11-12-tail-outer-cell0-seg1-original-finiteJ-r2-resource.json",
   "resource_output": "notes/2026-11-12-tail-outer-cell0-seg1-original-finiteJ-r2-resource.json",
   "input_source_hashes": {
     "computations/tail_outer_original_piece_finite_j.py": "b5196622ed649c6e3a3d6ad3227f30b0c54651d402c5866cfa2102d5e6def2d4",
