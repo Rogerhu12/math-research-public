@@ -368,3 +368,9 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - R940 已证明 [17整姿严过72](results/R940-seventeen-complete-thick-spheres-below-72-ppm-with-a-physical-sixth-level-middle.md) 同六层中面65.55247920<E<72 ppm，30108823叶过。管.298732，材>.30001431，等面积版<72.021。续实时间隙与七层四量。
 
 - R940 已证明 [六层三镜长与面积全积分](results/R940-integrated-mirror-lengths-force-over-fourteen-ppm-after-the-area-solve.md) 保镜任重标与任g>14.98815 ppm，逐姿任换三镜仍>10.2769。六列逆界38.60，续七层真积分。
+
+- R940 已证明 [双号未分解即定量分离](results/R940-quantitative-separation-of-the-two-focal-loads-even-before-disintegration.md) 长块选峰，n层格同格两号截面积总重≤n^(−1/2+ε)沿子列，重叠部集中在预定 r^(2−o(1)) 规零集。另选峰有任慢全尺度下限，待统一。
+
+- R940 已证明 [任移盘同峰双号压力](results/R940-uniform-two-sided-focal-estimates-on-moving-disks-including-singular-centers.md) 给任慢ω↓0，P为总压除t²。半盘有固定鞍比例则两号各≥t²min(ω,(1+P)^(−8−ε))，无须圆心可微。总压每盘≥t²ω。长块上界仍属异峰。
+
+- R940 已证明 [鞍极偏差尖锐下界](results/R940-a-sharp-quadratic-lower-bound-for-the-mean-gauss-deficit-on-every-small-disk.md) 双饱和峰在每个小r盘必有≥cr⁴面积的球值。任意管面平均K+k²≥cr²，环面内腰示阶尖锐。续查双号压力。

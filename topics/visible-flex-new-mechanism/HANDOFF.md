@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：11b714a5e8e870236400e9159667ce7daf8f4766。
+最近已读公开根与本题 README 的提交：bd7580ee2f779a8cc7c213232e79bd5a3d8f7a7f。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -16,11 +16,11 @@
 
 [两真极同置](results/R940-two-genuine-polar-disks-on-the-same-exactly-isometric-thick-punctured-torus.md) 同一厚单孔环面折轴回片面积>21.98、∫K₊>6.865；539136全距比较、9216初径比较过，双价.87、初D<8.655、材>.3D₀。尚须补长边及角隙。
 
-[同一受力峰物双主率全饱和](results/R940-the-selected-thick-peak-can-be-forced-to-have-both-principal-curvatures-extremal-almost-everywhere.md) 新增双偏置相位并用余行列式挡异号压力，保原频率，迫a.e. S²=k²I。仅余正负球值与双饱和鞍值的可测混合。
+[鞍极偏差尖锐下界](results/R940-a-sharp-quadratic-lower-bound-for-the-mean-gauss-deficit-on-every-small-disk.md) 双饱和峰在每个小r盘必有≥cr⁴面积的球值。任意管面平均K+k²≥cr²，环面内腰示阶尖锐。续查双号压力。
 
 [64段全时全材161 ppm](results/R940-one-complete-motion-at-161-ppm-after-joint-in-time-focal-repair-on-the-short-cubics.md) 同一g、5,132,410,382叶全过，D₀<2.986448，管≥.298648，1−.032887/72时材>.30000102474D₀、无标>.0000369372585D₀，七网同物。尚欠1 ppm和固定输入精化。
 
-[鞍相双号压力任慢下限](results/R940-focal-masses-on-the-saddle-phase-above-area-times-any-prescribed-vanishing-factor.md) 先给ω↓0，再选同一双饱和峰物，a.e.鞍点各号所有小t都有μ±(Bₜ)≥t²ω(t)。分格归零相位，竖向真图变分。须排这种受力极限。
+[任移盘同峰双号压力](results/R940-uniform-two-sided-focal-estimates-on-moving-disks-including-singular-centers.md) 给任慢ω↓0，P为总压除t²。半盘有固定鞍比例则两号各≥t²min(ω,(1+P)^(−8−ε))，无须圆心可微。总压每盘≥t²ω。长块上界仍属异峰。
 
 [六层靶24个四分姿](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#twenty-four-actual-quarter-positions-on-the-sixth-physical-middle) 六十万脚首隙三姿120.62/175.64/137.14 ppm，余21姿<81.38。单修首隙，续中间56段。
 
