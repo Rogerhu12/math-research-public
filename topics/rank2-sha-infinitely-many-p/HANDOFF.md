@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2889：A scalar curvature formula at every angular depth and lossless recovery from one moving line on a positive-density set
-
-普通 $p$ 的任意阶 $p^a$ 角上，单轴变换的微分算子满足 $\bar\nabla^p-\bar\nabla=(t+\bar\eta\,\bar\ell(p))\mathrm{Id}$。标量非零时模 $p^a$ 无损恢复全表，零时剩余线性核恰有 $p^{a-1}-1$ 维。两种情况均可用独立 Kummer 位置在正密度正则导子上实现。[完整证明](results/R2889-a-scalar-curvature-formula-at-every-angular-depth-and-lossless-recovery-from-one-moving-line-on-a-positive-density-set.md)。
-
 ### R2890：One quadratic field and one joint class group for an entire prime interval with sublinear total splitting loss
 
 同一虚二次域和同一普通类群可同时容纳区间 $[Y/2+3\sqrt Y,Y]$ 内各研究素数任意深度的严格标记，绝对次数 $2\prod p^{2m_p}$。全部 $q\le Y$ 全裂，类数所致总对数损失 $o(Y)$ 与所取纵深无关。[完整证明](results/R2890-one-quadratic-field-and-one-joint-class-group-for-an-entire-prime-interval-with-sublinear-total-splitting-loss.md)。
+
+### R2891：The exact relation lattice of every finite native cofactor package and its height on almost every strong ray prime
+
+任意固定余因子包的全部真乘法关系在几乎所有强素 $q$ 上恰由 Möbius 二次卷积的整线性核给出，核外高度由非零支撑系数绝对值之和统一下界。[完整证明](results/R2891-the-exact-relation-lattice-of-every-finite-native-cofactor-package-and-its-height-on-almost-every-strong-ray-prime.md)。
