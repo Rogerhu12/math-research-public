@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：974ac6db2df25b73092939fa0752f32cd599fa8f。
+最近已读公开根与本题 README 的提交：a212a4af93b741e552f76461ff60558ce8e5903c。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -12,7 +12,7 @@
 
 [142段分镜支撑](results/R940-the-actual-142-piece-movie-has-strict-support-on-each-mirror-half.md) 整球无中心，改上下±.68后全时全材支撑>.012，分片应力可用。续固定g优化。
 
-[冻结首末86段106 ppm](results/R940-the-repaired-first-and-last-43-pieces-are-within-106-ppm-of-the-frozen-middle.md) 同一真142段中球，首末整时整材已严至106 ppm，原全程128 ppm。续合56短三次段。 [十五层实下界](results/R940-the-unpatched-fifteen-level-sphere-needs-1-01661543-ppm.md) 未补需>1.01661543 ppm；另一十六层修正降该对到.912771。执行器中断后已重启全域检验。
+[全142段106 ppm](results/R940-the-entire-fixed-middle-motion-is-within-106-ppm-including-all-56-cubics-at-96-ppm.md) 同一真中球；56三次段≤96 ppm，首末86段≤106 ppm，全时D₀<2.98768、管≥.298773，材>.3000607D₀且像正。待1 ppm与冻结精化。 [十五层实下界](results/R940-the-unpatched-fifteen-level-sphere-needs-1-01661543-ppm.md) 未补需>1.01661543 ppm；另一十六层修正降该对到.912771。执行器中断后已重启全域检验。
 
 [正权310段](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 冻结中球首轮采样控制94.992 ppm、焦<.99852。四轮站峰92.566，首段内部106.467，续分裂过峰实段。
 

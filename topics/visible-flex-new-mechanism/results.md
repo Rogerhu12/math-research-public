@@ -492,3 +492,5 @@
 - 已证明 [长臂贯通盘](results/R940-one-fixed-disk-from-tip-to-tip-of-the-long-radial-arms-with-a-saddle-strip-through-the-pinched-core.md) 真C²球R>1、D₀<9.9304，材>3.349、像>.784，同g一盘连两尖。续宽臂全硬弦和余盘。
 
 - R940 已证明 [无预定材料面的有限点集](results/R940-a-free-closed-material-surface-from-sampled-balls-and-local-spanning.md) 初点集只需法球和近邻投影凸包覆盖，任意Hausdorff极限自成无边C¹,¹厚闭面。续把各级真实外形与共同靶一起求。
+
+- R940 已证明 [全142段106 ppm](results/R940-the-entire-fixed-middle-motion-is-within-106-ppm-including-all-56-cubics-at-96-ppm.md) 同一真中球；56三次段≤96 ppm，首末86段≤106 ppm，全时D₀<2.98768、管≥.298773，材>.3000607D₀且像正。待1 ppm与冻结精化。

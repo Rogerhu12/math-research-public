@@ -312,3 +312,5 @@
 - 2026-12-13 22:20:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[锁中球加三层](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 1083875点二号50.832→46.294 ppm，焦仍1.004653，四号31.065且焦.998552。再处理二号真焦区。
 
 - 2026-12-13 22:23:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 [无预定材料面的有限点集](results/R940-a-free-closed-material-surface-from-sampled-balls-and-local-spanning.md) 初点集只需法球和近邻投影凸包覆盖，任意Hausdorff极限自成无边C¹,¹厚闭面。续把各级真实外形与共同靶一起求。
+
+- 2026-12-13 22:24:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全142段106 ppm](results/R940-the-entire-fixed-middle-motion-is-within-106-ppm-including-all-56-cubics-at-96-ppm.md) 同一真中球；56三次段≤96 ppm，首末86段≤106 ppm，全时D₀<2.98768、管≥.298773，材>.3000607D₀且像正。待1 ppm与冻结精化。
