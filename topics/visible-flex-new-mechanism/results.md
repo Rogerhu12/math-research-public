@@ -465,3 +465,5 @@
 - R940 已证明 [任意有界 Hessian 图的全向开关](results/R940-continuously-switchable-full-expansion-on-every-bounded-Hessian-graph.md) 变半径保坏格与环边正应力，尾端缩小后才衰减，全向增益和开关损失可分别指定，尺度比有界。续拼任意全时厚球。
 
 - R940 已证明 [只余几何活动约束](results/R940-only-active-geometry-can-support-a-positive-floor-on-the-fixed-middle-sphere.md) 放开三镜的同中球全时问题，任意正误差与固定几何严余下有一致下降量，近极小列保严余即迫下确界零。已去掉曲率连续模。待控活动法管、端幅与冻结收敛。
+
+- [两极与两肩同轴转动，宏幅腰全时通过任意两端续测地检验](results/R940-two-co-rotating-polar-disks-and-both-shoulders-pass-every-optimized-tangent-extension-on-the-large-thick-asymmetric-oval.md)。同一真闭球初径<3.177、双管>.318、末材幅>.305D 且去标正；公共 .38 弧长的刚转窗连至两张 .22 半径极盘。70,227 个区间节点封住整相、整材、独立两端续长的对偶门，余两盘全谱仍待。

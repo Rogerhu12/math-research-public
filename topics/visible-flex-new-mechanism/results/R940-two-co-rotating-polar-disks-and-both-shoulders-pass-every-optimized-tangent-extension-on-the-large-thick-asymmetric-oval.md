@@ -1,0 +1,60 @@
+# Two co-rotating polar disks pass every optimized two-ended tangent-extension test against a full moving waist
+
+**Proved.** On one smooth closed sphere motion the initial diameter is $D_0<3.177$, reach exceeds $.318$ throughout, and the last phase has $\delta_{\rm mat}>.305D_0$ and $\delta_{\rm E}>0$. Fix a full waist of height $.048$, a circular material window of arclength $.38$ crossing both shoulders, and the two polar disks of projected radius $.22$ to which the window leads. The window and both disks undergo the same rigid rotation through more than $149^\circ$. Their union with the full waist has one exact material metric. Its complement has two disk components, one on each side of the waist. The material area form can be fixed on the entire sphere.
+
+At $r=.318$, **every** pair of these hard labels at **every** old and new phase passes the [two-ended tangent-extension test](R940-opposed-tangent-extensions-create-an-intrinsic-shortcut-beyond-two-radii-and-exclude-the-high-translating-gate.md), with independent continuation lengths and the best tangents at both ends. This includes the ordinary short-chord test. One common metric on the label set meets all the resulting inequalities, including finite chains. The construction changes the physical arrangement of the return disks. Achieving the full tensor bound on the two complementary disks remains open.
+
+## The actual closed motion
+
+Use the convex hull of disks of radii $a=.55$ about the origin and $b=.325$ about $(L,0)$, $L=2.05$. Put $c=(a-b)/L$, $q=\arccos c$, $t=L\sin q$. Starting at the right small-circle tip, the counterclockwise arclengths of the successive small arc, tangent, large arc, tangent and remaining small arc are
+$$
+       bq,\quad t,\quad 2a(\pi-q),\quad t,\quad bq.
+$$
+Call their sum $\ell$ and move the material waist labels forward by $\tau t_{\rm time}$, where $\tau=15\ell/72$. The two marks at fractions $18/72,56/72$ have initial chord in $(.91794277,.91794280)$ and terminal chord in $(2.86190406,2.86190412)$. The half-change exceeds $.97198$. The large circular arc has more than $.41684$ arclength left after subtracting the full shift. Center a $.38$ material window inside this spare arclength. Throughout the motion its physical velocity is rotation about the origin at $\omega=\tau/a$.
+
+For a smooth oval convolve its support function $\max(a,b+L\cos\phi)$ with a nonnegative smooth even angular kernel of arbitrarily small support and mass one. The curvature-radius measure is bounded below by $b\,d\phi$ before and after convolution. The large circular arc remains exactly the same on its trimmed interior. The perimeter is unchanged. The smoothly rounded curves tend to the original in arclength parametrization in $C^1$: their arclength tangents are equi-Lipschitz by the rolling bound, and the support and perimeter convergence identify their unique once-around unit-speed limit with the same starting tip. This retains the displayed windows after arbitrarily small widening and preserves half-change $>.9719$.
+
+Use the [double shoulder and filled-face construction](R940-two-complete-thick-disks-on-the-actual-large-oval-motion-have-one-material-area-form-and-an-exact-wide-cylindrical-waist.md) with inset $b_s=.320$ and cylindrical height $1.10$. Each shoulder is arbitrarily $C^1$-close to a quarter circle of radius $b_s$, with turning rate $<1/.319$ and smooth joins to its wall and face. The limiting planar eroded core is the hull of the original two centers' disks of radii $a-b_s,b-b_s$ (subtract $b_s$ from the support function). Its diameter is $L+a+b-2b_s$. Every point of the closed shell lies within $.3203$ of the core times $[-.55,.55]$. Hence the initial diameter before arbitrarily small adjustments is bounded by
+$$
+              .6406+\sqrt{(L+a+b-.640)^2+1.10^2}<3.17659.
+$$
+The global rolling proof for the double shoulders gives reach at least $.319$ before the small asymmetric modification below. The core contains the origin-centered disk of radius $a-b_s=.230$, by the disk inclusion or the support inequality.
+
+Continue the circular material window along its upper and lower meridians and onto both planar faces, reaching inward to radius $.21$. Include the whole closed radius-$.22$ disk in each face. There is an open overlap with each radial spoke; one can round the corners of these material sets within slightly larger windows. The rigid motion on this entire portion is the same $R_{\omega t_{\rm time}}$. On the rest of the waist keep the circumferential arclength shift. The two prescriptions coincide on their overlap. To extend them, the area Hamiltonian on the waist, up to choice of global sign, is $\tau z$. On the surface of revolution in the traced sector a potential for rotation is $\omega\int \rho\,du$, with $u$ meridian arclength and $\rho$ circle radius. It agrees with the first potential on the overlapping cylinder since $\omega a=\tau$. On each plane disk it continues as a constant plus or minus $\omega\rho^2/2$. A cutoff extends this function from neighborhoods of the traced sets to the whole stationary shell. Its flow gives the required area-preserving spatial registration.
+
+In the upper rigid disk insert three sufficiently small smooth localized graph bumps with distinct recognizable heights, at generic noncollinear marked positions, and rotate them with this disk. They may be chosen on disjoint radial-annular supports away from the spoke edges, with all jets small. Their area correction in material coordinates is constant. An isometry of the two closed images must send the flat upper and lower faces to the corresponding face planes: these are the only planes with two-dimensional open surface patches (the convolved oval has positive curvature), and only the upper face carries these bumps. Their ordered centers force the same planar rigid motion as $R_{\omega}$, which does not preserve the noncircular asymmetric waist. In detail, choose the smoothing kernel positive on the interior of its support. Then the set of angles where the smoothed support is exactly its minimum $a$ is a single proper arc, which cannot be preserved by a nonidentity rotation about the origin. Thus the terminal images are noncongruent; compactness after bounding the rigid translations gives a positive unmarked distance. Tiny graph perturbations preserve reach $>.318$ and $D_0<3.177$ by strict curvature and separated-foot margins. The same two waist marks give the claimed material displacement. The complete equatorial annulus with a single protruding spoke and an attached polar disk on each side leaves exactly one complementary disk on each side; this follows also by cutting each intervening annulus along the positive-width radial spoke.
+
+## The optimized two-ended price
+
+Let $d$ be an old inter-label chord length and $\alpha,\beta\in[0,\pi/2]$ its two acute angles with the tangent planes. For continuations by $rx,ry$ with $\alpha+x,\beta+y\le\pi/2$ and $r(x+y)\le d$, the endpoint estimate from the linked proof gives
+$$
+ B=\Big|(d+r\textstyle\sum\sin A,\ r\sum\cos A)
+                 -r\textstyle\sum(\sin(A+z),\cos(A+z))\Big|,
+ \qquad (A,z)=(\alpha,x),(\beta,y).
+$$
+When $B<2r$ it supplies an intrinsic upper certificate $U=r(x+y)+2r\arcsin(B/(2r))$. Larger initial angles only enlarge the usual endpoint bound on the same admissible range, so the nearest tangents are strongest. By the triangle inequality, $B+2r$ is at least the norm of the first vector. Alternatively, if $U\le M$, writing $z_3=2\arcsin(B/(2r))$ gives
+$$
+ d\le r\sum[\sin(A+z)-\sin A]+2r\sin(z_3/2).
+$$
+For each $0<\chi<\pi/2$ the supporting line of slope $\cos\chi$ therefore gives
+$$
+ d\le M\cos\chi+
+ r\{2(\sin\chi-\chi\cos\chi)+H_\chi(\alpha)+H_\chi(\beta)\},          \tag{1}
+$$
+where $H_\chi(A)=\sin\chi-\sin A-(\chi-A)\cos\chi$ for $A<\chi$ and zero otherwise. Indeed this is the maximum of $\sin(A+z)-\sin A-z\cos\chi$ over allowed $z\ge0$. The function decreases with $A$. Violation of (1) for any one $\chi$ proves $U>M$ for **all** continuation lengths.
+
+The labels on the rigid portion have constant relative chords, and $U\ge d$ by the elementary projection estimate above. All waist labels together with the rigid window's vertical-wall part admit the complete auxiliary embedding $(s,z)\mapsto(P(s+\tau t),z)$ for arbitrary $z$. This is a complete flat cylinder, isometric at every time, with reach at least $b$. Its intrinsic distance proves all these pair tests at once. The two remaining mixed cases follow.
+
+* **A polar or planar spoke foot against the waist.** The projected foot is within $.2301$ of the axis. Its vertical separation is at least $.845$. The outward supporting line at every waist foot is at distance at least $.3198$ from that planar foot, since the oval contains the radius-$.55$ disk. Before a tiny dent, $d\sin\alpha\ge.845$, $d\sin\beta\ge.3198$, $d^2\ge .845^2+.3198^2$. The squared norm in the triangle test is at least $d^2+2rd(\sin\alpha+\sin\beta)+2r^2>16r^2$, since the two unit summands have nonnegative scalar product. Thus no two-ended estimate with $B<2r$ occurs. The inequalities have strict uniform slack for the small modifications.
+
+* **A round shoulder foot against the waist.** Rotate its waist generator to $(a,0)$. Reflect in the radial plane and in the equator as needed. Write $v\in[0,\pi/2]$, $\delta=b_s(1-\cos v)$, $p=(a-\delta,0,.55+b_s\sin v)$ and $z_q\in[-.024,.024]$. A waist point on the small circle has horizontal separation at least $L-a>1.49$. In this case $B<2r$ is impossible: for $d\ge 2r$, the squared norm in the triangle test is at least $d^2+4r^2$ because $1-\cos(\alpha-\beta)\le\sin\alpha+\sin\beta$. All other waist points are reached from $(a,0)$ along the big circle through angle $\theta\in[0,3.362]$ and then an optional tangent segment of length $l\in[0,2.05]$. Thus
+$$
+ q=(a\cos\theta-l\sin\theta,\ a\sin\theta+l\cos\theta,\ z_q).
+$$
+For $Z=p_z-z_q$ and $h_x=p_x-q_x$, one has $d\sin\alpha=|\cos v\,h_x+\sin v\,Z|$, $d\sin\beta=a-(a-\delta)\cos\theta$. At **any** later phase the corresponding two base-oval stations are joined by the same material arclength $a\theta+l$. Their physical chord has no larger norm, and subtracting $\delta$ times the support normal at the shoulder base has a nonpositive cross term in its squared norm by convexity. Consequently the new shoulder-to-waist chord is at most
+$$
+              M=\sqrt{Z^2+(a\theta+l)^2+\delta^2}.
+$$
+The [interval checker](../scripts/r940_verify_all_two_ended_tangent_extensions_on_the_asymmetric_oval_with_two_corotating_disk_returns.js) covers the larger box $[0,3.38]\times[0,2.051]\times[0,1.571]\times[-.0251,.0251]$. On every box it either proves that the squared norm in the triangle test exceeds $16r^2+10^{-5}$ or violates (1) by more than $10^{-5}$ for some $\chi=j/32$, $1\le j\le48$. It uses the smaller angles $\sin\alpha,\sin\beta$ in the decreasing functions $H_\chi$. The run visits 70,227 nodes, with 416 escape leaves and 34,698 support-price leaves, zero unresolved. The trigonometric enclosures use fixed Taylor polynomials with explicit arithmetic allowance and the real Lipschitz bound. All inputs on the smoothed surface converge uniformly to the corresponding positions, normal directions and shifted-arclength labels of this ideal calculation. The finite strict margins let one select the smooth actual surface, then the dent, without changing the classification.
+
+Finally set $d_*(p,q)=\max_{t\in[0,1]}|X_t(p)-X_t(q)|$ on the hard label set. It is a metric by the triangle inequality and embeddedness. The bounds just proved place it below every active old $U$ and above all new Euclidean chords. The triangle inequality therefore enforces every finite chain of the tests on the same labels. Whether those constraints admit a fixed smooth surface metric, realized to the required precision on both complementary disks and all intervening times, is the remaining construction problem.
