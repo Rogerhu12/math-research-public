@@ -435,3 +435,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - R940 已证明 [任1 ppm回接迫材>.328D₀](results/R940-three-intrinsic-distances-transport-the-rim-displacement-through-a-one-ppm-return.md) 整带初径<2.625管.263，三距离锁射线方向误<.0052；材>.861、像正同时，精确>.8625。仍需同g回接。
 
 - 已证明 [D 一条射影标架线](results/R940-one-projectively-rational-frame-line-forces-ambient-rotation-on-an-analytic-killing-torus.md) 解析Killing环面任一固定材料角的切线或法线逐圈射影有理即环境旋转；单位化可非有理。续非有理与八盘。
+
+- R940 已证明 [逐纬任球心二阶门](results/R940-spherical-parallels-with-free-centers-fail-at-second-order-on-a-warped-belt.md) 变倾带相邻纬到任球误≥cv²；f′或K非零即迫圆或全径向，K稠密非零整球纬必旋转。续非球纬。

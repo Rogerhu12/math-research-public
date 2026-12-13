@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：00d64464aeb3d0124eb23cd793966224f45a611c。
+最近已读公开根与本题 README 的提交：d177a55771d2b9d26dd17b01095a5eb7cc416a15。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -18,7 +18,7 @@
 
 [五姿两层同足真越焦](results/R940-the-same-exact-knot-violates-the-focal-guard-on-two-refined-five-pose-fields.md) v=.0123、246/10080第9姿管<.296889216、.297592433；另两脚任靶误>1.66960905及1.54862649 ppm。续改实物。
 
-[任1 ppm回接迫材>.328D₀](results/R940-three-intrinsic-distances-transport-the-rim-displacement-through-a-one-ppm-return.md) 整带初径<2.625管.263，三距离锁射线方向误<.0052；材>.861、像正同时，精确>.8625。仍需同g回接。
+[逐纬任球心二阶门](results/R940-spherical-parallels-with-free-centers-fail-at-second-order-on-a-warped-belt.md) 变倾带相邻纬到任球误≥cv²；f′或K非零即迫圆或全径向，K稠密非零整球纬必旋转。续非球纬。
 
 [43弦两共结真越焦](results/R940-two-actual-interior-vertices-of-the-43-chord-gap-exceed-the-reduced-curvature-limit.md) v=.019、结32和41，管分别<.298367765和.297392152，须改两实位。
 
