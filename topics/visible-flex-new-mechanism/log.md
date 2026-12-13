@@ -466,3 +466,5 @@
 - 2026-12-13 18:39:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[受控的中姿速度](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 一阶.000581、焦.996、速度一导2.20，但用本枝D重算管比例仍不足；五阶时窗最佳在中途。续二三阶同拟。
 
 - 2026-12-13 18:39:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十四阶实幅](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 轴差.02170时焦比.093，焦过的.01619。续联合优化极与外径。
+
+- 2026-12-13 18:44:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 [星形球测度应力](results/R940-a-signed-area-test-for-peak-stresses-on-a-strictly-star-shaped-sphere.md) 同靶真停滞必有非椭圆同号双饱和。转架平均和特征平方估计适用奇异质量。续核实物。

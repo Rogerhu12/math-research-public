@@ -409,3 +409,5 @@
 - 已证明 [长弯两墙全横带](results/R940-a-full-transverse-band-across-the-onset-of-the-real-turn-on-both-walls-of-the-long-bend.md) 双墙净转>.096εδ，沿长延至1.5δ，|y|≥1.88静。远两盘未闭。
 
 - R940 已证明 [十四阶厚球](results/R940-five-simultaneous-amplitude-matches-on-a-smooth-sphere-with-a-067-tube.md) 五维区间真零，D<5.758、管>.67、C约2.699，误O(e¹⁵)。续实幅。
+
+- R940 已证明 [星形球测度应力](results/R940-a-signed-area-test-for-peak-stresses-on-a-strictly-star-shaped-sphere.md) 同靶真停滞必有非椭圆同号双饱和。转架平均和特征平方估计适用奇异质量。续核实物。
