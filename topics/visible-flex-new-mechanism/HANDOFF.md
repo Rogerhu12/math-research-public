@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：5a43032766c9523fdfc87b40025bfe872109450d。
+最近已读公开根与本题 README 的提交：3e9d2a4cf542e3d089d23d4c0543463b0f8236cd。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -56,4 +56,4 @@
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
-[D 真闭环面四肩改为双曲率动片](results/R940-positive-and-negative-moving-Gaussian-curvature-on-the-wide-shoulders-of-the-smooth-closed-rolling-torus.md) 连通精确g面积>84，K>.38及K<−.38各>3.7，材主率端倍率>1.70与<.59。固定充分高频成立，初径<9.996、管≥1.0005、双标>3.003/>1.046。余八盘g。
+[D 重选横腰整片全表面内距恒等](results/R940-a-whole-short-distance-chart-replaces-the-obstructed-transverse-shoulder-and-the-exact-metric-exceeds-89-square-units.md) 旧初末迫ε>.032，新横腰2.164×1.6全时共最短线。真闭厚环面精确g面积>89.35，双号大变曲各>3.7及双标整管留，42201088真胞。余八盘g。
