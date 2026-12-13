@@ -23,3 +23,5 @@
 - [R3363](results/R3363-fifteen-live-supports-without-dilations.md) 末两级十五处均不用缩放，末级 5/8 接入区 <.556，所有接入区 <.56156 ppb，整程真峰不变。
 
 - [R3232](results/R3232-gradient-square-and-height-controls.md) 原初面十六套平均法图任意半步凸组合保全时厚度，1/7 步整面全时 <965 ppb。
+
+- [R3310](results/R3310-sixteen-on-the-last-b-pair.md) 19/48 的第四档姿态接入末两级，十六处共同邻域中十四达标。保全时厚度和末档真实峰值。
