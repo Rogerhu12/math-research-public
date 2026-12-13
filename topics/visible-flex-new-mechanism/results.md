@@ -333,3 +333,5 @@
 - R940 已证明 [非平腰整球四函数](results/R940-an-exact-closed-sphere-reduction-with-no-planar-waist.md) 材图以两列正余弦复原，跨实腰的接缝全喷保持，换侧四次方消最后混合均值。续大幅鞍腰与有限核。
 
 - R940 已证明 [Airy 全球子午二型差的幅度门](results/R940-the-Airy-angular-motion-needs-a-directional-shape-operator-change-above-point-four-eight-for-macroscopic-motion.md)。同轴角移若要材幅>.30D₀，须在某根半子午有 |(S₁−S₀)γ′|>.48；半子午长<2.85，极和腰用同一刚姿。
+
+- R940 已证明 [非平腰真闭球](results/R940-a-genuine-nonplanar-waist-on-a-thick-rotational-metric.md) 固定小e≠0真同g，腰高−e cos2θ/6+O(|e|^1.5)，D₀<7.95，管≥.89，材>.33|e|。现为恒像。续变像及放大。
