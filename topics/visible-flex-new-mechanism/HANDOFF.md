@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：c4be29af226d845f4f7687ee2ffacb1b79048908。
+最近已读公开根与本题 README 的提交：668d9fc8146ef029b10afd8940e4a1949e633b46。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -12,7 +12,7 @@
 
 [142段全时全材148 ppm](results/R940-a-complete-142-piece-closed-motion-at-148-ppm-with-marked-change-above-0-3000607.md) 真43线段换首隙重接28三次，另729108160叶过，D₀<2.98768、管≥.298773；末邻几乎处处材>.3000607D₀且像正。续新物和冻结精化。
 
-[双带双共振母球](results/R940-a-negative-equator-a-positive-bridge-and-a-second-resonant-saddle-annulus.md) 负正负正三简单口，D<4.15、管>.48，光程矩阵行列式>.0002884，I₄<−.01629，两带算术齐备。续真变像。 [双负带五行与曲率初筛](notes/2026-12-13-1413-curvature-filter-and-two-negative-regions.md)。
+[双带真变像](results/R940-a-genuine-changing-image-across-three-parabolic-circles-on-each-hemisphere.md) 同g全时负正负正，三抛物口，D<4.15、管>.48，二四任指定非零小首幅，异时材和像均有正下界。续实幅。 [双负带五行与曲率初筛](notes/2026-12-13-1413-curvature-filter-and-two-negative-regions.md)。
 
 [正腰大位移转移](results/R940-from-a-static-sphere-with-an-elliptic-waist-to-changing-images.md) 两口四行及极秩和一标量足够，任大静球严材管余量传至真变像。续代入实母。
 

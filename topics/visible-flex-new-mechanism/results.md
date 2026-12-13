@@ -436,3 +436,5 @@
 - 已证明 [交环高频一阶收敛与定宽](results/R940-fixed-width-for-oscillating-curvatures-on-the-intersecting-closed-annuli.md) 曲率质量坐标证有界弱解对光滑解唯一，2N交口可指定任紧正曲率窗及独立空间姿，固定重叠中任倍主率变动面积下界、解宽与姿窗不随频率减小。续2(N+1)盘。
 
 - [一张真大宏闭球能用自由环上的两个开区控制全部有限谐钟](results/R940-a-single-physical-macroscopic-two-disk-sphere-can-control-all-finite-harmonic-rim-data-on-its-free-annulus.md)。在 β=.37 两盘物的真实平领加一个固定混合二喷小图，保 D₀<9.99、reach>1、材幅>3.01 和硬标距离测试。对每姿的真环模数与双边谐角，紧支法速像在除共同转角后的全光滑钟稠密，任有限观测可整时小幅精确指定。
+
+- R940 已证明 [双带真变像](results/R940-a-genuine-changing-image-across-three-parabolic-circles-on-each-hemisphere.md) 同g全时负正负正，三抛物口，D<4.15、管>.48，二四任指定非零小首幅，异时材和像均有正下界。续实幅。
