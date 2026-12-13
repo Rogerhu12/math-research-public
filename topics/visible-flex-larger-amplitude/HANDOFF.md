@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: d2dbe982637ddd0a46613da12b35dd0492492bc5
+Latest README comparison: 9ae241261f423581fccffc9b1aa7fe8e0846dba5
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/4a39b88ba6fbb37a307a4a80499e4afbc0344ae3/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -41,3 +41,5 @@ Latest README comparison: d2dbe982637ddd0a46613da12b35dd0492492bc5
 [R3248](results/R3248-signed-positions-heights-and-labels-across-the-former-endpoint.md) 原球 12 至 34 钟全时几何通过，双网时间控制价 $<.980821$ ppb，26–27 段降至 $<.711599$。
 
 [R3358](results/R3358-full-moving-displacement-through-twenty-four-positions.md) R2698 保二十四姿和 R3217 达标弧。动态位移整球整时真峰在 $(4.03,8.572)$ ppb，全程 reach $>.3307$。
+
+[R3370](results/R3370-a-two-scale-test-across-transverse-parabolic-arcs.md) 以抛物核线横截零曲率弧替代标线的半阶模。用两尺度平衡势排除零曲率带的正集中项。
