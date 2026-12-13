@@ -17,3 +17,5 @@
 - [R3515](results/R3515-can-two-accurate-arcs-share-an-image.md) 六个初面精确互不等距。保三反射时，任两面若共用全等姿，至少一方误差 >.022 ppb，不能直接拼达标弧。
 
 - [R3261](results/R3261-through-both-reverse-positions-on-one-accurate-interval.md) R2698 在 [.622,.6266875] 整球整弧 <.01 ppb，标记半距严格降 >.00315514。可接至 R3257。
+
+- [R3265](results/R3265-a-twenty-seventh-accurate-position-and-passage-through-three-quarters.md) R2698 已有二十七个指定正时刻达标，主弧贯通至 .75，标记半距降 >.05333。全程 <2.217 ppb。

@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 304c00c7725ee42ec6c794745388134a06e9249f
+Latest README comparison: 26fd4b3374493dedcee2283b297ad327efc06032
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/3a6fd04498c5da7ebdd71a9e0acdc4bb277c24bc/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -49,3 +49,5 @@ R2698 初面保二十六姿，R3358 全时 4.03<E<8.572 ppb。R3257 接回 L 后
 [R3515](results/R3515-can-two-accurate-arcs-share-an-image.md) 六个初面精确互不等距。保三反射时，任两面若共用全等姿，至少一方误差 >.022 ppb，不能直接拼达标弧。
 
 [R3261](results/R3261-through-both-reverse-positions-on-one-accurate-interval.md) R2698 在 [.622,.6266875] 整球整弧 <.01 ppb，标记半距严格降 >.00315514。可接至 R3257。
+
+[R3265](results/R3265-a-twenty-seventh-accurate-position-and-passage-through-three-quarters.md) R2698 已有二十七个指定正时刻达标，主弧贯通至 .75，标记半距降 >.05333。全程 <2.217 ppb。
