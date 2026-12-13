@@ -395,3 +395,5 @@
 - R940 已证明 [七标四元数证书](results/R940-seven-labels-suffice-after-releasing-all-eight-upper-and-lower-corner-labels.md) 仅四侧加两下中点一上中点，容.002仍材>.304D、像>.0023。释放八角，续查七标内距。
 
 - 已证明 [真物横翼](results/R940-physical-width-wings-at-prescribed-interior-stations-of-the-twisted-sphere-with-one-free-disk.md) 任有限预选内站可伸出与总格数无关的两侧共g刚翼，连接十二标，余一盘。需换低壁增加内距。
+
+- R940 已证明 [侧标排整条底边](results/R940-one-side-mark-excludes-the-entire-opposite-lower-rounding-of-the-travelling-box.md) 保一侧时对端底圆角全域e>.0036，七标中心足>.221，均容.002。须改初壁或整段移足。
