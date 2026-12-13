@@ -2,7 +2,9 @@
 
 - [整族等长非平面闭测地线穿过两号曲率](results/R940-a-whole-annulus-of-equal-length-closed-geodesics-crossing-both-curvature-signs-on-a-moving-thick-sphere.md)。已证斜入共 g 网的等时波前可扫两条静回头，满环真等距面积>13.4，只余两盘。任一条闭线穿两号 K 且自身材>3，整球 D₀<9.91、管≥.995、去标>1.08。
 - [双反对称长带在同一厚闭球](results/R940-two-long-odd-turns-on-a-thick-sphere-with-exact-transfer-across-every-straight-window-of-the-returns.md)。已证两块10.10×.40精确 g 混曲角网及上下整圈，管≥.995、D₀<9.91、末材>3.00、去标>1.08。每个回头 M 个横窗同移，剩隙宽3.184/(M+1)误差二阶，余两盖。
+- [两向反对称与四条平移测地边](results/R940-two-opposite-pairs-of-translated-plane-geodesics-on-a-common-curved-rectangle.md)。已证 θ=π/2+w(KL)，(xw′)′=cos w，共轭角镜像使 p,q 成对复原，两对边真平移，长10.10 宽.80可兼两号 K。
 - [配对反弯四边与有真共轭周期的厚闭球](results/R940-a-closed-sphere-with-a-true-conjugate-period-four-paired-turns-and-two-open-metric-disks.md)。已证 D₀<9.82、管≥1、终材>3.04、去标>1.10；中带共 g，窄翻沿同保面积>69.2，余两盘。整翻沿同保>117.9但满长端点排除，附闭网格。
+- [双向 Goursat 周期与共轭参数相碰](results/R940-what-an-exact-planar-period-requires-of-a-two-way-goursat-strip-including-a-zero-of-the-separation.md)。已证单闭测地圈的转角测度须集中在 a=b₀，全领 b 常值，动弯必有共宽直母。反向配对弯加静转角可实闭周期。
 - [三圈闭壳全盘网格及宽度上界](results/R940-a-common-triangulation-of-the-three-oval-shell-and-a-quantitative-limit-on-the-widths-retained-in-an-isometric-replacement.md)。已证八盘各为指定点放射图，附全闭 OBJ 程序。保原站标换盘时，误差≤.001 强制 W+w<.80，原 .79/.33 所需误差>.17。
 - [整闭厚球含三条正宽动环](results/R940-a-closed-thick-sphere-carrying-three-full-moving-ovals-and-more-than-sixty-seven-units-of-common-metric.md)。已证 R² 中单凹肩外达2可在空间与另一凸肩求交，整单位偏球壳相对磨光保共 g 面积>67.29、D₀<9.64、reach≥.97；295/324 材≥2.95，去标>.05。
 - [三正交动卵形与六轴平交](results/R940-three-orthogonal-ovals-sharing-six-flat-crossings-move-with-one-metric-on-a-thick-octahedral-neighborhood.md)。已证同 g 八个三角洞，闭带宽 .50/.20/.20、面积>21.89、全时异号 r=.97。初 D<9.63，25/27 同姿两宏≥3 和>.19，终材≥3.24；附焊合 OBJ 脚本。
