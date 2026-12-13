@@ -382,3 +382,20 @@ The finite world search released the terminal normal field while fixing the six 
 On the \(30\times22\) physical mesh the equal-area price goes from .00374374383 to .00375825230 and the similarity price from .00336556970 to .00336637645. Both meshes detect an increase in the direct price. The finer mesh gives no inverted sampled cells. Its terminal trial bound for the area assigned to a square-chart cap of radius .035 is .20043464 originally and .20043245 after deformation. The two mesh values quantify the effect of refining the material chart. These finite computations do not yet enclose the exact Green potential or the high spatial modes of a common metric.
 
 Run **49032611723**, job **150819934226**, artifact **16643786249**. [Physical world, two chart resolutions and direct Green prices](https://github.com/Rogerhu12/math-research-public/actions/runs/49032611723)
+
+## Twelve physical directions fitted to the recomputed Green fields
+
+At seven physical clocks of the T18 sphere, keep the initial surface fixed and fit twelve mirror-symmetric Cartesian directions to the oscillation of the actual sampled Green fields on a \(144^2\) grid with cutoff .035. The six axial intercept controls cancel on each modified surface. Each trial recomputes the world jet, harmonic chart, and signed Gaussian curvature load. The maximum world derivative budget was \(10^{-4}\). On the finer material mesh, the transferred coarse field prices at .00061712547 and the field fitted directly to that mesh at .00061681966. The table reports each price before and after applying the field selected on that material mesh.
+
+| Material mesh and Green test | Original | Selected change |
+|---|---:|---:|
+| \(30\times22\), .035 cutoff, equal area | .00358624409 | .00358197968 |
+| \(44\times34\), .035 cutoff, equal area | .00062021892 | .00061681966 |
+| \(44\times34\), \(160^2\), cutoff \(1/24\), equal area | .00057547999 | .00057208246 |
+| Same grid and cutoff, free positive similarities | .00054246662 | .00054168395 |
+| \(44\times34\), \(288^2\), cutoff .025, equal area | .00070495570 | .00070860234 |
+| Same grid and cutoff, free positive similarities | .00064727497 | .00064644540 |
+
+The smallest cutoff detects an increase in the equal-area price, alongside a decrease in the free-similarity price on that same grid. The two source meshes also give different absolute values. The maximum measured inverted chart area was zero. These data resolve the sign of the computed trial changes only at the listed resolutions and times. The all-time registered metric still requires error bounds for the physical quadrature, the harmonic chart and the Green reconstruction.
+
+Run **49039104965**, job **150840967840**, artifact **16646549164**, SHA-256 `09ccc2d5fd323edc4bc7b808d1a545ce96480f02f6c196dd69a3427223920030`. [Recomputed fields and world coefficients](https://github.com/Rogerhu12/math-research-public/actions/runs/49039104965)
