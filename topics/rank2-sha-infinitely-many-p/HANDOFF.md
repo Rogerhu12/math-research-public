@@ -39,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2923：A nonzero fixed oriented CM divisor and the distribution of its residual Weyl marking on the bare norm-prime arrows
 
 将真实三次 CM 测试和旧投影移到靶端，得到逐顶点次数零而至少一处非零的固定有向 CM 除子，刻画其在实际范数素数箭头上的剩余 Weyl 标记分布。[完整证明](results/R2923-a-nonzero-fixed-oriented-cm-divisor-and-the-distribution-of-its-residual-weyl-marking-on-the-bare-norm-prime-arrows.md)。
+
+### R2924：A fixed CM function with the original Brandt valuations and independent first-logarithm norm rows at every large study prime
+
+一个固定 CM 函数在原处给定 Brandt 赋值，在任意有限个另选惯性处的真实一导范数行对所有大研究素数皆能取到可逆矩阵。[完整证明](results/R2924-a-fixed-cm-function-with-the-original-brandt-valuations-and-independent-first-logarithm-norm-rows-at-every-large-study-prime.md)。
