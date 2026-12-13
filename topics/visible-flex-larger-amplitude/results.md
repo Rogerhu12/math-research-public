@@ -63,3 +63,5 @@
 - [R3320](results/R3320-whole-sphere-cartesian-test-at-the-free-terminal-position.md) 原球旧末态 P392 真峰 >.74525380 ppb，笛卡尔位移兼缩放后末态 <.74216，全段另待证。
 
 - [R3430](results/R3430-changing-the-initial-and-terminal-positions-on-b.md) B 允许初面度量改动 .025 ppb 仍有四次真降，.0035 ppb 仍有六次。给出只用一喷和端点 reach 的 .01 ppb 初始连接。
+
+- [R3463](results/R3463-narrow-the-price-on-the-rest-of-the-b-sphere-motion.md) B 末三级第 8、13 段外全程 <.430192，再排除 21 则 <.406238 ppb。第 21 段 >.400510。
