@@ -38,10 +38,6 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 
 ## 新增数学结论
 
-### R3250：Private tame inertia, exact visibility in a modular subvariety, and two different geometric period–index laws in the same Jacobian
-
-私有驯惯性给真正模子簇与固定椭圆曲线的精确 $p$ 主交及通常群可见核。子簇商泛纤维的 $p$ 周期与指数分别为 $p^a,p^{2a}$，整个 Jacobian 商有不同的精确公式。[完整证明](results/R3250-private-tame-inertia-exact-visibility-in-a-modular-subvariety-and-two-different-geometric-period-index-laws-in-the-same-jacobian.md)。
-
 ### R3251：Total ramification of the genuine ordinary Kummer fields and the exact first wild unramified alternative
 
 真实普通 Kummer 塔自第三层起全分歧且次数最大。第二层只有全分歧与不分歧两种，精确由首个本原野中心值与原导赋值决定。[完整证明](results/R3251-total-ramification-of-the-genuine-ordinary-kummer-fields-and-the-exact-first-wild-unramified-alternative.md)。
@@ -49,3 +45,7 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 ### R3252：Full local Mordell–Weil surjectivity and no relaxation of any usual primary Selmer condition above one short prime on the wild tower
 
 一枚短惰素数上，原野塔中所有上方处的实际点像同时满射到当地群，放松这些通常 Selmer 条件不使群增大。[完整证明](results/R3252-full-local-mordell-weil-surjectivity-and-no-relaxation-of-any-usual-primary-selmer-condition-above-one-short-prime-on-the-wild-tower.md)。
+
+### R3253：Two rational Cartier extractions in the fixed algebraic parameter recover the original ordinary moment to two digits
+
+在原有理坐标分别对 $Y'$、$V'$ 取一次和 $2b$ 次 Cartier 系数，积分后作形式反演。至 $p-3$ 阶模 $p^2$ 同时恢复全部原矩乘显式单位，$(p+1)/2$ 次读出原首导是否为单位。检验不用局部周期。[完整证明](results/R3253-two-rational-cartier-extractions-in-the-fixed-algebraic-parameter-recover-the-original-ordinary-moment-to-two-digits.md)。
