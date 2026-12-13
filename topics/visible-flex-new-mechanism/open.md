@@ -35,6 +35,8 @@
 
 ## C exact jet extension
 
+[单调曲率平腰的所有移相](results/R940-the-entire-shift-of-a-monotone-curvature-waist-is-controlled-by-its-two-axes.md)。弧长起于长轴，$e^{-i\theta}X(\theta)$ 在以两半宽为直径的闭盘内，故整腰最优标记幅恰为两半宽之差。 双镜且首象限曲率不增时，二、四谐波门因此涵盖腰上全部标记集。
+
 [三成对径见证迫二、四谐波](results/R940-the-second-and-fourth-speed-harmonics-required-for-a-thirty-percent-waist.md)。凸平腰按短轴外法起算，正交两径达标须 $C_2>.894,C_4>.418$，当前第四项 $-.049803$ 须变号。 无正交时按最短径法角仍有 $C_2>.718,C_4>.3305$。
 
 [真实 C² 闭球插值与解析求导](notes/R940-a-closed-C2-interpolant-with-analytic-coordinate-derivatives-for-the-fifteen-percent-waist.md)。每纬角标九次、经向五次，极端真二喷，固定同靶，N=48/72/114 采样 Gram 误 2.80e−6→4.69e−7→3.87e−8。径 2.938958、曲率峰 3.401171 仍缺整域验证，幅约 15%。 续改腰幅。

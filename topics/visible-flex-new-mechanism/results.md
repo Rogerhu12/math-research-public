@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [单调曲率平腰的所有移相](results/R940-the-entire-shift-of-a-monotone-curvature-waist-is-controlled-by-its-two-axes.md)。弧长起于长轴，$e^{-i\theta}X(\theta)$ 在以两半宽为直径的闭盘内，故整腰最优标记幅恰为两半宽之差。
 - [三成对径见证迫二、四谐波](results/R940-the-second-and-fourth-speed-harmonics-required-for-a-thirty-percent-waist.md)。凸平腰按短轴外法起算，正交两径达标须 $C_2>.894,C_4>.418$，当前第四项 $-.049803$ 须变号。
 - [全角移只算每纬两种直径](results/R940-the-whole-shift-amplitude-between-two-diameters-on-each-material-parallel.md)。每纬 (水平半径,高) 的合格点对给真实时相的材距下界，反转材料角的三维曲线直径给整时上界。
 - [镜球角移材距的最优刚配](results/R940-sharp-rigid-registration-of-the-mirror-sphere-and-a-circle-test-at-any-shift.md)。平腰四分之一转全局对齐精确，鞍腰合标在同号高处可取全弦，任角在阈内只须验一个圆周角。
