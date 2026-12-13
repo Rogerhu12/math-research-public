@@ -194,3 +194,5 @@
 - 2026-12-13 08:11:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [内倾U实刚鞍](results/R940-a-tapered-saddle-along-nearly-the-entire-common-turn-with-a-strict-exit-comparison.md) 扩至角1.79..1.94、|v|≤H+1.05(1.95−φ)，肩深.168，全时硬弦过，角1.90直伸.10至末环失败。续端切与余盘。
 
 - 2026-12-13 08:12:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 [初直段六距](results/R940-six-initial-distances-that-force-a-different-input-on-the-inward-arm.md)内高.99已排原盖一ppm，1.23排250ppm；R=.995保末标时新盖须改一项初距平方逾495ppm。续换盖。 续用非原直母上盖。
+
+- 2026-12-13 08:13:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿另十二层](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 2536800足共谱.9534662–.9563057 ppm，焦.996000；9/36足v=.0082961角0。仅网点；续全10081角审查和补时。

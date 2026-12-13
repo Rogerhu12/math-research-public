@@ -252,3 +252,17 @@ In the next correction an early parameter write attached the new 20 radial knots
 | 3 | 94.25554 | 0.125000 | 1.0969745 |
 
 All four have a curvature failure between fitted marks. The four univariate fits require a joint correction of both physical fields at additional interior times.
+
+## A second twelfth field on five positions
+
+**Numerical evidence.** [Correction on the actual disks with a changing middle](https://github.com/Rogerhu12/math-research-public/blob/f7e73c7c71555ccc91e3159197657ff5f23df131/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/f7e73c7c71555ccc91e3159197657ff5f23df131/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49057125508, archive 16664062735 SHA-256 937265d9f06d97d13d6fd3ce90c00d047b3fce3afa3ba3d34ca59f643c44bdc6, local-0.npz SHA-256 423368dede28fdd948a6d79c28aa324e0a57904864511fc5f8f65809d7029402. Retain the eleven levels, including the moving middle and the two additional physical disks. Generate the two other positions by exchange. Use 240 angular intervals in the new correction and 531356 free coefficients. This is a separate branch from the 315-interval continuation. The search now tolerates a penalized excess in the focal test to let the newly found sites drive the correction. The final estimates below are unpenalized. Twenty-three accepted steps. On the same 2536800 material sites per position we get the following values.
+
+| field | center iterations | pair lower ppm | shared upper ppm | maximum scaled focus at .298654 |
+| --- | --- | --- | --- | --- |
+| input | 8 | 1.48441095 | 1.49847873 | .999590970 |
+| output | 0 | .95346622 | 1.50959501 | .995999991 |
+| output | 8 | .95346622 | 1.00839264 | .995999991 |
+| output | 21 | .95346622 | .95638695 | .995999991 |
+| output | 60 | .95346622 | .95630563 | .995999991 |
+
+Use CENTER_EVAL, with a pointwise common tensor relative to the inherited middle, accounting for the denominator by its worst norm 1.157667 ppm. The tight pair is now 9 and 36 at axial .0082961, angle zero. The three largest focal products per independent position occur respectively at radial .02319, .033, .06353688. Sampled initial radius 1.493015953 rounded up, waist half-chord difference above .89645173. The common tensor on this grid has no interpolation or fixed-refinement guarantee. In particular do not transfer this value to angular gaps, unsampled radial stations, or missing times. The next audit includes the entire 10080 lattice, additional interior radial stations and the previous failing sites.
