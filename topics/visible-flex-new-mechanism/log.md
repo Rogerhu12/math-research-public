@@ -258,3 +258,5 @@
 - 2026-12-13 15:14:49 UTC, global route. A principal Beltrami comparison controls true interior annulus densities pointwise under arbitrary rim-preserving registration. The physically enlarged pair of bulges gives an explicit six-ppm obstruction at the same exact outer clocks, and a two-ppm obstruction to every registration of the full closed sphere. [Interior comparison](results/R940-nearly-isometric-physical-annuli-with-identical-entire-clocks-must-also-match-their-interior-conformal-densities.md), [physical test](results/R940-growing-two-small-bulges-detects-more-than-six-ppm-with-the-outer-clocks-exactly-fixed.md).
 
 - 2026-12-13 15:14:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[两隙逐步改形](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 十七姿0–2、9–11中点锁焦后峰8971、5860 ppm。先前联合峰36.224 ppm仍优。续换初物或联合路径。
+
+- 2026-12-13 15:16:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 [只验截断光程](results/R940-an-optical-variation-on-a-truncated-sphere-suffices-for-exact-image-change.md) 每段光程在截极球面的一阶等距变化下能独立改变，即自动可选全部空间控制并转真变像。单负腰只须一条局部变化。续免验延入正领。
