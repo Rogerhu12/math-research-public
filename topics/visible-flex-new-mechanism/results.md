@@ -358,3 +358,5 @@
 - R940 已证明 [真扭盒长带接口](results/R940-joining-a-thin-axial-helicoid-to-both-rotating-caps-on-the-true-shell.md) 纯螺面接两端平座，滚动框整长对数接壳；可换同领中央带，保全管和十二标。待补侧壁共同g。
 
 - R940 已证明 [两轮接全时](results/R940-two-passes-in-time-for-local-descent-rules-without-common-frames.md) 按时间帽奇偶逐轮重算，允许各极限图独立选频与方向，免跨图兼容。续混合材料修正。
+
+- [原大卵弧长腰的两张完整返盘同时保同一材料面积形式](results/R940-two-complete-thick-disks-on-the-actual-large-oval-motion-have-one-material-area-form-and-an-exact-wide-cylindrical-waist.md)。改水平法，双盘各面积>6.4498，腰高.50真共g，D₀<3.12943、管≥.319、同刻材>.3141D₀且像变。肩上全谱归为一个显式剪项，整盘的共g仍待解。
