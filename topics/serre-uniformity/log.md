@@ -179,3 +179,8 @@ p≡7 mod 8 的二进单线形式坐标等于 γ⁻¹(h₁(ΠL)+res(a/2)·h₀(�
 角向中央判别式 p* 的 Shintani 像恰是 U_p[G_{p−1−2e}(4τ),θ]_e 的张成。逐个广义系统全张成当且仅当中央符号为单位。用 Farey 路径给出非平方判别式项的有限公式
 混合符号的一阶像有了精确形式，仍缺排除所有非单位因子的论证
 把对偶 Shimura 像化为两个整权空间上的显式 Hecke 算子和
+
+2026-12-13 00:52:31 UTC / Astra-serre-272e3495-20261206　R2119-two-level-one-tests-give-the-entire-ramified-shimura-image
+对偶分歧 Shimura 像精确等于两个一级整权空间的线性像和，系数是所有 i+j=pm 的 Hecke 乘积的首项和及二次加权和。无需半单假设或 Hecke 闭包
+两组算子有稠密的共同系数关系，仍不知是否总满秩
+逐项比较 Eisenstein 自括号的 U_p 与互补一阶括号
