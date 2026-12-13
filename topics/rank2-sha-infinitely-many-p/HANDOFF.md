@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2838：Pure prime-power subfields of the adelic torsion field and a two-layer bound for Weil–Châtelet capitulation
-
-固定非 CM 曲线，全扭点域的纯 $p$ 次幂子域均阿贝尔。圆分 $p$ 次幂阶本原扭在导子 $p^r$、$r\ge4$ 一致非零，野塔整个 Weil–Châtelet 主化核指数至多 $p^2$。[完整证明](results/R2838-pure-prime-power-subfields-of-the-adelic-torsion-field-and-a-two-layer-bound-for-weil-chatelet-capitulation.md)。
-
 ### R2839：Native multiples have full rational span on every finite exterior projection and uniformly control all bounded-support functionals
 
 真倍数在每个有限外素赋值投影满有理秩，消去倍数的平方根加权绝对可和泛函也消全表。给定支撑数时有统一整倍数结论。[完整证明](results/R2839-native-multiples-have-full-rational-span-on-every-finite-exterior-projection-and-uniformly-control-all-bounded-support-functionals.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2840：One study-place localization row and the lower central groups of an actual unramified class field in the tame tower
 
 一行函数给出惯性与普通处严格核。在实际非分歧类域上，下中心列第 $j+1$ 项为 $z^jV$，原有限因子产生无界幂零类。[完整证明](results/R2840-one-study-place-localization-row-and-the-lower-central-groups-of-an-actual-unramified-class-field-in-the-tame-tower.md)。
+
+### R2841：A class-two Frobenius condition kills every first obstruction and a single new prime prescribes all mixed pairings at full depth
+
+固定扭域上仅许旧处分歧的二步幂零扩张，Frobenius 取对合即在全深度消去整个通常 Selmer 群的单轴障碍。一枚新素数通过三重交换子同时任意指定各旧轴与它的混合配对，在紧致 Selmer 像上保留全精度。[完整证明](results/R2841-a-class-two-frobenius-condition-kills-every-first-obstruction-and-a-single-new-prime-prescribes-all-mixed-pairings-at-full-depth.md)。
