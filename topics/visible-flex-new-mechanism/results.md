@@ -382,3 +382,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - R940 已证明 [实弦全管二阶价](results/R940-a-quadratic-reach-budget-for-straight-interpolation-of-material-positions.md) 位置差≤.0047、导数差≤.010、联络差≤.024时六层72 ppm两端可直连97 ppm、管.2987225。须核新内点。
 
 - 已证明 [D 同一真闭环面精确共g面积>84.10](results/R940-the-through-arms-and-fixed-shoulders-of-the-closed-rolling-torus-carry-more-than-84-square-units-of-one-exact-metric.md) 宽肩口3.170/2.416、另一活动弯腰宽1.88，42303488全时全站胞，全管双标保留，余八盘。
+
+- 已证明 [D 真闭环面四肩改为双曲率动片](results/R940-positive-and-negative-moving-Gaussian-curvature-on-the-wide-shoulders-of-the-smooth-closed-rolling-torus.md) 连通精确g面积>84，K>.38及K<−.38各>3.7，材主率端倍率>1.70与<.59。固定充分高频成立，初径<9.996、管≥1.0005、双标>3.003/>1.046。余八盘g。
