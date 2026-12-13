@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3054（The entire second augmentation kernel of a rank-zero twist recovers usual rational descent at every depth）**。固定合适的秩零扭曲 $B$，反射子域 $J_n$ 上整个通常 Selmer 的 $u=((\gamma-\gamma^{-1})/2)^2$ 核同构于 $\operatorname{Sel}_{p^n}(A/\mathbf Q)$。在有限约化通常主部上核的对数阶增量最终为 $2+\operatorname{corank}\Sha[p^\infty]$。[完整证明](results/R3054-the-entire-second-augmentation-kernel-of-a-rank-zero-twist-recovers-usual-rational-descent-at-every-depth.md)。
+
 - **R3053（The original strict Heegner class has exact content equal to the usual half-length plus the rational localization index）**。原严格 Heegner 类在本原有理点关系上的含量，恰为通常主部半长加两点定位指数。无限层与有限层主化各贡献一次有限修正。深度 $m$ 的预选惰性读数阶若为 $p^a>1$，则整个通常主部长度为 $2(m-a-e_p)$。[完整证明](results/R3053-the-original-strict-heegner-class-has-exact-content-equal-to-the-usual-half-length-plus-the-rational-localization-index.md)。
 
 - **R3052（Genuine off-diagonal CM readings give a full block of independent logarithms at every place and transcendental quotients by the original Euler logarithm）**。各短导子任取一个非对角真比，去掉一个角共轭的 Galois 差连同每个 Euler 比在所有导子上乘法独立，其任一素位对数在代数数上独立。[完整证明](results/R3052-genuine-off-diagonal-cm-readings-give-a-full-block-of-independent-logarithms-at-every-place-and-transcendental-quotients-by-the-original-euler-logarithm.md)。
