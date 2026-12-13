@@ -64,6 +64,8 @@
 
 [正腰与完整平柱可关于同一赤道用单盘复制闭成厚球](results/R940-a-thick-doubled-disk-with-two-positive-moving-belts-and-one-complete-flat-equator.md)。初径<3.023，管>.303，两正曲腰各给>.325D₀、中央平柱给>.314D₀。若同一张补盘能在共g下保开放竖柱领与盘内滚球，单脚高度 p_z+r|N_z|≤镜高 即全付跨镜足；已实现所有这些几何门，余在此一盘的全局共同度量。
 
+[正腰小误差闭补的初下盘必有真负曲率](results/R940-every-small-strain-filling-of-the-positive-belt-has-negative-curvature-in-its-initial-lower-disk.md)。若两端管≥.303 且同一靶误差≤3.637%，则初态正腰的向下材料盘必须含K<0开集。它的跨姿投影和两端法向度迫初盘面积≥5.40845(1−e)/(1+e)，而K≥0假设嵌接凸上盘后，真40方向支撑与对径内球底限给下盘面积<5.02876。
+
 [任有限刚动描述中，每个真实反刚组件都必须以鞍足覆盖整法球](results/R940-every-genuinely-improper-piece-in-a-finite-rigid-endpoint-description-covers-the-normal-sphere-by-saddles.md)。只需逐材至少一种端点刚动，不预设接缝、图册或分片规则。不同刚动交界的真二喷自逼镜平面与零二型；每个非平反刚组件按每个普通法向至少贡献一个负高斯足。真初球 D₀≤10r 时此类组件至多17个，若有正球面积的方向无鞍足则只可能统一正刚。
 
 [全类宏动精化必须有一个整时共用的材料负高斯曲率矩](results/R940-one-finite-material-test-detects-negative-gauss-curvature-throughout-every-thick-macroscopic-refinement.md)。只固定管径比和正材幅，存在有限次数、严格负余和小误差阈，使某个初世界多项式平方在每姿对有号 KdA 的积分同时严格负；允许换靶和真物。对已选材料权另有双球面积卷积的显式 O(√ε) 误差，管归一且权值、梯度、初 Hessian≤1 时，1 ppm 两姿差<.007430 A₀。统一阈值尚无数值。
