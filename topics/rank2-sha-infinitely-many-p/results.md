@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2849（All elementary lengths from squarefree mixed moments with every single-axis obstruction zero）**。把二步幂零域条件用在全部较低精度，清去交替矩阵的整组一次项。单列素数所有偶前缀的无重复混合矩最低赋值为通常初等长度的截断部分和。最短见非零的偶长度恰为二加原可除余秩。[完整证明](results/R2849-all-elementary-lengths-from-squarefree-mixed-moments-with-every-single-axis-obstruction-zero.md)。
+
 - **R2848（Bounded-degree CM functions in an exact last ring class character with the entire original angular field retained）**。在保留全部原角域时，第二 CM 系统的每个末环类层有一致有界次的真函数，原表赋值不变，函数除子死于全部较低导子。[完整证明](results/R2848-bounded-degree-cm-functions-in-an-exact-last-ring-class-character-with-the-entire-original-angular-field-retained.md)。
 
 - **R2847（Every exact native shell has divergent positive and negative prime-angle readings at the harmonic weight）**。任一非零实奇函数在精确倍数层的外素角向读数正负两部于调和权下均发散，每个尾段均满秩。[完整证明](results/R2847-every-exact-native-shell-has-divergent-positive-and-negative-prime-angle-readings-at-the-harmonic-weight.md)。
