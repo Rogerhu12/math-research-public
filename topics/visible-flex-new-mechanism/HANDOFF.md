@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：d53a99296d99d957733f3f77ba68b7ec4f392014。
+最近已读公开根与本题 README 的提交：4d7f8f65d800e4aa739bd9034b9d9bd72f3a80cf。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -16,7 +16,7 @@
 
 [实二次时窗](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 半径.315，一阶峰.00033394，整时间系数上界在330408点支撑比例.00056739。焦为限。续三次联合和大幅。
 
-[十七姿再拟](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 620256点32.53751 ppm，峰转站2与11在.1782649，材比采样.30019。续换实基和钟。 [峰旁空间张量必振荡](results/R940-a-positive-limiting-error-forces-spatial-oscillation-of-the-stretch-tensor.md) 严几何余量下近峰单姿C¹紧就够，∇A有界即零下确界，免星形或二导紧。续查实际固定g列与余量。 [前项](notes/2026-12-13-1920-open-patches-and-a-new-seventeen-position-fit.md)。
+[十七姿再拟](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 620256点32.53751 ppm，峰转站2与11在.1782649，材比采样.30019。续换实基和钟。 [峰线碰撞二择](results/R940-only-collisions-of-peak-directions-matter-in-the-compact-spatial-limit.md) 严余量正极限须同一空间方向正负峰互换，或双号处逼近同号峰线分叉；斜交两线仍可解。续紧性实证。 [前项](notes/2026-12-13-1920-open-patches-and-a-new-seventeen-position-fit.md)。
 
 [正腰交替精确变像](results/R940-exact-change-of-image-for-an-alternating-geodesic-in-positive-curvature.md) D<2.001、管>.250、材>2.412|e|，去标≥cₑΔt。小幅，续实幅。限流恢复后四条已补。 [跨腰有号高度](results/R940-signed-height-across-the-alternating-waist-under-all-rigid-alignments.md) 正反配准共用一标量，保异侧高度与三维差；小交替真球得等式。续直接升腰。
 

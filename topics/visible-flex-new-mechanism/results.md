@@ -322,3 +322,5 @@
 - R940 已证明 [短原函数逐点解振荡](results/R940-pointwise-metric-control-from-short-primitives-near-a-C1-compact-set.md) C¹紧姿集邻域固定直交架分片，空间补偿导数受控，两伸长方向点态实现目标，二导扰动可小。续闭族下确界。
 
 - R940 已证明 [峰旁空间张量必振荡](results/R940-a-positive-limiting-error-forces-spatial-oscillation-of-the-stretch-tensor.md) 严几何余量下近峰单姿C¹紧就够，∇A有界即零下确界，免星形或二导紧。续查实际固定g列与余量。
+
+- R940 已证明 [峰线碰撞二择](results/R940-only-collisions-of-peak-directions-matter-in-the-compact-spatial-limit.md) 严余量正极限须同一空间方向正负峰互换，或双号处逼近同号峰线分叉；斜交两线仍可解。续紧性实证。
