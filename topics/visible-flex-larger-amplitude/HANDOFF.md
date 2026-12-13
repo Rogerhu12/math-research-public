@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 13c735d2ebd6d0335d2c3be3b43ada79702cefd9
+Latest README comparison: 53f096f77d876fd0a38652e70c292ffdcf23aaa2
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/57543c4586e59faec6a2c41ddd4c1432cedc246e/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -49,3 +49,5 @@ Latest README comparison: 13c735d2ebd6d0335d2c3be3b43ada79702cefd9
 [R3046](results/R3046-a-thick-full-motion-retaining-the-complete-improved-late-b-interval.md) 同一 B 初面，在全部 [5/8,2/3] 保留 R2959 的 <.60577 ppb 实物，向外过渡。整球整时域 reach>.3307，误差 <36.7 ppb，原幅度和五帧不变。
 
 [R2308](results/R2308-a-single-certified-position-step-drops-the-marked-whole-movie-error-by-more-than-03687-ppb.md) 同一 R2151 初面和度量上，393 钟整程统一步长 19/30，使真实最大误差下降 >.3687 ppb 至 <2.882 ppb。全时 reach>.330655，两项位移仍达标。
+
+[R3050](results/R3050-the-entire-38-interval-physical-refinement.md) B 的完整 38 段（全段原有内部修正）使全时真峰由 >566.448 降至 (321.785,520) ppb。只把其中两段换成 R2866 有理位置，全时真峰再降至 <31 ppb。
