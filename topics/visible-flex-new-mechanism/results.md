@@ -293,3 +293,5 @@
 - R940 已证明 [闭球非线性归四函数](results/R940-four-analytic-scalar-functions-on-the-critical-strip-suffice-for-the-whole-nonlinear-closed-sphere.md) 全姿真实C²闭球，极二型与材图光程锁定。除准备带四个固定张量系数外共g；四系数在临界闭复带上解析依赖静态载荷，零点导数四行已联逆。续变动逆与非零解。
 
 - 已证明 [四高墙整域双端法价](results/R940-full-two-end-tests-on-all-four-tall-negative-walls-of-the-same-sphere.md) 四墙至1.97全标与>22活动负区全材，同一光顺球全初路全投影双端法价零损，8弯跨球及5直接比较过。续四盘。
+
+- R940 已证明 [四行相位 Newton 定理](results/R940-a-phase-Newton-theorem-for-four-moving-rows-of-different-polar-orders.md) 变动四列具文中闭带余界即收敛；取 a=43P/6 分权，四块余阶1/3、1/6、1/4、1/12，解调保高低范，非零输入修正O(d^19/12)。续核真伴应力。
