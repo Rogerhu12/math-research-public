@@ -7,7 +7,9 @@ const {prepare:makeRibbon}=require('./r940_join_the_positive_elbow_to_a_relocate
 const {prepare:makeHemisphere}=require('./r940_close_every_meridian_angle_of_the_stationary_return_into_a_complete_unit_geodesic_circle_and_hemisphere.js');
 const {spec}=require('./r940_certify_the_original_north_pole_its_meridian_and_the_relocated_pole_on_the_connected_return_ribbon.js');
 
-function makeChecker(angular=1) {
+function makeChecker(angular=1,bank=-1) {
+ if(bank!==-1&&bank!==1)throw Error("unknown bank");
+ const startOfSupport=bank<0?486:480, generatorDepth=bank<0?16:12;
  const {base,cfg}=certifiedBase(),g=base.g;
  const {Q,I,add,sub,mul,div,scale,sq,root,trig,zero,pi}=g;
  const R=Q(87,100),dot=(a,b)=>a.map((x,i)=>mul(x,b[i])).reduce(add);
@@ -52,7 +54,7 @@ function makeChecker(angular=1) {
    // The unmodified central latitude interval is covered by the supporting-plane test at v=0.
    for(const tab of [t,projectedStrip(t,g,F,nb,[311,348,805])]){
       for(let i=0;i<tab.world.length;i++)for(const d of initial?[0]:[0,1]){
-         if(tab===t&&!initial&&i>=486*F/768&&i<526*F/768) continue;
+         if(tab===t&&!initial&&i>=startOfSupport*F/768&&i<526*F/768) continue;
          others[d].push(ebox(center(tab,i,d?1:-1),[tab===t?'bank':'swept tongue',i]));
       }
    }
@@ -68,7 +70,8 @@ function makeChecker(angular=1) {
       for(const d of initial?[0]:[0,1]){
         const seed=center(t,i,d?1:-1);
         for(let k=0;k<blocks;k++) {
-          const vv=[Q(-depth*(k+1),100*blocks)[0],Q(-depth*k,100*blocks)[1]];
+          const segment=[Q(depth*k,100*blocks)[0],Q(depth*(k+1),100*blocks)[1]];
+          const vv=bank<0?[-segment[1],-segment[0]]:segment;
           const p=seed.map((x,j)=>add(x,mul(vv,projected[j])));
           wing[d].push(ebox(p,[i,k]));
           const hh=hemi.compare(p,d?1:-1,initial);
@@ -85,7 +88,7 @@ function makeChecker(angular=1) {
    if(initial)pairs.push({type:'self',d:0,...test(wt[0],wt[0],true,6917700,false)});
    return {lo,hi,den,F,first,last,depth,initial,minimum,maxHemisphere,pairs};
  }
- return {run};
+ return {run,generatorDepth};
 }
 
 const pitchCuts=[-245,-160,-75,10,95,180,265,350,435,520,605,690,775,860,945,1030,1115,1200,1285,1370,1455,1510,1557];
@@ -97,7 +100,7 @@ function pricePitchBand(checker,index) {
  const leaves=[];
  function price(lo,hi,den,depth) {
    visited++;
-   const record=checker.run(lo,hi,den,1536,16,36,504,514,16,10,false);
+   const record=checker.run(lo,hi,den,1536,16,36,504,514,checker.generatorDepth,10,false);
    if(record.pairs.every(pair=>pair.pending===0&&pair.bound>1.7401)
        &&record.minimum.every(bound=>bound>1.7401)){
      leaves.push({lo,hi,den,pairMinima:record.pairs.map(x=>x.bound),hemisphereMinima:record.minimum});
@@ -113,14 +116,16 @@ function pricePitchBand(checker,index) {
          hemisphere:Array.from({length:2},(_,k)=>Math.min(...leaves.map(x=>x.hemisphereMinima[k])))};
 }
 function initial(checker) {
- const v=checker.run(-245,-245,1000,3072,24,48,504,514,16,12,true);
+ const v=checker.run(-245,-245,1000,3072,24,48,504,514,checker.generatorDepth,12,true);
  if(v.pairs.some(p=>p.pending||p.bound>=6.91771)||v.maxHemisphere>=6.91771)throw Error('initial inward center diameter');
  return {upper:v.pairs.map(p=>p.bound),hemisphere:v.maxHemisphere};
 }
 if(require.main===module) {
- const checker=makeChecker(1);
- if(process.argv[2]==='initial')console.log(JSON.stringify(initial(checker)));
- else if(process.argv.length>2)console.log(JSON.stringify(pricePitchBand(checker,Number(process.argv[2]))));
+ const bank=process.argv.includes("--positive")?1:-1;
+ const checker=makeChecker(1,bank);
+ const args=process.argv.slice(2).filter(arg=>arg!=="--positive");
+ if(args[0]==='initial')console.log(JSON.stringify(initial(checker)));
+ else if(args.length)console.log(JSON.stringify(pricePitchBand(checker,Number(args[0]))));
  else {
    console.log(JSON.stringify(initial(checker)));
    for(let k=0;k<pitchCuts.length-1;k++)console.log(JSON.stringify(pricePitchBand(checker,k)));

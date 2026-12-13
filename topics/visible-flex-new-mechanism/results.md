@@ -257,7 +257,7 @@
 
 - 已证明 [单节任转角分配仍须换初盖](results/R940-each-one-radian-cell-needs-a-different-roof-even-with-arbitrary-turn-distribution-and-a-new-fixed-cross-section.md) 原一弧度节初路<3.956、末弦>4.521，误差>.132，任替盘须在八路各避一空球半径.135。续变高。
 
-- R940 已证明 [三极实柄原负岸加宽的公共平片](results/R940-a-fixed-flat-region-of-area-over-008735-on-the-thick-moving-three-pole-handle.md)对原螺带纬504–514给出固定平度量新材料面积>.08735、Fermi高度趋近.158。143个真时间区间证全柄两号滚球半径.87，初径<8.6578。其余整张补盘的材料和法管仍须与该柄统一。
+- R940 已证明 [三极实柄两岸同时加宽的公共平片](results/R940-a-fixed-flat-region-of-area-over-008735-on-the-thick-moving-three-pole-handle.md#the-opposite-bank-can-be-widened-at-the-same-time)在纬504–514新增固定平度量面积合计>.15661，负/正Fermi高度分别趋近.158/.118。两侧143/126个整时区间、互岸凸支撑共同证全柄滚球半径.87，初径<8.6578。剩余整张闭补盘仍须同度量且同管。
 
 - R940 已证明 [四节定谷新初盖](results/R940-a-longitudinal-valley-on-the-core-of-four-equal-sleeves-and-a-two-sided-rolling-rule-for-its-thickening.md) 单侧曲率判据保底片管2.015，沿弧增>.37，厚球D₀<9.89管>1、材>3.002、像>1.39。底片同g，壳双壁整环双帽同g，面积形体积总均曲同守；余式(2)。
 

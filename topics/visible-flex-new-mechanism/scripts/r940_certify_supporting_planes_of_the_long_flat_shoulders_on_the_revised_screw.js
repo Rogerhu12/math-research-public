@@ -48,7 +48,7 @@ function priceSupport(base,cfg,first,last,direction,depth,radius,count=96,F=768)
 function verify() {
   const {base,cfg}=certifiedBase(),{Q}=base.g;
   const records=[];
-  const cases=[[448,474,1,30,89],[496,519,1,30,89],[496,522,-1,30,89],[486,526,-1,16,88],[504,514,-1,16,88]];
+  const cases=[[448,474,1,30,89],[496,519,1,30,89],[496,522,-1,30,89],[486,526,-1,16,88],[504,514,-1,16,88],[480,515,1,12,88],[488,526,1,12,88]];
   for (const [first,last,direction,depth,radius] of cases) {
     const result=priceSupport(base,cfg,first,last,direction,Q(depth,100),Q(radius,100));
     const minimum=Math.min(...result.minMargin.flat());
