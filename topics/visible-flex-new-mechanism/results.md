@@ -440,3 +440,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - R940 已证明 [逐纬任球心二阶门](results/R940-spherical-parallels-with-free-centers-fail-at-second-order-on-a-warped-belt.md) 变倾带相邻纬到任球误≥cv²；f′或K非零即迫圆或全径向，K稠密非零整球纬必旋转。续非球纬。
 
 - 已证明 [D 复续真正曲质量](results/R940-a-full-sphere-of-positive-curvature-must-survive-complex-continuation-of-a-closed-isometric-bending.md) 实部闭浸入须付4π与4πg的逐方向门；互倒共轭拼片切口须留真椭圆片，分离全积域Goursat已除。续八盘。
+
+- R940 已证明 [变倾带双正环接两整平领](results/R940-the-tilted-moving-belt-passes-through-positive-curvature-to-two-prescribed-flat-ends.md) 真实闭环面初径<2.625管>.263材>.89像正；共g过两次换号，双端f=1+.95v并有直纹公式。任1 ppm换回片迫材>.328D₀；仍缺外回程。
