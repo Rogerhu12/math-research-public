@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2945（Every regular squarefree level at old level three and the exact minimum for the original horizontal CM functional）**。去掉三次与交叉角标限制。在所有正则的 $s$ 素一次水平上，旧水平三的指定整个全纯权一解空间，取原秩二水平 CM 测试后，最低赋值精确为 $\min(a,2E_{k-\min(k,\lfloor s/2\rfloor)})$。最少非零素因子数为通常 Selmer 余秩，最少单位素因子数为其剩余维数。[完整证明](results/R2945-every-regular-squarefree-level-at-old-level-three-and-the-exact-minimum-for-the-original-horizontal-cm-functional.md)。
+
 - **R2944（The full integral torus-ratio tower at non-scalar split primes is exhausted by CM forms, with a fixed old packet for the isolated native central value）**。对任意多个非标量分裂素数，局部化整环面比值塔由 CM 形式穷尽，在角群环上自由。用固定旧测试和标记方向孤立原中心值。[完整证明](results/R2944-the-full-integral-torus-ratio-tower-at-non-scalar-split-primes-is-exhausted-by-cm-forms-with-a-fixed-old-packet-for-the-isolated-native-central-value.md)。
 
 - **R2943（A rational integer line for the true CM readings with one uniform denominator at all old primes）**。选固定共轭符号的旧测试。真实水平读数乘有界旧分母及一个共轭导子生成元后，落到有限批固定有理整数直线上，标量同适用于所有允许角阶。[完整证明](results/R2943-a-rational-integer-line-for-the-true-cm-readings-with-one-uniform-denominator-at-all-old-primes.md)。
