@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3042（Simultaneous central units for the original quadratic twist and the weight-four CM companion on a Chebotarev set of density one sixty-fourth）**。权 $5/2$ 的显式 theta 级数以高斯奇坐标的模三条件给 $\eta(3z)^8$ 的二次扭中央值非零。结合亚凸、环类域与二下降，在密度 $1/64$ 的集合上该中央值和原曲线二次扭中央值同时为研究素数单位。[完整证明](results/R3042-simultaneous-central-units-for-the-original-quadratic-twist-and-the-weight-four-cm-companion-on-a-chebotarev-set-of-density-one-sixty-fourth.md)。
+
 - **R3041（A purely global Heegner divisibility criterion and the two localization factors in the original Selmer module）**。单独的全局 Heegner 指数因子 $T\nmid h$ 即等价原通常主部有限，即真迹相容点在整个全局迹模中不被 $s-\gamma$ 整除。原 Selmer 对偶有两端 $\Lambda/g$ 与 $J/g$ 的整过滤，中间通常群对偶的秩和中心长度分别为 $2\lambda(h)$ 和 $2\operatorname{ord}_T h$。[完整证明](results/R3041-a-purely-global-heegner-divisibility-criterion-and-the-two-localization-factors-in-the-original-selmer-module.md)。
 
 - **R3040（Every noncentral entry of the genuine one-sided Fourier table is a study-prime unit on the short-conductor family）**。短分裂导子族排除幂节省例外后，原单侧 Fourier 表在中心为零，其余每项在所有研究素位同时为单位，含两种取向。[完整证明](results/R3040-every-noncentral-entry-of-the-genuine-one-sided-fourier-table-is-a-study-prime-unit-on-the-short-conductor-family.md)。
