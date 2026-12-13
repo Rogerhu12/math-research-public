@@ -1,4 +1,4 @@
-name: Signed planar waist amplitudes from the cubic and quintic cancellation profile
+name: Direct arclength-oval positions to an anisotropic pole
 on:
   push:
     paths:
@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 350
     env:
-      OPENBLAS_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '3'
       OMP_NUM_THREADS: '1'
       PYTHONUNBUFFERED: '1'
     steps:
@@ -26,14 +26,32 @@ jobs:
           sparse-checkout: |
             /topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py
             /topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-
-
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
       - run: |
           python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 cvxopt==1.3.2
-      - name: Continue the four odd-resonant positive-equator rotational seeds in physical positions
+      - name: Restore the actual physical control field
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for delay in 0 75 150 300 600 900 1200 1800; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16600086573/zip" > parent.zip; then break; fi
+          done
+          echo 'fad7e5d01e0619bb986432f6276e5362b39d607fcd2115370d8d4a848a382ea7  parent.zip' | sha256sum -c -
+          mkdir -p annulus
+          unzip -p parent.zip 'pivot-3.npz' > 'annulus/pivot-3.npz'
+          echo '3ad625aa350f0408b60da92c38245fff10f91a4bc0d835a37107c69ffc2c0f6a  annulus/pivot-3.npz' | sha256sum -c -
+          id=16659999733
+          for delay in 0 60 180 420 960 1800; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > previous.zip; then break; fi
+          done
+          echo 'a94cb272b1f6525ca45a7fb00f431acb7aed361053222409be4d4eb6375fd2fa  previous.zip' | sha256sum -c -
+          unzip -p previous.zip 'local-0.npz' > 'annulus/local-0.npz'
+          printf '%s  %s\n' 'd49334e13657a16d52481af53c673f65d2dce29f1f09031d466fa5e3111db0f6' 'annulus/local-0.npz' | sha256sum -c -
+      - name: Fit a new symmetric middle geometry together with the skew velocity and test its signed position interval
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
