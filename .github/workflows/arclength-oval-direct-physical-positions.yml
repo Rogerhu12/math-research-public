@@ -37,41 +37,21 @@ jobs:
         run: |
           for delay in 0 75 150 300 600 900 1200 1800; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16600086573/zip" > parent.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16602995023/zip" > parent.zip; then break; fi
           done
-          echo 'fad7e5d01e0619bb986432f6276e5362b39d607fcd2115370d8d4a848a382ea7  parent.zip' | sha256sum -c -
+          echo '9c3c7c1691024be582eb9a39143ac84eeab883ac36e9ce1fde05c12c5165da55  parent.zip' | sha256sum -c -
           mkdir -p annulus
-          unzip -p parent.zip 'pivot-3.npz' > 'annulus/pivot-3.npz'
-          echo '3ad625aa350f0408b60da92c38245fff10f91a4bc0d835a37107c69ffc2c0f6a  annulus/pivot-3.npz' | sha256sum -c -
-          id=16620128550
+          unzip -p parent.zip 'pivot-1.npz' > 'annulus/pivot-1.npz'
+          echo '5942790f92722618220befc2fcbd3d9fac09b523be2e8bd3d369476e1827768a  annulus/pivot-1.npz' | sha256sum -c -
+          id=16650191403
           for delay in 0 60 180 420 960 1800; do
             sleep "$delay"
             if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > previous.zip; then break; fi
           done
-          echo '132c44cc279ee8ffecd83669fb6b069736f2e7ea57d98bac9105504a8fed0d5d  previous.zip' | sha256sum -c -
+          echo '09db885768626e5bada00a5f7c45caf7fea48dc1898d0efd0f15df8482091604  previous.zip' | sha256sum -c -
           unzip -p previous.zip 'local-0.npz' > 'annulus/local-0.npz'
-          printf '%s  %s\n' '9fc656368ca501aac102a496956fbac899ac980b30d701db7304a7bba2089a77' 'annulus/local-0.npz' | sha256sum -c -
-          ports_id=16611555276
-          for delay in 0 75 180 450 960 1800; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$ports_id/zip" > bridges.zip; then break; fi
-          done
-          echo '5d7100df2503b853b3180d8feacbe20504fc678f218cc7e4b1054c09da853fb6  bridges.zip' | sha256sum -c -
-          unzip bridges.zip 'port-*.npz'
-          quarter_id=16619333440
-          for delay in 0 75 180 450 960 1800; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$quarter_id/zip" > quarters.zip; then break; fi
-          done
-          echo '3333b3aa54d91bd271804064e4bac09fb368306274a1f5eb7440bd337c95a633  quarters.zip' | sha256sum -c -
-          unzip quarters.zip 'quarters-*.npz'
-          for delay in 0 75 180 450 960 1800; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16637882982/zip" > moving.zip; then break; fi
-          done
-          echo 'c168caba227f200220fc5cb3cc040e82aa954fb429f6a9d51b81d0e04deae227  moving.zip' | sha256sum -c -
-          unzip moving.zip 'link-*.npz'
-      - name: Enclose every angle, radius and continuous time on the forty-three new physical chords
+          printf '%s  %s\n' '94894dbc6989ca34617c98f1a786c5c246d6562e27600dda52d7e8a7f6034493' 'annulus/local-0.npz' | sha256sum -c -
+      - name: Resolve both focal signs and the actual five-pose metric obstruction after both coupled corrections
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
