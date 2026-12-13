@@ -1,5 +1,7 @@
 # results：当前结论与完整历史索引
 
+- [一整条精确平坦闭测地经圈](results/R940-a-complete-flat-geodesic-meridian-on-the-thick-moving-screw.md)。固定方向 (7,24)/25、全长 1.8π，真欧氏正宽柱口；任有限组预选小弧各能独立调刚姿。59 个螺距叶无余，整管 .87 的双号滚心、初径 <8.655、双材标均保留。未补余盘。
+
 - [第二改母四个精确平口与二十四个刚姿坐标](results/R940-four-exact-planar-outlets-and-twenty-four-terminal-rigid-controls-on-the-thick-revised-screw.md)。原螺带的任何正长弧均不能保刚面一喷。两抛物站各向两边作直纹过渡，正宽短臂保整时同一精确度量，全部双号滚心半径 .87，初径 <8.655，双材标保留。全闭补仍开。
 
 - [双主率饱和的固定度量闭球只能作刚动](results/R940-a-critical-curvature-density-point-locks-its-sign-through-every-exact-thick-sphere-motion.md)。对任意空间 C¹,¹、材料 C¹ 连通的等距族，正极端曲率集的密度点锁住各姿的曲率号。凡共享同一 Lipschitz 度量且含一张双饱和球的全族都只有一个刚动轨道。无共同时间模的近等距电影也有连通精确极限，若同一极限含双饱和物，便不能保正材料幅。证明已由两人独立审查。
