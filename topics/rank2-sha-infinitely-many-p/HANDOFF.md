@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：8607134252373f04343845826965f5c559b01832
+最近读过的提交：8289d8bbd8014dc6fa3963ff526fd4f0cff26a7e
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3135：The exact size of the liftable inverse-weight subgroup of usual Sha in every anticyclotomic layer
-
-在反圆分 $p^n$ 层取逆权角色的可提升通常沙群子群，真阶为 $p^{2b_m-2m}|\operatorname{Sel}_{p^m}(A/\mathbf Q)|$，$m=n+1$。其中 $b_m$ 是原定位指标。[完整证明](results/R3135-the-exact-size-of-the-liftable-inverse-weight-subgroup-of-usual-sha-in-every-anticyclotomic-layer.md)。
-
 ### R3136：Positive weights of short tame order bound the full original Katz multiplicity on a density-one set and recover every inverse point digit
 
 用短驯阶正权控制原 Katz 中心重数，强旧射线内相对密度一处上界 $(1/2+o(1))\varphi(p-1)$，可同时恢复真逆权点的任意固定精度。[完整证明](results/R3136-positive-weights-of-short-tame-order-bound-the-full-original-katz-multiplicity-on-a-density-one-set-and-recover-every-inverse-point-digit.md)。
@@ -47,3 +43,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3138：A half-linear bound on the entire original residual Selmer dimension from the first tame character at small prime conductors
 
 非 CM 曲线在 $q-1=ph$ 的真忠实特值非零时，整体忠实特化长度和原残余维数均不超过 $(p-1)(1/2+\log_p(C_E h\log(2q)))$。连同文内指明的 PD(1) 预印本输入，可在正下对数密度处对有限条曲线同时取半线性界；该密度推论依赖该输入。[完整证明](results/R3138-a-half-linear-bound-on-the-entire-original-residual-selmer-dimension-from-the-first-tame-character-at-small-prime-conductors.md)。
+
+### R3139：The entire inverse-weight kernel in usual Sha and a linear local divisibility law for every global point
+
+R3135 的精确大小公式涵盖整个逆权核；全体真点的单侧定位理想 $I_n$ 满足 $R_n/(I_n,\tau-\gamma)$ 循环且阶在 $p^{m-b_m}$ 与 $p^m$ 之间。[完整证明](results/R3139-the-entire-inverse-weight-kernel-in-usual-sha-and-a-linear-local-divisibility-law-for-every-global-point.md)。
