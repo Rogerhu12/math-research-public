@@ -31,3 +31,5 @@
 - [R3226](results/R3226-a-strip-of-active-directions.md) 初度量结式检验成立时，归一化误差只需一致预紧、极限双接触无内点且附近线场 C¹，即有小误差统一比例降峰，无须支撑点或弯弧排除。
 
 - [R3230](results/R3230-an-eleventh-accurate-pose-on-both-B-sequences.md) R2671 的 .916 接回 B 两套整程加密，十三姿中十一姿及各自邻域达标。亦接入 R3179，真峰不变。
+
+- [R3227](results/R3227-six-global-decreases-with-spatial-and-temporal-refinement.md) B 的十一段改进版已证全程第六次严格降峰至 (1.20,1.496067) ppb，保五帧与全时厚度，任意正步均真降。
