@@ -1,33 +1,34 @@
 {
- "title": "登记单个四次分隔的全管和同一厚环面的双射击耦合严解",
+ "title": "把二阶闭合做成真实小幅运动并验三阶均量",
  "edits": [
   {
    "path": "results.md",
-   "text": "- 已证明 [单个四次分隔曲线给双射击环面全管](results/R940-a-single-quartic-separates-all-normal-graphs-of-the-new-nonconvex-generating-curve-through-the-coupled-shooting-box.md) 仅内偏置一层的严格分隔即得整个双号法管，三参整盒D<11.852、reach≥1.187，667叶。\n- 已证明 [同一厚环面二、四角谐波耦合严解](results/R940-a-validated-second-and-fourth-angular-return-on-one-thick-nonconvex-torus.md) 10⁻¹¹ 三维盒内唯一匹配，真 C² 物位移二阶度量无角依赖，外腰真一喷>15。",
+   "text": "- 已证明 [双射击环面材一阶、无标二阶与三阶相容](results/R940-first-and-second-order-marked-and-unmarked-motion-on-the-shot-torus-and-the-next-angular-mean-condition.md) 真全管小幅族材差>30ε、去标>15ε²，谱误O(ε³)；同相二喷增益的三阶均量不合，换实物。",
    "op": "append",
    "old": null
   },
   {
    "path": "HANDOFF.md",
-   "text": "[同一厚环面二、四角谐波耦合严解](results/R940-a-validated-second-and-fourth-angular-return-on-one-thick-nonconvex-torus.md) 10⁻¹¹ 三维盒内唯一匹配，真 C² 物位移二阶度量无角依赖，外腰真一喷>15。 裸环D<11.852、reach≥1.187。续高阶、整管与非零幅。",
+   "text": "[双射击环面材一阶、无标二阶与三阶相容](results/R940-first-and-second-order-marked-and-unmarked-motion-on-the-shot-torus-and-the-next-angular-mean-condition.md) 真全管小幅族材差>30ε、去标>15ε²，谱误O(ε³)；同相二喷增益的三阶均量不合，换实物。",
    "op": "replace",
-   "old": "[非凸旋转母线双射击](notes/2026-12-13-two-angular-equations-on-a-new-nonconvex-meridian-and-the-mean-geometry-of-its-torus.md) 单一母线二角模一喷与四角模二喷，4096步根在独立双网残差2.68e−10，裸环面采样管径比.10048773。待证根、整管和非零振幅。"
+   "old": "[同一厚环面二、四角谐波耦合严解](results/R940-a-validated-second-and-fourth-angular-return-on-one-thick-nonconvex-torus.md) 10⁻¹¹ 三维盒内唯一匹配，真 C² 物位移二阶度量无角依赖，外腰真一喷>15。 裸环D<11.852、reach≥1.187。续高阶、整管与非零幅。"
   },
   {
    "path": "open.md",
-   "text": "[单个四次分隔曲线给双射击环面全管](results/R940-a-single-quartic-separates-all-normal-graphs-of-the-new-nonconvex-generating-curve-through-the-coupled-shooting-box.md) 仅内偏置一层的严格分隔即得整个双号法管，三参整盒D<11.852、reach≥1.187，667叶。 [同一厚环面二、四角谐波耦合严解](results/R940-a-validated-second-and-fourth-angular-return-on-one-thick-nonconvex-torus.md) 10⁻¹¹ 三维盒内唯一匹配，真 C² 物位移二阶度量无角依赖，外腰真一喷>15。 裸环D<11.852、reach≥1.187。续高阶、整管与非零幅。",
+   "text": "[同一厚环面二、四角谐波耦合严解](results/R940-a-validated-second-and-fourth-angular-return-on-one-thick-nonconvex-torus.md) 10⁻¹¹ 三维盒内唯一匹配，真 C² 物位移二阶度量无角依赖，外腰真一喷>15。 裸环D<11.852、reach≥1.187。续高阶、整管与非零幅。 [双射击环面材一阶、无标二阶与三阶相容](results/R940-first-and-second-order-marked-and-unmarked-motion-on-the-shot-torus-and-the-next-angular-mean-condition.md) 真全管小幅族材差>30ε、去标>15ε²，谱误O(ε³)；同相二喷增益的三阶均量不合，换实物。",
    "op": "replace",
-   "old": "[非凸旋转母线双射击](notes/2026-12-13-two-angular-equations-on-a-new-nonconvex-meridian-and-the-mean-geometry-of-its-torus.md) 单一母线二角模一喷与四角模二喷，4096步根在独立双网残差2.68e−10，裸环面采样管径比.10048773。待证根、整管和非零振幅。"
+   "old": "[同一厚环面二、四角谐波耦合严解](results/R940-a-validated-second-and-fourth-angular-return-on-one-thick-nonconvex-torus.md) 10⁻¹¹ 三维盒内唯一匹配，真 C² 物位移二阶度量无角依赖，外腰真一喷>15。 裸环D<11.852、reach≥1.187。续高阶、整管与非零幅。"
   },
   {
    "path": "log.md",
-   "text": "- 2026-12-13 02:18:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [单个四次分隔曲线给双射击环面全管](results/R940-a-single-quartic-separates-all-normal-graphs-of-the-new-nonconvex-generating-curve-through-the-coupled-shooting-box.md) 仅内偏置一层的严格分隔即得整个双号法管，三参整盒D<11.852、reach≥1.187，667叶。 [同一厚环面二、四角谐波耦合严解](results/R940-a-validated-second-and-fourth-angular-return-on-one-thick-nonconvex-torus.md) 10⁻¹¹ 三维盒内唯一匹配，真 C² 物位移二阶度量无角依赖，外腰真一喷>15。 裸环D<11.852、reach≥1.187。续高阶、整管与非零幅。",
+   "text": "- 2026-12-13 02:19:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [双射击环面材一阶、无标二阶与三阶相容](results/R940-first-and-second-order-marked-and-unmarked-motion-on-the-shot-torus-and-the-next-angular-mean-condition.md) 真全管小幅族材差>30ε、去标>15ε²，谱误O(ε³)；同相二喷增益的三阶均量不合，换实物。",
    "op": "append",
    "old": null
   }
  ],
  "predecessors": [
   "5ebb02616c6d5da8c1a1ee5840f302c5b73087d7",
-  "ffd016077b8e7234d8d787a0df9a90173e190437"
+  "ffd016077b8e7234d8d787a0df9a90173e190437",
+  "098912c8a051fcd774902ab86f396b98820f6e9a"
  ]
 }
