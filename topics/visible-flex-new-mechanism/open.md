@@ -31,6 +31,8 @@
 
 ## C exact jet extension
 
+[第三整极盘](results/R940-three-whole-polar-disks-on-the-two-boundary-exact-screw-surface.md)。第二回环 .88 圆柱扇区接 34° 弯管及真半球极盘，两刚片合计面积 >25.65、正 Gauss >9.216。原螺带 137 叶、首双极 82 叶均过，最小异号距 >1.740009。全时精确共同度量、初径 <8.6578、双材标。余两张外补盘。
+
 [扩大双极与第二平坦回环共存](results/R940-both-rigid-polar-disks-and-a-second-exact-flat-return-on-one-thick-screw-surface.md)。刚盘面积 >23.84、正 Gauss 量 >7.82，23 螺距叶，第二回环中心至首轴及肘线 >4.27242、>3.81858。整时同一精确度量、双号滚心 .87、初径 <8.6578、双材标。仍须补两自由边。
 
 [两条精确平坦回环](results/R940-two-disjoint-flat-annuli-on-one-exactly-isometric-thick-two-boundary-screw.md)。第二站 322 访、253 正叶，余零。两个内压缩盘不填两张外边。
