@@ -69,7 +69,7 @@
   0.958,
   1
  ],
- "continuation": "Lift the whole 142-piece motion in a common space with a single frozen physical middle, using all joins, midpoints and two more interior interpolation nodes per cubic. Reprice each corrected time polynomial in the same material frame.",
+ "continuation": "Lift the whole 142-piece motion in a common space with a single frozen physical middle, using all joins, midpoints and two more interior interpolation nodes per cubic. Reprice each corrected time polynomial in the same material frame. Report the RMS separately from extremum coordinates.",
  "perimeter_scale": 1.0477,
  "arclength_modes": [
   1.2862,
