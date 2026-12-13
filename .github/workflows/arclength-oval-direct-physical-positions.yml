@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 350
     env:
-      OPENBLAS_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '3'
       OMP_NUM_THREADS: '1'
       PYTHONUNBUFFERED: '1'
     steps:
@@ -43,22 +43,15 @@ jobs:
           mkdir -p annulus
           unzip -p parent.zip 'pivot-1.npz' > 'annulus/pivot-1.npz'
           echo '5942790f92722618220befc2fcbd3d9fac09b523be2e8bd3d369476e1827768a  annulus/pivot-1.npz' | sha256sum -c -
-          id=16688502071
+          id=16693264218
           for delay in 0 60 180 420 960 1800; do
             sleep "$delay"
             if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > previous.zip; then break; fi
           done
-          echo '0728d188d7cc8a6c535dd1f6bb1d17d614b950e632883bef0136951fee1fa622  previous.zip' | sha256sum -c -
+          echo 'e78a14a5646914ec71dbfbfd685e11c8b918650ad3c71596169b5345ff00be19  previous.zip' | sha256sum -c -
           unzip -p previous.zip 'local-0.npz' > 'annulus/local-0.npz'
-          printf '%s  %s\n' 'bd2de8b85cafff438ff164147b1f5e67c9ee8c873b187cc772ce14052ad4b746' 'annulus/local-0.npz' | sha256sum -c -
-          id=16694380290
-          for delay in 0 60 180 420 960 1800; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > bump.zip; then break; fi
-          done
-          echo 'f22ef6239163a02e41c04207fb0920b95727de08a1370fff113b051e33d1a24a  bump.zip' | sha256sum -c -
-          unzip -p bump.zip 'island.npy' > annulus/island.npy
-      - name: Verify the reach of the five one-ppm physical positions including the local alteration
+          printf '%s  %s\n' 'cf80568159958aa2f18aeebb2bb4ac0f736d21a25fe82d5809617f6c932f3858' 'annulus/local-0.npz' | sha256sum -c -
+      - name: Verify the cylinder criterion, the entire normal tube and the first diameter
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
