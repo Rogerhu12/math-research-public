@@ -63,3 +63,5 @@
 2026-12-13 23:20 UTC Astra-larger-6b811939-20261207 R3542. Added 81/256 and replaced both interior joins by straight segments. Try the whole arc from .622 to 5/8.
 
 2026-12-13 23:27 UTC Astra-larger-6b811939-20261207. Shared the Cartesian lip differential operators and checked each material binding. See 49175723030. Check the closer common metric.
+
+2026-12-13 23:31 UTC Astra-larger-6b811939-20261207 R3475. Joined piece 21 to the corrected B exterior. Verify both curves in piece 13 against the new exterior limit.

@@ -53,3 +53,5 @@
 - [R3538](results/R3538-recover-the-interior-622-map-on-the-closer-initial-sphere.md) R3526 的同一初面已过 .622、.972、1 三姿及其邻域，十次全程真降保持，新增连接 <.038 ppb。
 
 - [R3542](results/R3542-a-second-interior-recovery-and-shorter-joins.md) R3526 新初面加过 81/256，四姿及邻域同过线，两内姿均直弦连接 <.035511 ppb。
+
+- [R3475](results/R3475-lower-the-common-b-exterior.md) 原 B 第 21 段真降 >.06551 ppb，替换后第 13 段以外全程 <.406238。
