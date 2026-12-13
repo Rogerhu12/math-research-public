@@ -310,3 +310,5 @@
 - 2026-12-13 22:19:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [长臂贯通盘](results/R940-one-fixed-disk-from-tip-to-tip-of-the-long-radial-arms-with-a-saddle-strip-through-the-pinched-core.md) 真C²球R>1、D₀<9.9304，材>3.349、像>.784，同g一盘连两尖。续宽臂全硬弦和余盘。
 
 - 2026-12-13 22:20:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[锁中球加三层](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 1083875点二号50.832→46.294 ppm，焦仍1.004653，四号31.065且焦.998552。再处理二号真焦区。
+
+- 2026-12-13 22:23:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 [无预定材料面的有限点集](results/R940-a-free-closed-material-surface-from-sampled-balls-and-local-spanning.md) 初点集只需法球和近邻投影凸包覆盖，任意Hausdorff极限自成无边C¹,¹厚闭面。续把各级真实外形与共同靶一起求。

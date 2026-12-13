@@ -489,3 +489,5 @@
 - R940 已证明 [冻结首末86段106 ppm](results/R940-the-repaired-first-and-last-43-pieces-are-within-106-ppm-of-the-frozen-middle.md) 同一真142段中球，首末整时整材已严至106 ppm，原全程128 ppm。续合56短三次段。
 
 - 已证明 [长臂贯通盘](results/R940-one-fixed-disk-from-tip-to-tip-of-the-long-radial-arms-with-a-saddle-strip-through-the-pinched-core.md) 真C²球R>1、D₀<9.9304，材>3.349、像>.784，同g一盘连两尖。续宽臂全硬弦和余盘。
+
+- R940 已证明 [无预定材料面的有限点集](results/R940-a-free-closed-material-surface-from-sampled-balls-and-local-spanning.md) 初点集只需法球和近邻投影凸包覆盖，任意Hausdorff极限自成无边C¹,¹厚闭面。续把各级真实外形与共同靶一起求。
