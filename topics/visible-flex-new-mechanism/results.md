@@ -325,3 +325,5 @@
 - 已证明 [双桥中央短路](results/R940-the-opposite-live-bridges-require-a-longer-central-disk-even-after-releasing-all-high-end-labels.md) 四钟实桥间初路<8.94、末高标距>9.766，放开两头仍须改中央盘或节。续单桥。
 
 - R940 已证明 [四环短弦](results/R940-a-two-mark-test-on-the-round-trip-requires-releasing-one-of-the-two-registered-arcs.md) 原.015端与圆姿两标已迫误差>250 ppm，与余盘无关。改端坡及子午线。
+
+- R940 已证明 [双法向短径](results/R940-an-endpoint-normal-bound-for-short-paths-and-the-clipped-four-crossings.md) 两端斜率给截线路长锐化。R=.267、管≥.25，若.04内恢复且高端k≥2.4，圆姿迫误差>24 ppm，k≥3则>260。续非圆截面。
