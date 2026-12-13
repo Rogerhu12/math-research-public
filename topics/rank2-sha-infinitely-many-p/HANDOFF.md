@@ -36,10 +36,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3194：One small good Hecke polynomial gives both native ray coordinates and the exact global old congruence ideal
-
-绝大多数多对数范围内的分裂辅助素数，其两 Frobenius 同时给真实双射线整基。一个 good Hecke 多项式即给整参数。原同余理想在秩零非正规阶上商恰 $\mathbf Z/p^{e-j}$，各本原正规化上却仅深一。整个通常群的共同 Hecke 核给出原有限 Selmer。[完整证明](results/R3194-one-small-good-hecke-polynomial-gives-both-native-ray-coordinates-and-the-exact-global-old-congruence-ideal.md)。
-
 ### R3195：A single tame sum of integral values of one fixed cusp form on strictly descending CM isogenies suffices at conductor $p$ cubed
 
 单个固定权一尖形式在 $p-1$ 个严格下降 CM 同源上的驯和清旧常数后为整，读原一元次数，无需移动参考分母。[完整证明](results/R3195-a-single-tame-sum-of-integral-values-of-one-fixed-cusp-form-on-strictly-descending-cm-isogenies-suffices-at-conductor-p-cubed.md)。
+
+### R3196：Each actual ordinary modular image descends after CM splitting to the ring class conductor of its single horizontal translation
+
+每个真实模像经 CM 分拆并作固定尖点修正后，下降到其单一水平平移的原环类导子层。[完整证明](results/R3196-each-actual-ordinary-modular-image-descends-after-cm-splitting-to-the-ring-class-conductor-of-its-single-horizontal-translation.md)。
