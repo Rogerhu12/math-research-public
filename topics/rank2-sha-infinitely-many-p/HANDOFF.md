@@ -38,10 +38,6 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 
 ## 新增数学结论
 
-### R3214：Arbitrarily deep strong double level raising with rational p-adic coefficients, exact tame depths and the entire original truncated usual Sha
-
-任一大分裂 $p$、任意 $a$ 有双 Steinberg 强提升，两个特征零分支的整系数环均恰为 $\mathbf Z_p$。模 $p^a$ 表示与原曲线同构，正号 Selmer 精确为原 $\Sha[p^a]$，负号多一个循环直和项。[完整证明](results/R3214-arbitrarily-deep-strong-double-level-raising-with-rational-p-adic-coefficients-exact-tame-depths-and-the-entire-original-truncated-usual-sha.md)。
-
 ### R3215：An augmentation-one integral polynomial removes all external denominators of the true orbit quotient at polynomial height
 
 在每个野层都能用增广恰一的整群环多项式同时清掉真正轨道商的全部外分母，乘子与积的对数高度均为 $O(b\log p)$，首个增广位保全至整层。[完整证明](results/R3215-an-augmentation-one-integral-polynomial-removes-all-external-denominators-of-the-true-orbit-quotient-at-polynomial-height.md)。
@@ -49,3 +45,7 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 ### R3216：Every integral lift of the fixed-curve Stickelberger division has large Fourier mass on each genuinely occupied conductor shell
 
 固定曲线真点在指定驯共轭半轨道的各个野壳全部占据。即使任改整提升，Stickelberger 除法的每壳 Fourier 二次质量也有统一下界，不能据此得到小算子。[完整证明](results/R3216-every-integral-lift-of-the-fixed-curve-stickelberger-division-has-large-fourier-mass-on-each-genuinely-occupied-conductor-shell.md)。
+
+### R3217：All algebraic scale roots lie strictly outside the circle of radius 45, with uniform spacing and only finite intersections with algebraic curves
+
+每个大普通 $p$、每个正的 $p-1$ 倍权 $k$，真尺度多项式有 $k$ 个简单根。所有共轭都满足 $k\log(|n|/45)=(\nu/2)\log p+O(1)>0$，相邻辐角差 $2\pi/k+O(k^{-2})$。以共轭分支之积及其绕零单值性，将固定代数曲线与原标整数权分支相交的密度零加强到有限。[完整证明](results/R3217-all-algebraic-scale-roots-lie-strictly-outside-the-circle-of-radius-45-with-uniform-spacing-and-only-finite-intersections-with-algebraic-curves.md)。
