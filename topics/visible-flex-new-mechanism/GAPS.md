@@ -52,7 +52,7 @@
 
 * [三极实柄两岸同时加宽的公共平片](results/R940-a-fixed-flat-region-of-area-over-008735-on-the-thick-moving-three-pole-handle.md#the-opposite-bank-can-be-widened-at-the-same-time)在纬504–514新增固定平度量面积合计>.15661，负/正Fermi高度分别趋近.158/.118。两侧143/126个整时区间、互岸凸支撑共同证全柄滚球半径.87，初径<8.6578。剩余整张闭补盘仍须同度量且同管。
 
-* [真实渐近方向沿边扫过，逐点固定缺盘全部法向喷](results/R940-the-moving-asymptotic-directions-fix-every-boundary-jet-and-exclude-one-analytic-disk-on-the-three-pole-handle.md)。两处每相被迫负K<−.25986923/−.13981813，固定两小弧要求任何共靶光滑接盘逐阶吻合原螺面。覆盖原岸和负极小圆的单张空间解析盘由螺运动切向性严排；余盘需内部真接缝、光滑非解析过渡，或在精化时失去统一解析控制。
+* [真实渐近方向沿边扫过，逐点固定缺盘全部法向喷](results/R940-the-moving-asymptotic-directions-fix-every-boundary-jet-and-exclude-one-analytic-disk-on-the-three-pole-handle.md)。两处每相被迫负K<−.25986923/−.13981813，固定两小弧要求任何共靶光滑接盘逐阶吻合原螺面。覆盖原岸和负极小圆的单张空间解析盘由螺运动切向性严排；余盘需内部真接缝、光滑非解析过渡，或在精化时失去统一解析控制。 [两条返抵原岸的真渐近线、闭补至少五张解析面](results/R940-the-moving-asymptotic-directions-fix-every-boundary-jet-and-exclude-one-analytic-disk-on-the-three-pole-handle.md#two-returning-characteristic-arcs-on-the-true-material)。在两个强制负K窗，ds/dw沿w分别严格递减、递增，真螺面相对岸的返抵经度深度>.000594/.001035。保留圆整的原平口和两岸扫弧后，任固定解析面划分至少五片，几何与共同度量仍须同时核。
 
 ## 独立运动与已知硬限制
 

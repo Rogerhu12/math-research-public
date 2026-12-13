@@ -23,16 +23,20 @@ function verify(timeSteps=1024,latitudeSteps=256) {
  }
  return records;
 }
+const {deflatedCenterJet}=require('./r940_certify_two_disjoint_complete_material_meridians_and_two_compression_disks_on_the_same_rolling_screw.js');
 function swept(cells=256) {
  const {base,cfg}=certifiedBase(),{Q,pi,sq,add,mul,div}=base.g;
- return [[165,175],[328,337]].map(([left,right])=>{
+ return [[165,175],[328,337],[110,115],[383,391]].map(([left,right])=>{
    const signs=[];
    for(const clock of [-245,1557]) {
      const h=Q(clock,1000),z=base.analytic.extrema(clock<0?[-h[1],-h[0]]:h),H={h,h2:sq(h),om:z.omega,peak:z.peak};
      let minimum=Infinity,maximum=-Infinity;
      for(let i=0;i<cells;i++){
        const w=mul(pi,[Q(left*cells+(right-left)*i,100*cells)[0],Q(left*cells+(right-left)*(i+1),100*cells)[1]]);
-       const v=localTongueFrame(base,cfg,H,w),a=div(v.Np.map((x,j)=>mul(x,v.T[j])).reduce(add),v.T.map(sq).reduce(add));
+       const v=localTongueFrame(base,cfg,H,w),d=deflatedCenterJet(base,w,H,base.g.zero,-1);
+       const np=d?v.Np.map((x,j)=>[Math.max(x[0],d.firstNormal[j][0]),Math.min(x[1],d.firstNormal[j][1])]):v.Np;
+       if(np.some(x=>x[0]>x[1]))throw Error("inconsistent normal jet");
+       const a=div(np.map((x,j)=>mul(x,v.T[j])).reduce(add),v.T.map(sq).reduce(add));
        minimum=Math.min(minimum,a[0]);maximum=Math.max(maximum,a[1]);
      }
      signs.push([minimum,maximum]);
@@ -40,5 +44,5 @@ function swept(cells=256) {
    return {left,right,signs};
  });
 }
-if(require.main===module){const cuts=verify(),material=swept();console.log(JSON.stringify({cuts,material},null,2));if(cuts[0].endpoint[0][0]<=0||cuts[0].endpoint[1][1]>=0||cuts[1].endpoint[0][1]>=0||cuts[1].endpoint[1][0]<=0||cuts.some(x=>x.minusK<=0)||material[0].signs[0][1]>=0||material[0].signs[1][0]<=0||material[1].signs[0][0]<=0||material[1].signs[1][1]>=0)throw Error('unresolved curvature crossing');}
+if(require.main===module){const cuts=verify(),material=swept();console.log(JSON.stringify({cuts,material},null,2));if(cuts[0].endpoint[0][0]<=0||cuts[0].endpoint[1][1]>=0||cuts[1].endpoint[0][1]>=0||cuts[1].endpoint[1][0]<=0||cuts.some(x=>x.minusK<=0)||material[0].signs[0][1]>=0||material[0].signs[1][0]<=0||material[1].signs[0][0]<=0||material[1].signs[1][1]>=0||material[2].signs[0][1]>=0||material[2].signs[1][0]<=0||material[3].signs[0][0]<=0||material[3].signs[1][1]>=0)throw Error('unresolved curvature crossing');}
 module.exports={verify,swept};
