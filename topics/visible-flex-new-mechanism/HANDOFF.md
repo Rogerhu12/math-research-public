@@ -32,21 +32,15 @@
 
 ## C exact jet extension
 
-当前推进平方根角势的真实空间片接续。旧常负宽腰正帽和手性正径帽已排，更早路线见 open.md C。
+当前推进四次平方根角势的四角柱面回接。非闭盘已可付精确正核、整平环、四独立折弯扇和全管。
+
+[四次角势真接整平环和四可弯柱扇](results/R940-an-analytic-polar-disk-joins-a-full-flat-annulus-and-four-independent-cylindrical-sectors-at-quadratic-parabolic-contact.md)。正盘抛物口满足 W=2τ，核线四处相切，转率比趋零，射线区和四柱扇真 C² 平接。整圈宽 .005，四独立纵弯和真平开窗，非刚、任给管半径可达。
 
 [平方根角势精确混型极盘](results/R940-an-exact-angular-square-root-disk-crosses-from-negative-to-positive-curvature-with-a-whole-rolling-tube.md)。非环境真角作用，解析极点双主率 1,−.05，整r≤.5由负过零到整正纬，K_t>.234，reach≥1/1.46；含无穷角模和非实平方根分点。单支振荡量严格增，须换接续。
-
-当前推进变形空间经线的副法向流。常负宽腰正帽和手性正径帽已排；更早路线见 open.md C。
 
 [空间刚扫与弯经线副法向流](results/R940-spatial-rigid-sweeps-and-sliding-closed-geodesics-force-ambient-motion-but-flexing-meridians-give-a-binormal-flow.md)。任意非直空间经线逐标刚扫只能环境刚动。闭测地经线任滑标同像合同样只剩环境刚动。变经改用定速副法向流三式，含挠率过零与双周期。
 
 [真手性抛物边也排除双正径帽](results/R940-no-positive-radial-disk-can-fill-both-true-chiral-parabolic-ports-with-the-required-reach.md)。B 的整个解析开类（自由腰角与负曲率剖面），全域管门下两帽不能同为正径。H≤1.43 另得共轭绕数−2，对近轴顶的真角弯曲，非径正盘亦排。
-
-[任意两正帽同 g 排除](results/R940-the-constant-negative-waist-cannot-carry-any-two-positive-isometric-caps-at-the-required-thickness.md)。保常负腰极限一阶边迹时，任意非径正帽、时间仅 C² 连续也不行。共轭 ψ 最高点有 f′ 号恰为 T−ω₃，反射和真波前压尽所有顶位、顶速，整刚弧退化亦出负绕。
-
-[正盘共轭量的双负绕与两端径帽排除](results/R940-a-conjugate-pair-with-a-negative-double-winding-rules-out-even-nonradial-positive-fillings-near-the-two-pole-motion.md)。整腰边绕数−2，均面差商排除保现有上极位置附近的一切正帽共同 g，含非径及仅 C² 连续时间。两端同径延拓自动镜对称、极高均须>1.75，与管比冲突。
-
-[共 Jacobi 真条装上全时厚球，四镜整经全阶合 g](results/R940-the-common-jacobi-strips-fit-on-a-moving-thick-sphere-and-the-metric-agrees-to-all-orders-on-every-mirror.md)。实腰与两类镜经的中心双向支撑已付，K、J 固定的七参校正保三 Gram 全阶，去任意短总经长可实合开条。整时 D<2.908、reach≥.291、双标>.882、去标正，实物总面积总均曲固定。
 
 ## D cap　Bour 环面的共同度量
 
