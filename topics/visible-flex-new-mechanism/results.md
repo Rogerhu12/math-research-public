@@ -277,3 +277,5 @@
 - 已证明 [平唇间真动直特征](results/R940-a-moving-straight-characteristic-between-two-fixed-mirrors-at-a-flat-material-lip.md) p≥3退化负带一侧整平直唇及静领，镜间任移站。续装长弯实壳。
 
 - [正曲宏腰的两盘有跨姿面积与整球法向余项](results/R940-the-two-caps-of-the-positive-belt-need-more-area-than-the-closed-convex-extension-provides.md)。任何1ppm同靶闭补要求各姿面积>10.89327；两个固定极的实凸壳可取中相面积<10.37541，任意外盘注册仍有>2.43%全谱误差。
+
+- R940 已证明 [直段曲率代价](results/R940-the-curvature-cost-of-a-saturated-straight-geodesic-at-positive-limiting-error.md) C²停滞段从标量端出发须任近有σ(Kg−r²KA)<0，伸长差至多二次量。续较弱正则及宏幅。

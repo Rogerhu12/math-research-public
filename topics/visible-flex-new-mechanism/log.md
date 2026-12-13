@@ -480,3 +480,5 @@
 - 2026-12-13. [正曲宏腰的两盘有跨姿面积与整球法向余项](results/R940-the-two-caps-of-the-positive-belt-need-more-area-than-the-closed-convex-extension-provides.md)。任何1ppm同靶闭补要求各姿面积>10.89327；两个固定极的实凸壳可取中相面积<10.37541，任意外盘注册仍有>2.43%全谱误差。
 
 - 2026-12-13 18:55:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿直接插空](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 先固定十五层五姿，按轴差四次插值再真拟两中点，误差仍.00152与.00418且焦越界。改从十七姿运输。
+
+- 2026-12-13 18:59:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直段曲率代价](results/R940-the-curvature-cost-of-a-saturated-straight-geodesic-at-positive-limiting-error.md) C²停滞段从标量端出发须任近有σ(Kg−r²KA)<0，伸长差至多二次量。续较弱正则及宏幅。
