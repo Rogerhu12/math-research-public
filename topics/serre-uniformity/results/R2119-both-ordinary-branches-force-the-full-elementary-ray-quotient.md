@@ -1,0 +1,44 @@
+# Both ordinary branches and the full elementary ray group
+
+**Theorem (proved).** We strengthen [the common bad-prime splitting theorem](R2119-a-common-elementary-extension-at-all-bad-primes-of-a-dyadic-source.md). In its notation one can and will use the elementary 2-extension $F_a/H$ whose dual is **the full sum of the indicated character spaces** in the ray class group modulo $4p$. Explicitly the dual after scalar extension to $k$ is
+$$
+                   \bigoplus_{\chi\in{\cal R}_a}
+                  \operatorname{Hom}(\mathrm{Cl}_{4p}(H),k)_\chi .
+$$
+Then the same complete splitting at all the stated primes holds, and
+$$
+                         R_a=2r_a,\qquad R_a(c)=2r_a(c).
+$$
+In particular the exact relative densities become $2^{-r_a}$ at inert primes and $2^{-2r_a(c)}$ at a specified split class. This new field may be larger than a field formed by using only simple branches. Its definition involves only the number fields.
+
+## 1. Detection by either ordinary residual quotient
+
+Use the notation of [the half-line theorem](R2119-a-dyadic-obstruction-from-sums-over-half-the-lines.md). Let $M=e_\gamma(J[2]\otimes k)$, with $A_\gamma$ the full projected residual Hecke algebra and $\mathfrak m$ its maximal ideal. We do not assume $A_\gamma=k$. Write $M^0$ for the connected part over the dyadic base, on geometric generic points, and $M^{\rm et}$ for the étale quotient. The statements about finite flat groups below are made before extending coefficients, using the $\mathbf Z_2$-idempotent for the whole residue-field orbit of $\gamma$, and then taking the indicated factor on scalar extension.
+
+We claim
+$$
+             M^0\simeq A_\gamma,\qquad
+             M/\mathfrak m M\simeq V_\chi,\qquad
+             M^0\cap\mathfrak m M=\mathfrak m M^0.               \tag{1}
+$$
+The first is an $A_\gamma$-module assertion, the second a global Galois assertion. Here are details. On the special fiber the differential of Verschiebung is $T_2$ on the tangent space by Eichler–Shimura, hence invertible on this summand. Consequently the connected part is multiplicative. For instance on each special connected $2^n$-kernel the Verschiebung map from the Frobenius twist has invertible differential and is an isomorphism since the comorphism is onto by the cotangent criterion on the finite local rings and the lengths agree. By Cartier duality the relative Frobenius on the dual is an isomorphism, so the dual is étale. The connected finite flat lifts over the complete unramified base therefore also have étale duals. Thus over the completed maximal unramified base the connected 2-divisible group is a product of copies of $\mu_{2^\infty}$, and the associated formal group is a product of formal multiplicative groups. One can choose identifications compatibly by choosing a basis of the constant dual Tate module. In particular homomorphisms act on these formal groups by matrices of 2-adic exponents, via the on-points action on the 2-divisible group. This uses the standard equivalence of finite-height formal groups and connected 2-divisible groups over a complete local base.
+
+It follows that the projected connected geometric two-torsion is naturally identified as a Hecke module with the projected special tangent space. In split multiplicative coordinates take $(z-1)/2$ modulo two for $z\in\mu_2$. A change of basis acts by the same matrix modulo two on both sides. The half-line theorem's $q$-expansion duality identifies this tangent space with $A_\gamma$, proving the first assertion of (1).
+
+Put $n=\dim_k A_\gamma$. The total $M$ has dimension $2n$ by characteristic-zero multiplicity one, and all its simple global constituents are $V_\chi$. Thus a dyadic arithmetic Frobenius lift has the two distinct eigenvalues $\gamma$ and $\gamma^{-1}$, each with algebraic multiplicity $n$. On $M^{\rm et}$ its sole eigenvalue is $\gamma$. The geometric special two-torsion is killed by Verschiebung since Frobenius is invertible on its points, so $T_2$ acts as arithmetic Frobenius. Therefore $M^0$ is exactly the generalized $\gamma^{-1}$-eigenspace. The corresponding primary decomposition commutes with the Hecke action, giving the last equality in (1). The $\gamma^{-1}$-eigenspace in the quotient $M/\mathfrak m M$ has algebraic multiplicity one by the first assertion. Every simple constituent contributes exactly one to this multiplicity. Hence the quotient is a single copy of $V_\chi$, proving (1) without an integral Gorenstein hypothesis.
+
+## 2. The inertia test
+
+Take a dyadic point of an unramified twist as in the half-line theorem. Suppose its projected residual formal-coordinate test $b_\gamma$ is nonzero. We claim the Kummer image in $H^1(\mathbf Q_2,M/\mathfrak m M)$ is nonzero on inertia, and that on inertia its values lie in the $\gamma^{-1}$ Frobenius line of $V_\chi$. Indeed work over the completed maximal unramified field where the twist disappears, and replace the point by an odd multiple in the formal kernel, or equivalently pass to the projected pro-two completion. In split formal multiplicative coordinates the Kummer restriction of a point in this kernel is given by the square classes of its coordinates $z_i\in1+2\mathcal O$. The halves can be chosen in the formal kernel. This gives values in the connected part.
+
+The map $z\mapsto(z-1)/2$ modulo two on $1+2\mathcal O$ is additive and kills squares of units reducing to one. It therefore factors through the indicated classes. If a ratio in $1+2\mathcal O$ is a square in the unramified field, its root is an integral unit reducing to one. Applied coordinatewise and extended $k$-linearly, this map is compatible with every Hecke endomorphism and recovers precisely the formal tangent after scalar extension. In particular taking a quotient by $\mathfrak m$ on the connected two-torsion sends the Kummer image to a class with nonzero tangent whenever $b_\gamma\ne0$. To see this in matrix terms, use Kummer over the completed unramified field with trivial $\mu_2$, obtaining the tensor product of the connected two-torsion and the square-class space. The linear map on the second factor sends this tensor to the depth-one tangent vector. The assertion now follows from (1), since $b_\gamma$ is its reduction modulo $\mathfrak m$ under $\mathrm{Lie}\simeq A_\gamma$. Working over the completion is sufficient to detect nonzero inertia since vanishing over the maximal unramified field would imply vanishing over its completion.
+
+Thus each branch's nonzero tangent gives a genuine nonzero class in $H^1(\mathbf Q_2,V_\chi)$. The two branch classes are independent, as their restrictions to inertia have nonzero images in the two different Frobenius eigenspaces. The identifications with $V_\chi$ are unique up to scalar, which makes these two eigenspaces intrinsic.
+
+## 3. Full ray spaces
+
+Use any CM calibration at $x'_a$, and then the actual source at the same vertex. At every $\chi\in\mathcal R_a$ the two tangent values $b_\alpha,b_\beta$ are nonzero for both sources. For the CM system this is §5 of the half-line theorem. For the actual source the same proof applies. The simple branch sees its nonzero $p$-coordinate, and the dyadic Hasse relation forces the other tangent to be nonzero too.
+
+For each source, project both global Kummer classes to the quotients (1). They are unramified outside $2,p$, and independent by §2. Their span is the entire $H^1(G_{\mathbf Q,\{2,p,\infty\}},V_\chi)$, since strict vanishing embeds this space in $H^1(\mathbf Q_2,V_\chi)$, which has dimension two by the local Euler characteristic and the absence of invariants of $V_\chi$ and its dual. Thus, at an indicated bad prime of the actual source where the half-sum has trivial local Kummer class, the **entire** global $H^1$ space maps to zero locally.
+
+By Shapiro and odd-order inflation-restriction over $H/K$, this space is the corresponding character part of the additive class field characters of $H$ unramified outside $2,p$. The reciprocal character convention is immaterial since $\mathcal R_a$ is closed under inversion. Its dimension is exactly two for every $\chi$ in that set. Finally $H$ is unramified over $\mathbf Q$ at two. On nontrivial $\chi$ with $\chi(\mathfrak p_2)\ne1$ all these additive characters vanish on the second principal units at each dyadic prime. Units $1+8\mathcal O$ are squares, and the remaining quotient of $1+4\mathcal O$ modulo squares has dimension one with trivial decomposition action, by $(1+2z)^2=1+4(z+z^2)$ and the residue-field trace. Such a trivial local component does not contribute to $\chi$. At primes over $p$ the conductor exponent is at most one by tameness, hence the ray modulus $4p$ suffices. Conversely every character of this ray group is unramified away from $2,p$. This proves the asserted arithmetic description and ranks. The group-theoretic Frobenius counts of the common bad-prime theorem apply unchanged.
