@@ -527,7 +527,7 @@ class Dual:
             return B
         O=np.zeros_like(U)
         v=[row(2*U,O),row(np.sqrt(2.)*V,np.sqrt(2.)*U),row(O,2*V)]
-        H=sum(B.T@B for B in v)
+        H=sum(B.T@B for B in v)+.013*self.Hmark
         if i==0:
             H+=self.Hmark
             hit=dot(Y[0],Y[0])>1.4926**2
@@ -542,7 +542,7 @@ class Dual:
         foci=[];grad=[]
         w=.004
         for sign,J in [(1.,kh),(-1.,kl)]:
-            hit=sign*J>.981
+            hit=sign*J>.957
             if not hit.any():continue
             hh=hit.ravel()
             theta=.5*np.arctan2(np.sqrt(2.)*m[hit],(l-n)[hit])
@@ -569,6 +569,11 @@ class Dual:
             if hit.any():
                 grad.append(sum(P[hit.ravel()].multiply((.24*t[hit]/radius[hit])[:,None]) for P,t in zip(maps[0],F)).tocsr())
                 foci.append(.24*(radius[hit]-1.493155)+w*.993)
+        slow=A[2]/self.N.radial
+        low=slow<.033
+        if low.any():
+            grad.append(maps[1][2][low.ravel()].multiply((-.048/np.broadcast_to(self.N.radial,slow.shape)[low])[:,None]).tocsr())
+            foci.append(w*.991+.048*(.022-slow[low]))
         if grad:
             W=sp.vstack(grad,format='csr')
             k0=np.concatenate(foci)
@@ -610,162 +615,83 @@ def main():
         f=Path(s["input"])
         assert hashlib.sha256(f.read_bytes()).hexdigest()==s["sha"]
         return np.load(f,allow_pickle=False)
-    parent,cubic=map(read,cfg["sources"])
-    history=[(knots_for(cfg,p),cubic["level"+str(i)]) for i,p in enumerate(cfg["past"])]
-    grid=knots_for(cfg,cfg['arc'])
-    st=cfg["arc"];sites=sorted(set(grid['knots']+sum([g['knots'] for g,_ in history],[])))
-    fit=Sheet(cfg,parent,grid,dict(st,sites=sites),history,False)
-    test=Sheet(cfg,parent,grid,dict(sites=sites,az=cfg["full"],off=cfg["check"]["off"]),history,False)
-    train=Dual(fit,grid,True);check=Dual(test,grid,False)
-    log("PORT_ATLAS",memory=memory(),sites=int(np.prod(test.geometry)),variables=train.n,gap=float(test.base[1][0,0,0,0]-test.base[1][0,1,0,-1]))
-    n=cfg["div"]
-    assert train.n==check.n
-    from scipy.interpolate import CubicSpline
-    nodes=np.linspace(0.,1.,n+1)
-    def quarters(F):
-        save=F.ids;F.ids=[0]
-        M=F.basis(history[2][0],False)[0]
-        F.ids=save
-        return lambda v:one_apply(M,v,F.geometry)
-    Q=[quarters(F) for F in (fit,test)]
+    five,p5=map(read,cfg["sources"])
+    h5=[(knots_for(cfg,q),p5["level"+str(i)]) for i,q in enumerate(cfg["past"])]
+    h17=[(knots_for(cfg,q),None) for q in cfg['base17']]
+    def imported(i,large,history):
+        grid=h17[i][0]
+        sites=sorted(set(sum([q["knots"] for q,_ in h5+h17],[])))
+        if large:st=dict(sites=sites,az=cfg['full'],off=cfg["check"]["off"])
+        else:st=dict(sites=grid["knots"],az=2*grid['angular'],off=[0.,.219,.522,.806])
+        S=Sheet(cfg,five,grid,st,h5,False)
+        X=dict(zip(S.ids,S.base))
+        target=Dual(S,grid,not large)
+        saved=S.ids;S.ids=[0]
+        Q=[S.basis(h17[w][0],False)[0] for w,H in history]
+        S.ids=saved
+        del S
+        shifted={}
+        for r in cfg["jobs"]:
+            j=9*(r//36)
+            t=(r-4*j)/36.
+            P=(1.-t)*X[j]+t*X[j+9]
+            for M,(w,H) in zip(Q,history):
+                P+=one_apply(M,H[r],target.shape)
+            shifted[r]=P
+        target.initial=None
+        return target,shifted
     def score(q):
-        return q["peak"][0]+.004*max(0.,q["focus"][0]-.9972)+.002*max(0.,q["height"][0]+.015,q["cylinder"][0]+.031)
-    for j,(i,r) in enumerate(cfg["pairs"]):
-        index=cfg["original"].index([i,r])
-        file=Path(f"port-{index}.npz")
-        assert hashlib.sha256(file.read_bytes()).hexdigest()==cfg["arcfiles"][index]
-        data=np.load(file,allow_pickle=False)
-        assert list(data["pair"])==[i,r]
-        paths=[]
-        for F in [fit,test]:
-            ids=F.ids;F.ids=[0]
-            A,B=F.jets(data["x"],F.basis(history[1][0],False)*2)
-            F.ids=ids
-            paths.append([F.base[ids.index(i)],F.base[ids.index(r)],A,B])
-        def pose(p,t):
-            U,V,A,B=paths[p]
-            return (1-t)*U+t*V+4*t*(1-t)*(A+(2*t-1)*B)
-        child=Path("quarters-%d.npz"%j)
-        assert hashlib.sha256(child.read_bytes()).hexdigest()==cfg["subfiles"][j]
-        q=np.load(child,allow_pickle=False)
-        assert list(q["pair"])==[i,r]
-        coeff=q['x']
-        assert not coeff[0].any() and not coeff[4].any()
-        if j==0:
-            log("FIRST_GAP_SEPARATE",j=j)
-            continue
-        src=Path(f"short-{j}.npz")
-        assert hashlib.sha256(src.read_bytes()).hexdigest()==cfg["shortfiles"][j]
-        controls=np.load(src,allow_pickle=False)
-        assert list(controls["pair"])==[i,r]
-        ab=controls["x"][:,1:3]
-        def quarter(l):
-            t=nodes[l]
-            shift=np.zeros(check.n)
-            if l and l<n:
-                ix=3*j+l-1
-                file=Path(f"center-{ix}.npz")
-                assert hashlib.sha256(file.read_bytes()).hexdigest()==cfg['centerfiles'][ix]
-                q0=np.load(file,allow_pickle=False)
-                assert list(q0["pair"])==[i,r] and int(q0["label"])==l
-                shift=q0['x']
-            return [pose(p,t)+Q[p](coeff[l])+D.apply(shift) for p,D in enumerate((train,check))]
-        file=Path(f"paired-{j}.npz")
-        assert hashlib.sha256(file.read_bytes()).hexdigest()==cfg["innerfiles"][j-1]
-        aux=np.load(file,allow_pickle=False)
-        assert list(aux["pair"])==[i,r]
-        inner=aux["x"].copy()
-        left=quarter(0)
-        for l in range(n):
-            right=quarter(l+1)
-            ou,ov=ab[l]
-            base=[(Q[p](ou),Q[p](ov)) for p in [0,1]]
-            def curve(p,t,U,V):
-                a,b=base[p]
-                return (1.-t)*left[p]+t*right[p]+4*t*(1.-t)*((a+U)+(2*t-1.)*(b+V))
-            def scan(u,v,count):
-                U=check.apply(u);V=check.apply(v)
-                record={}
-                for tick in range(count+1):
-                    t=tick/count
-                    q=check.price(1,curve(1,t,U,V))
-                    for key in ["peak","height","cylinder","focus"]:
-                        b=q[key]
-                        if key not in record or b[0]>record[key][0]:record[key]=[b[0],t,*b[1:]]
-                return record
-            def score_row(p):
-                return (max(0.,p["peak"][0]-.000078)+.0021*max(0.,p["focus"][0]-.99625)+
-                     .014*max(0.,p["focus"][0]-.9991)+.006*max(0.,p["height"][0]+.009,p["cylinder"][0]+.015))
-            def norm(E):
-                a,b,c=E
-                return .5*(abs(a+c)+np.sqrt((a-c)**2+2*b*b))
-            def lift_pair(M,t):
-                p=4*t*(1.-t)
-                return sp.hstack([p*(1.-t)*M,p*t*M],format='csr')
-            def step(u,v,regular,mu,guard,goal,epochs):
-                U=train.apply(u);V=train.apply(v)
-                curvature=[];metric=[[],[],[]];limits=[];force=[]
-                reg=[]
-                for tick in range(1,12):
-                    t=tick/12.
-                    Y=curve(0,t,U,V)
-                    H,B,e,W,h,w=train.normal(1,Y)
-                    if tick in (3,9):
-                        reg.append(regular*H+mu*train.reg+sp.eye(train.n,format="csr")*1.e-14)
-                    curvature.append(lift_pair(W,t));limits.append(w*guard-h)
-                    amp=norm(e).ravel()
-                    hot=np.flatnonzero(amp>goal*.765)
-                    cap=cfg["cap"]
-                    if len(hot)>cap:hot=np.argpartition(amp,-cap)[-cap:]
-                    force.append(e.reshape(3,-1)[:,hot])
-                    for a,row in enumerate(B):metric[a].append(lift_pair(row[hot],t))
-                    del W,B,H
-                M=sp.vstack(curvature,format="csr")
-                bound=np.concatenate(limits)
-                E=np.concatenate(force,axis=1)
-                G=[sp.vstack(rows,format="csr") for rows in metric]
-                del metric,curvature,limits,force
-                H=sp.block_diag(reg,format="csr")+M.T@M
-                for P in G:H+=P.T@P
-                solve=factor(H)
-                del H,reg
-                T=M.T.tocsr();Z=[P.T.tocsr() for P in G]
-                y=np.zeros_like(bound);z=E.copy()
-                for epoch in range(epochs):
-                    h=np.minimum(y,bound)
-                    p=project(z,goal)
-                    d=solve(T@(2*h-y)+sum(P@q for P,q in zip(Z,2*p-z-E)))
-                    y+=1.64*(M@d-h)
-                    e=E+np.asarray([P@d for P in G])
-                    z+=1.64*(e-p)
-                log("PAIR_LINEAR",j=j,l=l,nmetric=E.shape[1],nfocal=len(bound),
-                    gap=float(np.max(M@d-bound,initial=0.)/w),max_error=float(norm(e).max(initial=0.)),
-                    memory=memory(),seconds=time.monotonic()-started)
-                return np.split(d,2)
-            u,v=inner[l].copy()
-            info=scan(u,v,24)
-            log("PAIR_START",j=j,l=l,report=info,seconds=time.monotonic()-started)
-            for z,params in enumerate(cfg["pairsteps"]):
-                if info["peak"][0]<.000091 and info["focus"][0]<.9984:break
-                a,b=step(u,v,*params)
-                best=score_row(info);selected=None
-                for alpha in [1.,.615,.34,.166]:
-                    p=u+.5*alpha*(a+b)
-                    q=v+.5*alpha*(b-a)
-                    trial=scan(p,q,12)
-                    if score_row(trial)<best:
-                        full=scan(p,q,24)
-                        if score_row(full)<best:
-                            selected=p,q,full,alpha
-                            best=score_row(full)
-                            if best<.7*score_row(info) or alpha==1.:break
-                if selected is not None:
-                    u,v,info,alpha=selected
-                    log("PAIR_GAIN",j=j,l=l,z=z,alpha=alpha,report=info,seconds=time.monotonic()-started)
-            inner[l]=np.stack([u,v])
-            log("PAIR_END",j=j,l=l,report=scan(u,v,36),memory=memory(),seconds=time.monotonic()-started)
-            left=right
-        dst=out/f"paired-{j}.npz"
-        np.savez_compressed(dst,pair=[i,r],x=inner)
-        log("PAIR_FILE",j=j,pair=[i,r],sha=hashlib.sha256(dst.read_bytes()).hexdigest(),memory=memory(),seconds=time.monotonic()-started)
+        a=q["peak"][0]
+        b=max(0.,q["focus"][0]-.996)
+        c=max(0.,q["height"][0]+.012,q["cylinder"][0]+.02)
+        return a+.004*b+.11*c+.018*max(0.,b-.0032)
+    history=[]
+    for level,i in enumerate(cfg["stages"]):
+        train,small=imported(i,False,history)
+        check,large=imported(i,True,history)
+        H={}
+        log("TRANSFER_AT",level=level,variables=train.n,sites=int(np.prod(check.shape)),memory=memory(),seconds=time.monotonic()-started)
+        for r in cfg["jobs"]:
+            F=small.pop(r)
+            G=large.pop(r)
+            if level==0 and r%36!=18:
+                mid=r-r%36+18
+                y=.5*H[mid]
+                Hseed=y.copy()
+                F+=train.apply(y)
+                G+=check.apply(y)
+            x=Hseed if level==0 and r%36!=18 else np.zeros(train.n)
+            old=check.price(1,G)
+            log("GAP_START",level=level,r=r,report=old)
+            for cycle,(mu,ratio,nstep) in enumerate(cfg["stepsets"][level]):
+                peak=old["peak"][0]
+                goal=max(.00000245,min(ratio*peak,.001))
+                drv=Local(train,1,F,mu)
+                for _ in range(nstep):
+                    drv.step(project(drv.z,goal),.991,1.6)
+                a,b=drv.d,drv.lift(train)
+                del drv
+                value=score(old);win=None
+                for scale in (1.,.58,.32,.18,.085,.037,.015,.005):
+                    change=scale*a+scale*scale*b
+                    Y=G+check.apply(change)
+                    try:q=check.price(1,Y)
+                    except ValueError:continue
+                    if score(q)<value:
+                        value=score(q)
+                        win=q,Y,change,scale
+                        if scale==1. or value<.72*score(old):break
+                    elif win is not None:break
+                if win is not None:
+                    old,G,change,alpha=win
+                    x+=change
+                    F+=train.apply(change)
+                    log("GAP_GAIN",level=level,r=r,cycle=cycle,alpha=alpha,peak=old["peak"],focus=old["focus"],seconds=time.monotonic()-started)
+            H[r]=x
+            log("GAP_END",level=level,r=r,report=old,memory=memory(),seconds=time.monotonic()-started)
+        history.append((i,H))
+        dst=out/f"within-five-{level}.npz"
+        np.savez_compressed(dst,**{f"layer{w}-id{r}":d[r] for w,d in history for r in cfg["jobs"]})
+        log("TRANSFER_FILE",level=level,sha=hashlib.sha256(dst.read_bytes()).hexdigest(),seconds=time.monotonic()-started)
+        del train,check,F,G,win,small,large
 if __name__=="__main__":main()
