@@ -374,3 +374,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-12 23:07:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿真中面十层联动](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#releasing-the-middle-embedding-at-the-tenth-adaptive-correction) 131万脚1.29500–1.29616 ppm，管焦.99661，峰在9及其互换。续近腰与时隙。 修改 .github/workflows/arclength-oval-direct-physical-positions.yml，按真实九层数据和本轮输出先后续接第十及第十一层。
 
 - 2026-12-12 23:44:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 [鞍相双号压力任慢下限](results/R940-focal-masses-on-the-saddle-phase-above-area-times-any-prescribed-vanishing-factor.md) 先给ω↓0，再选同一双饱和峰物，a.e.鞍点各号所有小t都有μ±(Bₜ)≥t²ω(t)。分格归零相位，竖向真图变分。须排这种受力极限。
+
+- 2026-12-13 00:14:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 [回圆实轴长管](results/R940-an-actual-curved-tube-through-the-entire-return-circle-with-a-shared-fermi-metric.md) 锚121/192沿真内心轴完整1.98长管自足reach≥.87，全时固定Fermi靶宽.00990内<.96 ppm。两端K异，需改物并接旧全脚。

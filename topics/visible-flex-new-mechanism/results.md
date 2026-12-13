@@ -379,3 +379,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - [Independent physical changes of the eighth rolling torus at the same enclosed volume and centroid](results/R940-independent-changes-of-a-closed-torus-at-fixed-enclosed-volume-and-centroid-survive-all-rigid-motions-and-similarities.md). Its original fixed metric has full error below 0.329102 after a nontrivial positive-width deformation. Different choices are separated even by fitted similarities. On a short interior time interval any finite number of independent even harmonic moments can be prescribed while holding the first nine harmonic moments common across all simultaneous choices.
 
 - R940 已证明 [鞍相双号压力任慢下限](results/R940-focal-masses-on-the-saddle-phase-above-area-times-any-prescribed-vanishing-factor.md) 先给ω↓0，再选同一双饱和峰物，a.e.鞍点各号所有小t都有μ±(Bₜ)≥t²ω(t)。分格归零相位，竖向真图变分。须排这种受力极限。
+
+- R940 已证明 [回圆实轴长管](results/R940-an-actual-curved-tube-through-the-entire-return-circle-with-a-shared-fermi-metric.md) 锚121/192沿真内心轴完整1.98长管自足reach≥.87，全时固定Fermi靶宽.00990内<.96 ppm。两端K异，需改物并接旧全脚。
