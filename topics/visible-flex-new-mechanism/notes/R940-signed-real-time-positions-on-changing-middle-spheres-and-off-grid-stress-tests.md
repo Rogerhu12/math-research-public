@@ -117,3 +117,20 @@ SHA-256 for the four reported position-weight archives
 - paths-3.npz 102409d13521ca4a018d116f17dacc74e15cf9eff81edb2a1cfbcf926037c955
 - paths-6.npz 182814613a6033533a0f8d1574af41fd858201a8756c5c85ca1c81e268e51abc
 - paths-8.npz cf28933d8d010495fd675090503d7814e56a694c3e47a703c496ea8edabac8eb
+
+## Interpolating the five level-fifteen positions using the measured gap
+
+Numerical test on an additional pair of positions, [reported program](https://github.com/Rogerhu12/math-research-public/blob/36e98ef1c0ff50f04ef0e04213477fbe66178493/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/36e98ef1c0ff50f04ef0e04213477fbe66178493/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49147786924, archive 16690517775 SHA-256 b349cd0a71d98d0132ad69555e3179c3b0718c51fd41899b77902424fead8801. Keep all five positions including the central one fixed. Use the original center's whitened coordinates, shift the metric by center_field with 42 rounds, and freeze it during both refits. At 629475 sites the resulting conservative estimate on the five original poses is 1.006473 ppm. This is one choice of comparison tensor. It need not coincide with the sharper simultaneous minimax choice.
+
+Interpolate the Cartesian placements in the gap divided by its outer value, with nodes 0, ±.59536619945616 and ±1. At the two midpoints the sampled spectral norms of the relative tensor difference in the *original* whitening are .116214 and .108178. For each new placement independently, add Cartesian splines and regular pole coefficients. Fit by damped linearized least squares with a second-order metric correction, switching on simultaneous projection of the linearized metric and curvature constraints. The target gap enters as a penalty. Here are the sampled maxima after each patch, together with $R$ times the largest absolute principal curvature for $R=.298654$ and the recovered gap.
+
+|angular|gap requested|gap reached|peak|focal|refill output SHA-256|
+|---|---|---|---|---|---|
+|64|0.26685853|0.25923772|0.001994061|1.425408|1242239dba68f50003cdadabe1cd90442f5bd1a0e9b91581b4ac0ae30a63952c|
+|64|0.71508440|0.65298437|0.005136295|1.513794|ef8e7b8182905746a52a0deac03084f75d9ea1f59b6dd46a834b09d75f5552b1|
+|112|0.26685853|0.26124982|0.001561520|1.298186|82ec2ac656e36d96b4b455ddd9e4470560a9ab2060d8173832397e2fc0fc6080|
+|112|0.71508440|0.65475386|0.004233841|1.450300|2f4529e667dc3b0a3fb2e512060d0b4eb00eb85e63d2df20333b2fc34be92148|
+|164|0.26685853|0.26154488|0.001524808|1.279211|935193fe1d58428a3b66ba0ac685bfb51298dec3b6d6b8d3df3467e61769db67|
+|164|0.71508440|0.65483188|0.004182184|1.446959|40c415bcb7a9033270608a154f3add01bddb191b490741f0a1e7d9efd26d1ffc|
+
+Even the first added pair misses both tests by large margins. This initial polynomial in the gap poorly tracks the surface in the interior. Use independent nearby physical positions as seeds, and transport changes of the base shape before refitting. No exclusion of intermediate placements or of any motion follows.

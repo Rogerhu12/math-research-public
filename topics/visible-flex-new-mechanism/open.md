@@ -10,7 +10,7 @@
 
 ## A root　大幅静母和实际整条运动
 
-续调深极盘或非平腰整球的两轴射影和高度差，核查冻结后的整球误差与同一实物的全时法管。 [限制真实度量一导](results/R940-the-saturated-chord-alternative-with-only-bounded-first-derivatives-of-the-material-tensors.md) 星形最优列保严几何余量且∇A有界，正极限迫C¹,¹极姿有连接两饱和的直测地段。续定量。 [原142段真降峰](results/R940-physical-descent-at-the-original-fixed-metric-on-the-actual-142-piece-motion.md) 十七腰与五腰两组内均独立。原g与中心不改可任有限次严格降全时峰，保三成和全管。缺定量。 [十四阶厚球](results/R940-five-simultaneous-amplitude-matches-on-a-smooth-sphere-with-a-067-tube.md) 五维区间真零，D<5.758、管>.67、C约2.699，误O(e¹⁵)。续实幅。 正算全时正支撑、五姿实插入与两端焦约束。 [前期进展](notes/2026-12-13-1852-open-from-physical-amplitude-to-the-saturated-geodesic.md)。
+续调深极盘或非平腰整球的两轴射影和高度差，核查冻结后的整球误差与同一实物的全时法管。 [五姿直接插空](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 先固定十五层五姿，按轴差四次插值再真拟两中点，误差仍.00152与.00418且焦越界。改从十七姿运输。 [限制真实度量一导](results/R940-the-saturated-chord-alternative-with-only-bounded-first-derivatives-of-the-material-tensors.md) 星形最优列保严几何余量且∇A有界，正极限迫C¹,¹极姿有连接两饱和的直测地段。续定量。 [原142段真降峰](results/R940-physical-descent-at-the-original-fixed-metric-on-the-actual-142-piece-motion.md) 十七腰与五腰两组内均独立。原g与中心不改可任有限次严格降全时峰，保三成和全管。缺定量。 [十四阶厚球](results/R940-five-simultaneous-amplitude-matches-on-a-smooth-sphere-with-a-067-tube.md) 五维区间真零，D<5.758、管>.67、C约2.699，误O(e¹⁵)。续实幅。 正算全时正支撑、五姿实插入与两端焦约束。 [前期进展](notes/2026-12-13-1852-open-from-physical-amplitude-to-the-saturated-geodesic.md)。
 
 ## B global：有向大幅变腰与两帽的全局延拓
 
