@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：3703f883ee695a450bf3747ce3a8820916fcfed3
+最近读过的提交：7cfeabce28f4b94251a65c3419dd88be75a5f19a
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -41,3 +41,7 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 ### R3265：A two-step Galois extension and the exact change of the last Selmer lifting obstruction under genuine Steinberg raising
 
 以 $\operatorname{Sym}^2 E[p]$ 值的二步扩张读出真 Steinberg 提升对最后一层 Selmer 障碍矩阵的改变量。短初等因子在配对中全部消失，中心读数可用交换子逐对指定，并保持原剩余除点域上的所有阿贝尔条件。[完整证明](results/R3265-a-two-step-galois-extension-and-the-exact-change-of-the-last-selmer-lifting-obstruction-under-genuine-steinberg-raising.md)。
+
+### R3266：The old cubic normalizer, three integral winding paths and a stable positive first moment for the native CM base-change contributions
+
+固定旧阶三正规化子给出原生两扭的整 Betti 比较。三条固定路径的总交数在固定同余类上最终常数；真正新谱的正一阶矩一致有界。[完整证明](results/R3266-the-old-cubic-normalizer-three-integral-winding-paths-and-a-stable-positive-first-moment-for-the-native-cm-base-change-contributions.md)。

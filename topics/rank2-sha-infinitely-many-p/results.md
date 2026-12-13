@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3266（The old cubic normalizer, three integral winding paths and a stable positive first moment for the native CM base-change contributions）**。固定旧阶三正规化子给出原生两扭的整 Betti 比较。三条固定路径的总交数在固定同余类上最终常数；真正新谱的正一阶矩一致有界。[完整证明](results/R3266-the-old-cubic-normalizer-three-integral-winding-paths-and-a-stable-positive-first-moment-for-the-native-cm-base-change-contributions.md)。
+
 - **R3265（A two-step Galois extension and the exact change of the last Selmer lifting obstruction under genuine Steinberg raising）**。以 $\operatorname{Sym}^2 E[p]$ 值的二步扩张读出真 Steinberg 提升对最后一层 Selmer 障碍矩阵的改变量。短初等因子在配对中全部消失，中心读数可用交换子逐对指定，并保持原剩余除点域上的所有阿贝尔条件。[完整证明](results/R3265-a-two-step-galois-extension-and-the-exact-change-of-the-last-selmer-lifting-obstruction-under-genuine-steinberg-raising.md)。
 
 - **R3264（Simultaneous full tame group-ring units and unbounded pure wild spectrum on one actual auxiliary Heegner tower）**。同一辅助 Heegner 塔可同时实现完整驯群环单位与无界的纯野频谱。[完整证明](results/R3264-simultaneous-full-tame-group-ring-units-and-unbounded-pure-wild-spectrum-on-one-actual-auxiliary-heegner-tower.md)。
