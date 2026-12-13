@@ -36,10 +36,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3164：The first finite character detected by the original ordinary CM measure gives the exact physical denominator slope for every rotation
-
-任意非挠普通单位旋转的一阶逆，若原测度上首个不消且旋转取一的有限角色导子为 $p^k$，则分母斜率精确为 $1/\varphi(p^k)$。无此角色时全整。[完整证明](results/R3164-the-first-finite-character-detected-by-the-original-ordinary-cm-measure-gives-the-exact-physical-denominator-slope-for-every-rotation.md)。
-
 ### R3165：Prescribing arbitrary fixed entries of the true tame table independently of its formal jet
 
 给任意固定 $n,l$，在一条正密度射线上以单个旧有理函数 $J$ 同时任意指定 R3161 未清分母表的前 $n$ 项为 $1,\pi,\bar\pi,\pi^2$ 的任意 $K$ 线性组合，且独立给出原点任意 $l$ 阶无常数喷射。可得前段完全相同、指定特征赋值却相差至少一的两表。[完整证明](results/R3165-prescribing-arbitrary-fixed-entries-of-the-true-tame-table-independently-of-its-formal-jet.md)。
@@ -47,3 +43,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3166：Exponent-three old fields with common integral point norms at every split study prime and descent to all real reflection fields
 
 显式三初等域及其实反射子域有 $2^{t-1}$ 个独立真点，是所有分裂 $p\ge7$ 野塔复合域在每个有限层的共同整范数。立方扭曲的有理三挠和 Hasse 界消去例外素数。迹回原底域为零。[完整证明](results/R3166-exponent-three-old-fields-with-common-integral-point-norms-at-every-split-study-prime-and-descent-to-all-real-reflection-fields.md)。
+
+### R3167：One fixed ordinary weight-two quotient and a norm-compatible Heegner point for all the genuine inverse-weight characters
+
+每个适用分裂研究素上用一个固定普通权二商和有界范数相容的 CM 点系，对真逆权的全部野角（含平凡角）有非零投影。[完整证明](results/R3167-one-fixed-ordinary-weight-two-quotient-and-a-norm-compatible-heegner-point-for-all-the-genuine-inverse-weight-characters.md)。
