@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3028（No short relation among the two moving study-prime Frobenius labels and fixed split labels at large angular conductors）**。短导子族上研究素数的真实移动 Frobenius 标签无短关系，可加固定旧方向。普通处两单侧、反圆及圆分角同时生成。[完整证明](results/R3028-no-short-relation-among-the-two-moving-study-prime-frobenius-labels-and-fixed-split-labels-at-large-angular-conductors.md)。
+
 - **R3027（A two-digit bound for the complete original index-weighted sums at short conductors and the exact residual degree of all their integral lifts）**。短导子处原相关的投影有增广阶 $1\le j<3(p-1)/8$。若原一矩模 $p$ 为零，各起点的一矩除 $p$ 后阶恰降一，至少 $j$ 个起点赋值为一。[完整证明](results/R3027-a-two-digit-bound-for-the-complete-original-index-weighted-sums-at-short-conductors-and-the-exact-residual-degree-of-all-their-integral-lifts.md)。
 
 - **R3026（The constant kernel on all projective CM frames and exact congruence detection by the complete native first moment）**。完整射影线在原 CM 中心的框架差评价核恰常数，相对方向全部饱和。完整第一矩函数的相对变化最大阶为 $p^{b-s(h)}$，可识别每一级标量同余。[完整证明](results/R3026-the-constant-kernel-on-all-projective-cm-frames-and-exact-congruence-detection-by-the-complete-native-first-moment.md)。
