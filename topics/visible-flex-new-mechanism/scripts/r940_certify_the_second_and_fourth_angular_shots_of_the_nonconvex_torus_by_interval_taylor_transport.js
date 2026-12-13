@@ -96,6 +96,14 @@ function integrate(sign,c,d,dual=false,N=21,stepden=128){
     if(valid)break;
     if(round>=5){if(r-l<=1n)throw Error("step");let mid=(l+r)>>1n;return cover(cover(U,l,mid),mid,r)}
    }
+   if(dual){
+    // Same whole-step boxes as in the Taylor remainder.
+    const limits=[17n,5n,180n,59n,1235n,408n];
+    for(let i=0;i<6;i++){
+     const [lo,hi]=bound[i][0],cap=limits[i]*one;
+     if(lo<=-cap||hi>=cap)throw Error("field bound");
+    }
+   }
    let rem=series(bound,b,h,N,false);
    count++;
    let W=P.map((v,i)=>plus(v,rem[i][N]));
@@ -117,6 +125,10 @@ function shots(jac){
  console.log(jac?'box':'center',left.count,right.count);
  if(jac){
   if(left.U[0][0][0]<=15n*one || left.U[0][0][1]>=16n*one || right.U[0][0][0]<=0n || right.U[0][0][1]>=one)throw Error('waist');
+  const p=[left,right].map(m=>add(m.U[2][0],mul(m.U[4][0],m.T[0])));
+  if(p[0][0]<=33n*one||p[0][1]>=34n*one||p[1][0]<=-one||p[1][1]>=0n)throw Error("fourth mode");
+  if(left.T[0][0]<=mm(-141)[0]||left.T[0][1]>=mm(-140)[1])throw Error("common axial value");
+  console.log("fourth radial modes",p.map(out));
   console.log('first radial modes',out(left.U[0][0]),out(right.U[0][0]));
  }
  if(jac)return [[left.Y[1],z0,z0],[z0,right.Y[1],right.Y[2]],[left.T[1],neg(right.T[1]),neg(right.T[2])]];
