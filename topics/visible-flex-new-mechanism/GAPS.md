@@ -50,6 +50,12 @@
 
 [内径小于两倍管半径的平口有唯一标量盘，且锐高可在真宏球上达到极限](results/R940-a-planar-mouth-of-inradius-below-two-tube-radii-has-a-canonical-scalar-disk-and-a-sharp-height.md)。在任意亏格，真签距给出同口内侧整盘的唯一坐标 ζ，其真度量为 (I−2ζ Hessζ/(1+|∇ζ|²))²。最高绝对高度≤2r−√(4r²−a²)。一张平顶闭球的双弯口在 a<2r、初径<6.496r、全程管≥r 下有精确等距双端及同刻材幅>.303D₀和正像差。中心正曲率翻号阻止原标的连续精确等距，强拓扑门本身仍容许三成宏幅。
 
+[平口规范材料坐标的刚性，包括变靶变口的厚极限](results/R940-canonical-material-registration-on-a-planar-mouth-forces-rigidity-even-in-thick-refinement-limits.md)。若每姿将同一规范平面 x 固作材料，任何连通的精确等距族在该盘上逐标不动。对 a/r≤a*<2、归一径有界的真厚精化，谱误趋零也迫盘运动消失，无需统一时间速度。两张非连通端可由ζ取反而真宏；自由内域重标仍是待解项。主半径2r的小环面在顶纬证明2r拓扑界恰锐。
+
+[整枚平口真盘可连续压平及反射并保显式双管](results/R940-flattening-a-whole-planar-mouth-disk-by-a-scalar-contraction-preserves-an-explicit-two-sided-tube.md)。真帽所有法层的横投影均在同一口内，能接完整外平面。把规范ζ乘 s 从1走到−1，a≤r时保r，r<a<2r时至少保√(a(2r−a))；全程是真实位置和双侧球。平载体或已给净空的闭壳均可用。该特定标签钟在1ppm下自身最多给 .002829D₀ 位移。
+
+[双动盘在非旋转厚闭球上保住同号硬盘、体积、总均曲及首末主率全分布](results/R940-paired-moving-disks-on-one-thick-closed-sphere-match-the-full-endpoint-curvature-distribution-above-thirty-percent-amplitude.md)。初径<6.26921、全时管≥1，首末原标精确等距，同一末刻任刚配准材差>1.89334>.302D₀，去标距正。两硬盘的正曲率区全时只平移；上下图的有号主率对随面积的整分布在端点互换归同，整时体积与总均曲均恒。返环逐点椭圆号仍翻，尚需改该部分材料几何。
+
 [任有限刚动描述中，每个真实反刚组件都必须以鞍足覆盖整法球](results/R940-every-genuinely-improper-piece-in-a-finite-rigid-endpoint-description-covers-the-normal-sphere-by-saddles.md)。只需逐材至少一种端点刚动，不预设接缝、图册或分片规则。不同刚动交界的真二喷自逼镜平面与零二型；每个非平反刚组件按每个普通法向至少贡献一个负高斯足。真初球 D₀≤10r 时此类组件至多17个，若有正球面积的方向无鞍足则只可能统一正刚。
 
 [全类宏动精化必须有一个整时共用的材料负高斯曲率矩](results/R940-one-finite-material-test-detects-negative-gauss-curvature-throughout-every-thick-macroscopic-refinement.md)。只固定管径比和正材幅，存在有限次数、严格负余和小误差阈，使某个初世界多项式平方在每姿对有号 KdA 的积分同时严格负；允许换靶和真物。对已选材料权另有双球面积卷积的显式 O(√ε) 误差，管归一且权值、梯度、初 Hessian≤1 时，1 ppm 两姿差<.007430 A₀。统一阈值尚无数值。

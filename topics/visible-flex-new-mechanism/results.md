@@ -424,3 +424,9 @@
 - 已证明 [长圆弯两盘全对](results/R940-all-projections-and-two-normal-prices-on-the-closed-long-bend-with-two-free-disks.md) 任初面真路径全钟任向双端法价均过，20699叶主余>.00015，终口等11行>.001；续斜盖与两盘共g。
 
 - R940 已证明 [固定厚球十二阶](results/R940-four-simultaneous-amplitude-matches-and-a-degree-twelve-smooth-thick-sphere.md) 四维区间非退化零，D<6.232、管>.64、C约2.343，误O(e¹³)。续高精与实幅。
+
+- [平口规范材料坐标的刚性，包括变靶变口的厚极限](results/R940-canonical-material-registration-on-a-planar-mouth-forces-rigidity-even-in-thick-refinement-limits.md)。若每姿将同一规范平面 x 固作材料，任何连通的精确等距族在该盘上逐标不动。对 a/r≤a*<2、归一径有界的真厚精化，谱误趋零也迫盘运动消失，无需统一时间速度。两张非连通端可由ζ取反而真宏；自由内域重标仍是待解项。主半径2r的小环面在顶纬证明2r拓扑界恰锐。
+
+- [整枚平口真盘可连续压平及反射并保显式双管](results/R940-flattening-a-whole-planar-mouth-disk-by-a-scalar-contraction-preserves-an-explicit-two-sided-tube.md)。真帽所有法层的横投影均在同一口内，能接完整外平面。把规范ζ乘 s 从1走到−1，a≤r时保r，r<a<2r时至少保√(a(2r−a))；全程是真实位置和双侧球。平载体或已给净空的闭壳均可用。该特定标签钟在1ppm下自身最多给 .002829D₀ 位移。
+
+- [双动盘在非旋转厚闭球上保住同号硬盘、体积、总均曲及首末主率全分布](results/R940-paired-moving-disks-on-one-thick-closed-sphere-match-the-full-endpoint-curvature-distribution-above-thirty-percent-amplitude.md)。初径<6.26921、全时管≥1，首末原标精确等距，同一末刻任刚配准材差>1.89334>.302D₀，去标距正。两硬盘的正曲率区全时只平移；上下图的有号主率对随面积的整分布在端点互换归同，整时体积与总均曲均恒。返环逐点椭圆号仍翻，尚需改该部分材料几何。
