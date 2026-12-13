@@ -389,3 +389,5 @@
 - [南端外偏心圈的闭补通口](results/R940-the-southern-offset-circle-forces-a-passage-for-every-thick-closed-completion.md)。在这组放位中，上片若保到南椭圆角β=.87，闭补内心必穿越外偏圈的平盘，但平盘完全落入禁球，任拓扑均不能达到初径十分之一；保原相对朝向时β=.55已有直接异号球碰撞。
 
 - R940 已证明 [两口光程](results/R940-optical-variation-with-two-independent-parabolic-angles.md) 物理单位射击的正特征平均变化=2eC+o(e)，C∈(3.05775,3.05776)，可用光程换真腰幅。续四行。
+
+- [两条完整 Airy 渐变带与深弯盘同置](results/R940-the-entire-elliptic-to-hyperbolic-transitions-on-both-sides-of-the-Airy-sphere-fit-the-macroscopic-hairpin.md)。上盘越过南北两处真实极帽接缝，保留原球面积超过71%，南端停在椭圆β=.155，剩下的参考极帽完全位于一片椭圆上。下盘半径2.35及整负肩实存。闭载体初径<9.97、管>1，十标材差>3且近末同刻像差正。以八段曲率分配留出真实斜口；公靶还保留1.16长原椭圆领、inj>π及硬点双向弦界。单条运动返环的同靶实现待解。

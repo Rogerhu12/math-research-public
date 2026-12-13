@@ -512,3 +512,5 @@
 - 2026-12-13 13:39:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 [两口光程](results/R940-optical-variation-with-two-independent-parabolic-angles.md) 物理单位射击的正特征平均变化=2eC+o(e)，C∈(3.05775,3.05776)，可用光程换真腰幅。续四行。
 
 - 2026-12-13 13:40:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[弯柱全盘](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 直连两极盘，取离腰.422的水平差.827及高差.352，材比.3012时应变.0682、焦检失败。续正腰放大。
+
+- 2026-12-13 13:40 UTC. Both full Airy transitions and both polar joins now fit the same thick marked carrier. Eight variable strip/radius second-derivative bounds preserve the whole spatial tube and match the inclined southern ellipsoid cut. The 21,000 lower cells and 1,000 upper cells leave more than 71 percent of the original exact disk area in the closed sphere, with an exact negative-shouldered second disk and a single outstanding physical annulus. [Bounds and construction](results/R940-the-entire-elliptic-to-hyperbolic-transitions-on-both-sides-of-the-Airy-sphere-fit-the-macroscopic-hairpin.md).
