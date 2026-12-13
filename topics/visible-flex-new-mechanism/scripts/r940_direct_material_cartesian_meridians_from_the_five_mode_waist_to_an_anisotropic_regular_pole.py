@@ -193,7 +193,7 @@ def build(F,R,goal,price,bias):
     det=a*c-b*b
     if np.min(det)<1.e-8:raise ValueError('immersion')
     N=cross(V,U)/np.sqrt(det)
-    A0=a[:,::keep].mean(axis=1,keepdims=True)
+    A0=np.full((a.shape[0],1),np.mean(a[::keep,::keep]))
     C0=c[:,::keep].mean(axis=1,keepdims=True)
     errs=np.array([a/A0-1.,np.sqrt(2.)*b/np.sqrt(A0*C0),c/C0-1.])
     eig=normop(errs)
@@ -213,7 +213,7 @@ def build(F,R,goal,price,bias):
     H=np.maximum(hi*R-4.982,0.)
     G=np.maximum(-lo*R-4.982,0.)
     W=np.maximum(r-R,0.)
-    Z=np.maximum(.035*R-support,0.)
+    Z=np.maximum(-1.25*R-support,0.)
     # Separate linearized last two quantities from the current maximum.
     norm=lambda x:float(np.sum(x*x))
     eq=norm(errs*scales)+len(a[0])*(C0[0,0]-1.)**2
@@ -245,8 +245,9 @@ def normal(M,F,R,aux,goal,price,Reg,mu):
     J1=bilinear(1,0,V*np.sqrt(2./(A0*C0)))+bilinear(2,0,U*np.sqrt(2./(A0*C0)))
     # Independent angle averages are auxiliary variables in the step.
     # The actual costs eliminate them by integration at each line trial.
+    SA=sp.csr_matrix((np.ones(h*w),(np.arange(h*w),np.zeros(h*w,dtype=int))),shape=S.shape)
     sub=S.copy();sub.data[:w]=0.
-    J=sp.vstack([cols(J0,-S,O),cols(J1,O,O),cols(J2,O,-sub)],format="csr")
+    J=sp.vstack([cols(J0,-SA,O),cols(J1,O,O),cols(J2,O,-sub)],format="csr")
     J=J.multiply(np.tile(scales.ravel(),3)[:,None]).tocsr()
     J.eliminate_zeros()
     e=err.copy()
@@ -273,13 +274,13 @@ def normal(M,F,R,aux,goal,price,Reg,mu):
     if mask.any():
         L=sum(P[mask.ravel()].multiply(z[:,None]) for P,z in zip(M[0],X[:,mask]/r[mask]))
         attach(L,r[mask]-R,-1.,wr)
-    mask=support<.035*R+.05
+    mask=support< -1.25*R+.05
     if mask.any():
         I=dot(X,U);K=dot(X,V)
         uu=(c*I-b*K)/det;vv=(a*K-b*I)/det
         rows=[-N[:,mask],N[:,mask]*uu[mask],N[:,mask]*vv[mask]]
         L=sum(P[mask.ravel()].multiply(z[:,None]) for mats,T in zip(M,rows) for P,z in zip(mats,T))
-        attach(L,.035*R-support[mask],.035,ws)
+        attach(L,-1.25*R-support[mask],-1.25,ws)
     for sign,T in [(1,hi),(-1,lo)]:
         hit=sign*R*T>4.869
         if not hit.any():continue
@@ -331,7 +332,7 @@ def main():
     R=float(np.sqrt(dot(Y[0],Y[0])).max())
     log("START",n=len(x),L=L,initial=build(Y,R,.15,[1.]*4,0)[0],seconds=time.monotonic()-started)
     for j,(goal,w,mu,nsteps) in enumerate(cfg["schedule"]):
-        price=[max(.004,w*.66),max(.085,w*12),w*15.,max(.015,w*4.)]
+        price=[max(.00045,w*.88),max(.085,w*12),w*15.,max(.015,w*4.)]
         for z in range(nsteps):
             d,a=build(Y,R,goal,price,0)
             u,r,v,s=normal(M,Y,R,a,goal,price,P,mu)
@@ -344,7 +345,7 @@ def main():
                 rh=R+t*r+t*t*s
                 try:q=build(F,rh,goal,price,0)[0]
                 except ValueError:continue
-                if q["meridian"]<.46:continue
+                if q["meridian"]<.16:continue
                 if q["cost"]<best:
                     best=q["cost"];step=t;record=(trial,rh,F,q)
                     if best<.93*d["cost"]:break
@@ -365,7 +366,7 @@ def main():
         fi=dst/f'position-{j}.npz'
         E=np.load(fi)
         X=base+apply(M,E["x"],base.shape[2:])
-        price=[max(.004,w*.66),max(.085,w*12),w*15.,max(.015,w*4.)]
+        price=[max(.00045,w*.88),max(.085,w*12),w*15.,max(.015,w*4.)]
         d,a=build(X,float(E['R']),goal,price,0)
         ii,jj=d['arg']
         log("HOLD",j=j,detail=d,at=[float(grid[ii]),float(angles[jj])],sites=int(np.prod(base.shape[2:])),
