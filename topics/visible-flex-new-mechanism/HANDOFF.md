@@ -2,11 +2,13 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：b07caf7e23e218597e3e66f0964805fd8ed440d0。
+最近已读公开根与本题 README 的提交：06ebfca7f1186b80b083ef0856839e70d0db17bc。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
 ## A root　同一真实闭球
+
+[保厚固定八阶实变幅](results/R940-a-fixed-thick-sphere-with-a-genuine-change-of-amplitude-through-degree-eight.md) 三个非线性行同时为零，D<4.54、管>.56、C在5.65与5.66间，实闭球定靶误O(e⁹)。续九阶及实幅。
 
 [球面圆锥二型](results/R940-no-circular-pencil-of-second-forms-on-a-sphere-with-no-flat-points.md) 球面无全平点时任意正余弦二型族恒定。使用定号传播、负次数与支撑直线。续全平过渡。
 
