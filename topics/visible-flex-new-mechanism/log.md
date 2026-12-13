@@ -398,3 +398,5 @@
 - 2026-12-13 23:48:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 [两号压逐点维数一](results/R940-the-two-sided-pressure-has-pointwise-dimension-exactly-one.md) 局部两号比有界即μ几乎处处 logμ(Bᵣ)/log r→1；每档精度密度一尺度仅两线。余证可求长与实际传递。
 
 - 2026-12-13 23:52:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 [外载只能落在极负K](results/R940-a-bounded-normal-load-can-only-act-at-maximal-negative-Gauss-curvature.md) 两号可比且无切应力，有界面积法载 h 满足 h(1+r²K)=0；得压与亏的局部乘积界。
+
+- 2026-12-13 23:53:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 [均面积全时厚弯](results/R940-a-continuous-thick-sphere-with-exact-material-area-and-sub-ppm-integrated-half-trace.md) 中球即靶，面积形式精确，积分半迹余<.562 ppm，D₀<2.986436、管>.10003271D₀、同刻材>.30018576D₀像正；缺全谱及冻结精化。
