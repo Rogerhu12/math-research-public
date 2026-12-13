@@ -339,3 +339,5 @@
 - R940 已证明 [十四层真下界](results/R940-the-physical-fifteenth-correction-removes-a-certified-fourteenth-level-obstruction.md) .16041875处需1.15896610，十五层同对降至.932525，另点仍需.94603751 ppm。续全材。
 
 - R940 已证明 [十五层五姿全材](results/R940-five-positions-on-the-whole-material-sphere-to-1-035-ppm.md) 288414面板共g误<1.035 ppm，仅v=.15625至.162内五面板及镜像未证1 ppm。续局部实修正和加姿。
+
+- 已证明 [双板间九带](results/R940-an-exact-translation-between-two-plates-joined-to-an-embedded-sphere-with-one-free-disk.md) 固定正宽，余一盘，六姿小球，D初<7.71、管>1，竖移v给两变化≥v/2。续补盘及放大。
