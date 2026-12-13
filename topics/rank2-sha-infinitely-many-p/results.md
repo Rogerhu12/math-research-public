@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2867（A calibration-free six-shell ordinary derivative on an active nonstrong ray）**。在非强活跃旧型上，连续两组三壳的对数相减，消去有理范数修正及高层校正，模 $l^{r-1}$ 读出原普通一导的显式倍数。驯角每第三层无需修正。[完整证明](results/R2867-a-calibration-free-six-shell-ordinary-derivative-on-an-active-nonstrong-ray.md)。
+
 - **R2866（The complete usual group in a class field of one twisted division point and a totally real abelian field）**。固定负六扭点 $(-6,36)$，以虚二次类域论将紧障碍压为一维。通常 $\Sha[p^m]$ 整层是次数 $p^{2b}\varphi(p^b)$ 的单扭点与实阿贝尔域合成域的普通类群之商；$b=m+j$ 时可令至 $2p^{j+1}-4p^{(j+1)/2}$ 的素数全分裂。[完整证明](results/R2866-the-complete-usual-group-in-a-class-field-of-one-twisted-division-point-and-a-totally-real-abelian-field.md)。
 
 - **R2865（Arbitrary independent physical pair values at every large study prime while both axes vanish and the complete mixed sum retains its law）**。固定任意 $h$，对两型全部充分大 $p$ 及每层，可任意指定 $h$ 对相反方向的位置及各对真实读数，两个通常一阶障碍全零，完整二元矩仍有 $\min(a,v+\nu_a Z)$ 的精确条件律。不同新素处的 Steinberg 分量分别提供满迹变化，利用完美群与可解控制域分离。[完整证明](results/R2865-arbitrary-independent-physical-pair-values-at-every-large-study-prime-while-both-axes-vanish-and-the-complete-mixed-sum-retains-its-law.md)。
