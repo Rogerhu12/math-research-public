@@ -79,7 +79,7 @@ function visit(u, v, q, d) {
   for (let m = 0; m < 4 && lower-goal <= .0205; ++m) {
     const [lambda,G] = primitive(q+d,m);
     let leg = 100;
-    for (let k = 0; k <= q+d; ++k) leg = Math.min(leg, straight[Math.abs(k-u-d)]+G[k]);
+    for (let k = 0; k <= q+d; ++k) leg = Math.min(leg, straight[Math.max(0,u-k,k-u-d)]+G[k]);
     lower = Math.max(lower, leg-mesh+G[Math.min(v+d,q+d)]-2*G[q]+lambda*pi/2);
   }
   if (lower-goal > .0205) {
