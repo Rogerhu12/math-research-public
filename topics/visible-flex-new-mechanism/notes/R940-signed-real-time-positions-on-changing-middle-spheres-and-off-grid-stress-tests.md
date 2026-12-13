@@ -164,3 +164,21 @@ Output SHA-256, velocity-0.json 08e64084fe44330038e48ddf2cc07c1471647aad9edb633b
 - step-0-17 c3b7b25b83a13cef26680a0d489d18fe94e8b35d56026b70f12913601265d4af
 - step-0-22 01dc9d24c56618d7b6b0a46fce374e795a245f7edac3f1796b3c02de29b8c37b
 - step-0-26 6285bdd865d19a3e5fabacc531c0fc5b8d535f762164411073e5f6bb771b0a94
+
+## A new seventeen-pose fit with polar freedoms and a free comparison tensor
+
+Numerical evidence from [solver](https://github.com/Rogerhu12/math-research-public/blob/0282a085dee3657b1ec83bafc097302e1a2b128f/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/0282a085dee3657b1ec83bafc097302e1a2b128f/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49138081053, archive 16691427999 SHA-256 7162def789121762600e5b102a9aac53ab2e85cb41ac33a067527a3619262ebb, local-0.npz SHA-256 e62bad7f91cb809323e25d3b79f27ee6a0166ebb3a190a5e46663dd227139e24.
+
+All nine independent physical positions including the central surface were changed, with eight further positions by exchange. This adds a 124-span angular correction and independent regular polar freedoms, retaining a quadratic regularization while releasing the earlier hard coefficient bounds. Compare the positions on 620256 sites of a quadrant of one hemisphere. In the whitening of the old middle pose take an exchange-equivariant shift of the comparison tensor by simultaneous spectral ball projection. Report the largest remaining spectral difference divided by one minus the maximal shift norm. The lower diagnostic uses the largest of the pairwise difference norms divided by two plus the norm of the sum of those errors before shifting. The step merit in COUPLED_END additionally uses a 36th power mean and a focal penalty, so its value is not the spectral bound.
+
+|accepted changes|comparison iterations|lower ppm|upper ppm|largest focal multiplier|
+|---|---|---|---|---|
+|0|19|36.95714|36.96783|1.00016390|
+|1|19|36.98309|36.99399|0.99711934|
+|2|19|36.67348|36.68270|0.99722282|
+|3|19|35.33540|35.33869|0.99728912|
+|4|19|33.36825|33.45186|0.99793293|
+|5|19|32.46044|32.54510|0.99768729|
+|5|65|32.46044|32.53751|0.99768729|
+
+The initial waist gap after this solve is the difference of intercept radii, .89649382513. The largest initial sampled radius is 1.49320791036. The gap divided by twice this radius is .30019 to five decimal places. The signed slopes and radial support checks have the required signs in this test. The last pairwise price occurs between actual stations 2 and 11 at $v=.1782649$, angle .6112171191. The last eight proposals were rejected. This is an indication to change the physical search space and to treat these two motions jointly in the critical belt. The stations cannot be claimed to pass one ppm on this evidence. No time interpolation or reach guarantee follows here.

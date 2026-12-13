@@ -490,3 +490,5 @@
 - 2026-12-13. [同一厚闭球上的第二个完整大幅动平柱](results/R940-a-second-complete-moving-flat-cylinder-on-the-same-thick-sphere-as-the-positive-macroscopic-belt.md)。保原正曲共g腰与两固定平极，再保高 .13、周长 2πR+.033 的整平柱全时同一确切产品度量；平柱自身材差>.315D₀，正腰>.326D₀，同刻去标距正。初径<3.01，全时管>.303。两条动环和固定极盘之间的自由补料尚须配同一靶。
 
 - 2026-12-13 19:04:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 [分支消去端点项](results/R940-branching-or-linear-opening-at-the-end-of-a-saturated-segment.md) C¹,¹极姿两端固定变分。上号非负Kg领或下号Kg≤−r²/R²领迫饱和出口唯一且伸长差线性开。续排应力。
+
+- 2026-12-13 19:05:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十七姿再拟](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 620256点32.53751 ppm，峰转站2与11在.1782649，材比采样.30019。续换实基和钟。
