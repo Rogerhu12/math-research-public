@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2919（A same-sign integral Steinberg cycle for every bounded nonzero horizontal source and the two alternatives at a genus packet）**。任何支撑一致有界且模相应深度非零的水平源，都有同 Fricke 符号的整 Steinberg 环，配对保留最小赋值。说明消去某个指定投影仍不能排除整个同号新格。[完整证明](results/R2919-a-same-sign-integral-steinberg-cycle-for-every-bounded-nonzero-horizontal-source-and-the-two-alternatives-at-a-genus-packet.md)。
+
 - **R2918（Simultaneous capitulation of entire truncated usual groups and the full mixed central unramified lift）**。任意有限截断的整个通常群可在同一带对称正规闭包的域中真主化。可令窄二秩任意大，且在虚二次域上把全部不同块间点积交换子同时提升为普通处处未分歧的中心扩张。[完整证明](results/R2918-simultaneous-capitulation-of-entire-truncated-usual-groups-and-the-full-mixed-central-unramified-lift.md)。
 
 - **R2917（The exact denominator of a bounded horizontal CM principal part in a cyclic integral Hecke quotient）**。先于研究素数定义固定数量水平 CM 主部的整障碍。在一次水平模曲线权一上同调中除去惯性、好 Hecke 二次差、两个坏算子及一个尖点主部后，所得商精确同构于 $B_0/(q-1)_{\rm reg}$。指定主部的加法阶按每个素数精确读原一导的分母。[完整证明](results/R2917-the-exact-denominator-of-a-bounded-horizontal-cm-principal-part-in-a-cyclic-integral-hecke-quotient.md)。
