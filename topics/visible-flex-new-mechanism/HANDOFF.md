@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：c0ec87261dae12ce19b290cdf088a26e107e6a0b。
+最近已读公开根与本题 README 的提交：e7ab9d9e04b881c9a4e93aa4119317db15047d59。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -20,7 +20,7 @@
 
 [五姿另十二层](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 2536800足共谱.9534662–.9563057 ppm，焦.996000；9/36足v=.0082961角0。仅网点；续全10081角审查和补时。
 
-[全时段固定入口](results/R940-resetting-the-asymptotic-directions-for-independent-fixed-entrance-control-through-the-entire-movie.md) 任有限角先重置二型，原位置架不变，整圈入口固定后单一g实控各出口位置架整段[0,1]。全管双宏在，余回带。
+[全时固定入口空间喷](results/R940-all-finite-spatial-jets-at-selected-exits-for-every-time-with-one-prepared-entrance.md) 任有限角同时精配至m+2阶，半径r开片付谱O(r^{m+3})、C²代价O(r^{m+1})。仍欠整回带。
 
 [首43段全过108 ppm](results/R940-the-complete-43-link-gap-at-108-ppm-after-two-physical-vertex-changes.md) 只改第32、41实位，64整胞全换，初径<2.98768管.2988、初腰差>.89648556。续同靶中段和像量。 [首隙四短三次](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 8个三分点焦≤.99530，4条曲线内部都越焦，最高1.39459。续11时共修。
 
