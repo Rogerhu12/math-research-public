@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-primitive-angular-points-are-all-elliptic-subvarieties-of-the-marked-quotient**](results/R2119-primitive-angular-points-are-all-elliptic-subvarieties-of-the-marked-quotient.md) 已证明。固定 p-图的本原五元解逐一对应主极化商上全部度 g 的椭圆子曲线，微分条件自动，正交互补恰好等权配对。
+
+标记商上的几何计数仍须排除不同 g 的模 p 相消。 考察直线上各切向范数和高阶 jet 对本原计数的限制。
+
 [**R2119-primitive-five-variable-spheres-retain-the-entire-graph**](results/R2119-primitive-five-variable-spheres-retain-the-entire-graph.md) 已证明。超奇异两步路径消去中间曲线，逐个完整 p-图化为本原五元二次型球面，权变换为 σ₁(d)/d² 且可逆。
 
 只得到带符号本原表示数恒等式，尚不能从其角向缺失判定消去泛函为零。 把本原解解释为积曲面中嵌入的椭圆曲线，在 p 处保留图的第二参数。
