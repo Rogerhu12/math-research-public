@@ -1104,7 +1104,14 @@ jobs:
                   def coarse(t):
                       u=(t-a)/(b-a)
                       return center(t)+A.real((1-u)*T0[a]+u*T0[b]+basis(float(u))@bow,True)
-                  genuine=[center(t)+A.real(row['coeff'],True)+S.real(row['Z'][0],True) for row,t in zip(anchors,(ta,tb))]
+                  genuine=[]
+                  for row,t in zip(anchors,(ta,tb)):
+                      if int(row['pair'])<0:
+                          anchorbase=f(t)
+                      else:
+                          u0=float(row['u']);assert int(row['pair'])==36+side and t==(1-u0)*a+u0*b
+                          anchorbase=O.baseline(t)+(1.-u0)*da+u0*db
+                      genuine.append(anchorbase+A.real(row['coeff'],True)+S.real(row['Z'][0],True))
                   if warm:
                       peak=-1.;U=Band(warm['ext'].tolist(),A.grid);genuine[ii.index(0)]+=U.real(warm['Z'][0],True);del U
                   baseends=[coarse(t) for t in (ta,tb)];diff=[v-bb for v,bb in zip(genuine,baseends)]
