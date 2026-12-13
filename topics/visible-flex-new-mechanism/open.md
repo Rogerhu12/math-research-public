@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[只保最初正则水平圈仍分居平行平面就全刚](results/R940-preserving-only-the-regular-horizontal-circles-as-parallel-planar-levels-forces-a-rigid-motion.md)。各圈高度可各变，角标自由，临界层不预设。平面转数锁每圈高度导数，平开块以 Hessian 行列式及粗边截断消去。 试扭盒须使一段平行圈在真实三维中脱离该材料分层。
+
 [六个真负弯精确替换任意变角圆弧的两端位姿](results/R940-six-sliding-saddles-exactly-realize-the-end-frames-of-a-variable-circular-arc-at-unit-limiting-curvature-cost.md)。正负角、过零、同长、任意全宽，无轴移，全时同 $g$。局部最大曲率可任近原圆弧，负区面积比任近一，可直接替换整环多弧。 先以预扭和反装精消两种移位，再用三对的角差解除以二次小量的弦长方程，端框完全保真。侧边仍待闭。
 
 [固定轴纯铰的曲率代价小于 $2.632$](results/R940-a-2632-curvature-factor-for-the-exact-fixed-axis-plate-hinge.md)。轴位 $.1622<c<.1624$，同长度内细分 $N$ 个闭式纯转，局部最大率 $≤2.632\,Θ/L+o(1)$，含真平板连接段。 纯转和小轴移的厚度代价不同，整环仍须单独计避碰及补盘。
