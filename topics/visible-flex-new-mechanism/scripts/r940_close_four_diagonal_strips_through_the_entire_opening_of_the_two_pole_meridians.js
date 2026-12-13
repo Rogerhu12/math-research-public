@@ -1,0 +1,95 @@
+'use strict';
+const {sqrt,abs,min,max}=Math,pi=3.141592653589793;
+const ell=4.318005, u0=0.5767754, A=.46, d=1.62, T=1.4;
+const directions=[[0.0991853,-1.161362],[0.4186126,-0.8668884],[0.4865937,-0.1566946],[0.6510913,0.2783698],[0.8682623,0.3375672],[1.2373114,0.9358771],[1.3628714,1.3127428],[1.2756319,1.1542059],[1.1222264,0.9965958]];
+const guide=[
+[0.8472912,0.9285264,0.9839725,0.9191962,0.9596915,0.6933422,0.3516829,0.2555135,0.2632416],
+[0.9486555,0.7749996,0.8969635,0.8009481,0.9451618,0.6157914,0.4870933,0.3268138,0.1762699],
+[0.9122224,0.8121084,0.809812,0.7267216,0.7479389,0.5961218,0.5151668,0.3780149,0.2378479],
+[0.8783126,0.829823,0.7107574,0.6039053,0.5910134,0.5821997,0.5315964,0.435214,0.304041],
+[0.890974,0.788314,0.5732971,0.4666959,0.4927156,0.5294309,0.5520188,0.5100549,0.3650523],
+[0.8960501,0.745303,0.4474603,0.3274493,0.3631915,0.4486857,0.562915,0.5938234,0.4628524],
+[0.891275,0.6977056,0.3306325,0.1892617,0.2028519,0.3474217,0.5749436,0.6789893,0.5846821],
+[0.8631891,0.6723341,0.1834094,0.0169911,0.0537713,0.30496,0.5602865,0.7283238,0.7256488],
+[0.8148499,0.6805405,0.1163602,-0.2060106,-0.2220667,0.3630277,0.5550875,0.726489,0.8981134],
+[0.9662629,0.7610702,-0.0294184,-0.4208976,-0.4107286,0.3527189,0.7221368,0.8112345,0.8754084],
+[0.9829607,0.7570224,-0.221794,-0.6198296,-0.5581072,0.296744,0.7962787,0.891694,0.9249116],
+[0.9826981,0.7530368,-0.4046599,-0.8400985,-0.7492924,0.2846051,0.8882148,0.9528924,0.9630357],
+[0.9890784,0.8368492,-0.697236,-0.986269,-0.9857672,0.32602,0.9843447,0.9858347,0.9879075]];
+function sin(a){if(Math.abs(a)>3.2)throw Error('sine domain');let x=-a*a;return a*(1+x*(1/6+x*(1/120+x*(1/5040+x*(1/362880+x*(1/39916800+x*(1/6227020800+x*(1/1307674368000+x*(1/355687428096000+x*(1/121645100408832000+x*(1/51090942171709440000+x*(1/25852016738884976640000+x/15511210043330985984000000))))))))))))}
+function cos(a){if(Math.abs(a)>3.2)throw Error('cosine domain');let x=-a*a;return 1+x*(1/2+x*(1/24+x*(1/720+x*(1/40320+x*(1/3628800+x*(1/479001600+x*(1/87178291200+x*(1/20922789888000+x*(1/6402373705728000+x*(1/2432902008176640000+x*(1/1124000727777607680000+x*(1/620448401733239439360000+x/403291461126605635584000000))))))))))))}
+
+const plus=(v,w,l=1)=>[v[0]+l*w[0],v[1]+l*w[1],v[2]+l*w[2]],mul=(v,l)=>[v[0]*l,v[1]*l,v[2]*l],dot=(v,w)=>v[0]*w[0]+v[1]*w[1]+v[2]*w[2];
+const C=directions.map(([a,p])=>({a,p,F:cos(p),G:sin(p),b:ell/9*sin(a-p),h:ell/9*cos(a-p)}));
+const dd=v=>dot(v,v), norm=v=>sqrt(dd(v));
+function sinc(a){const x=-a*a;return 1+x*(1/6+x*(1/120+x*(1/5040+x*(1/362880+x*(1/39916800+x/6227020800)))))}
+function cosc(a){const x=-a*a;return a*(1/2+x*(1/24+x*(1/720+x*(1/40320+x*(1/3628800+x*(1/479001600+x/87178291200))))))}
+function step([X,U,E,N],i,k,f=1){
+ let {F,G,b,h}=C[i];h*=f;
+ let p=plus(mul(U,F),E,G),q=plus(mul(E,F),U,-G),a=h*k,z=sin(a),c=cos(a),p1=plus(mul(p,c-1),N,z);
+ return [plus(plus(plus(X,p,h*sinc(a)),q,b*f),N,h*cosc(a)),plus(U,p1,F),plus(E,p1,G),plus(mul(N,c),p,-z)]
+}
+const nq=4096,cos2=Array.from({length:nq},(_,i)=>cos(pi/2*(i+.5)/nq)**2);
+function data(β){let c=cos(β),s=sin(β),w=0;for(let i=0;i<nq;i++)w+=sqrt(1-c*c*cos2[i]);w*=pi/(2*nq);
+ let v=[[A+T*s/β+c*u0,.47,-w-s*(d-u0)],[c,0,s],[0,1,0],[-s,0,c]];
+ return {β,c,s,w,v}
+}
+function res(D,k,check=false){
+ let v=D.v;
+ for(let i=0;i<9;i++)v=step(v,i,k[i]);
+ let [X,,,N]=v;
+ if(check&&N[0]+N[1]>-1.4)throw Error('axis');
+ return [(X[0]-X[1])/sqrt(2),X[2],(N[0]-N[1])/sqrt(2),N[2]]
+}
+function jac(D,k){const δ=.001;
+ return k.map((t,i)=>{let a=k.slice(),b=k.slice();a[i]+=δ;b[i]-=δ;let y=res(D,b);return res(D,a).map((q,j)=>(q-y[j])/(2*δ))})
+}
+function solve(A,b){let n=b.length;for(let i=0;i<n;i++){let v=A[i],z=b[i];for(let j=i+1;j<n;j++){let w=A[j],m=w[i]/v[i];if(!m)continue;for(let k=i+1;k<n;k++)w[k]-=m*v[k];b[j]-=m*z}}for(let i=n-1;i>=0;i--){let v=A[i];for(let j=i+1;j<n;j++)b[i]-=v[j]*b[j];b[i]/=v[i]}return b}
+
+function invGram(J){
+ let g=J[0].map((_,i)=>J[0].map((_,t)=>J.reduce((a,v)=>a+v[i]*v[t],0))),h=g.map((v,j)=>solve(g.map(q=>q.slice()),g.map((_,u)=>+(u===j))));
+ return J.map(v=>h.map(w=>v.reduce((a,q,i)=>a+q*w[i],0)))
+}
+const bound=a=>max(...a.map(abs)),l1=a=>a.reduce((s,t)=>s+abs(t),0);
+function anchor(f){
+ let D=data(.01+1.37*f),i=min(11,Math.floor(12*f)),x=12*f-i;
+ let k=guide[i].map((v,h)=>v+x*(guide[i+1][h]-v));
+ for(let it=0;it<4;it++){
+  let q=res(D,k),R=invGram(jac(D,k));
+  k=k.map((v,h)=>v-R[h].reduce((s,z,j)=>s+z*q[j],0))
+ }
+ let J=jac(D,k),R=invGram(J);
+ let E=bound(res(D,k,true))+5e-8,B=0;
+ for(let i=0;i<4;i++)for(let j=0;j<4;j++)B=max(B,abs(J.reduce((s,v,h)=>s+v[i]*R[h][j],0)-(i===j?1:0)));
+ if(!(B<1e-8&&bound(k)<1.015&&R.every(v=>l1(v)<200)&&E<6e-8))throw Error('anchor '+JSON.stringify({f,k,E,B}));
+ return {D,k,R,E};
+}
+function verify(m,visit){
+ let M=12*m,h=1.37/M,a=anchor(0),stats={M,rho:0,L:0,k:0,kmin:1,S:0,DS:0,H:0,XR:0,n0:0};
+ Object.assign(stats,{n0:0,z0:0,y:1,D:10,H0:10,x0:10}) ;let x=a.D.v;for(let i=0;i<9;i++){x=step(x,i,a.k[i]);stats.n0=max(stats.n0,norm(x[0]));stats.z0=max(stats.z0,abs(x[0][2]));}
+ for(let i=0;i<M;i++){
+  let b=anchor((i+1)/M),S=h+1e-11,R=1e-11,r=0;
+  for(let j=0;j<9;j++){
+   S+=(abs(a.k[j]-b.k[j])+1e-13)*C[j].h;
+   let w=max(l1(a.R[j]),l1(b.R[j]));R+=C[j].h*w;r=max(r,w)
+  }
+  let H=max(a.E,b.E)+(335*h*h+4.4*S*S)/8,L0=.001+2.2*S*R;
+  let rho=2.2*H,L=L0+4.4*R*R*rho,K=max(bound(a.k),bound(b.k))+rho*r;
+  if(!(L<.54&&K<1.02))throw Error('step '+JSON.stringify({i,H,L,S,R,rho,K}));
+  stats.L=max(stats.L,L);stats.k=max(stats.k,K);stats.kmin=min(stats.kmin,K);stats.rho=max(stats.rho,rho);
+  stats.S=max(stats.S,S);stats.DS=max(stats.DS,R*rho);stats.H=max(stats.H,H);stats.XR=max(stats.XR,r);
+  let v=a.D.v;
+  for(let j=0;j<9;j++){
+   let prev=v;v=step(prev,j,a.k[j]);
+   for(let [X,U,E] of [prev,v]){
+    let α=directions[j][0],V=plus(mul(U,cos(α)),E,sin(α));
+    stats.y=min(stats.y,V[1]);stats.x0=min(stats.x0,X[0]);
+    if(j===8)stats.D=min(stats.D,V[1]-V[0]);
+    else stats.H0=min(stats.H0,X[0]-X[1])
+   }
+  }
+  if(visit)visit(i,a,b,rho);a=b
+ }
+ return stats
+}
+if (typeof module!=='undefined'&&require.main===module) console.log(JSON.stringify(verify(512)));
