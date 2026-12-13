@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2994（Simultaneous vanishing at the designated angular powers and their cyclotomic twists through the full CM division tower）**。判别式负七的复乘扭曲，角权 $\tau^{\pm j}$ 及圆分扭的类群分量在全部除法塔同时为零，每个大素数至 $c\sqrt{\log p/\log\log p}$，密度一至 $p^{1/3}/(\log p)^a$（$a>1/3$）。原椭圆权仍待证。[完整证明](results/R2994-simultaneous-vanishing-at-the-designated-angular-powers-and-their-cyclotomic-twists-through-the-full-cm-division-tower.md)。
+
 - **R2993（A single local norm of the base CM generator detects the entire usual primary in cyclic extensions of full degree）**。以两条实际局部点的 $\pi^b$ 次除法造循环扩张。底域元 $\pi$ 在范数商的阶于参考行为 $p^b$，于原行为 $p^{(b-t_p)_+}$。两扩张在所有 $b\ge3$ 都有满次数，须无穷多处使原行某层非范数。[完整证明](results/R2993-a-single-local-norm-of-the-base-cm-generator-detects-the-entire-usual-primary-in-cyclic-extensions-of-full-degree.md)。
 
 - **R2992（One real Heegner point quotient generates the square root of the relative usual Tate–Shafarevich order ideal at all large coefficient places）**。短导子族的一枚实 Heegner 点商在所有大系数素位同时生成两个增广簇的通常主部相对阶理想的平方根，包含导子和角阶两处。[完整证明](results/R2992-one-real-heegner-point-quotient-generates-the-square-root-of-the-relative-usual-tate-shafarevich-order-ideal-at-all-large-coefficient-places.md)。
