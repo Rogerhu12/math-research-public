@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3293（Fifty-four pairs of split primes present the entire old residual idempotent to every precision on all the moving levels）**。对任何有限组 $24300D$ 平方自由加层，用固定环类群的五十四对分裂素数，得到 $\sum(T_u-T_v)=162 e_E\bmod p^b$，在完整整 Hecke 代数任意精度成立，不受幂零或同余指数影响。每对可在任意给定模数同余。四惰原投影化成八个二元范数卷积的素数差和，须证无穷多处真有号和不被 $p$ 整除。[完整证明](results/R3293-fifty-four-pairs-of-split-primes-present-the-entire-old-residual-idempotent-to-every-precision-on-all-the-moving-levels.md)。
+
 - **R3292（A two-dimensional rational point sieve gives logarithmically many ordinary primes with primitive original localization in any fixed split ray）**。对原秩二有理格作联合理想筛，在指定 CM 分裂射线上把本原定位素数计数加强至对数量级。[完整证明](results/R3292-a-two-dimensional-rational-point-sieve-gives-logarithmically-many-ordinary-primes-with-primitive-original-localization-in-any-fixed-split-ray.md)。
 
 - **R3291（Two inert residue tables recover the projective elliptic logarithm of the original rational basis with a common Frobenius marking）**。可只据原点在两个惰素数处的约化表预选共同标记。两行反解给严格特化的阶，非零时恢复原有理基的局部射影对数。[完整证明](results/R3291-two-inert-residue-tables-recover-the-projective-elliptic-logarithm-of-the-original-rational-basis-with-a-common-frobenius-marking.md)。
