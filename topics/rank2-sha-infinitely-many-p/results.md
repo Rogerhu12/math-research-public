@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2787（Five good primes and one integer Hecke denominator for every native row in a moving window）**。五枚共同好素数给整数 Hecke 分母，整分离移动窗内所有 $t\ge X^{2/5+\varepsilon}$ 的允许行，例外素数组相对密度有固定幂节省。分母判据在每个大素数的全深度同时适用。[完整证明](results/R2787-five-good-primes-and-one-integer-hecke-denominator-for-every-native-row-in-a-moving-window.md)。
+
 - **R2786（Stretched-exponentially many independent low-height point fields on the same elliptic covering）**。同一奇数阶通常覆盖、同一线丛至少有 $\exp(c\sqrt n\log n/\log\log n)$ 个恰度 $n$ 的有理基域点域，正规群 $S_n$，在最大可解域以 $A_n$ 联合线性不交。像零迹且高 $O_E(n\log n)$，每个非零倍仍生成原度 $n$ 域。[完整证明](results/R2786-stretched-exponentially-many-independent-low-height-point-fields-on-the-same-elliptic-covering.md)。
 
 - **R2785（The unique possible rational Sha line with a subquadratic p-torsion block and its exact projective field）**。对 $E_{225}$ 的原通常非零 $p$ 类，若在 $K$ 上次数小于 $p^2$ 的点轨道含大小被 $p$ 整除的模挠块，则必为分裂 $p$、度 $p(p-1)$、块域恰为射影除域。此事当且仅当原类在指定维数至多一的子空间中，由逆扭秩一角点线定出，反向可在原有理域实现同一次数。[完整证明](results/R2785-the-unique-possible-rational-sha-line-with-a-subquadratic-p-torsion-block-and-its-exact-projective-field.md)。
