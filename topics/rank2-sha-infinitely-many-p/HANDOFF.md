@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2870：Inverse translation markings put all strict usual classes in one ordinary class group of pure prime-power degree
-
-取原表示的线性对偶整标记，常值中心的全局二次障碍消失，野分歧用阿贝尔特征消去。单稳定子域普通类群直接商出 $\mathbf Z/p^m\oplus\Sha[p^m]$，非 CM 绝对次数 $p^{2m}$，分裂 CM 仅 $2p^m$，标记来自仿射上同调。[完整证明](results/R2870-inverse-translation-markings-put-all-strict-usual-classes-in-one-ordinary-class-group-of-pure-prime-power-degree.md)。
-
 ### R2871：One positive five-shell product at every cofactor on an active native ray and a simultaneous global transform
 
 非强活跃射线上的任意互素余因子，五壳正乘积取重数 $1,2,3,2,1$ 再加倍，虽单项可有赋值，乘积已在两处为单位；其驯角为三层之和，普通对数给出原一导的显式倍数。[完整证明](results/R2871-one-positive-five-shell-product-at-every-cofactor-on-an-active-native-ray-and-a-simultaneous-global-transform.md)。
+
+### R2872：The exact canonical-branch correction to the original split angular product and a positive quadratic Brandt reading of the same correction
+
+原分裂角乘积在真 CM 普通盘有固定函数比表示。改分子产生真实非属支修正，既有正的二次 Brandt 主项，亦可同时给指定正则主角满阶；同改标准分母时修正精确消去。[完整证明](results/R2872-the-exact-canonical-branch-correction-to-the-original-split-angular-product-and-a-positive-quadratic-brandt-reading-of-the-same-correction.md)。
