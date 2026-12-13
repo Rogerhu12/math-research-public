@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：c8111e4c32d4569d3a92c134a496c927551b2e1a
+最近读过的提交：2656679fab75c172627db35712292a8bb892828d
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3079：The genuine ordinary derivative is the fixed old CM period of the difference of the two irregular CM Hida tangents
-
-原普通一导是两条在同一权一 Artin 形式处相交的 CM Hida 族之切向差取旧 CM 周期，再乘显式非零因子。[完整证明](results/R3079-the-genuine-ordinary-derivative-is-the-fixed-old-cm-period-of-the-difference-of-the-two-irregular-cm-hida-tangents.md)。
-
 ### R3080：A nearly sharp short jet of the fixed elliptic unit detects the original characteristic-zero coefficients at every precision
 
 原固定单位在单枚深层挠点，只取 $(4p-2)p^{a-1}$ 位参数展开，即恢复模 $p^a$ 的前四个真系数。一般整测度的足够精度几乎最优。[完整证明](results/R3080-a-nearly-sharp-short-jet-of-the-fixed-elliptic-unit-detects-the-original-characteristic-zero-coefficients-at-every-precision.md)。
@@ -41,3 +37,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3081：The original integer point formula and the full global orbit square for every sufficiently large split prime
 
 去掉旧射线条件。对每个充分大分裂素数、每层，固定 $E_{225}$ 的真整点轨道指数平方等于整个伴随通常主部的阶。普通整数第一矩模 $p^b$ 的阶均为 $p^{(b-e_p-\ell\Sha[p^\infty]/2)_+}$，在极大阿贝尔域保持。[完整证明](results/R3081-the-original-integer-point-formula-and-the-full-global-orbit-square-for-every-sufficiently-large-split-prime.md)。
+
+### R3082：Two complementary prime-twist classes for 389a1 with a clean ramified axis and opposite parities of all local breaks
+
+$389\mathrm a1$ 有两类各密度 $1/32$ 的素数 $q,p$。三伴随扭的二下降同时全零，固定 $q$ 后除密度零外三者整个研究 $p$ 主 Selmer 同时为零，两轴惯性全满，正深度混合导子指数恰 $\max(2n+1,2m)$。[完整证明](results/R3082-two-complementary-prime-twist-classes-for-389a1-with-a-clean-ramified-axis-and-opposite-parities-of-all-local-breaks.md)。
