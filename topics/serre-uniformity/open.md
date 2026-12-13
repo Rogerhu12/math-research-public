@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-why-the-ordered-four-block-test-duplicates-the-half-line-test**](results/R2119-why-the-ordered-four-block-test-duplicates-the-half-line-test.md) 已证明。纠正四块检验的独立性预期。满级对称基下的单线测试落在二次剩余自对偶码，两个相邻半和恒为 0 和原半和。p 的首项匹配保 Weil 配对，故原比较自动推出两列比较
+
+四块标量检验没有增加约束，保留原半和及其严格类，转而考察后者在实际坏素数的局部限制 证明有非零严格类时全部极点及分歧是否必须同时在固定扩张分裂
+
 [**R2119-the-dyadic-half-line-test-by-a-weight-one-theta-derivative**](results/R2119-the-dyadic-half-line-test-by-a-weight-one-theta-derivative.md) 已证明。p≡7 mod 8 的二进单线形式坐标等于 γ⁻¹(h₁(ΠL)+res(a/2)·h₀(ΠL))，h₀,h₁ 只用特征二权一 theta 形式，在深盘只需其一阶项
 
 须从所有 p 直线的一阶系数中读出同一标记的各半和关系 用有指定 Weil 配对的满级展开，确定半和所在二元二次剩余码
