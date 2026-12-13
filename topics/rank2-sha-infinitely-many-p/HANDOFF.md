@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2798：Logarithmic-height solutions of both norm equations between the original Weil coordinates
-
-原 Weil 坐标同一对代表有双向范数解，各高 $O_E(\log(2n))$。单位解的缺口为强歧义理想类。[完整证明](results/R2798-logarithmic-height-solutions-of-both-norm-equations-between-the-original-weil-coordinates.md)。
-
 ### R2799：Two genuine angular shells away from the level recover the full self order at every large divisor without a regularity sieve
 
 两个离开水平的真角壳在 $q-1$ 每个大素因子处同时恢复完整自阶，包括非正则处。任意有限多行可共用正密度的测试素数集。[完整证明](results/R2799-two-genuine-angular-shells-away-from-the-level-recover-the-full-self-order-at-every-large-divisor-without-a-regularity-sieve.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2800：The entire new-characteristic Selmer group descends to one coordinate at every stage of a growing mixed ring class tower
 
 混合环类塔每个新次数素数处，通常 Selmer 与整个通常主部在旧方向无新增，含新方向的全部扭曲也只需单坐标。[完整证明](results/R2800-the-entire-new-characteristic-selmer-group-descends-to-one-coordinate-at-every-stage-of-a-growing-mixed-ring-class-tower.md)。
+
+### R2801：Independent alternating groups on almost full blocks of every small prime-power CM splitting orbit
+
+任意高度 $H\le n^{-1+o(1)}$、共轭模挠互异的素数幂次数 CM 点轨道，正规群含 $r=n^{o(1)}$ 个独立的 $A_{n/r}$。有界幂次必为交错群或对称群，无射影素数例外。[完整证明](results/R2801-independent-alternating-groups-on-almost-full-blocks-of-every-small-prime-power-cm-splitting-orbit.md)。
