@@ -423,3 +423,5 @@
 - 已证明 [双弯全墙平滑可展翼](results/R940-switching-smoothly-to-ruled-wings-on-over-76-units-of-the-two-turn-sphere.md) 渐低闭球守管宏、三积分，连通同g面积>146.5，含65.1负曲及>76.1光顺可展翼。新高标与余四盘共g待接。
 
 - [反刚载体与正刚帽的平口奇偶定律，任意斜口的双帽鞍环无解](results/R940-the-parity-of-planar-mouths-rules-out-any-two-rigid-caps-around-an-improperly-moving-exact-neck.md)。将整末形扣除反刚动后，逐帽与其口面镜像的模2绕数钉住载体两侧。球上真正变动的单反刚载体至少有三个向内口、负曲率积分至少8π，每顶内口帽独自覆盖载体在其口面的整投影。双刚盘的唯一可能是全环真平且端物逐标刚合；倾口、异形纬与非凸盖均不豁免。
+
+- R940 已证明 [单变速有理族](results/R940-exact-variable-speed-rational-motions-are-ruled-at-every-moving-regular-level.md) 时间分母1+exp(2h)t²，变速区显式为正螺面或平面，闭面运动分支内h必常。续一般移相分母。
