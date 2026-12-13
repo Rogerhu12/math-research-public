@@ -23,7 +23,7 @@ function certifyPair(A,B,upper,cut,allowUpwardMotion=false){
 }
 
 
-function polarOutletGeometry(g,interval,roundedBox=false){
+function polarOutletGeometry(g,interval,roundedBox=false,expanded=false){
  const {I,Q,pi,scale,add,sub,mul,div,root,sq,trig}=g;
  const {records,hull}=require('./r940_six_explicit_equal_perimeter_convex_profiles_for_the_second_closed_meridian_on_the_three_pole_handle.js');
  const vertexIndex=[0,0,0,2,4,8],width=Q(82,100),a=Q(9,10),R=Q(87,100),s0=Q(5295,1000),s1=Q(5345,1000);
@@ -65,6 +65,23 @@ function polarOutletGeometry(g,interval,roundedBox=false){
     for(let k=0;k<90;k++){
      const be=[mul(pi,Q(k,180))[0],mul(pi,Q(k+1,180))[1]];
      rays(theta,be,d,['wedge',ti,k],width);
+    }
+   }
+
+   if(expanded){
+    const middle=div(sub(Q(532,100),b),a);
+    const bands=[[5,10,5],[10,20,10],[20,30,20],[30,35,30],[35,45,35],[45,60,42],[60,90,50]];
+    for(const [start,end,half] of bands){
+     const n=Math.ceil(2*half/(expanded===2?.50:2));
+     for(let j=0;j<n;j++){
+      const l=mul(pi,Q(-half*n+2*half*j,180*n)),r=mul(pi,Q(-half*n+2*half*(j+1),180*n));
+      const theta=[add(middle,l)[0],add(middle,r)[1]];
+      const subdivisions=expanded===2?2:1;
+      for(let k=start*subdivisions;k<end*subdivisions;k++){
+       const lat=[mul(pi,Q(k,180*subdivisions))[0],mul(pi,Q(k+1,180*subdivisions))[1]];
+       rays(theta,lat,d,['expanded',k,j],width);
+      }
+     }
     }
    }
    const cb=trig(mul(pi,Q(179,360)),true),rb=mul(add(a,scale(R,d?1:-1)),[0,cb[1]]);
@@ -213,12 +230,12 @@ function checker(angles=256,oldDegrees=1,panelSpecification=null) {
  }
 
 
- const fourth=polarOutletGeometry(g,active);
- function fourthLocal(lo,hi,den,initial=false){
-  return fourth(lo,hi,den,initial).map(list=>list.map((row,i)=>integerBox(row,i)));
+ const fourth=polarOutletGeometry(g,active),wideFourth=polarOutletGeometry(g,active,false,true);
+ function fourthLocal(lo,hi,den,initial=false,expanded=false){
+  return (expanded?wideFourth:fourth)(lo,hi,den,initial).map(list=>list.map((row,i)=>integerBox(row,i)));
  }
- function fourthPolar(lo,hi,den,steps=700,initial=false){
-  const pose=relative(timeRange(lo,hi,den),steps),axis=cross(pose.N,pose.e),local=fourth(lo,hi,den,initial);
+ function fourthPolar(lo,hi,den,steps=700,initial=false,expanded=false){
+  const pose=relative(timeRange(lo,hi,den),steps),axis=cross(pose.N,pose.e),local=(expanded?wideFourth:fourth)(lo,hi,den,initial);
   const cap=[initial?0:Infinity,initial?0:Infinity],waist=[...cap],boxes=[[],[]];
   for(const side of initial?[0]:[0,1]){
    for(const xyz of local[side]){
@@ -234,6 +251,33 @@ function checker(angles=256,oldDegrees=1,panelSpecification=null) {
   const worst=initial?Math.max(cap[0],waist[0]):Math.min(...cap,...waist);
   return {stats,waist,cap,pending:stats.some(v=>v.pending)||(initial?worst>=6.9177:worst<=1.74001)};
  }
+
+ const sampledSupport=Array.from({length:128},(_,index)=>{
+  const theta=mul(pi,Q(index,64)),n=[trig(theta,false),trig(theta,true)];
+  const h=nc.map((p,j)=>Math.max(...p.map(v=>mul(factors[j],add(scale(n[0],v[0]),scale(n[1],v[1])))[1])));
+  return {n,h};
+ });
+ const taggedWide=polarOutletGeometry(g,active,(q,tag)=>({q,tag}),2);
+ function fourthSelf(lo,hi,den){
+  const [a,b,t]=active(lo,hi,den),out=taggedWide(lo,hi,den,false)[1];
+  const supports=sampledSupport.map(v=>({n:v.n,h:add(I(v.h[a]),mul(t,sub(I(v.h[b]),I(v.h[a]))))}));
+  let bound=Infinity,checks=0;
+  for(const {q,tag} of out){
+   if(tag[0]!=='expanded')continue;
+   const z=sub(q[2],Q(3,5));
+   if(z[0]>1.74002){bound=Math.min(bound,z[0]);continue;}
+   const mid=[(q[0][0]+q[0][1])/2,(q[1][0]+q[1][1])/2];let best=null,score=-Infinity;
+   for(const v of supports){
+    const value=mid[0]*v.n[0][0]+mid[1]*v.n[1][0]-v.h[1];
+    if(value>score){score=value;best=v;}
+   }
+   const plane=sub(sub(add(mul(q[0],best.n[0]),mul(q[1],best.n[1])),best.h),Q(3,100));
+   const dist=root(add(sq(z),sq(I(Math.max(0,plane[0])))))[0];checks++;
+   bound=Math.min(bound,dist);
+  }
+  return {bound,checks,pending:bound<=1.74001};
+ }
+
  function materialArcLimits(){
   const anglesAt=[startAngle,endAngle];
   return nc.map((points,i)=>anglesAt.map((angle,b)=>{
@@ -311,7 +355,7 @@ function checker(angles=256,oldDegrees=1,panelSpecification=null) {
   return out;
  }
 
- return {run,firstAxisProjection,diskSeparation,referenceFlux,materialArcLimits,panelCenterBoxes,rigidArcLimits,fourthLocal,fourthPolar};
+ return {run,firstAxisProjection,diskSeparation,referenceFlux,materialArcLimits,panelCenterBoxes,rigidArcLimits,fourthLocal,fourthPolar,fourthSelf};
 }
 
 function coverGroup(group,maxDepth=12,steps=900,check=checker()){

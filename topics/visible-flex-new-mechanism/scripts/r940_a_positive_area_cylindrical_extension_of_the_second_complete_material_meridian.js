@@ -22,7 +22,7 @@ function screwChecker(F=768,steps=10,angles=180,specification=[70,220,600],outle
   const A=unit(t.anchor.T.map((x,j)=>sub(x,mul(rad,t.anchor.Np[j])))),U=cross(A,N);
   const E=A.map((v,j)=>add(mul(cs,v),mul(sn,U[j]))),e=A.map((v,j)=>sub(mul(cs,U[j]),mul(sn,v)));
   const C=t.anchor.v[0].map((v,j)=>sub(v,mul(a,N[j])));
-  const boxes=[[],[]],newBoxes=outlet?panels.fourthLocal(lo,hi,den,initial):panels.panelCenterBoxes(lo,hi,den,initial);
+  const boxes=[[],[]],newBoxes=outlet?panels.fourthLocal(lo,hi,den,initial,outlet===2):panels.panelCenterBoxes(lo,hi,den,initial);
   function project(v){const q=v.map((x,j)=>sub(x,C[j]));return [dot(e,q),dot(N,q),dot(E,q)];}
   function put(v,side,tag){boxes[side].push(integerBox(project(v),tag));}
   for(const side of initial?[0]:[0,1]){
@@ -78,16 +78,29 @@ if(require.main===module){
   const p=polar(180,1,[70,220,600]);
   console.log(JSON.stringify({arc:p.materialArcLimits(),circular:p.rigidArcLimits()}));
  }
- else if(['fixed','screw','outlet-fixed','outlet-screw'].includes(mode)){
-  const j=Number(process.argv[3]),outlet=mode.startsWith('outlet-'),kind=outlet?mode.slice(7):mode;
-  let test;
-  if(kind==='fixed'){
-   const p=polar(outlet?90:180,1,[70,220,600]);
-   test=outlet?{run:(lo,hi,den,steps,init)=>p.fourthPolar(lo,hi,den,steps,init)}:p;
-  }else if(outlet){
-   test=screwChecker(j<21?1536:3072,j<12?10:j<21?12:16,90,[70,220,600],true);
-  }else test=screwChecker(j<17?768:1536,j<17?10:12);
-  console.log(JSON.stringify(cover(j,kind,test)));
- }else throw Error('choose arc, fixed, screw, outlet-fixed or outlet-screw');
+ else if(['fixed','screw','outlet-fixed','outlet-screw','wide-fixed','wide-screw','wide-self'].includes(mode)){
+  const j=Number(process.argv[3]),wide=mode.startsWith('wide-'),outlet=wide?2:mode.startsWith('outlet-')?1:0;
+  const kind=wide?mode.slice(5):outlet?mode.slice(7):mode;
+  if(!Number.isInteger(j)||j<0||j>=24)throw Error('invalid clock group');
+  if(kind==='self'){
+   const p=polar(90,1,[70,220,600]);let visits=0,leaves=0,bound=Infinity;
+   function visit(lo,hi,den,depth){
+    visits++;const z=p.fourthSelf(lo,hi,den);
+    if(!z.pending){leaves++;bound=Math.min(bound,z.bound);return;}
+    if(depth>=15)throw Error('unresolved polar versus cylinder supports');
+    visit(2*lo,lo+hi,den*2,depth+1);visit(lo+hi,2*hi,den*2,depth+1);
+   }
+   visit(j,j+1,1,0);console.log(JSON.stringify({group:j,visits,leaves,bound}));
+  }else{
+   let test;
+   if(kind==='fixed'){
+    const p=polar(outlet?90:180,1,[70,220,600]);
+    test=outlet?{run:(lo,hi,den,steps,init)=>p.fourthPolar(lo,hi,den,steps,init,wide)}:p;
+   }else if(wide)test=screwChecker(3072,16,90,[70,220,600],2);
+   else if(outlet)test=screwChecker(j<21?1536:3072,j<12?10:j<21?12:16,90,[70,220,600],1);
+   else test=screwChecker(j<17?768:1536,j<17?10:12);
+   console.log(JSON.stringify(cover(j,kind,test)));
+  }
+ }else throw Error('choose arc or a fixed, screw or self check for the appropriate panel');
 }
 module.exports={screwChecker,cover};
