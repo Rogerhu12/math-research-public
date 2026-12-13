@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-simultaneous-support-of-a-small-value-on-actual-coefficient-pairs**](results/R2119-simultaneous-support-of-a-small-value-on-actual-coefficient-pairs.md) 已证明。有实际偶号 λ=χ₁χ₂、Wλ≥X^ν 且 Dλ 多项式时，每个多项式系数对的两行列式正核必须包含小归一化值的角色。两域各有两系数即无此退化，一域有两系数则另一域被钉住
+
+单一系数原型仍允许辅助号乘积趋零，须结合导子端点 将两端点与惯性相容性合用，并检查二进分块校准的独立性
+
 [**R2119-a-rare-class-sieve-with-three-pairs-of-complementary-conductors**](results/R2119-a-rare-class-sieve-with-three-pairs-of-complementary-conductors.md) 已证明。退化号 ψ 的理想范数在秩三域的每个 ψ 正类上，指数超过 max(a/2,b/4) 即有满指数素数，a 为 ψ 导子指数、b 为其余三对最大和。双行列式临界时 a 仅余 0、1
 
 a=1 时余因子恰在 Burgess 界下，a=0 时必有两个几乎全导子的扭 利用各系数两两配对时目标正核的交集，消除有多个小系数的退化支
