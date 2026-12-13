@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：0e0af525481b5d00884eb09e6a3e141f898bae49。
+最近已读公开根与本题 README 的提交：2d9eb26ec8d96c07c76186f4582545f85f6d1f6e。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -16,7 +16,7 @@
 
 [十七姿换网联动](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 旧解焦1.00406，十二层后.99847、同靶22.68935 ppm，活跃首尾 v=.26125。续细环。
 
-[全时真面积输运](results/R940-the-actual-142-piece-sphere-has-exact-area-registration-and-integrated-half-trace-under-0562-ppm.md) A中<23.061359、全时<23.064，142真像保轴等比面积，均面积后全时同形式且积分半迹余<.562 ppm。续缩放管与全谱。 [全弦任意小损失](results/R940-exact-C1-motions-with-arbitrarily-little-chord-contraction-on-all-scales.md) 同一定中球得精确C¹连弯，离短胚导数<.074，任意τ全尺度弦≥(1−τ)短胚且≤1.000109原弦；光滑逐级有管，缺统一管与C²。 [两号压逐点维数一](results/R940-the-two-sided-pressure-has-pointwise-dimension-exactly-one.md) 局部两号比有界即μ几乎处处 logμ(Bᵣ)/log r→1；每档精度密度一尺度仅两线。余证可求长与实际传递。 [前项](notes/2026-12-13-1920-open-patches-and-a-new-seventeen-position-fit.md)。
+[全时真面积输运](results/R940-the-actual-142-piece-sphere-has-exact-area-registration-and-integrated-half-trace-under-0562-ppm.md) A中<23.061359、全时<23.064，142真像保轴等比面积，均面积后全时同形式且积分半迹余<.562 ppm。续缩放管与全谱。 [全弦任意小损失](results/R940-exact-C1-motions-with-arbitrarily-little-chord-contraction-on-all-scales.md) 同一定中球得精确C¹连弯，离短胚导数<.074，任意τ全尺度弦≥(1−τ)短胚且≤1.000109原弦；光滑逐级有管，缺统一管与C²。 [外载只能落在极负K](results/R940-a-bounded-normal-load-can-only-act-at-maximal-negative-Gauss-curvature.md) 两号可比且无切应力，有界面积法载 h 满足 h(1+r²K)=0；得压与亏的局部乘积界。 [前项](notes/2026-12-13-1920-open-patches-and-a-new-seventeen-position-fit.md)。
 
 [正腰交替精确变像](results/R940-exact-change-of-image-for-an-alternating-geodesic-in-positive-curvature.md) D<2.001、管>.250、材>2.412|e|，去标≥cₑΔt。小幅，续实幅。限流恢复后四条已补。 [跨腰有号高度](results/R940-signed-height-across-the-alternating-waist-under-all-rigid-alignments.md) 正反配准共用一标量，保异侧高度与三维差；小交替真球得等式。续直接升腰。
 

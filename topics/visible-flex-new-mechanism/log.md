@@ -396,3 +396,5 @@
 - 2026-12-13. [平腰整πR/2法领与短U四自由盘的真实面积费](results/R940-a-full-quarter-turn-normal-collar-and-the-complex-boundary-area-price-on-the-short-U.md)。两个姿态的水平复混合边积分与完整法领的半Pr可相加，半球取等；共同靶1ppm仍加>.495Pr。对短入弯真U，四盘总初面积严格须>86.5（精确）或>86.2（1ppm），仅加密原横带仍留下定长横截。
 
 - 2026-12-13 23:48:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 [两号压逐点维数一](results/R940-the-two-sided-pressure-has-pointwise-dimension-exactly-one.md) 局部两号比有界即μ几乎处处 logμ(Bᵣ)/log r→1；每档精度密度一尺度仅两线。余证可求长与实际传递。
+
+- 2026-12-13 23:52:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 [外载只能落在极负K](results/R940-a-bounded-normal-load-can-only-act-at-maximal-negative-Gauss-curvature.md) 两号可比且无切应力，有界面积法载 h 满足 h(1+r²K)=0；得压与亏的局部乘积界。
