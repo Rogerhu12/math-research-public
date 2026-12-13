@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [单一同度量盘占任意接近全面积](results/R940-one-exact-material-disk-of-arbitrarily-near-full-area-on-a-thick-sphere-moving-over-forty-percent.md)。径小于 9.906、管大于 1，材动大于 .408D，像变正。整球保面积形式及平行体积，余盘伸长超额积分却必大于 400。
 - [任意重标都迫平圆跨越正肩](results/R940-two-side-marks-force-a-flat-circle-across-the-positive-shoulder-of-the-flared-shell.md)。增宽壳只留两侧标仍排 100 ppm，标容 .01，壳容 3 微单位。
 - [增宽中段的平行扭壳](results/R940-a-flared-twisted-shell-passes-every-cross-end-chord-test-on-the-twelve-moving-marks.md) 仍有十二刚标、全时管大于 1 与 .303D。两端 36 对标任意两姿全路长大于另一姿弦长加 .05。
 - [四上标已迫行波中腰负曲率不匹配](results/R940-four-upper-marks-force-a-local-curvature-mismatch-and-prevent-transport-by-the-full-travelling-wave.md)。初中各容 Hausdorff 3 微单位，任意余标仍排 100 ppm，整程沿侧壁等距轴移也过长。
