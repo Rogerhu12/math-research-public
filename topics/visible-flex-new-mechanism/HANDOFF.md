@@ -32,15 +32,15 @@
 
 ## C exact jet extension
 
-当前做单共振分支的负带传递与全频匹配。
+当前做整正盘与负带的全频匹配和有限幅。
+
+[整正盘和直锥真接](results/R940-a-nonlinear-solution-from-the-flat-cone-through-the-parabolic-ramp-and-the-entire-ellipsoidal-pole.md)。沿核传角，非线性解贯穿直锥、全抛物坡直到椭球极。任偶模加权和≤.0014，收缩<.48，口部混项与角项比增一阶。
 
 [整椭球端全频真非线性解](results/R940-an-exact-nonlinear-boundary-map-on-the-entire-ellipsoidal-cap-with-all-even-frequencies.md)。共振转面正端输入加权≤.030，收缩<.51，极点二模真非圆，率<3.06。近参考接合只余一列非零偶模，均值由闭架自动相同。
 
 [厚转面整球的全阶形式分支](results/R940-one-formal-branch-to-all-orders-breaks-ambient-rotation-on-the-thick-sphere-with-the-isolated-second-mode.md)。锥长各阶解唯一阻碍，二模破环境旋转，角向度量到任意阶不变，含真两极。未证定幅收敛。
 
 [厚转面的唯一偶模共振](results/R940-a-thick-sphere-with-one-transverse-waist-resonance-and-a-uniform-gap-for-every-higher-even-mode.md)。x=∫dz/R²，f=1/R，D=切向模/R，f″=Bf、D″=m²BD。D₀<2.80、管≥.35，三镜 m=2 横截，全部更高偶频相隔>5e−6。
-
-[五模整腰与真宽双曲领](results/R940-a-fixed-width-hyperbolic-waist-and-two-complete-caps-on-one-thick-folding-sphere.md)。原五模闭成真球，D₀<2.97、reach≥.301、同末材>.90403且像变。K=−.04 的 Fermi |r|≤.20 全带真共 g，脚本整球及带内精化。
 
 ## D cap　Bour 环面的共同度量
 
