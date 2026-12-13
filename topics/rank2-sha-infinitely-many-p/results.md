@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2988（Opposite conductor poles for two CM curves, four simultaneously empty character components and the exact relative index of two Heegner point lattices）**。两曲线分歧导子处的通常分量长度之差恰读两个 Heegner 格的相对指数。大素因子导子族上可同时取四个指定通常分量为空。[完整证明](results/R2988-opposite-conductor-poles-for-two-cm-curves-four-simultaneously-empty-character-components-and-the-exact-relative-index-of-two-heegner-point-lattices.md)。
+
 - **R2987（One Eisenstein CM denominator identifies the genuine wild table with the actual Heegner point quotient up to its original augmentation）**。在正则分裂辅助导子，第一下降层的完整 Artin 表除以 Eisenstein 表精确恢复原点商至增广常数。第三层的归一化真导数只在平凡角色上另有显式修正。[完整证明](results/R2987-one-eisenstein-cm-denominator-identifies-the-genuine-wild-table-with-the-actual-heegner-point-quotient-up-to-its-original-augmentation.md)。
 
 - **R2986（The whole ordinary sextic character packet has at most eight simple surviving components and full opposite Frobenius on both axes）**。对相对密度一的普通素数，最大指数六驯商域的通常 $p$ 类群指数至多 $p$、秩至多八，二十个指定非平凡分量消失。在固定正密度射线可传零或循环生成到双野塔。[完整证明](results/R2986-the-whole-ordinary-sextic-character-packet-has-at-most-eight-simple-surviving-components-and-full-opposite-frobenius-on-both-axes.md)。
