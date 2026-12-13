@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3257（A weight-four eigenvalue for the exact Frobenius trace and recovery of the entire ordinary angular obstruction from arbitrarily sparse Cartier extractions）**。真实周期微分在二次 Frobenius 迹下为精确特征向量，故所有 $n$ 上 $a_{p^2n}\equiv c a_n\bmod p^{1+v_p(n)}$。归一 Cartier 抽取一致收敛到非零特征微分。任意稀疏的整次抽取或极限本身，经反向真迹在深度 $h$ 读出 $\min(h,t_p)$，不需要局部周期。[完整证明](results/R3257-a-weight-four-eigenvalue-for-the-exact-frobenius-trace-and-recovery-of-the-entire-ordinary-angular-obstruction-from-arbitrarily-sparse-cartier-extractions.md)。
+
 - **R3256（Six actual returns at one split prime whose complete descending trace is a fixed unit times the original moment and whose Frobenius tests the strict line）**。一枚分裂处可安排恰六个真返回。其完整下降迹以固定单位乘原矩，且 Frobenius 可同时按指定精度检测原严格线。[完整证明](results/R3256-six-actual-returns-at-one-split-prime-whose-complete-descending-trace-is-a-fixed-unit-times-the-original-moment-and-whose-frobenius-tests-the-strict-line.md)。
 
 - **R3255（Global Heegner logarithm generators of the original ordinary division lattices using two tame orbits per conductor）**。每导子只用两个驯轨道，在真实整体 Heegner 点对数中生成原普通除点格。[完整证明](results/R3255-global-heegner-logarithm-generators-of-the-original-ordinary-division-lattices-using-two-tame-orbits-per-conductor.md)。
