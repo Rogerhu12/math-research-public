@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3242（Simultaneous higher-level visibility of the entire original truncated Sha inside classical modular Jacobians and one compatible tower）**。固定最优同源代表嵌入一个经典模 Jacobian 可使原通常截群全部可见。可在同一塔同时处理指定分裂素数组的全部深度，组外每个大素数上的核有限。[完整证明](results/R3242-simultaneous-higher-level-visibility-of-the-entire-original-truncated-sha-inside-classical-modular-jacobians-and-one-compatible-tower.md)。
+
 - **R3241（Cancellation of one Picard–Fuchs solution in the original heat primitive and the exact two local radii）**。原热函数换到 $y^2=x^3+tx+1$ 的周期坐标后除掉第一周期平方根即为代数函数。原热原函数的 Euler 右端只剩第二周期的 $-3/2$ 次幂，普通和惯性的精确半径分别是 $p^{-1/(p-1)}$ 和 $p^{-1/(p(p+1))}$。原惯性首位由共振系数的第二位及其下项精确恢复。[完整证明](results/R3241-cancellation-of-one-picard-fuchs-solution-in-the-original-heat-primitive-and-the-exact-two-local-radii.md)。
 
 - **R3240（Prescribed original flag transforms on genuine returns with exactly two Kolyvagin conductor primes and no uncontrolled Euler factor）**。原四元数曲线的真实返回可用恰两枚 Kolyvagin 导子素数实现指定标架的变换，不须保留未控的 Euler 因子。[完整证明](results/R3240-prescribed-original-flag-transforms-on-genuine-returns-with-exactly-two-kolyvagin-conductor-primes-and-no-uncontrolled-euler-factor.md)。
