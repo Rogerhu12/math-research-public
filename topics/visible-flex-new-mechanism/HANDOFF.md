@@ -36,15 +36,15 @@
 
 ## C exact jet extension
 
-当前做变宽深扭盒的侧壁扩宽及中间应变校正。
+当前做固定宽深扭盒的正负行波和中途负曲储备。
+
+[扭盒真负曲三径排一百 ppm，任意重标](results/R940-a-four-point-test-on-the-twisted-face-rules-out-one-hundred-ppm-even-without-fixing-the-marks.md)。初扭面 $r=-.19$ 与中平盒各容 Hausdorff .0002、管 .97，三条长1.18邻距 $>2.04675$ 与凸比较冲突。两积分支 I、II 至 III 另各有短路。
 
 [真横周期 Bour 壁在定轴速或穿零转率时的限制](results/R940-a-transversely-periodic-screw-wall-cannot-change-its-turn-at-fixed-axial-speed-or-through-zero-turn.md)。允许任材料剪位。一条截圈在生成元长度极值站固定高度导数就锁轴速，非零转率全刚，穿零必整段为零。
 
 [两扭帽间正宽整带及并联负带](results/R940-the-two-twisting-caps-are-joined-by-a-whole-strip-of-fixed-metric-with-independently-turning-stations-and-parallel-saddle-bands.md)。两帽含十二标与全长竖带同一真 $g$，独调任意多整平座。整球 $D_0<9.80310$，管 $≥1$，材 $>.3054D_0$，像 $>.004$，余一盘待补。
 
 [四负弯使纵轴平座真转且轴距不变](results/R940-four-saddle-pulses-turn-a-flat-seat-around-a-longitudinal-axis-without-changing-its-axial-position.md)。每格轴长 $ε$，实际转角 $ωε$，$|ω|≤.20$，$K=-64d^6/H$，全宽 $2c_0ε$，曲率 $<.80$，管 $≥1$。六个归一末端方程无余。
-
-[只保最初正则水平圈仍分居平行平面就全刚](results/R940-preserving-only-the-regular-horizontal-circles-as-parallel-planar-levels-forces-a-rigid-motion.md)。各圈高度可各变，角标自由，临界层不预设。平面转数锁每圈高度导数，平开块以 Hessian 行列式及粗边截断消去。
 
 ## D cap　Bour 环面的共同度量
 

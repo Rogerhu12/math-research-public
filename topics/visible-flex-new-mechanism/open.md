@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[扭盒真负曲三径排一百 ppm，任意重标](results/R940-a-four-point-test-on-the-twisted-face-rules-out-one-hundred-ppm-even-without-fixing-the-marks.md)。初扭面 $r=-.19$ 与中平盒各容 Hausdorff .0002、管 .97，三条长1.18邻距 $>2.04675$ 与凸比较冲突。两积分支 I、II 至 III 另各有短路。 需改造中途几何，拟固定宽深的正负率行波，保中途真实负区。
+
 [真横周期 Bour 壁在定轴速或穿零转率时的限制](results/R940-a-transversely-periodic-screw-wall-cannot-change-its-turn-at-fixed-axial-speed-or-through-zero-turn.md)。允许任材料剪位。一条截圈在生成元长度极值站固定高度导数就锁轴速，非零转率全刚，穿零必整段为零。 扭壳改为非齐次多站侧壁或中间应变层。
 
 [两扭帽间正宽整带及并联负带](results/R940-the-two-twisting-caps-are-joined-by-a-whole-strip-of-fixed-metric-with-independently-turning-stations-and-parallel-saddle-bands.md)。两帽含十二标与全长竖带同一真 $g$，独调任意多整平座。整球 $D_0<9.80310$，管 $≥1$，材 $>.3054D_0$，像 $>.004$，余一盘待补。 另可任多并联带在特定负弯内部独动，两帽同，增加任窄横隙。续余盘。
