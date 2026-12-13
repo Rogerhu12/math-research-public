@@ -38,10 +38,6 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 
 ## 新增数学结论
 
-### R3276：The exact two-row Cassels–Tate determinant for the original split derivative and the cancellation of every strict rational test
-
-原分裂导数的 Cassels–Tate 两行行列式可逐项写出，所有严格有理检验在其中相消。[完整证明](results/R3276-the-exact-two-row-cassels-tate-determinant-for-the-original-split-derivative-and-the-cancellation-of-every-strict-rational-test.md)。
-
 ### R3277：A single fixed path in an exact cyclic quotient by pairs of old Hecke differences at all the prescribed study primes
 
 在多素数共用的经典层，先除固定旧坏处降层子空间，取双新符号格。用所有旧 Hecke 差的 $b$ 重乘积和 $D^b$ 取商，得到恰为 $D^b$ 阶的循环群，固定路径阶为 $\prod p^{(ba_p-s_p)_+}$。$b=2$ 时一个非零路径即迫使原通常主部在所选某素数处有限。[完整证明](results/R3277-a-single-fixed-path-in-an-exact-cyclic-quotient-by-pairs-of-old-hecke-differences-at-all-the-prescribed-study-primes.md)。
@@ -53,3 +49,7 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 ### R3279：The global residual Selmer lines of the two genuine Heegner socles and an inert-prime test against the original rational points
 
 两真 Heegner 行的最高非零野差分给出原全局剩余 Selmer 线。惰素数处可与原有理点进行比较。[完整证明](results/R3279-the-global-residual-selmer-lines-of-the-two-genuine-heegner-socles-and-an-inert-prime-test-against-the-original-rational-points.md)。
+
+### R3280：A finite set of mutually compatible split primes forces integral divisibility of all higher mixed derivatives of the original points
+
+有限多个兼容分裂辅助素数足以强迫原真点的所有更高混合导数整除。[完整证明](results/R3280-a-finite-set-of-mutually-compatible-split-primes-forces-integral-divisibility-of-all-higher-mixed-derivatives-of-the-original-points.md)。
