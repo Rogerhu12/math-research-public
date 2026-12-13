@@ -311,3 +311,16 @@ Of six independent starting positions of the cubic fields with sampled focus abo
 The broad table uses three center iterations. Its price is in the frame normalized by the middle field, before dividing by the common center's least relative eigenvalue. The restricted table uses 36 and includes its denominator. The independent pair obstruction moves from radial .11230966 at angular index 1689 to .102893 at index 489. The final broad center peak is at .17172 and 2470. The peak focus is at .0123 and 246 both times. This run changes the actual field only on columns selected by support and pressure. It improves the wide check and does not reach one ppm even at the tested pairs. This field differs from both the 280 and 315 branches.
 
 The separate 17-position interval witness search in run 49082592569 stopped at the first scan because the interval polynomial projector hid the two-argument spectral projector. The corrected checks give the interval routine a separate name and write the scan before evaluating the selected witnesses.
+
+## Eleven interior times for the first four recovered cubics
+
+**Numerical evidence.** [Repaired inner pairs on the sixth reference](https://github.com/Rogerhu12/math-research-public/blob/e774e0fdba918ff22253760708bbbe31de573c7f/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/e774e0fdba918ff22253760708bbbe31de573c7f/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49084642788, archive 16673000640 SHA-256 43cbb6087cd50ae91382c8e86f63d68803ebee1cdd76d924a5a130ef46a0faad, paired-0.npz SHA-256 f6e41f5f3b499fe403a4cf345f0c48f769e5d91f91297f1b25c79475497af0bf. In the first interval [0,2] in units of 1/36 fix the four piece boundaries and optimize the two interior controls on each short cubic jointly. The early score and the final report use 24 and 36 subdivisions respectively. The values below are sampled with the same world radius in all four pieces.
+
+| Piece | Input peak ppm | Input focus | Output peak ppm | Output focus | Local time of output focus | Radial, angular coordinates |
+|---|---:|---:|---:|---:|---:|---|
+| 0 | 71.05584 | 1.07453781 | 72.20478 | 0.99587258 | 34/36 | 0.0623, 0.2061670179 |
+| 1 | 122.74382 | 1.39458485 | 107.55164 | 1.02160379 | 5/36 | 0.025, 0.0098174770 |
+| 2 | 159.06303 | 1.24764468 | 104.93922 | 1.00299673 | 25/36 | 0.0222, 0.0556323699 |
+| 3 | 94.24645 | 1.09697454 | 98.09039 | 0.99870017 | 4/36 | 0.0183, 0.0196349541 |
+
+The peak metric sample is now below 108 ppm for each of the four pieces. Two pieces still fail the local focal condition. Piece 1 now fails close to the angular mirror at a small positive meridian coordinate. Piece 2 retains a smaller violation away from the mirror. No rolling or continuous-time upper estimate follows from these tables.
