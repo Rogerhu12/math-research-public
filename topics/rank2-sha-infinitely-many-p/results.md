@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2853（Every regular first conductor tests the whole primary with one additional involution prime and the exact joint law of the two coefficients）**。第一导子可任取正则分裂素数。用原首项和一枚对合列混合项生成的理想，其最小赋值恰为通常群截断半长。依首项精度缩放旧变量而不缩放两个输入，得任意多行的独立截断密度律。[完整证明](results/R2853-every-regular-first-conductor-tests-the-whole-primary-with-one-additional-involution-prime-and-the-exact-joint-law-of-the-two-coefficients.md)。
+
 - **R2852（One global norm from an entire original angular compositum for a study-unit multiple of the cubic Brandt reading）**。固定 CM 函数之比在保留全原角域时，还可成为任意给定分裂角合成域的真全局范数，固定处仍读出单位倍原表。[完整证明](results/R2852-one-global-norm-from-an-entire-original-angular-compositum-for-a-study-unit-multiple-of-the-cubic-brandt-reading.md)。
 
 - **R2851（Forward angles on genuine native rows separated by the reverse power residue of the same prime direction）**。按外素逆向幂剩余分三类后，真整倍数的正向角表仍满有理秩，尾段正负调和质量均发散。[完整证明](results/R2851-forward-angles-on-genuine-native-rows-separated-by-the-reverse-power-residue-of-the-same-prime-direction.md)。
