@@ -222,3 +222,5 @@
 - 2026-12-13 14:54:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任阶双列分离](results/R940-two-independent-columns-at-every-regular-order-of-vanishing.md) 同阶两实方向由δ、2δ增量同时读出，缺侧首幂p−1或p+n+j，消项时两项仍同号。定阶双列统一一重指数。续多阶动相。
 
 - 2026-12-13 14:54:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [实析环的直段判据](results/R940-a-straight-segment-in-the-geodesic-development-of-an-analytic-oval.md) 平椭圆型正曲率实析腰的常负K环，任处有直段必初足f′=0且2f″=f(f²+μ²)。双特征初标积解析演化无需一致解析半径，可同时排极小曲率纵边。续中央柱及余盘。
+
+- 2026-12-13 14:56 UTC, global route. On a single prepared large thick closed sphere all true boundary clock modes through N and the modulus have physical right inverses with a fixed-disk exponential price and a full-collar polynomial price. The two unchanged collars for the polynomial construction have width of order N⁻². [Disk](results/R940-one-large-thick-sphere-controls-both-harmonic-rims-through-degree-N-at-single-exponential-physical-cost.md), [collars](results/R940-measuring-two-complete-free-collars-prices-both-harmonic-rims-at-polynomial-cost-on-a-large-closed-sphere.md).
