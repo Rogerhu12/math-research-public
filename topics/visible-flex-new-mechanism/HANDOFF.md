@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：4054a2c5fc973d004c45bedb3e53fab98d5001a8。
+最近已读公开根与本题 README 的提交：987390e87970f9d463e6b5b60bed2d3913a05fad。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -22,7 +22,7 @@
 
 [真闭Airy球全偶模应力](results/R940-every-even-harmonic-of-the-rotational-bending-stress-on-one-closed-Airy-sphere.md) 固定非零小e，在正区任子带用无时gᵥᵥ可独立赋角移应力的任意零均π周期三角多项式，源与模无串扰。续全时破对称递推和价。
 
-[全时整圈稠密控制](results/R940-dense-simultaneous-control-of-an-entire-exit-circle-for-all-times-on-a-large-moving-belt.md) 新闭球D₀<2.95、管>.300、材>.90403、像正。负带只改同一无时标量gᵥᵥ，入口全固定，出口响应在全角×全时C∞稠密，任时变刚动δ可真接至o(δ)。续定幅和两盘。 [首隙四短三次](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 8个三分点焦≤.99530，4条曲线内部都越焦，最高1.39459。续11时共修。
+[全相位正去标检验](results/R940-an-invisible-stress-moment-with-a-uniform-first-order-unmarked-displacement-test.md) 两正区挑二模静靶，旋移应力全零而非李导数；若有相位协变一变分，则任两时无标≥c|δ|Δt、材>.52|e|Δt。续解变分和递推。 [首隙四短三次](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 8个三分点焦≤.99530，4条曲线内部都越焦，最高1.39459。续11时共修。
 
 ## B global　固定材料度量与闭补
 

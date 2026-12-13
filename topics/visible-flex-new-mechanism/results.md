@@ -437,3 +437,5 @@
 - R940 已证明 [全时整圈稠密控制](results/R940-dense-simultaneous-control-of-an-entire-exit-circle-for-all-times-on-a-large-moving-belt.md) 新闭球D₀<2.95、管>.300、材>.90403、像正。负带只改同一无时标量gᵥᵥ，入口全固定，出口响应在全角×全时C∞稠密，任时变刚动δ可真接至o(δ)。续定幅和两盘。
 
 - R940 已证明 [真闭Airy球全偶模应力](results/R940-every-even-harmonic-of-the-rotational-bending-stress-on-one-closed-Airy-sphere.md) 固定非零小e，在正区任子带用无时gᵥᵥ可独立赋角移应力的任意零均π周期三角多项式，源与模无串扰。续全时破对称递推和价。
+
+- R940 已证明 [全相位正去标检验](results/R940-an-invisible-stress-moment-with-a-uniform-first-order-unmarked-displacement-test.md) 两正区挑二模静靶，旋移应力全零而非李导数；若有相位协变一变分，则任两时无标≥c|δ|Δt、材>.52|e|Δt。续解变分和递推。
