@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[两整平板间任意内轴的精确正负铰](results/R940-an-exact-fixed-axis-hinge-at-any-interior-station-between-two-flat-plates-with-a-strict-saddle-transition.md)。轴 $c e_1+\mathbb R e_2$ 任取 $0<c<1$，真负带后刚板仅绕该轴转，任意预给线长。每站 $x$ 于 $β=εx$ 瞬间全直。角窗、双幅正下界不随 $ε$ 消失，含边管 $≥.1D$。 保原刚架铰链运动，仍要处理铰线端头及闭补。
+
 [移站刚接头可定四个任意解析函数](results/R940-four-free-functions-for-a-rigid-ruled-receiver-of-a-sliding-straight-station.md)。角变 $g$，初整平直板和末刚直纹面。可独给接收线弧速 $r$、$R_s=p$、混项 $b_1$ 和直站总转角 $χ$。七径向自由量解五代数与两微分式，实收敛并有整管。 适于沿真实刚线小段调瞬轴，未付大幅与两侧封闭。
 
 [滑站串接成真跨零的闭赤道](results/R940-a-closed-equatorial-chain-of-counter-sliding-helicoids-with-arbitrarily-large-active-area-fraction.md)。每件静消同一份轴漂，半程精确垂移加半转。整环周期 $23.8$、宽 $.5$，同 $g$ 负区面积比任近一且每件都过零。闭球全时管 $\ge1$、初径 $<9.78$，材幅 $>.302D$、像幅正。 几何两盘仍欠共同度量。

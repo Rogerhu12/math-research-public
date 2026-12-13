@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [两整平板间任意内轴的精确正负铰](results/R940-an-exact-fixed-axis-hinge-at-any-interior-station-between-two-flat-plates-with-a-strict-saddle-transition.md)。轴 $c e_1+\mathbb R e_2$ 任取 $0<c<1$，真负带后刚板仅绕该轴转，任意预给线长。每站 $x$ 于 $β=εx$ 瞬间全直。角窗、双幅正下界不随 $ε$ 消失，含边管 $≥.1D$。
 - [移站刚接头可定四个任意解析函数](results/R940-four-free-functions-for-a-rigid-ruled-receiver-of-a-sliding-straight-station.md)。角变 $g$，初整平直板和末刚直纹面。可独给接收线弧速 $r$、$R_s=p$、混项 $b_1$ 和直站总转角 $χ$。七径向自由量解五代数与两微分式，实收敛并有整管。
 - [滑站串接成真跨零的闭赤道](results/R940-a-closed-equatorial-chain-of-counter-sliding-helicoids-with-arbitrarily-large-active-area-fraction.md)。每件静消同一份轴漂，半程精确垂移加半转。整环周期 $23.8$、宽 $.5$，同 $g$ 负区面积比任近一且每件都过零。闭球全时管 $\ge1$、初径 $<9.78$，材幅 $>.302D$、像幅正。
 - [移站负带真跨零翻弯的三成二厚板](results/R940-sliding-saddle-joints-pass-through-zero-turn-and-bend-a-thick-plate-by-more-than-thirty-two-percent.md)。调双坡 $\sup|B′|<1.59$，多件刚接，整宽 $2.4$ 的端转角 $\pi/100\to-\pi$，同 $g$ 真正跨零，活动负区占弯面任近全部。初径 $<9.96$，管 $\ge1$，材幅 $>.321D$、像幅 $>.167D$。
