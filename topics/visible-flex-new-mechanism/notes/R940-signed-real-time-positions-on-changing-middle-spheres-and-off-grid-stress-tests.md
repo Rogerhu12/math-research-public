@@ -63,3 +63,29 @@ SHA-256 values for the listed positions
 - position-3-5.npz 888ceba8742cd17f9b5260ad52a95af95f06aca557e8257e1297f8b58174c83d
 - position-3-3.npz 20a104511f65a1c7f6b106deb0befab3613e076e13d76a03acc266bca3737fce
 - position-3-9.npz bfdf6463a071c96c5fcee3cf6248c9a38fab52334a75f9444ee287a7d9763f9e
+
+## Changing the middle with curvature and velocity restrictions
+
+**Numerical evidence.** [Constrained position and velocity solve](https://github.com/Rogerhu12/math-research-public/blob/6d9e158ea64490f6bcc6ed058686397393a1b6b8/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/6d9e158ea64490f6bcc6ed058686397393a1b6b8/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49143856904, archive 16689225942 SHA-256 f8845c06ac37cb90f97d2fbf211eb55a7d9d1c2925074e49ba136eefa29e4e79. The two-sided focal penalties at the indicated time widths use the linearized motion of the two principal rates. A separate test evaluates the actual changed **middle** at every accepted step. Reject any trial above .996 in the central focal column or above 3.96 in velocity differential with the training normalization. Polar and cylindrical tests are also applied. The correction grid uses 120 angular spans. Normalize the first-order signed intercept gap to one. Recompute the metric from each changed center for its own row. There are 371592 evaluation sites.
+
+| step | first Gram | second Gram | differential | middle focal | deg 2 radius | deg 5 radius |
+|---|---|---|---|---|---|---|
+| 0 | 0.001580662 | 0.0623250 | 2.22117 | 0.984331 | 0.000507370 | 0.000507098 |
+| 1 | 0.001310117 | 0.0630363 | 2.00861 | 0.990085 | 0.000754733 | 0.000760075 |
+| 3 | 0.000917514 | 0.0738251 | 1.93410 | 0.989650 | 0.001072749 | 0.001088849 |
+| 7 | 0.000707286 | 0.2352124 | 1.98988 | 0.987713 | 0.001391726 | 0.001404552 |
+| 10 | 0.000597763 | 0.3655400 | 2.16627 | 0.986301 | 0.001174235 | 0.001455541 |
+| 13 | 0.000581495 | 0.3832385 | 2.19980 | 0.995751 | 0.001111654 | 0.001105148 |
+| 17 | 0.000581256 | 0.3837675 | 2.20059 | 0.995982 | 0.001097927 | 0.001055658 |
+
+The two time columns are **absolute** radii using the sum of individual coefficient norms in the Gram polynomial and the cubic focal numerator polynomial. These diagnostics use the working absolute tube radius .298699. For example at step 17 the initial diameter in the fifth-order test is approximately 3.13543, so the tested radius itself is only .09527 of that diameter. Even the central sampled focal radius implied by the maximizing rate is below a tenth of that diameter. Reducing the first-order peak has moved its maximizing foot to $(.130361,.495832)$ and increased the second-order cost by a factor above six. The largest fifth-order time radius occurs at step 10, where the normalized radius is .00046423. This gives no improvement to the large path. The second and third coefficients must enter the same fit, and the working radius must reflect the actual starting diameter of the branch.
+
+SHA-256 for velocity-0.json 52e1349e6177c7f1aa6d12ab473cf8a435c53bbf95b2e74ba03d47248a3f5b4f. Positions and higher coefficients are saved together.
+
+- step-0-0.npz 64b955c926ea6c866d586cf1d35b3a2f621d8724e8b182a9e2bb87e3222691bd
+- step-0-1.npz d79dc37d1842bf84c7bbabd659f647aaa5d03e5183637d105be69d46f7759349
+- step-0-3.npz c1cb9ce3b16e35b2edd846477996ea4853e34beede82f3c8bb655d2f7cc7d1e9
+- step-0-7.npz d55263e32b2ae3bbb01e35b2f2e02d6f5c7341e9c1ba906a432e239e1cfb8f10
+- step-0-10.npz 71869d05f8d7f2af29cec7c92f1ebf072ff0124f6ca281da8113a6116c0cc370
+- step-0-13.npz 511313a1dadc44cdacad69f5383c51eda203e7e5e417e5041e566582a11ef27c
+- step-0-17.npz 36c5ec22f61c09a6507710e175148dff2b022a2af81c7905ffeacd397d78a517

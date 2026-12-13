@@ -462,3 +462,5 @@
 - 2026-12-13 18:38:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [长弯两墙全横带](results/R940-a-full-transverse-band-across-the-onset-of-the-real-turn-on-both-walls-of-the-long-bend.md) 双墙净转>.096εδ，沿长延至1.5δ，|y|≥1.88静。远两盘未闭。
 
 - 2026-12-13 18:38:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 [十四阶厚球](results/R940-five-simultaneous-amplitude-matches-on-a-smooth-sphere-with-a-067-tube.md) 五维区间真零，D<5.758、管>.67、C约2.699，误O(e¹⁵)。续实幅。
+
+- 2026-12-13 18:39:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[受控的中姿速度](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 一阶.000581、焦.996、速度一导2.20，但用本枝D重算管比例仍不足；五阶时窗最佳在中途。续二三阶同拟。
