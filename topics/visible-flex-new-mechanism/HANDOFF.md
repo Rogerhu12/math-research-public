@@ -36,15 +36,15 @@
 
 ## C exact jet extension
 
+[精确整腰越两道抛物圈并进入两整周正帽](results/R940-a-moving-entire-annulus-crosses-two-parabolic-circles-and-turns-into-positive-curvature-on-one-exact-metric.md)。实际 .62 宽，K 由负过零至 +1/4，末端 J′<−.0012。整时同一精确 g，D<2.8，双号球 .292，计自由边 reach≥.284。t=.99–.995 双材标>.858，任意闭补仅有限相可失去无标。余两极盘。
+
 [第三整极盘](results/R940-three-whole-polar-disks-on-the-two-boundary-exact-screw-surface.md)。第二回环 .88 圆柱扇区接 34° 弯管及真半球极盘，两刚片合计面积 >25.65、正 Gauss >9.216。原螺带 137 叶、首双极 82 叶均过，最小异号距 >1.740009。全时精确共同度量、初径 <8.6578、双材标。余两张外补盘。
 
 [扩大双极与第二平坦回环共存](results/R940-both-rigid-polar-disks-and-a-second-exact-flat-return-on-one-thick-screw-surface.md)。刚盘面积 >23.84、正 Gauss 量 >7.82，23 螺距叶，第二回环中心至首轴及肘线 >4.27242、>3.81858。整时同一精确度量、双号滚心 .87、初径 <8.6578、双材标。仍须补两自由边。
 
 [两条精确平坦回环](results/R940-two-disjoint-flat-annuli-on-one-exactly-isometric-thick-two-boundary-screw.md)。第一站 121π/48 斜切正宽柱口，第二站 π/192 螺向接平口后转 81° 至 .88 体育场。属一双边，整时同一精确度量、双号滚心 .87、初径 <8.655，双材标。两个内压缩盘互离，待补两张外盘。
 
-The [two moving rigid meridians](results/R940-two-disjoint-complete-meridians-divide-the-moving-thick-screw-into-two-disk-filling-problems.md) and [their spherical and saddle panels](results/R940-oppositely-curved-rigid-panels-and-flat-edge-extensions-on-the-two-disk-screw-surface.md) give a genus-one two-boundary surface with initial D<8.655, R=.87 and any positive common-metric tolerance. The rigid panels add area >2.62 and integrated K of both signs (>.64 and >2.38 in magnitude). Four developable strips extend >7.1986 of actual edge length. Original rolling took 14,360,428 visits (49036682817); two handles took 83 and 288 leaves; all wings took 861 leaves plus 118 for the exterior line. Two thin closed disk fillings meet the whole metric and both macros, but their reach is at most half their spacing. Two thick fillings remain open. The six-control arm and both convex compression disks survive.
-
-Fifth sphere run 49036268762 / A16647776343 supplied two true jet fields: the quarter reduced focal/contact to 1.062029/1.044985, the attained center reduced Gram/waist to .562923/1.002252. Run 49047991090 fits two independent continuous time gains.
+[早期两经圈](results/R940-two-disjoint-complete-meridians-divide-the-moving-thick-screw-into-two-disk-filling-problems.md)的两薄闭盘厚度不够。第五球 49036268762/A16647776343、49047991090 仍欠共同度量与全管。
 
 ## D cap　Bour 环面的共同度量
 
