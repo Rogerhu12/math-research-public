@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2930：One elliptic orbit and the exact Frobenius character bound for unramified Kummer quotients at varying primes
-
-一个固定椭圆闭点轨道加 $r$ 个有理点，用 Frobenius 循环型的 $d(g)$ 个点控制全部局部 Kummer 像，在每层得 $n+r-1-d(g)$ 份真未分歧椭圆商。额外增量的自然密度至少 $1-1/n$。[完整证明](results/R2930-one-elliptic-orbit-and-the-exact-frobenius-character-bound-for-unramified-kummer-quotients-at-varying-primes.md)。
-
 ### R2931：Two integral weight-one lifts of the old plane and the single surviving CM period
 
 当三次 Frobenius 非平凡，两条一侧整 theta 提升给出旧平面的整基；整旧平面与 Shimura 类的上积为零，反支周期恒零，正支保留原一阶读数。[完整证明](results/R2931-two-integral-weight-one-lifts-of-the-old-plane-and-the-single-surviving-cm-period.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2932：Two complete characteristic-zero edge products recover the original mixed moment and isolate a fixed rational third-point correction
 
 由两项完整特征零边乘积恢复真两素混合矩，第三 CM 标记产生的修正项由预先固定的有理点给出。[完整证明](results/R2932-two-complete-characteristic-zero-edge-products-recover-the-original-mixed-moment-and-isolate-a-fixed-rational-third-point-correction.md)。
+
+### R2933：A bare product identity with trivial inducing character and the original rank-two toric test
+
+三次 Frobenius 平凡的任意角支撑上，平凡诱导的同一裸 theta 族分别取原秩二与秩零测试，其周期之积等于原 Artin 裸周期与反标号周期之积乘固定比例，符号不随支撑及深度改变。秩零行为单位，原行的二素混合项无损检测两个原一导之积。[完整证明](results/R2933-a-bare-product-identity-with-trivial-inducing-character-and-the-original-rank-two-toric-test.md)。
