@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2797：A joint height determinant for independent rational usual classes over one arbitrary splitting field
-
-独立的 $s$ 条有理通常类在同一域 $D$ 有点时，若 $n^2\nmid[D:k]$，则中心高度的 CM 行列式 $\gg n^{2s}[Dk^{\rm ab}:k^{\rm ab}]^{-1-\epsilon}$。两条同取最小域时至少一高 $\gg n^{3/2-\epsilon}$。[完整证明](results/R2797-a-joint-height-determinant-for-independent-rational-usual-classes-over-one-arbitrary-splitting-field.md)。
-
 ### R2798：Logarithmic-height solutions of both norm equations between the original Weil coordinates
 
 原 Weil 坐标同一对代表有双向范数解，各高 $O_E(\log(2n))$。单位解的缺口为强歧义理想类。[完整证明](results/R2798-logarithmic-height-solutions-of-both-norm-equations-between-the-original-weil-coordinates.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2799：Two genuine angular shells away from the level recover the full self order at every large divisor without a regularity sieve
 
 两个离开水平的真角壳在 $q-1$ 每个大素因子处同时恢复完整自阶，包括非正则处。任意有限多行可共用正密度的测试素数集。[完整证明](results/R2799-two-genuine-angular-shells-away-from-the-level-recover-the-full-self-order-at-every-large-divisor-without-a-regularity-sieve.md)。
+
+### R2800：The entire new-characteristic Selmer group descends to one coordinate at every stage of a growing mixed ring class tower
+
+混合环类塔每个新次数素数处，通常 Selmer 与整个通常主部在旧方向无新增，含新方向的全部扭曲也只需单坐标。[完整证明](results/R2800-the-entire-new-characteristic-selmer-group-descends-to-one-coordinate-at-every-stage-of-a-growing-mixed-ring-class-tower.md)。
