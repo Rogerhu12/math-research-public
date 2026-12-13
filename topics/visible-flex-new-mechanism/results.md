@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [变动真闭球的四行同一极矩阵](results/R940-four-moving-stress-rows-have-a-common-polar-matrix-and-small-unscaled-errors-on-both-edges.md)。b 导数经可逆行变换，两个奇核及两个正核主部不随背景；临界双边未缩权余各 O(r^{-1/3})、O(r^{27/4})。解调后相导只付背景材角导。
 - [两真测地排任搬宽背的4 ppm](results/R940-two-short-material-geodesics-rule-out-a-freely-placed-wide-back-to-the-deep-disk-even-at-four-ppm.md)。初两条3.22045短跨线与曲率≤1/3.031的完整宽背不相容，任末三维刚姿与凸开发片重配仍排。静背同角须长>6.2850。
 - [变动背景的极端复带余项](results/R940-polar-expansions-uniform-on-the-closed-critical-strip-for-varying-metrics-and-codazzi-stresses.md)。在退化复角 W 上用 Cauchy 核作 Laurent 减项，真实齐次系数可提到闭临界带；正则应力余 r^{27/4}、奇应力余 r^{−1/3}。
 - [非线性全极盘与两项极心返回](results/R940-the-full-nonlinear-Airy-disk-with-a-translated-material-perturbation-on-the-closed-critical-strip.md)。原极盘仅添一待消外环源；h=0 对任边输入完全保原响应。闭复带真材扰返回两常值，清零等价于整盘含极心共 g，极边最高模增益仍小。
