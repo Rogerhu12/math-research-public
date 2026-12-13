@@ -30,66 +30,28 @@ jobs:
         with:
           python-version: '3.12.14'
       - run: |
-          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0 cvxopt==1.3.2
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
       - name: Restore the actual physical control field
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           for delay in 0 75 150 300 600 900 1200 1800; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16600086573/zip" > parent.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16602995023/zip" > parent.zip; then break; fi
           done
-          echo 'fad7e5d01e0619bb986432f6276e5362b39d607fcd2115370d8d4a848a382ea7  parent.zip' | sha256sum -c -
+          echo '9c3c7c1691024be582eb9a39143ac84eeab883ac36e9ce1fde05c12c5165da55  parent.zip' | sha256sum -c -
           mkdir -p annulus
-          unzip -p parent.zip 'pivot-3.npz' > 'annulus/pivot-3.npz'
-          echo '3ad625aa350f0408b60da92c38245fff10f91a4bc0d835a37107c69ffc2c0f6a  annulus/pivot-3.npz' | sha256sum -c -
-          id=16636607032
+          unzip -p parent.zip 'pivot-1.npz' > 'annulus/pivot-1.npz'
+          echo '5942790f92722618220befc2fcbd3d9fac09b523be2e8bd3d369476e1827768a  annulus/pivot-1.npz' | sha256sum -c -
+          id=16664062735
           for delay in 0 60 180 420 960 1800; do
             sleep "$delay"
             if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > previous.zip; then break; fi
           done
-          echo '3f2f6a47eb155cf0334c742cf2ccb61e8f5eefbd419a551a77f4025e52b9951f  previous.zip' | sha256sum -c -
+          echo '937265d9f06d97d13d6fd3ce90c00d047b3fce3afa3ba3d34ca59f643c44bdc6  previous.zip' | sha256sum -c -
           unzip -p previous.zip 'local-0.npz' > 'annulus/local-0.npz'
-          printf '%s  %s\n' '26e3edce00de500c7a6c47f5ae05843496fc3d7f45376748a7a4d597f8c9c2c6' 'annulus/local-0.npz' | sha256sum -c -
-          ports_id=16611555276
-          for delay in 0 75 180 450 960 1800; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$ports_id/zip" > bridges.zip; then break; fi
-          done
-          echo '5d7100df2503b853b3180d8feacbe20504fc678f218cc7e4b1054c09da853fb6  bridges.zip' | sha256sum -c -
-          unzip bridges.zip 'port-*.npz'
-          quarter_id=16619333440
-          for delay in 0 75 180 450 960 1800; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$quarter_id/zip" > quarters.zip; then break; fi
-          done
-          echo '3333b3aa54d91bd271804064e4bac09fb368306274a1f5eb7440bd337c95a633  quarters.zip' | sha256sum -c -
-          unzip quarters.zip 'quarters-*.npz'
-          for delay in 0 75 180 450 960 1800; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16622131412/zip" > shorts.zip; then break; fi
-          done
-          echo 'a8d11ffbabd1fce24ea5c53b3ce4e3d02ffb09e4345b115c36d2f8d4c8ef148c  shorts.zip' | sha256sum -c -
-          unzip shorts.zip 'short-*.npz'
-          for delay in 0 75 180 450 960 1800; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16651042087/zip" > centers.zip; then break; fi
-          done
-          echo '6b930d33f348742109fd4beba50b507f3d7a8dea58a1f6cb07012a7c339d5e1b  centers.zip' | sha256sum -c -
-          unzip centers.zip 'center-*.npz'
-          for delay in 0 75 180 450 960 1800; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16657315751/zip" > rejoin.zip; then break; fi
-          done
-          echo 'b3e14823e0bd82a3d968a9f22e7674d28902e9e784b3e45be7d519d2c06ca79d  rejoin.zip' | sha256sum -c -
-          unzip rejoin.zip 'rejoin-*.npz'
-          for delay in 0 75 180 450 960 1800; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16663682526/zip" > inner.zip; then break; fi
-          done
-          echo 'bb68c7033f4061c87666ccdfb0bb2a4bc8b624b272736c67b7c073c19cd796bf  inner.zip' | sha256sum -c -
-          unzip inner.zip 'inner-*.npz'
-      - name: Repair the coupled leading interval cubics
+          printf '%s  %s\n' '423368dede28fdd948a6d79c28aa324e0a57904864511fc5f8f65809d7029402' 'annulus/local-0.npz' | sha256sum -c -
+      - name: Resolve both focal signs and the actual five-pose metric obstruction after both coupled corrections
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
