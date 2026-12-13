@@ -298,3 +298,5 @@
 - 2026-12-13 15:44:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[双负带实幅](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 放靶.167D丢管且峰3625 ppm。冻靶加入精确一阶后.002D峰.35 ppm，.014D峰17.52。续三区变密及二阶。
 
 - 2026-12-13 15:44:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整径缩而腰差增](results/R940-increasing-the-absolute-and-normalized-waist-difference-while-decreasing-the-whole-diameter.md) 单负平腰球极点非最远或最远孤立时可精确a+t、b−t并严格线性减整径，允许连续最远集。续非孤立极点。
+
+- 2026-12-13 15:47 UTC. Global route. Two off-axis physical return holes exceed half the initial diameter with exact endpoint metrics and matched complete signed Gauss-direction distributions. The actual adjoining flat areas distinguish the two elliptic annuli. [Proof and generator](results/R940-two-nonrotational-thick-endpoints-match-all-three-signed-gauss-direction-measures-and-exceed-half-the-initial-diameter.md).

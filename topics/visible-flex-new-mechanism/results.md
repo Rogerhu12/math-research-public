@@ -389,3 +389,5 @@
 - R940 已证明 [极点出路](results/R940-the-north-pole-can-escape-the-other-farthest-points-of-a-planar-waist-sphere.md) 单负平腰球最远集除极点外任紧子集不能封住极点。续放大并减整径。
 
 - R940 已证明 [整径缩而腰差增](results/R940-increasing-the-absolute-and-normalized-waist-difference-while-decreasing-the-whole-diameter.md) 单负平腰球极点非最远或最远孤立时可精确a+t、b−t并严格线性减整径，允许连续最远集。续非孤立极点。
+
+- [两处偏轴深返盖的 .514D₀ 精确等距双端与完整有向Gauss方向荷](results/R940-two-nonrotational-thick-endpoints-match-all-three-signed-gauss-direction-measures-and-exceed-half-the-initial-diameter.md)。两物均非旋转，D₀<9.826728，整条真实连接reach≥1.001；δmat>.5140238D₀，δE>.1622580D₀。凸、凹、鞍三类的整套法向球测度在同一半转下完全相同，两正K换号环本身也字面等距。邻接它们的真平锥区面积分别>23与<.24，仍禁止真实端等距映射交换它们。新返环还须能配准正曲分支的内在邻域。

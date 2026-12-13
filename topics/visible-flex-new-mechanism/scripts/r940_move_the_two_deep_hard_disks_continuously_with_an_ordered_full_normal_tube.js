@@ -11,8 +11,6 @@ const duration = b * tipAngle;
 const end = duration + 2 * smoothing;
 const arm = base.bend(b, tipAngle, smoothing, 160);
 const terminal = arm.at(-1);
-const pipe = (h-2*terminal.z)/sineMax;
-const outer = p + 2*terminal.r + pipe*Math.cos(tipAngle);
 
 function angle(x) {
   if(x<=2*smoothing)return x*x/(4*b*smoothing);
@@ -34,10 +32,13 @@ function integrate(f, x, y, tol=2e-12) {
   return refine(x,y,fx,fm,fy,(y-x)*(fx+4*fm+fy)/6,tol,24);
 }
 
-function state(time, preserveBothLengths=true) {
+function blindRows(time, depth=h, preserveBothLengths=true, bumpSign=1) {
   if(!(time>=0 && time<=1))throw Error('time must lie in [0,1]');
   const k=1-2*time, q=2*Math.sqrt(time*(1-time));
-  const result=base.meridian(-1,true);
+  const pipe=(depth-2*terminal.z)/sineMax;
+  if(pipe<0)throw Error("depth does not accommodate both rounded bends");
+  const outer=p+2*terminal.r+pipe*Math.cos(tipAngle);
+  const result=[[outer,0,0]];
   let height=0, phase=0;
   // Follow the true generator from its fixed rim inward. Rates use endpoint
   // arclength; hypot evaluates sqrt(1-k^2 sin^2 alpha) near a steep wall.
@@ -75,9 +76,13 @@ function state(time, preserveBothLengths=true) {
   for(let i=arm.length-2;i>=0;i--)bendSegment(arm[i],arm[i+1],true);
   for(let j=1;j<=48;j++) {
     const radius=p*(1-j/48);
-    result.push([radius,height+base.patch(radius),phase]);
+    result.push([radius,height+bumpSign*base.patch(radius),phase]);
   }
   return result;
+}
+
+function state(time, preserveBothLengths=true) {
+  return base.meridian(-1,true).concat(blindRows(time,h,preserveBothLengths).slice(1));
 }
 
 const areaUpper=2*Math.PI*B*(2*(B-b)+H+Math.PI*b+1 +
@@ -96,4 +101,4 @@ if(require.main===module) {
     midpointAreaUpper,areaLossLower,metricErrorLower,midpointShear:sineMax,signMassDifference:2*Math.PI*(1-Math.cos(tipAngle))}));
   if(process.argv.length>=4)base.writeObj(path.resolve(process.argv[3]),state(Number(process.argv[2])));
 }
-module.exports={state,areaUpper,volumeSlopeLower,chordSlopeLower};
+module.exports={state,blindRows,areaUpper,volumeSlopeLower,chordSlopeLower};
