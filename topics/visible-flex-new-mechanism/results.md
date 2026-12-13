@@ -244,3 +244,5 @@
 - 已证明 [D 高U球两整真帽接成整环](results/R940-two-isometric-corridors-join-both-complete-caps-of-a-tall-closed-moving-U-through-one-negative-and-one-flat-side.md) D₀<5.20、全管>.53、双幅>1.61/.10，逐材面积、极距、体积、总均曲同守，整帽与负、平双廊精确；余两盘互镜。 [高U整圈正宽环全弦](results/R940-all-two-time-chord-tests-pass-on-an-open-annulus-around-the-entire-tall-U-profile-including-both-poles.md) 含双极的正宽环对任源相真闭最短距支配任他相端弦，过高肩者余>.10。
 
 - R940 已证明 [高U实宽双壁](results/R940-macroscopic-exact-walls-up-to-the-roof-of-the-U-by-uniform-hyperbolic-scaling.md) A=.62、H=.96，内负外平精确宽可达1.80，双帽加整横带精确，D₀<5.18、管>.53、材≥1.6125、像>.12。余单个上盖四分盘。
+
+- [斜周期环面的均曲率共振与无限模逆构造](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 已证有限角均曲率必环境旋转；自由高模重建仅留零均角方程、零点和双刚姿周期。

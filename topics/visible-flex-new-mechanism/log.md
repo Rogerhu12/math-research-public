@@ -146,3 +146,5 @@
 - 2026-12-13 07:14:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [D 高U球两整真帽接成整环](results/R940-two-isometric-corridors-join-both-complete-caps-of-a-tall-closed-moving-U-through-one-negative-and-one-flat-side.md) D₀<5.20、全管>.53、双幅>1.61/.10，逐材面积、极距、体积、总均曲同守，整帽与负、平双廊精确；余两盘互镜。 [高U整圈正宽环全弦](results/R940-all-two-time-chord-tests-pass-on-an-open-annulus-around-the-entire-tall-U-profile-including-both-poles.md) 含双极的正宽环对任源相真闭最短距支配任他相端弦，过高肩者余>.10。
 
 - 2026-12-13 07:16:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 [高U实宽双壁](results/R940-macroscopic-exact-walls-up-to-the-roof-of-the-U-by-uniform-hyperbolic-scaling.md) A=.62、H=.96，内负外平精确宽可达1.80，双帽加整横带精确，D₀<5.18、管>.53、材≥1.6125、像>.12。余单个上盖四分盘。
+
+- 2026-12-13 01:59:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
