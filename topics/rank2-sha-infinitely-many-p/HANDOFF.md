@@ -30,10 +30,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3088：A bounded rational multiplier at every native weight and an integer growth exponent counting the small original ordinary orders
-
-每个原生权上乘一个 $[1,2)$ 内的有理因子。前 $N$ 项约分分母最小公倍数的对数增长指数，恰为所有指定普通处的 $\sum_p(4-s_p)_+$，其中 $s_p$ 为原中心阶。[完整证明](results/R3088-a-bounded-rational-multiplier-at-every-native-weight-and-an-integer-growth-exponent-counting-the-small-original-ordinary-orders.md)。
-
 ### R3089：Exact orders of the original sixfold projection on moving projective frames, including the entire forward CM residue class
 
 原六次投影在正向 CM 剩余类的精确缺损为 $\min(b,k_p,6v_p(a))$。其余除反向类外最多损失一位，移入单位的零点所删纤维在第七分量恰损一位。惯性第一层正规化子外每一标架均原始。[完整证明](results/R3089-exact-orders-of-the-original-sixfold-projection-on-moving-projective-frames-including-the-entire-forward-cm-residue-class.md)。
@@ -41,3 +37,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3090：The quadratic Teichmüller component is a unit on the original 389a1 Hida family and gives every odd-step classical center
 
 密度 $1/16$ 的 $p$ 上，固定 $389\mathrm a1$ 的二次 Teichmüller 分量为 Hida 单位，所有奇步权未扭中心和偶步权 $\chi_{-p}$ 中心非零；对色 $q$ 的伴随两扭在全权同时非零。[完整证明](results/R3090-the-quadratic-teichmuller-component-is-a-unit-on-the-original-389a1-hida-family-and-gives-every-odd-step-classical-center.md)。
+
+### R3091：One negative ideal weight gives actual CM point logarithms on primitive weight-two quotients and a depth-independent two-digit test
+
+原二权 Artin 周期在一个负理想权上是本原权二商上的实际 CM 点对数，任一野深处只须其赋值小于二。[完整证明](results/R3091-one-negative-ideal-weight-gives-actual-cm-point-logarithms-on-primitive-weight-two-quotients-and-a-depth-independent-two-digit-test.md)。
