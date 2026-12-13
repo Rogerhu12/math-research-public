@@ -402,3 +402,5 @@
 - [保两世界投影的精确双端必须有全向支撑的退化竖切；四尖斜颈及其真价](results/R940-a-closed-isometric-height-reversal-must-have-degenerate-vertical-folds-supporting-its-entire-apparent-contour.md)。任翻高块若不反正K支，则其竖切轮廓的凸包须由抛物点或竖向渐近点支撑，稳定严格鞍情形至少四个尖点。任有限平行整圆负颈靠竖轴平移刚片翻口均排，连投影互盖也不行。真实抛物圆截斜颈有全向四尖矩形；保全部真折到初相时已迫D₀/R>11.09。后继可改尖区外的中心加速度和弯率，或改刚件的相对转动。
 
 - R940 已证明 [光程有限阶必解退化](results/R940-optical-stationarity-cannot-persist-to-every-order-on-a-planar-negative-waist.md) 平腰光程修正若全阶不见腰线，局部脉冲迫所有带权曲率半径偶矩不变，矛盾。续转真整球。
+
+- 已证明 [外高全程](results/R940-the-entire-raised-middle-to-outer-rim-test-across-the-tapered-shoulder.md) 凹高球中切到外高.70，四盘任初程及全相端法角预算足，含越斜尾往返和旧通量站。续查余配对。

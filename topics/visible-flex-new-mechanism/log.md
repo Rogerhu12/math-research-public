@@ -312,3 +312,5 @@
 - 2026-12-13 15:59 UTC. Global route. Whole projected apparent contours of height-reversing endpoints require degenerate supporting folds. Four explicit ordinary cusps on a genuine negative annulus match the support rule, but the complete quadratic seed exceeds the initial diameter budget. [Proof](results/R940-a-closed-isometric-height-reversal-must-have-degenerate-vertical-folds-supporting-its-entire-apparent-contour.md).
 
 - 2026-12-13 16:00:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 [光程有限阶必解退化](results/R940-optical-stationarity-cannot-persist-to-every-order-on-a-planar-negative-waist.md) 平腰光程修正若全阶不见腰线，局部脉冲迫所有带权曲率半径偶矩不变，矛盾。续转真整球。
+
+- 2026-12-13 16:00:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [外高全程](results/R940-the-entire-raised-middle-to-outer-rim-test-across-the-tapered-shoulder.md) 凹高球中切到外高.70，四盘任初程及全相端法角预算足，含越斜尾往返和旧通量站。续查余配对。
