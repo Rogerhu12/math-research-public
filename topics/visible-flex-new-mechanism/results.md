@@ -338,3 +338,5 @@
 - R940 已证明 [实宽平脊](results/R940-a-flat-spine-ribbon-of-prescribed-width-with-bounded-surface-and-edge-curvature.md) 有符号内距±.012，主率<1.85，边曲率<1.82，改常台不费曲率导数。续全管及真实圆角。
 
 - 已证明 [低曲尾单活桥全硬弦](results/R940-one-live-middle-bridge-and-all-hard-chords-on-a-rounded-U-with-an-active-low-curvature-tail.md) 两帽两墙和非刚桥共g，轴率变.45，整时对初内距弦价任小，D₀<9.98 管>1 材>3.023 像>1.08，面积形、体积、总均曲守。余四盘。
+
+- R940 已证明 [平脊厚环面](results/R940-four-noncircular-crossings-on-the-boundary-of-a-thickened-flat-ribbon.md) 初径<2.645，管>.265，硬材>.83，像正，非圆四整环与负腰同g，前两对过。续全硬弦及四盘。
