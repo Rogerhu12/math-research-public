@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2829：One scalar for all split conductors including mixed orders, wild powers and singular deletions
-
-裸水平权一读数与向下 Brandt 表的固定标度等式延至所有大素数支撑的混合角、任意分裂导子幂，包括不正则删除。逐次去最小阶素数，导子与阶同素时用 $p-1$ 条首次回边。[完整证明](results/R2829-one-scalar-for-all-split-conductors-including-mixed-orders-wild-powers-and-singular-deletions.md)。
-
 ### R2830：One norm of extended ideal classes in a covector field recovers the usual primary group
 
 本原余向量域普通类群除一次三角旗标域的扩理想范数，删标记处后负部对偶恢复非 CM 全严格群，可加任意扭深。固定秩二例逐层向上取偶得整个通常群的因子数。[完整证明](results/R2830-one-norm-of-extended-ideal-classes-in-a-covector-field-recovers-the-usual-primary-group.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2831：Two consecutive original shells generate the entire native local image and a nearly linear index for global relations
 
 强射线上 $q^k\mid n$ 的全壳乘积模 $\mathfrak q^k$ 由连续两纯幂生成。其商循环指数由重复壳对数和底阶显式给出。[完整证明](results/R2831-two-consecutive-original-shells-generate-the-entire-native-local-image-and-a-nearly-linear-index-for-global-relations.md)。
+
+### R2832：One rational Frobenius realizes both full-depth auxiliary functionals and the exact slope of one strict localization kernel
+
+一个标记分裂 Frobenius 等分布实现全深度一对真有限 Kummer 泛函。单处严格核最小对数阶的斜率恰为原通常可除余秩。[完整证明](results/R2832-one-rational-frobenius-realizes-both-full-depth-auxiliary-functionals-and-the-exact-slope-of-one-strict-localization-kernel.md)。
