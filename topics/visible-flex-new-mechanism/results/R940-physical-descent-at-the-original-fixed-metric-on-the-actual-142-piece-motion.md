@@ -1,0 +1,41 @@
+# Physical descent with the actual central metric on the 142-piece closed motion
+
+**Proved.** In the [142-piece motion](./R940-a-complete-142-piece-closed-motion-at-148-ppm-with-marked-change-above-0-3000607.md) fix **its original** middle map $H$, $g=H^*g_{\rm Eucl}$, the material labels and the time interval. For every finite integer $n>0$ there exist $n$ successive additive corrections by vector polynomials in time and the auxiliary material coordinates
+$$
+ B=((1-s^2)(5-s^2)\cos\theta,(1-s^2)(5-s^2)\sin\theta,s(3-s^2)),
+                   \qquad s=\pm v,
+$$
+which vanish at the central time, and strictly decrease the true positive whole-time, whole-surface spectral peak at every step. The three reflections and time-reversing pair of axis exchanges can be kept. All poses remain embedded, the marked displacement stays above $.3000607D_0$, the unmarked displacement stays positive at a common witness time, and the reach stays strictly above $.1 D_0$ throughout. Here $D_0$ always uses the initial map of the respective movie. There is no prescribed total decrease. The argument also applies **starting after any finite additive polynomial refit** preserving the center, provided the maps remain embeddings with strict geometric margins and peak below one.
+
+## Exact angular input
+
+Use [the two exact pivot readers](https://github.com/Rogerhu12/math-research-public/blob/833cebeed91c9df433a8722e6ed540ae19580814/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/833cebeed91c9df433a8722e6ed540ae19580814/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49147772697, archive 16690134055 SHA-256 0268522bddcdf28a0b7b31d2db1ba57e6fc6248cad697bf1a0832eeeb4b84398, waist.json SHA-256 70c6ee2ce53ae2b0ed53aad2a2632a777e6809d3cb4f68b1746387bc58b4daf1. The parameters give the two zipped input identifiers, the hashes of the pivot files and the exact label order. For the 142-piece motion use pivot-3. Read the binary64 coefficients as dyadic numbers, using the prescribed separate first coefficient of label 9 and putting zeros in the odd slots at the center. The first coefficients of labels $0,9,14,4,2,6,11,16$ respectively are within $.000002$ of
+$
+       1.388258,\ .899145,\ .463542,\ 1.121135,\ 1.238252,\ 1.010399,\ .681270,\ .231678.
+$
+At label 18 the first coefficient is zero and the second has absolute value in $(1.26059,1.26060)$. All 17 vectors including reflections are distinct. The independent pivot-1 with labels $0,9,18$ has first coefficients in $(1.30778,1.30780),(.89914,.89915)$ and zero respectively and central second coefficient of absolute value in $(1.15791,1.15793)$. Its five vectors are also distinct. On 2048 closed equal parts of the quadrant the turn $1+\sum w_j\cos(2j\theta)$ is tested strictly positive on each ball by 106-bit outward arithmetic, using the exact integer numerator over power-of-two denominator for every coefficient. Both sets pass. No accuracy of the original floating optimization is used.
+
+The combined exchange replaces $\theta$ by $\pi/2-\theta$ and swaps the two horizontal coordinates. Its turning coefficients are therefore $(-1)^j w_j$. This follows by inserting the angle in $\sin(2j\theta)$ and using the combined reflection. The center has only even $j$. Each reflected sector can equivalently be pulled back to the basic quadrant when testing against the fixed metric of $H$.
+
+## Tracing the nonpolynomial terms
+
+Use the exact maps defined by the cited proof, including the nonpolynomial waist integrals. The Taylor and interval enclosures in the verification are not used as new maps. In the unscaled coordinates of the verifier the functions slope, angles and bernstein give the following plus coordinate of the horizontal part at each original label $p$:
+$$
+ E(v)L_{p,+}
+ - L^2 B_2(v)\frac{v_1v_2}{20}
+       \frac{C k(\theta)}{\alpha_p'}\,\exp(i\alpha_p)
+     + \text{a trigonometric polynomial in }\theta .
+$$
+Here $B_2$ is the indicated clamped degree-five basis function, $v_1,v_2$ the first two positive knots, $E=1-10v^3+15v^4-6v^5$, $k$ the shared trigonometric polynomial and $C$ the common waist speed. The vertical coordinate is trigonometric with piecewise polynomial radial coefficients. The overall scale is positive. Every Cartesian residual field of the spatial levels is polynomial on the common refinement. The hypothetical further corrections in $B,t$ are likewise elementary in the angle and polynomial in $v$.
+
+On the cubic part of the first half each gap uses two actual label maps $P,Q$. The helper combine adds only Cartesian fields to $(1-u)P+uQ$ at the interior quarter stations. Between any two of these stations the four cubic controls from controls are the endpoints and the two degree elevations of their affine interpolation plus Cartesian fields. Hence the coefficients of the two original label maps remain $1-u,u$ including the entire interiors, with $u$ advancing linearly from one quarter station to the next. At least one positively weighted noncentral waist is present up to, but not including, the central time.
+
+On the first gap use [the 43-link definition](./R940-the-complete-43-link-gap-at-108-ppm-after-two-physical-vertex-changes.md). In quarter $j$ the stored clock $\tau$ gives the original weights of labels $0,2$ as $1-(j+\tau)/4,(j+\tau)/4$. The ports, quarter fields and the 120-interval link corrections are Cartesian splines on a finite refinement. Both changes at vertices 32 and 41 are in the Cartesian corrections alone. Interpolating between successive vertices preserves nonnegative original weights with sum one. Even a junction or a vertex is therefore covered. Time reversal and the simultaneous exchanges give the same statement for the other half.
+
+On each open spatial element and at every fixed noncentral time, apply the [waist integral detector](./R940-detecting-zero-area-spectral-levels-from-the-independent-waist-integrals.md) with $G=g$. The chosen noncentral waist is absent from $H$, its coefficient has nonvanishing radial derivative by the formula for $E$, and the angular derivative condition follows from the last section there. All the determinant levels therefore have area zero, including the levels at the global peak. This proves also that the peak cannot vanish. At the center the error is zero.
+
+The [zero-area descent theorem](./R940-straight-segments-cannot-hold-a-zero-area-peak-of-the-fixed-metric-error.md) now gives strict descent. For the specified variation space use the $C^2$ embedding $B$ as proved in the [finite-position argument](./R940-the-true-free-metric-peak-is-a-finite-graph-on-independent-waist-positions.md). Polynomials in these coordinates are dense as $C^1$ displacement tests. The same compactness and time partition argument as for world fields gives a polynomial in $B,t$ with negative derivative on all maximizing tests. Include the factor $(t-1/2)^2$ and average over the finite symmetries. These operations preserve strict descent. By openness take a step retaining all strict geometric inequalities, fixing a simultaneous witness time from the original motion. This returns to the same hypotheses, proving iteration.
+
+## Separate use for the finite sets
+
+The same input verification proves that whenever the 17 or five label maps with the indicated mirror prescription, horizontal quintic model and additional Cartesian splines are $C^2$ embeddings, their exact **free** common-metric peak can be strictly decreased by changing the maps. For each group use its own pivot and include the exchanged positions. This is immediate from the finite-position theorem, since on a quadrant the exchange of the waist agrees with the prescribed reflected turn and the horizontal coefficient $E$ is unchanged. The same argument allows Cartesian pole corrections polynomial in radius and trigonometric in angle. The embedding hypothesis here is automatic for the original 17 label positions of the proved 142-piece movie. It must be checked separately on new numerical refits. This corollary concerns a free comparison metric only on the finite sets. The main whole-time claim above keeps $g$ fixed.

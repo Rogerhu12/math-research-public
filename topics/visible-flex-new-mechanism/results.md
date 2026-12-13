@@ -402,3 +402,5 @@
 - R940 已证明 [锁任意有限姿的全时真降峰](results/R940-whole-time-physical-descent-keeping-any-finite-list-of-actual-positions.md) 任小角指数扰动后保有限个原姿，含后续任意多项式实修，最优共靶峰若高于所锁下界必可严格续降。步长未控。
 
 - [正曲共度量大幅腰带已整圈接入真实厚闭球及两个静止平极盘](results/R940-a-thick-closed-sphere-with-the-exact-positive-moving-belt-and-two-fixed-flat-polar-disks.md)。初径<3.026，全时双侧管>.303，同刻材差>.324D₀、去标距正。265760 个有向盒证实全部内球心被原法支撑，保留正宽腰带的完整原喷与同一真 g，两个极盘半径 .05。可在极盘旁加入负 K 片。全闭球的外侧材料度量仍待联动。
+
+- R940 已证明 [原142段真降峰](results/R940-physical-descent-at-the-original-fixed-metric-on-the-actual-142-piece-motion.md) 十七腰与五腰两组内均独立。原g与中心不改可任有限次严格降全时峰，保三成和全管。缺定量。
