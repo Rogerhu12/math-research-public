@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：1f41e247a996796befe733715f18b0f851575e05。
+最近已读公开根与本题 README 的提交：a165e350cb3e639e39b8cfafce4114723acc36a8。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -10,7 +10,7 @@
 
 [固定厚球十阶](results/R940-a-tenth-order-real-amplitude-isometric-jet-on-one-smooth-closed-sphere-with-reach-above-0-70.md) 九阶三维区间真零，D<5.245、管>.70、C在3.82与3.83间，定靶误O(e¹¹)。续实际位置与十一阶。
 
-[球面圆锥二型](results/R940-no-circular-pencil-of-second-forms-on-a-sphere-with-no-flat-points.md) 球面无全平点时任意正余弦二型族恒定。使用定号传播、负次数与支撑直线。续全平过渡。
+[十一阶两近零](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 十二块四行延拓首例D=6.231，焦.10454，C=2.343，十三阶约.0069。续四维验证与十三阶。
 
 [142段全时全材148 ppm](results/R940-a-complete-142-piece-closed-motion-at-148-ppm-with-marked-change-above-0-3000607.md) 真43线段换首隙重接28三次，另729108160叶过，D₀<2.98768、管≥.298773；末邻几乎处处材>.3000607D₀且像正。续新物和冻结精化。
 

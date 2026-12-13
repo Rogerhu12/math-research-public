@@ -411,3 +411,21 @@ The signed half-chord difference between opposite amplitudes is represented by t
 * The final block recovers .159209, .0980951 and 40.989 ppm, with minimum .35971. Its position-14.npz SHA-256 is e2049dab0e9d4e38fd0eb2685b6f47f71c3921e15f51a54cb8c33fe731ef703a.
 
 The coordinate restriction was active and hindered further changes in the old search. Its release did not retain a thick almost rotational metric on this branch. Further static searches use actual three-dimensional off-waist material differences, including reflected off-axis labels.
+
+## Continuing the physical profile through the eleventh signed-amplitude row
+
+**Numerical evidence.** [Four continuations with twelve independent constant blocks](https://github.com/Rogerhu12/math-research-public/blob/aea38f10251ee33a21df8344b569c2cac864c2fc/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/aea38f10251ee33a21df8344b569c2cac864c2fc/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49137936844; archive 16686870282 SHA-256 a5cf5f3f03eff98f6530b6a27b9f02884a167ffed5dfc91eb0b4fedcf243f67a. The input is the preceding ninth-row archive (archive 16685642949 SHA-256 9f7b4bca7a2a448f4e430d6134329a1f9a3ad5142df07e3e8e832ed183c5c769), expanded in the working directory. Keep its twelve hits of sampled local ratio above .1001 in file order. On each, vary the signed rates and phases jointly, taking the three earlier mismatches as dependent coordinates by a maximum weighted three-column determinant in their Jacobian. Cancel the linear and cubic mismatches again at every evaluation. The 119 paths on each worker continue for up to 48 accepted steps. After a sign change, interpolate the entire profile, recover the earlier matches again, and retest at radial order 32 through signed degree thirteen.
+
+Two hits occur, both in high0.json. Only the first keeps a focal estimate above the threshold.
+
+| trial | row | $D$ | sampled focal ratio | $C$ | eleventh | thirteenth |
+|---|---|---|---|---|---|---|
+| 71 | 71 | 6.2307963 | 0.1045384 | 2.343340 | -1.87710e-8 | 0.00690305 |
+| 89 | 90 | 4.7542629 | 0.0994094 | 6.300425 | 1.83769e-7 | 12.9606 |
+
+At trial 71 the fifth, seventh and ninth absolute residuals are respectively below $3$e−14, $3$e−13 and $6$e−11. The sixth-mode homogeneous denominator is about −3.877 and the twelfth-mode one is about 2009.86. The small eleventh residual therefore occurs away from a visible twelfth-mode singularity at this point. To get to an actual fixed-metric position polynomial needs an interval crossing in four coordinates and removal of the discontinuities. The sampled focal estimate alone does not give a reach bound.
+
+- high0.json SHA-256 63f720b5dd3567d1a6c41d668d1aebf4c841f136ec1d983b5ce724aaf2b71299.
+- high1.json SHA-256 93bd203112b023625d3fe1e516e9145aff5fbfe915ee48af034d5ed2b4da826e.
+- high2.json SHA-256 c461ee86221c2dca566ecf5f5ba9a448b8d46f1ae0f8be1beb2e62cd54c763b2.
+- high3.json SHA-256 b145ff73dec43c791756867f1cfed181d7b299c8c612c8402fa90a8a8f9950f0.
