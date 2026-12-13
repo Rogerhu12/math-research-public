@@ -417,3 +417,5 @@
 - R940 已证明 [五姿同靶嵌入](results/R940-marked-displacement-and-embedding-for-the-five-one-ppm-spheres.md) 全材严过1 ppm，D₀<2.98626、端材>.30019212D₀。首轮混项舍弃，管另验，待接时间与冻结精化。
 
 - R940 已证明 [全压缩区免迹差](results/R940-compression-without-a-trace-gap-in-the-limiting-sphere-test.md) 连续上向对齐且对称导数≥l时，正极限必有同点每邻域本质迹下限2l、最大值上限u。续去极向对齐。
+
+- R940 已证明 [双侧分量判据](results/R940-a-two-sided-test-of-limiting-frames-with-no-alignment-of-upper-or-lower-jets.md) C¹位置毋需图导数一致趋同，正逆材料位移相加只计有余量的成对分量，零项至多留两正交异号线。续去位置C¹。

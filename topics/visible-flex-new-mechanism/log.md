@@ -244,3 +244,5 @@
 - 2026-12-13 21:10:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[冻结十七姿再两层](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 同密网峰57.605→52.634→50.245 ppm，.298699焦积1.006852→1.002169，2、4仍越。改用联合硬约束。
 
 - 2026-12-13 21:13:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全压缩区免迹差](results/R940-compression-without-a-trace-gap-in-the-limiting-sphere-test.md) 连续上向对齐且对称导数≥l时，正极限必有同点每邻域本质迹下限2l、最大值上限u。续去极向对齐。
+
+- 2026-12-13 21:16:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 [双侧分量判据](results/R940-a-two-sided-test-of-limiting-frames-with-no-alignment-of-upper-or-lower-jets.md) C¹位置毋需图导数一致趋同，正逆材料位移相加只计有余量的成对分量，零项至多留两正交异号线。续去位置C¹。
