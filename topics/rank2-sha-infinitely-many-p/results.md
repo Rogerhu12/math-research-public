@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2966（Cubic prime values give a p-rational quadratic auxiliary point field, principal squares over p, and the whole unshifted Selmer theta group）**。二元三次素值分别给两型无穷多个研究素数。此时辅助二次域判别式 $O(p^{4/3})$，两个研究素理想平方显式主化，固定多二次基变换后仍无 $p$ 类群。未分歧标记群保全至全部深度，不需加深。[完整证明](results/R2966-cubic-prime-values-give-a-p-rational-quadratic-auxiliary-point-field-principal-squares-over-p-and-the-whole-unshifted-selmer-theta-group.md)。
+
 - **R2965（An exact linking test for extra localized torsion and a bound from the conjugates of a single prime generator）**。两条真实权一扭截面的连接配对精确给出整个局部化扭群的第二层。其长度由标记素理想生成元的五个共轭留数的一个二次读数控制，单位即排除全部多余扭。一个矩阵非零条件还迫使全扭群仅有一对相同的循环因子。[完整证明](results/R2965-an-exact-linking-test-for-extra-localized-torsion-and-a-bound-from-the-conjugates-of-a-single-prime-generator.md)。
 
 - **R2964（A classical one-sided Artin theta series at fixed CM elliptic curves gives the exact native central-value product on every tame face）**。固定复乘椭圆曲线上的经典单边 Artin theta 级数，在所有驯导子分量上给出分离后的原中心值与固定秩零伴随值之积。[完整证明](results/R2964-a-classical-one-sided-artin-theta-series-at-fixed-cm-elliptic-curves-gives-the-exact-native-central-value-product-on-every-tame-face.md)。
