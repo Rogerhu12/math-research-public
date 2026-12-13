@@ -610,153 +610,85 @@ def main():
         f=Path(s["input"])
         assert hashlib.sha256(f.read_bytes()).hexdigest()==s["sha"]
         return np.load(f,allow_pickle=False)
-    parent,cubic=map(read,cfg["sources"])
-    history=[(knots_for(cfg,p),cubic["level"+str(i)]) for i,p in enumerate(cfg["past"])]
-    grid=knots_for(cfg,cfg['arc'])
-    st=cfg["arc"];sites=sorted(set(grid['knots']+sum([g['knots'] for g,_ in history],[])))
-    fit=Sheet(cfg,parent,grid,dict(st,sites=sites),history,False)
-    test=Sheet(cfg,parent,grid,dict(sites=sites,az=cfg["full"],off=cfg["check"]["off"]),history,False)
-    train=Dual(fit,grid,True);check=Dual(test,grid,False)
-    log("PORT_ATLAS",memory=memory(),sites=int(np.prod(test.geometry)),variables=train.n,gap=float(test.base[1][0,0,0,0]-test.base[1][0,1,0,-1]))
-    n=cfg["div"]
-    assert train.n==check.n
-    from scipy.interpolate import CubicSpline
-    nodes=np.linspace(0.,1.,n+1)
-    def quarters(F):
-        save=F.ids;F.ids=[0]
-        M=F.basis(history[2][0],False)[0]
-        F.ids=save
-        return lambda v:one_apply(M,v,F.geometry)
-    Q=[quarters(F) for F in (fit,test)]
+    five,p5,seventeen,p17=map(read,cfg["sources"])
+    c17=dict(cfg,ids=cfg["other17"])
+    h5=[(knots_for(cfg,q),p5["level"+str(i)]) for i,q in enumerate(cfg["past"])]
+    h17=[(knots_for(cfg,q),p17["level"+str(i)]) for i,q in enumerate(cfg["base17"])]
+    def imported(i,large,history):
+        grid=h17[i][0]
+        sites=sorted(set(sum([q["knots"] for q,_ in h5+h17],[])))
+        if large:st=dict(sites=sites,az=cfg['full'],off=cfg["check"]["off"])
+        else:st=dict(sites=grid["knots"],az=2*grid['angular'],off=[0.,.219,.522,.806])
+        S=Sheet(cfg,five,grid,st,h5,False)
+        X=dict(zip(S.ids,S.base))
+        target=Dual(S,grid,not large)
+        del S
+        A=Sheet(c17,seventeen,grid,st,h17,False)
+        Y=dict(zip(A.ids,A.base))
+        if large:
+            log("CENTERS",step=i,old18=target.price(1,Y[18]),old0=target.price(1,Y[0]),new0=target.price(1,X[0]),
+                new9=target.price(1,X[9]),memory=memory(),seconds=time.monotonic()-started)
+        shifted={}
+        for r in cfg["jobs"]:
+            j=9*(r//9)
+            t=(r-j)/9.
+            P=Y[r]+(1.-t)*(X[j]-Y[j])+t*(X[j+9]-Y[j+9])
+            if large and not history:
+                log("TRANSPORT",r=r,difference=float(np.max(abs(P[0]-Y[r][0]))),old=target.price(1,Y[r]),new=target.price(1,P))
+            for w,H in history:
+                ids=A.ids;A.ids=[0]
+                Q=A.basis(h17[w][0],False)[0]
+                A.ids=ids
+                P+=one_apply(Q,H[r],A.geometry)
+            shifted[r]=P
+        target.initial=None
+        return target,shifted
     def score(q):
-        return q["peak"][0]+.004*max(0.,q["focus"][0]-.9972)+.002*max(0.,q["height"][0]+.015,q["cylinder"][0]+.031)
-    for j,(i,r) in enumerate(cfg["pairs"]):
-        index=cfg["original"].index([i,r])
-        file=Path(f"port-{index}.npz")
-        assert hashlib.sha256(file.read_bytes()).hexdigest()==cfg["arcfiles"][index]
-        data=np.load(file,allow_pickle=False)
-        assert list(data["pair"])==[i,r]
-        paths=[]
-        for F in [fit,test]:
-            ids=F.ids;F.ids=[0]
-            A,B=F.jets(data["x"],F.basis(history[1][0],False)*2)
-            F.ids=ids
-            paths.append([F.base[ids.index(i)],F.base[ids.index(r)],A,B])
-        def pose(p,t):
-            U,V,A,B=paths[p]
-            return (1-t)*U+t*V+4*t*(1-t)*(A+(2*t-1)*B)
-        child=Path("quarters-%d.npz"%j)
-        assert hashlib.sha256(child.read_bytes()).hexdigest()==cfg["subfiles"][j]
-        q=np.load(child,allow_pickle=False)
-        assert list(q["pair"])==[i,r]
-        coeff=q['x']
-        assert not coeff[0].any() and not coeff[4].any()
-        assert j==0 and [i,r]==[0,2]
-        def original_port(l):
-            return [pose(p,l/4.)+Q[p](coeff[l]) for p in (0,1)]
-        low=original_port(0)
-        origin=None;ticks=[];vertices=[]
-        for w in range(4):
-            src=Path(f"link-{w}.npz")
-            assert hashlib.sha256(src.read_bytes()).hexdigest()==cfg['linkfiles'][w]
-            dat=np.load(src,allow_pickle=False)
-            assert w==int(dat["w"])
-            xi=dat["x"];times=dat["t"]
-            assert times[0]==0 and times[-1]==1 and (np.diff(times)>0.).all()
-            if w==0:
-                origin=xi[0].copy()
-            else:assert np.array_equal(xi[0],last)
-            last=xi[-1].copy()
-            for t,v in zip(times,xi):
-                if w and not t:continue
-                x=(w+t)*.25
-                ticks.append(x)
-                vertices.append(v-(1.-x)*origin)
-        assert not np.any(vertices[-1]) and not np.any(vertices[0])
-        assert len(vertices)==44
-        def unshifted(k,p):
-            t=ticks[k]*4
-            w=min(int(t),3)
-            a=t-w
-            return (1.-a)*L[w][p]+a*L[w+1][p]
-        def position(k,x,p):
-            return unshifted(k,p)+(train if p==0 else check).apply(x)
-        L=[low]+[original_port(l) for l in range(1,5)]
-        def chord(A,B):
-            result={}
-            for t in np.linspace(0.,1.,cfg["samples"]+1):
-                F=(1.-t)*A+t*B
-                q=check.price(1,F)
-                for key in ["peak","height","cylinder","focus"]:
-                    v=q[key]
-                    if key not in result or v[0]>result[key][0]:result[key]=[v[0],float(t),*v[1:]]
-            return result
-        def allowance(difference):
-            u,v=whiten(difference,train.mult)
-            a,b,c=quad(u,v)
-            return .5*(a+c+np.sqrt((a-c)**2+2*b*b))
-        def objective(q):
-            return q['peak'][0]+.0056*max(q['focus'][0]-.99625,0.)+.025*max(0.,q['focus'][0]-.999)
-        def check_vertex(Y):
-            return check.price(1,Y)
-        previous=[position(0,vertices[0],z) for z in (0,1)]
-        drift=np.zeros(train.n);derivative=drift.copy()
-        answer=[vertices[0].copy()]
-        for k in range(1,len(ticks)):
-            t=ticks[k]
-            if k<len(ticks)-1:
-                nextPos=position(k+1,vertices[k+1],0)
-                F0=unshifted(k,0);G0=unshifted(k,1)
-                x=vertices[k].copy()
-                G=G0+check.apply(x);old=check_vertex(G)
-                log("FRESH_CHORD",k=k,t=t,peak=old['peak'],focus=old['focus'],seconds=time.monotonic()-started)
-                if k>1:
-                    for d in [drift+derivative*min(1.2,(t-ticks[k-1])/(ticks[k-1]-ticks[k-2])),drift,.63*drift]:
-                        try:
-                            Y=G0+check.apply(vertices[k]+d)
-                            q=check_vertex(Y)
-                        except ValueError:continue
-                        if objective(q)<objective(old):
-                            x=vertices[k]+d;old=q;G=Y
-                F=F0+train.apply(x)
-                for cycle,(mu,ratio,nsteps) in enumerate(cfg["solveSteps"]):
-                    if old['focus'][0]<.9968 and old['peak'][0]<.000069:break
-                    balance=max(.000057,min(.00012,ratio*old["peak"][0]))
-                    cost=np.maximum(allowance(F-previous[0]),allowance(nextPos+train.apply(x-vertices[k])-F))
-                    # Center the eigenvalue window above zero to allow the negative
-                    # chord term -t(1-t) times the differential jump Gram.
-                    allowance0=np.minimum(balance*.32,cost*.126)
-                    center=np.stack([allowance0,np.zeros_like(allowance0),allowance0])
-                    driver=Local(train,1,F,mu)
-                    for step in range(nsteps):
-                        driver.step(center+project(driver.z-center,balance-allowance0),.9931,1.67)
-                    a=driver.d;b=driver.lift(train);del driver
-                    value=objective(old);winner=None
-                    for scale in (1.,.61,.34,.18,.091,.038,.013):
-                        change=scale*a+scale**2*b
-                        test2=G+check.apply(change)
-                        q=check_vertex(test2)
-                        if objective(q)<value:
-                            value=objective(q)
-                            winner=q,change,test2,scale
-                            if scale==1. or value<.82*objective(old):break
-                        elif winner is not None:break
-                    if winner is not None:
-                        old,change,G,alpha=winner
-                        F+=train.apply(change);x+=change
-                        log("VERTEX_GAIN",k=k,cycle=cycle,scale=alpha,peak=old['peak'],focus=old['focus'],seconds=time.monotonic()-started)
-                correction=x-vertices[k]
-                derivative=correction-drift;drift=correction
-            else:
-                x=vertices[-1];F=position(k,x,0);G=position(k,x,1)
-                old=check_vertex(G)
-            answer.append(x.copy())
-            z=chord(previous[1],G)
-            log("TRUE_LINK",k=k,t=t,node=old,report=z,memory=memory(),seconds=time.monotonic()-started)
-            previous=[F,G]
-            if k in [10,20,30,43]:
-                dst=out/f"chain-{k}.npz"
-                np.savez_compressed(dst,x=np.stack(answer),t=np.array(ticks[:len(answer)]))
-                log("CHAIN_FILE",k=k,sha=hashlib.sha256(dst.read_bytes()).hexdigest(),seconds=time.monotonic()-started)
-        break
+        a=q["peak"][0]
+        b=max(0.,q["focus"][0]-.996)
+        c=max(0.,q["height"][0]+.012,q["cylinder"][0]+.02)
+        return a+.005*b+.004*c+.015*max(0.,b-.0032)
+    history=[]
+    for level,i in enumerate(cfg["stages"]):
+        train,small=imported(i,False,history)
+        check,large=imported(i,True,history)
+        H={}
+        log("TRANSFER_AT",level=level,variables=train.n,sites=int(np.prod(check.shape)),memory=memory(),seconds=time.monotonic()-started)
+        for r in cfg["jobs"]:
+            F=small.pop(r)
+            G=large.pop(r)
+            x=np.zeros(train.n)
+            old=check.price(1,G)
+            log("GAP_START",level=level,r=r,report=old)
+            for cycle,(mu,ratio,nstep) in enumerate(cfg["stepsets"][level]):
+                peak=old["peak"][0]
+                goal=max(.00000245,min(ratio*peak,.001))
+                drv=Local(train,1,F,mu)
+                for _ in range(nstep):
+                    drv.step(project(drv.z,goal),.991,1.6)
+                a,b=drv.d,drv.lift(train)
+                del drv
+                value=score(old);win=None
+                for scale in (1.,.58,.32,.18,.085,.037,.015,.005):
+                    change=scale*a+scale*scale*b
+                    Y=G+check.apply(change)
+                    try:q=check.price(1,Y)
+                    except ValueError:continue
+                    if score(q)<value:
+                        value=score(q)
+                        win=q,Y,change,scale
+                        if scale==1. or value<.72*score(old):break
+                    elif win is not None:break
+                if win is not None:
+                    old,G,change,alpha=win
+                    x+=change
+                    F+=train.apply(change)
+                    log("GAP_GAIN",level=level,r=r,cycle=cycle,alpha=alpha,peak=old["peak"],focus=old["focus"],seconds=time.monotonic()-started)
+            H[r]=x
+            log("GAP_END",level=level,r=r,report=old,memory=memory(),seconds=time.monotonic()-started)
+        history.append((i,H))
+        dst=out/f"onto-five-{level}.npz"
+        np.savez_compressed(dst,**{f"layer{w}-id{r}":d[r] for w,d in history for r in cfg["jobs"]})
+        log("TRANSFER_FILE",level=level,sha=hashlib.sha256(dst.read_bytes()).hexdigest(),seconds=time.monotonic()-started)
+        del train,check,F,G,win,small,large
 if __name__=="__main__":main()
