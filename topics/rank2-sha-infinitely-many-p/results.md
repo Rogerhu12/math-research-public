@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3316（Primitive reductions of one genuine Heegner translate have a unique rational mark and read the full two-sided CM division ray）**。一个实际 Heegner 平移在给定本原约化阶仅有一枚有理标记，并可同时强制两侧 CM 除点域中的分裂精度。[完整证明](results/R3316-primitive-reductions-of-one-genuine-heegner-translate-have-a-unique-rational-mark-and-read-the-full-two-sided-cm-division-ray.md)。
+
 - **R3315（All original Stickelberger division fields descend from one-sided unramified strict Kummer extensions of the two fixed rational points）**。原整点的所有通常除点域从两条固定原点的单侧严格 Kummer 扩张下降。[完整证明](results/R3315-all-original-stickelberger-division-fields-descend-from-one-sided-unramified-strict-kummer-extensions-of-the-two-fixed-rational-points.md)。
 
 - **R3314（Supersingular inert-mark minima and independent exact CM central values along the same prime arithmetic progressions at distinct study primes）**。有限平坦比较把达到局部基线的最少标记数和精确行分布扩到超奇异素数。有限多研究素数的命中率在同一等差素数列和可容的有限复杂度星座中仍独立。[完整证明](results/R3314-supersingular-inert-mark-minima-and-independent-exact-cm-central-values-along-the-same-prime-arithmetic-progressions-at-distinct-study-primes.md)。

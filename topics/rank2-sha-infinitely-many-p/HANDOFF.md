@@ -30,10 +30,6 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 
 ## 新增数学结论
 
-### R3310：The exact single CM Selmer length, the least number of inert marks attaining the local lower bound and the density of the true two-prime minima
-
-一枚真实 CM 中心扣除各惰标记的分量长后，余量乘分歧指数等于完整通常长度。达到基线的最少标记数等于原残余 Selmer 维数，双惰标记达到时两条残余行恰张成且原 Sha[p] 为零。[完整证明](results/R3310-the-exact-single-cm-selmer-length-the-least-number-of-inert-marks-attaining-the-local-lower-bound-and-the-density-of-the-true-two-prime-minima.md)。
-
 ### R3311：The complete affine Galois group of the usual division points of the original Stickelberger numerator and one fixed split prime selecting its smallest field
 
 真 Stickelberger 整点的通常全除点纤维有完整仿射群，平移在单一 CM 线上，交换子群阶为原严格接触深度的余量。[完整证明](results/R3311-the-complete-affine-galois-group-of-the-usual-division-points-of-the-original-stickelberger-numerator-and-one-fixed-split-prime-selecting-its-smallest-field.md)。
@@ -53,3 +49,7 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 ### R3315：All original Stickelberger division fields descend from one-sided unramified strict Kummer extensions of the two fixed rational points
 
 原整点的所有通常除点域从两条固定原点的单侧严格 Kummer 扩张下降。[完整证明](results/R3315-all-original-stickelberger-division-fields-descend-from-one-sided-unramified-strict-kummer-extensions-of-the-two-fixed-rational-points.md)。
+
+### R3316：Primitive reductions of one genuine Heegner translate have a unique rational mark and read the full two-sided CM division ray
+
+一个实际 Heegner 平移在给定本原约化阶仅有一枚有理标记，并可同时强制两侧 CM 除点域中的分裂精度。[完整证明](results/R3316-primitive-reductions-of-one-genuine-heegner-translate-have-a-unique-rational-mark-and-read-the-full-two-sided-cm-division-ray.md)。
