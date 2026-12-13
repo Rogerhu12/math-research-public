@@ -4,11 +4,11 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 357d8334228cb5d8a1785d240fc5eaafb9ea2d69
+Latest README comparison: dd769c3fce3af9d2948ca3cdb983d761b32e54cd
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/4a39b88ba6fbb37a307a4a80499e4afbc0344ae3/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
-唯一未完成项是第 5 条。各序列分别固定初面、度量、材料和时域，目标整球整时 .01 ppb。B 初面 R3231、R3279 十级九次真峰下降，R3338 全时厚度齐，末档 .625<E<.796 ppb。R3342 末五级共同十七个运动邻域中十五达标，R3334 [.697,.703125] 整段达标，.972、1 仍超标。R2698 另一初面保二十四姿，R3217 中央达标闭弧覆盖 [.675907,.731015625]，R3185 另有一弧达标，R3358 动态位移版整程 4.03<E<8.572 ppb。R2151 原球网格 R2163，R3116 的 393 钟 <2.01889939 ppb。R3002、R3018、R3127 各自的度量互异，见缺口清单。
+唯一未完成项是第 5 条。各序列分别固定初面、度量、材料和时域，目标整球整时 .01 ppb。B 初面 R3231、R3279 十级九次真峰下降，R3338 全时厚度齐，末档 .625<E<.796 ppb。R3342 末五级共同十七个运动邻域中十五达标，R3334 [.697,.703125] 整段达标，.972、1 仍超标。R2698 另一初面保二十四姿，R3221 达标闭弧覆盖 [.675907,.73546875]，R3358 动态位移版整程 4.03<E<8.572 ppb。R2151 原球网格 R2163，R3116 的 393 钟 <2.01889939 ppb。R3002、R3018、R3127 各自的度量互异，见缺口清单。
 
 
 
@@ -45,3 +45,5 @@ Latest README comparison: 357d8334228cb5d8a1785d240fc5eaafb9ea2d69
 [R3370](results/R3370-a-two-scale-test-across-transverse-parabolic-arcs.md) 以抛物核线横截零曲率弧替代标线的半阶模。用两尺度平衡势排除零曲率带的正集中项。
 
 [末两钟压力试验](notes/2026-12-13-terminal-log-determinant-tests.md) R2707 上增加 64、76 角槽后训练量仍超标，两独立网回放均变差。
+
+[R3221](results/R3221-joining-the-last-quartic-beyond-the-native-knot.md) R2698 达标弧由 $t_9-2^{-51}$ 接至 $t_*+2^{-51}$，腰标半距严格降 $>.03931$，保二十四姿及 R3358 整程界。
