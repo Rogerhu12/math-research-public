@@ -355,3 +355,5 @@
 2026-12-13 12:56:14 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R3101。次数 $N=p^b$ 且同判别式的一族仿射域，两两分解型差异密度的最小正值为普遍锐界 $2/N^2$。可无限提升且两两取等的最大族有 $p^{1+\operatorname{corank}\Sha[p^\infty]}$ 个域。原两半域的差异密度由 $k_p$ 精确给出。
 
 2026-12-13 12:56:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R3102。固定 $389\mathrm a1$ 在 $\mathbf Q(\sqrt{-p})$ 有 $\gg p^{1/1057-\epsilon}$ 个未分歧单位支，允许同时对固定分裂理想的 Frobenius 做整 Laurent 多项式检验。普通非异常时二维塔全部相应中心非零。
+
+2026-12-13 12:56:23 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R3103。原 Artin 和 Eisenstein 两行在连通逆权乘全部有限野字符处的值，合起来在 $\overline{\mathbf Q}$ 上线性无关。原普通点商在所有这些点超越。
