@@ -428,3 +428,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-13 06:06:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[17姿第八层](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md) 74.7万变量，70.8万足共谱抽样40.6484–40.7027 ppm、焦.994801，续离网及真峰。 归拢[此前开口](notes/2026-12-13-036-open-moving-reference-and-two-flat-collars.md)。改 .github/workflows/arclength-oval-direct-physical-positions.yml 恢复七层17姿实场，另读中央姿同求奇偶前两项。
 
 - 2026-12-13 06:09:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整带有限点实控](results/R940-an-exact-belt-control-of-finitely-many-exit-positions-and-frames-with-unchanged-end-metrics.md) 固入口和双端度量，带内单一调节使互异材角任给时刻各点的位置与标架六分量同时开调，半径≥cε³。续同角异时与整缝。
+
+- 2026-12-13 06:10:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [D 五面真物跨盘门](results/R940-a-cross-disk-test-forces-seventeen-percent-strain-or-eight-missing-balls-at-the-outer-shoulder.md) 保腰与x臂两标误差>.17；换八盘须在每象限的17探足中空出至少一足的.18闭球。续改物。
