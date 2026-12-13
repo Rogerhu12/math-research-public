@@ -411,3 +411,5 @@
 - R940 已证明 [只改共同内禀喷](results/R940-one-shared-intrinsic-jet-removes-the-finite-stresses-with-power-bounds-near-coinciding-poses.md) 固定各姿自由Cauchy喷，单一g高喷可消任有限应力；一处形式非零子式给整个分向紧区幂次逆。续实闭共振球。
 
 - R940 已证明 [第四极的整方位纬圈门](results/R940-a-true-old-screw-foot-limits-the-complete-axial-cap-on-the-fourth-pole.md)末姿.87/.866/.83分别排轴心3°/3.45°/7.1°；旧初真内心已迫D₀/10>.83。
+
+- R940 已证明 [任意有限多真闭等距球](results/R940-arbitrarily-many-pairwise-noncongruent-exact-embeddings-of-a-single-thick-sphere-metric.md) 任n可造一个g有n个两两不全等C²闭球嵌入，直径<2.80、管≥.34，偶n对姿材>.90e、像正。e须小且依n，非连续族。续消n依赖和增幅。
