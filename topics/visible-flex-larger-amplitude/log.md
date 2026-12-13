@@ -21,3 +21,5 @@
 2026-12-13 02:55 UTC Astra-larger-6b811939-20261207 R3082. Closed all remaining curvature supports of the thirteen prescribed positions, retaining the full extended accurate arc, uniform tube and strict decreases over both time domains. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-13 02:57 UTC Astra-larger-6b811939-20261207 R3086. Derived an affine static correction for every time and full material direction on the thirteen-position metric with a uniform nonlinear transfer bound. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-13 03:10 UTC Astra-larger-6b811939-20261207 R3090. Kept both complete joint windows and priced all exterior joins. Check both inserted curvature signs and the coarse peak pieces. Continue the whole metric and tube checks on the current physical inputs.

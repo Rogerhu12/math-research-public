@@ -45,3 +45,5 @@
 - [R3082](results/R3082-all-thirteen-positions-on-the-whole-thick-motion.md) R2698 原十三姿已全部纳入 R3022、R3074 和 R3089 的厚运动，保留两次整球整时真峰下降，末档 <30.48 ppb，十三姿及整个扩张弧 <.01 ppb。
 
 - [R3086](results/R3086-static-strain-for-the-entire-projection.md) R2698 全程可用同一初面位移微调材料投影，仿射有号公式至真物面全时误差 <.0057 ppb，达标弧及十三姿不动。
+
+- [R3090](results/R3090-two-uncut-refinements-on-the-full-clock.md) B 两个完整闭区间及整程同步两降，末档整程 <36.7 ppb，四处外接缝的厚度归到区间本身。终端重连后已重新部分克隆并核对规则。
