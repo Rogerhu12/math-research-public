@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：2d6bd95326e62dfe60593091fbf28258e78511da
+最近读过的提交：b8adf037aaf592ddea712acd5b8aac97f19a9b3a
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 
 ## 新增数学结论
 
-### R3307：The density of zero reductions of the original graph vertices detects the entire usual primary and the exact central multiplicity
-
-对一个真正图顶点在指定分裂 Frobenius 开集上的零约化求密度。某一固定子开集的零约化密度为 O(p⁻ᵇ) 当且仅当原整个通常主部有限。[完整证明](results/R3307-the-density-of-zero-reductions-of-the-original-graph-vertices-detects-the-entire-usual-primary-and-the-exact-central-multiplicity.md)。
-
 ### R3308：A uniform two-point denominator gcd bound on the original CM curve from the independently checked four-term height inequality
 
 以所引四坐标 sharp higher abc 为输入，在原曲线上得随底域变化的两点分母最大公因子上界；固定有限秩群中例外由有限多个点及椭圆子群平移覆盖。[完整证明](results/R3308-a-uniform-two-point-denominator-gcd-bound-on-the-original-cm-curve-from-the-independently-checked-four-term-height-inequality.md)。
@@ -53,3 +49,7 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 ### R3312：Asymptotically all primitive denominator weight at a specified CM order is simple and the other original point has unbounded residual order
 
 在指定 CM 湮灭理想，单重本原分母占渐近全部权重，并可要求另一独立原点模第一点所生模的阶趋于无穷。保留所引高度输入。[完整证明](results/R3312-asymptotically-all-primitive-denominator-weight-at-a-specified-cm-order-is-simple-and-the-other-original-point-has-unbounded-residual-order.md)。
+
+### R3313：The complete prime-conductor second symbol is one fixed semiabelian Frobenius determinant times the same local scalar without any reduction-group exclusions
+
+固定原曲线按两有理点作双环面 Poincaré 扩张及两个整提升。对任意 $p^a\mid q-1$，整个二阶整数符号等于 R3309 同一标量乘这个固定 1-动机上的四阶 Frobenius 行列式。约化群不需任何条件，含惰性导子及 $\Phi-1$ 部分奇异的全部深度。在满分裂端恰为 Weil 对数平方，另一端为约化群阶乘环面行列式。[完整证明](results/R3313-the-complete-prime-conductor-second-symbol-is-one-fixed-semiabelian-frobenius-determinant-times-the-same-local-scalar-without-any-reduction-group-exclusions.md)。

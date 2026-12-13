@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3313（The complete prime-conductor second symbol is one fixed semiabelian Frobenius determinant times the same local scalar without any reduction-group exclusions）**。固定原曲线按两有理点作双环面 Poincaré 扩张及两个整提升。对任意 $p^a\mid q-1$，整个二阶整数符号等于 R3309 同一标量乘这个固定 1-动机上的四阶 Frobenius 行列式。约化群不需任何条件，含惰性导子及 $\Phi-1$ 部分奇异的全部深度。在满分裂端恰为 Weil 对数平方，另一端为约化群阶乘环面行列式。[完整证明](results/R3313-the-complete-prime-conductor-second-symbol-is-one-fixed-semiabelian-frobenius-determinant-times-the-same-local-scalar-without-any-reduction-group-exclusions.md)。
+
 - **R3312（Asymptotically all primitive denominator weight at a specified CM order is simple and the other original point has unbounded residual order）**。在指定 CM 湮灭理想，单重本原分母占渐近全部权重，并可要求另一独立原点模第一点所生模的阶趋于无穷。保留所引高度输入。[完整证明](results/R3312-asymptotically-all-primitive-denominator-weight-at-a-specified-cm-order-is-simple-and-the-other-original-point-has-unbounded-residual-order.md)。
 
 - **R3311（The complete affine Galois group of the usual division points of the original Stickelberger numerator and one fixed split prime selecting its smallest field）**。真 Stickelberger 整点的通常全除点纤维有完整仿射群，平移在单一 CM 线上，交换子群阶为原严格接触深度的余量。[完整证明](results/R3311-the-complete-affine-galois-group-of-the-usual-division-points-of-the-original-stickelberger-numerator-and-one-fixed-split-prime-selecting-its-smallest-field.md)。
