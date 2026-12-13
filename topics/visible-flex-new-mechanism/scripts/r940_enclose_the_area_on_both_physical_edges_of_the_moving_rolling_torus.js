@@ -1,6 +1,6 @@
 "use strict";
 const {envelope}=require("./r940_free_a_curved_diagonal_face_through_the_entire_closed_rolling_torus_motion.js");
-const H=2.12,C=2.012,A=2.0142,S=1.001,pi=3.141592653589793,target=31.065;
+const H=2.12,C=2.012,A=2.0142,S=1.001,pi=3.141592653589793,defaultTarget=31.065;
 const lo=Math.min,hi=Math.max,rt=Math.sqrt,abs=Math.abs;
 function wide(l,h){
   const e=1e-13*(1+hi(abs(l),abs(h)));
@@ -24,8 +24,9 @@ function atan(z) {
   y*=x;if(b>.414)y+=pi/4;if(a>1)y=pi/2-y;
   return z<0?-y:y;
 }
-function setup(t,T,side,plane) {
-  const box=envelope(t,T,side);
+function setup(t,T,side,plane,model={}) {
+  const belt=model.belt??.015;
+  const box=(model.envelope??envelope)(t,T,side);
   const {x,y,m,M,d,D,c,B,k,K}=box;
   let o=[k,K],u=wide(x.x+.005,x.X+.005);
   if(plane)({o,u}=plane(t,T,box,{o,u,wide,sub,add,mul,I}));
@@ -35,7 +36,7 @@ function setup(t,T,side,plane) {
      slope:div(wide(a.x-A,a.X-A),wide(H-a.Z,H-a.z))};
   }
   const xx=axial(x),yy=axial(y),qO=root(add(one,sq(o))),qD=root(add(one,sq(r)));
-  if(!(o[0]>.035&&o[1]<.64&&det[0]>.58&&m>.44&&M<.84&&ab(w)<.32&&x.X<5.15&&y.X<5.15&&xx.slope[1]<50&&yy.slope[1]<50))throw Error("range");
+  if(!(o[0]>.035&&o[1]<.64&&det[0]>.58&&m>.433&&M<.84&&ab(w)<.32&&x.X<5.15&&y.X<5.15&&xx.slope[1]<50&&yy.slope[1]<50))throw Error("range");
   function curve(a,j,z) {
     if(!j)return [a.a,zero,1];
     if(j===2)return [add(I(A),mul(sub(I(H),z),a.slope)),sc(a.slope,-1),1];
@@ -44,7 +45,7 @@ function setup(t,T,side,plane) {
     return [add(a.a,sub(I(C),f)),div(v,f),1-S/C];
   }
   function data(j,k,z,flat=false) {
-    const [X,P,sX]=curve(xx,j,z),[Y,Q,sY]=curve(yy,k,z),V=flat?b:add(b,mul(w,sq(sub(z,I(.015))))),W=flat?zero:sc(mul(w,sub(z,I(.015))),2);
+    const [X,P,sX]=curve(xx,j,z),[Y,Q,sY]=curve(yy,k,z),V=flat?b:add(b,mul(w,sq(sub(z,I(belt))))),W=flat?zero:sc(mul(w,sub(z,I(belt))),2);
     const xo=div(sub(u,X),o),xd=sub(V,mul(r,X)),oy=sub(u,mul(o,Y)),dy=div(sub(V,Y),r);
     const od=div(sub(V,mul(r,u)),det),dd=sub(u,mul(o,od));
     return {flat,X,Y,P,Q,sX,sY,W,xo,xd,oy,dy,od,dd};
@@ -93,7 +94,7 @@ function setup(t,T,side,plane) {
   }
   function rim() {
     const top=data(2,2,I(H)),[x,y,p,q]=faces(top);
-    const area=sc(add(sc(add(x,y),A),add(mul(u,p),mul(add(b,sc(w,(H-.015)**2)),q))),.5);
+    const area=sc(add(sc(add(x,y),A),add(mul(u,p),mul(add(b,sc(w,(H-belt)**2)),q))),.5);
     function slope(a){return wide(pi/2-atan(a.slope[1]),pi/2-atan(a.slope[0]))}
     const az=div(top.W,qD);
     const planes=add(mul(x,slope(xx)),mul(y,slope(yy)));
@@ -101,7 +102,7 @@ function setup(t,T,side,plane) {
     let corners=zero;
     for(let j=0;j<2;j++){
       const a=j?yy:xx,d=j?[box.y.lo,box.y.hi]:[box.x.lo,box.x.hi];
-      const h=a.z,V=add(b,mul(w,sq(sub(h,I(.015)))));
+      const h=a.z,V=add(b,mul(w,sq(sub(h,I(belt)))));
       const other=j?xx:yy;
       let value;
       if(h[1]<other.z[0])value=curve(other,1,h)[0];
@@ -139,8 +140,8 @@ function setup(t,T,side,plane) {
   let cells=0,mixed=0;
   function integral(precision) {
     const flat=data(0,0,zero,true);
-    let acc=add(rim(),sc(evaluate(flat,modes(flat)),.015));
-    const xs=[I(.015),xx.h,xx.z,I(H)],ys=[I(.015),yy.h,yy.z,I(H)];
+    let acc=add(rim(),sc(evaluate(flat,modes(flat)),belt));
+    const xs=[I(belt),xx.h,xx.z,I(H)],ys=[I(belt),yy.h,yy.z,I(H)];
     for(let j=0;j<3;j++)for(let k=0;k<3;k++){
       const l=mx(xs[j],ys[k]),h=mn(xs[j+1],ys[k+1]),length=mx(zero,sub(h,l));
       if(length[1]===0)continue;
@@ -165,13 +166,14 @@ function setup(t,T,side,plane) {
   }
   return integral;
 }
-function certify(n=1024,plane,first=0){
+function certify(n=1024,plane,first=0,model={}){
+  const target=model.target??defaultTarget;
   let total=0,mixed=0,smallest=1,leaves=0,maxCells=0,intervals=0;
   const ranges=[[1e9,-1e9],[1e9,-1e9]];
   function bound(t,T,side) {
     intervals++;
     const precision=lo(.025,40*(T-t));
-    const {acc:[low,high],cells,mixed:m}=setup(t,T,side,plane)(precision);
+    const {acc:[low,high],cells,mixed:m}=setup(t,T,side,plane,model)(precision);
     if(!(low>20&&high<45&&cells<20000))throw Error([t,T,side,cells,low,high].join(","));
     if(side===1?high>target-.0001:low<target+.0001) {
       if(T-t<1e-7)throw Error("unresolved");
