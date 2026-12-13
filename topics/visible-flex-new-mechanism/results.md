@@ -477,3 +477,5 @@
 - R940 已证明 [有限弦球分量](results/R940-exact-thick-components-from-finite-chord-and-ball-tests-with-no-distances-to-integrate.md) 固定H有理样点仅检双向三次弦价、点法球；各级H分量的逆极限正是同g厚C¹,¹等距分量。宏观两姿无需跨层相容。续反向恢复全时。
 
 - R940 已证明 [有限点到全时光滑球](results/R940-a-linear-lift-of-every-finite-thick-component-to-whole-smooth-movies.md) 网半径l³，弦容差l³、法球l⁴，固定线性卷积直接给整球误O(l²)和管损O(l^(2/3))，可钉住中球。续压缩有限条件。
+
+- R940 已证明 [冻结电影的有理有限图](results/R940-one-finite-rational-graph-per-scale-for-the-whole-frozen-time-problem.md) 单个固定H，任意细图有两条达标链 ⇔ 厚等距分量达标 ⇔ 固定g全时误趋零（宏量容消失损）。有理分片提升，整边误O(n⁻²)。缺实达标链。
