@@ -466,3 +466,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - R940 已证明 [任有限时刻真开片精确接入](results/R940-matching-whole-open-exit-patches-at-any-finite-set-of-times-on-one-negative-belt.md) 一套固定度量，出口整弧自由给两条二形函数与一点位姿；负带双向唯一性付开片。全时段变动部分仍共g，余连续时缝。
 
 - 已证明 [D 七附帽双极反序](results/R940-seven-lateral-disks-balance-area-and-total-mean-curvature-throughout-a-large-exact-endpoint-reversal.md) 新闭球D₀<9.976，R>1，材>3.005、像>.63；端点逐点精确同度量，全时总均曲和每点面积均恒，七口轮换和双峰补偿解两标量，仍欠中间谱。
+
+- R940 已证明 [整弧全时真接合](results/R940-exact-full-time-attachment-on-arbitrarily-many-open-arcs-of-one-negative-annulus.md) 任意多个分离开片全时独立给，原负环同g、两侧真接合；两转轴消元给六维满秩，允许两边响应，仍欠外回带。
