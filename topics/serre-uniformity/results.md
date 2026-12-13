@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-a-common-involution-coset-in-all-bounded-adelic-quotients**](results/R2119-a-common-involution-coset-in-all-bounded-adelic-quotients.md) 已证明。任意小归一化值 ψ 加多项式导子的实际乘积 λ、Wλ≥X^ν，在所有有界次多项式判别式射影分点商中，ψ=λ=−1 的共同陪集全为平方一，公共核阿贝尔。模数可含全部检测素数，线性商模中心亦然
+
 - [**R2119-a-second-order-obstruction-from-the-integral-ramified-central-symbol**](results/R2119-a-second-order-obstruction-from-the-integral-ramified-central-symbol.md) 已证明。角向第一提升核 K 在中央扭符号 Z 的约化零化子上满足任意提升 xyZ∈p²T。由积分双 Shintani 配对得维数≤Smith 阶至少二的数目加阶一数目的一半向下取整
 
 - [**R2119-why-the-ordered-four-block-test-duplicates-the-half-line-test**](results/R2119-why-the-ordered-four-block-test-duplicates-the-half-line-test.md) 已证明。纠正四块检验的独立性预期。满级对称基下的单线测试落在二次剩余自对偶码，两个相邻半和恒为 0 和原半和。p 的首项匹配保 Weil 配对，故原比较自动推出两列比较
