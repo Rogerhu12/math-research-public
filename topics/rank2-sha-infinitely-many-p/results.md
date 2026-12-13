@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2897（The nonscalar curvature at inert study primes and a uniformly bounded residual defect at arbitrary angular depth）**。惰性处单轴算子的 $p$ 次幂减自身为显式中心元 $Z$。若两水平比不在素域且 $\bar\ell(p)\ne0$，则任意深度的剩余核维数至多 $p-1$，并无损恢复低一层整个剩余投影。一般核维数由 $Z$ 在 $X^p$ 的精确阶给出，所需条件有正密度。[完整证明](results/R2897-the-nonscalar-curvature-at-inert-study-primes-and-a-uniformly-bounded-residual-defect-at-arbitrary-angular-depth.md)。
+
 - **R2896（An integral retraction of the original Poincaré biextension on a fixed diagonal Shimura quotient）**。换位曲线的固定同余盖上，将两份来源以同一个覆叠变换平移再张量，原 Poincaré 双扩张降至对角商并在极化对偶上由固定正倍数整收回。[完整证明](results/R2896-an-integral-retraction-of-the-original-poincare-biextension-on-a-fixed-diagonal-shimura-quotient.md)。
 
 - **R2895（The actual native Kummer extensions at prime-power indices and their exact inertia at the ordinary prime）**。固定多枚素幂深度和余因子，几乎所有强素 $q$ 的原生 Kummer 扩张由真实外因子惯性生成满秩。两枚 $q$ 位的分解群却是全分歧单循环，阶恰 $q^{(h-\tau_q)_+}$，由普通一导乘显式向量生成。[完整证明](results/R2895-the-actual-native-kummer-extensions-at-prime-power-indices-and-their-exact-inertia-at-the-ordinary-prime.md)。
