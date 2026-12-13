@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：7ca8d8933477c29be005a9ee2fedb4dab125431b。
+最近已读公开根与本题 README 的提交：2e6dc2ca9e729fed544ce1e678237fa75c385470。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -14,7 +14,7 @@
 
 [142段全时全材148 ppm](results/R940-a-complete-142-piece-closed-motion-at-148-ppm-with-marked-change-above-0-3000607.md) 真43线段换首隙重接28三次，另729108160叶过，D₀<2.98768、管≥.298773；末邻几乎处处材>.3000607D₀且像正。续新物和冻结精化。 [固定中球全时非线性下降](results/R940-whole-time-nonlinear-descent-and-loss-of-C2-compactness-at-a-positive-floor.md) 严几何余量下若高峰单姿C²序列紧则极限零，不限解析、星形或接触，免时间模。仍需构造该列并验精化。
 
-[实二次时窗](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 半径.315，一阶峰.00033394，整时间系数上界在330408点支撑比例.00056739。焦为限。续三次联合和大幅。
+[实三次联合](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 一阶降至.0002983，末采样D达3.15476，.315焦检不足，时间窗缩小。续按实径拟合。
 
 [十七姿四隙](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 实三次24次升阶采点界125至278 ppm，焦全超。续分隙改中点。 [峰线碰撞二择](results/R940-only-collisions-of-peak-directions-matter-in-the-compact-spatial-limit.md) 严余量正极限须同一空间方向正负峰互换，或双号处逼近同号峰线分叉；斜交两线仍可解。续紧性实证。 [前项](notes/2026-12-13-1920-open-patches-and-a-new-seventeen-position-fit.md)。
 
