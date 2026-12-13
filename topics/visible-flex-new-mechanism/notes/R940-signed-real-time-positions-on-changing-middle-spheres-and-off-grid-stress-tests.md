@@ -31,3 +31,35 @@ The position fields use step-{level}-{step}.npz. SHA-256 values for the respecti
 - step-0-20.npz 64c5a8b2bf494c7e987c5fb09848276f339a0679cc6859d773ea5d296ae306ea
 - velocity-1.json 7182184af1b2ba3f9dcd1c650f9d0db81395ccfbd717c3b21b08a7d1d9704aa0
 - step-1-20.npz 442d59660168803ec5a590aaaa767ddba007e29882a340dc26257f01ec4a65d6
+
+## The signed equatorial price, three resonant inputs and an oblate input
+
+**Numerical evidence.** [Signed elevation and polar alignment test](https://github.com/Rogerhu12/math-research-public/blob/ef8ce4c6a1873cf8f57130ccb31c177960cfc7e8/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/ef8ce4c6a1873cf8f57130ccb31c177960cfc7e8/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49142681888, archive 16688233602 SHA-256 6dec9f4a99bd1a7acb7906e6bcdf8ca3f59c40592c8c4b6465e6d7b29012a074. Use the same reflected quintic basis and free meridian-speed objective as in [the earlier four odd inputs](./R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) but this time select the waist itself and impose the actual height change, initially in the negative direction. The meshes use thirds and sixths of 42 meridian and 26 angular spans. In branch 2 the rotational reference is replaced by the explicit oblate spheroid with radii 1 and .69 before taking the position derivatives used in fitting. The q and the turning data in that branch's ORIGIN line are unused diagnostics of the overwritten seed.
+
+On the 39564 checks of each saved surface use the [signed test](../results/R940-signed-height-across-the-alternating-waist-under-all-rigid-alignments.md) with the near-polar axis orbit at the last sampled radial row. The scan is restricted to $h\ge0$ and $h+2k\ge0$. Divide by twice the sampled maximum radius in all marked and barrier columns. The table includes the attaining blocks of the selected waist ratio and the scanned estimate in each branch, followed by the last relaxed fit.
+
+| seed | block | waist | scanned | improper barrier | focal | peak ppm |
+|---|---|---|---|---|---|---|
+| 0 | 5 | 0.0540127 | 0.1075451 | 0.5735523 | 0.0963773 | 2268.6335497 |
+| 0 | 9 | 0.0167931 | 0.0336278 | 0.5748317 | 0.0956179 | 130.5777301 |
+| 1 | 5 | 0.0509829 | 0.0993445 | 0.5746549 | 0.0363720 | 2034.4673739 |
+| 1 | 9 | 0.0002772 | 0.0005121 | 0.4978104 | 0.0962742 | 9.2709997 |
+| 2 | 5 | 0.0535563 | 0.1103040 | 0.5723303 | 0.0976317 | 1998.8903626 |
+| 2 | 9 | 0.0349619 | 0.0765212 | 0.5708134 | 0.1001214 | 32.3309308 |
+| 3 | 5 | 0.0536128 | 0.1066389 | 0.5708706 | 0.0834152 | 2140.8965799 |
+| 3 | 3 | 0.0485238 | 0.1073943 | 0.5725153 | 0.0799075 | 1441.6088514 |
+| 3 | 9 | 0.0026225 | 0.0049854 | 0.5742230 | 0.0868259 | 35.7980650 |
+
+No improving branch drives the waist height itself to the necessary range. The largest selected fraction is .054013, while the largest scan is .110304 on the oblate branch. Of the doubled tests with focal ratio at least .1, the highest scan is .0828542 at about 106.515 ppm. The challenge here is the physical metric and curvatures, with ample margin against improper alignments. The barrier, as well as all radii here, remains a sampling diagnostic. These inputs do not verify a material slide with the required proportions.
+
+SHA-256 values for the listed positions
+
+- position-0-5.npz f438d302e25e56f0719f6cf6eddba8299d65c7eb7f65ab9554b1860ecdbe6fce
+- position-0-9.npz 8671d6c0ed768822287627f99c2e63a405a2498126225150135dc7f77db0d39d
+- position-1-5.npz 8c9f957ff901d456c2cffa65f52a471914176f8766b635542ccccea22731e56f
+- position-1-9.npz ffc333fe3393e6d9e27701fc7d3297c934aef5bd127370cc64c43c9c2403a5e6
+- position-2-5.npz 5539eef239013fc03a74e352b109159e43af3f3ea727f523d3c02f646974dc5e
+- position-2-9.npz 858bf8f1e83a1d8a07c4cbe048375c0eef48eb03a26457e58fb21c62fd66258b
+- position-3-5.npz 888ceba8742cd17f9b5260ad52a95af95f06aca557e8257e1297f8b58174c83d
+- position-3-3.npz 20a104511f65a1c7f6b106deb0befab3613e076e13d76a03acc266bca3737fce
+- position-3-9.npz bfdf6463a071c96c5fcee3cf6248c9a38fab52334a75f9444ee287a7d9763f9e

@@ -436,3 +436,5 @@
 - 2026-12-13 17:57:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[同时改中姿和速度](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 120角一阶降至.000533，中心焦1.174，位移一导过22。续锁焦和速度一导。
 
 - 2026-12-13 18:03:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 [共靶行列式公式](results/R940-a-common-metric-by-pairwise-determinants-and-one-scalar-test-per-two-pairs.md) 任紧姿集两两半正定外每两对仅一标量，免搜方向和拟心。真四向活跃时显式唯一靶。续实面。
+
+- 2026-12-13 18:03:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[升腰四支](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 最高腰.054013，扁球全扫.110304，焦过者至.0828542且仍106 ppm。续改轮廓。
