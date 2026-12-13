@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2927（Square-root rank of the actual same-sign Steinberg tangent on two sets of parallel norm-prime arrows）**。同号增广计算中的真实 Steinberg 一阶交叉配对在两组平行素范数箭头上至少有常数乘 $\sqrt q$ 个单位初等因子，两个符号均成立。[完整证明](results/R2927-square-root-rank-of-the-actual-same-sign-steinberg-tangent-on-two-sets-of-parallel-norm-prime-arrows.md)。
+
 - **R2926（One minimal principalizing field and the full unramified elliptic augmentation at every division depth）**。对真实相容通常覆盖可固定一个最小次数主化域 $K$ 及正规闭包 $L$，每个迹根层的类群分别真满射 $E[p^a]$ 及其 $n-1$ 份，逆限给出整 Tate 模增广未分歧扩张。[完整证明](results/R2926-one-minimal-principalizing-field-and-the-full-unramified-elliptic-augmentation-at-every-division-depth.md)。
 
 - **R2925（The exact weight-one quotient without mutual splitting and a simultaneous sign average at every squarefree level）**。完全去掉互相角分裂条件。令 $w_i=\prod_{j\ne i}(1+h_j(\pi_i)z_j)-1$，则一次水平的指定权一空间的远处 Hecke 代数精确由 $z_i^2=z_iw_i=w_i^2=0$ 给出。全符号平均实现所有关系，水平主部为原平移表像乘单位。两素混合层恰保留双向分裂深度的最小值。[完整证明](results/R2925-the-exact-weight-one-quotient-without-mutual-splitting-and-a-simultaneous-sign-average-at-every-squarefree-level.md)。
