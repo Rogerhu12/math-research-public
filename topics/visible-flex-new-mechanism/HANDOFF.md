@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：6bb0891aabb1b94bfff96d17247d19a93b67a3e9。
+最近已读公开根与本题 README 的提交：49ea962796fd46e7c9c17302c6655b60cdd13e2a。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -16,7 +16,7 @@
 
 [实二次时窗](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 半径.315，一阶峰.00033394，整时间系数上界在330408点支撑比例.00056739。焦为限。续三次联合和大幅。
 
-[十七姿再拟](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 620256点32.53751 ppm，峰转站2与11在.1782649，材比采样.30019。续换实基和钟。 [弯曲渐近弧必带直纹条](results/R940-a-curved-asymptotic-arc-with-an-orthogonally-ruled-strip-at-a-stalled-peak.md) 无双饱和开片时最远支撑点任近有H=0渐近弧，向其主法方向出一整饱和直纹条并有Jacobi曲率价。续用实物。 [前项](notes/2026-12-13-1920-open-patches-and-a-new-seventeen-position-fit.md)。
+[十七姿再拟](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 620256点32.53751 ppm，峰转站2与11在.1782649，材比采样.30019。续换实基和钟。 [正秩一释放应力](results/R940-releasing-every-equilibrium-by-rank-one-additions-off-the-mirrors.md) C²任峰允许加有限正秩一即可严格降，支撑可限双号邻域且离全部镜线、重根，两个相位方向导数皆非零。续实造。 [前项](notes/2026-12-13-1920-open-patches-and-a-new-seventeen-position-fit.md)。
 
 [正腰交替精确变像](results/R940-exact-change-of-image-for-an-alternating-geodesic-in-positive-curvature.md) D<2.001、管>.250、材>2.412|e|，去标≥cₑΔt。小幅，续实幅。限流恢复后四条已补。 [跨腰有号高度](results/R940-signed-height-across-the-alternating-waist-under-all-rigid-alignments.md) 正反配准共用一标量，保异侧高度与三维差；小交替真球得等式。续直接升腰。
 

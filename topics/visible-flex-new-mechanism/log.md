@@ -514,3 +514,5 @@
 - 2026-12-13 19:21:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [内圆口弱同号锁定](results/R940-one-sign-of-the-circular-normal-curvature-locks-a-C2-rotational-saddle-annulus-at-a-flat-rim.md) 整圈或双镜扇，纬法曲同号与比值单升即全锁，含常见无限平。续异号及非旋转。
 
 - 2026-12-13 19:22:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 [弯曲渐近弧必带直纹条](results/R940-a-curved-asymptotic-arc-with-an-orthogonally-ruled-strip-at-a-stalled-peak.md) 无双饱和开片时最远支撑点任近有H=0渐近弧，向其主法方向出一整饱和直纹条并有Jacobi曲率价。续用实物。
+
+- 2026-12-13 19:24:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 [正秩一释放应力](results/R940-releasing-every-equilibrium-by-rank-one-additions-off-the-mirrors.md) C²任峰允许加有限正秩一即可严格降，支撑可限双号邻域且离全部镜线、重根，两个相位方向导数皆非零。续实造。
