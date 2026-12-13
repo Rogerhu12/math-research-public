@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：e778f8429d5ddb5d7ebd6290fd053a52d1364e37。
+最近已读公开根与本题 README 的提交：c36af9c9e7f8f12a84115cd8eb45198dc175b9a7。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -52,4 +52,4 @@
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
-[双板间九带](results/R940-an-exact-translation-between-two-plates-joined-to-an-embedded-sphere-with-one-free-disk.md) 固定正宽，余一盘，六姿小球，D初<7.71、管>1，竖移v给两变化≥v/2。续补盘及放大。
+[N铰与返桥整列](results/R940-a-uniform-Hessian-bound-for-a-transverse-sequence-of-circular-hinges-and-return-strips.md) l=1.35，铰桥正半宽.002，含两端刚帽与扇形，归一Hess≤.98。续真物同g接入扭壳。

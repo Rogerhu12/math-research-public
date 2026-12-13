@@ -365,3 +365,5 @@
 - R940 已证明 [转角与材料混合下降](results/R940-material-and-spatial-descent-despite-jumps-of-both-principal-stretches.md) 严余量正极限若每个一致极限C¹，则某拉伸峰方向转角损失至少补齐该向伸长亏且微分改变。压缩峰免查，允许两伸长跳。续实测。
 
 - R940 已证明 [真142段整时128 ppm](results/R940-the-entire-142-piece-movie-at-128-ppm-with-the-original-middle-metric.md) 原g不变，D₀<2.98768、管≥.298773，末邻材>.3000607D₀且像正。续全程压峰和冻结精化。
+
+- 已证明 [N铰与返桥整列](results/R940-a-uniform-Hessian-bound-for-a-transverse-sequence-of-circular-hinges-and-return-strips.md) l=1.35，铰桥正半宽.002，含两端刚帽与扇形，归一Hess≤.98。续真物同g接入扭壳。
