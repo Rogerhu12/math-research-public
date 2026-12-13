@@ -472,3 +472,5 @@
 - 2026-12-13 13:10:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 两个小振幅变像定理并列留在交接，分步证明与未闭合的数值门转入[笔记](notes/2026-12-13-1310-the-moving-sphere-and-the-two-nonlinear-inverse-proofs.md)。续改变整个纬圈族与不同时间的中间实位。
 
 - 2026-12-13 13:12:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任意极异性四行](results/R940-two-regular-phase-stresses-separate-for-every-positive-polar-anisotropy.md) 固定0<μ<1，两正则高频行列式≍μ^{2m}m^{-20/3}，全级数归一导数由Euler积分定号。续任大真背景的非恒像。
+
+- 2026-12-13 13:16 UTC 全局路线 [整张真动 Airy 北半球与大幅深盘只留一个返环](results/R940-an-entire-moving-Airy-hemisphere-and-a-macroscopic-hairpin-share-one-thick-sphere-with-one-return-annulus.md)。上盘从非圆动腰、完整负环一直到正曲率极盘，可取固定非零扰动使各姿半盘彼此不全等。两盘的钟独立；闭球初径<9.95、全管>1，六个硬标材幅>3.79，晚邻同刻像距正。角移版有12.4长的公靶返环，贴合两端真实度量领、inj≥π；仍须匹配两条整圈的空间位置和二型。
