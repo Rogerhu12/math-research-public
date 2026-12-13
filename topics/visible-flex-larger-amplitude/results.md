@@ -53,3 +53,5 @@
 - [R3304](results/R3304-remaining-label-budget-at-the-waist-and-terminal-knot.md) R3296 的独立标号修正分支在两网全时 <.883277/.886075 ppb。单纯换标号的末态仍高于 R3300。
 
 - [R3308](results/R3308-terminal-shoulder-test-on-the-geometry-roots-selected-by-actual-fields.md) 原球末端 21 个肩部区块加密核验后，半步三网 .509354/.518349/.500130 ppb，瓶颈转至盘面，空间网间仍待验证。
+
+- [R3422](results/R3422-finite-dirichlet-energy-of-the-limiting-directions.md) 归一化应变只需一致预紧，极限简单接触处的一阶弱导数平方可积。双标和重标分别须严格正、负支撑。标线还可含临界半阶项，无曲率检验。

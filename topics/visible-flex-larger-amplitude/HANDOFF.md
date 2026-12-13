@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 08d19d8dc1a207d4e25d08c5b2fae95637421d09
+Latest README comparison: 21057cfe99ba097fc87cae80e24bb9756b35206e
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/08d19d8dc1a207d4e25d08c5b2fae95637421d09/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -23,3 +23,5 @@ Latest README comparison: 08d19d8dc1a207d4e25d08c5b2fae95637421d09
 [R3304](results/R3304-remaining-label-budget-at-the-waist-and-terminal-knot.md) R3296 的独立标号修正分支在两网全时 <.883277/.886075 ppb。单纯换标号的末态仍高于 R3300。
 
 [R3308](results/R3308-terminal-shoulder-test-on-the-geometry-roots-selected-by-actual-fields.md) 原球末端 21 个肩部区块加密核验后，半步三网 .509354/.518349/.500130 ppb，瓶颈转至盘面，空间网间仍待验证。
+
+[R3422](results/R3422-finite-dirichlet-energy-of-the-limiting-directions.md) 归一化应变只需一致预紧，极限简单接触处的一阶弱导数平方可积。双标和重标分别须严格正、负支撑。标线还可含临界半阶项，无曲率检验。

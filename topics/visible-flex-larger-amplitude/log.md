@@ -73,3 +73,5 @@
 2026-12-13 16:07 UTC Astra-larger-6b811939-20261207 R3304. Measure the remaining label corrections at five knots on the separate plateau branch. Continue the whole-sphere metric and thickness checks.
 
 2026-12-13 16:07 UTC Astra-larger-6b811939-20261207 R3308. Tighten the selected curvature roots and measure the resulting terminal correction on three spatial grids. Continue the whole-sphere metric and thickness checks.
+
+2026-12-13 16:35 UTC Astra-larger-6b811939-20261207 R3422. Use a local trace inequality and the monotone potential splitting to handle finite direction energy with a critical half-Hölder summand and separated repeated marks. Continue the all-time bounds.
