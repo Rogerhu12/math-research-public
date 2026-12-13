@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3119：Over the actual tame division field the holomorphic CM point has no formal torsion ambiguity and an exact local division index
-
-真驯分点域的全纯 CM 形式点没有形式挠歧义；在积分模比较指标 $e_p$ 外恰另可除 $p^{v_p(S_p)}$，末次除点的参数赋值为 $1/(p-1)$。[完整证明](results/R3119-over-the-actual-tame-division-field-the-holomorphic-cm-point-has-no-formal-torsion-ambiguity-and-an-exact-local-division-index.md)。
-
 ### R3120：Sharp linear height for the first anticyclotomic norm unit and quadratic height for its global Fermat quotient
 
 强旧射线上反圆分范数单位 $\epsilon_2$ 的对数高度恰 $\asymp p$，$V_2=\epsilon_2^p/\epsilon_1$ 与全局 Fermat 商 $(V_2-1)/p$ 均恰 $\asymp p^2$。[完整证明](results/R3120-sharp-linear-height-for-the-first-anticyclotomic-norm-unit-and-quadratic-height-for-its-global-fermat-quotient.md)。
@@ -47,3 +43,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3122：Bounded residual Selmer forces finite-layer stabilization in locally finite Galois extensions, and the normal closure of a point-stable field
 
 处处局部次数有限的 Galois 扩张中若无 $p$ 挠且各有限正规层残余 Selmer 维数有界，则全通常 $p^\infty$-Selmer 在有限层稳定。强化 R2666 构造全实、逐处局部有限且有 Northcott 性质的可解极限正规闭包，389a1 每个大 $p$ 的残余 Selmer 即使取全群不变量仍无限维。[完整证明](results/R3122-bounded-residual-selmer-forces-finite-layer-stabilization-in-locally-finite-galois-extensions-and-the-normal-closure-of-a-point-stable-field.md)。
+
+### R3123：A unit wild descent differential and an exact primitive-orbit norm for the ordinary point logarithms at every large depth
+
+野阶 $p^h$ 的真 CM 点微分以单位下降；当 $\varphi(p^h)>\lambda_p$，真对数各有赋值 $\lambda_p/\varphi(p^h)$，本原轨道乘积赋值恰为原反圆分 Katz 次数的一半 $\lambda_p$。[完整证明](results/R3123-a-unit-wild-descent-differential-and-an-exact-primitive-orbit-norm-for-the-ordinary-point-logarithms-at-every-large-depth.md)。
