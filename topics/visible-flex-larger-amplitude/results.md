@@ -51,3 +51,5 @@
 - [R2645](results/R2645-next-thirteen-position-midpoint.md) 同一初面、同一度量下，.703125 到 .735 的中点整球所有方向误差小于 1/180 ppb。终端断线后已恢复部分克隆。
 
 - [R3088](results/R3088-height-intervals.md) R2151 到 R2308 的全时环境高度可用两点区间充分条件实现，度量代价增加不到 .00005 ppb，须实现所需区间。
+
+- [R3092](results/R3092-independent-static-inverse-labels.md) 初面切向逆标和 R3088 可逐时独立选取，给出达到 .01 ppb 的仿射充分条件，尚待求解。
