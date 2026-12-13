@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 6ac2658ad3b0d7fb7e9c05a412849ad66338057f
+Latest README comparison: fa44a36aabc529f613e6f91e7ba0451a78d95a73
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/4608c4be6b84ba75dda2d398227b287fb888e1ef/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -77,3 +77,5 @@ Latest README comparison: 6ac2658ad3b0d7fb7e9c05a412849ad66338057f
 [R3143](results/R3143-dynamic-transfer-on-the-thirteen-position-metric.md) 同一 R2698 初面加动态位移，解 53 钟后另测含钟间点的两网，早步全残差峰值 <4.145 ppb。尚未给出全域界，未保留全部指定姿。
 
 [R3122](results/R3122-uniform-descent-under-simultaneous-spatial-refinement.md) B 整程在给定加权系数预算内有统一降幅，频率、步数不限。降幅依赖预算，尚须控制几何余量与累计收益。
+
+[开放问题](open.md) 已对齐 R3094、R3116、R3118 与 R3203。不同初面分别推进。
