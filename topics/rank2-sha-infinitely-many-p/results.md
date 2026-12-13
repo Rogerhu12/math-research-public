@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3264（Simultaneous full tame group-ring units and unbounded pure wild spectrum on one actual auxiliary Heegner tower）**。同一辅助 Heegner 塔可同时实现完整驯群环单位与无界的纯野频谱。[完整证明](results/R3264-simultaneous-full-tame-group-ring-units-and-unbounded-pure-wild-spectrum-on-one-actual-auxiliary-heegner-tower.md)。
+
 - **R3263（The two minimal elliptic quotient fields of the original ordinary newforms and the integral CM lattice at every prime）**。确定两套原普通新形式各自的最小椭圆商域及所有素数处的整 CM 格。[完整证明](results/R3263-the-two-minimal-elliptic-quotient-fields-of-the-original-ordinary-newforms-and-the-integral-cm-lattice-at-every-prime.md)。
 
 - **R3262（Simultaneous sharp central values on both sides of the original CM base change, and genuine ordinary lifts of zero Selmer group on any prescribed multiquadratic extension）**。非 CM 深提升及其固定 CM 二次扭同时达到截断 Selmer 长度给出的真中心最小值。另可预给多二次扩张，在相应全裂素数处让同一提升在该扩张合原 CM 域上的指定 Selmer 群全零。[完整证明](results/R3262-simultaneous-sharp-central-values-on-both-sides-of-the-original-cm-base-change-and-genuine-ordinary-lifts-of-zero-selmer-group-on-any-prescribed-multiquadratic-extension.md)。
