@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[空间测地线同时真扭真弯](results/R940-turning-and-twisting-a-whole-geodesic-strip-with-prescribed-end-frames-at-unit-curvature-cost.md)。$a≥0,a²+m²<B²$ 非直三架族可做同 g 正宽鞍带，精确两端位姿，保曲率、管严余。异号可用两半圆盘定权和。 续将 U 两点横接实际做成，查变框纵向曲率和真反号。
+
 [穿 U 脊的任意空间路径](results/R940-the-wide-U-must-release-its-core-or-enter-the-central-gap-even-with-two-marks.md)。前件全弦虽过，真内距仍迫误>.027。只保末两点且避 .90 中孔及半宽 2.4 真芯的单位邻域也迫>.004。 改初腿横路或内外站偏移，末横带应进中孔或降低脊宽。
 
 [较短双腿的全路径弦检验](results/R940-every-path-between-two-marked-points-of-a-wide-U-passes-the-chord-test-in-every-other-pose.md)。D初<9.980，管>1，材>3.059，像>1.413。变号整环宽 .60，任意两材两相所有源路均长于或等于目标弦，出领多 .03。 22598 正叶。余盘需控制更强端向和实际内距，续接横弯。
