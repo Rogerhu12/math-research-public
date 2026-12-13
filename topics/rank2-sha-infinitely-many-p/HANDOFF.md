@@ -32,14 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2995：One integral additive trace of a single old CM Artin value detects the entire usual primary at arbitrary angular depth
-
-正则导子的单个 Artin 复乘标号在非分歧代数内与 $\sigma u-u=1$ 的解相乘取迹，所得理想恰为点商首系数理想。某导子某层非零等价于通常主部有限。[完整证明](results/R2995-one-integral-additive-trace-of-a-single-old-cm-artin-value-detects-the-entire-usual-primary-at-arbitrary-angular-depth.md)。
-
-### R2996：A totally positive central-value radicand for the absolute auxiliary Sha ideal and vanishing of its tautological class group component
-
-短导子族以全正中心值的幂给出两条增广簇各自通常阶理想的幂及显式分歧修正。系数实域的指定 Teichmüller 类群分量消失。[完整证明](results/R2996-a-totally-positive-central-value-radicand-for-the-absolute-auxiliary-sha-ideal-and-vanishing-of-its-tautological-class-group-component.md)。
-
 ### R2997：The exact transferred Kummer symbol on every base element and a single unramified division-by-difference field
 
 原局部扩张中所有底域单位均为范数，互反作用精确等于 $v_p(a)(p-1)(\gamma^{p^{b-1}}-1)U_A'(0)/\pi^b$ 作用于连通生成元。差分方程全部解生成同一非分歧域，次数 $p^{(b-t_p)_+}$。[完整证明](results/R2997-the-exact-transferred-kummer-symbol-on-every-base-element-and-a-single-unramified-division-by-difference-field.md)。
+
+### R2998：Complementary one-prime class fields in the actual scalar-weight-one packet and a full regular translation quotient at every wild depth
+
+标量权一混合角普通类群维数 $d$ 与两单侧射线生成元满足 $\{r,s\}=\{d,d+1\}$、$r=2\lceil d/2\rceil$。$d=0$ 等价于 $p\nmid u_j$，此时两方向所有同余高权的中心 Bloch–Kato 群分别为零和一条可除线。[完整证明](results/R2998-complementary-one-prime-class-fields-in-the-actual-scalar-weight-one-packet-and-a-full-regular-translation-quotient-at-every-wild-depth.md)。
