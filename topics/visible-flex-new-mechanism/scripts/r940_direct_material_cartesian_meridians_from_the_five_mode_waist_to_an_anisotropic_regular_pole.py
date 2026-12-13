@@ -41,26 +41,24 @@ def eliminate(x,n,odd,tail=False):
     if x>n:return (2*n-x,(-1)**(1-odd))
     return (x,1)
 def operators(knots,waves,center):
-    # X(-s,t)=Y(s,pi/2-t), Y(-s,t)=X(s,pi/2-t), Z(-s,t)=-Z(s,pi/2-t)
     h=len(knots)-1;m=waves
     index={};traces=[]
     for axis in range(3):
         r=[];c=[];w=[]
         for i in range(-2,h+3):
-            if i>=h:continue
+            v=eliminate(i,h,axis==2,True)
+            if v is None:continue
             for j in range(-2,m+3):
                 if axis==2:
                     f=(abs(j) if j<=m else 2*m-j,1)
                 else:f=eliminate(j,m,axis==1)
                 if f is None:continue
-                k,t=f;a=axis
-                if i<0 or i==0 and (a==1 or a==2 and 2*k>m):
-                    if a<2:a=1-a
-                    else:t=-t
-                    k=m-k
-                if i==0 and a==2 and 2*k==m:continue
-                col=index.setdefault((abs(i),a,k),len(index))
-                c.append(col);r.append((i+2)*(m+5)+j+2);w.append(t)
+                k=f[0];a=axis
+                if center:
+                    if axis==1:a=0;k=m-k
+                    if axis==2:k=min(k,m-k)
+                col=index.setdefault((v[0],a,k),len(index))
+                c.append(col);r.append((i+2)*(m+5)+j+2);w.append(v[1]*f[1])
         traces.append((w,r,c))
     return [sp.csr_matrix((np.asarray(w,dtype=float),(r,c)),shape=((h+5)*(m+5),len(index))) for w,r,c in traces]
 def factor(H):
@@ -101,31 +99,49 @@ def polar_rows(N):
 def revolution(tgrid,angles,cfg):
     from scipy.integrate import solve_ivp
     from scipy.optimize import brentq
-    sigma=cfg["sigma"]
-    T=cfg["T"]
-    a=(1.5*pi/np.sqrt(8.))**(2./3.)
-    def rhs(t,y):
-        A,B,Z,S=y
-        m=1.+2.*(t+a)
-        fp=sigma*(m*B-2.*A)
-        return [B,t*A,1./(sigma*A*A),np.hypot(1.,fp)/(sigma*A*A)]
-    g=solve_ivp(rhs,(-a,T),[1.,2.,0.,0.],rtol=2.e-13,atol=2.e-15,dense_output=True,method="DOP853",max_step=.013)
-    F,Ft,Zt,S0=g.sol(T)
-    m=1+2.*(T+a)
-    f,fp=F/m,sigma*(m*Ft-2*F)
-    q=sigma*m*m*np.sqrt(T)
+    from math import cosh,sinh,cos,sin
+    rows=cfg["rows"]
+    b=cfg["dilation"]
+    a,beta=np.array(rows,dtype=float).T
+    a=a*b
+    phase=np.cumsum(beta/np.abs(a))
+    eps=cfg["width"]/b
+    widths=np.minimum(eps,.47*np.diff(np.r_[0.,phase]))
+    T=phase[-1]+widths[-1]
+    def sq(x):return x*abs(x)
+    def rate(x,q):
+        for j,t in enumerate(phase):
+            u=(x-t)/widths[j]
+            if u<=-1:return sq(a[j])
+            if u<=1:
+                v=.5+.5*u
+                y=v**4*(35.-84.*v+70.*v*v-20.*v**3)
+                return sq(a[j])*(1.-y)+sq(a[j+1] if j+1<len(a) else q)*y
+        return q*q
+    def shoot(q,returning=False):
+        def rhs(x,y):
+            f,p,z,S,F,G=y
+            k=rate(x,q)
+            return [p,f*k,1./(f*f),np.hypot(1.,p)/(f*f),G,F*4.*k]
+        sol=solve_ivp(rhs,(0.,T),[1.,0.,0.,0.,1.,0.],rtol=2.e-13,atol=1.e-15,dense_output=returning,method='DOP853',max_step=min(widths)/4.)
+        if returning:return sol.sol
+        return sol.y[-1,-1]+2.*q*sol.y[-2,-1]
+    q=brentq(shoot,*cfg["bracket"],xtol=1.e-13)
+    g=shoot(q,True)
+    f,fp,Zt,S0,F,G=g(T)
     aa=(f+fp/q)/2.;bb=(f-fp/q)/2.
+    assert aa>0.
     def tail(y,v):
         u=1.-y
         return [np.hypot(u,q*(aa-bb*u*u))/(q*(aa+bb*u*u)**2)]
     r=solve_ivp(tail,(0.,1.),[S0],rtol=2.e-13,atol=2.e-15,dense_output=True,method='DOP853',max_step=.01)
     L=float(r.sol(1.)[0])
+    log('TUNED',q=q,defect=G+2*q*F,stations=[float(g(u)[3]/L) for u in phase],height=Zt+1./(2.*q*(aa+bb)*aa))
     def value(target):
         if target<=S0:
-            t=brentq(lambda p:g.sol(p)[3]-target,-a,T,xtol=1.e-15)
-            F,dF,Z,S=g.sol(t)
-            m=1.+2.*(t+a)
-            f=F/m;fp=sigma*(m*dF-2.*F);k=sigma**2*m**4*t
+            t=brentq(lambda p:g(p)[3]-target,0.,T,xtol=1.e-15)
+            f,fp,Z,S,F,G=g(t)
+            k=rate(t,q)
         else:
             y=brentq(lambda p:r.sol(p)[0]-target,0.,1.,xtol=1.e-15)
             u=1.-y
@@ -140,17 +156,19 @@ def revolution(tgrid,angles,cfg):
     B=np.array([-np.sin(angles),np.cos(angles),np.zeros_like(angles)])[:,None,:]
     X=np.array([Y[None,:,None]*U for Y,U in zip([rho,a1,rho,a2,a1,-rho],[A,A,B,A,B,A])])
     X[0,2]=z[:,None];X[1,2]=b1[:,None];X[3,2]=b2[:,None]
-    target=-a*(1.-cfg['station'])**2
-    return X,L,g.sol(target)[3]/L
+    return X,L,0.
 from types import SimpleNamespace
 from math import pi
 def prepare(cfg):
     m=cfg["m"];h=cfg["h"];sub=cfg["sub"]
-    global target_index
+    global target_index,refC,lock
+    lock=cfg["freeze"]
     knots=np.linspace(0.,1.,h+1)
+    knots=knots-.074*np.sin(2*pi*knots)
     grid=(knots[:-1,None]+np.outer(np.diff(knots),np.arange(sub)/sub)).ravel()
     aknots=np.linspace(0.,pi/2,m+1)
-    angles=np.linspace(0.,pi/2,m*sub+1)
+    aknots=aknots-.108*np.sin(4*aknots)
+    angles=np.r_[(aknots[:-1,None]+np.outer(np.diff(aknots),np.arange(sub)/sub)).ravel(),pi/2]
     X,L,target=revolution(grid,angles,cfg)
     target_index=int(round(target*h*cfg['sub']/keep))*keep
     log("SEED",L=L,probe=float(grid[target_index]),sigma=cfg['sigma'],entry=target_index)
@@ -181,6 +199,7 @@ def prepare(cfg):
             A=sp.hstack((K@P[d],sp.csr_matrix(C.reshape(-1,4))),format="csr")
             A.eliminate_zeros();M.append(A)
         maps.append(M)
+    refC=dot(X[2],X[2])[:,0:1]
     return X,maps,knots,grid,angles,L
 
 def apply(M,x,S):
@@ -195,6 +214,9 @@ def build(F,R,goal,price,bias):
     N=cross(V,U)/np.sqrt(det)
     A0=np.full((a.shape[0],1),np.mean(a[::keep,::keep]))
     C0=c[:,::keep].mean(axis=1,keepdims=True)
+    if lock:
+        A0[:]=1.
+        C0=refC
     errs=np.array([a/A0-1.,np.sqrt(2.)*b/np.sqrt(A0*C0),c/C0-1.])
     eig=normop(errs)
     r=np.sqrt(dot(X,X))
@@ -205,7 +227,7 @@ def build(F,R,goal,price,bias):
     p,q=np.unravel_index(np.argmax(eig),eig.shape)
     dz=X[2,target_index,0]-X[2,target_index,-1]
     dr=X[0,target_index,0]-X[1,target_index,-1]
-    gap=np.hypot(dr,dz)
+    gap=dr
     hp=X[0,target_index,0]*X[1,target_index,-1]
     cp=X[2,target_index,0]*X[2,target_index,-1]
     Ht=X[2,-1,0]
@@ -247,6 +269,7 @@ def normal(M,F,R,aux,goal,price,Reg,mu):
     # The actual costs eliminate them by integration at each line trial.
     SA=sp.csr_matrix((np.ones(h*w),(np.arange(h*w),np.zeros(h*w,dtype=int))),shape=S.shape)
     sub=S.copy();sub.data[:w]=0.
+    if lock:SA=O;sub=O
     J=sp.vstack([cols(J0,-SA,O),cols(J1,O,O),cols(J2,O,-sub)],format="csr")
     J=J.multiply(np.tile(scales.ravel(),3)[:,None]).tocsr()
     J.eliminate_zeros()
@@ -267,7 +290,7 @@ def normal(M,F,R,aux,goal,price,Reg,mu):
     f=i*w;g=f+w-1
     dz=X[2,i,0]-X[2,i,-1]
     dr=X[0,i,0]-X[1,i,-1]
-    if gap<1.e-8:co,si=.916,-.401208
+    if gap<1.e-8:co,si=1.,0.
     else:co,si=dr/gap,dz/gap
     attach(co*(M[0][1][g]-M[0][0][f])+si*(M[0][2][g]-M[0][2][f]),2*R*goal-gap,2*goal,wg)
     mask=r>R-.012
