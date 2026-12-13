@@ -21,3 +21,25 @@ Use the not-a-knot temporal splines through the actual positions. Use either the
 The waist-clock cubic still gives a sampled peak .002757 in the gap starting at label 6 on the seventeen-position branch. This explains why a small set of accurate stills does not in itself give a time refinement.
 
 In the same test fit a velocity field normalized to change the marked difference at rate one. The radial union with 40 uniform stations and a second set concentrated near the waist was inadequately sampled. For example at the seventeen-position initial map and penalty $2\cdot10^{-10}$ the rms spectral strain rate on the training set is .0001544 and evaluation on all sites gives 2.827 with a peak near .07164. Even at 84 the corresponding estimates are .000447 and .02689. A follow-up uses several samples in every radial knot span. The coarse result gives no inference about actual infinitesimal rigidity or a time obstruction for physically corrected positions.
+
+## Gap speed one on resolved cells
+
+**Numerical evidence.** Use [the resolved tangent script](https://github.com/Rogerhu12/math-research-public/blob/659a52516cae03fee65e51bc724e56c4cc3d9d67/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/659a52516cae03fee65e51bc724e56c4cc3d9d67/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49121772727, archive 16679587284 SHA-256 a9b62bccee15dbcfec64002d73f63979e0f971369bb582ede7f62f2d655b6c1c, temporal.json SHA-256 fc95804a156a0f40671a1861a4ebeccb9e1ae4796dd6274d3445944e9e936875. The four input hashes and both branches are as above. Write $Y$ for a fixed actual position and $V$ for its unknown velocity. With scaled spatial derivatives $D$ and the whitening of the frame of $Y$, the problem is linear least squares on
+$$
+              E=(DY)^t DV+(DV)^t DY,\qquad
+              V_x(0,0)-V_y(0,\pi/2)=1.
+$$
+The subscripts in the normalization denote Cartesian components. Penalize all six jets with weights in velocity_probe, and use the symmetric Frobenius representation for fitting. The position data stay fixed. Use $n$ angular intervals and $n$ radial spans with density proportional to $1+2\exp(-5v)$. Test five abscissae per radial span and the angular thirds including the nodes. Omit the radial abscissa .711 and one angular third from the solve and include both in evaluation. The cubic velocity perturbations in this run vanish through two derivatives at the pole. Inverting the penalized matrix on the single marked row and normalizing gives the constrained minimizer in exact arithmetic. The finite numerical solve here supplies velocities only.
+
+The following numbers are rms spectral norms of $E$ on the evaluation points with multiplier $3\cdot10^{-11}$ for the weighted penalty. The last column is the peak operator norm of $DV$ at $n=136$.
+
+| positions | label | 36 | 64 | 104 | 136 | speed gradient |
+|---|---|---|---|---|---|---|
+|17|0|0.007172|0.002144|0.0009622|0.0006586|10.79|
+|17|9|0.003828|0.001276|0.0005722|0.0003827|13.79|
+|17|18|0.001890|0.0004739|0.0001262|0.00006460|2.654|
+|5|0|0.008461|0.003137|0.001179|0.0008011|32.27|
+|5|9|0.004129|0.001514|0.0006082|0.0003797|16.83|
+|5|18|0.002291|0.001151|0.0006609|0.0005024|12.69|
+
+The smallest discrete cost occurs at the middle of the seventeen-position branch. There, at $n=136$, the full peak is .000710409 and the peak outside $v<.32$ is .000082957. With penalty $2\cdot10^{-8}$ they are .000686603 and .000080604. The corresponding peak for the five-position middle at the smaller penalty is .019247, despite the more accurate stills on that branch. This comparison concerns the particular velocities. It does not prove a lower bound on infinitesimal strains. The short near-equator oscillations in the fitted positions and the fixed pole may both affect this test.
