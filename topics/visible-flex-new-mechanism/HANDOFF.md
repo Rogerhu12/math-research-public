@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：e6dddb676a6ba65dfc69781900c5ee0853c6066c。
+最近已读公开根与本题 README 的提交：74ea67fb3674ad3d95698b90b9c14921c17718a3。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -16,7 +16,7 @@
 
 [八个实弦中点](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 十七姿八层各隙定轴中值，14-16约100 ppm，首隙588 ppm焦1.126。续首隙实位。 [双负带五行与曲率初筛](notes/2026-12-13-1413-curvature-filter-and-two-negative-regions.md)。
 
-[空间逆自动补极观测](results/R940-completing-the-polar-observations-from-the-spatial-inverse-alone.md) 外控可自消，正区跨椭圆延拓保独立；缺极列由环上二型读出，正则喷缺项用环位移积分补齐。空间控制数不增。续光滑预备。
+[大球单一加边核检验](results/R940-a-single-bordered-kernel-test-transfers-an-arbitrary-smooth-large-angular-sphere.md) 光滑极无需自由极核或应力喷测试。整链实域预备后以零点绕数保秩，得等距真变像和严格材管转移。续找大静母。
 
 [双模、整球变像与旧数值入口](notes/2026-12-13-1359-two-mode-bifurcation-and-prior-closed-sphere-tests.md)。中断的提交已补交。实幅全域同g仍欠，另做五姿十三层和十七姿补点。
 

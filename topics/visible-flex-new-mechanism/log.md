@@ -236,3 +236,5 @@
 - 2026-12-13 15:03 UTC, global route. On the prepared macroscopic single sphere both entire analytic harmonic rim angles and the modulus have genuine simultaneous local physical control, preserving a common positive pair of intact cylindrical collars. [Exact all-mode construction](results/R940-the-two-entire-analytic-harmonic-rim-clocks-and-modulus-are-exactly-controllable-on-one-large-closed-sphere.md).
 
 - 2026-12-13 15:03:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 [空间逆自动补极观测](results/R940-completing-the-polar-observations-from-the-spatial-inverse-alone.md) 外控可自消，正区跨椭圆延拓保独立；缺极列由环上二型读出，正则喷缺项用环位移积分补齐。空间控制数不增。续光滑预备。
+
+- 2026-12-13 15:05:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 [大球单一加边核检验](results/R940-a-single-bordered-kernel-test-transfers-an-arbitrary-smooth-large-angular-sphere.md) 光滑极无需自由极核或应力喷测试。整链实域预备后以零点绕数保秩，得等距真变像和严格材管转移。续找大静母。
