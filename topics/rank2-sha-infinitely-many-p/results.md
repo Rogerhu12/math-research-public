@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3065（A short mixed point with fixed integer coefficients reads all its usual primary lengths in one finite field）**。无穷素数列上每个含 $s$ 个素因子的导子，只须 $d^{s-1}$ 个固定整数加权的图顶点，所有幂次共用系数。在同一预选有限域取一次 Frobenius 差，普通点阶在所有研究素数处同时读出整个通常主部的截断半长。[完整证明](results/R3065-a-short-mixed-point-with-fixed-integer-coefficients-reads-all-its-usual-primary-lengths-in-one-finite-field.md)。
+
 - **R3064（The exact wild valuation of one physical tame logarithm and a single global unit detecting both small original Iwasawa degrees）**。取一枚二层连通挠点，只做驯投影。低阶时原对数的野赋值恰 $(p-1)\lambda_p+p$，一枚整体单位可区分 $\lambda_p=2,3$ 与更高阶。[完整证明](results/R3064-the-exact-wild-valuation-of-one-physical-tame-logarithm-and-a-single-global-unit-detecting-both-small-original-iwasawa-degrees.md)。
 
 - **R3063（Exact conductor lengths and ordinary CM differential values for every character of the horizontal Heegner quotient）**。对短分裂导子上原水平商的每个非平凡特征，选定处两个真实权一值乘 $q$ 后的赋值分别为两通常分量长度的均值及参考分量的长度。普通 CM 微分算子给商的任意精度。[完整证明](results/R3063-exact-conductor-lengths-and-ordinary-cm-differential-values-for-every-character-of-the-horizontal-heegner-quotient.md)。
