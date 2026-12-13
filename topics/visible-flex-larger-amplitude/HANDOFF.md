@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 979c77fcf09718267a069020c5ac8fd9c28e0791
+Latest README comparison: 987d6d7bd2fd8430c23873448ef00fa5a4871f25
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/4608c4be6b84ba75dda2d398227b287fb888e1ef/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -87,3 +87,5 @@ Latest README comparison: 979c77fcf09718267a069020c5ac8fd9c28e0791
 [旧线性试算复现说明](notes/numerical-m2-tail-gate-nelder.md) 保留最优参数、原始输入和生成器。终端恢复后已续推。
 
 [R3130](results/R3130-curvature-tests-on-every-final-subsegment.md) 沿 R3114 饱和直线段，每个终段都有带符号的高斯曲率积分约束，整段有严格定量缺口。
+
+[B 的十三姿联解](notes/2026-12-13-b-thirteen-moving-initial-schur.md) 第四层后增补较低频率、允许初面共同变化，两网峰值仍达 .0134 和 .0132 ppb，不能替代 R2698。
