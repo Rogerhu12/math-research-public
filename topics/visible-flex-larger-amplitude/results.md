@@ -33,3 +33,5 @@
 - [R3230](results/R3230-an-eleventh-accurate-pose-on-both-B-sequences.md) R2671 的 .916 接回 B 两套整程加密，十三姿中十一姿及各自邻域达标。亦接入 R3179，真峰不变。
 
 - [R3227](results/R3227-six-global-decreases-with-spatial-and-temporal-refinement.md) B 的十一段改进版已证全程第六次严格降峰至 (1.20,1.496067) ppb，保五帧与全时厚度，任意正步均真降。
+
+- [R3234](results/R3234-thirteen-positions-through-the-sixth-global-drop.md) B 的七档整程同时保留十三姿，十一姿及其邻域达标。末档同步加密后仍有 1.20<M<1.496067 ppb，全时 reach>.3307。

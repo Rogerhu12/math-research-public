@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 8ac4449f6b18ba54ae9ad0aee56dda1c4551e482
+Latest README comparison: 347e74701b10a409cd8e8c6f76f05249a7321748
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/3ef53c913df7f8d6fdb62c5509e389a1823164c8/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -81,3 +81,5 @@ Latest README comparison: 8ac4449f6b18ba54ae9ad0aee56dda1c4551e482
 [R3230](results/R3230-an-eleventh-accurate-pose-on-both-B-sequences.md) R2671 的 .916 接回 B 两套整程加密，十三姿中十一姿及各自邻域达标。亦接入 R3179，真峰不变。
 
 [R3227](results/R3227-six-global-decreases-with-spatial-and-temporal-refinement.md) B 的十一段改进版已证全程第六次严格降峰至 (1.20,1.496067) ppb，保五帧与全时厚度，任意正步均真降。
+
+[R3234](results/R3234-thirteen-positions-through-the-sixth-global-drop.md) B 的七档整程同时保留十三姿，十一姿及其邻域达标。末档同步加密后仍有 1.20<M<1.496067 ppb，全时 reach>.3307。
