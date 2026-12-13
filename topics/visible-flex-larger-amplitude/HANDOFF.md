@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。同一闭材料球、初面诱导度量和时间范围，空间 C² 嵌入连续运动。全程 reach≥.1D₀，扣除刚体的材料位移≥.2D₀，像变严格为正，整球整时 Gram 误差≤1 ppm。D₀ 是初始整像直径。唯一未达成的是第 5 条，固定输入的加密须一直降到求解容差 .01 ppb。
 
-Latest README comparison: 0d36811b0ae74c16b6456a63fad5980d78474583
+Latest README comparison: ee6a6f852860fd6593ecdc227164f33a4a4d0140
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -15,8 +15,10 @@ Latest README comparison: 0d36811b0ae74c16b6456a63fad5980d78474583
 
 [R3436](results/R3436-three-simultaneous-changes-to-the-full-motion.md) R2151 原球 393 钟全程 1.02220125<E<1.035890958 ppb，真峰再降 >.0119986。
 
-R3526 初面 81/256 整图检验 49176311688、49176311639，首姿和 .951 分别重解 49176311722、49176621932。
+R3526 已过 81/256，两内姿改用直弦。首姿和 .951 分别重解 49176311722、49176621932。
 
 [R3530](results/R3530-fifteen-strict-decreases-on-the-original-b-metric.md) 原 B 同初面十六级、十五次全程严格下降，.47086<M<.476451 ppb，真降 >.007262。
 
 [R3538](results/R3538-recover-the-interior-622-map-on-the-closer-initial-sphere.md) R3526 的同一初面已过 .622、.972、1 三姿及其邻域，十次全程真降保持，新增连接 <.038 ppb。
+
+[R3542](results/R3542-a-second-interior-recovery-and-shorter-joins.md) R3526 新初面加过 81/256，四姿及邻域同过线，两内姿均直弦连接 <.035511 ppb。
