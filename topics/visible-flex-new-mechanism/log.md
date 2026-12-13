@@ -302,3 +302,5 @@
 - 2026-12-13 22:12:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 [冻结电影的有理有限图](results/R940-one-finite-rational-graph-per-scale-for-the-whole-frozen-time-problem.md) 单个固定H，任意细图有两条达标链 ⇔ 厚等距分量达标 ⇔ 固定g全时误趋零（宏量容消失损）。有理分片提升，整边误O(n⁻²)。缺实达标链。
 
 - 2026-12-13. [同轴两极与大幅动腰已有一张光滑球靶，同时实现所有双端续测地内距上限](results/R940-the-two-co-rotating-returns-admit-one-smooth-spherical-distance-satisfying-every-two-ended-tangent-extension.md)。真实闭球全时短嵌，硬标签包括整腰、穿过两肩的窄转区及两个半径 .018 极盘，三组两足在同一靶内各有相应的短路。72,177 个区间节点封住混合肩价；余两盘的双向谱和靶曲率仍待。
+
+- 2026-12-13 22:15:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 [每标常数条边](results/R940-bounded-degree-chord-tests-and-one-remote-partner-per-material-site.md) 有界度近邻四次弦差加每标一个远搭档，去法向变量仍等价。局部线性重构给整球O(h²)误和有界Hessian。续实物离散延拓。
