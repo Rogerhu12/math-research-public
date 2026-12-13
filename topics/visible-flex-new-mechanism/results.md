@@ -439,3 +439,5 @@
 - [真实三口非正曲率三叉，R=.65 与内球初径<6.03172，三帽同截转角过量](results/R940-a-thick-three-mouth-saddle-junction-has-eight-pi-of-negative-curvature-and-a-planar-section-tests-all-three-rigid-caps.md)。凹倒圆、平顶近圆横截与三条喇叭在同一嵌入三孔件上实现−8π，初径<5.70115，整域两号普通球及异号球心均过。共面臂的三扇截弧总转−4π，三个刚接帽若各绕自己的口面反射，两个所谓Jordan截总转的平均不可能达到该值。下一项须改三口位形或加入真变形接件。
 
 - [任意亏格反刚双口、同心球面截和有效新增口的管半径代价](results/R940-invariant-sphere-cuts-and-the-true-inradius-price-of-an-extra-planar-mouth.md)。三个口镜共过一点则整球截真实转数可验；一截连通且穿至少两真口即排。三叉作X/(1+εz)的全部正则倾角仍排。小于R内径的真平口必是全局图盘，真高≤R−√(R²−d²)，两端都可无冲突平填，不能修复原三口。单反刚载体若真变，任意亏格g均需至少三内口、负曲总量≥4π(g+2)。
+
+- 已证明 [全有向法路球价](results/R940-the-angular-momentum-of-the-normal-path-adds-a-real-shoulder-length-cost.md) 两弯实翼原钟全向价<3.15，初路<3.19416而末强迫>3.2330，原上肩谱>12000 ppm。保末标须改初盖。

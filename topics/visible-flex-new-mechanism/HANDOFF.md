@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：6825360a1f2232ddbde9755b65e4dc69928e6f03。
+最近已读公开根与本题 README 的提交：23d13281a6cc343f3c4af2cbfa16f53bcefd8df6。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -44,4 +44,4 @@
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
-[双弯全墙平滑可展翼](results/R940-switching-smoothly-to-ruled-wings-on-over-76-units-of-the-two-turn-sphere.md) 渐低闭球守管宏、三积分，连通同g面积>146.5，含65.1负曲及>76.1光顺可展翼。新高标与余四盘共g待接。
+[全有向法路球价](results/R940-the-angular-momentum-of-the-normal-path-adds-a-real-shoulder-length-cost.md) 两弯实翼原钟全向价<3.15，初路<3.19416而末强迫>3.2330，原上肩谱>12000 ppm。保末标须改初盖。
