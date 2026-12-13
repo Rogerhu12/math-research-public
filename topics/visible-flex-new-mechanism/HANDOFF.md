@@ -32,15 +32,15 @@
 
 ## C exact jet extension
 
-当前做非整数极曲率下的全相位控制。
+当前做闭球的实相位非线性控制。
+
+[真厚闭球上全相位单指数右逆](results/R940-the-closed-Airy-sphere-admits-a-common-static-right-inverse-of-single-exponential-phase-cost.md)。在已闭 Airy 球改极端 k，光程应力延拓到极心且乘 ε 后趋于非零第2模，与角应力在极心独立。所有偶频共一静态经向项同时命中两行，固定阶代价≤Ce^{Cm}。
 
 [极点两应力高频代价至多单指数](results/R940-a-single-exponential-price-for-two-phase-rows-at-a-pole-with-fractional-radial-curvature.md)。局部 K 有非零 r^{10/3} 项，极处小各向异性且两应力独立时，首阶高模共线，次阶 Hessian 行列式给分离量 μ^{2m}m^{-20/3}。
 
 [角移与光程两应力逐频独立](results/R940-two-independent-stresses-control-both-the-optical-and-geometric-rows-at-every-nonzero-even-phase-mode.md)。已闭 Airy 实物 d=.002951889647…，正区轴扰强迫真腰和光程。任意正准备子带的一项静态径扰可同时命中每非零偶相频的奇偶两行及光程均值。
 
 [真闭球奇扇仅一个应力条件](results/R940-one-odd-stress-test-for-the-closed-Airy-sphere-including-the-full-polar-disk.md)。对镜面对称上下半球的正区共靶度量扰动，线性兼容恰为角移应力矩。奇混合均值由闭期迫消，含整极及逐阶已知源。两扇高角范数的低小量可与阶无关。
-
-[偶扇真腰幅横穿及三阶系数](results/R940-a-certified-cubic-coefficient-removes-the-even-obstruction-on-the-exact-Airy-sphere.md)。已闭小非零幅球固定g下，偶扇几何逆不再有相容条件。整经圈含极的有向系数 .00074674<C<.00074695，m2标量代价 O(e^−2)。
 
 ## D cap　Bour 环面的共同度量
 
