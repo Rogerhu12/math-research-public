@@ -33,6 +33,8 @@
 
 ## C exact jet extension
 
+[正腰、双负带的新旋转母球](results/R940-a-positive-waist-between-two-analytic-saddle-belts-with-a-large-favorable-second-order-coefficient.md)。$\gamma/\pi=7\sqrt5/100$，光学及几何两隙，二频唯一共振，$D<2.13$、管 $>.218$；第四项二阶系数 $>.73$。 负段和两正口解析，三次变换调 Schwarzian，正侧有限碰模同校。继续双正域射击。
+
 [平腰二阶等距喷及第四谐波](results/R940-the-quadratic-fourth-harmonic-of-the-planar-waist-and-the-complete-second-order-embedding-jet.md)。二频共振、四频不共振的旋转球上得完整闭面嵌入喷，第四项 $c_2=Cc_1^2$ 至二阶，常负接常正给 $C=-b^2\sin^2\tau/4$。 一般 C 有单积分式，多常段有无求积的精确传递式。
 
 [单调曲率平腰的所有移相](results/R940-the-entire-shift-of-a-monotone-curvature-waist-is-controlled-by-its-two-axes.md)。弧长起于长轴，$e^{-i\theta}X(\theta)$ 在以两半宽为直径的闭盘内，故整腰最优标记幅恰为两半宽之差。 双镜且首象限曲率不增时，二、四谐波门因此涵盖腰上全部标记集。

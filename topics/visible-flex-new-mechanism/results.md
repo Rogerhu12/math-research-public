@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [正腰、双负带的新旋转母球](results/R940-a-positive-waist-between-two-analytic-saddle-belts-with-a-large-favorable-second-order-coefficient.md)。$\gamma/\pi=7\sqrt5/100$，光学及几何两隙，二频唯一共振，$D<2.13$、管 $>.218$；第四项二阶系数 $>.73$。
 - [平腰二阶等距喷及第四谐波](results/R940-the-quadratic-fourth-harmonic-of-the-planar-waist-and-the-complete-second-order-embedding-jet.md)。二频共振、四频不共振的旋转球上得完整闭面嵌入喷，第四项 $c_2=Cc_1^2$ 至二阶，常负接常正给 $C=-b^2\sin^2\tau/4$。
 - [单调曲率平腰的所有移相](results/R940-the-entire-shift-of-a-monotone-curvature-waist-is-controlled-by-its-two-axes.md)。弧长起于长轴，$e^{-i\theta}X(\theta)$ 在以两半宽为直径的闭盘内，故整腰最优标记幅恰为两半宽之差。
 - [三成对径见证迫二、四谐波](results/R940-the-second-and-fourth-speed-harmonics-required-for-a-thirty-percent-waist.md)。凸平腰按短轴外法起算，正交两径达标须 $C_2>.894,C_4>.418$，当前第四项 $-.049803$ 须变号。
