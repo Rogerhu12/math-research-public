@@ -31,6 +31,8 @@
 
 ## C exact jet extension
 
+[共 Jacobi 真条装上全时厚球，四镜整经全阶合 g](results/R940-the-common-jacobi-strips-fit-on-a-moving-thick-sphere-and-the-metric-agrees-to-all-orders-on-every-mirror.md)。实腰与两类镜经的中心双向支撑已付，K、J 固定的七参校正保三 Gram 全阶，去任意短总经长可实合开条。整时 D<2.908、reach≥.291、双标>.882、去标正，实物总面积总均曲固定。 余扇区真度量与整帽参考总面积。
+
 [一条正径 Jacobi 解同时满足两种镜经与六坐标凸包](results/R940-a-single-positive-jacobi-profile-pays-both-planar-mirrors-the-codazzi-moment-and-the-six-coordinate-hull.md)。L=1.824，九个端值及 Codazzi 积分条件通过内映盒；新增四处剪波，八个实边点及反射严格包住整镜两场。全镜三 Gram 合至所有阶，除任意短段可取真等距开条。 待把这些条与全腰、极合在一张有管正帽，及全扇同度量。
 
 [薄平领放大真环水平转场](results/R940-two-thin-waves-and-a-flat-strip-enlarge-the-rotation-hull-of-the-four-mirror-motion.md)。原 |ω_x|<.85，新低、高 ω_z 各有 ω_x<−1.22、<−1.15。保持北极 G/F 度 7/10，实闭球四镜从极到正口同长 1.820；全管、共面积与总均曲、宏均保。 余两过渡环全 g，续共 Jacobi 函数的镜经转场与角矩条件。
