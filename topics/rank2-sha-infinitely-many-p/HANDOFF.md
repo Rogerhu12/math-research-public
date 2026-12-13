@@ -30,10 +30,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3112：One norm-coherent global elliptic unit on the first tame and anticyclotomic tower reads the full original Katz lambda
-
-在第一驯层与反圆分塔的合成中，只用一列范数相容的真整体椭圆单位，在深层读取原 Katz 的完整 $\lambda$。[完整证明](results/R3112-one-norm-coherent-global-elliptic-unit-on-the-first-tame-and-anticyclotomic-tower-reads-the-full-original-katz-lambda.md)。
-
 ### R3113：Superlogarithmically many primitive ordinary localizations in every fixed split CM ray
 
 使用高维截断 Vojta 不等式，在原秩二格加入 CM 系数，排除惯性素数。任一固定完全分裂 CM 射线内 $e_p=0$ 的普通素数计数除以 $(\log X)^{3/2}$ 趋于无穷。两固定有理点的 CM 约化子模阶除以 $(\log N\mathfrak p)^2$ 也趋于无穷。[完整证明](results/R3113-superlogarithmically-many-primitive-ordinary-localizations-in-every-fixed-split-cm-ray.md)。
@@ -45,3 +41,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3115：The exact deep local divisibility of the tame CM point after its unique formal torsion correction
 
 唯一形式挠点修正把原驯 CM 点送到指数收敛域。确定其深层定位可除性，包括积分微分的比较指标。[完整证明](results/R3115-the-exact-deep-local-divisibility-of-the-tame-cm-point-after-its-unique-formal-torsion-correction.md)。
+
+### R3116：One global integer in the pure degree-p anticyclotomic layer reads the original Katz degree at the marked prime
+
+真范数一单位的 Fermat 商在两研究处均整，一个纯反圆分次数 $p$ 层的代数整数及其范数精确给出 $\min(\lambda,p-1)$。[完整证明](results/R3116-one-global-integer-in-the-pure-degree-p-anticyclotomic-layer-reads-the-original-katz-degree-at-the-marked-prime.md)。
