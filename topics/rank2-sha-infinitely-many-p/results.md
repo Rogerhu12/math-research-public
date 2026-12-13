@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3157（One truncated third moment counts exactly how many split study primes have finite usual primary）**。把每个外素上所有小高度本原提升的成功模数取最小公倍数 $D$，有 $D^3\mid\#A(\mathbf F_q)$。若有 $m$ 个分裂研究素数的通常主部有限，则 $\mathbf E[D^3;D\le Z]\sim C(\log Z)^{m+1/2}$；无穷多恰对应超过每个对数幂。[完整证明](results/R3157-one-truncated-third-moment-counts-exactly-how-many-split-study-primes-have-finite-usual-primary.md)。
+
 - **R3156（A residual generator already separates the full ordinary finiteness slope from all primitive wild poles of the original rotation inverse）**。旋转只需生成剩余单位模六次根。原二阶逆在通常主部有限时分母斜率 $1/(p-1)$，无限时上斜率至多 $1/(p(p-1))$，无主单位深度条件。[完整证明](results/R3156-a-residual-generator-already-separates-the-full-ordinary-finiteness-slope-from-all-primitive-wild-poles-of-the-original-rotation-inverse.md)。
 
 - **R3155（One rational isogeny on a rank-zero abelian variety realizes every original finite Selmer group inside usual Sha）**。在秩零、通常沙群有限的两个相隔 $m$ 层的实反圆分 Weil 限制之商上，以同一有理同源的核实现 $A[p^m]$，其沙群中相应核恰为原整个有限 Selmer 群。[完整证明](results/R3155-one-rational-isogeny-on-a-rank-zero-abelian-variety-realizes-every-original-finite-selmer-group-inside-usual-sha.md)。
