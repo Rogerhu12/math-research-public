@@ -30,10 +30,6 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 
 ## 新增数学结论
 
-### R3308：A uniform two-point denominator gcd bound on the original CM curve from the independently checked four-term height inequality
-
-以所引四坐标 sharp higher abc 为输入，在原曲线上得随底域变化的两点分母最大公因子上界；固定有限秩群中例外由有限多个点及椭圆子群平移覆盖。[完整证明](results/R3308-a-uniform-two-point-denominator-gcd-bound-on-the-original-cm-curve-from-the-independently-checked-four-term-height-inequality.md)。
-
 ### R3309：One common integral scalar for the actual prime-conductor second symbols and the squared Weil pairings at all identity Frobenius primes
 
 在所有 Frobenius 为恒等的单素数导子及全部深度，真实二阶整数模符号等于一个只依赖 $p$ 的整标量乘两条约化 Kummer 平移之 Weil 配对离散对数的平方。借同一更高精度正则导子比较不同非正则层的单位常数，标量赋值为整个通常主部长度。尚须排除该标量在几乎所有 $p$ 上为零。[完整证明](results/R3309-one-common-integral-scalar-for-the-actual-prime-conductor-second-symbols-and-the-squared-weil-pairings-at-all-identity-frobenius-primes.md)。
@@ -53,3 +49,7 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 ### R3313：The complete prime-conductor second symbol is one fixed semiabelian Frobenius determinant times the same local scalar without any reduction-group exclusions
 
 固定原曲线按两有理点作双环面 Poincaré 扩张及两个整提升。对任意 $p^a\mid q-1$，整个二阶整数符号等于 R3309 同一标量乘这个固定 1-动机上的四阶 Frobenius 行列式。约化群不需任何条件，含惰性导子及 $\Phi-1$ 部分奇异的全部深度。在满分裂端恰为 Weil 对数平方，另一端为约化群阶乘环面行列式。[完整证明](results/R3313-the-complete-prime-conductor-second-symbol-is-one-fixed-semiabelian-frobenius-determinant-times-the-same-local-scalar-without-any-reduction-group-exclusions.md)。
+
+### R3314：Supersingular inert-mark minima and independent exact CM central values along the same prime arithmetic progressions at distinct study primes
+
+有限平坦比较把达到局部基线的最少标记数和精确行分布扩到超奇异素数。有限多研究素数的命中率在同一等差素数列和可容的有限复杂度星座中仍独立。[完整证明](results/R3314-supersingular-inert-mark-minima-and-independent-exact-cm-central-values-along-the-same-prime-arithmetic-progressions-at-distinct-study-primes.md)。
