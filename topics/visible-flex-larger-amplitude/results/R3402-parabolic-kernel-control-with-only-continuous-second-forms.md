@@ -1,6 +1,6 @@
 # R3402. Control the parabolic kernel for spatially C2 limiting isometries
 
-**Proved.** Drop the Dini hypothesis in R3394. In the resulting uniform small-error descent criterion the limiting isometries need only be spatially $C^2$. This applies to the two fixed metrics there. Keep compactness, geometric margins, symmetry, strict chamber support, simplicity on the two closed projections, orthogonality at double marks and rank one at any exceptional vertex with a null mark. No modulus of the second form or of either marked direction is needed.
+**Proved.** Drop the Dini hypothesis in R3394. In the resulting uniform small-error descent criterion the limiting isometries need only be spatially $C^2$. This applies to the two fixed metrics there. Keep compactness, geometric margins, symmetry, strict chamber support, simplicity on the two closed projections, orthogonality at double marks and rank one wherever a null mark occurs on the parabolic set, including on open arcs. See R3406 for a weakening and the scope correction. No modulus of the second form or of either marked direction is needed.
 
 The issue in R3394 is the passage from a transversely averaged slope to the actual slope. Near a parabolic tangency use narrower and narrower rectangles until the curvature has a fixed sign on the next rectangle. Then stop and use just one interior estimate. If there is no stopping scale the series converges geometrically.
 
