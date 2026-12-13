@@ -488,3 +488,33 @@ On track 2 trial 82 the four earlier residuals after the degree increase have ab
 - high1.json SHA-256 a27b67eec65031cb2c9495b25bd65c0bacfd62f3b5cd42fa92b39d52ad057d2c.
 - high2.json SHA-256 43562b99df6036e347ade345f0e92377cb9af85231913a990ac75a0361eb17c7.
 - high3.json SHA-256 dc9c06b983b27e5d09266fcac6b44c31836028ac4d157cacc49149acd8a70819.
+
+## Continuing four odd resonances in the physical position variables
+
+**Numerical evidence.** [The positive-equator profiles and the actual position variation](https://github.com/Rogerhu12/math-research-public/blob/b45f31ec5f7755314e7b6e7724d41c0116d94bae/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/b45f31ec5f7755314e7b6e7724d41c0116d94bae/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49141532932, archive 16688212893 SHA-256 7b4b04d06e9ebe907c5863c51a178a632812072a917610e5184e779ae0733e66. The last seed uses the three blocks of the compact odd calculation. For all four, smooth each switch over a half-width .059 and retune the final positive rate by decaying the odd solution. Select a meridian station on the original sphere by its linear radius-height norm. The selected fractions are .557823, .585034, .448980 and .659864. The last profile has the largest initial linear ratio coefficient, about 1.208. Use signed exchange across the nonplanar equator and two vertical meridian mirrors, a free angular mean for each diagonal entry, and a soft penalty on meridian speed. The added fields include four regular polar controls. Fit with thirds of 49 radial and 28 angular spans and reevaluate on sixths. On the doubled mesh retain the same angular columns as before in forming the target means. The archived fields use position-{branch}-{block}.npz.
+
+The selected ratio uses all three coordinates after the axis exchange, normalized by twice the sampled maximum radius. The scan in this run keeps labels with nonnegative height product only. It is a diagnostic of exchange in the displayed alignment. The chosen label has positive height product in all forty evaluations. The last two geometric columns show how far a fit to sampled local principal curvatures can miss the same test off the training grid.
+
+| seed | block | selected | scanned | train focal | doubled focal | doubled peak ppm |
+|---|---|---|---|---|---|---|
+| 0 | 6 | 0.1073210 | 0.1081899 | 0.0989668 | 0.0951925 | 3262.1117233 |
+| 0 | 9 | 0.0013862 | 0.0016526 | 0.1005663 | 0.0973867 | 76.8679114 |
+| 1 | 6 | 0.0967640 | 0.1036598 | 0.0992413 | 0.0641329 | 2416.3433258 |
+| 1 | 9 | 0.0022079 | 0.0028221 | 0.1004081 | 0.0680679 | 32.2317149 |
+| 2 | 6 | 0.1115946 | 0.1122573 | 0.0991664 | 0.0867943 | 2248.6417763 |
+| 2 | 9 | 0.0051502 | 0.0058254 | 0.1003881 | 0.0850891 | 48.8674952 |
+| 3 | 6 | 0.0843757 | 0.0946531 | 0.0993371 | 0.0839462 | 1946.4987726 |
+| 3 | 9 | 0.0011282 | 0.0015962 | 0.1002997 | 0.0566816 | 35.8192526 |
+
+The largest scanned value on each branch occurs in block 6. None of the forty doubled checks passed .1 even for the focal test. The weak final amplitude penalty moves all four profiles back toward rotational shape. In particular a large linear coefficient by itself was a poor predictor at this excursion. The next test uses the [signed intercept and polar orbit](../results/R940-signed-height-across-the-alternating-waist-under-all-rigid-alignments.md) and also changes one reference to an oblate surface. No upper bound for other embeddings follows.
+
+SHA-256 values of the eight physical outputs in table order
+
+- position-0-6.npz e27f93bdf1c7ab170a6ccf8fef2b37b97b9ad3e0446e41a2eb497e9f7ee63b64
+- position-0-9.npz 0eb0fb960d921777dfa9d7b91d03be355370ec699eacc6e6ce3802604cb0f778
+- position-1-6.npz 6916ae1f52f4266040b154480f7e14b2ab677360a22b222cc99392a7e76c8534
+- position-1-9.npz b1addfb6d7daf32a1950b4c8869ad0e5d5a0fd9ee61cdf93e3522c6b1357cfec
+- position-2-6.npz d7e5e9a9b5930fa06f3a6daee481434987355c7700b2024fb09c6a7bdef8884d
+- position-2-9.npz 6ff5cdf422485008b6e1b860a3d2c59deb46785a0e863b74bcbb70c125495acf
+- position-3-6.npz 8328a76839fa4512c8c85e2eae0cff800755cb0b3a9be1cbeabbb132b8e8d5f3
+- position-3-9.npz 58a0a63ee7d86afadf5a51d1df255ec0e4c47608eb0ff6b5a2797239f9f31459
