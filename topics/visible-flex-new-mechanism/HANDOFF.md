@@ -36,6 +36,8 @@
 
 ## C exact jet extension
 
+[解析腰与两凹极盘同一真闭球](results/R940-the-analytic-waist-and-two-dimpled-polar-disks-share-one-closed-thick-motion-with-only-two-transition-annuli-unmatched.md)。D₀∈[2.837,2.838)，整时 reach≥.284，末径<2.8342、双材标>.858。整 .62 腰及两整极同度量，各极真有开负区；余两过渡环仍须改实物并付共同 g。
+
 [每张外盘都须再过零并有开负区](results/R940-each-missing-disk-beyond-the-two-positive-collars-must-have-an-open-negative-curvature-region.md)。同一精确 g、初径≤2.84、主率≤1/.27 时，若整帽 K≥0，真边高差限制全帽高差，短轴投影最多涨 1.14，实际须涨 >1.69。适用非径向帽及平区。
 
 [精确整腰越两道抛物圈并进入两整周正帽](results/R940-a-moving-entire-annulus-crosses-two-parabolic-circles-and-turns-into-positive-curvature-on-one-exact-metric.md)。实际 .62 宽，K 由负过零至 +1/4，末端 J′<−.0012。整时同一精确 g，D<2.8，双号球 .292，计自由边 reach≥.284。t=.99–.995 双材标>.858，任意闭补仅有限相可失去无标。余两极盘。
