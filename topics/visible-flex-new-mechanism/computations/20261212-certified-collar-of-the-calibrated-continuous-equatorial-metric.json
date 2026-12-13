@@ -1,5 +1,25 @@
 {
   "precision": 184,
   "fixed_seventeen_area": true,
-  "description": "Integrate the seventeen frozen physical nodes of the 161 ppm movie with its own three correction levels."
+  "description": "Integrate each short physical cubic of the 161 ppm movie using both of its independently enclosed anchor areas.",
+  "short_movie_area": {
+    "parts": [
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        6,
+        8
+      ]
+    ]
+  }
 }
