@@ -338,3 +338,5 @@
 - R940 已证明 [任有限极喷动相](results/R940-a-phase-inverse-for-any-finite-list-of-complete-regular-jets-at-one-pole.md) 取分母足大的首分数幂，逐阶双列归一和分级权得到闭临界带相位逆，允许形状喷变化。续去大球喷秩条件。
 
 - 已证明 [整中柱负环](results/R940-the-entire-middle-cylinder-is-one-moving-hyperbolic-annulus-on-the-raised-wall-sphere.md) .20宽周长>13.94中柱替为等距常负K闭环，真双宏、管、三积及全硬标法价保留。余四盘。
+
+- [同一大幅闭球可精确处方两端完整解析谐钟及模数](results/R940-the-two-entire-analytic-harmonic-rim-clocks-and-modulus-are-exactly-controllable-on-one-large-closed-sphere.md)。两枚真硬盘外保统一正宽圆柱邻，单一固定复角带上足小的整函数变化可在全时由实际光滑闭体实现。中央盘调模数及一行加权均差，新柱壳的调和Cauchy延拓逐次消去全余；真实全域势的二变界配反射，余满足eⱼ₊₁≤C2¹⁴ʲeⱼ²。可在正长初时段将两初谐钟及模数全部锁住而两硬帽相对转动。跨整个半周角及内区因子尚另付。

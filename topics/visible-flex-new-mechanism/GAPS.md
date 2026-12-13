@@ -18,6 +18,8 @@
 
 [固定圆盘指数费用](results/R940-one-large-thick-sphere-controls-both-harmonic-rims-through-degree-N-at-single-exponential-physical-cost.md)及[两条整柱领多项式费用](results/R940-measuring-two-complete-free-collars-prices-both-harmonic-rims-at-polynomial-cost-on-a-large-closed-sphere.md)作用于同一件真实大幅闭球，初径<9.69、整管>1、两签材幅>3.11及末相去标为正。对每个N，两端真谐角通过N次的全部Fourier荷、相对均角及模数可在整个物理时间逐时精确校正。仅准固定鼓包内支撑时局部球≥exp(−C(N+1))；另准在两真硬口外完整柱领作用并留宽c(N+1)⁻²旧领时，实际C²物理右逆费及全时球的倒数至多多项式，可取数据半径c(N+1)⁻³⁸。全张量一ppm还须内区共形密度和真实半周相差的价格。
 
+[同一大幅闭球可精确处方两端完整解析谐钟及模数](results/R940-the-two-entire-analytic-harmonic-rim-clocks-and-modulus-are-exactly-controllable-on-one-large-closed-sphere.md)。两枚真硬盘外保统一正宽圆柱邻，单一固定复角带上足小的整函数变化可在全时由实际光滑闭体实现。中央盘调模数及一行加权均差，新柱壳的调和Cauchy延拓逐次消去全余；真实全域势的二变界配反射，余满足eⱼ₊₁≤C2¹⁴ʲeⱼ²。可在正长初时段将两初谐钟及模数全部锁住而两硬帽相对转动。跨整个半周角及内区因子尚另付。
+
 [整闭厚球全时精确保全部材料子午线元和分半真弦](results/R940-one-closed-thick-sphere-preserves-every-meridian-line-element-during-both-large-motions.md)。两刚盖反向转，实体初径<9.85、全管>1、同期材差>3.11、去标>1.49；147456有向盒过整时两主率。此物各真缝和纵线已全部接回，周向还须另改：现材标共同误差≥5/6，即使任意重配自由环仍≥25/47。
 
 [真初闭度量过全部两片硬材弦门](results/R940-a-true-initial-closed-metric-passes-all-hard-pair-distance-tests-with-over-eighty-percent-of-the-Airy-sphere.md)。下盘2.21从平面弱弯，上盘保留原Airy面积>80%，南椭圆β=.37。显式两圆弧补环的初子午路>5.5765，而任相两口极弦<5.419；公靶可直接取真初闭面，整硬域每对过弦下界和短路上界。初径<9.99、管>1、材差>3.01，同刻像差正。另β=.47版保面积>83%，但该版初返路<4.87、末弦>5.36，已排9%误差。[真实底盘的首出圈绕行](results/R940-a-first-exit-angle-excludes-even-2700-ppm-on-the-realized-eighty-percent-Airy-initial-annulus.md)另排β=.37版及一切邻近初度量的0.27%误差；两实盘再用须改初返路或末足。
