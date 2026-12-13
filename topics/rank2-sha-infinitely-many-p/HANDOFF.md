@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3015：A single true mixed CM slope is a unit at positive-density study primes with arbitrary prescribed angular labels and depth
-
-固定一条混合斜率的真实反对称整读数，在正密度研究素数的任意角深度、任意两个指定标签上都有正密度单位见证。[完整证明](results/R3015-a-single-true-mixed-cm-slope-is-a-unit-at-positive-density-study-primes-with-arbitrary-prescribed-angular-labels-and-depth.md)。
-
 ### R3016：Fixed old Hecke combinations generate the entire real coefficient field, separate inverse conductor angles and remove one primitive angular factor on actual point lattices
 
 固定旧 Hecke 组合给全实系数域生成与真实反向槽分离。同时减常数可在真点像格上降低一阶，精确解去一个原增广因子。[完整证明](results/R3016-fixed-old-hecke-combinations-generate-the-entire-real-coefficient-field-separate-inverse-conductor-angles-and-remove-one-primitive-angular-factor-on-actual-point-lattices.md)。
+
+### R3017：Equality of the full local division towers and the exact delay for every pair of finite division depths
+
+固定连通层，加入全部连通扭点再取任意深度除法，两行轨道的无限域完全相同。有限层包含的最小深度差和全部相对指数由逆权商的移位整矩阵给出，其全部正初等因子由最初两层决定。[完整证明](results/R3017-equality-of-the-full-local-division-towers-and-the-exact-delay-for-every-pair-of-finite-division-depths.md)。
