@@ -409,3 +409,5 @@
 - 2026-12-14 13:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [真实二次Gram步长](scripts/r940_accept_quartic_steps_by_the_actual_quadratic_gram_law_and_retain_longer_trial_contacts.py)。285物理每次方向都在固定540×5×8真二次全族试七步含零，保下降者。对应长步单独收集约束避免漏峰，终物独网上检。
 
 - 2026-12-14 13:41:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。沿用九姿同一Hermite靶、同一四标定参数，直接对遗漏姿重求面积一变零的真实图和双材图，逐轮重算真实非线性余项。
+
+- 2026-12-14 13:42:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 直接位置保持初弦已达实际.09006ppm，但增弦.071的独网焦比1.22039及102.588ppm未过。新算从已过的真弦.071/.072实位作割线，加入精确角积分的物理二阶导步正则，并让细网参与每次实曲率和试步验收。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。

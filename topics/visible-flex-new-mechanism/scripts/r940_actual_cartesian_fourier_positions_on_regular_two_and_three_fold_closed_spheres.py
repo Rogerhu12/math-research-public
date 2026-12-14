@@ -221,6 +221,37 @@ class Cartesian:
    J+=diag(sign*(-coef[:,1]*N[:,comp]-2*lam*Tv[:,comp]*v[:,1])/R)@self.position_map(0,1,comp,rows)
   if self.nmetric:J=sp.hstack([J,sp.csr_matrix((len(rows),self.nmetric))],format='csr')
   return J,abs(lam)
+ def physical_regularizer(self,mu1,mu2):
+  from numpy.polynomial.legendre import leggauss
+  q,w=leggauss(5);left=self.knots[:-1];right=self.knots[1:]
+  x=((left+right)[:,None]/2+(right-left)[:,None]*q/2).ravel()
+  weights=((right-left)[:,None]*w/2).ravel()
+  degree=max(D.power+2*(D.np-1) for kind,n,D,sl in self.fields)
+  qp,wp=leggauss(degree+2);rho=(1+qp)/2
+  xx=np.r_[x,self.ref.L-self.ref.cut*rho];pp=np.r_[np.full(len(x),-1.),rho]
+  ww=np.r_[weights,self.ref.cut*wp/2]/self.ref.L
+  rad=self.ref.geometry(xx,pp)['r'];blocks=[]
+  for kind,n,D,sl in self.fields:
+   P=D.evaluate(xx,pp)
+   if kind=='z':freq=self.mode*n;factor=1. if n==0 else .5
+   elif kind=='w':freq=1+self.mode*n;factor=1.
+   else:freq=2*n+1;factor=.5
+   Q=sp.csr_matrix((D.n,D.n))
+   if mu1:
+    Q+=mu1*(P[1].T@diag(ww)@P[1])
+    if freq:Q+=mu1*freq**2*(P[0].T@diag(ww/rad**2)@P[0])
+   if mu2:
+    Q+=mu2*(P[2].T@diag(ww)@P[2])
+    if freq:
+     Q+=2*mu2*freq**2*(P[1].T@diag(ww/rad**2)@P[1])
+     Q+=mu2*freq**4*(P[0].T@diag(ww/rad**4)@P[0])
+   blocks.append(factor*Q)
+  R=sp.block_diag(blocks,format='csr')[self.free][:,self.free]
+  if self.nmetric:R=sp.block_diag((R,sp.csr_matrix((self.nmetric,self.nmetric))),format='csr')
+  log('CART_PHYSICAL_REGULARIZER',first=mu1,second=mu2,radial_quadrature=len(xx),
+      angular_integration='exact Fourier orthogonality',nonzeros=R.nnz)
+  return R
+
  def valid(self,stats):
   return np.isfinite(list(stats[k] for k in ['metric_peak','focus','hmax','min_metric_determinant'])).all() and stats['focus']<self.cfg.get('focus_ceiling',.985) and stats['min_metric_determinant']>.2 and stats['hmax']<.3 and stats.get('radial_support_ratio',0.)>=self.cfg.get('min_radial_support_ratio',-1.e10) and self.cfg.get('chord_window',[-1.e10,1.e10])[0]<=stats['chord']<=self.cfg.get('chord_window',[-1.e10,1.e10])[1]
 
@@ -314,48 +345,46 @@ def save_state(model,z,stage,out,extra):
  np.savez_compressed(path,z=z,knots=model.knots,config=json.dumps(model.cfg),extra=json.dumps(extra))
  log('CART_SAVED',stage=stage,sha=sha(path),**extra)
  return sha(path)
-def merit(model,z,target,rr=None,stats=None,ctx=None):
+def merit(model,z,target,rr=None,stats=None,ctx=None,physical_ctx=None):
  if rr is None:rr,stats,ctx=model.metric(z)
  soft=model.cfg['curvature_soft'];cw=model.cfg['curvature_weight']
  _,p1,p2=model.pole(z)
- curve=np.maximum(0.,ctx['kk']-soft)
- curv=float(np.sum(curve*curve)/model.ns+(max(0.,abs(p1)-soft)**2+max(0.,abs(p2)-soft)**2)/model.ns)
+ pc=ctx if physical_ctx is None else physical_ctx
+ curve=np.maximum(0.,pc['kk']-soft);count=len(curve)
+ curv=float(np.sum(curve*curve)/count+(max(0.,abs(p1)-soft)**2+max(0.,abs(p2)-soft)**2)/count)
  return float(np.mean(rr*rr)+cw*curv+(10*(stats['chord']-target)**2 if model.cfg.get('chord_constraint',True) else 0.))
 def solve(model,z,target,stage,out):
  cfg=model.cfg;damp=float(cfg['damping']);accepted=0
  scale=np.sqrt(3*model.ns);reg=None;cache=None
+ physical=getattr(model,'physical_check',model)
  for iteration in range(cfg['iterations']):
   rr,stats,ctx=model.metric(z)
+  if physical is model:pstats,pctx=stats,ctx
+  else:_,pstats,pctx=physical.metric(z)
   log('CART_ITER',stage=stage,iteration=iteration,target=target,stats=stats,damping=damp,
-      seconds=time.monotonic()-START,memory=memory())
-  if stats['metric_peak']<cfg['tolerance'] and (not cfg.get('chord_constraint',True) or abs(stats['chord']-target)<cfg['marker_tolerance']):break
-  active=np.flatnonzero(ctx['kk']>cfg['curvature_soft'])
+      physical_stats=pstats,seconds=time.monotonic()-START,memory=memory())
+  if max(stats['metric_peak'],pstats['metric_peak'])<cfg['tolerance'] and (not cfg.get('chord_constraint',True) or abs(stats['chord']-target)<cfg['marker_tolerance']):break
+  active=np.flatnonzero(pctx['kk']>cfg['curvature_soft'])
   PJ,pr=pole_penalty(model,z,cfg['curvature_soft'])
   rebuild=cache is None or iteration-cache['iteration']>=cfg.get('normal_rebuild_every',4)
   if cache is not None and (not np.array_equal(active,cache['active']) or len(pr)!=cache['pole_rows']):rebuild=True
   if rebuild:
    stamp=time.monotonic()
    rr,stats,ctx,J=model.metric(z,True)
-   CJ,curv=model.curvature_jacobian(z,ctx,active)
-   weight=np.sqrt(cfg['curvature_weight']/model.ns)
+   CJ,curv=physical.curvature_jacobian(z,pctx,active)
+   weight=np.sqrt(cfg['curvature_weight']/physical.ns)
    L=sp.vstack([J/scale,weight*CJ,weight*PJ],format='csr')
-   mu=float(cfg.get('physical_regularization',0.))
-   if mu and reg is None:
-    DX,DT=model.first_maps()
-    reg=sum((A.T@A for A in DX),sp.csr_matrix((model.npos,model.npos)))
-    for A in DT:
-     B=diag(1/model.r)@A;reg+=B.T@B
-    reg/=model.ns
-    if model.nmetric:reg=sp.block_diag((reg,sp.csr_matrix((model.nmetric,model.nmetric))),format='csr')
+   mu=float(cfg.get('physical_regularization',0.));mu2=float(cfg.get('second_derivative_regularization',0.))
+   if (mu or mu2) and reg is None:reg=model.physical_regularizer(mu,mu2)
    normal=(L.T@L).tocsc()
-   if mu:normal+=mu*reg
+   if reg is not None:normal+=reg
    dd=np.abs(normal.diagonal());dd=np.maximum(dd,max(float(dd.max())*1.e-12,1.e-20))
    cache=dict(L=L,normal=normal,diag=dd,iteration=iteration,active=active.copy(),pole_rows=len(pr),weight=weight)
    log('CART_NORMAL_BUILD',stage=stage,iteration=iteration,nonzeros=normal.nnz,seconds=time.monotonic()-stamp,memory=memory())
    del J,CJ,L,normal;gc.collect()
   else:log('CART_NORMAL_REUSE',stage=stage,iteration=iteration,age=iteration-cache['iteration'])
   weight=cache['weight']
-  rhs=np.r_[rr/scale,weight*(ctx['kk'][active]-cfg['curvature_soft']),weight*pr]
+  rhs=np.r_[rr/scale,weight*(pctx['kk'][active]-cfg['curvature_soft']),weight*pr]
   L=cache['L'];normal=cache['normal']+diag(damp*cache['diag'])
   b=-np.asarray(L.T@rhs).ravel()
   if cfg.get('chord_constraint',True):
@@ -366,18 +395,20 @@ def solve(model,z,target,stage,out):
    step=y+v*((target-model.chord(z)-crow@y)/den)
   else:
    ans=base.solve_normal(normal,b,cfg.get('normal_solver','cholmod'));step=ans
-  before=merit(model,z,target,rr,stats,ctx);success=False
+  before=merit(model,z,target,rr,stats,ctx,pctx);success=False
   for power in range(16):
    alpha=2.**(-power);trial=z+alpha*step
    try:
     tr,ts,tc=model.metric(trial)
-    after=merit(model,trial,target,tr,ts,tc)
+    if physical is model:fs,fc=ts,tc
+    else:_,fs,fc=physical.metric(trial)
+    after=merit(model,trial,target,tr,ts,tc,fc)
    except (ValueError,FloatingPointError,np.linalg.LinAlgError):continue
-   if model.valid(ts) and after<before:
+   if model.valid(ts) and physical.valid(fs) and max(ts['metric_peak'],fs['metric_peak'])<cfg.get('trial_metric_limit',1.) and after<before:
     z=trial;accepted+=1;success=True
     damp=max(1.e-13,damp*(.45 if power==0 else 1.5))
     log('CART_STEP',stage=stage,iteration=iteration,alpha=alpha,merit_before=before,merit_after=after,
-        metric=ts['metric_peak'],chord=ts['chord'],focus=ts['focus'])
+        metric=ts['metric_peak'],physical_metric=fs['metric_peak'],chord=ts['chord'],focus=fs['focus'])
     break
   if not success:
    damp*=30.;cache=None
@@ -405,6 +436,9 @@ def main():
   assert sha(cfg['seed_state'])==cfg['seed_state_sha']
   knots=np.unique(np.r_[seed['knots'],cfg.get('extra_position_knots',[]),cfg.get('waist_width',.2)])
   model=Cartesian(cfg,ref,knots);z=fit_original(model,cfg,out)
+ previous_z=None
+ if cfg.get('predictor'):
+  pcfg=dict(cfg);pcfg.update(cfg['predictor']);previous_z=fit_original(model,pcfg,out)
  if model.mode==3 and cfg.get('marker_sign') is None:
   cfg['marker_sign']=float(np.sign(model.raw_chord(z))) or 1.;model.marker_sign=cfg['marker_sign']
  if cfg.get('preserve_chord_window_fraction'):
@@ -413,16 +447,29 @@ def main():
  save_state(model,z,-1,out,dict(stats=init))
  checks(model,z)
  check=Cartesian(cfg,ref,knots,True)
+ if cfg.get('check_curvature_during_search'):model.physical_check=check
  independent=check.metric(z)[1]
  log('CART_INDEPENDENT_INITIAL',stats=independent)
  reports=[dict(stage=-1,working=init,independent=independent)]
  initial_chord=model.chord(z)
  for stage,value in enumerate(cfg['chord_targets']):
   target=initial_chord if value=='initial' else float(value)
+  old_z=z.copy()
+  if previous_z is not None and abs(target-model.chord(z))>cfg['marker_tolerance']:
+   delta=model.chord(z)-model.chord(previous_z)
+   if abs(delta)>1.e-9:
+    alpha=(target-model.chord(z))/delta
+    if 0.<alpha<2.1:
+     candidate=z+alpha*(z-previous_z);ps=check.metric(candidate)[1]
+     good=check.valid(ps) and ps['metric_peak']<cfg.get('trial_metric_limit',1.)
+     log('CART_SECANT_PREDICTOR',stage=stage,alpha=alpha,from_chord=model.chord(z),
+         previous_chord=model.chord(previous_z),stats=ps,used=bool(good))
+     if good:z=candidate
   z,stats,accepted=solve(model,z,target,stage,out)
   ind=check.metric(z)[1]
   state=save_state(model,z,stage,out,dict(target=target,accepted=accepted,stats=stats,independent=ind))
   reports.append(dict(stage=stage,target=target,accepted=accepted,stats=stats,independent=ind,state=state))
+  if abs(model.chord(z)-model.chord(old_z))>1.e-9:previous_z=old_z
   (out/'cart-report.json').write_text(json.dumps(reports,indent=2))
   log('CART_INDEPENDENT',stage=stage,stats=ind,seconds=time.monotonic()-START)
   if cfg.get('max_seconds') and time.monotonic()-START>=cfg['max_seconds']:
