@@ -1,8 +1,8 @@
-name: Two rotated-gradient tests with no prescribed common metric
+name: Move the physical derivative center in the original displacement window
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_two_physical_times_with_independent_rotated_gradients_and_an_unknown_common_metric.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_displacement_limited_physical_derivative_centers_for_independent_static_corrections.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -37,8 +37,7 @@ jobs:
           sparse-checkout: |
             /topics/visible-flex-new-mechanism/scripts/r940_common_angular_speed_on_the_hundred_and_forty_two_real_pieces.py
             /topics/visible-flex-new-mechanism/scripts/r940_exact_quadratic_updates_for_the_fixed_middle_of_the_actual_motion.py
-            /topics/visible-flex-new-mechanism/scripts/r940_rotated_gradient_stresses_for_the_original_middle_and_independent_static_corrections.py
-            /topics/visible-flex-new-mechanism/scripts/r940_two_physical_times_with_independent_rotated_gradients_and_an_unknown_common_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_displacement_limited_physical_derivative_centers_for_independent_static_corrections.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -124,9 +123,9 @@ jobs:
           done
           echo 'c168caba227f200220fc5cb3cc040e82aa954fb429f6a9d51b81d0e04deae227  moving.zip' | sha256sum -c -
           unzip moving.zip 'link-*.npz'
-      - name: Eliminate the common tensor between pairs of actual poses
+      - name: Check four independent physical corrections at the true middle
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_two_physical_times_with_independent_rotated_gradients_and_an_unknown_common_metric.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_displacement_limited_physical_derivative_centers_for_independent_static_corrections.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python "$program" "cubic/$parameters" "affine/$parameters" 120 0,142 0,284 0,75 75,142 87,142 75,209
+          python "$program" "cubic/$parameters" "affine/$parameters" 0 75 87 139
