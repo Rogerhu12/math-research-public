@@ -344,3 +344,4 @@
 - 2026-12-14 C。更新 `.github/workflows/recover-six-moving-intervals.yml`，将[0,318)原生失联角分区拆为四小作业，原 cda82dde 与所有输入不改。
 
 - 2026-12-14 09:40:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。三镜等变三次空间多项式独立移动水平极点一喷和内部各点，真实匹配价联优，另查真实二喷与焦值。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+- 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_a_positive_matrix_denominator_paired_with_every_physical_time_control_on_the_corrected_sphere.py` 保留全部八段实际位置，同网同刻同下标比较三个焦上界，使用已证尖锐矩阵分母。
