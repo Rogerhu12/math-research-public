@@ -303,3 +303,25 @@ State `06609052cab698ec8fd36376bac87fd4e60ab9a19b1a67e7a67b1a178596a361`; report
 The .077/.080/.084/.089 state digests are, respectively, `010d030bfb93556a850d3224dab97c217e492d27fbb816067e74018a3100ccb3`, `5002660b03ff91392b5467187ce27943a9b264cd7a634943ecbd8e58c0865302`, `eba7743829e99fcc7fae71b9983fdad884ce7c499a66b135e462b322ec2f8a45`, and `734b1e30506ed9beb013a26a568d64ac34d48e8ecfacce7ef1756bdf7bcc6dd6`. Report `63b0ee45b72fd87adde99382026927acd16c01287071a5d8c9d6c4b26eb9a150`; archive 16763343877 SHA-256 de1a6d3207a34d6c27938cd6c4c85707c978c496f8b1ab696ae84e78e87d39df. Runtime 798.561 seconds; memory 5151 MiB.
 
 The direct quadratic prediction is effective, but the old angular radius and finite meridian profiles still constrain this input search. The separate full-mean branch below is therefore preferred for the next continuation.
+
+## 2026-12-14 — Both full metric averages reach a true .099 chord
+
+[Full-mean quadratic continuation](https://github.com/Rogerhu12/math-research-public/blob/e984f08e88eb3e79931d068e6329d109b67f8fdc/topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/e984f08e88eb3e79931d068e6329d109b67f8fdc/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49310280470 computes both metric coefficients from the complete physical angular means. Their independent Fourier integration discrepancies are $2.22e-15$ and $9.99e-16$; the position Jacobian includes both means' derivatives. The actual results are:
+
+| True chord | Independent metric error (ppm) | Actual focus | Accepted corrections |
+|---:|---:|---:|---:|
+| .077 | .04394115227235318 | .8415986698228746 | 1 |
+| .080 | .13976987567332344 | .8477985493214559 | 1 |
+| .084 | .24863648973028063 | .856388401409461 | 5 |
+| .089 | .5458347515086004 | .867450059782588 | 16 |
+| .095 | .7331492828420157 | .8810478864267793 | 16 |
+| .099 | .7089429671222865 | .8902790242482337 | 16 |
+| .103 | 1.5759378517721245 | .8996661650055823 | 16 |
+
+The requested .103 jump from .095 initially predicts 65.86 ppm and is declined. The automatic halving uses .099, whose prediction is 18.33 ppm and whose corrected state passes the .75 ppm gate. The later .103 correction reaches the true chord and keeps the physical curvature margin, but **fails the metric gate**. It can be refined at the same chord; it is not a completed sub-ppm state.
+
+At .099 the radius is 1.1371803904306819, support .5417500134291708 and support/radius .47639760409867343. At .103 the radius is 1.1491342153785435, support .5379577679897581 and support/radius .46814180692770174. The new angular metric profile differs from the original by a maximum logarithmic radius ratio of only .00024679291842464365 at .103; freeing it has not yet produced a substantially redesigned radius profile. The remaining error peaks near $x=.874765417364162$, $\theta=0$. The next refinement keeps this real geometry and inserts radial knots around that region before further chord steps.
+
+Useful state digests: .089 `54fd19f5a923e38c8f7532ab7ed9949b040e50a8eecec59cc0d048deea7811ba`, .095 `976a76453f3b92b1eec5ed1a0de2301d30a4b3c0a73ec84827ea485f0cdf3795`, .099 `647442223abd750de2c5e3d6f75b0399cdce9a4870a1740af848b2c323a52784`, and unfinished .103 `25b8e889cfa56e7f2ba26413f40550debc10dc36c9d5043307445ea1c59eab69`. Report `68ad5ba5317d31cbdbba82dd026cf3fc7bfdaa054eaf2ffdc399bda2fa117b6a`; archive 16764737100 SHA-256 78ebf3a94010703cb8d51925112c29f6478fb3870c18a5c8c692455ed52b2e36. Runtime 797.577 seconds; memory 5170 MiB.
+
+Every row chooses its own full comparison metric. These are static mother-surface searches; fixed-metric refinement, macroscopic normalized displacement and true image change remain required.
