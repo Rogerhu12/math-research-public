@@ -1,0 +1,35 @@
+name: Fit the weighted scalar determinant on the entire free-initial spindle sphere
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_fit_the_weighted_scalar_determinant_on_a_free_initial_radial_sphere_and_the_complete_spindle_disk.py'
+      - '.github/workflows/astra-spindle-squared-radius-rms.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {tag: inclined, hard: 1.025, bulge: .38, nv: 35, ns: 61, m: 8, n: 8}
+          - {tag: widecap, hard: .64, bulge: .68, nv: 39, ns: 65, m: 9, n: 9}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip install -q numpy scipy
+      - run: python -m pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_fit_the_weighted_scalar_determinant_on_a_free_initial_radial_sphere_and_the_complete_spindle_disk.py --ns ${{ matrix.ns }} --nv ${{ matrix.nv }} --radial ${{ matrix.m }} --angle ${{ matrix.n }} --hard ${{ matrix.hard }} --steps 180 --bulge ${{ matrix.bulge }}
+        env:
+          OPENBLAS_NUM_THREADS: 1
+          OMP_NUM_THREADS: 2
+      - uses: actions/upload-artifact@v4
+        with:
+          name: spindle-squared-radius-rms-${{ matrix.tag }}
+          path: |
+            radial-scalar.npz
+            radial-scalar.json
