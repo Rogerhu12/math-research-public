@@ -89,3 +89,5 @@
 - [R3735](results/R3735-lower-exterior-371.md) 原 B 第 13 开段外 .341690<M<.371，严格下降 >.006692，保全部指定姿势。
 
 - [R3305](results/R3305-bound-on-the-w13-motion.md) R2698 初面原运动更紧上界，全程 <1.72 ppb、13 外 <1.55，保两弧及全部姿势。
+
+- [R3594](results/R3594-accurate-arc-on-the-closer-sphere.md) R3526 初面最后三级整球过 [.622,5/8]，十三姿及十一降保持，该弧真降 >.18276 ppb。
