@@ -22,7 +22,7 @@
 
 ## C　整四次真物与固定度量加密
 
-[十一补全域74.75 ppm](results/R940-disjoint-actual-quartic-controls-and-one-spectral-comparison-over-the-entire-motion.md#the-motion-with-eleven-disjoint-changes)、[初径<2.986446](results/R940-tight-initial-diameter-and-a-wider-tube-test-for-the-complete-quartic-motion.md)，管≥.298672、材>.300184D且同刻像正，原物任靶>74.7484379 ppm。
+[十二补全域74.7482 ppm](results/R940-disjoint-actual-quartic-controls-and-one-spectral-comparison-over-the-entire-motion.md#a-whole-motion-price-below-the-exact-lower-bound-of-the-preceding-physical-family)、[初径<2.986446](results/R940-tight-initial-diameter-and-a-wider-tube-test-for-the-complete-quartic-motion.md)，管≥.298672、材>.300184D且同刻像正，此前十一补物任靶>74.7484379 ppm。
 
 [整中段及真实靶姿](results/R940-one-real-comparison-surface-and-a-certified-bridge-at-the-middle-of-the-quartic-motion.md)全族真实H<93 ppm，285实位复网85.227焦.998676，[镜腰锚定](results/R940-the-order-of-two-overlapping-mirror-chords-with-a-common-curvature-profile.md#certified-horizontal-loss-from-the-axis-of-the-realized-middle)管≥.298645保镜锚定同H趋零一初标须动>.00495。[新正腰](results/R940-a-common-positive-turn-and-the-actual-transverse-speed-in-the-eleven-change-position-fields.md)整张量同，轴增>.8964553；[六姿接盘](notes/R940-physical-cap-refinement-with-the-exact-positive-waist-tensor-held-fixed.md)联动实中姿复网78.965 ppm，冻结后整钟接盘在验。[十一补全域同面积开网](results/R940-a-vertical-area-correction-with-the-three-mirror-arcs-fixed-on-the-eleven-change-quartics.md)三弧标定后实垂向位移<.000270765，真管≥.298647、材>.300145D且同刻像正，余八盘剪切。[早期实位、六短段及方向排除](notes/2026-12-14-position-links-through-the-fixed-metric-comparisons.md)。
 

@@ -196,7 +196,7 @@ For any tested symmetric form $X$ the spectral error $p$ relative to $Z$ is the 
 $$
  (74.74843790108,\ 74.75).
 $$
-At a single material point two actual times force the lower endpoint. A further compact physical change removes this particular obstruction. On its entire support the new all-time comparison is strictly below **74.25 ppm**. The global upper bound remains **74.75 ppm**. The twelfth field still has $D_0<2.986446$, reach at least $.298672$ throughout and a simultaneous $\delta_{\rm mat}>.300184D_0,\ \delta_{\rm E}>0$.
+At a single material point two actual times force the lower endpoint. A further compact physical change removes this particular obstruction. On its entire support the new all-time comparison is strictly below **74.25 ppm**. At this stage the inherited global upper bound was **74.75 ppm**. The twelfth field still has $D_0<2.986446$, reach at least $.298672$ throughout and a simultaneous $\delta_{\rm mat}>.300184D_0,\ \delta_{\rm E}>0$.
 
 [Source](https://github.com/Rogerhu12/math-research-public/blob/c42dc24cacaf929d646918ade67908a1aa25e7b4/topics/visible-flex-new-mechanism/scripts/r940_a_two_pose_obstruction_outside_eleven_regions_and_a_true_local_quartic_position_change.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/c42dc24cacaf929d646918ade67908a1aa25e7b4/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49370797837](https://github.com/Rogerhu12/math-research-public/actions/runs/49370797837), job 151942741062. Archive 16799857560 SHA-256 69078fb51feb997f9b3540fbb1bdf8bdcd456d2da15c0931c8dee651788fb8c1. The chosen.json SHA-256 is 970612a45263c4642443e5fef0dff81e2de424620c77331e57ce8abe0e48b628. The support.json SHA-256 is 48fd2cd06171a8fb6a416ea2aab86951dcb3149366b841df666fbfa27411bb37.
 
@@ -220,3 +220,24 @@ This quantity is attained for just these two forms by $(X+Y)/2$. The source eval
 Use the eight fields of the preceding construction, at angular center 6 with width 2, radial cell 50 and $v_*=.12191$. Use precisely the 33 nonzero side and time records of the new archive. The powers of the centered radial monomial and of the angular weight, in order, are $(1,0),(0,1),(2,0),(3,0),(1,1),(0,2),(1,2),(2,1)$. Their scale and the two quintic continuations are given by the source. All control increments have integer coordinates in units of $10^{-10}$ before multiplication by the common position scale. The program adds each change to the corresponding displacement and to every incident quartic. The middle and the waist are unchanged. The added fields vanish through order two at the outer edges. Their paired indices $2\le j<10,\ 48\le k<53$ are disjoint from the eleven previous rectangles.
 
 The same two-time test at the same rational coordinates now gives $(73.79594027130,73.79594027131)$ ppm. The independent full tensor and geometry verification of the 40 affected pairs gives 15, 3, 21 and 1 passes at 73.25, 73.75, 74 and 74.25 ppm, respectively. The last pair is $(9,50)$. There are 7125 geometric leaves and zero failed tests. The full displacement window of $.00014$ passes throughout. Replace all tests on the 40 pairs and retain the previous certificates on their complement. The comparison and tube arguments are unchanged. Every new index has radial level below 79, so the [initial diameter estimate](./R940-tight-initial-diameter-and-a-wider-tube-test-for-the-complete-quartic-motion.md#what-may-change-in-the-first-frame) still applies. The new global estimate allows a new single metric. It does not assert this estimate for the fixed 570-form center above.
+
+## A whole-motion price below the exact lower bound of the preceding physical family
+
+Keep exactly the twelve actual position fields above. On this single continuous motion there exists a smooth positive metric $h$ for which, at every time and every material point,
+$$
+ (1-74.7482\,10^{-6})h\prec dF_t^\top dF_t\prec(1+74.7482\,10^{-6})h.
+$$
+The preceding eleven-patch motion requires more than $74.74843790108$ ppm even with an arbitrary choice of metric. The twelfth change therefore strictly improves the whole-motion price. It preserves the bounds $D_0<2.986446$, $\operatorname{reach}(F_t)\ge .298672>.1D_0$ and the simultaneous $\delta_{\rm mat}>.300184D_0$, $\delta_{\rm E}>0$.
+
+The previous certificates cover the closures of all 520 changed material pairs. The first eleven fields account for 480 pairs at most 74.6 ppm, and the twelfth covers the other 40 at most 74.25 ppm. On the complement the verifier reconstructs both actual sides on panels $j$ and $239-j$. It reverses the latter angular coordinate and its tangent sign, keeps the earlier 123 position increments, and degree-elevates the 43 affine and 28 cubic links before adding the five true controls on each quartic. The 285-control table SHA-256 is `214acae57f4ed950b02fa58f86b5bc578573c91ce4bbfd79df39c1a2a85adafe`. Each material pair supplies one reference and $2\cdot71\cdot5$ position-derivative controls, each represented by 36 polynomials. Their degree-eight Bernstein Gram products enclose every intermediate time on all 142 links. Both matrix signs pass on the same comparison form of each local box. The strict inequalities give open neighborhoods, and convexity permits the smooth partition of unity used above across box boundaries and symmetry seams.
+
+| Group | Native job | Complement pairs | 74.6 ppm | 74.73 ppm | 74.7482 ppm |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 152002531294 | 2308 | 2302 | 6 | 0 |
+| 1 | 152002531303 | 2333 | 2325 | 8 | 0 |
+| 2 | 152002531557 | 2338 | 2338 | 0 | 0 |
+| 3 | 152002531433 | 2353 | 2353 | 0 | 0 |
+| 4 | 152002530920 | 2388 | 2384 | 3 | 1 |
+| Total | | 11720 | 11702 | 17 | 1 |
+
+The only pair using the final threshold is $(84,76)$. With the 520 changed pairs, coverage is $12240/12240$. The upper bound leaves open both a whole-motion 1 ppm certificate and refinement for the same fixed input. [Pinned source](https://github.com/Rogerhu12/math-research-public/blob/afafac73fa0dbe71147da8e47fda2ba15ecdcb06/topics/visible-flex-new-mechanism/scripts/r940_reprice_all_unchanged_material_cells_of_the_twelve_patch_motion_on_the_continuous_clock.py) · [All five job logs and per-pair archives](https://github.com/Rogerhu12/math-research-public/actions/runs/49387526753).
