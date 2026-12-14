@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 45014cd97c01358cc7ce03bd2aec56d2d42adcc3
+Latest README comparison: a103639fae26d5225ef2f13689ba160295536094
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: 45014cd97c01358cc7ce03bd2aec56d2d42adcc3
 
 ## 最近结论
 
-[R4136](results/R4136-two-witnesses-on-original-pressure-graph.md) 未改38/20段真峰分别>.427308/.40665 ppb，供下一整段真实下降链。
+[R4068](results/R4068-complete-arc-with-inverse-material-field.md) 新33整面全时<.257 ppb；宽条付导出费，极窄连片由真实物面导数桥接。

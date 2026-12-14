@@ -359,3 +359,5 @@
 - [R4208](results/R4208-specified-averaging-radius-and-physical-clock-jumps.md) 统一平均半径2^-96的C²实现保新物理钟折点、径向和有限角频。
 
 - [R4136](results/R4136-two-witnesses-on-original-pressure-graph.md) 未改38/20段真峰分别>.427308/.40665 ppb，供下一整段真实下降链。
+
+- [R4068](results/R4068-complete-arc-with-inverse-material-field.md) 新33整面全时<.257 ppb；宽条付导出费，极窄连片由真实物面导数桥接。
