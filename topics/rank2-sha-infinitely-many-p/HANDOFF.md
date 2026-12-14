@@ -58,3 +58,7 @@ R3867 至3899 的指定 Weber 零、完整零除子和非阿贝尔分歧计算�
 ### R3880：One tame-admissible CM triple gives both the original polar projection and the native generalised Kato class
 
 满足已发表定理 tame 条件的一组固定 CM 三重积，同时给原物理极点投影与原广义 Kato 类；后者尚差一个可能为零的当地标量。[完整证明](results/R3880-one-tame-admissible-cm-triple-gives-both-the-original-polar-projection-and-the-native-generalised-kato-class.md)。
+
+### R3915：A positive common integer for all ordinary central windows with the exact half-factorial cost left after inert division
+
+同一对真实正整数同步保留全部普通中央窗口，逐权锁定并剥去惯性因子后有精确半阶乘成本。[完整证明](results/R3915-a-positive-common-integer-for-all-ordinary-central-windows-with-the-exact-half-factorial-cost-left-after-inert-division.md)。
