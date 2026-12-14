@@ -168,3 +168,4 @@
 - 2026-12-14 21:54:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 取自由轴拟合的弯角整数节点，在H1确切弧长上重算坐标与曲率，逐格付两实物端点与三次弦偏、整时角插值。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
 
 2026-12-14：同570均值g的全方向曲率锥17次真更改至85.3530 ppm；独立1122×801网88.0593 ppm且焦.99995653略超门。六喷精确分离核验、哈希和继续接口见[固定真实均值首姿](notes/R940-fixed-physical-mean-metrics-and-the-actual-macro-initial-sphere.md)。
+- 2026-12-14 21:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_freeze_the_symmetric_joint_solution_and_refine_all_six_positive_turn_position_fields.py)。真六姿与中姿联解后固定第七实姿，保正腰一喷，六次独立整帽改形与1440×10复网。
