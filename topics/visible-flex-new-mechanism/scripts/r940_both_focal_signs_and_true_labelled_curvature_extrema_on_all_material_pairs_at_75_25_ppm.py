@@ -314,7 +314,7 @@ def components():
                     previous_fields.setdefault(key,[]).append((z,indices,active))
         if tag=='inside':inside=seen
         assert len(seen)==count_expected
-        report('RESTORED',tag=tag,count=len(seen))
+        report('RESTORED',layer=tag,count=len(seen))
 def configure(nodes):
     global region,active,indices,columns,radial_cells
     active=set(tuple(p) for p in nodes)
