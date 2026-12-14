@@ -75,7 +75,9 @@ def main():
   G=whole_input(t,v[:,None],p[None,:]);K=intrinsic_gauss(G)
   rec=dict(clock=t,**geometry(G),cutoff_gauss_min=float(K[(v>=.1)&(v<=.4)].min()),
    exterior_gauss_min=float(K[v>=.4].min()),
-   sign_changes=np.count_nonzero((K[1:]>0)!=(K[:-1]>0),axis=0).tolist())
+   sign_change_range=[int(f(np.count_nonzero((K[1:]>0)!=(K[:-1]>0),axis=0))) for f in (np.min,np.max)],
+   waist_gauss_range=[float(K[0].min()),float(K[0].max())],
+   beyond_seed_gauss_min=float(K[v>=.06].min()))
   physical.append(rec);print('WHOLE_POSITIVE_CAP_PHYSICAL',json.dumps(rec),flush=True)
  vv=np.linspace(.90,.9999,77)[:,None];pp=np.linspace(0.,np.pi/2,97)[None,:]
  true=whole_input(0.,vv,pp);direct=disk_jets(vv,pp,a=.001,b=.0005)
