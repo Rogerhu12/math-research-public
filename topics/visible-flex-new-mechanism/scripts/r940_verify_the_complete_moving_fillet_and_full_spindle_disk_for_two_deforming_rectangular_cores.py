@@ -42,7 +42,7 @@ def contact_threshold(a, radius=R):
     return (target**2-np.sqrt((length**2-target**2)*(L2**2-target**2)))/length
 
 
-def prices(boxes, cap, high, radius_value=R):
+def prices(boxes, cap, high, radius_value=R, anisotropy=0.):
     L2=radius_value+RP
     t, u, az, dt, du, daz = boxes.T
     a = .66+.17*t
@@ -82,10 +82,19 @@ def prices(boxes, cap, high, radius_value=R):
     eresid = epos + slope*dt + EPS
     # The nearest-point residual is one-Lipschitz in the sample point.
     # Its variation with the core is at most its center, widths and radius changes.
-    no_contact = np.abs(length-L2)>eresid+EPS
+    shift=2*radius_value*(3*anisotropy+anisotropy**2)
+    no_contact = np.abs(length-L2)>eresid+shift+EPS
     normal_dot = (H*ca)*rx+(H*sa)*ry+G*rz
     floor = contact_threshold(.66+.17*(t-dt),radius_value)-EPS
-    margin = normal_dot - L2*enorm - eresid - floor - EPS
+    if anisotropy:
+        amin=.66+.17*(t-dt)
+        dmin=amin*cs(VC)/np.sqrt(1-(amin*sn(VC))**2)
+        first=dmin/(1+anisotropy)**2+radius_value
+        second=RP/(1+anisotropy)**2+radius_value
+        target=2*radius_value
+        cos_floor=(target**2-np.sqrt((first**2-target**2)*(second**2-target**2)))/(first*second)
+        floor=L2*(cos_floor+4*anisotropy)+shift
+    margin = normal_dot - (L2+shift)*enorm - eresid - floor - 2*EPS
     contact_done = no_contact | (margin>0.)
 
     if cap:
@@ -98,14 +107,14 @@ def prices(boxes, cap, high, radius_value=R):
         test = cs(v)*cs(a*az)+.157-.29*sn(v)
         outside_hard = ((v-VC*du>VH+EPS)
                         | (test < -(1.29*VC*du+.17*PI*dt+.83*daz+EPS)))
-        hard_floor = length-L2-eresid-EPS
+        hard_floor = length-L2-eresid-shift-EPS
         hard_done = outside_hard | (hard_floor>0.)
         hard_floor = np.where(outside_hard,np.inf,hard_floor)
     done = contact_done & hard_done
     return done, np.where(no_contact,np.inf,margin), hard_floor
 
 
-def certify(cap, high, radius_value=R):
+def certify(cap, high, radius_value=R, anisotropy=0.):
     counts = [12,12,28]
     meshes = [(np.arange(n)+.5)/n for n in counts]
     t,u,w = np.meshgrid(*meshes,indexing='ij')
@@ -119,7 +128,7 @@ def certify(cap, high, radius_value=R):
         remaining = []
         for start in range(0,len(boxes),6000):
             part = boxes[start:start+6000]
-            done, contact, hard = prices(part, cap, high, radius_value)
+            done, contact, hard = prices(part, cap, high, radius_value, anisotropy)
             checked += len(part)
             leaves += int(done.sum())
             if done.any():

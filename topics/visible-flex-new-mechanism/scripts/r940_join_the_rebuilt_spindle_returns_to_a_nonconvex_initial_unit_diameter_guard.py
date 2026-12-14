@@ -20,7 +20,7 @@ EPS = 2.e-8
 HEIGHT_ERROR = .00005
 
 
-def prices(boxes, radius=R, fixed_cross=False):
+def prices(boxes, radius=R, fixed_cross=False, anisotropy=0.):
     t, u, az, dt, du, daz = boxes.T
     v, dv = VH*u, VH*du
     a = .83+.17*t
@@ -56,12 +56,13 @@ def prices(boxes, radius=R, fixed_cross=False):
     core_rate = abs(CHANGE[0])+abs(CHANGE[1])+np.linalg.norm(CHANGE[2:])
     outer_margin = dist-radius-RP-((.40+core_rate)*dt+1.21*dv+1.21*daz+HEIGHT_ERROR+2*EPS)
     outer_margin -= abs(radius-R)* (.34*dt+2.0*dv+daz+EPS)
+    outer_margin -= 2*radius*(3*anisotropy+anisotropy**2)
     margins = np.column_stack((side_margin,top_margin,outer_margin))
     done = outside | np.all(margins>0.,axis=1)
     return done,np.where(outside[:,None],np.inf,margins)
 
 
-def main(radius=R, fixed_cross=False):
+def main(radius=R, fixed_cross=False, anisotropy=0.):
     counts = [12,12,28]
     t,u,w = np.meshgrid(*[(np.arange(n)+.5)/n for n in counts],indexing='ij')
     boxes = np.column_stack((t.ravel(),u.ravel(),w.ravel()*PI,
@@ -74,7 +75,7 @@ def main(radius=R, fixed_cross=False):
         remaining = []
         for start in range(0,len(boxes),6000):
             part = boxes[start:start+6000]
-            done,margins = prices(part,radius,fixed_cross)
+            done,margins = prices(part,radius,fixed_cross,anisotropy)
             checked += len(part)
             leaves += int(done.sum())
             if done.any():

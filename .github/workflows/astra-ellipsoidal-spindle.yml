@@ -1,0 +1,37 @@
+name: Verify ellipsoidal closing on the complete spindle and warped return
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_verify_an_entire_spindle_return_with_a_nonround_rolling_ellipsoid_and_an_unchanged_hard_disk.py'
+      - '.github/workflows/astra-ellipsoidal-spindle.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  certify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {radius: .202, stretch: .0002}
+          - {radius: .204, stretch: .001}
+          - {radius: .206, stretch: .001}
+          - {radius: .206, stretch: .004}
+          - {radius: .204, stretch: .007}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip install -q numpy scipy
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_verify_an_entire_spindle_return_with_a_nonround_rolling_ellipsoid_and_an_unchanged_hard_disk.py
+        env:
+          RADIUS: ${{ matrix.radius }}
+          STRETCH: ${{ matrix.stretch }}
+          OPENBLAS_NUM_THREADS: 1
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: spindle-ellipsoid-${{ matrix.radius }}-${{ matrix.stretch }}
+          path: ellipsoidal-spindle-closure.json
