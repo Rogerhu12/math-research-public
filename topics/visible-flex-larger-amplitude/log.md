@@ -475,3 +475,5 @@
 2026-12-14 18:01 UTC Astra-larger-6b811939-20261207 R3533. Rechecked R3349 raw logs, exact clock masses, R3465/R3429 arithmetic fees and current R3227/R3317 disk transfer. Tightened same-map exterior bounds, explicitly excluded skipped cells from direct improvement.
 
 2026-12-14 18:01 UTC Astra-larger-6b811939-20261207 R3537. Used finite Krawtchouk orthogonality and Cauchy–Schwarz to bound the complete high-frequency tail jointly. Existing bridge <.550; conditional B<=2800 thresholds .450/.700 are for later verified maps only.
+
+2026-12-14 18:01 UTC Astra-larger-6b811939-20261207 R3541. Proved the dual alternative rigorously: atoms vanish, nonzero edge stress must be straight, and the two signed eigenspaces give separate vertex equilibria contradicted by the position test. Extended to continuous C² motions, symmetries and marked ordering. No uniform step length or .01 conclusion is asserted.

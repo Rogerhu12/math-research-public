@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 6eb131e57bcdc075a7349ff945ae2dbc91c25463
+Latest README comparison: 28e7a386908536f2da9a2e060cdb98edfd062ca7
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: 6eb131e57bcdc075a7349ff945ae2dbc91c25463
 
 ## 最近结论
 
-[R3537](results/R3537-joint-coefficient-bound-for-reduced-degree-test.md) Joint Fourier coefficient bound improves the unchanged R3469 bridge to <.550; provides .4/.625 sample thresholds for forthcoming real ninth-piece candidate.
+[R3541](results/R3541-descent-when-maximizing-labels-form-a-graph.md) A finite active material graph admits a genuine C² whole-motion descent, including straight-edge cases and fixed lower-price times; application and cumulative .01 ppb attainment remain to be verified.
