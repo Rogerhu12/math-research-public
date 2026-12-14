@@ -24,7 +24,7 @@ B [整帽与全局缺口](GAPS.md)。全纬实盘>44.8%，余一盘须同g。
 
 ## C　五姿接续
 
-[六整短段共靶全材1 ppm](results/R940-six-true-moving-intervals-at-all-five-spheres-share-one-ppm-and-the-entire-tube.md)。原十六层五姿各自仿射段（中央两支）|s|≤1/2同时管≥.298654，末段非中每时材>.89644773兼像正，尚缺跨段与冻结精化。[五姿不等速单四次](results/R940-a-single-quartic-for-unequal-end-speeds-on-every-corrected-waist-and-the-same-metric.md)。零至末三次不行。[五姿之间整腰开领](results/R940-a-tenth-diameter-normal-tube-on-a-common-collar-joining-all-six-actual-intervals-at-one-ppm.md)。同g<1 ppm及整法管.298653，余两盘待闭。[整十六段实靶360 ppm](results/R940-a-single-explicit-central-metric-on-the-entire-corrected-motion-of-embedded-spheres.md)。同一五档实改运动全域对原中央第一式误<360 ppm。[十六整段实改全嵌入](results/R940-the-five-compact-correction-files-retain-full-embedding-both-displacements-and-cylindrical-support.md)。五档焦修正后全域柱量改<.001501，圆柱支撑比>.396、末段材>.30012D兼像正。尚缺全域焦和1 ppm。
+[六整短段共靶全材1 ppm](results/R940-six-true-moving-intervals-at-all-five-spheres-share-one-ppm-and-the-entire-tube.md)。原十六层五姿各自仿射段（中央两支）|s|≤1/2同时管≥.298654，末段非中每时材>.89644773兼像正，尚缺跨段与冻结精化。[五姿不等速单四次](results/R940-a-single-quartic-for-unequal-end-speeds-on-every-corrected-waist-and-the-same-metric.md)。零至末三次不行。[五姿之间整腰开领](results/R940-a-tenth-diameter-normal-tube-on-a-common-collar-joining-all-six-actual-intervals-at-one-ppm.md)。同g<1 ppm及整法管.298653，余两盘待闭。[整十六段实靶360 ppm](results/R940-a-single-explicit-central-metric-on-the-entire-corrected-motion-of-embedded-spheres.md)。同一五档实改运动全域对原中央第一式误<360 ppm。[整十六段主率与真管](results/R940-both-principal-curvatures-and-the-whole-tube-throughout-the-corrected-quartic-sphere-motion.md)。同一五档实改闭球全时管≥.298>.0997723D，末段去心1/1024材>.30012268D兼像正。余16格须修焦，尚缺.1D及1 ppm。
 
 ## D cap　整闭球实位移
 

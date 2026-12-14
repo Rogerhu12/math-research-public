@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [整十六段主率与真管](results/R940-both-principal-curvatures-and-the-whole-tube-throughout-the-corrected-quartic-sphere-motion.md)。同一五档实改闭球全时管≥.298>.0997723D，末段去心1/1024材>.30012268D兼像正。余16格须修焦，尚缺.1D及1 ppm。
 - [五姿之间整腰开领](results/R940-a-tenth-diameter-normal-tube-on-a-common-collar-joining-all-six-actual-intervals-at-one-ppm.md)。同g<1 ppm及整法管.298653，余两盘待闭。
 - [五姿不等速单四次](results/R940-a-single-quartic-for-unequal-end-speeds-on-every-corrected-waist-and-the-same-metric.md)。任两姿间同一g整腰开领<1 ppm，零至末三次不行。
 - [真圆角横圆的内在恢复](results/R940-the-intrinsic-metric-recovers-the-cross-circle-directions-and-excludes-the-rebuilt-rolling-spindle-motions.md)证明这两条重建轨迹各有有限姿的任重标正误差底，数值是否超1 ppm未知。固定输入精化须改变交脊或圆角的一块真开片。
