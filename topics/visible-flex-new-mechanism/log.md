@@ -85,3 +85,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 
 - 2026-12-14 14:30:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。固定Hermite靶加倍角网仍漏径峰，1200×7独测时刻30由84.99073变87.08140，未接受为最优。
 - 2026-12-14 14:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [双实位样条分区](scripts/r940_a_second_cartesian_partition_at_the_true_contact_belt_of_the_free_quartic_motion.py)。保49299817142全285控制作基，加60角37径结点第二实姿表，70..81全列和19..21焦处保真结点，全时重价。
+
+- 2026-12-14 14:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [另价竞争接触](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md#replacing-a-time-neighborhood-to-expose-competing-contacts)。49298042443 独网82.998且焦1.000984，不取；峰落同一细站，保留实Gram试步与第二分区。
