@@ -96,11 +96,11 @@ class Nodes:
         B=BSpline(t,np.eye(len(t)-6),5)
         self.nv=len(st["off"])
         sites=st.get("sites",a);self.nseg=len(sites)-1
-        self.v=v=(sites[:-1,None]+np.outer(np.diff(sites),st["off"])).ravel()
+        self.v=v=np.asarray(st['query_v']) if 'query_v' in st else (sites[:-1,None]+np.outer(np.diff(sites),st["off"])).ravel()
         self.radial=1.-v[:,None]
         base=(np.arange(st["az"])+st["shift"])/st["az"]
         extra=np.r_[0.,np.asarray(st.get("witness",[.031,.082,.145,.197,.251,.345,.402]))]
-        self.phi=phi=np.linspace(0.,np.pi/2,st["az"]+1)
+        self.phi=phi=np.asarray(st['query_phi']) if 'query_phi' in st else np.linspace(0.,np.pi/2,st["az"]+1)
         self.mark_count=1
         q=np.polynomial.Polynomial
         e=q([1.,0.,0.,-10.,15.,-6.]);f=q([0.,1.,0.,-6.,8.,-3.])
@@ -800,131 +800,98 @@ def objective(d,goal,cfg):
     if d['focus'][0]>cfg['walk_ceiling'] or d['height'][0]>-.015 or d['cylinder'][0]>-.03:return np.inf
     return d['peak']+cfg['walk_price']*abs(d['gap']-goal)+.002*max(0.,d['focus'][0]-.9970)
 
-def rotation_target(F):
-    a,b,c=gram(F)
-    wa=np.ones(a.shape[1]);wa[[0,-1]]=.5;wa/=wa.sum()
-    A=(a@wa)[:,None];C=(c@wa)[:,None]
-    return np.broadcast_to(A,a.shape),np.zeros_like(a),np.broadcast_to(C,a.shape)
+class PointJets:
+    def __init__(self,cfg,parent,aux,which):
+        self.cfg=cfg;self.parent=parent;self.which=which;self.layers=[]
+        st=dict(sites=np.asarray(cfg['knots']),az=2,shift=0.,off=[0.],query_v=[0.,.3,.6],query_phi=[0.,.4,np.pi/2])
+        O=Joint(cfg,st,parent['rows'],float(parent['K']))
+        self.params=list(O.unpack(parent['x']))[which]
+        for j,g in enumerate(cfg['corrections']):
+            knots=sorted(set(cfg['knots']+g['add']))
+            maps=[operators(knots,g['angular'],i==18) for i in cfg['ids']]
+            sizes=[a[0].shape[1] for a in maps]
+            x=aux['level%d'%j][sum(sizes[:which]):sum(sizes[:which+1])]
+            nr=len(knots)+2;na=g['angular']+3
+            P=[(a@x).reshape(nr,na) for a in maps[which]]
+            assert len(x)==sizes[which]
+            self.layers.append((knots,np.linspace(0.,np.pi/2,g['angular']+1),P))
+    def jets(self,v,p):
+        cfg=self.cfg;n=len(v)
+        st=dict(sites=np.asarray(cfg['knots']),az=n-1,shift=0.,off=[0.],query_v=v,query_phi=p)
+        N=Nodes(cfg,st,cfg['modes'])
+        im=Image(N,cfg['ids'][self.which]);im.pack(self.parent['rows'][cfg['ids'][self.which]],float(self.parent['K']))
+        all0=im.map(self.params);out=all0[:,:,np.arange(n),np.arange(n)].copy()
+        for knots,angles,fields in self.layers:
+            uv=[compact(matrix_basis(knots,v,j)) for j in range(3)]
+            ph=[compact(matrix_basis(angles,p,j)) for j in range(3)]
+            for h,(a,b) in enumerate(N.pairs):
+                i,u=uv[a];j,w=ph[b]
+                index=(i[:,:,None],j[:,None,:]);weight=u[:,:,None]*w[:,None,:]
+                for axis,C in enumerate(fields):
+                    out[h,axis]+=np.sum(C[index]*weight,axis=(1,2))/N.L**a/(N.C*(1.-v))**b
+        return out
 
-def rotation_whiten(M,F):
-    a,b,c=rotation_target(F)
-    M.mult=(1./np.sqrt(a),np.zeros_like(a),1./np.sqrt(c))
-    M.goal=np.zeros((3,)+M.shape)
-    return a,b,c
-
-def rotation_measure(M,F):
-    d=M.price(0,F)
-    w=create(M.N,np.asarray([F[0],F[1],F[2],*F[3:]]))
-    G=rotation_target(F)
-    a,b,c,hi,lo=pencil(G,gram(F))
-    E=np.stack([a-1.,b,c-1.])
-    d['rotational']=float(normop(E).max())
-    d['rotational_rms']=float(np.sqrt(np.mean(E*E)))
-    R=F[0]
-    aa=R[0,:,0];bb=R[1,:,-1]
-    h=R[2,:,0]-R[2,:,-1]
-    witness=np.sqrt((aa-bb)**2+h*h)
-    d['marked_witness']=float(witness.max())
-    d['marked_v']=float(M.N.v[np.argmax(witness)])
-    d['marked_over_diameter']=float(witness.max()/(2*d['radius'][0]))
-    d['waist']=float(aa[0]-bb[0])
-    return d
-
-def radial_tensor(rows,shape,weights):
-    n,m=shape
-    a=np.asarray(rows).reshape(3,n,m)
-    out=np.zeros_like(a)
-    out[0]=(a[0]@weights)[:,None]
-    out[2]=(a[2]@weights)[:,None]
-    return out
-
-def rotation_step(M,Y,cfg,cycle):
-    g=M.design;v=M.N.v;w=M.shape[1]
-    knots=np.asarray(g['knots'])
-    ri=np.argmin(abs(np.r_[knots,(knots[1:]+knots[:-1])*.5][:,None]-v[None,:]),axis=1)
-    ri=np.unique(np.r_[0,ri,np.arange(len(v))[::max(1,len(v)//cfg['rot_radial'])]])
-    sj=np.rint(np.linspace(0.,w-1,2*g['angular']+1)).astype(int)
-    ii,jj=np.meshgrid(ri,sj,indexing='ij')
-    # Use the sampled matrix builder's same first-pair material convention.
-    ii=ii[:,np.r_[0,-1,np.arange(1,len(sj)-1)]]
-    jj=jj[:,np.r_[0,-1,np.arange(1,len(sj)-1)]]
-    D,parts=sampled(M,[Y],ii,jj)
-    P=parts[0]
-    weights=np.full(D.shape[1],1./D.shape[1])
-    H,B,e,W,k,wg=D.normal(0,P)
-    H=H+8.*W.T@W+cfg['rot_mu'][min(cycle,len(cfg['rot_mu'])-1)]*D.reg+sp.eye(D.n,format='csr')*1.e-13
-    W=W*3.;k=k*3.;wg=wg*3.
-    inverse=factor(H)
-    def image(a):return np.array([(Q@a).reshape(D.shape) for Q in B])
-    def adj(a):return sum(Q.T@b.ravel() for Q,b in zip(B,a))
-    def projection(a):return radial_tensor(a,D.shape,weights)
-    # The two radial profiles are eliminated by conjugate gradients.
-    # A tiny fixed positive ridge regularizes the free radial mean.
-    hold=cfg['rot_hold']
-    def op(z):return (1.+hold)*z-projection(image(inverse(adj(z))))
-    rhs0=-adj(e)-W.T@np.maximum(0.,k-wg*cfg['rot_guard'])
-    d0=inverse(rhs0)
-    rhs=projection(e+image(d0))
-    z=np.zeros_like(rhs);r=rhs.copy();p=r.copy();rr=float((r*r).sum())
-    rr0=rr
-    for j in range(cfg['rot_cg']):
-        q=op(p);den=float((p*q).sum())
-        if den<1.e-24:break
-        aa=rr/den;z+=aa*p;r-=aa*q
-        new=float((r*r).sum())
-        if new<rr0*1.e-12:break
-        p=r+(new/rr)*p;rr=new
-    d=d0+inverse(adj(z))
-    J=D.apply(d)
-    quadterm=quad(*whiten(J,D.mult))
-    dd=inverse(-adj(quadterm-projection(quadterm)))
-    size=[float(abs(J[a:b]).max()) for a,b in [(0,1),(1,3),(3,6)]]
-    alpha=min(1.,cfg['rot_trust'][0]/max(size[0],1.e-30),cfg['rot_trust'][1]/max(size[1],1.e-30),cfg['rot_trust'][2]/max(size[2],1.e-30))
-    log('ROT_LINEAR',cycle=cycle,peak=float(normop(e+image(d)-z).max()),quadratic=float(normop(quadterm).max()),cg=j+1,size=size,alpha=alpha,seconds=time.monotonic()-started,memory=memory())
-    return d*alpha,dd*alpha*alpha
-
-def rotation_objective(d,cfg):
-    if d['radius'][0]>cfg['rot_radius'] or d['marked_over_diameter']<cfg['rot_mark']:return np.inf
-    if d['height'][0]>-.008 or d['cylinder'][0]>-.015 or d['focus'][0]>.99985:return np.inf
-    return d['rotational']+.03*max(0.,d['focus'][0]-.9975)
+def intrinsic(Q,v):
+    F,V,W,A,B,C=Q
+    L=CFG['length'];r=CFG['perimeter_scale']*(1.-v)
+    V=V*L;W=W*r
+    A=A*L*L;B=B*(L*r);C=C*r*r
+    a,b,c=dot(V,V),dot(V,W),dot(W,W);det=a*c-b*b
+    assert np.all(det>0)
+    normal=cross(W,V)/np.sqrt(det)
+    K=(dot(normal,A)*dot(normal,C)-dot(normal,B)**2)/det
+    Gamma=[]
+    for H in (A,B,C):
+        x=dot(V,H);y=dot(W,H)
+        Gamma.append(np.stack([(c*x-b*y)/det,(-b*x+a*y)/det]))
+    return np.asarray(Gamma),K,(a,b,c,det)
 
 def main():
-    global started
-    started=time.monotonic()
-    cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
-    sources=[]
-    for entry in cfg['sources']:
-        p=Path(entry['input']);assert hashlib.sha256(p.read_bytes()).hexdigest()==entry['sha']
-        sources.append(np.load(p,allow_pickle=False))
-    parent,aux=sources
-    history=[(dict(knots=sorted(set(cfg['knots']+w['add'])),angular=w['angular']),aux['level%d'%j]) for j,w in enumerate(cfg['corrections'])]
-    grid=dict(knots=sorted(set(cfg['knots']+cfg['walk_grid']['add'])),angular=cfg['walk_grid']['angular'])
-    sites=sorted(set(grid['knots']+sum([g['knots'] for g,_ in history],[])))
-    source=Sheet(cfg,parent,grid,dict(sites=sites,az=cfg['full'],off=cfg['check']['off']),history,False)
-    M=Dual(source,grid,False);M.design=grid;M.whole=whole_penalty(M,cfg['whole'])
-    for i,F in enumerate(source.base):log('ROT_INPUT',index=i,measure=rotation_measure(M,F),sites=int(np.prod(M.shape)))
-    Y=source.base[1].copy();original=Y.copy()
-    x=np.zeros(M.n);records=[]
-    for cycle in range(cfg['rot_cycles']):
-        rotation_whiten(M,Y)
-        result=rotation_measure(M,Y)
-        cost=rotation_objective(result,cfg)
-        log('ROT_BEGIN',cycle=cycle,measure=result,cost=cost)
-        d,dd=rotation_step(M,Y,cfg,cycle)
-        winner=None
-        for a in [1.,.65,.4,.23,.12,.06,.025,.009,.003]:
-            for lift in [0.,1.]:
-                trial=x+a*d+lift*a*a*dd
-                F=original+M.apply(trial);q=rotation_measure(M,F)
-                val=rotation_objective(q,cfg)
-                if val<cost:cost=val;winner=(trial,F,q,a,lift)
-            if winner is not None and winner[3]>.25:break
-        if winner is None:log('ROT_REJECT',cycle=cycle);continue
-        x,Y,q,a,lift=winner
-        log('ROT_STEP',cycle=cycle,measure=q,scale=a,lift=lift,cost=cost,seconds=time.monotonic()-started)
-        records.append(q)
-        p=out/('rot-%d.npz'%cycle);np.savez_compressed(p,x=x,record=json.dumps(q),radial=np.array(rotation_target(Y)))
-        log('ROT_SAVED',cycle=cycle,sha=hashlib.sha256(p.read_bytes()).hexdigest())
-    p=out/'rot.json';p.write_text(json.dumps(records))
-    log('ROT_END',measure=rotation_measure(M,Y),sha=hashlib.sha256(p.read_bytes()).hexdigest(),seconds=time.monotonic()-started)
+    from scipy.integrate import solve_ivp
+    global started,CFG
+    started=time.monotonic();CFG=cfg=json.loads(Path(sys.argv[1]).read_text())
+    out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
+    data=[]
+    for item in cfg['sources']:
+        p=Path(item['input']);assert hashlib.sha256(p.read_bytes()).hexdigest()==item['sha']
+        data.append(np.load(p,allow_pickle=False))
+    parent,aux=data
+    phi=np.linspace(.0,np.pi/2,cfg['clock_angles'])
+    n=len(phi);records=[]
+    for which in cfg['clock_poses']:
+        P=PointJets(cfg,parent,aux,which)
+        v=np.zeros(n);Q=P.jets(v,phi);_,K,(a,b,c,det)=intrinsic(Q,v)
+        initial=np.array([v,phi,np.sqrt(c/det),-b/np.sqrt(c*det),np.sqrt(c),np.zeros(n)])
+        log('CLOCK_START',which=which,Kmin=float(K.min()),Kmax=float(K.max()),K=K.tolist(),speed=np.sqrt(c).tolist())
+        count=0
+        def rhs(s,y):
+            nonlocal count
+            w=y.reshape(6,n);v,p,u,z,J,Jd=w
+            p=np.clip(p,0.,np.pi/2)
+            G,K,_=intrinsic(P.jets(v,p),v)
+            acceleration=-(G[0]*u*u+2*G[1]*u*z+G[2]*z*z)
+            count+=1
+            return np.array([u,z,*acceleration,Jd,-K*J]).ravel()
+        def edge(s,y):return .94-float(np.max(y.reshape(6,n)[0]))
+        edge.terminal=True;edge.direction=-1
+        def collapse(s,y):return float(np.min(y.reshape(6,n)[4]))-.02
+        collapse.terminal=True;collapse.direction=-1
+        times=np.linspace(0.,cfg['clock_length'],cfg['clock_times'])
+        sol=solve_ivp(rhs,(0.,cfg['clock_length']),initial.ravel(),method='DOP853',t_eval=times,
+            rtol=cfg['clock_rtol'],atol=cfg['clock_atol'],max_step=cfg['clock_step'],events=[edge,collapse])
+        report=[]
+        for t,y in zip(sol.t,sol.y.T):
+            w=y.reshape(6,n);Q=P.jets(w[0],np.clip(w[1],0.,np.pi/2));_,K,(a,b,c,det)=intrinsic(Q,w[0])
+            speed=a*w[2]**2+2*b*w[2]*w[3]+c*w[3]**2
+            record=dict(s=float(t),Kmin=float(K.min()),Kmax=float(K.max()),spread=float(K.max()-K.min()),
+                Jmin=float(w[4].min()),Jmax=float(w[4].max()),speed_error=float(abs(speed-1.).max()),
+                vmin=float(w[0].min()),vmax=float(w[0].max()),phi_min=float(w[1].min()),phi_max=float(w[1].max()))
+            report.append(record)
+        log('CLOCK_END',which=which,status=sol.status,message=sol.message,evaluations=count,records=report,
+            seconds=time.monotonic()-started,memory=memory())
+        p=out/('clock-%d.npz'%which);np.savez_compressed(p,s=sol.t,position=sol.y,report=json.dumps(report))
+        log('CLOCK_SAVED',which=which,sha=hashlib.sha256(p.read_bytes()).hexdigest())
+        records.append(dict(which=which,report=report))
+    p=out/'clock.json';p.write_text(json.dumps(records))
+    log('CLOCK_COMPLETE',sha=hashlib.sha256(p.read_bytes()).hexdigest(),seconds=time.monotonic()-started)
 if __name__=='__main__':main()
