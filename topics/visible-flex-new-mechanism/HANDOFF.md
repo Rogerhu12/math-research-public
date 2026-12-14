@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：5734465b614c80d6ded82e63c0155964beb7517f。
+最近已读公开根与本题 README 的提交：37e4b1d51ce319b74f81a8e326a1df5bba2005b6。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -14,7 +14,7 @@
 
 [三GC缺陷到实际度量与曲率](results/R940-three-gauss-codazzi-defects-control-the-actual-polar-metric-and-curvature.md)：正则极点带权双积分无指数损失，含全部Codazzi、Gauss及实际腰修正；须包全域残差和角一导，尚无候选严界。
 
-[任幅正曲非平腰转移](results/R940-a-finite-amplitude-alternating-positive-waist-in-the-static-to-moving-transfer.md)：全正领物理Dirichlet返回、均值与有限核指数已闭，接四控四行零核给固定g真换像；需实际大幅静态、算术及全空间零核，未给其见证。
+[任幅正曲非平腰转移](results/R940-a-finite-amplitude-alternating-positive-waist-in-the-static-to-moving-transfer.md)：全正领真实返回已闭；四行零核可换成中央截断曲面一条非零光程变分，自动有限加框后给固定g真换像。大幅静态、算术及该变分尚缺见证。
 
 [更早根路线与静态参考](notes/2026-12-14-earlier-root-handoff-before-the-three-defect-transfer.md)保留十四阶匹配、全材均面积、五姿、有限弧和小幅转移等已登记入口。
 

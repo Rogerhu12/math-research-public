@@ -139,6 +139,6 @@
 - [Two explicit whole short spindle returns require relative squared-length error above .0657 under every interior registration](results/R940-two-actual-short-spindle-returns-require-more-than-six-percent-metric-error-under-every-interior-registration.md). A true boundary Stokes integral and two directed physical energy sums force a finite change of radial slope, even though the two free disk interiors were never paired.
 - B [重建两枚运动凸芯的完整滚动圆角](results/R940-two-moving-convex-cores-can-rebuild-the-entire-free-spindle-disk-with-a-certified-rolling-fillet.md)：在全 [.66,.83]、任纬任足均保 .202 管及原动盘；独立实盘边界价降至 .07165，整余盘同g仍缺。
 
-- [任幅正曲非平腰转移](results/R940-a-finite-amplitude-alternating-positive-waist-in-the-static-to-moving-transfer.md)：全正领物理Dirichlet返回、均值与有限核指数已闭，接四控四行零核给固定g真换像；需实际大幅静态、算术及全空间零核，未给其见证。
+- [任幅正曲非平腰转移](results/R940-a-finite-amplitude-alternating-positive-waist-in-the-static-to-moving-transfer.md)：全正领真实返回已闭；四行零核可换成中央截断曲面一条非零光程变分，自动有限加框后给固定g真换像。大幅静态、算术及该变分尚缺见证。
 
 - B [联动返回盘的全时闭球及共同自由法窗](results/R940-the-rebuilt-spindle-returns-reach-a-nonconvex-initial-body-with-two-diameter-marks-and-a-common-free-normal-patch.md)：从非凸实初面到改形末盘整段保管和两宏；实际余盘的同一度量尚未得到。
