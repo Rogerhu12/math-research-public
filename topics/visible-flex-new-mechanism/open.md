@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[负区精确双渐近周期元](results/R940-an-exact-two-wave-cell-and-a-global-small-metric-correction-in-negative-curvature.md)。两相交波在隐式快坐标解全二次度量式，有限图册异频共拼。沿两渐近方向同正的 e 增量可一次误 O(e^1.5 L²)、位置 O(eL)、C² 价 O(1/L)。同负区一般误差可共改静靶一次。
+
 [反向 Jacobi 钟与实焦投影](notes/2026-12-14-0136-reverse-Jacobi-clock-and-focal-projections-with-denser-sampling.md)。片41起点谱97→81.83 ppm、样本焦.99532；再压训练峰到64时复核焦1.00412。全时拟合待解。
 
 [全域凸改形、共享静标量与两块四阶焦矩阵](results/R940-a-convex-correction-test-with-one-static-scalar-exact-focal-matrices-and-a-recentered-clock.md)。共同 g′=(1+a)g，反向 Jacobi 钟。两侧 Gram 凸切平面的保守量仅增量平方，焦门逐点无需选方向，任固定非零钟可重定中心继续精化。
