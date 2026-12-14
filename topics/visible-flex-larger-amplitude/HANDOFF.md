@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: df8c348973c183ab1bc462cd8195e69b4a9a4ddd
+Latest README comparison: d859b4a9d12d5fcbcb1a71c1fdae54b337077884
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -22,4 +22,4 @@ Latest README comparison: df8c348973c183ab1bc462cd8195e69b4a9a4ddd
 
 ## 最近结论
 
-[R3940](results/R3940-three-radial-envelopes-of-the-spectral-derivative.md) 在每个原生径格上分别包住初面、动面和两者差的五组谱导数；明确节点仅新增一阶微分、径向扩张质量才到二阶，全部时间与接缝均覆盖。
+[R3852](results/R3852-uniform-carrier-bounds-on-the-exit-arc.md) 37整肩补齐R4043全部载体界，初面与36/37均可用伸长下界.21，时间有理度112及因子1.117。

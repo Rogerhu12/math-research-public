@@ -269,3 +269,5 @@
 - [R4043](results/R4043-uniform-carrier-bounds-for-the-central-material-wave.md) 36整肩及初面满足载体正则性、伸长与法向界，为整相位波的真实C²实现提供全域输入。
 
 - [R3940](results/R3940-three-radial-envelopes-of-the-spectral-derivative.md) 在每个原生径格上分别包住初面、动面和两者差的五组谱导数；明确节点仅新增一阶微分、径向扩张质量才到二阶，全部时间与接缝均覆盖。
+
+- [R3852](results/R3852-uniform-carrier-bounds-on-the-exit-arc.md) 37整肩补齐R4043全部载体界，初面与36/37均可用伸长下界.21，时间有理度112及因子1.117。

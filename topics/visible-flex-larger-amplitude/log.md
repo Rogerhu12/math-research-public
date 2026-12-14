@@ -311,3 +311,5 @@
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R4043. Certify carrier derivative and Lipschitz bounds over the entire central arc with the corrected rational clock degree and explicit arithmetic allowances.
 
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3940. 两层谱项按原生径格相关相减，得初面/动面/差值五列导数全程包围，供H差值真价使用。
+
+2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3852. Extend the uniform carrier estimates to the exit arc using all time controls and the rational denominator bound.
