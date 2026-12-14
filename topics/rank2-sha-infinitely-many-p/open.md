@@ -8,15 +8,16 @@
 
 ## 固定曲线的剩余问题
 
-R3325、3329 对[原二阶符号的完整分布](notes/2026-12-14-a-uniform-total-variation-rate-for-the-complete-original-symbol-law-with-no-bound-on-the-primary-lengths.md)给一致全变差速度 $(\log\log X)^{3/2}/\sqrt{\log X}$，不需约束任何 $t_p$。须独立证明有限主部素数支撑无限。
+**统一缺口。** 对固定 $E_{225}$，R3301–3313 的原二阶符号是固定一动机 Frobenius 行列式乘同一 $c_p$，且 $v_p(c_p)=\ell\Sha[p^\infty]$。须证无穷多个 $c_p\ne0$。R3325、3329 的完整分布与一致速度不限制这组未知长度。
 
-R3438、3450 的两个固定秩零源在真旧极投影下给 $K(X-Y)G_{225}(z+Y)$。R3454 可在精确行列式商中消去两两极点；R3333 则证明原始核矩阵在一维与平衡 CM 指标上的分母高度分别至少为 $m^{3-\varepsilon}$ 与 $m^{5/2-\varepsilon}$，不能为这些未取商矩阵使用二次高度。R3458 在每个真范数壳上有高度 $O(m\log m)$ 的非零小子式，仍须控制回到整个原符号时的求和抵消。
+**原始全局类。** R3880 修正了三重积的 tame 条件；R3884–3892 把整个原点商 $Q_p(T)$ 放进一个固定秩零 Kato 线，并以共同四中心参考给整本原坐标，原一导理想恰为 $(Q'_p(0))$。R3896 能用同一个 Galois 元读取所有研究素数，但其参考坐标可任意指定并不迫原导数非零。R4112 又把 $E_{-200},E_{-648}$ 两条固定秩二曲线放进同一参考；固定 Hecke 观测的真 Hankel 秩恰为 $2+\#\{i:b_{i,p}\ne0\}$。须在无穷多个 $p$ 独立证明秩至少三；已知非零 Brumer 对数只付前两维。
 
-R3466 以平方根大小真尖点写出完整原二阶量，整矩阵末二个 Smith 因子准确为 $\gcd(n,2H_q)$ 与 $n^2/\gcd(n,2H_q)$。R3470 说明全部平方自由 Euler 范数相容本身允许任意原始素层种子。R3474 的[真实双素数表](notes/2026-12-14-the-actual-two-prime-cusp-table-and-its-complete-euler-primitive-have-maximal-tensor-rank-at-all-sufficiently-large-secondary-prime-conductors.md)及其完整 primitive 在特征零满秩，并在无界研究素数处保留满秩。R3478 的[两个真混合角](notes/2026-12-14-two-genuine-mixed-tame-angular-readings-recover-one-derived-euler-face-of-the-whole-original-symbol-including-the-identity-frobenius-branch.md)在原恒等 Frobenius 支回收单位乘 $([h]^{-1}-[h])\Theta_q$；其旧三阶正是原 $H_q$ 的单位倍数。须独立证明这个指定分次非零，不能用其他旧角色或更高阶的秩代替。
+**真实几何和全部求和。** R3454 给真 Kronecker 行列式商的精确消极；R3333 证明未取商原核的分母高度超二次。R3474 的全表满秩、R3482 的三新角无损回收整表、R3490 的单物理旧行均尚须指定原二阶非零。R3494、3498 在 $X_0(32)$ 的秩二扭 $E_{41}$ 上给真绝对闭圈、素于 $p$ 的覆盖，以及同一个旧因子内各指定角箱的单位交圈；未标记的全部标签仍可抵消。R3868 的反对角 Poincaré 交换子全落在核因子；R3872、3876 的真实相对边界和当地 Kummer 读数也尚未给原幅值非零。
 
-R3856、3860 在同一普通 Poincaré 家族保留原两个 Kummer 方向。R3864、3868 的整个秩零 deck 矩阵可逆，但反对角上的交换子全落在核因子，原商的相位为一。R3872 的[真实相对边界](notes/2026-12-14-a-nontrivial-relative-poincare-boundary-arbitrarily-close-to-the-analytic-origin-with-the-entire-native-unit-wedge-on-a-positive-density-branch.md)能在原单位楔分支逼近原点；归一后的幅值仍是原中心。R3876 用固定原有理点的有限多个真倍点上的一个当地 Kummer 类逐位读出 $H_q$。须给出这一个原读数的独立非零，或将局部比例统一为固定非零有理数。
+**有符号行列式的高度。** R3923 精确算出正测试的首个指数节省，未证明成功素支撑无限。R3939、3943 的坏素预算可达 $24\log2$，但补正项本身已有更大的无条件整除量，故严格高度界只能作用于未填充原行列式的非零子列。R3947 消去真正秩零参考在全部有限处的公共 content；R3955 用真扭点射流实现完整格商，其目标处仍等价于截断 Smith 格。R3951 的一项真极配置已排除逐项取绝对值达到阈值，未给签名和的下界。须控制原/参考有符号主子式的剩余垂直因子或建立严格实高界。
 
-R3903、3907 的同一未平移源产生单一普通级数，其共同分母的多项式指数恰是全部成功普通中央阶的缺额和。R3911 给一对真正整数 Frobenius 和，兼顾固定复周期与原中心的普通精度；R3919 以两个真低权列去掉整个主阶额外成本。R3923 的[最小正坐标](notes/2026-12-14-the-exact-first-exponential-saving-in-the-minimum-positive-ordinary-test-from-the-true-local-residues-and-the-full-adjacent-column-lattice.md)进一步准确给出首个指数节省 $\sum_{d_p<4}(4-d_p)\log p/(4p)$。仍须独立证明成功素支撑无限；正性、尾列的当地饱和及有限次首项节省尚不够。
+**固定连接输入。** R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 完整普通曲率表中固定六阶项与原临界项是不同坐标；R4108 的原两条平凡分次有二阶 Witt 平坦提升障碍。因此不能把原中心消失换成一个尚未构造的固定连接之全部曲率为零。改用其他几何输入仍须证明其与整个通常群的比较。
+
 
 R3317、3321 对每个良素导子都取 $M_q$ 为 $q-1$ 去固定坏集，$J_q=M_q/\gcd(M_q,H_q)$。[惰性导子律](notes/2026-12-13-an-exact-law-for-the-untrimmed-tame-symbol-at-inert-conductors-and-an-identity-between-its-densities-and-those-at-fully-split-conductors.md) $\Pr(p^k\mid J_q)=(1+p^{-2})(1-p^{-5})^{-1}p^{-t_p-k}$，$t_p$ 为整个通常长度。已知 $J_q/\mathrm{rad}(J_q)$ 极限分布的支撑由且仅由有限主部素数生成。须证明该支撑不能有限生成。R3776、3780 表明，拟统一 $c_p$ 的定标一动机须包含原有理点的两个方向；有限列 Steinberg 辅助商及环类域上的除点均不能代替。
 
