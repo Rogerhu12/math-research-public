@@ -272,3 +272,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 11:10:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。180角模真面积势Taylor双网较低峰1811/1807 ppm，行列式差<.027 ppm。
 
 - 2026-12-14 11:11:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 [固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同g实际已降.00004316 ppm，峰在腰修正领；续小径向缺陷。自由g96频加局部场幅.038实际.05312 ppm，续.039起；完整g动态基底与九轮廓并行。大幅、真像及全时仍缺；整族79 ppm见D节。
+
+- 2026-12-14 11:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [逐点短转动不可积](results/R940-a-short-rotation-of-every-oriented-tangent-frame-integrates-on-a-closed-surface-only-for-a-rigid-motion.md)。紧闭面等距端逐点短旋转全可积必同刚，指定四次因子也同。 任真实位置四次不在排除内。
