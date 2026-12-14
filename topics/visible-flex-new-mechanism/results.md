@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [固定像下的正局部极小须有连通峰](results/R940-a-positive-local-optimum-under-material-changes-needs-a-connected-set-of-expensive-labels.md)。充分小的分离峰域可保真管和有限钉标严格下降。
 - [两只独动支撑帽及其整条负曲桥](results/R940-two-independently-moving-support-caps-and-their-full-saddle-bridges-belong-to-one-exact-metric-disk.md)。真宏厚闭球上并入同一共g盘，保完整外负领与两条新增全球标距，同刻材>.328D₀。
 - [方形联合密度精配面积及三镜](results/R940-a-positive-density-on-the-unit-square-for-the-whole-area-and-the-three-exact-mirrors.md)。单位行列积分和四边正迹可显式同取，真极点正则且C²精配可C¹任逼。
 - [逐点短转动不可积](results/R940-a-short-rotation-of-every-oriented-tangent-frame-integrates-on-a-closed-surface-only-for-a-rigid-motion.md)。紧闭面等距端逐点短旋转全可积必同刚，指定四次因子也同。

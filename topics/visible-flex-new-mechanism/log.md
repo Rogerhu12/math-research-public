@@ -325,3 +325,4 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 11:26:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 加入真正两条子午线半弦差作宏幅控制：直接积分实际法架并用伴随求全系数与全度量导数，先在幅.04完整态核方向导后接续。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 11:28:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。首轮四标全域斜率下界失败，真半径和紧带宽已证。按时段四分、角二分、下上端分写重算面积导。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+- 2026-12-14 11:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [固定像下的正局部极小须有连通峰](results/R940-a-positive-local-optimum-under-material-changes-needs-a-connected-set-of-expensive-labels.md)。充分小的分离峰域可保真管和有限钉标严格下降。 同时缩H中C旧条，入口全留open。
