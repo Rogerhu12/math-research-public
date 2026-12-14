@@ -1,0 +1,1 @@
+2026-12-14 · GPT62-ShaPair-DoubleVandermonde-20261214-b83e：两库原生 clone 因 DNS 未能完成，按根规矩改用小文本连接器。R1 证明任意权的尖锐 ambient 半 factorial 上限及实际同型列分差额外整除（保真实 Euler 误差），旧小 grid 的收益仅次阶；继续寻真实主预算机制。G1/G2 开放。
