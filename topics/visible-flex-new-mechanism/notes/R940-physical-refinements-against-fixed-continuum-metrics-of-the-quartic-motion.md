@@ -228,3 +228,18 @@ A constraint can now use the actual maximizing clock of its individual label and
 | 1200,9 | 24 | 82.476868 | 75.361782 | 75.361782 | 74.616387 | 89.183031 |
 
 On the last grid the maximum on the central link occurs at 43.375. Sampling only the quarters would miss about 0.7454 ppm. The three-link value on that grid **increased** from 88.783536 to 89.183031 ppm. All listed three-link grids have focus below .99833 and position change from the original base below .000129. The result concerns refinement of the one link. The adjacent links need to be in the objective for a trajectory claim.
+## Third grid at five clocks of the stored spline comparison
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/4da8074899d5f69e2590bc11740ca00d5b3f8cae/topics/visible-flex-new-mechanism/scripts/r940_active_spatial_columns_at_the_third_resolution_of_five_real_positions_with_one_induced_tensor.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/4da8074899d5f69e2590bc11740ca00d5b3f8cae/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49382691358](https://github.com/Rogerhu12/math-research-public/actions/runs/49382691358), job 151985309295. Archive 16806327201 SHA-256 3da3e895b95db7e6d834db5275e7dba2fe4af121dfd47106d0cde8bb8d5d7247. The refined-times.npz SHA-256 is d9b257b250f08c8d9370f0ba5c02196179a761d0056c7631ed189c9c19e53aa8, control digest 599a650c6d8603dcdc284ca4f109a56933aa193a570e90a7f1e99322446e685b.
+
+This calculation continues [the earlier spatial refinement](#a-finer-physical-space-under-the-stored-spline) with the same $\sigma=.75$ spline coefficients on the old middle. In particular the target here differs from the realized metric of the six-clock experiment. Keep the 72-knot increments with their affine time interpolation and each of the five second-level fields. At each of those five clocks add a third field with 160 angular intervals, all radial knots and the midpoint of every radial interval whose midpoint lies strictly between .042 and .42. The working grid uses $960,8$. Of the 76802 possible coefficients, keep the active columns of the successive constraints and every currently nonzero coefficient. The five final subproblems retained between 61634 and 68961 columns.
+
+| clock | working before | working after | $1200,10$ before | after | $1440,12$ before | after | final focus |
+|:---|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 82.11673 | 74.59033 | 84.34893 | 77.55109 | 85.09586 | 79.20860 | 0.99644669 |
+| $1/6$ | 81.19617 | 73.85531 | 83.68407 | 76.82588 | 84.42478 | 78.46739 | 0.99669358 |
+| 1 | 77.53778 | 70.64937 | 79.82645 | 73.50076 | 80.45142 | 75.09200 | 0.99649947 |
+| 39 | 73.17417 | 62.95468 | 70.62437 | 64.32837 | 73.17295 | 65.15174 | 0.99819561 |
+| $44.5$ | 64.87288 | 57.17308 | 65.52897 | 58.88372 | 65.47921 | 59.64092 | 0.99677039 |
+
+All ten independently evaluated errors in ppm decrease with this third field. The largest working estimate 74.59033 is smaller than the two remeasured values for the initial pose, 77.55109 and 79.20860. The last differences show the importance of spatial checks beyond the working grid. The largest reported working focus is .998190, radius 1.49322424 and half-chord difference .89646472 at time zero. Focus, displacement and metric entries are floating estimates. These fields specify five positions with separate coefficients and supply neither an interpolation estimate nor a limiting accuracy for the motion.
