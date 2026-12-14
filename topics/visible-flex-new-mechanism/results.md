@@ -208,3 +208,5 @@
 
 - [原B全时真实材幅与整个同度量平腰带的标记上界](results/R940-the-adjacent-large-amplitude-B-motion-and-every-labelled-point-on-its-planar-waist.md)。原生49320222268。
 - [原B初度量的全部八个真实等距](results/R940-the-original-B-reference-has-exactly-eight-intrinsic-isometries.md)。真曲率跳圈及第二弧长谐波锁群，不能用逐时等距重标抬高旧族幅度。
+
+- [整钟真坐标伸缩的凸性与几何](./results/R940-integrated-coordinate-stretches-give-a-convex-whole-motion-metric-test-with-a-certified-tube-and-free-endpoints.md)。平方导数沿实际坐标积分，允许释放两端，整管与双宏统一；固定比例下每材点四条射线可消去比较张量。
