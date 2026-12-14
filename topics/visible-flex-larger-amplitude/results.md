@@ -171,3 +171,5 @@
 - [R3369](results/R3369-cancel-chord-variance-in-both-material-charts.md) 两图共同场严格消去弦方差，全部 2287 格正负 Gram 通过，左接弦 <.52、全程 <1.19 ppb；保全部准确弧、厚度及位移，每一正步 s 比 R3353 真降 >.14384813s。
 
 - [R3377](results/R3377-clock-radial-and-angular-refinement-on-the-central-shoulder.md) 中央肩部同一物面三向细网格全包围：完整13 <1.371323，保留中央段 <1.039705 ppb；只改证明上界，不计真实下降。
+
+- [R3389](results/R3389-simultaneous-fields-on-both-adjoining-chords.md) 两接弦共享物理场同时替换，右弦 <.58、全程 <1.039705 ppb，每一正步对 R3353 真降 >.29414313s；保准确弧、材料初面及全局几何。

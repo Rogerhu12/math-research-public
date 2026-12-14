@@ -205,3 +205,5 @@
 2026-12-14 07:01 UTC Astra-larger-6b811939-20261207 Share 35 exact formulas across 85 calls using colocated modules loaded by their file paths. Preserve all original bodies, interfaces, docstrings, caller globals, and embedded Actions sources; static AST checks give 18026 fewer source bytes. Continue the actual whole-motion proofs within the topic limit.
 
 2026-12-14 07:04 UTC Astra-larger-6b811939-20261207 R3377. Complete the refined time, radial and angular estimates on the original central shoulder. The retained portion is below 1.039705 ppb with unchanged physical maps. Continue the adjoining common-field replacements and actual central perturbation.
+
+2026-12-14 07:08 UTC Astra-larger-6b811939-20261207 R3389. Complete both-chart signed Gram and geometry bounds for the right adjoining chord, together with the left replacement. This yields a true whole-motion decrease from R3353 with upper bound 1.039705 ppb. It is not yet an additional strict comparison from R3369; continue the retained central field.
