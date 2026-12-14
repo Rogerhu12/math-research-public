@@ -241,3 +241,4 @@
 - 2026-12-14 08:47:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [目标79物的全时一标](results/R940-a-free-common-tensor-on-the-entire-79-target-motion-and-two-enclosed-physical-prices.md)。0与44.8同向价迫任意共同度量误>84.24559582 ppm。该标一张指定张量全时<85 ppm。 续全域位置和曲率。
 
 - 2026-12-14 08:51:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。四十区间77.386 ppm、焦.999959为独网样本。启动全域验证，以.00014位置和.298672曲率半径重定初始门。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+- 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_bound_the_true_initial_diameter_after_the_shared_endpoint_correction.py` 按真实十三层及共端补正核验十六段的初始半径，保留极修正的准确七次剖面。
