@@ -134,3 +134,5 @@
 - 2026-12-14 21:36:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 以31步真实位置为基，增加238×125位置空间与一个谱号及重根方向约束，固定H1继续算完整第一半路径并交叉复测。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
 - 2026-12-14 21:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [同一H的285实姿](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md#independent-position-changes-at-internal-quarter-clocks)。实改61时刻，工作80.1133ppm、1200×10及12时复网85.22647、焦.998676。旧趋零位窗障碍仍在，转新正腰换实靶。
 - 2026-12-14 21:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_a_separate_position_projection_on_six_caps_and_one_adjustable_symmetric_realized_middle.py)。正腰同喷不动，六姿与同一可动真中姿联合优化；每个活跃足拆成两张物理位置列，独立投影后用两项和的一次邻近映射耦合。
+
+- 2026-12-14 21:40:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 真实H1全腰1.53439756<L<1.53439867，积分转角极值作主曲率Cauchy数据。原H1度量在正宽整圈带严格不动，双曲Codazzi保角缝，外帽保管，得两组闭物同刻材/管>.370/.1106D和>.329/.152D。尚缺两盘内部等距。 results/R940-a-closed-thick-motion-preserving-the-actual-repaired-metric-on-a-whole-negative-waist.md。
