@@ -262,3 +262,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 
 - 2026-12-14 16:01:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。两组实物预校正图作同位插值，完整四标定和六网对称定靶复价，更新本题角向投影工流。
 - 2026-12-14 16:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [两张四次实表混合](scripts/r940_mix_two_full_unrounded_quartic_tables_before_paying_the_independent_metric_and_focal_prices.py)。49308755090与49316238318同一基底上真实位置混合，多点峰值不同。先付17个真谱价，另用1200×11×16验选中物。
+
+- 2026-12-14 16:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [整矩阵细腰合验](notes/R940-eight-signed-physical-matrices-and-a-free-metric-in-the-quartic-control-update.md#full-signed-matrices-with-a-second-high-resolution-acceptance-grid)。49316238318/J151746899111，79904签，独网75.133524、焦.999702，两种实表高价处不同。
