@@ -278,3 +278,4 @@
 
 - 2026-12-14 19:46:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 另开原四十区间四个真物姿。让0、30、35姿和真实71中姿联动一次，之后锁中姿的真实诱导度量，换两档加密实际世界位置，分开价两曲率、一喷、位移、初径和轴半弦。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
 - 2026-12-14 19:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_intrinsic_curvature_and_connection_terms_of_three_affine_comparisons_on_the_actual_quartic_motion.py)。按每个实姿真实二喷及反射号重算固定12权、等权和真实中姿的内禀K，单列联络差贡献。
+- 2026-12-14 19:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [真靶曲率分解](results/R940-a-single-ambient-coefficient-field-for-a-fixed-metric-without-the-seam-jump.md#computing-curvature-without-third-derivatives-of-the-reference)。环境场曲率仅用两个二喷。常凸权真K按各姿实体K和联络差精确分解，续原物检测。
