@@ -442,3 +442,4 @@
 - 2026-12-14 13:53:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 [纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：C3原.024实位已由直接Gram修正至.63777 ppm，真对跖弦.05138；增弦.053曾细网失焦，正从合格态与.022实位作割线、二阶导正则续。宏幅、固定g及C3真换像转移三门仍缺。
 
 - 2026-12-14 13:56:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。49300073498全八试中心都过76及真几何，整域各至少三格未决，保旧证。
+- 2026-12-14 13:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 B [全盘径改与角改应力式](results/R940-the-exact-nonlinear-spherical-stress-equations-on-the-full-moving-physical-cap.md)。真实径场的线性价仅用场值；全角改二次余可精确支付，保一块共角极片的实际宏幅输入任有限行可调。共同靶九姿拟合在未训练时刻仍超过1 ppm。

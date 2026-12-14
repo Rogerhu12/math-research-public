@@ -186,3 +186,4 @@
 - [Two real cap centers and a round-disk completion of the radius equation](results/R940-the-true-negative-support-and-a-round-cap-completion-of-the-142-link-radius-equation.md). Rigorous initial obstruction to any single center, a conditional two-jet seam recovery and the full physical-family RMS diagnostic.
 
 - [The calibrated 142-link motion with two certified star centers](results/R940-two-certified-star-centers-and-one-isometric-waist-on-the-complete-macroscopic-142-link-motion.md). Full space-time support, one fixed waist clock and both displacement witnesses on that rim.
+- [Exact nonlinear spherical stress equations on the moving physical cap](results/R940-the-exact-nonlinear-spherical-stress-equations-on-the-full-moving-physical-cap.md). Includes the full angular remainder, frequency-independent inverse bound after conformal development, and uniform finite-row response on one prepared thick sphere.
