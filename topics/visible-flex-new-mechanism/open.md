@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[共端四阶内禀锁](results/R940-an-intrinsic-fourth-order-junction-condition-on-a-C11-isometric-image.md)。管径作1，K=−a²∈(−1,0) 双号共端，n,L 为两臂差、和的单位向。必 4a²K_nn+(1+4a²+7a⁴)K_LL+(5a²−1)K_n²/(1+a²)=4a⁴(1+a²)²。三次梯度跳完整计入。
+
 [横反力的逐带面积价](results/R940-transverse-reaction-on-long-contact-arcs-and-an-area-pressure-bound-without-a-density-assumption.md)。T=I dA−P、P≥0 任奇异，λ=0。全角 ℓ、近端角 z，则 ∫ℓ z dP横≤CM/r²∫ℓ dA。配真实 K 双隙弧分解，压/(面积+M)≤C(Δ/r^(4m+12))^(2/(4m+23))，M=trP。
 
 [全径触长分布的幂界](results/R940-a-power-of-the-area-loss-controls-the-whole-distribution-of-contact-lengths.md)。η=min(1,h/r)，Δ≥c A(h)³ r^(4m+6)η^(4m+20)，m 为宽度喷阶。若开弧正价密度有界且全角离 π，压≤C min(1,(Δ/r^(4m+6))^(1/(2m+13)))。
