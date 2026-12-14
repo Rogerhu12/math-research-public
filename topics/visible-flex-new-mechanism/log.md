@@ -457,3 +457,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 
 - 2026-12-14 12:12:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [全域等面积且三镜同张量真闭球](results/R940-a-whole-sphere-with-exact-area-everywhere-and-the-entire-metric-on-three-closed-mirrors.md)。同一光滑靶全时面积元处处相同、镜网上全谱零，D<2.986623、管≥.298686>.100007D、同刻材>.30014D及像正。余盘剪切未过。 续全域位置和曲率。
 - 2026-12-14 12:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [四处异纬双向](scripts/r940_four_separated_secondary_pairs_of_motion_contacts_away_from_the_main_parallel.py)。各自独调与逐格真两裕，续低于76。
+
+- 2026-12-14 12:14:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 冻结原四个g参数与幅度窗，完整保存30谐波、12极点项及所有已存径向结点；改解Gauss校准后的Codazzi，再比真实4.33077e-11的精度。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
