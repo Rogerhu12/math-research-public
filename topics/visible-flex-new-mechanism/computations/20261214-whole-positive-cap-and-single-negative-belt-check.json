@@ -1,0 +1,156 @@
+{
+  "source": "70810217f973807f97d8402e174c9b2bb8876bbb",
+  "run": 49415240482,
+  "runner_source": "f24a32d0199e0f838fd51521ea5c0beeab84b117",
+  "archive": {
+    "id": 16818319260,
+    "digest": "sha256:8347ebb76c11e2fd6f5c256485fac3e9299ad950d4a360ecd127ef899aec8dd8"
+  },
+  "a": 0.001,
+  "b": 0.0005,
+  "positive_polar_K": 5e-7,
+  "cutoff": [
+    0.1,
+    0.4
+  ],
+  "exact_pole_six_jet_error": 8.326672684688674e-17,
+  "derivative_error": 2.565570866863709e-9,
+  "waist_error": 0,
+  "physical": [
+    {
+      "clock": 0,
+      "focus": 0.9937946826583611,
+      "principal_max": 3.46269924271206,
+      "gauss_range": [
+        -0.4948257018236096,
+        10.815768378453376
+      ],
+      "radius": 1.3442297508438452,
+      "support": 0.000954139684318447,
+      "cutoff_gauss_min": 0.062186656808249634,
+      "exterior_gauss_min": 4.999999999771592e-7,
+      "sign_change_range": [
+        1,
+        1
+      ],
+      "waist_gauss_range": [
+        -0.4948257018236096,
+        -0.009567390043922121
+      ],
+      "beyond_seed_gauss_min": 4.999999999771592e-7
+    },
+    {
+      "clock": 0.14,
+      "focus": 0.992399045542173,
+      "principal_max": 3.4578363956173277,
+      "gauss_range": [
+        -0.42149356157549683,
+        9.474849472905612
+      ],
+      "radius": 1.30397174361713,
+      "support": 0.000954139684318447,
+      "cutoff_gauss_min": 0.11382220937003024,
+      "exterior_gauss_min": 4.999999999871667e-7,
+      "sign_change_range": [
+        1,
+        1
+      ],
+      "waist_gauss_range": [
+        -0.42149356157549683,
+        -0.021809523195635554
+      ],
+      "beyond_seed_gauss_min": 4.999999999871667e-7
+    },
+    {
+      "clock": 0.32,
+      "focus": 0.9858723466528058,
+      "principal_max": 3.43509528450455,
+      "gauss_range": [
+        -0.21383081794381886,
+        5.565605915352903
+      ],
+      "radius": 1.1157050154131305,
+      "support": 0.000954139684318447,
+      "cutoff_gauss_min": 0.29673868158651145,
+      "exterior_gauss_min": 4.999999999948551e-7,
+      "sign_change_range": [
+        1,
+        1
+      ],
+      "waist_gauss_range": [
+        -0.21383081794381886,
+        -0.07807040264819914
+      ],
+      "beyond_seed_gauss_min": 4.999999999948551e-7
+    },
+    {
+      "clock": 0.5,
+      "focus": 0.981058095274165,
+      "principal_max": 3.418320889457021,
+      "gauss_range": [
+        -0.11779587626439396,
+        3.4798230110376047
+      ],
+      "radius": 0.9768350507935958,
+      "support": 0.000954139684318447,
+      "cutoff_gauss_min": 0.4212499161820378,
+      "exterior_gauss_min": 4.999999999964332e-7,
+      "sign_change_range": [
+        1,
+        1
+      ],
+      "waist_gauss_range": [
+        -0.11779587626439396,
+        -0.1177958762643938
+      ],
+      "beyond_seed_gauss_min": 4.999999999964332e-7
+    },
+    {
+      "clock": 0.75,
+      "focus": 0.9888942983894599,
+      "principal_max": 3.4456247330643204,
+      "gauss_range": [
+        -0.29392270270597426,
+        7.125295134414503
+      ],
+      "radius": 1.202875112552455,
+      "support": 0.000954139684318447,
+      "cutoff_gauss_min": 0.21602710169679723,
+      "exterior_gauss_min": 4.999999999961752e-7,
+      "sign_change_range": [
+        1,
+        1
+      ],
+      "waist_gauss_range": [
+        -0.29392270270597426,
+        -0.05230947945134853
+      ],
+      "beyond_seed_gauss_min": 4.999999999961752e-7
+    },
+    {
+      "clock": 1,
+      "focus": 0.9937946826583611,
+      "principal_max": 3.46269924271206,
+      "gauss_range": [
+        -0.4948257018236096,
+        10.815768378453376
+      ],
+      "radius": 1.3442297508438452,
+      "support": 0.000954139684318447,
+      "cutoff_gauss_min": 0.06062089365258461,
+      "exterior_gauss_min": 4.999999999935518e-7,
+      "sign_change_range": [
+        1,
+        1
+      ],
+      "waist_gauss_range": [
+        -0.4948257018236096,
+        -0.009567390043922121
+      ],
+      "beyond_seed_gauss_min": 4.999999999935518e-7
+    }
+  ],
+  "full_domain_certified": false,
+  "whole_common_metric": false,
+  "seconds": 7.071709826999999
+}
