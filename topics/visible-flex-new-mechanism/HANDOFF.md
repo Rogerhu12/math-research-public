@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：6c5df8c37907a3cccb6c15bbb06e54fc936bd028。
+最近已读公开根与本题 README 的提交：c915a217d2c6a551196f07cbba1d43fec905cab8。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -12,7 +12,9 @@
 
 [纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：C3完整两度量平均经M40→52、294→322结点精确延拓，真弦.072已.495165 ppm、焦.930006，过原.9 ppm续进门；下一目标.074因焦1.024回退到实际.073，20步后仍1.57435 ppm，须续修并改变曲率走向。宏幅、固定g及C3真换像转移三门仍缺。
 
-[宏幅首姿实际修形](notes/R940-a-macro-initial-sphere-and-its-actual-orbits-for-a-rotational-metric.md)：保持腰部弦差 .896484761，5850 个普通镜像 Cartesian/waist 系数的24次真更新，使独立旋转均值 Gram 误差 1.24958→1.06845；实际位移 .0044663、焦 .999777；已续作试探主曲率方向交换，仍远未到 1 ppm。570姿非线性中心 g 因径缝 K 跳排除作 C² 精确靶；改为同570姿固定等权真实 Gram 平均，继续自由腰首姿实际求解；新增谱球可行性步只接受独立最大误差下降；固定像圆族旧诊断保留。
+[宏幅首姿旋转靶实际修形](notes/R940-a-macro-initial-sphere-and-its-actual-orbits-for-a-rotational-metric.md)：保留腰部弦差 .896484761，5850 个普通镜像位置系数的24步使独立误差 1.24958→1.06845、位移 .0044663、焦 .999777；正在交换试探新增主曲率方向。仍远未到 1 ppm，q/Q 自由，未给固定g或真换像族。
+
+[固定真实均值与宏幅首姿](notes/R940-fixed-physical-mean-metrics-and-the-actual-macro-initial-sphere.md)：570姿非线性中心因径缝K跳排除作 C² 靶；改固定等权真实Gram均值，7423位置系数独网峰114.440→最低112.628→末143.222 ppm，RMS下降不能算max改善。新谱球可行性步保同g，只接受独立max下降；两轴标、实际曲率/支撑/半径门不变。
 
 [三GC缺陷到实际度量与曲率](results/R940-three-gauss-codazzi-defects-control-the-actual-polar-metric-and-curvature.md)：正则极点带权双积分无指数损失，含全部Codazzi、Gauss及实际腰修正；须包全域残差和角一导，尚无候选严界。
 
