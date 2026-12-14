@@ -19,6 +19,13 @@ def clip(x,left,right):
     return a.union(z)
 
 
+def restricted(x,lower,upper,fn,reverse=False):
+    l=max(arb(lower),x.lower());h=min(arb(upper),x.upper())
+    if h<l:raise ArithmeticError(('outside supported range',x))
+    fl=getattr(l,fn)();fh=getattr(h,fn)()
+    return fl.union(fh)
+
+
 def polar_angle(y,x):
     if x<0:return pi-(y/(-x)).atan()
     if x>0:return (y/x).atan()
@@ -50,12 +57,12 @@ def overlap(c,g,n):
     h=b*g.cos();rad=b*g.sin();zm=top(c)
     zs=2*(h+q*u)/(w+(w*w+4*c*u*(h+q*u)).sqrt())
     xs=q-c*zs*zs
-    Y=clip(b*b-zs*zs-xs*xs,0,1).sqrt()
+    Y=restricted(b*b-zs*zs-xs*xs,0,1,'sqrt')
     fac=(1-2*q*c+c*c*(zm*zm+zs*zs)).sqrt()
-    a0=clip(Y/(zm*fac),0,1).acos()
+    a0=restricted(Y/(zm*fac),0,1,'acos')
     # For this small cap the switch is below its tilted section center.
     if not zs<h*w:raise ArithmeticError('unexpected half circle')
-    t0=-clip(Y/rad,0,1).acos()
+    t0=-restricted(Y/rad,0,1,'acos')
     total=4*pi*r*r+4*r*Y*(beta+(2*c*zs).atan())
     for part,(start,stop) in enumerate([(arb(0),a0),(t0,pi/2)]):
         dt=(stop-start)/n
@@ -70,9 +77,9 @@ def overlap(c,g,n):
                 yd=-zm*sn*scale+zm*cs*c*c*z*zd/scale
                 fp=-2*c*z;W=(1+fp**2).sqrt()
                 speed=((W*zd)**2+yd**2).sqrt()
-                cg=clip((-f+z*fp)/(b*W),-1,1)
+                angle=restricted((-f+z*fp)/(b*W),-1,1,'acos')
                 v+=(b+2*r)*polar_angle(y,f)*zd
-                v+=y*(W-2*r*c/W**2)*zd+r*speed*cg.acos()
+                v+=y*(W-2*r*c/W**2)*zd+r*speed*angle
             else:
                 f=-h*u+w*rad*sn;y=rad*cs;zd=u*rad*cs
                 v+=(b+2*r)*polar_angle(y,f)*zd+y**2+r*rad*g
