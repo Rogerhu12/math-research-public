@@ -346,3 +346,5 @@
 - R940 已证明 [一张有理中球排所有振子](results/R940-one-rational-polynomial-middle-excludes-the-contact-oscillator-at-every-allowed-radius.md) 一次选定X保全对称与严格门；同一g全部精确C¹,¹姿对任r≤.2987721非反径多足皆零面积。由八喷和有限阶统一正隙；不直接套在有误差姿。
 
 - R940 已证明 [任有限p真管零一阶价](results/R940-every-finite-integrability-metric-price-vanishes-at-the-exact-poses-of-one-fixed-middle.md) 一张固定有理中球的任精确厚姿无反径即同时以任小Lᵖ位移、应变价抬管。压力总量只由真多足上的应力供给。缺非零误差迭代。
+
+- R940 已证明 [所有精确姿长弧一致有限](results/R940-uniformly-finitely-many-long-contact-arcs-across-all-exact-poses-and-radii.md) 同一有理中球g，每h>0存在n(h)统一限制所有精确姿和可用r≤.2987721的长度≥h的接触弧心数。两弧比较即迫Jacobi等式；无反径时真多足至多可数弧。
