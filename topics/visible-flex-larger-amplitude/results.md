@@ -449,3 +449,5 @@
 - [R3561](results/R3561-a-material-witness-inside-piece-four.md) R3485第4片真价位于(.57582651380741,.697418) ppb，严格下界来自内部时刻的640位完整Gram点值。
 
 - [R3521](results/R3521-continuing-the-second-early-sextic.md) 第二早期六次弧的.01窗口推进至127/256，整弧<.020；与R3485中央桥相容，四准确窗总降>.1091153199而全程峰不变。
+
+- [R3553](results/R3553-a-material-flow-with-no-curvature-cost.md) 固定初面上的材料流给全程严格降峰的定量充分条件，并把有限活跃图的阻碍刻画为同号初面测地平衡网。

@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 03333ceeddc4e0bbd6642af31fddf9b24501069a
+Latest README comparison: f0baeb0b1575c7fef4c925fe6c0811eca9977776
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: 03333ceeddc4e0bbd6642af31fddf9b24501069a
 
 ## 最近结论
 
-[R3521](results/R3521-continuing-the-second-early-sextic.md) 第二早期六次弧的.01窗口推进至127/256，整弧<.020；与R3485中央桥相容，四准确窗总降>.1091153199而全程峰不变。
+[R3553](results/R3553-a-material-flow-with-no-curvature-cost.md) 固定初面上的材料流给全程严格降峰的定量充分条件，并把有限活跃图的阻碍刻画为同号初面测地平衡网。
