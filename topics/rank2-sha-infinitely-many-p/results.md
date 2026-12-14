@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3335（The unique rational correction that lifts the genuine centered graph point through one descending cyclic isogeny and its exact height cost）**。中心化图点经一次下降同源提升的有理修正唯一，给出其实际高度代价。[完整证明](results/R3335-the-unique-rational-correction-that-lifts-the-genuine-centered-graph-point-through-one-descending-cyclic-isogeny-and-its-exact-height-cost.md)。
+
 - **R3334（One p-adic root governs every unequal primitive CM center on a fully calibrated ray at every large study prime）**。在校准射线上只需一个真 p 进根就能判定全部不等阶弱中心的非零性及真循环长度，整族最多一枚真实弱角色例外。[完整证明](results/R3334-one-p-adic-root-governs-every-unequal-primitive-cm-center-on-a-fully-calibrated-ray-at-every-large-study-prime.md)。
 
 - **R3333（Superquadratic denominator height of the actual rank-zero addition matrix on one-dimensional and balanced CM indices）**。原两秩零加法核的单一满阶行列式在本原 CM 分母处有精确极阶。平衡范数 O(m) 的指标给高度至少 m^{5/2−ε}，有理范数保留下界；一维指标至少 m^{3−ε}。[完整证明](results/R3333-superquadratic-denominator-height-of-the-actual-rank-zero-addition-matrix-on-one-dimensional-and-balanced-cm-indices.md)。

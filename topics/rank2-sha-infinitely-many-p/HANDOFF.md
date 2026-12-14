@@ -54,3 +54,7 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 ### R3334：One p-adic root governs every unequal primitive CM center on a fully calibrated ray at every large study prime
 
 在校准射线上只需一个真 p 进根就能判定全部不等阶弱中心的非零性及真循环长度，整族最多一枚真实弱角色例外。[完整证明](results/R3334-one-p-adic-root-governs-every-unequal-primitive-cm-center-on-a-fully-calibrated-ray-at-every-large-study-prime.md)。
+
+### R3335：The unique rational correction that lifts the genuine centered graph point through one descending cyclic isogeny and its exact height cost
+
+中心化图点经一次下降同源提升的有理修正唯一，给出其实际高度代价。[完整证明](results/R3335-the-unique-rational-correction-that-lifts-the-genuine-centered-graph-point-through-one-descending-cyclic-isogeny-and-its-exact-height-cost.md)。
