@@ -417,3 +417,5 @@
 - 2026-12-14 07:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 B。 [真实初帽面积与整片标距](results/R940-the-entire-marked-rear-geodesic-and-the-area-select-a-physical-initial-spindle-cap.md)，原生49234053964；C独核半球收缩、凸投影及两端子弧。
 
 - 2026-12-14 07:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 B。[原真实初帽整纬的单周位移与L¹缺口](results/R940-a-round-material-latitude-on-the-full-parabolic-cap-has-a-strict-integral-metric-cost-at-positive-thickness.md)，D独核低正则椭圆、整纬延拓及L¹小行列紧性。
+
+- 2026-12-14 07:23:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。49234399120 首个细网扫描后漏导入 positions；已复用既有端点迭代器，原参数重跑。

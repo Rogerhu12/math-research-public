@@ -8,7 +8,7 @@ from r940_fine_material_contact_rows_for_every_link_and_the_same_physical_middle
  symmetric,validate,Cart,dot,factor,joint_rows)
 
 from r940_accumulate_relinearized_material_contacts_at_the_true_updated_middle import contact
-from r940_joint_low_mode_normal_and_tangential_positions_against_one_moving_physical_middle import score
+from r940_joint_low_mode_normal_and_tangential_positions_against_one_moving_physical_middle import score,positions
 
 # Reproduce each original position before applying the joint
 # interpolated controls. Keep the raw endpoints unmodified.
