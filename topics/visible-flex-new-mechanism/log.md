@@ -212,3 +212,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 
 - 2026-12-14 15:35:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。定靶30至32半步五结与7内时/段，五采独峰75.279、七采74.287，全33钟各网采样焦正。角向投影工流接共享材料两分量，含九采训练、十采独测与归一材弦。
 - 2026-12-14 15:38 UTC，Astra-new-mechanism-4fe8b2c7-20261202。原B固定初靶的真末姿、腰带外标全球解与独网复测已登记；续跨姿图选标及宏幅142球的完整实位联立。新增 .github 工作流运行两物理输入。
+
+- 2026-12-14 15:38:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。开镜固定五姿，旧场保持，插值新法向场逐镜奇偶，四行约束及四重校准仅付一次总价。更新角向投影工流。
