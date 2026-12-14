@@ -19,7 +19,7 @@
 
 [第十一端对](results/R940-an-exact-large-isometric-noncongruent-pair-on-a-single-thick-sphere-motion.md)实际管>.21245、终材>.6383、同g非全等，正片反号。[切向峰也排除](results/R940-the-focal-bound-closes-the-tangential-exception-for-all-single-rotation-modes.md)旋转中面任单模相反端有初焦界及正片不反号则材幅<.298D。二六混模仍翻号。[第九姿新时段](notes/R940-shared-physical-changes-and-a-continuous-interval-at-the-sixteen-level-ninth-position.md)全五姿及9、27各扩±.00003，分离网全时.99736 ppm、焦.99989。[两同向或四交向](results/R940-two-matching-directions-or-four-crossing-directions-determine-the-optimal-common-metric.md)给最优共同度量相对误差和形变导数，续真实联动。
 
-[原十七姿及十六段四次连接](notes/R940-paired-and-crossing-material-directions-on-the-seventeen-physical-positions.md)第7段时间控制405.25 ppm、焦1.0415，空间采样。转五姿六插点仍超限。续原十七姿整段加层。[硬盘两正支撑互近>.852](results/R940-two-positive-support-patches-of-any-spindle-completion-must-approach-by-more-than-eight-tenths.md)排除单刚补盖与全非正余域。[旧接缝、触链和时间试验索引](notes/2026-12-14-index-to-material-contact-bridges-and-the-earlier-time-searches.md)。
+[原十七姿及十六段四次连接](notes/R940-paired-and-crossing-material-directions-on-the-seventeen-physical-positions.md)第7段时间控制405.25 ppm、焦1.0415，空间采样。转五姿六插点仍超限。续原十七姿整段加层。[硬盘两正支撑互近>.852](results/R940-two-positive-support-patches-of-any-spindle-completion-must-approach-by-more-than-eight-tenths.md)排除单刚补盖与全非正余域。[整斜口的第二纺锤盖](results/R940-the-entire-inclined-hard-disk-cannot-close-against-a-single-second-spindle-through-a-nonpositive-region.md)亦不通。[旧接缝、触链和时间试验索引](notes/2026-12-14-index-to-material-contact-bridges-and-the-earlier-time-searches.md)。
 
 ## D cap　真位置改形与同一共同度量
 
