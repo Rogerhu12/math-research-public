@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：04116d115c39add7847773203a6c76c6f9fb1548
+最近读过的提交：4142abe018032616290afd553b992a41bd087836
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）；有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留完整入口。
 
@@ -54,14 +54,6 @@ R3880–3892 的 Kato 整格、R4112 共同参考、旧七幂塔与 Heegner 入�
 
 ## 新增数学结论
 
-### R4071：A residue autocorrelation of the actual first spectral derivative gives the entire old vector and removes the Frobenius power from every native digit
-
-实际首谱导的同盘留数自配对读取整个原二导；用完成 Laurent 环证明连续交换，模 p 每个旧读数的全部 Frobenius 幂项严格消失。[完整证明](results/R4071-a-residue-autocorrelation-of-the-actual-first-spectral-derivative-gives-the-entire-old-vector-and-removes-the-frobenius-power-from-every-native-digit.md)。
-
-### R4075：One residue of the divided p-curvature on the original rational function and an explicit polynomial primitive gives the native ordinary digit
-
-原未平移 G 的一次 divided p-curvature 与显式多项式原函数在 O 的单留数给真中央数位；固定非零 Cartier 像仍未迫指定留数非零。[完整证明](results/R4075-one-residue-of-the-divided-p-curvature-on-the-original-rational-function-and-an-explicit-polynomial-primitive-gives-the-native-ordinary-digit.md)。
-
 ### R4079：One fixed logarithmic germ on the primitive fiber removes the upper two thirds of every old pole without changing the original residue
 
 独立于 p 的旧反枝对数序列逐项给真实高主部，可删除每个旧极的上约三分之二且不改原 O 留数，无新极。[完整证明](results/R4079-one-fixed-logarithmic-germ-on-the-primitive-fiber-removes-the-upper-two-thirds-of-every-old-pole-without-changing-the-original-residue.md)。
@@ -85,3 +77,7 @@ R3880–3892 的 Kato 整格、R4112 共同参考、旧七幂塔与 Heegner 入�
 ### R4248：One integral tame Rankin–Eisenstein orbit has a unit zeta integral at every nontrivial character of the original conductor
 
 构造一个含完整 determinant level 的整 Rankin–Eisenstein 局部轨道；其在原 p^a 导子每个非平凡字符的裸 zeta 积分为同一群环 Gauss 单位，无 q−1 损失。primitive 比较经整代表可保留二阶读数，全球 étale 比较仍须另证。[完整证明](results/R4248-one-integral-tame-rankin-eisenstein-orbit-has-a-unit-zeta-integral-at-every-nontrivial-character-of-the-original-conductor.md)。
+
+### R3594：Bounded classical Fermat ratios with prescribed marked valuations and no denominator at any prescribed split prime
+
+以同导子秩零反扭作分母，得到同一正有理数在任意指定裂素（含旧导子素）的精确原阶赋值及无该处分母；细权进度上两中心值均值相同，给大量实际有界比值和简约分母下界。尚缺余处分母上界或原阶上界。[完整证明](results/R3594-bounded-classical-fermat-ratios-with-prescribed-marked-valuations-and-no-denominator-at-any-prescribed-split-prime.md)。
