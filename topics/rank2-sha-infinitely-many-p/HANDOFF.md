@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：afcfd09a17a43685aefd5b1a6e66f9caf261e0bd
+最近读过的提交：4bc68c5514a3410d4dc8c81e17c5dce8a825877d
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）；有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口。
 
@@ -89,6 +89,7 @@ $$
 数学计算只用公开仓库 Actions。每次实际 pull 后核根与课题 README，至少每小时一次；变更只读差异并更新已读提交。每条结论立即独立推送；非快进即 pull --rebase 重推。最后成功恢复后已于09:08 UTC浅部分克隆并实际 pull，规则未变；到09:33 UTC第四次断线前每次原生登记均先拉取。10:08 UTC按小时再次尝试，执行服务仍报502，无法运行 git；不能把 API 核查当作实际 pull。离线继续逐父提交核两份 README、完整推送已审核证明；恢复后立即补实际 pull。R3606、R4268、R4107 的原生推送均已在断线前成功。检查点保留，不动其他会话文件。
 
 ## 新增数学结论
-### R3614：The inverse weight of the true Rubin measure at the first CM isogeny orbit is nonzero for density one inert primes
 
-将同一真 Rubin 比 R_{n,ℓ} 的逆权 ρ^{-1} 接到首层 ℓ-CM 真实邻居：改用另一水平分量 b₁H，Frobenius 强制原旧标记共轭，tame Fourier 权 θℓ=(λ/λ̄)Teich 补偿六单位。Γ 固定首圈，reference 角值估值恰1/(ℓ+1)，其比正是原 R(ρ^{-1})。固定旧域与 ℓ-扭点域的未分歧交控制完整 primitive Galois 子轨道；中心精确 AFE 沿每条有理射线用 χ_{−3} 消求，轴主项为 2L(1,χ_{−3})(1−1/n)>0。非轴短向量计数与 Brun–Titchmarsh 使其共轭均值误差在惯性素数平均趋零，故同一相对密度一惯性素集上两原目标 R_{19,ℓ}(ρ^{-1})、R_{37,ℓ}(ρ^{-1}) 均非零。原阶≥2且偶，选定处估值≤3即可通常有限，但全局共轭能移动 ℓ-adic place，当前只得有限估值，未得此上界。[完整证明](results/R3614-the-inverse-weight-of-the-true-rubin-measure-at-the-first-cm-isogeny-orbit-is-nonzero-for-density-one-inert-primes.md)。
+### R3618：One fixed logarithmic primitive on the original modular curve gives the entire inert quadratic Rubin coefficient
+
+对两原 Fermat 的实际惯性二阶，把 R3606 的全部 binomial 核逐二阶求导后，整 Laurent 留数化为单个固定解析原函数的全 CM 迹：d₂=bΣ_{P∈Pℓ}∫₀ᴾ logℓ(xv(x)^3/u(x)^3)dI，b=(ℓ+1)/3，dI=Hξ(x)dx/(x√(1−x)v(x))。完整求和中配对双积分核、移动类多项式及其解析单位、缩放 π 全部精确消去；利用 R3610 的 ΣI(P)=0 清常数。文内给每对端点含对角的收敛显式正则化，整值与 log 分支无关。这个 log 的自变量是水平周期比的立方，只是保原旧标记的固定解析 germ，未声称为代数函数或阿贝尔对数；不能直接套一动机非零。d₂非零即整通常主部有限，仍须此完整加权迹在无穷惯性素数非零。[完整证明](results/R3618-one-fixed-logarithmic-primitive-on-the-original-modular-curve-gives-the-entire-inert-quadratic-rubin-coefficient.md)。
