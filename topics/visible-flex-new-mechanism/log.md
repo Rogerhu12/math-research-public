@@ -21,3 +21,4 @@
 2026-12-14 20:51 UTC：从25次已接受真更新后的 .6156613273 宏幅首姿续同 R=.29866、同轴标点/空间，线性焦门向内至 .9997，物理门仍 .99995；新run由归档16807104208双SHA恢复。保持真实非线性几何复核，q/Q自由输入研究继续。
 - 2026-12-14 20:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [双端偏序](results/R940-the-order-of-two-overlapping-mirror-chords-with-a-common-curvature-profile.md)。扩展相邻两弦至允许跨距和重叠的四点，镜位方向不闭合的真实筛。
 - 2026-12-14 20:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_the_frozen_covariant_curvature_cone_in_a_fourth_physical_refinement_of_the_same_six_times.py)。同一真靶H和六时姿，在三级表上加240细分实位置。线性下界白化、二型向量全向分离，72组三维双喷与8192方向交叉。
+- 2026-12-14 20:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md#third-physical-refinement-at-the-same-induced-comparison)。同一真靶H六时刻，1200×10首姿第二到三级83.30184→80.33252 ppm，44.5姿63.04993→56.41753。两复网12项均降，仍仅独立静态采样。

@@ -243,3 +243,19 @@ This calculation continues [the earlier spatial refinement](#a-finer-physical-sp
 | $44.5$ | 64.87288 | 57.17308 | 65.52897 | 58.88372 | 65.47921 | 59.64092 | 0.99677039 |
 
 All ten independently evaluated errors in ppm decrease with this third field. The largest working estimate 74.59033 is smaller than the two remeasured values for the initial pose, 77.55109 and 79.20860. The last differences show the importance of spatial checks beyond the working grid. The largest reported working focus is .998190, radius 1.49322424 and half-chord difference .89646472 at time zero. Focus, displacement and metric entries are floating estimates. These fields specify five positions with separate coefficients and supply neither an interpolation estimate nor a limiting accuracy for the motion.
+## Third physical refinement at the same induced comparison
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/c876da2ac32bf5e9b945df8a210acbf6764701cd/topics/visible-flex-new-mechanism/scripts/r940_a_third_cartesian_refinement_on_six_identical_clock_slices_of_the_induced_target.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/c876da2ac32bf5e9b945df8a210acbf6764701cd/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49386510963](https://github.com/Rogerhu12/math-research-public/actions/runs/49386510963), job 151998911486. Archive 16808496740 SHA-256 d4dc7d207588727f4e6af4e57b1cac2102ac9376c597b051082b38a7342a91de. The refined-times.npz SHA-256 is fbf9abe94da345042b9b10c78424d43e0b85c42726964dc841cb16594adc88ab, control digest a240f37f52e9c4a4dae503e8514cd6fb7f3239881b465ebd7d20d69269108e20.
+
+Freeze all data of the [two previous corrections](#two-physical-corrections-to-the-induced-metric-at-six-fixed-clocks), including the realized comparison and the six material times. Add a separate 76802-parameter correction per time in the 160-interval space above. Use $960,8$ for the working grid and request 51 ppm. The following entries compare the second and third levels in ppm, including remeasurement of both earlier increments on each additional grid.
+
+| clock | working before | working after | $1200,10$ before | after | $1440,12$ before | after | final focus |
+|:---|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 83.97793 | 77.62456 | 83.30184 | 80.33252 | 83.98987 | 80.26960 | 0.99650685 |
+| $1/6$ | 82.84769 | 76.87668 | 82.56444 | 79.12030 | 82.87290 | 79.57204 | 0.99638057 |
+| 1 | 80.48273 | 73.69350 | 79.47199 | 75.50790 | 80.48273 | 76.58714 | 0.99641496 |
+| 39 | 72.66315 | 64.42014 | 71.52876 | 65.85679 | 72.66315 | 65.69824 | 0.99792250 |
+| $43+2/3$ | 66.15303 | 57.17314 | 65.42940 | 58.67826 | 66.16490 | 59.60505 | 0.99737551 |
+| $44.5$ | 62.18816 | 55.72058 | 63.04993 | 56.41753 | 63.45082 | 56.30181 | 0.99670614 |
+
+Both remeasurement columns improve at each time. On $1200,10$ the initial errors across the original and three corrected positions are 91.27571, 94.77951, 83.30184 and 80.33252 ppm. The corresponding sequence at 44.5 is 85.01135, 72.27982, 63.04993 and 56.41753 ppm. On the third working grid the initial radius is 1.49322537, the initial axis half-chord difference is .89646251 and the largest focus among these poses is .99792251. These are samples, with no all-time, geometry or convergence claim.
