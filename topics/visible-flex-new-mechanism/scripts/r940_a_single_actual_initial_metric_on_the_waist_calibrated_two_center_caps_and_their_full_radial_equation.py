@@ -95,7 +95,7 @@ def cap(F,F0,D,count=6):
     C[1,2]=h0(phi);C[2]=gal[1][:,None,:];C[2,2]+=V*h0(phi,1)
     C[4,2]=h0(phi,1);C[5]=gal[2][:,None,:];C[5,2]+=V*h0(phi,2)
     rad=.015
-    span=12.
+    span=float(globals().get("COLLAR_LOG_SPAN",12.))
     positive=np.maximum(V,rad*np.exp(-span))
     h,d,dd=smooth_cut(np.log(positive/rad),-span,0.)
     d2=(dd-d)/(positive**2);d=d/positive
