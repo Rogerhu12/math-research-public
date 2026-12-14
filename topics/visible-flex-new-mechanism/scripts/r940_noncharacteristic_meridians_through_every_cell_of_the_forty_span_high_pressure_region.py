@@ -7,6 +7,7 @@ import r940_every_material_and_time_parameter_with_a_new_40_interval_correction_
 from r940_every_material_and_time_parameter_with_a_new_40_interval_correction_and_wider_position_bounds import (
  m,s,g,c,q,sys,Path,A,one,zero,panel,curves,Counter,report,json,hashlib,np,mp,time,start)
 Poly=m.Poly
+unit=None
 def angular(j,r):
     h=Poly([A(2*j+1)/2,one/2])
     def spline(x):
@@ -83,7 +84,7 @@ def vectors(X):
  Z=[ang(row) for row in V]
  return U+V+W+Y+Z
 
-def radial(row,a,b):
+def restrict(row,a,b):
  # Restrict a Bernstein polynomial to the closed subinterval.
  n=len(row)-1
  if a==zero and b==one:return row
@@ -97,7 +98,7 @@ def radial(row,a,b):
  return result
 
 def spatial(field,i,N):
- return [hull(radial([p(c.unit) for p in row],A(i)/N,A(i+1)/N)) for row in field]
+ return [hull(restrict([p(unit) for p in row],A(i)/N,A(i+1)/N)) for row in field]
 def curvature(tensors):
  X=[hull(z) for z in zip(*tensors)]
  a,b,c,d,e,f=X[:6]
@@ -110,20 +111,39 @@ def full(data,j,N):
  for row in b:links.append([spatial(vectors(X),j,N) for X in row])
  assert len(links)==71
  return [curvature(link) for link in links]
+
 def worker(task):
+ global unit
  actual,j=task
  raw=panel(j)
  C=(modified if actual else curves)(raw,76,j)
  final=[]
- for N in (1,4):
-  blocks=[full(C,i,N) for i in range(N)]
+ F,a,b,_=C
+ opts=[(1,0),(0,1),(1,1),(1,-1),(1,2),(1,-2),(2,1),(2,-1),(1,4),(1,-4),(4,1),(4,-1)]
+ for t,X in [(0,a[0]),(43,a[43]),(45,b[2][0]),(71,b[-1][-1])]:
+  q=vectors(X)
+  stats=[]
+  for r in (zero,one/2,one):
+   row=[]
+   for z in (-one,zero,one):
+    pos=[hull(restrict([p(z) for p in d],r,r)) for d in q]
+    row.append([round(float(u.mid()),5) for u in curvature([pos])])
+   stats.append(row)
+  report('PROBE',patched=actual,j=j,t=t,low=min(min(v[0] for v in x) for x in stats),
+         high=max(max(v[0] for v in x) for x in stats),
+         mid=stats[1][1],first=stats[0][1],last=stats[-1][1])
+ for angular,N in [(5,12)]:
+  blocks=[]
+  for n in range(angular):
+   unit=A(2*n+1-angular)/angular+c.unit/angular
+   blocks.extend(full(C,i,N) for i in range(N))
   rows=[[hull(list(v)) for v in zip(*group)] for group in zip(*blocks)]
   limits=[[float(y.lower()),float(y.upper())] for y in map(hull,map(list,zip(*rows)))]
-  byaxis=[[i for i,row in enumerate(rows) if not(abs(row[z])>A('.00001'))] for z in (0,2)]
-  report('SHAPE',patched=actual,j=j,n=N,limits=limits,bad=[len(v) for v in byaxis],
-         subsets=[v[:6] for v in byaxis],elapsed=time.monotonic()-start)
-  final.append((N,limits,byaxis))
-  if not byaxis[0]:break
+  axes=[[i for i,(u,v,w) in enumerate(rows) if not(abs(u*r*r+2*r*s*v+w*s*s)>A('.00001'))] for r,s in opts]
+  missed=sorted(set.intersection(*map(set,axes)))
+  report('SHAPE',patched=actual,j=j,n=N,limits=limits,bad=[len(v) for v in axes],
+         missed=missed,elapsed=time.monotonic()-start)
+  final.append((N,limits,axes))
  return (actual,j,final)
 
 def main():

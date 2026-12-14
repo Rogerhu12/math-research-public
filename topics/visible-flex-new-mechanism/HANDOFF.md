@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：216d094dfa7e381e5dbac15591e66f14dc8a8641。
+最近已读公开根与本题 README 的提交：6b3f1cb017923b5dbaa4fd2e5ae06cfbd3b938a2。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -30,7 +30,7 @@
 
 ## D cap　整闭球实位移
 
-[支撑正局部极小的内时须有面积驻片](results/R940-interior-times-need-stationary-area-on-an-open-patch-to-support-a-positive-physical-optimum.md)。同下空间假设，内时面积元导数无整片零则可全删；若只剩两解析球姿，可保首姿严格下降。 续[全峰非特征](scripts/r940_noncharacteristic_meridians_through_every_cell_of_the_forty_span_high_pressure_region.py)。
+[支撑正局部极小的内时须有面积驻片](results/R940-interior-times-need-stationary-area-on-an-open-patch-to-support-a-positive-physical-optimum.md)。同下空间假设，内时面积元导数无整片零则可全删；若只剩两解析球姿，可保首姿严格下降。 续[全峰非特征](scripts/r940_noncharacteristic_meridians_through_every_cell_of_the_forty_span_high_pressure_region.py)细分。
 
 [正物理局部极小须有整片峰值](results/R940-a-locally-optimal-physical-motion-needs-an-open-set-of-peak-labels.md)。各姿分片光滑、零曲率有限阶且无直线段时，无内点峰集可保首姿严格降价，含解析闭球。 续真实材料与物理位置联算。
 
