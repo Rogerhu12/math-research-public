@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3332（Every fixed dyadic reduction profile of the two original points occurs with trivial halving and Gaussian Frobenius at an exact geometric density）**。在固定旧二除与 Gaussian 标记分裂后，两点的任意固定二进约化数据仍以明确的几何密度出现。[完整证明](results/R3332-every-fixed-dyadic-reduction-profile-of-the-two-original-points-occurs-with-trivial-halving-and-gaussian-frobenius-at-an-exact-geometric-density.md)。
+
 - **R3331（A height and degree lower bound for the genuine Kummer radical after arbitrary rational-function correction over the full moving graph field）**。允许在整个移动图域上任意有理函数修正真实 Kummer 根式，仍有高度与次数下界。[完整证明](results/R3331-a-height-and-degree-lower-bound-for-the-genuine-kummer-radical-after-arbitrary-rational-function-correction-over-the-full-moving-graph-field.md)。
 
 - **R3330（Sharp integral transfer from a genuine one-sided CM ray to unequal two-sided branches and positive-density realization of every local depth）**。弱处分量长为两个阈值之小者；单、双侧整群在可计算截断规范相同，局部在下一层分离。独立移动弱素可实现每个局部深度。[完整证明](results/R3330-sharp-integral-transfer-from-a-genuine-one-sided-cm-ray-to-unequal-two-sided-branches-and-positive-density-realization-of-every-local-depth.md)。
