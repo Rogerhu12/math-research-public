@@ -87,13 +87,38 @@ def direction_rows(S,Y,train,working):
         rhs.append(-value[ids])
     return sparse.vstack(rows,format='csr'),np.concatenate(rhs)
 
+def mirror_length_rows(S,Y):
+    # These rows fix the first variation of the numerical arc integrals.
+    # The last meridian interval is omitted from this sampled position solve.
+    def weights(nodes):
+        result=np.zeros_like(nodes)
+        h=np.diff(nodes)/2
+        result[:-1]+=h;result[1:]+=h
+        return result
+    curves=[(np.arange(S.na),2,S.phi),
+            (np.arange(0,S.nr*S.na,S.na),1,S.r),
+            (np.arange(S.na-1,S.nr*S.na,S.na),1,S.r)]
+    rows=[];length=[]
+    for ids,index,nodes in curves:
+        tangent=Y[index][:,ids]
+        speed=np.linalg.norm(tangent,axis=0)
+        w=weights(nodes)
+        unit=tangent/speed
+        length.append(w@speed)
+        rows.append(sparse.hstack([sparse.csr_matrix((w*unit[c])[None,:])@base[index][ids]
+                                   for c,base in enumerate(S.B)],format='csr'))
+    return sparse.vstack(rows,format='csr'),np.array(length)
+
 def polish(S,Y0,train,limit_initial_radius=False,prev=None):
     cols=S.offsets[-1];c=np.zeros(cols) if prev is None else prev.copy()
     Y=Y0+S.apply(c);st=measured(S,Y,train);history=[st]
     working=np.flatnonzero(train)[::11]
-    C=S.C.copy().tocsr()
-    Aeq=sparse.hstack((C,sparse.csr_matrix((C.shape[0],1))),format='csr')
+    _,initial_lengths=mirror_length_rows(S,Y0)
     for iteration,budget in enumerate((8.,8.,6.,6.,4.,4.,3.,3.,2.,2.,1.,.5)):
+        arcs,lengths=mirror_length_rows(S,Y)
+        C=sparse.vstack((S.C,arcs),format='csr')
+        Aeq=sparse.hstack((C,sparse.csr_matrix((C.shape[0],1))),format='csr')
+        equality_rhs=np.r_[np.zeros(S.C.shape[0]),(initial_lengths-lengths)/UNIT]
         D,right=direction_rows(S,Y,train,working)
         Q,b=curvature_rows(S,Y,train)
         upper=sparse.hstack((D,-np.ones((D.shape[0],1))),format='csr')
@@ -102,7 +127,7 @@ def polish(S,Y0,train,limit_initial_radius=False,prev=None):
         target=np.r_[np.zeros(cols),1.]
         # An initially violated trained focal row is required to improve.
         b=np.maximum(b,-np.maximum(0.,-b)*.25)
-        res=linprog(target,A_ub=G,b_ub=np.r_[right,b],A_eq=Aeq,b_eq=np.zeros(C.shape[0]),
+        res=linprog(target,A_ub=G,b_ub=np.r_[right,b],A_eq=Aeq,b_eq=equality_rhs,
                     bounds=[(-budget,budget)]*cols+[(0.,None)],method='highs',
                     options={'time_limit':110.})
         if res.x is None:continue
@@ -119,6 +144,8 @@ def polish(S,Y0,train,limit_initial_radius=False,prev=None):
         val=.5*abs(x+z)+np.hypot(.5*(x-z),y/np.sqrt(2))
         pool=np.flatnonzero(train)
         working=np.union1d(working,pool[np.argsort(val[pool])[-120:]])
+    _,final_lengths=mirror_length_rows(S,Y)
+    history[-1]['sampled_arc_changes']=(final_lengths-initial_lengths).tolist()
     return c,history
 
 def main():
