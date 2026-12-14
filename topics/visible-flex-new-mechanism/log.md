@@ -321,3 +321,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 11:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [真实接触分布](scripts/r940_physical_supports_and_actual_time_atoms_of_the_maximal_material_contacts_in_the_79_ppm_movie.py)。完整79 ppm母物十等分真时钟、960角、8径偏，查所有大价位的四射线和空间支撑。
 
 - 2026-12-14 11:26:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。按极距平方分环，每环对原函数分拆后微分，检查各角宽的真全盘剪切峰。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+
+- 2026-12-14 11:26:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 加入真正两条子午线半弦差作宏幅控制：直接积分实际法架并用伴随求全系数与全度量导数，先在幅.04完整态核方向导后接续。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
