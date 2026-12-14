@@ -1,6 +1,6 @@
 # The true Fermat Steinberg spectral measure, its nearly linear central support, and the denominator outside the marked primes
 
-*Draft for independent review before result registration.*
+*Intermediate result. The estimates below hold on the stated characteristic-zero spectrum and include a separate local bound at a clean marked prime.*
 
 Let $K=\mathbf Q(\sqrt{-3})$, $q=19$ or $37$, $N=3q^2$, $M=27q^2$ and $p$ sufficiently large and inert in $K$. Put $\epsilon=\epsilon_K$, $f=\theta_K(D\nu_q^{-1})$, $W=\theta_K(1)$, and $V_jF(z)=F(jz)$. Use the fixed weight-one infinity section
 $$
@@ -59,9 +59,9 @@ $$
  =p^{-1}\int (y|f(z)|)^2\,(py|W^\#(pz)|^2)\,d\mu(z)
  \ll_q (1+\log p)/p .
 $$
-For $h(pz)\le p$ use the truncated mean of $h$. Above $p$ use $h(pz)\exp(-c h(pz)/p)$ and sum its dyadic tail; this is $O_q(1)$ before the prefactor. The normalized trace and $P_\tau$ are contractions. For $P_\tau$ its midpoint conjugation is by the normalized, unitary right action. Therefore $\|X_\alpha\|_{\rm nor}^2\ll_q(\log p)/p$.
+For $h(pz)\le p$ use the truncated mean of $h$. Above $p$ use $h(pz)\exp(-c h(pz)/p)$ and sum its dyadic tail; this is $O_q(1)$ before the prefactor. The normalized trace and $P_\tau$ are contractions. For $P_\tau$ its midpoint conjugation is by the normalized, unitary right action. Since $X_\alpha=2e_\alpha P_\tau H$ and the two $U$ eigenspaces are orthogonal, this bounds the entire sign vector, $\|X_\alpha\|_{\rm nor}^2\ll_q(\log p)/p$, including its $\alpha K_1$ term.
 
-For each normalized eigenform in the selected types the Rankin unfolding at infinity gives $\|g\|_{\rm nor}^2\asymp_q L(1,\operatorname{Ad}\pi_g)$. In detail the good product for $\sum_n|\lambda_g(n)|^2 n^{-s}$ is $\zeta(s)L(s,\operatorname{Ad}\pi_g)/\zeta(2s)$ in unitary normalization. The corrections at $3,q$ are bounded above and below at $1$ by temperedness and the fixed local types. At Steinberg $p$ the correction is $(1+p^{-s})^{-1}$. The residue of the cusp Eisenstein series is inverse volume, compensated by the chosen normalization, and the archimedean integral is fixed. The Steinberg local component excludes dihedral induction. [Wattanawanichkul, *Effective correlation and decorrelation for newforms*, Lemma 7.1, equation (7.2)](https://link.springer.com/article/10.1007/s00209-026-04033-4) applies there to non-dihedral $\mathrm{GL}_2$ with arbitrary central character. It yields $\|g\|_{\rm nor}^2\gg_q1/\log p$, since the adjoint conductor is $O_q(p^2)$. Orthogonality gives the square-sum bound in (1). Cauchy–Schwarz with the given mass proves the cardinality claim.
+For each normalized eigenform in the selected types the Rankin unfolding at infinity gives $\|g\|_{\rm nor}^2\asymp_q L(1,\operatorname{Ad}\pi_g)$. In detail the good product for $\sum_n|\lambda_g(n)|^2 n^{-s}$ is $\zeta(s)L(s,\operatorname{Ad}\pi_g)/\zeta(2s)$ in unitary normalization. The corrections at $3,q$ are bounded above and below at $1$ by temperedness and the fixed local types. At Steinberg $p$ the correction is $(1+p^{-s})^{-1}$. The residue of the cusp Eisenstein series is inverse volume, compensated by the chosen normalization, and the archimedean integral is fixed. The Steinberg local component excludes dihedral induction. [Wattanawanichkul, *Effective correlation and decorrelation for newforms*, Theorem 7.1, equation (7.2)](https://link.springer.com/article/10.1007/s00209-026-04033-4) applies there to non-dihedral $\mathrm{GL}_2$ with arbitrary central character. It yields $\|g\|_{\rm nor}^2\gg_q1/\log p$, since the adjoint conductor is $O_q(p^2)$. Orthogonality gives the square-sum bound in (1). Cauchy–Schwarz with the given mass proves the cardinality claim.
 
 ## Exact short joint law and two-sided intervals
 
