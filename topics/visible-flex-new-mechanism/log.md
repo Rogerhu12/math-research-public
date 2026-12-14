@@ -146,3 +146,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 15:02:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 C2真实.103尚1.576ppm；三个实位精确转入M32和.8–.95插结空间，工作81角，先修同弦；软罚真实.2Rκ并含R导数，守.985焦门，后续扩弦。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 15:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [八谱矩阵](notes/R940-eight-signed-physical-matrices-and-a-free-metric-in-the-quartic-control-update.md#the-first-79208-signed-matrices-on-the-free-quartic-controls)。49307029216 / J151714131605 的9901次选点、79208矩阵真四次物更新。统一比较网75.558285→74.795746，独网76.280291，尚无全域降幅。
+
+- 2026-12-14 15:05:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [短测地逆图贯通整链接](results/R940-four-polynomial-tests-for-an-entire-time-link-between-two-registered-physical-positions.md)。两端真导数作四个六次双谱检验，整管由曲率多项式和全程增量转移。物理仿射、材短距≤.0001、|K|≤11.21、导差≤.001时端.72 ppm足保全时1 ppm，尚缺实端。 续全域位置和曲率。

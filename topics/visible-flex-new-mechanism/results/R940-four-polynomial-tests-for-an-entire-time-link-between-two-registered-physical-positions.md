@@ -1,0 +1,135 @@
+# Four polynomial tests for an entire time link between two registered physical positions
+
+**Proved.** Let $h$ be a fixed smooth metric on the material sphere $M$. Suppose $\phi_0,\phi_1$ are $C^2$ diffeomorphisms from a common sphere of physical labels $S$ to $M$. For every $p\in S$ assume $\phi_1(p)$ is in the injectivity ball of $\phi_0(p)$ for $h$. Write $c(s)$ for the short geodesic between them with constant speed $\ell$, and $\phi_s(p)=c(s)$. Let $X_s:S\to\mathbb R^3$ be a polynomial in time of degree at most three with $C^2$ spatial coefficients. Write $G_s=(dX_s)^*dX_s$. The test below controls the **actual** family
+
+$$
+                         X_s\circ\phi_s^{-1},\qquad 0\le s\le1 .
+$$
+
+It uses four matrix comparisons in both signs. All matrices are polynomials of degree at most six in $s$. This is a two-endpoint version of the [initial-velocity comparison](./R940-four-inverse-material-jacobians-for-both-metric-signs-and-a-common-target.md), using both true inverse material charts. It allows the displacement and registration variables of different knots to be solved independently. The test has to hold at every spatial point.
+
+## Coefficients from the two endpoint differentials
+
+Use a parallel $h$-orthonormal frame along $c$ with first direction along its velocity. In this frame let $D_i=d\phi_i(p)$, $i=0,1$, and let $P$ project onto the second coordinate. Choose any nonnegative bounds satisfying
+
+$$
+              -b_-\le\ell^2 K_h(c(s))\le b_+,\qquad b_+<6 .
+$$
+
+When $\ell=0$ choose a constant frame and $b_-=b_+=0$. Put
+
+$$
+ L_s=(1-s)D_0+sD_1,\qquad r=s(1-s),\qquad
+ I=\left\{-\frac{b_-}{6-b_+},\frac{b_+}{6-b_+}\right\}.
+$$
+
+The four tests, with repetitions allowed, use
+
+$$
+ J_s^{a,b}=L_s+rP\big[a(2-s)D_0+b(1+s)D_1\big],\qquad (a,b)\in I^2 .
+$$
+
+For $0<\epsilon<1$ require the following strict polynomial inequalities for all $s$
+
+$$
+           (1-\epsilon)(J_s^{a,b})^*J_s^{a,b}\prec G_s
+           \prec(1+\epsilon)(J_s^{a,b})^*J_s^{a,b}.                 \tag{1}
+$$
+
+Then every $\phi_s$ is a diffeomorphism and the family above has strict relative spectral error below $\epsilon$ for $h$. It is continuous in spatial $C^2$. It retains the physical images of the polynomial family. Any material label fixed by both endpoint registrations is fixed throughout. Consecutive tests with matching physical and registration endpoints concatenate without changing $h$.
+
+## Proof of the four tests
+
+Vary $p$ in a fixed tangent direction. The resulting field along $c$ is a Jacobi field. Its component parallel to the velocity is affine, while the other component solves
+
+$$
+                         y''+k(s)y=0,\qquad k(s)=\ell^2 K_h(c(s)).
+$$
+
+Let $\alpha,\beta$ be the fundamental solutions with boundary data $(1,0),(0,1)$ at the two ends. For existence, uniqueness and positivity on the open interval it suffices to exclude a nonzero solution with two zeros. On any subinterval $[a,b]$ with zero ends, Cauchy–Schwarz on both sides of an interior point gives
+
+$$
+              y(s)^2\le\frac{(s-a)(b-s)}{b-a}\int_a^b (y')^2 .
+$$
+
+Integration and the equation would give $\int(y')^2\le b_+(b-a)^2\int(y')^2/6$, impossible. In particular the initial slope is free to set any final value.
+
+Let $\mathcal G$ be the positive inverse of $-d^2/ds^2$ with zero boundary conditions. Direct differentiation gives
+
+$$
+ \mathcal G(1-s)=r(2-s)/6,\qquad\mathcal G(s)=r(1+s)/6 .
+$$
+
+The function $\alpha$ satisfies $\alpha=(1-s)+\mathcal G(k\alpha)$. The supremum $C=\sup\alpha(s)/(1-s)$ is finite by smoothness at the final endpoint. It satisfies $C\le 1+b_+ C/6$ since $s(2-s)\le1$. Therefore
+
+$$
+ -\frac{b_-}{6-b_+}r(2-s)\ \le\ \alpha(s)-(1-s)\
+              \le\frac{b_+}{6-b_+}r(2-s).
+$$
+
+Reverse the endpoints for $\beta$. These bounds put $d\phi_s$ in the convex hull of the four test matrices. At a zero-length geodesic the Jacobi field is affine in the constant frame, giving the same assertion.
+
+The left inequality in (1) passes to convex combinations by convexity of the squared norm. For the right one, (1) makes every corner invertible and the determinant signs agree by continuity from $s=0$. The first rows coincide, hence the determinant of the convex combination is the combination of determinants. The adjugate is linear in dimension two. Thus the inverse is the combination of the four inverses with weights proportional to the original weights times the absolute determinants. Apply convexity of the squared norm to $dX_s(J_s^{a,b})^{-1}$. This proves the right inequality for the true differential and also its invertibility. The local diffeomorphism $\phi_s$ is a covering by compactness, of absolute degree one by homotopy. Smoothness of $h$ gives smooth dependence of the short geodesics on both endpoints, hence the claimed spatial and temporal regularity. No regularity of second derivatives is being deduced from a curvature bound alone.
+
+## Numerical allowance on affine physical links
+
+Suppose $X_s=(1-s)X_0+sX_1$. Use the notation
+
+$$
+ H_i=D_i^*D_i,\quad A_s=(1-s)H_0+sH_1,\qquad
+ U=dX_1-dX_0,\quad V=D_1-D_0 .
+$$
+
+The two quadratic variances are given by
+
+$$
+ G_s=(1-s)G_0+sG_1-r U^*U,\qquad L_s^*L_s=A_s-r V^* V.
+$$
+
+If the endpoint relative errors are at most $e$ and both $U^*U,V^*V\preceq d^2 A_s$, put
+
+$$
+ f=\frac{3(1+d)\max(b_-,b_+)}{6-b_+},\qquad m=2f+f^2/4 .
+$$
+
+On any vector of unit $A_s$ length, $L_s$ has length at most one and $D_i$ has length at most $1+d$. Thus $J_s^{a,b}-L_s$ has norm at most $rf$, giving a two-sided error at most $rmA_s$ in the squared length. By the variance formulas a sufficient test of (1) is
+
+$$
+                    4(\epsilon-e)>d^2+(1+\epsilon)m .
+$$
+
+For example $|K_h|\le11.21$, $\ell\le.0001$, $d\le.001$ and endpoint error at most $.72$ ppm give a strict one ppm bound over the entire link. Indeed one can take both $b_\pm=1.121\cdot10^{-7}$ and the right side is below $1.113\cdot10^{-6}$, while the left is $1.12\cdot10^{-6}$. For the bound on $U,V$ it suffices to check $s=0,1$. Large endpoint differences need not force a large error, because the two variances occur with opposite signs in $G_s-L_s^*L_s$. Using (1) retains that cancellation.
+
+## Whole-time curvature on the physical side
+
+For a positive radius $R$, use an arbitrary fixed spatial coordinate frame. Put $n_s=X_{s,1}\times X_{s,2}$, $D(s)=|n_s|^2$ and $C_{ij}(s)=n_s\cdot X_{s,ij}$, where the comma denotes spatial derivatives. If $a^2\le D(s)\le b^2$ with $0<a\le b$, require
+
+$$
+                    (D(s)+ab)G_s\pm(a+b)R C(s)\succeq0.             \tag{2}
+$$
+
+Indeed $(D+ab)/(a+b)\le\sqrt D$ throughout this interval. It follows that both principal curvatures have absolute values at most $1/R$. The matrices in (2) have degree at most six on affine physical links and at most eighteen on cubic links. The tests (1) and (2) can use time Bernstein coefficient matrices with interval enclosures on fixed spatial boxes. For a strict curvature margin one can refine the time and space boxes to make the secant error arbitrarily small.
+
+## Application to every link of the 40-span input
+
+At knots containing all link ends take the physical positions $B_i$ of the [four-correction construction](./R940-opening-the-three-mirrors-with-four-quadratic-physical-corrections-and-the-entire-thickness-budget.md) under its displacement, derivative and calibration hypotheses. The corrections at the knots can be chosen independently. Let $O_s$ be the unregistered [40-span physical path](./R940-a-four-direction-test-and-the-true-endpoint-budget-on-the-40-span-closed-motion.md) in the original labels on one interval, before any of the calibrations. Use
+
+$$
+         X_s=O_s+(1-s)(B_0-O_0)+s(B_1-O_1).
+$$
+
+This is the actual affine interpolant on the first 43 links and their reversals, including the two links with the narrow curvature exceptions. On the other 56 links it retains the original cubic term. The new path need not have constant arc lengths or area between knots.
+
+Everywhere on this family suppose (1) holds and (2) is verified with $R=.298684$. Take all endpoint registrations to fix the axis labels. Then the new registered motion has reach at least $R$ at every time, initial diameter below $2.986806$ and simultaneous $\delta_{\rm mat}>.300075D_0,\ \delta_{\rm E}>0$ as well as the spectral bound.
+
+To prove the global tube assertion, the source calibrations from $O_i$ to $Z_i$ cost less than $.000101$ in position and $.000129$ in differential on the original tangent plane. From $Z_i$ to $B_i$ the corresponding bounds are $.0000914,.001547$ in the four-correction proof. Hence $B_i-O_i$ has position norm below $.000193$ and differential norm below $.001677$ in the $O_i$ metric. The old family has error below 79 ppm for one comparison metric. In the $O_s$ metric each endpoint differential therefore has norm at most
+
+$$
+             .001677\sqrt{\frac{1+79\cdot10^{-6}}{1-79\cdot10^{-6}}}<.001678 .
+$$
+
+Here the differentials being transferred are those of the increments alone. The convex combination preserves this bound and the position bound.
+
+The angle between normals is acute by differential interpolation and its sine is at most $.001678$, so the normal difference is below $.001679$. By the [whole initial calibration argument](./R940-a-whole-sphere-with-exact-area-everywhere-and-the-entire-metric-on-three-closed-mirrors.md#curvature-and-the-full-tube), $O_s$ itself matches the original 142-link reference within $.00014$ in position and $.0434$ in oriented normal. The combined bounds fit the $.0054,.054$ [flow criterion](./R940-an-anisotropic-linear-flow-gives-a-larger-position-and-normal-window-on-all-142-links.md). It gives the global tube by (2). The initial diameter and the endpoint half-chord gain are exactly covered by the four-correction argument. Reflection symmetry of the physical polynomial holds throughout the interval, so each intermediate axis point remains critical for radial distance. Continuity through the final gain interval and Sard's theorem give the two displacements at one time, regardless of the interior changes of registration.
+
+The short-geodesic test requires a smooth target and actual endpoint pullbacks in its parallel frames. Interpolating the **coefficients** of two chart formulas, as in the [critical-link sampling experiment](../scripts/r940_both_curvature_critical_links_on_one_fixed_hermite_metric_with_graph_and_material_continuation.py), is a different material path. The numerical allowances here are sufficient conditions. They do not assert that the computed positions pass (1) or (2) at any untested spatial labels.

@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [短测地逆图贯通整链接](results/R940-four-polynomial-tests-for-an-entire-time-link-between-two-registered-physical-positions.md)。两端真导数作四个六次双谱检验，整管由曲率多项式和全程增量转移。物理仿射、材短距≤.0001、|K|≤11.21、导差≤.001时端.72 ppm足保全时1 ppm，尚缺实端。
 - [真中姿固定靶的整时异号分离](results/R940-the-full-physical-motion-has-separated-opposite-spectral-peaks-against-its-actual-middle-metric.md)：12240对格、1738243叶，真峰>118.66706 ppm、同时双号<117.9 ppm，可保中姿和宏/管作严格微降。
 - [三镜四量联校](results/R940-opening-the-three-mirrors-with-four-quadratic-physical-corrections-and-the-entire-thickness-budget.md)。70μ位移与.0015斜率、四个零一变允许动全部镜、轴和窄条。校准参数界1.76、4.16倍斜率平方。真终曲率半径≥.298684即整管并有同刻双标>.300075和像正；未证全盘谱。
 - [整帽有限应力检验](results/R940-finitely-many-measured-stresses-control-the-uniform-angular-error-on-the-entire-physical-cap.md)把真实共形因子的整域一致误差归结到有限实矩及材料二阶上界；仍须实际过门并复核接缝与管。
