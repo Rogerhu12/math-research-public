@@ -138,3 +138,5 @@
 - 2026-12-14 18:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新联压](scripts/r940_resample_quartic_bernstein_updates_at_the_quarter_link_clocks_of_the_retained_pressure_histories.py)。39fc6252 的候选选择中，新增四次量误把控制当四分时函数值，最终独网回代和两率未用该捷径。先对控制同钟换算，在两侧七个索引复核真导数，再重作八轮。
 
 - 2026-12-14 18:05:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 [纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：C3完整两度量平均经M40→52、294→322结点精确延拓，真弦.072已.495165 ppm、焦.930006，过原.9 ppm续进门；下一目标.074因焦1.024回退到实际.073，20步后仍1.57435 ppm，须续修并改变曲率走向。宏幅、固定g及C3真换像转移三门仍缺。
+
+- 2026-12-14 18:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [窄角97和108](notes/R940-complete-sector-audits-and-disjoint-repairs-of-the-two-grid-quartic-motion.md#the-two-replacements-on-radial-cell-50-near-angles-97-and-108)。前场69记录整组撤下换9记录。两窄区共80对全时74.5，双率无余。

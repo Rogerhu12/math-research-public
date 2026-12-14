@@ -100,3 +100,25 @@ Apply two more changes to the unmodified table. The first replaces task one at c
 
 
 **Interval results on these 80 pairs.** For the smaller footprint $58\le j<66$, $48\le k<53$ all 40 pairs pass at 74.3 ppm. For $112\le j<120$, $76\le k<81$ there are 38 at 74.3, one more at 74.5 and one more at 74.6. Both curvature tests at .298672 pass on all these pairs. The bounds on movement are .000033597 and .000086292. The latter support meets its reversed half at angular coordinate 120. All translates on either side have zero values and first and second derivatives there, since the nearest center is at distance two. Thus the two independent changes fit spatially in $C^2$ even at this edge. They are separate from the preceding three rectangles except for zero boundary jets. In particular both untreated pairs in original group four above 74.75 ppm, $(59,71)$ and $(118,78)$, now have entire replacements below 74.6 ppm.
+
+## The two replacements on radial cell 50 near angles 97 and 108
+
+Use the same physical convention as for the [narrower support at 62](#one-narrow-correction-near-62-and-one-touching-the-exchange-boundary). The change at 97 uses a smaller angular width than the 69-record trial. Remove all 69 earlier records before introducing its nine new ones. Angle 108 adds an independent set of five records.
+
+| Key | Task | $c$ | $w$ | $k$ | $v_*$ | Records | Maximum ppm | Geometry leaves |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| cross622 | 2 | 97 | 2 | 50 | .12191 | 9 | 74.3 | 9989 |
+| nextSix2 | 2 | 108 | 2 | 50 | .12191 | 5 | 74.5 | 5723 |
+
+| Key | Pinned input | Run and job | Artifact | Archive SHA-256 |
+|---|---|---|---:|---|
+| cross622 | [source](https://github.com/Rogerhu12/math-research-public/blob/5132807c512dd29bbfba4b18b1ff159bf5fdc1d9/topics/visible-flex-new-mechanism/scripts/r940_use_the_two_angular_footprints_at_center_62_on_distinct_radial_levels.py) [workflow](https://github.com/Rogerhu12/math-research-public/blob/5132807c512dd29bbfba4b18b1ff159bf5fdc1d9/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml) | [run 49350879270](https://github.com/Rogerhu12/math-research-public/actions/runs/49350879270) 151871512551 | 16791593981 | 676780585a251924027c3ce38a68044a061b3837240e7e7336c9130d05c89450 |
+| nextSix2 | [source](https://github.com/Rogerhu12/math-research-public/blob/de49e50e71e08ab2aa6374104d0c67d2aa0b549c/topics/visible-flex-new-mechanism/scripts/r940_fit_the_six_remaining_pairs_of_the_new_quartic_pressure_table_on_every_changed_rectangle.py) [workflow](https://github.com/Rogerhu12/math-research-public/blob/de49e50e71e08ab2aa6374104d0c67d2aa0b549c/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml) | [run 49351370718](https://github.com/Rogerhu12/math-research-public/actions/runs/49351370718) 151873284235 | 16792510692 | 816fac9ed25b50e53dead8de48153048adcc3709a630d85ff12d9e41ffe731af |
+
+| Key | chosen.json SHA-256 | support.json SHA-256 |
+|---|---|---|
+| cross622 | 3d05f5011b03f8ce688853afa9f0052c3abb0eac2088ac58844397b112458980 | 64c11b3bf37ba429eb8e5cbe21b42deca7d7dca6b6e8fbd53a51c35d5173eee3 |
+| nextSix2 | 15811240606df7a4f5c72811650b0b7047e5e0eb476304b1a26dcc742ea0e144 | 238d7dd6f43de9832728443f18ccbc72d1942478aac09a5fca0ce33b0827f9b5 |
+
+
+**Local interval results.** On $93\le j<101,48\le k<53$ all 40 pairs pass at 74.3 ppm. On $104\le j<112,48\le k<53$ an additional 38 pass at 74.3 and two at 74.5. The respective displacement bounds are .000033856 and .000045424 with no unresolved tests on either curvature sign. The two previous 74.85 tests at $(92,48)$ and $(93,48)$ concerned the discarded wider field. The first pair reverts to its original bound and the second has the new complete check.
