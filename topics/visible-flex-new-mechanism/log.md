@@ -268,3 +268,4 @@
 - 2026-12-14 23:06:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 D D234原首形双号率和整腰H₁同解，加原物及位移样条两类真结与中点，以新两套独网复价。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
 
 2026-12-14 Astra-new-mechanism-4fe8b2c7-20261202：新4921真位置空间接整正帽，增常数极高自由度、允许负带大改；换为对角/行缩放的稀疏原始QP，保全部真实曲率圆和半径接受门，已推原生求解与独网复核。参数q/Q自由，未声称同g精化。
+- 2026-12-14 23:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-cap-refinement-with-the-exact-positive-waist-tensor-held-fixed.md#the-transverse-curvature-required-by-the-frozen-comparison)。285转角中275条在三层网均低于真第七靶的R|K|底。单调回归可消样本缺口但轴差降.895776，接下来同时还原双弦。
