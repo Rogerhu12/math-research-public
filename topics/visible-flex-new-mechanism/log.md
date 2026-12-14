@@ -351,3 +351,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 11:37:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。按极距平方分环再传边界原函数，双网c=4的峰530.66/532.90 ppm，移至腰邻。
 
 - 2026-12-14 11:38:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。联算极邻分带与零边喷标量势，所有内角标签参与。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+
+- 2026-12-14 11:40:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。双材料真逆映与规则高度样条联优，用插值靶重算完整图度量与凸焦门前项。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
