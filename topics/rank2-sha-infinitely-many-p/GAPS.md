@@ -11,11 +11,13 @@ $$
 
 R3740、3744、3748、3752、3756–64 已将三条七幂塔的整个通常群在一个固定层以上的稳定性扩展到两型素数；例外至 $X$ 为 $O(\sqrt X)$。仍缺平凡角。R3768 在原双升层的反圆分深角得到单一可除线，不能由此排除原曲线的可除类。
 
+R3317、3321 对每个良素导子都取 $M_q$ 为 $q-1$ 去固定坏集，$J_q=M_q/\gcd(M_q,H_q)$。[惰性导子律](notes/2026-12-13-an-exact-law-for-the-untrimmed-tame-symbol-at-inert-conductors-and-an-identity-between-its-densities-and-those-at-fully-split-conductors.md) $\Pr(p^k\mid J_q)=(1+p^{-2})(1-p^{-5})^{-1}p^{-t_p-k}$，$t_p$ 为整个通常长度。已知 $J_q/\mathrm{rad}(J_q)$ 极限分布的支撑由且仅由有限主部素数生成。须证明该支撑不能有限生成。R3776、3780 表明，拟统一 $c_p$ 的定标一动机须包含原有理点的两个方向；有限列 Steinberg 辅助商及环类域上的除点均不能代替。
+
 R3301、3305、3309、3313 的[固定半阿贝尔行列式](notes/2026-12-13-the-complete-prime-conductor-second-symbol-is-one-fixed-semiabelian-frobenius-determinant-times-the-same-local-scalar-without-any-reduction-group-exclusions.md)直接以原曲线计算：任意良素数 $q$，每个大素数幂 $p^a\mid q-1$，原二阶模符号整数 $H_q(g)=\sum_j\binom j2 F(g^j/q)$ 满足
-$
+$$
               H_q(g)=c_p\,\mathcal D_{q,p^a}(g)\bmod p^a,\qquad
               v_p(c_p)=\ell\Sha(E/\mathbf Q)[p^\infty].
-$
+$$
 用同一固定 1-动机 $[\mathbf Z^2\to G]$ 的 Frobenius 减一取四阶行列式；$c_p$ 对所有 $q$ 及所有深度相同。须证 $c_p$ 在无穷多个 $p$ 上非零，或给出非零有理数统一这些局部标量。全分裂时行列式为两点 Weil 对数平方。R3305 只用约化第一不变因子和原整数的均值级数恰在成功素数平方有留数 $-1$ 的极点；须证明非有理性。R3310、3314、3318 的真实 CM 最小值判据检测更强的 $\Sha[p]=0$。
 
 R3293、3297 给[两行等差素数](notes/2026-12-13-two-parallel-progressions-of-split-primes-give-arbitrary-scalar-multiples-of-the-full-integral-idempotent-and-the-true-winding-ideal.md)。一次选任意有限多个分裂研究素数，在每行三百二十四项的等长区段内对 $\langle T_nW,Y^\circ\rangle$ 交错求和，再把两行相加。指定交错算子为原幂等元的任意倍数时，区段值逐个独立跑遍 $p^{\ell\Sha[p^{a_p}]}\mathbf Z/p^{2a_p}$。仍须无穷多处至少有两个值。
@@ -96,10 +98,10 @@ R1566 已付原两截面共同 fiber 的全地方 projective height，参考分�
 ### 原整数表增加的全层约束
 
 R1568 对每个惯性 $p>5$ 给真偶球整数矩
-$
+$$
  a_{p,m}=(-1)^{m-1}p^{1-m}\sum_{k>0}k^2h_{p,m}(k)
        \equiv [S]\Theta_p\pmod{p^m}.
-$
+$$
 原 usual 无限等价每层原和被 $p^{2m-1}$ 整除。完整首球已证明 $17,29,41$ 的 usual 主部有限；这三项有限检验不代替无穷命题。另 mixed $C,B$ 行给单个原 $F'_p(0)$ 的全精度首矩，所有层来自同一旧整有限表示；其精确图标量为 $(-1)^h\rho((Q/p^h)^{-1}\bmod180)$。
 
 $|h_{p,m}|\le(p+1)/3<p/2$ 使 $\Theta_p\bmod p$ 经平衡提升唯一确定整串。下一位是实际首尾 wild digit 的相关加前层 carry；一般 CRT 模型不自动满足此限制。真 norm 纤维上的非恒定性还排除了任何固定平移的渐近周期，故模 $p$ 整串在任意生成元下非有理。这些约束仍允许增广处 $S^2$ 因子。现在缺的是在无穷多个 $p$ 上至少一个真实层的增强整除失败，须使用原 $E_{225}$ 的具体旧向量。
@@ -109,10 +111,10 @@ $|h_{p,m}|\le(p+1)/3<p/2$ 使 $\Theta_p\bmod p$ 经平衡提升唯一确定整�
 R1570 的完整 principal 家族和有向 split-shell 变换把原所有旧坐标置于固定 CM 整格。真实参考 $R_0$ 的绝对 old 角色经完整 $7/13/19$ 核迹校准，唯一载体是 $E_9$；每个 finite row 和完整 signed family 都保同一个受限 $f_9$ Fourier 形状。唯一未证标量仍是原 $F'_p(0)$。三次域的 degree-$27$ isogeny 保 entire usual Sha，且非平 $S_3$ 投影严格杀掉 $E_9(\mathbf Q)$ 的点；原两点的三嵌入线性 logarithm 矩阵秩不超过一。不能把固定载体的已知秩一结论转成原秩二上界。R1568 的完整谱已回写保留真实参考与单位 frame 的 $UU^\iota$ 因子；一导不变。
 
 R1571 将命题 I 精确变为固定范数一乘积 $u_{n,c}\in K^\times$ 的条件：坏 $p$ 当且仅当全部
-$
+$$
  I_{p,c}(q)-p^{-2}I_{p,c/p}(q^{p^2})\in\mathcal O_{K,p}[[q]],\quad
  I_{p,c}=\sum_n\log_p(u_{n,c})q^n/n .
-$
+$$
 原全部 Eichler primitive 的统一有界性已是等价，非零时实际 $q^{p^{2h}}$ 队列给 sharp 无界分母。固定 $K(E_1[180])$ 的全 places 正常基使 Frobenius 编码也固定，给真 Dwork 指数整性。实际 split-prime valuations 又证明前 $X$ 原系数群秩 $\gg X/\log X$、并在各原 $p^k$ 进度给饱和 Kummer 块。坏素数时这些真块在 $p$ 全裂，全局独立未给局部矛盾。
 
 **具体剩余。** 须在原乘积/原 Hecke 分量上证明无穷多个 $p$ 的整性失败，或构造与原标量同一的派生互反及上界。固定数域、CM 空间和正常基均已付，$\log_p$ 实现仍随 $p$；尚没有可直接使用固定代数连接定理的同一代数形式芽。
@@ -147,9 +149,9 @@ norm-$13,19$ 的完整紧平均与真实球伸缩已付，结果只为同一两�
 ### 原普通留数与同一 Frobenius 的两条输入
 
 R1567 的原两个正权给整有限域读数
-$
+$$
  y_p=[t^{2k}]CV_0-d_k[t^k]C\log V_0,\qquad p=6k+1,
-$
+$$
 其中 $C=P_{225}^{*}(t)L^{90}(1+t)^{-1/2}$、$V_0=V-d_kt^k/p$。原 usual 无限迫 $y_p=0$。第三个真实权在固定分裂射线上还给 $y_p=d_k(C_k/p-[t^k]C\log V_0)$，消去了此前两个可能斜率；未把首精度为零改写成 usual 无限。
 
 固定坐标曲线 $E_1$ 的同一 CM Frobenius 的完整分母给 $Q_p$，monic 分子给 $N_\pi=(1-x^{-p}A_\pi)/(2p)$。所需全部 sigma jet 与缺位常数均已付，后者由原三挠点精确为 $d_kq_p(2)/3$。保原 $225$ 多项式后构成两固定极点的 $\Psi_p$，对 $p>110$ 完整 $\mathcal C_p^2\Psi_p=y_p\,dt/t$。仍缺无穷 $p$ 的该原留数非零或原一导的高精度非零；随 $p$ 的完整 Cartier 像零尚不能调用固定连接的 $p$-curvature 定理。
