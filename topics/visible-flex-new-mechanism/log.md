@@ -365,3 +365,5 @@
 - 2026-12-14 06:51:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 固定第9参考与完整g，以其精确轴对称形算子作背景，将角表示扩到36频，直接针对上轮平均项与30/32频残差；幅度窗口仍固定为[.015,.05]，恢复原生.696374ppm状态并独立重建闭面。宏幅与连续族尚未完成。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 06:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 B。[整张面积形式、两曲率荷及真内距](results/R940-a-large-thick-moving-sphere-keeps-its-complete-area-form-both-gaussian-masses-and-one-global-distance.md)同一宏厚闭球全时等面积12.157、等标距2.228、总负部20；初D<2.002、管>.201、同末材>.63782且像>.004。单余盘现缺面积保持下的两向剪切。 初抛物帽49227986832、斜极口49228704634、原闭面积49229735386八整段。已逐项交叉核查核心凸支持、偏层和端法量词。
+
+- 2026-12-14 06:54:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。真点值 49230220764 入笔记；在 .github/workflows/angular-projection-at-seventeen-spheres.yml 作71姿与真实等变中姿联合投影，分法向与切向位移代价。
