@@ -148,3 +148,20 @@ The [other four changes](https://github.com/Rogerhu12/math-research-public/blob/
 [Source](https://github.com/Rogerhu12/math-research-public/blob/b8bb47e1b0655b6438ff0dc7dccbe5c477c4bbce/topics/visible-flex-new-mechanism/scripts/r940_ten_angular_jet_fields_at_every_true_interior_vertex_for_the_leading_meridian_contact.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/b8bb47e1b0655b6438ff0dc7dccbe5c477c4bbce/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49284582377](https://github.com/Rogerhu12/math-research-public/actions/runs/49284582377). Archive 16750472186 SHA-256 9926ca509542dd9fce20da8f11100444d29da9d4d8c37a61feb1ae2196235948, chosen.json SHA-256 ea063750bfe367ad2d14644a496fb6da8972f6807ea9cfb4075a16a65cecede6, support.json SHA-256 73bc58b8f64b9658cd73230653a914a9d6e8252b3552e3be9c175644f3793ad2.
 
 At center 111 retain the broad two bases and give each of the four integer centers 109 to 112 its own two fields, $P(v)B(x-i)$ and $Q(v)B(x-i)/150$. All 140 interior knot-side controls are eligible. The new search samples 16 subdivisions per link and uses the matching-direction update. It again keeps only three nonzero knot-side records. On the 72 changed pairs this independent trial accepts 68 below 76 ppm, one further pair below 76.25, $(110,76)$ and $(112,76)$ at 76.75 and $(111,76)$ at 77. It passes all curvature and movement tests. Its last large sampled estimate is only about 75.9164 ppm. The more expensive certified thresholds leave open both sampling and enclosure issues. This variant does not improve the uniform bound.
+
+## Repeated deeper steps on the unconstrained 285-row field
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/093c5cc166c2c89527efdd9a714297bc156d06b4/topics/visible-flex-new-mechanism/scripts/r940_continue_the_full_285_position_motion_by_repeated_angular_and_time_pressure_updates.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/093c5cc166c2c89527efdd9a714297bc156d06b4/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49283240037](https://github.com/Rogerhu12/math-research-public/actions/runs/49283240037), job 151631181858. Archive 16752668008 SHA-256 fa67ff71eda05f58a47bf932ae211bfac5145f0554a4898934ace6b2b07be4fe. The next-quartic.npz SHA-256 is e6f76756b1354cc2c9315abd418928a9b720676a9b029c36f9ffc72679706f51, binary64 control table SHA-256 c9dcbea1deb8ecc88b133cf3c76ab8791b4a7af9dc63145639de2885fc18fc87.
+
+Start from the first 285-row table above. Keep the accumulated separating directions and aim for 73.45 ppm with regularization .077 and 115 projection iterations. The first step uses .53 times the correction, later steps .61 times the proposal plus .39 times the last accepted increment. Within each radial strip select the largest sampled peaks first.
+
+| Angular, radial and time subdivisions | Sampled envelope in ppm | Sampled focus ratio on the guard grid | Cumulative constraints |
+|---|---:|---:|---:|
+| 400, 4, 7 | 76.26594 | .997930 | 13008 |
+| 480, 4, 9 | 78.49357 | .997908 | 27001 |
+| 560, 5, 10 | 80.72633 | .998135 | 41392 |
+| 660, 5, 12 | 77.65029 | .997962 | 56438 |
+| 720, 5, 7 | 76.97331 | .997906 | 72074 |
+| 800, 6, 14 | 77.69850 | .997919 | 86872 |
+
+The saved table is the 720-grid iterate. At 960 by 9 by 16 the independent sampled peak is 79.624418 ppm, near $(v,\phi)=(.26914444444444446,.6201372998492352)$, with focus ratio 1.00007941, spatial displacement estimate .000131506, initial radius 1.49321590 and axial gap .89648624. The evaluation digest is e618ddde4628aa7b30efc7cae5a9bd313939e326c84376b1ac28f51360a14133. The focus estimate exceeds the test limit. This iteration is discarded. The first 285-row field and the separate [76.5 ppm family](../results/R940-seven-simultaneous-changes-of-real-position-on-the-thick-142-link-motion.md#three-meridian-powers-in-the-seventh-region) are unchanged.
