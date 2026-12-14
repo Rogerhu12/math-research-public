@@ -1,0 +1,35 @@
+# Seven simultaneous changes of real position on the thick 142-link motion
+
+**Proved by interval arithmetic.** One continuous family of $C^2$ embeddings of the sphere admits a single smooth comparison metric with relative spectral error **strictly below 76.75 ppm** at every material point, time and direction. The initial diameter is below $2.98646$ and the reach throughout is at least $.298749$. At the same time $\delta_{\rm mat}>.30018D_0$ and $\delta_{\rm E}>0$. At the threshold 76.5 ppm a single paired cell remains unresolved. These are intermediate bounds, without a one ppm guarantee or a fixed-input refinement to an exact solution.
+
+## Exact family
+
+Use the [three-patch formulas and original 79 ppm physical input](./R940-three-disjoint-physical-patches-lower-the-uniform-price-of-the-entire-142-link-motion.md). Retain the two changes centered at $c=55,97$. Omit the change at $c=110$. Include the four additional fields at $c=36,65,73,60$ from the [seven-patch tests](../notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md#seven-simultaneous-changes-and-two-remaining-pairs-at-765). The integer-vector files for those four fields are chosen-36.json, chosen-65.json, chosen-73.json and chosen-60.json from [run 49283724096](https://github.com/Rogerhu12/math-research-public/actions/runs/49283724096), job 151632844612. The six fields and their certificates are used without changes.
+
+For the seventh field use the parameters $(c,w,l,a,b,r,v_*)=(111,4,73,76,77,79,.27443)$ and the **new** chosen.json specified here. This replaces the earlier choice at 111. As in the preceding proofs, each pair of spatial vectors is interpreted by multiplying the integers by $10^{-10}$ before the common spatial scale. The additional field is affine on each time link, implemented in the positions at affine vertices and the four controls of each incident cubic link. The two sides are evaluated in reversed angular coordinates in the physical first half. The second-half exchange and reversal are unchanged.
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/cb36ac756573a9f9b5d662d51f3c7538d6f6c76b/topics/visible-flex-new-mechanism/scripts/r940_dense_local_sampling_and_interval_step_control_at_the_last_high_time_contact.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/cb36ac756573a9f9b5d662d51f3c7538d6f6c76b/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49285549312](https://github.com/Rogerhu12/math-research-public/actions/runs/49285549312), job 151639137923. Archive 16749799250 SHA-256 7ecfd66ce142bf7f9059fa11fff4c90449c45a818011fba22e6b1f6297db2bc1. The chosen.json SHA-256 is 2aadbb3074fceec848bd310e6d85a4ef4439e6c6d32ae21df84bf89296eacf97. The support.json SHA-256 is 4b40cd426b387f0bb90c2c052a533ff14a8ca1d76763c7b23935d9841d913280.
+
+The search increases angular and radial density around radial cell 76 and uses 28 subintervals per link in the two- or four-direction fit. It allows the two independent vector fields at all 140 interior knot-side choices. Among nine scale trials no scale certified all four selected central pairs below 76.5 ppm. The subsequent full check uses the specified fallback of 110 percent followed by rounding, leaving three nonzero records. The archived integers already include the scaling. No property of the sampled optimizer is needed for the interval claim.
+
+## Coverage of every point and time
+
+For each $c$ use its entire closed support, with upper index limits in the table exclusive. Boundary positions and jets through order two agree with the underlying motion. The rectangles have disjoint interiors in the common label coordinates, including both members $j$ and $239-j$ of each comparison pair. Thus an individual test of a whole region is still a test of the combined physical object.
+
+| $c$ | $j$ | $k$ | Pairs | Strict threshold in ppm |
+|---:|---|---|---:|---:|
+| 36 | $[32,40)$ | $[53,58)$ | 40 | 75.75 |
+| 55 | $[49,61)$ | $[73,79)$ | 72 | 76.5 |
+| 60 | $[56,64)$ | $[40,46)$ | 48 | 75.75 |
+| 65 | $[61,69)$ | $[56,61)$ | 40 | 75.75 |
+| 73 | $[69,77)$ | $[64,69)$ | 40 | 75.75 |
+| 97 | $[92,102)$ | $[74,80)$ | 60 | 76.5 |
+| 111 | $[105,117)$ | $[73,79)$ | 72 | 76.75 |
+
+In the original [sublevel scan](https://github.com/Rogerhu12/math-research-public/actions/runs/49279578613), all pairs not certified at 76.5 ppm have $j=52,53,54,55,56$ and $k=76$, or $j=64,65$ and $k=58$, or $j=95,96,97$ and $k=76$, or $j=109,110,111,112$ and $k=76$. These all lie inside the table. The remaining $12240-372=11868$ exterior pairs therefore have the 76.5 ppm comparisons. The jobs, archive digests and controls of the exterior test and the six retained regions are given in the two linked records above.
+
+For the new $c=111$ rectangle, the direct all-time checks of both signs of the common-tensor inequality pass with 143 angular boxes and 2625 radial tests. The maximum time subdivision depth is nine. The first passing levels are 75.95 ppm on 63 pairs, 76.15 on one, 76.35 on one, 76.5 on six, and 76.75 on $(111,76)$. Both curvature signs and movement tests pass on all 72 pairs with 10339 geometric leaves. The old tests and the new one enclose the actual position derivatives before forming the time-dependent Gram tensors. Their common trial at each spatial coefficient is checked by outward arithmetic on every time piece, with the same convex Bernstein reconstruction as in the three-patch proof.
+
+These pointwise strict comparisons extend to neighborhoods by compactness in time. Positive convex interpolation by a smooth partition of unity gives a single metric globally. The closed union of pairs other than $(111,76)$ can retain the stronger strict threshold 76.5 ppm. Cover this compact union first by comparison neighborhoods at the stronger threshold and allow sets at the weaker threshold only in its complement. There is no lower bound claim for the last pair.
+
+The unchanged exterior and every affected region have both curvature bounds for radius $.298749$ and the full movement bound $.00014$ from the same base. As in the three-patch proof, the [one-sided position criterion](./R940-an-anisotropic-linear-flow-gives-a-larger-position-and-normal-window-on-all-142-links.md) yields embedding and reach. The changes are interior to the angular quadrant and away from the waist and pole. They do not alter the initial and terminal surfaces, the three mirrors or their axial intercepts. The same initial diameter and simultaneous displacement argument therefore applies.
