@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：bf17e086508d8b396fe1d8add1942a54ae8cc578
+最近读过的提交：925f3052f9ccaf02c18420ee804ce8f3a3b29aa1
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -43,10 +43,6 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 
 ## 新增数学结论
 
-### R3336：The exact mass of every linear division sheet and the Frobenius obstruction to a nonlinear test for the original logarithms
-
-逐个有限处精确计算线性除法各层的总权重，并给出非线性除子保留二阶提升的 Frobenius 障碍。[完整证明](results/R3336-the-exact-mass-of-every-linear-division-sheet-and-the-frobenius-obstruction-to-a-nonlinear-test-for-the-original-logarithms.md)。
-
 ### R3438 — Two rank-zero CM functions project exactly to the original rank-two source with a nonzero Jacobi factor and a quadratic-height trace determinant
 
 两个固定秩零 CM 函数的真实乘积以非零 Jacobi 因子投影为原秩二源，非实 CM 幂迹给高度 O(m²) 的非零固定行列式。[完整证明](results/R3438-two-rank-zero-cm-functions-project-exactly-to-the-original-rank-two-source-with-a-nonzero-jacobi-factor-and-a-quadratic-height-trace-determinant.md)。
@@ -54,3 +50,7 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 ### R3450 — A moving addition formula for the two rank-zero CM sources and the complete differential product module of the original rank-two function
 
 两个秩零源在两组移动旧极上的真实投影精确等于固定秩零加法核乘原秩二源，全阶微分乘积有明确的非零权系数。[完整证明](results/R3450-a-moving-addition-formula-for-the-two-rank-zero-cm-sources-and-the-complete-differential-product-module-of-the-original-rank-two-function.md)。
+
+### R3454 — The old additive components of the actual moving CM product cancel every pairwise pole in a full determinant quotient
+
+真实秩零加法核的本原旧加性角色逐一降到 Kronecker 截面，其满阶行列式商准确消去成对极，混合 Fay 矩阵也有精确公式。[完整证明](results/R3454-the-old-additive-components-of-the-actual-moving-cm-product-cancel-every-pairwise-pole-in-a-full-determinant-quotient.md)。

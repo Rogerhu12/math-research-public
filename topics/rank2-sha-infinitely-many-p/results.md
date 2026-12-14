@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3454（The old additive components of the actual moving CM product cancel every pairwise pole in a full determinant quotient）**。真实秩零加法核的本原旧加性角色逐一降到 Kronecker 截面，其满阶行列式商准确消去成对极，混合 Fay 矩阵也有精确公式。[完整证明](results/R3454-the-old-additive-components-of-the-actual-moving-cm-product-cancel-every-pairwise-pole-in-a-full-determinant-quotient.md)。
+
 - **R3450（A moving addition formula for the two rank-zero CM sources and the complete differential product module of the original rank-two function）**。两个秩零源在两组移动旧极上的真实投影精确等于固定秩零加法核乘原秩二源，全阶微分乘积有明确的非零权系数。[完整证明](results/R3450-a-moving-addition-formula-for-the-two-rank-zero-cm-sources-and-the-complete-differential-product-module-of-the-original-rank-two-function.md)。
 
 - **R3438（Two rank-zero CM functions project exactly to the original rank-two source with a nonzero Jacobi factor and a quadratic-height trace determinant）**。两个固定秩零 CM 函数的真实乘积以非零 Jacobi 因子投影为原秩二源，非实 CM 幂迹给高度 O(m²) 的非零固定行列式。[完整证明](results/R3438-two-rank-zero-cm-functions-project-exactly-to-the-original-rank-two-source-with-a-nonzero-jacobi-factor-and-a-quadratic-height-trace-determinant.md)。
