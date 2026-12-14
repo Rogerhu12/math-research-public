@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 1a2b1f14169822b3e66b16ad276c4abb5b2a7610
+Latest README comparison: d1b0ed832a5e615f44a89044928a0fa66e70965a
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -10,7 +10,7 @@ Latest README comparison: 1a2b1f14169822b3e66b16ad276c4abb5b2a7610
 - 同 B 的 R3442 另列三降，峰在 20 或 36。R3462 只改末段，20 的真 Jacobian 试算 49185619470 未达到 .01。R3578 在 B 到 R3526 的初面连接固定任一点有五降和十一降两列。
 - R3526 初面 R3574 十一降后 .44534<M<.492511。R3590 全列十一准确正姿，自有理层十三姿。R3602 最后三级十四姿，R3594 过 [.622,5/8]，弧上半距降 >.00201961，十一全程下降保留。首短弧的全 112 角频检验 49189915607、49189915626，29/48 全域核验 49193568098、49193568811 已过。四末姿联合调初面 49183306598 未达标，放松初面 49188548104 继续。
 - R2698 初面 W13 经 R3309 全程 <1.491353、13 外 <1.456，保 27 姿。R3313 证明全程真峰下降 >.06135733 ppb，归一化每一正步均严格下降。R3297 右准确弧延至 [.6597413646832804,约 .79988889]，半距降 >.09172，继续下一八次段。R3301 左准确弧至 [.622,.6296171888430071]，半距降 >.00512569，右连接经 R3309 <1.434。
-- R2151 原球 393 钟 R3456 全程 1.0140584<M<1.022117901，任意正步 s 真降 >.0000811s。31 附近继续联动两个物理剖面。
+- R2151 原球 393 钟 R3504 全程 <1.01745 ppb，承接 R3456 又有任意正步 s 真降 >.00122s。31 附近继续联动两个物理剖面。
 - R3586 平坦且支点高度为零的闭接触集无需大小或方向覆盖条件，仍给有条件一致下降。精确存在、数值改正的紧性保持及下降起始阈值尚未证。
 
 [上版、其他列与旧预算及交接链](https://github.com/Rogerhu12/math-research-public/blob/bc018434f5b9725ce13b19d74495372c620566fa/topics/visible-flex-larger-amplitude/HANDOFF.md) 全部保留。
@@ -28,3 +28,5 @@ Latest README comparison: 1a2b1f14169822b3e66b16ad276c4abb5b2a7610
 [R3313](results/R3313-strict-full-time-drop-after-radial-pairing.md) R2698 初面全程真峰下降 >.06135733 ppb，c 从 5.25 至 4.749 的每一步均有定量真降，保全部几何与两准确弧。
 
 [R3851](results/R3851-pointwise-support-of-the-characteristic-energies.md) 双曲标号处两特征波与单波的允许能量闭凸包为显式三角形，应力最优逐点响应只取一支，供带曲率预算的全程改正使用。
+
+[R3504](results/R3504-a-variable-physical-splice-at-knot-32.md) R2151 固定初面 393 钟全程 <1.01745 ppb，由 R3456 的真实运动作每一正步 s 的严格下降 >.00122s，保全部几何与端点见证。

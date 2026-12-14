@@ -107,3 +107,5 @@
 - [R3313](results/R3313-strict-full-time-drop-after-radial-pairing.md) R2698 初面全程真峰下降 >.06135733 ppb，c 从 5.25 至 4.749 的每一步均有定量真降，保全部几何与两准确弧。
 
 - [R3851](results/R3851-pointwise-support-of-the-characteristic-energies.md) 双曲标号处两特征波与单波的允许能量闭凸包为显式三角形，应力最优逐点响应只取一支，供带曲率预算的全程改正使用。
+
+- [R3504](results/R3504-a-variable-physical-splice-at-knot-32.md) R2151 固定初面 393 钟全程 <1.01745 ppb，由 R3456 的真实运动作每一正步 s 的严格下降 >.00122s，保全部几何与端点见证。
