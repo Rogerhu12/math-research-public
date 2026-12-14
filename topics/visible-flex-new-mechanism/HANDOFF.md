@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：e02bc4f9c6eef9c93bc76a6db21bc75e2e9dde65。
+最近已读公开根与本题 README 的提交：3c78c5fe1ddb216b3bb4b72fe89df965d13cf8eb。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -12,7 +12,7 @@
 
 [纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：C3完整两度量平均经M40→52、294→322结点精确延拓，真弦.072已.495165 ppm、焦.930006，过原.9 ppm续进门；下一目标.074因焦1.024回退到实际.073，20步后仍1.57435 ppm，须续修并改变曲率走向。宏幅、固定g及C3真换像转移三门仍缺。
 
-[宏幅首姿新圆族](notes/R940-a-macro-initial-sphere-and-its-actual-orbits-for-a-rotational-metric.md)：旧40-span真首姿腰弦差.89648476；原v纬圈的法向经速极差价两网.85994/.86005，真角弧长均值靶约.9525，只排保纬重标。继续从整腰正交测地寻找新纬圈，保普通赤道镜；不把旧小弦交换腰条件移入。
+[宏幅首姿新圆族](notes/R940-a-macro-initial-sphere-and-its-actual-orbits-for-a-rotational-metric.md)：旧40-span腰弦差.89648476；原v纬圈法向经速价约.86。真腰Fermi叶子两网到s=.1/.5的角价约.00632/.11274，首焦s≈1.590、原v≈.63–.66，仍须实际修形；这是含插值误差的数值诊断，非全类障碍。
 
 [三GC缺陷到实际度量与曲率](results/R940-three-gauss-codazzi-defects-control-the-actual-polar-metric-and-curvature.md)：正则极点带权双积分无指数损失，含全部Codazzi、Gauss及实际腰修正；须包全域残差和角一导，尚无候选严界。
 

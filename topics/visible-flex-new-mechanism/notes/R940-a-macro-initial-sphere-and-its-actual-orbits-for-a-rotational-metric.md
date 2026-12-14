@@ -65,3 +65,56 @@ The inequalities follow by monotonicity of the Schur complement under the two po
 This excludes treating the original latitude leaves as approximately rotational by angular relabeling alone. It does **not** exclude changing the physical position, changing the latitude leaves, or using a different intrinsic circle action. In particular the next input test uses orthogonal surface geodesics starting at the whole waist with its true arclength label. Until that computation is made, the above large number is not a general obstruction for this physical sphere.
 
 Run [49358286749](https://github.com/Rogerhu12/math-research-public/actions/runs/49358286749); archive 16793401663 SHA-256 ea6a93c79fc6c8ed4976fbafbf2a855fad1311437a874106a7099e441fd50337. The raw evaluated six-jet array digests on the two grids are respectively `dce670ed4c99a69c934cfb0ff78684652d744c28dca9fe638c6860b462e98d37` and `3a3e8b4fa3d04b09a8b0b099244d07632eb4e001b6d6e48583e5510922bebe4a`. The temporary artifact holds the numerical report and the evaluated positions for the next diagnostic; no regenerable position array is committed.
+
+## 2026-12-14: waist-normal geodesics give a different, still nonrotational foliation
+
+**Numerical evidence.** The [new program](../scripts/r940_follow_true_waist_normal_geodesics_before_choosing_rotational_material_orbits.py), source `935581eba46ac90ea866d5d34524500084c93880`, uses both actual initial-position evaluations from the preceding section. It changes the latitude leaves. Starting with true arclength $u$ on the waist, follow the surface geodesic with unit initial tangent perpendicular to that waist. The ordinary equatorial mirror makes the waist geodesic, so the transverse Jacobi coefficient has data
+$$
+       a(0,u)=1,\qquad a_s(0,u)=0,\qquad a_{ss}+K(s,u)a=0 .
+$$
+Before focal points these are Fermi coordinates with metric $ds^2+a(s,u)^2du^2$. A diagonal rotational target on a fixed $s$ leaf has the finite-sample necessary error
+$$
+       e(s)\ge\frac{\max_u a(s,u)^2-\min_u a(s,u)^2}
+                         {\max_u a(s,u)^2+\min_u a(s,u)^2}.
+$$
+The same expression is the optimum on those samples with free angular coefficient and radial coefficient one.
+
+### Physical evaluator and its numerical limitation
+
+A quintic radial Hermite interpolant uses the saved actual $X,X_v,X_{vv}$ at every radial grid point. Its six radial Bernstein coefficients are interpolated by angular cubic splines, with the appropriate even/odd mirror conditions. All Christoffel symbols and $K$ then come from the first and second derivatives of **this same position interpolant**. Thus the geodesic and Jacobi calculations are geometrically consistent with each other; they are not a fit to an independent metric tensor.
+
+The interpolant is not asserted to equal the original position between nodes. Against separately evaluated actual source jets at sampled grid nodes, the maximum discrepancies, in derivative order $(0,v,\theta,vv,v\theta,\theta\theta)$, are
+$$
+\begin{split}
+240:&\quad (1.12\!\times\!10^{-16},\ 2.59\!\times\!10^{-12},
+ 2.265\!\times\!10^{-6},\ 5.20\!\times\!10^{-8},
+ 9.069\!\times\!10^{-5},\ .022526),\\
+384:&\quad (1.12\!\times\!10^{-16},\ 4.61\!\times\!10^{-12},
+ 2.381\!\times\!10^{-5},\ 1.532\!\times\!10^{-7},
+ .003146,\ .019359).
+\end{split}
+$$
+The angular first-derivative maximum is not monotone between these grids, so the following table is a numerical diagnostic, **not an interval lower bound for the exact source sphere**. No convergence-to-tolerance claim is inferred from it.
+
+### The new latitude test
+
+| Distance $s$ from the waist | 33 rays on the 240-angle interpolant | 65 rays on the 384-angle interpolant |
+|---:|---:|---:|
+| .002 | .0000161804323 | .0000161806097 |
+| .01 | .0001354484945 | .0001354546331 |
+| .04 | .0009955461490 | .0009957462207 |
+| .1 | .006318452497 | .006319882258 |
+| .2 | .02118809223 | .02161282047 |
+| .5 | .1113776448 | .1127378811 |
+| .9 | .3890732077 | .3962925235 |
+| 1.3 | .7974991761 | .7974916959 |
+
+The entries are relative errors, not ppm. The initial sampled Gaussian curvature ranges are approximately $[-1.89663,8.32918]$ and $[-1.89685,8.32903]$. The measured waist quarter-lengths are 1.534403576158051 and 1.5344035759049355.
+
+The stopping condition $\min_u a=10^{-4}$ is first met at $s=1.5898023200783358$ and $1.5900128377468234$, respectively. At the latter time the old material latitude ranges from .6283025594571047 to .6588045562142832, far from the pole; the alternative $v=.97$ stopping condition is not met. This is a transverse focusing event of the new geodesic coordinates, not loss of embedding of the original sphere.
+
+Maximum unit-speed defects are $1.076\times10^{-7}$ and $1.209\times10^{-7}$. A fourth-order difference between neighboring computed geodesics checks the Jacobi length to .05606 and .01383 over the entire traced strip. The improvement of this additional ray-spacing check supports the qualitative diagnostic but does not remove the position interpolation errors above.
+
+The original-latitude test and this distinct Fermi test therefore both require substantial new physical shaping before they could provide a rotational-metric static input. Other orbit choices and actual changes of position remain available; these computations do not exclude either. The next physical-position search must retain the ordinary equatorial mirror and the two large axial material marks, rather than reuse the alternating small-waist boundary condition.
+
+Run [49362027721](https://github.com/Rogerhu12/math-research-public/actions/runs/49362027721); archive 16795299025 SHA-256 b1b9be4751387012225e18142bb3989141528c0fc1668ffc57d6c4b8bef03e30. Report SHA-256 `946ded355f61206e9da6bb51b4170a3de0680105a38598522b0efcadb9e0bd81`. The two geodesic calculations took 18.37 and 24.82 seconds and recorded peak memory at most 559.5 MiB. Their ray files are temporary computation artifacts.

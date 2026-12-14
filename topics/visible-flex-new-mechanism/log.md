@@ -200,3 +200,5 @@
 - 2026-12-14 18:36:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 固定真弦.107及实际R重塑已恢复焦量.900005而误.464056 ppm；从该不同位置输入开始新续进历史，极喷10→14精确零填，R=1.1612166335568723与.75 ppm续进门不变，使用已恢复几何余量升真弦。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 18:36:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。启动原106基准全时法向锥扩展。轴向分段单调，兼计单位法向的切向变化和二次余。更改本题工作流。
+
+- 2026-12-14 18:47:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 [宏幅首姿新圆族](notes/R940-a-macro-initial-sphere-and-its-actual-orbits-for-a-rotational-metric.md)：旧40-span腰弦差.89648476；原v纬圈法向经速价约.86。真腰Fermi叶子两网到s=.1/.5的角价约.00632/.11274，首焦s≈1.590、原v≈.63–.66，仍须实际修形；这是含插值误差的数值诊断，非全类障碍。
