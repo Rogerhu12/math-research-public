@@ -27,7 +27,7 @@
 
 ## C exact jet extension
 
-[第七真管窗精确共振](results/R940-an-exact-alternating-resonance-in-the-seventh-rolling-window-with-polar-gain-above-12647.md)。D≤2.076、管≥.272，双镜一阶增益>2.5294、极价2。[整球物形](notes/R940-recovering-the-entire-material-clock-from-physical-parallels.md)平腰及交替高整球试算未达，全纬筛过的平腰解材.301但超焦。[有号帧全时共靶管检验](results/R940-one-common-time-moment-and-node-tests-for-the-full-tube-of-a-signed-mirror-polynomial.md)，联解激活。
+[第七真管窗精确共振](results/R940-an-exact-alternating-resonance-in-the-seventh-rolling-window-with-polar-gain-above-12647.md)。D≤2.076、管≥.272，双镜一阶增益>2.5294、极价2。[整球物形](notes/R940-recovering-the-entire-material-clock-from-physical-parallels.md)平腰及交替高整球试算未达，全纬筛过的平腰解材.301但超焦。[有号帧全时共靶管检验](results/R940-one-common-time-moment-and-node-tests-for-the-full-tube-of-a-signed-mirror-polynomial.md)。[指定腰、双极整球稠密](results/R940-complete-position-density-through-both-poles-at-a-prescribed-moving-waist-with-607-separation.md)，端腰差>.607，续共靶。
 
 [真双反弯桥全时厚闭球](results/R940-an-inverse-geodesic-gives-two-moving-metric-bridges-on-the-complete-thick-two-turn-sphere.md)。反设横测地角和弯率，过两段各.646弧度的真桥、镜桥与整腰共g，D初<9.562、整时管>.99、材>3.156，旧交口所有初路>7.4，§6 壁至桥初路<1.254末弦>1.330，余四盘必须改初物。
 
