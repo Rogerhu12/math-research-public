@@ -156,8 +156,8 @@ def visit(inputs,n,az,steps,fields,lo=0.,hi=71.,added=0):
   from scipy.optimize import brentq
   knot=np.asarray([brentq(lambda r:geodesic(r)[0]-k/(40*added),0.,limit,
                       xtol=1.e-16) for k in range(1,40*added)])
-  old=(sites[:-1,None]+np.outer(np.diff(sites),np.arange(n)/n)).ravel()
-  sites=np.unique(np.r_[0.,old[old<limit],knot,limit])
+  previous=(sites[:-1,None]+np.outer(np.diff(sites),np.arange(n)/n)).ravel()
+  sites=np.unique(np.r_[0.,previous[previous<limit],knot,limit])
   n=1
  for first in range(0,len(sites)-1,width):
   if sites[first]>limit:break
