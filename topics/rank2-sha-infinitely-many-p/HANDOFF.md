@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：7c6adf5498f463b66eacc5b789e55d43bcf3a314
+最近读过的提交：3610f555c5902237a5d86ba1c208bcc0e8390368
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -54,10 +54,6 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 
 ## 新增数学结论
 
-### R4152：A three-term Cayley equation on the actual quaternionic edge measures and its nonhorizontal Cartan average
-
-真正四元边测度满足含原项的三项 Cayley 方程；全部非水平极盘与删盘保留，旋转旧投影不等于原野一导。[完整证明](results/R4152-a-three-term-cayley-equation-on-the-actual-quaternionic-edge-measures-and-the-complete-nonhorizontal-cartankernel.md)。
-
 ### R4156：A nonzero unit mass and its exact logarithm of three on the even Cayley projection of the Fermat nineteen source
 
 真实偶 Cayley 投影有非零有界单位质量及明确 log3 项；自对偶坐标会消掉该规范导数，原奇分量尚未非零。[完整证明](results/R4156-a-nonzero-unit-mass-and-its-exact-logarithm-of-three-on-the-even-cayley-projection-of-the-fermat-nineteen-source.md)。
@@ -81,3 +77,7 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 ### R3991：A Frobenius-normalized Coleman connection for the primitive division shells and exact unit deletion of the entire high-Frobenius remainder
 
 原除法壳有明确秩三 Coleman–Frobenius 实现；全开集原函数无一致收敛子列，真实旧平移及单位限制则完整恢复原测度，仍须原 Mellin 二阶。[完整证明](results/R3991-a-frobenius-normalized-coleman-connection-for-the-primitive-division-shells-and-exact-unit-deletion-of-the-entire-high-frobenius-remainder.md)。
+
+### R4164：Two primitive quartic central periods survive on the actual Fermat nineteen test at sixteen
+
+真实范数十六旧测试保留两本原四次角的独立非零中心；母式精确暴露重新合回原角时的抵消。[完整证明](results/R4164-two-primitive-quartic-central-periods-survive-on-the-actual-fermat-nineteen-test-at-sixteen.md)。
