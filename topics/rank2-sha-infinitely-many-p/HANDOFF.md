@@ -41,10 +41,6 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 
 ## 新增数学结论
 
-### R3325：Uniform isolation of the exact first invariant and every original point pattern with growing precision
-
-在 $b^2\log(2n)(\log\log X)^2\le\log X$、$\mathrm{rad}(n)$ 至多为固定对数幂时，对约化第一不变因子恰为 $n$ 的素数及任意不变除点图样给出任意对数节省的相对渐近。只要求 $b=\mathrm{rad}(n)$ 即可使原符号阶恰读指定截长且无杂因子。[完整证明](results/R3325-uniform-isolation-of-the-exact-first-invariant-and-every-original-point-pattern-with-growing-precision.md)。
-
 ### R3326：One adjacent pair transfers the original residual Tate–Shafarevich groups at unboundedly many distinct study primes in long prime arithmetic progressions
 
 长惰素等差数列中以趋一频率出现同一相邻对，把原残余群同时精确传到无界多个研究素数；空支撑概率趋零。[完整证明](results/R3326-one-adjacent-pair-transfers-the-original-residual-tate-shafarevich-groups-at-unboundedly-many-distinct-study-primes-in-long-prime-arithmetic-progressions.md)。
@@ -52,3 +48,7 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 ### R3327：The exact intersection with every rational point division tower and two-sided height bounds for a single rational generator of the original field
 
 严格除点域与每座有理点除点塔的交由原投影对数给出，另有单个有理生成元的双边高度界。[完整证明](results/R3327-the-exact-intersection-with-every-rational-point-division-tower-and-two-sided-height-bounds-for-a-single-rational-generator-of-the-original-field.md)。
+
+### R3328：Each oriented primitive mark has trivial total Artin symbol and realizes the exact two-sided original division depth at individual primes
+
+每个定向扭点标记的约化总除子 Artin 符号均平凡，个别素数却能实现原双侧可除深度。[完整证明](results/R3328-each-oriented-primitive-mark-has-trivial-total-artin-symbol-and-realizes-the-exact-two-sided-original-division-depth-at-individual-primes.md)。
