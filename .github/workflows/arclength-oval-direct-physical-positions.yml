@@ -51,7 +51,22 @@ jobs:
           echo '955f0fec31fec0e247e28b00c44041117f31844abf962bfba702cb4bf5cc0f7f  previous.zip' | sha256sum -c -
           unzip -p previous.zip 'local-0.npz' > 'annulus/local-0.npz'
           printf '%s  %s\n' '9fd47f45db061929d188061ebfda8acbacdf3224beaa7ef336aa6151a64a5508' 'annulus/local-0.npz' | sha256sum -c -
-      - name: Project both Newton orders of all seventeen physical poses by a reduced symmetric system
+          for delay in 0 75 180 450 960 1800; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16602995023/zip" > five0.zip; then break; fi
+          done
+          echo '9c3c7c1691024be582eb9a39143ac84eeab883ac36e9ce1fde05c12c5165da55  five0.zip' | sha256sum -c -
+          unzip -p five0.zip 'pivot-1.npz' > 'five-parent.npz'
+          echo '5942790f92722618220befc2fcbd3d9fac09b523be2e8bd3d369476e1827768a  five-parent.npz' | sha256sum -c -
+          for delay in 0 75 180 450 960 1800; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16693264218/zip" > five1.zip; then break; fi
+          done
+          echo 'e78a14a5646914ec71dbfbfd685e11c8b918650ad3c71596169b5345ff00be19  five1.zip' | sha256sum -c -
+          unzip -p five1.zip 'local-0.npz' > 'five-body.npz'
+          echo 'cf80568159958aa2f18aeebb2bb4ac0f736d21a25fe82d5809617f6c932f3858  five-body.npz' | sha256sum -c -
+      - name: Compare the certified anchors and the remaining positions
+        # Project both Newton orders of all seventeen physical poses by a reduced symmetric system
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
