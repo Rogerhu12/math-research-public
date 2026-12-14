@@ -1,8 +1,8 @@
-name: Continue matched directions with true curvature and displacement rows
+name: Refine the last contact cell in the 1565 term physical correction
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_free_metric_projection_with_accumulated_curvature_and_position_inequalities.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_the_last_joint_strain_cell_and_initial_witness_in_the_1565_term_motion.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -10,11 +10,7 @@ permissions:
 jobs:
   rolling_disk:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
-    strategy:
-      fail-fast: false
-      matrix:
-        goal: [74, 79]
+    timeout-minutes: 30
     env:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -41,21 +37,17 @@ jobs:
           sparse-checkout: |
             /topics/visible-flex-new-mechanism/scripts/r940_common_angular_speed_on_the_hundred_and_forty_two_real_pieces.py
             /topics/visible-flex-new-mechanism/scripts/r940_exact_quadratic_updates_for_the_fixed_middle_of_the_actual_motion.py
-            /topics/visible-flex-new-mechanism/scripts/r940_compact_cartesian_pulses_over_the_active_material_cells_of_the_43_affine_links.py
-            /topics/visible-flex-new-mechanism/scripts/r940_adaptive_small_support_columns_at_the_actual_cartesian_gram_gradients.py
-            /topics/visible-flex-new-mechanism/scripts/r940_joint_low_mode_normal_and_tangential_positions_against_one_moving_physical_middle.py
-            /topics/visible-flex-new-mechanism/scripts/r940_fine_material_contact_rows_for_every_link_and_the_same_physical_middle.py
-            /topics/visible-flex-new-mechanism/scripts/r940_accumulate_relinearized_material_contacts_at_the_true_updated_middle.py
-            /topics/visible-flex-new-mechanism/scripts/r940_freeze_the_recovered_physical_middle_and_refine_all_71_displacements.py
-            /topics/visible-flex-new-mechanism/scripts/r940_free_common_metric_envelope_over_142_real_links_and_symmetric_mirrors.py
-            /topics/visible-flex-new-mechanism/scripts/r940_matching_chords_as_coupled_physical_displacement_rows_for_every_real_link.py
-            /topics/visible-flex-new-mechanism/scripts/r940_relinearized_focal_and_position_constraints_with_a_shared_true_middle_on_every_real_link.py
-            /topics/visible-flex-new-mechanism/scripts/r940_free_metric_projection_with_accumulated_curvature_and_position_inequalities.py
+            /topics/visible-flex-new-mechanism/scripts/r940_rotated_gradient_stresses_for_the_original_middle_and_independent_static_corrections.py
+            /topics/visible-flex-new-mechanism/scripts/r940_two_physical_times_with_independent_rotated_gradients_and_an_unknown_common_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_interval_enclosure_for_successive_compact_cartesian_controls_on_the_43_affine_links.py
+            /topics/visible-flex-new-mechanism/scripts/r940_verify_frozen_material_ceilings_after_each_accumulated_physical_update.py
+            /topics/visible-flex-new-mechanism/scripts/r940_refine_the_persistent_material_ceilings_including_endpoint_pulses.py
+            /topics/visible-flex-new-mechanism/scripts/r940_the_last_joint_strain_cell_and_initial_witness_in_the_1565_term_motion.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
       - run: |
-          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 cvxopt==1.3.2
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 cvxopt==1.3.2 python-flint==0.8.0
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           ref: '554be078d5bd86845aef8ab1a0ba1fc435b7fcb4'
@@ -76,6 +68,7 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
+            /topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py
       - name: Restore the actual physical control field
         env:
           GH_TOKEN: ${{ github.token }}
@@ -138,10 +131,45 @@ jobs:
           unzip moving.zip 'link-*.npz'
           for delay in 0 10 30 90; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16724441738/zip" > pulses.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16725585012/zip" > result.zip; then break; fi
           done
-          echo '0b47369f672856c382f375f9f74256c932ae8d0fae0702a3495f460d4d71a44e  pulses.zip' | sha256sum -c -
-          unzip pulses.zip 'compact-pulses.json'
+          echo '0d2196ff2b2804874a2739a899399e32e6cf5543103e582537f2bae14b73cdd3  result.zip' | sha256sum -c -
+          unzip result.zip 'bounds-0.json'
+          echo '8388ede425b8f915015ea6f093596fcc2581c156882bf7da961f4a5669ae376c  bounds-0.json' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16724583705/zip" > result.zip; then break; fi
+          done
+          echo 'a4db02b5e54b3a49f15400b286583501aaa0336b8953936f06373bd1c46c420f  result.zip' | sha256sum -c -
+          unzip result.zip 'bounds-1.json'
+          echo 'c030638fb1063531cc047f50d173d30bc4bb42fe07278c00b6f77c6c81d67175  bounds-1.json' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16724579484/zip" > result.zip; then break; fi
+          done
+          echo '7899f40dbb76e00eae0bfdbf6ac5ff39eb3a5d78272125484d0b0d852194bd57  result.zip' | sha256sum -c -
+          unzip result.zip 'bounds-2.json'
+          echo '998d960ccb60a6a6ae597fa1d44681a9084743feb8ca8c2b09696d904250953e  bounds-2.json' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16725196243/zip" > result.zip; then break; fi
+          done
+          echo '3944ce38b683543489dd69ff7aba9af66eb5b99bfc0c977da7cecdeca06f69e5  result.zip' | sha256sum -c -
+          unzip result.zip 'bounds-3.json'
+          echo 'a626519e5964185d576df054a98bf4acef9965d58bf7b3a5d67cbd791ac209c7  bounds-3.json' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16724991723/zip" > result.zip; then break; fi
+          done
+          echo '561dd712b0c99dca2addb9d8245187051cae296c0970e11a740f1ca2577a1afe  result.zip' | sha256sum -c -
+          unzip result.zip 'updated-cells.json'
+          echo '199362d84518c4947c782eea699fd0ec28780520f36e35f718a6e124a15bcad7  updated-cells.json' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16724441738/zip" > result.zip; then break; fi
+          done
+          echo '0b47369f672856c382f375f9f74256c932ae8d0fae0702a3495f460d4d71a44e  result.zip' | sha256sum -c -
+          unzip result.zip 'compact-pulses.json'
           echo '7343a10088f49df696a7457993d51c9b37bb906e92460626f14a84fcb0b137aa  compact-pulses.json' | sha256sum -c -
           for delay in 0 10 30 90; do
             sleep "$delay"
@@ -159,20 +187,21 @@ jobs:
           echo '39461b1a1feb203fda3435e7363509a93f15c9b5fed0116e8721b5184f1c5dff  successive-3.json' | sha256sum -c -
           for delay in 0 10 30 90; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16728855060/zip" > adaptive.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16727245714/zip" > adaptive.zip; then break; fi
           done
-          echo 'fd0270f778a904527098588b0ea71d66420500c68560fa6c2c092a1bec2cf128  adaptive.zip' | sha256sum -c -
-          unzip adaptive.zip 'pressure-position.npz'
-          echo '53865509d978460e1aa3157223578a5bf4e32c9ac74d54e4cf15fc600991e668  pressure-position.npz' | sha256sum -c -
-      - name: Compute the exact-tolerance center envelope and test its crossing directions
+          echo '9e0ade21f1350a5a21e688fb2710c4de56590a085d9e7d5c5c194b4073bba37d  adaptive.zip' | sha256sum -c -
+          unzip adaptive.zip 'curvature-5.json'
+          echo '21fee5bfc4bce94e7e909c903df7b29ea88258717da7b6d7881276414909772a  curvature-5.json' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16727122184/zip" > adaptive.zip; then break; fi
+          done
+          echo 'fa5b3ae117f1e64ff2faa35ad06ffc2b8573dd2d5a52ef10c169f80d9aacadef  adaptive.zip' | sha256sum -c -
+          unzip adaptive.zip 'unequal-7.json'
+          echo 'a5e5967132834a30ea54a2eb0bbc48effe2fc6f7e89caf1e99902d9981058e63  unequal-7.json' | sha256sum -c -
+      - name: Check all links at each changed cell and verify physical focal radius
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_free_metric_projection_with_accumulated_curvature_and_position_inequalities.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_the_last_joint_strain_cell_and_initial_witness_in_the_1565_term_motion.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 165 ${{ matrix.goal }} .14
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
-        with:
-          name: safeguarded-pressure-${{ matrix.goal }}
-          path: safeguarded-pressure.npz
-          retention-days: 14
-          if-no-files-found: error
+          python "$program" "cubic/$parameters" "affine/$parameters" "affine/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" compact-pulses.json successive-1.json successive-3.json curvature-5.json unequal-7.json

@@ -451,3 +451,5 @@
 
 - 2026-12-14 07:53:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。用 .github/workflows/angular-projection-at-seventeen-spheres.yml 从交弦实姿85.551起步，逐轮同加真实曲率及位移约束，核更低全时目标。
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_pressure_on_the_whole_quartic_curve_of_a_moving_elliptic_waist.py` 连时四次位置的三个插姿同时接收主率和全谱压力，复算时间控制。
+
+- 2026-12-14 07:58:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。49237169626全域焦与应变已过93，49238939465原热点已至92.05。用 .github/workflows/angular-projection-at-seventeen-spheres.yml 合并二区其余两格作同级核验。

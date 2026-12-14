@@ -41,11 +41,12 @@ def main():
  active=indices(plan)
  assert len(active)==3754 and sum(len(obj['terms']) for obj in plan)==1565
  point(active,111,74,0,-A(3)/5,A(4)/17,zero,'92.032','92.033')
- data,_=trajectory(panel(111),74,111,active.get((111,74),[]))
- c.cfg.update(depth_max=14,refine=11)
- c.bounds=[c.native_data([A(p)/1000000,zero]) for p in ['92.05','92.1','92.15','92.25','92.5','93']]
- bad=[];stats=Counter()
- passed,mode=c.check(data,74,111,stats,bad)
- report('LAST',passed=passed,mode=mode,stats=stats,bad=bad[:5])
- assert passed
+ for j,k in [(110,74),(110,76),(111,74)]:
+  data,_=trajectory(panel(j),k,j,active.get((j,k),[]))
+  c.cfg.update(depth_max=14,refine=11)
+  c.bounds=[c.native_data([A(p)/1000000,zero]) for p in ['92.05','92.1','92.15','92.25','92.5','93']]
+  bad=[];stats=Counter()
+  passed,mode=c.check(data,k,j,stats,bad)
+  report('LAST',j=j,k=k,passed=passed,mode=mode,stats=stats,bad=bad[:5])
+  assert passed
 if __name__=='__main__':main()
