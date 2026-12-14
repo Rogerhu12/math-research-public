@@ -65,6 +65,7 @@ def block(D,grid,base,plan,repairs):
     return A,D.N.v,D.N.phi
 
 def freeze_data(setup,grid,base,plan,repairs,az,n):
+    order=[1,0,2]
     pieces=[]
     for l in range(0,102,17):
         D=Domain(setup,setup.sites[l:l+18],az,n)
