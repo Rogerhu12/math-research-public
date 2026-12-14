@@ -3,9 +3,9 @@
  "tail_length": 0.45,
  "radial_intervals": 112,
  "pole_intervals": 41,
- "pole_terms": 12,
- "harmonics": 30,
- "angles": 81,
+ "pole_terms": 10,
+ "harmonics": 48,
+ "angles": 161,
  "offsets": [
   0,
   0.173,
@@ -20,27 +20,42 @@
   0.713,
   0.933
  ],
- "check_angles": 193,
- "check_pole": 129,
+ "check_angles": 225,
+ "check_pole": 101,
  "amplitudes": [
-  0.03
+  0.038,
+  0.039,
+  0.04,
+  0.041,
+  0.042,
+  0.043,
+  0.045,
+  0.048,
+  0.052,
+  0.06,
+  0.08,
+  0.11,
+  0.15,
+  0.2,
+  0.26,
+  0.34
  ],
  "iterations": 100,
- "damping": 1e-9,
- "tolerance": 2e-10,
- "advance_tolerance": 0.00005,
+ "damping": 1e-8,
+ "tolerance": 2e-8,
+ "advance_tolerance": 0.000005,
  "curvature_soft": 4.4,
  "curvature_ceiling": 4.75,
  "curvature_weight": 0.0002,
  "regularization": [
   0
  ],
- "recovery_angles": 129,
- "recovery_pole": 101,
- "recovery_radial": 601,
- "ode_rtol": 4e-14,
- "ode_atol": 3e-16,
- "purpose": "Refine exactly the same frozen ninth metric after the radial-only solve lowered GC without lowering the actual metric error. Retain every preceding knot; add the remaining small radial bands, extend from 56 to 60 physical angular frequencies and from ten to twelve regular polar terms. Resolve the actual metric peak location explicitly and tighten the same frame ODE recovery. Release unused Jacobians before new ones are allocated, and omit the unused n_x regularization map at zero regularization. Save a resumable state after a bounded solver chunk.",
+ "recovery_angles": 161,
+ "recovery_pole": 51,
+ "recovery_radial": 501,
+ "ode_rtol": 2e-12,
+ "ode_atol": 2e-14,
+ "purpose": "Retain every one of the 48 global harmonics of the actual .038 one-profile state, and supplement a,m by compact radial-angular quintics. Compute n exactly from Gauss, using all added angular derivatives in both Codazzi and actual frame recovery. The supplement vanishes to order two at its radial ends; a has Neumann conditions at the two meridians, while m has zero value and second derivative. Its coefficients start at zero. Thus the initial physical fields and one-profile metric are retained before continuation. Resolve the observed frequency-98 tail without globally doubling the Fourier basis. Bound each solver chunk and save resumable state; this remains a free-metric input search.",
  "ramp_knots": 17,
  "canonical_fit": true,
  "mean_profile_gauge": false,
@@ -153,103 +168,32 @@
   0.955,
   0.959,
   0.962,
-  0.965,
-  0.3955,
-  0.397,
-  0.3985,
-  0.4,
-  0.402,
-  0.404,
-  0.41,
-  0.414,
-  0.418,
-  0.422,
-  0.426,
-  0.43,
-  0.438,
-  0.886,
-  0.89,
-  0.894,
-  0.898,
-  0.902,
-  0.906,
-  0.91
+  0.965
  ],
- "restore": {
-  "input": "inputs/gc-state-00.npz",
-  "sha": "765274f245a3d9ad32b70dd5dd49fd99cd4dc98e17771b7b3ad653373c232fff"
- },
- "frozen_metric": {
+ "partial_metric": {
   "parameters": [
-   -0.024804483503863144,
-   0.000003159077252478794,
-   0.018593234954351723
+   null,
+   0,
+   0
   ],
-  "h2": -0.00001563263259224231
+  "h2": 0
  },
- "free_amplitude": true,
- "amplitude_window": [
-  0.015,
-  0.05
- ],
- "axisymmetric_metric_base": true,
+ "rational_gauss": true,
+ "restore": {
+  "input": "inputs/gc-state-04.npz",
+  "sha": "83e7c25325c1040e80da6a7b2ff51818869ba70b4cd0882f33f1a093f0bf81ae"
+ },
  "normal_solver": "cholmod",
- "normal_rebuild_every": 8,
- "refinement_ranges": [
-  [
-   0.245,
-   0.304
+ "dynamic_axis_base": true,
+ "local_angular": {
+  "radial_range": [
+   0.58,
+   1.06
   ],
-  [
-   0.6,
-   0.92
-  ],
-  [
-   1.395,
-   1.451
-  ],
-  [
-   0.205,
-   0.245
-  ],
-  [
-   0.92,
-   1.18
-  ],
-  [
-   1.2,
-   1.395
-  ],
-  [
-   0.16,
-   0.205
-  ]
- ],
- "refinement_levels": [
-  [
-   [
-    0.425,
-    0.55
-   ],
-   [
-    0.315,
-    0.35
-   ],
-   [
-    0.4,
-    0.425
-   ],
-   [
-    1.175,
-    1.2
-   ],
-   [
-    1.425,
-    1.451
-   ]
-  ]
- ],
+  "radial_spans": 32,
+  "angular_spans": 64
+ },
+ "normal_rebuild_every": 6,
  "max_seconds": 2400,
- "ode_max_polar": 0.01,
- "ode_max_radial": 0.006
+ "expect_linear_kernel": true
 }

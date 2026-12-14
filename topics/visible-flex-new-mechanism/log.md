@@ -415,3 +415,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_the_corrected_sixteen_layer_waist_turns_and_a_material_witness_at_one_eighth_of_a_revolution.py` 合并样条差分以减角导数消去误，对实际端形和交换形同向性作证。
 
 - 2026-12-14 10:21:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。八十角区实改累加347766行约束后首轮离网过冲仍大，独立1320角网135.039 ppm且焦>1.001051，保留40区间母体。
+
+- 2026-12-14 10:22:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 保留96频的幅.038完整实态与原g，新增 a,m 紧支角径五次样条（径32、角64段），n始终由完整Gauss恢复，包含新角一二导；角网161/225，零新增系数保原输入。续.001幅步及后续大幅，非同g精化。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
