@@ -417,3 +417,5 @@
 - [R4311](results/R4311-exact-frozen-cancellation-at-both-pressure-tips-with-one-common-scale.md) 对两个已记录压力输入及明确初始曲率盒，给出同尺度双波与法向均值的全路径精确领先抵消；冻结快变量曲率<2.91、法向高度<54nm。
 
 - [R4315](results/R4315-exact-longitudinal-price-of-a-tapered-standing-wave.md) 冻结圆柱上有限纵向包络的全横相位领先价格精确等于max(最大残余半宽, 平均半宽+平均纵压绝对值)，两端材料位移固定。
+
+- [R4319](results/R4319-a-finite-standing-packet-with-both-longitudinal-ends-fixed.md) 在明确冻结压力输入上构造有限交替层驻波，纵向半宽<.149、全相位领先价<.0054 ppb、曲率代理<2.98；横向与载体变化另待证。
