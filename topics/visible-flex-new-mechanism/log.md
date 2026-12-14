@@ -401,3 +401,4 @@
 - 2026-12-14 13:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [七个短角区间](scripts/r940_seven_short_angular_intervals_and_a_three_cell_quintic_on_the_full_physical_motion.py)。其余13对外域高峰按分离全时场连续降，旧区间缝[102,105]改用两段五次角Hermite，尾入有向包络。
 
 - 2026-12-14 13:34:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。49296369846 全143半时线性补齐九姿高度及双材图失效，54.5时约269.89 ppm，134未拟合姿中96过100。
+- 2026-12-14 13:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [285分散选点](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md)。67.5试标约束子步68.46，实际独图105.766且焦超，弃该物。进行变上限、次时与肩部实位守门。

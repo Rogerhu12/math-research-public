@@ -206,3 +206,22 @@ Group 2 of the original table, job 151638189151 in [run 49285272036](https://git
 Group 3, job 151638189750 in [run 49285272036](https://github.com/Rogerhu12/math-research-public/actions/runs/49285272036), accepts sectors 3, 8, 13 and 18. On the original 285-row table exactly $(110,76),(111,76)$ have first passing level 77 ppm. The other 2446 pairs pass at 76.5 ppm. Both geometric signs and the movement checks pass throughout, with 714640 geometric leaves. Archive 16756875182 SHA-256 80fb376d4d92a2dd3be319ee1ee75bef3a83d1c979c9269be2ac410f3ae25dbd. The support.json SHA-256 is 975a7fd4dfc7f752760d737a67fc3260d1bd35c223ba8397ccc8683e2a5eef60.
 
 Thus 9792 pairs have been checked on the original trajectory, with 2782545 geometric leaves. The 50-pair quartic change covers both high cells. With that change use its own time, curvature and movement certificates throughout its support, including the ten pairs in group 2 and thirty in group 3. Its ten pairs in group 4 are also covered. This gives the 76.5 ppm and geometric tests on 9802 distinct pairs of the changed trajectory. The remaining 2438 pairs are outside the support.
+
+## Spatially distributed contacts with a moving penalty center
+
+**Numerical trial.** [Source](https://github.com/Rogerhu12/math-research-public/blob/7e3aa92d621df675342e5452f0e4401695b8a27c/topics/visible-flex-new-mechanism/scripts/r940_continue_all_quartic_controls_from_the_last_accepted_state_with_spatially_distributed_pressure.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/7e3aa92d621df675342e5452f0e4401695b8a27c/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49289012798](https://github.com/Rogerhu12/math-research-public/actions/runs/49289012798), job 151651221044. Archive 16755573988 SHA-256 4ea7b2586884e616090b3c83208749c8d1bc3927d23bba5f25ea1a1890156a65. The distributed-quartic.npz SHA-256 is 3e9f543af70e11aec9005883ae1fa4dd622d04c48e244e90e53000f1dd8d0eac, control digest 1288688a5bc097b35c0978de2ef5ebd01667436cc3135c75589762e110b144df.
+
+Start from the first 285-control table and reset the center of the quadratic penalty to the updated position table after each step. Reserve three quarters of the available contact rows for the largest samples in distinct two-by-three blocks of each angular and radial grid. Set the provisional target to 67.5 ppm, use 120 projection cycles and regularization .055, and start with a .34 step followed by .44 steps.
+
+| Grid | Peak estimate in ppm before the step | Maximum linearized constraint value in ppm after the inner solve |
+|---|---:|---:|
+| 320, 3, 4 | 76.3971 | 67.7867 |
+| 400, 3, 5 | 93.5200 | 68.1332 |
+| 460, 4, 7 | 101.8746 | 67.9283 |
+| 530, 4, 6 | 114.3045 | 68.3088 |
+| 590, 5, 9 | 113.4214 | 68.3424 |
+| 670, 5, 8 | 112.7346 | 68.4648 |
+| 720, 6, 11 | 108.4296 | 68.4599 |
+| 840, 7, 12 | 105.1504 | End of trial |
+
+At 960 by 9 by 14 the independent peak is 105.76615 ppm at $(.2717888888888889,.6299547768917033)$, with focus 1.005237 and movement estimate .000236736. The score digest is 571e0f93b797ca1b16a439e08aa1e7fc4264b65d2d6aae911846865b9dc35042. Discard this table. The gap between the two columns persists even with over a hundred thousand accumulated constraints. The next trials permit the objective level to adjust while keeping the geometric limits separate and incorporate additional contacts after removing one of the dominant time neighborhoods in turn.
