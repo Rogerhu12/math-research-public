@@ -1,0 +1,26 @@
+name: Certify a growing separator for every material pose and every bulge parameter
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_certify_the_full_two_parameter_family_of_long_and_short_spindle_receivers.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cone:
+    strategy:
+      fail-fast: false
+      matrix:
+        cap: [0, 1]
+        section: [0, 1, 2, 3]
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      CAP: ${{ matrix.cap }}
+      SECTION_ID: ${{ matrix.section }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip -q install python-flint
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_certify_the_full_two_parameter_family_of_long_and_short_spindle_receivers.py
