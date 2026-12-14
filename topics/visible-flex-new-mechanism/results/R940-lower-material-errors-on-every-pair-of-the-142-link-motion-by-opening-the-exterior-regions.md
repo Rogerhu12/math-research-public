@@ -283,3 +283,33 @@ On the remaining pairs use the preceding certificates for their unchanged positi
 |75.25|12240|
 
 The four pairs left above the first test level are $(55,76),(56,76),(57,76),(64,76)$, and only $(57,76)$ needs the largest bound. These are verification levels, not lower bounds on the errors. The resulting strict **75.25 ppm** estimate pertains to this new material history. The focal and lower-bound witnesses of the 453-pair movie are not used to assert lower bounds on this one.
+
+
+## Both remaining regions changed and a strict 75 ppm over the whole motion
+
+[Script](../scripts/r940_testing_deeper_labels_and_changing_actual_positions_on_the_last_four_pairs_of_the_75_25_ppm_movie.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/b843423eb8a8600a50098caf151bb0e19ab1fa58/.github/workflows/angular-projection-at-seventeen-spheres.yml) at b843423eb8a8600a50098caf151bb0e19ab1fa58, [run 49351937677](https://github.com/Rogerhu12/math-research-public/actions/runs/49351937677). Take the entire 75.25 ppm motion above. Apply two more physical fields on the closed rectangles indexed by $53\le j\le59$, $74\le k\le78$ and $62\le j\le66$, $74\le k\le78$. These are the unions of pairs within two index steps of the four outstanding pairs. Direct comparison of the component lists places all 60 pairs inside component 4766, with no overlap with any other component of the 195-pair or 118-pair stages. Hence the new check needs the four original archives of the 1034-pair correction and the archive containing 4766. On the complement keep every earlier change, including the other components in both later stages.
+
+| Part | Job | Archive | Component | Pairs | Columns | Nonzero vertex records | ppm |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 151875279210 | 16794855860 | 5480 | 35 | 468 | 17 | 75 |
+| 1 | 151875278439 | 16794940169 | 6398 | 25 | 324 | 20 | 75 |
+
+The archive contains global-vertices and global-support JSON files indexed by component. The recap indexed by worker part lists their individual SHA-256 values.
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16794855860 | 24188842397691ec2a9b17b255cdba6f75c3da5f3dc336ca22ed62dd19af8843 |
+| global-recap-0.json | 0680e3a51597ffab91e8a22dc56b01ab2426892936cd341046baa68a0cc0b13e |
+| Archive 16794940169 | f9d9ba1830446faa16744e99737e405dbeff28dcc1b106cc625b22febd2701e8 |
+| global-recap-1.json | bc1c35ab2437ade9d497f7b9d79e233fa17f79d5d16e267f1204f871af8d7012 |
+
+Before changing the positions, the extended common-comparison test with limits 14 on radial and temporal recursion and 5 on angular restart left each of $(55,76)$ and $(64,76)$ unresolved. Each worker stops its preliminary scan on its first unresolved pair. Then search on a grid with 33 angular and 129 meridional sites per cell, using 24 temporal subdivisions per half-motion link for proposing contacts. Use the same Cartesian two-jet fields and interior bubbles, with integer units $10^{-12}$, up to 30 rounds and a final search target of 74.76 ppm. There are 37 nonzero side-vertex records. As before they give piecewise linear changes to physical positions on top of the true cubic and affine links and vanish to order two at the spatial support exterior.
+
+For the retained physical positions all **60** pairs pass the full interval test at 75 ppm, including 18 passing 74.5 ppm. The check uses 154 comparison boxes and 9875 geometry leaves. It also verifies the two signed curvature bounds at $.298749$ and movement below $.000028037$ on these pairs. The additional endpoint movement is below $1.258\cdot10^{-8}$, so the accumulated endpoint bound from the original base is below $1.736\cdot10^{-7}$ and $D_0<2.98646035$. No axis label changed. In particular $.896484760639-.0000005>.30018(2.98646035)$.
+
+Every pair outside these rectangles retains its earlier 75 ppm test, because all four previously outstanding pairs lie inside them. The same strict local comparison and smooth partition argument gives **one** smooth tensor on the sphere with strict relative error below **75 ppm** on all 12240 pairs over all 142 links, including the polar and mirror identifications. The movement bound of $.00014$ everywhere and the two-sided focal tests imply the full tube by the preceding transfer. The initial axis and regular-value argument again gives at one common time
+$$
+                \delta_{\rm mat}>.30018D_0,\quad \delta_{\rm E}>0,
+                  \qquad \inf_t\operatorname{reach}(Y_t)\ge.298749 .
+$$
+This is a change of physical positions with a new common comparison. A bound of one ppm and convergence under refinement of one fixed target remain open.

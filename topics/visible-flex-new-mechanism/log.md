@@ -159,3 +159,5 @@
 - 2026-12-14 18:17:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 开始用旧40-span实际宏幅首姿作旋转靶入口筛查。真实角弧长化包含径角二喷，比较两套空间网的同纬全Gram及重标不变法向经速；只保普通赤道镜，不套小弦交换腰。新增独立公开工作流 .github/workflows/macro-initial-rotational-target.yml；依赖固定3217c59017d5c15d574589e285dcd993949ee914，只恢复首姿。
 
 - 2026-12-14 18:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [验表](scripts/r940_verify_every_original_and_changed_pair_of_the_eleven_footprints_on_the_full_quartic_motion.py)。新十一处共480对实位全换。5原始整区与11张独立双率和度量实表逐格验算。
+
+- 2026-12-14 18:19:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。严格75 ppm整闭物。75.25四对处另叠35+25对真位置，37条实顶点记录，154比较盒、9875几何叶，12240对和142全链接共一光滑靶，管≥.298749、初径<2.98646035，材>.30018D且像正。49351937677两批。
