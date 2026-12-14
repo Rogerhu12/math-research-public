@@ -299,3 +299,4 @@
 - 2026-12-14 12:49:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。九真姿保弧面积联动17691变量，训练70.5081、独网83.1158 ppm，独网图导<.000870、实移<.00003626、焦余>.000086。
 
 - 2026-12-14 12:50:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。九真姿联算加倍角格，并以每角格五分、径格七分再报实际位置及焦。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+- B whole-disk position and squared-radius prices, including actual signed support at the terminal check; C seven-patch upper updated to 76.5 ppm. [notes/R940-whole-disk-prices-on-the-actual-spindle-and-on-its-squared-radius.md](notes/R940-whole-disk-prices-on-the-actual-spindle-and-on-its-squared-radius.md).
