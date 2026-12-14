@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 5c64243b1542c76c40b013e2428395ab2a074708
+Latest README comparison: 74395f56dad0ca5c8f9a92f1ee1d6db192ff310e
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: 5c64243b1542c76c40b013e2428395ab2a074708
 
 ## 最近结论
 
-[R3481](results/R3481-the-complement-of-the-two-pressure-intervals.md) R2698运动除9与13两段外全程<.700 ppb；以原母格重叠、时间补细和完整算术覆盖保持原物面。
+[R3489](results/R3489-a-second-piece-before-the-accurate-622-pose.md) 准确.622姿之前新增六次曲线的闭前21/64段全物料全时间<.01 ppb，合并左准确弧半距降>.00682763；旧连接替换仍待独立检验。
