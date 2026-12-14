@@ -1,8 +1,8 @@
-name: Correct the open mirror graphs under integral slope bounds
+name: Compare five continuous common tensors on the same physical mirror graphs
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_four_constraints_with_integrated_area_and_mirror_slope_allowances_on_the_same_hermite_comparison.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_compare_continuous_common_tensors_on_the_same_frozen_mirror_graphs_at_every_interior_probe.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -54,7 +54,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_two_component_material_diffeomorphisms_and_ambient_cubics_with_the_axial_labels_fixed.py
             /topics/visible-flex-new-mechanism/scripts/r940_all_angular_quarter_knots_in_the_coupled_true_interior_height_and_full_inverse_material_chart.py
             /topics/visible-flex-new-mechanism/scripts/r940_a_fixed_hermite_reference_for_both_material_coordinates_including_the_last_polar_span.py
-            /topics/visible-flex-new-mechanism/scripts/r940_four_constraints_with_integrated_area_and_mirror_slope_allowances_on_the_same_hermite_comparison.py
+            /topics/visible-flex-new-mechanism/scripts/r940_compare_continuous_common_tensors_on_the_same_frozen_mirror_graphs_at_every_interior_probe.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -192,18 +192,17 @@ jobs:
           done
           echo '586fb91de5ea8e776c14470d0351367013cae2e7861830a7a229317554ef6d5a  warm.zip' | sha256sum -c -
           unzip -p warm.zip retained.npz > parent-graphs.npz
-      - name: Pay separate area and arc averages after opening the height budget
+      - name: Compare the registered Gram matrices on seven independent spatial grids
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_four_constraints_with_integrated_area_and_mirror_slope_allowances_on_the_same_hermite_comparison.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_compare_continuous_common_tensors_on_the_same_frozen_mirror_graphs_at_every_interior_probe.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json
 
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: integral-graphs
+          name: common-interpolation
           path: |
-            retained.npz
-            retested.npz
+            comparisons.npz
           retention-days: 14
           if-no-files-found: error
