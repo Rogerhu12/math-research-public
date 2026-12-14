@@ -233,3 +233,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 
 - 2026-12-14 10:55:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。四标同步后累计纬面积和条件角概率，查全盘原真面积代表的剪切及网格偏差。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
 - 2026-12-14 10:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 把直接四次整腰接到真实双盘，逐层恢复角向二阶导，所有六段的速度极值确定比较，横二喷与内部位置同步改变。
+
+- 2026-12-14 B [固定三椭球及全部非零曲率原子](results/R940-fixed-ellipsoidal-inner-supports-remove-all-extra-nonzero-curvature-atoms-on-a-complete-spindle-motion.md)以同一有限凸网任意逼近整闭旧物的各相内距，管≥.204/1.001，整补盘的非零K原子已消，余整度量配准。 原生49269252626；完整逼近与跨时等距分列。

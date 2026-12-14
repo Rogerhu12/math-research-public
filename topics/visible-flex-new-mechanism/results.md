@@ -153,3 +153,4 @@
 - [任幅正曲非平腰转移](results/R940-a-finite-amplitude-alternating-positive-waist-in-the-static-to-moving-transfer.md)：全正领真实返回已闭；四行零核可换成中央截断曲面一条非零光程变分，自动有限加框后给固定g真换像。大幅静态、算术及该变分尚缺见证。
 
 - B [联动返回盘的全时闭球及共同自由法窗](results/R940-the-rebuilt-spindle-returns-reach-a-nonconvex-initial-body-with-two-diameter-marks-and-a-common-free-normal-patch.md)：从非凸实初面到改形末盘整段保管和两宏；实际余盘的同一度量尚未得到。
+- [固定三椭球及全部非零曲率原子](results/R940-fixed-ellipsoidal-inner-supports-remove-all-extra-nonzero-curvature-atoms-on-a-complete-spindle-motion.md)以同一有限凸网任意逼近整闭旧物的各相内距，管≥.204/1.001，整补盘的非零K原子已消，余整度量配准。
