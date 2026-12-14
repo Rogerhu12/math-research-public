@@ -2,13 +2,13 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：bb7765eb365460323f3e4a9ccdc4e4accb96661d。
+最近已读公开根与本题 README 的提交：1b8527c14ba5c08a10898c2ff492165fe7942ac3。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
 ## A root　完整静母、固定g与实际闭族
 
-[直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md)：C2真弦.107增极喷后.358854 ppm、实际.109为1.44175 ppm；另固定.107及R=1.16121663356真重塑使焦.93→.900006、误.464056 ppm；固定实际R=1.13718039043已续到真弦.100459424、.504851 ppm，下一实际.100470067为.849793 ppm未过.75 ppm续进门；冻结.103完整q/Q已.017014 ppm（M48、531结点），残差停在1.7e−8，原弦窗不动。新C2自由R/固定R整角移网格比.05249/.05026，C3为.03370，尚非宏幅。旧四参数固定g小弦已2.135e−12，过5e−12求解门。[早前同g与自由g](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md)保留原记录；真换像仍缺，整族界见C节。
+[直接位置与三项 Gram](notes/R940-fixed-radius-continuation-after-actual-curvature-room-recovery.md)：真弦 .107 的实际重塑把焦 .93 降到 .900006、误差 .464056 ppm；固定同一半径再续到实际 .107131426 时误差升至 48.5874 ppm、未过继续门，焦仍 .902073。旧自由 R .109 为 1.44175 ppm；冻结 .103 全 q/Q 的 M48/531 结点误差停在 .017014 ppm。旧四参数小弦已过 5e−12 求解门；宏幅与真实换像仍缺。
 
 [纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：C3完整两度量平均经M40→52、294→322结点精确延拓，真弦.072已.495165 ppm、焦.930006，过原.9 ppm续进门；下一目标.074因焦1.024回退到实际.073，20步后仍1.57435 ppm，须续修并改变曲率走向。宏幅、固定g及C3真换像转移三门仍缺。
 

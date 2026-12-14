@@ -643,3 +643,5 @@ with the unchanged chord and radius. The actual focal quantity is **.90000501291
 The full mean functions have changed: the meridian log ratio is .17800109032804187 and the angular log ratio .0021292942861636803. This is therefore neither a frozen-$g$ refinement nor a mere comparison-metric change at fixed positions. It provides actual geometric room for a new continuation. The deliberately small stopping tolerance $10^{-12}$ prevented a premature stop after crossing one ppm; the run does not claim to have reached that tolerance. The final independent errors continue downward from .486359 and .475389 ppm to .464056 ppm.
 
 State `cart-state-00.npz` SHA-256 `ab0abc805aed0bac4c97aea65e555d299480b20e523b8731492b7a2f0b12914e`, report `5c04e96a6d2b420222137d36e73ef46455e12866a1a33f65de9fb19dd54da2a5`; archive 16795210091 SHA-256 86eadefff4eaaad475cb2dbfbcf708af450b2ecb3e350ba69a7ada4dfc7325e3. Total 2011.239 seconds, peak recorded memory 7502 MiB. Continuous reach, macro displacement and genuine image change remain separate unfinished conditions.
+
+后续固定半径、实际重塑后的继续计算见 [新笔记](R940-fixed-radius-continuation-after-actual-curvature-room-recovery.md)。
