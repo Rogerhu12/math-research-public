@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [镜网全张量精确校准](results/R940-matching-the-exact-full-tensor-on-the-three-closed-mirrors-by-physical-calibration-and-material-maps.md)。三轴实伸缩对数<33.2 ppm，全时镜弧严格等长。C²改标后同一光滑度量在三镜整网全切面精确，过1 ppm的统一开领宽度未知。
 - [整十六段实靶360 ppm](results/R940-a-single-explicit-central-metric-on-the-entire-corrected-motion-of-embedded-spheres.md)。同一五档实改运动全域对原中央第一式误<360 ppm。
 - [三镜上全谱最优价和真弧长](results/R940-sharp-common-spectrum-on-all-three-mirrors-and-physical-arc-lengths-after-arbitrary-material-changes.md)。任意保轴材料改标后镜网全谱下确界由十二弧真长度决定。四十区间物任靶>29.22181582 ppm，仅保首末镜弧也>20.04895130 ppm。
 - [同靶整腰四至八次极限](results/R940-the-single-quartic-waist-is-strictly-convex-and-refines-at-fixed-metric-to-the-exact-angle-interpolation.md)。各度各时真角速介于两端，严格凸，误差界 6.33e−7 至 3.14e−18，同一时段和度量收敛至精确角插值。只及腰。
