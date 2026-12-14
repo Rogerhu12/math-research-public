@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：3cd3fa5f57316ba61a14e5dbd1cef99bf100a67e
+最近读过的提交：6051ea1b2b4c53d07250b0420f9f7379d2dd0a72
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -49,3 +49,7 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 ### R4639：The old test at three removes the odd-order dihedral spectrum from a conductor stratum of the original critical-prime height
 
 对原未除素数的临界热高度，完整旧3测试在 a_{K,3}(η)=2 的 K-dihedral 分层给出实际乘子 η₃(√−3)−1；通过 Fricke、两非分裂新向量的自扭符号与 Frohlich–Queyrut 公式证明。故所有奇数阶 η（含原κ_l三次角色）即使四个中心值非零，实际旧3周期仍为零。负号角色只给局部非零 −2，未声称其全局周期非零，也未排除整个离散谱。[完整证明](results/R4639-the-old-test-at-three-removes-the-odd-order-dihedral-spectrum-from-a-conductor-stratum-of-the-original-critical-prime-height.md)。
+
+### R4643：Opposite root numbers remove the remaining ramified dihedral characters from the critical Fermat spectrum
+
+继续完整旧3测试：a_{K,3}(η)=2 时，两个自对偶 Hecke 中心值的根数比恰为 η₃(√−3)；其为−1则一中心值被迫零，为+1则R4639旧3乘子零，故该有理3导子指数3的全部 K-dihedral 离散分量消失。穷尽还允许 a_{K,3}(η)=0；对这一低导子分层算出旧空间单位壳 Riesz 向量 (w₀−xw₁)/(1−x²)、x=η₃(√−3)/√3，原完整测试为 (3/2)ℓ(v,γ²u,w₀)，并由真实最小导子测试定理证明局部非零。仍未得原Sha导数跨素数非零。[完整证明](results/R4643-opposite-root-numbers-remove-the-remaining-ramified-dihedral-characters-from-the-critical-fermat-spectrum.md)。
