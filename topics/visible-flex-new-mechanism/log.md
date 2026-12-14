@@ -259,3 +259,5 @@
 
 - 2026-12-14 19:40:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 515对修形中已回两支的762对均保真.299管，8对仍在74.75门外且集中于两个区域。按原两区全部84对重置，时钟加密至每段48个小步，重新找真实实位，再过整域门。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
 - 2026-12-14 19:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_reprice_the_cartesian_position_responses_under_one_fixed_twelve_weight_metric.py)。以已求出的12个非零时权确定同一真靶，72端结开实际Cartesian位置，带全向谱峰、双焦、首径、角标和位移复价；在真四分、八分、十二分钟加密。
+
+- Astra-new-mechanism-4fe8b2c7-20261202：从宏幅自由q/Q的真实24步状态原样续算，每次将试探中新增的两号主曲率方向转换成当前面的固定材料方向Rayleigh约束，再重解位置步；另用真实中心差分检验这些非主方向导数。保留两轴标与原几何门，不加旧C0窗。新增外层工作流 .github/workflows/exchanged-curvature-directions-on-the-large-chord-sphere.yml 用于本题计算；输入状态与参数逐项固定。
