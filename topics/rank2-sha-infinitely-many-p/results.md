@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3482（Three genuine first angles on the highest Euler primitive recover the entire original tame table without losing an old derivative）**。同一真实四素最高 Euler primitive 的三枚一阶新角，经旧 Fricke 对称无损回收完整原表，旧二阶直接给原二阶读数。[完整证明](results/R3482-three-genuine-first-angles-on-the-highest-euler-primitive-recover-the-entire-original-tame-table-without-losing-an-old-derivative.md)。
+
 - **R3478（Two genuine mixed tame angular readings recover one derived Euler face of the whole original symbol, including the identity-Frobenius branch）**。两个真混合驯角在原恒等 Frobenius 支上回收完整旧表的一个导出 Euler 面，旧第三系数准确读出原二阶符号。[完整证明](results/R3478-two-genuine-mixed-tame-angular-readings-recover-one-derived-euler-face-of-the-whole-original-symbol-including-the-identity-frobenius-branch.md)。
 
 - **R3474（The actual two-prime cusp table and its complete Euler primitive have maximal tensor rank at all sufficiently large secondary prime conductors）**。真实双素数尖点表及其完整 Euler primitive 在所有充分大副导子处达到最大张量秩，并在无界研究素数处保持满秩。[完整证明](results/R3474-the-actual-two-prime-cusp-table-and-its-complete-euler-primitive-have-maximal-tensor-rank-at-all-sufficiently-large-secondary-prime-conductors.md)。
