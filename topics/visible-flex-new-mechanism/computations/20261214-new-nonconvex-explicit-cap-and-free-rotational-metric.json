@@ -1,0 +1,33 @@
+{
+  "work_az": 128,
+  "work_rad": 240,
+  "fine_az": 320,
+  "fine_rad": 560,
+  "verify_az": 480,
+  "verify_rad": 840,
+  "radial_basis": 40,
+  "angular_basis": 40,
+  "seed_amplitude": 0.2,
+  "seed_width": 0.06,
+  "reach": 0.285,
+  "support_matrix": [
+    1,
+    1,
+    0.0491648
+  ],
+  "support_floor": 0.00001,
+  "focus_cap": 0.99995,
+  "radius_cap": 1.42,
+  "linear_focus_cap": 0.999,
+  "linear_radius_cap": 1.41999,
+  "mu": 1,
+  "minimum_mu": 0.00001,
+  "iterations": 100,
+  "seconds": 2400,
+  "step_position": 0.015,
+  "target": 5e-7,
+  "exchanges": 20,
+  "exchange_sites": 96,
+  "radius_exchange_sites": 96,
+  "roundoff_focus_tolerance": 5e-13
+}
