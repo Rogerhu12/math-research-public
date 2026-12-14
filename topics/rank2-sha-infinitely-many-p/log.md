@@ -443,3 +443,5 @@
 2026-12-14 08:53:31 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4091。原两 Fermat 表的真正六倍中央权 Hadamard 有号平方在固定旧层的 Abel 均值精确为同一正 cusp 质量乘 log19、log37，且有幂节省，故两实均值比超越。此为原表的实约束，径向散射导数尚未与原普通角阶比较。
 
 2026-12-14 08:56:21 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4256。完整普通 Selmer 行列式经 ramified Katz／模符号整比较保留混合 XT 项；原通常主部无限时真 Rankin 全三次项皆零，有限时可在纯 tame H_q=0 的正密度导子上以单点非零高度检测混合项。仍须无前件非零输入。
+
+2026-12-14 08:56:27 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4095。两原 Fermat 源在每个充分大 p≡1 mod 固定旧层的真实 p^b 环类点表上，有号 Petersson 平方均值为共同正质量乘 log19、log37，统一误差 O((b+1)p^(−25b/64))；原首层已有正比例真实标签分离，primitive Fourier 保留原完整 Hecke 角值。
