@@ -366,3 +366,4 @@
 - 2026-12-14 20:31 UTC Astra-new-mechanism-4fe8b2c7-20261202：同一固定均值g首姿位置角基40→80，腰基同加密；恢复3a54dbbd状态，原笛卡尔结点插入与腰角基嵌套延拓后检查六喷差<5e−10。工作240×4、热点480×7、另640×9未训练网，数学输入g/570姿/权重/两轴标/R不变。
 - 2026-12-14 20:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_price_all_physical_times_against_the_single_symmetric_comparison_on_the_original_eleven_footprints.py)。第3分区4896格全钟均过真实H的93 ppm，原生49383717215/J151988979670共348102叶，零余。以原入口验2和4。
 - 2026-12-14 20:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_simultaneous_continuous_clock_separation_over_the_quartic_sphere_for_one_induced_metric.py)。所有原钟的实际位置，17处联动系数，逐标签逐链分裂8次Gram，实回测。保持已证中姿和H仿射接入。
+- 2026-12-14 20:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md#adaptive-clocks-on-the-twelve-weight-transition)。原十二权43–44链1200×9，峰82.47687→75.36178 ppm，43.375处四分时会漏约.7454，三链合值反涨88.78→89.18，焦采样<.99833。
