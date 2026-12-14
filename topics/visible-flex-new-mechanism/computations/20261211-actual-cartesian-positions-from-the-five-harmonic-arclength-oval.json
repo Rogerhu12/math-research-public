@@ -3,9 +3,9 @@
  "tail_length": 0.45,
  "radial_intervals": 112,
  "pole_intervals": 41,
- "pole_terms": 10,
- "harmonics": 28,
- "angles": 97,
+ "pole_terms": 12,
+ "harmonics": 30,
+ "angles": 81,
  "offsets": [
   0,
   0.173,
@@ -21,43 +21,26 @@
   0.933
  ],
  "check_angles": 193,
- "check_pole": 101,
+ "check_pole": 129,
  "amplitudes": [
-  0.03,
-  0.031,
-  0.032,
-  0.033,
-  0.034,
-  0.035,
-  0.036,
-  0.038,
-  0.04,
-  0.045,
-  0.05,
-  0.06,
-  0.08,
-  0.11,
-  0.15,
-  0.2,
-  0.26,
-  0.34
+  0.03
  ],
  "iterations": 100,
- "damping": 1e-8,
- "tolerance": 2e-8,
- "advance_tolerance": 0.000005,
+ "damping": 1e-9,
+ "tolerance": 2e-10,
+ "advance_tolerance": 0.00005,
  "curvature_soft": 4.4,
  "curvature_ceiling": 4.75,
  "curvature_weight": 0.0002,
  "regularization": [
   0
  ],
- "recovery_angles": 113,
- "recovery_pole": 51,
- "recovery_radial": 501,
- "ode_rtol": 1e-11,
- "ode_atol": 1e-13,
- "purpose": "Continue from the exact saved one-profile .03 input while adding two independent analytic metric directions on the entire negative belt. The three profiles are b,b*v,b*(2*v*v-1), with b=exp(1-1/(1-v*v)) on |v|<1 and zero outside; v=(x-.67)/.3. The other two input coefficients are exactly zero, so restoration does not change the initial metric. All profiles are analytic across the two reference turns and vanish on both pole and waist collars. This is a metric-selection continuation, with h2=0 and exact dynamic axisymmetric background, not fixed-g refinement. All three GC equations and actual position recovery are checked. Save a resumable state after about forty minutes.",
+ "recovery_angles": 129,
+ "recovery_pole": 101,
+ "recovery_radial": 601,
+ "ode_rtol": 4e-14,
+ "ode_atol": 3e-16,
+ "purpose": "Refine exactly the same frozen ninth metric after the radial-only solve lowered GC without lowering the actual metric error. Retain every preceding knot; add the remaining small radial bands, extend from 56 to 60 physical angular frequencies and from ten to twelve regular polar terms. Resolve the actual metric peak location explicitly and tighten the same frame ODE recovery. Release unused Jacobians before new ones are allocated, and omit the unused n_x regularization map at zero regularization. Save a resumable state after a bounded solver chunk.",
  "ramp_knots": 17,
  "canonical_fit": true,
  "mean_profile_gauge": false,
@@ -170,25 +153,103 @@
   0.955,
   0.959,
   0.962,
-  0.965
+  0.965,
+  0.3955,
+  0.397,
+  0.3985,
+  0.4,
+  0.402,
+  0.404,
+  0.41,
+  0.414,
+  0.418,
+  0.422,
+  0.426,
+  0.43,
+  0.438,
+  0.886,
+  0.89,
+  0.894,
+  0.898,
+  0.902,
+  0.906,
+  0.91
  ],
- "partial_metric": {
-  "parameters": [
-   null,
-   null,
-   null
-  ],
-  "h2": 0
- },
- "rational_gauss": true,
  "restore": {
   "input": "inputs/gc-state-00.npz",
-  "sha": "9d7316aa5189e55fd101766be6d4b4587b6fe0e7dcfe0a5071adfe53c338dcc2"
+  "sha": "765274f245a3d9ad32b70dd5dd49fd99cd4dc98e17771b7b3ad653373c232fff"
  },
+ "frozen_metric": {
+  "parameters": [
+   -0.024804483503863144,
+   0.000003159077252478794,
+   0.018593234954351723
+  ],
+  "h2": -0.00001563263259224231
+ },
+ "free_amplitude": true,
+ "amplitude_window": [
+  0.015,
+  0.05
+ ],
+ "axisymmetric_metric_base": true,
  "normal_solver": "cholmod",
- "dynamic_axis_base": true,
- "normal_rebuild_every": 6,
+ "normal_rebuild_every": 8,
+ "refinement_ranges": [
+  [
+   0.245,
+   0.304
+  ],
+  [
+   0.6,
+   0.92
+  ],
+  [
+   1.395,
+   1.451
+  ],
+  [
+   0.205,
+   0.245
+  ],
+  [
+   0.92,
+   1.18
+  ],
+  [
+   1.2,
+   1.395
+  ],
+  [
+   0.16,
+   0.205
+  ]
+ ],
+ "refinement_levels": [
+  [
+   [
+    0.425,
+    0.55
+   ],
+   [
+    0.315,
+    0.35
+   ],
+   [
+    0.4,
+    0.425
+   ],
+   [
+    1.175,
+    1.2
+   ],
+   [
+    1.425,
+    1.451
+   ]
+  ]
+ ],
  "max_seconds": 2400,
- "expect_linear_kernel": true,
- "belt_metric_polynomials": true
+ "ode_max_polar": 0.01,
+ "ode_max_radial": 0.006
 }
