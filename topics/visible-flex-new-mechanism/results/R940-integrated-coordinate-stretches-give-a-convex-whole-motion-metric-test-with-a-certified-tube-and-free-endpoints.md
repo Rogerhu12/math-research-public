@@ -50,7 +50,7 @@ The method also permits other prescribed spatial profiles that are even in the c
 
 ## Coupled cubic changes in world coordinates
 
-The earlier [40-span cubic world-field solver](../scripts/r940_equivariant_world_cubic_deformations_of_the_forty_span_positions_and_the_independent_focal_retest.py) introduced these twelve equivariant spatial monomials and measured their focal effect on a second grid. The following bounds use the same spatial span with quadratic time coefficients, free chronological endpoints, a uniform tube estimate and a whole-clock convex metric test. For both exchanged endpoints use the same coefficient convention as above. Set all coefficients to zero at the middle. At each time and for a world point $x$, define
+The earlier [40-span result](./R940-a-four-direction-test-and-the-true-endpoint-budget-on-the-40-span-closed-motion.md#a-uniform-class-of-non-affine-position-changes) proved a uniform tube for these twelve cubic monomials with both chronological endpoints fixed. Its [cubic fit](../scripts/r940_equivariant_world_cubic_deformations_of_the_forty_span_positions_and_the_independent_focal_retest.py) tested the physical updates on a second grid. The following bounds use the same spatial span with quadratic time coefficients, free chronological endpoints, a uniform tube estimate and a whole-clock convex metric test. For both exchanged endpoints use the same coefficient convention as above. Set all coefficients to zero at the middle. At each time and for a world point $x$, define
 $$
   H_a(x)=x_a+W_a(x),\qquad
   W_a(x)=10^{-6}x_a\left(c_{a0}+\sum_{b=1}^3c_{ab}x_b^2/4\right).
@@ -88,3 +88,21 @@ $$
 Starting from $G_t$, divide its lower bound by $1+\xi$ and use the same midpoint normalization. Thus the optimal common-target price of the true physical family and that of the affine tensors differ by less than **.002451 ppm**, including after taking infima over the allowed controls. This target rescaling requires a free comparison metric.
 
 The original positions and their material derivatives are cubic in time on each half-link. The affine tensor $P_t$ has degree at most 14, and the true $G_t$ has degree at most 22. The [physical position solver](../scripts/r940_move_the_entire_thick_sphere_by_three_coupled_cubic_world_coordinate_maps.py) uses the degree-14 tensor and the global remainder above. It fits all twelve coefficient functions together, updates the active material points on two entire spatial grids and evaluates the resulting positions on two further grids. Certifying the continuous spatial domain at one ppm still requires a successful choice of coefficients and spatial enclosure.
+
+
+## Degree-five world maps on the same whole motion
+
+Put $\mu=10^{-6}$ and $z=x/2$. In each world component take
+$$
+ W_a(x)=2\mu\sum_{|\alpha|\le2} c_{a\alpha} z^{m(a,\alpha)},
+ \qquad m(a,\alpha)=2\alpha+e_a ,
+$$
+where $e_a$ is the $a$th coordinate vector. This gives thirty spatial coefficients. At every quadratic temporal Bernstein control impose all three bounds
+$$
+ \sum_\alpha |m(a,\alpha)|\,|c_{a\alpha}|\le70,\qquad
+ \sum_{a,\alpha}m_j(a,\alpha)|c_{a\alpha}|\le70,\qquad
+ \sum_\alpha |\alpha|(2|\alpha|+1)|c_{a\alpha}|\le70
+$$
+for each indicated row $a$ or column $j$. The cubic controls above, extended by zero in degree five, satisfy the third bound by their row budgets. The resulting class contains the full preceding one.
+
+On the box $|z_i|\le1$ the first two sums bound the absolute row and column sums of $DW/\mu$. For each component the total absolute sum of the second partial derivatives divided by $\mu$ is at most $\frac12\sum_\alpha |m|(|m|-1)|c_{a\alpha}|$, the third sum. Thus the same $s$, $\sqrt3s$, reach, diameter and simultaneous displacement bounds hold. Since $DW(X_t)$ has temporal degree at most $4\cdot3+2=14$, the affine comparison and true Gram tensors have degrees at most $20$ and $34$ on each half-link. The same $.002451$ ppm bound applies to their optimal prices. The [whole-time implementation](../scripts/r940_move_the_entire_thick_sphere_by_equivariant_degree_five_world_maps.py) starts from the twelve-field control vector and fits the full thirty fields. These derivative estimates certify geometry for every feasible control vector. A whole-surface one-ppm metric estimate still needs physical coefficients and spatial verification.
