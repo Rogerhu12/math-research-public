@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：69c4a365de9bb110fc5e3580eb5c028c464700d7
+最近读过的提交：bdc153deb4f3ece408b39016e972b11674b0a09e
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -54,10 +54,6 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 
 ## 新增数学结论
 
-### R4011：One rigid double integral at any first connected division point reads the original ordinary quadratic moment
-
-第一连通除法圆盘上真正单值的两次积分在任意非零除法点取值 −pM₂/(2(p−1))，精确读取原普通二阶矩。[完整证明](results/R4011-one-rigid-double-integral-at-any-first-connected-division-point-reads-the-original-ordinary-quadratic-moment.md)。
-
 ### R4015：The untranslated rational source alone and the principal first division divisor approximate the ordinary central moment by Coleman integrals
 
 未平移的固定有理源 G 与第一除法主因子给原二阶矩的 Coleman 积分近似，误差 O_p(p^(−6l))；完整切向常数和深层零点仍保留。[完整证明](results/R4015-the-untranslated-rational-source-alone-and-the-principal-first-division-divisor-approximate-the-ordinary-central-moment-by-coleman-integrals.md)。
@@ -81,3 +77,7 @@ E−39 的完整原一导归到32层相反两个理想类上的同一个普通�
 ### R4216：All twenty-four Gaussian Cartan returns on the actual ordinary measure and the exact cancellation of their logarithmic translation terms
 
 完整24条实际 Cartan 返回保留解析余项，所有对数平移质量仍严格相消；原整体齐次余量的非零尚待证明。[完整证明](results/R4216-all-twenty-four-gaussian-cartan-returns-on-the-actual-ordinary-measure-and-the-exact-cancellation-of-their-logarithmic-translation-terms.md)。
+
+### R4019：The first tame quotient has an exact three-point Euler kernel and one Artin–Hasse coefficient gives the native central digit
+
+第一 tame 商的真实 Euler 核只有0、1、∞三点；原中心数字精确由同一 G 的第3(p−1)个 Artin–Hasse 系数给出。[完整证明](results/R4019-the-first-tame-quotient-has-an-exact-three-point-euler-kernel-and-one-artin-hasse-coefficient-gives-the-native-central-digit.md)。
