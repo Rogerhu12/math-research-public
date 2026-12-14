@@ -1,0 +1,33 @@
+name: Balance the harmonic clocks and area measures of the entire spindle complements
+on:
+  push:
+    paths:
+      - '.github/workflows/astra-harmonic-clocks-short-spindle.yml'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_balance_the_harmonic_disk_clocks_and_area_measures_of_three_short_physical_receivers.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  solve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      matrix:
+        rings: [22, 30]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip install -q numpy scipy matplotlib
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_balance_the_harmonic_disk_clocks_and_area_measures_of_three_short_physical_receivers.py
+        env:
+          RINGS: ${{ matrix.rings }}
+          CENTERS: 24000
+          OPENBLAS_NUM_THREADS: 1
+          OMP_NUM_THREADS: 1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: short-harmonic-capacity-${{ matrix.rings }}
+          path: 'short-harmonic-capacity.*'
