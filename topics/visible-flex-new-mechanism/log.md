@@ -332,3 +332,4 @@
 - 2026-12-14 20:10:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 从28连通区全域实改恢复1731对，新开17处残余的角径各二格扩围，联解真姿位移并独验时间全域谱、.299管、初径。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
 
 - 2026-12-14 20:11 UTC Astra-new-mechanism-4fe8b2c7-20261202：固定均值g从97.9722 ppm保存首姿接续，实际密网热点加入同一线性谱问题（每轮至多4096新点、保留至多12288），显式检验合并矩阵导数；密网参与训练后另以480角×7径新点复核，固定g/基/原始570姿均不变。
+- 2026-12-14 20:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_refine_physical_poses_at_the_same_induced_metric_of_one_real_target_surface.py)。仅用存档的一张真实对称靶姿Gram，实改0、1/6、1、39、43+2/3、44.5六个时姿，两档空间基×各两独立网，检验固定靶。

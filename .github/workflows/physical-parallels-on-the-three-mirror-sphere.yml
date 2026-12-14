@@ -1,8 +1,8 @@
-name: Refine the lifted metric motion at the new off-grid peaks and two independent clocks
+name: Hold one actual comparison surface fixed at six physical times through spatial refinement
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_resolution_holdouts_at_five_real_clocks_of_the_same_lifted_tensor_field.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_refine_physical_poses_at_the_same_induced_metric_of_one_real_target_surface.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -58,9 +58,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_resolution_holdouts_at_five_real_clocks_of_the_same_lifted_tensor_field.py
-            /topics/visible-flex-new-mechanism/scripts/r940_a_symmetric_tensor_spline_on_the_actual_middle_with_intrinsic_curvature_and_full_clock_audits.py
-            /topics/visible-flex-new-mechanism/scripts/r940_control_all_slacks_of_the_fixed_quarter_clock_center_before_recomputing_the_integer_shapes.py
+            /topics/visible-flex-new-mechanism/scripts/r940_refine_physical_poses_at_the_same_induced_metric_of_one_real_target_surface.py
             /topics/visible-flex-new-mechanism/scripts/r940_fix_the_log_determinant_center_of_the_quarter_clocks_on_the_eleven_region_quartic_motion.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
@@ -181,32 +179,25 @@ jobs:
           done
           echo 'ebeedcda1a44a140572f49983cabce32600c867db4a87b55eb0a57ee7bee3afc  q.zip' | sha256sum -c -
           unzip q.zip 'belt-quartic.npz'
-          for delay in 0 10 30 90; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16803125416/zip" > finite.zip; then break; fi
-          done
-          echo '155472fdddc4f7487ac0c45edee240efc5730c7eedf2a2b7adda7126cb14b352  finite.zip' | sha256sum -c -
-          unzip finite.zip 'material-spline.npz'
-          echo 'f508bb0f6667f012e10efa302329d2f9dcd2a2a3ca60f38aafb19f8bac51e3a3  material-spline.npz' | sha256sum -c -
           echo 'df77751d84f647ebf1fd4bdf31a02ff75f7e980e79b9d05f66d6dd334d8e3b9c  belt-quartic.npz' | sha256sum -c -
           for delay in 0 10 30 90; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16803113136/zip" > seed.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16805190853/zip" > seed.zip; then break; fi
           done
-          echo '1ea4d4d727a2dff7ed8d3910a118ea0654de20ef650cdfee108510557f1545fc  seed.zip' | sha256sum -c -
-          unzip -p seed.zip 'fixed-motion.npz' > preceding.npz
-          echo '7ac31e5f7a87e6aebe3bab1e83ae23736b9d19122026d89b60c6c22074b6e1c8  preceding.npz' | sha256sum -c -
-      - name: Add true pose increments at the five selected clocks and retest with the fixed spline
+          echo 'b9763598efb4ccfcac010cfd2645307a6b3a051b795b00fa90bc0cf040a66467  seed.zip' | sha256sum -c -
+          unzip -p seed.zip 'target-surface.npz' > target-surface.npz
+          echo 'ead5c62fe0d8f9b052c647f18f7849b5b701035d3f17cae8f0d5b81dcb6b98e6  target-surface.npz' | sha256sum -c -
+      - name: Refine the same six poses against one induced target with two added grids per level
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           export PYTHONPATH=$PWD/projection/topics/visible-flex-new-mechanism/scripts:$PWD/topics/visible-flex-new-mechanism/scripts
-          program=active/topics/visible-flex-new-mechanism/scripts/r940_resolution_holdouts_at_five_real_clocks_of_the_same_lifted_tensor_field.py
+          program=active/topics/visible-flex-new-mechanism/scripts/r940_refine_physical_poses_at_the_same_induced_metric_of_one_real_target_surface.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 720 6 6 60. 80
+          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 480 4 6 58. 2
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: lifted-spline-witnesses
-          path: refined-times.npz
+          name: fixed-real-surface-refinements
+          path: 'level-*.npz'
           retention-days: 14
           if-no-files-found: error
