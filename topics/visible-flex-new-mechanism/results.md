@@ -7,6 +7,7 @@
 - [负K与柱面的精确连接](results/R940-attaching-a-prescribed-negative-curvature-profile-to-a-cylinder-without-a-positive-lower-curvature.md)。q降至零时以M=q m除去速度重合处的奇性，统一宽度保留全帽严格余量。
 - [全域同面积和完整三镜开网](results/R940-a-vertical-area-correction-with-the-three-mirror-arcs-fixed-on-the-eleven-change-quartics.md)。十一补垂向位移<.000270765，管≥.298647，材>.300145D且同刻像正，八盘待解剪切。
 - [三弧校准后的真面积](results/R940-two-geometric-area-bounds-after-the-three-arc-calibration-of-the-eleven-change-quartics.md)。十一补全钟相对初面积差在 (−.000218684,.000519300)，同像任材料重标至少 7.1271 ppm。
+- [四个固定转动免去偶位浸入假设](results/R940-four-fixed-rotations-give-uniform-even-coordinates-for-the-whole-metric-motion.md)。每标至少一图W≥g/4，四图上一阶闭性加线性交叠即可恢复完整双姿。74.7482 ppm实物至少一图最小伸长>.4999626。
 - [偶部实位置与两枚平方根](results/R940-the-even-cartesian-position-and-two-square-roots-determine-an-exchange-motion.md)。三镜交换、偶部浸入时固定g整钟只余偶场及至多四支闭性，镜边横向奇一喷消；奇偶分开改动，两端张量差逐步严格线性。
 - [整钟正转及横向实速](results/R940-a-common-positive-turn-and-the-actual-transverse-speed-in-the-eleven-change-position-fields.md)。十一补导出的新实位，腰上整张量完全同，真率(.004999,3.339596)、平面管≥.2994、轴增>.8964553；整盘一次接入仍有293 ppm采样峰。
 - [十一补实物三镜全弧校准](results/R940-calibrating-the-three-complete-mirror-arcs-on-the-macroscopic-eleven-patch-motion.md)真整钟保双宏、管与精确镜网张量，定靶余盘尚缺。
