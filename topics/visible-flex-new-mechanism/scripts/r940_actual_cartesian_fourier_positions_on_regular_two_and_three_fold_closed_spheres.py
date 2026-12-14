@@ -482,6 +482,27 @@ def solve(model,z,target,stage,out):
   if cfg.get('max_seconds') and time.monotonic()-START>=cfg['max_seconds']:break
  rr,stats,ctx=model.metric(z)
  return z,stats,accepted
+
+def metric_spectrum(model,z):
+ rr,stats,ctx=model.metric(z)
+ weights=np.ones(model.nt);weights[[0,-1]]=.5;weights*=2/(model.nt-1)
+ count=2*model.M+2
+ blocks=[]
+ for j,kind in enumerate(['cos','sin','cos']):
+  a=rr[j*model.ns:(j+1)*model.ns].reshape(model.nr,model.nt)
+  ang=np.array([angular(model.theta,kind,model.mode*n,0) for n in range(count)])
+  coefficients=a@(ang*weights).T
+  if kind=='cos':coefficients[:,0]*=.5
+  peaks=np.max(abs(coefficients),axis=0)
+  order=np.argsort(peaks)[-14:][::-1];rows=[]
+  for n in order:
+   ix=int(np.argmax(abs(coefficients[:,n])))
+   rows.append(dict(frequency=model.mode*int(n),coefficient=float(coefficients[ix,n]),
+       x=float(model.x[ix]),rho=float(model.rho[ix])))
+  blocks.append(dict(equation=j,kind=kind,modes=rows))
+  log('CART_METRIC_SPECTRUM',equation=j,kind=kind,modes=rows)
+ return dict(stats=stats,blocks=blocks)
+
 def main():
  cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(parents=True,exist_ok=True)
  assert not(cfg.get('free_meridian_average') and cfg.get('fixed_metric') is not None)
@@ -515,6 +536,12 @@ def main():
   cfg['marker_sign']=float(np.sign(model.raw_chord(z))) or 1.;model.marker_sign=cfg['marker_sign']
  if cfg.get('preserve_chord_window_fraction'):
   q=model.chord(z);d=abs(q)*cfg['preserve_chord_window_fraction'];cfg['chord_window']=[q-d,q+d]
+ if cfg.get('metric_diagnostic_only'):
+  check=Cartesian(cfg,ref,knots,True)
+  data=metric_spectrum(check,z)
+  path=out/'metric-spectrum.json';path.write_text(json.dumps(data,indent=2))
+  log('CART_COMPLETE',sha=sha(path),seconds=time.monotonic()-START,memory=memory())
+  return
  init=model.metric(z)[1]
  save_state(model,z,-1,out,dict(stats=init))
  checks(model,z)
