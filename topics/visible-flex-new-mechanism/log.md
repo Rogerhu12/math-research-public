@@ -249,3 +249,5 @@
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_a_second_local_focal_field_with_fixed_axis_controls_and_buffered_principal_rows.py` 在第2和7时段原紧支法场上保留轴足，再叠加主率细修正。
 
 - 2026-12-14 08:55:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 [固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同一g静态实际误差.6964→.06538→.007534→.002717→.0008862 ppm，幅.0299847、四标.05994；零正则仍有径向残差，继续精化。宏幅、换像与全时仍缺。三参数56频及精确Gauss72频、单系数96频小步均在续。整族严证基准见D节。
+
+- 2026-12-14 08:56:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 保持第9固定g、28谐波、幅度窗不变，只二分余峰所在三组径向区间，沿用零正则并收紧实际位置积分容差；接8.86199e−10状态继续精化。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
