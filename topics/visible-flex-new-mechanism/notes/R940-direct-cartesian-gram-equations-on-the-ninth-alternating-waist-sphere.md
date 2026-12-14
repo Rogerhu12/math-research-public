@@ -353,3 +353,17 @@ The new .103 refinement increases the position frequency cutoff to 32 and bisect
 [Meridian-mean source](https://github.com/Rogerhu12/math-research-public/blob/e10605ce7bd05f0b053749365e1c0adf8a52f113/topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/e10605ce7bd05f0b053749365e1c0adf8a52f113/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49306369294 changes only the meridian target coefficient to the full physical angular mean and keeps the old angular radius. Exact Fourier averaging agrees with the independent trigonometric samples within 1.56e-15. At true chords .073/.074/.075/.077, after 32 accepted corrections each, the independent actual errors are respectively **.005491446296856175, .010934096073000887, .016280988890393644, .036758272536907555 ppm**. The .077 focus is .8414767408338968, radius 1.0719929727548971. This supports removing the finite meridian-profile restriction. It is not a frozen-metric convergence test.
 
 The .077 state is `698cacf9b28c8ff21d82f61d2fbce8fd146656faed94ea1de585d5f59f7b177f`. The next .080 request has only one correction at the checkpoint and reaches .07718750000000002 with 28.246492764338882 ppm, so it is unfinished. Report `5aeab7ed167e071ca26a9b82ba5d70adf45e189df4caa7dbb19a1c616d3361de`; archive 16766296347 SHA-256 94b36d5f17472659ca3b8c9beb386b9bf8fb57c4852ff2745063b095cd697ac8. Runtime 2430.789 seconds; memory 5152 MiB. The full two-mean quadratic branch now has the farther .099 sub-ppm state; the iteration counts differ, so these final errors are not a matched-cost comparison of the two parameterizations.
+
+## 2026-12-14 15:29 UTC：同一固定度量、全部粗径向段精确二分后为 $8.06533\times10^{-12}$
+
+原生运行 **49314695235**（源提交 **5d8b98e464a859a3fa4987bedbc11683ee148d54**）已完成。输入是上节同一固定度量、同一非零弦的实际 Cartesian 位置，不改四个参数
+$(-.024804483503863144,.000003159077252478794,.018593234954351723,-.00001563263259224231)$。
+保持 $M=30$、极端 12 项，将余下长度大于 $.004$ 的径向段用 Boehm 插结精确二分；结点表从 492 增至 601（增加 109）。重建前后原始样条系数差 $4.34\times10^{-19}$，位置及一、二阶径向 jet 差分别 $1.735\times10^{-17},1.706\times10^{-15},2.161\times10^{-12}$，真实弦未变。这是同函数的嵌套表示，不是更换比较度量或重新拟合初形。
+
+24 次迭代中接受 18 次；最终独立网三项实际 Gram 的相对谱峰为 **$8.065326184692759\times10^{-12}$**，RMS $2.9041108920\times10^{-13}$，峰在 $x=.44596766641050345,\theta=\pi/2$。工作网峰 $8.2397422219\times10^{-12}$。前级独网 $2.9111824063\times10^{-11}$ 再下降约 3.61 倍，**仍未过此次 $5\times10^{-12}$ 求解门**。真实弦为 $.05128113209030327$，半径 $1.0429385933111475$，细网焦比 $.8055135807719578$，径向支撑比 $.5631725528807178$；这些仍是网格检查，不替代连续域管半径证书。
+
+最终残差角 Fourier 诊断再次表明主要瓶颈为低角频的径向逼近：第一方程频率 2 的最大系数 $5.57698\times10^{-12}$ 位于 $x=.4427293$，频率 4 为 $-1.32448\times10^{-12}$；混合方程频率 2 为 $-6.09655\times10^{-12}$，在 $x=.9368353$；第三方程频率 2 为 $8.73019\times10^{-13}$。频率 60–66 的主要系数约 $10^{-13}$。最后数步线搜索已缩至很小步长，继续在原空间重复普通迭代没有充分理由。下一次针对这些径向段精确嵌套，或在达到内存上限时改用按径向块组装正规方程。
+
+本次 1917.12 秒，内存峰 **14294 MiB**；此资源事实限制了下一次全局加密，不能忽略。输出状态 SHA256 **b83ece94e538b7959fd46c86dd2d5ba348ca8cff3c09dd2845779470cf45ffdd**；报告 SHA256 **86ff3a2f56c4ec8cd3cf192ab2519f76acf6453c27ef5417bcf3a159ec3c46bd**。临时工件 16773816372，ZIP SHA256 **52c4935d07280549ce3734fc8425917eb702dd68b407878d03f59184306748ea**，仅用于继续计算；仓库保存脚本和参数，不保存可再生大数组。
+
+本条只补强固定 $g$ 的小弦实际位置收敛链。它没有宏观材足位移，也没有真换像整时族，故不算 README 完成。

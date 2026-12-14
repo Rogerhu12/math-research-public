@@ -193,3 +193,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 15:28:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。定Hermite靶三镜开值，四量一变联解和实物重校后三独网峰74.289 ppm。接积分斜率与宽位窗，更新本题角投影工流。
 
 - 2026-12-14 15:30:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。固定五姿实位和旧Hermite靶，材图校正后六采独测过72.8，九采仍89.62且四姿同峰；接靶插值与时结联动。
+
+- 2026-12-14 15:30:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md)：完整角平均两度量系数的C2真弦已至.099、实际.70895 ppm、细网焦比.891；.103为1.57594 ppm，正加密并修正，尚非宏幅。固定同g小弦已8.066e−12，继续修正低角频径向峰，未过5e−12门。[早前同g与自由g](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md)保留原记录；真换像仍缺，整族界见C节。
