@@ -355,3 +355,5 @@ B · 两张实余盘独立边界价 .119649→.035333，法管超限；固定圆
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_bivariate_interval_jets_of_the_corrected_physical_quartics_on_the_exact_combined_knots.py` 保留全部八段实际位置，以全部真实径角结点和直接实际位置幂级数试全时双主率区间。
 
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_all_eight_corrected_quartics_on_every_spatial_knot_and_both_principal_curvatures.py` 保留全部八段实际位置，对全部 1080 角面逐一核验同一实改运动的两号主率。
+
+- 2026-12-14 09:52:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。四十区间12240配格及焦界全过，79 ppm尚欠110/76一格至多80，续独核。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
