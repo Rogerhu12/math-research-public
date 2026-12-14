@@ -77,6 +77,8 @@ class Profile:
         self.slope=self.Z/np.maximum(self.B,1e-14)
         self.outer_slope=(self.Z+R*self.G)/np.maximum(self.B+R*self.H,1e-14)
         assert self.h>abs(self.cx)+.001
+        assert self.B.max()<.831 and self.Z.max()<1.65 and abs(self.cx)+self.h+L<2.24
+        assert np.all(self.B*self.H+self.Z*self.G>.226)
         assert np.all(np.diff(self.slope)>0) and np.all(np.diff(self.outer_slope)>0)
 
     def plate_delta(self,X):
@@ -142,7 +144,9 @@ class Profile:
                 inside=norm(self.plate_delta(m[:,None]*t))<RP
                 low=np.where(inside,m,low);high=np.where(inside,high,m)
             probe=((low+high)/2)[:,None]*t
-            delta=self.plate_delta(probe);N2=unit(delta)
+            delta=self.plate_delta(probe)
+            assert np.min(norm(delta))>.224
+            N2=unit(delta)
             X2=probe-delta+RP*N2
             valid=self.outside_outer(X2+R*N2)
             X[k[valid]]=X2[valid];N[k[valid]]=N2[valid]
@@ -195,9 +199,12 @@ def energies(a,sigma,size):
         chord=norm(n-n0)+2*pe/np.maximum(rad-pe,.01)+1.e-9
         angle=np.where(chord<.1,1.0005*chord,PI)
         angle+=(lam[i+1]-lam[i])/2+cs(lam[i])*(PI/na)/2+1.e-9
-        M=np.minimum(MAXRAD,(rad+pe)*np.exp(np.minimum(10.,MAXRAD*angle/KER)))+1.e-8
+        power=MAXRAD*angle/KER+1.e-10
+        multiplier=np.where(power<.5,1/(1-np.minimum(power,.5)),1.e6)
+        M=np.minimum(MAXRAD,(rad+pe)*multiplier)+1.e-8
         # rho' <= rho^2/KER globally, or log(rho)' <= MAXRAD/KER.
         c0=np.sum(n0*N,axis=1)-ne-2*pe/np.maximum(rad-pe,.01)-1.e-8
+        assert np.min(c0)>.05
         base=np.maximum(KER/M,np.sqrt(np.maximum(0.,c0*c0-2*(1+M/RR)*angle)))
         base=np.maximum(KER/M,base-1.e-7)
         errN=ne+M*angle/(RR*base)+1.e-8
