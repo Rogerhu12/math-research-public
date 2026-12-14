@@ -257,3 +257,18 @@ $$
 | 23 12 10 自由 | .300621 | 1570,1503,1433 | .001465 | .010613 | 58187cd13bbc01db62cd5aaddb06f4392a4565d4b7dde13a2f22fc8176cd7efb |
 
 实际冻结支在第二步得到 $1455.4145$ ppm、材幅 $.3009068$、柱余 $.0008965$、焦余 $.010799$。再加压虽降谱误，柱和焦均失去正余量。自由支第三步 $1433.4119$ ppm、极高余 $.64247$，其空间检查网全时三余均正。最大离散谱误在 $(a,t,q)=(.6854274,1.2610426,.4039191)$，这里 $a$ 是有号时间。冻结支的 peak 字段按自由时间均值定位，不能作为冻结误差峰位置。空间仍只在分离网验证，尚未有全位置管或一 ppm 结论。
+
+## 第十一组固定端点度量的四重对称中间姿态
+
+[Run 49226541515](https://github.com/Rogerhu12/math-research-public/actions/runs/49226541515) 的[原生脚本](https://github.com/Rogerhu12/math-research-public/blob/3ee502f03b9796581f68f142a9167e53a0d4b5f3/topics/visible-flex-new-mechanism/scripts/r940_a_fourfold_middle_probe_of_the_true_eleventh_opposite_metric.py)重算[第十一组](../results/R940-exact-opposite-metrics-with-a-true-full-tube-and-a-simultaneous-macroscopic-displacement-on-the-eleventh-sphere.md)射击解。取未扰动的 $b=0$，以两端的精确共同度量 $g_e=g_X+e^2dV^2$ 作为定靶。每个 $e$ 分别拟合一张有赤道镜和四重旋转的球。直接在原 $X$ 上加位置场。水平两分量用 $\cos((2i+1)\theta)$ 与 $(-1)^i\sin((2i+1)\theta)$ 共系数，竖直用 $\cos(2i\theta)$ 且 $i$ 偶。极与腰按脚本绑二喷。子午四次样条在 $t=(\pi/2)(\xi+.08\sin(\pi\xi))$ 打等 $\xi$ 结。每段训练五点，角在 $[0,\pi/4]$ 取 $2m+2$ 点。另以每段十一点加赤道及角 $3m+5$ 点查谱范和最大绝对主曲率。
+
+从 $e=.04$ 续到 $.369$，每步先用 $10^{-6}$ 正则至多十五次，再用 $10^{-8}$ 至多二十次。焦罚权 $c$ 乘超过 $4.64$ 的绝对主曲率部分再除五。在 $e=.369$ 固定度量，把靶正交架上 Gram 残差乘 $\sqrt{1+\beta\|\mathrm{res}\|_F^2}$，依次用 $\beta=10^4,10^6,10^8$ 各至多二十二次。下表列未加压的小幅和末幅，再列末幅加压末步。摘要按同次运行十四次续步和三次加压各自终值的系数小端 binary64 顺序串联。
+
+| 子午段 $m$ $c$ | 小幅 ppm | 末幅 ppm | 末幅焦率 | 加压 ppm | 加压焦率 | SHA-256 |
+|---|---:|---:|---:|---:|---:|---|
+| 36 8 0 | 90.60 | 35749.1 | 15.761 | 23942.7 | 15.412 | 913adedeb4035f3a0bb92ca5d4e51c55f30045dcc7178d9e8a6b9bbb4b9b596d |
+| 60 12 0 | 9.02 | 57650.7 | 38.954 | 36463.1 | 40.213 | ac2500e7adc03a93f30d7e6728c4b754f0426ce276d4d5138722f654e4b075f2 |
+| 60 12 0.6 | 9.02 | 65865.6 | 4.932 | 36539.7 | 26.336 | 994d7b153b549649a1a5062a68253890667703081a535d8e431002f4d9b6c32e |
+| 84 16 0.6 | 1.80 | 85538.9 | 5.068 | 42494.2 | 45.738 | 469144330b460350513bba17cdecb91b464a34ac67580afd99e4f2dd25e938b8 |
+
+小幅最细例约 $1.8$ ppm。末幅同例在焦罚下仍超过八万 ppm，继续压谱误后曲率也大幅越界。以上均是有限网试算，不能排除孤立中间解。对连接两端的连续族，另有[正片反号的严格障碍](../results/R940-an-elliptic-sign-reversal-excludes-the-eleventh-connection-and-bounds-the-ordinary-affine-mode-by-one-quarter.md)，其证明不使用本节试算。
