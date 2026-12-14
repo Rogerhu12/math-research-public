@@ -1,0 +1,17 @@
+name: Certify the hard disk on the entire protected spindle receiver
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_price_the_preserved_entire_hard_disk_against_the_full_spindle_receiver.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  hard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip -q install python-flint
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_price_the_preserved_entire_hard_disk_against_the_full_spindle_receiver.py

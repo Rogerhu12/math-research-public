@@ -7,6 +7,10 @@ ctx.prec=144
 
 def q(n,d=1000):return arb(n)/d
 def join(a,b):return a.union(b)
+def root(x):
+    lo=x.lower()
+    hi=x.upper()
+    return join(lo.sqrt() if lo>0 else arb(0),hi.sqrt() if hi>0 else arb(0))
 def unit(x):return x.intersection(arb('0.5 +/- 0.5'))
 def pos(x):
     if x<0:return arb(0)
@@ -35,16 +39,16 @@ def source(aa,bb,vl,vh,side):
     a=q(660)+q(340)*join(arb(aa)/N,arb(bb)/N)
     v=vcut*join(arb(vl)/N,arb(vh)/N)
     xx=a*(hard/a).cos();half=a*(hard/a).sin()
-    h=pos(pos(A*A-half**2+q(30)**2).sqrt()-R2)
+    h=pos(root(A*A-half**2+q(30)**2)-R2)
     if side==0:
         z=join(height(bb,vl)[0],height(aa,vh)[1])
-        nz=unit(a*v.sin());nx=unit(1-nz**2).sqrt()
+        nz=unit(a*v.sin());nx=root(1-nz**2)
         b=a*v.cos()+r*nx;Z=z+r*nz
     else:
         fixedz=join(height(bb,N)[0],height(aa,N)[1])
         init=a*vcut.sin();tip=a*vcut.cos()/(1-init**2).sqrt()
         nz=unit(init+(1-init)*join(arb(vl)/N,arb(vh)/N))
-        nx=unit(1-nz**2).sqrt()
+        nx=root(1-nz**2)
         b=(tip+r)*nx;Z=fixedz+tip*(nz-init)+r*nz
     return a,xx,h,nx,nz,b,Z
 
@@ -53,7 +57,7 @@ def test(a,b,v,w,j,k,side):
     c=-1+2*join(arb(j)/N,arb(k)/N)
     dy2=unit(1-c**2)
     x=rad*c;dx=x-x0
-    proj=pos(dx**2+z**2).sqrt()
+    proj=root(dx**2+z**2)
     gap=pos(proj-h)
     dist=rad**2*dy2+gap**2-L2**2
     if dist>0 or dist<0:return 1,2.
