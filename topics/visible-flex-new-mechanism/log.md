@@ -97,3 +97,4 @@
 - 2026-12-14 21:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [十一补实球开网](results/R940-a-flat-open-grid-on-one-thick-macro-motion-with-all-six-axis-feet-preserved.md#the-calibrated-eleven-region-physical-input)。全三镜及交点开带严格同一实姿度量，全球<.00346，管≥.298648、材>.300146D兼像正。余盘需真解。
 
 2026-12-14 21:23 UTC：另选实际H1=dZᵀdZ（原真71+固定594e−9两块位移），以D205 .299首姿为起点，独立80角14783位置系数求完整首姿。保持同H1、R和轴标，640×9参加全曲率约束、800×11另验；与旧570均值g分开登记。输入、SHA、公式见 notes/R940-one-fixed-actual-repaired-middle-and-the-larger-reach-initial-sphere.md。
+- 2026-12-14 21:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_full_area_and_support_responses_after_calibrating_the_eleven_change_movie.py)。十一补三弧实标后真实全域面积差及五个内盘带微扰响应，双极入口用真实五次位置径导外推，测各峰、管余、初径余。
