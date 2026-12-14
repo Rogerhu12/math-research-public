@@ -82,3 +82,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 14:27:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [实方向联压后的同一整球](results/R940-simultaneous-physical-corrections-from-the-matched-material-directions-on-the-sixteen-region-sphere.md)。改两端且联动逐结二喷。整球同一靶仍过75.75 ppm，另在97和110共100对全时过75.5。 续全域位置和曲率。
 
 - 2026-12-14 14:29:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 从三合格真实.073/.074/.075状态作二次预测；预测超真实Gram或曲率门则缩弦并把原目标排回，输入搜索用.25ppm停步，同g精化仍5e−12。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
+
+- 2026-12-14 14:30:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。固定Hermite靶加倍角网仍漏径峰，1200×7独测时刻30由84.99073变87.08140，未接受为最优。
