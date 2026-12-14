@@ -107,3 +107,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 14:38:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [61线四向必付75.5333296 ppm](results/R940-four-directions-on-the-material-line-61-forced-the-joined-update-and-a-second-contact-remains-at-71.md)。整块跨界实改已穿过，现71边仍须75.2754578，49边须74.4570804。 续全域位置和曲率。
 
 - 2026-12-14 14:39:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。47≤j<75径73至78整168对原物＋55、66八场，开放49/61/71三线，全组按下降阈值累积方向联价。
+
+- 2026-12-14 14:44:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。定靶径向八点训练的五姿独网峰75.93973，时30、v=.42，均有正焦余。每网重算面积校正，未作全域结论。

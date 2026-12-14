@@ -65,3 +65,32 @@ There are 19266 coefficients. Use 960 angular intervals and four meridian points
 | retained.npz | 2b14b6a66a5f57cf6b23b846cf65aea1d4ccddbd8439b1e86537a5502ea2f7fb |
 | retested.npz | d8075339a8c4badd79740f109f61424b70e7a6f6b25b0824567e755e3a993305 |
 | Tables | 58fd3c3dc60dd532e18a6223a78f53d3131a174b1433308e88856a6737059776 |
+
+## Radial refinement on all 102 intervals
+
+[Script](../scripts/r940_retain_the_radial_middles_of_all_102_true_meridian_intervals_under_one_hermite_metric.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/9a9028f0e415e40ebe3a893ab03063ee5399b3cc/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 9a9028f0e415e40ebe3a893ab03063ee5399b3cc, [run 49306635319](https://github.com/Rogerhu12/math-research-public/actions/runs/49306635319), job 151712735450. At the training stage this run retains the four original radial sites and adds four intermediate ones, with 960 angles. The largest independent test falls to 75.93973 ppm. It occurs at clock 30 and $v=.42$, at a different latitude from the 87.08 ppm peak of the two-centre run. At clock 35 the two finer angular tests already see nearly the same secondary peak next to the waist. All listed focal margins are positive. As in the previous test, the scalar area correction is re-evaluated on each test grid. These are five sampled positions under an unchanged metric, with no bound between the clocks or off the sampled labels.
+
+| Clock | Angles | Radial sites | ppm | $v$ | $\phi$ | Focal margin | Movement | Slope |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 720 | 5 | 75.15863 | 0.9376000 | 0.1025381 | 0.0001595 | 0.00002220 | 0.00068356 |
+| 30 | 720 | 5 | 75.68165 | 0.4256600 | 1.1366457 | 0.0003392 | 0.00003323 | 0.00077105 |
+| 35 | 720 | 5 | 74.29628 | 0.4156000 | 0.4406956 | 0.0002456 | 0.00003516 | 0.00077138 |
+| 54.5 | 720 | 5 | 68.41332 | 0.2855400 | 0.8661196 | 0.0079483 | 0.00005191 | 0.00116255 |
+| 60 | 720 | 5 | 63.71297 | 0.2855400 | 0.8661196 | 0.0103226 | 0.00005249 | 0.00146825 |
+| 0 | 1200 | 7 | 72.21672 | 0.3702357 | 0.0615229 | 0.0001607 | 0.00002221 | 0.00068357 |
+| 30 | 1200 | 7 | 75.93973 | 0.4200000 | 1.1296644 | 0.0003392 | 0.00003323 | 0.00077113 |
+| 35 | 1200 | 7 | 74.85423 | 0.0020000 | 0.0759218 | 0.0002465 | 0.00003516 | 0.00077134 |
+| 54.5 | 1200 | 7 | 62.81940 | 0.2869000 | 0.8665560 | 0.0079471 | 0.00005191 | 0.00116909 |
+| 60 | 1200 | 7 | 61.23675 | 0.1256714 | 1.0642145 | 0.0102627 | 0.00005259 | 0.00147785 |
+| 0 | 1920 | 4 | 71.38273 | 0.0210000 | 1.0038370 | 0.0001660 | 0.00002221 | 0.00068357 |
+| 30 | 1920 | 4 | 75.47646 | 0.4200000 | 1.1298280 | 0.0003392 | 0.00003323 | 0.00077116 |
+| 35 | 1920 | 4 | 74.74596 | 0.0020000 | 0.0760854 | 0.0002541 | 0.00003516 | 0.00077133 |
+| 54.5 | 1920 | 4 | 58.32655 | 0.1770000 | 0.0024544 | 0.0079474 | 0.00005191 | 0.00116717 |
+| 60 | 1920 | 4 | 57.52780 | 0.1770000 | 1.5683420 | 0.0102240 | 0.00005249 | 0.00147613 |
+
+| Object | SHA-256 |
+|---|---|
+| Archive 16765205966 | 5013cdf765386d776eb200234380a591e9b37678b91e1d244426701e84fbd18e |
+| retained.npz | cb26148ed2d59aadae34d4fbfdeac04b407581c646bdfccb51f8e6d37575206e |
+| retested.npz | 3b3fc93a76fd972e06dc710d066ccd0eff706aaea66699c18d4235536f1ee21e |
+| Tables | 2d4cb94fca242f80df60b88995841088cf6a3de3d1ce1eaa0764304ca0724ecb |
