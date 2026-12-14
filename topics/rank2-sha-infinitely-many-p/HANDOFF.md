@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：39e1a454299befd6d5137f6aea54fe2e4c85af75
+最近读过的提交：a1b367daefa14236d84162b4eef73d102e3aab5b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -49,10 +49,6 @@ R3776、3780 已证明固定定标一动机必须容纳两个原有理点方向�
 
 ## 新增数学结论
 
-### R4124：One unprojected theta product gives both the crossed first derivative and the equal-weight adjoint derivative for two rank-two Fermat cubics
-
-同一真实未投影 theta 积同时实现两条 Fermat 曲线的交叉原导数及等权 adjoint 导数，p 删除与范数逆扭逐项相符。[完整证明](results/R4124-one-unprojected-theta-product-gives-both-the-crossed-first-derivative-and-the-equal-weight-adjoint-derivative-for-two-rank-two-fermat-cubics.md)。
-
 ### R4128：A cubic character of one projective line computes the full tame trace in the rank-two Fermat derivative
 
 实际全部驯迹化为一条有限射影直线上的三次角色，原四 Fourier 壳成为一条明确整数范数壳及其完整边界。[完整证明](results/R4128-a-cubic-character-of-one-projective-line-computes-the-full-tame-trace-in-the-rank-two-fermat-derivative.md)。
@@ -80,3 +76,7 @@ E41 的整个原旧交数由一条 Bernoulli 行与三个指定权一除数乘�
 ### R4140：The full four-shell projector is an exact three-colour ordinary edge measure for both rank-two Fermat cubics
 
 两条固定 Fermat 曲线的整个四壳普通投影精确压成三色的一父边测度；全部轴、常数质量和旧条件均已保留并消去。[完整证明](results/R4140-the-full-four-shell-projector-is-an-exact-three-colour-ordinary-edge-measure-for-both-rank-two-fermat-cubics.md)。
+
+### R4144：One common unit logarithm against two fixed finite quaternionic functions gives the original Fermat derivatives
+
+两条固定 Fermat 曲线的完整原导数成为同一单位对数对两个固定有限四元表的积分，旧颜色随意改变的自由度已消除。[完整证明](results/R4144-one-common-unit-logarithm-against-two-fixed-finite-quaternionic-functions-gives-the-original-fermat-derivatives.md)。
