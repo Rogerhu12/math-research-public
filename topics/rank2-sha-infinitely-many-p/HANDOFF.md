@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：d064538c6fca0e135fb61733bc368b8790619b58
+最近读过的提交：c8012010699a2262fde252d55db01f8be768dc79
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -43,10 +43,6 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 
 ## 新增数学结论
 
-### R3458 — A common small-height full minor on each true norm shell for the original CM function and a single native reading of rank-zero determinants
-
-原函数的每条真实范数壳有对指定约化同时非退化的小高度满阶子式，固定 Gauss 投影只读一次原二阶符号。[完整证明](results/R3458-a-common-small-height-full-minor-on-each-true-norm-shell-for-the-original-cm-function-and-a-single-native-reading-of-rank-zero-determinants.md)。
-
 ### R3462 — One fixed full rational modular-symbol minor occurs with every prescribed angular pattern at split primes of every auxiliary Galois field
 
 同一固定低高度整数原模符号满阶子式可置于任意研究素数角图样，并可保持任意辅助域的相容 Frobenius 分支。[完整证明](results/R3462-one-fixed-full-rational-modular-symbol-minor-occurs-with-every-prescribed-angular-pattern-at-split-primes-of-every-auxiliary-galois-field.md)。
@@ -54,3 +50,7 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 ### R3836 — A fixed rational Betti cycle and two elliptic Dedekind factors for the actual prime-conductor second modular symbol
 
 固定有理 Betti 周期以两枚真正椭圆 Dedekind 因子读取原素导子二阶模符号，中心化权消去端点零频。[完整证明](results/R3836-a-fixed-rational-betti-cycle-and-two-elliptic-dedekind-factors-for-the-actual-prime-conductor-second-modular-symbol.md)。
+
+### R3840 — Fixed smoothing of both elliptic Dedekind entries and the relative Gersten symbol in the original quadratic augmentation
+
+同一固定 theta 平滑把两个真实 Dedekind 因子送入相对 Gersten 符号，但绝对有限 étale Chern 在该无穷小特化严格为零。[完整证明](results/R3840-fixed-smoothing-of-both-elliptic-dedekind-entries-and-the-relative-gersten-symbol-in-the-original-quadratic-augmentation.md)。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3840（Fixed smoothing of both elliptic Dedekind entries and the relative Gersten symbol in the original quadratic augmentation）**。同一固定 theta 平滑把两个真实 Dedekind 因子送入相对 Gersten 符号，但绝对有限 étale Chern 在该无穷小特化严格为零。[完整证明](results/R3840-fixed-smoothing-of-both-elliptic-dedekind-entries-and-the-relative-gersten-symbol-in-the-original-quadratic-augmentation.md)。
+
 - **R3836（A fixed rational Betti cycle and two elliptic Dedekind factors for the actual prime-conductor second modular symbol）**。固定有理 Betti 周期以两枚真正椭圆 Dedekind 因子读取原素导子二阶模符号，中心化权消去端点零频。[完整证明](results/R3836-a-fixed-rational-betti-cycle-and-two-elliptic-dedekind-factors-for-the-actual-prime-conductor-second-modular-symbol.md)。
 
 - **R3462（One fixed full rational modular-symbol minor occurs with every prescribed angular pattern at split primes of every auxiliary Galois field）**。同一固定低高度整数原模符号满阶子式可置于任意研究素数角图样，并可保持任意辅助域的相容 Frobenius 分支。[完整证明](results/R3462-one-fixed-full-rational-modular-symbol-minor-occurs-with-every-prescribed-angular-pattern-at-split-primes-of-every-auxiliary-galois-field.md)。
