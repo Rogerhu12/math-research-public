@@ -181,3 +181,5 @@
 
 - 2026-12-14 21:58:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 首次逐格支付发现角格长度并非都不足.0064，重用已付弧长端点，输出真上界作为格间弓高代价。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
 - 2026-12-14 22:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_the_complete_positive_waist_motion_at_a_fixed_adjusted_middle_and_seventy_one_cap_intervals.py)。固定六姿联调后的实际中姿，正腰角度及横速沿全钟精确保留，逐71时段校正接盘并在两独立整钟网复算全部姿态。
+
+2026-12-14：同570真均值g的直接Gauss采样K为[−4.08971,7.28884]、R²|K|max .65015，无样本点态厚度矛盾；单姿独立式差<6.51e−15。校正一个漏乘尺度的诊断弧长字段，重跑同g。

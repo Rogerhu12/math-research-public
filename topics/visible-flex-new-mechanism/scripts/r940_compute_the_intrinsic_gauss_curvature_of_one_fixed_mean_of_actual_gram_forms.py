@@ -72,12 +72,15 @@ def main():
   v_range=[float(D.N.v[0]),float(D.N.v[-1])],K_min=record(*argmin),K_max=record(*argmax),
   peak_curvature_product=float(price.max()),top_sites=[record(*np.unravel_index(i,K.shape)) for i in top],
   axes=[record(0,0),record(0,nt-1)],waist_K_range=[float(waist.min()),float(waist.max())],
-  waist_positive_sites=len(positive),waist_sample_arclength=float(np.trapezoid(np.sqrt(total[2,0]),D.N.phi)),
+  waist_positive_sites=len(positive),waist_sample_arclength=float(D.N.C*np.trapezoid(np.sqrt(total[2,0]),D.N.phi)),
+  raw_frame_scales=[float(D.N.L),float(D.N.C)],
+  waist_absolute_K_integral=float(D.N.C*np.trapezoid(abs(waist)*np.sqrt(total[2,0]),D.N.phi)),
+  waist_signed_K_integral=float(D.N.C*np.trapezoid(waist*np.sqrt(total[2,0]),D.N.phi)),
   actual_input_K_range=actual_extrema,one_R3_surface_gauss_check=max(checks),
   symmetry_error=float(np.max(abs(K-K[:,::-1]))),fixed_metric=True,full_domain_certified=False,
   seconds=time.monotonic()-start,memory=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024)
  tag=str(cfg['az'])+'x'+str(cfg['rad']);file=Path('mean-intrinsic-gauss-'+tag+'.npz')
- np.savez(file,v=D.N.v,phi=D.N.phi,waist=np.asarray(total[:,0],float),waist_K=np.asarray(waist,float),
+ np.savez(file,v=D.N.v,phi=D.N.phi,L=D.N.L,C=D.N.C,waist=np.asarray(total[:,0],float),waist_K=np.asarray(waist,float),
           mirror0=np.asarray(total[:,:,0],float),mirror0_K=np.asarray(K[:,0],float),
           mirror1=np.asarray(total[:,:,-1],float),mirror1_K=np.asarray(K[:,-1],float))
  assert file.stat().st_size<5_000_000
