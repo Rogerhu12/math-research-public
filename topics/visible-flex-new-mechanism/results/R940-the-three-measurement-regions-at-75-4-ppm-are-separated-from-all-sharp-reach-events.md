@@ -57,3 +57,31 @@ If the strict supremum gap in (1) failed, take a converging sequence of times an
 When the endpoints are closer than $2r_*$ the [midpoint projection argument](./R940-the-reach-obstruction-for-a-fixed-metric-carries-positive-one-dimensional-measure.md#the-non-diametric-contact) gives the whole shorter ball arc on the sheet. This arc has curvature $1/r_*$ in the surface normal direction at both ends, contradicting the focal inequality at the endpoint in $K$. At distance $2r_*$, the two outward surface normals are opposite because the open ball lies in one component of the complement and has the same side at both smooth contacts. Both normals would have positive scalar product with $L$ applied to the same center, which is impossible. This proves (1). The same compactness argument applies to endpoints tending to $K$.
 
 The argument concerns the minimum reach over **all** times. It does not compare every individual pose's own sharp radius with the strain at that pose, and transferring the gap to a new minimizing sequence would require further estimates.
+
+## The near-limiting label still requires more than 72.9366 ppm
+
+Use [the pointwise derivative reconstruction](../scripts/r940_enclose_the_three_actual_gram_entries_on_every_link_at_a_near_limiting_focal_point.py) at efa34bcb6cd6b1c0380eb05ac8a6ec38ab7f60ea with [its own workflow](https://github.com/Rogerhu12/math-research-public/blob/efa34bcb6cd6b1c0380eb05ac8a6ec38ab7f60ea/.github/workflows/angular-projection-at-seventeen-spheres.yml). [Run 49345479482](https://github.com/Rogerhu12/math-research-public/actions/runs/49345479482), job 151851998090, restores exactly the previous physical positions. Archive 16786447504 has SHA-256 8a253489cac34f715f55be6e65a743134b08e652567ee6ee292300c517ec5ed8 and global-gram.json has SHA-256 da56f0927dbac5e678816fedbcc0f952092317faba1ebae40beef58c8fd2c9c4.
+
+At the initial focal witness $j=85,k=53$, angular coordinate $-1$ and radial Bernstein parameter $9/20$, keep the same two columns of the focal calculation. The second column has an angular sign reversal on the reflected time portion, and the exchange of Cartesian axes on that portion preserves the Gram matrix. The two column scales are fixed at this label. The three entries of $G_t$ satisfy the following outward bounds.
+
+|Entry|Initial value within $10^{-13}$|All 142 links|
+|---|---:|---:|
+|$G_{11}$|.5019275925286|[.50192610786, .50199874141]|
+|$G_{12}$|.0957913916320|[.09576174772, .09580651652]|
+|$G_{22}$|.7384092559194|[.73834108297, .73843689038]|
+
+For temporal Bernstein columns $D_i$ of common degree $n=1$ or $3$, the coefficient at $r$ of their Gram matrix is
+$$
+ \sum_{i+j=r}\frac{\binom ni\binom nj}{\binom{2n}r}
+    \frac{D_i^TD_j+D_j^TD_i}{2}.
+$$
+The run forms all coefficients by interval arithmetic, subdivides each true time link six times dyadically and takes the largest upper bound of $\|G_0^{-1/2}G G_0^{-1/2}-I\|$ over the resulting controls $G$. Convexity bounds the whole motion. The actual final value gives the other side. The full supremum relative to the initial pose is between 143.4285224557 and 143.4285224558 ppm.
+
+Number the actual knots from $0$ to $142$. At the same label the two true knots $142,1$ give
+$$
+ \lambda=\lambda_{\max}(G_1^{-1/2}G_{142}G_1^{-1/2})
+           >1.0001458839050432 .
+$$
+Thus **any** one positive comparison at this label requires error at least $(\lambda-1)/(\lambda+1)>72.93663238\cdot10^{-6}$, by testing the two opposite inequalities in a maximizing direction. For the four nearby cell centers $(84,53),(85,53),(85,52),(85,54)$ the pairs of knots $(142,1),(140,1),(140,8),(0,142)$ likewise give separate lower bounds $73.2185,73.1764,71.4194,72.2537$ ppm, rounded down.
+
+In particular, even if the comparison metric is free, leaving every first derivative unchanged through all times near this label prevents 1 ppm. This calculation alone does not locate a point attaining $r_*$, nor does it exclude material remapping there.
