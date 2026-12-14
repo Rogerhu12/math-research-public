@@ -31,7 +31,7 @@
 
 [各姿任意仿射改形及同一度量的联合应力](results/R940-simultaneous-ambient-affine-fits-and-common-metric-stresses-on-the-closed-motion.md)。三镜m姿最优误差由≤3m项混合决定。四十区间实物九姿任意仿射后仍>74.93 ppm，1 ppm须另改导数>36.965 ppm。 续三轴及非仿射实改。
 
-[四十区间真端标及四价](results/R940-a-four-direction-test-and-the-true-endpoint-budget-on-the-40-span-closed-motion.md)。半弦增量>.896484760639，任意共靶误>77.64180913 ppm。同点连续时间任两价<77.60，四价严格更强。 待全域焦与谱证。
+[四十区间全时低于79 ppm](results/R940-a-four-direction-test-and-the-true-endpoint-budget-on-the-40-span-closed-motion.md)。三镜全闭球、同一光滑靶，管≥.298672、材>.300157D且像正。任靶>77.64180913 ppm，同点任两价<77.60。
 
 [联优物全时低于85 ppm](results/R940-a-free-common-tensor-on-the-entire-79-target-motion-and-two-enclosed-physical-prices.md)。同一光滑靶保全族，任靶>84.24559582，管≥.2986651，材>.30008D且像正。 续更大位置改形。
 
