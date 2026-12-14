@@ -327,3 +327,5 @@
 
 - 2026-12-14 23:53:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 按真实弧长重标两层首姿，腰周速浮点一致但径向一函数全帽复网210.850ppm。 notes/R940-the-actual-142-link-position-solves-on-the-fixed-repaired-middle.md。
 - 2026-12-14 23:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [负鞍双镜脚保各姿完整二喷且固定真实比较面](results/R940-retaining-all-axis-two-jets-and-a-realized-reference-on-exact-saddle-disks.md)。两镜交脚同一喷Gram且K相同为负时，在给定单侧正则性下，可C²任小修到固定正宽盘内完全保指定H，轴二喷逐姿保留，二阶改变量O(r)、谱O(r²)。固定锚姿、已有严格全局管与两宏均可保，未给全盘闭合。
+
+- 2026-12-14 23:54:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 D D238横腰两度量行与实际周长同时加入第三真位场。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。

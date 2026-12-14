@@ -1,8 +1,8 @@
-name: Match the moved waist to true arclength and retest the angular chart over both caps
+name: Constrain the waist arclength and its full differential in the physical correction
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_a_true_arclength_waist_on_both_physical_caps_with_a_radial_material_interpolation.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_the_actual_arclength_and_both_columns_of_the_waist_in_the_joint_physical_iteration.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -55,7 +55,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_all_angular_quarter_knots_in_the_coupled_true_interior_height_and_full_inverse_material_chart.py
             /topics/visible-flex-new-mechanism/scripts/r940_a_fixed_hermite_reference_for_both_material_coordinates_including_the_last_polar_span.py
             /topics/visible-flex-new-mechanism/scripts/r940_external_grid_storage_for_twelve_nested_pressure_grids_and_a_single_physical_trajectory.py
-            /topics/visible-flex-new-mechanism/scripts/r940_a_true_arclength_waist_on_both_physical_caps_with_a_radial_material_interpolation.py
+            /topics/visible-flex-new-mechanism/scripts/r940_the_actual_arclength_and_both_columns_of_the_waist_in_the_joint_physical_iteration.py
             /topics/visible-flex-new-mechanism/scripts/r940_both_the_original_meridians_and_the_new_turning_knots_in_one_physical_pose.py
             /topics/visible-flex-new-mechanism/scripts/r940_the_signed_waist_and_the_product_of_the_two_real_curvatures_against_the_fixed_middle.py
             /topics/visible-flex-new-mechanism/scripts/r940_fix_the_symmetric_cubics_with_zero_center_derivatives_and_reprice_each_material_chord.py
@@ -184,14 +184,14 @@ jobs:
       - name: Evaluate the true position and curvature extension
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_a_true_arclength_waist_on_both_physical_caps_with_a_radial_material_interpolation.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_the_actual_arclength_and_both_columns_of_the_waist_in_the_joint_physical_iteration.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json
 
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: reparametrized-physical-waist
+          name: complete-waist-and-length
           path: |
-            waist-chart.npz
+            belt-three.npz
           retention-days: 14
           if-no-files-found: error
