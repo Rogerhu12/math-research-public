@@ -3,9 +3,9 @@
  "tail_length": 0.45,
  "radial_intervals": 112,
  "pole_intervals": 41,
- "pole_terms": 10,
- "harmonics": 48,
- "angles": 161,
+ "pole_terms": 12,
+ "harmonics": 30,
+ "angles": 81,
  "offsets": [
   0,
   0.173,
@@ -20,41 +20,27 @@
   0.713,
   0.933
  ],
- "check_angles": 225,
- "check_pole": 101,
+ "check_angles": 193,
+ "check_pole": 129,
  "amplitudes": [
-  0.039,
-  0.04,
-  0.041,
-  0.042,
-  0.043,
-  0.045,
-  0.048,
-  0.052,
-  0.06,
-  0.08,
-  0.11,
-  0.15,
-  0.2,
-  0.26,
-  0.34
+  0.03
  ],
- "iterations": 28,
- "damping": 1e-8,
- "tolerance": 2e-8,
- "advance_tolerance": 0.000005,
+ "iterations": 60,
+ "damping": 1e-9,
+ "tolerance": 2e-10,
+ "advance_tolerance": 0.00005,
  "curvature_soft": 4.4,
  "curvature_ceiling": 4.75,
  "curvature_weight": 0.0002,
  "regularization": [
   0
  ],
- "recovery_angles": 161,
- "recovery_pole": 51,
- "recovery_radial": 501,
- "ode_rtol": 2e-12,
- "ode_atol": 2e-14,
- "purpose": "Resume every saved global and compact local coefficient of the complete .038 sphere, whose actual metric check is .05312 ppm. The previous bounded chunk passed its continuation accuracy gate. Start the next prescribed amplitude .039, retaining the entire space and evaluating a directional Jacobian at the restored nonzero local fields before continuation. The metric remains free and no frozen-input convergence is claimed.",
+ "recovery_angles": 129,
+ "recovery_pole": 101,
+ "recovery_radial": 601,
+ "ode_rtol": 4e-14,
+ "ode_atol": 3e-16,
+ "purpose": "Keep exactly the frozen ninth metric and every preceding shape direction. Add radial knots at the newly identified low-frequency Codazzi peaks near x=.14, .385 and .555. Preserve thirty harmonics and twelve polar terms. The previous actual relative Gram error is 4.31573e-11, while GC has not yet reached its 2e-10 requested tolerance. End a numerically stagnant finite-space solve early and preserve its state; do not treat stagnation as convergence. Decode old coefficients on a small restore grid to avoid duplicating full Jacobian storage. The physical recovery retains the same tightened tolerances.",
  "ramp_knots": 17,
  "canonical_fit": true,
  "mean_profile_gauge": false,
@@ -167,32 +153,119 @@
   0.955,
   0.959,
   0.962,
-  0.965
+  0.965,
+  0.3955,
+  0.397,
+  0.3985,
+  0.4,
+  0.402,
+  0.404,
+  0.41,
+  0.414,
+  0.418,
+  0.422,
+  0.426,
+  0.43,
+  0.438,
+  0.886,
+  0.89,
+  0.894,
+  0.898,
+  0.902,
+  0.906,
+  0.91
  ],
- "partial_metric": {
-  "parameters": [
-   null,
-   0,
-   0
-  ],
-  "h2": 0
- },
- "rational_gauss": true,
  "restore": {
   "input": "inputs/gc-state-00.npz",
-  "sha": "da85c9c2f49dd21ef4abf431d3ee0e7242249014a7556314cf8104f2cf8dd79b"
+  "sha": "71cf0506df1326366b7e2e9ef590e99e4502061a677a513c916d3df874dcae43"
  },
- "normal_solver": "cholmod",
- "dynamic_axis_base": true,
- "local_angular": {
-  "radial_range": [
-   0.58,
-   1.06
+ "frozen_metric": {
+  "parameters": [
+   -0.024804483503863144,
+   0.000003159077252478794,
+   0.018593234954351723
   ],
-  "radial_spans": 32,
-  "angular_spans": 64
+  "h2": -0.00001563263259224231
  },
- "normal_rebuild_every": 6,
+ "free_amplitude": true,
+ "amplitude_window": [
+  0.015,
+  0.05
+ ],
+ "axisymmetric_metric_base": true,
+ "normal_solver": "cholmod",
+ "normal_rebuild_every": 8,
+ "refinement_ranges": [
+  [
+   0.245,
+   0.304
+  ],
+  [
+   0.6,
+   0.92
+  ],
+  [
+   1.395,
+   1.451
+  ],
+  [
+   0.205,
+   0.245
+  ],
+  [
+   0.92,
+   1.18
+  ],
+  [
+   1.2,
+   1.395
+  ],
+  [
+   0.16,
+   0.205
+  ],
+  [
+   0.12,
+   0.16
+  ]
+ ],
+ "refinement_levels": [
+  [
+   [
+    0.425,
+    0.55
+   ],
+   [
+    0.315,
+    0.35
+   ],
+   [
+    0.4,
+    0.425
+   ],
+   [
+    1.175,
+    1.2
+   ],
+   [
+    1.425,
+    1.451
+   ]
+  ],
+  [
+   [
+    0.38,
+    0.39
+   ],
+   [
+    0.55,
+    0.58
+   ]
+  ]
+ ],
  "max_seconds": 2400,
- "expect_linear_kernel": true
+ "ode_max_polar": 0.01,
+ "ode_max_radial": 0.006,
+ "stagnation_window": 8,
+ "stagnation_rms_fraction": 0.000001
 }
