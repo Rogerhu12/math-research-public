@@ -1,8 +1,8 @@
-name: Fit position pulses subject to true focal and material contacts
+name: Refine every displacement with fixed or moving recovered physical middle
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_adaptive_material_pulses_with_signed_physical_curvature_contacts.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_freeze_the_recovered_physical_middle_and_refine_all_71_displacements.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -10,7 +10,11 @@ permissions:
 jobs:
   rolling_disk:
     runs-on: ubuntu-latest
-    timeout-minutes: 140
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        moving: [0, 1]
     env:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -38,8 +42,11 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_common_angular_speed_on_the_hundred_and_forty_two_real_pieces.py
             /topics/visible-flex-new-mechanism/scripts/r940_exact_quadratic_updates_for_the_fixed_middle_of_the_actual_motion.py
             /topics/visible-flex-new-mechanism/scripts/r940_compact_cartesian_pulses_over_the_active_material_cells_of_the_43_affine_links.py
-            /topics/visible-flex-new-mechanism/scripts/r940_full_motion_compact_physical_columns_with_free_initial_vertex.py
-            /topics/visible-flex-new-mechanism/scripts/r940_adaptive_material_pulses_with_signed_physical_curvature_contacts.py
+            /topics/visible-flex-new-mechanism/scripts/r940_adaptive_small_support_columns_at_the_actual_cartesian_gram_gradients.py
+            /topics/visible-flex-new-mechanism/scripts/r940_joint_low_mode_normal_and_tangential_positions_against_one_moving_physical_middle.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fine_material_contact_rows_for_every_link_and_the_same_physical_middle.py
+            /topics/visible-flex-new-mechanism/scripts/r940_accumulate_relinearized_material_contacts_at_the_true_updated_middle.py
+            /topics/visible-flex-new-mechanism/scripts/r940_freeze_the_recovered_physical_middle_and_refine_all_71_displacements.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -146,16 +153,23 @@ jobs:
           echo '5a05f55fc61a2ba1e4ffb19af46b173d9c0c5ecd555922f123f9d3b1ed86c96c  adaptive.zip' | sha256sum -c -
           unzip adaptive.zip 'successive-3.json'
           echo '39461b1a1feb203fda3435e7363509a93f15c9b5fed0116e8721b5184f1c5dff  successive-3.json' | sha256sum -c -
-      - name: Add signed curvature rows to the actual Cartesian constraints
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16726700758/zip" > adaptive.zip; then break; fi
+          done
+          echo 'ed44e9735cb166b3468377f47444a9493ca1afb84e44e6eef9a0ddd71b8f2871  adaptive.zip' | sha256sum -c -
+          unzip adaptive.zip 'joint-iterated.npz'
+          echo '4bbb988cd57382908be53a922748e1e6d3633ef338948b53b6b296dad3c04f66  joint-iterated.npz' | sha256sum -c -
+      - name: Refine actual positions with higher frequency and new radial knots
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_adaptive_material_pulses_with_signed_physical_curvature_contacts.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_freeze_the_recovered_physical_middle_and_refine_all_71_displacements.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json
+          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 140 85 .08 ${{ matrix.moving }}
 
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: joint-curvature-and-strain
-          path: curvature-*.json
+          name: refinement-middle-${{ matrix.moving }}
+          path: refined-positions.npz
           retention-days: 14
           if-no-files-found: error

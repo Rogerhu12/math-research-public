@@ -92,3 +92,21 @@ These increments account for all nonzero high counters in STATIC_CLOCK (1,4,1) o
 | 3 | 151460206698 | 16726286030 | 625 | 3143 | 33375006 | 1 | 2d7a8ba438f283f5117ac929628237ec888de87de101c1f2589ee2220b1812d5 |
 
 Every focal test passed at .2986652. All but one of the 24480 affine cells have a strict bound of at most 95 ppm. The sole exception is angular cell 79, radial span 71, with ceiling 96. The center remains unchanged. The full cubic bound previously proved is 96. To lower the whole-motion bound to 95 one must cover the last affine cell and the six paired angular groups of cubics described above.
+
+
+## Iterated physical middle contacts on the 123-term starting point
+
+[Run 49233128754](https://github.com/Rogerhu12/math-research-public/actions/runs/49233128754), job 151461524712, [source](https://github.com/Rogerhu12/math-research-public/blob/946a2e6343fa47778d9a60d8e4f86f59c617cf10/topics/visible-flex-new-mechanism/scripts/r940_accumulate_relinearized_material_contacts_at_the_true_updated_middle.py), arguments compact-pulses.json successive-1.json successive-3.json 100 89 .12. Archive 16726700758 SHA-256 ed44e9735cb166b3468377f47444a9493ca1afb84e44e6eef9a0ddd71b8f2871, joint-iterated.npz 4bbb988cd57382908be53a922748e1e6d3633ef338948b53b6b296dad3c04f66, selected fourth control vector fceb54d289d63a558c3a6ac30af589452b2ce3ca805dfa27776fbe0c055ddf85, validation digest e4e38f3ba49c10fd870b410246d918163ad70ce4ed9fd78c333c011a1ff6c70b.
+
+Use the same coupled contact row from the 97-term trial, but after each step recompute both the extremizing direction and the true middle. At an updated displacement $x$ use the affine function with intercept $\lambda(x)-D\lambda(x)x$, for the signed choice giving a positive error. Keep all prior cuts. Probe up to 960 angular intervals, eight radial offsets and four subdivisions per time link. The successive material scans use distinct grids. They record the original 94.088 and then 109.963, 96.740, 92.298, 89.933 and 90.242 ppm, rounded up. Missing contacts below the trigger are omitted from these diagnostics. The final pass records 55278 total rows. Retain the fourth displacement.
+
+On a separate 960 by nine-offset by quarter-link validation the sampled maxima are as follows. Every blend uses its own actual middle, so this first change of comparison metric does not count as fixed-input refinement.
+
+| Blend | Affine ppm | Cubic ppm | Focal product | Largest added position norm | Largest added differential norm |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 94.372 | 90.199 | .998243 | 0 | 0 |
+| .25 | 93.116 | 89.748 | .998235 | .000008258 | .000173465 |
+| .5 | 91.973 | 89.297 | .998226 | .000016516 | .000346929 |
+| 1 | 90.565 | 88.396 | .998209 | .000033031 | .000693857 |
+
+These are sampled measurements. The new whole-time upper bound still needs an interval verification. The next problem is refinement with this new middle held physically fixed, using a separate moving-middle solve as a control.

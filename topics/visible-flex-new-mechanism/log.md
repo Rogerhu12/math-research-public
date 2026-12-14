@@ -410,3 +410,5 @@
 - 2026-12-14 07:17:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 一参数第9分支的28频解在幅.03出现明显30/32/34频Gauss尾，现保留同一负曲带系数自由度，以n=(K+m²)/a精确消去第三形项，a,m扩到52频并维持a>.025；从原生幅.03实状态恢复，不复用被消去的n系数。继续宏幅并独立重建闭面，尚未固定g或得到整族。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_weakest_common_directions_through_the_actual_seventeen_spheres.py` 恢复真实十七姿，直接积累成对分离约束和单姿焦曲率压力，复核自由共靶。
+
+- 2026-12-14 07:20:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。登记 49233128754 真实共同中姿联动样本90.565；在 .github/workflows/angular-projection-at-seventeen-spheres.yml 固定此新中姿，将角向20→40并加径结，另作可动中姿对照。
