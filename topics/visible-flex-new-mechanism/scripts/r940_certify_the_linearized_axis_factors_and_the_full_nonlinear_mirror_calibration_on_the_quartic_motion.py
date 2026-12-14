@@ -20,8 +20,35 @@ def zeros():
     return [[[A(0) for _ in range(9)] for _ in range(71)] for _ in range(2)]
 
 
+def freeze(poly):
+    mid=arb_poly([c.mid() for c in poly.coeffs()])
+    # Each enclosed coefficient can depend on the point in [-1,1]. Only
+    # the midpoint polynomial is integrated through its even moments.
+    radius=sum((abs(poly[i]-mid[i]).upper() for i in range(len(poly))),zero)
+    return mid,radius
+
+
 def propagate(result,curves):
-    old=curves[0][0]
+    frozen=[]
+    error=zero
+    size=zero
+    for link in curves:
+        controls=[]
+        for row in link:
+            parts=[freeze(P) for P in row]
+            controls.append([P for P,delta in parts])
+            error=max(error,*(delta for P,delta in parts))
+            size=max(size,*(abs(P(UNIT)).upper() for P,delta in parts))
+        frozen.append(controls)
+    old=frozen[0][0]
+    den0=(sum((max(zero,abs(P(UNIT)).lower())**2 for P in old),zero)).sqrt()
+    den=den0-2*error
+    assert den>0
+    # The common physical scale and the normalized integration measure agree
+    # with integral(). This single error covers either axis of every pair of
+    # time control vectors, including the denominator in the initial weight.
+    err=base.q.scale*((2*size*error+error**2)/den+size**2*(2*error)/(den0*den))
+    curves=frozen
     square=old[0]**2+old[1]**2
     integral_weight=integral(square)
     degree=max(len(poly) for link in curves for row in link for poly in row)
@@ -35,7 +62,7 @@ def propagate(result,curves):
             for i in range(5):
                 for j in range(i+1):
                     m=i+j
-                    result[axis][k][m]+=gram[i,j]*((2 if i!=j else 1)*math.comb(4,i)*math.comb(4,j))/math.comb(8,m)
+                    result[axis][k][m]+=(gram[i,j]+UNIT*err)*((2 if i!=j else 1)*math.comb(4,i)*math.comb(4,j))/math.comb(8,m)
 
 
 def waist_curves(j):
@@ -43,7 +70,7 @@ def waist_curves(j):
     _,aff,cub,_=base.curves(raw,0,j)
     ix=j//6
     weights=base.c.basis3(base.Poly([A(2*j+1)/480,one/480]),[A(i)/40 for i in range(-3,44)],ix)
-    rad=[i for i in range(base.R.ncols()) if base.R[0,i]!=0]
+    rad=[i for i in range(base.R.ncols()) if not base.R[0,i].is_zero()]
     ins=[]
     for t in range(285):
         row=[]
