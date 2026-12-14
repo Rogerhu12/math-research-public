@@ -147,6 +147,15 @@ function getShape(R,U,F,s,c,k){
  const b=seriesQuotient(U1.map((v,j)=>add(over(by(v,3),2),by(W1[j],2))),R)
  return [k,seriesQuotient(s,R),A,M,N,F,b,seriesProduct(s,F).map(x=>over(x,2))]
 }
+let iminus=zero,iplus=zero
+function mass(h,r,s,c,u,w,f){
+ const X=by(mul(c,mul(u,mul(u,u))),5)
+ const Y=by(mul(s,mul(w,mul(u,u))),6)
+ const U=by(mul(c,mul(u,mul(w,w))),4)
+ const V=by(mul(r,mul(w,mul(f,sub(mul(s,w),mul(u,c))))),28)
+ iminus=add(iminus,mul(h,sub(X,Y)))
+ iplus=add(iplus,mul(h,sub(add(X,Y),over(add(U,V),3))))
+}
 const samples={},height=[1010253n*Z/1000000n,1010255n*Z/1000000n]
 const rows=[]
 function radius(r,z,u,w){
@@ -181,6 +190,7 @@ function step(t,h,p,state,rem){
   let N=add(point(abs(f)),mul(b,M))
   u=expand(u,mul(a,N)[1]);f=expand(f,mul(b,M)[1])
   const w=over(add(mul(r,f),by(div(mul(u,c[0]),s[0]),J)),mode*mode)
+  if(dop)mass(h,r,s[0],c[0],u,w,f)
   let gain=abs(u)**2n+abs(w)**2n
   G=max(gain,G)
   if(mode===2){
@@ -364,3 +374,6 @@ function verifyContacts(samples){
  return {count,kids,cache:Object.values(levels).map(v=>v.table.size)}
 }
 console.log(JSON.stringify({focal:verifyFocal(rows),contacts:verifyContacts(samples)}))
+
+console.log(JSON.stringify({iminus:show(iminus),iplus:show(iplus)}))
+check(iminus[0]>Z/20n&&iplus[0]>Z/2n)

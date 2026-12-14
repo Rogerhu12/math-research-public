@@ -109,7 +109,7 @@ All the offsets are consequently embeddings, including $Y_q$ itself. If a point 
 
 ## Details of the finite verification
 
-The [standalone program](../scripts/r940_the_eleventh_affine_sphere_full_tube_marks_and_exact_opposite_forms.js) uses the following enclosures.
+The [standalone program](https://github.com/Rogerhu12/math-research-public/blob/af9cedb1a7d9da9b34a61ecb4489cbcf274633d9/topics/visible-flex-new-mechanism/scripts/r940_the_eleventh_affine_sphere_full_tube_marks_and_exact_opposite_forms.js) uses the following enclosures.
 
 **Meridian and regular zero.** The geometric block is the 8192-step rolling proof of reference ten at central $10^9p_1=119545566$ with the same $10^{-6}$ allowance. The output bounds are $.218$ for the reference reach, $2.046$ for its diameter and $4.487$ for $|k|$. The quarter-node distance test reports minimum squared separation $249180672400$ in truncated microunits. In particular $X$ starts the contact argument as an embedding. The order 22 Taylor integrations at scale $10^{118}$ use the same integer proof as there, including the $5h$ trigonometric enlargement, and add $H'=s$. The sum $\sum(2j)^3|p_j|<1540$ validates the same relative startup allowances at $t_0=10^{-11}$, with $0\le H(t_0)\le t_0^2$. The first two runs use steps at most $\min(t/80,1/350)$ and prove the radial returns at the ends of (2) respectively $>2.6\cdot10^{-12}$ and $<-2.6\cdot10^{-12}$. The third integrates the whole interval (2) with maximum step $\min(t/80,1/500)$, shortening also at all needed radial sample levels. This gives positive $r,s$ from initialization to the equator and the mark bounds above. In particular $1.010253<H(\pi/2)<1.010255$.
 
