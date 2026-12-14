@@ -180,3 +180,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 10:31:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 恢复C3幅.016实际.07623ppm实态，完整h含极系数均作变量并减去其精确旋转基底，三GC只拟合余形；μ由h2及极各向异性代数重建，含全部Jacobian链项。非零g轴基底与恢复实态方向导先核，再续小幅步至大幅。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 10:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [十九姿施加单四次真实腰并拟合整物](notes/R940-the-sharp-quartic-trace-and-the-interior-of-the-actual-closed-sphere.md)。49262908588 腰.233669 ppm，但整物峰52920 ppm、焦4.80，几何和应变均未过。
+
+- 2026-12-14 10:32:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 从三剖面.04实态续56频完整a/m/n；把h2改为独立度量参数且严格重建极均值，扣除当前完整g的精确旋转基底再形成三GC。改的是表示与求解，不锁新g，先过非零g轴基底和恢复Jacobian两道实核。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
