@@ -93,17 +93,11 @@ jobs:
           unzip moving.zip 'link-*.npz'
           for delay in 0 45 150 400 900 1800; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16699867212/zip" > positive.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16702294214/zip" > positive.zip; then break; fi
           done
-          echo '331411c0e623fa51721adbfa0868d01304189ef975e00a1d3cbe68f2774473ac  positive.zip' | sha256sum -c -
-          unzip positive.zip 'layer-0.npy'
-          for delay in 0 45 150 400 900 1800; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16703599136/zip" > trajectory.zip; then break; fi
-          done
-          echo '37a090b8cdadddab09414a9107c518cfeec6d36cae3636a8892aff4d45106a0a  trajectory.zip' | sha256sum -c -
-          unzip trajectory.zip 'modified-*.npz'
-      - name: Challenge the whole frozen control rule on a displaced grid
+          echo '955f0fec31fec0e247e28b00c44041117f31844abf962bfba702cb4bf5cc0f7f  positive.zip' | sha256sum -c -
+          unzip -p positive.zip 'local-0.npz' > station17.npz
+      - name: Carry the twelve spatial layers of the seventeen anchor poses to the entire clock and correct the interior stations
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
