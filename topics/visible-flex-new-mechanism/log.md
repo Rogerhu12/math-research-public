@@ -117,3 +117,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 14:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [三镜四速度矩全姿](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md#the-first-four-speed-moments-of-all-three-arcs)。49303589213 长度及谐波均降，但子午独网峰147.559，舍；续实位分区与谱锥。
 
 - 2026-12-14 14:49:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。按固定Hermite靶和径向8点训练所得五姿，将原物理高度场双向插结至102×80格。重校统一面积标量并保留所有复测使用同一实物。
+
+- 2026-12-14 14:51:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在全部102×80跨度放开三镜的图高，投影三弧与面积四个一变，再校三轴和第四场。独网固定四数，只用真实位置导数。
