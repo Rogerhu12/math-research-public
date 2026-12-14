@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：0090d38b951eb007111e34687b6aaa02d5f820b2
+最近读过的提交：a72ee2acf21bb0720b0b138a29f85c5dd2299b9e
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -54,10 +54,6 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 
 ## 新增数学结论
 
-### R4019：The first tame quotient has an exact three-point Euler kernel and one Artin–Hasse coefficient gives the native central digit
-
-第一 tame 商的真实 Euler 核只有0、1、∞三点；原中心数字精确由同一 G 的第3(p−1)个 Artin–Hasse 系数给出。[完整证明](results/R4019-the-first-tame-quotient-has-an-exact-three-point-euler-kernel-and-one-artin-hasse-coefficient-gives-the-native-central-digit.md)。
-
 ### R4023：A pole-free beta series on the entire weight disc for the original ordinary Mellin transform and exact missing intervals at positive weights
 
 原全部 Mellin 权有无极点 beta 系列；正整数权上 k<n<pk 项严格消失，首 k 项给线性随 p 增长的完整精度。[完整证明](results/R4023-a-pole-free-beta-series-on-the-entire-weight-disc-for-the-original-ordinary-mellin-transform-and-exact-missing-intervals-at-positive-weights.md)。
@@ -81,3 +77,7 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 ### R4220：The complete unit-logarithm remainders of distinct Cartan words are independent on one ball of the original Gaussian ordinary measure
 
 同一真测度上所有不同有限 Cartan 字的完整单位对数余项在一个球上模局部常数独立；该函数独立性不迫使共同积分非零。[完整证明](results/R4220-the-complete-unit-logarithm-remainders-of-distinct-cartan-words-are-independent-on-one-ball-of-the-original-gaussian-ordinary-measure.md)。
+
+### R3558：A real quadratic unit on the original two-point branch detects the quadratic symbol on one marked loop, and all its CM endpoints are locally divisible
+
+原两点支上真实实二次单位把原二阶符号读成一个标记闭圈的三阶矩；真轴奇矩为零，全部 CM 半路端点在辅助处全深可除，原信息留在解析除点分支。[完整证明](results/R3558-a-real-quadratic-unit-on-the-original-two-point-branch-detects-the-quadratic-symbol-on-one-marked-loop-and-all-its-cm-endpoints-are-locally-divisible.md)。
