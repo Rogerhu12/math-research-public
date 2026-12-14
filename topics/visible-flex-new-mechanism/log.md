@@ -176,3 +176,5 @@
 
 - 2026-12-14 21:57:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 D Dnet三镜和全域面积联合修复完毕。全部奇次角余按绝对系数半径计，全空间面积在最终端点存盘前合并，原生49395921220全过。保原跨度<.000732和面积半幅<.000366，见results/R940-all-physical-areas-after-exact-mirror-calibration-from-one-integrated-form-per-cell.md。
 - 2026-12-14 21:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [完整等面积真平网](results/R940-a-flat-open-grid-on-one-thick-macro-motion-with-all-six-axis-feet-preserved.md#keeping-the-area-form-on-the-entire-sphere)。独核20a26af37f积分重算，原四十弧跨度实物面积半宽<.000366如旧，三镜一致开网与全域同面积形式可同时保真管和同刻双位移。
+
+2026-12-14：D205实际首姿＋大场分支27真步.615661→.177038（非ppm），训练几何通过、独立更密网尚缺；场与实初位移均锁哈希，见宏首输入记录。未转用D205的整管证。
