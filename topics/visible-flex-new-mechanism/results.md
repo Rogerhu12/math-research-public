@@ -31,6 +31,7 @@
 
 - [定中姿全时真位](results/R940-full-motion-at-a-fixed-realized-middle-after-a-cartesian-correction-of-the-old-positions.md)。12240对全证H₀<111、H₁<111.127073 ppm，管.29869，材>.30018D且同刻像正。
 - [真实中姿换靶](results/R940-a-physical-change-of-the-middle-turn-with-a-full-bridge-under-0-128-ppm.md)。改位<.595微量、桥<.127058 ppm，消短正弧门。取末钟1/128真过渡，保74.75及管.299；另原40区换后整族对固定新真靶<120.127074 ppm、管.298749。
+- [整正双帽单负腰](results/R940-positive-curvature-on-two-whole-caps-with-a-single-negative-belt-and-unequal-polar-curvatures.md)。全时管.287、同刻材>.336D与像正。精确圆极非脐，符号可光滑保留，全球共靶仍缺。
 - [显式双帽六喷](results/R940-explicit-closed-caps-and-both-flat-poles-in-a-large-three-mirror-motion.md)。α=.15全负腰加非脐真圆度量极盘，整时管.287、D₀<2.724、同刻材>.336D与像正，可保极盘光滑化，余帽未共靶。
 - [真实中姿整负带](results/R940-a-closed-thick-motion-preserving-the-actual-repaired-metric-on-a-whole-negative-waist.md)。全圈正宽H₁，管>.1106D、同刻材>.370D与像正，另管>.152D材>.329D。初物需移>.0002642，三阶纬高差振幅>.39916。新.299管闭球在真腰带距两旧物全时<.00118，留轴差.89648476。帽未等距。续[连续转角](scripts/r940_continuous_positive_turning_at_every_original_panel_and_both_actual_axis_targets.py)。
 - [法图指数与加密镜弧](results/R940-turning-and-the-local-index-of-the-gauss-map-under-metric-refinement-with-thickness.md)。极限|k|≥R|K|几乎处处；K>0或K<−1/(2R²)可锚定符号，直交顶点负阈值放至1/3。 真中姿全腰 k>.01367764，−.619965<K<−.000485944，精确保镜续接须 k_t≥R|K|。另证 C² 镜腰Fermi半宽πR/2，真管下水平切面管≥√(R²−z²)。

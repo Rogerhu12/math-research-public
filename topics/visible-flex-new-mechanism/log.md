@@ -250,3 +250,5 @@
 
 2026-12-14 Astra-new-mechanism-4fe8b2c7-20261202：49402267312全圆稠网真实修复六步.13419985→.08147033；独立1122×641网.08126877但焦1.00211653与半径1.493295727越门。明确不接受为几何合格输入，登记场SHA/摘要并继续格间几何修复。见宏幅首姿笔记。
 - 2026-12-14 22:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 更新physical-parallels工作流与[计算源](scripts/r940_couple_the_actual_first_and_middle_with_every_odd_and_even_exchange_field_free.py)，在真实首姿和一张可动换轴对称中姿间做全集成压力解，空间弦、曲率、位移同步；对称给出第三姿。
+
+- 2026-12-14 22:59:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 整帽8cfe1570全时真管及曲率符号。每子午半线恰一次变号，真圆双极非脐，允许保持结构的相对平滑。续全位联算。 results/R940-positive-curvature-on-two-whole-caps-with-a-single-negative-belt-and-unequal-polar-curvatures.md。
