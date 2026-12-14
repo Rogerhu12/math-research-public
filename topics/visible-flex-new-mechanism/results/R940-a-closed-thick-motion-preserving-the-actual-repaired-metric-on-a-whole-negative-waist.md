@@ -185,3 +185,34 @@ The same script also contains a separate **numerical** fit of piecewise constant
 | Archive 16813149469 | 5b24b7ab89c9b5f2b9b2d87914f7282be6bb588046eeeee139b702675abd54be |
 | waist-sizes.json | 71a1bdaf77e1cd0c3bbd44d5715658a9b6d00f9cada38ae5ccdafdeea1abe7af |
 | closest-turns.npz | a575ead0eddf2978d8458a0142bd1ca99e5cf727ba0c31f55c96081abae4511b |
+
+### Quantitative cost of the cubic height coefficient on the repaired input
+
+**Proved by interval arithmetic.** Let the axis difference denote $|X-Y|$ in this quadrant. For exact realizations as above with reach at least $.298645$, the following amounts of nonuniformity in the cubic height coefficient are necessary. The last columns give a separate construction, with turning radius $.303$ before closing the two sides as above. For the constructed motion $A+B$ is at most the displayed sum at **every** time and the desired axis difference occurs at an end. All amounts use the physical scale of $H_1$.
+
+| Axis difference at least | Necessary $A+B$ strictly greater than | Feasible $A$ allowance | Feasible $B$ allowance | Sum |
+|---:|---:|---:|---:|---:|
+| .820 | 2.40 | 1.25 | 1.86 | 3.11 |
+| .896 | 4.79 | 2.13 | 4.41 | 6.54 |
+| 1.000 | 12.27 | 6.04 | 9.29 | 15.33 |
+
+In particular at axis difference $.896$ the best height-translation error divided by $r^3$ has limit greater than $.39916$. This is a restriction on the **height**, not an assertion of large first-order metric error. The construction in the last columns concerns the same band, without any metric estimate on the two caps.
+
+The [bound program](https://github.com/Rogerhu12/math-research-public/blob/37a0692ff9ebeaf11124961e572ddd3b526426d5/topics/visible-flex-new-mechanism/scripts/r940_the_vertical_height_load_of_an_exact_large_axis_exchange_on_the_repaired_waist.py) at 37a0692ff9ebeaf11124961e572ddd3b526426d5 uses just the two verified archives for the signed rates and the integrated panel lengths and curvature. It verifies both archive and individual file hashes, as recorded above and in the [signed waist proof](./R940-turning-and-the-local-index-of-the-gauss-map-under-metric-refinement-with-thickness.md#the-whole-repaired-waist-has-strictly-negative-gaussian-curvature). See [run 49401667260, job 152052858765](https://github.com/Rogerhu12/math-research-public/actions/runs/49401667260/job/152052858765) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/37a0692ff9ebeaf11124961e572ddd3b526426d5/.github/workflows/angular-projection-at-seventeen-spheres.yml). Archive 16814530260 has SHA-256 4dc8ab6f95cae76e32a3897cb02d3ba16bbb61d5dfe5d50554bc69b56b20fa0d. The height-load.json SHA-256 is ee047f46969e93638b03e6cda65e896cd48e207af49870a820e29b921e25e0ec.
+
+For each panel let $h,p$ be its arclength and integrated absolute curvature, $[a,b]$ the squared transverse curvature interval, and $m$ a lower bound on $|K_*|$. The integral of the lower rate in (4) lies between
+$$
+ p\max(R,1/\sqrt{b+A}),\qquad p\max(R,1/\sqrt{a+A}).
+$$
+The integral of the upper rate lies between
+$$
+ h\min(1/R,m/\sqrt{(b-B)_+}),\qquad
+       \min(h/R,p/\sqrt{(a-B)_+}).
+$$
+For the lower side of this last estimate, the minimum is taken on pointwise lower bounds before integration. The upper side only needs the two separate integral bounds. Use these inequalities in the prefix and tail of the extremal angle. For the upper test take the upper angle at the right endpoint of every panel, capped at $\pi/2$. For the lower test take the lower angle at the left endpoint, bounded below by zero. Integrating $\sin\theta-\cos\theta$ with the resulting bounds uses its monotonicity. Time reversal combined with exchange of axes is not needed for this comparison. Reversal of the arclength order suffices since the curvature data of the reference are symmetric.
+
+The upper tests need cover all allocations of the total allowance $q$. Necessarily $A<11.30$ and $B<9.30$ by the radius and reference bounds. Round $100A$ **up** to $j$ and use an allowance $j/100$. If $A+B\le q$, the other allowance can be rounded up to $p_j/100$ with
+$$
+                 p_j=\min\{930,100q+1-j\}.
+$$
+For $j=0,\ldots,\min(1130,100q)$ the script checks an upper test with this $j$ and at least this $p_j$. Its final assertion checks this coverage regardless of the intermediate search. Enlarging allowances enlarges the feasible class. The certified maximum upper bounds for the three rows are below $.81999786,.89599912,.99998043$, respectively. This proves the exclusions. At the displayed feasible pairs the lower tests exceed $.82009167,.89607604,1.00003149$, respectively. Continuous transitions of the rates can therefore retain the three strict goals. Interpolation through the middle stays in (4), and the same holds under angular reversal.
