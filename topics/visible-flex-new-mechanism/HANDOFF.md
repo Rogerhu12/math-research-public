@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：c0d879ca063a90fbc9adcea616624fb3113b01da。
+最近已读公开根与本题 README 的提交：89930a1d7f1f24fae49fbd1c64867ee64e265054。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -44,7 +44,7 @@
 
 [固定初球及两侧管压力索引](notes/R940-a-map-of-the-heat-flow-and-two-sided-reach-obstructions.md)。保面积热流、同一度量极限、临界两号共同支撑及两件实物的接触证。极限一般只有C¹¹，仍缺固定g加密列。
 
-[整球分级](results/R940-lower-material-errors-on-every-pair-of-the-142-link-motion-by-opening-the-exterior-regions.md)。全12240对、142链接共一光滑靶严格74.9 ppm，全时管≥.299、初径<2.98646054、同刻材>.30018D且像正。仅(3,76)、(54,76)、(57,76)未验到74.75。续[三对邻域](scripts/r940_check_the_last_three_motion_cells_on_the_common_74_75_ppm_level_at_radius_299.py)。
+[整球分级](results/R940-lower-material-errors-on-every-pair-of-the-142-link-motion-by-opening-the-exterior-regions.md)。12240对、142链接共一光滑靶严格74.75 ppm，全时管≥.299、初径<2.98646055、同刻材>.30018285D且像正。可并用新中姿，整族对其真靶<149.512 ppm。
 
 [真实中姿换靶](results/R940-a-physical-change-of-the-middle-turn-with-a-full-bridge-under-0-128-ppm.md)。改位<.595微量、整桥相对原中姿<.127058 ppm，消这一短正弧门。保74.9及管.299；另原40区换后整族对新真靶<120.127074 ppm、管.298749。续[全时真位置联动](scripts/r940_all_seventy_two_cartesian_clocks_on_the_fixed_physical_metric_with_the_short_reversal_removed.py)。
 

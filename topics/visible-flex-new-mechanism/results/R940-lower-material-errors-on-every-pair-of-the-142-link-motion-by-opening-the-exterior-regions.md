@@ -498,3 +498,29 @@ $$
  .896484760639-.0000005>.30018D_0 .
 $$
 The same axis and noncritical-value argument applies because no waist points changed. The tube transfer and smooth common comparison construction give one closed motion with reach at least $.299$, simultaneous $\delta_{\rm mat}>.30018D_0$ and $\delta_{\rm E}>0$, and **all 12240 pairs below 74.9 ppm**. Of these, 12237 are below 74.75 ppm. As before, failure to certify a lower level is not a lower bound.
+
+## Every pair below 74.75 ppm with radius 0.299
+
+**Proved by interval verification.** Restore all seven preceding additions, including the three pairs previously certified only to 74.9 ppm. The [program](https://github.com/Rogerhu12/math-research-public/blob/0ff1b33b184d19eb628ccbe832ba65fe84ad0d23/topics/visible-flex-new-mechanism/scripts/r940_check_the_last_three_motion_cells_on_the_common_74_75_ppm_level_at_radius_299.py) at 0ff1b33b184d19eb628ccbe832ba65fe84ad0d23 adds two fields using the [same interpolation and proof routines](../scripts/r940_close_the_seventeen_remaining_pairs_on_both_sides_of_the_142_links_at_radius_299.py). Only the search changes, with finer material and time grids and more contact rows. Use [part zero of the workflow](https://github.com/Rogerhu12/math-research-public/blob/0ff1b33b184d19eb628ccbe832ba65fe84ad0d23/.github/workflows/angular-projection-at-seventeen-spheres.yml) in [run 49387910217, job 152003878795](https://github.com/Rogerhu12/math-research-public/actions/runs/49387910217/job/152003878795). Archive 16807747627 SHA-256 cf8a759441197320973304e9278c7d41275fef0d779e323ed3a5ea560651186e. The global-recap-0.json SHA-256 is d3a9c862a182cbf117e9510e9396183bb6ed1a86607a6474ac5cf0701203cf7b.
+
+Both new supports use the meridional indices $75,76,77$. The angular indices are $2,3,4$ and $53,\ldots,58$ respectively. The additions are the integer records in the following global-vertices files, in the same units $10^{-12}$ as before.
+
+| Region | Records | SHA-256 | 74.5 ppm | Further 74.75 ppm | Comparison boxes | Geometry leaves |
+|---:|---:|---|---:|---:|---:|---:|
+| 279 | 5 | 250fd6383461404c1b38295195e6c5b62fe6754650579466f1f3dcdc2ee56e52 | 6 | 3 | 23 | 1887 |
+| 5481 | 21 | 3ee241b30f71e53b0828946260e2bacd698b24bb3d3bec6a974f765c9fcbf99a | 8 | 10 | 61 | 3085 |
+
+The proof includes all 27 pairs after adding the new actual fields, over every point and all 142 links. Neither the comparison nor the two signed curvature bounds at radius $.299$ had an unresolved box. The new displacement from the physical base is below $.000016745$ in this union. The additional endpoint displacement is below $4.064\cdot10^{-9}$. The preceding argument outside the union, with the same tube transfer, smooth comparison and unchanged axis labels, now gives
+$$
+ D_0<2.98646054+2(4.064\cdot10^{-9})<2.98646055,\qquad
+ .299>.10011851 D_0,\qquad
+ .896484760639-.0000005>.30018285 D_0.
+$$
+In particular all **12240 pairs pass 74.75 ppm** on one smooth comparison. The whole tube has radius at least $.299$ and $\delta_{\rm mat}>.30018285 D_0$ and $\delta_{\rm E}>0$ hold at the same time.
+
+One can additionally make the [symmetric physical middle change](./R940-a-physical-change-of-the-middle-turn-with-a-full-bridge-under-0-128-ppm.md) with its full conclusion on the short turn. These 27 pairs are disjoint from its four material pairs, so their entire time histories on the latter stay as in that proof. In particular the local comparison bound $74.378$ ppm on the actual middle bridge still lies strictly below $74.75$. Repeat the compactness and partition argument there with this new global threshold. For all sufficiently small time supports the motion with that replacement has the same guarantees just proved, and its error specifically against the new induced metric $H_1$ is below
+$$
+            \frac{2(74.75\cdot10^{-6})}{1-74.75\cdot10^{-6}}
+                       <149.512\cdot10^{-6}.
+$$
+The smooth comparison yielding 74.75 ppm is chosen independently of this last induced metric.
