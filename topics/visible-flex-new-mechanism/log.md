@@ -266,3 +266,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 11:08:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 [固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同g实际已降.00004316 ppm，峰在腰修正领；续小径向缺陷。自由g局部角场幅.04实际.3892 ppm、四标.08230，幅.045达6.852 ppm；续96频局部场与完整g动态基底。大幅、真像及全时仍缺；整族79 ppm见D节。
 
 - 2026-12-14 11:09:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。保面积中姿条件角分频平滑后，直接补回被截断的高频真实原函数，避免把尾导误当物理剪切。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+
+- 2026-12-14 11:09:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。共同条件角+分条面积精确式和二喷Taylor双网。较低一组混剪仍>3800 ppm。

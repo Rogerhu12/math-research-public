@@ -400,3 +400,37 @@ Interpolate the three metric components at the common middle coordinates by loca
 In both tests the measured metric peak occurred at time 27 and radial coordinate .0718 in the middle labels. The angle was 1.24355 and 1.24137 respectively. The mixed component in an orthonormal middle frame exceeded 2772 ppm in both. Comparisons with the middle in the second half follow by exchange. The maximum coordinate changes in the second test were below $4.0\cdot10^{-6}$ radially and $1.985\cdot10^{-5}$ in conditional angle after matching the radial coordinates. Small coordinate motion alone does not control shear.
 
 The full little-endian binary64 diagnostic table digests were e265f696c681888e227e5d4c691bf527b6c662a75aa7eb11a893f02f220a098d and 3101b5acec5122e90af089608eaa852e4ab978eb6a6aac37ac2e81d1bb9b7b59. This test uses the raw area registration. It does not apply the Hamiltonian mirror or interior corrections, establish a global smoothness certificate for that registration, or provide a lower bound independent of registration.
+
+## A common conditional angle with a strip-area correction
+
+**Numerical diagnostic.** [Run 49271547802](https://github.com/Rogerhu12/math-research-public/actions/runs/49271547802), job 151590806505, [program](../scripts/r940_a_common_conditional_angle_and_a_smooth_axis_weight_in_the_whole_material_area_transport.py) at 1a4aae008c48c0ee998ea0489ced5e5d37061d95. Use the preceding fourth-scalar calibration and its same two grids and targets. Write $f_t$ for the octant area density divided by its total so that it integrates to one. Use a star for the symmetric middle. Set
+$$
+ Q_t(v,\theta)=\int_v^1 f_t(u,\theta)\,du,\quad
+ B_t=Q_t(0,\cdot),\quad
+ E(\theta)=\int_0^\theta(B_t-B_*) .
+$$
+Let $M(v)=\int f_*(v,\cdot)$, $s(v)=\int_v^1 M$, and $p(v,\theta)=\int_0^\theta f_*(v,\cdot)/M(v)$. The new radial and angular labels $w,\theta$ at input $v,\phi$ are specified by
+$$
+ p(v,\theta)-J_v(v,\theta)/M(v)=p(v,\phi),\qquad
+ Q_t(w,\theta)=Q_*(v,\theta)+J_\theta(v,\theta).                      \tag{4}
+$$
+For this test take $J=h(s(v))E(\theta)$. Modes zero and one use respectively $h=s^3(10-15s+6s^2)$ and $h=s^2(3-s)/2$.
+
+In exact arithmetic $J$ vanishes on both angular sides. It has derivative $J_\theta=B_t-B_*$ at the waist and $J_\theta=0$ at the pole. Where $f_*-J_{v\theta}>0$ in the interior, the first equation increases strictly in $\theta$, covering the full conditional angle, and the right side of the second decreases from $B_t$ to zero at fixed $\theta$. Thus (4) defines a map of the open octant, and its Jacobian satisfies
+$$
+ \theta_\phi=\frac{f_*(v,\phi)}{f_*(v,\theta)-J_{v\theta}(v,\theta)},\qquad
+ \left.\partial_v w\right|_\theta=
+   \frac{f_*(v,\theta)-J_{v\theta}(v,\theta)}{f_t(w,\theta)} .
+$$
+This gives exact area transport provided the positivity holds. The test does not verify that condition between the samples.
+
+Use second-order scalar Taylor estimates of the angular and radial shifts in (4) and the corresponding derivatives. Expand the original physical differential at the shifted material point through the true second jet, applying the Jacobian and retaining the quadratic Gram. The small angular derivative of a difference is estimated numerically. These tests have no certified interpolation remainder.
+
+| Mode | Angular divisions | Maximum metric error against the middle in ppm | Largest determinant defect in ppm | Largest mixed component in ppm |
+|---:|---:|---:|---:|---:|
+| 0 | 480 | 4834.65 | .1140 | 4822.99 |
+| 0 | 720 | 4836.30 | .1166 | 4824.64 |
+| 1 | 480 | 3885.87 | .0420 | 3878.29 |
+| 1 | 720 | 3884.61 | .0540 | 3877.03 |
+
+All four peaks occur at time 60 and angle $3\pi/16$, near radial coordinate .166. The second weight improves the first but both remain worse on shear than the preceding raw latitude registration. The binary64 diagnostic digests on the finer grid are 74ff9ecbea79174649b13aaf5b57eed61e3d0fdbadec76024dc8e7f24710a6ba and bc91ddadcc71f2ba180f8f7cdec9cc725a79e88d2c6bb16f719cca7323817de4, in mode order.
