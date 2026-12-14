@@ -53,3 +53,28 @@ $$
 The retained table has 2787625 geometric leaves, no unresolved tests and movement below .000131673. These numbers apply only to these four groups and only to the positions specified here.
 
 [Reconciliation source](https://github.com/Rogerhu12/math-research-public/blob/c1daf6a225618a1c4a0e5ff4a01a2b8e5e2c9e88/topics/visible-flex-new-mechanism/scripts/r940_check_all_replacements_and_the_first_four_sector_ledgers_of_the_two_grid_quartic_motion.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/c1daf6a225618a1c4a0e5ff4a01a2b8e5e2c9e88/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49351214519](https://github.com/Rogerhu12/math-research-public/actions/runs/49351214519), job 151872710285. Archive 16790910882 SHA-256 6b31276615d2fbe0bac3e8a9006d495093777031b64f7c9921bc54babe03e7c3. The merged.json digest is 76f0e980122df21c783c47f4059369a8d0ef36c89ea17556823be30a02d4206e.
+
+## A changed footprint at 62 and two further true quartic updates
+
+**Local interval results.** Start from the same unmodified [two-grid position table](../results/R940-an-all-time-interval-bound-for-the-two-grid-quartic-position-field.md). Use the exact eight products, record conventions, paired angular reversal and entire support tests of [the first five changes](../results/R940-disjoint-actual-quartic-controls-and-one-spectral-comparison-over-the-entire-motion.md). In the first row the angular center now changes from 64 to 62 with width 4. Discard the old five records at 64 if this update is used. The other two rows are on previously untouched interiors. For the auto entry the midpoint is .2784.
+
+| Key | Task | $c$ | $w$ | $k$ | $v_*$ | Records | Maximum ppm | Geometry leaves |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| cross620 | 0 | 62 | 4 | 71 | .2408 | 8 | 74.5 | 9812 |
+| nextSix0 | 0 | 105 | 2 | 71 | .2408 | 3 | 74.3 | 5680 |
+| nextSix1 | 1 | 108 | 2 | 76 | auto | 5 | 74.5 | 5838 |
+
+| Key | Pinned input | Run and job | Artifact | Archive SHA-256 |
+|---|---|---|---:|---|
+| cross620 | [source](https://github.com/Rogerhu12/math-research-public/blob/5132807c512dd29bbfba4b18b1ff159bf5fdc1d9/topics/visible-flex-new-mechanism/scripts/r940_use_the_two_angular_footprints_at_center_62_on_distinct_radial_levels.py) [workflow](https://github.com/Rogerhu12/math-research-public/blob/5132807c512dd29bbfba4b18b1ff159bf5fdc1d9/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml) | [run 49350879270](https://github.com/Rogerhu12/math-research-public/actions/runs/49350879270) 151871512359 | 16791486797 | d5a1886166e69a104dc8011be5f3e7313c92755b1be9046940a9b9b9928e5bbe |
+| nextSix0 | [source](https://github.com/Rogerhu12/math-research-public/blob/de49e50e71e08ab2aa6374104d0c67d2aa0b549c/topics/visible-flex-new-mechanism/scripts/r940_fit_the_six_remaining_pairs_of_the_new_quartic_pressure_table_on_every_changed_rectangle.py) [workflow](https://github.com/Rogerhu12/math-research-public/blob/de49e50e71e08ab2aa6374104d0c67d2aa0b549c/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml) | [run 49351370718](https://github.com/Rogerhu12/math-research-public/actions/runs/49351370718) 151873284442 | 16790538201 | 2a9bfa79c8c9e80dbc504067ec82985385c55ab055f8912b68c24e57c61707b8 |
+| nextSix1 | [source](https://github.com/Rogerhu12/math-research-public/blob/de49e50e71e08ab2aa6374104d0c67d2aa0b549c/topics/visible-flex-new-mechanism/scripts/r940_fit_the_six_remaining_pairs_of_the_new_quartic_pressure_table_on_every_changed_rectangle.py) [workflow](https://github.com/Rogerhu12/math-research-public/blob/de49e50e71e08ab2aa6374104d0c67d2aa0b549c/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml) | [run 49351370718](https://github.com/Rogerhu12/math-research-public/actions/runs/49351370718) 151873284334 | 16791088950 | 5f072c4f697316f5e15939ac987642ff3fc65a437d4085a02449f9bea2d762ab |
+
+| Key | chosen.json SHA-256 | support.json SHA-256 |
+|---|---|---|
+| cross620 | 4375333d26aa21640dafc177c63a1c3c4cc954d94f8912e57ea923d48968a502 | e4bdb5096f4f66b64698001299db8eeb75908506c8bc2ff27c8b029f8f55fa8d |
+| nextSix0 | 359167c5d40321cf9a5aa41f08d579b4dfe7ec2ea7f17781939c8cd02614cf3c | bd357c426de3c2f448c4aefc1c58cde728eded2372af852d43cade143dcf17c8 |
+| nextSix1 | 4c476515a5753510cb80f933ec8ebd2386f59fac2bb578b69a808c85ac995722 | fe033fb16e0bd3e7d01c617488b648ad7ed59ddaedb987473c2020d0ab3bdc42 |
+
+
+The 60 pairs in $[56,68)\times[69,74)$ include $(59,71)$ and all three original high pairs in $[63,67)\times\{71\}$. Of these 60, 47 pass at 74.3 ppm and 13 more at 74.5. The old outer column $j=68$ returns to the original checks. All 40 in $[101,109)\times[69,74)$ pass at 74.3. On $[104,112)\times[74,79)$, 38 pass at 74.3 and two at 74.5. The largest movement bounds are below .000059289, .000060482 and .000074828 respectively. The two curvature signs at radius .298672 hold on all three rectangles without unresolved tests. Their interiors are disjoint including after reflection. All changes vanish with their two-jets on the common edges. Together these results reduce the largest test on these 140 pairs to **74.5 ppm**.
