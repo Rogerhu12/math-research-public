@@ -391,3 +391,5 @@
 - [R3501](results/R3501-compact-change-near-the-maximizing-material-point.md) 中央紧支D'合新九段R3505给同初面整段 (.82149148334853,.85432) ppb，相对R3473每个正步真降>.02284864s。
 
 - [R3469](results/R3469-direct-degree-sixteen-path-between-accurate-arms.md) 固定R2698初面，以两段实际16次位置多项式替换中央接缝及内段；全部4图零放宽通过，桥全程<.5557 ppb，合旧第9场全峰(.84530155045914,.875010)，相对R3473真实下降> .00215866。
+
+- [R3485](results/R3485-whole-motion-peak-moves-to-piece-nine.md) R3469中央桥合R3505第9场，完整同初面真峰(.77033049602996,.797103) ppb；从R3501再真降>.02438848，从R3473总降>.08006566，保27姿及全几何，四个准确窗半距总降>.10885016。
