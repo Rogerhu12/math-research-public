@@ -1,0 +1,206 @@
+name: Reduce both clock degrees over the fifteen retained exterior shoulders
+on:
+  push:
+    branches: [larger-6b811939-physical-1049]
+    paths: ['.github/workflows/larger-6b811939-fifteen-shoulder-profiles.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  spherical:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0]
+      max-parallel: 2
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      WORD: '0'
+      SECTION: ${{ matrix.part }}
+      PART: waist
+      ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
+      LAST_READ: 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Partial pull, compare all three rules, and restore exact source
+        shell: bash
+        run: |
+          set -euo pipefail
+          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+          GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf '%s' "x-access-token:$GH_TOKEN" | base64 -w0)"
+          export GIT_CONFIG_VALUE_0
+          git clone --quiet --depth=32 --filter=blob:none --sparse --no-checkout "https://github.com/$GITHUB_REPOSITORY.git" source
+          python - <<'PY'
+          import hashlib,json,os,pathlib,subprocess
+          from base64 import b64decode
+          from urllib.request import Request,urlopen
+          def fetch(oid):
+              req=Request("https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/git/blobs/"+oid,
+                          headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              with urlopen(req,timeout=60) as f: obj=json.load(f)
+              assert 0<obj["size"]<100000,(oid,obj["size"])
+              raw=b64decode(obj["content"])
+              assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==oid
+              return raw
+          rules={"README.md":"6ca87415936647a893e6ea85735f96498077e27f","topics/visible-flex-larger-amplitude/README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          rules["README.md"]="aaab1fabd751117ca136844e2163e6442ee15917"
+          pathlib.Path("rules.json").write_text(json.dumps(rules))
+          pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
+          PY
+          python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
+          import json
+          for path in json.load(open("rules.json")): print("/"+path)
+          PY
+          git -C source checkout --quiet main
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin "$(cat old-read)"
+          cat > read_rules.py <<'PY'
+          import datetime,json,pathlib,subprocess
+          def git(*a): return subprocess.check_output(["git","-C","source",*a],text=True).strip()
+          old=pathlib.Path("old-read").read_text().strip()
+          git("pull","--quiet","--rebase","origin","main")
+          new=git("rev-parse","HEAD")
+          rules=json.load(open("rules.json"))
+          for path,expected in rules.items():
+              actual=git("rev-parse",new+":"+path)
+              diff=git("diff",old,new,"--",path)
+              if diff: print(diff,flush=True)
+              assert actual==git("rev-parse",old+":"+path) and actual.startswith(expected),(path,actual,expected)
+          print("native-read",datetime.datetime.now(datetime.UTC).isoformat(),new,"three-rule-comparison",flush=True)
+          pathlib.Path("old-read").write_text(new+"\n")
+          PY
+          python read_rules.py
+      - name: Verify the archived B prices
+        shell: bash
+        run: |
+          set -eu
+          cat > coupled.py <<'INLINE_PROGRAM'
+          import os,time,hashlib,json,io,zipfile,urllib.request
+          from pathlib import Path
+          from functools import lru_cache
+          @lru_cache(maxsize=24)
+          def get_file(which,sha):
+              for delay in (7,22,65,None):
+                  try:return original_file(which,sha)
+                  except (OSError,TimeoutError):
+                      if delay is None:raise
+                      time.sleep(delay)
+          def original_file(which,sha):
+              req=urllib.request.Request("https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/%d/zip"%which,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"]})
+              class RemoveAuth(urllib.request.HTTPRedirectHandler):
+                  def redirect_request(self,*a,**k):
+                      r=super().redirect_request(*a,**k)
+                      if r:r.remove_header("Authorization")
+                      return r
+              with urllib.request.build_opener(RemoveAuth()).open(req,timeout=120) as resp:data=resp.read()
+              assert hashlib.sha256(data).hexdigest()==sha
+              return zipfile.ZipFile(io.BytesIO(data))
+          
+          from flint import arb,ctx
+          ctx.prec=192
+          def q(x):
+              n,d=float(x).as_integer_ratio()
+              return arb(n)/d
+          def getrow(t,name):
+              i,z,s=t
+              x=get_file(i,z).read(name)
+              assert hashlib.sha256(x).hexdigest()==s
+              return json.loads(x)
+          def up(x):
+              y=float(x)*1.000000000001+1.e-13
+              assert q(y)>x
+              return y
+          def maxi(a,b):
+              return a if a>b else b if b>a else max(a.upper(),b.upper())
+          def mini(a,b):return a if a<b else b
+          def radial(row):
+              a,b=map(q,row[2:4])
+              C=abs(-1+(a+b)/q(3.2))+arb('1e-13')
+              h=(b-a)/q(3.2)+arb('1e-13')
+              assert h>0
+              dm,ds=22,32
+              for R0 in [9,12,15.5,18,22,27,30,35,40,48,56,64,80,100,130,180,260,400,700,1000,2000,5000]:
+                  R=q(R0)
+                  x=C+h*(R+1/R)/2
+                  y=h*(R-1/R)/2
+                  D=mini(((1+x)**2+y*y).sqrt()+((1-x)**2+y*y).sqrt(),2+h*(R+1/R-2))
+                  if not D>2:continue
+                  s=(D+(D*D-4).sqrt())/2
+                  f=2*arb('.03')*s**120/(1-1/R)
+                  g=6*arb('.03')**2*s**240/(1-1/R)
+                  while dm>5 and f<arb('3e-16')*R**dm:dm-=1
+                  while ds>10 and g<arb('9e-15')*R**ds:ds-=1
+              return max(dm+5,ds,10)
+          pi=arb.pi()
+          orders=[[0,0.013671875,21,24,25],[0.013671875,0.015225383132953851,8,10,11],[0.015225383132953851,0.01953125,10,13,14],[0.01953125,0.08333333333333333,32,37,39],[0.08333333333333333,0.16666666666666666,29,34,35],[0.16666666666666666,0.25,25,30,32],[0.01953125,0.041666666666666664,19,24,25],[0.041666666666666664,0.08333333333333333,23,28,29],[0.08333333333333333,0.125,20,25,26],[0.125,0.16666666666666666,19,23,24],[0.16666666666666666,0.20833333333333334,18,22,23],[0.20833333333333334,0.25,17,21,22],[0.01953125,0.020833333333333332,8,9,10],[0.020833333333333332,0.041666666666666664,19,23,24],[0.041666666666666664,0.0625,16,21,22],[0.0625,0.08333333333333333,15,19,20],[0.08333333333333333,0.10416666666666667,15,18,19],[0.10416666666666667,0.125,14,18,19],[0.125,0.14583333333333334,14,17,18],[0.14583333333333334,0.16666666666666666,13,17,18],[0.16666666666666666,0.1875,13,17,18],[0.1875,0.20833333333333334,13,16,17],[0.20833333333333334,0.22916666666666666,13,16,17],[0.22916666666666666,0.25,14,16,17],[0.25,0.31640625,21,26,27],[0.31640625,0.3333333333333333,11,14,15],[0.3333333333333333,0.4166666666666667,23,28,29],[0.4166666666666667,0.5,23,28,29],[0.5,0.51953125,12,15,16],[0.51953125,0.5833333333333334,20,24,25],[0.5833333333333334,0.622,16,20,21],[0.622,0.6666666666666666,17,21,22],[0.6666666666666666,0.697,14,18,19],[0.697,0.703125,8,10,11],[0.703125,0.735,15,19,20],[0.735,0.75,11,14,15],[0.25,0.2916666666666667,17,21,22],[0.2916666666666667,0.31640625,13,17,17],[0.3333333333333333,0.375,16,20,21],[0.375,0.4166666666666667,16,20,21],[0.4166666666666667,0.4583333333333333,16,20,21],[0.4583333333333333,0.5,16,20,21],[0.51953125,0.5416666666666666,12,16,16],[0.5416666666666666,0.5833333333333334,16,20,21],[0.622,0.625,8,8,9],[0.625,0.6666666666666666,16,20,21],[0.703125,0.7083333333333334,8,10,11],[0.7083333333333334,0.735,14,17,18],[0.25,0.2708333333333333,12,16,17],[0.2708333333333333,0.2916666666666667,12,16,17],[0.2916666666666667,0.3125,12,16,16],[0.3125,0.31640625,8,9,10],[0.3333333333333333,0.3541666666666667,12,15,16],[0.3541666666666667,0.375,12,15,16],[0.375,0.3958333333333333,12,15,16],[0.3958333333333333,0.4166666666666667,12,15,16],[0.4166666666666667,0.4375,12,15,16],[0.4375,0.4583333333333333,12,15,16],[0.4583333333333333,0.4791666666666667,12,15,16],[0.4791666666666667,0.5,12,15,16],[0.51953125,0.5208333333333334,8,8,8],[0.5208333333333334,0.5416666666666666,12,15,16],[0.5416666666666666,0.5625,12,15,16],[0.5625,0.5833333333333334,12,15,16],[0.5833333333333334,0.6041666666666666,12,15,16],[0.6041666666666666,0.622,11,15,15],[0.625,0.6458333333333334,12,15,16],[0.6458333333333334,0.6666666666666666,12,16,16],[0.6666666666666666,0.6875,12,16,16],[0.6875,0.697,9,12,13],[0.7083333333333334,0.7291666666666666,12,16,17],[0.7291666666666666,0.735,8,10,11],[0.75,0.776,15,18,19],[0.776,0.8333333333333334,21,26,27],[0.8333333333333334,0.856,14,18,19],[0.856,0.916,24,29,31],[0.916,0.9166666666666666,8,8,8],[0.9166666666666666,0.951,21,25,26],[0.951,0.972,18,23,24],[0.972,1,27,31,32],[0.776,0.7916666666666666,12,15,16],[0.7916666666666666,0.8333333333333334,18,22,23],[0.856,0.875,13,17,18],[0.875,0.916,20,25,26],[0.951,0.9583333333333334,11,14,15],[0.9583333333333334,0.972,15,19,20],[0.75,0.7708333333333334,14,17,17],[0.7708333333333334,0.776,9,11,12],[0.7916666666666666,0.8125,13,17,18],[0.8125,0.8333333333333334,13,17,18],[0.8333333333333334,0.8541666666666666,14,17,18],[0.8541666666666666,0.856,8,8,9],[0.875,0.8958333333333334,14,18,19],[0.8958333333333334,0.916,15,19,19],[0.9166666666666666,0.9375,16,20,21],[0.9375,0.951,14,17,18],[0.972,0.9791666666666666,12,16,17],[0.9791666666666666,1,24,28,29]]
+          inputs=[(10,'.165'),(19,'.250'),(11,'.187'),(17,'.239'),(18,'.242'),(12,'.195'),(6,'.107'),(7,'.108'),(20,'.254'),(22,'.274'),(23,'.279'),(24,'.279'),(0,'.007'),(1,'.007'),(2,'.009')]
+          hashes=["3f8a74dc536d7ed13baa3dddb159f8d5af7d1dba05415d742215e6ece18b727c","4a6b93a70c1a122a0d60b4cea08e80d776dcc166e8a3a1eaec6e0802f344b9d8","15bda130e053a8e295b8438496ff96ad78c535ecddde7e0b689ac3ee0919a856","f407b8c73a58b5c3656bbb98ee19a2df5dac6f2ef022f66a3e7efb2301afb503","d168bf3cbec7ab1e4de3016bce42306c62c957b80ced90be24117be3d2531964","f4638275ce6f0e1f5cd5e42ff95ef398cb7f7d3100c40fdfda9b9d468c72febf","9ed6f68c3190bde1d3ed8d36c9f3f4ee4dbe476a6a55d9547e773bb404a7dc17","4dc838eb2ded071c5ba80b90bfe2972dbe6d99cffe4f37826818b20374bf027d","9f3616e89c82050bb1c4315245862a1929ae5c2e3e619f8c91806b03d6e35dc4","0be123fb95987d8f1965a36481bf5b9253fb1de02919e192971920b8e21a5957","343538dce676a66477fdfa4a8f78a6b413ee257d134a546ca1f65d4de185889a","fc2e652701971f9f1a5ddb5d06d80e7456b005896de7c0b737f4b8d0fe8e89a8","97414018795430a10e5411bca4de7368876529db7bcf7af4257f237fe55b98f4","7a0b37dca3a3d969b085adf9f635ecc0e3dff06e98686c890b5e54ff9d8877c2","685a977c8848da0b1a7e84e77f453d12b0e50ba4d2aadec08bc99a20417866c0"]
+          def outer(H,d,e):
+              intervals=(12*(e+8)+4)//5
+              factor=1/((d+8)*pi/(2*intervals)).cos()
+              assert 1/((24*pi/160).cos()*(242*pi/1344).cos())<arb('1.332')
+              value=(arb('1.332')*(arb(H)+arb('.00103'))+arb('.00003'))/arb('.9782')
+              return factor*(value+arb('.000201'))+arb('.000201')
+          results=[]
+          for (j,H),z in zip(inputs,hashes,strict=True):
+              r=getrow((16654762193,'fff6ecd98df58bb1962982bb16b58f772cdd5ae327661b8818307d02cd3701e4',z),'coupled-report-%d.json'%j)
+              assert r['interval']==j and r['complete']==len(r['rows'])==965
+              d,e=next((a,b) for x,y,a,b,c in orders if [x,y]==r['times'])
+              assert 8<=d<=e and r['n']==4*e
+              costT=outer(H,d,e)
+              clock=1/((d+e)*pi/(8*e)).cos()
+              res=[]
+              for i,row in enumerate(r['rows']):
+                  assert row[0]==i and row[4]<1.91 and row[5]<.0008 and row[6]<4.67
+                  L=radial(row)
+                  f=1/((L*pi/168).cos()*(278*pi/1536).cos())
+                  assert f<arb('1.48')
+                  m=q(row[7])*10**9;k=q(row[8])
+                  assert k<arb('.01341')
+                  raw=(f*(m+arb('.012'))+arb('.002'))/(1-f*(k+arb('2e-7')))
+                  cost=clock*(raw+arb('.000202'))+arb('.000202')
+                  total=arb('1.00004')*cost+costT
+                  res.append([i,L,up(f),up(cost),up(total)])
+              worst=max(res,key=lambda row:row[-1])
+              print('SHOULDER_REPRICE',j,d,e,H,up(clock),up(costT),worst,flush=True)
+              results.append(dict(index=j,d=d,e=e,H=H,clock=up(clock),transfer=up(costT),worst=worst,cells=res))
+          m=arb('.406275')
+          B=arb('1.262')*(((m+arb('1.563')*arb('.013'))/arb('.948')+arb('.002'))/(1-arb('1.32')*arb('.0134122'))+arb('.000201'))+arb('.000201')
+          T=outer('.2735',24,29)
+          mix=2*10**9*arb('1.69e-6')/arb('.22476')*(arb('1.262')*arb('1.62')/arb('.9782')).sqrt()*(arb('1.331e-6')+arb('1e-13'))
+          y=arb('1.00004')*B+T+mix
+          print('TWENTY_ONE_REPRICE',up(B),up(T),up(mix),up(y),flush=True)
+          p=Path('coupled-report-15.json')
+          p.write_text(json.dumps(dict(retained=results,twenty_one=[up(B),up(T),up(mix),up(y)]))+'\n')
+          print('TOTAL_REPRICE',max(r['worst'][-1] for r in results),up(y),hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
+          INLINE_PROGRAM
+          python -m py_compile coupled.py
+          pip --disable-pip-version-check --quiet install python-flint==0.8.0
+      - name: Bound the same physical peak using smaller polynomial degrees
+        run: |
+          set -eu
+          python -u coupled.py &
+          pid=$!
+          while kill -0 "$pid" 2>/dev/null; do
+            for i in $(seq 1 300); do
+              if ! kill -0 "$pid" 2>/dev/null; then break; fi
+              sleep 8
+            done
+            if kill -0 "$pid" 2>/dev/null; then python read_rules.py; fi
+          done
+          wait "$pid"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fifteen-shoulder-profiles-${{ matrix.part }}
+          path: |
+            coupled-state.npz
+            coupled-progress.json
+            coupled-report-*.json
+          retention-days: 30
