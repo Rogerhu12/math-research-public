@@ -241,3 +241,7 @@ The previous certificates cover the closures of all 520 changed material pairs. 
 | Total | | 11720 | 11702 | 17 | 1 |
 
 The only pair using the final threshold is $(84,76)$. With the 520 changed pairs, coverage is $12240/12240$. The upper bound leaves open both a whole-motion 1 ppm certificate and refinement for the same fixed input. [Pinned source](https://github.com/Rogerhu12/math-research-public/blob/afafac73fa0dbe71147da8e47fda2ba15ecdcb06/topics/visible-flex-new-mechanism/scripts/r940_reprice_all_unchanged_material_cells_of_the_twelve_patch_motion_on_the_continuous_clock.py) · [All five job logs and per-pair archives](https://github.com/Rogerhu12/math-research-public/actions/runs/49387526753).
+
+### Further subdivision of the remaining eighteen pairs
+
+Run 49406379918 split each of the eighteen complement pairs above 74.6 ppm once in radius on its quintic tangent controls, then restricted the angular evaluation to smaller intervals when required. No physical data or comparison criterion changed. Five pairs now pass at 74.65 ppm, five more at 74.68 ppm and two at 74.71 ppm. The other five pairs previously at 74.73 ppm retain that certificate, and $(84,76)$ retains 74.7482 ppm. The whole-motion upper bound remains 74.7482 ppm. [Source](../scripts/r940_verify_the_highest_remaining_prices_on_the_same_twelve_patch_motion.py) · [All four native groups](https://github.com/Rogerhu12/math-research-public/actions/runs/49406379918).
