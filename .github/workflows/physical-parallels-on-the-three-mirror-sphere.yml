@@ -1,8 +1,8 @@
-name: Enclose the induced comparison surface and its whole affine segment to the original middle
+name: Compare complete quartic links to the induced tensor including the near-diagonal sectors
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_an_induced_comparison_with_a_certified_affine_bridge_from_the_real_symmetric_middle.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_price_all_physical_times_against_the_single_symmetric_comparison_on_the_original_eleven_footprints.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -13,9 +13,9 @@ jobs:
       fail-fast: false
       max-parallel: 1
       matrix:
-        patch: [0]
+        patch: [3]
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    timeout-minutes: 335
     env:
       PATCH: ${{ matrix.patch }}
       OPENBLAS_NUM_THREADS: '1'
@@ -63,7 +63,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_an_induced_comparison_with_a_certified_affine_bridge_from_the_real_symmetric_middle.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_all_physical_times_against_the_single_symmetric_comparison_on_the_original_eleven_footprints.py
             /topics/visible-flex-new-mechanism/scripts/r940_a_two_pose_obstruction_outside_eleven_regions_and_a_true_local_quartic_position_change.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
@@ -247,14 +247,16 @@ jobs:
           echo 'b9763598efb4ccfcac010cfd2645307a6b3a051b795b00fa90bc0cf040a66467  seed.zip' | sha256sum -c -
           unzip -p seed.zip 'target-surface.npz' > target-surface.npz
           echo 'ead5c62fe0d8f9b052c647f18f7849b5b701035d3f17cae8f0d5b81dcb6b98e6  target-surface.npz' | sha256sum -c -
-      - name: Certify spectral errors and both principal curvatures on every material label and time
+      - name: Enclose all physical clock polynomials against the same induced tensor
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           export PYTHONPATH=$PWD/projection/topics/visible-flex-new-mechanism/scripts:$PWD/topics/visible-flex-new-mechanism/scripts
-          program=active/topics/visible-flex-new-mechanism/scripts/r940_an_induced_comparison_with_a_certified_affine_bridge_from_the_real_symmetric_middle.py
+          program=active/topics/visible-flex-new-mechanism/scripts/r940_price_all_physical_times_against_the_single_symmetric_comparison_on_the_original_eleven_footprints.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           python "$program" "support/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" "support/$parameters" "affine/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" belt-quartic.npz
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: symmetric-comparison-bridge
-          path: whole-segment.json
+          name: one-static-comparison-${{ matrix.patch }}
+          path: whole-history.json
           if-no-files-found: error
