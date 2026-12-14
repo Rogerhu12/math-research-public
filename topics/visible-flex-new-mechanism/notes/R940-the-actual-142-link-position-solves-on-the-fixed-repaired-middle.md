@@ -146,3 +146,22 @@ On this union of 282282 rows, the preceding saved input actually attains curvatu
 The retests cover the region of the correction. Its measured maximum displacement is $.00088649$. The curvature excess is at $v=.004122976699875147$, $\phi=.584586132983328$, precisely on the second meridional knot of the increment and inside one angular interval. The positive margins only apply at the indicated stations. The implied meridional curvature magnitude from the desired product fits the curvature limit there, but the actual Gaussian curvature product has not been fitted by this experiment.
 
 Archive 16822415649 has SHA-256 3fa61ab26fcd6e178d0bf26e1e6a7fdd4004c3a03f04baafc5dffe5948ff019a. The waist-lift.npz SHA-256 is ca62a1bc78613637391f410e2fb1e051243b446d3e39d53ac745c293f6d4a197.
+
+## Changing both physical principal curvatures to fit the waist of the repaired middle
+
+**Numerical, with separate geometry and metric tests.** At the same $H_1$ use the [two-layer source](https://github.com/Rogerhu12/math-research-public/blob/2b7caee7ad5e2286a122941d1c1acf184669a9c2/topics/visible-flex-new-mechanism/scripts/r940_the_signed_waist_and_the_product_of_the_two_real_curvatures_against_the_fixed_middle.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/2b7caee7ad5e2286a122941d1c1acf184669a9c2/.github/workflows/angular-projection-at-seventeen-spheres.yml), [run 49421075660 job 152121337365](https://github.com/Rogerhu12/math-research-public/actions/runs/49421075660/job/152121337365). Start with archive 16822415649 above. On the new 322112-row grid even the initial curvature product $R\max|\kappa_i|$ reaches $1.00088302$ at $(.00412298,.58413988)$. On 542 of the 2018 waist rows the old transverse curvature has the wrong sign. Its Gaussian curvature ranges from $-4.041$ to $+10.188$ against a wholly negative waist. Thus a positive parallel rate with the necessary lower bound alone had left a large second-derivative discrepancy.
+
+The added field has 16 radial and 264 angular intervals and vanishes with its first two derivatives beyond $v=.036$. At the waist write $a,b$ for the signed meridian and parallel curvatures with normal along $Y_v\times Y_\phi$, so $b>0$ is the desired turn. The mixed metric and mixed normal curvature vanish there by reflection. Besides the previous spectral and two-sided principal-curvature rows, include both signs of
+$$
+   .00085\,(ab-K_*)/\max(.035,\sqrt{|K_*|})
+$$
+with the full differential $a\,db+b\,da$ of the product. Each derivative includes the normal variation and change of the directional first form. Use angular counts 960 and 1056 and include the new and old correction knots. The endpoint half-chord difference is constrained at every step. Nine steps accepted by the combined merit rule give 91.84770 ppm and $R\max|\kappa_i|=.99887971$ in this training region. Intermediate iterates can violate the curvature bound.
+
+| New sample | Metric peak in ppm | $R\max\lvert\kappa_i\rvert$ | Minimum $b-.2992\lvert K_*\rvert$ | Maximum $\lvert ab-K_*\rvert$ |
+|---|---:|---:|---:|---:|
+| 1440 angular, 11 radial subdivisions through the old support | 105.20280 | .99925799 | .00138998 | .00758865 |
+| 1320 angular, 5 radial subdivisions plus 6 subdivisions of the new field within $.036$ | 93.71815 | .99891742 | .00138919 | .00817885 |
+
+On both tests the actual waist curvature product is negative, between $-.62003$ and $-.0003787$. The parallel curvature is in $(.00248,3.343)$ and the meridian curvature in $(-3.291,0)$. The displacement from the original first pose is at most $.00081012$ at these stations. Both intercepts rise by $.000123821971$ and their difference remains $.896484760639$. The unchanged outer station $(.28597273,.73194746)$ still costs 105.20280 ppm. The proof of the earlier whole-motion radius does not extend automatically to this changed first pose. No whole-sheet or time-continuous conclusion follows from these grids.
+
+Archive 16824952945 has SHA-256 fec16061ac847a3fcf96ec17611905a3614a64929e497ffd75f9268606f3b9ee. The new layer in waist-lift.npz has SHA-256 ffe28f65210759ea2f46dfe2d12bb4ca7705408b8b5946d4f93ba14ab5d4514d. Both this layer and the preceding archive are required.
