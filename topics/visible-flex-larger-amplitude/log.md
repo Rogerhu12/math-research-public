@@ -275,3 +275,5 @@
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R4171. 原B第21次全程真降：七条径带实际独立角场，.40122<M<.404275，旧层真实下界.40669。
 
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3425. Certify two physical sextics with signed Gram lower bounds and a quadratic joining field, retaining the fixed reference and all prescribed positions.
+
+2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3373. Insert two spatially C2 octics ending at the prescribed later mark and certify their whole-time Gram, reach and attachment estimates.
