@@ -286,3 +286,4 @@
 - 2026-12-14 05:46:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 固定g细化的原生恢复发现旧8项极点态错误借用新10项参考，造成维数不匹配。现各自用原配置重建Reference与系数空间，再投影到新160段场；冻结的参考、度量、幅度窗口不变，继续真实位置求解。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 05:49:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 扩至原142段全时连续位置。49221911357 四时刻细格对偶已登记。
+- 2026-12-14 05:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 C。加 .github/workflows/ninth-rolling-window-mode-returns.yml，以整数 Taylor 包围新第9组真管、二模回返、形算子全峰与四、六、八频的非共振余量。
