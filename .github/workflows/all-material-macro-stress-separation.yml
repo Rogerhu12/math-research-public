@@ -2,6 +2,7 @@ name: Separate the global common-metric stresses on all actual macro positions
 on:
   push:
     paths:
+      - '.github/workflows/all-material-macro-stress-separation.yml'
       - 'topics/visible-flex-new-mechanism/scripts/r940_separate_all_material_sites_and_both_extremal_times_before_updating_the_actual_macro_positions.py'
   workflow_dispatch:
 permissions:
