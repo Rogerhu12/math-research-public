@@ -1,0 +1,20 @@
+name: Certify the area and cuts of the whole short spindle receiver
+on:
+  push:
+    paths:
+      - '.github/workflows/astra-short-spindle-receiver-area.yml'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_certify_the_entire_area_of_a_short_spindle_receiver_with_a_truncated_rear_face.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  certify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts/r940_certify_the_entire_area_of_a_short_spindle_receiver_with_a_truncated_rear_face.py'
+          sparse-checkout-cone-mode: false
+      - run: python -m pip install -q python-flint==0.8.0
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_certify_the_entire_area_of_a_short_spindle_receiver_with_a_truncated_rear_face.py
