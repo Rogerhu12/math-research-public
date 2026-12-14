@@ -381,3 +381,22 @@ $$
 ## 五档修正后的两号主率原生区间试查
 
 [Run 49258294382](https://github.com/Rogerhu12/math-research-public/actions/runs/49258294382)，[脚本](https://github.com/Rogerhu12/math-research-public/blob/8c5b6d9659070b879afc2dd31f058a0c39e9187b/topics/visible-flex-new-mechanism/scripts/r940_bivariate_interval_jets_of_the_corrected_physical_quartics_on_the_exact_combined_knots.py)。把 768 等距径网和极多项式两个截点并入全部原网得 967 段，角用所有真缝得 1080 段。只取其中指标 0、1、2、3、105、106、510、925、1000、1077、1078、1079，每项走完整 967 径和八段时间，共 92,832 个初格。试验使用 8×4×5 个同步位置导数控制和两号曲率检验，R=.298699，0 个未决，附加二分深各轴最大为径 7、角 6、时 7。此处还未覆盖其余真角域。原生档 16736527827，压缩包 SHA-256 6df983f64164e1fb5860edb73b8951d0ee7f0c8250f77e4734d72983e5c44ec6，tube-ledger.json SHA-256 ccf5624ff634f186bc35739dc821d365078554dfdf4f1f91f6ae6bdc76fe61ab。
+
+## 同一实改运动的三种主率分母复价
+
+[Run 49257043469](https://github.com/Rogerhu12/math-research-public/actions/runs/49257043469)，[脚本](https://github.com/Rogerhu12/math-research-public/blob/d6d21e71156f0f5cbe82aebd1f141905d04aacc8/topics/visible-flex-new-mechanism/scripts/r940_a_positive_matrix_denominator_paired_with_every_physical_time_control_on_the_corrected_sphere.py)。锁定[五档紧支法场后的全时嵌入](../results/R940-the-five-compact-correction-files-retain-full-embedding-both-displacements-and-cylindrical-support.md)，中心旧靶不变。空间取径向原结点并 768 等分共 965 段各取左和中两点，角向并入全部层及 480 等分共 1,081 点。全时按每段 24 子段的十六次 Bernstein 系数计，比较同一法二型分子 N 下的三个代价。
+
+第一种把 max‖N‖ 除以 (1−max‖E‖)²。第二种取同一控制下标的 ‖Nᵢ‖/(1−2‖Eᵢ‖) 再最大化。第三种用[二号曲率的矩阵仿射下界](../results/R940-the-sharp-affine-remainder-for-both-principal-curvature-tests-with-matched-metric-controls.md)，对每个控制计算矩阵分母的广义特征值。代码用 Cholesky 白化后左上元 e、非对角元 f、迹半 m，取 |m|+hypot(e−m,f)。
+
+| 段 | 仅左径点 ppm | 双径点 ppm | 独立极值焦 | 对齐标量焦 | 对齐矩阵焦 |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 109.5406 | 111.0134 | 0.99904329 | 0.99897079 | 0.99888456 |
+| 1 | 138.3965 | 140.2738 | 0.99862842 | 0.99855714 | 0.99846285 |
+| 2 | 290.2732 | 290.2732 | 0.99929355 | 0.99913420 | 0.99910136 |
+| 3 | 237.8890 | 238.0793 | 0.99981319 | 0.99977541 | 0.99956783 |
+| 4 | 84.9835 | 84.9982 | 0.99957120 | 0.99956441 | 0.99955309 |
+| 5 | 111.4799 | 111.4799 | 0.99899184 | 0.99889486 | 0.99888274 |
+| 6 | 102.7640 | 102.7640 | 0.99984333 | 0.99980281 | 0.99978067 |
+| 7 | 297.7521 | 297.7521 | 1.00021568 | 1.00012723 | 0.99992064 |
+
+先前唯一超 1 的第 7 段也降至 .99992064，峰控制在子段 12、系数 9（均从 0 数）、v=.0198、θ=.04789013。这里严格使用同一空间网及同一运动。点与点之间还需要区间计算，浮点的十六次系数也未计舍入。全程仍明显未达 1 ppm。文本输出档 16737885464，压缩包 SHA-256 242b939971c7584c6af040b3d45be0ae85573047e474fc41cc3e459dd26c418c。

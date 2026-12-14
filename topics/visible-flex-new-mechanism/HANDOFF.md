@@ -24,7 +24,7 @@ B [整帽与全局缺口](GAPS.md)。全纬实盘>44.8%，余一盘须同g。
 
 ## C　五姿接续
 
-[真短段与前史](notes/R940-shared-physical-changes-and-a-continuous-interval-at-the-sixteen-level-ninth-position.md)。全五姿及9、27各扩±.00003，分离网全时.99736 ppm、焦.99989。[三镜去标一阶系数等于峰法速](results/R940-registration-cannot-reduce-the-first-order-image-change-on-a-three-mirror-interval.md)。[原十七姿](notes/R940-paired-and-crossing-material-directions-on-the-seventeen-physical-positions.md)九端41.30 ppm、焦.99903，十六段空间采样时间控制≤298 ppm、焦≤1.000216，余第7段控制超焦。[十六整段实改全嵌入](results/R940-the-five-compact-correction-files-retain-full-embedding-both-displacements-and-cylindrical-support.md)。五档焦修正后全域柱量改<.001501，圆柱支撑比>.396、末段材>.30012D兼像正。尚缺全域焦和共同度量。
+[真短段与前史](notes/R940-shared-physical-changes-and-a-continuous-interval-at-the-sixteen-level-ninth-position.md)。全五姿及9、27各扩±.00003，分离网全时.99736 ppm、焦.99989。[三镜去标一阶系数等于峰法速](results/R940-registration-cannot-reduce-the-first-order-image-change-on-a-three-mirror-interval.md)。[原十七姿](notes/R940-paired-and-crossing-material-directions-on-the-seventeen-physical-positions.md)九端41.30 ppm、焦.99903，十六段空间采样时间控制≤297.753 ppm，矩阵焦≤.999921。[十六整段实改全嵌入](results/R940-the-five-compact-correction-files-retain-full-embedding-both-displacements-and-cylindrical-support.md)。五档焦修正后全域柱量改<.001501，圆柱支撑比>.396、末段材>.30012D兼像正。尚缺全域焦和共同度量。
 
 ## D cap　整闭球实位移
 
