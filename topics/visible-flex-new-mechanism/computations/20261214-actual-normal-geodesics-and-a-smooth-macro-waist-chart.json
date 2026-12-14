@@ -1,0 +1,25 @@
+{
+  "initial_sha256": "262afef82639e006eb45db270ba25fb2e65a22fa740c249691d06d73c4a20f62",
+  "reach": 0.29866,
+  "waist_samples": 512,
+  "rays": 25,
+  "chart_cutoff": 0.25,
+  "geodesic_length": 0.65,
+  "geodesic_nodes": 49,
+  "geodesic_rtol": 1e-7,
+  "geodesic_atol": 1e-9,
+  "radial_degree": 8,
+  "angular_modes": 12,
+  "batch": 32,
+  "strengths": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "coarse_radial": 66,
+  "coarse_angular": 64,
+  "fine_radial": 132,
+  "fine_angular": 128
+}

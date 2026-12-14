@@ -373,3 +373,5 @@
 - 2026-12-14 20:35:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证 [镜弧精确双弦门](results/R940-an-exact-two-chord-test-on-mirror-curves-at-one-fixed-induced-metric.md)。固定镜上相邻两弧各≤πR即弦转角随有号曲率单调。正K开片仅需全时谱趋零和统一正管，真极限弧保锚姿的号，无须时模或二喷收敛。 续代入71中姿短正弧的真区间值。
 
 - 2026-12-14 20:36:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 有向证实 [镜弧精确双弦门](results/R940-an-exact-two-chord-test-on-mirror-curves-at-one-fixed-induced-metric.md)。原40区及四姿修正的真71靶，若保镜、锚短正弧转向、管≥.298645且谱趋零，则yz三标最大改量在30姿>.000292、35姿>.000278。未排有限1 ppm或换靶。 续在同靶支提高中时真实位置移动预算并检查实际曲率。
+
+- 2026-12-14 20:39 UTC Astra-new-mechanism-4fe8b2c7-20261202：用B已实测的散点真六喷，在已存宏幅球（262afef8）加其全部5850真实增量后积分腰部法向测地线；拟合保持三镜与极区恒等的C²双材料图，真链式比较曲率及转图后的旋转误差。仅为同像静态新输入，不声称换像或固定旋转g。
