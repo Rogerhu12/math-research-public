@@ -190,3 +190,5 @@
 - 2026-12-14 22:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_all_time_area_differences_with_the_exact_three_length_calibration_on_the_eleven_change_quartics.py)。合全部24480格与三镜真实矩，统一时间子区间实算三对角乘数和面积差，价格均对实际初姿。
 - 2026-12-14 22:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [校准后三镜面积界](results/R940-two-geometric-area-bounds-after-the-three-arc-calibration-of-the-eleven-change-quartics.md)。24480格与71整段合证面积差，原校准像任改材>7.1271 ppm；物理第四项只须付.00051930。
 - 2026-12-14 22:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [三弧与面积实闭合](results/R940-a-vertical-area-correction-with-the-three-mirror-arcs-fixed-on-the-eleven-change-quartics.md)。真实支撑3360格、349351曲率叶，联全域面积差给≤.000270765竖改足额。全球同面积形式和三镜统一开领同完整度量可兼得，八盘待定。
+
+- 2026-12-14 22:06:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 显式整闭凸帽接缝与法球全证，上盘极图六喷通过独立离散核。 results/R940-explicit-closed-caps-and-both-flat-poles-in-a-large-three-mirror-motion.md。

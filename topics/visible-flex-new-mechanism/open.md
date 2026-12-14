@@ -39,6 +39,8 @@
 
 [真实中姿换靶](results/R940-a-physical-change-of-the-middle-turn-with-a-full-bridge-under-0-128-ppm.md)。改位<.595微量、桥<.127058 ppm，消短正弧门。取末钟1/128真过渡，保74.75及管.299；另原40区换后整族对固定新真靶<120.127074 ppm、管.298749。
 
+[显式双帽六喷](results/R940-explicit-closed-caps-and-both-flat-poles-in-a-large-three-mirror-motion.md)。裸柱腰整球D₀<2.723、全管.303、同刻材>.336D与像正。可换H₁负领，两帽未共靶。
+
 [真实中姿整负带](results/R940-a-closed-thick-motion-preserving-the-actual-repaired-metric-on-a-whole-negative-waist.md)。全圈正宽真H₁，整球管>.1106D、同刻材>.370D及像正；另同靶管>.152D、材>.329D。两帽内部未等距。 同H₁的Fermi高度三阶若只准整纬平移则腰锁。 原40或.299管初位均须移>.0002642，固定y轴半弦则>.0005284。 轴差.896迫三阶高度差振幅系数>.39916。
 
 [法图指数与加密镜弧](results/R940-turning-and-the-local-index-of-the-gauss-map-under-metric-refinement-with-thickness.md)。极限|k|≥R|K|几乎处处；K>0或K<−1/(2R²)可锚定符号，直交顶点负阈值放至1/3。 真中姿全腰 k>.01367764，−.619965<K<−.000485944，精确保镜续接须 k_t≥R|K|。另证 C² 镜腰Fermi半宽πR/2，真管下水平切面管≥√(R²−z²)。

@@ -1,0 +1,112 @@
+# Explicit closed caps and their position derivatives on a full large motion
+
+**Proved geometry and a numerical evaluation program.** The construction below has a family of closed embedded spheres continuous in the $C^2$ topology, satisfying
+$$
+           D_0<2.723,\quad {\rm reach}\ge .303>.1112D_0,\quad
+           \delta_{\rm mat}>.916>.336D_0,\quad\delta_{\rm E}>0
+$$
+with the two inequalities for displacements holding at the same time. The spheres have flat polar disks and a short cylinder at the waist. This gives an explicit alternative to the smoothing stage of [the true negative belt construction](./R940-a-closed-thick-motion-preserving-the-actual-repaired-metric-on-a-whole-negative-waist.md). The bare caps are convex. They are starting positions for a solve allowing changes of shape. They do **not** preserve a common metric. The exact negative-belt replacement described at the end is separate.
+
+## Evaluator
+
+Use [the NumPy program](https://github.com/Rogerhu12/math-research-public/blob/ce941609414a20dd1f1211161bc2ec8952ca8f05/topics/visible-flex-new-mechanism/scripts/r940_explicit_closed_caps_with_both_flat_poles_and_fractional_parallel_arclength.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/ce941609414a20dd1f1211161bc2ec8952ca8f05/.github/workflows/angular-projection-at-seventeen-spheres.yml) at ce941609414a20dd1f1211161bc2ec8952ca8f05. It needs no archive.
+
+```python
+from r940_explicit_closed_caps_with_both_flat_poles_and_fractional_parallel_arclength import ClosedCap
+cap = ClosedCap(t)
+X, Xv, Xa, Xvv, Xva, Xaa = cap.evaluate(v, phi)
+x, y, angle, curvature = cap.waist(s)
+```
+
+Clock $0\le t\le1$ is scalar. Use $0\le v\le1$ from the waist to the north pole, $0\le\phi\le\pi/2$ from the positive first to the positive second axis, and $s$ for actual waist arclength. The evaluation stacks the position and its ordinary derivatives in the indicated order, in shape $(6,3)$ followed by the broadcast shape of $v,\phi$. At the pole the polar angle column vanishes. On $v\ge .90$ use the chart $((1-v)\cos\phi,(1-v)\sin\phi)$, where the map is affine with horizontal derivative $.165 I$. Reflect the quadrant across its three planes. At the cylinder the horizontal derivatives have even parity through the waist, and the height is odd. At an angular end the free coordinate and the height are even and the coordinate vanishing on that plane is odd. These give $C^2$ joins by the formulas below.
+
+The [test run 49403748568, job 152060248410](https://github.com/Rogerhu12/math-research-public/actions/runs/49403748568/job/152060248410) used six clocks $0,.14,.32,.5,.75,1$ with $1024\times241$ points per clock excluding the pole. It compared both derivatives of the first three rows with centered differences at ten further points per clock. The largest absolute difference was below $4.72\cdot10^{-9}$, and the largest sampled absolute principal curvature was below $3.300330034$. Initial half-chords were approximately $1.34422553323$ and $.42747408516$. The numerical evaluation uses twelve-point Gauss quadrature on the short nonconstant-rate transitions. The proof uses the exact integrals defining the motion.
+
+## Turns and half-chords
+
+Write $H=\pi/2$. The default $L=1.5343981$ can be replaced by any $1.53439<L<1.53441$. Use $A=1/.320$, $b=.190$, $w=.020$ and $c=(H-bL)/(A-b)$. The starting waist rate is $A$ up to $c-w$, then decreases linearly to $b$ by $c+w$ and stays there. Its integral is $H$. For $t\le1/2$ use the convex combination with weights $\cos^2(\pi t),\sin^2(\pi t)$ of this starting rate and the constant $H/L$. For $t>1/2$ reverse the arclength order of the rate at $1-t$. Use
+$$
+ \theta(s)=\int_0^s k,\qquad
+ T=(-\sin\theta,\cos\theta),\quad N=(-\cos\theta,-\sin\theta),\qquad
+ \gamma(s)=\left(\int_s^L\sin\theta,\int_0^s\cos\theta\right).
+$$
+All quadrants give a closed strictly convex $C^{2,1}$ curve with radius of curvature at least $.320$. Let $P$ denote the enclosed planar body.
+
+For the starting rate with an abrupt change at $c$, the axis half-chords are
+$$
+ X=\frac{1-\cos(Ac)}A+\frac{\cos(Ac)}b,\qquad
+ Y=\frac{\sin(Ac)}A+\frac{1-\sin(Ac)}b .
+$$
+One has $X>1.34423$, $.42726<Y<.42731$ throughout the stated $L$ interval. For instance $1.36207<Ac<1.36208$ can be sharpened by substituting the two endpoints of $L$ into the expression for $c$, and evaluating sine and cosine by the alternating series through degrees 15 and 16 with the next terms bounding the errors. The area between the two turn graphs before and after the linear rate transition is $(A-b)w^2/6=.000195666\ldots$. Therefore each axis half-chord changes by less than $.000196$, and the starting difference exceeds $.9165$. Throughout the motion both half-chords exceed $.427$ by concavity of sine and cosine on this interval. The final axes are exchanged.
+
+## Meridian and complete material chart
+
+Set
+$$
+ \rho=.303,\quad h=.001,\quad \tau=.01,\quad
+ S=\rho H/(1-\tau),\quad u_*=h+S,\quad v_*=.60,\quad d=.01 .
+$$
+The meridian parameter $u$ is physical arclength from the waist. Up to $u=h$ use offset $\beta=0$ and height $z=u$. On $h\le u\le u_*$ use the angle $\eta$ starting at zero with derivative
+$$
+ \eta'=\rho^{-1}\min\left(1,\frac{u-h}{S\tau},\frac{u_*-u}{S\tau}\right),
+ \qquad \beta'=\sin\eta,\quad z'=\cos\eta.
+$$
+The angle ends at $H$ and its derivative vanishes at the two ends. By symmetry $\beta_*=\beta(u_*)=z(u_*)-h$. Moreover
+$$
+ \beta_*\le\rho+S\tau
+$$
+by integrating $\sin\eta=\rho\,\eta'\sin\eta+(1-\rho\eta')\sin\eta$. Continue with $\beta'=1,z'=0$ beyond $u_*$. With $y=\min(v,v_*)$, choose
+$$
+ u=dv+(u_*/v_*-d)\left[y+\frac{v_*}{\pi}\sin(\pi y/v_*)\right].
+$$
+This is $C^2$, strictly increasing, gives $u(v_*)=u_*$ and ensures $\beta<.312$ on the whole parameter range.
+
+At each such offset use the fraction $\ell=\phi/H$ of the arclength on the parallel. Solve the strictly monotone scalar equation
+$$
+     s-\beta\theta(s)=(L-H\beta)\ell,\qquad
+     F=\gamma(s)+\beta N(s).
+$$
+Its derivative in $s$ is at least $1-.312/.320>0$. Put $D=(L-H\beta)/H$, $q=\theta-\phi$, $C=k/(1-\beta k)$. Direct differentiation gives
+$$
+ F_\beta=N+qT,\qquad F_\phi=DT,\qquad
+ F_{\beta\beta}=q^2 C N,\quad F_{\beta\phi}=-T+Dq C N,\quad F_{\phi\phi}=D^2 C N .
+$$
+In particular these second derivatives are continuous through the changes of rate slope. None uses a derivative of curvature.
+
+Up to $v_*$ take the horizontal position $F$. On and above $v_*$ set $e=(\cos\phi,\sin\phi)$, $a=.165(1-v)$ and
+$$
+   W=(1-w_0)F+w_0 a e,\quad
+   w_0=10x^3-15x^4+6x^5,\quad x=\min(1,(v-v_*)/.30).
+$$
+The height is the same $z(u(v))$. This is a $C^2$ join of the curved side to a flat disk. To see that the disk chart fills exactly once, the convex domain bounded by each $F$ contains the diamond on the two axes with positive half-chords greater than $.427-.312=.115$. Hence $(-N)\cdot F>.115/\sqrt2$. Also $e\cdot F>.115/\sqrt2$ since $F_x\ge.115(1-\ell)$ and $F_y\ge.115\ell$ by monotonicity of the sines and cosines along the parallel. Here $(1-\ell)\cos\phi+\ell\sin\phi\ge1/\sqrt2$ follows because the left side $f(\ell)$ is symmetric and $f''=2H(\sin\phi+\cos\phi)-H^2 f\ge(2H-H^2)f>0$.
+
+Both $-N$ and $e$ have nonpositive product with $F_\beta$, and both have strictly negative product with $ae-F$, since $a\le.066$. In fact $e\cdot F_\beta=-\cos q-q\sin q<0$, and $(-N)\cdot e=\cos q\ge0$. Thus $W_v$ has strictly negative product with the outward normal $\,(1-w_0)D(-N)+w_0 a e\,$ obtained by rotating $W_\phi$ by $-\pi/2$, for $v_* \le v<1$. Each section itself has increasing polar angle by positivity of $W$ against that same normal. Consequently each ray traverses the region between the two sections exactly once, in the inward direction. The inner disk uses ordinary polar radius $a$. This proves the chart assertion.
+
+## The global tube
+
+At a curved side point the outer normal is $(\cos\eta\,M,\sin\eta)$ with $M=-N$. The supporting plane with this normal touches at the indicated point. Indeed for fixed $M$ the horizontal support of the section at $u$ is $h_P(M)-\beta(u)$ and
+$$
+ \frac{d}{du}\big[(h_P(M)-\beta(u))\cos\eta_0+z(u)\sin\eta_0\big]
+                      =\sin(\eta_0-\eta(u)).
+$$
+The plane section formula holds by the positive radius of the parallel. This proves convexity also at the joins and horizontal faces by continuity and reflection.
+
+For the centers of the proposed inner tangent balls subtract $\rho$ times the outer normal. They use
+$$
+  \bar\beta=\beta+\rho\cos\eta,\qquad \bar z=z-\rho\sin\eta.
+$$
+Their meridian velocity is $(1-\rho\eta')(\sin\eta,\cos\eta)$ with nonnegative multiplier. In particular $\rho\le\bar\beta\le\beta_*$. The same support argument shows that the convex hull of these centers including the corresponding faces has support function equal to that of the solid minus $\rho$. Thus adding the closed ball of radius $\rho$ recovers the solid. The two-sided tangent-ball inequalities imply the stated reach for the boundary.
+
+The centers lie horizontally in $P\ominus\overline B^{\,2}_\rho$, whose quadrant length is $L-H\rho$ and whose maximum norm is at most that length by monotonicity of the quadrant coordinates. Their heights have modulus at most $h+S\tau$. This gives
+$$
+          D_0\le 2\left(\rho+\sqrt{(L-H\rho)^2+(h+S\tau)^2}\right)<2.723.
+$$
+As in the [belt construction](./R940-a-closed-thick-motion-preserving-the-actual-repaired-metric-on-a-whole-negative-waist.md), choose a time with $y$ half-chord increase greater than $.916$ at which the squared half-chord avoids the initial critical values of squared distance from the center. The axis exchange, central symmetry and Sard's theorem give both displacement claims.
+
+## Interface for the actual repaired belt
+
+Taking the exact $L$ of $H_1$ from the [integrated profile](./R940-a-closed-thick-motion-preserving-the-actual-repaired-metric-on-a-whole-negative-waist.md#turning-with-the-actual-arclength-and-curvature-measure) and identifying the waist by its exact arclength gives
+$$
+  .190\le k_t\le1/.320,\qquad |K_*|/k_t<.619965/.190<1/.303.
+$$
+The negative-band Cauchy problem there therefore applies to these data, with a different middle realization of $H_1$. The cylinder is exact up to $u=.001$. As in that proof use actual reference height as the transverse cylinder coordinate near the waist and interpolate by a logarithmic cutoff. This gives an exact $H_1$ belt of positive width while retaining reach at least $.302$ and $D_0<2.724$ by the strict margins. This operation is an existence argument and is not part of the numerical evaluator. The two full caps still require a metric solution.
