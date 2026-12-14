@@ -275,7 +275,7 @@ class Cartesian:
       metric_model=('frozen complete source angular mean' if self.frozen_q is not None else ('full physical angular mean' if self.cfg.get('free_meridian_average') else 'profile parameters')),waist_jet_defect=self.waist_defect(z),
       pole_curvatures=[pk1,pk2])
   if self.cfg.get('free_angular_average') or self.frozen_Q is not None:stats['angular_metric_log_ratio']=float(.5*abs(np.log(angle_scale)).max())
-  context=dict(jets=jets,h=h,A=A,B=B,C=C,det=det,radius=radius)
+  context=dict(jets=jets,h=h,A=A,B=B,C=C,det=det,radius=radius,residual=rr)
   if need_curvature:
    normal=np.cross(Ft,Fx);normal/=np.linalg.norm(normal,axis=1)[:,None]
    l=np.sum(normal*jets[2,0],axis=1);v=np.sum(normal*jets[1,1],axis=1)/R;w=np.sum(normal*jets[0,2],axis=1)/R**2
@@ -330,7 +330,84 @@ class Cartesian:
    J2=sp.hstack([J2,sp.csr_matrix((count,self.nmetric))],format='csr')
   return sp.vstack([J0,J1,J2],format='csr')
 
+ def angular_metric_normal(self,z,context,residual,build=True):
+  assert self.nmetric==0, 'angular-moment assembly currently expects a fixed or mean-defined metric'
+  nf=len(self.fields);factor=1./(3*self.ns)
+  if not hasattr(self,'moment_basis'):
+   P0=[];P1=[]
+   for kind,n,D,sl in self.fields:
+    local=np.array([j for j in range(D.n) if sl.start+j not in self.fixed])
+    P0.append(D.P[0][:,local].tocsr());P1.append(D.P[1][:,local].tocsr())
+   self.moment_basis=(P0,P1)
+  P0,P1=self.moment_basis
+  if '_angular_metric_arrays' not in context:
+   T=[]
+   for derivative in [0,1]:
+    arrays=[]
+    for kind,n,D,sl in self.fields:
+     arrays.append(np.column_stack([np.zeros(self.nt) if a is None else a
+         for a in self.angular_components(kind,n,derivative)]))
+    T.append(np.stack(arrays,axis=2))
+   Fx=context['jets'][1,0].reshape(self.nr,self.nt,3)
+   Ft=context['jets'][0,1].reshape(self.nr,self.nt,3)
+   em=np.exp(-context['h']).reshape(self.nr,self.nt)[:,0]
+   if self.frozen_Q is not None:Q=self.frozen_Q
+   elif self.cfg.get('free_angular_average'):Q=self.angular_length_mean(z)
+   else:Q=self.r.reshape(self.nr,self.nt)[:,0]**2
+   iq=em**2;iQ=1./Q;cross=np.sqrt(2)*em/np.sqrt(Q)
+   a10=2*iq[:,None,None]*np.einsum('rtj,tjf->rtf',Fx,T[0],optimize=True)
+   a11=cross[:,None,None]*np.einsum('rtj,tjf->rtf',Ft,T[0],optimize=True)
+   a01=cross[:,None,None]*np.einsum('rtj,tjf->rtf',Fx,T[1],optimize=True)
+   a02=2*iQ[:,None,None]*np.einsum('rtj,tjf->rtf',Ft,T[1],optimize=True)
+   if self.cfg.get('free_meridian_average') or self.cfg.get('free_angular_average'):
+    c=self.full(z);dq=np.empty((self.nr,nf));dQ=np.empty_like(dq)
+    bg0=None if self.reference_jets is None else self.reference_jets[0,0].reshape(self.nr,self.nt,3)[:,0,:]
+    bg1=None if self.reference_jets is None else self.reference_jets[1,0].reshape(self.nr,self.nt,3)[:,0,:]
+    for f,(kind,n,D,sl) in enumerate(self.fields):
+     p0=np.asarray(D.P[0]@c[sl]).ravel();p1=np.asarray(D.P[1]@c[sl]).ravel()
+     if kind=='z':freq=self.mode*n;weight=1. if n==0 else .5
+     elif kind=='w':freq=1+self.mode*n;weight=1.
+     else:freq=2*n+1;weight=.5
+     if bg0 is not None and n==0:
+      if kind=='u':p0=p0+np.sqrt(2)*bg0[:,0];p1=p1+np.sqrt(2)*bg1[:,0]
+      elif kind=='w':p0=p0+bg0[:,0];p1=p1+bg1[:,0]
+      elif kind=='z':p0=p0+bg0[:,2];p1=p1+bg1[:,2]
+     dq[:,f]=2*weight*p1;dQ[:,f]=2*weight*freq**2*p0
+    rr=context['residual'].reshape(3,self.nr,self.nt)
+    if self.cfg.get('free_meridian_average'):
+     a10-=(rr[0]+1)[:,:,None]*(dq*iq[:,None])[:,None,:]
+     a11-=.5*rr[1][:,:,None]*(dq*iq[:,None])[:,None,:]
+    if self.cfg.get('free_angular_average'):
+     a01-=.5*rr[1][:,:,None]*(dQ*iQ[:,None])[:,None,:]
+     a02-=(rr[2]+1)[:,:,None]*(dQ*iQ[:,None])[:,None,:]
+   context['_angular_metric_arrays']=(a10,a11,a01,a02)
+   log('CART_ANGULAR_MOMENT_ARRAYS',radial_points=self.nr,angles=self.nt,fields=nf,
+       bytes=sum(a.nbytes for a in [a10,a11,a01,a02]),memory=memory())
+  a10,a11,a01,a02=context['_angular_metric_arrays']
+  rr=residual.reshape(3,self.nr,self.nt)
+  b1=factor*(np.einsum('rtf,rt->rf',a10,rr[0],optimize=True)+np.einsum('rtf,rt->rf',a11,rr[1],optimize=True))
+  b0=factor*(np.einsum('rtf,rt->rf',a01,rr[1],optimize=True)+np.einsum('rtf,rt->rf',a02,rr[2],optimize=True))
+  gradient=np.concatenate([np.asarray(P1[f].T@b1[:,f]+P0[f].T@b0[:,f]).ravel() for f in range(nf)])
+  if not build:return None,gradient
+  q11=factor*(a10.transpose(0,2,1)@a10+a11.transpose(0,2,1)@a11)
+  q00=factor*(a01.transpose(0,2,1)@a01+a02.transpose(0,2,1)@a02)
+  q10=factor*(a11.transpose(0,2,1)@a01)
+  blocks=[[None]*nf for _ in range(nf)]
+  for f in range(nf):
+   for g in range(f,nf):
+    block=P1[f].T@P1[g].multiply(q11[:,f,g,None]).tocsr()
+    block+=P0[f].T@P0[g].multiply(q00[:,f,g,None]).tocsr()
+    block+=P1[f].T@P0[g].multiply(q10[:,f,g,None]).tocsr()
+    block+=P0[f].T@P1[g].multiply(q10[:,g,f,None]).tocsr()
+    if f==g:block=.5*(block+block.T)
+    blocks[f][g]=block.tocsr()
+    if f!=g:blocks[g][f]=block.T.tocsr()
+  normal=sp.bmat(blocks,format='csc')
+  assert gradient.shape==(self.nz,) and normal.shape==(self.nz,self.nz)
+  return normal,gradient
+
  def streamed_metric_normal(self,z,context,residual,build=True,block_radial=None):
+  if self.cfg.get('normal_assembly')=='angular_moments':return self.angular_metric_normal(z,context,residual,build)
   block=int(block_radial or self.cfg.get('normal_radial_block',32));assert block>0
   normal=sp.csr_matrix((self.nz,self.nz)) if build else None
   gradient=np.zeros(self.nz);factor=1./(3*self.ns)

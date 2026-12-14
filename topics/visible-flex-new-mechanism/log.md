@@ -297,3 +297,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 16:19:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。回到689对版重开全部高于75.25的真闭配对及一格邻域，联合角向跨镜相容二喷，再查真实位、厚、两谱号。更新角向投影工流。
 
 - 2026-12-14 16:21:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。8片共96对外区修真位置、两主曲率及端点管全部核过，同靶整球全时75.5 ppm，续453对跨界。D旧入口压到索引。
+
+- 2026-12-14 16:23:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 旧同g误差6.59728e−12峰迁至细化边缘；将所有剩余径向段精确二分到≤.002，M30与极12项不变。先沿全部实际角点收缩四个实位置导数矩，再和径向样条组装同一JᵀJ；缓存原线性化矩以加速重复右端，启动前直接矩阵等价检查仍强制。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
