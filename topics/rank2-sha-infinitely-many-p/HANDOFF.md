@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：6ca548890c0a6d6e4db1a909c594a490f827c49a
+最近读过的提交：9861919eac83b5bfe2c0386fde9ed8dc55011606
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -34,10 +34,6 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 
 ## 新增数学结论
 
-### R4619：Hecke contractions at unshifted indices remove the actual exterior valuations and converge to the original Fermat eigenspace
-
-在原 r-prime 下标直接构造固定次数真 Hecke 多项式 H_r，满足两条完整外素删除约束、H_r(a_r(f₀))=1 以及整个 tempered 区间 |H_r(x)|≤1−(x−a_r)²/(64r)。2×5 真整数矩阵的 minors gcd 控制整归一分母；其大于3的素因子仅能整除 a_r²−r，故≤2√(r/3)。原三条 CM eigensystem 的 Rankin–Selberg 素数正交给全部固定水平的谱分离。完整实际 λ 估值列由两真 cuspidal weight-1 theta 的 λ^(−j/2) Petersson 范数可和级数实现，完整三重积的原 rank-2 中心零使其与 f₀ 全 isotype 正交，因此收缩乘积强趋零。对移动 λ>qm，真实系数逐位有 ≪q √m floor(log(qmR_S)/logλ) 界；原最高壳系数与整数分母均保留，整个外位高度和仍未达到通常有限判据。[完整证明](results/R4619-hecke-contractions-at-unshifted-indices-remove-the-actual-exterior-valuations-and-converge-to-the-original-fermat-eigenspace.md)。
-
 ### R4623：Contractions with denominators only at three recover the original Fermat eigenspace at every odd level
 
 正密度真CM射线筛同时固定2/3处并排全部非3 Satake立方碰撞，实算 minors gcd e_r|9；在其真实整数像中取 B_r^(−d) 网格，得到 H_r∈Z[1/3][T]，最小分母精确 B_r^d，清分母最高系数±1。全部好研究处及11的原异地读数均无精度损失。保留集在每个奇水平严格分离 f₀ 与所有其他谱；潜在2处分歧CM扭明确排出适用范围，有限射线RS与无限筛尾分别控制。对完整整滤波后的原乘积，所有外位高度总和无条件≤C_Q mR_S log⁴(2QmR_S) exp(C_dΣr^(−1/2))；可选仍分离全部奇水平的真稀子族使指数因子一致有界。几乎所有合适起始m的实际最高私壳给相应下界≳Q R_SY/log(2QR_SY)，一致范围只到Q R_S为Y的有界对数幂；固定m增长S的非零与目标仍未给出。[完整证明](results/R4623-contractions-with-denominators-only-at-three-recover-the-original-fermat-eigenspace-at-every-odd-level.md)。
@@ -45,3 +41,7 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 ### R3814：Short simultaneous split Hecke generators bound the true Fermat discriminants and force a large real coefficient field in each clean block
 
 用范数≤p²/4的不同原始CM整数角在模p²互异、而验零角仅p+1个Teich点，证明两旧立方色同时非平凡的 ℓ≤(logp)^(2+ε) 中几乎全部有同一非零原残余对数。每个 clean A 因而由这些单个实际 Tℓ 生成，different 精确为2Tℓ−Tr(Tℓ)，判别式估值等于两同U根真特征值差的两倍；范数给 O_q,ε(p² loglogp/logp) 上界，且至少一个真全局实系数域次数≥logp/((2+ε)loglogp+log4)。另对每个实际系统、无需clean，定义全部p位按 f·h 计的真实Artin同余范数权ρ；短系数完全匹配后，两种split旧色的最坏卷积损失分别−8/−3，均值下界1−(7/3)logθ。对真实 BC_K(g)⊗ν 的p²导子用MV次凸，得ρ<(1−δ)e^(−3/7)<2/3，排除实域Q及p惰的实二次域。未把系数域大或整序判别式上界当作原Rankin向量指数上界。[完整证明](results/R3814-short-simultaneous-split-hecke-generators-bound-the-true-fermat-discriminants-and-force-a-large-real-coefficient-field-in-each-clean-block.md)。
+
+### R4476：The actual divided Fermat Rankin numerator is an integral Frobenius norm in the complete Steinberg order
+
+在原完整 old theta 壳内计算27→3正规化迹：Fourier截为1+pNt≡0 mod9，支撑a,b∈δ⁻¹O₃，两邻顶点各质量1/9且全局共轭同值；q处真差e_C,s−e_B,s为所选有限主系中的一线投影。两处固定整矩阵单位移到最小型，不除p。结晶M经真实裸Hecke与U动作自由秩一于T_O；区分线性相对U的标架置换与每纤维内部半线性Φ，由共同Hodge像得J=U⁻¹Φ整同构。质量-cup配对完整实现原Fourier格，给 eH#=U z·ι(σz)L，所有吸入L的因子皆单位。若A=Zp[x]、x²=d∈pZp、z=a₀+a₁x+U(b₀+b₁x)，既知pUS整除迫a₀∈pO及b₀σa₁=a₁σb₀ modp；原首允许商在最大剩余域精确为(d/p)Norm(a₁)+Norm(b₀)。vd=1且−d/p非平方时，它非零当且仅当a₁,b₀不同时零。尚未证明这些实际坐标或判别式条件在无穷p满足。[完整证明](results/R4476-the-actual-divided-fermat-rankin-numerator-is-an-integral-frobenius-norm-in-the-complete-steinberg-order.md)。
