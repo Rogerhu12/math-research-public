@@ -30,7 +30,8 @@ def inclined(c,steps):
     for sec,(a,l) in enumerate([(Dual(0),zs),(t0,Dual(pi/2)-t0)]):
         dt=l/steps
         for j in range(steps):
-            t=a+Dual(arb(j).union(arb(j+1)))*dt
+            fraction=Dual(arb(j).union(arb(j+1))/steps)
+            t=fraction*zs if sec==0 else (1-fraction)*t0+fraction*Dual(pi/2)
             if sec==0:
                 z=t;x=qq-c*z*z;y=(bb*bb-z*z-x*x).sqrt()
                 fp=-2*c*z;ww=(1+fp*fp).sqrt()
@@ -55,8 +56,11 @@ def main():
             ok=False
             if k>=5:
                 c=a.union(z)
-                val=inclined(c,512 if k<9 else 2048) if mode=='inc' else area_rate(q,c,768)
-                ok=val>arb(1)/10
+                try:
+                    val=inclined(c,512 if k<9 else 2048) if mode=='inc' else area_rate(q,c,768)
+                    ok=val>arb(1)/10
+                except ArithmeticError:
+                    val=arb('nan')
             if ok:price.append(val.lower())
             else:
                 if k>=16:raise ArithmeticError((mode,a,z,val))
