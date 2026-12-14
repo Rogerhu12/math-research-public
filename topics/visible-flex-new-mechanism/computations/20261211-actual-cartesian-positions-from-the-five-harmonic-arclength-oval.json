@@ -69,7 +69,7 @@
   0.958,
   1
  ],
- "continuation": "Evaluate exact physical spline two-jets on moving points and follow normal geodesics from the same true waist. Test whether curvature and Jacobi circumference become radial in geodesic coordinates. This is a numerical intrinsic diagnostic and does not certify an isometry or exclude all rotational metrics.",
+ "continuation": "Evaluate exact physical spline two-jets on moving points and follow normal geodesics from the same true waist. Test whether curvature and Jacobi circumference become radial in geodesic coordinates. This is a numerical intrinsic diagnostic and does not certify an isometry or exclude all rotational metrics. Cache fixed B-spline coefficient objects and verify diagonal point evaluation against the full tensor field before the intrinsic calculation. Use an independent 13-angle set.",
  "perimeter_scale": 1.0477,
  "arclength_modes": [
   1.2862,
@@ -2424,14 +2424,14 @@
   0.029,
   0.035
  ],
- "clock_angles": 17,
+ "clock_angles": 13,
  "clock_poses": [
   0,
   1
  ],
  "clock_length": 1.65,
  "clock_times": 34,
- "clock_rtol": 2e-9,
- "clock_atol": 2e-11,
+ "clock_rtol": 4e-9,
+ "clock_atol": 4e-11,
  "clock_step": 0.012
 }
