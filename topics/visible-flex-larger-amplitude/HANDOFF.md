@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 1c905cae43376c238f646feb9e2603ce7a60463a
+Latest README comparison: bd41009a066d612d48e20c7c71c53020c120e799
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: 1c905cae43376c238f646feb9e2603ce7a60463a
 
 ## 最近结论
 
-[R4547](results/R4547-a-second-replacement-at-the-retained-angular-maximum.md) 同一B初面、度量、材料与时间域达23次真实全程下降，M23<.401719<.4017423748<M22 ppb。
+[R4344](results/R4344-a-pressure-witness-in-the-second-annulus.md) 第36片.56<x<.57环内物面真价>.364408 ppb，见证在核心修正支持外，支撑下一次完整运动下降。

@@ -471,3 +471,5 @@
 - [R4571](results/R4571-tighter-prices-on-two-central-disks-from-filtered-samples.md) R3719同图36与37外盘真价分别<.0536与.251 ppb；连续逆滤波每轴范数≤√1.31，保原标签与物面。
 
 - [R4547](results/R4547-a-second-replacement-at-the-retained-angular-maximum.md) 同一B初面、度量、材料与时间域达23次真实全程下降，M23<.401719<.4017423748<M22 ppb。
+
+- [R4344](results/R4344-a-pressure-witness-in-the-second-annulus.md) 第36片.56<x<.57环内物面真价>.364408 ppb，见证在核心修正支持外，支撑下一次完整运动下降。
