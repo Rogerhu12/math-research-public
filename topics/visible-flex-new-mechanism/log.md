@@ -174,3 +174,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 
 - 2026-12-14 10:27:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。修正三轴标定诊断列表绝对值错误，加3个镜网恒等空间映射的面积一变；原失败49264898428无数学输出。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
 - 2026-12-14 10:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 补回 49263816607 实际中间姿及端点两份档案的编号与摘要，续算16格。
+
+- 2026-12-14 10:30:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。三镜校准支取五时间，实际物理雅可比用双复圆盘幂权和＋有向Gauss积分包面积。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
