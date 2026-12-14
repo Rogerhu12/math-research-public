@@ -419,3 +419,5 @@
 - 2026-12-14 07:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 B。[原真实初帽整纬的单周位移与L¹缺口](results/R940-a-round-material-latitude-on-the-full-parabolic-cap-has-a-strict-integral-metric-cost-at-positive-thickness.md)，D独核低正则椭圆、整纬延拓及L¹小行列紧性。
 
 - 2026-12-14 07:23:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。49234399120 首个细网扫描后漏导入 positions；已复用既有端点迭代器，原参数重跑。
+
+- 2026-12-14 07:24:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。登记 49233692082 曲率与应变实约束；在 .github/workflows/angular-projection-at-seventeen-spheres.yml 对当前大峰所在宽径格加点再迭代。

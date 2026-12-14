@@ -110,3 +110,18 @@ On a separate 960 by nine-offset by quarter-link validation the sampled maxima a
 | 1 | 90.565 | 88.396 | .998209 | .000033031 | .000693857 |
 
 These are sampled measurements. The new whole-time upper bound still needs an interval verification. The next problem is refinement with this new middle held physically fixed, using a separate moving-middle solve as a control.
+
+
+## Signed focal rows in the local control solve
+
+[Run 49233692082](https://github.com/Rogerhu12/math-research-public/actions/runs/49233692082), job 151463356238, [script](https://github.com/Rogerhu12/math-research-public/blob/c32d97ab3dba8e0d3dda4c21e1eae9d1a9cc104d/topics/visible-flex-new-mechanism/scripts/r940_adaptive_material_pulses_with_signed_physical_curvature_contacts.py), starting at the same 123 compact terms as [the 95 ppm proof](../results/R940-a-free-initial-vertex-and-123-compact-terms-lower-the-whole-sphere-motion-below-95-ppm.md). The true old middle is fixed throughout. The moving-middle trial is a separate line.
+
+Let $A=DX$, $G=A^TA$, $T=D^2X[e,e]$, $d=G^{-1}A^TT$, $N$ the chosen unit normal. At a unit principal direction $e$ for signed principal curvature normalized as $\kappa=-R N\cdot T$, use
+$$
+ D\kappa[V]=R N\cdot(DVd-D^2V[e,e])-2\kappa (Ae)\cdot(DVe).
+$$
+Indeed $DN[V]$ is tangential and satisfies $A^TDN[V]=-(DV)^T N$. This gives the first term from differentiating the unit normal. The second displayed term accounts for the varying first fundamental form. Use both signs and hard linear bounds at selected sites with $|\kappa|>.990$ on the 480 by four-offset mesh, checking each vertex and midpoint. Use the most active selected direction at a repeated eigenvalue. This is a sampled first variation and leaves the full nonlinear and interval tests necessary.
+
+On the 1200 by eleven-offset, 32-step grid, add 332 columns using 29248 strain rows and 18005 relevant focal rows. On a 1440 by thirteen-offset, 32-step grid add another 311 columns using 38802 strain rows and 16075 relevant focal rows. On the 1680 by fifteen-offset, 40-step validation grid the sampled peak is 93.104 ppm rounded up, compared with 94.243 on the first grid. The sampled maximum focal product over affected links is below .999395. The surviving peak is at vertex one in the wide radial span 76. The three ordered hot sample digests are b794ab7f13a8577326c0db533c31182f9217bb81715428cfc513b5083b112324, 3ff38885092a5baf7c86173244e63101c94088e14bdacea00004f280c142ac8f and 822bf81fa3483109123651be0ed439ea2a114c0c485becf34cc077cb9ccbdee8.
+
+Archive 16727245714 SHA-256 9e0ade21f1350a5a21e688fb2710c4de56590a085d9e7d5c5c194b4073bba37d, curvature-4.json 368e7615ed3703627a95476c390081a802f7de35770d3658dc61fe78339f2fa9, curvature-5.json 21fee5bfc4bce94e7e909c903df7b29ea88258717da7b6d7881276414909772a. The last file alone adds 643 terms to the prior 123.
