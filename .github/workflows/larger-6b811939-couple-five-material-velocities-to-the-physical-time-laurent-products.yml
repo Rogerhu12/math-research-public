@@ -1062,7 +1062,7 @@ jobs:
               return np.stack([part(1,0),part(0,1),part(2,0),part(1,1),part(0,2)],axis=-2)
           def hess4036(C,d):
               J=C[:,:, :,1:,:]*(np.arange(1,C.shape[-2])/float(d))[:,None]
-              D=evaluate3800(J,False)[:,:,:,:,:,:1,:]
+              D=evaluate3800(J,False)[...,:1,:]
               A=C*np.arange(C.shape[-1])[None,None,None,None,:]
               A[:,0,0]*=-1.;A[:,0,2]*=-1.;A[:,1,1]*=-1.
               F=evaluate3800(A[:,::-1],False)[...,::-1,:]
