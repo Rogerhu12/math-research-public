@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 73cf6554edaecdab8c87a427953bb4506fc79cb8
+Latest README comparison: 6e98f82aad0f298c7f0767be228364800f9dd8df
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -22,4 +22,4 @@ Latest README comparison: 73cf6554edaecdab8c87a427953bb4506fc79cb8
 
 ## 最近结论
 
-[R3936](results/R3936-local-envelopes-of-the-physical-correction-on-all-sixty-two-arcs.md) 用准确微分后的非负样条控制，对全62段修正及连接弦逐原生径格给出五列Cartesian导数包围，时间与出口舍入均收费。
+[R3964](results/R3964-angular-second-differences-of-the-pressure-contribution.md) 对19/33/42全892条保留压力多项式，严格包角二阶和四阶导数；插值余量.000362与可变预条件矩阵的全部Leibniz项分别计入。

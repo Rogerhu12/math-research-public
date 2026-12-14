@@ -327,3 +327,5 @@
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3860. Verify native, spectral and correction derivative layers on every exterior shoulder and both frozen joins, retaining true quintic time controls.
 
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3936. 全62段修正的径向局部五列导数包围，所有层、时段、支撑重叠和连接弦全部覆盖。
+
+2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3964. 三弧全892径条压力角二/四阶差分收费；原多项式均留存，插值余量.000362与矩阵导数全付。

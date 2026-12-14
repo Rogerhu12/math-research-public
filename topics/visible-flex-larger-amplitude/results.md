@@ -285,3 +285,5 @@
 - [R3860](results/R3860-uniform-carrier-bounds-on-all-exterior-arcs.md) 其余60弧及两冻结接弦全部满足载体五项界，伸长>.21、二阶导Lip<10⁴，可供统一拉回图构造。
 
 - [R3936](results/R3936-local-envelopes-of-the-physical-correction-on-all-sixty-two-arcs.md) 用准确微分后的非负样条控制，对全62段修正及连接弦逐原生径格给出五列Cartesian导数包围，时间与出口舍入均收费。
+
+- [R3964](results/R3964-angular-second-differences-of-the-pressure-contribution.md) 对19/33/42全892条保留压力多项式，严格包角二阶和四阶导数；插值余量.000362与可变预条件矩阵的全部Leibniz项分别计入。
