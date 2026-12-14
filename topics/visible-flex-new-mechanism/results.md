@@ -473,3 +473,5 @@
 - [Complete raw initial cap, area root and a two-variable intrinsic distance window](results/R940-the-entire-marked-rear-geodesic-and-the-area-select-a-physical-initial-spindle-cap.md)。
 
 - [A strict integrated cost for the physical raw positive latitude, including degenerating charts](results/R940-a-round-material-latitude-on-the-full-parabolic-cap-has-a-strict-integral-metric-cost-at-positive-thickness.md)。
+
+- [两张实斜面改初帽](results/R940-two-physical-inclined-plane-patches-change-both-complete-initial-latitude-belts-on-the-calibrated-thick-sphere.md)。 初物两侧原圆纬各有真正平片，纬向谱比<.949558、两片积分损>.00013285。两端面积根各唯一，全部斜角面积包络过；保共面积形式、标距2.228、两Gauss荷20与20+4π及双宏、全管。余盘的两向剪切仍缺，真实首变在11900独立站的RMS为1.474。
