@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：3eac25e37a5c2102bbf1b94520da460b2374bc93
+最近读过的提交：053963cef09eed50c7cd610deaebee28fa3674fe
 
 **主目标未完成。** 须一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。$E_{225}:y^2=x^3+225$ 代数及解析秩二。89主部零（R1516），17/29/41有限（R1568）；有限计算不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链和完整证明。
 
@@ -62,10 +62,10 @@ R4119/4131普通处同符号有理平方根仍缺无穷半阶1。R4107整数、R
 
 ## 新增数学结论
 
-### R3670：A Cartier differential with only simple poles on the fixed old conductor for the original noncentral Fermat digit
-
-原非中央端点A_q,p经ζ首坏项+bz^p/p的真实整规范，利用原Cν;p,1∈p消去参考低积，化为单一原行[z^{2p}](V²F₀/2+VF₁+F₂)。在特殊纤维有显式dZ=ω、dV=(−x+bZ^{p−1})ω；先取三个仅O有极的第二类核K_a，再Cartier，真微分仅在O与primitive旧3q挠点有单极，μ₆不变排除全部正则歧义。O留数为(Cη00 A)^1/p，给精确旧点和−Σcν(R)(K₂/2+a_RK₁+a_R²K₀/2)(−R)，无dyadic余项。明确沿用12月7日四稿；此端点的新固定极空间仍不单独证明无穷非零。[完整证明](results/R3670-a-cartier-differential-with-only-simple-poles-on-the-fixed-old-conductor-for-the-original-noncentral-fermat-digit.md)。
-
 ### R4159：The two actual Fermat colors remain independent under all short Hecke correspondences and cannot generate the unit full fibre by Cartan translates
 
 在保留真实右Cartan平均、旧3投影的完整第一主层上，两原色经全部n≤c√p的T_n及任意各项右k[G]系数仍不能生成已知单位读数的被动满纤维；更广为Σσ₁(n)≤c₁p的稀疏支撑。真平凡射影覆盖P维p、e_TP维2且原色杀socle，转成P/socle上各实际CM端点行的独立；唯一最高导子祖先、两原类字符、惰性四元数范数与p+1次插值给一致界。故有效单素数2−T_s投影须s≫p。结论限未作好Hecke局部化的这一方案，不推断原U_q/p的估值。[完整证明](results/R4159-the-two-actual-fermat-colors-remain-independent-under-all-short-hecke-correspondences-and-cannot-generate-the-unit-full-fibre-by-cartan-translates.md)。
+
+### R4364：The specified rank-zero Rankin row generates the entire cubic Hecke block and the original row is an integral even Hecke operator on it
+
+R4360的指定rankzero整Rankin行Hη是整个最小level27本原Fourier格S≅T^∨的T自由生成元，T=O[X]/F、X=T_p。全部实际特征零分支x（含非CM）有参考中心非零，系数估值精确−vF′(x)。原行唯一为P_qHη，保持旧层的χ_K扭把x送−x且两真Rankin单索引比相同，故P_q∈O[X²]；原Rubin比=P_q(0)，各分支比P_q(x)与之模x²相等。rank2已排所有分支单位；只有实际2≤vP_q(x)<min(4,2vx)窗口才可排原额外corank，未保证分支或窗口存在。[完整证明](results/R4364-the-specified-rank-zero-rankin-row-generates-the-entire-cubic-hecke-block-and-the-original-row-is-an-integral-even-hecke-operator-on-it.md)。
