@@ -363,3 +363,5 @@
 - [R4068](results/R4068-complete-arc-with-inverse-material-field.md) 新33整面全时<.257 ppb；宽条付导出费，极窄连片由真实物面导数桥接。
 
 - [R4216](results/R4216-true-refinement-of-whole-pressure-motion.md) 固定X初面、度量、标签、时间，新33场并去36补丁给 .427308<M1<.431677<.43526<M_X，真实再降一层。
+
+- [R4260](results/R4260-2016-mode-material-substitution.md) 用2016个角模式实现X1；逐别名Parseval尾界保33<.257，整个真峰与大截断版本相同，均恰等于未改38段峰。
