@@ -100,3 +100,5 @@
 
 - 2026-12-14 17:43:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。用二次切图和记录半径迭代，证缩弦法力在法向可微处只落真主率饱和，含奇异测度。上谱闭包外面积乘子局部常，非零时几乎处处H=0或真主率饱和。
 - 2026-12-14 17:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实位](scripts/r940_fit_the_six_remaining_pairs_of_the_new_quartic_pressure_table_on_every_changed_rectangle.py)。四组9792对合表后，原表仍须75的六对按五个互离真支撑联动，避角96旧区边界，逐支撑重验双率与全时张量。
+
+- 2026-12-14 17:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [前四组整表](notes/R940-complete-sector-audits-and-disjoint-repairs-of-the-two-grid-quartic-motion.md#all-9792-pairs-of-groups-zero-through-three)。五区换入后9792对全时75、双率2787625叶无余，最后一组待回。

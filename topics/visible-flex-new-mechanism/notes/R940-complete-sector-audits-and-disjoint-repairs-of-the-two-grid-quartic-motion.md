@@ -39,3 +39,17 @@ All five replacements have disjoint support interiors, also after angular pairin
 | 2 | 51 | 0 | 1 | 1 | 2 |
 
 The two previously repaired rectangles add another 100 pairs at 74.3. Thus all 4896 pairs of these groups pass at **74.85 ppm** with only three needing this upper level, the two above and $(66,50)$. There are twenty further changed pairs outside these two groups. In particular $(59,71)$ requires the 74.95 test in task zero. No global threshold follows from this count.
+
+## All 9792 pairs of groups zero through three
+
+**Interval bound.** On group three the original two-grid position table passes at 75 ppm. There are 2445 pairs at 74.75 and three at 75. Both focal signs at .298672 pass with 715770 leaves, no unresolved tests and movement below .000121862.
+
+[Group three source](https://github.com/Rogerhu12/math-research-public/blob/a873aeb051c6747c91e3bd92c94c07b8ad24bc69/topics/visible-flex-new-mechanism/scripts/r940_enclose_quartic_belt_group_three_over_every_physical_parameter_and_time.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/a873aeb051c6747c91e3bd92c94c07b8ad24bc69/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49337396803](https://github.com/Rogerhu12/math-research-public/actions/runs/49337396803), job 151822862767. Archive 16790261860 SHA-256 39d186731bb0cd40ee3d62503881eb74869d9b05d6b02e80878adbd3c89f2bf9. The support.json digest is 95b374ee272c83f5a1f5b69297fb021cad84110559a57875a4c3bcc6ced22f2c.
+
+Combine all four groups with the five full changes through task two. Their actual supports have 245 pairs within the four groups and 15 in the remaining group. Remove every old test inside a changed support. The precise retained results on 9792 pairs are 230 at 74.3 ppm, ten more at 74.5, one more at 74.6, 9542 more at 74.75, three more at 74.85 and six more at **75**. The last six are untouched pairs
+$$
+ (20,60),\ (104,71),\ (106,58),\ (107,76),\ (108,50),\ (108,76).
+$$
+The retained table has 2787625 geometric leaves, no unresolved tests and movement below .000131673. These numbers apply only to these four groups and only to the positions specified here.
+
+[Reconciliation source](https://github.com/Rogerhu12/math-research-public/blob/c1daf6a225618a1c4a0e5ff4a01a2b8e5e2c9e88/topics/visible-flex-new-mechanism/scripts/r940_check_all_replacements_and_the_first_four_sector_ledgers_of_the_two_grid_quartic_motion.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/c1daf6a225618a1c4a0e5ff4a01a2b8e5e2c9e88/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49351214519](https://github.com/Rogerhu12/math-research-public/actions/runs/49351214519), job 151872710285. Archive 16790910882 SHA-256 6b31276615d2fbe0bac3e8a9006d495093777031b64f7c9921bc54babe03e7c3. The merged.json digest is 76f0e980122df21c783c47f4059369a8d0ef36c89ea17556823be30a02d4206e.
