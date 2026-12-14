@@ -277,3 +277,5 @@
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3425. Certify two physical sextics with signed Gram lower bounds and a quadratic joining field, retaining the fixed reference and all prescribed positions.
 
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3373. Insert two spatially C2 octics ending at the prescribed later mark and certify their whole-time Gram, reach and attachment estimates.
+
+2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3365. Local C2 displacement fields correct both charts on the tenth sextic; exact Gram, curvature and connection controls retain the same reference and full motion.

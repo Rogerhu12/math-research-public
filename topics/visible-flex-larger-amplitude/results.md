@@ -235,3 +235,5 @@
 - [R3425](results/R3425-two-more-sextics-and-a-low-price-connection.md) 同一W13初面新增两条实际六次时间弧及接合，全程保几何与指定姿态，新增弧<.146 ppb、接合<.66。
 
 - [R3373](results/R3373-an-accurate-interval-ending-at-the-later-mark.md) 两条实际八次弧在整片与全部时刻<.01 ppb，准确区间终止于既定.856姿态，半距降>.00709056。
+
+- [R3365](results/R3365-an-accurate-interval-through-the-tenth-sextic.md) 局部肩部与盘部场令第十弧全域<.01 ppb，准确区间半距降>.09541016；第十一弧<.125、接合<.66。

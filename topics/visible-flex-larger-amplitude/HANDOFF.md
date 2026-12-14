@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: a5af1c43671d9ca03c2a6cab3520d4f8896cb884
+Latest README comparison: 2817a920e7dae85f3d8969eca8ff0fe36be801dc
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -22,4 +22,4 @@ Latest README comparison: a5af1c43671d9ca03c2a6cab3520d4f8896cb884
 
 ## 最近结论
 
-[R3373](results/R3373-an-accurate-interval-ending-at-the-later-mark.md) 两条实际八次弧在整片与全部时刻<.01 ppb，准确区间终止于既定.856姿态，半距降>.00709056。
+[R3365](results/R3365-an-accurate-interval-through-the-tenth-sextic.md) 局部肩部与盘部场令第十弧全域<.01 ppb，准确区间半距降>.09541016；第十一弧<.125、接合<.66。
