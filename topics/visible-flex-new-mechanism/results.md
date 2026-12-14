@@ -2,6 +2,7 @@
 
 - [三镜与真实子午弧](results/R940-three-nonconstant-mirror-curvatures-and-one-changing-arc-force-a-physical-shape-correction.md)。十一/十二补初等距群有限，同一子午镜弧跨时长变迫任保镜材图>30.64 ppm，任连续材图仍有严格正底。另给真实三轴标定的初径界。
 
+- [真实中姿H的镜腰反号价](results/R940-the-order-of-two-overlapping-mirror-chords-with-a-common-curvature-profile.md#certified-horizontal-loss-from-the-axis-of-the-realized-middle)。三镜、真锚姿、管≥.298645且谱趋零，原十一补初腰φ=0或33π/480至少一标须移>.00495173；只用了正K开片保号。
 - [可重叠的有序双弦]( results/R940-the-order-of-two-overlapping-mirror-chords-with-a-common-curvature-profile.md)。镜弧长各≤πR/2，左右端分别排序则弦转角在上下曲率模型转角之间。给双弦不同长度的移位价和线性表扫描。
 
 - [真实法移的整时下降](./results/R940-a-real-normal-displacement-strictly-lowers-the-entire-clock-price-on-the-old-extremal-material-patch.md)。旧锐点开邻域每步至少改善 $.0672s$ ppm，整钟两号全过，小步保全球实际几何。

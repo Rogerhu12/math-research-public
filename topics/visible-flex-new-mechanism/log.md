@@ -68,3 +68,4 @@
 - 2026-12-14 21:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [整开平直镜网](results/R940-a-flat-open-grid-on-one-thick-macro-motion-with-all-six-axis-feet-preserved.md)。定量端角压直到等长同轴脚，横向双矩配平，真两号管及宏幅保持；统一正宽开网与任选实姿H严格同度量。数值实例以前驱镜校准为条件，整盘待解。
 
 - 2026-12-14 21:11:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 按全奇次付价同时复算五个尺度对旧打印值的 1e−12 余量及整 71 半链接的面积跨度，以原生几何乘积档作输入，原弧表一律不用。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
+- 2026-12-14 21:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [镜腰两标真下界](results/R940-the-order-of-two-overlapping-mirror-chords-with-a-common-curvature-profile.md#certified-horizontal-loss-from-the-axis-of-the-realized-middle)。R=.298645、同一真H锚、持续保镜时，初两标至少移一枚>.00495173，正K开片保号已足，适于谱趋零列，不排单个1 ppm。

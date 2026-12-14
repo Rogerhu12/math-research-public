@@ -30,7 +30,7 @@
 
 [十一补全域74.75 ppm](results/R940-disjoint-actual-quartic-controls-and-one-spectral-comparison-over-the-entire-motion.md#the-motion-with-eleven-disjoint-changes)，真管≥.298672、同刻像正。[初径<2.986446、材>.300184D](results/R940-tight-initial-diameter-and-a-wider-tube-test-for-the-complete-quartic-motion.md)。原物任靶>74.74843790 ppm，第十二修改只在40对证<74.25。
 
-[固定靶实位](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md)，整数姿真H修后复网85.80 ppm、时内90.12且焦越门。[整中段及真实靶姿](results/R940-one-real-comparison-surface-and-a-certified-bridge-at-the-middle-of-the-quartic-motion.md)含实际达到H的完整宏幅轨迹全管、同一H全域<93 ppm，桥末1/57过1 ppm。续H多钟实位加密。[真平直镜网](results/R940-a-flat-open-grid-on-one-thick-macro-motion-with-all-six-axis-feet-preserved.md)在镜校准假设下开带精确，待解八个反射等价盘。[早期实位、六短段及方向排除](notes/2026-12-14-position-links-through-the-fixed-metric-comparisons.md)。
+[固定靶实位](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md)，整数姿真H修后复网85.80 ppm、时内90.12且焦越门。[整中段及真实靶姿](results/R940-one-real-comparison-surface-and-a-certified-bridge-at-the-middle-of-the-quartic-motion.md)含实际达到H的完整宏幅轨迹全管、同一H全域<93 ppm，桥末1/57过1 ppm。[镜腰锚定](results/R940-the-order-of-two-overlapping-mirror-chords-with-a-common-curvature-profile.md#certified-horizontal-loss-from-the-axis-of-the-realized-middle)同H保镜趋零且管≥.298645，初两标至少一枚须动>.00495173；续试换靶及非局部实位。[真平直镜网](results/R940-a-flat-open-grid-on-one-thick-macro-motion-with-all-six-axis-feet-preserved.md)在镜校准假设下开带精确，待解八个反射等价盘。[早期实位、六短段及方向排除](notes/2026-12-14-position-links-through-the-fixed-metric-comparisons.md)。
 
 ## D cap　整闭球实位移
 
