@@ -1,0 +1,29 @@
+name: Price the compressed waist against the native initial sphere
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_price_native_waist_continuation_by_its_gauss_curvature.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  waist:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Restore the true initial and terminal jets
+        run: |
+          set -euo pipefail
+          python -m pip -q install numpy python-flint
+          gh api -H 'Accept: application/vnd.github.raw+json' "repos/${GITHUB_REPOSITORY}/contents/topics/visible-flex-new-mechanism/scripts/r940_price_native_waist_continuation_by_its_gauss_curvature.py?ref=${GITHUB_SHA}" > waist.py
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16543322183/zip" > native.zip
+          python -u waist.py native.zip
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: original-r2118-waist-complete-angular-jets
+          path: waist-jets.json
+          if-no-files-found: warn
