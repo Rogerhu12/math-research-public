@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：74f7f88c377622791f465eeca8368b34f476b119。
+最近已读公开根与本题 README 的提交：873bbca54dd389f8dcbd41be6ec63854d1a5fbad。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -12,7 +12,7 @@
 
 [C3静态分支](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：真弦.072/.495165ppm；下一实际.073/1.57435ppm，仍缺宏幅、同g收敛与真换像。
 
-[宏幅首姿旋转靶](notes/R940-a-macro-initial-sphere-and-its-actual-orbits-for-a-rotational-metric.md)：固定弦 .896484761、R=.29866，5850系数真更新使缺陷 .796575→.615661（非ppm），位移 .024654。继续全向量曲率锥；另接D205真首姿与真测地图。q/Q自由，未有固定g换像族。
+[宏幅首姿旋转靶](notes/R940-a-macro-initial-sphere-and-its-actual-orbits-for-a-rotational-metric.md)：固定弦 .896484761、R=.29866，5850系数再25次真更新使缺陷 .615661→.304778（非ppm），位移 .049574。继续全向量曲率锥，另接D205真首姿与真测地图。q/Q自由，未有固定g换像族。
 
 [固定真实均值首姿](notes/R940-fixed-physical-mean-metrics-and-the-actual-macro-initial-sphere.md)：同570真Gram均值g，14783系数密网86.2335ppm，新网89.4025ppm且焦门失败。已将640×9网纳入可分离真六喷及完整曲率锥，另800×11网验。未有全时1ppm或冻结精化收敛。
 
