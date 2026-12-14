@@ -328,3 +328,5 @@
 
 - 2026-12-14 13:02:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。九姿真曲面、面积标量和材料图固定后，反算同标共靶，再将该靶按真材料映射直接复核两张细网。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
 - 2026-12-14 13:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [全角联动的另四组实位移](scripts/r940_crossed_spatial_corrections_and_the_angular_midpoint_on_the_remaining_four_regions.py)。两旧物理区及两新外区，120角中线以系数奇偶耦合整场。原三镜不动，首姿全域检查。
+
+- 2026-12-14 13:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [285端点与另2448对](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md)。49285109924 p=0全76.5、744649管叶，端差>.896486196131，待整球嵌入和初径即可同刻两标。
