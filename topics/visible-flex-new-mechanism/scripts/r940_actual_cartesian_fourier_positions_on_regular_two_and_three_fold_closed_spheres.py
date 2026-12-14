@@ -639,10 +639,14 @@ def main():
   rd=np.load(cfg['restore_direct']['input'],allow_pickle=False)
   assert sha(cfg['restore_direct']['input'])==cfg['restore_direct']['sha']
   knots=rd['knots'];oldcfg=json.loads(str(rd['config']))
-  if cfg.get('nested_position_ranges') or cfg['position_harmonics']!=oldcfg['position_harmonics'] or cfg['pole_terms']!=oldcfg['pole_terms']:
+  if (cfg.get('nested_position_ranges') or cfg.get('nested_max_span')) or cfg['position_harmonics']!=oldcfg['position_harmonics'] or cfg['pole_terms']!=oldcfg['pole_terms']:
    mids=.5*(knots[:-1]+knots[1:]);chosen=np.zeros(len(mids),dtype=bool)
    for left,right in cfg.get('nested_position_ranges',[]):chosen|=(mids>=left)&(mids<=right)
    knots=np.unique(np.r_[knots,mids[chosen]])
+   if cfg.get('nested_max_span'):
+    limit=float(cfg['nested_max_span']);assert limit>0
+    while np.any(np.diff(knots)>limit*(1+1.e-12)):
+     mids=.5*(knots[:-1]+knots[1:]);knots=np.unique(np.r_[knots,mids[np.diff(knots)>limit*(1+1.e-12)]])
    model,z=restore_nested_position(cfg,ref,rd,knots)
   else:
    for key in ['fundamental_mode','reference_position_base','frozen_axis_position_base','extra_metric_degrees','fixed_metric',
@@ -718,6 +722,9 @@ def main():
    log('CART_CHUNK_LIMIT',stage=stage,seconds=time.monotonic()-START);break
   if ind['metric_peak']>cfg['advance_tolerance'] or (cfg.get('chord_constraint',True) and abs(ind['chord']-target)>cfg['marker_tolerance']) or not model.valid(ind):
    log('CART_STOP',stage=stage,reason='actual metric, chord or physical curvature gate');break
+ if cfg.get('report_metric_spectrum'):
+  specpath=out/'final-metric-spectrum.json';specpath.write_text(json.dumps(metric_spectrum(check,z),indent=2))
+  log('CART_SPECTRUM_FILE',sha=sha(specpath))
  path=out/'cart-report.json';path.write_text(json.dumps(reports,indent=2))
  log('CART_COMPLETE',sha=sha(path),seconds=time.monotonic()-START,memory=memory())
 if __name__=='__main__':main()
