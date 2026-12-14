@@ -441,6 +441,6 @@ def main():
  for i,tag,x in zip(ids,records,coeff):
   initial=V.pose(i,1.,0.)
   d=V.G.apply(x)
-  report("VERIFY",i=i,tag=tag,initial=score(V.now,initial),final=score(V.now,initial+d),shift=np.sqrt(dot(d[0],d[0])).max())
+  report("VERIFY",i=i,choice=tag,initial=score(V.now,initial),final=score(V.now,initial+d),shift=np.sqrt(dot(d[0],d[0])).max())
  report('DONE',mem=memory(),elapsed=time.monotonic()-start)
 if __name__=='__main__':main()

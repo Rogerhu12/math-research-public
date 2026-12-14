@@ -326,3 +326,5 @@
 
 - 2026-12-14 09:35:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。改用首九姿重修的143项真实位移及每项前后两邻姿作为非仿射列，联动全段焦与四方向谱，独立十分时估价。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_relinearize_at_the_proposed_seven_position_update_of_each_paired_quartic.py` 第2、7段在七姿拟议位置上更新真实角向行，再确定本轮增量。
+
+- 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_two_coordinate_registration_of_the_actual_middle_and_rotation_of_the_transferred_tangent_frames.py` 修复49255168037最终检验的同名报告参数，原两坐标配准、拟合输入不变。
