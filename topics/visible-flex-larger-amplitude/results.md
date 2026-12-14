@@ -427,3 +427,5 @@
 - [R3529](results/R3529-sharp-cubic-interpolation-on-a-trigonometric-mesh.md) Sharp cubic trigonometric remainder and tensor denominator >.954 for existing shoulder fields; no map change.
 
 - [R3533](results/R3533-two-shoulders-and-remaining-high-cells.md) Existing W13 shoulders 8/21 <.565/.532; R3461 directly recomputed cells <.548; other disk groups <.564/.543. No additional true descent.
+
+- [R3537](results/R3537-joint-coefficient-bound-for-reduced-degree-test.md) Joint Fourier coefficient bound improves the unchanged R3469 bridge to <.550; provides .4/.625 sample thresholds for forthcoming real ninth-piece candidate.

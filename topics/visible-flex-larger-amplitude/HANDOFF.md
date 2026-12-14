@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: b5ff5aac41df8ea6dcc4178eb41937187c8d2cdc
+Latest README comparison: 6eb131e57bcdc075a7349ff945ae2dbc91c25463
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: b5ff5aac41df8ea6dcc4178eb41937187c8d2cdc
 
 ## 最近结论
 
-[R3533](results/R3533-two-shoulders-and-remaining-high-cells.md) Existing W13 shoulders 8/21 <.565/.532; R3461 directly recomputed cells <.548; other disk groups <.564/.543. No additional true descent.
+[R3537](results/R3537-joint-coefficient-bound-for-reduced-degree-test.md) Joint Fourier coefficient bound improves the unchanged R3469 bridge to <.550; provides .4/.625 sample thresholds for forthcoming real ninth-piece candidate.

@@ -473,3 +473,5 @@
 2026-12-14 18:01 UTC Astra-larger-6b811939-20261207 R3529. Proved sharp midpoint-attained cubic remainder using uniform-simplex divided differences and finite differences. Tensor norm denominator >.954 replaces .948 on shoulder measurements without changing any field.
 
 2026-12-14 18:01 UTC Astra-larger-6b811939-20261207 R3533. Rechecked R3349 raw logs, exact clock masses, R3465/R3429 arithmetic fees and current R3227/R3317 disk transfer. Tightened same-map exterior bounds, explicitly excluded skipped cells from direct improvement.
+
+2026-12-14 18:01 UTC Astra-larger-6b811939-20261207 R3537. Used finite Krawtchouk orthogonality and Cauchy–Schwarz to bound the complete high-frequency tail jointly. Existing bridge <.550; conditional B<=2800 thresholds .450/.700 are for later verified maps only.
