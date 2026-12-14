@@ -399,3 +399,5 @@
 - [R4219](results/R4219-two-material-frequencies-with-the-same-corrugated-reference.md) 在同一波纹初面上导出双材料频率的可积性与非线性余项，保相位格点一致；全局实现另待验证。
 
 - [R4183](results/R4183-joint-pricing-on-two-fixed-pressure-references.md) 同一H与完整X两独立参考的共同签价分别<8.032与<7.871 ppb；用于后续细化的全运动预算，不新增物面层。
+
+- [R4231](results/R4231-cancelling-the-mixed-differential-of-the-two-heights-on-the-whole-oscillating-arc.md) 两高度混合微分被精确抵消；保同实际实现，含慢Hessian后的价格差<.000185+.0000074m′，须独立验证新代理价。

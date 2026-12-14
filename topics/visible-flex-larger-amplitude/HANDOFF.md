@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 0bfe33c67a4c090c10591843822056c5d0f67fbd
+Latest README comparison: 81729506c76197547aea649e4265315a422c9ec5
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: 0bfe33c67a4c090c10591843822056c5d0f67fbd
 
 ## 最近结论
 
-[R4183](results/R4183-joint-pricing-on-two-fixed-pressure-references.md) 同一H与完整X两独立参考的共同签价分别<8.032与<7.871 ppb；用于后续细化的全运动预算，不新增物面层。
+[R4231](results/R4231-cancelling-the-mixed-differential-of-the-two-heights-on-the-whole-oscillating-arc.md) 两高度混合微分被精确抵消；保同实际实现，含慢Hessian后的价格差<.000185+.0000074m′，须独立验证新代理价。
