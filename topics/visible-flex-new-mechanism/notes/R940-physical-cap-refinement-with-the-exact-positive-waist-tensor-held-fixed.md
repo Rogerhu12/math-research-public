@@ -41,3 +41,21 @@ After 21 rounds on 720 angular intervals and six radial subdivisions per span th
 |1200|10|122.560|78.965|.999118|
 
 At the latter resolution the largest error was at clock 35 near $(v,\phi)=(.26888,.59821)$. The largest sampled displacement from the old reference was .0002010, the first radius was 1.49322146 and the axis gain was .896455336. These are numerical samples of seven physical positions. The comparison has moved since the fixed-center solve. This step carries no conclusion about convergence at one fixed metric or about the missing clock intervals.
+## Freezing the seventh position after the joint solve
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/dc665af4fe07331d07dc51fbe9731f57dab6b5e0/topics/visible-flex-new-mechanism/scripts/r940_freeze_the_symmetric_joint_solution_and_refine_all_six_positive_turn_position_fields.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/dc665af4fe07331d07dc51fbe9731f57dab6b5e0/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49402578639](https://github.com/Rogerhu12/math-research-public/actions/runs/49402578639), job 152056097523. Archive 16813244156 SHA-256 6f650127b282459b2f764e754ea000c3df4a789ac364b5e313b9323db8567eaa. The waist-fixed-cap-updates.npz SHA-256 is 2731a390b5838307f8d7e3e977607671cdfb3c3e3e6b84d73c93d07f1e1b652c, control digest bc86653deab997371fb964732c142178ce33122f57e0714c737c347d63782f48.
+
+Use the complete central position $Z_{71}$ with the seventh row of joint-caps.npz added. Its first form is now the fixed metric for all six other solves and both spatial grids. This means a pointwise definition from the very same spatial basis coefficients, including the polar additions. The normalized arclength in the underlying waist formula is evaluated by quadrature on each mesh. No target tensor is reoptimized in passing from one mesh to the next.
+
+Start from rows one through six of the joint calculation. Keep the 601 constrained coefficients of the added level zero and change only the other coefficients of the 120-span space. Minimize the upper quadratic and lower affine Gram tests against the frozen tensor, with the physical constraints as in the previous step. There are up to 19 pressure rounds, with 65 ppm as the working goal on $960\times 8$.
+
+| First-half clock | Fit ppm | Independent $1440\times10$ before | Independent $1440\times10$ after | Focus after |
+|---:|---:|---:|---:|---:|
+|0|69.147|75.971|73.373|.998853|
+|29|65.065|77.195|70.445|.998907|
+|35|65.080|78.954|70.009|.998689|
+|39|65.055|75.869|68.522|.998529|
+|55|65.000|72.035|66.095|.997735|
+|57|65.000|71.080|65.720|.989392|
+
+The first four peaks on the independent grid all lie on the row $v=.28554$, with angular coordinates about $.729766,.571595,.569414,.560687$, respectively. The remaining two peak at $v=.0328,.18757$. The first radius is 1.49322172 and the axial gap .896455336. The largest observed displacement from the earlier reference has risen to .000237137. The maximum sampled waist error is below $8\cdot10^{-10}$ ppm. The full target indeed stayed fixed in this step. The spectral prices are still estimates on finite grids and at selected clocks.

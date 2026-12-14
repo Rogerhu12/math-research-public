@@ -192,3 +192,4 @@
 - 2026-12-14 22:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [三弧与面积实闭合](results/R940-a-vertical-area-correction-with-the-three-mirror-arcs-fixed-on-the-eleven-change-quartics.md)。真实支撑3360格、349351曲率叶，联全域面积差给≤.000270765竖改足额。全球同面积形式和三镜统一开领同完整度量可兼得，八盘待定。
 
 - 2026-12-14 22:06:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 显式整闭凸帽接缝与法球全证，上盘极图六喷通过独立离散核。 results/R940-explicit-closed-caps-and-both-flat-poles-in-a-large-three-mirror-motion.md。
+- 2026-12-14 22:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-cap-refinement-with-the-exact-positive-waist-tensor-held-fixed.md#freezing-the-seventh-position-after-the-joint-solve)。六姿同一已改中姿固定g复网峰78.954→73.373 ppm，前四峰均在v=.28554；续增该行自由度并检全钟。
