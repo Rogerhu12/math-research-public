@@ -283,3 +283,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 
 - 2026-12-14 11:13:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [方形联合密度精配面积及三镜](results/R940-a-positive-density-on-the-unit-square-for-the-whole-area-and-the-three-exact-mirrors.md)。单位行列积分和四边正迹可显式同取，真极点正则且C²精配可C¹任逼。 续全域位置和曲率。
 - 2026-12-14 11:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [十六段自由共同张量](scripts/r940_eliminate_the_free_symmetric_target_at_every_label_of_the_certified_sixteen_quartics.py)。恢复五档和六场全部真实位置，联合消元每点 3 个度量分量，取真时间和细分 Bernstein 两组作全端自由压强输入。
+
+- 2026-12-14 11:15:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。方形实面积图按初末边界及中姿腰、两子午真速，修四边密度和各边际。双网并核镜及内域。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
