@@ -320,3 +320,4 @@
 - 2026-12-14 20:06:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 27个较小连通区762对全时全域过74.75 ppm、.299管，其中536对过74.5，初径<2.98646040，保同刻两标。整球11876对过74.75、全部过75。余364对在最大连通区。见 results/R940-lower-material-errors-on-every-pair-of-the-142-link-motion-by-opening-the-exterior-regions.md。
 
 - 2026-12-14 20:06 UTC：49379905025恢复首姿的焦乘积为.9999500000000032，仅因重算舍入比额外硬门多3.2e−15而在初检停止，尚未求新步。明确加入5e−13的该门重算容差；相对真实reach阈值1仍保留约5e−5余量，线性目标.99985不变。
+- 2026-12-14 20:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [整时四次矩阵门](results/R940-exact-time-blocks-and-finite-spectral-witnesses-for-physical-quartic-updates.md)每材每号10/8阶或真位联改13/8阶块，双线性化仅付两项明平方。仿射连接以两端下余量平方根和为准，续实际靶姿与整时姿联算。

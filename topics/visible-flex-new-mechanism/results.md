@@ -1,5 +1,7 @@
 # results：当前结论与完整历史索引
 
+- [整时四次矩阵门](results/R940-exact-time-blocks-and-finite-spectral-witnesses-for-physical-quartic-updates.md)。逐材每号10/8阶块、至多十个时向证人；联改真位置及一张真实靶姿用13/8阶块，含仿射接入充要式。
+
 - [法线四维图与双压力线界](results/R940-a-normal-line-chart-bounds-both-reach-pressures-and-determines-their-tangents-on-curves.md)。两压力及同号球心像的球质量≤Cr；完整线图典型投影绝对连续。有限长部分可整且两心切速平方恰为两号占比的四倍，未排弥散部。
 
 - [同一材位场的八时面积下界](results/R940-eight-physical-times-bound-the-error-of-every-common-additive-position-field.md)。十一补宏物在同一空间坐标系的八个真姿有开片面积应力，任何逐姿共加同一 $P$ 的保管列都有严格正谱底。
