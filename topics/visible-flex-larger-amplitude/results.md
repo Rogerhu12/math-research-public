@@ -165,3 +165,5 @@
 - [R3341](results/R3341-the-first-extension-before-the-old-anchor.md) 第一个反向 sextic 与完整左接弦通过，左准确区间扩至 [.6202421361150093,.6296171888430071]，整球 <.01 ppb、半距降 >.00630959，保右准确弧及几何。
 
 - [R3385](results/R3385-a-lower-witness-for-the-quintic-profile.md) 在真实固定度量下直接有向计算左右两个广义特征值，证 R3353 全程 1.33384813115<M<1.3359651 ppb，峰在左接弦；R3341/R3345 扩展均保此界。
+
+- [R3608](results/R3608-keep-the-full-pressure-increment-through-the-terminal-arc.md) 保同一完整压力初面，去掉第 61 钟的冻结返程；剩余 20 径条的局部扰动严格过曲率界，全程上界仍 <311 ppb，厚度与可见位移保持。
