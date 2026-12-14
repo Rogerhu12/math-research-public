@@ -47,3 +47,44 @@ Consequently all tests, across the sphere and the entire clock, cut affine half-
 On each temporal half-link the true $X_t$ and $dX_t$ are cubic polynomials or lower. The factors $X_{t,a}^2$, $(dX_{t,a}(v))^2$ and $b_{aj}$ thus have degrees at most $6,6,2$. The physical Gram polynomial has degree at most $14$ and admits ordinary de Casteljau time tests. The [solver for the nonlinear coordinate maps](../scripts/r940_change_each_world_coordinate_by_its_integrated_squared_slope_on_the_actual_whole_macro_motion.py) implements the Bernstein products, recovers actual continuous clock and tangent contacts on spatial samples, and uses their signed balances as cuts on all world-coordinate controls. The simpler [constant-in-space derivative controls](../scripts/r940_solve_the_whole_time_world_axis_metric_program_on_actual_cubic_positions_with_full_tangent_tests.py) use degree eight. Neither a sample optimum nor the existence of the convex formulation certifies that this family attains one ppm.
 
 The method also permits other prescribed spatial profiles that are even in the coordinate. The same tensor identity remains affine if $k_a$ is an affine linear combination of them. The tube estimate requires separate uniform bounds on $k_a$ and $\partial_u k_a$. No such changes are made to the degree-fourteen numerical input above.
+
+## Coupled cubic changes in world coordinates
+
+There is also a full-motion calculation with off-diagonal changes of the physical derivative. For both exchanged endpoints use the same coefficient convention as above. Set all coefficients to zero at the middle. At each time and for a world point $x$, define
+$$
+  H_a(x)=x_a+W_a(x),\qquad
+  W_a(x)=10^{-6}x_a\left(c_{a0}+\sum_{b=1}^3c_{ab}x_b^2/4\right).
+$$
+Each coefficient is quadratic in Bernstein form on every temporal half-link. At each of its three control points impose, for every $a$ and $b$,
+$$
+ |c_{a0}|+3\sum_m |c_{am}|\le70,\qquad
+ |c_{b0}|+\sum_m |c_{bm}|+2\sum_a |c_{ab}|\le70.
+$$
+These inequalities persist throughout each half-link. On the convex hull of the original surfaces $|x|\le2$. The two bounds control the row and column sums of $DW$ respectively, since
+$$
+ 10^6\partial_b W_a=
+ \delta_{ab}\left(c_{a0}+\sum_m c_{am}x_m^2/4\right)+x_ax_bc_{ab}/2 .
+$$
+Consequently $\|DW\|_{\rm op}\le s=70\cdot10^{-6}$. For unit directions $u,v$ the absolute value of each component of $D^2W[u,v]$ is at most $3\cdot10^{-6}\sum_m|c_{am}|$. Thus $\|D^2W\|\le\sqrt3s$. Every true position $H_t(X_t)$ is an embedding. Applying the normal-chord estimate above, with lower and upper Lipschitz factors $1-s,1+s$, gives
+$$
+ \operatorname{reach}(H_t(X_t))\ge
+ \frac{(1-s)^2\cdot .298749}{1+s+.298749\sqrt3s}>.29867545 .
+$$
+The new initial diameter is below $2.9864602(1+s)<2.986670$. Each point changes by at most $2s$. The same two axial material pairs as above have a half-chord gain exceeding $.896484760639-4s-.0000005>.300068D_0'$ on the last half-micro-unit interval. The endpoint interval exists since the original increase is greater than $.00079$ and the loss is at most $4s$. The maps preserve all three coordinate mirrors. The same critical-value choice on the interval gives positive image displacement at a time attaining this material bound.
+
+For the actual material vectors $V=dX_t$ and $L=DW(X_t)$, let
+$$
+  P_t=V^\top(I+L+L^\top)V,\qquad
+  G_t=(d(H_t\circ X_t))^\top d(H_t\circ X_t).
+$$
+The tensor $P_t$ is affine in all physical coefficients. Simultaneously on the entire material surface, clock and tangent circle,
+$$
+ P_t\le G_t\le(1+\xi)P_t,\qquad \xi=\frac{s^2}{1-2s}.
+$$
+Indeed $G_t-P_t=V^\top L^\top L V$ and $P_t\ge(1-2s)V^\top V$. Write $e$ for a feasible maximum relative error against one free common target for $P_t$. The corresponding target for $G_t$ may be multiplied by the midpoint of $1-e$ and $(1+\xi)(1+e)$. The additional relative cost then equals
+$$
+  \frac{(1-e^2)\xi}{2+(1+e)\xi}\le\frac{\xi}{2}.
+$$
+Starting from $G_t$, divide its lower bound by $1+\xi$ and use the same midpoint normalization. Thus the optimal common-target price of the true physical family and that of the affine tensors differ by less than **.002451 ppm**, including after taking infima over the allowed controls. This target rescaling requires a free comparison metric.
+
+The original positions and their material derivatives are cubic in time on each half-link. The affine tensor $P_t$ has degree at most 14, and the true $G_t$ has degree at most 22. The [physical position solver](../scripts/r940_move_the_entire_thick_sphere_by_three_coupled_cubic_world_coordinate_maps.py) uses the degree-14 tensor and the global remainder above. It fits all twelve coefficient functions together, updates the active material points on two entire spatial grids and evaluates the resulting positions on two further grids. Certifying the continuous spatial domain at one ppm still requires a successful choice of coefficients and spatial enclosure.

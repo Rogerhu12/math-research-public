@@ -370,3 +370,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 16:59:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。1034对全返，两对只过75.75 ppm，故仍用453对75.4 ppm。启动最大片内19余点的双密195对真位置，更改本题工作流。
 
 - 2026-12-14 16:59:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。1034对真位置含镜及角中线双侧共喷，全域管和两位移达标，12213对过75 ppm，另两对仅75.75故最佳仍75.4。续118/195对双密修正。
+
+- B 续：[耦合三次环境实位](results/R940-integrated-coordinate-stretches-give-a-convex-whole-motion-metric-test-with-a-certified-tube-and-free-endpoints.md#coupled-cubic-changes-in-world-coordinates)已给闭球全钟曲率管及双宏预算，冻结同一组物理系数后真实自由靶价格与仿射代理相差<.002451 ppm。C 独核，完整材料格求解仍在进行。
