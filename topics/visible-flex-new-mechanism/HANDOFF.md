@@ -36,15 +36,15 @@
 
 ## C exact jet extension
 
-当前做中球升管的正压力价、纵向受压弧带与全局闭合。
+当前做原142段全域几何与材钟联解、负曲双渐近波和全局冻结靶。
+
+[负区紧支修正的真实均匀误差底与两个出口](results/R940-a-uniform-error-floor-and-two-outgoing-traces-for-compact-metric-corrections-in-negative-curvature.md)。单渐近图上 C² 预算 γ 足够小，固定光滑增量 e h 若线性出口不消，真实谱余量至少 c min(e,e²/γ³)，免限频；两出口皆消则一次 O(e²)。反圆弯整扇显式正测试。
 
 [负区精确双渐近周期元](results/R940-an-exact-two-wave-cell-and-a-global-small-metric-correction-in-negative-curvature.md)。两相交波在隐式快坐标解全二次度量式，有限图册异频共拼。沿两渐近方向同正的 e 增量可一次误 O(e^1.5 L²)、位置 O(eL)、C² 价 O(1/L)。同负区一般误差可共改静靶一次。
 
 [全域凸改形、共享静标量与两块四阶焦矩阵](results/R940-a-convex-correction-test-with-one-static-scalar-exact-focal-matrices-and-a-recentered-clock.md)。共同 g′=(1+a)g，反向 Jacobi 钟。两侧 Gram 凸切平面的保守量仅增量平方，焦门逐点无需选方向，任固定非零钟可重定中心继续精化。
 
 [原142段的真 Jacobi 材钟与局部二次测试](results/R940-a-local-quadratic-metric-test-and-a-Jacobi-clock-on-the-original-142-piece-motion.md)。Ψ=exp_g(v) 反向计时。只用旧点两喷，|v|≤.0001、‖∇v‖≤.1 时 I+∇v 的 .87 ppm 配真几何窗口即得全域 1 ppm；钟的曲率余可在固定 v 继续精化。
-
-[142整时改形的107微长度窗口](results/R940-a-normal-displacement-window-of-107-millionths-on-the-full-142-piece-motion.md)。新浸球只需落在旧像 .000107 邻域且主率≤1/.2986651，自动嵌入和全管，三镜下同刻材>.30008D₀像正。
 
 ## D cap　Bour 环面的共同度量
 

@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[负区紧支修正的真实均匀误差底与两个出口](results/R940-a-uniform-error-floor-and-two-outgoing-traces-for-compact-metric-corrections-in-negative-curvature.md)。单渐近图上 C² 预算 γ 足够小，固定光滑增量 e h 若线性出口不消，真实谱余量至少 c min(e,e²/γ³)，免限频；两出口皆消则一次 O(e²)。反圆弯整扇显式正测试。
+
 [原142段的交换对称标量靶与四时修正](notes/2026-12-14-0148-shared-scalar-metric-and-the-physical-142-piece-tests.md)。同网自由静标量最优95.10 ppm，三次拟合95.38；起点改形仍有移网焦漏。仅数值。
 
 [负区精确双渐近周期元](results/R940-an-exact-two-wave-cell-and-a-global-small-metric-correction-in-negative-curvature.md)。两相交波在隐式快坐标解全二次度量式，有限图册异频共拼。沿两渐近方向同正的 e 增量可一次误 O(e^1.5 L²)、位置 O(eL)、C² 价 O(1/L)。同负区一般误差可共改静靶一次。
