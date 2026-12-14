@@ -1,5 +1,7 @@
 # The entire signed inert Fermat digit to linear precision in the prime by short holomorphic Rankin–Cohen traces
 
+The two-variable formula (3) below gives precision $p^h$ whenever $4h+2<p$, with maximum weight $2+2(p-1)(2h+1)$ and Hasse pole order $4h+2$. We first give the one-variable formula to specify the old markings, signs, and operator normalization.
+
 Fix one of the two Fermat cubics with old mark $q=19,37$. Let $p$ be a sufficiently large inert prime in $K=\mathbf Q(\sqrt{-3})$, and $h\ge1$ with $8h+4<p$. Write $\delta=\sqrt{-3}$, $j=h+1$ and $H=2h+1$. For each $1\le l\le H$ put
 $$
  k_l=1+(p+1)l,\qquad r_l=(p-3)l,\qquad
@@ -77,3 +79,25 @@ $$
                      \operatorname{lcm}(1,\ldots,4(p-1)H).
 $$
 In fact each binomial $D_l$ divides the last least common multiple, since the number of base-$t$ carries in any binomial with top index at most $M$ is at most $\lfloor\log_t M\rfloor$ for every prime $t$. The elementary Chebyshev bound for the logarithm of the least common multiple proves the $O(ph)$ estimate. The first coefficient on the right of (1) involves the known local period $\log_p\gamma/(p\delta)$; it has not been silently identified with an absolute rational number. These common denominator and positive-weight bounds do not bound the archimedean sizes of the Hecke coefficients enough to force an infinite set of nonzero marked derivatives.
+
+## Half the maximum weight using separate angular and radial variables
+
+Now assume only $4h+2<p$ and retain $j=h+1$, $H=2h+1$. Write
+$$
+ D_{l,t}=\binom{2(p-1)(l+t)}{(p-1)t-2l},\qquad
+ \mathscr P_H(X,Z)=Z\!\!\sum_{i+b<H}
+   [u^iv^b]\frac{\log(1+u)}{1+v}\,(X-1)^i(Z-1)^b
+                 =\sum_{l,t}c_{l,t} X^l Z^t .
+$$
+Terms with $l=0$ cancel in an angular difference. Every remaining term has $l,t\ge1$, $l+t\le H$. Use the *same* four CM harmonic rows of weight $1+(p+1)l$ and old operations as above, now with bracket order $r_{l,t}=(p-1)t-2l$; denote the resulting cusp form by $V_{l,t}$. This is a nonnegative even order since $2H<p$. Its weight is $2+2(p-1)(l+t)$. One has
+$$
+ \frac1{(-p)^j(p+1)}
+ \sum_{\substack{l,t\ge1\\l+t\le H}}\frac{(-1)^l c_{l,t}}{D_{l,t}}
+       A^{-2(l+t)}T_{p^{2j}}V_{l,t}
+   \ \equiv\ -\frac{288\log_p\gamma}{p\delta} B'_q(0)f_0^{[3q]}
+                                             \pmod {p^h}.             \tag{3}
+$$
+
+Indeed put $S=Na\,Nb$ and $Z=\varepsilon S^{(p-1)/2}$, $X_+=w^{p+1}/S$, $X_-=\bar w^{p+1}/S$. At every unit pair on the genuine deep shell all three quantities are one modulo $p$. Each of $Z^tX_\pm^l$ is represented by a positive harmonic power times the nonnegative integral radial power $S^{(p-1)t/2-l}$ and the sign $\varepsilon^t$. At a nonunit pair these monomials are in $p^H$: $w$ has positive valuation, $v_p(X_\pm)=(p-1)v_p(w)$ and $v_p(Z)=(p-1)v_p(w)$. All marked pairs here have nonzero coordinates. Evaluating the bracket on $Na=-Nb$ and computing its sign gives the normalization $(-1)^l/D_{l,t}$. In the base-$p$ addition for this binomial the low digits are $p-(t+2l)$ and $p-t$, whose sum causes one carry. The top is less than $p^2$ by $2H<p$, and there is no second carry. Thus every $D_{l,t}$ loses precisely one $p$-digit.
+
+After extracting $U_p^{2j}$, dividing by the displayed Hasse power is exactly multiplication of $X_\pm$ and $Z$ separately by the common unit $A(Q)^{-2}$. Around $(1,1)$ the total-degree truncation defining $\mathscr P_H$ gives $\mathscr P_H(X,Z)\equiv\log X\bmod p^H$: for indices $i+b\ge H$ the omitted term has valuation at least $i+b-\lfloor\log_p(i+b)\rfloor\ge H$ since $H<p$. This continues to hold for the scaled variables. Subtraction of the two angular orientations cancels the Hasse logarithm and gives $(p+1)\log_p(w/\bar w)$ to the required precision. The proof of (2), division and tame Hecke replacement now apply verbatim. All $\mathscr P_H$ coefficients have denominators dividing $\operatorname{lcm}(1,\ldots,H-1)$, and all binomials divide $\operatorname{lcm}(1,\ldots,2(p-1)H)$. The improved weight and pole bounds in the opening paragraph follow. At the first Fourier coefficient the Hasse correction again disappears completely.
