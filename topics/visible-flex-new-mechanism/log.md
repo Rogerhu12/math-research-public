@@ -278,3 +278,5 @@
 - 2026-12-14 12:40:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。同九姿联动覆盖所有角半格、全径材标，增报真实导变与面积一阶。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
 
 - 2026-12-14 12:41:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 [固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同g实际约.000043 ppm，径向加密降GC但未降实际Gram，须改实际误差控制。自由g九剖面幅.041实际.45869 ppm（.042为1.39408 ppm）；96频局部场幅.039为.10525 ppm，均从下一幅续，九轮廓与真实弦控制并行。大幅、真像及全时仍缺；整族76.65 ppm见C节。
+
+- 2026-12-14 12:42:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在七处实改物最后76.5格采用45和46两顶点的材标签径移，重检全部影响域各链接。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
