@@ -421,3 +421,23 @@ The squared denominator stays above .999999999969 and the smallest eigenvalue am
 | retained.npz | f753b0f0f1c31699bebb31f4aec97462d0eba2e5e4147f77f46f75948eec7a64 |
 | retested.npz | c1038adecffd45bbaa384871575923f986cb368a27e4bb7a390709a14605a9c9 |
 | Tables | 7de05cafcc34101ca575e93460b56a7213562f6638e5a6e7060d25ee889bb43a |
+
+## A blend of radial and transverse positions against the symmetric comparison
+
+[Script](../scripts/r940_calibrate_the_blended_transverse_and_radial_heights_before_pricing_one_symmetric_material_tensor.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/7789af46ed4089d4aae021c0c6b7a8b7ab7c1c6f/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 7789af46ed4089d4aae021c0c6b7a8b7ab7c1c6f, [run 49329432703](https://github.com/Rogerhu12/math-research-public/actions/runs/49329432703), job 151794185407. Use the physical fields of archives 16777045705 and 16775202923. At proportion $s=0,1/4,1/2,3/4,1$, take the affine combination of the two changes in **position before** nonlinear calibrations, and the same combination of their inverse chart controls. The transverse end includes the older radial graph. Determine the three log factors and the final area coefficient on the eight-site grid with 960 angular intervals. Use these unchanged on $(5,720),(7,1200),(9,960),(10,960),(11,1200)$, with the symmetric comparison of the four-link calculation.
+
+The spectral columns below are maxima in ppm over these six grids. The last column is the largest among the five minima for $1-.29871\max|\kappa_i|$. At clock 35 all five fail the curvature check. The transverse end gives the largest of these signed margins, still corresponding to a sampled focal radius near .29865938. At clock 30 the largest radial-end price moves to $v=.3626636364$, $\phi=1.443823624$ on the eleven-site grid and drops below 76.61 ppm. At clock zero the nine-site grid now gives a peak near $v=.28501111$, $\phi=.72649330$, which none of the five sampled mixtures reduces below 77.61 ppm on the six grids taken together. The test concerns these five proportions and spatial grids only. Both the shape and curvature deficits require attention before a full-family claim.
+
+| Clock | Radial | 1/4 | 1/2 | 3/4 | Transverse | Best focal margin |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 77.63226 | 77.61324 | 77.61143 | 77.62693 | 77.64480 | 0.00026880 |
+| 30 | 76.60872 | 76.56305 | 76.54503 | 76.53641 | 76.56338 | 0.00039345 |
+| 35 | 74.03541 | 74.18299 | 74.34314 | 74.54867 | 74.76796 | -0.00016950 |
+| 54.5 | 59.82097 | 59.21186 | 58.60129 | 57.99014 | 57.37943 | 0.00770114 |
+| 60 | 54.94305 | 54.23615 | 53.53190 | 52.83047 | 52.17746 | 0.00916079 |
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16776319443 | fdb6b2687a68ba79dd06c377a5d6c1da93ee9625b9868cb815233170b1c3db6b |
+| retested.npz | fe3d18cb3778b32993fdd306fa43142e5a7d7db7a0af2158fe548b6e8319d5fe |
+| Tables | f261521c9beba88931bfc0aa8f20f753b3f4a42ab92419f59ad61731d497d037 |
