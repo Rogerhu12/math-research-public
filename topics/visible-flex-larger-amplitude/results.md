@@ -453,3 +453,5 @@
 - [R3553](results/R3553-a-material-flow-with-no-curvature-cost.md) 固定初面上的材料流给全程严格降峰的定量充分条件，并把有限活跃图的阻碍刻画为同号初面测地平衡网。
 
 - [R3557](results/R3557-a-full-step-from-one-linear-fit.md) 给出从一次线性拟合到完整真实严格下降步的充分判据；若每轮统一预算成立，80轮足够至.01，并延长同一W13既有一步的严格下降区间。
+
+- [R4523](results/R4523-a-smaller-implementation-cost-for-nonuniform-b.md) 保持原B初面及有限共同选择，把四个已有场的实施费用缩至.000005 ppb；同一整列的严格比较保留，不新计层。
