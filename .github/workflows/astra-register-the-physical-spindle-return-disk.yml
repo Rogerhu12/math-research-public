@@ -1,0 +1,33 @@
+name: Register the whole true exterior spindle return disk on its actual spherical receiver
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_register_a_whole_spindle_complement_on_its_actual_two_body_rolling_receiver.py'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  fit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      ANGLES: 256
+      RADII: 53
+      OPENBLAS_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49221887586
+          name: spindle-return-boundary-barrier
+          path: inputs
+      - run: python -m pip -q install numpy scipy contourpy
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_register_a_whole_spindle_complement_on_its_actual_two_body_rolling_receiver.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: actual-spindle-cap-grid
+          path: actual-spindle-cap-grid.json
