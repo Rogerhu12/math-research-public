@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：7f57d1abdfaf72dc8c7a32fcc6219e5942e9a602。
+最近已读公开根与本题 README 的提交：292868bd60bb1af8e48b599a59b6b1145aa23e97。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -42,4 +42,4 @@
 
 [签距拼接](results/R940-independent-static-corrections-give-a-whole-motion-by-averaging-signed-distances-in-material-labels.md)把独立静态.35拼全时.948 ppm。[任意靶两姿压力](results/R940-moving-the-derivative-center-is-necessary-even-with-a-free-metric-on-two-original-physical-poses.md)表明1 ppm须真改导数>.0007777。旧二三同振、全姿投影和五姿运输见 [D索引](open.md)。
 
-[13项实改](notes/R940-local-physical-pulses-and-the-reusable-affine-cell-ceilings.md)。累计123项全时≤96，待单格与三次降至95。续[全格区间](scripts/r940_refine_the_persistent_material_ceilings_including_endpoint_pulses.py)、六组三次例外和[累计实接触](scripts/r940_accumulate_relinearized_material_contacts_at_the_true_updated_middle.py)。
+[13项实改](notes/R940-local-physical-pulses-and-the-reusable-affine-cell-ceilings.md)。累计123项全时≤96，待单格与三次降至95。续[全格区间](scripts/r940_refine_the_persistent_material_ceilings_including_endpoint_pulses.py)、六组三次例外、[曲率实约束](scripts/r940_adaptive_material_pulses_with_signed_physical_curvature_contacts.py)和[累计实接触](scripts/r940_accumulate_relinearized_material_contacts_at_the_true_updated_middle.py)。

@@ -402,3 +402,5 @@
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_interval_test_for_every_label_through_all_five_actual_spheres.py` 以三项原生矩阵核验十六层真实五姿各自短段的共同度量和真管。
 
 - 2026-12-14 07:14:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。登记 49232716538 的四扇全时区间核；在 .github/workflows/angular-projection-at-seventeen-spheres.yml 对唯一仿射96格验95和真初姿下界。
+
+- 2026-12-14 07:15:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 累积实位移优化中加入两号实际主率的一阶上限，继续91 ppm层。
