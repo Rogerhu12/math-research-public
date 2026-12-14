@@ -82,16 +82,34 @@ class Panel:
    M=self.M[:,:,None]
    dT,dU=M[1],M[2]/self.ref_r
    weight=self.time[:,None,None,:]
-  for k,p,fac in ((0,1,1.),(1,-1,2**.5),(2,1,1.)):
-   y=dot(T,T) if k==0 else dot(T,U) if k==1 else dot(U,U)
-   avg=self.mean(y,p)
-   parts.append(fac*(y-avg))
-   if k<2:parts.append(gauge*(avg-(1-k)))
-   if full:
-    dy=(2*dot(T,dT) if k==0 else dot(T,dU)+dot(U,dT) if k==1 else 2*dot(U,dU))*weight
-    davg=self.mean(dy,p)
-    rows.append(fac*(dy-davg))
-    if k<2:rows.append(gauge*davg)
+
+  # Local orthonormalization in the evolving mean tensor.
+  a,b,c=dot(T,T),dot(T,U),dot(U,U)
+  e,f,g=self.mean(a,1),self.mean(b,-1),self.mean(c,1)
+  line=f/e
+  h=g-line*f
+  A=a/e-1.
+  B=np.sqrt(2.)*(b-line*a)/np.sqrt(e*h)
+  C=(c-2*line*b+line**2*a)/h-1.
+  parts.extend([A,B,C,gauge*(e-1),gauge*f])
+  if full:
+   da=2*dot(T,dT)*weight
+   db=(dot(T,dU)+dot(U,dT))*weight
+   dc=2*dot(U,dU)*weight
+   de,df,dg=self.mean(da,1),self.mean(db,-1),self.mean(dc,1)
+   dl=(df-line*de)/e
+   dh=dg-2*line*df+line**2*de
+   dA=(da-(1+A)*de)/e
+   dB=np.sqrt(2.)*(db-line*da-a*dl)/np.sqrt(e*h)-.5*B*(de/e+dh/h)
+   dC=(dc-2*line*db+line**2*da-2*(b-line*a)*dl-(1+C)*dh)/h
+   rows.extend([dA,dB,dC,gauge*de,gauge*df])
+   del da,db,dc
+  for i,z in enumerate((e,h)):
+   for sign,limit in ((-1.,-.625),(1.,1.62)):
+    mask=sign*z[...,0]>limit
+    if mask.any():
+     parts.append(.09*(sign*z[mask]-limit))
+     if full:rows.append(.09*sign*((de if i==0 else dh)[mask]))
   # At time +1 bound the whole radius. Axis exchange covers time -1.
   rr=np.sqrt(dot(X[:,0],X[:,0]))
   mask=rr[:,:,0]>.997*R
@@ -104,9 +122,9 @@ class Panel:
    if full:rows.append(self.wt*(self.M[0,0,-1,0]-self.M[0,1,-1,-1]))
   k,l=curvature(v)
   for sign,f in ((1,k),(-1,l)):
-   mask=sign*f[...,0]*R/5>.973
+   mask=sign*f[...,0]*R/5>.958
    if mask.any():
-    parts.append(curv*(sign*R*f[mask]/5-.973))
+    parts.append(curv*(sign*R*f[mask]/5-.958))
     if full:
      i,j,q=np.nonzero(mask)
      A=self.M[:,:,j,q,:]*self.time[i]
@@ -119,9 +137,9 @@ class Panel:
    e=n[0]**2+n[1]**2
    return ((u[0]*n[0]+u[1]*n[1])*r-.202*R*e)/(s**4+e)
   J=support(X,(T,Q),self.sint)
-  mask=J[...,0]<.002
+  mask=J[...,0]<.008
   if mask.any():
-   parts.append(curv*(.002-J[mask]))
+   parts.append(curv*(.008-J[mask]))
    if full:
     i,j,q=np.nonzero(mask)
     A=self.M[:3,:,j,q,:]*self.time[i]
@@ -135,7 +153,7 @@ class Panel:
 class Model:
  def __init__(self,b,d,n,m,check=False):
   self.d,self.n,self.m=d,n,m
-  self.R=1.06
+  self.R=1.055
   self.check=check
   self.ns=4*d+4 if check else d+1
   self.phase=pi*np.arange(self.ns+1)/(2*self.ns)
@@ -292,12 +310,12 @@ def run(b,d,n,m):
  log("CHECK",rel=abs(val-test@grad)/max(1.e-12,abs(val)))
  last=0;sec=np.zeros_like(x)
  sha=hashlib.sha256()
- for target in [.035,.075,.115,.15,.185,.22,.25,.275,.292,.302]:
+ for target in [.045,.085,.125,.16,.185,.21,.23,.25,.267,.28,.292,.302]:
   eta=target*g.R/g.u0
   g.set_amplitude(eta);check.set_amplitude(eta)
   prev=x
-  x=g.run(x+.88*sec*(target-last),target,1.e-5,.6,.012,14)
-  x=g.run(x,target,2.e-7,.9,.006,14)
+  x=g.run(x+.88*sec*(target-last),target,1.e-5,.6,.02,18)
+  x=g.run(x,target,2.e-7,.9,.008,22)
   sec=.85*(x-prev)/(target-last)+.15*sec
   last=target
   sha.update(x.astype('<f8').tobytes())
