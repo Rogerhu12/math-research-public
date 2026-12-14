@@ -117,3 +117,23 @@ At four times on the first half take separate spatial fits using 144 angular int
 | 139 | 35.9786 | 35.0892 | 35.0882 | .985104 |
 
 No step was accepted at the initial pose. The largest improvement is $0.8904$ ppm at index 139. This fits individual poses, with no assertion for the intermediate times. The next trial moves the active constraints to the actual peaks on the larger validation grid.
+
+## Fine-grid constraints with a sparse dual stress
+
+[Run 49221911357](https://github.com/Rogerhu12/math-research-public/actions/runs/49221911357), job 151425238345, [script](https://github.com/Rogerhu12/math-research-public/blob/52e16ce1b784965c56f59280f680b1ddb821d4ed/topics/visible-flex-new-mechanism/scripts/r940_adaptive_dual_of_the_fine_physical_gram_peaks_in_the_142_piece_movie.py), same four indices 0 75 87 139, geometry and archive hashes. SHA-256 of the accepted increments including zero steps is c365eb700bbdaf95786b0faff8614d7273a64f661a960ab60dfa383efbbc58a6.
+
+Use the larger grid of 384 angular intervals and four offsets **inside** the solve. Every signed principal value above $\rho$ on this grid selects its own linear constraint, with negative eigenvalues using the negative sign. Let $c$ be the excess in ppm and $W$ the derivative of the signed eigenvalue along its current principal vector. In units of one millionth of the physical length unit for the coefficients, the linearized excess at the selected rows is $c+Wx$. Form a sparse regularizer $H$ on the 128 by two-offset grid from the previous metric and focal rows and the derivative regularizer. Minimize
+$$
+ \tfrac12 z^T(WH^{-1}W^T+\sigma I)z-c^Tz,\qquad z\ge0,
+ \qquad x=-H^{-1}W^Tz.
+$$
+Use the script's two levels of spatial meshes and three thresholds per level. Recompute the entire actual metric and actual second fundamental form before accepting any step. The middle map stays fixed.
+
+| Index | Original ppm | First level ppm | Second level ppm | Second focal product |
+|---:|---:|---:|---:|---:|
+| 0 | 95.9894 | 91.4392 | 90.3545 | .995063 |
+| 75 | 98.1933 | 93.3197 | 87.7492 | .993716 |
+| 87 | 82.7467 | 78.6757 | 74.0141 | .993846 |
+| 139 | 35.9786 | 34.2629 | 32.8347 | .985163 |
+
+The four sampled peaks improve. At the initial pose over sixty thousand active rows already enter the first second-level solve. This approach has not appreciably reduced the broad RMS error there. The table is a fitting-grid test at four poses. Next, share the corrections between the adjoining links and check the resulting entire motion on a different grid.
