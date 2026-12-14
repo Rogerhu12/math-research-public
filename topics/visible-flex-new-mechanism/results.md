@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [任意嵌球全部旋转轴至多三种弦长](results/R940-three-axial-chord-lengths-suffice-to-test-image-change-on-any-symmetric-embedded-sphere.md)。三镜非零截距速仿射段任四时必有一时同指定像不全等，无需排新轴或验证惯性谱。
 - [初焦界加正片同号关闭切向大峰](results/R940-the-focal-bound-closes-the-tangential-exception-for-all-single-rotation-modes.md)。旋转中面任单模相反端材幅<.298D，含竖直腰、奇频和无南北对称。
 - [第十一端对正片反号和普通二模四分之一界](results/R940-an-elliptic-sign-reversal-excludes-the-eleventh-connection-and-bounds-the-ordinary-affine-mode-by-one-quarter.md)。排原对固定靶消误差闭接，三成必须在切向峰处有 rκ≥4。
 - [任意共同靶下两姿导数必改](results/R940-moving-the-derivative-center-is-necessary-even-with-a-free-metric-on-two-original-physical-poses.md)。原0与37.5两姿导数改≤.00036则任意共靶误>7.1235 ppm，无对称限制。1 ppm必改>.0007777。签距拼接允许非可积中心，需移>.0004605。
