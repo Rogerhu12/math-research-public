@@ -337,3 +337,5 @@
 - [R4116](results/R4116-price-and-descent-on-the-full-pressure-movie.md) 同一个 R3732 压力运动 .43526<M_X<.494 ppb，含两冻结连接；参数严格比较扩至 s≤.887。
 
 - [R4128](results/R4128-measured-moments-for-two-unmodified-cubic-pieces.md) 固定 X 初面上未改第38/20段全域 <.431677/.421 ppb；保留实测余弦矩和正滤波分母的全部误差。
+
+- [R4144](results/R4144-sign-tests-for-the-54-exterior-pressure-pieces.md) 固定 X 的其余54移动段全域 <.371001 ppb，含第35/42段；两冻结弦另由端点及方差定界。
