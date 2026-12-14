@@ -274,3 +274,5 @@
 - 2026-12-14 12:38:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [保弧和面积的盘内真变形](results/R940-a-quadratic-area-correction-for-interior-changes-with-the-entire-thick-sphere-budget.md)。四标定实物可再改位70μ、导.0015，面积一变≤4.5μ及分区局部焦门即保同面积、三镜全张量、管>.1D和同刻两标；一变零时末校≤1.412倍导变平方。 续全域位置和曲率。
 
 - 2026-12-14 12:39:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。九姿零镜实高兼面积一阶约束，独网88.042 ppm、焦余>.0001819、面积补<3.128e−9。
+
+- 2026-12-14 12:40:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。同九姿联动覆盖所有角半格、全径材标，增报真实导变与面积一阶。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
