@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [保弧和面积的盘内真变形](results/R940-a-quadratic-area-correction-for-interior-changes-with-the-entire-thick-sphere-budget.md)。四标定实物可再改位70μ、导.0015，面积一变≤4.5μ及分区局部焦门即保同面积、三镜全张量、管>.1D和同刻两标；一变零时末校≤1.412倍导变平方。
 - [七区同时实改整球全时低于76.65 ppm](results/R940-seven-simultaneous-changes-of-real-position-on-the-thick-142-link-motion.md)。管≥.298749、材>.30018D且像正，76.5余一格。
 - [原四十真物纯径改标过77.25 ppm](results/R940-the-original-forty-span-images-below-77-25-ppm-by-moving-only-the-radial-material-coordinate.md)。物理像、全镜和端点不动，仅3个时角条目的局部径向改标，真全时谱突破原标任靶>77.64180913；保管≥.298749、材>.30018D及像正。
 - [三区双向改动后整球全时低于77 ppm](results/R940-three-disjoint-physical-patches-lower-the-uniform-price-of-the-entire-142-link-motion.md)。保管≥.298749、材>.30018D且像正，续低峰。

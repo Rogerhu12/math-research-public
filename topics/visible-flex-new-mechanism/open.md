@@ -35,6 +35,8 @@
 
 ## D cap　真位置改形与同一共同度量
 
+[保弧和面积的盘内真变形](results/R940-a-quadratic-area-correction-for-interior-changes-with-the-entire-thick-sphere-budget.md)。四标定实物可再改位70μ、导.0015，面积一变≤4.5μ及分区局部焦门即保同面积、三镜全张量、管>.1D和同刻两标；一变零时末校≤1.412倍导变平方。 续严格剪切与实高联算。
+
 [原四十真物纯径改标过77.25 ppm](results/R940-the-original-forty-span-images-below-77-25-ppm-by-moving-only-the-radial-material-coordinate.md)。物理像、全镜和端点不动，仅3个时角条目的局部径向改标，真全时谱突破原标任靶>77.64180913；保管≥.298749、材>.30018D及像正。 续全空间位移和标量联算。
 
 [全域等面积且三镜同张量真闭球](results/R940-a-whole-sphere-with-exact-area-everywhere-and-the-entire-metric-on-three-closed-mirrors.md)。同一光滑靶全时面积元处处相同、镜网上全谱零，D<2.986623、管≥.298686>.100007D、同刻材>.30014D及像正。余盘剪切未过。 续盘内实校。
