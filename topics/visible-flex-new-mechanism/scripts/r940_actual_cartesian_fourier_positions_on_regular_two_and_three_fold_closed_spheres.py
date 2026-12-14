@@ -248,7 +248,7 @@ class Cartesian:
       metric_model='full physical angular mean' if self.cfg.get('free_meridian_average') else 'profile parameters',waist_jet_defect=self.waist_defect(z),
       pole_curvatures=[pk1,pk2])
   if self.cfg.get('free_angular_average'):stats['angular_metric_log_ratio']=float(.5*abs(np.log(angle_scale)).max())
-  context=dict(jets=jets,h=h,A=A,B=B,C=C,det=det)
+  context=dict(jets=jets,h=h,A=A,B=B,C=C,det=det,radius=radius)
   if need_curvature:
    normal=np.cross(Ft,Fx);normal/=np.linalg.norm(normal,axis=1)[:,None]
    l=np.sum(normal*jets[2,0],axis=1);v=np.sum(normal*jets[1,1],axis=1)/R;w=np.sum(normal*jets[0,2],axis=1)/R**2
@@ -337,8 +337,23 @@ class Cartesian:
       angular_integration='exact Fourier orthogonality',nonzeros=R.nnz)
   return R
 
+
+ def radius_gradient(self,z,context):
+  F=context['jets'][0,0];length=np.linalg.norm(F,axis=1);i=int(np.argmax(length))
+  height=self.pole(z)[0]
+  if abs(height)>length[i]:
+   full=np.zeros(self.nfull)
+   for kind,n,D,sl in self.fields:
+    if kind=='z' and n==0:full[sl.stop-D.np]=np.sign(height)
+   row=sp.csr_matrix(full[self.free][None,:])
+  else:
+   unit=F[i]/length[i];indices=np.array([i])
+   row=sum((unit[j]*self.position_map(0,0,j,indices) for j in range(3)),sp.csr_matrix((1,self.npos)))
+  if self.nmetric:row=sp.hstack([row,sp.csr_matrix((1,self.nmetric))],format='csr')
+  return row
+
  def valid(self,stats):
-  return np.isfinite(list(stats[k] for k in ['metric_peak','focus','hmax','min_metric_determinant'])).all() and stats['focus']<self.cfg.get('focus_ceiling',.985) and stats['min_metric_determinant']>.2 and stats['hmax']<.3 and stats.get('radial_support_ratio',0.)>=self.cfg.get('min_radial_support_ratio',-1.e10) and self.cfg.get('chord_window',[-1.e10,1.e10])[0]<=stats['chord']<=self.cfg.get('chord_window',[-1.e10,1.e10])[1]
+  return np.isfinite(list(stats[k] for k in ['metric_peak','focus','hmax','min_metric_determinant'])).all() and stats['focus']<self.cfg.get('focus_ceiling',.985) and stats['min_metric_determinant']>.2 and stats['hmax']<self.cfg.get('max_meridian_log_scale',.3) and stats.get('radial_support_ratio',0.)>=self.cfg.get('min_radial_support_ratio',-1.e10) and self.cfg.get('chord_window',[-1.e10,1.e10])[0]<=stats['chord']<=self.cfg.get('chord_window',[-1.e10,1.e10])[1]
 
 def fit_original(model,cfg,out):
  path=Path(cfg['seed_state']);assert sha(path)==cfg['seed_state_sha']
@@ -433,6 +448,12 @@ def checks(model,z):
  rp,sp_,cp=model.metric(z+eps*d);rm,sm,cm=model.metric(z-eps*d)
  je=float(abs((rp-rm)/(2*eps)-J@d).max())
  ce=float(abs((cp['kk'][rows]-cm['kk'][rows])/(2*eps)-CJ@d).max())
+ if model.cfg.get('focus_soft'):
+  RJ=model.radius_gradient(z,ctx)
+  radiusfd=(sp_['radius']-sm['radius'])/(2*eps)
+  radius_error=abs(radiusfd-float(np.asarray(RJ@d).ravel()[0]))
+  log('CART_RADIUS_JACOBIAN',defect=radius_error,direction_effect=float(np.asarray(RJ@d).ravel()[0]))
+  assert radius_error<2.e-7
  chordfd=(model.chord(z+eps*d)-model.chord(z-eps*d))/(2*eps)
  log('CART_ACTUAL_JACOBIANS',metric=je,curvature=ce,chord=abs(chordfd-model.chord_gradient(z)@d),
      direction_metric_effect=float(abs(J@d).max()),direction_curvature_effect=float(abs(CJ@d).max()))
@@ -448,8 +469,13 @@ def merit(model,z,target,rr=None,stats=None,ctx=None,physical_ctx=None):
  soft=model.cfg['curvature_soft'];cw=model.cfg['curvature_weight']
  _,p1,p2=model.pole(z)
  pc=ctx if physical_ctx is None else physical_ctx
- curve=np.maximum(0.,pc['kk']-soft);count=len(curve)
- curv=float(np.sum(curve*curve)/count+(max(0.,abs(p1)-soft)**2+max(0.,abs(p2)-soft)**2)/count)
+ if model.cfg.get('focus_soft'):
+  factor=.2*pc['radius'];soft=model.cfg['focus_soft']
+  curve=np.maximum(0.,factor*pc['kk']-soft);count=len(curve)
+  curv=float((np.sum(curve*curve)+max(0.,factor*abs(p1)-soft)**2+max(0.,factor*abs(p2)-soft)**2)/count)
+ else:
+  curve=np.maximum(0.,pc['kk']-soft);count=len(curve)
+  curv=float(np.sum(curve*curve)/count+(max(0.,abs(p1)-soft)**2+max(0.,abs(p2)-soft)**2)/count)
  return float(np.mean(rr*rr)+cw*curv+(10*(stats['chord']-target)**2 if model.cfg.get('chord_constraint',True) else 0.))
 def solve(model,z,target,stage,out):
  cfg=model.cfg;damp=float(cfg['damping']);accepted=0
@@ -462,14 +488,21 @@ def solve(model,z,target,stage,out):
   log('CART_ITER',stage=stage,iteration=iteration,target=target,stats=stats,damping=damp,
       physical_stats=pstats,seconds=time.monotonic()-START,memory=memory())
   if max(stats['metric_peak'],pstats['metric_peak'])<cfg['tolerance'] and (not cfg.get('chord_constraint',True) or abs(stats['chord']-target)<cfg['marker_tolerance']):break
-  active=np.flatnonzero(pctx['kk']>cfg['curvature_soft'])
-  PJ,pr=pole_penalty(model,z,cfg['curvature_soft'])
+  focal=bool(cfg.get('focus_soft'));radius=pctx['radius']
+  soft=cfg['focus_soft']/(.2*radius) if focal else cfg['curvature_soft']
+  active=np.flatnonzero(pctx['kk']>soft)
+  PJ,pr=pole_penalty(model,z,soft)
+  if focal:
+   RJ=physical.radius_gradient(z,pctx)
+   PJ=.2*(radius*PJ+sp.csr_matrix((pr+soft)[:,None])@RJ)
+   pr=.2*radius*pr
   rebuild=cache is None or iteration-cache['iteration']>=cfg.get('normal_rebuild_every',4)
   if cache is not None and (not np.array_equal(active,cache['active']) or len(pr)!=cache['pole_rows']):rebuild=True
   if rebuild:
    stamp=time.monotonic()
    rr,stats,ctx,J=model.metric(z,True)
    CJ,curv=physical.curvature_jacobian(z,pctx,active)
+   if focal:CJ=.2*(radius*CJ+sp.csr_matrix(curv[:,None])@RJ)
    weight=np.sqrt(cfg['curvature_weight']/physical.ns)
    L=sp.vstack([J/scale,weight*CJ,weight*PJ],format='csr')
    mu=float(cfg.get('physical_regularization',0.));mu2=float(cfg.get('second_derivative_regularization',0.))
@@ -482,7 +515,8 @@ def solve(model,z,target,stage,out):
    del J,CJ,L,normal;gc.collect()
   else:log('CART_NORMAL_REUSE',stage=stage,iteration=iteration,age=iteration-cache['iteration'])
   weight=cache['weight']
-  rhs=np.r_[rr/scale,weight*(pctx['kk'][active]-cfg['curvature_soft']),weight*pr]
+  cres=.2*radius*pctx['kk'][active]-cfg['focus_soft'] if focal else pctx['kk'][active]-cfg['curvature_soft']
+  rhs=np.r_[rr/scale,weight*cres,weight*pr]
   L=cache['L'];normal=cache['normal']+diag(damp*cache['diag'])
   b=-np.asarray(L.T@rhs).ravel()
   if cfg.get('chord_constraint',True):
@@ -596,12 +630,16 @@ def restore_predictor_states(model,cfg):
  for item in cfg.get('predictor_states',[]):
   assert sha(item['input'])==item['sha']
   rd=np.load(item['input'],allow_pickle=False);oldcfg=json.loads(str(rd['config']))
-  assert np.array_equal(rd['knots'],model.knots)
-  for key in ['position_harmonics','pole_terms','fundamental_mode','reference_position_base','frozen_axis_position_base',
+  nested=(not np.array_equal(rd['knots'],model.knots) or cfg['position_harmonics']!=oldcfg['position_harmonics'] or cfg['pole_terms']!=oldcfg['pole_terms'])
+  assert cfg['position_harmonics']>=oldcfg['position_harmonics'] and cfg['pole_terms']>=oldcfg['pole_terms']
+  for key in ['fundamental_mode','reference_position_base','frozen_axis_position_base',
               'reference_profile','shoot_bracket','polar_cut','metric_profiles','extra_metric_degrees','fixed_metric']:
    assert oldcfg.get(key)==cfg.get(key), 'different physical predictor basis: '+key
-  z=rd['z']
-  if cfg.get('free_meridian_average'):z=z[:model.npos]
+  if nested:
+   temporary,z=restore_nested_position(cfg,model.ref,rd,model.knots);del temporary;gc.collect()
+  else:
+   z=rd['z']
+   if cfg.get('free_meridian_average'):z=z[:model.npos]
   assert z.shape==(model.nz,)
   history.append(z.copy())
  return history
