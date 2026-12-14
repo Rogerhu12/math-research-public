@@ -125,3 +125,5 @@
 - [R3895](results/R3895-two-characteristic-waves-without-self-shifts.md) 给出两特征波在材料镜面上的精确混合胞元、无小分母一阶导数与完整 Gram 恒等式；有限波场仍需全角、全时曲率及几何检查。
 
 - [R3903](results/R3903-least-simultaneous-characteristic-energies.md) 逐点求出给定价格下可同时达到的两条特征能量最小值及闭凸能量集的精确检验，并给出不设能量帽时的显式投影。
+
+- [R3540](results/R3540-thirty-three-angle-gram-test-for-the-common-reference.md) 对完整共同物面参考给出 33 角节点插值的严格余项界，支持逐径向及时间 Bernstein 单元的正负号 Gram 检验。
