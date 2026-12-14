@@ -146,3 +146,5 @@
 - 2026-12-14 18:08:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。一张Hermite张量143真姿及142真链接中点均已重价。两网峰96.367/94.330 ppm，钟43.75实焦约.29867138；结点过.29871并不传给链接。本次同靶续算见[双网数据](notes/R940-physical-height-solves-and-independent-retests-on-the-same-hermite-comparison.md)。
 
 - 2026-12-14 18:11:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。旧453物另一路加权8的半步45条实位记录，80对全过75，两近焦对全时过71，管≥.29866、初径<2.98646032、整球75.4。见[实位和有向档案](results/R940-the-three-measurement-regions-at-75-4-ppm-are-separated-from-all-sharp-reach-events.md)。
+
+- 2026-12-14 18:12:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [同坐标两号压力](results/R940-a-convex-potential-and-a-product-bound-for-the-two-reach-pressures-near-a-force-set.md)。无弧无直径时同一凸势的光顺Hess在两压方向分别取极值极限。零压力紧集承正力，双压在交球超额小于ε处的质量乘积至少为常数乘ε，且必多心混合。 续全域位置和曲率。
