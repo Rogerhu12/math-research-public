@@ -85,3 +85,45 @@ $$
 Thus **any** one positive comparison at this label requires error at least $(\lambda-1)/(\lambda+1)>72.93663238\cdot10^{-6}$, by testing the two opposite inequalities in a maximizing direction. For the four nearby cell centers $(84,53),(85,53),(85,52),(85,54)$ the pairs of knots $(142,1),(140,1),(140,8),(0,142)$ likewise give separate lower bounds $73.2185,73.1764,71.4194,72.2537$ ppm, rounded down.
 
 In particular, even if the comparison metric is free, leaving every first derivative unchanged through all times near this label prevents 1 ppm. This calculation alone does not locate a point attaining $r_*$, nor does it exclude material remapping there.
+
+## A uniform gap on every material point attaining the sharp radius
+
+There is a compact union $U$ of 12120 closed material pairs such that
+
+1. For every $p\in U$ a single positive tensor at $p$ incurs more than 1 ppm maximum relative error on the fixed physical history at $p$.
+2. On the remaining 120 closed pairs the principal curvatures in absolute value are at most $1/.299122$ throughout the motion.
+
+Thus any endpoint of any sequence of chords approaching the sharp whole-motion quotient $1/r_*$ has every material limit point in $U$, and in fact outside the union of the latter 120 closed pairs. Indeed, if the two endpoints coalesce, use the focal bound there. If distinct, apply the same shorter arc and opposite-normal arguments as in (1). This proves the gap on the actual limiting set, without needing to decide if the particular point in the preceding calculation attains $r_*$.
+
+[Script](../scripts/r940_certify_a_nontrivial_metric_gap_or_a_surplus_of_curvature_radius_at_every_material_point.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/3427a64e9e7b40796a8348eed3dd950c078496eb/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 3427a64e9e7b40796a8348eed3dd950c078496eb, [run 49346409359](https://github.com/Rogerhu12/math-research-public/actions/runs/49346409359). The positions are again those of the 453-pair movie. Split the same 12240 pairs by the residue of the angular index modulo four. For each pair test all the knots
+$$
+             0,1,5,12,20,30,36,42,43,50,55,62,68,71
+$$
+and their reflections $t\mapsto142-t$. This finite subset suffices for a **lower** bound. At each spatial subbox consider the two material coordinate vectors and their sum and difference, in the same rescaled derivative convention at every time. For a fixed choice $w$ write $A=G_{t_1}(w,w)$, $B=G_{t_2}(w,w)$. At a reported level $p$ the verified inequality is
+$$
+                           10^6(A-B)-p(A+B)>0.
+$$
+Hence no comparison works to $p$ ppm on this subbox. A common positive denominator or scaling for the two knots cancels. The angular column and argument are reversed on the second half, with Cartesian axis exchange irrelevant.
+
+More precisely the program uses the existing cubic angular approximation with its interval remainder and six meridian Bernstein controls for the derivative columns. It forms all 77 controls of each quadratic Gram entry by the Bernstein products of degrees $(3,5)$ with themselves. The central control only selects trial times, then **all** 77 lower endpoints for the displayed difference must be positive. The same test may be applied after de Casteljau subdivision and local recomputation of the angular approximation, with the times and direction chosen separately on each box. A positive level for the pair is the minimum over these boxes. In the unaccepted pairs the previous focal test at the new radius $.299122$ is required on both halves, with the full affine and cubic motion included. The polar degeneration is treated by the original divided columns. All comparisons extend over closed faces of the boxes.
+
+|Part|Job|$>20$|$>10$|$>5$|$>1$|Focal test|Accepted metric boxes|
+|---:|---:|---:|---:|---:|---:|---:|---:|
+|0|151855348778|2993|23|14|0|30|3030|
+|1|151855348534|2996|20|14|0|30|3030|
+|2|151855348963|2995|22|12|1|30|3030|
+|3|151855348081|2994|22|12|2|30|3032|
+|Total||11978|87|52|3|120|12122|
+
+Counts are disjoint, with each metric pair listed at just one level. All four parts had zero unresolved pairs. Since a strict finite two-knot inequality is open at the material point, a finite cover of the compact set $U$ even gives a uniform margin above 1 ppm. This applies to histories kept fixed in material coordinates through all times. It does not prohibit altering the registration or the physical positions at these labels.
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16785854037 | a814723e219dc284aae914b38af2984616d63bc144392599381f37fb0b16be93 |
+| global-material-0.json | 1c5da851173a689f9afa401ea34c0a1693cd64ae1cafd54e767d43535f14afec |
+| Archive 16788397617 | e87a72fda6cb85c56a4d4e06b93fb3905cb46ba7b9cf0be0e7f1597b668cc78c |
+| global-material-1.json | aa8fce8ae492ceade92b7ef8ba11d985dfd97aad0584cae2ac049088ce7a26b0 |
+| Archive 16789202731 | 6a3e1e386a2675ca14928d9fd21634e1c62ab12713405f3df5a0d93e54446e9e |
+| global-material-2.json | b1aa1978ead373a7fa758a47c21c32b76ead1ba0c7146e5b714599d924cf0312 |
+| Archive 16788142658 | ac85daca3c368c8eac28d990601890e99526d33d6ab423f60595a085e5acf0d0 |
+| global-material-3.json | 6ee34537c0bb4c2c0c3c61f99bea83f01674f1d157d6b629b6c4945e390b662e |
