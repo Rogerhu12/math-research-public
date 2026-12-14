@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：aab307e54951ea884776e85082929124eb9ed0ed
+最近读过的提交：bd4b0cb4b6600144be9295fda54107e14cb40d87
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -36,10 +36,6 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 ## 新增数学结论
 
-### R4507：The original Fermat wild digit on the first inert sphere and a transverse derivative of its three color polynomials
-
-单深2球的原量仅用p+1个norm p四元数：u_p U_q/p=−2a₁(F_q,p)+Σ_g,h c_g(y_h D′_g/D_g)ℓρ(g⁻¹)M_h。真实野矩M_h由旧三色向量的唯一次数≤p插值Q的Euler导数、准确反向端点及Teich位移给出；L+L^p=V的必非零迹被位移严格抵消。三色各(p+1)/3点，P₀P₁P₂=Z^{p+1}+1；Wronskian次数≤2p排除导数处处平行，故每色均有不能靠首层标架平移消除的横截迹零方向。仍须两原固定dlog行的完整求和非零。[完整证明](results/R4507-the-original-fermat-wild-digit-on-the-first-inert-sphere-and-a-transverse-derivative-of-its-three-color-polynomials.md)。
-
 ### R3690：The crossed pure Fermat ray cannot occur to a second digit in bounded crystalline weights, and the exact Artin cost of a tame replacement
 
 原纯权跨射线ϑ_p(s)=s^p/s̄模p²无法成为含0且长≤p−2的crystalline torsion自由线子商；严格FL exactness沿p幂过滤使任何残余惯性平凡的此类自由线整未分歧，故到/出的原ϑ像至多被p杀。代数权匹配至p^m当且仅当(a,b)=(p,−1)+p^{m−1}(u,v)、u+pv≡0 modp²−1，已迫max(|a|,|b|)≥p。固定旧集的有界权标量变形全局最终平凡；新tame位的另一Artin替身若含1+p modp^m，整秩恰至少p^{m−1}且可达。只排真正角色比较，不排单个Frobenius数值巧合。[完整证明](results/R3690-the-crossed-pure-fermat-ray-cannot-occur-to-a-second-digit-in-bounded-crystalline-weights-and-the-exact-artin-cost-of-a-tame-replacement.md)。
@@ -55,3 +51,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R3694：A fixed rational norm sequence with all-index Frobenius congruences for the original Fermat digits and six independent shell checks
 
 定义不含研究素数的正有理母列B_q(n)=∏(Na)^{4χ_qφ₃}；全原始壳与完整T_p² Fourier恒等式给每n的Q_p(B_q(p²n)/B_q(n))=−144u_p(U_q,p/p)a_n(f₀)，即使p|n亦成立，商总为p单位。全偶Legendre Green展开、Deligne单位化Hecke界及真实尾估计给|log B_q(n)|≪d(n)√n log(2n)，仅为带符号实对数而非分母高度。公开Actions两条独立算法六对参数吻合；尚无无穷原非零。[完整证明](results/R3694-a-fixed-rational-norm-sequence-with-all-index-frobenius-congruences-for-the-original-fermat-digits-and-six-independent-shell-checks.md)。
+
+### R4396：The original quadratic midpoint digit on any lift of the return-edge function and a signed sum of first-neighbor Fermat quotients
+
+真实二次中点W_q在整个权p+1 Brandt整格上都落pO，源自完整p边送为旧标量S_F与原ν周期严格零。因此任意b⁰整提升H直接给W_q(H)/(pW₀(H))，不需Hecke投影；实际首边线性式收缩得½Σcε(u)Q_p(u)，完整常数相位经特征零指示函数迹严格相消。与首逆角的平均读数平方比为k²，局部q因子均q/(q−1)²；本条不从平方猜有向符号，后续同壳桥另证。[完整证明](results/R4396-the-original-quadratic-midpoint-digit-on-any-lift-of-the-return-edge-function-and-a-signed-sum-of-first-neighbor-fermat-quotients.md)。

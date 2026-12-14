@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4396（The original quadratic midpoint digit on any lift of the return-edge function and a signed sum of first-neighbor Fermat quotients）**。真实二次中点W_q在整个权p+1 Brandt整格上都落pO，源自完整p边送为旧标量S_F与原ν周期严格零。因此任意b⁰整提升H直接给W_q(H)/(pW₀(H))，不需Hecke投影；实际首边线性式收缩得½Σcε(u)Q_p(u)，完整常数相位经特征零指示函数迹严格相消。与首逆角的平均读数平方比为k²，局部q因子均q/(q−1)²；本条不从平方猜有向符号，后续同壳桥另证。[完整证明](results/R4396-the-original-quadratic-midpoint-digit-on-any-lift-of-the-return-edge-function-and-a-signed-sum-of-first-neighbor-fermat-quotients.md)。
+
 - **R3694（A fixed rational norm sequence with all-index Frobenius congruences for the original Fermat digits and six independent shell checks）**。定义不含研究素数的正有理母列B_q(n)=∏(Na)^{4χ_qφ₃}；全原始壳与完整T_p² Fourier恒等式给每n的Q_p(B_q(p²n)/B_q(n))=−144u_p(U_q,p/p)a_n(f₀)，即使p|n亦成立，商总为p单位。全偶Legendre Green展开、Deligne单位化Hecke界及真实尾估计给|log B_q(n)|≪d(n)√n log(2n)，仅为带符号实对数而非分母高度。公开Actions两条独立算法六对参数吻合；尚无无穷原非零。[完整证明](results/R3694-a-fixed-rational-norm-sequence-with-all-index-frobenius-congruences-for-the-original-fermat-digits-and-six-independent-shell-checks.md)。
 
 - **R4519（The passive zonal theta series calibrates the ramified Hecke generator and both signed Fermat digits）**。以真正未除的被动权2p zonal H⁰校准 T_p²=pu_p：H⁰≡A²f₀、T_pH⁰∈pV，完整Cartier恒等式把(a_{p²}H⁰−a_{p⁴}H⁰)/p识别为u_p；原始/非原始两壳质量分别给1、0，故u_p≡1，无需任一主动量非零。整二次块遂为Z_p[√p]，两原Fermat和真权二Artin公式皆有确定公共尺度；尚须无穷p主动全和非零。[完整证明](results/R4519-the-passive-zonal-theta-series-calibrates-the-ramified-hecke-generator-and-both-signed-fermat-digits.md)。
