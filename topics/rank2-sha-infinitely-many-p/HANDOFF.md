@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：6bdcf2b31a3e79f4da060605e09561b1cc9ca767
+最近读过的提交：5e98661181b8f391f11c859e9ad596ca38d61586
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -34,10 +34,6 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 ## 新增数学结论
 
-### R3730：The primitive cubic exchange holds for the global étale diagonal classes on the original spherical packet
-
-将R3726数值交换提升到真实BSV全局étale类：原q新向量的Kirillov分解给Δ(v_j)=q⁻¹Δ(v_(j−1))，球面树给(q+1−a_q(f₀))Δ(v₀)=0，故整个q光滑旧空间的对角coinvariant相等。共同tame层按源对角次数归一，isogeny determinant与unitary权补偿相消；两Artin twist的几何连通分量字符在对角逐分量相消，偶s的Clebsch和两个H¹交换符号总为正。故两branch在交换后的原Galois张量中全局类相等，不借局部化或AJ单射。标量直和分量是V_p(E₀)(1)相应BK条件，由f₀的正Mellin积分与Kato秩零真消，留下六维adjoint类。仍无趋权1的整分母上界或原导数非零。[完整证明](results/R3730-the-primitive-cubic-exchange-holds-for-the-global-etale-diagonal-classes-on-the-original-spherical-packet.md)。
-
 ### R4424：The positive rational Fermat products read the oriented ordinary derivative at split primes and the signed inert digit through the same filter
 
 同一固定正有理B_q序列经Q(Z)=(1−Z)^4(1+Z)(1−Z³)八次滤波，在大分裂p为p单位且α^(−j)log C收敛到−144 Lκ(α⁻¹)(1−α⁻²)(1−α⁻¹)²logγ/(1−π/α)·原ordinary导数m；惰性p在固定j=8首位Q_p(C)=−144U/p=144(logγ/p)B′。完整旧3/q色和两轴剥离给精确全局卷积；两错误方向的CM投影由原低中心L值为零全灭，Hida(C1)(C2)在特征0小权盘分出唯一α支，用(U²−1)²消掉另两p-new符号的一阶变动，连原导数。无须把α模p与±1分开。保持实对数O_q((j+1)p^(j/2)log(2p^j))界，未冒称分子分母高度界或无限p非零。[完整证明](results/R4424-the-positive-rational-fermat-products-read-the-oriented-ordinary-derivative-at-split-primes-and-the-signed-inert-digit-through-the-same-filter.md)。
@@ -45,3 +41,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R3734：Each of the four single-input derivatives with the other Artin form fixed gives half the original inert Fermat regulator
 
 在实际双变量半权归一Hida行上，另一输入可固定为原weight1 Artin form：两branches、两输入四个偏导均=−L_C logγ/(2p)·原B′。补足R3726的q交换之外的旧3反射：完整M₃低项由目标无K₀(3)不变量真消，W₃输运新向量的dual Whittaker符号c_g c_h=−1，B² W₃⁻¹给W₂₇；原f₀的W₂₇=−1故A_−(s,t)=d(s)/d(t)A_+(s,t)。Π₁自伴在共同整曲线上保j=0、杀j=1的p-old行，未假定保p-stabilization。中央原投影0使两过渡算子导数项消失，四偏导相等且总导已由R3722校准。只得到真实单输入导数桥，尚无非零定理。[完整证明](results/R3734-each-of-the-four-single-input-derivatives-with-the-other-artin-form-fixed-gives-half-the-original-inert-fermat-regulator.md)。
+
+### R4428：Linear-depth congruences simultaneously on every prime-free translate of the positive ordinary Fermat products
+
+将R4424推进到所有p∤n的真正完整行：同一正有理 C_q(p,j;n) 在j≥8均为p单位，log C=α^j a_n(f₀)A_(p,q)m_(p,q)+O_(p,q)(p^j)，误差常数与n,j无关。端点任意不等估值的真形状仅给二次/三周期质量，Q滤波杀完到j=7；中心每一方向全Fourier满足U²(U+1)F(0)=0，使U²(U²−1)²G⁺真落固定权2过收敛空间。Coleman非临界经典性排除(0,1)正斜率，保整个斜率1 Jordan块得整行余项。坏whole usual迫整行增强同余；无条件原F₁的1−a_pZ+pZ²递推也同精度。此结论本身常数仍依p，未给跨p非零。[完整证明](results/R4428-linear-depth-congruences-simultaneously-on-every-prime-free-translate-of-the-positive-ordinary-fermat-products.md)。
