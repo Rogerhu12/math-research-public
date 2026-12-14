@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [冻结三姿中姿的四个真轴脚严格鞍化](results/R940-a-certified-saddle-at-each-horizontal-axis-of-the-fixed-three-position-comparison.md)。真中姿四轴脚从K约.3453改到−.04，保位置和切向一喷，位移<5.3e−22，整个补片双主率半径>.29866。第二率方案也从中姿出发，属局部对照，非初姿或整球证。
 - [负鞍双镜脚保各姿完整二喷且固定真实比较面](results/R940-retaining-all-axis-two-jets-and-a-realized-reference-on-exact-saddle-disks.md)。两镜交脚同一喷Gram且K相同为负时，在给定单侧正则性下，可C²任小修到固定正宽盘内完全保指定H，轴二喷逐姿保留，二阶改变量O(r)、谱O(r²)。固定锚姿、已有严格全局管与两宏均可保，未给全盘闭合。
 - [双轴两圆盘与原全钟弦长恢复](results/R940-two-round-bounds-and-a-smooth-exact-recovery-of-the-complete-two-axis-history.md)。原p5000整时两弦在L∈[1.534397,1.534399]、m=.621r、M=1/r时r=.31925全过，.3193初足违第二圆。H₁整负领精确恢复全钟双半弦，闭体管≥.3189、初径<2.708、材>.331D且同刻像正；两帽度量未同。
 - [双弦最小角移及三标位移](results/R940-the-least-tangent-angle-change-at-two-fixed-mirror-chords.md)。转角窗双弦完整判据给旧曲线所需最小一致角移及统一正余下整时正则恢复，另以三个材料足给真位移下界。

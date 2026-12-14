@@ -332,3 +332,4 @@
 - 2026-12-14 23:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 更新physical-parallels工作流与[计算源](scripts/r940_the_centered_radial_expansion_at_the_two_saddle_corrections_of_the_frozen_metric.py)，初验Arb中点半径乘积不足，改对两正对角下端及交项上端判定，并按原Bernstein差分转递归幂基，消去径角首喷区间膨胀。
 
 - 2026-12-14 23:57:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 小速度方向变形在面积下触和速度下触无一阶损失，光滑正底至少一上速触点有曲率余量。 results/R940-diffusion-in-the-smaller-singular-direction-separates-the-lower-and-upper-contacts.md。
+- 2026-12-14 23:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [冻结三姿中姿的四个真轴脚严格鞍化](results/R940-a-certified-saddle-at-each-horizontal-axis-of-the-fixed-three-position-comparison.md)。真中姿四轴脚从K约.3453改到−.04，保位置和切向一喷，位移<5.3e−22，整个补片双主率半径>.29866。第二率方案也从中姿出发，属局部对照，非初姿或整球证。
