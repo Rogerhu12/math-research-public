@@ -73,3 +73,25 @@ Use the [program](https://github.com/Rogerhu12/math-research-public/blob/55e627e
 | Archive 16810154421 | 696cee13d9950c059f40fd3a6d0b74945f9abf99509e6ca5862d46e6c9b9d648 |
 | retained.npz | 6f77fd3156d9b97a898c4ff1121f2c75d7da45a33b415a7b6417d497d3f07cbc |
 | summary.json | e5a572ad3489818290bdd5da157bd798c54cc78b1276324d3fda6a481718da90 |
+
+## A second physical scale and the other spectral sign
+
+Restore the 31-step first scale without changing the physical comparison. Add independent $238\times125$ corrections to the position knots. At each active station include a derivative row for the other signed extreme eigenvalue if its value is above the target minus .6 ppm. When the full eigenvalue gap is smaller than the leading excess plus 1 ppm, include four additional material directions, separated by $\pi/4$. Each row differentiates the actual squared directional length with the sign chosen at that iteration. The earlier invocation at 7685e391466225ba0199d2f8777ab7b87c3da452 had an array name collision and returned no accepted output. The corrected [program](https://github.com/Rogerhu12/math-research-public/blob/96f0b3a14a646c1637472db3ba7e3c6cdf3aeb19/topics/visible-flex-new-mechanism/scripts/r940_a_second_physical_scale_and_both_spectral_signs_for_the_repaired_middle_trajectory.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/96f0b3a14a646c1637472db3ba7e3c6cdf3aeb19/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 96f0b3a14a646c1637472db3ba7e3c6cdf3aeb19 ran in [job 152046562140 of run 49399904558](https://github.com/Rogerhu12/math-research-public/actions/runs/49399904558/job/152046562140).
+
+Train with $5,360,2$ on the whole first half, $7,600,4$ on $[36,38]$, and $9,720,2$ on $[0,1]$. On this collection the error went from 97.515329 to 91.818510 ppm after eleven accepted steps. Four successive zero updates stopped the iteration again. The following **sampled** first-half retests all include the complete clock range at the stated sampling steps.
+
+| Radial per span | Angles | Time per link | Evaluations | Peak ppm | $10^6(1-.29869\max|\kappa|)$ |
+|---:|---:|---:|---:|---:|---:|
+| 5 | 360 | 2 | 26327730 | 91.800368 | 1357.982 |
+| 6 | 480 | 3 | 62995608 | 93.410929 | 1512.119 |
+| 7 | 600 | 4 | 122297490 | 93.623006 | 1472.126 |
+| 9 | 720 | 2 | 94648554 | 93.537980 | 553.092 |
+| 8 | 840 | 2 | 98134608 | 93.789684 | 237.466 |
+
+The newly introduced $8,840,2$ test peaks at time 2 near $(v,\phi)=(.179275,.276759353)$. The displacement measured on the five grids is below $.000001458$ and the initial axis difference is $.89648476031$. This tiny motion correction is still far below the [.0002642 necessary movement for an exact mirror realization](../results/R940-a-closed-thick-motion-preserving-the-actual-repaired-metric-on-a-whole-negative-waist.md#the-two-old-initial-waists-must-move-by-more-than-0002642-at-this-comparison). The calculation does not enforce a prescribed sign on the moving waist. None of these retests constitutes a whole-domain certificate.
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16814860246 | 774c7819f6ae6d5854bd6cd33b298b010cd178b2fa5d5a7b31ac428d856e211d |
+| retained.npz | 6829f57b4f2c62488ab4d3df5ff1205ad5229e5cb1d138119b84ad75e7b9bf88 |
+| summary.json | 5c839d811a015b8c41e66718a3bd5a49858f8437340a47789e06280b74a2cab3 |
