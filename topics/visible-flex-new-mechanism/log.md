@@ -154,3 +154,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 15:06:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md)：完整角平均两度量系数的C2真弦已至.099、实际.70895 ppm、细网焦比.891；.103为1.57594 ppm，正加密并修正，尚非宏幅。固定同g小弦已2.912e−11，继续精确插结，未过5e−12门。[早前同g与自由g](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md)保留原记录；真换像仍缺，整族界见C节。
 
 - 2026-12-14 15:06:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 [纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：C3完整两度量平均真弦.060为.68293 ppm、焦.665；.062为1.01707 ppm，正转M28并插结修正，预测按实位重算。宏幅、固定g及C3真换像转移三门仍缺。
+
+- 2026-12-14 15:07:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 C3 .062尚1.017ppm，先将真位置及.057/.060预测态精确转入28模和两个峰区插结空间，修正同弦后再扩；真实焦罚及全细网门保持。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
