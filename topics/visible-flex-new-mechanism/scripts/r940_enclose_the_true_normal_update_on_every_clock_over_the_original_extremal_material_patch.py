@@ -191,6 +191,13 @@ def main():
     # These radii are in the original material cell coordinates.
     midx=-arb(306890212)/10**9;midf=arb(103048978)/10**9
     x=midx+arb(0,2.**-36);f=midf+arb(0,2.**-36)
+    original=[]
+    for side,j in enumerate((6,233)):
+        links=physical.quartics(physical.full(j),j,50)[2]
+        original.append([physical.m.derivs(P,50,side) for P in links[21 if side==0 else 0]])
+    lo,_=physical.tangent_pair(original[0],original[1][0],x,f,arb(411285846)/10**9)
+    print('ORIGINAL_PATCH_LOWER',str(lo),flush=True)
+    assert lo>arb('74.74')
     arcs,derivative=all_arcs(x,f,arb(12)/100,data)
     print('TRUE_DERIVATIVE_SQUARE',str(derivative),flush=True)
     assert derivative<arb('1e-8')
