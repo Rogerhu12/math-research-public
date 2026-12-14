@@ -118,3 +118,34 @@ Maximum unit-speed defects are $1.076\times10^{-7}$ and $1.209\times10^{-7}$. A 
 The original-latitude test and this distinct Fermi test therefore both require substantial new physical shaping before they could provide a rotational-metric static input. Other orbit choices and actual changes of position remain available; these computations do not exclude either. The next physical-position search must retain the ordinary equatorial mirror and the two large axial material marks, rather than reuse the alternating small-waist boundary condition.
 
 Run [49362027721](https://github.com/Rogerhu12/math-research-public/actions/runs/49362027721); archive 16795299025 SHA-256 b1b9be4751387012225e18142bb3989141528c0fc1668ffc57d6c4b8bef03e30. Report SHA-256 `946ded355f61206e9da6bb51b4170a3de0680105a38598522b0efcadb9e0bd81`. The two geodesic calculations took 18.37 and 24.82 seconds and recorded peak memory at most 559.5 MiB. Their ray files are temporary computation artifacts.
+
+## 两轴标固定的真实空间修形：24 步，误差仍为一阶量
+
+**启发式／数值证据。** 运行 [49368945386](https://github.com/Rogerhu12/math-research-public/actions/runs/49368945386)，提交 bf6df2458c018333ab9f47cf5eadd7dbdf4d5f2f，使用 scripts/r940_change_the_actual_large_chord_sphere_toward_a_rotational_metric_with_two_marked_axes.py、参数 computations/20261214-actual-large-chord-shape-with-two-marked-axes-and-direct-tube-gates.json、工作流 .github/workflows/actual-large-chord-rotational-shape.yml。这次改变实际空间坐标，不是前两节固定物理像的圆族重参数化。
+
+保留原普通赤道镜像、两个经面镜像、正则极点以及腰部两个实际轴向标记。基础 Cartesian 列附加自由腰部列，总计 $5850$ 个未知数。两均值 $q,Q$ 自由；它们在每条纬线上由明确梯形积分定义。目标为消除三项归一化 Gram 缺陷，同时对实际几何使用两号主曲率、支撑和外接半径门。约束是
+$$
+ R=.29866,\quad R\max_i|k_i|\le .99995,\quad
+ n\cdot L(X-Rn)\ge10^{-5},\quad |X|\le1.49324,
+ \qquad L=\operatorname{diag}(1,1,.0491648).
+$$
+本实验只在独立密网上验这些量。完整全域版本的前两项可由 [线性流管判据](../results/R940-an-anisotropic-linear-flow-gives-a-larger-position-and-normal-window-on-all-142-links.md#a-transversality-criterion) 推出嵌入及 reach；本次没有做该全域认证，也没有施加相对旧面的累计位置窗口。
+
+工作网 $306\times129$、独立网 $510\times193$。归一化的均值导数用低秩项完整纳入法方程；初次实际导数检验中，Gram 中心差分相对误差 $1.7452\cdot10^{-6}$，法方程作用与直接作用的相对差 $1.90\cdot10^{-16}$，目标梯度相对差 $1.98\cdot10^{-15}$，几何约束中心差分相对差 $8.17\cdot10^{-9}$。差分步长 $10^{-6}$。
+
+| 独立采样量 | 初始 | 24 次真实更新之后 |
+|---|---:|---:|
+| 相对 Gram 谱范数最大值 | 1.249580488788 | 1.068446021268 |
+| 三分量归一化 RMS | .282928191507 | .266202605387 |
+| 焦乘积 | .998566523207 | .999777007027 |
+| 最小各向异性支撑 | .058317533127 | .058324202581 |
+| 外接半径 | 1.493206902202 | 1.493188727109 |
+| 两腰轴的半弦差 | .896484760639 | .896484760639 |
+
+表中误差以无量纲相对量给出，**不是 ppm**。最终峰仍约一，不能称近等距解。实际最大位置改变 $.00446632358459$；所有被接受更新的两个轴标在检查精度内不变。最终峰在 $v=.18428,\theta=.9408415499$。这是保留宏幅标记后确实改变形状并降低目标的第一段轨迹，尚未给出小误差分支。
+
+每步选取最多 $720$ 条当前活跃几何约束。若只使用这些当前方向，未缩步候选会在别处产生过大主曲率：早期满步焦乘积达到约 $2.27$、$10.17$、$14.29$，均由实际密网门拒绝；接受步长必须缩小。随后随阻尼增加，实际目标持续下降，最后一步长 $.125$，阻尼 $83.88608$。这提示后续需要把试探中新增的曲率方向送回约束交换，或先在冻结的整族度量上解决本来只有几十 ppm 的真实残差；不能据本次结果声称不可能性。
+
+运行 $258.7544$ 秒、峰值内存 $2100.7891$ MiB，按预定 24 次迭代结束。临时 archive 16797618892，ZIP SHA-256 1c245d0c8a51d746d9698a70b7a9fcb20049d2ecfe3af447c3cbac6846dd30b3；实际系数文件 macro-rotation-shape.npz 的 SHA-256 68363b7e1f2c2c31711243bd90cebef0c659b5d7793fa89237657ed38785070f，纯系数小端浮点内容 SHA-256 ad6d224b4aa90dccc726fde33a47219f36db3c0bd531e166130443b300eed12f。文件仅含系数、固定基底和参数，无需入库大位置数组。
+
+下一输入已改为十一补实际四次运动的 $570$ 个预先固定姿态张量定义出的同一 logdet 中心；其点态定义不依赖求解网格。只把初始实际位置作为新的未知量，沿用自由腰部和直接实际几何门。该实验与本节自由 $q,Q$ 的输入搜索分别记录。
