@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：8412d5e48dcac593a8d29e4230a3b3ea23a2e559
+最近读过的提交：573d165d6e6e1ca88741e2ec96c0c409dcb004e8
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -49,10 +49,6 @@ R3776、3780 已证明固定定标一动机必须容纳两个原有理点方向�
 
 ## 新增数学结论
 
-### R3498：A prime-to-p cover of the rank-two twist and unit-intersecting cusp loops in its old Jacobian factor in every prescribed angular bin
-
-真正 Hecke 和映射给秩二扭的素于 p 次覆盖及通常群整分裂传递；同一旧直因子的每个指定角箱有真实单位交圈，全和抵消仍待控制。[完整证明](results/R3498-a-prime-to-p-cover-of-the-rank-two-twist-and-unit-intersecting-cusp-loops-in-its-old-jacobian-factor-in-every-prescribed-angular-bin.md)。
-
 ### R3502：One absolute cycle at full level and all its cyclic quotient maps recover the entire original cusp row on the old elliptic curve
 
 满标架的一条真绝对圈经全部循环商恢复原尖点行的全部加法平移；原固定线投影仍只读 H_q。[完整证明](results/R3502-one-absolute-cycle-at-full-level-and-all-its-cyclic-quotient-maps-recover-the-entire-original-cusp-row-on-the-old-elliptic-curve.md)。
@@ -76,3 +72,7 @@ R3776、3780 已证明固定定标一动机必须容纳两个原有理点方向�
 ### R3955：An untruncated global lattice quotient with the entire original quadratic unit defect and no exterior good prime from genuine torsion jets of the rank-zero reference
 
 真正秩零参考的同源差分和扭点 Hasse 射流实现完整实际格商，目标坏素的各块为 (Z/p²)^n 且外好素饱和；该目标格与截断 Smith 格相同。[完整证明](results/R3955-an-untruncated-global-lattice-quotient-with-the-entire-original-quadratic-unit-defect-and-no-exterior-good-prime-from-genuine-torsion-jets-of-the-rank-zero-reference.md)。
+
+### R3959：One polynomial family of the original elliptic moments with rational Lattès specializations and a four-digit trace in one unipotent connection
+
+同一原矩多项式的全部非零 CM 特化来自真有理 Lattès 逆支，普通中央四位由同一秩四连接上的三阶参数导迹读取。[完整证明](results/R3959-one-polynomial-family-of-the-original-elliptic-moments-with-rational-lattes-specializations-and-a-four-digit-trace-in-one-unipotent-connection.md)。
