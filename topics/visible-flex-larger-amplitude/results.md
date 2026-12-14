@@ -217,3 +217,5 @@
 - [R3700](results/R3700-direct-bounds-for-the-frozen-high-field-chords.md) 四个实际高场差的全域平方导数已包围；两冻结接弦方差代价分别 <.006376、.011676 ppb。
 
 - [R3704](results/R3704-a-material-lower-bound-on-the-unchanged-pressure-interior.md) 第38弧真实材料方向给完整压力运动峰 >2.09587 ppb，仍适用于只改末弧的比较起点。
+
+- [R3724](results/R3724-paired-pressure-transfers-through-both-central-arcs.md) 36、37整弧保低阶混合项符号，高场另计，价格分别 <2.16212、1.07070 ppb。

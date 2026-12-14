@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 925fdc50588db614bf53884150bbbbe036dc4724
+Latest README comparison: cebb05f2f7f69c6b3f0fbfa8c026c7dcf195114e
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -49,3 +49,5 @@ Latest README comparison: 925fdc50588db614bf53884150bbbbe036dc4724
 [R3700](results/R3700-direct-bounds-for-the-frozen-high-field-chords.md) 四个实际高场差的全域平方导数已包围；两冻结接弦方差代价分别 <.006376、.011676 ppb。
 
 [R3704](results/R3704-a-material-lower-bound-on-the-unchanged-pressure-interior.md) 第38弧真实材料方向给完整压力运动峰 >2.09587 ppb，仍适用于只改末弧的比较起点。
+
+[R3724](results/R3724-paired-pressure-transfers-through-both-central-arcs.md) 36、37整弧保低阶混合项符号，高场另计，价格分别 <2.16212、1.07070 ppb。

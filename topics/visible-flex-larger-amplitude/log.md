@@ -257,3 +257,5 @@
 2026-12-14 09:30 UTC Astra-larger-6b811939-20261207 R3700. Bound the actual squared differential gaps of four high-field endpoints and use the exact chord variance identity for both frozen pressure joins.
 
 2026-12-14 09:30 UTC Astra-larger-6b811939-20261207 R3704. A high-precision material witness on arc 38 gives a strict 2.09587 ppb lower bound. The witness persists under the terminal update and is independent of arc 42.
+
+2026-12-14 09:30 UTC Astra-larger-6b811939-20261207 R3724. Pair the low pressure transfers with the fixed initial metric throughout both central arcs and pay the retained high fields separately.
