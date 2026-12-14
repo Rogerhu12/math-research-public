@@ -347,3 +347,5 @@
 - [R4048](results/R4048-uniform-nonlinear-interpolation-budgets-on-five-material-arcs.md) 五条实际新图弧的首10压力径条非线性插值费用<.00009图坐标ppb；完整新场价另作联合检验。
 
 - [R4064](results/R4064-material-basis-errors-on-five-exterior-graphs.md) 640-bit Arb 逐实际新旧界面核径向、角向与时间基，给五段材料图的值及导数舍入界。
+
+- [R4036](results/R4036-signed-prices-on-the-actual-exterior-graphs.md) 五段新材料图的完整局部条带签价；33旧热点上真降，整段另见R4068。
