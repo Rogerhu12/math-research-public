@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：8c126100126c0501327d7708c85d598407d05413。
+最近已读公开根与本题 README 的提交：5ca61b57d92bb3a57f8657c0b96bb4a6f69fa073。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -48,7 +48,7 @@
 
 [真实中姿换靶](results/R940-a-physical-change-of-the-middle-turn-with-a-full-bridge-under-0-128-ppm.md)。改位<.595微量、桥<.127058 ppm，消短正弧门。取末钟1/128真过渡，保74.75及管.299；另原40区换后整族对固定新真靶<120.127074 ppm、管.298749。[定靶全钟联动](notes/R940-the-actual-142-link-position-solves-on-the-fixed-repaired-middle.md)20步118.83→93.76，独网104.052 ppm。续[两钟区加密](scripts/r940_adaptive_angular_and_meridian_retests_on_the_original_middle_with_the_actual_repair.py)。续[实位全域复核](scripts/r940_enclose_the_changed_cartesian_positions_and_every_link_at_the_fixed_repaired_middle.py)。
 
-[法图指数与加密镜弧](results/R940-turning-and-the-local-index-of-the-gauss-map-under-metric-refinement-with-thickness.md)。极限|k|≥R|K|几乎处处；K>0或K<−1/(2R²)可锚定符号，直交顶点负阈值放至1/3。 真中姿全腰 k>.01367764，−.619965<K<−.000485944，精确保镜续接须 k_t≥R|K|。续[最大轴差](scripts/r940_the_reach_limited_turning_envelope_for_the_true_fixed_hyperbolic_waist.py)。
+[法图指数与加密镜弧](results/R940-turning-and-the-local-index-of-the-gauss-map-under-metric-refinement-with-thickness.md)。极限|k|≥R|K|几乎处处；K>0或K<−1/(2R²)可锚定符号，直交顶点负阈值放至1/3。 真中姿全腰 k>.01367764，−.619965<K<−.000485944，精确保镜续接须 k_t≥R|K|。另证 C² 镜腰Fermi半宽πR/2，真管下水平切面管≥√(R²−z²)。续[最大轴差](scripts/r940_the_reach_limited_turning_envelope_for_the_true_fixed_hyperbolic_waist.py)。
 
 [镜弧精确双弦门](results/R940-an-exact-two-chord-test-on-mirror-curves-at-one-fixed-induced-metric.md)。原40区及四姿修正的真71靶，若保镜、锚短正弧转向、管≥.298645且谱趋零，则yz三标最大改量在30姿>.000292、35姿>.000278。未排有限1 ppm或换靶。
 

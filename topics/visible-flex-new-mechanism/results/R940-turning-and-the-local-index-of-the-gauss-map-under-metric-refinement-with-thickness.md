@@ -116,3 +116,53 @@ $$
 The argument only needs continuity in position along the clock, and no continuous choice of second derivatives in time. The negative witness above rules out leaving those physical positions unchanged in such an exact motion. The displayed numerical Gaussian-curvature interval does **not** give the strong negative-curvature threshold in (2) for a sequence of approximate motions at $R=.299$.
 
 Use the [signed curvature code](https://github.com/Rogerhu12/math-research-public/blob/dd48ba7b43a76c2cac573e30c3cad99fe6242953/topics/visible-flex-new-mechanism/scripts/r940_the_signed_transverse_curvature_and_both_axis_angles_of_the_same_physical_middle.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/dd48ba7b43a76c2cac573e30c3cad99fe6242953/.github/workflows/angular-projection-at-seventeen-spheres.yml) at dd48ba7b43a76c2cac573e30c3cad99fe6242953, [run 49396599799, job 152034775413](https://github.com/Rogerhu12/math-research-public/actions/runs/49396599799/job/152034775413). The calculation divides each of the 240 panels into 256 closed equal subintervals and evaluates the two preceding formulas and their product separately on each. The resulting intervals avoid zero in all three tests. Archive 16812266716 has SHA-256 708d5a1517e6d47d33e83a86fbeefba94dc776265228bb77405964168227eb6e. The wear.json SHA-256 is 354a6d1f8a33085b087ca6a36312ce798fd44804496e76f134ba9b0f14702832.
+
+## A full normal collar of the physical mirror
+
+**Proved.** Let a closed embedded $C^2$ surface in three-space be invariant under reflection in $z=0$. Suppose its intersection with the plane is a regular mirror $\Gamma$, with $e_z$ tangent to the surface at every point of $\Gamma$. Multiple components are allowed. For a connected closed embedded surface meeting the mirror this regularity is automatic. If reflection had identity differential at a fixed point, uniqueness of geodesics would make it the identity on a whole neighborhood, and then on the whole surface by continuation. For $C^2$ one can use short minimizing geodesics for this argument, with uniqueness of the initial-value problem proved below. This would place the surface in a plane. The remaining invariant tangent planes at fixed points contain $e_z$. Suppose both principal curvatures have modulus at most $1/R$. Issue the unit-speed surface geodesics in direction $e_z$ at all points of $\Gamma$. This gives one injective $C^1$ chart on the disjoint union
+$$
+                \Gamma\times(-\pi R/2,\pi R/2),
+$$
+with the signed geodesic distance $r$ from the mirror as second coordinate. In mirror arclength $s$ the metric and height satisfy
+$$
+ \begin{split}
+ g&=dr^2+a(s,r)^2\,ds^2,\\
+ \cos(r/R)&\le a(s,r)\le\cosh(r/R),\\
+ \partial_r z&\ge\cos(r/R).
+ \end{split}
+$$
+The width is sharp by the round sphere. It requires no global lower bound on reach.
+
+If the surface also has reach at least $R$, this chart contains **every** point of $|z|<R$. On that part $(s,z)$ are global coordinates with $|r|\le R\arcsin(|z|/R)$, and each horizontal section has planar reach at least $\sqrt{R^2-z^2}$.
+
+### Proof in the smooth case
+
+The mirror is a geodesic by reflection. The normal Jacobi equation along the issuing curves is $a''+Ka=0$ with $a(0)=1$, $a'(0)=0$. For $0\le r<\pi R/2$ compare with cosine and hyperbolic cosine using $|K|\le1/R^2$. Up to a first zero the derivatives of $a'\cos(r/R)+(a/R)\sin(r/R)$ and $a'\cosh(r/R)-(a/R)\sinh(r/R)$ have signs $\ge0$ and $\le0$, respectively. Division gives the two inequalities and excludes any such zero. The velocity in the ambient space starts at $e_z$ and turns at speed at most $1/R$, giving the height inequality. Reflection handles negative $r$.
+
+Local invertibility holds on the entire strip, and compactness gives injectivity on some initial strip. If global injectivity fails before $\pi R/2$, let $r_0$ be the least possible maximum of the two absolute parameters at a double point. A minimizing sequence gives distinct preimages by local invertibility. The height inequality and reflection allow us to take both parameters positive. At the double point each branch has an inverse width coordinate whose intrinsic gradient is the corresponding terminal unit velocity. Both gradients have strictly positive vertical component. Moving the point a little along the negative surface gradient of the height decreases both width coordinates and retains two distinct preimages. This contradicts minimality. Finally, any shorter path to the mirror from an interior point would give a shorter minimizing geodesic perpendicular to the mirror at its foot, violating injectivity.
+
+### Passage to $C^2$
+
+For clarity, uniqueness of the geodesics does not require Lipschitz Christoffel symbols in the given material coordinates. If $x,y$ are two unit-speed geodesics with close initial data, write $P_x$ for orthogonal projection to the tangent plane at $x$, $v=x'-y'$ and $u=P_x v$. On a fixed coordinate neighborhood the projection depends Lipschitz continuously on position, and both accelerations are normal and bounded. Thus
+$$
+ |v|\le |u|+C|x-y|,\qquad
+ u'=P'_x v-P_x y'',\qquad
+ |u'|\le C(|v|+|x-y|).
+$$
+Integration and Gronwall give uniqueness and continuous dependence. Existence follows from the continuous geodesic equation and conservation of speed.
+
+Approximate in $C^2$ by smooth reflection-symmetric surfaces with curvature bounds $1/R_j$, $R_j\to R$. For example take a reflection-invariant signed distance in a tube about each component meeting the mirror, convolve there with a smooth radial kernel and take its zero level. The distance is $C^2$ on a sufficiently small tube by the inverse function theorem and its unit normal formula. The original regular intersection persists, and the mirror parametrizations by arclength, normalized by each total length, converge in $C^2$. On compact parameter strips the issuing maps and their velocities converge uniformly by bounded acceleration, compactness and the uniqueness just proved. Their derivatives with respect to mirror arclength also converge. Indeed each derivative is the scalar Jacobi solution times the parallel translate of the initial tangent, and both linear equations have uniformly convergent continuous coefficients in local coordinates. One includes the converging arclength normalization factors. This proves the $C^1$ assertion, local invertibility and all inequalities in the limit.
+
+If two different parameters gave the same point in the limit, the two nearby image points in the approximations would be joined by surface paths of lengths tending to zero, by the common local graph representation. Choose a strip of width $r_1<\pi R/2$ strictly larger than either absolute parameter. These paths cannot leave that strip for large $j$, since the width coordinate has unit gradient. The metric lower bound there gives a uniform inverse length estimate, contradicting distinct limiting parameters.
+
+### The extra conclusions under a reach bound
+
+Test the two tangent-ball inequalities at $p$ against its reflected point. For $z\ne0$ this gives $|n_z|\le |z|/R$, also valid on the mirror. Thus $|\nabla z|\ge\sqrt{1-z^2/R^2}$ in the stated band, where the gradient is intrinsic. Following the downhill direction of $|z|$ reaches the mirror in length at most $R\arcsin(|z|/R)$. A minimizing path starts normally there and is covered by the chart. Conversely each issuing curve attains all these heights by integration of $\partial_r z\ge\cos(r/R)$.
+
+For points $p,q$ of the same section, the planar unit normal is $m=n_{xy}/|n_{xy}|$. Hence
+$$
+              |m\cdot(q-p)|\le
+        \frac{|q-p|^2}{2R |n_{xy}|}
+         \le\frac{|q-p|^2}{2\sqrt{R^2-z^2}} .
+$$
+Two nearest points to one planar point at smaller distance would contradict this inequality by expansion of their equal squared distances. This gives the section bound including separation of distinct components.
