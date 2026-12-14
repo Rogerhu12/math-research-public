@@ -192,3 +192,5 @@
 - 2026-12-14 18:32:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md)：C2真弦.107增极喷后.358854 ppm、实际.109为1.44175 ppm；另固定.107及R=1.16121663356真重塑使焦.93→.900006、误.464056 ppm；固定实际R=1.13718039043已续到真弦.100459424、.504851 ppm，下一实际.100470067为.849793 ppm未过.75 ppm续进门；冻结.103完整q/Q已.017014 ppm（M48、531结点），残差停在1.7e−8，原弦窗不动。新C2自由R/固定R整角移网格比.05249/.05026，C3为.03370，尚非宏幅。旧四参数固定g小弦已2.135e−12，过5e−12求解门。[早前同g与自由g](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md)保留原记录；真换像仍缺，整族界见C节。
 
 - 2026-12-14 18:33:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [短弦增长与大位窗](results/R940-a-short-chord-growth-bound-and-a-425-millionths-position-window-through-the-whole-motion.md)。距106基面全时≤.000425、主率半径≥.29866即真管；初≤.000070且保三镜则两宏量同刻。另全时统一.000175配.299。 续全域位置和曲率。
+
+- 2026-12-14 18:35:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 从已有宏首姿的真腰弧长出发，积分两套实际空间位置的法向测地及Jacobi方程；先对照六喷，记录角样条位置插值误差，追到首焦或v=.97。此新圆族不保持旧v纬圈，开始检验宏静母下一入口。新增工作流 .github/workflows/macro-waist-normal-geodesics.yml，只读取已核哈希的临时首姿档。
