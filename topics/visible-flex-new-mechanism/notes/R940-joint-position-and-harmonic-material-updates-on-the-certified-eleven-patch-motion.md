@@ -68,3 +68,29 @@ The [sharp-foot replay](../scripts/r940_replay_continuous_quartic_position_chang
 
 A [single additive Cartesian field](../scripts/r940_fit_one_static_cartesian_displacement_to_every_physical_time_and_its_true_contact_directions.py) kept the same three displacement functions of the material at every clock. The mixed term $2\operatorname{sym}(dF_t^\top dP)$ remains time dependent. The common positive form $dP^\top dP$ can be added to the comparison tensor when testing a sufficient bound on the mixed terms. [Run 49373734581](https://github.com/Rogerhu12/math-research-public/actions/runs/49373734581) evaluated the actual nonlinear positions. On the independent $170\times4$ spatial grid the whole-clock upper endpoints were $74.53628,75.93228,81.31779,89.50281$ ppm at steps $0,.15,.5,1$. At the largest step the sampled focal ratio was $.99946523$.
 
+## Normal displacements at the original extremal material point
+
+An eighth-clock variant of the Cartesian multiplier fit gave 74.49313 ppm at step .12 on the $170\times4$ spatial grid. A replay at the original material point and the two actual times gave 74.75678602 ppm, exceeding the original 74.74843790. On the mesh through the four high-price cells the complete clock at this step gave $[74.75573,74.75893]$ ppm. The [training run](https://github.com/Rogerhu12/math-research-public/actions/runs/49369310091) and the [independent replay](https://github.com/Rogerhu12/math-research-public/actions/runs/49377738531) use the same recovered true positions.
+
+The next [position fit](../scripts/r940_fit_a_smooth_normal_displacement_at_the_true_continuous_material_contacts_of_the_quartic_motion.py) prescribed one scalar height per quarter clock on a smooth approximation of the true normal field. Both the normal and the scalar share material coordinates at training and evaluation. Their product gives a $C^2$ Cartesian displacement with the three mirror jets and zero height near the poles. At an intermediate time the new positions interpolate the *displacement* between the two quarter clocks on top of the original quartic. The complete-clock price uses the degree-eight Gram polynomials of these actual positions. The spatial and focal checks below are sampled. [Run 49378344810](https://github.com/Rogerhu12/math-research-public/actions/runs/49378344810) includes the original two-time witness in the position fit.
+
+| Fraction of the update | Four high-price cells, $23\times61$ material grid, ppm | Independent $170\times4$ spatial grid, ppm | Largest sampled focal ratio at radius .29866 on the independent grid |
+|---:|---:|---:|---:|
+| 0 | 74.74724–74.75042 | 74.53313–74.53628 | .999462 |
+| .12 | 74.65697–74.65812 | 74.52591–74.52717 | .999445 |
+| .35 | 74.48698–74.48748 | 75.58937–75.59065 | .999412 |
+| 1 | 74.35611–74.35633 | 78.63326–78.63572 | .999319 |
+
+The original two-pose price at the exact material point falls from 74.74843790 to 74.65717151 ppm at step .12, and to 73.99843216 at the full step. An independent competitor at radial cell 59, fraction $.5$, angle $73\pi/340$, raises the price at larger steps. Certifying the new full-sphere supremum requires bounding the intervening material cells.
+
+## A material-dependent contraction and the true initial diameter
+
+Let $Y_t=s(v)F_t$, with $0<s\le1$, equal to one on a waist neighborhood and constant on the polar tail. With $\lambda=(\log s)'$ its two physical tangents divided by $s$ are $F_v+\lambda F_t$ and $F_\theta$, where $F_t$ in the first expression denotes the **position** at time $t$. Thus the pointwise relative comparison price across all times depends only on $\lambda$. A constant polar contraction preserves that price at every point of the plateau. The transition and the two principal curvatures depend on the chosen profile.
+
+On this particular eleven-patch initial sphere the origin-centered radius on radial cells $k<79$ is below $1.49186394$. On $k\ge79$ it is below $1.493222287$. These upper bounds combine the 24,480 original cell enclosures from the [initial diameter proof](../results/R940-tight-initial-diameter-and-a-wider-tube-test-for-the-complete-quartic-motion.md) and the certified movement allowance in each remaining base cell, with outward slack on the recorded radii. Consequently, if $s\le1-\alpha$ on $k\ge79$, then
+$$
+ D(Y_0)\le 2\max\{1.49186394,(1-\alpha)1.493222287\}.
+$$
+For a 45 ppm fractional contraction this gives $D(Y_0)<2.986310185$. The waist marks keep their physical positions at all times. The [radius-envelope calculation](../scripts/r940_read_the_certified_radial_upper_envelopes_for_material_contractions_of_the_initial_sphere.py) is in [run 49380008853](https://github.com/Rogerhu12/math-research-public/actions/runs/49380008853).
+
+A [separate actual-position calculation](../scripts/r940_allocate_a_material_radial_scale_against_the_metrics_and_shorten_the_true_initial_diameter.py) used $s=\exp(-a h(v))$ with $h=1$ on this tail. A spline for $h'$ weighted the measured variation of the position and its first derivatives on the training grid. On the independent $170\times4$ spatial grid the full-degree-eight comparison ranges at $a=0,3,10,28,45$ ppm were respectively 74.5331–74.5363, 79.5228–79.5248, 93.8622–93.8662, 134.4259–134.4292 and 176.1276–176.1312 ppm. At $a=45$ ppm the sampled initial diameter fell from 2.98643868 to 2.98630429 and the largest sampled focal ratio for the new tenth-diameter radius was .999553. The tabulated algebraic radius estimate uses fractional contraction $\alpha=1-e^{-a}$. The largest tested contraction offers more diameter allowance while raising the metric price through the transitioning latitudes. [Run 49379535129](https://github.com/Rogerhu12/math-research-public/actions/runs/49379535129)
