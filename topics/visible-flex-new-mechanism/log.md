@@ -332,3 +332,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 11:31:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 负带解析三轮廓48模幅.03实际.003315 ppm已保完整态，从.031续求宏幅，保持原极点与全部角频。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 11:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [真实接触分布](scripts/r940_physical_supports_and_actual_time_atoms_of_the_maximal_material_contacts_in_the_79_ppm_movie.py)。49275428752 的局部样本表 f 与原生函数重名，改为 score_cells 后续算。
+
+- 2026-12-14 11:31:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。冻结286姿的80ppm中心，11姿真曲率独立法移与C²双切向样条的联合一阶检验，粗训细核。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
