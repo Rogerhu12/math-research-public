@@ -37,7 +37,7 @@
 
 [旧端微分必付76.0248496 ppm](results/R940-a-two-endpoint-bound-at-76-0248496-ppm-and-a-physical-update-below-it-on-the-entire-support.md)。97格单方向只用首末。端位移小于10⁻⁷的新17项在54格全时低于75.9，未作全球75.9主张。 续真实材料与物理位置联算。
 
-[两处真实位置联动后全球全时<76.1 ppm](results/R940-two-disjoint-position-fits-give-a-76-1-ppm-comparison-throughout-the-thick-sphere-motion.md)。保首末全位置，逐结二喷50个位置记录，管≥.298749、材>.30018D且像正。 续真实材料与物理位置联算。
+[两处真实位置联动后全球全时<76.1 ppm](results/R940-two-disjoint-position-fits-give-a-76-1-ppm-comparison-throughout-the-thick-sphere-motion.md)。保首末全位置，逐结二喷50个位置记录，管≥.298749、材>.30018D且像正。 同文另证窄角领与97双侧共15记录亦保两端及76.1。 续真实材料与物理位置联算。
 
 [定靶物理高度和材料配准的精确平方](results/R940-an-exact-height-and-registration-square-at-a-fixed-metric-on-the-physical-142-link-motion.md)。真四十区间两心在1 ppm两号的系数均大于.309²，逐点只需圆盘二次极值，未解全局高度。 续真实材料与物理位置联算。
 
