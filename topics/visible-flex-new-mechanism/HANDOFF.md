@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：721b2d9fcb780d70046e06e06bbb46ce13bb94ce。
+最近已读公开根与本题 README 的提交：2e848ba9f609b0134bfc068177eb4a568edb05a9。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -16,7 +16,7 @@
 
 [620段真位置定表](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 全1826时控同表，14.7万材点92.273→91.426→90.863→89.789 ppm；焦样.99914。续换网复现初表与密验。
 
-[均面积全时厚弯](results/R940-a-continuous-thick-sphere-with-exact-material-area-and-sub-ppm-integrated-half-trace.md) 中球即靶，面积形式精确，积分半迹余<.562 ppm，D₀<2.986436、管>.10003271D₀、同刻材>.30018576D₀像正；缺全谱及冻结精化。 [滚动弧的内禀振子](results/R940-positive-area-of-rolling-contacts-forces-an-intrinsic-harmonic-oscillator-on-a-geodesic.md) 厚C¹,¹等距姿有严格|r²K|<1，正面积非反径多足即迫测地线上 f=K/(1−r²K) 满足 r²f″+f=0。可测弧族足够。 [小管压价<327 ppm](results/R940-less-than-327-millionths-of-the-stress-budget-for-small-tube-pressure.md) 当管→0、距趋g且原全弦下界损o(1)，任切应力T与载λ的压F≤.00032650(‖T‖_*+r‖λ‖)。由柱极限分解为长度<.0511的正负弧。续用于原变价。 [前项](notes/2026-12-13-1920-open-patches-and-a-new-seventeen-position-fit.md)。
+[均面积全时厚弯](results/R940-a-continuous-thick-sphere-with-exact-material-area-and-sub-ppm-integrated-half-trace.md) 中球即靶，面积形式精确，积分半迹余<.562 ppm，D₀<2.986436、管>.10003271D₀、同刻材>.30018576D₀像正；缺全谱及冻结精化。 [一张有理中球排所有振子](results/R940-one-rational-polynomial-middle-excludes-the-contact-oscillator-at-every-allowed-radius.md) 一次选定X保全对称与严格门；同一g全部精确C¹,¹姿对任r≤.2987721非反径多足皆零面积。由八喷和有限阶统一正隙；不直接套在有误差姿。 [小管压价<327 ppm](results/R940-less-than-327-millionths-of-the-stress-budget-for-small-tube-pressure.md) 当管→0、距趋g且原全弦下界损o(1)，任切应力T与载λ的压F≤.00032650(‖T‖_*+r‖λ‖)。由柱极限分解为长度<.0511的正负弧。续用于原变价。 [前项](notes/2026-12-13-1920-open-patches-and-a-new-seventeen-position-fit.md)。
 
 [正腰交替精确变像](results/R940-exact-change-of-image-for-an-alternating-geodesic-in-positive-curvature.md) D<2.001、管>.250、材>2.412|e|，去标≥cₑΔt。小幅，续实幅。限流恢复后四条已补。 [跨腰有号高度](results/R940-signed-height-across-the-alternating-waist-under-all-rigid-alignments.md) 正反配准共用一标量，保异侧高度与三维差；小交替真球得等式。续直接升腰。
 

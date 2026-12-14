@@ -420,3 +420,5 @@
 - 2026-12-14 00:17:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 [滚动弧的内禀振子](results/R940-positive-area-of-rolling-contacts-forces-an-intrinsic-harmonic-oscillator-on-a-geodesic.md) 厚C¹,¹等距姿有严格|r²K|<1，正面积非反径多足即迫测地线上 f=K/(1−r²K) 满足 r²f″+f=0。可测弧族足够。
 
 - 2026-12-14 00:17:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [内返需改初靶](results/R940-a-geodesic-frame-bound-requires-a-new-inner-return-metric-on-the-long-arm-sphere.md) 长臂原初内片x=4.29保三距的任补20 ppm已排。改5.80入射和新真返度量。 [长臂双K恒](results/R940-both-Gauss-curvature-masses-and-all-parallel-volumes-are-fixed-on-the-long-arm-sphere.md) [整帽展至5.90](results/R940-complete-round-sleeves-from-590-and-two-variable-width-plates-leave-one-disk-to-fill-on-the-long-arm-sphere.md)，精确盘>31，K负19.5正19.5+4π，A/M/V与面积形式恒，管>1、D₀<9.9304、材>3.052、像>.487。
+
+- 2026-12-14 00:18:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 [一张有理中球排所有振子](results/R940-one-rational-polynomial-middle-excludes-the-contact-oscillator-at-every-allowed-radius.md) 一次选定X保全对称与严格门；同一g全部精确C¹,¹姿对任r≤.2987721非反径多足皆零面积。由八喷和有限阶统一正隙；不直接套在有误差姿。
