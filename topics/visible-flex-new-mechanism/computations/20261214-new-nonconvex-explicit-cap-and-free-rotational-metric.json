@@ -7,7 +7,7 @@
   "verify_rad": 840,
   "radial_basis": 40,
   "angular_basis": 40,
-  "seed_amplitude": 0.2,
+  "seed_amplitude": 0.15,
   "seed_width": 0.06,
   "reach": 0.285,
   "support_matrix": [
