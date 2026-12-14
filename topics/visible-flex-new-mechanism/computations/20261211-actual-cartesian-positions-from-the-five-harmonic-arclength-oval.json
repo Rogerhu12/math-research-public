@@ -4,8 +4,8 @@
  "radial_intervals": 112,
  "pole_intervals": 41,
  "pole_terms": 10,
- "harmonics": 14,
- "angles": 193,
+ "harmonics": 28,
+ "angles": 81,
  "offsets": [
   0,
   0.173,
@@ -20,23 +20,14 @@
   0.713,
   0.933
  ],
- "check_angles": 317,
- "check_pole": 101,
+ "check_angles": 181,
+ "check_pole": 129,
  "amplitudes": [
-  0.04,
-  0.045,
-  0.05,
-  0.06,
-  0.08,
-  0.11,
-  0.15,
-  0.2,
-  0.26,
-  0.34
+  0.03
  ],
- "iterations": 60,
- "damping": 1e-7,
- "tolerance": 2e-8,
+ "iterations": 100,
+ "damping": 1e-9,
+ "tolerance": 2e-10,
  "advance_tolerance": 0.00005,
  "curvature_soft": 4.4,
  "curvature_ceiling": 4.75,
@@ -44,12 +35,12 @@
  "regularization": [
   0
  ],
- "recovery_angles": 193,
- "recovery_pole": 65,
- "recovery_radial": 501,
- "ode_rtol": 2e-12,
- "ode_atol": 2e-14,
- "purpose": "A different approximation of the same three-profile static input search. Keep 14 global Fourier harmonics and the regular pole, and add compact tensor-product quintic angular/radial fields for all three shape entries on .58<x<1.06. The added fields vanish through their second radial jets at both ends; their meridian parity is imposed exactly. They leave pole and waist data unchanged. Verify the full Jacobian including these fields and use them in actual position recovery with both angular variations. Restore the existing .04 state and test whether a localized angular representation resolves the large tail. No frozen-g convergence claim.",
+ "recovery_angles": 113,
+ "recovery_pole": 81,
+ "recovery_radial": 601,
+ "ode_rtol": 2e-13,
+ "ode_atol": 2e-15,
+ "purpose": "Continue the same frozen metric and frequency-56 representation after the 2.85998e-10 actual-metric result. Retain the preceding three midpoint bands and add midpoint bands at the new independent peaks near .237, 1.04 and 1.325. No geometric parameters, amplitude window or comparison tensor change.",
  "ramp_knots": 17,
  "canonical_fit": true,
  "mean_profile_gauge": false,
@@ -162,22 +153,72 @@
   0.955,
   0.959,
   0.962,
-  0.965
+  0.965,
+  0.3955,
+  0.397,
+  0.3985,
+  0.4,
+  0.402,
+  0.404,
+  0.41,
+  0.414,
+  0.418,
+  0.422,
+  0.426,
+  0.43,
+  0.438,
+  0.886,
+  0.89,
+  0.894,
+  0.898,
+  0.902,
+  0.906,
+  0.91
  ],
  "restore": {
-  "input": "inputs/gc-state-01.npz",
-  "sha": "4854ba1edfc0c9e0c1945fddef99a2abb5114b202512d306f4cec5077535fa86"
+  "input": "inputs/gc-state-00.npz",
+  "sha": "de7c39e4c3f6d6d941c123c90c5337c7142770d1cdce43429ec876702e48468a"
  },
- "normal_solver": "cholmod",
- "normal_rebuild_every": 6,
- "local_angular": {
-  "radial_range": [
-   0.58,
-   1.06
+ "frozen_metric": {
+  "parameters": [
+   -0.024804483503863144,
+   0.000003159077252478794,
+   0.018593234954351723
   ],
-  "radial_spans": 24,
-  "angular_spans": 48
+  "h2": -0.00001563263259224231
  },
- "diagnostic_harmonics": 95,
- "expect_linear_kernel": true
+ "free_amplitude": true,
+ "amplitude_window": [
+  0.015,
+  0.05
+ ],
+ "axisymmetric_metric_base": true,
+ "normal_solver": "cholmod",
+ "normal_rebuild_every": 8,
+ "refinement_ranges": [
+  [
+   0.245,
+   0.304
+  ],
+  [
+   0.6,
+   0.92
+  ],
+  [
+   1.395,
+   1.451
+  ],
+  [
+   0.205,
+   0.245
+  ],
+  [
+   0.92,
+   1.18
+  ],
+  [
+   1.2,
+   1.395
+  ]
+ ]
 }
