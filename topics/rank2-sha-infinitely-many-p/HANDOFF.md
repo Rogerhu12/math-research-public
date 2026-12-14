@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：b5bff834996d4d9bf657e521fd82d91ec8b21407
+最近读过的提交：a9e86aa062b7e57b22944a8288d0e7a193b45e38
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -34,10 +34,6 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 ## 新增数学结论
 
-### R3746：The two bare sign-minus CM diagonals span their true Selmer lines and the active finite quotient retains the original long factors
-
-用R3738实际非零被动几何类及Poitou–Tate的模p互补像，直接选定bare负号高权的真实BK有限线为原R4380另一整轴；active/passive局部表示及格一致，未靠奇偶猜轴。被动整个Selmer=Qp/Zp、compact局部化本原；active原square A(s_m)的另一signed群有限，故真BK余秩恰1。完整有限余项F_m与局部指数t_m满足2t_m+lenF_m=v detA(s_m)，深m时=2(v(Z_et/[N^(2m−1)(2m−1)!])−μB)，反向ar参数与正向ray参数只比较已证深处赋值。原usual总余秩r的严格核模p^a（a=1+v_p(2m)）真嵌入高权BK[p^a]，因此F_m实际含(Z/p^a)^(r−2)；原whole Sha无限则CM p-parity给r≥4。保留旧R1597/1604互连及4380全R格优先权，未从非零对角推出原始性。[完整证明](results/R3746-the-two-bare-sign-minus-cm-diagonals-span-their-true-selmer-lines-and-the-active-finite-quotient-retains-the-original-long-factors.md)。
-
 ### R4436：Polynomial-size simultaneous Fermat determinants with all original poles removed and one integral identity matrix at a common split place
 
 将R3710固定前缀的见证同时化且多项式定量：每维k选Y=k³区间内k个真惯性行素、k个真列，所有原生范数O_q(k^45)，同一splitℓ∼Y^15上原H矩阵所有主子式的Smith极阶为−e_j（e_j≥288）。随机双子ternary树加b−s(c)分箱确保有向差首单位非范数；完整二阶矩保固定旧ray素ℓ，sixth-power CRT构成真列并保旧q、3色。取t=6ℓ²、M=t(t+1)，36次幂free的t+1与原全μ6²轨估值倍数36使T=MH/(1+MH)消所有旧entry极且在ℓ为I；全部新既约分母只在split，明确为(B+MA)/gcd(B,M)，与旧B互素。若选行全usual坏，每行仍真含i_r⁴，Hadamard迫新det分母log≥(23/2)klogk。未获新split逼近分母上界，不能由清旧极宣布完成。[完整证明](results/R4436-polynomial-size-simultaneous-fermat-determinants-with-all-original-poles-removed-and-one-integral-identity-matrix-at-a-common-split-place.md)。
@@ -45,3 +41,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R4563：One fixed prime-to-study CM division tower recovers both original Fermat derivatives at a positive upper proportion of inert primes
 
 从R4559真部分分式和输出固定的真实tame核迹，构造Q_M(B_b)精确杀前M列、保原λ；b≡1 modp+1、residue阶D>p时总谱损≤M(w+1/(p−1))/D+O_p(w+logM)。BV与BT自含证明正比例inert p有P⁺(p+1)>X^(3/5)；e=exp(O_K/(p+1))单位群、gcd(e,p−1)≤X^.01除密度零。固定20个大splitℓ_i的norm及anti-norm阶给D_i>X^1.085；20元小幂盒在Teich群碰撞给min w_i≪p^(1/20)/logp，不借任何单素非Wieferich猜想。故有限菜单覆盖正下相对密度、其中一条固定K(E[a_i^∞])有正上密度，能同时任意精度读两原导数，全用同一外素的真完整核。外滤波系数预算O_ℓ(eM²)，实际函数值Hasse外极仍待计；未证明原值非零。[完整证明](results/R4563-one-fixed-prime-to-study-cm-division-tower-recovers-both-original-fermat-derivatives-at-a-positive-upper-proportion-of-inert-primes.md)。
+
+### R4567：Uniform external denominators on an entire fixed CM torsion tower for rational approximants to the original inert Fermat differential
+
+将R4551实际有理近似的全部移动Hasse极，模p^h改到固定E[p+1]非零扭点：k=2(p+1)(H−1+ceil(H/(p²−1)))+h，U=k((p+1)²−1)，以ψ_(p+1)^k清极并在L(UO)真整基重构，g=P/ψ^k与原f同精度。选Z[E4,E6]整Hasse升举除掉Bernoulli外分母；原谐和theta所有真cusp系数由加权Poisson无阶乘控制。对整条固定a-分点塔，所有g(T)共用D=C_q^(U+(p²−1)L+H+1)p(p²−1)lcm(1,…,H)(p+1)^k，外素指数与塔层无关；包含v|(p+1)的divisionpoly垂直内容及固定旧坏处。Green乘法恒等式使分子原点极与ψ精确抵消，全部复共轭界O_q(Ulogp+(p²−1)LlogU+H+kjlogℓ)。结合4563给真实原导数读数的完整外高度；预算仍大于研究位精度，未推出非零。[完整证明](results/R4567-uniform-external-denominators-on-an-entire-fixed-cm-torsion-tower-for-rational-approximants-to-the-original-inert-fermat-differential.md)。
