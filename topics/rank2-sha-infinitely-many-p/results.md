@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4400（A signed comparison of the quadratic midpoint with the original Fermat orbit on the identical primitive quaternion shell）**。在中点提升中取真实末边像线的Teich配准L_l=Tr(γ_l lX)/2，同一lHg原始norm(qp²)壳逐项满足N([X]L_l(HgX))≡Nγ_l·NA modp²；逆路及全旧零质量严格消去，正规化δ带来的(3/p)由被动值抵消。结合被动u_p≡1得有向V_q,k/p≡(q/p)·3k/(q−1)·U_q,p/p，无须跨权选平方根；完整原非零仍待无穷素数。[完整证明](results/R4400-a-signed-comparison-of-the-quadratic-midpoint-with-the-original-fermat-orbit-on-the-identical-primitive-quaternion-shell.md)。
+
 - **R4515（A common four-dimensional wild principal-series space at minimal level for both original Fermat digits）**。对4511实际整式先好Hecke投影，再以3处固定Swan/no-invariants及U₃=0去额外3层；q_new由固定非零(a_q²−(q+1)²)排除，用U_q+C U_q^{-1}的全q递推无分根整退层。两原行进入同一level27p²、η²整格，其秩=4，经真实有限类型模varpi比较计为平凡中心3旧+1真首层。四系均非CM且p处最小principal series，斜率在(0,1)、成s/1−s、总和2；尚未迫任一主动余数非零。[完整证明](results/R4515-a-common-four-dimensional-wild-principal-series-space-at-minimal-level-for-both-original-fermat-digits.md)。
 
 - **R4511（A product of two fixed Artin theta series at one wild Dirichlet character recovers the entire Fermat digit in weight two）**。两枚固定conductor3q权一Artin θ与真wild η(u)=ζ_p^{Q_p(u)}构造H=Π₁U_p²(U_q+η(q))P，特征零权2/level3⁵qp²/η²；两q图与旧3色逐原四元数匹配，包含q倍数，η指数可任意分到两因子。U_p²严格杀掉p³、p⁴非最小新型并恢复p²层，完整Fourier H/(ζ_p−1)≡−u_p(U_q,p/p)f₀。原判据成为真低权整格content恰1；尚无无穷p上界。[完整证明](results/R4511-a-product-of-two-fixed-artin-theta-series-at-one-wild-dirichlet-character-recovers-the-entire-fermat-digit-in-weight-two.md)。

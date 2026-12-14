@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：931f88a41d0bb5488a7ba6a3f3c09ff95b1a365a
+最近读过的提交：434dcdc3d25824e1c5c34af16f696fc0d0f289ca
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -36,10 +36,6 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 ## 新增数学结论
 
-### R4519：The passive zonal theta series calibrates the ramified Hecke generator and both signed Fermat digits
-
-以真正未除的被动权2p zonal H⁰校准 T_p²=pu_p：H⁰≡A²f₀、T_pH⁰∈pV，完整Cartier恒等式把(a_{p²}H⁰−a_{p⁴}H⁰)/p识别为u_p；原始/非原始两壳质量分别给1、0，故u_p≡1，无需任一主动量非零。整二次块遂为Z_p[√p]，两原Fermat和真权二Artin公式皆有确定公共尺度；尚须无穷p主动全和非零。[完整证明](results/R4519-the-passive-zonal-theta-series-calibrates-the-ramified-hecke-generator-and-both-signed-fermat-digits.md)。
-
 ### R3694：A fixed rational norm sequence with all-index Frobenius congruences for the original Fermat digits and six independent shell checks
 
 定义不含研究素数的正有理母列B_q(n)=∏(Na)^{4χ_qφ₃}；全原始壳与完整T_p² Fourier恒等式给每n的Q_p(B_q(p²n)/B_q(n))=−144u_p(U_q,p/p)a_n(f₀)，即使p|n亦成立，商总为p单位。全偶Legendre Green展开、Deligne单位化Hecke界及真实尾估计给|log B_q(n)|≪d(n)√n log(2n)，仅为带符号实对数而非分母高度。公开Actions两条独立算法六对参数吻合；尚无无穷原非零。[完整证明](results/R3694-a-fixed-rational-norm-sequence-with-all-index-frobenius-congruences-for-the-original-fermat-digits-and-six-independent-shell-checks.md)。
@@ -55,3 +51,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R4515：A common four-dimensional wild principal-series space at minimal level for both original Fermat digits
 
 对4511实际整式先好Hecke投影，再以3处固定Swan/no-invariants及U₃=0去额外3层；q_new由固定非零(a_q²−(q+1)²)排除，用U_q+C U_q^{-1}的全q递推无分根整退层。两原行进入同一level27p²、η²整格，其秩=4，经真实有限类型模varpi比较计为平凡中心3旧+1真首层。四系均非CM且p处最小principal series，斜率在(0,1)、成s/1−s、总和2；尚未迫任一主动余数非零。[完整证明](results/R4515-a-common-four-dimensional-wild-principal-series-space-at-minimal-level-for-both-original-fermat-digits.md)。
+
+### R4400：A signed comparison of the quadratic midpoint with the original Fermat orbit on the identical primitive quaternion shell
+
+在中点提升中取真实末边像线的Teich配准L_l=Tr(γ_l lX)/2，同一lHg原始norm(qp²)壳逐项满足N([X]L_l(HgX))≡Nγ_l·NA modp²；逆路及全旧零质量严格消去，正规化δ带来的(3/p)由被动值抵消。结合被动u_p≡1得有向V_q,k/p≡(q/p)·3k/(q−1)·U_q,p/p，无须跨权选平方根；完整原非零仍待无穷素数。[完整证明](results/R4400-a-signed-comparison-of-the-quadratic-midpoint-with-the-original-fermat-orbit-on-the-identical-primitive-quaternion-shell.md)。
