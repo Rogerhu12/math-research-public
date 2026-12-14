@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4124（One unprojected theta product gives both the crossed first derivative and the equal-weight adjoint derivative for two rank-two Fermat cubics）**。同一真实未投影 theta 积同时实现两条 Fermat 曲线的交叉原导数及等权 adjoint 导数，p 删除与范数逆扭逐项相符。[完整证明](results/R4124-one-unprojected-theta-product-gives-both-the-crossed-first-derivative-and-the-equal-weight-adjoint-derivative-for-two-rank-two-fermat-cubics.md)。
+
 - **R4120（Four unprojected Fourier coefficients at each precision give the original first derivatives for two fixed rank-two Fermat cubics）**。两个固定秩二 Fermat 三次曲线的真原导数在每个精度由四枚未施普通投影的 Fourier 系数给出，全部旧迹、局部互扭及正规化保留。[完整证明](results/R4120-four-unprojected-fourier-coefficients-at-each-precision-give-the-original-first-derivatives-for-two-fixed-rank-two-fermat-cubics.md)。
 
 - **R4116（An exchange-invariant diagonal reference with exactly zero first derivative for two fixed rational rank-two curves）**。满足真 tame 条件的共同四中心参考，其未重标调节子在反演下不变且首导为零，从而原两目标调节子的首导无需扣去参考首导。[完整证明](results/R4116-an-exchange-invariant-diagonal-reference-with-exactly-zero-first-derivative-for-two-fixed-rational-rank-two-curves.md)。

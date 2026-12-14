@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：05ebc97becbed4277181f3dbd700b5b0b8a82c75
+最近读过的提交：188034a062a9c8e2c0f8ff16e7e207b097c25656
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -49,10 +49,6 @@ R3776、3780 已证明固定定标一动机必须容纳两个原有理点方向�
 
 ## 新增数学结论
 
-### R3955：An untruncated global lattice quotient with the entire original quadratic unit defect and no exterior good prime from genuine torsion jets of the rank-zero reference
-
-真正秩零参考的同源差分和扭点 Hasse 射流实现完整实际格商，目标坏素的各块为 (Z/p²)^n 且外好素饱和；该目标格与截断 Smith 格相同。[完整证明](results/R3955-an-untruncated-global-lattice-quotient-with-the-entire-original-quadratic-unit-defect-and-no-exterior-good-prime-from-genuine-torsion-jets-of-the-rank-zero-reference.md)。
-
 ### R3959：One polynomial family of the original elliptic moments with rational Lattès specializations and a four-digit trace in one unipotent connection
 
 同一原矩多项式的全部非零 CM 特化来自真有理 Lattès 逆支，普通中央四位由同一秩四连接上的三阶参数导迹读取。[完整证明](results/R3959-one-polynomial-family-of-the-original-elliptic-moments-with-rational-lattes-specializations-and-a-four-digit-trace-in-one-unipotent-connection.md)。
@@ -76,3 +72,7 @@ R3776、3780 已证明固定定标一动机必须容纳两个原有理点方向�
 ### R4120：Four unprojected Fourier coefficients at each precision give the original first derivatives for two fixed rank-two Fermat cubics
 
 两个固定秩二 Fermat 三次曲线的真原导数在每个精度由四枚未施普通投影的 Fourier 系数给出，全部旧迹、局部互扭及正规化保留。[完整证明](results/R4120-four-unprojected-fourier-coefficients-at-each-precision-give-the-original-first-derivatives-for-two-fixed-rank-two-fermat-cubics.md)。
+
+### R4124：One unprojected theta product gives both the crossed first derivative and the equal-weight adjoint derivative for two rank-two Fermat cubics
+
+同一真实未投影 theta 积同时实现两条 Fermat 曲线的交叉原导数及等权 adjoint 导数，p 删除与范数逆扭逐项相符。[完整证明](results/R4124-one-unprojected-theta-product-gives-both-the-crossed-first-derivative-and-the-equal-weight-adjoint-derivative-for-two-rank-two-fermat-cubics.md)。
