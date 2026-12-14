@@ -163,3 +163,15 @@ With the mixed graph Taylor retest the full peak is 248.38 ppm on the training g
 | Archive 16746842535 | b7978c78f60b6a87c741f6822847f5209af4a158c98ddcc4d580d82be7c99b63 |
 | refit-polar.npz | f4d3b13790f4afdb834ad7ac413491d03fd203b14aad99a61e6a85f2d7607ded |
 | Fine-grid diagnostic | 12db04974d32a635b85615f7533b38a2e67d5743587c6b62f46fb2ed065cb9d9 |
+
+## A free symmetric metric at the eight normal pressure times
+
+[Program](../scripts/r940_joint_free_comparison_and_true_spline_graphs_at_all_eight_normal_obstruction_times.py) at fdf01e64d62f860ab2debd8b719f0c22de7abf14, [run 49278321868](https://github.com/Rogerhu12/math-research-public/actions/runs/49278321868), job 151614256401. Reuse the regular height and material chart spaces, allowing one common tensor change on the training grid. Take times $0,1,23,36$ and impose the exchange symmetry of the common tensor, thereby including $142,141,119,106$ as well. This covers all four times of the [normal-orthogonal obstruction](../results/R940-four-normal-orthogonal-stresses-and-the-required-tangential-change-on-the-forty-span-motion.md). The solver separates four regularized least-squares problems from projections onto spectral balls about a shared center. In the latter step alternate the symmetric average and ball projection four times. The retest transports the interpolated correction to the physical chart and uses both the quadratic metric and inverse material derivative. Use the preliminary focal margins from the seven-time test above.
+
+After 84 steps the best observed linear peak is 63.04 ppm, with the largest fitted height about .000228. Even on the training grid the nonlinear full update has peak 91.12. On the finer grid the four first-half peaks are 130.38, 134.32, 124.49 and 112.21 ppm. All four have negative preliminary margins even when the update is scaled to a quarter. The angular interpolation and the nonlinear changes both matter in the retest. The fitted tangent and regular height fields and the center correction are frozen between grids. The background 80 ppm log-determinant center is evaluated separately.
+
+| Item | SHA-256 |
+|---|---|
+| Archive 16748367100 | 84b1ff74380bface07dc430d6b329574b81ee9edc6e04c61c8258b1b8c8070e0 |
+| shared-graphs.npz | 4c54b9dfccc757a5719beef85567262785ec94607ca6f531a861d038853e1531 |
+| Finer retests | ce39bd5332252f2faccf3a1e3db9d670c12ef49c74331ddfc38327fe3a462b77 |
