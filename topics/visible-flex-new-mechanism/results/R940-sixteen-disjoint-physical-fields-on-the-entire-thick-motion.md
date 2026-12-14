@@ -55,3 +55,31 @@ The sixteen supports have disjoint interiors and zero outer two-jets. This inclu
 Both signs of the curvature test at $.298749$ and the full movement bound $.00014$ from the uncorrected base hold in every altered cell and throughout the unchanged exterior. The [one-sided position criterion](./R940-an-anisotropic-linear-flow-gives-a-larger-position-and-normal-window-on-all-142-links.md) and the strict spectral bounds give embedding and the stated reach. The last column of the table bounds the pointwise movement of the first position relative to the 72-row motion by enclosing every component of the six radial coefficients over each angle interval. This and the retained bounds are all below $10^{-7}$, and do not add at any label. Thus $D_0<2.98646+2\cdot10^{-7}$.
 
 The waist, the three mirrors and the marked axial histories are preserved. Apply the [initial critical-value argument](./R940-seven-simultaneous-changes-of-real-position-on-the-thick-142-link-motion.md#angular-products-and-a-verified-endpoint-change) to the new first image. Avoid its measure-zero set of critical squared radii when selecting the marked length in the final half-micro-unit interval. The inversion center is unique and unchanged. Hence the selected image is not congruent to the first and the material displacement exceeds $.896484760639-.0000005>.30018(2.9864602)$ at the same time.
+
+## Compact changes on just the two exceptional cell pairs
+
+**Proved by interval arithmetic.** A further motion achieves a uniform comparison **strictly below 75.75 ppm**, retaining the same diameter, tube and simultaneous displacement bounds. This changes actual positions in the two exceptional cell pairs. Keep all sixteen fields above and add the following increments.
+
+Use $j=59$, $k=74$ and $77$. For side zero let $y=2(x_0-j)-1$, and for side one use $y=2(x_1-j)-1$, so $-1\le y\le1$ on each corresponding cell. For angular powers $p=0,1,2$ use $10^{-3}y^p(1-y^2)^3$. Write $v_m=(v_k+v_{k+1})/2$. In each radial half take three degree-five Bernstein polynomials $H_n$, $n=0,1,2$. From $v_m$ toward $v_{k+1}$ their coefficient lists are
+$$
+ (1,1,1,0,0,0),\qquad(0,1,2,0,0,0),\qquad(0,0,1,0,0,0).
+$$
+From $v_m$ toward $v_k$ take $(-1)^n$ times each list. This matches the two-jets at the middle, since the first and third functions have zero first derivative there and the second has zero value and second derivative. Both radial endpoints and both angular endpoints have zero two-jets. Extend by zero off the cell. The nine products are ordered by $n$, then by $p$. Use the same side and vertex indexing, $10^{-10}$ integer vector scale, physical rescaling and interpolation as above.
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/cfc9d117f0638fb2e50848640df2ea2e30b71e51/topics/visible-flex-new-mechanism/scripts/r940_two_cell_supported_radial_jets_in_the_sixteen_region_motion.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/cfc9d117f0638fb2e50848640df2ea2e30b71e51/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run](https://github.com/Rogerhu12/math-research-public/actions/runs/49306210466), job 151711243568. Archive 16761223092 SHA-256 0ec574c63b8d08a0b9113a3b8206074f465a4b3ea26937c64d4f77444949106d.
+
+| Radial cell | Records | bump file SHA-256 | support file SHA-256 |
+|---:|---:|---|---|
+| 74 | 5 | 9ae6fd92416cdbc2bf6c06f038650471bcdd9d77ad0f59db26254d88a210362e | 08971cbb98d2f94b0f871797876fac7b3aca465755bea67f434a6c4e66fae7df |
+| 77 | 2 | 9a931057cbb5b1ac1588026bbe20870ba1dd54671b01c1cbbbb3e9823b3694bd | 49c9df9550d077d3a09e7112cce32f8cf206181b1560e5a896acfce77fb396c6 |
+
+Restrict the actual old first-half positions, displacement arrays and reference to each radial half by repeated Bernstein averaging. Use the adjusted mesh endpoints also when differentiating. Modify both the positions and displacement controls by the corresponding new fields. On the second member the local angle argument reverses before taking the exchanged Gram history. The angular powers through eight are retained in the tensor input and the curvature routine encloses the tail above degree three explicitly. Both movement and curvature signs pass in all the following half cells.
+
+| $k$ | Half (0 lower) | ppm | Angle boxes | Radial tests | Time depth | Geometry leaves |
+|---:|---:|---:|---:|---:|---:|---:|
+| 74 | 0 | 75.75 | 4 | 99 | 7 | 156 |
+| 74 | 1 | 75.74 | 2 | 14 | 5 | 147 |
+| 77 | 0 | 75.74 | 3 | 32 | 4 | 142 |
+| 77 | 1 | 75.74 | 3 | 23 | 1 | 142 |
+
+The absolute size of each integer component is at most 1200 and the physical scale is below 10. Each radial basis is bounded by the largest absolute coefficient. Thus the added position norm is at most $10\sqrt3\cdot12\cdot10^{-3}\cdot1200\cdot10^{-10}<2.5\cdot10^{-8}$. Even when added to the old $2.61\cdot10^{-8}$ first-position bound in this region this stays below $10^{-7}$. All other cells keep their previous checks. The common-metric interpolation and the remaining geometric and marked-pair arguments apply without changing their constants.

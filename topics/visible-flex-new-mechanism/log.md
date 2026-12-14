@@ -52,3 +52,4 @@
 - 2026-12-14 14:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [全矩阵半正定投影](scripts/r940_full_matrix_cone_projections_on_the_true_quartic_controls_with_movable_local_metrics.py)。285实控，每点各四上/下姿共享完整三分量靶，约束方向随每轮可变，按实际二次Gram试步再定。
 
 - 2026-12-14 14:17:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。固定首末价须整体解除，重算原物12240对全时70、72、74、75、75.25、75.5、75.75分级严格上界，供逐结二喷扩大区域。
+- 2026-12-14 14:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [十六区再补两对格，整球全时75.75 ppm](results/R940-sixteen-disjoint-physical-fields-on-the-entire-thick-motion.md#compact-changes-on-just-the-two-exceptional-cell-pairs)。管≥.298749、材>.30018D且像正。 49306210466 径中点九喷补(59,74),(59,77)，两对四半全过，余旧12238对不动，续全矩阵联压。
