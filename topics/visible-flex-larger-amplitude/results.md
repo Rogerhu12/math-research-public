@@ -287,3 +287,5 @@
 - [R3936](results/R3936-local-envelopes-of-the-physical-correction-on-all-sixty-two-arcs.md) 用准确微分后的非负样条控制，对全62段修正及连接弦逐原生径格给出五列Cartesian导数包围，时间与出口舍入均收费。
 
 - [R3964](results/R3964-angular-second-differences-of-the-pressure-contribution.md) 对19/33/42全892条保留压力多项式，严格包角二阶和四阶导数；插值余量.000362与可变预条件矩阵的全部Leibniz项分别计入。
+
+- [R3892](results/R3892-a-pullback-test-retaining-normal-derivative-squares.md) 以法向图后拉回的真实表示保留dh²，统一误差代价<.000164 ppb，避免遗漏梯度平方。
