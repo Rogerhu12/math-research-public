@@ -577,3 +577,27 @@ The exact angular-moment/direct-Jacobian comparison passed at relative matrix $9
 The former pole-join frequency2 peak has been removed. The independent maximum is now at $x=.85665313197$, angular coordinate .04295146206. Meridional frequencies74–78 contribute $1.16$–$1.64\,10^{-8}$; the angular equation contains frequencies84–100 up to $8.016\,10^{-9}$. A remaining low-frequency radial defect near $x=.99602$ has frequency2 coefficients $-2.64436\,10^{-8}$ and $-3.70317\,10^{-8}$ in the first two equations. The final three iterations barely change the maximum, so the next refinement enlarges the actual Fourier space M40to48 and locally bisects .975–1.02, retaining pole14 and the same frozen functions. The step penalties decrease another factor10. No solved-tolerance claim is made at this value.
 
 Normal matrices have90071828 nonzeros and build in22.74–22.83 seconds; total1629.10 seconds, peak10071 MiB. State SHA-256 `a5c84fa5657a67397a195f334137fdc7a51a6cd9ff6f9aec6005304ac4dcd36a`; report `1b5613c1b185d1cb38d09324ba4df0c5d3bf8719635540ee98069d3917228920`; temporary artifact16789259842, archive `aefaf3bf85a72ac4f9fe57198528c079f0bbea266eb62574ece5f6ba741ff9d8`.
+
+## 2026-12-14: the actual radius stays fixed through eight forward repairs
+
+**Numerical evidence.** Run [49350094247](https://github.com/Rogerhu12/math-research-public/actions/runs/49350094247), source `413e4efc09cd232a403d41d0ef98175a999c4677`, continues the true .1000875 state at the **same actual radius 1.1371803904306819**, with radius tolerance $2\times10^{-9}$. The working grid still has 81 angular samples and the independent grid 193. Twelve exact knots in the prescribed .72–.84 range increase the count from 243 to 255, with no added angular mode: $M=32$. Position and first/second derivative prolongation discrepancies are bounded by $3.470\times10^{-17}$, $3.609\times10^{-15}$ and $1.706\times10^{-12}$ for the restored input. Both true predictor states use the same exact prolongation. The 26,183-variable angular-moment matrix and gradient compare with the direct seven-point calculation to $1.619\times10^{-15}$ and $6.812\times10^{-16}$.
+
+The free-input within-stage stopping threshold is $5\times10^{-7}$, as declared before this run; the unchanged forward gate is $7.5\times10^{-7}$. Every radius in the following independent checks equals the target to the displayed binary64 precision.
+
+| Stage | Actual chord | Accepted steps | Independent error (ppm) | Focal quantity | Actual saved state SHA-256 |
+|---:|---:|---:|---:|---:|---|
+| 0 | 0.1000875000000000 | 0 | 0.342814413745 | 0.895146800264 | `606a70f5ff25af589e3f797b76b7452fcde0977eb03233e19e6e047ed0fba36f` |
+| 1 | 0.1002000000000000 | 1 | 0.472323808955 | 0.905688059067 | `8cd5e465aebf6fafb342f9b4c3a6775fd5219874a03f5affb26b09324a69cfb7` |
+| 2 | 0.1003000000000000 | 7 | 0.453053114907 | 0.921831002108 | `19a5631894356692e114161e18920576b9797d00c1e7938bba66af2ed2921583` |
+| 3 | 0.1003500000000000 | 20 | 0.496635920961 | 0.930039357802 | `65d2d1e09f9ce2bd350ee3a89b2acb8f8dd89c4c25a95dc30e97535e994cd271` |
+| 4 | 0.1004000000000000 | 32 | 0.663420007748 | 0.930085671204 | `c70f4de2b76aa785ccea9e154d2716ce51f847cd62e1cf5331003684ce7260d5` |
+| 5 | 0.1004250000000000 | 19 | 0.468152334218 | 0.930032668619 | `64a2b109519f5feadd313f51a6558f74d7811cc8f8fe5e353750f1b9c6fa2a86` |
+| 6 | 0.1004484375000000 | 30 | 0.493520510417 | 0.930047227376 | `26f61c05db7a2055b43d46ba46c212dadbf54fc5a9db9a46c3c93f7dcce66d60` |
+| 7 | 0.1004594238281250 | 32 | 0.504850787491 | 0.930045961866 | `cd3f85172ce967da598aba23417a30bb80c4da468eccc8cafee90fb5e5c65aa1` |
+| 8 | 0.1004700668334961 | 32 | 0.849792816869 | 0.930029289742 | `12f10aabe2c5e00867fe113473ff1a51a0ab5edf2dd7a9583c5894a50edd842e` |
+
+Stage zero merely confirms the restored state and takes no Newton step. Stages 2, 3, 5, 6, 7 and 8 have **actual backed-off targets**, not the original requested schedule. Predictors which exceed the unchanged 50 ppm trial error or .985 hard focal ceiling are rejected. In particular the first request .1004 has 185.522 ppm and focal quantity 1.00624; its .1003 backoff is accepted and repaired. Near the end the actual continuation steps shrink to roughly $10^{-5}$. Stage 7 at .10045942382812502 passes the forward gate after 32 steps. Stage 8 at .10047006683349614 has independent error .849792816869 ppm, below one ppm but **above the .75 ppm forward gate**, and the routine stops this branch there. This is an actual gate failure, not a run-time limit.
+
+For the last state the independent RMS is $2.493071321354\times10^{-8}$, the maximum occurs at meridian coordinate 1.2728859504523562 and angle 1.2517283229146832, and the focal maximum is .9300292897420295 near meridian 1.2634428207895574. The angular mean log ratio has changed to .009542058299385 and the support/radius ratio to .455977728265208. Thus the actual fixed-radius path changes its two mean functions while developing additional curvature constraints; it is not a fixed-$g$ refinement. Its small continuation increments do not establish a geometric impossibility.
+
+The computation used 2045.523 seconds and peak recorded memory 3491 MiB. Report SHA-256 `f08accc27fcb2caa209fa58e43ec4ef463267671d3d0f978b1346631272ad46a`; archive 16792194879 SHA-256 6525142ec0b81e0bc0f7e418946eeb368d25b58882d4366c84871672b7e2b8fe. This result keeps the existing large-displacement, true-image motion and continuous tube gaps open.
