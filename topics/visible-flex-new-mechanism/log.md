@@ -360,3 +360,5 @@ B · 两张实余盘独立边界价 .119649→.035333，法管超限；固定圆
 
 - 2026-12-14 09:53:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [逐点消法移和必要切向导](results/R940-four-normal-orthogonal-stresses-and-the-required-tangential-change-on-the-forty-span-motion.md)。四十区间物一阶任意法移及自由共靶仍>75.24438 ppm。真法图幅≤.001、梯度≤.008仍>41.4624 ppm。一般导改≤.003欲达1 ppm，须有切向导离法移族>32.6181 ppm。 续全域位置和曲率。
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_time_gram_convolution_and_bernstein_spatial_variance_over_the_corrected_quartics.py` 保留全部八段实际位置，原姿与同一中央实靶作逐盒时间Gram卷积、空间边差方差检验。
+
+- 2026-12-14 09:54:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。真实空间三次映射在四十区间输入上联优，独立六分网重算全二喷得76.483 ppm，焦<.999724。尚无格外谱证。

@@ -281,3 +281,19 @@ Generate material constraints from exposed matching directions and minimize thei
 On the separate 720 by six-offset sixth-time mesh the maximum for the original positions was 77.264217 ppm rounded up. For the proposed reach-preserving branch it was 76.770691 ppm rounded up. These angular and temporal samples can miss higher values. In fact the original positions have a strictly verified obstruction over 77.64 ppm at a label omitted from this mesh. No strict upper bound on the modified motion or exact feasibility of the floating linear constraints follows from this trial. The independent nine-pose lower bound exceeding 74.93 ppm continues to apply for any affine scales.
 
 Native archive 16735682852 SHA-256 8e7414573589d9f556c7a0ea8595e665cfb1e25383918680aeedb9ac88e247d9. File axis-squares.npz SHA-256 21b3e1eead9e60a7490202e1d2de480d844f1dd7fb37af6ac65581b3c49aa745. Audit SHA-256 a84162b5020506fce45cb05d31a07a3a403fdb8f819f9e07d1d16f1e6d9d54a2.
+
+## A true cubic change of the world position at every time
+
+**Sampling result.** [Run 49256781333](https://github.com/Rogerhu12/math-research-public/actions/runs/49256781333), job 151540345545, [script](../scripts/r940_equivariant_world_cubic_deformations_of_the_forty_span_positions_and_the_independent_focal_retest.py) at 1db1b611116bc7ea175dd66923b195fb3cb037f5. The forty-span motion is the input. In the first half choose 72 sets of twelve coefficients, with the initial set zero, and act on every physical point $x$ by
+$$
+ H_i(x)=x_i\left(1+a_i+\sum_{j=1}^3 b_{ij}x_j^2\right).
+$$
+Linearly interpolate the coefficients between each neighboring pair of vertices, enforce compatibility with exchange of the two horizontal axes at the middle, and use exchange and reversal in the second half. For a chosen tangent $v$ on the original position the new tangent is
+$$
+ (dH\,v)_i=v_i\left(1+a_i+\sum_j b_{ij}x_j^2\right)+2x_i\sum_j b_{ij}x_jv_j .
+$$
+The same map acts on positions and both position derivatives, including at the poles. Reprice the material tests on these tangents and their exact first variations in $a,b$. The linear program uses a 15 ppm box on the coefficients, a trust bound on each update, and a 1-norm penalty. It accumulated 14580 rows on the two training meshes above and gave 76.405186 ppm rounded up on the last training scan.
+
+The independent sixth-link check recomputes the two-jets by the chain rule. The largest sampled discrepancy for a common metric was 76.482594 ppm rounded up. Its sampled location was near radial coordinate $.1574416667$ and angle $.1548979711$. The maximum sampled curvature factor was $.999723487$ rounded up, with physical position change below $.000122015$ from the original reference on that mesh. As for the linear axes, there can be higher peaks between material points or time samples. These figures give no whole-surface or whole-time certificate.
+
+Archive 16737106340 SHA-256 e3222e23618101406d4644c15bc69f15c123e7ccf1be6d02933affe8b74b4964. File ambient-cubic.npz SHA-256 1d2061e9b9358a2a0ec0ab5a9652de0c7a7da2f68791c543d39ee6e18b409771. Coefficient array in ppm, little-endian binary64 row-major SHA-256 539ac2ce34940bd078a873ba16f80557fdad76848882bd07080b2b13f3371e79. Accumulated audit SHA-256 71502a32d76c9514fb6a3b4766404d447ca50c1f186944a75ad89e3f1979682b.
