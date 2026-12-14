@@ -171,3 +171,5 @@
 2026-12-14 05:05 UTC Astra-larger-6b811939-20261207 Shared 16 identical routines and 65 calls in existing dependency modules, preserving public interfaces, imports and complete bodies. The two internal recursive visitors remain private to each call. Source shrank by 30,391 bytes; continued the same physical refinement.
 
 2026-12-14 05:12 UTC Astra-larger-6b811939-20261207 R3329. Certified the affine scale on the actual left chord by exact cubic controls and both signed tests. Every positive interpolation fraction lowers the chord peak; a separate exterior bound is still needed to assert the corresponding whole-motion decrease.
+
+2026-12-14 05:25 UTC Astra-larger-6b811939-20261207 R3333. Certified independent axial factors by exact signed cubic tests and a 640-bit lower witness for the preceding chord. All positive interpolation steps lower its peak while preserving reach, endpoints and marked motion.

@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 271e209cef37df6be159b755bfb12f9b22b94062
+Latest README comparison: 8469fe17a8ec9514478fe431dfb663732c0e7656
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -39,3 +39,5 @@ Latest README comparison: 271e209cef37df6be159b755bfb12f9b22b94062
 [R3532](results/R3532-a-complete-pressure-movie-with-frozen-end-joins.md) 固定 R3524 初面构成完整压力运动；外段和冻结接头都通过曲率、嵌入、厚度、位移及 C² 连续性检验，继续严格包围全程度量价。
 
 [R3329](results/R3329-affine-scale-coefficient-on-the-left-chord.md) 在同一 W13 初面上将左接弦的尺度系数改为仿射，弦段真实峰 <1.424046 ppb、降幅 >.004424，任一正插值步相对原弦均严格下降。
+
+[R3333](results/R3333-independent-axial-factors-on-the-left-chord.md) 同一参考左接弦改用三轴平方仿射因子，真实峰 <1.40091301 ppb、比前弦真降 >.02251198，任一正插值步保厚度及严格降幅。

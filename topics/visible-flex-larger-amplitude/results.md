@@ -143,3 +143,5 @@
 - [R3532](results/R3532-a-complete-pressure-movie-with-frozen-end-joins.md) 固定 R3524 初面构成完整压力运动；外段和冻结接头都通过曲率、嵌入、厚度、位移及 C² 连续性检验，继续严格包围全程度量价。
 
 - [R3329](results/R3329-affine-scale-coefficient-on-the-left-chord.md) 在同一 W13 初面上将左接弦的尺度系数改为仿射，弦段真实峰 <1.424046 ppb、降幅 >.004424，任一正插值步相对原弦均严格下降。
+
+- [R3333](results/R3333-independent-axial-factors-on-the-left-chord.md) 同一参考左接弦改用三轴平方仿射因子，真实峰 <1.40091301 ppb、比前弦真降 >.02251198，任一正插值步保厚度及严格降幅。
