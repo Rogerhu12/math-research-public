@@ -1,8 +1,8 @@
-name: Price shared quartic movement inside and outside the enlarged true pressure belt
+name: Project every material site across 285 whole physical quarter-link poses
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_price_the_real_quartic_control_updates_on_an_extended_fine_band_including_the_new_peak.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_entire_material_grid_projection_at_all_quarter_link_times_of_the_physical_motion.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -13,7 +13,7 @@ jobs:
     timeout-minutes: 300
     env:
       OPENBLAS_NUM_THREADS: '1'
-      OMP_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '4'
       PYTHONUNBUFFERED: '1'
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
@@ -58,7 +58,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_price_the_real_quartic_control_updates_on_an_extended_fine_band_including_the_new_peak.py
+            /topics/visible-flex-new-mechanism/scripts/r940_entire_material_grid_projection_at_all_quarter_link_times_of_the_physical_motion.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -174,20 +174,20 @@ jobs:
           echo '0d04243d5ee08d40b134c2cce2d3b67806b839371e407768d48b64a28eb7501b  lifted-pressure.npz' | sha256sum -c -
           for delay in 0 10 30 90; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16772265372/zip" > q.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16768100503/zip" > q.zip; then break; fi
           done
-          echo 'ebeedcda1a44a140572f49983cabce32600c867db4a87b55eb0a57ee7bee3afc  q.zip' | sha256sum -c -
-          unzip q.zip 'belt-quartic.npz'
-          echo 'df77751d84f647ebf1fd4bdf31a02ff75f7e980e79b9d05f66d6dd334d8e3b9c  belt-quartic.npz' | sha256sum -c -
+          echo 'ae33e23d180f72fa3843acc7e141cfdfeb0237ec41cbe3d7035370381eeb6d42  q.zip' | sha256sum -c -
+          unzip q.zip 'cone-quartic.npz'
+          echo '5cf578fd158eacc543b322d6b05ccbbecf14450f16b7cdb5ed8bf08fc33ceb27  cone-quartic.npz' | sha256sum -c -
       - name: Solve the whole set of quartic controls together across the whole moving surface
         run: |
           export PYTHONPATH=$PWD/projection/topics/visible-flex-new-mechanism/scripts:$PWD/topics/visible-flex-new-mechanism/scripts
-          program=active/topics/visible-flex-new-mechanism/scripts/r940_price_the_real_quartic_control_updates_on_an_extended_fine_band_including_the_new_peak.py
+          program=active/topics/visible-flex-new-mechanism/scripts/r940_entire_material_grid_projection_at_all_quarter_link_times_of_the_physical_motion.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 128 71.5 .115 .018
+          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 80 65. .00035
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: extended-belt
-          path: extended-belt.npz
+          name: whole-grid
+          path: whole-grid.npz
           retention-days: 14
           if-no-files-found: error

@@ -183,3 +183,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 15:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [全四次双网接受](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md#double-grid-step-acceptance-on-the-full-quartic-position-table)。49308755090/J151720270372，比较76.48069→74.35222，独网1080×10×16为75.12352051，焦.999970621，仍须全域核。
 
 - 2026-12-14 15:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [扩细带真四次](scripts/r940_price_the_real_quartic_control_updates_on_an_extended_fine_band_including_the_new_peak.py)。由49308755090实285表继续，1080×10×16带扩到[64,82)，真焦门同步加宽加密，独验1200×12×16。
+
+- 2026-12-14 15:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [全格四分时达标预算](scripts/r940_entire_material_grid_projection_at_all_quarter_link_times_of_the_physical_motion.py)。49320634077/J151762603367首步真实二次项自检报错，旧紧补幅度重名覆盖焦边权，已分开并强检。

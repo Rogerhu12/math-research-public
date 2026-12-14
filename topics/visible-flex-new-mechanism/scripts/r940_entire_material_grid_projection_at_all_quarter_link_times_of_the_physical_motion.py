@@ -189,7 +189,8 @@ def fit(setup,grid,smaller,plan,x,cycles,goal,mu,az,n):
   # Movement and focal limits enter the same physical normal equation.
   if i<43:
    for k,a0 in [(i,1.-f),(i+1,f)]:
-    for s,b0,b1,p,r in masks.get(k,[]):Z[:,b1,s,b0]+=a0*r*p
+    for s,b0,b1,p,amp in masks.get(k,[]):Z[:,b1,s,b0]+=a0*amp*p
+  assert .0023<r<.0025 and np.max(abs(q),initial=0.)<.01
   length=np.sqrt(dot(Z[0],Z[0]))
   hit=length>.000103
   if hit.any():
