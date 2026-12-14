@@ -331,3 +331,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 16:42:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。跨旧边453对实修271条，整时整面75.4 ppm，双率、实际管及两位移保留。续三格和1034对。
 
 - B更新四个真实完成门：外区实改75.5 ppm、真中姿面积约束类及平方坐标伸缩，并把6万余字的原逐项量词和链接完整转存[GAPS第三卷](GAPS-20261214-part-3.md)。
+
+- 2026-12-14 16:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实全时导数再用](scripts/r940_retain_true_quartic_derivative_histories_over_the_material_grid_for_repeated_pressure_updates.py)。从49321187953继续，在整个1080×10空间网按实峰及稀疏补网保留每对完整导数史，八轮变时网联压，独网1200×12×16验。
