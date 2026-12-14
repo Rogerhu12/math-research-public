@@ -364,3 +364,4 @@ B · 两张实余盘独立边界价 .119649→.035333，法管超限；固定圆
 - 2026-12-14 09:54:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。真实空间三次映射在四十区间输入上联优，独立六分网重算全二喷得76.483 ppm，焦<.999724。尚无格外谱证。
 
 - 2026-12-14 09:55:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。四十区间联优物12240配对格同一光滑靶全过，误<79 ppm。24480单格整时位置及焦界给管≥.298672，另证真标>.300157D兼像正。
+- 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_all_eight_corrected_quartics_on_every_spatial_knot_and_both_principal_curvatures.py` 保留全部八段实际位置，在分派子进程前一次性解入原端点档，消除 49258696808 多进程共享 ZIP 游标所致 CRC 失败。重跑全部 1080 角面。

@@ -68,7 +68,7 @@ def restore():
  c=read('endpoints.npz','9d8112513ce6c31ce4fa740825af3171d4ebaad517a9a7e9374db4832a571650')
  coarse_trace=dict(zip(a['ids'],a['coeff']))
  trace=dict(zip(b['ids'],b['coeff']))
- return trace,c
+ return trace,{k:c[k] for k in c.files}
 
 
 
