@@ -267,3 +267,4 @@
 - 2026-12-14 12:35:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。实高支撑避开三镜和紧带，线性投影保一阶总面积，再做面积与中姿交换校正。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
 
 - 2026-12-14 12:36:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。九姿直伸高和双材标共靶实算，独测86.478 ppm，位移<25.74μ，未作整时证。短时GitHub限流已恢复。
+- 2026-12-14 12:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [三径次一角向](scripts/r940_three_meridian_powers_and_one_angular_field_at_the_last_true_motion_contact.py)。首簇线性径向导受限，在同一端二喷和140项时姿联优下加入二次和三次径向位移。
