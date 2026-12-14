@@ -202,3 +202,5 @@
 - 2026-12-14 04:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 C。改 .github/workflows/physical-parallels-on-the-three-mirror-sphere.yml，完整保留真管初母和极形线性模，仅拟合其余三维场。
 
 - 2026-12-14 04:35:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [法经度角原函数与双极实物](results/R940-a-longitude-primitive-gives-closed-positions-the-true-strain-and-the-two-curvatures-through-both-polar-disks.md)。任意独立双极盘和自由标纬，在生成坐标条件下直接给整球位置，不必径向合口。角原函数给真实谱误与法向转角、主率，另余一个可调的整纬竖向函数。 续整纬位置与真实主率。
+
+- 2026-12-14 04:38:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [全局消去两极和生成坐标约束](results/R940-an-exact-global-polar-parametrization-with-free-height-two-unequal-pole-tensors-and-no-unresolved-differential-constraints.md)。全角矩校正系数固定 3/4，坡度、原始经角、竖向函数和两极非脐比各自自由。Poisson 极迹直接给 C² 真闭球浸入，未要求预置整盘。 续整纬位置与真实主率。

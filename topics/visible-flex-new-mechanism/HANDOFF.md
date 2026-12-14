@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：b5c202440e8afaabd193c0f2fb528328345544dc。
+最近已读公开根与本题 README 的提交：54e9e9b9632404ff8685723eefe26ff5f1f54a9e。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -46,6 +46,8 @@
 
 
 ## D cap　Bour 环面的共同度量
+
+[全局消去两极和生成坐标约束](results/R940-an-exact-global-polar-parametrization-with-free-height-two-unequal-pole-tensors-and-no-unresolved-differential-constraints.md)。全角矩校正系数固定 3/4，坡度、原始经角、竖向函数和两极非脐比各自自由。Poisson 极迹直接给 C² 真闭球浸入，未要求预置整盘。 续自由标纬真实改形。
 
 [法经度角原函数与双极实物](results/R940-a-longitude-primitive-gives-closed-positions-the-true-strain-and-the-two-curvatures-through-both-polar-disks.md)。任意独立双极盘和自由标纬，在生成坐标条件下直接给整球位置，不必径向合口。角原函数给真实谱误与法向转角、主率，另余一个可调的整纬竖向函数。 续自由标纬真实改形。
 

@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [全局消去两极和生成坐标约束](results/R940-an-exact-global-polar-parametrization-with-free-height-two-unequal-pole-tensors-and-no-unresolved-differential-constraints.md)。全角矩校正系数固定 3/4，坡度、原始经角、竖向函数和两极非脐比各自自由。Poisson 极迹直接给 C² 真闭球浸入，未要求预置整盘。
 - [法经度角原函数与双极实物](results/R940-a-longitude-primitive-gives-closed-positions-the-true-strain-and-the-two-curvatures-through-both-polar-disks.md)。任意独立双极盘和自由标纬，在生成坐标条件下直接给整球位置，不必径向合口。角原函数给真实谱误与法向转角、主率，另余一个可调的整纬竖向函数。
 - [交替模极价和八个真管实母](results/R940-eight-smooth-references-with-a-true-rolling-radius-and-the-polar-price-of-their-alternating-modes.md)。每个调参窗半宽一微，静母全点 reach>.130D。第七组双镜位移除极率的线性增益约1.255，初径≤2.076、管≥.272，仍须非线性续幅。
 - [只用半转的整球角规范与三轨道证书](results/R940-the-entire-arclength-clock-and-the-quarter-shift-test-with-only-a-half-turn.md)。全部镜面对称均可放开。正反配准同时计不同的轨道中心，任一符号的四分之一圈凸下界只需三个轨道。
