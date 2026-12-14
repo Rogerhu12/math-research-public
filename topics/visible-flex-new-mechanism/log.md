@@ -371,3 +371,5 @@ B · 两张实余盘独立边界价 .119649→.035333，法管超限；固定圆
 B · 两个实凸芯整盘返回族逐时保管 .202 及整硬盘：原生49259092162，两条全时线路无余盒，双端边界价另做独立网格。同步D的142段整时<79 ppm主表。
 
 - 2026-12-14 09:57:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。每轮重选逐点消法移压力，实际对全部143个时控的笛卡尔位置求解，保同一自由靶及主曲率门。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+
+- 2026-12-14 09:58:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任幅正曲非平腰转移](results/R940-a-finite-amplitude-alternating-positive-waist-in-the-static-to-moving-transfer.md)：全正领物理Dirichlet返回、均值与有限核指数已闭，接四控四行零核给固定g真换像；需实际大幅静态、算术及全空间零核，未给其见证。 复相位仅进入小荷载与端盘；固定光滑角系数未作复平移。同步D整族79 ppm上界。

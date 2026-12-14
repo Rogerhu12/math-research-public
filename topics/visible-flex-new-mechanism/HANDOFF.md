@@ -2,19 +2,19 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：4ee1ad48b51b7610a9664f9ae4d842875facf108。
+最近已读公开根与本题 README 的提交：8fb934324443ea139c84b2c3228ed93f9603d640。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
 ## A root　完整静母、固定g与实际闭族
 
-[固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同一g静态实际误差.6964→.06538→.007534→.002717→.0008862→.0002860→.0001620 ppm，幅.0299847、四标.05994；续径向余峰。宏幅、换像与全时仍缺；56/72/96频及紧支角样条四路宏幅在跑。整族严证85 ppm见D节。
+[固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同一g静态实际误差.6964→.06538→.007534→.002717→.0008862→.0002860→.0001620 ppm，幅.0299847、四标.05994；续径向余峰。宏幅、换像与全时仍缺；56/72/96频及紧支角样条四路宏幅在跑。整族严证79 ppm见D节。
 
 [纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：新C3闭球幅.015实际.27053 ppm、真对跖弦.03328；幅.022升20.15 ppm，续角径精化及小步。η端价不补外喷匹配；三模平端逆、宏幅与换像均缺。
 
 [三GC缺陷到实际度量与曲率](results/R940-three-gauss-codazzi-defects-control-the-actual-polar-metric-and-curvature.md)：正则极点带权双积分无指数损失，含全部Codazzi、Gauss及实际腰修正；须包全域残差和角一导，尚无候选严界。
 
-正非平腰的任幅真换像尚缺适用的空间逆；[已证小幅正腰转移](results/R940-exact-change-of-image-for-an-alternating-geodesic-in-positive-curvature.md)只小e，[任幅正腰版](results/R940-from-a-static-sphere-with-an-elliptic-waist-to-changing-images.md)仍假定平腰。现核正领带换侧返回，不能套平腰结论。
+[任幅正曲非平腰转移](results/R940-a-finite-amplitude-alternating-positive-waist-in-the-static-to-moving-transfer.md)：全正领物理Dirichlet返回、均值与有限核指数已闭，接四控四行零核给固定g真换像；需实际大幅静态、算术及全空间零核，未给其见证。
 
 [更早根路线与静态参考](notes/2026-12-14-earlier-root-handoff-before-the-three-defect-transfer.md)保留十四阶匹配、全材均面积、五姿、有限弧和小幅转移等已登记入口。
 

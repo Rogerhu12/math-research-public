@@ -1,13 +1,13 @@
 # OPEN：完整固定度量闭族仍未完成
 
-整题仍未完成。[全局缺口](GAPS.md)区分四条输入。全142段在一个新共同g上已有85 ppm严格上界并保全时管与双位移；五个独立姿态已有全材1 ppm证书。第9固定g静态已精化到.0008862 ppm，幅度与真实换像仍缺。各条都尚未给出满足全部要求的同一固定g闭族。
+整题仍未完成。[全局缺口](GAPS.md)区分四条输入。全142段在一个新共同g上已有79 ppm严格上界并保全时管与双位移；五个独立姿态已有全材1 ppm证书。第9固定g静态已精化到.0001620 ppm，幅度与真实换像仍缺。各条都尚未给出满足全部要求的同一固定g闭族。
 ## 最终要交付的同一对象
 
 连通闭材料面M、固定g、空间C²连续的C²嵌入族F_t。全M×[0,1]相对Gram谱误≤1e−6，并在g、全部参数与时段固定后继续精化至solver／机器容差；全t reach≥.1D(F0)，同一t有δmat≥.3D(F0)且δE>0；完整可复现脚本及若干<5MB真网格。初g、初形、补帽、genus自由；只用初D0量规，不另锁全部Dt。有限失败不是全类否证；纯重标的恒像δE=0。
 
 ## A root　完整闭球与固定度量运动
 
-[固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同一g静态实际误差.6964→.06538→.007534→.002717→.0008862→.0002860→.0001620 ppm，幅.0299847、四标.05994；续径向余峰。宏幅、换像与全时仍缺；56/72/96频及紧支角样条四路宏幅在跑。整族严证85 ppm见D节。
+[固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同一g静态实际误差.6964→.06538→.007534→.002717→.0008862→.0002860→.0001620 ppm，幅.0299847、四标.05994；续径向余峰。宏幅、换像与全时仍缺；56/72/96频及紧支角样条四路宏幅在跑。整族严证79 ppm见D节。
 
 [纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：新C3闭球幅.015实际.27053 ppm、真对跖弦.03328；幅.022升20.15 ppm，续角径精化及小步。η端价不补外喷匹配；三模平端逆、宏幅与换像均缺。
 
@@ -71,3 +71,5 @@
 
 
 - [既往开口记录，512 层长肩、真实转场、双格与五姿](notes/2026-12-12-earlier-open-questions-on-long-shoulders-films-and-the-first-five-poses.md)
+
+[任幅正曲非平腰转移](results/R940-a-finite-amplitude-alternating-positive-waist-in-the-static-to-moving-transfer.md)：全正领物理Dirichlet返回、均值与有限核指数已闭，接四控四行零核给固定g真换像；需实际大幅静态、算术及全空间零核，未给其见证。
