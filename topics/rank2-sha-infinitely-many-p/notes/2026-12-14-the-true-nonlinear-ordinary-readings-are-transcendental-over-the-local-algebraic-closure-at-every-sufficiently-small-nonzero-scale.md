@@ -18,7 +18,7 @@ are linearly independent over $\overline{\mathbf Q}_p$. All these quantities are
 
 ## Convolution by the actual nonzero source
 
-Choose $h_0$ so large that $f(x)=V(\gamma^{p^{h_0}x})$ is given by a single convergent analytic series on the closed unit $x$ disc, extending to a slightly larger radius. This is possible by shrinking at $1$ in the all-orders theorem. That theorem also proves that $f$ satisfies no nonzero constant-coefficient differential equation on any subdisc. For $t=p^{h_0}v$, $v\in\mathbf Z_p\setminus\{0\}$, one has exactly
+Choose $h_0$ so large that $f(x)=V(\gamma^{p^{h_0}x})$ is given by a single convergent analytic series on the closed unit $x$ disc, extending to a slightly larger radius. This is possible by shrinking at $1$ in the all-orders theorem. The argument following equation (4) of that theorem proves that $f$ satisfies no nonzero constant-coefficient differential equation on any subdisc. In the logarithmic kernel its analytic coefficient derivative cannot be a polynomial in $z$: the continued meromorphic expression has a nonzero residue at a highest primitive point, while a possible $A/z$ would introduce poles at arbitrarily deeper torsion. Thus infinitely many distinct Euler eigenvalues survive, excluding every nonzero polynomial in the Euler operator. For $t=p^{h_0}v$, $v\in\mathbf Z_p\setminus\{0\}$, one has exactly
 $$
                   J(t,\gamma^{p^{h_0}x})=
                           \int_{\mathbf Z_p} f(x+v y)\,d\nu(y).         \tag{2}
