@@ -1,8 +1,8 @@
-name: Include the fine material belt in every full-sphere position search
+name: Add a second position basis with sixty angular intervals at the true quartic contacts
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_reprice_the_actual_285_control_step_on_the_fine_high_pressure_belt_and_the_whole_cap.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_a_second_cartesian_partition_at_the_true_contact_belt_of_the_free_quartic_motion.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -58,7 +58,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_reprice_the_actual_285_control_step_on_the_fine_high_pressure_belt_and_the_whole_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_a_second_cartesian_partition_at_the_true_contact_belt_of_the_free_quartic_motion.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -182,12 +182,12 @@ jobs:
       - name: Solve the whole set of quartic controls together across the whole moving surface
         run: |
           export PYTHONPATH=$PWD/projection/topics/visible-flex-new-mechanism/scripts:$PWD/topics/visible-flex-new-mechanism/scripts
-          program=active/topics/visible-flex-new-mechanism/scripts/r940_reprice_the_actual_285_control_step_on_the_fine_high_pressure_belt_and_the_whole_cap.py
+          program=active/topics/visible-flex-new-mechanism/scripts/r940_a_second_cartesian_partition_at_the_true_contact_belt_of_the_free_quartic_motion.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 106 72.2 .11 .012
+          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 95 72.6 .15 .009
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: belt-quartic
-          path: belt-quartic.npz
+          name: second-partition
+          path: second-partition.npz
           retention-days: 14
           if-no-files-found: error
