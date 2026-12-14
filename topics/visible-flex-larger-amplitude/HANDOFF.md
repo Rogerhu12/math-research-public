@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 90a228d010da4e605295136e1174dabc6bd53a79
+Latest README comparison: 53c057ff1d26224fa0fb5c2da55f086583e10e31
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -22,4 +22,4 @@ Latest README comparison: 90a228d010da4e605295136e1174dabc6bd53a79
 
 ## 最近结论
 
-[R3465](results/R3465-a-signed-material-test-at-the-residual-central-peak.md) R3453同一物面以带符号Gram检验和严格浮点误差界将中央全域收紧到.886751 ppb；整段 .87928050386469<M<.910908，保R3389起点每一正步真降>.05104103s，不添物面层。
+[R3972](results/R3972-sharper-full-exterior-bounds-in-the-fixed-b-metric.md) 原B细外圈58盘全<.128 ppb、肩除61全<.303；20盘<.077，21肩盘<.076/.056，只收紧同一物面的全域界。

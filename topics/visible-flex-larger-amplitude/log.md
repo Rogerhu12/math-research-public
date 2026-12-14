@@ -295,3 +295,5 @@
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3453. Certify all 1125 shoulder cells of a new 17-mode physical field, pay its full derivative and curvature costs, and prove strict descent from the earlier R3389 motion. Keep this as an alternative branch until a direct true-peak comparison with the radial field is proved.
 
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3465. R3465：同一R3453物面中央<.886751，整段<.910908；普通点积gamma_l及两格签名检验全部收费，不增加物面层。
+
+2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3972. Reuse the complete signed slab reports with the matching filter norm and sharper arithmetic. Verify all exterior disks and retained shoulders in the fixed B metric without adding a physical refinement.
