@@ -316,3 +316,5 @@
 
 - 2026-12-14 09:30:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [各姿任意仿射改形及同一度量的联合应力](results/R940-simultaneous-ambient-affine-fits-and-common-metric-stresses-on-the-closed-motion.md)。三镜m姿最优误差等于≤3m个方向测试的混合下界，兼给非仿射一喷改量。逐时轴平方可取凸约束保管与端标。 续全域位置和曲率。
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_two_coordinate_registration_of_the_actual_middle_and_rotation_of_the_transferred_tangent_frames.py` 按真实中央姿两坐标配准和切架转移，构造五姿间六个位置。
+
+- 2026-12-14 09:33:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。四十区间实物九姿用26个同方向双时项，经Arb验证27个系数全正。各姿任意独立仿射改形后仍>74.93 ppm，到1 ppm须非仿射导数实改>36.965 ppm。

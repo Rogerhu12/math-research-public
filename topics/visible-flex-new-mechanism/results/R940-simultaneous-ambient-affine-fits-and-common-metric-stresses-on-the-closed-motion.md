@@ -70,3 +70,45 @@ $$
 Prescribe identity at the two endpoints. For $L=\operatorname{diag}(\sqrt{s_r})$ this gives $\sigma_{\min}(L)^2/\sigma_{\max}(L)\ge1$ since $(\min s_r)^2\ge2\min s_r-1$. If a surface has reach at least $b$, its transformed reach is at least $b\,\sigma_{\min}^2/\sigma_{\max}$. To see this, transform the old normal by $L^{-\top}$ and renormalize it. For each transformed chord its absolute normal component is at most $\sigma_{\max}$ times the old absolute normal component, and its squared length is at least $\sigma_{\min}^2$ times the old squared length. The global two-sided normal chord inequality therefore holds at the stated radius.
 
 For the [40-span trajectory](./R940-a-four-direction-test-and-the-true-endpoint-budget-on-the-40-span-closed-motion.md), (4) preserves the initial diameter and the exact endpoint half-chord gain. Also $\sqrt{1+34\cdot10^{-6}}\,X_1<X_0-.0007$ in the notation of the endpoint test. Consequently the same positive last-link interval used to distinguish the unmarked images survives. Whenever the initial family passes the stated geometry bounds, this entire class of physical changes preserves those bounds. The [numerical optimization](../scripts/r940_three_independent_ambient_axis_squares_and_the_full_priced_motion.py) uses half-step nodes for the squared factors and treats each matching constraint at a trial tolerance as an affine row. Its finite sampling does not prove a whole-time error bound.
+
+## Actual nine positions of the 40-span motion
+
+**Proved by interval arithmetic.** Even allowing an arbitrary invertible affine transformation independently at each time, the [40-span positions](./R940-a-four-direction-test-and-the-true-endpoint-budget-on-the-40-span-closed-motion.md) require an error strictly above **74.93 ppm** for a common metric. Only nine times are needed. Any further position corrections achieving one ppm must satisfy
+$$
+          \sqrt{D_+^2+D_-^2}
+          >36.965\cdot10^{-6}\sqrt{P^2+N^2}                         \tag{5}
+$$
+for the particular nine-time test below, whatever the chosen affine transformations. In particular some marked material direction in this test must change by more than that fraction of its length after the affine transformations. These are statements about the indicated positions with their material labels, allowing arbitrary further changes in (5).
+
+The [stress verifier](../scripts/r940_true_directional_stresses_against_arbitrary_three_dimensional_affine_changes.py) at df87dcaa864077b8d19cc4cd95aff680b243f31b uses the same complete physical array and compact terms as the marked-pair proof. Each row is a single direction at a single material point, priced at two times. It searches angular cells
+$$
+ 110,48,4,0,18,31,60,78,95,103,107,109,111,113,115,119,122,128,137,162,186,210,229,239
+$$
+and radial spans
+$$
+ 0,5,13,18,26,32,39,50,66,71,74,76,78,80,87,94,100.
+$$
+For angular coordinate $x\in[-1,1]$ within the cell and radial coordinate $u\in[0,1]$ within the span it uses
+$$
+                 (x,u)=(-5/9,1/4), (1/3,1/2),(-1,0),(0,3/4).
+$$
+The two world vectors for a material label are the derivatives in the frame $\partial_v/L,\partial_\phi/C$ before the common spatial scaling. Read them by first evaluating the original degree-one or degree-three time Bernstein controls of the corrected positions at the indicated hundredth-link time, then evaluating their derivative polynomials at the label. For times in the second half use the reflected panel, reverse the angular argument and the angular derivative, and exchange the first two Cartesian components. The common spatial factor drops out of every sign and of (5).
+
+Each proposed dual term uses angle $a\pi/2^{22}$ with integer $a$ and a positive weight treated as its exact binary rational. For a direction $v$ in the stated material basis, positive pose $i$ and negative pose $j$, add
+$$
+    w(1-q)|dX_i^r(v)|^2\quad\text{to component }(i,r),
+    \qquad
+   -w(1+q)|dX_j^r(v)|^2\quad\text{to component }(j,r)
+$$
+for $r=1,2,3$. Here $q$ is the displayed threshold divided by one million. The label basis can be regarded as orthonormal in an auxiliary metric at that point, or the row can be renormalized with an appropriate adjustment of $w$. The actual two sides use the identical vector. The linear program is only a search for weights and directions. The use of Arb for the directions, physical derivatives, weights and final sums tests strict positivity of **every** component of (2) independently of the optimization.
+
+[Run 49254596725](https://github.com/Rogerhu12/math-research-public/actions/runs/49254596725), job 151532935098, gives four successful tests. The hashes describe the regenerated lists of label identifiers, positive and negative times in hundredths of a link, direction integers and hexadecimal weights.
+
+| Physical times | Terms | Strict lower bound in ppm | Test list SHA-256 |
+|---|---:|---:|---|
+| $3,97.14$ | 6 | 70.58 | 64a1f85027913f0bf098ef817e89ff3a3fb1b953f1ef1b2d37bd3c7666608a11 |
+| $0,44.86$ | 6 | 72.75 | 3b78ed6a27b5d85b798437e8ef6648f00010817662b5c6a3b7a2c1f9f44f9e6b |
+| $3,9,97.14,140$ | 12 | 74.06 | 290be798c708ac38f49f63731cce162c03e67f8e1baf5de8217784de50382963 |
+| $0,2,3,9,37.5,44.86,97.14,140,142$ | 26 | 74.93 | 69d1e6da0461bc7782d6376ef9f5761f1e1a602ad1c4befa0c1d202040683ed3 |
+
+Equation (1) gives the lower bounds. For $q=74.93\cdot10^{-6}$ and $\epsilon=10^{-6}$, the sine in (3) is strictly larger than $(q-\epsilon)/2$ by the difference-of-sines identity. This proves (5). The measurements show why a change of the initial position and late cubic positions needs genuinely non-affine degrees of freedom for a one-ppm fit.
