@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：0b52d02372875533190f781cecb66b4194affbca。
+最近已读公开根与本题 README 的提交：a5ed536b019a4b02ab356782c88f6f1fda0d9435。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -12,7 +12,7 @@
 
 [纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：C3完整两度量平均经M40→52、294→322结点精确延拓，真弦.072已.495165 ppm、焦.930006，过原.9 ppm续进门；下一目标.074因焦1.024回退到实际.073，20步后仍1.57435 ppm，须续修并改变曲率走向。宏幅、固定g及C3真换像转移三门仍缺。
 
-[宏幅首姿旋转靶](scripts/r940_test_the_large_material_chord_initial_sphere_against_one_rotational_metric.py)：改取已有40-span宏腰首姿，保普通赤道镜；先按真实角弧长算同纬Gram与法向经速极差，再决定直接修形。旧小弦交换腰条件不移植；此筛查不构造新运动。
+[宏幅首姿新圆族](notes/R940-a-macro-initial-sphere-and-its-actual-orbits-for-a-rotational-metric.md)：旧40-span真首姿腰弦差.89648476；原v纬圈的法向经速极差价两网.85994/.86005，真角弧长均值靶约.9525，只排保纬重标。继续从整腰正交测地寻找新纬圈，保普通赤道镜；不把旧小弦交换腰条件移入。
 
 [三GC缺陷到实际度量与曲率](results/R940-three-gauss-codazzi-defects-control-the-actual-polar-metric-and-curvature.md)：正则极点带权双积分无指数损失，含全部Codazzi、Gauss及实际腰修正；须包全域残差和角一导，尚无候选严界。
 
