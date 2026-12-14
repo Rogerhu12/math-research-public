@@ -276,3 +276,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 11:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [逐点短转动不可积](results/R940-a-short-rotation-of-every-oriented-tangent-frame-integrates-on-a-closed-surface-only-for-a-rigid-motion.md)。紧闭面等距端逐点短旋转全可积必同刚，指定四次因子也同。 任真实位置四次不在排除内。
 
 - 2026-12-14 11:11:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 从幅.038、实际.05312 ppm的96频加局部场状态完整恢复，从.039继续；保持全部旧系数并核非零局部场的Jacobian，续求宏幅。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
+
+- 2026-12-14 11:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [双切架全盘投回](notes/R940-reconnecting-the-five-true-intervals-by-physical-position-and-waist-controls.md)。原生 49272070125 形式架采样内时 .940ppm，回路误 .01786/.02894，真位投回九步仍 10399/8995ppm。

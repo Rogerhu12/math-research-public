@@ -119,3 +119,20 @@ On 33 times and 211 angular subdivisions, using 343 and 351 sampled radial level
 | Spread | 9 to 18 | 159741.31 | .99612 | 29186.09 | 1.49068 | .042122 | .171007 |
 
 The height and cylinder columns are the final normalized vertical derivative and the extremal offset projection of the earlier full-surface test. A negative value loses that sufficient test. The spread extension removes the large sampled focal defect of the *initial extension*, while the optimized caps still violate both the metric and focal bounds. The equatorial samples are below $.999934$ ppm throughout both final audits. There is no interval certificate for these cap fits and no exclusion of other cap extensions.
+
+## Interpolating the entire two-frame first
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/2cb0c2bafd10b0e9ed292369da61ede81e58a5bc/topics/visible-flex-new-mechanism/scripts/r940_polynomial_frames_on_the_full_sphere_and_their_physical_circulation_in_both_gaps.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/2cb0c2bafd10b0e9ed292369da61ede81e58a5bc/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49272070125](https://github.com/Rogerhu12/math-research-public/actions/runs/49272070125). Archive 16744115461 SHA-256 a5df39b1e000ad2ef3f7b013cd25b6b784a083c855a7c1e1bab54f35b4c23b33, transfer.npz SHA-256 d9a2029fd11bd13d7d3f715715cdee6bff9a071cdbf7547d2b6050335d81fba3. Same endpoint, tangent, comparison and spread-trace inputs as the second fit above.
+
+At each sample whiten each endpoint pair by the comparison and normalize it by the right polar factor. Complete the resulting two-frames by their oriented normal. Rotate the first frame by half the short rotation taking it to the second. Keep the component along its axis and multiply the perpendicular part by $B_r(\eta t)/\sqrt{1+r^{16}}$, using the direct quartic phase at the full rotation angle. Restore both endpoint defects of the whitened two-frames from their polar parts with weights $(1\mp t)^2/4$. This is an exact position differential at both endpoints, up to evaluation error. The [closed-surface rigidity result](../results/R940-a-short-rotation-of-every-oriented-tangent-frame-integrates-on-a-closed-surface-only-for-a-rigid-motion.md) concerns exact isometric endpoints. The numerical comparison here has nonzero defects, and only samples are tested.
+
+For the 351 by 212 holdout the largest sampled frame angles were $.676493$ and $.788063$ radians. At the 31 interior times $t=j/16$ the formal metric peaks were $.939382$ and $.938780$ ppm. To test integrability undo the whitening and numerically integrate around all coordinate rectangles from the corner $v=\theta=0$, by cumulative trapezoids.
+
+| Gap | Grid | First endpoint | Midpoint | Final endpoint |
+|---|---|---:|---:|---:|
+| 0 to 9 | 128 by 65 | .002118 | .018927 | .001846 |
+| 0 to 9 | 351 by 212 | .000642 | .017863 | .000638 |
+| 9 to 18 | 128 by 65 | .001846 | .030001 | .001816 |
+| 9 to 18 | 351 by 212 | .000638 | .028940 | .000624 |
+
+Entries are the maximum Euclidean norm of the computed vector circulation, with ordinary quadrature errors. The exact endpoint circulation vanishes. At each of the three interior time nodes project the two derivatives jointly onto the Cartesian spline gradients in the preceding fit space by regularized least squares. This preserves the prescribed waist two-jet. On the intermediate check grid this first gives 37508 and 40288 ppm with focal samples $1.138$ and $1.129$. After nine additional coupled steps the full holdout gives 10399 and 8995 ppm with focal samples $1.281$ and $1.393$. The printed VERIFY initial fields are the unprojected spread extensions, while INITIAL records the projected fields before these nine steps. Small pointwise errors of the formal frame have not survived integration on the actual caps.
