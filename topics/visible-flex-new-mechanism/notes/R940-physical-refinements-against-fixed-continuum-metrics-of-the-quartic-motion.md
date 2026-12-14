@@ -80,3 +80,16 @@ Use the same eleven-change motion, the same fixed twelve weights as above, the u
 | middle | 960, 6 | -4.07429867 | 7.29107035 | 1.9328e-11 | 1.9328e-11 |
 
 These are sample extrema. On the denser grid the largest gap for twelve weights is at the waist, near angle $.03109$. The middle column test has near-zero correction and gap as expected from exact symmetry. These curvature checks alone say nothing about whether a $C^2$ isometric immersion exists.
+## Physical corrections to the twelve-weight comparison
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/755592db99a4c74257e91023836b78c60dc28e46/topics/visible-flex-new-mechanism/scripts/r940_reprice_the_cartesian_position_responses_under_one_fixed_twelve_weight_metric.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/755592db99a4c74257e91023836b78c60dc28e46/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49375557420](https://github.com/Rogerhu12/math-research-public/actions/runs/49375557420), job 151959783982. Archive 16802388984 SHA-256 adf4756ff188faf05d074a2ffced16e5e192ae51cca2dd6dd2082b68b82f06ce. The fixed-motion.npz SHA-256 is f3a747ba6d3f5b7ed21c98b343e9b1134c35519b17894cf7ddc184b53027d0c2, control digest 45b7b36a3be9729c55f0d33891ed9b30459f47f18c96c48920d076e9d925f940.
+
+Keep the twelve weights and the underlying eleven-change reference fixed. In particular, never recompute the target from the new positions. Take the Cartesian spline correction space with 40 angular intervals, the listed additional radial knots, and three regular polar height coefficients, 7222 parameters in total. At the middle impose exact reflected interchange. For each integer pose collect new support directions for the spectral errors and the signed principal curvatures, including cuts at trial positions whose full step fails. Shift the linearization intercept to the same coefficient origin. The projection iteration penalizes the positive largest spectral excess, using the curvature, position and initial chord rows separately. Recompute the true nonlinear prices on the trial segment. The working goal is $68$ ppm. Apply the saved correction as a continuous **piecewise affine** increment to the original quartic movie.
+
+| angular intervals, radial subdivisions, time subdivisions | original peak | corrected integer peak | corrected peak including added times | integer focus | focus including added times |
+|:---|---:|---:|---:|---:|---:|
+| 480, 4, 4 | 93.367426 | 76.171911 | 93.687572 | 0.99740605 | 1.00141977 |
+| 720, 5, 8 | 94.990244 | 84.102016 | 96.943890 | 1.00091964 | 1.00437261 |
+| 960, 6, 12 | 94.579001 | 87.259294 | 97.217405 | 1.00176664 | 1.00426860 |
+
+Peaks are sampled relative errors in ppm. Focus uses both signs and the native normalization of the same input. The first pose limits the integer fit on the working labels. At the last two grids the largest full-motion errors occur at $43+5/8$ and $43+2/3$, respectively, both near $v=.0805,\ \theta=.381$. The denser check gives an initial radius sample of $1.4932181$ and axial difference $.89648360$. Both temporal and spatial holdouts fail. We retain the original tensor and these corrections as a starting point for finer spatial and temporal fitting. There is no whole-motion improvement here.
