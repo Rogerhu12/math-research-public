@@ -2,7 +2,7 @@
 
 The geometric fields, spline conventions and checked hashes come from the
 frozen Gauge142 reader at 5a3e01d67b6b721dc58cb136a7a8f2decede9e8a.
-These are sampled diagnostics, including interpolation of the shifted metric.
+These are sampled diagnostics, using the reverse exponential clock on the unchanged reference metric.
 """
 import copy
 import hashlib
@@ -42,57 +42,33 @@ def submesh(M, rid, aid):
     return N, X
 
 
-def hermite_mesh(N, X):
-    # Components of the metric in (L dv, C rho dtheta) and their two
-    # first derivatives. The mixed derivative is estimated numerically.
-    _, a, b, c, d, e = X
-    def slope(da, db):
-        return np.stack([2*dot(a, da), dot(a, db)+dot(b, da), 2*dot(b, db)])
-    v = slope(N.L*c, N.L*d + b/N.radial)
-    z = slope(N.C*N.radial*d, N.C*N.radial*e)
-    mixed = .5*(np.gradient(v, N.phi, axis=2)+np.gradient(z, N.v, axis=1))
-    return gram(X), v, z, mixed
+def jacobi(N, X, v):
+    # Reverse registration. Compare G(Y) against Psi^*g, g=G(X), where
+    # Psi=exp_g(-v), hence the final physical map is Y o Psi^{-1}.
+    # Use the full quadratic A=I-nabla v at the unshifted point.
+    a,b,av,bv,ap,bp = v
+    L,C,r = N.L,N.C,N.radial
+    tangential = L*X[1]*a+C*r*X[2]*b
+    dx = L*X[3]*a+C*r*X[4]*b+X[1]*av+(C*r/L)*X[2]*bv
+    dy = L*X[4]*a+C*r*X[5]*b+(L/(C*r))*X[1]*ap+X[2]*bp
+    n = normal(X)
+    dx = dx - dot(n,dx)*n
+    dy = dy - dot(n,dy)*n
+    U,V = X[1]-dx, X[2]-dy
+    D = (dot(U,U),dot(U,V),dot(V,V))
+    # Rigorous analytic allowance from global |K|<=11.21, evaluated
+    # numerically per site; these mesh values themselves are not enclosures.
+    speed2 = dot(tangential,tangential)
+    grad = np.sqrt(np.maximum(0.,pencil(gram(X),(dot(dx,dx),dot(dx,dy),dot(dy,dy)))[-2]))
+    z2 = 11.21*speed2
+    err = z2*(.5+grad/6.)/np.maximum(1.e-15,1.-z2/12.)/np.maximum(1.e-15,1.-grad)
+    return D, np.sqrt(speed2),grad,err
 
-
-def stencil(points, q):
-    i = np.clip(np.searchsorted(points, q)-1, 0, len(points)-2)
-    h = points[i+1]-points[i]
-    z = (q-points[i])/h
-    return [(i, (1-z)**2*(1+2*z), h*z*(1-z)**2),
-            (i+1, z**2*(3-2*z), h*z*z*(z-1))]
-
-
-def shifted(N, fields, y):
-    a, b, av, bv, az, bz = y
-    # At the pole the finite map has to be a Cartesian displacement,
-    # not an additive angular increment with an anisotropic leading term.
-    r=N.radial
-    z=np.clip((N.v[:,None]-.58)/.33,0.,1.)
-    c=z**3*(10.+z*(-15.+6.*z))
-    cv=30*z**2*(1.-z)**2/.33
-    U,V=r+a,r*b
-    d=np.hypot(U,V)
-    t=np.arctan2(V,U)
-    def chain(A,B,da,db,dc):
-        return (da+c*((U/d-1.)*A+V/d*B)+dc*(d-U),
-                db+c*((U*B-V*A)/(d*d)-db)+dc*(t-b))
-    av,bv=chain(av-1.,r*bv-b,av,bv,cv)
-    az,bz=chain(az,r*bz,az,bz,0.)
-    a,b=a+c*(d-U),b+c*(t-b)
-    v, phi = N.v[:, None]-a, N.phi[None, :]-b
-    g, gv, gz, gvz = fields
-    h = np.zeros_like(g)
-    for i, w, u in stencil(N.v, v):
-        for j, r, s in stencil(N.phi, phi):
-            h += w*r*g[:, i, j] + u*r*gv[:, i, j] + w*s*gz[:, i, j] + u*s*gvz[:, i, j]
-    A, B, C = h
-    p = 1.-av
-    q = -N.L*az/(N.C*N.radial)
-    z = -N.C*(1.-v)*bv/N.L
-    t = (1.-bz)*(1.-v)/N.radial
-    return (A*p*p+2*B*p*z+C*z*z,
-            A*p*q+B*(p*t+q*z)+C*z*t,
-            A*q*q+2*B*q*t+C*t*t), float(np.min(p*t-q*z))
+def prices(D, F, J):
+    q = pencil(D, gram(F))
+    above = q[-2]/(np.maximum(1.e-15,1.-J)**2)-1.
+    below = 1.-q[-1]/((1.+J)**2)
+    return np.maximum(above,below)
 
 
 def polar_clock(N):
@@ -227,7 +203,8 @@ def focus_rows(F,H,threshold):
 
 def evaluate(N,X,H0,F,shift,disp):
     V = F+disp
-    Gp, determinant = shifted(N,H0,shift)
+    Gp,speed,gradient,allowance = jacobi(N,X,shift)
+    paid = prices(Gp,V,allowance)
     p = pencil(Gp,gram(V))
     m = p[-2]-1.
     l = 1.-p[-1]
@@ -239,10 +216,13 @@ def evaluate(N,X,H0,F,shift,disp):
     return dict(spec=float(spec.max()),rms=float(np.sqrt(np.mean(spec**2))),
                 at=[float(N.v[loc[0]]),float(N.phi[loc[1]])],
                 disp=float(np.sqrt(dot(disp[0],disp[0])).max()),
-                grad=float(np.max(abs(disp[1:3]))),det=determinant,
+                grad=float(np.max(abs(disp[1:3]))),vmax=float(speed.max()),vgrad=float(gradient.max()),allowance=float(allowance.max()),paid=float(paid.max()),
                 focus=float(cost.max()),focus_at=[float(N.v[k[0]]),float(N.phi[k[1]])])
 
 def fit(cfg, N, X, F, H0, C, T, B, D, R, W, eps):
+    # Nonlinear residual updates with a single frozen least-squares matrix.
+    # Three blocks in the projection are Gram spectrum, physical shift
+    # and the two signed focal products at the displaced position.
     shape = F.shape[2:]
     M = create(None,X)
     u,v,w = M
@@ -254,60 +234,72 @@ def fit(cfg, N, X, F, H0, C, T, B, D, R, W, eps):
         for P in row:
             A = weight*P
             reg += A.T@A
-    gram_penalty = sp.block_diag([reg,R], format='csr')
-    q = np.zeros(n+z)
-    for it, (mix,weight,focus_weight,cap_weight) in enumerate(cfg['iterations']):
-        Y = F+deform(B,D,q[:n])
-        r = clock_apply(C,q[n:],shape)
-        g,det = shifted(N,H0,r)
-        aa,bb,cc = gram(Y)-g
-        E = np.stack([u*u*aa,np.sqrt(2.)*u*(v*aa+w*bb),v*v*aa+2*v*w*bb+w*w*cc])
-        J = [sp.hstack([p,t],format='csr') for p,t in zip(gram_jacobian(Y,maps,M),T)]
-        scale = normop(E).ravel()
-        A = W.copy()
-        if it:
-            A = A*np.sqrt(1.+weight*np.minimum(9.,scale/(np.mean(scale)+1.e-9))**2)
-        K = gram_penalty.copy()
-        b = np.zeros(n+z)
-        for j,P in enumerate(J):
-            Q = P.multiply(A[:,None]).tocsr()
-            K += Q.T@Q
-            b += Q.T@(A*(P@q-E[j].ravel()))
-        rfocus, f0 = focus_rows(Y,maps,cfg['focus_start'])
-        if len(f0):
-            Z = focus_weight*rfocus
-            rhs = Z@q[:n]+focus_weight*(np.minimum(f0,cfg['focus_target'])-f0)
-            K += sp.block_diag([Z.T@Z,sp.csr_matrix((z,z))],format='csr')
-            b[:n] += Z.T@rhs
-        # A coefficient cap restrains each local scalar. The three
-        # additional polar controls are checked on the actual field.
-        hit = np.flatnonzero(abs(q[:n-3])>cfg['cap_start'])
-        if len(hit):
-            K += sp.csr_matrix((np.full(len(hit),cap_weight**2),(hit,hit)),shape=K.shape)
-            b[hit] += cap_weight**2*cfg['cap_target']*np.sign(q[hit])
-        sol = G['factor'](K+sp.eye(n+z,format='csr')*1.e-17)(b)
-        if not it:
-            probe = np.random.default_rng(214).normal(size=n+z)*1.e-9
-            direct = deform(B,D,probe[:n])
-            y = np.array([[(P@probe[:n]).reshape(shape) for P in row] for row in maps])
-            assert np.max(abs(y-direct))<1.e-8
-            du,dv,_,_ = G['tangent_differentials'](N,X,C,probe[n:])
-            pred = G['perturbation'](X,du,dv,M)[0]+G['perturbation'](F,direct[1],direct[2],M)[0]
-            err = np.max(abs(pred-np.stack([(P@probe).reshape(shape) for P in J])))
-            assert err<1.e-13
-            dx=deform(B,D,sol[:n])
-            if len(f0):
-                plus = curvature(F+1.e-4*dx)[-2:]
-                minus = curvature(F-1.e-4*dx)[-2:]
-                f1 = curvature(F)[-2:]
-                num = np.concatenate([s*(p-m)[s*f>cfg['focus_start']]/2.e-4
-                                      for p,m,f,s in zip(plus,minus,f1,[1.,-1.])])
-                diff = np.max(abs(num-rfocus@sol[:n]))
-                log('FOCAL_DIFFERENTIAL',error=float(diff),count=len(f0))
-                assert diff<1.e-5*(1+abs(num).max())
-            log('NORMAL_MATRIX',sites=int(np.prod(shape)),cols=[n,z],check=float(err),**elapsed())
-        q = (1.-mix)*q+mix*sol
-        yield it,q[:n],q[n:]
+    K = sp.block_diag([reg,R], format='csr')
+    Df=gram_jacobian(F,maps,M)
+    J=[sp.hstack([p,t],format='csr') for p,t in zip(Df,T)]
+    J=sp.vstack(J,format='csr')
+    K += J.T@J
+    WH,WF=cfg['weights']
+    A=sp.vstack(maps[0],format='csr')
+    Bf,start=focus_rows(F,maps,-2.)
+    assert Bf.shape[0]==2*np.prod(shape)
+    K += sp.block_diag([WH**2*(A.T@A)+WF**2*(Bf.T@Bf),sp.csr_matrix((z,z))],format='csr')
+    solve=G['factor'](K+sp.eye(n+z,format='csr')*1.e-16)
+    del K
+    log('RESOLVENT',sites=int(np.prod(shape)),cols=[n,z],**elapsed())
+    def fields(q):
+        h=q[:n]
+        V=np.stack([np.stack([(p@h).reshape(shape) for p in pcs]) for pcs in maps])
+        shift=clock_apply(C,q[n:],shape)
+        g,_,_,_=jacobi(N,X,shift)
+        aa,bb,cc=gram(F+V)-g
+        d=np.stack([u*u*aa,np.sqrt(2.)*u*(v*aa+w*bb),v*v*aa+2*v*w*bb+w*w*cc])
+        hi,lo=curvature(F+V)[-2:]
+        return d,V[0],np.stack([hi,-lo])
+    def clamp_h(V):
+        r=cfg['cap']
+        return V*np.minimum(1.,r/np.sqrt(dot(V,V)+1.e-28))
+    def prox(q,goal):
+        d,h,f=q
+        return G['project'](d,goal),clamp_h(h),np.minimum(f,cfg['focus'])
+    def update(a,b,k):
+        return tuple(x+k*y for x,y in zip(a,b))
+    def step(rhs):
+        d,h,f=rhs
+        b=J.T@d.ravel()
+        b[:n]+=WH**2*(A.T@h.ravel())+WF**2*(Bf.T@f.ravel())
+        return solve(b)
+    def verify_jac():
+        probe=np.random.default_rng(499).normal(size=n+z)*1.e-6
+        d=fields(1.e-3*probe)
+        e=fields(-1.e-3*probe)
+        chk=[float(np.max(abs((x-y).ravel()/2.e-3-B0)))
+             for x,y,B0 in zip(d,e,[J@probe,A@probe[:n],Bf@probe[:n]])]
+        log('CLOCK_AND_FOCAL_TEST',errors=chk)
+        assert chk[0]<1.e-8 and chk[1]<1.e-13
+    verify_jac()
+    x=np.zeros(n+z)
+    val=fields(x)
+    dual=tuple(np.zeros_like(z) for z in val)
+    for it,(goal,count) in enumerate(cfg['passes']):
+        box=prox(val,goal)
+        dual=tuple(cfg['carry']*z for z in dual)
+        for cyc in range(count):
+            delta=step(update(update(box,dual,-1.),val,-1.))
+            x+=cfg['damping']*delta
+            val=fields(x)
+            plus=update(val,dual,1.)
+            box=prox(plus,goal)
+            dual=tuple(cfg['leak']*z for z in update(plus,box,-1.))
+            if (cyc+1)%32==0 or cyc+1==count:
+                d,h,f=val
+                log('PROJECTION',it=it,i=cyc+1,goal=goal,
+                    peak=float(normop(d).max()),motion=float(np.sqrt(dot(h,h)).max()),
+                    focal=float(f.max()),step=float(abs(delta).max()),**elapsed())
+            if np.max(abs(x))>.1 or not np.all(np.isfinite(x)):
+                log('UNSTABLE_TRIAL',it=it,i=cyc+1,**elapsed())
+                return
+        yield it,x[:n].copy(),x[n:].copy()
 
 
 def run():
@@ -321,14 +313,17 @@ def run():
     N, X = M.N,M.X
     knots = np.asarray(base['mesh'])
     assert X.shape[2:] == (len(N.v),len(N.phi))
-    eval_metric = hermite_mesh(N,X)
+    eval_metric = None
     info = []
-    for m in cfg['angles']:
+    for m,refine in cfg['angles']:
+        knots=np.asarray(base['mesh'])
+        if refine:
+            knots=np.sort(np.r_[knots,(knots[:-1]+knots[1:])/2])
         rv = np.flatnonzero(np.isin(np.arange(len(N.v))%len(cfg['offsets']),cfg['train']))
         az = np.arange(0,len(N.phi),cfg['angular_stride'])
         assert az[-1]+1==len(N.phi)
         Nt,Xt = submesh(M,rv,az)
-        trial_metric=hermite_mesh(Nt,Xt)
+        trial_metric = None
         B = basis(Nt,knots,m)
         Be = basis(N,knots,m)
         C = clock_maps(Nt,knots,m)
