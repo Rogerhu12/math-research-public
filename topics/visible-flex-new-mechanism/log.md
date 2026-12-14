@@ -220,3 +220,4 @@
 - 2026-12-14 22:16:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 旧帽首姿在固定真H₁下同时移动三维坐标，加入必需腰率下限和实际主曲率约束，仅锁原两半弦差。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
 
 2026-12-14：真H₁不换靶继续初姿场，以1122×801原复网作训练，扩大真实接触点到49152，另1224×881网验；先核六喷再释放历史缓存，物理门不变。
+- 2026-12-14 22:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [同一开网四个真动鞍面、两个极球片](results/R940-strong-saddle-crossings-and-a-round-polar-patch-on-the-whole-common-mirror-grid.md)。受控曲率K=−6.76与1，四个水平轴脚曲率可任取随时连续的[2.6,3.2]。保真管≥.2986469、材>.300145D及同时像正，两个输入分别留全域同实姿误<.00346或同面积形式；八盘内剪切仍欠。
