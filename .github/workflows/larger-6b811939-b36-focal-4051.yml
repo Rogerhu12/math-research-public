@@ -857,7 +857,8 @@ jobs:
                       W=(abs(P).max(axis=(2,3))+2.**(a+b)*eps)*mul[...,None]
                       if a+b==1:
                           for sign in (-1.,1.):
-                              rays.append((np.maximum(0.,(P[...,0]*sign).max(axis=(2,3)))+2.*eps[0])*mul*(1.+1.e-9)+1.e-150)
+                              z=((P[...,0]*sign).max(axis=(2,3))+2.*eps[0])*mul
+                              rays.append(z+1.e-9*(abs(z)+1.))
                       if slow:W=W.reshape(*W.shape[:2],3,-1).max(axis=-1)
                       res.append(W)
                   corner.append(np.stack(rays,axis=2))
@@ -882,7 +883,7 @@ jobs:
               P=n*W[:,:,1,0];B=n*W[:,:,2,0]
               U,D,S=np.moveaxis(W[...,1]/n,-1,0)
               F=H*U;Dg=H*D+J*U;Sg=H*S+2*J*D+L*U
-              nonrank=Sg+2*P*Dg+B*F
+              nonrank=Sg+np.minimum(2*P*Dg,2*Dg**2/np.maximum(F,1.e-300))+B*F+1.e-10
               slope=Dg+P*F
               box=np.concatenate(corner,axis=0)
               assert box.shape==(*H.shape,4)
@@ -942,8 +943,8 @@ jobs:
                       assert smallest>.03 and (E+G).max()<50
                       margin=np.minimum(low(k*E+e,k*F+f,k*G+g),low(k*E-e,k*F-f,k*G-g))
                       m0=min(m0,float(margin.min()))
-                      u=.5-.5*tic[pos:pos+width,1,None,None]
-                      rho=6.75*u*u*(1.-u)+.85*(np.pi/P)**2
+                      uclock=.5-.5*tic[pos:pos+width,1,None,None]
+                      rho=6.75*uclock*uclock*(1.-uclock)+.85*(np.pi/P)**2
                       for a1 in (-window[:,:,0],window[:,:,1]):
                           for a2 in (-window[:,:,2],window[:,:,3]):
                               i0=k*E-rho*(a1*a1)
