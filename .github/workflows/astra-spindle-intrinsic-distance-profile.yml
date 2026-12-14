@@ -1,0 +1,19 @@
+name: Compare actual marked pair distances on continuously thick spindle receivers
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_screen_intrinsic_pair_distance_through_a_spindle_and_a_round_edge_separator.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    env:
+      OPENBLAS_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip -q install numpy
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_screen_intrinsic_pair_distance_through_a_spindle_and_a_round_edge_separator.py
