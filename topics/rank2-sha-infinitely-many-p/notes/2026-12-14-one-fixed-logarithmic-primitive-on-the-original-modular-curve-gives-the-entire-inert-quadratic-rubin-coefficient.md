@@ -15,7 +15,7 @@ $$
        d_2=b\sum_{P\in\mathcal P_\ell}\int_0^P
                    \log_\ell\!\left(x\,v(x)^3/u(x)^3\right)dI(x).}       \tag{1}
 $$
-The argument of the logarithm is exactly the cube of the horizontal period coordinate $s_1$. Its denominator vanishes at each upper endpoint. The convergent endpoint rule in the proof includes these logarithmic singularities. In particular (1) involves neither a separately chosen nonvanishing analytic factor depending on $\ell$ nor a double integral over two variable endpoints.
+The argument of the logarithm is exactly the cube of the horizontal period coordinate $s_1$. Here $s_1$ is a quotient of two horizontal periods. The formula uses its fixed analytic germ on the marked chart. Algebraicity of this quotient and an interpretation of the primitive as an abelian logarithm do not follow from the construction: even the first differential involves the reciprocal horizontal period $1/v$ (in the complex period coordinate it is proportional to $E_\xi(\tau)d\tau/(\tau-\omega)$). Its denominator in (1) vanishes at each upper endpoint. The convergent endpoint rule in the proof includes these logarithmic singularities. In particular (1) involves neither a separately chosen nonvanishing analytic factor depending on $\ell$ nor a double integral over two variable endpoints.
 
 In the coordinates of the [original Rubin comparison, (11)–(12)](2026-12-14-the-rubin-measure-on-the-entire-supersingular-deformation-disc-and-the-vanishing-first-cm-neighbor-trace-for-the-two-fermat-cubics.md),
 $$
