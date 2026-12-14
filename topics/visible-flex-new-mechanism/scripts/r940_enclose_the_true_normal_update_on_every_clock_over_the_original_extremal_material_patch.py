@@ -48,6 +48,7 @@ class Correction:
         times=data['coefficients']
         self.k=np.searchsorted(data['knots'],float(v.mid()),side='right')-1
         self.dv=v-binary(data['knots'][self.k])
+        assert self.dv>arb('1e-12') and binary(data['knots'][self.k+1])-v>arb('1e-12')
         cos=lambda u,p:[(u*m).cos() for m in p]
         sin=lambda u,p:[(u*m).sin() for m in p]
         a=arb.pi()/2-angle if side else angle
@@ -115,10 +116,11 @@ def all_arcs(x,f,amount,data):
     angle=(6+(1+x)/2)*A.pi()/480
     assert v<A('.74')
     bern=[math.comb(5,i)*f**i*(1-f)**(5-i) for i in range(6)]
-    arcs=[]
+    arcs=[];derivative=arb(0)
     for side,j in enumerate((6,233)):
         corr=Correction(data,v,angle,side)
         extras=[corr.jets(i)*amount for i in range(285)]
+        derivative=max(derivative,max(sum(z*z).upper() for z in extras))
         links=physical.quartics(physical.full(j),j,50)[2]
         for i,link in enumerate(links):
             controls=[]
@@ -132,7 +134,7 @@ def all_arcs(x,f,amount,data):
                 updated=np.array([row+((4-l)*extras[k]+l*extras[k+1])/4 for l,row in enumerate(part)],dtype=object)
                 arcs.append(grams(updated))
     assert len(arcs)==568
-    return arcs
+    return arcs,derivative
 
 
 def matrix(x):
@@ -188,12 +190,15 @@ def main():
     data=np.load('normal-contact-control.npz',allow_pickle=False)
     # These radii are in the original material cell coordinates.
     midx=-arb(306890212)/10**9;midf=arb(103048978)/10**9
-    x=midx+arb(0,1.e-11);f=midf+arb(0,1.e-11)
-    arcs=all_arcs(x,f,arb(12)/100,data)
+    x=midx+arb(0,2.**-36);f=midf+arb(0,2.**-36)
+    arcs,derivative=all_arcs(x,f,arb(12)/100,data)
+    print('TRUE_DERIVATIVE_SQUARE',str(derivative),flush=True)
+    assert derivative<arb('1e-8')
     output={}
     for price in ('74.68','74.70','74.74'):
         e=arb(price)/1000000
         H=candidate(arcs,float(e.mid()))
+        assert H[0]-abs(H[1])>1 and H[2]-abs(H[1])>1
         covers=[verify(g,H,e) for g in arcs]
         output[price]=dict(failed=sum(int(z==0) for z in covers),leaves=sum(covers),H=list(map(str,H)))
         print('TRUE_NORMAL_PATCH',price,output[price],flush=True)
