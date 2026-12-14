@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：419345fafd348a1014b613404188cf57045143dd
+最近读过的提交：d8ab04becdfa4a7d83e8e6df8cdcc319a6e343e0
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -36,14 +36,6 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 ## 新增数学结论
 
-### R4388：A fixed-old-field sequence of pure Hurwitz values bounds the full original Selmer group and has an explicit simultaneous congruence at all weights
-
-全部固定旧域纯Hurwitz值c_m=(f/Ω)^mL_f(ψ̄^m,m)满足v c_{p+j(p²−1)}+j≥min(p,s_E)。LT精确ℓ(W)=(1−W)ℓ(p^{p²−1}W(1−W)^{p²−1})及V=Wℓ^{p²−1}的整形式自同构，把全无扭权内容与R4384全首层角的理想等同；任模pᵇ(b≤p)仅前b个权生成，后续值有无除j的显式二项式同余。c_p、pc_{p+e}、p²c_{p+2e}、p³c_{p+3e}任一估值<4即原whole usual为0，仍须无穷p的实际上界。[完整证明](results/R4388-a-fixed-old-field-sequence-of-pure-hurwitz-values-bounds-the-full-original-selmer-group-and-has-an-explicit-simultaneous-congruence-at-all-weights.md)。
-
-### R4199：Two primitive quaternion norm shells read the original Fermat first digit through the ramified quadratic Hecke block
-
-完整权2p原块为分歧二次满整数环，Breuil区间分类及原χ₋₃自扭给T_p²=p u_p。对整个Fourier格，F/A²对应只在SS有二阶极的微分；全部SS点在Fp²使C−C³留数全消，故(T−T³)V落Fp A²f₀。对真整TG/p应用，原u_p U_q/p=(a_{p²}G−a_{p⁴}G)/p；齐次Legendre多项式及每壳原signed质量零又把它化为两个总范数qp²、qp⁴的本原四元数壳上Q_p(Na)的精确差。两壳均保全旧型与三次色，尚缺无穷非零。[完整证明](results/R4199-two-primitive-quaternion-norm-shells-read-the-original-fermat-first-digit-through-the-ramified-quadratic-hecke-block.md)。
-
 ### R3686：Both original pure Fermat values from one level-three Hesse polynomial and the four ordinary Gaussian residue orders
 
 两原纯值h₀精确来自同一X(3) Hodge=O(1)的整Eisenstein多项式P_p，deg≤p−1；每曲线q−1个带原微分的导子q旧CM邻居是固定互异支撑，权和零。固定Hermite映射把完整各旧留数推为唯一外留数S_q,p，得其pᵇ整除当且仅当真迹微分全局有整原函数modpᵇ。p≡1 mod4在同一普通Gaussian disc用canonical p同源及四项1/s^p展开，完整p个原像的0至3阶留数迹读取h₀ modp⁴；每项全迹整但单点可有p分母。输入权随p变，仍未排两留数全消。[完整证明](results/R3686-both-original-pure-fermat-values-from-one-level-three-hesse-polynomial-and-the-four-ordinary-gaussian-residue-orders.md)。
@@ -55,3 +47,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R4507：The original Fermat wild digit on the first inert sphere and a transverse derivative of its three color polynomials
 
 单深2球的原量仅用p+1个norm p四元数：u_p U_q/p=−2a₁(F_q,p)+Σ_g,h c_g(y_h D′_g/D_g)ℓρ(g⁻¹)M_h。真实野矩M_h由旧三色向量的唯一次数≤p插值Q的Euler导数、准确反向端点及Teich位移给出；L+L^p=V的必非零迹被位移严格抵消。三色各(p+1)/3点，P₀P₁P₂=Z^{p+1}+1；Wronskian次数≤2p排除导数处处平行，故每色均有不能靠首层标架平移消除的横截迹零方向。仍须两原固定dlog行的完整求和非零。[完整证明](results/R4507-the-original-fermat-wild-digit-on-the-first-inert-sphere-and-a-transverse-derivative-of-its-three-color-polynomials.md)。
+
+### R3690：The crossed pure Fermat ray cannot occur to a second digit in bounded crystalline weights, and the exact Artin cost of a tame replacement
+
+原纯权跨射线ϑ_p(s)=s^p/s̄模p²无法成为含0且长≤p−2的crystalline torsion自由线子商；严格FL exactness沿p幂过滤使任何残余惯性平凡的此类自由线整未分歧，故到/出的原ϑ像至多被p杀。代数权匹配至p^m当且仅当(a,b)=(p,−1)+p^{m−1}(u,v)、u+pv≡0 modp²−1，已迫max(|a|,|b|)≥p。固定旧集的有界权标量变形全局最终平凡；新tame位的另一Artin替身若含1+p modp^m，整秩恰至少p^{m−1}且可达。只排真正角色比较，不排单个Frobenius数值巧合。[完整证明](results/R3690-the-crossed-pure-fermat-ray-cannot-occur-to-a-second-digit-in-bounded-crystalline-weights-and-the-exact-artin-cost-of-a-tame-replacement.md)。
