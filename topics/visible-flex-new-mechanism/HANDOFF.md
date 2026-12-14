@@ -38,13 +38,13 @@
 
 当前做中球升管的正压力价、纵向受压弧带与全局闭合。
 
+[全域凸改形、共享静标量与两块四阶焦矩阵](results/R940-a-convex-correction-test-with-one-static-scalar-exact-focal-matrices-and-a-recentered-clock.md)。共同 g′=(1+a)g，反向 Jacobi 钟。两侧 Gram 凸切平面的保守量仅增量平方，焦门逐点无需选方向，任固定非零钟可重定中心继续精化。
+
 [原142段的真 Jacobi 材钟与局部二次测试](results/R940-a-local-quadratic-metric-test-and-a-Jacobi-clock-on-the-original-142-piece-motion.md)。Ψ=exp_g(v) 反向计时。只用旧点两喷，|v|≤.0001、‖∇v‖≤.1 时 I+∇v 的 .87 ppm 配真几何窗口即得全域 1 ppm；钟的曲率余可在固定 v 继续精化。
 
 [142整时改形的107微长度窗口](results/R940-a-normal-displacement-window-of-107-millionths-on-the-full-142-piece-motion.md)。新浸球只需落在旧像 .000107 邻域且主率≤1/.2986651，自动嵌入和全管，三镜下同刻材>.30008D₀像正。
 
 [四种有限链的尖锐统一价](results/R940-sharp-tube-release-bounds-for-at-most-four-contacts-in-a-path.md)。真实单母路径至多四弧，最大角 d 下各 j 边的最坏标量价 M_j(d) 由等角给，任角 M₄<min(4,.837507 W)，三弧<min(3,.78125 W)。W=sec(d/2)−1。
-
-[同一解析中球所有触链至多四边](results/R940-a-single-analytic-middle-bounds-every-contact-path-by-four-arcs.md)。4个相邻双号结需8式而仅7状态，零转角用 K=0 与 dK(L)=0。通有解析扰动保大运动胚原门并全排无限链，除可数管径至多三边。所有精确姿可既升管又全伸且任小有限 p 价。
 
 ## D cap　Bour 环面的共同度量
 

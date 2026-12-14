@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[全域凸改形、共享静标量与两块四阶焦矩阵](results/R940-a-convex-correction-test-with-one-static-scalar-exact-focal-matrices-and-a-recentered-clock.md)。共同 g′=(1+a)g，反向 Jacobi 钟。两侧 Gram 凸切平面的保守量仅增量平方，焦门逐点无需选方向，任固定非零钟可重定中心继续精化。
+
 [原142法向改形与反材钟](notes/2026-12-14-0130-normal-graph-and-material-clock-trials-on-the-full-spherical-domain.md)。8姿原域RMS均降，终段69中点峰35.8→29.7 ppm，但焦1.00064、位移152微，均超充分窗。续真约束与Jacobi钟。
 
 [原142段的真 Jacobi 材钟与局部二次测试](results/R940-a-local-quadratic-metric-test-and-a-Jacobi-clock-on-the-original-142-piece-motion.md)。Ψ=exp_g(v) 反向计时。只用旧点两喷，|v|≤.0001、‖∇v‖≤.1 时 I+∇v 的 .87 ppm 配真几何窗口即得全域 1 ppm；钟的曲率余可在固定 v 继续精化。
