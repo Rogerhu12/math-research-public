@@ -1,4 +1,4 @@
-name: Bound the curvature and trace costs of direct quartic connections
+name: Enclose the curvature and trace costs of direct quartic connections
 on:
   push:
     paths:

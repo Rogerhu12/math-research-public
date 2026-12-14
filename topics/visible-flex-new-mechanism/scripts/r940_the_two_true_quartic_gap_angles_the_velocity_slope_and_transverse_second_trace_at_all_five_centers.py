@@ -101,20 +101,31 @@ def jet(j,u,v):
 
 mx=[A(-100)]*10
 assert len(cfg['corrections'])==16
-for u,v in zip(cuts,cuts[1:]):
+seen=depth=0
+def check(u,v,L):
+ global seen,depth
  lines=[jet(j,u,v) for j in range(3)]
  rhs=[jet(j,1-v,1-u) for j in range(3)]
  slopes=[x[3] for x in lines]+[-x[3] for x in rhs]
  spread=max(z.upper() for z in slopes)-min(z.lower() for z in slopes)
+ values=[]
  for i,(a,b,c,h,k,x,y,l) in enumerate(lines):
   vals=[-c,c,abs(h),abs(k)*radius,(x*x+y*y).sqrt()*radius/l**2,-l,l,spread]
   if i<2:
    z,r,q=lines[i+1][:3]
-   ang=-(a*z+b*r)/(c*q)
-   if mx[8+i]<ang.upper():mx[8+i]=ang.upper()
-  for j,t in enumerate(vals):
-   assert t.is_finite()
-   if mx[j]<t.upper():mx[j]=t.upper()
+   values.append((8+i,-(a*z+b*r)/(c*q)))
+  for j,t in enumerate(vals):values.append((j,t))
+ caps=[-1,1.015,.10,.992,1.18,-2,2.22,.012,-.7,-.7]
+ if any(not t.is_finite() or not t<A(str(caps[j])) for j,t in values):
+  if L<12:
+   p=(u+v)/2
+   check(u,p,L+1);check(p,v,L+1);return
+  assert all(t.is_finite() for j,t in values),(u,v,values)
+ for j,t in values:
+  if mx[j]<t.upper():mx[j]=t.upper()
+ seen+=1;depth=max(depth,L)
+for u,v in zip(cuts,cuts[1:]):check(u,v,0)
+report("COUNTS",leaves=seen,depth=depth)
 assert mx[0]<0 and mx[5]<0
 report("REPORT",span=len(cuts)-1,mx=[str(t) for t in mx])
 out=json.dumps([str(t) for t in mx]).encode()
