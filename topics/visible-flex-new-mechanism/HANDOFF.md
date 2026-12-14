@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：ba4a800ef7da3ef47bd8de002c0f2d9c647fdc88。
+最近已读公开根与本题 README 的提交：c2259c48e0290a14c199e62080ce6da016119ba4。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -46,7 +46,7 @@
 
 [整球分级](results/R940-lower-material-errors-on-every-pair-of-the-142-link-motion-by-opening-the-exterior-regions.md)。12240对、142链接共一光滑靶严格74.75 ppm，全时管≥.299、初径<2.98646055、同刻材>.30018285D且像正。可并用新中姿；[首姿真六喷](scripts/r940_the_initial_physical_displacement_and_both_angular_halves_after_all_74_75_ppm_updates.py)档16809571508。
 
-[真实中姿换靶](results/R940-a-physical-change-of-the-middle-turn-with-a-full-bridge-under-0-128-ppm.md)。改位<.595微量、桥<.127058 ppm，消短正弧门。取末钟1/128真过渡，保74.75及管.299；另原40区换后整族对固定新真靶<120.127074 ppm、管.298749。[定靶全钟联动](notes/R940-the-actual-142-link-position-solves-on-the-fixed-repaired-middle.md)31步，训练92.454、独网97.516 ppm。续[实位全域复核](scripts/r940_enclose_the_changed_cartesian_positions_and_every_link_at_the_fixed_repaired_middle.py)。
+[真实中姿换靶](results/R940-a-physical-change-of-the-middle-turn-with-a-full-bridge-under-0-128-ppm.md)。改位<.595微量、桥<.127058 ppm，消短正弧门。取末钟1/128真过渡，保74.75及管.299；另原40区换后整族对固定新真靶<120.127074 ppm、管.298749。[定靶全钟联动](notes/R940-the-actual-142-link-position-solves-on-the-fixed-repaired-middle.md)31步，训练92.454、独网97.516 ppm。续[实位全域复核](scripts/r940_enclose_the_changed_cartesian_positions_and_every_link_at_the_fixed_repaired_middle.py)。续[第二尺度](scripts/r940_a_second_physical_scale_and_both_spectral_signs_for_the_repaired_middle_trajectory.py)。
 
 [法图指数与加密镜弧](results/R940-turning-and-the-local-index-of-the-gauss-map-under-metric-refinement-with-thickness.md)。极限|k|≥R|K|几乎处处；K>0或K<−1/(2R²)可锚定符号，直交顶点负阈值放至1/3。 真中姿全腰 k>.01367764，−.619965<K<−.000485944，精确保镜续接须 k_t≥R|K|。另证 C² 镜腰Fermi半宽πR/2，真管下水平切面管≥√(R²−z²)。续[最大轴差](scripts/r940_the_sharpest_achievable_turning_envelope_for_the_true_fixed_hyperbolic_waist.py)。
 

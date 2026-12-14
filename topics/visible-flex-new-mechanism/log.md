@@ -130,3 +130,5 @@
 
 2026-12-14 21:36 UTC：由.3047778379真首姿继续同R=.29866/轴标/5850空间。线性内侧焦门.9993；每一真实外迭代只分解一次并缓存已交换逆列，对偶追加热启动，提高内层精度，实际全曲率/径/支撑门保持。归档16812761401双SHA恢复，未预记更新效果。
 - 2026-12-14 21:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新正腰六静姿](notes/R940-physical-cap-refinement-with-the-exact-positive-waist-tensor-held-fixed.md)冻结腰位与一喷，保持同一新实际中姿靶，960×6拟合、1200×8复网，最差实价293.530→122.033 ppm；在做第二层实位。
+
+- 2026-12-14 21:36:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 以31步真实位置为基，增加238×125位置空间与一个谱号及重根方向约束，固定H1继续算完整第一半路径并交叉复测。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
