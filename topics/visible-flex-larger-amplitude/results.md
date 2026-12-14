@@ -79,3 +79,5 @@
 - [R3574](results/R3574-eleven-on-the-closer-sphere.md) R3526 同初面十二级十一降，.44534<M<.492511 ppb，保十姿。
 
 - [R3578](results/R3578-two-shared-directions.md) B 至 R3526 间逐一固定初面，两列分别五降、十一降，末降均 >.00130 ppb。
+
+- [R3582](results/R3582-two-high-fields.md) R3526 修复 133/256 并加 1/8，全列十姿，自有理层十二姿。
