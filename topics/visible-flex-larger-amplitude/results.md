@@ -423,3 +423,5 @@
 - [R4323](results/R4323-a-one-derivative-inverse-for-the-standing-and-travelling-packets.md) 部分Legendre坐标下给线性校正的一阶系统及每横模两矩条件；有限试解的未满足部分有精确带号残余，可直接计价。
 
 - [R4327](results/R4327-removing-the-first-slow-error-on-a-compact-common-wave.md) 共同单相位的有限慢变量抵消恒等式覆盖双向紧支包络；两个冻结矩阵试验含全部门控领先价<.0045 ppb，附真实Gram二次项公式。
+
+- [R3529](results/R3529-sharp-cubic-interpolation-on-a-trigonometric-mesh.md) Sharp cubic trigonometric remainder and tensor denominator >.954 for existing shoulder fields; no map change.

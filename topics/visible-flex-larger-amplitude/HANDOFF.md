@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: f34e44ba53697ca56c1bf9d7d2921e0d593406bf
+Latest README comparison: 6cae78bf5aec686885bc171f5d78ea1a4e4761b4
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: f34e44ba53697ca56c1bf9d7d2921e0d593406bf
 
 ## 最近结论
 
-[R4327](results/R4327-removing-the-first-slow-error-on-a-compact-common-wave.md) 共同单相位的有限慢变量抵消恒等式覆盖双向紧支包络；两个冻结矩阵试验含全部门控领先价<.0045 ppb，附真实Gram二次项公式。
+[R3529](results/R3529-sharp-cubic-interpolation-on-a-trigonometric-mesh.md) Sharp cubic trigonometric remainder and tensor denominator >.954 for existing shoulder fields; no map change.
