@@ -71,3 +71,5 @@
 - [R3566](results/R3566-two-thirds.md) R3526 全列六姿，自有理层八姿，均过线。
 
 - [R3289](results/R3289-continuation-into-piece-19.md) R2698 整球达标弧延至约 .7951111，腰标记半距严格降幅 >.08850。
+
+- [R3293](results/R3293-eighth-sextic-toward-the-middle-gap.md) R2698 过 [.6597413646832804,约 .7951111]，腰标记半距严格降幅 >.08867。
