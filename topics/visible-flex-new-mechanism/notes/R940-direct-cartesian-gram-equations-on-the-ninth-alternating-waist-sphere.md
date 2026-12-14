@@ -627,3 +627,19 @@ The actual chord is .10299834269907264, radius 1.1491343441979327, focal quantit
 This continues the **same full-source-$g$** sequence .335102, .200237, .083417 and .017014 ppm; it does not borrow the earlier four-parameter metric's separate solver-precision result. The final four independent maxima are all $1.701385\times10^{-8}$ to the shown precision, and hence the present space has stagnated above its declared $10^{-10}$ stopping target. The residual has a low frequency-two component of $1.118398883875\times10^{-8}$ near meridian 1.410806161870705, meridional frequencies 86–94 near .86, and mixed/angular frequencies 98–110 near .85–.90. These identify where a further change of approximation space is needed; extra unchanged-space iterations do not establish convergence.
 
 The normal matrix has 132,694,295 nonzeros; total computation 1712.241 seconds and peak recorded memory 14,229 MiB. State `cart-state-00.npz` SHA-256 `ebaf3399a14b3c6bde4e54144955f100b24562049646578fb2d5dfb97bdadb60`, report `99e20017208016c1eac63f0b4f526af59115fe5508ef8762162d19e9f0b8e9bb`; archive 16793851510 SHA-256 cd76b0152c9d2c0b4a0c62a1146416da3b4e1fa1295153fbe03637eec31e63a6. This is still a small-displacement static input, with no continuous-tube or genuine motion certificate.
+
+## 2026-12-14: actual reshaping restores focal room at the same chord and radius
+
+**Numerical evidence of a different physical input.** Run [49352144049](https://github.com/Rogerhu12/math-research-public/actions/runs/49352144049), source `47da5b7c07bd404ac388c3a0c861e4903849d331`, restores the previous free-mean .107 state `d4e63758cef0a50ebd2d79f49844411970c68f0212ad80f5a8b884e7f79f344e`. Hold both its true chord **.107** and its actual radius **1.1612166335568723** fixed, at the existing radius tolerance $2\times10^{-9}$. Keep $M=48$, 276 radial knots, 10 polar terms and both full physical angular-mean functions free. Change the soft focal objective from .93 to .90, while the hard admissibility threshold remains .985. This changes the actual position in search of a more useful continuation input.
+
+Forty accepted corrections give independent values
+$$
+ \text{Gram maximum}=4.640555313804943\times10^{-7}
+                  =.4640555313804943\ \text{ppm},\qquad
+ \text{RMS}=2.1305978397289063\times10^{-8},
+$$
+with the unchanged chord and radius. The actual focal quantity is **.9000050129196224**, down from .93000802109 in the restored input. The maximum absolute principal curvature is 3.8752674863210324 near meridian .8450014239722605, angle zero. The independent Gram maximum is near meridian .767976444881152 and angle .0859029241215959. The support/radius ratio is .4555220906967391.
+
+The full mean functions have changed: the meridian log ratio is .17800109032804187 and the angular log ratio .0021292942861636803. This is therefore neither a frozen-$g$ refinement nor a mere comparison-metric change at fixed positions. It provides actual geometric room for a new continuation. The deliberately small stopping tolerance $10^{-12}$ prevented a premature stop after crossing one ppm; the run does not claim to have reached that tolerance. The final independent errors continue downward from .486359 and .475389 ppm to .464056 ppm.
+
+State `cart-state-00.npz` SHA-256 `ab0abc805aed0bac4c97aea65e555d299480b20e523b8731492b7a2f0b12914e`, report `5c04e96a6d2b420222137d36e73ef46455e12866a1a33f65de9fb19dd54da2a5`; archive 16795210091 SHA-256 86eadefff4eaaad475cb2dbfbcf708af450b2ecb3e350ba69a7ada4dfc7325e3. Total 2011.239 seconds, peak recorded memory 7502 MiB. Continuous reach, macro displacement and genuine image change remain separate unfinished conditions.
