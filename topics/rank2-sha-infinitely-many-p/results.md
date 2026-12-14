@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3892（Integral local reciprocity and a primitive rank-zero diagonal class in the fixed original crossed family）**。排除零密度异常素后，真实局部互反为整同构且固定秩零对角类本原，原全局家族的导数理想准确读原点商首导。[完整证明](results/R3892-integral-local-reciprocity-and-a-primitive-rank-zero-diagonal-class-in-the-fixed-original-crossed-family.md)。
+
 - **R3888（One nonzero four-centre diagonal reference removes the varying congruence period from the entire native Kato regulator）**。同一固定 Hida 因子的四个非零中心给对角参考，整个原调节子之比只余一个固定非零代数数、原点商及形式单位。[完整证明](results/R3888-one-nonzero-four-centre-diagonal-reference-removes-the-varying-congruence-period-from-the-entire-native-kato-regulator.md)。
 
 - **R3884（The entire original CM point quotient is the explicit regulator of a fixed rank-zero Kato line in a crossed diagonal family）**。整个原 CM 点商等于一个固定秩零 Kato 线上的真实交叉对角家族的显式调节子，比例为无条件非零的形式单位。[完整证明](results/R3884-the-entire-original-cm-point-quotient-is-the-explicit-regulator-of-a-fixed-rank-zero-kato-line-in-a-crossed-diagonal-family.md)。
