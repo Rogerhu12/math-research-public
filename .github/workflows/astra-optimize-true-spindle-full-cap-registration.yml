@@ -1,0 +1,30 @@
+name: Optimize and validate the actual rolling spindle's complete material chart
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_optimize_complete_spindle_material_registrations_on_the_true_rolling_body.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  fit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      matrix:
+        pose: [2, 4]
+    env:
+      POSE: ${{ matrix.pose }}
+      ORDER: 8
+      OPENBLAS_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip -q install numpy scipy contourpy
+      - run: python -m pip -q install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_optimize_complete_spindle_material_registrations_on_the_true_rolling_body.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: actual-spindle-registration-${{ matrix.pose }}
+          path: spindle-registration.*
