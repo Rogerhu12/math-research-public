@@ -370,3 +370,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 11:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [第45姿实改](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md)。原确切四压时97.14，.55改动的48格双曲率与位移过，77.64 ppm余两格。
 
 - 2026-12-14 11:48:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。实际LX直伸样条和双材料逆标联合优化，加入两号主率线性近紧行，真两号/支撑再定价。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+
+- 2026-12-14 11:48:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。整环势全标签实训，双网248.38/258.85 ppm，峰回极邻。

@@ -151,3 +151,15 @@ The training grid uses three radial labels per span with 480 angular divisions, 
 | Archive 16747136701 | acac018f1cb7231fb74803c2bc25e9cddcc29ece160818627cb9ab6b8f30f56e |
 | height-controls.npz | 05388bc4eff8bed3edc711bc15a5caa2722bba6872f9d5ca30c1f71178c70e11 |
 | Finer retests | 3c71929d7f88840f22620c936d14fff9ebebe6b63596043213761efc5b1ee19f |
+
+## Correcting the whole polar extension by interior potentials
+
+[Program](../scripts/r940_dyadic_polar_bands_refitted_with_all_interior_scalar_potentials_and_independent_mirror_calibration.py) at d79f2b1bae956b97bd8fb7d974626927d639e68e, [run 49277574866](https://github.com/Rogerhu12/math-research-public/actions/runs/49277574866), job 151611655032. Combine the [polar width correction](#angular-extension-widths-adapted-to-squared-polar-distance) at $c=4$ and the [zero boundary jet potentials](#interior-spline-potentials-with-zero-trace-jets). Use all radial and interior angle samples of the 480-division grid for the linear fit. Target 125 ppm in the alternating projections, with up to 28 iterations for each of the 143 first-half samples. This gives 488580 linear rows for 11466 coefficients. The peak traceless fit falls from 530.52 to 248.35 ppm.
+
+With the mixed graph Taylor retest the full peak is 248.38 ppm on the training grid and 258.85 on the independent 720-division grid. Both peaks occur at time 23 around $\theta=.90321$ and $v=.97$. The finer peak is mainly off-diagonal with the mixed component at 258.39 ppm. The finer edge peak is below 5.302 ppm. The fine determinant defect stays below .040 ppm and sampled density above .38945. These measurements use the same spline coefficients with independently reconstructed edge and interior baseline fields. A residual concentration near the pole remains.
+
+| Item | SHA-256 |
+|---|---|
+| Archive 16746842535 | b7978c78f60b6a87c741f6822847f5209af4a158c98ddcc4d580d82be7c99b63 |
+| refit-polar.npz | f4d3b13790f4afdb834ad7ac413491d03fd203b14aad99a61e6a85f2d7607ded |
+| Fine-grid diagnostic | 12db04974d32a635b85615f7533b38a2e67d5743587c6b62f46fb2ed065cb9d9 |
