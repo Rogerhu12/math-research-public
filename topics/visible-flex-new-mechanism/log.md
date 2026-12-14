@@ -293,3 +293,5 @@
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_correct_the_last_two_focal_excesses_by_a_scaled_true_time_derivative_matrix.py` 修复49252487471的函数头拼接语法错误，保留原7段载入函数和当前修正。
 
 - 2026-12-14 09:18:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。给首九姿与其交换像每点收紧12 ppm，其余放宽12 ppm。对比同权与新权下的独立真实位置全矩阵投影，保曲率。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+
+- 2026-12-14 09:19:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 [固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同一g静态实际误差.6964→.06538→.007534→.002717→.0008862→.0002860 ppm，幅.0299847、四标.05994，续径向精化。宏幅、换像与全时仍缺；56/72/96频与紧支角样条四个宏幅输入在跑。整族严证85 ppm见D节。
