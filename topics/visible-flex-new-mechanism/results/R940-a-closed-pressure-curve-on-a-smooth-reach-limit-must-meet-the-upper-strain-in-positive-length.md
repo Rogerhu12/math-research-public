@@ -266,3 +266,60 @@ In particular, at any point satisfying (16) off the upper strain set and the pro
 There is also a useful relaxation of the area-null hypothesis in the assertion after (9). At the maximizing point selected there, suppose a neighborhood is $C^2$. Throughout its part of $K$, both principal curvatures attain their opposite bounds, by the two-sign result, so the trace vanishes there. Hence away from $A$ and the protected marks the pressure on this part of $K$ is zero by the local density calculation. The positive part does not charge marks. Every smaller neighborhood of that maximizing point must therefore meet $A\cap K$ in positive length. This only assumes local $C^2$ near the selected maximum.
 
 The weight estimate (17) uses distance in the moving center variable. At a point satisfying (16) with opposite saturation, $DY_\sigma=I+\sigma R(-Dn)$ kills the opposite principal line. Thus (17) alone does not supply estimates at isotropically shrinking material balls strong enough to rule out that phase of (14).
+
+## Both pressure measures avoid every strict one-sided supporting ball improvement
+
+Keep the no-arc hypothesis and injectivity of the two center maps, for instance under strict (7). There is a stronger restriction on $\mu=\mu_++\mu_-$ itself. Suppose the surface near $x$ admits on **either** side a tangent empty open ball of radius strictly larger than $R$, with emptiness only required near $x$. The set of all such points has zero $\mu$-measure. In particular, at $\mu$-almost every point of normal differentiability **both**
+$$
+                          k_1=1/R,\qquad k_2=-1/R                     \tag{18}
+$$
+hold. No continuity of the shape operator is needed here. Recall that the force $\pi$ in (15) involves second derivatives of pressure in distributions. Statement (18) for $\mu$ does not automatically apply to $\pi$.
+
+We prove the assertion for improvements on the positive side. For negative-side improvements reverse $n$, interchange $C,B$ and the two measures, and replace $\pi$ by $-\pi$ in (10). A slightly smaller radius still larger than $R$ can always be used to make any local ball condition strict away from its point of contact.
+
+Fix $\delta>0$ and a compact set $E$ of points admitting such local balls of radius $R+\delta$ on the positive side. Use only sets with a common positive locality radius and strictness away from the contact, obtained by starting with balls of radius $R+2\delta$. Define
+$$
+ p_x=x+(R+\delta)n(x),\quad
+            h_x(z)=(|z-p_x|^2-(2R+\delta)^2)/2,\qquad x\in E.
+$$
+For all $y$ close enough to $x$, uniformly in this set, $h_x(B(y))\ge0$ with equality only for $y=x$, by the two-ball argument preceding (17). The same uniformity follows by contradiction and compactness since the intersection of the two limiting closed balls is just their point of tangency. Also, after shrinking the uniform neighborhood,
+$$
+       L_B h_x(B(y))=1+n(y)\cdot(B(y)-p_x)/(2R)
+                                      \le-\delta/(4R).                 \tag{19}
+$$
+
+Fix an arbitrary large $M\ge1/R^2$. First work on any nonempty compact subset $E'$ of $E$ with sufficiently small diameter, depending on $M$. Choose $x_0\in E'$ and set
+$$
+                     \psi(C)=1-M|C-C(x_0)|^2.
+$$
+On a neighborhood $V$ of $E'$ one has
+$$
+  \tfrac12\le\psi\le1,\qquad
+                  -4R^2L_C\psi-\psi\ge 4MR^2.                         \tag{20}
+$$
+For example require $|C-C(x_0)|<\min(R/4,1/\sqrt{2M})$. Take $V$ small enough that (19) and the nonnegativity and equality conditions on $h_x$ hold for all $x\in E', y\in V$. Use a smooth cutoff $0\le\chi\le1$ in the $B$ variable with preimage of its support in $V$, identically one near $B(E')$. This uses the continuous inverse on the compact image of the injective map $B$.
+
+For each $t\ge1$ take the smooth maximum
+$$
+      g_t(z)=\eta_t\log\!\left(\sum_{x\in E_t}e^{-h_x(z)/\eta_t}\right)
+$$
+over a finite nonempty net $E_t\subset E'$ such that
+$$
+      \left|g_t(z)-\max_{x\in E'}(-h_x(z))\right|\le 2/t^2
+                          \qquad (z\in B(S)).
+$$
+This is possible by uniform continuity, choosing the net first to error $1/t^2$ and then $\eta_t\log |E_t|\le1/t^2$. In $V$, $L_Bg_t\ge\delta/(4R)$ by (19) and the nonnegative variance term from differentiating the logarithm. The gradients are uniformly bounded by the bounds for the individual branches.
+
+Now use
+$$
+                \Psi(C,B)=\psi(C)\chi(B)e^{t g_t(B)}
+$$
+in (10). On $S$ this test is uniformly bounded and tends to $\psi(C)\mathbf 1_{E'}$. The negative-sign integrand in (10) is bounded below by $4MR^2\chi(B)e^{t g_t(B)}$ by (20). The positive-sign integrand is bounded below by $c t\chi(B)e^{t g_t(B)}-o(1)$, uniformly on the support. Indeed the only possible adverse terms come from differentiating the cutoff. By compactness $\max_{x\in E'}(-h_x)$ there is strictly negative where these derivatives are supported, and their contribution costs at most a fixed constant times $(1+t)e^{-ct}$ after decreasing $c>0$. No upper bound on the Hessian of the smooth maximum is needed.
+
+The bounded right side of (10) first gives $\mu_+(E')=0$. Taking the limit after dropping the nonnegative part of the positive-sign estimate gives
+$$
+                        4M\,\mu_-(E')\le\pi^+(E').                     \tag{21}
+$$
+The constant $4M$ does not depend on the small diameter chosen for each piece. The inequalities extend by inner regularity to Borel subsets of $E$ of this diameter. Partition $E$ into finitely many disjoint such pieces and add, obtaining $4M\mu_-(E)\le\pi^+(E)$ and $\mu_+(E)=0$. Let $M\to\infty$. Finally use a countable union over rational $\delta$ and locality radii. For instance the local closed-exterior condition for the larger ball of radius $R+2\delta$, imposed for points at distance strictly less than a fixed radius from $x$, defines a closed subset of $S$ by continuity. Such sets suffice and are compact. This proves the pressure assertion, and (18) follows from the one-sided Taylor test (16).
+
+Consequently any positive upper-strain-free area phase obtained from (17) with $\sigma(k_1+k_2)<0$ is carried, up to area-null subsets, by points at which the **pressure** $\mu$ has zero mass. That statement means the set of differentiability points of this phase is $\mu$-null. It leaves open a nonzero density for the **force** $\pi$ there.

@@ -2,7 +2,7 @@
 
 - [新四次260对整支撑换入，整球全时75 ppm](results/R940-disjoint-actual-quartic-controls-and-one-spectral-comparison-over-the-entire-motion.md)。管≥.298672、材>.300157D且同刻像正。
 - [新285四次位置，整球全时75.25 ppm](results/R940-an-all-time-interval-bound-for-the-two-grid-quartic-position-field.md)。管≥.298672、材>.300157D且同刻像正。
-- [极限上伸长与管压力同位](results/R940-a-closed-pressure-curve-on-a-smooth-reach-limit-must-meet-the-upper-strain-in-positive-length.md)。无空球弧则总压力为法向测度。C⁵同支撑圈若无直径力，上谱同位正长，C⁶有整开弧。若极限仍有严格各向流支持且共同集零面积，内球心二次型最远处有上伸长聚集。法向可微处缩弦力只落真主率饱和。单号曲率余量迫反号真饱和正面积或上谱聚集。
+- [极限上伸长与管压力](results/R940-a-closed-pressure-curve-on-a-smooth-reach-limit-must-meet-the-upper-strain-in-positive-length.md)。无空球弧时C⁵同支撑圈若无直径力，上谱同位正长。两心单射时压力只落两侧局部管半径均不可增处，法向可微足两主率同时饱和；力与压力尚需分开。
 - [两号临界曲率压力](results/R940-the-two-signs-of-limiting-curvature-pressure-have-the-same-support-unless-there-is-a-circular-arc.md)。无空球弧则缩弦两号同支撑。若支撑邻域C⁵则是闭圈，各圈相对任心法向支持值跨±R。一般C¹¹与直径弦仍待排。
 - [三高区与管分离](results/R940-the-three-measurement-regions-at-75-4-ppm-are-separated-from-all-sharp-reach-events.md)。75.4真物三高对全时焦半径≥.300，另一点.29912134以下，双端法弦在三高区均离整时极值有正隙。近焦标签两姿已迫任靶>72.9366ppm。全12240对证任一真最险标签冻结一喷必>50ppm。另一80对实改保管.29866，全时两近焦对过72 ppm。
 - [近极限管接触须有正一维测度](results/R940-the-reach-obstruction-for-a-fixed-metric-carries-positive-one-dimensional-measure.md)。同一初球若无任意精度，则给管余线性价格后某极限姿自身饱和集有正一维测度，含短弦退化情形。

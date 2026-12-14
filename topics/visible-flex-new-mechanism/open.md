@@ -38,7 +38,7 @@
 
 ## D cap　真位置改形与同一共同度量
 
-[极限上伸长与管压力同位](results/R940-a-closed-pressure-curve-on-a-smooth-reach-limit-must-meet-the-upper-strain-in-positive-length.md)。无空球弧则总压力为法向测度。C⁵同支撑圈若无直径力，上谱同位正长，C⁶有整开弧。若极限仍有严格各向流支持且共同集零面积，内球心二次型最远处有上伸长聚集。法向可微处缩弦力只落真主率饱和。单号曲率余量迫反号真饱和正面积或上谱聚集。
+[极限上伸长与管压力](results/R940-a-closed-pressure-curve-on-a-smooth-reach-limit-must-meet-the-upper-strain-in-positive-length.md)。无空球弧时C⁵同支撑圈若无直径力，上谱同位正长。两心单射时压力只落两侧局部管半径均不可增处，法向可微足两主率同时饱和；力与压力尚需分开。
 
 [两号临界曲率压力](results/R940-the-two-signs-of-limiting-curvature-pressure-have-the-same-support-unless-there-is-a-circular-arc.md)。无空球弧则缩弦两号同支撑。若支撑邻域C⁵则是闭圈，各圈相对任心法向支持值跨±R。一般C¹¹与直径弦仍待排。
 
