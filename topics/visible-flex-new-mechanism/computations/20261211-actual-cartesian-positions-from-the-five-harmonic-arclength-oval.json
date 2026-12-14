@@ -5,7 +5,7 @@
  "start_K": -0.25,
  "pole_curvature": 1.4904758947841807,
  "length": 2.285732426255858,
- "R": 0.298773,
+ "R": 0.298699,
  "knots": [
   0,
   0.008,
@@ -69,7 +69,7 @@
   0.958,
   1
  ],
- "continuation": "Correct the unnecessary zero radial derivative at the polar point in the conformal material gauge. Allow one smooth radial dilation column, refine the material radial spans, and compare actual and reference Lie derivatives on all original physical pieces.",
+ "continuation": "Re-evaluate the actual final 86-piece physical update on a new 584-angle material lattice and eleven shifted radial offsets, with nine actual curvature times on each affine piece. The true original middle remains fixed.",
  "perimeter_scale": 1.0477,
  "arclength_modes": [
   1.2862,
@@ -610,7 +610,17 @@
   "2a7d923374b8ac3164ad7c0965ece526bfca31caa5ed358f7879ecd0a741de09"
  ],
  "grid": {
-  "angular": 72,
+  "angular": 80,
+  "az": 240,
+  "off": [
+   0,
+   0.113,
+   0.336,
+   0.525,
+   0.745,
+   0.934,
+   0.999
+  ],
   "add": [
    0.0521185,
    0.11699999999999999,
@@ -640,10 +650,15 @@
    0.354,
    0.515,
    0.69
-  ]
+  ],
+  "mu": 0.00015,
+  "steps": 17,
+  "ratio": 0.71,
+  "guard": 0.993,
+  "dual": 86
  },
- "strata": 3190,
- "select": 2460,
+ "strata": 4840,
+ "select": 3310,
  "whole": [
   0.001,
   0.66,
@@ -654,35 +669,46 @@
  ],
  "offsets": [
   0,
-  0.153,
-  0.361,
-  0.587,
-  0.817,
-  0.9997
+  0.041,
+  0.143,
+  0.279,
+  0.397,
+  0.511,
+  0.637,
+  0.753,
+  0.867,
+  0.949,
+  0.9993
  ],
- "angular": 576,
+ "angular": 584,
  "parts": [
   2,
   8
  ],
  "iterations": [
   [
-   2e-7,
-   52,
-   0.746,
-   0.99823
+   5e-7,
+   62,
+   0.742,
+   0.99754
   ],
   [
-   5e-9,
-   84,
+   1e-8,
+   76,
+   0.771,
+   0.99791
+  ],
+  [
+   5e-10,
+   107,
    0.79,
-   0.99837
+   0.99813
   ],
   [
-   3e-10,
-   126,
-   0.84,
-   0.99854
+   2e-11,
+   152,
+   0.821,
+   0.99833
   ]
  ],
  "positive": "e9d42f4c7e05e75e15b9b99a64673cc2af7be50321e0fb5ceb9a5a269ba4bb84",
@@ -693,33 +719,32 @@
   ],
   [
    0,
-   0.44,
    1
   ],
   [
    0,
-   0.41,
-   1
-  ]
- ],
- "material_levels": [
-  [
-   64,
+   0.45,
    1
   ],
   [
-   128,
-   2
-  ],
-  [
-   192,
-   2
+   0,
+   0.44,
+   1
   ]
  ],
- "material_times": [
+ "audit_times": [
   0,
+  0.125,
+  0.25,
+  0.375,
   0.5,
+  0.625,
+  0.75,
+  0.875,
   1
  ],
- "material_regularization": 1e-11
+ "corrected": {
+  "input": "frozen-3.npz",
+  "sha": "bcaa15e947c3c9d971597db028ccf8fd18442606d0f1367bc5cf9b232e074784"
+ }
 }
