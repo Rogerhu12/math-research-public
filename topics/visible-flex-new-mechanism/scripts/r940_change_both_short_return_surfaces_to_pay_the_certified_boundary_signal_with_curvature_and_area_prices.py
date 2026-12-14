@@ -184,6 +184,42 @@ class Fit:
         return dict(prices=st,area_radius_slope=changes,rolling=rr,cost=float(cost))
 
 
+def held_boundary_response(acts,vector,level):
+    from scipy.sparse.linalg import splu
+    from r940_balance_the_harmonic_disk_clocks_and_area_measures_of_three_short_physical_receivers import (
+        local,stiffness,radial,material,transition,boundary,mesh
+    )
+    from r940_match_the_complete_boundary_response_matrices_of_three_short_spindle_disks import harmonic_traces
+    radial.radius=boundary
+    material.twist=transition
+    r,t,points,faces=mesh(level,4*level)
+    fi=np.flatnonzero(r<1);bd=np.flatnonzero(r==1)
+    s,v,_=radial.coords(r,t)
+    trace=harmonic_traces(len(bd),14)[:,1:]
+    S0=.5*(trace.T@np.roll(trace,-1,axis=0)-np.roll(trace,-1,axis=0).T@trace)
+    piece=np.split(vector,[len(acts[0][0])])
+    grams=[]
+    for (a,sigma),(centers,widths),coeff in zip([(.83,.9294921875),(.66,.9091796875)],acts,piece):
+        obj=Short(a,sigma)
+        direction=obj.axis(s,v)
+        direction=direction/np.linalg.norm(direction,axis=1)[:,None]
+        X=obj.surface(direction)[0]
+        for k in range(0,len(X),1000):
+            B=basis_shape(direction[k:k+1000],centers,widths)[0]
+            X[k:k+1000]*=np.exp(B@coeff)[:,None]
+        F,inv,A=local(X,faces)
+        L=stiffness(inv,A,faces,len(X))
+        U=np.empty((len(X),trace.shape[1]));U[bd]=trace
+        U[fi]=splu(L[fi][:,fi].tocsc()).solve(-L[fi][:,bd]@trace)
+        E=trace.T@(L@U)[bd];grams.append((E+E.T)/2)
+    A,B=[inverse_root(m) for m in grams]
+    mv=svd(A.T@S0@B,compute_uv=False)[0]**2
+    lam=eigh(grams[0],grams[1],eigvals_only=True)
+    ratio=max(lam[-1],1/lam[0])
+    return dict(rings=level,stokes=float((mv-1)/(mv+1)),
+                direct=float((ratio-1)/(ratio+1)))
+
+
 def main():
     rule=int(os.environ.get('RINGS','28'))
     acts=[actuator(a) for a in [.83,.66]]
@@ -206,7 +242,8 @@ def main():
                          bounds=[(-.22,.22)]*len(x),options=dict(maxiter=55,maxls=20,ftol=2e-9))
             x=opt.x
         row=dict(stage=stage,train=train.evaluate(x,deg,4.,rp,bp,True),
-                 independent=hold.evaluate(x,[2,4,7],4.,rp,bp,True))
+                 independent=hold.evaluate(x,[2,4,7],4.,rp,bp,True),
+                 held_boundary=held_boundary_response(acts,x,rule+23))
         rows.append(row);print('PHYSICAL_SHORT_RETURN_REPAIR',json.dumps(row),flush=True)
         Path('repair-short-world.json').write_text(json.dumps(rows,indent=2))
         np.savez_compressed('repair-short-world.npz',coeff=x)
