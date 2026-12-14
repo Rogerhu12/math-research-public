@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：481a5f42522e40f6f8d080a4ad0d767c659446b8
+最近读过的提交：c5744346d57b6b123ae700032802078786825d3c
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -41,3 +41,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R3726：The primitive cubic exchange at the old prime identifies the two actual adjoint diagonal periods on the entire original oldspace
 
 原两普通分支满足真primitive twists g₋=g₊⊗ε_K=h₊⊗C_Q、h₋=h₊⊗ε_K=g₊⊗C_Q⁻¹，包括旧3和q的最小新向量Euler系数。规范化q根a(s)b(s)=1；两独立权源D_e(s,t)逐原指数满足 (U_q−a(s)/a(t))D₊(s,t)=(U_q−a(t)/a(s))D₋(t,s)。在对角s=t差为U_q=1；原f₀完整q-old空间非零根满足X²−a_qX+q，1处值#E₀(F_q)>0，其余仅nilpotent零块，故排掉该差。最后才做q-depletion，得到两真周期germ全盘相等；全部BSV Euler、阶乘、N因子亦相同，两个真实Z_et逐正权相等，单取任一个/p^s s!即R3722原B′的精确非零倍数极限。两变量交换矩阵给首导交换；其他非临界差分量只能来自q指数1、U_q=+1的Steinberg系。此处只识别数值评价，尚未识别全局未投影类，且原共同值非零仍未证。[完整证明](results/R3726-the-primitive-cubic-exchange-at-the-old-prime-identifies-the-two-actual-adjoint-diagonal-periods-on-the-entire-original-oldspace.md)。
+
+### R4420：The same six global Fermat products detect the original derivative at every large split or inert prime
+
+同一固定六个全局范数一乘积以 P(Z)=(1−Z)(1−Z³)² 在所有充分大分裂、惰性素数读原 ordinary/signed 导数：某层 V_q(p,t)^(p−(−3/p)) 非1模p^(2t−12) 当且仅当相应原导数非零。分裂处逐壳剥离两轴并保完整旧3色，α^(−j)F_j 收敛到非零常数乘原 m；G(B)F_(2t) 余项 p^(2t−12)，G(α⁻¹)≠0。Katz 两因子在同一标记完备处的周期/Euler及严格-松弛普通主猜想给整个通常 Selmer 的基域控制，秩2的MW用尽，故相应导数非零蕴含整个通常 Sha[p∞] 有限；惰性处用原已证全深signed等式。另由 p=11 原真首位与S单位方程定量界证明 R4531 固定全局函数首X项出现 ≫log X 个实际新分裂外分母素数，故不能将该输入当全大p整数。尚无无限多个研究p的非零证明。[完整证明](results/R4420-the-same-six-global-fermat-products-detect-the-original-derivative-at-every-large-split-or-inert-prime.md)。
