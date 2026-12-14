@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：88d6525071a66477aaea0564191717bfff928ee4
+最近读过的提交：a0085c08adeff5c1d9f71f18fae9022ef9eb2552
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -37,10 +37,6 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 
 ## 新增数学结论
 
-### R4460：The intersection of the two ordinary Fermat refinements and one good Hecke coefficient for the supersingular Artin section
-
-原 σ 的两个完整 ordinary Hida 环在共同未精炼变形环中的交严格只余 Artin 点 O：两自由未分歧商同时存在迫全部p惯性平凡，固定S₃域的旧位单位与类群无p商继而排全部非阿贝尔p像。故真实 good Hecke 环=T₊×_O T₋，经典权k后为 T_{k,+}×_{O/(d_k)}T_{k,−}，d_k=(1+p)^{k−1}−1；模pᵇ的实际作用必须再除去长min(b,1+v_p(k−1))的Tor核，权p恰一位。用真实局部元素 F^♯i 的迹在两块精确为∓z，Chebotarev使一枚好惰素ℓ在两q、全含幂零块及指定精度同时读∓d_k，而所有真K-CM源在该ℓ精确为0。clean权p的原 Ξ=−(a_ℓ(h̃)/d_p modp)w^p|Y，对任意真实整普通提升且原旧迹不变；原非零边界配对也由同一系数读回。CM源到普通格的整比较像至多被d_k杀，非零模p比较不能本原升模p²；尚未证明原源必须有该升或此系数非零。[完整证明](results/R4460-the-intersection-of-the-two-ordinary-fermat-refinements-and-one-good-hecke-coefficient-for-the-supersingular-artin-section.md)。
-
 ### R4607：One radial difference removes a true Fermat denominator prime and preserves the native derivative on a positive-density set with multiplier three
 
 对任何旧立方旋转κ_r≠1的真split外素，完整复立方质量先为零，使赋值参数微分中的P′M项精确消失；原未删壳从j=0起即严格 M_{j+3}/M_j=E_{j+3}E_{j+2}，含全部单位根，原两r赋值严格三周期。原异地全深Hecke乘子A_{j+3}−A_j的整像由前两项生成，恰 d_r Z，d_r=gcd(a²−r,ar+1)gcd(r,a³−1)；惰性研究p的损失精确min(v_p(a+1),v_p(r−1))。固定π≡1 mod18、κ_r≠1，CRT加真射线Brun–Titchmarsh和大素二维格尾估计，证明正密度r满足d_r=3。两项真整Bézout积因此全深删除r且原乘子严格3；双单位原积的144幂结构给(K×)^48中唯一立方根，全部异地p>3对数乘子恰1，11有限残数仍1。不同r算子可同时作用，未除根乘子3^{#S}；其他新增外分母的高度仍未控制。[完整证明](results/R4607-one-radial-difference-removes-a-true-fermat-denominator-prime-and-preserves-the-native-derivative-on-a-positive-density-set-with-multiplier-three.md)。
@@ -48,3 +44,7 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 ### R4464：A weight-three Eisenstein derivative on the actual Fermat Rankin product and its arithmetic Fourier coefficients at discriminant minus three
 
 对原定旧向量、传递与迹逐项证明实际权三零特化族 Z=(U²+p)K 的导数在每条真 p-new 特征线上满足 e_G Z′=pℒ_G e_G K，且 v_p(ℒ_G−1)>1/2；不把逐线单位误作整 Hecke 序上的自同构。完整正系数为双 p 单位壳的 b(z)=Σ_{d|z}ε(d)log_p(d²/z)，严格等于判别式−3反线性 CM 自同态的算术素除子负对数加可消的 p-old 项，含 2、3 处堆权与长度。固定除子级数 Y 的同一 p 坐标满足 (U+pV)Y_[p]=−2p(Vf)(W−c_W)，恢复常数后得到对外坐标对数和本 p 坐标的精确投影等式。新 W# 测试与既定各开球仍分别标明；同时证明整个过收敛空间的非零 p-new 投影不能由任何有限傅里叶泛函计算，故未据此套用有限对数独立性或宣布原系数非零。[完整证明](results/R4464-a-weight-three-eisenstein-derivative-on-the-actual-fermat-rankin-product-and-its-arithmetic-fourier-coefficients-at-discriminant-minus-three.md)。
+
+### R3798：The original weight-three Rankin period against a cyclic reference with an exact single study-prime denominator
+
+在固定真实旧测试 W#=V9(Vq²−q⁻¹Vq)W/(1−q⁻¹) 上构造整的权三循环参考 P；Shahidi 边界线非零及逐处展开保证它在每个真特征线上皆非零。两 Steinberg 根都保留，完整 Petersson 比精确为 p⁻¹ Cq(1−a₃(G)⁻¹)L^(3q)(G×f,2)/L^(3q)(G×w,2)，其中 Cq 固定，3 处因子模 p 为2/3；显式保留 q 球、3 升层、迹、p 的 Iwahori 体积和 Dirichlet 校正。去掉3因子后的实际比属于二次自扭不变代数，清洁时维数2，并同时作用于 P、P* 的两整向量。整循环格虽满秩4，模 p 只有 Θw 一条线，故恰有3个非单位 Smith 因子，尚无指数上界；不能把逐根非零或两维不变代数当成原首层系数的单位性。该局部主块不假设包含完整的全局 Galois 共轭轨道。[完整证明](results/R3798-the-original-weight-three-rankin-period-against-a-cyclic-reference-with-an-exact-single-study-prime-denominator.md)。
