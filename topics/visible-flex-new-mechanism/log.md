@@ -242,3 +242,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 15:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [全格18572160签](notes/R940-eight-signed-physical-matrices-and-a-free-metric-in-the-quartic-control-update.md#full-18572160-sign-check-with-shared-time-consistency)。49323547940/J151773095035，实569姿共同时间空间，超限rms降至.009127，最大点前三步全升，1/8独网75.502573，拒绝该步。
 
 - 2026-12-14 15:53:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。旧小场三次比较，双分量材标联动五结点。训练87.763→73.98，十采105.301→91.67，同一物两种材料路径逐钟峰差小于百万分之一ppm。
+
+- 2026-12-14 15:57:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md)：C2完整角平均真弦.103已.44028 ppm；.107为4.47258 ppm且焦.93012，继续增频修正，另开固定R输入搜索。.099整角移网格比约.04982，尚非宏幅。固定旧g小弦已8.066e−12，分块法修低角频径向峰，未过5e−12门。[早前同g与自由g](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md)保留原记录；真换像仍缺，整族界见C节。
