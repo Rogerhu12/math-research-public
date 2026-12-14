@@ -1,6 +1,8 @@
 # One realized metric on three crossing mirrors with a global extension budget
 
-**Proved.** Use the [calibrated forty-span family](./R940-matching-the-exact-full-tensor-on-the-three-closed-mirrors-by-physical-calibration-and-material-maps.md) and choose any one of its times $c$, for example the middle. Its images admit a continuous choice of spatial $C^2$ parametrizations $X_t$ preserving the coordinate mirrors and the six axis labels. With $h=X_c^*I$,
+**Geometric implication proved.** The application to the archived numerical family depends on the mirror calibration. A new check of angular Taylor remainder integration in that calibration is in progress. The geometric argument assumes its displayed reach, length, first-form and axis estimates.
+
+Use the [calibrated forty-span family](./R940-matching-the-exact-full-tensor-on-the-three-closed-mirrors-by-physical-calibration-and-material-maps.md) and choose any one of its times $c$, for example the middle. Its images admit a continuous choice of spatial $C^2$ parametrizations $X_t$ preserving the coordinate mirrors and the six axis labels. With $h=X_c^*I$,
 $$
              X_t^*I=h \quad\hbox{on }E,\qquad
              (1-.00371)h\prec X_t^*I\prec(1+.00371)h
