@@ -333,3 +333,23 @@ Selecting a common multiplier among $0,.125,.25,.5,.75,1$ gives .75 in the nonli
 | chart-repriced.npz | 5cf74b5c2472514a6e62e0a19b01b910c9269d22b70a2ac5ef1773e68166a363 |
 | Training grid | 86e41fb165318b04132c0a42c5b4b122809ec69735018a8f03bccb5553bfce84 |
 | Independent grid | 477b59888e35de33a2e9eb0a7f7a71ea02cb8d4cac0975385eb8946de2af23aa |
+
+## Other radial shifts with independent material coefficients at the vertices
+
+[Program](../scripts/r940_independent_radial_material_functions_on_the_three_secondary_pressure_clusters.py) at bfbd9f8dc330aeb38e49c5a22ccbc56100348011, [run 49285502271](https://github.com/Rogerhu12/math-research-public/actions/runs/49285502271), job 151638979044. Apply the [independent two-profile radial method](../results/R940-the-original-forty-span-images-below-77-25-ppm-by-moving-only-the-radial-material-coordinate.md) to the original physical inputs, with the three parameter rows and candidate time sets in the routine run. Include initial material time where indicated and use 14 interpolation steps per link in the numerical selection. Every proposed integer plan then gets a separate interval test in its support.
+
+| Center | Cells | Passed at 76 | Additional at 76.5 | Additional at 77 | Additional at 77.25 | Additional at 77.64 | Unresolved |
+|---:|---:|---:|---:|---:|---:|---:|---|
+| 55 | 72 | 59 | 3 | 5 | 2 | 1 | $(50,78),(53,76)$ |
+| 97 | 60 | 53 | 7 | 0 | 0 | 0 | none |
+| 65 | 48 | 41 | 4 | 2 | 0 | 1 | none |
+
+The larger support at 55 creates a new boundary problem. The center 97 support matches the 76.5 level of the earlier, smaller one-vertex correction. These three plans together do not improve the existing whole-motion guarantee.
+
+Archive 16749768754 SHA-256 14d1f79ed15f9ac970f23f6ef2fe4bbdd44a827c24dd46bfcb21aec2b7063294.
+
+| Center | Chosen integers SHA-256 | Support test SHA-256 |
+|---:|---|---|
+| 55 | f9074f76acf0ec6329669aa8a4b84b1696a996622107c2b24e0c452eb652b302 | 0a9e05b911bbe89285086e9939e9e7f7f9f9a47e54dfb57818de3a02d38de7b5 |
+| 97 | e54590a59abc3bcb052f3ac8bed7abaf48ac62fe8c5c20c0ad6eb960422f1a85 | d098bbe88fe6f6e61b0eb6f80976ae41192db37b9e2329f8687036ace21c1b3d |
+| 65 | d423023a068cc049891bdaf2c0628b888bd018e4beb2d17b86ce7d862c014c01 | a58f7b0f3a5c81f846c7c1ea6b75bbddb0858177c894ba2419335e2083195360 |
