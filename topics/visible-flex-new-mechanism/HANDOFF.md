@@ -38,13 +38,13 @@
 
 当前做固定中球的积分松弛与极限像正面积问题。
 
+[双号弧共端的精确夹角](results/R940-at-a-junction-of-opposite-contact-arcs-the-angle-and-the-whole-quadratic-tangent-are-forced.md)。c=r²K∈(−1,1) 连续，则共端必 c≤0，内出两切向 −v·w=(1+c)/(1−c)。整张二阶切图唯一，两半平面各为常二型，交界沿公共渐近线。
+
 [全管径压力预算与积分](results/R940-the-pressure-price-at-every-polynomial-tube-radius-and-two-integrated-bounds.md)。用精确中球的内距及逐对短胚下弦各趋于真值，任 r∈(0,.2987721] 的焦压价≤sec x(r)−1+o(1)，x 由两正弦确定。价格积分<.000677，对数积分≤.002171+.00032565 log(.2/a)。
 
 [单弧两条 Jacobi 检验](results/R940-a-single-saturated-circular-geodesic-forces-a-Jacobi-inequality-and-a-second-equality-test.md)。C¹,¹ 等距像上单个半径 r 真圆测地开放弧已迫 f=K/(1−r²K) 满足 f″+f/r²≤0。若区间取等，再迫 h=∂⊥K/(1−r²K)³ 满足 h″+h/r²=0。
 
 [正管径逐弧精确价格](results/R940-an-exact-price-on-genuine-contact-arcs-at-positive-radius.md)。−1+δ≤r²K<1 下两号真接触弧只许端点钝角相接。每个条件压力逐弧是两端为零的 p，p″+p=σrH，故 F≤(sec(d/2)−1)(‖T‖_*+r‖λ‖)，只记开弧上的载。
-
-[负曲率有隙则两号各为有限测度](results/R940-a-gap-above-the-most-negative-curvature-splits-the-two-focal-pressure-operators-into-finite-measures.md)。1+r²K 有正下界，距离 Hessian 磨化迹分割的过渡重 O(η²)，故每号二阶焦算子本身为有限测度，都能逐球心分解且只压实多足，允许任切应力。
 
 ## D cap　Bour 环面的共同度量
 
