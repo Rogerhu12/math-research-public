@@ -125,3 +125,31 @@ One can use a single material sphere throughout. For detail, use the waist angle
 The initial diameter before smoothing and insertion is at most $2[L-(\pi/2-1)\rho+h]<2.726$. The operations can be made uniformly small enough to keep $D_0<2.73$. For the second motion use $\rho=.3995$, waist curvature radius $.400$ and final reach $.399$ instead, with intermediate reach greater than $.39925$. The corresponding diameter bound before smoothing is below $2.615$ and afterwards below $2.62$. The same local argument applies to both.
 
 To get both displacements at once consider the positive $y$-axis half-chord, of initial length $Y$ and final length $X$. All spheres are centered at the origin by central symmetry. A congruence of the images would have to preserve that center since a nonempty compact set has at most one center of inversion. The axial endpoint on each sphere is a critical point of squared distance to the origin by the two other reflections. The initial sphere has a null set of critical values by Sard's theorem. Take an intermediate half-chord with increase greater than $1.011$ in the first construction or $.862$ in the second and whose square avoids this null set. The images cannot be congruent and compactness gives positive image separation. The same increase bounds material displacement below by half the change of length between the two opposite marked endpoints after any rigid alignment.
+
+## The third-order height cannot be changed by one common radial correction
+
+**Proved.** Consider exact realizations on a full annular neighborhood as above, with the three mirror labels preserved. They need only be $C^2$. For each waist arclength $s$ let $r$ now denote the signed intrinsic geodesic distance from the waist and let $z_t(s,r)$ be the upward vertical height of the point reached normally at distance $r$. Use the same vertical origin, the mirror plane, and the same choice of upper side. These material geodesics are the same for all realizations. See also the [whole normal collar lemma](./R940-turning-and-the-local-index-of-the-gauss-map-under-metric-refinement-with-thickness.md#a-full-normal-collar-of-the-physical-mirror) when the metric extends exactly on the whole sphere.
+
+Write $l_t=K_*/k_t$ for the other principal curvature along the waist and use $z_*,l_*$ for the reference. Uniformly over $s$,
+$$
+  z_t(s,r)=r-\frac16 l_t(s)^2r^3+o(r^3).
+$$
+Indeed the ambient unit tangent $T(r)$ of the issuing geodesic satisfies $T(0)=e_z$ and $T'(0)=l_t N$. Its vertical component is exactly $1-|T(r)-e_z|^2/2$. Integrating proves the expansion without third derivatives of the position. Compactness and continuous second derivatives give uniformity also in time for a continuous family on a common neighborhood.
+
+The difference $f=l_t^2-l_*^2$ vanishes identically or takes both signs. Otherwise $k_t=|K_*|/|l_t|$ is everywhere on one side of $k_*$ with strict inequality somewhere, contradicting the common quadrant turn. Consequently, if $z_t(s,r)-z_*(s,r)$ up to an $o(r^3)$ error is independent of $s$, then the whole waist agrees with the reference after normalization. In particular, preserving a common foliation by horizontal sections, even allowing different scalar labels of their heights at every time, forces this conclusion. To justify the last implication, horizontal sections for the reference give the local vertical coordinate $z_*$ along each issuing curve. The change of height label $z_t=b_t(z_*)$ can be read on any one issuing curve. The two expansions along that curve give $b_t(y)=y+d_t y^3+o(y^3)$ with a scalar $d_t$, which gives the required common coefficient.
+
+More generally, write $A=\max f$ and $B=-\min f$. The best possible uniform height fit by a single translation of each horizontal section satisfies
+$$
+ \lim_{r\downarrow0}\frac1{r^3}\inf_{a\in\mathbb R}\max_s
+               |z_t(s,r)-z_*(s,r)-a|
+      =\frac{A+B}{12}.
+$$
+This follows by taking half the range of the difference at each $r$. It is a statement about the limit, with no chosen finite $r$.
+
+For reach bound $R$, at each label the admissible turning rates with this additional interval constraint are exactly
+$$
+  |K_*|\max\{R,1/\sqrt{l_*^2+A}\}
+   \ \le k_t\le\
+  \min\{1/R,\ |K_*|/\sqrt{(l_*^2-B)_+}\},                              \tag{4}
+$$
+where a quotient with zero denominator in the upper rate is $+\infty$. This is a pointwise equivalence. The quadrant integral and closure still have to be imposed. The upper envelope angle is again the minimum of the cumulative upper rate and $\pi/2$ minus the remaining lower rate. For $R\le.303$, $A,B>0$ the two bounds strictly bracket $k_*$, so the smoothing, exact total-turn correction and extension above apply. Hence the envelope again gives a sharp supremum for the axis difference on the band.
