@@ -325,3 +325,25 @@ At .099 the radius is 1.1371803904306819, support .5417500134291708 and support/
 Useful state digests: .089 `54fd19f5a923e38c8f7532ab7ed9949b040e50a8eecec59cc0d048deea7811ba`, .095 `976a76453f3b92b1eec5ed1a0de2301d30a4b3c0a73ec84827ea485f0cdf3795`, .099 `647442223abd750de2c5e3d6f75b0399cdce9a4870a1740af848b2c323a52784`, and unfinished .103 `25b8e889cfa56e7f2ba26413f40550debc10dc36c9d5043307445ea1c59eab69`. Report `68ad5ba5317d31cbdbba82dd026cf3fc7bfdaa054eaf2ffdc399bda2fa117b6a`; archive 16764737100 SHA-256 78ebf3a94010703cb8d51925112c29f6478fb3870c18a5c8c692455ed52b2e36. Runtime 797.577 seconds; memory 5170 MiB.
 
 Every row chooses its own full comparison metric. These are static mother-surface searches; fixed-metric refinement, macroscopic normalized displacement and true image change remain required.
+
+## 2026-12-14 — Price actual focus while the physical radius changes
+
+The full-mean .103 trial has focus about .900 although its maximum curvature remains close to 3.915. A soft bound on curvature alone misses the effect of a growing physical radius. The next input solve therefore uses the actual dimensionless quantities
+$$
+f_i=.2\,R_{\max}(F)\,|\kappa_i(F)|,\qquad
+R_{\max}(F)=\max_{p}|F(p)|,
+$$
+including the true pole. The soft threshold is .93; the existing independent-grid .985 trial ceiling remains unchanged.
+
+At a smooth active radius maximizer $p_*$,
+$$
+DR_{\max}[V]=\frac{F(p_*)\cdot V(p_*)}{|F(p_*)|},\qquad
+Df_i[V]=.2\big(R_{\max}D|\kappa_i|[V]+|\kappa_i|DR_{\max}[V]\big).
+$$
+At an active pole the first derivative is the signed polar height coefficient. The executable uses these exact active derivatives for both the sampled surface and polar penalties. Symmetry-equivalent maximizers give the same derivative on the symmetry-preserving position space. A switch between unrelated maximizing sites is treated by the actual finite-step merit and admissibility evaluations, not by claiming differentiability of the maximum there.
+
+Both the soft penalty and every line-search test use the finer physical curvature grid. The radius derivative is checked separately by centered differences; the curvature derivative already has its independent test. A small sampled focus is still not a continuous reach certificate.
+
+For the free-metric input search only, the numerical restriction on $|\tfrac12\log q_F|$ is made configurable. The old .3 cutoff is a coordinate/search restriction and is not one of the problem's geometric conditions. The widened input branch uses .8, while keeping positivity, actual metric determinants, radial support, the focus ceiling and the 1 ppm target. No frozen comparison metric is changed by this option.
+
+The new .103 refinement increases the position frequency cutoff to 32 and bisects the observed .8–.95 radial region. The current state and both earlier predictor states are prolonged by exact knot insertion into this same space. It first repairs the unfinished .103 metric error; larger targets are attempted only after the independent metric gate passes.
