@@ -223,3 +223,5 @@
 - 2026-12-14 19:14:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [整球分级](results/R940-lower-material-errors-on-every-pair-of-the-142-link-motion-by-opening-the-exterior-regions.md)。全12240对、142链接共一光滑靶严格75 ppm，其中12171对<74.9、11725对<74.75。全时最小管在[.299,.299088737)、初径<2.98646035、同刻材>.30018D且像正。 续69对及其余高压区联算。
 - 2026-12-14 19:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_fix_the_log_determinant_center_of_the_quarter_clocks_on_the_eleven_region_quartic_motion.py)。将十一补真运动四分钟含交换共570项的75 ppm内禀中心固定，以40角、加密径样条求72整结实位置，再查同靶真中时及新网；数值诊断。
 - 2026-12-14 19:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-eight-signed-physical-matrices-and-a-free-metric-in-the-quartic-control-update.md#recovered-sampling-mismatch-in-the-first-compressed-pressure-pass)。早期控制表的压缩方向误把Bernstein增量当成四分时值，73.72377只是代理价；实控制独网75.57171。已改按实际四分钟计算，另查结果。
+
+- 2026-12-14 19:16:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 在原75 ppm且管.299的实物上，对尚未过74.75的515对联压，先分离实主方向对应的时刻，再复核两号矩阵和全管。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
