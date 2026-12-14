@@ -137,3 +137,30 @@ The marked waist half-chord difference is unchanged at .8964881274045768. The in
 The 66-step and 140-step pointwise-center evaluations gave 20.750877795 and 20.750820988 ppm. Their agreement is useful for this finite measurement only. The printed whole least-squares objective and the re-emitted zero-correction file are not a full-operator or geometric bound.
 
 The restored local-0.npz has SHA-256 3e7fce7fd1abb83c3065e37bf6e2cb962da859c702f15807d951c482894f5def. The audit archive is archive 16711821819 SHA-256 f034b8ee803bafbadbe290f45405fad8623f45da6adb78287feadd17dd5ed62f. The known strict certificates on the older 142-piece movie and the separate five-pose sixteen-layer field are unaffected. Continue with bounds on all spatial cells or with genuine curvature slack before claiming improvement.
+
+## Direct physical continuation from the larger, separate closed movie
+
+This diagnostic changes input. It uses the actual R2118 movie P from visible-flex-20pct, including its fixed initial induced tensor. It does not identify that tensor with the newer high-precision B input or with either input in this topic.
+
+[Physical endpoint-jet source](https://github.com/Rogerhu12/math-research-public/blob/8e2d2ef12689a79771633bb186b488466a354d81/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/8e2d2ef12689a79771633bb186b488466a354d81/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49198747440.
+
+The restored coupled-state.npz SHA-256 is 99623fed03fa4cb0b78a59c644280d4961e297b03cecf613bbe167d6c8cd65e6, from archive 16543322183 with archive SHA-256 ebbae2b69afa2132ad617b2dc6773b6df560281108322727570ef6e013d74f60. Its shoulder and disk positions have three rational time slabs, 26 time controls, respectively 353 and 225 radial knots, three radial jets and 26 Fourier frequencies. The seam is restored with its exact two conversion factors before evaluation.
+
+For the last time slab, global t ranges from .75 to 1. The code evaluates the true rational endpoint value, first time derivative and second time derivative, including the global time factors 4 and 16. The tested maps are F(1)+s F_t(1) and F(1)+s F_t(1)+s² F_tt(1)/2. All reported spatial derivatives come from these actual maps and are compared with the same original P initial tensor.
+
+The independent grid has 320 angular intervals and six offsets within every original radial interval. The normalized focal factor uses R=.3308. Values at the polar center use the small-radius evaluation specified in the source. This is a finite diagnostic and has no interval certificate at the pole or between spatial samples.
+
+The quadratic continuation gives the following sampled values. Errors are full relative operator norms in ppm.
+
+| Extra global time s | Shoulder error | Disk error | Shoulder focal factor | Marked waist lower bound |
+| --- | --- | --- | --- | --- |
+| 0 | 0.7357982847 | 0.7809948703 | 0.9886267293 | 0.6649999760 |
+| 0.001 | 0.9831692144 | 0.7869664582 | 0.9895943496 | 0.6656351279 |
+| 0.004 | 1.976122233 | 0.8076579914 | 0.9942111975 | 0.6675444306 |
+| 0.008 | 6.346192487 | 0.8516245449 | 1.002668870 | 0.6700991439 |
+| 0.016 | 49.72882475 | 1.156425991 | 1.042847487 | 0.6752393462 |
+| 0.3 | 437367.6146 | 5248.515351 | 3.823185571 | 0.8843017031 |
+
+At s=.001 the new half-chord is .7094972607050298, against the original 1.3751323886326023. The resulting marked bound .6656351279275725 is still near the original two-tenths example. At s=.008 the shoulder already has a focal factor above one, at material shoulder coordinates (0,pi/2). The linear continuation also has a focal factor above one at s=.008. Extending the actual endpoint jet therefore does not furnish the required large branch. A correction of the full physical field or a changed static input would be required.
+
+The report SHA-256 is e7cf4457886868ee7cf390089df78bf2a189998e08a75671783d4f67fe20040e. Its archive 16711373953 SHA-256 6e226251f5ff6c04430ac1137df714b90ae69de38761f500cb7cbca7d2b39907. The prior certificates for P on its original time window remain intact. No new window, whole-field tube or refined frozen solution is certified by these tests.
