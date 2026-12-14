@@ -463,3 +463,5 @@
 - [R4527](results/R4527-direct-point-enclosures-on-the-nonuniform-b-graph.md) 定向Arb完整求781、89、58三材料点；付实施费后分别>.4016372869、.4029299258、.4017423748 ppb。
 
 - [R4531](results/R4531-a-twenty-second-whole-motion-decrease-on-b.md) 固定初面、度量、材料与时间域，实际双中心改88/89和51，使.40174237<M22<.402789<.40292992<M21，得到第22次严格全程下降。
+
+- [R4132](results/R4132-the-material-graph-on-the-degree-32-central-carrier.md) 未缩放第36片原始压力与材料逆映射在7个完整径条上真价<.38488 ppb，作为全支持认证的已通过先导。

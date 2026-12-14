@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 4ba4ddf28be5720c250c013c291ff25a7e546bcf
+Latest README comparison: e244a5932298af5f47514db4fa26bb06e8f1d719
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: 4ba4ddf28be5720c250c013c291ff25a7e546bcf
 
 ## 最近结论
 
-[R4531](results/R4531-a-twenty-second-whole-motion-decrease-on-b.md) 固定初面、度量、材料与时间域，实际双中心改88/89和51，使.40174237<M22<.402789<.40292992<M21，得到第22次严格全程下降。
+[R4132](results/R4132-the-material-graph-on-the-degree-32-central-carrier.md) 未缩放第36片原始压力与材料逆映射在7个完整径条上真价<.38488 ppb，作为全支持认证的已通过先导。
