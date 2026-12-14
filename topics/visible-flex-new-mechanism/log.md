@@ -212,3 +212,5 @@
 
 2026-12-14：独查显式闭帽负腰种子.2在v=.06/√5子午焦量约1.00229，未通过；保R=.285改真实种子幅.15再启动，负腰严格符号保留。
 - 2026-12-14 22:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [同一度量的鞍片和柱面](results/R940-attaching-a-prescribed-negative-curvature-profile-to-a-cylinder-without-a-positive-lower-curvature.md)。允许q(s)降至零且其外的真实镜弧曲率变号；负K固定宽带嵌入全实姿，可保严格全域余量。续接六个真实交脚。
+
+- 2026-12-14 22:13:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 D D229 全钟显式新负腰的真支撑与焦界。α=.15管≥.287、主率<3.484、同刻两宏。α=.2的轴上二阶峰确实超过.285限制。

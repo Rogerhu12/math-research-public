@@ -110,3 +110,85 @@ $$
   .190\le k_t\le1/.320,\qquad |K_*|/k_t<.619965/.190<1/.303.
 $$
 The negative-band Cauchy problem there therefore applies to these data, with a different middle realization of $H_1$. The cylinder is exact up to $u=.001$. As in that proof use actual reference height as the transverse cylinder coordinate near the waist and interpolate by a logarithmic cutoff. This gives an exact $H_1$ belt of positive width while retaining reach at least $.302$ and $D_0<2.724$ by the strict margins. This operation is an existence argument and is not part of the numerical evaluator. The two full caps still require a metric solution.
+
+## The explicit negative waist at amplitude .15 has full reach .287
+
+**Proved on the entire perturbed motion.** The [actual position formula](https://github.com/Rogerhu12/math-research-public/blob/e5b440ea925c1a1e3444c7f5ad2a03e2d092b94f/topics/visible-flex-new-mechanism/scripts/r940_fit_a_new_nonconvex_closed_cap_to_a_free_rotational_metric_with_full_curvature_cones.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/e5b440ea925c1a1e3444c7f5ad2a03e2d092b94f/topics/visible-flex-new-mechanism/computations/20261214-new-nonconvex-explicit-cap-and-free-rotational-metric.json) at e5b440ea925c1a1e3444c7f5ad2a03e2d092b94f start from the first sphere of the following family. For all the clocks above take
+$$
+ Y=X+w(v)(G(\phi),0),\qquad G(\phi)=\gamma(L\phi/H),
+ \qquad w=\alpha v^2(1-(v/.06)^2)_+^4,\qquad\alpha=.15 .
+$$
+Here $X$ is the full unperturbed sphere and $G$ is its own current horizontal waist. This formula gives a $C^2$ motion with strictly negative Gaussian curvature on a uniform neighborhood of the waist, $D_0<2.724$, reach at least $.287$, and simultaneous $\delta_{\rm mat}>.916>.336D_0$, $\delta_{\rm E}>0$. It also gives, with $\nu$ the outward unit normal and $\mathcal L=\operatorname{diag}(1,1,.0491648)$,
+$$
+       \nu\cdot\mathcal L(Y-.287\nu)>.00078,\qquad
+              |\kappa_i|<3.484 .
+$$
+These claims concern the explicitly specified family before any extra optimization fields. There is no assertion here of a common metric on the caps or on the perturbed waist neighborhood.
+
+At $v=0$ the outward normal is $(M,0)$ as above. The circumferential normal acceleration is negative. The transverse one is $2\alpha M\cdot G>0$ and the mixed one vanishes. By compactness this gives a whole negative belt. The axis points do not move relative to the unperturbed family, so the same marked and image argument applies. The old choice $\alpha=.20$ would fail the curvature test at radius $.285$. At the first clock and $\phi=0$, let $v=.06/\sqrt5$. Here $w'=0$ and $w''=-2.048\alpha$ in the $v$ variable, and $\eta'=1/.303$ in the $u$ variable. The axial meridian curvature is
+$$
+     1/.303+2.048\alpha\,G_x(0)\cos\eta/(du/dv)^2 .
+$$
+It exceeds $1/.285$ at $\alpha=.20$ using $G_x(0)>1.344$, $du/dv<1.589$ and $\eta<.131$ from the formulas above.
+
+### Curvature of the changed positions
+
+Use the meridian and parallel coordinates $(u,\phi)$ before the flat face. On $0\le v\le .06$ the preceding formulas give
+$$
+ u<.095,\quad u_v>1.557,\quad |u_{vv}|<1.283,\quad
+ 0\le\eta<.311,\quad \sin\eta<.306,\quad
+ 0\le\beta<.015,\quad .96<D<.978 .
+$$
+Indeed $\eta\le (u-h)_+/\rho$ and $\beta\le (u-h)_+^2/(2\rho)$. For $x=(v/.06)^2$ the factors in $w_v/(\alpha\cdot .06)$ and $w_{vv}/\alpha$ are $2\sqrt x(1-x)^3(1-5x)$ and $2(1-x)^2(1-22x+45x^2)$, of absolute values below $.288$ and at most $2.048$ by checking their stationary points and ends. This yields
+$$
+  |w|<.000045,\qquad |w_u|<.00167,\qquad |w_{uu}|<.1277.
+$$
+Also $|G|<1.362$, $|G_\phi|<.978$ and $|G_{\phi\phi}|<2.99$ by the radius bound above and $k\le 1/.320$. In particular $|Y-X|<.000062$, proving the diameter estimate.
+
+Calculate quadratic second derivatives at each point in the two directions
+$$
+ U=\partial_u-b\partial_\phi,\quad V=D^{-1}\partial_\phi,
+ \qquad b=q\sin\eta/D,\quad |q|\le H,\quad |b|<.51 .
+$$
+For the second derivatives freeze the direction coefficients at the point. Write $n=(\cos\eta M,\sin\eta)$, $E=(-\sin\eta M,\cos\eta)$ and regard $T$ as horizontal. The original derivatives are $X_U=E,\ X_V=T$. The changes satisfy
+$$
+           |Y_U-E|<.00230,\qquad |Y_V-T|<.000046
+$$
+by $|w_u|\,|G|+|b||w|\,|G_\phi|$ and $|w|\,|G_\phi|/D$. They are horizontal. Thus the first form $I_Y$ in this basis satisfies
+$$
+ (I_Y)_{11}>.99858,\qquad (I_Y)_{22}>.999908,
+ \qquad |(I_Y)_{12}|<.00235.
+$$
+For the first inequality use the horizontal norm $\sin\eta$ of $E$. In particular $Y$ is regular. The continued unit normal satisfies $|\nu\cdot E|<.00230$ and $|\nu\cdot T|<.000046$, so $|\nu-n|<.00231$.
+
+The original second derivatives in this basis are
+$$
+   X_{UU}=-\eta'n+q(\eta'\cos\eta+2\sin^2\eta/D)T,\qquad
+   X_{UV}=-(\sin\eta/D)T,\qquad X_{VV}=-C M .
+$$
+These follow by inserting $U,V$ into the parallel derivatives, which cancels all angular curvature terms except in $X_{VV}$. For the changes of these three vectors use respectively
+$$
+ \begin{aligned}
+ &|w_{uu}|\,|G|+2|b||w_u|\,|G_\phi|+b^2|w|\,|G_{\phi\phi}|,\\
+ &(|w_u|\,|G_\phi|+|b||w|\,|G_{\phi\phi}|)/D,\\
+ &|w|\,|G_{\phi\phi}|/D^2 .
+ \end{aligned}
+$$
+Taking products with $\nu$, using the small bound for $\nu\cdot T$, $\eta'\le1/.303$ and $C\le3.125/(1-.015\cdot3.125)$ gives
+$$
+       |(II_Y)_{11}|<3.4763,\qquad |(II_Y)_{12}|<.0018,
+                         \qquad |(II_Y)_{22}|<3.279 .
+$$
+Both $3.484 I_Y\pm II_Y$ are positive definite. Their diagonal entries exceed $.00275,.2046$ and the off-diagonal entry has modulus below $.0100$. On the rest of the closed surface the unperturbed curvature bound already applies.
+
+### Global support and reach
+
+For the original surfaces,
+$$
+          n\cdot\mathcal L(X-\rho n)\ge0 .
+$$
+In fact on the upper side the horizontal product before multiplication by $\cos\eta$ is $h_P(M)-\bar\beta\ge0$, and the vertical product is nonnegative by $\bar z\ge0$. The same inequality holds on the lower side and the flat faces. For radius $.287$ this gives a margin at least $.016\cdot .0491648>.00078$ everywhere, and at least $.016(1-.306^2)$ on the changed region. There the change in the left side for radius $.287$ is bounded by
+$$
+            .000062+.00231(1.362+2\cdot .287)<.00454 .
+$$
+This proves the support inequality. The [anisotropic transversality criterion](./R940-an-anisotropic-linear-flow-gives-a-larger-position-and-normal-window-on-all-142-links.md#a-transversality-criterion) applied with this same matrix and radius proves embeddedness and the full tube.
