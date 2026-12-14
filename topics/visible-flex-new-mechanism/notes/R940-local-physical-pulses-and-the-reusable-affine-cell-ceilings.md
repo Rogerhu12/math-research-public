@@ -342,3 +342,15 @@ Archive 16739836029 SHA-256 9c27f49bfaffaa4cba47405ae5377d4eb616a112f5d8154dc9c3
 The separate 1200-angle, 13-offset, eighth-link check of the selected nonzero update gave free-target peak 89.9013253 ppm near radial coordinate .27565385 and angle .44113197. The original-target peak exceeded 132.85 ppm. The largest measured focal factor was 1.00283367, displacement .000182882 rounded up and normal change .004011 rounded up. The measured initial radius was 1.49322424 and the marked gap .89648624. These sampled geometric tests and the search score fail to improve the previous whole-family certificate.
 
 Archive 16741365091 SHA-256 5887a58d5452c9c4549658b5a53bfe349714f5055ecbcdeea2402c3f7476205e. File quadratic-pressure.npz SHA-256 902706f31da3eb66c6380004e214ecc19041c1fa9077b9afeb3ab402cf66b447. Little-endian binary64 position array SHA-256 f9a8a0dab13da8e1b095b318c19c6e7f52f0c6572dda94ca9c1201adc7cb1d72. Validation SHA-256 7ecccffc8b7dc184e13538bb96074ce224fcaf1f6b27522b139a9bf2ae8b5eb4.
+
+## Three physical arc constraints in every position correction
+
+**Sampling failure.** [Run 49263495310](https://github.com/Rogerhu12/math-research-public/actions/runs/49263495310), job 151563168317, [program](../scripts/r940_physical_mirror_length_equalities_in_every_material_pressure_solve_on_all_143_control_positions.py) at 70564d229b12e93a71f93566c453573214258b5e. On 143 control times and the same signed quadratic update space, form exact first variations of the two meridian lengths and the waist length, using six radial offsets and 480 angular divisions for the edge integrals. Let $M$ be the three rows at a given node and $b$ the residual to the sampled targets $(2.286706,2.286706,1.5344035770769509)$. The last node is symmetric and retains two independent rows. Apply the equality correction in each sparse positive Hessian solve by
+$$
+ y\longmapsto y+H^{-1} M^T(MH^{-1}M^T)^{-1}(b-My).
+$$
+The other controls include bending and sampled stress rows, with 145 iterations per round, target 75 ppm and regularization .105.
+
+The observed relative arc mismatch before the step exceeded 17.49285 ppm at time 38.5. An independent seven-offset, 720-angle check after the selected nonzero update gave maximum mismatch 1.950206 ppm rounded up, at $55+1/6$. However a 960-angle, nine-offset, sixth-link check put the free-target metric peak at 142.362350 ppm near the first mirror at radial coordinate .27972222. The original-target peak exceeded 177.3625 ppm and the largest focal factor exceeded 1.0002578. Satisfying the linear arc equations at the control times does not suffice for the full derivative tests or for exact off-node lengths.
+
+Archive 16741180585 SHA-256 7a086c5b470c9b6c5860ba17da2b478d0a863a00650a5df16740b27e15c0dff7. File calibrated-pressure.npz SHA-256 8db098557b425f0f8dc75627e1f3add276a1f59761788b63f132239b068a9dec. Little-endian binary64 control array SHA-256 926bb871dea94e331536f15696bceaec7dde56bd880e41961a883687b9b4a256. Validation SHA-256 1214ef65cd4cba76cd08a6d1004a01710b646d31efa7712b31b533ee88be7857.
