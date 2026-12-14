@@ -344,3 +344,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 16:46:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 [纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：C3完整两度量平均M40真弦.068已.84185 ppm、焦.792；.070仅一步1.95064 ppm，继续同频宽实际修正。宏幅、固定g及C3真换像转移三门仍缺。
 
 - 2026-12-14 16:46:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。双分辨率笛卡尔实位修正保持同一靶、材图不动，另四网峰76.205降至74.025 ppm，最小焦余104 ppm。续联合细分训练。
+
+- 2026-12-14 16:46:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 C3 .070上轮仅一次步，现同M40/同径向空间继续；角矩法先对自由q/Q的全部链式导数作直接正规矩阵等价检查，步长H1/H2正则各降十倍，每三步重建，让低频实际轮廓能回应焦约束。实际1ppm/曲率门仍逐次判断。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
