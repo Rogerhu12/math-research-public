@@ -385,3 +385,4 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 17:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [真实压力对偶五步](notes/R940-eight-signed-physical-matrices-and-a-free-metric-in-the-quartic-control-update.md#full-signed-support-dual-updates-on-the-two-grid-physical-table)。49327257070/J151786380485，独网75.128483，末压39811活跃，几何限制仍超，内价仅诊断。
 
 - 2026-12-14 17:08:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。从453对原生档恢复全部位叠，单独验三高对与相邻21对整时主率和近险曲率下证点。更新本题工作流。
+- 2026-12-14 17:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [双网第零一组剩七处实压](scripts/r940_pay_all_high_contacts_in_the_first_two_groups_of_the_belt_motion_on_their_full_supports.py)。49343667146实证表留下七对尚未过74.75，在(64,71)、(63,50)、(97,50)三个互离区域选实位修，均保双率及全时真张量。
