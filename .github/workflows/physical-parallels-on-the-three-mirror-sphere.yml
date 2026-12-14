@@ -1,8 +1,8 @@
-name: New true physical midpoints in all eight gaps of the seventeen spheres
+name: Enforce dense principal curvature on new spheres between each pair of poses
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_new_intermediate_positions_in_all_eight_physical_gaps_of_the_seventeen_spheres.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_dense_true_principal_curvature_rows_on_the_eight_inserted_spheres.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -35,8 +35,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_new_intermediate_positions_in_all_eight_physical_gaps_of_the_seventeen_spheres.py
-            /topics/visible-flex-new-mechanism/scripts/r940_exact_waist_axis_rates_for_the_five_moving_intervals.py
+            /topics/visible-flex-new-mechanism/scripts/r940_dense_true_principal_curvature_rows_on_the_eight_inserted_spheres.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -62,22 +61,17 @@ jobs:
           echo '4c01bf4b344ceb826c7b5c63d1751fd197a0bc6f273eb92747e5989c9b941d24  previous.zip' | sha256sum -c -
           unzip -p previous.zip 'local-0.npz' > 'annulus/local-0.npz'
           printf '%s  %s\n' '3e7fce7fd1abb83c3065e37bf6e2cb962da859c702f15807d951c482894f5def' 'annulus/local-0.npz' | sha256sum -c -
-      - name: Independent exact intercept test of the sixteen-level moving directions
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
           for delay in 0 10 30 90; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16724918689/zip" > velocities.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16728196373/zip" > inserts.zip; then break; fi
           done
-          echo 'de2747f49744ef6de40b312d136d4f29b68ad3b89f706ceef3edfa9b0678122e  velocities.zip' | sha256sum -c -
-          unzip -p velocities.zip 'velocity.npy' > velocity.npy
-          echo '43e70a86ca40c33b76615c3705e9d20a7c5e659152b88ee006ed6c63f747c718  velocity.npy' | sha256sum -c -
-          python "projection/topics/visible-flex-new-mechanism/scripts/r940_exact_waist_axis_rates_for_the_five_moving_intervals.py"
-      - name: Recover the seventeen positions and fit independent intermediate maps
+          echo 'b268b4cb77e1db66f82f9a431da83017c2bffe8e5ada4c0da9b0ac02ccf7b71d  inserts.zip' | sha256sum -c -
+          unzip -p inserts.zip 'centers.npz' > centers.npz
+          echo 'd0bec19fb6bfd65a5d2e7aafb0ca20adecbf310afe9aaf84f5187e6c6f9da78c  centers.npz' | sha256sum -c -
+      - name: Match the fixed middle and bound principal directions at the angular knots
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_new_intermediate_positions_in_all_eight_physical_gaps_of_the_seventeen_spheres.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_dense_true_principal_curvature_rows_on_the_eight_inserted_spheres.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           python - <<'PY'
           from pathlib import Path
@@ -90,6 +84,6 @@ jobs:
           python "$program" "$parameters"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: eight-actual-midpoints
-          path: centers.npz
+          name: dense-eight-inserts
+          path: principal.npy
           if-no-files-found: error
