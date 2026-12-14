@@ -358,3 +358,5 @@
 - 2026-12-14 13:18:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。七改最新实物仅余的59格按76.3全时间筛小格，核两侧各姿非特征。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
 
 - 2026-12-14 13:19:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 纯C3闭球从未过1ppm的.024实位接起，以旋转参考面加真正位置修正直接付三项Gram；腰/极逐系数正则，中央对称给真对跖半弦，保实曲率与径向支撑采样门，移动转移三缺口不变。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
+
+- 2026-12-14 13:19:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 同一第9固定g四参数全不变，保全部旧径节点、30位置谐波及12极项，改求参考面上的实际位置修正；真弦保初值±1%窗口，避免退回旋转面，不额外钉死一个由近似初值得到的弦数。目标实际误差低于5e−12，独网和实曲率/支撑验收。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
