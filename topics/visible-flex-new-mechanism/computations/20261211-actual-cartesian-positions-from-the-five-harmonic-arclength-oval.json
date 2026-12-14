@@ -4,8 +4,8 @@
  "radial_intervals": 112,
  "pole_intervals": 41,
  "pole_terms": 10,
- "harmonics": 18,
- "angles": 81,
+ "harmonics": 14,
+ "angles": 65,
  "offsets": [
   0,
   0.173,
@@ -20,12 +20,23 @@
   0.713,
   0.933
  ],
- "check_angles": 121,
+ "check_angles": 101,
  "check_pole": 81,
  "amplitudes": [
-  0.03
+  0.005,
+  0.01,
+  0.02,
+  0.03,
+  0.045,
+  0.065,
+  0.09,
+  0.125,
+  0.17,
+  0.23,
+  0.3,
+  0.37
  ],
- "iterations": 160,
+ "iterations": 110,
  "damping": 0.00001,
  "tolerance": 2e-8,
  "advance_tolerance": 0.00005,
@@ -49,7 +60,7 @@
  "recovery_radial": 301,
  "ode_rtol": 1e-11,
  "ode_atol": 1e-13,
- "purpose": "Keep the ninth rotational metric exactly frozen. Use its exact positive axisymmetric shape as the background; solve only for the nonaxisymmetric and nonlinear correction. Extend the angular representation through frequency 36 to resolve the independently measured frequency-30 and frequency-32 residuals, and recover actual closed material positions in the same fixed nonzero amplitude window.",
+ "purpose": "Search a different ninth-reference static branch with only one smooth metric coefficient free, supported on the negative-curvature band. The positive-cap bump, waist plateau, and polar metric coefficient are exactly zero. All three shape entries vary independently with exact nonlinear polar compatibility; the metric is not frozen during this amplitude search.",
  "ramp_knots": 17,
  "canonical_fit": true,
  "mean_profile_gauge": false,
@@ -105,22 +116,12 @@
   1.408,
   1.396
  ],
- "restore": {
-  "input": "inputs/gc-state-00.npz",
-  "sha": "0c2547d53af890c40a15240d0313dadc271309f463b94a9035ff17bff4823b7c"
- },
- "frozen_metric": {
+ "partial_metric": {
   "parameters": [
-   -0.024804483503863144,
-   0.000003159077252478794,
-   0.018593234954351723
+   null,
+   0,
+   0
   ],
-  "h2": -0.00001563263259224231
- },
- "free_amplitude": true,
- "amplitude_window": [
-  0.015,
-  0.05
- ],
- "axisymmetric_metric_base": true
+  "h2": 0
+ }
 }
