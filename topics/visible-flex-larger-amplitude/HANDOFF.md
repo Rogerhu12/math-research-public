@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 29dc0e37c9101e91a0d46329a0792bfa0ad1e9e7
+Latest README comparison: f3376dbac12222af6192ff9929eab97c226b634c
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: 29dc0e37c9101e91a0d46329a0792bfa0ad1e9e7
 
 ## 最近结论
 
-[R3565](results/R3565-the-fourth-piece-and-the-disk-of-piece-21.md) R3485第4片同图真价(.57582651380741,.620780) ppb；21号R3362外盘在R3249附加支持前<.384498。
+[R4571](results/R4571-tighter-prices-on-two-central-disks-from-filtered-samples.md) R3719同图36与37外盘真价分别<.0536与.251 ppb；连续逆滤波每轴范数≤√1.31，保原标签与物面。
