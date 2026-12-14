@@ -93,3 +93,16 @@ Keep the twelve weights and the underlying eleven-change reference fixed. In par
 | 960, 6, 12 | 94.579001 | 87.259294 | 97.217405 | 1.00176664 | 1.00426860 |
 
 Peaks are sampled relative errors in ppm. Focus uses both signs and the native normalization of the same input. The first pose limits the integer fit on the working labels. At the last two grids the largest full-motion errors occur at $43+5/8$ and $43+2/3$, respectively, both near $v=.0805,\ \theta=.381$. The denser check gives an initial radius sample of $1.4932181$ and axial difference $.89648360$. Both temporal and spatial holdouts fail. We retain the original tensor and these corrections as a starting point for finer spatial and temporal fitting. There is no whole-motion improvement here.
+## Physical corrections under the stored coefficient field
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/4500f77b4e3993e1e57fa2be47326f0dcc617cf4/topics/visible-flex-new-mechanism/scripts/r940_fixed_coefficients_along_the_true_middle_and_the_cartesian_steps_of_all_independent_shapes.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/4500f77b4e3993e1e57fa2be47326f0dcc617cf4/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49378611404](https://github.com/Rogerhu12/math-research-public/actions/runs/49378611404), job 151970765252. Archive 16803113136 SHA-256 1ea4d4d727a2dff7ed8d3910a118ea0654de20ef650cdfee108510557f1545fc. The fixed-motion.npz SHA-256 is 7ac31e5f7a87e6aebe3bab1e83ae23736b9d19122026d89b60c6c22074b6e1c8, control digest 38e0f1395b0e68b644c3b83be3b52025ccd4b7929e9fccf4e75833ea98917d46.
+
+Reload the integer array from the first lifted comparison above. Keep $\sigma=.75$ in both variables, including the new material points. No integration over clocks or new fitting of the coefficient field enters this reconstruction. Repeat the 72-position correction of the preceding test in the same 7222-dimensional space. Use exactly the same rule for adding a continuous increment to the quartic history.
+
+| angular, radial, time | original peak | corrected integer peak | corrected full-grid peak | corrected full-grid focus | peak clock |
+|:---|---:|---:|---:|---:|---:|
+| 480, 4, 4 | 89.635429 | 75.497626 | 86.773839 | 0.99781325 | 178/4 |
+| 720, 5, 8 | 89.240816 | 85.459192 | 87.801671 | 1.00086652 | 356/8 |
+| 960, 6, 12 | 90.023089 | 87.978882 | 88.008248 | 1.00170773 | 2/12 |
+
+Each of the three sampled full-grid peaks decreases with this physical step. The holdout peaks exceed the working integer maximum by more than $12$ ppm. The last grid is limited by clock $1/6$ near $(v,\theta)=(.306167,.737947)$. Both added grids fail the signed focus test. They do not establish an admissible continuation.

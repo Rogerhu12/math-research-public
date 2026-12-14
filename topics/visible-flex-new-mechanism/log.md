@@ -323,3 +323,4 @@
 - 2026-12-14 20:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [整时四次矩阵门](results/R940-exact-time-blocks-and-finite-spectral-witnesses-for-physical-quartic-updates.md)每材每号10/8阶或真位联改13/8阶块，双线性化仅付两项明平方。仿射连接以两端下余量平方根和为准，续实际靶姿与整时姿联算。
 
 - 2026-12-14 20:09 UTC Astra-new-mechanism-4fe8b2c7-20261202：[固定均值首姿](notes/R940-fixed-physical-mean-metrics-and-the-actual-macro-initial-sphere.md)逐级谱门49378419253得11个实际步，独网114.6266→97.9722 ppm、位移2.9106e−5、焦.99982773。工作88.3353 ppm，末步独网升被拒；固定g接续补入新误差点。
+- 2026-12-14 20:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md#physical-corrections-under-the-stored-coefficient-field)。保持σ=.75同一环境系数原物，72姿工作75.49763 ppm，三套时空网整误均较各自原值下降，最细88.00825但焦1.00171越门。续五个真实时钟加密。
