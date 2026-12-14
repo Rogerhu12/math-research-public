@@ -127,3 +127,28 @@ Counts are disjoint, with each metric pair listed at just one level. All four pa
 | global-material-2.json | b1aa1978ead373a7fa758a47c21c32b76ead1ba0c7146e5b714599d924cf0312 |
 | Archive 16788142658 | ac85daca3c368c8eac28d990601890e99526d33d6ab423f60595a085e5acf0d0 |
 | global-material-3.json | 6ee34537c0bb4c2c0c3c61f99bea83f01674f1d157d6b629b6c4945e390b662e |
+
+## Strengthening the lower bound to 50 ppm
+
+Keep the identical physical movie and labels. [The second sweep](../scripts/r940_measure_the_true_power_of_two_clock_gaps_around_every_restricting_curvature_of_the_thick_sphere.py) at cd367defc13a0004788b4d77845d4fb12d09238e with [its workflow](https://github.com/Rogerhu12/math-research-public/blob/cd367defc13a0004788b4d77845d4fb12d09238e/.github/workflows/angular-projection-at-seventeen-spheres.yml) ran as [49347914727](https://github.com/Rogerhu12/math-research-public/actions/runs/49347914727). It uses exactly the same knots, four trial directions and strict Bernstein test, with higher integer cutoffs. If the accepted level is below 50, including failure to establish any level, both half-motion focal tests at $.299122$ are run. A failed focal test would have appeared as unresolved or retained at a lower level. There were no such pairs.
+
+|Part|Job|$>70$|$>65$|$>60$|$>55$|$>50$|Focal test|
+|---:|---:|---:|---:|---:|---:|---:|---:|
+|0|151860804942|258|852|728|504|317|401|
+|1|151860804446|258|869|703|529|284|417|
+|2|151860804742|272|840|704|524|292|428|
+|3|151860805326|253|834|709|498|328|438|
+|Total||1041|3395|2844|2055|1221|1684|
+
+Again the counts are disjoint. Every sharp endpoint in the preceding sense lies in the 10556 closed pairs accepted by the two-clock tests and outside the union of the 1684 closed pairs accepted by the curvature tests. Consequently **every** sharp endpoint forces more than **50 ppm** error for any comparison when the current material derivatives are held fixed there throughout time. The strict lower bound also holds in an open neighborhood of these endpoints with a uniform margin. No claim is made that the same cutoff will survive a change of the motion.
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16790520039 | f2834f3082d16d6748cfa98b465152fa3eb1ff5920583c0e563913b7554b70a2 |
+| global-material-0.json | f0ecb15e44fb457abfbc9040dfe63da8115147bf4eb6e8d6262d03d023bd7bbc |
+| Archive 16788924754 | d1009e72e329aadcef72eee1b4c22e74ef0bf29e2bd85ec45deaacd80472ec07 |
+| global-material-1.json | a9ba5d7373b2f9e884949ec4acd35b3a960b2ebf1a6cb433fbeb6003f4f80e87 |
+| Archive 16790025072 | fbc815b7b5528752d864f9b78976b460404a776b76a861d0778f06fc8f7c08a3 |
+| global-material-2.json | c23610239b56e567d0b5acb0bfabd1364e3f6ba0e2adf55a97f2126ced415bea |
+| Archive 16788329977 | 300fb1c27df8df9c8d2b5a872aab6c8731748815eed598c9d8b5e3580305819a |
+| global-material-3.json | 4df0e785a940ae82fa2955e03bcf33913d20dcbe63d00925ee626d7e1e6a2f61 |

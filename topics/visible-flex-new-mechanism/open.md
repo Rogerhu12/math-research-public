@@ -38,7 +38,7 @@
 
 [两号临界曲率压力](results/R940-the-two-signs-of-limiting-curvature-pressure-have-the-same-support-unless-there-is-a-circular-arc.md)。无空球弧则缩弦两号同支撑。若支撑邻域C⁵则是闭圈，各圈相对任心法向支持值跨±R。一般C¹¹与直径弦仍待排。
 
-[三高区与管分离](results/R940-the-three-measurement-regions-at-75-4-ppm-are-separated-from-all-sharp-reach-events.md)。75.4真物三高对全时焦半径≥.300，另一点.29912134以下，双端法弦在三高区均离整时极值有正隙。近焦标签两姿已迫任靶>72.9366ppm。全12240对证任一真最险标签冻结一喷必>1ppm。
+[三高区与管分离](results/R940-the-three-measurement-regions-at-75-4-ppm-are-separated-from-all-sharp-reach-events.md)。75.4真物三高对全时焦半径≥.300，另一点.29912134以下，双端法弦在三高区均离整时极值有正隙。近焦标签两姿已迫任靶>72.9366ppm。全12240对证任一真最险标签冻结一喷必>50ppm。
 
 [近极限管接触须有正一维测度](results/R940-the-reach-obstruction-for-a-fixed-metric-carries-positive-one-dimensional-measure.md)。同一初球若无任意精度，则给管余线性价格后某极限姿自身饱和集有正一维测度，含短弦退化情形。
 
