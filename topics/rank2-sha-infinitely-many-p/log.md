@@ -457,3 +457,5 @@
 2026-12-14 09:17:24 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4264。不用 Sha 有限前件，实际反圆 BF 等于 germ 单位乘 BDP 与真 Heegner 点列，其全局阶精确为 2k_M+j_M≥2；同步修正 cochain 得 U_M∈XC¹、(F/X)t_M=0，最小极阶至多 ord_X F−1。已改用允许全分裂导子素数幂的 CH 原文核对局部格和周期阶。
 
 2026-12-14 09:19:57 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4103。两原 Fermat Katz 乘积的全部平凡驯、纯野 primitive Fourier 平移均属同一固定数域，固定 Dp² 清任意深度全部有限分母，各嵌入 O(N log N)；真实 epsilon 配对精确保 (π/π̄)^b 与共同局部 period，逐层反演读原二阶。非零仍待。
+
+2026-12-14 09:29:44 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R3606。同一原 Fermat 正有理权比在每个充分大惯性素数趋零，完整消去所有 binomial 进位后有任意定阶渐近；首导精确为全部真实 ℓ 同源 CM 邻居的 Eichler primitive 迹，除 ℓ 首余数读原临界权 ℓ+1。可与普通读数及实有界进度同时兼容；原通常有限仍待。

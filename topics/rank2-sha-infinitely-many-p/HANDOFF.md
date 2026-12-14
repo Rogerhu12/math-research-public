@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：09c0729f54da0f6440e3a4741af229efcf69104e
+最近读过的提交：63d9b52437609a3ab756df9026a0e0cce15cd30b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）；有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留完整入口。
 
@@ -92,10 +92,6 @@ R4180–4220 对 $E_{-39}:y^2=x^3+39x$ 给真正普通测度、全部 tame 迹�
 
 ## 新增数学结论
 
-### R4099：A fixed weight-two Hecke resolvent generates the complete primitive angular product traces of both rank-two Fermat targets
-
-两个原秩二 Fermat 目标的完整 primitive 角角色乘积迹之差，由一固定权二 cusp 形式的 Hecke resolvent 精确生成；固定 Dp² 清全深度分母，各嵌入仅 O((b+1)p^{b/2})。深度三次因子及全驯求和尚未控制原平凡驯分量。[完整证明](results/R4099-a-fixed-weight-two-hecke-resolvent-generates-the-complete-primitive-angular-product-traces-of-both-rank-two-fermat-targets.md)。
-
 ### R3602：The inert denominators of the original Fermat coefficient test and a common congruence between high and low central values
 
 两原 Fermat 曲线的同一模 p³ 系数检验复大小 O(p^{3/2})，但任意 B>0 均有正下密度普通 p 使两行真净分母同时超过 exp(Bp)，且可保固定相容 Chebotarev 类；另证实际高低权中央值的共同惯性 binomial 同余与无进位时的比值消去。研究素数处仍未判非零。[完整证明](results/R3602-the-inert-denominators-of-the-original-fermat-coefficient-test-and-a-common-congruence-between-high-and-low-central-values.md)。
@@ -107,3 +103,7 @@ R4180–4220 对 $E_{-39}:y^2=x^3+39x$ 给真正普通测度、全部 tame 迹�
 ### R4103：The complete pure wild Fourier translates of both original Fermat products have a depth-independent denominator
 
 两原 Fermat Katz 乘积的全部平凡驯、纯野 primitive Fourier 平移均属同一固定数域，固定 Dp² 清任意深度全部有限分母，各嵌入 O(N log N)；真实 epsilon 配对精确保 (π/π̄)^b 与共同局部 period，逐层反演读原二阶。非零仍待。[完整证明](results/R4103-the-complete-pure-wild-fourier-translates-of-both-original-fermat-products-have-a-depth-independent-denominator.md)。
+
+### R3606：The factorial-weight Fermat ratio at inert primes and its first coefficient as a trace over the actual CM isogeny neighbors
+
+同一原 Fermat 正有理权比在每个充分大惯性素数趋零，完整消去所有 binomial 进位后有任意定阶渐近；首导精确为全部真实 ℓ 同源 CM 邻居的 Eichler primitive 迹，除 ℓ 首余数读原临界权 ℓ+1。可与普通读数及实有界进度同时兼容；原通常有限仍待。[完整证明](results/R3606-the-factorial-weight-fermat-ratio-at-inert-primes-and-its-first-coefficient-as-a-trace-over-the-actual-cm-isogeny-neighbors.md)。
