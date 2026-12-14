@@ -321,3 +321,4 @@
 - 2026-12-14 12:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [285整时分扇](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md)。49285272036 p=1全部2448对76.5与管两号671328叶通过，未推整球。
 
 - 2026-12-14 12:59:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [正物理局部极小须有整片峰值](results/R940-a-locally-optimal-physical-motion-needs-an-open-set-of-peak-labels.md)。各姿分片光滑、零曲率有限阶且无直线段时，无内点峰集可保首姿严格降价，含解析闭球。 续全域位置和曲率。
+- 2026-12-14 13:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [原285表加内部四次时控](scripts/r940_interior_time_controls_and_spatial_products_at_the_highest_quartic_contact.py)。专解110和111角格的七十六径向峰，实际余域不动。每个内部四次时控独加，兼验同一公度量两号及整管。
