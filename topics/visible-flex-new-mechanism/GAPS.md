@@ -6,7 +6,7 @@
 
 ## 目前最接近的闭球
 
-[两张实斜面改初帽](results/R940-two-physical-inclined-plane-patches-change-both-complete-initial-latitude-belts-on-the-calibrated-thick-sphere.md)。 初物两侧原圆纬各有真正平片，纬向谱比<.949558、两片积分损>.00013285。两端面积根各唯一，全部斜角面积包络过；保共面积形式、标距2.228、两Gauss荷20与20+4π及双宏、全管。余盘的两向剪切仍缺，真实首变在11900独立站的RMS为1.474。 [原宏厚闭球](results/R940-a-large-thick-moving-sphere-keeps-its-complete-area-form-both-gaussian-masses-and-one-global-distance.md)、[旧纬整合障碍](results/R940-a-round-material-latitude-on-the-full-parabolic-cap-has-a-strict-integral-metric-cost-at-positive-thickness.md)、[整盘实算](notes/R940-full-clamped-complement-fits-on-the-three-actual-spindle-boundary-traces.md)。
+[全纬实片与原始初帽双覆门](results/R940-every-latitude-of-the-full-inclined-spindle-patch-survives-on-one-calibrated-nonconvex-movie.md)在同一非凸四量校准电影实保面积>5.45533（>44.8%）的整片，±翼外心到阻挡盘>.430352，D₀<2.002、管>.201、同末材>.63782像>.004；真实斜面原坯v=.61仍有另一真双开片L¹门。[两切实初帽](results/R940-two-physical-inclined-plane-patches-change-both-complete-initial-latitude-belts-on-the-calibrated-thick-sphere.md)。余盘须保完整固定g；全内心凸包支持式可计真正返回位置，凸壳单独仍有刚性。
 
 [过半真动整盘，负曲整口](results/R940-one-exact-moving-disk-covers-more-than-half-the-initial-thick-sphere-and-ends-inside-a-negative-curvature-annulus.md)。同一真闭球初径<2.002，全时管≥.205，末材>.61649、像>.25。初面积>.505的盘到整个严格负曲环精确同g，盘内任两足通过直接弦和两点逆弦门；[两标切线投影](results/R940-a-short-projected-tangent-path-excludes-every-isometric-complement-of-the-majority-disk.md)证明保两标初弦和末切面时任意外盘均不能同g，须改端部输入。
 
