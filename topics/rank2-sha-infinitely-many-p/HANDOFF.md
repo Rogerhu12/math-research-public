@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：d31b55ca90de9c845a8fe0113d05eb1e43110055
+最近读过的提交：dd6f454647fa502e38bb02e1227cdd9a352f7b12
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -38,10 +38,6 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 
 ## 新增数学结论
 
-### R4444：Every pair of inert Hecke operators separates the two cubic Hida tangents under weak p-adic Schanuel
-
-以12月11日Leopoldt–Gross–Kuz’min预印本Th1.1的固定p对数代数独立性为显式输入，把原DLR半差导数写为同一行常数κ_q乘A_qY_{q,ℓ}−B_qX_{q,ℓ}。真私有素理想的3×3估值阵和四个单位log保证全部参数有理独立，故每个实际差导数均非零，任意两枚好惰性辅助ℓ给两原q行的2×2矩阵可逆；任意有限阵的行归一差导数在单位log域上代数独立。外部形式核验与本文归约范围单列；R4412无条件十一列论证不变。该结论仍读差分支，未把它替代原mean/angular周期或usual Sha上界。[完整证明](results/R4444-every-pair-of-inert-hecke-operators-separates-the-two-cubic-hida-tangents-under-weak-p-adic-schanuel.md)。
-
 ### R4448：The complete primitive Fermat angle has a square-root bound at arbitrary exterior splitting depth and an exact reduced denominator slope
 
 在R4595同一真实primitive有号壳，任取m=3^a、b=m/3，以E_m(t)=t^{1−2b}Φ_m(2t)及其J阶Taylor校准替换逐标角log。所有原split非单位极被逐点消去；同一I_m保全部研究位精度和11确切非零，所有实际约分母素均为1 mod3^a，而平方根复界对a完全一致。固定壳合并真旧色后，各不同角标签及自身Taylor分子用Levin固定多项式S-unit gcd定理与例外子环面排除，严格得到log den I_m=2bJΣ_s h(2s)+o_n(b)>0。可把外支无穷推深却不能消除实际高度成本；该误差不统一于变化壳，仍未证明原Rubin导在无穷p非零。[完整证明](results/R4448-the-complete-primitive-fermat-angle-has-a-square-root-bound-at-arbitrary-exterior-splitting-depth-and-an-exact-reduced-denominator-slope.md)。
@@ -53,3 +49,7 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 ### R3786：An absolute unit in the original six-period matrix from the supersingular residue pairing and two genuine weight-one Eisenstein sections
 
 在R3782同一B_{p,∞}的实际三旗球及固定旧3测试，给每个充分大惰p真T₀₀∈O×。Howe正Lie权与KS行列式校正使三腿模p为F、W、W/B，B=KS⁻¹(dHa)；F不可能来自权p−1，故Hasse边界在固定fη对偶线上非零。权1G₀的提升障碍被Katz核与AW、W^p两尖点常数阵排除。原q球整格和旧3有限真平移保留；MV的Eisenstein三积把对应固定代数投影校准为非零L(fη,1)^4，故原质量和确为单位。另用真实ray-class Hecke算子证三G线及三J线的饱和商循环且被p杀；未假定三线型在混合商上完美，原P₁/P₀其余五因子的估值仍开。[完整证明](results/R3786-an-absolute-unit-in-the-original-six-period-matrix-from-the-supersingular-residue-pairing-and-two-genuine-weight-one-eisenstein-sections.md)。
+
+### R4599：A common norm-one Fermat product with trivial tame residues on an entire interval of split and inert primes
+
+在全部5≤r≤X的真split/inert壳同时施整滤波；split用(1−a_rB+B²)(E_k+E_{k−1})，由完整首向τ_r递推恰消tame，异地倍率为(1−r)K_r(k−2)。相邻两深的CM递推把11损失控制为O(X loglogX/logX)，加入o(X)个11层保精确非零见证。得到同一个W∈K¹在每个研究处本身≡1，无lcm提幂；全坏时inert深k、split深k−3。全部实际分母在X外、旧立方旋转非平凡的split素。规范W=ca/overline{ca}给真整数I=(ca−overline{ca})/δ≠0，D=Nden(W)≥I²/4；若余有限全坏，则logD≥(2−3/k−o(1))logn。直接真上界仍n^{1+o(1)}，未误用加法SU₂平方根界作乘法分母界。[完整证明](results/R4599-a-common-norm-one-fermat-product-with-trivial-tame-residues-on-an-entire-interval-of-split-and-inert-primes.md)。
