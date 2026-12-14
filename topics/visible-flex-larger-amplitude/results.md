@@ -323,3 +323,5 @@
 - [R3944](results/R3944-the-projected-change-of-second-form-under-a-common-normal-displacement.md) 同一H比较的完整几何和全程价收紧到<3.81 ppb，法向偏移的二次型差按投影相关保留；不更换物面。
 
 - [R3984](results/R3984-replacing-high-transfer-bounds-outside-the-nine-selected-arcs.md) 固定X最终运动的53个其他段（除19/20/33/34/36/37/38/42/61）完整价<.424271 ppb；物面不变。
+
+- [R4028](results/R4028-joint-exterior-bounds-with-the-actual-pressure-middle-knot.md) 原X的34/38/33/20四完整弧联合价格分别<.308/.482/.494/.474 ppb；保真实压力中钟与各半单侧多项式。
