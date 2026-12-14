@@ -89,12 +89,16 @@ def report_price(Z,model,B=None,ids=None):
         return den*residual,j*den[:,None],wt
     tr=inv[0]*h1+2*inv[1]*h2+inv[2]*h3
     focus=.29870*(abs(tr)/2+np.sqrt(np.maximum(0.,tr*tr/4-det)))/np.sqrt(pclip)
-    res=den*residual
-    full=np.sum(wt*res**2)**.5 if np.all(pos) else None
-    quart=np.sum(wt*res**4)**.25 if np.all(pos) else None
+    full=quart=area=None
+    if np.all(pos):
+        angular_weight=wt*np.sqrt(p2)/(2*u)**1.5
+        curvature_error=-(2*u)**2*residual/(p2*p2)
+        full=float(np.sqrt(np.sum(angular_weight*curvature_error**2)))
+        quart=float(np.sum(angular_weight*curvature_error**4)**.25)
+        area=float(np.sum(angular_weight))
     return dict(rms=full,l4=quart,minimum_b2=float(p2.min()),
                 focus=float(focus.max()),F_max=float(abs(residual).max()),
-                angle_area=float(np.sum(wt*np.sqrt(pclip)/np.maximum(2*u,.008)**1.5)))
+                angle_area=area)
 
 
 def one_pose(Y,model,BB,idx,solveit):
