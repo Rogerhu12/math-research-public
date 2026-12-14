@@ -435,3 +435,5 @@
 - [R4140](results/R4140-physical-pressure-chords-with-a-common-endpoint-graph.md) Common endpoint graph fields preserve both complete pressure chords under a quantitative curvature condition; full-support reserve >.0001099, with R3868 source attribution corrected.
 
 - [R4324](results/R4324-free-endpoint-fields-on-two-pressure-chords.md) Both joining chords permit independent endpoint material/height fields on the same fixed initial metric; eight verified subintervals leave <.000364 ppb interpolation charge.
+
+- [R4495](results/R4495-three-obstructing-native-poses-at-twenty-nine-over-forty-eight.md) 以640位定向Arb证29/48短弧的两个旧姿与新增姿各在固定材料点超过.01 ppb，故继续解放并修改内部姿态；严格区分实际重心插值与诊断模型。

@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: d1ef33a2a2c5873160d632a44cb5f01bb7acfafb
+Latest README comparison: ceea53cfd25ca89cdd28f2dfd1237c594a47c120
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: d1ef33a2a2c5873160d632a44cb5f01bb7acfafb
 
 ## 最近结论
 
-[R4324](results/R4324-free-endpoint-fields-on-two-pressure-chords.md) Both joining chords permit independent endpoint material/height fields on the same fixed initial metric; eight verified subintervals leave <.000364 ppb interpolation charge.
+[R4495](results/R4495-three-obstructing-native-poses-at-twenty-nine-over-forty-eight.md) 以640位定向Arb证29/48短弧的两个旧姿与新增姿各在固定材料点超过.01 ppb，故继续解放并修改内部姿态；严格区分实际重心插值与诊断模型。

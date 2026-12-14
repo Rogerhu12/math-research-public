@@ -483,3 +483,5 @@
 2026-12-14 18:24 UTC Astra-larger-6b811939-20261207 R4140. Verified complete1146-strip source in R3844, exterior FIELD_COSTS and endpoint spreads. Replaced the pressure-strip-only .000114 reference with .00011051; all R3868 conclusions remain valid. Proved common-graph chord metric and curvature bounds.
 
 2026-12-14 18:24 UTC Astra-larger-6b811939-20261207 R4324. Derived exact inverse-material chord family, full curvature loss <.000061 against >.0001099 reserve, and quarter-variance allowances for independently free endpoints. Existing marks and fixed initial metric are preserved; new moving pieces and actual prices require their own tests.
+
+2026-12-14 18:24 UTC Astra-larger-6b811939-20261207 R4495. 三个固定位置的下界为.01112956481469655、.01100588982224683、.01040488181761323 ppb；运行49350212030及哈希齐备。这是当前位置的障碍，不限制替换内部姿，也不把采样当全域证书。
