@@ -29,6 +29,8 @@
 
 ## D cap　真位置改形与同一共同度量
 
+[真法图和双材料改标整球检验](results/R940-normal-height-and-material-diffeomorphism-tests-on-the-actual-thick-forty-span-motion.md)。四十区间母物可开法高.0049、斜率.010、端高.000155，给两号焦门和同g严谱则可磨光到真整管>.100002D、材>.30004D及像正。固定改标后有凸充分式。 续法图及双切向实校。
+
 [方形联合密度精配面积及三镜](results/R940-a-positive-density-on-the-unit-square-for-the-whole-area-and-the-three-exact-mirrors.md)。单位行列积分和四边正迹可显式同取，真极点正则且C²精配可C¹任逼。 续实际盘检验。
 
 [三轴后整时面积范围](results/R940-all-physical-areas-after-exact-mirror-calibration-from-one-integrated-form-per-cell.md)。所有真面积跨度<.000732，到极值中点改量<.000366。 续四标容限及剪切。
