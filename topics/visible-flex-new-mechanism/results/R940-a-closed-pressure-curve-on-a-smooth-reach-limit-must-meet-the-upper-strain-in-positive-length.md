@@ -88,3 +88,65 @@ With $C^6$ smoothness the implicit carrier arc is $C^3$. Formula (11) gives $C^2
 To refine the direction statement, $\Sigma$ restricted to any such curve has both indices tangent to the curve. Indeed take a local $C^1$ defining function $r$ with surface gradient nonzero and orthogonal to the curve. For smooth $V$ test the measure divergence equation with $\delta h(r/\delta)V$, where $h$ is smooth compactly supported with $h'(0)=1$, and let $\delta\downarrow0$. A cutoff restricts to the defining patch. The value tends uniformly to zero. The derivative term tends by dominated convergence to the contraction of $\Sigma$ on the curve with the transverse gradient and $V$. This gives zero transverse row, and symmetry gives zero transverse column. $C^1$ tests suffice by smooth approximation. If the subarc lies in $\mathcal B$ we have the second stated possibility. Otherwise shrink to an open subarc missing $\mathcal B$. Here $\Sigma=-U$. Positivity and the zero transverse row force the upper directional measure on the curve to be carried by its tangent line. Every relatively open interval there has nonzero $|\Sigma|$ by (5) and the nonvanishing density. The tangent line therefore occurs among the directions of $\mathcal A$ at every point by compactness. One may include both orientations since material tests include $u$ and $-u$.
 
 Finally in the case of only distinct pairs we have $\pi=\pi_{\rm diam}$, nonzero by testing with $W(x)=x$ on the whole sphere. The protected points cannot occur at these contacts by the axial separation in [the earlier proof](./R940-the-reach-obstruction-for-a-fixed-metric-carries-positive-one-dimensional-measure.md#antipodal-contacts-on-empty-balls). If the support is area-null, both null-set properties above force its intersection with $A$ to have positive length.
+
+## A directional support inequality and the exposed inner centers
+
+Here are additional conclusions under an explicit condition on the *limit*. As before assume there is no nontrivial arc on a tangent empty ball. For a symmetric positive definite matrix $L$ and a constant vector $b$ suppose
+$$
+           n(x)\cdot(L(x-Rn(x))+b)\ge0\qquad (x\in S).                  \tag{7}
+$$
+We will use the strict version when excluding diameters. This condition is relevant to the [actual 75.4 ppm movie](./R940-the-three-measurement-regions-at-75-4-ppm-are-separated-from-all-sharp-reach-events.md), where $L=\operatorname{diag}(1,1,.0491648)$ and $b=0$ give the strict version even at radius $.30$ and hence at its sharp whole-motion radius. We have not shown that a sequence minimizing the priced objective retains this condition.
+
+First, (7) precludes the closed curves in the smooth case directly. Write $B=x-Rn(x)$ and $C=x+Rn(x)$. In the [curve formulas](./R940-the-two-signs-of-limiting-curvature-pressure-have-the-same-support-unless-there-is-a-circular-arc.md#geometry-along-each-component), $B$ is regular with unit tangent $e_1$ and curvature vector $n/(2R)$. Integrate the derivative of $(LB+b)\cdot e_1$ in its own arclength $s_B$:
+$$
+       \int\left(e_1\cdot Le_1+\frac{n\cdot(LB+b)}{2R}\right)ds_B=0.
+$$
+Thus each such component would require
+$$
+               \min_\gamma n\cdot(LB+b)\le -2R\,\lambda_{\min}(L).      \tag{8}
+$$
+The other center curve similarly has $\max_\gamma n\cdot(LC+b)\ge2R\,\lambda_{\min}(L)$. These weighted statements use the curvature vector, so self-intersections of one center curve cause no problem.
+
+Now suppose (7) is strict. This excludes all diameter contacts. Indeed both $n\cdot(LB+b)$ and $n\cdot(LC+b)$ are then positive, whereas the two normals of a diameter contact are opposite and its center is common to them. A shorter distinct pair is already excluded by the no-arc hypothesis. In particular $B$ is injective on $S$. All pressure must be on shrinking chords. Write $K=\operatorname{supp}(\mu_++\mu_-)$ as in the closed curve result, with **no additional smoothness** assumed.
+
+One minor refinement in (3) will be used. In the selection and separation argument replace the absolute marked-value test by the two signed upper tests
+$$
+                       \frac{z}{|z|}\cdot W(z)<\varepsilon,\quad z\in M .
+$$
+Indeed the first derivative of the marked half-chord is the average of these two outward components. Only an upper bound is needed to preserve the terminal penalty estimate. The finite-field remainder in this expansion is uniform since protected pairs have positive separation. The same averaging, shrinking of test windows and separation therefore work with $b_z=-c_z n(z)$, $c_z\ge0$. Here $n(z)=z/|z|$ at a protected axial foot. Its normal is axial by the fixing half-turn, and the axis has exactly its two opposite intersections with the sphere, so the outward side points away from the origin. The preceding conclusions still hold for these choices.
+
+For any vector $q$ set $f(y)=y^T L y/2+q\cdot y$. Assume
+$$
+        v\cdot Lv+\frac{n(x)\cdot(LB(x)+q)}{2R}>0
+                \quad(x\in K,\ v\in T_x S,\ |v|=1).                  \tag{9}
+$$
+In particular (9) holds for all $q$ sufficiently close to $b$. If $f(B(x))$ has a unique maximizer $x_*$ on $K$, then **every neighborhood of $x_*$ has positive mass for the positive part of $\pi$**. Consequently if $K$ has zero area, each such neighborhood meets $A\cap K$ in positive length. In particular $x_*\in A$. If there are several maximizers, at least one satisfies these conclusions. This last assertion for nonunique maximizers concerns one point of the maximizing set.
+
+To prove this, write the [two-center identity](./R940-the-two-signs-of-limiting-curvature-pressure-have-the-same-support-unless-there-is-a-circular-arc.md#separate-tests-at-the-two-centers) using (4). For a function of $C,B$ it gives
+$$
+ \begin{split}
+  \int (4R^2 L_B\Psi+\Psi)\,d\Lambda_+
+       +\int(-4R^2 L_C\Psi-\Psi)\,d\Lambda_-
+       &=R^2\int\Psi\,d\pi,\\
+     L_B\Psi&=\Psi_{BB}[v,v]+n\cdot\Psi_B/(2R),\\
+     L_C\Psi&=\Psi_{CC}[v,v]-n\cdot\Psi_C/(2R).
+ \end{split}                                                          \tag{10}
+$$
+The measure $\pi$ is supported on $K$, by (4) and the absence of distinct contacts. In an arbitrary open neighborhood of $x_*$ take a smaller neighborhood $V$ where $|C-C_*|<R/4$, $C_*=C(x_*)$. Use a smooth cutoff $0\le\chi\le1$ of the second argument $B$, identically one near $B(x_*)$, such that $B^{-1}(\operatorname{supp}\chi)\cap K\subset V$. This is possible by compactness and injectivity. Put
+$$
+        \psi(C)=1-|C-C_*|^2/R^2,\qquad
+        \Psi(C,B)=\psi(C)\chi(B)\exp(t f(B)).
+$$
+On $V$ we have $\psi>0$ and
+$$
+             -4R^2 L_C\psi-\psi
+                 =8-4\,n\cdot(C-C_*)/R-\psi>0.
+$$
+Thus the second integrand in (10) is nonnegative on the support. Where $\chi$ is identically one the first integrand is at least $\psi\exp(t f(B))$ by (9) and the nonnegative square in the exponential second derivative. On the rest of the support it is bounded below by $-D(1+t^2)\exp(t(a-\delta))$ for some $\delta>0$, $a=f(B(x_*))$, because the maximum is unique and the cutoff equals one on a neighborhood of it. On a smaller neighborhood with $f(B)>a-\delta/2$ we have positive $\mu_+$-mass by equality of the two supports. Hence the left side of (10) is positive for large $t$. The test on the right is nonnegative on $K$ and vanishes on $K\setminus V$. This proves the positive-mass assertion.
+
+For the remaining claim, the signed marked multipliers and the same normal test as in (5) give
+$$
+                  \left|\pi+\sum_{z\in M} c_z\delta_z\right|
+                               \le D'|\Sigma|.
+$$
+In particular $\pi^+$ cannot charge the marks or any length-null set. The area-null assertion off $A$ now proves the conclusion in every neighborhood. Finally the function $q\mapsto\max_{x\in K}(B(x)^TLB(x)/2+q\cdot B(x))$ is convex and Lipschitz. At every differentiability point all maximizing $B$ values agree, so the maximizer is unique by injectivity. Approach a given $q$ satisfying (9) by such points, use the uniform strictness of (9), and pass to a converging subsequence of maximizers. The property of belonging to the closed support of $\pi^+$ passes to its limit. This proves the assertion for arbitrary maximizing sets.
