@@ -1,8 +1,8 @@
-name: Recover the first real Cartesian displacement of the 74.75 ppm motion at radius 0.299
+name: Give the symmetric middle replacement a reproducible clock width
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_the_initial_physical_displacement_and_both_angular_halves_after_all_74_75_ppm_updates.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_a_uniform_explicit_end_clock_for_the_physical_replacement_on_both_symmetric_motion_halves.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -56,6 +56,8 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_close_the_seventeen_remaining_pairs_on_both_sides_of_the_142_links_at_radius_299.py
             /topics/visible-flex-new-mechanism/scripts/r940_check_the_last_three_motion_cells_on_the_common_74_75_ppm_level_at_radius_299.py
             /topics/visible-flex-new-mechanism/scripts/r940_the_initial_physical_displacement_and_both_angular_halves_after_all_74_75_ppm_updates.py
+            /topics/visible-flex-new-mechanism/scripts/r940_retain_every_material_level_while_reversing_one_positive_meridian_arc_of_the_physical_middle.py
+            /topics/visible-flex-new-mechanism/scripts/r940_a_uniform_explicit_end_clock_for_the_physical_replacement_on_both_symmetric_motion_halves.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -439,14 +441,14 @@ jobs:
       - name: Audit the curvature radius and selected forms on the true physical positions
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_the_initial_physical_displacement_and_both_angular_halves_after_all_74_75_ppm_updates.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_a_uniform_explicit_end_clock_for_the_physical_replacement_on_both_symmetric_motion_halves.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           python "$program" "support/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" "support/$parameters" "affine/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" lifted-pressure.npz ${{ matrix.region }}
       - if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: first-physical-position-${{ matrix.region }}
+          name: last-clock-envelope-${{ matrix.region }}
           path: |
-            initial-extra.npz
+            clock-envelope.json
           retention-days: 14
           if-no-files-found: error

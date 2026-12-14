@@ -37,3 +37,5 @@
 
 - 2026-12-14 20:57:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 由全部旧40区间后的实位改动重建.299半径首姿的系数及连续v,φ散点二阶导，另保留全部支撑与价格。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
 - 2026-12-14 20:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](results/R940-frozen-tangent-projections-of-all-chords-and-independent-static-solves-for-the-whole-induced-metric-motion.md#exact-differential-relaxation-on-the-actual-input)。一轮冻结引导的式(4)放开全一喷及所有共同靶，精确下确界为.0006984161至.0006984454 ppm。故固定H若续向零，反复更新引导即可避开此单轮门。
+
+- 2026-12-14 20:58:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 在原40区及整族74.75两真输入，核最后三次段以真实时间差除过位置与中姿之差的两阶空间喷流。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
