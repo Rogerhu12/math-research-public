@@ -72,3 +72,5 @@
 
 2026-12-14 21:12 UTC：取得D205真首姿的分片位置多项式2.823MB导出，保持腰标和极帽。接入宏幅自由q/Q求解前，先对叠加旧大位移的各候选重新测实际几何，不套用原.299证书。归档、SHA与可复现入口见宏幅首姿笔记。
 - 2026-12-14 21:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md#joint-correction-and-separation-on-all-71-continuous-links)。固定实际H，17控制联立全钟八次谱，十四整步均退，复网原物全钟约91.34695 ppm。保留式内接触价和更新后真值的差别；续分数步。
+
+- 2026-12-14 21:14:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 实测同一H1整腰的正片符号门，比较原40区首姿任意两腰足的有向支撑差。区别旧曲率修正比较对象与本次真实新中姿。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
