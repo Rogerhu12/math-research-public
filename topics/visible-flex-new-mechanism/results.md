@@ -462,4 +462,4 @@
 - [B真镜足的Gauss图反演](results/R940-the-original-B-metric-prices-the-64-period-space-waist-by-inverting-the-Gauss-map.md)实核材料球半径.0178113内−K>.74097，明确排64波终腰的闭B reach≥.06957，并排所有n≥14达标半径.33。
 
 [原B整张双帽与任意腰点对](results/R940-a-single-short-map-prices-every-waist-pair-and-the-entire-interior-of-both-original-B-caps.md)。验证同一显式1-Lip整球映射；两盘任一对径材点即使跨另一盘，距离也>3.30768562，各盘面积>6.96511。把任一盘该距定在3.18时，与原B共同靶误差>.0393472。
-- [全闭面内距与总负曲率](results/R940-a-thick-large-moving-sphere-keeps-its-marked-intrinsic-distance-and-total-negative-curvature-exactly-constant.md)逐时同为2.228、12.8；同一闭球初径<2.002、管>.201、末材>.63782兼像>.004，固定同g硬盘含整圈负K。单余盘全g待解。 [原内距构造](results/R940-a-large-bent-spherical-disk-has-thick-closed-receivers-with-one-whole-surface-intrinsic-distance-exactly-fixed.md)。
+- [整张面积形式、两曲率荷及真内距](results/R940-a-large-thick-moving-sphere-keeps-its-complete-area-form-both-gaussian-masses-and-one-global-distance.md)同一宏厚闭球全时等面积12.157、等标距2.228、总负部20；初D<2.002、管>.201、同末材>.63782且像>.004。单余盘现缺面积保持下的两向剪切。 [前驱双校准](results/R940-a-thick-large-moving-sphere-keeps-its-marked-intrinsic-distance-and-total-negative-curvature-exactly-constant.md)。
