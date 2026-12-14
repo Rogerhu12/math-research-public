@@ -466,3 +466,5 @@
 - 2026-12-14 01:24:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[原g连续实改93.310 ppm](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 前43拆86实改，原中球和其余56三次段不动；采样材点整时上界102.398→93.309 ppm，三时焦.999398。新228段须移网和全域法管证。
 
 - 2026-12-14 01:33:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[新228段移网焦超限](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 固定原g误93.3996 ppm，但584角、11径、9时见焦1.002692。旧142段全管证保留，修新曲率与直接短步；不能把工作网93.309当达标族。
+
+- 2026-12-14 01:33:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[新228段移网焦超限](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 固定原g误93.3996 ppm，但584角、11径、9时见焦1.002692。旧142段全管证保留，修新曲率与直接短步；不能把工作网93.309当达标族。 [五姿另起短延拓](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 混旧17姿在原标误.8479，改从五姿自身真中球出发。
