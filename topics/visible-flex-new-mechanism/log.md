@@ -274,3 +274,5 @@
 - 2026-12-14 09:06:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。原实物第110角第76径的四价接触处，穷举连续时间两两矩阵价与百分步四价，区分实际应力约束。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
 
 - 2026-12-14 09:06:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 为第9宏幅输入加入三项形算子的紧支撑角向五次样条，仅在.58<x<1.06内有值，极点与腰的两喷不变。恢复既有.04状态，全部新导数进入Jacobian和实际位置二变分，另网复核。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
+
+- 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_six_remaining_quartics_with_local_focal_controls_and_the_original_intercepts.py` 将紧支法场延至其他六条真实四次曲线，保留全部轴足、原腰和极光顺。
