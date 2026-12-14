@@ -482,3 +482,5 @@
 - 2026-12-14 02:00:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 [均面积142段新全管](results/R940-all-142-pieces-have-area-growth-below-five-and-a-half-ppm-and-the-normalized-tube-exceeds-029877217.md) 全时真面积比在1−13 ppm与1+5.5 ppm间，原均面积同g族管>.29877217>.10004305D₀，积分半迹<.562 ppm及双宏界保留；仍缺全谱与冻结精化。
 
 - 2026-12-14 02:07:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[连续族计算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 原142段严证106 ppm保留。228段新改形93.40 ppm但焦1.002692；17姿共同曲率修复36.02 ppm但焦1.001377。五姿自身中球首步腰差.0005未接受，混两种母输入不成立。共形重标后仍有298.79 ppm标量窗，续真法改形与负曲带校正。 [旋转靶静态试算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 五姿原坐标Gram离旋转靶约1.354；保焦修正仅到1.352，改核真测地坐标是否隐藏旋转对称。
+
+- 2026-12-14. [反弯真厚球的一整横向特征程及两帽原返路的定量障碍](results/R940-a-full-characteristic-crossing-and-a-short-return-on-one-thick-moving-reverse-bend.md)。负肩长4.515，两族整横程均小于4.39，初径<9.817、全管>.995，同刻材>3.708、像>3.67。两帽原返墙13.57868与末弦15.99966迫任共同靶误差>.16260。
