@@ -11,7 +11,7 @@
 
 [纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：C3完整两度量平均经M40→52、294→322结点精确延拓，真弦.072已.495165 ppm、焦.930006，过原.9 ppm续进门；下一目标.074因焦1.024回退到实际.073，20步后仍1.57435 ppm，须续修并改变曲率走向。宏幅、固定g及C3真换像转移三门仍缺。
 
-[宏幅首姿实际修形](notes/R940-a-macro-initial-sphere-and-its-actual-orbits-for-a-rotational-metric.md)：保持腰部弦差 .896484761，5850 个普通镜像 Cartesian/waist 系数的24次真更新，使独立旋转均值 Gram 误差 1.24958→1.06845；实际位移 .0044663、焦 .999777；已续作试探主曲率方向交换，仍远未到 1 ppm。570姿非线性中心 g 因径缝 K 跳排除作 C² 精确靶；改为同570姿固定等权真实 Gram 平均，继续自由腰首姿实际求解；固定像圆族旧诊断保留。
+[宏幅首姿实际修形](notes/R940-a-macro-initial-sphere-and-its-actual-orbits-for-a-rotational-metric.md)：保持腰部弦差 .896484761，5850 个普通镜像 Cartesian/waist 系数的24次真更新，使独立旋转均值 Gram 误差 1.24958→1.06845；实际位移 .0044663、焦 .999777；已续作试探主曲率方向交换，仍远未到 1 ppm。570姿非线性中心 g 因径缝 K 跳排除作 C² 精确靶；改为同570姿固定等权真实 Gram 平均，继续自由腰首姿实际求解；新增谱球可行性步只接受独立最大误差下降；固定像圆族旧诊断保留。
 
 [三GC缺陷到实际度量与曲率](results/R940-three-gauss-codazzi-defects-control-the-actual-polar-metric-and-curvature.md)：正则极点带权双积分无指数损失，含全部Codazzi、Gauss及实际腰修正；须包全域残差和角一导，尚无候选严界。
 

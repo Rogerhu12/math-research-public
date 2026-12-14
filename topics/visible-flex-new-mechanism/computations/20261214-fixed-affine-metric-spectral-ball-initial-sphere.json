@@ -1,0 +1,30 @@
+{
+  "work_az": 240,
+  "work_rad": 4,
+  "fine_az": 360,
+  "fine_rad": 6,
+  "waist": 40,
+  "move_angular": 40,
+  "reach": 0.29866,
+  "support_matrix": [
+    1,
+    1,
+    0.0491648
+  ],
+  "support_floor": 0.00001,
+  "focus_cap": 0.99995,
+  "radius_cap": 1.49324,
+  "mu": 0.00001,
+  "minimum_mu": 1e-12,
+  "iterations": 30,
+  "seconds": 2400,
+  "step_position": 0.002,
+  "target": 5e-10,
+  "comparison": "equal_affine_mean_of_570_actual_gram_forms",
+  "linear_goal": 0.000001,
+  "linear_focus_cap": 0.9999,
+  "inner_iterations": 400,
+  "curvature_weight": 0.01,
+  "support_weight": 0.1,
+  "radius_weight": 20
+}
