@@ -1,8 +1,8 @@
-name: Insert true positions in the five certified spheres with transferred physical deviations
+name: Recover true principal contacts on six insertions among one ppm spheres
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_between_the_one_ppm_spheres_using_deviations_from_the_seventeen_true_positions.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_true_principal_rows_on_the_new_physical_inserts_in_the_one_ppm_anchors.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -35,7 +35,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_between_the_one_ppm_spheres_using_deviations_from_the_seventeen_true_positions.py
+            /topics/visible-flex-new-mechanism/scripts/r940_true_principal_rows_on_the_new_physical_inserts_in_the_one_ppm_anchors.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -90,14 +90,21 @@ jobs:
           echo 'e78a14a5646914ec71dbfbfd685e11c8b918650ad3c71596169b5345ff00be19  five-1.zip' | sha256sum -c -
           unzip -p five-1.zip 'local-0.npz' > 'five-data/annulus/local-0.npz'
           echo 'cf80568159958aa2f18aeebb2bb4ac0f736d21a25fe82d5809617f6c932f3858  five-data/annulus/local-0.npz' | sha256sum -c -
-      - name: Compare secants, cubic interpolation and physically transferred deviations
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16729016322/zip" > inserts.zip; then break; fi
+          done
+          echo 'c904ba59faf3ec1a8ab164dba3b74f2a9a6acbc008bddd2a4d2c26f02bc439b0  inserts.zip' | sha256sum -c -
+          unzip -p inserts.zip 'insertions.npz' > insertions.npz
+          echo '83a6fd0ccbed27495702afc67dfdcba85c0cc6a0b3e88f52597d1a4bf9ae24f4  insertions.npz' | sha256sum -c -
+      - name: Resolve active principal and metric constraints on the inserted surfaces
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_between_the_one_ppm_spheres_using_deviations_from_the_seventeen_true_positions.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_true_principal_rows_on_the_new_physical_inserts_in_the_one_ppm_anchors.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           python "$program" "$parameters" "five/$parameters"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: inserted-between-five
-          path: insertions.npz
+          name: six-insertion-focus
+          path: insertion-focus.npy
           if-no-files-found: error

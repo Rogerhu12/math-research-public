@@ -169,3 +169,5 @@
 - 2026-12-14 08:00:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 同一第9固定g与非零幅度窗口继续：从44频已验状态恢复，在独立残差峰附近增加27个嵌套径向结点、延至48角频，并在145角点独立校验。改用带后向误差检查的稀疏Cholesky、共享同一径向基、释放初始Jacobian；保留恢复幅度，不改变几何输入。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 08:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 B。[全纬实片与原始初帽双覆门](results/R940-every-latitude-of-the-full-inclined-spindle-patch-survives-on-one-calibrated-nonconvex-movie.md)，原生49239740541/J151483103579。C核双开片面积门、D独核全纬弦与凸核初宽。
+
+- 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_true_principal_rows_on_the_new_physical_inserts_in_the_one_ppm_anchors.py` 在十六层五姿的六个实插姿上加密真主率和谱方向行。
