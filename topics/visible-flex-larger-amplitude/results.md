@@ -257,3 +257,5 @@
 - [R3972](results/R3972-sharper-full-exterior-bounds-in-the-fixed-b-metric.md) 原B细外圈58盘全<.128 ppb、肩除61全<.303；20盘<.077，21肩盘<.076/.056，只收紧同一物面的全域界。
 
 - [R3800](results/R3800-joint-laurent-products-through-pressure-trajectories.md) 保留压力与原运动Gram的符号抵消，建立整时Laurent乘积检验并在三弧关键径条通过。
+
+- [R3824](results/R3824-joint-gram-bounds-on-the-outer-pressure-pieces.md) 同一最终X运动的20、61闭整片均<.973001 ppb，完成全部选中径条的联合Gram检验。

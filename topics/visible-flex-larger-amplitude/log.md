@@ -299,3 +299,5 @@
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3972. Reuse the complete signed slab reports with the matching filter norm and sharper arithmetic. Verify all exterior disks and retained shoulders in the fixed B metric without adding a physical refinement.
 
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3800. Derive joint Laurent products with directed coefficient enclosures for the full moving and initial pressure Grams; certify the retained local strips before complete coverage.
+
+2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3824. Complete every marked radial strip and retain the smaller existing bounds elsewhere on the two closed outer pieces.
