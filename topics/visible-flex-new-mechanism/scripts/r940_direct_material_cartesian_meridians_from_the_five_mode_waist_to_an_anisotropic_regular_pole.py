@@ -161,43 +161,35 @@ class Radial:
    result.append(sp.csr_matrix(P))
   return result
 def diag(v):return sp.diags(v,format='csr')
-def metric_profiles(ref,x,rho,second=False):
+def metric_profiles(ref,x,rho):
  inside=rho<0
  degrees=ref.cfg.get('extra_metric_degrees',[])
- H=np.zeros((len(x),4+len(degrees)));Hx=H.copy();Hxx=H.copy()
+ H=np.zeros((len(x),4+len(degrees)));Hx=H.copy()
  def step(z):
-  out=np.zeros_like(z);der=out.copy();sec=out.copy();out[z>=1]=1.
+  out=np.zeros_like(z);der=out.copy();out[z>=1]=1.
   mask=(z>0)&(z<1);q=z[mask]
   a=np.exp(-1/q);b=np.exp(-1/(1-q));s=a/(a+b)
-  D=q**-2+(1-q)**-2
-  out[mask]=s;der[mask]=s*(1-s)*D
-  sec[mask]=s*(1-s)*((1-2*s)*D*D-2/q**3+2/(1-q)**3)
-  return out,der,sec
+  out[mask]=s;der[mask]=s*(1-s)*(q**-2+(1-q)**-2)
+  return out,der
  xx=x[inside]
  for j,(center,width) in enumerate(ref.cfg['metric_profiles']):
   z=(xx-center)/width;mask=abs(z)<1;u=z[mask];value=np.exp(1-1/(1-u*u))
-  vals=np.zeros_like(xx);ders=vals.copy();secs=vals.copy();vals[mask]=value
-  lp=-2*u/(width*(1-u*u)**2)
-  lpp=-2*(1+3*u*u)/(width**2*(1-u*u)**3)
-  ders[mask]=value*lp;secs[mask]=value*(lp*lp+lpp)
-  H[inside,j]=vals;Hx[inside,j]=ders;Hxx[inside,j]=secs
- q,dq,ddq=step((xx-.95)/.4)
- H[inside,2]=1-q;Hx[inside,2]=-dq/.4;Hxx[inside,2]=-ddq/.4**2
- t=(ref.L-xx)/ref.cut;q,dq,ddq=step((t-1)/1.8)
+  vals=np.zeros_like(xx);ders=vals.copy();vals[mask]=value
+  ders[mask]=-2*u*value/(width*(1-u*u)**2)
+  H[inside,j]=vals;Hx[inside,j]=ders
+ q,dq=step((xx-.95)/.4);H[inside,2]=1-q;Hx[inside,2]=-dq/.4
+ t=(ref.L-xx)/ref.cut;q,dq=step((t-1)/1.8)
  H[inside,-1]=t*t*(1-q);Hx[inside,-1]=(-2*t*(1-q)+t*t*dq/1.8)/ref.cut
- Hxx[inside,-1]=(2*(1-q)-4*t*dq/1.8-t*t*ddq/1.8**2)/ref.cut**2
- H[~inside,-1]=rho[~inside]**2;Hx[~inside,-1]=-2*rho[~inside]/ref.cut;Hxx[~inside,-1]=2/ref.cut**2
+ H[~inside,-1]=rho[~inside]**2;Hx[~inside,-1]=-2*rho[~inside]/ref.cut
  center,width=ref.cfg['metric_profiles'][0];z=(xx-center)/width
  for j,degree in enumerate(degrees):
   assert isinstance(degree,int) and degree>=1
   coeff=np.zeros(degree+1);coeff[-1]=1.
   p=np.polynomial.chebyshev.chebval(z,coeff)
   dp=np.polynomial.chebyshev.chebval(z,np.polynomial.chebyshev.chebder(coeff))/width
-  ddp=np.polynomial.chebyshev.chebval(z,np.polynomial.chebyshev.chebder(coeff,2))/width**2
   H[inside,3+j]=H[inside,0]*p
   Hx[inside,3+j]=Hx[inside,0]*p+H[inside,0]*dp
-  Hxx[inside,3+j]=Hxx[inside,0]*p+2*Hx[inside,0]*dp+H[inside,0]*ddp
- return (H,Hx,Hxx) if second else (H,Hx)
+ return H,Hx
 
 def frozen_axis(ref,x,rho,fm):
  pars=np.array(fm['parameters']+[fm['h2']],dtype=float)
@@ -333,7 +325,7 @@ class GCSystem:
   maps={}
   for name,kind,dx,dt in [('A','a',0,0),('Ax','a',1,0),('At','a',0,1),
                          ('M','m',0,0),('Mx','m',1,0),('Mt','m',0,1),('N','n',0,0),('Nt','n',0,1),('Nx','n',1,0),('H','h',0,0)]:
-   if name=='Nx' and not any(cfg['regularization']) and not cfg.get('cofactor_gauss'):
+   if name=='Nx' and not any(cfg['regularization']):
     maps[name]=sp.csr_matrix((self.nsites,self.nv));continue
    blocks=[]
    for k,n,D,sl in self.fields:
@@ -618,135 +610,6 @@ class GCSystem:
    rows.append(row)
   log('GC_RESIDUAL_MODES',stage=label,blocks=rows)
 
-def cofactor3(B):
- return np.stack((B[2],-B[1],B[0]))
-def symdot3(A,B):return A[0]*B[0]+2*A[1]*B[1]+A[2]*B[2]
-def determinant3(B):return B[0]*B[2]-B[1]*B[1]
-def calibrated_shape(B,K,Bx=None,Kx=None,Bt=None,Btt=None):
- C=cofactor3(B);d=determinant3(B);S=symdot3(B,B);E=K-d
- D=S*S+4*d*E
- with np.errstate(invalid='ignore',divide='ignore'):
-  root=np.sqrt(D);lam=2*E/(S+root);P=B+lam*C;CP=cofactor3(P)
-  den=symdot3(CP,C)
-  def derivative(V,Kv):
-   U=V+lam*cofactor3(V)
-   lv=(Kv-symdot3(CP,U))/den
-   return U+C*lv,lv
-  Px=None;Pt=None;Ptt=None
-  if Bx is not None:Px,_=derivative(Bx,Kx)
-  if Bt is not None:
-   Pt,lt=derivative(Bt,0.)
-   if Btt is not None:
-    V=Btt+lam*cofactor3(Btt)+2*lt*cofactor3(Bt)
-    ltt=-(symdot3(CP,V)+2*determinant3(Pt))/den
-    Ptt=V+C*ltt
- return P,Px,Pt,Ptt
-
-BasicGCSystem=GCSystem
-class CofactorGCSystem(BasicGCSystem):
- def __init__(self,cfg,ref,knots,check=False):
-  assert cfg.get('dynamic_free_axis') and not cfg.get('rational_gauss')
-  super().__init__(cfg,ref,knots,check)
-  gg=ref.geometry(self.x,self.rho);t=gg['t'];alpha,ap,app=ref.angle(t)
-  H,Hx,Hxx=metric_profiles(ref,self.x,self.rho,True)
-  w=np.divide(gg['rx'],gg['r'],out=np.zeros(self.nr),where=gg['r']>0)
-  wx=np.divide(gg['rxx'],gg['r'],out=np.zeros(self.nr),where=gg['r']>0)-w*w
-  kxlin=wx[:,None]*Hx+w[:,None]*Hxx
-  polar=self.rho>=0
-  Rt=np.zeros(self.nr);large=t>=1.e-5
-  Rt[large]=(gg['cos'][large]-gg['R'][large])/t[large]
-  small=~large;tt=t[small];kap=ref.kappa
-  Rt[small]=-kap*kap*tt/3+4*(-kap*ref.a3+kap**4/24)*tt**3/5
-  kxlin[polar]=0.
-  kxlin[polar,-1]=2/ref.cut**2*(np.sin(alpha[polar])*ap[polar]/gg['R'][polar]+gg['cos'][polar]*Rt[polar]/gg['R'][polar]**2)
-  self.K0x=np.repeat(gg['arx']*ap-gg['ar']*app,self.na)
-  def metricmap(V):
-   rows=np.repeat(np.arange(self.nr),len(self.metric_free)+1)
-   cols=np.tile(self.metric_free+[self.hi],self.nr)
-   X=sp.csr_matrix((V.ravel(),(rows,cols)),shape=(self.nr,self.nv))
-   return sp.kron(X,sp.csr_matrix(np.ones((self.na,1))),format='csr')
-  self.HX=metricmap(Hx);self.KXL=metricmap(kxlin)
-  Nx=app*gg['A']/gg['ar']-ap*gg['Ax']/gg['ar']+ap*gg['A']*gg['arx']/gg['ar']**2
-  desired=np.repeat(Nx,self.na)*np.tile(np.cos(self.base_mode*self.theta),self.nr)
-  self.defects['Nx']=desired-self.maps['Nx']@(self.T0@self.linear)
-  self.cof_rr=np.divide(self.v*self.v,self.r*self.r,out=np.zeros(self.nsites),where=self.r>0)
-  self.cof_w=np.divide(self.v,self.r,out=np.zeros(self.nsites),where=self.r>0)
-  self.cof_origin=self.r==0
-
- def pointwise(self,U):
-  ac,m,nc,axc,mx,nxc,at,mt,nt,h,K,Kx=U
-  a2=self.ar*self.ar-self.cof_rr*np.expm1(-2*h)
-  a2=np.where(self.cof_origin,K,a2)
-  with np.errstate(invalid='ignore',divide='ignore'):
-   ba=np.sqrt(a2);bn=K/ba;bax=-self.cof_w*(ba-bn)
-   bnx=(Kx-bn*bax)/ba
-   bax=np.where(self.cof_origin,0.,bax);bnx=np.where(self.cof_origin,0.,bnx)
-   B=np.stack((ba+ac,m,bn+nc))
-   Bx=np.stack((bax+axc,mx,bnx+nxc));Bt=np.stack((at,mt,nt))
-   P,Px,Pt,_=calibrated_shape(B,K,Bx,Kx,Bt)
-   speed=np.exp(h)
-   f0=self.r*Px[0]+self.v*(P[0]-P[2])-speed*Pt[1]
-   f1=self.r*Px[1]+2*self.v*P[1]-speed*Pt[2]
-  return np.concatenate((np.stack((f0,f1)),P),axis=0),Pt
-
- def values(self,z,jac=False):
-  if self.cfg.get('free_amplitude'):self.e=float(self.control@z)
-  if jac:u,T=self.full(z,True)
-  else:u=self.full(z)
-  P=self.maps;d=self.defects;e=self.e
-  names=['A','M','N','Ax','Mx','Nx','At','Mt','Nt']
-  U=[P[name]@u+e*d[name] for name in names]
-  h=P['H']@u;hx=self.HX@u;eh=np.exp(-2*h);kb=self.kr+self.KL@u;kxb=self.K0x+self.KXL@u
-  K=eh*kb;Kx=eh*(kxb-2*hx*kb)
-  U=np.stack(U+[h,K,Kx])
-  V,Pt=self.pointwise(U);a,m,n=V[2:]
-  gs=1/(1+self.ar*self.ar);f2=a*n-m*m-K
-  residual=np.r_[self.scale*V[0],self.scale*V[1],gs*f2]
-  disc=np.sqrt((a-n)**2+4*m*m);lp=(a+n+disc)/2;lm=(a+n-disc)/2
-  curv=np.maximum(abs(lp),abs(lm))
-  stats=dict(peak=float(abs(residual).max()),rms=float(np.sqrt(np.mean(residual**2))),
-             codazzi_peak=float(abs(residual[:2*self.nsites]).max()),gauss_peak=float(abs(gs*f2).max()),
-             amin=float(a.min()),curvature=float(curv.max()),hmax=float(abs(h).max()),
-             control=float(self.control@z),pole_mean=float(np.sqrt(1/self.ref.q**2+2*self.ref.C**2*u[self.hi])+u[self.a0]),
-             pole_anisotropy=float(z[self.nu]) if self.base_mode==2 else 0.,leading_mode_coefficient=float(z[self.nu]),
-             polar_metric_parameter=float(u[self.hi]),metric_parameters=[float(u[j]) for j in self.metric_free],
-             cofactor_gauss=True,axis_min_squared=float(np.nanmin(self.ar*self.ar-self.cof_rr*np.expm1(-2*h))))
-  cache=(a,m,n,Pt[0],Pt[1],Pt[2],h,K,lp,lm)
-  if not jac:return residual,stats,cache
-  DK=diag(eh)@(self.KL-2*diag(kb)@P['H'])
-  DKx=diag(eh)@(self.KXL-2*diag(kb)@self.HX-2*diag(hx)@self.KL-2*diag(kxb-2*hx*kb)@P['H'])
-  inputmaps=[P[name] for name in names]+[P['H'],DK,DKx]
-  coeff=np.empty((5,len(U),self.nsites));eps=1.e-30
-  for j in range(len(U)):
-   pert=U.astype(complex);pert[j]+=1j*eps
-   coeff[:,j]=np.imag(self.pointwise(pert)[0])/eps
-  del pert
-  derivatives=[]
-  for b in range(5 if np.any(curv>self.cfg['curvature_soft']) else 2):
-   row=sp.csr_matrix((self.nsites,self.nv))
-   for j,mat in enumerate(inputmaps):
-    if mat.nnz:row=row+diag(coeff[b,j])@mat
-   row=row@T
-   if self.cfg.get('free_amplitude'):
-    de=sum(coeff[b,j]*d[name] for j,name in enumerate(names))
-    row=row+sp.csr_matrix(de[:,None])@sp.csr_matrix(self.control[None,:])
-   derivatives.append(row)
-  del coeff,inputmaps,DK,DKx,U
-  J=sp.vstack([diag(self.scale)@derivatives[0],diag(self.scale)@derivatives[1],sp.csr_matrix((self.nsites,self.nz))],format='csr')
-  active=curv>self.cfg['curvature_soft']
-  if active.any():
-   ia=np.flatnonzero(active);choose=abs(lp[ia])>=abs(lm[ia]);lam=np.where(choose,lp[ia],lm[ia])
-   diff=a[ia]-n[ia];dd=np.maximum(np.sqrt(diff*diff+4*m[ia]*m[ia]),1.e-14);sign=np.where(choose,1.,-1.)
-   u2=(1+sign*diff/dd)/2;v2=1-u2;uv=sign*m[ia]/dd
-   CJ=diag(np.sign(lam))@(diag(u2)@derivatives[2][ia]+2*diag(uv)@derivatives[3][ia]+diag(v2)@derivatives[4][ia])
-   cr=abs(lam)-self.cfg['curvature_soft']
-  else:CJ=sp.csr_matrix((0,self.nz));cr=np.zeros(0)
-  return residual,stats,cache,J,T,CJ,cr
-
-def GCSystem(cfg,ref,knots,check=False):
- return CofactorGCSystem(cfg,ref,knots,check) if cfg.get('cofactor_gauss') else BasicGCSystem(cfg,ref,knots,check)
-
-
 class FrameRecovery:
  def __init__(self,system,z,ntheta):
   self.sys=system;self.ref=system.ref;self.theta=np.linspace(0.,pi/system.base_mode,ntheta)
@@ -816,10 +679,6 @@ class FrameRecovery:
     m+=val*np.sin(w*th);mt+=w*val*np.cos(w*th);mtt-=w*w*val*np.sin(w*th)
    elif kind=='n':
     nn+=val*np.cos(w*th);nt-=w*val*np.sin(w*th);ntt-=w*w*val*np.cos(w*th)
-  if self.sys.cfg.get('cofactor_gauss'):
-   K=kr if self.sys.axis_base or self.sys.dynamic_free_axis else np.exp(-2*h)*(kr+KL)
-   P,_,Pt,Ptt=calibrated_shape(np.stack((a,m,nn)),K,Bt=np.stack((at,mt,nt)),Btt=np.stack((att,mtt,ntt)))
-   a,m,nn=P;mt=Pt[1];nt=Pt[2];mtt=Ptt[1];ntt=Ptt[2]
   return a,m,nn,mt,nt,mtt,ntt,r,speed,speedp
  def rhs(self,t,Y,pole):
   Z=Y.reshape(3,4,self.nt,3);out=np.zeros_like(Z)
@@ -877,7 +736,7 @@ class FrameRecovery:
   ps=solve_ivp(lambda t,y:self.rhs(t,y,True),[0.,1.],Z.ravel(),method='DOP853',
       rtol=cfg['ode_rtol'],atol=cfg['ode_atol'],max_step=.025,t_eval=pgrid)
   assert ps.success
-  xgrid=np.unique(np.r_[np.linspace(0.,ref.X,cfg['recovery_radial']),self.sys.knots,([cfg['material_marker']['x']] if cfg.get('material_marker') else []),
+  xgrid=np.unique(np.r_[np.linspace(0.,ref.X,cfg['recovery_radial']),self.sys.knots,cfg.get('recovery_extra_x',[]),
                          *[b+cfg['ramp']*np.linspace(-.6,.6,31) for b in ref.breaks]])[::-1]
   xgrid=xgrid[(xgrid>=0)&(xgrid<=ref.X)]
   xs=solve_ivp(lambda t,y:self.rhs(t,y,False),[ref.X,0.],ps.y[:,-1],method='DOP853',
@@ -1018,20 +877,6 @@ def angular_spectrum(ref):
   rows.append(row);log('ANGULAR_SPECTRUM',**row)
  return rows
 
-def cofactor_algebra_gate():
- B=np.array([[0.,.7,1.2,1.],[.8,.2,-.3,.0],[-.5,-.4,1.7,.0]])
- K=determinant3(B)+np.array([.001,-.002,.003,-.004])
- V=np.array([[.3,-.2,.2,.4],[-.1,.4,.1,.3],[.2,.1,-.3,.2]])
- W=np.array([[-.2,.3,.1,-.1],[.2,.2,-.2,.1],[.1,-.2,.3,.2]])
- P,_,Pt,Ptt=calibrated_shape(B,K,Bt=V,Btt=W)
- ep=2.e-5
- plus=calibrated_shape(B+ep*V+.5*ep*ep*W,K)[0]
- minus=calibrated_shape(B-ep*V+.5*ep*ep*W,K)[0]
- first=float(abs((plus-minus)/(2*ep)-Pt).max())
- second=float(abs((plus+minus-2*P)/(ep*ep)-Ptt).max())
- gauss=float(abs(determinant3(P)-K).max())
- log('COFACTOR_ALGEBRA_GATE',gauss=gauss,first=first,second=second,zero_a=float(P[0,0]),parabolic_input=True)
- assert gauss<2.e-14 and first<2.e-8 and second<1.e-5
 
 class MeridianChord:
  """An adjoint for actual radii on two mirror meridians, away from the closing collar."""
@@ -1046,17 +891,13 @@ class MeridianChord:
   half=.5*np.diff(breaks);center=.5*(breaks[1:]+breaks[:-1])
   self.t=(center[:,None]+half[:,None]*nodes).ravel();self.weights=(half[:,None]*weights).ravel()
   pole=self.t<ref.cut;self.px=np.where(pole,0.,ref.L-self.t);self.rho=np.where(pole,self.t/ref.cut,-1.)
-  self.geom=ref.geometry(self.px,self.rho);N=len(self.t);blocks=[[],[]];ablocks=[[],[]]
+  self.geom=ref.geometry(self.px,self.rho);N=len(self.t);blocks=[[],[]]
   for kind,n,D,sl in system.fields:
    P=D.evaluate(self.px,self.rho)[0] if kind=='n' else sp.csr_matrix((N,D.n))
    blocks[0].append(P);blocks[1].append(P*((-1.)**n) if kind=='n' else P)
-   A=D.evaluate(self.px,self.rho)[0] if kind=='a' else sp.csr_matrix((N,D.n))
-   ablocks[0].append(A);ablocks[1].append(A*((-1.)**n) if kind=='a' else A)
   self.PN=[sp.hstack(b,format='csr') for b in blocks]
-  self.PA=[sp.hstack(b,format='csr') for b in ablocks]
   linear=system.T0@system.linear
   self.dN=[self.geom['N']-self.PN[0]@linear,-self.geom['N']-self.PN[1]@linear]
-  self.dA=[self.geom['A']-self.PA[0]@linear,-self.geom['A']-self.PA[1]@linear]
   H,Hx=metric_profiles(ref,self.px,self.rho);cols=system.metric_free+[system.hi]
   def embed(v):
    Q=sp.csr_matrix((v.ravel(),(np.repeat(np.arange(N),len(cols)),np.tile(cols,N))),shape=(N,system.nv))
@@ -1069,8 +910,11 @@ class MeridianChord:
    signs=np.array([1.,-1.])
    def rhs(t,Y):
     pole=t<ref.cut;coordinate=t/ref.cut if pole else ref.L-t
-    shape=frame.shape(coordinate,pole);n=shape[2]
-    speed=abs(shape[8])/(ref.cut if pole else 1.)
+    values,ar,kr,KL,h,r,s,sx=frame.scalar(coordinate,pole)
+    n=np.full(2,kr/ar)
+    for value,(kind,mode,D,sl) in zip(values,system.fields):
+     if kind=='n':n+=value*signs**mode
+    speed=np.exp(h)
     return np.r_[speed*n,speed*np.cos(Y[:2]),speed*np.sin(Y[:2])]
    sol=solve_ivp(rhs,[0.,self.end],np.zeros(6),method='DOP853',rtol=4.e-14,atol=3.e-16,max_step=.004,dense_output=True)
    assert sol.success
@@ -1086,33 +930,16 @@ class MeridianChord:
   DA=diag(self.geom['rx']**2*eh/(self.geom['r']**2*ba))@self.PH
   DN=diag(1/ba)@DK-diag(bn/ba)@DA
   nn=np.column_stack([bn+P@u+system.e*d for P,d in zip(self.PN,self.dN)])
-  aa=np.column_stack([ba+P@u+system.e*d for P,d in zip(self.PA,self.dA)])
-  ca=np.zeros_like(nn);cn=np.ones_like(nn);ck=np.zeros_like(nn)
-  if system.cfg.get('cofactor_gauss'):
-   raw=np.stack((aa,np.zeros_like(aa),nn))
-   cal=calibrated_shape(raw,kk[:,None])[0]
-   aphys=cal[0];nphys=cal[2];C=cofactor3(raw)
-   den=symdot3(cofactor3(cal),C)
-   E=kk[:,None]-aa*nn;S=aa*aa+nn*nn
-   lam=2*E/(S+np.sqrt(S*S+4*aa*nn*E))
-   ca=lam-aa*(nphys+aphys*lam)/den
-   cn=1-aa*(nphys*lam+aphys)/den
-   ck=aa/den
-   nn=nphys
   Y=self.last['solution'].sol(self.t);psi=Y[:2].T;Q=self.last['end'][None,4:6]-Y[4:6].T
   speed=np.exp(h);wn=-self.weights[:,None]*speed[:,None]*Q
   wh=self.weights[:,None]*speed[:,None]*(np.cos(psi)-nn*Q)
-  row=np.asarray((wh[:,0]-wh[:,1])@self.PH).ravel();ed=0.
-  for j,sgn in enumerate([1.,-1.]):
-   Dphys=diag(ca[:,j])@(self.PA[j]+DA)+diag(cn[:,j])@(self.PN[j]+DN)+diag(ck[:,j])@DK
-   row+=sgn*np.asarray(wn[:,j]@Dphys).ravel()
-   ed+=sgn*(wn[:,j]@(ca[:,j]*self.dA[j]+cn[:,j]*self.dN[j]))
-  gradient=np.asarray(row@T).ravel()+ed*system.control
+  row=np.asarray((wh[:,0]-wh[:,1])@self.PH).ravel()
+  row+=np.asarray(wn[:,0]@(self.PN[0]+DN)-wn[:,1]@(self.PN[1]+DN)).ravel()
+  gradient=np.asarray(row@T).ravel()+(wn[:,0]@self.dN[0]-wn[:,1]@self.dN[1])*system.control
   return value,self.sign*gradient
 
 def main():
  cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(parents=True,exist_ok=True)
- if cfg.get('cofactor_gauss'):cofactor_algebra_gate()
  ref=Reference(cfg)
  log('RESOURCE_LIMIT',physical_memory_mb=int(os.sysconf('SC_PAGE_SIZE')*os.sysconf('SC_PHYS_PAGES')/1048576),
      cgroup_memory=Path('/sys/fs/cgroup/memory.max').read_text().strip() if Path('/sys/fs/cgroup/memory.max').exists() else None)

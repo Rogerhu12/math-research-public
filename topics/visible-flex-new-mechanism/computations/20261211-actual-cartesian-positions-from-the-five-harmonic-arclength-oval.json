@@ -5,7 +5,7 @@
  "pole_intervals": 41,
  "pole_terms": 10,
  "harmonics": 28,
- "angles": 81,
+ "angles": 97,
  "offsets": [
   0,
   0.173,
@@ -40,7 +40,7 @@
   0.27,
   0.34
  ],
- "iterations": 28,
+ "iterations": 36,
  "damping": 1e-8,
  "tolerance": 2e-8,
  "advance_tolerance": 0.0002,
@@ -55,7 +55,7 @@
  "recovery_radial": 501,
  "ode_rtol": 1e-11,
  "ode_atol": 1e-13,
- "purpose": "Continue the actual two-meridian radius difference after exact cofactor Gauss calibration. Its adjoint includes the derivatives of the calibrated n with respect to raw a,n and K, all metric controls and free amplitude. Verify both full and metric-only marker derivatives and the independent full Cartesian radii before optimizing the true chord. Restore the complete nine-profile .04 state. Passing an exploratory residual gate is not the task's one-ppm completion criterion.",
+ "purpose": "Resume all shape and metric coordinates at the unfinished real chord .0749990492 for target .075. Rebuild the normal operator every three accepted iterations to address the prior tiny line steps. Require the true chord and actual full physical metric diagnostics; no macro-amplitude or one-ppm result is inferred from the scalar target.",
  "ramp_knots": 17,
  "canonical_fit": true,
  "mean_profile_gauge": false,
@@ -172,11 +172,11 @@
  ],
  "restore": {
   "input": "inputs/gc-state-00.npz",
-  "sha": "262f5ca5b8449ac5f648ba8b64536ee1b3aac27687397618f7283c25e2d246d0"
+  "sha": "555b9155d5aa97a697397a219132d378c63de255d1c9b9685832c217489ae71d"
  },
  "normal_solver": "cholmod",
  "dynamic_free_axis": true,
- "normal_rebuild_every": 6,
+ "normal_rebuild_every": 3,
  "max_seconds": 2400,
  "expect_linear_kernel": true,
  "fundamental_mode": 2,
@@ -220,6 +220,5 @@
   0.9
  ],
  "marker_tolerance": 2e-8,
- "marker_weight": 10,
- "cofactor_gauss": true
+ "marker_weight": 10
 }
