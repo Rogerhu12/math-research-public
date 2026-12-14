@@ -1297,7 +1297,7 @@ jobs:
                           p=m+b*np.sin(w)
                       d=physical(P,L,C,A,amp,n,m,w)
                       e=physical(P,L,C,A,np.zeros_like(amp),n,p,w)
-                      v,dv,ah,da,dd=[(z-y)[:,0] for z,y in zip(d,e)]
+                      v,dv,ah,da,dd=[(z-y)[:,0] for z,y in zip(d[:5],e[:5])]
                       Gi=np.linalg.inv(T@tr(T))
                       dg=D@tr(T)[:,None];dg=dg+tr(dg)
                       def repair(h,B,F):
