@@ -296,3 +296,4 @@
 
 - 2026-12-14 19:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md#a-coefficient-field-on-the-real-middle-pose)。十一补同一中姿样条靶，σ=.75工作与两复网89.63543/89.24082/90.02309 ppm；无平滑K样本低至−15.92。均为采样。
 - 2026-12-14 19:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md#checking-the-intrinsic-curvature-of-the-constant-averages)。等权570、12权和真实中姿三种静靶内禀K由二喷重算，复网12权K约−4.08484至7.29192，最大连接校正1.96e−5、总差7.29e−5。无整域断言。
+- 2026-12-14 19:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_fixed_coefficients_along_the_true_middle_and_the_cartesian_steps_of_all_independent_shapes.py)。直接取已存480×4整数样条，σ=.75保持每一姿和两张复网完全相同。工作姿真实位修形、其余钟逐姿重建，另查焦与首径。
