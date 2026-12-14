@@ -163,3 +163,5 @@
 - 2026-12-14. [两完整厚盖全时各定一对内距](results/R940-two-complete-thick-caps-for-the-compressed-B-space-waist-and-their-cross-cap-distance-deficit.md)，新闭初D<3.07，管>.332，材>1.005且去标正。两完整盘均可令第一对标内距恒3.18；第二对标初跨盖路<3.092、末弦>3.108，故此两高度方案仍有>.005谱底。
 
 - 2026-12-14 04:06:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 以完整交替高闭球为输入，改解全域 Gauss–Codazzi；精确消去极点各向异性与度量二喷约束，并积分角向变分核对实际位置度量及腰部二喷连接。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
+
+- 2026-12-14 04:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 C。加 .github/workflows/physical-parallels-on-the-three-mirror-sphere.yml，整球径高两标量直接续幅，独立网同时测谱窗、支撑、焦率及双镜材幅。
