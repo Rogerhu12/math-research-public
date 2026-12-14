@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[横反力的逐带面积价](results/R940-transverse-reaction-on-long-contact-arcs-and-an-area-pressure-bound-without-a-density-assumption.md)。T=I dA−P、P≥0 任奇异，λ=0。全角 ℓ、近端角 z，则 ∫ℓ z dP横≤CM/r²∫ℓ dA。配真实 K 双隙弧分解，压/(面积+M)≤C(Δ/r^(4m+12))^(2/(4m+23))，M=trP。
+
 [全径触长分布的幂界](results/R940-a-power-of-the-area-loss-controls-the-whole-distribution-of-contact-lengths.md)。η=min(1,h/r)，Δ≥c A(h)³ r^(4m+6)η^(4m+20)，m 为宽度喷阶。若开弧正价密度有界且全角离 π，压≤C min(1,(Δ/r^(4m+6))^(1/(2m+13)))。
 
 [全体长接触弧同时的三次价](results/R940-all-long-contact-arcs-together-cost-cubic-area-under-a-single-short-marking.md)。只需 F 为一侧 1-Lip 同胚，免逆图导数。余面积 Δ，任 h>0 全体含长≥h 真弧的滚心所有足并（含球片）面积≤C_h Δ^(1/3)，可任意横向碎裂。双 coarea 又给局部内距余 O(√Δ+弦³)。

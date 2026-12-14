@@ -38,13 +38,13 @@
 
 当前做中球升管的正压力价、纵向受压弧带与全局闭合。
 
+[横反力的逐带面积价](results/R940-transverse-reaction-on-long-contact-arcs-and-an-area-pressure-bound-without-a-density-assumption.md)。T=I dA−P、P≥0 任奇异，λ=0。全角 ℓ、近端角 z，则 ∫ℓ z dP横≤CM/r²∫ℓ dA。配真实 K 双隙弧分解，压/(面积+M)≤C(Δ/r^(4m+12))^(2/(4m+23))，M=trP。
+
 [全径触长分布的幂界](results/R940-a-power-of-the-area-loss-controls-the-whole-distribution-of-contact-lengths.md)。η=min(1,h/r)，Δ≥c A(h)³ r^(4m+6)η^(4m+20)，m 为宽度喷阶。若开弧正价密度有界且全角离 π，压≤C min(1,(Δ/r^(4m+6))^(1/(2m+13)))。
 
 [全体长接触弧同时的三次价](results/R940-all-long-contact-arcs-together-cost-cubic-area-under-a-single-short-marking.md)。只需 F 为一侧 1-Lip 同胚，免逆图导数。余面积 Δ，任 h>0 全体含长≥h 真弧的滚心所有足并（含球片）面积≤C_h Δ^(1/3)，可任意横向碎裂。双 coarea 又给局部内距余 O(√Δ+弦³)。
 
 [压缩接触条的三次面积价](results/R940-the-sharp-cubic-area-cost-of-a-compressed-contact-band-with-a-local-pressure-example.md)。G≤g 只需一侧比较，固定正弧长 A 面积条带材料亏≥c A³。局部尖例为交替挤柱，受力一变亦全平衡，纵向压缩、横向等长，压质量与 A 同阶。
-
-[真等长接触带有相对面积价](results/R940-active-circular-bands-cost-a-definite-fraction-of-their-area-even-for-a-one-sided-metric-comparison.md)。一侧 G≤g 或平滑 G≥g。长≥h 真圆带若纵向等长，局部每条材弧亦 g 测地，Jacobi 宽与三角宽迫总面积亏≥b h^(m+3)/(h²+r²) 倍带面积和，横向任窄亦同。
 
 ## D cap　Bour 环面的共同度量
 
