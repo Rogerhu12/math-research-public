@@ -43,3 +43,24 @@ At fixed $q$ this is affine in the weight vector. On the 480 by 4 grid the progr
 | Twelve weights | 93.36743 | 77.60147 |
 
 With these same twelve weights the grid of 720 by 5 and eight time steps per link gave 94.990244 ppm at independent clock 236 and coordinates $(0,.0763581548)$. At 960 by 6 and twelve steps the peak was 94.579001 ppm at clock 524 and coordinates $(.236,.5121450524)$. These two grids are not nested. In both audits the target at new material labels is evaluated from the same original quarter poses and the same coefficients, irrespective of the test time mesh. The scatter of the peaks is a sampling observation. No interval upper bound, strict optimality or fixed-input convergence follows. The new tensor has continuous curvature by the [affine construction](../results/R940-the-intrinsic-curvature-of-the-fixed-quarter-clock-comparison-jumps-at-three-material-seams.md#a-local-rule-for-changing-the-target).
+## A coefficient field on the real middle pose
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/da03f982c61acb8a30b7c55f9c6dcf335075fb3c/topics/visible-flex-new-mechanism/scripts/r940_a_symmetric_tensor_spline_on_the_actual_middle_with_intrinsic_curvature_and_full_clock_audits.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/da03f982c61acb8a30b7c55f9c6dcf335075fb3c/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49376425417](https://github.com/Rogerhu12/math-research-public/actions/runs/49376425417), job 151962935789. Archive 16803125416 SHA-256 155472fdddc4f7487ac0c45edee240efc5730c7eedf2a2b7adda7126cb14b352. The material-spline.npz SHA-256 is f508bb0f6667f012e10efa302329d2f9dcd2a2a3ca60f38aafb19f8bac51e3a3, control digest 64c4c9ba6dd58fc55c66f54c5e64c39e65ba34d2f0844ae086340ae20cfa9a66.
+
+Use the eleven changes throughout. On 480 angular intervals and four samples per radial span evaluate the guarded center of 570 quarter-clock forms. Lift it to one symmetric field along $Y$, the real middle surface. If $W$ whitens that center, put $Q=dY\,W$, $B=Q^TQ$, $Z=QB^{-1}$ and $S=Z(I-B)Z^T$. Then $Q^T(I+S)Q=I$. Only the tabulated lifting step uses the pointwise center.
+
+Average the reflected entries and quantize the symmetric ambient coefficients at $10^{-12}$. Impose the three reflection parities. For each tested bandwidth $\sigma$ apply a reflected Gaussian filter in the two **index** variables followed by the tensor product of cubic splines in the actual material coordinates. Even entries have zero normal derivative and odd ones have zero value and second normal derivative at a mirror. Beyond $v=.86$ use a quintic cutoff ending at $.975$, with the stored scalar horizontal block and zero last entry as the limiting correction. The resulting comparison is
+$$
+              H_\sigma=dY^T(I+S_\sigma)dY.
+$$
+We reuse **one** array and one spline for each row across every check. Compute intrinsic curvature from the [coefficient field formula](../results/R940-a-single-ambient-coefficient-field-for-a-fixed-metric-without-the-seam-jump.md) in the same pointwise frozen tangent frame. With zero correction the script compares it to the actual middle shape operator. These diagnostics do not prove uniform positivity or a curvature bound.
+
+| $\sigma$ | $480,4,4$ | $720,5,8$ | $960,6,12$ | sampled minimum $K$ over these checks | sampled maximum $K$ |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 74.98557 | 88.63319 | 97.30656 | -15.92491 | 8.18842 |
+| 0.75 | 89.63543 | 89.24082 | 90.02309 | -7.25168 | 7.36929 |
+| 1.5 | 97.57244 | 99.91013 | 96.12343 | -5.93730 | 7.44591 |
+| 3 | 103.62556 | 104.27724 | 103.71166 | -5.63708 | 7.39205 |
+| 6 | 113.21351 | 114.58690 | 113.57272 | -4.75123 | 7.29004 |
+
+The first three data columns give the largest sampled relative spectral errors in ppm. The grid triples are angular intervals, subdivisions per radial span and subdivisions per time link. Mirror symmetry supplies the reflected half. Unsmoothing leaves a poor curvature sample at $v=.00075$ and an error near $97.31$ ppm on the last grid. The $.75$ field has three sampled peaks below the [constant-weight lower bound](../results/R940-fifteen-physical-directions-separate-the-full-continuous-convex-hull-of-pose-metrics.md). The meshes differ and are not nested. No all-label improvement or convergence of a physical solver follows from this comparison.
