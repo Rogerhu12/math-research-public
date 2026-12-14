@@ -1,8 +1,8 @@
-name: Fit all labels at true interior times with every endpoint open
+name: Locate the time and angle orders needed in the physical corrections
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_full_label_forces_at_true_times_on_every_independent_quartic_position_and_the_recovered_metric.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_time_and_longitude_frequencies_of_the_metric_pressure_on_all_sixteen_corrected_physical_pieces.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -35,7 +35,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_full_label_forces_at_true_times_on_every_independent_quartic_position_and_the_recovered_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_time_and_longitude_frequencies_of_the_metric_pressure_on_all_sixteen_corrected_physical_pieces.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -141,7 +141,7 @@ jobs:
       - name: Price all contacts against coupled quarter and midpoint positions
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_full_label_forces_at_true_times_on_every_independent_quartic_position_and_the_recovered_metric.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_time_and_longitude_frequencies_of_the_metric_pressure_on_all_sixteen_corrected_physical_pieces.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           python - <<'PY'
           from pathlib import Path

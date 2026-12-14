@@ -307,3 +307,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 11:19:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。初次全四边真实弧边值配准，细网边误5.366、内盘>5600 ppm。
 
 - 2026-12-14 11:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 B。将两只各自刚动的真实初支撑帽、两条负曲率双端 Cauchy 桥一并接入全纬大盘。初径<2.002、全时管>.201，帽心弦差给同刻材>.657，面积/曲率荷/标距仍固定。一个正宽负领包住新共g盘，单余盘全谱待解。
+
+- 2026-12-14 11:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [全运动物理误差的时角谱](scripts/r940_time_and_longitude_frequencies_of_the_metric_pressure_on_all_sixteen_corrected_physical_pieces.py)。在四条径带逐个独立真运动片分解实际相对误差，选下一层定位空间。
