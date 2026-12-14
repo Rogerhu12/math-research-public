@@ -281,3 +281,50 @@ Use the [eight fields in the third modification of region 111](../results/R940-s
 At $c=120$ interpret the two sides **piecewise**. Use side zero on $x\le120$ and side one on $x\ge120$. For angular exponent $k$ the second vector is exactly $(-1)^k$ times the first at the same time. Since $B$ is even, the weighted angular spline at $240-x$ is $(-1)^k$ times that at $x$. The two formulas thus represent one and the same spline crossing the central material angle with continuous two-jets. The code evaluates the appropriate side on each physical panel.
 
 The full two-sign curvature checks at radius $.298749$ and movement checks at $.00014$ pass in all four regions. The first row fails to certify $(52,76),(53,76)$ even at 77 ppm, so discard it. The second row has only $(100,78)$ above 76.2 ppm at the tested levels. The two last rows permit direct changes to the [seven-region physical table](../results/R940-seven-simultaneous-changes-of-real-position-on-the-thick-142-link-motion.md#angular-products-and-a-verified-endpoint-change) without overlapping any of its supports. The row at 110 passes on 40 pairs in 79 angular boxes and 1143 radial tests to time depth eight. The row at 120 passes on 20 pairs in 35 angular boxes and 254 radial tests to time depth eight. Their initial position changes from the original 79 ppm field are below $7\cdot10^{-8}$ and $8\cdot10^{-9}$, respectively, by the same six-coefficient radial bound. Thus the two changes together preserve $D_0<2.9864602$ and all three mirror histories. They remove both remaining exterior pairs above 76 ppm from the seven-region calculation. On their new physical positions the stronger 75.75 ppm threshold has only $(110,60),(111,60)$ left unchecked in these two regions.
+
+## Sixteen disjoint changes and a three-cell angular quintic
+
+**Interval result.** Keep the [76.4 ppm seven-region motion](../results/R940-seven-simultaneous-changes-of-real-position-on-the-thick-142-link-motion.md#angular-products-and-a-verified-endpoint-change) and the two exterior corrections at 110 and 120 in the preceding section. Add seven more real position fields. A single smooth comparison on the resulting closed motion has relative spectral error below **75.75 ppm on 12218 closed cell pairs out of 12240**, below **76.4 ppm throughout**. This is a statement on the full time intervals. The previous $D_0<2.9864602$, reach at least $.298749$ and simultaneous $\delta_{\rm mat}>.30018D_0$, $\delta_{\rm E}>0$ still hold.
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/b9deb7491fc11a8d9e45072adc9c1d977a979cf9/topics/visible-flex-new-mechanism/scripts/r940_seven_short_angular_intervals_and_a_three_cell_quintic_on_the_full_physical_motion.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/b9deb7491fc11a8d9e45072adc9c1d977a979cf9/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49298547906](https://github.com/Rogerhu12/math-research-public/actions/runs/49298547906), job 151684374432. Archive 16759181838 SHA-256 686bb32ccf54326be44fda9f1c12a33c01dce483873cd9b1d0fe81b4a1f61436.
+
+Use exactly the eight fields and time histories of the preceding section with these parameters $(c,w,l,a,b,r)$. The last row rechecks precisely the same 27 records as the seven-region result. Do not add it twice.
+
+| Parameters | Angular pairs $j$ | Radial cells | Pairs |
+|---|---|---|---:|
+| $(16,2,59,61,62,64)$ | $[12,20)$ | $[59,64)$ | 40 |
+| $(44,2,58,60,61,63)$ | $[40,48)$ | $[58,63)$ | 40 |
+| $(49,2,30,32,33,35)$ | $[45,53)$ | $[30,35)$ | 40 |
+| $(66,3,74,76,77,79)$ | $[61,71)$ | $[74,79)$ | 50 |
+| $(103,2,74,76,77,79)$ | $[102,105)$ | $[74,79)$ | 15 |
+| $(104,2,69,71,72,73)$ | $[100,108)$ | $[69,73)$ | 32 |
+| $(117,1,59,61,62,64)$ | $[114,120)$ | $[59,64)$ | 30 |
+| $(111,4,73,76,77,79)$ | $[105,117)$ | $[73,79)$ | 72 |
+
+For $c=103$ the angular support between the two existing fields at 97 and 111 has width only three cells. Replace the angular spline of exponent $k$ multiplying $P_n$ by two quintic pieces. Take $x$ to be the actual side coordinate, $d=-1$ on $[102,103]$ and $d=2$ on $[103,105]$, $y=(x-103)/d$, $C_0=150$, $C_{n>0}=2$. In order $k=0,1,2$ use
+$$
+1-10y^3+15y^4-6y^5,\quad
+d(y-6y^3+8y^4-3y^5)/C_n,\quad
+d^2(y^2-3y^3+3y^4-y^5)/(2C_n).
+$$
+At $x=103$ these have matching two-jets on the two sides, with outer two-jets zero. All sixteen open supports are disjoint. The higher angular coefficients are included in the enclosures. For example, the geometry routine affine_angle retains the first four local powers and separately encloses the entire residual polynomial on the normalized angle interval for inclusion in every angular Bernstein coefficient. The metric test uses the true position derivatives in the same local polynomials.
+
+| $c$ | Records | chosen-$c$.json SHA-256 | support-$c$.json SHA-256 |
+|---:|---:|---|---|
+| 16 | 2 | 1d8f299869bcd38e799d79e39010006a9deb4a58ebbc00112c8213c6d97be507 | dc7aa9d092bfe5157fe771da9688d2516c7e991b8f4f2906ef564b233be2c5f2 |
+| 44 | 10 | beaf0818af6d3a63448d340812e3f9923c0faf09fa807f052487411c10500ed3 | d4f716aa98e8f80b2da7c7b62853833b53a6eb75c6bc33241ca884e1760e2701 |
+| 49 | 2 | c00d123671e9de4184d63ecfdc9a2d9a4c0fd4ec6b265bb84c1096e253031594 | f4057b01ec8dc6c48cfd9db711eec3c19438531ee639cd236bbe26e993d68695 |
+| 66 | 3 | f5c1ee16081bcf3b63e3813b68ce4746663480b2e55f7e19b3314b12125999d6 | 751a13c9e7b70ef196177194578f745ebd5e805b1cf900ad9451939276a8b84d |
+| 103 | 9 | a165279ddc0186199696a5da47e1d01fe17de38dc9a65edc2d1f6ea4f5cbcee4 | 01cd034072612cd73afbc50665d91ba542489e2cc7bb7b93280c042ef57e0b24 |
+| 104 | 4 | 6579a7d1881f987574cde879a6085b972ab165087f11575a750a39aefb42a065 | c8f771a3c3091e1e90cfa0b831afb92fa1af4ce065964316acb8f3f815aae73b |
+| 117 | 1 | 7b71f2e487959ae7af99a54e79081a68acda4b6495fd10140851ec0c5f12dbfa | 1df29e3f97d9a5b563ad612aa860fb089a5432d57e3649f5bd83911222151a4d |
+| 111 | 27 | 5dbcddfaec5f401468ba26cc603b3e9adbfda195c4b2821ac7291f5cd2b06a9e | 9e1f72d1fb169286fee3cc94d7d5a51473f445da91aff0488779084136fa222b |
+
+Of these 319 pairs, 313 pass at 75.5 ppm and the other six in region 66 at 75.75 ppm. Together they took 587 angular boxes and 7006 radial tests to maximum time depth ten. The two curvature inequalities and the movement test all passed, with 105954 geometric leaves. The largest initial position bound across these eight rows is below $10^{-7}$. Only one alteration can act at any point. The old diameter estimate and the same geometric proof therefore still apply.
+
+To check the exterior, the [three sublevel tables](https://github.com/Rogerhu12/math-research-public/actions/runs/49279578613) have a total of 45 pairs outside the certified 75.75 ppm level. After removing the original seven supports and the two exterior supports at 110 and 120, the remaining list is
+$$
+(15,61),(16,61),(44,60),(48,32),(49,32),(62,76),(68,76),
+(69,76),(102,76),(103,76),(104,71),(117,61),(118,61).
+$$
+The seven new regions cover this list. Hence the 11561 unchanged pairs outside the 679 altered pairs pass at 75.75 ppm. Inside them, the only exceptions to this stronger level are sixteen pairs in the retained 72-pair region at 55, four in the retained 60-pair region at 97 and the two at $(110,60),(111,60)$ in the exterior correction at 110. Their weaker comparisons are valid at 76.4 ppm or better. As in the seven-region proof cover the closed stronger set first and allow weaker comparisons only off that set, then interpolate the comparison tensors by a smooth partition. The counts concern validated upper bounds, without claiming lower bounds at the twenty-two exceptions.

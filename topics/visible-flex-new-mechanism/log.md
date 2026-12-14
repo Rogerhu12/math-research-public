@@ -429,3 +429,4 @@
 - 2026-12-14 13:48:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。49299381180双侧12个实位置记录，95..97整54格<76.1、8570叶几何通过。见 [真实三应变](results/R940-a-physical-displacement-fitted-to-all-three-strains-on-the-high-rectangle.md#correction-on-the-pairs-95-96-and-97)。
 
 - 2026-12-14 13:49:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。受反向接触点推动，纯角再配准改两侧真实时间参数，分层过整支撑。
+- 2026-12-14 13:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [七区实补和三格五次](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md#sixteen-disjoint-changes-and-a-three-cell-angular-quintic)。49298547906 的319对全过75.75，合十六无交区后12218对过75.75，余22仍按76.4；真管和同刻两宏不变。
