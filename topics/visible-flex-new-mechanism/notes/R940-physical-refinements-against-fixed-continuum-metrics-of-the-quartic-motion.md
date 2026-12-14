@@ -25,3 +25,21 @@ The final maximum occurs at clock 358 of the eighth-link grid and coordinates $(
 The repeated 72-pose calculation bounds each step by at most 80 percent of the distance to the first vanishing eigenvalue of any current matrix slack along the proposed direction. Backtracking and a gradient estimate of the Newton decrement are then applied. For the scalar and two deviatoric variables in ppm, the squared Frobenius norm of a symmetric variation equals twice the squared parameter norm. With scaled slacks below $200I$ the gradient one-norm times $100/((1-e)\sqrt{570})$ bounds the decrement. This is used as a floating point stopping indicator. The independent interval result for the three special labels is [here](../results/R940-disjoint-actual-quartic-controls-and-one-spectral-comparison-over-the-entire-motion.md#enclosures-on-the-same-physical-motion-at-three-labels).
 
 Every block now had final indicator below $10^{-7}$, after as many as 70 iterations. The lowest reported margin was .01443448 ppm. The corrected integer positions reached 74.9855656 ppm on the work grid but 83.0370635 ppm at the quarter clocks there. On the finer grid the largest reference error rose to 79.5079192 ppm, and the changed positions again gave 85.3014748 ppm with focus 1.00083856. Numerical solution of the central equation was not the only problem. The [jump obstruction](../results/R940-the-intrinsic-curvature-of-the-fixed-quarter-clock-comparison-jumps-at-three-material-seams.md) ends the exact-immersion route with this fixed metric.
+## Constant weights on the quarter poses
+
+**Numerical diagnostic.** [Source](https://github.com/Rogerhu12/math-research-public/blob/8ce5fb3b5e022b194ec04c750e091ffd4cd47de6/topics/visible-flex-new-mechanism/scripts/r940_minimize_the_true_spectral_peak_of_a_constant_convex_combination_of_quarter_time_metrics.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/8ce5fb3b5e022b194ec04c750e091ffd4cd47de6/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49373951131](https://github.com/Rogerhu12/math-research-public/actions/runs/49373951131), job 151954025170. Archive 16801596561 SHA-256 6dd9d75b9f33fdeead252a86c13bf2a8361f346b0bd743171cc0cd58053a725c. The weights.json SHA-256 is f1140a75d209550c05bf287c22cda1619fa01361575a75015777fb5382c717d4.
+
+Each of 285 weights is shared equally by one true pose and its partner. This includes two occurrences of the symmetric middle. Write $H_i$ for the mean of that pair and $H=\sum w_i H_i$ for nonnegative weights summing to one. In a fixed tangent frame let $T$ be a pose Gram and $v$ a test vector. The condition at sign $\sigma$ and cost $q$ ppm is
+$$
+ \sigma T[v,v]\le(\sigma+q\cdot10^{-6})H[v,v].
+$$
+At fixed $q$ this is affine in the weight vector. On the 480 by 4 grid the program computes each worst true generalized eigendirection relative to the current $H$ over all 570 poses, adds cuts from several labels, and refits the same weights for all labels. It rounds the resulting weights to integers in units of $10^{-10}$ with an exact unit sum. Twelve weights remain positive.
+
+| Comparison | Peak on the quarter grid, ppm | Median over labels of their maxima, ppm |
+|---|---:|---:|
+| Uniform quarter weights | 114.93954 | 83.35011 |
+| Initial and terminal only | 147.69052 | 111.93425 |
+| Symmetric middle only | 119.98296 | 82.58470 |
+| Twelve weights | 93.36743 | 77.60147 |
+
+With these same twelve weights the grid of 720 by 5 and eight time steps per link gave 94.990244 ppm at independent clock 236 and coordinates $(0,.0763581548)$. At 960 by 6 and twelve steps the peak was 94.579001 ppm at clock 524 and coordinates $(.236,.5121450524)$. These two grids are not nested. In both audits the target at new material labels is evaluated from the same original quarter poses and the same coefficients, irrespective of the test time mesh. The scatter of the peaks is a sampling observation. No interval upper bound, strict optimality or fixed-input convergence follows. The new tensor has continuous curvature by the [affine construction](../results/R940-the-intrinsic-curvature-of-the-fixed-quarter-clock-comparison-jumps-at-three-material-seams.md#a-local-rule-for-changing-the-target).
