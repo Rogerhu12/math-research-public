@@ -24,90 +24,11 @@
 
 [整相位循环对称门](results/R940-every-finite-compensated-threefold-phase-on-the-longer-cap-misses-the-required-material-motion.md)：长平台真纬长与外降坡固定时，C3及更高对称全部材相位<1.068329，门≥1.1175；C2宏足限.503051<r<.8835。[真正新尾与272内圈](results/R940-the-genuinely-longer-cap-has-certified-lines-and-complete-two-jets-through-its-reciprocal-impedance-layers.md)已关两模全二喷，r=1.361使纯二模中的单一j2系数exact<1.132134e−6。可释放j3等式，保一核与固定不对称外座；完整非线性g、整时管及冻结精化仍欠。
 
-## C exact jet extension
-
-[整球真实时间](notes/R940-recovering-the-entire-material-clock-from-physical-parallels.md)。自由腰材.30062，23段12阶自由1434 ppm，冻结双十阶靶2315→1456 ppm，两者空间网全时管余量正。
+## C　五姿的连续区间和整时连接
 
 [第十一端对](results/R940-an-exact-large-isometric-noncongruent-pair-on-a-single-thick-sphere-motion.md)实际管>.21245、终材>.6383、同g非全等，正片反号。[切向峰也排除](results/R940-the-focal-bound-closes-the-tangential-exception-for-all-single-rotation-modes.md)旋转中面任单模相反端有初焦界及正片不反号则材幅<.298D。二六混模仍翻号。[第九姿新时段](notes/R940-shared-physical-changes-and-a-continuous-interval-at-the-sixteen-level-ninth-position.md)全五姿及9、27各扩±.00003，分离网全时.99736 ppm、焦.99989。[两同向或四交向](results/R940-two-matching-directions-or-four-crossing-directions-determine-the-optimal-common-metric.md)给最优共同度量相对误差和形变导数，续真实联动。
 
-[真双反弯桥全时厚闭球](results/R940-an-inverse-geodesic-gives-two-moving-metric-bridges-on-the-complete-thick-two-turn-sphere.md)。反设横测地角和弯率，过两段各.646弧度的真桥、镜桥与整腰共g，D初<9.562、整时管>.99、材>3.156，旧交口所有初路>7.4，§6 壁至桥初路<1.254末弦>1.330，余四盘必须改初物。
-
-[凹高芯交口整双桥共度量](results/R940-two-exact-bridges-at-the-changing-junction-of-the-concave-height-sphere.md)。动足间距由2至4.44，长10.50159的上下两正宽桥同完整腰环全时共g，任两足异号心过.995，初段真闭管>.99，四盘仍待共靶与全程管。
-
-[凹高芯实壳绕过动交口的整初短路](results/R940-a-concave-height-profile-gives-a-thick-two-turn-sphere-and-removes-the-shortcut-at-the-changing-junction.md)。任正凹 W 不减平芯真半径。1.85/π 双弯芯两端 .55、交站3.73平顶，初径<9.786，管>.995，材>3.2117>.328D 且像>1.50；两真壁同靶，交站任初路>7.4，超过全向端价7.308。
-
-[一 ppm 近测地从横弧恢复平行架](results/R940-a-parallel-frame-price-for-a-one-ppm-image-of-a-shortest-route-with-only-a-transverse-anchor.md)。不需竖向硬宽或目标测地。短段平展切向均方根偏<.00265，端处横弧各 .05R 即可定竖向，2.5R 与 4R 两腿共付 .112R。R=.99、W=1.65 的新初横长至少需改出 6.450。
-
-[真测地平行架的有限段端价与两种弯肩](results/R940-a-finite-length-projection-loss-with-a-closed-endpoint-cost-for-turning-a-material-wall.md)。任平行架 ρ(t)A(y)，A(1)=4−π。选对侧切作投影，反弯2.15与1.85两套真竖切横测地在 R=.97/.99 需长>6.428/6.561，换初路须另付内在转角。
-
-[大幅双弯的整段同靶负肩](results/R940-smooth-saddle-shoulders-on-a-moving-wall-including-its-straight-intervals-and-fixed-inflections.md)。跨任意共零壁、平直开段和紧支 cutoff，用带 U/(2τ) 阻尼的对称双曲演化，C∞ 侧和 C² 平接。正反大角改量 π−1.5 时真中性壁全弯、对壁共同定号段同接。
-
-[反弯整扇至退化顶的唯一性](results/R940-rigidity-up-to-the-degenerate-top-of-the-reverse-bend-with-a-logarithmic-transverse-modulus.md)。同一反圆弯延至 π/2 时，左与底固定，右与顶全自由，只要 II_sv 正部横向 log-Lip 即整扇锁定。以质量坐标证连续二型的加权能量。
-
-[反弯的整条真实出截与任意多站位姿、全有限喷](results/R940-an-entire-controlled-section-of-the-reverse-circular-bend-with-independent-frame-and-jet-data-at-finitely-many-sites.md)。初芯半径2.1、长4.515、v≤1.15。左与底固定，右实截可任选曲率或挠率整小函数，另一项因果确定。任多非零代数站的位姿与任意有限阶二型喷可独立小控，传递级数必非有理。
-
-[负区紧支修正的真实均匀误差底与两个出口](results/R940-a-uniform-error-floor-and-two-outgoing-traces-for-compact-metric-corrections-in-negative-curvature.md)。单渐近图上 C² 预算 γ 足够小，固定光滑增量 e h 若线性出口不消，真实谱余量至少 c min(e,e²/γ³)，免限频；两出口皆消则一次 O(e²)。反圆弯整扇显式正测试。
-
-[原142段的交换对称标量靶与四时修正](notes/2026-12-14-0148-shared-scalar-metric-and-the-physical-142-piece-tests.md)。同网自由静标量最优95.10 ppm，三次拟合95.38；起点改形仍有移网焦漏。仅数值。
-
-[负区精确双渐近周期元](results/R940-an-exact-two-wave-cell-and-a-global-small-metric-correction-in-negative-curvature.md)。两相交波在隐式快坐标解全二次度量式，有限图册异频共拼。沿两渐近方向同正的 e 增量可一次误 O(e^1.5 L²)、位置 O(eL)、C² 价 O(1/L)。同负区一般误差可共改静靶一次。
-
-[反向 Jacobi 钟与实焦投影](notes/2026-12-14-0136-reverse-Jacobi-clock-and-focal-projections-with-denser-sampling.md)。片41起点谱97→81.83 ppm、样本焦.99532；再压训练峰到64时复核焦1.00412。全时拟合待解。
-
-[全域凸改形、共享静标量与两块四阶焦矩阵](results/R940-a-convex-correction-test-with-one-static-scalar-exact-focal-matrices-and-a-recentered-clock.md)。共同 g′=(1+a)g，反向 Jacobi 钟。两侧 Gram 凸切平面的保守量仅增量平方，焦门逐点无需选方向，任固定非零钟可重定中心继续精化。
-
-[原142法向改形与反材钟](notes/2026-12-14-0130-normal-graph-and-material-clock-trials-on-the-full-spherical-domain.md)。8姿原域RMS均降，终段69中点峰35.8→29.7 ppm，但焦1.00064、位移152微，均超充分窗。续真约束与Jacobi钟。
-
-[原142段的真 Jacobi 材钟与局部二次测试](results/R940-a-local-quadratic-metric-test-and-a-Jacobi-clock-on-the-original-142-piece-motion.md)。Ψ=exp_g(v) 反向计时。只用旧点两喷，|v|≤.0001、‖∇v‖≤.1 时 I+∇v 的 .87 ppm 配真几何窗口即得全域 1 ppm；钟的曲率余可在固定 v 继续精化。
-
-[142整时改形的107微长度窗口](results/R940-a-normal-displacement-window-of-107-millionths-on-the-full-142-piece-motion.md)。新浸球只需落在旧像 .000107 邻域且主率≤1/.2986651，自动嵌入和全管，三镜下同刻材>.30008D₀像正。
-
-[四种有限链的尖锐统一价](results/R940-sharp-tube-release-bounds-for-at-most-four-contacts-in-a-path.md)。真实单母路径至多四弧，最大角 d 下各 j 边的最坏标量价 M_j(d) 由等角给，任角 M₄<min(4,.837507 W)，三弧<min(3,.78125 W)。W=sec(d/2)−1。
-
-[同一解析中球所有触链至多四边](results/R940-a-single-analytic-middle-bounds-every-contact-path-by-four-arcs.md)。4个相邻双号结需8式而仅7状态，零转角用 K=0 与 dK(L)=0。通有解析扰动保大运动胚原门并全排无限链，除可数管径至多三边。所有精确姿可既升管又全伸且任小有限 p 价。
-
-[共端四阶内禀锁](results/R940-an-intrinsic-fourth-order-junction-condition-on-a-C11-isometric-image.md)。管径作1，K=−a²∈(−1,0) 双号共端，n,L 为两臂差、和的单位向。必 4a²K_nn+(1+4a²+7a⁴)K_LL+(5a²−1)K_n²/(1+a²)=4a⁴(1+a²)²。三次梯度跳完整计入。
-
-[横反力的逐带面积价](results/R940-transverse-reaction-on-long-contact-arcs-and-an-area-pressure-bound-without-a-density-assumption.md)。T=I dA−P、P≥0 任奇异，λ=0。全角 ℓ、近端角 z，则 ∫ℓ z dP横≤CM/r²∫ℓ dA。配真实 K 双隙弧分解，压/(面积+M)≤C(Δ/r^(4m+12))^(2/(4m+23))，M=trP。
-
-[全径触长分布的幂界](results/R940-a-power-of-the-area-loss-controls-the-whole-distribution-of-contact-lengths.md)。η=min(1,h/r)，Δ≥c A(h)³ r^(4m+6)η^(4m+20)，m 为宽度喷阶。若开弧正价密度有界且全角离 π，压≤C min(1,(Δ/r^(4m+6))^(1/(2m+13)))。
-
-[全体长接触弧同时的三次价](results/R940-all-long-contact-arcs-together-cost-cubic-area-under-a-single-short-marking.md)。只需 F 为一侧 1-Lip 同胚，免逆图导数。余面积 Δ，任 h>0 全体含长≥h 真弧的滚心所有足并（含球片）面积≤C_h Δ^(1/3)，可任意横向碎裂。双 coarea 又给局部内距余 O(√Δ+弦³)。
-
-[压缩接触条的三次面积价](results/R940-the-sharp-cubic-area-cost-of-a-compressed-contact-band-with-a-local-pressure-example.md)。G≤g 只需一侧比较，固定正弧长 A 面积条带材料亏≥c A³。局部尖例为交替挤柱，受力一变亦全平衡，纵向压缩、横向等长，压质量与 A 同阶。
-
-[真等长接触带有相对面积价](results/R940-active-circular-bands-cost-a-definite-fraction-of-their-area-even-for-a-one-sided-metric-comparison.md)。一侧 G≤g 或平滑 G≥g。长≥h 真圆带若纵向等长，局部每条材弧亦 g 测地，Jacobi 宽与三角宽迫总面积亏≥b h^(m+3)/(h²+r²) 倍带面积和，横向任窄亦同。
-
-[中点集中另付对数环价](results/R940-compressing-the-positive-stress-toward-arc-midpoints-costs-logarithmic-transverse-variation.md)。正管径任号 T、λ=0，正质量 P 趋向弧中点时每一道对数壳都需横向变差。得具体 k>0 使 F≤(W−k)P，在管径正下界和全弦约束下有统一严格改进。
-
-[小管正切应力的均值价](results/R940-the-positive-transverse-stress-pays-only-the-mean-circular-price-in-the-small-radius-limit.md)。沿极限柱横向平衡去整弧均值以外各项。任号 T 的正支价从 .000325622 降至 .000217079，外载价不增。零载再用伸缩给全 T 价<.000108528+o(1)，其余正管径有 tan²(x/2)。
-
-[共端反射轴由 K 锁定](results/R940-an-opposite-arc-junction-reflects-the-directed-geodesic-across-the-curvature-gradient.md)。C¹,¹ 真等距极限像上，双号弧共端的公共渐近线必 dK=0 于该切向。有向切线跨角依梯度轴反射，K 及其一阶弧导跨角连续，|K′|=|∇K|/√(1−r²K)。
-
-[双号弧共端的精确夹角](results/R940-at-a-junction-of-opposite-contact-arcs-the-angle-and-the-whole-quadratic-tangent-are-forced.md)。c=r²K∈(−1,1) 连续，则共端必 c≤0，内出两切向 −v·w=(1+c)/(1−c)。整张二阶切图唯一，两半平面各为常二型，交界沿公共渐近线。
-
-[全管径压力预算与积分](results/R940-the-pressure-price-at-every-polynomial-tube-radius-and-two-integrated-bounds.md)。用精确中球的内距及逐对短胚下弦各趋于真值，任 r∈(0,.2987721] 的焦压价≤sec x(r)−1+o(1)，x 由两正弦确定。价格积分<.000677，对数积分≤.002171+.00032565 log(.2/a)。
-
-[单弧两条 Jacobi 检验](results/R940-a-single-saturated-circular-geodesic-forces-a-Jacobi-inequality-and-a-second-equality-test.md)。C¹,¹ 等距像上单个半径 r 真圆测地开放弧已迫 f=K/(1−r²K) 满足 f″+f/r²≤0。若区间取等，再迫 h=∂⊥K/(1−r²K)³ 满足 h″+h/r²=0。
-
-[正管径逐弧精确价格](results/R940-an-exact-price-on-genuine-contact-arcs-at-positive-radius.md)。−1+δ≤r²K<1 下两号真接触弧只许端点钝角相接。每个条件压力逐弧是两端为零的 p，p″+p=σrH，故 F≤(sec(d/2)−1)(‖T‖_*+r‖λ‖)，只记开弧上的载。
-
-[负曲率有隙则两号各为有限测度](results/R940-a-gap-above-the-most-negative-curvature-splits-the-two-focal-pressure-operators-into-finite-measures.md)。1+r²K 有正下界，距离 Hessian 磨化迹分割的过渡重 O(η²)，故每号二阶焦算子本身为有限测度，都能逐球心分解且只压实多足，允许任切应力。 续整压弧与价格。
-
-[移动 U、冻结中球能量与早期局部压力](notes/2026-12-14-0030-index-to-the-physical-U-middle-energy-and-focal-measures.md)。
-
-[平圆唇、滑站铰、扭转双帽及移动 U](notes/2026-12-13-2235-moving-joints-twisting-caps-and-the-travelling-U.md)。
-
-[负带平直口、正腰与厚球全阶喷](notes/2026-12-13-1937-flat-entries-and-positive-annular-interfaces.md)。
-
-[固定幅高阶喷、整圈刚性和单负带角向筛](notes/2026-12-13-1816-fixed-angle-frequency-tests-and-closed-amplitude-jets.md)。
-
-[实幅四至六阶喷和早期腰圈筛选](notes/2026-12-13-1714-fixed-amplitude-jets-and-the-earlier-waist-tests.md)。
-
-[单幅试射、极盘与双相位、早期闭面喷](notes/2026-12-13-1426-from-order-one-shooting-to-the-early-closed-jet-data.md)。
-
-
-第五球冻结114真初面 $g_*=F_0^*e$、$D_0<2.083491$。同腰可达 $t=.1575$，双宏下界 $.10034990/.0155556$；预定 $t=1$ 为 $.637142/.291349$。48469693882/J148890481403 在原6+10时泡与新12个分段真步上再收12个全时物步，87独立时选第11步，三Gram峰 $.0362741\to.0324271$，端 $.029896$，样本焦 $.993412$。整时空三Gram/管及宏终物待齐。原3eda42另物有全管。 [完整物场和固定初g](results/R940-the-fifth-sphere-has-a-macroscopic-equal-perimeter-waist-with-a-working-normal-tube-and-an-intrinsically-admissible-width.md).[Γ20独立物](results/R940-one-unknown-polar-frame-and-pole-give-a-directed-lower-bound-on-the-common-meridian-length-of-the-gamma20-cap.md)。
+[原十七姿及十六段四次连接](notes/R940-paired-and-crossing-material-directions-on-the-seventeen-physical-positions.md)第7段时间控制405.25 ppm、焦1.0415，空间采样。转五姿六插点仍超限。续原十七姿整段加层。[旧接缝、触链和时间试验索引](notes/2026-12-14-index-to-material-contact-bridges-and-the-earlier-time-searches.md)。
 
 ## D cap　Bour 闭环的全局共同度量
 
@@ -173,6 +94,5 @@
 
 
 
-C最新严格材料图与后继形见[第34—40物](./results/R940-the-entire-positive-registered-Gamma20-disk-survives-a-local-focal-repair-and-two-regular-material-shears-move-the-genuine-cap-again.md)，完整共g仍欠。
 
 - [既往开口记录，512 层长肩、真实转场、双格与五姿](notes/2026-12-12-earlier-open-questions-on-long-shoulders-films-and-the-first-five-poses.md)
