@@ -1,22 +1,22 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：ed2136919d0f4320d7a2b8366a8b42ce5b84fca9
+最近读过的提交：fbe2649968fc6c8f625fe5d811715d8d2109da3b
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
-**统一缺口。** 固定秩≥2有理椭圆曲线（或固定有限族），须在无穷不同p处整个通常Sha[p∞]有限。E225的R3301–3313给原符号=c_p×固定一动机行列式，v(c_p)=整Sha长度；仍须无穷c_p≠0。
+**统一缺口。** 固定秩≥2有理椭圆曲线或固定有限族，须无穷不同p处整个通常Sha[p∞]有限。E225的R3301–3313原符号=c_p×固定一动机行列式、v(c_p)=整Sha长度，仍须无穷c_p≠0。
 
-**两原Fermat的直接上界。** R3682、4384–4388令s_q=2+dim Sha(F_q/Q)[p]，原跨系数CW_p给s_q≤v(c_p)。所有首层整角与固定旧域无扭c_m=(f/Ω)^mL_f(ψ̄^m,m)满足v(c_{p+j(p²−1)})+j≥min(p,s_q)；模p⁴全理想仅由j=0,1,2,3生成。任一估值<4即whole usual为0，须两固定曲线至少一条无穷p过界。R3678的h_j正是原逆色前三槽；R3686同一Hesse整P_p及Gaussian四个低阶全迹亦读h₀。
+**原两Fermat的全深固定母列。** R3698把原Rubin二次系数写进不含p的W_q(m)∈K¹：log(W_q(p^{2t}n)/W_q(p^{2t−2}n))≡(288/δ)a_n(f₀)logγ(−p)^{t−1}B′_q(0) modp^{2t}，商余数严格1。所有t超同余等价B′=0；任一失败足够原whole usual有限。W₁₉(1)=W₃₇(1)⁻¹=((3+ω)/(3+ω̄))¹⁴⁴。R3702真满秩固定矩阵每坏p整行含p^{4v_p i}；若全部大惰p坏，同一det分母须≥(3/2+o(1))NlogN。R3710全Weil平均≈X²/log^{1/3}X（差loglog因子），常数依固定行列前缀，未给N→∞预算。
 
-R3666–3674原非中央A单位同样足够；固定旧点Cartier留数及秩三连接给2Cη00 A=[w²]U²sν(O)、U^p=∇、U^{p²}=bw。完整轨的其他非零项不在原槽；R3662野层范数仍读(p−1)vR，R3634原周期v_pr_q(p+1)=1足够。
+R3706可有限整删任意固定split分母集而保非零原乘子，不能免费删所有新素。R4527同一固定splitℓ权2 Serre形式的系数是完整删ℓ母列logℓ，未假定经典或跨pΘ原函数整性。R4531把两源放进一条固定K系数复半径1、系数house≪n^{-1+ε}的F；split分母只在任意指定1 modm及固定例外。惰p的s=min vB′有限时首非整系数n=p^{2s+2}、v=−1，半径p^{-1/((p−1)p^{2s+1})}；两导全零则全整。稀薄支撑未界分母高度。
 
-**原投影已固定。** R4167–4179把两原数位降至固定12维L商的有理λ，λ(J)=−2/9；同一固定超几何卷积只读norm m≤(p+3)/2。R4183整eta核B_j=(2j−1)²K_j，分母单位；R4187两首系数为独立固定有理数对数，但不可略其余尾项。R4191–4199真整G=H_{q,p−1}/p有A_H²F=−ΘG/2；整个权2p原块为分歧二次满环Zp[T_p]、T_p²=p u_p。全格Cartier压回唯一A_H²f₀，R4503又消p⁴壳：u_p U_q/p=a_{p²}(G)/p，精确为单深2球上固定有理函数表R_{q,c(z)}的Fermat商和；两旧色除子互不交，实际旧标签与全和非零仍待控。
+**首位、原格与真有限维形式。** R4191–4199、4503–4507真权2p G的整块为Zp[T_p]，T_p²=pu_p；R4519被动两壳独立校准u_p≡1，整环Zp[√p]。U_q/p=−S*_{q,p²}Q_p(NA)；一球三色横向分量确非零不迫两全和非零。R4392–4400真二次中点的完整BK长度=2vW_q，任意返回边提升可读首位，实际有向V_q,k/p=(q/p)3k/(q−1)·U_q/p。R4511–4515两真wild Artin乘积整降同一level27p²、η²权2秩4非CM块，斜率在(0,1)总和2。R4523真权2p Galois表示经cycl^{1−p}扭模(√p)³等于原首层CM，异权滤过仍有别。
 
-**同块Rankin与完整BK。** R4360–4372有c_r=d_r、全部参考本原，原偶算子P_q的1≤k≤2m真行同块，P_q(k)(0)≡k²P_q(1)(0) modp³；二次数位为原平方principal-log完整投影，理性修正项严格消。R4380实际signed轴=每个高特化的整个BK finite格，同一方阵的整coker长度恰vR(ρ^-k)。仍缺独立长度上界。
+R4167–4187的固定有理λ、整eta卷积和独立两首项保留；R3694固定正有理B_q全n满足Q_p(B_q(p²n)/B_q(n))=−144(U_q/p)a_n(f₀)，signed实log界不等于height。两组公开Actions分别核原齐次壳/首球和范一乘积/原toric moment，有限例不替代无穷性。
 
-R3646八个真三次扭整Sel_p及R4376全部第二高伴随均零，但full-tame跳(p²+2)/3不是R4340原faithful跳1。R3650类群干净及R3658真FL单位切向仍未给无穷单位；p≡8 mod9参考全根号−1。
+**保留直接上界和旧入口。** R3682、4384–4388给s_q=2+dim Sha[p]及v(c_{p+j(p²−1)})+j≥min(p,s_q)，模p⁴只需四个固定旧域无扭权；任一<4即可原whole usual为0。R3666–3678原非中央A、固定Cartier残数、U²原槽和R3686 Hesse全迹保留。R4360–4380所有参考本原、原偶Rankin行同块，实际signed轴=整个高特化BK finite格，整coker长度=vR，仍缺独立上界。八个三次扭及第二高伴随零不消原full-tame跳1角色。
 
-**原Sha双塔及保留入口。** R4296–4336固定389a秩2/1/1/0矩形保U=VpSha；两范数支R_n^Δ∼(Z/pⁿ)^s，除两simple块外偶e_j≥2，真cap关系及torsor平方只给长度≥6ns−O，须独立小斜率上界。R3337/4059–4087全尾留数、R4151伴随互补跳p+2、R4147字段增长中的坏阶界、E−39十二次核、E41混合迹及Kato全content均保留；R3602真分母可超指数，禁填充行列式或换原角色。
+R4296–4336固定389a双塔保整个VpSha，两范数支R_n^Δ∼(Z/pⁿ)^s，真cap/torsor平方只给≥6ns−O条件下界。R3337/4059–4087全尾留数、R4151伴随互补跳p+2、R4147增长字段坏阶、E−39十二次核、E41混合迹和Kato全content均保留；R3602真分母超指数障碍与禁止填充矩阵仍适用。
 
 ## 保留原角色、格与精度的具体要求
 
@@ -34,11 +34,8 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 数学计算只用公开仓库 Actions。运行环境可用时至少每小时实际 pull；每次 pull 后核根与课题 README，只读变更差异并登记提交。每条结论立即独立推送；非快进即 pull --rebase 重推。第六次终端断线11:43–13:28 UTC已恢复并重建部分克隆，13:29:48实际pull至aae898b9bcb95a2d9acf8478ba4b0d9994473e29；随后各原生登记继续pull，断线前最后所核为9e48a88f92638f1bd89d8e6aafa1f3bf16a2c278，R4388已推72d01f05c0e0f74b4164c7e41c4e22f6667ba268。第七次终端自13:50 UTC离线，继续API逐头核两README、expected-head快进保存和证明；API检查不冒充实际pull。两README blob仍为已读版本；最近所读提交见首行，恢复即实际pull补核。
 
+
 ## 新增数学结论
-
-### R4527：One fixed weight-two ell-adic form retains the original Fermat supercongruences after complete split-prime depletion
-
-选同一固定split ℓ=λλ̄、λ≡1 mod3·19·37及−1 mod7，完整删除两坐标ℓ因子后，真K¹恒等E_jE_{j−1}=M_jM_{j−1}^{−3}M_{j−2}³/M_{j−3}。ℓ²/ℓ³联合行的原全深导数乘固定K_ℓ≡−20 mod7非零。两种CM型权一族乘积的真零处一导，经旧q/3图与U_ℓ³+U_ℓ²，给一枚固定权2 Serre ℓ-adic尖点式，系数=原联合K¹值的log_ℓ；第六幂由单嵌入唯一恢复。未假定经典性或跨pΘ原函数整性。[完整证明](results/R4527-one-fixed-weight-two-ell-adic-form-retains-the-original-fermat-supercongruences-after-complete-split-prime-depletion.md)。
 
 ### R4404：An undepleted positive-weight CM form and one fixed Fourier antiderivative read the signed original Fermat digit
 
