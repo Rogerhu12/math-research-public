@@ -1,0 +1,1 @@
+2026-12-15: proved R1 on arbitrary common-cutoff shell precision, integral Smith defect and joint actual one-layer length with O(sqrt N) global error. Native clones DNS failed; connector fallback; G1/G2 open.
