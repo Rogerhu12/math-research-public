@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3506（The complete old quotient at full auxiliary level, its exact intersection with the Prym, and the integral orbit of the marked cusp cycle）**。满辅助层的联合旧推前整满射，旧像与连通 Prym 的交在每个研究素数的完整指数精确算出。[完整证明](results/R3506-the-complete-old-quotient-at-full-auxiliary-level-its-exact-intersection-with-the-prym-and-the-integral-orbit-of-the-marked-cusp-cycle.md)。
+
 - **R3502（One absolute cycle at full level and all its cyclic quotient maps recover the entire original cusp row on the old elliptic curve）**。满标架的一条真绝对圈经全部循环商恢复原尖点行的全部加法平移；原固定线投影仍只读 H_q。[完整证明](results/R3502-one-absolute-cycle-at-full-level-and-all-its-cyclic-quotient-maps-recover-the-entire-original-cusp-row-on-the-old-elliptic-curve.md)。
 
 - **R3498（A prime-to-p cover of the rank-two twist and unit-intersecting cusp loops in its old Jacobian factor in every prescribed angular bin）**。真正 Hecke 和映射给秩二扭的素于 p 次覆盖及通常群整分裂传递；同一旧直因子的每个指定角箱有真实单位交圈，全和抵消仍待控制。[完整证明](results/R3498-a-prime-to-p-cover-of-the-rank-two-twist-and-unit-intersecting-cusp-loops-in-its-old-jacobian-factor-in-every-prescribed-angular-bin.md)。
