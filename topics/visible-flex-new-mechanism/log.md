@@ -136,3 +136,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 14:57:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 [纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：直接实位真弦.053/.054/.055/.057已各<.708 ppm，细网焦比<.663；正用三个合格实位作二次预测并放开完整两度量平均。宏幅、固定g及C3真换像转移三门仍缺。
 
 - 2026-12-14 14:57:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 C3真.054/.055/.057皆过独网，改用二次预测与完整两度量平均续.060及以上；仍守实际弦、Gram和细网焦门，C3真换像转移未假定成立。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
+
+- 2026-12-14 15:00:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。同一固定Hermite靶下，从时30到32每半步续真位置、双材标与四重校准。插实际二喷和逆材图系数，十六分之一时再验。
