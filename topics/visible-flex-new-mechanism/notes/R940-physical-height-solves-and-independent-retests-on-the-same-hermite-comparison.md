@@ -303,3 +303,22 @@ The two maxima at each individual clock differ by less than $10^{-6}$ ppm on the
 | linked-gauges.npz | 66b7581cd14c80d09dc8fb31a9d4fc9c4a3e36b07ff5aaab348ec1add9056507 |
 | linked-retest.npy | e620b7290f6437179e4a6d4e261718a8b8067ec0ab1e8212ecf869e6b46da21b |
 | Tables | 6da4cdc084d1339316f94dd86bb6da8245d4a7e50f7b13afb65b8449c56b7978 |
+
+## Full interval prices for a symmetric Hermite comparison with zero small-center knot derivatives
+
+[Script](../scripts/r940_fix_the_symmetric_cubics_with_zero_center_derivatives_and_reprice_each_material_chord.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/fd03eccec6ff2f43465a6945294996e88aa86d6d/.github/workflows/angular-projection-at-seventeen-spheres.yml) at fd03eccec6ff2f43465a6945294996e88aa86d6d, [run 49327055990](https://github.com/Rogerhu12/math-research-public/actions/runs/49327055990), job 151785657676. Use the same physical knots and inverse charts from archive 16772687400 as in the previous four-link test. Keep the measured derivatives of the large frame. At the knots impose the quarter-turn symmetry of the frame and the small center, set both derivatives of the latter to zero, then convert to tensor components in orthonormal spherical coordinates. Use a single mixed derivative per grid vertex as the average of the two finite differences of those first derivatives. Set the polar value to $1.8405936434755146 I$ and the cross term to zero at the mirrors. Fix this bicubic comparison for all four links. Its smallest tensor control eigenvalue is 0.25902303 to displayed precision.
+
+At each of the four sets of spatial samples apply the two degree-four tests over each whole link. The minimum squared chord denominator exceeds 0.999999999988 and the comparison control eigenvalue after pulling back and debiting the remainder exceeds 0.20019. The largest coefficient price is 74.83363 ppm, at the shared knot 31, $v=.363017$, $\phi=1.4415328791$. The pointwise increase over endpoint prices can still reach 1.55419 ppm. In each of these sixteen tests the largest coefficient price agrees with the larger sampled endpoint maximum to numerical precision. The same positions gave 103.91192 ppm on the previous ten-site grid with the old interpolation. These are floating-point checks at spatial samples. Neither the full spatial supremum nor the full movie has been certified for this comparison.
+
+| Radial sites | Angles | 30 to 30.5 | 30.5 to 31 | 31 to 31.5 | 31.5 to 32 | Largest local addition |
+|---:|---:|---:|---:|---:|---:|---:|
+| 5 | 720 | 72.39973 | 72.39973 | 72.23035 | 71.63343 | 1.54414 |
+| 7 | 1200 | 74.46036 | 74.46036 | 73.82653 | 73.60483 | 1.55277 |
+| 9 | 960 | 73.59381 | 73.07415 | 73.07415 | 71.70085 | 1.55419 |
+| 10 | 960 | 74.42320 | 74.83363 | 74.83363 | 73.19665 | 1.54770 |
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16775662213 | 2235ff7e4353756dc0d77db02ededcb66f43c8c475f053b4270ff79d2b8c0b89 |
+| chord-prices.npy | d6697a75600fae256b8be635e0207022233c32b391bef3f9a114cfad9ceae0e4 |
+| Tables | 73eecbe126b78c111de0d174dc88957bac6a0199fced101840e2184c42f9833d |
