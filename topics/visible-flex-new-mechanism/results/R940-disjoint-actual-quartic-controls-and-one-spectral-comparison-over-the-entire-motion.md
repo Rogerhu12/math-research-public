@@ -120,3 +120,49 @@ The reconciliation checks the original and replacement digests, every expected i
 | 74.75 | 11760 |
 
 The rectangle centered at 116 has angular half width two, so its two outer edges are at 112 and 120 in the lower angular half. At 120 both this support and its partner vanish through second order. Rectangles with consecutive indices may meet along edges, but on each such edge all changed two-jets of these terms vanish. The checks therefore assemble exactly as in the first result. In particular the comparison metric can be chosen globally, with no synchronization of the local trial matrices between spatial cells. The one ppm bound and convergence under fixed-input refinement remain open.
+
+## A fixed comparison at 570 physical times
+
+**Proved for the reference with eleven disjoint changes.** Take the original positions at $j/4$, $j=0,1,2,3$, in each of the first 71 links and add the last endpoint. Use these 285 poses and their 285 reflected partners. The middle pose counts twice. Write $G_i$ for the induced tensors at these fixed times. For $e=75\cdot10^{-6}$ put
+$$
+ S_{i,+}(h)=(1+e)h-G_i,\qquad
+ S_{i,-}(h)=G_i-(1-e)h.
+$$
+Define $g$ at every material point by maximizing
+$$
+ L(h)=\sum_{i,\pm}\log\det S_{i,\pm}(h)
+$$
+on the set of positive definite slacks. This specifies one intrinsic $C^1$ tensor over the full sphere, independent of any mesh used to evaluate it. Every selected pose has relative spectral error less than $74.99989037$ ppm with respect to $g$.
+
+Indeed, let $H$ be a common comparison at $e_0=74.75\cdot10^{-6}$ from the full motion above. Each slack at $H$ dominates $(e-e_0)H$. Existence, uniqueness, regularity and symmetry follow by the [finite log determinant argument](R940-a-coordinate-independent-common-metric-from-finitely-many-time-Bernstein-inequalities.md) applied to these individual forms. In particular the slacks confine the domain to a bounded set, the objective tends to minus infinity at its boundary and its Hessian is negative definite. Transitions between material frames add constants to the objective. The stationarity condition in the direction $H-g$ gives
+$$
+ \sum_{i,\pm}\operatorname{tr}\big(S_{i,\pm}(g)^{-1} S_{i,\pm}(H)\big)
+ =2\cdot 2\cdot570=2280 .
+$$
+Every summand is positive. Bounding the largest eigenvalue of each conjugated positive matrix by its trace gives
+$$
+ S_{i,\pm}(g)\succ \frac{e-e_0}{2280}H
+ \succeq \frac{(e-e_0)(1-e)}{2280(1+e_0)}g
+ \succ 1.0963\cdot10^{-10}g .
+$$
+Here $(1-e)g\preceq G_i\preceq(1+e_0)H$ supplies the second inequality. This proves the numerical margin.
+
+### Error from evaluating this center
+
+At a trial matrix $Z$ with strictly positive slacks form the three dimensional positive operator $B=-D^2 L(Z)$ and let $r^2=DL(Z) B^{-1} DL(Z)^T$. All derivatives here are with respect to the three independent entries of a symmetric tensor in any fixed chart. For $r<1$ one has the following bound in quadratic forms,
+$$
+ -a Z\preceq g-Z\preceq a Z,\qquad a=e\,r/(1-r).
+$$
+To prove it, write $U=g-Z$ and abbreviate the indices by $j$. Put $A_j=S_j(Z)^{-1/2}(S_j(g)-S_j(Z))S_j(Z)^{-1/2}$ and let $q^2=B[U,U]=\sum_j\operatorname{tr}(A_j^2)$. If $\lambda$ runs over the eigenvalues of all $A_j$, then $\lambda>-1$ and $|\lambda|\le q$. Consequently
+$$
+ rq\ \ge\ (DL(Z)-DL(g))[U]
+ =\sum_\lambda\frac{\lambda^2}{1+\lambda}
+ \ \ge\ \frac{q^2}{1+q}.
+$$
+This yields $q\le r/(1-r)$. For any vector $v$ the two slacks at the same $i$ give
+$$
+ (1\pm e)|U[v,v]|\le q\,S_{i,\pm}(Z)[v,v].
+$$
+Adding and using their sum $2eZ$ proves the claim. If $a<1$, any tested form with lower and upper generalized eigenvalue bounds $l,u$ relative to $Z$ has bounds $l/(1+a),u/(1-a)$ relative to the exact fixed $g$, for $0\le l\le u$.
+
+The [evaluation program](../scripts/r940_fix_the_log_determinant_center_of_the_quarter_clocks_on_the_eleven_region_quartic_motion.py) uses floating point Newton steps. A certified use of the last bound requires enclosing the slacks and derivatives. Later changes in the physical positions, angle or time resolution leave the defining 570 reference forms unchanged. The margin proved above concerns the selected poses. The earlier full 74.75 ppm comparison uses $H$, and its full time guarantee does not automatically transfer to this $g$.

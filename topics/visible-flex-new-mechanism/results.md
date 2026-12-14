@@ -1,5 +1,7 @@
 # results：当前结论与完整历史索引
 
+- [固定570姿的同一度量及其求值误差](results/R940-disjoint-actual-quartic-controls-and-one-spectral-comparison-over-the-entire-motion.md#a-fixed-comparison-at-570-physical-times)。原十一补姿态及交换含重570项，定75 ppm时各实姿谱误<74.99989037 ppm；任正余试值牛顿减量r<1时，试值到真靶相对误≤75r/(1−r) ppm。全时74.75用另一靶。
+
 - [短弦增长与大位窗](results/R940-a-short-chord-growth-bound-and-a-425-millionths-position-window-through-the-whole-motion.md)。整时距106基面≤.001764、曲率半径≥b即真管≥b（.298645≤b≤.30）。保三镜，若b=.29866、初≤.000080且末≤.000425则两宏量同刻。
 - [真初径<2.986446，材>.300184D](results/R940-tight-initial-diameter-and-a-wider-tube-test-for-the-complete-quartic-motion.md)；后续位移窗.0002175、可验管.298645。
 - [新四次480对整支撑换入，整球全时74.75 ppm](results/R940-disjoint-actual-quartic-controls-and-one-spectral-comparison-over-the-entire-motion.md#the-motion-with-eleven-disjoint-changes)。管≥.298672、材>.300157D且同刻像正。
