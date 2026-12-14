@@ -4,8 +4,8 @@
  "radial_intervals": 112,
  "pole_intervals": 41,
  "pole_terms": 10,
- "harmonics": 28,
- "angles": 97,
+ "harmonics": 48,
+ "angles": 129,
  "offsets": [
   0,
   0.173,
@@ -20,27 +20,25 @@
   0.713,
   0.933
  ],
- "check_angles": 193,
+ "check_angles": 225,
  "check_pole": 101,
  "amplitudes": [
-  0.041,
-  0.042,
+  0.034,
+  0.036,
+  0.038,
+  0.04,
   0.043,
-  0.044,
-  0.045,
   0.047,
-  0.05,
-  0.055,
+  0.052,
   0.06,
-  0.075,
-  0.095,
-  0.12,
-  0.16,
-  0.21,
-  0.27,
+  0.08,
+  0.11,
+  0.15,
+  0.2,
+  0.26,
   0.34
  ],
- "iterations": 18,
+ "iterations": 14,
  "damping": 1e-8,
  "tolerance": 2e-8,
  "advance_tolerance": 0.000005,
@@ -48,18 +46,14 @@
  "curvature_ceiling": 4.75,
  "curvature_weight": 0.0002,
  "regularization": [
-  0.00001,
-  0.00001,
-  0.000001,
-  0.000001,
-  1e-7
+  0
  ],
- "recovery_angles": 129,
+ "recovery_angles": 113,
  "recovery_pole": 51,
  "recovery_radial": 501,
  "ode_rtol": 1e-11,
  "ode_atol": 1e-13,
- "purpose": "Use the actual meridian chord as continuation coordinate with a first increment about .0004 instead of .0044. Preserve all nine metric profiles and all shape coefficients. Regularize the physical increment through the existing full field/derivative Gram matrix, not by removing directions or penalizing coefficient magnitudes. The step penalty decays from 1e-5 to 1e-7; every stage checks the true Cartesian metric, curvature and collar jet before proceeding. The metric remains free during input selection.",
+ "purpose": "Continue from the complete analytic-profile .032 sphere, whose actual relative Gram error is .005492 ppm, at .034 and larger amplitudes. Keep all 48 harmonics and all three analytic metric controls. Use shorter stages with the same advance residual gate and every physical recovery; if a stage remains unfinished, preserve it for the next block.",
  "ramp_knots": 17,
  "canonical_fit": true,
  "mean_profile_gauge": false,
@@ -174,60 +168,23 @@
   0.962,
   0.965
  ],
+ "partial_metric": {
+  "parameters": [
+   null,
+   null,
+   null
+  ],
+  "h2": 0
+ },
+ "rational_gauss": true,
  "restore": {
-  "input": "inputs/gc-state-00.npz",
-  "sha": "262f5ca5b8449ac5f648ba8b64536ee1b3aac27687397618f7283c25e2d246d0"
+  "input": "inputs/gc-state-01.npz",
+  "sha": "90d70192e38cc6b4d2ce96cb92108a8a2736197984355996a7732a716efdb9e5"
  },
  "normal_solver": "cholmod",
- "dynamic_free_axis": true,
- "normal_rebuild_every": 3,
+ "dynamic_axis_base": true,
+ "normal_rebuild_every": 6,
  "max_seconds": 2400,
  "expect_linear_kernel": true,
- "fundamental_mode": 2,
- "extra_metric_degrees": [
-  1,
-  2,
-  3,
-  4,
-  5,
-  6
- ],
- "free_amplitude": true,
- "amplitude_window": [
-  0.005,
-  0.65
- ],
- "material_marker": {
-  "x": 0.69,
-  "quadrature_order": 20,
-  "sign": 1,
-  "auto_sign": false
- },
- "recovery_extra_x": [
-  0.69
- ],
- "marker_targets": [
-  0.071,
-  0.072,
-  0.073,
-  0.074,
-  0.075,
-  0.077,
-  0.08,
-  0.085,
-  0.095,
-  0.11,
-  0.13,
-  0.16,
-  0.2,
-  0.26,
-  0.34,
-  0.44,
-  0.56,
-  0.68,
-  0.8,
-  0.92
- ],
- "marker_tolerance": 2e-8,
- "marker_weight": 10
+ "belt_metric_polynomials": true
 }
