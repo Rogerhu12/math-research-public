@@ -99,3 +99,5 @@ $$
  \end{aligned}
 $$
 Here $\operatorname{sym}M=(M+M^\top)/2$. Thus the equation $D'=0$ is linear in the new coefficients for either update separately, with no omitted quadratic term. For a fixed tolerance $e$, replace the final $L^\top L$ by $L_0^\top L+L^\top L_0-L_0^\top L_0$ using a fixed trial differential $L_0$. The resulting positive lower support $H_-$, together with $-eH_-\le D'\le eH_-$, is a convex sufficient test for the true paired price. It becomes exact at $L=L_0$. Retaining only paired agreement does **not** fix $H'$ over the clock. The square-root and closure conditions above retain one prescribed $g$ over the full clock.
+
+[The first alternating computation on the physical macroscopic pair](../notes/R940-even-and-odd-physical-corrections-at-the-two-swapped-macroscopic-positions.md) evaluates the updated mean at every trial.

@@ -185,3 +185,4 @@
 2026-12-14：同570真均值g的直接Gauss采样K为[−4.08971,7.28884]、R²|K|max .65015，无样本点态厚度矛盾；单姿独立式差<6.51e−15。校正一个漏乘尺度的诊断弧长字段，重跑同g。
 
 - 2026-12-14 22:01:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 两端与完全圆中姿的显式整帽，以等分平行弧消去k′，提供任意点六喷。弧顶平盘C²连接，保原H1腰口几何余，不当全帽共靶。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
+- 2026-12-14 22:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [真实交换双姿](notes/R940-even-and-odd-physical-corrections-at-the-two-swapped-macroscopic-positions.md)交替六轮，复网峰74.41→48.82 ppm，轴增.8965359。两标Gauss仍不相等；续加空间及轴喷，不计整钟或同靶。
