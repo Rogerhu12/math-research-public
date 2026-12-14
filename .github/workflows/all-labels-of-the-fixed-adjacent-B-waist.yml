@@ -1,0 +1,33 @@
+name: Check every original B waist label and the true five-pose endpoint mesh
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_bound_every_material_label_on_the_original_large_amplitude_B_planar_waist.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: /topics/visible-flex-new-mechanism/scripts/r940_bound_every_material_label_on_the_original_large_amplitude_B_planar_waist.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Reuse the validated B endpoints and the original signed curvature jets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16681350413/zip" > B-mesh.zip
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16711204197/zip" > B-jets.zip
+          echo 'a10d651235b80ecf0b884666adfc406e445bdff9bc4e2a45258519829f0b8c40  B-jets.zip' | sha256sum -c -
+          unzip B-jets.zip waist-jets-B.json
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.2.6 python-flint==0.8.0
+          python 'topics/visible-flex-new-mechanism/scripts/r940_bound_every_material_label_on_the_original_large_amplitude_B_planar_waist.py' B-mesh.zip waist-jets-B.json
