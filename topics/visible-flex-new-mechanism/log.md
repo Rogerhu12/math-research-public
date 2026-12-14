@@ -164,3 +164,5 @@
 2026-12-14：宏首将漏峰918×481网纳入36轮完整曲率/半径交换，用可分离真六喷降低内存，另1122×641复网；原5850场与物理门不变。结果待运行。
 - 2026-12-14 21:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [交换双根](results/R940-the-even-cartesian-position-and-two-square-roots-determine-an-exchange-motion.md)固定g、偶位浸入时逐点至多四支，闭性在整球充分；奇偶交替实解中张量差严格线性。
 - 2026-12-14 21:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-cap-refinement-with-the-exact-positive-waist-tensor-held-fixed.md#updating-the-six-caps-and-the-common-physical-center-together)。旧六实姿与中姿同时改形，正腰一喷固定，复网峰122.560→78.965 ppm。中姿度量已换，仍须在此固定靶及全钟加密。
+
+- 2026-12-14 21:54:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 取自由轴拟合的弯角整数节点，在H1确切弧长上重算坐标与曲率，逐格付两实物端点与三次弦偏、整时角插值。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
