@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：3163a0e8439cbe2f450afe5202dcb6462d7c0771。
+最近已读公开根与本题 README 的提交：715e77454821bd1fe00466bc69464dd3629e7864。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -10,11 +10,11 @@
 
 [静态完成接口与旧定靶](notes/2026-12-14-static-inputs-before-the-full-curvature-cone-and-actual-repaired-middle.md)保留小弦求解门、三GC实际残差、任幅正腰的光程变分接口及更早归档；宏幅与真实换像仍须同物完成。
 
-[宏幅首姿](notes/R940-a-macro-initial-sphere-and-its-actual-orbits-for-a-rotational-metric.md)粗网至.068851，续更密全圆/半径检验；原.133922场曾漏焦。[显式负腰新帽](notes/R940-a-new-explicit-closed-cap-with-a-negative-waist-and-a-macroscopic-rotational-metric-search.md)取α=.15、轴差.916751重新求静母。两支q/Q自由，未有固定g换像族。
+[宏幅首姿](notes/R940-a-macro-initial-sphere-and-its-actual-orbits-for-a-rotational-metric.md)粗网.068851，续密网全圆/半径；原.133922场曾漏焦。[显式负腰新帽](notes/R940-a-new-explicit-closed-cap-with-a-negative-waist-and-a-macroscopic-rotational-metric-search.md)α=.15、轴差.916751，新增严格旋转正极盘、两极主率.05/.025，正盘连接和全局共同g仍须核实。两支q/Q自由，未有固定g换像族。
 
-[固定真实均值首姿](notes/R940-fixed-physical-mean-metrics-and-the-actual-macro-initial-sphere.md)：同570真Gram均值g，14783系数/全圆曲率锥17步至85.3530ppm；新1122×801网88.0593ppm、焦.99995653略过.99995。可分离六喷已与真矩阵核对。继续实位/完整几何，并查靶内禀曲率；未有全时1ppm或固定精化收敛。
+[固定真实均值首姿](notes/R940-fixed-physical-mean-metrics-and-the-actual-macro-initial-sphere.md)同570真Gram均值g，14783系数/全圆锥17步85.3530ppm；新1122×801网88.0593ppm、焦.99995653略过门。真内禀K样本网[-4.08971,7.28885]未出点态曲率障碍。仍欠同g精化。
 
-[实际修复中姿作固定靶](notes/R940-one-fixed-actual-repaired-middle-and-the-larger-reach-initial-sphere.md)：固定真H₁、D205首姿14783真系数，23步119.0735→85.8732ppm；新1122×801网88.4226ppm、焦.99988544，采样几何通过。首位移4.711e−5；仍须较大实腰改动及定靶精化。
+[实际修复中姿作固定靶](notes/R940-one-fixed-actual-repaired-middle-and-the-larger-reach-initial-sphere.md)固定H₁/D205首姿23步，独网88.4226ppm、焦.99988544。实首移4.711e−5；续密接触，并以必要腰标改动.00054另造实际首姿。全时1ppm仍欠。
 
 ## B global　固定度量与闭补
 
