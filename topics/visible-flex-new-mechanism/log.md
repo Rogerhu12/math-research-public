@@ -328,3 +328,5 @@
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_relinearize_at_the_proposed_seven_position_update_of_each_paired_quartic.py` 第2、7段在七姿拟议位置上更新真实角向行，再确定本轮增量。
 
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_two_coordinate_registration_of_the_actual_middle_and_rotation_of_the_transferred_tangent_frames.py` 修复49255168037最终检验的同名报告参数，原两坐标配准、拟合输入不变。
+
+- 2026-12-14 09:36:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 纯三模从实际.27052ppm的.015状态继续，扩至72频并加径向中点，先用.001幅度步长；当前梯度校验下降，单次计算保存可续状态，继续求宏幅。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
