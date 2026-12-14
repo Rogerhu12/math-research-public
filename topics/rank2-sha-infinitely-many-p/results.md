@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4191（A single integral weight-twice-the-prime zonal theta series has the full original Fermat form as its Katz derivative）**。两原颜色各给真全壳zonal theta H_{q,p−1}，权2p且p整除全部Fourier系数；G=H/p为实际整格中尖点形式。Legendre首除式(P_{p−1}(1−2X)−1)/p≡ΣX^i/i，加上所有壳的signed质量及Na一阶质量零，证明A_H²F=−ΘG/2全系数恒等；原G所有p倍指数亦零modp，含q|m和非本原链。原U/p因此为固定eta卷积对G和f₀的同一次积分比，未经过任选高权投影。[完整证明](results/R4191-a-single-integral-weight-twice-the-prime-zonal-theta-series-has-the-full-original-fermat-form-as-its-katz-derivative.md)。
+
 - **R4187（The first unprojected coefficients of the two original Fermat rows are the logarithms of two explicit independent rational numbers）**。两原未投影首系数的固定乘法向量精确为38B₁₉(1)=−40[2]+9[3]+7[7]、74B₃₇(1)=72[2]+117[3]−50[5]−35[7]。极大范数Euclid四元数模型、完整旧3型标量1/−1/2及真实三次色逐项给出符号与质量；在5、7的赋值小子式为p单位，故两固定正有理数在所有大p的全p次圆分塔仍独立模pᵇ次幂。原全eta卷积仍必保留，首系数独立不推出其无穷非零。[完整证明](results/R4187-the-first-unprojected-coefficients-of-the-two-original-fermat-rows-are-the-logarithms-of-two-explicit-independent-rational-numbers.md)。
 
 - **R4183（An integral eta product undoes both integrations in the actual Fermat digit and transfers every denominator to its own norm）**。固定超几何核的两次Bol导数恰(9/4)e³(v−729/v)，故K_j=B_j/(2j−1)²且B_j为固定整eta乘积系数、|B_j|≤exp(C√j)。原数位精确−2ΣB_{N−j}a_m(F)/m²÷ΣB_{N−j}a_m(f₀)/m，m=3j+1，分母单位。真扭模型直接验(q/p)无残留；每个未投影箭头熵向量A[A]+B[B]−H[H]给固定Q×⊗Q序列Z_{q,N}，原分子=q_p(Z_{q,N})。素支撑O(N)、坐标exp(C√N)、分母整除固定倍lcm(1,4,…,3N+1)²；保全部原尾项，未证无穷非零。[完整证明](results/R4183-an-integral-eta-product-undoes-both-integrations-in-the-actual-fermat-digit-and-transfers-every-denominator-to-its-own-norm.md)。

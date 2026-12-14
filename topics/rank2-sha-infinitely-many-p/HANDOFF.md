@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：3604e9a1158da3af16c239d1b17a2d4bc335f3bf
+最近读过的提交：469d77c0699415a88b511fe8b1ef932fb89decc3
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -38,10 +38,6 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 ## 新增数学结论
 
-### R4179：A single hypergeometric convolution of the unprojected norm correspondences reads both original Fermat first digits
-
-在p=6N−1，原两曲线数位恰−2[u^N]K(u)Σa_{3j+1}(F_q,p)u^j÷[u^N]K(u)Σ(3j+1)a_{3j+1}(f₀)u^j，分母单位。K为固定E(u)^−3·ux′/x乘Σ(−1)^d(1/3)_d(1/6)_d x^d/(1/2)_d²，J=1/x=−(v+729/v+54)/108。G商、b=−C/(a²X²)、真留数给精确矩递推；S、W直接使H和ω同变，故τ不变且独立强迫τ(1)单位。仅需∞处未投影原norm m≡1 mod3、m≤(p+3)/2，所有投影系数不再随p变；原卷积非零仍待证明。[完整证明](results/R4179-a-single-hypergeometric-convolution-of-the-unprojected-norm-correspondences-reads-both-original-fermat-first-digits.md)。
-
 ### R4380：The actual signed axis is the entire finite Bloch–Kato line and the original Rankin row measures the whole specialized Selmer group
 
 对全部1≤k≤p，Cayley u=(1+√−3S)/(1−√−3S)给Zp[[S]]上真自对偶原CM族；局部H¹是对称双曲平面，BKO实际signed整直和即两条唯一零轴。固定rankzeroη及Kato/Flach在各负权选出原Kummer轴，故原signed线与该高特化的整个BK finite格相等。最小全Selmer复形给同一整方阵A_q(S)，coker A_q(s_k)=完整B_{ν,k}对偶、长度=vR_q(ρ^-k)，含零值/可除情形；S=0为原whole usual Selmer。平方log非零等价k=1群=(Z/p)²；仍缺独立长度上界。[完整证明](results/R4380-the-actual-signed-axis-is-the-entire-finite-bloch-kato-line-and-the-original-rankin-row-measures-the-whole-specialized-selmer-group.md)。
@@ -53,3 +49,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R4187：The first unprojected coefficients of the two original Fermat rows are the logarithms of two explicit independent rational numbers
 
 两原未投影首系数的固定乘法向量精确为38B₁₉(1)=−40[2]+9[3]+7[7]、74B₃₇(1)=72[2]+117[3]−50[5]−35[7]。极大范数Euclid四元数模型、完整旧3型标量1/−1/2及真实三次色逐项给出符号与质量；在5、7的赋值小子式为p单位，故两固定正有理数在所有大p的全p次圆分塔仍独立模pᵇ次幂。原全eta卷积仍必保留，首系数独立不推出其无穷非零。[完整证明](results/R4187-the-first-unprojected-coefficients-of-the-two-original-fermat-rows-are-the-logarithms-of-two-explicit-independent-rational-numbers.md)。
+
+### R4191：A single integral weight-twice-the-prime zonal theta series has the full original Fermat form as its Katz derivative
+
+两原颜色各给真全壳zonal theta H_{q,p−1}，权2p且p整除全部Fourier系数；G=H/p为实际整格中尖点形式。Legendre首除式(P_{p−1}(1−2X)−1)/p≡ΣX^i/i，加上所有壳的signed质量及Na一阶质量零，证明A_H²F=−ΘG/2全系数恒等；原G所有p倍指数亦零modp，含q|m和非本原链。原U/p因此为固定eta卷积对G和f₀的同一次积分比，未经过任选高权投影。[完整证明](results/R4191-a-single-integral-weight-twice-the-prime-zonal-theta-series-has-the-full-original-fermat-form-as-its-katz-derivative.md)。
