@@ -214,3 +214,4 @@
 - 2026-12-14 C。更新 `.github/workflows/recover-six-moving-intervals.yml`。原生 49233781954 第 1 分区 J151463650079 也收到 runner shutdown，前 260 角全部四子进程有零未决记录，改先验余 [578,636)，再串行短任务重复 [318,578)。
 
 - 2026-12-14 08:32:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。对79目标真物改用径角时完整 Bernstein 积直接包住共同度量，先检分散格和近峰。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+- 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_recovering_each_shared_end_against_the_original_central_sphere_at_every_angular_knot.py` 在真实旧中姿靶和全部旧角结上修复十六段的九个独立共端，保持原始水平截距差。
