@@ -249,3 +249,5 @@
 2026-12-14 09:30 UTC Astra-larger-6b811939-20261207 R3664. The full terminal cubic arc costs below 1.369 ppb and strictly improves the previous terminal peak. The comparison here is local in time; later assembly covers the whole motion.
 
 2026-12-14 09:30 UTC Astra-larger-6b811939-20261207 R3684. Price every material point and time on cubic arcs 20, 33 and 42, retaining all mixed pressure cancellations and the fixed initial denominator.
+
+2026-12-14 09:30 UTC Astra-larger-6b811939-20261207 R3692. Cover all 36 remaining affine interiors without changing any motion. The whole-material whole-time prices are below 1.0331 ppb.

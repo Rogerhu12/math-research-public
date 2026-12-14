@@ -209,3 +209,5 @@
 - [R3664](results/R3664-strict-descent-on-the-entire-terminal-cubic-arc.md) 第61整弧精确三次混合 Gram <1.369 ppb，较原末弧真峰降 >.128；其余时间另需组合。
 
 - [R3684](results/R3684-three-complete-cubic-transfers-in-the-pressure-metric.md) 20、33、42全部三次时段同初面全包围，分别 <1.244、1.086、1.067 ppb。
+
+- [R3692](results/R3692-all-remaining-affine-pressure-interiors.md) 其余三十六条仿射整弧同初面统一 <1.0331 ppb，保原谱系数并共享准确乘积。
