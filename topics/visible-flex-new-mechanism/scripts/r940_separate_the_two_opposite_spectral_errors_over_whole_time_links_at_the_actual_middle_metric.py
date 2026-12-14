@@ -116,6 +116,8 @@ def main():
     rows=[]
     with mp.get_context('fork').Pool(4) as pool:
         for z in pool.imap_unordered(worker,js):rows.extend(z)
+    if os.environ.get('ALL_SIGNS')=='1':
+        assert {(j,k) for j,k,*_ in rows}=={(j,k) for j in js for k in range(102)}
     out=json.dumps(sorted(rows),sort_keys=True,separators=(',',':')).encode()
     Path('spectral-signs-%d.json'%sector).write_bytes(out)
     report('SIGNS',group=sector,count=len(rows),failed=[(j,k) for j,k,ok,ss,b in rows if not ok],
