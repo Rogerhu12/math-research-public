@@ -11,6 +11,12 @@ $$
 
 R3740、3744、3748、3752、3756–64 已将三条七幂塔的整个通常群在一个固定层以上的稳定性扩展到两型素数；例外至 $X$ 为 $O(\sqrt X)$。仍缺平凡角。R3768 在原双升层的反圆分深角得到单一可除线，不能由此排除原曲线的可除类。
 
+R3325、3329 对[原二阶符号的完整分布](notes/2026-12-14-a-uniform-total-variation-rate-for-the-complete-original-symbol-law-with-no-bound-on-the-primary-lengths.md)给一致全变差速度 $(\log\log X)^{3/2}/\sqrt{\log X}$，不需约束任何 $t_p$；可在增长的精度上隔离第一不变因子恰为 $n$ 及任意除点图样。此误差仍不证明有限主部素数支撑无限。
+
+R3788 在明确的 $89$ 处给原二阶符号的单位锚。R3800 的[真实二阶标架](notes/2026-12-14-all-cuspidal-length-two-chow-heegner-contractions-vanish-on-the-original-rank-two-curve-and-two-marked-fibers-recover-its-exact-determinant-frame.md)把模参数化两个有理点纤维的标记差准确送至原两方向的固定整数倍，cusp 收缩本身皆为扭。R3804、3808、3812、3816 将真 Kummer 数接到同一 CM theta 交比和 Bianchi 符号，并算出匹配整 $K_2$ 块的生成元及局部正规化。须识别实际模符号二阶系数对这个全局标架的非零有理系数，谱匹配尚未给链级比较。
+
+R3410、3414 对[固定有理点上的实际平移](notes/2026-12-14-every-fixed-rational-point-combination-that-cancels-the-mixed-frobenius-error-reduces-to-the-original-angle-and-the-cubical-miller-boundary-has-unit-constant-one.md)给全素非零及精确 Frobenius 周期，任意固定格点组合若消去全部误差则仍还原原点的旧角。完整 Miller 边界的常数为一，扣除后不会留下新系数。R3839–3863 使原临界值成为每层 Weber 整生成元的迹，并给真反比范数大量外分母及逐素射线限制，仍需从这些外部信息控制原研究位的迹。
+
 R3317、3321 对每个良素导子都取 $M_q$ 为 $q-1$ 去固定坏集，$J_q=M_q/\gcd(M_q,H_q)$。[惰性导子律](notes/2026-12-13-an-exact-law-for-the-untrimmed-tame-symbol-at-inert-conductors-and-an-identity-between-its-densities-and-those-at-fully-split-conductors.md) $\Pr(p^k\mid J_q)=(1+p^{-2})(1-p^{-5})^{-1}p^{-t_p-k}$，$t_p$ 为整个通常长度。已知 $J_q/\mathrm{rad}(J_q)$ 极限分布的支撑由且仅由有限主部素数生成。须证明该支撑不能有限生成。R3776、3780 表明，拟统一 $c_p$ 的定标一动机须包含原有理点的两个方向；有限列 Steinberg 辅助商及环类域上的除点均不能代替。
 
 R3301、3305、3309、3313 的[固定半阿贝尔行列式](notes/2026-12-13-the-complete-prime-conductor-second-symbol-is-one-fixed-semiabelian-frobenius-determinant-times-the-same-local-scalar-without-any-reduction-group-exclusions.md)直接以原曲线计算：任意良素数 $q$，每个大素数幂 $p^a\mid q-1$，原二阶模符号整数 $H_q(g)=\sum_j\binom j2 F(g^j/q)$ 满足
