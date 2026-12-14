@@ -24,7 +24,7 @@
 
 ## B global　固定度量与闭补
 
-[四个完整输入与缺口](GAPS.md)。十一补物加同一静位场的[八时面积下界](results/R940-eight-physical-times-bound-the-error-of-every-common-additive-position-field.md)已证。40-span原物的[实际中姿靶](results/R940-the-full-physical-motion-has-separated-opposite-spectral-peaks-against-its-actual-middle-metric.md#a-full-two-sided-enclosure-at-the-same-fixed-metric)全钟全材<120 ppm；固定原标且世界导数限70 ppm的[四足下界](results/R940-four-physical-feet-force-a-large-spatial-variation-of-the-world-derivative-on-the-whole-motion.md)为65.06668 ppm。[真实法移的整时下降](./results/R940-a-real-normal-displacement-strictly-lowers-the-entire-clock-price-on-the-old-extremal-material-patch.md)给旧锐足矩形至少 $.0672s$ ppm 的全钟降幅，全球保管，小步保原74.75。
+[四个完整输入与缺口](GAPS.md)。十一补物加同一静位场的[八时面积下界](results/R940-eight-physical-times-bound-the-error-of-every-common-additive-position-field.md)已证。40-span原物的[实际中姿靶](results/R940-the-full-physical-motion-has-separated-opposite-spectral-peaks-against-its-actual-middle-metric.md#a-full-two-sided-enclosure-at-the-same-fixed-metric)全钟全材<120 ppm；固定原标且世界导数限70 ppm的[四足下界](results/R940-four-physical-feet-force-a-large-spatial-variation-of-the-world-derivative-on-the-whole-motion.md)为65.06668 ppm。[真实法移的整时下降](./results/R940-a-real-normal-displacement-strictly-lowers-the-entire-clock-price-on-the-old-extremal-material-patch.md)给旧锐足矩形至少 $.0672s$ ppm 的全钟降幅，小步保原全局几何。[三镜与真实子午弧](results/R940-three-nonconstant-mirror-curvatures-and-one-changing-arc-force-a-physical-shape-correction.md)排原像任连续重标精化，保镜>30.64 ppm。
 
 ## C　整四次真物与固定度量加密
 
