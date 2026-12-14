@@ -383,3 +383,5 @@
 - 2026-12-14 07:05:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 同一第9度量的静态误差已从.696374降至.065384ppm；按独立残差定位再补32个嵌套径向结点并扩至44角频，幅度窗口及所有g系数不动。工作模型在独立检查前释放，避免同时持有两套稀疏矩阵；仍以实际闭合坐标评估，不把形式GC残差替代度量误差。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_a_shared_metric_for_symmetric_affine_intervals_through_all_five_corrected_spheres.py` 恢复十六层原五姿全部，分别求过各姿的真实对称段，统一重估十八个控制张量。
+
+- 2026-12-14 07:06:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。记录 49231729979 真实共靶细点耦合，三次样本90.199至88.682，仿射初姿反升，续接触行。压缩D交接。

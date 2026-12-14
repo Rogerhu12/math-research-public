@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：3d4a34768e16f30916ce79437f48c2405dc0f6c5。
+最近已读公开根与本题 README 的提交：bafbce658753121521767e8a9d61dbd425834f8d。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -36,17 +36,8 @@
 
 [真短段与前史](notes/R940-shared-physical-changes-and-a-continuous-interval-at-the-sixteen-level-ninth-position.md)。全五姿及9、27各扩±.00003，分离网全时.99736 ppm、焦.99989。三镜非零轴速任四时必换像。续扩段连通。
 
-## D cap　去半转的整球
+## D cap　整闭球实位移
 
-[任意共同靶下两姿导数必改](results/R940-moving-the-derivative-center-is-necessary-even-with-a-free-metric-on-two-original-physical-poses.md)。原0与37.5两姿导数改≤.00036则任意共靶误>7.1235 ppm，无对称限制。1 ppm必改>.0007777。签距拼接允许非可积中心，需移>.0004605。 续新中心。
+[签距拼接](results/R940-independent-static-corrections-give-a-whole-motion-by-averaging-signed-distances-in-material-labels.md)把独立静态.35拼全时.948 ppm。[任意靶两姿压力](results/R940-moving-the-derivative-center-is-necessary-even-with-a-free-metric-on-two-original-physical-poses.md)表明1 ppm须真改导数>.0007777。旧二三同振、全姿投影和五姿运输见 [D索引](open.md)。
 
-[含焦门的逐姿静态应力全对偶](results/R940-a-static-stress-test-for-the-whole-motion-with-the-focal-constraint-in-the-dual.md)。位置、导数、双焦门和居中线性应变的凸测试严格对偶。逐时<.2852 ppm即得整时.948 ppm，另有不控二阶的必要压力。 
-
-[独立静态改形经签距平均可拼全时](results/R940-independent-static-corrections-give-a-whole-motion-by-averaging-signed-distances-in-material-labels.md)。原142每时刻独立.35 ppm、同标位置差<.0001、导数差<.00036及焦门，即拼全时.948 ppm、管>.29866518，免控材参二阶。 续[静态应力诊断](scripts/r940_rotated_gradient_stresses_for_the_original_middle_and_independent_static_corrections.py)。待静态输入与冻结精化。
-
-[静态压力](notes/R940-material-derivative-cost-of-the-physical-static-corrections.md)见静态窗与实改。[连续校正](notes/R940-common-angular-speed-and-the-time-fitting-of-entire-closed-spheres.md)加密独检原仿射101.85→97.39、三次90.20 ppm未改。[五姿实差运输](notes/R940-physical-transport-of-the-five-sphere-differences-and-integrability.md)虚拟7055 ppm，恢复真位置29240 ppm。精确虚拟度量的六次回归峰全在 v=.12645，插结后峰转移。三真姿六阶单位腰差预测，一姿自靶1 ppm步≤.000094，受约束后最长末焦过关的自靶步约.000185。[13项实改](notes/R940-local-physical-pulses-and-the-reusable-affine-cell-ceilings.md)涉及436格全时通过100及焦，原点值>102.474，余格另扫。再两轮样本96.98，余峰全在初姿。续[放开初姿](scripts/r940_full_motion_compact_physical_columns_with_free_initial_vertex.py)及[全姿共靶](scripts/r940_fine_material_contact_rows_for_every_link_and_the_same_physical_middle.py)。
-
-[二三同振厚球与五分之一圈真弦](results/R940-an-exact-thick-two-three-resonance-and-a-mixed-vertical-chord-at-one-fifth-of-a-turn.md)。D<2.001、管>.212、无半转、小e整球同g，标>2.25|e|。角移恒像。 续[实幅竖弦](scripts/r940_the_reflected_vertical_chord_at_a_free_latitude_from_a_two_three_resonance.py)与[全姿共享角线元](scripts/r940_common_angular_speed_and_a_whole_movie_of_spheres_with_the_middle_pose_metric.py)。
-
-
-[一竖镜真物求解与旧结果](notes/R940-a-single-vertical-mirror-and-the-second-and-third-modes-on-a-whole-sphere.md) 双镜整物已得细网标比.30316、焦1.036、误59747 ppm。二三混模三转试算抑半转后焦1.104、误115401 ppm，续真单负带及2π/5竖弦。
+[13项实改](notes/R940-local-physical-pulses-and-the-reusable-affine-cell-ceilings.md)涉及436格全时通过100及焦，原点值>102.474，余格另扫。累计97项样本96.98，续放开初姿和细点耦合。
