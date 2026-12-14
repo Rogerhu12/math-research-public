@@ -1,4 +1,9 @@
 """Paired R987 end payments, all eleven segments and fixed-material Cartesian derivatives."""
+from pathlib import Path as _material_path_v2
+import importlib.util as _material_loader_v2
+_material_spec_v2 = _material_loader_v2.spec_from_file_location("_resume_20261129_material_formulas", _material_path_v2(__file__).with_name("shared_material_formulas.py"))
+_material_formulas_v2 = _material_loader_v2.module_from_spec(_material_spec_v2)
+_material_spec_v2.loader.exec_module(_material_formulas_v2)
 import numpy as np
 from continuous_dwell_material_jets import add,scale
 from continuous_dwell_cartesian_position import vec,norm
@@ -68,22 +73,4 @@ class Model(Curved):
         return out
 
     def arclength_site_response(self,index,local):
-        ix=np.array([index])
-        words=[x.at(ix) for x in self.raw]
-        h=1.e-24
-        B=[]
-        mark=np.array([local])
-        pos=self.read(mark,ix).real[0]
-        for axis in range(3):
-            kick=[0.,0.,0.];kick[axis]=1j*h
-            model=Model(self.w,self.side,self.collar,self.q[ix],words,self.phase,
-                        column_base=self,physical_kick=kick)
-            B.append(model.read(mark,np.array([0])).imag[0,0]/h)
-        cols=np.array(B)
-        segment=next((i for i,(b,_,m,_,_) in enumerate(self.segments)
-                      if local<(b.v[index]+m.v[index]).real),10)
-        return dict(segment=segment,actual_response_includes_R974_four_moments_and_moving_material_inverse=True,
-            R971_common_rotation_and_two_physical_lengths=dict(actual_physical_response_columns=cols.tolist(),
-                actual_absolute_physical_three_column_determinant=float(abs(np.linalg.det(cols))),
-                actual_physical_three_column_singular_values=np.linalg.svd(cols,compute_uv=False).tolist(),
-                mixed_angular_gram_by_three_independent_physical_slopes=(np.stack((pos[1],2*pos[2]))@cols.T).tolist()))
+        return _material_formulas_v2.arclength_site_response(Model, np, self, index, local)

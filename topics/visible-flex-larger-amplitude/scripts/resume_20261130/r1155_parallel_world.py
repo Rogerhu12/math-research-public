@@ -4,6 +4,11 @@ All original material meshes, grip functions, target jets and Fourier features
 are unchanged. Only the current Cartesian base is the complete R1155 field.
 Its analytic geometry bounds are not inherited by fitted corrections.
 """
+from pathlib import Path as _material_path_v2
+import importlib.util as _material_loader_v2
+_material_spec_v2 = _material_loader_v2.spec_from_file_location("_resume_20261130_material_formulas", _material_path_v2(__file__).with_name("shared_material_formulas.py"))
+_material_formulas_v2 = _material_loader_v2.module_from_spec(_material_spec_v2)
+_material_spec_v2.loader.exec_module(_material_formulas_v2)
 import hashlib
 import json
 import numpy as np
@@ -31,20 +36,7 @@ def angles(n):
 
 
 def support_lip_mark():
-    # Preserve the original R1152 marked lip address and every original mesh node.
-    # It is a valid material witness, not an asserted support maximizer of the
-    # new carrier or of any fitted corrected surface.
-    right = 1.
-    left = 0.
-    s = shape.MAX_SINE
-    wanted = s / (np.sqrt(1. - s*s) + s)
-    for _ in range(53):
-        mid = (left+right)/2.
-        if mid**3*(10.+mid*(-15.+6.*mid)) < wanted:
-            left = mid
-        else:
-            right = mid
-    return shape.LIP*(left+right)/2.
+    return _material_formulas_v2.support_lip_mark(np, shape)
 
 
 class Mesh:
@@ -81,9 +73,7 @@ class World:
     def at(self,t):
         return np.einsum('t,tkj->kj',timeword(self.degree,t),self.z)
     def direct(self,chart,a,u,t):
-        av,uv=np.broadcast_arrays(np.asarray(a,float),np.asarray(u,float));sh=av.shape
-        tab=Table(self,np.full(av.size,chart,dtype=object),av.ravel(),uv.ravel())
-        return tab.field(t,self.at(t)).reshape(sh+(6,3))
+        return _material_formulas_v2.direct(Table, np, self, chart, a, u, t)
 
 
 class Table:

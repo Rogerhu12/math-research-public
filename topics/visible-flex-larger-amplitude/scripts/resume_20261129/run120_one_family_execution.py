@@ -4,6 +4,11 @@ The physical solver, all parameter bytes, the parent selection rule and the
 original stage numbers are inherited from null_moment_interval_shell_phase.
 Only the three independent initial conditions in this family overlap in time.
 """
+from pathlib import Path as _material_path_v2
+import importlib.util as _material_loader_v2
+_material_spec_v2 = _material_loader_v2.spec_from_file_location("_resume_20261129_material_formulas", _material_path_v2(__file__).with_name("shared_material_formulas.py"))
+_material_formulas_v2 = _material_loader_v2.module_from_spec(_material_spec_v2)
+_material_spec_v2.loader.exec_module(_material_formulas_v2)
 import argparse
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from hashlib import file_digest
@@ -21,9 +26,7 @@ from null_moment_interval_shell_phase import (
 
 
 def source_identity(params, prm):
-    paths = [params, *(HERE.parent / path for path in prm["physical_source_files"])]
-    ids = {f.name: dict(bytes=f.stat().st_size, sha256=sha(f.read_bytes())) for f in paths}
-    return ids, sha(jj(ids))
+    return _material_formulas_v2.source_identity(HERE, jj, sha, params, prm)
 
 
 def coarse_initial_condition(job, prm, family, index):
@@ -51,43 +54,15 @@ def coarse_initial_condition(job, prm, family, index):
 
 
 def read_original_return(out, number, family, level, seed):
-    path = out / ("stage-%02d-return.json" % number)
-    body = path.read_bytes()
-    result = json.loads(body)
-    if (result["stage"], result["family"], result["level"], result["design"]) != (
-            number, family, level, "seed-%s" % seed):
-        raise ValueError("Original stage return identifies a different initial condition")
-    short = {k: result[k] for k in ("stage", "level", "family", "design", "status",
-        "error", "score", "extrema", "point_shape", "point_sha256",
-        "closed_point_sha256", "parent")}
-    short["report"] = dict(path=path.name, bytes=len(body), sha256=sha(body))
-    return short
+    return _material_formulas_v2.read_original_return(json, sha, out, number, family, level, seed)
 
 
 def original_selected_point(job, prm, family, index, short):
-    number = short["stage"]
-    out = job["out"]
-    record = json.loads((out / ("stage-%02d-return.json" % number)).read_bytes())
-    state_path = out / ("stage-%02d-field.npz" % number)
-    with state_path.open("rb") as stream:
-        if (os.fstat(stream.fileno()).st_size, file_digest(stream, "sha256").hexdigest()) != (
-                record["field_npz_bytes"], record["field_npz_sha256"]):
-            raise ValueError("Selected stage field differs from its own complete original report")
-    with np.load(state_path, allow_pickle=False) as arrays:
-        z = arrays["static_and_temporal_words"]
-        flow = arrays["shared_world_rotating_coefficients"]
-    sp, design = prm["levels"][0], prm["starts"][index]
-    pk, identity = point(job, family, sp, design, z, flow)
-    if pk != record["closed_point_sha256"] or identity != record["identity"]:
-        raise ValueError("Recovered original coarse words or original rotation identify a different field")
-    return dict(point=pk, z=z, flow=flow, spec=sp, design=design,
-                score=record["score"], identity=identity)
+    return _material_formulas_v2.original_selected_point(file_digest, json, np, os, point, job, prm, family, index, short)
 
 
 def publish_progress(out, summary, workers):
-    write(out / "matrix-coarse-workers.json", dict(family=summary["matrix_family"],
-          coordinator_pid=os.getpid(), workers=workers))
-    write(out / "summary.json", summary)
+    return _material_formulas_v2.publish_progress(os, write, out, summary, workers)
 
 
 def compute_coarse(params, job, prm, family, summary):
@@ -149,68 +124,7 @@ def compute_coarse(params, job, prm, family, summary):
 
 
 def finish_family(out, prm, f, cur, summary):
-    fam = prm["families"]
-    cfg = prm["terminal"]
-    mesh = np.linspace(0, 1, cfg["mesh_intervals"]+1)
-    phases = np.unique(np.r_[np.linspace(0,1,cfg["phase_intervals"]+1), mesh])
-    dest=out if f==fam[0] else out/f;dest.mkdir(exist_ok=True)
-    world,ref=refine(cur,f,dest,cfg)
-    try:
-        if world is None:raise ArithmeticError("final fixed double-core field unavailable")
-        result=terminal.export(dest,cur["point"],phases,mesh,world.read,lambda x,q:world.read(x,q,0.),
-             progress=lambda v:event(dict(terminal=f,measurement=v)),hold_patch=(0.,1.,.001,.015),
-             material_witness=(1.,float(world.donor.psi_at_longitude(1.98,0.))),chart_read=world.chart,
-             section_extra=np.unique(np.r_[1+field.control.extra_local(world.edge),3+field.control.extra_local(world.edge)]))
-    except (ArithmeticError,ValueError,np.linalg.LinAlgError) as e:
-        result=dict(point_sha256=cur["point"],completed_phases=0,phase_count=len(phases),phases=[],meshes=[],
-              details=[],complete_requested_meshes=False,all_phase_measurements_returned=False,errors=[dict(where="complete double-lip closed body",**exception(e))],finite_extrema={})
-    try:
-        if world is None:raise ArithmeticError("no final represented physical surface")
-        bounds=probe.certificate(world)
-    except (ArithmeticError,ValueError,np.linalg.LinAlgError) as e:
-        bounds=dict(error=exception(e),actual_continuous_reach_verified=False)
-    try:
-        if world is None:raise ArithmeticError("no final represented physical surface")
-        final_flow=probe.measure_flow(world,phases,cfg["fixed_radial"][-1],cfg["fixed_angles"][-1],
-                                      cfg["terminal_flow_offsets"])
-    except (ArithmeticError,ValueError,np.linalg.LinAlgError) as e:
-        final_flow=dict(error=exception(e),requested_phases=len(phases),
-                        coefficient_identity=probe.identity(cur["flow"]),continuous_whole_reach_verified=False)
-    try:
-        if world is None:raise ArithmeticError("no final represented physical surface")
-        final_moment=probe.endpoint_moment_domain(world,phases,cfg["fixed_angles"][-1])
-    except (ArithmeticError,ValueError,np.linalg.LinAlgError) as e:
-        final_moment=dict(error=exception(e),requested_phases=len(phases))
-    try:
-        if world is None:raise ArithmeticError("no physical terminal field")
-        widths=probe.whole_shoulder_domain(world,phases,cfg["fixed_angles"][-1])
-    except (ArithmeticError,ValueError,np.linalg.LinAlgError) as e:
-        widths=dict(error=exception(e),requested_phases=len(phases))
-    try:
-        if world is None:raise ArithmeticError("no final physical surface for the interval comparison")
-        three=probe.three_sites(world,phases,cfg["fixed_angles"][-1])
-    except (ArithmeticError,ValueError,np.linalg.LinAlgError) as err:
-        three=dict(error=exception(err),requested_phases=len(phases))
-    result["straight_interval_three_site_bounds"]=write(dest/"straight-interval-three-label-terminal.json",three)
-    result["whole_matching_width"]=write(dest/"prescribed-exit-shoulders-terminal.json",widths)
-    moment_file=write(dest/"positive-endpoint-terminal.json",final_moment)
-    result["positive_endpoint_domain"]=moment_file
-    try:
-        if world is None:raise ArithmeticError("the physical terminal world was not constructed")
-        core=probe.material.core_enclosure(world.donor.divisions)
-    except (ArithmeticError,ValueError,np.linalg.LinAlgError) as e:
-        core=dict(error=exception(e),core_reach_lower=None,full_shell_reach=None)
-    result["corrected_finite_core"]=write(dest/"corrected-finite-core-terminal.json",core)
-    flow_file=write(dest/"shared-world-flow-terminal.json",final_flow)
-    result["shared_world_flow"]=flow_file
-    macro=write(dest/"continuous-macro-lip-bounds.json",bounds)
-    result["frozen_evaluation"]=ref;result["continuous_macro_bounds"]=macro
-    ix=write(dest/"closed-geometry-index.json",result)
-    summary["terminals"][f]=dict(point=cur["point"],index=ix,phases=len(phases),returned=result.get("completed_phases"),
-             straight_interval_three_site_bounds=result["straight_interval_three_site_bounds"],
-             whole_matching_width=result["whole_matching_width"],corrected_finite_core=result["corrected_finite_core"],errors=result.get("errors"),finite_extrema=result.get("finite_extrema"),analytic_bounds=macro,shared_world_flow=flow_file,positive_endpoint_domain=moment_file,
-             frozen_initial_metric=cur["identity"]["frozen_initial_metric"])
-    write(out/"summary.json",summary)
+    return _material_formulas_v2.finish_family(event, exception, field, np, probe, refine, terminal, write, out, prm, f, cur, summary)
 
 
 def main():

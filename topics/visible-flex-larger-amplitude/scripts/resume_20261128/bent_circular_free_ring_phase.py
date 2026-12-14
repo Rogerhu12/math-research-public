@@ -1,4 +1,9 @@
 """Public full-domain R781 circular three-lobe physical fit, with three separately continued same-metric chains."""
+from pathlib import Path as _material_path_v2
+import importlib.util as _material_loader_v2
+_material_spec_v2 = _material_loader_v2.spec_from_file_location("_resume_20261128_material_formulas", _material_path_v2(__file__).with_name("shared_material_formulas.py"))
+_material_formulas_v2 = _material_loader_v2.module_from_spec(_material_spec_v2)
+_material_spec_v2.loader.exec_module(_material_formulas_v2)
 import argparse,hashlib,importlib.util,json,os,sys,time
 from pathlib import Path
 import numpy as np
@@ -9,66 +14,23 @@ import r781_round_three_lobe_spatial_rings as ref
 from scipy.spatial import cKDTree
 
 def put(path,obj):
-    s=(json.dumps(obj,sort_keys=True,separators=(",",":"),allow_nan=False)+"\n").encode()
-    p=Path(path);p.parent.mkdir(parents=True,exist_ok=True)
-    tmp=p.with_suffix(p.suffix+".tmp");tmp.write_bytes(s);os.replace(tmp,p)
-    return {"path":str(p.name),"bytes":len(s),"sha256":hashlib.sha256(s).hexdigest()}
+    return _material_formulas_v2.put(Path, hashlib, json, os, path, obj)
 
 def ah(a):return hashlib.sha256(np.ascontiguousarray(a,dtype="<f8").tobytes()).hexdigest()
 
 def log(d):print(json.dumps(d,sort_keys=True,separators=(",",":"),allow_nan=False),flush=True)
 
 def charts(conf,order,ind,d):
-    grid=fld.grid(conf["ns"],conf["nv"],order,ind);ns=fld.names(conf["level"])
-    out=[]
-    for key,u,v in grid:
-        z=fld.target(key,u,v,order)
-        anchor=fld.target(key,u,v,20) if order!=20 else z
-        B=fld.basis(key,u,v,anchor,ns,d,20)
-        zh,Bh,C=sysfit.fixed(z,B);out.append((key,u,v,z,zh,Bh,C))
-    return out
+    return _material_formulas_v2.charts(fld, sysfit, conf, order, ind, d)
 
 def base_fields(table,d,ts,order):
-    tables=[];values=[]
-    for key,u,v,z,zh,Bh,C in table:
-        weight=(1. if key=="cylinder" else .52)/np.sqrt(len(u))
-        tables.append((Bh,np.full(len(u),weight),z[:,0]))
-    for t in ts:
-        part=[]
-        for key,u,v,z,zh,Bh,C in table:
-            vv=fld.base(key,u,v,float(t),order,d) if t else z
-            part.append(sysfit.transformed(vv,C))
-        values.append((float(t),part,fld.floor(t,order)))
-    return tables,values
+    return _material_formulas_v2.base_fields(fld, np, sysfit, table, d, ts, order)
 
 def transfer(old,nodes,ns):
-    out=np.zeros((len(nodes)-1,len(ns),3))
-    if old is None:return out
-    prev,oldnodes,keys=old;W=sysfit.clock(oldnodes,nodes[1:]);new=np.einsum("tn,nkd->tkd",W,prev)
-    ids={key:i for i,key in enumerate(ns)}
-    for k,j in enumerate(keys):out[:,ids[j]]=new[:,k]
-    return out
+    return _material_formulas_v2.transfer(np, sysfit, old, nodes, ns)
 
 def stage_fit(conf,par,d,old,progress):
-    order=conf["order"];table=charts(conf,order,False,d);ns=fld.names(conf["level"])
-    T=conf["time_intervals"];nodes=np.linspace(0.,np.pi/2,T+1)
-    # Half-knot phases enter the actual normal equations, not just reporting.
-    ts=np.linspace(0.,np.pi/2,2*T+1)[1:];W=sysfit.clock(nodes,ts)
-    Z=transfer(old,nodes,ns)
-    if old is None:
-        for key,dim,value in d["seed"]:
-            j=ns.index(tuple(key));Z[:,j,dim]=value*np.sin(nodes[1:])
-    tabs,vals=base_fields(table,d,ts,order);hist=[]
-    for it in range(conf["iterations"]):
-        step,read=sysfit.shape_step(tabs,vals,W,Z,par)
-        best=read["current_objective"];picked=0.;newpeak=read["raw_max_gram"]
-        for k in range(par["line_trials"]):
-            f=2.**(-k);v,p=sysfit.objective(tabs,vals,W,Z+f*step,par)
-            if v<best:
-                best,picked,newpeak=v,f,p;Z=Z+f*step;break
-        read.update(accepted_line_scale=picked,actual_new_objective=best,actual_new_peak=newpeak)
-        hist.append(read);progress({"iteration":it,"objective":best,"accepted_scale":picked,"training_gram":newpeak})
-    return Z,nodes,ns,hist
+    return _material_formulas_v2.stage_fit(base_fields, charts, fld, np, sysfit, transfer, conf, par, d, old, progress)
 
 def true_eval(conf,d,Z,nodes,ns,solver):
     other=dict(conf,ns=conf["check_ns"],nv=conf["check_nv"])

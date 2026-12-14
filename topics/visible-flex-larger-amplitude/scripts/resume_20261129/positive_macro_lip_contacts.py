@@ -1,4 +1,9 @@
 """Full second-form margins and all geometrically relevant sampled contacts inside the R873 radius."""
+from pathlib import Path as _material_path_v2
+import importlib.util as _material_loader_v2
+_material_spec_v2 = _material_loader_v2.spec_from_file_location("_resume_20261129_material_formulas", _material_path_v2(__file__).with_name("shared_material_formulas.py"))
+_material_formulas_v2 = _material_loader_v2.module_from_spec(_material_spec_v2)
+_material_spec_v2.loader.exec_module(_material_formulas_v2)
 import numpy as np
 from scipy.spatial import cKDTree
 import ruled_closed_lip_system as geometry
@@ -6,43 +11,7 @@ import ruled_closed_lip_system as geometry
 
 class Shape:
     def __init__(self,j,cut,weight):
-        u,v=j[...,1,:],j[...,2,:]
-        f=geometry.dot(u,v);area=np.linalg.norm(np.cross(u,v),axis=-1)
-        if np.min(area)<1e-10:raise ArithmeticError("degenerate fitted area in full second form")
-        n=np.cross(u,v)/area[...,None];w=area
-        x=j[...,3,:];y=j[...,4,:]-f[...,None]*x
-        z=j[...,5,:]-2*f[...,None]*j[...,4,:]+f[...,None]**2*x
-        a=geometry.dot(n,x);b=geometry.dot(n,y)/w;c=geometry.dot(n,z)/w**2
-        U=a/cut;V=b/cut;W=c/cut
-        vals=[];coefs=[]
-        for sign in (-1.,1.):
-            raw=V**2-(1+sign*U)*(1+sign*W)
-            plus=np.maximum(raw,0.);factor=weight*(raw>0)/(2*cut*np.sqrt(1+plus))
-            vals.append(weight*plus/(1+np.sqrt(1+plus)))
-            coefs.append(np.stack((-sign*(1+sign*W),2*V,-sign*(1+sign*U)),axis=-1)*factor[...,None])
-        for value,index in ((U,0),(W,2)):
-            vals.append(weight*np.maximum(abs(value)-1.,0.))
-            cc=np.zeros(value.shape+(3,));cc[...,index]=weight*np.sign(value)*(abs(value)>1)/cut;coefs.append(cc)
-        self.r=np.stack(vals,axis=-1)
-        self.v=[]
-        for i in range(3):
-            aa,bb,cc=np.eye(3)[i]
-            hn=aa*x+bb*y/w[...,None]+cc*z/w[...,None]**2
-            hn=(hn-n*geometry.dot(hn,n)[...,None])/area[...,None]
-            fw=-bb*b/w-2*cc*c/w
-            ff=-bb*a/w-2*cc*b/w-f*fw/w
-            g=np.zeros_like(j)
-            g[...,1,:]=np.cross(v,hn)+ff[...,None]*v
-            g[...,2,:]=np.cross(hn,u)+ff[...,None]*u+(fw/w)[...,None]*v
-            g[...,3,:]=(aa-bb*f/w+cc*f*f/w**2)[...,None]*n
-            g[...,4,:]=(bb/w-2*cc*f/w**2)[...,None]*n
-            g[...,5,:]=(cc/w**2)[...,None]*n
-            self.v.append(g)
-        self.C=np.stack(coefs,axis=-2)
-        self.facts=dict(maximum_transverse_normal_curvature=float(np.max(abs(a))),
-            maximum_orthonormal_mixed_normal_curvature=float(np.max(abs(b))),
-            maximum_longitudinal_normal_curvature=float(np.max(abs(c))),
-            largest_positive_and_negative_determinant_deficits=[float(np.max(np.maximum(V**2-(1+sg*U)*(1+sg*W),0))) for sg in (-1.,1.)])
+        return _material_formulas_v2.init(geometry, np, self, j, cut, weight)
 
     def mat(self,j):
         h=np.stack([np.sum(g*j,axis=(-2,-1)) for g in self.v],axis=-1)
@@ -123,10 +92,7 @@ class Nearby:
         return geometry.dot(self.dp,j[self.j,0]-j[self.i,0])+geometry.dot(self.dx,j[self.i,1])+geometry.dot(self.dq,j[self.i,2])
 
     def transpose(self,a):
-        out=np.zeros((self.n,6,3));p=a[:,None]*self.dp
-        np.add.at(out[:,0],self.j,p);np.add.at(out[:,0],self.i,-p)
-        np.add.at(out[:,1],self.i,a[:,None]*self.dx);np.add.at(out[:,2],self.i,a[:,None]*self.dq)
-        return out
+        return _material_formulas_v2.transpose(np, self, a)
 
 
 class Chords:

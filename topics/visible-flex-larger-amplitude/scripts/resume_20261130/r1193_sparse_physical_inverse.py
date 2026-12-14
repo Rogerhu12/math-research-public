@@ -6,6 +6,11 @@ phase, including t=0. The finite position envelope is an additional constraint;
 it is not called a continuum bound. Held image, D0, quotient and grip are measured
 independently on each actual corrected phase-zero surface in the full replay.
 """
+from pathlib import Path as _material_path_v2
+import importlib.util as _material_loader_v2
+_material_spec_v2 = _material_loader_v2.spec_from_file_location("_resume_20261130_material_formulas", _material_path_v2(__file__).with_name("shared_material_formulas.py"))
+_material_formulas_v2 = _material_loader_v2.module_from_spec(_material_spec_v2)
+_material_spec_v2.loader.exec_module(_material_formulas_v2)
 import numpy as np
 from scipy.sparse import csr_matrix
 from scipy.sparse.linalg import LinearOperator
@@ -17,16 +22,7 @@ original=sys.modules[__name__]
 
 def signed_ball_queries(tree,p,n,radius):
     """Nearest distinct material point for each signed ball, no pair subsampling."""
-    count=len(p);origin=np.tile(np.arange(count),2)
-    signs=np.r_[np.ones(count),-np.ones(count)]
-    centres=p[origin]+(radius*signs)[:,None]*n[origin]
-    distances,near=tree.query(centres,k=2)
-    take=np.where(near[:,0]!=origin,0,1)
-    target=near[np.arange(2*count),take]
-    distances=distances[np.arange(2*count),take]
-    at=int(np.argmin(distances))
-    return dict(origin=origin,target=target,signs=signs,distances=distances,
-                minimum=float(distances[at]),worst=at)
+    return _material_formulas_v2.signed_ball_queries(np, tree, p, n, radius)
 
 
 class Rows:
@@ -125,29 +121,13 @@ class Rows:
     def add(self,ids,values,gradient):
         self.group.append((ids,gradient,values))
     def mat(self,dj):
-        vals=[np.einsum('nij,nij->n',h,dj[i]) for i,h,_ in self.group]
-        if self.pair is not None:
-            i,q,h,g,_=self.pair;vals.append(np.sum(h*dj[i]+g*dj[q],axis=(1,2)))
-        if self.volume is not None:vals.append(np.array([np.sum(self.volume[1]*dj[:,0])]))
-        return np.concatenate(vals)
+        return _material_formulas_v2.mat(np, self, dj)
     def adj(self,y):
-        out=np.zeros((self.n,6,3));off=0
-        for ids,h,values in self.group:
-            m=len(values);np.add.at(out,ids,h*y[off:off+m,None,None]);off+=m
-        if self.pair is not None:
-            i,q,h,g,values=self.pair;m=len(values);w=y[off:off+m,None,None]
-            np.add.at(out,i,h*w);np.add.at(out,q,g*w);off+=m
-        if self.volume is not None:out[:,0]+=y[off]*self.volume[1]
-        return out
+        return _material_formulas_v2.adj(np, self, y)
 
 
 def volume_gradient(p,tri):
-    a,b,c=(p[tri[:,k]] for k in range(3))
-    v=float(np.sum(a*np.cross(b,c))/6)
-    d=np.zeros_like(p)
-    for k,h in enumerate((np.cross(b,c),np.cross(c,a),np.cross(a,b))):
-        np.add.at(d,tri[:,k],h/6)
-    return v,d
+    return _material_formulas_v2.volume_gradient(np, p, tri)
 
 
 def spatial_column_squares(rows,features,tile):

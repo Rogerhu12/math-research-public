@@ -9,6 +9,11 @@ geometry filter. The affine normal-ball model contains each current nearest
 distinct point, not all unvisited pairs; fresh true queries still cover all
 pairs at every physical trial. No continuum tube follows from this solver.
 """
+from pathlib import Path as _material_path_v2
+import importlib.util as _material_loader_v2
+_material_spec_v2 = _material_loader_v2.spec_from_file_location("_resume_20261130_material_formulas", _material_path_v2(__file__).with_name("shared_material_formulas.py"))
+_material_formulas_v2 = _material_loader_v2.module_from_spec(_material_spec_v2)
+_material_spec_v2.loader.exec_module(_material_formulas_v2)
 import numpy as np
 from scipy.sparse.linalg import lsmr
 from scipy.spatial import cKDTree
@@ -185,26 +190,7 @@ class GeometryModel:
 
 def simplex_dual(matrix, intercept, preferred, mu, weights, cfg):
     """Frank-Wolfe on a genuine finite simplex; return its actual dual gap."""
-    gram = matrix @ matrix.T
-    h = intercept + matrix @ preferred
-    product = gram @ weights
-    gap = np.inf
-    used = 0
-    for used in range(1, cfg['geometry_dual_iterations'] + 1):
-        gradient = mu * product - h
-        vertex = int(np.argmin(gradient))
-        gap = max(0., float(weights @ gradient - gradient[vertex]))
-        if gap <= cfg['geometry_dual_tolerance']:
-            break
-        denominator = mu * float(gram[vertex, vertex] - 2.*product[vertex] + weights @ product)
-        fraction = min(1., gap / max(denominator, 1.e-300))
-        weights *= 1. - fraction
-        weights[vertex] += fraction
-        product = (1. - fraction) * product + fraction * gram[:, vertex]
-    # Recompute after the last real update, including an iteration-budget end.
-    gradient = mu * (gram @ weights) - h
-    gap = max(0., float(weights @ gradient - gradient.min()))
-    return weights, gap, used
+    return _material_formulas_v2.simplex_dual(np, matrix, intercept, preferred, mu, weights, cfg)
 
 
 def minimax_step(model, blocks, preferred_physical, cfg, multiplier):

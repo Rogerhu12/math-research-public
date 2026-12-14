@@ -1,4 +1,9 @@
 """Physical signed-offset flow of R857 on the actual four-piece shell and its first variation."""
+from pathlib import Path as _material_path_v2
+import importlib.util as _material_loader_v2
+_material_spec_v2 = _material_loader_v2.spec_from_file_location("_resume_20261129_material_formulas", _material_path_v2(__file__).with_name("shared_material_formulas.py"))
+_material_formulas_v2 = _material_loader_v2.module_from_spec(_material_spec_v2)
+_material_spec_v2.loader.exec_module(_material_formulas_v2)
 import numpy as np
 import ruled_closed_core as director
 import wide_density_lip_contacts as contacts
@@ -69,27 +74,7 @@ class Local(contacts.Local):
         return j,b
 
 def scan(j,alpha,height,xi,psi,piece):
-    n,_=direction(j,1.)
-    records={}
-    lower=0.;upper=None;weak=0
-    for delta in OFFSETS:
-        er,et,b,bp,h,hp,x,y,R,A,B=sector(j[...,0,:],n,delta,alpha,height)
-        positive=B>0;negative=B<0
-        if np.any(positive):lower=max(lower,float(np.max(-A[positive]/B[positive])))
-        if np.any(negative):
-            v=float(np.min(-A[negative]/B[negative]));upper=v if upper is None else min(v,upper)
-        weak+=int(np.count_nonzero((B==0)&(A<=0)))
-        for lam in (1.,16.,LAMBDA):
-            value,_,_=direction_value(er,h,x,y,n,lam);raw=A+lam*B
-            k=str(int(lam))
-            for label,arr in (("minimum_normalized",value),("minimum_raw",raw)):
-                old=records.setdefault(k,{}).get(label)
-                ij=np.unravel_index(np.argmin(arr),arr.shape);v=float(arr[ij])
-                if old is None or v<old["value"]:
-                    records[k][label]=dict(value=v,piece=piece,material_x=float(piece+xi[ij[0]]),
-                       material_psi=float(psi[ij[1]]),phase=float(alpha),offset=float(delta))
-    return dict(weights=records,strict_lower=lower,strict_upper=upper,zero_B_nonpositive_A=weak,
-                evaluated_signed_points=int(n[...,0].size*len(OFFSETS)))
+    return _material_formulas_v2.scan(LAMBDA, OFFSETS, direction, direction_value, np, sector, j, alpha, height, xi, psi, piece)
 
 
 def combine(left,right):

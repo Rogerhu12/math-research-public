@@ -1,4 +1,9 @@
 """R776 physical Gauss-Newton with actual spectral shape inequalities and active peak Gram rows."""
+from pathlib import Path as _material_path_v2
+import importlib.util as _material_loader_v2
+_material_spec_v2 = _material_loader_v2.spec_from_file_location("_resume_20261128_material_formulas", _material_path_v2(__file__).with_name("shared_material_formulas.py"))
+_material_formulas_v2 = _material_loader_v2.module_from_spec(_material_spec_v2)
+_material_spec_v2.loader.exec_module(_material_formulas_v2)
 import numpy as np
 from scipy.spatial import cKDTree
 from scipy.sparse.linalg import LinearOperator,cg
@@ -67,33 +72,7 @@ def system_at(tables,rows,coef,level_floor,par,linear):
     return obj,peak,H,G,len(r),float(r.max(initial=0.))
 
 def shape_step(tables,base,W,Z,par):
-    K=Z[0].size;nt=len(Z);H=[];g=[];value=0.;peak=0.;npair=0;pairpeak=0.
-    for i,(t,rows,floor) in enumerate(base):
-        c=np.tensordot(W[i],Z,axes=1);v,k,HH,gg,n,r=system_at(tables,rows,c,floor,par,True)
-        H.append(HH);g.append(gg);value+=v;peak=max(peak,k);npair+=n;pairpeak=max(pairpeak,r)
-    H=np.array(H);g=np.array(g);G=W.T@g
-    diag=np.einsum("tp,ti->pi",W*W,np.diagonal(H,axis1=1,axis2=2))
-    reg=par["damping"]*max(np.mean(diag),1.e-7)
-    def mul(x):
-        b=W@x.reshape(nt,K)
-        return (W.T@np.einsum("tij,tj->ti",H,b)+reg*x.reshape(nt,K)).ravel()
-    A=LinearOperator((nt*K,nt*K),matvec=mul);M=LinearOperator(A.shape,matvec=lambda x:x/(diag.ravel()+reg))
-    its=[0]
-    def count(_):its[0]+=1
-    update,info=cg(A,-G.ravel(),M=M,rtol=par["cg_tol"],atol=0.,maxiter=par["cg_max"],callback=count)
-    out=update.reshape(Z.shape);move=0.;slope=0.
-    for i,(t,rows,floor) in enumerate(base):
-        c=np.tensordot(W[i],Z,axes=1);dx=np.tensordot(W[i],out,axes=1)
-        for (B,w,pos),f0 in zip(tables,rows):
-            for j in range(0,len(B),par["jac_chunk"]):
-                ix=slice(j,j+par["jac_chunk"]);_,D=field.apply(f0[ix],B[ix],c,floor,True)
-                d=np.einsum("nrkd,kd->nrd",D,dx)
-                move=max(move,float(np.linalg.norm(d[:,0],axis=-1).max()))
-                slope=max(slope,float(np.linalg.norm(d[:,1:3],axis=-1).max()))
-    fac=min(1.,par["step_displacement"]/max(move,1.e-15),par["step_tangent"]/max(slope,1.e-15))
-    return fac*out,dict(current_objective=value,raw_max_gram=peak,cg_status=int(info),cg_iterations=its[0],
-           raw_update_norm=float(np.linalg.norm(out)),raw_physical_move=move,
-           raw_orthonormal_tangent_move=slope,trust_factor=fac,active_global_ordered_pairs=npair,worst_pair_residual=pairpeak)
+    return _material_formulas_v2.shape_step(LinearOperator, cg, field, np, system_at, tables, base, W, Z, par)
 
 def objective(tables,base,W,Z,par):
     value=0.;peak=0.

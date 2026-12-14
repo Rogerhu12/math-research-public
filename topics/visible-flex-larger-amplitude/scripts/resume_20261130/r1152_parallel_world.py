@@ -1,4 +1,9 @@
 """Whole R1152 material mesh and analytic, three-component time-dependent Fourier word."""
+from pathlib import Path as _material_path_v2
+import importlib.util as _material_loader_v2
+_material_spec_v2 = _material_loader_v2.spec_from_file_location("_resume_20261130_material_formulas", _material_path_v2(__file__).with_name("shared_material_formulas.py"))
+_material_formulas_v2 = _material_loader_v2.module_from_spec(_material_spec_v2)
+_material_spec_v2.loader.exec_module(_material_formulas_v2)
 import hashlib
 import json
 import numpy as np
@@ -72,9 +77,7 @@ class World:
     def at(self,t):
         return np.einsum('t,tkj->kj',timeword(self.degree,t),self.z)
     def direct(self,chart,a,u,t):
-        av,uv=np.broadcast_arrays(np.asarray(a,float),np.asarray(u,float));sh=av.shape
-        tab=Table(self,np.full(av.size,chart,dtype=object),av.ravel(),uv.ravel())
-        return tab.field(t,self.at(t)).reshape(sh+(6,3))
+        return _material_formulas_v2.direct(Table, np, self, chart, a, u, t)
 
 
 class Table:

@@ -4,6 +4,11 @@ The physical solver, all parameter bytes, the parent selection rule and the
 original stage numbers are inherited from strong_end_affine_shell_phase.
 Only the three independent initial conditions in this family overlap in time.
 """
+from pathlib import Path as _material_path_v2
+import importlib.util as _material_loader_v2
+_material_spec_v2 = _material_loader_v2.spec_from_file_location("_resume_20261129_material_formulas", _material_path_v2(__file__).with_name("shared_material_formulas.py"))
+_material_formulas_v2 = _material_loader_v2.module_from_spec(_material_spec_v2)
+_material_spec_v2.loader.exec_module(_material_formulas_v2)
 import argparse
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from hashlib import file_digest
@@ -21,9 +26,7 @@ from strong_end_affine_shell_phase import (
 
 
 def source_identity(params, prm):
-    paths = [params, *(HERE.parent / path for path in prm["physical_source_files"])]
-    ids = {f.name: dict(bytes=f.stat().st_size, sha256=sha(f.read_bytes())) for f in paths}
-    return ids, sha(jj(ids))
+    return _material_formulas_v2.source_identity(HERE, jj, sha, params, prm)
 
 
 def coarse_initial_condition(job, prm, family, index):
@@ -52,43 +55,15 @@ def coarse_initial_condition(job, prm, family, index):
 
 
 def read_original_return(out, number, family, level, seed):
-    path = out / ("stage-%02d-return.json" % number)
-    body = path.read_bytes()
-    result = json.loads(body)
-    if (result["stage"], result["family"], result["level"], result["design"]) != (
-            number, family, level, "seed-%s" % seed):
-        raise ValueError("Original stage return identifies a different initial condition")
-    short = {k: result[k] for k in ("stage", "level", "family", "design", "status",
-        "error", "score", "extrema", "point_shape", "point_sha256",
-        "closed_point_sha256", "parent")}
-    short["report"] = dict(path=path.name, bytes=len(body), sha256=sha(body))
-    return short
+    return _material_formulas_v2.read_original_return(json, sha, out, number, family, level, seed)
 
 
 def original_selected_point(job, prm, family, index, short):
-    number = short["stage"]
-    out = job["out"]
-    record = json.loads((out / ("stage-%02d-return.json" % number)).read_bytes())
-    state_path = out / ("stage-%02d-field.npz" % number)
-    with state_path.open("rb") as stream:
-        if (os.fstat(stream.fileno()).st_size, file_digest(stream, "sha256").hexdigest()) != (
-                record["field_npz_bytes"], record["field_npz_sha256"]):
-            raise ValueError("Selected stage field differs from its own complete original report")
-    with np.load(state_path, allow_pickle=False) as arrays:
-        z = arrays["static_and_temporal_words"]
-        flow = arrays["shared_world_rotating_coefficients"]
-    sp, design = prm["levels"][0], prm["starts"][index]
-    pk, identity = point(job, family, sp, design, z, flow)
-    if pk != record["closed_point_sha256"] or identity != record["identity"]:
-        raise ValueError("Recovered original coarse words or original rotation identify a different field")
-    return dict(point=pk, z=z, flow=flow, spec=sp, design=design,
-                score=record["score"], identity=identity)
+    return _material_formulas_v2.original_selected_point(file_digest, json, np, os, point, job, prm, family, index, short)
 
 
 def publish_progress(out, summary, workers):
-    write(out / "matrix-coarse-workers.json", dict(family=summary["matrix_family"],
-          coordinator_pid=os.getpid(), workers=workers))
-    write(out / "summary.json", summary)
+    return _material_formulas_v2.publish_progress(os, write, out, summary, workers)
 
 
 def compute_coarse(params, job, prm, family, summary):

@@ -1,4 +1,9 @@
 """Public full-domain R776 short-shell physical fit, with three separately continued same-metric chains."""
+from pathlib import Path as _material_path_v2
+import importlib.util as _material_loader_v2
+_material_spec_v2 = _material_loader_v2.spec_from_file_location("_resume_20261128_material_formulas", _material_path_v2(__file__).with_name("shared_material_formulas.py"))
+_material_formulas_v2 = _material_loader_v2.module_from_spec(_material_spec_v2)
+_material_spec_v2.loader.exec_module(_material_formulas_v2)
 import argparse,hashlib,importlib.util,json,os,sys,time
 from pathlib import Path
 import numpy as np
@@ -9,10 +14,7 @@ import r778_normal_periodic_closed_corrugation as ref
 from scipy.spatial import cKDTree
 
 def put(path,obj):
-    s=(json.dumps(obj,sort_keys=True,separators=(",",":"),allow_nan=False)+"\n").encode()
-    p=Path(path);p.parent.mkdir(parents=True,exist_ok=True)
-    tmp=p.with_suffix(p.suffix+".tmp");tmp.write_bytes(s);os.replace(tmp,p)
-    return {"path":str(p.name),"bytes":len(s),"sha256":hashlib.sha256(s).hexdigest()}
+    return _material_formulas_v2.put(Path, hashlib, json, os, path, obj)
 
 def ah(a):return hashlib.sha256(np.ascontiguousarray(a,dtype="<f8").tobytes()).hexdigest()
 
@@ -27,80 +29,16 @@ def charts(conf,order,ind,d):
     return out
 
 def base_fields(table,d,ts,order):
-    tables=[];values=[]
-    for key,u,v,z,zh,Bh,C in table:
-        weight=(1. if key=="cylinder" else .52)/np.sqrt(len(u))
-        tables.append((Bh,np.full(len(u),weight),z[:,0]))
-    for t in ts:
-        part=[]
-        for key,u,v,z,zh,Bh,C in table:
-            vv=fld.base(key,u,v,float(t),order,d) if t else z
-            part.append(sysfit.transformed(vv,C))
-        values.append((float(t),part,fld.floor(t,order)))
-    return tables,values
+    return _material_formulas_v2.base_fields(fld, np, sysfit, table, d, ts, order)
 
 def transfer(old,nodes,ns):
-    out=np.zeros((len(nodes)-1,len(ns),3))
-    if old is None:return out
-    prev,oldnodes,keys=old;W=sysfit.clock(oldnodes,nodes[1:]);new=np.einsum("tn,nkd->tkd",W,prev)
-    ids={key:i for i,key in enumerate(ns)}
-    for k,j in enumerate(keys):out[:,ids[j]]=new[:,k]
-    return out
+    return _material_formulas_v2.transfer(np, sysfit, old, nodes, ns)
 
 def stage_fit(conf,par,d,old,progress):
-    order=conf["order"];table=charts(conf,order,False,d);ns=fld.names(conf["level"])
-    T=conf["time_intervals"];nodes=np.linspace(0.,np.pi/2,T+1)
-    # Half-knot phases enter the actual normal equations, not just reporting.
-    ts=np.linspace(0.,np.pi/2,2*T+1)[1:];W=sysfit.clock(nodes,ts)
-    Z=transfer(old,nodes,ns)
-    if old is None:
-        for key,dim,value in d["seed"]:
-            j=ns.index(tuple(key));Z[:,j,dim]=value*np.sin(nodes[1:])
-    tabs,vals=base_fields(table,d,ts,order);hist=[]
-    for it in range(conf["iterations"]):
-        step,read=sysfit.shape_step(tabs,vals,W,Z,par)
-        best=read["current_objective"];picked=0.;newpeak=read["raw_max_gram"]
-        for k in range(par["line_trials"]):
-            f=2.**(-k);v,p=sysfit.objective(tabs,vals,W,Z+f*step,par)
-            if v<best:
-                best,picked,newpeak=v,f,p;Z=Z+f*step;break
-        read.update(accepted_line_scale=picked,actual_new_objective=best,actual_new_peak=newpeak)
-        hist.append(read);progress({"iteration":it,"objective":best,"accepted_scale":picked,"training_gram":newpeak})
-    return Z,nodes,ns,hist
+    return _material_formulas_v2.stage_fit(base_fields, charts, fld, np, sysfit, transfer, conf, par, d, old, progress)
 
 def true_eval(conf,d,Z,nodes,ns):
-    other=dict(conf,ns=conf["check_ns"],nv=conf["check_nv"])
-    table=charts(other,conf["check_order"],True,d);times=np.linspace(0.,np.pi/2,conf["check_phases"])
-    W=sysfit.clock(nodes,times);by={};peaks={};phase_rows=[];initial=None;held=[];mark=[];support=[]
-    for i,t in enumerate(times):
-        co=np.tensordot(W[i],Z,axes=1);gmx=0.;kmx=0.;amin=float("inf");cloud=[]
-        for key,u,v,z,zh,Bh,C in table:
-            vv=fld.base(key,u,v,float(t),conf["check_order"],d) if t else z
-            F=sysfit.transformed(vv,C)
-            F=fld.apply(F,Bh,co,fld.floor(float(t),conf["check_order"]),False)[0]
-            op,pk,ar=sysfit.stats(F);cloud.append(F[:,0])
-            m0=np.einsum("nid,njd->nij",z[:,1:3],z[:,1:3])
-            ab=np.einsum("nij,njd->nid",np.linalg.inv(np.swapaxes(C,1,2)),F[:,1:3])
-            gm=np.einsum("nid,njd->nij",ab,ab);err=gm-m0
-            den=np.sqrt(np.maximum(m0[:,0,0]*m0[:,1,1],1.e-30))
-            for met,arr,sg in (("gram",op,1),("curvature",pk,1),("area",ar,-1),
-                   ("covariant_ee",abs(err[:,0,0])/m0[:,0,0],1),
-                   ("covariant_mixed",abs(err[:,0,1])/den,1),("covariant_vv",abs(err[:,1,1])/m0[:,1,1],1)):
-                j=int(np.argmax(sg*arr));val=float(arr[j]);rec={"value":val,"phase":float(t),
-                        "chart":key,"u":float(u[j]),"v":float(v[j])}
-                cp=by.setdefault(key,{})
-                if met not in cp or val*sg>sg*cp[met]["value"]:cp[met]=rec
-                if met not in peaks or val*sg>sg*peaks[met]["value"]:peaks[met]=rec
-            gmx=max(gmx,float(op.max()));kmx=max(kmx,float(pk.max()));amin=min(amin,float(ar.min()))
-        pts=np.concatenate(cloud);yf=fld.floor(float(t),conf["check_order"]);support.append([float(t),yf,float(pts[:,1].min()),float(pts[:,1].min()-yf)])
-        phase_rows.append([float(t),gmx,kmx,amin])
-        if initial is None:initial=pts;c0=cKDTree(pts)
-        if i in (0,len(times)//2,len(times)-1):
-            ct=cKDTree(pts)
-            held.append([float(t),float(c0.query(pts)[0].max()),float(ct.query(initial)[0].max())])
-    return dict(peaks=peaks,charts=by,phase_gram_curvature_area=phase_rows,finite_two_directed_held=held,
-                evaluation_order=conf["check_order"],station_count=other["ns"],bridge_subdivisions=other["nv"],
-                finite_points_per_phase=sum(len(x[1]) for x in table),phase_axis_floor_minimum_margin=support)
+    return _material_formulas_v2.true_eval(cKDTree, charts, fld, np, sysfit, conf, d, Z, nodes, ns)
 
 def identity(d,ns,Z,nodes,files,par,path):
     docs={"schema":"r776-inward-normal-swing-closed-field-v1","design":d,"column_names":ns,"actual_coefficient_le_f64":ah(Z),

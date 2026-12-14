@@ -1,4 +1,9 @@
 """Matrix-free full Cartesian Gauss-Newton on the single R1152 moving-parallel target and complete chart set."""
+from pathlib import Path as _material_path_v2
+import importlib.util as _material_loader_v2
+_material_spec_v2 = _material_loader_v2.spec_from_file_location("_resume_20261130_material_formulas", _material_path_v2(__file__).with_name("shared_material_formulas.py"))
+_material_formulas_v2 = _material_loader_v2.module_from_spec(_material_spec_v2)
+_material_spec_v2.loader.exec_module(_material_formulas_v2)
 from pathlib import Path
 import sys
 import numpy as np
@@ -88,29 +93,13 @@ class Rows:
     def add(self,ids,values,gradient):
         self.group.append((ids,gradient,values))
     def mat(self,dj):
-        vals=[np.einsum('nij,nij->n',h,dj[i]) for i,h,_ in self.group]
-        if self.pair is not None:
-            i,q,h,g,_=self.pair;vals.append(np.sum(h*dj[i]+g*dj[q],axis=(1,2)))
-        if self.volume is not None:vals.append(np.array([np.sum(self.volume[1]*dj[:,0])]))
-        return np.concatenate(vals)
+        return _material_formulas_v2.mat(np, self, dj)
     def adj(self,y):
-        out=np.zeros((self.n,6,3));off=0
-        for ids,h,values in self.group:
-            m=len(values);np.add.at(out,ids,h*y[off:off+m,None,None]);off+=m
-        if self.pair is not None:
-            i,q,h,g,values=self.pair;m=len(values);w=y[off:off+m,None,None]
-            np.add.at(out,i,h*w);np.add.at(out,q,g*w);off+=m
-        if self.volume is not None:out[:,0]+=y[off]*self.volume[1]
-        return out
+        return _material_formulas_v2.adj(np, self, y)
 
 
 def volume_gradient(p,tri):
-    a,b,c=(p[tri[:,k]] for k in range(3))
-    v=float(np.sum(a*np.cross(b,c))/6)
-    d=np.zeros_like(p)
-    for k,h in enumerate((np.cross(b,c),np.cross(c,a),np.cross(a,b))):
-        np.add.at(d,tri[:,k],h/6)
-    return v,d
+    return _material_formulas_v2.volume_gradient(np, p, tri)
 
 
 class Problem:
@@ -128,27 +117,16 @@ class Problem:
                                  freq[None,:,None],w.shape)
         self.norm=np.sqrt(len(self.ph))
     def apply(self,z):
-        w=self.w;m=self.mesh
-        effective=np.einsum('pd,dkc->kpc',self.tau,z).reshape(len(w.keys),-1)
-        return (self.tab.b@effective).reshape(len(m.a),6,len(self.ph),3)
+        return _material_formulas_v2.apply(np, self, z)
     def transpose(self,dj):
-        eff=(self.tab.b.T@dj.reshape(6*len(self.mesh.a),-1)).reshape(len(self.w.keys),len(self.ph),3)
-        return np.einsum('pd,kpc->dkc',self.tau,eff)
+        return _material_formulas_v2.transpose(np, self, dj)
     def eval(self,z):
         j=self.raw+self.apply(z)
         rows=[Rows(j[:,:,i],self.mesh,self.inv,self.vol,t,self.cfg) for i,t in enumerate(self.ph)]
         vec=np.concatenate([r.val/self.norm for r in rows]+[(self.reg*z).ravel()])
         return rows,vec
     def operator(self,rows,length):
-        ends=np.r_[0,np.cumsum([len(r.val) for r in rows])]
-        nw=self.w.z.size
-        def mat(x):
-            x=x.reshape(self.w.shape);delta=self.apply(x)
-            return np.concatenate([r.mat(delta[:,:,i])/self.norm for i,r in enumerate(rows)]+[(self.reg*x).ravel()])
-        def adj(y):
-            dj=np.stack([r.adj(y[ends[i]:ends[i+1]])/self.norm for i,r in enumerate(rows)],axis=2)
-            return (self.transpose(dj)+self.reg*y[ends[-1]:].reshape(self.w.shape)).ravel()
-        return LinearOperator((length,nw),matvec=mat,rmatvec=adj,dtype=float)
+        return _material_formulas_v2.operator(LinearOperator, np, self, rows, length)
 
 
 def train(w,cfg,seed,jitter,progress=None):

@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
 """Optimize the same R757 metric directly on both full rolls, caps and their shared rims."""
+from pathlib import Path as _material_path_v2
+import importlib.util as _material_loader_v2
+_material_spec_v2 = _material_loader_v2.spec_from_file_location("_resume_20261128_material_formulas", _material_path_v2(__file__).with_name("shared_material_formulas.py"))
+_material_formulas_v2 = _material_loader_v2.module_from_spec(_material_spec_v2)
+_material_spec_v2.loader.exec_module(_material_formulas_v2)
 import argparse
 import hashlib
 import importlib
@@ -42,43 +47,7 @@ def pair_list(F,sign,quota):
 
 class Objective:
     def __init__(self,M,cfg):
-        m=M.mesh;self.cfg=cfg
-        E,C,G=[j.asarray(x) for x in m.g0];su=j.sqrt(j.maximum(E,1.e-22))
-        ratio=C/E;sv=j.sqrt(j.maximum(G-C*C/E,1.e-22))
-        # Equal chart totals, with explicit additional endpoint and nearby collar rows.
-        weights=m.weight**2
-        onedge=np.zeros(len(weights),bool)
-        for name,u,v,sl in m.cases:
-            if name.startswith("end"):onedge[sl]=v>=m.delay.END_LENGTH*.96
-            elif name in ("cap+","cap-"):onedge[sl]=v>=.96
-        weights=weights*(1+cfg["rim_weight"]*onedge);wt=j.asarray(weights/weights.sum())
-        def dot(a,b):return j.sum(a*b,axis=-1)
-        def pp(x):return 2*(j.sqrt(1+x*x)-1)
-        def tail(x,p):return (logsumexp(p*x)-j.log(x.size))/p
-        def loss(F,pairs):
-            a,b=F[:,1],F[:,2]
-            aa=a/su[:,None];bb=(b-ratio[:,None]*a)/sv[:,None]
-            e=dot(aa,aa)-1;c=dot(aa,bb);g=dot(bb,bb)-1
-            norm=j.sqrt(e*e+2*c*c+g*g+1.e-24)
-            gradn=j.cross(a,b);det=dot(gradn,gradn);safe=j.maximum(det,1.e-20)
-            normal=gradn/j.sqrt(safe)[:,None]
-            ii=j.sum(F[:,3:6]*normal[:,None],axis=-1)
-            eg=dot(a,a);cg=dot(a,b);gg=dot(b,b)
-            K=(ii[:,0]*ii[:,2]-ii[:,1]**2)/safe
-            H=(gg*ii[:,0]-2*cg*ii[:,1]+eg*ii[:,2])/(2*safe)
-            princ=j.sqrt(H*H+1.e-16)+j.sqrt(j.maximum(H*H-K,1.e-16))
-            excess=j.maximum(princ/cfg["curvature_cap"]-1,0.)
-            ar=j.sqrt(safe)/(su*sv)
-            x,y=pairs.T;ch=F[y,0]-F[x,0]
-            charge=2*cfg["tube_radius"]*j.abs(dot(normal[x],ch))/j.maximum(dot(ch,ch),1.e-14)
-            bad=j.maximum(charge-1,0.)
-            return (cfg["gram_weight"]*j.sum(wt*pp(norm))+
-                    cfg["gram_peak"]*pp(tail(norm,4.))+
-                    cfg["bend_weight"]*j.sum(wt*pp(excess))+
-                    cfg["bend_peak"]*pp(tail(excess,2.))+
-                    cfg["area_weight"]*j.sum(wt*pp(j.maximum(.54-ar,0.)))+
-                    cfg["pair_weight"]*(j.mean(pp(bad))+.20*pp(tail(bad,2.))))
-        self.eval=jax.jit(jax.value_and_grad(loss,0))
+        return _material_formulas_v2.init(j, jax, logsumexp, np, self, M, cfg)
 
 def config_key(d,cfg,p,z,nt):
     return fns.shared_config_key(digest, hashlib, json, d, cfg, p, z, nt)

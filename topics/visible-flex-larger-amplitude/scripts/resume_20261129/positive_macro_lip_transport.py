@@ -1,4 +1,9 @@
 """R869 physical Cartesian height charts, integrated angular derivative and actual overlap costs."""
+from pathlib import Path as _material_path_v2
+import importlib.util as _material_loader_v2
+_material_spec_v2 = _material_loader_v2.spec_from_file_location("_resume_20261129_material_formulas", _material_path_v2(__file__).with_name("shared_material_formulas.py"))
+_material_formulas_v2 = _material_loader_v2.module_from_spec(_material_spec_v2)
+_material_spec_v2.loader.exec_module(_material_formulas_v2)
 import numpy as np
 import positive_macro_lip_flow as signed_flow
 
@@ -25,41 +30,11 @@ def base_values(b):
 
 
 def choices(j,b):
-    T,_=unit_jet(j);P=j[...,2,:]
-    f,_,w2,_=base_values(b)
-    if np.any(w2<1.e-12):raise ArithmeticError("singular physical initial angular frame in R869")
-    v2=1-T*T
-    # These are squared signed-root margins; choose a chart before computing its square root.
-    score=v2-(P-T*f[...,None])**2/w2[...,None]
-    normal=np.cross(T,P);sign=np.where(normal<0,-1.,1.)
-    axis=np.argmax(score,axis=-1)
-    previous=np.concatenate((axis[:1],axis[:-1]),axis=0)
-    return axis,previous,sign
+    return _material_formulas_v2.choices(base_values, np, unit_jet, j, b)
 
 
 def chart(j,b,which,sign):
-    axis=np.eye(3)[which];sg=np.take_along_axis(sign,which[...,None],axis=-1)[...,0]
-    T,Ts=unit_jet(j);P=j[...,2,:];Ps=j[...,4,:]
-    f,fs,w2,wds=base_values(b)
-    z=dot(T,axis);zs=dot(Ts,axis);H=dot(P,axis);Hs=dot(Ps,axis)
-    v2=1-z*z;w=np.sqrt(w2)
-    # Mark invalid input explicitly. Dummy denominators only serve inactive
-    # arithmetic. Invalid sites contribute a real domain debt and no transport observation.
-    raw=v2-(H-z*f)**2/w2
-    usable=(v2.real>1.e-7)&(raw.real>1.e-7)
-    v=np.sqrt(np.where(usable,v2,1.))
-    t=(T-z[...,None]*axis)/v[...,None];N=np.cross(axis,t)
-    vs=-z*zs/v
-    B=(H-z*f)/v;Bs=(Hs-zs*f-z*fs-B*vs)/v
-    p=(f-z*H)/v;ps=(fs-zs*H-z*Hs-p*vs)/v
-    J=sg*np.sqrt(np.where(usable,w2-B*B,1.));Js=(wds-B*Bs)/J
-    phis=dot(Ts,N)/v
-    target=p[...,None]*t+J[...,None]*N+H[...,None]*axis
-    target_s=(ps-J*phis)[...,None]*t+(Js+p*phis)[...,None]*N+Hs[...,None]*axis
-    err=(P-target)/w[...,None]
-    derivative=Ps-target_s
-    transport=np.stack((dot(t,derivative)/w,dot(N,derivative)/w),axis=-1)
-    return raw,usable,np.where(usable[...,None],err,0.),np.where(usable[...,None],transport,0.)
+    return _material_formulas_v2.chart(base_values, dot, np, unit_jet, j, b, which, sign)
 
 
 class Transport:
@@ -86,26 +61,10 @@ class Transport:
         self.grads=None
 
     def linearize(self):
-        if self.grads is not None:return
-        j,b=self.inputs
-        self.grads=np.empty(self.r.shape+(2,4,3))
-        for side in range(2):
-            src=(j if side==0 else b).astype(complex)
-            for a in range(4):
-                for c in range(3):
-                    src[...,a+1,c]+=1.e-24j
-                    val=self.value(src,b)[0] if side==0 else self.value(j,src)[0]
-                    self.grads[...,side,a,c]=val.imag/1.e-24
-                    src[...,a+1,c]-=1.e-24j
+        return _material_formulas_v2.linearize(np, self)
 
     def value(self,j,b):
-        raw,good,err,flow=chart(j,b,self.axis,self.sign)
-        prv,ok,other,_=chart(j,b,self.previous,self.sign)
-        gap=np.where((self.switch&good&ok)[...,None],err-other,0.)
-        domain=np.where(raw.real<.04,.04-raw,0.)
-        back=np.where(self.switch&(prv.real<.003),.003-prv,0.)
-        values=np.concatenate((domain[...,None],.16*flow,.45*err,back[...,None],gap),axis=-1)
-        return self.weight*values*self.mask[...,None],raw,good,err,flow,prv,ok,gap
+        return _material_formulas_v2.value(chart, np, self, j, b)
 
     def jvp(self,j,b):
         self.linearize()
@@ -113,12 +72,7 @@ class Transport:
         return np.sum(self.grads*vec[...,None,:,:,:],axis=(-3,-2,-1))
 
     def vjp(self,y):
-        self.linearize()
-        vals=np.sum(self.grads*y[...,None,None,None],axis=-4)
-        shape=y.shape[:-1]+(6,3)
-        j=np.zeros(shape);b=np.zeros(shape)
-        j[...,1:5,:]=vals[...,0,:,:];b[...,1:5,:]=vals[...,1,:,:]
-        return j,b
+        return _material_formulas_v2.vjp(np, self, y)
 
 
 class Local(signed_flow.Local):

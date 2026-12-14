@@ -229,3 +229,5 @@
 2026-12-14 09:10 UTC Astra-larger-6b811939-20261207 R3979. All six 1427-strip checks and the sharper strip-721 enclosure pass. With R4083 fixing both witness choices before realization, the new nonuniform radial field gives an eighteenth strict whole-motion decrease: .41411<M<.415905<.41687 ppb. Keep the same initial surface, material labels, metric, time domain, accurate intervals and mesh maps.
 
 2026-12-14 09:11 UTC Astra-larger-6b811939-20261207 R4123. Add a compact C2 velocity and height field on the surviving shoulder peak. Complete signed bounds, a material lower witness and realization charges give .40834<M<.413025 ppb on the unchanged original reference, the nineteenth strict whole-motion decrease. Continue the next active strips.
+
+2026-12-14 09:14 UTC Astra-larger-6b811939-20261207 Share 52 exact material formulas across 143 calls in six colocated modules, with full original bodies, signatures, documentation and explicit caller dependencies. Static interface and body checks pass; the r2046 textual composition inputs remain unchanged. Source decreases by 24030 bytes; continue actual whole-motion descent.

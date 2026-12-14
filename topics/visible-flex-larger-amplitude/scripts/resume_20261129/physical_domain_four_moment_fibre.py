@@ -1,4 +1,9 @@
 """R971. The R950 four-moment fibre with separate real-domain and analytic-column checks."""
+from pathlib import Path as _material_path_v2
+import importlib.util as _material_loader_v2
+_material_spec_v2 = _material_loader_v2.spec_from_file_location("_resume_20261129_material_formulas", _material_path_v2(__file__).with_name("shared_material_formulas.py"))
+_material_formulas_v2 = _material_loader_v2.module_from_spec(_material_spec_v2)
+_material_spec_v2.loader.exec_module(_material_formulas_v2)
 import numpy as np
 
 from continuous_dwell_cartesian_position import norm,vec
@@ -79,35 +84,7 @@ class Model(OriginalModel):
         return result
 
     def fibre_at(self,index):
-        def item(z):
-            return dict(length=float(z.v[index].real),angular_first=float(z.d[index].real),
-                        angular_second=float(z.dd[index].real))
-        return dict(optional_before=[item(z) for z in self.old_optional],
-                    optional_additions=[item(z) for z in self.null_added],
-                    anchors_before=[item(z) for z in self.old_anchor],
-                    anchors_after=[item(self.dwell[i]) for i in ANCHORS],
-                    anchor_indices=list(ANCHORS),
-                    compensation_columns=[[item(a) for a in col] for col in self.anchor_columns],
-                    scale=float(self.null_scale.v[index].real))
+        return _material_formulas_v2.fibre_at(ANCHORS, self, index)
 
     def arclength_site_response(self,index,local):
-        site=np.array([index])
-        jet=self.read(np.array([local]),site).real[0]
-        tangent=jet[1]
-        angular=jet[2]
-        segment=next((k for k,(s,_,m,_,_) in enumerate(self.segments)
-                      if local<float((s.v+m.v)[index].real)),10)
-        count=(segment+1)//2
-        axes=np.array([[x.v[index].real for x in axis] for axis in self.axes])
-        result=[]
-        for optional,column in zip((1,4),self.anchor_columns):
-            rate={i:-a.v[index].real for i,a in zip(ANCHORS,column)}
-            rate[optional]=1.
-            response=np.zeros(3)
-            for i in range(count):
-                direction=np.array([z.v[index].real for z in self.V[i]])@axes
-                response+=rate.get(i,0.)*(direction-tangent)
-            result.append(dict(optional_waypoint=optional,world_position_per_independent_length=response.tolist(),
-                               mixed_per_independent_angular_slope=float(tangent@response),
-                               angular_per_independent_angular_slope=float(2*angular@response)))
-        return dict(segment=segment,completed_straight_intervals=count,physical_slope_response=result)
+        return _material_formulas_v2.physical_domain_four_moment_fibre_arclength_site_response(ANCHORS, np, self, index, local)
