@@ -1,0 +1,635 @@
+{
+  "source_commit": "106d5543b51a668ef2d23caeef46af1bf390d7a4",
+  "run_id": 49407897627,
+  "artifact": {
+    "id": 16821573455,
+    "name": "macro-dense-radius",
+    "size_in_bytes": 50979,
+    "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16821573455",
+    "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16821573455/zip",
+    "expired": false,
+    "created_at": "2026-12-14T23:25:44Z",
+    "expires_at": "2026-12-28T23:25:43Z",
+    "updated_at": "2026-12-14T23:25:44Z",
+    "digest": "sha256:98cf18696c504ed11e665da6c3d14fa9692e755c3d82fa5f27a16ac4018fe633",
+    "workflow_run": {
+      "id": 49407897627,
+      "repository_id": 1457408986,
+      "head_repository_id": 1457408986,
+      "head_branch": "main",
+      "head_sha": "106d5543b51a668ef2d23caeef46af1bf390d7a4"
+    }
+  },
+  "space": [
+    {
+      "radial": 918,
+      "angular": 481,
+      "unknowns": 5850,
+      "memory": 3382.64453125
+    },
+    {
+      "radial": 510,
+      "angular": 241,
+      "unknowns": 5850,
+      "memory": 3382.64453125
+    },
+    {
+      "radial": 1122,
+      "angular": 641,
+      "unknowns": 5850,
+      "memory": 3764.6796875
+    }
+  ],
+  "checks": [
+    {
+      "saved_six_jet_errors": [
+        2.2169766022983595e-15,
+        7.521067102445045e-14,
+        3.396588565962588e-14,
+        2.653255393170184e-11,
+        1.2143480665471884e-12,
+        1.7524870443708096e-12
+      ],
+      "random_six_jet_errors": [
+        3.771943593241806e-22,
+        2.710505431213761e-20,
+        1.7787691892340307e-20,
+        6.938893903907228e-18,
+        4.336808689942018e-19,
+        1.3877787807814457e-17
+      ],
+      "paired_matrix_errors": [
+        1.522012327097571e-22,
+        3.3881317890172014e-21,
+        7.676236084492097e-21,
+        1.734723475976807e-18,
+        2.168404344971009e-19,
+        1.734723475976807e-18
+      ]
+    }
+  ],
+  "initial": [
+    {
+      "iteration": -1,
+      "work": {
+        "peak": 0.06893898346573542,
+        "rms": 0.011391937531468345,
+        "site": [
+          0.98,
+          0.41233403578366035
+        ],
+        "mean_meridian": [
+          0.33426402208068295,
+          1.9927676410631023
+        ],
+        "mean_angular": [
+          0.8578495755255211,
+          4.684432375433885
+        ]
+      },
+      "fine": {
+        "peak": 0.06893898355876733,
+        "rms": 0.011397144507173577,
+        "site": [
+          0.98,
+          0.41233403578366035
+        ],
+        "mean_meridian": [
+          0.3323518550010774,
+          1.992827019540162
+        ],
+        "mean_angular": [
+          0.8578495909431454,
+          4.68373406288657
+        ]
+      },
+      "geometry": {
+        "focus": 1.0503662426982718,
+        "support": 0.05844036644737937,
+        "radius": 1.4933364864364675,
+        "min_determinant": 0.746506793283166,
+        "chord": 0.8964847606390084,
+        "mark_error": 0,
+        "relative_determinant": 1
+      },
+      "accepted": false,
+      "elapsed": 13.686510107000004
+    }
+  ],
+  "steps": [
+    {
+      "iteration": 0,
+      "accepted": true,
+      "geometry_repair": true,
+      "alpha": 1,
+      "direction": {
+        "mu": 2.004061075813651,
+        "active": 5505,
+        "dual_iterations": 4500,
+        "dual_success": false,
+        "linear_violation": 0.00023385590564791413,
+        "mark": 1.8431436932253575e-18,
+        "row_scale_range": [
+          0.730845718694458,
+          2380.1542547380295
+        ],
+        "dual_gtol": 4.201408366744972e-12,
+        "reused_rows": 5289,
+        "dual_status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+      },
+      "work": {
+        "peak": 0.06876907573613611,
+        "rms": 0.011333500274639596,
+        "site": [
+          0.98,
+          0.41233403578366035
+        ],
+        "mean_meridian": [
+          0.33416007163292805,
+          1.9935865988098445
+        ],
+        "mean_angular": [
+          0.8579060152053628,
+          4.685481102391784
+        ]
+      },
+      "fine": {
+        "peak": 0.0687690758287017,
+        "rms": 0.01133835245863514,
+        "site": [
+          0.98,
+          0.41233403578366035
+        ],
+        "mean_meridian": [
+          0.33224157599582327,
+          1.9935998690883918
+        ],
+        "mean_angular": [
+          0.8579060298947927,
+          4.6848315182597124
+        ]
+      },
+      "geometry": {
+        "focus": 0.9995338686946816,
+        "support": 0.058439488384539884,
+        "radius": 1.4932882129891534,
+        "min_determinant": 0.7464798110847264,
+        "chord": 0.8964847606390084
+      },
+      "position_change": 0.07882088984540538,
+      "elapsed": 626.896092079,
+      "memory": 3382.64453125
+    },
+    {
+      "iteration": 1,
+      "accepted": true,
+      "geometry_repair": false,
+      "alpha": 1,
+      "direction": {
+        "mu": 1.1022335916975081,
+        "active": 2712,
+        "dual_iterations": 4500,
+        "dual_success": false,
+        "linear_violation": 0.00002722071813835102,
+        "mark": 1.641549851778834e-18,
+        "row_scale_range": [
+          0.9624379577657517,
+          3208.8658242698325
+        ],
+        "dual_gtol": 3.116365889893657e-12,
+        "reused_rows": 2496,
+        "dual_status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+      },
+      "work": {
+        "peak": 0.06849089665617869,
+        "rms": 0.01120684891213856,
+        "site": [
+          0.98,
+          0.41233403578366035
+        ],
+        "mean_meridian": [
+          0.3340036304855531,
+          1.9949704021298507
+        ],
+        "mean_angular": [
+          0.8577650155129456,
+          4.6873653862505735
+        ]
+      },
+      "fine": {
+        "peak": 0.06849089674785253,
+        "rms": 0.01121148195220612,
+        "site": [
+          0.98,
+          0.41233403578366035
+        ],
+        "mean_meridian": [
+          0.3320813572453647,
+          1.9949562991090655
+        ],
+        "mean_angular": [
+          0.8577650301789849,
+          4.686802754467461
+        ]
+      },
+      "geometry": {
+        "focus": 0.9997442705112842,
+        "support": 0.058442418086385894,
+        "radius": 1.4932880752228541,
+        "min_determinant": 0.7461940116042505,
+        "chord": 0.8964847606390084
+      },
+      "position_change": 0.0790906972298236,
+      "elapsed": 714.861280308,
+      "memory": 3675.515625
+    },
+    {
+      "iteration": 2,
+      "accepted": true,
+      "geometry_repair": false,
+      "alpha": 1,
+      "direction": {
+        "mu": 0.6062284754336296,
+        "active": 3144,
+        "dual_iterations": 4500,
+        "dual_success": false,
+        "linear_violation": 0.00003794046129010657,
+        "mark": 2.4462311516704194e-18,
+        "row_scale_range": [
+          1.2622181826659635,
+          4329.607595311735
+        ],
+        "dual_gtol": 2.3096781359189186e-12,
+        "reused_rows": 2928,
+        "dual_status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+      },
+      "work": {
+        "peak": 0.06807300081061518,
+        "rms": 0.011002280593713533,
+        "site": [
+          0.98,
+          1.158462291011236
+        ],
+        "mean_meridian": [
+          0.333666596870823,
+          1.9976204748874722
+        ],
+        "mean_angular": [
+          0.8575564149928354,
+          4.6907191110894395
+        ]
+      },
+      "fine": {
+        "peak": 0.06807300090064942,
+        "rms": 0.01100669911739212,
+        "site": [
+          0.98,
+          1.158462291011236
+        ],
+        "mean_meridian": [
+          0.3317545423065193,
+          1.9976204750260707
+        ],
+        "mean_angular": [
+          0.8575564298113234,
+          4.690309975744405
+        ]
+      },
+      "geometry": {
+        "focus": 0.9998046669801135,
+        "support": 0.05844764427660893,
+        "radius": 1.4932880155462138,
+        "min_determinant": 0.7456495948120416,
+        "chord": 0.8964847606390084
+      },
+      "position_change": 0.07954681885666719,
+      "elapsed": 842.389902653,
+      "memory": 3675.515625
+    },
+    {
+      "iteration": 3,
+      "accepted": true,
+      "geometry_repair": false,
+      "alpha": 1,
+      "direction": {
+        "mu": 0.3334256614884963,
+        "active": 4656,
+        "dual_iterations": 4500,
+        "dual_success": false,
+        "linear_violation": 0.00005483444511504836,
+        "mark": 6.249409084842228e-18,
+        "row_scale_range": [
+          1.6454089650794221,
+          5841.422278776659
+        ],
+        "dual_gtol": 1.711911846594705e-12,
+        "reused_rows": 4440,
+        "dual_status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+      },
+      "work": {
+        "peak": 0.06755433603856444,
+        "rms": 0.010688620360082085,
+        "site": [
+          0.98,
+          1.158462291011236
+        ],
+        "mean_meridian": [
+          0.33291300501147547,
+          2.002053365689416
+        ],
+        "mean_angular": [
+          0.8572678155172324,
+          4.696630560584733
+        ]
+      },
+      "fine": {
+        "peak": 0.06755433612512667,
+        "rms": 0.010692933606669648,
+        "site": [
+          0.98,
+          1.158462291011236
+        ],
+        "mean_meridian": [
+          0.3310544159802456,
+          2.0020533658463293
+        ],
+        "mean_angular": [
+          0.8572678312909144,
+          4.696484533359368
+        ]
+      },
+      "geometry": {
+        "focus": 0.9997467550134832,
+        "support": 0.05845694203531228,
+        "radius": 1.4932881886910772,
+        "min_determinant": 0.7447496800680262,
+        "chord": 0.8964847606390084
+      },
+      "position_change": 0.08025433330643753,
+      "elapsed": 1213.437154076,
+      "memory": 3682.0859375
+    },
+    {
+      "iteration": 4,
+      "accepted": true,
+      "geometry_repair": false,
+      "alpha": 1,
+      "direction": {
+        "mu": 0.18338411381867298,
+        "active": 5736,
+        "dual_iterations": 4500,
+        "dual_success": false,
+        "linear_violation": 0.0001984621712128893,
+        "mark": 8.158621347953421e-18,
+        "row_scale_range": [
+          2.119981119576533,
+          6409.451802509729
+        ],
+        "dual_gtol": 1.560195833922073e-12,
+        "reused_rows": 5520,
+        "dual_status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+      },
+      "work": {
+        "peak": 0.06704007993104347,
+        "rms": 0.01026643489657859,
+        "site": [
+          0.98,
+          1.158462291011236
+        ],
+        "mean_meridian": [
+          0.3312942296705038,
+          2.0089199784586325
+        ],
+        "mean_angular": [
+          0.8569271930934926,
+          4.706884208492525
+        ]
+      },
+      "fine": {
+        "peak": 0.0670400800111306,
+        "rms": 0.010270425946864444,
+        "site": [
+          0.98,
+          1.158462291011236
+        ],
+        "mean_meridian": [
+          0.32961108871973877,
+          2.0089199786215968
+        ],
+        "mean_angular": [
+          0.8569272123014916,
+          4.707169236075196
+        ]
+      },
+      "geometry": {
+        "focus": 0.9995385733887179,
+        "support": 0.058471755142529044,
+        "radius": 1.4932878843626838,
+        "min_determinant": 0.7434165649430066,
+        "chord": 0.8964847606390084
+      },
+      "position_change": 0.08126838893653739,
+      "elapsed": 1900.5109864600001,
+      "memory": 3847.75390625
+    },
+    {
+      "iteration": 5,
+      "accepted": true,
+      "geometry_repair": false,
+      "alpha": 0.5,
+      "direction": {
+        "mu": 0.10086126260027015,
+        "active": 7896,
+        "dual_iterations": 4500,
+        "dual_success": false,
+        "linear_violation": 0.0004511813893588734,
+        "mark": 3.030345072096985e-17,
+        "row_scale_range": [
+          2.7417287814470996,
+          10631.120880318214
+        ],
+        "dual_gtol": 9.406345871311997e-13,
+        "reused_rows": 7680,
+        "dual_status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+      },
+      "work": {
+        "peak": 0.06687342336784896,
+        "rms": 0.009981833543384602,
+        "site": [
+          0.98,
+          1.158462291011236
+        ],
+        "mean_meridian": [
+          0.3296976158506108,
+          2.013437905333467
+        ],
+        "mean_angular": [
+          0.8567908890747239,
+          4.715600607018919
+        ]
+      },
+      "fine": {
+        "peak": 0.0668734234426975,
+        "rms": 0.009985876137531036,
+        "site": [
+          0.98,
+          1.158462291011236
+        ],
+        "mean_meridian": [
+          0.328265558623705,
+          2.0138756581064703
+        ],
+        "mean_angular": [
+          0.8567909088761727,
+          4.716198941801227
+        ]
+      },
+      "geometry": {
+        "focus": 0.9994583809939318,
+        "support": 0.05848167158542527,
+        "radius": 1.4932876582251675,
+        "min_determinant": 0.742582048704952,
+        "chord": 0.8964847606390084
+      },
+      "position_change": 0.08194575774175276,
+      "elapsed": 3714.0644929289997,
+      "memory": 4604.3203125
+    }
+  ],
+  "done": [
+    {
+      "configuration": {
+        "work_az": 240,
+        "work_rad": 5,
+        "fine_az": 480,
+        "fine_rad": 9,
+        "waist": 40,
+        "reach": 0.29866,
+        "support_matrix": [
+          1,
+          1,
+          0.0491648
+        ],
+        "support_floor": 0.00001,
+        "focus_cap": 0.99995,
+        "radius_cap": 1.49329,
+        "mu": 2.004061075813651,
+        "minimum_mu": 0.00001,
+        "iterations": 60,
+        "seconds": 2400,
+        "step_position": 0.01,
+        "target": 5e-7,
+        "exchanges": 35,
+        "exchange_sites": 72,
+        "initial_state": "macro-warm.npz",
+        "initial_sha256": "66d831ba33ebd8f71a6ad9d7a8a0540e7888473dcc6495ead64e2a3ec73e8af8",
+        "linear_focus_cap": 0.9993,
+        "linear_radius_cap": 1.493288,
+        "roundoff_focus_tolerance": 5e-13,
+        "verify_az": 640,
+        "verify_rad": 11,
+        "radius_exchange_sites": 72
+      },
+      "derivative_checks": {
+        "metric_relative": 0.0000010464905611954188,
+        "normal_relative": 2.292983422102675e-15,
+        "gradient_relative": 3.972608105025235e-16,
+        "geometry_relative": 1.6493157488076198e-8,
+        "epsilon": 0.000001
+      },
+      "exchange_check": 2.371957251694098e-10,
+      "separable_check": {
+        "saved_six_jet_errors": [
+          2.2169766022983595e-15,
+          7.521067102445045e-14,
+          3.396588565962588e-14,
+          2.653255393170184e-11,
+          1.2143480665471884e-12,
+          1.7524870443708096e-12
+        ],
+        "random_six_jet_errors": [
+          3.771943593241806e-22,
+          2.710505431213761e-20,
+          1.7787691892340307e-20,
+          6.938893903907228e-18,
+          4.336808689942018e-19,
+          1.3877787807814457e-17
+        ],
+        "paired_matrix_errors": [
+          1.522012327097571e-22,
+          3.3881317890172014e-21,
+          7.676236084492097e-21,
+          1.734723475976807e-18,
+          2.168404344971009e-19,
+          1.734723475976807e-18
+        ]
+      },
+      "radius_support_check": 8.106232360165742e-17,
+      "stop": "time_budget",
+      "fixed_metric": false,
+      "full_domain_certified": false,
+      "whole_direction_circle_at_each_sample": true,
+      "sha256": "9e2c8e8359e20d03424ca96ec34e52a62f765457cf7231b165e7f1e3d7c21bb6",
+      "coefficient_sha256": "21ec7451fc7541baea4f67f7b774358c0ac0d33035804bf665fefcf6b622b494",
+      "seconds": 3714.065508805,
+      "memory": 4604.3203125
+    }
+  ],
+  "independent": [
+    {
+      "az": 640,
+      "rad": 11,
+      "radial": 1122,
+      "angular": 641,
+      "original": {
+        "peak": 1.2501680297153117,
+        "rms": 0.2826111079875386,
+        "site": [
+          0.18444545454545452,
+          0.9351146882950868
+        ],
+        "mean_meridian": [
+          0.3439613990576471,
+          2.0509303772751966
+        ],
+        "mean_angular": [
+          0.8692925776199258,
+          4.608824729928935
+        ]
+      },
+      "actual": {
+        "peak": 0.0668734234457955,
+        "rms": 0.009986139108687774,
+        "site": [
+          0.98,
+          1.158462291011236
+        ],
+        "mean_meridian": [
+          0.32773067952758267,
+          2.0145443074903175
+        ],
+        "mean_angular": [
+          0.8567909095252298,
+          4.716113933033567
+        ]
+      },
+      "geometry": {
+        "focus": 1.0020254053242215,
+        "support": 0.05848050190794982,
+        "radius": 1.4932897152309645,
+        "min_determinant": 0.7425901309219628,
+        "chord": 0.8964847606390084,
+        "mark_error": 0,
+        "relative_determinant": 0.269666580669157
+      },
+      "sampled_geometry_pass": false,
+      "position_change": 0.08194557354566903,
+      "fixed_metric": false,
+      "full_domain_certified": false,
+      "sha256": "9e2c8e8359e20d03424ca96ec34e52a62f765457cf7231b165e7f1e3d7c21bb6",
+      "seconds": 13.288344624999809,
+      "memory": 3764.6796875
+    }
+  ],
+  "interpretation": "The final independent focus exceeds one. The actual field is not geometrically certified; the rotational mean coefficients are still free."
+}

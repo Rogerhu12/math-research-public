@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：2828122021ed225172e925ea59151d17bb01b419。
+最近已读公开根与本题 README 的提交：c4b34491153e2d980d8927d3550075272e7051a8。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -10,7 +10,7 @@
 
 [静态完成接口与旧定靶](notes/2026-12-14-static-inputs-before-the-full-curvature-cone-and-actual-repaired-middle.md)保留小弦求解门、三GC实际残差、任幅正腰的光程变分接口及更早归档；宏幅与真实换像仍须同物完成。
 
-[宏幅首姿](notes/R940-a-macro-initial-sphere-and-its-actual-orbits-for-a-rotational-metric.md)粗网.068851待复核；另全圆密网.0814703、独网.0812688但焦1.00212及半径越门，续修。[显式负腰新帽](notes/R940-a-new-explicit-closed-cap-with-a-negative-waist-and-a-macroscopic-rotational-metric-search.md)整帽正/单负腰及管.287已证，轴差.916751；续宽带实改与旋转g。两支q/Q自由，未有固定g换像族。
+[宏幅首姿](notes/R940-a-macro-initial-sphere-and-its-actual-orbits-for-a-rotational-metric.md)粗场密修独网.0668734但焦1.002025；另.0812688场亦越焦及半径门，续更密网/足内余量。[显式负腰新帽](notes/R940-a-new-explicit-closed-cap-with-a-negative-waist-and-a-macroscopic-rotational-metric-search.md)整帽正/单负腰及管.287已证，轴差.916751；续宽带实改与旋转g。两支q/Q自由，未有固定g换像族。
 
 [固定真实均值首姿](notes/R940-fixed-physical-mean-metrics-and-the-actual-macro-initial-sphere.md)同570真Gram均值g，14783系数/全圆锥17步85.3530ppm；新1122×801网88.0593ppm、焦.99995653略过门。真内禀K样本网[-4.08971,7.28885]未出点态曲率障碍。仍欠同g精化。
 

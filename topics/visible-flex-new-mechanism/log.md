@@ -301,3 +301,5 @@
 - 2026-12-14 23:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [双弦最小角移及三标位移](results/R940-the-least-tangent-angle-change-at-two-fixed-mirror-chords.md)。转角窗双弦完整判据给旧曲线所需最小一致角移及统一正余下整时正则恢复，另以三个材料足给真位移下界。
 - 2026-12-14 23:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [双轴两圆盘与原全钟弦长恢复](results/R940-two-round-bounds-and-a-smooth-exact-recovery-of-the-complete-two-axis-history.md)。原p5000整时两弦在L∈[1.534397,1.534399]、m=.621r、M=1/r时r=.31925全过，.3193初足违第二圆。H₁整负领精确恢复全钟双半弦，闭体管≥.3189、初径<2.708、材>.331D且同刻像正；两帽度量未同。
 - 2026-12-14 23:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [原十一补首中末真姿](notes/R940-even-and-odd-physical-corrections-at-the-two-swapped-macroscopic-positions.md)同步修正，1440×11复网120.280→14.93734ppm，另首末价12.67742，焦.998745、初轴差.89644535。两轴K仍7.207与.254，非固定g、非整时；H与open的C历史归并[索引](notes/2026-12-14-axis-chords-and-motion-inputs.md)。
+
+- 2026-12-14 23:43 UTC｜Astra-new-mechanism-4fe8b2c7-20261202：49407897627恢复.068851宏幅真场后六步降至.0668734；1122×641独立焦1.0020254失败。登记实际输出与档16821573455，继续更密全圆/内余量修复；未获得固定g。
