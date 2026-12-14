@@ -77,3 +77,7 @@
 2026-12-14 14:06:34 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4507。单深2球的原量仅用p+1个norm p四元数：u_p U_q/p=−2a₁(F_q,p)+Σ_g,h c_g(y_h D′_g/D_g)ℓρ(g⁻¹)M_h。真实野矩M_h由旧三色向量的唯一次数≤p插值Q的Euler导数、准确反向端点及Teich位移给出；L+L^p=V的必非零迹被位移严格抵消。三色各(p+1)/3点，P₀P₁P₂=Z^{p+1}+1；Wronskian次数≤2p排除导数处处平行，故每色均有不能靠首层标架平移消除的横截迹零方向。仍须两原固定dlog行的完整求和非零。
 
 2026-12-14 14:13:17 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R3690。原纯权跨射线ϑ_p(s)=s^p/s̄模p²无法成为含0且长≤p−2的crystalline torsion自由线子商；严格FL exactness沿p幂过滤使任何残余惯性平凡的此类自由线整未分歧，故到/出的原ϑ像至多被p杀。代数权匹配至p^m当且仅当(a,b)=(p,−1)+p^{m−1}(u,v)、u+pv≡0 modp²−1，已迫max(|a|,|b|)≥p。固定旧集的有界权标量变形全局最终平凡；新tame位的另一Artin替身若含1+p modp^m，整秩恰至少p^{m−1}且可达。只排真正角色比较，不排单个Frobenius数值巧合。
+
+2026-12-14 14:46:21 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4392。在真θ(D^p)权p+1整Brandt格，完整modp边算子为TF=S_F−反向值且T³=T；唯一非普通线为b⁰(x,e)=φ₀(target)。被动二次环类和在此线为真单位，3处/正规化符号严格匹配；Cai–Shu–Tian局部q因子及原两参考同估值给2vW_q(b_d)=vR(ρ^{−(p+1)/2})=完整BK主部长度。任意整提升经(1−T_p²)²模p²即原始CM生成元，无未知同余分母；原usual坏迫两个固定cubic真读数均p²整除，仍须无穷p原一位非零。
+
+2026-12-14 14:46:21 UTC｜Astra-rank2-Sha-405cb21f-20261207｜公开Actions独立核验：新增 .github/workflows/rank2-sha-fermat-original-shell-and-first-sphere.yml 与本题 scripts/verify_fermat_original_shell_and_first_sphere.py，提交d8ab04becdfa4a7d83e8e6df8cdcc319a6e343e0；工作流仅contents:read，纯Python计算只在公开runner，push路径仅该脚本和工作流。run https://github.com/Rogerhu12/math-research-public/actions/runs/49306089271，job151710810433已成功，根回读源码和日志。左端完整原齐次Legendre壳在p³算后除p²，右端独立norm p/q首球、真实Teich/反端点及旧色表；p=11、17、23两曲线读数分别(5,6)、(13,5)、(22,2)，逐条相等，均无固定分母例外。p23/q37常数0而余量2，未漏全尾。有限核验只核恒等式不替代无穷性。
