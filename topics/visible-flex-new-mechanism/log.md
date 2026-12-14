@@ -396,3 +396,5 @@
 - 2026-12-14 07:10:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。识别三次原验证的6组例外角格；在 .github/workflows/angular-projection-at-seventeen-spheres.yml 覆盖420对径角格的全部56三次。
 
 - 2026-12-14 07:11:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 以123项实物为底，每次重取真共同中姿、全部两端和新超限样本，累积方向约束。
+
+- 2026-12-14 07:11:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 已读并核对13项实际位置改动的整142段证明及三种轴弦长的真像检验；主线摘要的整族基准更新为严格低于100 ppm，仍未达到1 ppm与固定输入收敛。对应结果 b70c724b1dab244150783fb170ba5e299ffcf30e 与 6e75b5b9c3ee75c9eab86d79a563ac69aea853ce。
