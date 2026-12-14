@@ -106,3 +106,18 @@ On the latter mesh the strain maximum is near $(v,\phi)=(.036857,\pi/4)$. The ma
 |57|58.000|65.733|59.134|.990252|.296636|
 
 The four peaks at $v=.28554$ seen on the preceding grid are no longer the leading locations on this grid. At the first clock the radius is 1.49322233 and the axial gap .896455336. Over the six poses the largest sampled shift from the previous reference is .000325829 and the maximum waist price below $8\cdot10^{-10}$ ppm. The repeated comparison on $1440\times11$ shows the improvement without attributing changes of the sampling mesh to the optimizer. The finest fixed-target samples still exceed one ppm. This experiment alone does not supply estimates between the six clocks.
+
+## Independent corrections at every quarter clock
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/b1f8eb114e678fa1f8ee16a7de9c357717ab390d/topics/visible-flex-new-mechanism/scripts/r940_the_whole_positive_turn_motion_at_the_unchanged_center_with_independent_quarter_cap_corrections.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/b1f8eb114e678fa1f8ee16a7de9c357717ab390d/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49405658405](https://github.com/Rogerhu12/math-research-public/actions/runs/49405658405), job 152067011173. Archive 16817319920 SHA-256 3f36a4c86a0a2ac8f241cd99d459776a51d03025acb01c299f9062a004ff9cab. The synchronized-whole.npz SHA-256 is 0a825c713ec9f398a2d7245bee5086e41a8c31319ba14030522b09b6f96ed047, control digest 5c8a67cbc0d00a7bb9d648d08296a1a735c270f6af9d97397d0f93e4be8633f2.
+
+**Numerical observations.** Keep the same seventh position and the same waist extension. Initialize 285 rows of 36,343 coefficients by linear interpolation of the 72 saved rows. Allow all except the central row to vary, leaving the 601 waist coefficients unchanged in each. On $720\times6$, trigger a solve above 96 ppm in the combined objective or .99892 in scaled focus. A total of 119 rows were changed. On this mesh the maximum Gram error dropped from 140.934 to 96.045 ppm and the maximum focal ratio from 1.019193 to .998668.
+
+For the interval computation, interpolate the new corrections linearly between quarter clocks. Evaluate the original quartic and the positive turning input at the true intervening times.
+
+| Angular | Radial | Divisions per link | Peak ppm | Clock | Largest scaled focus | Clock |
+|---:|---:|---:|---:|---:|---:|---:|
+|960|7|8|113.974|55.125|1.001008|55.25|
+|1200|8|12|111.289|55.1667|1.001211|32.25|
+
+On the first mesh the old 55.25 focus of 1.017862 has decreased substantially, but both new meshes still detect excessive focus. The largest sampled error at the integer clocks on the finer mesh is 100.166 ppm at clock 25. Both meshes give axial gap .896455336, maximum shift below .000201 and maximum waist discrepancy below $9\cdot10^{-10}$ ppm. The highest inter-quarter error on the first grid is at $v=.023857$, $\phi=.626682$. The narrow near-waist peaks are particularly sensitive to the angular mesh. This trial does not give a whole-clock curvature or metric bound.
