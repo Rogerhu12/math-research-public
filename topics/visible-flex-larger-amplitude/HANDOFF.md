@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 0f61972bfa40525423db6acfbb42fd3a0a0a4884
+Latest README comparison: 56530d5fc1acd2867b7b2bee7659b1e42dc915ea
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: 0f61972bfa40525423db6acfbb42fd3a0a0a4884
 
 ## 最近结论
 
-[R4144](results/R4144-sign-tests-for-the-54-exterior-pressure-pieces.md) 固定 X 的其余54移动段全域 <.371001 ppb，含第35/42段；两冻结弦另由端点及方差定界。
+[R4000](results/R4000-descent-on-the-signed-material-fields.md) 同压力初面真实物面及材料逆映射的严格比较，允许只改部分片并去除36旧补丁。

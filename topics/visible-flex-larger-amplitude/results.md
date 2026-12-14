@@ -339,3 +339,5 @@
 - [R4128](results/R4128-measured-moments-for-two-unmodified-cubic-pieces.md) 固定 X 初面上未改第38/20段全域 <.431677/.421 ppb；保留实测余弦矩和正滤波分母的全部误差。
 
 - [R4144](results/R4144-sign-tests-for-the-54-exterior-pressure-pieces.md) 固定 X 的其余54移动段全域 <.371001 ppb，含第35/42段；两冻结弦另由端点及方差定界。
+
+- [R4000](results/R4000-descent-on-the-signed-material-fields.md) 同压力初面真实物面及材料逆映射的严格比较，允许只改部分片并去除36旧补丁。
