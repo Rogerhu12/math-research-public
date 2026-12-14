@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：ca4f3e99376c8e84aa35a31a57de2da55cce9f22
+最近读过的提交：ed2873309194ae496ab0a382197b8e9c5f9efb5f
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -54,10 +54,6 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 
 ## 新增数学结论
 
-### R4204：The full Gaussian rank-two derivative is a single level-thirty-two ordinary edge measure on the two opposite ideal classes
-
-E−39 的完整原一导归到32层相反两个理想类上的同一个普通边测度，四壳完整消去末列例外且固定色权重为36。[完整证明](results/R4204-the-full-gaussian-rank-two-derivative-is-a-single-level-thirty-two-ordinary-edge-measure-on-the-two-opposite-ideal-classes.md)。
-
 ### R4208：Vanishing of the entire shallow tame trace and a private Gaussian prime in the genuine unprojected first derivative
 
 真 U3 浅迹在普通投影前整体为零；原未投影首一导由私有高斯素109证明非零，但尚不能传到原普通量。[完整证明](results/R4208-vanishing-of-the-entire-shallow-tame-trace-and-a-private-gaussian-prime-in-the-genuine-unprojected-first-derivative.md)。
@@ -81,3 +77,7 @@ E−39 的完整原一导归到32层相反两个理想类上的同一个普通�
 ### R4027：Exact cancellation of the entire beta tail and the Frobenius eigenvalue of that tail for the undepleted original rational function
 
 单位删除源的整段 n≥pk beta 尾严格为零；未删除的固定 G 则以真实 Frobenius 标度 −π^((p−1)k)/π̄ 乘有限头部。[完整证明](results/R4027-exact-cancellation-of-the-entire-beta-tail-and-the-frobenius-eigenvalue-of-that-tail-for-the-undepleted-original-rational-function.md)。
+
+### R4031：The exact minimum algebraic differential order of the full first tame quotient for the original rational source
+
+原固定 G 及真实单位删除源的完整 tame 商，最小代数微分方程阶均为 φ(p−1)/2，不能由一致有界阶连接承载整列。[完整证明](results/R4031-the-exact-minimum-algebraic-differential-order-of-the-full-first-tame-quotient-for-the-original-rational-source.md)。
