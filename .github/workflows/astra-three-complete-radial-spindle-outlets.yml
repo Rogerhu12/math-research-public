@@ -1,0 +1,33 @@
+name: Fit smooth radial positions on three actual full disk receivers
+on:
+  push:
+    paths:
+      - '.github/workflows/astra-three-complete-radial-spindle-outlets.yml'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_fit_smooth_radial_positions_of_all_three_complete_polar_outlets_in_positive_material_charts.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  surfaces:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        rings: [40, 64]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip -q install numpy scipy matplotlib
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_fit_smooth_radial_positions_of_all_three_complete_polar_outlets_in_positive_material_charts.py
+        env:
+          RINGS: ${{ matrix.rings }}
+          OPENBLAS_NUM_THREADS: 1
+          OMP_NUM_THREADS: 1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: coupled-radial-outlets-${{ matrix.rings }}
+          path: |
+            outlet-smooth-shapes.json
+            outlet-smooth-shapes.npz
