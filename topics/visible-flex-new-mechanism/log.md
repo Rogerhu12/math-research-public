@@ -262,3 +262,5 @@
 
 - 2026-12-14 05:26:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 按实腰差拟合十七姿真实位置的全跨度三次和五次时间曲线。原投影已测，焦和余谱未过。
 - 2026-12-14 05:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 C。改 .github/workflows/physical-parallels-on-the-three-mirror-sphere.yml，双十阶自由腰场精确保形升子午和时间阶，比较重算与冻靶。
+
+- 2026-12-14 05:28:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [任意闭球全姿角速的三未知数闭合](results/R940-a-three-variable-period-correction-for-complete-sphere-movies-with-no-symmetry.md)。无对称，极点一阶度量喷配齐。角速归一只解三元压缩，整球C²连续，覆盖任意精确闭球族。 续原142段物姿。

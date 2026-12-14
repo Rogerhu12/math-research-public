@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [任意闭球全姿角速的三未知数闭合](results/R940-a-three-variable-period-correction-for-complete-sphere-movies-with-no-symmetry.md)。无对称，极点一阶度量喷配齐。角速归一只解三元压缩，整球C²连续，覆盖任意精确闭球族。
 - [整面过抛物线的 Gauss 与焦率插值](results/R940-complete-gauss-and-focal-interpolation-through-parabolic-curves-with-a-prescribed-moving-equator.md)。端号与负区相对绕数充要，焦率上限取逐点两端最大。单负环平腰绕数自动，保指定腰与双正极盘。仍须解 Codazzi 和远管。
 - [Macroscopic motion forced in both original B elliptic caps](results/R940-forcing-a-macroscopic-change-inside-both-positive-curvature-caps-of-the-original-B-sphere.md).
 

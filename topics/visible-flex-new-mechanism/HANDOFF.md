@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：ac1b9f266a66c73c1651ce7d05df8e2442b1e6ab。
+最近已读公开根与本题 README 的提交：5d44788d0e8768cdefa299edd081ff29335871c1。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -42,6 +42,8 @@
 
 
 ## D cap　去半转的整球
+
+[任意闭球全姿角速的三未知数闭合](results/R940-a-three-variable-period-correction-for-complete-sphere-movies-with-no-symmetry.md)。无对称，极点一阶度量喷配齐。角速归一只解三元压缩，整球C²连续，覆盖任意精确闭球族。 续整时实物。
 
 [全姿同角线元的C²连续投影](results/R940-exact-common-angular-speed-by-a-C2-retraction-on-the-entire-sphere-movie.md)。指定平腰三镜闭球的共同角线元可直接归一，两极保二喷。有限归一场稠密，角切向非竖时有限时空角度场也稠密。 [实幅试算](notes/R940-common-angular-speed-and-the-time-fitting-of-entire-closed-spheres.md)三镜标比.3047、焦1.039、42723 ppm。去竖镜同量级。十七姿投影后在节点达1677 ppm、焦1.179。续按真实腰差拟合世界位置。
 
