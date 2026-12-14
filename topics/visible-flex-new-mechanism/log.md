@@ -410,3 +410,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 12:01:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。11/16峰靠镜，角端32段再加半格，训练720、独网960，重新拟合同一指数靶。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
 
 - 2026-12-14 12:01:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 动态三剖面真位置：.041为.502433 ppm，.042分块保存为1.683132 ppm；继续保留完整状态、加极侧径向结点闭.042，独立9剖面宏幅线并行。
+
+- 2026-12-14 12:01:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 完整恢复.042，并对独立基本模峰所在[1.37,1.44]加径向结点，先闭未完成幅再续宏幅。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。

@@ -5,7 +5,7 @@
  "pole_intervals": 41,
  "pole_terms": 10,
  "harmonics": 28,
- "angles": 65,
+ "angles": 97,
  "offsets": [
   0,
   0.173,
@@ -20,12 +20,26 @@
   0.713,
   0.933
  ],
- "check_angles": 161,
+ "check_angles": 193,
  "check_pole": 101,
  "amplitudes": [
-  0.04
+  0.042,
+  0.043,
+  0.044,
+  0.045,
+  0.047,
+  0.05,
+  0.055,
+  0.06,
+  0.075,
+  0.095,
+  0.12,
+  0.16,
+  0.21,
+  0.27,
+  0.34
  ],
- "iterations": 0,
+ "iterations": 28,
  "damping": 1e-8,
  "tolerance": 2e-8,
  "advance_tolerance": 0.000005,
@@ -40,7 +54,7 @@
  "recovery_radial": 501,
  "ode_rtol": 1e-11,
  "ode_atol": 1e-13,
- "purpose": "Reuse the proved R935 cofactor Gauss calibration in the complete restored nine-profile .04 sphere, including spatial first derivatives, angular second derivatives and actual Cartesian recovery. The physical field has exactly det B=K without dividing by one curvature component. Test the algebra through a=0 and parabolic raw inputs, the complete restored Jacobian, the nonzero metric baseline and actual positions before any optimization. This gate does not claim a larger amplitude or a fixed-g solution.",
+ "purpose": "Resume the unfinished .042 state, whose true Gram error is 1.6832 ppm and whose main residual is the low angular mode near x=1.402. Preserve all 28 harmonics and four metric parameters, adding nested radial midpoints only in [1.37,1.44]. Finish .042 before larger amplitudes; the metric is being selected.",
  "ramp_knots": 17,
  "canonical_fit": true,
  "mean_profile_gauge": false,
@@ -156,8 +170,8 @@
   0.965
  ],
  "restore": {
-  "input": "inputs/gc-state-00.npz",
-  "sha": "262f5ca5b8449ac5f648ba8b64536ee1b3aac27687397618f7283c25e2d246d0"
+  "input": "inputs/gc-state-01.npz",
+  "sha": "8a7b161a0aa10a78cd2d8056d706359f9f44e9ee008a77c059d12c1549b661b7"
  },
  "normal_solver": "cholmod",
  "dynamic_free_axis": true,
@@ -165,13 +179,10 @@
  "max_seconds": 2400,
  "expect_linear_kernel": true,
  "fundamental_mode": 2,
- "extra_metric_degrees": [
-  1,
-  2,
-  3,
-  4,
-  5,
-  6
- ],
- "cofactor_gauss": true
+ "refinement_ranges": [
+  [
+   1.37,
+   1.44
+  ]
+ ]
 }
