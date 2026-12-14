@@ -468,3 +468,5 @@
 - 2026-12-14 14:07:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [定靶物理高度和材料配准的精确平方](results/R940-an-exact-height-and-registration-square-at-a-fixed-metric-on-the-physical-142-link-motion.md)。真四十区间两心在1 ppm两号的系数均大于.309²，逐点只需圆盘二次极值，未解全局高度。 续全域位置和曲率。
 
 - 2026-12-14 14:08:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [两处真实位置联动后全球全时<76.1 ppm](results/R940-two-disjoint-position-fits-give-a-76-1-ppm-comparison-throughout-the-thick-sphere-motion.md)。保首末全位置，逐结二喷50个位置记录，管≥.298749、材>.30018D且像正。 续全域位置和曲率。
+
+- 2026-12-14 14:09:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 [纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：直接Gram的原.024实位为.63777 ppm、真弦.05138；二阶导步长正则已使.053真弦在细网焦比.662内达到2.61625 ppm，继续同弦精化。宏幅、固定g及C3真换像转移三门仍缺。

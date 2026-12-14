@@ -9,7 +9,7 @@
 
 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md) 已启动第9同g精化与C3闭球求解，腰C²与正则极内置；直接保持小弦实际.09006 ppm，增弦的细网焦峰已据实改搜索门。[同g精化记录](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 最佳实际约.00004316 ppm，此后加密和cofactor未再降；自由g三剖面.042为.91394 ppm、九剖面.041为.45869 ppm，真弦.072实际.25910 ppm正在向.073续；宏幅及真换像仍缺，整族界见C节。
 
-[纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：C3原.024实位已由直接Gram修正至.63777 ppm，真对跖弦.05138；增弦.053曾细网失焦，正从合格态与.022实位作割线、二阶导正则续。宏幅、固定g及C3真换像转移三门仍缺。
+[纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：直接Gram的原.024实位为.63777 ppm、真弦.05138；二阶导步长正则已使.053真弦在细网焦比.662内达到2.61625 ppm，继续同弦精化。宏幅、固定g及C3真换像转移三门仍缺。
 
 [三GC缺陷到实际度量与曲率](results/R940-three-gauss-codazzi-defects-control-the-actual-polar-metric-and-curvature.md)：正则极点带权双积分无指数损失，含全部Codazzi、Gauss及实际腰修正；须包全域残差和角一导，尚无候选严界。
 
