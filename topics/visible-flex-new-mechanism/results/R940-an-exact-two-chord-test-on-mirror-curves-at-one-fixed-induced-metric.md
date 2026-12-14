@@ -77,3 +77,32 @@ $$
 Thus one may enlarge the resulting mean-turn interval by twice this arctangent before using the displacement test.
 
 The signs in (1) exploit a continuous path of exact isometries through the specified reference. A finite uniform error on the first forms alone does not give (1) with the reference curvature. The argument does not assume or establish convergence in $C^2$ from a reach bound and spectral convergence alone.
+
+## Persistence on a positive patch under uniform metric refinement
+
+**Proved.** Let the reference on a closed material sphere be a $C^2$ embedding, of class $C^{2,1}$ near the mirror segment in question, inducing $H$. Consider a sequence of families of embeddings with reach at least $R$, continuous in position in time, with
+$$
+  (1-\epsilon_j)H\le G_{j,t}\le (1+\epsilon_j)H,\qquad \epsilon_j\longrightarrow0
+$$
+uniformly. Use the same material and plane reflections throughout. Take a closed subarc $J$ in an open positive-curvature patch of the reference. Suppose some time in each family recovers the reference on this mirror in the uniform limit, with the indicated plane orientation. In fact it suffices that a fixed ordered triple strictly inside $J$ has the reference sign of turn at that time, with total reference length less than $\pi R$.
+
+At any sequence of times, pass to a uniformly convergent subsequence of the positions after translation. In the limit the mirror is parametrized by reference arclength, with $|k|\le1/R$ a.e. On $J$ its signed curvature has strictly the reference sign a.e. Thus (2) and its displacement consequences persist for subsequential limits with the relaxed bounds $[-1/R,1/R]$ everywhere, strengthened on $J$ by this sign. Several disjoint such arcs may be used. There is no uniform assumption on derivatives in time or on continuity of second derivatives in space.
+
+Here are details at low regularity. Denote the distance of $H$ by $d$. Existence of a position limit $Y$ follows from the upper Lipschitz estimate. The short-chord estimate for reach gives, for small $d(x,y)$,
+$$
+  2R\sin\!\left(\frac{d(x,y)}{2R}\right)\le |Y(x)-Y(y)|\le d(x,y).
+$$
+Indeed apply the estimate to the actual chord and intrinsic distance first, then let the spectral errors go to zero. Locally $Y$ is $C^{1,1}$ in the original labels. To see this, take coordinate points $x-h,x+h$ and their intrinsic midpoint $m$ along a minimizing geodesic of $H$. Its length $L$ is $O(|h|)$, and $|m-x|=O(|h|^2)$ by the bounded Christoffel symbols in a smaller chart. The Euclidean parallelogram identity gives
+$$
+ \left|Y(m)-\tfrac12(Y(x-h)+Y(x+h))\right|^2
+ \le L^2/4-R^2\sin^2(L/(2R))=O(|h|^4).
+$$
+The same order holds with $x$ in place of $m$. Mollifying the second difference bound gives locally bounded Hessians and hence $C^{1,1}$. The chord estimate now implies $dY^TdY=H$. The unit-speed mirror is geodesic in $H$. On any sufficiently short subinterval of length $b$ its chord has length at least $2R\sin(b/(2R))$. At a differentiability point of its Lipschitz unit tangent $V$ the squared chord length is $b^2-|V'|^2 b^4/12+o(b^4)$, by integrating $1-\frac12|V(s)-V(t)|^2$ twice. This proves the curvature bound on the mirror itself.
+
+The product of the principal curvatures of $Y$ equals the continuous reference $K$ a.e. Use smooth approximations converging locally in $C^1$ and $W^{2,p}$ for all finite $p$. The connection coefficients converge in $L^p$ and their derivatives in distributions. In the Gauss equation any derivative multiplied by a metric coefficient can be integrated by parts once, since the metric coefficients converge in $W^{1,p}$. All quadratic terms converge in $L^1$. This proves equality of the curvature densities. On a smaller tangent graph of $Y$ with height $f$ the identity gives
+$$
+ \det D^2 f=K(1+|\nabla f|^2)^2\ge c>0
+$$
+a.e. The graph change of coordinates is locally bi-Lipschitz. The gradient of $f$ has bounded dilatation because $D^2f$ is bounded. By [Lewicka, Mahadevan and Pakzad, Corollary 6.6, p. 55](https://www.numdam.org/item/AIHPC_2017__34_1_45_0.pdf#page=11), $f$ is locally convex or locally concave, with a single sign on a smaller disk. The Hessian with that sign is bounded below by a positive multiple of the identity a.e. by the determinant estimate. Subtracting a small positive quadratic and mollifying gives the corresponding strong convexity inequality on every line in the disk. In particular it holds on the mirror line in the tangent plane, since the two reflection eigenspaces there are one-dimensional. The mirror curve therefore has one strict curvature sign a.e. in that neighborhood. Overlaps propagate the sign along $J$. This argument avoids inferring a bound along a specified line from an a.e. two-dimensional curvature identity alone.
+
+For the fixed test triple in $J$, the signed determinant of its chords in a limit cannot vanish. Integrate the sine of the tangent angle difference over the two successive intervals. It has one strict sign by the preceding result and the length restriction. If at a sequence of times the limiting sign were opposite to the reference one, continuity of the determinant in each family would supply intermediate times with zero determinant. Extracting a subsequence at those times contradicts the same argument. This proves the assertion, including the case where only the sign at the anchoring time was given.

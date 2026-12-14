@@ -10,7 +10,7 @@
 
 - [全时凸平均下界](results/R940-fifteen-physical-directions-separate-the-full-continuous-convex-hull-of-pose-metrics.md)。四张实运动任时间概率测度定靶>93.07212125 ppm。沿用这些靶冲1 ppm至少一足的实微分改变量>46.03497 ppm。
 
-- [镜弧精确双弦门](results/R940-an-exact-two-chord-test-on-mirror-curves-at-one-fixed-induced-metric.md)。精确同g连续过真参照时K非零锁曲率号。两相邻弧各≤πR即弦转角随有号曲率单调，共端残差给三标必要位移。
+- [镜弧精确双弦门](results/R940-an-exact-two-chord-test-on-mirror-curves-at-one-fixed-induced-metric.md)。固定镜上相邻两弧各≤πR即弦转角随有号曲率单调。正K开片仅需全时谱趋零和统一正管，真极限弧保锚姿的号，无须时模或二喷收敛。
 - [冻结极喷的定靶障碍](results/R940-the-polar-jet-of-one-frozen-tensor-rules-out-even-uniform-refinement-with-reach.md)。三姿 Hermite 靶的两条实角有极限ρK<−1.781及>3.128；仅全域谱收敛与管≥.1D已矛盾。须固定更换靶，未排1 ppm有限近似。
 
 - [单一环境系数场](results/R940-a-single-ambient-coefficient-field-for-a-fixed-metric-without-the-seam-jump.md)。任逐点可行的严格全时谱门均容有限环境三次样条定靶，曲率连续，十一处实改的系数距I小于74.756 ppm。尚未达1 ppm。

@@ -369,3 +369,5 @@
 - 2026-12-14 20:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md#adaptive-clocks-on-the-twelve-weight-transition)。原十二权43–44链1200×9，峰82.47687→75.36178 ppm，43.375处四分时会漏约.7454，三链合值反涨88.78→89.18，焦采样<.99833。
 - 2026-12-14 20:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_a_third_cartesian_refinement_on_six_identical_clock_slices_of_the_induced_target.py)。同一真实靶和六时姿，复用两表后增160角区间、活动径区域二分，实网判第三次加密。
 - 2026-12-14 20:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md#third-grid-at-five-clocks-of-the-stored-spline-comparison)。原σ=.75 五姿真物160角与局部径细化，1440×12新实网首姿85.09586→79.20860 ppm，五姿两复网均降。与实际诱导靶分开。
+
+- 2026-12-14 20:35:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证 [镜弧精确双弦门](results/R940-an-exact-two-chord-test-on-mirror-curves-at-one-fixed-induced-metric.md)。固定镜上相邻两弧各≤πR即弦转角随有号曲率单调。正K开片仅需全时谱趋零和统一正管，真极限弧保锚姿的号，无须时模或二喷收敛。 续代入71中姿短正弧的真区间值。
