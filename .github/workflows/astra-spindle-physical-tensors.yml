@@ -1,0 +1,41 @@
+name: Fit the actual material tensors on the complete moving spindle disk
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_solve_the_registered_first_forms_on_the_whole_physical_spindle_return_with_a_variable_initial_disk.py'
+      - '.github/workflows/astra-spindle-physical-tensors.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  physical:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {price: 2000, rings: 12, poses: 5}
+          - {price: 1.8, rings: 12, poses: 5}
+          - {price: 8.0, rings: 14, poses: 9}
+          - {price: 3.2, rings: 16, poses: 9}
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip install -q numpy scipy matplotlib
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_solve_the_registered_first_forms_on_the_whole_physical_spindle_return_with_a_variable_initial_disk.py
+        env:
+          RINGS: ${{ matrix.rings }}
+          POSES: ${{ matrix.poses }}
+          SHAPE_PRICE: ${{ matrix.price }}
+          CONTOUR: 60
+          OPENBLAS_NUM_THREADS: 1
+          OMP_NUM_THREADS: 1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: registered-spindle-${{ matrix.price }}-${{ matrix.rings }}
+          path: |
+            complete-spindle-registered-tensors.json
+            complete-spindle-registered-fields.npz
