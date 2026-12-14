@@ -323,3 +323,5 @@
 - 2026-12-14 06:16:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 恢复配对区间计算。49224995938 的常片应力不足证 Q=360，改局部仿射应力与二阶真矩。
 
 - 2026-12-14 06:19:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。登记五姿真差运输 49225692381，在 .github/workflows/angular-projection-at-seventeen-spheres.yml 改精确虚拟锚点度量并对真实位置重做应变、焦门。
+
+- 2026-12-14 06:22:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [任意共同靶下两姿导数必改](results/R940-moving-the-derivative-center-is-necessary-even-with-a-free-metric-on-two-original-physical-poses.md)。原0与37.5两姿导数改≤.00036则任意共靶误>7.1235 ppm，无对称限制。1 ppm必改>.0007777。签距拼接允许非可积中心，需移>.0004605。 续新中心。

@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [任意共同靶下两姿导数必改](results/R940-moving-the-derivative-center-is-necessary-even-with-a-free-metric-on-two-original-physical-poses.md)。原0与37.5两姿导数改≤.00036则任意共靶误>7.1235 ppm，无对称限制。1 ppm必改>.0007777。签距拼接允许非可积中心，需移>.0004605。
 - [第十一严格非全等端对](results/R940-an-exact-large-isometric-noncongruent-pair-on-a-single-thick-sphere-motion.md)。实际D<2.124、全管>.21245、终材>.6383兼像正，任相反姿严格同g且不全等。两端短区1 ppm，续接中间固定靶。
 - [第十一真闭球](results/R940-exact-opposite-metrics-with-a-true-full-tube-and-a-simultaneous-macroscopic-displacement-on-the-eleventh-sphere.md)。实际D<2.124、全管≥.2125，材>.637454兼像正，全程相反姿精确同g。两端短区1 ppm，中段漂移。续破对称与整时共靶。
 - [第十参考](results/R940-the-tenth-reference-meets-both-linear-thresholds-on-the-entire-sphere.md)。D≤2.054、管≥.226；按此初径，正反配准仿射两端材>.30115D、全线性形算子<.99722×10/D。续核真端径、非线性管和整时g。

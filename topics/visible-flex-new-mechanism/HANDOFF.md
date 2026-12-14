@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：49d16ce4c9e9112a01a9cee157ed35a06de29696。
+最近已读公开根与本题 README 的提交：acaba75e141e345f7ede6c8586b739cb28872d8f。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -43,11 +43,13 @@
 
 ## D cap　去半转的整球
 
-[含焦门的逐姿静态应力全对偶](results/R940-a-static-stress-test-for-the-whole-motion-with-the-focal-constraint-in-the-dual.md)。位置、导数、双焦门和居中线性应变的凸测试严格对偶。逐时<.2852 ppm即得整时.948 ppm，另有不控二阶的必要压力。 续[原物配对积分严证](scripts/r940_enclosed_paired_derivative_cost_for_all_common_metrics_at_zero_and_thirty_seven_and_a_half.py)与新中心。
+[任意共同靶下两姿导数必改](results/R940-moving-the-derivative-center-is-necessary-even-with-a-free-metric-on-two-original-physical-poses.md)。原0与37.5两姿导数改≤.00036则任意共靶误>7.1235 ppm，无对称限制。1 ppm必改>.0007777。签距拼接允许非可积中心，需移>.0004605。 续新中心。
+
+[含焦门的逐姿静态应力全对偶](results/R940-a-static-stress-test-for-the-whole-motion-with-the-focal-constraint-in-the-dual.md)。位置、导数、双焦门和居中线性应变的凸测试严格对偶。逐时<.2852 ppm即得整时.948 ppm，另有不控二阶的必要压力。 
 
 [独立静态改形经签距平均可拼全时](results/R940-independent-static-corrections-give-a-whole-motion-by-averaging-signed-distances-in-material-labels.md)。原142每时刻独立.35 ppm、同标位置差<.0001、导数差<.00036及焦门，即拼全时.948 ppm、管>.29866518，免控材参二阶。 续[静态应力诊断](scripts/r940_rotated_gradient_stresses_for_the_original_middle_and_independent_static_corrections.py)。待静态输入与冻结精化。
 
-[静态压力](notes/notes/R940-material-derivative-cost-of-the-physical-static-corrections.md) 浮点积分给任意共g两真姿0和37.5导数改≤.00036时约27.58 ppm下界，续[物理改中心](scripts/r940_displacement_limited_physical_derivative_centers_for_independent_static_corrections.py)。[连续校正](notes/notes/R940-common-angular-speed-and-the-time-fitting-of-entire-closed-spheres.md)加密独检原仿射101.85→97.39、三次90.20 ppm未改。[五姿实差运输](notes/notes/R940-physical-transport-of-the-five-sphere-differences-and-integrability.md)虚拟7055 ppm，恢复真位置29240 ppm。续精确虚拟度量。
+[静态压力](notes/notes/R940-material-derivative-cost-of-the-physical-static-corrections.md) 续[物理改中心](scripts/r940_displacement_limited_physical_derivative_centers_for_independent_static_corrections.py)。[连续校正](notes/notes/R940-common-angular-speed-and-the-time-fitting-of-entire-closed-spheres.md)加密独检原仿射101.85→97.39、三次90.20 ppm未改。[五姿实差运输](notes/notes/R940-physical-transport-of-the-five-sphere-differences-and-integrability.md)虚拟7055 ppm，恢复真位置29240 ppm。续精确虚拟度量。
 
 [二三同振厚球与五分之一圈真弦](results/R940-an-exact-thick-two-three-resonance-and-a-mixed-vertical-chord-at-one-fifth-of-a-turn.md)。D<2.001、管>.212、无半转、小e整球同g，标>2.25|e|。角移恒像。 续[实幅竖弦](scripts/r940_the_reflected_vertical_chord_at_a_free_latitude_from_a_two_three_resonance.py)与[全姿共享角线元](scripts/r940_common_angular_speed_and_a_whole_movie_of_spheres_with_the_middle_pose_metric.py)。
 
