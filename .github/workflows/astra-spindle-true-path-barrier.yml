@@ -1,0 +1,18 @@
+name: Verify the revised spindle's moving interior barrier and all hard outward balls
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_certify_a_moving_barrier_disk_for_the_long_marked_route_on_the_revised_spindle.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip -q install python-flint
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_certify_a_moving_barrier_disk_for_the_long_marked_route_on_the_revised_spindle.py
