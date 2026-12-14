@@ -1,0 +1,32 @@
+name: Couple the complete physical return disks and reprice a third interior site
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_couple_three_complete_spindle_return_disks_on_two_true_interior_sites_per_triangle.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  surfaces:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        level: [2, 3]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip -q install numpy scipy
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_couple_three_complete_spindle_return_disks_on_two_true_interior_sites_per_triangle.py
+        env:
+          LEVEL: ${{ matrix.level }}
+          OPENBLAS_NUM_THREADS: 1
+          OMP_NUM_THREADS: 1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: spindle-surface-three-site-${{ matrix.level }}
+          path: |
+            whole-disk-physical-triples.npz
+            three-real-disk-tensor-fits.json
