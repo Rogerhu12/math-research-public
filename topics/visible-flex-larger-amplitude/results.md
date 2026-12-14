@@ -309,3 +309,5 @@
 - [R4155](results/R4155-an-independent-corrugated-entrance-without-an-exit-compensator.md) 另一固定初面的全域入口<.008605 ppb，退出时无补偿场；同一该参考有两次整程真降至<3.972。
 
 - [R3736](results/R3736-direct-signed-tests-of-the-central-pressure.md) 原压力36弧关键径条在全时全角下作联合符号检验，给后续整弧覆盖方法。
+
+- [R4115](results/R4115-two-inverse-harmonics-at-a-material-mirror.md) 给出材料镜面处双反向谐波的精确能量与曲率频率选择，供实际镜面对称修正；全程检验另需完成。

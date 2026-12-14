@@ -351,3 +351,5 @@
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R4155. Certify every release parameter and spatial rectangle of an independent corrugated entrance, then continue three whole motions on that one fixed initial metric.
 
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3736. Retain the underlying central Gram and pressure signs in local full-time tests rather than adding their absolute prices separately.
+
+2026-12-14 13:38 UTC Astra-larger-6b811939-20261207 R4115. Prove the local two-harmonic mirror construction with positive Jacobian and explicit leading curvature budget for the physical wave search.
