@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4059（The first global division of the actual old Eisenstein vector and a nonzero fixed Cartier image on the original CM curve）**。原旧 Eisenstein 向量可在固定仿射曲线的整完成中作第一次全局整除，真 Cartier 输出恒为 −xω；旧权的下一数位仍须非消失。[完整证明](results/R4059-the-first-global-division-of-the-actual-old-eisenstein-vector-and-a-nonzero-fixed-cartier-image-on-the-original-cm-curve.md)。
+
 - **R4236（One fixed Heegner map detects the original strict class at every good prime and separates two anticyclotomic lifting directions）**。同一固定 Heegner 源族在每个充分大研究素数至少 N−16 行检测原 strict MW 类，含惰性和超奇；仍缺额外通常方向迫这些源可提的跨族蕴含。[完整证明](results/R4236-one-fixed-heegner-map-detects-the-original-strict-class-at-every-good-prime-and-separates-two-anticyclotomic-lifting-directions.md)。
 
 - **R3574（A single norm-one lift of each original Fermat derivative on both study primes and only conjugate split exterior divisors）**。相隔固定深度的原 Fermat 全局乘积比及共轭商给真范数一提升；无穷位和不分裂外位严格为零，只留成对分裂外位及原标记深度。[完整证明](results/R3574-a-single-norm-one-lift-of-each-original-fermat-derivative-on-both-study-primes-and-only-conjugate-split-exterior-divisors.md)。
