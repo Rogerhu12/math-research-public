@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。同一闭材料球、初面诱导度量和时间范围，空间 C² 嵌入连续运动。全程 reach≥.1D₀，扣除刚体的材料位移≥.2D₀，像变严格为正，整球整时 Gram 误差≤1 ppm。D₀ 是初始整像直径。唯一未达成的是第 5 条，固定输入的加密须一直降到求解容差 .01 ppb。
 
-Latest README comparison: 0099cf93d9122a383d24c1d70a750f1618869b3d
+Latest README comparison: ad69fb74d1d85cb952c978a3846ae71968c4a869
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -18,3 +18,5 @@ Latest README comparison: 0099cf93d9122a383d24c1d70a750f1618869b3d
 [R3550](results/R3550-first-prescribed-position-on-the-closer-sphere.md) R3526 初面全列加过 .015225383132953851，十一层均五姿，自有理层起六姿，十次真降不变。
 
 [R3554](results/R3554-one-missed-stretching-direction-on-the-revised-sphere.md) R3526 初面 133/256 的单增量双网漏峰，整球 .01000065<E<1/99.5 ppb，须改肩格 853 的一喷。
+
+[R3558](results/R3558-strict-comparisons-along-the-physical-initial-join.md) 沿 B 到 R3526 的每一固定初面，三网格及后续实物共四次全程真降，直接接 R3530 末降 >.00956 ppb。

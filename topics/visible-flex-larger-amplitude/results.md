@@ -63,3 +63,5 @@
 - [R3550](results/R3550-first-prescribed-position-on-the-closer-sphere.md) R3526 初面全列加过 .015225383132953851，十一层均五姿，自有理层起六姿，十次真降不变。
 
 - [R3554](results/R3554-one-missed-stretching-direction-on-the-revised-sphere.md) R3526 初面 133/256 的单增量双网漏峰，整球 .01000065<E<1/99.5 ppb，须改肩格 853 的一喷。
+
+- [R3558](results/R3558-strict-comparisons-along-the-physical-initial-join.md) 沿 B 到 R3526 的每一固定初面，三网格及后续实物共四次全程真降，直接接 R3530 末降 >.00956 ppb。
