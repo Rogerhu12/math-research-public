@@ -54,3 +54,7 @@ R3867 至3899 的指定 Weber 零、完整零除子和非阿贝尔分歧计算�
 ### R3876：One local Kummer class of true Gersten residue values at multiples of one original point recovers every digit of the quadratic symbol
 
 固定原有理点的有限多个真倍点上的 Gersten 值之单一当地 Kummer 类，以显式整数权和精度损失逐位恢复原二阶符号。[完整证明](results/R3876-one-local-kummer-class-of-true-gersten-residue-values-at-multiples-of-one-original-point-recovers-every-digit-of-the-quadratic-symbol.md)。
+
+### R3880：One tame-admissible CM triple gives both the original polar projection and the native generalised Kato class
+
+满足已发表定理 tame 条件的一组固定 CM 三重积，同时给原物理极点投影与原广义 Kato 类；后者尚差一个可能为零的当地标量。[完整证明](results/R3880-one-tame-admissible-cm-triple-gives-both-the-original-polar-projection-and-the-native-generalised-kato-class.md)。
