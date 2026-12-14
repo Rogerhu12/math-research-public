@@ -88,3 +88,4 @@
 - 2026-12-14 17:38:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 在新通过的自由R .107、固定R .1000875和C3 .070三份实际位置上，独立测整角移有限对称轨道的扣刚体幅度；固定R路径的Q变化较大，需确认单点控制弦是否仍代表全像幅度。此诊断始终δE=0。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 17:40:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。各向支持n·(LB+b)>0排去C⁵双压闭圈，C¹¹层次用移动球心二元函数判二次型最远处正法力聚集。保护标改为单侧，正法力不含标记原子。若共同集零面积，此处上伸长局部正长。极限是否保条件仍待证。
+- 2026-12-14 17:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实位](scripts/r940_use_the_two_angular_footprints_at_center_62_on_distinct_radial_levels.py)。七十一径格移至62中心、宽4纳入59边，五十径格62和97中心则宽2保住66和92旧档。三支撑分离，独立双率和全时靶。

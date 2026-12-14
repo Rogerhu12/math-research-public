@@ -1,8 +1,8 @@
-name: Fit and verify the seven remaining label pairs over both first groups of the true two-grid motion
+name: Check revised footprints of the two radial levels on all altered physical links
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_pay_all_high_contacts_in_the_first_two_groups_of_the_belt_motion_on_their_full_supports.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_use_the_two_angular_footprints_at_center_62_on_distinct_radial_levels.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -63,7 +63,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_pay_all_high_contacts_in_the_first_two_groups_of_the_belt_motion_on_their_full_supports.py
+            /topics/visible-flex-new-mechanism/scripts/r940_use_the_two_angular_footprints_at_center_62_on_distinct_radial_levels.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -238,7 +238,7 @@ jobs:
       - name: Check every physical cell altered by the derivative field
         run: |
           export PYTHONPATH=$PWD/projection/topics/visible-flex-new-mechanism/scripts:$PWD/topics/visible-flex-new-mechanism/scripts
-          program=active/topics/visible-flex-new-mechanism/scripts/r940_pay_all_high_contacts_in_the_first_two_groups_of_the_belt_motion_on_their_full_supports.py
+          program=active/topics/visible-flex-new-mechanism/scripts/r940_use_the_two_angular_footprints_at_center_62_on_distinct_radial_levels.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           python "$program" "support/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" "support/$parameters" "affine/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" belt-quartic.npz
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
