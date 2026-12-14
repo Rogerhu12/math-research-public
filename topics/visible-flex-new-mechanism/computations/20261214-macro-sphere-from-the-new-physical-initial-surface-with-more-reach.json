@@ -1,0 +1,29 @@
+{
+  "work_az": 128,
+  "work_rad": 3,
+  "fine_az": 192,
+  "fine_rad": 5,
+  "waist": 40,
+  "reach": 0.29866,
+  "support_matrix": [
+    1,
+    1,
+    0.0491648
+  ],
+  "support_floor": 0.00001,
+  "focus_cap": 0.99995,
+  "radius_cap": 1.49329,
+  "mu": 135.09937070080008,
+  "minimum_mu": 0.00001,
+  "iterations": 80,
+  "seconds": 2400,
+  "step_position": 0.01,
+  "target": 5e-7,
+  "exchanges": 7,
+  "exchange_sites": 96,
+  "initial_state": "macro-warm.npz",
+  "initial_sha256": "9b71c0efc3fe07ddd0dd84b46c0d9155327d673f45609e235f73aee9312bf12b",
+  "linear_focus_cap": 0.9997,
+  "linear_radius_cap": 1.493288,
+  "roundoff_focus_tolerance": 5e-13
+}
