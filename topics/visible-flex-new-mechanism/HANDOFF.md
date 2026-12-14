@@ -38,13 +38,13 @@
 
 当前做中球升管的正压力价、纵向受压弧带与全局闭合。
 
+[四种有限链的尖锐统一价](results/R940-sharp-tube-release-bounds-for-at-most-four-contacts-in-a-path.md)。真实单母路径至多四弧，最大角 d 下各 j 边的最坏标量价 M_j(d) 由等角给，任角 M₄<min(4,.837507 W)，三弧<min(3,.78125 W)。W=sec(d/2)−1。
+
 [同一解析中球所有触链至多四边](results/R940-a-single-analytic-middle-bounds-every-contact-path-by-four-arcs.md)。4个相邻双号结需8式而仅7状态，零转角用 K=0 与 dK(L)=0。通有解析扰动保大运动胚原门并全排无限链，除可数管径至多三边。所有精确姿可既升管又全伸且任小有限 p 价。
 
 [共端四阶内禀锁](results/R940-an-intrinsic-fourth-order-junction-condition-on-a-C11-isometric-image.md)。管径作1，K=−a²∈(−1,0) 双号共端，n,L 为两臂差、和的单位向。必 4a²K_nn+(1+4a²+7a⁴)K_LL+(5a²−1)K_n²/(1+a²)=4a⁴(1+a²)²。三次梯度跳完整计入。
 
 [横反力的逐带面积价](results/R940-transverse-reaction-on-long-contact-arcs-and-an-area-pressure-bound-without-a-density-assumption.md)。T=I dA−P、P≥0 任奇异，λ=0。全角 ℓ、近端角 z，则 ∫ℓ z dP横≤CM/r²∫ℓ dA。配真实 K 双隙弧分解，压/(面积+M)≤C(Δ/r^(4m+12))^(2/(4m+23))，M=trP。
-
-[全径触长分布的幂界](results/R940-a-power-of-the-area-loss-controls-the-whole-distribution-of-contact-lengths.md)。η=min(1,h/r)，Δ≥c A(h)³ r^(4m+6)η^(4m+20)，m 为宽度喷阶。若开弧正价密度有界且全角离 π，压≤C min(1,(Δ/r^(4m+6))^(1/(2m+13)))。
 
 ## D cap　Bour 环面的共同度量
 
