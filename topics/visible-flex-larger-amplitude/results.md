@@ -145,3 +145,5 @@
 - [R3329](results/R3329-affine-scale-coefficient-on-the-left-chord.md) 在同一 W13 初面上将左接弦的尺度系数改为仿射，弦段真实峰 <1.424046 ppb、降幅 >.004424，任一正插值步相对原弦均严格下降。
 
 - [R3333](results/R3333-independent-axial-factors-on-the-left-chord.md) 同一参考左接弦改用三轴平方仿射因子，真实峰 <1.40091301 ppb、比前弦真降 >.02251198，任一正插值步保厚度及严格降幅。
+
+- [R3361](results/R3361-localize-the-shoulder-to-the-retained-time-interval.md) 用平移 Fejér 窗严格压住保留中心时段，左接弦外 <1.19，使两步局部改进成为全程真降；最新全程 1.40000467529<M<1.40091301 ppb。
