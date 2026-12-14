@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3991（A Frobenius-normalized Coleman connection for the primitive division shells and exact unit deletion of the entire high-Frobenius remainder）**。原除法壳有明确秩三 Coleman–Frobenius 实现；全开集原函数无一致收敛子列，真实旧平移及单位限制则完整恢复原测度，仍须原 Mellin 二阶。[完整证明](results/R3991-a-frobenius-normalized-coleman-connection-for-the-primitive-division-shells-and-exact-unit-deletion-of-the-entire-high-frobenius-remainder.md)。
+
 - **R3987（One primitive division shell at every weight approaching the origin and exact cancellation against the repeated first shell）**。每个趋心权的 primitive 除法壳与第一层重壳精确比较并消去共同旧指数和，全部相位和阶乘保留。[完整证明](results/R3987-one-primitive-division-shell-at-every-weight-approaching-the-origin-and-exact-cancellation-against-the-repeated-first-shell.md)。
 
 - **R3983（Exact old-pole interpolation at every weight approaching the native center and a single generating identity for all moving Faber jets）**。所有趋心权的旧极二重插值精确化为整连通除点留数；一个真有理母函数合并全部移动 Faber 射流，未免除原对角阶数。[完整证明](results/R3983-exact-old-pole-interpolation-at-every-weight-approaching-the-native-center-and-a-single-generating-identity-for-all-moving-faber-jets.md)。

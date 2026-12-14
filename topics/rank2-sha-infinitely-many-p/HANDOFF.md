@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：07cb7fa068928cd9def8b03b229bbc7cd759f430
+最近读过的提交：7c6adf5498f463b66eacc5b789e55d43bcf3a314
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -54,10 +54,6 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 
 ## 新增数学结论
 
-### R3979：Three distinct division values on a fixed two-isogenous model and the exact old-pole error after comparing the original central kernels
-
-固定二同源模型的三个除法值确实互异，深度由固定旧单位的费马商给出；完整差商误差与旧极合流和精确，固定差商极限不添原非零。[完整证明](results/R3979-three-distinct-division-values-on-a-fixed-two-isogenous-model-and-the-exact-old-pole-error-after-comparing-the-original-central-kernels.md)。
-
 ### R4152：A three-term Cayley equation on the actual quaternionic edge measures and its nonhorizontal Cartan average
 
 真正四元边测度满足含原项的三项 Cayley 方程；全部非水平极盘与删盘保留，旋转旧投影不等于原野一导。[完整证明](results/R4152-a-three-term-cayley-equation-on-the-actual-quaternionic-edge-measures-and-the-complete-nonhorizontal-cartankernel.md)。
@@ -81,3 +77,7 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 ### R3987：One primitive division shell at every weight approaching the origin and exact cancellation against the repeated first shell
 
 每个趋心权的 primitive 除法壳与第一层重壳精确比较并消去共同旧指数和，全部相位和阶乘保留。[完整证明](results/R3987-one-primitive-division-shell-at-every-weight-approaching-the-origin-and-exact-cancellation-against-the-repeated-first-shell.md)。
+
+### R3991：A Frobenius-normalized Coleman connection for the primitive division shells and exact unit deletion of the entire high-Frobenius remainder
+
+原除法壳有明确秩三 Coleman–Frobenius 实现；全开集原函数无一致收敛子列，真实旧平移及单位限制则完整恢复原测度，仍须原 Mellin 二阶。[完整证明](results/R3991-a-frobenius-normalized-coleman-connection-for-the-primitive-division-shells-and-exact-unit-deletion-of-the-entire-high-frobenius-remainder.md)。
