@@ -200,3 +200,9 @@ The numerical search allows all vertex controls before the middle and also indep
 ### Three complete residue classes
 
 Group 2 of the original table, job 151638189151 in [run 49285272036](https://github.com/Rogerhu12/math-research-public/actions/runs/49285272036), accepts 2448 more pairs at 76.5 ppm and both curvature signs on 651928 leaves. The displacement window passes throughout. Archive 16756001721 SHA-256 f05cbfaef01a95b49cbc7e8e6fffe294fead4abc0f04774521351f012a06f2ac. The support.json SHA-256 is a24ec927b443548fdac2e78e018c1b0f390d6b27c8878a9ae15e51e1b161a9ca. The group contains sectors 2, 7, 12 and 17. Thus the original table passes on 7344 pairs, with 2067905 geometric leaves. For a motion including the 50-pair change, the new support certificate takes precedence on every overlap.
+
+### Fourth residue class and the two high cells
+
+Group 3, job 151638189750 in [run 49285272036](https://github.com/Rogerhu12/math-research-public/actions/runs/49285272036), accepts sectors 3, 8, 13 and 18. On the original 285-row table exactly $(110,76),(111,76)$ have first passing level 77 ppm. The other 2446 pairs pass at 76.5 ppm. Both geometric signs and the movement checks pass throughout, with 714640 geometric leaves. Archive 16756875182 SHA-256 80fb376d4d92a2dd3be319ee1ee75bef3a83d1c979c9269be2ac410f3ae25dbd. The support.json SHA-256 is 975a7fd4dfc7f752760d737a67fc3260d1bd35c223ba8397ccc8683e2a5eef60.
+
+Thus 9792 pairs have been checked on the original trajectory, with 2782545 geometric leaves. The 50-pair quartic change covers both high cells. With that change use its own time, curvature and movement certificates throughout its support, including the ten pairs in group 2 and thirty in group 3. Its ten pairs in group 4 are also covered. This gives the 76.5 ppm and geometric tests on 9802 distinct pairs of the changed trajectory. The remaining 2438 pairs are outside the support.
