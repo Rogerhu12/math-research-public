@@ -25,6 +25,8 @@
 
 ## D cap　真位置改形与同一共同度量
 
+[目标79物的全时一标](results/R940-a-free-common-tensor-on-the-entire-79-target-motion-and-two-enclosed-physical-prices.md)。0与44.8同向价迫任意共同度量误>84.24559582 ppm。该标一张指定张量全时<85 ppm。 续全域验证。
+
 [有限时间控制的唯一共同度量](results/R940-a-coordinate-independent-common-metric-from-finitely-many-time-Bernstein-inequalities.md)。逐点严格可行等价统一有限时间细分可行。每点三个变量的对数行列式中心定义一张固定位形的C¹靶。 续同一张量的固定靶位置精化。
 
 [联优物全时几何与两姿真弦](results/R940-one-material-tensor-for-the-72-control-sphere-motion-with-a-sharp-two-pose-test.md)。目标84的72顶点实物全时管≥.2986651、材>.30008D且像正，在t=3.5与140的同向价迫任意共同靶误差>85.55060026 ppm。 续全域上界和真中段位置改形。

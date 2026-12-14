@@ -237,3 +237,5 @@
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_near_endpoint_principal_constraints_on_all_old_and_local_material_knots.py` 保持腰两截距，加入近端时刻和旧径段两偏约束，收紧焦余量。
 
 - 2026-12-14 08:46:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 [纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：C3正则极点无二角常量，归一端部二阶价可带η衰减；这不自动给全局移植。新三模闭球按正确极点幂、反射接缝与对跖真弦在原生延拓，仍缺宏幅、平端及换像。
+
+- 2026-12-14 08:47:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [目标79物的全时一标](results/R940-a-free-common-tensor-on-the-entire-79-target-motion-and-two-enclosed-physical-prices.md)。0与44.8同向价迫任意共同度量误>84.24559582 ppm。该标一张指定张量全时<85 ppm。 续全域位置和曲率。
