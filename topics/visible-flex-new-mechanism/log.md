@@ -162,3 +162,4 @@
 - 2026-12-14 21:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_alternating_the_even_and_odd_actual_position_fields_on_the_exchange_pair_of_macro_spheres.py)。交换首末写成U±V，固定一半另一半的全张量差线性，六轮交替实解保双向曲率门，独立两网核价及轴K差。
 
 2026-12-14：宏首将漏峰918×481网纳入36轮完整曲率/半径交换，用可分离真六喷降低内存，另1122×641复网；原5850场与物理门不变。结果待运行。
+- 2026-12-14 21:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [交换双根](results/R940-the-even-cartesian-position-and-two-square-roots-determine-an-exchange-motion.md)固定g、偶位浸入时逐点至多四支，闭性在整球充分；奇偶交替实解中张量差严格线性。
