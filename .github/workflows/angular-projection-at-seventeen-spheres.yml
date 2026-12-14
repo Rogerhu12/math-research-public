@@ -1,8 +1,8 @@
-name: Radial values and slopes at the real four-contact peak
+name: Independent material settings on the three secondary pressure clusters
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_active_vertices_for_the_two_radial_material_arguments_across_the_original_four_contact_peak.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_independent_radial_material_functions_on_the_three_secondary_pressure_clusters.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -49,7 +49,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_one_coordinate_invariant_metric_center_from_the_full_time_bernstein_inequalities.py
             /topics/visible-flex-new-mechanism/scripts/r940_every_material_and_time_parameter_with_a_new_40_interval_correction_and_wider_position_bounds.py
             /topics/visible-flex-new-mechanism/scripts/r940_calibrate_all_three_true_mirror_lengths_by_a_continuous_family_of_physical_diagonal_maps.py
-            /topics/visible-flex-new-mechanism/scripts/r940_active_vertices_for_the_two_radial_material_arguments_across_the_original_four_contact_peak.py
+            /topics/visible-flex-new-mechanism/scripts/r940_independent_radial_material_functions_on_the_three_secondary_pressure_clusters.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -213,14 +213,14 @@ jobs:
       - name: Check the exact radial argument and both metric signs
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_active_vertices_for_the_two_radial_material_arguments_across_the_original_four_contact_peak.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_independent_radial_material_functions_on_the_three_secondary_pressure_clusters.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           python "$program" "support/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" "support/$parameters" "affine/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" lifted-pressure.npz
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: chart-110
+          name: chart-55-97-65
           path: |
-            support.json
-            chosen.json
+            support-*.json
+            chosen-*.json
           retention-days: 14
           if-no-files-found: error
