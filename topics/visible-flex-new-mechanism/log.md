@@ -271,3 +271,4 @@
 - 2026-12-14 23:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-cap-refinement-with-the-exact-positive-waist-tensor-held-fixed.md#the-transverse-curvature-required-by-the-frozen-comparison)。285转角中275条在三层网均低于真第七靶的R|K|底。单调回归可消样本缺口但轴差降.895776，接下来同时还原双弦。
 
 - 2026-12-14 23:07:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 D D234前次合并采样站时误覆原空间基的参数名，在物理解算前报错。分立两者重开原双号门。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
+- 2026-12-14 23:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 更新physical-parallels工作流与[计算源](scripts/r940_recover_both_original_half_chords_over_the_turning_floor_of_the_frozen_middle.py)，保转角下界和两轴真弦，在真第七靶285时结联立按角增量及弧位移两组状态解；以另一积分阶复核。
