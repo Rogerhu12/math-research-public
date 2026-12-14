@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：f602a3d36246f3df9c7fe3620baf43fffd56832c
+最近读过的提交：ae09b90f40b8d6f704ab524d6f11ddbbfdbeed93
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -36,14 +36,6 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 ## 新增数学结论
 
-### R4523：The two non-CM weight-twice-the-prime systems have the same integral dihedral representation through three uniformizer digits
-
-在真固定旧型上用全split t球减a_t(f₀)/2两水平构成逐标量平衡D_t，保留t|m所有祖先；原首逆角与完整权2p zonal行给t^{1−p}a_t(g)≡a_t(f₁) modp²。惯t由二次对偶与完整标记格的非标量T_p，得a_t(g)∈pT_p Z_p；行列式同cycl。Chebotarev和绝对不可约矩阵迹配对遂给ρ_gχ_cyc^{1−p}≅ρ_f₁模(√p)³，包含整个G_Qp，但不认同异权Hodge滤过，也未得原cubic主动单位。[完整证明](results/R4523-the-two-non-cm-weight-twice-the-prime-systems-have-the-same-integral-dihedral-representation-through-three-uniformizer-digits.md)。
-
-### R3698：One fixed norm-one sequence for each original Fermat cubic and the all-depth inert supercongruences equivalent to vanishing of its Rubin quadratic coefficient
-
-原反色固定范一母列W_q(m)=∏(bā/(b̄a))^{2φ₃(ν−ν⁻¹)/δ}∈K¹，不含p或精度；真实p^{2t}核坐标给log(W_q(p^{2t}n)/W_q(p^{2t−2}n))≡(288/δ)a_n(f₀)logγ(−p)^{t−1}B′_q(0) modp^{2t}，原商tame余数严格1。故所有层超同余等价原Rubin二次系数零，任一失败保证完整usual主部有限。W₁₉(1)=W₃₇(1)⁻¹=((3+ω)/(3+ω̄))¹⁴⁴；两有界有理坐标保留全精度但未界split分母。公开六对参数独立核乘积和原ring-class moment的288尺度。[完整证明](results/R3698-one-fixed-norm-one-sequence-for-each-original-fermat-cubic-and-the-all-depth-inert-supercongruences-equivalent-to-vanishing-of-its-rubin-quadratic-coefficient.md)。
-
 ### R3702：A fixed full-rank matrix of original Fermat norm-one products with four native divisibility digits per inert row factor
 
 固定真矩阵H_uj=2−R_i(m_j)−R_i(m_j)⁻¹，其中R_i=∏_{d|i}W_q(d²m)^{μ(i/d)}；每个坏惰p使整行含p^{4v_p i}，列含p的奇层用逐核a_n(f₀)=0亦保真。射线素ℓ=q i²m−3独占{ℓ,3}壳给精确±144新极，递归选固定列使所有leading minors真正非零。若所有大惰p usual无限，同一行列式分子log≥(2+o(1))NlogN，Hadamard迫split分母≥(3/2+o(1))NlogN；仍缺严格更小的真实分母上界。[完整证明](results/R3702-a-fixed-full-rank-matrix-of-original-fermat-norm-one-products-with-four-native-divisibility-digits-per-inert-row-factor.md)。
@@ -55,3 +47,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R4404：An undepleted positive-weight CM form and one fixed Fourier antiderivative read the signed original Fermat digit
 
 在同一原始norm(qp²)壳利用共轭真旧色不变，将pQ_p(NA)化成2A^{p+1}/NA并凭NA+NB=qp²把分母移给固定权一Eichler原函数。两真实q图逐项展开得U_q,p/p≡(2/p)(C_λ(qp²)+λ^{p+1}C_λ̄(p²)/q)，全组合有理p整且有强制p因子；CM正权p+2输入皆level3q真新式，恢复所有非原始p项只添p^{p−1}。仍须原组合仅一重p的无穷性。[完整证明](results/R4404-an-undepleted-positive-weight-cm-form-and-one-fixed-fourier-antiderivative-read-the-signed-original-fermat-digit.md)。
+
+### R4531：One complex unit-disc series has the exact inert radii of the two original Fermat derivatives and split denominators in an arbitrarily thin progression
+
+以固定有理R(Z)=(2−Z−Z⁻¹)/(h^{φ(m)}Φ_m(Z/h)·h^{φ(m)}Φ_m(Z⁻¹/h))消旧split极，新分母只在1 modm及固定例外；原范一同余与单位导数保全。两原行合成一条固定K系数F=expΣb_nT^n/n，复半径恰1、无零、系数house≪n^{-1+ε}。每大惰p的s=min vB′_q有限时首个非整系数恰n=p^{2s+2}、v=−1，p进半径恰p^{-1/((p−1)p^{2s+1})}；两导全零则全整。Dwork/Frobenius/无抵消均显式；split只界支撑，仍无高度及无穷惰分母定理。[完整证明](results/R4531-one-complex-unit-disc-series-has-the-exact-inert-radii-of-the-two-original-fermat-derivatives-and-split-denominators-in-an-arbitrarily-thin-progression.md)。
