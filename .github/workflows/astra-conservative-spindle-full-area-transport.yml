@@ -1,0 +1,30 @@
+name: Pull back the complete physical area forms while fixing the full hard disk
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_transport_the_complete_physical_area_forms_relative_to_the_actual_large_hard_disk.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  material:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      matrix:
+        pose: [2, 4]
+    env:
+      POSE: ${{ matrix.pose }}
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip -q install numpy scipy contourpy
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_transport_the_complete_physical_area_forms_relative_to_the_actual_large_hard_disk.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: spindle-relative-area-${{ matrix.pose }}
+          path: relative-area-flow.json
