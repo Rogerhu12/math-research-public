@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：48da718647aa0434fecbf5aaac7bf472ce29c9b2
+最近读过的提交：5de91a79f2c60cd9958124d6dfca980f4f7323e6
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -41,10 +41,6 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 
 ## 新增数学结论
 
-### R4472：The first divided Fermat Rankin projection as a crystalline extension with one fixed de Rham residue
-
-把原完整 End 壳提升到 supersingular H¹_cris 的整矩阵系数，系数 a 在真正 CM 两线中精确成立；clean 时目标约化为旧 weight-1 向量 w_n，实际首除由 c_n=(r_n−w̃_n)/p 给出。固定好算子多项式 P 在全部 eM/p² 恒等，Serre 对偶产生与 p 无关的 H_dR 对偶微分 η_D，全部 p∤n 原首除系数恰为 Σ⟨res η_D,c_n⟩；R3806 又消去 minimal H# 及原转移测试的全部 p 倍条带。W₂[t]/(pt,t²) 上商线保两位常数及一位斜率，真实同源作用必须保 −pb/d 平移；提升误差 B_T 给实际扩张余循环。固定共同 CM toric 截面在原点有至少三重零，不能代替各端点独立移动；不同 CM 路径碰撞须 9d₁d₂≥p。原高位尚取决于未控制的结晶修正与该固定残数配对，不断言非零。[完整证明](results/R4472-the-first-divided-fermat-rankin-projection-as-a-crystalline-extension-with-one-fixed-de-rham-residue.md)。
-
 ### R4615：Private split places recover every coefficient of a finite Hecke polynomial on one native prime index
 
 对任意预先固定的真 Hecke 壳盒，以不同惰性辅助素的模 s² 条件逐一阻止全部非成比例坐标成为 Eisenstein 整数范数，再用固定域 Kane 两素数定理，在同一个保原 a_m≡1 modD 的 prime m 上同时得到每个内层的实际私位。其在原 V_q(R_jm) 上的整估值恰144∏h_(j_r−k_r)(κ_r)，h 非平凡时为1,1,0周期；故真144次根的估值矩阵为整数可逆上三角矩阵，恢复整个有限系数盒而非仅最高项。两q可共用m并令私位跨q零，得块对角饱和证书。两外素消去约束与私位读数明确分开；原乘子1的单r滤子必有内部私位加权读数≫r。所有密度与误差常数仍允许依赖固定壳盒，未据此声称增长次数下的一致总高度。[完整证明](results/R4615-private-split-places-recover-every-coefficient-of-a-finite-hecke-polynomial-on-one-native-prime-index.md)。
@@ -52,3 +48,7 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 ### R3810：The two actual CM transfers have an unavoidable first divided difference and both original off-diagonal Fermat periods are divisible by p squared
 
 R3806 的 T/(U)=A/pA 在 US/pS 上忠实且为双数环，迫使两真 CM 最小向量的 primitive 约化必比例；R3790 因而无二分地给整基 v₁,(v₂−v₁)/p 及非平凡一阶差，原 T₂₁₀、T₂₂₀ 均为单位。对每个实际 q 旗向，用固定有限群的整群环精确送到该指定球；同一算子作用另一标签后，利用完整中央 L=0 对任意旧测试的恒零，再除 p。其在整个二阶 Artin 格上的残余配对由 R4468 全消，故原 T₁₀₁、T₁₁₀ 都在 p²O，而 T₁₁₂、T₁₂₁、T₁₂₂ 在 pO，T₁₀₀ 单位，其他三格特征零恒零。以标签模3的原排列积计，P₀∈p²O、P₁∈p⁵O。各个指定物理旗向均保真，尚无原比的估值上界或主目标。[完整证明](results/R3810-the-two-actual-cm-transfers-have-an-unavoidable-first-divided-difference-and-both-original-off-diagonal-fermat-periods-are-divisible-by-p-squared.md)。
+
+### R4619：Hecke contractions at unshifted indices remove the actual exterior valuations and converge to the original Fermat eigenspace
+
+在原 r-prime 下标直接构造固定次数真 Hecke 多项式 H_r，满足两条完整外素删除约束、H_r(a_r(f₀))=1 以及整个 tempered 区间 |H_r(x)|≤1−(x−a_r)²/(64r)。2×5 真整数矩阵的 minors gcd 控制整归一分母；其大于3的素因子仅能整除 a_r²−r，故≤2√(r/3)。原三条 CM eigensystem 的 Rankin–Selberg 素数正交给全部固定水平的谱分离。完整实际 λ 估值列由两真 cuspidal weight-1 theta 的 λ^(−j/2) Petersson 范数可和级数实现，完整三重积的原 rank-2 中心零使其与 f₀ 全 isotype 正交，因此收缩乘积强趋零。对移动 λ>qm，真实系数逐位有 ≪q √m floor(log(qmR_S)/logλ) 界；原最高壳系数与整数分母均保留，整个外位高度和仍未达到通常有限判据。[完整证明](results/R4619-hecke-contractions-at-unshifted-indices-remove-the-actual-exterior-valuations-and-converge-to-the-original-fermat-eigenspace.md)。
