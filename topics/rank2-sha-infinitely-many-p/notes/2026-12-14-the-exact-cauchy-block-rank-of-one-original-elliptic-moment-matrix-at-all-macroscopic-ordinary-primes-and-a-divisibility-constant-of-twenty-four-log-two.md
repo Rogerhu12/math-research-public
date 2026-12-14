@@ -28,7 +28,7 @@ There is a positive integer $I_n$ of $\log I_n=O(n^2)$ with $v_p(I_n)\ge4R$ at a
 $$
                          \log I_n\ge(24\log 2+o(1))n^2 .              \tag{2}
 $$
-This includes every macroscopic split-prime range. An upper bound with a smaller leading constant would force infinitely many unit quadratic coefficients. The present upper bound does not make this comparison.
+This includes every macroscopic split-prime range. The auxiliary square in $I_n$ already forces a strictly larger lower bound independently of central vanishing. For the original question the candidate for a strict upper bound is the integer formed from $H_n$ alone on its unbounded nonzero subsequence, as specified below.
 
 ## The marks on the native ray and their parity
 
@@ -83,3 +83,19 @@ $$
  =2\log 2 .
 $$
 For the last equality decompose the summand as $1/h+1/(h+1)-4/(2h+1)$. On each compact interval away from zero use partial summation and the prime number theorem modulo six, with $p=6nx+1$. The remaining contribution below $x=\epsilon$ is $O(\epsilon n^2)$ by Chebyshev's bound. Therefore $\sum_p4R\log p=(24\log2+o(1))n^2$, proving (2). This budget uses two genuine extra digits in the native square; it does not treat the fixed real rounding as a further source of divisibility.
+
+## Removing the positive reference for a strict height comparison
+
+The second square in $I_n$ alone has, after stripping, valuation
+$2(L_p-v_pT_n)\ge2n+4R$ at every tested prime. It is a positive integer by the same local inequalities. Consequently
+$$
+ \log I_n\ge(12+24\log2+o(1))n^2
+$$
+unconditionally, by the same summation and $\sum_p\log p=(6+o(1))n$ in this interval. In particular an upper constant smaller than $24\log2$ for this padded integer is impossible.
+
+For every $n$ with $H_n\ne0$, discard the second square and define
+$$
+ J_n=\frac{(M_n H_n)^2}
+           {\prod_p p^{2(v_pM_n-L_p)}} .
+$$
+This is a positive integer on an unbounded sequence of indices. All the stated native divisibility survives unchanged; the auxiliary $2n+4R$ cost is absent. A bound $\log J_n\le(24\log2-\epsilon)n^2$ on any unbounded sequence of these nonzero indices would therefore suffice. The proof here gives only $\log J_n=O(n^2)$.
