@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3896（One adelic commutator-subgroup element fixes the original division points and reads all crossed Kato derivatives in primitive coordinates）**。同一 adelic Galois 交换子固定原点的全部除点，并在每个保留研究素数上以本原坐标读取整个交叉 Kato 家族与首导。[完整证明](results/R3896-one-adelic-commutator-fixes-the-original-division-points-and-reads-all-crossed-kato-derivatives-in-primitive-coordinates.md)。
+
 - **R3892（Integral local reciprocity and a primitive rank-zero diagonal class in the fixed original crossed family）**。排除零密度异常素后，真实局部互反为整同构且固定秩零对角类本原，原全局家族的导数理想准确读原点商首导。[完整证明](results/R3892-integral-local-reciprocity-and-a-primitive-rank-zero-diagonal-class-in-the-fixed-original-crossed-family.md)。
 
 - **R3888（One nonzero four-centre diagonal reference removes the varying congruence period from the entire native Kato regulator）**。同一固定 Hida 因子的四个非零中心给对角参考，整个原调节子之比只余一个固定非零代数数、原点商及形式单位。[完整证明](results/R3888-one-nonzero-four-centre-diagonal-reference-removes-the-varying-congruence-period-from-the-entire-native-kato-regulator.md)。

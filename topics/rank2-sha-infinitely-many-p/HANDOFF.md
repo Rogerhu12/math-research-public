@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：f46799143f2f8b553efb2f8667c729a69baaac9d
+最近读过的提交：23f73b53e6a568d9458e52a371bc13a750c2c396
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@ R3867 至3899 的指定 Weber 零、完整零除子和非阿贝尔分歧计算�
 只在公开仓库 Actions 进行数学计算。终端暂离线，继续以仍可用的集成同步；恢复后补实际拉取及 README 差异检查。
 
 ## 新增数学结论
-
-### R3915：A positive common integer for all ordinary central windows with the exact half-factorial cost left after inert division
-
-同一对真实正整数同步保留全部普通中央窗口，逐权锁定并剥去惯性因子后有精确半阶乘成本。[完整证明](results/R3915-a-positive-common-integer-for-all-ordinary-central-windows-with-the-exact-half-factorial-cost-left-after-inert-division.md)。
 
 ### R3919：Two genuine adjacent columns remove the entire leading excess from the simultaneous positive ordinary test
 
@@ -70,3 +66,7 @@ R3867 至3899 的指定 Weber 零、完整零除子和非阿贝尔分歧计算�
 ### R3892 — Integral local reciprocity and a primitive rank-zero diagonal class in the fixed original crossed family
 
 排除零密度异常素后，真实局部互反为整同构且固定秩零对角类本原，原全局家族的导数理想准确读原点商首导。[完整证明](results/R3892-integral-local-reciprocity-and-a-primitive-rank-zero-diagonal-class-in-the-fixed-original-crossed-family.md)。
+
+### R3896 — One adelic commutator-subgroup element fixes the original division points and reads all crossed Kato derivatives in primitive coordinates
+
+同一 adelic Galois 交换子固定原点的全部除点，并在每个保留研究素数上以本原坐标读取整个交叉 Kato 家族与首导。[完整证明](results/R3896-one-adelic-commutator-fixes-the-original-division-points-and-reads-all-crossed-kato-derivatives-in-primitive-coordinates.md)。
