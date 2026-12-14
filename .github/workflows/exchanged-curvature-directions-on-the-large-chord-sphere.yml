@@ -213,11 +213,11 @@ jobs:
         run: |
           for delay in 0 10 30 90; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16797618892/zip" > shape-warm.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16804335098/zip" > shape-warm.zip; then break; fi
           done
-          echo '1c245d0c8a51d746d9698a70b7a9fcb20049d2ecfe3af447c3cbac6846dd30b3  shape-warm.zip' | sha256sum -c -
-          unzip -p shape-warm.zip macro-rotation-shape.npz > macro-warm.npz
-          echo '68363b7e1f2c2c31711243bd90cebef0c659b5d7793fa89237657ed38785070f  macro-warm.npz' | sha256sum -c -
+          echo '3c47647f7f099c66b0775f372b5f36f841afef8afb70d1065cedba92e04dbef0  shape-warm.zip' | sha256sum -c -
+          unzip -p shape-warm.zip macro-curvature-exchange.npz > macro-warm.npz
+          echo '262afef82639e006eb45db270ba25fb2e65a22fa740c249691d06d73c4a20f62  macro-warm.npz' | sha256sum -c -
       - name: Exchange trial curvature directions before each actual shape step
         run: |
           export PYTHONPATH=$PWD/projection/topics/visible-flex-new-mechanism/scripts:$PWD/topics/visible-flex-new-mechanism/scripts
@@ -229,9 +229,9 @@ jobs:
 
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: macro-curvature-exchange
+          name: macro-curvature-inward
           path: |
-            macro-curvature-exchange.json
-            macro-curvature-exchange.npz
+            macro-curvature-inward.json
+            macro-curvature-inward.npz
           retention-days: 14
           if-no-files-found: error

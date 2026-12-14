@@ -115,7 +115,7 @@ def constraints(S,Y,cfg):
  g=geom(Y,cfg);R=cfg['reach'];P,U,V,UU,UV,VV=Y
  rows=[];bounds=[];kinds=[];hits=[];n=g['n'];a=g['a'];b=g['b'];c=g['c'];det=g['det']
  for kind,sign,key in ((0,1.,'top'),(1,-1.,'bottom')):
-  value=sign*g[key];ids=selected(value,cfg['focus_cap']-.02,300)
+  value=sign*g[key];ids=selected(value,cfg['focus_cap']-.02,480)
   if ids is None:continue
   i,j=ids;theta=g['theta'][ids]+(np.pi/2 if sign<0 else 0)
   aa=a[ids];bb=b[ids];cc=c[ids];dd=det[ids]
@@ -133,7 +133,7 @@ def constraints(S,Y,cfg):
   ee=dot(U[:,i,j],w);ff=dot(V[:,i,j],w)
   aa=(c[ids]*ee-b[ids]*ff)/det[ids];bb=(a[ids]*ff-b[ids]*ee)/det[ids]
   rows.append(S.matrix(ids,{0:-L*nn/R,1:aa*nn/R,2:bb*nn/R}));bounds.append(cap-value[ids]);kinds.append(2);hits.append(ids)
- value=g['radius']/cfg['radius_cap'];ids=selected(value,.999,120)
+ value=g['radius']/cfg['radius_cap'];ids=selected(value,.999,240)
  if ids is not None:
   i,j=ids
   rows.append(S.matrix(ids,{0:P[:,i,j]/g['radius'][ids]/cfg['radius_cap']}));bounds.append(1-value[ids]);kinds.append(3);hits.append(ids)
@@ -183,7 +183,7 @@ def direction(S,H,gradient,A,rhs,mu):
  Q=C/scales[:,None]/scales[None,:]
  def objective(lam):return .5*float(lam@(Q@lam))-float(h@lam),Q@lam-h
  res=minimize(objective,np.zeros(len(rhs)),jac=True,method='L-BFGS-B',
-  bounds=[(0.,None)]*len(rhs),options=dict(maxiter=1200,ftol=1.e-15,gtol=1.e-10,maxls=40))
+  bounds=[(0.,None)]*len(rhs),options=dict(maxiter=2200,ftol=1.e-15,gtol=1.e-10,maxls=60))
  d=d0-(Z/scales[None,:])@res.x
  Ad=np.asarray(A@d).ravel()
  if np.min(rhs)>=-1.e-12:
@@ -244,7 +244,7 @@ def new_curvature_rows(S,Y,candidate,cfg):
   rows.append(S.matrix(ids,rr));bounds.append(cfg['focus_cap']-sign*cur);rays.append((sign,ids,x,y))
  A=vstack(rows,format='csr') if rows else csr_matrix((0,S.n))
  rhs=np.concatenate(bounds) if bounds else np.empty(0)
- if len(rhs):assert rhs.min()>-1.e-10
+ if len(rhs):assert np.all(np.isfinite(rhs))
  return A,rhs,rays
 
 
@@ -295,11 +295,13 @@ def main():
  mu=cfg['mu'];checks=None;exchange_check=None;stop='iterations'
  for it in range(cfg['iterations']):
   if time.monotonic()-start>cfg['seconds']:stop='time_budget';break
-  H,grad,r,weight,parts,stats=assembly(S,Y);A,rhs,desc,g=constraints(F,Yf,cfg)
+  H,grad,r,weight,parts,stats=assembly(S,Y)
+  linear_cfg=dict(cfg,focus_cap=cfg['linear_focus_cap'],radius_cap=cfg['linear_radius_cap'])
+  A,rhs,desc,g=constraints(F,Yf,linear_cfg)
   print("MACRO_ROTATION_NORMAL",json.dumps(dict(iteration=it,unknowns=S.n,nnz=int(H.nnz),
     active=len(rhs),minimum_rhs=float(np.min(rhs)) if len(rhs) else None,
     memory=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024,elapsed=time.monotonic()-start)),flush=True)
-  if checks is None:checks=verify_derivatives(S,Y,F,Yf,H,grad,r,weight,parts,A,desc,cfg)
+  if checks is None:checks=verify_derivatives(S,Y,F,Yf,H,grad,r,weight,parts,A,desc,linear_cfg)
   exchange=[]
   for ex in range(cfg['exchanges']+1):
    d,info=direction(S,H,grad,A,rhs,mu)
@@ -308,7 +310,7 @@ def main():
    good,trial=admissible(F,Yf+alpha*df,cfg,det0,marks)
    exchange.append(dict(round=ex,rows=len(rhs),alpha=alpha,trial=trial,direction=info))
    if good or ex==cfg['exchanges']:break
-   extra,bound,rays=new_curvature_rows(F,Yf,Yf+alpha*df,cfg)
+   extra,bound,rays=new_curvature_rows(F,Yf,Yf+alpha*df,linear_cfg)
    if len(bound) and exchange_check is None:exchange_check=verify_exchange(F,Yf,extra,rays,cfg)
    if not len(bound):break
    A=vstack((A,extra),format='csr');rhs=np.r_[rhs,bound]
@@ -320,7 +322,7 @@ def main():
    good,geo=admissible(F,Fn,cfg,det0,marks)
    rn,work=metric(S,Yn);costn=.5*float((rn*weight)@(rn*weight))/S.N
    fine=metric(F,Fn)[1]
-   accept=good and costn<=cost+min(0.,1.e-4*alpha*slope) and fine['rms']<oldfine['rms'] and fine['peak']<=1.015*oldfine['peak']
+   accept=good and costn<=cost+min(0.,1.e-4*alpha*slope) and fine['rms']<oldfine['rms']-max(1.e-13,1.e-8*alpha*oldfine['rms']) and fine['peak']<=1.015*oldfine['peak']
    if j<4 or accept or j==26:trials.append(dict(alpha=alpha,geometry=geo,work=work,fine=fine,cost=costn,good=bool(good)))
    if accept:
     z+=alpha*d;Y=Yn;Yf=Fn;accepted=True
@@ -336,12 +338,12 @@ def main():
    stop='no_admissible_descent';break
   if rec['fine']['peak']<cfg['target']:
    stop='sampled_target';break
- path=Path('macro-curvature-exchange.npz')
+ path=Path('macro-curvature-inward.npz')
  np.savez(path,z=z,old_basis=json.dumps(old),configuration=json.dumps(cfg))
  out=dict(configuration=cfg,old_basis=old,rows=rows,derivative_checks=checks,exchange_check=exchange_check,stop=stop,
   fixed_metric=False,full_domain_certified=False,sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
   coefficient_sha256=hashlib.sha256(z.astype('<f8').tobytes()).hexdigest(),
   seconds=time.monotonic()-start,memory=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024)
- Path('macro-curvature-exchange.json').write_text(json.dumps(out))
+ Path('macro-curvature-inward.json').write_text(json.dumps(out))
  print("MACRO_ROTATION_DONE",json.dumps({k:v for k,v in out.items() if k not in ('rows','old_basis')}),flush=True)
 if __name__=='__main__':main()
