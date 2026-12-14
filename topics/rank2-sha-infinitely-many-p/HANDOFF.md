@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：c5a428f0137ed1102b59f106d092858e3e899eb1
+最近读过的提交：ee3a1195f8e008f6206d9d66e4776ad4628f28dc
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -54,10 +54,6 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 
 ## 新增数学结论
 
-### R3983：Exact old-pole interpolation at every weight approaching the native center and a single generating identity for all moving Faber jets
-
-所有趋心权的旧极二重插值精确化为整连通除点留数；一个真有理母函数合并全部移动 Faber 射流，未免除原对角阶数。[完整证明](results/R3983-exact-old-pole-interpolation-at-every-weight-approaching-the-native-center-and-a-single-generating-identity-for-all-moving-faber-jets.md)。
-
 ### R3987：One primitive division shell at every weight approaching the origin and exact cancellation against the repeated first shell
 
 每个趋心权的 primitive 除法壳与第一层重壳精确比较并消去共同旧指数和，全部相位和阶乘保留。[完整证明](results/R3987-one-primitive-division-shell-at-every-weight-approaching-the-origin-and-exact-cancellation-against-the-repeated-first-shell.md)。
@@ -81,3 +77,7 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 ### R3538：A second weight-one product removes the Bernoulli term and all but two distinct inert primes from each summand of the original quadratic symbol
 
 第二个真实权一源的零奇行消去原 Bernoulli 项及全部非双惰项；指定小标记为零后原二阶成为不同惰素分处两侧的完整有符号双线性和。[完整证明](results/R3538-a-second-weight-one-product-removes-the-bernoulli-term-and-all-but-two-distinct-inert-primes-from-the-original-quadratic-symbol.md)。
+
+### R3995：A nonzero transverse logarithm after actual study-unit deletion through the full native Mellin line and two independent shell depths
+
+经过真正单位删除的横向变形有非零超越导数，纵轴仍是完整原 Mellin 线；两深度的横导独立尚不迫纵轴中央项非零。[完整证明](results/R3995-a-nonzero-transverse-logarithm-after-actual-study-unit-deletion-through-the-full-native-mellin-line-and-two-independent-shell-depths.md)。
