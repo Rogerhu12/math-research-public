@@ -255,3 +255,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 
 - 2026-12-14 15:59:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。原五镜物放宽四积斜率后曲率抽测仍过，五及七采不逾73.35，九采85.1341仍受旧比较插值影响。续物理横场及新对称靶。
 - 2026-12-14 16:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [非匀角94跨](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md#nonuniform-angular-knots-on-the-actual-second-partition)。49312932879/J151735071822，真285附加6134列，独网75.104529、焦.99937247，峰转.2971，与均匀附加场同点。
+
+- 2026-12-14 16:00:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 对.107的4.47258ppm未过门位置，实增至M48并在.78–.94插结；步长H1/H2正则降约三倍，真实焦比软门.93及硬门.985不变，先修正该点再延续。两实位预测节点也精确延拓，分块矩阵防止内存成为继续障碍。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
