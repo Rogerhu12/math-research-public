@@ -449,3 +449,4 @@
 - 2026-12-14 13:58:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。49299955636不改Hermite靶、前三轴及第四面积参数，单姿重求真实图和材图后54.5时独网269.89→67.35，五姿细网峰85.15且焦过，待整时推广。
 
 - 2026-12-14 14:00:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。97格只改内时，真实峰对下一步不动，故直接取首末两时有理方向，并开放首末三应变拟合、独验初径。
+- 2026-12-14 14:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [三镜弧速四个矩](scripts/r940_the_first_four_physical_speed_moments_on_every_mirror_in_the_joint_quartic_fit.py)。285真姿跨腰对应首三余弦速度矩及总长，腰奇矩全时向零，余6共同未知；3414行共同投影。
