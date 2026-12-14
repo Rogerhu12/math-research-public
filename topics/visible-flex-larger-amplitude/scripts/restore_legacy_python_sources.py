@@ -10,7 +10,11 @@ def restore(caller,base,base_sha,source_sha,edits):
     root=next(p for p in Path(caller).resolve().parents if p.name=="visible-flex-larger-amplitude")
     path=root/base
     assert path.resolve().is_relative_to(root)
-    data=path.read_bytes()
+    if base=='scripts/resume_20261120_curvature_qp_v4a.py':
+        import runpy
+        data=runpy.run_path(str(path.with_name('restore_qp_body.py')))['restore_qp'](path)
+    else:
+        data=path.read_bytes()
     assert hashlib.sha256(data).hexdigest()==base_sha
     lines=data.decode().splitlines(keepends=True)
     for i,j,value in reversed(edits):

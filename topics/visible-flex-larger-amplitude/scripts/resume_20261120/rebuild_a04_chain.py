@@ -465,10 +465,21 @@ def main():
     a.repo, a.work, a.seed_data = a.repo.resolve(), a.work.resolve(), a.seed_data.resolve()
     stages, sources = make_plan(a.repo, a.work, a.stop_after)
     identities = {}
+    originals = {}
     for role, path in sources.items():
         if not path.is_file():
             raise FileNotFoundError('Complete published source required: ' + str(path))
-        digest = sha(path)
+        if role in ('v4a','v4b','v5','v6','v7'):
+            import runpy
+            payload = runpy.run_path(str(path.with_name('restore_qp_body.py')))['restore_qp'](path)
+            digest = hashlib.sha256(payload).hexdigest()
+            restored = a.work / 'frozen-qp' / path.name
+            originals[restored] = payload
+            for stage in stages:
+                stage['argv'] = [str(restored) if v == str(path) else v for v in stage['argv']]
+            path = restored
+        else:
+            digest = sha(path)
         if role in SOURCE_SHA and digest != SOURCE_SHA[role]:
             raise ValueError('Frozen executed source changed: ' + role + ' actual=' + digest)
         identities[role] = dict(path=str(path), sha256=digest)
@@ -514,6 +525,13 @@ def main():
             stage='initializing', state='running', completed=[],
             run_url='https://github.com/' + REPOSITORY + '/actions/runs/' + os.environ.get('GITHUB_RUN_ID', ''),
             scientific_scope='Fresh actual numerical outputs only. No continuous metric, embedding, reach or held certificate is inherited.')
+    for dst, data in originals.items():
+        dst.parent.mkdir(exist_ok=True)
+        if not dst.exists():
+            with dst.open('xb') as out:
+                out.write(data)
+        if dst.read_bytes() != data:
+            raise ValueError('Changed frozen QP source: ' + str(dst))
     write_json(a.work / 'recipe-manifest.json', plan)
     env = os.environ.copy()
     env.update(PYTHONDONTWRITEBYTECODE='1', OPENBLAS_NUM_THREADS='1', OMP_NUM_THREADS='1', MKL_NUM_THREADS='1')

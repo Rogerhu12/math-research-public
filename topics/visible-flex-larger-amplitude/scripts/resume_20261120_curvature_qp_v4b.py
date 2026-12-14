@@ -36,75 +36,27 @@ def load(path):
     return module
 
 
+_qp_shared = load(Path(__file__).with_name("curvature_qp_formulas.py"))
+
+
 def point_key(point):
-    return (int(point[0]), min(1.,max(0.,round(float(point[1]),12))),
-            min(float(np.pi/2),max(0.,round(float(point[2]),12))))
+    return _qp_shared.point_key(np, point)
 
 
 class ArbitraryField:
     """Original dense synthesis at one freely chosen (cell,u,phi)."""
 
     def __init__(self, dense_source, observed, data):
-        dense = load(dense_source)
-        self.weights = observed.hermite_weights
-        self.o = dense.ClosedGram(data['mesh'], data['a_stages'],
-            float(data['radius']), data['fixed_core_first3'],
-            M=(data['qjets'].shape[-1]-2)//3, N=2, width=float(data['width']))
-        self.o.N = 1
+        return _qp_shared.arbitraryfield_init(load, self, dense_source, observed, data)
 
     def set_state(self, x):
         self.jets, self.height, self.core = self.o.unpack(x)
 
     def fields(self, point):
-        cell, u, phi = int(point[0]), float(point[1]), float(point[2])
-        o = self.o
-        if not (0 <= cell < o.J-1 and 0 <= u <= 1 and 0 <= phi <= np.pi/2):
-            raise ValueError('Arbitrary witness outside the actual cell/quarter domain')
-        h = o.mesh[cell+1]-o.mesh[cell]
-        s = o.mesh[cell]+h*u
-        y, v, acc = self.weights(h, u)@self.jets[cell:cell+2].reshape(6, o.n)
-        o.cos = np.r_[1., np.cos(phi*o.freq)][None]
-        o.sin = np.sin(phi*o.freq)[None]
-        rho = 1.+o.cos[:, 1:]@(o.qfreq*self.core)
-        rho_phi = -o.sin@(o.freq*o.qfreq*self.core)
-        delta = o.sin@((o.qfreq/o.freq)*self.core)
-        er = np.array([[np.cos(delta[0]), np.sin(delta[0]), 0.]])
-        et = np.array([[-np.sin(delta[0]), np.cos(delta[0]), 0.]])
-        chi, cp, cpp, f, fp, fpp = o._lift_scalar(float(s))
-        F = o.synth(y)+f*er
-        Fs = o.synth(v)+fp*er
-        Fss = o.synth(acc)+fpp*er
-        F[:, 2] += chi*self.height
-        Fs[:, 2] += cp*self.height
-        Fss[:, 2] += cpp*self.height
-        Fphi = o.angular(y)+f*rho[:, None]*et
-        Fsphi = o.angular(v)+fp*rho[:, None]*et
-        Fphiphi = o.angular(y, order=2)+f*(rho_phi[:, None]*et-rho[:, None]**2*er)
-        return {name:value[0] for name,value in dict(F=F, Fs=Fs,
-            Fphi=Fphi, Fss=Fss, Fsphi=Fsphi, Fphiphi=Fphiphi).items()}
+        return _qp_shared.arbitraryfield_fields(np, self, point)
 
     def read(self, point):
-        z = self.fields(point)
-        V, d = z['Fs'], z['Fphi']
-        cross = np.cross(V, d)
-        area = float(np.linalg.norm(cross))
-        if not np.isfinite(area) or area <= 0:
-            return dict(point=list(point), complete=False, area=area,
-                        maximum_absolute_principal_curvature=float('inf'),
-                        diameter_point_lower=float('inf'))
-        n = cross/area
-        E, F, G = V@V, V@d, d@d
-        e, f, g = n@z['Fss'], n@z['Fsphi'], n@z['Fphiphi']
-        trace = (e*G+g*E-2*f*F)/(area*area)
-        gauss = (e*g-f*f)/(area*area)
-        gap = np.sqrt(max(0., trace*trace-4*gauss))
-        kappas = np.array([(trace-gap)/2, (trace+gap)/2])
-        cell, u, phi = int(point[0]), float(point[1]), float(point[2])
-        return dict(point=[cell,u,phi], complete=bool(np.isfinite(kappas).all()),
-            s=float(self.o.mesh[cell]+np.diff(self.o.mesh)[cell]*u),
-            principal_curvatures=kappas.tolist(),
-            maximum_absolute_principal_curvature=float(np.max(np.abs(kappas))),
-            diameter_point_lower=float(2*np.linalg.norm(z['F'])), area=area)
+        return _qp_shared.arbitraryfield_read(np, self, point)
 
 
 def stage_point(o, stage, angle):
@@ -118,34 +70,7 @@ class ArbitraryCoarseGeometry:
         self.field, self.b = field, basis
 
     def row(self, point, cotangent):
-        b, field = self.b, self.field
-        cell, u, phi = int(point[0]), float(point[1]), float(point[2])
-        o = field.o
-        hcell = o.mesh[cell+1]-o.mesh[cell]
-        radial = field.weights(hcell, u)@b.node_jets[:, cell:cell+2, :].reshape(b.nb,6).T
-        radial[:, b.height_radial] += np.asarray(
-            o._lift_scalar(float(o.mesh[cell]+hcell*u))[:3])
-        h, dh, d2h = (np.zeros((b.nc,3)) for _ in range(3))
-        for j, (kind, m, _) in enumerate(b.channels):
-            nu = 2*m
-            co, si = np.cos(nu*phi), np.sin(nu*phi)
-            if kind == 'R':
-                h[j] = (co, 0, 0)
-                dh[j] = (-nu*si, co, 0)
-                d2h[j] = (-(nu*nu+1)*co, -2*nu*si, 0)
-            elif kind == 'T':
-                h[j] = (0, si, 0)
-                dh[j] = (-si, nu*co, 0)
-                d2h[j] = (-2*nu*co, -(nu*nu+1)*si, 0)
-            else:
-                h[j] = (0, 0, co)
-                dh[j] = (0, 0, -nu*si)
-                d2h[j] = (0, 0, -nu*nu*co)
-        ri, cj = b.pairs.T
-        aa = h@cotangent['Fss']
-        uu = h@cotangent['Fs']+dh@cotangent['Fsphi']
-        yy = h@cotangent['F']+dh@cotangent['Fphi']+d2h@cotangent['Fphiphi']
-        return radial[2,ri]*aa[cj]+radial[1,ri]*uu[cj]+radial[0,ri]*yy[cj]
+        return _qp_shared.arbitrarycoarsegeometry_row(np, self, point, cotangent)
 
 
 class LocalMemory:
@@ -158,23 +83,10 @@ class LocalMemory:
         self.protected[point_key(point)] = None
 
     def put(self, which, point):
-        target = getattr(self, which)
-        capacity = getattr(self, which+'_capacity')
-        key = point_key(point)
-        # Replace only a very nearby witness of the same basin. Both branches
-        # are still evaluated afresh; no curvature values are remembered.
-        for old in list(target):
-            if old[0] == key[0] and abs(old[1]-key[1]) < .002 and abs(old[2]-key[2]) < .002:
-                del target[old]
-        target[key] = None
-        while len(target) > capacity:
-            target.popitem(last=False)
+        return _qp_shared.localmemory_put(point_key, self, which, point)
 
     def observe(self, report):
-        for item in reversed(report.get('curvature_witnesses', [])):
-            self.put('curvature', item['point'])
-        for item in reversed(report.get('radius_witnesses', [])):
-            self.put('radius', item['point'])
+        return _qp_shared.localmemory_observe(self, report)
 
     def restore(self, path):
         value = json.loads(Path(path).read_text())
@@ -267,49 +179,7 @@ def scan_local(field, o, x, grid, curvatures, radii, memory, *, refine=4, reach_
 
 def all_constraints(base, grid_geometry, local_geometry, o, x, cpoints, rpoints,
                     local_memory, reach_ratio, linear_safety):
-    b, field = local_geometry.b, local_geometry.field
-    p = o.prepare(x)
-    field.set_state(x)
-    curves, diameters = [], []
-    grid_c = set()
-    for stage, angle, branch in cpoints:
-        z = base.single_fields(o,p,stage,angle)
-        k, cot, meta = base.curvature_cotangent(z,branch)
-        curves.append((k,grid_geometry.row(stage,angle,cot),dict(kind='grid',stage=stage,angle=angle,branch=branch),meta))
-        grid_c.add((point_key(stage_point(o,stage,angle)),branch))
-    for point in dict.fromkeys(list(local_memory.protected)+list(local_memory.curvature)):
-        z = field.fields(point)
-        for branch in (0,1):
-            if (point_key(point),branch) in grid_c:
-                continue
-            k,cot,meta = base.curvature_cotangent(z,branch)
-            curves.append((k,local_geometry.row(point,cot),dict(kind='arbitrary',point=point,branch=branch),meta))
-    grid_r = set()
-    for stage,angle in rpoints:
-        z = base.single_fields(o,p,stage,angle)
-        radius = float(np.linalg.norm(z['F']))
-        cot = {name:np.zeros(3) for name in z}
-        cot['F'] = 2*z['F']/radius
-        diameters.append((2*radius,grid_geometry.row(stage,angle,cot),dict(kind='grid',stage=stage,angle=angle)))
-        grid_r.add(point_key(stage_point(o,stage,angle)))
-    for point in local_memory.radius:
-        if point_key(point) in grid_r:
-            continue
-        z = field.fields(point)
-        radius = float(np.linalg.norm(z['F']))
-        cot = {name:np.zeros(3) for name in z}
-        cot['F'] = 2*z['F']/radius
-        diameters.append((2*radius,local_geometry.row(point,cot),dict(kind='arbitrary',point=point)))
-    diameters.append((2.,np.zeros(b.dimension),dict(kind='fixed_core')))
-    height_row = np.zeros(b.dimension); height_row[-1]=2*np.sign(float(p.height))
-    diameters.append((2*abs(float(p.height)),height_row,dict(kind='cap_height')))
-    rows, bounds, metadata = [], [], []
-    for k,dk,loc,meta in curves:
-        for D,dD,dloc in diameters:
-            rows.append(reach_ratio*(D*np.sign(k)*dk+abs(k)*dD))
-            bounds.append(linear_safety-reach_ratio*D*abs(k))
-            metadata.append(dict(curvature_point=loc,diameter_point=dloc,curvature=k,diameter_lower=D,**meta))
-    return np.asarray(rows), np.asarray(bounds), metadata
+    return _qp_shared.all_constraints(np, point_key, stage_point, base, grid_geometry, local_geometry, o, x, cpoints, rpoints, local_memory, reach_ratio, linear_safety)
 
 
 def general_direction(normal, gradient, Q, bounds, damping, *, repair_iterations=40000):
@@ -320,97 +190,15 @@ def general_direction(normal, gradient, Q, bounds, damping, *, repair_iterations
     A successful numerical repair is checked in the original unscaled rows.
     The nonlinear acceptance is independent and stricter.
     """
-    scale = np.sqrt(np.maximum(np.diag(normal),np.max(np.diag(normal))*1.e-28))
-    C = normal/scale[:,None]/scale[None,:]+damping*np.eye(len(scale))
-    factor = cho_factor(C,lower=True,check_finite=False)
-    z0 = cho_solve(factor,-gradient/scale,check_finite=False)
-    rawrows = Q/scale[None,:]
-    rownorm = np.linalg.norm(rawrows,axis=1)
-    if np.any((rownorm <= 1.e-30)&(bounds < -1.e-12)):
-        return None,dict(feasible=False,reason='infeasible_constant_row',damping=damping)
-    keep = rownorm > 1.e-30
-    rows, rhs = rawrows[keep]/rownorm[keep,None], bounds[keep]/rownorm[keep]
-    inverse_rows = cho_solve(factor,rows.T,check_finite=False)
-    G = rows@inverse_rows
-    G = (G+G.T)/2
-    d = rhs-rows@z0
-    def objective(lam):
-        v=G@lam
-        return float(.5*lam@v+d@lam),v+d
-    result=minimize(objective,np.zeros(len(rhs)),jac=True,method='L-BFGS-B',
-        bounds=[(0.,None)]*len(rhs),
-        options=dict(maxiter=1800,ftol=1.e-14,gtol=1.e-10,maxls=50))
-    lam=result.x.copy()
-    z=z0-inverse_rows@lam
-    violation=rows@z-rhs
-    before=float(np.max(violation)) if len(rhs) else 0.
-    # An explicit tiny inward margin allows a final unscaled check.
-    margin=2.e-10
-    repairs=0
-    for repairs in range(repair_iterations):
-        i=int(np.argmax(violation))
-        if violation[i] <= -margin:
-            break
-        if not np.isfinite(G[i,i]) or G[i,i] <= 0:
-            break
-        delta=(violation[i]+2*margin)/G[i,i]
-        lam[i]+=delta
-        violation-=delta*G[:,i]
-    z=z0-inverse_rows@lam
-    direction=z/scale
-    true_violation=float(np.max(Q@direction-bounds))
-    feasible=bool(np.isfinite(direction).all() and true_violation <= 2.e-8)
-    return direction,dict(feasible=feasible,dual_success=bool(result.success),
-        dual_message=str(result.message),dual_iterations=int(result.nit),
-        constraints=len(bounds),negative_bounds=int(np.sum(bounds<0)),
-        nonzero_dual=int(np.sum(lam>1.e-9)),
-        scaled_max_violation_before_repair=before,projection_repairs=repairs,
-        maximum_primal_violation=true_violation,
-        original_gradient_dot_direction=float(gradient@direction),
-        step_norm=float(np.linalg.norm(direction)),damping=damping,
-        repair='A-orthogonal halfspace projections; no feasible-zero assumption')
+    return _qp_shared.general_direction(cho_factor, cho_solve, minimize, np, normal, gradient, Q, bounds, damping, repair_iterations)
 
 
 def arbitrary_probe(base, field, geometry, basis, x, point):
-    field.set_state(x)
-    z=field.fields(point)
-    branch=int(np.argmax(np.abs([base.analytic_kappa(z,k) for k in (0,1)])))
-    k,cot,meta=base.curvature_cotangent(z,branch)
-    if meta['principal_gap'] <= 1.e-8:
-        raise ValueError('Arbitrary-point probe needs a simple branch')
-    rng=np.random.default_rng(20261120)
-    coefficients=rng.normal(size=basis.dimension)
-    free=basis.free_direction(coefficients)
-    predicted=geometry.row(point,cot)@coefficients
-    step=1.e-25
-    field.set_state(x.astype(complex)+1j*step*free)
-    zc=field.fields(point)
-    cs=base.analytic_kappa(zc,branch).imag/step
-    kerr=abs(cs-predicted)/max(1.,abs(cs),abs(predicted))
-    cotD={name:np.zeros(3) for name in z}
-    cotD['F']=2*z['F']/np.linalg.norm(z['F'])
-    predD=geometry.row(point,cotD)@coefficients
-    csD=(2*np.sqrt(zc['F']@zc['F'])).imag/step
-    derr=abs(csD-predD)/max(1.,abs(csD),abs(predD))
-    field.set_state(x)
-    value=dict(point=list(point),branch=branch,kappa=float(k),
-        complex_step=step,coarse_kappa_relative_error=float(kerr),
-        coarse_diameter_relative_error=float(derr),**meta)
-    if max(kerr,derr)>2.e-9:
-        raise ValueError('Arbitrary geometry derivative mismatch: '+repr(value))
-    return value
+    return _qp_shared.arbitrary_probe(np, base, field, geometry, basis, x, point)
 
 
 def update_damping(damping, accepted, alpha, ratio):
-    if not accepted:
-        return damping*10,'rejected_x10'
-    if alpha < .25:
-        return damping*4,'small_accepted_step_x4'
-    if ratio is None or ratio < .25:
-        return damping*4,'poor_model_ratio_x4'
-    if alpha == 1. and ratio > .75:
-        return max(damping/2,1.e-8),'good_full_step_half'
-    return damping,'intermediate_step_hold'
+    return _qp_shared.update_damping(damping, accepted, alpha, ratio)
 
 
 def main(args):
