@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：19095dc064c5bd039bb92a7a4c687b0bafcbf05b。
+最近已读公开根与本题 README 的提交：5db68b27f57490bb267a33a1bf3ebdde213f684c。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -30,7 +30,7 @@
 
 ## D cap　整闭球实位移
 
-[支撑正局部极小的内时须有面积驻片](results/R940-interior-times-need-stationary-area-on-an-open-patch-to-support-a-positive-physical-optimum.md)。同下空间假设，内时面积元导数无整片零则可全删；若只剩两解析球姿，可保首姿严格下降。 整格法率跨零，续[峰区定位](scripts/r940_isolate_all_actual_high_pressure_rectangles_and_check_transverse_curvature_on_the_forty_span_movie.py)及[新实物59格](scripts/r940_each_remaining_material_label_above_the_76_3_threshold_on_the_seven_patch_movie.py)。
+[支撑正局部极小的内时须有面积驻片](results/R940-interior-times-need-stationary-area-on-an-open-patch-to-support-a-positive-physical-optimum.md)。同下空间假设，内时面积元导数无整片零则可全删；若只剩两解析球姿，可保首姿严格下降。 续[有理真压](scripts/r940_rational_material_rays_on_the_original_forty_span_and_the_last_repaired_cell.py)，续[峰区定位](scripts/r940_isolate_all_actual_high_pressure_rectangles_and_check_transverse_curvature_on_the_forty_span_movie.py)及[新实物59格](scripts/r940_each_remaining_material_label_above_the_76_3_threshold_on_the_seven_patch_movie.py)。
 
 [正物理局部极小须有整片峰值](results/R940-a-locally-optimal-physical-motion-needs-an-open-set-of-peak-labels.md)。各姿分片光滑、零曲率有限阶且无直线段时，无内点峰集可保首姿严格降价，含解析闭球。 续真实材料与物理位置联算。
 
