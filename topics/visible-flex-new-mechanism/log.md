@@ -207,3 +207,5 @@
 
 - 2026-12-14 04:40:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。加 .github/workflows/projected-normal-longitude-entire-sphere.yml，零纬圈拼接未知量，用全局投影及 Poisson 极迹直接计算整球实物、两 Gram 和真实曲率。
 - 2026-12-14 04:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 C。改 .github/workflows/physical-parallels-on-the-three-mirror-sphere.yml，保留两模全位移并在两倍网格上联解直接材料三坐标。
+
+- 2026-12-14 04:44:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。加 .github/workflows/unit-tangent-of-all-parallels.yml，解析全投影真形算子大幅时法经度近竖直，转平行圈单位切向直接角积分，免法图。
