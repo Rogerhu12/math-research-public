@@ -7,72 +7,11 @@ import bent_short_tube_fields as field
 fixed,transformed,clock,stats,dot=ref.fixed,ref.transformed,ref.clock,ref.stats,ref.dot
 
 def residual(F,B,w,par,linear=True):
-    npts=len(F);k=B.shape[2] if linear else 0;a,b=F[:,1],F[:,2];P,Q=B[:,1:3].transpose(1,0,2,3) if linear else (None,None)
-    ncr=np.cross(a,b);area=np.linalg.norm(ncr,axis=1)
-    nn=ncr/np.maximum(area,1.e-14)[:,None];ab=dot(a,b)
-    aa=dot(a,a);bb=dot(b,b);r=[];jac=[]
-    def add(value,j,wgt):
-        weight=w*wgt;r.append(value*weight)
-        if linear:jac.append(j*weight[:,None,None])
-    if linear:
-        ja=2*P*a[:,None,:];jb=2*Q*b[:,None,:]
-        jab=P*b[:,None,:]+Q*a[:,None,:]
-    else:ja=jb=jab=None
-    add(aa-1,ja,1.);add(ab,jab,2**.5);add(bb-1,jb,1.)
-    # Relative area barrier. delta |a cross b|=delta a.(b cross n)+delta b.(n cross a).
-    dm=np.maximum(np.log(par["area_floor"]/np.maximum(area,1.e-12)),0)
-    jj=None
-    if linear:
-        jj=-(P*np.cross(b,nn)[:,None,:]+Q*np.cross(nn,a)[:,None,:])*((dm>0)/np.maximum(area,1.e-12))[:,None,None]
-    add(dm,jj,par["area_weight"])
-    worst=np.zeros(npts)
-    for co,si in ((1.,0.),(0.,1.),(2**-.5,2**-.5),(2**-.5,-2**-.5)):
-        v=co*a+si*b;vv=dot(v,v)
-        H=co*co*F[:,3]+2*co*si*F[:,4]+si*si*F[:,5]
-        h=dot(nn,H);active=np.maximum(abs(h)-par["curvature_bound"]*vv,0.)
-        worst=np.maximum(worst,abs(h)/np.maximum(vv,1.e-15))
-        j=None
-        if linear:
-            hp=(H-h[:,None]*nn)/np.maximum(area[:,None],1.e-14)
-            # delta n.H = delta a.(b cross Hperp)/area + delta b.(Hperp cross a)/area.
-            ah=np.cross(b,hp);bh=np.cross(hp,a)
-            BH=co*co*B[:,3]+2*co*si*B[:,4]+si*si*B[:,5]
-            hj=P*ah[:,None,:]+Q*bh[:,None,:]+BH*nn[:,None,:]
-            j=np.sign(h)[:,None,None]*hj-2*par["curvature_bound"]*(co*P+si*Q)*v[:,None,:]
-            j*=(active>0)[:,None,None]
-        add(active,j,par["curvature_weight"])
-    # Both symmetric matrix inequalities +-II <= K*g, evaluated in the actual current metric.
-    h11,h12,h22=(dot(nn,F[:,j]) for j in (3,4,5))
-    bound=par["curvature_bound"]
-    for sign in (1.,-1.):
-        u,v,z=sign*h11-bound*aa,sign*h12-bound*ab,sign*h22-bound*bb
-        ang=.5*np.arctan2(2*v,u-z);co,si=np.cos(ang),np.sin(ang)
-        active=np.maximum(.5*(u+z)+np.hypot(.5*(u-z),v),0.);Jtop=None
-        if linear:
-            tdir=co[:,None]*a+si[:,None]*b
-            HH=co[:,None]**2*F[:,3]+(2*co*si)[:,None]*F[:,4]+si[:,None]**2*F[:,5]
-            hp=(HH-dot(nn,HH)[:,None]*nn)/np.maximum(area[:,None],1.e-14)
-            cb,sb=co[:,None,None],si[:,None,None]
-            dh=(P*np.cross(b,hp)[:,None,:]+Q*np.cross(hp,a)[:,None,:]+
-                   (cb*cb*B[:,3]+2*cb*sb*B[:,4]+sb*sb*B[:,5])*nn[:,None,:])
-            Jtop=(sign*dh-2*bound*(cb*P+sb*Q)*tdir[:,None,:])*(active>0)[:,None,None]
-        add(active,Jtop,par["principal_weight"])
-    e=.5*(aa+bb)-1;d=np.hypot(.5*(aa-bb),ab);op=np.maximum(abs(e+d),abs(e-d))
-    return np.concatenate(r),(np.concatenate(jac,axis=0).reshape(-1,3*k) if linear else None),op,area,worst
+    return ref.gram_and_curvature_residual(dot, F, B, w, par, linear)
 
 
 def pairs(F,material,par):
-    a,b=F[:,1],F[:,2];cr=np.cross(a,b);ar=np.linalg.norm(cr,axis=1);n=cr/np.maximum(ar[:,None],1.e-14)
-    pts=F[:,0];ids=cKDTree(pts).query(pts,k=par["neighbor_ranks"])[1]
-    ii=np.broadcast_to(np.arange(len(pts))[:,None],ids.shape).ravel();jj=ids.ravel()
-    use=(ii!=jj)&(np.linalg.norm(material[jj]-material[ii],axis=1)>par["distinct_material_distance"])
-    ii,jj=ii[use],jj[use];ch=pts[jj]-pts[ii]
-    length=np.sqrt(dot(ch,ch)+par["chord_smoothing"]**2);sc=dot(n[ii],ch)
-    r=np.maximum(2*abs(sc)/length-length/par["radius"],0.)
-    idx=np.flatnonzero(r>0.)
-    if len(idx)>par["worst_pairs"]:
-        idx=idx[np.argpartition(r[idx],-par["worst_pairs"])[-par["worst_pairs"]:]]
-    return ii[idx],jj[idx],r[idx],n,ar
+    return ref.ordered_material_pairs(cKDTree, dot, F, material, par)
 
 def system_at(tables,rows,coef,level_floor,par,linear):
     K=coef.size;H=np.zeros((K,K)) if linear else None;G=np.zeros(K) if linear else None

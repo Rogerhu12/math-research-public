@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，网格、频率及时间加密须持续降到 .01 ppb。
 
-Latest README comparison: 211bd8d8ba9b5f99c990cd466dbabbd6848f1c52
+Latest README comparison: 13303957d3f3be21670c0005faee00ca47217e7f
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -12,3 +12,5 @@ Latest README comparison: 211bd8d8ba9b5f99c990cd466dbabbd6848f1c52
 - [上版、其他列与旧预算及交接链](https://github.com/Rogerhu12/math-research-public/blob/9489040035ae680925bc03eef5be90723c87078d/topics/visible-flex-larger-amplitude/HANDOFF.md) 全部保留。
 
 [R3586](results/R3586-flat-zero-height-contacts.md) 平坦且支点高度为零的闭接触集可任意大，仍有条件一致下降，无需零质量假设。
+
+R3582 全列十姿、自有理层十二姿。R3586 的平坦零高度接触引理已给出，继续核全时缺口。
