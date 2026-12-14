@@ -543,3 +543,15 @@ The last peak is at time 37.5, $v=.269475$, $\phi=.38942658935123475$. The inter
 | First-grid retest | dae8a7c3b52717012846d835af214e7056b3a0c29ed224cb7d3abbf1b065e7f5 |
 | Second-grid refit | ce2877aa6f487267ebaad313c8c31beb1d5f6f688078260f5289620a3059501a |
 | Second-grid test with first center | 8e9457aeb89e58c803b844924ab810612b94b00e01180badefd2bb76684a875d |
+
+## Localizing the pressure on the original forty-span images
+
+[Program](../scripts/r940_isolate_all_actual_high_pressure_rectangles_and_check_transverse_curvature_on_the_forty_span_movie.py) at 74c07efa49dc86c7e11f651aa29d046261c9bd45, [run 49295154964](https://github.com/Rogerhu12/math-research-public/actions/runs/49295154964), job 151672452401. On the original unchanged physical controls and original parameterization test 77.6399 ppm on every time link. Bisect both spatial variables together up to four times whenever the full covering test fails. Take the enclosing rectangular hull of unresolved boxes within each pair and test the same twelve directions there. The integer endpoints below use units of one sixteenth of a cell and the original local orientation on the representative side.
+
+| Pair, radial index 76 | Certified quadtree leaves | Remaining squares | Angle hull | Radial hull | Unresolved links on the two sides |
+|---:|---:|---:|---:|---:|---:|
+| 109 | 12 | 1 | 15 to 16 | 4 to 5 | 0 and 18 |
+| 110 | 38 | 20 | 0 to 16 | 3 to 6 | 47 and 67 |
+| 111 | 14 | 20 | 0 to 10 | 4 to 6 | 28 and 63 |
+
+Some rectangles touch the interfaces. This test has not proved a constant noncharacteristic direction over the needed sets. Archive 16754258827 has SHA-256 ce8010a4bc1a6419d0f44a2a507edeebd7239b7b5e5dab50cf0da3508e3cf304 and pressure-direction.json has SHA-256 c85dfa02bc25d350aee1853568bd4d28ddec183012eb488635b732c620aeb73e.
