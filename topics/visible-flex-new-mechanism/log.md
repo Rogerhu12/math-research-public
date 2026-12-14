@@ -136,3 +136,5 @@
 - 2026-12-14 21:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_a_separate_position_projection_on_six_caps_and_one_adjustable_symmetric_realized_middle.py)。正腰同喷不动，六姿与同一可动真中姿联合优化；每个活跃足拆成两张物理位置列，独立投影后用两项和的一次邻近映射耦合。
 
 - 2026-12-14 21:40:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 真实H1全腰1.53439756<L<1.53439867，积分转角极值作主曲率Cauchy数据。原H1度量在正宽整圈带严格不动，双曲Codazzi保角缝，外帽保管，得两组闭物同刻材/管>.370/.1106D和>.329/.152D。尚缺两盘内部等距。 results/R940-a-closed-thick-motion-preserving-the-actual-repaired-metric-on-a-whole-negative-waist.md。
+
+- 2026-12-14 21:41:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 第二尺度首次复核发生局部导数X覆盖整表原位置X的形状错误。将局部方向命名为 Cx 与 Cy，固定输入及验算门不变，原生再次启动。

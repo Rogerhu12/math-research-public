@@ -313,8 +313,8 @@ def solve(data,stage,count,tolerance):
      signed[:,1]=np.cos(w)
      signed[:,2]=np.sin(w)
     xx,yy,sg=direction(H[a],signed)
-    X,W=Y[a,1],Y[a,2]
-    vv=xx[:,None]*X+yy[:,None]*W
+    Cx,Cy=Y[a,1],Y[a,2]
+    vv=xx[:,None]*Cx+yy[:,None]*Cy
     price=sg*1.e6*(dot3(vv,vv)-1.)
     grad=np.zeros_like(Y[a])
     grad[:,1]=2.e6*(sg*xx)[:,None]*vv
