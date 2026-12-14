@@ -34,7 +34,7 @@ B [整帽](GAPS.md)：同球全时等面积形式、等标距及曲率荷，两�
 
 ## C　五姿接续
 
-[真短段与前史](notes/R940-shared-physical-changes-and-a-continuous-interval-at-the-sixteen-level-ninth-position.md)。全五姿及9、27各扩±.00003，分离网全时.99736 ppm、焦.99989。[三镜去标一阶系数等于峰法速](results/R940-registration-cannot-reduce-the-first-order-image-change-on-a-three-mirror-interval.md)。[原十七姿](notes/R940-paired-and-crossing-material-directions-on-the-seventeen-physical-positions.md)八中点999→459 ppm，十六段全时四次控制840.21 ppm、焦1.160，空间采样。续联时间内点。
+[真短段与前史](notes/R940-shared-physical-changes-and-a-continuous-interval-at-the-sixteen-level-ninth-position.md)。全五姿及9、27各扩±.00003，分离网全时.99736 ppm、焦.99989。[三镜去标一阶系数等于峰法速](results/R940-registration-cannot-reduce-the-first-order-image-change-on-a-three-mirror-interval.md)。[原十七姿](notes/R940-paired-and-crossing-material-directions-on-the-seventeen-physical-positions.md)十六段四次，7段联动后控制405.25 ppm、焦1.0415，空间采样。续转十六层五姿。
 
 ## D cap　整闭球实位移
 
