@@ -5,8 +5,8 @@ Gram forms. Its fixed weights and pointwise definition do not change
 with either position grid. The nonlinearly centered target is not used.
 Actual position, two axial marks, both curvature signs, anisotropic
 support and radius are evaluated separately on a denser grid.
-Each linear solve projects every matrix defect into the same spectral
-ball. Accepted actual positions must lower the independent maximum.
+Each linear solve tries a descending sequence of spectral-ball radii
+relative to the current actual defect, without changing the metric. Accepted actual positions must lower the independent maximum.
 This is a static numerical solve, not a whole isometric motion proof.
 """
 import resource,time,sys,json,hashlib
@@ -149,7 +149,7 @@ def geom(Y,cfg):
  radius=np.sqrt(dot(P,P))
  stats=dict(focus=float(np.maximum(top,-bottom).max()),support=float(support.min()),
   radius=float(radius.max()),min_determinant=float(det.min()),
-  chord=float(P[0,0,0]-P[1,0,-1]))
+  chord=float(P[0,0,0]-P[1,0,-1]),focus_index=list(map(int,np.unravel_index(np.argmax(np.maximum(top,-bottom)),top.shape)))))
  return dict(a=a,b=b,c=c,det=det,n=n,top=top,bottom=bottom,theta=theta,
   support=support,radius=radius,stats=stats)
 
@@ -240,25 +240,28 @@ def direction(S,H,gradient,A,rhs,mu):
   def inv(b):
    d=inverse(b);return d-Zm@(small@(mark@d))
  else:inv=inverse
- y=f.copy();best=np.zeros(S.n);bestcost=np.inf;history=[]
- goal=max(.2*cfg['target'],min(cfg['linear_goal'],.5*spectral_peak(r,S.N)));last=None
- for it in range(cfg['inner_iterations']):
-  d=inv((J.T@(y[:m]-r)+K.T@(y[m:]+weights*rhs))/S.N)
-  actual=np.r_[r+J@d,-weights*rhs+K@d]
-  reflected=2*actual-y
-  projected=np.r_[spectral_projection(reflected[:m],S.N,goal),np.minimum(reflected[m:],0.)]
-  y+=1.55*(projected-actual)
-  if it%10==0 or it+1==cfg['inner_iterations']:
-   peak=spectral_peak(actual[:m],S.N)
-   violation=float(np.max(A@d-rhs)) if len(rhs) else 0.
-   weighted=float(np.max(np.maximum(actual[m:],0.))) if len(rhs) else 0.
-   score=max(peak,goal+weighted)
-   if score<bestcost:bestcost=score;best=d.copy();last=it
-   rec=dict(iteration=it,peak=peak,geometry_violation=violation,weighted_violation=weighted)
-   history.append(rec)
-   if peak<goal*1.005 and violation<1.e-9:break
+ best=np.zeros(S.n);bestcost=spectral_peak(r,S.N);history=[];last=None;count=0
+ peak0=bestcost
+ for fraction in cfg['goal_fractions']:
+  goal=max(.2*cfg['target'],fraction*peak0);y=f.copy()
+  for it in range(cfg['inner_iterations']):
+   d=inv((J.T@(y[:m]-r)+K.T@(y[m:]+weights*rhs))/S.N)
+   actual=np.r_[r+J@d,-weights*rhs+K@d]
+   reflected=2*actual-y
+   projected=np.r_[spectral_projection(reflected[:m],S.N,goal),np.minimum(reflected[m:],0.)]
+   y+=1.55*(projected-actual);count+=1
+   if it%10==0 or it+1==cfg['inner_iterations']:
+    peak=spectral_peak(actual[:m],S.N)
+    violation=float(np.max(A@d-rhs)) if len(rhs) else 0.
+    weighted=float(np.max(np.maximum(actual[m:],0.))) if len(rhs) else 0.
+    score=max(peak,goal+weighted)
+    if score<bestcost:bestcost=score;best=d.copy();last=(fraction,it)
+    rec=dict(fraction=fraction,iteration=it,peak=peak,geometry_violation=violation,weighted_violation=weighted)
+    history.append(rec)
+    if peak<goal*1.0005 and violation<1.e-9:break
+  if bestcost<.985*peak0:break
  print("FIXED_INITIAL_PROJECTION",json.dumps(dict(mu=used,selected=last,history=history)),flush=True)
- return best,dict(mu=used,active=len(rhs),projection_iterations=it+1,
+ return best,dict(mu=used,active=len(rhs),projection_iterations=count,
   selected=last,linear_peak=spectral_peak(r+J@best,S.N),
   linear_violation=float(np.max(A@best-rhs)) if len(rhs) else 0.,
   mark=float(np.max(abs(mark@best))))
