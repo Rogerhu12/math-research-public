@@ -399,3 +399,5 @@
 
 - 2026-12-14 13:34:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [实像全保仅角改标后真全时<76.3 ppm](results/R940-one-angular-coordinate-change-keeps-every-image-and-beats-the-76-36529-material-bound.md)。16831d1旧材价>76.3652913，首半35、36同一角移，保达距≥.298749及两标。 续全域位置和曲率。
 - 2026-12-14 13:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [七个短角区间](scripts/r940_seven_short_angular_intervals_and_a_three_cell_quintic_on_the_full_physical_motion.py)。其余13对外域高峰按分离全时场连续降，旧区间缝[102,105]改用两段五次角Hermite，尾入有向包络。
+
+- 2026-12-14 13:34:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。49296369846 全143半时线性补齐九姿高度及双材图失效，54.5时约269.89 ppm，134未拟合姿中96过100。

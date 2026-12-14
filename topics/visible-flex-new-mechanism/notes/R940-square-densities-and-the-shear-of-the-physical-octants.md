@@ -555,3 +555,20 @@ The last peak is at time 37.5, $v=.269475$, $\phi=.38942658935123475$. The inter
 | 111 | 14 | 20 | 0 to 10 | 4 to 6 | 28 and 63 |
 
 Some rectangles touch the interfaces. This test has not proved a constant noncharacteristic direction over the needed sets. Archive 16754258827 has SHA-256 ce8010a4bc1a6419d0f44a2a507edeebd7239b7b5e5dab50cf0da3508e3cf304 and pressure-direction.json has SHA-256 c85dfa02bc25d350aee1853568bd4d28ddec183012eb488635b732c620aeb73e.
+
+## A fixed comparison across all 143 half-link clocks
+
+[Source](../scripts/r940_all_half_links_of_the_calibrated_interior_graph_against_one_frozen_hermite_comparison.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/06c2df58d39841010d358d9503875bcddd0f4bf8/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 06c2df58d39841010d358d9503875bcddd0f4bf8, [run 49296369846](https://github.com/Rogerhu12/math-research-public/actions/runs/49296369846), job 151676746161. Use the previous nine-pose quarter-knot controls and frozen Hermite comparison at clock samples in increments of one half from zero to 71. Between the nine anchors interpolate the physical graph coefficients and the two inverse material components linearly. Apply them to the actual underlying motion at these clocks, recomputing the three-axis and area calibrations at intervening times. Test on 720 angular sites and five meridian evaluation points per span. This grid differs from both preceding grids.
+
+| Clocks | Sampled maximum in ppm | Time of maximum | Minimum of $1-.29871\max_i|\kappa_i|$ | Count above 100 ppm |
+|---|---:|---:|---:|---:|
+| Nine retained | 82.71423 | 0 | .00015040 | 0 |
+| Other 134 | 269.89241 | 54.5 | −.00395085 | 96 |
+
+The peak among the omitted poses occurs at $v=.0531619,\phi=.3752457891787809$. Of those 134 poses, 133 exceed 77.5 ppm and 35 exceed 150 ppm. The sampled inverse material determinant stayed between .99973 and 1.00036 and the graph displacement below .000035. This interpolation nevertheless fails both the strain and the curvature tests. It is discarded.
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16757225569 | c89d1851d146edca474a2ca0d66f5bf23ecd7ef757d33d826fd17e2cb1c7844a |
+| all-times.npz | 5a037bf487232f6568c56db2b4f056385299cbb68d6f64b441579e033275cd95 |
+| Table | 9889255a73f61d51660913079ba4d49000da97fe94235c13bb3c2a7b357e46e3 |
