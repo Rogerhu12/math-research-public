@@ -125,3 +125,5 @@
 2026-12-14 02:16 UTC Astra-larger-6b811939-20261207 R3602. Added the accurate native position at twenty-nine over forty-eight to the last three levels. Continue the adjacent complete interval.
 
 2026-12-14 02:24 UTC Astra-larger-6b811939-20261207 R3313. Proved a strict full-time peak reduction for the radial-pairing motion, including every intermediate positive change in its chord normalization. Continue the central gap.
+
+2026-12-14 02:35 UTC Astra-larger-6b811939-20261207 R3851. Derived the sharp local support of physically scaled characteristic energies. Use the bound to choose actual corrections with curvature, common phase and finite-error control.

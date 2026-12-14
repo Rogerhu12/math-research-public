@@ -105,3 +105,5 @@
 - [R3602](results/R3602-another-position-at-twenty-nine-over-forty-eight.md) R3526 初面最后三级增 29/48 整球达标姿及邻域，十四姿、既有准确弧与十一全程真降同时保留。
 
 - [R3313](results/R3313-strict-full-time-drop-after-radial-pairing.md) R2698 初面全程真峰下降 >.06135733 ppb，c 从 5.25 至 4.749 的每一步均有定量真降，保全部几何与两准确弧。
+
+- [R3851](results/R3851-pointwise-support-of-the-characteristic-energies.md) 双曲标号处两特征波与单波的允许能量闭凸包为显式三角形，应力最优逐点响应只取一支，供带曲率预算的全程改正使用。

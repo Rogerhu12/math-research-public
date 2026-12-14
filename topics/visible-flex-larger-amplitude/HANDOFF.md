@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: f466d63335f73af5f9b3aab537e1e12ad2086ba7
+Latest README comparison: 1a2b1f14169822b3e66b16ad276c4abb5b2a7610
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -26,3 +26,5 @@ Latest README comparison: f466d63335f73af5f9b3aab537e1e12ad2086ba7
 [R3602](results/R3602-another-position-at-twenty-nine-over-forty-eight.md) R3526 初面最后三级增 29/48 整球达标姿及邻域，十四姿、既有准确弧与十一全程真降同时保留。
 
 [R3313](results/R3313-strict-full-time-drop-after-radial-pairing.md) R2698 初面全程真峰下降 >.06135733 ppb，c 从 5.25 至 4.749 的每一步均有定量真降，保全部几何与两准确弧。
+
+[R3851](results/R3851-pointwise-support-of-the-characteristic-energies.md) 双曲标号处两特征波与单波的允许能量闭凸包为显式三角形，应力最优逐点响应只取一支，供带曲率预算的全程改正使用。
