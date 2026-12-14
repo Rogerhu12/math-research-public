@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4107（One rational integer on each pure wild layer recovers the original quadratic coefficient through the weight-three CM Hecke recurrence）**。以被动旧非零平方消标记后，全部纯野迹真降 K，权三 CM Hecke 递推产生两处皆整的群环；每层单个有理整数 A 满足 (U−V)A≡2U^{n+2}原二阶/c mod p^n，深层赋值完全相同。真实较小代表仅有 p²L^{5/2}polylog 上界，仍未跨 L 非零阈值。[完整证明](results/R4107-one-rational-integer-on-each-pure-wild-layer-recovers-the-original-quadratic-coefficient-through-the-weight-three-cm-hecke-recurrence.md)。
+
 - **R4268（A one-factor bound for actual anticyclotomic point norms and the exact dichotomy for capitulation of the original usual primary）**。真反圆点范数模 W⊂S 被单个 squarefree ω_N 补齐；增广处仅 W_R=S_R 或 YS_R。前者有真实底层范数线且全塔通常 capitulation 有限；后者有一条原通常可除线逐层被杀，并迫所有真实点迹近乎 p^n 整除。两型的负号迹均受非零 strict cup 约束；首型尚不排除其余 Sha 方向。[完整证明](results/R4268-a-one-factor-bound-for-actual-anticyclotomic-point-norms-and-the-exact-dichotomy-for-capitulation-of-the-original-usual-primary.md)。
 
 - **R3606（The factorial-weight Fermat ratio at inert primes and its first coefficient as a trace over the actual CM isogeny neighbors）**。同一原 Fermat 正有理权比在每个充分大惯性素数趋零，完整消去所有 binomial 进位后有任意定阶渐近；首导精确为全部真实 ℓ 同源 CM 邻居的 Eichler primitive 迹，除 ℓ 首余数读原临界权 ℓ+1。可与普通读数及实有界进度同时兼容；原通常有限仍待。[完整证明](results/R3606-the-factorial-weight-fermat-ratio-at-inert-primes-and-its-first-coefficient-as-a-trace-over-the-actual-cm-isogeny-neighbors.md)。

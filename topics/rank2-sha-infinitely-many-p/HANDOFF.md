@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：822fec9afa697e977b0fcfbb634ccdb5ee801177
+最近读过的提交：e7b63f2836273eec3ec6c9ab4e5121cbb0de4db6
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）；有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留完整入口。
 
@@ -92,10 +92,6 @@ R4180–4220 对 $E_{-39}:y^2=x^3+39x$ 给真正普通测度、全部 tame 迹�
 
 ## 新增数学结论
 
-### R4264：The genuine Beilinson–Flach tangent vanishes on the pure anticyclotomic axis and its first possible longitudinal term loses one pole
-
-不用 Sha 有限前件，实际反圆 BF 等于 germ 单位乘 BDP 与真 Heegner 点列，其全局阶精确为 2k_M+j_M≥2；同步修正 cochain 得 U_M∈XC¹、(F/X)t_M=0，最小极阶至多 ord_X F−1。已改用允许全分裂导子素数幂的 CH 原文核对局部格和周期阶。[完整证明](results/R4264-the-genuine-beilinson-flach-tangent-vanishes-on-the-pure-anticyclotomic-axis-and-its-first-possible-longitudinal-term-loses-one-pole.md)。
-
 ### R4103：The complete pure wild Fourier translates of both original Fermat products have a depth-independent denominator
 
 两原 Fermat Katz 乘积的全部平凡驯、纯野 primitive Fourier 平移均属同一固定数域，固定 Dp² 清任意深度全部有限分母，各嵌入 O(N log N)；真实 epsilon 配对精确保 (π/π̄)^b 与共同局部 period，逐层反演读原二阶。非零仍待。[完整证明](results/R4103-the-complete-pure-wild-fourier-translates-of-both-original-fermat-products-have-a-depth-independent-denominator.md)。
@@ -107,3 +103,7 @@ R4180–4220 对 $E_{-39}:y^2=x^3+39x$ 给真正普通测度、全部 tame 迹�
 ### R4268：A one-factor bound for actual anticyclotomic point norms and the exact dichotomy for capitulation of the original usual primary
 
 真反圆点范数模 W⊂S 被单个 squarefree ω_N 补齐；增广处仅 W_R=S_R 或 YS_R。前者有真实底层范数线且全塔通常 capitulation 有限；后者有一条原通常可除线逐层被杀，并迫所有真实点迹近乎 p^n 整除。两型的负号迹均受非零 strict cup 约束；首型尚不排除其余 Sha 方向。[完整证明](results/R4268-a-one-factor-bound-for-actual-anticyclotomic-point-norms-and-the-exact-dichotomy-for-capitulation-of-the-original-usual-primary.md)。
+
+### R4107：One rational integer on each pure wild layer recovers the original quadratic coefficient through the weight-three CM Hecke recurrence
+
+以被动旧非零平方消标记后，全部纯野迹真降 K，权三 CM Hecke 递推产生两处皆整的群环；每层单个有理整数 A 满足 (U−V)A≡2U^{n+2}原二阶/c mod p^n，深层赋值完全相同。真实较小代表仅有 p²L^{5/2}polylog 上界，仍未跨 L 非零阈值。[完整证明](results/R4107-one-rational-integer-on-each-pure-wild-layer-recovers-the-original-quadratic-coefficient-through-the-weight-three-cm-hecke-recurrence.md)。
