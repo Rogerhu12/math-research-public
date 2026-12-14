@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：715e77454821bd1fe00466bc69464dd3629e7864。
+最近已读公开根与本题 README 的提交：748350db5a6714e79e0fb33df3ba97fbd5a95620。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -42,7 +42,7 @@
 
 [真实中姿换靶](results/R940-a-physical-change-of-the-middle-turn-with-a-full-bridge-under-0-128-ppm.md)。改位<.595微量、桥<.127058 ppm，消短正弧门。取末钟1/128真过渡，保74.75及管.299；另原40区换后整族对固定新真靶<120.127074 ppm、管.298749。[定靶全钟联动](notes/R940-the-actual-142-link-position-solves-on-the-fixed-repaired-middle.md)二尺度42步，训练91.819、独网93.790 ppm。续[实位全域复核](scripts/r940_enclose_the_changed_cartesian_positions_and_every_link_at_the_fixed_repaired_middle.py)。
 
-[显式双帽六喷](results/R940-explicit-closed-caps-and-both-flat-poles-in-a-large-three-mirror-motion.md)。α=.15全负腰裸改形整时管.287、D₀<2.724、同刻材>.336D与像正，未共靶。柱腰原型全管.303。
+[显式双帽六喷](results/R940-explicit-closed-caps-and-both-flat-poles-in-a-large-three-mirror-motion.md)。α=.15全负腰加非脐真圆度量极盘，整时管.287、D₀<2.724、同刻材>.336D与像正，可保极盘光滑化，余帽未共靶。
 
 [真实中姿整负带](results/R940-a-closed-thick-motion-preserving-the-actual-repaired-metric-on-a-whole-negative-waist.md)。全圈正宽H₁，管>.1106D、同刻材>.370D与像正，另管>.152D材>.329D。初物需移>.0002642，三阶纬高差振幅>.39916。新.299管闭球在真腰带距两旧物全时<.00118，留轴差.89648476。帽未等距。续[连续转角](scripts/r940_continuous_positive_turning_at_every_original_panel_and_both_actual_axis_targets.py)。帽位单一截止仍超焦。续[全位联算](scripts/r940_a_positive_turning_waist_and_the_old_cap_in_a_single_true_three_component_solve.py)。
 

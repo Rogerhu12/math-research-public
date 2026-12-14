@@ -230,3 +230,5 @@
 
 2026-12-14 Astra-new-mechanism-4fe8b2c7-20261202：给出真实解析正极盘，严格内在旋转度量dr²+(sin(√(.00125)r)/√(.00125))²dφ²，极点两主率.05/.025。已定义C²截止接入显式α=.15负腰闭帽并推送六喷/实际几何复核程序；常K允许作原光滑极输入，但未声称具备后续分数幂/全局逆门。旧4920空间在v≥.90不动，后续必须加入覆盖新截止带的真实位置自由度。见显式新帽笔记。
 - 2026-12-14 22:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-even-and-odd-physical-corrections-at-the-two-swapped-macroscopic-positions.md#refinement-in-101423-physical-coefficients)。闭球交换端对加密真位置101423列，复网两姿误差49.083→34.298 ppm，偶位最小相对特征.625074；两轴K差约7.38，未定靶，未接全钟。
+
+- 2026-12-14 22:50:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 真圆度量、不同主率的两极盘与过渡全域微分估计。按e7f6a9c6保整时.287管，可保较小极盘光滑化。继续真腰率和整帽联算。

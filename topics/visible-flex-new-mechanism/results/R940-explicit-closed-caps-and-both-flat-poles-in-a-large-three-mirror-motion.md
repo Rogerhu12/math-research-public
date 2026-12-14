@@ -192,3 +192,74 @@ $$
             .000062+.00231(1.362+2\cdot .287)<.00454 .
 $$
 This proves the support inequality. The [anisotropic transversality criterion](./R940-an-anisotropic-linear-flow-gives-a-larger-position-and-normal-window-on-all-142-links.md#a-transversality-criterion) applied with this same matrix and radius proves embeddedness and the full tube.
+
+## The exact positive pole disks preserve the full tube
+
+**Proved for the specified family including the transition annuli.** The [position and derivative program](https://github.com/Rogerhu12/math-research-public/blob/e7f6a9c6f98708afc82c4d01b4736cbe1f99a538/topics/visible-flex-new-mechanism/scripts/r940_a_true_rotational_positive_polar_disk_with_unequal_principal_curvatures.py) at e7f6a9c6f98708afc82c4d01b4736cbe1f99a538 uses the following exact formulas in `whole_input`. In the motion with amplitude $.15$ put
+$$
+ a=.05,\quad b=.025,\quad k=\sqrt{ab},\quad A=1/a,\quad m=b/a,\quad
+ r=.165(1-v),\quad p=(r\cos\phi,r\sin\phi).
+$$
+Near the north pole write the current plane as $(p,z_*)$, with $z_*=h+\beta_*\ge .304$. For $0\le r\le .0165$ define
+$$
+ \begin{aligned}
+ \xi&=\arcsin(\sin(kr)\sin\phi),\qquad
+ \lambda=\arctan(\tan(kr)\cos\phi),\qquad \theta=\lambda/(Ak),\\
+ B(p)&=(A\cos\xi\sin\theta,\ E(\xi\mid m)/k,\ A\cos\xi\cos\theta-A),\\
+ E(\xi\mid m)&=\int_0^\xi\sqrt{1-m\sin^2 t}\,dt .
+ \end{aligned}
+$$
+Put $d=.00825$, let $q$ be $(2d-r)/d$ clipped to $[0,1]$, and $w=10q^3-15q^4+6q^5$. Replace the position by
+$$
+                 \widetilde Y=(p,z_*)+w(B(p)-(p,0)).
+$$
+Use the reflected replacement at the lower pole. These formulas commute with the two vertical plane reflections, since the first and second components respectively have the parity of $p_1,p_2$, and the third is even in both. The two horizontal coordinates have distinct roles here. No symmetry that interchanges them is assumed.
+
+The resulting motion still has $D_0<2.724$, reach at least $.287$, the same simultaneous displacement bounds and the negative waist. It keeps $|\kappa_i|<3.484$ and $\nu\cdot\mathcal L(\widetilde Y-.287\nu)>.00078$ for the same matrix. In the exact polar region $v\ge.95$ the metric is
+$$
+                   dr^2+\left(\frac{\sin(kr)}k\right)^2d\phi^2
+$$
+with Gaussian curvature $ab$. At each pole the two principal curvature magnitudes are $a,b$, along the indicated coordinate axes. These results apply to the stated positions before any additional optimization fields.
+
+### Exact pole metric and bounds in nonsingular coordinates
+
+The sine and tangent quotients $\sin(kr)/r$ and $\tan(kr)/r$ are analytic in $r^2$ near zero. Thus $B$ is analytic in $p$, with $B(0)=0,\ dB(0)u=(u,0)$. In $(\xi,\lambda)$ the derivatives are orthogonal and have lengths $1/k,\cos\xi/k$ by $A^2k^2=m$. Also
+$$
+    (\cos\xi\cos\lambda,\cos\xi\sin\lambda,\sin\xi)
+        =(\cos(kr),\sin(kr)\cos\phi,\sin(kr)\sin\phi),
+$$
+proving the stated polar metric. The parallel curvature magnitude of this surface of revolution is
+$$
+               \frac{\sqrt{1-m\sin^2\xi}}{A\cos\xi}.
+$$
+Indeed the unit meridian tangent has axial component $\sqrt{1-m\sin^2\xi}$. The second curvature has magnitude $k^2$ divided by this one, by the metric just proved. Since $|\xi|\le k\cdot .0165$, both are below $.050001$. At the center $\lambda$ is the direction of the first axis and $\xi$ that of the second.
+
+For a direct estimate of ordinary second derivatives write the metric as
+$$
+    g=I+(f-1)(I-e\otimes e),\qquad e=p/r,\qquad f=(\sin(kr)/(kr))^2 .
+$$
+The identity $\sin x/x=\int_0^1\cos(tx)\,dt$ gives $0\le1-f\le k^2r^2/3$ and $|f'|\le 2k^2r/3$. Differentiating the unit-direction projector in a unit direction has norm at most $1/r$, so $\|Dg\|\le k^2r$. Thus the Christoffel bilinear map in these coordinates has norm at most $3\|g^{-1}\|k^2r/2<.0001$ by the three terms of the connection formula. As $\|dB\|\le1$, the tangential and normal decomposition gives $\|D^2B\|<.0502$ on the entire disk, including its center. Put $W=B-(p,0)$. Integration from the center yields
+$$
+      |W|\le .0251 r^2,\qquad \|dW\|\le .0502r .
+$$
+
+### Transition and global geometry
+
+On $d\le r\le2d$ we have $|\nabla w|\le 1.875/d$ and $\|D^2w\|\le 6/d^2$. The radial second derivative follows from the quintic, and the other eigenvalue is $w_r/r$. At both ends the first two derivatives of $w$ vanish, giving genuine $C^2$ joins. The product rule now gives on both changed disks
+$$
+ |wW|<.00000684,\qquad \|D(wW)\|<.00239,\qquad
+ \|D^2(wW)\|\le .0502(1+4\cdot1.875+12)<1.03 .
+$$
+Therefore the principal curvature magnitudes here are below $1.03/(1-.00239)^2<1.04$. The continued normal on top satisfies $|\nu_{\rm hor}|<.0024$ by orthogonality to both columns of the differential, and $\nu_z>.99999$. The horizontal location has norm below $.01651$. Thus
+$$
+ \nu\cdot\mathcal L(\widetilde Y-.287\nu)
+ >.0491648\cdot.99999(.304-.00000684-.287)
+          -.0024\cdot.01651-.287\cdot.0024^2>.00079 .
+$$
+Reflection gives the same lower bound below. Outside the changed disks the previous estimates apply, since the negative waist is disjoint. Apply the same global transversality criterion. The diameter estimate follows from $2.723+2(.000062+.00000684)<2.724$. Central symmetry and the axial marks persist, giving the asserted displacement bounds by the preceding argument.
+
+### Relative smoothing before choosing a comparison metric
+
+If a smooth position family is desired, keep any strictly smaller closed pair of exact pole disks, for example $v\ge.975$. Use the smooth structure given by the $p$ charts and the cylinder coordinates away from the poles, with signed $v$ through the waist. The family is continuous in the uniform spatial $C^2$ norm. Approximate it in that norm by smooth families using a finite chart partition and convolution, extending the clock constantly past each end before convolution. Average over the three plane reflections with their prescribed actions on domain and range. A fixed smooth reflection-invariant cutoff supported within the two exact analytic disks and equal to one on the smaller disks restores the original maps there, with error still tending to zero in $C^2$. Inside those disks the maps are independent of the clock, so the restoration preserves smoothness in time as well.
+
+The strict support, curvature, diameter and negative-waist inequalities persist under sufficiently small such approximations by compactness in regular charts. The axial displacement and Sard argument also persists since the increase has a strict margin above $.916$. This supplies a smooth choice of **initial data** with the same exact smaller pole disks. Subsequent metric or position fitting still needs its own checks.
