@@ -179,3 +179,4 @@
 - [无偶对称的整球加权RMS逆与真硬弦](results/R940-an-RMS-squared-radius-test-without-antipodal-symmetry-recovers-the-whole-physical-spindle-sphere.md)。真初星形固定g，中央归一化后整球谱由平方半径的一个全域积分控制，并给真法梯度与两号管条件。
 
 - [Two scalar radii replace the entire spindle boundary in a whole-sphere recovery test](results/R940-two-scalar-radii-replace-the-entire-spindle-boundary-in-a-whole-sphere-recovery-test.md). Actual material chord, true Hessian/tube and enclosed-volume tests on one freely chosen genuine initial metric.
+- [Two real cap centers and a round-disk completion of the radius equation](results/R940-the-true-negative-support-and-a-round-cap-completion-of-the-142-link-radius-equation.md). Rigorous initial obstruction to any single center, a conditional two-jet seam recovery and the full physical-family RMS diagnostic.
