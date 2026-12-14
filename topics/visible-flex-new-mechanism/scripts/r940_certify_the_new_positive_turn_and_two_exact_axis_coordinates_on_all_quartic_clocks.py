@@ -29,7 +29,7 @@ def integral(a):
     for i in range(N):
         w,p,q,r=coeff[i:i+4]
         b=(w+4*p+q)/6
-        delta=P([0,3*(q-w),3*(w-2*p+q),-w+3*p-3*q+r])/6
+        delta=P([0,3*(q-w),3*(w-2*p+q),-w+3*p-3*q+r])*(A(1)/6)
         # Both the polynomial and its center are fixed on this panel.
         # The kinematic rate bound gives the absolute Taylor remainder.
         d=A('3.339596')*h
@@ -38,7 +38,7 @@ def integral(a):
         for j in range(9):
             integral=sum((t[k]/(k+1) for k in range(len(t))),A(0))
             x+=s*integral;y+=c*integral
-            t=t*delta/(j+1)
+            t=t*delta*(A(1)/(j+1))
             c,s=-s,c
         rem=d**9/math.factorial(9)
         x+=A(0,1)*rem;y+=A(0,1)*rem

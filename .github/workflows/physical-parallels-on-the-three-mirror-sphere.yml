@@ -1,4 +1,4 @@
-name: Certify all exact turning controls and the true initial axial gain
+name: Use explicit scalar reciprocals in the exact turning integrals
 on:
   push:
     paths:
