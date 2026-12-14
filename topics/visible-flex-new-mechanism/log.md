@@ -385,3 +385,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 
 - 2026-12-14 10:07:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。三镜全材料改标不改真极至腰弧长，检查保两端像构形时的精确必要误差，含双分量材料映射。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_joint_physical_fit_of_the_thirty_one_interior_controls_and_a_single_material_tensor.py` 同时更新 31 张真实内姿与同一三分量材料度量，保持两端和三标。
+
+- 2026-12-14 10:10:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [三镜上全谱最优价和真弧长](results/R940-sharp-common-spectrum-on-all-three-mirrors-and-physical-arc-lengths-after-arbitrary-material-changes.md)。任意保轴材料改标后镜网全谱下确界由十二弧真长度决定。四十区间物任靶>29.22181582 ppm，仅保首末镜弧也>20.04895130 ppm。 续全域位置和曲率。
