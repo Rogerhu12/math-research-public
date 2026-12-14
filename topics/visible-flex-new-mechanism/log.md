@@ -266,3 +266,5 @@
 - 2026-12-14 05:28:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [任意闭球全姿角速的三未知数闭合](results/R940-a-three-variable-period-correction-for-complete-sphere-movies-with-no-symmetry.md)。无对称，极点一阶度量喷配齐。角速归一只解三元压缩，整球C²连续，覆盖任意精确闭球族。 续原142段物姿。
 
 - 2026-12-14 05:29:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 三项形算子求解保留全部空间自由度，把径向度量限定为负带、正帽和宽腰三条解析指定的C∞剖面及极点Gauss规定二次项；剖面不随工作/检查网格改变。更新本题求解workflow以运行这一完整闭球输入，继续检查真实闭合修正后的度量、曲率和标记位移。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
+
+- 2026-12-14 05:31:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 改为原142段实物两种投影，保共同中姿比较。十七姿全跨度拟合未过。
