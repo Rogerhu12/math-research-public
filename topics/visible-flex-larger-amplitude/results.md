@@ -251,3 +251,5 @@
 - [R3461](results/R3461-the-ninth-piece-sets-the-exterior-maximum.md) 同一W13运动除第9与13片外全域<.820 ppb；中央之外的真实最大值必在第9片，位于(.87928050386469,.910908)。
 
 - [R3453](results/R3453-an-independent-angular-refit-of-the-central-shoulder.md) 17模实际肩部场在同一R2698参考上全程<.924710 ppb，从R3389每正步λ真降>.03723903λ；与R3397真峰次序仍未定。
+
+- [R3465](results/R3465-a-signed-material-test-at-the-residual-central-peak.md) R3453同一物面以带符号Gram检验和严格浮点误差界将中央全域收紧到.886751 ppb；整段 .87928050386469<M<.910908，保R3389起点每一正步真降>.05104103s，不添物面层。
