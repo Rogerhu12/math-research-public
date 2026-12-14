@@ -432,3 +432,4 @@
 - 2026-12-14 07:32:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。49235781933 的检出脚本集合含同一位置更新早版，改指向它的相同 prepare、update 入口后重跑自由靶。
 
 - 2026-12-14 07:38:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。全运动共靶消元样本89.143，登记49236047256。用 .github/workflows/angular-projection-at-seventeen-spheres.yml 同时优化实位置与自由靶，逐轮重算二姿/四方向应力。
+- 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_new_intermediate_positions_in_all_eight_physical_gaps_of_the_seventeen_spheres.py` 新插八空档真实中间姿，重算全角结。另独立验证十六层五姿实际短段三组轴速。
