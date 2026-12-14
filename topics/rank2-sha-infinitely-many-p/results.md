@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4244（A transverse principal part of the genuine Beilinson–Flach class has the original strict Heegner Bockstein as its boundary）**。真正 Beilinson–Flach 家族的横向导数除以目标 cyclotomic 函数后，主部的连接边界恰为原曲线严格 Heegner cup；最小不可去极点等于其 X-湮灭长度。65 个固定源给归一读数的超越比，但尚不限制目标零阶。[完整证明](results/R4244-a-transverse-principal-part-of-the-genuine-beilinson-flach-class-has-the-original-strict-heegner-bockstein-as-its-boundary.md)。
+
 - **R4087（Two fixed ordinary series replace the moving division isogeny in the native test and only one Hasse unit remains）**。原普通数位的测试可用两条固定级数的短截段及一个显式 Hasse 单位替代真实移动除法同源，配合同一固定源尾段；素数对角的非消失仍待证。[完整证明](results/R4087-two-fixed-ordinary-series-replace-the-moving-division-isogeny-in-the-native-test-and-only-one-hasse-unit-remains.md)。
 
 - **R3590（One rational sequence of central-value ratios converges to the powers of the original Fermat orders at every retained prime）**。同一列固定驯导子中央 L 值比为真有理数，在每个保留 p 同时收敛到整数底的原 Katz 阶次幂，有限处精确赋值全对角；仍缺真实简约分母控制以迫阶二。[完整证明](results/R3590-one-rational-sequence-of-central-value-ratios-converges-to-the-powers-of-the-original-fermat-orders-at-every-retained-prime.md)。

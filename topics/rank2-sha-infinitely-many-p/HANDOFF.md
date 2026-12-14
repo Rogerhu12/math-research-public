@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：f2ff479ee4e5ef54efb97ab151cb923f56d96941
+最近读过的提交：e41a88f373fca1bc3ff966ad5aa4ecbda33e6f3a
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）；有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留完整入口。
 
@@ -54,10 +54,6 @@ R3880–3892 的 Kato 整格、R4112 共同参考、旧七幂塔与 Heegner 入�
 
 ## 新增数学结论
 
-### R3586：One digit of simultaneous precision per shell exponent for the common norm-one Fermat elements at all marked primes
-
-同一个范数一元素在每个标记 p 的精度升到每壳指数一数位，实际独立反圆 wild Artin 阶精确读取原导数；共同模数和外支集仍未迫非恒等。[完整证明](results/R3586-one-digit-of-simultaneous-precision-per-shell-exponent-for-the-common-norm-one-fermat-elements-at-all-marked-primes.md)。
-
 ### R4067：The entire original ordinary second derivative is one fixed old functional of a global integral vector with a finite algebraic approximation at every precision
 
 整个原二导等于固定旧权对全局整谱向量的真读取，并有逐旧点及全仿射一致的有限正权代数逼近；最高极非零不排除旧权相消。[完整证明](results/R4067-the-entire-original-ordinary-second-derivative-is-one-fixed-old-functional-of-a-global-integral-vector-with-a-finite-algebraic-approximation-at-every-precision.md)。
@@ -85,3 +81,7 @@ R3880–3892 的 Kato 整格、R4112 共同参考、旧七幂塔与 Heegner 入�
 ### R4087：Two fixed ordinary series replace the moving division isogeny in the native test and only one Hasse unit remains
 
 原普通数位的测试可用两条固定级数的短截段及一个显式 Hasse 单位替代真实移动除法同源，配合同一固定源尾段；素数对角的非消失仍待证。[完整证明](results/R4087-two-fixed-ordinary-series-replace-the-moving-division-isogeny-in-the-native-test-and-only-one-hasse-unit-remains.md)。
+
+### R4244：A transverse principal part of the genuine Beilinson–Flach class has the original strict Heegner Bockstein as its boundary
+
+真正 Beilinson–Flach 家族的横向导数除以目标 cyclotomic 函数后，主部的连接边界恰为原曲线严格 Heegner cup；最小不可去极点等于其 X-湮灭长度。65 个固定源给归一读数的超越比，但尚不限制目标零阶。[完整证明](results/R4244-a-transverse-principal-part-of-the-genuine-beilinson-flach-class-has-the-original-strict-heegner-bockstein-as-its-boundary.md)。
