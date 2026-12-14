@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：77072d5192604f7de2ad12fe27850b6019d518b7
+最近读过的提交：b15fab50f4ff8c8aa3b39a77b3e79dd6b41f1a2b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）；有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口。
 
@@ -90,6 +90,6 @@ $$
 
 ## 新增数学结论
 
-### R3634：A single extreme toric period gives the rational square class of each Fermat central value and the marked inert first digit
+### R4300：The original pure second height is the full-precision Cassels–Tate pairing of two affine torsors on the actual Heegner tower
 
-在固定B_{3,∞}上用θ(D^{m+1})及两个真正极端torus测试，主动一极精确为高目标×低秩零伴，另一极因低目标中央值为零而严格消失。同一J与三次相位给一个带符号有理r_q(m)，r_q(m)²=(q/9)β_qAν(m)，6|m；原/伴两行各自在固定权归一后都是有理平方。全部充分大惯性p处，对齐唯一原F₁剩余块、R1082真实−2 cocycle、逐raw坐标完整零和及被动双极/主动单极，证明原U_q,p≡−(q/p)r_q(p+1) modp²。p≡5 mod12时高3局部线确为非平凡ψ_h线，χ_{p*}的norm扭同时恢复原type和toric字符，不假装未扭高线K₃不变。v_pr=1即整个通常主部有限；原阶≥4迫p²整除该真实有理数的约分分子。高权实非零尚未控制第二位。[完整证明](results/R3634-a-single-extreme-toric-period-gives-the-rational-square-class-of-each-fermat-central-value-and-the-marked-inert-first-digit.md)。
+把原纯二阶derived高度逐共链落实到真Heegner塔的通常torsor。第一阶可提u的系数u₁在pⁿ层模pⁿ为usual Selmer类，反射反号下降给唯一Z_n(u)∈Sha(A/F_n)[pⁿ]；源伴rank1保证第一阶lift歧义是实际点Kummer，故torsor不变。完整ordinary锥d+XB+X²C₂及限制B↦pⁿB′、C₂↦p^{2n}C₂′，结合有限CT与trace给 CT(Z_nu,Z_nv)=h_b^(2)(u,v)/(2pⁿ)，含全部局部homotopy。真实标签j↦u₁−ju给(γ−1)resZ=−res原Sha像；点P输入恰为R4284唯一真不变torsor的2倍，且cor Z_{n+1}=Z_n、res Z_n=pZ_{n+1}。尚须特定仿射伙伴的算术上界或非消失，不能把约化CT的任意伙伴视为来自该指定像。[完整证明](results/R4300-the-original-pure-second-height-is-the-full-precision-cassels-tate-pairing-of-two-affine-torsors-on-the-actual-heegner-tower.md)。
