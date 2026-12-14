@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：018a4c4c6ea76433c28ba4ea34276845460ee451
+最近读过的提交：07cb7fa068928cd9def8b03b229bbc7cd759f430
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -54,10 +54,6 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 
 ## 新增数学结论
 
-### R3975：One fixed étale double cover and the exact common division polynomial of the three original four-digit Hermite kernels
-
-固定 étale 二同源覆盖给原四位 Hermite 核的真正代数权；原六角曲线的三个二挠核共用完全相同除法多项式标量。[完整证明](results/R3975-one-fixed-etale-double-cover-and-the-exact-common-division-polynomial-of-the-three-original-four-digit-hermite-kernels.md)。
-
 ### R3979：Three distinct division values on a fixed two-isogenous model and the exact old-pole error after comparing the original central kernels
 
 固定二同源模型的三个除法值确实互异，深度由固定旧单位的费马商给出；完整差商误差与旧极合流和精确，固定差商极限不添原非零。[完整证明](results/R3979-three-distinct-division-values-on-a-fixed-two-isogenous-model-and-the-exact-old-pole-error-after-comparing-the-original-central-kernels.md)。
@@ -81,3 +77,7 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 ### R3983：Exact old-pole interpolation at every weight approaching the native center and a single generating identity for all moving Faber jets
 
 所有趋心权的旧极二重插值精确化为整连通除点留数；一个真有理母函数合并全部移动 Faber 射流，未免除原对角阶数。[完整证明](results/R3983-exact-old-pole-interpolation-at-every-weight-approaching-the-native-center-and-a-single-generating-identity-for-all-moving-faber-jets.md)。
+
+### R3987：One primitive division shell at every weight approaching the origin and exact cancellation against the repeated first shell
+
+每个趋心权的 primitive 除法壳与第一层重壳精确比较并消去共同旧指数和，全部相位和阶乘保留。[完整证明](results/R3987-one-primitive-division-shell-at-every-weight-approaching-the-origin-and-exact-cancellation-against-the-repeated-first-shell.md)。
