@@ -384,3 +384,4 @@ B · 两个实凸芯整盘返回族逐时保管 .202 及整硬盘：原生492590
 B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，全 [.66,1] reach≥.202，末材>.63782且像正；同一自由法窗可小调全时体积、面积。原生49260588110。
 
 - 2026-12-14 10:07:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。三镜全材料改标不改真极至腰弧长，检查保两端像构形时的精确必要误差，含双分量材料映射。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+- 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_joint_physical_fit_of_the_thirty_one_interior_controls_and_a_single_material_tensor.py` 同时更新 31 张真实内姿与同一三分量材料度量，保持两端和三标。
