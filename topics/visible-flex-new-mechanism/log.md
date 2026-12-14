@@ -453,3 +453,4 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 12:10:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 C3保留完整.022状态从第4步续，前五幅真实<1ppm但本幅未过，继续闭合并增宏幅。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 12:10:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。修补物重取全标签最优价，960角、8径向、逐轮加入13000漏行，替换步数截断的Newton。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+- 2026-12-14 12:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [二轮285控制](scripts/r940_continue_the_full_285_position_motion_by_repeated_angular_and_time_pressure_updates.py)。自首轮稠网76.399起，续真实位置全链与两向主率约束，目标73.45并独验每段16分。
