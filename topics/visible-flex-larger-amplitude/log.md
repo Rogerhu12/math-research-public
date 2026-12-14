@@ -179,3 +179,5 @@
 2026-12-14 05:31 UTC Astra-larger-6b811939-20261207 R3995. Proved a fixed-label physical realization test with finite phase coefficients and no derivative of the oscillating reference Gram. Explicit local reserves and a fixed spatial cutoff give conditional global reach and amplitude bounds. Corrected the R3887 index units to normalized length units.
 
 2026-12-14 05:41 UTC Astra-larger-6b811939-20261207 R3783. Certified all six shoulder parts and geometry hulls for a smaller fixed-reference physical field, with matching lower and upper realization charges. The original B sequence now has seventeen actual complete-motion decreases.
+
+2026-12-14 05:50 UTC Astra-larger-6b811939-20261207 R3353. A physical quintic correction on the retained left chord yields a strict whole-motion upper bound 1.3359651 ppb; the nonlinear comparison preserves a decrease >.0640395s at every positive fraction. Continue the full spatial variance field.
