@@ -1,8 +1,8 @@
-name: Free common metric and matched directions on the whole 142 link movie
+name: Joint physical updates using two or four matched rays on every real link
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_free_common_metric_envelope_over_142_real_links_and_symmetric_mirrors.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_matching_chords_as_coupled_physical_displacement_rows_for_every_real_link.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -11,6 +11,10 @@ jobs:
   rolling_disk:
     runs-on: ubuntu-latest
     timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        goal: [84, 86]
     env:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -42,7 +46,9 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_joint_low_mode_normal_and_tangential_positions_against_one_moving_physical_middle.py
             /topics/visible-flex-new-mechanism/scripts/r940_fine_material_contact_rows_for_every_link_and_the_same_physical_middle.py
             /topics/visible-flex-new-mechanism/scripts/r940_accumulate_relinearized_material_contacts_at_the_true_updated_middle.py
+            /topics/visible-flex-new-mechanism/scripts/r940_freeze_the_recovered_physical_middle_and_refine_all_71_displacements.py
             /topics/visible-flex-new-mechanism/scripts/r940_free_common_metric_envelope_over_142_real_links_and_symmetric_mirrors.py
+            /topics/visible-flex-new-mechanism/scripts/r940_matching_chords_as_coupled_physical_displacement_rows_for_every_real_link.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -159,7 +165,12 @@ jobs:
       - name: Compute the exact-tolerance center envelope and test its crossing directions
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_free_common_metric_envelope_over_142_real_links_and_symmetric_mirrors.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_matching_chords_as_coupled_physical_displacement_rows_for_every_real_link.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json
-
+          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 130 ${{ matrix.goal }} .18
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: matched-pressure-${{ matrix.goal }}
+          path: pressure-position.npz
+          retention-days: 14
+          if-no-files-found: error
