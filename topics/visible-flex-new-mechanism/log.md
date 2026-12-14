@@ -132,3 +132,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 14:55:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [三镜四量联校](results/R940-opening-the-three-mirrors-with-four-quadratic-physical-corrections-and-the-entire-thickness-budget.md)。70μ位移与.0015斜率、四个零一变允许动全部镜、轴和窄条。校准参数界1.76、4.16倍斜率平方。真终曲率半径≥.298684即整管并有同刻双标>.300075和像正；未证全盘谱。 续全域位置和曲率。
 
 - 2026-12-14 14:56:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md)：完整角平均两度量系数的C2真弦已至.099、实际.70895 ppm、细网焦比.891；.103为1.57594 ppm，正加密并修正，尚非宏幅。固定同g小弦已2.912e−11，继续精确插结，未过5e−12门。[早前同g与自由g](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md)保留原记录；真换像仍缺，整族界见C节。
+
+- 2026-12-14 14:57:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 [纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：直接实位真弦.053/.054/.055/.057已各<.708 ppm，细网焦比<.663；正用三个合格实位作二次预测并放开完整两度量平均。宏幅、固定g及C3真换像转移三门仍缺。

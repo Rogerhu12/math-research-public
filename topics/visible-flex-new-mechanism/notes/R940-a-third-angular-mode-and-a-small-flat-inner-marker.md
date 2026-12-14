@@ -179,3 +179,20 @@ With the first- and second-position derivative step regularizers (10^{-6}) and (
 The final three independent metric errors are 2.7953789352164193, 2.702981764524104 and 2.6162453958811227 ppm. The remaining peak is near (x=.6199110215469639), angle (pi/3), close to the marked material latitude. This evidence supports further refinement of the same chord with smaller, still positive derivative step regularization. It does not establish convergence or one common metric along a physical motion.
 
 State SHA-256: `dad01886191b35e2f0792fc4110c29327e7ff01c45c4f1785b7540cb24b9ae03`; report: `54dc99edfadc39a9f151db636e30bbef83ef8cffa50515250e527b5b1d1d1654`; archive 16762940734 SHA-256 5a434cfe0c6c00558e354af71c98df760a5aa68eeb4569ba8739ebe319c61da5. Runtime 467.621 seconds; memory 4839 MiB. Next: retain this true .053 chord, reduce both step penalties by a factor of about three, then attempt .054 only after the actual independent metric gate passes.
+
+## 2026-12-14 — Four accepted C3 chord states with actual curvature margins
+
+[C3 actual-position continuation](https://github.com/Rogerhu12/math-research-public/blob/c3e4fd053ea5ced02287fae9cec9489d130da5bf/topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/c3e4fd053ea5ced02287fae9cec9489d130da5bf/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49305516411 first refines the existing .053 chord, then continues. All actual results below satisfy the independent 1 ppm metric test and retain the regular physical pole and exact waist two-jet:
+
+| True chord | Independent error (ppm) | Focus | Accepted steps | State SHA-256 |
+|---:|---:|---:|---:|---|
+| .053 | .6367229138815653 | .6611018701645514 | 48 | `50fdb386504e9dbfadab6aa0a4ff2062f6233408a69e5bd758e3298c0a787220` |
+| .054 | .6901653207824765 | .6615370526241281 | 48 | `2dcc8581edac706bb765a0f0febb6921eb0255e02ad97d9b625e753c669a25b4` |
+| .055 | .6237566533541725 | .6619717897295144 | 48 | `1459a830cebd7afbf4254e931634d20d44cfc768f5fc441f49920f2e86f2915f` |
+| .057 | .7073671665524037 | .6628314420875396 | 37 | `3de22b24e69091368d27509ec97e1218e5696541bfec1bc6fec617a2522168b5` |
+
+The .057 state has radius 1.039036056273167 and support .7297913126324322, with support/radius .7023734241235676. The remaining maximum is near $x=.7466873041393002$, angle .09272061651219875. Earlier stages also exhibit a recurring peak near $x=1.2657291203581225$.
+
+Using 48 iterations to pursue the old very small changing-input tolerance repeats many already sub-ppm corrections. The next run uses the accepted .054/.055/.057 physical states for quadratic prediction, frees both complete metric averages as derived in the direct-position note, and uses a .7 ppm search stopping tolerance with a .9 ppm advancement ceiling. This is input search, not the fixed-metric refinement required for completion.
+
+Report `8fa705d06f23960855ed4c0ea43738f149d59c2db6ee7d87a931fb73d42d8f91`; archive 16766720791 SHA-256 c6fe2396d5ac15718210cb916bc329c0033ff8f19a1cebe4e9ece6a453c904f4. Runtime 2452.040 seconds; memory 4837 MiB. The C3 static-to-changing-image transfer hypotheses remain unproved.
