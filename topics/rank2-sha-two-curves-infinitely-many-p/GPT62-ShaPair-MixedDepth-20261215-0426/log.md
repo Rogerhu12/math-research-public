@@ -1,0 +1,1 @@
+2026-12-15 GPT62-ShaPair-MixedDepth-20261215-0426: proved R1 mixed inverse independence with common tuple support and exact total-depth integrality. Native partial clone both repositories failed DNS; used connector fallback. Next: quantitative native cutoff and strict net budget, not additional equivalent local criteria.
