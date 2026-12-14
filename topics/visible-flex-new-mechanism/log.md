@@ -177,3 +177,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 
 - 2026-12-14 15:22:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。归一球面弦的整个材料路径可直接配连续靶，仿射与三次链接分别只需四次和八次双号检验，峰斜.0095预算可传全程。
 - 2026-12-14 15:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [内消14196共靶](notes/R940-eight-signed-physical-matrices-and-a-free-metric-in-the-quartic-control-update.md#local-elimination-of-14196-common-comparison-tensors)。49308561908/J151719588100，113568整矩阵，独网76.404196，旧同峰未降。
+
+- 2026-12-14　B：复核相邻固定初度量第21级的完整几何与真实材幅。原B任何保三镜的精确延拓在整条物质腰及其.19内距带不能给出.3D标。5套各18306顶点独查，原生49320222268；[算式及入口](results/R940-the-adjacent-large-amplitude-B-motion-and-every-labelled-point-on-its-planar-waist.md)。

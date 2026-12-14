@@ -201,3 +201,5 @@
 - [The calibrated 142-link motion with two certified star centers](results/R940-two-certified-star-centers-and-one-isometric-waist-on-the-complete-macroscopic-142-link-motion.md). Full space-time support, one fixed waist clock and both displacement witnesses on that rim.
 - [Exact nonlinear spherical stress equations on the moving physical cap](results/R940-the-exact-nonlinear-spherical-stress-equations-on-the-full-moving-physical-cap.md). Includes the full angular remainder, frequency-independent inverse bound after conformal development, and uniform finite-row response on one prepared thick sphere.
 - [An open round disk removes the full angular stress kernel at arbitrary distortion](results/R940-an-open-round-disk-removes-the-entire-nonlinear-angular-stress-kernel-at-arbitrary-distortion.md). A local Bochner calculation and elliptic continuation give exact recovery from every signed load and uniform finite testing on compact smooth classes.
+
+- [原B全时真实材幅与整个同度量平腰带的标记上界](results/R940-the-adjacent-large-amplitude-B-motion-and-every-labelled-point-on-its-planar-waist.md)。原生49320222268。
