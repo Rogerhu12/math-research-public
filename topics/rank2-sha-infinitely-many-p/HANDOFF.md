@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：f96a100b1ac5269e452fcb37e38653a75484470f
+最近读过的提交：248b12132b5040897f06d32d391c81061d975801
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -38,10 +38,6 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 
 ## 新增数学结论
 
-### R3822：The one-ended Fermat Gram vector lies in the fixed quadratic order, and any nonzero first quotient forces finite usual Sha
-
-在原27→3迹的真实有限主系内，s₃及其逆在ramified torus的非平凡C₃权各重一，故原两Hermitian直线投影各自精确受ε₃(det)自扭固定。全标架的ε(nrd)保原P、e、杯积并反交换U，固定CM端点；同一3型的P₊单位经split q矩阵单位及对面Hodge杯积确定M/UM为正号。可取正号T生成元，使原z=a₀+a₁x严格在A_O，两个U坐标恒零，a₀∈pO；r∈UM当且仅当r∈pM，U深度精确为两倍p-content。结合R4480，原eH#∉p²US即足以推出指定逆权估值2及整个通常Sha[p∞]有限，任意判别式均可；k=1时等价于首商生成整Fourier模，无需非平方条件。usual无限迫完整eH#∈p²US。若A泛纤维分裂或分歧且r≠0，真高度content满足2t≤ord_p(eH#;US)≤2t+k；未给无穷多p非零或未分歧二次情形的该上界。[完整证明](results/R3822-the-one-ended-fermat-gram-vector-lies-in-the-fixed-quadratic-order-and-any-nonzero-first-quotient-forces-finite-usual-sha.md)。
-
 ### R4484：Two integral CM torus rows recover the native inverse Rubin valuation on the true transfer lattice at every large inert prime
 
 不假设clean，在每枚充分大惰p的两真CM最小转移饱和格Λ上，加入实际q²中点唯一无色开轨道测试P₀。三色两列中心因子表精确为(L₀M₂,0)、(0,L₂M₂)、(L₂M₀,L₀M₁)；统一旧积分、q Euler删除及两p位比较给两对角估值t+s_i，t=½v_p原R(ρ⁻¹)，min s_i=0。由原两线饱和长度δ∈{0,1}，联合真泛函E=(P₋,P₀)在Λ的全entry content精确t−δ；δ=1的Smith指数(t−1,t)，δ=0为(t,t+s)，另一被动端指数s完整保留。故entry content=1−δ足以推出整个通常主部有限，usual无限迫E(Λ)⊂p^(2−δ)O²。覆盖全部大惰p但仍缺跨p上界。[完整证明](results/R4484-two-integral-cm-torus-rows-recover-the-native-inverse-rubin-valuation-on-the-true-transfer-lattice-at-every-large-inert-prime.md)。
@@ -49,3 +45,7 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 ### R4631：Discrete cuspidal spectrum at the critical exterior primes of the integral Fermat heat product
 
 对固定原marked行的真整数热乘积保未除高度与3幂乘子。临界外素s/Y的整个连续谱经compact Sobolev对偶族和Riemann–Lebesgue逐s一致消失，全部高度贡献o(Y²)。保各旧项c_iL_i与实际尺度t/L_i先合并，再用K上Rankin–Selberg素理想正交，临界平方均值精确为½∫‖Στ,i c_iL_iJ_i(H_i,τ;t/L_i)([BCτ⊗C_i]−[BCτ⊗C_i^c])‖²dt/t。固定截断伴随四矩与全谱Sobolev二矩尾保证uniform integrability，故原未除高度要么o(Y²)，要么liminf h/Y²>0。完整保4420的2t−12、4599的k及k_r−3、11处j+C与非零整数高度下界；3^h仅为各好p单位，不提供附加精度。所有标记固定，仍须增长标记下实际层/尺度控制与真cuspidal抵消。[完整证明](results/R4631-discrete-cuspidal-spectrum-at-the-critical-exterior-primes-of-the-integral-fermat-heat-product.md)。
+
+### R3826：The positive-color Fermat Rankin product generates the whole integral Steinberg space and calibrates the opposite color on every native newform
+
+把原q色换为正色f₊=θ(Dν)，保同一W#、3迹、p裸Hecke、原1/36及q定向Borel，得到真H₊、K₊。固定P₊单位在对面Hodge的socle上非零，故真实r₊整生成M；原范数式遂给eK₊生成全部S、eH₊生成US。每条指定clean Steinberg本征线对原rank-two母形式的中心Rankin值均非零，实际Fourier周期估值精确−v(d)/2。固定q矩阵单位Q保杯积，QᵗσQ=c_QσP₊且c_Q固定正有理单位，故同一t∈pA满足eK₋=t eK₊、eH₋=t eH₊，t=c_Qaσa；逐根恰为两原L^(3q)比，未引新Gauss或分支周期。一个短Tℓ给四元整基；t∉p²A足以推出原whole usual有限，但正色非零分母本身不证明负色比浅。[完整证明](results/R3826-the-positive-color-fermat-rankin-product-generates-the-whole-integral-steinberg-space-and-calibrates-the-opposite-color-on-every-native-newform.md)。
