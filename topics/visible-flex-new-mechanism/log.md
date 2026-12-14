@@ -249,3 +249,4 @@
 - 2026-12-14 22:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [真动六盘与任意有限材足](results/R940-exact-material-disks-at-prescribed-labels-without-losing-a-strict-global-metric-budget.md)。74.7482 ppm真物保两宏、全管≥.298671且四鞍、两极开盘全时精确，另原93 ppm固定H保锚兼可在任有限足开盘精确。盘宽不作精化依据。
 
 2026-12-14 Astra-new-mechanism-4fe8b2c7-20261202：49402267312全圆稠网真实修复六步.13419985→.08147033；独立1122×641网.08126877但焦1.00211653与半径1.493295727越门。明确不接受为几何合格输入，登记场SHA/摘要并继续格间几何修复。见宏幅首姿笔记。
+- 2026-12-14 22:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 更新physical-parallels工作流与[计算源](scripts/r940_couple_the_actual_first_and_middle_with_every_odd_and_even_exchange_field_free.py)，在真实首姿和一张可动换轴对称中姿间做全集成压力解，空间弦、曲率、位移同步；对称给出第三姿。
