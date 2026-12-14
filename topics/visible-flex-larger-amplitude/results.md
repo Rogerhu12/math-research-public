@@ -75,3 +75,5 @@
 - [R3293](results/R3293-eighth-sextic-toward-the-middle-gap.md) R2698 过 [.6597413646832804,约 .7951111]，腰标记半距严格降幅 >.08867。
 
 - [R3570](results/R3570-ten-crossings.md) R3526 同过 3/16、1/4，全列八姿，自有理层十姿。
+
+- [R3574](results/R3574-eleven-on-the-closer-sphere.md) R3526 同初面十二级十一降，.44534<M<.492511 ppb，保十姿。
