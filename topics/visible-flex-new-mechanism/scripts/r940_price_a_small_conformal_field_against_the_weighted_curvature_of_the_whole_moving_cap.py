@@ -106,7 +106,7 @@ def fit(Y,model,D,flds,full):
     lap=(M@corr).reshape(shp)-2*u
     err=np.exp(-2*u)*(cur-lap-np.expm1(2*u))
     def rms(f,mask,weight):
-        return float(np.sqrt((weight[mask]*f[mask]**2).sum()*wt.sum()/weight[mask].sum()))
+        return float(np.sqrt((weight[mask]*f[mask]**2).sum()*weight.sum()/weight[mask].sum()))
     out=dict(base_train=rms(cur,train,wt),base_hold=rms(cur,hold,wt),
              fitted_train=rms(err,train,wt*np.exp(2*u)),fitted_hold=rms(err,hold,wt*np.exp(2*u)),
              max_value=float(abs(u).max()),max_grad=float(grad.max()),max_K=float(abs(cur).max()),
