@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：957580a915ff176d0c85d87659453d64a6446398
+最近读过的提交：9cbc20190d84a0079ed3f1f6a355e6b8cd2c2785
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）；有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留完整入口。
 
@@ -54,10 +54,6 @@ R3880–3892 的 Kato 整格、R4112 共同参考、旧七幂塔与 Heegner 入�
 
 ## 新增数学结论
 
-### R3582：One global norm-one element reads the original Fermat derivative at every prime of a finite set with simultaneous integral precision
-
-同一个全局范数一元素在任意有限研究素集同时读取各自原导数，交叉因子可全取单位；元素仍随素集和精度增长。[完整证明](results/R3582-one-global-norm-one-element-reads-the-original-fermat-derivative-at-every-prime-of-a-finite-set-with-simultaneous-integral-precision.md)。
-
 ### R4240：Two fixed rational points on one semiabelian variety realize the original cross Bocksteins with a transcendental projective ratio
 
 同一固定半阿贝尔群上的两枚有理点给原 strict 交叉 Bockstein 全 p 读数；65 个固定 Heegner 源在每个好 p 有一对实际超越比，原 κ 比较仍缺。[完整证明](results/R4240-two-fixed-rational-points-on-one-semiabelian-variety-realize-the-original-cross-bocksteins-with-a-transcendental-projective-ratio.md)。
@@ -85,3 +81,7 @@ R3880–3892 的 Kato 整格、R4112 共同参考、旧七幂塔与 Heegner 入�
 ### R4079：One fixed logarithmic germ on the primitive fiber removes the upper two thirds of every old pole without changing the original residue
 
 独立于 p 的旧反枝对数序列逐项给真实高主部，可删除每个旧极的上约三分之二且不改原 O 留数，无新极。[完整证明](results/R4079-one-fixed-logarithmic-germ-on-the-primitive-fiber-removes-the-upper-two-thirds-of-every-old-pole-without-changing-the-original-residue.md)。
+
+### R4083：The last primitive pole is a common Hasse constant and the ordinary digit uses only the last third of one fixed logarithmic sequence
+
+原普通数位仅由一个固定对数序列的末约三分之一读取；最后简单极的共同 Hasse 项、固定基点常数及多项式余项在原泛函全消。[完整证明](results/R4083-the-last-primitive-pole-is-a-common-hasse-constant-and-the-ordinary-digit-uses-only-the-last-third-of-one-fixed-logarithmic-sequence.md)。

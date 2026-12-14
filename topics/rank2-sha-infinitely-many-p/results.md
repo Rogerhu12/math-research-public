@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4083（The last primitive pole is a common Hasse constant and the ordinary digit uses only the last third of one fixed logarithmic sequence）**。原普通数位仅由一个固定对数序列的末约三分之一读取；最后简单极的共同 Hasse 项、固定基点常数及多项式余项在原泛函全消。[完整证明](results/R4083-the-last-primitive-pole-is-a-common-hasse-constant-and-the-ordinary-digit-uses-only-the-last-third-of-one-fixed-logarithmic-sequence.md)。
+
 - **R4079（One fixed logarithmic germ on the primitive fiber removes the upper two thirds of every old pole without changing the original residue）**。独立于 p 的旧反枝对数序列逐项给真实高主部，可删除每个旧极的上约三分之二且不改原 O 留数，无新极。[完整证明](results/R4079-one-fixed-logarithmic-germ-on-the-primitive-fiber-removes-the-upper-two-thirds-of-every-old-pole-without-changing-the-original-residue.md)。
 
 - **R4075（One residue of the divided p-curvature on the original rational function and an explicit polynomial primitive gives the native ordinary digit）**。原未平移 G 的一次 divided p-curvature 与显式多项式原函数在 O 的单留数给真中央数位；固定非零 Cartier 像仍未迫指定留数非零。[完整证明](results/R4075-one-residue-of-the-divided-p-curvature-on-the-original-rational-function-and-an-explicit-polynomial-primitive-gives-the-native-ordinary-digit.md)。
