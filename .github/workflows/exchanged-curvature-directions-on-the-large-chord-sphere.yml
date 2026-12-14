@@ -213,11 +213,11 @@ jobs:
         run: |
           for delay in 0 10 30 90; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16804335098/zip" > shape-warm.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16807104208/zip" > shape-warm.zip; then break; fi
           done
-          echo '3c47647f7f099c66b0775f372b5f36f841afef8afb70d1065cedba92e04dbef0  shape-warm.zip' | sha256sum -c -
-          unzip -p shape-warm.zip macro-curvature-exchange.npz > macro-warm.npz
-          echo '262afef82639e006eb45db270ba25fb2e65a22fa740c249691d06d73c4a20f62  macro-warm.npz' | sha256sum -c -
+          echo '9b81f93830479d6d9301ec7608ead72250bb403b032c9ed10f6f179a87333bf4  shape-warm.zip' | sha256sum -c -
+          unzip -p shape-warm.zip macro-curvature-inward.npz > macro-warm.npz
+          echo '9b71c0efc3fe07ddd0dd84b46c0d9155327d673f45609e235f73aee9312bf12b  macro-warm.npz' | sha256sum -c -
       - name: Exchange trial curvature directions before each actual shape step
         run: |
           export PYTHONPATH=$PWD/projection/topics/visible-flex-new-mechanism/scripts:$PWD/topics/visible-flex-new-mechanism/scripts
