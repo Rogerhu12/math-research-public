@@ -337,3 +337,5 @@
 - 2026-12-14 20:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md#fitting-one-independently-realizable-comparison)。原物不动，静态真靶姿单独拟合，比较价工作119.983→84.453，复网89.689/90.659。靶焦.98713，相对中姿的微分位移平方<6.69 ppm及中姿价<50，均为样本。续同靶静姿改形。
 
 - 2026-12-14 20:13 UTC Astra-new-mechanism-4fe8b2c7-20261202：另换曲率预算输入，接续同一已存宏幅首姿，在R=.20（明确低于课题reach门）下寻找旋转度量真实首姿，固定原弦与半径1.49329；若求得再恢复R≥.29866。该试验检查硬曲率边界是否阻断数值路径，不能算完成或同g加密；5850真实位置系数与均值q/Q仍自由。
+
+- 2026-12-14 20:14:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 给出图内全支撑与自动正则性。四维切向方程变单变量有界变差恒等式，λ²(1−β²)正常数禁端点。推得图内力π=ξβ ds/R，得离标C²、离标离峰解析。见 results/R940-a-normal-line-chart-bounds-both-reach-pressures-and-determines-their-tangents-on-curves.md。

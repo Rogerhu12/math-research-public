@@ -135,3 +135,84 @@ $$
 The orthogonality in the mixed case and $|x'|=1$ give $d=2$, proving (2).
 
 If a nonconstant whole arc carried only one sign with positive density almost everywhere for length along it, (2) would make the opposite center constant on that arc by absolute continuity, contradicting unique contact. In general (2) is an almost-everywhere statement for the pressure. It does not assert the existence of such an arc or eliminate a diffuse part of the pressure.
+
+## Automatic regularity when the pressure is locally on a Lipschitz graph
+
+**Proved.** Assume in a coordinate patch the support of $\mu$ lies on one Lipschitz graph over an open real interval in a linear coordinate of $P$. More precisely there is a Lipschitz arc $x(u)$ in the patch with $\ell(P(x(u)))=u$, where $\ell$ is linear. On a neighborhood of the graph restricted to this interval, the graph contains the whole support there. It can initially have gaps in the support. We assume no extra regularity of $S$. On any such interval with nonzero pressure the following conclusions hold.
+
+* The full open arc belongs to the support. In arclength $s$ its density $\lambda=d\mu/ds$ is locally Lipschitz and strictly positive. Both fractions $m_\pm$ are locally Lipschitz and strictly positive as well.
+* The position and the normal along the arc are $C^{1,1}_{\rm loc}$. With $t=x'$, $U=Rn'$ and $\beta=t\cdot U$, there is a locally bounded variation function $k$ satisfying
+$$
+\begin{split}
+ (\lambda t)'&=kU-\lambda\beta n/R,\qquad
+ (\lambda U)'=kt-\lambda n/R,\\
+ \lambda'&=k\beta,\qquad dk=-\lambda\beta\,ds/R^2-d\pi,\\
+ \lambda^2(1-\beta^2)&=\text{a strictly positive constant},\qquad
+                   m_\pm=(1\mp\beta)/2 .
+\end{split}                                                              \tag{6}
+$$
+Here the force measure is read on the arc in arclength. The two centers have regular tangent vectors everywhere. As curves in their own arclengths their curvature vectors are $n/(2R)$ for $B$ and $-n/(2R)$ for $C$. In particular both center curves are $C^2$ even at marks.
+* In the limiting strain problem of [the normal force proof](./R940-a-closed-pressure-curve-on-a-smooth-reach-limit-must-meet-the-upper-strain-in-positive-length.md), off protected marks the position and normal are $C^2$. On every open subarc without upper strain or protected marks they are real analytic. The normal force off the marks satisfies a more precise density formula below.
+
+This is a local implication from a graph assumption. Neither finite upper linear growth nor the result on rectifiable parts above gives that assumption.
+
+### A vector identity in one variable
+
+The force has no support off $\operatorname{supp}\mu$ by (3) and local injectivity. Write $P$ also for the parametrized graph. By (1), $\mu=\lambda\,ds$ with $\lambda$ locally bounded. Arclength and $u$ are related by a bi-Lipschitz change of variable since $P$ is Lipschitz and $u$ is its linear coordinate. At almost every point for $\mu$ write $P'=A_++A_-$ as in the preceding argument, $A_\sigma=c_\sigma D_\sigma(v_\sigma)$, and $W=A_+-A_-$. At such points (3) has the right side
+$$
+           \int \lambda n_3 D^2 f(P)[P',W]\,ds
+              =\int \frac{d}{du} Df(P(u))\cdot V(u)\,du,
+                        \qquad V=\lambda n_3 W .
+$$
+The first equality with (3) follows from $c_\sigma^2=4m_\sigma$ and symmetry of the Hessian. Set $V=0$ where $\lambda=0$. With subscripts $q,z$ for the two vector blocks we have almost everywhere
+$$
+                 V_z=-\lambda Jt/R,\qquad
+                 V_q+x_3 V_z=-\lambda n_3 JU .                         \tag{7}
+$$
+These follow by taking the difference, instead of the sum, in the formulas for $P'$ above.
+
+Take $f(p)=\chi(\ell(p))$ and then $f(p)=p_i\chi(\ell(p))$ for each of the four coordinates, where $\chi$ is smooth with compact support in the graph interval. The tests can be cut off around that compact part of the graph without touching any other support. The first test gives
+$$
+             g=(\ell V)_u,\qquad dg=n_3\,d\pi .
+$$
+Thus $g$ has locally bounded variation and $\ell V$ has a locally Lipschitz representative. In the second test integrate $(\chi' P_i)_u\ell V$ once. The resulting $-\chi' P_i g$ cancels the corresponding term from integrating $\chi P_i\,dg$. What remains is
+$$
+                         V_u=gP_u .
+$$
+This calculation requires only Lipschitz regularity of $P$. Consequently $V$ is locally Lipschitz. The map $J$ on the tangent plane has a Lipschitz inverse depending on $n$, since $n_3$ stays bounded below. By (7) both $\lambda t$ and $\lambda U$ have locally Lipschitz representatives. Taking the norm of the first one gives such a representative for $\lambda$.
+
+### Propagation through the entire graph interval
+
+On any component where $\lambda>0$, the two unit vectors $t,U$ are locally Lipschitz. Returning to arclength gives $V'=g P'$. Differentiate (7), using $z'=JU/(Rn_3)$, $q'+x_3z'=Jt$, $n_3'=U_3/R$ and
+$$
+                           (Ja)'=Ja'-a_3z'.
+$$
+The first equation of (7) gives $J(\lambda t)'=k JU$ and the second gives $J(\lambda U)'=k Jt$, where
+$$
+                       k=(\lambda t_3/R-g)/n_3 .
+$$
+The normal components of the two derivatives are $-\lambda\beta/R$ and $-\lambda/R$ respectively. This proves the first line of (6). Taking the dot product with $t$ gives $\lambda'=k\beta$. Differentiating $k$ as a function of bounded variation gives the stated equation for $dk$. Also
+$$
+       \beta'=2k(1-\beta^2)/\lambda,\qquad
+                 (\lambda^2(1-\beta^2))'=0 .
+$$
+The constant cannot vanish. Otherwise $\beta$ would be identically $1$ or identically $-1$ on this connected component and one of $B,C$ would be constant there, contradicting unique contact. Thus $\lambda$ is bounded below by the square root of this constant throughout the component. No interior endpoint is possible by continuity, so the positive component is the whole interval. Formula (2) gives the two fractions since $B'=t-U$ and $C'=t+U$.
+
+In the equation for $B''$ the tangential part is parallel to $B'$ and the normal part is $(1-\beta)n/R$. Divide by $|B'|^2=2(1-\beta)$ to obtain the curvature vector in the center's arclength. The equation for $C$ uses the normal part $-(1+\beta)n/R$. The two curvature vectors initially hold almost everywhere and are continuous, giving the stated $C^2$ regularity.
+
+### Restriction of the strain measure to the arc
+
+Write $\Sigma$ for the tangential matrix measure in (3) of the normal force proof. Away from the protected marks,
+$$
+              \Sigma|_{\rm arc}=\xi\,t\otimes t\,ds,\qquad
+              d\pi=\xi\beta\,ds/R,\qquad \xi\in L^1_{\rm loc}.          \tag{8}
+$$
+For the first formula, the rows have measure divergence, and $\Sigma$ ignores length-null sets as proved there. In a small chart take a $C^1$ function $a$ that vanishes on the arc. Test a row with $a$ times a fixed spatial test and a cutoff around the arc of width $\delta$, equal to one near the arc with derivative $O(1/\delta)$. For example use graph coordinates over a component of $x$ with nonzero derivative. The test tends uniformly to zero and has bounded gradient converging pointwise to the fixed test times $Da$ on the arc and zero off it. Two independent transverse coordinates as $a$ force all rows tangent to the arc. Symmetry then gives the first formula.
+
+For the second formula use the ambient identity
+$$
+               \int n\cdot Z\,d\pi=\int DZ:d\Sigma
+$$
+off the marks. Choose smooth fields $n_j$ converging uniformly to $n$ on the sheet, with bounded derivatives, whose derivatives along the arc tangent converge locally uniformly there to $U/R$. Such fields can be built by taking a Lipschitz extension of the sheet normal and changing it in a $\delta$-neighborhood of the arc to a $C^1$ extension of the arc normal. Use the graph coordinate just described for this extension, and cut it off to agree with the Lipschitz extension outside that neighborhood. Their difference there is $O(\delta)$, so derivatives stay bounded. Mollify at scale $o(\delta)$ on a smaller chart. For $Z=h n_j$ with a fixed smooth scalar test $h$, the term differentiating $h$ tends to zero by tangentiality of $\Sigma$. The measures $Dn_j:d\Sigma$ thus converge weakly to $\pi$. Their restrictions to the arc converge to $\xi\beta\,ds/R$ by the construction. Every weak limit of the complementary parts is bounded in variation by a constant times $|\Sigma|$ restricted to the complement, so contributes nothing on the arc. This proves (8).
+
+It follows that $k$ is locally absolutely continuous off the marks, so the equations give $C^2$ positions and normals. On a subarc also missing the upper strain set the force is zero by the area-null assertion of the normal force proof. Now (6), $x'=t$ and $n'=U/R$ form an autonomous analytic system where $\lambda>0$, proving analyticity there. In particular on each such free subarc $k^2+\lambda^2/R^2$ is constant. The argument leaves open the case with accumulating off-arc pressure, including a diffuse pressure with no such graph neighborhood.
