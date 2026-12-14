@@ -325,3 +325,5 @@
 - [R3984](results/R3984-replacing-high-transfer-bounds-outside-the-nine-selected-arcs.md) 固定X最终运动的53个其他段（除19/20/33/34/36/37/38/42/61）完整价<.424271 ppb；物面不变。
 
 - [R4028](results/R4028-joint-exterior-bounds-with-the-actual-pressure-middle-knot.md) 原X的34/38/33/20四完整弧联合价格分别<.308/.482/.494/.474 ppb；保真实压力中钟与各半单侧多项式。
+
+- [R4195](results/R4195-the-signed-pressure-and-high-motion-in-a-common-interpolation-test.md) 原X未叠后续局部patch的36全弧<.430108 ppb，压力内带进一步<.422021；完整端点与旧冻结连接一致。

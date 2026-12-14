@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: fb7d3e557fe3d550df47684fcb9825f20f73f54e
+Latest README comparison: 45b5b220f92cd90e19cbabac05cfb8b5ac9eb6f0
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -30,4 +30,4 @@ Latest README comparison: fb7d3e557fe3d550df47684fcb9825f20f73f54e
 
 ## 最近结论
 
-[R4028](results/R4028-joint-exterior-bounds-with-the-actual-pressure-middle-knot.md) 原X的34/38/33/20四完整弧联合价格分别<.308/.482/.494/.474 ppb；保真实压力中钟与各半单侧多项式。
+[R4195](results/R4195-the-signed-pressure-and-high-motion-in-a-common-interpolation-test.md) 原X未叠后续局部patch的36全弧<.430108 ppb，压力内带进一步<.422021；完整端点与旧冻结连接一致。
