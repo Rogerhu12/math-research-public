@@ -11,7 +11,7 @@
 | [第9静态旋转靶](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) | 同一g的静态采样谱序列从.6964降至.0001620 ppm；四标量仅.05994 | [任幅交替正腰的静转动条件定理](results/R940-a-finite-amplitude-alternating-positive-waist-in-the-static-to-moving-transfer.md)已成；须给出有三成材幅的光滑厚静球，并验负区解析与光程算术、真实全空间零核及控制行，随后冻结精化。 |
 | [全纬动盘、真负曲双桥与两只独动支撑帽](results/R940-two-independently-moving-support-caps-and-their-full-saddle-bridges-belong-to-one-exact-metric-disk.md) | 同一闭球全时管>.201，初径<2.002，同刻材>.657>.328D₀且像>.0039；一张固定g盘含原面积>5.45533的全纬片、两条固定正宽桥和两只刚帽，外缘仍有整负曲领。面积形式、两曲率荷、原标距2.228及两条标到帽心的全球距离均固定 | 仅一张材料余盘P。取接领上等于已证g的静态正定h，求全时Y在领上接真位置和二喷、在整P的特征值对h落入1±10⁻⁶，拼后保持全管与双宏，固定输入继续精化。两帽各自的弧钟、法架和刚运动已在同一g上实现。 |
 
-[完整返回球](results/R940-the-entire-spindle-return-disk-can-keep-every-azimuthal-material-length-including-nonplanar-latitudes.md)已逐点定角速；[整条前经线与两只全等极盘](results/R940-one-complete-meridian-and-congruent-polar-caps-on-the-spindle-return.md)可在实际闭球再定全经线张量，两宏同刻成立。旧指定圆盘到长盘的初直径路径迫误差>.1993；新全等极盘输入仍须压余两项与三维管，全自由位置双网试算未过。
+[完整返回球](results/R940-the-entire-spindle-return-disk-can-keep-every-azimuthal-material-length-including-nonplanar-latitudes.md)已逐点定角速；[整条前经线与两只全等极盘](results/R940-one-complete-meridian-and-congruent-polar-caps-on-the-spindle-return.md)可在保整负领、非凸初态的实闭球再定全经线张量，两宏同刻成立。旧指定圆盘到长盘的初直径路径迫误差>.1993；新全等极盘输入仍须压余两项与三维管，全自由位置双网试算未过。
 
 纯三模静母若走正腰转移，尚须处理交换 (J:(x,θ)↦(-x,θ+π/3)) 的三重周期类、脐极对应的独立纯极矩阵、以及逐阶正则应力的非零径向均值列。三次喷只能直接定有限相位，小平标是另一充分接口。
 
