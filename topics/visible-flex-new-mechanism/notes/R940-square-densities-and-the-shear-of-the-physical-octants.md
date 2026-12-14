@@ -257,3 +257,27 @@ Reapply the same potential and center with 960 angular divisions and six radial 
 | Archive 16749735318 | 3918fe3b9619803ce9f74612999247760b01a24222b0d54509998dd4c717881b |
 | meridian-shear.npz | ea430892a9d33ef9dd64ab4e28957e751c547b629370c797bba82e58411e495e |
 | Independent retest | 5c3fa69d017a5cb9a4f30996a75fa7beb48132f920e18fb174c54b3aa94896e8 |
+
+## A common material response across 143 poses of the repaired motion
+
+[Program](../scripts/r940_full_143_pose_material_projection_on_the_repaired_knot_45_trajectory_with_unrestricted_center.py) at 3f68f5073f0ca57f28794bf6f216d590c2ca198b, [run 49280994120](https://github.com/Rogerhu12/math-research-public/actions/runs/49280994120), job 151623491909. Start again from the [40-span physical motion with vertex 45 repaired](../results/R940-a-single-physical-vertex-change-beats-the-four-direction-obstruction-on-the-entire-thick-motion.md). Keep its physical images fixed. The following figures are exploratory, using the original Cartesian position jets.
+
+Use mirror-compatible material coordinates $(v+u,\phi+w)$ with two tensor-product cubic splines on the original 102 radial spans and 80 angular spans. At the waist take odd $u$, even $w$, reversing those parities at the meridians. Both spline parts vanish to order three at the pole. Compose with a diagonally stretched polar plane, with two exponential factors switched on by a $C^2$ quintic between radial parameters .72 and .93. There are 16081 coefficients at each of the 143 times including half steps, interpolated by the quadratic Lagrange weights on each link. Subtract the terminal first-half coefficient vector in every row to keep the middle fixed. Reverse and exchange on the second half.
+
+Linearize the pullback on one interpolated 80 ppm barrier center using the Lie derivative. Use the same linear operator in each time column and allow any symmetric correction to the reference at each label, with the second meridian related by exchange. **The Newton iteration at some labels reached its cap of 40, with the largest final step estimate 4.790 ppm.** All original matrices remained strictly feasible at the returned center on this training grid. Take 32000 high-price labels and a regular subgrid, 54052 labels in the union. At each of 72 pressure steps project onto the joint tangent and center variables using a normalized sparse least-squares factor with ridge $10^{-8}$, then cap the spectral cone in each row. Among these linearized iterations the best maximum is 74.897 ppm at iteration 68, counting from zero.
+
+Retest the full coordinate displacement and Jacobian at several multiples using a first-order Taylor expansion of the derivative of each physical position in the coordinate displacement. Recompute the optimal free comparison price over both halves, independent of the training barrier center.
+
+| Radial labels per span | Angular divisions | Time steps per link | Zero | 1/8 | 1/4 | 1/2 | Full |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 4 | 720 | 2 | 76.960 | 76.441 | 78.034 | 82.085 | 90.332 |
+| 5 | 960 | 4 | 77.191 | 76.655 | | | |
+
+Values are in ppm rounded up. The independent peak at the one-eighth step lies at $(.27602,.35834)$ to the shown precision. A sampled reduction survives on both grids. There is no control yet of the Taylor remainder, the gaps in space and time, or the global inverse of this coordinate correction.
+
+| Item | SHA-256 |
+|---|---|
+| Archive 16748972146 | a6c62ce98365c8339481903e6f1469c6317e63875a285fdbeb9f9a1ff53e70ba |
+| node-143-charts.npz | 0a832e2b7fc5b86a08cff7f340109640d4a5df33c8187f76c765e80b824bd916 |
+| Half-time grid | a1cb4cc91a0e232bc496c1dd2416dab41293716881d25d3be2afaf84888da10f |
+| Quarter-time grid | 0aaeef4f79dbf28c39caab6353a1d5ba3c7bb0eabd4bd08d43e8b8155a8e22fb |
