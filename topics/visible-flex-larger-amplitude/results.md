@@ -349,3 +349,5 @@
 - [R4064](results/R4064-material-basis-errors-on-five-exterior-graphs.md) 640-bit Arb 逐实际新旧界面核径向、角向与时间基，给五段材料图的值及导数舍入界。
 
 - [R4036](results/R4036-signed-prices-on-the-actual-exterior-graphs.md) 五段新材料图的完整局部条带签价；33旧热点上真降，整段另见R4068。
+
+- [R4192](results/R4192-sharper-pullback-costs-for-the-same-material-maps.md) 同一实际映射的拉回价格费用收至.0000162/.000311 ppb，并证初面高阶导数。

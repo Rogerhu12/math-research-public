@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: a2c3660af7252f83759542894de52b99cc84378b
+Latest README comparison: 129d3246b35033e306d866d392ebcdf9fec33505
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: a2c3660af7252f83759542894de52b99cc84378b
 
 ## 最近结论
 
-[R4036](results/R4036-signed-prices-on-the-actual-exterior-graphs.md) 五段新材料图的完整局部条带签价；33旧热点上真降，整段另见R4068。
+[R4192](results/R4192-sharper-pullback-costs-for-the-same-material-maps.md) 同一实际映射的拉回价格费用收至.0000162/.000311 ppb，并证初面高阶导数。
