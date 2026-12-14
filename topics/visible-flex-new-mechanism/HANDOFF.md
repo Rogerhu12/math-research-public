@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：d13d6597f96ab4ae4a2e1350d8a8a7d8c6648b22。
+最近已读公开根与本题 README 的提交：350320cb6bba3e86530efbed3ec72135bab813bd。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -30,6 +30,8 @@
 
 ## D cap　整闭球实位移
 
+[支撑正局部极小的内时须有面积驻片](results/R940-interior-times-need-stationary-area-on-an-open-patch-to-support-a-positive-physical-optimum.md)。同下空间假设，内时面积元导数无整片零则可全删；若只剩两解析球姿，可保首姿严格下降。 续真实材料与物理位置联算。
+
 [正物理局部极小须有整片峰值](results/R940-a-locally-optimal-physical-motion-needs-an-open-set-of-peak-labels.md)。各姿分片光滑、零曲率有限阶且无直线段时，无内点峰集可保首姿严格降价，含解析闭球。 续真实材料与物理位置联算。
 
 [保弧和面积的盘内真变形](results/R940-a-quadratic-area-correction-for-interior-changes-with-the-entire-thick-sphere-budget.md)。四标定实物可再改位70μ、导.0015，面积一变≤4.5μ及分区局部焦门即保同面积、三镜全张量、管>.1D和同刻两标；一变零时末校≤1.412倍导变平方。 续严格剪切与实高联算。
@@ -44,7 +46,7 @@
 
 [真法图和双材料改标整球检验](results/R940-normal-height-and-material-diffeomorphism-tests-on-the-actual-thick-forty-span-motion.md)。四十区间母物可开法高.0049、斜率.010、端高.000155，给两号焦门和同g严谱则可磨光到真整管>.100002D、材>.30004D及像正。固定改标后有凸充分式。
 
-[方形联合密度精配面积及三镜](results/R940-a-positive-density-on-the-unit-square-for-the-whole-area-and-the-three-exact-mirrors.md)。单位行列积分和四边正迹可显式同取，真极点正则且C²精配可C¹任逼。 [四边实盘](notes/R940-square-densities-and-the-shear-of-the-physical-octants.md)首试边误5.366、内>5600。高频原函数54阶细网1372.76。分尺度8倍宽细网809.56，峰在极邻。零边喷势细网722.50。按极距分带细网532.90。全内标势复核258.85。极端四阶势16姿网峰166.39，除0/3外14姿<95.13。改共靶复核16姿95.572。双镜加密训练91.108、独测137.234。
+[方形联合密度精配面积及三镜](results/R940-a-positive-density-on-the-unit-square-for-the-whole-area-and-the-three-exact-mirrors.md)。单位行列积分和四边正迹可显式同取，真极点正则且C²精配可C¹任逼。 [四边实盘](notes/R940-square-densities-and-the-shear-of-the-physical-octants.md)记录历次剪切拟合和九姿面积保弧。
 
 [逐点消法移和必要切向导](results/R940-four-normal-orthogonal-stresses-and-the-required-tangential-change-on-the-forty-span-motion.md)。四十区间物一阶任意法移及自由共靶仍>75.24438 ppm。真法图幅≤.001、梯度≤.008仍>41.4624 ppm。一般导改≤.003欲达1 ppm，须有切向导离法移族>32.6181 ppm。 十一姿双切向加独立法移首姿粗52.99、独网110.39。第45结点修补物143姿联标，独网Taylor价77.191→76.655。重取全标签四轮，四分时独测75.881。续[285姿材移](scripts/r940_285_true_material_vertices_after_repricing_every_high_label_of_the_repaired_motion.py)。双材图四档未降。[双材料坐标](notes/R940-local-physical-pulses-and-the-reusable-affine-cell-ceilings.md#double-material-coordinates-after-the-ambient-cubic)首轮实退零。
 
