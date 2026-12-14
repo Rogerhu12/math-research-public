@@ -400,3 +400,7 @@ $$
 | 7 | 297.7521 | 297.7521 | 1.00021568 | 1.00012723 | 0.99992064 |
 
 先前唯一超 1 的第 7 段也降至 .99992064，峰控制在子段 12、系数 9（均从 0 数）、v=.0198、θ=.04789013。这里严格使用同一空间网及同一运动。点与点之间还需要区间计算，浮点的十六次系数也未计舍入。全程仍明显未达 1 ppm。文本输出档 16737885464，压缩包 SHA-256 242b939971c7584c6af040b3d45be0ae85573047e474fc41cc3e459dd26c418c。
+
+## 中央原靶的全材料方差证试算
+
+[Run 49259534040](https://github.com/Rogerhu12/math-research-public/actions/runs/49259534040)，[脚本](https://github.com/Rogerhu12/math-research-public/blob/fba9bc1b1fff43e4a75de428535175da15d768b5/topics/visible-flex-new-mechanism/scripts/r940_the_common_central_gram_on_the_entire_corrected_quartic_chain_and_all_true_spatial_cells.py)。整八段同一中央原形第一式的 300 ppm 上证，采用[空间方差界](../results/R940-spatial-variance-of-rational-bernstein-frames-and-the-common-metric-of-a-polynomial-motion.md)和时间八次卷积。初始 8,354,880 个格中，729 个返回未决，散在 25 个连续六角分组。首角指标为 54、180、342、360、366、378、384、390、396、402、408、414、420、426、432、438、444、450、456、462、468、642、648、660、666。仅返回未决无需假定实际超标，所有其他格同一阈值已过。档 16737803692，压缩包 SHA-256 b41e0a5a0a889bc998a5f1d0b766b42c1552b2aeaf4bbe2f5fb1a077171239b9，metric-ledger.json SHA-256 ca469cf093becd0c8d27ca4f60af20cc2b0a33a496e229b4920294b08e9a22ba。下一项保持位置、共同靶和网格，只在这些分组求能证的上界。
