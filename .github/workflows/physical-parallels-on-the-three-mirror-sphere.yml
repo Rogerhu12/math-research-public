@@ -1,8 +1,8 @@
-name: A first derivative embedding check through every quartic time and material point
+name: Use the same Bernstein indices for the varying metric and oriented curvature
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_a_first_jet_cylindrical_embedding_test_on_every_point_of_the_sixteen_quartics.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_matching_bernstein_coefficients_for_the_metric_and_both_oriented_curvature_bounds.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -35,22 +35,12 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_a_first_jet_cylindrical_embedding_test_on_every_point_of_the_sixteen_quartics.py
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
-        with:
-          ref: '5e520b72d99c135b98a11bd85e537f3fa5f49e06'
-          fetch-depth: 1
-          filter: blob:none
-          path: gram
-          persist-credentials: false
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py
+            /topics/visible-flex-new-mechanism/scripts/r940_matching_bernstein_coefficients_for_the_metric_and_both_oriented_curvature_bounds.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
       - run: |
-          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 cvxopt==1.3.2 python-flint==0.8.0
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 cvxopt==1.3.2
       - name: Restore the actual physical control field
         env:
           GH_TOKEN: ${{ github.token }}
@@ -113,11 +103,52 @@ jobs:
           echo '9f9f5482ab80eec4bd826d8e576fa51218c1bcffbb3dc976f5d545f58c277932  endpoints.zip' | sha256sum -c -
           unzip -p endpoints.zip 'endpoints.npz' > endpoints.npz
           echo '9d8112513ce6c31ce4fa740825af3171d4ebaad517a9a7e9374db4832a571650  endpoints.npz' | sha256sum -c -
-      - name: Enclose the cylindrical projection and the height derivative over all eight independent quartics
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16732002722/zip" > physical-local-foci.zip; then break; fi
+          done
+          echo '865f94c7a2686ac9d0cfb9416ce2f49b0e1a7b5f82cd1395619ec5516579d8d2  physical-local-foci.zip' | sha256sum -c -
+          unzip -p physical-local-foci.zip 'physical-local-foci.npz' > physical-local-foci.npz
+          echo 'b28ec752e68f9e0544162985e8c9a0d1beb9dd1f1b4c3c7e63d70d2ea08d20e6  physical-local-foci.npz' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16733252382/zip" > incremental-local-foci.zip; then break; fi
+          done
+          echo 'e1c9b156574e70fcd4a0f225b943587aa4e533023b16330ef92b4c6da309035a  incremental-local-foci.zip' | sha256sum -c -
+          unzip -p incremental-local-foci.zip 'incremental-local-foci.npz' > incremental-local-foci.npz
+          echo '38793bb79b36b5401e52e3fc4016fab11c313fcd941a3c1b0e707cd036c1f6a9  incremental-local-foci.npz' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16733718814/zip" > corner-foci.zip; then break; fi
+          done
+          echo '7023d4c66b7fa1017b5ef3f957dff6589ea3eb3865030f1daf85b8029e047c05  corner-foci.zip' | sha256sum -c -
+          unzip -p corner-foci.zip 'corner-foci.npz' > corner-foci.npz
+          echo '03b8f48b2c7bb7ede535521aa3ede507ac3021100f08715319bf273958dbba55  corner-foci.npz' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16734447356/zip" > six-local-foci.zip; then break; fi
+          done
+          echo 'bc4b2eadd4fe94aeebc7553a47ed8c5eba989ac8aa33ad7b3d2ea989d56fb23a  six-local-foci.zip' | sha256sum -c -
+          unzip -p six-local-foci.zip 'six-local-foci.npz' > six-local-foci.npz
+          echo 'ea655421e7affd66b4b310bfc4375dff3032a3a7e5607d5527192801b3b14b3a  six-local-foci.npz' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16734013063/zip" > paired-foci.zip; then break; fi
+          done
+          echo 'f5673b9d881139a81dd6d43b0b175c98d414d5097f45e9eace54eea258234921  paired-foci.zip' | sha256sum -c -
+          unzip -p paired-foci.zip 'paired-foci.npz' > paired-foci.npz
+          echo '8428dcb3f650fea4f61cfd211508de9fdac491146a2e1c2a0ee2e8e397ee19a3  paired-foci.npz' | sha256sum -c -
+      - name: Price all contacts against coupled quarter and midpoint positions
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_a_first_jet_cylindrical_embedding_test_on_every_point_of_the_sixteen_quartics.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_matching_bernstein_coefficients_for_the_metric_and_both_oriented_curvature_bounds.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          cp gram/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py static_gram.py
-          export PYTHONPATH=$PWD:$PYTHONPATH
+          python - <<'PY'
+          from pathlib import Path
+          src=Path("topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py")
+          t=src.read_text()
+          old='self.phi=phi=np.linspace(0.,np.pi/2,st["az"]+1)'
+          assert t.count(old)==1
+          src.write_text(t.replace(old,'self.phi=phi=np.asarray(st.get("angles",np.linspace(0.,np.pi/2,st["az"]+1)))'))
+          PY
           python "$program" "$parameters"
