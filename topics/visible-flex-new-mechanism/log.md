@@ -268,3 +268,5 @@
 - 2026-12-14 09:04:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。补齐目标79的唯一86格。增加投影次数并保持原严格接受条件，共同光滑度量整族现低于85 ppm。
 
 - 2026-12-14 09:05:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。四十区间物同一标上711姿网任两价<77.26、四价>77.38572。加密二十分之一时真物下界升至77.63997766 ppm。
+
+- 2026-12-14 09:05:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。四十区间物启全部143半步姿联优。每个交弦方向端用有号二次时间权重，真实位置插值、极点Hermite封口、独立四分时焦护。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
