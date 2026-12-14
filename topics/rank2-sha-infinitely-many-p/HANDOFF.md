@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：ca3b99ffcdd20815c9e02360db6ade3a8cf4b921
+最近读过的提交：9e48a88f92638f1bd89d8e6aafa1f3bf16a2c278
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -38,10 +38,6 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 ## 新增数学结论
 
-### R4187：The first unprojected coefficients of the two original Fermat rows are the logarithms of two explicit independent rational numbers
-
-两原未投影首系数的固定乘法向量精确为38B₁₉(1)=−40[2]+9[3]+7[7]、74B₃₇(1)=72[2]+117[3]−50[5]−35[7]。极大范数Euclid四元数模型、完整旧3型标量1/−1/2及真实三次色逐项给出符号与质量；在5、7的赋值小子式为p单位，故两固定正有理数在所有大p的全p次圆分塔仍独立模pᵇ次幂。原全eta卷积仍必保留，首系数独立不推出其无穷非零。[完整证明](results/R4187-the-first-unprojected-coefficients-of-the-two-original-fermat-rows-are-the-logarithms-of-two-explicit-independent-rational-numbers.md)。
-
 ### R4191：A single integral weight-twice-the-prime zonal theta series has the full original Fermat form as its Katz derivative
 
 两原颜色各给真全壳zonal theta H_{q,p−1}，权2p且p整除全部Fourier系数；G=H/p为实际整格中尖点形式。Legendre首除式(P_{p−1}(1−2X)−1)/p≡ΣX^i/i，加上所有壳的signed质量及Na一阶质量零，证明A_H²F=−ΘG/2全系数恒等；原G所有p倍指数亦零modp，含q|m和非本原链。原U/p因此为固定eta卷积对G和f₀的同一次积分比，未经过任选高权投影。[完整证明](results/R4191-a-single-integral-weight-twice-the-prime-zonal-theta-series-has-the-full-original-fermat-form-as-its-katz-derivative.md)。
@@ -53,3 +49,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R4384：Simultaneous upper bounds for the entire original residual Selmer group from all of the first $p$ holomorphic angular derivatives
 
 原整twisted unit格的首层1≤n≤p全驯角导数均模p等于原Kummer商乘单位；对n≥3真非零值(pf/Ω)^nL_{pf}(ψ̄^nξ_n,n)归一除τ^{p−n}给whole原Sel_p的上界s_E。p个实际读数与Coleman原角系数h_j生成同一模p^p理想，得min(p,s_E)≤min(p,min_{j<p}(j+v h_j))；任j≤3满足v h_j<4−j即整个usual为0。完整三角矩阵与有限野商行列式保整性，尚无无穷阈值。[完整证明](results/R4384-all-first-layer-holomorphic-angular-derivatives-bound-the-entire-original-residual-selmer-group-and-recover-the-integral-coleman-coefficient-content.md)。
+
+### R4388：A fixed-old-field sequence of pure Hurwitz values bounds the full original Selmer group and has an explicit simultaneous congruence at all weights
+
+全部固定旧域纯Hurwitz值c_m=(f/Ω)^mL_f(ψ̄^m,m)满足v c_{p+j(p²−1)}+j≥min(p,s_E)。LT精确ℓ(W)=(1−W)ℓ(p^{p²−1}W(1−W)^{p²−1})及V=Wℓ^{p²−1}的整形式自同构，把全无扭权内容与R4384全首层角的理想等同；任模pᵇ(b≤p)仅前b个权生成，后续值有无除j的显式二项式同余。c_p、pc_{p+e}、p²c_{p+2e}、p³c_{p+3e}任一估值<4即原whole usual为0，仍须无穷p的实际上界。[完整证明](results/R4388-a-fixed-old-field-sequence-of-pure-hurwitz-values-bounds-the-full-original-selmer-group-and-has-an-explicit-simultaneous-congruence-at-all-weights.md)。
