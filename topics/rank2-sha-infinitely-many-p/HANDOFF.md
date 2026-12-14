@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：78576e115a3fac08d61e54607dfe2032009e44a8
+最近读过的提交：03c78f3cedef95203aa9adff78524685a6959f86
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -38,14 +38,6 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 
 ## 新增数学结论
 
-### R3782：Six actual weight-two periods on the quaternion algebra ramified at the study prime give a full-rank matrix for density one of the inert primes
-
-在实际B_{p,∞}的三组权2 CM包取同一p类型和q三旗球，构成九个真周期。三格因原L₁=0精确为零，另六格的两反对角积满足|P₁/P₀|²=(H₂L₀/(H₁L₂))³；所有单腿范数、adjoint及第一负权因子逐项消去，q局部积分精确为1/[q(q²−1)]。原CM第二jet的完整Galois线轨道与带固定π标签的角均值给相对密度一惰p矩阵满秩，且H₂/H₁任何正次幂均不落任一预定数域；Baker–Brumer再给相应有限层log超出任一固定有限代数log张成。原usual坏素仍迫该比平方v_p≥12，满秩及此log独立性未给该指定处整指数上界。[完整证明](results/R3782-six-actual-weight-two-periods-on-the-quaternion-algebra-ramified-at-the-study-prime-give-a-full-rank-matrix-for-density-one-of-the-inert-primes.md)。
-
-### R3786：An absolute unit in the original six-period matrix from the supersingular residue pairing and two genuine weight-one Eisenstein sections
-
-在R3782同一B_{p,∞}的实际三旗球及固定旧3测试，给每个充分大惰p真T₀₀∈O×。Howe正Lie权与KS行列式校正使三腿模p为F、W、W/B，B=KS⁻¹(dHa)；F不可能来自权p−1，故Hasse边界在固定fη对偶线上非零。权1G₀的提升障碍被Katz核与AW、W^p两尖点常数阵排除。原q球整格和旧3有限真平移保留；MV的Eisenstein三积把对应固定代数投影校准为非零L(fη,1)^4，故原质量和确为单位。另用真实ray-class Hecke算子证三G线及三J线的饱和商循环且被p杀；未假定三线型在混合商上完美，原P₁/P₀其余五因子的估值仍开。[完整证明](results/R3786-an-absolute-unit-in-the-original-six-period-matrix-from-the-supersingular-residue-pairing-and-two-genuine-weight-one-eisenstein-sections.md)。
-
 ### R4599：A common norm-one Fermat product with trivial tame residues on an entire interval of split and inert primes
 
 在全部5≤r≤X的真split/inert壳同时施整滤波；split用(1−a_rB+B²)(E_k+E_{k−1})，由完整首向τ_r递推恰消tame，异地倍率为(1−r)K_r(k−2)。相邻两深的CM递推把11损失控制为O(X loglogX/logX)，加入o(X)个11层保精确非零见证。得到同一个W∈K¹在每个研究处本身≡1，无lcm提幂；全坏时inert深k、split深k−3。全部实际分母在X外、旧立方旋转非平凡的split素。规范W=ca/overline{ca}给真整数I=(ca−overline{ca})/δ≠0，D=Nden(W)≥I²/4；若余有限全坏，则logD≥(2−3/k−o(1))logn。直接真上界仍n^{1+o(1)}，未误用加法SU₂平方根界作乘法分母界。[完整证明](results/R4599-a-common-norm-one-fermat-product-with-trivial-tame-residues-on-an-entire-interval-of-split-and-inert-primes.md)。
@@ -53,3 +45,7 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 ### R4452：Two coprime primitive Lucas factors recover the original signed Fermat derivatives at all the marked primes
 
 对R4595同一真本原积W，R3698完整首圈保证各研究处W本身≡1；左μ₆轨道使W=A/Ā且A为六次幂。任意m=∏p^{b_p}给两互素真整数U,V，其商W^{-φ(m)}Φ_m(ωW)/Φ_m(ω/W)，全部素支持精确读ord(W)=3m并满足ℓ≡χ₋₃(ℓ) mod3m，3m及原非单位处全无。固定相位的Möbius乘积同时给log_p(U/V)=g k_m log_pW+O(p^{3(v_pB+v_p logW)})，g=−δ/3、B=m/rad(m)、k_m=∏(−p)^{b_p−1}(−p−1)。U,V有同一真符号ε模3m；b_p≥j时实际整数ε(U−V)/B保全部原导模p^{2j}且11精确j，无自由CRT校准。固定壳两整数的log大小均为φ(m)h(W)+O_{W,R}(logm)，尚无跨壳足够上界。[完整证明](results/R4452-two-coprime-primitive-lucas-factors-recover-the-original-signed-fermat-derivatives-at-all-the-marked-primes.md)。
+
+### R3790：The fixed cuspidal weight-one Artin vector lies in the reductions of the two actual CM transfers, with a nonzero ordinary quotient
+
+在两原CM最小newvector的实际整格中，固定权1 Artin向量Wν|Y属于两本原向量模p张成，饱和二维空间的Hasse边界恰余一维且两普通精炼投影均非零。LL负multiplicity经逐右平移落实为真实det分量支撑，给两原向量同一Fricke/二次自扭C特征；C交换±普通根。半单二维会违反完整精炼的socle一维；非半单的真CM双数表示具有交换Frobenius两线的野惯性，不能进入任何普通自由商。原q开旗三线型的整比较保留，故b=2的T₂₁₀、T₂₂₀至少一个单位；其高因子仅H₀/H₁。b=1的F₁W在Artin块的Hasse障碍由原零中心值消去，得到真实权p cusp lift供余一维评价；该评价本原及原H₂/H₁更高位仍未证。[完整证明](results/R3790-the-fixed-cuspidal-weight-one-artin-vector-lies-in-the-reductions-of-the-two-actual-cm-transfers-with-a-nonzero-ordinary-quotient.md)。
