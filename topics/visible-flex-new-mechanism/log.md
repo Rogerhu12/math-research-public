@@ -237,3 +237,5 @@
 - 2026-12-14 05:04:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。三转整球去半转横漂代价仍大，续单负带和五分之一圈真弦。
 
 - 2026-12-14 05:05:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 [连续族计算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 严证基准仍为142段106 ppm与五姿1 ppm。现用第7低极点价真厚参考解全域GC与实际闭球；有限均模e=.01误569.5 ppm未过，已放开完整均模及形算子三项，允许负带a穿零。
+
+- 2026-12-14 05:07:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [二三同振厚球与五分之一圈真弦](results/R940-an-exact-thick-two-three-resonance-and-a-mixed-vertical-chord-at-one-fifth-of-a-turn.md)。D<2.001、管>.212、无半转、小e整球同g，标>2.25|e|。角移恒像。 续二三真变像与实幅。

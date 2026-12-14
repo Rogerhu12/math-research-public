@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [二三同振厚球与五分之一圈真弦](results/R940-an-exact-thick-two-three-resonance-and-a-mixed-vertical-chord-at-one-fifth-of-a-turn.md)。D<2.001、管>.212、无半转、小e整球同g，标>2.25|e|。角移恒像。
 - [指定全时腰和双极的整球位置逼近](results/R940-complete-position-density-through-both-poles-at-a-prescribed-moving-waist-with-607-separation.md)。同速整腰端差>.607、全时平面曲率<4.677，时间12阶腰误<2.5e-12。所用整球空间升阶可逼近该类任一C²族，仍欠真共靶族。
 - [无半转的整频真闭球](results/R940-all-integral-waist-harmonics-and-the-automatic-first-mode-return-without-a-half-turn.md)。正腰单负带多共振允许全整数。极盘首谐双回返，余外力消去后周期标架迫首谐外力为零。仍需合适大幅背景。
 - [有号位置多项式的全时共靶与法管检验](results/R940-one-common-time-moment-and-node-tests-for-the-full-tube-of-a-signed-mirror-polynomial.md)。一个准确时间均值定全张量；有限节点的二阶余量可保全时谱、焦、全管及同刻双位移，空间仍须全检。
