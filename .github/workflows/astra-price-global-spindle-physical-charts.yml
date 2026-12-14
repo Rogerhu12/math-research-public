@@ -1,0 +1,33 @@
+name: Price the whole actual spindle receiver in a global material chart
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_pull_the_true_spindle_receiver_back_by_a_global_unwrapped_material_diffeomorphism.py'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  fit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      ANGLES: 256
+      RADII: 53
+      OPENBLAS_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49221887586
+          name: spindle-return-boundary-barrier
+          path: inputs
+      - run: python -m pip -q install numpy scipy contourpy
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_pull_the_true_spindle_receiver_back_by_a_global_unwrapped_material_diffeomorphism.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: true-spindle-global-material
+          path: true-spindle-global-material.json
