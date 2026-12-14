@@ -377,3 +377,5 @@
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，脚本 `scripts/r940_active_material_sites_for_a_true_symmetric_velocity_through_the_ninth_position.py` 固定十六层全五姿，新增过第9姿的对称段，按原五姿共靶提取活跃材料方向。
 
 - 2026-12-14 07:01:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 从累计97项真运动提细网格触点，耦合每链两端与一共同物理中姿，检全时分数。
+
+- 2026-12-14 07:02:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 [连续族计算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 严证基准仍为142段106 ppm与五姿1 ppm。第9同一g静态以精确轴基、36角频降到.0654 ppm，幅度.0299847、四标.05994；宏幅、真换像与全时仍缺。继续同输入径向/角向精化；另推进调g宏幅及仅一负曲带g系数的新分支。
