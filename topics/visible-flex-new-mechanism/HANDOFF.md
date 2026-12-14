@@ -20,7 +20,7 @@
 
 ## B global　固定度量与闭补
 
-[两心完整上盘](./results/R940-two-certified-star-centers-and-one-isometric-waist-on-the-complete-macroscopic-142-link-motion.md)真142段全域支撑>.31，校腰后管>.29871，整腰平柱精确同g，腰自身付两宏；余上盘三项Gram。[全纬盘与双桥支撑帽及其它缺口](GAPS.md)。
+[固定真实中姿](results/R940-the-full-physical-motion-has-separated-opposite-spectral-peaks-against-its-actual-middle-metric.md#a-full-two-sided-enclosure-at-the-same-fixed-metric)全142段、全材料双谱<120 ppm，面积扩张后<240.029 ppm。[八中心同足两姿](results/R940-two-unchanged-real-poses-give-a-rigorous-price-for-the-eight-center-physical-updates.md)迫旧列>76.28314425129 ppm；新全域空间列在算。[两心上盘、全纬盘及固定同g剩余命题](GAPS.md)。
 
 ## C　全四次运动与五姿接续
 
