@@ -121,3 +121,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 14:51:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在全部102×80跨度放开三镜的图高，投影三弧与面积四个一变，再校三轴和第四场。独网固定四数，只用真实位置导数。
 
 - 2026-12-14 14:53:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md)：C2真弦.073/.074/.075分别.06145/.07239/.08433 ppm，细网焦比均<.838；将用三实位二次预测向宏幅续，并试完整角平均g。固定同g的小弦已2.912e−11，低角频残差正精确插结加密，未过5e−12门。[早前同g与自由g](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md)保留原参数/排除记录；宏幅和真换像仍缺，整族界见C节。
+
+- 2026-12-14 14:53:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md)：C2真弦.073/.074/.075分别.06145/.07239/.08433 ppm，细网焦比均<.838；将用三实位二次预测向宏幅续，并试完整角平均g。固定同g的小弦已2.912e−11，低角频残差正精确插结加密，未过5e−12门。[早前同g与自由g](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md)保留原参数/排除记录；宏幅和真换像仍缺，整族界见C节。
