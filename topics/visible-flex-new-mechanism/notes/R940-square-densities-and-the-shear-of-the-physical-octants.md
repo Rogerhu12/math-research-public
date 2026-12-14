@@ -395,3 +395,9 @@ The finer peak is at time 22 near $(.094425,.017453)$. The maximum sampled chang
 | interior-graph.npz | abbe5e5268f55e12f0e1fb29f1758cca8d3f14056a24c5179b34faaf26a0aea1 |
 | Training retest | 263bb3592899d94bc8754ef85866485260499957c71c833b9c99dbff9ca0db34 |
 | Independent retest | 6ce966fd64b8c954c7cec7125c5125b9c36ed5d535df7e05c16fb8a71c6fc47d |
+
+## A radial perturbation of the last contact on the original seven-patch images
+
+[Program](../scripts/r940_true_material_changes_at_the_last_pressure_of_the_seven_physical_patches.py) at 734508f0365496fcdc6dd0a54d876072d3142671, [run 49288814496](https://github.com/Rogerhu12/math-research-public/actions/runs/49288814496), job 151650529425. This test keeps the physical patch at $c=111$ of cb36ac756573a9f9b5d662d51f3c7538d6f6c76b with two radial functions. It predates the separate three-radial-function physical replacement. The integer list chosen.json comes from archive 16749799250 with SHA-256 2aadbb3074fceec848bd310e6d85a4ef4439e6c6d32ae21df84bf89296eacf97 for the list itself.
+
+On comparison side 1 at vertices 45 and 46, use a radial shift $10^{-10} n P(v)\sum_{i=109}^{113}B(x-i)$ with $P$ as in the [original radial argument proof](../results/R940-the-original-forty-span-images-below-77-25-ppm-by-moving-only-the-radial-material-coordinate.md), now centered at the exact decimal .28534166666666666666666666666667. The two signs of each magnitude 600, 900, 1600, 2250, 3500 and 5000 all failed to certify 76.5 ppm in pair $(111,76)$. With $n=-900$ all other 47 pairs in the closed support passed at 76.5. Failure of the enclosure does not establish a lower bound. Archive 16753790525 has SHA-256 2f0c52534c2804d24b92533c855de99ff8bcd9af915376a781e19e152c75dcf1. The hash for material-111.json is 1de0d02605200196a9a35e7277fc3c515891ff30cad1db1d7b355da95f7f153a.

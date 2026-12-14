@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：4a7c30ca0d64354b5c8ab37258033c579b907aac。
+最近已读公开根与本题 README 的提交：e7e2ebe24513c5da1411f8edb9bf87ea89b976ac。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -44,7 +44,7 @@
 
 [方形联合密度精配面积及三镜](results/R940-a-positive-density-on-the-unit-square-for-the-whole-area-and-the-three-exact-mirrors.md)。单位行列积分和四边正迹可显式同取，真极点正则且C²精配可C¹任逼。 [四边实盘](notes/R940-square-densities-and-the-shear-of-the-physical-octants.md)首试边误5.366、内>5600。高频原函数54阶细网1372.76。分尺度8倍宽细网809.56，峰在极邻。零边喷势细网722.50。按极距分带细网532.90。全内标势复核258.85。极端四阶势16姿网峰166.39，除0/3外14姿<95.13。改共靶复核16姿95.572。双镜加密训练91.108、独测137.234。
 
-[逐点消法移和必要切向导](results/R940-four-normal-orthogonal-stresses-and-the-required-tangential-change-on-the-forty-span-motion.md)。四十区间物一阶任意法移及自由共靶仍>75.24438 ppm。真法图幅≤.001、梯度≤.008仍>41.4624 ppm。一般导改≤.003欲达1 ppm，须有切向导离法移族>32.6181 ppm。 十一姿双切向加独立法移首姿粗52.99、独网110.39。第45结点修补物143姿联标，独网Taylor价77.191→76.655。重取全标签四轮，四分时独测75.881。续[285姿材移](scripts/r940_285_true_material_vertices_after_repricing_every_high_label_of_the_repaired_motion.py)。续[七处实改物真径移](scripts/r940_true_material_changes_at_the_last_pressure_of_the_seven_physical_patches.py)及[双分量材图](scripts/r940_a_pair_of_material_coordinates_crossing_both_original_mesh_directions_on_the_forty_span_sphere.py)。[双材料坐标](notes/R940-local-physical-pulses-and-the-reusable-affine-cell-ceilings.md#double-material-coordinates-after-the-ambient-cubic)首轮实退零。
+[逐点消法移和必要切向导](results/R940-four-normal-orthogonal-stresses-and-the-required-tangential-change-on-the-forty-span-motion.md)。四十区间物一阶任意法移及自由共靶仍>75.24438 ppm。真法图幅≤.001、梯度≤.008仍>41.4624 ppm。一般导改≤.003欲达1 ppm，须有切向导离法移族>32.6181 ppm。 十一姿双切向加独立法移首姿粗52.99、独网110.39。第45结点修补物143姿联标，独网Taylor价77.191→76.655。重取全标签四轮，四分时独测75.881。续[285姿材移](scripts/r940_285_true_material_vertices_after_repricing_every_high_label_of_the_repaired_motion.py)。续[双分量材图](scripts/r940_a_pair_of_material_coordinates_crossing_both_original_mesh_directions_on_the_forty_span_sphere.py)。[双材料坐标](notes/R940-local-physical-pulses-and-the-reusable-affine-cell-ceilings.md#double-material-coordinates-after-the-ambient-cubic)首轮实退零。
 
 [各姿任意仿射改形及同一度量的联合应力](results/R940-simultaneous-ambient-affine-fits-and-common-metric-stresses-on-the-closed-motion.md)。三镜m姿最优误差由≤3m项混合决定。四十区间实物九姿任意仿射后仍>74.93 ppm，1 ppm须另改导数>36.965 ppm。 三轴与实三次空间改形采样76.771/76.483 ppm。
 
