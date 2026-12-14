@@ -2,7 +2,7 @@ name: Physical parallels on the whole three-mirror sphere
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_normal_speed_and_angular_primitive_on_the_three_mirror_sphere.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_normal_speed_and_angular_primitive_on_the_off_waist_material_mirrors.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -23,7 +23,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_normal_speed_and_angular_primitive_on_the_three_mirror_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_normal_speed_and_angular_primitive_on_the_off_waist_material_mirrors.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -32,13 +32,13 @@ jobs:
       - name: Continue the broad and the lower-curvature references
         run: |
           cd topics/visible-flex-new-mechanism
-          python scripts/r940_normal_speed_and_angular_primitive_on_the_three_mirror_sphere.py 1 0 15 9 &
+          python scripts/r940_normal_speed_and_angular_primitive_on_the_off_waist_material_mirrors.py 1 .89 15 9 &
           one=$!
-          python scripts/r940_normal_speed_and_angular_primitive_on_the_three_mirror_sphere.py 2 0 15 9 &
+          python scripts/r940_normal_speed_and_angular_primitive_on_the_off_waist_material_mirrors.py 2 .94 16 10 &
           two=$!
-          python scripts/r940_normal_speed_and_angular_primitive_on_the_three_mirror_sphere.py 3 0 17 10 &
+          python scripts/r940_normal_speed_and_angular_primitive_on_the_off_waist_material_mirrors.py 3 1.0 17 11 &
           three=$!
-          python scripts/r940_normal_speed_and_angular_primitive_on_the_three_mirror_sphere.py 4 0 17 10 &
+          python scripts/r940_normal_speed_and_angular_primitive_on_the_off_waist_material_mirrors.py 4 .98 17 11 &
           four=$!
           wait "$one"
           wait "$two"
