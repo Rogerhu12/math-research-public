@@ -63,7 +63,7 @@ For $r=.3193$ and also $r=.320$, taking $m=.621r$, the initial intercepts alread
 $$
                     |(X,Y)-r(1,1)|\le L-\pi r/2.
 $$
-Indeed the measure $ds-r\,d\theta$ is nonnegative and the integrand $f$ has unit length. Using the directed lower coordinates $1.33520724491639,.43875190880358$ and $L\le1.534399$, this inequality fails at $r=.3405$ by more than $.000005$. Thus any exact positive-turn realization of this initial pair in the length window has radius of curvature below $.3405$ somewhere.
+Indeed the measure $ds-r\,d\theta$ is nonnegative and the integrand $f$ has unit length. Using just the lower coordinates $1.33520724491,.43875190879$ from the printed row-zero balls in job 152120896693 and $L\le1.534399$, this inequality fails at $r=.3405$ by more than $.000005$. Thus any exact positive-turn realization of this initial pair in the length window has radius of curvature below $.3405$ somewhere.
 
 ## Closing with the actual repaired comparison on a uniform open band
 
