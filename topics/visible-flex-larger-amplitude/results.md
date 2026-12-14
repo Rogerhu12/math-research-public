@@ -445,3 +445,5 @@
 - [R4351](results/R4351-five-pressure-strips-in-the-signed-initial-form.md) 五压力条的六细段全域验证给无补丁第36弧<.405945 ppb，端点与初面不变；同一场的证价收紧。
 
 - [R4220](results/R4220-an-unpatched-pressure-witness-on-the-degree-32-piece.md) 固定初面第36弧在u=.65的实际材料点严格>.404016 ppb；可与R4351的整弧上界配合。
+
+- [R3561](results/R3561-a-material-witness-inside-piece-four.md) R3485第4片真价位于(.57582651380741,.697418) ppb，严格下界来自内部时刻的640位完整Gram点值。

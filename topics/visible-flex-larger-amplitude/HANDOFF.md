@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 696ad9340443c7a72fc243da9646de49317358c9
+Latest README comparison: 9b28a35e2e347824a41232eecacabfea308548b8
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: 696ad9340443c7a72fc243da9646de49317358c9
 
 ## 最近结论
 
-[R4220](results/R4220-an-unpatched-pressure-witness-on-the-degree-32-piece.md) 固定初面第36弧在u=.65的实际材料点严格>.404016 ppb；可与R4351的整弧上界配合。
+[R3561](results/R3561-a-material-witness-inside-piece-four.md) R3485第4片真价位于(.57582651380741,.697418) ppb，严格下界来自内部时刻的640位完整Gram点值。
