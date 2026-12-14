@@ -361,3 +361,5 @@
 
 - 2026-12-14 06:50:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 对改前后两个真材点作区间验算，以辨真降和包络收紧。
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，以 `scripts/r940_a_free_common_tensor_for_all_three_bernstein_controls_of_a_new_label_nine_affine_interval.py` 检验十六层五姿与新增连续仿射段的共靶投影修正。
+
+- 2026-12-14 06:51:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 固定第9参考与完整g，以其精确轴对称形算子作背景，将角表示扩到36频，直接针对上轮平均项与30/32频残差；幅度窗口仍固定为[.015,.05]，恢复原生.696374ppm状态并独立重建闭面。宏幅与连续族尚未完成。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。

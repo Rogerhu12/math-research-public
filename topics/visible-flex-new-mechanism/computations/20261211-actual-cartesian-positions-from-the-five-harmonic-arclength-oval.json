@@ -4,8 +4,8 @@
  "radial_intervals": 112,
  "pole_intervals": 41,
  "pole_terms": 10,
- "harmonics": 14,
- "angles": 65,
+ "harmonics": 18,
+ "angles": 81,
  "offsets": [
   0,
   0.173,
@@ -20,7 +20,7 @@
   0.713,
   0.933
  ],
- "check_angles": 101,
+ "check_angles": 121,
  "check_pole": 81,
  "amplitudes": [
   0.03
@@ -49,7 +49,7 @@
  "recovery_radial": 301,
  "ode_rtol": 1e-11,
  "ode_atol": 1e-13,
- "purpose": "Freeze the ninth state's exact reference and entire rotational metric, including all smooth-profile and polar coefficients, and extend only the shape-field representation through frequency 28 with local radial refinement. Free the static amplitude in a fixed nonzero window, and compare the recovered closed sphere against this same frozen metric.",
+ "purpose": "Keep the ninth rotational metric exactly frozen. Use its exact positive axisymmetric shape as the background; solve only for the nonaxisymmetric and nonlinear correction. Extend the angular representation through frequency 36 to resolve the independently measured frequency-30 and frequency-32 residuals, and recover actual closed material positions in the same fixed nonzero amplitude window.",
  "ramp_knots": 17,
  "canonical_fit": true,
  "mean_profile_gauge": false,
@@ -106,8 +106,8 @@
   1.396
  ],
  "restore": {
-  "input": "inputs/gc-state-01.npz",
-  "sha": "bf5f674961a992d6c1491fa1282351ce459f7a69c875d45ee48e496de00f7fe6"
+  "input": "inputs/gc-state-00.npz",
+  "sha": "0c2547d53af890c40a15240d0313dadc271309f463b94a9035ff17bff4823b7c"
  },
  "frozen_metric": {
   "parameters": [
@@ -121,5 +121,6 @@
  "amplitude_window": [
   0.015,
   0.05
- ]
+ ],
+ "axisymmetric_metric_base": true
 }

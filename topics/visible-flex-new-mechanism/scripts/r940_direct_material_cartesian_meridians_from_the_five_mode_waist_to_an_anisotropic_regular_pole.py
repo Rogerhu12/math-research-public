@@ -152,6 +152,25 @@ def metric_profiles(ref,x,rho):
  H[~inside,3]=rho[~inside]**2;Hx[~inside,3]=-2*rho[~inside]/ref.cut
  return H,Hx
 
+def frozen_axis(ref,x,rho,fm):
+ pars=np.array(fm['parameters']+[fm['h2']],dtype=float)
+ assert np.isfinite(pars).all()
+ H,Hx=metric_profiles(ref,x,rho);h=H@pars;hx=Hx@pars
+ g=ref.geometry(x,rho);inside=rho<0;polar=~inside
+ kl=np.zeros(len(x));kl[inside]=g['rx'][inside]*hx[inside]/g['r'][inside]
+ kl[polar]=2*fm['h2']*g['cos'][polar]/(ref.cut**2*g['R'][polar])
+ K=np.exp(-2*h)*(g['K']+kl)
+ a2=g['ar']**2
+ a2[inside]-=g['rx'][inside]**2*np.expm1(-2*h[inside])/g['r'][inside]**2
+ arg=-2*h[polar];rel=np.ones_like(arg)
+ np.divide(np.expm1(arg),arg,out=rel,where=arg!=0)
+ a2[polar]+=2*fm['h2']*g['rx'][polar]**2*rel/(ref.cut**2*g['R'][polar]**2)
+ assert np.min(a2)>0
+ a=np.sqrt(a2);n=K/a;ax=np.zeros(len(x));valid=g['r']>0
+ ax[valid]=-g['rx'][valid]*(a[valid]-n[valid])/g['r'][valid]
+ n[~valid]=a[~valid]
+ return a,n,ax,h,K
+
 class GCSystem:
  def __init__(self,cfg,ref,knots,check=False):
   self.cfg=cfg;self.ref=ref;self.knots=knots;self.e=0.
@@ -284,6 +303,14 @@ class GCSystem:
   reg=[maps['A'],maps['M'],.15*maps['Ax'],.15*maps['Mx'],.15*maps['At'],.15*maps['Mt'],maps['N'],.15*maps['Nt'],.15*maps['Nx'],maps['H'],.03*self.KL]
   self.Reg=sp.vstack(reg,format='csr')/np.sqrt(self.nsites)
   self.RegFull=(self.Reg.T@self.Reg).tocsc()
+  self.axis_base=bool(cfg.get('axisymmetric_metric_base'))
+  self.pole_base=1/ref.q
+  if self.axis_base:
+   assert self.frozen_metric and not cfg.get('rational_gauss')
+   aa,nn,axx,hh,kk=frozen_axis(ref,self.x,self.rho,self.frozen_metric)
+   self.base_a=np.repeat(aa,self.na);self.base_n=np.repeat(nn,self.na);self.base_ax=np.repeat(axx,self.na)
+   self.pole_base=np.sqrt(1/ref.q**2+2*self.frozen_metric['h2']*ref.C**2)
+  else:self.base_a=self.ar;self.base_n=self.nref;self.base_ax=self.arp
   self.linear=self.linear_mode()
   unit=self.T0@self.linear
   gg=ref.geometry(self.x,self.rho);A=gg['A'];Ax=gg['Ax'];M=gg['M'];Mx=gg['Mx'];N=gg['N']
@@ -303,8 +330,9 @@ class GCSystem:
  def full(self,z,tangent=False):
   ref=self.ref;u=self.T0@z;nu=z[self.nu]
   if self.frozen_metric:
-   fm=self.frozen_metric;h2=fm['h2'];kap=1/ref.q
-   mu=np.sqrt(kap*kap+nu*nu+2*ref.C**2*h2)-kap
+   fm=self.frozen_metric;h2=fm['h2'];kap=self.pole_base
+   extra=0. if self.axis_base else 2*ref.C**2*h2
+   mu=np.sqrt(kap*kap+nu*nu+extra)-kap
    u[self.a0]=mu;u[self.n0]=mu
    u[self.metric_free]=fm['parameters'];u[self.hi]=h2
    if not tangent:return u
@@ -341,9 +369,9 @@ class GCSystem:
   if jac:u,T=self.full(z,True)
   else:u=self.full(z)
   P=self.maps;d=self.defects;e=self.e
-  a=self.ar+P['A']@u+e*d['A'];ax=self.arp+P['Ax']@u+e*d['Ax'];at=P['At']@u+e*d['At']
+  a=self.base_a+P['A']@u+e*d['A'];ax=self.base_ax+P['Ax']@u+e*d['Ax'];at=P['At']@u+e*d['At']
   m=P['M']@u+e*d['M'];mx=P['Mx']@u+e*d['Mx'];mt=P['Mt']@u+e*d['Mt']
-  n=self.nref+P['N']@u+e*d['N'];nt=P['Nt']@u+e*d['Nt'];h=P['H']@u
+  n=self.base_n+P['N']@u+e*d['N'];nt=P['Nt']@u+e*d['Nt'];h=P['H']@u
   eh=np.exp(-2*h);kb=self.kr+self.KL@u;K=eh*kb;w=np.exp(h)
   f0=self.r*ax+self.v*(a-n)-w*mt
   f1=self.r*mx+2*self.v*m-w*nt
@@ -354,7 +382,7 @@ class GCSystem:
   stats=dict(peak=float(np.max(abs(residual))),rms=float(np.sqrt(np.mean(residual**2))),
              codazzi_peak=float(np.max(abs(residual[:2*self.nsites]))),gauss_peak=float(abs(gs*f2).max()),
              amin=float(a.min()),curvature=float(curv.max()),hmax=float(abs(h).max()),
-             control=float(self.control@z),pole_mean=float(1/self.ref.q+u[self.a0]),pole_anisotropy=float(z[self.nu]))
+             control=float(self.control@z),pole_mean=float(self.pole_base+u[self.a0]),pole_anisotropy=float(z[self.nu]))
   if self.metric_profiles:stats['metric_parameters']=[float(u[j]) for j in self.metric_free]
   cache=(a,m,n,at,mt,nt,h,K,lp,lm)
   if not jac:return residual,stats,cache
@@ -505,6 +533,9 @@ class FrameRecovery:
    D=self.sys.fields[-1][2];pol=self.pol[-1]
    KL=sum(c*p*g['cos']*t**(p-2)/(ref.cut**2*g['R']) for c,p in zip(pol,D.power+2*np.arange(D.np)))
    speed=-ref.cut*np.exp(h);speedp=ref.cut**2*np.exp(h)*hx
+  if self.sys.axis_base:
+   aa,nn,axx,hh,kk=frozen_axis(ref,np.array([0. if pole else t]),np.array([t if pole else -1.]),self.sys.frozen_metric)
+   ar=float(aa[0]);kr=float(kk[0]);KL=0.
   return v,ar,kr,KL,h,r,speed,speedp
 
  def shape(self,t,pole):
@@ -647,10 +678,23 @@ def restore_coefficients(system,cfg):
   if kind=='h' and system.metric_profiles:
    assert old.metric_profiles and oldcfg['metric_profiles']==cfg['metric_profiles']
    newu[sl.start:sl.start+3]=oldu[osl.start:osl.start+3]
+   newu[system.hi]=oldu[old.hi]
    continue
   corr=oldu[osl]-e*oldlin[osl]
   val=OD.evaluate(system.x,system.rho)[0]@corr
   pol=np.zeros(D.np);pol[:min(D.np,OD.np)]=corr[-OD.np:][:D.np]
+  if kind in ['a','n'] and n==0 and (system.axis_base or old.axis_base):
+   def shift(model,x,rho):
+    g=model.ref.geometry(x,rho)
+    if not model.axis_base:return np.zeros(len(x))
+    aa,nn,axx,hh,kk=frozen_axis(model.ref,x,rho,model.frozen_metric)
+    return aa-g['ar'] if kind=='a' else nn-g['K']/g['ar']
+   val+=shift(old,system.x,system.rho)-shift(system,system.x,system.rho)
+   pr=.5*(1-np.cos(np.linspace(0.,pi,81)));px=np.zeros(len(pr))
+   target=OD.evaluate(px,pr)[0]@corr+shift(old,px,pr)-shift(system,px,pr)
+   PB=D.evaluate(px,pr)[0][:,-D.np:].toarray()
+   pol[0]=corr[-OD.np]+old.pole_base-system.pole_base
+   pol[1:]=np.linalg.lstsq(PB[:,1:],target-PB[:,0]*pol[0],rcond=1.e-13)[0]
   A=D.P[0][:,:D.n-D.np].toarray()
   rhs=val-D.P[0][:,-D.np:]@pol
   fit=np.linalg.lstsq(A,rhs,rcond=1.e-13)[0]
@@ -689,6 +733,8 @@ def angular_spectrum(ref):
 def main():
  cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(parents=True,exist_ok=True)
  ref=Reference(cfg)
+ log('RESOURCE_LIMIT',physical_memory_mb=int(os.sysconf('SC_PAGE_SIZE')*os.sysconf('SC_PHYS_PAGES')/1048576),
+     cgroup_memory=Path('/sys/fs/cgroup/memory.max').read_text().strip() if Path('/sys/fs/cgroup/memory.max').exists() else None)
  if cfg.get('spectrum'):angular_spectrum(ref)
  knots=np.unique(np.r_[np.linspace(0.,ref.X,cfg['radial_intervals']+1),
                       *[b+cfg['ramp']*np.linspace(-.5,.5,cfg.get('ramp_knots',13)) for b in ref.breaks],cfg.get('extra_radial_knots',[])])
