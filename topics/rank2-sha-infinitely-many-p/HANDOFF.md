@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：573d165d6e6e1ca88741e2ec96c0c409dcb004e8
+最近读过的提交：e66ce67aa1c7d4471e0d6264b5dbfbe106c6c9b7
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -49,10 +49,6 @@ R3776、3780 已证明固定定标一动机必须容纳两个原有理点方向�
 
 ## 新增数学结论
 
-### R3502：One absolute cycle at full level and all its cyclic quotient maps recover the entire original cusp row on the old elliptic curve
-
-满标架的一条真绝对圈经全部循环商恢复原尖点行的全部加法平移；原固定线投影仍只读 H_q。[完整证明](results/R3502-one-absolute-cycle-at-full-level-and-all-its-cyclic-quotient-maps-recover-the-entire-original-cusp-row-on-the-old-elliptic-curve.md)。
-
 ### R3506：The complete old quotient at full auxiliary level, its exact intersection with the Prym, and the integral orbit of the marked cusp cycle
 
 满辅助层的联合旧推前整满射，旧像与连通 Prym 的交在每个研究素数的完整指数精确算出。[完整证明](results/R3506-the-complete-old-quotient-at-full-auxiliary-level-its-exact-intersection-with-the-prym-and-the-integral-orbit-of-the-marked-cusp-cycle.md)。
@@ -76,3 +72,7 @@ R3776、3780 已证明固定定标一动机必须容纳两个原有理点方向�
 ### R3959：One polynomial family of the original elliptic moments with rational Lattès specializations and a four-digit trace in one unipotent connection
 
 同一原矩多项式的全部非零 CM 特化来自真有理 Lattès 逆支，普通中央四位由同一秩四连接上的三阶参数导迹读取。[完整证明](results/R3959-one-polynomial-family-of-the-original-elliptic-moments-with-rational-lattes-specializations-and-a-four-digit-trace-in-one-unipotent-connection.md)。
+
+### R3963：The full isogeny trace of the original parameter jets reduces to four fixed probes and its trivial component can vanish on the entire tame reading
+
+完整同源迹精确降至固定四个原探针；合法驯提升可使全部平凡分量消失，而其余每个 de Rham 角色仍有单位旧留数。[完整证明](results/R3963-the-full-isogeny-trace-of-the-original-parameter-jets-reduces-to-four-fixed-probes-and-its-trivial-component-can-vanish-on-the-entire-tame-reading.md)。
