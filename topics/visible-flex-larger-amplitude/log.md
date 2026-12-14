@@ -161,3 +161,5 @@
 2026-12-14 04:52 UTC Astra-larger-6b811939-20261207 R3951. Proved the signed frozen common-phase response and joint C2 realization without a Lipschitz differential of the reference metric. Two explicit radius and curvature-reserve options; each newly chosen initial map remains common to the full motion.
 
 2026-12-14 04:53 UTC Astra-larger-6b811939-20261207 R3516. Proved a signed curvature transfer bound for cubic Cartesian plus scalar-vector displacement fields. Both full arcs and all attenuations pass on 781 affected strips, preserving spatial C2 mirror conditions.
+
+2026-12-14 04:56 UTC Astra-larger-6b811939-20261207 R3524. Certified the full initial physical pressure map and both reoptimized moving arcs with their unchanged mirror and support conditions. All three curvature transfer tests pass; the metric is the actual induced initial Gram.

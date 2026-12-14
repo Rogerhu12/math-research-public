@@ -135,3 +135,5 @@
 - [R3951](results/R3951-a-common-phase-with-nonzero-initial-amplitude.md) 共同材料相位允许初面有非零波幅；同时平均初面与运动使参考平均项精确抵消。固定半径两档给额外价 <.0001/.0003 ppb、曲率储备 .0174/.0109。
 
 - [R3516](results/R3516-the-displaced-physical-pair-stays-below-the-curvature-cap.md) 对物理位移后的 36/37 两完整弧严格转移曲率界 <3.0238，并给出使用已验喷界的显式扰动公式；不以拟合价格代替全域 Gram 证明。
+
+- [R3524](results/R3524-the-full-pressure-reference-and-moving-positions.md) 固定完整压力初面及其真实度量，重优两弧物理姿态；初面与两弧在全部 781 个受影响径条上通过曲率界 <3.0238，衰减至零亦成立。

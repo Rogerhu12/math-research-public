@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: aece48e92e5f29620d05766969e1ff61d1c56fed
+Latest README comparison: 1967c2c49c86d035e37cd923964e677a06616974
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -31,3 +31,5 @@ Latest README comparison: aece48e92e5f29620d05766969e1ff61d1c56fed
 [R3951](results/R3951-a-common-phase-with-nonzero-initial-amplitude.md) 共同材料相位允许初面有非零波幅；同时平均初面与运动使参考平均项精确抵消。固定半径两档给额外价 <.0001/.0003 ppb、曲率储备 .0174/.0109。
 
 [R3516](results/R3516-the-displaced-physical-pair-stays-below-the-curvature-cap.md) 对物理位移后的 36/37 两完整弧严格转移曲率界 <3.0238，并给出使用已验喷界的显式扰动公式；不以拟合价格代替全域 Gram 证明。
+
+[R3524](results/R3524-the-full-pressure-reference-and-moving-positions.md) 固定完整压力初面及其真实度量，重优两弧物理姿态；初面与两弧在全部 781 个受影响径条上通过曲率界 <3.0238，衰减至零亦成立。
