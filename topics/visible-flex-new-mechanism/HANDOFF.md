@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：d0c7227b066d42065dc5b3abfdcb71eae81dd8ed。
+最近已读公开根与本题 README 的提交：721b2d9fcb780d70046e06e06bbb46ce13bb94ce。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -52,4 +52,4 @@
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
-[长臂双K恒](results/R940-both-Gauss-curvature-masses-and-all-parallel-volumes-are-fixed-on-the-long-arm-sphere.md) [整帽展至5.90](results/R940-complete-round-sleeves-from-590-and-two-variable-width-plates-leave-one-disk-to-fill-on-the-long-arm-sphere.md)，精确盘>31，K负19.5正19.5+4π，A/M/V与面积形式恒，管>1、D₀<9.9304、材>3.052、像>.487。续补盘。
+[内返需改初靶](results/R940-a-geodesic-frame-bound-requires-a-new-inner-return-metric-on-the-long-arm-sphere.md) 长臂原初内片x=4.29保三距的任补20 ppm已排。改5.80入射和新真返度量。 [长臂双K恒](results/R940-both-Gauss-curvature-masses-and-all-parallel-volumes-are-fixed-on-the-long-arm-sphere.md) [整帽展至5.90](results/R940-complete-round-sleeves-from-590-and-two-variable-width-plates-leave-one-disk-to-fill-on-the-long-arm-sphere.md)，精确盘>31，K负19.5正19.5+4π，A/M/V与面积形式恒，管>1、D₀<9.9304、材>3.052、像>.487。

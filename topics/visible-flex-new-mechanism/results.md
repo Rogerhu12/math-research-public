@@ -336,3 +336,5 @@
 - R940 已证明 [十六层五姿全材1 ppm](results/R940-all-five-sixteen-level-spheres-pass-one-ppm-on-the-whole-material-domain.md) 无局补327222面板全部过，单一光滑靶、同姿管>.10000937D₀及材>.30019212D₀；末姿可微放使像正。原五姿下限>.91277093 ppm。缺中间时与冻结精化。
 
 - R940 已证明 [滚动弧的内禀振子](results/R940-positive-area-of-rolling-contacts-forces-an-intrinsic-harmonic-oscillator-on-a-geodesic.md) 厚C¹,¹等距姿有严格|r²K|<1，正面积非反径多足即迫测地线上 f=K/(1−r²K) 满足 r²f″+f=0。可测弧族足够。
+
+- 已证明 [内返需改初靶](results/R940-a-geodesic-frame-bound-requires-a-new-inner-return-metric-on-the-long-arm-sphere.md) 长臂原初内片x=4.29保三距的任补20 ppm已排。改5.80入射和新真返度量。 [长臂双K恒](results/R940-both-Gauss-curvature-masses-and-all-parallel-volumes-are-fixed-on-the-long-arm-sphere.md) [整帽展至5.90](results/R940-complete-round-sleeves-from-590-and-two-variable-width-plates-leave-one-disk-to-fill-on-the-long-arm-sphere.md)，精确盘>31，K负19.5正19.5+4π，A/M/V与面积形式恒，管>1、D₀<9.9304、材>3.052、像>.487。
