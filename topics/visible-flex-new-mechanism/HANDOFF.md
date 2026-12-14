@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：fee26bb9afa26242962a251f2b1afe6a3951a801。
+最近已读公开根与本题 README 的提交：8d1475e1a44ea0bd93184aa3ebe18c2282000b26。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -45,5 +45,4 @@
 
 [无半转的整频真闭球](results/R940-all-integral-waist-harmonics-and-the-automatic-first-mode-return-without-a-half-turn.md)。正腰单负带多共振允许全整数。极盘首谐双回返，余外力消去后周期标架迫首谐外力为零。仍需合适大幅背景。 续二三混模。
 
-[一竖镜真物求解与旧结果](notes/R940-a-single-vertical-mirror-and-the-second-and-third-modes-on-a-whole-sphere.md) 双镜整物已得细网标比.30316、焦1.036、误59747 ppm。续角二三混模、双极横移。
-
+[一竖镜真物求解与旧结果](notes/R940-a-single-vertical-mirror-and-the-second-and-third-modes-on-a-whole-sphere.md) 双镜整物已得细网标比.30316、焦1.036、误59747 ppm。二三混模三转试算抑半转后焦1.104、误115401 ppm，续真单负带及2π/5竖弦。

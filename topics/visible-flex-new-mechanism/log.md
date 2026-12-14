@@ -233,3 +233,5 @@
 
 - 2026-12-14 05:01:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/one-meridian-mirror-and-two-integral-polar-modes.yml 运行整球去半转的二三模连续求解。旧D入口转同名数值笔记，续整域。
 - 2026-12-14 05:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 C。改 .github/workflows/physical-parallels-on-the-three-mirror-sphere.yml，子午分块四次样条求整时系数，保双极与赤道二喷。
+
+- 2026-12-14 05:04:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。三转整球去半转横漂代价仍大，续单负带和五分之一圈真弦。

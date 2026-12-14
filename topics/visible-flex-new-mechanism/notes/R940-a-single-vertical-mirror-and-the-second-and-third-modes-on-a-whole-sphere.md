@@ -11,6 +11,19 @@ with $w_j\sim t^j$ and $u_j\sim\alpha'(0)jt^{j+1}/(j+1)$. The first two $p_j$ se
 
 Use four evenly spaced labels starting at the vertical mirror. Add the two fixed poles with equal weight. Vary their total fraction and minimize the weighted sum of squared distances over orthogonal transformations and translations for each sign independently. The implemented three-by-three eigenvalue test is for this marked lower bound. It does not certify a nontrivial change of unmarked image. A positive last script argument targets horizontal displacement between the two diametric centers on a parallel, to test departures from half-turn symmetry.
 
+
+## First full positions
+
+[Run 49216386872](https://github.com/Rogerhu12/math-research-public/actions/runs/49216386872), job 151407684660, [script at launch](https://github.com/Rogerhu12/math-research-public/blob/18e04aa8043e842bb85c05cf591b5bb6a86b59bc/topics/visible-flex-new-mechanism/scripts/r940_two_and_three_on_a_whole_sphere_with_only_one_fixed_meridian.py). The initial reference on each half has three curvature transitions. The unpenalized solve returned near half-turn symmetry, while the other two retained a visible horizontal separation of the two diametric centers. That separation divided by two and maximized over sampled latitudes is the third column. The mark estimates use a sampled radius upper proxy for the half diameter. The figures are on the finer grid at target $3.025$.
+
+| Parameters | Mark ratio | Center split | Focal | Gram ppm | Final state SHA-256 |
+|---|---:|---:|---:|---:|---|
+| 1 17 8 28 -1 | 0.302966 | 0.000050 | 1.07315 | 72434.15 | 94926d71530cb4fc316bf8112ec24ffa03fdee16dd090895cb8eb1572591efd3 |
+| 1 17 8 28 1 | 0.303217 | 0.231116 | 1.10434 | 115400.71 | 337aba9801db90e11395a17fd492b874ce651b1b1ff0820080e43e60faf5a608 |
+| 2 17 8 28 1 | 0.302040 | 0.213244 | 1.13664 | 81856.87 | ce7aa8f5524791ca7145ba3b16818b1fc796d30fd4cb5279211353677efa6f66 |
+
+All three final positions fail the focal and common Gram tests. The two forced displacements are far from their maxima on the marked latitude itself, indicating that the quarter cycle need not exploit the third mode. A better alternative tests a $2\pi/5$ shift on a vertical chord at a noncentral latitude.
+
 ## Prior D results and experiments
 
 [整平行圈的三角位最优靶](../results/R940-three-angles-sharply-determine-the-best-rotational-metric-of-a-whole-parallel-and-a-regular-unit-tangent-sphere.md)。单位切向直接定整球，免法经图。每纬三角位置确定最佳旋转靶，真光滑嵌球可必需三点；锁真角长时两点有显式式。 续整球真物。
