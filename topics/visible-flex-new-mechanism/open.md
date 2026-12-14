@@ -11,9 +11,9 @@
 
 [C3静态分支](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：真弦.072/.495165ppm；下一实际.073/1.57435ppm，仍缺宏幅、同g收敛与真换像。
 
-[宏幅首姿旋转靶实际修形](notes/R940-a-macro-initial-sphere-and-its-actual-orbits-for-a-rotational-metric.md)：固定弦 .896484761、R=.29866，5850真位置系数经内侧曲率门25步使密网缺陷 .796575→.615661，总位移 .024654；焦 .99993174、半径1.49328824。续同尺度实际修形，并检验真测地图新输入。误差非ppm、q/Q自由，未给固定g或换像族。
+[宏幅首姿旋转靶](notes/R940-a-macro-initial-sphere-and-its-actual-orbits-for-a-rotational-metric.md)：固定弦 .896484761、R=.29866，5850系数真更新使缺陷 .796575→.615661（非ppm），位移 .024654。继续全向量曲率锥；另接D205真首姿与真测地图。q/Q自由，未有固定g换像族。
 
-[固定真实均值与宏幅首姿](notes/R940-fixed-physical-mean-metrics-and-the-actual-macro-initial-sphere.md)：同570等权真Gram靶、40→80角基精确六喷延拓，14783系数18步使训练密网90.1718→86.2335 ppm；新640×9网89.4025 ppm但焦.99999475未过.99995余量门。继续全向量曲率锥及新热点取样，不算合格面；尚缺全时族、全域1ppm与冻结精化收敛。
+[固定真实均值首姿](notes/R940-fixed-physical-mean-metrics-and-the-actual-macro-initial-sphere.md)：同570真Gram均值g，14783系数密网86.2335ppm，新网89.4025ppm且焦门失败。已将640×9网纳入可分离真六喷及完整曲率锥，另800×11网验。未有全时1ppm或冻结精化收敛。
 
 [三GC缺陷到实际度量与曲率](results/R940-three-gauss-codazzi-defects-control-the-actual-polar-metric-and-curvature.md)：正则极点带权双积分无指数损失，含全部Codazzi、Gauss及实际腰修正；须包全域残差和角一导，尚无候选严界。
 
