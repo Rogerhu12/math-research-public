@@ -175,3 +175,5 @@
 - 2026-12-14 08:02:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。用 .github/workflows/angular-projection-at-seventeen-spheres.yml 把交弦联优的72姿系数写成真位置多项式，在同一空间格同时核86仿射、56三次的同一靶张量，先过全时热点和极格。
 
 - 2026-12-14 08:06:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [各向线性流保整管](results/R940-an-anisotropic-linear-flow-gives-a-larger-position-and-normal-window-on-all-142-links.md)。原142全时位置差≤.0054、单位法差≤.054，曲率过则全管过。只控到旧像的距离可放至.0002174。 续全域位置和曲率。
+
+- 2026-12-14 08:05:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 从已登记幅.04的完整第9闭球继续，角频提升到56并补独立径向峰，沿三条原有光滑g剖面搜索更大真实幅度。实际位置度量、二喷闭合与主率同时核；这条允许g搜索的延拓不充作固定g收敛序列。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
