@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: dc6f41991b83b51caeb02b0f8fc440510d202cbf
+Latest README comparison: 8aa1d9bb092658678efe26f1a3226ec1a5a1384b
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -21,3 +21,5 @@ Latest README comparison: dc6f41991b83b51caeb02b0f8fc440510d202cbf
 [R3719](results/R3719-sixteen-strict-decreases-on-the-original-b-motion.md) 原 B 增至十六次全程严格下降，.42720889990195512<M<.444445 ppb，固定初面、度量与全部时间，保全部几何、既有准确弧和指定姿势。
 
 [R3325](results/R3325-two-approximation-degrees-on-the-same-clocks.md) R2698 初面 W13 第13片外全程界收紧到 1.060 ppb，十五个保留肩 <.965860，21片 <1.053136，保持同一实际运动与全部几何。
+
+[R3887](results/R3887-vanishing-radius-and-smaller-curvature-reserve.md) 在固定钟让平均半径连续趋零，保同一初面；法向高度上限 3.4 或 3.6 nm，曲率储备分别 .0105 或 .0109，额外价格 <.0006 ppb。
