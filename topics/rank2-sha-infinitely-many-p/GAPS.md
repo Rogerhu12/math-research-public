@@ -13,11 +13,13 @@ R3740、3744、3748、3752、3756–64 已将三条七幂塔的整个通常群�
 
 R3325、3329 对[原二阶符号的完整分布](notes/2026-12-14-a-uniform-total-variation-rate-for-the-complete-original-symbol-law-with-no-bound-on-the-primary-lengths.md)给一致全变差速度 $(\log\log X)^{3/2}/\sqrt{\log X}$，不需约束任何 $t_p$。须独立证明有限主部素数支撑无限。
 
-R3438、3450 的[两个固定秩零源](notes/2026-12-14-a-moving-addition-formula-for-the-two-rank-zero-cm-sources-and-the-complete-differential-product-module-of-the-original-rank-two-function.md)在真实旧极投影下给 $K(X-Y)G_{225}(z+Y)$，$K$ 是秩零 $E_{810000}$ 的固定加法核。R3844 在非实 CM 单位图 $(Z,\omega Z)$ 上用 $\det_{\mathbf Z}(x,\omega x)=Nx$ 精确重建完整原素导子模符号。R3442、3446 已给真正固定矩阵及原始二阶读数的整饱和格，尚须越过同一 $H_q$ 因子的重复。
+R3438、3450 的两个固定秩零源在真旧极投影下给 $K(X-Y)G_{225}(z+Y)$。R3454 可在精确行列式商中消去两两极点；R3333 则证明原始核矩阵在一维与平衡 CM 指标上的分母高度分别至少为 $m^{3-\varepsilon}$ 与 $m^{5/2-\varepsilon}$，不能为这些未取商矩阵使用二次高度。R3458 在每个真范数壳上有高度 $O(m\log m)$ 的非零小子式，仍须控制回到整个原符号时的求和抵消。
 
-R3788 给 $89$ 处原二阶符号的单位锚。R3800 的真模参数纤维提供原两方向的固定整数倍。R3836、3840 把同一有理 Betti 周期化为两椭圆 Dedekind 因子和相对 Gersten 符号，绝对 étale Chern 在该无穷小特化为零。R3848 的真余维一边界保原两个有理点类仍可有任意大的 Kummer 群，须证明这些非无穷小路径与原点切导之间的整比较。固定解析比例尚未统一 $c_p$。
+R3466 以平方根大小真尖点写出完整原二阶量，整矩阵末二个 Smith 因子准确为 $\gcd(n,2H_q)$ 与 $n^2/\gcd(n,2H_q)$。R3470 说明全部平方自由 Euler 范数相容本身允许任意原始素层种子。R3474 的[真实双素数表](notes/2026-12-14-the-actual-two-prime-cusp-table-and-its-complete-euler-primitive-have-maximal-tensor-rank-at-all-sufficiently-large-secondary-prime-conductors.md)及其完整 primitive 在特征零满秩，并在无界研究素数处保留满秩。R3478 的[两个真混合角](notes/2026-12-14-two-genuine-mixed-tame-angular-readings-recover-one-derived-euler-face-of-the-whole-original-symbol-including-the-identity-frobenius-branch.md)在原恒等 Frobenius 支回收单位乘 $([h]^{-1}-[h])\Theta_q$；其旧三阶正是原 $H_q$ 的单位倍数。须独立证明这个指定分次非零，不能用其他旧角色或更高阶的秩代替。
 
-R3867、3871 以指定 Weber 零读取原中心及原 $X^2$ 系数。R3883、3887、3891、3895、3899 算出原零与 Euler 删源零的非阿贝尔域、精确距离及互素局部分歧，这些结论在 $[X^2]C_p=0$ 时仍成立。已改查同一未平移源的跨素数四阶差分，须取得对原二阶系数的新约束。
+R3856、3860 在同一普通 Poincaré 家族保留原两个 Kummer 方向。R3864、3868 的整个秩零 deck 矩阵可逆，但反对角上的交换子全落在核因子，原商的相位为一。R3872 的[真实相对边界](notes/2026-12-14-a-nontrivial-relative-poincare-boundary-arbitrarily-close-to-the-analytic-origin-with-the-entire-native-unit-wedge-on-a-positive-density-branch.md)能在原单位楔分支逼近原点；归一后的幅值仍是原中心。R3876 用固定原有理点的有限多个真倍点上的一个当地 Kummer 类逐位读出 $H_q$。须给出这一个原读数的独立非零，或将局部比例统一为固定非零有理数。
+
+R3903、3907 的同一未平移源产生单一普通级数，其共同分母的多项式指数恰是全部成功普通中央阶的缺额和。R3911 给一对真正整数 Frobenius 和，兼顾固定复周期与原中心的普通精度；R3919 以两个真低权列去掉整个主阶额外成本。R3923 的[最小正坐标](notes/2026-12-14-the-exact-first-exponential-saving-in-the-minimum-positive-ordinary-test-from-the-true-local-residues-and-the-full-adjacent-column-lattice.md)进一步准确给出首个指数节省 $\sum_{d_p<4}(4-d_p)\log p/(4p)$。仍须独立证明成功素支撑无限；正性、尾列的当地饱和及有限次首项节省尚不够。
 
 R3317、3321 对每个良素导子都取 $M_q$ 为 $q-1$ 去固定坏集，$J_q=M_q/\gcd(M_q,H_q)$。[惰性导子律](notes/2026-12-13-an-exact-law-for-the-untrimmed-tame-symbol-at-inert-conductors-and-an-identity-between-its-densities-and-those-at-fully-split-conductors.md) $\Pr(p^k\mid J_q)=(1+p^{-2})(1-p^{-5})^{-1}p^{-t_p-k}$，$t_p$ 为整个通常长度。已知 $J_q/\mathrm{rad}(J_q)$ 极限分布的支撑由且仅由有限主部素数生成。须证明该支撑不能有限生成。R3776、3780 表明，拟统一 $c_p$ 的定标一动机须包含原有理点的两个方向；有限列 Steinberg 辅助商及环类域上的除点均不能代替。
 
