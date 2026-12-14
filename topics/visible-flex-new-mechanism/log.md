@@ -483,3 +483,5 @@
 - 2026-12-14 14:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [只改两个余格的径向自由喷](scripts/r940_two_cell_supported_radial_jets_in_the_sixteen_region_motion.py)。继承十六区原系数，在59角74和77各加整格边界零二喷的实位置，再核真度量及焦、位移。
 
 - 2026-12-14 14:14:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 从真实傅里叶位置的完整角平均严格消去子午度量零模，已列完整链式Jacobian与腰/极正规性；用于放开静态输入搜索，不作为固定g精化或整族达标。
+
+- 2026-12-14 14:14:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 对真实C2位置用完整角平均gxx代替九个静态剖面，链式求导并核对正交积分，保留.071/.072实位割线和细网曲率门，向.073续；属换输入搜索。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。

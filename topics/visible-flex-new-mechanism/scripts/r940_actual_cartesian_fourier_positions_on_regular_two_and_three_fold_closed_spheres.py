@@ -96,7 +96,7 @@ class Cartesian:
   self.nfull=size;self.free=np.setdiff1d(np.arange(size),self.fixed);self.npos=len(self.free)
   self.fixedfull=np.zeros(size);self.fixedfull[self.fixed]=self.fixedvalues
   HH,_=base.metric_profiles(ref,self.x,self.rho)
-  self.H=np.repeat(HH,self.nt,axis=0);self.nmetric=0 if cfg.get('fixed_metric') is not None else self.H.shape[1]
+  self.H=np.repeat(HH,self.nt,axis=0);self.nmetric=0 if cfg.get('fixed_metric') is not None or cfg.get('free_meridian_average') else self.H.shape[1]
   self.nz=self.npos+self.nmetric
   g=ref.geometry(self.x,self.rho);self.r=np.repeat(g['r'],self.nt)
   assert np.min(self.r)>0
@@ -128,7 +128,25 @@ class Cartesian:
  def full(self,z):
   c=self.fixedfull.copy();c[self.free]=z[:self.npos];return c
  def pars(self,z):
+  if self.cfg.get('free_meridian_average'):return np.zeros(self.H.shape[1])
   return np.asarray(self.cfg['fixed_metric'],float) if self.nmetric==0 else z[self.npos:]
+
+ def meridian_mean(self,z,jac=False):
+  c=self.full(z);q=np.zeros(self.nr);blocks=[]
+  background=None if self.reference_jets is None else self.reference_jets[1,0].reshape(self.nr,self.nt,3)[:,0,:]
+  for kind,n,D,sl in self.fields:
+   p=np.asarray(D.P[1]@c[sl]).ravel()
+   factor=(1. if n==0 else .5) if kind=='z' else (1. if kind=='w' else .5)
+   if background is not None and n==0:
+    if kind=='u':p=p+np.sqrt(2)*background[:,0]
+    elif kind=='w':p=p+background[:,0]
+    elif kind=='z':p=p+background[:,2]
+   q+=factor*p*p
+   if jac:blocks.append(diag(2*factor*p)@D.P[1])
+  assert np.min(q)>0 and np.isfinite(q).all()
+  if not jac:return q
+  return q,sp.hstack(blocks,format='csr')[:,self.free]
+
  def angular_components(self,kind,n,d):
   key=(kind,n,d)
   if key in self.ang:return self.ang[key]
@@ -191,6 +209,8 @@ class Cartesian:
 
  def metric(self,z,jac=False,need_curvature=True):
   jets=self.jets(z);F=jets[0,0];Fx=jets[1,0];Ft=jets[0,1];pars=self.pars(z);h=self.H@pars
+  if self.cfg.get('free_meridian_average'):
+   qmean=self.meridian_mean(z);h=.5*np.log(np.repeat(qmean,self.nt))
   em=np.exp(-h);R=self.r
   A=np.sum(Fx*Fx,axis=1);B=np.sum(Fx*Ft,axis=1)/R;C=np.sum(Ft*Ft,axis=1)/R**2
   aa=A*em**2-1;bb=B*em;cc=C-1
@@ -202,7 +222,8 @@ class Cartesian:
   stats=dict(metric_peak=float(defect[imax]),metric_rms=float(np.sqrt(np.mean(rr*rr))),
       metric_site=[float(self.x[imax//self.nt]),float(self.rho[imax//self.nt]),float(self.theta[imax%self.nt])],
       min_metric_determinant=float(det.min()),hmax=float(abs(h).max()),radius=radius,
-      chord=self.chord(z),metric_parameters=pars.tolist(),waist_jet_defect=self.waist_defect(z),
+      chord=self.chord(z),metric_parameters=None if self.cfg.get('free_meridian_average') else pars.tolist(),
+      metric_model='full physical angular mean' if self.cfg.get('free_meridian_average') else 'profile parameters',waist_jet_defect=self.waist_defect(z),
       pole_curvatures=[pk1,pk2])
   context=dict(jets=jets,h=h,A=A,B=B,C=C,det=det)
   if need_curvature:
@@ -221,6 +242,12 @@ class Cartesian:
   J0=sum((diag(2*em**2*Fx[:,j])@DPx[j] for j in range(3)),sp.csr_matrix((self.ns,self.npos)))
   J1=sum((diag(np.sqrt(2)*em/R*Ft[:,j])@DPx[j]+diag(np.sqrt(2)*em/R*Fx[:,j])@DPt[j] for j in range(3)),sp.csr_matrix((self.ns,self.npos)))
   J2=sum((diag(2/R**2*Ft[:,j])@DPt[j] for j in range(3)),sp.csr_matrix((self.ns,self.npos)))
+  if self.cfg.get('free_meridian_average'):
+   qmean,Dq=self.meridian_mean(z,True)
+   Dq=sp.kron(Dq,sp.csr_matrix(np.ones((self.nt,1))),format='csr')
+   iq=1./np.repeat(qmean,self.nt)
+   J0-=diag((aa+1)*iq)@Dq
+   J1-=diag(.5*np.sqrt(2)*bb*iq)@Dq
   if self.nmetric:
    J0=sp.hstack([J0,sp.csr_matrix(-2*(aa+1)[:,None]*self.H)],format='csr')
    J1=sp.hstack([J1,sp.csr_matrix(-np.sqrt(2)*bb[:,None]*self.H)],format='csr')
@@ -336,6 +363,7 @@ def fit_original(model,cfg,out):
  pars=oldu[old.metric_free+[old.hi]]
  assert len(pars)==model.H.shape[1]
  if model.nmetric:z=np.r_[c[model.free],pars]
+ elif cfg.get('free_meridian_average'):z=c[model.free]
  else:
   assert np.max(abs(pars-np.asarray(cfg['fixed_metric'])))<1.e-12
   z=c[model.free]
@@ -357,6 +385,13 @@ def pole_penalty(model,z,soft):
  return sp.csr_matrix(np.asarray(rows).reshape(-1,model.nz)),np.asarray(res)
 def checks(model,z):
  rr,stats,ctx,J=model.metric(z,True)
+ if model.cfg.get('free_meridian_average'):
+  weights=np.ones(model.nt);weights[[0,-1]]=.5;weights/=model.nt-1
+  sampled=ctx['A'].reshape(model.nr,model.nt)@weights
+  exact=model.meridian_mean(z)
+  discrepancy=float(abs(sampled-exact).max())
+  log('CART_MERIDIAN_METRIC',minimum=float(exact.min()),maximum=float(exact.max()),fourier_average_discrepancy=discrepancy)
+  assert discrepancy<2.e-12*max(1.,float(exact.max()))
  d=np.sin(.137*np.arange(model.nz));d/=max(1.,float(abs(J@d).max()))
  rows=np.argsort(ctx['kk'])[-19:];CJ,ck=model.curvature_jacobian(z,ctx,rows)
  d/=max(1.,float(abs(CJ@d).max()))
@@ -449,6 +484,7 @@ def solve(model,z,target,stage,out):
  return z,stats,accepted
 def main():
  cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(parents=True,exist_ok=True)
+ assert not(cfg.get('free_meridian_average') and cfg.get('fixed_metric') is not None)
  ref=Reference(cfg)
  prepare_frozen_position_background(ref,cfg)
  log('CART_RESOURCE',physical_memory_mb=int(os.sysconf('SC_PAGE_SIZE')*os.sysconf('SC_PHYS_PAGES')/1048576),
@@ -460,6 +496,8 @@ def main():
   assert cfg['position_harmonics']==oldcfg['position_harmonics'] and cfg['pole_terms']==oldcfg['pole_terms']
   for key in ['fundamental_mode','reference_position_base','frozen_axis_position_base','extra_metric_degrees','fixed_metric']:assert cfg.get(key)==oldcfg.get(key)
   model=Cartesian(cfg,ref,knots);z=rd['z']
+  if cfg.get('free_meridian_average'):z=z[:model.npos]
+  else:assert not oldcfg.get('free_meridian_average')
   assert z.shape==(model.nz,)
  else:
   seed=np.load(cfg['seed_state'],allow_pickle=False)

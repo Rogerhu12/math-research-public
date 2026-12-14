@@ -52,7 +52,7 @@ jobs:
           from pathlib import Path
           class NoRedirect(urllib.request.HTTPRedirectHandler):
            def redirect_request(self,*args,**kwargs):return None
-          specs=json.loads(r'''[{"archive":16762940734,"sha":"5a434cfe0c6c00558e354af71c98df760a5aa68eeb4569ba8739ebe319c61da5","files":[{"name":"cart-state-00.npz","sha":"dad01886191b35e2f0792fc4110c29327e7ff01c45c4f1785b7540cb24b9ae03"}]}]''')
+          specs=json.loads(r'''[{"archive":16752798178,"sha":"54650bed14ab19910ebefaaf1bb4b1be02d6c52722a45bbc6d963e76fdf9eedc","files":[{"name":"gc-state-01.npz","sha":"08bde1e13f60f1356fbe0c2e941c28da67fcb2995e23a37c62a7866f5a2de59f"},{"name":"gc-positions-01.npz","sha":"3f7153a7ce7479b7c241bd74a8e3df002fa2cc1be18ce0d57a20fca24c289ebf"},{"name":"gc-state-00.npz","sha":"0ffec8ac47cc1ac31955a7979e1a70d02d5faefe2026ae67ff20a2f4aa9005d3"},{"name":"gc-positions-00.npz","sha":"e09a2afa1e30c2c8fa127b1a04535763db7d5e5a21451a16f9462605be12dd53"}]}]''')
           dest=Path('inputs');dest.mkdir(exist_ok=True)
           for spec in specs:
            api='https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/'+str(spec['archive'])+'/zip'
