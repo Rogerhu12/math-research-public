@@ -1,8 +1,8 @@
-name: Add physical quarter clocks where knot interpolation loses focus
+name: Backtrack in the physical coordinates using all clock maxima
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_refine_the_coupled_real_motion_at_internal_quarter_clocks_while_keeping_the_exact_target.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_full_link_backtracking_on_the_coupled_physical_position_updates_with_a_realized_target.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -58,7 +58,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_refine_the_coupled_real_motion_at_internal_quarter_clocks_while_keeping_the_exact_target.py
+            /topics/visible-flex-new-mechanism/scripts/r940_full_link_backtracking_on_the_coupled_physical_position_updates_with_a_realized_target.py
             /topics/visible-flex-new-mechanism/scripts/r940_fix_the_log_determinant_center_of_the_quarter_clocks_on_the_eleven_region_quartic_motion.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
@@ -187,24 +187,17 @@ jobs:
           echo 'b9763598efb4ccfcac010cfd2645307a6b3a051b795b00fa90bc0cf040a66467  seed.zip' | sha256sum -c -
           unzip -p seed.zip 'target-surface.npz' > target-surface.npz
           echo 'ead5c62fe0d8f9b052c647f18f7849b5b701035d3f17cae8f0d5b81dcb6b98e6  target-surface.npz' | sha256sum -c -
-          for delay in 0 10 30 90; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16807763912/zip" > seed.zip; then break; fi
-          done
-          echo '01ad2ecbef8f38e4afc0caf0d3415647ca620cc171240b8876dc049488d8c5da  seed.zip' | sha256sum -c -
-          unzip -p seed.zip 'fixed-motion.npz' > preceding.npz
-          echo '99c6d65f237794ee3c1a8ada3bb234c980223336102838df82d9ff741e5c14ff  preceding.npz' | sha256sum -c -
-      - name: Insert internal position controls and check both refined meshes
+      - name: Solve coupled angular and meridian constraints at the continuously remeasured clocks
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           export PYTHONPATH=$PWD/projection/topics/visible-flex-new-mechanism/scripts:$PWD/topics/visible-flex-new-mechanism/scripts
-          program=active/topics/visible-flex-new-mechanism/scripts/r940_refine_the_coupled_real_motion_at_internal_quarter_clocks_while_keeping_the_exact_target.py
+          program=active/topics/visible-flex-new-mechanism/scripts/r940_full_link_backtracking_on_the_coupled_physical_position_updates_with_a_realized_target.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 960 8 4 76.
+          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 720 5 4 77. 18
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: corrected-quarter-motion-to-the-induced-comparison
-          path: fixed-motion.npz
+          name: joint-physical-clocks-induced-metric
+          path: multi-knot.npz
           retention-days: 14
           if-no-files-found: error
