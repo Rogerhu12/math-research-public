@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：5f7077d0779a3f608790c200579c5c87e75ed1fc
+最近读过的提交：38fdceb3a4e2946c27af25b9b104e26d53738a4f
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -30,13 +30,9 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 ## 执行状态
 
-数学计算只用公开仓库 Actions。运行环境可用时至少每小时实际 pull；每次 pull 后核根与课题 README，只读变更差异并登记提交。每条结论立即独立推送；非快进即 pull --rebase 重推。第六次终端断线11:43–13:28 UTC已恢复并重建部分克隆，13:29:48实际pull至aae898b9bcb95a2d9acf8478ba4b0d9994473e29；随后各原生登记继续pull，断线前最后所核为9e48a88f92638f1bd89d8e6aafa1f3bf16a2c278，R4388已推72d01f05c0e0f74b4164c7e41c4e22f6667ba268。第七次终端自13:50 UTC离线，继续API逐头核两README、expected-head快进保存和证明；API检查不冒充实际pull。两README blob仍为已读版本；最近所读提交见首行，恢复即实际pull补核。
+数学计算只用公开仓库 Actions。环境可用时至少每小时实际 pull，逐次比较两 README，只读差异；每条结论独立推送，非快进即 pull --rebase 重推。当前终端再次离线，继续证明并用可用集成按最新头快进保存小文本；API核对不称实际pull。既有只读源同步workflow已增每小时触发，实际运行与本地环境恢复分别核实。最近读过的提交只记首行。
 
 ## 新增数学结论
-
-### R4563：One fixed prime-to-study CM division tower recovers both original Fermat derivatives at a positive upper proportion of inert primes
-
-从R4559真部分分式和输出固定的真实tame核迹，构造Q_M(B_b)精确杀前M列、保原λ；b≡1 modp+1、residue阶D>p时总谱损≤M(w+1/(p−1))/D+O_p(w+logM)。BV与BT自含证明正比例inert p有P⁺(p+1)>X^(3/5)；e=exp(O_K/(p+1))单位群、gcd(e,p−1)≤X^.01除密度零。固定20个大splitℓ_i的norm及anti-norm阶给D_i>X^1.085；20元小幂盒在Teich群碰撞给min w_i≪p^(1/20)/logp，不借任何单素非Wieferich猜想。故有限菜单覆盖正下相对密度、其中一条固定K(E[a_i^∞])有正上密度，能同时任意精度读两原导数，全用同一外素的真完整核。外滤波系数预算O_ℓ(eM²)，实际函数值Hasse外极仍待计；未证明原值非零。[完整证明](results/R4563-one-fixed-prime-to-study-cm-division-tower-recovers-both-original-fermat-derivatives-at-a-positive-upper-proportion-of-inert-primes.md)。
 
 ### R4567：Uniform external denominators on an entire fixed CM torsion tower for rational approximants to the original inert Fermat differential
 
@@ -45,3 +41,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R4571：One fixed positive beta functional on the unit disc recovers the entire inert Fermat derivative and its first digit is a three-isogeny difference on one Frobenius line
 
 对真f先做归一[p+1]完整纤维迹，再作函数μ6平均；所有原SS极仅余O，得到单位盘上的实际F(Z)∈Qp〈Z〉†，Z=x³/432。原λ精确等于固定正Beta泛函Σc_a(1/3)_a/(5/6)_a；递推来自D(yx^(3a−2))，矩分母仅损O(log_p a)。R4567真近似经同样迹成为deg≤k_H/6=O(pH)的有理P_H，完整共同分母D_H·lcm(1,…,k_H+5)、全复界O_q(Ulogp+(p²−1)LlogU+H)，精度H−O(log_pH+1)；前置U仍O(p³H)，未偷换为小高度。H=2时pλ首位是完整Fp加权和z^((p−2)/3)Legendre(1−z)Fbar(z)，又精确等于固定非零标度×Σ_(E(Fp)−O)(G(P)−G([√−3]P))；[√−3]把Frob正线双射到负线，包括3部。所需原marked值仅在真E[(p+1)²]普通模点，完全无研究p野层；仍未证这个指定总和无穷非零。[完整证明](results/R4571-one-fixed-positive-beta-functional-on-the-unit-disc-recovers-the-entire-inert-fermat-derivative-and-its-first-digit-is-a-three-isogeny-difference-on-one-frobenius-line.md)。
+
+### R3750：A fixed pair of non-Eisenstein Artin inputs gives a unit diagonal logarithm in the very same passive sign-minus CM motive
+
+固定非自共轭二次C（范数57或37）给两非Eisenstein Artin腿；原passive f′及固定二扭的中心非零由Cremona确切modular-symbol L/Ω=1认证，Ichino与局部三线型给固定tame测试及c₀≠0。真norm theta的Shimizu实现强制四元数只歧3∞，固定旧范数cn₀的g_p对完整p树重标保父映射；实际Brandt投影及全原壳给B_ref(0)=−(p+1)c₀单位。故全部充分大p≡−1 mod固定L、6|m且p+1|2m，实际BSV对角除N^(2m−1)(2m−1)!的对数为单位。Kato/Greenberg消其余三分量，余下恰原active-marked的同一个passive bare Dη(Dbar/D)^(2m)。最小m=(p+1)/2参考vZ=1、原vZ≥2；两完整非Eisenstein Artin块的全局类同样可除p降到(2,p,p)。各用自己的真modular dual test；尚须同一饱和低维整格及log标度比较，未称参考类本原或原B′非零。[完整证明](results/R3750-a-fixed-pair-of-non-eisenstein-artin-inputs-gives-a-unit-diagonal-logarithm-in-the-very-same-passive-sign-minus-cm-motive.md)。
