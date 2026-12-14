@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4055（The first power-map trace is a fixed old Cartier pencil and is nonzero for all but square-root many ordinary primes）**。原首次幂迹模 p 是固定旧 Cartier 铅笔，除平方根量级普通素数为零外均非零；第二迹丢掉这些真旧方向，原常数仍深两阶。[完整证明](results/R4055-the-first-power-map-trace-is-a-fixed-old-cartier-pencil-and-is-nonzero-for-all-but-square-root-many-ordinary-primes.md)。
+
 - **R4051（Two power-map traces of an integral Laurent polynomial recover the untranslated central digit in characteristic zero）**。原未平移中央系数由真 Laurent 微分的两次幂迹在特征零精确读取；首迹次数有固定界，完整向量仍带实际阶乘分母。[完整证明](results/R4051-two-power-map-traces-of-an-integral-laurent-polynomial-recover-the-untranslated-central-digit-in-characteristic-zero.md)。
 
 - **R4047（One fixed old multiplier removes every primitive Fermat term from the global Frobenius trace of the untranslated ordinary digit）**。同一个固定旧有理乘子去掉所有 primitive90 Fermat 项；原中央数位等价于整个过滤后全局微分模 p³ 消失，移动 Frobenius 输入仍须保留。[完整证明](results/R4047-one-fixed-old-multiplier-removes-every-primitive-fermat-term-from-the-global-frobenius-trace-of-the-untranslated-ordinary-digit.md)。
