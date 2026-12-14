@@ -20,7 +20,7 @@
 
 ## B global　固定度量与闭补
 
-[固定真实中姿](results/R940-the-full-physical-motion-has-separated-opposite-spectral-peaks-against-its-actual-middle-metric.md#a-full-two-sided-enclosure-at-the-same-fixed-metric)全142段、全材料双谱<120 ppm，面积扩张后<240.029 ppm。[八中心同足两姿](results/R940-two-unchanged-real-poses-give-a-rigorous-price-for-the-eight-center-physical-updates.md)迫旧列>76.28314425129 ppm；新全域空间列在算。[两心上盘、全纬盘及固定同g剩余命题](GAPS.md)。
+[四个完整输入与缺口](GAPS.md)。40-span原物的[实际中姿靶](results/R940-the-full-physical-motion-has-separated-opposite-spectral-peaks-against-its-actual-middle-metric.md#a-full-two-sided-enclosure-at-the-same-fixed-metric)全钟全材<120 ppm；固定原标且世界导数限70 ppm的[四足下界](results/R940-four-physical-feet-force-a-large-spatial-variation-of-the-world-derivative-on-the-whole-motion.md)为65.06668 ppm。[全盘真材料重标与独立位置网](notes/R940-whole-disk-prices-on-the-actual-spindle-and-on-its-squared-radius.md#whole-cap-radial-registration-by-meridian-length)。
 
 ## C　全四次运动与五姿接续
 
