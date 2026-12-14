@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3682（A crossed Coates–Wiles derivative bounds the entire original residual Selmer group by the pure weight-p value at every large inert prime）**。原真twisted unit格上先取纯CW_p并共轭张量系数：D(u⊗a v⁻¹)=ā δ_p(u)。Cartier逐单位给δ_p≡δ₁^p，Υ共轭线性，故DΥ与原本原Kummer商模p相同；其角色ψ_p^p/ψ̄_p在全驯群严格1。原Robert单位在tame投影前精确读L_M(ψ̄^p,p)，固定平滑因子是单位。Jaswal/Kataoka–Sano整行列式给2+dim_Fp Sha(F_q/Q)[p]≤v_p((M/Ω)^p L_M(ψ̄^p,p))<∞；≤3由p-parity和CT偶性推出整个usual p-primary为0。只比较首层，不宣称无穷低估值。[完整证明](results/R3682-a-crossed-coates-wiles-derivative-bounds-the-entire-original-residual-selmer-group-by-the-pure-weight-p-value-at-every-large-inert-prime.md)。
+
 - **R4376（The entire higher companion Selmer groups vanish and their residual finite condition is the same additive Fermat Kummer line）**。在p≡2 mod9的整区间，原Rankin第二高伴随的每个usual BK p-primary群真为零：残余是八族中F_{q^ap²}[p]，原rankzero使relaxed全局仅一维；Tsuji真椭圆单位非零dual-exp排有理finite，Flach完美交替排剩余循环有限群。局部残余对称双曲平面只有两条零线，故high finite恰等于该加性椭圆Kummer，full-tame跳(p²+2)/3。与原rank2残余系不同。另在p≡8 mod9两次三次系数共轭虽固定旧K，但全部八个椭圆参考根号−1，不能转移本进程单位。[完整证明](results/R4376-the-entire-higher-companion-selmer-groups-vanish-and-their-residual-finite-condition-is-the-same-additive-fermat-kummer-line.md)。
 
 - **R4372（One growing interval of original Rubin weights on the same cubic Hecke block and the pure square logarithm in its actual second digit）**。同一g=θ(D^{2m})整Hecke块容纳1≤k≤2m全部原Rubin负角，每条参考行均生成全块。真实Rankin–Cohen外壳为固定旧X权乘exp(pk L_X)及明确超几何多项式，内壳v≥2m−1；模p^s只有<s次且第a系数含p^a的k多项式。原商P_q(k)(0)≡k²P_q(1)(0) modp³。实际二次数位为完整投影L_X²/2+n/((2m−1)NX)；后项经θU²((θ^{p−3}sν)E₁)的过滤和真惯性权排出，故仅剩同原投影的平方log全和。未证此和无穷非零。[完整证明](results/R4372-one-growing-interval-of-original-rubin-weights-on-the-same-cubic-hecke-block-and-the-pure-square-logarithm-in-its-actual-second-digit.md)。
