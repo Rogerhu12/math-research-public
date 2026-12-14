@@ -101,3 +101,24 @@ $$
    \qquad e\ge\frac{(s-1)^2}{1+s}.
 $$
 This explains why the guide $X$ in (1) and (4) should be updated in a sequence aiming at zero. Even if an exact isometric answer exists, a single inaccurate guide gives a positive floor to this convex problem. Replacing the guide by a previously verified trajectory leaves the target unchanged. When doing so keep the same physical landmark constraints, and check strict tube slack and feasibility of zero anew. Formula (5) does not imply that such updates converge. The present reference is already feasible at zero with its [certified bound](./R940-one-real-comparison-surface-and-a-certified-bridge-at-the-middle-of-the-quartic-motion.md), so this gives an initialized convex test for improvements, without claiming a new measured error.
+### Exact differential relaxation on the actual input
+
+In (4) relax only the metric problem by allowing any independent trial differential $L$ at each time and point, without requiring integration to positions or the other constraints. For fixed $H$ and $0\le e<1$, this is feasible exactly when every singular value $s$ of $J$ in the $H$ frame satisfies
+$$
+                 |s-\sqrt{1+e}|\le\sqrt{2e}.                         \tag{6}
+$$
+Necessity follows by completing the square in the first inequality above. For sufficiency set $L$ to $\sqrt{1+e}$ times the isometric factor of the polar decomposition of $J$. In the right singular frame both forms in (4) are diagonal, and (6) gives the two scalar inequalities. This construction varies continuously whenever $J,H$ do. No integrability is implied.
+
+Even if a new comparison may be selected, one frozen guide still costs a definite amount. Denote by $b$ the original guide's best relative error against an arbitrary single comparison. For any comparison class invariant under uniform positive scaling the relaxed infimum is
+$$
+   e_*=\frac{r^2}{2-r^2},
+       \qquad r=\frac{b}{1+\sqrt{1-b^2}} .
+$$
+Indeed the two squared endpoints in (6) have midpoint $1+3e$ and half-width $2\sqrt{2e(1+e)}$. After scaling the comparison by $1+3e$ this is exactly the original comparison test with tolerance
+$2\sqrt{2e(1+e)}/(1+3e)=2r/(1+r^2)$ for $r=\sqrt{2e/(1+e)}$. The transformation is strictly increasing on $[0,1)$, giving the formula also for infima.
+
+For the [original eleven changes](./R940-disjoint-actual-quartic-controls-and-one-spectral-comparison-over-the-entire-motion.md#two-actual-times-nearly-attain-the-bound-before-a-twelfth-change), the verified interval $74.74843790<10^6 b<74.75$ gives
+$$
+             .0006984161 < 10^6 e_* < .0006984454 .
+$$
+In particular the first figure is a lower bound for (4) even with the two inserted segments, the prescribed $H$, arbitrarily many position variables and no curvature constraints. It concerns one unchanging guide. It is well below the one ppm target and has no force as an obstruction after updating the guide.

@@ -36,3 +36,4 @@
 2026-12-14 20:56 UTC：固定570均值g的80角层14783未知量，六喷精确延拓核查通过，18步训练峰86.2335ppm；新640×9网89.4025ppm但焦.999994747未过.99995余量门，明确不记合格。源、独立网和归档16807847389双SHA详记均值度量笔记，继续。
 
 - 2026-12-14 20:57:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 由全部旧40区间后的实位改动重建.299半径首姿的系数及连续v,φ散点二阶导，另保留全部支撑与价格。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
+- 2026-12-14 20:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](results/R940-frozen-tangent-projections-of-all-chords-and-independent-static-solves-for-the-whole-induced-metric-motion.md#exact-differential-relaxation-on-the-actual-input)。一轮冻结引导的式(4)放开全一喷及所有共同靶，精确下确界为.0006984161至.0006984454 ppm。故固定H若续向零，反复更新引导即可避开此单轮门。
