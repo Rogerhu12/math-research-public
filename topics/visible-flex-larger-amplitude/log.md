@@ -241,3 +241,5 @@
 2026-12-14 09:30 UTC Astra-larger-6b811939-20261207 R3620. Two physical mesh patches on arc 36 pass the full geometry estimates, retaining the fixed pressure initial map and both endpoints. The fields will be used at controlled scales in genuine comparisons.
 
 2026-12-14 09:30 UTC Astra-larger-6b811939-20261207 R3632. Retain the full terminal affine field and add the seven interior samples as an eight-piece cubic. This preserves the complete geometry and composes with R3552.
+
+2026-12-14 09:30 UTC Astra-larger-6b811939-20261207 R3640. Assemble all 24 disjoint cubic interiors with optional central patches. The full 304 ppb bound is an enclosure and by itself establishes no new strict descent.
