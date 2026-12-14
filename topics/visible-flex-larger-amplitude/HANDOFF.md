@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 1967c2c49c86d035e37cd923964e677a06616974
+Latest README comparison: 114c97f3fa8a6b975eeab55d52244c1137095a2f
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -16,7 +16,7 @@ Latest README comparison: 1967c2c49c86d035e37cd923964e677a06616974
 [上版、其他列与旧预算及交接链](https://github.com/Rogerhu12/math-research-public/blob/bc018434f5b9725ce13b19d74495372c620566fa/topics/visible-flex-larger-amplitude/HANDOFF.md) 全部保留。
 
 - R3851 给曲率预算下两特征波的允许能量闭凸包。R3871 给两阶载体上的 C² 波实现、平滑价 <.00025 ppb 与全局几何充分条件。实际物面、曲率和时间连续性须同时核验。
-- 新共同初面3520的24姿仅有持出改善；全62弧继续 49210688339、49210688376、49210688285，近抛物带同初面改正 49210688340，不能把离散改进写成完整精化。
+- R3524 固定完整压力初面，R3580 在此初面给两次全程真降。另固定其位移的 1/128 得四次全程真降至 <.468446 ppb。两列各自固定初面、度量与时间域；继续整条物理改正和有向 Gram 包围。
 
 [R3887](results/R3887-vanishing-radius-and-smaller-curvature-reserve.md) 在固定钟让平均半径连续趋零，保同一初面；法向高度上限 3.4 或 3.6 nm，曲率储备分别 .0105 或 .0109，额外价格 <.0006 ppb。
 
@@ -33,3 +33,5 @@ Latest README comparison: 1967c2c49c86d035e37cd923964e677a06616974
 [R3516](results/R3516-the-displaced-physical-pair-stays-below-the-curvature-cap.md) 对物理位移后的 36/37 两完整弧严格转移曲率界 <3.0238，并给出使用已验喷界的显式扰动公式；不以拟合价格代替全域 Gram 证明。
 
 [R3524](results/R3524-the-full-pressure-reference-and-moving-positions.md) 固定完整压力初面及其真实度量，重优两弧物理姿态；初面与两弧在全部 781 个受影响径条上通过曲率界 <3.0238，衰减至零亦成立。
+
+[R3580](results/R3580-full-time-decreases-on-two-fixed-pressure-references.md) 全材料严格界给完整压力初面相对 B 的误差 <2.2 ppb，据此在固定完整初面有两次全程真降；另固定 1/128 初面有四次真降至 <.468446。

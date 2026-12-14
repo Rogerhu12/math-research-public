@@ -137,3 +137,5 @@
 - [R3516](results/R3516-the-displaced-physical-pair-stays-below-the-curvature-cap.md) 对物理位移后的 36/37 两完整弧严格转移曲率界 <3.0238，并给出使用已验喷界的显式扰动公式；不以拟合价格代替全域 Gram 证明。
 
 - [R3524](results/R3524-the-full-pressure-reference-and-moving-positions.md) 固定完整压力初面及其真实度量，重优两弧物理姿态；初面与两弧在全部 781 个受影响径条上通过曲率界 <3.0238，衰减至零亦成立。
+
+- [R3580](results/R3580-full-time-decreases-on-two-fixed-pressure-references.md) 全材料严格界给完整压力初面相对 B 的误差 <2.2 ppb，据此在固定完整初面有两次全程真降；另固定 1/128 初面有四次真降至 <.468446。
