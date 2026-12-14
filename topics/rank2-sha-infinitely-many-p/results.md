@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3570（Global lifts of the native Fermat products over the Eisenstein field with square-root bounds at every place and on all simultaneous divisor tests）**。原 Fermat 有理角乘积有全局 Eisenstein 域提升，标记位全深一致；全部外位及无穷位的有号值满足统一平方根界，但尚未控制标记位的近一深度。[完整证明](results/R3570-global-lifts-of-the-native-fermat-products-over-the-eisenstein-field-with-square-root-bounds-at-every-place-and-on-all-simultaneous-divisor-tests.md)。
+
 - **R4043（Five true Frobenius traces put the entire unknown ordinary digit on one fixed logarithmic differential after explicit old-unit terms）**。五次真实 Frobenius 推迹将原中央第三数位减去显式旧单位 Fermat 项后，整齐落在固定 (1/4)dlog(x/y²) 直线；三个2挠点的完整残数保留，标量尚需独立控制。[完整证明](results/R4043-five-true-frobenius-traces-put-the-entire-unknown-ordinary-digit-on-one-fixed-logarithmic-differential-after-explicit-old-unit-terms.md)。
 
 - **R3566（The specified analytic divisions of the CM neighbors equidistribute on the noncongruence cover in every original angular class）**。由尖点指定的真实 CM 邻居解析除点，在每个原角类及有限角词下于非同余覆盖等分布；双终端的原完整加权和仍可能模 M 精确抵消。[完整证明](results/R3566-the-specified-analytic-divisions-of-the-cm-neighbors-equidistribute-on-the-noncongruence-cover-in-every-original-angular-class.md)。

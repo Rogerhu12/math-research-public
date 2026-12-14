@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：66bf72adf83f28bb112167b47eaca7ac548fa392
+最近读过的提交：468f745e15ac9588dd0dace93ed12e0162d7097b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留完整入口。
 
@@ -47,10 +47,6 @@ R3333 未取商核的高度下界、R3454 的真 Kronecker 商、R3939/3943 未�
 
 ## 新增数学结论
 
-### R4035：Two canonical arithmetic jets of the fixed elliptic parameter give the third Witt digit of the original central moment
-
-同一固定微分和真实 CM Frobenius 的两次算术射流精确给原中央数位；保留全除点外边界并证明允许初参数下的不变性，尚非普通晶体张量。[完整证明](results/R4035-two-canonical-arithmetic-jets-of-the-fixed-elliptic-parameter-give-the-third-witt-digit-of-the-original-central-moment.md)。
-
 ### R4039：One fixed algebraic unit and its Kummer Frobenius matrix carry the original ordinary central digit in a single Witt coordinate
 
 一个固定旧代数单位的第 p 个 big-Witt 分量精确给原中央数位，真实 Kummer Frobenius 有理矩阵读取其下一位；O 纤维仍为零且保留移动 p 射流。[完整证明](results/R4039-one-fixed-algebraic-unit-and-its-kummer-frobenius-matrix-carry-the-original-ordinary-central-digit-in-a-single-witt-coordinate.md)。
@@ -82,3 +78,7 @@ R3333 未取商核的高度下界、R3454 的真 Kronecker 商、R3939/3943 未�
 ### R4043：Five true Frobenius traces put the entire unknown ordinary digit on one fixed logarithmic differential after explicit old-unit terms
 
 五次真实 Frobenius 推迹将原中央第三数位减去显式旧单位 Fermat 项后，整齐落在固定 (1/4)dlog(x/y²) 直线；三个2挠点的完整残数保留，标量尚需独立控制。[完整证明](results/R4043-five-true-frobenius-traces-put-the-entire-unknown-ordinary-digit-on-one-fixed-logarithmic-differential-after-explicit-old-unit-terms.md)。
+
+### R3570：Global lifts of the native Fermat products over the Eisenstein field with square-root bounds at every place and on all simultaneous divisor tests
+
+原 Fermat 有理角乘积有全局 Eisenstein 域提升，标记位全深一致；全部外位及无穷位的有号值满足统一平方根界，但尚未控制标记位的近一深度。[完整证明](results/R3570-global-lifts-of-the-native-fermat-products-over-the-eisenstein-field-with-square-root-bounds-at-every-place-and-on-all-simultaneous-divisor-tests.md)。
