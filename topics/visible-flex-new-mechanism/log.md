@@ -232,3 +232,4 @@
 - 2026-12-14 22:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-even-and-odd-physical-corrections-at-the-two-swapped-macroscopic-positions.md#refinement-in-101423-physical-coefficients)。闭球交换端对加密真位置101423列，复网两姿误差49.083→34.298 ppm，偶位最小相对特征.625074；两轴K差约7.38，未定靶，未接全钟。
 
 - 2026-12-14 22:50:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 真圆度量、不同主率的两极盘与过渡全域微分估计。按e7f6a9c6保整时.287管，可保较小极盘光滑化。继续真腰率和整帽联算。
+- 2026-12-14 22:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [冻结同一实中姿的二级空间加密](notes/R940-physical-cap-refinement-with-the-exact-positive-waist-tensor-held-fixed.md#a-finer-six-pose-solve-at-the-same-frozen-seventh-position)。独网同六姿72.610→70.904 ppm，首姿焦.999487，全时285钟另验。

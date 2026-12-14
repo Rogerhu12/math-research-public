@@ -89,3 +89,20 @@ At an intermediate integer clock start with the better of zero and linear interp
 |960|7|8|141.375|30|1.017862|55.25|
 
 On the latter mesh the strain maximum is near $(v,\phi)=(.036857,\pi/4)$. The maximum change from the old reference in the sampled interval is .0002010. The waist comparison stays below $9\cdot10^{-10}$ ppm on these grids. Even though the larger spectral errors occur near integer clocks, the excessive intermediate curvature at 55.25 disqualifies this trial. Both values are sampled. The original certified eleven-region input is unchanged.
+
+## A finer six-pose solve at the same frozen seventh position
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/6ca548890c0a6d6e4db1a909c594a490f827c49a/topics/visible-flex-new-mechanism/scripts/r940_resolve_the_shared_meridian_peak_in_the_same_six_realized_spheres_at_the_frozen_middle.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/6ca548890c0a6d6e4db1a909c594a490f827c49a/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49405031847](https://github.com/Rogerhu12/math-research-public/actions/runs/49405031847), job 152064797714. Archive 16817102489 SHA-256 e3e270fd7d9afeb29058e52116d4a7b653e11829cfb39d6778edbb4239a4e450. The waist-fixed-cap-updates.npz SHA-256 is 83446a8daa9b38617b6718e6b69c4a882935d60b773068a26586cabb7f952eac, control digest cf971027807b80e8a63d7ee1e847bf64a559b3e18e20c852a935c09217b3217b.
+
+**Numerical observations.** Keep the true metric of the seventh position from the joint solve unchanged. Start at the previous six 120-span corrections. Add a second field with 240 angular spans and 137 radial spans. In the original radial intervals 59 through 83 inclusive, bisect each interval except 74 through 78, which are divided into quarters. Of 97,818 coefficients, 1,201 are held zero for the waist position and differential. Fit at $1200\times10$ for up to 22 rounds with goal 58 ppm. The comparison for every mesh is computed from the same spatial coefficients as before, subject to the previously described arclength quadrature.
+
+| Clock | Fit ppm | $1440\times11$ before | $1440\times11$ after | Focus after | Peak $v$ |
+|---:|---:|---:|---:|---:|---:|
+|0|70.997|72.610|70.904|.999487|.239818|
+|29|66.369|70.879|66.419|.998666|.016845|
+|35|65.904|69.885|66.045|.998866|.296636|
+|39|59.948|68.501|61.121|.998518|.232182|
+|55|58.000|66.101|59.720|.997308|.032091|
+|57|58.000|65.733|59.134|.990252|.296636|
+
+The four peaks at $v=.28554$ seen on the preceding grid are no longer the leading locations on this grid. At the first clock the radius is 1.49322233 and the axial gap .896455336. Over the six poses the largest sampled shift from the previous reference is .000325829 and the maximum waist price below $8\cdot10^{-10}$ ppm. The repeated comparison on $1440\times11$ shows the improvement without attributing changes of the sampling mesh to the optimizer. The finest fixed-target samples still exceed one ppm. This experiment alone does not supply estimates between the six clocks.
