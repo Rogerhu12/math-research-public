@@ -429,3 +429,5 @@
 - [两完整厚盖全时各定一对内距](results/R940-two-complete-thick-caps-for-the-compressed-B-space-waist-and-their-cross-cap-distance-deficit.md)，新闭初D<3.07，管>.332，材>1.005且去标正。两完整盘均可令第一对标内距恒3.18；第二对标初跨盖路<3.092、末弦>3.108，故此两高度方案仍有>.005谱底。
 
 - [B真镜足的Gauss图反演](results/R940-the-original-B-metric-prices-the-64-period-space-waist-by-inverting-the-Gauss-map.md)实核材料球半径.0178113内−K>.74097，明确排64波终腰的闭B reach≥.06957，并排所有n≥14达标半径.33。
+
+[原B整张双帽与任意腰点对](results/R940-a-single-short-map-prices-every-waist-pair-and-the-entire-interior-of-both-original-B-caps.md)。验证同一显式1-Lip整球映射；两盘任一对径材点即使跨另一盘，距离也>3.30768562，各盘面积>6.96511。把任一盘该距定在3.18时，与原B共同靶误差>.0393472。

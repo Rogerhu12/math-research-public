@@ -6,6 +6,8 @@
 
 ## 目前最接近的闭球
 
+[原B整张双帽与任意腰点对](results/R940-a-single-short-map-prices-every-waist-pair-and-the-entire-interior-of-both-original-B-caps.md)。验证同一显式1-Lip整球映射；两盘任一对径材点即使跨另一盘，距离也>3.30768562，各盘面积>6.96511。把任一盘该距定在3.18时，与原B共同靶误差>.0393472。
+
 [离腰四标联动的精确厚闭球](results/R940-an-exact-image-changing-thick-sphere-with-alternating-heights-on-a-material-geodesic.md)。固定小 e、d 均非零时，非平面材料测地腰与两个极区同属一个真 C² 闭嵌入、同一静靶。全姿直径<7.95、reach≥.88；任 s<t 有材距>1.16|e|sin(π(t−s)/2)、像距≥cₑ|d|(t−s)。三成材幅仍须在有管的同一实物上放大。
 
 [任两时像不全等的精确厚闭球](results/R940-an-exact-image-changing-continuous-isometric-motion-of-one-thick-Airy-sphere.md)。固定小 e≠0 与固定小 d≠0 后，全时真 C² 闭嵌严格诱导同一 g_d。全姿直径<4.4、reach≥.53，任 s<t 有材距>.52|e|(t−s)、像距≥c|d|(t−s)。尚缺该同一精确电影上的三成材幅。
