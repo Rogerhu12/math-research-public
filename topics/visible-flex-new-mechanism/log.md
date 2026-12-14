@@ -448,3 +448,5 @@
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_sixteen_physical_quartic_pieces_with_new_quarter_positions_and_fixed_middle.py` 在十七姿的每个独立空档插三张新位置，比较真实二次与四次连时。
 
 - 2026-12-14 07:52:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。登记49236943228，交弦压力实采样至85.551，焦.998209。用 .github/workflows/angular-projection-at-seventeen-spheres.yml 对累计1565项初面的显式热点加深全时区间。
+
+- 2026-12-14 07:53:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。用 .github/workflows/angular-projection-at-seventeen-spheres.yml 从交弦实姿85.551起步，逐轮同加真实曲率及位移约束，核更低全时目标。
