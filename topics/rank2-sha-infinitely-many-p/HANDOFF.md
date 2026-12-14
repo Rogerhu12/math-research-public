@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：3b7f3ad10e5ef3ebd1c0e7e8013bfd25248dd529
+最近读过的提交：d8df2fdbb52ecb53fa469c65f4521d4125348327
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -40,10 +40,6 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 
 ## 新增数学结论
 
-### R4591：One quasimodular Fourier series approximates the entire marked inert regulator at a dyadic family and has subleading external denominator
-
-对大惰p∈[X,3X/2]的有限集S、h≥1,j=h+1，在真角µ_(p+1)/6并集作log Hermite jets，在径向µ_(p−1)并集作整B≡1，节点差在每个研究p为单位。原36/δ、3补项和q操作全保留；正幂双theta导数实现同一拟模Q，各真权2+4s、最大w≪_q jΣp，全Fourier系数同时逼近原H_q,p到p^{2j+1}。全外分母logD0≪j(logL+1),L=lcm((p+1)/6)；正比例shift-smooth子族令成本o(jΣlogp)。再限p≡2 mod11、加µ2/µ10及指标11^{2j}，原公开CI两首矩(9,2)及积分树递推使实际同一整数I=D0 a_n(Q)/δ非零、v11 I=j+v11D0；全坏p迫v_p I≥h+j+v_pD0。复界仍O_q(w(logw+jΣlogp))+logD0，超过所需量纲。全拟模Wronskian短窗O(w²)、真实行列式分母及共同高阶log-mean给一个Θ∈K¹同时读全部C，logD+log(2+h_absΘ)≪_q(w+2)^12；h_abs仍为对数高度。已补非零和外分母，尚缺实际signed整数的复大小节省。[完整证明](results/R4591-one-quasimodular-fourier-series-approximates-the-entire-marked-inert-regulator-at-a-dyadic-family-and-has-subleading-external-denominator.md)。
-
 ### R4595：Simultaneous primitive deletion and archimedean cancellation for the original signed Fermat angular sums
 
 在同一正比例惰性素集与固定11节点，逐径向真删层∏(1−r^{4s}V_{r²})保旧色，使实际标对在全部研究处均为单位；原log比较的互补倍率K_p=∏_{r≠p}(−r)^{j−1}(−r−1)为对应p单位。去径向后以L=lcm((r+1)/6)构造同一非零有理数I_ang，保原位精度和v₁₁=j+v₁₁D₁。SU₂两torus权使各正次Fourier矩阵秩≤1，H¹/H²分割、全非轴格点切口及真实Brandt Ramanujan界给log(2+|I_ang|)≤(1/2+o(1))log n。全坏p因此迫实际约分母log v≥(1/2−o(1))log n。分母只在真角的split非单位处，现有O_q(LJn)上界仍不足，未把有理数当整数。[完整证明](results/R4595-simultaneous-primitive-deletion-and-archimedean-cancellation-for-the-original-signed-fermat-angular-sums.md)。
@@ -51,3 +47,7 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 ### R4444：Every pair of inert Hecke operators separates the two cubic Hida tangents under weak p-adic Schanuel
 
 以12月11日Leopoldt–Gross–Kuz’min预印本Th1.1的固定p对数代数独立性为显式输入，把原DLR半差导数写为同一行常数κ_q乘A_qY_{q,ℓ}−B_qX_{q,ℓ}。真私有素理想的3×3估值阵和四个单位log保证全部参数有理独立，故每个实际差导数均非零，任意两枚好惰性辅助ℓ给两原q行的2×2矩阵可逆；任意有限阵的行归一差导数在单位log域上代数独立。外部形式核验与本文归约范围单列；R4412无条件十一列论证不变。该结论仍读差分支，未把它替代原mean/angular周期或usual Sha上界。[完整证明](results/R4444-every-pair-of-inert-hecke-operators-separates-the-two-cubic-hida-tangents-under-weak-p-adic-schanuel.md)。
+
+### R4448：The complete primitive Fermat angle has a square-root bound at arbitrary exterior splitting depth and an exact reduced denominator slope
+
+在R4595同一真实primitive有号壳，任取m=3^a、b=m/3，以E_m(t)=t^{1−2b}Φ_m(2t)及其J阶Taylor校准替换逐标角log。所有原split非单位极被逐点消去；同一I_m保全部研究位精度和11确切非零，所有实际约分母素均为1 mod3^a，而平方根复界对a完全一致。固定壳合并真旧色后，各不同角标签及自身Taylor分子用Levin固定多项式S-unit gcd定理与例外子环面排除，严格得到log den I_m=2bJΣ_s h(2s)+o_n(b)>0。可把外支无穷推深却不能消除实际高度成本；该误差不统一于变化壳，仍未证明原Rubin导在无穷p非零。[完整证明](results/R4448-the-complete-primitive-fermat-angle-has-a-square-root-bound-at-arbitrary-exterior-splitting-depth-and-an-exact-reduced-denominator-slope.md)。
