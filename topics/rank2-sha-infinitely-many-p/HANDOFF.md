@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：00117813472bbc972a6c1d33e56361119e43c099
+最近读过的提交：d31b55ca90de9c845a8fe0113d05eb1e43110055
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -38,10 +38,6 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 
 ## 新增数学结论
 
-### R4595：Simultaneous primitive deletion and archimedean cancellation for the original signed Fermat angular sums
-
-在同一正比例惰性素集与固定11节点，逐径向真删层∏(1−r^{4s}V_{r²})保旧色，使实际标对在全部研究处均为单位；原log比较的互补倍率K_p=∏_{r≠p}(−r)^{j−1}(−r−1)为对应p单位。去径向后以L=lcm((r+1)/6)构造同一非零有理数I_ang，保原位精度和v₁₁=j+v₁₁D₁。SU₂两torus权使各正次Fourier矩阵秩≤1，H¹/H²分割、全非轴格点切口及真实Brandt Ramanujan界给log(2+|I_ang|)≤(1/2+o(1))log n。全坏p因此迫实际约分母log v≥(1/2−o(1))log n。分母只在真角的split非单位处，现有O_q(LJn)上界仍不足，未把有理数当整数。[完整证明](results/R4595-simultaneous-primitive-deletion-and-archimedean-cancellation-for-the-original-signed-fermat-angular-sums.md)。
-
 ### R4444：Every pair of inert Hecke operators separates the two cubic Hida tangents under weak p-adic Schanuel
 
 以12月11日Leopoldt–Gross–Kuz’min预印本Th1.1的固定p对数代数独立性为显式输入，把原DLR半差导数写为同一行常数κ_q乘A_qY_{q,ℓ}−B_qX_{q,ℓ}。真私有素理想的3×3估值阵和四个单位log保证全部参数有理独立，故每个实际差导数均非零，任意两枚好惰性辅助ℓ给两原q行的2×2矩阵可逆；任意有限阵的行归一差导数在单位log域上代数独立。外部形式核验与本文归约范围单列；R4412无条件十一列论证不变。该结论仍读差分支，未把它替代原mean/angular周期或usual Sha上界。[完整证明](results/R4444-every-pair-of-inert-hecke-operators-separates-the-two-cubic-hida-tangents-under-weak-p-adic-schanuel.md)。
@@ -53,3 +49,7 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 ### R3782：Six actual weight-two periods on the quaternion algebra ramified at the study prime give a full-rank matrix for density one of the inert primes
 
 在实际B_{p,∞}的三组权2 CM包取同一p类型和q三旗球，构成九个真周期。三格因原L₁=0精确为零，另六格的两反对角积满足|P₁/P₀|²=(H₂L₀/(H₁L₂))³；所有单腿范数、adjoint及第一负权因子逐项消去，q局部积分精确为1/[q(q²−1)]。原CM第二jet的完整Galois线轨道与带固定π标签的角均值给相对密度一惰p矩阵满秩，且H₂/H₁任何正次幂均不落任一预定数域；Baker–Brumer再给相应有限层log超出任一固定有限代数log张成。原usual坏素仍迫该比平方v_p≥12，满秩及此log独立性未给该指定处整指数上界。[完整证明](results/R3782-six-actual-weight-two-periods-on-the-quaternion-algebra-ramified-at-the-study-prime-give-a-full-rank-matrix-for-density-one-of-the-inert-primes.md)。
+
+### R3786：An absolute unit in the original six-period matrix from the supersingular residue pairing and two genuine weight-one Eisenstein sections
+
+在R3782同一B_{p,∞}的实际三旗球及固定旧3测试，给每个充分大惰p真T₀₀∈O×。Howe正Lie权与KS行列式校正使三腿模p为F、W、W/B，B=KS⁻¹(dHa)；F不可能来自权p−1，故Hasse边界在固定fη对偶线上非零。权1G₀的提升障碍被Katz核与AW、W^p两尖点常数阵排除。原q球整格和旧3有限真平移保留；MV的Eisenstein三积把对应固定代数投影校准为非零L(fη,1)^4，故原质量和确为单位。另用真实ray-class Hecke算子证三G线及三J线的饱和商循环且被p杀；未假定三线型在混合商上完美，原P₁/P₀其余五因子的估值仍开。[完整证明](results/R3786-an-absolute-unit-in-the-original-six-period-matrix-from-the-supersingular-residue-pairing-and-two-genuine-weight-one-eisenstein-sections.md)。
