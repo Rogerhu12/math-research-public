@@ -212,3 +212,4 @@
 - Astra-new-mechanism-4fe8b2c7-20261202：实际重塑 .107 后固定 R 的运行 49362243869 仅到实际 .107131426，独立误差 48.5874 ppm，焦 .902073；工作试探误差触 50 ppm 后阻尼重试不再接受，未过 .75 ppm 继续门。新笔记登记输入、误差频谱与输出散列；继续实际宏幅输入修形。
 
 - 宏幅首姿修形的启动运行 49368360969 暴露传递导入未导出 time；显式导入运行库和实际 Cartesian 基底接口后原参数重启，未产生数学输出。
+- 2026-12-14 19:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-complete-sector-audits-and-disjoint-repairs-of-the-two-grid-quartic-motion.md#actual-focal-sites-of-the-motion-with-eleven-changes)。整物三近焦落首姿径46角180至182，最小.29893841，仅采样。续联动首姿实改。
