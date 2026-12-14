@@ -74,3 +74,5 @@
 - 2026-12-14 21:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md#joint-correction-and-separation-on-all-71-continuous-links)。固定实际H，17控制联立全钟八次谱，十四整步均退，复网原物全钟约91.34695 ppm。保留式内接触价和更新后真值的差别；续分数步。
 
 - 2026-12-14 21:14:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 实测同一H1整腰的正片符号门，比较原40区首姿任意两腰足的有向支撑差。区别旧曲率修正比较对象与本次真实新中姿。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
+
+- 2026-12-14 21:14:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明。3f737d06旧腰积分未付变系数奇项，改以每项半径付价，49393235707复核1136段，M<.00003311968。原整三轴校准、镜网与全闭几何预算均保留。两面积数值另复核。

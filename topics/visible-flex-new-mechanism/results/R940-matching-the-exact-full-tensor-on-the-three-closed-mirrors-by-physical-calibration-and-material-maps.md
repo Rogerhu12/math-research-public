@@ -78,7 +78,7 @@ Before material correction the globally certified relative error against the old
 
 ### Interval computation of lengths and gradients
 
-The [verification program](../scripts/r940_calibrate_all_three_true_mirror_lengths_by_a_continuous_family_of_physical_diagonal_maps.py) at 3f737d06f78b09c5598e25713699e3318ee1217d is [run 49262526848](https://github.com/Rogerhu12/math-research-public/actions/runs/49262526848), job 151559865645. Use the same 102 radial cells and 240 angular cells. For each edge write $V_t$ for its unscaled velocity with respect to the local coordinate $u\in[0,1]$ in a cell. Use
+Use the [corrected verification program](https://github.com/Rogerhu12/math-research-public/blob/bf04ff3c153827a8428e4c92bcafa3083dab994f/topics/visible-flex-new-mechanism/scripts/r940_all_odd_remainder_intervals_in_the_physical_three_mirror_length_calibration.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/bf04ff3c153827a8428e4c92bcafa3083dab994f/.github/workflows/angular-projection-at-seventeen-spheres.yml) at bf04ff3c153827a8428e4c92bcafa3083dab994f, [run 49393235707, job 152022810151](https://github.com/Rogerhu12/math-research-public/actions/runs/49393235707/job/152022810151). The earlier run 49262526848 dropped all odd powers from the mean. This was justified for integration along a meridian at fixed angle. It omitted the possible variation of the angular Taylor remainders on the waist. The corrected calculation includes these contributions and retains the bounds below. Use the same 102 radial cells and 240 angular cells. For each edge write $V_t$ for its unscaled velocity with respect to the local coordinate $u\in[0,1]$ in a cell. Use
 $$
              I(F)=\sum_{\rm cells} s_0\int_0^1 F(u)\,du
 $$
@@ -89,7 +89,13 @@ $$
 $$
 for the edge in plane $ij$. Their sum at zero is the true initial length $L(0)$.
 
-The polynomial calculation uses $s=2u-1$. For the meridians take the quartic radial derivative from the control differences as in the [arc verifier](./R940-sharp-common-spectrum-on-all-three-mirrors-and-physical-arc-lengths-after-arbitrary-material-changes.md). For the waist use twice the derivative in the local angle $s$ of the zeroth radial control. For $R=|V_0|^2$, $m=R(0)$ in the centered variable, $T=R/m-1$, enclose $|T|\le d<1/8$ by subdivision if needed. Use the degree-$h$ binomial expansion for $(1+T)^{-1/2}$. The error is at most $d^{h+1}/(1-d)$ for every $h\ge0$. Multiply by $s_0/\sqrt m$ and the corresponding velocity product before integrating. The product mean on $[-1,1]$ uses the even powers with weights $1/(j+1)$. The remainder is bounded with the interval maximum modulus of the velocity product. This calculation carries the angular Taylor remainder in the position and derivative enclosures inherited from the full physical reader.
+The polynomial calculation uses $s=2u-1$. For the meridians take the quartic radial derivative from the control differences as in the [arc verifier](./R940-sharp-common-spectrum-on-all-three-mirrors-and-physical-arc-lengths-after-arbitrary-material-changes.md). For the waist use twice the derivative in the local angle $s$ of the zeroth radial control. For $R=|V_0|^2$, $m=R(0)$ in the centered variable, $T=R/m-1$, enclose $|T|\le d<1/8$ by subdivision if needed. Use the degree-$h$ binomial expansion for $(1+T)^{-1/2}$. The error is at most $d^{h+1}/(1-d)$ for every $h\ge0$. Multiply by $s_0/\sqrt m$ and the corresponding velocity product before integrating. For the product polynomial with coefficient intervals $P_j$, the enclosed mean on $[-1,1]$ is
+$
+        \sum_{j\ \mathrm{even}}\frac{P_j}{j+1}
+        +[-1,1]\sum_{j\ \mathrm{odd}}
+           \frac{\sup P_j-\inf P_j}{2(j+1)} .
+$
+This holds even when a representative of each coefficient interval depends arbitrarily on the angle. In the odd terms only the midpoint cancels and the mean of $|s|^j$ is $1/(j+1)$. The even terms use nonnegative monomials. The argument remains valid on recentered subcells because polynomial substitution with interval coefficients encloses the pointwise substitutions. The separate binomial tail uses the interval maximum modulus of the velocity product.
 
 The temporal polynomial for each $H_i$ has degree two or six. The pair of temporal controls at indices $a,b$ of a degree $n$ velocity contributes at index $a+b$ with weight $\binom n a\binom n b/\binom{2n}{a+b}$ for each ordering. Summing the integrals gives interval time coefficients. Bisect each link four times and use the coefficient hull on each of the resulting 1136 time pieces in the first half. The second half is the axis exchange with reversed time.
 
@@ -106,7 +112,7 @@ The first nonzero entry in the row for this edge is $I(V_{t,i}^2/|V_t|)/L(t)$. T
 | $yz$ | $(2.28667877,2.28672462)$ | $(.46103,.49773)$ |
 | $xy$ | $(1.53437646,1.53440358)$ | $(.49996,.81372)$ |
 
-The initial waist length satisfies $1.534403576268008<L_w<1.534403576268010$. The simultaneous enclosures on each of the 1136 pieces, substituted in (1), give $M<.00003312$ for the stated targets. This uses the separate boxes before taking the overall ranges in the table. Take $\mu=.186$, $C=10$ as an upper bound and $r=.0000332$ in (2). Then $M+Cr^2<.000033132<r$ and $2Cr<.001$, proving the assertion.
+The initial waist length satisfies $1.534403576268008<L_w<1.534403576268010$. The simultaneous enclosures on each of the 1136 pieces, substituted in (1), give $M<.00003311968<.00003312$ for the stated targets. This uses the separate boxes before taking the overall ranges in the table. Take $\mu=.186$, $C=10$ as an upper bound and $r=.0000332$ in (2). Then $M+Cr^2<.000033132<r$ and $2Cr<.001$, proving the assertion.
 
 ## The physical diameter, reach and two displacements after calibration
 

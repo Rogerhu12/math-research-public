@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：9358614214c802e3f92949fa3f95a8d970c0f305。
+最近已读公开根与本题 README 的提交：70dee902042e9181c0342b9d79ab727ecf35ebe7。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -52,4 +52,4 @@
 
 [冻结极喷的定靶障碍](results/R940-the-polar-jet-of-one-frozen-tensor-rules-out-even-uniform-refinement-with-reach.md)。三姿 Hermite 靶的两条实角有极限ρK<−1.781及>3.128；仅全域谱收敛与管≥.1D已矛盾。须固定更换靶，未排1 ppm有限近似。[四实姿锁真实中姿](notes/R940-a-fourth-physical-pose-as-the-frozen-comparison-and-successive-independent-position-fields.md)五层独网103.093 ppm，受旧镜弧门，留作诊断。
 
-[全时实物与定靶索引](notes/R940-index-of-physical-changes-on-the-142-links-and-the-fixed-target.md)汇总实际位置/定靶续算；[本次归档](notes/2026-12-14-handoff-before-the-two-sign-reach-pressure.md)保留十九处195对、八处118对、250对及143结完整入口。[旧Hermite靶密网](notes/R940-physical-height-solves-and-independent-retests-on-the-same-hermite-comparison.md#dense-strips-expose-missed-errors-and-reject-the-next-field)达85.851，第三场增至108.250 ppm，弃。复核[镜弧奇次角余](scripts/r940_all_odd_remainder_intervals_in_the_physical_three_mirror_length_calibration.py)以补原径角积分。兼验[两面积输入](scripts/r940_recheck_both_area_comparisons_after_enclosing_every_odd_mirror_remainder.py)。
+[全时实物与定靶索引](notes/R940-index-of-physical-changes-on-the-142-links-and-the-fixed-target.md)汇总实际位置/定靶续算；[本次归档](notes/2026-12-14-handoff-before-the-two-sign-reach-pressure.md)保留十九处195对、八处118对、250对及143结完整入口。[旧Hermite靶密网](notes/R940-physical-height-solves-and-independent-retests-on-the-same-hermite-comparison.md#dense-strips-expose-missed-errors-and-reject-the-next-field)达85.851，第三场增至108.250 ppm，弃。[三镜校准](results/R940-matching-the-exact-full-tensor-on-the-three-closed-mirrors-by-physical-calibration-and-material-maps.md)已补奇次角余。兼验[两面积输入](scripts/r940_recheck_both_area_comparisons_after_enclosing_every_odd_mirror_remainder.py)。
