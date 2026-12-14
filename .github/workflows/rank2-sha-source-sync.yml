@@ -29,6 +29,10 @@ jobs:
           cd "$work"
           git sparse-checkout set --no-cone /README.md "/$topic/README.md" "/$topic/HANDOFF.md" "/$topic/notes/source-sync-request.json"
           git checkout --quiet main
+          if [[ "$GITHUB_EVENT_NAME" == schedule ]] && { ! grep -Fq 'Astra-rank2-Sha-405cb21f-20261207' "$topic/HANDOFF.md" || ! grep -Fq '主目标未完成' "$topic/HANDOFF.md"; }; then
+            echo "Scheduled sync skipped: this research session is no longer active."
+            exit 0
+          fi
           git pull --rebase --no-stat origin main
           head=$(git rev-parse HEAD)
           if [[ "$GITHUB_EVENT_NAME" == schedule ]]; then
