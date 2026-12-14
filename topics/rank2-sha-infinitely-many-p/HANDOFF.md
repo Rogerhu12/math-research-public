@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：9f87d200aeb643ace8e80b94614a5f6111404e4d
+最近读过的提交：89f87f896810eefdc28da13dcce6f893541ffa05
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -32,12 +32,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 数学计算只用公开仓库 Actions。运行环境可用时至少每小时实际 pull；每次 pull 后核根与课题 README，只读变更差异并登记提交。每条结论立即独立推送；非快进即 pull --rebase 重推。第六次终端断线11:43–13:28 UTC已恢复并重建部分克隆，13:29:48实际pull至aae898b9bcb95a2d9acf8478ba4b0d9994473e29；随后各原生登记继续pull，断线前最后所核为9e48a88f92638f1bd89d8e6aafa1f3bf16a2c278，R4388已推72d01f05c0e0f74b4164c7e41c4e22f6667ba268。第七次终端自13:50 UTC离线，继续API逐头核两README、expected-head快进保存和证明；API检查不冒充实际pull。两README blob仍为已读版本；最近所读提交见首行，恢复即实际pull补核。
 
-
 ## 新增数学结论
-
-### R4432：A uniform finite depth for every ordinary Fermat digit from positive rationals and the two Iwahori components
-
-对原正有理C的普通整行给所有大分裂p、所有精度a和p∤n的显式起点：log C/p≡α^j a_n(A/p)m modp^a；a≤(p−5)/2时j≥2a+9，任意a取j≥9+(2+ceil(log_p(2a+3)))(a+floor(log_p(2a+2)))。Hida同一ω²分支的维数证明整个tame27权p+1空间ordinary；DR两组件交数使∞整的Iwahori展开在modp的filtration≤(p+1)k，再由Katz θ核/filtration每d次U整除p，不丢另一组件的分母。原真实log的有限二项式近似与D=U²(U²−1)²中心归零把此整界传给原输入。v_p(A/p)≤1由原F₁有理3挠及两显式范数，故统一j=11+3(−3/p)在split14、inert8读原首位。仍需无限p真实首位/全导非零。[完整证明](results/R4432-a-uniform-finite-depth-for-every-ordinary-fermat-digit-from-positive-rationals-and-the-two-iwahori-components.md)。
 
 ### R3742：At the least native CM weight the divided global diagonal reduces to the weight-p diagonal on both actual Artin Hecke blocks
 
@@ -46,3 +41,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R4547：Division averages of the original inert Fermat differential interpolate one elliptic function on a fixed global point lattice
 
 将原proper微分经三个真实tame退化迹为β=fω，类λ[ω]精确为原B′标度。在E₀的模SS点S⊂E[p+1]，完整p^j除点均值对每一普通P趋λ+Σ c_s x(s−P*)，Σc_s=0且c_s整；误差统一≥j−1。证书保[m]原函数的1/m与半log系数损失，未混同模ordinary开集和E₀自身超奇。任意2|S|+1普通标签整插值取λ；另a=1+(p+1)ζ双核直接消全部SS项。有限平坦dualizing trace使真有理近似只损j位，j=h+1,k=2h+1给λ modp^h；首位pλ只需j=k=1在原cusp的单全E[p]有理迹。固定实多二次域点格在正密度inert p供高度Oε(p^ε)的足量真样点，未将点高度当f值高度或非零证明。[完整证明](results/R4547-division-averages-of-the-original-inert-fermat-differential-interpolate-one-elliptic-function-on-a-fixed-global-point-lattice.md)。
+
+### R4551：Linear pole growth at all precisions for the actual inert Fermat differential by two-ended logarithmic interpolation
+
+以原双方向角对数作两端多项式插值：d=p²−1,e=2(p+1)，P_H(T)=T^b·Taylor_(H−1)(T^(−b)log T)，b=ceil(H/d)。真谐CM的每项除共同Hasse A^(el)，在做完所有旧提取之后令T±=w±^d A^−e，两个log的共同Hasse项精确相消；非单位两方向由T^b自动双删。得原整有理α^(H)，精度H−floor(log_p H)−1，极阶e(H−1+ceil(H/d))。实际原微分负Laurent系数渐近斜率≥d/[e(d+1)]，平移到未分歧SS标不变；由全局整section界给一共同严格邻域。固定第二类留数读原导数只损O(log_p H+1)位，保整个proper迹；尚无跨p非零。[完整证明](results/R4551-linear-pole-growth-at-all-precisions-for-the-actual-inert-fermat-differential-by-two-ended-logarithmic-interpolation.md)。
