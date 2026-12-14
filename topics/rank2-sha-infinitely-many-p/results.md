@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3967（An integral short CM interpolation removes every old pole in characteristic zero and preserves the exact original central moment）**。线性数量的短 CM 同源及总高线性的整权，在特征零清除全部旧极，保留原中心矩的精确主部及全部其余扭极。[完整证明](results/R3967-an-integral-short-cm-interpolation-removes-every-old-pole-in-characteristic-zero-and-preserves-the-exact-original-central-moment.md)。
+
 - **R3963（The full isogeny trace of the original parameter jets reduces to four fixed probes and its trivial component can vanish on the entire tame reading）**。完整同源迹精确降至固定四个原探针；合法驯提升可使全部平凡分量消失，而其余每个 de Rham 角色仍有单位旧留数。[完整证明](results/R3963-the-full-isogeny-trace-of-the-original-parameter-jets-reduces-to-four-fixed-probes-and-its-trivial-component-can-vanish-on-the-entire-tame-reading.md)。
 
 - **R3959（One polynomial family of the original elliptic moments with rational Lattès specializations and a four-digit trace in one unipotent connection）**。同一原矩多项式的全部非零 CM 特化来自真有理 Lattès 逆支，普通中央四位由同一秩四连接上的三阶参数导迹读取。[完整证明](results/R3959-one-polynomial-family-of-the-original-elliptic-moments-with-rational-lattes-specializations-and-a-four-digit-trace-in-one-unipotent-connection.md)。
