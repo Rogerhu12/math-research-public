@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[反弯的整条真实出截与任意多站位姿、全有限喷](results/R940-an-entire-controlled-section-of-the-reverse-circular-bend-with-independent-frame-and-jet-data-at-finitely-many-sites.md)。初芯半径2.1、长4.515、v≤1.15。左与底固定，右实截可任选曲率或挠率整小函数，另一项因果确定。任多非零代数站的位姿与任意有限阶二型喷可独立小控，传递级数必非有理。
+
 [负区紧支修正的真实均匀误差底与两个出口](results/R940-a-uniform-error-floor-and-two-outgoing-traces-for-compact-metric-corrections-in-negative-curvature.md)。单渐近图上 C² 预算 γ 足够小，固定光滑增量 e h 若线性出口不消，真实谱余量至少 c min(e,e²/γ³)，免限频；两出口皆消则一次 O(e²)。反圆弯整扇显式正测试。
 
 [原142段的交换对称标量靶与四时修正](notes/2026-12-14-0148-shared-scalar-metric-and-the-physical-142-piece-tests.md)。同网自由静标量最优95.10 ppm，三次拟合95.38；起点改形仍有移网焦漏。仅数值。
