@@ -142,3 +142,24 @@ for some $z$. This eliminates $h$ between its Loewner lower and upper bounds. Cu
 [Adaptive physical net](../scripts/r940_unequal_radial_sampling_of_the_persistent_physical_pressure_sites.py), commit 994d402057c3c0cdeaf87ba6d789a1e836be8ee0, [run 49234942275](https://github.com/Rogerhu12/math-research-public/actions/runs/49234942275). Retain all 766 compact terms on the original true middle and continue the two signed constraint types. Sample wider active intervals at extra radial fractions, including fourfold sampling on spans 71,76,78,80. The initial survey at angular size 1920 used 36 substeps and radial count at least twelve, giving 93.0984563 ppm. Add 367 controls using 27599 strain contacts and 16968 focal rows. The next survey at 2160 by at least fourteen, 44 substeps, gives 92.340638 ppm rounded up. Add 432 controls using 35394 strain rows and 17206 focal rows. On the validation mesh at 2400 by at least sixteen with 52 substeps, the active-link sampled maximum is 92.032049 ppm rounded up and the focal product is below .999579. Three sample values exceed 92. The largest is at the initial pose, on angular panel 111 and radial panel 74. Ordered sample contact SHA-256 values are a76e7967a2decde6297f8c71ab39c76203bbde10259b14ff63aead5537b274f3, 6dc4977113e69864401a1d6f7797f42ad72907374c4f2db3b7ef5ec411be6317 and 9c07fbbf78078d8b3914febcf0fe5ad70b1bd8905174c3338abd696300751802.
 
 Archive 16727122184 SHA-256 fa5b3ae117f1e64ff2faa35ad06ffc2b8573dd2d5a52ef10c169f80d9aacadef. The two additional stages together are unequal-7.json SHA-256 a5e5967132834a30ea54a2eb0bbc48effe2fc6f7e89caf1e99902d9981058e63. The first alone is unequal-6.json SHA-256 6750064a79dd703c770e97db5482f2f6e63c3ab4182d94fb16eb54309be8bac7. The proposed trajectory comprises 1565 terms, with separate all-time certification required.
+
+## Refining the moved middle or freezing it
+
+[Refinement script](../scripts/r940_freeze_the_recovered_physical_middle_and_refine_all_71_displacements.py), commit 95dd5ca828df8a5277bca3f8bad267f8c74da705, [run 49234860069](https://github.com/Rogerhu12/math-research-public/actions/runs/49234860069). Start with the recovered fourth joint shift on top of the 123 true pulses. Add 40 angular intervals and 49 radial nodes in an independent field at each of the 72 poses, using the same interpolation conventions. Mode 0 preserves that moved middle. Mode 1 also varies it. The solve uses 140 cycles per stage, target 85 ppm, stabilization .08. The 960 by nine-offset, four-substep validation gives the following values. Displacements and normalized derivative changes are relative to the 123-pulse positions.
+
+| Middle | Additional fraction | ppm | Focal product | Displacement | Derivative |
+|---|---:|---:|---:|---:|---:|
+| Either | 0 | 90.565 | .998209 | .00003304 | .000694 |
+| Fixed | .5 | 90.077 | 1.003470 | .00010820 | .002152 |
+| Fixed | 1 | 92.874 | 1.014133 | .00018353 | .003830 |
+| Moving | .5 | 89.747 | 1.002226 | .00005160 | .001004 |
+| Moving | 1 | 89.376 | 1.011642 | .00007023 | .001494 |
+
+Values rounded up. None of these nonzero new steps passes the sampled curvature test. The largest focal product is attained at time 37 in each of the four nonzero cases. Each mode outputs refined-positions.npz with the extra coefficients only.
+
+| Mode | Archive | ZIP SHA-256 | File SHA-256 |
+|---|---:|---|---|
+| 0 | 16726918868 | 5a8d505b01c9b0ceec3226c2e6d33d2a7ef51610554a6d06dfd0fb2cfe8b652f | 153b7574052c15be27504d9cac60b5210be9a26a6632574d4957448ff7bf4996 |
+| 1 | 16727582165 | d4cde0f7bbe032fa9867a022464a68e22183a8f5127b4e768847536f73764c3a | 519c3f4a997596203f68cb79fe8af9ddfeaaac39aead2806b4e15ba56cb6e565 |
+
+Ordered validation SHA-256 values are 403dd58668280aba5142d49e9b0c6788ec90ee36f58f8a929cc5302977ef5f48 and 3a5380751a9606b45eeb955e08e34d31d26e4c499549c77f7accafc7edd12f90.

@@ -435,3 +435,5 @@
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_new_intermediate_positions_in_all_eight_physical_gaps_of_the_seventeen_spheres.py` 新插八空档真实中间姿，重算全角结。另独立验证十六层五姿实际短段三组轴速。
 
 - 2026-12-14 07:39:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。登记49234942275。用 .github/workflows/angular-projection-at-seventeen-spheres.yml 做1565项全格区间核验，导数扰动给焦界，不足则直接重算。
+
+- 2026-12-14 07:42:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。登记49234860069的冻结与再动两组，非零步均在37姿焦超限。用 .github/workflows/angular-projection-at-seventeen-spheres.yml 在真更新位置同时重选曲率、绝对位置及应变主方向。
