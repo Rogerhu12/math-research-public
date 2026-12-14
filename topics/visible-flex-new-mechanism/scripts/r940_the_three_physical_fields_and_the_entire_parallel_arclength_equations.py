@@ -8,6 +8,8 @@ from scipy.optimize import brentq
 from scipy.linalg import solve
 from math import pi
 start=time.monotonic()
+def log(tag,**kw):
+ print(sys.argv[1],tag,json.dumps(kw,separators=(',',':')),flush=True)
 
 def basis(n,m,t,q):
  # Coordinates, t, q, tt, tq, qq. Only the last column is affine.
