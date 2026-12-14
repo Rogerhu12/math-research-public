@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 7eaf39faff3608aa131d7502ab781114f6f5de72
+Latest README comparison: 8597825f738d7b2b6ff8e2a27200b87c0df3ad0d
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -29,3 +29,5 @@ Latest README comparison: 7eaf39faff3608aa131d7502ab781114f6f5de72
 [R3903](results/R3903-least-simultaneous-characteristic-energies.md) 逐点求出给定价格下可同时达到的两条特征能量最小值及闭凸能量集的精确检验，并给出不设能量帽时的显式投影。
 
 [R3540](results/R3540-thirty-three-angle-gram-test-for-the-common-reference.md) 对完整共同物面参考给出 33 角节点插值的严格余项界，支持逐径向及时间 Bernstein 单元的正负号 Gram 检验。
+
+[R3321](results/R3321-a-ninth-sextic-with-exchanged-constraints.md) 保持 R2698 共同参考和完整运动，严格扩展第九段的准确前缀；余段 <.011112 ppb，准确连续段半距下降 >.0920282。

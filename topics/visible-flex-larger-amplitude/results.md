@@ -127,3 +127,5 @@
 - [R3903](results/R3903-least-simultaneous-characteristic-energies.md) 逐点求出给定价格下可同时达到的两条特征能量最小值及闭凸能量集的精确检验，并给出不设能量帽时的显式投影。
 
 - [R3540](results/R3540-thirty-three-angle-gram-test-for-the-common-reference.md) 对完整共同物面参考给出 33 角节点插值的严格余项界，支持逐径向及时间 Bernstein 单元的正负号 Gram 检验。
+
+- [R3321](results/R3321-a-ninth-sextic-with-exchanged-constraints.md) 保持 R2698 共同参考和完整运动，严格扩展第九段的准确前缀；余段 <.011112 ppb，准确连续段半距下降 >.0920282。
