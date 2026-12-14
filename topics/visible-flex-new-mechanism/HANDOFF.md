@@ -2,13 +2,13 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：0c7166c1c636de450fdf640035ca6a788c87fbcc。
+最近已读公开根与本题 README 的提交：32199a95e21ac06c0b8e90230bb4a19c52c5b3b0。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
 ## A root　完整静母、固定g与实际闭族
 
-[直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md)：C2自由完整平均真弦.103已.44028 ppm；冻结此输入完整q/Q后M40为.33511 ppm、焦.93，尚未同g收敛；自由.107的M48结果待登记；固定R修正继续。.099整角移网格比约.04982，尚非宏幅。旧四参数固定g小弦已2.135e−12，过5e−12求解门。[早前同g与自由g](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md)保留原记录；真换像仍缺，整族界见C节。
+[直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md)：C2自由完整平均真弦.103已.44028 ppm；冻结其完整q/Q后M40为.33511 ppm、焦.93，尚未同g收敛；自由.107的M48五步降至2.25886 ppm，角矩续修；固定R修正继续。.099整角移网格比约.04982，尚非宏幅。旧四参数固定g小弦已2.135e−12，过5e−12求解门。[早前同g与自由g](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md)保留原记录；真换像仍缺，整族界见C节。
 
 [纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：C3完整两度量平均M40真弦.068已.84185 ppm、焦.792；.070仅一步1.95064 ppm，继续同频宽实际修正。宏幅、固定g及C3真换像转移三门仍缺。
 
