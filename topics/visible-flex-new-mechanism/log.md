@@ -323,3 +323,5 @@
 - 2026-12-14 09:34:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 [纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：新C3闭球幅.015实际.27053 ppm、真对跖弦.03328；幅.022升20.15 ppm，续角径精化及小步。η端价不补外喷匹配；三模平端逆、宏幅与换像均缺。
 
 - 2026-12-14 09:34:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 [固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同一g静态实际误差.6964→.06538→.007534→.002717→.0008862→.0002860→.0001620 ppm，幅.0299847、四标.05994；续径向余峰。宏幅、换像与全时仍缺；56/72/96频及紧支角样条四路宏幅在跑。整族严证85 ppm见D节。
+
+- 2026-12-14 09:35:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。改用首九姿重修的143项真实位移及每项前后两邻姿作为非仿射列，联动全段焦与四方向谱，独立十分时估价。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
