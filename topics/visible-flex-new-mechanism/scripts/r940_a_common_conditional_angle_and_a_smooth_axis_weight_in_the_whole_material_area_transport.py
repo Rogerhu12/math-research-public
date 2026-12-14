@@ -123,7 +123,8 @@ def fields(D,Y,n,az,sites):
  assert h==az+1 and 240*div==az
  nodes=np.linspace(0.,1.,div+1)
  op=partial(nodes,nodes[1:])*(.5*np.pi/240.)
- def angle(A):
+ def angle(A,op=op):
+  m=A.shape[0]
   y=np.lib.stride_tricks.sliding_window_view(A,div+1,axis=1)[:,::div]
   z=y@op.T
   full=np.cumsum(z[:,:,-1],axis=1)

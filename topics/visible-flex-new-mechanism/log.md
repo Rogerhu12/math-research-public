@@ -254,3 +254,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 11:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [直接四次真开领的全盘延拓](notes/R940-reconnecting-the-five-true-intervals-by-physical-position-and-waist-controls.md)。49270412137 七个延拓宽度在同一参考下整腰样本<.999928 ppm，h=1实焦477和253，h=.005首段1.04667，不能直接全肩外推。
 
 - 2026-12-14 11:02:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。将实际角累计改成共用中姿条件角，以各经面条面积差乘光滑权重校正。二喷Taylor双网检完整剪切。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+
+- 2026-12-14 11:04:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。共同角首轮把径向权误用于角向原函数，固定分向积分及单行维度后重新运行。
