@@ -18,14 +18,17 @@ def column(j):
             t=center+base.c.unit/4
             z=max(abs(poly(t)).upper() for poly in controls)
             if z>top:top=z;arg=k
-    return j,arg,top
+    cap=int(float(top.upper())*10**12)+2
+    assert top < base.A(cap)/10**12
+    return j,arg,cap
 
 
 def main():
     base.initialize(sys.argv[4])
     top=base.zero;location=None
     with mp.get_context('fork').Pool(4) as pool:
-        for j,k,value in pool.imap_unordered(column,range(240)):
+        for j,k,cap in pool.imap_unordered(column,range(240)):
+            value=base.A(cap)/10**12
             if value>top:top=value;location=(j,k)
     # Every actual physical position of the eleven and twelve-patch inputs is inside
     # the existing .00014 Euclidean displacement window about the uncorrected P.
