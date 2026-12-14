@@ -1,0 +1,25 @@
+name: Cover every complete spindle receiver area on the calibrated distance level
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_bound_every_original_spindle_receiver_area_on_the_calibrated_distance_level.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  area:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7]
+    env:
+      SECTION_ID: ${{ matrix.part }}
+      OPENBLAS_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip -q install python-flint==0.8.0 numpy
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_bound_every_original_spindle_receiver_area_on_the_calibrated_distance_level.py
