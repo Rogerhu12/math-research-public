@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：7bdb288701146086fc344afb152a80f599919c37。
+最近已读公开根与本题 README 的提交：9b30ae2beb4f9e88dec10d48bdb24096c729667f。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -46,8 +46,10 @@
 
 [整球分级](results/R940-lower-material-errors-on-every-pair-of-the-142-link-motion-by-opening-the-exterior-regions.md)。全12240对、142链接共一光滑靶严格74.9 ppm，全时管≥.299、初径<2.98646054、同刻材>.30018D且像正。仅(3,76)、(54,76)、(57,76)未验到74.75。续[三对邻域](scripts/r940_check_the_last_three_motion_cells_on_the_common_74_75_ppm_level_at_radius_299.py)。
 
-[镜弧精确双弦门](results/R940-an-exact-two-chord-test-on-mirror-curves-at-one-fixed-induced-metric.md)。原40区及四姿修正的真71靶，若保镜、锚短正弧转向、管≥.298645且谱趋零，则yz三标最大改量在30姿>.000292、35姿>.000278。未排有限1 ppm或换靶。续[实换中姿](scripts/r940_remove_the_positive_mirror_turn_by_changing_the_actual_middle_in_two_symmetric_strips.py)。续[实改的全时余量](scripts/r940_retain_every_material_level_while_reversing_one_positive_meridian_arc_of_the_physical_middle.py)。
+[真实中姿换靶](results/R940-a-physical-change-of-the-middle-turn-with-a-full-bridge-under-0-128-ppm.md)。改位<.595微量、整桥相对原中姿<.127058 ppm，消这一短正弧门。保74.9及管.299；另原40区换后整族对新真靶<120.127074 ppm、管.298749。
 
-[冻结极喷的定靶障碍](results/R940-the-polar-jet-of-one-frozen-tensor-rules-out-even-uniform-refinement-with-reach.md)。三姿 Hermite 靶的两条实角有极限ρK<−1.781及>3.128；仅全域谱收敛与管≥.1D已矛盾。须固定更换靶，未排1 ppm有限近似。[四实姿锁真实中姿](notes/R940-a-fourth-physical-pose-as-the-frozen-comparison-and-successive-independent-position-fields.md)独网三层138.273、111.010、104.195 ppm，尚缺全域。续[同靶三层联动](scripts/r940_coarse_and_fine_corrections_together_against_the_same_physical_middle_at_71.py)。三镜30姿yz位移必要量试值.000289。
+[镜弧精确双弦门](results/R940-an-exact-two-chord-test-on-mirror-curves-at-one-fixed-induced-metric.md)。原40区及四姿修正的真71靶，若保镜、锚短正弧转向、管≥.298645且谱趋零，则yz三标最大改量在30姿>.000292、35姿>.000278。未排有限1 ppm或换靶。
+
+[冻结极喷的定靶障碍](results/R940-the-polar-jet-of-one-frozen-tensor-rules-out-even-uniform-refinement-with-reach.md)。三姿 Hermite 靶的两条实角有极限ρK<−1.781及>3.128；仅全域谱收敛与管≥.1D已矛盾。须固定更换靶，未排1 ppm有限近似。[四实姿锁真实中姿](notes/R940-a-fourth-physical-pose-as-the-frozen-comparison-and-successive-independent-position-fields.md)独网三层138.273、111.010、104.195 ppm，尚缺全域。续[同靶三层联动](scripts/r940_coarse_and_fine_corrections_together_against_the_same_physical_middle_at_71.py)。
 
 [全时实物与定靶索引](notes/R940-index-of-physical-changes-on-the-142-links-and-the-fixed-target.md)汇总实际位置/定靶续算；[本次归档](notes/2026-12-14-handoff-before-the-two-sign-reach-pressure.md)保留十九处195对、八处118对、250对及143结完整入口。当前同一靶四网四链接实测73.450 ppm，[三钟十二网续解](notes/R940-physical-height-solves-and-independent-retests-on-the-same-hermite-comparison.md#twelve-grids-and-a-new-line-search-on-the-same-fixed-hermite-tensor)独网73.593 ppm，143结与142中点同靶独网96.367；这些尚无全域1 ppm或固定靶加密结论。续[密纬与第三层实改](scripts/r940_a_third_cartesian_position_field_on_dense_latitude_strips_of_one_fixed_hermite_metric.py)。
