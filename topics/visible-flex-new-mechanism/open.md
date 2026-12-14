@@ -36,6 +36,8 @@
 
 ## D cap　真位置改形与同一共同度量
 
+[极限上伸长与管压力同位](results/R940-a-closed-pressure-curve-on-a-smooth-reach-limit-must-meet-the-upper-strain-in-positive-length.md)。无空球弧则总压力为法向测度。C⁵同支撑圈若无直径力，上谱同位正长，C⁶有整开弧。
+
 [两号临界曲率压力](results/R940-the-two-signs-of-limiting-curvature-pressure-have-the-same-support-unless-there-is-a-circular-arc.md)。无空球弧则缩弦两号同支撑。若支撑邻域C⁵则是闭圈，各圈相对任心法向支持值跨±R。一般C¹¹与直径弦仍待排。
 
 [三高区与管分离](results/R940-the-three-measurement-regions-at-75-4-ppm-are-separated-from-all-sharp-reach-events.md)。75.4真物三高对全时焦半径≥.300，另一点.29912134以下，双端法弦在三高区均离整时极值有正隙。近焦标签两姿已迫任靶>72.9366ppm。全12240对证任一真最险标签冻结一喷必>50ppm。

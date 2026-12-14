@@ -431,3 +431,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 17:34:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 续接原生双库部分克隆与main pull，下一320分钟每20分钟执行一次并复核三份README及私库QUEUE；若README变更即转读差异。该段与现行原生段重叠，避免小时维护空档。
 
 - 2026-12-14 17:36:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 [两球心曲线的额外拓扑约束](results/R940-the-two-signs-of-limiting-curvature-pressure-have-the-same-support-unless-there-is-a-circular-arc.md#the-two-center-curves-have-linking-number-zero)：C⁵混合压闭圈的A/B互为曲率中心，所有跨分量距离≥2R且link=0，证明用球面内外平行层和带正距离的Gauss映射同伦；未据此排除全类。
+
+- 2026-12-14 17:37:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [极限上伸长与管压力同位](results/R940-a-closed-pressure-curve-on-a-smooth-reach-limit-must-meet-the-upper-strain-in-positive-length.md)。无空球弧则总压力为法向测度。C⁵同支撑圈若无直径力，上谱同位正长，C⁶有整开弧。 续全域位置和曲率。
