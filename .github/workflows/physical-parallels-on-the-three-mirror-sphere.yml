@@ -1,8 +1,8 @@
-name: Retain only one true corner value at each end of a finer cubic normal correction
+name: Two joined quartics with fixed axes on the two stressed physical links
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_free_all_but_one_corner_value_on_a_fine_physical_cubic_field.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_two_joined_quartics_and_seven_physical_variations_on_each_stressed_link.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -35,7 +35,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_free_all_but_one_corner_value_on_a_fine_physical_cubic_field.py
+            /topics/visible-flex-new-mechanism/scripts/r940_two_joined_quartics_and_seven_physical_variations_on_each_stressed_link.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -103,24 +103,10 @@ jobs:
           echo '9f9f5482ab80eec4bd826d8e576fa51218c1bcffbb3dc976f5d545f58c277932  endpoints.zip' | sha256sum -c -
           unzip -p endpoints.zip 'endpoints.npz' > endpoints.npz
           echo '9d8112513ce6c31ce4fa740825af3171d4ebaad517a9a7e9374db4832a571650  endpoints.npz' | sha256sum -c -
-          for delay in 0 10 30 90; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16732002722/zip" > physical-local-foci.zip; then break; fi
-          done
-          echo '865f94c7a2686ac9d0cfb9416ce2f49b0e1a7b5f82cd1395619ec5516579d8d2  physical-local-foci.zip' | sha256sum -c -
-          unzip -p physical-local-foci.zip 'physical-local-foci.npz' > physical-local-foci.npz
-          echo 'b28ec752e68f9e0544162985e8c9a0d1beb9dd1f1b4c3c7e63d70d2ea08d20e6  physical-local-foci.npz' | sha256sum -c -
-          for delay in 0 10 30 90; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16733252382/zip" > incremental-local-foci.zip; then break; fi
-          done
-          echo 'e1c9b156574e70fcd4a0f225b943587aa4e533023b16330ef92b4c6da309035a  incremental-local-foci.zip' | sha256sum -c -
-          unzip -p incremental-local-foci.zip 'incremental-local-foci.npz' > incremental-local-foci.npz
-          echo '38793bb79b36b5401e52e3fc4016fab11c313fcd941a3c1b0e707cd036c1f6a9  incremental-local-foci.npz' | sha256sum -c -
       - name: Price all contacts against coupled quarter and midpoint positions
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_free_all_but_one_corner_value_on_a_fine_physical_cubic_field.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_two_joined_quartics_and_seven_physical_variations_on_each_stressed_link.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           python - <<'PY'
           from pathlib import Path
@@ -133,6 +119,6 @@ jobs:
           python "$program" "$parameters"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: corner-foci
-          path: corner-foci.npz
+          name: joined-time
+          path: joined-time.npz
           if-no-files-found: error

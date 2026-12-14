@@ -284,3 +284,4 @@
 - 2026-12-14 09:11:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。四十区间真物在同点所有实时间对的单方向价均<77.60 ppm，四方向价>77.64180913 ppm，实际共同张量上界<77.68 ppm。两上界仅此点。
 
 - 2026-12-14 09:13:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。四十区间物固定共靶143姿，122姿有实改，133姿采样低于68.198 ppm，首九姿未降。加强首段正则与线搜索，并改用720角六分时独验。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+- 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_two_joined_quartics_and_seven_physical_variations_on_each_stressed_link.py` 将第2、7段各分两个四次段，联动七张真实内姿，同时钉住三截距。
