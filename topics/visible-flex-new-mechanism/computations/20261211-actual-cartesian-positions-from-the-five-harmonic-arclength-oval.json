@@ -4,8 +4,8 @@
  "radial_intervals": 112,
  "pole_intervals": 41,
  "pole_terms": 10,
- "harmonics": 28,
- "angles": 81,
+ "harmonics": 48,
+ "angles": 113,
  "offsets": [
   0,
   0.2113248654051871,
@@ -18,7 +18,7 @@
   0.713,
   0.933
  ],
- "check_angles": 193,
+ "check_angles": 257,
  "check_pole": 81,
  "iterations": 40,
  "damping": 1e-7,
@@ -35,7 +35,7 @@
  "recovery_radial": 501,
  "ode_rtol": 1e-11,
  "ode_atol": 1e-13,
- "purpose": "The radius-fixed .100 request stopped at actual C=.0992870363453 and49.9974ppm. Do not force the old unattained target. First repair this actual position at its actual chord and the unchanged radius1.13718039043. Reduce physical step regularization by1000, use exact angular moments, and only after recovery use two genuine same-radius states for short physical predictions.",
+ "purpose": "Continue the actual M48 chord .107 state after five improving steps reached2.258857ppm. Use exact angular-moment normal assembly, with full small direct matrix comparison before solving, to remove the ten-minute assembly bottleneck. Lower the physical derivative step penalty tenfold, retain the entire focal soft/hard and actual fine-grid geometry gates, and repair the actual state before any larger chord is advanced.",
  "ramp_knots": 17,
  "canonical_fit": true,
  "mean_profile_gauge": false,
@@ -161,19 +161,13 @@
   5,
   6
  ],
- "position_harmonics": 32,
+ "position_harmonics": 48,
  "chord_targets": [
   "initial",
-  0.0994,
-  0.0996,
-  0.1,
-  0.1007,
-  0.1018,
-  0.1034,
-  0.1058,
   0.109,
-  0.114,
-  0.121,
+  0.112,
+  0.116,
+  0.122,
   0.13,
   0.142,
   0.158,
@@ -182,33 +176,38 @@
   0.24,
   0.28,
   0.325,
-  0.38,
-  0.44,
-  0.51,
-  0.59,
-  0.68,
-  0.78
+  0.377,
+  0.435,
+  0.5,
+  0.575,
+  0.66,
+  0.755,
+  0.86
  ],
  "marker_x": 0.69,
  "marker_tolerance": 1e-8,
- "physical_regularization": 1e-9,
+ "physical_regularization": 3e-8,
  "focus_ceiling": 0.985,
  "fit_first_weight": 0.02,
  "fit_second_weight": 0.0002,
  "reference_position_base": true,
  "normal_rebuild_every": 3,
- "second_derivative_regularization": 1e-11,
+ "second_derivative_regularization": 3e-10,
  "check_curvature_during_search": true,
  "trial_metric_limit": 0.00005,
  "min_radial_support_ratio": 0.21,
  "restore_direct": {
-  "input": "inputs/cart-state-01.npz",
-  "sha": "3ae168bd9f859aa4494fc4e0df41c0e88d140b7dcf22059ed956aff868ff838c"
+  "input": "inputs/cart-state-00.npz",
+  "sha": "df6d4cb6d7bbb5e9acde345477b3a54a4878a5bc7b2f318e22e4cefb50bbe9ae"
  },
  "predictor_states": [
   {
-   "input": "inputs/cart-state-00.npz",
-   "sha": "519cb66dfd19bf0da044e735c72b4aca343ce9fc5d985d6d432ae413b0eb2e8a"
+   "input": "inputs/predictor-099.npz",
+   "sha": "647442223abd750de2c5e3d6f75b0399cdce9a4870a1740af848b2c323a52784"
+  },
+  {
+   "input": "inputs/predictor-103.npz",
+   "sha": "0fbf174bb67293f6a5348505347868b9a77c5534ae2cdf91bd69b7055dcc6da6"
   }
  ],
  "position_predictor_degree": 2,
@@ -219,10 +218,7 @@
  "focus_soft": 0.93,
  "max_meridian_log_scale": 0.8,
  "report_metric_spectrum": true,
- "preserve_radius": true,
- "radius_tolerance": 2e-9,
  "streamed_normal": true,
  "normal_radial_block": 32,
- "radius_target": 1.1371803904306819,
  "normal_assembly": "angular_moments"
 }
