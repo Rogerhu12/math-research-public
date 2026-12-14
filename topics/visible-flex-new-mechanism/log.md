@@ -101,3 +101,5 @@
 - 2026-12-14 21:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_a_static_solve_on_the_complete_caps_preserving_the_positive_arc_and_its_true_transverse_derivative.py)。换入全时严格正角率腰后，保整腰及横向一喷，放开其余所有120角、102径实际位置反算。用相同实中姿比较，六姿独立复格。
 
 - 2026-12-14 21:24:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 49395539051确认真中姿腰率全>.013644284，续算完整腰周每格横主曲率和Gauss曲率符号，检查非脐Cauchy领入口。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
+
+- 2026-12-14 21:25:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 区间证明。49395539051 两物新真中姿整腰k>.013644284且|K|<.62007344，半程179整角格保持正率、138格通过横率预算；11格上至少一实际整数姿<−.68234698。

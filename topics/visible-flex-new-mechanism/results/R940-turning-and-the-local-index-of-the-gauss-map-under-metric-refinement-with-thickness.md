@@ -54,3 +54,40 @@ For $K>0$ the local convexity argument from the cited persistence result already
 The product of the two reflections acts as a half turn on both tangent planes, in the source and at the normal on the target sphere. Indeed the reflection lines are distinct and the normal belongs to both image planes. In a tangent projection chart for $Y$ at the crossing and a tangent chart for the unit sphere, the normal map centered at its value is odd. A sufficiently small centered circle avoids zero in its image by discreteness. The winding of that image is odd, since opposite points have opposite images. Hence the local index at the crossing is odd. Under the last displayed threshold in the statement it is strictly less than three and must be one.
 
 To prove the uniform neighborhood assertion, assume branch points tend to $p$ in a sequence of limiting surfaces. Normalize by translation. Their locally uniform $C^{1,1}$ bounds give a subsequence converging in $C^1$ to another limiting isometry. It can also be obtained by a diagonal choice of the original time slices converging in position. Choose consistent normal signs. Use a fixed small oriented disk about $p$ of injectivity of the limiting normal, with $K$ nonzero throughout its closure. The images of its boundary stay away from a small closed target disk about the limiting center normal. On this target disk the limiting degree has absolute value one. The same holds for the sequence by uniform convergence, and the nearby alleged branch values belong to that target disk. Every preimage has the same local orientation and a branch contributes absolute index at least two. This contradicts degree one.
+
+## The entire physical middle has strictly positive signed waist curvature
+
+**Proved by interval arithmetic.** In both [complete motions](./R940-a-physical-change-of-the-middle-turn-with-a-full-bridge-under-0-128-ppm.md#an-explicit-clock-width-for-both-full-motions), the actual fixed comparison is the repaired middle. In the positive quadrant of its waist, use angle $\phi$ increasing from the positive first axis to the positive second. The repair vanishes on a neighborhood of that whole circle. The signed turning rate $k_*$ and Gaussian curvature $K_*$ on the mirror of that fixed surface satisfy
+$$
+               k_*>.013644284,\qquad |K_*|<.62007344 .
+$$
+Thus the whole middle waist bounds a strictly convex disk. It cannot have an interval of negative signed turning of the kind tested in the [directional search](../notes/R940-the-actual-142-link-position-solves-on-the-fixed-repaired-middle.md#directional-waist-test-on-this-reference).
+
+For each motion and on the first 71 links at least 179 of the 240 closed angular panels have strictly positive $k_t$ throughout. At least 138 panels pass the stronger condition
+$$
+                           k_t>.299\,|K_*|
+$$
+at the same material label throughout these links. The exchange symmetry supplies the reversed panel list on the other 71 links, so at least 36 panels pass this last test for the whole motion. The test only checks that a transverse curvature giving that product at this label would have modulus below $1/.299$. It does not alter any metric or realize that transverse curvature.
+
+Strict positivity on the entire movie fails. For each input, somewhere on panel 11 at an integer clock in the first half the signed rate is below $-.68234698$. This does not contradict the strict positivity of the physical comparison.
+
+### Computation
+
+Use the [position and signed curvature program](https://github.com/Rogerhu12/math-research-public/blob/72bd05015a3f93c8a098df7106d894b26219bb16/topics/visible-flex-new-mechanism/scripts/r940_curvature_signs_and_the_exact_transverse_cost_at_the_waist_of_each_physical_clock.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/72bd05015a3f93c8a098df7106d894b26219bb16/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 72bd05015a3f93c8a098df7106d894b26219bb16, [run 49395539051, job 152030996190](https://github.com/Rogerhu12/math-research-public/actions/runs/49395539051/job/152030996190). Archive 16812625368 has SHA-256 e5c80bca2a9a269e67ba8b8bbfe6a7f752b36ee3abfea92e9b467281812cfc6b. The clock-envelope.json SHA-256 is dac975dedb4ae0e4bce70b50c15ce80ce3dbdaa912c301e4a29a3663c2ce1931.
+
+The octant uses panels $j=0,\ldots,239$ of width $\pi/480$ with normalized angular coordinate $x\in[-1,1]$. For a position control let $X_i$ be its unscaled Cartesian quintic controls in the first radial span and put
+$$
+ U=(\partial_x X_0)_{xy},\quad B=(X_0-2X_1+X_2)_{xy},
+ \quad Z=(X_1-X_0)_z,\quad M=U\cdot U,
+ \quad P=\det(U,\partial_xU),\quad Q=\det(U,B).
+$$
+At the mirror the angular and radial directions are principal. The two signed curvatures against the left normal of the oriented planar curve are
+$$
+     \frac{P}{a M^{3/2}},\qquad
+     \frac{4Q}{5a\sqrt M\,Z^2},
+$$
+where $a$ is the common physical position scale. Indeed the first and second derivatives in the radial span parameter have factors 5 and 20, and the first derivative lies on the vertical axis. Multiplication gives the Gaussian curvature used in the program. Use the final cubic endpoint of the first half for $k_*$ and $K_*$. The initial direction there points along the positive second axis. The other quadrants are reflections with reversed material order where necessary. The simple closed mirror of a sphere embedding with this positive curvature is strictly convex by the planar turning theorem.
+
+For each affine or cubic link of degree $n$ form the Bernstein controls $P_i,M_i$ of degree $2n$ by convolution with weights $\binom{n}{h}\binom{n}{i-h}/\binom{2n}{i}$. For each angular argument, the inequalities $M_i>0$ and $P_i/(aM_i^{3/2})>b\ge0$ for all $i$ imply $P/(aM^{3/2})>b$ on the whole link by convexity of the $3/2$ power. No negative bound on the continuous quotient is deduced this way. For the negative witness use $i=0$ specifically, a true endpoint.
+
+The computation uses eight closed angular subcells per panel. For both inputs the minimum of the lower bounds at the middle exceeds $.013644284001$ and the maximum of the moduli of the Gaussian curvature enclosures is below $.620073437$. Of the 240 panels, 61 do not pass the full temporal control test for $b=0$, and 102 do not pass it for $b=.299|K_*|$. The smallest upper endpoint over the actual initial controls of individual links is below $-.6823469838$ on panel 11. Classification of a failed control test alone would not suffice to assert a negative rate.
