@@ -180,3 +180,4 @@
 2026-12-14：D205实际首姿＋大场分支27真步.615661→.177038（非ppm），训练几何通过、独立更密网尚缺；场与实初位移均锁哈希，见宏首输入记录。未转用D205的整管证。
 
 - 2026-12-14 21:58:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 首次逐格支付发现角格长度并非都不足.0064，重用已付弧长端点，输出真上界作为格间弓高代价。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
+- 2026-12-14 22:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_the_complete_positive_waist_motion_at_a_fixed_adjusted_middle_and_seventy_one_cap_intervals.py)。固定六姿联调后的实际中姿，正腰角度及横速沿全钟精确保留，逐71时段校正接盘并在两独立整钟网复算全部姿态。
