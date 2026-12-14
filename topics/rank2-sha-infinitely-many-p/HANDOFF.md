@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：4283f1902a35a41fa6e08e11370ed1822bc4092e
+最近读过的提交：4020509c2def33998e344c71755180bacf9724b2
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）；有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留完整入口。
 
@@ -92,10 +92,10 @@ R4180–4220 对 $E_{-39}:y^2=x^3+39x$ 给真正普通测度、全部 tame 迹�
 
 ## 新增数学结论
 
-### R4272：The actual reflection-field trace torsor realizes the original Beilinson–Flach boundary in the reduced usual primary
-
-在原 E225 与解析秩一 Heegner 伴 A 的 dihedral 塔，取反射定域 F_n、J_n=ker(Tr Res_{F_n/Q}A→A)。实际纤维 X_n(T)=Tr^{-1}(T) 在每处可解：离 p 的未分歧 trace 与分量群，p 处非 anomalous 普通 formal norm，及二次下降全部核实。因此 X_n(T) 属于真通常 Sha(J_n/Q)[p^n]。仿射置换 I/I²≅(Z/p^n)(ε) 给 marked ρ_n:J_n[p^n]→E[p^n]，逐 cochain 计算 ρ_*∂X_n(T)=−b_n∪κ_n(T)，并在原 cyclotomic Kato 系数各商严格相容，恢复真实 BF 中心边界。若原严格 s_M≠0，则该真纤维在 usual Sha/p^n及约化通常主部中的阶均≥p^{n−C}，有限菜单保证每个保留普通 p 至少两个 M 有此性质。增长发生于维数增长的 J_n，仍需原正号点迹突破第二范数分支，不能据此宣称原 Sha 有限。[完整证明](results/R4272-the-actual-reflection-field-trace-torsor-realizes-the-original-beilinson-flach-boundary-in-the-reduced-usual-primary.md)。
-
 ### R4276：Two genuine reflection-field trace fibers and their Cassels–Tate pairing give the original strict Bockstein at every precision
 
 将两个真实反射域点迹纤维的 Cassels–Tate 配对与原 strict Bockstein 完整识别：奇阶循环置换格上 D=γ−γ^{-1} 从 quotient-by-diagonal 到 augmentation 格为整同构，反射变号抵消 quadratic twist，故 J_n(A)^∨≅J_n(E) 无 p-指标损失。marked ρ_n 的 Cartier dual 把 Q 送到 (jQ)_j，D 后为 (−2Q)_diag，给第二实际纤维 δ_E(−2P)。Poincaré/Weil 配对与 Kummer 双边界推出 2H_M(T,w)=〈b∪κ(T),w̃〉，H_M 的有限层值恰 h_n=CT(δ_A(T),D^{-1}δ_E(P))，p h_{n+1}=h_n。每个精度都保留原两点严格方向；非零读数阶精确 p^{n−d}。其秩一核含所有实际 universal norm，但正交于这一族纤维尚不保证是真点迹。[完整证明](results/R4276-two-genuine-reflection-field-trace-fibers-and-their-cassels-tate-pairing-give-the-original-strict-bockstein-at-every-precision.md)。
+
+### R4280：A genuine invariant character of the reduced primary over the dihedral tower from the kernel of the original point height
+
+在第二真点范数分支且 s_M≠0 时，原高度核的 primitive P^0 给真实正号迹纤维 Y_n。高角全 Selmer=真点线使 J_n 上可除通常 Sha 的角色支撑被固定非平凡旧层控制，故 Y_n 的约化阶仍≥p^{n−C}。秩一伴的底域 Sha[p∞]=0 及每处 norm 满射给 exact δ_A A(Q)→Sha(J_A)→Sha(A/F_n)→0；Y_n 的 CT 字符消点核，下降为整个后者的真有限字符。再经 reflection 投影，它在 cyclic trace-zero 子群上 Γ 不变；对全主部的差只依赖底域 trace，且消底域 divisible，乘固定底域约化群的指数即得到兼容 ψ_n:(Sha(A/M_n)_red)_{Γ,c+}→p^{-n}Z/Z、像阶≥p^{n−C}。因此实际 reduced/通常 Selmer 极限的对偶含 Γ,c 固定 Z_p 线。没有假设 reduced 不变元必可不变提升，也未把底域伴有限误用为逐层一致上界。[完整证明](results/R4280-a-genuine-invariant-character-of-the-reduced-primary-over-the-dihedral-tower-from-the-kernel-of-the-original-point-height.md)。
