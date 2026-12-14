@@ -330,3 +330,5 @@
 
 - 2026-12-14 23:54:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 D D238横腰两度量行与实际周长同时加入第三真位场。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
 - 2026-12-14 23:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 更新physical-parallels工作流与[计算源](scripts/r940_the_centered_radial_expansion_at_the_two_saddle_corrections_of_the_frozen_metric.py)，初验Arb中点半径乘积不足，改对两正对角下端及交项上端判定，并按原Bernstein差分转递归幂基，消去径角首喷区间膨胀。
+
+- 2026-12-14 23:57:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 小速度方向变形在面积下触和速度下触无一阶损失，光滑正底至少一上速触点有曲率余量。 results/R940-diffusion-in-the-smaller-singular-direction-separates-the-lower-and-upper-contacts.md。

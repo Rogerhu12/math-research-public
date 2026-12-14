@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：9828e468d2b545069fe6074c66b71f6ac7e4fe25。
+最近已读公开根与本题 README 的提交：ffaf88beb31928dabb798997c1ead4000ba84bd8。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -29,6 +29,8 @@
 ## D cap　整闭球实位移
 
 [短弦增长与大位窗](results/R940-a-short-chord-growth-bound-and-a-425-millionths-position-window-through-the-whole-motion.md)。整时距106基面≤.001764、曲率半径≥b即真管≥b（.298645≤b≤.30）。保三镜，若b=.29866、初≤.000080且末≤.000425则两宏量同刻。
+
+[小速度方向热流](results/R940-diffusion-in-the-smaller-singular-direction-separates-the-lower-and-upper-contacts.md)。上下两速和面积三门，光滑局部最小上触需μ²K≥K_g。真鞍足不够，未得极限同位。
 
 [热流新上界](results/R940-an-upper-heat-barrier-for-the-square-of-the-large-speed-divided-by-the-small-speed.md)。λ²/μ驻点四平方和、平面单触即仿射。改靶H₁/(1.000056)²可收整族，双活跃未排。
 

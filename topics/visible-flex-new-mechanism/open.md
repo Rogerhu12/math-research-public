@@ -55,6 +55,8 @@
 
 [冻结极喷的定靶障碍](results/R940-the-polar-jet-of-one-frozen-tensor-rules-out-even-uniform-refinement-with-reach.md)。三姿 Hermite 靶的两条实角有极限ρK<−1.781及>3.128；仅全域谱收敛与管≥.1D已矛盾。须固定更换靶，未排1 ppm有限近似。
 
+[小速度方向热流](results/R940-diffusion-in-the-smaller-singular-direction-separates-the-lower-and-upper-contacts.md)。上下两速和面积三门，光滑局部最小上触需μ²K≥K_g。真鞍足不够，未得极限同位。
+
 [热流新上界](results/R940-an-upper-heat-barrier-for-the-square-of-the-large-speed-divided-by-the-small-speed.md)。λ²/μ驻点四平方和、平面单触即仿射。改靶H₁/(1.000056)²可收整族，双活跃未排。
 
 [全压鞍切面](results/R940-the-volume-fraction-separates-both-pressure-laws-and-forces-saddle-tangents.md)。体积分数分离两号，压力几乎每点同一子列双饱和。局部K严格避−1/R²可排压力，含精确H₁、R=.29866。正误差层未排。
