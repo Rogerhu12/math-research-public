@@ -4,8 +4,8 @@
  "radial_intervals": 112,
  "pole_intervals": 41,
  "pole_terms": 10,
- "harmonics": 26,
- "angles": 113,
+ "harmonics": 36,
+ "angles": 81,
  "offsets": [
   0,
   0.173,
@@ -20,7 +20,7 @@
   0.713,
   0.933
  ],
- "check_angles": 149,
+ "check_angles": 129,
  "check_pole": 81,
  "amplitudes": [
   0.03,
@@ -54,12 +54,12 @@
   1e-11,
   1e-12
  ],
- "recovery_angles": 81,
+ "recovery_angles": 97,
  "recovery_pole": 41,
  "recovery_radial": 301,
  "ode_rtol": 1e-11,
  "ode_atol": 1e-13,
- "purpose": "Continue the new one-control ninth metric branch using exact pointwise Gauss elimination n=(K+m*m)/a while a is positive. Represent a and m through physical angular frequency 52, restore their actual preceding state, and solve both Codazzi equations with only the negative-curvature-band metric coefficient free. The whole metric is still being chosen; actual closed Cartesian recovery and an independent grid remain mandatory.",
+ "purpose": "Resolve the measured frequency-54 and higher Codazzi tail on the positive-a one-control ninth branch. Keep exact Gauss elimination, extend a and m through physical angular frequency 72, and add the 32 nested radial knots in the independently localized bands. The work and independent angular grids have 81 and 129 points. The single metric coefficient may still change during the prescribed-amplitude continuation.",
  "ramp_knots": 17,
  "canonical_fit": true,
  "mean_profile_gauge": false,
@@ -113,7 +113,39 @@
   1.418,
   1.414,
   1.408,
-  1.396
+  1.396,
+  0.3562223123826755,
+  0.36917585101477274,
+  0.3821293896468701,
+  0.39508292827896735,
+  0.4080364669110646,
+  0.42099000554316196,
+  0.4339435441752592,
+  0.44689708280735646,
+  0.4598506214394538,
+  0.47280416007155107,
+  0.4857576987036484,
+  0.4987112373357457,
+  0.5116647759678429,
+  0.5246183145999402,
+  0.5375718532320375,
+  0.5505253918641347,
+  0.5634789304962321,
+  0.5764324691283295,
+  0.5893860077604266,
+  0.602339546392524,
+  1.2500164779973884,
+  1.262970016629486,
+  1.275923555261583,
+  1.2888770938936802,
+  1.3018306325257778,
+  1.314784171157875,
+  1.327737709789972,
+  1.3406912484220697,
+  1.3536447870541668,
+  1.366598325686264,
+  1.3795518643183615,
+  1.3925054029504587
  ],
  "partial_metric": {
   "parameters": [
@@ -125,7 +157,7 @@
  },
  "rational_gauss": true,
  "restore": {
-  "input": "inputs/gc-state-03.npz",
-  "sha": "a4891a0d6e628fbbb0f80866b228339e5bf7f0f60637bd336a5e801d2dc82ca5"
+  "input": "inputs/gc-state-00.npz",
+  "sha": "d2aa688b93a85d4e7b36bdb5837fb37a00beb4241af76688e183694ece5864df"
  }
 }
