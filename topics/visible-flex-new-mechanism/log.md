@@ -474,3 +474,5 @@
 - 2026-12-14 14:09:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [旧端微分必付76.0248496 ppm](results/R940-a-two-endpoint-bound-at-76-0248496-ppm-and-a-physical-update-below-it-on-the-entire-support.md)。97格单方向只用首末。端位移小于10⁻⁷的新17项在54格全时低于75.9，未作全球75.9主张。 续全域位置和曲率。
 
 - 2026-12-14 14:10:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 C3真实.053弦已2.61625ppm且细网焦比.6611；保留真实细网门，降低两阶位置步正则并先精化同弦，过门后才续.054。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
+
+- 2026-12-14 14:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [八个真位置半正定约束](notes/R940-eight-signed-physical-matrices-and-a-free-metric-in-the-quartic-control-update.md)。受控角向不固定，共同靶可逐点三维消元；平衡剩余压力给校正量误差界。接实控求解。
