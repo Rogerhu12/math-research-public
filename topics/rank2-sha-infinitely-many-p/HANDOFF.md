@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：20693e73b1e2fedbad8cef055c03bfc0c8f2371a
+最近读过的提交：35ada834ee0dbbc50d21300e9de51fc5d562987b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留完整入口。
 
@@ -47,10 +47,6 @@ R3333 未取商核的高度下界、R3454 的真 Kronecker 商、R3939/3943 未�
 
 ## 新增数学结论
 
-### R3562：All simultaneous Hecke-neighbor division paths have exactly the ordinary face sums as geometric monodromy relations
-
-固定模曲线上任意有限组全 Hecke 邻居的整深解析除点 monodromy 仅受逐向 Hecke 面和约束；指定 CM 分支的原绕行仍须独立算术信息。[完整证明](results/R3562-all-simultaneous-hecke-neighbor-division-paths-have-exactly-the-ordinary-face-sums-as-geometric-monodromy-relations.md)。
-
 ### R4224：The exact common distinguished and separated Hasse densities for the two genuine Gaussian rank-two targets
 
 两固定高斯秩二真目标的共同可用密度为9/64，其中3/32的 Hasse 方向分离；原普通一导不由裸 Lie 分离或 MW 高度定理推出。[完整证明](results/R4224-the-exact-common-distinguished-and-separated-hasse-densities-for-the-two-genuine-gaussian-rank-two-targets.md)。
@@ -86,3 +82,7 @@ R3333 未取商核的高度下界、R3454 的真 Kronecker 商、R3939/3943 未�
 ### R4055：The first power-map trace is a fixed old Cartier pencil and is nonzero for all but square-root many ordinary primes
 
 原首次幂迹模 p 是固定旧 Cartier 铅笔，除平方根量级普通素数为零外均非零；第二迹丢掉这些真旧方向，原常数仍深两阶。[完整证明](results/R4055-the-first-power-map-trace-is-a-fixed-old-cartier-pencil-and-is-nonzero-for-all-but-square-root-many-ordinary-primes.md)。
+
+### R3574：A single norm-one lift of each original Fermat derivative on both study primes and only conjugate split exterior divisors
+
+相隔固定深度的原 Fermat 全局乘积比及共轭商给真范数一提升；无穷位和不分裂外位严格为零，只留成对分裂外位及原标记深度。[完整证明](results/R3574-a-single-norm-one-lift-of-each-original-fermat-derivative-on-both-study-primes-and-only-conjugate-split-exterior-divisors.md)。

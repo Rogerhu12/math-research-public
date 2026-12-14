@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3574（A single norm-one lift of each original Fermat derivative on both study primes and only conjugate split exterior divisors）**。相隔固定深度的原 Fermat 全局乘积比及共轭商给真范数一提升；无穷位和不分裂外位严格为零，只留成对分裂外位及原标记深度。[完整证明](results/R3574-a-single-norm-one-lift-of-each-original-fermat-derivative-on-both-study-primes-and-only-conjugate-split-exterior-divisors.md)。
+
 - **R4055（The first power-map trace is a fixed old Cartier pencil and is nonzero for all but square-root many ordinary primes）**。原首次幂迹模 p 是固定旧 Cartier 铅笔，除平方根量级普通素数为零外均非零；第二迹丢掉这些真旧方向，原常数仍深两阶。[完整证明](results/R4055-the-first-power-map-trace-is-a-fixed-old-cartier-pencil-and-is-nonzero-for-all-but-square-root-many-ordinary-primes.md)。
 
 - **R4051（Two power-map traces of an integral Laurent polynomial recover the untranslated central digit in characteristic zero）**。原未平移中央系数由真 Laurent 微分的两次幂迹在特征零精确读取；首迹次数有固定界，完整向量仍带实际阶乘分母。[完整证明](results/R4051-two-power-map-traces-of-an-integral-laurent-polynomial-recover-the-untranslated-central-digit-in-characteristic-zero.md)。
