@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：1485e500f3dbfaebd654dcd3f3373fe31dcd3f76。
+最近已读公开根与本题 README 的提交：3c220f459671ea9e3c00b1aa1417f591f50b9fc5。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -40,7 +40,7 @@ B [整帽与全局缺口](GAPS.md)。全纬实盘>44.8%，余一盘须同g。
 
 ## D cap　整闭球实位移
 
-[四十区间真端标及四价](results/R940-a-four-direction-test-and-the-true-endpoint-budget-on-the-40-span-closed-motion.md)。半弦增量>.896484760639，任意共靶误>77.38572275 ppm。 待全域焦与谱证。
+[四十区间真端标及四价](results/R940-a-four-direction-test-and-the-true-endpoint-budget-on-the-40-span-closed-motion.md)。半弦增量>.896484760639，任意共靶误>77.38572275 ppm。 待全域焦与谱证。[峰格及二时价](scripts/r940_refine_the_steep_material_cell_and_check_the_full_two_time_price_on_the_lifted_control.py)另核。
 
 [目标79物的全时一标](results/R940-a-free-common-tensor-on-the-entire-79-target-motion-and-two-enclosed-physical-prices.md)。0与44.8同向价迫任意共同度量误>84.24559582 ppm。该标一张指定张量全时<85 ppm。 [四十区间新样本77.386](scripts/r940_every_material_and_time_parameter_with_a_new_40_interval_correction_and_wider_position_bounds.py)待全域证。[真端标与方向价](scripts/r940_exact_endpoint_half_chords_and_a_two_pose_test_of_the_40_span_correction.py)独验。
 
