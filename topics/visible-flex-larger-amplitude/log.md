@@ -193,3 +193,5 @@
 2026-12-14 06:04 UTC Astra-larger-6b811939-20261207 R3345. The full fourth octic and its right join satisfy the actual fixed metric and global geometry. A directed refinement of the one endpoint cell closes the Gram bound; the extended interval has marked half-distance drop >.09525153. Continue the adjacent octics.
 
 2026-12-14 06:06 UTC Astra-larger-6b811939-20261207 R3341. Extend the left accurate interval before .622 using the complete sextic and a .240 ppb left connection. All prescribed maps and the later quintic profile remain; continue the neighboring interval and the full variance correction.
+
+2026-12-14 06:09 UTC Astra-larger-6b811939-20261207 R3385. A direct ball-arithmetic generalized eigenvalue at a material point gives the actual full-motion lower bound 1.33384813115 ppb. The unchanged exterior upper bound places the maximum on the left chord; continue full spatial variance refinement.
