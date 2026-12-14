@@ -383,3 +383,5 @@
 - [R3489](results/R3489-a-second-piece-before-the-accurate-622-pose.md) 准确.622姿之前新增六次曲线的闭前21/64段全物料全时间<.01 ppb，合并左准确弧半距降>.00682763；旧连接替换仍待独立检验。
 
 - [R3513](results/R3513-two-connections-to-new-left-extension.md) 两真实连接均通过；左准确弧半距降>.00682767085，四准确区间总降>.10963338，短右弧版本仍>.10885016。
+
+- [R3509](results/R3509-common-lower-bound-outside-inner-ninth-corrections.md) 旧九段R3433/R3477和其混合共享未改见证>.84530155045914 ppb；同方向新场价>.71053821642913。
