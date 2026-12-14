@@ -48,13 +48,18 @@ def squared_speed(P):
     # P contains actual position control polynomials in local x. At x=-1
     # we obtain the six quintic Bernstein coefficients in radial f.
     t=arb_poly([0,1]);s=arb_poly([1,-1]);Q=arb_poly([])
+    velocity_errors=[]
     for coordinate in P:
         values=[p(-base.one)*base.q.scale for p in coordinate]
         assert len(values)==6
+        mids=[v.mid() for v in values]
+        errors=[abs(v-m).upper() for v,m in zip(values,mids)]
+        velocity_errors.append(5*max(a+b for a,b in zip(errors,errors[1:])))
+        values=mids
         d=sum((5*math.comb(4,k)*(values[k+1]-values[k])*(t**k)*(s**(4-k))
                for k in range(5)),arb_poly([]))
         Q+=d*d
-    return Q
+    return Q,sum((v*v for v in velocity_errors),arb(0)).sqrt()
 
 
 def main():
@@ -67,7 +72,9 @@ def main():
             weights=[math.comb(4,j)*time**j*(1-time)**(4-j) for j in range(5)]
             pos=[[sum((as_ball(w)*control[axis][n] for w,control in zip(weights,rows[link]) if w),base.Poly([0]))
                   for n in range(6)] for axis in range(3)]
-            length,count=integrate_speed(squared_speed(pos),arb(1))
+            Q,err=squared_speed(pos)
+            length,count=integrate_speed(Q,arb(1))
+            length+=arb(0,1)*err
             lengths[i]+=length
             leaves[i]+=count
         if k%15==0:
