@@ -267,3 +267,5 @@
 - 2026-12-14 19:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md#a-guarded-evaluation-of-the-reference-center)。40步285结细网验算因Newton矩阵病态中断。限正余步长后各组减量估计<1e−7，72姿改形细网85.30147，原靶已排精确。
 - 2026-12-14 19:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md#constant-weights-on-the-quarter-poses)。12对非零权工作网93.36743，细网94.99024与94.57900。固定同12权实际改位置中。
 - 2026-12-14 19:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_active_material_directions_outside_twelve_changes_for_the_affine_metric_weights.py)。在十二处改形之外提取常凸权联合极限的非负对偶，供连续钟实方向下界与后续环境张量校正。
+
+- 2026-12-14 19:42:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [冻结极喷的定靶障碍](results/R940-the-polar-jet-of-one-frozen-tensor-rules-out-even-uniform-refinement-with-reach.md)。三姿 Hermite 靶的两条实角有极限ρK<−1.781及>3.128；仅全域谱收敛与管≥.1D已矛盾。须固定更换靶，未排1 ppm有限近似。 原生49375215107。继续按真曲率限制重选可精化的比较度量，另续.299管的两小区和主区。

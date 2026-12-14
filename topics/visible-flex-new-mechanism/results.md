@@ -1,5 +1,7 @@
 # results：当前结论与完整历史索引
 
+- [冻结极喷的定靶障碍](results/R940-the-polar-jet-of-one-frozen-tensor-rules-out-even-uniform-refinement-with-reach.md)。三姿 Hermite 靶的两条实角有极限ρK<−1.781及>3.128；仅全域谱收敛与管≥.1D已矛盾。须固定更换靶，未排1 ppm有限近似。
+
 - [单一环境系数场](results/R940-a-single-ambient-coefficient-field-for-a-fixed-metric-without-the-seam-jump.md)。任逐点可行的严格全时谱门均容有限环境三次样条定靶，曲率连续，十一处实改的系数距I小于74.756 ppm。尚未达1 ppm。
 
 - [570姿靶的三处真K跳](results/R940-the-intrinsic-curvature-of-the-fixed-quarter-clock-comparison-jumps-at-three-material-seams.md)。原十一处改动的570项固定75 ppm中心在三个实径缝的内禀曲率有跳变，排除该靶的C²精确浸入。未排平滑近似或另一靶。[一般点态规则](results/R940-the-intrinsic-curvature-of-the-fixed-quarter-clock-comparison-jumps-at-three-material-seams.md#a-local-rule-for-changing-the-target) 对任输入、任缝保K连续当且仅当对各张量是同一组仿射标量加权。
