@@ -64,3 +64,19 @@ We reuse **one** array and one spline for each row across every check. Compute i
 | 6 | 113.21351 | 114.58690 | 113.57272 | -4.75123 | 7.29004 |
 
 The first three data columns give the largest sampled relative spectral errors in ppm. The grid triples are angular intervals, subdivisions per radial span and subdivisions per time link. Mirror symmetry supplies the reflected half. Unsmoothing leaves a poor curvature sample at $v=.00075$ and an error near $97.31$ ppm on the last grid. The $.75$ field has three sampled peaks below the [constant-weight lower bound](../results/R940-fifteen-physical-directions-separate-the-full-continuous-convex-hull-of-pose-metrics.md). The meshes differ and are not nested. No all-label improvement or convergence of a physical solver follows from this comparison.
+## Checking the intrinsic curvature of the constant averages
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/07ef7cd04cd724ff7a79b23517b72648117ad168/topics/visible-flex-new-mechanism/scripts/r940_intrinsic_curvature_and_connection_terms_of_three_affine_comparisons_on_the_actual_quartic_motion.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/07ef7cd04cd724ff7a79b23517b72648117ad168/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49377005410](https://github.com/Rogerhu12/math-research-public/actions/runs/49377005410), job 151965018921. Archive 16802780814 SHA-256 2e3b5d6fa0c2f4b4cc02a673d899027f047e27abbd20d5f48b740dcd1e370fce. The intrinsic-weights.json SHA-256 is 7f52473cc7c4117df9a2f34a088db3e487548f3216c0a30be02008f12ef4038f.
+
+Use the same eleven-change motion, the same fixed twelve weights as above, the uniform average of 570 physical quarter-clock forms, and the symmetric middle pose as a control. The [constant-average identity](../results/R940-a-single-ambient-coefficient-field-for-a-fixed-metric-without-the-seam-jump.md) uses the mean of the covariant Christoffel symbols and only then the inverse of the mean metric. A single fixed frame is used at each point for all poses. Compute the connection correction $K_H-\sum_i w_i K_i\det G_i/\det H$ separately from the gap $K_H-\sum_i w_i K_i$.
+
+| reference | angle, radial | min $K_H$ | max $K_H$ | max absolute correction | max absolute gap |
+|:---|---:|---:|---:|---:|---:|
+| equal | 480, 4 | -4.08970733 | 7.29526439 | 1.7027e-5 | 4.7298e-5 |
+| twelve | 480, 4 | -4.08340675 | 7.29249892 | 1.9561e-5 | 7.2351e-5 |
+| middle | 480, 4 | -4.07366350 | 7.29200045 | 5.3679e-12 | 5.3679e-12 |
+| equal | 960, 6 | -4.09118802 | 7.29403559 | 1.7027e-5 | 4.7298e-5 |
+| twelve | 960, 6 | -4.08483925 | 7.29191789 | 1.9586e-5 | 7.2823e-5 |
+| middle | 960, 6 | -4.07429867 | 7.29107035 | 1.9328e-11 | 1.9328e-11 |
+
+These are sample extrema. On the denser grid the largest gap for twelve weights is at the waist, near angle $.03109$. The middle column test has near-zero correction and gap as expected from exact symmetry. These curvature checks alone say nothing about whether a $C^2$ isometric immersion exists.
