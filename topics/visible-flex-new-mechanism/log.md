@@ -422,3 +422,5 @@
 
 - 2026-12-14 07:24:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。登记 49233692082 曲率与应变实约束；在 .github/workflows/angular-projection-at-seventeen-spheres.yml 对当前大峰所在宽径格加点再迭代。
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_joint_contacts_with_all_knots_and_crossing_directions_on_the_seventeen_spheres.py` 十七真实姿的全部角结、两同向及四交向相对导数，累积新真改正处接触行。
+
+- 2026-12-14 07:29:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 [连续族计算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 第9同一g静态以精确轴基、36角频降到.0654 ppm，幅度.0299847、四标.05994；宏幅、真换像与全时仍缺。44频及径向精化在跑。仅一负曲带g系数支的幅.03实误差经精确Gauss表示降至4.06 ppm，尚有54频尾，继续加频并延拓。整族严证基准见D节。

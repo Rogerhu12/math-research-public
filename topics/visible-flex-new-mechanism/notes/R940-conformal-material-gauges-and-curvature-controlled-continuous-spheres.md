@@ -443,3 +443,18 @@ The early stages require no waist or polar metric drift and have very small *sta
 `a192bfd53dec3d5896ed9c742802e3fb0e759a4c3d584296c5fe0ea765cae4a2`,
 `a4891a0d6e628fbbb0f80866b228339e5bf7f0f60637bd336a5e801d2dc82ca5`.
 The final position SHA-256 is `8b87bea6a699854283312a4e69d43ceadd6840b0a2dc0f16c2b1ad10f15376f1`; the report SHA-256 is `1633abb5dfccbe41b00a9896f80c5196b8601692274d6199590dde87c51f72f2`. Arrays remain in the native archive.
+
+### Exact Gauss elimination on the one-control branch leaves a measurable Codazzi tail
+
+**Numerical evidence, with the metric coefficient still free.** On the same reference and same one-control metric family, replace the independent third shape field by
+$$
+ n=(K+m^2)/a,\qquad
+ n_\theta=(2mm_\theta-na_\theta)/a.
+$$
+The actual position reconstruction uses this same formula and its second angular derivative. The denominator is required to stay above $.025$ at the checked sites. The old independent $n$ coefficients are removed from the free variables; restoration carries the actual $a,m$ fields and the one free metric coefficient.
+
+The 26-harmonic representation of $a,m$ has physical frequency 52. Starting from the preceding amplitude $.03$ state, exact Gauss elimination initially raises the Codazzi residual to .002516, exposing the differentiated omitted third-field tail. Nine accepted corrections give independent maximum 0.00005485391246411046, while the Gauss residual stays below $3.14\cdot10^{-16}$. The remaining Codazzi-$m$ modes 54, 56 and 58 have peaks $1.733\cdot10^{-5}$, $1.041\cdot10^{-5}$ and $6.597\cdot10^{-6}$; the next target is therefore still a resolved angular tail, together with the mean radial residual near $x=.38319$.
+
+The resulting actual closed sphere has relative spectral error **4.061471041625117 ppm**, four-label witness 0.05683884779066848, local focal product 0.7899514318658373, and minimum checked $a=0.4501772294139262$. Its only free metric coefficient is 0.012050405340883842, with the other three coefficients exactly zero. The coefficient differs slightly from the earlier polynomial-third-field state, so the improvement from 40.22 ppm to 4.06 ppm is not claimed as fixed-metric refinement. The stage stops before larger amplitudes because the Codazzi maximum remains above the prescribed advancement threshold. All three corrected waist-jet mismatches are zero in the reported direct closure; its maximum physical jet correction is 0.001107649197091165 and is included in the final metric error.
+
+[Exact-Gauss one-control source](https://github.com/Rogerhu12/math-research-public/blob/c0395f65ad2969589e50feb0ef5f4707ab0ac186/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/c0395f65ad2969589e50feb0ef5f4707ab0ac186/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49233924777; archive 16726698865 SHA-256 f68893d5971ca558c16c6b01e57c9009ef5dc53a3c7d962e7665c095db2e7493. State SHA-256 `d2aa688b93a85d4e7b36bdb5837fb37a00beb4241af76688e183694ece5864df`, actual position SHA-256 `198e7a683ee0457cc14dca0da15d50675f0a8f1ad23710560309a4e0d0da413a`, report SHA-256 `30428a16b60605c5f4ab681895adcaaf1c352243cc0f47b854a186f9bfb3abc7`. Native peak memory was 8047 MiB.
