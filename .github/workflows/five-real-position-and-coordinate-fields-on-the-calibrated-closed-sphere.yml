@@ -1,0 +1,254 @@
+name: Fit Cartesian positions and both material coordinates on the calibrated sphere
+on:
+  push:
+    paths:
+      - '.github/workflows/five-real-position-and-coordinate-fields-on-the-calibrated-closed-sphere.yml'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_move_three_real_cartesian_fields_and_both_material_coordinates_on_the_calibrated_sphere.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  rolling_disk:
+    strategy:
+      fail-fast: false
+      matrix:
+        modes: [0]
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '7d10aa45a61f4cafab77267db5e03f5d0b8532a3'
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py
+            /topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          fetch-depth: 1
+          filter: blob:none
+          path: projection
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_common_angular_speed_on_the_hundred_and_forty_two_real_pieces.py
+            /topics/visible-flex-new-mechanism/scripts/r940_exact_quadratic_updates_for_the_fixed_middle_of_the_actual_motion.py
+            /topics/visible-flex-new-mechanism/scripts/r940_compact_cartesian_pulses_over_the_active_material_cells_of_the_43_affine_links.py
+            /topics/visible-flex-new-mechanism/scripts/r940_adaptive_small_support_columns_at_the_actual_cartesian_gram_gradients.py
+            /topics/visible-flex-new-mechanism/scripts/r940_joint_low_mode_normal_and_tangential_positions_against_one_moving_physical_middle.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fine_material_contact_rows_for_every_link_and_the_same_physical_middle.py
+            /topics/visible-flex-new-mechanism/scripts/r940_accumulate_relinearized_material_contacts_at_the_true_updated_middle.py
+            /topics/visible-flex-new-mechanism/scripts/r940_freeze_the_recovered_physical_middle_and_refine_all_71_displacements.py
+            /topics/visible-flex-new-mechanism/scripts/r940_free_common_metric_envelope_over_142_real_links_and_symmetric_mirrors.py
+            /topics/visible-flex-new-mechanism/scripts/r940_matching_chords_as_coupled_physical_displacement_rows_for_every_real_link.py
+            /topics/visible-flex-new-mechanism/scripts/r940_relinearized_focal_and_position_constraints_with_a_shared_true_middle_on_every_real_link.py
+            /topics/visible-flex-new-mechanism/scripts/r940_anisotropic_transfer_windows_for_joint_four_direction_refinement_with_endpoint_witnesses.py
+            /topics/visible-flex-new-mechanism/scripts/r940_a_shared_material_metric_schur_complement_with_independent_mid_links_and_knot_controls.py
+            /topics/visible-flex-new-mechanism/scripts/r940_a_frozen_intrinsic_center_of_the_real_40_span_inputs_and_independent_physical_updates.py
+            /topics/visible-flex-new-mechanism/scripts/r940_signed_quadratic_midpoint_weights_in_the_coupled_physical_pressure_solve.py
+            /topics/visible-flex-new-mechanism/scripts/r940_equivariant_world_cubic_deformations_of_the_forty_span_positions_and_the_independent_focal_retest.py
+            /topics/visible-flex-new-mechanism/scripts/r940_two_component_material_diffeomorphisms_and_ambient_cubics_with_the_axial_labels_fixed.py
+            /topics/visible-flex-new-mechanism/scripts/r940_joint_area_null_physical_and_material_corrections_at_every_angular_half_knot.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_discrete_exchange_on_whole_initial_and_intermediate_physical_spheres_by_alternating_linear_equations.py
+            /topics/visible-flex-new-mechanism/scripts/r940_retest_the_same_whole_disk_fields_in_space_and_between_the_real_143_half_link_positions.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_all_143_physical_times_after_signed_parity_updates_to_the_same_complete_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_combine_full_physical_position_fields_across_time_against_one_metric_on_the_macro_motion.py
+            /topics/visible-flex-new-mechanism/scripts/r940_separate_true_tangent_and_focal_contacts_on_two_full_macro_position_grids.py
+            /topics/visible-flex-new-mechanism/scripts/r940_separate_all_material_sites_and_both_extremal_times_before_updating_the_actual_macro_positions.py
+            /topics/visible-flex-new-mechanism/scripts/r940_move_local_material_tangent_jets_at_the_global_four_contact_maxima_of_the_macro_motion.py
+            /topics/visible-flex-new-mechanism/scripts/r940_true_continuous_direction_prices_for_all_sampled_material_and_physical_times.py
+            /topics/visible-flex-new-mechanism/scripts/r940_stabilize_the_global_stress_updates_and_reprice_the_actual_full_tangent_circle.py
+            /topics/visible-flex-new-mechanism/scripts/r940_restore_the_successful_macro_update_in_native_position_secants_and_physical_tangent_jets.py
+            /topics/visible-flex-new-mechanism/computations/20261214-native-position-columns-for-the-full-macro-stress-update.json
+            /topics/visible-flex-new-mechanism/scripts/r940_change_each_world_coordinate_by_its_integrated_squared_slope_on_the_actual_whole_macro_motion.py
+            /topics/visible-flex-new-mechanism/scripts/r940_exchange_all_spatial_contacts_and_continuous_clock_rows_in_the_convex_physical_coordinate_problem.py
+            /topics/visible-flex-new-mechanism/scripts/r940_move_the_entire_thick_sphere_by_three_coupled_cubic_world_coordinate_maps.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_true_radial_material_maps_and_world_derivatives_on_both_whole_physical_caps.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_the_three_physical_metric_components_by_a_single_whole_cap_radial_material_diffeomorphism.py
+            /topics/visible-flex-new-mechanism/scripts/r940_cover_the_complete_clock_after_true_radial_registration_across_spatial_knots.py
+            /topics/visible-flex-new-mechanism/scripts/r940_move_true_radial_material_maps_against_the_active_signed_stresses_on_the_whole_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_move_the_true_positions_at_clock_corners_in_two_neighboring_secant_directions.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_three_coordinate_amplitudes_using_interior_times_and_every_quarter_of_the_actual_complete_motion.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_whole_cap_positions_against_the_true_continuous_quartic_contact_clocks.py
+            /topics/visible-flex-new-mechanism/scripts/r940_replay_continuous_quartic_position_changes_at_the_original_sharp_two_pose_witness.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_the_true_continuous_physical_positions_with_the_sharp_material_pair_included.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_a_smooth_normal_displacement_at_the_true_continuous_material_contacts_of_the_quartic_motion.py
+            /topics/visible-flex-new-mechanism/scripts/r940_include_the_nineteen_dominant_cells_and_the_new_held_out_contact_in_a_true_normal_position_update.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_shared_cotangent_direction_and_recover_the_actual_tangent_and_normal_position_updates.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_all_six_true_position_jets_on_an_arbitrary_material_waist_chart.py
+            /topics/visible-flex-new-mechanism/scripts/r940_eliminate_all_posewise_normal_heights_and_realize_them_by_a_smooth_position_field.py
+            /topics/visible-flex-new-mechanism/scripts/r940_replay_a_two_component_material_chart_at_the_true_displaced_feet_of_the_eleven_patch_motion.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_two_material_coordinates_over_the_whole_cap_and_retest_each_actual_displaced_foot.py
+            /topics/visible-flex-new-mechanism/scripts/r940_measure_the_three_complete_mirror_arcs_and_calibrate_the_actual_eleven_patch_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_move_three_real_cartesian_fields_and_both_material_coordinates_on_the_calibrated_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_whole_time_world_axis_metric_program_on_actual_cubic_positions_with_full_tangent_tests.py
+            /topics/visible-flex-new-mechanism/scripts/r940_move_physical_positions_against_the_true_continuous_time_and_direction_stresses_of_every_link.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continuous_time_and_tangent_ray_retest_of_the_whole_macro_position_fields.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_all_spectral_directions_on_the_full_physical_disk_to_a_center_of_seventy_two_positions.py
+            /topics/visible-flex-new-mechanism/scripts/r940_release_the_complete_waist_except_its_two_axial_marks_on_the_original_142_link_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_whole_physical_cap_in_a_smooth_normal_frame_at_each_actual_intermediate_time.py
+            /topics/visible-flex-new-mechanism/scripts/r940_joint_local_cartesian_splines_on_the_complete_calibrated_cap_and_its_untrained_intermediate_times.py
+            /topics/visible-flex-new-mechanism/scripts/r940_optimize_one_smooth_comparison_with_the_complete_real_cap_positions_and_verify_intermediate_clock_values.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_the_two_entire_interchanged_caps_to_the_same_physical_middle_metric_with_a_signed_focal_penalty.py
+            /topics/visible-flex-new-mechanism/scripts/r940_correct_the_whole_calibrated_cap_against_its_one_actual_initial_metric_in_cartesian_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r940_a_single_actual_initial_metric_on_the_waist_calibrated_two_center_caps_and_their_full_radial_equation.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_a_small_conformal_field_against_the_weighted_curvature_of_the_whole_moving_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_correct_the_squared_radius_of_both_complete_cap_disks_about_their_axial_centers_on_all_142_links.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 cvxopt==1.3.2
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '554be078d5bd86845aef8ab1a0ba1fc435b7fcb4'
+          fetch-depth: 1
+          filter: blob:none
+          path: cubic
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: 'c2e4c4d4e0121ecda5107a8783a4bd980c9c97e7'
+          fetch-depth: 1
+          filter: blob:none
+          path: affine
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
+      - name: Restore the actual physical control field
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16600086573/zip" > parent.zip; then break; fi
+          done
+          echo 'fad7e5d01e0619bb986432f6276e5362b39d607fcd2115370d8d4a848a382ea7  parent.zip' | sha256sum -c -
+          mkdir -p annulus
+          unzip -p parent.zip 'pivot-3.npz' > 'annulus/pivot-3.npz'
+          echo '3ad625aa350f0408b60da92c38245fff10f91a4bc0d835a37107c69ffc2c0f6a  annulus/pivot-3.npz' | sha256sum -c -
+          id=16616091789
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > previous.zip; then break; fi
+          done
+          echo '4e5a6bb9ca6f85038411001d005dc68c71f598bb5b65568240f4bea10342eecb  previous.zip' | sha256sum -c -
+          unzip -p previous.zip 'local-0.npz' > 'annulus/local-0.npz'
+          printf '%s  %s\n' '614038f44aca8fe6b670021bbe94e1c11a74f5561c396517e326ef49c28d8d1e' 'annulus/local-0.npz' | sha256sum -c -
+          ports_id=16611555276
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$ports_id/zip" > bridges.zip; then break; fi
+          done
+          echo '5d7100df2503b853b3180d8feacbe20504fc678f218cc7e4b1054c09da853fb6  bridges.zip' | sha256sum -c -
+          unzip bridges.zip 'port-*.npz'
+          quarter_id=16619333440
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$quarter_id/zip" > quarters.zip; then break; fi
+          done
+          echo '3333b3aa54d91bd271804064e4bac09fb368306274a1f5eb7440bd337c95a633  quarters.zip' | sha256sum -c -
+          unzip quarters.zip 'quarters-*.npz'
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16622131412/zip" > shorts.zip; then break; fi
+          done
+          echo 'a8d11ffbabd1fce24ea5c53b3ce4e3d02ffb09e4345b115c36d2f8d4c8ef148c  shorts.zip' | sha256sum -c -
+          unzip shorts.zip 'short-*.npz'
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16641631773/zip" > repaired.zip; then break; fi
+          done
+          echo 'b134f35e590c1a7a48f923e58e13cacd2b222013c042a60613173f181d2f2508  repaired.zip' | sha256sum -c -
+          unzip repaired.zip 'ports-repaired.npz'
+          id=16620128550
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > previous.zip; then break; fi
+          done
+          echo '132c44cc279ee8ffecd83669fb6b069736f2e7ea57d98bac9105504a8fed0d5d  previous.zip' | sha256sum -c -
+          unzip -p previous.zip 'local-0.npz' > 'joined.npz'
+          printf '%s  %s\n' '9fc656368ca501aac102a496956fbac899ac980b30d701db7304a7bba2089a77' 'joined.npz' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16637882982/zip" > moving.zip; then break; fi
+          done
+          echo 'c168caba227f200220fc5cb3cc040e82aa954fb429f6a9d51b81d0e04deae227  moving.zip' | sha256sum -c -
+          unzip moving.zip 'link-*.npz'
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16724441738/zip" > pulses.zip; then break; fi
+          done
+          echo '0b47369f672856c382f375f9f74256c932ae8d0fae0702a3495f460d4d71a44e  pulses.zip' | sha256sum -c -
+          unzip pulses.zip 'compact-pulses.json'
+          echo '7343a10088f49df696a7457993d51c9b37bb906e92460626f14a84fcb0b137aa  compact-pulses.json' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16724168998/zip" > adaptive.zip; then break; fi
+          done
+          echo '1f54762b8f616463a1d5de2644e8a9e4b9661a920121a931bb6cda9496741f12  adaptive.zip' | sha256sum -c -
+          unzip adaptive.zip 'successive-1.json'
+          echo 'c2b3875ff23240548cd16860529a0c1574c805ec5f494acda948af4a80c842e7  successive-1.json' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16726070700/zip" > adaptive.zip; then break; fi
+          done
+          echo '5a05f55fc61a2ba1e4ffb19af46b173d9c0c5ecd555922f123f9d3b1ed86c96c  adaptive.zip' | sha256sum -c -
+          unzip adaptive.zip 'successive-3.json'
+          echo '39461b1a1feb203fda3435e7363509a93f15c9b5fed0116e8721b5184f1c5dff  successive-3.json' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16732352722/zip" > adaptive.zip; then break; fi
+          done
+          echo '4c2b145314708201b4ed5a1fa6118386739a26d347de0f25bc628192b0638867  adaptive.zip' | sha256sum -c -
+          unzip adaptive.zip 'lifted-pressure.npz'
+          echo '0d04243d5ee08d40b134c2cce2d3b67806b839371e407768d48b64a28eb7501b  lifted-pressure.npz' | sha256sum -c -
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: a5cbc22747d7f91977734ce76aff3e0ea4a4dea2
+          fetch-depth: 1
+          filter: blob:none
+          path: seed
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_recover_all_eleven_quartic_footprints_and_enumerate_dominant_actual_material_pressure_directions.py
+      - name: Restore the certified global quartic coefficient array
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16772265372/zip" > belt-quarters.zip
+          echo 'ebeedcda1a44a140572f49983cabce32600c867db4a87b55eb0a57ee7bee3afc  belt-quarters.zip' | sha256sum -c -
+          unzip belt-quarters.zip belt-quartic.npz
+          echo 'df77751d84f647ebf1fd4bdf31a02ff75f7e980e79b9d05f66d6dd334d8e3b9c  belt-quartic.npz' | sha256sum -c -
+      - name: Recover the actual physical positions and price every temporal piece
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          export PYTHONPATH=$PWD/seed/topics/visible-flex-new-mechanism/scripts:$PWD/topics/visible-flex-new-mechanism/scripts
+          cp projection/topics/visible-flex-new-mechanism/computations/20261214-native-position-columns-for-the-full-macro-stress-update.json native-macro-update.json
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_move_three_real_cartesian_fields_and_both_material_coordinates_on_the_calibrated_sphere.py
+          parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
+          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json ${{ matrix.modes }}
+
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: full-position-calibrated-membrane-${{ matrix.modes }}
+          path: |
+            full-chart-controls.npz
+            full-chart-price.json
+          retention-days: 14
+          if-no-files-found: error
