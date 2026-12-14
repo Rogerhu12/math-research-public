@@ -203,3 +203,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 15:34:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 同g非零弦已8.06533e−12、内存14294MiB；仅在新低角频峰x≈.443/.937精确插结，以径向分块组装同一JᵀJ与缓存线性化梯度。启动前在代表小网上比较完整矩阵、残差梯度和三方向乘积；仍以5e−12及实际几何门接受。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 15:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [双网四次全真区间](scripts/r940_verify_the_two_grid_quartic_updates_across_the_tight_orbit_of_the_new_pressure_point.py)。49308755090实表的p=1首组2448对，含最高采样点；全时比较张量、双焦和位移同时验。
+
+- 2026-12-14 15:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [全格时间子空间](scripts/r940_couple_all_material_sites_and_eighth_link_time_stations_through_a_common_quartic_space.py)。每材点全569×2姿、2276个完整双谱矩阵，统一径角罚阵下全时四次空间投影，逐时物理响应，另测实际连续时间的取样点。
