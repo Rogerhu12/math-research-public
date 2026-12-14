@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：4958c52c946fab8d9d877264bd9a3b7e7148acf1。
+最近已读公开根与本题 README 的提交：242fd7e8c875578a44195da57c073d39f4fc0ab2。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -28,8 +28,6 @@
 
 ## D cap　整闭球实位移
 
-环境中断后已从原生作业和 Git 文本恢复。
-
 [短弦增长与大位窗](results/R940-a-short-chord-growth-bound-and-a-425-millionths-position-window-through-the-whole-motion.md)。整时距106基面≤.001764、曲率半径≥b即真管≥b（.298645≤b≤.30）。保三镜，若b=.29866、初≤.000080且末≤.000425则两宏量同刻。
 
 [法线四维图与双压力线界](results/R940-a-normal-line-chart-bounds-both-reach-pressures-and-determines-their-tangents-on-curves.md)。两压力及同号心球≤Cr，有限长部可整。单图即满图且法向C¹¹，有限图顶点切向互异、同象限斜率比≥9，线性支撑排有限图。余弥散。
@@ -44,7 +42,7 @@
 
 [真实中姿换靶](results/R940-a-physical-change-of-the-middle-turn-with-a-full-bridge-under-0-128-ppm.md)。改位<.595微量、桥<.127058 ppm，消短正弧门。取末钟1/128真过渡，保74.75及管.299；另原40区换后整族对固定新真靶<120.127074 ppm、管.298749。[定靶全钟联动](notes/R940-the-actual-142-link-position-solves-on-the-fixed-repaired-middle.md)二尺度42步，训练91.819、独网93.790 ppm。
 
-[短轴负转与带宽](results/R940-a-minimum-outward-turn-and-belt-width-for-two-equal-mirror-meridians.md)。保三镜、长短半轴差≥.30D、管≥.1D、短轴经线先负转后正转且两经弧匹配同一等长靶（误≤.001），必负转>.20、半带弧长>.020D。显式整正帽初物等长靶误>.715。
+[短轴负转与带宽](results/R940-a-minimum-outward-turn-and-belt-width-for-two-equal-mirror-meridians.md)。三镜、轴差≥.30D、管≥.1D、短经弧先负后正、等长靶误≤.001，必负转>.20、半带>.020D。两弧同步且角差腰升帽降则半带>.072D、长半轴<.490D。
 
 [整正双帽单负腰](results/R940-positive-curvature-on-two-whole-caps-with-a-single-negative-belt-and-unequal-polar-curvatures.md)。全时管.287、同刻材>.336D与像正。精确圆极非脐，符号可光滑保留，全球共靶仍缺。
 

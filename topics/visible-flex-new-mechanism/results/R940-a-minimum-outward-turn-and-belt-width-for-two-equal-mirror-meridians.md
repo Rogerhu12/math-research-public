@@ -109,3 +109,107 @@ $$
          \epsilon\ge\frac{L_X^2-L_Y^2}{L_X^2+L_Y^2}>.715.
 $$
 This last obstruction concerns the unchanged initial geometry and the specified comparison of arcs. An optimization changing the actual meridians needs a new evaluation.
+
+## Synchronized meridians with ordered turns
+
+**Stronger necessary conditions under additional hypotheses, allowing finite metric error.** Continue with the three mirrors, $X-Y\ge .30D$, $R=.1D$, and suppose the metric restriction of the comparison to the two named meridians agrees pointwise under a fixed orientation-preserving identification, not just in total length. Use its common arclength as parameter. Assume relative Gram error at most $.001$. There is one common division into belt and cap, with the following properties of the **physical** angles in this parameter.
+
+* On the belt both angles are nonincreasing from zero, with $\alpha_X-\alpha_Y$ nondecreasing.
+* On the cap both are nondecreasing to $H$, with $\alpha_X-\alpha_Y$ nonincreasing.
+
+If $d_X,d_Y$ denote the actual physical lengths of the two belt arcs in this hemisphere, then
+$$
+                         d_Y>.072D,\qquad X<.490D.                \tag{4}
+$$
+Thus, even allowing other meridian profiles, the axis half-chords and diameter of the explicit initial cap above are incompatible with this class. Indeed $X>1.344$ and $D<2.724$ there. The assumptions have to be checked separately after any physical change.
+
+For an exact isometry in the rotational setting, the cap ordering of the rates follows, for example, where the [mixed-curvature sign theorem](./R940-a-one-sign-mixed-curvature-forces-the-mirror-order-on-the-entire-positive-cap.md) applies, with the short mirror in its stated position. The belt ordering remains a separate requirement. Small Gram error alone does not preserve these curvature inequalities. In particular (4) does not rule out the possibility of changing the order.
+
+### The cost of a long-axis outward excursion
+
+Scale $D$ to one, $R=.1$, $P=.4$. The physical speeds $v_X,v_Y$ in the common parameter lie in $[\sqrt{1-.001},\sqrt{1+.001}]$. Write $\Lambda=\sqrt{1.001/.999}<1.001002$. In the belt measure physical arclength $s$ along the long-axis meridian and write $\beta=-\alpha_X$. For $s\le .1$ one has $0\le\beta(s)\le1$. The inward center satisfies
+$$
+ \begin{aligned}
+ c(s)\cdot T(-\beta(s))
+ &=x\sin\beta(s)+\int_0^s (1+R\beta'(r))
+                    \cos(\beta(s)-\beta(r))\,dr\\
+ &\ge X\sin\beta(s)+s\cos\beta(s)\ge s .
+ \end{aligned}
+$$
+The last inequality follows from $X\ge .4$ and $s\tan(\beta(s)/2)\le X$. Since $c'=(1+R\beta')T$, this yields
+$$
+             x^2+\min(d_X,.1)^2\le P^2.                         \tag{5}
+$$
+In particular if $X\ge.490$ then $d_Y\le\Lambda d_X<.089$. We shall obtain contradictions under either of two hypotheses, $d_Y\le .072$ or $X\ge .490$. In both cases $d_Y<.089$, so all negative angles have modulus at most $.89$. Equation (2), dropping its subtracted term and using $q(.89)<2.83$, gives $L_Y<1.39$. Hence the total mismatch of the physical speeds satisfies
+$$
+          \int |v_X-v_Y|\le(\Lambda-1)L_Y<.00142.               \tag{6}
+$$
+
+### Two means with the same turning variable
+
+Identify the two meridian planes by their outward horizontal and upward coordinates. Use common parameter $r$ with positions $p_X,p_Y$, midpoint $m=(p_X+p_Y)/2$ and difference $\Delta=p_X-p_Y$. Write
+$$
+ \theta=(\alpha_X+\alpha_Y)/2,\qquad
+ w=(\alpha_X-\alpha_Y)/2,\qquad t=\tan w,\qquad
+ W=\max w,\qquad T_*=\tan W.
+$$
+Here $0\le w\le W\le d_Y/(2R)<.445$. With $J(u,v)=(-v,u)$, direct differentiation gives the exact identity
+$$
+      \Delta'=2tJm'+(v_X-v_Y)\frac{T(\theta)}{\cos w}.            \tag{7}
+$$
+Primes in (7) use $r$. The endpoints have $t=0$, $\Delta(0)=(g,0)$ with $g=X-Y$, and $\Delta$ vanishes at the pole. Thus by integration by parts
+$$
+ \left| \int_{\rm cap}m\,(-dt)-
+        \int_{\rm belt}m\,dt -(0,g/2)\right|
+                    \le .00071\sec W .                          \tag{8}
+$$
+The measures in the two integrals are nonnegative and each has mass $T_*$. Flat intervals cause no difficulty. On the cap the midpoint differs from the average of the two inward centers by $R\cos w\,n(\theta)$. Consequently
+$$
+      \left|\int_{\rm cap}m\,(-dt)\right|
+               \le P T_*+R\operatorname{asinh} T_*.             \tag{9}
+$$
+
+On the belt write $-\alpha_X=\beta,\ -\alpha_Y=\beta+2w$. At every current location the horizontal coordinate of $p_X$ is at least $X$. That of $p_Y$ is at least $Y+R(1-\cos(2w))$ by integrating the outward velocity with the curvature bound. Thus
+$$
+              m_1\ge(X+Y)/2+R\sin^2 w .
+$$
+For an angle increasing from zero to $b$ with rate at most $1/R$ in physical arclength, its accumulated vertical height at length $s$ is at least $R\sin b+(s-Rb)\cos b$ when $b\le\pi/2$. Indeed the integrand $\cos\beta-\cos b$ is nonnegative all along, so it can be integrated against $R\,d\beta$ instead of arclength for a lower bound. The lengths already traversed satisfy $s_Y\ge R(\beta+2w)$ and $s_X\ge s_Y/\Lambda$. Therefore
+$$
+ 2m_2\ge R[\sin\beta+2w\cos\beta+\sin(\beta+2w)]-.00016.
+$$
+The speed loss is at most $R(1-1/\Lambda)(\pi/2)<.00016$. For fixed $w$ the bracket is nondecreasing in $\beta$ up to $\beta+2w=\pi/2$, because $\cos\beta\ge(\pi/2-\beta)\sin\beta$. It follows that
+$$
+       m_2\ge R(w+\sin w\cos w)-.00008.
+$$
+Integration in $t$ gives
+$$
+ \int_{\rm belt}m\,dt\ \ge\
+ \left( \frac{X+Y}{2}T_*+R(T_*-W),\
+                        RWT_*-.00008T_*\right)                 \tag{10}
+$$
+componentwise. In fact the two elementary primitives are $t-\arctan t$ and $t\arctan t$. At exact equality of speeds both numerical loss terms in (8) and (10) are zero. In that case for any belt with $\beta+2w\le\pi/2$ the resulting test is
+$$
+ \left[\frac{X+Y}2 + R\left(1-\frac{W}{T_*}\right)\right]^2+
+ \left[\frac{g}{2T_*}+RW\right]^2
+ \le\left[P+R\,\frac{\operatorname{asinh}T_*}{T_*}\right]^2 .
+$$
+Here $T_*=0$ is already impossible by (8). This last test also holds in unscaled units by homogeneity.
+
+### Two explicit separating directions
+
+Test (8)–(10) against $(a,b)$ with nonnegative entries and $a^2+b^2\le1$. In each row of the following table, $X\ge X_0,\ W\le W_0$. The first row uses $X\ge Y+.30\ge .40$. The second uses (5).
+
+| Hypothesis | $X_0$ | $W_0$ | $a$ | $b$ |
+|---|---|---|---|---|
+| $d_Y\le .072$ | .40 | .36 | .5 | .866 |
+| $X\ge .490$ | .49 | .445 | .695 | .719 |
+
+In both cases $b>aT_*$. Use $(X+Y)/2=X-g/2$ and minimize the resulting expression at $X=X_0,\ g=.30$. Necessarily $F(W)\le0$ where
+$$
+ \begin{aligned}
+ F(W)={}&[a(X_0-.15+R)-P]\tan W-aRW\\
+        &+b[.15+RW\tan W-.00008\tan W]\\
+        &-R\,\operatorname{asinh}(\tan W)-.00071\sec W .
+ \end{aligned}
+$$
+But $F'(W)\cos^2 W\le a(X_0-.15+R)+2bRW_0-P<0$ in both rows. Direct evaluation at $W_0$ gives $F(W_0)>.00135$ and $F(W_0)>.00039$ respectively. For these decimals one may enclose sine and cosine as before and use $\operatorname{asinh}(\tan W)=\operatorname{atanh}(\sin W)$, summing the first 15 positive terms of the latter series and bounding the tail by $\sin^{31}W/[31(1-\sin^2 W)]$. Both contradictions prove (4).

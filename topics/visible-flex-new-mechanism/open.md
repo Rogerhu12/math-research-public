@@ -41,7 +41,7 @@
 
 [真实中姿换靶](results/R940-a-physical-change-of-the-middle-turn-with-a-full-bridge-under-0-128-ppm.md)。改位<.595微量、桥<.127058 ppm，消短正弧门。取末钟1/128真过渡，保74.75及管.299；另原40区换后整族对固定新真靶<120.127074 ppm、管.298749。
 
-[短轴负转与带宽](results/R940-a-minimum-outward-turn-and-belt-width-for-two-equal-mirror-meridians.md)。保三镜、长短半轴差≥.30D、管≥.1D、短轴经线先负转后正转且两经弧匹配同一等长靶（误≤.001），必负转>.20、半带弧长>.020D。显式整正帽初物等长靶误>.715。
+[短轴负转与带宽](results/R940-a-minimum-outward-turn-and-belt-width-for-two-equal-mirror-meridians.md)。三镜、轴差≥.30D、管≥.1D、短经弧先负后正、等长靶误≤.001，必负转>.20、半带>.020D。两弧同步且角差腰升帽降则半带>.072D、长半轴<.490D。
 
 [整正双帽单负腰](results/R940-positive-curvature-on-two-whole-caps-with-a-single-negative-belt-and-unequal-polar-curvatures.md)。全时管.287、同刻材>.336D与像正。精确圆极非脐，符号可光滑保留，全球共靶仍缺。
 
