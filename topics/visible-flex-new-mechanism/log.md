@@ -228,3 +228,5 @@
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_compact_normal_bumps_at_the_true_moving_focal_peaks_of_the_second_and_seventh_link.py` 以真四次两端和三个内姿为基准，在第2和7时段加独立紧支法场，聚合真实主曲率行。
 
 - 2026-12-14 08:41:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。由79目标物的143独立时位直接作逐点谱投影。加角密网有符号主率行、约束首姿大幅及固定标签，另验整时网。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+
+- 2026-12-14 08:43:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 换纯三角频闭球输入，重算正则极点幂与射击条件，接缝用π/6轴反射及反高，真实对跖弦给材料变化下界。初线性核和零幅实际度量先核，再以42物理角频延拓；仅搜索静态大幅输入，平内标尚未接入，不能把相位恒像算换像。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
