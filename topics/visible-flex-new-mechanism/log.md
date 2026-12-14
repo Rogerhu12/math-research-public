@@ -476,3 +476,5 @@
 - 2026-12-14 14:10:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 C3真实.053弦已2.61625ppm且细网焦比.6611；保留真实细网门，降低两阶位置步正则并先精化同弦，过门后才续.054。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 14:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [八个真位置半正定约束](notes/R940-eight-signed-physical-matrices-and-a-free-metric-in-the-quartic-control-update.md)。受控角向不固定，共同靶可逐点三维消元；平衡剩余压力给校正量误差界。接实控求解。
+
+- 2026-12-14 14:12:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。固定同一Hermite靶和五姿，叠加两心高度及补偿改标。线性化用精确无斜率行，有限步明确用坐标加法并重算实际图、逆标、面积和曲率。
