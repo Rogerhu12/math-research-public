@@ -319,3 +319,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 16:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [双网四次第三组全时区间](scripts/r940_enclose_quartic_belt_group_three_over_every_physical_parameter_and_time.py)。同49308755090实285表，p=3组2448对，含110,111两列的真实位置。
 
 - 2026-12-14 16:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新峰37真实时控](scripts/r940_reach_the_second_exposed_contact_at_quartic_belt_cell_37_with_real_compact_fields.py)。p1全2448对中75.25尚有(37,50)，另一个(96,71)实改已覆盖；再补互离50对，中心v=.12191。
+
+- 2026-12-14 16:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [双网第一组2448对](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md#whole-sector-check-of-the-first-two-grid-table)。49323463761/J151772800678，2444对74.75、两对75、另(37,50)与(96,71)到75.25，672612叶无余。
