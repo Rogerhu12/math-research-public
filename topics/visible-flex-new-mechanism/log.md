@@ -463,3 +463,4 @@
 - 2026-12-14 14:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [整帽应力的有限矩阵反算](results/R940-a-finite-matrix-gives-a-certified-full-spectrum-stress-inverse-on-the-physical-cap.md)。任一正定角张量均有可验证常数控制全谱，整时可另计圆盘余量。 依B圆盘核消除，余项全部按去迹高频和有限Gram矩阵分开，仍需右端全谱尾部及实补。
 
 - 2026-12-14 14:02:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。固定既有Hermite张量、五姿校准、实图与逆标，角网加倍并回访各轮新峰，复核三独网。
+- 2026-12-14 14:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 B 独核[十六区75.8 ppm全物](results/R940-sixteen-disjoint-physical-fields-on-the-entire-thick-motion.md)：原始三区45外格均在679对改动格内、11,561对外格，55/97/110三组读取旧种子一次，只有(59,74)、(59,77)付75.8档。103三格两五次喷、120换侧逐次角奇偶、原生两组产物及端位移对过。整盘非线性应力实测及盲时价见[试算](./notes/R940-whole-disk-prices-on-the-actual-spindle-and-on-its-squared-radius.md)。
