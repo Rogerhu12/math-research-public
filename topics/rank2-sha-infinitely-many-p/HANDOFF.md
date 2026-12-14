@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：a2518529c9324ebcf70b137d1f47c3d84be1cd67
+最近读过的提交：6cc8fa956beeb14052c36b87b2e2499229c13dfa
 
 **主目标未完成。** 须一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。$E_{225}:y^2=x^3+225$ 代数及解析秩二。89主部零（R1516），17/29/41有限（R1568）；有限计算不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链和完整证明。
 
@@ -62,10 +62,10 @@ R4119/4131普通处同符号有理平方根仍缺无穷半阶1。R4107整数、R
 
 ## 新增数学结论
 
-### R4167：A fixed weight-two supersingular pairing and a unit inverse-square trace for the original Fermat first digits
-
-在固定X₀(27)的整个weight p+3空间，原θ(D^{p+2})残余块严格一维；全3型JL/旧导子与Serre权排其余分量。SS限制满射、核A S₄无此块；κ=KS⁻¹dA给完美好Hecke自伴配对ΣF G^p/κ^{p+3}。写D=(q∂q)/f₀、H=A/f₀^{(p−1)/2}，则原两曲线实际未投影整测试F_{q,p}的商R=F/f₀^{(p+3)/2}满足U/p=−ΣR/(DH)³÷Σ1/(DH)²，分母每个大惰性p为单位。分子尚未证无穷非零。[完整证明](results/R4167-a-fixed-weight-two-supersingular-pairing-and-a-unit-inverse-square-trace-for-the-original-fermat-first-digits.md)。
-
 ### R4171：One fixed second-order differential equation reduces both Fermat first digits to twelve coordinates and computes their common denominator
 
 固定X₀(27)上b=(2f₀θ²f₀−3(θf₀)²)/(4f₀⁴)、L=D²−b具有有理下降且每个惰性p上LH=0。真实SS留数精确杀L像；六尖点主系数(j+1/2)²在所需极阶范围全为单位，故两原分子及DH降到固定12维L(3C)/L L(C)。固定二类η仅∞双极时a_p=[q^{p−1}](η/dq)每个大惰性p非零，SS分母恰1/a_p；由x_p=q^{-p}+O(q)、dx_p=c_pω与全留数证明。原分子类及泛函仍随p变，不含无穷非零结论。[完整证明](results/R4171-one-fixed-second-order-differential-equation-reduces-both-fermat-first-digits-to-twelve-coordinates-and-computes-their-common-denominator.md)。
+
+### R3674：The original noncentral Fermat digit is the square of a divided curvature on the universal vector extension
+
+固定原标记的秩三连接∇=D+w(−x−D(1/u))、w³=0，真旧截面sν满足原非中央A的精确式2 Cη00 A=[w²]U²sν(O) modp，U=(∇^p−bw)/p。由实际universal vector extension的整分布余乘法证明U^p=∇、U^{p²}=bw；原截面整轨是一块3p²，same-functional Hankel秩>2p²。全驯权筛只保2、p²+1、2p²、3p²−1四槽，后三个由原rank2及完整p挠点迹严格为零，仅U²留下；整轨高非零项不能转移为此原槽非零。[完整证明](results/R3674-the-original-noncentral-fermat-digit-is-the-square-of-a-divided-curvature-on-the-universal-vector-extension.md)。
