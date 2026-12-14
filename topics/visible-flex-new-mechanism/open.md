@@ -104,7 +104,7 @@
 
 ## D cap　Bour 闭环的全局共同度量
 
-[弯脊旧输入](results/R940-a-constant-length-spine-gives-a-full-clock-thick-sphere-with-a-true-inner-geodesic-and-two-rigid-sleeves.md) 全时管>1、D₀<9.223、材>2.962像>.840，双整袖及内鞍带共g，余一盘。 [双平面弯整壁输入](results/R940-two-independent-planar-turns-keep-the-whole-wall-both-terminal-caps-and-a-central-cross-section-on-one-metric.md) 两弧分别等长，真端无滑；全时管>1、D₀<9.87、材>3.15像>.24。整低壁、两整帽与中横带共g，余四同型盘；高壁原g已排除。
+[整周肩越最小腰率](results/R940-characteristic-turning-crosses-the-minimum-curvature-threshold-on-a-large-marked-stadium-and-both-sign-changes.md) 双特征足转角分离、升负率混合，J′(1.60)>.00317跨实际最小腰率<.00301。整周至两简单变号与真正肩，全同旋转靶，D<9.7、管≥1.01、材>3.06且像变；余完整正帽至极及镜盘。
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 

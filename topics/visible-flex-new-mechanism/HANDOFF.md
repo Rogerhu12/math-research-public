@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：e7a165675e09da5414ac8e542fe5608993caadb2。
+最近已读公开根与本题 README 的提交：0d65a092c8395ae88a245717fbd9fca0231ed36a。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -52,4 +52,4 @@
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
-[弯脊旧输入](results/R940-a-constant-length-spine-gives-a-full-clock-thick-sphere-with-a-true-inner-geodesic-and-two-rigid-sleeves.md) 全时管>1、D₀<9.223、材>2.962像>.840，双整袖及内鞍带共g，余一盘。 [双平面弯整壁输入](results/R940-two-independent-planar-turns-keep-the-whole-wall-both-terminal-caps-and-a-central-cross-section-on-one-metric.md) 两弧分别等长，真端无滑；全时管>1、D₀<9.87、材>3.15像>.24。整低壁、两整帽与中横带共g，余四同型盘；高壁原g已排除。
+[整周肩越最小腰率](results/R940-characteristic-turning-crosses-the-minimum-curvature-threshold-on-a-large-marked-stadium-and-both-sign-changes.md) 双特征足转角分离、升负率混合，J′(1.60)>.00317跨实际最小腰率<.00301。整周至两简单变号与真正肩，全同旋转靶，D<9.7、管≥1.01、材>3.06且像变；余完整正帽至极及镜盘。
