@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3336（The exact mass of every linear division sheet and the Frobenius obstruction to a nonlinear test for the original logarithms）**。逐个有限处精确计算线性除法各层的总权重，并给出非线性除子保留二阶提升的 Frobenius 障碍。[完整证明](results/R3336-the-exact-mass-of-every-linear-division-sheet-and-the-frobenius-obstruction-to-a-nonlinear-test-for-the-original-logarithms.md)。
+
 - **R3335（The unique rational correction that lifts the genuine centered graph point through one descending cyclic isogeny and its exact height cost）**。中心化图点经一次下降同源提升的有理修正唯一，给出其实际高度代价。[完整证明](results/R3335-the-unique-rational-correction-that-lifts-the-genuine-centered-graph-point-through-one-descending-cyclic-isogeny-and-its-exact-height-cost.md)。
 
 - **R3334（One p-adic root governs every unequal primitive CM center on a fully calibrated ray at every large study prime）**。在校准射线上只需一个真 p 进根就能判定全部不等阶弱中心的非零性及真循环长度，整族最多一枚真实弱角色例外。[完整证明](results/R3334-one-p-adic-root-governs-every-unequal-primitive-cm-center-on-a-fully-calibrated-ray-at-every-large-study-prime.md)。
