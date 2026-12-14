@@ -83,3 +83,36 @@ The position correction has the same spatial degrees as before, at most three an
 | 76.5 | $(111,76),(112,76)$ |
 
 Outside this support the previous 76.5 ppm verification applies directly. For the stronger comparison there, the original exterior scan has only $(110,58),(119,66)$ outside the seven regions above the 76 ppm threshold. The previous tests inside the other six regions have only $(52,74),(50,75),(59,76)$ at $c=55$ and $(95,76),(96,76),(97,76)$ at $c=97$ above that threshold. Run 49286800069 above checks these eight pairs on the identical exterior and retained six regions at 76.4 ppm or better. Its tests at $c=111$ are not used here. The same neighborhood and partition construction thus gives both assertions on one metric. Unchanged exterior geometry together with the new enclosed region yields embedding and reach by the same position criterion, and the unchanged axial histories give the simultaneous displacements.
+
+## Angular products and a verified endpoint change
+
+**Proved by interval arithmetic.** A different family has one smooth comparison with maximum relative spectral error strictly below **76.4 ppm** on the complete sphere for all times. The threshold can be 76.3 ppm on all closed paired cells except $(59,76)$. The motion is continuous in $C^2$, all images are embedded, $D_0<2.9864602$ and the reach throughout is at least $.298749$. At a common time $\delta_{\rm mat}>.30018D_0$ and $\delta_{\rm E}>0$. This is another physical change. It leaves the one ppm target and the fixed-input refinement open.
+
+### The new field
+
+Keep the original six regions with $c\ne111$ and the unchanged exterior. Remove **all** previous fields at $111$. Retain the support of that region and replace the center in the meridian powers by $v_*=(v_{76}+v_{77})/2$. Thus in the central span
+$$
+ P_0=1,\qquad P_n=\frac{2.25(v-v_*)^n}{n d^{n-1}}\quad(n=1,2,3),
+ \qquad d=(v_{77}-v_{76})/2 .
+$$
+Again extend to $v_{73},v_{79}$ by matching quintic two-jets with zero outer two-jets, and then by zero. With $B$ the same cardinal spline set
+$$
+ U_{n,k}(x,v)=P_n(v)\sum_{i=107}^{115} b_{n,k}(i)B(x-i),\qquad
+ b_{n,0}=1,\qquad b_{n,k}(i)=\frac{(i-111)^k}{4^{k-1}c_n}\ (k\ge1),
+ \quad c_0=150,\ c_{n>0}=4.
+$$
+Each record $(s,t)$ in the new chosen.json now gives eight integer vectors $a_{st,n,k}$ in order
+$$
+ (n,k)=(1,0),(0,1),(2,0),(3,0),(1,1),(0,2),(1,2),(2,1).
+$$
+Add $10^{-10}\sum_{n,k} a_{st,n,k}U_{n,k}(x_s,v)$ before physical scaling, with the same $x_0=x,x_1=240-x$ and affine interpolation of the addition. As before, sum both sides and reflect and reverse the whole corrected first half. Now $0\le t\le70$, allowing a change at the initial pose. The middle is unchanged. The support is disjoint from all three mirrors and the polar chart, and the two-jets agree at its outer edges.
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/3278b856282b572f6afd8c6d57d10bff9c0cb67d/topics/visible-flex-new-mechanism/scripts/r940_free_angular_meridian_products_and_endpoint_motion_at_the_seven_change_pressure.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/3278b856282b572f6afd8c6d57d10bff9c0cb67d/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49290716259](https://github.com/Rogerhu12/math-research-public/actions/runs/49290716259), job 151657131456. Archive 16752028356 SHA-256 02e6e65e9ebf72d03d3baa04d7b98e261355ab0b8f85d8608be53ffd3cdb5da2. The 27 records in chosen.json have SHA-256 5dbcddfaec5f401468ba26cc603b3e9adbfda195c4b2821ac7291f5cd2b06a9e. The support.json SHA-256 is 7cef09bb37e53c28396374d4205047768f4e64e8cf6d9cd2239052ebf3f75c8b.
+
+### Bounds
+
+The numerical selection uses 40 time subintervals on links 0 to 2, 100 on links 44 and 45, 30 on 43 and 46, and seven on the remaining links. Each subsequent enclosure is on full time intervals. All 72 pairs of the new support pass at 75.8 ppm, with 130 angular boxes, 2012 radial tests and maximum time depth nine. The two curvature signs pass on 10339 leaves and the movement test passes everywhere. The spatial bounds for the true positions remain degree five in the meridian and three in the angle. Reuse only the eight unchanged pairs from run 49286800069 described above. They pass at or below 76.3 ppm except $(59,76)$ at 76.4. All other pairs outside the new support were already enclosed at 76 ppm or better. The same strict neighborhood argument supplies one smooth comparison tensor with the stated bounds.
+
+The independent endpoint estimate uses the six radial Bernstein coefficients of each added Cartesian coordinate over the whole angular interval. Take the maximum absolute upper bound in each coordinate, combine by the Euclidean norm and restore the scale. Angular reversal does not change the interval. The supports of distinct sides are disjoint. This gives a pointwise change below $10^{-7}$ from the original initial position, hence $D_0<2.98646+2\cdot10^{-7}$. The full movement and curvature estimates give the same reach by the position criterion.
+
+All axial half-chords are unchanged. The new initial radius function on the material sphere is $C^2$, with a measure-zero set of critical values. Choose a value outside that set in the same final half-micro-unit interval of axial half-chords as in the original proof. The same three mirrors and the uniqueness of the inversion center exclude congruence at that time. The marked pair still gives displacement above $.896484760639-.0000005>.30018(2.9864602)$.

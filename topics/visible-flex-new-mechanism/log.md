@@ -324,3 +324,4 @@
 - 2026-12-14 13:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [原285表加内部四次时控](scripts/r940_interior_time_controls_and_spatial_products_at_the_highest_quartic_contact.py)。专解110和111角格的七十六径向峰，实际余域不动。每个内部四次时控独加，兼验同一公度量两号及整管。
 
 - 2026-12-14 13:01:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。四分角训练69.986，改1200×7独网83.855、焦余>.0001549；单加密角向不解。
+- 2026-12-14 13:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [角径乘积联动整球低于76.4 ppm](results/R940-seven-simultaneous-changes-of-real-position-on-the-thick-142-link-motion.md#angular-products-and-a-verified-endpoint-change)。管≥.298749、材>.30018D且像正，76.3余一格。 49290716259 释放首姿仅变<1e−7，111域全72对75.8，外区(59,76)76.4。

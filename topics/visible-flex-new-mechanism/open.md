@@ -21,7 +21,7 @@
 
 ## C　五姿的连续区间和整时连接
 
-[三径向联动实改整球低于76.5 ppm](results/R940-seven-simultaneous-changes-of-real-position-on-the-thick-142-link-motion.md#three-meridian-powers-in-the-seventh-region)。管≥.298749、材>.30018D且像正，76.4余两格。
+[角径乘积联动整球低于76.4 ppm](results/R940-seven-simultaneous-changes-of-real-position-on-the-thick-142-link-motion.md#angular-products-and-a-verified-endpoint-change)。管≥.298749、材>.30018D且像正，76.3余一格。
 
 [三区双向改动后整球全时低于77 ppm](results/R940-three-disjoint-physical-patches-lower-the-uniform-price-of-the-entire-142-link-motion.md)。保管≥.298749、材>.30018D且像正，续低峰。
 
