@@ -11,7 +11,7 @@
 
 [纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：C3完整两度量平均经M40→52、294→322结点精确延拓，真弦.072已.495165 ppm、焦.930006，过原.9 ppm续进门；下一目标.074因焦1.024回退到实际.073，20步后仍1.57435 ppm，须续修并改变曲率走向。宏幅、固定g及C3真换像转移三门仍缺。
 
-[宏幅首姿新圆族](notes/R940-a-macro-initial-sphere-and-its-actual-orbits-for-a-rotational-metric.md)：旧40-span腰弦差.89648476；原v纬圈法向经速价约.86。真腰Fermi叶子两网到s=.1/.5的角价约.00632/.11274，首焦s≈1.590、原v≈.63–.66，仍须实际修形；这是含插值误差的数值诊断，非全类障碍。
+[宏幅首姿实际修形](notes/R940-a-macro-initial-sphere-and-its-actual-orbits-for-a-rotational-metric.md)：两腰部轴标保留；已启动普通镜像 Cartesian/waist 全坐标自由 q/Q 修形，独立密网验曲率、实际各向异性支撑及半径；此前两种固定像圆族误差仍大。尚无新修形结果或固定 g 结论。
 
 [三GC缺陷到实际度量与曲率](results/R940-three-gauss-codazzi-defects-control-the-actual-polar-metric-and-curvature.md)：正则极点带权双积分无指数损失，含全部Codazzi、Gauss及实际腰修正；须包全域残差和角一导，尚无候选严界。
 
