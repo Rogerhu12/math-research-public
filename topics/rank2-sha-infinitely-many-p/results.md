@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3438（Two rank-zero CM functions project exactly to the original rank-two source with a nonzero Jacobi factor and a quadratic-height trace determinant）**。两个固定秩零 CM 函数的真实乘积以非零 Jacobi 因子投影为原秩二源，非实 CM 幂迹给高度 O(m²) 的非零固定行列式。[完整证明](results/R3438-two-rank-zero-cm-functions-project-exactly-to-the-original-rank-two-source-with-a-nonzero-jacobi-factor-and-a-quadratic-height-trace-determinant.md)。
+
 - **R3336（The exact mass of every linear division sheet and the Frobenius obstruction to a nonlinear test for the original logarithms）**。逐个有限处精确计算线性除法各层的总权重，并给出非线性除子保留二阶提升的 Frobenius 障碍。[完整证明](results/R3336-the-exact-mass-of-every-linear-division-sheet-and-the-frobenius-obstruction-to-a-nonlinear-test-for-the-original-logarithms.md)。
 
 - **R3335（The unique rational correction that lifts the genuine centered graph point through one descending cyclic isogeny and its exact height cost）**。中心化图点经一次下降同源提升的有理修正唯一，给出其实际高度代价。[完整证明](results/R3335-the-unique-rational-correction-that-lifts-the-genuine-centered-graph-point-through-one-descending-cyclic-isogeny-and-its-exact-height-cost.md)。
