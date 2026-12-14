@@ -308,3 +308,5 @@
 - 2026-12-14 B global. Certified the growing interior planar disk and both rolling signs on all 97,454 parameter boxes, calibrated an exact global intrinsic distance on the closed motion, and recorded the failed whole clamped cap fits. Runs 49223241488, 49223560422 and 49223104267. [Result](results/R940-a-large-bent-spherical-disk-has-thick-closed-receivers-with-one-whole-surface-intrinsic-distance-exactly-fixed.md).
 
 - 2026-12-14 06:04:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 保真位置窗和焦门、解除旧导数窗，四姿实物重新选连续导数中心的候选。
+
+- 2026-12-14 06:06:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 将open中重复的旧整球试算和过窄的旧路线总述移入历史笔记；当前宏幅完整闭族、原106 ppm证书与尚缺的固定g精化均保留。

@@ -1,16 +1,15 @@
 # OPEN：完整固定度量闭族仍未完成
 
-已登记母19+2及其全时面板具整域C²/嵌入/达标法管与同相双宏；其混合领不能精确匹配所选负尾g。真Gauss–Codazzi旧路线保63物/95层；两种完整靶先后被全腰与局部角弧通量排除，新的较宽弧长平滑半径20圆座已真完成整段负肩，正在接其完整正帽；新2/3双模端口也已有真实中央积分。各独立路线仍以同一全域共同g为主缺口，不能以有限下降或已证材料图可逆性代替完成。
-
-整球路线现缺同一件事：在保住弱圆座、闭嵌入和整域管的同一物形上，把座上的单位钟延为整个球面的内在圆作用。负肩的完整共同度量只覆盖肩内，接帽后还要满足全域三分量。可把这个存在问题写为：在保座、保宏观量的完整球面类上，使全帽最小切向应变能达到零。单形上的切向最小元存在；若物形序列在共同坐标有真正C²紧性、几何余量保留且能量趋零，才可得所需静态载体。
-
+整题仍未完成。完整142段运动已有106 ppm严格证书，五个独立姿态已有1 ppm证书；两者都尚未给出同一固定g的全时1 ppm及继续精化。当前并行求解整球Gauss–Codazzi、完整时间物理位置场、活动应变对偶和带真实厚接收球的宏幅精确整盘。局部等距、单时下降或仅通过部分距离检查都不能替代完整闭族。
 ## 最终要交付的同一对象
 
 连通闭材料面M、固定g、空间C²连续的C²嵌入族F_t。全M×[0,1]相对Gram谱误≤1e−6，并在g、全部参数与时段固定后继续精化至solver／机器容差；全t reach≥.1D(F0)，同一t有δmat≥.3D(F0)且δE>0；完整可复现脚本及若干<5MB真网格。初g、初形、补帽、genus自由；只用初D0量规，不另锁全部Dt。有限失败不是全类否证；纯重标的恒像δE=0。
 
-## A root　大幅静母和实际整条运动
+## A root　完整闭球与固定度量运动
 
-续调深极盘或非平腰整球的两轴射影和高度差，核查冻结后的整球误差与同一实物的全时法管。 [连续族计算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 严证基准仍为142段106 ppm与五姿1 ppm。第7参考固定g、160径向段的静态细化仍误95.48 ppm，没有收敛证据。转第9低整面曲率价、较高模分离的参考，逐角模诊断完整GC残差并求真实闭球；完整宏幅真等距族仍未得。 [连续族计算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 原142段严证106 ppm保留。228段新改形93.40 ppm但焦1.002692；17姿共同曲率修复36.02 ppm但焦1.001377。五姿自身中球首步腰差.0005未接受，混两种母输入不成立。共形重标后仍有298.79 ppm标量窗，续真法改形与负曲带校正。 [旋转靶静态试算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 五姿原坐标Gram离旋转靶约1.354；保焦修正仅到1.352，改核真测地坐标是否隐藏旋转对称。 [均面积142段新全管](results/R940-all-142-pieces-have-area-growth-below-five-and-a-half-ppm-and-the-normalized-tube-exceeds-029877217.md) 全时真面积比在1−13 ppm与1+5.5 ppm间，原均面积同g族管>.29877217>.10004305D₀，积分半迹<.562 ppm及双宏界保留；仍缺全谱与冻结精化。 [连续族计算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 原142段严证106 ppm保留。228段新改形93.40 ppm但焦1.002692；17姿共同曲率修复36.02 ppm但焦1.001377。五姿自身中球首步腰差.0005未接受，混两种母输入不成立。共形重标后仍有298.79 ppm标量窗，续真法改形与负曲带校正。 历史条目见 [原位计算记录](notes/2026-12-14-0147-open-numerical-continuations.md)。
+[连续族计算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 严证基准仍为142段106 ppm与五姿1 ppm。第7参考固定g、160径向段的静态细化仍误95.48 ppm，没有收敛证据。转第9低整面曲率价、较高模分离的参考，逐角模诊断完整GC残差并求真实闭球；完整宏幅真等距族仍未得。
+
+[均面积142段全管](results/R940-all-142-pieces-have-area-growth-below-five-and-a-half-ppm-and-the-normalized-tube-exceeds-029877217.md) 已保全时真面积、reach>.29877217与同终双位移，但仍缺全谱1 ppm及冻结精化。其余早期共同度量与改形试算见[原位记录](notes/2026-12-14-0147-open-numerical-continuations.md)及[本次收拢条目](notes/2026-12-14-open-before-the-frozen-seventh-and-new-ninth-inputs.md)。
 
 ## B global：有向大幅变腰与两帽的全局延拓
 
