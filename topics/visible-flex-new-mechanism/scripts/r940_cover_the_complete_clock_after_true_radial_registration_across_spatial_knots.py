@@ -138,9 +138,10 @@ def main():
     old=dict(knots=[setup.sites[i] for i in fine],angular=40);m=int(sys.argv[6])
     ar=np.load('material-map.npz',allow_pickle=False)
     knots=ar['knots'];splines=ar['splines']
-    info=json.loads(Path('physical-material-result.json').read_text());amp=float(info['selected'])
+    info=json.loads(Path('physical-material-result.json').read_text())
+    amp=float(sys.argv[7]) if len(sys.argv)>7 else float(info['selected'])
     sig=hashlib.sha256(splines.astype('<f8').tobytes()).hexdigest()
-    assert sig==info['spline_sha'] and 0<amp<=1
+    assert sig==info['spline_sha'] and 0<=amp<=1
     co=np.zeros((285,12))
     if Path('world-cubic-start.npz').is_file():co=np.load('world-cubic-start.npz',allow_pickle=False)['b']
     degree=34 if np.any(co) else 16
