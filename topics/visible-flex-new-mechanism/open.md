@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[真球面片出射](results/R940-rolling-from-an-actual-spherical-contact-face-separates-the-next-centers-and-determines-the-adjacent-belt.md)。任两同号中心至多共一个异号中心。真球面片 C² 凸边出射带形及二型全定，压满足受迫振子，下一正中心至少按 2(1−cos t) 扩开，另一尝试的出射方向唯一。 续多级交替与面积传力。
+
 [真双足转整弧正焦压](results/R940-every-actual-double-contact-can-be-spread-as-positive-focal-pressure-on-its-entire-short-arc.md)。每个实际紧有序对的环境泛函恰为同球短弧焦泛函平均，权 sin(ℓ−s)/(1−cosℓ)。同一有号载荷与总压价保留，直接消去全部跳。 续同球弧上混合传力。
 
 [混号点球面凸包](results/R940-every-pressure-site-is-in-the-spherical-hull-of-mixed-sites-on-its-own-rolling-ball.md)。无反径有号载荷下，每个正负压力点及真跳两端必在自己同号滚动球上混号支撑点的球面凸包内；全体混号点必须生成正面积，允许端载。 续实际跳全弧积分。
