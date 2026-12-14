@@ -4,8 +4,8 @@
  "radial_intervals": 112,
  "pole_intervals": 41,
  "pole_terms": 10,
- "harmonics": 48,
- "angles": 129,
+ "harmonics": 28,
+ "angles": 97,
  "offsets": [
   0,
   0.173,
@@ -20,42 +20,42 @@
   0.713,
   0.933
  ],
- "check_angles": 225,
+ "check_angles": 193,
  "check_pole": 101,
  "amplitudes": [
-  0.031,
-  0.032,
-  0.034,
-  0.036,
-  0.038,
-  0.04,
+  0.041,
+  0.042,
   0.043,
+  0.044,
+  0.045,
   0.047,
-  0.052,
+  0.05,
+  0.055,
   0.06,
-  0.08,
-  0.11,
-  0.15,
-  0.2,
-  0.26,
+  0.075,
+  0.095,
+  0.12,
+  0.16,
+  0.21,
+  0.27,
   0.34
  ],
- "iterations": 28,
+ "iterations": 30,
  "damping": 1e-8,
  "tolerance": 2e-8,
- "advance_tolerance": 0.000005,
+ "advance_tolerance": 0.0002,
  "curvature_soft": 4.4,
  "curvature_ceiling": 4.75,
  "curvature_weight": 0.0002,
  "regularization": [
   0
  ],
- "recovery_angles": 113,
+ "recovery_angles": 129,
  "recovery_pole": 51,
  "recovery_radial": 501,
  "ode_rtol": 1e-11,
  "ode_atol": 1e-13,
- "purpose": "Resume every coefficient of the complete three-analytic-profile .03 state after the .003315 ppm actual metric check; continue from .031 in the same full 48-harmonic space. Retain the exact Gauss equation and moving background, the unchanged analytic profile family and zero h2. Bound the chunk and preserve each actual state; the metric continues to be selected.",
+ "purpose": "Continue using the actual difference of two mirror-meridian radii at material x=.69. The initial radius difference is .07059952956070725 and supplies a genuine half-turn material chord bound. All nine interior metric profiles and the polar coefficient remain free, while the former waist amplitude is now an unknown. Impose each true chord target through an adjoint row in the Gauss-Newton solve; retain the current maximum-curvature gate. Compare the scalar radius integrator with the independent full Cartesian moving frame before solving. The 2e-4 GC continuation threshold is an exploratory input-selection gate, not the required one-ppm completion criterion. Every saved stage is separately recovered in actual positions.",
  "ramp_knots": 17,
  "canonical_fit": true,
  "mean_profile_gauge": false,
@@ -170,23 +170,55 @@
   0.962,
   0.965
  ],
- "partial_metric": {
-  "parameters": [
-   null,
-   null,
-   null
-  ],
-  "h2": 0
- },
- "rational_gauss": true,
  "restore": {
   "input": "inputs/gc-state-00.npz",
-  "sha": "b6044c7f267831d15e7cc1afe6fcde4f50c4469ba8df25d8a88640b4613d3faf"
+  "sha": "6ab2667cabf8a6e8c1bcaa7256306aad2a67624957efc599b8c8b6f6eff3f924"
  },
  "normal_solver": "cholmod",
- "dynamic_axis_base": true,
+ "dynamic_free_axis": true,
  "normal_rebuild_every": 6,
  "max_seconds": 2400,
  "expect_linear_kernel": true,
- "belt_metric_polynomials": true
+ "fundamental_mode": 2,
+ "extra_metric_degrees": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "free_amplitude": true,
+ "amplitude_window": [
+  0.005,
+  0.65
+ ],
+ "material_marker": {
+  "x": 0.69,
+  "quadrature_order": 20,
+  "sign": 1,
+  "auto_sign": false
+ },
+ "recovery_extra_x": [
+  0.69
+ ],
+ "marker_targets": [
+  0.075,
+  0.08,
+  0.09,
+  0.105,
+  0.125,
+  0.15,
+  0.185,
+  0.23,
+  0.29,
+  0.37,
+  0.46,
+  0.56,
+  0.66,
+  0.78,
+  0.9
+ ],
+ "marker_tolerance": 2e-8,
+ "marker_weight": 10
 }

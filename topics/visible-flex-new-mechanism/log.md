@@ -339,3 +339,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 11:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [全域真峰隔离](scripts/r940_isolate_possible_material_maxima_on_the_whole_79_ppm_motion_below_the_proved_endpoint_price.py)。取严下界77.64180913以下的77.64 ppm，12240材对全时作严格上界，未解全留以验分离支撑。
 
 - 2026-12-14 11:34:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。零边喷保面积样条势训练544.42，重算粗全网686.35、独网722.50 ppm。
+
+- 2026-12-14 11:35:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 真实子午半弦差.07059953的全场及全度量方向导已核，改用该实位移作续解控制，腰幅放开；九轮廓g仍自由，保曲率门并逐态恢复，探索阈值不是完成精度。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
