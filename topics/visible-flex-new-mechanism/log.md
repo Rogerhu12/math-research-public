@@ -440,3 +440,5 @@
 - 2026-12-14 00:38:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [第二真返封成长臂环带](results/R940-an-exact-inner-return-closes-the-two-long-arms-to-an-annulus-with-both-rolling-signs.md) 重设5.80内口，两完整套筒自5.90起与内外真鞍成共同g环带。全时双号>2，D₀<9.9304、材>3.052、像>.487。闭球缺两盘。
 
 - 2026-12-14 00:40:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全部接触闭链消除](results/R940-an-analytic-large-motion-input-has-no-contact-cycle-of-any-length-at-any-radius.md) 一张解析中球保实形原门，在所有精确姿、所有无反径可用管径上，任长短混合闭链全排。用两相邻端转动的真实回架约束；余有限与无限路径。
+
+- 2026-12-14. [一张真厚U球整时精确保全高腰、全弯横环及两整终帽，硬面积占比>.671](results/R940-one-thick-moving-U-is-exactly-isometric-on-the-whole-waist-and-three-complete-transverse-cuts.md)。同一全腰弧长钟精配两支微扰圆径，闭面初径<9.943、管>.9999、同刻去刚材幅>3.035及去标>1.634；四个余盘仍需同度量。

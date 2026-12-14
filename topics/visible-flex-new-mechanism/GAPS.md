@@ -104,6 +104,12 @@
 
 [同一材料时钟让U形转弯与两端帽同角刚转，真闭物末材幅>.429D、去标>2.419](results/R940-a-balanced-material-clock-rotates-both-U-bends-and-both-terminal-caps-at-one-rate.md)。显式四阶光滑实体D₀<9.694、全时reach>.9999；全张量的时导只有直腿及可调薄换向区上的一个横剪，原宏标处的所有铅直弦恒定。整形静靶仍有严格剪切赤字，要改变平腿传递，不能只换比较度量。
 
+[一张真厚U球整时精确保全高腰、全弯横环及两整终帽，硬面积占比>.671](results/R940-one-thick-moving-U-is-exactly-isometric-on-the-whole-waist-and-three-complete-transverse-cuts.md)。同一全腰弧长钟精配两支微扰圆径，闭面初径<9.943、管>.9999、同刻去刚材幅>3.035及去标>1.634；四个余盘仍需同度量。
+
+[正面积非对径滚动接触迫真测地线上存在内禀谐振子](results/R940-positive-area-of-rolling-contacts-forces-an-intrinsic-harmonic-oscillator-on-a-geodesic.md)。
+
+[十六层无局部补偿的五张真球在同一靶上通过全材料一百万分之一及法管](results/R940-all-five-sixteen-level-spheres-pass-one-ppm-on-the-whole-material-domain.md)。五姿之间的整时同靶上界仍待证。
+
 [真142球均面积缩放亦保全时管及两宏](results/R940-a-continuous-thick-sphere-with-exact-material-area-and-sub-ppm-integrated-half-trace.md)。D₀<2.986436、reach>.10003271D₀、同刻材>.30018576D₀且像正；全域积分半迹<.562 ppm，最大相对谱误另计。
 
 [同一闭球的精确C¹电影可使一切尺度弦长相对短胚的缩损任意小](results/R940-exact-C1-motions-with-arbitrarily-little-chord-contraction-on-all-scales.md)，逐级有正管，统一十分之一直径管待证。
