@@ -303,3 +303,5 @@
 - [R3924](results/R3924-six-full-arcs-of-material-displacement-on-the-fixed-pressure-initial-sphere.md) 原X压力初面六段加入端点严格归零的新实际V,h，全曲率、嵌入与reach成立；代理全价≤1时真价与代理差<.00018 ppb，待联合全域价，无新增降层声明。
 
 - [R4187](results/R4187-bridges-between-the-two-material-parametrizations.md) 同一H参考下，以真实直线桥接中央波与外圈拉回图的不同参数化，两端每桥只增<.0000002 ppb，保曲率与reach。
+
+- [R4163](results/R4163-three-whole-motions-on-the-corrugated-reference.md) 固定R4143初面、度量及同一入口，三条完整运动给两次真降，最终<3.317 ppb，入口仍<.007927。
