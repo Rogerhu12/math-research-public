@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4264（The genuine Beilinson–Flach tangent vanishes on the pure anticyclotomic axis and its first possible longitudinal term loses one pole）**。不用 Sha 有限前件，实际反圆 BF 等于 germ 单位乘 BDP 与真 Heegner 点列，其全局阶精确为 2k_M+j_M≥2；同步修正 cochain 得 U_M∈XC¹、(F/X)t_M=0，最小极阶至多 ord_X F−1。已改用允许全分裂导子素数幂的 CH 原文核对局部格和周期阶。[完整证明](results/R4264-the-genuine-beilinson-flach-tangent-vanishes-on-the-pure-anticyclotomic-axis-and-its-first-possible-longitudinal-term-loses-one-pole.md)。
+
 - **R3602（The inert denominators of the original Fermat coefficient test and a common congruence between high and low central values）**。两原 Fermat 曲线的同一模 p³ 系数检验复大小 O(p^{3/2})，但任意 B>0 均有正下密度普通 p 使两行真净分母同时超过 exp(Bp)，且可保固定相容 Chebotarev 类；另证实际高低权中央值的共同惯性 binomial 同余与无进位时的比值消去。研究素数处仍未判非零。[完整证明](results/R3602-the-inert-denominators-of-the-original-fermat-coefficient-test-and-a-common-congruence-between-high-and-low-central-values.md)。
 
 - **R4099（A fixed weight-two Hecke resolvent generates the complete primitive angular product traces of both rank-two Fermat targets）**。两个原秩二 Fermat 目标的完整 primitive 角角色乘积迹之差，由一固定权二 cusp 形式的 Hecke resolvent 精确生成；固定 Dp² 清全深度分母，各嵌入仅 O((b+1)p^{b/2})。深度三次因子及全驯求和尚未控制原平凡驯分量。[完整证明](results/R4099-a-fixed-weight-two-hecke-resolvent-generates-the-complete-primitive-angular-product-traces-of-both-rank-two-fermat-targets.md)。
