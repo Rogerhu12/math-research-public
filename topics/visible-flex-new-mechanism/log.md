@@ -390,3 +390,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 
 - 2026-12-14 11:55:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。直伸双号实核四姿，960角独网选步带正焦门79.546/72.028/73.323/34.448，初姿限制。
 - 2026-12-14 11:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实改第45姿后全闭球全时低于77.64 ppm](results/R940-a-single-physical-vertex-change-beats-the-four-direction-obstruction-on-the-entire-thick-motion.md)。保管≥.298749、材>.30018D且像正，低于原物任靶下界77.64180913。 49276854546 全域，49278844664 重验48改动。
+
+- 2026-12-14 11:55:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 [固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同g实际约.000043 ppm，径向加密降GC但未降实际Gram，须改实际误差控制。自由g九剖面幅.04实际.21028 ppm；96频局部场幅.038为.05312 ppm，均从下一幅续，九轮廓与真实弦控制并行。大幅、真像及全时仍缺；整族79 ppm见D节。

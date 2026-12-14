@@ -314,3 +314,13 @@ Report SHA-256 95c55a63fd86434debe42f323507cd07a9327510c143a6e07a4b29caf1a98bfb;
 极点参数 `-.00014560035993726995`。这是**自由选择 g**，不是冻结 g 精化。最强 Gauss 尾仍为物理频率 58（4.26149119e-7，x=.83274414），并有极端基本模残差；只扩内部剖面未消除形场截断。
 
 状态 SHA-256 `262f5ca5b8449ac5f648ba8b64536ee1b3aac27687397618f7283c25e2d246d0`；实际位置 `146d101df086f1cb55c7850fc0d063ca2173bbbfad9d0187c452872a42f1b724`；报告 `3719026618f08168c0cffbe33c3056f691683aae0927611772025b7e49bf7867`。2484.21 秒、峰值 9082 MiB。分块结束时已满足探索续步门，下一块从 .041 开始，不继续消耗在已经低于 1 ppm 的 .04。全时固定 g、宏幅、真实 reach 和真换像仍未完成。
+
+## 冻结同一 g 后径向加密的实际误差没有再降
+
+[源码](https://github.com/Rogerhu12/math-research-public/blob/faaa83619b1d2abfbd7bd93b336bb6dc51d6358a/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/faaa83619b1d2abfbd7bd93b336bb6dc51d6358a/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49273079435；archive 16745780369 SHA-256 65a77b511316af3a94cbd317af18a7bfca7e5d180cafd388b0b2e7dd9c51e36e。继续保留此前所有结点、30 谐波和 12 极点项，仅增加 [.12,.16]、[.38,.39]、[.55,.58] 的嵌套结点。三个内部参数和独立 h2 原值全部不动，幅度只在原 [.015,.05] 窗内自由，终值 .029984733607463745。
+
+6 次接受更新后的工作 GC 峰 1.320584730132757e-9，独立峰 1.4079653237630066e-9（上一轮 1.78283104128e-9）；独立 RMS 6.49673210954403e-11。可是实际位置的完整相对 Gram 峰是 **4.33077079606601e-11，即 .0000433077079606601 ppm**，比上一轮 4.31573046166e-11 略高，**没有再改善实际度量**。最大点 x=.17893154697137056、θ=.14726215563702155，规范化三项 [-6.432632204678157e-13,-1.2242441971349586e-12,4.3273606920024577e-11]，仍在真实腰校正领内。
+
+实际半径 1.0429383678570319、主率 3.861646691744106、必要焦比 .805491899585621、四标签 .05994491524010656；腰二喷校正最大 2.1788465476291208e-9。独立 Codazzi 峰的主要残余已移至 x≈.2896 的四次模和 x≈.3777 的二次模，Gauss 二次模在 x≈.39743，角频 62 尾约 1.043e-10。把所有残差一起压低仍不是对实际 Gram 峰的直接控制。
+
+保存状态 `efc9bc94e067fc1e37feb582f0196672d2de2202d2d34ed1961b471385026391`，实际位置 `abfd3ab63ea96431818b8e0e9eaff48bfbb26eb03d4d5dd336dba402c91219ab`，报告 `7fa8450a0bfbd1c1e3276d292db66fa9b91c5492419113dd324bd01d57314240`。918.32 秒、14679 MiB。停止理由是当前离散步无法再降工作目标，不是求解容差达标。已建立的同 g 精化证据保留；后续采用真正场的 Gauss 校准及实际位置误差/标记控制，不能把本轮称为达到机器容差。
