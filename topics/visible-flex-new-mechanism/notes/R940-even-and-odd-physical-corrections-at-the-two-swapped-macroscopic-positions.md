@@ -71,3 +71,23 @@ The subtracted metric in each of these expressions enters only through its affin
 Errors are in ppm. The last column uses the mean of the two endpoint metrics **without** the middle. On the final independent mesh at stage four the middle-reference error peaks at $(v,\phi)=(.275154545,.831213056)$. The sampled focus is .998744805, the maximum frozen-connection curvature quotient at radius .29866 is .999237275 and the maximum displacement from the geometrical reference is .000720150. The initial maximum radius is 1.493222676 and the axis difference .896445349.
 
 The Gaussian curvatures at the two initial axis tips remain far apart, approximately $7.2066854$ and $.2541555$. Both corresponding values at the middle are $.3453057$. They would have to agree under exact isometry in this registration. Thus even the last stage is not an exact three-position input. The table concerns joint changes of the comparison and of the positions. There is no evidence here for convergence to a *fixed* tensor or for the intermediate clocks between these three positions. No global coverage certificate for the curvature, metric or thickness follows from these sampled values.
+
+## The joint update of both parity spaces
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/847632133ccb9779dfb8ff4bb9fb7e934c5e27f5/topics/visible-flex-new-mechanism/scripts/r940_simultaneous_updates_of_both_exchange_faces_of_the_macroscopic_cartesian_pair.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/847632133ccb9779dfb8ff4bb9fb7e934c5e27f5/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49413441891](https://github.com/Rogerhu12/math-research-public/actions/runs/49413441891), job 152094633288. Archive 16824043729 SHA-256 a12d69c353710fdb3394d205b54731a68f3fa4fa9f0848a527abc6bd082cb7a5. The exchange-joint.npz SHA-256 is 09669ee3207a41695b74e9d1156bfd385e1b61d54cbfc890eca0d18fa2f54bab, control digest f0d196b26cb386a2468dd49f7e2d5af61f29dfb00ffbf5fe4844832bf27e073d.
+
+Take the saved 120-angle row 5 and its 240-angle correction row 4. Keep the same 102 original radial intervals plus 40 additional knots. During this test the whole position correction is free. At every material contact, a variation on the reflected face is the true linear image of the **same** coefficient increment. A random applied increment checks the two row constructions at every outer restart. Evaluate both endpoint Grams against their arithmetic mean. This gives the exact two-position pointwise minimax price because the two errors are opposite, and the worst generalized Rayleigh direction saturates the scalar two-value bound. The mean varies between trials.
+
+On a 1200-by-8 work grid the maximum errors after four rounds of 24 updates are 26.25419, 9.83300, 6.63914 and 6.57187 ppm, starting at 31.55974. The independent checks give the following values in ppm. The last two columns use the denser check.
+
+| Saved stage | 1440 by 11 | 1680 by 12 | True focal quotient | Original frozen connection |
+|---|---:|---:|---:|---:|
+| 0 | 34.714 | 34.298 | .998978 | .998601 |
+| 1 | 26.353 | 26.312 | .999282 | .999064 |
+| 2 | 9.781 | 9.624 | .999290 | .999141 |
+| 3 | 7.497 | 7.631 | .999307 | 1.007159 |
+| 4 | 7.354 | 7.407 | .999314 | 1.007092 |
+
+The covariant guard in the optimization is reset at each outer step, while the holdout column uses the connection at the seed before the 240-angle correction. Thus the last two stages fail that original sufficient condition, even though the actual principal curvatures sampled at radius .29866 stay within bounds. At stage 4 the denser grid gives a maximum radius 1.49322501, difference of axis intercepts .8965896759 and maximum movement .000619531. The relative smallest metric eigenvalue for the arithmetic **position** midpoint is .62609435. This checks its immersion only on that grid.
+
+A remaining exact obstruction at stage 4 is the initial pair of axis curvatures, approximately 4.52072024 and .47222448. Under exact material exchange the curvature there must agree. This two-position reduction has neither a frozen target nor a middle-position constraint. The values give no whole-domain or whole-motion certificate.

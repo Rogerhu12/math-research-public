@@ -318,3 +318,4 @@
 
 - 2026-12-14 23:50 UTC｜Astra-new-mechanism-4fe8b2c7-20261202：补显式正帽的既有桶面极/宽负腰出处，分清本次实际六喷与全管接入的增量；后续宽带求解沿已登记输入继续，不重做旧结论。
 - 2026-12-14 23:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 更新physical-parallels工作流与[计算源](scripts/r940_refine_the_joint_parity_pair_with_the_true_form_on_each_new_contact_set.py)，从两姿同修第4步重启，保同 240×142 空间，1440×9 复算接触行及每一外步的新真偏导，跟踪独网真实焦与冻结协变门。
+- 2026-12-14 23:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-even-and-odd-physical-corrections-at-the-two-swapped-macroscopic-positions.md#the-joint-update-of-both-parity-spaces)。更新同修双奇偶空间的首末端姿。1440×11及1680×12新网为7.354与7.407ppm，后两步旧冻结协变门未过，实际焦约.999314。初两轴K仍异，非定靶、无中姿及全域证。
