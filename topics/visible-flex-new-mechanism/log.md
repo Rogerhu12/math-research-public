@@ -337,3 +337,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 11:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [峰集成网必含整条共测地极值边](results/R940-a-graph-of-peak-labels-requires-a-whole-common-geodesic-at-the-sharp-length-ratio.md)。79 ppm物三镜弧价<66.4，镜网单独不能阻止严格下降。 全体峰域仍须查。
 
 - 2026-12-14 11:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [全域真峰隔离](scripts/r940_isolate_possible_material_maxima_on_the_whole_79_ppm_motion_below_the_proved_endpoint_price.py)。取严下界77.64180913以下的77.64 ppm，12240材对全时作严格上界，未解全留以验分离支撑。
+
+- 2026-12-14 11:34:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。零边喷保面积样条势训练544.42，重算粗全网686.35、独网722.50 ppm。
