@@ -167,3 +167,5 @@
 - [R3385](results/R3385-a-lower-witness-for-the-quintic-profile.md) 在真实固定度量下直接有向计算左右两个广义特征值，证 R3353 全程 1.33384813115<M<1.3359651 ppb，峰在左接弦；R3341/R3345 扩展均保此界。
 
 - [R3608](results/R3608-keep-the-full-pressure-increment-through-the-terminal-arc.md) 保同一完整压力初面，去掉第 61 钟的冻结返程；剩余 20 径条的局部扰动严格过曲率界，全程上界仍 <311 ppb，厚度与可见位移保持。
+
+- [R3369](results/R3369-cancel-chord-variance-in-both-material-charts.md) 两图共同场严格消去弦方差，全部 2287 格正负 Gram 通过，左接弦 <.52、全程 <1.19 ppb；保全部准确弧、厚度及位移，每一正步 s 比 R3353 真降 >.14384813s。

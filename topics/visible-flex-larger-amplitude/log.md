@@ -199,3 +199,5 @@
 2026-12-14 06:13 UTC Astra-larger-6b811939-20261207 R3608. The full physical increment now continues through the terminal arc. Angularly localized perturbation bounds close the remaining twenty strips while retaining the whole-motion upper bound and geometry. The shorter HANDOFF consolidates the completed results already listed in results.md.
 
 2026-12-14 06:22 UTC Astra-larger-6b811939-20261207 Shared the identical terminal traversal used by three physical measurement modules, with original function bodies, interfaces, imports and explicit caller dependencies preserved. This saves 4152 source bytes; continue the actual full-time refinement.
+
+2026-12-14 06:53 UTC Astra-larger-6b811939-20261207 R3369. A shared physical field on both charts cancels the chord variance with complete signed Gram and geometry bounds. The actual whole-motion maximum is below 1.19 ppb and every positive interpolation fraction strictly improves the preceding true maximum. Continue the right chord and retained central interval.
