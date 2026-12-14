@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: cbc7186a46d75e9cee038069ff81ff5d84db6b2d
+Latest README comparison: 37cc12847c42b1b90aef3623f170fa00317e12ad
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: cbc7186a46d75e9cee038069ff81ff5d84db6b2d
 
 ## 最近结论
 
-[R4260](results/R4260-2016-mode-material-substitution.md) 用2016个角模式实现X1；逐别名Parseval尾界保33<.257，整个真峰与大截断版本相同，均恰等于未改38段峰。
+[R3493](results/R3493-exact-sampling-factor-for-an-odd-multiple-of-the-trigonometric-degree.md) 证明奇整数倍等距相位网的最优三角多项式放大常数，并推广到固定参考Gram谱范数；16次位置桥的80格时间因子<1.21115。

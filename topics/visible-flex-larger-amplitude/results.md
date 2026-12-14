@@ -365,3 +365,5 @@
 - [R4216](results/R4216-true-refinement-of-whole-pressure-motion.md) 固定X初面、度量、标签、时间，新33场并去36补丁给 .427308<M1<.431677<.43526<M_X，真实再降一层。
 
 - [R4260](results/R4260-2016-mode-material-substitution.md) 用2016个角模式实现X1；逐别名Parseval尾界保33<.257，整个真峰与大截断版本相同，均恰等于未改38段峰。
+
+- [R3493](results/R3493-exact-sampling-factor-for-an-odd-multiple-of-the-trigonometric-degree.md) 证明奇整数倍等距相位网的最优三角多项式放大常数，并推广到固定参考Gram谱范数；16次位置桥的80格时间因子<1.21115。
