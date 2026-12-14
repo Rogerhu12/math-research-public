@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：13585de7b7e61e70cfdbdda822805662e01448b6。
+最近已读公开根与本题 README 的提交：f4036612714a1e84d658d43a774fde07518b757e。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -24,7 +24,7 @@
 
 ## B global　固定度量与闭补
 
-[四个完整输入与缺口](GAPS.md)。40-span原物的[实际中姿靶](results/R940-the-full-physical-motion-has-separated-opposite-spectral-peaks-against-its-actual-middle-metric.md#a-full-two-sided-enclosure-at-the-same-fixed-metric)全钟全材<120 ppm；固定原标且世界导数限70 ppm的[四足下界](results/R940-four-physical-feet-force-a-large-spatial-variation-of-the-world-derivative-on-the-whole-motion.md)为65.06668 ppm。[整帽材料图与全钟位置试验](notes/R940-joint-position-and-harmonic-material-updates-on-the-certified-eleven-patch-motion.md)保留实际全时与离散时钟的差别。
+[四个完整输入与缺口](GAPS.md)。十一补物加同一静位场的[八时面积下界](results/R940-eight-physical-times-bound-the-error-of-every-common-additive-position-field.md)已证。40-span原物的[实际中姿靶](results/R940-the-full-physical-motion-has-separated-opposite-spectral-peaks-against-its-actual-middle-metric.md#a-full-two-sided-enclosure-at-the-same-fixed-metric)全钟全材<120 ppm；固定原标且世界导数限70 ppm的[四足下界](results/R940-four-physical-feet-force-a-large-spatial-variation-of-the-world-derivative-on-the-whole-motion.md)为65.06668 ppm。[整帽材料图与全钟位置试验](notes/R940-joint-position-and-harmonic-material-updates-on-the-certified-eleven-patch-motion.md)保留实际全时与离散时钟的差别。
 
 ## C　全四次运动与五姿接续
 

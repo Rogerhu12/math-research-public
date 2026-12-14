@@ -1,5 +1,7 @@
 # results：当前结论与完整历史索引
 
+- [同一材位场的八时面积下界](results/R940-eight-physical-times-bound-the-error-of-every-common-additive-position-field.md)。十一补宏物在同一空间坐标系的八个真姿有开片面积应力，任何逐姿共加同一 $P$ 的保管列都有严格正谱底。
+
 - [全时凸平均下界](results/R940-fifteen-physical-directions-separate-the-full-continuous-convex-hull-of-pose-metrics.md)。四张实运动任时间概率测度定靶>93.07212125 ppm。沿用这些靶冲1 ppm至少一足的实微分改变量>46.03497 ppm。
 
 - [冻结极喷的定靶障碍](results/R940-the-polar-jet-of-one-frozen-tensor-rules-out-even-uniform-refinement-with-reach.md)。三姿 Hermite 靶的两条实角有极限ρK<−1.781及>3.128；仅全域谱收敛与管≥.1D已矛盾。须固定更换靶，未排1 ppm有限近似。
