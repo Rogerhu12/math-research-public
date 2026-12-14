@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：86b893ef49f78b988e15bc89d580fee5eade19d5
+最近读过的提交：ed2136919d0f4320d7a2b8366a8b42ce5b84fca9
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -36,10 +36,6 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 ## 新增数学结论
 
-### R3702：A fixed full-rank matrix of original Fermat norm-one products with four native divisibility digits per inert row factor
-
-固定真矩阵H_uj=2−R_i(m_j)−R_i(m_j)⁻¹，其中R_i=∏_{d|i}W_q(d²m)^{μ(i/d)}；每个坏惰p使整行含p^{4v_p i}，列含p的奇层用逐核a_n(f₀)=0亦保真。射线素ℓ=q i²m−3独占{ℓ,3}壳给精确±144新极，递归选固定列使所有leading minors真正非零。若所有大惰p usual无限，同一行列式分子log≥(2+o(1))NlogN，Hadamard迫split分母≥(3/2+o(1))NlogN；仍缺严格更小的真实分母上界。[完整证明](results/R3702-a-fixed-full-rank-matrix-of-original-fermat-norm-one-products-with-four-native-divisibility-digits-per-inert-row-factor.md)。
-
 ### R4527：One fixed weight-two ell-adic form retains the original Fermat supercongruences after complete split-prime depletion
 
 选同一固定split ℓ=λλ̄、λ≡1 mod3·19·37及−1 mod7，完整删除两坐标ℓ因子后，真K¹恒等E_jE_{j−1}=M_jM_{j−1}^{−3}M_{j−2}³/M_{j−3}。ℓ²/ℓ³联合行的原全深导数乘固定K_ℓ≡−20 mod7非零。两种CM型权一族乘积的真零处一导，经旧q/3图与U_ℓ³+U_ℓ²，给一枚固定权2 Serre ℓ-adic尖点式，系数=原联合K¹值的log_ℓ；第六幂由单嵌入唯一恢复。未假定经典性或跨pΘ原函数整性。[完整证明](results/R4527-one-fixed-weight-two-ell-adic-form-retains-the-original-fermat-supercongruences-after-complete-split-prime-depletion.md)。
@@ -55,3 +51,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R3706：All actual split denominator primes of the original Fermat products admit finite integral depletion with a nonzero native multiplier
 
 对每个真实split分母s、非平凡κ，原角与原cubic质量逐prime stripping给M_jM_{j−3}^{−2}M_{j−6}=E_jE_{j−1}/(E_{j−3}E_{j−4})，j≥6；三剩余类估值皆仿射，额外角项由全旧质量0精确抵消。旧q另有M_j/M_{j−1}=E_jE_{j−1}。取真实非零Hecke乘子（s用6或7层，q用a_q−1），可一次有限整删除任意固定分母素集并保原全深B′判据；新素和指数成本仍须控制，不能据有限删除得无穷性。[完整证明](results/R3706-all-actual-split-denominator-primes-of-the-original-fermat-products-admit-finite-integral-depletion-with-a-nonzero-native-multiplier.md)。
+
+### R3710：The sharp mean denominator exponent of the original Fermat norm-one products and their genuine determinantal columns
+
+真实范一母列的全Weil平均高度在X²/log^{1/3}X与X²(loglogX)^{2/3}/log^{1/3}X之间：每split处精确valuation theta级数，固定权一Petersson/均值界求和给上界，唯一大极{ℓ,3B}给精确144|bχ(B)|，射线素数与Wirsing均值给下界。任意先固定行和前列的真minor新列分母亦同阶，正比例非零列同时有受控高度。常数依全部固定前缀，未外推N→∞，未达到原3/2 NlogN阈值。[完整证明](results/R3710-the-sharp-mean-denominator-exponent-of-the-original-fermat-norm-one-products-and-their-genuine-determinantal-columns.md)。
