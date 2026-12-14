@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [补盘两正支撑必须相互靠近](results/R940-two-positive-support-patches-of-any-spindle-completion-must-approach-by-more-than-eight-tenths.md)。初径≤2.002、达≥.2 的原球面硬盘，任共靶1 ppm大动补全，两簇真实支撑点的跨簇弦均须缩短>.852。排除单刚盖加全非正余域。
 - [各向线性流保整管](results/R940-an-anisotropic-linear-flow-gives-a-larger-position-and-normal-window-on-all-142-links.md)。原142全时位置差≤.0054、单位法差≤.054，曲率过则全管过。只控到旧像的距离可放至.0002174。独立静态拼接允许中心差.0053与法差.0536，不限切向改标。
 - [原中靶整时低于92.05 ppm](results/R940-the-1565-term-physical-motion-with-the-same-true-middle-and-a-perturbative-curvature-test.md)。1565项真位置修正，同一闭球保全142段，实峰>92.032。管≥.2986651，材>.30008D兼像正。
 - [五段真实双轴速](results/R940-the-actual-intercept-velocities-move-both-axes-of-all-five-segments.md)。十六层末段每一嵌入子区间内去标距离与时差可比，材>.89644773；末端像速>6.3155e−6。
