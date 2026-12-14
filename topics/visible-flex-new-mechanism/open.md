@@ -112,6 +112,8 @@
 
 ## D cap　Bour 闭环的全局共同度量
 
+[含焦门的逐姿静态应力全对偶](results/R940-a-static-stress-test-for-the-whole-motion-with-the-focal-constraint-in-the-dual.md)。位置、导数、双焦门和居中线性应变的凸测试严格对偶。逐时<.2852 ppm即得整时.948 ppm，另有不控二阶的必要压力。 续真压力与新中心。
+
 [独立静态改形经签距平均可拼全时](results/R940-independent-static-corrections-give-a-whole-motion-by-averaging-signed-distances-in-material-labels.md)。原142每时刻独立.35 ppm、同标位置差<.0001、导数差<.00036及焦门，即拼全时.948 ppm、管>.29866518，免控材参二阶。 待静态输入与冻结精化。
 
 [任意闭球全姿角速的三未知数闭合](results/R940-a-three-variable-period-correction-for-complete-sphere-movies-with-no-symmetry.md)。无对称，极点一阶度量喷配齐。角速归一只解三元压缩，整球C²连续，覆盖任意精确闭球族。 续整时实物。

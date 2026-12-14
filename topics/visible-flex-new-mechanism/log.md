@@ -294,3 +294,5 @@
 
 - 2026-12-14 05:57:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 用旋梯度应力预估原 g 的四姿独立一阶可解性，检验签距拼接的导数窗。
 - 2026-12-14 06:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 C。加 .github/workflows/tenth-rolling-window-mode-and-shape.yml，以整数 Taylor 包围新第10组真管、二模回返及全角全位置一阶形算子严格过线。
+
+- 2026-12-14 06:00:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [含焦门的逐姿静态应力全对偶](results/R940-a-static-stress-test-for-the-whole-motion-with-the-focal-constraint-in-the-dual.md)。位置、导数、双焦门和居中线性应变的凸测试严格对偶。逐时<.2852 ppm即得整时.948 ppm，另有不控二阶的必要压力。 续真压力与新中心。

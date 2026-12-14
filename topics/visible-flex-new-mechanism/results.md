@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [含焦门的逐姿静态应力全对偶](results/R940-a-static-stress-test-for-the-whole-motion-with-the-focal-constraint-in-the-dual.md)。位置、导数、双焦门和居中线性应变的凸测试严格对偶。逐时<.2852 ppm即得整时.948 ppm，另有不控二阶的必要压力。
 - [第九真管窗和分离的高频回返](results/R940-an-exact-second-mode-and-separated-higher-returns-in-the-ninth-rolling-window.md)。二模精确零，四、六、八模归一径回返绝对值>.884、.942、.963。全一阶算子在 .326 处 <5.69，真参考管≥.260、径≤2.070。仍须非线性。
 - [独立静态改形经签距平均可拼全时](results/R940-independent-static-corrections-give-a-whole-motion-by-averaging-signed-distances-in-material-labels.md)。原142每时刻独立.35 ppm、同标位置差<.0001、导数差<.00036及焦门，即拼全时.948 ppm、管>.29866518，免控材参二阶。
 - [过半盘的显式解析边界与统一变号曲率领](results/R940-an-explicit-analytic-majority-boundary-and-a-uniform-signed-curvature-collar-by-power-series.md)。解析边界、幂级数解全周期、真管、标及像的独立推导，横向系数可仅连续。两切线障碍仍在。
