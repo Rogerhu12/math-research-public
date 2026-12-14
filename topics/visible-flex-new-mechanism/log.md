@@ -229,3 +229,4 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 10:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 经曲率二喷的原速除法宽格可能非有限，改逐格必分至全量真有限，计所有反射速度。
 
 - 2026-12-14 10:48:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。改第四世界场的两竖镜因子，在紧焦条使横二喷局部为零，全时计面积变化率和实坐标界。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+- 2026-12-14 10:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 固定真五端位，独看两个实中姿，比较整腰锁定与只锁两个实截点，三层细化。
