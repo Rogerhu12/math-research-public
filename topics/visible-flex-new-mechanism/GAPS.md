@@ -116,6 +116,13 @@
 
 [反弯真厚球的一整横向特征程及两帽原返路的定量障碍](results/R940-a-full-characteristic-crossing-and-a-short-return-on-one-thick-moving-reverse-bend.md)。负肩长4.515，两族整横程均小于4.39，初径<9.817、全管>.995，同刻材>3.708、像>3.67。两帽原返墙13.57868与末弦15.99966迫任共同靶误差>.16260。
 
+[两段反号转角交换长度后两整墙与两整帽同g，主动正负肩各有真非线性解](results/R940-opposite-signed-turns-preserve-both-entire-walls-and-give-exact-nonlinear-shoulders-on-a-thick-closed-sphere.md)。初径<9.817、全管>.995，同刻材>3.0819、像>2.4137；两真自由盘由镜面对同一张盘。交接站旧横路π而末同材弦4.35590，旧盘再求任静靶仍需>.31564。换初盘后必须同时解除这一个全局内距条件和真法管条件。[真反弯全截控制](results/R940-an-entire-controlled-section-of-the-reverse-circular-bend-with-independent-frame-and-jet-data-at-finitely-many-sites.md)及[跨静直段的负肩](results/R940-smooth-saddle-shoulders-on-a-moving-wall-including-its-straight-intervals-and-fixed-inflections.md)已给局部相容。
+
+[另一课题原B的十六级固定靶精化](../visible-flex-larger-amplitude/results/R3530-fifteen-strict-decreases-on-the-original-b-metric.md)已在原端点及原整时窗做到 .47086–.476451 ppb；其课题材幅门是 .2D。新问题是从同一末姿在同一g上继续至半腰标距约 .38，并对新增时段重新验证管和固定输入精化。R2118的初径及腰标与B的逐标签对应、是否已有续弧阻碍，已在[共同协调问题](https://github.com/Rogerhu12/math-research-public/issues/18#issuecomment-7685350059)核询。
+
+[负曲区双波单胞与整带小修正](results/R940-an-exact-two-wave-cell-and-a-global-small-metric-correction-in-negative-curvature.md)可改进一次小误差，其二喷残差仍为平方根阶；全盘两侧数据和收敛迭代需另证。
+
+
 [解析大幅输入所有半径均无接触闭链](results/R940-an-analytic-large-motion-input-has-no-contact-cycle-of-any-length-at-any-radius.md)，且[任意有限条真接触弧可同时保弧长并抬高实管](results/R940-an-actual-tube-increase-with-exact-lengths-on-any-finite-list-of-genuine-contact-arcs.md)。两条约束的对象是精确极限姿；固定同一度量的大片运动及非零误差下界仍需各自证明。
 
 [正面积非对径滚动接触迫真测地线上存在内禀谐振子](results/R940-positive-area-of-rolling-contacts-forces-an-intrinsic-harmonic-oscillator-on-a-geodesic.md)。
