@@ -1,8 +1,8 @@
-name: Fit 71 real velocity fields and a symmetric physical middle jointly
+name: Include the original physical endpoint in the cumulative position solve
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_joint_low_mode_normal_and_tangential_positions_against_one_moving_physical_middle.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_full_motion_compact_physical_columns_with_free_initial_vertex.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -38,8 +38,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_common_angular_speed_on_the_hundred_and_forty_two_real_pieces.py
             /topics/visible-flex-new-mechanism/scripts/r940_exact_quadratic_updates_for_the_fixed_middle_of_the_actual_motion.py
             /topics/visible-flex-new-mechanism/scripts/r940_compact_cartesian_pulses_over_the_active_material_cells_of_the_43_affine_links.py
-            /topics/visible-flex-new-mechanism/scripts/r940_adaptive_small_support_columns_at_the_actual_cartesian_gram_gradients.py
-            /topics/visible-flex-new-mechanism/scripts/r940_joint_low_mode_normal_and_tangential_positions_against_one_moving_physical_middle.py
+            /topics/visible-flex-new-mechanism/scripts/r940_full_motion_compact_physical_columns_with_free_initial_vertex.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -132,16 +131,23 @@ jobs:
           echo '0b47369f672856c382f375f9f74256c932ae8d0fae0702a3495f460d4d71a44e  pulses.zip' | sha256sum -c -
           unzip pulses.zip 'compact-pulses.json'
           echo '7343a10088f49df696a7457993d51c9b37bb906e92460626f14a84fcb0b137aa  compact-pulses.json' | sha256sum -c -
-      - name: Split each pose and the repeated physical middle in normal and tangent costs
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16724168998/zip" > adaptive.zip; then break; fi
+          done
+          echo '1f54762b8f616463a1d5de2644e8a9e4b9661a920121a931bb6cda9496741f12  adaptive.zip' | sha256sum -c -
+          unzip adaptive.zip 'successive-1.json'
+          echo 'c2b3875ff23240548cd16860529a0c1574c805ec5f494acda948af4a80c842e7  successive-1.json' | sha256sum -c -
+      - name: Update the initial endpoint and every active affine time
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_joint_low_mode_normal_and_tangential_positions_against_one_moving_physical_middle.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_full_motion_compact_physical_columns_with_free_initial_vertex.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json 64 72
+          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json
 
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: joint-physical-middle
-          path: joint.npz
+          name: free-initial-compact-pulses
+          path: successive-[23].json
           retention-days: 14
           if-no-files-found: error
