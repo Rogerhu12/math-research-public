@@ -31,7 +31,9 @@
 
 ## D cap　真位置改形与同一共同度量
 
-[逆材料指数映射四角实检](results/R940-four-inverse-material-jacobians-for-both-metric-signs-and-a-common-target.md)。共靶只测原标G和四个二阶矩阵即包实际改标两号；K≤11.21、材偏≤.0001、协变导≤.010、靶同参考时，原标.886 ppm足精确谱1 ppm。 续全时材料响应。
+[全域等面积且三镜同张量真闭球](results/R940-a-whole-sphere-with-exact-area-everywhere-and-the-entire-metric-on-three-closed-mirrors.md)。同一光滑靶全时面积元处处相同、镜网上全谱零，D<2.986623、管≥.298686>.100007D、同刻材>.30014D及像正。余盘剪切未过。 续盘内实校。
+
+[逆材料指数映射四角实检](results/R940-four-inverse-material-jacobians-for-both-metric-signs-and-a-common-target.md)。共靶只测原标G和四个二阶矩阵即包实际改标两号；|K|≤11.21、材偏≤.0001、协变导≤.010、靶同参考时，原标.886 ppm足精确谱1 ppm。 续全时材料响应。
 
 [一标量十次几何的整球坐标](results/R940-a-single-transverse-scalar-with-degree-ten-geometry-for-the-entire-nearby-thick-sphere.md)。母物沿 LX 直伸，图域全包 .002076 管，带各向支撑的邻姿均唯一成图。两阶喷十次矩阵给真整管，逆材料标签测全部谱。 续整域真两号与改标。
 
