@@ -381,3 +381,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 
 - 2026-12-14 17:06:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。12网内存版16efa910, run49340402405 J151833769513第十二网首姿计14963MiB后收到停机信号，未得新值。改外存逐网落盘，保原掩码和两次复核，更新本题工作流。
 - 2026-12-14 17:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [核全时证表重合](scripts/r940_read_material_sector_ledgers_and_retain_only_the_replacement_rows.py)。将0/1组与96/37两个严补按真支撑覆盖，对每个原生压缩档和数据摘要独逐行核，列出仍未过74.75的精确配对号。
+
+- 2026-12-14 17:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [真实压力对偶五步](notes/R940-eight-signed-physical-matrices-and-a-free-metric-in-the-quartic-control-update.md#full-signed-support-dual-updates-on-the-two-grid-physical-table)。49327257070/J151786380485，独网75.128483，末压39811活跃，几何限制仍超，内价仅诊断。

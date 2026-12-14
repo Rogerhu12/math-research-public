@@ -163,3 +163,19 @@ The independent 1080 by 10 by 16 grid returns **75.13352411 ppm** at $(.2312,.41
 The preliminary run 49329856180 stopped before evaluation at obsolete solver argument reads. In the corrected source the input positions are the scalar-row table of digest 214acae57f4ed950b02fa58f86b5bc578573c91ce4bbfd79df39c1a2a85adafe and the full-matrix table of digest f661c2161157614eda80a18b60c56e8033a7cd7d7654daf7e81263e408bd9ed7. Take the first plus $s$ times their difference, in the direction of the second. Each sampled Gram matrix is quadratic in $s$, so the three physical evaluations at $0,\tfrac12,1$ determine its full dependence. At each of the 17 choices $s=j/16$ compute the free price again. Interpolation of the separate prices would not test the resulting position.
 
 The 740 by 6 by 10 whole grid rises from 74.804107 to 75.175299 ppm. The 1080 by 10 by 16 grid on $48\le k<86$ falls from 75.123526 ppm to 75.096320 at $s=11/16$ and then rises to 75.133519. Their maximum is minimized at the same tested fraction $11/16$. A new 1200 by 11 by 16 whole audit gives **75.136688 ppm**, with a maximizer at $(.12199090909,.24478242759)$, sampled focus .99955964, displacement .000128615, radius 1.49322167 and axial gap .89648642. The audit digest is aae7a0deacd3242b8e34527fc4a7a8d5f15fb3462958738f58c976e2816759cf. Mixing the controls displaced the largest sampled price again. The difference of the two selection and validation grids precludes inferring a gain over either input from these figures.
+
+## Full signed-support dual updates on the two-grid physical table
+
+**Sampled trial.** [Source](https://github.com/Rogerhu12/math-research-public/blob/741751b94447c648a33eeab6234473226bd1037f/topics/visible-flex-new-mechanism/scripts/r940_solve_the_entire_physical_quartic_pressure_bundle_in_the_shared_dual.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/741751b94447c648a33eeab6234473226bd1037f/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49327257070](https://github.com/Rogerhu12/math-research-public/actions/runs/49327257070), job 151786380485. Archive 16784848227 SHA-256 dabcf084c35390d5be9dae76711666424c223fb58f12f01bee9f0b77129a2dd2. The dual-motion.npz SHA-256 is 1c0c9b36c72f2c307105bc43186b2c19837853292b2398c214fa1ac5ea6c6102, control digest 2f77e5dfbd3959c69f756b01f82e83ecacc6af03c64be82eee763a9d34879e0d.
+
+Start from the two-grid table of digest 214acae57f4ed950b02fa58f86b5bc578573c91ce4bbfd79df39c1a2a85adafe. Use target 71.5 ppm, position penalty factor .1 and shared upper slack cost .01. Dual projections use diagonal scaling and a quadratic descent test. The last iterations at each of five stages give these diagnostics. The objective column reports the dual value divided by the slack cost and multiplied by $10^6$. This is the *change* from the target in the finite linearized problem.
+
+| Stage | Positive metric multipliers | Iteration 192 objective | Iteration 192 geometric violation in weighted millionths | Accepted fraction | Comparison ppm |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | 795 | .1844 | .6467 | .125 | 74.720467 |
+| 2 | 11502 | 2.0267 | .2864 | .03125 | 74.683530 |
+| 3 | 21289 | 2.2048 | .5926 | 0 | 74.683530 |
+| 4 | 30611 | 2.2566 | .5849 | 0 | 74.683530 |
+| 5 | 39811 | 2.2801 | .4929 | 0 | 74.683530 |
+
+The geometric rows are still violated in all five final iterates. The proposal selection uses an earlier iterate when it gives a better weighted maximum. Neither the displayed lower diagnostics nor the trial costs certify a nonlinear bound. In particular floating normalization can exceed .01 by roundoff. The actual independent 1080 by 10 by 16 test gives 75.128483 ppm at $(.12209,.24434609528)$, sampled focus .99961602, displacement .000131053, radius 1.49322147 and gap .89648636. Its digest is 859273056717429f858bb290c385d6c0f2299022744f6a030c73f5cc0a1352c4. The independent peak is again close to the point near angle cell 37.
