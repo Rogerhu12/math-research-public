@@ -1,8 +1,8 @@
-name: Enforce dense principal curvature on new spheres between each pair of poses
+name: Rebuild all sixteen quartic pieces with independent quarter insertions
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_dense_true_principal_curvature_rows_on_the_eight_inserted_spheres.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_sixteen_physical_quartic_pieces_with_new_quarter_positions_and_fixed_middle.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -35,7 +35,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_dense_true_principal_curvature_rows_on_the_eight_inserted_spheres.py
+            /topics/visible-flex-new-mechanism/scripts/r940_sixteen_physical_quartic_pieces_with_new_quarter_positions_and_fixed_middle.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -68,10 +68,17 @@ jobs:
           echo 'b268b4cb77e1db66f82f9a431da83017c2bffe8e5ada4c0da9b0ac02ccf7b71d  inserts.zip' | sha256sum -c -
           unzip -p inserts.zip 'centers.npz' > centers.npz
           echo 'd0bec19fb6bfd65a5d2e7aafb0ca20adecbf310afe9aaf84f5187e6c6f9da78c  centers.npz' | sha256sum -c -
-      - name: Match the fixed middle and bound principal directions at the angular knots
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16728166876/zip" > principal.zip; then break; fi
+          done
+          echo '4b7cddabff3c142f31ce95794adddad781926a846ad9d30be0ee40eeb5253885  principal.zip' | sha256sum -c -
+          unzip -p principal.zip 'principal.npy' > principal.npy
+          echo '05bf3c4f742320d7b9108e1d5da51333f7177b740ec40f97802db4062b9a0b68  principal.npy' | sha256sum -c -
+      - name: Fit and compare genuine quadratic and quartic interpolation throughout every gap
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_dense_true_principal_curvature_rows_on_the_eight_inserted_spheres.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_sixteen_physical_quartic_pieces_with_new_quarter_positions_and_fixed_middle.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           python - <<'PY'
           from pathlib import Path
@@ -84,6 +91,6 @@ jobs:
           python "$program" "$parameters"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: dense-eight-inserts
-          path: principal.npy
+          name: sixteen-quartic-intervals
+          path: quarters.npy
           if-no-files-found: error
