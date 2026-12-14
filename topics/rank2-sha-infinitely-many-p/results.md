@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4136（Two summands of the same actual norm shell realize every pair of Fermat derivative values with uniform multiplicity）**。同一个实际范数壳的两个真求和项可按一致重数实现两个 Fermat 原导数的任意局部读数，完整总和的抵消仍须另控。[完整证明](results/R4136-two-summands-of-the-same-actual-norm-shell-realize-every-pair-of-fermat-derivative-values-with-uniform-multiplicity.md)。
+
 - **R3971（The first divided Cartier class of the untranslated source and two integral differences reading its genuine quadratic coefficient）**。固定原椭圆源的首个整除 Cartier 类和二阶整差分精确读取原中央量；完整 Cartier 零像对所有普通素数均成立，不能据此推出非零。[完整证明](results/R3971-the-first-divided-cartier-class-of-the-untranslated-source-and-two-integral-differences-reading-its-genuine-quadratic-coefficient.md)。
 
 - **R3526（The complete old tame intersection as one Bernoulli row and three coefficients of products of weight-one divisor series）**。E41 的整个原旧交数由一条 Bernoulli 行与三个指定权一除数乘积系数精确给出；单一 χ−8 核保留全部 primitivity 包及正确伴随。[完整证明](results/R3526-the-complete-old-tame-intersection-as-one-bernoulli-row-and-three-coefficients-of-products-of-weight-one-divisor-series.md)。
