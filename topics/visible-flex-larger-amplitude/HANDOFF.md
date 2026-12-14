@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: d1ce379a6cfe83026dc2d86e32f9c186a83e6802
+Latest README comparison: 5153ffd69bb349f35884f5cdee7b746d9825a73b
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: d1ce379a6cfe83026dc2d86e32f9c186a83e6802
 
 ## 最近结论
 
-[R3501](results/R3501-compact-change-near-the-maximizing-material-point.md) 中央紧支D'合新九段R3505给同初面整段 (.82149148334853,.85432) ppb，相对R3473每个正步真降>.02284864s。
+[R3469](results/R3469-direct-degree-sixteen-path-between-accurate-arms.md) 固定R2698初面，以两段实际16次位置多项式替换中央接缝及内段；全部4图零放宽通过，桥全程<.5557 ppb，合旧第9场全峰(.84530155045914,.875010)，相对R3473真实下降> .00215866。
