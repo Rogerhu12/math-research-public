@@ -1,0 +1,33 @@
+name: Price complete spindle disks by smooth tests in their own world coordinates
+on:
+  push:
+    paths:
+      - '.github/workflows/astra-world-stokes-short-spindle.yml'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_test_the_short_spindle_receivers_by_independent_world_functions_on_their_complete_disks.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  solve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      matrix:
+        rings: [42, 62]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip install -q numpy scipy matplotlib
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_test_the_short_spindle_receivers_by_independent_world_functions_on_their_complete_disks.py
+        env:
+          POINTS: ${{ matrix.rings }}
+          CENTERS: 36000
+          OPENBLAS_NUM_THREADS: 1
+          OMP_NUM_THREADS: 1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: world-stokes-${{ matrix.rings }}
+          path: 'world-stokes.*'
