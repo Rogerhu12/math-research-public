@@ -120,3 +120,85 @@ $$
 has double divergence equal to a finite measure plus the divergence of a finite vector measure. Its trace is $B_*\mu_+$. By the [one-dimensional projection argument](./R940-the-reach-obstruction-for-a-fixed-metric-carries-positive-one-dimensional-measure.md#a-measure-identity-and-its-projections) this trace charges no $\mathcal H^1$-null sets. The same argument using only $A$ works for $A_*\mu_-$. In particular either nonzero sign has moving centers with a nonzero absolutely continuous scalar projection after smooth localization.
 
 A further local consequence of the first line of (6) is that on any open $C^2$ patch meeting the common support, both extremal curvatures $1/R,-1/R$ occur at **every** point of that support in the patch. Indeed signed distance is $C^2$ near compact subpatches, so $Dn_\tau$ converges locally uniformly to the true Hessian there. The corresponding eigenvalue for each sign holds almost everywhere for its projected measure, then everywhere on its support by continuity. No conclusion of this kind at a prescribed nonsmooth point follows just by continuity.
+
+## Smooth mixed pressure forces closed curves crossing both support levels
+
+There is a stronger conclusion if $S$ is $C^5$ near the common support $K$ in (1), still excluding nontrivial arcs on the empty balls. Suppose $\Lambda_0\ne0$. Then $K$ is a nonempty finite union of simple closed $C^2$ curves. Along each curve $\gamma$, for every fixed $p\in\mathbb R^3$,
+$$
+ \min_\gamma (x-p)\cdot n(x)<-R,\qquad
+ \max_\gamma (x-p)\cdot n(x)> R .                                      \tag{8}
+$$
+The two center curves $A,B$ over $\gamma$ are regular of constant curvature $1/(2R)$ and have everywhere nonzero torsions of the same sign, after fixing ambient orientation. They need not have the same speed.
+
+Consequently on such a smooth patch a uniform support inequality $(x-p)\cdot n(x)\ge-R$ eliminates this type of limiting pressure, provided the inequality holds throughout the common support. No uniform support hypothesis on the limiting sequence is part of the original alternative. These conclusions do not remove the separate diameter contacts or establish this regularity of the limit.
+
+### Why the common support is locally carried by a curve
+
+Use shape operator $-Dn$, with distinct eigenvalues $k_1>k_2$ in a neighborhood of each point of $K$. The conclusion after (7) gives $k_1=1/R$, $k_2=-1/R$ on $K$. Their differentials vanish there by the two global curvature bounds. In a local orthonormal eigenframe $(e_1,e_2)$ write $\omega(X)=\langle\nabla_X e_1,e_2\rangle$. Codazzi gives
+$$
+ \omega(e_1)=\frac{e_2 k_1}{k_1-k_2},\qquad
+ \omega(e_2)=\frac{e_1 k_2}{k_1-k_2}.
+$$
+Thus $\omega=0$ on $K$. Using $d\omega(e_1,e_2)=-k_1 k_2$ there shows
+$$
+   (\nabla^2 k_2)_{11}-(\nabla^2 k_1)_{22}=\frac{2}{R^3}.               \tag{9}
+$$
+At least one of the two functions $e_1 k_2,e_2 k_1$ has nonzero differential at this point. Both vanish on $K$, so the implicit function theorem locally puts $K$ on a regular $C^2$ arc.
+
+### The transverse and tangential equations
+
+Use arclength $s$ on the carrier arc and write
+$$
+      t=c e_1+b e_2,\qquad w=-b e_1+c e_2,\qquad
+      c=\cos\theta,\quad b=\sin\theta,\quad
+      \kappa=\langle\nabla_t t,w\rangle .
+$$
+Here $\theta$ is locally $C^1$ and $\kappa=\theta'$ on $K$. Formula (6) identifies $v$ with the first principal line almost everywhere for $\Lambda_+$ and the second for $\Lambda_-$. Thus the scalar identity (2) tests the **surface** Hessian against
+$$
+       T=e_1\otimes e_1\,\mu_+-e_2\otimes e_2\,\mu_- .
+$$
+Indeed $H_\sigma$ is the intrinsic Hessian in the corresponding principal direction. The measure on the right of (2) is supported on $K$ by testing off $K$.
+
+For a surface test with value $f$, transverse derivative $g$ and transverse Hessian $h$ on the arc, the other Hessian entries there are $f''-\kappa g$ and $g'+\kappa f'$. One can use arbitrary compactly supported $C^2,C^1,C^0$ triples $(f,g,h)$ respectively. To justify this, use local graph coordinates in which the arc is $(u,0)$ by a $C^2$ change of variables. The desired data amount to the corresponding value, first transverse partial and second transverse partial, of these same regularities. Indeed $w$ has nonzero transverse component and is $C^1$ along the arc. Approximate the latter two data in $C^1,C^0$ by smooth functions of $u$ and use the quadratic Taylor polynomial in the transverse coordinate, with a cutoff. The resulting tests extend locally in ambient graph coordinates as $C^2$ functions, adequate in (2) by approximation in $C^2$. Pass to the limit only in the traces used by (2).
+
+Testing $h$ first gives $T_{ww}=0$, so with $\mu=\mu_++\mu_-$,
+$$
+ \mu_+=c^2\mu,\quad\mu_-=b^2\mu,\qquad
+ F=T_{tt}=(c^2-b^2)\mu,\qquad G=T_{tw}=-bc\,\mu.
+$$
+Testing $g$ and $f$ in turn gives the distributional equations on the arc
+$$
+           2G'=-\kappa F,\qquad
+           F''-2(\kappa G)'=\nu .                                    \tag{10}
+$$
+Both $F$ and $G$ have locally bounded densities. For $G$ its first derivative is a measure. For $F$ integrate the latter equation once, giving a measure as its first derivative since $\nu$ has a locally bounded primitive. Thus both densities are locally of bounded variation. So is the density $m$ of $\mu=(c^2-b^2)F-4bc\,G$.
+
+On any connected open interval where $bc\ne0$, (10) gives
+$$
+     2bc\,m'+(bc)'m=0,\qquad m=\frac{C}{\sqrt{|bc|}},\quad C\ge0,        \tag{11}
+$$
+since $(bc)'=(c^2-b^2)\theta'$ and $\theta'=\kappa$ on the support. This uses the product rule with $C^1$ multipliers. If $C>0$, the interval cannot end at a zero of $bc$ inside the arc, by local boundedness of $m$.
+
+At any point of $K$ shrink the carrier interval so at least one of $b,c$ stays nonzero. The measure with the square of the *other* factor has positive mass there by equality of supports. Thus some component of $\{bc\ne0\}$ in the interval has positive mass and therefore $C>0$ in (11). It must fill the interval. This proves both that $bc$ never vanishes on $K$ and that $K$ fills its local carrier. Compactness now makes $K$ a finite union of disjoint simple closed curves.
+
+### Geometry along each component
+
+Choose either orientation of a component. Choose signs for $e_1,e_2$ to have $c,b>0$ along it, which is globally possible by the two nonzero projections of its tangent. Since the intrinsic frame is parallel along the curve, the ambient arclength derivatives are
+$$
+   e_1'=\frac cR n,\quad e_2'=-\frac bR n,\quad
+   n'=-\frac cR e_1+\frac bR e_2,\quad A'=2b e_2,\quad B'=2c e_1 .        \tag{12}
+$$
+Integrate the derivatives of $(x-p)\cdot e_1$ and $(x-p)\cdot e_2$ over the period to obtain
+$$
+   \int c[(x-p)\cdot n+R]\,ds=0,\qquad
+   \int b[(x-p)\cdot n-R]\,ds=0 .
+$$
+The positive weights force (8), with strictness since neither integrand in brackets can vanish identically in view of the other integral. More generally every smooth ambient field $V$ satisfies
+$$
+ \int\!\left[t\cdot(DV)^T e_1+c\,n\cdot V/R\right]ds=0,\qquad
+ \int\!\left[t\cdot(DV)^T e_2-b\,n\cdot V/R\right]ds=0 .
+$$
+
+With their own arclengths the center curves have tangent and principal normal pairs $(e_2,-n)$ and $(e_1,n)$ respectively and both curvatures are $1/(2R)$. They are $C^3$ in their own arclengths since their unit tangents in (12) are $C^2$. Put $\epsilon=\det(e_1,e_2,n)$. Differentiating their binormals gives torsions $-\epsilon c/(2Rb)$ and $-\epsilon b/(2Rc)$, respectively.
+
+If the sphere is smooth everywhere, each component cuts off **two** disks each having integrated Gaussian curvature $2\pi$. Indeed the unit tangent angle relative to the parallel frame lies in $(0,\pi/2)$, so total geodesic curvature vanishes. Apply Gauss–Bonnet on each side. If in addition the pressure supports are invariant under three orthogonal plane reflections, each component lies in an open octant. Otherwise one reflection would fix a point and preserve that entire component, reversing its center curve torsion sign, impossible even if it reverses the parameter. Taking one disk inside that octant and its seven reflected copies yields $\int_S \max(K_S,0)\,dA\ge16\pi$. This reflection statement uses an extra symmetry assumption beyond the three proper half-turns.

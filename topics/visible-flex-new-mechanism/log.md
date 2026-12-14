@@ -414,3 +414,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 17:27:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。75.4物全12240对严格析取。任一最险标签全时冻结一喷均迫任靶>1ppm。12120对由真实双时刻，余120对整时焦半径≥.299122且已排直径弦。49346409359四批全返。
 
 - 2026-12-14 17:27:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。启动75.4物全材料点50ppm下界或全时焦余检验，原四批已证>1ppm。更改本题工作流。
+
+- 2026-12-14 17:28:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。极限管混合压力：C⁵邻域下由Codazzi和Gauss局部正则弧化，横向两行给密度C/√|sinθcosθ|且无主向退化，故必有限闭圈。任中心逐圈法向支持跨±R，双球心同号非零挠率；若另有三镜则正曲率质量≥16π。
