@@ -113,3 +113,5 @@
 - 2026-12-14 21:30:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 真实修复中姿全腰 240×256 闭格有向复核，k>.0136776469、横率<−.00081792295，−.61996472<K<−.00048594487。严格保镜的精确续接全程须正转，未将其套入低正则极限。
 - 2026-12-14 21:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_one_shared_area_cofactor_on_the_seventy_one_quartic_links_with_eleven_position_changes.py)。固定同一未标定初姿二次型导数，整24480格×71四次×9项的实位面积矩；只取十一补各控，按整钟共靶界支付线性化余。
 - 2026-12-14 21:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [整钟正腰](results/R940-a-common-positive-turn-and-the-actual-transverse-speed-in-the-eleven-change-position-fields.md)。C11作导引，285×960整率真介(.004999,3.339596)，平面管≥.2994、轴增>.8964553，横向取旧71真速则腰整张量相同；.14接入整盘仍采样293.175ppm。
+
+- 2026-12-14 21:31:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 按H1实际整腰的弧长和负K积分计算19个指定半径的极限角包络，检查全时正腰是否有宏幅余量。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
