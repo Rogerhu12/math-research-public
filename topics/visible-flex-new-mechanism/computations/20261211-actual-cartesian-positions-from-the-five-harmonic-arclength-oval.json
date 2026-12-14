@@ -4,8 +4,8 @@
  "radial_intervals": 112,
  "pole_intervals": 41,
  "pole_terms": 10,
- "harmonics": 28,
- "angles": 97,
+ "harmonics": 48,
+ "angles": 129,
  "offsets": [
   0,
   0.173,
@@ -20,27 +20,27 @@
   0.713,
   0.933
  ],
- "check_angles": 193,
+ "check_angles": 225,
  "check_pole": 101,
  "amplitudes": [
-  0.041,
-  0.042,
+  0.031,
+  0.032,
+  0.034,
+  0.036,
+  0.038,
+  0.04,
   0.043,
-  0.044,
-  0.045,
   0.047,
-  0.05,
-  0.055,
+  0.052,
   0.06,
-  0.075,
-  0.095,
-  0.12,
-  0.16,
-  0.21,
-  0.27,
+  0.08,
+  0.11,
+  0.15,
+  0.2,
+  0.26,
   0.34
  ],
- "iterations": 24,
+ "iterations": 28,
  "damping": 1e-8,
  "tolerance": 2e-8,
  "advance_tolerance": 0.000005,
@@ -50,12 +50,12 @@
  "regularization": [
   0
  ],
- "recovery_angles": 129,
+ "recovery_angles": 113,
  "recovery_pole": 51,
  "recovery_radial": 501,
  "ode_rtol": 1e-11,
  "ode_atol": 1e-13,
- "purpose": "Validate a new physical continuation coordinate at the complete .04 sphere: the difference of two actual horizontal meridian radii at the same material station x=.69, outside the waist correction collar. Integrate the true planar frame ODE and differentiate the actual radius by its continuous adjoint, including every moving metric and polar parameter and the free canonical amplitude. Preserve all existing fields and metric coefficients, with six new radial metric controls at zero. Check both complete-state and metric-only directional derivatives before using this coordinate to continue the sphere.",
+ "purpose": "Resume every coefficient of the complete three-analytic-profile .03 state after the .003315 ppm actual metric check; continue from .031 in the same full 48-harmonic space. Retain the exact Gauss equation and moving background, the unchanged analytic profile family and zero h2. Bound the chunk and preserve each actual state; the metric continues to be selected.",
  "ramp_knots": 17,
  "canonical_fit": true,
  "mean_profile_gauge": false,
@@ -170,33 +170,23 @@
   0.962,
   0.965
  ],
+ "partial_metric": {
+  "parameters": [
+   null,
+   null,
+   null
+  ],
+  "h2": 0
+ },
+ "rational_gauss": true,
  "restore": {
   "input": "inputs/gc-state-00.npz",
-  "sha": "6ab2667cabf8a6e8c1bcaa7256306aad2a67624957efc599b8c8b6f6eff3f924"
+  "sha": "b6044c7f267831d15e7cc1afe6fcde4f50c4469ba8df25d8a88640b4613d3faf"
  },
  "normal_solver": "cholmod",
- "dynamic_free_axis": true,
+ "dynamic_axis_base": true,
  "normal_rebuild_every": 6,
  "max_seconds": 2400,
  "expect_linear_kernel": true,
- "fundamental_mode": 2,
- "extra_metric_degrees": [
-  1,
-  2,
-  3,
-  4,
-  5,
-  6
- ],
- "free_amplitude": true,
- "amplitude_window": [
-  0.005,
-  0.5
- ],
- "marker_diagnostic_only": true,
- "material_marker": {
-  "x": 0.69,
-  "quadrature_order": 12,
-  "auto_sign": true
- }
+ "belt_metric_polynomials": true
 }
