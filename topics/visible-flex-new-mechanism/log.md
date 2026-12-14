@@ -293,3 +293,4 @@
 - 2026-12-14 23:36:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 D D236在各个旧物理端点加腰转曲率约束和同一真实中姿，再在142全段复价。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
 
 - 2026-12-14 23:36:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 由双特征脚初角给出恒负带法向转率上界，指数κ示例有序帽前须留真实角差过渡。 results/R940-a-minimum-outward-turn-and-belt-width-for-two-equal-mirror-meridians.md。
+- 2026-12-14 23:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [变率底双轴可达域、连续真锚及凸性](results/R940-both-axis-chords-over-an-arbitrary-turning-floor-and-a-continuous-lift-through-prescribed-poses.md)。给出任意材料率底和率顶下的双轴半弦精确可达域与两次单调反演。紧内域全时路径保任意有限真锚、C¹角和一致Lip曲率，常率顶时域凸；适用固定负腰，余双盘未解。

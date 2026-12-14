@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [变率底双轴可达域、连续真锚及凸性](results/R940-both-axis-chords-over-an-arbitrary-turning-floor-and-a-continuous-lift-through-prescribed-poses.md)。给出任意材料率底和率顶下的双轴半弦精确可达域与两次单调反演。紧内域全时路径保任意有限真锚、C¹角和一致Lip曲率，常率顶时域凸；适用固定负腰，余双盘未解。
 - [可动首末二喷与三弧联立](results/R940-recalibrating-the-three-mirrors-while-moving-both-endpoint-curvatures-in-the-full-disk.md)。真实位置可变且重解三弧，初末两轴K全钟同为0，完整盘实算仍在百ppm。
 - [整端交换门](results/R940-a-continuous-symmetric-shape-path-forces-an-exact-exchange-isometry-of-its-endpoint-metric.md)：任中间改形与连续重标下，固定首尾近等距迫逐镜保真的端等距。原十一补或校准物保三镜轴换时须改初轴二喷。
 - [同一74.7482 ppm全域价下六个真动轴盘全时精确](results/R940-exact-material-disks-at-prescribed-labels-without-losing-a-strict-global-metric-budget.md)。分开切平面和法图，四鞍K=−6.76、两极K=1，管≥.298671。原93 ppm物另可保原H和锚姿，任有限足开盘全时精确。
