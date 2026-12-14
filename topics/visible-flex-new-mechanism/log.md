@@ -194,3 +194,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 10:35:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 解析三方向的28模态试算暴露58频尾且真实误差1.782ppm；现完整保留该实态，增至48模态、129/225角网，继续原解析度量空间和小步，释放Jac/简化恢复网以节省内存。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 10:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 49266092827 在16格实峰采样超焦.00199，六处解析张量三次B样条在整个支集重新验两向焦，原始五档均保留。
+
+- 2026-12-14 10:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 六处新增解析样条固定已验原中央度量，重证支集覆盖的每个角组和所有径跨。
