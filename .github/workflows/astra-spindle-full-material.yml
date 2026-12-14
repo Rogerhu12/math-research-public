@@ -1,0 +1,42 @@
+name: Fit every spectrum on the full moving spindle disk in physical and material coordinates
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_solve_the_full_moving_spindle_disk_with_two_position_and_two_material_coordinates.py'
+      - '.github/workflows/astra-spindle-full-material.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  fit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {tag: moderate, nr: 37, ns: 65, m: 9, n: 11, it: 240, cap: 1.39, span: 4.0, rad: .145, shape: .80}
+          - {tag: gradual, nr: 43, ns: 77, m: 10, n: 12, it: 285, cap: 1.434, span: 5.0, rad: .19, shape: .84}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - uses: actions/download-artifact@v4
+        with:
+          name: spindle-transverse-gn-${{ matrix.tag }}
+          run-id: 49281985885
+          github-token: ${{ github.token }}
+          path: spindle-start
+      - run: python -m pip install -q numpy scipy
+      - run: python -m pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_solve_the_full_moving_spindle_disk_with_two_position_and_two_material_coordinates.py --ns ${{ matrix.ns }} --nv ${{ matrix.nr }} --m ${{ matrix.m }} --n ${{ matrix.n }} --steps 225 --flat ${{ matrix.cap }} --radius ${{ matrix.rad }} --shape ${{ matrix.shape }} --start spindle-start/tangent-return.npz
+        env:
+          OPENBLAS_NUM_THREADS: 1
+          OMP_NUM_THREADS: 2
+      - uses: actions/upload-artifact@v4
+        with:
+          name: spindle-full-material-${{ matrix.tag }}
+          path: |
+            spindle-material-return.npz
+            spindle-material-return.json
