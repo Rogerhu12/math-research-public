@@ -32,3 +32,16 @@ At 256 angular divisions, the specified radial knots and 33 check times per gap 
 | 9 to 18 | 2 | 159798.11 | 1.444 | 27796.09 | 0.995328 |
 
 Transferring the old positions directly gives a lower strain peak but violates the tube in this test. Starting from the straight endpoint chord with the retuned waist lowers the focal cost. It leaves substantial strains on the disks.
+
+## Interior pressure starting from mode 2
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/c2d9cf898bc35f952a16224e02ee8092e8f12fca/topics/visible-flex-new-mechanism/scripts/r940_prescribed_sixteen_level_angular_changes_and_the_full_interior_pressure_on_two_gaps.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/c2d9cf898bc35f952a16224e02ee8092e8f12fca/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49267756491](https://github.com/Rogerhu12/math-research-public/actions/runs/49267756491). The input reconstructions and diagnostic target are unchanged. Three independent physical spline controls per gap, with 28 angular spans and eleven additional radial knots, are constrained to have zero value and zero first transverse derivative on the entire waist. The polar corrections retain the prescribed parity. The nonlinear fit alternates regularized linearizations at seven internal times with a separate grid check at 17 times. Each gap uses 16 iterations. The focus penalty is activated at sites above .992.
+
+Archive 16741278420 SHA-256 de18b5defb6488f7e36e20a5e7843624e8c772e2ef2870b420c94811665080b1, transfer.npz SHA-256 d30369c21c1a1bdbd7b287e44a4b5eeef6f3282784713f9d1aa19e4779e5f432. On the independent grid of 232 angular divisions, the union of the true sixteen-layer radial knots with the fit knots and 33 times per gap, the sampled values were
+
+| Gap | Initial ppm | Final ppm | RMS ppm | Waist ppm | Focus |
+|---|---:|---:|---:|---:|---:|
+| 0 to 9 | 104784.69 | 12533.95 | 1916.33 | 1.4478 | 1.098142 |
+| 9 to 18 | 159749.36 | 8479.60 | 2484.82 | 1.4478 | 1.485371 |
+
+The sampled interior errors decreased but both focal costs cross one. The finer inspection gave a higher peak on the second gap than the step-selection grid, which had reported 1.13554. There is no full-domain assertion from this fit. In particular this diagnostic mean, the straight speed corrections at the waist and the sampled integration should be distinguished from the strict common comparison and exact waist construction.

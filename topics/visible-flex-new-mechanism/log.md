@@ -223,3 +223,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 10:46:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 已记录完整四度量参数动态旋转基底、极均值链式导数、非零g轴基底检查与恢复态Jacobian；二模/三模实际续解待返回。
 
 - 2026-12-14 10:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 为一次四段四次真连接，加入所有原速场的真实角速导数包，给定同一光滑度量的速度斜率。
+
+- 2026-12-14 10:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [两空档的真内盘压力](notes/R940-reconnecting-the-five-true-intervals-by-physical-position-and-waist-controls.md)。49267756491 全域独检峰12533.95与8479.60 ppm，焦1.098、1.485，均未过。
