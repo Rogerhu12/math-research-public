@@ -451,6 +451,12 @@ jobs:
               frozen=src.get_file(16567381659,"7f31054ada06236aa203c5cd5dbae3db5b5651669caa11344d3593d2e7e98865")
               raw=frozen.read("geometry-spaces.npz")
               assert hashlib.sha256(raw).hexdigest()=="244d228fa488a0916809c4bc3fa90e51de36609ea71279b5443eb98f0492b668"
+          INLINE_PROGRAM
+      - name: Append solver source part 2
+        shell: bash
+        run: |
+          set -eu
+          cat >> coupled.py <<'INLINE_PROGRAM'
               cfgs=[(src.d,src.m,src.k),(src.Do,src.Mo,src.Ko),(59,57,32)]
               with np.load(io.BytesIO(raw),allow_pickle=False) as f:
                   src.L0,src.Lo,src.Lprev=[corrected([f[f"g{g}_m{m}"] for m in range(M+1)],D,K) for g,(D,M,K) in enumerate(cfgs)]
@@ -848,6 +854,12 @@ jobs:
               assert r.min()>.96
               Y=X.copy()
               w=Y[:,:,0]=a/r[:,:,None]
+          INLINE_PROGRAM
+      - name: Append solver source part 3
+        shell: bash
+        run: |
+          set -eu
+          cat >> coupled.py <<'INLINE_PROGRAM'
               d=[np.zeros_like(r)]
               for j in range(1,3):
                   d.append(dot(X[:,:,j],w))
@@ -1125,6 +1137,12 @@ jobs:
                   assert all(np.array_equal(f[k],W[k]) for k in ('cfg','xk','yk'))
                   Y=W['values'][24:41].copy()
               assert np.array_equal(f['combined'][-1],Y[0])
+          INLINE_PROGRAM
+      - name: Append solver source part 4
+        shell: bash
+        run: |
+          set -eu
+          cat >> coupled.py <<'INLINE_PROGRAM'
               C[36]=f['low']
               assert 37 in C
               return f['xk'],f['yk'],{36:dict(n=32,high=f['combined']),37:dict(n=16,high=Y)}
@@ -1376,6 +1394,12 @@ jobs:
                           J[:,:,1,0]=U[:,:,i]
                           J[:,:,2,1]=U[:,:,i]
                           W=W3832[:,:,None]
+          INLINE_PROGRAM
+      - name: Append solver source part 5
+        shell: bash
+        run: |
+          set -eu
+          cat >> coupled.py <<'INLINE_PROGRAM'
                           L=(W@J)@(W@(TI3832 if i<2 else bare)[:,:,None]).swapaxes(-2,-1)
                           L=vec(L+L.swapaxes(-2,-1)).reshape(3,-1,3)
                           basis=[sp.kron(sp.csr_matrix(radial3832(a,-1 if i==0 else 1)),sp.csr_matrix(angular3832(b,-1 if i==1 else 1)),format='csr') for a,b in [(0,0),(1,0),(0,1)]]
@@ -1504,6 +1528,10 @@ jobs:
               print('COMMON_SHA',hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
           if __name__=='__main__':run(int(os.environ['SECTION']))
           INLINE_PROGRAM
+      - name: Complete the physical solver
+        shell: bash
+        run: |
+          set -eu
           cat > stripfit.py <<'POLAR'
           import numpy as np,gc
           from scipy.sparse import diags,block_diag,csr_matrix,hstack,kron
