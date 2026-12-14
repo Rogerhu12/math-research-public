@@ -131,3 +131,5 @@
 - [R3321](results/R3321-a-ninth-sextic-with-exchanged-constraints.md) 保持 R2698 共同参考和完整运动，严格扩展第九段的准确前缀；余段 <.011112 ppb，准确连续段半距下降 >.0920282。
 
 - [R3337](results/R3337-local-support-repair-of-the-ninth-sextic.md) 修复第九段的 19 个活跃格，对全部 112 个受影响格严格验证，连续准确区间现达 h=.6590291991234782，全部时间/标签 <.01 ppb，半距降 >.09220483。
+
+- [R3951](results/R3951-a-common-phase-with-nonzero-initial-amplitude.md) 共同材料相位允许初面有非零波幅；同时平均初面与运动使参考平均项精确抵消。固定半径两档给额外价 <.0001/.0003 ppb、曲率储备 .0174/.0109。
