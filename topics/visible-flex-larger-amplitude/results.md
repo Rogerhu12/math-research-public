@@ -215,3 +215,5 @@
 - [R3696](results/R3696-all-remaining-cubic-pressure-interiors.md) 其余二十条三次整弧统一 <1.236 ppb；35 <.880、38用原肩部价收至 <.99934。
 
 - [R3700](results/R3700-direct-bounds-for-the-frozen-high-field-chords.md) 四个实际高场差的全域平方导数已包围；两冻结接弦方差代价分别 <.006376、.011676 ppb。
+
+- [R3704](results/R3704-a-material-lower-bound-on-the-unchanged-pressure-interior.md) 第38弧真实材料方向给完整压力运动峰 >2.09587 ppb，仍适用于只改末弧的比较起点。
