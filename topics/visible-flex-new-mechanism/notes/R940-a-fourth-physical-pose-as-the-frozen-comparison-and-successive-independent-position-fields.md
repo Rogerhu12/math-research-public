@@ -52,3 +52,21 @@ The table gives the highest indicated necessary displacement along each tested m
 | yz | 58.2958 | 285.3353 | 271.3257 | 59.1177 | 288.5351 | 274.5212 |
 
 The real waist sample at 71 has signed curvature between $0.01367$ and $3.28400$ and negative Gaussian curvature throughout the grid. The largest discrepancy on the vertical mirror $yz$ at clock 30 uses $v$ near $.01712,.07326,.10979$. Its observed turn is $-.355612$ radians, whereas the lower bound on the difference of mean angles is about $-.344140$ before the chord correction. The common arc has a short reversal of signed curvature between approximately $.0722$ and $.0742$ on this mirror. The two discrete estimates are sensitive to locating these zeros. The quadrature, sign locations and interpolation in this section have no interval bounds. This motivates testing a closed subinterval of the reversal directly.
+
+## Two mixed spatial scales on the original coupled stage
+
+**Numerical evidence.** Keep exactly the original physical middle after stage one in this note. Use the three previously retained levels as input for [the next two position solves](https://github.com/Rogerhu12/math-research-public/blob/f9a646f119ff80bd89af8457bcba145eac95d3b4/topics/visible-flex-new-mechanism/scripts/r940_coarse_and_fine_corrections_together_against_the_same_physical_middle_at_71.py) at f9a646f119ff80bd89af8457bcba145eac95d3b4. [Workflow](https://github.com/Rogerhu12/math-research-public/blob/f9a646f119ff80bd89af8457bcba145eac95d3b4/.github/workflows/angular-projection-at-seventeen-spheres.yml), [run 49380380659, job 151977130446](https://github.com/Rogerhu12/math-research-public/actions/runs/49380380659/job/151977130446), archive 16808022092 SHA-256 641961259fdc5ec46b2716437a08bbcc05264c93b966b1e3d4ae2fade0b0d09f. The retained.npz SHA-256 is 377b5c4416fa22c88cc85b98b5b04260652d4fec09e8590c5c4f1d8757c57b9f. The summary.json SHA-256 is 663a58b60f9c254790b18f689cf7a2f2d369628d852a501cd915659c1b69dc1c.
+
+Each new correction is the sum of three tensor cubic fields and their diagonal positions, all formed from the same incoming pose. The fourth stage uses grids $(83,42),(388,138),(980,420)$ with contacts from $(12,960),(9,720)$ in the sampling convention above. The fifth uses $(163,77),(680,288),(1400,580)$ and contacts from $(16,1440),(7,960)$. Use $R=.29881$ when reporting the signed curvature margins below. The first new step worsens the independent $16\times1440$ result from $104.194807$ to $109.744912$ ppm. The next step gives the following actual retests after all five stages.
+
+| Radial | Angular | 0 ppm | 30 ppm | 35 ppm | Margin |
+|---:|---:|---:|---:|---:|---:|
+| 12 | 960 | 102.179031 | 87.431675 | 92.201893 | 1085.20 |
+| 16 | 1440 | 102.678861 | 87.424585 | 93.874349 | 1048.63 |
+| 13 | 1200 | 102.791605 | 87.430654 | 91.853485 | 884.69 |
+| 19 | 1680 | 102.903547 | 87.426941 | 93.650661 | 867.63 |
+| 24 | 1920 | 103.092091 | 87.431675 | 93.756237 | 876.07 |
+
+The last grid peaks on clock zero at $v=.32264058333333334$, $\phi=.701131485449597$. The initial sampled radius is below $1.493220742$, the axis half-width difference is $.896481617811$ and the largest observed displacement across all four poses is below $.00000394$.
+
+The [signed mirror obstruction](../results/R940-an-exact-two-chord-test-on-mirror-curves-at-one-fixed-induced-metric.md#a-positive-meridian-arc-of-the-physical-comparison-at-clock-71) applies to this frozen metric, with the three-level observations as specified there. A refinement holding the corresponding three-label changes below the proved cutoffs cannot converge under those hypotheses. The small values of sampled position change in this experiment are not certificates at the three exact labels. The experiment is left as a static comparison. The [physical change of the short turn](../results/R940-a-physical-change-of-the-middle-turn-with-a-full-bridge-under-0-128-ppm.md) instead starts at the original forty-interval middle before these five stages and defines a different fixed metric.
