@@ -186,3 +186,5 @@
 - 2026-12-14 18:27:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 [宏幅首姿新圆族](notes/R940-a-macro-initial-sphere-and-its-actual-orbits-for-a-rotational-metric.md)：旧40-span真首姿腰弦差.89648476；原v纬圈的法向经速极差价两网.85994/.86005，真角弧长均值靶约.9525，只排保纬重标。继续从整腰正交测地寻找新纬圈，保普通赤道镜；不把旧小弦交换腰条件移入。
 
 - 2026-12-14 18:28:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。75物首侧仅改31钟记录。12对真实75 ppm全时和.299两号主率过，22盒1363叶，端点不改。整球最小管≥.299>.10011852D，另足给<.299088737。49359494653。
+
+- 2026-12-14 18:28:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。启动75物三批全时74.50/74.75/74.90实域重价，旧定靶与压力的简表归入[专门索引](notes/R940-a-map-of-the-heat-flow-and-two-sided-reach-obstructions.md)。更改本题工作流。
