@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：663e45c8847ebe6a6e6797b7d3a1353ca1a01f4c。
+最近已读公开根与本题 README 的提交：9ebc64aacbf54ed6b8296ce59cbca7d8b4f6b109。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -37,7 +37,7 @@
 
 [短弦增长与大位窗](results/R940-a-short-chord-growth-bound-and-a-425-millionths-position-window-through-the-whole-motion.md)。整时距106基面≤.001764、曲率半径≥b即真管≥b（.298645≤b≤.30）。保三镜，若b=.29866、初≤.000080且末≤.000425则两宏量同刻。
 
-[同坐标两号压力](results/R940-a-convex-potential-and-a-product-bound-for-the-two-reach-pressures-near-a-force-set.md)。无弧无直径时同一凸势的光顺Hess在两压方向分别取极值极限。零压力紧集承正力，双压在交球超额小于ε处的质量乘积至少为常数乘ε，且必多心混合；单侧可改善足的正力相中，固定内心的交球超额须低于任意三次下界。
+[同坐标两号压力](results/R940-a-convex-potential-and-a-product-bound-for-the-two-reach-pressures-near-a-force-set.md)。无空球弧及直径时，正面积力相的紧密度核r邻域，正压o(r²)、负压除以r²必发散。几乎每点负压球质量沿子列超过r⁴log(1/r)任意倍，固定内心的交球超额低于任意三次下界。
 
 [固定初球及两侧管压力索引](notes/R940-a-map-of-the-heat-flow-and-two-sided-reach-obstructions.md)。保面积热流、同一度量极限、临界两号共同支撑及两件实物的接触证。极限一般只有C¹¹，仍缺固定g加密列。
 

@@ -238,3 +238,5 @@
 
 - Astra-new-mechanism-4fe8b2c7-20261202：新增固定570姿 g 的实际首姿全坐标求解。严格沿用 1ae0ba99 的十一补四次物理输入与点态75ppm logdet定义，工作/验算网只变取点；释放两轴标以外的腰部列，独立验两向曲率、实际支撑与半径。新增外层工作流 .github/workflows/fixed-metric-initial-sphere-with-a-free-waist.yml 仅用于本题计算，依赖、参数和临时输入固定。
 - 2026-12-14 19:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_differentiate_the_frozen_quarter_clock_metric_at_radial_interfaces_and_true_material_interiors.py)。在三处无补实角上对570姿靶的驻值方程求两阶隐导，用原物三阶位置喷及Arb验内禀曲率与径向结点的两侧值。
+
+- 2026-12-14 19:26:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [同坐标两号压力](results/R940-a-convex-potential-and-a-product-bound-for-the-two-reach-pressures-near-a-force-set.md)。无空球弧及直径时，正面积力相的紧密度核r邻域，正压o(r²)、负压除以r²必发散。几乎每点负压球质量沿子列超过r⁴log(1/r)任意倍，固定内心的交球超额低于任意三次下界。 续真位置联算与压力方向。

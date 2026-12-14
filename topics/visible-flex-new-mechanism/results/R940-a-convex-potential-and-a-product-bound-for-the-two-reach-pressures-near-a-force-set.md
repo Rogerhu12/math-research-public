@@ -254,3 +254,54 @@ $$
                            \beta>2+4/\alpha .
 $$
 For $\beta=2$ use $s_\epsilon=O(\epsilon)$ directly. For $\beta>2$, $s_\epsilon=o(\epsilon^{2/\beta})$ and $r(s)=O(s^{1/\alpha})$ by the same estimates. In particular two lower bounds with the same power would need a power exceeding $1+\sqrt5$. These restrictions still allow faster decay of ordered excesses and do not imply a nontrivial arc.
+
+## Opposite mass growth near a source of positive area
+
+**Proved.** Continue in the open patch away from the upper strain and the protected marks, under the same no-arc and no-diameter hypotheses. Here $\pi$ is absolutely continuous with respect to surface area by (5) of the [normal force proof](./R940-a-closed-pressure-curve-on-a-smooth-reach-limit-must-meet-the-upper-strain-in-positive-length.md#the-normal-measure-at-low-regularity). Work in the positive area phase of (12), on a positive Hahn set. Use a compact subset $E$ of positive force with the common positive-side ball improvement of (10). In particular $\mu(E)=0$. All sets may be restricted to the interior of one graph chart, with bounded slope on a larger patch. Write $F_r$ for the open $r$-neighborhood in its two horizontal coordinates.
+
+For any compact $F$ of positive force consisting of points of uniform area density one of $E$, with $F\subset E$, we have
+$$
+           \lim_{r\downarrow0}\frac{\mu_+(F_r)}{r^2}=0,\qquad
+           \lim_{r\downarrow0}\frac{\mu_-(F_r)}{r^2}=+\infty .           \tag{16}
+$$
+Such compact sets exhaust $E$ up to area zero, by Lebesgue differentiation, Egorov's theorem and inner regularity. One can take dyadic radii in the uniform density statement, since intermediate radii change the relative missing area by a bounded factor.
+
+There is a pointwise consequence. For every prescribed positive sequence $g_j$ with $\sum_j 1/g_j=\infty$, set $r_j=2^{-j}$. At $\pi^+$-almost every point $y$ in this phase,
+$$
+ \liminf_{j\to\infty}\frac{\mu_+(B_{r_j}(y))}{r_j^4}=0,\qquad
+ \limsup_{j\to\infty}\frac{\mu_-(B_{r_j}(y))}{r_j^4 g_j}=\infty .       \tag{17}
+$$
+Here the balls can be ordinary Euclidean balls in space. In particular even $g_j=j\log(j+1)$ is allowed. The assertion is for each given sequence separately. At a negative area source use the opposite signs.
+
+### Upper estimate and the nested compact sets
+
+If $x\in F_r$, then $\operatorname{dist}(x,E)=o(r)$ uniformly. Otherwise a disk of radius a fixed positive multiple of $r$ missing $E$ would fit inside a disk of radius $2r$ centered at a point of $F$. The two ordered excesses are nonnegative and their sum is at most a constant times squared distance by the Lipschitz bounds on $B,C$. Thus $e_E=o(r^2)$ on $F_r$ and (10) gives the first estimate of (16).
+
+The divergent estimate uses only the second-order measure identity, the null pressure on $F$ and the absolutely continuous force there. We claim in fact $\mu(F_r)/r^2\to\infty$. Suppose along a sequence the ratio is bounded by $D$. For any fixed integer $N$ choose
+$$
+ F=F_0\supset F_1\supset\cdots\supset F_N,\qquad
+                 \pi(F_i)\ge\pi(F)/2
+$$
+compact, with $F_{i+1}$ a set of uniform density one of $F_i$. This costs arbitrarily little area, hence arbitrarily little force at each of the finitely many steps.
+
+Take a smooth nonnegative planar kernel of integral one supported in the open unit disk, rescaled to radius $r$ and convolved with the indicator of $F_i$. Call the resulting function $\chi_i$. Use it on the horizontal coordinates of $(C+B)/2$ in (2), with a fixed ambient cutoff isolating the graph, equal to one on the patch in use. On $S$ the test and all its derivatives vanish off $(F_i)_r$. The first and second derivatives are bounded by $D_1/r$ and $D_1/r^2$ independently of $i,N$. On $(F_{i+1})_r$ the second derivatives are uniformly $o(1/r^2)$, by subtracting the constant one before differentiating the convolution. The integrals of the test against $\nu$ tend to $\pi(F_i)$ by differentiation almost everywhere on $F_i$, vanishing off the compact set in the limit, and $\mu(F_i)=0$.
+
+The terms from $(F_{i+1})_r$ on the right of (2) consequently tend to zero along the sequence, since $\mu(F_r)\le Dr^2$. The remaining terms have absolute sum bounded by
+$$
+               \frac{D_2}{r^2}\mu\big((F_i)_r\setminus(F_{i+1})_r\big)
+$$
+with one $D_2$ for every choice of the nested sets. Summing and passing to the limit gives $N\pi(F)/2\le D_2D$. This contradicts arbitrary $N$. Subtracting the upper estimate gives (16).
+
+### Ball growth
+
+Integrating $\mu_+(B_r(y))$ over $y\in F$ against area gives at most $D_3r^2\mu_+(F_r)=o(r^4)$ by Fubini. Fatou's lemma proves the first part of (17).
+
+For the second part suppose on a set of positive force that $\mu_-(B_{r_j}(y))\le D_4 r_j^4 g_j$ for all sufficiently large $j$. By countable selection and inner regularity we may use a compact $F$ as in (16) with this estimate, constant and starting index uniform. Convolve the indicator of $F_{3r/2}$ with the same smooth kernel of radius $r/4$. This is one throughout $F_r$ and zero outside $F_{2r}$, with derivatives supported strictly between those radii. The test in (2) now has integral tending to $\pi(F)>0$ by dominated convergence. Its derivative bounds give
+$$
+       \mu_-(F_{2r}\setminus F_r)\ge c r^2
+$$
+for all sufficiently small $r$, since the positive pressure there is $o(r^2)$.
+
+At $r=r_j$ take a maximal $r/4$-separated set in this annulus. Balls of horizontal radius $r/4$ cover it up to their boundaries. Each covered piece is inside a spatial ball centered in $F$ of radius $2^m r$ for one fixed integer $m$, by the bounded graph slope. Thus each piece carries at most $D_4 2^{4m} r^4 g_{j-m}$ of negative pressure. The disjoint horizontal disks of radius $r/8$ at the separated points lie in $F_{3r}\setminus F_{r/2}$. Counting them shows that this enlarged annulus has planar area at least $c'/g_{j-m}$. The enlarged dyadic annuli have bounded overlap, which contradicts the divergent series. This proves (17).
+
+The proof distinguishes absence of pressure **on** the force set from its necessary concentration **around** the set. It does not yet exclude the latter concentration or force a circular arc.
