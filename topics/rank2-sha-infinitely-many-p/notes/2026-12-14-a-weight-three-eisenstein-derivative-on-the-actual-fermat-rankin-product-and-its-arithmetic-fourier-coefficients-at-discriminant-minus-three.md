@@ -81,6 +81,24 @@ $$
 $$
 has exactly the two shells with $t_0=9q^2,9q$ and the displayed scalars. This follows immediately as an identity of the actual translated expansions. Choosing this vector makes a particular old test $\Xi^\#$ in the indicated construction. Identifying its result with an earlier prescribed open-flag evaluation would require the separate integral old local comparison. A general independently translated test still satisfies (2) and the shell cancellation in terms of its own two Eisenstein derivatives. Identifying its individual cusp expansions with this particular unshifted arithmetic degree requires its old-vector decomposition. Positivity of (4) does not give positivity after the signed cusp coefficients or the spectral projection in (2).
 
+### The coordinate at the study prime of the very same fixed divisor series
+
+There is also an exact formula *before applying any logarithm*. Put $\mathcal Y(Q)=f(Q)\sum_{n>0}\mathfrak a(n)Q^n$, with coefficients in the free group of rational prime divisors tensored with the fixed coefficient ring. This is a single series for all inert study primes. Its support at every index consists only of 3 and inert primes. Let $\mathcal Y_{[p]}$ be the integer coordinate at $p$, let $c_W=a_0(W)$, and put $W_+=W-c_W$. Then the following coefficientwise identities hold:
+$$
+ \begin{split}
+   \sum_{n>0}\mathfrak a(n)_{[p]}Q^n
+       &=2\sum_{j\ge0}V^{\,2j+1}W_+,\\
+    (U+pV)\mathcal Y_{[p]}&=-2p(Vf)W_+,\\
+    K(1)&=-\frac{(U+pV)\mathcal Y_{[p]}}{2p}+c_W V f.                \tag{7}
+ \end{split}
+$$
+For the middle equality use $U(fV^{2j+1}W_+)=-p(Vf)V^{2j}W_+$. Adding the $pV$ term telescopes in each positive degree. The constant was removed from $W_+$, so the series and telescope are locally finite. The correction $c_WVf$ must be put back before one treats the result as a modular form of weight three. Thus the comparison in (2) pairs the $p$-adic logarithm of the external coordinates of a fixed arithmetic divisor series with its *own* $p$-coordinate. More explicitly,
+$$
+ e_G (U+pV)\log_p\mathcal Y
+   =\mathcal L_G\,e_G\big((U+pV)\mathcal Y_{[p]}-2p c_W V f\big).       \tag{8}
+$$
+The first argument is modular after expressing it by (3)–(6); the parenthesis on the right is the classical form $-2pK(1)$. Since $\log_p p=0$, the same-coordinate logarithm contributes nothing to the left. To verify the left identity before projection, note that the logarithmically evaluated series $b(Q)=\sum_{n>0}b(n)Q^n$ has $Ub=Vb$: inserting one inert $p$ in an even exponent gives zero since the only possible defect then contributes $\log_p p=0$, while inserting two preserves all the coefficients. Equivalently this follows directly from the local polynomial used in (5). Therefore its double-unit extraction in (3) is $(U+pV)(f b)/2$. Use (5) and the genuine old correction (6), then apply (2). All three identities in (7) and (8) persist for the upper triangular dilation tests above by replacing $W_+$, the constant, and the divisor series by the same translated combinations. The fixed arithmetic divisor series and this exact vertical coefficient do not assert that a single finite Fourier functional realizes $e_G$.
+
 ### What finite Fourier information detects
 
 There is no nonzero linear functional supported on a finite set of Fourier coefficients that calculates a specified nonzero $p$-new eigenprojection on the *whole* weight-three overconvergent space. This holds even with arbitrary $\mathbf C_p$ coefficients. Indeed $(U^2+p)$ maps into the simultaneous kernel of those projections. In a fixed Tate cusp an overconvergent cusp form $h$ can be assigned an arbitrary finite prefix: for large $m$ take a classical form of weight $3+m(p-1)$ with the specified jets after multiplication by $E_{p-1}^m$, and divide by $E_{p-1}^m$. Riemann–Roch on a fixed fine tame curve gives the surjection onto those jets and cuspidal vanishing by positivity of the Hodge bundle. One may work over algebraic coefficients for algebraic jets. The denominator is invertible on a strict neighborhood of the ordinary locus. The same cusp-jet surjection holds in the prescribed tame character by equivariance, assigning compatible jets at its diamond translates. The expansions of $(U^2+p)h$ have coefficients $a_{p^2n}(h)+p a_n(h)$. These can in turn be specified arbitrarily for finitely many positive $n$, assigning successively the higher coefficient in each finite $p^2$-chain. Thus no such finite functional can vanish on the image of $(U^2+p)$ without being zero. This does not exclude a different geometric formula specific to the arithmetic source (3).
