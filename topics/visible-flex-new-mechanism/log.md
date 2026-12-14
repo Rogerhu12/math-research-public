@@ -219,3 +219,5 @@
 2026-12-14　B global。十一区真物的双帽调和重标，40-span真位置的整钟复测；已在十一补区输入上加入结间实姿。
 
 - 2026-12-14 19:13:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [短弦增长与大位窗](results/R940-a-short-chord-growth-bound-and-a-425-millionths-position-window-through-the-whole-motion.md)。整时距106基面≤.001764、曲率半径≥b即真管≥b（.298645≤b≤.30）。保三镜，若b=.29866、初≤.000080且末≤.000425则两宏量同刻。 续真实位置的联合校正。
+
+- 2026-12-14 19:14:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [整球分级](results/R940-lower-material-errors-on-every-pair-of-the-142-link-motion-by-opening-the-exterior-regions.md)。全12240对、142链接共一光滑靶严格75 ppm，其中12171对<74.9、11725对<74.75。全时最小管在[.299,.299088737)、初径<2.98646035、同刻材>.30018D且像正。 续69对及其余高压区联算。

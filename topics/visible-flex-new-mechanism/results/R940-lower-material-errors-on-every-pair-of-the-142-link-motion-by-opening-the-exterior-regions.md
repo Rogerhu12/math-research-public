@@ -406,3 +406,29 @@ $$
          [\, .29908873676317898059668137053\ \mathord\pm\ 3.61\cdot10^{-30}\,].
 $$
 Thus the sharp whole-motion radius of this new position is below $.299088737$. The sharper localization to two pairs in the previous sections concerns the **previous** motion. Reaching one ppm and fixed-parameter convergence remain open.
+
+## Global levels after the radius correction
+
+**Proved by interval verification.** On the last motion, including the change at knot 31, one smooth comparison gives the following simultaneous strict bounds on all times in the listed numbers of closed cell pairs.
+
+| ppm | New pairs at this level | Cumulative |
+|---:|---:|---:|
+| 70 | 2331 | 2331 |
+| 72 | 765 | 3096 |
+| 74 | 3266 | 6362 |
+| 74.5 | 4855 | 11217 |
+| 74.75 | 508 | 11725 |
+| 74.9 | 446 | 12171 |
+| 75 | 69 | 12240 |
+
+The [reconstruction and interval check](../scripts/r940_intermediate_bounds_on_the_full_sphere_with_every_layer_of_the_seventy_five_ppm_movie.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/93990fbc3d3f7ebacfbc5ddab296b20b94555efa/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 93990fbc3d3f7ebacfbc5ddab296b20b94555efa reproduce [run 49360621933](https://github.com/Rogerhu12/math-research-public/actions/runs/49360621933). Use $j$ modulo three as the part number, with all 102 meridian spans per angular pair. Each file global-prices-i.json for $i=0,1,2$ lists the level and source of each closed pair in that part. The output hashes are SHA-256.
+
+| Part | Job | Archive | Archive hash | Price file hash |
+|---:|---:|---:|---|---|
+| 0 | 151906407537 | 16798334962 | 70430dc64d4b14bd911fddb69d2b5096ab637020add8330b7b34faadd715d4a1 | 13f2deed5adfa76dec238c80f3d21e63ea13f7cc4951ec31e3afee35f413169d |
+| 1 | 151906408194 | 16796533844 | 9ae53fce50bee0262fa04509f82002e86286f48abeca9ec8ce721233e41cd43b | 785be2f1e855526f1cd320d2ff5579c7cf46134006402b7707c1606e0da7b3a4 |
+| 2 | 151906408202 | 16798802056 | 25754c65a2e27a5e3984fc9b238deaad4f8825fdeb0e65d264cc7dd846a7ed7f | 65e0f26771b6363890439f43d7fab2e651c338fee13315075fb868388729bb1b |
+
+For the 6362 pairs with original positive upper bounds through 74 ppm and untouched by the 689, 1034, 195, 118, 60 and final 12 pairs, keep the original interval tests above. Reconstruct all positions on the remaining 5878 pairs by adding every relevant layer in order. For each pair run the full two-sign matrix check on both sides and all affine and cubic links, trying 74.5, 74.75 and 74.9 in order. Exactly 5809 pass at one of these levels, using 13533 comparison boxes in total. Use the preceding strict 75 ppm bound on the remaining 69. These 69 are candidates for improvement. The calculation supplies no matching lower bound.
+
+To see simultaneity even at shared boundaries, at each material point take the smallest level prescribed by the closed cells containing it. A strictly feasible tensor at that level works on a neighborhood by compactness of time, after smooth local extension in an ordinary tangent chart. Shrink the neighborhood to avoid all cells missing the point. The resulting tensor therefore satisfies every bound prescribed there. A smooth partition of unity preserves the two strict matrix inequalities at every applicable level. This does not change the physical motion, its tube, or either displacement.
