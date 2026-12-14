@@ -167,3 +167,5 @@
 - [既往开口记录，512 层长肩、真实转场、双格与五姿](notes/2026-12-12-earlier-open-questions-on-long-shoulders-films-and-the-first-five-poses.md)
 
 [任幅正曲非平腰转移](results/R940-a-finite-amplitude-alternating-positive-waist-in-the-static-to-moving-transfer.md)：全正领真实返回已闭；四行零核可换成中央截断曲面一条非零光程变分，自动有限加框后给固定g真换像。大幅静态、算术及该变分尚缺见证。
+
+[实际修复中姿作固定靶](notes/R940-one-fixed-actual-repaired-middle-and-the-larger-reach-initial-sphere.md)：另选原真71加固定594e−9两块位移的H₁；以D205 .299首姿起步，14783真位置系数、整圆协变锥与新网联验已运行。与均值靶分开，未预记单姿或整族1ppm。
