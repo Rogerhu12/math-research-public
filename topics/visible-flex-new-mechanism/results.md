@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [整十六段实靶360 ppm](results/R940-a-single-explicit-central-metric-on-the-entire-corrected-motion-of-embedded-spheres.md)。同一五档实改运动全域对原中央第一式误<360 ppm。
 - [三镜上全谱最优价和真弧长](results/R940-sharp-common-spectrum-on-all-three-mirrors-and-physical-arc-lengths-after-arbitrary-material-changes.md)。任意保轴材料改标后镜网全谱下确界由十二弧真长度决定。四十区间物任靶>29.22181582 ppm，仅保首末镜弧也>20.04895130 ppm。
 - [同靶整腰四至八次极限](results/R940-the-single-quartic-waist-is-strictly-convex-and-refines-at-fixed-metric-to-the-exact-angle-interpolation.md)。各度各时真角速介于两端，严格凸，误差界 6.33e−7 至 3.14e−18，同一时段和度量收敛至精确角插值。只及腰。
 - [多项式切向转角锐界](results/R940-the-sharp-angle-of-a-polynomial-material-tangent-and-a-single-quartic-on-the-actual-waist.md)。端等速与自由靶分别由水平伸缩的 Chebyshev 谱因子取等，原37整腰同一旧靶单四次<.633 ppm，单三次任何靶均失败。
