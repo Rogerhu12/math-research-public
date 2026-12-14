@@ -1,8 +1,8 @@
-name: Real static positions and a free unit marker velocity at label nine
+name: Active material sites for symmetric label-nine motion
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_tuning_the_actual_three_independent_spheres_together_with_a_unit_velocity_at_label_nine.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_active_material_sites_for_a_true_symmetric_velocity_through_the_ninth_position.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -41,7 +41,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_the_actual_five_pose_tangent_cost_and_a_sixth_order_cartesian_prediction.py
             /topics/visible-flex-new-mechanism/scripts/r940_joining_the_actual_sixteen_level_anchors_to_a_free_affine_segment.py
             /topics/visible-flex-new-mechanism/scripts/r940_cooptimizing_both_endpoints_of_a_short_interval_at_the_ninth_anchor_with_focal_constraints.py
-            /topics/visible-flex-new-mechanism/scripts/r940_tuning_the_actual_three_independent_spheres_together_with_a_unit_velocity_at_label_nine.py
+            /topics/visible-flex-new-mechanism/scripts/r940_active_material_sites_for_a_true_symmetric_velocity_through_the_ninth_position.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -79,6 +79,6 @@ jobs:
       - name: Co-optimize the three independent positions and a marked affine interval
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_tuning_the_actual_three_independent_spheres_together_with_a_unit_velocity_at_label_nine.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_active_material_sites_for_a_true_symmetric_velocity_through_the_ninth_position.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           python "$program" "five/$parameters"
