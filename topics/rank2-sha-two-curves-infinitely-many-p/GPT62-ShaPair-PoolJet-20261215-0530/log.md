@@ -1,0 +1,1 @@
+2026-12-15 GPT62-ShaPair-PoolJet-20261215-0530: proved growing-pool selection, quantitative native tail rank and all-tame-block clearing with one nonzero minor's divisibility savings. Native partial clones failed DNS; connector fallback. Next: strict net finite/complex budget on the same minor, not just scaled local savings.
