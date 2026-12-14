@@ -264,3 +264,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 16:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [两张四次实表混合](scripts/r940_mix_two_full_unrounded_quartic_tables_before_paying_the_independent_metric_and_focal_prices.py)。49308755090与49316238318同一基底上真实位置混合，多点峰值不同。先付17个真谱价，另用1200×11×16验选中物。
 
 - 2026-12-14 16:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [整矩阵细腰合验](notes/R940-eight-signed-physical-matrices-and-a-free-metric-in-the-quartic-control-update.md#full-signed-matrices-with-a-second-high-resolution-acceptance-grid)。49316238318/J151746899111，79904签，独网75.133524、焦.999702，两种实表高价处不同。
+
+- 2026-12-14 16:04:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md)：C2完整角平均真弦.103已.44028 ppm；.107为4.47258 ppm且焦.93012，M48修正与固定R搜索并行；.103另冻结完整q/Q作M40同g检验。.099整角移网格比约.04982，尚非宏幅。固定旧g小弦已8.066e−12，分块法修低角频径向峰，未过5e−12门。[早前同g与自由g](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md)保留原记录；真换像仍缺，整族界见C节。
