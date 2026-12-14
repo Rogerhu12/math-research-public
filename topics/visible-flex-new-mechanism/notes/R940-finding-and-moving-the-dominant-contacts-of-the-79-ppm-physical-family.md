@@ -225,3 +225,35 @@ Start from the first 285-control table and reset the center of the quadratic pen
 | 840, 7, 12 | 105.1504 | End of trial |
 
 At 960 by 9 by 14 the independent peak is 105.76615 ppm at $(.2717888888888889,.6299547768917033)$, with focus 1.005237 and movement estimate .000236736. The score digest is 571e0f93b797ca1b16a439e08aa1e7fc4264b65d2d6aae911846865b9dc35042. Discard this table. The gap between the two columns persists even with over a hundred thousand accumulated constraints. The next trials permit the objective level to adjust while keeping the geometric limits separate and incorporate additional contacts after removing one of the dominant time neighborhoods in turn.
+
+## Coupling all three mirror lengths to the physical controls
+
+**Sampled trial.** [Source](https://github.com/Rogerhu12/math-research-public/blob/a330c0e0c962a901f33ec27852fce4af2505f6af/topics/visible-flex-new-mechanism/scripts/r940_three_physical_mirror_arcs_in_the_coupled_285_control_projection.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/a330c0e0c962a901f33ec27852fce4af2505f6af/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49289859322](https://github.com/Rogerhu12/math-research-public/actions/runs/49289859322), job 151654160839. Archive 16757406888 SHA-256 dcbae2614f2e32158dc265126a2e3edd99d9de2dd75eaabd244a71e8d8c92b7f. The mirror-power.npz SHA-256 is e367b71fc564b34942a2491c117d16f2757c08cbb41e6019761d85d00d9d1fb6 and the control table SHA-256 is bf989ad23a9f278862a5ffd6ae950c216dc4f2746c71da39bd7c50bd980912d8.
+
+Take the two waist-to-pole meridians and a waist quadrant. Observe the actual lengths at the quarter nodes of the 71 independent quartic links. There are 285 sampled poses, and the common middle has identical meridians, leaving 854 rows. Differentiate each length by pairing its unit tangent with the derivative of the variation. Each control enters through its true quartic Bernstein weight at the observation time. All meridians have one unknown common length and all waist quadrants a second one. The three mirror planes remain fixed throughout.
+
+For clarity, let $r$ be an unconstrained projection on the control variables, $H$ the positive block diagonal quadratic cost in that step, $A$ the matrix of arc variations, $D$ the two length indicators and $b$ the required change including the linearization offset. Project onto $Ax=b+Dc$ while leaving $c$ free. Set
+$$
+ S=AH^{-1}A^T,\qquad y=b-Ar.
+$$
+Whenever $S$ is invertible the unique projection is
+$$
+ c=-(D^TS^{-1}D)^{-1}D^TS^{-1}y,\qquad
+ x=r+H^{-1}A^TS^{-1}(y+Dc).
+$$
+Indeed this gives the required lengths, and the multiplier $S^{-1}(y+Dc)$ is orthogonal to both length indicators. The correction is therefore orthogonal in $H$ to all feasible differences. In the implementation each independent factor supplies its columns of $H^{-1}A^T$ without a global dense matrix. The largest recorded residual in the linear length equalities is below $2.72\cdot10^{-20}$.
+
+Start at the first 285-row table. Each projection aims to remove a fraction of the current length deviations, successively $.25,.35,.5,.75,1,1,1$. The position step accepts .45 of the first proposal and .63 of each subsequent proposal. The inner solves use a 72.5 ppm target, regularization .078 and 95 iterations. The meridian integral uses interpolatory quadrature at the left eight samples on every span and the waist uses nine closed nodes on each angular interval. The last evaluation changes these counts to nine and ten, respectively, and uses 20 time subdivisions per link. The length column is $10^6(L_\max-L_\min)/(L_\max+L_\min)$, with both meridians pooled. It measures length spread, not tensor error.
+
+| Accepted updates | Meridians | Waist quadrant |
+|---:|---:|---:|
+| 0 | 15.30917 | 8.79824 |
+| 1 | 13.58703 | 7.80849 |
+| 2 | 10.59137 | 6.08696 |
+| 3 | 7.25546 | 4.16979 |
+| 4 | 3.82751 | 2.19987 |
+| 5 | 1.41640 | .81421 |
+| 6 | .52411 | .30153 |
+| 7, independent evaluation | .19439 | .11228 |
+
+The independent length digest is 70b8582eedd5fceaaf4f8a775abbb92563e3c71eb3b03f3dabe1d45879c34bf1. The independent full tensor test at 960 by 9 by 14 gives 130.435428 ppm at $(v,\phi)=(.2797222222222222,0)$, focus 1.000778 and movement .000153119, digest 621cc3e93ef0a3401d9c0d065b58f41aa44336e76b8585a835dfa985045faaf7. The worst sampled label lies on a meridian despite its small total length spread. The physical table fails the independent test. A subsequent fit needs to control the local strains along the mirror and off it simultaneously.
