@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[压缩接触条的三次面积价](results/R940-the-sharp-cubic-area-cost-of-a-compressed-contact-band-with-a-local-pressure-example.md)。G≤g 只需一侧比较，固定正弧长 A 面积条带材料亏≥c A³。局部尖例为交替挤柱，受力一变亦全平衡，纵向压缩、横向等长，压质量与 A 同阶。
+
 [真等长接触带有相对面积价](results/R940-active-circular-bands-cost-a-definite-fraction-of-their-area-even-for-a-one-sided-metric-comparison.md)。一侧 G≤g 或平滑 G≥g。长≥h 真圆带若纵向等长，局部每条材弧亦 g 测地，Jacobi 宽与三角宽迫总面积亏≥b h^(m+3)/(h²+r²) 倍带面积和，横向任窄亦同。
 
 [中点集中另付对数环价](results/R940-compressing-the-positive-stress-toward-arc-midpoints-costs-logarithmic-transverse-variation.md)。正管径任号 T、λ=0，正质量 P 趋向弧中点时每一道对数壳都需横向变差。得具体 k>0 使 F≤(W−k)P，在管径正下界和全弦约束下有统一严格改进。
