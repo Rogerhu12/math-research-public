@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：e568024f5ca8af45fc6b9bf3b3e29770676eec5b
+最近读过的提交：fa0e53848ab3f34b656b30faa875f669e368b48d
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,14 +30,6 @@ R3867 至3899 的指定 Weber 零、完整零除子和非阿贝尔分歧计算�
 只在公开仓库 Actions 进行数学计算。终端暂离线，继续以仍可用的集成同步；恢复后补实际拉取及 README 差异检查。
 
 ## 新增数学结论
-
-### R3884 — The entire original CM point quotient is the explicit regulator of a fixed rank-zero Kato line in a crossed diagonal family
-
-整个原 CM 点商等于一个固定秩零 Kato 线上的真实交叉对角家族的显式调节子，比例为无条件非零的形式单位。[完整证明](results/R3884-the-entire-original-cm-point-quotient-is-the-explicit-regulator-of-a-fixed-rank-zero-kato-line-in-a-crossed-diagonal-family.md)。
-
-### R3888 — One nonzero four-centre diagonal reference removes the varying congruence period from the entire native Kato regulator
-
-同一固定 Hida 因子的四个非零中心给对角参考，整个原调节子之比只余一个固定非零代数数、原点商及形式单位。[完整证明](results/R3888-one-nonzero-four-centre-diagonal-reference-removes-the-varying-congruence-period-from-the-entire-native-kato-regulator.md)。
 
 ### R3892 — Integral local reciprocity and a primitive rank-zero diagonal class in the fixed original crossed family
 
@@ -70,3 +62,7 @@ R3867 至3899 的指定 Weber 零、完整零除子和非阿贝尔分歧计算�
 ### R4100 — The fourth Euler primitive of the original curve has additive monodromy with unbounded rational denominators on every finite-type flat realization
 
 原 Euler 原函数的加性单值群含无界素分母，因而不可能来自所指定有限型有限秩平坦实现的代数 Picard–Vessiot 表达。[完整证明](results/R4100-the-fourth-euler-primitive-of-the-original-curve-has-additive-monodromy-with-unbounded-rational-denominators-on-every-finite-type-flat-realization.md)。
+
+### R4104 — The unique ordinary flat extension of the four Euler primitives and the exact Laurent coefficients of its transverse curvature on the original lattice
+
+原四层 Euler 系统在每个普通特征有唯一沿原方向零曲率的平坦扩张；其横向曲率完整 Laurent 表同时保留固定非零六阶项及另一个原临界项。[完整证明](results/R4104-the-unique-ordinary-flat-extension-of-the-four-euler-primitives-and-the-exact-laurent-coefficients-of-its-transverse-curvature-on-the-original-lattice.md)。

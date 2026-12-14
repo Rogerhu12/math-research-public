@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4104（The unique ordinary flat extension of the four Euler primitives and the exact Laurent coefficients of its transverse curvature on the original lattice）**。原四层 Euler 系统在每个普通特征有唯一沿原方向零曲率的平坦扩张；其横向曲率完整 Laurent 表同时保留固定非零六阶项及另一个原临界项。[完整证明](results/R4104-the-unique-ordinary-flat-extension-of-the-four-euler-primitives-and-the-exact-laurent-coefficients-of-its-transverse-curvature-on-the-original-lattice.md)。
+
 - **R4100（The fourth Euler primitive of the original curve has additive monodromy with unbounded rational denominators on every finite-type flat realization）**。原 Euler 原函数的加性单值群含无界素分母，因而不可能来自所指定有限型有限秩平坦实现的代数 Picard–Vessiot 表达。[完整证明](results/R4100-the-fourth-euler-primitive-of-the-original-curve-has-additive-monodromy-with-unbounded-rational-denominators-on-every-finite-type-flat-realization.md)。
 
 - **R3951（The exact quadratic cost of one genuine old-pole configuration in the unpadded elliptic determinant comparison）**。原未补正行列式中一项真极点配置的全有限归一二次成本严格超过所需阈值，排除逐项绝对值法而不对签名和断言下界。[完整证明](results/R3951-the-exact-quadratic-cost-of-one-genuine-old-pole-configuration-in-the-unpadded-elliptic-determinant-comparison.md)。
