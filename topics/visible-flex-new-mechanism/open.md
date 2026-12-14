@@ -15,9 +15,9 @@
 
 [均面积142段全管](results/R940-all-142-pieces-have-area-growth-below-five-and-a-half-ppm-and-the-normalized-tube-exceeds-029877217.md) 已保全时真面积、reach>.29877217与同终双位移，但仍缺全谱1 ppm及冻结精化。其余早期共同度量与改形试算见[原位记录](notes/2026-12-14-0147-open-numerical-continuations.md)及[本次收拢条目](notes/2026-12-14-open-before-the-frozen-seventh-and-new-ninth-inputs.md)。
 
-## B　全纬盘、两只活动支撑帽与单一余盘
+## B　已付两宏的完整上盘
 
-两条固定正宽的负曲率桥把原全纬片及两只各自刚动的支撑帽连成一张精确等距盘，外缘仍是整条负曲领。闭球全时管>.201、初径<2.002，同刻材>.328D₀且像正。剩余命题是在一个固定的材料余盘及静态度量上接好整条边的二喷、在全时保住这些界并验证整域谱精化。[双帽与桥的真实物](results/R940-two-independently-moving-support-caps-and-their-full-saddle-bridges-belong-to-one-exact-metric-disk.md) · [全局缺口](GAPS.md)
+[142段双心闭球](./results/R940-two-certified-star-centers-and-one-isometric-waist-on-the-complete-macroscopic-142-link-motion.md)全时两心支撑>.31，归正腰后管>.29871、材>.30017D₀兼像正。整条正宽平柱精确同g，腰固定弧长和真二喷。只余一个完整上盘的实际三项Gram及固定输入精化，也可用[全盘径向标量恢复](./results/R940-the-true-negative-support-and-a-round-cap-completion-of-the-142-link-radius-equation.md)与真实管价。另有[全纬动盘、两独动帽及双负桥](results/R940-two-independently-moving-support-caps-and-their-full-saddle-bridges-belong-to-one-exact-metric-disk.md)的单余盘输入。详见[全局缺口](GAPS.md)。
 
 ## C　五姿的连续区间和整时连接
 

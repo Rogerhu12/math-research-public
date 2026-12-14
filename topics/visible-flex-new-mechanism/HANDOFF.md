@@ -20,7 +20,7 @@
 
 ## B global　固定度量与闭补
 
-[全局缺口](GAPS.md)。全纬盘与两独动支撑帽、双负桥已精确同g，材>.328D₀；余一整盘。
+[两心完整上盘](./results/R940-two-certified-star-centers-and-one-isometric-waist-on-the-complete-macroscopic-142-link-motion.md)真142段全域支撑>.31，校腰后管>.29871，整腰平柱精确同g，腰自身付两宏；余上盘三项Gram。[全纬盘与双桥支撑帽及其它缺口](GAPS.md)。
 
 ## C　五姿接续
 
