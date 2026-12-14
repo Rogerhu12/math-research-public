@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [小管正切应力的均值价](results/R940-the-positive-transverse-stress-pays-only-the-mean-circular-price-in-the-small-radius-limit.md)。沿极限柱横向平衡去整弧均值以外各项。任号 T 的正支价从 .000325622 降至 .000217079，外载价不增。零载再用伸缩给全 T 价<.000108528+o(1)，其余正管径有 tan²(x/2)。
 - [共端反射轴由 K 锁定](results/R940-an-opposite-arc-junction-reflects-the-directed-geodesic-across-the-curvature-gradient.md)。C¹,¹ 真等距极限像上，双号弧共端的公共渐近线必 dK=0 于该切向。有向切线跨角依梯度轴反射，K 及其一阶弧导跨角连续，|K′|=|∇K|/√(1−r²K)。
 - [双号弧共端的精确夹角](results/R940-at-a-junction-of-opposite-contact-arcs-the-angle-and-the-whole-quadratic-tangent-are-forced.md)。c=r²K∈(−1,1) 连续，则共端必 c≤0，内出两切向 −v·w=(1+c)/(1−c)。整张二阶切图唯一，两半平面各为常二型，交界沿公共渐近线。
 - [全管径压力预算与积分](results/R940-the-pressure-price-at-every-polynomial-tube-radius-and-two-integrated-bounds.md)。用精确中球的内距及逐对短胚下弦各趋于真值，任 r∈(0,.2987721] 的焦压价≤sec x(r)−1+o(1)，x 由两正弦确定。价格积分<.000677，对数积分≤.002171+.00032565 log(.2/a)。
