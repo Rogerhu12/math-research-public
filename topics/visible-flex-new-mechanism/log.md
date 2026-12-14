@@ -394,3 +394,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 11:55:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 [固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同g实际约.000043 ppm，径向加密降GC但未降实际Gram，须改实际误差控制。自由g九剖面幅.04实际.21028 ppm；96频局部场幅.038为.05312 ppm，均从下一幅续，九轮廓与真实弦控制并行。大幅、真像及全时仍缺；整族79 ppm见D节。
 
 - 2026-12-14 11:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [多姿联合支撑](scripts/r940_a_four_vertex_meridian_test_on_the_first_spectral_peak_and_locations_of_the_remaining_contacts.py)。联合3、9、44、45四姿实改，另提取75.68以上的候选簇方向。
+
+- 2026-12-14 11:56:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 原三剖面28谐波幅.04实际.223127 ppm，直接.05升至42.6085 ppm；只登记本离散大步失败，宏幅改走动态九剖面与真实弦续解。
