@@ -13,7 +13,7 @@
   "support_floor": 0.00001,
   "focus_cap": 0.99995,
   "radius_cap": 1.49329,
-  "mu": 135.09937070080008,
+  "mu": 40.86755963699203,
   "minimum_mu": 0.00001,
   "iterations": 96,
   "seconds": 2400,
@@ -22,8 +22,8 @@
   "exchanges": 5,
   "exchange_sites": 96,
   "initial_state": "macro-warm.npz",
-  "initial_sha256": "9b71c0efc3fe07ddd0dd84b46c0d9155327d673f45609e235f73aee9312bf12b",
-  "linear_focus_cap": 0.9997,
+  "initial_sha256": "7bc5e5efdc4a2deb9a4ef811eb08b4883b23cb5c2cf2bad149b2018fdb997a47",
+  "linear_focus_cap": 0.9993,
   "linear_radius_cap": 1.493288,
   "roundoff_focus_tolerance": 5e-13
 }

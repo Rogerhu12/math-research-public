@@ -168,30 +168,42 @@ def scaled_solve(H,reg,mu):
  raise RuntimeError("regularized normal factorization failed")
 
 def direction(S,H,gradient,A,rhs,mu):
- inverse,used=scaled_solve(H,S.regularizer(),mu)
- mark=S.mark.toarray();mark[abs(mark)<1.e-12]=0.
- if np.max(abs(mark))>0:
-  Zm=inverse(mark.T);small=np.linalg.pinv(mark@Zm,rcond=1.e-12)
-  def project_solve(b):
-   z=inverse(b);return z-Zm@(small@(mark@z))
- else:project_solve=inverse
- d0=-project_solve(gradient)
+ cache=getattr(S,'direction_cache',None)
+ if cache is None or cache['H'] is not H or cache['requested_mu']!=mu:
+  inverse,used=scaled_solve(H,S.regularizer(),mu)
+  mark=S.mark.toarray();mark[abs(mark)<1.e-12]=0.
+  if np.max(abs(mark))>0:
+   Zm=inverse(mark.T);small=np.linalg.pinv(mark@Zm,rcond=1.e-12)
+   def project_solve(b):
+    z=inverse(b);return z-Zm@(small@(mark@z))
+  else:project_solve=inverse
+  cache=dict(H=H,requested_mu=mu,used=used,mark=mark,solve=project_solve,
+   d0=-project_solve(gradient),Z=np.empty((S.n,0)),A=csr_matrix((0,S.n)),lam=np.empty(0))
+  S.direction_cache=cache
+ used=cache['used'];mark=cache['mark'];d0=cache['d0']
  if not len(rhs):return d0,dict(mu=used,active=0,dual_iterations=0,linear_violation=0.)
- Z=project_solve(A.T.toarray());C=np.asarray(A@Z);C=.5*(C+C.T)
+ old=cache['Z'].shape[1]
+ assert len(rhs)>=old and (A[:old]-cache['A']).nnz==0
+ if len(rhs)>old:
+  fresh=cache['solve'](A[old:].T.toarray())
+  cache['Z']=np.column_stack((cache['Z'],fresh))
+  cache['A']=A.copy()
+ Z=cache['Z'];C=np.asarray(A@Z);C=.5*(C+C.T)
  scales=np.sqrt(np.maximum(np.diag(C),1.e-30))
  h=(np.asarray(A@d0).ravel()-rhs)/scales
  Q=C/scales[:,None]/scales[None,:]
  def objective(lam):return .5*float(lam@(Q@lam))-float(h@lam),Q@lam-h
- res=minimize(objective,np.zeros(len(rhs)),jac=True,method='L-BFGS-B',
-  bounds=[(0.,None)]*len(rhs),options=dict(maxiter=2200,ftol=1.e-15,gtol=1.e-10,maxls=60))
+ warm=np.r_[cache['lam'],np.zeros(len(rhs)-len(cache['lam']))]
+ tolerance=min(1.e-11,1.e-8/float(scales.max()))
+ res=minimize(objective,warm,jac=True,method='L-BFGS-B',
+  bounds=[(0.,None)]*len(rhs),options=dict(maxiter=4500,ftol=0.,gtol=tolerance,maxls=80))
+ cache['lam']=res.x.copy()
  d=d0-(Z/scales[None,:])@res.x
- Ad=np.asarray(A@d).ravel()
- if np.min(rhs)>=-1.e-12:
-  pos=Ad>np.maximum(rhs,0.)
-  if np.any(pos):d*=max(0.,min(1.,float(np.min(np.maximum(rhs[pos],0.)/Ad[pos]))))*.999999
  violation=float(np.max(A@d-rhs))
- return d,dict(mu=used,active=len(rhs),dual_iterations=int(res.nit),
-  dual_success=bool(res.success),linear_violation=violation,mark=float(np.max(abs(mark@d))))
+ return d,dict(mu=used,active=len(rhs),dual_iterations=int(res.nit),dual_success=bool(res.success),
+  linear_violation=violation,mark=float(np.max(abs(mark@d))),
+  row_scale_range=[float(scales.min()),float(scales.max())],dual_gtol=tolerance,
+  reused_rows=old,dual_status=str(res.message))
 
 def verify_derivatives(S,Y,F,Yf,H,gradient,r,weight,parts,A,desc,cfg):
  rng=np.random.default_rng(98147);u=rng.normal(size=S.n)
