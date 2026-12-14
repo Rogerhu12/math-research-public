@@ -9,7 +9,7 @@ from scipy.linalg import solve
 from math import pi
 start=time.monotonic()
 def log(tag,**kw):
- print(sys.argv[1],tag,json.dumps(kw,separators=(',',':')),flush=True)
+ print(int(sys.argv[1])+10,tag,json.dumps(kw,separators=(',',':')),flush=True)
 
 REFS=[[0.3572532479,-0.433848721,0.1014074326,0.0711790919,0.0161208266,0.0176546693,-0.0020871837,0.0036830869,-0.0267047797],[0.3572634515,-0.3886191715,0.1410971847,0.0163356001,-0.0263654554,0.0223173344,0.0021538089,0.0151508382,-0.0190368895],[0.3171332897,-0.3991356506,0.1699651157,0.0047914712,-0.0178048254,0.0307542707,-0.0331231955,0,-0.0140906002],[0.3198156079,-0.3953714506,0.1615554052,0.0063896525,-0.0063853672,0.0027141163,-0.0130012922,0.0207746091,-0.0325302039]]
 
@@ -187,6 +187,7 @@ class Grid:
   D=value.transpose(2,0,1,3)-basis[:,[0,2,5]][:,:,:2,-1,:]
   sn=np.sin(self.t);cs=np.cos(self.t)
   f1=sn**3;f2=3*sn**2*cs;f3=6*sn*cs**2-3*sn**3
+  self.goal=.995*(x[0,0]-y[0,-1])*C/(2*self.radius)
   for k,(l,f) in enumerate([(0,f1),(0,f2),(1,f1),(0,f3),(1,f2),(2,f1)]):
    basis[:,k,:2]+=D[:,l,:,None,:]*f[:,None]
   self.path=basis
@@ -236,6 +237,7 @@ class Grid:
   i=data[:,0].argmax()
   return dict(R=R,mark=d/(2*R),ppm=1.e6*data[i,0],peak=[self.z[i],*data[i,3:]],focal=data[:,1].max()*R/5,support=data[:,2].min(),minD=D.min(),dev=np.max(np.abs(E-1)))
  def residual(self,x,target,mu,x0,curv,full=False):
+  target=min(target,self.goal)
   V=[self.v(x,i) for i in range(self.ns+1)]
   if full:d,R,dd,dR=self.macro(x,V,True)
   else:d,R=self.macro(x,V,False)
@@ -251,7 +253,7 @@ class Grid:
    avg=self.mean(A[:,side],sign)
    parts.append(fac*(A[:,side]-avg))
    # Control the common material gauge near degeneration, weakly pin E,F.
-   if side<2:parts.append((.003 if side==0 else .001)*(avg-(1-side)))
+   if side<2:parts.append((.024 if side==0 else .012)*(avg-(1-side)))
    if full:
     aux=[]
     for v,col in zip(V,self.cols):
@@ -261,7 +263,7 @@ class Grid:
     aux=np.array(aux)
     avg1=self.mean(aux,sign)
     rows.append(fac*(aux-avg1))
-    if side<2:rows.append((.003 if side==0 else .001)*avg1)
+    if side<2:rows.append((.024 if side==0 else .012)*avg1)
   for v,col in zip(V,self.cols):
    X,T,Q=v[:3]
    k,l=curvature(v)
@@ -375,7 +377,7 @@ def run(b,d,n,m):
  _,load=seed(b,d,n,m)
  g=Grid(n,m,d,2*n,2*m+2,max(d+1,7))
  check=Grid(n,m,d,3*n+1,3*m+3,48)
- load(g);load(check)
+ load(g);load(check);check.radius=g.radius
  u0=g.linear[0,0,-1,0]-g.linear[0,1,-1,-1]
  x=np.zeros(len(g.scale))
  x[g.idx]=g.height
@@ -394,8 +396,8 @@ def run(b,d,n,m):
   eta=target/.302
   g.set_amplitude(eta);check.set_amplitude(eta)
   xprev=x
-  x=g.run(x+.9*(target-last)*sec,init,target,3.e-5,.56,18)
-  x=g.run(x,init,target,2.e-6,.7,16)
+  x=g.run(x+.9*(target-last)*sec,init,target,1.e-5,.56,20)
+  x=g.run(x,init,target,2.e-7,.9,30)
   delta=(x-xprev)/(target-last)
   sec=.85*delta+.15*sec
   last=target

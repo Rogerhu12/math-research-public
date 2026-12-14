@@ -151,3 +151,22 @@ $$
 | 2 1.570796 19 9 | 17.365 | 367.4 | 50787.6 | 1.0680 | 326876d9a75f4ed7f93546099668bfcef078a126af86dcff2027f967d5469b1a |
 | 3 1.570796 22 9 | 12.615 | 327.4 | 48348.7 | 1.0273 | 8a4263a1f167cf00042e7caca52483e954bd47f31e94863553b6dcfdf656e322 |
 | 4 1.570796 22 9 | 17.400 | 341.7 | 49435.2 | 1.0173 | 1cdd06a3700321883036610ec3b22631447f6b5c4bcf393608819b5a6b90666f |
+
+## 全时间位置多项式与共同张量
+
+[全时检验](../results/R940-one-common-time-moment-and-node-tests-for-the-full-tube-of-a-signed-mirror-polynomial.md)中的时间均值直接在真实三坐标位置上消去共靶。用角频 $2i+1$ 与 $2i$ 对应水平及竖直，时间频 $k$ 的水平正弦系数为余弦的 $(-1)^{i+k}$ 倍，竖直只保留 $i+k$ 偶。时间反演与双镜轴交换严格配对。[第七窗精确共振](../results/R940-an-exact-alternating-resonance-in-the-seventh-rolling-window-with-polar-gain-above-12647.md)的旋转母线直径≤2.076、管≥.272，双镜一阶增益>2.5294。此处改用平腰参考。初始试算的竖直系数索引多取了一块，已改正。搜索中各步可重新取张量，尚无冻结重算。
+
+[自由腰 Run 49215138399](https://github.com/Rogerhu12/math-research-public/actions/runs/49215138399)的[脚本](https://github.com/Rogerhu12/math-research-public/blob/30afc82ede45fd61589954f2d6dc1419e558c7da/topics/visible-flex-new-mechanism/scripts/r940_a_time_polynomial_of_actual_mirrored_spheres_with_shared_free_metric.py)直接变化全部位置，独立网的材幅四组均超过 $.301$。焦均略超，误差尚远。独立网为 $3n+1$ 个径点、$3m+3$ 个四分之一角区间和 $2d+3$ 个半时段余弦区间。
+
+[指定腰 Run 49215789064](https://github.com/Rogerhu12/math-research-public/actions/runs/49215789064)的[脚本](https://github.com/Rogerhu12/math-research-public/blob/0e74182bf28f7dea40ec4acd3c7e9a3d3b659da3/topics/visible-flex-new-mechanism/scripts/r940_a_signed_cartesian_movie_with_a_prescribed_polynomial_waist.py)用[十二阶腰与整球逼近](../results/R940-complete-position-density-through-both-poles-at-a-prescribed-moving-waist-with-607-separation.md)。几何未知量时间次数为 $d$，独立空间采样同上，独立半时段 48 段。该实现的两张网各自取本底最大半径，指定腰的系数因此有微小差别，表中只报检查网自己的结果，不能拿来做同一输入精化。另一个现象很大。小幅端实际腰差随当前腰围一起变化，直接强求同目标数值误促使径向长度压缩。第 5 组目标 $.025$ 已有 $\max|E-1|>.22$，继续到 $.17$ 超焦约 17 倍。下一版固定两网腰值，按实际腰差修正小幅目标并抑制材料退化。所有表中误差均为检查网采样值，各次方向差分相对误差小于 $10^{-10}$。
+
+| 方案及参数 $b,d,n,m$ | 末目标 | 材幅 | ppm | 焦 | SHA-256 |
+|---|---:|---:|---:|---:|---|
+| 自由 3 6 9 5 | 0.302 | 0.30165 | 12624.9 | 1.0057 | a82d9c14e27759dbad102c840f957760520001b904aec468fb28bfb506f834b2 |
+| 自由 4 4 10 6 | 0.302 | 0.30181 | 18060.5 | 1.0082 | 48b61cce1252f37957971342fbc78d228f678e036e61b024a48d36fa29472d0a |
+| 自由 5 6 9 5 | 0.302 | 0.30182 | 12241.2 | 1.0057 | 941f4e3b1dc151b3254793b6a320da6cf0587220fbc7f1f491c94250ceb562e6 |
+| 自由 6 4 10 6 | 0.302 | 0.30187 | 15428.1 | 1.0105 | 64e9355ce52cf216fab0bcf14d49cfcfbe90a71e2a246446a3874512f84edd0a |
+| 指定 3 6 10 6 | 0.115 | 0.11444 | 3554328.1 | 11224.6244 | 0ed6f8fdc753101a3fb55ec0ee4ae178f7282497e3f76b60f444ebda15e61dea |
+| 指定 4 5 10 6 | 0.115 | 0.11479 | 24273.1 | 20.0058 | 9a50204dd3c3f25bd4474183a403878552eea66a029d3d04bb6761001b6375fe |
+| 指定 5 6 10 6 | 0.17 | 0.16540 | 1057952.1 | 17.6571 | 56d7017ae6bcbe036ab1a0060f58d1d8bb78f9124ac179821ed84abb665739b0 |
+| 指定 6 5 10 6 | 0.09 | 0.08982 | 30603.0 | 6.5551 | a3216268222baa3c6c57c097851fd96b8051c0b9f4cbb16a051fddb8ec6be460 |

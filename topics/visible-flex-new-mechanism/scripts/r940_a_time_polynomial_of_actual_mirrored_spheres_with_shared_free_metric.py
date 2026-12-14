@@ -211,7 +211,7 @@ class Grid:
    avg=self.mean(A[:,side],sign)
    parts.append(fac*(A[:,side]-avg))
    # Control the common material gauge near degeneration, weakly pin E,F.
-   if side<2:parts.append((.025 if side==0 else .012)*(avg-(1-side)))
+   if side<2:parts.append((.015 if side==0 else .008)*(avg-(1-side)))
    if full:
     aux=[]
     for v,col in zip(V,self.cols):
@@ -221,26 +221,34 @@ class Grid:
     aux=np.array(aux)
     avg1=self.mean(aux,sign)
     rows.append(fac*(aux-avg1))
-    if side<2:rows.append((.025 if side==0 else .012)*avg1)
+    if side<2:rows.append((.015 if side==0 else .008)*avg1)
   for v,col in zip(V,self.cols):
    X,T,Q=v[:3]
    k,l=curvature(v)
    for sign,f in [(1,k),(-1,l)]:
-    mask=sign*f[:,:,0]*R/5>.98
+    mask=sign*f[:,:,0]*R/5>.965
     if mask.any():
-     parts.append(curv*(sign*R*f[mask]/5-.98))
+     parts.append(curv*(sign*R*f[mask]/5-.965))
      if full:
       w=v[:,:,mask]+1.e-24j*M[:,:,mask]
       df=(curvature(w)[int(sign<0)].imag/1.e-24)@col
       rows.append(curv*sign/5*(f[mask]*dR+R*df))
+
    N=cross(T,Q)
-   J=dot(X,N)/self.sint
-   mask=J[:,:,0]<.065
+   def support(x,w,r,a):
+    l=np.sqrt(dot(w,w))
+    e=w[0]**2+w[1]**2
+    return ((x[0]*w[0]+x[1]*w[1])*l-.203*r*e)/(a**4+e)
+   J=support(X,N,R,self.sint)
+   mask=J[:,:,0]<.002
    if mask.any():
-    parts.append(curv*(.065-J[mask]))
+    parts.append(curv*(.002-J[mask]))
     if full:
-     dJ=(dot(N,dX)+dot(cross(Q,X),dT)+dot(cross(X,T),M[2]))/self.sint
-     rows.append(-curv*(dJ[mask]@col))
+     dN=cross(M[1],Q)+cross(T,M[2])
+     hc=1.e-24j
+     dJ=support(X[:,mask]+hc*(dX[:,mask]@col),
+                N[:,mask]+hc*(dN[:,mask]@col),R+hc*dR,np.broadcast_to(self.sint,J.shape)[mask]).imag/hc.imag
+     rows.append(-curv*dJ)
   f=np.concatenate([v.ravel() for v in parts])
   if not full:return f
   return f,np.vstack([v.reshape(-1,len(x)) for v in rows])
@@ -266,10 +274,67 @@ class Grid:
   return x
 
 
+
+def time_test(grid,x):
+ # Time estimates (2) and (3), at spatial sites only.
+ ns=grid.ns
+ d=grid.d
+ N=ns*2
+ h=pi/N
+ assert N>4*d
+ j=np.arange(N+1)
+ W=np.cos(h*np.outer(j,j))
+ w=np.ones(N+1);w[[0,-1]]=.5
+ def second(y,parity,m):
+  assert m<N
+  full=np.concatenate((y,parity*y[ns-1::-1,:,::-1]))
+  D=(W[:ns+1,:m+1]*(-j[:m+1]**2*w[:m+1]))@(W[:m+1]*(2*w/N))
+  return (D@full.reshape(N+1,-1)).reshape(y.shape)
+ v=np.array([grid.v(x,i) for i in range(ns+1)])
+ _,radius=grid.macro(x,v,False)
+ X,T,Q,U,B,Y=np.moveaxis(v,0,2)
+ Q=Q/grid.ref_r
+ B=B/grid.ref_r
+ Y=Y/(grid.ref_r**2)
+ a,b,c=dot(T,T),dot(T,Q),dot(Q,Q)
+ e,f,g=[grid.mean(z,p) for z,p in zip((a,b,c),(1,-1,1))]
+ det=e*g-f*f
+ C=cross(T,Q)/np.sqrt(det)
+ def eig(A,B,C):
+  t=.5*(A*g+C*e-2*B*f)/det
+  gap=np.sqrt(np.maximum(0,t*t-(A*C-B*B)/det))
+  return [t-gap,t+gap]
+ def norm(a,b,c):return np.maximum(*[s*z for s,z in zip((-1,1),eig(a,b,c))])
+ def cost(arr,m):
+  return np.max(norm(*[second(y,sign,m) for y,sign in zip(arr,(1,-1,1))]),axis=0)/np.cos(m*h/2)
+ def pressure(low,dd):
+  return np.min(low)-np.max(dd)*(h*h/8)
+ res=[a-e,b-f,c-g]
+ raw=np.max(norm(*res),axis=0)
+ err=np.max(np.minimum(raw/np.cos(d*h),raw+h*h*cost(res,2*d)/8))
+ def pair(low,dd):
+  # Condition (3), with the support scaled by positive sin(t)^2.
+  root=np.sqrt(np.maximum(0,low))
+  return min(low.min(),.25*np.min((root[1:]+root[:-1])**2-h*h*dd/2))
+ rho=radius/5
+ ru=(1-err)*a
+ rv=(1-err)*b
+ rw=(1-err)*c
+ shape=[]
+ for s in (-rho,rho):
+  arr=[ru+s*dot(C,U),rv+s*dot(C,B),rw+s*dot(C,Y)]
+  shape.append(pair(eig(*arr)[0],cost(arr,3*d)))
+ C[2]=0
+ J=((1-err)*dot(C,X)-rho*dot(C,C))/(grid.sint**2)
+ Jdd=np.max(np.abs(second(J,1,4*d)),axis=0)/np.cos(2*d*h)
+ H=np.array([(z@x)[-1] for z in grid.cols])[:,None,None,None]-rho
+ Hdd=np.max(np.abs(second(H,1,d)),axis=0)/np.cos(.5*d*h)
+ return dict(clock_ppm=1.e6*err,cylinder=pair(J,Jdd),curvature_margin=min(shape),polar=pair(H,Hdd))
+
 def run(b,d,n,m):
  _,load=seed(b,d,n,m)
  g=Grid(n,m,d,2*n,2*m+2,d+1)
- check=Grid(n,m,d,3*n+1,3*m+3,2*d+3)
+ check=Grid(n,m,d,3*n+1,3*m+3,38)
  load(g);load(check)
  u0=g.linear[0,0,-1,0]-g.linear[0,1,-1,-1]
  x=np.zeros(len(g.scale))
@@ -289,15 +354,15 @@ def run(b,d,n,m):
   eta=target*2*g.radius/u0
   g.set_amplitude(eta);check.set_amplitude(eta)
   xprev=x
-  x=g.run(x+.9*(target-last)*sec,init,target,3.e-5,.56,18)
-  x=g.run(x,init,target,2.e-6,.7,16)
+  x=g.run(x+.9*(target-last)*sec,init,target,1.e-5,.56,20)
+  x=g.run(x,init,target,2.e-7,.9,32)
   delta=(x-xprev)/(target-last)
   sec=.85*delta+.15*sec
   last=target
   coarse=g.calc(x);fine=check.calc(x)
   sha.update(x.astype('<f8').tobytes())
-  log('STEP',goal=target,fit=coarse['ppm'],fitfocus=coarse['focal'],time=time.monotonic()-start,**fine)
-  if fine['support']<-.1 or fine['minD']<.008 or fine['focal']>10:break
+  log('STEP',goal=target,fit=coarse['ppm'],fitfocus=coarse['focal'],time=time.monotonic()-start,**fine,**time_test(check,x))
+  if fine['minD']<.008 or fine['focal']>10:break
  log('DONE',digest=sha.hexdigest(),time=time.monotonic()-start)
 if __name__=="__main__":
  run(int(sys.argv[1]),int(sys.argv[2]),int(sys.argv[3]),int(sys.argv[4]))

@@ -34,7 +34,7 @@
 
 ## C exact jet extension
 
-[第七真管窗精确共振](results/R940-an-exact-alternating-resonance-in-the-seventh-rolling-window-with-polar-gain-above-12647.md)。D≤2.076、管≥.272，双镜一阶增益>2.5294、极价2。[整球物形](notes/R940-recovering-the-entire-material-clock-from-physical-parallels.md)平腰及交替高整球试算未达，全纬筛过的平腰解材.301但超焦。[有号帧全时共靶管检验](results/R940-one-common-time-moment-and-node-tests-for-the-full-tube-of-a-signed-mirror-polynomial.md)。[指定腰、双极整球稠密](results/R940-complete-position-density-through-both-poles-at-a-prescribed-moving-waist-with-607-separation.md)，端腰差>.607，续共靶。
+[整球真实时间](notes/R940-recovering-the-entire-material-clock-from-physical-parallels.md)。自由腰材.301但12241 ppm超焦；指定腰端差>.607，续全时管。
 
 当前做正反双弯的全时动交口真横带、凹高芯闭补和同一材料盘。
 
