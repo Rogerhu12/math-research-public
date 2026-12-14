@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4172（An inert quartic rank-two test with two rational positive centres and the dyadic obstruction at three）**。固定惯性31三重积有两个同一秩二有理槽和两条真正秩零中心，完整二处局部特征同时排除不合格的惯性3菜单。[完整证明](results/R4172-an-inert-quartic-rank-two-test-with-two-rational-positive-centres-and-the-dyadic-obstruction-at-three.md)。
+
 - **R4007（The true nonlinear ordinary readings are transcendental over the local algebraic closure at every sufficiently small nonzero scale）**。充分小非零尺度的真正非线性读数及全部平移导数在局部代数闭包上线性独立，排除直接写成有限代数系数 Baker 对数和；原中央阶仍未定。[完整证明](results/R4007-the-true-nonlinear-ordinary-readings-are-transcendental-over-the-local-algebraic-closure-at-every-sufficiently-small-nonzero-scale.md)。
 
 - **R4003（Every logarithmic order of the full trivial-tame primitive-shell spectrum survives even after the old depth term is eliminated）**。真平凡 tame 谱经任意小 wild 盘局部化后仍有不可去对数项；每阶均非零，删除旧深度项也不把它化为原二阶单项。[完整证明](results/R4003-every-logarithmic-order-of-the-full-trivial-tame-primitive-shell-spectrum-survives-even-after-the-old-depth-term-is-eliminated.md)。

@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：8f9bbe8bcb3907ec62d9b3b927941153e0a2a678
+最近读过的提交：4c905fff4b8bb1a9359dfcb818e033751fe6c74f
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -54,10 +54,6 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 
 ## 新增数学结论
 
-### R4168：A fixed split thirteen Hecke equation has a nonzero logarithmic right side on each surviving quartic branch
-
-固定分裂13的真 Hecke 方程在每条四次分支有非零且不依坐标规范的对数右端；十二非水平项完整保留，原平凡角的回合仍抵消。[完整证明](results/R4168-a-fixed-split-thirteen-hecke-equation-has-a-nonzero-logarithmic-right-side-on-each-surviving-quartic-branch.md)。
-
 ### R3534：One cuspidal Hecke difference at every two-power level and four reciprocities of the same weight-one autocorrelations
 
 固定 T3−4 在所有两幂层杀掉真实 Eisenstein 边界，单个 Fricke 整隔离原生导子；四组同核互反的最大本原项逐项相同，仍不定原二阶。[完整证明](results/R3534-one-cuspidal-hecke-difference-at-every-two-power-level-and-four-reciprocities-of-the-same-weight-one-autocorrelations.md)。
@@ -81,3 +77,7 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 ### R4007：The true nonlinear ordinary readings are transcendental over the local algebraic closure at every sufficiently small nonzero scale
 
 充分小非零尺度的真正非线性读数及全部平移导数在局部代数闭包上线性独立，排除直接写成有限代数系数 Baker 对数和；原中央阶仍未定。[完整证明](results/R4007-the-true-nonlinear-ordinary-readings-are-transcendental-over-the-local-algebraic-closure-at-every-sufficiently-small-nonzero-scale.md)。
+
+### R4172：An inert quartic rank-two test with two rational positive centres and the dyadic obstruction at three
+
+固定惯性31三重积有两个同一秩二有理槽和两条真正秩零中心，完整二处局部特征同时排除不合格的惯性3菜单。[完整证明](results/R4172-an-inert-quartic-rank-two-test-with-two-rational-positive-centres-and-the-dyadic-obstruction-at-three.md)。
