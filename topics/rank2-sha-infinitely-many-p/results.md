@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3971（The first divided Cartier class of the untranslated source and two integral differences reading its genuine quadratic coefficient）**。固定原椭圆源的首个整除 Cartier 类和二阶整差分精确读取原中央量；完整 Cartier 零像对所有普通素数均成立，不能据此推出非零。[完整证明](results/R3971-the-first-divided-cartier-class-of-the-untranslated-source-and-two-integral-differences-reading-its-genuine-quadratic-coefficient.md)。
+
 - **R3526（The complete old tame intersection as one Bernoulli row and three coefficients of products of weight-one divisor series）**。E41 的整个原旧交数由一条 Bernoulli 行与三个指定权一除数乘积系数精确给出；单一 χ−8 核保留全部 primitivity 包及正确伴随。[完整证明](results/R3526-the-complete-old-tame-intersection-as-one-bernoulli-row-and-three-coefficients-of-products-of-weight-one-divisor-series.md)。
 
 - **R3522（Two exact Steinberg-sign intersections of the entire native cycle and opposite poles in the conductor q and q-squared parts）**。完整原闭圈与两真 Steinberg 符号的交数精确为一、二阶标记，并在 q-旧与 q²-新投影中出现抵消的真实极点；尚未把单位定位到原椭圆分量。[完整证明](results/R3522-two-exact-steinberg-sign-intersections-of-the-entire-native-cycle-and-opposite-poles-in-the-conductor-q-and-q-squared-parts.md)。
