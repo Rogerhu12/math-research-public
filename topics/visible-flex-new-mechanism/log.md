@@ -450,3 +450,5 @@
 
 - 2026-12-14 14:00:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。97格只改内时，真实峰对下一步不动，故直接取首末两时有理方向，并开放首末三应变拟合、独验初径。
 - 2026-12-14 14:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [三镜弧速四个矩](scripts/r940_the_first_four_physical_speed_moments_on_every_mirror_in_the_joint_quartic_fit.py)。285真姿跨腰对应首三余弦速度矩及总长，腰奇矩全时向零，余6共同未知；3414行共同投影。
+
+- 2026-12-14 14:01:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。49300497431双侧单次控制，51区外领17格未过76.4，96区两格未过76且后续步采样价不动。

@@ -612,3 +612,19 @@ The first three numeric error columns are in ppm. The largest sampled error at t
 | retained.npz | c476ed439e6c2f825dfd492c428fc0fbb1c8cda6bd695baa8bf601f07aa6989a |
 | retested.npz | 09040ccae730d8a5e0de77e4e00a2811656942b587e063b5bcac60ade729b7ad |
 | Independent tables | 62e06e04e3f09846603c30a6daf20a9ad3fcfc99b0f82eadc06000dcda335be1 |
+
+## Two further physical fits with fixed endpoint positions
+
+[Source](../scripts/r940_iterate_the_three_component_physical_fit_at_the_other_two_active_clusters_to_test_seventy_six.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/e8d0a07cf8f9c77902cd54ec07203451fa09c1cf/.github/workflows/angular-projection-at-seventeen-spheres.yml) at e8d0a07cf8f9c77902cd54ec07203451fa09c1cf, [run 49300497431](https://github.com/Rogerhu12/math-research-public/actions/runs/49300497431), jobs 151691230692 and 151691231218. Both use the two-sided linear strain fit, without changing any endpoint positions. At every step re-evaluate the actual Cartesian derivatives before computing the next sampled comparison. The spatial fields are the [five fields of the physical step](../results/R940-a-physical-displacement-fitted-to-all-three-strains-on-the-high-rectangle.md) with angular centers 51.5 and 96.5. The spline index ranges are 48 through 53 and 94 through 99. In the first case use meridian center $v_{75}$, inner interval $[v_{74},v_{76}]$, outer endpoints $v_{72},v_{78}$. In the second case use the same fields as the previous fit at 97.
+
+* For region 51 the two training pairs are $(52,74),(50,75)$ with nominal target 75.97 ppm. A step .004 on 14 side-vertex records at the selected 211 labels changed the sampled price from 76.07388 to 75.84387. In the whole 54-pair interval check 22 pairs did not pass 76 ppm, of which 17 were unresolved even at 76.4. The movement and both curvature signs passed on 8990 leaves. Discard this extension.
+* For region 96 use $(95,76),(96,76),(97,76)$ with nominal target 75.94 ppm. A step .006 on 12 records at 61 labels changed the sampled price from 76.21274 to 75.99222. Recomputing the center and the active clocks and retrying all seven steps gave the **same** sampled price to the output precision. In the interval check 52 of the 54 pairs passed at 76 ppm and $(96,76),(97,76)$ passed at 76.1. The movement and curvature checks passed on 8570 leaves. Equality of the sampled prices alone gives no lower bound on the effect of other steps or free endpoint changes.
+
+| Object | SHA-256 |
+|---|---|
+| Archive 16760370906 | f14314a8045b4d719392a911bfb817acfa032f56493b564f68dde081f84271fc |
+| strain-vertices-51.json | 469768424e20f83f0c8a2032315143046b87b1ffcc49fe65eff3ae63d4d49881 |
+| strain-support-51.json | f01a9746a3cb694671647fb02f0e1ee29837dede991a363b22501fda7d58cfa4 |
+| Archive 16757469332 | 5140508679932e5ba19045da54b6096d7b3a75cc2f108bd8f06d86c93c3db64e |
+| strain-vertices-96.json | 80070d0a68cde953f517d2dd15ccccbd2536c399597af141ea4f294707ce0973 |
+| strain-support-96.json | 23c4ffaaa62288c820cfa3f580104c828984bac10e656152bb39a667aedcb306 |
