@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：c97bc5b5603abb42157e1a6938d9dc4346d44ff6。
+最近已读公开根与本题 README 的提交：7efb63fee95868db162f8b5868d39b8f0276e1f2。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -38,7 +38,7 @@ B [整帽](GAPS.md)：同球全时等面积形式、等标距及曲率荷，两�
 
 ## D cap　整闭球实位移
 
-[累计实改低于95 ppm](results/R940-a-free-initial-vertex-and-123-compact-terms-lower-the-whole-sphere-motion-below-95-ppm.md)。同一中靶保全142段，放开初姿共123项，真峰94.371至95。管≥.2986651，材>.30008D兼像正。 续累计实改与全姿共同靶。
+[累计实改低于95 ppm](results/R940-a-free-initial-vertex-and-123-compact-terms-lower-the-whole-sphere-motion-below-95-ppm.md)。同一中靶保全142段，放开初姿共123项，真峰94.371至95。管≥.2986651，材>.30008D兼像正。 续[各向支撑窗](scripts/r940_anisotropic_support_of_all_142_links_with_simultaneous_position_and_normal_variation.py)、累计实改与全姿共同靶。
 
 [同靶实改低于100 ppm](results/R940-thirteen-compact-position-changes-strictly-lower-the-whole-closed-motion-below-100-ppm.md)。原142全峰>102.474，13项紧支撑位置修正后99.623至100。管≥.2986651，材>.30008D兼像正。 续累计实改与全姿共同靶。
 

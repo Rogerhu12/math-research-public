@@ -440,3 +440,5 @@
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_dense_true_principal_curvature_rows_on_the_eight_inserted_spheres.py` 重新载入八插姿，以角结并网的真实焦行继续实位移。
 
 - 2026-12-14 07:44:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 [连续族计算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 第9同一g静态以精确轴基、36角频降到.0654 ppm，幅度.0299847、四标.05994；宏幅、真换像与全时仍缺；三参数28频支在幅.04止于51.23 ppm。44频及径向精化在跑。仅一负曲带g系数支的幅.03实误差经精确Gauss表示降至4.06 ppm，尚有54频尾，继续加频并延拓。整族严证基准见D节。
+
+- 2026-12-14 07:47:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。用 .github/workflows/angular-projection-at-seventeen-spheres.yml 对原整运动的内偏面核各向支撑，拟扩大仅107微的统一位置充分窗。
