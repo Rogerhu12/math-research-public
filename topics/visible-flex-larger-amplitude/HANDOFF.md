@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 71d15ff3ca5e819ed10ddb9e60c5823e2cb784e7
+Latest README comparison: 93be74e8dccbfb5cd71d5e0e2d21ddde74150e3e
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: 71d15ff3ca5e819ed10ddb9e60c5823e2cb784e7
 
 ## 最近结论
 
-[R3545](results/R3545-a-physical-refinement-inside-the-ninth-interval.md) 1125径向格逐一找到全时间价<.103680的固定轨迹，证明R3485峰集为有限图，继而有保持准确窗和几何的实际严格下降族；未计入已量化数值层。
+[R4351](results/R4351-five-pressure-strips-in-the-signed-initial-form.md) 五压力条的六细段全域验证给无补丁第36弧<.405945 ppb，端点与初面不变；同一场的证价收紧。

@@ -441,3 +441,5 @@
 - [R4503](results/R4503-positive-frequency-stencils-for-the-stored-full-shoulder.md) 正核模板与均方导数余项重估原R3979全肩；除旧11改条及新增17压力条外全域<.401195656 ppb。只改同一场的证价，不增下降层。
 
 - [R3545](results/R3545-a-physical-refinement-inside-the-ninth-interval.md) 1125径向格逐一找到全时间价<.103680的固定轨迹，证明R3485峰集为有限图，继而有保持准确窗和几何的实际严格下降族；未计入已量化数值层。
+
+- [R4351](results/R4351-five-pressure-strips-in-the-signed-initial-form.md) 五压力条的六细段全域验证给无补丁第36弧<.405945 ppb，端点与初面不变；同一场的证价收紧。
