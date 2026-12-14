@@ -1,4 +1,4 @@
-name: Fit the actual surfaces in the gap between the two accurate B13 arcs
+name: Fit the entire material gap between the two verified continuations
 on:
   push:
     branches: [larger-6b811939-physical-1049]
@@ -1326,10 +1326,27 @@ jobs:
                   assert np.array_equal(target,z['full'])
               source[3]=target
               q0,q1=map(Fr,(.622,.697))
-              t0=q0+3*(q1-q0)/32
-              t1=Fr(.6599787790940888)
-              assert t1==Fr(.659978756742347)+Fr(3,1<<27)
-              def tick(j):return t0+(t1-t0)*j/8
+              end_data=[[16706032119,"63248c75e22c11f39865e0f73fdff92b2f658422d28706167749db19a3299033","bbb964f9f51c72ce485c9e7c9fde6aa1e6e5e8ad7cdb1530cfa5132ac5ad9437","3a6131fbe9a2ca8584234da8ad17430fee5fd0f4d36a249793746450164d3cad"],[16687638152,"f6597afe6dc8ffb9898e744cc14c3c0fcb536bbbaaad3e54d788f8f5663d9070","56b388691103be548ceaef95f3685770b9dd4453b8ea96c711f3b22da6925f38","de7e05fae735e584ff712f70680db14ecdc8a90906e89eb6017d8c7631eaa4ab"]]
+              def endpoint(v,support,ws,zs):
+                  box=get_file(*v[:2]);r=box.read("coupled-report.json");p=box.read("coupled-state.npz")
+                  assert [hashlib.sha256(x).hexdigest() for x in (r,p)]==v[2:]
+                  with np.load(io.BytesIO(p),allow_pickle=False) as b:
+                      for k,z in [('x',xnew),('y',ynew),('cfg',cfg),('w',w),('startW',ws),('startZ',zs)]:
+                          assert np.array_equal(b[k],z)
+                      if v==end_data[0]:assert list(map(Fr,map(str,b['ts'])))==support
+                      else:assert np.array_equal(b['ts'],support)
+                      return b['W'][0].sum(axis=0),b['Z'][0].sum(axis=0)
+              sl=[q0+(q1-q0)*j/32 for j in (3,2,1)]
+              lw,lz=endpoint(end_data[0],sl,np.zeros(3),np.zeros(553104))
+              rw,rz=endpoint(end_data[1],ts,startW,startZ)
+              lw[0]+=1.
+              t0=Fr(.6296171888430071)
+              t1=Fr(.6597413646832804)
+              assert t0==Fr(.6296172111947489)-Fr(3,1<<27)
+              assert t1==Fr(.6597413423315386)+Fr(3,1<<27)
+              def tick(j):return t0+(t1-t0)*j/64
+              stencil=[0,1,5,10,16,22,27,31,32]
+              arcs=[stencil,[32+j for j in stencil]]
               def setup_gap(p,off,grid=None):
                   A,I,cols,marks=frame(p,off,grid)
                   P=A.O.baseline
@@ -1337,35 +1354,37 @@ jobs:
                       r=whiten(A,P(float(t))[:,:,1:3])
                       P.cache_clear()
                       return r
-                  B=combo(Winit+startW,cols)+disp(A,zinit0+startZ)
+                  B=combo(Winit+startW+rw,cols)+disp(A,zinit0+startZ+rz)
                   D0=cols[1]-native_value(.622)
                   D1=cols[0]-native_value(.697)
-                  left=(29*D0+3*D1)/32+disp(A,source[3])
+                  left=disp(A,lz)-native_value(t0)
+                  for wt,j,u in zip(lw,(3,2,1),sl):
+                      left+=wt*(native_value(u)+((32-j)*D0+j*D1)/32+disp(A,source[j]))
                   right=B-native_value(t1)
-                  def base(j):return native_value(tick(j))+(1.-j/8.)*left+(j/8.)*right
+                  def base(j):return native_value(tick(j))+(1.-j/64.)*left+(j/64.)*right
                   del A.raw
                   return A,I,base
               def residual(Y,I):return gvec(Y-I,Y+I)
               def value(e):return float(pk(e).max())*1.e9
               begin=time.monotonic()
               def age():return time.monotonic()-begin
-              maps={0:np.zeros(553104),8:np.zeros(553104)};histories={}
+              maps={0:np.zeros(553104),64:np.zeros(553104)};histories={}
               def save():
                   keys=sorted(maps)
                   np.savez_compressed('coupled-state.npz',cfg=cfg,x=xnew,y=ynew,w=w,keys=keys,exact=list(map(str,map(tick,keys))),Z=np.array([maps[k] for k in keys]))
                   h=hashlib.sha256(Path('coupled-state.npz').read_bytes()).hexdigest()
-                  doc=dict(initial=INITIAL,pressure=pressure,right=RIGHT,previous=PREVIOUS,second=SECOND,third=THIRD,history=histories,archive=h,held=[])
+                  doc=dict(end_data=end_data,arcs=arcs,initial=INITIAL,pressure=pressure,right=RIGHT,previous=PREVIOUS,second=SECOND,third=THIRD,history=histories,archive=h,held=[])
                   Path('coupled-report.json').write_text(json.dumps(doc,allow_nan=False)+'\n')
                   return doc
               def optimize(A,I,F,z,goal,j):
                   Y=F+disp(A,z);r=residual(Y,I)
                   def cost(e,mode):
                       m,n=value(e),value(e-goal)
-                      return max(m-.0088,1.5*n) if mode==0 else m
+                      return max(m-.42,1.5*n) if mode==0 else m+.08*n
                   record=[]
-                  for k,(mu,scale,niter) in enumerate([(9.e-14,0.,5),(1.2e-14,0.,7),(1.7e-14,1.5,13),(8.e-14,5.,11)]):
+                  for k,(mu,scale,niter) in enumerate([(9.e-14,0.,5),(1.2e-14,0.,7),(1.7e-14,1.5,13),(8.e-14,5.,13)]):
                       mode=int(k>=2);anchor=cost(r,mode)
-                      if age()>3.35*3600 or (value(r)<.00938 and (mode or anchor<.00012)):break
+                      if age()>4.15*3600 or (value(r)<.044 and (mode or anchor<.00024)):break
                       beta=1.+scale*np.minimum(1.,pk(r)/max(float(pk(r).max()),1.e-15))**4
                       inv=solve(A,Y,beta,mu)
                       tau=max(.0084,.76*value(r))*1.e-9
@@ -1390,7 +1409,7 @@ jobs:
                               if rate<best:best=rate;pick=h*d
                           logs.append([value(e),value(e-goal),best])
                           del L,Q,D
-                          if (mode and best<.00925) or best<.00005 or value(e)>max(4.,10.*value(r)):break
+                          if (mode and best<.035) or best<.00005 or value(e)>max(4.,10.*value(r)):break
                       del inv,dual,d,e,goal0
                       z=z+pick;Y=F+disp(A,z);r=residual(Y,I)
                       diag=stats(r*1.e9)
@@ -1400,19 +1419,21 @@ jobs:
                   return z,record
               def train():
                   A,I,B=setup_gap(4,.5)
-                  left=residual(B(0),I);right=residual(B(8),I)
+                  left=residual(B(0),I);right=residual(B(64),I)
                   print('GAP_INPUT',stats(left*1.e9),stats(right*1.e9),age(),flush=True)
-                  for j in (4,2,6,1,7,3,5):
-                      if age()>3.15*3600:break
+                  for j in (32,16,48,5,59,10,54,22,42,27,37,1,63,31,33):
+                      if age()>4.1*3600:break
                       F=B(j)
                       best=value(residual(F,I));z=np.zeros(A.n)
                       near=sorted(maps,key=lambda k:abs(k-j))
-                      for n in range(3,min(7,len(near))+1):
+                      for n in range(3,min(6,len(near))+1):
                           keys=near[:n]
                           v=sum(maps[k]*math.prod((j-h)/(k-h) for h in keys if k!=h) for k in keys)
                           e=value(residual(F+disp(A,v),I))
                           if e<best:z=v;best=e
-                      goal=(1.-j/8.)*left+(j/8.)*right
+                      li=max(k for k in maps if k<j);ri=min(k for k in maps if k>j)
+                      alpha=(j-li)/(ri-li)
+                      goal=(1.-alpha)*residual(B(li)+disp(A,maps[li]),I)+alpha*residual(B(ri)+disp(A,maps[ri]),I)
                       print('GAP_SEED',j,float(tick(j)),best,age(),flush=True)
                       maps[j],histories[j]=optimize(A,I,F,z,goal,j)
                       save();del F,goal
@@ -1420,25 +1441,34 @@ jobs:
               train();gc.collect()
               doc=save();keys=sorted(maps)
               print('GAP_ARRAY',keys,doc['archive'],age(),flush=True)
+              if len(keys)!=17:return
               for phase in (.317,.863):
                   xs,ys,angles=native(*cfg,6,phase)
-                  costs=np.zeros(len(keys));where=[None]*len(keys)
-                  for p,(x,y) in enumerate(zip(np.array_split(xs[1:],18),np.array_split(ys[1:],18))):
-                      if age()>5.36*3600:return
+                  costs=np.zeros((2,33));where=[None]*2
+                  for p,(x,y) in enumerate(zip(np.array_split(xs[1:],24),np.array_split(ys[1:],24))):
+                      if age()>5.4*3600:return
                       A,I,B=setup_gap(6,phase,(np.r_[0.,x],np.r_[0.,y],angles))
-                      for h,j in enumerate(keys):
-                          r=residual(B(j)+disp(A,maps[j]),I)
-                          v,rr,i,l=stats(r*1.e9)
-                          if v>costs[h]:
-                              costs[h]=v
-                              u,w0,ang=A.grid
-                              where[h]=[int(i>=len(u)),float(u[i] if i<len(u) else w0[i-len(u)]),float(ang[l])]
-                      del A,I,B,r
+                      for h,nodes in enumerate(arcs):
+                          F=[B(j)+disp(A,maps[j]) for j in nodes]
+                          for m in range(33):
+                              v=m+32*h
+                              coeff=[float(math.prod(Fr(v-k,j-k) for k in nodes if k!=j)) for j in nodes]
+                              Y=F[4].copy()
+                              for c,V in zip(coeff,F):
+                                  if c:Y+=c*(V-F[4])
+                              r=residual(Y,I)
+                              val,rr,i,l=stats(r*1.e9)
+                              if val>costs[h].max():
+                                  u,w0,ang=A.grid
+                                  where[h]=[v,int(i>=len(u)),float(u[i] if i<len(u) else w0[i-len(u)]),float(ang[l])]
+                              costs[h,m]=max(costs[h,m],val)
+                          del F,Y,r,V
+                      del A,I,B
                       gc.collect()
+                      if not p%4:print('CENTRAL_HOLD',phase,p,costs.max(axis=1).tolist(),where,flush=True)
                   doc['held'].append([phase,costs.tolist(),where])
-                  path=Path('coupled-report.json')
-                  path.write_text(json.dumps(doc,allow_nan=False)+'\n')
-                  print('GAP_HELD',phase,keys,costs.tolist(),where,hashlib.sha256(path.read_bytes()).hexdigest(),flush=True)
+                  path=Path('coupled-report.json');path.write_text(json.dumps(doc,allow_nan=False)+'\n')
+                  print('CENTRAL_HELD',phase,costs.max(axis=1).tolist(),where,hashlib.sha256(path.read_bytes()).hexdigest(),flush=True)
           if __name__=='__main__':run(int(os.environ['SECTION']))
           INLINE_PROGRAM
           python -m py_compile coupled.py directed_geometry.py actual_endpoints.py
@@ -1459,7 +1489,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: direct-third-seventh-position-gap-${{ matrix.part }}
+          name: actual-central-gap-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
