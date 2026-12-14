@@ -1,5 +1,7 @@
 # results：当前结论与完整历史索引
 
+- [全时凸平均下界](results/R940-fifteen-physical-directions-separate-the-full-continuous-convex-hull-of-pose-metrics.md)。四张实运动任时间概率测度定靶>93.07212125 ppm。沿用这些靶冲1 ppm至少一足的实微分改变量>46.03497 ppm。
+
 - [冻结极喷的定靶障碍](results/R940-the-polar-jet-of-one-frozen-tensor-rules-out-even-uniform-refinement-with-reach.md)。三姿 Hermite 靶的两条实角有极限ρK<−1.781及>3.128；仅全域谱收敛与管≥.1D已矛盾。须固定更换靶，未排1 ppm有限近似。
 
 - [单一环境系数场](results/R940-a-single-ambient-coefficient-field-for-a-fixed-metric-without-the-seam-jump.md)。任逐点可行的严格全时谱门均容有限环境三次样条定靶，曲率连续，十一处实改的系数距I小于74.756 ppm。尚未达1 ppm。

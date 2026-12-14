@@ -283,3 +283,4 @@
 - 固定等权g的直接1ppm线性谱球批49375673239未接受位置更新，细网仍114.626637ppm；后续在同g同两张网上依次试当前峰.90/.97/.995倍的谱球，选改善真实独立最大峰的实际步，避免不满足线性可行性却宣称进入1ppm。
 
 - 压缩HANDOFF/open中已完整登记的小弦C2/C3静态条目，保留原笔记与关键未过门；活动项继续为宏幅真实修形、固定仿射度量和全时实际运动。
+- 2026-12-14 19:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [全时凸平均下界](results/R940-fifteen-physical-directions-separate-the-full-continuous-convex-hull-of-pose-metrics.md)。原0、5、11、12改物的任位置无关时间凸平均全钟>93.07212125 ppm，原靶改形至少一足微分变化>46.03497 ppm。续环境系数与实位。
