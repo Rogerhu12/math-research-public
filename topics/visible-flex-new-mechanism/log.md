@@ -350,3 +350,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 16:48:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md)：C2完整角平均真弦.103已.44028 ppm；.107为4.47258 ppm且焦.93012，M48修正继续；固定R已修.099，下一小步待回退修正；.103另冻结完整q/Q作M40同g检验。.099整角移网格比约.04982，尚非宏幅。固定旧g小弦已2.135e−12，过5e−12求解门；新角矩组装已对照核验。[早前同g与自由g](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md)保留原记录；真换像仍缺，整族界见C节。
 
 - 2026-12-14 16:48:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 固定R分支未到.100，只到真弦.099287且50ppm；先锁此已到弦修正，同R目标不变，H1/H2步正则降1000倍并用角矩法。仅在实际度量回门后，才用.099和修正态作同R小步预测。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
+
+- B整钟全材严格夹住40-span物对自身中姿的谱峰：118.6670648458至120 ppm，12,239/12,240对在119即过。同一真实中姿面积扩张种子<240.029 ppm、管≥.298749、材>.30015初径。四日志与源码独审。[原件](results/R940-the-full-physical-motion-has-separated-opposite-spectral-peaks-against-its-actual-middle-metric.md#a-full-two-sided-enclosure-at-the-same-fixed-metric)。

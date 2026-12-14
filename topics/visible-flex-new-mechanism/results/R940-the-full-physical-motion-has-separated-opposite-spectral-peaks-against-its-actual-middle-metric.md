@@ -53,16 +53,32 @@ $$
 $$
 This requires no multiplicity restriction on the set of maximizing labels or times. For the physical middle, $G=H$ and $\chi=0$. Taking $O=0$ respects the three spatial mirrors and axis exchange. The known strict geometry on the original compact physical movie persists under sufficiently small $C^2$ motion: the local principal-curvature bound retains strict slack at a radius just above $.1D_0$, separated foot pairs use compactness in the two-sided normal-chord inequality, and the marked and image distances vary continuously. The actual middle reference is $C^1$ when induced by a $C^2$ physical chart; one can also select a sufficiently close smooth positive invariant reference and obtain the same strict separation and a strict descent relative to that new fixed reference. No lower bound for continued descent to one ppm follows from (1).
 
+## A full two-sided enclosure at the same fixed metric
+
+**Proved by interval arithmetic.** For this same 40-span physical motion and the same actual middle metric,
+$$
+  118.6670648458<10^6 E<120.
+$$
+Both spectral inequalities pass at 119 ppm on 12,239 of the 12,240 closed material pairs. A 120 ppm test covers the remaining pair. Its use alone supplies no lower bound of 119 ppm.
+
+The [two-sided verifier](../scripts/r940_enclose_both_signs_of_the_actual_middle_metric_on_every_material_and_time_cell_of_the_40_span_sphere.py) at f44e9e85e147abbb3aae56760377ce65ae3af36e reuses the two physical middle derivative columns and all 651 slots of the preceding sign test. A box now passes only if **both** $G_t-(1-e)g$ and $(1+e)g-G_t$ have strictly positive control matrices on that closed box. Both inequalities use the same angular, radial and time subdivisions. The depth ceiling is 18. Each material pair starts at 119 ppm; its local counters are reset for every higher budget tried. The four native sectors partition $j=0,\ldots,119$ by residue modulo four, each with $k=0,\ldots,101$. Reflected material angles and both temporal halves are evaluated. Every sector also recovered the independent fixed-point lower witness above. [Four native logs and output data](https://github.com/Rogerhu12/math-research-public/actions/runs/49337316309)
+
+| Sector | Job | Pairs at 119 ppm | Pairs at 120 ppm | Accepted terminal boxes | Output JSON SHA-256 |
+|---|---:|---:|---:|---:|---|
+| 0 | 151822571741 | 3060 | 0 | 434733 | 169779c4eac72101f450b54572cf87c0f67ad574060d6d7e964ef2b613660f8a |
+| 1 | 151822571028 | 3060 | 0 | 435005 | dff3a66a9ddc183388d725fe4ffcc51388b3808673c93637fae87687174dc31c |
+| 2 | 151822571739 | 3059 | 1 | 434865 | 5df6b4126453985918de9ef8b9394b6bf808aeea317d8772f202645934a124d0 |
+| 3 | 151822571419 | 3060 | 0 | 434875 | 9d4a371f3f1468e36cec411ab7efc37d6b45404c52c541884101ecc82d907dde |
+| Total | | 12239 | 1 | 1739478 | |
+
+The independent audit compared the two verifier sources, checked the exchange and middle controls, and reconciled all four logs; it did not repeat the native computation.
+
 ## A closed motion with pointwise area expansion at its true middle metric
 
-**Proved.** There is a spatially $C^2$ continuous embedded sphere motion with its actual middle metric $g$, with area Jacobian at least one at every point and time. Its upper relative spectral deviation is below $316.050$ ppm, its initial diameter is below $2.986696$ and its reach is at least $.298749$ at all times. At one time its material displacement exceeds $.30014$ times its initial diameter and its image is noncongruent to the initial image.
-
-Take the original [40-span certified motion](./R940-a-four-direction-test-and-the-true-endpoint-budget-on-the-40-span-closed-motion.md#the-entire-material-sphere-and-time-interval). The same smooth comparison $H$ controls its true metric $G_t$ and its middle metric $g$ by $1\pm e$, with $e=79\cdot10^{-6}$. Put $k=(1+e)/(1-e)$. Then $k^{-1}g\le G_t\le kg$ on the whole sphere and interval, giving a two-sided bound below $158.013$ ppm against the actual middle. With $J_t=\sqrt{\det(g^{-1}G_t)}$, set
+Apply the scalar dilation in the [area-constrained fixed-middle construction](./R940-a-fixed-middle-problem-whose-only-remaining-obstruction-to-arbitrarily-small-strain-is-loss-of-geometric-slack.md#starting-the-constrained-class-with-a-large-thick-motion) to this particular 40-span movie. Let $J_t=\sqrt{\det(g^{-1}G_t)}$, set $\rho_t=\max(1,(\min_p J_t)^{-1/2})$, and replace $F_t$ by $\rho_tF_t$. The true middle remains unchanged. For $e=120\cdot10^{-6}$ the preceding actual-middle enclosure implies
 $$
-  \rho_t=\max\{1,(\min_p J_t(p))^{-1/2}\},\qquad \widehat F_t=\rho_t F_t .
+ 1\le\rho_t\le(1-e)^{-1/2}<1.000060006,\qquad
+ \rho_t^2 J_t\ge1,\qquad
+ \lambda_{\max,g}(\rho_t^2G_t)-1\le\frac{2e}{1-e}<240.028804\cdot10^{-6}.
 $$
-Compactness gives temporal continuity, $1\le\rho_t\le\sqrt k<1.000079004$ and $\rho_{1/2}=1$. Thus $g$ is still the true middle metric. The new area Jacobian is $\rho_t^2J_t\ge1$. All relative eigenvalues are in $[k^{-1},k^2]$, and $10^6(k^2-1)<316.050$. Each dilation preserves embeddedness and multiplies the reach exactly by $\rho_t$. The [stronger original bounds](./R940-a-four-direction-test-and-the-true-endpoint-budget-on-the-40-span-closed-motion.md#stronger-geometry-at-every-time) therefore give $\widehat D_0<2.98646\sqrt k<2.986696$ and $\operatorname{reach}(\widehat F_t)\ge.298749>.1\widehat D_0$.
-
-Use the original certified half-chords $X_0,X_1,Y_0$ from the [endpoint bounds](./R940-a-four-direction-test-and-the-true-endpoint-budget-on-the-40-span-closed-motion.md#separate-endpoint-and-marked-pair-estimates). On the last link the final long half-chord exceeds the previous vertex half-chord by at least $X_0-\sqrt k X_1>.000687$. The last half-micro-unit interval before this new endpoint is attained by continuity. Throughout this interval the gain over the same initially short material pair is at least $X_0-.0000005-\sqrt k Y_0>.8964495>.30014\widehat D_0$. The dilation preserves all mirrors and the inversion center. The marked axial radii are critical radial values at their own times. Sard's theorem on the actual new initial surface gives a radius in this interval outside its critical values. The inversion center is unique, so the image at that same time is noncongruent to the new initial image.
-
-This supplies a starting motion for an area-constrained material flow. The relative tensor bound after such a flow, the $1$ ppm requirement and fixed-input refinement remain open.
+The original [diameter and tube](./R940-a-four-direction-test-and-the-true-endpoint-budget-on-the-40-span-closed-motion.md#stronger-geometry-at-every-time) give $\widehat D_0<2.986640$ and $\operatorname{reach}\ge.298749>.1\widehat D_0$. The last link's new axial half-chord span is at least $X_0-(1-e)^{-1/2}X_1>.00068$ by the [original endpoint enclosures](./R940-a-four-direction-test-and-the-true-endpoint-budget-on-the-40-span-closed-motion.md#separate-endpoint-and-marked-pair-estimates). In the last half-micro-unit interval the gain is at least $X_0-.0000005-(1-e)^{-1/2}Y_0>.30015\widehat D_0$. The three mirrors make each such radius a critical value on its own image. Sard's theorem avoids the new initial surface's radial critical values at one clock in that interval, giving noncongruence at the same clock as the material bound. Uniform continuity of $\rho_t$ on the compact time interval preserves continuity in spatial $C^2$. The one-ppm and frozen-refinement requirements remain open.

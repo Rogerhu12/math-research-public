@@ -25,7 +25,7 @@
 
 ## 目前最接近的闭球
 
-[固定真中姿的面积约束类](results/R940-a-fixed-middle-problem-whose-only-remaining-obstruction-to-arbitrarily-small-strain-is-loss-of-geometric-slack.md)已有有理多项式厚闭球起点，全部点时面积Jacobian≥1、整谱<310 ppm，三成材与像正同刻。若最小化列统一保住几何严余，其极限最优误差为零；这样的列、全时$C^2$紧性与1 ppm实物仍缺。[平方导数沿坐标积分的实际运动](results/R940-integrated-coordinate-stretches-give-a-convex-whole-motion-metric-test-with-a-certified-tube-and-free-endpoints.md)把40-span物的六个时间函数与每点共同度量联立成凸测试，允许两端均动且整域保管与双宏。是否有能达到1 ppm的控制尚未证实。
+[固定真中姿的面积约束类](results/R940-a-fixed-middle-problem-whose-only-remaining-obstruction-to-arbitrarily-small-strain-is-loss-of-geometric-slack.md)已有有理多项式厚闭球起点，全部点时面积Jacobian≥1、整谱<310 ppm；[旧40-span实中姿的双号全域检验](results/R940-the-full-physical-motion-has-separated-opposite-spectral-peaks-against-its-actual-middle-metric.md#a-full-two-sided-enclosure-at-the-same-fixed-metric)将该物原始谱夹在118.667与120 ppm，同中姿面积扩张物<240.029 ppm，三成材与像正同刻。若最小化列统一保住几何严余，其极限最优误差为零；这样的列、全时$C^2$紧性与1 ppm实物仍缺。[平方导数沿坐标积分的实际运动](results/R940-integrated-coordinate-stretches-give-a-convex-whole-motion-metric-test-with-a-certified-tube-and-free-endpoints.md)把40-span物的六个时间函数与每点共同度量联立成凸测试，允许两端均动且整域保管与双宏。是否有能达到1 ppm的控制尚未证实。
 
 [交替正腰的精确厚闭球](results/R940-an-exact-image-changing-thick-sphere-with-alternating-heights-on-a-material-geodesic.md)已给出任两时非全等、固定精确度量、$D<7.95$、reach≥.88的连续族，材幅只证到$1.16|e|\sin(\pi|t-s|/2)$。需要在同一精确输入上放大。[闭球各支的详细索引](GAPS-20261214-part-3.md#目前最接近的闭球)
 
