@@ -113,3 +113,29 @@ The first execution 49320057611 missed the compression of the final right side t
 There are 8160 full-grid labels including both sides of the sampled octant, 285 cardinal times and two signs per time. Group the 4651200 sign constraints in sets of 1140. A nested 20-interval angular partition with 29 radial knots supplies 1629 free coefficients per time before exchange. The random adjoint check passed and the tested prolongation error on six jets of a sine coefficient vector was below $6\cdot10^{-10}$. The spatial solve uses regularization .00035 and the trial target 65 ppm. In 80 iterations the sampled root mean square of the positive eigenvalue excesses above this target fell from .83977 to .14031 ppm. This average includes the zero excesses. The maximum price against the current iterated comparison was still 86.36464 ppm. The quadratic term reached about 1.96 ppm in triple coordinates.
 
 Using the initial signed-matrix table, the larger of the 540 by 5 by 8 whole price and 960 by 9 by 14 belt price for the seven fractions $0,1/32,1/16,1/8,1/4,1/2,1$ was respectively 76.28029, 76.52282, 78.09972, 82.25103, 91.52849, 111.29931, 153.11845 ppm. The selected fraction was **zero**. The file therefore stores the unchanged table as x and the separately rejected increment as proposal with digest 212907f836d6a6a3f3a4027b799df61bc85679e6a26c8074b4b3d09b8f3c8eae. For diagnosis only, the independent whole 960 by 9 by 14 audit applied a one-eighth step and obtained 82.205777 ppm with focus .99942127, audit digest 0d9239e9886885ee9fd61404111d8a53b735e1a5f284725f0777cafbf0b028bf. No change of the certified input is made.
+
+## The shared dual of the physical pressure update
+
+Use the actual physical tests selected on the 285-control motion, including the alternate contacts, focal rows, size rows and extra independent limits on one pose at a time. Write $x_i$ for a correction **from the current accepted position coefficients**. The end row is already restricted to the exchange subspace. Combine every occurrence of a physical control in a given test before taking a transpose. In particular, two directional contributions can cancel on the same control. Let $A_i$ be the resulting map into the row space with zeros elsewhere, $b$ the current excess over the requested thresholds, $\chi$ the indicator of the common-metric rows and $R_i$ a positive definite cost matrix. Consider the finite linearized problem
+$$
+ \min\quad \frac12\sum_i x_i^TR_i x_i+\kappa u,
+ \qquad b+\sum_i A_i x_i\le u\chi,\qquad u\ge0.
+$$
+The geometric constraints get none of this slack.
+
+For $\lambda\ge0$ with $\lambda^T\chi\le\kappa$, minimizing the Lagrangian over $x,u$ gives the dual lower bound
+$$
+ \lambda^Tb-\tfrac12\lambda^TK\lambda,\qquad K=\sum_i A_iR_i^{-1}A_i^T.
+$$
+Specifically each minimizing increment is $-R_i^{-1}A_i^T\lambda$. At these increments the actual **linearized** excesses are $b-K\lambda$. Thus both the derivative and the lower bound can be evaluated with the same independent spatial solves. If all geometric entries of $b-K\lambda$ are nonpositive then the candidate gives the primal upper bound
+$$
+ \tfrac12\lambda^TK\lambda+\kappa\max(0,\max_{j:\chi_j=1}(b-K\lambda)_j).
+$$
+If any geometric entry is positive, this expression is only a trial price. In particular the lower bound is specific to the stated quadratic cost and current finite linearization.
+
+For any positive diagonal scaling $\lambda=Dy$, let $d_j=D_{jj}$. The Euclidean projection of $v$ in the $y$ variables uses $(v_j)_+$ on the geometric rows. On the common-metric rows it uses $(v_j-\theta d_j)_+$ where $\theta=0$ if the budget holds already, and otherwise
+$$
+ \theta=\max_{k\ge1}
+ \frac{\sum_{j\le k}d_j(v_j)_+-\kappa}{\sum_{j\le k}d_j^2},
+$$
+ordering these rows by decreasing $(v_j)_+/d_j$. Indeed the optimality equation $\sum d_j(v_j-\theta d_j)_+=\kappa$ has exactly one positive solution when the budget is exceeded. For each prefix the displayed ratio is at most that solution, with equality on the active prefix. This gives a direct projected-gradient step on the negative dual. The new real positions still need fresh tests with the true nonlinear Gram matrices.

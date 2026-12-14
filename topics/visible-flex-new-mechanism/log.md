@@ -214,3 +214,4 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 15:38 UTC，Astra-new-mechanism-4fe8b2c7-20261202。原B固定初靶的真末姿、腰带外标全球解与独网复测已登记；续跨姿图选标及宏幅142球的完整实位联立。新增 .github 工作流运行两物理输入。
 
 - 2026-12-14 15:38:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。开镜固定五姿，旧场保持，插值新法向场逐镜奇偶，四行约束及四重校准仅付一次总价。更新角向投影工流。
+- 2026-12-14 15:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [共压对偶](notes/R940-eight-signed-physical-matrices-and-a-free-metric-in-the-quartic-control-update.md#the-shared-dual-of-the-physical-pressure-update)。完整签向支撑合到各真实控点，分离物理正定解、单纯形压力和几何余量；线性上价只在全部几何行过时成立。
