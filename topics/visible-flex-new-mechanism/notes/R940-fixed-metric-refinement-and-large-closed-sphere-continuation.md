@@ -358,3 +358,13 @@ Report SHA-256 95c55a63fd86434debe42f323507cd07a9327510c143a6e07a4b29caf1a98bfb;
 25 次接受更新到 .039，工作/独立 Codazzi 峰 4.512284460287729e-6 / 4.3209443062653695e-6，Gauss 为舍入量。**实际完整 Gram 1.0524216292385941e-7，即 .10524216292385941 ppm**；半径 1.0359755560999628、主率 3.857944749740926、必要焦比 .7993472915031575，四标签 .0731914004400063。实际腰校正二喷最大 **.0010189093050727016**，其增长必须保留，不能仅据度量小量声称 C² 精化。局部场峰仍有 x≈.7994 的频率 24/28 约 3e-7，另有 x≈.39758 的基本模。
 
 首内部度量参数 .022461675839449205，另两项及 h2 为零；g 继续改变。状态 SHA-256 `5eb703fac416bb04137e6a08dc7016cbc58bd348becdd4a057999eaccf87101e`，实际位置 `d70c178769d5ff34f5411cd4a53bdf2fac8efe1031c78c3b026b57c50d52495d`，报告 `60c0c28c2c44f66a3f8fcb7e52e917ffcd939387e8da16f4c0f877c4049799ca`。2518.77 秒、15278 MiB；分块已过探索续步门，下一块从 .040 开始并保持内存预算。全幅和全时结论尚缺。
+
+## 已有 R935 余因子校准接入实际闭球：代数及全导数通过，未经联算的 Gram 变差
+
+本段复用 [R935 已证校准](../results/R935-fixed-metric-Gauss-calibration-and-a-finite-right-inverse-for-weak-Codazzi-moments.md)，不另立相同定理。实现入口 [源码](https://github.com/Rogerhu12/math-research-public/blob/3cf4cf0e91875a1ef64d277f867ff7a2f0a598b8/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/3cf4cf0e91875a1ef64d277f867ff7a2f0a598b8/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49281225828；archive 16746809531 SHA-256 508743b3894f22f58eef58e96b0e977e10cdbb5ad0ebbf48fdd45cde38a51135。完整保留九剖面 .04 态的三个形分量，物理场为 B+λ cof B，其中 λ 取 R935 的稳定根；Gauss 恒等式无需除以单个 a。校准的一阶空间导数及二阶角导数都用于同一实际位置恢复。g 参数未改，未作优化。
+
+含 a=0 与抛物原始矩阵的代数检查：det B−K 为 1.11022302e-16；一、二导数独立差为 8.34946e-11、5.46820e-7。全恢复态 Jacobian 差 3.15948170e-8。独立网格 Gauss 峰 5.77203713e-16，Codazzi 峰却增至 .00013925613608015854，主要是 x≈.39608 的低模导数；这说明消掉代数 Gauss 缺陷本身不控制 Codazzi。
+
+实际含腰校正 Gram 是 **1.8423584425613774 ppm**，高于原未校准 .2102735 ppm；实际半径 1.0537362879808552、主率 3.932166293855337、必要焦比 .828693262842112，四标签 .08235280125391671。最大误差 x=.03481911184307752、θ=1.4971652489763858，腰校正二喷 .0005474961628770814。故目前仅通过表示与导数检查，不通过 1 ppm；后续必须解校准场自身的两条 Codazzi，并检查其完整位置，不能把机器级 Gauss 残差称为机器级实际度量。
+
+保存原始控制态 `cdac4ccb3dcd161896315eaa238d38d037c4115e593d97f94e8ccf0dfff8710d`，实际位置 `a8dc0c5eb69f687c66297eefe5e78a53804b5b8b69670a9df7ca623c0a6f1e19`，报告 `92e21b27b5afa05adaeb66c1e3c5348f02fa3683f592a1177a43097c81039369`；78.25 秒、6412 MiB。本表示仍要求可用的旋转基底和 R935 根的判别量正，未声称覆盖全部形场。
