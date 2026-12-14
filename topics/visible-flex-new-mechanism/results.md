@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [整时 Codazzi 场的精确有限 Gauss 矩](results/R940-exact-finite-gauss-moments-for-whole-codazzi-movies-by-controls-at-regular-curvature-levels.md)。正负正则曲率圈可保任意有限线性行并消总行列式误，正则抛物圈可兼消总迹误。多权重有正锥准则。仍缺逐点。
 - [任意闭球全姿角速的三未知数闭合](results/R940-a-three-variable-period-correction-for-complete-sphere-movies-with-no-symmetry.md)。无对称，极点一阶度量喷配齐。角速归一只解三元压缩，整球C²连续，覆盖任意精确闭球族。
 - [整面过抛物线的 Gauss 与焦率插值](results/R940-complete-gauss-and-focal-interpolation-through-parabolic-curves-with-a-prescribed-moving-equator.md)。端号与负区相对绕数充要，焦率上限取逐点两端最大。单负环平腰绕数自动，保指定腰与双正极盘。仍须解 Codazzi 和远管。
 - [Macroscopic motion forced in both original B elliptic caps](results/R940-forcing-a-macroscopic-change-inside-both-positive-curvature-caps-of-the-original-B-sphere.md).
