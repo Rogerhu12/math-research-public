@@ -1,0 +1,59 @@
+name: Price eight true position amplitudes over the complete surface and time table
+on:
+  push:
+    paths:
+      - '.github/workflows/price-eight-real-surface-amplitudes-on-the-complete-material-and-time-sample.yml'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_reprice_the_full_real_position_steps_with_separate_knot_amplitudes_on_all_true_material_sites.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_a_whole_material_sphere_from_its_physical_middle_and_its_exchanged_ends_in_world_cardinal_fields.py
+            /topics/visible-flex-new-mechanism/scripts/r940_update_the_real_calibrated_time_slices_with_all_tangent_directions_and_both_signed_curvature_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r940_reprice_the_full_real_position_steps_with_separate_knot_amplitudes_on_all_true_material_sites.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5 scipy==1.16.3
+      - name: Restore the registered time slices from their fixed real-motion run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "/repos/$GITHUB_REPOSITORY/actions/runs/49414908644" --jq .head_sha | grep -Fx e24810ef4bb861fc1d512f9c97fd1b4ec29c43ce
+          gh api "/repos/$GITHUB_REPOSITORY/actions/runs/49414908644/artifacts" > source.json
+          id=$(jq -er '.artifacts[] | select(.name=="true-interior-cap-positions-0" and .expired==false) | .id' source.json)
+          digest=$(jq -er --argjson id "$id" '.artifacts[] | select(.id==$id) | .digest | sub("^sha256:";"")' source.json)
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > real-times.zip
+          echo "$digest  real-times.zip" | sha256sum -c -
+          unzip real-times.zip actual-calibrated-time-slices.npz
+      - name: Restore the first physical update on the same material and clocks
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "/repos/$GITHUB_REPOSITORY/actions/runs/49417951964/artifacts" > controls.json
+          id=$(jq -er '.artifacts[] | select(.name=="common-middle-world-control-with-curvature" and .expired==false) | .id' controls.json)
+          digest=$(jq -er --argjson id "$id" '.artifacts[] | select(.id==$id) | .digest | sub("^sha256:";"")' controls.json)
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > controls.zip
+          echo "$digest  controls.zip" | sha256sum -c -
+          unzip controls.zip whole-time-surface-controls.npz
+      - run: python -u topics/visible-flex-new-mechanism/scripts/r940_reprice_the_full_real_position_steps_with_separate_knot_amplitudes_on_all_true_material_sites.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: common-physical-amplitudes
+          path: |
+            physical-common-amplitudes.json
+            physical-common-amplitudes.npz
+          if-no-files-found: error
