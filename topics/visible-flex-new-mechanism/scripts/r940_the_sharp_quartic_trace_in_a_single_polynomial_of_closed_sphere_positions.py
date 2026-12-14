@@ -194,7 +194,7 @@ def restrictions(grid,N,center,G):
      ix=int(ib[0])
      z=-(L[0]*M[0,k]+L[2]*M[2,k])/(M[1,k,ix]*L[1])
      assert not z[ix]
-     H[ix,:]=z[None,:]
+     H[ix,:len(z)]=z[None,:]
      dep.add(ix)
  keep=np.setdiff1d(np.arange(G.n),sorted(dep))
  Q=H.tocsr()[:,keep];Q.eliminate_zeros()
