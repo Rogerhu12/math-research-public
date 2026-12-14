@@ -102,6 +102,10 @@
 
 [平腰整πR/2法领与短U四自由盘的真实面积费](results/R940-a-full-quarter-turn-normal-collar-and-the-complex-boundary-area-price-on-the-short-U.md)。两个姿态的水平复混合边积分与完整法领的半Pr可相加，半球取等；共同靶1ppm仍加>.495Pr。对短入弯真U，四盘总初面积严格须>86.5（精确）或>86.2（1ppm），仅加密原横带仍留下定长横截。
 
+[同一材料时钟让U形转弯与两端帽同角刚转，真闭物末材幅>.429D、去标>2.419](results/R940-a-balanced-material-clock-rotates-both-U-bends-and-both-terminal-caps-at-one-rate.md)。显式四阶光滑实体D₀<9.694、全时reach>.9999；全张量的时导只有直腿及可调薄换向区上的一个横剪，原宏标处的所有铅直弦恒定。整形静靶仍有严格剪切赤字，要改变平腿传递，不能只换比较度量。
+
+[真142球均面积缩放亦保全时管及两宏](results/R940-a-continuous-thick-sphere-with-exact-material-area-and-sub-ppm-integrated-half-trace.md)。D₀<2.986436、reach>.10003271D₀、同刻材>.30018576D₀且像正；全域积分半迹<.562 ppm，最大相对谱误另计。
+
 [同一闭球的精确C¹电影可使一切尺度弦长相对短胚的缩损任意小](results/R940-exact-C1-motions-with-arbitrarily-little-chord-contraction-on-all-scales.md)，逐级有正管，统一十分之一直径管待证。
 
 [真142物面积配准后全时积分半迹低于.562 ppm](results/R940-the-actual-142-piece-sphere-has-exact-area-registration-and-integrated-half-trace-under-0562-ppm.md)；均匀算子误差及缩放后达标管仍须各自实证。
