@@ -37,6 +37,8 @@ const c=point(70489425n*(Z/10n**8n))
 const v=[1286194120,724720778,250035300,37422756,-1760711,13836,-1126132,-1045207].map(x=>point(BigInt(x)*(Z/10n**9n)))
 const N=4096, piI=[pi,pi+1n], h=over(piI,2*N)
 const L=v.reduce((z,b,i)=>z+BigInt(2*i+2)*abs(b),0n)
+const L2=v.reduce((z,b,i)=>z+BigInt((2*i+2)**2)*abs(b),0n)
+const ext=mul(mul(point(L2),h),over(h,8))[1]
 const dturn=mul(over(h,2),point(L))[1]
 let lo=9n*Z,hi=0n,dx=[],dy=[],x=zero,y=zero
 for(let i=0;i<N;i++){
@@ -50,7 +52,7 @@ for(let i=0;i<N;i++){
   turn=add(turn,mul(r,v[j]))
  }
  const bound=expand(turn,dturn)
- const k=div(bound,c)
+ const k=div(expand(turn,ext),c)
  lo=min(lo,k[0]);hi=max(hi,k[1])
  const [s,r]=trig(a)
  const delta=mul(point(abs(bound)),over(h,2))[1]
@@ -60,7 +62,7 @@ for(let i=0;i<N;i++){
  x=add(x,dx[i])
  y=add(y,dy[i])
 }
-check(lo>320n*Z/1000n&&hi<4677n*Z/1000n)
+check(lo>32311n*Z/100000n&&hi<467369n*Z/100000n)
 check(x[0]>959n*Z/1000n&&x[1]<960n*Z/1000n)
 check(y[0]>351n*Z/1000n&&y[1]<352n*Z/1000n)
 check(sub(x,y)[0]>607n*Z/1000n)
@@ -74,3 +76,24 @@ for(let i=0;i<N;i++){
 }
 check(rr<961n**2n*Z/1000000n)
 console.log(JSON.stringify({radiusSquaredUpper:show(point(rr))[1]}))
+
+function residual(m,num,den){
+ let a=1n,b=num,s=1n
+ for(let j=1;j<m;j++){
+  const t=2n*num*b-den*den*a
+  s*=den;a=b;b=t
+ }
+ return [s*den,b]
+}
+let [u,w]=residual(27,467369n+32311n,467369n-32311n)
+check(u*1000000000n < 970n*w)
+const E=v.reduce((r,a,i)=>i%2?r+a[0]:r,Z)
+const O=v.reduce((r,a,i)=>i%2?r:r+a[0],0n)
+for(let m of [6,12,25,26]){
+ const [p,q]=residual(m+1,E,O)
+ const b=1000000000n*p/q
+ if(m===6)check(b>=46093000n)
+ if(m===12)check(b>=1822100n)
+ if(m===25)check(b>=1660n)
+ console.log({degree:m,lowerBillionths:Number(b)})
+}

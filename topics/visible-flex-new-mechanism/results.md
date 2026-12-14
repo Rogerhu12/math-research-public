@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [全时全腰共同四阶喷与最小法曲率次数](results/R940-a-common-fourth-jet-on-the-whole-moving-waist-and-the-sharp-cost-of-the-normal-time-polynomial.md)。端差>.607 的指定腰可预置共同四阶度量喷，保双极整球C²稠密性；首轴K非零时法曲率相对一致1 ppm至少26阶且可达，非度量误差下界。
 - [二三同振厚球与五分之一圈真弦](results/R940-an-exact-thick-two-three-resonance-and-a-mixed-vertical-chord-at-one-fifth-of-a-turn.md)。D<2.001、管>.212、无半转、小e整球同g，标>2.25|e|。角移恒像。
 - [指定全时腰和双极的整球位置逼近](results/R940-complete-position-density-through-both-poles-at-a-prescribed-moving-waist-with-607-separation.md)。同速整腰端差>.607、全时平面曲率<4.677，时间12阶腰误<2.5e-12。所用整球空间升阶可逼近该类任一C²族，仍欠真共靶族。
 - [无半转的整频真闭球](results/R940-all-integral-waist-harmonics-and-the-automatic-first-mode-return-without-a-half-turn.md)。正腰单负带多共振允许全整数。极盘首谐双回返，余外力消去后周期标架迫首谐外力为零。仍需合适大幅背景。
