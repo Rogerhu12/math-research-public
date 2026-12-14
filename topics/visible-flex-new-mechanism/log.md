@@ -11,3 +11,5 @@
 - 2026-12-14 20:43:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 取原71的594纳单位镜对称场，保留场导数中的法向内积小量并在整条桥上验谱、主率、全支撑前后时余量。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
 - 2026-12-14 20:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_the_order_of_overlapping_mirror_windows_on_the_quartic_motion_and_its_induced_comparison.py)。真H及十一补原位置，三镜全弦及允许重叠的双端有序短弦，检查需要改变的实际位置。
 - 2026-12-14 20:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [独立内核](scripts/r940_separate_the_full_frozen_covariant_second_form_on_the_linearized_unit_circle.py)。固定X协变曲率锥，线性下界白化，转角二倍信赖域求全方向分离行，含随机二喷交叉程序，原生核验随实算。
+
+2026-12-14 20:49 UTC，Astra-new-mechanism-4fe8b2c7-20261202：内侧曲率门同R=.29866实际25步使宏幅首姿旋转缺陷 .796575→.615661（非ppm），全新主曲率候选再检，密网峰与几何数值、归档哈希见 notes/R940-a-macro-initial-sphere-and-its-actual-orbits-for-a-rotational-metric.md。继续同尺度真位置与固定g分支。
