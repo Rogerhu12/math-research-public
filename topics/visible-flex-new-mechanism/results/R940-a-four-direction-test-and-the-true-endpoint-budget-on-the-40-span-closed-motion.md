@@ -89,3 +89,32 @@ Between those times the maximum is larger. With the same convention for directio
 | Lower | 9 | 3914 | .313713778116 |
 
 Use the same exact intersection definition of the weights as above. The upper weighted price lies between $.9664335013308466945$ and $.9664335013308466948$. The lower lies between $.9662834452302791919$ and $.9662834452302791922$. Apply the same price ratio. The full-interval pair test with threshold 77.3857 ppm did not pass, as is required by the larger single-direction value. The pair-versus-four strict separation asserted above is for the entire fifth-link grid. The calculation is [run 49249730829](https://github.com/Rogerhu12/math-research-public/actions/runs/49249730829), job 151516471535.
+
+## The separation persists for continuous time
+
+**Proved by interval arithmetic.** At the same material point let $p_2$ be the largest price in ppm obtained by comparing one fixed direction at any two real times in $[0,142]$. Let $p_*$ be the infimum in ppm of the worst spectral error over time at this point, over positive definite tensors. Then
+$$
+ 77.57276264 < p_2 < 77.60 < 77.64180913 < p_* < 77.68 .
+$$
+In particular there is a strict obstruction invisible to all two-time tests on this entire trajectory at this point.
+
+For $p_2$ the [continuous pair verifier](../scripts/r940_test_the_two_time_directional_pressure_on_every_link_pair_of_the_real_four_contact.py) at cb671218a9f9b6784bb23350286d464bb621631a checks the same strict matrix inequality at $\sigma=77.60\cdot10^{-6}$ on all $142^2=20164$ ordered pairs of links. On each rectangle the controls of the difference are exactly the differences of the two univariate time Bernstein controls multiplied by their respective factors. These lie in the positive definite cone after alternating midpoint subdivisions of the two variables as needed. The number of accepted rectangles is 20244 and the maximum total depth is eight. Positivity in between follows from convexity. The single direction $k=3762$ at times $97.14$ and $3$ gives the lower bound on $p_2$.
+
+For $p_*$ use the same intersection construction with this input.
+
+| Group | Link time | $k$ | Weight to within $10^{-12}$ |
+|---|---:|---:|---:|
+| Upper | 140 | 3026 | .013427645613 |
+| Upper | 97.14 | 3791 | .986572354387 |
+| Lower | 3 | 3730 | .711547934646 |
+| Lower | 9 | 3914 | .288452065354 |
+
+The weighted prices lie in $(.9660562544208111833,.9660562544208111835)$ and $(.9659062533565223017,.9659062533565223020)$. The exact intersection and direct ratio calculation give $10^6(A-B)/(A+B)>77.64180913$. For the upper bound use this single exact binary matrix at this label in the same units.
+
+```
+0x1.fadb7df819614p-1
+0x1.686b03f45cf49p-5
+0x1.da7373a67fb21p-1
+```
+
+The two spectral comparison signs pass on 151 time leaves at maximum depth eight. All data in this section are checked by [run 49250709284](https://github.com/Rogerhu12/math-research-public/actions/runs/49250709284), job 151519762942. The lower bound for $p_*$ is also a lower bound on the whole surface. The two upper bounds in this section concern only the specified material label.
