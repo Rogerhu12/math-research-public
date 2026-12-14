@@ -39,7 +39,7 @@
 
 [冻结极喷的定靶障碍](results/R940-the-polar-jet-of-one-frozen-tensor-rules-out-even-uniform-refinement-with-reach.md)。三姿 Hermite 靶的两条实角有极限ρK<−1.781及>3.128；仅全域谱收敛与管≥.1D已矛盾。须固定更换靶，未排1 ppm有限近似。
 
-[法线四维图与双压力线界](results/R940-a-normal-line-chart-bounds-both-reach-pressures-and-determines-their-tangents-on-curves.md)。两号压力及同号心球质量≤Cr，有限长部分可整。支撑局部含于单一Lipschitz图即满图、两号正、曲线及法向C¹¹，离标C²，离峰离标解析。余弥散压力。
+[法线四维图与双压力线界](results/R940-a-normal-line-chart-bounds-both-reach-pressures-and-determines-their-tangents-on-curves.md)。两压力及同号心球≤Cr，有限长部可整。单图即满图且法向C¹¹，有限图顶点切向互异、同象限斜率比≥9，线性支撑排有限图。余弥散。
 
 [同坐标两号压力](results/R940-a-convex-potential-and-a-product-bound-for-the-two-reach-pressures-near-a-force-set.md)。无空球弧及直径时，正面积力相几乎每点有负压放大极限，过原点。简单饱和时为饱和轴整线长测度乘横测度，双饱和时每圆支撑凸包含原点。未推回未放大真弧。
 

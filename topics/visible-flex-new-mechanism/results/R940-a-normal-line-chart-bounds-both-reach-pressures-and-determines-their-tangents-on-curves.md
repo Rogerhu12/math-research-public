@@ -216,3 +216,107 @@ $$
 off the marks. Choose smooth fields $n_j$ converging uniformly to $n$ on the sheet, with bounded derivatives, whose derivatives along the arc tangent converge locally uniformly there to $U/R$. Such fields can be built by taking a Lipschitz extension of the sheet normal and changing it in a $\delta$-neighborhood of the arc to a $C^1$ extension of the arc normal. Use the graph coordinate just described for this extension, and cut it off to agree with the Lipschitz extension outside that neighborhood. Their difference there is $O(\delta)$, so derivatives stay bounded. Mollify at scale $o(\delta)$ on a smaller chart. For $Z=h n_j$ with a fixed smooth scalar test $h$, the term differentiating $h$ tends to zero by tangentiality of $\Sigma$. The measures $Dn_j:d\Sigma$ thus converge weakly to $\pi$. Their restrictions to the arc converge to $\xi\beta\,ds/R$ by the construction. Every weak limit of the complementary parts is bounded in variation by a constant times $|\Sigma|$ restricted to the complement, so contributes nothing on the arc. This proves (8).
 
 It follows that $k$ is locally absolutely continuous off the marks, so the equations give $C^2$ positions and normals. On a subarc also missing the upper strain set the force is zero by the area-null assertion of the normal force proof. Now (6), $x'=t$ and $n'=U/R$ form an autonomous analytic system where $\lambda>0$, proving analyticity there. In particular on each such free subarc $k^2+\lambda^2/R^2$ is constant. The argument leaves open the case with accumulating off-arc pressure, including a diffuse pressure with no such graph neighborhood.
+
+## Vertices, separation of outgoing tangents and strict exposure
+
+**Proved under a finite graph hypothesis.** Suppose locally the whole pressure support consists of finitely many arcs meeting at one point and otherwise disjoint. Assume they have finite length to the point and that every interior point is locally on a Lipschitz graph as above. All arcs here are in the support. Then the following assertions hold.
+
+1. The outgoing unit tangents $t_i$ exist and are **pairwise distinct**. Put $U_i=R n'_i$ for the corresponding one-sided normal derivatives in unit arclength. There is a single orthogonal reflection $O$ of the tangent plane such that $U_i=O t_i$. For positive limiting weights $\lambda_i$,
+$$
+                       \sum_i\lambda_i t_i=\sum_i\lambda_i U_i=0.       \tag{9}
+$$
+   In particular there are no single ends.
+2. In the two reflection axes choose unit vectors $E_1,E_2$ parallel respectively to all $B'_i,C'_i$. No outgoing tangent is on either axis. Write $a_i=(t_i\cdot E_2)/(t_i\cdot E_1)$. In any one open quadrant relative to these axes the absolute slopes of two different outgoing tangents differ by a factor of at least **nine**.
+3. If an entire isolated compact component of the support is a finite graph of this kind, every positive definite symmetric $L$ and vector $b$ satisfy on it
+$$
+        \min n\cdot(LB+b)<-2R\lambda_{\min}(L),\qquad
+        \max n\cdot(LC+b)> 2R\lambda_{\min}(L).                        \tag{10}
+$$
+   Thus the nonnegative support condition of [the exposed center argument](./R940-a-closed-pressure-curve-on-a-smooth-reach-limit-must-meet-the-upper-strain-in-positive-length.md#a-directional-support-inequality-and-the-exposed-inner-centers) excludes even such a branching component on a $C^{1,1}$ sheet.
+
+### Endpoint limits and balance
+
+Apply (6) on each incident arc. In a fixed orientation $k$ is intrinsic along that arc since it is recovered from the first vector equation by taking the component along $U$. The constant $\lambda^2(1-\beta^2)$ is positive throughout. The density $\lambda$ is uniformly bounded by (1), using the ball containing a short arclength interval and then differentiating in that interval. It is bounded below on the arc by its own positive constant's square root. Hence $k$ has finite total variation up to the endpoint by (6), since the force is finite and the length is finite. Thus $\lambda,t,U$ extend Lipschitz continuously to that endpoint and $|\beta_i|<1$ there.
+
+To see (9), work in one chart at the vertex and direct each arc outwards. Along each arc $V'=gP'$ and $dg=n_3\,d\pi$ still hold in arclength. Indeed the proof above is unchanged under an increasing bi-Lipschitz reparametrization, and $g=\lambda t_3/R-k n_3$ in this chart. Test (3) near the vertex with a function vanishing there but of arbitrary gradient there. Integrate the right side in the form $\int (Df(P))'\cdot V\,ds$ twice on every incident arc. All interior force terms cancel and the terms with the value at the vertex vanish. The pressure has no atom by (1). This leaves $\sum_i V_i=0$ by arbitrary choice of the gradient. Formula (7) gives (9).
+
+For distinct outgoing arcs $i,j$ compare points at the same arclength $s$ from the vertex. The inequality
+$$
+              |x-y|^2-R^2|n(x)-n(y)|^2
+                      =(B(x)-B(y))\cdot(C(x)-C(y))\ge0
+$$
+gives $U_i\cdot U_j\ge t_i\cdot t_j$ in the limit. The positive weighted balances force equality in every pair. If the tangents are collinear their images are likewise collinear, and a reflection maps any one $t_i$ to its image and thus all of them. Otherwise the common Gram matrix gives an orthogonal map on the plane. The two ordered cross-distance excesses between the points are nonnegative and their sum is $o(s^2)$ by equality of Gram matrices. Their difference is twice $R$ times the position difference dotted with the sum of the normals. With $x_i(s)$ denoting the position on an arc, integration of $x'_i\cdot n_i=0$ gives
+$$
+   (x_i(s)-x_i(0))\cdot n(0)=-\frac{s^2}{2R}\, t_i\cdot U_i+o(s^2).
+$$
+Using this in the difference gives $t_i\cdot U_j=t_j\cdot U_i$. Therefore the orthogonal map is symmetric. It cannot be $I$ or $-I$ because $|t_i\cdot U_i|<1$. This proves the reflection assertion. Its negative and positive axes give $E_1$ and $E_2$.
+
+### Two outgoing tangents cannot coincide
+
+Suppose two outgoing tangents agree. Compare the two inner center arcs in their own arclength $u$ from the vertex. Their initial unit tangents agree since $B'_i=t_i-U_i$ in surface arclength. Their normals, and the initial derivatives of their normals in $u$, agree as well. Let $B_1,B_2$ and $n_1,n_2$ denote these functions. Use bars for their arithmetic means, and put
+$$
+ D=B_1-B_2,\qquad N=\bar n\cdot D,\qquad
+ M=\sup_{[0,r]}|D|,\qquad A=\sup_{[0,r]}|D'''|.
+$$
+Here $B_i''=n_i/(2R)$ and the normals are $C^{1,1}$ in these arclengths up to the vertex because the two nonzero center speeds are Lipschitz and bounded below. Thus $A\to0$. The data $D,D',D''$ vanish at zero. For $M>0$ we have $A>0$ and $M\le Ar^3/6$. The one-sided estimates
+$$
+      \|D'\|_\infty\le c M^{2/3}A^{1/3},\qquad
+      \|D''\|_\infty\le c M^{1/3}A^{2/3}                             \tag{11}
+$$
+follow by extending by zero to the left and taking the two backward Taylor differences at steps $h$ and $2h$ for $h=(M/A)^{1/3}$. The third derivative bound holds almost everywhere on this extension and suffices for the Taylor remainders.
+
+The two ordered empty-ball inequalities give $n_1\cdot D\ge-|D|^2/(4R)$ and $n_2\cdot D\le |D|^2/(4R)$. Since $n_1-n_2=2R D''$,
+$$
+             |N|\le |D|^2/(4R)+R|D|\,|D''|
+                         \le c_1 M^{4/3}A^{2/3}.                      \tag{12}
+$$
+Here and below constants are independent of small $r$. Unit velocities and normals imply $\bar B'\cdot D'=0$ and $\bar n\cdot D''=0$. Integrating the first identity by parts and using (12) for the normal gives
+$$
+    \bar B'(0)\cdot D=O(rM),\qquad \bar n(0)\cdot D=O(rM).
+$$
+For the latter estimate one can use $\|D''\|_\infty\le Ar$. Integrating the second identity twice by parts gives
+$$
+     N'=2\bar n'\cdot D-\int_0^u \bar n''(w)\cdot D(w)\,dw
+                         =2\bar n'(0)\cdot D+O(rM).
+$$
+The vector $\bar n'(0)$ has a nonzero component perpendicular to both $\bar B'(0)$ and $\bar n(0)$ since the other center speed is nonzero. At any maximizer of $|D|$ we therefore have $|\bar n'(0)\cdot D|\ge c_2 M$ for small $r$. By (11), on a one-sided interval there of length $c_3(M/A)^{1/3}$ inside $[0,r]$ this dot product keeps the same sign and at least half its magnitude. This is possible since $(M/A)^{1/3}<r$ and $c_3$ can be chosen small. Thus $\|N\|_\infty\ge c_4 M^{4/3}A^{-1/3}$. This contradicts (12) for small $r$. Hence the two center arcs coincide on an interval. Injectivity of $B$ excludes this for different outgoing arcs.
+
+### The fourth-order comparison
+
+Orient the two center arclength coordinates $u,v$ in the common directions $E_1,E_2$ at the vertex, allowing negative coordinates on outgoing arcs. Then $dv/du=a_i$ at the vertex on arc $i$. Write $n_0$ for the common initial normal. Differentiating $C-B=2Rn$ along arc $i$ gives $n_{i,u}(0)=(-E_1+a_i E_2)/(2R)$. Using $B_{i,uu}=n_i/(2R)$ gives
+$$
+ B_i(u)-B(0)=E_1u+n_0u^2/(4R)
+            +(-E_1+a_iE_2)u^3/(24R^2)+o(|u|^3).
+$$
+For its normal component the corresponding expansion is
+$$
+           u^2/(4R)-(1+a_i^2)u^4/(192R^3)+o(u^4),
+$$
+by integrating $n_i\cdot n_0=1-|n_i-n_0|^2/2$ twice. No fourth derivative of the arc is needed. Similarly
+$$
+ C_j(v)-C(0)=E_2v-n_0v^2/(4R)
+           +(a_j^{-1}E_1-E_2)v^3/(24R^2)+o(|v|^3)
+$$
+with normal component $-v^2/(4R)+(1+a_j^{-2})v^4/(192R^3)+o(v^4)$. Hence $48R^2(|C_j(v)-B_i(u)|^2-4R^2)$ is
+$$
+   a_i^2u^4+a_j^{-2}v^4+6u^2v^2-4a_i u^3v-4a_j^{-1}uv^3
+                                          +o((|u|+|v|)^4).
+$$
+For two tangents in the same quadrant let $|a_i|>|a_j|$, as equality has just been excluded. Choose $v/u$ with their slope sign and magnitude $\sqrt{|a_i a_j|}$. This is allowed on the two outgoing arcs. Divide by $u^2v^2$ and let the arguments tend to zero. With $b_*=\sqrt{a_i/a_j}>1$ the limit is $2(b_*-1)(b_*-3)$, necessarily nonnegative. This proves the slope gap.
+
+### The strict inequality on a compact graph
+
+Take a maximum of $F(B)=B^TLB/2+b\cdot B$ there and put $d=LB+b$ at this point. An edge interior counts as a vertex with two opposite outgoing directions. All outgoing first derivatives of $F(B)$ are nonpositive and their positive weighted sum in surface arclength is zero by (9). Thus $d\cdot E_1=0$. In the inner center arclength the second derivative is
+$$
+                     E_1^T L E_1+d\cdot n_0/(2R)\le0 .
+$$
+If $d\cdot n_0=-2R\lambda_{\min}(L)$, then $E_1$ is a least eigenvector and this second derivative is zero. The cubic term of $F(B_i(u))-F(B(0))$ is then
+$$
+                       (d\cdot E_2)\,a_i u^3/(24R^2).
+$$
+Both signs of $a_i u$ occur by balance of the nonzero outgoing $C'_i$ in (9). Hence $d\cdot E_2=0$. It follows that $d=-2R\lambda_{\min}(L)n_0$, so for every other point of the component
+$$
+     F(B)-F(B(0))\ \ge\
+       \tfrac12\lambda_{\min}(L)\big(|B-C(0)|^2-4R^2\big)>0
+$$
+by the strict cross-distance property. This contradicts maximality. The strict inequality for $C$ follows by exchanging centers and reversing the normal. This proves (10). The graph hypothesis remains essential to this proof, in particular to the balance at each extremum.

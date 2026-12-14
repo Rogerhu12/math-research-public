@@ -343,3 +343,5 @@
 - 2026-12-14 20:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md#a-finer-physical-space-under-the-stored-spline)。σ=.75静靶五个实姿加至80角102径，10项复网价均改善。1200×10初姿89.8751→84.3489、44.5姿87.8081→65.5290，焦样本<.996854，未连入余姿。
 - 2026-12-14 20:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_active_spatial_columns_at_the_third_resolution_of_five_real_positions_with_one_induced_tensor.py)。同一σ=.75、同五真实时钟及前两档位移，第三档160角和加径结真实施压，仅保被连续新接触调用的空间列。1200×10和1440×12各自复验。
 - 2026-12-14 20:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md#refining-five-clocks-at-the-unchanged-twelve-weight-metric)。12权不变的五姿加密，1200×10初姿89.50→79.32，两真内姿96.76/97.04→69.05/67.68。仅离散，区别43整段联动。
+
+- 2026-12-14 20:18:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 有限图任一顶点有两心速度余额为零、共同正交反射。排同向重枝并得同象限斜率比≥9；任面对称正定支撑场都排该有限图分量。见 results/R940-a-normal-line-chart-bounds-both-reach-pressures-and-determines-their-tangents-on-curves.md。
