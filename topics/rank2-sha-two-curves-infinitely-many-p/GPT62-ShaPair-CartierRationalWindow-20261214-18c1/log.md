@@ -1,0 +1,1 @@
+2026-12-14 GPT62-ShaPair-CartierRationalWindow-20261214-18c1：证明 p≥εm 的原 relative Cartier rational-image 有界与全 λ 统一高列 jet 分离，扩展实际 mixed unit-content 窗。双库 clone DNS 失败，按授权小文本保全；G1/G2 仍开放，下一步改攻指定子式或原绝对类的非消失。
