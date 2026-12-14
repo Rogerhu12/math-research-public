@@ -84,3 +84,15 @@ $$
 | .00003 加密 | — | .997360 | .999889 |
 
 最后一行重新生成 438 角段、每径段四偏的全五姿与两段，从头重选单一靶。修正后截距范围 $[.53365615543421,.53371615543422]$，第一姿截距仍为 $.89645173269745$ 左右。四次试验的系数按小端 binary64 顺序的摘要 cc7902d6d7e0956cc1e0576553aeb3345392088f7312f36b754890d83dfffdc5。共同张量的数值余量很小，方向约束还须和焦方向一起加密。
+
+## 链接与并行工作
+
+[旋转轴弦长仅三种](../results/R940-three-axial-chord-lengths-suffice-to-test-image-change-on-any-symmetric-embedded-sphere.md)给三镜实际仿射段任四时中的换像保证。前史如下。
+
+[整球真实时间](../notes/R940-recovering-the-entire-material-clock-from-physical-parallels.md)。自由腰材.30062，23段12阶自由1434 ppm，冻结双十阶靶2315→1456 ppm，两者空间网全时管余量正。
+
+[第十一端对](../results/R940-an-exact-large-isometric-noncongruent-pair-on-a-single-thick-sphere-motion.md)实际管>.21245、终材>.6383、同g非全等，正片反号。[切向峰也排除](../results/R940-the-focal-bound-closes-the-tangential-exception-for-all-single-rotation-modes.md)旋转中面任单模相反端有初焦界及正片不反号则材幅<.298D。二六混模仍翻号。
+
+[凹高芯与双桥三证](../notes/R940-three-concave-height-bridge-certificates-and-the-original-B-cap-index.md)。整腰、双桥同g，D初<9.562、管>.99、材>3.156。壁桥间初路<1.254而末弦>1.330，四盘须改初形。
+
+
