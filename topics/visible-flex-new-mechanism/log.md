@@ -480,3 +480,4 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 12:20:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。原像真材改标单时激励，55和97簇各两格过77，110需纳入两侧压力。
 
 - 2026-12-14 12:20:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。对实物不动的径改标补全每个实际支撑格、两时向全部各姿。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+- 2026-12-14 12:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [全285物理族区间证](scripts/r940_verify_the_true_quartic_285_displacements_with_both_geometric_signs_on_each_angular_pair.py)。逐真控制复原，五分首批2448配对格及末标量，联合验逐向Gram与二型两号。
