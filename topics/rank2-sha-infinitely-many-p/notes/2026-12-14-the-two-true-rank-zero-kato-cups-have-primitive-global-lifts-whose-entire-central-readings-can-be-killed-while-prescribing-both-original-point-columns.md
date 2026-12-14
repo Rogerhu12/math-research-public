@@ -1,0 +1,51 @@
+# The two true rank-zero Kato cups have primitive global lifts whose entire central readings can be killed while prescribing both original point columns
+
+Use the [two fixed imaginary quadratic rank-zero twists and their primitive Kato classes](2026-12-11-two-imaginary-quadratic-rank-zero-columns-and-genuine-one-place-reflection-rays-for-the-entire-horizontal-modulus.md) of the actual curve $E:y^2=x^3+225$. Let $\chi_1,\chi_2$ be their characters, $F_i$ their fields and $K=\mathbf Q(\sqrt{-3})$. The three quadratic fields are independent. Fix a retained large $p$, $n=p^a$, $A=\mathbf Z/n$ and $V=E[n]$. Take a finite list of distinct eligible reflection primes $r_j$, with $n\mid r_j+1$, inert in all three quadratic fields, having the one-place anti-invariant ray characters of the cited construction. The old Kato classes $z_i\in H^1(\mathbf Q,V\chi_i)$ are the actual reductions at depth $a$. Write $y_{ij}\in H^1(\mathbf Q,A\chi_i)$ for the corresponding exact-order ray classes at $r_j$. The two unramified Frobenius readings at $r_j$ are $s_{1j},s_{2j}\in A$ in its marked common line. The [single motivic symbol at composite level](2026-12-11-one-motivic-symbol-at-composite-level-and-its-two-finite-field-points-for-the-full-horizontal-modulus.md) supplies these same Kato readings after its stated unit Euler normalizations.
+
+For **every** such $j$ choose $u_{1j},u_{2j}\in A$ with
+$$
+          u_{1j}s_{1j}+u_{2j}s_{2j}=0,\qquad
+                            (u_{1j},u_{2j})=A.                         \tag{1}
+$$
+These requirements are compatible even when both readings are nonunits. If one is nonzero, lift the two to integers and divide the relation $(s_{2j},-s_{1j})$ by the largest common power of $p$ in the two lifts, choosing a zero residue lift to be zero. If both vanish, take $(1,0)$. Define
+$$
+                      C_j=\sum_{i=1}^2u_{ij} z_i\smile y_{ij}
+                                      \quad\text{with coefficients in }V. 
+$$
+There exists a global continuous one-cochain $b_j$ solving $d b_j=C_j$, after choosing representatives for the one-cocycles. Fix *any one* such $b_j$ for each $j$. At auxiliary Frobenius elements split on $V$ and the quadratic characters, one can simultaneously prescribe the two original Kummer translations of $P_1,P_2$ arbitrarily, set both Kato readings and all ray readings to zero, and set **every** $b_j$-reading to zero. In fact with all degree-one readings so prescribed, the $b_j$-readings are independently arbitrary in $V$. This is a finite-level, unramified Frobenius assertion, and every such prescribed framed pattern occurs on a nonempty Chebotarev class. In the determinant-one old marking the genuine horizontal second symbol therefore remains $c_p\bmod p^a$ even when all these degree-one and degree-two tests have their zero readings. See [the complete horizontal formula](2026-12-13-the-complete-prime-conductor-second-symbol-is-one-fixed-semiabelian-frobenius-determinant-times-the-same-local-scalar-without-any-reduction-group-exclusions.md).
+
+## A global primitive for the actual cup
+
+The two individual cups vanish locally away from $r_j$ and their local values there are the two specified $s_{ij}$ in the same line, by the reflection construction. Thus $C_j$ is locally trivial at every place. In this range $\Sha^2(\mathbf Q,V)=0$. Indeed its finite-module Poitou–Tate dual is the locally trivial part of $H^1(\mathbf Q,V^\vee(1))$, and the Weil pairing identifies the dual representation with $V$. Over the full coefficient field a one-cocycle restricts to a homomorphism. If locally trivial, this homomorphism is zero by Chebotarev in its finite defining extension: on a Frobenius fixing $V$ a local coboundary evaluates to zero. The cocycle thus inflates from the group acting on $V$. That group contains a central scalar with scalar minus one a unit for the retained primes (the full CM Cartan over $K$ suffices). The central-element lemma kills its first cohomology on $V$. This proves global solubility. There is no imposed ramification condition on the primitive.
+
+Set $J=\operatorname{Gal}(\overline{\mathbf Q}/KF_1F_2(E[n]))$. On $J$ all degree-one readings in the statement are homomorphisms, and the tuple
+$$
+     J\ \longrightarrow\ V^2\oplus V^2\oplus\bigoplus_j A^2            \tag{2}
+$$
+of old marks, Kato columns, and ray columns is surjective. We verify this assertion before applying the cup primitives. On the residual targets already over the indicated $n$-division base, the old pair is surjective by ordinary Kummer theory of the two CM-independent points. Equivalently use the uniform CM Kummer index at arbitrary finite levels, removing its fixed prime divisors, and enlarge the base by the fixed quadratic fields, of degree a power of two. The two Kato columns on this base separately surject by residual primitivity, the central scalar argument and the Cartan and conjugation action as in the linked two-column proof. The three joint elliptic blocks are independent: lifts of the two independent signs over $K$ acting trivially on the division coordinates exist because the full Cartan is retained over $KF_1F_2$. Their three distinct sign characters give integral projectors since $p$ is odd. Thus the trivial sign retains the entire old pair at once and the other two signs pick the Kato columns individually.
+
+The two ray characters at each $r_j$ are primitive on tame inertia over the coefficient base, which is unramified there. All other marked ray columns at that inertia are zero. The same quadratic sign projectors separate the two entries at the same $r_j$. To separate the ray block from the elliptic blocks one can use a scalar $2$ on the elliptic representation with trivial quadratic signs: its action is trivial on the ray targets and multiplication by $2$ on every elliptic target. Equivalently all the elliptic classes are unramified at $r_j$, so its inertia already has zero elliptic coordinates. The combined residual image is full. A subgroup of the finite additive $A$-module (2) is an $A$-submodule; surjectivity modulo $p$ therefore proves (2) at the full depth.
+
+## Central values at fixed first-degree readings
+
+For $v,w\in J$ the usual inhomogeneous cup formula gives, up to a single convention sign,
+$$
+   b_j([v,w])=
+        \sum_i u_{ij}
+       \big(z_i(v)y_{ij}(w)-z_i(w)y_{ij}(v)\big).                     \tag{3}
+$$
+All the degree-one evaluations vanish on this commutator. The formula follows either by the cocycle identity or by multiplication of the class-two triangular matrices whose top-right coordinate is $-b_j$, upper off-diagonal coordinates the $z_i$, and final off-diagonal coordinates the $u_{ij}y_{ij}$. An additional native one-cocycle in $b_j$ has zero value on the commutator inside $J$.
+
+For a fixed $j$ choose an $i$ with $u_{ij}$ a unit. By (2) choose $v$ with only $z_i(v)$ nonzero and arbitrary, and $w$ with only $y_{ij}(w)=1$ nonzero. Then (3) is an arbitrary element of $V$ for this $j$ and zero for all the others. Products of these commutators change the $b_j$-readings additively without changing any of the degree-one coordinates. First prescribe the entire first-degree tuple by (2), then use this procedure to prescribe each central coordinate. The continuous cochains and cocycles here all factor through a common finite quotient as functions, by compactness. Taking a finite Galois extension through which they and the coefficients factor, Chebotarev realizes the result with a choice of a place giving the specified group representative. The assertion fixes the study prime and the full depth before choosing the Frobenius prime.
+
+For clarity, at one fixed $r_j$ two primitives of the **same** cup differ by a genuine global one-cocycle with coefficients $V$. Simultaneous examination of several such primitives therefore adds their pairwise native one-cocycles to the readings of one chosen primitive. Formula (3) never changes those differences. For the unnormalized relation $(s_{2j},-s_{1j})$ let $p^k$ generate $(s_{1j},s_{2j})$ with $0\le k\le a$. One can choose the primitive relation in (1) and a primitive $b_j^0$ so that $p^k b_j^0$ solves the unnormalized problem, taking the zero multiple if $k=a$. Every other solution differs from it by a native global one-cocycle. In particular the first $k$ digits of an unnormalized solution are exactly those of that native difference. Any genuine original information furnished by two geometric choices of a common primitive would have to be proved for their one-cocycle difference.
+
+## An integral comparison for the first-degree terms
+
+There is also a study-independent operator on all first-degree readings of the two fixed twists. For $i=1,2$ choose a fixed good auxiliary $t_i$ split in $K$ with $\chi_i(t_i)=-1$ and $a_{t_i}(E)\ne0$. Such split primes exist by Chebotarev and CM: a trace-zero generator at a split prime of the fixed imaginary quadratic field would be purely imaginary, whose norm is in a fixed rational square class. Let $\phi_i$ be an arithmetic Frobenius lift at $t_i$. On $T_\ell E$ for $\ell\ne t_i$, $\phi_i+t_i\phi_i^{-1}$ acts by $a_{t_i}(E)$; on $T_\ell E\chi_j$ it acts by $\chi_j(t_i)a_{t_i}(E)$. The product of the two operators
+$$
+                      \phi_i+t_i\phi_i^{-1}+a_{t_i}(E)
+$$
+(in any fixed order, with the product taken for $i=1,2$) kills the two twisted realizations and acts on $E$ by the nonzero integer $4a_{t_1}(E)a_{t_2}(E)$. On the subgroup fixing the coefficient representations this calculation acts on evaluations of **any** global one-cocycles, since conjugation by $\phi$ on such an evaluation acts by the coefficient matrix $\rho(\phi)$. Integer group-ring operators are realized by finite products of conjugates with the indicated powers. Thus this comparison also applies to the two true Kato classes without assuming they are Kummer classes of rational points. The separate calculation (3) is needed to treat their actual cup primitives; a scalar projector on first-degree terms does not by itself calculate those central readings.
+
+The result supplies no independent nonzero value for $c_p$. It identifies precisely the extra first-degree datum needed if these two primitive Kato columns are to contribute to the original scalar through more than one normalization of the same cup.
