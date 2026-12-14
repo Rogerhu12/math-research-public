@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3698（One fixed norm-one sequence for each original Fermat cubic and the all-depth inert supercongruences equivalent to vanishing of its Rubin quadratic coefficient）**。原反色固定范一母列W_q(m)=∏(bā/(b̄a))^{2φ₃(ν−ν⁻¹)/δ}∈K¹，不含p或精度；真实p^{2t}核坐标给log(W_q(p^{2t}n)/W_q(p^{2t−2}n))≡(288/δ)a_n(f₀)logγ(−p)^{t−1}B′_q(0) modp^{2t}，原商tame余数严格1。故所有层超同余等价原Rubin二次系数零，任一失败保证完整usual主部有限。W₁₉(1)=W₃₇(1)⁻¹=((3+ω)/(3+ω̄))¹⁴⁴；两有界有理坐标保留全精度但未界split分母。公开六对参数独立核乘积和原ring-class moment的288尺度。[完整证明](results/R3698-one-fixed-norm-one-sequence-for-each-original-fermat-cubic-and-the-all-depth-inert-supercongruences-equivalent-to-vanishing-of-its-rubin-quadratic-coefficient.md)。
+
 - **R4523（The two non-CM weight-twice-the-prime systems have the same integral dihedral representation through three uniformizer digits）**。在真固定旧型上用全split t球减a_t(f₀)/2两水平构成逐标量平衡D_t，保留t|m所有祖先；原首逆角与完整权2p zonal行给t^{1−p}a_t(g)≡a_t(f₁) modp²。惯t由二次对偶与完整标记格的非标量T_p，得a_t(g)∈pT_p Z_p；行列式同cycl。Chebotarev和绝对不可约矩阵迹配对遂给ρ_gχ_cyc^{1−p}≅ρ_f₁模(√p)³，包含整个G_Qp，但不认同异权Hodge滤过，也未得原cubic主动单位。[完整证明](results/R4523-the-two-non-cm-weight-twice-the-prime-systems-have-the-same-integral-dihedral-representation-through-three-uniformizer-digits.md)。
 
 - **R4400（A signed comparison of the quadratic midpoint with the original Fermat orbit on the identical primitive quaternion shell）**。在中点提升中取真实末边像线的Teich配准L_l=Tr(γ_l lX)/2，同一lHg原始norm(qp²)壳逐项满足N([X]L_l(HgX))≡Nγ_l·NA modp²；逆路及全旧零质量严格消去，正规化δ带来的(3/p)由被动值抵消。结合被动u_p≡1得有向V_q,k/p≡(q/p)·3k/(q−1)·U_q,p/p，无须跨权选平方根；完整原非零仍待无穷素数。[完整证明](results/R4400-a-signed-comparison-of-the-quadratic-midpoint-with-the-original-fermat-orbit-on-the-identical-primitive-quaternion-shell.md)。

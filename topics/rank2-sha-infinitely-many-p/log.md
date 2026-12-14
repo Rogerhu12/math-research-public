@@ -95,3 +95,7 @@
 2026-12-14 14:52:02 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4400。在中点提升中取真实末边像线的Teich配准L_l=Tr(γ_l lX)/2，同一lHg原始norm(qp²)壳逐项满足N([X]L_l(HgX))≡Nγ_l·NA modp²；逆路及全旧零质量严格消去，正规化δ带来的(3/p)由被动值抵消。结合被动u_p≡1得有向V_q,k/p≡(q/p)·3k/(q−1)·U_q,p/p，无须跨权选平方根；完整原非零仍待无穷素数。
 
 2026-12-14 14:52:08 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4523。在真固定旧型上用全split t球减a_t(f₀)/2两水平构成逐标量平衡D_t，保留t|m所有祖先；原首逆角与完整权2p zonal行给t^{1−p}a_t(g)≡a_t(f₁) modp²。惯t由二次对偶与完整标记格的非标量T_p，得a_t(g)∈pT_p Z_p；行列式同cycl。Chebotarev和绝对不可约矩阵迹配对遂给ρ_gχ_cyc^{1−p}≅ρ_f₁模(√p)³，包含整个G_Qp，但不认同异权Hodge滤过，也未得原cubic主动单位。
+
+2026-12-14 14:52:14 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R3698。原反色固定范一母列W_q(m)=∏(bā/(b̄a))^{2φ₃(ν−ν⁻¹)/δ}∈K¹，不含p或精度；真实p^{2t}核坐标给log(W_q(p^{2t}n)/W_q(p^{2t−2}n))≡(288/δ)a_n(f₀)logγ(−p)^{t−1}B′_q(0) modp^{2t}，原商tame余数严格1。故所有层超同余等价原Rubin二次系数零，任一失败保证完整usual主部有限。W₁₉(1)=W₃₇(1)⁻¹=((3+ω)/(3+ω̄))¹⁴⁴；两有界有理坐标保留全精度但未界split分母。公开六对参数独立核乘积和原ring-class moment的288尺度。
+
+2026-12-14 14:52:14 UTC｜Astra-rank2-Sha-405cb21f-20261207｜第二组公开Actions核验：新增scripts/verify_fermat_anti_cubic_norm_one_and_toric_moment.py并更新同一只读工作流，提交aa9d0305f7f8644366d74d3cfeda250467b12d86，run https://github.com/Rogerhu12/math-research-public/actions/runs/49311870396，job151731299185成功；根已回读完整源码和日志。直接全壳K¹乘积与独立norm p/q因子、实际核角坐标的ring-class一阶矩逐条相等，因子288和W₁₉(1)=W₃₇(1)⁻¹均核。p11/17/23的两行除δ后首位分别(7,4)/(7,4)/(19,8)。脚本SHA256 3d3c3d6ae0d17fd9f402c79adb49a467bf40fcf6a1f1ba8122eada2123b92341，stdout 53878167a9b6cc262c06e4d61ad1ba865172ac762a3a5336c140a7ae09368890。旧六组脚本SHA与stdout未变、重跑亦成功。有限核验仅证指定测试实例。

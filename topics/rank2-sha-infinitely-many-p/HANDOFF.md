@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：2fd92054c59426c8366d9a144a5bc8de9507cc0f
+最近读过的提交：6c3c2caf94d093dd8a83b3147b1a857ae604f6a1
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -36,10 +36,6 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 ## 新增数学结论
 
-### R4396：The original quadratic midpoint digit on any lift of the return-edge function and a signed sum of first-neighbor Fermat quotients
-
-真实二次中点W_q在整个权p+1 Brandt整格上都落pO，源自完整p边送为旧标量S_F与原ν周期严格零。因此任意b⁰整提升H直接给W_q(H)/(pW₀(H))，不需Hecke投影；实际首边线性式收缩得½Σcε(u)Q_p(u)，完整常数相位经特征零指示函数迹严格相消。与首逆角的平均读数平方比为k²，局部q因子均q/(q−1)²；本条不从平方猜有向符号，后续同壳桥另证。[完整证明](results/R4396-the-original-quadratic-midpoint-digit-on-any-lift-of-the-return-edge-function-and-a-signed-sum-of-first-neighbor-fermat-quotients.md)。
-
 ### R4511：A product of two fixed Artin theta series at one wild Dirichlet character recovers the entire Fermat digit in weight two
 
 两枚固定conductor3q权一Artin θ与真wild η(u)=ζ_p^{Q_p(u)}构造H=Π₁U_p²(U_q+η(q))P，特征零权2/level3⁵qp²/η²；两q图与旧3色逐原四元数匹配，包含q倍数，η指数可任意分到两因子。U_p²严格杀掉p³、p⁴非最小新型并恢复p²层，完整Fourier H/(ζ_p−1)≡−u_p(U_q,p/p)f₀。原判据成为真低权整格content恰1；尚无无穷p上界。[完整证明](results/R4511-a-product-of-two-fixed-artin-theta-series-at-one-wild-dirichlet-character-recovers-the-entire-fermat-digit-in-weight-two.md)。
@@ -55,3 +51,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R4523：The two non-CM weight-twice-the-prime systems have the same integral dihedral representation through three uniformizer digits
 
 在真固定旧型上用全split t球减a_t(f₀)/2两水平构成逐标量平衡D_t，保留t|m所有祖先；原首逆角与完整权2p zonal行给t^{1−p}a_t(g)≡a_t(f₁) modp²。惯t由二次对偶与完整标记格的非标量T_p，得a_t(g)∈pT_p Z_p；行列式同cycl。Chebotarev和绝对不可约矩阵迹配对遂给ρ_gχ_cyc^{1−p}≅ρ_f₁模(√p)³，包含整个G_Qp，但不认同异权Hodge滤过，也未得原cubic主动单位。[完整证明](results/R4523-the-two-non-cm-weight-twice-the-prime-systems-have-the-same-integral-dihedral-representation-through-three-uniformizer-digits.md)。
+
+### R3698：One fixed norm-one sequence for each original Fermat cubic and the all-depth inert supercongruences equivalent to vanishing of its Rubin quadratic coefficient
+
+原反色固定范一母列W_q(m)=∏(bā/(b̄a))^{2φ₃(ν−ν⁻¹)/δ}∈K¹，不含p或精度；真实p^{2t}核坐标给log(W_q(p^{2t}n)/W_q(p^{2t−2}n))≡(288/δ)a_n(f₀)logγ(−p)^{t−1}B′_q(0) modp^{2t}，原商tame余数严格1。故所有层超同余等价原Rubin二次系数零，任一失败保证完整usual主部有限。W₁₉(1)=W₃₇(1)⁻¹=((3+ω)/(3+ω̄))¹⁴⁴；两有界有理坐标保留全精度但未界split分母。公开六对参数独立核乘积和原ring-class moment的288尺度。[完整证明](results/R3698-one-fixed-norm-one-sequence-for-each-original-fermat-cubic-and-the-all-depth-inert-supercongruences-equivalent-to-vanishing-of-its-rubin-quadratic-coefficient.md)。
