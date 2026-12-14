@@ -496,3 +496,5 @@
 - 2026-12-14 14:17:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 同g实际误差3.835e−11停在x≈.876，直接分解真实Gram残差的角频率以决定局部径向或频率加密，不重复相同Newton。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 14:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [全矩阵半正定投影](scripts/r940_full_matrix_cone_projections_on_the_true_quartic_controls_with_movable_local_metrics.py)。285实控，每点各四上/下姿共享完整三分量靶，约束方向随每轮可变，按实际二次Gram试步再定。
+
+- 2026-12-14 14:17:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。固定首末价须整体解除，重算原物12240对全时70、72、74、75、75.25、75.5、75.75分级严格上界，供逐结二喷扩大区域。
