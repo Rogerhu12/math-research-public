@@ -37,3 +37,5 @@
 2026-12-14 13:13:22 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R3674。固定原标记的秩三连接∇=D+w(−x−D(1/u))、w³=0，真旧截面sν满足原非中央A的精确式2 Cη00 A=[w²]U²sν(O) modp，U=(∇^p−bw)/p。由实际universal vector extension的整分布余乘法证明U^p=∇、U^{p²}=bw；原截面整轨是一块3p²，same-functional Hankel秩>2p²。全驯权筛只保2、p²+1、2p²、3p²−1四槽，后三个由原rank2及完整p挠点迹严格为零，仅U²留下；整轨高非零项不能转移为此原槽非零。
 
 2026-12-14 13:13:28 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4372。同一g=θ(D^{2m})整Hecke块容纳1≤k≤2m全部原Rubin负角，每条参考行均生成全块。真实Rankin–Cohen外壳为固定旧X权乘exp(pk L_X)及明确超几何多项式，内壳v≥2m−1；模p^s只有<s次且第a系数含p^a的k多项式。原商P_q(k)(0)≡k²P_q(1)(0) modp³。实际二次数位为完整投影L_X²/2+n/((2m−1)NX)；后项经θU²((θ^{p−3}sν)E₁)的过滤和真惯性权排出，故仅剩同原投影的平方log全和。未证此和无穷非零。
+
+2026-12-14 13:13:33 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4376。在p≡2 mod9的整区间，原Rankin第二高伴随的每个usual BK p-primary群真为零：残余是八族中F_{q^ap²}[p]，原rankzero使relaxed全局仅一维；Tsuji真椭圆单位非零dual-exp排有理finite，Flach完美交替排剩余循环有限群。局部残余对称双曲平面只有两条零线，故high finite恰等于该加性椭圆Kummer，full-tame跳(p²+2)/3。与原rank2残余系不同。另在p≡8 mod9两次三次系数共轭虽固定旧K，但全部八个椭圆参考根号−1，不能转移本进程单位。

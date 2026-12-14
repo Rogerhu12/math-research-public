@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：7785dae0d35104c60a4d366609918578c7bab08e
+最近读过的提交：2dbe6825afc50c7b9f8a8e205751f4f5a5043fb2
 
 **主目标未完成。** 须一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。$E_{225}:y^2=x^3+225$ 代数及解析秩二。89主部零（R1516），17/29/41有限（R1568）；有限计算不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链和完整证明。
 
@@ -62,10 +62,10 @@ R4119/4131普通处同符号有理平方根仍缺无穷半阶1。R4107整数、R
 
 ## 新增数学结论
 
-### R3674：The original noncentral Fermat digit is the square of a divided curvature on the universal vector extension
-
-固定原标记的秩三连接∇=D+w(−x−D(1/u))、w³=0，真旧截面sν满足原非中央A的精确式2 Cη00 A=[w²]U²sν(O) modp，U=(∇^p−bw)/p。由实际universal vector extension的整分布余乘法证明U^p=∇、U^{p²}=bw；原截面整轨是一块3p²，same-functional Hankel秩>2p²。全驯权筛只保2、p²+1、2p²、3p²−1四槽，后三个由原rank2及完整p挠点迹严格为零，仅U²留下；整轨高非零项不能转移为此原槽非零。[完整证明](results/R3674-the-original-noncentral-fermat-digit-is-the-square-of-a-divided-curvature-on-the-universal-vector-extension.md)。
-
 ### R4372：One growing interval of original Rubin weights on the same cubic Hecke block and the pure square logarithm in its actual second digit
 
 同一g=θ(D^{2m})整Hecke块容纳1≤k≤2m全部原Rubin负角，每条参考行均生成全块。真实Rankin–Cohen外壳为固定旧X权乘exp(pk L_X)及明确超几何多项式，内壳v≥2m−1；模p^s只有<s次且第a系数含p^a的k多项式。原商P_q(k)(0)≡k²P_q(1)(0) modp³。实际二次数位为完整投影L_X²/2+n/((2m−1)NX)；后项经θU²((θ^{p−3}sν)E₁)的过滤和真惯性权排出，故仅剩同原投影的平方log全和。未证此和无穷非零。[完整证明](results/R4372-one-growing-interval-of-original-rubin-weights-on-the-same-cubic-hecke-block-and-the-pure-square-logarithm-in-its-actual-second-digit.md)。
+
+### R4376：The entire higher companion Selmer groups vanish and their residual finite condition is the same additive Fermat Kummer line
+
+在p≡2 mod9的整区间，原Rankin第二高伴随的每个usual BK p-primary群真为零：残余是八族中F_{q^ap²}[p]，原rankzero使relaxed全局仅一维；Tsuji真椭圆单位非零dual-exp排有理finite，Flach完美交替排剩余循环有限群。局部残余对称双曲平面只有两条零线，故high finite恰等于该加性椭圆Kummer，full-tame跳(p²+2)/3。与原rank2残余系不同。另在p≡8 mod9两次三次系数共轭虽固定旧K，但全部八个椭圆参考根号−1，不能转移本进程单位。[完整证明](results/R4376-the-entire-higher-companion-selmer-groups-vanish-and-their-residual-finite-condition-is-the-same-additive-fermat-kummer-line.md)。
