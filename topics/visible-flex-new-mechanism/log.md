@@ -247,3 +247,4 @@
 - 2026-12-14 12:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [全内时点双向稠场](scripts/r940_dense_local_sampling_and_interval_step_control_at_the_last_high_time_contact.py)。稠取真全时四压，逐倍率在末四格验证，重验全集。
 
 - 2026-12-14 12:25:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。全真单径改标144格中134过76.5，110簇两格仍未关。
+- 2026-12-14 12:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [十向核实包](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md)。49284582377 实物16分约75.9164 ppm，区间仍有3格高于76.5档，最高77；续稠场。
