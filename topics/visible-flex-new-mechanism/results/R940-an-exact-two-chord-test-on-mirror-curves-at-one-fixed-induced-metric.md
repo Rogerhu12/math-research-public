@@ -106,3 +106,62 @@ $$
 a.e. The graph change of coordinates is locally bi-Lipschitz. The gradient of $f$ has bounded dilatation because $D^2f$ is bounded. By [Lewicka, Mahadevan and Pakzad, Corollary 6.6, p. 55](https://www.numdam.org/item/AIHPC_2017__34_1_45_0.pdf#page=11), $f$ is locally convex or locally concave, with a single sign on a smaller disk. The Hessian with that sign is bounded below by a positive multiple of the identity a.e. by the determinant estimate. Subtracting a small positive quadratic and mollifying gives the corresponding strong convexity inequality on every line in the disk. In particular it holds on the mirror line in the tangent plane, since the two reflection eigenspaces there are one-dimensional. The mirror curve therefore has one strict curvature sign a.e. in that neighborhood. Overlaps propagate the sign along $J$. This argument avoids inferring a bound along a specified line from an a.e. two-dimensional curvature identity alone.
 
 For the fixed test triple in $J$, the signed determinant of its chords in a limit cannot vanish. Integrate the sine of the tangent angle difference over the two successive intervals. It has one strict sign by the preceding result and the length restriction. If at a sequence of times the limiting sign were opposite to the reference one, continuity of the determinant in each family would supply intermediate times with zero determinant. Extracting a subsequence at those times contradicts the same argument. This proves the assertion, including the case where only the sign at the anchoring time was given.
+
+## A positive meridian arc of the physical comparison at clock 71
+
+**Proved by interval evaluation.** Fix $R=.298645$. Consider either of the following two comparisons, separately.
+
+* Use the [forty-interval Cartesian motion](../scripts/r940_every_material_and_time_parameter_with_a_new_40_interval_correction_and_wider_position_bounds.py) at clocks $30,35,71$ with its stated accumulated changes.
+* Use that same input followed by the [three levels of physical corrections](../notes/R940-a-fourth-physical-pose-as-the-frozen-comparison-and-successive-independent-position-fields.md) at clocks $30,35$ and just the first at clock $71$.
+
+Use the induced metric of the indicated $71$ as fixed metric, the mirror $x=0$ in the same oriented coordinates $(y,z)$, and the segment on its positive $y$ side. A path through the indicated $71$ with exact first form and reach at least $R$ must differ from the specified observations by the following amounts. The same lower bounds hold for the liminf of the displacements under uniform refinement in the preceding section, including anchoring by the sign on the short arc. Only a regular reference patch near this segment is needed for the local comparisons. The statement for an induced metric presupposes regularity. It gives no separate global tube assertion for the corrected positions.
+
+Take the three fixed material labels
+$$
+                  v=.01712,\quad .07326,\quad .10979 .
+$$
+At a pose compared with $30$, the maximum displacement of these three labels is **greater than $.000292$**. At a pose compared with $35$ it is **greater than $.000278$**. One may use any orientation-preserving planar alignment. The bounds concern approaches with the specified fixed metric, mirror and anchoring sign. They do not rule out a finite one-ppm fit or a different metric.
+
+### Evaluation and comparison
+
+[Program](https://github.com/Rogerhu12/math-research-public/blob/6602b25a9c17876970620b4dcd4d784c582eb783/topics/visible-flex-new-mechanism/scripts/r940_the_short_positive_turn_on_one_mirror_with_three_physical_labels.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/6602b25a9c17876970620b4dcd4d784c582eb783/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 6602b25a9c17876970620b4dcd4d784c582eb783, [run 49385677252, job 151995952874](https://github.com/Rogerhu12/math-research-public/actions/runs/49385677252/job/151995952874). The output mirror-triples.json has SHA-256 8fb88ceaf277d5b189f1088e78bda2aaa7afa46b0472699e2548a2f9f42b510d. Archive 16805038825 has SHA-256 02f449092d06009154364d2dbe046814a49435c982ae5b18a2c3289ff26706a8.
+
+The workflow fixes the input scripts, parameters and parent archives. In the second comparison use the three stored arrays of retained.npz from run 49376701952 with SHA-256 4eab65b6a04e6480dba0492c0d99ab4f77ec4dd591123932fa8247f6e1e82468. For a precise real interpretation, take the array entries and the three amplitude vectors from initialize as exact binary64 values. The amplitude SHA-256 values for little-endian doubles, in order of use, are
+
+* c07ff2b4cdf125c6677c4d8e178c66ee32183f916fb3993d2bd24ca57b029186
+* 79973ff0451352dc4736c8750e90abfef09c852aae3446a9c44e79bd7df31789
+* c2475ee86c35602fdc69fbbefee99c47a99dca77aae821170d8b17029f1d03dc.
+
+The radial spline coordinate uses exact decimal constants $.58,.42,.012$ as in the linked definition, and the diagonal coefficient unit is exactly $10^{-7}$. At the last angular endpoint of panel $239$ use the existing polynomial enclosures of positions and angular second derivatives. Take radial derivatives directly from the radial quintics. The even mirrored angular cubic with end coefficient $a$ and neighboring coefficient $b$ has endpoint value $(2a+b)/3$ and angular second derivative $2(b-a)(2n_\phi/\pi)^2$ before multiplication by its amplitude. The reference additionally identifies the two horizontal coordinates under angular reversal. In each correction, multiply the incoming jets by the diagonal factors and add the spline jets at the original labels. Only the $y,z$ components enter here.
+
+Write $a,l,p,r,b$ for the five successive labels
+$$
+             .01712,\quad .07223,\quad .07326,\quad .07415,\quad .10979 .
+$$
+Intersect each of the four intervals with each original radial span, divide every nonempty piece of length $h$ into the number of equal cells used by run (at least eight, approximately $140000h$), and use closed balls for the full cells. A cell meeting a transformed spline knot uses a hull over both polynomial pieces. These evaluations use Arb with at least 150 bits. For both comparisons the reference speed exceeds $.1$ and the successive lengths are enclosed by
+$$
+ .10487\pm .00000530,\qquad
+ .002302\pm .000000311,\qquad
+ .0020050\pm .0000000728,\qquad
+ .10519\pm .00000830 .
+$$
+On $J=[l,r]$, writing $X$ for the reference in $(y,z)$, the enclosures give
+$$
+ \frac{\det(X_v,X_{vv})}{|X_v|^3}>.00346,\qquad
+                       \det(X_v,X_{\phi\phi})>.56507 .
+$$
+The meridian and transverse directions are principal by reflection. The two determinants test the two second derivatives against the same planar normal. Hence $K>0$ throughout this closed arc and, by continuity, a neighborhood of it.
+
+Use $k\ge0$ on $J$ and $k\ge-1/R$ outside it. Write $h_0,h_1,h_2,h_3$ for the four lengths. For the two observed successive chords from $a,p,b$, the lower model in (2) gives
+$$
+ T(l_{\rm model})=-F(h_0,h_1)-F(h_3,h_2),\qquad
+ F(h,d)=\arctan\frac{2R\sin^2(h/(2R))}{d+2R\sin(h/(2R))\cos(h/(2R))}.
+$$
+Indeed each chord integrates one straight piece adjoining a radius-$R$ circular piece. The interval evaluation using the unrounded lengths gives $T(l_{\rm model})>-.3446714$. The upper model is constant $1/R$, giving turn less than $.36$. The observed chord products have positive real part. For both sets of positions their turns and lengths obey
+
+| Clock | Observed turn less than | Both chord lengths greater than |
+|---|---:|---:|
+| 30 | $-.3556302677$ | $.1066084$ |
+| 35 | $-.3551037559$ | $.1066090$ |
+
+There is no angular wrap. The simpler displacement bound after (3) gives the assertions. For example, at $30$ use $\sin x\ge x-x^3/6$ at $x=(.3556302677-.3446714)/2$. The same calculation with $.3551037559$ works at $35$. The directly printed prices in the run use a coarser display of the final balls. The bounds here use the separately enclosed turn and chord lengths.
