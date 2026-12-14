@@ -245,3 +245,5 @@
 
 - 2026-12-14 12:23:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。真实双基径改施于55/97/65三簇，加入初姿内部和58格真实锚。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
 - 2026-12-14 12:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [全内时点双向稠场](scripts/r940_dense_local_sampling_and_interval_step_control_at_the_last_high_time_contact.py)。稠取真全时四压，逐倍率在末四格验证，重验全集。
+
+- 2026-12-14 12:25:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。全真单径改标144格中134过76.5，110簇两格仍未关。

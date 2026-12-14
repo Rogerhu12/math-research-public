@@ -300,3 +300,14 @@ On the two pairs $(54,76),(55,76)$ the amplitude $-.65$ millionths passed the 77
 |---|---|
 | Archive 16751180080 | 7380d9d31d77dec7ed46d551fc55b75920281872184995c7f47ae302f5ca7c3b |
 | material-shift.json | 223f20a4c68fc6e5bef4bfbf71f1ff9c4e11e5c26ec7ec96aca42f56691a7c4c |
+
+## All 144 cells of the first radial trial
+
+[Program](../scripts/r940_all_changed_material_cells_for_the_three_true_radial_relabelings_of_the_forty_span_family.py) at b715c72d252bc1b41b80f03a05b37efb22989a18, [run 49284909552](https://github.com/Rogerhu12/math-research-public/actions/runs/49284909552), job 151636936850. Use the same profiles as in the preceding one-sided experiment. Verify the entire support $m-4\le j<m+4$, $73\le k<79$ for each center. At $m=55,97$ use $-.65,-1$ millionths as before. At $m=110$ take $-.70$ millionths on the reflected side at first-half vertices 2, 44 and 45 and $+.70$ millionths on the direct side at vertices 3 and 9. Each time function is piecewise affine with every other vertex zero. In the interval formula allow the inner $\rho$ to have either sign and retain the exact signed time controls in the outer factor.
+
+Of 144 cells, 134 pass at 76.5 ppm. Four more pass at 77 ppm, four at 77.25. The entire support of center 97 passes at 76.5. The wider paired cells at $j=52,56,57$ in span 76 require the 77.25 test on the center 55 support. The same two pairs $(110,76),(111,76)$ remain unresolved at 77.6 on the center 110 support. Thus the independent time gains chosen here do not yet certify the whole motion. A search allowing a second spatial profile and independent coefficients at every active time is in progress.
+
+| Item | SHA-256 |
+|---|---|
+| Archive 16749713308 | 1c50e8c32bdc01961f77d07dee3f9271df82b6bc4192ed8a850ebefee7a07b0b |
+| full-material-shift.json | 9183c0a86c953a3a2130c9ea9d17dbe6a8d2956f1ee61e9c30ee687cce1291f7 |
