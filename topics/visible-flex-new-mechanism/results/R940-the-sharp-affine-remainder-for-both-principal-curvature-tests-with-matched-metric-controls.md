@@ -28,7 +28,7 @@ $$
  \|E_k\|_{\rm op}\le\delta,\qquad
  I+E_k+h(E_k)I\ \pm\ N_k\succ\eta(\delta)I.                         \tag{2}
 $$
-Indeed $\sqrt{\det G}$ is the length of the cross product. The curvature bound $R|\kappa_j|<1$ for both principal curvatures is exactly $\sqrt{\det G}\,G\pm N\succ0$. Convex combination followed by (1) gives these two inequalities. In (2) the norm hypotheses can instead be replaced by a separate bound $\|E\|_{\rm op}\le\delta$ on the actual forms. Differing upper bounds for the separate $E_k$ need care, because a coefficient-dependent scalar loss in (2) would require a further inequality for its weighted sum.
+Indeed $\sqrt{\det G}$ is the length of the cross product. The curvature bound $R|\kappa_j|<1$ for both principal curvatures is exactly $\sqrt{\det G}\,G\pm N\succ0$. Convex combination followed by (1) gives these two inequalities. In (2) the norm hypotheses can instead be replaced by a separate bound $\|E\|_{\rm op}\le\delta$ on the actual forms. Coefficient-dependent losses are also possible, as shown below.
 
 For a bound $R|\kappa_j|<q$ with $q>0$, replace $N_k$ by $N_k/q$. A simpler scalar sufficient condition without $\eta$ is
 $$
@@ -47,3 +47,28 @@ $$
         \tfrac32\big(\sqrt{(1+e)(1+y)}-1\big).
 $$
 When $y=-\delta$ this is nonpositive throughout. At $e=\delta$ the value is $(1+\delta)(\sqrt{1-\delta^2}-1)=-\eta(\delta)$. When $y=\delta$ the minimum is at $e=-\delta/(1+\delta)$ with value $-\delta^2/(2(1+\delta))\ge-\eta(\delta)$. This proves (1), including equality for $E=\operatorname{diag}(\delta,-\delta)$ in the first coordinate.
+
+## Local losses and nearly isotropic coefficients
+
+One may replace the single loss in (2) by the separate $\eta(d_k)$, where $\|E_k\|_{\rm op}\le d_k<1$. Indeed $\eta$ is increasing and convex, with
+$$
+       \eta''(d)=\frac{2d}{\sqrt{1-d^2}}+\frac{1+d}{(1-d^2)^{3/2}} .
+$$
+The norm of the combined error is at most $\sum\lambda_k d_k$, so the loss on the combined form is at most $\sum\lambda_k\eta(d_k)$.
+
+There is another version which costs zero for pure scalar strain. Write
+$$
+    q(E)=\|E-h(E) I\|_{\rm op},\qquad
+    \zeta(d,q)=\frac{3q^2}{4(1-d)} .
+$$
+In (2) one may use $\zeta(d_k,q(E_k))$ at each coefficient instead. This constitutes a second complete test. In particular one may choose the better of the two complete tests on a subinterval.
+
+To prove the claim put $q=q(E)$, $d=\|E\|_{\rm op}=|h|+q<1$. At the eigenvalue $h\pm q$ the remainder in (1) before adding the loss is
+$$
+ h^2\pm hq-q^2\frac{1\pm \xi}{1+\sqrt{1-\xi^2}},\qquad \xi=\frac{q}{1+h}.
+$$
+The first two terms together are at least $-q^2/4$. Also $0\le\xi\le d$, because $q\le d-|h|$. The scalar loss divided by $q^2$ for $q>0$ is thus at most
+$$
+  \frac14+\frac{1+d}{1+\sqrt{1-d^2}}\le \frac{3}{4(1-d)} .
+$$
+For the last inequality multiply by $1-d$ and use $x^2/(1+x)\le 1/2$ for $0\le x\le1$. At $q=0$ the remainder is $h^2$. The coefficient $3/4$ cannot be reduced uniformly in this version, by taking $q\downarrow0$ and $h=-q/2$ at the plus eigenvalue. Finally $\zeta$ is increasing in both variables on this domain and convex by the quadratic-over-linear inequality. Both $q$ and $d$ are convex in $E$, so the same weighted argument applies.

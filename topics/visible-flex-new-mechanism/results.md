@@ -1,6 +1,6 @@
 # results：当前结论与完整历史索引
 
-- [同系数双焦门的最小仿射余量](results/R940-the-sharp-affine-remainder-for-both-principal-curvature-tests-with-matched-metric-controls.md)。固定架 G=I+E、‖E‖≤δ，面积因子乘G在线性化下方的最小统一损失为 (1+δ)(1−√(1−δ²))。同一时间 Bernstein 下标可直接联价两符号。
+- [同系数双焦门的最小仿射余量](results/R940-the-sharp-affine-remainder-for-both-principal-curvature-tests-with-matched-metric-controls.md)。固定架 G=I+E、‖E‖≤δ，面积因子乘G在线性化下方的最小统一损失为 (1+δ)(1−√(1−δ²))。同下标联价两符号，有逐系数损失及纯迹零损失的 3/4 尖常数版。
 - [三GC缺陷到实际度量与曲率](results/R940-three-gauss-codazzi-defects-control-the-actual-polar-metric-and-curvature.md)：正则极点带权双积分无指数损失，含全部Codazzi、Gauss及实际腰修正；须包全域残差和角一导，尚无候选严界。
 
 - [过折点的双轴配准](results/R940-registered-image-distance-through-corners-of-the-physical-time-chain.md)。两轴在内时刻长度有别且各自左右速度保号非零，异时不同像即沿整条分段链配准像距与参数差双边可比。十六段若全嵌入，适用于绝对时间。
