@@ -1084,7 +1084,7 @@ jobs:
               need=set(indices)
               ans={}
               for aid,zipsha,count,inner in dict.fromkeys(
-                  main20 if j in (20,21) else main36 if j in (36,37) else bridges[parts62.index(j)%12] for j in sorted(need)):
+                  main20 if j in (20,21) else main36 if j in (36,37) else tuple(bridges[parts62.index(j)%12]) for j in sorted(need)):
                   z=fetch_state(aid,zipsha,inner)
                   assert len(z['ids'])==len(z['C'])==count and np.array_equal(z['ts'],kn)
                   if 'x' in z:assert np.array_equal(z['x'],xnew) and np.array_equal(z['y'],ynew)
