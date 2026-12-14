@@ -1,0 +1,18 @@
+name: Screen both convex contact feet of the actual long-route spindle fillet
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_screen_the_two_convex_parallel_surfaces_of_the_true_rolling_spindle_barrier.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip -q install numpy
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_screen_the_two_convex_parallel_surfaces_of_the_true_rolling_spindle_barrier.py
