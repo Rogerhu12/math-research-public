@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3876（One local Kummer class of true Gersten residue values at multiples of one original point recovers every digit of the quadratic symbol）**。固定原有理点的有限多个真倍点上的 Gersten 值之单一当地 Kummer 类，以显式整数权和精度损失逐位恢复原二阶符号。[完整证明](results/R3876-one-local-kummer-class-of-true-gersten-residue-values-at-multiples-of-one-original-point-recovers-every-digit-of-the-quadratic-symbol.md)。
+
 - **R3482（Three genuine first angles on the highest Euler primitive recover the entire original tame table without losing an old derivative）**。同一真实四素最高 Euler primitive 的三枚一阶新角，经旧 Fricke 对称无损回收完整原表，旧二阶直接给原二阶读数。[完整证明](results/R3482-three-genuine-first-angles-on-the-highest-euler-primitive-recover-the-entire-original-tame-table-without-losing-an-old-derivative.md)。
 
 - **R3478（Two genuine mixed tame angular readings recover one derived Euler face of the whole original symbol, including the identity-Frobenius branch）**。两个真混合驯角在原恒等 Frobenius 支上回收完整旧表的一个导出 Euler 面，旧第三系数准确读出原二阶符号。[完整证明](results/R3478-two-genuine-mixed-tame-angular-readings-recover-one-derived-euler-face-of-the-whole-original-symbol-including-the-identity-frobenius-branch.md)。

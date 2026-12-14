@@ -50,3 +50,7 @@ R3867 至3899 的指定 Weber 零、完整零除子和非阿贝尔分歧计算�
 ### R3482：Three genuine first angles on the highest Euler primitive recover the entire original tame table without losing an old derivative
 
 同一真实四素最高 Euler primitive 的三枚一阶新角，经旧 Fricke 对称无损回收完整原表，旧二阶直接给原二阶读数。[完整证明](results/R3482-three-genuine-first-angles-on-the-highest-euler-primitive-recover-the-entire-original-tame-table-without-losing-an-old-derivative.md)。
+
+### R3876：One local Kummer class of true Gersten residue values at multiples of one original point recovers every digit of the quadratic symbol
+
+固定原有理点的有限多个真倍点上的 Gersten 值之单一当地 Kummer 类，以显式整数权和精度损失逐位恢复原二阶符号。[完整证明](results/R3876-one-local-kummer-class-of-true-gersten-residue-values-at-multiples-of-one-original-point-recovers-every-digit-of-the-quadratic-symbol.md)。
