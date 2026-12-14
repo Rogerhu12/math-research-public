@@ -1,0 +1,18 @@
+name: Check the finite change on both complete-material starting latitudes
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_bound_the_equatorial_receiver_and_the_two_finite_new_material_latitude_patches.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  enclose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip -q install python-flint
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_bound_the_equatorial_receiver_and_the_two_finite_new_material_latitude_patches.py
