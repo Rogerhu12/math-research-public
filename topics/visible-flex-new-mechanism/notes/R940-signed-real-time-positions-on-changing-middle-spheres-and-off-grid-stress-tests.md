@@ -527,3 +527,16 @@ Propose actual station displacements using derivative and focal constraints, inc
 | 3 | 89.43265 | 89.788716 | 0.99913783 | 89.356454 |
 
 For the time-sample column use the unadjusted difference norm in the original whitening, the geometric diagnostic. The source row was evaluated before setting the new table and hence has no such diagnostic against that table. The selected full steps at the three cycles numbered 307, 264 and 251 out of 311. On the final trial the middle took the zero step. The adjusted maximum has moved from time control 221 at $v=.1251747$ to control 1 at $v=.1085576,\theta=.14398966329$. The largest focal product is for radius .298773 at temporal samples only. The final sampled initial radius is 1.49319543. This experiment decreases the sampled upper test with an unchanged comparison on the full clock, and does not establish all-material error, all-time reach or recovery under refinement. Recreate the same comparison on an independently displaced grid and check the new locations of both peaks.
+
+## Displaced-site failure of the 620-interval geometry test
+
+**Numerical evidence.** [Displaced audit of all time controls](https://github.com/Rogerhu12/math-research-public/blob/34b3a25fe70268d1930fef9a57b1a65b17eb4d86/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/34b3a25fe70268d1930fef9a57b1a65b17eb4d86/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49181569652, archive 16704879465 SHA-256 4ef59271e9b3057c8adcfbcf19351eefcb1d5289311d7a18d2306123181761d5. The new target.npy SHA-256 is 496223881e5ddf63677932d3ebdc951ca612b6dba7b946767927400986e077ab. The three arrays of corrected physical positions come from the preceding 620-interval experiment with the SHA-256 values specified there. Reconstruct the same initial center rule on 170136 sites per quadrant instead of 147492. Use radial fractions 0, .068, .311, .519, .723, .922 per span, and 277 equal angular intervals including their endpoints. Price all 1826 controls plus exchange at that initial center with the denominator correction. Only the column for a fresh center changes the comparison rule after each update.
+
+| corrections | fixed table ppm | fresh table ppm | maximum .298773 focal product |
+| ---: | ---: | ---: | ---: |
+| 0 | 93.116905 | 93.116905 | 1.00323100 |
+| 1 | 91.604151 | 91.192043 | 1.00438701 |
+| 2 | 91.540392 | 90.612348 | 1.00478243 |
+| 3 | 91.296244 | 90.241931 | 1.00539908 |
+
+For the first row use the newly made table, not the zero comparison used in the course of constructing it. The last active control at the fixed table is 0, at $v=.2739018$, angular coordinate .867623963898. The peak of the focal test is over the interior time samples and the link endpoints. Even the starting data are outside the allowed focal budget on this grid. Thus the sampled decrease with a fixed comparison persists but the old apparent curvature slack does not. This concerns the physical position corrections in the 620-interval solve, leaving the rigorous tube of the original 142 pieces intact. Use explicit curvature repair in the trajectory selection as well as in the local updates.

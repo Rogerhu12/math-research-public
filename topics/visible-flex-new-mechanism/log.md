@@ -424,3 +424,5 @@
 - 2026-12-14 00:18:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 [一张有理中球排所有振子](results/R940-one-rational-polynomial-middle-excludes-the-contact-oscillator-at-every-allowed-radius.md) 一次选定X保全对称与严格门；同一g全部精确C¹,¹姿对任r≤.2987721非反径多足皆零面积。由八喷和有限阶统一正隙；不直接套在有误差姿。
 
 - 2026-12-14 00:20:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任有限p真管零一阶价](results/R940-every-finite-integrability-metric-price-vanishes-at-the-exact-poses-of-one-fixed-middle.md) 一张固定有理中球的任精确厚姿无反径即同时以任小Lᵖ位移、应变价抬管。压力总量只由真多足上的应力供给。缺非零误差迭代。
+
+- 2026-12-14 00:21:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[620段移网见焦失守](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 同表全时控93.117→91.296 ppm，但17万换网点焦1.00323→1.00540，旧表余量不成立。续真位置曲率重修与十七姿接续。
