@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [三镜配准不减一阶换像率](results/R940-registration-cannot-reduce-the-first-order-image-change-on-a-three-mirror-interval.md)。去标距离一阶系数恰为最大法速，含连续旋转对称。末姿截距差速非零时，中心邻域去心全时与三成材料量可同时成立。
 - [累计实改低于95 ppm](results/R940-a-free-initial-vertex-and-123-compact-terms-lower-the-whole-sphere-motion-below-95-ppm.md)。同一中靶保全142段，放开初姿共123项，真峰94.371至95。管≥.2986651，材>.30008D兼像正。
 - [同靶实改低于100 ppm](results/R940-thirteen-compact-position-changes-strictly-lower-the-whole-closed-motion-below-100-ppm.md)。原142全峰>102.474，13项紧支撑位置修正后99.623至100。管≥.2986651，材>.30008D兼像正。
 - [任意嵌球全部旋转轴至多三种弦长](results/R940-three-axial-chord-lengths-suffice-to-test-image-change-on-any-symmetric-embedded-sphere.md)。三镜非零截距速仿射段任四时必有一时同指定像不全等，无需排新轴或验证惯性谱。
