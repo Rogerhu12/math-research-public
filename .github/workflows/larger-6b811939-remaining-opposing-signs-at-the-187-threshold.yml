@@ -1,0 +1,439 @@
+name: Improve only unresolved opposing signs with short harmonic sums and a movable join
+on:
+  push:
+    branches: [larger-6b811939-physical-1049]
+    paths: [.github/workflows/larger-6b811939-remaining-opposing-signs-at-the-187-threshold.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  polar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 38
+    env:
+      CHART: 0
+      OPENBLAS_CORETYPE: Haswell
+      OPENBLAS_NUM_THREADS: 2
+      OMP_NUM_THREADS: 2
+    steps:
+      - name: Pull main and read the governing README differences
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff --exit-code "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: new-fit-input
+          run-id: 48899753979
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: actual-secant-movie-3
+          run-id: 48946298906
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/seed
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: canonical-393-physical-position-movie
+          run-id: 48971977412
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/upper
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: native-393-closed-basis
+          run-id: 48976802459
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/compiled
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: spatial-fourth-195-*
+          run-id: 48881638158
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/curv
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: whole-native-197-gram-*
+          run-id: 49073264300
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/archive
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: closed393-*-*-*
+          run-id: 48985260262
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/archive
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: all-prolonged-393-*
+          run-id: 49040615146
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/archive
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: geometric-middle-197-*
+          run-id: 49062628275
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/archive
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: precision-393-exterior-*
+          run-id: 49118422933
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/prior
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: all-393-signed-and-variance-reduction
+          run-id: 49118422933
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/prior
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: sharper-exterior-393-*
+          run-id: 49133562262
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/second
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: balanced-393-full-exterior
+          run-id: 49133562262
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/second
+      - uses: actions/download-artifact@v4
+        with:
+          name: closed-393-outside-9-32
+          run-id: 49139314805
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/outside
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: outside-signs-393-*
+          run-id: 49139314805
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/marks
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: trimmed-signs-393-*
+          run-id: 49142145579
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/trimmed
+      - uses: actions/download-artifact@v4
+        with:
+          name: sharper-stitched-393
+          run-id: 49142145579
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/stitched
+      - uses: actions/download-artifact@v4
+        with:
+          name: enclosed-393-eighths
+          run-id: 49159240939
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/eighths
+      - uses: actions/download-artifact@v4
+        with:
+          name: knot-190-physical
+          run-id: 49165907828
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/revised
+      - uses: actions/download-artifact@v4
+        with:
+          name: twenty-three-actual-intervals
+          run-id: 49139314878
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/pilot
+      - uses: actions/download-artifact@v4
+        with:
+          name: two-cartesian-collars-393
+          run-id: 49172850878
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/pair
+      - uses: actions/download-artifact@v4
+        with:
+          name: closed-393-159-more
+          run-id: 49169553207
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/latest
+      - uses: actions/download-artifact@v4
+        with:
+          name: both-changes-enclosed
+          run-id: 49174665263
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/clear
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: entire-polar-393-transfer
+          run-id: 49068234558
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/collar
+      - uses: actions/download-artifact@v4
+        with:
+          name: earlier-393-weight
+          run-id: 49183305937
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/budget
+      - name: Enclose all time blocks on the remaining exterior
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          cd "$RUNNER_TEMP/data"
+          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cp ../compiled/native393.py native393.py
+          cp ../eighths/collect.py collect.py
+          cp ../budget/closed-contact.json closed-contact.json
+          python - <<'WRITE'
+          from pathlib import Path
+          import hashlib
+          p=Path('../eighths/refine.py')
+          r=p.read_text().rstrip()+'\n'
+          assert hashlib.sha256(r.encode()).hexdigest()=='2bf9c6ad9af7f686630a59e577c42141101aeb96e2711dceae6a499495336bf5'
+          r=r.replace('set(todo)|set(anchors)|','set(todo)|')
+          r=r.replace('np.minimum(C,threshold).reshape','np.where(C>=threshold-4e-16,-np.inf,C).reshape')
+          r=r[:r.index('                # Lower bound against the original')]+r'''                kappa=norm3(corr)+errG+2.e-13
+                          assert np.max(kappa)<.65
+                          rel=top3(V)-threshold-eta-2.e-17
+                          lower=(threshold+np.minimum(rel/(1.+kappa),rel/(1.-kappa)))*1.e9-1.e-7
+                          scl=((1.-u)*qnum[it]+u*qnum[it+1])/K
+                          a=np.minimum(np.arange(33)//4,7)
+                          v=(u-u[a*4])/(u[a*4+4]-u[a*4])
+                          tiny=((1.-v)*fine[8*it+a]+v*fine[8*it+a+1])/K
+                          score=(1.+tiny[:,None,None])*lower+sig*1.e9*tiny[:,None,None]-1.e-7
+                          if disk or not (it in changed or any(k-3<=it<k+3 for k in fields)) or l>=geometry['cut']:
+                              at=tuple(map(int,np.unravel_index(score.argmax(),score.shape)))
+                              k,r0,h=at
+                              witnesses.append([float(score[at]),disk,i,it,si,k,r0,h,float(rr[r0].mid()),float(u[k]),NR,float(lower[at])])
+          '''+r[r.index("            rec['proof'][it]=list(zip(*answers"):]
+          pilot=Path('../pilot/fifteen.py').read_text().rstrip()+'\n'
+          assert hashlib.sha256(pilot.encode()).hexdigest()=='eca8c6f0062c829a0cb37872ce1937fca23479c7a4bb2b7353e1927f574e0b10'
+          b=pilot[pilot.index('def cap_maps('):pilot.index('def analytic_degree(')]
+          assert 'return zs,float(np.max(abs(aff)))' in b
+          b=b.replace('24,','len(aff),')
+          r=r[:r.index('def cap_maps(')]+b+r[r.index('def analytic_degree('):]
+          r=r[:r.index('            ep=np.empty((393,6,NR+1,58))')]+r'''            ks=sorted(set(todo)|{t+1 for t in todo})
+                      ep=np.empty((len(ks),6,NR+1,58));ee=0.
+                      for sl in range(3):
+                          ix=np.flatnonzero(es[ks]==sl)
+                          if not len(ix):continue
+                          V=end[np.asarray(ks)[ix]].T
+                          ep[ix]=splitdot(A[sl],V).transpose(3,0,1,2)
+                          ee=max(ee,float((AE[sl]@abs(V)+1.7e-15*(abs(A[sl])@abs(V))+1.e-28).sum(2).max()))
+                      assert abs(ep).sum(-1).max()<32.
+                      vals,amp=cap_maps(rr,mid,rk,book,data,ns,[z[ks] for z in kfields],aff[ks],ep)
+                      C=dict(zip(ks,vals,strict=True))
+                      extra=amp*(ee+32*3.e-15)+4.e-15
+          '''+r[r.index('        else:\n            assert l>=native[jm]'):]
+          r=r.replace('if disk:ef=max(ef,1.7e-12)','if disk:ef+=extra')
+          assert 'if disk:ef+=extra' in r
+          r=r[:r.index('rows,selected=choose()')]+r'''def read_claim(path,digest):
+              p=Path(path)
+              assert sha(p)==digest
+              return json.loads(p.read_text())
+          proof=read_claim('../eighths/fine-clock.json','b228a21de20e066028e9e413d3f0b2c125e0ae58ab0c8a8cc9ce8aa87ef5d920')
+          price=read_claim('../revised/corrected-exterior.json','cded0bcd936bf948a934145dcaf94444968ca243881de1462c8f0fd95028eb52')
+          local=read_claim('../revised/closed-contact.json',price['source'])
+          geometry=read_claim('../revised/radial-geometry.json',price['geometry'])
+          assert local['source']==geometry['source']
+          newclaims=read_claim('../pair/both-changes.json','170719aa34cf7a3b55a499df5f077af6b6bb59ff4e7b9a0f028e89949383bb2f')
+          latest=read_claim('../latest/merged-clock.json','e053da8b627bf65364c200ed1fa5250c3b7554a36439afc80ac7eafc067f86d1')
+          assert newclaims['choice']==[175,225]
+          fields={190:local}
+          for center in (175,225):
+              dig=newclaims['claims'][str(center)][2]
+              loc=next(f for f in Path('../pair').rglob('closed-contact.json') if sha(f)==dig)
+              fields[center]=read_claim(loc,dig)
+              assert fields[center]['rows'][-1][1]==geometry['cut']
+          price=read_claim('../clear/revised-outer.json','04706d21de82369b67efe9be572e4add36fa7cc7503ff98160ce3ad1c68fea4a')
+          recent={(d,i,int(t)):ans for d,i,r,p in price['pressure'] for t,ans in p.items()}
+          assert len(recent)==180
+          price=read_claim('../budget/revised-outer.json','60b123775d7134e45d3e2147e3fcedf90cb7c3d0695229c2f5bffc008208d1a9')
+          extended={(d,i,int(t)):ans for d,i,r,p in price['pressure'] for t,ans in p.items()}
+          assert sha('closed-contact.json')==price['collar']
+          freshlocal=json.loads(Path('closed-contact.json').read_text())
+          assert freshlocal['rows'][-1][1]==geometry['cut'] and freshlocal['source']==local['source']
+          changed={186,187}
+          print('EARLIER_WEIGHT',freshlocal['table'],flush=True)
+          rows,first=choose()
+          for cell in rows.values():
+              cell['todo']=[]
+              cell['aim']={}
+          earlier={(d,i,int(t)):ans for d,i,r,p in proof['pressure'] for t,ans in p.items()}
+          assert set(earlier)==set(first)
+          added={(d,i,int(t)):ans for d,i,r,p in latest['pressure'] for t,ans in p.items()}
+          assert len(added)==159
+          old=[p for g in price['table'] for p in g]
+          fine=np.array(price['full']['qnum'],dtype=np.int64)
+          def cells(j):
+              t,h=divmod(j,8)
+              if t<0 or t>=392 or 9<=t<32:return []
+              g=[]
+              center=next((k for k in fields if k-3<=t<k+3),None)
+              if t in changed:
+                  center=190
+                  g.append((*freshlocal['table'][t-186],None))
+              elif center is not None:g.append((*fields[center]['table'][t-center+3],None))
+              for (d,i),r in rows.items():
+                  if center is not None and not d and r['r'][1]<=geometry['cut']:continue
+                  assert not r.get('extra',0.)
+                  x,y=r['signed'][t];key=d,i,t
+                  if key in earlier:
+                      u,v=earlier[key][h];x=min(x,u);y=min(y,v)
+                  if key in added:
+                      u,v=added[key][h];x=min(x,u);y=min(y,v)
+                  if key in recent:
+                      u,v=recent[key][h];x=min(x,u);y=min(y,v)
+                  if key in extended:
+                      u,v=extended[key][h];x=min(x,u);y=min(y,v)
+                  g.append((x,y,key))
+              assert [max(x) for x in list(zip(*g))[:2]]==old[j]
+              return g
+          for t in changed:
+              for j in range(t*8,t*8+8):cells(j)
+          lookup=lru_cache(maxsize=260)(cells)
+          def proposals(T):
+              candidates={}
+              for k in range(392*8+1):
+                  a,b=[max(v) for v in zip(*old[max(k-1,0):k+1])]
+                  fixed=k in (0,392*8,9*8)
+                  if (max(a,b) if fixed else .5*(a+b))<=T:continue
+                  g=lookup(k-1)+lookup(k)
+                  lo=hi=0.
+                  if not fixed:
+                      lo=max([-.4]+[x-T for x,y,key in g if key is None])
+                      hi=min([ .4]+[T-y for x,y,key in g if key is None])
+                      if lo>hi:continue
+                      feasible=[(max(x-T,lo),min(T-y,hi)) for x,y,key in g if key is not None and x+y<=2*T and x-T<=hi and T-y>=lo]
+                      L=sorted(x for x,y in feasible);R=sorted(y for x,y in feasible)
+                      def score(q):return bisect_left(R,q)-bisect_right(L,q),abs(q-.5*(a-b)),abs(q)
+                      u=min([lo,hi,min(hi,max(lo,(a-b)*.5)),*L,*R],key=score)
+                  else:u=0.
+                  for x,y,key in g:
+                      if key is None or max(x-u,y+u)<T+1.e-10:continue
+                      target=candidates.setdefault(key,[1.8,1.8])
+                      target[0]=max(.60,min(target[0],T+u-.012))
+                      target[1]=max(.60,min(target[1],T-u-.012))
+              return candidates
+          picked={}
+          for T in [1.02216,1.0217,1.021,1.0204,1.0198]:
+              cand=proposals(T-.00001)
+              for key,pair in cand.items():
+                  if len(picked)<120 or key in picked:
+                      picked[key]=[min(a,b) for a,b in zip(pair,picked.get(key,pair))]
+              print('NEW_CONFLICTS',T,len(cand),len(picked),sum(d for d,i,j in picked),flush=True)
+              if len(picked)==120:break
+          print('FIRST_PRESSURE',list(picked.items())[:12],flush=True)
+          lookup.cache_clear()
+          for d,i,t in picked:
+              r=rows[d,i];r['todo'].append((t,0));r.setdefault('aim',{})[t]=picked[d,i,t]
+          witnesses=[];levels={}
+          assert 1<=len(picked)<=120 and sum(len(cell['todo']) for cell in rows.values())==len(picked)
+          results=[]
+          for chart in (0,1):
+              res=run(rows,chart,0)
+              results.extend(res)
+              f=Path('continuation-%d.json'%chart)
+              f.write_text(json.dumps(dict(patch=res,witness=witnesses),separators=(',',':'),allow_nan=False)+'\n')
+              print('PART_SAVED',chart,len(res),sha(f),flush=True)
+          print('OUTSIDE_DIRECT',sorted(witnesses,reverse=True)[:8],flush=True)
+          fresh={(d,i,int(t)):ans for d,i,r,p in results for t,ans in p.items()}
+          assert set(fresh)==set(picked)
+          table=[[line[:] for line in old[t*8:t*8+8]] for t in range(392)]
+          todo=sorted({j for d,i,t in fresh for j in range(8*t,8*t+8)})
+          for j in todo:
+              t,h=divmod(j,8)
+              p=[[],[]]
+              for x,y,key in cells(j):
+                  a,b=fresh[key][h] if key in fresh else (x,y)
+                  for z,c in enumerate((min(x,a),min(y,b))):p[z].append((c,key))
+              table[t][h]=[max(v for v,k in line) for line in p]
+          flat=[[F(x),F(y)] if t<9 or t>=32 else [F(0),F(0)] for t,g in enumerate(table) for x,y in g]
+          sol=solve(flat)
+          print('NEW_CLOCK',sol['upper'],sol['count'],sol['maxnum'],flush=True)
+          print('FIRST_NEW_END',table[32][0],sol['qnum'][256],flush=True)
+          def scores(k):
+              a,b=[max(v) for v in zip(*flat[max(k-1,0):k+1])]
+              cost=max(a,b) if k in (0,392*8,9*8) else D*(a+b)/(2*D+b-a)
+              return float(cost),k,float(a),float(b)
+          limits=sorted([scores(k) for k in range(len(flat)+1)],reverse=True)
+          seen=set()
+          for m,j,x,y in limits:
+              if j//8 in seen:continue
+              seen.add(j//8)
+              track=[[],[]]
+              for k in (j-1,j):
+                  for a,b,key in cells(k):
+                      u,v=fresh[key][k%8] if key in fresh else (a,b)
+                      for i,c in enumerate([min(u,a),min(v,b)]):
+                          track[i].append((c,k,str(key)))
+              print('SIGN_JUNCTION',m,j,[max(g) for g in track],flush=True)
+              if len(seen)>=12:break
+          after=[]
+          for _,d,i,t,si,j,r0,h,radius,u,NR,raw in witnesses:
+              g=min(j//4,7)
+              a,b=sol['qnum'][8*t+g:8*t+g+2]
+              u0,u1=[.5*(1-math.cos(math.pi*x/8)) for x in (g,g+1)]
+              f=(u-u0)/(u1-u0)
+              q=((1.-f)*a+f*b)/K
+              value=(1.+q)*raw+(-1,1)[si]*D*q-1.e-7
+              after.append([value,d,i,t,si,j,r0,h,radius,u,NR,raw])
+          print('FRESH_LOWER',sorted(after,reverse=True)[:5],flush=True)
+          p=Path('revised-outer.json')
+          p.write_text(json.dumps(dict(collar=sha('closed-contact.json'),table=table,pressure=results,witness=witnesses,after=after,full=sol),separators=(',',':'),allow_nan=False)+'\n')
+          print('MERGE_COMPLETE',sha(p),flush=True)'''
+          r=r.replace('9*8<=k<=32*8','9*8<=k<32*8')
+          r=r.replace('ef+=1.6e-14','ef+=2.3e-15').replace('Y=(coeff.reshape(6,-1,129)@Q)','Y=splitdot(coeff.reshape(6,-1,129),Q)')
+          assert '9*8<=k<32*8' in r and 'Y=splitdot(coeff.reshape(6,-1,129),Q)' in r
+          compile(r,'resolve.py','exec')
+          Path('resolve.py').write_text(r)
+          WRITE
+          python -m py_compile resolve.py collect.py
+          python -u resolve.py &
+          child=$!
+          while kill -0 "$child" 2>/dev/null; do
+            for j in $(seq 1 250); do
+              if ! kill -0 "$child" 2>/dev/null; then break; fi
+              sleep 9
+            done
+            if kill -0 "$child" 2>/dev/null; then
+              (
+                cd "$RUNNER_TEMP/readout-repo"
+                until git pull --rebase origin main; do sleep 10; done
+                git diff --exit-code 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6 origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+                echo "READ_HEAD $(git rev-parse origin/main)"
+              )
+            fi
+          done
+          wait "$child"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: remaining-393-pressure
+          path: |
+            ${{ runner.temp }}/data/closed-contact.json
+            ${{ runner.temp }}/data/revised-outer.json
+            ${{ runner.temp }}/data/continuation-*.json
+            ${{ runner.temp }}/data/resolve.py
+            ${{ runner.temp }}/data/collect.py
