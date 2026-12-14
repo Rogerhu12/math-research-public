@@ -65,17 +65,18 @@ function certify([id,p,R,D]){
  return {id,R,D,K:Number(K)/1.e32,low}
 }
 function mode(p,N) {
- const h=Math.PI/(2*N),k=p.reduce((a,b,i)=>a+(2*i+2)*b,1)
+ const dt=Math.PI/(2*N),h=1.e-5,k=p.reduce((a,b,i)=>a+(2*i+2)*b,1)
  function jet(t){let a=t;for(let i=0;i<p.length;i++)a+=p[i]*Math.sin((2*i+2)*t);return [Math.cos(a),Math.sin(a)]}
  function rhs(t,y){let [c,s]=jet(t),[r,z,u,w]=y,f=(4*w-3*c*u/s)/r;return [c,s,s*f,c*f]}
  function add(y,v,h){return y.map((x,i)=>x+h*v[i])}
  let y=[h-k*k*h**3/6,k*h*h/2,2*k*h**3/3,h*h]
  let g=0,max
- for(let i=1;i<N;i++){
-   let t=i*h,a=rhs(t,y),b=rhs(t+h/2,add(y,a,h/2)),c=rhs(t+h/2,add(y,b,h/2)),d=rhs(t+h,add(y,c,h))
+ for(let t=h;t<Math.PI/2;){
+   let h=Math.min(dt,.02*t,Math.PI/2-t),a=rhs(t,y),b=rhs(t+h/2,add(y,a,h/2)),c=rhs(t+h/2,add(y,b,h/2)),d=rhs(t+h,add(y,c,h))
    y=y.map((x,j)=>x+h*(a[j]+2*b[j]+2*c[j]+d[j])/6)
    let amp=Math.hypot(y[2],y[3])
    if(amp>g){g=amp;max={t:t+h,...{r:y[0],drop:y[1],u:y[2],w:y[3]}}}
+   t+=h
  }
  return {k,g,max,r:y[0],H:y[1],u:y[2],w:y[3]}
 }

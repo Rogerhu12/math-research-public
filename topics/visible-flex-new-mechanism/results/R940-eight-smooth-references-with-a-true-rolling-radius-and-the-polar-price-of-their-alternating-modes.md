@@ -41,13 +41,13 @@ Indeed the angular strain vanishes by cancellation and the meridian strain by th
 
 ## Numerical selection only
 
-In the program the mode solve uses floating-point Runge–Kutta shooting with 1024 and 4096 steps from the leading regular expansion, followed by four scalar secant-slope corrections in $p_1$. Let $g$ be the largest sampled $\sqrt{u^2+w^2}$. Two examples from the fine solves are
+In the program the mode solve uses floating-point Runge–Kutta shooting with maximum step sizes $\pi/2048$ and $\pi/8192$ starting at $t=10^{-5}$ from the leading regular expansion and restricting each step also to $.02t$, followed by four scalar secant-slope corrections in $p_1$. Let $g$ be the largest sampled $\sqrt{u^2+w^2}$. Two examples from the fine solves are
 
 | Input | $p_1$ | $t$ at peak | $g$ | $\alpha'(0)$ | $4g/D^2$ using the diameter upper bound |
 |---:|---:|---:|---:|---:|---:|
-| 3 | .06357942114 | .927675 | .988492 | 1.098425 | .9263 |
-| 7 | .08803996908 | .997471 | 1.254774 | .965453 | 1.1646 |
+| 3 | .06357942114 | .927787 | .996319 | 1.098425 | .9337 |
+| 7 | .08803996908 | .997583 | 1.264708 | .965453 | 1.1738 |
 
-For input 7 the polar anisotropy predicted by the linear model at marker difference $.3D$ is $.3D/g\simeq .4964$. Both predicted rates remain positive. Input 1 has larger gain but a polar mean near $.240$, and the same extrapolation would reverse the smaller rate. This motivates taking account of both signs of the polar margin when raising amplitude.
+For input 7 the polar anisotropy predicted by the linear model at marker difference $.3D$ is $.3D/g\simeq .4924$. Both predicted rates remain positive. Input 1 has larger gain but a polar mean near $.240$, and the same extrapolation would reverse the smaller rate. This motivates taking account of both signs of the polar margin when raising amplitude.
 
-These shooting values are numerical evidence. Neither a nonlinear embedding at that amplitude nor an exact resonance in a given parameter window is certified here. The rolling proof applies only to the unperturbed rotational references.
+These shooting values are numerical evidence. The first implementation took a first step as large as the starting radius. At the regular singular point this biased the amplitude down by about $0.8$ percent on input 7 even under uniform mesh refinement. The relative step restriction above corrects the numerical estimate. The [interval proof for input 7](R940-an-exact-alternating-resonance-in-the-seventh-rolling-window-with-polar-gain-above-12647.md) establishes a true resonance and a lower bound at a fixed latitude separately. No nonlinear embedding at that amplitude is certified here. The rolling proof applies only to the unperturbed rotational references.
