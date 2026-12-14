@@ -1,0 +1,375 @@
+name: Evaluate high pressure corrections in the same angular cells as the measured products
+on:
+  push:
+    branches: [larger-6b811939-physical-1049]
+    paths: ['.github/workflows/larger-6b811939-sharpen-the-old-central-products-by-matching-the-pressure-and-high-angle-cells.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  spherical:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1]
+      max-parallel: 3
+    runs-on: ubuntu-latest
+    timeout-minutes: 44
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      WORD: '0'
+      SECTION: ${{ matrix.part }}
+      PART: waist
+      ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
+      LAST_READ: 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+      OPENBLAS_NUM_THREADS: '3'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Partial pull, compare all three rules, and restore exact source
+        shell: bash
+        run: |
+          set -euo pipefail
+          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+          GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf '%s' "x-access-token:$GH_TOKEN" | base64 -w0)"
+          export GIT_CONFIG_VALUE_0
+          git clone --quiet --depth=32 --filter=blob:none --sparse --no-checkout "https://github.com/$GITHUB_REPOSITORY.git" source
+          python - <<'PY'
+          import hashlib,json,os,pathlib,subprocess
+          from base64 import b64decode
+          from urllib.request import Request,urlopen
+          def fetch(oid):
+              req=Request("https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/git/blobs/"+oid,
+                          headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              with urlopen(req,timeout=60) as f: obj=json.load(f)
+              assert 0<obj["size"]<100000,(oid,obj["size"])
+              raw=b64decode(obj["content"])
+              assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==oid
+              return raw
+          rules={"README.md":"6ca87415936647a893e6ea85735f96498077e27f","topics/visible-flex-larger-amplitude/README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          rules["README.md"]="aaab1fabd751117ca136844e2163e6442ee15917"
+          pathlib.Path("rules.json").write_text(json.dumps(rules))
+          pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
+          PY
+          python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
+          import json
+          for path in json.load(open("rules.json")): print("/"+path)
+          PY
+          git -C source checkout --quiet main
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin "$(cat old-read)"
+          cat > read_rules.py <<'PY'
+          import datetime,json,pathlib,subprocess
+          def git(*a): return subprocess.check_output(["git","-C","source",*a],text=True).strip()
+          old=pathlib.Path("old-read").read_text().strip()
+          git("pull","--quiet","--rebase","origin","main")
+          new=git("rev-parse","HEAD")
+          rules=json.load(open("rules.json"))
+          for path,expected in rules.items():
+              actual=git("rev-parse",new+":"+path)
+              diff=git("diff",old,new,"--",path)
+              if diff: print(diff,flush=True)
+              assert actual==git("rev-parse",old+":"+path) and actual.startswith(expected),(path,actual,expected)
+          print("native-read",datetime.datetime.now(datetime.UTC).isoformat(),new,"three-rule-comparison",flush=True)
+          pathlib.Path("old-read").write_text(new+"\n")
+          PY
+          python read_rules.py
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin a1c4f270894a104e87c19379f30bddcac8bb375f
+          git -C source show a1c4f270894a104e87c19379f30bddcac8bb375f:topics/visible-flex-larger-amplitude/scripts/r1600/directed_geometry.py > directed_geometry.py
+          test "$(git hash-object directed_geometry.py)" = "599883ee447ad5cc1875674d2ee712b32bc98396"
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 535e5befde9951b516aec5aa8d0aaa277bb2fe8c
+          git -C source show 535e5befde9951b516aec5aa8d0aaa277bb2fe8c:topics/visible-flex-larger-amplitude/scripts/r1736/selected-endpoint-certificate.json > selected.json
+          test "$(git hash-object selected.json)" = "955068b2feaae8c500e1cb375d900f0c0fdadb8d"
+          python - <<'PY'
+          import pathlib,json
+          pathlib.Path("actual_endpoints.py").write_text(json.loads(pathlib.Path("selected.json").read_text())["actual_endpoints.py"])
+          PY
+      - name: Prepare the physical solver
+        shell: bash
+        run: |
+          set -eu
+          cat > coupled.py <<'POLAR'
+          import numpy as np, os,time,hashlib,json,math,io
+          from pathlib import Path
+          from numpy.polynomial import Chebyshev
+          import zipfile,urllib.request
+          from types import SimpleNamespace
+          def get_file(which,sha):
+              for pause in (7,23,47,None):
+                  try:return original_file(which,sha)
+                  except (OSError,TimeoutError):
+                      if pause is None:raise
+                      time.sleep(pause)
+          def original_file(which,sha):
+              req=urllib.request.Request("https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/%d/zip"%which,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"]})
+              class RemoveAuth(urllib.request.HTTPRedirectHandler):
+                  def redirect_request(self,*a,**k):
+                      r=super().redirect_request(*a,**k)
+                      if r:r.remove_header("Authorization")
+                      return r
+              import http.client,re
+              opener=urllib.request.build_opener(RemoveAuth())
+              data=bytearray();size=None
+              loc=None;retries=0;chunk=16*1024*1024
+              while size is None or len(data)<size:
+                  start=len(data)
+                  try:
+                      if loc is None:
+                          first=opener.open(req,timeout=120)
+                          loc=first.geturl()
+                          if first.status==200 and first.headers.get("Content-Length"):
+                              total=int(first.headers['Content-Length'])
+                              if size is not None:assert size==total
+                              size=total
+                          if start or (size is not None and size>chunk):first.close()
+                          else:
+                              with first:data.extend(first.read())
+                              size=len(data)
+                              break
+                      end=min(start+chunk,size if size is not None else start+chunk)-1
+                      sub=urllib.request.Request(loc,headers={'Range':'bytes=%d-%d'%(start,end)})
+                      with opener.open(sub,timeout=120) as reply:
+                          if reply.status==206:
+                              h=re.fullmatch(r'bytes (\d+)-(\d+)/(\d+)',reply.headers['Content-Range'])
+                              assert h and int(h[1])==start and int(h[2])<=end
+                              if size is not None:assert int(h[3])==size
+                              size=int(h[3])
+                              block=reply.read()
+                              if len(block)!=int(h[2])-start+1:raise OSError('short range')
+                              data.extend(block)
+                          else:
+                              assert reply.status==200
+                              whole=reply.read()
+                              if size is not None and len(whole)!=size:raise OSError('bad whole')
+                              data=bytearray(whole);size=len(data)
+                      retries=0
+                  except (OSError,http.client.HTTPException,TimeoutError):
+                      retries+=1;loc=None
+                      print('RETRY_FILE_RANGE',which,start,retries,flush=True)
+                      if retries>=5:raise OSError('archive transfer failed') from None
+                      time.sleep(2**retries)
+              assert hashlib.sha256(data).hexdigest()==sha
+              return zipfile.ZipFile(io.BytesIO(data))
+          
+          from fractions import Fraction as Rat
+          from scipy.sparse import csr_matrix
+          def read(pack,name,h):
+              data=pack.read(next(u for u in pack.namelist() if u.endswith(name)))
+              assert hashlib.sha256(data).hexdigest()==h
+              return data
+          def npz(*a):
+              with np.load(io.BytesIO(read(*a))) as z:return {k:z[k].copy() for k in z.files}
+          q0=npz(get_file(16711787753,'bfaacef33f559eb380c1c76e54f795a5791637c3b0cfdd51426a0c38faaba129'),'two-arc-choice.npz','30dca046b6fda0f133603a670b16ba8ef6ce55cc5a553fd79375d59b776d7cf1')
+          pack=get_file(16711594587,'51714d3c5490a610356ea1294cad0e5b1bad6c8e8028f21962abde439f196046')
+          d1=npz(pack,'anchored-1.npz','f7f584898c69c312a226cbea804fb08b5ef354f6fda3373fb5e17b5310f912f5')
+          d2=npz(pack,'anchored-2.npz','706148034898b8d51d1f3a91ac30494c31d81d5e9cce6f1583b8a829f7d6292a')
+          x=q0['x'];q=q0['q']
+          def extraction(grid,left,right):
+              g=list(map(Rat,grid))
+              t=[g[0]]*3+g+[g[-1]]*3
+              n=len(g)+2
+              def edge(M,mode,h,w):
+                  if mode==2:return M
+                  if mode is None:return M[3:]
+                  M=M.copy()
+                  if mode==0:
+                      M[1]+=M[0]
+                      return M[1:]
+                  M[2]+=M[1]*h/(2*h+w)
+                  return M[2:]
+              def project(M):
+                  M=edge(M,left,g[1]-g[0],g[2]-g[1])
+                  M=edge(M[::-1],right,g[-1]-g[-2],g[-2]-g[-3])[::-1]
+                  assert min(M)>=0 and sum(M)<=1
+                  return [float(z) for z in M]
+              def at(i,s):
+                  a,b=g[i:i+2];j=i+3;r=a if not s else b
+                  N={j:Rat(1)}
+                  for d in [1,2]:
+                      T={}
+                      for k,v in N.items():
+                          f=(r-t[k])/(t[k+d]-t[k])
+                          T[k-1]=T.get(k-1,0)+(1-f)*v
+                          T[k]=T.get(k,0)+f*v
+                      N=T
+                  M=[[Rat(0)]*n for _ in range(2)]
+                  for k,v in N.items():
+                      for h,z in enumerate([r,r+(a-b if s else b-a)]):
+                          f=(z-t[k])/(t[k+3]-t[k])
+                          M[h][k-1]+=(1-f)*v
+                          M[h][k]+=f*v
+                  return [project(m) for m in M]
+              return csr_matrix(np.array([at(i,0)+at(i,1)[::-1] for i in range(len(g)-1)]).reshape(4*(len(g)-1),-1))
+          def basis(i,extra=False):
+              return extraction(x,int(i==2),2 if extra else None),extraction(q,int(i==1),int(i==0))
+          op=[basis(i) for i in range(4)]
+          fit=[basis(i,True) for i in range(3)]
+          cuts=np.cumsum([P.shape[1]*Q.shape[1] for P,Q in op])
+          def net(pair,z):
+              P,Q=pair
+              M=P@z.reshape(P.shape[1],Q.shape[1])@Q.T
+              return M.reshape(len(x)-1,4,len(q)-1,4).transpose(0,2,1,3)
+          a=np.array([1.,3.,3.,1.]);b=np.array([1.,6.,15.,20.,15.,6.,1.])
+          Q3=np.outer(a,a);Q6=np.outer(b,b)
+          def multiply(A,B):
+              T=np.zeros((*A.shape[:-2],7,7))
+              AA=A*Q3;BB=B*Q3
+              for j in range(4):
+                  for k in range(4):T[...,j:j+4,k:k+4]+=AA[...,j,k,None,None]*BB
+              return T/Q6
+          def position(i,z):
+              assert len(z)==cuts[-1]
+              v=np.split(z,cuts[:-1])
+              h=net(op[3],v[-1])
+              Z=[state['n%d'%j][i] for j in range(3)]
+              M=max(np.max(abs(y)) for y in Z)
+              e=2.e-12*(1.+abs(z).max())*(1.+M)
+              C=np.stack([multiply(h,net(fit[j],Z[j]))+multiply(np.ones_like(h),net(op[j],v[j])) for j in range(3)],axis=-1)
+              return C,e
+          from flint import arb,ctx
+          from functools import lru_cache
+          ctx.prec=640
+          class o:
+              @staticmethod
+              def q(v):
+                  a,b=float(v).as_integer_ratio()
+                  return arb(a)/b
+              @staticmethod
+              @lru_cache(maxsize=20)
+              def phase_list(n):
+                  return [(arb.pi()*j/n).cos() for j in range(2*n)]
+              @staticmethod
+              def cosine(i,n):return o.phase_list(n)[i%(2*n)]
+          from math import factorial
+          section=int(os.environ['SECTION'])-1
+          index=36+section//2
+          catalog={}
+          ts=q0['t']
+          moves=get_file(16712929726,'fdf55193ab73998b9d5f770f72b83814ee0dab643f64815d2df2d5acc2a1c515')
+          parts=[]
+          for j,h in enumerate(["954495ffddb0c659133e58e6cb3b763a7171d5a4466ec3edecc53d48264a80b6","8037f9272e9cf38a99363dc34f306443b12973b99b766c67ef3826ed943eb35e","78606d57cff034352e72b8d16fed10e23e018c0cc80cb07d64633343a54e3c93","3d7dac06105013c72d055054da9dfea3a5cd54f63215877047d8048be4423992"],1):
+              z=npz(moves,'slices-%02d.npz'%(j*6),h)
+              assert np.array_equal(z['dh'],d2['dh']) and np.array_equal(z['t'],ts[j*6-6:j*6])
+              parts.append(z['dm'])
+          d3=dict(dh=d2['dh'],dm=np.concatenate(parts))
+          state=q0
+          assert np.max(abs(q/q[-1]-np.arange(73)/72.))<1.e-14
+          charge_table={}
+          for i,t in enumerate(ts):
+              A,e=position(i+1,q0['moving'][i]+d3['dm'][i])
+              assert e<2.e-10
+              X=np.linalg.norm(np.diff(A,axis=2),axis=-1).max((2,3))*6/np.diff(x)[:,None]
+              Y=np.linalg.norm(np.diff(A,axis=3),axis=-1).max((2,3))*6/np.diff(q)[None,:]
+              charge_table[t]=np.hypot(X,Y)+.00001
+          ff=npz(get_file(16703071250,'0d810104e89cb3451326d0d8d31f7ceb71b1f15471e649c06bf77d8d85ecc329'),'coupled-state.npz','649fa421cd81e72ebddd0dee96a6a2245f5a696d9235db3c8534946b54a562b5')
+          other=npz(get_file(16688512216,'f8756a8fa5e00b03a3168aaacaf43995f550969531cc54746e40c9fcf868b8b2'),'second-state.npz','47f1a417c9905f0b509453bbe97665faaf8697cfb0d022cad9c4587bfdc1a543')
+          assert all(np.array_equal(ff[k],other[k]) for k in ('cfg','xk','yk'))
+          assert np.array_equal(ff['combined'][-1],other['values'][24])
+          def dmatrix(n):
+              m=np.array([[float(o.cosine(i*j,n)) for j in range(n+1)] for i in range(n+1)])
+              m[:,[0,-1]]*=.5
+              m[[0,-1]]*=.5
+              return m*(2./n)
+          def high_charge(Z):
+              n=len(Z)-1
+              knots=ff['xk'];nx,ny,L=[1229,768,92]
+              M=np.searchsorted(knots,x[-1],side='right')+6
+              assert M<nx and len(knots)==nx+1
+              A=Z.reshape(n+1,nx+ny+7,3,L)[:,:M].copy()
+              A[:,0,:2]=A[:,1,:2]
+              A[:,0,2]=0.
+              A[:,1,2]=A[:,2,2]*knots[1]/(knots[1]+knots[2])
+              H=np.r_[[knots[0]]*5,knots]
+              l=H[1:M];r=H[6:M+5]
+              h=r-l
+              assert np.min(h)>1.e-6 and abs(A).max()<.0001
+              D=5.*np.diff(A,axis=1)/h[None,:,None,None]
+              F=A*(np.arange(L)[None,:]*2.+np.array([1.,1.,0.])[:,None])
+              Q=dmatrix(n)
+              nangle=576;ntime=6*n
+              lift=np.array([[float(o.cosine(i*j,ntime)) for i in range(n+1)] for j in range(ntime+1)])
+              cosine=np.array([[float(o.cosine(m*i,2*nangle)) for i in range(nangle+1)] for m in range(184)])
+              sine=np.array([[float(o.cosine(nangle-m*i,2*nangle)) for i in range(nangle+1)] for m in range(184)])
+              assert o.q(1.071)*o.cosine(183,4*nangle)*o.cosine(n,2*ntime)>1
+              def sums(T,derivative):
+                  coeffs=(Q@T.reshape(n+1,-1)).reshape(T.shape)
+                  err=(abs(Q)@abs(T.reshape(n+1,-1))).reshape(T.shape).sum((0,3))
+                  assert err.max()<1.
+                  peak=[];local=[]
+                  for j in range(0,T.shape[1],16):
+                      block=coeffs[:,j:j+16]
+                      span=block.shape[1]
+                      frames=(lift@block.reshape(n+1,-1)).reshape(ntime+1,span,3,L)
+                      mass=np.zeros((ntime+1,span,nangle+1))
+                      for g in range(3):
+                          frequencies=np.arange(L)*2+int(g!=2)
+                          trig=sine if (g==1)^derivative else cosine
+                          values=(frames[:,:,g,:].reshape(-1,L)@trig[frequencies]).reshape(mass.shape)
+                          mass+=values**2
+                      maxima=np.sqrt(mass.max(0))
+                      peak.extend(maxima.max(axis=1))
+                      local.extend(np.stack([maxima[:,8*i:8*i+9].max(1) for i in range(72)],axis=1))
+                  sampled=1.071*(np.array(peak)+1.e-8)
+                  absolute=np.linalg.norm(abs(coeffs).sum((0,3)),axis=1)+1.e-8
+                  print('DIRECT_HIGH_CHARGE',derivative,float(absolute.max()),float(sampled.max()),flush=True)
+                  limit=np.minimum(sampled,absolute)
+                  return np.minimum(limit[:,None],1.036*(np.array(local)+1.e-8)+.032*limit[:,None]+1.e-8)
+              P=sums(D,False);R=sums(F,True)
+              return H,M,P,R
+          def upper(l,r):
+              H,M,P,R=high
+              a=float(l)-1.e-13;b=float(r)+1.e-13
+              ax=P[(H[1:M]<=b)&(H[6:M+5]>=a)].max(axis=0)
+              aq=R[(H[:M]<=b)&(H[6:6+M]>=a)].max(axis=0)
+              return np.hypot(ax,aq)+1.e-8
+          out=[]
+          archives=[[16722050472,"42122571faee41dba9832ec5d173ddaf55c3c0ae3f711e81336b3c79202d90c8","7cbb39bfec9e6d44d3d6c9f0f15d3cb32dd7c7e302a28cbc2afe54578fe04ccc"],[16721392337,"06a1b8d39bede6105c8ffa69836528e569df2cc5ce9d564778d14d1aabb8373c","5086937e4f7d1405f83c4c373cd060aae087de33198a1c659e2bf240eee1f183"],[16721474598,"4778b8b935a2a45bcc4fd42596cc600e468d77a91824fb216da0c7fcd922bd4e","67a753dcfc2fdc45f8934fd6ec4e4a185b1106f01e93caaaa5e4475c19370c56"],[16721542717,"b9519708ac3791685e9c7ed6941b33347b35ae338a80c124d87a6bae45123a2b","243046b1f268ed294ea87e8b7902550373cc710404e825ab90025978ba7afa8e"]]
+          for index in (36,37):
+              times=[t for t in ts if index-36<=t<=index-35]
+              high=high_charge(ff['combined'] if index==36 else other['values'][24:41])
+              priced=[]
+              for aid,h,digest in archives[2*(index-36):2*(index-35)]:
+                  data=json.loads(read(get_file(aid,h),'temporal-linear.json',digest))
+                  for j,l,r,tail,rows in data:
+                      envelope=upper(l,r)
+                      overlap=(x[:-1]<=r+1.e-12)&(x[1:]>=l-1.e-12)
+                      assert len(rows)==len(times)-1
+                      for k,record in enumerate(rows):
+                          coarse=record[0];bare=record[5];previous=record[7]
+                          ratio=min(1.,float(envelope.max())/previous+1.e-10)
+                          pressure=np.maximum(charge_table[times[k]][overlap],charge_table[times[k+1]][overlap]).max(0)
+                          by_columns=bare+float((envelope*pressure).max())*2./.2247**2
+                          by_ratio=bare*(1.-ratio)+coarse*ratio
+                          new=min(by_columns,by_ratio)+1.e-8
+                          priced.append([new,j,k,coarse,bare,ratio,previous,float(envelope.max()),by_columns,by_ratio])
+              assert set(z[1] for z in priced)==set(range(892))
+              print('PROJECTED_CENTRAL',index,len(priced),max(priced),max(z[4] for z in priced),max(z[7] for z in priced),flush=True)
+              out.append(priced)
+          p=Path('temporal-linear.json')
+          p.write_text(json.dumps(out,allow_nan=False)+'\n')
+          print('TEMPORAL_SHA',hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
+          POLAR
+          python -m py_compile coupled.py directed_geometry.py actual_endpoints.py
+          pip --disable-pip-version-check --quiet install python-flint==0.8.0 numpy==2.2.6 scipy==1.15.3
+      - name: Minimize the common residual and check it in the actual perturbed metric
+        run: |
+          set -eu
+          python -u coupled.py &
+          pid=$!
+          while kill -0 "$pid" 2>/dev/null; do
+            for i in $(seq 1 300); do
+              if ! kill -0 "$pid" 2>/dev/null; then break; fi
+              sleep 8
+            done
+            if kill -0 "$pid" 2>/dev/null; then python read_rules.py; fi
+          done
+          wait "$pid"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tightened-central-${{ matrix.part }}
+          path: |
+            temporal-linear.json
+          retention-days: 30
