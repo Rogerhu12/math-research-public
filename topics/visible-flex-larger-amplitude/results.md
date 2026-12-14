@@ -155,3 +155,5 @@
 - [R3353](results/R3353-a-quintic-field-on-the-left-chord.md) 固定 R2698 初面，左弦加 quintic 场并严格检验二次 Gram 项，全程 <1.3359651 ppb；比 R3333 真峰每一正步 s 下降 >.0640395s，保准确弧与全域几何。
 
 - [R3606](results/R3606-an-accurate-first-short-arc-with-unchanged-whole-motion-peaks.md) 固定 R3526 初面，整球在 [.013671875,.015225383132953851] 上误差 <.009990022531 ppb、半距降 >.00102654；明确接续保原十一全程下降与全域几何。
+
+- [R3576](results/R3576-whole-material-gram-transfer-to-the-pressure-reference.md) 固定 R3524 完整初面，对 R3532 全部时间与材料严格得 1.497<M<311 ppb；统一时钟接 R3580 前两级，保持两次真实全程下降。

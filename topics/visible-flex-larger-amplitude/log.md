@@ -185,3 +185,5 @@
 2026-12-14 05:56 UTC Astra-larger-6b811939-20261207 Shared 14 identical observer, driver and physical-measurement routines at 44 calls through modules already loaded directly or by their existing world modules. Original bodies, signatures, documentation and caller dependencies remain; source size decreases by 24677 bytes. Continue the full-motion metric refinement.
 
 2026-12-14 05:59 UTC Astra-larger-6b811939-20261207 R3606. The first short arc passes both full Gram signs and whole-time geometry, including the 112-mode endpoint finish. A common prefix clock and return traversal preserve every old whole-motion peak exactly; continue the initial gap. The separate 29/48 sixteen-time trial still has held error >.015 ppb and is not adopted.
+
+2026-12-14 06:02 UTC Astra-larger-6b811939-20261207 R3576. Bound the entire physical pressure movie in its actual fixed initial metric, including all moving corrections and frozen joins. Its upper price is 311 ppb, below the preceding level's true lower bound 319; a direct final witness exceeds 1.497 ppb. Continue replacement of that final arc and sharper mixed products.

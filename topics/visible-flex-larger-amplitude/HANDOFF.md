@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: e62c6bdbe4b5bb633801c76fb85266d4bab52317
+Latest README comparison: 4decc395b0732ae129a987042459baee2a6bd7a7
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -16,7 +16,7 @@ Latest README comparison: e62c6bdbe4b5bb633801c76fb85266d4bab52317
 [上版、其他列与旧预算及交接链](https://github.com/Rogerhu12/math-research-public/blob/bc018434f5b9725ce13b19d74495372c620566fa/topics/visible-flex-larger-amplitude/HANDOFF.md) 全部保留。
 
 - R3851、R3895、R3903 控制两特征波能量和精确胞元；R3887 保指定零波幅钟，R3951、R3995 在新共同初相位上给 C² 实现与全局几何充分检验。全域假设尚需逐项满足。
-- R3524 固定完整压力初面，R3580 在此初面给两次全程真降。另固定其位移的 1/128 得四次全程真降至 <.468446 ppb。两列各自固定初面、度量与时间域；继续整条物理改正和有向 Gram 包围。
+- R3524 固定完整压力初面，R3576 给 R3532 完整压力运动 1.497<M<311 ppb，可接 R3580 前两级并保持两次全程真降。另固定 1/128 初面仍有四次真降至 <.468446。继续完整物理位移、末弧与实际混合 Gram 包围。
 
 [R3887](results/R3887-vanishing-radius-and-smaller-curvature-reserve.md) 在固定钟让平均半径连续趋零，保同一初面；法向高度上限 3.4 或 3.6 个 $10^{-9}$ 长度单位，曲率储备分别 .0105 或 .0109，额外价格 <.0006 ppb。
 
@@ -47,3 +47,5 @@ Latest README comparison: e62c6bdbe4b5bb633801c76fb85266d4bab52317
 [R3353](results/R3353-a-quintic-field-on-the-left-chord.md) 固定 R2698 初面，左弦加 quintic 场并严格检验二次 Gram 项，全程 <1.3359651 ppb；比 R3333 真峰每一正步 s 下降 >.0640395s，保准确弧与全域几何。
 
 [R3606](results/R3606-an-accurate-first-short-arc-with-unchanged-whole-motion-peaks.md) 固定 R3526 初面，整球在 [.013671875,.015225383132953851] 上误差 <.009990022531 ppb、半距降 >.00102654；明确接续保原十一全程下降与全域几何。
+
+[R3576](results/R3576-whole-material-gram-transfer-to-the-pressure-reference.md) 固定 R3524 完整初面，对 R3532 全部时间与材料严格得 1.497<M<311 ppb；统一时钟接 R3580 前两级，保持两次真实全程下降。
