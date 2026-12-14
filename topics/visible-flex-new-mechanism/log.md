@@ -195,3 +195,5 @@
 - 2026-12-14 22:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-cap-refinement-with-the-exact-positive-waist-tensor-held-fixed.md#freezing-the-seventh-position-after-the-joint-solve)。六姿同一已改中姿固定g复网峰78.954→73.373 ppm，前四峰均在v=.28554；续增该行自由度并检全钟。
 
 2026-12-14：以D显式闭帽另建真C²负腰输入，保两轴差.916751，留R=.285/半径1.42余量；完整位置样条与全向曲率锥已启动静态旋转g搜索。q/Q尚自由，未记完成，见[新显式负腰闭帽](notes/R940-a-new-explicit-closed-cap-with-a-negative-waist-and-a-macroscopic-rotational-metric-search.md)。
+
+- 2026-12-14 22:07:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 两旧实物新整钟共同腰带位置成本。全时材料位差<.00118，首末外<.000526，整球.299管及同刻两宏，帽仍未等距。D228 49403232955。

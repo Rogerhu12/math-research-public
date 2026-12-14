@@ -216,3 +216,61 @@ $$
                  p_j=\min\{930,100q+1-j\}.
 $$
 For $j=0,\ldots,\min(1130,100q)$ the script checks an upper test with this $j$ and at least this $p_j$. Its final assertion checks this coverage regardless of the intermediate search. Enlarging allowances enlarges the feasible class. The certified maximum upper bounds for the three rows are below $.81999786,.89599912,.99998043$, respectively. This proves the exclusions. At the displayed feasible pairs the lower tests exceed $.82009167,.89607604,1.00003149$, respectively. Continuous transitions of the rates can therefore retain the three strict goals. Interpolation through the middle stays in (4), and the same holds under angular reversal.
+
+## Following both complete old waists within .00118 in all materials and clocks
+
+**Proved with interval computation.** For each of the two old position inputs considered above, there is a three-mirror motion preserving $H_1$ on an open belt about the entire waist with all of the following properties.
+
+* The material position difference from that input on the belt is less than $.00118$, simultaneously in every material point and every time. It is less than $.000526$ there if the clock in the old units belongs to $[1,141]$. At time $71$ the position on the belt is the actual comparison.
+* The initial difference of the $x$ and $y$ axis half-chords can be prescribed as $.89648476$. The final half-chords are exchanged.
+* The whole motion closes by the cap construction above with $D_0<2.73$, reach at least $.299$ and simultaneous $\delta_{\rm mat}>.89648>.328D_0$ and $\delta_{\rm E}>0$. No closeness or metric requirement on the rest of these caps has been proved.
+
+Thus the larger movement that the previous lower bound requires is sufficient **at the belt** for an exact motion there. This does not yet transfer the higher-accuracy full caps of either old branch.
+
+### Rates and data
+
+Use [the interval source](https://github.com/Rogerhu12/math-research-public/blob/5de91a79f2c60cd9958124d6dfca980f4f7323e6/topics/visible-flex-new-mechanism/scripts/r940_the_closed_angular_and_temporal_cost_of_positive_turning_on_the_repaired_middle.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/5de91a79f2c60cd9958124d6dfca980f4f7323e6/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 5de91a79f2c60cd9958124d6dfca980f4f7323e6, [run 49403232955, job 152058445567](https://github.com/Rogerhu12/math-research-public/actions/runs/49403232955/job/152058445567). Branch 0 is the original forty-span input and branch 1 adds the updates through the full 74.75 ppm input with radius $.299$. Both use the unchanged old coordinates on the waist. The [clock repair](./R940-a-physical-change-of-the-middle-turn-with-a-full-bridge-under-0-128-ppm.md#an-explicit-clock-width-for-both-full-motions) does not move any waist label. Its full metric estimates apply there.
+
+Use the true arclengths $h_j$ of the 240 angular panels of the comparison, bounded above by $.00640823$. At integer clocks $0,\ldots,70$ take the free-axis turn arrays above and round the interior turns to multiples of $10^{-11}$. The endpoint turns are $0,\pi/2$. Interpolate these values **linearly in comparison arclength** on each panel. If $u,v$ are two successive turns, the rate is $(v-u)/h_j$. For each panel compare it with $.29915$ times the upper bound of $|K_*|$ on that panel, from the signed computation. Both branches give a lower slack greater than $.00002094$ and maximum rate less than $3.340022<1/.29915$. The horizontal lengths to accumulate from the right and the left, respectively, are
+$$
+        h_j\frac{\cos u-\cos v}{v-u},\qquad h_j\frac{\sin v-\sin u}{v-u}.
+$$
+At clock 0 the resulting difference $X-Y$ is in $(.89574248,.89574379)$. Take the exact comparison turn at clock 71, with all the strict bounds at $.29915$ checked above. On each link interpolate the turns linearly in time. This preserves the same rate conditions almost everywhere in $s$. The remaining links follow by exchange and time reversal.
+
+### Continuous-time position bound
+
+Compare the resulting positions at the 241 material panel boundaries against each physical input. The largest at the integer clocks is below $.000384513$. For a link with turns $\theta_0,\theta_1$ the difference of the new position from the affine interpolation of its ends is bounded by
+$$
+              \frac18\sum_j h_j\max_j|\theta_1-\theta_0|^2,        \tag{4}
+$$
+where $\max_j$ is the maximum within panel $j$. Indeed the second time derivative of each of sine and cosine is bounded by the squared turn difference. The two spatial coordinates integrate on complementary arcs, so the sum of the resulting coordinate bounds already uses the full arc just once. Up to clock 70 the maxima are bounded at the angular panel ends. On the final link use normalized comparison tangents on each entire panel. If their distances from the proposed clock 70 tangents are at most $d<.5$, the turn differences have squared modulus at most $d^2/(1-d^2/4)$ by integrating the derivative of arcsine.
+
+For each old cubic link write $P_i$ for its four physical controls at the label. The distance of that position from the affine chord is at most
+$$
+          \frac34\max_{i=1,2}\left|P_i-\frac{(3-i)P_0+iP_3}3\right|
+$$
+by the total weight of the two interior Bernstein coefficients. The corresponding bound for each old affine link is zero. Add these bounds, (4), and the larger of the two integer errors. The maximum on all links and boundaries is below $.000490774$ for each branch. It occurs in this test at the last link, where the three contributions are at most $.000164927$, $.000320534$ and $.000005314$. On the first link the summed bound is below $.000393151$.
+
+The ratio of either old speed to the comparison speed is within $1\pm.000076$ by the full metric estimates against $H_1$ (at most 149.512 ppm in squared speed). To cover the material interiors, let $h$ be the comparison panel length and $\lambda$ the fraction traversed in comparison arclength. The old partial arclength differs from $\lambda$ times the old full length by at most $2\lambda(1-\lambda)\cdot .000076h$, by integrating the speed excess separately on the two pieces. For either unit speed curve the chord interpolation error at its own arclength fraction is bounded by the maximum curvature times length squared divided by eight, also for Lipschitz tangents. Using the radius $.298749$ valid for either old motion gives total additional error at most
+$$
+   \frac{h^2}{8(.29915)}+\frac{(1.000076h)^2}{8(.298749)}
+                      +\frac{.000076h}2<.000034588.
+$$
+Consequently all material and clock values before restoring the initial axis difference have distance below $.000525362$. On the first link the bound is below $.000427739$.
+
+### Restoring the axis difference and regularity
+
+At time zero let $\theta^+$ be the extremal turn (2) for $r=.29915$. It is pointwise at least the computed turn. Its $X-Y$ exceeds $1.012$ since every admissible turn for $.303$ is also admissible for this smaller radius. Increase the clock zero turn along the line to $\theta^+$. The function $X-Y$ is strictly increasing along this interpolation. For any such interpolation the displacement at **each** label is no greater than the increase of $X-Y$. Indeed $\sin\theta$ increases and $\cos\theta$ decreases pointwise, and each of the two integrals giving the coordinates is over a subinterval of the full interval.
+
+Stop provisionally at $X-Y=.89649$. The change is less than $.00074752$. Extend all these choices continuously in time by multiplying the change coefficient by a continuous cutoff equal to one at zero and zero from a sufficiently small positive time before clock 1. At each time take a convex combination of its original turn and $\theta^+$, then use reflection and time reversal at the other end. By continuity, uniformly in the provisional coefficient and cutoff value, the displacement from the unmodified curve on the changed clocks is below $.000748$. The unchanged first-link bound therefore gives a total below $.00117574$ there.
+
+To make the rates Lipschitz, extend each integer rate through clock 70 and the extremal rate by even reflection at both ends and convolve periodically with a smooth even kernel of small support. This preserves the total turn on the quadrant. Uniform continuity of $|K_*|$ and the slack from lowering the working radius from $.29915$ to $.29912$ give (1) for $.29912$ after sufficiently small smoothing. The turns converge uniformly since these finitely many bounded rates converge in $L^1$. Keep the true reference at 71 unchanged. Perform the described interpolation and cutoff with these regularized rates. By the intermediate value theorem a provisional coefficient now gives the stated exact axis difference, since $.89648476$ is strictly between the unregularized endpoint differences. All the stated position bounds on the waist survive by strict margins.
+
+Apply (3) to this family. The reference realization is recovered on the band by uniqueness at 71. By compactness the strict position bounds persist on a uniform positive width of this band. To close the spheres take $\rho=.299075$ and $h=.001$ in the earlier cap argument. The diameter before smoothing and insertion is at most $2[L-(\pi/2-1)\rho+h]<2.72938$. Choose the two operations small enough to keep the diameter below $2.73$ and reach at least $.299$. The opposite axis marks and Sard's theorem give the simultaneous displacements as before.
+
+The earlier source for this test stopped at a proposed panel bound $.0064$ which is smaller than the largest actual length. The successful run uses the certified lengths themselves and reports the true maximum.
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16814876892 | 99c92786bac1dc02545912e361d7985e23688e0fadcdad242fc1dbc95581bf76 |
+| distance-0.json and distance-1.json | d302602f7621912d55a1148811613ec14f028a2c2842a3350fb04be19dc67bb6 |

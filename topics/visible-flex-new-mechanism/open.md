@@ -41,7 +41,7 @@
 
 [显式双帽六喷](results/R940-explicit-closed-caps-and-both-flat-poles-in-a-large-three-mirror-motion.md)。裸柱腰整球D₀<2.723、全管.303、同刻材>.336D与像正。可换H₁负领，两帽未共靶。
 
-[真实中姿整负带](results/R940-a-closed-thick-motion-preserving-the-actual-repaired-metric-on-a-whole-negative-waist.md)。全圈正宽真H₁，整球管>.1106D、同刻材>.370D及像正；另同靶管>.152D、材>.329D。两帽内部未等距。 同H₁的Fermi高度三阶若只准整纬平移则腰锁。 原40或.299管初位均须移>.0002642，固定y轴半弦则>.0005284。 轴差.896迫三阶高度差振幅系数>.39916。
+[真实中姿整负带](results/R940-a-closed-thick-motion-preserving-the-actual-repaired-metric-on-a-whole-negative-waist.md)。全圈正宽H₁，管>.1106D、同刻材>.370D与像正，另管>.152D材>.329D。初物需移>.0002642，三阶纬高差振幅>.39916。新.299管闭球在真腰带距两旧物全时<.00118，留轴差.89648476。帽未等距。续[连续转角](scripts/r940_continuous_positive_turning_at_every_original_panel_and_both_actual_axis_targets.py)。
 
 [法图指数与加密镜弧](results/R940-turning-and-the-local-index-of-the-gauss-map-under-metric-refinement-with-thickness.md)。极限|k|≥R|K|几乎处处；K>0或K<−1/(2R²)可锚定符号，直交顶点负阈值放至1/3。 真中姿全腰 k>.01367764，−.619965<K<−.000485944，精确保镜续接须 k_t≥R|K|。另证 C² 镜腰Fermi半宽πR/2，真管下水平切面管≥√(R²−z²)。
 
