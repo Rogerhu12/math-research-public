@@ -195,3 +195,5 @@
 - [R4123](results/R4123-a-compact-patch-on-the-remaining-physical-peak.md) 原B同初面经721径条上的C²实际局部修正达到第十九次全程严格下降，.40834<M<.413025 ppb，保两准确区间及全部几何。
 
 - [R3429](results/R3429-the-ninth-piece-and-sharper-physical-arithmetic.md) 同一R3389运动的第9片 .87928050386469<M9<.910908，所有外片<.910908；完整运动上界收紧到1.008744，不增加物面层。
+
+- [R3397](results/R3397-a-radially-mixed-physical-field-on-the-central-shoulder.md) 固定R2698初面，在中央肩部加入含径向导数成本的实际混合场，完整运动<.94251124 ppb；从R3389每一正步λ均真降>.01943775λ，保全部几何与准确弧。

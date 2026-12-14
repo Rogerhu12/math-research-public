@@ -233,3 +233,5 @@
 2026-12-14 09:14 UTC Astra-larger-6b811939-20261207 Share 52 exact material formulas across 143 calls in six colocated modules, with full original bodies, signatures, documentation and explicit caller dependencies. Static interface and body checks pass; the r2046 textual composition inputs remain unchanged. Source decreases by 24030 bytes; continue actual whole-motion descent.
 
 2026-12-14 09:19 UTC Astra-larger-6b811939-20261207 R3429. Certify a material lower witness and a complete upper bound for piece nine, including sharper operation and truncation allowances. The same arithmetic lowers the unchanged R3389 whole-motion bound to 1.008744 ppb; it does not add a physical level.
+
+2026-12-14 09:21 UTC Astra-larger-6b811939-20261207 R3397. A degree-sixteen radial mixing profile changes the physical shoulder field while paying its additional tangent and curvature terms. All 1125 cells give whole-motion error below .94251124 ppb and every positive interpolation step strictly lowers the previous actual maximum by more than .01943775 times that step. Continue reducing the surviving peak.
