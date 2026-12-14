@@ -342,3 +342,5 @@
 - 2026-12-14 09:38:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 保持第9固定g和56频，在.16–.205及.425–.55补下一层径向余峰，全部旧结点保留；从1.61922e−10实际误差状态继续，并保可续数值状态。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 C。更新 `.github/workflows/recover-six-moving-intervals.yml`，将[0,318)原生失联角分区拆为四小作业，原 cda82dde 与所有输入不改。
+
+- 2026-12-14 09:40:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。三镜等变三次空间多项式独立移动水平极点一喷和内部各点，真实匹配价联优，另查真实二喷与焦值。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
