@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：4bc68c5514a3410d4dc8c81e17c5dce8a825877d
+最近读过的提交：82abedd456cdb41eee6311249469e90a4e1b2b74
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）；有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口。
 
@@ -90,6 +90,6 @@ $$
 
 ## 新增数学结论
 
-### R3618：One fixed logarithmic primitive on the original modular curve gives the entire inert quadratic Rubin coefficient
+### R4123：The true first inert Fermat orbit on the fixed definite algebra, its real square root and two or four old points per color
 
-对两原 Fermat 的实际惯性二阶，把 R3606 的全部 binomial 核逐二阶求导后，整 Laurent 留数化为单个固定解析原函数的全 CM 迹：d₂=bΣ_{P∈Pℓ}∫₀ᴾ logℓ(xv(x)^3/u(x)^3)dI，b=(ℓ+1)/3，dI=Hξ(x)dx/(x√(1−x)v(x))。完整求和中配对双积分核、移动类多项式及其解析单位、缩放 π 全部精确消去；利用 R3610 的 ΣI(P)=0 清常数。文内给每对端点含对角的收敛显式正则化，整值与 log 分支无关。这个 log 的自变量是水平周期比的立方，只是保原旧标记的固定解析 germ，未声称为代数函数或阿贝尔对数；不能直接套一动机非零。d₂非零即整通常主部有限，仍须此完整加权迹在无穷惯性素数非零。[完整证明](results/R3618-one-fixed-logarithmic-primitive-on-the-original-modular-curve-gives-the-entire-inert-quadratic-rubin-coefficient.md)。
+把首圈原 tame 角吸入真实权二 CM 形式 θ(Ψ_k)，在全部允许共轭上仍用固定 B_{3,∞}。新惯性处 depth-zero cuspidal type 的 nonsplit torus 固定线维数恰1；原 k=1 的 modℓ 半单化为 1⊕det Sym^{ℓ−3}，第二项无 torus 不变元，故所有实际球矩阵系数≡1 modℓ。CST 同一主动/被动测试给 H=Q(μ_{ℓ+1})⁺ 中真实周期比 U_{q,k}²=(q/9)Lν,k Lν̄,k/L1,k²。原指定处 2vℓU_{q,1}=vℓR_q(ρ^{-1})，无需任选局部平方根。原 q=19、37 的三个色类各只有2、4个真实旧点；规范后 C1=C2、C0−C1=P0U、3(C0+2C1)=(a_q−2)P0。固定整数统一整化所有有限处，3D0UZ1 为真代数整数。ℓ 在 H 全裂，不把其它标号估值移到原 k=1；后者估值1即全通常有限，尚缺无穷性。[完整证明](results/R4123-the-true-first-inert-fermat-orbit-on-the-fixed-definite-algebra-its-real-square-root-and-two-or-four-old-points-per-color.md)。
