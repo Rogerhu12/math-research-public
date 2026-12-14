@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3903（A fourth Euler primitive of the untranslated source with its exact usual-primary denominator primes and an entire correction）**。同一未平移源的四阶 Euler 原函数有仅差整函数的显式 Hurwitz 代表，导数分母准确检测原普通中央阶。[完整证明](results/R3903-a-fourth-euler-primitive-of-the-untranslated-source-with-its-exact-usual-primary-denominator-primes-and-an-entire-correction.md)。
+
 - **R3868（Full integral rank of the genuine rank-zero deck matrices and the exact location of every antidiagonal commutator）**。原秩零除点矩阵全阶整可逆，反对角限制把全部交换子相位留在秩零因子，原商上相位严格消失。[完整证明](results/R3868-full-integral-rank-of-the-genuine-rank-zero-deck-matrices-and-the-exact-location-of-every-antidiagonal-commutator.md)。
 
 - **R3864（An integral polar projection on the full ordinary deck and unit rank-zero Kummer factors on both original point fibers）**。完整普通除点标记上的旧角色极投影保持研究处整性，两个原点纤维的秩零 Kummer 因子可同取单位。[完整证明](results/R3864-an-integral-polar-projection-on-the-full-ordinary-deck-and-unit-rank-zero-kummer-factors-on-both-original-point-fibers.md)。
