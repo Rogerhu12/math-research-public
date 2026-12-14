@@ -238,7 +238,7 @@ These trials use sharp coefficient blocks to screen possible inputs. Their joins
 
 **可信度：启发式／数值证据。** 本轮保持交替高闭球的同一笛卡尔材料参数化和精确极点、腰部连接，改用 $x=1.3748898560724832$ 两镜点的实际位置差在参考线性位移方向上的投影作控制，避免把腰部某个系数当成全体位移。四个对称材料点的刚体对齐 RMS 下界是 $\sqrt{(|a|-|b|)^2+(|z_a|-|z_b|)^2}$；本次正符号分支中所控制的单位投影不大于这个下界。搜索仍允许静态径向比较度量改变，不是冻结度量的加密。
 
-在相同 2849 个自由系数上加密工作网；对主曲率和包围半径的真实位置导数加罚，并从上轮 $e=.01$ 的实际位置场续算。[object Promise]。
+在相同 2849 个自由系数上加密工作网；对主曲率和包围半径的真实位置导数加罚，并从上轮 $e=.01$ 的实际位置场续算。[计算源](https://github.com/Rogerhu12/math-research-public/blob/c8012010699a2262fde252d55db01f8be768dc79/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/c8012010699a2262fde252d55db01f8be768dc79/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49205773212。
 
 | 控制投影 | 工作网算子误差 ppm | 工作网焦积 | 四标下界 |
 |---|---:|---:|---:|
@@ -276,7 +276,7 @@ $$h_2=(2\kappa_0\mu+\mu^2-\nu^2)/(2C^2).$$
 
 位置恢复从真实极点共同切平面出发，积分 $F_x=sV,\ e_x=-smN,\ V_x=-snN,\ N_x=s(me+nV)$，$s=\sqrt{E_0}e^h$，并同时积分一、二阶角向变分。计算度量时用所得的实际 $F_\theta$，没有把它替换成形式上的 $re$。南半球只有在四分之一交换的赤道位置、切向及二喷条件满足时才能精确接上。
 
-[object Promise]。零振幅参考的恢复度量误差 1.0433265362765931e-10，赤道二喷差 4.729116421402223e-10，与 ODE 数值容差相符。在混合形算子的第二谐波控制 $e=.01$ 下，65 次接受步后，工作网 GC 加权残差 0.0002120584637167156，独立网残差 0.00023620214674742793；这些方程残差不是相对度量误差。
+[计算源](https://github.com/Rogerhu12/math-research-public/blob/fce709b1488e45d9b51aa6299d0755edd7abeb40/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/fce709b1488e45d9b51aa6299d0755edd7abeb40/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49209908375。零振幅参考的恢复度量误差 1.0433265362765931e-10，赤道二喷差 4.729116421402223e-10，与 ODE 数值容差相符。在混合形算子的第二谐波控制 $e=.01$ 下，65 次接受步后，工作网 GC 加权残差 0.0002120584637167156，独立网残差 0.00023620214674742793；这些方程残差不是相对度量误差。
 
 恢复出的北半球实际度量误差为 0.000009995274234278662，实际主曲率采样上界 4.4950417855084766，采样包围半径 1.000000181368977。赤道位置不匹配 0.0000024572994599125764，切向不匹配 0.00000669140975089258，二喷不匹配 0.000014686722397789121。因此此输出不能当作题目要求的闭球；显示的候选四标 0.02176520663266627 也不构成达标证据。
 
@@ -286,7 +286,7 @@ $$h_2=(2\kappa_0\mu+\mu^2-\nu^2)/(2C^2).$$
 
 ## 精确保留线性场后的结果与静态均模轮廓选择
 
-**启发式／数值证据。** [object Promise] 把已知一阶场的线性残差从 0.014064352019808105 降到中心微分检查的 5.907441651740721e-9。但是在 $e=.01$ 的 80 次接受步之后，GC 工作残差仍为 0.00017909666400289058，实际恢复北半球的度量误差为 0.000011768122368037034，赤道位置、切向、二喷差依次为 0.0000033676523669701197、0.000015558460221606202、0.00003222215142621591。实际曲率采样最大值 4.5000887489585795，焦积 0.9000170725099018。这未得到宏幅或精确闭合。
+**启发式／数值证据。** [计算源](https://github.com/Rogerhu12/math-research-public/blob/c6b3b126d119227c7e7141fddfde9166a582d8ea/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/c6b3b126d119227c7e7141fddfde9166a582d8ea/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49210684970 把已知一阶场的线性残差从 0.014064352019808105 降到中心微分检查的 5.907441651740721e-9。但是在 $e=.01$ 的 80 次接受步之后，GC 工作残差仍为 0.00017909666400289058，实际恢复北半球的度量误差为 0.000011768122368037034，赤道位置、切向、二喷差依次为 0.0000033676523669701197、0.000015558460221606202、0.00003222215142621591。实际曲率采样最大值 4.5000887489585795，焦积 0.9000170725099018。这未得到宏幅或精确闭合。
 
 完整径向均模和径向度量同时自由时，迭代已把 $\|h\|_\infty$ 推到 0.06120293482248252，后段只接受 $1/256$ 左右的步长。后续选择一个更有限的静态输入族：角向形算子的均模由精确参考的整体缩放与两个固定径向局部控制组成，保留其余角模和径向度量。这里是限制待搜索的输入族，并非证明任意解可作这种变换。正曲率、负曲率两处控制分别处理非线性回返，整体缩放允许极点平均曲率调整。
 
@@ -298,7 +298,7 @@ $$h_2=(2\kappa_0\mu+\mu^2-\nu^2)/(2C^2).$$
 
 ## 有限均模输入的首个闭合输出及更换低极点价参考
 
-**启发式／数值证据。** [object Promise] 在 $e=.005$ 接受 12 步后，工作 GC 残差 0.00008878018953522156，同一有限表示的独立网残差 0.00008974996724922457，$\|h\|_\infty=0.0009842876120625867$。显式赤道二喷投影后的连接差在三阶表项上均为零；恢复位置所算的度量误差为 0.0003175027533313343，采样主率 4.087203252312125，焦积 0.8174944790423941，四标仅 0.012110965251486843。该输入族的小幅计算仍未达到所需准确度，不能因连接修好就称为等距解。
+**启发式／数值证据。** [计算源](https://github.com/Rogerhu12/math-research-public/blob/4c687395f047e35ef5880b9206558e3f0c4468f7/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/4c687395f047e35ef5880b9206558e3f0c4468f7/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49212297944 在 $e=.005$ 接受 12 步后，工作 GC 残差 0.00008878018953522156，同一有限表示的独立网残差 0.00008974996724922457，$\|h\|_\infty=0.0009842876120625867$。显式赤道二喷投影后的连接差在三阶表项上均为零；恢复位置所算的度量误差为 0.0003175027533313343，采样主率 4.087203252312125，焦积 0.8174944790423941，四标仅 0.012110965251486843。该输入族的小幅计算仍未达到所需准确度，不能因连接修好就称为等距解。
 
 原生状态 SHA-256 `c81996fcdcdf2629038566b5824e212ca67b8b5582ba938e55de9271e61f34d3`，实际位置、角向变分及赤道修正数据 `8ef8d420611aae544058769a7f108da06dd4446d39720688a35fdaad84d525ae`，报告 `0e0b4aa995d28f23746be83fef8edd816b9cb0cd5c80e45660f3c159fc35339e`；archive 16717137326 SHA-256 9af8ea690b4a5fca2d6ebf5b704f1a01918fb8fbedcab3e8cfb12feac888b65d。
 
@@ -311,7 +311,7 @@ $$
 
 ## 第7参考的有限均模族与完整形算子续算
 
-**启发式／数值证据。** [object Promise] 的旋转零幅恢复度量误差为 1.827429551326439e-13。在极点归一控制 $e=.01$ 时，三参数均模族的工作 GC 残差 0.0008341394181027042，实际赤道二喷修正后的度量误差 0.0005694967097870096，采样焦积 0.7718643261478699，四标 0.025466296708116728。实际位置层的三项腰连接误差为 [0,1.0587911840678754e-22,0]；这一修正没有把残余度量误差压到一 ppm。
+**启发式／数值证据。** [计算源](https://github.com/Rogerhu12/math-research-public/blob/a50ca8ca6f7bd6f411c46343878f869d68c63ce5/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/a50ca8ca6f7bd6f411c46343878f869d68c63ce5/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49214460447 的旋转零幅恢复度量误差为 1.827429551326439e-13。在极点归一控制 $e=.01$ 时，三参数均模族的工作 GC 残差 0.0008341394181027042，实际赤道二喷修正后的度量误差 0.0005694967097870096，采样焦积 0.7718643261478699，四标 0.025466296708116728。实际位置层的三项腰连接误差为 [0,1.0587911840678754e-22,0]；这一修正没有把残余度量误差压到一 ppm。
 
 状态 SHA-256 `a7508aae0b641c0b830ec178c02dc5dc1a6ee4e0c58011f722ea9279e73cf122`，位置及修正数据 `b482c5591a05ed8809d35f851d333f7b3b3ec6fab2fc44d73419919956d4ac1f`，报告 `430b0ce43e3641bbc2919046f9bdeef28dea53cbf8ecf3bb1a92190c6dd101ed`；archive 16718286529 SHA-256 0e975727c61d515d523eb6f241a2f195364b7407f9ca3966c863254b5f6c2e54。
 
@@ -371,3 +371,20 @@ The fitted amplitude moves from .015 to .0144617937120. The working GC peak is .
 Uncommitted data: archive 16720654757 SHA-256 c273eb7ec0cfbf16f18f3991564837c8d2c8e7c2deb22e820b08af5cfd05e5e0; state 1feed4fcd2d6039546dc1af4eba8192b08263f815b6178f4a48df6ac2221ca2f; actual-position data 91a60333548626dece66f8ab960b84cf0c4aab4c4cc9c3643c8be3a0cb190943; report aef5ce5c5e2a71b14d7fd631c7de440be4f2d98214cdee4566be7612288a496a. The first restore attempt stopped before optimization because it incorrectly used the new reference's polar order to decode the old state. The corrected source above uses each original configuration; this repair does not alter the frozen metric.
 
 The next input is the ninth reference with smaller full-meridian linear curvature variation and separated higher returns. The full GC solver now also records every angular residual coefficient, so a truncated angular tail can be distinguished from a low-frequency compatibility error.
+
+## The ninth reference exposes an unresolved angular tail
+
+[The ninth-reference source](https://github.com/Rogerhu12/math-research-public/blob/fa0ccf52f25f6b774f8342f5b33f6e0bdd600080/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/fa0ccf52f25f6b774f8342f5b33f6e0bdd600080/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49224187209 uses the exact second-mode root in (.090968854719,.090968854721), the ninth reference's original coefficients, two prescribed smooth interior metric profiles centered at .67 and 1.20, and the same exact waist/pole construction. The known linear field is still evaluated directly. All nonlinear shape entries are represented through angular frequency 16.
+
+| control e | GC peak | actual closed-position metric error, ppm | sampled focal product | four-label diagnostic |
+| --- | ---: | ---: | ---: | ---: |
+| .01 | 1.87453622e-7 | .0047996123 | .769511318 | .019149176 |
+| .03 | .000146004860 | 68.3542181 | .805491136 | .059976852 |
+
+The .01 row has a small physical error, including the whole waist projection. It remains a small-amplitude sampled approximation, with no all-domain tube proof or full-time frozen-input conclusion. The .03 row is not a one-ppm candidate.
+
+The new modal diagnostic identifies a specific resolution issue. At .03 the Gauss residual's frequency-18 coefficient has maximum .00009026519, and frequency 20 has .00003093932. Both are outside the represented nonlinear shape frequencies. The same coefficients on the independent grid are .00009029765 and .00003094167. The largest zeroth-mode Codazzi residual is .00000939113 near x=.37865, close to the left metric-profile edge. Thus the next calculation increases the angular range through 28 and adds local radial nodes near the profile edges. This does not by itself establish convergence: the nonlinear metric parameters must also be held fixed in a separate test.
+
+The old maximum actual-position checks use the integrated theta derivatives and the explicit C2 waist correction. Corrected waist differences vanish to floating-point precision. At .01 the raw three waist discrepancies are 4.45e-10, 1.66e-9 and 6.07e-9. At .03 the last independent GC peak is .000145743229. The continuation changes its three metric coefficients, so its two rows are different input metrics.
+
+Uncommitted data: archive 16721867434 SHA-256 a7021f5f14c1c1f110a42a828adfd8abf53846c962b31b63e05f85d8f182cbf4; states 25197e6c49bc03006447b40fff2739f65a51e80fe31418731ebaa88352efc839, bf5f674961a992d6c1491fa1282351ce459f7a69c875d45ee48e496de00f7fe6; actual-position data 7eb341635d1af3192126a8a4dfc496c76548233ab267dcbd4ea782f8b54e243d, 2193fa6c15eea80a81856b31443b1488585abffc0369f32e3f98aa82eeb85e3f; report ad84c453dc4a9833241ce2b8edb75de83cc0f0905e3cc28ca69c5a924806973f.

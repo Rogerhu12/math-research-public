@@ -331,3 +331,5 @@
 - 2026-12-14 06:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 B。[全闭面内距与总负曲率](results/R940-a-thick-large-moving-sphere-keeps-its-marked-intrinsic-distance-and-total-negative-curvature-exactly-constant.md)逐时同为2.228、12.8；同一闭球初径<2.002、管>.201、末材>.63782兼像>.004，固定同g硬盘含整圈负K。单余盘全g待解。 原生49226132487/J151438887959有向双轴容量>13.49990888，补盘原末被遮法面积>.384039。加入真实全域注册与五姿全闭距离实验。
 
 - 2026-12-14 06:25:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 以三真物各自Gram做单位腰差速度的一变与六阶预测，独检全空间。
+
+- 2026-12-14 06:27:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 [连续族计算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 严证基准仍为142段106 ppm与五姿1 ppm。第9参考e=.01实际闭球检查.0048 ppm，e=.03为68.35 ppm；Gauss主残差在未容纳的18、20角频。已转14模与局部径向细化，并单独冻结度量检验；宏幅完整真等距族仍未得。 同批修正五处旧计算源链接的字符串展开错误，原结论与数据不改。
