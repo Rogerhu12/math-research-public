@@ -271,3 +271,5 @@
 - [R3940](results/R3940-three-radial-envelopes-of-the-spectral-derivative.md) 在每个原生径格上分别包住初面、动面和两者差的五组谱导数；明确节点仅新增一阶微分、径向扩张质量才到二阶，全部时间与接缝均覆盖。
 
 - [R3852](results/R3852-uniform-carrier-bounds-on-the-exit-arc.md) 37整肩补齐R4043全部载体界，初面与36/37均可用伸长下界.21，时间有理度112及因子1.117。
+
+- [R3840](results/R3840-simultaneous-smoothing-of-material-and-normal-fields.md) 统一有限列的同初面平滑实现，明确协变Hessian、有号曲率误差、接缝和全程C²连续性。
