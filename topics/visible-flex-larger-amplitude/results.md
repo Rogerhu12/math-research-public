@@ -421,3 +421,5 @@
 - [R4319](results/R4319-a-finite-standing-packet-with-both-longitudinal-ends-fixed.md) 在明确冻结压力输入上构造有限交替层驻波，纵向半宽<.149、全相位领先价<.0054 ppb、曲率代理<2.98；横向与载体变化另待证。
 
 - [R4323](results/R4323-a-one-derivative-inverse-for-the-standing-and-travelling-packets.md) 部分Legendre坐标下给线性校正的一阶系统及每横模两矩条件；有限试解的未满足部分有精确带号残余，可直接计价。
+
+- [R4327](results/R4327-removing-the-first-slow-error-on-a-compact-common-wave.md) 共同单相位的有限慢变量抵消恒等式覆盖双向紧支包络；两个冻结矩阵试验含全部门控领先价<.0045 ppb，附真实Gram二次项公式。

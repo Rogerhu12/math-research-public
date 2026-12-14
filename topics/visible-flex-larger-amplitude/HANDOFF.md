@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 8d1227ee0b6868c0ff669cd2930629a5c3005f6d
+Latest README comparison: f34e44ba53697ca56c1bf9d7d2921e0d593406bf
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: 8d1227ee0b6868c0ff669cd2930629a5c3005f6d
 
 ## 最近结论
 
-[R4323](results/R4323-a-one-derivative-inverse-for-the-standing-and-travelling-packets.md) 部分Legendre坐标下给线性校正的一阶系统及每横模两矩条件；有限试解的未满足部分有精确带号残余，可直接计价。
+[R4327](results/R4327-removing-the-first-slow-error-on-a-compact-common-wave.md) 共同单相位的有限慢变量抵消恒等式覆盖双向紧支包络；两个冻结矩阵试验含全部门控领先价<.0045 ppb，附真实Gram二次项公式。
