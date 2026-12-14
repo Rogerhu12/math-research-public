@@ -436,3 +436,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 
 - 2026-12-14 12:07:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。加角端32半格的四阶势在720与960格有大落差，改用角结全入压。
 - 2026-12-14 12:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [局部双向独立改动](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md)。49281329029首组全60格77 ppm、管及位窗过，外域并后全体77.64，另两簇运行。
+
+- 2026-12-14 12:08:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 真半弦伴随与完整位置相差7.48e-12；首靶.075只到.07499905，实际37.41885ppm，未闭。保留原态继续，并接入Gauss校准全导数。
