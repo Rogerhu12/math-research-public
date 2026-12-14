@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [第十一真闭球](results/R940-exact-opposite-metrics-with-a-true-full-tube-and-a-simultaneous-macroscopic-displacement-on-the-eleventh-sphere.md)。实际D<2.124、全管≥.2125，材>.637454兼像正，全程相反姿精确同g。两端短区1 ppm，中段漂移。续破对称与整时共靶。
 - [第十参考](results/R940-the-tenth-reference-meets-both-linear-thresholds-on-the-entire-sphere.md)。D≤2.054、管≥.226；按此初径，正反配准仿射两端材>.30115D、全线性形算子<.99722×10/D。续核真端径、非线性管和整时g。
 - [含焦门的逐姿静态应力全对偶](results/R940-a-static-stress-test-for-the-whole-motion-with-the-focal-constraint-in-the-dual.md)。位置、导数、双焦门和居中线性应变的凸测试严格对偶。逐时<.2852 ppm即得整时.948 ppm，另有不控二阶的必要压力。
 - [第九真管窗和分离的高频回返](results/R940-an-exact-second-mode-and-separated-higher-returns-in-the-ninth-rolling-window.md)。二模精确零，四、六、八模归一径回返绝对值>.884、.942、.963。全一阶算子在 .326 处 <5.69，真参考管≥.260、径≤2.070。仍须非线性。
