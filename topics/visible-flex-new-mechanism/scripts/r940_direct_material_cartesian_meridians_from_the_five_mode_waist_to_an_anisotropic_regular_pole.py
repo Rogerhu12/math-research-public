@@ -730,7 +730,7 @@ def evaluate(D,Y,steps=8,log_info=False):
     if radius>1.49346 or old[0]['gap']<.6*radius+.000052:return np.inf
     if any(a['height'][0]>-.014 or a['cylinder'][0]>-.03 for a in old):return np.inf
     p=np.maximum.reduce([normop(x-c) for x in A])/bound
-    return (.9+.1*float((p**32).mean()**(1./32)))*bound+.002*max(0.,extra+.00211)+.04*max(0.,extra-.00139)
+    return (.76+.24*float((p**48).mean()**(1./48)))*bound+.00027*extra+.018*max(0.,extra-.00119)
 
 def trust_table(D,grid):
     def bases(t):
@@ -770,7 +770,7 @@ class Local:
         self.res=e-target
         self.q=weights
         self.offset=np.maximum(k-w*guard,0.)
-        pressure=4.4
+        pressure=3.35
         self.contact=-pressure*(W.T@self.offset)
         H=H+(pressure-1.)*(W.T@W)
         for B in self.B:
@@ -837,13 +837,7 @@ def propose(train,central,Y,mu,term,cycles,guard):
     dd=[a+row.solve(z0) for a,row in zip(initial,rows)]
     fit=max(float(normop(row.res+row.image(v)-dc).max()) for row,v in zip(rows,d))
     log("FORECAST",first=fit,raw=peak,curvature=max(float(normop(q).max()) for q in B),steps=cycles,seconds=time.monotonic()-started)
-    jets=[D.apply(v) for D,v in zip(bases,d)]
-    size1=max(float(np.max(np.abs(v[1:3]))) for v in jets)
-    size2=max(float(np.max(np.abs(v[3:]))) for v in jets)
-    size0=max(float(np.max(np.abs(v[0]))) for v in jets)
-    alpha=min(1.,.002/max(size1,1.e-30),.065/max(size2,1.e-30),.00065/max(size0,1.e-30))
-    log('PHYSICAL_TRUST',first=size1,second=size2,value=size0,alpha=alpha)
-    return [alpha*v for v in d],[alpha*alpha*v for v in dd]
+    return d,dd
 
 def marks(check,Y,cfg,clock):
     # One pair comprises azimuth j and its exchanged material azimuth.
@@ -973,88 +967,49 @@ def sampled(check,Y,i,j):
     log("MAP_TEST",error=diff,memory=memory(),seconds=time.monotonic()-started)
     return z,T
 
+
 def main():
     global started
     started=time.monotonic()
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
-    item=cfg["sources"][0];source=Path(item["input"])
-    assert hashlib.sha256(source.read_bytes()).hexdigest()==item["sha"]
-    parent=np.load(source,allow_pickle=False)
-    history=[]
-    si=cfg["sources"][1];p1=Path(si["input"])
-    assert hashlib.sha256(p1.read_bytes()).hexdigest()==si["sha"]
-    parent2=np.load(p1,allow_pickle=False)
-    for j,w in enumerate(cfg["past"]):
-        history.append((dict(knots=sorted(set(cfg["knots"]+w["add"])),angular=w["angular"]),parent2["level"+str(j)]))
-    for j,st in enumerate(cfg["patch"]):
-        knots=sorted(set(cfg["knots"]+st['add']))
-        grid=dict(knots=knots,angular=st["angular"])
-        sites=sorted(set(knots+[v for gg,_ in history for v in gg['knots']]))
-        test=Sheet(cfg,parent,grid,dict(sites=sites,az=cfg['full'],off=cfg["check"]["off"]),history,False)
-        ancient=parent2['pole'];off=0
-        R0=polar_rows(test.N)
-        for k0,body in enumerate(test.base):
-            r0=2 if k0==0 else 3
-            body[:,2]+=R0[:,:,:,:r0]@ancient[off:off+r0]
-            off+=r0
-        assert off==len(ancient)
-        del R0
-        log("PATCH_INPUT",level=j,variables=test.count,check=test.audit(np.zeros(test.count)),seconds=time.monotonic()-started)
-        test.N.tail=test.N.basis=test.N.seam=None
-        check=Dual(test,grid,False)
-        XC=Dual(test,grid,False,True)
-        test.sizes=np.r_[0,np.cumsum([XC.n]+[check.n]*len(check.initial))]
-        x=np.zeros(test.sizes[-1])
-        def position(x):
-            return [X+check.apply(x[test.sizes[i+1]:test.sizes[i+2]]) for i,X in enumerate(check.initial)]+[XC.X+XC.apply(x[:test.sizes[1]])]
-        for model in (check,XC):
-            model.design=grid
-            model.trust=None
-            model.whole=whole_penalty(model,cfg["whole"])
-            model.failed=np.array([],dtype=np.int64)
-        T=position(x)
-        hi=evaluate(check,T,66,True)
-        log("ALL_NINE",n=check.n,peak=hi)
-        assert np.isfinite(hi)
-        for cycle,(mu,ratio,nsteps) in enumerate(cfg["schedule"]):
-            I,J=marks(check,T,cfg,cycle)
-            train,Y=sampled(check,T,I,J)
-            TC,_=sampled(XC,[],I,J)
-            a,b=propose(train,TC,Y,mu,ratio,nsteps,st["guard"])
-            del train,Y,TC
-            push=np.concatenate(a[-1:]+a[:-1])
-            lift=np.concatenate(b[-1:]+b[:-1])
-            rate=hi;winner=None
-            for r in [1.,.64,.39,.225,.134,.062,.031,.012,.005,.002]:
-                v=x+r*push+r*r*lift
-                if r==1.:catch_rejected(check,position(v),cfg,cycle)
-                cost2=evaluate(check,position(v),66)
-                log("CENTER_LINE",cycle=cycle,scale=r,value=cost2)
-                if cost2<rate:
-                    rate=cost2
-                    winner=v,r
-                    if r==1. or rate<hi*.84:break
-                elif winner is not None:break
-            if winner is None:
-                log("CENTER_REJECT",cycle=cycle,peak=hi)
-                continue
-            x,alpha=winner
-            del T
-            T=position(x)
-            hi=evaluate(check,T,66,True)
-            log("CENTER_GO",cycle=cycle,peak=hi,alpha=alpha,seconds=time.monotonic()-started)
-        log("CENTRAL",norm=float(np.linalg.norm(x[:test.sizes[1]])))
-        body=[];polar=[]
-        for k in range(len(test.sizes)-1):
-            q=2 if k==0 else 3
-            a=x[test.sizes[k]:test.sizes[k+1]]
-            body.append(a[:-q]);polar.extend(a[-q:])
-            log("FITTED_POLE",idx=k,changes=a[-q:].tolist())
-        history.append((grid,np.concatenate(body)))
-        dst=out/f"global-{j}.npz"
-        np.savez_compressed(dst,pole=np.asarray(polar)+ancient,**{f"level{k}":b for k,(g,b) in enumerate(history)})
-        for q in [0,66,140]:
-            evaluate(check,T,q,True)
-        log("COUPLED_END",level=j,peak=hi,sha=hashlib.sha256(dst.read_bytes()).hexdigest(),
-            seconds=time.monotonic()-started,memory=memory())
-if __name__=="__main__":main()
+    def read(item):
+        p=Path(item['input'])
+        assert hashlib.sha256(p.read_bytes()).hexdigest()==item['sha']
+        return np.load(p,allow_pickle=False)
+    parent,parent2=[read(q) for q in cfg['sources']]
+    five_parent,five_body=[read(q) for q in cfg['five_sources']]
+    cf=cfg['five']
+    def grids(c,rows):
+        return [dict(knots=sorted(set(c['knots']+w['add'])),angular=w['angular']) for w in rows]
+    g17=grids(cfg,cfg['past']);g5=grids(cf,cf['corrections'])
+    knots=sorted(set(sum([q['knots'] for q in g17+g5],[])))
+    grid=dict(knots=knots,angular=32)
+    st=dict(sites=knots,az=cfg['full'],off=cfg['check']['off'])
+    old=Sheet(cfg,parent,grid,st,[(g,parent2['level%d'%j]) for j,g in enumerate(g17)],False)
+    pol=polar_rows(old.N);off=0
+    for i,body in enumerate(old.base):
+        q=2 if i==0 else 3
+        body[:,2]+=pol[:,:,:,:q]@parent2['pole'][off:off+q];off+=q
+    assert off==len(parent2['pole'])
+    fine=Sheet(cf,five_parent,grid,st,[(g,five_body['level%d'%j]) for j,g in enumerate(g5)],False)
+    fives=dict(zip(cf['ids'],fine.base))
+    original=old.base
+    old.base=[fives.get(k,p) for k,p in zip(cfg['ids'],old.base)]
+    D=Dual(old,grid,False)
+    fields=old.base[1:]+old.base[:1]
+    W=center_field([err(*whiten(fives[k],D.mult)) for k in [0,9,18]],140)
+    target=(1.+W[0],W[1]/np.sqrt(2.),1.+W[2])
+    records=[]
+    for i,(k,F) in enumerate(zip(cfg['ids'][1:]+cfg['ids'][:1],fields)):
+        e=err(*whiten(F,D.mult))
+        *_,hi,lo=pencil(target,(1.+e[0],e[1]/np.sqrt(2.),1.+e[2]))
+        d=np.maximum(hi-1.,1.-lo)
+        r=D.price(i,F)
+        ind=np.unravel_index(np.argmax(d),d.shape)
+        records.append(dict(id=k,own=float(d.max()),at=[float(D.N.v[ind[0]]),float(D.N.phi[ind[1]])],
+            focus=r['focus'],gap=r['gap'],radius=r['radius'],difference=float(abs(F-original[cfg['ids'].index(k)])[0].max())))
+    evaluate(D,fields,140,True)
+    log('MIXED_ANCHORS',reference=float(normop(W).max()),n=int(np.prod(D.shape)),records=records,seconds=time.monotonic()-started,memory=memory())
+    file=out/'mixed.json';file.write_text(json.dumps(records))
+    log('MIXED_SAVED',sha=hashlib.sha256(file.read_bytes()).hexdigest())
+if __name__=='__main__':main()
