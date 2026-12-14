@@ -1,298 +1,111 @@
-"""A genuine alternating-height static sphere, fitted to one rotational metric."""
-import os,sys,json,time,hashlib,resource
+"""Finite-amplitude seed search on actual alternating-height closed position fields."""
+import sys,json,time,hashlib
 from pathlib import Path
 import numpy as np
-import scipy.sparse as sp
-from scipy.interpolate import BSpline
-from scipy.integrate import solve_ivp
 from scipy.optimize import brentq
-from scipy.sparse.linalg import splu
-from math import pi
 START=time.monotonic()
 def log(t,**d):print(t,json.dumps(d),flush=True)
-def memory():return resource.getrusage(resource.RUSAGE_SELF).ru_maxrss//1024
-def smooth(t):
- if t<=0:return 0.
- if t>=1:return 1.
- a=np.exp(-1/t);b=np.exp(-1/(1-t));return a/(a+b)
-def normop(a,b,c):return .5*(np.abs(a+c)+np.sqrt((a-c)**2+4*b*b))
 def dot(a,b):return np.sum(a*b,axis=0)
-def cross(a,b):return np.cross(a.T,b.T).T
-class Reference:
- def __init__(self,cfg):
-  self.cfg=cfg;self.width=cfg['ramp']
-  self.breaks=np.cumsum([1.06/1.43,.545/.627,(2*pi*217*np.sqrt(2)/2000-.545)/.311])
-  self.X=float(self.breaks[-1]+cfg['tail_length'])
-  def shoot(q,full=False):
-   def rhs(x,y):
-    f,p,z,Y,W=y;B=self.B(x,q)
-    return [p,B*f,1/f**2,2*W,2*B*Y]
-   sol=solve_ivp(rhs,[0,self.X],[1.,0.,0.,0.,1.],method='DOP853',rtol=2.4e-13,atol=4.e-14,
-                 max_step=min(.015,self.width/3),dense_output=True)
-   assert sol.success
-   if full:return sol
-   F,P,Z,Y,W=sol.y[:,-1];return W+q*Y
-  self.q=brentq(lambda q:shoot(q),.18,.36,xtol=2.e-14)
-  self.sol=shoot(self.q,True)
-  F,P,Z,Y,W=self.sol.y[:,-1]
-  self.C=(F+P/self.q)/2;self.D=(F-P/self.q)/2
-  self.Z=Z+1/(2*self.q*self.C*F);self.Y=Y
-  assert self.C>0 and self.D>0 and abs(W+self.q*Y)<2.e-11
-  log('REFERENCE',q=self.q,X=self.X,C=self.C,D=self.D,pole_height=self.Z,terminal=[F,P,Z,Y,W],
-      seconds=time.monotonic()-START)
- def B(self,x,q):
-  a=1.43**2
-  for c,delta in zip(self.breaks,[-.627**2-1.43**2,-.311**2+.627**2,q*q+.311**2]):
-   a+=delta*smooth((x-c)/self.width+.5)
-  return a
- def pole(self,rho,power):
-  S=self.C+self.D*rho*rho;v=rho**power/S
-  w=2*self.D*rho*rho/S
-  return [v,-self.q*v*(power-w),self.q**2*v*((power-w)**2-4*self.C*self.D*rho*rho/S**2)]
- def values(self,x,rho):
-  n=len(x);r=np.empty(n);z=r.copy();rp=r.copy();zp=r.copy();rpp=r.copy();zpp=r.copy();U=r.copy();V=r.copy()
-  inside=rho<0
-  if inside.any():
-   f,p,zz,Y,W=self.sol.sol(x[inside]);B=np.array([self.B(t,self.q) for t in x[inside]])
-   r[inside]=1/f;z[inside]=zz;rp[inside]=-p/f**2;zp[inside]=1/f**2
-   rpp[inside]=2*p*p/f**3-B/f;zpp[inside]=-2*p/f**3
-   U[inside]=Y/(3*f);V[inside]=p*U[inside]-W/6
-  h=~inside
-  if h.any():
-   t=rho[h];S=self.C+self.D*t*t
-   rr,rrp,rrpp=self.pole(t,1)
-   r[h]=rr;rp[h]=rrp;rpp[h]=rrpp
-   z[h]=self.Z-t*t/(2*self.q*self.C*S)
-   zp[h]=t*t/S**2
-   zpp[h]=-2*self.q*t*t*(self.C-self.D*t*t)/S**3
-   U[h]=self.Y*t**3/(3*S)
-   V[h]=self.q*self.Y*t*t*(3*self.C-self.D*t*t)/(6*S)
-  return r,z,rp,zp,rpp,zpp,U,V
-class Radial:
- def __init__(self,ref,knots,even,power,x,rho):
-  self.even=even;self.power=power;self.knots=knots
-  tt=np.r_[np.repeat(0.,6),knots[1:-1],np.repeat(ref.X,6)]
-  nb=len(tt)-6;B=BSpline(tt,np.eye(nb),5)
-  start=[1] if even else [0,2]
-  L=np.vstack([B(0,j) for j in start]+[B(ref.X,j) for j in range(3)])
-  piv=([1] if even else [0,2])+[nb-3,nb-2,nb-1]
-  free=np.array([j for j in range(nb) if j not in piv])
-  self.np=ref.cfg['pole_terms'];nt=self.np
-  self.n=len(free)+nt
-  Q=np.zeros((nb,self.n));Q[free,np.arange(len(free))]=1.
-  Q[piv,:len(free)]=-np.linalg.solve(L[:,piv],L[:,free])
-  ending=np.array([ref.pole(np.array([1.]),power+2*j) for j in range(nt)]).reshape(nt,3).T
-  Z=np.vstack([np.zeros((len(start),nt)),ending])
-  Q[piv,-nt:]=np.linalg.solve(L[:,piv],Z)
-  assert np.max(abs(L@Q-np.c_[np.zeros((len(start)+3,len(free))),Z]))<2.e-7
-  self.Q=Q;self.B=B;self.ref=ref
-  self.P=self.evaluate(x,rho)
-  self.waist=np.asarray(B(0,0)@Q)
- def evaluate(self,x,rho):
-  result=[];inside=rho<0
-  for order in range(3):
-   P=np.zeros((len(x),self.n))
-   P[inside]=self.B(x[inside],order)@self.Q
-   for j in range(self.np):P[~inside,-self.np+j]=self.ref.pole(rho[~inside],self.power+2*j)[order]
-   P[np.abs(P)<2.e-15]=0.
-   result.append(sp.csr_matrix(P))
-  return result
-class Sphere:
- pairs=[(0,0),(1,0),(0,1),(2,0),(1,1),(0,2)]
- def __init__(self,cfg,ref,knots,check=False):
-  self.cfg=cfg;self.ref=ref;self.knots=knots
-  off=np.array(cfg['check_offsets'] if check else cfg['offsets'])
-  xi=np.unique(np.r_[0.,(knots[:-1,None]+np.diff(knots)[:,None]*off).ravel(),ref.X])
-  pn=cfg['check_pole'] if check else cfg['pole_intervals']
-  pr=np.unique(np.r_[np.linspace(.0001,1.,pn+1),.00001,.00003,.0001,.0003,.001,.003,.01,.03])
-  self.x=np.r_[xi,np.zeros(len(pr))];self.rho=np.r_[np.full(len(xi),-1.),pr]
-  self.nr=len(self.x);self.na=cfg['check_angles']+1 if check else cfg['angles']
-  self.theta=np.linspace(0.,pi/2,self.na) if check else (np.arange(self.na)+.5)*pi/(2*self.na)
-  wt=np.ones(self.na)
-  if check:wt[[0,-1]]=.5
-  wt/=wt.sum();self.wt=wt
-  self.nsites=self.nr*self.na
-  self.mean=sp.kron(sp.eye(self.nr,format='csr'),sp.csr_matrix(wt[None,:]),format='csr')
-  self.repeat=sp.kron(sp.eye(self.nr,format='csr'),sp.csr_matrix(np.ones((self.na,1))),format='csr')
-  self.fields=[];at=0
-  h=cfg['harmonics']
-  for kind,m in [('w',j) for j in range(-2*h+1,2*h,2)]+[('z',2*j) for j in range(h+1)]:
-   even=(m%4==1) if kind=='w' else (m%4==2)
-   power=max(3,abs(m)) if kind=='w' and m!=1 else (1 if kind=='w' else m)
-   D=Radial(ref,knots,even,power,self.x,self.rho)
-   self.fields.append((kind,m,D,at));at+=D.n
-  self.n=at;self.maps=[]
-  for da,db in self.pairs:
-   axes=[]
-   for axis in range(3):
-    mats=[]
-    for kind,m,D,start in self.fields:
-     if (kind=='w' and axis<2) or (kind=='z' and axis==2):
-      phase=-pi/2 if axis==1 else 0.
-      a=np.cos(m*self.theta+phase+db*pi/2)*m**db
-      if m==0 and db==0:a=np.ones(self.na)
-      mats.append(sp.kron(D.P[da],sp.csr_matrix(a[:,None]),format='csr'))
-     else:mats.append(sp.csr_matrix((self.nsites,D.n)))
-    axes.append(sp.hstack(mats,format='csr'))
-   self.maps.append(axes)
-  r,z,rp,zp,rpp,zpp,U,V=ref.values(self.x,self.rho)
-  self.radial_base=(r,z,rp,zp,rpp,zpp)
-  c=np.cos(self.theta);s=np.sin(self.theta);zero=np.zeros((self.nr,self.na))
-  self.base=np.array([
-   [r[:,None]*c,r[:,None]*s,np.broadcast_to(z[:,None],zero.shape)],
-   [rp[:,None]*c,rp[:,None]*s,np.broadcast_to(zp[:,None],zero.shape)],
-   [-r[:,None]*s,r[:,None]*c,zero],
-   [rpp[:,None]*c,rpp[:,None]*s,np.broadcast_to(zpp[:,None],zero.shape)],
-   [-rp[:,None]*s,rp[:,None]*c,zero],
-   [-r[:,None]*c,-r[:,None]*s,zero]]).reshape(6,3,-1)
-  self.E0=rp*rp+zp*zp;self.G0=r*r
-  self.eu=np.repeat(np.sqrt(self.E0),self.na);self.ev=np.repeat(r,self.na)
-  self.DU=[M.multiply((1/self.eu)[:,None]).tocsr() for M in self.maps[1]]
-  self.DV=[M.multiply((1/self.ev)[:,None]).tocsr() for M in self.maps[2]]
-  self.U0=self.base[1]/self.eu;self.V0=self.base[2]/self.ev
-  self.amplitude=np.zeros(self.n);self.linear=np.zeros(self.n)
-  for kind,m,D,start in self.fields:
-   target=None
-   if kind=='w' and m==3:target=.25*U
-   if kind=='w' and m==-1:target=.75*U
-   if kind=='z' and m==2:
-    target=V;self.amplitude[start:start+D.n]=D.waist
-   if target is not None:
-    self.linear[start:start+D.n]=np.linalg.lstsq(D.P[0].toarray(),target,rcond=1.e-13)[0]
-  self.linear/=(-6*float(self.amplitude@self.linear))
-  self.reg=None
-  if not check:
-   connection=(rp*rpp+zp*zpp)/self.E0
-   h1=np.repeat(connection,self.na);h2=np.repeat(rp/r,self.na);h3=np.repeat(r*rp/self.E0,self.na)
-   self.reg=sp.csc_matrix((self.n,self.n))
-   for axis in range(3):
-    xx=(self.maps[3][axis]-self.maps[1][axis].multiply(h1[:,None])).multiply((1/self.eu**2)[:,None]).tocsr()
-    xy=(self.maps[4][axis]-self.maps[2][axis].multiply(h2[:,None])).multiply((1/(self.eu*self.ev))[:,None]).tocsr()
-    yy=(self.maps[5][axis]+self.maps[1][axis].multiply(h3[:,None])).multiply((1/self.ev**2)[:,None]).tocsr()
-    self.reg=self.reg+xx.T@xx+2*(xy.T@xy)+yy.T@yy
-   self.reg=self.reg.tocsc()
-  log('DESIGN',check=check,variables=self.n,sites=self.nsites,radial=self.nr,angles=self.na,
-      linear_amplitude=float(self.amplitude@self.linear),seconds=time.monotonic()-START,memory=memory())
- def derivatives(self,x):
-  return self.base+np.array([[M@x for M in row] for row in self.maps])
- def residual(self,x,jac=False):
-  U=self.U0+np.array([M@x for M in self.DU])
-  V=self.V0+np.array([M@x for M in self.DV])
-  a,b,c=dot(U,U),dot(U,V),dot(V,V)
-  am=np.asarray(self.mean@a).ravel();av=self.repeat@am
-  r=np.r_[a-av,np.sqrt(2)*b,c-1.]
-  e=normop((a-av)/av,b/np.sqrt(av),c-1.)
-  report=dict(peak=float(e.max()),rms=float(np.sqrt(np.mean(r*r))),
-    amplitude=float(-6*self.amplitude@x),metric_min=float(am.min()),metric_max=float(am.max()))
-  if not jac:return report
-  J0=sum(M.multiply((2*u)[:,None]) for M,u in zip(self.DU,U))
-  J0=J0-self.repeat@(self.mean@J0)
-  J1=np.sqrt(2)*sum(M.multiply(u[:,None])+N.multiply(v[:,None]) for M,N,u,v in zip(self.DU,self.DV,V,U))
-  J2=sum(M.multiply((2*v)[:,None]) for M,v in zip(self.DV,V))
-  J=sp.vstack([J0,J1,J2],format='csr')
-  return r,J,report
- def geometry(self,x):
-  F,A,B,C,E,G=self.derivatives(x)
-  a,b,c=dot(A,A),dot(A,B),dot(B,B);det=a*c-b*b
-  if det.min()<=0:return dict(immersed=False,focus=1.e20)
-  N=cross(A,B)/np.sqrt(det)
-  ii=[dot(N,V) for V in (C,E,G)];p,q,r=ii
-  aa=p/a;bb=(q-p*b/a)/np.sqrt(det);cc=(r*a-2*q*b+p*b*b/a)/det
-  k=.5*(abs(aa+cc)+np.sqrt((aa-cc)**2+4*bb*bb))
-  radius=np.sqrt(dot(F,F));ii=int(np.argmax(k))
-  # The rotational comparison is induced by the angular average of E and fixed G0.
-  exactE=np.asarray(self.mean@a).ravel()
-  exactEp=np.asarray(self.mean@(2*dot(A,C))).ravel()
-  rr,zz,rp,zp,rpp,zpp=self.radial_base
-  Kg=(rp*exactEp/2-rpp*exactE)/(rr*exactE**2)
-  return dict(immersed=True,focus=float(.2*radius.max()*k.max()),curvature=float(k.max()),radius=float(radius.max()),
-    focal_site=[float(self.x[ii//self.na]),float(self.rho[ii//self.na]),float(self.theta[ii%self.na])],
-    Krot_min=float(Kg.min()),Krot_max=float(Kg.max()),seconds=time.monotonic()-START)
- def marks(self,x):
-  # Evaluate complete four-label orbits at the two vertical meridians.
-  a0=np.zeros((3,self.nr));a1=a0.copy()
-  r,z,*_=self.radial_base
-  a0[0]=r;a0[2]=z;a1[1]=r;a1[2]=z
-  for kind,m,D,start in self.fields:
-   y=D.P[0]@x[start:start+D.n]
-   if kind=='w':
-    a0[0]+=y;a1[0]+=np.cos(m*pi/2)*y;a1[1]+=np.sin(m*pi/2)*y
-   else:
-    a0[2]+=y;a1[2]+=np.cos(m*pi/2)*y
-  v=np.sqrt((a0[0]-a1[1])**2+(abs(a0[2])-abs(a1[2]))**2)
-  j=int(np.argmax(v))
-  return dict(marked=float(v[j]),at=[float(self.x[j]),float(self.rho[j])],
-      meridian0=a0[:,j].tolist(),meridian1=a1[:,j].tolist())
-def solve(M,x,goal,cfg,stage):
- current=-6*float(M.amplitude@x)
- x=x+(goal-current)*M.linear
- report=M.residual(x);geo=M.geometry(x)
- log('STATIC_START',stage=stage,goal=goal,metric=report,geometry=geo,marks=M.marks(x))
- mu=cfg['damping'];accepted=0
- for it in range(cfg['iterations']):
-  r,J,report=M.residual(x,True)
-  if report['peak']<cfg['tolerance']:break
-  # Equal Frobenius weights preserve the exact angular projection.
-  lam=cfg['curvature_regularization'][min(it,len(cfg['curvature_regularization'])-1)]
-  H=((J.T@J)+lam*M.reg).tocsc();diag=np.maximum(H.diagonal(),1.e-10)
-  got=False
-  for trial in range(5):
-   A=H+sp.diags(mu*diag+1.e-13,format='csc')
-   S=sp.diags(1/np.sqrt(diag),format='csc')
-   solver=splu((S@A@S).tocsc(),permc_spec='COLAMD')
-   def inv(v):return S@solver.solve(S@v)
-   response=inv(M.amplitude);strength=float(M.amplitude@response)
-   assert strength>1.e-20
-   dx=inv(-J.T@r);dx-=response*(float(M.amplitude@dx)/strength)
-   assert abs(float(M.amplitude@dx))<2.e-9
-   for fac in [1.,.5,.25,.125,.0625,.03125,.015625]:
-    z=x+fac*dx;q=M.residual(z)
-    if q['rms']>=report['rms']*(1-1.e-7):continue
-    g=M.geometry(z)
-    if not g['immersed'] or g['focus']>cfg['focal_ceiling']:continue
-    if q['metric_min']<.05 or q['metric_max']>20:continue
-    x=z;got=True;accepted+=1;mu=max(cfg['minimum_damping'],mu*.4)
-    log('STATIC_STEP',stage=stage,iteration=it,trial=trial,fraction=fac,damping=mu,curvature_regularization=lam,metric=q,geometry=g,
-        marks=M.marks(x),seconds=time.monotonic()-START,memory=memory())
-    break
-   if got:break
-   mu*=12
-  if not got:
-   log('STATIC_STOP',stage=stage,iteration=it,metric=report,damping=mu,reason='no accepted constrained Newton step')
-   break
- return x,accepted
+def cross(a,b):return np.moveaxis(np.cross(np.moveaxis(a,0,-1),np.moveaxis(b,0,-1)),-1,0)
+def normop(a,b,c):return .5*(abs(a+c)+np.sqrt((a-c)**2+4*b*b))
+def profile(par,n):
+ a,h,b,j,c,k=par
+ state=np.array([1.,0.,0.,0.,1.]);rows=[];Bs=[]
+ for rate,phase in [(a,h),(-b,j),(-c,k)]:
+  v=abs(rate);f,p,z,Y,W=state
+  t=np.linspace(0,phase,n)
+  if rate>0:C=np.cosh(t);S=np.sinh(t)
+  else:C=np.cos(t);S=np.sin(t)
+  ff=C*f+S*p/v;pp=C*p+rate*S*f;zz=z+S/(v*f*ff)
+  YY=(2*C*C-1)*Y+2*C*S*W/v;WW=(2*C*C-1)*W+2*rate*C*S*Y
+  if ff.min()<.25 or pp.min()<-.0001:return None
+  vls=np.array([ff,pp,zz,YY,WW]);rows.append(vls);Bs.extend([rate*v]*n);state=vls[:,-1]
+ F,P,Z,Y,W=state
+ if Y<=.1 or W>=0:return None
+ q=-W/Y
+ if not .12<q<2.5:return None
+ C=(F+P/q)/2;D=(F-P/q)/2
+ if C<=0 or D<=0:return None
+ Zi=Z+1/(2*q*C*F)
+ rho=np.geomspace(1,1.e-5,n*2)
+ f=C/rho+D*rho;p=q*(C/rho-D*rho);z=Zi-rho*rho/(2*q*C*(C+D*rho*rho))
+ yy=Y*rho*rho;ww=-q*yy
+ rows.append(np.array([f,p,z,yy,ww]));Bs.extend([q*q]*len(rho))
+ f,p,z,Y,W=np.concatenate(rows,axis=1);B=np.array(Bs)
+ r=1/f;rp=-p/f**2;zp=1/f**2;rpp=2*p*p/f**3-B/f;zpp=-2*p/f**3
+ U=Y/(3*f);Up=2*W/(3*f)-p*Y/(3*f*f)
+ Upp=B*Y/f-4*p*W/(3*f*f)+2*p*p*Y/(3*f**3)
+ V=p*U-W/6;Vp=p*Up;Vpp=B*f*Up+p*Upp
+ cap=1/q
+ return (r,z,rp,zp,rpp,zpp,U,V,Up,Vp,Upp,Vpp),dict(q=q,pole=Zi,cap=cap,end=[F,P,Z,Y[-1],W[-1]],par=list(par))
+def fields(data,na):
+ r,z,rp,zp,rpp,zpp,U,V,Up,Vp,Upp,Vpp=data
+ ph=np.linspace(0,np.pi/2,na);c=np.cos(ph);s=np.sin(ph);C=np.cos(2*ph);S=np.sin(2*ph)
+ A=.25*np.cos(3*ph)+.75*c;B=.25*np.sin(3*ph)-.75*s
+ A1=-.75*np.sin(3*ph)-.75*s;B1=.75*np.cos(3*ph)-.75*c
+ A2=-2.25*np.cos(3*ph)-.75*c;B2=-2.25*np.sin(3*ph)+.75*s
+ def o(v,w):return v[:,None]*w[None,:]
+ zero=np.zeros((len(r),len(ph)));one=np.ones(len(ph))
+ base=np.array([[o(r,c),o(r,s),o(z,one)],
+  [o(rp,c),o(rp,s),o(zp,one)],[-o(r,s),o(r,c),zero],
+  [o(rpp,c),o(rpp,s),o(zpp,one)],[-o(rp,s),o(rp,c),zero],[-o(r,c),-o(r,s),zero]])
+ wave=np.array([[o(U,A),o(U,B),o(V,C)],
+  [o(Up,A),o(Up,B),o(Vp,C)],[o(U,A1),o(U,B1),-2*o(V,S)],
+  [o(Upp,A),o(Upp,B),o(Vpp,C)],[o(Up,A1),o(Up,B1),-2*o(Vp,S)],
+  [o(U,A2),o(U,B2),-4*o(V,C)]])
+ return base,wave
+def marks(data,e):
+ r,z,_,_,_,_,U,V,*_=data
+ good=(r>1.e-7)&((r-e*abs(U))>0)
+ g=np.sqrt((2*e*U)**2+(abs(z+e*V)-abs(z-e*V))**2)
+ g[~good]=0
+ return float(g.max())
+def evaluate(data,B,W,e):
+ F,A,C,D,E,G=B+e*W
+ a,b,c=dot(A,A),dot(A,C),dot(C,C);det=a*c-b*b
+ if np.any(det<=0):return None
+ N=cross(A,C)/np.sqrt(det)
+ p,q,r=[dot(N,H) for H in [D,E,G]]
+ x=p/a;y=(q-p*b/a)/np.sqrt(det);z=(r*a-2*q*b+p*b*b/a)/det
+ curv=normop(x,y,z);radius=np.sqrt(dot(F,F)).max()
+ E0=dot(B[1],B[1]);G0=dot(B[2],B[2])
+ u=a/E0;v=b/np.sqrt(E0*G0);w=c/G0
+ mean=np.trapezoid(u,dx=1/(u.shape[1]-1),axis=1)[:,None]
+ err=normop((u-mean)/mean,v/np.sqrt(mean),w-1)
+ focus=float(.2*radius*curv.max());gap=marks(data,e)
+ return dict(focus=focus,curvature=float(curv.max()),radius=float(radius),amplitude=e,marked=gap,
+     ratio=gap/(2*radius),error=float(err.max()))
 def main():
  cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
- ref=Reference(cfg)
- knots=np.unique(np.r_[np.linspace(0,ref.X,cfg['radial_intervals']+1),
-   np.concatenate([c+np.linspace(-cfg['ramp'],cfg['ramp'],13) for c in ref.breaks])])
- knots=knots[(knots>=0)&(knots<=ref.X)]
- M=Sphere(cfg,ref,knots);x=np.zeros(M.n)
- r0,J0,_=M.residual(x,True)
- probe=np.random.default_rng(428).normal(size=M.n)*1.e-7
- finite=M.residual(probe,True)[0]-r0
- predicted=J0@probe
- log('JET_AUDIT',linear_null=float(abs(J0@M.linear).max()),derivative_defect=float(abs(finite-predicted).max()),
-     probe_effect=float(abs(predicted).max()),linear_regularizer=float(M.linear@(M.reg@M.linear)))
- log('STATIC_ZERO',metric=M.residual(x),geometry=M.geometry(x),marks=M.marks(x))
- records=[]
- for stage,e in enumerate(cfg['amplitudes']):
-  x,accepted=solve(M,x,e,cfg,stage)
-  D=M.residual(x);G=M.geometry(x);V=M.marks(x)
-  p=out/('static-%d.npz'%stage)
-  np.savez_compressed(p,x=x,knots=knots,config=json.dumps(cfg),q=ref.q,reference=[ref.C,ref.D,ref.Z,ref.X],
-                       metric=json.dumps(D),geometry=json.dumps(G),marks=json.dumps(V))
-  rec=dict(stage=stage,amplitude=e,metric=D,geometry=G,marks=V,accepted=accepted,
-           sha=hashlib.sha256(p.read_bytes()).hexdigest())
-  records.append(rec);log('STATIC_SAVED',**rec)
-  if D['peak']>cfg['advance_tolerance'] or G['focus']>cfg['focal_ceiling']:
-   break
- count=M.n
- del M
- C=Sphere(cfg,ref,knots,True)
- assert C.n==count
- D=C.residual(x);G=C.geometry(x);V=C.marks(x)
- log('STATIC_AUDIT',metric=D,geometry=G,marks=V,seconds=time.monotonic()-START)
- p=out/'report.json';p.write_text(json.dumps(dict(records=records,audit=dict(metric=D,geometry=G,marks=V))))
- log('STATIC_COMPLETE',sha=hashlib.sha256(p.read_bytes()).hexdigest(),seconds=time.monotonic()-START,memory=memory())
+ rng=np.random.default_rng(cfg['seed']);best=[];valid=0
+ baseline=[1.43,1.06,.627,.545,.311,2*np.pi*217*np.sqrt(2)/2000-.545]
+ for i in range(cfg['trials']):
+  if i==0:par=baseline
+  elif i<cfg['trials']//2:
+   par=np.array(baseline)*np.exp(rng.normal(size=6)*[.24,.18,.30,.25,.35,.32])
+  else:
+   a=rng.uniform(.8,2.1);h=rng.uniform(.50,1.25);b=rng.uniform(.25,.90);c=rng.uniform(.15,.80)
+   total=rng.uniform(.72,1.35);j=rng.uniform(.15,total-.10);par=[a,h,b,j,c,total-j]
+  result=profile(par,cfg['radial_per_block'])
+  if result is None:continue
+  data,meta=result;B,W=fields(data,cfg['angles'])
+  r,z,_,_,_,_,U,V,*_=data
+  pos=abs(U)>1.e-5
+  upper=min(1.,.92*float(np.min(r[pos]/abs(U[pos]))))
+  def ratio(e):
+   radius=np.sqrt(dot(B[0]+e*W[0],B[0]+e*W[0])).max()
+   return marks(data,e)/(2*radius)
+  if upper<.005 or ratio(upper)<cfg['ratio']:continue
+  e=brentq(lambda v:ratio(v)-cfg['ratio'],.0001,upper,xtol=2.e-10)
+  val=evaluate(data,B,W,e)
+  if val is None:continue
+  valid+=1;rec=dict(index=i,**meta,**val)
+  score=val['focus']+.035*np.log1p(val['error'])
+  rec['score']=float(score)
+  if len(best)<cfg['keep'] or score<best[-1]['score']:
+   best.append(rec);best.sort(key=lambda t:t['score']);best=best[:cfg['keep']]
+   log('SEED_ACCEPT',**rec,valid=valid,seconds=time.monotonic()-START)
+  if i%250==0:log('SEED_PROGRESS',index=i,valid=valid,best=best[0] if best else None,seconds=time.monotonic()-START)
+ p=out/'seeds.json';p.write_text(json.dumps(best))
+ log('SEED_COMPLETE',sha=hashlib.sha256(p.read_bytes()).hexdigest(),trials=cfg['trials'],valid=valid,best=best[:5],seconds=time.monotonic()-START)
 if __name__=='__main__':main()
