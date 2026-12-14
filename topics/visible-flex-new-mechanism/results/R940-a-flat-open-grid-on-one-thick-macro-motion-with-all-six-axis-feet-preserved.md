@@ -106,3 +106,53 @@ Indeed the normal changes by at most $3\cdot10^{-8}$, and after division by $l^2
 The diameter increases by less than $2\cdot10^{-8}$. All six axis positions are unchanged at every time, not merely at the two endpoints. Use the same interval of final half-chord values from the [axial proof](./R940-matching-the-exact-full-tensor-on-the-three-closed-mirrors-by-physical-calibration-and-material-maps.md), with gain above $.896425$. Choose a value outside the critical values of the **modified** initial radial distance away from zero, by Sard's theorem. The corresponding new axis point is critical at the time attaining that value by the two crossing reflections. Central symmetry forces any congruence to preserve the center and critical radial values. This gives positive image displacement at a time with material displacement above $.896425>.30015D$.
 
 The construction selects the scales once. It does not take a sequence of shrinking widths as an approximation to an exact solution of the disk problems.
+## Keeping the area form on the entire sphere
+
+**Further geometric implication.** Suppose the starting registration matches one area form everywhere as well as the full metric on $E$. This is the extra hypothesis in the [four-scalar area construction](./R940-a-whole-sphere-with-exact-area-everywhere-and-the-entire-metric-on-three-closed-mirrors.md). The flat grid can be achieved **while retaining pointwise equality of the area forms on the whole sphere**, with the same total area. The common density may change. Take the actual metric at any preselected time for the new comparison. A strict global comparison threshold already satisfied with this choice at the start can be preserved. This does not import a numerical threshold from a registration having different images or different material maps.
+
+Here are details of the regularity and estimates. We are given a family continuous in spatial $C^2$ with a common smooth network chart as above. Write $g_t$ for its metrics and assume that $dA_{g_t}$ is independent of $t$. For a reach lower bound $R_0=.298686$ use $K=1/R_0$, choose $\tau=10^{-8}$ in both profiles, and keep the other smallness tests. The same proof gives a curvature increase less than $.000004$.
+Indeed the longitudinal increment is at most $6\tau K+126000(3K\tau b^2)<.00000021$, the transverse multiplier at most $1+30\tau$, and each frame error below $10^4 M\xi=10^{-9}$. The bounds in the proof may be tightened by decreasing the scales. In particular all position and first derivative errors can be below $10^{-10}$. The short and long chord proof now applies with $R=.29867$. For the data of the four-scalar construction this preserves $D<2.986624$, $\operatorname{reach}>.100002D$ and, by using the same final axial gain, $\delta_{\rm mat}>.30014D$ with $\delta_{\rm E}>0$.
+
+### Smooth models retaining exact straight ends
+
+First make the scale choices in the flat construction so the changes are arbitrarily small in $C^1$, using a common bound for the second derivatives. The preceding estimates control the full second derivatives, including the tangential components, and this bound is independent of the small widths. For each such choice one can then make an arbitrarily small $C^2$ change, obtaining spatially smooth images with the product models exactly intact in a narrower neighborhood, including the straight corners. The following construction gives the needed relative approximation.
+
+On each arc of the model use smooth convolution on its tangent angle, extended by constants through both ends. Retain shorter constant end intervals. Integrating the new tangent gives arbitrarily small endpoint error. Correct the two coordinates exactly by the same two-angle contraction, using smooth bumps of integral one inside the indicated intervals. The endpoint matrices remain uniformly invertible by the same angle estimates. The corrected angles converge in $C^1$, hence the arcs converge in $C^2$ to the straight-ended arcs and have precisely the desired unit speeds and endpoints. Choose by reflection on the other arcs. On a smaller fixed flat neighborhood take these new cylindrical and planar models. Smooth the complete physical position independently and equivariantly in material charts. Blend the two using fixed smooth cutoffs whose transitions lie entirely inside the old product neighborhood, with smaller planar squares where two strip charts overlap. Since the widths have already been fixed before this smoothing, $C^2$ error can be made as small as prescribed. The smoothed maps are continuous in time in all smooth spatial norms.
+
+### A physical area correction away from the strips
+
+Fix a smooth material cutoff $\chi$ supported away from $E$, invariant by reflection, equal to one outside a small neighborhood of $E$. For an immersion $Z$ use the change $Z\mapsto(1+\lambda\chi)Z$. At zero the area derivative is
+$$
+  \int_M \big(2\chi+\langle Z,dZ(\nabla_{g_Z}\chi)\rangle\big)\,dA_{g_Z}.
+$$
+For the starting family the derivative tends uniformly to twice its area as the excluded neighborhood shrinks. Indeed use a product of one-dimensional cutoffs of the signed round distances to the three mirrors in strips of width $l$, with derivative $O(1/l)$. The factor multiplying each such derivative vanishes on its mirror by reflection and is $O(l)$ nearby, uniformly by the original spatial $C^2$ bound. The error is supported on a set of area $O(l)$, including overlaps.
+
+Fix the cutoff once with strictly positive uniform derivative. For the modified families the derivative remains bounded below on a common interval about zero by $C^1$ closeness. Their total area errors tend uniformly to zero. There is a unique nearby continuous choice of $\lambda_t$ restoring the original total area at each clock. This correction tends to zero even in spatial $C^2$ by the uniform derivative bounds. Choose the flat strips sufficiently thin so the cutoff vanishes there. The axes and their entire crossing squares are preserved. There is slack to keep the curvature and reach estimates above.
+
+### Compactly supported density transport on each disk
+
+Identify the positive spherical octant with a fixed planar triangle by dividing the three coordinates by their sum. Denote the smooth resulting densities of the last family by $f_t$ in planar coordinates. They agree on an open collar of the triangle boundary, by the common product metric. By reflection and the total area equation their masses agree. They have a common positive lower bound and a common bound on first derivatives since positions remain $C^1$-close with uniformly bounded second derivatives. For any fixed $c$ one has $\epsilon=\sup_t\|f_t-f_c\|_\infty\to0$ as the modifications tend to zero, by the starting area hypothesis.
+
+For $r=f_c-f_t$ extended by zero outside the triangle take a nonnegative smooth bump $\rho$ of integral one supported in a fixed interior ball. Put
+$$
+ V(x)=\int r(y)(x-y)\int_1^\infty
+                         \rho(y+a(x-y))\,a\,da\,dy.
+$$
+Its support lies in the convex hull of the two supports, a compact subset of the open triangle. Testing against a smooth scalar function $\zeta$ and substituting $z=y+a(x-y)$ gives
+$$
+ \int V\cdot\nabla\zeta=
+ \iint r(y)\rho(z)\int_1^\infty
+       (z-y)\cdot\nabla\zeta\big(y+(z-y)/a\big)\,\frac{da}{a^2}\,dz\,dy
+   =-\int r\zeta .
+$$
+The constant term vanishes by zero mass. Thus $\operatorname{div}V=r$.
+
+For $a\in[1,T]$ the formula and its first derivative are bounded by $C T^3\epsilon$, with no dependence on collar width. For $a\ge T\ge2$ change the inner spatial variable to $z$, obtaining the integrand
+$$
+ \rho(z)(z-x)r\big(x+(x-z)/(a-1)\big)\,\frac{a}{(a-1)^3}.
+$$
+This tail has $C^1$ norm at most $C/T$ by the uniform first derivative bound. The same representation shows smoothness and time continuity in the smooth norms at any fixed choice of widths. Hence $V$ tends to zero in $C^1$, for example using $T=\max(2,\epsilon^{-1/4})$ when $\epsilon>0$. No control of second derivatives of the flow uniformly in the shrinking widths is needed.
+
+Integrate the vector field $V/((1-u)f_c+u f_t)$ from $u=0$ to $u=1$. Differentiating the pullback of this interpolated density shows that the end diffeomorphism pulls $f_t$ back to $f_c$. Its $C^1$ distance from the identity tends uniformly to zero by the bounds just proved. It equals the identity in a common open boundary collar for the chosen family, is identity at $c$, and extends by reflection. After precomposition the metric still equals the one at $c$ on a fixed open grid and the area forms coincide globally. This last material change preserves all images and axis tracks.
+
+The limiting argument selects one finite construction with strict geometric margins. The offered reduction leaves the two-dimensional shear on the eight interior disks to be solved at fixed input.

@@ -76,3 +76,4 @@
 - 2026-12-14 21:14:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 实测同一H1整腰的正片符号门，比较原40区首姿任意两腰足的有向支撑差。区别旧曲率修正比较对象与本次真实新中姿。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
 
 - 2026-12-14 21:14:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明。3f737d06旧腰积分未付变系数奇项，改以每项半径付价，49393235707复核1136段，M<.00003311968。原整三轴校准、镜网与全闭几何预算均保留。两面积数值另复核。
+- 2026-12-14 21:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [真开领加全球保面积](results/R940-a-flat-open-grid-on-one-thick-macro-motion-with-all-six-axis-feet-preserved.md#keeping-the-area-form-on-the-entire-sphere)，给定D四标输入，校正面积物理钮避镜，单盘紧支散度解一喷估计不依赖开领宽。统一真时、真管、两宏保，余盘内剪切。
