@@ -44,8 +44,8 @@ def main():
     base=src.native(0,0.)
     poly=src.reverse(src.spectral_position(0,0.,src.load_inputs()))
     spl=[src.shape(0,*e) for e in src.raw_layers()[0]]
-    qmax=arb(6)/100
-    levels=[.008,.016,.032,.064,.128,.20]
+    qmax=arb(24)/1000
+    levels=[.001,.002,.004,.008,.016,.032,.048,.064]
     points=[src.q(x) for x in [0.,*levels]]
     for knots in [[src.q(x) for x in src.xk]]+[k for k,_,_ in spl]:
         points.extend(x for x in knots if x>0 and x<src.q(levels[-1]))
@@ -61,16 +61,16 @@ def main():
         if not raw or raw[-1]<x:raw.append(x)
     sub=[]
     for left,right in zip(raw,raw[1:]):
-        count=max(1,math.ceil(float(right-left)/.003))
+        count=max(1,math.ceil(float(right-left)/.00014))
         for i in range(count):
             sub.append((left+(right-left)*i/count,left+(right-left)*(i+1)/count))
     ang=[]
-    for j in range(12):
+    for j in range(24):
         # q in [j*qmax/12,(j+1)*qmax/12].
-        q=qmax*(2*j+1)/24+arb(0,qmax/24)
+        q=qmax*(2*j+1)/48+arb(0,qmax/48)
         ang.append([( (m*q).cos(),(m*q).sin()) for m in range(211)])
     stats=[dict(k=100.,radial=100.,angular=100.,boxes=0) for _ in levels]
-    for left,right in sub:
+    for ix,(left,right) in enumerate(sub):
         assert left<right
         coeff=jets(base,poly,spl,(left+right)/2,(right-left)/2)
         for trig in ang:
@@ -90,6 +90,8 @@ def main():
                 raise ValueError("lost the regular chart")
             K=(dot(n,XX)*dot(n,YY)-dot(n,XY)**2)/det**2
             vals=[-K,(det/G).sqrt(),(det/E).sqrt()]
+            if trig is ang[0] and (ix<6 or ix%30==0):
+                print('LOCAL_K',float(left),str(K),flush=True)
             for edge,row in zip(levels,stats):
                 if float(right)<=edge+1e-14:
                     row['boxes']+=1
@@ -97,7 +99,7 @@ def main():
                         row[name]=min(row[name],float(w.lower())-1e-10)
     out=[]
     for edge,row in zip(levels,stats):
-        geom=min(row['radial']*(edge-1e-12),row['angular']*(.06-1e-12))
+        geom=min(row['radial']*(edge-1e-12),row['angular']*(.024-1e-12))
         m=.33*row['k']; best=None
         if m>0 and geom>0:
             for i in range(1,68):
