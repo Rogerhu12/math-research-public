@@ -191,3 +191,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 15:27:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。全689对实际位置重建，严证595对过75、687对过75.4，同一光滑靶仍保全域75.75。余(56,76),(96,76)，续内外联合。
 
 - 2026-12-14 15:28:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。定Hermite靶三镜开值，四量一变联解和实物重校后三独网峰74.289 ppm。接积分斜率与宽位窗，更新本题角投影工流。
+
+- 2026-12-14 15:30:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。固定五姿实位和旧Hermite靶，材图校正后六采独测过72.8，九采仍89.62且四姿同峰；接靶插值与时结联动。

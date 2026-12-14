@@ -181,3 +181,34 @@ There are 19266 coefficients. Use 960 angular intervals and four meridian points
 | retained.npz | 84a849ee63cd7caea33639f0bfea14ba3fc1d36a059433bc0e6cead8eea8894f |
 | retested.npz | 6cef85ac7fe36cfa223f829723fd6b6855f649073dcbea17c4386827d65d1860 |
 | Tables | 1cdfbc41435a68b9643fa9c031b9e50ff3637daf5a5fb284695b6bfb3c2aa4b7 |
+
+## Compact inverse changes with all five physical positions held fixed
+
+[Script](../scripts/r940_local_pressure_on_the_two_inverse_material_components_of_the_five_frozen_hermite_positions.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/f8872cc172c48bb728acb92e90bd44ab3c38c895/.github/workflows/angular-projection-at-seventeen-spheres.yml) at f8872cc172c48bb728acb92e90bd44ab3c38c895, [run 49318367793](https://github.com/Rogerhu12/math-research-public/actions/runs/49318367793), job 151754462757. Keep the physical graphs of archive 16769391317 and their existing area corrections. Add tensor products of centered cardinal cubic splines on $500\times480$ equal intervals in the meridian and quadrant. Keep both inverse chart components with scale $10^{-9}$ in the coframe units. Suppress the first and last two control rows and columns. The changes vanish with two spatial derivatives at the edges. In each pressure step use up to 5500 current largest directions with price above 71.9 ppm, and retain all earlier rows. The prediction omits the derivatives of the comparison coefficients under a change of argument. The retest evaluates the actual comparison and the full chart differential, including the polar scaling.
+
+Combine $8\times1200$, $7\times1200$, $5\times720$, $6\times1680$ and $4\times960$ grids. The retained sampled peaks on these five grids are respectively 72.72321, 72.71157, 72.72564, 68.59526 and 60.70521 ppm or less in clock order. The last two positions therefore keep their original inverse charts. The three further grids in the table test each frozen object. On the six-site grid the overall peak drops from 76.36080 to 72.79922 ppm. The nine-site grid instead detects a much higher peak, down from 93.67270 to 89.61138 ppm. At all four noninitial clocks the same unshifted label $v=.42361111\ldots$, $\phi=.43033274\ldots$ attains the nine-site maximum. In particular the seven-site test and the extra angular samples are insufficient here.
+
+| Clock | Radial sites | Angles | Before ppm | After ppm | $v$ | $\phi$ |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 9 | 960 | 87.49113 | 87.49113 | 0.9422222 | 1.4677128 |
+| 30 | 9 | 960 | 92.20642 | 89.47296 | 0.4236111 | 0.4303327 |
+| 35 | 9 | 960 | 93.67269 | 89.61138 | 0.4236111 | 0.4303327 |
+| 54.5 | 9 | 960 | 87.51508 | 87.51508 | 0.4236111 | 0.4303327 |
+| 60 | 9 | 960 | 76.36640 | 76.36640 | 0.4236111 | 0.4303327 |
+| 0 | 7 | 1440 | 71.26494 | 71.26494 | 0.2699000 | 0.3697916 |
+| 30 | 7 | 1440 | 72.71392 | 72.71392 | 0.1752857 | 0.0818123 |
+| 35 | 7 | 1440 | 72.56566 | 72.56566 | 0.3296989 | 0.6872234 |
+| 54.5 | 7 | 1440 | 57.13212 | 57.13212 | 0.2801000 | 0.8268497 |
+| 60 | 7 | 1440 | 56.18724 | 56.18724 | 0.3161429 | 0.7733990 |
+| 0 | 6 | 1440 | 72.40658 | 72.40658 | 0.1246333 | 0.7832165 |
+| 30 | 6 | 1440 | 74.11639 | 72.70086 | 0.2744333 | 0.7144942 |
+| 35 | 6 | 1440 | 76.36080 | 72.79922 | 0.2744333 | 0.5574145 |
+| 54.5 | 6 | 1440 | 62.61813 | 62.61813 | 0.2863333 | 0.8661196 |
+| 60 | 6 | 1440 | 60.71931 | 60.71931 | 0.2976667 | 0.7712174 |
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16772851586 | e02119b909b187bc4d662afce4211febb4b205f5aa68c34119791c19255bf478 |
+| gauges.npz | 0314877ce1d722425e09942e5a8f66051bd3803621474aac8263c06690cc433b |
+| retest.npy | 787aaf1c5ba1ebb3d0ed63c2e6224f615ae2d46213ffb54a9b46a7958a26e6cc |
+| Tables | 7dfb5d45ba6dd9be60bb3fb63b0813113494b30e88462403716e0eaf74b615ff |
