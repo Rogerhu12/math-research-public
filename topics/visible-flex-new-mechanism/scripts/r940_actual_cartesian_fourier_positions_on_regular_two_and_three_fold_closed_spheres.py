@@ -67,6 +67,21 @@ def reference_position_jets(ref,x,rho,theta):
          (1,1):vector(-rx*st,rx*ct,zero),
          (0,2):vector(-r*ct,-r*st,zero)}
 
+def prepare_frozen_mean_source(ref,cfg):
+ item=cfg.get('frozen_full_mean_metric')
+ if not item:return
+ path=Path(item['input']);assert sha(path)==item['sha']
+ rd=np.load(path,allow_pickle=False);old=json.loads(str(rd['config']))
+ assert old.get('free_meridian_average') and old.get('free_angular_average')
+ assert not old.get('frozen_axis_position_base') and not old.get('frozen_full_mean_metric')
+ for key in ['fundamental_mode','reference_position_base','reference_profile','shoot_bracket',
+             'polar_cut','metric_profiles','ramp','tail_length']:
+  assert old.get(key)==cfg.get(key), 'changed geometry of the frozen source: '+key
+ source_ref=Reference(old);prepare_frozen_position_background(source_ref,old)
+ ref.frozen_mean_source=(old,source_ref,rd['knots'].copy(),rd['z'].copy(),item['sha'])
+ log('CART_FROZEN_MEAN_SOURCE',state_sha=item['sha'],source_harmonics=old['position_harmonics'],
+     source_knots=len(rd['knots']),source_metric='complete exact Fourier means of the fixed source position')
+
 class Cartesian:
  def __init__(self,cfg,ref,knots,check=False,custom=None):
   self.cfg=cfg;self.ref=ref;self.knots=np.asarray(knots)
@@ -96,12 +111,22 @@ class Cartesian:
   self.nfull=size;self.free=np.setdiff1d(np.arange(size),self.fixed);self.npos=len(self.free)
   self.fixedfull=np.zeros(size);self.fixedfull[self.fixed]=self.fixedvalues
   HH,_=base.metric_profiles(ref,self.x,self.rho)
-  self.H=np.repeat(HH,self.nt,axis=0);self.nmetric=0 if cfg.get('fixed_metric') is not None or cfg.get('free_meridian_average') else self.H.shape[1]
+  self.H=np.repeat(HH,self.nt,axis=0);self.nmetric=0 if cfg.get('fixed_metric') is not None or cfg.get('free_meridian_average') or cfg.get('frozen_full_mean_metric') else self.H.shape[1]
   self.nz=self.npos+self.nmetric
   g=ref.geometry(self.x,self.rho);self.r=np.repeat(g['r'],self.nt)
   assert np.min(self.r)>0
   self.cached_maps=None
   self.reference_jets=reference_position_jets(ref,self.x,self.rho,self.theta) if cfg.get('reference_position_base') else None
+  self.frozen_q=None;self.frozen_Q=None
+  if cfg.get('frozen_full_mean_metric'):
+   source_cfg,source_ref,source_knots,source_z,source_sha=ref.frozen_mean_source
+   source=Cartesian(source_cfg,source_ref,source_knots,custom=(self.x,self.rho,np.array([0.])))
+   self.frozen_q=source.meridian_mean(source_z)
+   self.frozen_Q=source.angular_length_mean(source_z)
+   log('CART_FROZEN_MEAN_GRID',check=check,source_sha=source_sha,radial_points=self.nr,
+       q_range=[float(self.frozen_q.min()),float(self.frozen_q.max())],
+       Q_range=[float(self.frozen_Q.min()),float(self.frozen_Q.max())])
+   del source;gc.collect()
   cfull=np.zeros(size)
   self.marker_x=float(cfg.get('marker_x',.69))
   for kind,n,D,sl in self.fields:
@@ -128,7 +153,7 @@ class Cartesian:
  def full(self,z):
   c=self.fixedfull.copy();c[self.free]=z[:self.npos];return c
  def pars(self,z):
-  if self.cfg.get('free_meridian_average'):return np.zeros(self.H.shape[1])
+  if self.cfg.get('free_meridian_average') or self.cfg.get('frozen_full_mean_metric'):return np.zeros(self.H.shape[1])
   return np.asarray(self.cfg['fixed_metric'],float) if self.nmetric==0 else z[self.npos:]
 
  def meridian_mean(self,z,jac=False):
@@ -230,11 +255,13 @@ class Cartesian:
   jets=self.jets(z);F=jets[0,0];Fx=jets[1,0];Ft=jets[0,1];pars=self.pars(z);h=self.H@pars
   if self.cfg.get('free_meridian_average'):
    qmean=self.meridian_mean(z);h=.5*np.log(np.repeat(qmean,self.nt))
+  elif self.frozen_q is not None:h=.5*np.log(np.repeat(self.frozen_q,self.nt))
   em=np.exp(-h);R=self.r
   A=np.sum(Fx*Fx,axis=1);B=np.sum(Fx*Ft,axis=1)/R;C=np.sum(Ft*Ft,axis=1)/R**2
   aa=A*em**2-1;bb=B*em;cc=C-1
-  if self.cfg.get('free_angular_average'):
-   qangle=self.angular_length_mean(z);angle_scale=np.repeat(qangle,self.nt)/R**2
+  if self.cfg.get('free_angular_average') or self.frozen_Q is not None:
+   qangle=self.angular_length_mean(z) if self.frozen_Q is None else self.frozen_Q
+   angle_scale=np.repeat(qangle,self.nt)/R**2
    bb/=np.sqrt(angle_scale);cc=C/angle_scale-1
   rr=np.r_[aa,np.sqrt(2)*bb,cc]
   defect=normop(aa,bb,cc);imax=int(np.argmax(defect))
@@ -244,10 +271,10 @@ class Cartesian:
   stats=dict(metric_peak=float(defect[imax]),metric_rms=float(np.sqrt(np.mean(rr*rr))),
       metric_site=[float(self.x[imax//self.nt]),float(self.rho[imax//self.nt]),float(self.theta[imax%self.nt])],
       min_metric_determinant=float(det.min()),hmax=float(abs(h).max()),radius=radius,
-      chord=self.chord(z),metric_parameters=None if self.cfg.get('free_meridian_average') else pars.tolist(),
-      metric_model='full physical angular mean' if self.cfg.get('free_meridian_average') else 'profile parameters',waist_jet_defect=self.waist_defect(z),
+      chord=self.chord(z),metric_parameters=None if self.cfg.get('free_meridian_average') or self.frozen_q is not None else pars.tolist(),
+      metric_model=('frozen complete source angular mean' if self.frozen_q is not None else ('full physical angular mean' if self.cfg.get('free_meridian_average') else 'profile parameters')),waist_jet_defect=self.waist_defect(z),
       pole_curvatures=[pk1,pk2])
-  if self.cfg.get('free_angular_average'):stats['angular_metric_log_ratio']=float(.5*abs(np.log(angle_scale)).max())
+  if self.cfg.get('free_angular_average') or self.frozen_Q is not None:stats['angular_metric_log_ratio']=float(.5*abs(np.log(angle_scale)).max())
   context=dict(jets=jets,h=h,A=A,B=B,C=C,det=det,radius=radius)
   if need_curvature:
    normal=np.cross(Ft,Fx);normal/=np.linalg.norm(normal,axis=1)[:,None]
@@ -269,9 +296,12 @@ class Cartesian:
   jets=context['jets'];Fx=jets[1,0][select];Ft=jets[0,1][select]
   em=np.exp(-context['h'][select]);R=self.r[select]
   aa=context['A'][select]*em**2-1;bb=context['B'][select]*em;cc=context['C'][select]-1
-  if self.cfg.get('free_angular_average'):
-   if '_angular_mean_jacobian' not in context:context['_angular_mean_jacobian']=self.angular_length_mean(z,True)
-   qangle,Dangle=context['_angular_mean_jacobian'];angle_scale=qangle[radial]/R**2
+  if self.cfg.get('free_angular_average') or self.frozen_Q is not None:
+   if self.frozen_Q is None:
+    if '_angular_mean_jacobian' not in context:context['_angular_mean_jacobian']=self.angular_length_mean(z,True)
+    qangle,Dangle=context['_angular_mean_jacobian']
+   else:qangle=self.frozen_Q
+   angle_scale=qangle[radial]/R**2
    bb=bb/np.sqrt(angle_scale);cc=(cc+1)/angle_scale-1
   if rows is None:DPx,DPt=self.first_maps()
   else:
@@ -281,10 +311,13 @@ class Cartesian:
   J1=sum((diag(np.sqrt(2)*em/R*Ft[:,j])@DPx[j]+diag(np.sqrt(2)*em/R*Fx[:,j])@DPt[j] for j in range(3)),sp.csr_matrix((count,self.npos)))
   J2=sum((diag(2/R**2*Ft[:,j])@DPt[j] for j in range(3)),sp.csr_matrix((count,self.npos)))
   del DPx,DPt
-  if self.cfg.get('free_angular_average'):
-   dq=Dangle[radial];iangle=1./qangle[radial]
-   J1=diag(1/np.sqrt(angle_scale))@J1-diag(.5*np.sqrt(2)*bb*iangle)@dq
-   J2=diag(1/angle_scale)@J2-diag((cc+1)*iangle)@dq
+  if self.cfg.get('free_angular_average') or self.frozen_Q is not None:
+   J1=diag(1/np.sqrt(angle_scale))@J1
+   J2=diag(1/angle_scale)@J2
+   if self.frozen_Q is None:
+    dq=Dangle[radial];iangle=1./qangle[radial]
+    J1-=diag(.5*np.sqrt(2)*bb*iangle)@dq
+    J2-=diag((cc+1)*iangle)@dq
   if self.cfg.get('free_meridian_average'):
    if '_meridian_mean_jacobian' not in context:context['_meridian_mean_jacobian']=self.meridian_mean(z,True)
    qmean,Dq=context['_meridian_mean_jacobian'];dq=Dq[radial];iq=1./qmean[radial]
@@ -646,12 +679,14 @@ def metric_spectrum(model,z):
 
 def restore_nested_position(cfg,ref,rd,knots):
  oldcfg=json.loads(str(rd['config']))
+ if oldcfg.get('frozen_full_mean_metric'):assert oldcfg['frozen_full_mean_metric']==cfg.get('frozen_full_mean_metric')
  for key in ['fundamental_mode','reference_position_base','frozen_axis_position_base','extra_metric_degrees',
              'fixed_metric','reference_profile','shoot_bracket','polar_cut','metric_profiles']:
   assert cfg.get(key)==oldcfg.get(key), 'changed restored position background or metric: '+key
  assert cfg['position_harmonics']>=oldcfg['position_harmonics']
  assert cfg['pole_terms']>=oldcfg['pole_terms']
  oldref=Reference(oldcfg);prepare_frozen_position_background(oldref,oldcfg)
+ prepare_frozen_mean_source(oldref,oldcfg)
  custom=(np.array([0.,oldref.X]),np.array([-1.,-1.]),np.array([0.,pi/(2*oldref.mode),pi/oldref.mode]))
  old=Cartesian(oldcfg,oldref,rd['knots'],custom=custom)
  oldz=rd['z'];oc=old.full(oldz)
@@ -692,7 +727,7 @@ def restore_nested_position(cfg,ref,rd,knots):
  log('CART_EXACT_KNOT_INSERTION',old_knots=len(rd['knots']),new_knots=len(knots),added=len(new_knots),
      old_harmonics=old.M,new_harmonics=model.M,raw_coefficient_error=raw_error,
      position_jet_roundoff=errs.tolist(),old_chord=old.chord(oldz),new_chord=model.chord(z),
-     fixed_metric_unchanged=bool(cfg.get('fixed_metric') is not None),seconds=time.monotonic()-START)
+     fixed_metric_unchanged=bool(cfg.get('fixed_metric') is not None or cfg.get('frozen_full_mean_metric')),seconds=time.monotonic()-START)
  del old,oldref,oc;gc.collect()
  return model,z
 
@@ -817,7 +852,7 @@ def phase_diagnostic_suite(cfg,out):
   rd=np.load(case['input'],allow_pickle=False);cc=json.loads(str(rd['config']))
   cc['check_angles']=int(case.get('angles',193));cc['check_offsets']=case.get('offsets',[.073,.287,.531,.713,.933])
   cc['check_pole']=101
-  ref=Reference(cc);prepare_frozen_position_background(ref,cc)
+  ref=Reference(cc);prepare_frozen_position_background(ref,cc);prepare_frozen_mean_source(ref,cc)
   model=Cartesian(cc,ref,rd['knots'],True);z=rd['z']
   report=phase_orbit_diagnostic(model,z);report['label']=case['label'];report['source_state_sha']=case['sha']
   reports.append(report);log('CART_PHASE_ORBITS',**report)
@@ -831,15 +866,19 @@ def main():
  if cfg.get('phase_cases'):
   phase_diagnostic_suite(cfg,out);return
  assert not(cfg.get('free_meridian_average') and cfg.get('fixed_metric') is not None)
+ assert not(cfg.get('frozen_full_mean_metric') and (cfg.get('free_meridian_average') or cfg.get('free_angular_average')))
+ if cfg.get('frozen_full_mean_metric'):assert cfg.get('restore_direct') and cfg.get('fixed_metric') is None
  assert not cfg.get('free_angular_average') or cfg.get('free_meridian_average')
  ref=Reference(cfg)
  prepare_frozen_position_background(ref,cfg)
+ prepare_frozen_mean_source(ref,cfg)
  log('CART_RESOURCE',physical_memory_mb=int(os.sysconf('SC_PAGE_SIZE')*os.sysconf('SC_PHYS_PAGES')/1048576),
      cgroup_memory=Path('/sys/fs/cgroup/memory.max').read_text().strip() if Path('/sys/fs/cgroup/memory.max').exists() else None)
  if cfg.get('restore_direct'):
   rd=np.load(cfg['restore_direct']['input'],allow_pickle=False)
   assert sha(cfg['restore_direct']['input'])==cfg['restore_direct']['sha']
   knots=rd['knots'];oldcfg=json.loads(str(rd['config']))
+  if oldcfg.get('frozen_full_mean_metric'):assert oldcfg['frozen_full_mean_metric']==cfg.get('frozen_full_mean_metric')
   if (cfg.get('nested_position_ranges') or cfg.get('nested_max_span')) or cfg['position_harmonics']!=oldcfg['position_harmonics'] or cfg['pole_terms']!=oldcfg['pole_terms']:
    mids=.5*(knots[:-1]+knots[1:]);chosen=np.zeros(len(mids),dtype=bool)
    for left,right in cfg.get('nested_position_ranges',[]):chosen|=(mids>=left)&(mids<=right)
@@ -854,7 +893,7 @@ def main():
                'reference_profile','shoot_bracket','polar_cut','metric_profiles']:assert cfg.get(key)==oldcfg.get(key)
    model=Cartesian(cfg,ref,knots);z=rd['z']
    if cfg.get('free_meridian_average'):z=z[:model.npos]
-   else:assert not oldcfg.get('free_meridian_average')
+   else:assert not oldcfg.get('free_meridian_average') or cfg.get('frozen_full_mean_metric')
   assert z.shape==(model.nz,)
  else:
   seed=np.load(cfg['seed_state'],allow_pickle=False)
@@ -878,6 +917,12 @@ def main():
   path=out/'metric-spectrum.json';path.write_text(json.dumps(data,indent=2))
   log('CART_COMPLETE',sha=sha(path),seconds=time.monotonic()-START,memory=memory())
   return
+ if cfg.get('require_frozen_source_reproduction'):
+  assert model.frozen_q is not None
+  errors=[float(abs(model.meridian_mean(z)/model.frozen_q-1).max()),
+          float(abs(model.angular_length_mean(z)/model.frozen_Q-1).max())]
+  log('CART_FROZEN_MEAN_REPRODUCTION',relative_errors=errors,source_sha=cfg['frozen_full_mean_metric']['sha'])
+  assert max(errors)<2.e-11
  init=model.metric(z)[1]
  save_state(model,z,-1,out,dict(stats=init))
  checks(model,z)
