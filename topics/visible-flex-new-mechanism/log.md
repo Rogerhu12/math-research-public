@@ -406,3 +406,5 @@
 - 2026-12-14 07:15:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 累积实位移优化中加入两号实际主率的一阶上限，继续91 ppm层。
 
 - 2026-12-14 07:15:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 [连续族计算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 严证142段整族经13项实位移已低于100 ppm；五静姿1 ppm。第9同一g静态以精确轴基、36角频降到.0654 ppm，幅度.0299847、四标.05994；宏幅、真换像与全时仍缺。继续同输入径向/角向精化；调g宏幅仍运行；仅一负曲带g系数支在幅.01达.000388 ppm静态，幅.03止于40.22 ppm，续查高角频与精确Gauss表示。
+
+- 2026-12-14 07:17:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 一参数第9分支的28频解在幅.03出现明显30/32/34频Gauss尾，现保留同一负曲带系数自由度，以n=(K+m²)/a精确消去第三形项，a,m扩到52频并维持a>.025；从原生幅.03实状态恢复，不复用被消去的n系数。继续宏幅并独立重建闭面，尚未固定g或得到整族。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
