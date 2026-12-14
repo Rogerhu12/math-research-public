@@ -31,7 +31,7 @@ def compute(setup,grid,plan,controls,n,az,steps):
         (np.arange(m),np.full(m,p-1),1,dr),
         (np.zeros(p,dtype=int),np.arange(p),2,da)]
 
- out=[];height=[];maximum=0.;init=0.
+
  dr=np.asarray(dr)*D.N.radial[:,0]
  for k,(l,t,F,Z) in enumerate(corrected(D,V,plan,controls,steps)):
   speeds=[(F[q][:,i,j]**2,w) for i,j,q,w in edges]
@@ -47,8 +47,8 @@ def compute(setup,grid,plan,controls,n,az,steps):
     rows.append(A@(w/v)/length)
     error.append(np.log(goal/length))
    z+=np.linalg.solve(np.array(rows),error)
-  maximum=max(maximum,float(np.max(abs(error))))
-  out.append(z)
+  assert float(np.max(np.abs(error)))<1.e-10
+
 
   yield k,z,F,D,V,dr,da
 

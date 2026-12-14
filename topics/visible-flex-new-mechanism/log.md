@@ -186,3 +186,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 10:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 在余16格的6处真实径结找焦触峰。49265635404 统一 .2980 已全过，目标 .29868 未过。
 
 - 2026-12-14 10:33:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。有理光滑的世界坐标场固定全部镜点，在三弧实际长度之外校准整面积，联验二喷焦半径及初径。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+
+- 2026-12-14 10:33:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。清除面积诊断沿用的早期列表绝对值，代以每个三轴解的对数残量断言；同脚本重启。
