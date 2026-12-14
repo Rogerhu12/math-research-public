@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4220（The complete unit-logarithm remainders of distinct Cartan words are independent on one ball of the original Gaussian ordinary measure）**。同一真测度上所有不同有限 Cartan 字的完整单位对数余项在一个球上模局部常数独立；该函数独立性不迫使共同积分非零。[完整证明](results/R4220-the-complete-unit-logarithm-remainders-of-distinct-cartan-words-are-independent-on-one-ball-of-the-original-gaussian-ordinary-measure.md)。
+
 - **R4039（One fixed algebraic unit and its Kummer Frobenius matrix carry the original ordinary central digit in a single Witt coordinate）**。一个固定旧代数单位的第 p 个 big-Witt 分量精确给原中央数位，真实 Kummer Frobenius 有理矩阵读取其下一位；O 纤维仍为零且保留移动 p 射流。[完整证明](results/R4039-one-fixed-algebraic-unit-and-its-kummer-frobenius-matrix-carry-the-original-ordinary-central-digit-in-a-single-witt-coordinate.md)。
 
 - **R4035（Two canonical arithmetic jets of the fixed elliptic parameter give the third Witt digit of the original central moment）**。同一固定微分和真实 CM Frobenius 的两次算术射流精确给原中央数位；保留全除点外边界并证明允许初参数下的不变性，尚非普通晶体张量。[完整证明](results/R4035-two-canonical-arithmetic-jets-of-the-fixed-elliptic-parameter-give-the-third-witt-digit-of-the-original-central-moment.md)。
