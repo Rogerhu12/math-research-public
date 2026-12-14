@@ -83,3 +83,5 @@
 - [R3582](results/R3582-two-high-fields.md) R3526 修复 133/256 并加 1/8，全列十姿，自有理层十二姿。
 
 - [R3586](results/R3586-flat-zero-height-contacts.md) 平坦且支点高度为零的闭接触集可任意大，仍有条件一致下降，无需零质量假设。
+
+- [R3590](results/R3590-thirteen-crossings.md) R3526 初面全列十一姿，自有理层十三姿，十一降保留。
