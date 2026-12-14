@@ -1330,9 +1330,9 @@ jobs:
                           start=blank.copy()
                           z=sf.remove_active(B,start,np.zeros_like(B.R))
                           F=sf.Factor(B,z,1,2)
-                          Z=np.zeros((len(z),P.shape[1]));Z[-len(h0):]=P
-                          rhs=sum(w*(M.T@(U[j]-M@Z)) for j,(w,M) in enumerate(zip([1.,2.,1.],F.J)))
-                          V=F.d[:,None]*F.lu.solve(F.d[:,None]*rhs)+Z
+                          Seed0=np.zeros((len(z),P.shape[1]));Seed0[-len(h0):]=P
+                          rhs=sum(w*(M.T@(U[j]-M@Seed0)) for j,(w,M) in enumerate(zip([1.,2.,1.],F.J)))
+                          V=F.d[:,None]*F.lu.solve(F.d[:,None]*rhs)+Seed0
                           R=B.price(z)
                           L=np.stack([(M@V-U[j]).astype('f') for j,M in enumerate(F.J)],axis=1)
                           print('LOW_RANK',t,sf.peak(R).max(),abs(L).max(),abs(V).max(),mem(),flush=True)
