@@ -1,0 +1,17 @@
+name: Compute the true complementary curvature capacity of the large spindle disk
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_price_the_gauss_curvature_budget_of_the_closed_distance_calibrated_spindles.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  curvature:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip -q install python-flint
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_price_the_gauss_curvature_budget_of_the_closed_distance_calibrated_spindles.py
