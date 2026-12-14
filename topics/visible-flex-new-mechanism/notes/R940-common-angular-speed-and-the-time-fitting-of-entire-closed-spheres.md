@@ -91,3 +91,29 @@ Proceed to [the original 142 pieces](../results/R940-the-entire-fixed-middle-mot
 | 28 cubic links | 88.730 | 1847.124 | 234.655 | .995682 | 1.030259 | .995690 |
 
 Here “common” matches the middle angular metric to absolute relative error under $1.2\cdot10^{-15}$ on the fine sample. The initial waist gap changes from $.8964855613$ to $.8964870795$. The mixed component alone reaches $1575.94$ ppm on the affine links and $1663.57$ ppm on the cubics. With the ends fixed, the coarse result on the cubic links reaches $251.99$ ppm at local time $.5$ on zero-based link 14, a time missing on the finer sample. Thus neither replacement gives an improvement. These are direct samples of the physical two-jets and the primitive is evaluated by Fourier quadrature. They leave the existing interval proof for the original motion unchanged.
+
+
+## Recompute the Gram square in a full Cartesian step
+
+The old physical positions $Y$ have three mirror symmetries. Use cubic spline corrections in the physical Cartesian components and three additional height controls at the pole, as in the pinned geometry module. Form $A=dY$ and $B(x)=d(\delta Y(x))$ in an orthonormal frame for the fixed middle. Write
+$$
+ E=A^TA-I,\qquad Jx=A^TB(x)+B(x)^TA,\qquad Q(x)=B(x)^TB(x).
+$$
+Represent symmetric matrices by the two diagonal entries and $\sqrt{2}$ times the off-diagonal entry. Use the geometry module's linearized focal, height and cylinder rows $W x+k$, with the initial mark and outside radius rows only at the initial pose. With $S$ the derivative regularizer, reuse the factor of $H=J^TJ+W^TW+\mu S$ plus the module's initial rows through a full batch. The initial data are $z=E$, $q=k$, $x=0$. At each inner iteration set $p$ to the spectral clipping of $z$ and $r$ to the one-sided clipping of $q$. Then compute
+$$
+ x'=H^{-1}\{J^T(2p-z-E-Q(x))+W^T(2r-q-k)\},
+$$
+and add $1.57(E+Jx'+Q(x')-p)$ to $z$ and $1.57(k+Wx'-r)$ to $q$. This retains a fixed sparse solve while updating the exact physical strain at every step. The focal rows still use a linearization. The algorithm is a trial and has no convergence assertion. Every line search evaluates the actual second fundamental form.
+
+At four times on the first half take separate spatial fits using 144 angular intervals per quadrant and two offsets per radial span. Test the new positions on 384 angular intervals and four offsets. The first and second levels have 40 and 64 angular spline intervals and use the second and third radial meshes of the original cubic construction. One unit of the sample index below equals half a link. Thus 75 is the midpoint of zero-based affine link 37, 87 the first cubic midpoint, and 139 the midpoint of the next-to-last cubic link.
+
+[Run 49221159232](https://github.com/Rogerhu12/math-research-public/actions/runs/49221159232), job 151422872584, [script](https://github.com/Rogerhu12/math-research-public/blob/24217e118aaccf69abe67b2389243efe3d0faeeb/topics/visible-flex-new-mechanism/scripts/r940_exact_quadratic_updates_for_the_fixed_middle_of_the_actual_motion.py), arguments 0 75 87 139, geometry pins and hashes unchanged from the preceding run. SHA-256 of the accepted coefficient increments in order is 075aa727260255561ccf7c3695d49901cbebac632962559f80bf727d294d9468.
+
+| Index | Original ppm | First level ppm | Second level ppm | Second focal product |
+|---:|---:|---:|---:|---:|
+| 0 | 95.9894 | 95.9894 | 95.9894 | .994679 |
+| 75 | 98.1933 | 98.1933 | 98.1334 | .993718 |
+| 87 | 82.7467 | 82.7243 | 82.7243 | .993937 |
+| 139 | 35.9786 | 35.0892 | 35.0882 | .985104 |
+
+No step was accepted at the initial pose. The largest improvement is $0.8904$ ppm at index 139. This fits individual poses, with no assertion for the intermediate times. The next trial moves the active constraints to the actual peaks on the larger validation grid.
