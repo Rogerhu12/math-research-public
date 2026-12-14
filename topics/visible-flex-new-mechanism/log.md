@@ -184,3 +184,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 10:32:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 从三剖面.04实态续56频完整a/m/n；把h2改为独立度量参数且严格重建极均值，扣除当前完整g的精确旋转基底再形成三GC。改的是表示与求解，不锁新g，先过非零g轴基底和恢复Jacobian两道实核。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 10:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 在余16格的6处真实径结找焦触峰。49265635404 统一 .2980 已全过，目标 .29868 未过。
+
+- 2026-12-14 10:33:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。有理光滑的世界坐标场固定全部镜点，在三弧实际长度之外校准整面积，联验二喷焦半径及初径。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
