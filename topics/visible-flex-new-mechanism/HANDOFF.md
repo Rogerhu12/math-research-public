@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：6418901b27dd4b4a356c65ad5e0c8e5cd64b802e。
+最近已读公开根与本题 README 的提交：8f923dd7582cea77b3f115572ea9b7e42f4b445d。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -44,4 +44,4 @@ B [整帽与全局缺口](GAPS.md)。全纬实盘>44.8%，余一盘须同g。
 
 [签距拼接](results/R940-independent-static-corrections-give-a-whole-motion-by-averaging-signed-distances-in-material-labels.md)把独立静态.35拼全时.948 ppm。[任意靶两姿压力](results/R940-moving-the-derivative-center-is-necessary-even-with-a-free-metric-on-two-original-physical-poses.md)表明1 ppm须真改导数>.0007777。旧二三同振、全姿投影和五姿运输见 [D索引](open.md)。
 
-[13项实改](notes/R940-local-physical-pulses-and-the-reusable-affine-cell-ceilings.md)。自由靶交弦联优样本85.551，续[二向全时同张量](scripts/r940_verify_the_joint_physical_trajectory_against_one_common_metric_in_every_paired_material_cell.py)及[曲率强制](scripts/r940_free_metric_projection_with_accumulated_curvature_and_position_inequalities.py)。续[实焦再线性化](scripts/r940_relinearized_focal_and_position_constraints_with_a_shared_true_middle_on_every_real_link.py)。
+[13项实改](notes/R940-local-physical-pulses-and-the-reusable-affine-cell-ceilings.md)。自由靶交弦联优样本85.551，续[二向全时同张量](scripts/r940_verify_the_joint_physical_trajectory_against_one_common_metric_in_every_paired_material_cell.py)及[曲率强制](scripts/r940_free_metric_projection_with_accumulated_curvature_and_position_inequalities.py)。续[全时真焦](scripts/r940_preserve_the_principal_curvatures_of_the_moving_joint_trajectory_with_an_affine_lower_bound.py)。
