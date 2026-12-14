@@ -15,7 +15,7 @@
 - [短弦增长与大位窗](results/R940-a-short-chord-growth-bound-and-a-425-millionths-position-window-through-the-whole-motion.md)。整时距106基面≤.001764、曲率半径≥b即真管≥b（.298645≤b≤.30）。保三镜，若b=.29866、初≤.000080且末≤.000425则两宏量同刻。
 - [真初径<2.986446，材>.300184D](results/R940-tight-initial-diameter-and-a-wider-tube-test-for-the-complete-quartic-motion.md)；后续位移窗.0002175、可验管.298645。
 - [新四次480对整支撑换入，整球全时74.75 ppm](results/R940-disjoint-actual-quartic-controls-and-one-spectral-comparison-over-the-entire-motion.md#the-motion-with-eleven-disjoint-changes)。管≥.298672、材>.300157D且同刻像正。
-- [同坐标两号压力](results/R940-a-convex-potential-and-a-product-bound-for-the-two-reach-pressures-near-a-force-set.md)。无空球弧及直径时，正面积力相的紧密度核r邻域，正压o(r²)、负压除以r²必发散。几乎每点负压球质量沿子列超过r⁴log(1/r)任意倍，固定内心的交球超额低于任意三次下界。
+- [同坐标两号压力](results/R940-a-convex-potential-and-a-product-bound-for-the-two-reach-pressures-near-a-force-set.md)。无空球弧及直径时，正面积力相几乎每点有负压放大极限，过原点。简单饱和时为饱和轴整线长测度乘横测度，双饱和时每圆支撑凸包含原点。未推回未放大真弧。
 - [新四次260对整支撑换入，整球全时75 ppm](results/R940-disjoint-actual-quartic-controls-and-one-spectral-comparison-over-the-entire-motion.md)。管≥.298672、材>.300157D且同刻像正。
 - [新285四次位置，整球全时75.25 ppm](results/R940-an-all-time-interval-bound-for-the-two-grid-quartic-position-field.md)。管≥.298672、材>.300157D且同刻像正。
 - [极限上伸长与管压力](results/R940-a-closed-pressure-curve-on-a-smooth-reach-limit-must-meet-the-upper-strain-in-positive-length.md)。无空球弧时C⁵同支撑圈若无直径力，上谱同位正长。两心单射时压力只落两侧局部管半径均不可增处，法向可微足两主率同时饱和；力与压力尚需分开。

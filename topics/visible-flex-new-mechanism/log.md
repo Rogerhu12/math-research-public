@@ -284,3 +284,5 @@
 
 - 压缩HANDOFF/open中已完整登记的小弦C2/C3静态条目，保留原笔记与关键未过门；活动项继续为宏幅真实修形、固定仿射度量和全时实际运动。
 - 2026-12-14 19:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [全时凸平均下界](results/R940-fifteen-physical-directions-separate-the-full-continuous-convex-hull-of-pose-metrics.md)。原0、5、11、12改物的任位置无关时间凸平均全钟>93.07212125 ppm，原靶改形至少一足微分变化>46.03497 ppm。续环境系数与实位。
+
+- 2026-12-14 19:52:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [同坐标两号压力](results/R940-a-convex-potential-and-a-product-bound-for-the-two-reach-pressures-near-a-force-set.md)。无空球弧及直径时，正面积力相几乎每点有负压放大极限，过原点。简单饱和时为饱和轴整线长测度乘横测度，双饱和时每圆支撑凸包含原点。未推回未放大真弧。 继续查从方向到真实弧的缺口，并接收整时实际位置。

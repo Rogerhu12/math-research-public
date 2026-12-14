@@ -305,3 +305,58 @@ for all sufficiently small $r$, since the positive pressure there is $o(r^2)$.
 At $r=r_j$ take a maximal $r/4$-separated set in this annulus. Balls of horizontal radius $r/4$ cover it up to their boundaries. Each covered piece is inside a spatial ball centered in $F$ of radius $2^m r$ for one fixed integer $m$, by the bounded graph slope. Thus each piece carries at most $D_4 2^{4m} r^4 g_{j-m}$ of negative pressure. The disjoint horizontal disks of radius $r/8$ at the separated points lie in $F_{3r}\setminus F_{r/2}$. Counting them shows that this enlarged annulus has planar area at least $c'/g_{j-m}$. The enlarged dyadic annuli have bounded overlap, which contradicts the divergent series. This proves (17).
 
 The proof distinguishes absence of pressure **on** the force set from its necessary concentration **around** the set. It does not yet exclude the latter concentration or force a circular arc.
+
+## A full line in the pressure limit at a simple negative saturation
+
+**Proved.** At $\pi^+$-almost every $y$ of the same positive area phase there are dyadic radii $r\downarrow0$ with the following properties. Use the rescaling $x\mapsto(x-y)/r$, keep the ambient unit directions and divide both pressures by $\mu(B_r(y))$. They converge locally weakly along these radii. The positive pressure tends to zero. The limiting negative pressure $\Lambda$ on the tangent plane is nonzero, and its position projection $\tau$ has the origin in its support. Moreover
+$$
+  v\in\ker(S_y+I/R)\quad\text{for }\Lambda\text{-almost every }(z,v),
+  \qquad \int D^2 f(z)[v,v]\,d\Lambda(z,v)=0                          \tag{18}
+$$
+for every compactly supported smooth planar $f$, where $S_y=-Dn(y)$ in tangent coordinates. In the simple case take the first axis along this kernel. Then
+$$
+                       \tau=dz_1\otimes\lambda(dz_2),
+                  \qquad 0\in\operatorname{supp}\lambda .                \tag{19}
+$$
+In particular the support contains the **entire** line through zero in the saturated direction. Even in the double case the origin belongs to the convex hull of support points on each circle centered there. Reverse the pressure signs and the curvature signs for negative area force.
+
+### Choosing scales with control on both sides
+
+At our point take normal differentiability, negative saturation and a strict gap for the positive principal bound, by (14) of the normal force proof. The force has bounded area density locally. Set
+$$
+        m_i=\mu(B_{2^{-i}}(y)),\qquad b_i=\log_2(2^{4i}m_i).
+$$
+By (17) with $g_i=1$ these masses are all positive and there are successive record indices $J$ with $b_J\to+\infty$. Set $N=\lfloor b_J/8\rfloor$. For large records the whole interval $[J-N,J]$ consists of positive indices tending uniformly to infinity, since $b_J\le4J+O(1)$. On it $b_i\ge b_J-4N$ by monotonicity of $m_i$. Also
+$$
+               \sum_{i=J-N}^{J-1}\log_2(m_i/m_{i+1})\le4N
+$$
+by the record property.
+
+There exists an integer $j$ in the middle third with
+$$
+             m_{j-k}/m_{j+k}\le 2^{200 k}
+              \qquad(1\le k\le\lfloor N/4\rfloor).                    \tag{20}
+$$
+Otherwise associate to each such integer a violating interval $[j-k,j+k]$. Greedily keep intervals in nonincreasing length, discarding those meeting a previously kept interval. Triples of the kept intervals cover every proposed center. The sum of the kept radii is at most $4N/200$ by the preceding nonnegative sum. Their triples together contain at most $7\cdot4N/200$ integers, too few.
+
+At the chosen radii $r=2^{-j}$, $r^4/m_j\to0$. By (20), normalized masses on any fixed enlarged balls are bounded. On each fixed smaller closed dyadic ball the masses are bounded below by a positive constant. Local weak compactness and a diagonal subsequence thus give limits with the origin in the support of their sum. This last step uses the upper limit inequality on compact balls. Control on enlarged balls alone would not establish the assertion about the origin.
+
+### The rescaled identities
+
+For a scalar test $h(x)$ applied in (2) at $x=(C+B)/2$ we have
+$$
+ \int h\,d\nu=
+ \sum_{\sigma=\pm1}\int\left(\sigma D^2h[v,v]+R^{-1}n\cdot Dh\right)
+                                                          d\Lambda_\sigma .
+$$
+In tangent and normal coordinates $(p,q)$ centered at $y$, write $f_0=q-p^T S_y p/2$. On any ball of fixed multiple of $r$ intersected with the surface one has $f_0=o(r^2)$ and $D_v f_0=o(r)$ uniformly over unit tangents, by normal differentiability. Test with $f_0$ times a nonnegative smooth cutoff in the rescaled coordinates and divide by $m_j$. Errors from differentiating the cutoff are $o(1)$. The left side is $o(r^2)O(r^2+m_j)/m_j=o(1)$. Both rescaled limits are supported on the tangent plane with tangent unit directions. The limiting integrands apart from the cutoff are
+$$
+                         1/R-\sigma v^T S_y v .
+$$
+Both are nonnegative. The positive sign has a strict gap and the negative sign can vanish only on the indicated kernel. Testing next with $r^2 f((x-y)/r)$ using a smooth ambient extension gives (18), since $r^2(r^2+m_j)/m_j\to0$ and the first derivatives tend to zero.
+
+In the simple case (18) is $\partial_{11}\tau=0$. For any nonnegative smooth compactly supported transverse function, the weighted projection to the first coordinate has second derivative zero. It is an affine density, hence constant by positivity on the whole real axis. Integrating against a fixed nonnegative smooth first-coordinate function of integral one defines the transverse measure in (19). Products of test functions then give (19).
+
+Finally, suppose the origin is outside the convex hull of the support on a circle. There is an affine function strictly positive at zero and strictly negative on that compact intersection, allowing the intersection to be empty. Add a small positive multiple of $|z|^2$ retaining both inequalities. Use the cubed positive part times a smooth radial cutoff equal to one inside the circle and zero beyond a sufficiently thin outer annulus. The cutoff derivatives meet the support only where the positive part already vanishes. The Hessian on the support is positive semidefinite and strictly positive near zero, contradicting (18) by smooth approximation of the $C^2$ test.
+
+The full line in (19) is a statement about rescaled measures at selected scales. Extending a curve on the unscaled surface, or proving that its tangent sphere stays fixed, requires further information.
