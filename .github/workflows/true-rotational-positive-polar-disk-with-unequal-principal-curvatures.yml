@@ -1,4 +1,4 @@
-name: Evaluate a true rotational positive polar disk with unequal principal curvatures
+name: Evaluate exact positive poles and bend both complete caps
 on:
   push:
     paths:
@@ -26,6 +26,7 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /topics/visible-flex-new-mechanism/scripts/r940_a_true_rotational_positive_polar_disk_with_unequal_principal_curvatures.py
+            /topics/visible-flex-new-mechanism/scripts/r940_bend_the_whole_flat_cap_into_a_positive_cap_with_an_exact_rotational_pole.py
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           ref: 'ce941609414a20dd1f1211161bc2ec8952ca8f05'
@@ -47,9 +48,12 @@ jobs:
           program=active/topics/visible-flex-new-mechanism/scripts/r940_a_true_rotational_positive_polar_disk_with_unequal_principal_curvatures.py
           python -m py_compile "$program"
           python "$program"
+          python active/topics/visible-flex-new-mechanism/scripts/r940_bend_the_whole_flat_cap_into_a_positive_cap_with_an_exact_rotational_pole.py
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: positive-polar-disk
-          path: positive-polar-disk.json
+          path: |
+            positive-polar-disk.json
+            whole-positive-cap.json
           retention-days: 14
           if-no-files-found: error
