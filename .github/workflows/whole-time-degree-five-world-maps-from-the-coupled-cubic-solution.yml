@@ -1,16 +1,11 @@
 name: Enlarge the coupled world maps to degree five on the complete physical motion
 on:
-  workflow_run:
-    workflows: ["Fit coupled cubic ambient positions against all materials and the entire clock"]
-    types: [completed]
-    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
   actions: read
 jobs:
   rolling_disk:
-    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.id == 49342539881 && github.event.workflow_run.conclusion == 'success')
     strategy:
       fail-fast: false
       matrix:
