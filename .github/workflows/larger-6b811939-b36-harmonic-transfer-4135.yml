@@ -1023,7 +1023,7 @@ jobs:
               K.restype=None
               return K
           def matrix(a,b,c):return np.stack([a,b,c],axis=-1)
-          def nodal(B,Y,data,weights,err,solver):
+          def harmonic_nodes(B,Y,data,weights,err,solver):
               def dot(X,Y):return np.einsum('...j,...j->...',X,Y)
               def second(P):
                   A,B,X,Y,Z=P
@@ -1161,7 +1161,7 @@ jobs:
                       x=np.linspace(u,v,p+1)
                       t=2*(x-l)/(r-l)-1
                       old=surface(B,trig,t);cur=surface(A,trig,t)
-                      Y=nodal(old,cur,grid(x),weights,err,solver).reshape(p+1,-1,p+1,5)
+                      Y=harmonic_nodes(old,cur,grid(x),weights,err,solver).reshape(p+1,-1,p+1,5)
                       P=Y.max(axis=(0,2))
                       cap=P[:,:4].sum(axis=1)
                       sig=Y[...,4].min(axis=(0,2))
