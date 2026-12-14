@@ -207,3 +207,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 15:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [全格时间子空间](scripts/r940_couple_all_material_sites_and_eighth_link_time_stations_through_a_common_quartic_space.py)。每材点全569×2姿、2276个完整双谱矩阵，统一径角罚阵下全时四次空间投影，逐时物理响应，另测实际连续时间的取样点。
 
 - 2026-12-14 15:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [叠加60角37径真场](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md#a-second-cartesian-spline-partition-with-all-285-rows-free)。49309784864/J151723888000，285×6277新系数与原表相加，独网75.181153、焦.999413331。
+
+- 2026-12-14 15:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [全格实算4651200签](notes/R940-eight-signed-physical-matrices-and-a-free-metric-in-the-quartic-control-update.md#full-4651200-sign-check-at-the-285-cardinal-positions)。49321515650/J151765814349，双谱超限均方根.83977→.14031，但真选步拒绝全部正步，1/8步独网82.20578。
