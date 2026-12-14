@@ -1,5 +1,7 @@
 # results：当前结论与完整历史索引
 
+- [Macroscopic motion forced in both original B elliptic caps](results/R940-forcing-a-macroscopic-change-inside-both-positive-curvature-caps-of-the-original-B-sphere.md).
+
 - [全姿同角线元的C²连续投影](results/R940-exact-common-angular-speed-by-a-C2-retraction-on-the-entire-sphere-movie.md)。指定平腰三镜闭球的共同角线元可直接归一，两极保二喷。有限归一场稠密，角切向非竖时有限时空角度场也稠密。
 - [相同两端改成七阶法曲率的解析运动](results/R940-degree-seven-normal-curvature-by-a-new-signed-interpolation-of-the-same-two-ovals.md)。以七次正因子配对，端腰形与标签、线元、管余量全保；中间腰改形，七阶法曲率保共同K到相对 .025 ppm。
 - [全时全腰共同四阶喷与最小法曲率次数](results/R940-a-common-fourth-jet-on-the-whole-moving-waist-and-the-sharp-cost-of-the-normal-time-polynomial.md)。端差>.607 的指定腰可预置共同四阶度量喷，保双极整球C²稠密性；首轴K非零时法曲率相对一致1 ppm至少26阶且可达，非度量误差下界。

@@ -252,3 +252,5 @@
 
 - 2026-12-14 05:19:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/unit-tangent-of-all-parallels.yml 改为全时半转与换轴，释放角相。三镜时姿峰在中间仍大，单竖弦亦超，续共享角速。
 - 2026-12-14 05:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 C。改 .github/workflows/physical-parallels-on-the-three-mirror-sphere.yml，从同一实幅六号输入作角阶、时间阶和冻靶四项高阶对照。
+
+- 2026-12-14 B. Native 49218386804 certified the entire positive polar meridian prefix and remaining tail. [Cap displacement and rigid-patch threshold](results/R940-forcing-a-macroscopic-change-inside-both-positive-curvature-caps-of-the-original-B-sphere.md).

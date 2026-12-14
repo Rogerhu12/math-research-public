@@ -6,6 +6,8 @@
 
 ## 目前最接近的闭球
 
+[原B双正曲帽必须实动](results/R940-forcing-a-macroscopic-change-inside-both-positive-curvature-caps-of-the-original-B-sphere.md)。原长腰同对标半弦压到.38时，每个极帽各有两正曲锚，对任刚动至少一足移>.61138787（1ppm）。精确同g若该正曲连通域留一片原位或一段完整一喷，则半弦>.99138830023。
+
 [原B整张双帽与任意腰点对](results/R940-a-single-short-map-prices-every-waist-pair-and-the-entire-interior-of-both-original-B-caps.md)。验证同一显式1-Lip整球映射；两盘任一对径材点即使跨另一盘，距离也>3.30768562，各盘面积>6.96511。把任一盘该距定在3.18时，与原B共同靶误差>.0393472。
 
 [完整B两帽的自由共同靶与初末双动腰标](notes/R940-complete-B-caps-with-a-space-waist-a-released-metric-and-two-movable-diameter-marks.md)。三姿实位轴半弦1.514320→.519320，采样初外接径3.285034，标比.302889；两非初姿留出谱误.006642/.005936，末最大焦率3.06759。仍缺连续全谱与双号管。
