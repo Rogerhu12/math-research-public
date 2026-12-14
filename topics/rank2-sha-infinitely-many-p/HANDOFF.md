@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：e41a88f373fca1bc3ff966ad5aa4ecbda33e6f3a
+最近读过的提交：04116d115c39add7847773203a6c76c6f9fb1548
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）；有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留完整入口。
 
@@ -54,10 +54,6 @@ R3880–3892 的 Kato 整格、R4112 共同参考、旧七幂塔与 Heegner 入�
 
 ## 新增数学结论
 
-### R4067：The entire original ordinary second derivative is one fixed old functional of a global integral vector with a finite algebraic approximation at every precision
-
-整个原二导等于固定旧权对全局整谱向量的真读取，并有逐旧点及全仿射一致的有限正权代数逼近；最高极非零不排除旧权相消。[完整证明](results/R4067-the-entire-original-ordinary-second-derivative-is-one-fixed-old-functional-of-a-global-integral-vector-with-a-finite-algebraic-approximation-at-every-precision.md)。
-
 ### R4071：A residue autocorrelation of the actual first spectral derivative gives the entire old vector and removes the Frobenius power from every native digit
 
 实际首谱导的同盘留数自配对读取整个原二导；用完成 Laurent 环证明连续交换，模 p 每个旧读数的全部 Frobenius 幂项严格消失。[完整证明](results/R4071-a-residue-autocorrelation-of-the-actual-first-spectral-derivative-gives-the-entire-old-vector-and-removes-the-frobenius-power-from-every-native-digit.md)。
@@ -85,3 +81,7 @@ R3880–3892 的 Kato 整格、R4112 共同参考、旧七幂塔与 Heegner 入�
 ### R4244：A transverse principal part of the genuine Beilinson–Flach class has the original strict Heegner Bockstein as its boundary
 
 真正 Beilinson–Flach 家族的横向导数除以目标 cyclotomic 函数后，主部的连接边界恰为原曲线严格 Heegner cup；最小不可去极点等于其 X-湮灭长度。65 个固定源给归一读数的超越比，但尚不限制目标零阶。[完整证明](results/R4244-a-transverse-principal-part-of-the-genuine-beilinson-flach-class-has-the-original-strict-heegner-bockstein-as-its-boundary.md)。
+
+### R4248：One integral tame Rankin–Eisenstein orbit has a unit zeta integral at every nontrivial character of the original conductor
+
+构造一个含完整 determinant level 的整 Rankin–Eisenstein 局部轨道；其在原 p^a 导子每个非平凡字符的裸 zeta 积分为同一群环 Gauss 单位，无 q−1 损失。primitive 比较经整代表可保留二阶读数，全球 étale 比较仍须另证。[完整证明](results/R4248-one-integral-tame-rankin-eisenstein-orbit-has-a-unit-zeta-integral-at-every-nontrivial-character-of-the-original-conductor.md)。

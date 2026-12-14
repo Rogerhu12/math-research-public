@@ -431,3 +431,5 @@
 2026-12-14 08:30:04 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4087。原普通数位的测试可用两条固定级数的短截段及一个显式 Hasse 单位替代真实移动除法同源，配合同一固定源尾段；素数对角的非消失仍待证。
 
 2026-12-14 08:35:33 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4244。真正 Beilinson–Flach 家族的横向导数除以目标 cyclotomic 函数后，主部的连接边界恰为原曲线严格 Heegner cup；最小不可去极点等于其 X-湮灭长度。65 个固定源给归一读数的超越比，但尚不限制目标零阶。
+
+2026-12-14 08:35:40 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4248。构造一个含完整 determinant level 的整 Rankin–Eisenstein 局部轨道；其在原 p^a 导子每个非平凡字符的裸 zeta 积分为同一群环 Gauss 单位，无 q−1 损失。primitive 比较经整代表可保留二阶读数，全球 étale 比较仍须另证。
