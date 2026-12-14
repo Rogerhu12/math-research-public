@@ -1,8 +1,8 @@
-name: Correct the whole physical radius with both material derivatives in the angular equation
+name: Solve the full moving original upper disk with its marked axial values and free waist shape
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_full_physical_cap_radii_with_both_derivatives_in_the_free_space_development.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_release_the_complete_waist_except_its_two_axial_marks_on_the_original_142_link_sphere.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        modes: [20]
+        modes: [22]
     runs-on: ubuntu-latest
     timeout-minutes: 300
     env:
@@ -57,8 +57,8 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_equivariant_world_cubic_deformations_of_the_forty_span_positions_and_the_independent_focal_retest.py
             /topics/visible-flex-new-mechanism/scripts/r940_two_component_material_diffeomorphisms_and_ambient_cubics_with_the_axial_labels_fixed.py
             /topics/visible-flex-new-mechanism/scripts/r940_joint_area_null_physical_and_material_corrections_at_every_angular_half_knot.py
-            /topics/visible-flex-new-mechanism/scripts/r940_full_physical_cap_radii_with_both_derivatives_in_the_free_space_development.py
-            /topics/visible-flex-new-mechanism/scripts/r940_divergence_free_round_tensor_moments_and_real_angular_corrections_on_the_complete_calibrated_caps.py
+            /topics/visible-flex-new-mechanism/scripts/r940_release_the_complete_waist_except_its_two_axial_marks_on_the_original_142_link_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_whole_physical_cap_in_a_smooth_normal_frame_at_each_actual_intermediate_time.py
             /topics/visible-flex-new-mechanism/scripts/r940_joint_local_cartesian_splines_on_the_complete_calibrated_cap_and_its_untrained_intermediate_times.py
             /topics/visible-flex-new-mechanism/scripts/r940_optimize_one_smooth_comparison_with_the_complete_real_cap_positions_and_verify_intermediate_clock_values.py
             /topics/visible-flex-new-mechanism/scripts/r940_fit_the_two_entire_interchanged_caps_to_the_same_physical_middle_metric_with_a_signed_focal_penalty.py
@@ -182,15 +182,13 @@ jobs:
       - name: Calibrate the true waist and solve all three physical position components
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_full_physical_cap_radii_with_both_derivatives_in_the_free_space_development.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_release_the_complete_waist_except_its_two_axial_marks_on_the_original_142_link_sphere.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json ${{ matrix.modes }}
 
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: weak-cap-${{ matrix.modes }}
-          path: |
-            weak-cap-${{ matrix.modes }}.json
-            true-cap-angle-and-radius.npz
+          path: weak-cap-${{ matrix.modes }}.json
           retention-days: 14
           if-no-files-found: error
