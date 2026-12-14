@@ -437,3 +437,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 17:37:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 固定实际R已修到真弦.1000875；使用真.0999/.100位置预测，并精确加密当前低频残差的.72–.84径区继续幅度搜索。保持原R与.75 ppm续进门，阶段求解目标.5 ppm；此分支g仍自由。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 17:38:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 自由完整q/Q真弦.107在M48独网.838755 ppm；按频谱极区频2做极项10→14精确延拓，实际导数步正则再降十倍，续修至原.75 ppm推进门后才增长真弦，焦门保留.93/.985。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
+
+- 2026-12-14 17:38:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。1034对物的八外区再扩118对，33条真实位置记录，全支持过75ppm、.298749双焦与位移门，整球12221对过75，余19。49341247299两批。

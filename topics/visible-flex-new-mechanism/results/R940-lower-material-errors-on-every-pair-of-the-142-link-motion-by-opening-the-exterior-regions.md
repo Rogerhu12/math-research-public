@@ -220,3 +220,25 @@ The whole metric test took 2532 boxes on the changed region. The following count
 | 75.75 | 2 | 12240 |
 
 The first row pools 490 changed pairs at 74.5 and 517 at 75. The two requiring the last row in this verification are $(58,76)$ and $(59,76)$. In particular the largest component had a sampled optimization value of about 74.9571 ppm, which was insufficient to obtain a verified 75 ppm estimate on that component. The best whole-sphere upper bound remains 75.4 ppm on the preceding movie. This new computation advances the coverage at 75 ppm. Each reported level is only an upper bound.
+
+## An overlapping layer over the eight exterior contacts
+
+[Script](../scripts/r940_nested_physical_contact_corrections_on_all_118_neighbors_of_the_next_eight_outer_contacts.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/cf57076fc1b27dbb3beeaf86866668d4b8bf389f/.github/workflows/angular-projection-at-seventeen-spheres.yml) at cf57076fc1b27dbb3beeaf86866668d4b8bf389f, [run 49341247299](https://github.com/Rogerhu12/math-research-public/actions/runs/49341247299). Use the 1034-pair physical changes just reconstructed. The eight pairs above 75 ppm outside its 475-pair component generate two new components when extended by two pairs in each coordinate direction, diagonals included. These 118 pairs are disjoint from the 475-pair component, as checked by intersecting the two lists of indices. Hence only the updated positions on the other 559 pairs have to be loaded for this computation. Their three archive and individual vertex hashes are checked before use.
+
+| Part | Job | Archive | Component | Pairs | Columns | Nonzero vertex records | ppm |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 151836821119 | 16787899593 | 2828 | 93 | 1341 | 28 | 75 |
+| 1 | 151836820198 | 16783803265 | 8110 | 25 | 324 | 5 | 75 |
+
+The archive contains global-vertices and global-support JSON files indexed by component. The recap indexed by worker part lists their individual SHA-256 values.
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16787899593 | 0e443250b6fee4eb6f2eb4d1dfad12de65dc7f9047a6ea849ccf33aa500bbf1e |
+| global-recap-0.json | 792c8b7c1f161b956aa8b3719b13305bf75a8f618d9626963cf9036f76188c79 |
+| Archive 16783803265 | c35edd0aa6de801ca034c1061bd547afae53d861f34901a3145931dee7e7f281 |
+| global-recap-1.json | 72332e1e8357ee9a4ef05f54bec6f6c275aae9be849f3766e6a16be798986914 |
+
+The same field space is used with integer scale $10^{-12}$ and the old positions retained. The search uses 24 temporal subdivisions of each link, a $21\times81$ grid per spatial pair, a target of 74.79 ppm and up to 30 rounds. Certification afterward uses the full time and spatial intervals. For each of the 118 pairs the two principal curvature signs at $.298749$ and the movement bound of $.00014$ pass with all original and new updates present. The check used 27526 leaves and the metric verifier used 302 boxes. Of the 118 pairs, 50 pass at 74.5 and 68 at 75. Both new outer boundaries have zero two-jets.
+
+The extra endpoint bound is below $2.555\cdot10^{-9}$, hence the accumulated endpoint displacement from the base stays below $1.363\cdot10^{-7}$. The full transfer gives $D_0<2.98646028$, reach at least $.298749$, unchanged signed axial positions and $\delta_{\rm mat}>.30018D_0$ with positive image distance at the same time by the preceding argument. The same smooth comparison procedure on this new motion now covers 12221 of 12240 pairs strictly below 75 ppm. The remaining 19 pairs are all in the previously unchanged 475-pair component. The whole-sphere bound for this motion remains 75.75 ppm.

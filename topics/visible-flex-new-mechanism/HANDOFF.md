@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：413e4efc09cd232a403d41d0ef98175a999c4677。
+最近已读公开根与本题 README 的提交：bb90ebc4365e5a89dbad41a4f3816d627235b3f8。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -47,7 +47,7 @@
 
 [保面积下界及上谱的同一热流](results/R940-a-single-tensor-heat-flow-preserves-the-area-floor-and-upper-speed-up-to-linear-time.md)。两项损失均为时间一阶，平面放大极限只要末片有面积下触和最高上伸长即全局仿射，允许两触异地。
 
-[整球分级](results/R940-lower-material-errors-on-every-pair-of-the-142-link-motion-by-opening-the-exterior-regions.md)。453对跨旧区联修271条真实位置记录，同一光滑靶全时全域严格75.4 ppm，12237对过75.25。初径<2.98646025、管≥.298749、同刻材>.30018D且像正。另1034对物12213对过75 ppm，整面75.75。
+[整球分级](results/R940-lower-material-errors-on-every-pair-of-the-142-link-motion-by-opening-the-exterior-regions.md)。453对跨旧区联修271条真实位置记录，同一光滑靶全时全域严格75.4 ppm，12237对过75.25。初径<2.98646025、管≥.298749、同刻材>.30018D且像正。另1034对物续修118对，12221对过75 ppm，整面75.75。
 
 [全时实物与定靶索引](notes/R940-index-of-physical-changes-on-the-142-links-and-the-fixed-target.md)汇总实际位置/定靶续算；[本次归档](notes/2026-12-14-handoff-before-the-two-sign-reach-pressure.md)保留十九处195对、八处118对、250对及143结完整入口。当前同一靶四网四链接实测73.450 ppm，三钟双加密实测74.025 ppm；这些尚无全域1 ppm或固定靶加密结论。
 
