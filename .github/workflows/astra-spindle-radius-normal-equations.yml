@@ -1,0 +1,35 @@
+name: Solve the entire squared radius through its spatial jet differential
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_solve_the_entire_squared_radius_on_a_free_initial_spindle_sphere_by_its_true_local_jet_differential.py'
+      - '.github/workflows/astra-spindle-radius-normal-equations.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {tag: inclined, hard: 1.025, bulge: .47, nv: 29, ns: 47, m: 8, n: 8}
+          - {tag: widecap, hard: .64, bulge: .71, nv: 33, ns: 51, m: 9, n: 9}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip install -q numpy scipy
+      - run: python -m pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_solve_the_entire_squared_radius_on_a_free_initial_spindle_sphere_by_its_true_local_jet_differential.py --ns ${{ matrix.ns }} --nv ${{ matrix.nv }} --radial ${{ matrix.m }} --angle ${{ matrix.n }} --hard ${{ matrix.hard }} --steps 21 --bulge ${{ matrix.bulge }}
+        env:
+          OPENBLAS_NUM_THREADS: 1
+          OMP_NUM_THREADS: 2
+      - uses: actions/upload-artifact@v4
+        with:
+          name: spindle-radius-gn-${{ matrix.tag }}
+          path: |
+            radial-normal-equations.npz
+            radial-normal-equations.json
