@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：3a12bd3de19d64cfc9fb86f0355f811ea2c48a8a
+最近读过的提交：40f4eb3d88ec060c5e71759bb6abc782ac5bac2a
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）；有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留完整入口。
 
@@ -84,10 +84,6 @@ R4180–4220 对 $E_{-39}:y^2=x^3+39x$ 给真正普通测度、全部 tame 迹�
 
 ## 新增数学结论
 
-### R3598：The complete Fermat central-value tables on one weight-one modular curve and their common cuspidal quadratic relations
-
-九条原 Fermat 中央值表在同一固定权一模曲线上，完整 cusp 常数给共享非零 CM 值的真权二 cusp 关系；原首正权 p−1 可由固定代数／超几何表达式在 (p−4)/3 的系数读到任意固定精度，复增长 O(k^{d−1/2})，其余处分母仍须界。[完整证明](results/R3598-the-complete-fermat-central-value-tables-on-one-weight-one-modular-curve-and-their-common-cuspidal-quadratic-relations.md)。
-
 ### R4091：The signed Hadamard-square means of the two original Fermat tables are one common cusp mass times log nineteen and log thirty-seven
 
 原两 Fermat 表的真正六倍中央权 Hadamard 有号平方在固定旧层的 Abel 均值精确为同一正 cusp 质量乘 log19、log37，且有幂节省，故两实均值比超越。此为原表的实约束，径向散射导数尚未与原普通角阶比较。[完整证明](results/R4091-the-signed-hadamard-square-means-of-the-two-original-fermat-tables-are-one-common-cusp-mass-times-log-nineteen-and-log-thirty-seven.md)。
@@ -103,3 +99,7 @@ R4180–4220 对 $E_{-39}:y^2=x^3+39x$ 给真正普通测度、全部 tame 迹�
 ### R4260：One integral family of twisting correspondences identifies the three original tame–cyclotomic coefficients with boundaries of the genuine Beilinson–Flach tangent
 
 在 p 于原 tame 域全裂的正密度导子上，真实 q² 模曲线平移及固定旧二阶格给 BF 的整 norm 商比较，无 q−1 分母；同一 theta 切向的三个共链边界恰为原 A、B、C 乘实际严格 cup。边界源非零仍须目标二次项非零。[完整证明](results/R4260-one-integral-family-of-twisting-correspondences-identifies-the-three-original-tame-cyclotomic-coefficients-with-boundaries-of-the-genuine-beilinson-flach-tangent.md)。
+
+### R4099：A fixed weight-two Hecke resolvent generates the complete primitive angular product traces of both rank-two Fermat targets
+
+两个原秩二 Fermat 目标的完整 primitive 角角色乘积迹之差，由一固定权二 cusp 形式的 Hecke resolvent 精确生成；固定 Dp² 清全深度分母，各嵌入仅 O((b+1)p^{b/2})。深度三次因子及全驯求和尚未控制原平凡驯分量。[完整证明](results/R4099-a-fixed-weight-two-hecke-resolvent-generates-the-complete-primitive-angular-product-traces-of-both-rank-two-fermat-targets.md)。
