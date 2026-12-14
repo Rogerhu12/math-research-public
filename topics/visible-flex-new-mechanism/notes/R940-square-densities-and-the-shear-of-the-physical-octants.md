@@ -77,3 +77,39 @@ Recompute the shifted first derivatives and both full Gram eigenvalues by the Ta
 | Archive 16746235840 | 46fe9ce54654dd627c3c125ff3af47b9442e683cb1ab7b828a3040bee58316fd |
 | zero-jet.npz | 45735e9a9cb303948eb3aae499a327c0e0da82c63acf715fa527247dc3daaf29 |
 | Fine-grid diagnostic | bb4f1c269b54496d9bf13da181414807eb5b50d7e096dbe9cdce0da5829304ed |
+
+## Two material variables with arbitrary scalar normal values at eleven times
+
+This separate route returns to the unscaled [forty-span motion](../results/R940-a-four-direction-test-and-the-true-endpoint-budget-on-the-40-span-closed-motion.md), before its physical four-scalar adjustment. [Program](../scripts/r940_the_tangent_spline_search_with_all_normal_values_eliminated_at_the_true_286_form_center.py) at 375af66ec9d2b301c06141367c0fd6b822c8adb7, [run 49276385562](https://github.com/Rogerhu12/math-research-public/actions/runs/49276385562), job 151607520789. Freeze the 80 ppm log-determinant center over 286 node forms, using both horizontal orientations and 143 half-step times per orientation. At each of eleven time slices use its true first and second jets and the common-center frame. For a tangent vector field $V$ and scalar $w$ measure the **linearized** error
+$$
+            E(v,\theta)=G-g+\mathcal L_VG-2w B.
+$$
+Both tangential coordinate functions use clamped cubics on all original radial spans and 96 equal angular spans. The radial speed is odd at the waist and even at the meridians. The angular speed has opposite parity. The general terms vanish to third order at the polar end. Add the two diagonal affine changes in the polar chart with a quintic cutoff between $v=.72$ and $.93$.
+
+Use a separate normal value at every sampled label. The orthogonal projection perpendicular to the vector of three independent components of $B$ eliminates those values from the sparse least-squares step in the alternating projection solver. The auxiliary projection uses the full spectral ball $|u_0|+\operatorname{hypot}(u_1,u_2)\le d$ in half-trace and traceless coordinates. To price each resulting tangent field exactly within this pointwise linear model, minimize
+$$
+                    |a+c w|+|x+b w|,\qquad x,b\in\mathbb R^2
+$$
+by the zero-trace candidate and the stationary point of the smooth branch if it exists, retaining zero as well. The reported dual values project the residual pressure against both the normal and tangent responses. Normalize by summed nuclear norms, penalizing residual tangent work using a hypothetical cap of 2000 micro-units on each tangent coefficient. The cap is used only in that diagnostic. There is no interval verification of these lower estimates.
+
+| Time | Coarse original | Coarse after normal only | Coarse joint | Sample dual | Finer joint |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 79.86 | 79.82 | 52.99 | 46.68 | 110.39 |
+| 3.5 | 78.63 | 78.38 | 45.53 | 41.24 | 93.20 |
+| 12 | 71.32 | 70.49 | 28.18 | 26.34 | 52.10 |
+| 27 | 78.89 | 76.07 | 51.76 | 46.71 | 84.55 |
+| 30.5 | 74.79 | 73.72 | 50.72 | 45.66 | 92.69 |
+| 35 | 79.03 | 78.44 | 49.13 | 44.48 | 93.83 |
+| 37.5 | 78.01 | 76.25 | 47.01 | 42.34 | 87.41 |
+| 44 | 79.54 | 78.82 | 39.82 | 36.05 | 108.28 |
+| 53 | 66.17 | 62.65 | 26.95 | 24.89 | 51.47 |
+| 60 | 67.48 | 63.58 | 25.18 | 23.45 | 49.29 |
+| 71 | 45.35 | 44.28 | 11.59 | 10.16 | 20.47 |
+
+Values are in ppm. The coarse fits use three radial labels per span and 240 angular divisions, 221238 response components and 19297 tangent controls. The finer audit uses four radial labels per span and 480 angular divisions with unchanged tangent controls and freshly optimized independent normal values. The first pose reaches its finer peak near $(v,\theta)=(.27245,.85412)$. The optimal first-pose normal amplitudes for the fitted tangent field can exceed .00268. This is outside the sufficient endpoint allowance of the [actual normal graph test](../results/R940-normal-height-and-material-diffeomorphism-tests-on-the-actual-thick-forty-span-motion.md). The normal values do not define a regular graph, no focal constraint has been enforced, and the independent retest fails even to preserve the earlier joint peak. The pressure estimates also make a single small linear step to one ppm at the frozen center unlikely for these tangent spaces.
+
+| Item | SHA-256 |
+|---|---|
+| Archive 16746196264 | ff947a5109ba9d11c1e0705ecd0620c75e8e8039759bc3ef3cb7cb0af73b050e |
+| tangent-controls.npz | f705b3cf6616b08e51ff785d50121d706c5af781ceb3c44780a32759e169efd8 |
+| Finer peak diagnostics | 5054de0842e2ae6bfe754571805ac979bf13f977c64354143ac991ad1a54444c |
