@@ -35,6 +35,8 @@
 
 ## D cap　真位置改形与同一共同度量
 
+[实物76.3高区任意应变可由真位置一变逼近](results/R940-every-first-order-metric-change-on-the-remaining-76-3-region-is-available-by-physical-perturbation.md)。七改角径版整峰二矩形、142链接皆非特征，故最优价可保首姿严格下降，未定步长。 续真实材料与物理位置联算。
+
 [两组真实接触下界](results/R940-two-real-contact-witnesses-above-78-13867-and-76-36529-ppm-before-and-after-the-physical-changes.md)。四十原标>78.1386733 ppm，七改角径版同射线>76.3652913 ppm。 续真实材料与物理位置联算。
 
 [支撑正局部极小的内时须有面积驻片](results/R940-interior-times-need-stationary-area-on-an-open-patch-to-support-a-positive-physical-optimum.md)。同下空间假设，内时面积元导数无整片零则可全删；若只剩两解析球姿，可保首姿严格下降。 续真实材料与物理位置联算。

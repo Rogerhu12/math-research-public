@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：4da9a11ce04c00114e5999a04ed2d0f82e6d380c。
+最近已读公开根与本题 README 的提交：6d4c1fa836f4e9485bd86afcb5eadc6096982ec3。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -30,9 +30,11 @@
 
 ## D cap　整闭球实位移
 
+[实物76.3高区任意应变可由真位置一变逼近](results/R940-every-first-order-metric-change-on-the-remaining-76-3-region-is-available-by-physical-perturbation.md)。七改角径版整峰二矩形、142链接皆非特征，故最优价可保首姿严格下降，未定步长。 续真实材料与物理位置联算。
+
 [两组真实接触下界](results/R940-two-real-contact-witnesses-above-78-13867-and-76-36529-ppm-before-and-after-the-physical-changes.md)。四十原标>78.1386733 ppm，七改角径版同射线>76.3652913 ppm。 续真实材料与物理位置联算。
 
-[支撑正局部极小的内时须有面积驻片](results/R940-interior-times-need-stationary-area-on-an-open-patch-to-support-a-positive-physical-optimum.md)。同下空间假设，内时面积元导数无整片零则可全删；若只剩两解析球姿，可保首姿严格下降。 原物峰格仍越缝，续[新实物59格](scripts/r940_each_remaining_material_label_above_the_76_3_threshold_on_the_seven_patch_movie.py)。
+[支撑正局部极小的内时须有面积驻片](results/R940-interior-times-need-stationary-area-on-an-open-patch-to-support-a-positive-physical-optimum.md)。同下空间假设，内时面积元导数无整片零则可全删；若只剩两解析球姿，可保首姿严格下降。 
 
 [正物理局部极小须有整片峰值](results/R940-a-locally-optimal-physical-motion-needs-an-open-set-of-peak-labels.md)。各姿分片光滑、零曲率有限阶且无直线段时，无内点峰集可保首姿严格降价，含解析闭球。 续真实材料与物理位置联算。
 
@@ -50,7 +52,7 @@
 
 [方形联合密度精配面积及三镜](results/R940-a-positive-density-on-the-unit-square-for-the-whole-area-and-the-three-exact-mirrors.md)。单位行列积分和四边正迹可显式同取，真极点正则且C²精配可C¹任逼。 [四边实盘](notes/R940-square-densities-and-the-shear-of-the-physical-octants.md)记录历次剪切拟合和九姿面积保弧。
 
-[逐点消法移和必要切向导](results/R940-four-normal-orthogonal-stresses-and-the-required-tangential-change-on-the-forty-span-motion.md)。四十区间物一阶任意法移及自由共靶仍>75.24438 ppm。真法图幅≤.001、梯度≤.008仍>41.4624 ppm。一般导改≤.003欲达1 ppm，须有切向导离法移族>32.6181 ppm。 十一姿双切向加独立法移首姿粗52.99、独网110.39。第45结点修补物143姿联标，独网Taylor价77.191→76.655。重取全标签四轮，四分时独测75.881。285姿八分时独测75.903。双材图四档未降。[双材料坐标](notes/R940-local-physical-pulses-and-the-reusable-affine-cell-ceilings.md#double-material-coordinates-after-the-ambient-cubic)首轮实退零。
+[逐点消法移和必要切向导](results/R940-four-normal-orthogonal-stresses-and-the-required-tangential-change-on-the-forty-span-motion.md)。原物纯法一变>75.24438。第45结点修补物143姿联标，独网Taylor价77.191→76.655。重取全标签四轮，四分时独测75.881。285姿八分时独测75.903。双材图四档未降。[双材料坐标](notes/R940-local-physical-pulses-and-the-reusable-affine-cell-ceilings.md#double-material-coordinates-after-the-ambient-cubic)首轮实退零。
 
 [各姿任意仿射改形及同一度量的联合应力](results/R940-simultaneous-ambient-affine-fits-and-common-metric-stresses-on-the-closed-motion.md)。三镜m姿最优误差由≤3m项混合决定。四十区间实物九姿任意仿射后仍>74.93 ppm，1 ppm须另改导数>36.965 ppm。 三轴与实三次空间改形采样76.771/76.483 ppm。
 

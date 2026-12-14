@@ -385,3 +385,5 @@
 - All twelve jobs in run 49295253890 cover all 24,480 spatial cells of the actual 79-ppm motion with zero unresolved time intervals for the two axial supports. Applied the stronger original .298749 geometry after waist scaling and equivariant preparation. [R940-two-certified-star-centers-and-one-isometric-waist-on-the-complete-macroscopic-142-link-motion.md](results/R940-two-certified-star-centers-and-one-isometric-waist-on-the-complete-macroscopic-142-link-motion.md)
 
 - 2026-12-14 13:25:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [两组真实接触下界](results/R940-two-real-contact-witnesses-above-78-13867-and-76-36529-ppm-before-and-after-the-physical-changes.md)。四十原标>78.1386733 ppm，七改角径版同射线>76.3652913 ppm。 续全域位置和曲率。
+
+- 2026-12-14 13:26:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [实物76.3高区任意应变可由真位置一变逼近](results/R940-every-first-order-metric-change-on-the-remaining-76-3-region-is-available-by-physical-perturbation.md)。七改角径版整峰二矩形、142链接皆非特征，故最优价可保首姿严格下降，未定步长。 续全域位置和曲率。
