@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3514（The original complete cusp cycle on the two-line curve with a fixed rank-zero endpoint and an integral comparison at every good depth）**。真双线曲面同时给固定秩二和固定秩零端点，原完整圈在一个整退化推前为零，并有惰支上的完整单位参照。[完整证明](results/R3514-the-original-complete-cusp-cycle-on-the-two-line-curve-with-a-fixed-rank-zero-endpoint-and-an-integral-comparison-at-every-good-depth.md)。
+
 - **R3510（One quadratic field for all auxiliary cyclic quotients and a rational two-line map reading the original coefficient on both elliptic twists）**。整个辅助循环商可同时在一个二次场定义；真实有理双线商在两个椭圆扭上读同一原系数，并精确给出两种映射度。[完整证明](results/R3510-one-quadratic-field-for-all-auxiliary-cyclic-quotients-and-a-rational-two-line-map-reading-the-original-coefficient-on-both-elliptic-twists.md)。
 
 - **R3506（The complete old quotient at full auxiliary level, its exact intersection with the Prym, and the integral orbit of the marked cusp cycle）**。满辅助层的联合旧推前整满射，旧像与连通 Prym 的交在每个研究素数的完整指数精确算出。[完整证明](results/R3506-the-complete-old-quotient-at-full-auxiliary-level-its-exact-intersection-with-the-prym-and-the-integral-orbit-of-the-marked-cusp-cycle.md)。
