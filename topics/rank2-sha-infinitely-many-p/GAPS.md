@@ -21,9 +21,11 @@ R4603同一素Hecke指数m保两q的a_m≡1 modD，原壳有≳Y/log²Y个私位
 
 **原评价的当前入口。** R4456普通权一余切恰O/(p^d)，d=v_p(log(u′/u″)/(p√−3))；clean即d=0时权p全Artin块span(Aw,w^p)，原Ξ=a_p(h)w^p|Y、边界=a_p(h)×unit，F̄₁=unit·fη^p/B。两q的min d=o(p/logp)不保证无穷clean。R4460两完整普通支good环在Artin点O上拉回，权p实际模pᵇ作用损一位Tor；真好惰ℓ在两q同时读∓d_p，原Ξ=−(a_ℓ(h̃)/d_p modp)w^p|Y。
 
-R3794保旧迹将原Ξ送入权3 p-new的H=fηV_pW、K=V_pfηW，UH=−pK、UK=H；clean主块四维、两α²=−p根各二维，eH modp=unit·a_p(h)^pΘw。R3798固定新旧测试W#的实际比为p⁻¹Cq(1−U₃⁻¹)L^(3q)(G×f,2)/L^(3q)(G×w,2)，循环参考每根非零；去3因子后比在二维自扭不变代数。参考循环格恰3个非单位Smith因子，指数未界。W#不冒充原各开球，局部四维块不冒充全局共轭轨。
+R3794保旧迹将原Ξ送入权3 p-new的H=fηV_pW、K=V_pfηW，UH=−pK、UK=H；clean主块四维、两α²=−p根各二维，eH modp=unit·a_p(h)^pΘw。R3798固定旧测试W#的实际比为p⁻¹Cq(1−U₃⁻¹)L^(3q)(G×f,2)/L^(3q)(G×w,2)，循环参考每根非零；去3因子后比在二维自扭不变代数。参考循环格恰3个非单位Smith因子，指数未界。W#不冒充原各开球，局部四维块不冒充全局共轭轨。
 
-R4464原零特化族Z=(U²+p)K给e_GZ′=pℒ_Ge_GK，v_p(ℒ_G−1)>1/2；正指标系数是判别式−3真CM算术除子的外素对数，同一固定级数Y的本p坐标恢复−2pK。逐线单位尚非整序自同构；整个过收敛空间无有限傅里叶泛函实现此投影。须完成原Ξ非零或高位指数界、无穷clean及原H₂整比较。
+R4464原零特化族Z=(U²+p)K给e_GZ′=pℒ_Ge_GK，v_p(ℒ_G−1)>1/2；正指标系数是判别式−3真CM算术除子的外素对数，同一固定级数Y的本p坐标恢复−2pK。逐线单位尚非整序自同构；整个过收敛空间无有限傅里叶泛函实现此投影。R3802已用实际整Hecke元素将全部原旧测试转到W#；完整真旧型虽有≫√p个饱和方向，仍未给主块高位。
+
+**首位已闭为零。** R4468对真实(1/36)Σs(a)a的End壳保两端旧CM相位，L(d)L(dν)=0先消目标的w^p边界，再消源端全部旧w。clean时eH∈pS、a_p(h)=0、原Ξ=0，均在原整Fourier格；不再追此首位非零。现追eH/p、U(eH/p)=−eK的实际下一位，并核原H₂高位比较及无穷clean；首位全消不决定整个usual群。
 
 **原全局类。** R3746的2t+lenF=vdetA、R3754四交数均在指定BK格。R3774只给全局p²可除，R3778两mixed高类及首除全零。R4444弱p-adic Schanuel下两Hida差任意两列满秩未传原mean；R4412无条件十一列仍在。固定曲线、野层及原一动机入口见下文和完整索引。
 R3317、3321 对每个良素导子都取 $M_q$ 为 $q-1$ 去固定坏集，$J_q=M_q/\gcd(M_q,H_q)$。[惰性导子律](notes/2026-12-13-an-exact-law-for-the-untrimmed-tame-symbol-at-inert-conductors-and-an-identity-between-its-densities-and-those-at-fully-split-conductors.md) $\Pr(p^k\mid J_q)=(1+p^{-2})(1-p^{-5})^{-1}p^{-t_p-k}$，$t_p$ 为整个通常长度。已知 $J_q/\mathrm{rad}(J_q)$ 极限分布的支撑由且仅由有限主部素数生成。须证明该支撑不能有限生成。R3776、3780 表明，拟统一 $c_p$ 的定标一动机须包含原有理点的两个方向；有限列 Steinberg 辅助商及环类域上的除点均不能代替。
