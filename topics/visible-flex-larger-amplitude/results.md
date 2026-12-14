@@ -329,3 +329,5 @@
 - [R4195](results/R4195-the-signed-pressure-and-high-motion-in-a-common-interpolation-test.md) 原X未叠后续局部patch的36全弧<.430108 ppb，压力内带进一步<.422021；完整端点与旧冻结连接一致。
 
 - [R4199](results/R4199-simultaneous-pricing-of-the-exit-pressure-and-its-high-carrier.md) 原X第37完整出口弧<.367014 ppb，压力内带<.261567；用同一背景与压力联合保持正确符号。
+
+- [R4251](results/R4251-exterior-of-pressure-strip-on-arc-36.md) 未补丁36外域<.062336，结合R4195得整片<.422021 ppb，保持同初面与两端。

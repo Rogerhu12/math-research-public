@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 0afaeddac2e5efb627920a6a18964edbf6d04def
+Latest README comparison: f7ea042d800191cf1d21753a095f3986931974b0
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -30,4 +30,4 @@ Latest README comparison: 0afaeddac2e5efb627920a6a18964edbf6d04def
 
 ## 最近结论
 
-[R4199](results/R4199-simultaneous-pricing-of-the-exit-pressure-and-its-high-carrier.md) 原X第37完整出口弧<.367014 ppb，压力内带<.261567；用同一背景与压力联合保持正确符号。
+[R4251](results/R4251-exterior-of-pressure-strip-on-arc-36.md) 未补丁36外域<.062336，结合R4195得整片<.422021 ppb，保持同初面与两端。
