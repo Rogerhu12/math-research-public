@@ -186,3 +186,20 @@ $$
 The two-sided Taylor bound gives a tangential gradient of magnitude at most $\sqrt{2(.00014)C}$. After continuous choice of orientation, the chord of unit normals at the nearest old foot has length at most $2\sin(\tfrac12\arcsin\sqrt{2(.00014)C})<.04332$. Thus criterion (1) of [the anisotropic transfer](./R940-an-anisotropic-linear-flow-gives-a-larger-position-and-normal-window-on-all-142-links.md#transfer-inequality) holds, and its conclusion (2) at $.29866$ gives embedding and the full tube.
 
 The endpoint bound from the base is below $1.247\cdot10^{-7}+1.345\cdot10^{-8}$. Hence $D_0<2.98646028$ and $.29866>.1D_0$. The new support misses all axis labels. The same marked half-chord and critical-value argument applies directly to the new initial surface since $.896484760639-.0000005>.30018(2.98646028)$. Thus the changed motion still gives $\delta_{\rm mat}>.30018D_0$ and $\delta_{\rm E}>0$ at one time. This does not show that its sharp focal locations are unchanged.
+
+
+### Stronger weighting and an independently checked half-step
+
+Job 151863815775 of the same run takes the same 453-pair input with weight $8$ instead of $4$. It does not superpose the two updates. On the first trial both near-focus pairs pass 68 ppm but $(80,54)$ and $(89,53)$ remain unresolved at 75.4 ppm. Retain instead the second trial, **divisor 2**, which passes all 80 pairs. Divide every entry of the saved undivided integer field (45 nonzero side-vertex records) by two and round to nearest with ties to even before applying the $10^{-12}$ unit.
+
+| Tested strict ppm bound | 70 | 71 | 72 | 73 | 74 | 75 |
+|---|---:|---:|---:|---:|---:|---:|
+| New disjoint pair counts | 2 | 4 | 10 | 12 | 26 | 26 |
+
+Both $(84,53)$ and $(85,53)$ now pass **71 ppm**, including all their links. The accepted check uses 194 comparison boxes and 27131 geometry leaves. It bounds the additional endpoint movement by $3.038\cdot10^{-8}$ and the total movement in the region by $.000044474$. The same strict extension of local comparisons applies, retaining 75.4 ppm globally. The same tube transfer at $.29866$ applies with $D_0<2.98646032$ by the endpoint sum $1.247\cdot10^{-7}+3.038\cdot10^{-8}$. The marked axis data still agree, and $.896484760639-.0000005>.30018(2.98646032)$, preserving the simultaneous motion conclusions.
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16791984433 | 6f6cafc16dbcd8d5564bed380f4e72b834d1862ee79092f5139e52eb03ddaa18 |
+| global-vertices-8210.json | dc8513f6feae584c1df29e99d417f82da12017cc163982b3f28ab714aceeb3e2 |
+| global-comparisons.json | 50feb85ef4325294b6e431107467ad37b79487914744d8ecd2b910913de3941f |
