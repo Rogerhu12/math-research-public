@@ -31,17 +31,18 @@ jobs:
           python-version: '3.12.14'
       - run: |
           python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
-      - name: Raise the true movie degrees with and without freezing the original time-mean metric
+      - name: Insert eight radial knots and test the lifted signed movie on the same physical inputs
         run: |
           cd topics/visible-flex-new-mechanism
           python scripts/r940_growing_both_movie_degrees_at_the_same_physical_parameters.py 0
-          python scripts/r940_growing_both_movie_degrees_at_the_same_physical_parameters.py 1 10 10 1 &
+          python scripts/r940_growing_both_movie_degrees_at_the_same_physical_parameters.py 1
+          python scripts/r940_growing_both_movie_degrees_at_the_same_physical_parameters.py 2 12 12 15 0 &
           one=$!
-          python scripts/r940_growing_both_movie_degrees_at_the_same_physical_parameters.py 2 10 10 0 &
+          python scripts/r940_growing_both_movie_degrees_at_the_same_physical_parameters.py 3 10 10 23 0 &
           two=$!
-          python scripts/r940_growing_both_movie_degrees_at_the_same_physical_parameters.py 3 12 8 0 &
+          python scripts/r940_growing_both_movie_degrees_at_the_same_physical_parameters.py 4 12 10 23 1 &
           three=$!
-          python scripts/r940_growing_both_movie_degrees_at_the_same_physical_parameters.py 4 7 12 0 &
+          python scripts/r940_growing_both_movie_degrees_at_the_same_physical_parameters.py 5 12 10 23 0 &
           four=$!
           wait "$one"
           wait "$two"

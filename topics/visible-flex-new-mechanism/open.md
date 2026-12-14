@@ -27,7 +27,7 @@
 
 ## C exact jet extension
 
-[整球真实时间](notes/R940-recovering-the-entire-material-clock-from-physical-parallels.md)。自由腰材.3012，检查网全时管余量正，5878 ppm。续同输入升阶及冻靶。
+[整球真实时间](notes/R940-recovering-the-entire-material-clock-from-physical-parallels.md)。自由腰材.30089，空间检查点全时管余量正。原场5878 ppm，原靶升阶4128，自由改靶2315。续子午插结和冻靶。
 
 [真双反弯桥全时厚闭球](results/R940-an-inverse-geodesic-gives-two-moving-metric-bridges-on-the-complete-thick-two-turn-sphere.md)。反设横测地角和弯率，过两段各.646弧度的真桥、镜桥与整腰共g，D初<9.562、整时管>.99、材>3.156，旧交口所有初路>7.4，§6 壁至桥初路<1.254末弦>1.330，余四盘必须改初物。
 

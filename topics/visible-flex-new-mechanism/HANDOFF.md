@@ -34,7 +34,7 @@
 
 ## C exact jet extension
 
-[整球真实时间](notes/R940-recovering-the-entire-material-clock-from-physical-parallels.md)。自由腰材.3012，检查网全时管余量正，5878 ppm。续同输入升阶及冻靶。
+[整球真实时间](notes/R940-recovering-the-entire-material-clock-from-physical-parallels.md)。自由腰材.30089，空间检查点全时管余量正。原场5878 ppm，原靶升阶4128，自由改靶2315。续子午插结和冻靶。
 
 当前做正反双弯的全时动交口真横带、凹高芯闭补和同一材料盘。
 

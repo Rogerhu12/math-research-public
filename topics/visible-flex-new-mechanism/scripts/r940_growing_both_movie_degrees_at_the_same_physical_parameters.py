@@ -15,6 +15,10 @@ def splines(n,m,d):
  p=4
  grid=np.linspace(0,1,n+1)
  grid=(grid+.23*np.sin(pi*grid))*pi/2
+ if n==23:
+  old=np.linspace(0,1,16)
+  old=(old+.23*np.sin(pi*old))*pi/2
+  grid=np.sort(np.r_[old,.5*(old[5:13]+old[6:14])])
  knots=np.r_[[0.]*p,grid,[pi/2]*p]
  N=n+p
  coef=[]
@@ -380,6 +384,50 @@ def more(d,m,frozen):
   data=check.inspect(x)
   log('STEP',goal=i+1,time=time.monotonic()-start,**data)
  log('DONE',digest=sha.hexdigest(),time=time.monotonic()-start)
+ np.save("ten.npy",x,allow_pickle=False)
+
+def expand(x,g):
+ _,bs,mode=splines(15,10,10)
+ p=g.bs.k
+ points=np.array([np.mean(g.bs.t[j+1:j+1+p]) for j in range(len(g.bs.c))])
+ dense=BSpline(g.bs.t,np.eye(len(g.bs.c)),p)
+ ordered=sorted(set(tuple(a) for a in g.mode))
+ where={a:i for i,a in enumerate(ordered)}
+ def control(B,M,X):
+  arr=np.zeros((len(B.c),len(ordered)))
+  for j,a in enumerate(M):
+   arr[:,where[tuple(a)]]+=X[j]*B.c[:,j]
+  return arr
+ before=control(bs,mode,x)
+ interp=BSpline(bs.t,before,p)
+ after=np.linalg.solve(dense(points),interp(points))
+ y=np.zeros(g.dim)
+ for j,a in enumerate(g.mode):
+  y[j]=after[np.argmax(g.bs.c[:,j]),where[tuple(a)]]
+ rebuilt=control(g.bs,g.mode,y)
+ assert np.max(np.abs(rebuilt-after))<1.e-11
+ return y
+
+def next_fit(d,m,n,frozen):
+ g=Model(6,d,n,m)
+ check=Model(6,d,n,m,True)
+ x=expand(np.load("ten.npy",allow_pickle=False),g)
+ target=.302
+ g.set_amplitude(target*g.R/g.u0)
+ check.set_amplitude(target*g.R/g.u0)
+ if frozen:
+  g.impose(x);check.impose(x)
+ log("LIFT",d=d,m=m,n=n,frozen=frozen,dim=g.dim,bw=int(g.bw),seed=check.inspect(x))
+ sha=hashlib.sha256()
+ for i,(b,c,u,k) in enumerate(((3.e6,2.,.0004,18),(3.e7,4.,.0001,18),(3.e8,8.,.00005,18))):
+  for p in g.panels:p.boost=b
+  x=g.run(x,target,3.e-8,c,u,k)
+  sha.update(x.astype('<f8').tobytes())
+  data=check.inspect(x)
+  log('STEP',goal=i+1,time=time.monotonic()-start,**data)
+ log('DONE',digest=sha.hexdigest(),time=time.monotonic()-start)
 if __name__=="__main__":
- if int(sys.argv[1])==0:run(6,7,15,8)
- else:more(*(int(y) for y in sys.argv[2:]))
+ idx=int(sys.argv[1])
+ if idx==0:run(6,7,15,8)
+ elif idx==1:more(10,10,0)
+ else:next_fit(*(int(y) for y in sys.argv[2:]))
