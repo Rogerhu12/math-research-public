@@ -352,3 +352,4 @@
 - 2026-12-14 20:24:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 实际71中姿靶沿三镜的共材料弧，量高斯曲率给出的有号切向转角界及分段弦方向相容性，区分确切同g与有限精度。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
 - 2026-12-14 20:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [整中段及真实靶姿](results/R940-one-real-comparison-surface-and-a-certified-bridge-at-the-middle-of-the-quartic-motion.md)。24480格及全钟同过，真靶姿实现H、桥50ppm及微分改变量平方7ppm，插入原大幅族对H初步合成上界199.519。续全域直接计价。
 - 2026-12-14 20:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_price_all_physical_times_against_the_single_symmetric_comparison_on_the_original_eleven_footprints.py)。同一静靶与十一补真运动，分区0和1逐格全时验。
+- 2026-12-14 20:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_one_fixed_induced_target_and_an_actual_half_motion_that_reaches_it.py)。十一补真物的72整钟同一静态H，末姿强制到真靶姿，新增物理支路以仿射插姿在两个空间网重验。
