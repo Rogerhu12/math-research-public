@@ -124,6 +124,10 @@ class Grid:
  def diff(self,r,z):
   q=self.index
   return (r[q,0]-r[q,-1])*self.unit[0]+(z[q,0]-z[q,-1])*self.unit[1]
+ def orient(self,x):
+  r,z=self.at(x)[[0,6],self.index,:,0]
+  d=np.array([r[0]-r[-1],z[0]-z[-1]])
+  if np.linalg.norm(d)>1.e-6:self.unit=d/np.linalg.norm(d)
  def at(self,x):
   return (self.M@np.r_[x,1.])[...,None]
  def calc(self,x):
@@ -131,6 +135,9 @@ class Grid:
   A,W,k,l,r,z,j=field(v,self.w,self.I)
   R=max(x[-1],np.sqrt((r*r+z*z).max()))
   h=np.hypot(r[:,0,0]-r[:,-1,0],z[:,0,0]-z[:,-1,0])
+  speed=(self.w@A)[:,None,:]
+  W=W/np.sqrt(speed)
+  A=A/speed
   d=A+W*W-1
   err=.5*(np.abs(d)+np.hypot(d,2*W))
   mark=h.max()
@@ -143,7 +150,9 @@ class Grid:
   B1=C-rr-np.abs(rr+2*zz)
   B2=C-rr-np.abs(-rr+2*zz)
   mark=max(mark,np.sqrt(max(0.,min(B1.max(),B2.max()))))
-  return dict(R=R,H=x[-1],r0=r[-1,0,0],r1=r[-1,-1,0],
+  iloc=np.unravel_index(np.argmax(err),err.shape)
+  icur=np.unravel_index(np.argmax(np.maximum(k,-l)),k.shape)
+  return dict(R=R,H=x[-1],smin=np.sqrt(speed).min(),smax=np.sqrt(speed).max(),error_at=[self.t[iloc[0]],self.q[iloc[1]]],curv_at=[self.t[icur[0]],self.q[icur[1]]],r0=r[-1,0,0],r1=r[-1,-1,0],
               waist=h[-1]/(2*R),mark=mark/(2*R),where=self.t[np.argmax(h)],
               ppm=1.e6*err.max(),rms=1.e6*np.sqrt(np.mean(d*d+2*W*W)),
               A=np.abs(A-1).max(),W=np.abs(W).max(),focal=max(k.max(),-l.min())*R/5,
@@ -159,7 +168,9 @@ class Grid:
    R=np.full_like(R,x[-1])
    if full:R[-1]+=1.e-24j
   macro=self.diff(r,z)-2*target*R
-  parts=[(A-1),np.sqrt(2)*W]
+  speed=(self.w@A)[:,None,:]
+  gauge_w=.003
+  parts=[(A/speed-1),np.sqrt(2)*W/np.sqrt(speed),gauge_w*(speed-1)]
   for e in (k*R/5-.974,-l*R/5-.974,.07-j,.08-r/np.sin(self.t)[:,None,None]):
    mask=e[:,:,0].real>0
    if mask.any():parts.append(curv*e[mask])
@@ -192,7 +203,12 @@ class Grid:
   if x[-1]>R:
    R=x[-1];dR=np.zeros(len(x));dR[-1]=1
   dmacro=self.diff(dr,dz)-2*target*dR
-  parts=[dA.reshape(-1,len(x)),np.sqrt(2)*dW.reshape(-1,len(x))]
+  speed=(self.w@A)[:,None,:]
+  dspeed=(self.w@dA)[:,None,:]
+  gauge_w=.003
+  da=(dA-A/speed*dspeed)/speed
+  dw=(dW-W/(2*speed)*dspeed)/np.sqrt(speed)
+  parts=[da.reshape(-1,len(x)),np.sqrt(2)*dw.reshape(-1,len(x)),gauge_w*dspeed.reshape(-1,len(x))]
   for sign,kap in [(1,k),(-1,l)]:
    mask=(sign*kap[:,:,0]*R/5>.974)
    if not mask.any():continue
@@ -216,6 +232,7 @@ class Grid:
  def run(self,x,x0,target,mu,curv,steps):
   damp=1.e-5
   for it in range(steps):
+   self.orient(x)
    f,J=self.residual_fast(x,target,mu,x0,curv,True)
    A=J.T@J; g=J.T@f
    old=f@f
@@ -260,7 +277,7 @@ def run(b,e,n,m):
   coarse=g.calc(x);fine=check.calc(x)
   sha.update(x.astype('<f8').tobytes())
   log('STEP',goal=target,fit=coarse['ppm'],fitfocus=coarse['focal'],time=time.monotonic()-start,**fine)
-  if fine['support']<(-.3 if ALT else 0) or fine['minrho']<0:break
+  if fine['support']<(-.35 if ALT else 0) or fine['minrho']<0:break
  log('DONE',digest=sha.hexdigest(),time=time.monotonic()-start)
 if __name__=="__main__":
  run(float(sys.argv[1]),float(sys.argv[2]),int(sys.argv[3]),int(sys.argv[4]))
