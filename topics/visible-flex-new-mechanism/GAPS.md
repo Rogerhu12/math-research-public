@@ -118,9 +118,7 @@
 
 [两段反号转角交换长度后两整墙与两整帽同g，主动正负肩各有真非线性解](results/R940-opposite-signed-turns-preserve-both-entire-walls-and-give-exact-nonlinear-shoulders-on-a-thick-closed-sphere.md)。初径<9.817、全管>.995，同刻材>3.0819、像>2.4137；两真自由盘由镜面对同一张盘。交接站旧横路π而末同材弦4.35590，旧盘再求任静靶仍需>.31564。换初盘后必须同时解除这一个全局内距条件和真法管条件。[真反弯全截控制](results/R940-an-entire-controlled-section-of-the-reverse-circular-bend-with-independent-frame-and-jet-data-at-finitely-many-sites.md)及[跨静直段的负肩](results/R940-smooth-saddle-shoulders-on-a-moving-wall-including-its-straight-intervals-and-fixed-inflections.md)已给局部相容。
 
-[较大幅两张真初g的闭测地腰半弦极限](results/R940-the-true-initial-metrics-of-the-two-large-amplitude-spheres-exclude-a-point-three-eight-planar-waist.md)。P与原三层B分别实核初整腰K<−.20204、<−.163836；新姿只保同材腰平面、允许新姿破坏两竖镜，原对标半弦仍分别>.48116与>.49211。B初半弦1.375132，故.38续弧必须改变腰的空间形状或换材宏见证。有限1ppm而无二阶收敛的近似姿不据此直接排除。
-
-[同一原B度量的空间闭腰跨过平面半弦下界](results/R940-a-compressed-space-waist-on-the-original-fixed-large-amplitude-metric-B.md)。只放开腰平镜，真等距正宽整环全时双号管>.33，原标半径1.375132→<.37；任何接回原初B的全等距闭补都在同刻有材>.3D且像正。64波五姿的实末半径.354517，整时管和同材宽由充分大固定频证明。还欠完整南北两盘同g。 [原B十六级的旧端点与精化](../visible-flex-larger-amplitude/results/R3530-fifteen-strict-decreases-on-the-original-b-metric.md)仍在同一固定窗内成立。
+[真初P/B测地腰](results/R940-the-true-initial-metrics-of-the-two-large-amplitude-spheres-exclude-a-point-three-eight-planar-waist.md)若在新姿保持平面，同对标半弦分别>.48116/.49211。[同一原B等距空间腰](results/R940-a-compressed-space-waist-on-the-original-fixed-large-amplitude-metric-B.md) 达半弦<.37，正宽随固定频率取。[反向特征相撞](results/R940-oppositely-traveling-characteristics-obstruct-a-thick-cap-on-the-compressed-B-space-waist.md)迫该高频终腰在原B负曲区保持达标曲率的单侧宽度为O(1/n)，故充分高频不能接完整原B帽，64波样本未作阈值判定。 [原B十六级的旧端点与精化](../visible-flex-larger-amplitude/results/R3530-fifteen-strict-decreases-on-the-original-b-metric.md)仍在同一固定窗内成立。
 
 [负曲区双波单胞与整带小修正](results/R940-an-exact-two-wave-cell-and-a-global-small-metric-correction-in-negative-curvature.md)可改进一次小误差，其二喷残差仍为平方根阶；全盘两侧数据和收敛迭代需另证。
 

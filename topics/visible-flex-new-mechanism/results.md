@@ -419,3 +419,5 @@
 - [同一原B度量的空间闭腰跨过平面半弦下界](results/R940-a-compressed-space-waist-on-the-original-fixed-large-amplitude-metric-B.md)。只放开腰平镜，真等距正宽整环全时双号管>.33，原标半径1.375132→<.37；任何接回原初B的全等距闭补都在同刻有材>.3D且像正。64波五姿的实末半径.354517，整时管和同材宽由充分大固定频证明。还欠完整南北两盘同g。
 
 - 已证明 [扩短轴整负腰与真极盘](results/R940-a-flared-whole-waist-and-two-unequal-polar-disks-on-one-smooth-sphere-metric-with-both-mirror-returns.md) 一静旋转球靶，腰外倾.6996且两侧整圈转正，两半径>1.53非脐极盘。已实现合域管≥1.01、腰材>3.01；七式严解两镜子午同长同高同J及全阶GC喷。正域镜间扇形尚缺，不宣称闭球。
+
+- [同一原B等距空间腰](results/R940-a-compressed-space-waist-on-the-original-fixed-large-amplitude-metric-B.md) 达半弦<.37，正宽随固定频率取。[反向特征相撞](results/R940-oppositely-traveling-characteristics-obstruct-a-thick-cap-on-the-compressed-B-space-waist.md)迫该高频终腰在原B负曲区保持达标曲率的单侧宽度为O(1/n)，故充分高频不能接完整原B帽，64波样本未作阈值判定。
