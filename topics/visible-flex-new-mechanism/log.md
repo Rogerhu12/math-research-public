@@ -345,3 +345,4 @@
 - 2026-12-14 20:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md#refining-five-clocks-at-the-unchanged-twelve-weight-metric)。12权不变的五姿加密，1200×10初姿89.50→79.32，两真内姿96.76/97.04→69.05/67.68。仅离散，区别43整段联动。
 
 - 2026-12-14 20:18:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 有限图任一顶点有两心速度余额为零、共同正交反射。排同向重枝并得同象限斜率比≥9；任面对称正定支撑场都排该有限图分量。见 results/R940-a-normal-line-chart-bounds-both-reach-pressures-and-determines-their-tangents-on-curves.md。
+- 2026-12-14 20:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_an_induced_comparison_with_a_certified_affine_bridge_from_the_real_symmetric_middle.py)。核全部24480格及真中姿到静靶姿的整时仿射段。直接证两端Gram、相对微分改变量平方、双焦和全位移，不依赖工作网。
