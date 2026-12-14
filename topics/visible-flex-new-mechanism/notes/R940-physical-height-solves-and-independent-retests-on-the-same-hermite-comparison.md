@@ -152,3 +152,32 @@ There are 19266 coefficients. Use 960 angular intervals and four meridian points
 | retained.npz | 13198b7c3fc409a6c07e5929c531c5c1b0844455305687b77f8b0d426c3a0203 |
 | retested.npz | 132fc195cf401d705ba885932065720ea48e94bbfc071b6005306edc73af9752 |
 | Tables | dbcf0581d112e8f9e7e025804f5d3dcdf03ce7f822f61e92c8621217af8f5b21 |
+
+## Opening the three mirror arcs and recovering the four integral data
+
+[Script](../scripts/r940_unlock_all_three_mirrors_by_four_simultaneous_constraints_and_recover_the_physical_lengths_and_area.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/434dcdc3d25824e1c5c34af16f696fc0d0f289ca/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 434dcdc3d25824e1c5c34af16f696fc0d0f289ca, [run 49314204600](https://github.com/Rogerhu12/math-research-public/actions/runs/49314204600), job 151739629899. The new graph has all 102 meridian spans and 80 angular spans with free mirror values. Its joint dimension with the material chart is 24262. Prolong the same five inputs from archive 16765205966. At each step enforce four first variations by a Schur complement. These are the surface area and the physical lengths at the equator and the two coordinate meridians. The three diagonal logarithmic scales then restore the length quadratures, and the fourth interior field restores the area quadrature. The largest absolute log scale and fourth coefficient used are $4.235\cdot10^{-8}$ and $2.527\cdot10^{-8}$ or less. Every test uses the actual quadruple selected on the $8\times960$ training grid unchanged. This preserves one physical object per clock on every retest. The independent peak over the same three tests decreases from 76.01791 to 74.28897 ppm. The largest error on the $7\times1200$ grid is shared in location by clocks 30 and 35, though their errors differ. All fifteen sampled focal margins are positive. Neither exact calibration nor uniform spectral and curvature estimates follow from the quadrature.
+
+| Clock | Angles | Radial sites | ppm | $v$ | $\phi$ | Focal margin | Movement | Slope |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 720 | 5 | 73.93595 | 0.9376000 | 0.1025381 | 0.0003382 | 0.00001938 | 0.00047673 |
+| 30 | 720 | 5 | 73.67716 | 0.2712600 | 0.6305002 | 0.0008145 | 0.00003046 | 0.00088689 |
+| 35 | 720 | 5 | 73.12993 | 0.4156000 | 0.4406956 | 0.0002298 | 0.00006157 | 0.00125554 |
+| 54.5 | 720 | 5 | 66.98238 | 0.2855400 | 0.8661196 | 0.0078396 | 0.00005136 | 0.00140900 |
+| 60 | 720 | 5 | 63.71275 | 0.2855400 | 0.8661196 | 0.0103226 | 0.00005249 | 0.00146825 |
+| 0 | 1200 | 7 | 71.95392 | 0.1272286 | 0.5275258 | 0.0003382 | 0.00001938 | 0.00047673 |
+| 30 | 1200 | 7 | 74.28897 | 0.3757886 | 1.5446164 | 0.0008018 | 0.00003047 | 0.00088739 |
+| 35 | 1200 | 7 | 72.00132 | 0.3757886 | 1.5446164 | 0.0002122 | 0.00006157 | 0.00125491 |
+| 54.5 | 1200 | 7 | 61.39143 | 0.2869000 | 0.8665560 | 0.0078388 | 0.00005137 | 0.00140868 |
+| 60 | 1200 | 7 | 61.23674 | 0.1256714 | 1.0642145 | 0.0102627 | 0.00005259 | 0.00147785 |
+| 0 | 1440 | 6 | 72.75736 | 0.1246333 | 0.7832165 | 0.0003382 | 0.00001938 | 0.00047673 |
+| 30 | 1440 | 6 | 73.32013 | 0.2704667 | 0.6294094 | 0.0008031 | 0.00003047 | 0.00088737 |
+| 35 | 1440 | 6 | 73.16650 | 0.0057500 | 0.1690788 | 0.0002172 | 0.00006157 | 0.00125551 |
+| 54.5 | 1440 | 6 | 67.09709 | 0.2863333 | 0.8661196 | 0.0078387 | 0.00005137 | 0.00140100 |
+| 60 | 1440 | 6 | 62.61428 | 0.2863333 | 0.8661196 | 0.0102089 | 0.00005254 | 0.00147537 |
+
+| Object | SHA-256 |
+|---|---|
+| Archive 16774395840 | 586fb91de5ea8e776c14470d0351367013cae2e7861830a7a229317554ef6d5a |
+| retained.npz | 84a849ee63cd7caea33639f0bfea14ba3fc1d36a059433bc0e6cead8eea8894f |
+| retested.npz | 6cef85ac7fe36cfa223f829723fd6b6855f649073dcbea17c4386827d65d1860 |
+| Tables | 1cdfbc41435a68b9643fa9c031b9e50ff3637daf5a5fb284695b6bfb3c2aa4b7 |

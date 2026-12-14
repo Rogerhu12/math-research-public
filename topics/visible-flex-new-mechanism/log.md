@@ -189,3 +189,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 15:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [全八分区实轨](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md#whole-octant-material-witness-search-on-the-two-actual-tables)。49320761209/J151763067376，三镜同号任时恒等配准，72及285最细784176点最大首末位差仍轴腰，原72除C16真径上界约.300183060，无新增预算。
 
 - 2026-12-14 15:27:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。全689对实际位置重建，严证595对过75、687对过75.4，同一光滑靶仍保全域75.75。余(56,76),(96,76)，续内外联合。
+
+- 2026-12-14 15:28:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。定Hermite靶三镜开值，四量一变联解和实物重校后三独网峰74.289 ppm。接积分斜率与宽位窗，更新本题角投影工流。
