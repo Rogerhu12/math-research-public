@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：6051ea1b2b4c53d07250b0420f9f7379d2dd0a72
+最近读过的提交：ebb143276951b7cf5fbcf272755b5aa39046effd
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -38,10 +38,6 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 
 ## 新增数学结论
 
-### R3834：The unsquared Fermat endpoint as a genuine mixed theta series and a simultaneously nonzero first shell at both cubic colors
-
-同一原3掩模与q矩阵单位上构造真正两端混合 Brandt theta C，指定原生投影精确 eC=c_Q a eH₊，读取未平方的反色端点 a。全型 good 系数在 n<p/3 恒零。p≡2(mod9)的首壳 n=(p+1)/3：十八对单位轨的谐相位与3相位抵消，真3矩阵为[[0,−1],[1,0]]且系数±√−3/3；q有限主系列的Schur质量扣除四Borel切片仍正，故两色同一正密度进程首壳为单位。进一步对有限个 p mod9·19·37 类各固定一个真实分裂ray素元π，令n=(p+Nπ)/3，两共轭壳的q相位相同并合为Tr(π)/√−3，得到每个充分大惰p在p/3后固定宽度内两色共同的未投e Fourier单位。单位仍位于完整tame型；未证明其经e或原两CM Hodge子空间后非零，不能据此推出usual Sha无穷素数有限。[完整证明](results/R3834-the-unsquared-fermat-endpoint-as-a-genuine-mixed-theta-series-and-a-simultaneously-nonzero-first-shell-at-both-cubic-colors.md)。
-
 ### R3838：The original Fermat digit is the only even cotangent and is already a square in the unclean Steinberg special fiber
 
 在所有充分大惰性 p 的真实 Steinberg Artin 主块上，令 E=T/(U)、m 为任一权 p 普通精细块长度，证明 E/soc(E)=k[v]/v^m×_k k[v]/v^m 且 socle 为偶；原 split good 算子 t 生成 E^ι=k[t]/t^(m+1)。原负末端 a=b₁t+…，b₁非零等价于原逆 Rubin 值赋值二并给整个 usual p-primary 有限；未除 p 的真实负 Rankin 分子首层为 c_Q b₁σ(b₁)t²H₊。m=2 的平方在两普通支都看不到的 socle，m=1 整特殊纤维平方为零。若原 primary 无限，则积分地 a∈rad(T)²、H₋∈rad(T)⁴US、K₋∈rad(T)⁴S；并未证明无穷多个 p 的首位非零。[完整证明](results/R3838-the-original-fermat-digit-is-the-only-even-cotangent-and-is-already-a-square-in-the-unclean-steinberg-special-fiber.md)。
@@ -53,3 +49,7 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 ### R4643：Opposite root numbers remove the remaining ramified dihedral characters from the critical Fermat spectrum
 
 继续完整旧3测试：a_{K,3}(η)=2 时，两个自对偶 Hecke 中心值的根数比恰为 η₃(√−3)；其为−1则一中心值被迫零，为+1则R4639旧3乘子零，故该有理3导子指数3的全部 K-dihedral 离散分量消失。穷尽还允许 a_{K,3}(η)=0；对这一低导子分层算出旧空间单位壳 Riesz 向量 (w₀−xw₁)/(1−x²)、x=η₃(√−3)/√3，原完整测试为 (3/2)ℓ(v,γ²u,w₀)，并由真实最小导子测试定理证明局部非零。仍未得原Sha导数跨素数非零。[完整证明](results/R4643-opposite-root-numbers-remove-the-remaining-ramified-dihedral-characters-from-the-critical-fermat-spectrum.md)。
+
+### R4488：One weight-one Artin form on the indefinite Shimura curve of discriminant three times the prime reads both original Fermat colors
+
+在每个充分大惰性 p，以同一个 B=(-3,p)、判别式3p的复 Shimura 曲线及权一 Artin 形式 JL(AI τ)，真实三箱CM平均同时读取q=19,37原判据。各箱 B_q,j=s_q+ζ^(−2j)Z_q，s_q为显式p单位，另一非平凡方向在特征零恒零；精确周期式 |Z_q|²=q/(q−1)²·L₂M₂/(L₀M₀)，有理正规化元j与共轭给 Z_q=ωπ(q)ν_q²(p,1)bar Z_q，故每对差的原指定处赋值恰为半个逆Rubin赋值。差赋值一给整个usual有限；无限则三箱同s_q模p²。原第一轨道的共同Z_orb,1,1与固定整数C使两组共六箱全外整；未得指定处跨素数赋值上界。[完整证明](results/R4488-one-weight-one-artin-form-on-the-indefinite-shimura-curve-of-discriminant-three-times-the-prime-reads-both-original-fermat-colors.md)。
