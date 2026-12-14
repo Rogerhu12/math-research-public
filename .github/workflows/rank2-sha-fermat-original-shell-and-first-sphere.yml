@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'topics/rank2-sha-infinitely-many-p/scripts/verify_fermat_original_shell_and_first_sphere.py'
+      - 'topics/rank2-sha-infinitely-many-p/scripts/verify_fermat_anti_cubic_norm_one_and_toric_moment.py'
       - '.github/workflows/rank2-sha-fermat-original-shell-and-first-sphere.yml'
   workflow_dispatch:
 
@@ -21,9 +22,16 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             topics/rank2-sha-infinitely-many-p/scripts/verify_fermat_original_shell_and_first_sphere.py
+            topics/rank2-sha-infinitely-many-p/scripts/verify_fermat_anti_cubic_norm_one_and_toric_moment.py
       - name: Compare the six original rows and hash stdout
         shell: bash
         run: |
           set -euo pipefail
           python3 -B topics/rank2-sha-infinitely-many-p/scripts/verify_fermat_original_shell_and_first_sphere.py | tee "$RUNNER_TEMP/fermat-rows.jsonl"
           sha256sum topics/rank2-sha-infinitely-many-p/scripts/verify_fermat_original_shell_and_first_sphere.py "$RUNNER_TEMP/fermat-rows.jsonl"
+      - name: Compare the six anti-cubic products with the signed ring class moments
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -B topics/rank2-sha-infinitely-many-p/scripts/verify_fermat_anti_cubic_norm_one_and_toric_moment.py | tee "$RUNNER_TEMP/fermat-toric-moments.jsonl"
+          sha256sum topics/rank2-sha-infinitely-many-p/scripts/verify_fermat_anti_cubic_norm_one_and_toric_moment.py "$RUNNER_TEMP/fermat-toric-moments.jsonl"
