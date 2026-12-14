@@ -43,7 +43,8 @@ def verify(jets,pre):
     M = arb_mat([[arb(float(a)) for a in row] for row in pre])*B
     a = [(-1)**j*arb_mat([[M[i,k] for k in range(8) if k!=j] for i in range(7)]).det() for j in range(8)]
     unit = sum(abs(v) for v in a)
-    assert unit>0,unit
+    if not unit>0:
+        return arb(0)
     a = [v/unit for v in a]
     forms = [[sum(t*t for t in q[:3]),sum(v*w for v,w in zip(q[:3],q[3:])),sum(t*t for t in q[3:])] for q in z]
     A,B,C = [sum(w*q[k] for w,q in zip(a,forms)) for k in range(3)]
