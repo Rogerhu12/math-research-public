@@ -97,3 +97,5 @@
 - [R3598](results/R3598-flat-contacts-at-mirrors.md) R3586 的零高度平坦闭集允许接触镜面和顶点，不加方向覆盖条件。
 
 - [R3297](results/R3297-third-accurate-octic-on-19.md) R2698 初面准确右弧延至约 .79988889，半距降 >.09172，连接与 R3305 上界均保持。
+
+- [R3301](results/R3301-extend-the-left-accurate-interval.md) R2698 初面左准确弧延至 .6296171888430071，半距降 >.00512569，右连接 <1.590 ppb，保右弧及 R3305 上界。
