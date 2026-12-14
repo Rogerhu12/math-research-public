@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: cc909b5eb2bf2366f16c609e5e6b0b15c9fc37e2
+Latest README comparison: 57c13425f11b4ae1ede2b7e4667634b8ea8a0de2
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -29,3 +29,5 @@ Latest README comparison: cc909b5eb2bf2366f16c609e5e6b0b15c9fc37e2
 [R3429](results/R3429-the-ninth-piece-and-sharper-physical-arithmetic.md) 同一R3389运动的第9片 .87928050386469<M9<.910908，所有外片<.910908；完整运动上界收紧到1.008744，不增加物面层。
 
 [R3397](results/R3397-a-radially-mixed-physical-field-on-the-central-shoulder.md) 固定R2698初面，在中央肩部加入含径向导数成本的实际混合场，完整运动<.94251124 ppb；从R3389每一正步λ均真降>.01943775λ，保全部几何与准确弧。
+
+[R3620](results/R3620-two-complete-material-patches-through-the-central-pressure-arc.md) 同一压力运动第36弧可加入两种径角物理网格修正，端点与接缝不变，全域曲率与支撑检验通过。
