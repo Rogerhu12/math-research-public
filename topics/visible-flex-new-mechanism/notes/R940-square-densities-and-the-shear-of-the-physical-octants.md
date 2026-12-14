@@ -175,3 +175,15 @@ After 84 steps the best observed linear peak is 63.04 ppm, with the largest fitt
 | Archive 16748367100 | 84b1ff74380bface07dc430d6b329574b81ee9edc6e04c61c8258b1b8c8070e0 |
 | shared-graphs.npz | 4c54b9dfccc757a5719beef85567262785ec94607ca6f531a861d038853e1531 |
 | Finer retests | ce39bd5332252f2faccf3a1e3db9d670c12ef49c74331ddfc38327fe3a462b77 |
+
+## Quartic decay in the polar chart and the complete angular partition
+
+[Program](../scripts/r940_true_quartic_polar_vanishing_and_every_angular_span_in_the_mixed_area_correction.py) at 71ecf3c56ac0ee99542b6c2aa0ccf1bd1a3a0fc3, [run 49279493182](https://github.com/Rogerhu12/math-research-public/actions/runs/49279493182), job 151618297758. In the [interior potential calculation on the polar bands](#correcting-the-whole-polar-extension-by-interior-potentials), increase the radial spline degree to four, insert midpoints on the final seven radial spans and use all 240 angular spans for the cubic angular factor. The last four radial controls are zero. Now the potential can have a true fourth-order term at the pole while still preserving the mirror jets. Keep the first three radial controls zero and both sets of three angular end controls zero. Use up to 42 alternating projection steps at a target of 90 ppm on 488580 rows for 25122 coefficients.
+
+The 16 times tested are $0,3,12,19,21,22,23,24,25,27,31,35,44,45.5,53,71$. The peak traceless linear model decreases from 530.52 to 166.31 ppm. Full mixed-chart Taylor tests give 166.33 and 166.39 ppm on the 480 and 720 grids. Both peaks are at time zero, near $v=.057$, $\theta=1.56425$. At time 23 the finer peak is now 93.72 ppm, previously 258.85, and occurs around $v=.385$ instead of near the pole. At time 3 it is 120.41. All 14 remaining times including 23 have finer peak below 95.13. The finer determinant defect stays below .033 ppm and the edge peak below 5.291 ppm. These are selected samples only. This correction has not been tested on the entire time family.
+
+| Item | SHA-256 |
+|---|---|
+| Archive 16747423672 | 0919681893f9975ec8840adb4e1e5c9d8978f8e6cb1bf7e9050f73c3569f283f |
+| quartic-polar.npz | 02dd91fd44fc5846afa74467f3cf1edbc3c017550d6ab7f1c528bc535a475ca9 |
+| Finer diagnostic | 114b52a1816a048d53f52c2ba26b180387fc199d1bcefe809be10b50c8441609 |
