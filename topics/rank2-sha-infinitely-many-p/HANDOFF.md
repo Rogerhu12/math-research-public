@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：1e38ff31f7657ee28fb2285bf0cc21e2451a457e
+最近读过的提交：6fed05b58bc7a754254c3c623e6371d7fa55373b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -41,10 +41,6 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 
 ## 新增数学结论
 
-### R3326：One adjacent pair transfers the original residual Tate–Shafarevich groups at unboundedly many distinct study primes in long prime arithmetic progressions
-
-长惰素等差数列中以趋一频率出现同一相邻对，把原残余群同时精确传到无界多个研究素数；空支撑概率趋零。[完整证明](results/R3326-one-adjacent-pair-transfers-the-original-residual-tate-shafarevich-groups-at-unboundedly-many-distinct-study-primes-in-long-prime-arithmetic-progressions.md)。
-
 ### R3327：The exact intersection with every rational point division tower and two-sided height bounds for a single rational generator of the original field
 
 严格除点域与每座有理点除点塔的交由原投影对数给出，另有单个有理生成元的双边高度界。[完整证明](results/R3327-the-exact-intersection-with-every-rational-point-division-tower-and-two-sided-height-bounds-for-a-single-rational-generator-of-the-original-field.md)。
@@ -52,3 +48,7 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 ### R3328：Each oriented primitive mark has trivial total Artin symbol and realizes the exact two-sided original division depth at individual primes
 
 每个定向扭点标记的约化总除子 Artin 符号均平凡，个别素数却能实现原双侧可除深度。[完整证明](results/R3328-each-oriented-primitive-mark-has-trivial-total-artin-symbol-and-realizes-the-exact-two-sided-original-division-depth-at-individual-primes.md)。
+
+### R3329：A uniform total variation rate for the complete original symbol law with no bound on the primary lengths
+
+对原 $(m_q,D_q)$ 的整个可数空间分布，给出一致全变差速度 $(\log\log X)^{3/2}/\sqrt{\log X}$，不依赖未知通常主部的长度或有限性支撑。对增长小于 $m_q$ 一次幂的全部统计量也有一致误差。关键是整个第一不变因子的上界尾估计与每一整除点图样的相对精度。[完整证明](results/R3329-a-uniform-total-variation-rate-for-the-complete-original-symbol-law-with-no-bound-on-the-primary-lengths.md)。

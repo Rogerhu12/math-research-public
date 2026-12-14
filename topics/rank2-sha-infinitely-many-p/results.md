@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3329（A uniform total variation rate for the complete original symbol law with no bound on the primary lengths）**。对原 $(m_q,D_q)$ 的整个可数空间分布，给出一致全变差速度 $(\log\log X)^{3/2}/\sqrt{\log X}$，不依赖未知通常主部的长度或有限性支撑。对增长小于 $m_q$ 一次幂的全部统计量也有一致误差。关键是整个第一不变因子的上界尾估计与每一整除点图样的相对精度。[完整证明](results/R3329-a-uniform-total-variation-rate-for-the-complete-original-symbol-law-with-no-bound-on-the-primary-lengths.md)。
+
 - **R3328（Each oriented primitive mark has trivial total Artin symbol and realizes the exact two-sided original division depth at individual primes）**。每个定向扭点标记的约化总除子 Artin 符号均平凡，个别素数却能实现原双侧可除深度。[完整证明](results/R3328-each-oriented-primitive-mark-has-trivial-total-artin-symbol-and-realizes-the-exact-two-sided-original-division-depth-at-individual-primes.md)。
 
 - **R3327（The exact intersection with every rational point division tower and two-sided height bounds for a single rational generator of the original field）**。严格除点域与每座有理点除点塔的交由原投影对数给出，另有单个有理生成元的双边高度界。[完整证明](results/R3327-the-exact-intersection-with-every-rational-point-division-tower-and-two-sided-height-bounds-for-a-single-rational-generator-of-the-original-field.md)。
