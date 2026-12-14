@@ -126,7 +126,7 @@
 
 - B 独查五组四次全时证书与五块实位修补，更新GAPS为75 ppm。旧40-span径向按弧长分数重标在独立网从76.743升至84.951 ppm（4%重标），细节与真图存整盘数值笔记。
 
-- 2026-12-14 17:53:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。undefined
+- 2026-12-14 17:53:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。两动球心法向线性测试分别消去另一号，式(15)。严格各向流门且无弧时，若同支撑足有一号主率余，式(17)迫该号法力任小邻域有正部，故离上谱与保护点处反主率真饱和正面积。内心最远处只需局部C²即有上谱正长聚集。
 
 - 2026-12-14 17:54:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。首批49352957236在数据恢复记录report同名tag处退出，未产生半径数据，改为layer并保持相同工作流重跑。
 - 2026-12-14 17:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [三新支撑](notes/R940-complete-sector-audits-and-disjoint-repairs-of-the-two-grid-quartic-motion.md#a-changed-footprint-at-62-and-two-further-true-quartic-updates)。弃角64场，改62，另补105与108。三组共140对全时74.5、双率无余。

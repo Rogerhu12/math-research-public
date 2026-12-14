@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：75f039a27b63939cc7aea3f6fd580f3234549ee0。
+最近已读公开根与本题 README 的提交：3217c59017d5c15d574589e285dcd993949ee914。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -31,7 +31,7 @@
 
 ## D cap　整闭球实位移
 
-undefined
+[极限上伸长与管压力同位](results/R940-a-closed-pressure-curve-on-a-smooth-reach-limit-must-meet-the-upper-strain-in-positive-length.md)。无空球弧则总压力为法向测度。C⁵同支撑圈若无直径力，上谱同位正长，C⁶有整开弧。若极限仍有严格各向流支持且共同集零面积，内球心二次型最远处有上伸长聚集。法向可微处缩弦力只落真主率饱和。单号曲率余量迫反号真饱和正面积或上谱聚集。
 
 [两号临界曲率压力](results/R940-the-two-signs-of-limiting-curvature-pressure-have-the-same-support-unless-there-is-a-circular-arc.md)。无空球弧则缩弦两号同支撑。若支撑邻域C⁵则是闭圈，各圈相对任心法向支持值跨±R。一般C¹¹与直径弦仍待排。
 
