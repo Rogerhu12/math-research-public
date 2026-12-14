@@ -2,6 +2,17 @@
 
 完成门要求同一条闭嵌入运动、同一个静态正定度量和同一个实际时刻的两项宏观运动。对该运动本身须证明每时每点的双侧法管至少为真实初径的十分之一，并将全体材料方向的相对度量误差压到一百万分之一。固定输入继续加密的结论还须给出误差和几何的统一控制。下表分别列出已证的整时门、完整空间域及仍缺的联立条件。原逐项记录、参数、失败输入和所有旧链接完整分存于[第一卷](GAPS-20261212-part-1.md)和[第二卷](GAPS-20261212-part-2.md)。
 
+## 同一实物的四个缺口
+
+| 固定输入 | 已经在该物上验证 | 足以完成而仍缺的命题 |
+|---|---|---|
+| [原142段与真中度量](results/R940-the-1565-term-physical-motion-with-the-same-true-middle-and-a-perturbative-curvature-test.md) | 整时整面实峰严格在92.032与92.05 ppm之间，初径<2.986650，全时管≥.2986651，同刻材>.30008D₀且像正 | 在同一静态中度量及时间窗上改变真实位置，使整时峰≤1 ppm，再冻结输入加密至求解精度。当前峰已有下界，单纯加强其区间上界不能过门。 |
+| [十六层五姿同靶](results/R940-all-five-sixteen-level-spheres-pass-one-ppm-on-the-whole-material-domain.md) | 五个完整空间域全过1 ppm和管，材>.30019212D₀；有局部短时间窗 | 用同一g把所有时间空档接成一条空间C²连续闭族，在其上同时保全管、两宏和整时峰，并给冻结精化。 |
+| [第9静态旋转靶](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) | 同一g的静态采样谱序列为.6964→.06538→.007534 ppm；四标量仅.05994 | 找到在此类g上有三成材幅的整闭真静态背景，完成实际全角移位的管与变像条件及冻结精化，或直接验证另一同输入全时族。 |
+| [全纬动盘与非凸返回面](results/R940-every-latitude-of-the-full-inclined-spindle-patch-survives-on-one-calibrated-nonconvex-movie.md) | 主轴参数全程[.66,1]，同一电影上面积>5.45533的盘及负曲领已有共g，全球管、两宏、面积形式、两曲率荷与一标距均过 | 取固定材料余盘P和一个正定度量h，其在接领等于已证度量；求全时位置Y，使其在领上接已知位置与二喷，整P两特征值对h落在1±10⁻⁶，拼后在这一真实闭族上仍有验收的法管与双宏，并固定P、h、参数区间精化。精确诱导h也足够。 |
+
+全纬度证书改变的是最后一行的控制域与整段边数据。所余一直是一张盘；独立凸收件的显式支持函数、两开片重合的反例及实整盘拟合分别给出计算入口和排除条件。它们都没有消掉余盘的全张量命题。前两行使全时峰或空间覆盖真正缩小，第三行目前只缩小固定背景的静态数值误差。
+
 [固定度量下所有闭嵌入拓扑的双饱和刚性](results/R940-a-critical-curvature-density-point-locks-its-sign-through-every-exact-thick-sphere-motion.md)。一张厚等距姿两条主率 a.e. 均达管半径倒数，即迫同一 C¹ 连通族全为刚动。正曲率材料集即使没有内部，凹凸号也按材料保留；正则支撑足给正面积共同二型，消去任亏格的全纯差。若固定靶的加密序列含双饱和极限，且同一连通极限保正材宏，二者相矛盾。单个应力峰是否进入该固定靶的同一极限仍需证明。[球值映射的联合旋转图](results/R940-a-continuous-family-of-spherical-maps-with-the-same-gram-and-orientation-has-countably-many-material-rotation-paths.md)另给出一般亏格上的有号球像和 a.e. 材料轨迹。
 
 ## 目前最接近的闭球
