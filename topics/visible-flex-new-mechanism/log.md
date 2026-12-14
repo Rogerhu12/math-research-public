@@ -297,3 +297,5 @@
 - 2026-12-14 09:19:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 [固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同一g静态实际误差.6964→.06538→.007534→.002717→.0008862→.0002860 ppm，幅.0299847、四标.05994，续径向精化。宏幅、换像与全时仍缺；56/72/96频与紧支角样条四个宏幅输入在跑。整族严证85 ppm见D节。
 
 - 2026-12-14 09:20:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 第9同一g实际误差已到2.85998e−10；保留47个既有中点，再细分.237、1.04、1.325余峰邻域，角阶及所有几何输入不变。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
+
+- 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_a_first_jet_cylindrical_embedding_test_on_every_point_of_the_sixteen_quartics.py` 对十三层十六段原物的高度与圆柱投影做完整一喷区间检验。
