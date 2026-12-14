@@ -16,20 +16,10 @@ from run36_bent_disk_actions import (
     checked_pull, collect_fields, complete_tree_bytes, file_info, freeze_source, git, observation,
     optional_blob, revision, sha, timestamp,
 )
+import run36_bent_disk_actions as _formula_common
 
 def handoff_marker(base,note,run_number,mark):
-    previous = blob_at(base,HANDOFF)
-    lines = previous.splitlines(keepends=True)
-    if sum(line.startswith(mark) for line in lines)>1:
-        raise ValueError("Duplicate scientific run handoff marker")
-    other = b"".join(line for line in lines if not line.startswith(mark))
-    if other and not other.endswith(b"\n"):
-        other += b"\n"
-    for label in (str(run_number)+" [实测](notes/"+Path(note).name+") ",str(run_number)+" "):
-        new = other+mark+(label+"双README真pull "+base+"\n").encode()
-        if len(new)<10000:
-            return previous,new
-    return previous,None
+    return _formula_common.shared_handoff_marker(HANDOFF, Path, blob_at, base, note, run_number, mark)
 
 
 def publish(value, note):

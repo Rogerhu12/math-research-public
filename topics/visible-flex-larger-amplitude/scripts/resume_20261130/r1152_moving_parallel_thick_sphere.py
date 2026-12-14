@@ -316,3 +316,122 @@ def shared_material_base(JET, carrier, np, labels, a, u, t):
         val=carrier.evaluate(str(chart),a[ix],u[ix],float(t))
         out[ix]=np.stack([val[k] for k in JET],axis=1)
     return out
+
+
+# Shared formulas retain their caller-supplied dependencies.
+def shared_metric(common, np, prev, mesh, j, ref):
+    old=common.metric_data(ref);n,forms=prev.material_forms(j,old,old,mesh)
+    g=common.metric_data(j);inv=np.linalg.inv(np.linalg.cholesky(np.stack((
+        np.stack((old[0],old[1]),axis=-1),np.stack((old[1],old[2]),axis=-1)),axis=-2)))
+    def tensor(a,b,c):
+        return np.stack((np.stack((a,b),axis=-1),np.stack((b,c),axis=-1)),axis=-2)
+    diff=inv@tensor(g[0]-old[0],g[1]-old[1],g[2]-old[2])@inv.transpose(0,2,1)
+    rows={}
+    for i,k in ((0,0),(0,1),(1,1)):
+        vals=diff[:,i,k];arg=int(np.argmax(np.abs(vals)))
+        rows[str(i)+str(k)]=dict(value=float(vals[arg]),address=mesh.address(arg))
+    forms['all_three_fixed_rows']=rows
+    oldn=old[4]*mesh.sign[:,None]/old[3][:,None]
+    def second(j,n):
+        return tuple(np.einsum('ni,ni->n',j[:,k],n) for k in (3,4,5))
+    bs=second(j,n);br=second(ref,oldn)
+    kc=(bs[0]*bs[2]-bs[1]**2)/g[3]**2
+    kr=(br[0]*br[2]-br[1]**2)/old[3]**2
+    ids=np.flatnonzero(abs(kr)>1e-6)
+    forms['intrinsic_sign_samples']=dict(nonzero_reference=len(ids),opposite_or_zero=int(np.sum(kr[ids]*kc[ids]<=0)))
+    mark=int(np.argmin(np.where(mesh.labels=='wall',(mesh.a-np.pi/2)**2+(mesh.u+1.02)**2,np.inf)))
+    forms['registered_large_radial_station']=dict(address=mesh.address(mark),matrix=diff[mark].tolist())
+    return n,forms
+
+
+def shared_extremes(np, rows):
+    out={}
+    for k in sorted({k for r in rows for k in r if k!='phase'}):
+        pairs=[(r[k],r['phase']) for r in rows if isinstance(r.get(k),(int,float,np.number)) and np.isfinite(r[k])]
+        if pairs:
+            lo,hi=min(pairs),max(pairs)
+            out[k]=dict(minimum=float(lo[0]),minimum_phase=float(lo[1]),maximum=float(hi[0]),maximum_phase=float(hi[1]))
+    return out
+
+
+def shared_marks(np, support_lip_mark, w, t):
+    x=np.array([-.995,.995])
+    y=np.array([-.025,.025])
+    grip=w.direct('lower_face',x,y,t)[:,0]
+    original=np.column_stack((x,y,np.full(2,-4.085)))
+    cur=w.direct('upper_lip',[np.pi/2],[support_lip_mark()],t)[0,0]
+    return dict(grip_pair_diameter=float(np.linalg.norm(grip[1]-grip[0])),
+        grip_pair_material_motion=float(np.linalg.norm(grip-original,axis=1).max()),
+        terminal_upper_support_y=float(cur[1]),proved_initial_support_y=1.187,
+        marked_terminal_support_gap=float(cur[1]-1.187))
+
+
+def shared_init(ConvexHull, Mesh, Tiled, cKDTree, common, geom, metric, np, self, w, nr, nq):
+    self.mesh=Mesh(nr,nq);self.table=Tiled(w,self.mesh);self.w=w
+    self.p0=self.table.ref[:,0];self.tree0=cKDTree(self.p0)
+    self.d0=geom.diameter(self.p0);n0,_=metric(self.mesh,self.table.ref,self.table.ref)
+    self.edge0=common.triangle_geometry(self.p0,n0,self.mesh)['largest_edge']
+    self.h0=(float(ConvexHull(self.p0).volume),float(np.linalg.norm(self.p0-self.p0.mean(0),axis=1).max()))
+
+
+def shared_forms(metric, self, t):
+    j=self.table.field(t);n,f=metric(self.mesh,j,self.table.ref)
+    row=dict(phase=float(t),fixed_gram=f['original_initial_relative_gram']['value'],
+        principal_absmax=f['principal_absmax']['value'],area_min=f['area_ratio_minimum']['value'],
+        invalid_normals=f['invalid_normals'])
+    return j,n,f,row
+
+
+def shared_body(cKDTree, common, geom, joins, marks, prev, self, t, j, n, contacts, join_jets):
+    m=self.mesh;p=j[:,0];tree=cKDTree(p);d=geom.diameter(p)
+    poly=common.triangle_geometry(p,n,m)
+    norm=geom.ordered_chords(p,n,m.edges)
+    hb=common.held_distance(p,self.p0,self.tree0,poly['largest_edge'],self.edge0)
+    supports=(p.max(0)-self.p0.max(0)).tolist()+(p.min(0)-self.p0.min(0)).tolist()
+    q=prev.quotient(p,self.p0,d['value'],self.d0['value'],self.h0)
+    mark=marks(self.w,t)
+    held=max(hb['finite_mesh_lower'],max(abs(v) for v in supports))
+    row=dict(
+        required_radius_from_sampled_D=.1*self.d0['value'],required_radius_from_continuum_D_upper=.865,
+        marked_support_gap=mark['marked_terminal_support_gap'],ordered_inverse=norm['maximum'],coincident=norm['distinct_material_coincident_pairs'],
+        diameter=d['value'],held_lower=held,held_upper=hb['finite_mesh_upper'],held_ratio=held/self.d0['value'],
+        grip_ratio=mark['grip_pair_diameter']/self.d0['value'],grip_motion=mark['grip_pair_material_motion'],
+        quotient_lower=q['finite_PL_lower'],quotient_upper=q['actual_corresponding_triangles_upper'],
+        volume=poly['signed_volume'],face_orientation_errors=poly['faces_with_nonpositive_normal_alignment'])
+    fact=dict(polyhedron=poly,diameter=d,ordered=norm,held=hb,supports=supports,quotient=q,marks=mark)
+    if norm['ordered_vertices'] is not None:
+        fact['ordered_witness']=[m.address(v) for v in norm['ordered_vertices']]
+    if contacts:
+        probe=geom.triangle_contacts(p,m.faces);fact['contacts']=probe
+        row['possible_contacts']=sum(probe['possible_contacts_by_shared_vertex_count'])
+        fact['normal_balls']=prev.balls(p,n,tree,.10*self.d0['value'],m)
+        fact['normal_balls_continuum_D_upper']=prev.balls(p,n,tree,.865,m)
+        row['largest_ball_shortfall']=max(a['shortfall'] for a in fact['normal_balls'].values() if isinstance(a,dict))
+        row['largest_ball_shortfall_at_0865']=max(a['shortfall'] for a in fact['normal_balls_continuum_D_upper'].values() if isinstance(a,dict))
+    if join_jets:
+        fact['join_jets']=joins(self.w,m.q,t)
+        row['largest_seam_jet_gap']=max(max(v) for v in fact['join_jets'].values())
+    return fact,row
+
+
+def shared_measure(Mesh, Replay, Tiled, extremes, metric, w, cfg, phases, progress):
+    result={}
+    for mode,factor in [('native',1),('doubled',2)]:
+        nr=factor*cfg['validation_radial'];nq=factor*cfg['validation_angular']
+        mesh=Mesh(nr,nq);tab=Tiled(w,mesh)
+        physical=Replay(w,factor*cfg['world_radial'],factor*cfg['world_angular'])
+        rows=[];records=[]
+        for t in phases:
+            j=tab.field(float(t));_,f=metric(mesh,j,tab.ref)
+            jw,n,_,_=physical.forms(float(t))
+            fact,val=physical.body(float(t),jw,n,False,False)
+            row=dict(phase=float(t),fixed_gram=f['original_initial_relative_gram']['value'],
+                principal_absmax=f['principal_absmax']['value'],area_min=f['area_ratio_minimum']['value'],**val)
+            rows.append(row);records.append(dict(phase=float(t),whole=f['original_initial_relative_gram'],
+                principal=f['principal_absmax'],pieces=f['pieces'],rows=f['all_three_fixed_rows'],
+                station=f['registered_large_radial_station'],ordered=fact.get('ordered_witness'),
+                sign=f['intrinsic_sign_samples']))
+            if progress:progress(mode,row)
+        result[mode]=dict(completed=len(rows),topology=mesh.facts,physical_topology=physical.mesh.facts,
+            initial_mesh_D=physical.d0['value'],extrema=extremes(rows),phases=rows,actual_extreme_addresses=records)
+    return result

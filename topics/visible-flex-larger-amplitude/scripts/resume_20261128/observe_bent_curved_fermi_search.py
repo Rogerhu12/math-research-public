@@ -16,36 +16,14 @@ from run36_bent_disk_actions import (
     checked_pull, collect_fields, complete_tree_bytes, file_info, freeze_source, git, observation,
     optional_blob, revision, sha, timestamp,
 )
+import run36_bent_disk_actions as _formula_common
 
 def handoff_marker(base,note,run_number,mark):
-    previous = blob_at(base,HANDOFF)
-    lines = previous.splitlines(keepends=True)
-    if sum(line.startswith(mark) for line in lines)>1:
-        raise ValueError("Duplicate scientific run handoff marker")
-    other = b"".join(line for line in lines if not line.startswith(mark))
-    if other and not other.endswith(b"\n"):
-        other += b"\n"
-    for label in (str(run_number)+" [实测](notes/"+Path(note).name+") ",str(run_number)+" "):
-        new = other+mark+(label+"双README真pull "+base+"\n").encode()
-        if len(new)<10000:
-            return previous,new
-    return previous,None
+    return _formula_common.shared_handoff_marker(HANDOFF, Path, blob_at, base, note, run_number, mark)
 
 
 def scalar_packet(path):
-    with path.open("rb") as handle:
-        size=os.fstat(handle.fileno()).st_size
-        if size>=PUBLIC_TEXT_LIMIT:
-            from hashlib import sha256
-            h=sha256()
-            for part in iter(lambda:handle.read(1<<20),b""):
-                h.update(part)
-            return dict(path=str(path),bytes=size,sha256=h.hexdigest()),None
-        raw=handle.read()
-    stat=dict(path=str(path),bytes=len(raw),sha256=sha(raw))
-    obj=json.loads(raw)
-    json.dumps(obj,allow_nan=False)
-    return stat, raw
+    return _formula_common.shared_scalar_packet(PUBLIC_TEXT_LIMIT, json, os, sha, path)
 
 
 def scientific_documents(value, note):
@@ -84,75 +62,8 @@ def scientific_documents(value, note):
 
 
 def publish(value, note):
-    """Publish the original small scientific documents and the parent observation on one current base."""
-    logical=dict(value)
-    records,documents=scientific_documents(value,note)
-    logical["scientific_documents"]=records
-    if logical.get("scientific_summary") is not None:
-        logical["scientific_summary"]=(records.get("summary") or
-                                        {"file":logical["scientific_summary"]["file"]})
-    body=(json.dumps(logical,ensure_ascii=False,separators=(",",":"),allow_nan=False)+"\n").encode()
-    if len(body)>=PUBLIC_TEXT_LIMIT:
-        fields=logical.get("whole_runner_field_files")
-        if isinstance(fields,dict):
-            logical["whole_runner_field_files"]={k:v for k,v in fields.items() if k!="complete_file_records"}
-        body=(json.dumps(logical,ensure_ascii=False,separators=(",",":"),allow_nan=False)+"\n").encode()
-    if len(body)>=PUBLIC_TEXT_LIMIT:
-        raise ValueError("Scientific attempt observation exceeds the small-file ceiling")
-    documents[note]=body
-    owned=set(documents)|{HANDOFF}
-    while True:
-        base=checked_pull(note,body)
-        old_h,new_h=handoff_marker(base,note,value["run_number"],value["handoff_marker"].encode("ascii"))
-        previous={p:optional_blob(base,p) for p in documents}
-        if previous[note] is not None:
-            old=json.loads(previous[note])
-            keys=("run","attempt","source_commit","command_identity_sha256")
-            if any(old.get(k)!=value.get(k) for k in keys):
-                raise RuntimeError("A foreign attempt owns this immutable run path")
-            if old.get("terminal") and previous[note]!=body:
-                raise RuntimeError("A returned terminal record cannot be replaced by later progress")
-        for p,data in documents.items():
-            if p not in (note,note[:-5]+"-summary.json") and previous[p] not in (data,None):
-                raise ValueError("Independent stage or extracted terminal index changed at "+p)
-        topic_size=complete_tree_bytes(revision(base+":"+TOPIC))
-        planned=topic_size+sum(len(data)-len(previous[p] or b"") for p,data in documents.items())
-        planned+=0 if new_h is None else len(new_h)-len(old_h)
-        if new_h is None or planned>LIMIT:
-            print(json.dumps(dict(publish_deferred=True,actual_topic_bytes=topic_size,
-                planned_bytes=planned,readme_commit=base,note=note)),flush=True)
-            return False
-        local=revision("HEAD")!=base
-        if local:
-            changed=set(git("diff","--name-only",base,"HEAD").stdout.decode().splitlines())
-            if not changed.issubset(owned) or git("rev-list","--count",base+"..HEAD").stdout.strip()!=b"1":
-                raise RuntimeError("Unexpected local change outside this attempt's scientific documents")
-        Path(HANDOFF).write_bytes(new_h)
-        for p,data in documents.items():
-            Path(p).parent.mkdir(parents=True,exist_ok=True)
-            Path(p).write_bytes(data)
-        git("add","--",HANDOFF,*documents)
-        rc=git("diff","--cached","--quiet",check=False).returncode
-        if rc==1:
-            if local:
-                git("commit","--amend","--no-edit")
-            else:
-                git("commit","-m","Record run"+str(value["run_number"])+" "+value["phase"])
-        elif rc!=0:
-            raise RuntimeError("The scientific publication index is unreadable")
-        elif not local:
-            return True
-        p=git("-c","credential.helper=","-c","credential.helper="+CREDENTIAL,
-              "push","origin","HEAD:refs/heads/main",check=False)
-        if p.returncode==0:
-            print(json.dumps(dict(published=note,bytes=len(body),sha256=sha(body),
-                publication_commit=revision("HEAD"),readme_commit=base,topic_bytes=planned)),flush=True)
-            return True
-        msg=(p.stdout+p.stderr).decode(errors="replace")
-        if not any(s in msg for s in ("non-fast-forward","fetch first","cannot lock ref",
-                "remote ref updated","failed to update ref","stale info")):
-            raise RuntimeError(msg)
-        print("Remote main moved, immediately pulling/rebasing before ordinary push",flush=True)
+    'Publish the original small scientific documents and the parent observation on one current base.'
+    return _formula_common.shared_publish(CREDENTIAL, HANDOFF, LIMIT, PUBLIC_TEXT_LIMIT, Path, TOPIC, checked_pull, complete_tree_bytes, git, handoff_marker, json, optional_blob, revision, scientific_documents, sha, value, note)
 
 
 def publish_live(value,note):

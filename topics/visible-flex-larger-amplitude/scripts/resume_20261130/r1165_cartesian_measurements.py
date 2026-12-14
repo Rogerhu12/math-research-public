@@ -254,3 +254,44 @@ def terminal(w,folder,settings,progress):
     idx['completed_phases']=len(idx['phases']);idx['extrema']={n:extremes(rows) for n,rows in histories.items()}
     idx['index_file']=common.put_json(folder/'closed-geometry-index.json',idx)
     return idx
+
+
+# Shared formulas retain their caller-supplied dependencies.
+def shared_point(BASELINE, CLOCK, FEATURE, GRIP_TRANSITION, identity, json, np, folder, name, world):
+    path=folder/(name+'-field.npz')
+    np.savez(path,family=world.family,order=world.order,time_degree=world.degree,
+             keys=np.asarray(world.keys,dtype='<i4'),coefficients=world.z.astype('<f8'),
+             basis='all three Cartesian components; t^2 times Chebyshev(2t-1)',
+             current_carrier_git_blob_sha=BASELINE['git_blob_sha'],
+             current_carrier_sha256=BASELINE['sha256'],
+             grip_transition=json.dumps(GRIP_TRANSITION,sort_keys=True,separators=(',',':')),
+             clock=json.dumps(CLOCK,sort_keys=True,separators=(',',':')),
+             feature=json.dumps(FEATURE,sort_keys=True,separators=(',',':')))
+    return dict(field_identity=world.identity(),archive=identity(path))
+
+
+def shared_fixed_target(Mesh, base, hashlib, json, np, params):
+    mesh=Mesh(29,40);h=hashlib.sha256()
+    h.update(json.dumps(params['fixed_geometry'],sort_keys=True,separators=(',',':')).encode())
+    jet=base(mesh.labels,mesh.a,mesh.u,0.)
+    for name in np.unique(mesh.labels):
+        i=mesh.labels==name;data=jet[i];tangent=data[:,1:3]
+        gram=tangent@tangent.transpose(0,2,1)
+        h.update(str(name).encode());h.update(gram.astype('<f8').tobytes())
+        h.update(data.astype('<f8').tobytes())
+    return dict(sha256=h.hexdigest(),source=params['fixed_geometry'],witness_grid=mesh.facts,
+        definition='all three Gram rows from the actual order-22, eight-term R1165 t=0 Cartesian six-jet on all five charts; independent of every fitted coefficient')
+
+
+def shared_compare(Mesh, Tiled, current_probes, direct_jets, np, first, last, cfg):
+    mesh=Mesh(cfg['validation_radial'],cfg['validation_angular'])
+    left,right=Tiled(first,mesh),Tiled(last,mesh);maxima=np.zeros(6)
+    times=np.linspace(0,1,cfg['validation_phases'])
+    for t in times:
+        dj=left.field(float(t))-right.field(float(t))
+        maxima=np.maximum(maxima,np.linalg.norm(dj,axis=-1).max(axis=0))
+        for probe in current_probes(mesh,float(t),cfg['validation_angular']):
+            delta=direct_jets(first,probe,float(t))-direct_jets(last,probe,float(t))
+            maxima=np.maximum(maxima,np.linalg.norm(delta,axis=-1).max(axis=0))
+    return dict(phases=len(times),six_jet_max=maxima.tolist(),current=first.identity(),other=last.identity(),
+        scope='same original material six-jet on the entire fixed validation mesh plus actual current front/prebend probes at every original comparison phase')

@@ -16,71 +16,19 @@ from run36_bent_disk_actions import (
     checked_pull, collect_fields, complete_tree_bytes, file_info, freeze_source, git, observation,
     optional_blob, revision, sha, timestamp,
 )
+import run36_bent_disk_actions as _formula_common
 
 def handoff_marker(base,note,run_number,mark):
-    previous = blob_at(base,HANDOFF)
-    lines = previous.splitlines(keepends=True)
-    if sum(line.startswith(mark) for line in lines)>1:
-        raise ValueError("Duplicate scientific run handoff marker")
-    other = b"".join(line for line in lines if not line.startswith(mark))
-    if other and not other.endswith(b"\n"):
-        other += b"\n"
-    for label in (str(run_number)+" [实测](notes/"+Path(note).name+") ",str(run_number)+" "):
-        new = other+mark+(label+"双README真pull "+base+"\n").encode()
-        if len(new)<10000:
-            return previous,new
-    return previous,None
+    return _formula_common.shared_handoff_marker(HANDOFF, Path, blob_at, base, note, run_number, mark)
 
 
 def scalar_packet(path):
-    with path.open("rb") as handle:
-        size=os.fstat(handle.fileno()).st_size
-        if size>=PUBLIC_TEXT_LIMIT:
-            from hashlib import sha256
-            h=sha256()
-            for part in iter(lambda:handle.read(1<<20),b""):
-                h.update(part)
-            return dict(path=str(path),bytes=size,sha256=h.hexdigest()),None
-        raw=handle.read()
-    stat=dict(path=str(path),bytes=len(raw),sha256=sha(raw))
-    obj=json.loads(raw)
-    json.dumps(obj,allow_nan=False)
-    return stat, raw
+    return _formula_common.shared_scalar_packet(PUBLIC_TEXT_LIMIT, json, os, sha, path)
 
 
 def scientific_documents(value, note):
-    """Take immutable per-call byte snapshots. A phase mesh or coordinate array never enters git."""
-    directory=Path(value["command"][-1])
-    documents={}
-    records={}
-    base_note=note[:-5]
-    summary=directory/"summary.json"
-    phase_index=directory/"closed-geometry-index.json"
-    tube_index=directory/"tube-reference"/"closed-geometry-index.json"
-    for name,path in (("summary",summary),("geometry",phase_index),("tube-reference-geometry",tube_index)):
-        if not path.is_file():
-            continue
-        stat,raw=scalar_packet(path)
-        records[name]=dict(file=stat)
-        if raw is None:
-            records[name]["scope"]="immutable whole runner file identity; scientific-source stage documents carry the individual finite returns"
-            continue
-        git_path=base_note+"-"+name+".json"
-        documents[git_path]=raw
-        records[name]["public_path"]=git_path
-        if name=="summary":
-            obj=json.loads(raw)
-            records[name]["stage_count"]=len(obj.get("stages",[]))
-            records[name]["status"]=obj.get("status")
-    for path in sorted(directory.glob("stage-*-return.json")):
-        stat,raw=scalar_packet(path)
-        key=path.stem
-        records[key]=dict(file=stat)
-        if raw is not None:
-            git_path=base_note+"-"+path.name
-            documents[git_path]=raw
-            records[key]["public_path"]=git_path
-    return records,documents
+    'Take immutable per-call byte snapshots. A phase mesh or coordinate array never enters git.'
+    return _formula_common.shared_scientific_documents(Path, json, scalar_packet, value, note)
 
 
 READ_SINCE_PUBLICATION=[]
