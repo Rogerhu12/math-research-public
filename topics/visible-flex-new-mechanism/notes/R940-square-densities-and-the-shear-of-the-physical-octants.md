@@ -226,3 +226,22 @@ In the mixed chart the actual reference label is $(v,\theta+a)$. Interpolate the
 | Archive 16746539339 | 88fb41d7af2ca90608daec7b3011b378d2465b4a910ba153b2aec98b61ef982f |
 | symmetric-area.npz | 623851703247776de908980b561eb07d18ac5dba92bb98b2f54a52d15b86eb94 |
 | Finer retest | e69ee7574a3adbfbeb57eb04cca574d26a0286a56a3e079905fa48933f3d37bc |
+
+## Full-label rechecks in the transverse graph search
+
+[Program](../scripts/r940_repeated_physical_graph_and_material_pressure_rows_on_an_unthinned_geometry_grid.py) at c8aabf861d535ff76605eccdfd1270e46c99e860, [run 49280036893](https://github.com/Rogerhu12/math-research-public/actions/runs/49280036893), job 151620173222. On the same unscaled four poses as the [straight transverse test](#true-two-sided-curvature-and-support-after-the-straight-transverse-graph), differentiate the interpolated target in the inverse material map term. At each of six outer steps add the 3900 labels with the highest current proposed spectral error to an initially thinned regular grid. Ask for a linearized focal margin of 270 micro-units and require the nonlinear training line search to pass both true principal curvatures, the actual support criterion and the position gate on all 960 angular divisions and five radial labels per span. Apply the accepted coefficients again with 1200 angular divisions and six labels per span.
+
+| Time | Full training peak, ppm | Original finer peak, ppm | Finer full update, ppm | Minimum finer focal margin |
+|---:|---:|---:|---:|---:|
+| 0 | 78.836 | 80.000 | 79.426 | .001475 |
+| 27 | 69.163 | 78.926 | 70.156 | .003842 |
+| 37.5 | 69.356 | 78.226 | 77.849 | .004264 |
+| 71 | 30.932 | 45.847 | 31.594 | .015793 |
+
+The minimum sampled support stays above .05831, and the largest sampled actual position change is below .000008. The true focal retest now has positive sample margins throughout the four full updates. There is still a substantial difference between the training and independent spectral results, especially at 37.5. The reference is evaluated separately at each grid. All six training blocks reached small Newton increments in the 80 ppm center, but **three of six finer blocks stopped at the 40-iteration cap**, with maximum final step estimates .693, .920 and 1.474 ppm rounded up. This affects the numerical choice of comparison center. The table reports the actual returned matrices, without assuming exact centering or a shared interpolant across grids.
+
+| Item | SHA-256 |
+|---|---|
+| Archive 16748790637 | cad8859dba5742f280a1e115032790fa0f1898f925237e8a0904206ab66d927a |
+| real-pressure.npz | 3e7ad1baaed872821cc11a66eede608ef6a3885f105cc9dcee586196610375aa |
+| Finer retests | a7efd362be47cf7c965fb31637e83cd9766b879c04cfee0637f4a64cd0d6d707 |

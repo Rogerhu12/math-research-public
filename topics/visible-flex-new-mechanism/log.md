@@ -403,3 +403,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 
 - 2026-12-14 12:00:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。对称共靶及16姿四阶势联动，按移动参考标指数化重算，独网95.572 ppm。
 - 2026-12-14 12:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [双方向位函数](scripts/r940_two_local_position_bases_and_an_independent_vertex_choice_at_the_dominant_forty_span_contact.py)。在实际三次和仿射位置上按全时方向分离拟合局部位置控制，独立包完整改域。
+
+- 2026-12-14 12:01:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。直伸全压四姿960角实步、1200角复价79.426，真焦全采样正，细靶三个分块未收敛。
