@@ -8,19 +8,15 @@
 
 ## 固定曲线的剩余问题
 
-**统一缺口。** 固定 $E_{225}$ 的原二阶符号是 R3301–3313 的固定一动机 Frobenius 行列式乘 $c_p$，且 $v_p(c_p)=\ell\Sha[p^\infty]$；无限主部对应 $c_p=0$。须证无穷多个 $c_p\ne0$。完整分布与一致速度不限制这些未知长度。
+**统一缺口。** R3301–3313 将固定 $E_{225}$ 的原二阶符号写成固定一动机 Frobenius 行列式乘 $c_p$，且 $v_p(c_p)=\ell\Sha[p^\infty]$。须证无穷多个 $c_p\ne0$；全深分布、一致速度和有理点高度不限制额外 $T_p\Sha$。
 
-**固定 Fermat 有限族。** R4120–4148 对 $F_{19}:x^3+y^3=19$、$F_{37}:x^3+y^3=37$（两者秩二）保留全部原三重积规范、tame 迹及四壳普通投影，最终得到一个共同单位对数和两个固定有限四元表。其有界整数指数给真正有理乘积 $P_{n,p^s}$，在每一深度的
-$P_{n,p^s}^{p-1}\not\equiv1\bmod p^s$
-足证相应曲线的整个通常主部有限。现须无穷多个 $p$ 各有 $n\in\{19,37\}$、$s\ge2$ 通过此检验。完整 Cartan 返回的非齐次项逐壳抵消；两个真求和项的任意局部读数不能代替总和。[精确乘积](notes/2026-12-14-a-single-rational-product-with-fixed-bounded-integer-exponents-reads-the-original-fermat-derivative-at-every-precision.md)。
+**原中央数位。** R4011–4039 在原 $G$ 上给第一除法点的真双重积分、三点 Euler 核与全部 Mellin 权的 beta 系列。完整单位源在正权的尾严格为零。原 $M_2/p^2$ 的剩余等于 $(p-1)[w^{3(p-1)}]G(P(E_p(w)-1))$，又由固定 $\alpha=G\omega$ 和真实 CM Frobenius 的两次算术射流给出。一个固定旧代数单位的第 $p$ 个 Witt 分量除以 $p$ 读取同一数位。须证明无穷多个真实读数非零；固定 Kummer 连接的 $O$ 纤维恒零，移动 $p$ 射流不能省。整个 tame 商的最小代数微分阶是 $\varphi(p-1)/2$，但单个数位仍可寻找较小几何来源。[两次真实射流](notes/2026-12-14-two-canonical-arithmetic-jets-of-the-fixed-elliptic-parameter-give-the-third-witt-digit-of-the-original-central-moment.md)。
 
-**原始全局类。** R3880–3892 把原点商放入同一秩零 Kato 整格，原一导理想为 $(Q'_p(0))$；R3896 的共同 Galois 读取不迫非零。R4112 的两固定秩二曲线共享一个参考，真 Hankel 秩为 $2+\#\{i:b_{i,p}\ne0\}$；Brumer 对数只付前两维。R4116 另给真正自对偶一导为零的参考，须区分未归一全局类的规范导数。
+**同一个普通测度上的原一导。** R4176 使用旧已登记的秩二 $E_{17}$；R4180–4220 将真正秩二 $E_{-39}$ 的全部 tame 迹、物理排除与四壳投影压到32层两个相反理想类。原一导为同一真测度上的固定十二次有理函数单位对数，24个例外球按唯一因子删除。所有 Cartan 平移质量在原色中相消；完整交叉返回余项独立也不迫共同积分非零。须证明这个完整积分在无穷多处非零。R4148 的固定 Fermat 两曲线有理乘积判据仍可用。[完整十二项](notes/2026-12-14-one-fixed-degree-twelve-rational-function-with-disjoint-gaussian-zeros-and-poles-gives-the-actual-minus-thirty-nine-ordinary-first-moment.md)。
 
-**整个旧交数。** R3494–3514 将 $E_{41}$ 的整原符号放到属一曲线、完整 q 框及两线曲线。R3518 的单位全交可完全落在 Prym；R3522 的 q-旧与 q²-新投影有真实相反极点，不能算原椭圆单位。R3526 则在原 $X_0(32)$ 上精确给出一条 Bernoulli 行和指数 $41q,q,41$ 的三个权一乘积系数。须控制两个大系数与边界的完整抵消；旧分裂支的符号排除不能移到 $\chi_{41}(q)=-1$ 支。[全部旧交](notes/2026-12-14-the-complete-old-tame-intersection-as-one-bernoulli-row-and-three-coefficients-of-products-of-weight-one-divisor-series.md)。
+**原 $E_{41}$ 的全辅助迹。** R3538–3554 消去 Bernoulli 行后，原二阶和只含两种不同惰素数的混合项；全部高幂由真实权一乘积实现。原全奇迹是 $-C_2h/2$，$h=k\otimes\chi_{-8}$，原两点支的真旧投影分母为单位。完整迹的另两槽是秩零扭曲值之差与 Bernoulli 一阶平方，支持各异，不迫原奇槽非零。固定惰素对的局部任意性不能分离全和。R3558 在另一真两点支以实二次单位给原闭圈三阶矩；轴奇矩仍为零，CM 半路端点局部全可除，原信息留在非同余解析除点分支。[全迹分解](notes/2026-12-14-the-entire-tame-trace-separates-the-original-scalar-the-difference-of-two-rank-zero-twists-and-the-square-of-one-bernoulli-derivative.md)。
 
-**固定椭圆源与有符号行列式。** R3959–3967 给真 CM 特化、原参数射流的完整同源迹及短节点的整插值，指定原中心仍未非零。R3971 的整差分精确读原中央量，但整个 Cartier 零像在所有普通素数均成立。R3939、3943 的 $24\log2$ 坏素预算只可用于未填充原行列式；人工补正本身整除量过大。R3947 的全有限处 content 消除与 R3955 真射流格尚不给严格高度界。R3951 已排除逐项绝对值估计，未对实际有符号和给下界。须控制其剩余垂直因子或直接证明原中心非零。
-
-**固定连接输入。** R4100 的原 Euler 原函数有无界素分母单值群；R4104 的固定六阶曲率项与临界项不同；R4108 在原两条平凡分次已有二阶 Witt 提升障碍。不得把随 $p$ 的原中心换成一个未构造固定连接的全部零曲率。MW 高度非退化亦未控制额外 $T_p\Sha$。
+**其余完整入口。** R3880–3892 的真 Kato 整格与 R4112 的共同参考仍须未知原一导；Brumer 只付参考维数。R3939、3943 的坏素预算只能用于未填充原行列式，人工补正已自带过量整除；R3947 的全有限处 content 消除尚缺严格高度界。不得把这些原中心换成固定连接的全部零曲率，也不得从 MW 高度非退化排除额外通常可除类。
 
 
 R3317、3321 对每个良素导子都取 $M_q$ 为 $q-1$ 去固定坏集，$J_q=M_q/\gcd(M_q,H_q)$。[惰性导子律](notes/2026-12-13-an-exact-law-for-the-untrimmed-tame-symbol-at-inert-conductors-and-an-identity-between-its-densities-and-those-at-fully-split-conductors.md) $\Pr(p^k\mid J_q)=(1+p^{-2})(1-p^{-5})^{-1}p^{-t_p-k}$，$t_p$ 为整个通常长度。已知 $J_q/\mathrm{rad}(J_q)$ 极限分布的支撑由且仅由有限主部素数生成。须证明该支撑不能有限生成。R3776、3780 表明，拟统一 $c_p$ 的定标一动机须包含原有理点的两个方向；有限列 Steinberg 辅助商及环类域上的除点均不能代替。
