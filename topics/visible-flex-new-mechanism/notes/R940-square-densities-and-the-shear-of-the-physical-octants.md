@@ -208,3 +208,21 @@ The actual sampled support $M\cdot L(Z-bM)$ is above .05831 throughout these fou
 | Archive 16748467365 | 7c4edbaa101f28e9a6af4ccf926fd7283aaf0cc594bac4783150a8cb9573d2b0 |
 | transverse-controls.npz | 6be33ad3625f92888373baad47507d9e3b0cfb633830a4bb5cb6bfd66c4984a5 |
 | Finer retests | 5adbdc93382158b746b69d74d1a7b921e578420fb1e8e1e8f2c3c0e38ca0f9d3 |
+
+## One shared area metric with sixteen quartic potentials
+
+[Program](../scripts/r940_symmetric_area_metric_and_all_polar_responses_in_one_orthogonal_shear_projection.py) at a9030431c316378d5fd9cb3f6e424385e29fa137, [run 49280410656](https://github.com/Rogerhu12/math-research-public/actions/runs/49280410656), job 151621451385. Keep the sixteen times and the quartic radial space. Add one traceless comparison field in the orthonormal middle frame, constrained to transform equivariantly under the horizontal exchange. On each mirror set this field to zero. The fit includes the exchanged times through this symmetry.
+
+Let $J$ map a zero-trace-jet potential to the two linearized shear components. With the same $J$ at every pose, orthogonal projection for a trial stack $r_i$ of desired changes $Jx_i-c$ reduces to the projection $P$ onto the range of $J$. If the spatial symmetry projection $S$ commutes with $P$, take
+$$
+                Jx_i=P r_i,\qquad c=-S\operatorname{mean}_i (I-P)r_i .
+$$
+The residual lies in the orthogonal complement of the individual ranges and its sum has zero symmetric projection. These conditions verify least squares. Here the mirrored angular knots and the velocity transformation preserve the range, and the waist rows of the velocity change are zero. The numerical version uses a small diagonal regularizer. The alternating sphere projections use the disk of admissible shear at each sample. The initial traceless peak 530.52 ppm reaches 94.09 after 80 iterations. The projected dual estimate is 78.13. It is a diagnostic for the linear sample space, with no interval check.
+
+In the mixed chart the actual reference label is $(v,\theta+a)$. Interpolate the fitted common traceless field at that location, rotate its components into the mixed orthonormal frame and exponentiate the symmetric matrix. This gives positive determinant one relative to the middle. Reprice the Taylor model against that matrix without refitting the center or the sixteen coefficient vectors. The 480-division peak is 94.099 ppm rounded up. The 720-division peak is 95.572 ppm rounded up at time 27, near $(.05891,.00873)$. Time zero reaches 94.59, compared with 166.39 before moving the center. Eleven of the sixteen finer peaks are within .012 radians of a meridian. The edge defect is below 5.291 ppm and the determinant defect below .034 ppm. There is no all-time or interval bound from these samples.
+
+| Item | SHA-256 |
+|---|---|
+| Archive 16746539339 | 88fb41d7af2ca90608daec7b3011b378d2465b4a910ba153b2aec98b61ef982f |
+| symmetric-area.npz | 623851703247776de908980b561eb07d18ac5dba92bb98b2f54a52d15b86eb94 |
+| Finer retest | e69ee7574a3adbfbeb57eb04cca574d26a0286a56a3e079905fa48933f3d37bc |
