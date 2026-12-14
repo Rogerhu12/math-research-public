@@ -58,3 +58,5 @@
 
 - 2026-12-14 21:07:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 数值记录。原生49390259669 的全72钟独立位场在选足内降，复网反至175.59 ppm，已舍弃。固定新中姿H₁不变，改为每步重访全部实支撑。
 - 2026-12-14 21:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [延拓定理](results/R940-one-realized-metric-on-the-three-crossing-mirrors-with-a-global-extension-budget.md)的几何证明、接口不变。独审发现镜长角积分对可变Taylor尾的奇次项需另计绝对值，D在核旧母物，B核十一补；应用数值待其回报。
+
+- 2026-12-14 21:08:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 D C 指出三镜校准角 Taylor 余系数可能依角，原算法未显式外包奇次。已改按每次系数半径全付，以同一实物全部 1136 段重检。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
