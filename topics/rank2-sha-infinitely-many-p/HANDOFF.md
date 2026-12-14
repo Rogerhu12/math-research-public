@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：641a20dfdd2eb8971621a2db0de2c5685b8e6f41
+最近读过的提交：5f7792fe24f2c629e988472b47821aad42e466bc
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。$E_{225}:y^2=x^3+225$ 的代数与解析秩均二。89主部为零（R1516），17、29、41主部有限（R1568）；有限计算不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留所有入口及完整证明链接。
 
@@ -21,25 +21,20 @@ $D^3(1-\alpha^{-1})^2H_q=D^2c_{12}-De\,c_{21}+e^2c_{30}$，
 $Dc_{21}-ec_{30}=D^2B$，$D=-2L'_p(E^d)\ne0$。
 必须保变形微分中低阶共链。R4264 纯反圆BF为BDP乘真Heegner点列，阶 $2k_M+j_M\ge2$；$U_M\in XC^1$、$(F/X)t_M=0$。原导子非平方自由，采用允许全分裂素数幂的 Castella–Hsieh。
 
-R4268 点范数格 $YS_R\subset W_R\subset S_R\simeq R$ 只有两支。$W_R=S_R$ 给正号点普遍范数及有限capitulation；$W_R=YS_R$ 给原usual可除线，点迹落在$p^{n-C}$底格。
-R4272–4284 对 $A=E^M$、反射域 $F_n$ 和 $J_n(B)=\ker\operatorname{Tr}\operatorname{Res}_{F_n/\mathbf Q}B$，局部点迹满射、整 $D=\gamma-\gamma^{-1}$ 给 $J_n(A)^\vee\simeq J_n(E)$，并精确识别
-$$
-\Sha(A/M_n)[p^\infty]^{\Delta_n}\simeq
-\ker\left(h_n(T,-):
-(E(\mathbf Q)\otimes\mathbf Z_p)/\operatorname{Tr}E(F_n)\otimes\mathbf Z_p
-\longrightarrow p^{-n}\mathbf Z/\mathbf Z\right).
-$$
-回程 $\phi s=[p^n]$ 无损去正交像的可除误差。坏支有相容真torsor及Prüfer线；$H^2(G_n,A(M_n))$ 点迹商阻止直接下降。
-
-R4288 两个混合单处方向都可保留同一旧可除线；任意多独立轴的兼容点格模型说明仅靠独立域与高层Selmer消失不足。R4292 将CT公式扩到完整ordinary锥全部点列；17源的代数行列式允许超越系数超平面，第二真实Heegner点范数在任意第二深度保持原配对。坏支原核点 $P_M^0$ 的实际不变torsor可由另一源检测至 $p^{n-O(1)}$ 阶。
+R4268 真点范数格只有 $S_R$ 或 $YS_R$ 两支，后者允许原usual可除线。R4272–4284 以实际反射域迹纤维、整 $D=\gamma-\gamma^{-1}$ 及CT，将伙伴的整个usual不变群识别成原点迹商上单一高度的核；回程 $\phi s=[p^n]$ 无损去可除误差。坏支有相容真torsor；点迹 $H^2$ 阻止直接下降。R4288 独立域不自动去共同可除线。R4292 的17源允许超越系数超平面，第二实际Heegner范数能检测第一源高度核的真torsor。
 
 R4296 在固定389a上用Huang正式混合矩（符号+/-、导子素于6）构造固定中心/叶菜单，四次域三扭真秩1、1、0。两轴有对侧角色的真Heegner点范数；任意非坐标斜率的全部点迹被 $p^{n-\max(v_px,v_py)-C}$ 控制。完整高度的共同radical
 $U\simeq V_p\Sha(E/\mathbf Q)$，与原MW直和；秩零第四角色使 $U$ 真可提至 $\mathbf Q_p[[X,Y]]/(X^2,Y^2)$，尚缺纯二阶约束。
 
-R4300 以真实第一系数构造 $Z_n(u)\in\Sha(A/F_n)[p^n]$，
-$\operatorname{CT}(Z_nu,Z_nv)=h_b^{(2)}(u,v)/(2p^n)$；
-$(\gamma-1)\operatorname{res}Z_n(u)=-\operatorname{res}\bar u_n$。
-原点 $P_M^0$ 输入是R4284唯一真不变torsor的2倍。须控制这个指定仿射像；约化CT的任意伙伴不自动来自它。
+R4300 真仿射 $Z_n(u)\in\Sha(A/F_n)[p^n]$ 满足
+$\operatorname{CT}(Z_nu,Z_nv)=h_b^{(2)}(u,v)/(2p^n)$，
+$(\gamma-1)\operatorname{res}Z_nu=-\operatorname{res}\bar u_n$。
+R4304–4312 rank-zero mixed transgression在两完整纯塔点格整和的像统一有界；共享cap线且底层Selmer lift完全相等时仍有高阶饱和缺陷，完整新mixed点作用未定。
+
+R4316已覆盖**整个**原 $s=\dim V_p\Sha$：伙伴真实约化群
+$R_n^{\Delta_n}\sim(\mathbf Z/p^n)^s$，核余核统一有界。Case I用全部s个不cap方向的仿射torsor；Case II用s−1个及原高度核点真torsor。高角色真Heegner生成令Div上固定 $\gamma^{p^b}$ 恒等，lift缺陷保住不cap方向。两simple块外恰s个偶 $e_j\ge2$，
+$\ell((I^rR_n)^{\Delta_n})=n\#\{e_j\ge r+2\}+O_{p,r}(1)$；
+负反射不变部有界，$e=2$数量是指定真实CT二阶秩。须独立斜率 $<2$ 上界，不能只去Case II或借任意CT伙伴。
 
 ## 原 Fermat 两曲线的固定导子首位
 
@@ -60,6 +55,8 @@ $$
 对全部充分大$p\equiv2\bmod3$成立。比较保原F₁剩余块、R1082真实−2 cocycle、全部旧色类及双极相位。$p\equiv5\bmod12$ 时高3处先取非平凡$\psi_h$线，$\chi_{p^*}$的norm扭同时恢复原type与toric字符。
 $v_pr_q(p+1)=1$ 即整个通常主部有限；原阶至少4迫$p^2$整除此真实有理数的约分分子。**当前实际问题是该第二位在无穷p非零，不是高权中央值本身非零。**
 
+R3638 原指定首圈值精确零的惯性素数至X仅 $O((\log\log X)^2)$；Galois只转移零，不转移估值。R3642 同一CM轨道反向第k−1导读所有 $1\le k\le p$ 的原 $\mathcal R(\rho^{-k})$，参考赋值恰k/(p+1)。两小tame阶是真二次Dirichlet与三次Kummer中心；首次角越界真进位已算，但仍缺某一原k的估值 $<4(1+v_p(k))$。
+
 R4119 的原/伴乘积为真正有理平方；R4131 在普通分裂p用离开CM apartment的旗标给同一全球符号的解析插值，阶为原Katz阶的一半，仍缺无穷半阶1。R4107每层有理整数、R4111分裂definite范数差、R4115惯性原矩的半斜率判据均保留，不能删primitive/trivial角。
 
 ## 其他入口与执行
@@ -72,10 +69,10 @@ $E_{-39}$ 固定十二次核、$E_{41}$ 全混合迹/闭圈矩/标记等分布�
 
 ## 新增数学结论
 
-### R4316：The entire original Tate–Shafarevich rank and every even augmentation length in the reduced ambiguous groups of the rank-one companion
-
-对固定秩一Heegner伙伴，令s=原整个usual Sha的p-corank。真实有限层约化群R_n的全dihedral不变部与(Z/pⁿ)^s有统一有界核余核：Case I由全部s个原Sha方向的真仿射torsor给出；Case II保留s−1个方向，再加入原高度核点的真不变torsor。高角色真Heegner生成使Div上γ^{pᵇ}恒等，仿射lift缺陷−pᵇres ū_n检测所有不cap方向，未漏可除类。ordinary控制、固定nilpotent整格及反射derived高度给恰两simple块和s个偶e_j≥2；每个r有ℓ((IʳR_n)^Δ)=n·#{e_j≥r+2}+O_{p,r}(1)，负反射不变部有界，e=2数是真有限CT二阶高度秩。已核Castella–Hsieh Th6.1及Howard Th4.2；尚缺独立于s的斜率<2上界，主目标未完成。[完整证明](results/R4316-the-entire-original-tate-shafarevich-rank-and-every-even-augmentation-length-in-the-reduced-ambiguous-groups-of-the-rank-one-companion.md)。
-
 ### R3642：Every negative Rubin weight on one inert CM orbit and the first wrapped carry in its genuine high toric derivatives
 
 同一实际首CM轨道上，以反向水平参数w=a/b₁的第k−1阶除阶乘导数，逐个精确读取原Rubin值𝓡(ρ⁻ᵏ)，1≤k≤p；秩零参考在原标记处恒有赋值k/(p+1)，没有高权分母非零假设。双de Rham特征线共同运输消去下阶shear，给真实中心字符barλ^{2k−1}εαθ_p^k；k=(p+1)/2为二次Dirichlet扭，p≡8 mod9时k=(p+1)/3为三次Kummer扭，旧3型及全Euler均保单位。整数tame参数的Pochhammer完整尾界还给首次角越界的真实进位−l·binom(r+j−1,j)D₀，指定该角赋值恰l/(p+1)+2。原阶≥4则每个标记k的值至少4(1+v_p(k))；精确非零可转Galois轨道，选定处赋值不能转移。仍须至少一个原标记k违反此下界，尚未完成主目标。[完整证明](results/R3642-every-negative-rubin-weight-on-one-inert-cm-orbit-and-the-first-wrapped-carry-in-its-genuine-high-toric-derivatives.md)。
+
+### R4316：The entire original Tate–Shafarevich rank and every even augmentation length in the reduced ambiguous groups of the rank-one companion
+
+对固定秩一Heegner伙伴，令s=原整个usual Sha的p-corank。真实有限层约化群R_n的全dihedral不变部与(Z/pⁿ)^s有统一有界核余核：Case I由全部s个原Sha方向的真仿射torsor给出；Case II保留s−1个方向，再加入原高度核点的真不变torsor。高角色真Heegner生成使Div上γ^{pᵇ}恒等，仿射lift缺陷−pᵇres ū_n检测所有不cap方向，未漏可除类。ordinary控制、固定nilpotent整格及反射derived高度给恰两simple块和s个偶e_j≥2；每个r有ℓ((IʳR_n)^Δ)=n·#{e_j≥r+2}+O_{p,r}(1)，负反射不变部有界，e=2数是真有限CT二阶高度秩。已核Castella–Hsieh Th6.1及Howard Th4.2；尚缺独立于s的斜率<2上界，主目标未完成。[完整证明](results/R4316-the-entire-original-tate-shafarevich-rank-and-every-even-augmentation-length-in-the-reduced-ambiguous-groups-of-the-rank-one-companion.md)。
