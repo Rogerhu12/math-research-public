@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3860（Four central commutators on the true two-point division fibers and the exact quadratic regulator in the angular group ring）**。真两点双除点纤维上的四个中央交换子在原角群环中给出精确二阶 Weil 行列式平方。[完整证明](results/R3860-four-central-commutators-on-the-true-two-point-division-fibers-and-the-exact-quadratic-regulator-in-the-angular-group-ring.md)。
+
 - **R3856（The original angular trace and both true point Kummer rows in one ordinary Poincaré family with unit trace factor）**。同一普通 Poincaré 家族同时实现无损原角迹和两个真点的完整 Kummer 行，对侧 CM 迹因子为研究处单位。[完整证明](results/R3856-the-original-angular-trace-and-both-true-point-kummer-rows-in-one-ordinary-poincare-family-with-unit-trace-factor.md)。
 
 - **R3852（The native semiabelian determinant is a canonical prime-to-conductor summand of the marked Gersten Jacobian with zero angular character restrictions）**。加入原两个有理点后，标记 Gersten 广义 Jacobian 有原半阿贝尔群的规范整直和项，但原角生成元在该项的限制为零。[完整证明](results/R3852-the-native-semiabelian-determinant-is-a-canonical-prime-to-conductor-summand-of-the-marked-gersten-jacobian-with-zero-angular-character-restrictions.md)。
