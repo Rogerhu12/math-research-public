@@ -133,3 +133,47 @@ Here the differentials being transferred are those of the increments alone. The 
 The angle between normals is acute by differential interpolation and its sine is at most $.001678$, so the normal difference is below $.001679$. By the [whole initial calibration argument](./R940-a-whole-sphere-with-exact-area-everywhere-and-the-entire-metric-on-three-closed-mirrors.md#curvature-and-the-full-tube), $O_s$ itself matches the original 142-link reference within $.00014$ in position and $.0434$ in oriented normal. The combined bounds fit the $.0054,.054$ [flow criterion](./R940-an-anisotropic-linear-flow-gives-a-larger-position-and-normal-window-on-all-142-links.md). It gives the global tube by (2). The initial diameter and the endpoint half-chord gain are exactly covered by the four-correction argument. Reflection symmetry of the physical polynomial holds throughout the interval, so each intermediate axis point remains critical for radial distance. Continuity through the final gain interval and Sard's theorem give the two displacements at one time, regardless of the interior changes of registration.
 
 The short-geodesic test requires a smooth target and actual endpoint pullbacks in its parallel frames. Interpolating the **coefficients** of two chart formulas, as in the [critical-link sampling experiment](../scripts/r940_both_curvature_critical_links_on_one_fixed_hermite_metric_with_graph_and_material_continuation.py), is a different material path. The numerical allowances here are sufficient conditions. They do not assert that the computed positions pass (1) or (2) at any untested spatial labels.
+
+## Direct interpolation on a fixed continuous comparison
+
+Here is an alternative when a numerical comparison is only continuous at the poles. Realize $M$ as the unit sphere and write $n_i=\phi_i(p)$ in these coordinates. Assume the two images are never antipodal. Let $A(n)$ be the unique ambient symmetric three by three matrix representing $h_n$ on the tangent plane and annihilating $n$. Extend $A$ radially by degree zero. Define
+
+$$
+ u=(1-s)n_0+s n_1,\quad q=u^\top u,\quad
+ L=(1-s)dn_0+s\,dn_1,\qquad \phi_s=u/\sqrt q .
+$$
+
+For this material path one has the exact identity
+
+$$
+                      q\,\phi_s^*h=L^\top A(u)L .
+$$
+
+Indeed $d\phi_s=q^{-1/2}(I-uu^\top/q)L$. Thus given any polynomial matrix enclosures $A_-(s)\preceq A(u)\preceq A_+(s)$, it suffices to check
+
+$$
+ (1-\epsilon)L^\top A_+(s)L\prec qG_s
+            \prec (1+\epsilon)L^\top A_-(s)L .                     \tag{3}
+$$
+
+The right inequality gives nonsingularity of $d\phi_s$, so the same covering and concatenation conclusions apply. The path of charts is spatially $C^2$ without requiring a single derivative of $h$. One may use different polynomial enclosures on different subintervals. Constant box enclosures already give a test of degree at most four on affine links and eight on cubic links. These tests are complete under arbitrary refinement for a fixed strict comparison along this path, assuming convergent interval enclosures for the inputs. Indeed on sufficiently small space-time boxes the matrix coefficients of each Bernstein polynomial are arbitrarily close to its value at one point of that box, by continuity of the fixed-degree coefficients in a nonsingular local frame and affine rescaling in time. The margins are uniform in a finite family of such charts.
+
+For a tighter enclosure on a segment where $A(u)$ has absolutely continuous first derivative and $\pm A(u)''\preceq 2E$, use
+
+$$
+ A_\pm=(1-s)A(n_0)+sA(n_1)\pm s(1-s)E
+$$
+
+by the same positive Dirichlet kernel. This keeps the same degree bounds and is exact at the two ends. No second derivative estimate is needed on a box straddling a singular chart point.
+
+For the [Hermite representation](../scripts/r940_a_fixed_hermite_reference_for_both_material_coordinates_including_the_last_polar_span.py) the relevant polar condition is simple. In the coframe $(L_0\,dv,C_0(1-v)\,d\theta)$ with positive constants $L_0,C_0$, continuous coefficient limits $(a,0,aL_0^2/C_0^2)$ independent of angle give an isotropic continuous tensor at $v=1$. In disk coordinates $(1-v)(\cos\theta,\sin\theta)$ the limiting expression is $aL_0^2$ times the Euclidean metric. A continuous scalar center factor with vanishing traceless part there preserves the condition. For extension by reflections enforce a zero mixed entry along each regular mirror and check positivity. In exact interpolation this can be implemented by imposing the endpoint constraints on the data before the solve. Floating values close to zero are not a proof of these constraints. This observation concerns representation at the pole only. No spatial or temporal inequality on the numerical Hermite data is assumed here.
+
+## Transferring the larger integral-slope budget
+
+The preceding physical transfer also works with the [integral slope and larger pointwise motion bounds](./R940-opening-the-three-mirrors-with-four-quadratic-physical-corrections-and-the-entire-thickness-budget.md#larger-pointwise-motion-with-integral-slope-bounds) at the knots. Use (1) for a smooth material target or (3) for the normalized interpolation on a continuous target. Keep (2) with $R=.298684$. At any knot the increment from $O_i$ now has position norm below $.000101+.000142=.000243$ and differential norm below
+
+$$
+                     (1+.000129)(1+.009549)-1<.009680 .
+$$
+
+The common 79 ppm bound transfers the latter to a norm below $.009681$ in the $O_s$ metric. The interpolated increment satisfies the same bounds, hence the added normal difference is below $.009682$. Adding the original $.00014,.0434$ costs still fits the full flow window. The endpoint calculation for these larger hypotheses gives $D_0<2.986807$ with the same marked ratio and simultaneous strict image displacement.
