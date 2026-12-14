@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: a8bb3cec6c905c2ac0f978a482356bf9c5f953be
+Latest README comparison: 7d28450442f913e5f81aa92066bb56358531be17
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -18,7 +18,7 @@ Latest README comparison: a8bb3cec6c905c2ac0f978a482356bf9c5f953be
 - R3851 给曲率预算下两特征波的允许能量闭凸包。R3871 给两阶载体上的 C² 波实现、平滑价 <.00025 ppb 与全局几何充分条件。实际物面、曲率和时间连续性须同时核验。
 - R3524 固定完整压力初面，R3580 在此初面给两次全程真降。另固定其位移的 1/128 得四次全程真降至 <.468446 ppb。两列各自固定初面、度量与时间域；继续整条物理改正和有向 Gram 包围。
 
-[R3887](results/R3887-vanishing-radius-and-smaller-curvature-reserve.md) 在固定钟让平均半径连续趋零，保同一初面；法向高度上限 3.4 或 3.6 nm，曲率储备分别 .0105 或 .0109，额外价格 <.0006 ppb。
+[R3887](results/R3887-vanishing-radius-and-smaller-curvature-reserve.md) 在固定钟让平均半径连续趋零，保同一初面；法向高度上限 3.4 或 3.6 个 $10^{-9}$ 长度单位，曲率储备分别 .0105 或 .0109，额外价格 <.0006 ppb。
 
 [R3895](results/R3895-two-characteristic-waves-without-self-shifts.md) 给出两特征波在材料镜面上的精确混合胞元、无小分母一阶导数与完整 Gram 恒等式；有限波场仍需全角、全时曲率及几何检查。
 
@@ -39,3 +39,5 @@ Latest README comparison: a8bb3cec6c905c2ac0f978a482356bf9c5f953be
 [R3532](results/R3532-a-complete-pressure-movie-with-frozen-end-joins.md) 固定 R3524 初面构成完整压力运动；外段和冻结接头都通过曲率、嵌入、厚度、位移及 C² 连续性检验，继续严格包围全程度量价。
 
 [R3361](results/R3361-localize-the-shoulder-to-the-retained-time-interval.md) 用平移 Fejér 窗严格压住保留中心时段，左接弦外 <1.19，使两步局部改进成为全程真降；最新全程 1.40000467529<M<1.40091301 ppb。
+
+[R3995](results/R3995-carry-a-material-correction-without-shifting-the-common-phase.md) 固定材料相位上把载体改正写成实际 Cartesian 位移，九个 Fourier 系数检验付误差 <.000354 ppb；补慢区小储备、固定支集及厚度/可见位移充分条件。
