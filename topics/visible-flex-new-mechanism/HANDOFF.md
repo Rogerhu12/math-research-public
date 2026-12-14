@@ -28,9 +28,9 @@
 
 ## C　整四次真物与固定度量加密
 
-[十一补全域74.75 ppm](results/R940-disjoint-actual-quartic-controls-and-one-spectral-comparison-over-the-entire-motion.md#the-motion-with-eleven-disjoint-changes)，真管≥.298672、同刻像正。[初径<2.986446、材>.300184D](results/R940-tight-initial-diameter-and-a-wider-tube-test-for-the-complete-quartic-motion.md)。原物任靶>74.74843790 ppm，第十二修改只在40对证<74.25。
+[十一补全域74.75 ppm](results/R940-disjoint-actual-quartic-controls-and-one-spectral-comparison-over-the-entire-motion.md#the-motion-with-eleven-disjoint-changes)、[初径<2.986446](results/R940-tight-initial-diameter-and-a-wider-tube-test-for-the-complete-quartic-motion.md)，管≥.298672、材>.300184D且同刻像正，原物任靶>74.7484379 ppm。
 
-[固定靶实位](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md)，整数姿真H修后复网85.80 ppm、时内90.12且焦越门。[整中段及真实靶姿](results/R940-one-real-comparison-surface-and-a-certified-bridge-at-the-middle-of-the-quartic-motion.md)含实际达到H的完整宏幅轨迹全管、同一H全域<93 ppm，桥末1/57过1 ppm。[镜腰锚定](results/R940-the-order-of-two-overlapping-mirror-chords-with-a-common-curvature-profile.md#certified-horizontal-loss-from-the-axis-of-the-realized-middle)同H保镜趋零且管≥.298645，初两标至少一枚须动>.00495173；续试换靶及非局部实位。[真平直镜网](results/R940-a-flat-open-grid-on-one-thick-macro-motion-with-all-six-axis-feet-preserved.md)真三镜均有统一正宽精确开带，待解八个反射等价盘。[早期实位、六短段及方向排除](notes/2026-12-14-position-links-through-the-fixed-metric-comparisons.md)。
+[整中段及真实靶姿](results/R940-one-real-comparison-surface-and-a-certified-bridge-at-the-middle-of-the-quartic-motion.md)全族真实H<93 ppm，17时控复网87.67但焦超，[镜腰锚定](results/R940-the-order-of-two-overlapping-mirror-chords-with-a-common-curvature-profile.md#certified-horizontal-loss-from-the-axis-of-the-realized-middle)管≥.298645保镜锚定同H趋零一初标须动>.00495。[新正腰](results/R940-a-common-positive-turn-and-the-actual-transverse-speed-in-the-eleven-change-position-fields.md)整张量同，轴增>.8964553；[六姿接盘](notes/R940-physical-cap-refinement-with-the-exact-positive-waist-tensor-held-fixed.md)复网122.033 ppm，续换空间。三弧整面积在验。[真平直镜网](results/R940-a-flat-open-grid-on-one-thick-macro-motion-with-all-six-axis-feet-preserved.md)真三镜均有统一正宽精确开带，待解八个反射等价盘。[早期实位、六短段及方向排除](notes/2026-12-14-position-links-through-the-fixed-metric-comparisons.md)。
 
 ## D cap　整闭球实位移
 
