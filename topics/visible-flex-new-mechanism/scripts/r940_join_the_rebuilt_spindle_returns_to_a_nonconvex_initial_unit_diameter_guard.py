@@ -20,7 +20,7 @@ EPS = 2.e-8
 HEIGHT_ERROR = .00005
 
 
-def prices(boxes):
+def prices(boxes, radius=R, fixed_cross=False):
     t, u, az, dt, du, daz = boxes.T
     v, dv = VH*u, VH*du
     a = .83+.17*t
@@ -37,14 +37,16 @@ def prices(boxes):
     old_pz = Z-.60*G
     errp = .51*dt+1.61*dv+1.01*daz+HEIGHT_ERROR+EPS
     q = -.26+.1952*t
+    if fixed_cross:
+        q = cx-wx-disk+.40
     slope = .29*t
     top = .57-.225*t
     side_margin = old_px-q-slope*old_pz-(1.29*errp+(.1952+.29*1.03)*dt+EPS)
     top_margin = top-old_pz-(errp+.225*dt+EPS)
 
-    Yx = (B+R*H)*co
-    Yy = (B+R*H)*si
-    Yz = Z+R*G
+    Yx = (B+radius*H)*co
+    Yy = (B+radius*H)*si
+    Yz = Z+radius*G
     dx = Yx-cx
     rx = np.sign(dx)*np.maximum(0.,abs(dx)-wx)
     ry = np.maximum(0.,Yy-wy)
@@ -52,13 +54,14 @@ def prices(boxes):
     factor = np.maximum(0.,1.-disk/np.maximum(np.hypot(rx,rz),1.e-20))
     dist = np.sqrt((factor*rx)**2+ry**2+(factor*rz)**2)
     core_rate = abs(CHANGE[0])+abs(CHANGE[1])+np.linalg.norm(CHANGE[2:])
-    outer_margin = dist-R-RP-((.40+core_rate)*dt+1.21*dv+1.21*daz+HEIGHT_ERROR+2*EPS)
+    outer_margin = dist-radius-RP-((.40+core_rate)*dt+1.21*dv+1.21*daz+HEIGHT_ERROR+2*EPS)
+    outer_margin -= abs(radius-R)* (.34*dt+2.0*dv+daz+EPS)
     margins = np.column_stack((side_margin,top_margin,outer_margin))
     done = outside | np.all(margins>0.,axis=1)
     return done,np.where(outside[:,None],np.inf,margins)
 
 
-def main():
+def main(radius=R, fixed_cross=False):
     counts = [12,12,28]
     t,u,w = np.meshgrid(*[(np.arange(n)+.5)/n for n in counts],indexing='ij')
     boxes = np.column_stack((t.ravel(),u.ravel(),w.ravel()*PI,
@@ -71,7 +74,7 @@ def main():
         remaining = []
         for start in range(0,len(boxes),6000):
             part = boxes[start:start+6000]
-            done,margins = prices(part)
+            done,margins = prices(part,radius,fixed_cross)
             checked += len(part)
             leaves += int(done.sum())
             if done.any():
@@ -83,7 +86,7 @@ def main():
                        first=FIRST.tolist(),initial=INITIAL.tolist())
             print('UPPER_FULL_SPINDLE_RETURN',json.dumps(row),flush=True)
             Path('upper-full-spindle-return.json').write_text(json.dumps(row,indent=2))
-            return
+            return row
         parents = np.concatenate(remaining)
         if len(parents)>1500000:
             raise RuntimeError(('parameter refinement limit',depth,len(parents),parents[0]))

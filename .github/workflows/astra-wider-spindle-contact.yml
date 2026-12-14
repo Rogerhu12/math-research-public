@@ -1,0 +1,31 @@
+name: Enclose the full motion with an exactly transported double-cylinder contact
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_enlarge_the_rolling_radius_while_transporting_the_crossed_cylinder_seam_without_strain.py'
+      - '.github/workflows/astra-wider-spindle-contact.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  tube:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        radius: [.202, .206, .210, .212, .214]
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip install -q numpy
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_enlarge_the_rolling_radius_while_transporting_the_crossed_cylinder_seam_without_strain.py
+        env:
+          RADIUS: ${{ matrix.radius }}
+          OPENBLAS_NUM_THREADS: 1
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: wider-spindle-radius-${{ matrix.radius }}
+          path: wider-complete-spindle-rolling.json

@@ -33,15 +33,17 @@ def integrated_height(a, v):
     return v*(total/64)
 
 
-def contact_threshold(a):
+def contact_threshold(a, radius=R):
+    L2 = radius+RP
     g = a*sn(VC)
     d = a*cs(VC)/np.sqrt(1-g*g)
-    length = d+R
-    target = 2*R
+    length = d+radius
+    target = 2*radius
     return (target**2-np.sqrt((length**2-target**2)*(L2**2-target**2)))/length
 
 
-def prices(boxes, cap, high):
+def prices(boxes, cap, high, radius_value=R):
+    L2=radius_value+RP
     t, u, az, dt, du, daz = boxes.T
     a = .66+.17*t
     parameters = LOW[None,:]+t[:,None]*(high-LOW)[None,:]
@@ -54,18 +56,19 @@ def prices(boxes, cap, high):
         wxz, wz0 = (1-u)*h, (1-u)*g+u
         scale = np.hypot(wxz,wz0)
         H, G = wxz/scale, wz0/scale
-        radius, height = (d+R)*H, tip+(d+R)*G
+        radius, height = (d+radius_value)*H, tip+(d+radius_value)*G
         epos = 1.10*dt+1.64*du+1.04*daz+Z_ERR+EPS
         enorm = .32*dt+2.*du+daz+EPS
     else:
         v = VC*u
         G = a*sn(v)
         H = np.sqrt(1-G*G)
-        radius = a*cs(v)+R*H
-        height = integrated_height(a,v)+R*G
+        radius = a*cs(v)+radius_value*H
+        height = integrated_height(a,v)+radius_value*G
         epos = .4*dt+1.25*VC*du+1.04*daz+Z_ERR+EPS
         enorm = .22*dt+1.20*VC*du+daz+EPS
 
+    epos += abs(radius_value-R)*enorm
     ca,sa = cs(az),sn(az)
     dx = radius*ca-cx
     rx = np.sign(dx)*np.maximum(0.,np.abs(dx)-wx)
@@ -81,7 +84,7 @@ def prices(boxes, cap, high):
     # Its variation with the core is at most its center, widths and radius changes.
     no_contact = np.abs(length-L2)>eresid+EPS
     normal_dot = (H*ca)*rx+(H*sa)*ry+G*rz
-    floor = contact_threshold(.66+.17*(t-dt))-EPS
+    floor = contact_threshold(.66+.17*(t-dt),radius_value)-EPS
     margin = normal_dot - L2*enorm - eresid - floor - EPS
     contact_done = no_contact | (margin>0.)
 
@@ -102,7 +105,7 @@ def prices(boxes, cap, high):
     return done, np.where(no_contact,np.inf,margin), hard_floor
 
 
-def certify(cap, high):
+def certify(cap, high, radius_value=R):
     counts = [12,12,28]
     meshes = [(np.arange(n)+.5)/n for n in counts]
     t,u,w = np.meshgrid(*meshes,indexing='ij')
@@ -116,7 +119,7 @@ def certify(cap, high):
         remaining = []
         for start in range(0,len(boxes),6000):
             part = boxes[start:start+6000]
-            done, contact, hard = prices(part, cap, high)
+            done, contact, hard = prices(part, cap, high, radius_value)
             checked += len(part)
             leaves += int(done.sum())
             if done.any():
