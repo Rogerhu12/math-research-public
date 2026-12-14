@@ -92,3 +92,45 @@ $$
                            <120.127074\cdot10^{-6}.
 $$
 The bridge itself passes this last test with strict room, by comparing its members through $H_0$. Repeat the continuity argument with $H_1$ fixed and the original radius $.298749$. This keeps the endpoints and marked witness of that motion. The metric $H_1$ in the two fixed comparisons is identical. Refinement of either full motion toward one ppm on that metric remains open.
+
+## An explicit clock width for both full motions
+
+Use the [full 74.75 ppm input](./R940-lower-material-errors-on-every-pair-of-the-142-link-motion-by-opening-the-exterior-regions.md#every-pair-below-7475-ppm-with-radius-0299), including its last two regions. Keep the original forty-interval motion as a separate second input. Both have the same true $X$ at clock $71$. For each let $s=|t-71|$, in the original 142 link units, and set
+$$
+                 \lambda=(1-128s)_+,\qquad Z_t=F_t+\lambda P .
+$$
+The waist, axis labels, entire polar region and both endpoints remain unchanged. This single explicit time cutoff works for both branches. The first branch has the full 74.75 ppm bound for one smooth comparison with reach at least $.299$, and less than 149.512 ppm against the actual fixed $H_1$. The second has less than 120.127074 ppm against $H_1$ with reach at least $.298749$.
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/756c9cabf1eb6bd6fe77edd2f7f2f7d65d5f3357/topics/visible-flex-new-mechanism/scripts/r940_bound_the_divided_end_cubic_after_exact_temporal_differences_of_the_real_control_polynomials.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/756c9cabf1eb6bd6fe77edd2f7f2f7d65d5f3357/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 756c9cabf1eb6bd6fe77edd2f7f2f7d65d5f3357, [run 49392017891](https://github.com/Rogerhu12/math-research-public/actions/runs/49392017891). Job 152018479305 produced archive 16809627610 with SHA-256 23f4a305350713f18dab9861def2aafc3942cb65459021238af8c6339e004dbf. The clock-envelope.json SHA-256 is 5f9ef95fcf304f6054607ab1701edbfbb293706cd17d88005ec01967520ac58a. In the output source 0 denotes the original forty-interval input and source 1 the 74.75 ppm input.
+
+For $0\le s\le1/128$ on the approach to clock $71$, put $V=(F_{71-s}-X)/s$ using the continuous extension. If $Q_0,Q_1,Q_2,Q_3=X$ are the last actual cubic controls, including all affine additions to that link, evaluate
+$$
+ V=3(1-s)^2(Q_2-X)+3s(1-s)(Q_1-X)+s^2(Q_0-X).
+$$
+Collect coefficients of $1,s,s^2$ before differentiating in space. Evaluate the time interval only after evaluating those spatial polynomial derivatives. This avoids the wide time enclosure obtained in [run 49391343392](https://github.com/Rogerhu12/math-research-public/actions/runs/49391343392) with the same underlying positions. Use both angular panels $0,239$ and all radial spans $34,\ldots,37$. The rectangular evaluation takes 16 closed angular and 64 closed radial cells on each pair of indices and the whole indicated time interval. The other half follows by exchange. On each box let $b$ be the smaller of the two lower diagonal entries of $H_0$ minus the maximum modulus of its off-diagonal entry. Each $b$ is positive. Using Euclidean Frobenius norms of coordinate arrays with the mixed second derivative counted twice, bound
+$$
+   \|dV\|/\sqrt b < .01758,\qquad
+   \|\partial^2 V\|/b < 1.532,\qquad
+   (1+\|\partial^2 X\|)/b < 19.59 .                              \tag{1}
+$$
+The third inequality also bounds $\|\partial^2(X+\lambda P)\|/b$. Indeed the two derivatives of $B$ have absolute bounds $2,8$ respectively. Substitution in the displayed formula for $P$ with $|D|<1.001$ and $|D'|<.129$ bounds its three second partial norms by $.625,.132,.112$, so their Frobenius norm is below one.
+
+Write $a,m,c$ for the upper bounds in (1), $\eta=.127058\cdot10^{-6}$, and test unit directions of $H_0$. Write $G_\alpha=d(X+\alpha P)^Td(X+\alpha P)$. The differential of $A=X+\lambda P$ has singular values between $\sqrt{1-\eta}$ and $\sqrt{1+\eta}$. The differential of $Z=A+sV$ has least singular value at least $\sqrt{1-\eta}-as>0$. The normals to $A$ and $Z$ differ by at most $2as/\sqrt{1-\eta}$. Indeed projection of the latter normal on the former tangent has norm at most $as/\sqrt{1-\eta}$ by the singular value bound, and the angle is acute by following the same estimate along the intermediate multiples of $sV$. The absolute principal curvatures of $Z$ on the support are bounded by
+$$
+ \frac{.715(1+\eta)+2asc/\sqrt{1-\eta}+sm}{(\sqrt{1-\eta}-as)^2}
+              < .733 .
+$$
+This uses the normal acceleration bound for $A$ before changing normals. Thus the tube transfer above applies at the original radii.
+
+For any $H_0$-unit direction the identity
+$$
+     |dP|^2=2(G_1-H_0)-4(G_{1/2}-H_0)
+$$
+in that direction gives $|dP|\le\sqrt{6\eta}$. Hence on the support, in $H_0$ norm,
+$$
+ \|dZ^TdZ-dF_t^TdF_t\|\le \eta+2as\lambda\sqrt{6\eta}
+         \le \eta+\frac{a\sqrt{6\eta}}{256}< .187018\cdot10^{-6}.
+$$
+For the first input combine this with the 74.25 ppm bound on the four pairs, where $H_0$ is also a member. The total relative error there is below $(74.25+.187018(1+74.25\cdot10^{-6}))$ ppm. Partition as above and use the two disjoint later corrections on their own supports.
+
+For the second input and any $H_0$-unit direction, the squared speed minus one is a polynomial $p$ of degree at most six in $s$ on the whole last link, vanishes at $s=0$, and has modulus below $120\cdot10^{-6}$. On $[0,1/128]$ its modulus is at most $72s\cdot120\cdot10^{-6}$. Indeed use Lagrange polynomials $L_j$ at $(1-\cos(j\pi/6))/2$, $0\le j\le6$. For $j\ge1$ all factors other than the zero at the origin decrease in absolute value up to $1/128$, so $|L_j(s)|\le s|L'_j(0)|$. The seven derivative signs alternate starting negative. The alternating interpolant $\cos(6\arccos(1-2s))$ has derivative $-72$ at zero, proving the estimate. Adding the change just bounded and the difference between $H_0,H_1$, then dividing by $1-\eta$, retains the required bound against $H_1$. Elsewhere the earlier estimates apply unchanged.
