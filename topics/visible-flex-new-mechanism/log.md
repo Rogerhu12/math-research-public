@@ -443,3 +443,5 @@
 
 - 2026-12-14 07:47:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。用 .github/workflows/angular-projection-at-seventeen-spheres.yml 对原整运动的内偏面核各向支撑，拟扩大仅107微的统一位置充分窗。
 - 2026-12-14 07:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 B。[两张实斜面改初帽](results/R940-two-physical-inclined-plane-patches-change-both-complete-initial-latitude-belts-on-the-calibrated-thick-sphere.md)。 原生49236758050全角、49237099646真材正面积、49238174709两端面积导、49237771062全盘首变。C和D分别核过两斜面交脊、两极面积公式、旧校准接续及磨平条件。
+
+- 2026-12-14 07:50:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。将 results.md 中较早的两组连续条目分卷到 notes/，保留近期入口与全部原索引，继续核全场几何。
