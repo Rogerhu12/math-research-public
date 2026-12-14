@@ -1,4 +1,4 @@
-name: Check the corrected sixteen layer turns and a material witness
+name: Check the corrected sixteen layer projections and a material witness
 on:
   push:
     paths:

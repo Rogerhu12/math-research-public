@@ -1,4 +1,4 @@
-"""Enclose the tangent and the turn of every corrected sixteen-layer waist.
+"""Enclose the tangent and the strict projection of every corrected sixteen-layer waist.
 Use exact input mirrors and the reflected material tangent in each interval.
 """
 import static_gram as g
@@ -67,23 +67,23 @@ for k in range(3):
  def prove(u,v,level):
   (a,b),(c,d)=jet(k,u,v)
   (e,f),_=jet(k,1-v,1-u)
-  turn=a*d-b*c
-  yes=(a<0 or (u==0 and c<0)) and (b>0 or (v==1 and d<0))
   dot=-a*f-b*e
-  if level<10 and ((not yes) or not dot>0 or not turn>0) and not turn<0:
+  yes=(a<A('.01') and b>A('-.01') and b-a>A('.8') and
+       (u>=F(1,16) or b>A('.7')) and (v<=F(15,16) or a<A('-.7')))
+  if level<10 and ((not yes) or not dot>0):
    m=(u+v)/2
    prove(u,m,level+1);prove(m,v,level+1);return
   counts[0]+=1
-  if not turn>0:counts[1]+=1
   if not yes:counts[2]+=1
   if not dot>0:counts[3]+=1
   counts[4]=max(counts[4],level)
-  for i,s in enumerate([turn,-a,b,dot]):lo[i]=min(lo[i],float(s.lower()))
+  for i,s in enumerate([b-a,-a,b,dot]):lo[i]=min(lo[i],float(s.lower()))
  for u,v in zip(cuts,cuts[1:]):prove(u,v,0)
  z=jet(k,F(1,2),F(1,2))[0]
  cos=-2*z[0]*z[1]/(z[0]**2+z[1]**2)
  line=dict(id=[0,9,18][k],minimum=lo,counts=counts,cos=str(cos))
  report("REPORT",**line);records.append(line)
+ assert max(counts[1:4])==0
  if k==0:assert cos<A('.40')
 out=json.dumps(records).encode()
 Path('waist-signs.json').write_bytes(out)
