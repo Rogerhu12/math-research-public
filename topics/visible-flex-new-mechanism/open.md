@@ -37,6 +37,8 @@
 
 [短弦增长与大位窗](results/R940-a-short-chord-growth-bound-and-a-425-millionths-position-window-through-the-whole-motion.md)。整时距106基面≤.001764、曲率半径≥b即真管≥b（.298645≤b≤.30）。保三镜，若b=.29866、初≤.000080且末≤.000425则两宏量同刻。
 
+[定中姿全时真位](results/R940-full-motion-at-a-fixed-realized-middle-after-a-cartesian-correction-of-the-old-positions.md)。12240对全证H₀<111、H₁<111.127073 ppm，管.29869，材>.30018D且同刻像正。
+
 [真实中姿换靶](results/R940-a-physical-change-of-the-middle-turn-with-a-full-bridge-under-0-128-ppm.md)。改位<.595微量、桥<.127058 ppm，消短正弧门。取末钟1/128真过渡，保74.75及管.299；另原40区换后整族对固定新真靶<120.127074 ppm、管.298749。
 
 [显式双帽六喷](results/R940-explicit-closed-caps-and-both-flat-poles-in-a-large-three-mirror-motion.md)。α=.15全负腰加非脐真圆度量极盘，整时管.287、D₀<2.724、同刻材>.336D与像正，可保极盘光滑化，余帽未共靶。

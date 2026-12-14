@@ -238,3 +238,5 @@
 
 - 2026-12-14 22:51:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 D D231旧帽首姿实改.000692，训练96.02、复网239.95ppm仍超焦。D232全腰正率与双号焦余并加密，使用 /.github/workflows/angular-projection-at-seventeen-spheres.yml 复算。
 - 2026-12-14 22:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 更新physical-parallels工作流与[计算源](scripts/r940_simultaneous_updates_of_both_exchange_faces_of_the_macroscopic_cartesian_pair.py)，同时开奇偶两空间，以对换脚二次余量做充分上界并真谱筛选，检查双端瓶颈。
+
+- 2026-12-14 22:53:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 D D218 49397544020 真实中姿固定比较的整族区间核验回，全钟H₁上界由120.127074降为111.127073 ppm。继续真腰与全帽大移。 results/R940-full-motion-at-a-fixed-realized-middle-after-a-cartesian-correction-of-the-old-positions.md。
