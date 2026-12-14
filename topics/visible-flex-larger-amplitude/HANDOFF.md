@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 326a1e62b81962b7797ded0b42854b4bbaa97bc8
+Latest README comparison: 7b69db776dad43149ae5d6cb0c7b24fe2d621dc9
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: 326a1e62b81962b7797ded0b42854b4bbaa97bc8
 
 ## 最近结论
 
-[R4164](results/R4164-finite-angular-refinement-of-actual-graph-fields.md) 新材料场用有限Fourier公式实现，全域实际价差<4e-9 ppb；新增频率对实际映射非零。
+[R4208](results/R4208-specified-averaging-radius-and-physical-clock-jumps.md) 统一平均半径2^-96的C²实现保新物理钟折点、径向和有限角频。

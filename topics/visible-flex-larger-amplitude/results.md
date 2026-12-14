@@ -355,3 +355,5 @@
 - [R4124](results/R4124-physical-map-uses-the-refined-coordinates.md) 非零混合跳跃证真实物面使用新增径向、角向与时间坐标。
 
 - [R4164](results/R4164-finite-angular-refinement-of-actual-graph-fields.md) 新材料场用有限Fourier公式实现，全域实际价差<4e-9 ppb；新增频率对实际映射非零。
+
+- [R4208](results/R4208-specified-averaging-radius-and-physical-clock-jumps.md) 统一平均半径2^-96的C²实现保新物理钟折点、径向和有限角频。
