@@ -189,3 +189,5 @@
 - [R3552](results/R3552-twenty-three-cubic-updates-on-the-full-pressure-motion.md) 同一完整压力初面在二十三弧加入实际三次位移，逐项保嵌入、reach、位移及所有冻结接缝。
 
 - [R4083](results/R4083-simultaneous-material-witnesses-on-the-original-b-sequence.md) 在原 B 初面上统一选定旧见证与新增钟的实现，保十七次真降并给该固定选择 M>.41687 ppb；非任意旧平滑选择的下界升级。
+
+- [R3979](results/R3979-finer-waist-cells-on-the-original-reference.md) 原 B 同一初面、度量与时间范围上的新非均匀径向场全域通过，.41411<M<.415905<.41687，成为第十八次严格全程下降；全部既有准确弧、指定点与网格输出保留。
