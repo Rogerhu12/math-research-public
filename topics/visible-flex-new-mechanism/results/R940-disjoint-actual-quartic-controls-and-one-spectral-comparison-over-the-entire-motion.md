@@ -166,3 +166,26 @@ $$
 Adding and using their sum $2eZ$ proves the claim. If $a<1$, any tested form with lower and upper generalized eigenvalue bounds $l,u$ relative to $Z$ has bounds $l/(1+a),u/(1-a)$ relative to the exact fixed $g$, for $0\le l\le u$.
 
 The [evaluation program](../scripts/r940_fix_the_log_determinant_center_of_the_quarter_clocks_on_the_eleven_region_quartic_motion.py) uses floating point Newton steps. A certified use of the last bound requires enclosing the slacks and derivatives. Later changes in the physical positions, angle or time resolution leave the defining 570 reference forms unchanged. The margin proved above concerns the selected poses. The earlier full 74.75 ppm comparison uses $H$, and its full time guarantee does not automatically transfer to this $g$.
+
+### Enclosures on the same physical motion at three labels
+
+**Proved by interval computation.** Use the left angle panel $j$ and its normalized argument $x\in[-1,1]$, radial cell $k$ and its Bernstein argument $t\in[0,1]$. For the reference with eleven changes and the exact $g$ of the preceding section, the maxima over all times and tangent directions at these individual labels lie in the following intervals. The maxima over just the 570 defining times lie in the same respective intervals.
+
+| $j$ | $k$ | $x$ | $t$ | Maximum, ppm | Bound on the decrement | Time leaves |
+|---:|---:|---:|---:|---:|---:|---:|
+| 6 | 50 | $-1/5$ | $1/12$ | $(74.95313350,74.95313375)$ | $1.593\cdot10^{-9}$ | 142 |
+| 93 | 60 | $3/5$ | $1/4$ | $(74.96127702,74.96127710)$ | $4.835\cdot10^{-10}$ | 143 |
+| 30 | 50 | $3/5$ | $1/2$ | $(74.94387575,74.94387600)$ | $1.645\cdot10^{-9}$ | 144 |
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/44ba765c8d4b4f70e4bd79e311f85f500fa8a88c/topics/visible-flex-new-mechanism/scripts/r940_enclose_one_fixed_intrinsic_center_and_the_full_intervening_physical_links_at_three_material_labels.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/44ba765c8d4b4f70e4bd79e311f85f500fa8a88c/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49371866380](https://github.com/Rogerhu12/math-research-public/actions/runs/49371866380), job 151946560595. Archive 16800161597 SHA-256 4dc1d1b9d2cc286ec9ee5383a035643ee40c8a79df764ba16bbc2d465662821b. The fixed-clock.json SHA-256 is a1db0dbd22d4385f3bbc6536239ef092205a86857a31dd49439453adf080e571.
+
+All three paired cells are disjoint from the eleven rectangles. The program reconstructs the base positions and the 285 quartic controls exactly as in the full certificate. At the reflected panel $239-j$ it reverses the angular argument and the angular derivative sign. It evaluates each of the two derivative columns in the common material frame at the specified arguments. The initial Gram is reduced to the identity by a single triangular change of basis at that label, kept at all times. For derivative control matrices $J_i$ on a quartic link the degree-eight controls of its Gram are
+$$
+ B_k=\sum_{i+j=k}\frac{\binom4i\binom4j}{\binom8k}
+ \frac{J_i^T J_j+J_j^T J_i}{2}.
+$$
+Evaluating these polynomials at the specified quarter clocks, including both copies of the center, gives the 570 matrices of the fixed comparison.
+
+The floating point optimizer proposes the three independent entries of $10^6(Z-I)$ rounded to decimal rationals. In these variables all 1140 matrix slacks scaled by $10^6$ are verified positive definite and strictly below $200I$. Each Hessian contribution to $-D^2L$ is at least $(1-e)^2/200^2$ times the identity in the three variables, since the symmetric Frobenius norm dominates their Euclidean norm. Thus $200\|DL\|_1/((1-e)\sqrt{1140})$ bounds the decrement. Interval evaluation gives the bounds in the table and the preceding estimate gives $-aZ\preceq g-Z\preceq aZ$.
+
+For any tested symmetric form $X$ the spectral error $p$ relative to $Z$ is the maximum absolute eigenvalue of $Z^{-1}(X-Z)$. This is $(|\operatorname{tr}|+\sqrt{\operatorname{tr}^2-4\det})/2$ for that matrix. The error relative to $g$ lies between $(p-a)/(1+a)$ and $(p+a)/(1-a)$ by testing individual directions. The lower bounds use actual times. For the upper bounds subdivision uses the convex combination of the Gram controls on each time leaf, so a common upper bound for all its controls covers every intervening time. In these three cases at most two additional leaves beyond the 142 original links suffice. There is no inference from these point checks to a spatial neighborhood.

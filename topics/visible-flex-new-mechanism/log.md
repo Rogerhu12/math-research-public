@@ -243,3 +243,4 @@
 
 - 固定570姿中心的旧40步求值未收敛到规定精度；根作业49371919114限定为试值Z上的实际首姿修正，等待同一中心定义的精确求值替换，不把固定数组或函数名当成固定真g收敛。
 - 2026-12-14 19:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_control_all_slacks_of_the_fixed_quarter_clock_center_before_recomputing_the_integer_shapes.py)。原40步试值在少数足未达到真正570中心，改为逐次所有正余相对特征值约束，以梯度给减量上界代理。口径不变，复算72结。
+- 2026-12-14 19:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [三足全时]( results/R940-disjoint-actual-quartic-controls-and-one-spectral-comparison-over-the-entire-motion.md#enclosures-on-the-same-physical-motion-at-three-labels)。固定570靶的三处真峰74.95313、74.96128、74.94388 ppm；Arb牛顿减量上界各<1.645e−9。继续查径结点两侧曲率及全域真实修正。
