@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：bea50c20487409baa7944b87c836d00defc6ef9d
+最近读过的提交：2a4a768eff972ab513b4baffb6efca203dd9519a
 
 **主目标未完成。** 须一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。$E_{225}:y^2=x^3+225$ 代数及解析秩二。89主部零（R1516），17/29/41有限（R1568）；有限计算不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链和完整证明。
 
@@ -66,10 +66,10 @@ R4119/4131普通处同符号有理平方根仍缺无穷半阶1。R4107整数、R
 
 ## 新增数学结论
 
-### R4344：The primitive depth-two Rankin trace of the actual Rubin high angle and its unit companion has a single integral outer norm shell
-
-真实相邻CM权g=θ(D^r)、h=θ(D^{r−1}barακ_p^i)的Rankin展开给原补偿高角及单位低角，h在p为导子2的超尖型。原始权一核严格为E_{Np²}=[pE_N(p²z)+E_N(pz)]/(p+1)，浅项先迹零，故整个中心Dirichlet和精确等于p/(p+1)乘指定g与深度二迹W的Petersson值。完整Weil迹含p²+p陪集，外壳为p^{-1}ξ(X)，内壳为p^{-1}Σ_{Nv=−d^{-1}}ξ(x+d barv y)；p^rW整且模p全行只读NX+dNY=p²n的双本原外壳，真角权barX^r/X。仍须指定g投影及算术周期的估值，单一系数非零不足。[完整证明](results/R4344-the-primitive-depth-two-rankin-trace-of-the-actual-rubin-high-angle-and-its-unit-companion-has-a-single-integral-outer-norm-shell.md)。
-
 ### R4348：The actual inert Rubin quotient is one common old Betti functional on two entirely good-level Hecke rows at every precision
 
 在同一真实旧层、同一g和同一Petersson/Betti原始整泛函ℓ_g上，原Rubin值的估值精确为ℓ_g(p^rWν)与ℓ_g(p^rWη)估值之差，全部坏因子与两单位低角的实际周期均已校准。任j≤r−1位整行化为−U_{p²}(θ(D^l barα)E_N)，M=(p−1)rt、l=r−1+M、t≡1 mod3、p^{j−1}|t；更深位有精确双theta内壳，所有右端均素于p旧水平且U_{p²}可换该权T_p²。模p又为U²(θ(D^{r+1}α)θ^{p−2}E_N)。高权展开不擅换低权原泛函，参考深度与四个额外p因子的独立排除仍缺。[完整证明](results/R4348-the-actual-inert-rubin-quotient-is-one-common-old-betti-functional-on-two-entirely-good-level-hecke-rows-at-every-precision.md)。
+
+### R4147：A uniform real phase and an everywhere integral signed slope with a two-fifths bad-order bound on the original inert Fermat spectra
+
+逐真网点的J相位在全部无穷权相同，ι(Aν)=cνAν，完整Hermitian式成为真平方。指定带号线性读数Sν=Aν′(0)+H_pAν(0)，其实际周期权为p^{(p+1)/2}(−1)^{k−1}/k²。两原曲共同粗素数集上Sν非零，另标记精确单位且所有p位整；原位至少p整除，坏阶≥4由前四真平方系数强制v_pSν≥ceil((2p+1)/5)。固定三次相位后落Q(i,μ_{p+1}^+)，全分母exp(O(p))、house≤p^{p−1}exp(O(p))。未证两个原行的联合饱和指数或原选定处的严格上界。[完整证明](results/R4147-a-uniform-real-phase-and-an-everywhere-integral-signed-slope-with-a-two-fifths-bad-order-bound-on-the-original-inert-fermat-spectra.md)。
