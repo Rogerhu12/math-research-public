@@ -161,43 +161,35 @@ class Radial:
    result.append(sp.csr_matrix(P))
   return result
 def diag(v):return sp.diags(v,format='csr')
-def metric_profiles(ref,x,rho,second=False):
+def metric_profiles(ref,x,rho):
  inside=rho<0
  degrees=ref.cfg.get('extra_metric_degrees',[])
- H=np.zeros((len(x),4+len(degrees)));Hx=H.copy();Hxx=H.copy()
+ H=np.zeros((len(x),4+len(degrees)));Hx=H.copy()
  def step(z):
-  out=np.zeros_like(z);der=out.copy();sec=out.copy();out[z>=1]=1.
+  out=np.zeros_like(z);der=out.copy();out[z>=1]=1.
   mask=(z>0)&(z<1);q=z[mask]
   a=np.exp(-1/q);b=np.exp(-1/(1-q));s=a/(a+b)
-  D=q**-2+(1-q)**-2
-  out[mask]=s;der[mask]=s*(1-s)*D
-  sec[mask]=s*(1-s)*((1-2*s)*D*D-2/q**3+2/(1-q)**3)
-  return out,der,sec
+  out[mask]=s;der[mask]=s*(1-s)*(q**-2+(1-q)**-2)
+  return out,der
  xx=x[inside]
  for j,(center,width) in enumerate(ref.cfg['metric_profiles']):
   z=(xx-center)/width;mask=abs(z)<1;u=z[mask];value=np.exp(1-1/(1-u*u))
-  vals=np.zeros_like(xx);ders=vals.copy();secs=vals.copy();vals[mask]=value
-  lp=-2*u/(width*(1-u*u)**2)
-  lpp=-2*(1+3*u*u)/(width**2*(1-u*u)**3)
-  ders[mask]=value*lp;secs[mask]=value*(lp*lp+lpp)
-  H[inside,j]=vals;Hx[inside,j]=ders;Hxx[inside,j]=secs
- q,dq,ddq=step((xx-.95)/.4)
- H[inside,2]=1-q;Hx[inside,2]=-dq/.4;Hxx[inside,2]=-ddq/.4**2
- t=(ref.L-xx)/ref.cut;q,dq,ddq=step((t-1)/1.8)
+  vals=np.zeros_like(xx);ders=vals.copy();vals[mask]=value
+  ders[mask]=-2*u*value/(width*(1-u*u)**2)
+  H[inside,j]=vals;Hx[inside,j]=ders
+ q,dq=step((xx-.95)/.4);H[inside,2]=1-q;Hx[inside,2]=-dq/.4
+ t=(ref.L-xx)/ref.cut;q,dq=step((t-1)/1.8)
  H[inside,-1]=t*t*(1-q);Hx[inside,-1]=(-2*t*(1-q)+t*t*dq/1.8)/ref.cut
- Hxx[inside,-1]=(2*(1-q)-4*t*dq/1.8-t*t*ddq/1.8**2)/ref.cut**2
- H[~inside,-1]=rho[~inside]**2;Hx[~inside,-1]=-2*rho[~inside]/ref.cut;Hxx[~inside,-1]=2/ref.cut**2
+ H[~inside,-1]=rho[~inside]**2;Hx[~inside,-1]=-2*rho[~inside]/ref.cut
  center,width=ref.cfg['metric_profiles'][0];z=(xx-center)/width
  for j,degree in enumerate(degrees):
   assert isinstance(degree,int) and degree>=1
   coeff=np.zeros(degree+1);coeff[-1]=1.
   p=np.polynomial.chebyshev.chebval(z,coeff)
   dp=np.polynomial.chebyshev.chebval(z,np.polynomial.chebyshev.chebder(coeff))/width
-  ddp=np.polynomial.chebyshev.chebval(z,np.polynomial.chebyshev.chebder(coeff,2))/width**2
   H[inside,3+j]=H[inside,0]*p
   Hx[inside,3+j]=Hx[inside,0]*p+H[inside,0]*dp
-  Hxx[inside,3+j]=Hxx[inside,0]*p+2*Hx[inside,0]*dp+H[inside,0]*ddp
- return (H,Hx,Hxx) if second else (H,Hx)
+ return H,Hx
 
 def frozen_axis(ref,x,rho,fm):
  pars=np.array(fm['parameters']+[fm['h2']],dtype=float)
@@ -333,7 +325,7 @@ class GCSystem:
   maps={}
   for name,kind,dx,dt in [('A','a',0,0),('Ax','a',1,0),('At','a',0,1),
                          ('M','m',0,0),('Mx','m',1,0),('Mt','m',0,1),('N','n',0,0),('Nt','n',0,1),('Nx','n',1,0),('H','h',0,0)]:
-   if name=='Nx' and not any(cfg['regularization']) and not cfg.get('cofactor_gauss'):
+   if name=='Nx' and not any(cfg['regularization']):
     maps[name]=sp.csr_matrix((self.nsites,self.nv));continue
    blocks=[]
    for k,n,D,sl in self.fields:
@@ -522,7 +514,8 @@ class GCSystem:
  def solve(self,z,target,stage,out):
   direction=self.linear;current=float(self.control@z)
   window=self.cfg.get('amplitude_window',[target,target])
-  if self.cfg.get('free_amplitude') and window[0]<=current<=window[1]:self.e=current
+  if hasattr(self,'marker'):self.e=current
+  elif self.cfg.get('free_amplitude') and window[0]<=current<=window[1]:self.e=current
   else:self.e=target;z=z+(target-current)*direction
   damping=self.cfg['damping'];accepted=0
   cached_A=None;cached_dd=None;build_iteration=-100000;cached_reg=None;force_rebuild=False
@@ -531,7 +524,11 @@ class GCSystem:
    log('GC_ITER',stage=stage,iteration=it,stats=st,damping=damping,seconds=time.monotonic()-START,memory=memory())
    if self.cfg.get('max_seconds') and time.monotonic()-START>=self.cfg['max_seconds']:
     log('GC_CHUNK_LIMIT',stage=stage,iteration=it,seconds=time.monotonic()-START);break
-   if not self.valid(st) or st['peak']<self.cfg['tolerance']:break
+   mark=None;crow=None
+   if hasattr(self,'marker'):
+    mark,crow=self.marker.evaluate(z,True);st['material_chord']=mark;st['material_chord_target']=target
+    log('GC_MARKER_ITER',stage=stage,iteration=it,value=mark,target=target)
+   if not self.valid(st) or (st['peak']<self.cfg['tolerance'] and (mark is None or abs(mark-target)<self.cfg.get('marker_tolerance',1.e-8))):break
    nrow=len(r);J=J/np.sqrt(nrow);rr=r/np.sqrt(nrow)
    if len(cr):
     weight=np.sqrt(self.cfg['curvature_weight']/self.nsites)
@@ -547,11 +544,15 @@ class GCSystem:
    else:log('GC_NORMAL_REUSE',age=it-build_iteration)
    A=cached_A;dd=cached_dd;b=-(J.T@rr)
    del J,T,CJ;gc.collect()
-   oldmerit=float(rr@rr);ok=False
+   oldmerit=float(rr@rr)+(self.cfg.get('marker_weight',10.)*(mark-target)**2 if mark is not None else 0.);ok=False
    for trial in range(8):
     SS=sp.diags(1/np.sqrt(dd),format='csc')
     MM=(SS@(A+sp.diags(damping*dd,format='csc'))@SS).tocsc()
-    if self.cfg.get('free_amplitude'):step=SS@solve_normal(MM,SS@b,self.cfg.get('normal_solver'))
+    if crow is not None:
+     sol=SS@solve_normal(MM,SS@np.column_stack([b,crow]),self.cfg.get('normal_solver'))
+     denom=float(crow@sol[:,1]);assert denom>0
+     step=sol[:,0]+sol[:,1]*(target-mark-crow@sol[:,0])/denom
+    elif self.cfg.get('free_amplitude'):step=SS@solve_normal(MM,SS@b,self.cfg.get('normal_solver'))
     else:
      sol=SS@solve_normal(MM,SS@np.column_stack([b,self.control]),self.cfg.get('normal_solver'))
      step=sol[:,0]-sol[:,1]*(self.control@sol[:,0])/(self.control@sol[:,1])
@@ -561,6 +562,10 @@ class GCSystem:
      nr,ns,nc=self.values(zz)
      cc=np.maximum(np.maximum(abs(nc[-2]),abs(nc[-1]))-self.cfg['curvature_soft'],0.)
      merit=float(np.mean(nr*nr)+self.cfg['curvature_weight']*np.mean(cc*cc))
+     if mark is not None:
+      if not self.valid(ns):continue
+      nm=self.marker.evaluate(zz);merit+=self.cfg.get('marker_weight',10.)*(nm-target)**2
+      ns['material_chord']=nm;ns['material_chord_target']=target
      ceiling=max(self.cfg['curvature_ceiling'],st['curvature']*(1+1.e-10))
      if self.valid(ns) and ns['curvature']<=ceiling and merit<oldmerit*(1-1.e-6*frac):
       z=zz;ok=True;accepted+=1;damping=max(1.e-12,damping*.35)
@@ -572,6 +577,7 @@ class GCSystem:
     if not rebuild:force_rebuild=True;continue
     break
   res,st,cache=self.values(z)
+  if hasattr(self,'marker'):st['material_chord']=self.marker.evaluate(z);st['material_chord_target']=target
   path=out/('gc-state-%02d.npz'%stage)
   np.savez_compressed(path,z=z,u=self.full(z),linear=self.T0@self.linear,e=self.e,knots=self.knots,config=np.array(json.dumps(self.cfg)))
   sha=hashlib.sha256(path.read_bytes()).hexdigest()
@@ -603,136 +609,6 @@ class GCSystem:
    row=dict(equation=name,modes=[dict(mode=int(self.base_mode*j),peak=float(peak[j]),x=float(self.x[np.argmax(abs(coeff[:,j]))]),rho=float(self.rho[np.argmax(abs(coeff[:,j]))])) for j in order])
    rows.append(row)
   log('GC_RESIDUAL_MODES',stage=label,blocks=rows)
-
-def cofactor3(B):
- return np.stack((B[2],-B[1],B[0]))
-def symdot3(A,B):return A[0]*B[0]+2*A[1]*B[1]+A[2]*B[2]
-def determinant3(B):return B[0]*B[2]-B[1]*B[1]
-def calibrated_shape(B,K,Bx=None,Kx=None,Bt=None,Btt=None):
- C=cofactor3(B);d=determinant3(B);S=symdot3(B,B);E=K-d
- D=S*S+4*d*E
- with np.errstate(invalid='ignore',divide='ignore'):
-  root=np.sqrt(D);lam=2*E/(S+root);P=B+lam*C;CP=cofactor3(P)
-  den=symdot3(CP,C)
-  def derivative(V,Kv):
-   U=V+lam*cofactor3(V)
-   lv=(Kv-symdot3(CP,U))/den
-   return U+C*lv,lv
-  Px=None;Pt=None;Ptt=None
-  if Bx is not None:Px,_=derivative(Bx,Kx)
-  if Bt is not None:
-   Pt,lt=derivative(Bt,0.)
-   if Btt is not None:
-    V=Btt+lam*cofactor3(Btt)+2*lt*cofactor3(Bt)
-    ltt=-(symdot3(CP,V)+2*determinant3(Pt))/den
-    Ptt=V+C*ltt
- return P,Px,Pt,Ptt
-
-BasicGCSystem=GCSystem
-class CofactorGCSystem(BasicGCSystem):
- def __init__(self,cfg,ref,knots,check=False):
-  assert (cfg.get('dynamic_free_axis') or cfg.get('axisymmetric_metric_base')) and not cfg.get('rational_gauss')
-  assert not cfg.get('material_marker'), 'the marker derivative must include the calibrated shape'
-  super().__init__(cfg,ref,knots,check)
-  gg=ref.geometry(self.x,self.rho);t=gg['t'];alpha,ap,app=ref.angle(t)
-  H,Hx,Hxx=metric_profiles(ref,self.x,self.rho,True)
-  w=np.divide(gg['rx'],gg['r'],out=np.zeros(self.nr),where=gg['r']>0)
-  wx=np.divide(gg['rxx'],gg['r'],out=np.zeros(self.nr),where=gg['r']>0)-w*w
-  kxlin=wx[:,None]*Hx+w[:,None]*Hxx
-  polar=self.rho>=0
-  Rt=np.zeros(self.nr);large=t>=1.e-5
-  Rt[large]=(gg['cos'][large]-gg['R'][large])/t[large]
-  small=~large;tt=t[small];kap=ref.kappa
-  Rt[small]=-kap*kap*tt/3+4*(-kap*ref.a3+kap**4/24)*tt**3/5
-  kxlin[polar]=0.
-  kxlin[polar,-1]=2/ref.cut**2*(np.sin(alpha[polar])*ap[polar]/gg['R'][polar]+gg['cos'][polar]*Rt[polar]/gg['R'][polar]**2)
-  self.K0x=np.repeat(gg['arx']*ap-gg['ar']*app,self.na)
-  def metricmap(V):
-   rows=np.repeat(np.arange(self.nr),len(self.metric_free)+1)
-   cols=np.tile(self.metric_free+[self.hi],self.nr)
-   X=sp.csr_matrix((V.ravel(),(rows,cols)),shape=(self.nr,self.nv))
-   return sp.kron(X,sp.csr_matrix(np.ones((self.na,1))),format='csr')
-  self.HX=metricmap(Hx);self.KXL=metricmap(kxlin)
-  Nx=app*gg['A']/gg['ar']-ap*gg['Ax']/gg['ar']+ap*gg['A']*gg['arx']/gg['ar']**2
-  desired=np.repeat(Nx,self.na)*np.tile(np.cos(self.base_mode*self.theta),self.nr)
-  self.defects['Nx']=desired-self.maps['Nx']@(self.T0@self.linear)
-  self.cof_rr=np.divide(self.v*self.v,self.r*self.r,out=np.zeros(self.nsites),where=self.r>0)
-  self.cof_w=np.divide(self.v,self.r,out=np.zeros(self.nsites),where=self.r>0)
-  self.cof_origin=self.r==0
-
- def pointwise(self,U):
-  ac,m,nc,axc,mx,nxc,at,mt,nt,h,K,Kx=U
-  a2=self.ar*self.ar-self.cof_rr*np.expm1(-2*h)
-  a2=np.where(self.cof_origin,K,a2)
-  with np.errstate(invalid='ignore',divide='ignore'):
-   ba=np.sqrt(a2);bn=K/ba;bax=-self.cof_w*(ba-bn)
-   bnx=(Kx-bn*bax)/ba
-   bax=np.where(self.cof_origin,0.,bax);bnx=np.where(self.cof_origin,0.,bnx)
-   B=np.stack((ba+ac,m,bn+nc))
-   Bx=np.stack((bax+axc,mx,bnx+nxc));Bt=np.stack((at,mt,nt))
-   P,Px,Pt,_=calibrated_shape(B,K,Bx,Kx,Bt)
-   speed=np.exp(h)
-   f0=self.r*Px[0]+self.v*(P[0]-P[2])-speed*Pt[1]
-   f1=self.r*Px[1]+2*self.v*P[1]-speed*Pt[2]
-  return np.concatenate((np.stack((f0,f1)),P),axis=0),Pt
-
- def values(self,z,jac=False):
-  if self.cfg.get('free_amplitude'):self.e=float(self.control@z)
-  if jac:u,T=self.full(z,True)
-  else:u=self.full(z)
-  P=self.maps;d=self.defects;e=self.e
-  names=['A','M','N','Ax','Mx','Nx','At','Mt','Nt']
-  U=[P[name]@u+e*d[name] for name in names]
-  h=P['H']@u;hx=self.HX@u;eh=np.exp(-2*h);kb=self.kr+self.KL@u;kxb=self.K0x+self.KXL@u
-  K=eh*kb;Kx=eh*(kxb-2*hx*kb)
-  U=np.stack(U+[h,K,Kx])
-  V,Pt=self.pointwise(U);a,m,n=V[2:]
-  gs=1/(1+self.ar*self.ar);f2=a*n-m*m-K
-  residual=np.r_[self.scale*V[0],self.scale*V[1],gs*f2]
-  disc=np.sqrt((a-n)**2+4*m*m);lp=(a+n+disc)/2;lm=(a+n-disc)/2
-  curv=np.maximum(abs(lp),abs(lm))
-  stats=dict(peak=float(abs(residual).max()),rms=float(np.sqrt(np.mean(residual**2))),
-             codazzi_peak=float(abs(residual[:2*self.nsites]).max()),gauss_peak=float(abs(gs*f2).max()),
-             amin=float(a.min()),curvature=float(curv.max()),hmax=float(abs(h).max()),
-             control=float(self.control@z),pole_mean=float(np.sqrt(1/self.ref.q**2+2*self.ref.C**2*u[self.hi])+u[self.a0]),
-             pole_anisotropy=float(z[self.nu]) if self.base_mode==2 else 0.,leading_mode_coefficient=float(z[self.nu]),
-             polar_metric_parameter=float(u[self.hi]),metric_parameters=[float(u[j]) for j in self.metric_free],
-             cofactor_gauss=True,axis_min_squared=float(np.nanmin(self.ar*self.ar-self.cof_rr*np.expm1(-2*h))))
-  cache=(a,m,n,Pt[0],Pt[1],Pt[2],h,K,lp,lm)
-  if not jac:return residual,stats,cache
-  DK=diag(eh)@(self.KL-2*diag(kb)@P['H'])
-  DKx=diag(eh)@(self.KXL-2*diag(kb)@self.HX-2*diag(hx)@self.KL-2*diag(kxb-2*hx*kb)@P['H'])
-  inputmaps=[P[name] for name in names]+[P['H'],DK,DKx]
-  coeff=np.empty((5,len(U),self.nsites));eps=1.e-30
-  for j in range(len(U)):
-   pert=U.astype(complex);pert[j]+=1j*eps
-   coeff[:,j]=np.imag(self.pointwise(pert)[0])/eps
-  del pert
-  derivatives=[]
-  for b in range(5 if np.any(curv>self.cfg['curvature_soft']) else 2):
-   row=sp.csr_matrix((self.nsites,self.nv))
-   for j,mat in enumerate(inputmaps):
-    if mat.nnz:row=row+diag(coeff[b,j])@mat
-   row=row@T
-   if self.cfg.get('free_amplitude'):
-    de=sum(coeff[b,j]*d[name] for j,name in enumerate(names))
-    row=row+sp.csr_matrix(de[:,None])@sp.csr_matrix(self.control[None,:])
-   derivatives.append(row)
-  del coeff,inputmaps,DK,DKx,U
-  J=sp.vstack([diag(self.scale)@derivatives[0],diag(self.scale)@derivatives[1],sp.csr_matrix((self.nsites,self.nz))],format='csr')
-  active=curv>self.cfg['curvature_soft']
-  if active.any():
-   ia=np.flatnonzero(active);choose=abs(lp[ia])>=abs(lm[ia]);lam=np.where(choose,lp[ia],lm[ia])
-   diff=a[ia]-n[ia];dd=np.maximum(np.sqrt(diff*diff+4*m[ia]*m[ia]),1.e-14);sign=np.where(choose,1.,-1.)
-   u2=(1+sign*diff/dd)/2;v2=1-u2;uv=sign*m[ia]/dd
-   CJ=diag(np.sign(lam))@(diag(u2)@derivatives[2][ia]+2*diag(uv)@derivatives[3][ia]+diag(v2)@derivatives[4][ia])
-   cr=abs(lam)-self.cfg['curvature_soft']
-  else:CJ=sp.csr_matrix((0,self.nz));cr=np.zeros(0)
-  return residual,stats,cache,J,T,CJ,cr
-
-def GCSystem(cfg,ref,knots,check=False):
- return CofactorGCSystem(cfg,ref,knots,check) if cfg.get('cofactor_gauss') else BasicGCSystem(cfg,ref,knots,check)
-
 
 class FrameRecovery:
  def __init__(self,system,z,ntheta):
@@ -803,10 +679,6 @@ class FrameRecovery:
     m+=val*np.sin(w*th);mt+=w*val*np.cos(w*th);mtt-=w*w*val*np.sin(w*th)
    elif kind=='n':
     nn+=val*np.cos(w*th);nt-=w*val*np.sin(w*th);ntt-=w*w*val*np.cos(w*th)
-  if self.sys.cfg.get('cofactor_gauss'):
-   K=kr if self.sys.axis_base or self.sys.dynamic_free_axis else np.exp(-2*h)*(kr+KL)
-   P,_,Pt,Ptt=calibrated_shape(np.stack((a,m,nn)),K,Bt=np.stack((at,mt,nt)),Btt=np.stack((att,mtt,ntt)))
-   a,m,nn=P;mt=Pt[1];nt=Pt[2];mtt=Ptt[1];ntt=Ptt[2]
   return a,m,nn,mt,nt,mtt,ntt,r,speed,speedp
  def rhs(self,t,Y,pole):
   Z=Y.reshape(3,4,self.nt,3);out=np.zeros_like(Z)
@@ -862,13 +734,13 @@ class FrameRecovery:
   cfg=self.sys.cfg;ref=self.ref
   pgrid=np.unique(np.r_[0.,.0001,.001,.003,.01,np.linspace(.02,1.,cfg['recovery_pole'])])
   ps=solve_ivp(lambda t,y:self.rhs(t,y,True),[0.,1.],Z.ravel(),method='DOP853',
-      rtol=cfg['ode_rtol'],atol=cfg['ode_atol'],max_step=cfg.get('ode_max_polar',.025),t_eval=pgrid)
+      rtol=cfg['ode_rtol'],atol=cfg['ode_atol'],max_step=.025,t_eval=pgrid)
   assert ps.success
-  xgrid=np.unique(np.r_[np.linspace(0.,ref.X,cfg['recovery_radial']),self.sys.knots,
+  xgrid=np.unique(np.r_[np.linspace(0.,ref.X,cfg['recovery_radial']),self.sys.knots,cfg.get('recovery_extra_x',[]),
                          *[b+cfg['ramp']*np.linspace(-.6,.6,31) for b in ref.breaks]])[::-1]
   xgrid=xgrid[(xgrid>=0)&(xgrid<=ref.X)]
   xs=solve_ivp(lambda t,y:self.rhs(t,y,False),[ref.X,0.],ps.y[:,-1],method='DOP853',
-      rtol=cfg['ode_rtol'],atol=cfg['ode_atol'],max_step=cfg.get('ode_max_radial',.015),t_eval=xgrid)
+      rtol=cfg['ode_rtol'],atol=cfg['ode_atol'],max_step=.015,t_eval=xgrid)
   assert xs.success
   zp=ps.y.T.reshape(-1,3,4,self.nt,3);zx=xs.y.T.reshape(-1,3,4,self.nt,3)
   zcenter=float(np.mean(zx[-1,0,0,:,2]))
@@ -1005,35 +877,75 @@ def angular_spectrum(ref):
   rows.append(row);log('ANGULAR_SPECTRUM',**row)
  return rows
 
-def cofactor_algebra_gate():
- B=np.array([[0.,.7,1.2,1.],[.8,.2,-.3,.0],[-.5,-.4,1.7,.0]])
- K=determinant3(B)+np.array([.001,-.002,.003,-.004])
- V=np.array([[.3,-.2,.2,.4],[-.1,.4,.1,.3],[.2,.1,-.3,.2]])
- W=np.array([[-.2,.3,.1,-.1],[.2,.2,-.2,.1],[.1,-.2,.3,.2]])
- P,_,Pt,Ptt=calibrated_shape(B,K,Bt=V,Btt=W)
- ep=2.e-5
- plus=calibrated_shape(B+ep*V+.5*ep*ep*W,K)[0]
- minus=calibrated_shape(B-ep*V+.5*ep*ep*W,K)[0]
- first=float(abs((plus-minus)/(2*ep)-Pt).max())
- second=float(abs((plus+minus-2*P)/(ep*ep)-Ptt).max())
- gauss=float(abs(determinant3(P)-K).max())
- log('COFACTOR_ALGEBRA_GATE',gauss=gauss,first=first,second=second,zero_a=float(P[0,0]),parabolic_input=True)
- assert gauss<2.e-14 and first<2.e-8 and second<1.e-5
+
+class MeridianChord:
+ """An adjoint for actual radii on two mirror meridians, away from the closing collar."""
+ def __init__(self,system):
+  self.sys=system;self.cfg=system.cfg['material_marker'];ref=system.ref
+  assert system.dynamic_free_axis and system.base_mode==2
+  self.x=float(self.cfg['x']);assert system.cfg.get('waist_width',.3)<self.x<ref.X
+  self.end=ref.L-self.x;self.sign=float(self.cfg.get('sign',1.));self.last=None
+  breaks=np.unique(np.r_[0.,np.linspace(0.,ref.cut,25),ref.L-system.knots,self.end])
+  breaks=breaks[(breaks>=0)&(breaks<=self.end)];breaks=np.unique(np.r_[breaks,self.end])
+  nodes,weights=np.polynomial.legendre.leggauss(self.cfg.get('quadrature_order',12))
+  half=.5*np.diff(breaks);center=.5*(breaks[1:]+breaks[:-1])
+  self.t=(center[:,None]+half[:,None]*nodes).ravel();self.weights=(half[:,None]*weights).ravel()
+  pole=self.t<ref.cut;self.px=np.where(pole,0.,ref.L-self.t);self.rho=np.where(pole,self.t/ref.cut,-1.)
+  self.geom=ref.geometry(self.px,self.rho);N=len(self.t);blocks=[[],[]]
+  for kind,n,D,sl in system.fields:
+   P=D.evaluate(self.px,self.rho)[0] if kind=='n' else sp.csr_matrix((N,D.n))
+   blocks[0].append(P);blocks[1].append(P*((-1.)**n) if kind=='n' else P)
+  self.PN=[sp.hstack(b,format='csr') for b in blocks]
+  linear=system.T0@system.linear
+  self.dN=[self.geom['N']-self.PN[0]@linear,-self.geom['N']-self.PN[1]@linear]
+  H,Hx=metric_profiles(ref,self.px,self.rho);cols=system.metric_free+[system.hi]
+  def embed(v):
+   Q=sp.csr_matrix((v.ravel(),(np.repeat(np.arange(N),len(cols)),np.tile(cols,N))),shape=(N,system.nv))
+   Q.eliminate_zeros();return Q
+  self.PH=embed(H);self.PK=embed(Hx*(self.geom['rx']/self.geom['r'])[:,None])
+ def evaluate(self,z,jac=False):
+  system=self.sys;ref=system.ref;system.e=float(system.control@z)
+  if self.last is None or not np.array_equal(z,self.last['z']):
+   frame=FrameRecovery(system,z,2)
+   signs=np.array([1.,-1.])
+   def rhs(t,Y):
+    pole=t<ref.cut;coordinate=t/ref.cut if pole else ref.L-t
+    values,ar,kr,KL,h,r,s,sx=frame.scalar(coordinate,pole)
+    n=np.full(2,kr/ar)
+    for value,(kind,mode,D,sl) in zip(values,system.fields):
+     if kind=='n':n+=value*signs**mode
+    speed=np.exp(h)
+    return np.r_[speed*n,speed*np.cos(Y[:2]),speed*np.sin(Y[:2])]
+   sol=solve_ivp(rhs,[0.,self.end],np.zeros(6),method='DOP853',rtol=4.e-14,atol=3.e-16,max_step=.004,dense_output=True)
+   assert sol.success
+   end=sol.y[:,-1];self.last=dict(z=z.copy(),solution=sol,end=end,raw=float(end[2]-end[3]))
+  value=self.sign*self.last['raw']
+  if not jac:return value
+  u,T=system.full(z,True);h=np.asarray(self.PH@u);eh=np.exp(-2*h)
+  pars=u[system.metric_free+[system.hi]]
+  fm=dict(parameters=pars[:-1].tolist(),h2=float(pars[-1]))
+  ba,bn,ax,hh,kk=frozen_axis(ref,self.px,self.rho,fm)
+  kb=self.geom['K']+self.PK@u
+  DK=diag(eh)@(self.PK-2*diag(kb)@self.PH)
+  DA=diag(self.geom['rx']**2*eh/(self.geom['r']**2*ba))@self.PH
+  DN=diag(1/ba)@DK-diag(bn/ba)@DA
+  nn=np.column_stack([bn+P@u+system.e*d for P,d in zip(self.PN,self.dN)])
+  Y=self.last['solution'].sol(self.t);psi=Y[:2].T;Q=self.last['end'][None,4:6]-Y[4:6].T
+  speed=np.exp(h);wn=-self.weights[:,None]*speed[:,None]*Q
+  wh=self.weights[:,None]*speed[:,None]*(np.cos(psi)-nn*Q)
+  row=np.asarray((wh[:,0]-wh[:,1])@self.PH).ravel()
+  row+=np.asarray(wn[:,0]@(self.PN[0]+DN)-wn[:,1]@(self.PN[1]+DN)).ravel()
+  gradient=np.asarray(row@T).ravel()+(wn[:,0]@self.dN[0]-wn[:,1]@self.dN[1])*system.control
+  return value,self.sign*gradient
 
 def main():
  cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(parents=True,exist_ok=True)
- if cfg.get('cofactor_gauss'):cofactor_algebra_gate()
  ref=Reference(cfg)
  log('RESOURCE_LIMIT',physical_memory_mb=int(os.sysconf('SC_PAGE_SIZE')*os.sysconf('SC_PHYS_PAGES')/1048576),
      cgroup_memory=Path('/sys/fs/cgroup/memory.max').read_text().strip() if Path('/sys/fs/cgroup/memory.max').exists() else None)
  if cfg.get('spectrum'):angular_spectrum(ref)
  knots=np.unique(np.r_[np.linspace(0.,ref.X,cfg['radial_intervals']+1),
                       *[b+cfg['ramp']*np.linspace(-.5,.5,cfg.get('ramp_knots',13)) for b in ref.breaks],cfg.get('extra_radial_knots',[])])
- if cfg.get('preserve_restore_knots'):
-  rp=Path(cfg['restore']['input'])
-  assert hashlib.sha256(rp.read_bytes()).hexdigest()==cfg['restore']['sha']
-  with np.load(rp,allow_pickle=False) as rd:knots=np.unique(np.r_[knots,rd['knots']])
-  log('GC_PRESERVED_RADIAL',knots=len(knots))
  if cfg.get('refinement_ranges'):
   centers=.5*(knots[:-1]+knots[1:]);choose=np.zeros(len(centers),dtype=bool)
   for lo,hi in cfg['refinement_ranges']:choose|=(centers>=lo)&(centers<=hi)
@@ -1083,7 +995,38 @@ def main():
   err=float(abs((plus-minus)/(2*ep)-J@direction).max())
   log('GC_RESTORED_JACOBIAN',defect=err);assert err<2.e-6
   del J,T,CJ,rr,cache,plus,minus,direction;gc.collect()
- for stage,target in enumerate(cfg['amplitudes']):
+ if cfg.get('material_marker'):
+  sys0.marker=MeridianChord(sys0)
+  value,grad=sys0.marker.evaluate(z,True)
+  if cfg['material_marker'].get('auto_sign'):
+   sign=1. if sys0.marker.last['raw']>=0 else -1.;sys0.marker.sign=sign;cfg['material_marker']['sign']=sign
+   value,grad=sys0.marker.evaluate(z,True)
+  checks=[]
+  for kind in ['all','metric']:
+   direction=np.cos(.119*np.arange(sys0.nz)) if kind=='all' else np.zeros(sys0.nz)
+   if kind=='metric':
+    for j,column in enumerate(sys0.metric_free):direction[sys0.rev[column]]=np.sin(j+1)
+    direction[sys0.hparam]=.001
+   direction/=max(1.,float(abs(grad@direction)))
+   eps=1.e-5;plus=sys0.marker.evaluate(z+eps*direction);minus=sys0.marker.evaluate(z-eps*direction)
+   error=float(abs((plus-minus)/(2*eps)-grad@direction))
+   checks.append(dict(kind=kind,derivative=float(grad@direction),defect=error));assert error<3.e-6
+  sys0.marker.evaluate(z)
+  details=dict(value=value,sign=sys0.marker.sign,x=sys0.marker.x,checks=checks,actual_radii=sys0.marker.last['end'][2:4].tolist(),amplitude=float(sys0.control@z))
+  check_frame=FrameRecovery(sys0,z,2).integrate(-3,out)
+  check_data=np.load(out/('gc-positions-%02d.npz'%-3),allow_pickle=False)
+  ix=int(np.argmin(abs(check_data['x']-sys0.marker.x)))
+  assert abs(check_data['x'][ix]-sys0.marker.x)<1.e-14
+  points=check_data['interior'][ix,0,0]
+  frame_value=float(sys0.marker.sign*(points[0,0]-points[-1,1]))
+  details['frame_value']=frame_value;details['frame_difference']=abs(frame_value-value)
+  assert details['frame_difference']<2.e-9
+  log('GC_MATERIAL_MARKER',**details)
+  if cfg.get('marker_diagnostic_only'):
+   path=out/'material-marker.json';path.write_text(json.dumps(details,indent=2))
+   log('GC_MARKER_COMPLETE',sha=hashlib.sha256(path.read_bytes()).hexdigest(),seconds=time.monotonic()-START,memory=memory());return
+ targets=cfg['marker_targets'] if hasattr(sys0,'marker') else cfg['amplitudes']
+ for stage,target in enumerate(targets):
   log('GC_START',stage=stage,target=target,seconds=time.monotonic()-START)
   z,stats,sha=sys0.solve(z,target,stage,out)
   recovered=FrameRecovery(sys0,z,cfg['recovery_angles']).integrate(stage,out)
@@ -1091,7 +1034,7 @@ def main():
   if cfg.get('max_seconds') and time.monotonic()-START>=cfg['max_seconds']:
    log('GC_CHUNK_LIMIT',stage=stage,seconds=time.monotonic()-START);break
   (out/'gc-report.json').write_text(json.dumps(reports,indent=2))
-  if stats['peak']>cfg['advance_tolerance'] or not sys0.valid(stats):
+  if stats['peak']>cfg['advance_tolerance'] or not sys0.valid(stats) or ('material_chord' in stats and abs(stats['material_chord']-target)>cfg.get('marker_tolerance',1.e-8)):
    log('GC_STOP',stage=stage,reason='finite collocation accuracy or polar admissibility limit')
    break
  final_e=float(sys0.e)
