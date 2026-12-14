@@ -31,3 +31,4 @@
 
 - 2026-12-14 20:55:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 原四实姿靶再叠两层、每层三尺度，24×1920独网首姿103.0921 ppm；受原短镜弧障碍，留作诊断。新H1全钟实位另算。
 - 2026-12-14 20:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_signed_curvature_at_the_axis_of_the_actual_symmetric_comparison_surface.py)。沿实际比较面腰镜，从坐标轴正切固定的首标出发，有向计价整条入射曲率与前后转角。与十一片原初姿相较，单独检查K正及K非零两种保号输入。
+- 2026-12-14 20:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](results/R940-the-order-of-two-overlapping-mirror-chords-with-a-common-curvature-profile.md#three-mirrors-in-the-eleven-region-motion)。双网对同一真H三镜有序弦转角筛，腰初姿位移诊断约.0007822，数值不作下界。
