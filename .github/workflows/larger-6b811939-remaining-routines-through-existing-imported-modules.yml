@@ -1,0 +1,126 @@
+name: Locate common routines through existing module imports
+on:
+  push:
+    branches: [larger-6b811939-physical-1049]
+    paths: ['.github/workflows/larger-6b811939-remaining-routines-through-existing-imported-modules.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  spherical:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0]
+      max-parallel: 2
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      WORD: '0'
+      SECTION: ${{ matrix.part }}
+      PART: waist
+      ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
+      LAST_READ: 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Partial pull, compare all three rules, and restore exact source
+        shell: bash
+        run: |
+          set -euo pipefail
+          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+          GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf '%s' "x-access-token:$GH_TOKEN" | base64 -w0)"
+          export GIT_CONFIG_VALUE_0
+          git clone --quiet --depth=32 --filter=blob:none --sparse --no-checkout "https://github.com/$GITHUB_REPOSITORY.git" source
+          python - <<'PY'
+          import hashlib,json,os,pathlib,subprocess
+          from base64 import b64decode
+          from urllib.request import Request,urlopen
+          def fetch(oid):
+              req=Request("https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/git/blobs/"+oid,
+                          headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              with urlopen(req,timeout=60) as f: obj=json.load(f)
+              assert 0<obj["size"]<100000,(oid,obj["size"])
+              raw=b64decode(obj["content"])
+              assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==oid
+              return raw
+          rules={"README.md":"6ca87415936647a893e6ea85735f96498077e27f","topics/visible-flex-larger-amplitude/README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          rules["README.md"]="aaab1fabd751117ca136844e2163e6442ee15917"
+          pathlib.Path("rules.json").write_text(json.dumps(rules))
+          pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
+          PY
+          python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
+          import json
+          for path in json.load(open("rules.json")): print("/"+path)
+          PY
+          git -C source checkout --quiet main
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin "$(cat old-read)"
+          cat > read_rules.py <<'PY'
+          import datetime,json,pathlib,subprocess
+          def git(*a): return subprocess.check_output(["git","-C","source",*a],text=True).strip()
+          old=pathlib.Path("old-read").read_text().strip()
+          git("pull","--quiet","--rebase","origin","main")
+          new=git("rev-parse","HEAD")
+          rules=json.load(open("rules.json"))
+          for path,expected in rules.items():
+              actual=git("rev-parse",new+":"+path)
+              diff=git("diff",old,new,"--",path)
+              if diff: print(diff,flush=True)
+              assert actual==git("rev-parse",old+":"+path) and actual.startswith(expected),(path,actual,expected)
+          print("native-read",datetime.datetime.now(datetime.UTC).isoformat(),new,"three-rule-comparison",flush=True)
+          pathlib.Path("old-read").write_text(new+"\n")
+          PY
+          python read_rules.py
+          python - <<'PY'
+          import json,os,re,subprocess,urllib.request
+          folder='topics/visible-flex-larger-amplitude'
+          def git(*a):return subprocess.check_output(['git','-C','source',*a],text=True).strip()
+          rev=git('rev-parse','HEAD')
+          tree=git('rev-parse',rev+':'+folder)
+          import collections,hashlib,pathlib
+          rows=git("ls-tree","-r","--name-only","HEAD","--",folder+"/scripts/").splitlines()
+          paths=[s for s in rows if s.endswith('.py') and not re.search(r'provenance|metadata|retention|receipt|manifest|delivery|archive|replay|recover|identity|ready|workflow|submit|transfer|prepare|history|claim|install|upload|hash|source|return|closeout|resume_202611[12][0-6]/',s,re.I)]
+          print('INVENTORY',len(paths),collections.Counter(pathlib.Path(p).parent.name for p in paths),flush=True)
+          assert 0<len(paths)<5000
+          subprocess.run(['git','-C','source','checkout','--ignore-skip-worktree-bits','HEAD','--',*paths],check=True)
+          own={s[len(folder)+9:]:(pathlib.Path("source")/s).read_text() for s in paths}
+          import ast
+          versioned=set()
+          for name,x in own.items():
+              if re.search(r'__file__|sha256|git rev|sys\.path|importlib|subprocess|webhook|secret|os\.environ',x):versioned.add(name)
+          separate=collections.defaultdict(list);imports={}
+          for name,x in own.items():
+              try:body=ast.parse(x).body
+              except SyntaxError:continue
+              imports[name]={f.name for stmt in body if isinstance(stmt,ast.Import) for f in stmt.names}|{stmt.module for stmt in body if isinstance(stmt,ast.ImportFrom) and stmt.module and stmt.level<=1}
+              for cl in body:
+                  if isinstance(cl,ast.ClassDef):parts=cl.body
+                  else:parts=[cl]
+                  for f in parts:
+                      if not isinstance(f,ast.FunctionDef) or f.end_lineno-f.lineno<8:continue
+                      if f.name=='main' or f.decorator_list or f.name.startswith(('fetch','get_file','download','read','load','retrieve')):continue
+                      code=ast.get_source_segment(x,f)
+                      if re.search(r'__class__|super\(|__file__|exec\(|importlib|import |sys\.',code):continue
+                      label=f.name if f is cl else cl.name+'.'+f.name
+                      f.name='routine'
+                      tag=hashlib.sha256(ast.dump(f).encode()).hexdigest()
+                      separate[(str(pathlib.Path(name).parent),tag)].append((name,label,len(code)))
+          used=collections.Counter()
+          for _,items in separate.items():
+              if len(items)<=1:continue
+              files=[p for p,n,c in items]
+              if len(set(files))!=len(files):continue
+              host=sorted(set.intersection(*(imports[p] for p in files)))
+              host=[n for n in host if str(pathlib.Path(files[0]).parent/(n+'.py')) in own]
+              host=tuple(host)
+              group=(tuple(sorted(files)),host)
+              used[group]+=sum(u[2] for u in items)-max(u[2] for u in items)
+          for (names,host),amount in used.most_common(200):
+              if amount<750:continue
+              print("MATCHED_METHODS",amount,pathlib.Path(names[0]).parent,'+'.join(pathlib.Path(i).stem for i in names),','.join(host) or '-',flush=True)
+          PY

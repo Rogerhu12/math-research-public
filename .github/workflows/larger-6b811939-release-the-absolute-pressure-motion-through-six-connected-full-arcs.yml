@@ -1357,10 +1357,10 @@ jobs:
                       L,R=perturb(fixed[t]),perturb(answer[t])
                       chord=[]
                       for v in np.arange(17)/16.:
-                          Z=(1.-v)*Y+v*G
-                          before=O.residual(Z)*1.e9;before[:,:,1]/=np.sqrt(2.)
+                          LiveChord=(1.-v)*Y+v*G
+                          before=O.residual(LiveChord)*1.e9;before[:,:,1]/=np.sqrt(2.)
                           outside=float(sf.peak(before[m:].reshape(-1,3)).max())
-                          chord.append([float(v),outside,address(gram(W@(Z[:m,:,1:3]+1.e-9*((1.-v)*L+v*R))))])
+                          chord.append([float(v),outside,address(gram(W@(LiveChord[:m,:,1:3]+1.e-9*((1.-v)*L+v*R))))])
                       print('DIRECT_JOIN',t,max(r[1] for r in chord),max(chord,key=lambda r:r[2][0]),flush=True)
                   return out
               alltimes=np.arange(chosen[0]*8,(chosen[-1]+1)*8+1)/8.
