@@ -208,3 +208,4 @@
 
 - 2026-12-14 22:10:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 对全角连续腰率4个卷积半宽和4个真实横宽，在同H₁上实测旧帽实际过渡的余剪切和曲率。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
 - 2026-12-14 22:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-cap-refinement-with-the-exact-positive-waist-tensor-held-fixed.md#first-continuous-motion-with-the-seventh-position-frozen)。同一实中姿全钟72独立位置接盘，复网141.375 ppm，55.25时刻焦1.017862未过，加独立中间改位。
+- 2026-12-14 22:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_the_whole_positive_turn_motion_at_the_unchanged_center_with_independent_quarter_cap_corrections.py)。同一中心和同一角速，加密到285个独立钟系数，任采样主率超.99892处强制更新，复核全段第八和十二分时。
