@@ -414,3 +414,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 12:01:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 完整恢复.042，并对独立基本模峰所在[1.37,1.44]加径向结点，先闭未完成幅再续宏幅。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 12:02:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 [固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同g实际约.000043 ppm，径向加密降GC但未降实际Gram，须改实际误差控制。自由g九剖面幅.04实际.21028 ppm；96频局部场幅.039为.10525 ppm，均从下一幅续，九轮廓与真实弦控制并行。大幅、真像及全时仍缺；整族77.64 ppm见C节。
+
+- 2026-12-14 12:02:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 保留96频和所有紧支角向场，从已过实际1ppm的.039续.040；逐步保留实际腰二喷增长记录。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
