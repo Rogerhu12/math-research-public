@@ -11,11 +11,13 @@ $$
 
 R3740、3744、3748、3752、3756–64 已将三条七幂塔的整个通常群在一个固定层以上的稳定性扩展到两型素数；例外至 $X$ 为 $O(\sqrt X)$。仍缺平凡角。R3768 在原双升层的反圆分深角得到单一可除线，不能由此排除原曲线的可除类。
 
-R3325、3329 对[原二阶符号的完整分布](notes/2026-12-14-a-uniform-total-variation-rate-for-the-complete-original-symbol-law-with-no-bound-on-the-primary-lengths.md)给一致全变差速度 $(\log\log X)^{3/2}/\sqrt{\log X}$，不需约束任何 $t_p$；可在增长的精度上隔离第一不变因子恰为 $n$ 及任意除点图样。此误差仍不证明有限主部素数支撑无限。
+R3325、3329 对[原二阶符号的完整分布](notes/2026-12-14-a-uniform-total-variation-rate-for-the-complete-original-symbol-law-with-no-bound-on-the-primary-lengths.md)给一致全变差速度 $(\log\log X)^{3/2}/\sqrt{\log X}$，不需约束任何 $t_p$。须独立证明有限主部素数支撑无限。
 
-R3788 在明确的 $89$ 处给原二阶符号的单位锚。R3800 的[真实二阶标架](notes/2026-12-14-all-cuspidal-length-two-chow-heegner-contractions-vanish-on-the-original-rank-two-curve-and-two-marked-fibers-recover-its-exact-determinant-frame.md)把模参数化两个有理点纤维的标记差准确送至原两方向的固定整数倍，cusp 收缩本身皆为扭。R3804、3808、3812、3816 将真 Kummer 数接到同一 CM theta 交比和 Bianchi 符号，并算出匹配整 $K_2$ 块的生成元及局部正规化。须识别实际模符号二阶系数对这个全局标架的非零有理系数，谱匹配尚未给链级比较。
+R3438、3450 的[两个固定秩零源](notes/2026-12-14-a-moving-addition-formula-for-the-two-rank-zero-cm-sources-and-the-complete-differential-product-module-of-the-original-rank-two-function.md)在真实旧极投影下给 $K(X-Y)G_{225}(z+Y)$，$K$ 是秩零 $E_{810000}$ 的固定加法核。R3844 在非实 CM 单位图 $(Z,\omega Z)$ 上用 $\det_{\mathbf Z}(x,\omega x)=Nx$ 精确重建完整原素导子模符号。R3442、3446 已给真正固定矩阵及原始二阶读数的整饱和格，尚须越过同一 $H_q$ 因子的重复。
 
-R3410、3414 对[固定有理点上的实际平移](notes/2026-12-14-every-fixed-rational-point-combination-that-cancels-the-mixed-frobenius-error-reduces-to-the-original-angle-and-the-cubical-miller-boundary-has-unit-constant-one.md)给全素非零及精确 Frobenius 周期，任意固定格点组合若消去全部误差则仍还原原点的旧角。完整 Miller 边界的常数为一，扣除后不会留下新系数。R3839–3863 使原临界值成为每层 Weber 整生成元的迹，并给真反比范数大量外分母及逐素射线限制，仍需从这些外部信息控制原研究位的迹。
+R3788 给 $89$ 处原二阶符号的单位锚。R3800 的真模参数纤维提供原两方向的固定整数倍。R3836、3840 把同一有理 Betti 周期化为两椭圆 Dedekind 因子和相对 Gersten 符号，绝对 étale Chern 在该无穷小特化为零。R3848 的真余维一边界保原两个有理点类仍可有任意大的 Kummer 群，须证明这些非无穷小路径与原点切导之间的整比较。固定解析比例尚未统一 $c_p$。
+
+R3867、3871 以指定 Weber 零读取原中心及原 $X^2$ 系数。R3883、3887、3891、3895、3899 算出原零与 Euler 删源零的非阿贝尔域、精确距离及互素局部分歧，这些结论在 $[X^2]C_p=0$ 时仍成立。已改查同一未平移源的跨素数四阶差分，须取得对原二阶系数的新约束。
 
 R3317、3321 对每个良素导子都取 $M_q$ 为 $q-1$ 去固定坏集，$J_q=M_q/\gcd(M_q,H_q)$。[惰性导子律](notes/2026-12-13-an-exact-law-for-the-untrimmed-tame-symbol-at-inert-conductors-and-an-identity-between-its-densities-and-those-at-fully-split-conductors.md) $\Pr(p^k\mid J_q)=(1+p^{-2})(1-p^{-5})^{-1}p^{-t_p-k}$，$t_p$ 为整个通常长度。已知 $J_q/\mathrm{rad}(J_q)$ 极限分布的支撑由且仅由有限主部素数生成。须证明该支撑不能有限生成。R3776、3780 表明，拟统一 $c_p$ 的定标一动机须包含原有理点的两个方向；有限列 Steinberg 辅助商及环类域上的除点均不能代替。
 
