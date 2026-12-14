@@ -1,33 +1,26 @@
-name: Check the corrected sixteen layer offsets and a material witness
+name: Enclose the remaining principal curvatures with separate angular Taylor jets
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_the_corrected_sixteen_layer_waist_turns_and_a_material_witness_at_one_eighth_of_a_revolution.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_the_last_sixteen_cells_of_the_physical_quartic_tube_on_both_sides_of_the_radial_knots.py'
   workflow_dispatch:
 permissions:
   contents: read
   actions: read
 jobs:
-  turns:
+  rolling_disk:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 155
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
-          ref: '5e520b72d99c135b98a11bd85e537f3fa5f49e06'
+          ref: '7d10aa45a61f4cafab77267db5e03f5d0b8532a3'
           fetch-depth: 1
           filter: blob:none
-          path: gram
-          persist-credentials: false
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
-        with:
-          ref: '2aa86456a8550fcd16de4db25cee884a2bc29048'
-          fetch-depth: 1
-          filter: blob:none
-          path: tube
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
@@ -38,42 +31,140 @@ jobs:
           ref: '${{ github.sha }}'
           fetch-depth: 1
           filter: blob:none
-          path: active
+          path: projection
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_the_corrected_sixteen_layer_waist_turns_and_a_material_witness_at_one_eighth_of_a_revolution.py
+            /topics/visible-flex-new-mechanism/scripts/r940_the_last_sixteen_cells_of_the_physical_quartic_tube_on_both_sides_of_the_radial_knots.py
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '5e520b72d99c135b98a11bd85e537f3fa5f49e06'
+          fetch-depth: 1
+          filter: blob:none
+          path: gram
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
       - run: |
-          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
-      - name: Restore the three exact data files
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 cvxopt==1.3.2 python-flint==0.8.0
+      - name: Restore the actual physical control field
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16600086573/zip" > parent.zip; then break; fi
+          done
+          echo 'fad7e5d01e0619bb986432f6276e5362b39d607fcd2115370d8d4a848a382ea7  parent.zip' | sha256sum -c -
           mkdir -p annulus
+          unzip -p parent.zip 'pivot-3.npz' > 'annulus/pivot-3.npz'
+          echo '3ad625aa350f0408b60da92c38245fff10f91a4bc0d835a37107c69ffc2c0f6a  annulus/pivot-3.npz' | sha256sum -c -
+          id=16711242844
           for delay in 0 10 30 90; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16602995023/zip" > five-0.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > previous.zip; then break; fi
           done
-          echo '9c3c7c1691024be582eb9a39143ac84eeab883ac36e9ce1fde05c12c5165da55  five-0.zip' | sha256sum -c -
-          unzip -p five-0.zip 'pivot-1.npz' > 'annulus/pivot-1.npz'
-          echo '5942790f92722618220befc2fcbd3d9fac09b523be2e8bd3d369476e1827768a  annulus/pivot-1.npz' | sha256sum -c -
+          echo '4c01bf4b344ceb826c7b5c63d1751fd197a0bc6f273eb92747e5989c9b941d24  previous.zip' | sha256sum -c -
+          unzip -p previous.zip 'local-0.npz' > 'annulus/local-0.npz'
+          printf '%s  %s\n' '3e7fce7fd1abb83c3065e37bf6e2cb962da859c702f15807d951c482894f5def' 'annulus/local-0.npz' | sha256sum -c -
           for delay in 0 10 30 90; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16693264218/zip" > five-1.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16728196373/zip" > inserts.zip; then break; fi
           done
-          echo 'e78a14a5646914ec71dbfbfd685e11c8b918650ad3c71596169b5345ff00be19  five-1.zip' | sha256sum -c -
-          unzip -p five-1.zip 'local-0.npz' > 'annulus/local-0.npz'
-          echo 'cf80568159958aa2f18aeebb2bb4ac0f736d21a25fe82d5809617f6c932f3858  annulus/local-0.npz' | sha256sum -c -
-      - name: Check actual angular signs with all sixteen additions
+          echo 'b268b4cb77e1db66f82f9a431da83017c2bffe8e5ada4c0da9b0ac02ccf7b71d  inserts.zip' | sha256sum -c -
+          unzip -p inserts.zip 'centers.npz' > centers.npz
+          echo 'd0bec19fb6bfd65a5d2e7aafb0ca20adecbf310afe9aaf84f5187e6c6f9da78c  centers.npz' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16728166876/zip" > principal.zip; then break; fi
+          done
+          echo '4b7cddabff3c142f31ce95794adddad781926a846ad9d30be0ee40eeb5253885  principal.zip' | sha256sum -c -
+          unzip -p principal.zip 'principal.npy' > principal.npy
+          echo '05bf3c4f742320d7b9108e1d5da51333f7177b740ec40f97802db4062b9a0b68  principal.npy' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16728906125/zip" > quarters.zip; then break; fi
+          done
+          echo '7c670a254e6dd70e73d56d4edb1602b8f2b38c3caa2a48d47ad6ff80439e86b0  quarters.zip' | sha256sum -c -
+          unzip -p quarters.zip 'quarters.npy' > quarters.npy
+          echo '00ccda230d9f7a4e04bb983ac7b1bccb5296a6fc575bdb308e56880ec3c79fbf  quarters.npy' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16728498764/zip" > trace.zip; then break; fi
+          done
+          echo 'a63045715e321031c38de3452aa4633d26b293014bc2fb10ff5ac6c4b99e20bf  trace.zip' | sha256sum -c -
+          unzip -p trace.zip 'quartic-traces.npz' > quartic-traces.npz
+          echo '5d3cbb7fb7b7b0fe1fce11bc70c07f9d9413713f6538901113506911f76920bf  quartic-traces.npz' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/FIRST_ID/zip" > all-intervals.zip; then break; fi
+          done
+          echo 'FIRST_ZIP  all-intervals.zip' | sha256sum -c -
+          unzip -p all-intervals.zip 'all-intervals.npz' > all-intervals.npz
+          echo 'FIRST_SHA  all-intervals.npz' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/SECOND_ID/zip" > endpoints.zip; then break; fi
+          done
+          echo 'SECOND_ZIP  endpoints.zip' | sha256sum -c -
+          unzip -p endpoints.zip 'endpoints.npz' > endpoints.npz
+          echo 'SECOND_SHA  endpoints.npz' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16732002722/zip" > physical-local-foci.zip; then break; fi
+          done
+          echo '865f94c7a2686ac9d0cfb9416ce2f49b0e1a7b5f82cd1395619ec5516579d8d2  physical-local-foci.zip' | sha256sum -c -
+          unzip -p physical-local-foci.zip 'physical-local-foci.npz' > physical-local-foci.npz
+          echo 'b28ec752e68f9e0544162985e8c9a0d1beb9dd1f1b4c3c7e63d70d2ea08d20e6  physical-local-foci.npz' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16733252382/zip" > incremental-local-foci.zip; then break; fi
+          done
+          echo 'e1c9b156574e70fcd4a0f225b943587aa4e533023b16330ef92b4c6da309035a  incremental-local-foci.zip' | sha256sum -c -
+          unzip -p incremental-local-foci.zip 'incremental-local-foci.npz' > incremental-local-foci.npz
+          echo '38793bb79b36b5401e52e3fc4016fab11c313fcd941a3c1b0e707cd036c1f6a9  incremental-local-foci.npz' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16733718814/zip" > corner-foci.zip; then break; fi
+          done
+          echo '7023d4c66b7fa1017b5ef3f957dff6589ea3eb3865030f1daf85b8029e047c05  corner-foci.zip' | sha256sum -c -
+          unzip -p corner-foci.zip 'corner-foci.npz' > corner-foci.npz
+          echo '03b8f48b2c7bb7ede535521aa3ede507ac3021100f08715319bf273958dbba55  corner-foci.npz' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16734447356/zip" > six-local-foci.zip; then break; fi
+          done
+          echo 'bc4b2eadd4fe94aeebc7553a47ed8c5eba989ac8aa33ad7b3d2ea989d56fb23a  six-local-foci.zip' | sha256sum -c -
+          unzip -p six-local-foci.zip 'six-local-foci.npz' > six-local-foci.npz
+          echo 'ea655421e7affd66b4b310bfc4375dff3032a3a7e5607d5527192801b3b14b3a  six-local-foci.npz' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16734013063/zip" > paired-foci.zip; then break; fi
+          done
+          echo 'f5673b9d881139a81dd6d43b0b175c98d414d5097f45e9eace54eea258234921  paired-foci.zip' | sha256sum -c -
+          unzip -p paired-foci.zip 'paired-foci.npz' > paired-foci.npz
+          echo '8428dcb3f650fea4f61cfd211508de9fdac491146a2e1c2a0ee2e8e397ee19a3  paired-foci.npz' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16740290357/zip" > initial.zip; then break; fi
+          done
+          echo '1a2fef123b79ab911c05b13851de098597fcc5d7c41e2f7e19ce737a732c31af  initial.zip' | sha256sum -c -
+          unzip -p initial.zip 'tube-ledger.json' > initial-ledger.json
+          echo '4c5af755bcfdb4fc8406fdac3f898e6ecc29f73515f044985eb708cf7dbbc03a  initial-ledger.json' | sha256sum -c -
+      - name: Combine the actual layers before testing both principal curvatures
         run: |
+          export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_the_last_sixteen_cells_of_the_physical_quartic_tube_on_both_sides_of_the_radial_knots.py
+          parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           cp gram/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py static_gram.py
-          export PYTHONPATH=$PWD
-          python active/topics/visible-flex-new-mechanism/scripts/r940_the_corrected_sixteen_layer_waist_turns_and_a_material_witness_at_one_eighth_of_a_revolution.py tube/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
+          export PYTHONPATH=$PWD:$PYTHONPATH
+          python "$program" "$parameters"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: waist-signs
-          path: waist-signs.json
+          name: tube-ledger
+          path: tube-ledger.json
           if-no-files-found: error
