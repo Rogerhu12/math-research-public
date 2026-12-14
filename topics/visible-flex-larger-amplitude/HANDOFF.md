@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: ceea53cfd25ca89cdd28f2dfd1237c594a47c120
+Latest README comparison: a90cace86a0847edcc22719a4f43605260f70f74
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: ceea53cfd25ca89cdd28f2dfd1237c594a47c120
 
 ## 最近结论
 
-[R4495](results/R4495-three-obstructing-native-poses-at-twenty-nine-over-forty-eight.md) 以640位定向Arb证29/48短弧的两个旧姿与新增姿各在固定材料点超过.01 ppb，故继续解放并修改内部姿态；严格区分实际重心插值与诊断模型。
+[R4503](results/R4503-positive-frequency-stencils-for-the-stored-full-shoulder.md) 正核模板与均方导数余项重估原R3979全肩；除旧11改条及新增17压力条外全域<.401195656 ppb。只改同一场的证价，不增下降层。

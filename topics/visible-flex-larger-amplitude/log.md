@@ -485,3 +485,5 @@
 2026-12-14 18:24 UTC Astra-larger-6b811939-20261207 R4324. Derived exact inverse-material chord family, full curvature loss <.000061 against >.0001099 reserve, and quarter-variance allowances for independently free endpoints. Existing marks and fixed initial metric are preserved; new moving pieces and actual prices require their own tests.
 
 2026-12-14 18:24 UTC Astra-larger-6b811939-20261207 R4495. 三个固定位置的下界为.01112956481469655、.01100588982224683、.01040488181761323 ppb；运行49350212030及哈希齐备。这是当前位置的障碍，不限制替换内部姿，也不把采样当全域证书。
+
+2026-12-14 18:24 UTC Astra-larger-6b811939-20261207 R4503. Arb核实20次Bernstein、16点正逆核模板及其三轴乘子余项，原1427条报告逐项复算；未动部分最大.401901597，剩余17条明确列出，供下一实际联合带修正。

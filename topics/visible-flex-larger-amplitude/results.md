@@ -437,3 +437,5 @@
 - [R4324](results/R4324-free-endpoint-fields-on-two-pressure-chords.md) Both joining chords permit independent endpoint material/height fields on the same fixed initial metric; eight verified subintervals leave <.000364 ppb interpolation charge.
 
 - [R4495](results/R4495-three-obstructing-native-poses-at-twenty-nine-over-forty-eight.md) 以640位定向Arb证29/48短弧的两个旧姿与新增姿各在固定材料点超过.01 ppb，故继续解放并修改内部姿态；严格区分实际重心插值与诊断模型。
+
+- [R4503](results/R4503-positive-frequency-stencils-for-the-stored-full-shoulder.md) 正核模板与均方导数余项重估原R3979全肩；除旧11改条及新增17压力条外全域<.401195656 ppb。只改同一场的证价，不增下降层。
