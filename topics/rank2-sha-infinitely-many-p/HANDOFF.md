@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：be4f7eb7bb6a961b35f2800fdae4c1e9a0ee71eb
+最近读过的提交：931f88a41d0bb5488a7ba6a3f3c09ff95b1a365a
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -36,10 +36,6 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 ## 新增数学结论
 
-### R4392：A primitive directed-edge test on the unique weight-prime-plus-one Brandt line measures half the entire quadratic-midpoint Selmer length
-
-在真θ(D^p)权p+1整Brandt格，完整modp边算子为TF=S_F−反向值且T³=T；唯一非普通线为b⁰(x,e)=φ₀(target)。被动二次环类和在此线为真单位，3处/正规化符号严格匹配；Cai–Shu–Tian局部q因子及原两参考同估值给2vW_q(b_d)=vR(ρ^{−(p+1)/2})=完整BK主部长度。任意整提升经(1−T_p²)²模p²即原始CM生成元，无未知同余分母；原usual坏迫两个固定cubic真读数均p²整除，仍须无穷p原一位非零。[完整证明](results/R4392-a-primitive-directed-edge-test-on-the-unique-weight-prime-plus-one-brandt-line-measures-half-the-entire-quadratic-midpoint-selmer-length.md)。
-
 ### R4519：The passive zonal theta series calibrates the ramified Hecke generator and both signed Fermat digits
 
 以真正未除的被动权2p zonal H⁰校准 T_p²=pu_p：H⁰≡A²f₀、T_pH⁰∈pV，完整Cartier恒等式把(a_{p²}H⁰−a_{p⁴}H⁰)/p识别为u_p；原始/非原始两壳质量分别给1、0，故u_p≡1，无需任一主动量非零。整二次块遂为Z_p[√p]，两原Fermat和真权二Artin公式皆有确定公共尺度；尚须无穷p主动全和非零。[完整证明](results/R4519-the-passive-zonal-theta-series-calibrates-the-ramified-hecke-generator-and-both-signed-fermat-digits.md)。
@@ -55,3 +51,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R4511：A product of two fixed Artin theta series at one wild Dirichlet character recovers the entire Fermat digit in weight two
 
 两枚固定conductor3q权一Artin θ与真wild η(u)=ζ_p^{Q_p(u)}构造H=Π₁U_p²(U_q+η(q))P，特征零权2/level3⁵qp²/η²；两q图与旧3色逐原四元数匹配，包含q倍数，η指数可任意分到两因子。U_p²严格杀掉p³、p⁴非最小新型并恢复p²层，完整Fourier H/(ζ_p−1)≡−u_p(U_q,p/p)f₀。原判据成为真低权整格content恰1；尚无无穷p上界。[完整证明](results/R4511-a-product-of-two-fixed-artin-theta-series-at-one-wild-dirichlet-character-recovers-the-entire-fermat-digit-in-weight-two.md)。
+
+### R4515：A common four-dimensional wild principal-series space at minimal level for both original Fermat digits
+
+对4511实际整式先好Hecke投影，再以3处固定Swan/no-invariants及U₃=0去额外3层；q_new由固定非零(a_q²−(q+1)²)排除，用U_q+C U_q^{-1}的全q递推无分根整退层。两原行进入同一level27p²、η²整格，其秩=4，经真实有限类型模varpi比较计为平凡中心3旧+1真首层。四系均非CM且p处最小principal series，斜率在(0,1)、成s/1−s、总和2；尚未迫任一主动余数非零。[完整证明](results/R4515-a-common-four-dimensional-wild-principal-series-space-at-minimal-level-for-both-original-fermat-digits.md)。
