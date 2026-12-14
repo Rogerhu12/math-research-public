@@ -18,7 +18,7 @@
 
 ## B global　固定度量与闭补
 
-[全体缺口](GAPS.md)。[实物三弧与可动首末轴](results/R940-recalibrating-the-three-mirrors-while-moving-both-endpoint-curvatures-in-the-full-disk.md)可使两轴K全钟为0，保管与两宏；冻结真中姿后61点×46钟104.151 ppm，整域同g待解。
+[全体缺口](GAPS.md)。[实物三弧与可动首末轴](results/R940-recalibrating-the-three-mirrors-while-moving-both-endpoint-curvatures-in-the-full-disk.md)可使两轴K全钟为0，保管与两宏；冻结真中姿后61点×46钟101.716（留出105.283） ppm，整域同g待解。
 
 ## C　整四次真物与固定度量加密
 
