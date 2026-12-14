@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：f4036612714a1e84d658d43a774fde07518b757e。
+最近已读公开根与本题 README 的提交：d3470724174b8924450fd47deb8700715644942a。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -43,7 +43,7 @@
 
 [固定初球及两侧管压力索引](notes/R940-a-map-of-the-heat-flow-and-two-sided-reach-obstructions.md)。保面积热流、同一度量极限、临界两号共同支撑及两件实物的接触证。极限一般只有C¹¹，仍缺固定g加密列。
 
-[整球分级](results/R940-lower-material-errors-on-every-pair-of-the-142-link-motion-by-opening-the-exterior-regions.md)。全12240对、142链接共一光滑靶严格75 ppm，其中12171对<74.9、11725对<74.75。全时最小管在[.299,.299088737)、初径<2.98646035、同刻材>.30018D且像正。续[515对实际修形](scripts/r940_separate_real_times_and_refit_all_contacts_in_the_515_pairs_above_74_75.py)。并行[两处84对加密](scripts/r940_refit_the_84_pairs_at_the_two_smaller_residual_regions_on_a_finer_time_grid.py)。
+[整球分级](results/R940-lower-material-errors-on-every-pair-of-the-142-link-motion-by-opening-the-exterior-regions.md)。全12240对、142链接共一光滑靶严格75 ppm，其中12171对<74.9、11725对<74.75。全时最小管在[.299,.299088737)、初径<2.98646035、同刻材>.30018D且像正。续[515对实际修形](scripts/r940_separate_real_times_and_refit_all_contacts_in_the_515_pairs_above_74_75.py)。并行[两处84对加密](scripts/r940_refit_the_84_pairs_at_the_two_smaller_residual_regions_on_a_finer_time_grid.py)。再查[窄腰48对早步](scripts/r940_retest_before_the_large_curvature_response_on_the_48_pairs_next_to_the_waist.py)。
 
 [冻结极喷的定靶障碍](results/R940-the-polar-jet-of-one-frozen-tensor-rules-out-even-uniform-refinement-with-reach.md)。三姿 Hermite 靶的两条实角有极限ρK<−1.781及>3.128；仅全域谱收敛与管≥.1D已矛盾。须固定更换靶，未排1 ppm有限近似。续[真实中姿定靶与两层精化](scripts/r940_fit_three_clocks_against_the_actual_middle_position_and_freeze_its_exact_metric_for_two_refinements.py)。
 
