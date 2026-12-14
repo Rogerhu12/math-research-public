@@ -304,3 +304,5 @@
 
 - 2026-12-14 20:00:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [法线四维图与双压力线界](results/R940-a-normal-line-chart-bounds-both-reach-pressures-and-determines-their-tangents-on-curves.md)。两压力及同号球心像的球质量≤Cr；完整线图典型投影绝对连续。有限长部分可整且两心切速平方恰为两号占比的四倍，未排弥散部。 继续由方向和双侧压力排真补偿；并行窄腰48对及真实中球定靶。
 - 2026-12-14 20:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_thicken_the_anchor_grid_on_the_eighth_clock_middle_reference_without_changing_the_poses.py)。49378278379的六区都求出中心，拼接时交换下标order仅在块内可见。将相同下标带至最终检查，重跑原参数。
+
+- 2026-12-14 20:01:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 数值证据：四姿实位、第一层后定为实中姿度量，原生49376701952。换网终值三层138.273、111.010、104.195 ppm，原实中姿119.09。真静态及全域仍缺。续锁同g的稠密接触及两曲率实位。
