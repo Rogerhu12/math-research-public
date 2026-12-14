@@ -77,3 +77,4 @@
 
 - 2026-12-14 21:14:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明。3f737d06旧腰积分未付变系数奇项，改以每项半径付价，49393235707复核1136段，M<.00003311968。原整三轴校准、镜网与全闭几何预算均保留。两面积数值另复核。
 - 2026-12-14 21:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [真开领加全球保面积](results/R940-a-flat-open-grid-on-one-thick-macro-motion-with-all-six-axis-feet-preserved.md#keeping-the-area-form-on-the-entire-sphere)，给定D四标输入，校正面积物理钮避镜，单盘紧支散度解一喷估计不依赖开领宽。统一真时、真管、两宏保，余盘内剪切。
+- 2026-12-14 21:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [真实三镜整开网](results/R940-a-flat-open-grid-on-one-thick-macro-motion-with-all-six-axis-feet-preserved.md)。已核bf04ff3c源及原生J152022810151，奇次余项全计，保原界。三弧输入适用，另四标面积计算的独立镜弧导入待复核。

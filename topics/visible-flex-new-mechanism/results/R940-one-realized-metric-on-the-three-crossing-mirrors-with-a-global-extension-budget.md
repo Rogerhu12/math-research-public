@@ -1,6 +1,6 @@
 # One realized metric on three crossing mirrors with a global extension budget
 
-**Geometric implication proved.** The application to the archived numerical family depends on the mirror calibration. A new check of angular Taylor remainder integration in that calibration is in progress. The geometric argument assumes its displayed reach, length, first-form and axis estimates.
+**Geometric implication proved.** The application to the archived numerical family depends on the mirror calibration. The corrected angular integration in [the calibration](./R940-matching-the-exact-full-tensor-on-the-three-closed-mirrors-by-physical-calibration-and-material-maps.md) (run 49393235707) gives the required inputs, including the previous length and axial budgets. The odd powers now receive the integrated absolute radius of each interval coefficient.
 
 Use the [calibrated forty-span family](./R940-matching-the-exact-full-tensor-on-the-three-closed-mirrors-by-physical-calibration-and-material-maps.md) and choose any one of its times $c$, for example the middle. Its images admit a continuous choice of spatial $C^2$ parametrizations $X_t$ preserving the coordinate mirrors and the six axis labels. With $h=X_c^*I$,
 $$
