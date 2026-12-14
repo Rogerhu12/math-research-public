@@ -47,6 +47,28 @@ for i,j in enumerate(cfg["corrections"]):
   p+=L
   tables[[0,9,18].index(disk)].append((m,data))
  assert p==len(x)
+fine=sorted(set(cfg["knots"]+sum([s["add"] for s in cfg["corrections"]],[])))
+pts=sorted(set(fine[::3])|set(cfg['knots'])|set(cfg['corrections'][0]['add'])|{fine[-1]})
+assert len(pts)==142
+m=56;modules.append(m)
+W=operators(pts,m,False)
+fp=Path('velocity.npy')
+assert hashlib.sha256(fp.read_bytes()).hexdigest()=='43e70a86ca40c33b76615c3705e9d20a7c5e659152b88ee006ed6c63f747c718'
+vel=np.load(fp,allow_pickle=False)
+assert vel.shape==(3,W[0].shape[1])
+h=A(str(pts[1]));k=A(str(pts[2]))
+d=h/(h+k)
+for i,tb in enumerate(tables):
+ data=[]
+ for B in W[:2]:
+  assert np.max(np.diff(B.indptr))<=1 and np.all(abs(B.data)==1.)
+  Y=(B@vel[i]).reshape(len(pts)+2,m+3)
+  assert np.array_equal(Y[0],Y[2])
+  y=[d*exact(a)+(1-d)*exact(b) for a,b in zip(Y[0],Y[1])]
+  a=[v-u for u,v in zip(y,y[1:])]
+  b=[v-u for u,v in zip(a,a[1:])]
+  data.append((a,b,[A(0)]*len(y)))
+ tb.append((m,data))
 cuts=sorted({F(k,m) for m in modules for k in range(m+1)})
 def jet(j,u,v):
  s=frac(u).union(frac(v));t=pi/2*s
@@ -58,7 +80,8 @@ def jet(j,u,v):
  I=length*length*C/speed*sum(a*(4*k*t).cos() for k,a in enumerate(seam))
  Z=[-co*I,-si*I,length*scale]
  P=[A(0),A(0)];Q=[A(0),A(0)]
- for m,D in tables[j]:
+ for ix,(m,D) in enumerate(tables[j]):
+  y0=unit/2 if ix==16 else A(1)
   k=int(u*m)
   assert k<m and v*m<=k+1
   p=m*s-k;q=1-p
@@ -67,35 +90,32 @@ def jet(j,u,v):
    x,y,z,d=G[k:k+4]
    Z[a]+=y+(z-y)*p+((x-2*y+z)*q**3+(d-2*z+y)*p**3)/6
    if a==2:continue
-   P[a]+=L*(f[k+1]-q*q/2*h[k]+p*p/2*h[k+1])
-   Q[a]+=L*L*(h[k]+p*(h[k+1]-h[k]))
+   P[a]+=y0*L*(f[k+1]-q*q/2*h[k]+p*p/2*h[k+1])
+   Q[a]+=y0*L*L*(h[k]+p*(h[k+1]-h[k]))
  a,b=X[0]+P[0],X[1]+P[1]
  c,d=Y[0]+Q[0],Y[1]+Q[1]
  r=(C*C+sum(P[i]*(2*X[i]+P[i]) for i in range(2))).sqrt()
  rp=sum(P[i]*Y[i]+Q[i]*(X[i]+P[i]) for i in range(2))/r
  cur=(C*C*speed+P[0]*Y[1]-P[1]*Y[0]+a*Q[1]-b*Q[0])/r**3
  return (a,b,r,rp,cur,*Z)
-records=[]
-mx=[A(-1)]*12
-def check(u,v,level):
+
+mx=[A(-100)]*10
+assert len(cfg['corrections'])==16
+for u,v in zip(cuts,cuts[1:]):
  lines=[jet(j,u,v) for j in range(3)]
- data=[]
- def d(a,b):
-  x,y,p=a[:3];z,w,q=b[:3]
-  return -(x*z+y*w)/(p*q)
- p,q,r=lines
- dd=[d(p,q),d(q,r)]
- if level==0 and (dd[0]>A('-.60') or dd[1]>A('-.60')):
-  mid=(u+v)/2
-  check(u,mid,1);check(mid,v,1);return
+ rhs=[jet(j,1-v,1-u) for j in range(3)]
+ slopes=[x[3] for x in lines]+[-x[3] for x in rhs]
+ spread=max(z.upper() for z in slopes)-min(z.lower() for z in slopes)
  for i,(a,b,c,h,k,x,y,l) in enumerate(lines):
-  vals=[-c,c,abs(h),abs(k)*radius,(x*x+y*y).sqrt()*radius/l**2,-l,l,abs((x*b-y*a)/c)*radius/l**2]
-  for j,t in enumerate(vals):
-   if mx[j]<t.upper():mx[j]=t.upper()
+  vals=[-c,c,abs(h),abs(k)*radius,(x*x+y*y).sqrt()*radius/l**2,-l,l,spread]
   if i<2:
-   for j,t in enumerate([dd[i],abs(h-lines[i+1][3])]):
-    if mx[8+i*2+j]<t.upper():mx[8+i*2+j]=t.upper()
-for u,v in zip(cuts,cuts[1:]):check(u,v,0)
+   z,r,q=lines[i+1][:3]
+   ang=-(a*z+b*r)/(c*q)
+   if mx[8+i]<ang.upper():mx[8+i]=ang.upper()
+  for j,t in enumerate(vals):
+   assert t.is_finite()
+   if mx[j]<t.upper():mx[j]=t.upper()
+assert mx[0]<0 and mx[5]<0
 report("REPORT",span=len(cuts)-1,mx=[str(t) for t in mx])
 out=json.dumps([str(t) for t in mx]).encode()
 Path("waist-signs.json").write_bytes(out)
