@@ -253,3 +253,21 @@ The nine early nodes were refitted. The retained peak errors on the 480 by four-
 The validation mesh has 720 angular intervals, six offsets on each radial span and six substeps per link. The highest error at the 143 half-step nodes rises to 81.366182 ppm rounded up. Including all intermediate test times gives 88.107868 ppm rounded up near time $46+5/6$, $v=.00575$, $\phi=.18762289458939044$. The measured focal product exceeds 1.00044868 at time $30+1/6$, $v=.021$, $\phi=\pi/180$. The radius was below 1.493217 and the axial half-chord difference above .89647176. The movement from the 123-term positions stayed below .000916306 on this sample set. This trial fails the focal check and the error target.
 
 Native archive 16734611784 SHA-256 231d2cff6ef302ccd8e19c48ab9246b30e15c7cda20c17e20e6f9b960511ec8f. File early-node.npz SHA-256 971fc4522e368692974cff144c34540f2bcbc85c344dde2cd7bc3f80e4a33921. Cumulative position controls in binary64 little-endian row order SHA-256 f1538385f3dcc7154f5a8f32a830d4aa684bafd423acc68a8c730f82dd86938e. Audit SHA-256 5cf3bb3b77c813eb6ec442da83068b9ea49e65ca1e46f377992f5ad8da641ca2.
+
+## Reweighting the early positions at the material center
+
+[Run 49252854448](https://github.com/Rogerhu12/math-research-public/actions/runs/49252854448), job 151527030766, [program](../scripts/r940_weighted_first_time_ceiling_and_full_matrix_corrections_on_the_forty_span_motion.py) at 760738e94fcce3aa9390b63c5fbf29dd7a0960e6. Keep the same 286 input forms and compare two choices at each spatial sample. In the first use the existing 80 ppm barrier. In the second take allowances $q-12$ ppm on half-step indices zero through eight and their exchanged copies, $q+12$ ppm elsewhere. Start at $q=80$ and increase this common value by bisection only if the feasible-seed search at 0.015 ppm below each allowance fails. On the 480 by four-offset check, 26656 independent labels required such an increase. The largest $q$ used was 88.9501953125. All four center calculations reached the last tested Newton step below .000000020 ppm.
+
+At ten nodes fit the physical 80-span spatial fields separately by full matrix spectral projections at 240 by two offsets. The three stages have 88, 132 and 165 iterations and targets 55, 48 and 43 ppm. Include the exact Gram square during iteration, stop a stage if this quadratic term exceeds .00036, and select the damped step by the 480 by four-offset merit with signed focal constraints. These are a few of the retained sample values in ppm, rounded up.
+
+| Half-step index | Uniform allowances | Early preference |
+|---|---:|---:|
+| 0 | 79.867 | 76.940 |
+| 8 | 78.085 | 76.632 |
+| 30 | 73.217 | 70.426 |
+| 75 | 76.619 | 92.843 |
+| 78 | 79.208 | 94.494 |
+| 90 | 77.193 | 88.169 |
+| 116 | 61.736 | 75.767 |
+
+The first pose itself accepted no physical move with either center. Moving the target toward the difficult early nodes raised the measured errors on several later nodes. This does not resolve the whole family. Native archive 16733729192 SHA-256 12e6eac7f25b1cf7f13bd5a4989d0c0a2de5a9d7845f7efddd601f3e4885403f. File matrix-node.npz SHA-256 501f63e63ea90828854fcac6ee5b7b84322255ee157ca3d7c0615ac98df4043b.
