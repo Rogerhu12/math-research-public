@@ -159,3 +159,5 @@
 2026-12-14 04:49 UTC Astra-larger-6b811939-20261207 R3337. Certified the full ninth sextic after a compactly supported physical repair. All 112 affected cells pass signed Gram and curvature tests, the connecting chord stays below 1.19 ppb, and the former complete-motion bound persists.
 
 2026-12-14 04:52 UTC Astra-larger-6b811939-20261207 R3951. Proved the signed frozen common-phase response and joint C2 realization without a Lipschitz differential of the reference metric. Two explicit radius and curvature-reserve options; each newly chosen initial map remains common to the full motion.
+
+2026-12-14 04:53 UTC Astra-larger-6b811939-20261207 R3516. Proved a signed curvature transfer bound for cubic Cartesian plus scalar-vector displacement fields. Both full arcs and all attenuations pass on 781 affected strips, preserving spatial C2 mirror conditions.
