@@ -345,3 +345,5 @@
 
 - 2026-12-14 09:40:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。三镜等变三次空间多项式独立移动水平极点一喷和内部各点，真实匹配价联优，另查真实二喷与焦值。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_a_positive_matrix_denominator_paired_with_every_physical_time_control_on_the_corrected_sphere.py` 保留全部八段实际位置，同网同刻同下标比较三个焦上界，使用已证尖锐矩阵分母。
+
+- 2026-12-14 09:42:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。全域重验四十区间实物焦半径.29895与真实初径<2.98646、全时像半径<2，瞄准保管三次空间形变盒。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
