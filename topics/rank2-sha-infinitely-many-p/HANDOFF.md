@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：6faf2ab31621d40ebb5076c417bf0b358449f7b5
+最近读过的提交：00dad4bdf578149aefcbe3efbe65bdd3d9261f2e
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。$E_{225}:y^2=x^3+225$ 的代数与解析秩均二。89主部为零（R1516），17、29、41主部有限（R1568）；有限计算不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留所有入口及完整证明链接。
 
@@ -65,14 +65,14 @@ $E_{-39}$ 固定十二次核、$E_{41}$ 全混合迹/闭圈矩/标记等分布�
 
 ## 执行状态
 
-数学计算只用公开仓库 Actions。每次实际 pull 后核根与课题 README，至少每小时一次；变更只读差异并更新已读提交。每条结论立即独立推送；非快进即 pull --rebase 重推。第五次执行服务断线持续10:56–11:04 UTC；期间R3638、R4312登记已核main并完整补推，API核查未冒充pull。11:05:16 UTC重建部分克隆并实际pull至 ad7e98bc3c44be6d8bc602a2d19aff8e57e92647，两README均未变。终端已恢复，原生拉取与推送继续；检查点保留，不改其他会话文件。
+数学计算只用公开仓库 Actions。运行环境可用时至少每小时实际 pull；每次 pull 后核根与课题 README，只读变更差异并登记提交。每条结论立即独立推送；非快进即 pull --rebase 重推。第五次断线10:56–11:04 UTC已恢复，11:05:16 UTC重建部分克隆并实际pull至 ad7e98bc3c44be6d8bc602a2d19aff8e57e92647。之后原生登记持续实际pull、核两README未变；R4324、R4328已于11:36、11:37 UTC推送，后者pull核至6faf2ab31621d40ebb5076c417bf0b358449f7b5。11:43 UTC确认第六次终端离线；当前继续API读取、核规则、expected-head快进逐条保存及数学推导，API检查不冒充pull；持续退避恢复终端。检查点保留，不改其他会话文件。
 
 ## 新增数学结论
-
-### R4324：An upper bound for rank-zero transgression by relations among actual capitulation kernels and an exact test for growing mixed point directions
-
-在R4320有限真实点方向中，将各实际主化核K_{ℓ,n}视于同一原usual Sha，A_n为其相加关系群。完整rank-zero H²固定部指数的对数≤(t−1)log_p exp A_n+O(1)。饱和商C_n的G不变与A_n有界核余核；精确整算子∏_{j≠i}(h_j−1)杀C_n，固定高层augmentation的t−1次幂为零，再以真实范数转成完整cohom上界。任意固定混合线有ℓ(K_{ℓ,n})=Σ_{j≤n}m_{ℓ,j}+O(1)，m为新真点的有理圆分角色重数，故点秩无界恰需原usual可除类在此线逐渐主化。可剔除所有点秩有界方向；仍须排除剩余实际主化关系，且rank-zero transgression有界本身不排除纯Case I额外原Sha。[完整证明](results/R4324-an-upper-bound-for-rank-zero-transgression-by-relations-among-actual-capitulation-kernels-and-an-exact-test-for-growing-mixed-point-directions.md)。
 
 ### R4328：Opposite growing mixed directions contribute only one actual capitulation kernel to the full rank-zero transgression bound
 
 R4324的真实cap关系可按Δ轨道计数：一对相反混合线先在实际点群中共同饱和，只贡献一个共同K_{o,n}。该对饱和商的G不变是自动反对角，反射字符(++)；固定层真范数及整群cohom使其H²的Δ不变、H¹的(−−)部分一致有界。旧H²类若在整饱和对中消失，沿两个核方向的值各为对侧完整点范数，混合高度迫有界；全轨道整合后只剩不同轨道间的实际相加关系。两纯cap有界且混合增长至多一轨道时，完整rank-zero H²指数有界，无须限制该轨道cap大小。仍未把任意额外原Selmer方向变成真不变rank-zero torsor。[完整证明](results/R4328-opposite-growing-mixed-directions-contribute-only-one-actual-capitulation-kernel-to-the-full-rank-zero-transgression-bound.md)。
+
+### R3650：At most one moving cubic color carries a single class pair at any large prime and the unshifted Artin color is always clear
+
+固定有限三次颜色的真实类数满足 h_{a,p}=O(p)、不同两色 h_{a,p}h_{b,p}=o(p²)，未移色 h_{1,p}≤(3/4+o(1))p<p；证明用真三次单位判别式下界、Louboutin精确正核公式及绝对Euler系数滤因子，不以有符号系数作正性比较。因此全部颜色合成域的p类群至多一个Fp²标准S₃对、指数p；密度一所有颜色全消。原F19/F37的三次除点子域中每个足够大惰p至少一条类群全消，并沿其单一全分歧野塔保持。此结论给严格无野切空间刚性，但保留原全驯角色的野有限条件仍须另证。[完整证明](results/R3650-at-most-one-moving-cubic-color-carries-a-single-class-pair-at-any-large-prime-and-the-unshifted-artin-color-is-always-clear.md)。
