@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：3514e616214109ec7131dd73246dc432810d9e18。
+最近已读公开根与本题 README 的提交：28b39efe8cde0c1521f8ec1ff5defe95205d320c。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -37,6 +37,8 @@ B [整帽与全局缺口](GAPS.md)。全纬实盘>44.8%，余一盘须同g。
 [真短段与前史](notes/R940-shared-physical-changes-and-a-continuous-interval-at-the-sixteen-level-ninth-position.md)。全五姿及9、27各扩±.00003，分离网全时.99736 ppm、焦.99989。[三镜去标一阶系数等于峰法速](results/R940-registration-cannot-reduce-the-first-order-image-change-on-a-three-mirror-interval.md)。[原十七姿](notes/R940-paired-and-crossing-material-directions-on-the-seventeen-physical-positions.md)旧中靶九端41.30 ppm、焦.99903，十六段控制295.59 ppm、焦1.0961，空间采样，续局部修焦。
 
 ## D cap　整闭球实位移
+
+[有限时间控制的唯一共同度量](results/R940-a-coordinate-independent-common-metric-from-finitely-many-time-Bernstein-inequalities.md)。逐点严格可行等价统一有限时间细分可行。每点三个变量的对数行列式中心定义一张固定位形的C¹靶。 续同一张量的固定靶位置精化。
 
 [联优物全时几何与两姿真弦](results/R940-one-material-tensor-for-the-72-control-sphere-motion-with-a-sharp-two-pose-test.md)。目标84的72顶点实物全时管≥.2986651、材>.30008D且像正，在t=3.5与140的同向价迫任意共同靶误差>85.55060026 ppm。 续全域上界与[143个物理位置的逐点谱约束](scripts/r940_pointwise_spectral_projections_at_all_143_true_knots_and_midpoints_with_a_free_tensor.py)。
 

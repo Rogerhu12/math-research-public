@@ -232,3 +232,5 @@
 - 2026-12-14 08:43:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 换纯三角频闭球输入，重算正则极点幂与射击条件，接缝用π/6轴反射及反高，真实对跖弦给材料变化下界。初线性核和零幅实际度量先核，再以42物理角频延拓；仅搜索静态大幅输入，平内标尚未接入，不能把相位恒像算换像。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_certify_the_two_physical_intercepts_on_the_entire_quartic_time_chain.py` 直接用精确二进制系数和角积分余项核验十六整段的真实截距、终端材料幅和换像条件。
+
+- 2026-12-14 08:44:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [有限时间控制的唯一共同度量](results/R940-a-coordinate-independent-common-metric-from-finitely-many-time-Bernstein-inequalities.md)。逐点严格可行等价统一有限时间细分可行。每点三个变量的对数行列式中心定义一张固定位形的C¹靶。 在79目标物试算，工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
