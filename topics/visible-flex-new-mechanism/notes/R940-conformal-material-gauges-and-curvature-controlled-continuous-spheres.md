@@ -325,3 +325,29 @@ $$
 另检查各偶角频率的旋转参考回返。对角频 $j$，正则物理模态满足
 $$u'=\sin\alpha\,f,\qquad f'=(j^2-1)\alpha'u/(r\sin^2\alpha).$$
 $u\sim j\kappa_0t^{j+1}/(j+1),\ f\sim jt^{j-1}$。在交替交换条件下，$j\equiv2\pmod4$ 要求赤道 $u=0$，$j\equiv0\pmod4$ 要求赤道 $f=0$。将末端未满足量除以整个半球上的形算子模态最大值，可检查所选参考是否还有接近共振的高阶模态；有限频检查不替代全谱逆估计。
+
+## Unrestricted angular mean and all three shape entries on the seventh sphere
+
+The pole-normalized seventh reference and exact linear mode are unchanged. The independent radial checks now use the same canonical reference fit and the same nonlinear coefficients as the working solve. This section reports finite numerical evidence, not a rigorous tube certificate or a frozen-metric refinement result.
+
+With the angular mean unrestricted, [source](https://github.com/Rogerhu12/math-research-public/blob/1764cf516d8031b61472b68a51510ce7a70ec7b3/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/1764cf516d8031b61472b68a51510ce7a70ec7b3/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49215434052 produced the following actual closed-position checks. All position derivatives include the explicit waist two-jet projection described above; the metric is computed from the integrated position derivatives, not by substituting the formal moving frame.
+
+| amplitude e | normalized Codazzi peak | actual metric operator error, ppm | sampled radius | sampled maximum curvature | necessary focal product | four-label lower-bound diagnostic |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| .01 | .00001081165 | .4040163 | 1.03392995 | 3.66492195 | .75785451 | .02493577 |
+| .025 | .00011802271 | 19.2310606 | 1.06853361 | 4.40291127 | .94093173 | .05347183 |
+
+The corresponding maximum absolute radial log-scale h grows from .01289369 to .20162166. The second stage has independent Codazzi peak .00011844299. Both corrected waist jets agree to the displayed floating-point precision. At the first stage the raw position, first-jet and second-jet waist discrepancies are respectively 3.43e-8, 4.59e-8, 1.63e-7; the maximal correction jet over the full correction collar is 3.86e-5. The reference recovery itself has metric discrepancy below 1.83e-13. The first row is therefore a useful small closed-sphere approximation, but its marked amplitude is far below .3D and the sampled focal product alone cannot certify reach.
+
+The angular return diagnostic gives j=6 a return divided by the maximum shape amplitude of .00415567628666; j=4 gives .8955244145 and j=8 gives -.8881994770. The diagnostic examined even frequencies only through 32. This finite calculation neither verifies an infinite-frequency gap nor proves that frequency six causes the nonlinear failure.
+
+To remove division by the angular normal curvature, [the all-three-entry source](https://github.com/Rogerhu12/math-research-public/blob/8c512c8bd7040ebb98349b0294bbae3e5b6729cd/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/8c512c8bd7040ebb98349b0294bbae3e5b6729cd/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49216025308 solves the Gauss equation and both Codazzi equations for independent a,m,n. Its regular polar leading tensor satisfies a=(kappa+mu)+nu*cos(2theta), m=-nu*sin(2theta), n=(kappa+mu)-nu*cos(2theta). In particular the search permits a to cross zero inside a negative-curvature band.
+
+| amplitude e | Codazzi peak | Gauss peak | actual metric error, ppm | max abs h | four-label diagnostic | focal product |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| .01 | .00001244715 | .00006432913 | 39.329327 | .02255647 | .02528106 | .76818067 |
+| .025 | .00003128600 | .00070811982 | 195.937237 | .25287446 | .06149067 | .82157132 |
+
+The final independent Gauss peak is .00070803682. Thus merely freeing the third shape entry has not resolved the drifting radial metric or supplied a macroscopic candidate. Neither run is a search in one already frozen g: h is optimized at each amplitude. The following search restricts h to a few broad, smooth prescribed profiles while leaving all three shape fields free. That restriction selects a different input family; it is not a coordinate equivalence or a justification for discarding an obstruction.
+
+Uncommitted numerical data are reproducible from the pinned sources and parameters above. Unrestricted-mean data: archive 16719378699 SHA-256 c92de0c482bbf999b7ae0b4a1d466fc6513d36bd763434070f5e4f90620052b0; stage states 35bd172a0b6bf87e91972a34827c176ea75c9f6d11c9cbe67edb7e874a8de0c2, e9a11055104ce89a60d332c9b223fd6d88371d9db04041db872b1338db0a7852; closed positions cbabfe6648db37180568e8644a328c0a2398192ed0ea45a52b117ab481c758a8, 37ae50c257e10a01e8eb24e3ec5da184756adae604ae18a86899647929cfb29e; report 0475a41da2ff3726094651e0955497fda7d3400eb1d543283a2374ad09f49daf. All-three-entry data: archive 16719467659 SHA-256 588a6eb71a7f34ebaf7a7f252e876b8e315cff52097637afa4a603b0680a73c5; stage states caa38e2eb226cf4ef3aec3156afdbf04880a49dd6d0f235cff8c7e9f9e4ecbfb, 7ee2349ad2764c5f8a4cd789b081c89b20fbc0d4cac7f77f033acb1d4ee18768; closed positions e65d3d4ba44584e6cb7c56842d7f86ff99629b422b66eb5cd008f5e98a3d2b28, 65a0d4f00c7846212a486d09e033118b777b9f915dae6c1c3409ce733647eb17; report 5af930246451f53e709376de652ff950897cbae19b1028c27dae84dcc0c71af5.
