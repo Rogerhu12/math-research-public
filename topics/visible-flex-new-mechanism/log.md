@@ -451,3 +451,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 12:09:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 [纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：C3闭球幅.017—.021各步实际<1ppm；.021为.20201ppm、真对跖弦.04569，续未完成.022。全g仍在选，大幅及C3真换像转移三门仍缺，平端只为一条可选接口。
 
 - 2026-12-14 12:10:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 C3保留完整.022状态从第4步续，前五幅真实<1ppm但本幅未过，继续闭合并增宏幅。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
+
+- 2026-12-14 12:10:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。修补物重取全标签最优价，960角、8径向、逐轮加入13000漏行，替换步数截断的Newton。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
