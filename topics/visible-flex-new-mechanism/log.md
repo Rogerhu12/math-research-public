@@ -199,3 +199,4 @@
 2026-12-14 04:29 UTC　[原B整张双帽与任意腰点对](results/R940-a-single-short-map-prices-every-waist-pair-and-the-entire-interior-of-both-original-B-caps.md)。验证同一显式1-Lip整球映射；两盘任一对径材点即使跨另一盘，距离也>3.30768562，各盘面积>6.96511。把任一盘该距定在3.18时，与原B共同靶误差>.0393472。 实作业49212155071，12段原完整物理图，988160项无余。
 
 - 2026-12-14 04:33:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。双独立盘 49212649200 未过。改 .github/workflows/independent-hemispheres-in-normal-longitude.yml，释放镜标纬圈公共斜率，整圈回代两镜位置，联解法经度闭合量的角原函数。
+- 2026-12-14 04:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 C。改 .github/workflows/physical-parallels-on-the-three-mirror-sphere.yml，完整保留真管初母和极形线性模，仅拟合其余三维场。
