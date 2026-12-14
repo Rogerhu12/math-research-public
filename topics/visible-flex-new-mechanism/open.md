@@ -172,4 +172,4 @@
 
 [任幅正曲非平腰转移](results/R940-a-finite-amplitude-alternating-positive-waist-in-the-static-to-moving-transfer.md)：全正领真实返回已闭；四行零核可换成中央截断曲面一条非零光程变分，自动有限加框后给固定g真换像。大幅静态、算术及该变分尚缺见证。
 
-[实际修复中姿作固定靶](notes/R940-one-fixed-actual-repaired-middle-and-the-larger-reach-initial-sphere.md)：另选原真71加固定594e−9两块位移的H₁；以D205 .299首姿起步，14783真位置系数、整圆协变锥与新网联验已运行。与均值靶分开，未预记单姿或整族1ppm。
+[实际修复中姿作固定靶](notes/R940-one-fixed-actual-repaired-middle-and-the-larger-reach-initial-sphere.md)：固定真H₁、D205首姿14783真系数，23步119.0735→85.8732ppm；新1122×801网88.4226ppm、焦.99988544，采样几何通过。首位移4.711e−5；仍须较大实腰改动及定靶精化。

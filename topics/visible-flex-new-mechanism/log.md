@@ -201,3 +201,5 @@
 
 - B 全域重验十二补闭球。11,720对余域与520对已改区全过，仅(84,76)须用74.7482 ppm。[十二补全域74.7482 ppm](results/R940-disjoint-actual-quartic-controls-and-one-spectral-comparison-over-the-entire-motion.md#a-whole-motion-price-below-the-exact-lower-bound-of-the-preceding-physical-family)。
 - 2026-12-14 22:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-cap-refinement-with-the-exact-positive-waist-tensor-held-fixed.md#second-level-with-the-original-positive-turn-center)。固定原正腰Z71的六姿空间加密至92771项，复网122.217→87.689 ppm。同样三姿峰在第76号径区，与另一目标的样本峰重合，续加密该径区。
+
+2026-12-14：真H₁定靶初姿23步119.0735→85.8732 ppm，新1122×801网88.4226 ppm且采样几何通过，位移仅4.711e−5；已推场与哈希并交整族分支。严格全域/1ppm/固定精化仍欠。
