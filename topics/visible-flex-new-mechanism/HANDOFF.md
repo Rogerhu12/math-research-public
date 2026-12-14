@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：45dbb33d546e0029cfef2531382c794464315761。
+最近已读公开根与本题 README 的提交：b7b467c19f32de648a772d373f0004044b6664dc。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -49,6 +49,6 @@
 
 [整球分级](results/R940-lower-material-errors-on-every-pair-of-the-142-link-motion-by-opening-the-exterior-regions.md)。1034对物再叠118+195对真实位置，同一光滑靶全时全域严格75.25 ppm，12236对过75，75.1仅余(57,76)。续[全管实标复验](scripts/r940_both_focal_signs_and_true_labelled_curvature_extrema_on_all_material_pairs_at_75_25_ppm.py)、[四对60格](scripts/r940_testing_deeper_labels_and_changing_actual_positions_on_the_last_four_pairs_of_the_75_25_ppm_movie.py)。初径<2.98646033、管≥.298749、同刻材>.30018D且像正。
 
-[全时实物与定靶索引](notes/R940-index-of-physical-changes-on-the-142-links-and-the-fixed-target.md)汇总实际位置/定靶续算；[本次归档](notes/2026-12-14-handoff-before-the-two-sign-reach-pressure.md)保留十九处195对、八处118对、250对及143结完整入口。当前同一靶四网四链接实测73.450 ppm，三钟双加密实测74.025 ppm；这些尚无全域1 ppm或固定靶加密结论。
+[全时实物与定靶索引](notes/R940-index-of-physical-changes-on-the-142-links-and-the-fixed-target.md)汇总实际位置/定靶续算；[本次归档](notes/2026-12-14-handoff-before-the-two-sign-reach-pressure.md)保留十九处195对、八处118对、250对及143结完整入口。当前同一靶四网四链接实测73.450 ppm，三钟双加密实测74.025 ppm，143结与142中点同靶独网96.367；这些尚无全域1 ppm或固定靶加密结论。
 
 [小尺度双向压缩](results/R940-a-positive-floor-with-geometric-slack-forces-full-planar-lower-similarities-at-every-selected-scale.md)。去三镜定中球正底若几何余量统一，则各选定尺度必见原姿全平面最小相似，局部一致且导数强L²收敛。随机条带线平均无需形算子连续模。

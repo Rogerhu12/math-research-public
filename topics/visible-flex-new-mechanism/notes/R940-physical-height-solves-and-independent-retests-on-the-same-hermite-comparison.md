@@ -541,3 +541,25 @@ The training peaks decrease to 70.09497, 70.26194 and 68.03567 ppm. The late ite
 | retained.npz | c44b757ac9456a7e0d568b5a949502549e1cb0895692285246e37e2e568a6247 |
 | retested.npz | 2e215b07317de611419512391177bf67430802afba984c66d39940ea925bda67 |
 | Tables | 2895e0ab7c927bd57d71cfba31301b8260923b6436c2160597f9988005a9cea2 |
+
+## Solving all 143 knots against one tensor and retesting each physical link midpoint
+
+[Script](../scripts/r940_all_one_hundred_forty_three_calibrated_physical_knots_and_one_continuous_octant_target.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/e166fca956217c39b88b4dcf22a9f64b1b69a300/.github/workflows/angular-projection-at-seventeen-spheres.yml) at e166fca956217c39b88b4dcf22a9f64b1b69a300, [run 49327266989](https://github.com/Rogerhu12/math-research-public/actions/runs/49327266989), job 151786420433. Starting from the saved predictor at zero, project the previous accepted controls onto the four homogeneous linearized calibration rows for the next physical pose. Use up to two constrained solves of 135 and 95 iterations on the $5\times720$ training grid per knot. Retain by actual nonlinear comparison, slope, movement and curvature. The end is symmetrized. On those training samples the worst price is 81.763734 ppm at clock 2.5. The least $1-.29871\max_i|k_i|$ is 41.583799 ppm. The saved rows use the true chart differential, physical two-jet and a fresh quadrature calibration.
+
+For a link midpoint use the original physical midpoint *with* its original cubic contribution, plus the mean of the two actual endpoint changes. Register it by the normalized chord between the two spherical material maps, with its genuine differential. Freeze the same symmetric Hermite tensor across all 285 tested clocks. In the following table only, the focal margin is $1-.298684\max_i|k_i|$. The last column counts clocks exceeding thresholds in ppm.
+
+| Radial | Angles | Clocks | Peak clock | Peak ppm | Focal margin ppm | Worst focal clock | Above 75 / 80 / 90 |
+|---:|---:|---|---:|---:|---:|---:|---|
+| 7 | 1200 | 143 knots | 2.5 | 85.908894 | 84.642912 | 18 | 44 / 6 / 0 |
+| 7 | 1200 | 142 midpoints | 46.75 | 96.366066 | -42.031729 | 43.75 | 56 / 10 / 2 |
+| 10 | 960 | 143 knots | 2.5 | 82.570185 | 35.720606 | 22 | 39 / 4 / 0 |
+| 10 | 960 | 142 midpoints | 43.75 | 94.329509 | -42.238402 | 43.75 | 51 / 11 / 2 |
+
+On both grids, the least normalization denominator exceeds $.99999999989$ and the least material Jacobian determinant in the chosen frames exceeds $.99866$. The maximum sampled position change from the original base at the same physical chart argument is below $.00008769$ and the sampled initial axis difference is $.89647369136$ to the indicated lower rounding. The worst sampled focal radius is about $.29867138$, already below $.298684$ at an **interior** clock but still above $.29866$ in this sample. Thus this interpolation would need a new geometric check even though the training knots had positive focal margins. At $7\times1200$ the largest spectral error is at $(v,\phi)=(.00837142857,.1884955592)$ at clock 46.75. At $10\times960$ it is at $(.0425,.4614214210)$ at clock 43.75. Neither test covers all times or certifies a metric, a tube or exact arc and area equalities. The retested price exceeds the established whole-motion bound with a different comparison.
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16791384348 | 98296367eaf6e01d354ae2768d8f07c121fd05272130caa982fe917f5649dd0d |
+| retained.npz | 548213ddccb94bd91d92baf7887782fda17e3e42a9a961d47297cb22971643e9 |
+| retested.npz | 82a2f4b0120b9af1b27f2c8f00907534a6d328d637ff9c3c802bf75d216d7bf7 |
+| Tables | b76bc6bdcfdb73282a8e217c0d230175ec9450f0c931b2952796163f77f0a7e1 |
