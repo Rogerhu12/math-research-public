@@ -381,3 +381,5 @@
 - [R3481](results/R3481-the-complement-of-the-two-pressure-intervals.md) R2698运动除9与13两段外全程<.700 ppb；以原母格重叠、时间补细和完整算术覆盖保持原物面。
 
 - [R3489](results/R3489-a-second-piece-before-the-accurate-622-pose.md) 准确.622姿之前新增六次曲线的闭前21/64段全物料全时间<.01 ppb，合并左准确弧半距降>.00682763；旧连接替换仍待独立检验。
+
+- [R3513](results/R3513-two-connections-to-new-left-extension.md) 两真实连接均通过；左准确弧半距降>.00682767085，四准确区间总降>.10963338，短右弧版本仍>.10885016。
