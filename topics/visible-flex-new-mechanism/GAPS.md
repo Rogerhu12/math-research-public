@@ -6,6 +6,8 @@
 
 ## 目前最接近的闭球
 
+[过半真动整盘，负曲整口](results/R940-one-exact-moving-disk-covers-more-than-half-the-initial-thick-sphere-and-ends-inside-a-negative-curvature-annulus.md)。同一真闭球初径<2.002，全时管≥.205，末材>.61649、像>.25。初面积>.505的盘到整个严格负曲环精确同g，盘内任两足全过原始整球短路两向门；余一完整外盘尚待同g。
+
 [原B双正曲帽必须实动](results/R940-forcing-a-macroscopic-change-inside-both-positive-curvature-caps-of-the-original-B-sphere.md)。原长腰同对标半弦压到.38时，每个极帽各有两正曲锚，对任刚动至少一足移>.61138787（1ppm）。精确同g若该正曲连通域留一片原位或一段完整一喷，则半弦>.99138830023。
 
 [原B整张双帽与任意腰点对](results/R940-a-single-short-map-prices-every-waist-pair-and-the-entire-interior-of-both-original-B-caps.md)。验证同一显式1-Lip整球映射；两盘任一对径材点即使跨另一盘，距离也>3.30768562，各盘面积>6.96511。把任一盘该距定在3.18时，与原B共同靶误差>.0393472。
