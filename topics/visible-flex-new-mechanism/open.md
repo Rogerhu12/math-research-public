@@ -15,9 +15,9 @@
 
 [均面积142段全管](results/R940-all-142-pieces-have-area-growth-below-five-and-a-half-ppm-and-the-normalized-tube-exceeds-029877217.md) 已保全时真面积、reach>.29877217与同终双位移，但仍缺全谱1 ppm及冻结精化。其余早期共同度量与改形试算见[原位记录](notes/2026-12-14-0147-open-numerical-continuations.md)及[本次收拢条目](notes/2026-12-14-open-before-the-frozen-seventh-and-new-ninth-inputs.md)。
 
-## B　全纬度大幅整盘与余下的单盘
+## B　全纬盘、两只活动支撑帽与单一余盘
 
-全时同一张实盘覆盖材料纬度 \(|v|\le1.025\)，面积大于 5.45533，占校准闭球面积 12.157 的 44.8% 以上。已有光滑非凸闭球接住该盘及其负曲率领，保留全时管、同刻双位移、固定面积形式、一对全局内距和正负高斯曲率总量。余下只有一个拓扑盘。须在**同一张整球静态度量**上，逐时给出这个盘的实位置，沿全边界接合硬盘的两阶导数，再对所得整球验证全材料方向和双侧法管。固定面积形式与一对距离尚不足以做到这一步。[全纬度整片及两个不同的接收体](results/R940-every-latitude-of-the-full-inclined-spindle-patch-survives-on-one-calibrated-nonconvex-movie.md) · [各路线实际缺口与旧帽索引](GAPS.md)
+两条固定正宽的负曲率桥把原全纬片及两只各自刚动的支撑帽连成一张精确等距盘，外缘仍是整条负曲领。闭球全时管>.201、初径<2.002，同刻材>.328D₀且像正。剩余命题是在一个固定的材料余盘及静态度量上接好整条边的二喷、在全时保住这些界并验证整域谱精化。[双帽与桥的真实物](results/R940-two-independently-moving-support-caps-and-their-full-saddle-bridges-belong-to-one-exact-metric-disk.md) · [全局缺口](GAPS.md)
 
 ## C　五姿的连续区间和整时连接
 
