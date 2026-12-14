@@ -173,3 +173,4 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 10:27:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 [纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：C3闭球幅.015实际.01497 ppm，幅.016实际.07623 ppm、真对跖弦.03534；续小步和径向均项。全g仍在选，宏幅、平端匹配和真换像均缺。
 
 - 2026-12-14 10:27:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。修正三轴标定诊断列表绝对值错误，加3个镜网恒等空间映射的面积一变；原失败49264898428无数学输出。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+- 2026-12-14 10:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 补回 49263816607 实际中间姿及端点两份档案的编号与摘要，续算16格。

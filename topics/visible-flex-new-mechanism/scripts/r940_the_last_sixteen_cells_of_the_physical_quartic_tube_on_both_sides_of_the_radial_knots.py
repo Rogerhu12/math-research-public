@@ -64,8 +64,8 @@ def restore():
   assert hashlib.sha256(p.read_bytes()).hexdigest()==sha
   return np.load(p,allow_pickle=False)
  a=read('quartic-traces.npz','5d3cbb7fb7b7b0fe1fce11bc70c07f9d9413713f6538901113506911f76920bf')
- b=read('all-intervals.npz','FIRST_SHA')
- c=read('endpoints.npz','SECOND_SHA')
+ b=read('all-intervals.npz','509bd65b161499f8e6cadcf9f44971785a620d3576faea49268d983dfae2ed6a')
+ c=read('endpoints.npz','9d8112513ce6c31ce4fa740825af3171d4ebaad517a9a7e9374db4832a571650')
  coarse_trace=dict(zip(a['ids'],a['coeff']))
  trace=dict(zip(b['ids'],b['coeff']))
  return trace,{k:c[k] for k in c.files}

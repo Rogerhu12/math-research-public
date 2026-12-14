@@ -101,18 +101,18 @@ jobs:
           echo '5d3cbb7fb7b7b0fe1fce11bc70c07f9d9413713f6538901113506911f76920bf  quartic-traces.npz' | sha256sum -c -
           for delay in 0 10 30 90; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/FIRST_ID/zip" > all-intervals.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16731021733/zip" > all-intervals.zip; then break; fi
           done
-          echo 'FIRST_ZIP  all-intervals.zip' | sha256sum -c -
+          echo '7243c42c2398b33c51a1529d70c29e1cb5bde8acd839844b9faf447baaf790dd  all-intervals.zip' | sha256sum -c -
           unzip -p all-intervals.zip 'all-intervals.npz' > all-intervals.npz
-          echo 'FIRST_SHA  all-intervals.npz' | sha256sum -c -
+          echo '509bd65b161499f8e6cadcf9f44971785a620d3576faea49268d983dfae2ed6a  all-intervals.npz' | sha256sum -c -
           for delay in 0 10 30 90; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/SECOND_ID/zip" > endpoints.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16731481281/zip" > endpoints.zip; then break; fi
           done
-          echo 'SECOND_ZIP  endpoints.zip' | sha256sum -c -
+          echo '9f9f5482ab80eec4bd826d8e576fa51218c1bcffbb3dc976f5d545f58c277932  endpoints.zip' | sha256sum -c -
           unzip -p endpoints.zip 'endpoints.npz' > endpoints.npz
-          echo 'SECOND_SHA  endpoints.npz' | sha256sum -c -
+          echo '9d8112513ce6c31ce4fa740825af3171d4ebaad517a9a7e9374db4832a571650  endpoints.npz' | sha256sum -c -
           for delay in 0 10 30 90; do
             sleep "$delay"
             if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16732002722/zip" > physical-local-foci.zip; then break; fi
