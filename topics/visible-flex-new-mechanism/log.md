@@ -112,3 +112,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 
 - 2026-12-14 14:44:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。按八件原生档、十六个初场和四组二喷复原全部689对的真多项式，分级向下复价。
 - 2026-12-14 14:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [非均匀角向样条联压](scripts/r940_nonuniform_physical_angular_splines_on_the_alternating_real_quartic_controls.py)。保持原40角位置表，第二分区取对称非均匀94角24径结点，细峰94..97按原格独立，实二喷及全姿试步共用新基。
+
+- 2026-12-14 14:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [三镜四速度矩全姿](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md#the-first-four-speed-moments-of-all-three-arcs)。49303589213 长度及谐波均降，但子午独网峰147.559，舍；续实位分区与谱锥。
