@@ -1,8 +1,8 @@
-name: Reconstruct the direct quartic trace and the true cap interiors on their common material sites
+name: Lock the analytic quarter boundary and fit the full cap interiors at all times
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_lift_the_true_quartic_trace_and_both_second_derivatives_to_the_physical_cap_interiors.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_first_full_quartic_gap_solve_with_the_second_derivatives_the_fixed_ends_and_six_original_intervals.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -35,7 +35,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_lift_the_true_quartic_trace_and_both_second_derivatives_to_the_physical_cap_interiors.py
+            /topics/visible-flex-new-mechanism/scripts/r940_first_full_quartic_gap_solve_with_the_second_derivatives_the_fixed_ends_and_six_original_intervals.py
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           ref: '2aa86456a8550fcd16de4db25cee884a2bc29048'
@@ -98,7 +98,7 @@ jobs:
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python projection/topics/visible-flex-new-mechanism/scripts/r940_lift_the_true_quartic_trace_and_both_second_derivatives_to_the_physical_cap_interiors.py five/"$parameters" "$parameters"
+          python projection/topics/visible-flex-new-mechanism/scripts/r940_first_full_quartic_gap_solve_with_the_second_derivatives_the_fixed_ends_and_six_original_intervals.py five/"$parameters" "$parameters"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: jet-transfer
