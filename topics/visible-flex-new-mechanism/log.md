@@ -94,3 +94,4 @@
 - 2026-12-14 21:21:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 49393782295已复核五时面积各倍率误差<4e−15。原串行输出的面积球仅数位有效，读回价过粗，故按新弧积分从全域导数重生成未裁平的整时矩。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
 
 - 2026-12-14 21:22:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明。49393782295五时镜弧尺度含奇次角项的十五个倍率误差均<4e−15，故无约束材料价>7.287 ppm仍成立。旧面积控制档案球打印回读影响另一个整时上界，继续重算。
+- 2026-12-14 21:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [十一补实球开网](results/R940-a-flat-open-grid-on-one-thick-macro-motion-with-all-six-axis-feet-preserved.md#the-calibrated-eleven-region-physical-input)。全三镜及交点开带严格同一实姿度量，全球<.00346，管≥.298648、材>.300146D兼像正。余盘需真解。

@@ -156,3 +156,26 @@ This tail has $C^1$ norm at most $C/T$ by the uniform first derivative bound. Th
 Integrate the vector field $V/((1-u)f_c+u f_t)$ from $u=0$ to $u=1$. Differentiating the pullback of this interpolated density shows that the end diffeomorphism pulls $f_t$ back to $f_c$. Its $C^1$ distance from the identity tends uniformly to zero by the bounds just proved. It equals the identity in a common open boundary collar for the chosen family, is identity at $c$, and extends by reflection. After precomposition the metric still equals the one at $c$ on a fixed open grid and the area forms coincide globally. This last material change preserves all images and axis tracks.
 
 The limiting argument selects one finite construction with strict geometric margins. The offered reduction leaves the two-dimensional shear on the eight interior disks to be solved at fixed input.
+## The calibrated eleven-region physical input
+
+**Proved.** Apply the same construction to the [real quartic motion with all three lengths fixed](./R940-calibrating-the-three-complete-mirror-arcs-on-the-macroscopic-eleven-patch-motion.md). This uses the corrected all-clock calculation at 70dee902, run 49394491250, together with the calibrated initial radius bound. There is a single metric induced at a preselected physical clock of the new family with exact full two-dimensional agreement on an open neighborhood of all twelve edges, including every crossing. On the complete sphere the relative error against it is below $.00346$ for all times. One has
+$$
+ D<2.986464749,\qquad
+ \operatorname{reach}\ge .298648>.1000005D,\qquad
+ \delta_{\mathrm{mat}}>.300146D,\qquad \delta_{\mathrm E}>0
+$$
+with both displacement tests at one time. These numbers are for the three-length input followed by the new grid construction. Equality of the area forms off the grid would require a further correction.
+
+Here is the budget, including the smaller tube slack. Before registration the calibrated positions have a common comparison within $137$ ppm. In the [global extension](./R940-one-realized-metric-on-the-three-crossing-mirrors-with-a-global-extension-budget.md) use
+$$
+ R_0=.298649301,\quad q=\sqrt{1.000137/.999863},\quad
+ L\le2.286702,\quad d=.000157 .
+$$
+Indeed $(q-1)L/2<.00015665$. The edge derivative bound is below $.000663$. The three Lipschitz bounds for the prescribed displacement are below $.001052$, including $2d/R_0$. Use $.001053$ for the extension, since $d/.15<.001047$. Take $a_0=.000158,\ j=.00106$ in the projection step. The two squared ratios after composing with the physical motion are between $.9965518$ and $1.0034573$. There is strict room for the final smooth relative approximation and the following grid change.
+
+Use $\tau=10^{-8}$, $K=1/R_0$ and the small width tests above to keep both the position and differential changes below $10^{-10}$. As for the area version, the curvature increase is below $.000004$, while $1/.298648-1/R_0>.0000145$. At old chord length $.04$ the tube slack $(1-.298648/R_0)(.04)^2$ exceeds $6.97\cdot10^{-9}$ and the required error budget is below $1.43\cdot10^{-10}$. The ratio only improves at greater distances. Use the same short-geodesic check at all remaining distances. The initial diameter increases by less than $2\cdot10^{-10}$. Finally the original axis tracks are unchanged and
+$$
+ .89648629622149-2(1.493223)(e^{.000036}-1)-5\cdot10^{-7}
+ >.300146(2.986464749).
+$$
+The critical-value argument therefore applies to the modified sphere. All widths are chosen once. In particular this family has a different metric and a different physical comparison pose from the one in the [horizontal loss calculation](./R940-the-order-of-two-overlapping-mirror-chords-with-a-common-curvature-profile.md#certified-horizontal-loss-from-the-axis-of-the-realized-middle).
