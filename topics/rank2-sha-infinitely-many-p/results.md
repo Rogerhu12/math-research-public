@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4187（The first unprojected coefficients of the two original Fermat rows are the logarithms of two explicit independent rational numbers）**。两原未投影首系数的固定乘法向量精确为38B₁₉(1)=−40[2]+9[3]+7[7]、74B₃₇(1)=72[2]+117[3]−50[5]−35[7]。极大范数Euclid四元数模型、完整旧3型标量1/−1/2及真实三次色逐项给出符号与质量；在5、7的赋值小子式为p单位，故两固定正有理数在所有大p的全p次圆分塔仍独立模pᵇ次幂。原全eta卷积仍必保留，首系数独立不推出其无穷非零。[完整证明](results/R4187-the-first-unprojected-coefficients-of-the-two-original-fermat-rows-are-the-logarithms-of-two-explicit-independent-rational-numbers.md)。
+
 - **R4183（An integral eta product undoes both integrations in the actual Fermat digit and transfers every denominator to its own norm）**。固定超几何核的两次Bol导数恰(9/4)e³(v−729/v)，故K_j=B_j/(2j−1)²且B_j为固定整eta乘积系数、|B_j|≤exp(C√j)。原数位精确−2ΣB_{N−j}a_m(F)/m²÷ΣB_{N−j}a_m(f₀)/m，m=3j+1，分母单位。真扭模型直接验(q/p)无残留；每个未投影箭头熵向量A[A]+B[B]−H[H]给固定Q×⊗Q序列Z_{q,N}，原分子=q_p(Z_{q,N})。素支撑O(N)、坐标exp(C√N)、分母整除固定倍lcm(1,4,…,3N+1)²；保全部原尾项，未证无穷非零。[完整证明](results/R4183-an-integral-eta-product-undoes-both-integrations-in-the-actual-fermat-digit-and-transfers-every-denominator-to-its-own-norm.md)。
 
 - **R4380（The actual signed axis is the entire finite Bloch–Kato line and the original Rankin row measures the whole specialized Selmer group）**。对全部1≤k≤p，Cayley u=(1+√−3S)/(1−√−3S)给Zp[[S]]上真自对偶原CM族；局部H¹是对称双曲平面，BKO实际signed整直和即两条唯一零轴。固定rankzeroη及Kato/Flach在各负权选出原Kummer轴，故原signed线与该高特化的整个BK finite格相等。最小全Selmer复形给同一整方阵A_q(S)，coker A_q(s_k)=完整B_{ν,k}对偶、长度=vR_q(ρ^-k)，含零值/可除情形；S=0为原whole usual Selmer。平方log非零等价k=1群=(Z/p)²；仍缺独立长度上界。[完整证明](results/R4380-the-actual-signed-axis-is-the-entire-finite-bloch-kato-line-and-the-original-rankin-row-measures-the-whole-specialized-selmer-group.md)。
