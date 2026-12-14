@@ -185,3 +185,5 @@
 - [R3421](results/R3421-a-physical-material-direction-in-the-middle-interval.md) 一个真实二进制材料标签的 640 位广义特征值给 .96194903298462<M<1.0187 ppb；定位与误差排序的减量明确分开。
 
 - [R3807](results/R3807-a-local-angular-extension-to-the-left-of-the-b-interval.md) 原 B 八组全域 Gram、几何及接缝全部通过，准确闭段扩至 [7/12,5/8]；仍是 R3783 的十七次全程真降及 .41575<M<.421654，不另计下降。
+
+- [R3552](results/R3552-twenty-three-cubic-updates-on-the-full-pressure-motion.md) 同一完整压力初面在二十三弧加入实际三次位移，逐项保嵌入、reach、位移及所有冻结接缝。

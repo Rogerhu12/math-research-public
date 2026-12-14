@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 2826f98c57fa6616e4c487bbddc2ebcef9336bfc
+Latest README comparison: 0038fbab2a9b0daea16f10b4ef64ccd2847d9a1b
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -18,22 +18,4 @@ Latest README comparison: 2826f98c57fa6616e4c487bbddc2ebcef9336bfc
 - R3851、R3895、R3903 控制两特征波能量和精确胞元；R3887 保指定零波幅钟，R3951、R3995 在新共同初相位上给 C² 实现与全局几何充分检验。全域假设尚需逐项满足。
 - R3524 固定完整压力初面，R3576/R3608 完整压力运动 <311 ppb，已去末冻结返程，接 R3580 前两级保持两次全程真降。另固定 1/128 初面仍有四次真降至 <.468446。继续实际混合 Gram 的全时间包围。
 
-[R3608](results/R3608-keep-the-full-pressure-increment-through-the-terminal-arc.md) 保同一完整压力初面，去掉第 61 钟的冻结返程；剩余 20 径条的局部扰动严格过曲率界，全程上界仍 <311 ppb，厚度与可见位移保持。
-
-[R3369](results/R3369-cancel-chord-variance-in-both-material-charts.md) 两图共同场严格消去弦方差，全部 2287 格正负 Gram 通过，左接弦 <.52、全程 <1.19 ppb；保全部准确弧、厚度及位移，每一正步 s 比 R3353 真降 >.14384813s。
-
-[R3377](results/R3377-clock-radial-and-angular-refinement-on-the-central-shoulder.md) 中央肩部同一物面三向细网格全包围：完整13 <1.371323，保留中央段 <1.039705 ppb；只改证明上界，不计真实下降。
-
-[R3389](results/R3389-simultaneous-fields-on-both-adjoining-chords.md) 两接弦共享物理场同时替换，右弦 <.58、全程 <1.039705 ppb，每一正步对 R3353 真降 >.29414313s；保准确弧、材料初面及全局几何。
-
-[R3405](results/R3405-a-material-lower-bound-in-the-surviving-center.md) 同一 R3389 物面在 .635<t<.656 的真实峰 >.94459 ppb；保留材料标签，逐项支付浮点误差及初面分母。
-
-[R3409](results/R3409-the-surviving-center-beats-piece-nine.md) 第9片整时整球 <.9445 ppb，低于中央真实下界；用既有位移后的数据收紧网格与时间阶数，物面不变。
-
-[R3381](results/R3381-a-translated-chebyshev-window-for-the-central-interval.md) 保留中央肩部用平移 Chebyshev 窗与较紧网格误差包至 <1.0187 ppb，故同一 R3389 全程 <1.0187；对 R3353 真降 >.31514813s，不新增物面层。
-
-[R3413](results/R3413-retain-only-needed-cosine-products-in-the-exterior.md) 十五外肩精确保留所需余弦乘积，统一 <.905932 ppb；所有第13片以外区域 <.9445，真实全峰位于第13片保留肩部。
-
-[R3421](results/R3421-a-physical-material-direction-in-the-middle-interval.md) 一个真实二进制材料标签的 640 位广义特征值给 .96194903298462<M<1.0187 ppb；定位与误差排序的减量明确分开。
-
-[R3807](results/R3807-a-local-angular-extension-to-the-left-of-the-b-interval.md) 原 B 八组全域 Gram、几何及接缝全部通过，准确闭段扩至 [7/12,5/8]；仍是 R3783 的十七次全程真降及 .41575<M<.421654，不另计下降。
+[R3552](results/R3552-twenty-three-cubic-updates-on-the-full-pressure-motion.md) 同一完整压力初面在二十三弧加入实际三次位移，逐项保嵌入、reach、位移及所有冻结接缝。
