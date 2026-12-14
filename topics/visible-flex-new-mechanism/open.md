@@ -13,7 +13,7 @@
 
 [宏幅首姿旋转靶](notes/R940-a-macro-initial-sphere-and-its-actual-orbits-for-a-rotational-metric.md)：固定弦 .896484761、R=.29866，粗网全圆锥将缺陷降至 .133922；新918×481网为 .134200且焦1.039672、半径超门，不能算可行首姿。八轮新方向把焦修至1.001809仍未通过；续扩大交换与真位置复网。q/Q自由，未有固定g换像族。
 
-[固定真实均值首姿](notes/R940-fixed-physical-mean-metrics-and-the-actual-macro-initial-sphere.md)：同570真Gram均值g，14783系数密网86.2335ppm，新网89.4025ppm且焦门失败。已将640×9网纳入可分离真六喷及完整曲率锥，另800×11网验。未有全时1ppm或冻结精化收敛。
+[固定真实均值首姿](notes/R940-fixed-physical-mean-metrics-and-the-actual-macro-initial-sphere.md)：同570真Gram均值g，14783系数/全圆曲率锥17步至85.3530ppm；新1122×801网88.0593ppm、焦.99995653略过.99995。可分离六喷已与真矩阵核对。继续实位/完整几何，并查靶内禀曲率；未有全时1ppm或固定精化收敛。
 
 [三GC缺陷到实际度量与曲率](results/R940-three-gauss-codazzi-defects-control-the-actual-polar-metric-and-curvature.md)：正则极点带权双积分无指数损失，含全部Codazzi、Gauss及实际腰修正；须包全域残差和角一导，尚无候选严界。
 
