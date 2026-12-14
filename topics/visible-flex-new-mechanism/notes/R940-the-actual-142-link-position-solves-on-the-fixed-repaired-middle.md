@@ -95,3 +95,19 @@ The newly introduced $8,840,2$ test peaks at time 2 near $(v,\phi)=(.179275,.276
 | Archive 16814860246 | 774c7819f6ae6d5854bd6cd33b298b010cd178b2fa5d5a7b31ac428d856e211d |
 | retained.npz | 6829f57b4f2c62488ab4d3df5ff1205ad5229e5cb1d138119b84ad75e7b9bf88 |
 | summary.json | 5c839d811a015b8c41e66718a3bd5a49858f8437340a47789e06280b74a2cab3 |
+
+## Realizing the convex waist by a horizontal field on the old cap
+
+**Numerical diagnostic.** The [whole negative band](../results/R940-a-closed-thick-motion-preserving-the-actual-repaired-metric-on-a-whole-negative-waist.md) can follow the old trajectory near the waist. Extending just the horizontal displacement by a fixed radial cutoff produced substantial strain and exceeded the allowed principal curvature in this test.
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/b8dbd346d9fd62d28e10c4ff2cd46e0e35321186/topics/visible-flex-new-mechanism/scripts/r940_smooth_positive_turns_at_the_real_waist_with_a_full_cartesian_extension_at_the_actual_material_points.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/b8dbd346d9fd62d28e10c4ff2cd46e0e35321186/.github/workflows/angular-projection-at-seventeen-spheres.yml) at b8dbd346d9fd62d28e10c4ff2cd46e0e35321186, [run 49405549737, job 152066626041](https://github.com/Rogerhu12/math-research-public/actions/runs/49405549737/job/152066626041). Archive 16816160180 has SHA-256 92ebff5e7dd8dd062ea225ff3a3dcef4caf56a3d28afd8fed763d927f3538aec. The extent.json SHA-256 is ec11b5c20f14c086567641e5b23535665016b85391283be1ba69731fbf3d44fd.
+
+Use the original forty-span input and the physical $H_1$ comparison. Starting from the free-axis panel rates of archive 16813149469, convolve the even extension by the uniform interval with half-width $.0015,.006,.024$ or $.054$ in waist arclength. At time zero mix with the initial explicit turn of the [new closed caps](../results/R940-explicit-closed-caps-and-both-flat-poles-in-a-large-three-mirror-motion.md) to recover the original difference of axis half-chords. Evaluate the position by eight-point Gauss quadrature on each third-panel, using cubic Hermite speed integration from the actual comparison for the arclengths. The horizontal difference $D(\phi)$ is extended by
+$$
+             Y=X+(1-10r^3+15r^4-6r^5)D,\qquad r=\min(1,v/w)
+$$
+with $w=.03125,.075,.15,.26$. Evaluate all first and second partials including the mixed term. Check 720 angular intervals and four radial subdivisions on the part of the old input containing the change. The remaining surface is unaltered. Ten clocks and sixteen spatial choices gave 160 tests. This is a finite collection of individual replacements. It does not use the limiting smoothing and adjustment of the whole-clock proof.
+
+At the first pose the smallest observed peak was 5843.00398 ppm at half-width $.0015$, $w=.03125$, with the curvature product $.29866\max|\kappa_i|$ about 1.18329. Even the smallest curvature product of the sixteen was 1.021868. In the first case the largest mixed entry in the normalized metric difference was about 5142 ppm. Its new waist had sampled rate range $.007209$ to $3.333113$ and sampled minimum of $k-.29866|K_*|$ about $.001363$. Its largest positional change was only $.000934$ in the test, illustrating why a position allowance alone cannot validate the lift.
+
+The minimum of the largest sampled curvature products was above one also at clocks 1, 9, 22, 35 and 43. The smallest observed strain at clock 51 was 86.43 ppm, with tested curvature product below .998. This concerns the sampled old-cap extension alone and does not impose the signed rate condition in obtaining this minimum. The key `feasible` in the output filters by the signed rates at the waist only. The test leaves open a coupled change of the cap and waist.
