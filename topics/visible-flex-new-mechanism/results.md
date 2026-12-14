@@ -20,7 +20,7 @@
 - [联优物全时低于85 ppm](results/R940-a-free-common-tensor-on-the-entire-79-target-motion-and-two-enclosed-physical-prices.md)。同一光滑靶保全族，任靶>84.24559582，管≥.2986651，材>.30008D且像正。
 - [有限时间控制的唯一共同度量](results/R940-a-coordinate-independent-common-metric-from-finitely-many-time-Bernstein-inequalities.md)。逐点严格可行等价统一有限时间细分可行。每点三个变量的对数行列式中心定义一张固定位形的C¹靶。
 - [第二盖任严格凸子午廓换角速也排除](results/R940-no-single-strictly-convex-meridian-profile-can-close-the-enlarged-spindle-by-changing-its-angular-speed.md)。全法圈迫角速不变，双极方向与新中间支撑合用给补片终轴差>1.22，与<.871矛盾。
-- [联优物全时几何与两姿真弦](results/R940-one-material-tensor-for-the-72-control-sphere-motion-with-a-sharp-two-pose-test.md)。目标84的72顶点实物全时管≥.2986651、材>.30008D且像正，在t=3.5与140的同向价迫任意共同靶误差>85.55060026 ppm。
+- [联优物全时几何与两姿真弦](results/R940-one-material-tensor-for-the-72-control-sphere-motion-with-a-sharp-two-pose-test.md)。目标84的72顶点实物全时管≥.2986651、材>.30008D且像正，同一光滑靶下全时误<87 ppm，任靶>85.55060026 ppm。
 - [整斜口硬盘排除第二纺锤盖](results/R940-the-entire-inclined-hard-disk-cannot-close-against-a-single-second-spindle-through-a-nonpositive-region.md)。两簇正支撑弦须缩短>.919；漏极方向逼出轴向差>1.24，直径还逼初系数≤1.001，排除任初末系数的单个第二纺锤盖加全非正余域。
 - [补盘两正支撑必须相互靠近](results/R940-two-positive-support-patches-of-any-spindle-completion-must-approach-by-more-than-eight-tenths.md)。初径≤2.002、达≥.2 的原球面硬盘，任共靶1 ppm大动补全，两簇真实支撑点的跨簇弦均须缩短>.852。排除单刚盖加全非正余域。
 - [各向线性流保整管](results/R940-an-anisotropic-linear-flow-gives-a-larger-position-and-normal-window-on-all-142-links.md)。原142全时位置差≤.0054、单位法差≤.054，曲率过则全管过。只控到旧像的距离可放至.0002174。独立静态拼接允许中心差.0053与法差.0536，不限切向改标。

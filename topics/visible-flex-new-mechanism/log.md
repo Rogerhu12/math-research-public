@@ -403,3 +403,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 10:17:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 [固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同g实际最佳.0001619 ppm；再细GC2.94e−9而实际.0001646，续角/极。自由g96频幅.038实际.6084 ppm、四标.07141；幅.04达3.017 ppm，续局部表示及度量方向。大幅、真像及全时仍缺；整族79 ppm见D节。
 
 - 2026-12-14 10:18:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。各姿三维实位移的正定投影直接保3条线性化镜弧长度，中央姿保2条独立式，另验弧价和双焦。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+
+- 2026-12-14 10:18:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。目标84物12240配对格用原位置直接乘积全过，统一光滑度量误<87 ppm，与先证任靶下界85.55060026相接。

@@ -100,3 +100,50 @@ All five vector fields have radial degree at most five after elevation. The time
 | 3 | 151490751103 | 889969 | afbb2da98df2a79bcc00f701a1edf51862160139f41a33bb3a8775df049cecd0 |
 
 All 24,480 cells pass, with 3538301 accepted leaves. The maximum subdivision depths are five in angle, seven in radius and three in time. No restart on a smaller angular interval was needed. The displacement and the resulting principal curvature bounds meet the [107-millionths transfer theorem](./R940-a-normal-displacement-window-of-107-millionths-on-the-full-142-piece-motion.md), including its three mirror symmetries. This proves the stated embedding, reach, initial diameter and simultaneous marked and unmarked displacement claims.
+
+## One metric for the whole time interval
+
+**Proved by interval arithmetic.** One smooth metric gives maximum relative spectral error strictly below 87 ppm over the entire motion.
+
+At each material point we seek one positive form $h$ satisfying
+$$
+ (1-\epsilon)h\prec G_t\prec(1+\epsilon)h,\qquad G_t=Y_t^*e,             \tag{1}
+$$
+for the entire movie. The physical middle of this movie moves too. The comparison form in (1) is freely chosen.
+
+### Joint space and time test
+
+The [combined position and Gram routine](../scripts/r940_position_jets_of_the_joint_72_real_controls_with_the_full_cubic_history.py) and [complete driver](../scripts/r940_verify_the_joint_physical_trajectory_against_one_common_metric_in_every_paired_material_cell.py) use the same motion as in the two-pose test. The input affine reader is pinned at c2e4c4d4e0121ecda5107a8783a4bd980c9c97e7, and the support for the cubic links at 347a16113ba2d21eafa954b9afe782ab35f6e730. The deformation starts from a common 102-span radial mesh. In the frame $(\partial_v/L,\partial_\phi/C)$ let $W$ denote the Gram matrix at the original undeformed middle of the background motion. On the terminal cell divide the angular vector by the additional factor $\rho$. Throughout the calculation the common spatial scale is dropped from every Gram matrix.
+
+Pair each angular panel $j=0,\dots,119$ with $239-j$. Read the second half in the first label by negating the local angular coordinate and the mixed Gram entry. The old $W$ has exact exchange symmetry. The two halves use the same $W$. The reversal of the order of link time does not affect a test over a full link. Reversing the roles of the panels covers the other angular labels. On the original affine links the time-Bernstein position controls are the two endpoints, including their new displacements. On each cubic link with original position controls $P_i$, use
+$$
+ P_i+(1-i/3)B_k+(i/3)B_{k+1},\quad 0\le i\le3.
+$$
+In both cases of degree $d=1,3$ write $J_i$ for the resulting differential controls. Set $E_i=J_i^\top J_i-W$. The degree $2d$ controls of $G_t-W$ are
+$$
+ \sum_{i+j=\ell}
+ \frac{\binom di\binom dj}{\binom{2d}\ell}\,
+ \frac{E_i+E_j-(J_i-J_j)^\top(J_i-J_j)}{2}.
+$$
+The paired cell thus contains $1+86\cdot3+56\cdot7=651$ symmetric matrices, counting $W$. Each has eleven radial Bernstein coefficients after elevation and interval angular polynomials. All radial derivatives and the products above are enclosed by Arb at 184-bit precision. The code checks that both binary64 endpoints exported to the interval kernel contain their original Arb enclosure strictly between them.
+
+For each radial coefficient on an angular interval choose a symmetric matrix $T$ of binary64 numbers. Test $W+T\succ0$ and, for each temporal coefficient $E$ of every link,
+$$
+ \epsilon(W+T)\pm(E-T)\succ0 .                                      \tag{2}
+$$
+Here $W$ denotes the corresponding radial coefficient interval, and the matrix operations are enclosed outwards. Failure at inner time controls permits time subdivision, holding the **same** $T$. The endpoint controls must pass. Only a complete successful test on all 142 links with one $T$ can accept a radial coefficient. The projection steps that choose $T$ do not need to solve the optimal center problem. A rejected box can instead be split radially by de Casteljau or angularly by re-evaluating the original polynomials on a smaller interval.
+
+At given material coordinates in a successful box use $h=W+\sum_i b_iT_i$ with the radial Bernstein weights $b_i$. Summing (2) first in time at each fixed radial index and then in radius proves (1). The limiting frame at a pole may be chosen along any one approach in a tested panel. Its two vectors remain a basis in the smooth polar chart, and the same choice works for every $t$. One pointwise witness suffices on every shared edge and at each pole.
+
+### Full count and choice of metric
+
+[Run 49241159838](https://github.com/Rogerhu12/math-research-public/actions/runs/49241159838) at fa9fcc4b2751065b7b98faba2ce7f33d7dc28fbe partitions the first angular index by residue modulo four. Each worker checks the full list of pairs assigned to it and all 102 radial spans. The trial levels are 87, 88, 89, 90, 91, 92, 94, 98 and 106 ppm in that order. Each resulting cell bound is a strict upper bound.
+
+| Residue | Job | Paired cells | Counts by bound in ppm | Accepted radial blocks | Output JSON SHA-256 |
+|---|---:|---:|---|---:|---|
+| 0 | 151487754246 | 3060 | 3060 at 87 | 10461 | 10d52f090ed6d7a5f55c575894a96f2e76f060501fbabab88c94cd9d70c0e6ce |
+| 1 | 151487754977 | 3060 | 3060 at 87 | 10640 | c8ed36504f99d9e56fc4e11ca3a3e0970f9b874bdd0b647127e5c361bc7d506f |
+| 2 | 151487754903 | 3060 | 3060 at 87 | 10435 | bec145048759eb8831ec2a02b195b0b970c0b0268dfacae485b98e329ae328fa |
+| 3 | 151487754984 | 3060 | 3060 at 87 | 10376 | e62842e19537a417a681a38ea9da1c231ffe8b98ca4f259e99ec2d67a1f161c0 |
+
+All 12240 paired cells passed with 41912 accepted radial blocks. The maximum subdivision depths are 5 in angle, 6 radially and 9 in time. Use the largest tolerance 87 ppm everywhere. A successful test is preserved on further time subdivision by convexity. The [finite control criterion](./R940-a-coordinate-independent-common-metric-from-finitely-many-time-Bernstein-inequalities.md) at uniform depth nine therefore gives one smooth comparison metric and a specific $C^1$ log determinant center, independent of time. The pair lower bound and these upper tests concern the same motion, so the optimal error lies strictly between 85.55060026 and 87 ppm.
