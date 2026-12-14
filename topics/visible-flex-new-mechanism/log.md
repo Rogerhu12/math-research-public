@@ -375,3 +375,5 @@
 - 2026-12-14 06:58:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 另设第9参考的一参数度量分支：只放开负曲率带内光滑凸起系数，极点二次系数、正帽凸起与腰平台严格为零，三形变量独立并强制真实非线性极相容。用14模和既定局部径向结点推进幅度，所有姿仍须由实际坐标重建判断；此支在选输入，未声称共同固定g连续族。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，脚本 `scripts/r940_active_material_sites_for_a_true_symmetric_velocity_through_the_ninth_position.py` 固定十六层全五姿，新增过第9姿的对称段，按原五姿共靶提取活跃材料方向。
+
+- 2026-12-14 07:01:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 从累计97项真运动提细网格触点，耦合每链两端与一共同物理中姿，检全时分数。
