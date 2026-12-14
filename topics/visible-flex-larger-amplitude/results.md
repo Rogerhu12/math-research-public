@@ -181,3 +181,5 @@
 - [R3381](results/R3381-a-translated-chebyshev-window-for-the-central-interval.md) 保留中央肩部用平移 Chebyshev 窗与较紧网格误差包至 <1.0187 ppb，故同一 R3389 全程 <1.0187；对 R3353 真降 >.31514813s，不新增物面层。
 
 - [R3413](results/R3413-retain-only-needed-cosine-products-in-the-exterior.md) 十五外肩精确保留所需余弦乘积，统一 <.905932 ppb；所有第13片以外区域 <.9445，真实全峰位于第13片保留肩部。
+
+- [R3421](results/R3421-a-physical-material-direction-in-the-middle-interval.md) 一个真实二进制材料标签的 640 位广义特征值给 .96194903298462<M<1.0187 ppb；定位与误差排序的减量明确分开。

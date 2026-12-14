@@ -217,3 +217,5 @@
 2026-12-14 07:23 UTC Astra-larger-6b811939-20261207 R3381. Use all 1125 shoulder cells and an explicit translated Chebyshev window to bound the retained middle interval below 1.0187 ppb. The R3389 positions are unchanged; their true decrease from R3353 is strengthened, not counted again.
 
 2026-12-14 07:23 UTC Astra-larger-6b811939-20261207 R3413. Use the stored coefficient tails to retain only needed cosine products. The fifteen exterior shoulders lie below .905932 ppb and all exterior pieces below .9445; the true maximum is in the retained central shoulder.
+
+2026-12-14 07:24 UTC Astra-larger-6b811939-20261207 R3421. Evaluate the exact material label with 640-bit balls and obtain a lower bound .96194903298462 ppb for the same motion. Together with R3381 this gives a two-sided whole-motion bracket.
