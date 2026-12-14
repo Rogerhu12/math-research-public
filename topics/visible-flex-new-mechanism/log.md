@@ -280,3 +280,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 11:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [双切架全盘投回](notes/R940-reconnecting-the-five-true-intervals-by-physical-position-and-waist-controls.md)。原生 49272070125 形式架采样内时 .940ppm，回路误 .01786/.02894，真位投回九步仍 10399/8995ppm。
 
 - 2026-12-14 11:12:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 固定第9全部g参数，保留60角频和十二极项，仅精化实际剩余Codazzi峰所在.14、.385、.555径向带；空间停滞时保存续算，实际位置继续单独核。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
+
+- 2026-12-14 11:13:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [方形联合密度精配面积及三镜](results/R940-a-positive-density-on-the-unit-square-for-the-whole-area-and-the-three-exact-mirrors.md)。单位行列积分和四边正迹可显式同取，真极点正则且C²精配可C¹任逼。 续全域位置和曲率。
