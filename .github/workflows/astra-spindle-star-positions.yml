@@ -1,0 +1,35 @@
+name: Recover every actual radial position on the full moving spindle sphere
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_fit_one_actual_spherical_direction_map_and_a_radial_field_on_the_full_moving_spindle_return.py'
+      - '.github/workflows/astra-spindle-star-positions.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {tag: inclined, hard: 1.025, nv: 35, ns: 61, m: 8, n: 8}
+          - {tag: widecap, hard: .64, nv: 39, ns: 65, m: 9, n: 9}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip install -q numpy scipy
+      - run: python -m pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_fit_one_actual_spherical_direction_map_and_a_radial_field_on_the_full_moving_spindle_return.py --ns ${{ matrix.ns }} --nv ${{ matrix.nv }} --radial ${{ matrix.m }} --angle ${{ matrix.n }} --hard ${{ matrix.hard }} --steps 115
+        env:
+          OPENBLAS_NUM_THREADS: 1
+          OMP_NUM_THREADS: 2
+      - uses: actions/upload-artifact@v4
+        with:
+          name: spindle-radial-position-${{ matrix.tag }}
+          path: |
+            radial-spindle-cap.npz
+            radial-spindle-cap.json
