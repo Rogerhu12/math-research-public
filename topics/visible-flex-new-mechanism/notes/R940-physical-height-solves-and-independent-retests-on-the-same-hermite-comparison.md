@@ -441,3 +441,44 @@ The spectral columns below are maxima in ppm over these six grids. The last colu
 | Archive 16776319443 | fdb6b2687a68ba79dd06c377a5d6c1da93ee9625b9868cb815233170b1c3db6b |
 | retested.npz | fe3d18cb3778b32993fdd306fa43142e5a7d7db7a0af2158fe548b6e8319d5fe |
 | Tables | f261521c9beba88931bfc0aa8f20f753b3f4a42ab92419f59ad61731d497d037 |
+
+## Three real Cartesian position updates with a fixed comparison and fixed charts
+
+[Script](../scripts/r940_correct_both_material_signs_and_both_true_principal_curvatures_by_the_same_compact_position.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/54853319e5a6c6651e032135e55b50380032d9a5/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 54853319e5a6c6651e032135e55b50380032d9a5, [run 49330228302](https://github.com/Rogerhu12/math-research-public/actions/runs/49330228302), job 151797043341. Use the radial-end positions from archive 16777045705 with their fixed inverse charts and the symmetric comparison at clocks 0, 30 and 35. Retain both the comparison and the entire material map of each pose. Add an independent Cartesian field of bicubic splines with $360\times240$ spans, unit $10^{-9}$. Extend the coefficients evenly except for the coordinate perpendicular to a mirror, which extends oddly. Use zero endpoint coefficients in each odd component. Set all polar coefficients above index 358 to zero, so the last span vanishes through two spatial derivatives. Set coefficients within one index in both variables of the two equatorial axis corners to zero to preserve their positions. The three lengths and area are free to change after this update.
+
+To form the two rows at an active sample, write $F$ for the current position, $V$ for a trial increment and $N$ for its current unit normal. At a material extreme let $d$ be the eigenvector of the physical Gram matrix relative to the chart pullback, normalized in that pullback. The row for reducing the absolute spectral error is
+$$
+ -2\operatorname{sign}(\lambda-1)\langle F_d,V_d\rangle .
+$$
+For a curvature extreme use the unit principal direction $d$ in the current first form, principal curvature $\kappa$, and let $(a,b)$ be the two tangent coefficients of the projection of $F_{dd}$. The row for increasing the margin at radius $R=.29871$ is
+$$
+  2R|\kappa|\langle F_d,V_d\rangle
+  - R\operatorname{sign}(\kappa)\langle N,V_{dd}-aV_1-bV_2\rangle.
+$$
+The last two terms in the normal component account for the moving normal by differentiating $\langle N,F_i\rangle=0$. The first term accounts for the moving Gram denominator. At simple extremes the derivative in the optimizing direction suffices by stationarity. These rows only propose updates. Each retest uses the entire new physical position with its two true derivatives. The finite-difference checks of the chosen rows differ by at most $3.67\cdot10^{-7}$ in spectral ppm and $4.44\cdot10^{-9}$ in the scaled focal units used by the solver.
+
+Train on the union of $(5,720),(8,960),(9,960),(10,960)$ with up to 23 constraint updates. Each takes at most 5500 spectral and 2300 focal rows. Project the accumulated inequalities by nonnegative dual minimization with focal weight .006, nominal spectral target 68 ppm and focal margin target 90 ppm. The best training prices at clocks 0, 30 and 35 are 70.14834, 69.40910 and 68.01950 ppm to displayed precision. Four independently selected grids give the following maxima and the minimum of $10^6(1-R\max|\kappa_i|)$.
+
+The worst sampled spectral price on these four grids drops from 78.26913 to 74.34774 ppm. At clock 35 the worst focal margin goes from $-401.12443$ to $86.88508$ ppm. The largest extra sampled displacement is below $3.27\cdot10^{-8}$. Each pose has retained a single coefficient vector on all grids. This repairs the observed clock-35 violation at the tested sites. Spatial enclosure, continuous time and the global tube are still open for this new family.
+
+| Clock | Radial sites | Angles | Before | After | Margin before | Margin after |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 7 | 1200 | 72.05920 | 71.72648 | 308.45319 | 308.45319 |
+| 30 | 7 | 1200 | 73.01663 | 72.75311 | 224.91578 | 224.91578 |
+| 35 | 7 | 1200 | 70.49771 | 70.49771 | -202.85691 | 132.13675 |
+| 0 | 9 | 1440 | 77.64302 | 70.49914 | 278.97756 | 278.97756 |
+| 30 | 9 | 1440 | 72.20872 | 69.63625 | 225.36976 | 225.36976 |
+| 35 | 9 | 1440 | 69.73396 | 68.37846 | -372.94546 | 86.88508 |
+| 0 | 11 | 1200 | 75.26056 | 71.99948 | 268.80348 | 268.80348 |
+| 30 | 11 | 1200 | 76.60872 | 72.31706 | 229.21685 | 229.21685 |
+| 35 | 11 | 1200 | 74.03541 | 70.97851 | -401.12443 | 100.80463 |
+| 0 | 12 | 960 | 74.38002 | 73.19074 | 304.94135 | 304.94206 |
+| 30 | 12 | 960 | 78.26913 | 74.34774 | 225.36976 | 225.36976 |
+| 35 | 12 | 960 | 75.66988 | 72.89159 | 20.56976 | 134.57051 |
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16779132282 | 1449664bd7136679abe278d9596f80ed17a604971cc80435ca8c8d501c4f173a |
+| retained.npz | 436b439fcb749d585a576012d6b68d1cf45c6d3a0881066aab341f3fb4651b07 |
+| retested.npz | 38710d653651623e36f774c827c22c820be92bb5d79b2274f4349336598ddaa3 |
+| Tables | d963a82c6d5d1cdc3a1e109c13e0944fae6c5b7f2d07d6854021bde88e913476 |
