@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：b1a1ad5c5a3374a6a425f50aab0dac244bc31d97。
+最近已读公开根与本题 README 的提交：7dfbbe0ae2e9fa0aaab00e07ae5d02bdc3595f13。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -31,20 +31,8 @@
 
 ## D cap　整闭球实位移
 
+[整球分级](results/R940-lower-material-errors-on-every-pair-of-the-142-link-motion-by-opening-the-exterior-regions.md)。外部8片96对追加63条真实位置记录，同一光滑靶全时全域严格75.5 ppm，12173对过75.25。初径<2.9864602、管≥.298749、同刻材>.30018D且像正。
+
+[全时实物与定靶索引](notes/R940-index-of-physical-changes-on-the-142-links-and-the-fixed-target.md)。续[内外453对联修](scripts/r940_reopen_every_high_full_time_label_on_the_entire_sphere_with_sparse_cartesian_jet_corrections.py)和[143结全定靶](scripts/r940_all_one_hundred_forty_three_calibrated_physical_knots_and_one_continuous_octant_target.py)。同一对称靶[实测](notes/R940-physical-height-solves-and-independent-retests-on-the-same-hermite-comparison.md)三次中点达73.143、系数76.433，首姿六网77.61、35钟五档焦全欠。全域1 ppm与固定靶加密未过。
+
 [小尺度双向压缩](results/R940-a-positive-floor-with-geometric-slack-forces-full-planar-lower-similarities-at-every-selected-scale.md)。去三镜定中球正底若几何余量统一，则各选定尺度必见原姿全平面最小相似，局部一致且导数强L²收敛。随机条带线平均无需形算子连续模。
-
-[整球分级](results/R940-lower-material-errors-on-every-pair-of-the-142-link-motion-by-opening-the-exterior-regions.md)。689对版同一靶全时全域75.75 ppm，11990对过75、12224对过75.5，仅外部16对待降。
-
-[短测地逆图贯通整链接](results/R940-four-polynomial-tests-for-an-entire-time-link-between-two-registered-physical-positions.md)。两端真导数作四个六次双谱检验，整管由曲率多项式和全程增量转移。物理仿射、材短距≤.0001、|K|≤11.21、导差≤.001时端.72 ppm足保全时1 ppm，尚缺实端。连续靶可改用归一球面弦的4/8次检验，同接均方斜率门。同八分片分母平方≥1/2，六个导数界可给保端消差的双号逐系数检验。
-
-[三镜四量联校](results/R940-opening-the-three-mirrors-with-four-quadratic-physical-corrections-and-the-entire-thickness-budget.md)。首末70μ、内时120μ、峰斜.0095及面弧均方根.0015，四个零一变允许动镜、轴和窄条。终焦半径≥.298684即整管并同刻材>.300075D、像正。未证全盘谱。
-
-[61线四向必付75.5333296 ppm](results/R940-four-directions-on-the-material-line-61-forced-the-joined-update-and-a-second-contact-remains-at-71.md)。整块跨界实改已穿过，现71边仍须75.2754578，49边须74.4570804，续[开放三边](scripts/r940_open_the_outer_line_at_71_and_advance_a_moving_directional_threshold_on_both_sides.py)。
-
-[实方向联压后的同一整球](results/R940-simultaneous-physical-corrections-from-the-matched-material-directions-on-the-sixteen-region-sphere.md)。改两端且联动逐结二喷。整球同一靶仍过75.75 ppm，合55和66后共689对过75.5，其中687对过75.4，595对过75。另开71边的725对版同过75.5，跨71整12对同过75.25。续[复原全场](scripts/r940_reconstruct_every_control_of_the_689_pair_motion_and_price_all_tightening_levels.py)。
-
-[全时实物与定靶索引](notes/R940-index-of-physical-changes-on-the-142-links-and-the-fixed-target.md)。保七改首末的最优全时价在76.0248496与76.1 ppm之间。C改端已75.75。[原物70至75.75分级](scripts/r940_lower_the_material_ceiling_on_all_12240_paired_exterior_cells_before_knot_recovery.py)后，续[外区实压](scripts/r940_fit_the_disjoint_exterior_components_of_the_lower_142_link_price_with_shared_corner_jets.py)与[内外跨镜](scripts/r940_reopen_every_high_full_time_label_on_the_entire_sphere_with_sparse_cartesian_jet_corrections.py)。
-
-[两心补偿平方](results/R940-an-exact-height-and-registration-square-at-a-fixed-metric-on-the-physical-142-link-motion.md)两号系数均大于.309²，坐标有限步可含末面积修正，单根有无斜率零误差式。[定靶五姿](notes/R940-physical-height-solves-and-independent-retests-on-the-same-hermite-comparison.md)旧小场三次七网峰110.81，换双线性77.68。五结点对称零小场斜率四次双号浮测≤74.84 ppm。续[143结全定靶](scripts/r940_all_one_hundred_forty_three_calibrated_physical_knots_and_one_continuous_octant_target.py)、四半段系数76.433、中点73.143[五次二分](scripts/r940_bisect_the_eighth_degree_material_chord_and_compare_with_true_cubic_interior_prices.py)的[实三次段](scripts/r940_eighth_degree_material_chord_and_both_eighteenth_degree_curvature_signs_on_the_actual_cubic_links.py)、九测85.1341[积分斜率放宽](scripts/r940_four_constraints_with_integrated_area_and_mirror_slope_allowances_on_the_same_hermite_comparison.py)和九测焦半径.298682、十测103.833的[开镜真横场](scripts/r940_transverse_physical_height_with_mirror_compatible_normal_interpolation_and_four_integral_recoveries.py)。[先混合真位置再四标定](scripts/r940_calibrate_the_blended_transverse_and_radial_heights_before_pricing_one_symmetric_material_tensor.py)同新靶，首姿六网77.61、35钟五档焦全欠。续[全三轴移动](scripts/r940_correct_both_material_signs_and_both_true_principal_curvatures_by_the_same_compact_position.py)。四标定全域等面积和镜网同张量，余盘仍缺剪切。
-
-[非特征峰区](results/R940-every-first-order-metric-change-on-the-remaining-76-3-region-is-available-by-physical-perturbation.md)三应变稠密，七改与四十原物均有严格下降。[正局部极小](results/R940-a-locally-optimal-physical-motion-needs-an-open-set-of-peak-labels.md)在有限阶、无直段假设下须有整片峰。

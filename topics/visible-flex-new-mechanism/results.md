@@ -1,7 +1,7 @@
 # results：当前结论与完整历史索引
 
 - [小尺度双向压缩](results/R940-a-positive-floor-with-geometric-slack-forces-full-planar-lower-similarities-at-every-selected-scale.md)。去三镜定中球正底若几何余量统一，则各选定尺度必见原姿全平面最小相似，局部一致且导数强L²收敛。随机条带线平均无需形算子连续模。
-- [整球分级](results/R940-lower-material-errors-on-every-pair-of-the-142-link-motion-by-opening-the-exterior-regions.md)。689对版同一靶全时全域75.75 ppm，11990对过75、12224对过75.5，仅外部16对待降。
+- [整球分级](results/R940-lower-material-errors-on-every-pair-of-the-142-link-motion-by-opening-the-exterior-regions.md)。外部8片96对追加63条真实位置记录，同一光滑靶全时全域严格75.5 ppm，12173对过75.25。初径<2.9864602、管≥.298749、同刻材>.30018D且像正。
 - [纯材料整球应力](results/R940-pure-material-stress-tests-for-the-entire-closed-sphere-with-a-quadratic-angular-remainder.md)。真实角应力仅付二阶各向异性能，任正椭圆的镜不变对偶核维数等于不动向量维数。
 - [短测地逆图贯通整链接](results/R940-four-polynomial-tests-for-an-entire-time-link-between-two-registered-physical-positions.md)。两端真导数作四个六次双谱检验，整管由曲率多项式和全程增量转移。物理仿射、材短距≤.0001、|K|≤11.21、导差≤.001时端.72 ppm足保全时1 ppm，尚缺实端。连续靶可改用归一球面弦的4/8次检验，同接均方斜率门。同八分片分母平方≥1/2，六个导数界可给保端消差的双号逐系数检验。
 - [真中姿固定靶的整时异号分离](results/R940-the-full-physical-motion-has-separated-opposite-spectral-peaks-against-its-actual-middle-metric.md)：12240对格、1738243叶，真峰>118.66706 ppm、同时双号<117.9 ppm，可保中姿和宏/管作严格微降。

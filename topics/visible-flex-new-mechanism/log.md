@@ -295,3 +295,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 16:19:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [小尺度双向压缩](results/R940-a-positive-floor-with-geometric-slack-forces-full-planar-lower-similarities-at-every-selected-scale.md)。去三镜定中球正底若几何余量统一，则各选定尺度必见原姿全平面最小相似，局部一致且导数强L²收敛。随机条带线平均无需形算子连续模。 续全域位置和曲率。
 
 - 2026-12-14 16:19:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。回到689对版重开全部高于75.25的真闭配对及一格邻域，联合角向跨镜相容二喷，再查真实位、厚、两谱号。更新角向投影工流。
+
+- 2026-12-14 16:21:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。8片共96对外区修真位置、两主曲率及端点管全部核过，同靶整球全时75.5 ppm，续453对跨界。D旧入口压到索引。
