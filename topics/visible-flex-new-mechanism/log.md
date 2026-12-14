@@ -406,3 +406,4 @@
 - 2026-12-14 13:36:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在76.3高区对单一比较张量拟合三个线性应变，扩展实位置五项二次喷，逐项复核全时谱及双管。
 
 - 2026-12-14 13:38:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。对95..97两侧实钟同时拟合完整应变，重算比较靶及位置二次项、试步，再作整支撑实谱及真管。
+- 2026-12-14 13:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [真实二次Gram步长](scripts/r940_accept_quartic_steps_by_the_actual_quadratic_gram_law_and_retain_longer_trial_contacts.py)。285物理每次方向都在固定540×5×8真二次全族试七步含零，保下降者。对应长步单独收集约束避免漏峰，终物独网上检。
