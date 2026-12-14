@@ -303,3 +303,5 @@
 - 2026-12-14 09:22:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。首九姿全部有实改，但720角六分时网误88.108 ppm、焦>1.000448，位置修正需一起保段内焦与共靶谱。
 
 - 2026-12-14 09:23:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 已证三GC缺陷的带权实际度量/曲率界，推广R1313到正则极点、非弧长与两Codazzi误差，显式支付腰修正；用于后续全域候选验证，不以采样替代包络。
+
+- 2026-12-14 09:24:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。对40区间输入用每半步三轴平方伸缩移动两极一喷，以真实方向价联优共同度量，另做不削管的同端分支。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
