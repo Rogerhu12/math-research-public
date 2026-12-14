@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 114c97f3fa8a6b975eeab55d52244c1137095a2f
+Latest README comparison: 87688bb0f1a052795edcb8ffd32f08c7732aca16
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -35,3 +35,5 @@ Latest README comparison: 114c97f3fa8a6b975eeab55d52244c1137095a2f
 [R3524](results/R3524-the-full-pressure-reference-and-moving-positions.md) 固定完整压力初面及其真实度量，重优两弧物理姿态；初面与两弧在全部 781 个受影响径条上通过曲率界 <3.0238，衰减至零亦成立。
 
 [R3580](results/R3580-full-time-decreases-on-two-fixed-pressure-references.md) 全材料严格界给完整压力初面相对 B 的误差 <2.2 ppb，据此在固定完整初面有两次全程真降；另固定 1/128 初面有四次真降至 <.468446。
+
+[R3532](results/R3532-a-complete-pressure-movie-with-frozen-end-joins.md) 固定 R3524 初面构成完整压力运动；外段和冻结接头都通过曲率、嵌入、厚度、位移及 C² 连续性检验，继续严格包围全程度量价。
