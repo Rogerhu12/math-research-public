@@ -176,3 +176,22 @@ Using the unchanged 72 linear increments as a starting point, add 80 angular int
 | 71 | 36.33293 | 36.33293 | 36.39817 | 36.39817 | 36.76291 | 36.76291 | 0.98449348 |
 
 The eight nontrivial comparisons improve on their respective added grids. The two interior solutions are independent of the separate coupled-link computation. Their apparent improvement does not price a connection. These are samples on five fixed clocks.
+## A denser coefficient array is a different input
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/ea9a588e1e6dd2ae1f84e1c68c4c8e95bc9c005a/topics/visible-flex-new-mechanism/scripts/r940_thicken_the_anchor_grid_on_the_eighth_clock_middle_reference_without_changing_the_poses.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/ea9a588e1e6dd2ae1f84e1c68c4c8e95bc9c005a/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49379474638](https://github.com/Rogerhu12/math-research-public/actions/runs/49379474638), job 151973884942. Archive 16803424998 SHA-256 c708343b627f9afc61f22a6cdd05331704cff0086e81eefddfc594ba6057edb9. The material-spline.npz SHA-256 is 07324b7f33ef6bf34317f15a498927e04d04003d491627c9186663908d786904, control digest fa0ac0467d1a19858ef3f282eaf879fb9116dccf75e9e04ae62873962189e64c.
+
+Resample the reference history at 569 times and their reflections, on $960,8$ material anchors. Rebuild a separate coefficient file and hold that file fixed on every grid in a row. The original [49378278379](https://github.com/Rogerhu12/math-research-public/actions/runs/49378278379) stopped after forming the six blocks because the exchange ordering was local to each block. The cited run also defines the order at the final check. Here the two filter parameters are angular and radial, still in index units.
+
+| two bandwidths | $480,4,4$ | $720,5,8$ | $960,8,8$ | $1200,7,12$ | minimum $K$ | maximum $K$ |
+|:---|---:|---:|---:|---:|---:|---:|
+| 0, 0 | 74.99270 | 80.18341 | 74.99274 | 78.71674 | -26.31750 | 18.55252 |
+| 0.45, 0.45 | 78.00153 | 83.58351 | 78.00153 | 80.40349 | -21.56703 | 15.22158 |
+| 0.55, 0.7 | 84.16986 | 90.78030 | 84.16986 | 84.20286 | -13.89117 | 23.15845 |
+| 0.75, 0.55 | 80.87631 | 86.93862 | 80.87631 | 82.15289 | -16.45004 | 17.17633 |
+| 0.75, 0.75 | 85.11613 | 91.85457 | 85.11613 | 84.85333 | -14.30261 | 23.56901 |
+| 1, 0.75 | 85.17769 | 91.91105 | 85.17769 | 84.90845 | -14.15494 | 23.30975 |
+| 0.75, 1 | 88.75168 | 95.84320 | 88.75168 | 87.51620 | -14.97707 | 20.62133 |
+| 1, 1 | 88.80143 | 95.88796 | 88.80143 | 87.56162 | -14.82560 | 20.37439 |
+| 1.25, 0.75 | 85.25614 | 91.98310 | 85.25614 | 84.97846 | -13.98753 | 23.04515 |
+
+These are sampled intrinsic curvatures and peak prices in ppm. Every bandwidth here has samples with $|K|>1/.298645^2$. This is a warning for a limit of approximations at that absolute tube scale. The numerical extrema alone are insufficient for a rigorous obstruction. The earlier coefficient field at $480,4$ remains independent of this test. Changing the reference coefficients at the same time as refining a physical solver would not test the required fixed input.
