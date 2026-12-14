@@ -567,9 +567,9 @@ class Dual:
         N=cross(B,A)/np.sqrt(det)
         l,m,n,kh,kl=pencil((a,b,c),[-R*dot(N,t) for t in [C,D,E]])
         foci=[];grad=[]
-        w=.00239
+        w=.00148
         for sign,J in [(1.,kh),(-1.,kl)]:
-            hit=sign*J>.944
+            hit=sign*J>.966
             if not hit.any():continue
             hh=hit.ravel()
             theta=.5*np.arctan2(np.sqrt(2.)*m[hit],(l-n)[hit])
@@ -596,7 +596,7 @@ class Dual:
         if hit.any():
             wa=.00069
             grad.append(maps[1][2][hit.ravel()].multiply((-wa/radial[hit])[:,None]).tocsr())
-            foci.append(w*.9921+wa*(.0305-floor[hit]))
+            foci.append(w*.9921+wa*(.0075-floor[hit]))
         cyl=(dot(F[:2],N[:2])-R*dot(N[:2],N[:2]))/radial**2
         hit=cyl<.105
         if hit.any():
@@ -608,15 +608,15 @@ class Dual:
             nn=N[:,hit];t=nn.copy();t[2]=0.
             vals=[t,-x*nn,-y*nn]
             grad.append(sum(P[h].multiply((-wc*u/r2)[:,None]) for row,matrix in zip(vals,maps[:3]) for u,P in zip(row,matrix)).tocsr())
-            foci.append(w*.9921+wc*(.060-cyl[hit]))
+            foci.append(w*.9921+wc*(.014-cyl[hit]))
         if i==0:
             grad.append(-.8*self.mark)
-            foci.append(np.array([.8*(.89650-(F[0,0,0]-F[1,0,-1]))+w*.9934]))
+            foci.append(np.array([.8*(.896468-(F[0,0,0]-F[1,0,-1]))+w*.9934]))
             radius=np.sqrt(dot(F,F))
-            hit=radius>1.493056
+            hit=radius>1.49338
             if hit.any():
                 grad.append(sum(P[hit.ravel()].multiply((.24*t[hit]/radius[hit])[:,None]) for P,t in zip(maps[0],F)).tocsr())
-                foci.append(.24*(radius[hit]-1.49331)+w*.993)
+                foci.append(.24*(radius[hit]-1.493798)+w*.993)
         if grad:
             W=sp.vstack(grad,format='csr')
             k0=np.concatenate(foci)
@@ -633,253 +633,6 @@ def flip_e(E):
 def normop(E):
     a,b,c=E
     return .5*(abs(a+c)+np.sqrt((a-c)**2+2.*b*b))
-def unified(vals):
-    B=sum(vals[:-1])+.5*vals[-1]
-    return (B+flip_e(B))/(2*len(vals)-1)
-import ctypes,subprocess
-def build():
-    Path('plane.cc').write_text(r"""#include <cmath>
-#include <algorithm>
-using namespace std;
-extern "C" void center(int h,int w,int l,int steps,double** E,double* B){
- int n=h*w,t=(w+1)/2;
- #pragma omp parallel for num_threads(4) schedule(dynamic,128)
- for(int ix=0;ix<h*t;ix++){
-   const int i=ix/t,j=ix-i*t,k=i*w+j,r=i*w+w-1-j;
-   double a[32],b[32],d[32],x=0,y=0;
-   int m=0;
-   for(int g=0;g<l;g++){
-      for(int side=0;side<(g+1==l?1:2);side++){
-         int u=side?r:k;
-         double p=E[g][u],q=E[g][2*n+u];
-         a[m]=(p+q)*.5;b[m]=(p-q)*.5;d[m]=(side?-1.:1.)*E[g][n+u]*sqrt(.5);
-         x+=b[m];y+=d[m];m++;
-      }
-   }
-   x/=m;y/=m;
-   double R=1.e-40;
-   for(int u=0;u<m;u++)R=max(R,(x-b[u])*(x-b[u])+(y-d[u])*(y-d[u]));
-   double ex=1,ey=1,ez=0,scale=sqrt(R);
-   double best=1.e50,bx=0,by=0,bt=0;
-   for(int it=0;it<steps;it++){
-      if(k==r)y=0.;
-      int ip=0,iz=0;double plus=-1.e50,minus=plus,di=0,dj=0;
-      for(int u=0;u<m;u++){
-         double f=x-b[u],g=y-d[u];
-         double D=sqrt(f*f+g*g);
-         if(D+a[u]>plus){plus=D+a[u];ip=u;di=D;}
-         if(D-a[u]>minus){minus=D-a[u];iz=u;dj=D;}
-      }
-      if(plus+minus<best){
-          best=plus+minus;bx=x;by=y;bt=.5*(plus-minus);
-      }
-      if(best-(a[ip]-a[iz]+hypot(b[ip]-b[iz],d[ip]-d[iz]))<2.e-15)break;
-      di=di>0?1./di:0.;dj=dj>0?1./dj:0.;
-      double gx=(x-b[ip])*di+(x-b[iz])*dj;
-      double gy=(y-d[ip])*di+(y-d[iz])*dj;
-      if(k==r)gy=0.;
-      double u=ex*gx+ez*gy,v=ez*gx+ey*gy,L=gx*u+gy*v;
-      if(L<1.e-24)break;
-      L=1./sqrt(L);
-      u*=L;v*=L;
-      x-=(scale/3)*u;y-=(scale/3)*v;
-      ex=(ex-2./3*u*u)*(4./3);ey=(ey-2./3*v*v)*(4./3);
-      ez=(ez-2./3*u*v)*(4./3);
-   }
-   B[k]=B[r]=bt+bx; B[2*n+k]=B[2*n+r]=bt-bx;
-   B[n+k]=by*sqrt(2.); B[n+r]=-B[n+k];
- }
-}""")
-    subprocess.run(['g++','-march=native','-std=c++17','-O3','-fopenmp','-shared','-fPIC','plane.cc','-o','plane.so'],check=True)
-    lib=ctypes.CDLL('./plane.so')
-    fn=lib.center
-    fn.argtypes=[ctypes.c_int]*4+[ctypes.POINTER(ctypes.c_void_p),ctypes.c_void_p]
-    fn.restype=None
-    return fn
-fast=build()
-def center_field(vals,n):
-    if not n:return unified(vals)
-    data=[np.ascontiguousarray(q,dtype='d') for q in vals]
-    _,h,w=data[0].shape
-    out=np.empty_like(data[0])
-    assert len(data)<17
-    a=(ctypes.c_void_p*len(data))(*[y.ctypes.data for y in data])
-    fast(h,w,len(data),n,a,out.ctypes.data)
-    assert np.isfinite(out).all()
-    return out
-def evaluate(D,Y,steps=8,log_info=False):
-    old=[D.price(i,v) for i,v in enumerate(Y)]
-    A=[err(*whiten(v,D.mult)) for v in Y]
-    c=center_field(A,steps)
-    def price(c):return max(float(normop(x-c).max()) for x in A)/(1.-float(normop(c).max()))
-    bound=price(c)
-    good=all(D.bound(i,q) for i,q in enumerate(old))
-    if log_info:
-        group=A+[flip_e(x) for x in A[:-1]]
-        lb=0.
-        for j in range(1,len(group)):
-            for i in range(j):
-                ratio=normop(group[i]-group[j])/(2.+normop(group[i]+group[j]))
-                if ratio.max()>lb:
-                    u,v=np.unravel_index(np.argmax(ratio),ratio.shape)
-                    lb=float(ratio[u,v]);pair=[i,j,float(D.N.v[u]),float(D.N.phi[v])]
-        log("CENTER_EVAL",active=pair,lower=lb,old=old,bound=bound,mean=price(unified(A)),center_shift=float(normop(A[-1]).max()),steps=steps,
-            ref=float(normop(c).max()),sites=int(np.prod(c.shape[1:])),good=good,seconds=time.monotonic()-started,memory=memory())
-    extra=max(0.,max(q['focus'][0] for q in old)-.99751)
-    radius=old[0]['radius'][0]
-    if radius>1.49346 or old[0]['gap']<.6*radius+.000052:return np.inf
-    if any(a['height'][0]>-.014 or a['cylinder'][0]>-.03 for a in old):return np.inf
-    p=np.maximum.reduce([normop(x-c) for x in A])/bound
-    return (.76+.24*float((p**48).mean()**(1./48)))*bound+.00027*extra+.018*max(0.,extra-.00119)
-
-def trust_table(D,grid):
-    def bases(t):
-        y=reflected(np.asarray(t))
-        n=len(y)-4;out=[]
-        B=sp.eye(n,format='csr')
-        for p in (3,2,1):
-            out.append((B,sum(y[k:k+n] for k in range(1,p+1))/p))
-            h=p/(y[p+1:n+p]-y[1:n])
-            step=sp.diags((-h,h),(0,1),shape=(n-1,n),format='csr')
-            B=step@B;y=y[1:-1];n-=1
-        return out
-    X=bases(grid["knots"])
-    Y=bases(np.linspace(0.,np.pi/2,grid["angular"]+1))
-    parts=[];weights=[]
-    # Reflected spline coefficients at derivative orders (2,0), (1,1)
-    # and (0,2), plus both first derivatives. Evaluate reciprocal radius
-    # at clipped Greville sites here only as a trust region metric.
-    for (i,j),cost,r in zip(D.N.pairs[1:],[.00125,.00125,.000064,.000092,.000064],[.0044,.0044,.164,.132,.164]):
-        U,x=X[i];V,_=Y[j]
-        scale=D.N.L**(-i)*(D.N.C*np.maximum(.058,1.-x))**(-j)
-        B=sp.kron(sp.diags(scale)@U,V,format='csr')
-        for _,_,P in D.maps[0]:
-            Q=(cost*B@P).tocsr();Q.eliminate_zeros()
-            Q=Q[np.diff(Q.indptr)>0]
-            parts.append(Q)
-            weights.append(np.full(Q.shape[0],cost*r))
-    W=sp.vstack(parts,format='csr')
-    W=sp.hstack([W,sp.csr_matrix((W.shape[0],D.np))],format="csr")
-    log("TRUST_TABLE",columns=W.shape[1],rows=W.shape[0],nnz=W.nnz,memory=memory())
-    return W,W.T.tocsr(),.24*np.concatenate(weights),(W.T@W).tocsr()
-
-class Local:
-    def __init__(self,D,i,Y,mu,target,weights,guard):
-        self.shape=D.shape
-        H,self.B,e,W,k,w=D.normal(i,Y)
-        self.res=e-target
-        self.q=weights
-        self.offset=np.maximum(k-w*guard,0.)
-        pressure=3.35
-        self.contact=-pressure*(W.T@self.offset)
-        H=H+(pressure-1.)*(W.T@W)
-        for B in self.B:
-            H=H+B.T@(B.multiply((self.q-1.).ravel()[:,None]))
-        H=H+mu*D.reg+sp.eye(D.n,format="csr")*3.e-14
-        self.work=factor(H)
-        self.start=self.work(self.contact-self.adj(self.res))
-    def adj(self,q):
-        return sum(P.T@a.ravel() for P,a in zip(self.B,q*self.q))
-    def image(self,d):return np.array([(P@d).reshape(self.shape) for P in self.B])
-    def solve(self,q):return self.work(self.adj(q))
-    def view(self,c):return self.q*(c-self.image(self.solve(c)))
-
-def fold_sum(vals):
-    u=sum(vals[:-1])+.5*vals[-1]
-    return u+flip_e(u)
-
-def propose(train,central,Y,mu,term,cycles,guard):
-    exponent,high,hold=term
-    bases=[train]*(len(Y)-1)+[central]
-    raw=[err(*whiten(v,train.mult)) for v in Y]
-    center=center_field(raw,74)
-    error=[normop(a-center) for a in raw]
-    peak=max(float(q.max()) for q in error)
-    scales=[1.+high*(q/peak)**exponent for q in error]
-    regions=[int((a>1.+high*.12).sum()) for a in scales]
-    log("SCHUR_INIT",peak=peak,active=regions,power=exponent,steps=cycles,memory=memory())
-    rows=[Local(D,i,F,mu,center,W,guard) for i,(D,F,W) in enumerate(zip(bases,Y,scales))]
-    # Eliminate all displacement unknowns. Only an exchange-invariant
-    # correction to the comparison on this sample survives in the system.
-    w0=sum(scales[:-1])+.5*scales[-1]
-    M=w0+w0[:,::-1]
-    P=(1.+hold)*M
-    def schur(dc):
-        return fold_sum([row.view(dc) for row in rows])+hold*M*dc
-    def coupled(y,n):
-        x=np.zeros_like(y)
-        r=y.copy()
-        h=r/P
-        d=h.copy()
-        top=float((r*h).sum())
-        initial=top
-        for i in range(n):
-            t=schur(d)
-            den=float((d*t).sum())
-            if den<=1.e-30:break
-            alpha=top/den
-            x+=alpha*d
-            r-=alpha*t
-            h=r/P
-            v=float((r*h).sum())
-            if v<initial*1.e-13:break
-            d=h+(v/top)*d
-            top=v
-        log("REDUCED",steps=i+1,start=initial,final=top,max=float(normop(x).max()),sym=float(abs(x-flip_e(x)).max()),memory=memory(),seconds=time.monotonic()-started)
-        return x
-    rhs=fold_sum([z.q*(z.res+z.image(z.start)) for z in rows])
-    dc=coupled(rhs,cycles)
-    d=[row.start+row.solve(dc) for row in rows]
-    # Reuse the same full coupled inverse on the exact second-order Gram term.
-    B=[quad(*whiten(D.apply(a),D.mult)) for a,D in zip(d,bases)]
-    initial=[-row.solve(q) for row,q in zip(rows,B)]
-    z0=coupled(fold_sum([row.q*(q+row.image(a)) for row,q,a in zip(rows,B,initial)]),max(8,cycles//2))
-    dd=[a+row.solve(z0) for a,row in zip(initial,rows)]
-    fit=max(float(normop(row.res+row.image(v)-dc).max()) for row,v in zip(rows,d))
-    log("FORECAST",first=fit,raw=peak,curvature=max(float(normop(q).max()) for q in B),steps=cycles,seconds=time.monotonic()-started)
-    return d,dd
-
-def marks(check,Y,cfg,clock):
-    # One pair comprises azimuth j and its exchanged material azimuth.
-    v,w=check.shape
-    vals=[err(*whiten(p,check.mult)) for p in Y]
-    center=center_field(vals,44)
-    value=np.maximum.reduce([normop(v-center) for v in vals])
-    pressure=np.zeros_like(value)
-    for P in Y:
-        _,A,B,C,D,E=P
-        a,b,c=dot(A,A),dot(A,B),dot(B,B)
-        N=cross(B,A)/np.sqrt(a*c-b*b)
-        _,_,_,hi,lo=pencil((a,b,c),[-cfg["R"]*dot(N,t) for t in (C,D,E)])
-        pressure=np.maximum(pressure,np.maximum(hi,-lo))
-    half=(w+1)//2
-    def pair(p):return np.maximum(p,p[:,::-1])[:,:half].ravel()
-    V=pair(value);F=pair(pressure)
-    def top(z,n):return np.argpartition(z,-n)[-n:]
-    select=cfg['select']
-    rng=np.random.default_rng(1221+clock)
-    # The correction has cubic support on the NEW mesh. Always impose
-    # the tensor product of actual knots and their material midpoints.
-    # Supplement with pairs at staggered thirds, pressure and recent misses.
-    g=check.design
-    vv=check.N.v
-    knots=np.asarray(g['knots'])
-    def closest(z):
-        k=np.clip(np.searchsorted(vv,z),1,len(vv)-1)
-        return k-(np.abs(vv[k-1]-z)<np.abs(vv[k]-z)).astype(int)
-    ri=closest(np.r_[knots,.5*(knots[1:]+knots[:-1])])
-    w1=2*g['angular']
-    sj=np.rint(np.arange(w1//2+1)*(w-1)/w1).astype(int)
-    lattice=(ri[:,None]*half+sj[None,:]).ravel()
-    # Staggered checks in the complementary cells.
-    size=cfg["strata"]
-    spread=((np.arange(size)+rng.random(size))*len(V)/size).astype(np.int64)
-    indices=np.unique(np.r_[0,lattice,spread,top(F,select//2),top(V,select),check.failed])
-    a,b=np.divmod(indices,half)
-    i=np.stack((a,a),axis=1);j=np.stack((b,w-1-b),axis=1)
-    log("ENRICH",cycle=clock,sites=int(i.size),maximal=float(V.max()),focus=float(F.max()),seconds=time.monotonic()-started)
-    return i,j
-
 def compact(P):
     ind=np.argsort(-np.abs(P),axis=1)[:,:4]
     wt=np.take_along_axis(P,ind,axis=1)
@@ -907,28 +660,6 @@ def whole_penalty(d,weights):
     assert abs(predicted-true)<2.e-10*max(1.,true)
     log("ENTIRE_PENALTY",n=d.n,predicted=predicted,direct=true,memory=memory())
     return R/np.prod(d.shape)
-
-def catch_rejected(check,Y,cfg,cycle):
-    vals=[err(*whiten(p,check.mult)) for p in Y]
-    center=center_field(vals,36)
-    qty=np.maximum.reduce([normop(x-center) for x in vals])
-    del vals,center
-    f=np.zeros_like(qty)
-    for X,U,V,A,B,C in Y:
-        a,b,c=dot(U,U),dot(U,V),dot(V,V)
-        N=cross(V,U)/np.sqrt(a*c-b*b)
-        _,_,_,hi,lo=pencil((a,b,c),[-cfg['R']*dot(N,T) for T in (A,B,C)])
-        f=np.maximum(f,np.maximum(hi,-lo))
-    n=cfg['excursion']
-    def top(z,n):
-        paired=np.maximum(z,z[:,::-1])[:,:(z.shape[1]+1)//2].ravel()
-        return np.argpartition(paired,-n)[-n:]
-    old=getattr(check,'failed',np.array([],dtype=np.int64))
-    add=np.unique(np.r_[top(qty,n//2),top(f,n-n//2)])
-    check.failed=np.unique(np.r_[add,getattr(check,'recent',np.array([],dtype=int))])
-    check.recent=add
-    log("EXCURSION",cycle=cycle,spectral=float(qty.max()),focal=float(f.max()),points=len(check.failed),
-        retained=len(np.intersect1d(old,check.failed)),seconds=time.monotonic()-started,memory=memory())
 
 def sampled(check,Y,i,j):
     import copy
@@ -967,88 +698,121 @@ def sampled(check,Y,i,j):
     log("MAP_TEST",error=diff,memory=memory(),seconds=time.monotonic()-started)
     return z,T
 
+def value(t):
+    return 4*t*(1-t),4*t*(1-t)*(2*t-1)
+def segment(Y,t):
+    X,B,U,V=Y
+    a,b=value(t)
+    return (1.-t)*X+t*B+a*U+b*V
+def opening(cfg):
+    def source(path,sha):
+        file=Path(path)
+        assert hashlib.sha256(file.read_bytes()).hexdigest()==sha
+        return np.load(file,allow_pickle=False)
+    old,aux=[source(x["input"],x["sha"]) for x in cfg["sources"]]
+    def grid(w):return dict(angular=w["angular"],knots=sorted(set(cfg["knots"]+w["add"])))
+    history=[(grid(w),aux["level"+str(j)]) for j,w in enumerate(cfg["corrections"])]
+    mesh=sorted(set(history[-1][0]["knots"]+grid(cfg["extra"])["knots"]))
+    design=grid(cfg["grid"])
+    sites=sorted(set(mesh+design["knots"]))
+    obj=Sheet(cfg,old,design,dict(sites=sites,off=cfg["offsets"],az=cfg["angular"]),history,False)
+    obj.N.tail=obj.N.basis=obj.N.seam=None
+    test=Dual(obj,design,False)
+    test.design=design
+    test.whole=whole_penalty(test,cfg["whole"])
+    test.failed=np.zeros(0,dtype=int)
+    poses=dict(zip(cfg["ids"],obj.base))
+    obj.ids=[0]
+    bases=[obj.basis(g,False)[0] for g in (history[1][0],history[2][0],grid(cfg["extra"]))]
+    delta=lambda i,z:one_apply(bases[i],z,test.shape)
+    cfg["mesh"]=mesh
+    def repair(n):
+        i=[32,41].index(n)
+        X=np.array(mesh)[cfg["bumps"][0]["knots"]]
+        B=BSpline.basis_element(X,extrapolate=False)
+        m=[4,12][i];u=np.pi/480
+        C=BSpline.basis_element(u*(m+np.arange(-2,3)),extrapolate=False)
+        N=obj.N;L=N.L
+        v=np.array(cfg["directions"][i])*cfg["bumps"][0]["amp"][i]
+        R=[]
+        for a,b in N.pairs:
+            W=np.outer(np.nan_to_num(B(N.v,nu=a)),np.nan_to_num(C(N.phi,nu=b)))
+            R.append(v[:,None,None]*W/(L**a*(N.radial*N.C)**b))
+        return np.array(R)
+    def pieces():
+        edge=0
+        for j,row in sorted(enumerate(cfg["pairs"]),key=lambda e:e[1][0]):
+            X,Y=[poses[t] for t in row]
+            p=cfg["original"].index(row)
+            port=source("port-%d.npz"%p,cfg["arcfiles"][p])
+            P,Q=[delta(0,z) for z in np.split(port["x"],2)]
+            quarters=source("quarters-%d.npz"%j,cfg["subfiles"][j])["x"]
+            if j:shorts=source("short-%d.npz"%j,cfg["shortfiles"][j])["x"]
+            start=X
+            for part in range(4):
+                t=(part+1)/4.
+                end=Y if part==3 else segment([X,Y,P,Q],t)+delta(1,quarters[part+1])
+                if j:
+                    u,v=[delta(1,z) for z in shorts[part][1:]]
+                    yield edge,[start,end,u,v]
+                    edge+=1
+                else:
+                    block=source("link-%d.npz"%part,cfg["linkfiles"][part])
+                    tau,x=block["t"],block["x"]
+                    A0=start+delta(2,x[0])
+                    for t,z in zip(tau[1:],x[1:]):
+                        A1=(1.-t)*start+t*end+delta(2,z)
+                        if edge+1 in (32,41):A1+=repair(edge+1)
+                        yield edge,[A0,A1]
+                        A0=A1
+                        edge+=1
+                start=end
+        assert edge==71
+    XC=Dual(obj,design,False,True)
+    XC.design=design
+    XC.whole=whole_penalty(XC,cfg["whole"])
+    XC.failed=np.zeros(0,dtype=int)
+    return test,pieces,XC
+
+def curve(C,t):
+    return (1.-t)*C[0]+t*C[1] if len(C)==2 else segment(C,t)
+
+def scaled_field(F,s):
+    return F*np.array([1.,1.,s])[None,:,None,None]
+def relative(M,F,reference):
+    a,b,c,hi,lo=pencil(gram(reference),gram(F))
+    return float(np.maximum(abs(hi-1.),abs(lo-1.)).max())
 def main():
     global started
     started=time.monotonic()
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
-    item=cfg["sources"][0];source=Path(item["input"])
-    assert hashlib.sha256(source.read_bytes()).hexdigest()==item["sha"]
-    parent=np.load(source,allow_pickle=False)
-    history=[]
-    si=cfg["sources"][1];p1=Path(si["input"])
-    assert hashlib.sha256(p1.read_bytes()).hexdigest()==si["sha"]
-    parent2=np.load(p1,allow_pickle=False)
-    for j,w in enumerate(cfg["past"]):
-        history.append((dict(knots=sorted(set(cfg["knots"]+w["add"])),angular=w["angular"]),parent2["level"+str(j)]))
-    for j,st in enumerate(cfg["patch"]):
-        knots=sorted(set(cfg["knots"]+st['add']))
-        grid=dict(knots=knots,angular=st["angular"])
-        sites=sorted(set(knots+[v for gg,_ in history for v in gg['knots']]))
-        test=Sheet(cfg,parent,grid,dict(sites=sites,az=cfg['full'],off=cfg["check"]["off"]),history,False)
-        ancient=parent2['pole'];off=0
-        R0=polar_rows(test.N)
-        for k0,body in enumerate(test.base):
-            r0=2 if k0==0 else 3
-            body[:,2]+=R0[:,:,:,:r0]@ancient[off:off+r0]
-            off+=r0
-        assert off==len(ancient)
-        del R0
-        log("PATCH_INPUT",level=j,variables=test.count,check=test.audit(np.zeros(test.count)),seconds=time.monotonic()-started)
-        test.N.tail=test.N.basis=test.N.seam=None
-        check=Dual(test,grid,False)
-        XC=Dual(test,grid,False,True)
-        test.sizes=np.r_[0,np.cumsum([XC.n]+[check.n]*len(check.initial))]
-        x=np.zeros(test.sizes[-1])
-        def position(x):
-            return [X+check.apply(x[test.sizes[i+1]:test.sizes[i+2]]) for i,X in enumerate(check.initial)]+[XC.X+XC.apply(x[:test.sizes[1]])]
-        for model in (check,XC):
-            model.design=grid
-            model.trust=None
-            model.whole=whole_penalty(model,cfg["whole"])
-            model.failed=np.array([],dtype=np.int64)
-        T=position(x)
-        hi=evaluate(check,T,66,True)
-        log("ALL_NINE",n=check.n,peak=hi)
-        assert np.isfinite(hi)
-        for cycle,(mu,ratio,nsteps) in enumerate(cfg["schedule"]):
-            I,J=marks(check,T,cfg,cycle)
-            train,Y=sampled(check,T,I,J)
-            TC,_=sampled(XC,[],I,J)
-            a,b=propose(train,TC,Y,mu,ratio,nsteps,st["guard"])
-            del train,Y,TC
-            push=np.concatenate(a[-1:]+a[:-1])
-            lift=np.concatenate(b[-1:]+b[:-1])
-            rate=hi;winner=None
-            for r in [1.,.64,.39,.225,.134,.062,.031,.012,.005,.002]:
-                v=x+r*push+r*r*lift
-                if r==1.:catch_rejected(check,position(v),cfg,cycle)
-                cost2=evaluate(check,position(v),66)
-                log("CENTER_LINE",cycle=cycle,scale=r,value=cost2)
-                if cost2<rate:
-                    rate=cost2
-                    winner=v,r
-                    if r==1. or rate<hi*.84:break
-                elif winner is not None:break
-            if winner is None:
-                log("CENTER_REJECT",cycle=cycle,peak=hi)
-                continue
-            x,alpha=winner
-            del T
-            T=position(x)
-            hi=evaluate(check,T,66,True)
-            log("CENTER_GO",cycle=cycle,peak=hi,alpha=alpha,seconds=time.monotonic()-started)
-        log("CENTRAL",norm=float(np.linalg.norm(x[:test.sizes[1]])))
-        body=[];polar=[]
-        for k in range(len(test.sizes)-1):
-            q=2 if k==0 else 3
-            a=x[test.sizes[k]:test.sizes[k+1]]
-            body.append(a[:-q]);polar.extend(a[-q:])
-            log("FITTED_POLE",idx=k,changes=a[-q:].tolist())
-        history.append((grid,np.concatenate(body)))
-        dst=out/f"global-{j}.npz"
-        np.savez_compressed(dst,pole=np.asarray(polar)+ancient,**{f"level{k}":b for k,(g,b) in enumerate(history)})
-        for q in [0,66,140]:
-            evaluate(check,T,q,True)
-        log("COUPLED_END",level=j,peak=hi,sha=hashlib.sha256(dst.read_bytes()).hexdigest(),
-            seconds=time.monotonic()-started,memory=memory())
-if __name__=="__main__":main()
+    M,pieces,XC=opening(cfg)
+    levels=np.array(cfg['vertical'])
+    stats={float(a):dict(peak=0.,curvature=0.,radius=0.,gap=0.,width=0.,focus_site=None,stage=None) for a in levels}
+    shifts={float(a):scaled_field(M.X,a) for a in levels}
+    for j,C in pieces():
+        for t in [0.,.25,.5,.75,1.]:
+            F=curve(C,t)
+            for scale in levels:
+                Y=scaled_field(F,scale);P,U,V,A,B,D=Y
+                a,b,c=dot(U,U),dot(U,V),dot(V,V);N=cross(V,U)/np.sqrt(a*c-b*b)
+                _,_,_,hi,lo=pencil((a,b,c),[-dot(N,z) for z in [A,B,D]])
+                focus=np.maximum(hi,-lo)
+                q=stats[float(scale)]
+                z=float(focus.max())
+                if z>q['curvature']:
+                    l,m=np.unravel_index(np.argmax(focus),focus.shape)
+                    q.update(curvature=z,focus_site=[float(M.N.v[l]),float(M.N.phi[m])],stage=[j,t])
+                q['peak']=max(q['peak'],relative(M,Y,shifts[float(scale)]))
+                q['width']=max(q['width'],float(np.sqrt(dot(P,P)).max()))
+                if j==0 and t==0:
+                    q['radius']=float(np.sqrt(dot(P,P)).max())
+                    q['gap']=float(P[0,0,0]-P[1,0,-1])
+        if j%15==0:log('SCALING',segment=j,memory=memory(),seconds=time.monotonic()-started)
+    for scale,q in stats.items():
+        q['focal_ratio']=1./(2.*q['radius']*q['curvature'])
+        q['marked_ratio']=q['gap']/(2.*q['radius'])
+        log('LINEAR_PRICE',z=scale,**q)
+    f=out/'scale.json';f.write_text(json.dumps(stats,sort_keys=True))
+    log('COMPLETE',sha=hashlib.sha256(f.read_bytes()).hexdigest(),seconds=time.monotonic()-started)
+if __name__=='__main__':main()
