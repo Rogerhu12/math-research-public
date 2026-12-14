@@ -468,3 +468,5 @@
 - 2026-12-14 01:33:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[新228段移网焦超限](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 固定原g误93.3996 ppm，但584角、11径、9时见焦1.002692。旧142段全管证保留，修新曲率与直接短步；不能把工作网93.309当达标族。
 
 - 2026-12-14 01:33:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[新228段移网焦超限](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 固定原g误93.3996 ppm，但584角、11径、9时见焦1.002692。旧142段全管证保留，修新曲率与直接短步；不能把工作网93.309当达标族。 [五姿另起短延拓](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 混旧17姿在原标误.8479，改从五姿自身真中球出发。
+
+- 2026-12-14 01:34:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [等长弯脊的全钟厚闭球](results/R940-a-constant-length-spine-gives-a-full-clock-thick-sphere-with-a-true-inner-geodesic-and-two-rigid-sleeves.md) 真内测地反推双臂，192钟盒收缩；全时管>1、D₀<9.223、同刻材>2.962像>.840，恒材面积元及A/M/V。双整袖与正宽内鞍带共g，余一盘。
