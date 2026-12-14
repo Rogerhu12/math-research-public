@@ -1,8 +1,8 @@
-name: Locate the compact supports on all 43 actual affine links
+name: Fit three compact Cartesian corrections at the affine peaks
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_find_the_physical_supports_for_local_continuous_pulses_on_all_affine_segments.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_compact_cartesian_pulses_over_the_active_material_cells_of_the_43_affine_links.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -37,7 +37,7 @@ jobs:
           sparse-checkout: |
             /topics/visible-flex-new-mechanism/scripts/r940_common_angular_speed_on_the_hundred_and_forty_two_real_pieces.py
             /topics/visible-flex-new-mechanism/scripts/r940_exact_quadratic_updates_for_the_fixed_middle_of_the_actual_motion.py
-            /topics/visible-flex-new-mechanism/scripts/r940_find_the_physical_supports_for_local_continuous_pulses_on_all_affine_segments.py
+            /topics/visible-flex-new-mechanism/scripts/r940_compact_cartesian_pulses_over_the_active_material_cells_of_the_43_affine_links.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -123,16 +123,16 @@ jobs:
           done
           echo 'c168caba227f200220fc5cb3cc040e82aa954fb429f6a9d51b81d0e04deae227  moving.zip' | sha256sum -c -
           unzip moving.zip 'link-*.npz'
-      - name: Locate the highest material and time samples on the affine half
+      - name: Solve for real changes on three material and time windows
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_find_the_physical_supports_for_local_continuous_pulses_on_all_affine_segments.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_compact_cartesian_pulses_over_the_active_material_cells_of_the_43_affine_links.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python "$program" "cubic/$parameters" "affine/$parameters" 960 11 32 96
+          python "$program" "cubic/$parameters" "affine/$parameters"
 
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: candidate-compact-pulses
-          path: peak-cells.json
+          name: three-compact-pulses
+          path: compact-pulses.json
           retention-days: 14
           if-no-files-found: error

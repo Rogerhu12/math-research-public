@@ -347,3 +347,5 @@
 - 2026-12-14 06:34:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。登记 49227421755 三姿受限速度。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 四分角区并行核实原43个仿射段的逐胞上界，保留待局改胞和可复用上界。
 
 - 2026-12-14 06:35:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 取960角、11径偏、各段32细分定位原真物紧支撑候选，逐胞区间证另行并行。
+
+- 2026-12-14 06:40:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。登记原仿射真峰 49228305750；在 .github/workflows/angular-projection-at-seventeen-spheres.yml 对三片时空窗施真正紧支撑位置校正。
