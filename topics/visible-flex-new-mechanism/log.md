@@ -291,3 +291,5 @@
 - 2026-12-14 05:51:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [独立静态改形经签距平均可拼全时](results/R940-independent-static-corrections-give-a-whole-motion-by-averaging-signed-distances-in-material-labels.md)。原142每时刻独立.35 ppm、同标位置差<.0001、导数差<.00036及焦门，即拼全时.948 ppm、管>.29866518，免控材参二阶。 待静态输入与冻结精化。
 
 - 2026-12-14 05:55:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 对连续实改加密至720×7，独检960×9，存短期复核系数。49222296314 已登记。
+
+- 2026-12-14 05:57:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 用旋梯度应力预估原 g 的四姿独立一阶可解性，检验签距拼接的导数窗。
