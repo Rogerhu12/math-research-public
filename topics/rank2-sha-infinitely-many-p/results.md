@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4011（One rigid double integral at any first connected division point reads the original ordinary quadratic moment）**。第一连通除法圆盘上真正单值的两次积分在任意非零除法点取值 −pM₂/(2(p−1))，精确读取原普通二阶矩。[完整证明](results/R4011-one-rigid-double-integral-at-any-first-connected-division-point-reads-the-original-ordinary-quadratic-moment.md)。
+
 - **R3554（The entire tame trace separates the original scalar, the difference of two rank-zero twists, and the square of one Bernoulli derivative）**。全辅助迹精确分成原二阶标量、两个秩零扭曲值之差与 Bernoulli 一阶平方三种真实支持；后两槽不迫使原标量非零。[完整证明](results/R3554-the-entire-tame-trace-separates-the-original-scalar-the-difference-of-two-rank-zero-twists-and-the-square-of-one-bernoulli-derivative.md)。
 
 - **R3550（The full odd trace of the prime-level product is the single twisted CM line with a unit old projector on the two-point branch）**。原全奇部的完整辅助迹只落固定 h=k⊗η 线，真整投影分母 d≡4；原二阶标量坏时整源落 Uq=−1 新方向。[完整证明](results/R3550-the-full-odd-trace-of-the-prime-level-product-is-the-single-twisted-cm-line-with-a-unit-old-projector-on-the-two-point-branch.md)。
