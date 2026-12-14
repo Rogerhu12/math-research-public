@@ -105,3 +105,5 @@
 - 2026-12-14 21:25:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 区间证明。49395539051 两物新真中姿整腰k>.013644284且|K|<.62007344，半程179整角格保持正率、138格通过横率预算；11格上至少一实际整数姿<−.68234698。
 - 2026-12-14 21:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_certify_the_new_positive_turn_and_two_exact_axis_coordinates_on_all_quartic_clocks.py)。以Dyadic精准读角率表，首末用精确轴角，中姿精确对称。全时真曲率界和初弦积分直接有向验算。
 - 2026-12-14 21:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_certify_the_new_positive_turn_and_two_exact_axis_coordinates_on_all_quartic_clocks.py)。修正原生arb_poly与整数的除法为有向数逆乘，全部真弧重验。
+
+- 2026-12-14 21:29:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 固定修正后真实中姿H1，20步样条场以双五次角点二喷整数化，由真位置重检全部时空格、几何与初标。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
