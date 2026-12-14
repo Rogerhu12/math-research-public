@@ -285,3 +285,5 @@
 - 2026-12-14 23:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 更新physical-parallels工作流与[计算源](scripts/r940_the_two_complete_axis_histories_and_the_exact_pair_of_round_constraints.py)，用角变量的两圆盘精确可达域，逐段有向核原p5000的整时双轴弦，弧长区间同时含原L及H₁真腰。
 
 - 2026-12-14 23:36:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 D D234双网实际H₁首姿，峰105.203 ppm，两网signed margin>.00244、焦1.00029123未过。 notes/R940-the-actual-142-link-position-solves-on-the-fixed-repaired-middle.md。
+
+- 2026-12-14 23:36:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 D D235 H₁首姿在真腰全带加入实际两主率乘积的一变双号行和真实位置非线性回溯。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
