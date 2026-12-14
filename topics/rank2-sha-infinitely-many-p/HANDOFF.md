@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：6e75b5b9c3ee75c9eab86d79a563ac69aea853ce
+最近读过的提交：3dc5e3f31b126d438e7cbf2aeb47d8bb4e4659a5
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -54,10 +54,6 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 
 ## 新增数学结论
 
-### R3550：The full odd trace of the prime-level product is the single twisted CM line with a unit old projector on the two-point branch
-
-原全奇部的完整辅助迹只落固定 h=k⊗η 线，真整投影分母 d≡4；原二阶标量坏时整源落 Uq=−1 新方向。[完整证明](results/R3550-the-full-odd-trace-of-the-prime-level-product-is-the-single-twisted-cm-line-with-a-unit-old-projector-on-the-two-point-branch.md)。
-
 ### R3554：The entire tame trace separates the original scalar, the difference of two rank-zero twists, and the square of one Bernoulli derivative
 
 全辅助迹精确分成原二阶标量、两个秩零扭曲值之差与 Bernoulli 一阶平方三种真实支持；后两槽不迫使原标量非零。[完整证明](results/R3554-the-entire-tame-trace-separates-the-original-scalar-the-difference-of-two-rank-zero-twists-and-the-square-of-one-bernoulli-derivative.md)。
@@ -81,3 +77,7 @@ E−39 的完整原一导归到32层相反两个理想类上的同一个普通�
 ### R4208：Vanishing of the entire shallow tame trace and a private Gaussian prime in the genuine unprojected first derivative
 
 真 U3 浅迹在普通投影前整体为零；原未投影首一导由私有高斯素109证明非零，但尚不能传到原普通量。[完整证明](results/R4208-vanishing-of-the-entire-shallow-tame-trace-and-a-private-gaussian-prime-in-the-genuine-unprojected-first-derivative.md)。
+
+### R4212：One fixed degree-twelve rational function with disjoint Gaussian zeros and poles gives the actual minus-thirty-nine ordinary first moment
+
+完整 E−39 普通一导成为同一真测度上的固定十二次有理函数单位环对数；24个分离零极及每个例外球的逐因子删除均保留。[完整证明](results/R4212-one-fixed-degree-twelve-rational-function-with-disjoint-gaussian-zeros-and-poles-gives-the-actual-minus-thirty-nine-ordinary-first-moment.md)。

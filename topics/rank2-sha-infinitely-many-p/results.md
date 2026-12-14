@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4212（One fixed degree-twelve rational function with disjoint Gaussian zeros and poles gives the actual minus-thirty-nine ordinary first moment）**。完整 E−39 普通一导成为同一真测度上的固定十二次有理函数单位环对数；24个分离零极及每个例外球的逐因子删除均保留。[完整证明](results/R4212-one-fixed-degree-twelve-rational-function-with-disjoint-gaussian-zeros-and-poles-gives-the-actual-minus-thirty-nine-ordinary-first-moment.md)。
+
 - **R4208（Vanishing of the entire shallow tame trace and a private Gaussian prime in the genuine unprojected first derivative）**。真 U3 浅迹在普通投影前整体为零；原未投影首一导由私有高斯素109证明非零，但尚不能传到原普通量。[完整证明](results/R4208-vanishing-of-the-entire-shallow-tame-trace-and-a-private-gaussian-prime-in-the-genuine-unprojected-first-derivative.md)。
 
 - **R4204（The full Gaussian rank-two derivative is a single level-thirty-two ordinary edge measure on the two opposite ideal classes）**。E−39 的完整原一导归到32层相反两个理想类上的同一个普通边测度，四壳完整消去末列例外且固定色权重为36。[完整证明](results/R4204-the-full-gaussian-rank-two-derivative-is-a-single-level-thirty-two-ordinary-edge-measure-on-the-two-opposite-ideal-classes.md)。
