@@ -9,7 +9,7 @@
 
 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md)：完整角平均两度量系数的C2真弦已至.099、实际.70895 ppm、细网焦比.891；.103为1.57594 ppm，正加密并修正，尚非宏幅。固定同g小弦已2.912e−11，继续精确插结，未过5e−12门。[早前同g与自由g](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md)保留原记录；真换像仍缺，整族界见C节。
 
-[纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：直接实位真弦.053/.054/.055/.057已各<.708 ppm，细网焦比<.663；正用三个合格实位作二次预测并放开完整两度量平均。宏幅、固定g及C3真换像转移三门仍缺。
+[纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：C3完整两度量平均真弦.060为.68293 ppm、焦.665；.062为1.01707 ppm，正转M28并插结修正，预测按实位重算。宏幅、固定g及C3真换像转移三门仍缺。
 
 [三GC缺陷到实际度量与曲率](results/R940-three-gauss-codazzi-defects-control-the-actual-polar-metric-and-curvature.md)：正则极点带权双积分无指数损失，含全部Codazzi、Gauss及实际腰修正；须包全域残差和角一导，尚无候选严界。
 
