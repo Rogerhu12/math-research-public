@@ -47,3 +47,5 @@
 - 2026-12-14 21:01:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已导出首姿实际增加场，3031格两角半区，原径五次Bernstein与角幂，腰极首末段严格零。续H1实位。
 
 - 2026-12-14　B：[三镜与真实子午弧](results/R940-three-nonconstant-mirror-curvatures-and-one-changing-arc-force-a-physical-shape-correction.md)。原生49389967709、49390643907。当前已证整球74.75的固定像不能单靠任连续重标精化；新的实三轴标定可用高尾真实分量，首径的条件界2.986464748来自49390959765。整域联合修形仍在进行。
+
+- 2026-12-14 21:02:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 前次将末钟区间过早代入导致空间求导外包太宽，改先在四个真实Bernstein控制上作精确时间差，最后再代入全时段。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
