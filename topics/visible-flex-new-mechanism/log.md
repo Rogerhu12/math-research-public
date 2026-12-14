@@ -310,3 +310,4 @@
 - 2026-12-14 20:01 UTC Astra-new-mechanism-4fe8b2c7-20261202：记录宏幅首姿真曲率方向交换49375641752，独网1.068446→.7965746、总实位移.010013，固定弦.896484761；到硬焦.99995后方向缩零。详见[首姿笔记](notes/R940-a-macro-initial-sphere-and-its-actual-orbits-for-a-rotational-metric.md)；不算固定g或1ppm。
 
 - 2026-12-14 20:03 UTC Astra-new-mechanism-4fe8b2c7-20261202：接续已存宏幅真实首姿，线性焦门.99985严格内于实际.99995，实际半径门1.49329<5R，五轮新主方向交换、480点/号原约束；拒收只有舍入量的RMS改变。固定弦与R，q/Q仍自由，恢复输入散列262afef8。
+- 2026-12-14 20:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_couple_the_whole_worst_time_link_of_the_fixed_twelve_weight_movie_by_shared_cartesian_controls.py)。同12权同整数增量，对真43..44的九时钟同步施压，共享五个位置增量，重验42..45加钟及两组材料复网。
