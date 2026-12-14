@@ -42,7 +42,7 @@
 
 ## D cap　真位置改形与同一共同度量
 
-[短弦增长与大位窗](results/R940-a-short-chord-growth-bound-and-a-425-millionths-position-window-through-the-whole-motion.md)。距106基面全时≤.000425、主率半径≥.29866即真管；初≤.000070且保三镜则两宏量同刻。另全时统一.000175配.299。
+[短弦增长与大位窗](results/R940-a-short-chord-growth-bound-and-a-425-millionths-position-window-through-the-whole-motion.md)。整时距106基面≤.001764、曲率半径≥b即真管≥b（.298645≤b≤.30）。保三镜，若b=.29866、初≤.000080且末≤.000425则两宏量同刻。
 
 [同坐标两号压力](results/R940-a-convex-potential-and-a-product-bound-for-the-two-reach-pressures-near-a-force-set.md)。无弧无直径时同一凸势的光顺Hess在两压方向分别取极值极限。零压力紧集承正力，双压在交球超额小于ε处的质量乘积至少为常数乘ε，且必多心混合；单侧可改善足的正力相中，固定内心的交球超额须低于任意三次下界。
 
