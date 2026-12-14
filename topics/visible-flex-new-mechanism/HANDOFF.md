@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：54e9e9b9632404ff8685723eefe26ff5f1f54a9e。
+最近已读公开根与本题 README 的提交：628908cc340d18e51d44cb4e49db0a45ffcf7bbd。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -57,4 +57,4 @@
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
-[整角联合试算](notes/R940-whole-angular-curvature-and-mirror-positions-on-the-planar-waist-sphere.md) 开放混合项符号，正规法经度平腰轴差3.002时闭合误.02520，负高斯腰反高最大2.950。续两半球异形，自由纬圈同缝并约束每纬位置。原扩短轴整腰所指定双镜回返由整正帽镜序排除。
+[整角联合试算](notes/R940-whole-angular-curvature-and-mirror-positions-on-the-planar-waist-sphere.md) 开放混合项符号，正规法经度平腰轴差3.002时闭合误.02520，负高斯腰反高最大2.950。双盘自由纬缝曾达2.994但谱未过。续解析投影和真实形算子。原扩短轴整腰所指定双镜回返由整正帽镜序排除。
