@@ -219,7 +219,7 @@ def admissible(S,Y,cfg,det0,marks):
  s=g['stats'];mark=np.asarray([Y[0,0,0,0],Y[0,1,0,-1]])
  s['mark_error']=float(np.max(abs(mark-marks)))
  s['relative_determinant']=float(np.min(g['det']/det0))
- good=(s['focus']<=cfg['focus_cap'] and s['support']>=cfg['support_floor'] and
+ good=(s['focus']<=cfg['focus_cap']+cfg.get('roundoff_focus_tolerance',0.) and s['support']>=cfg['support_floor'] and
   s['radius']<=cfg['radius_cap'] and s['mark_error']<1.e-8 and s['relative_determinant']>.05)
  return good,s
 

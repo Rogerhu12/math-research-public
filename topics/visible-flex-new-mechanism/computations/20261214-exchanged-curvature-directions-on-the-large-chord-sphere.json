@@ -24,5 +24,6 @@
   "initial_state": "macro-warm.npz",
   "initial_sha256": "262afef82639e006eb45db270ba25fb2e65a22fa740c249691d06d73c4a20f62",
   "linear_focus_cap": 0.99985,
-  "linear_radius_cap": 1.493288
+  "linear_radius_cap": 1.493288,
+  "roundoff_focus_tolerance": 5e-13
 }

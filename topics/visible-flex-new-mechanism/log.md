@@ -309,7 +309,7 @@
 
 - 2026-12-14 20:01 UTC Astra-new-mechanism-4fe8b2c7-20261202：记录宏幅首姿真曲率方向交换49375641752，独网1.068446→.7965746、总实位移.010013，固定弦.896484761；到硬焦.99995后方向缩零。详见[首姿笔记](notes/R940-a-macro-initial-sphere-and-its-actual-orbits-for-a-rotational-metric.md)；不算固定g或1ppm。
 
-- 2026-12-14 20:03 UTC Astra-new-mechanism-4fe8b2c7-20261202：接续已存宏幅真实首姿，线性焦门.99985严格内于实际.99995，实际半径门1.49329<5R，五轮新主方向交换、480点/号原约束；拒收只有舍入量的RMS改变。固定弦与R，q/Q仍自由，恢复输入散列262afef8。
+- 2026-12-14 20:02 UTC Astra-new-mechanism-4fe8b2c7-20261202：接续已存宏幅真实首姿，线性焦门.99985严格内于实际.99995，实际半径门1.49329<5R，五轮新主方向交换、480点/号原约束；拒收只有舍入量的RMS改变。固定弦与R，q/Q仍自由，恢复输入散列262afef8。
 - 2026-12-14 20:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_couple_the_whole_worst_time_link_of_the_fixed_twelve_weight_movie_by_shared_cartesian_controls.py)。同12权同整数增量，对真43..44的九时钟同步施压，共享五个位置增量，重验42..45加钟及两组材料复网。
 
 - 2026-12-14 20:04:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 固定原生49376701952第一步后的真实中姿度量，在其余三级实位移上联用粗细三个空间尺度再精化两轮，重访新焦距.29881及两标。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
@@ -318,3 +318,5 @@
 - 2026-12-14 20:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_couple_the_whole_worst_time_link_of_the_fixed_twelve_weight_movie_by_shared_cartesian_controls.py)。49379921946九实姿工作降至69.740121 ppm，审计同遇选姿未复原。保全部参数，按前修补复跑以核更密钟及相邻整段。
 
 - 2026-12-14 20:06:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 27个较小连通区762对全时全域过74.75 ppm、.299管，其中536对过74.5，初径<2.98646040，保同刻两标。整球11876对过74.75、全部过75。余364对在最大连通区。见 results/R940-lower-material-errors-on-every-pair-of-the-142-link-motion-by-opening-the-exterior-regions.md。
+
+- 2026-12-14 20:06 UTC：49379905025恢复首姿的焦乘积为.9999500000000032，仅因重算舍入比额外硬门多3.2e−15而在初检停止，尚未求新步。明确加入5e−13的该门重算容差；相对真实reach阈值1仍保留约5e−5余量，线性目标.99985不变。
