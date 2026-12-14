@@ -36,7 +36,7 @@
 
 [整球真实时间](notes/R940-recovering-the-entire-material-clock-from-physical-parallels.md)。自由腰材.30062，23段12阶自由1434 ppm，冻结双十阶靶2315→1456 ppm，两者空间网全时管余量正。
 
-[第九参考](results/R940-an-exact-second-mode-and-separated-higher-returns-in-the-ninth-rolling-window.md)。正腰二模精确，四、六、八径回返比>.884、.942、.963。管≥.260。续降整算子、推非线性。
+[第十参考](results/R940-the-tenth-reference-meets-both-linear-thresholds-on-the-entire-sphere.md)。D≤2.054、管≥.226；按此初径，正反配准仿射两端材>.30115D、全线性形算子<.99722×10/D。续核真端径、非线性管和整时g。
 
 [凹高芯与双桥三证](notes/R940-three-concave-height-bridge-certificates-and-the-original-B-cap-index.md)。整腰、双桥同g，D初<9.562、管>.99、材>3.156。壁桥间初路<1.254而末弦>1.330，四盘须改初形。
 

@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [第十参考](results/R940-the-tenth-reference-meets-both-linear-thresholds-on-the-entire-sphere.md)。D≤2.054、管≥.226；按此初径，正反配准仿射两端材>.30115D、全线性形算子<.99722×10/D。续核真端径、非线性管和整时g。
 - [含焦门的逐姿静态应力全对偶](results/R940-a-static-stress-test-for-the-whole-motion-with-the-focal-constraint-in-the-dual.md)。位置、导数、双焦门和居中线性应变的凸测试严格对偶。逐时<.2852 ppm即得整时.948 ppm，另有不控二阶的必要压力。
 - [第九真管窗和分离的高频回返](results/R940-an-exact-second-mode-and-separated-higher-returns-in-the-ninth-rolling-window.md)。二模精确零，四、六、八模归一径回返绝对值>.884、.942、.963。全一阶算子在 .326 处 <5.69，真参考管≥.260、径≤2.070。仍须非线性。
 - [独立静态改形经签距平均可拼全时](results/R940-independent-static-corrections-give-a-whole-motion-by-averaging-signed-distances-in-material-labels.md)。原142每时刻独立.35 ppm、同标位置差<.0001、导数差<.00036及焦门，即拼全时.948 ppm、管>.29866518，免控材参二阶。
