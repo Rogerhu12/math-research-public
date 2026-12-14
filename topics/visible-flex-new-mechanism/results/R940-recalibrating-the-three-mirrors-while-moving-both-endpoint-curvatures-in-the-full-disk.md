@@ -66,3 +66,25 @@ At the original fixed middle of the first calibrated family, integrate the measu
 For the subsequently frozen **jointly solved real middle** in the preceding section, retain the open physical endpoint fields and the two components of the material chart. At 38 chosen quarter-clock controls solve a linear program over all three physical components and both chart components. Include both signs of the worst normalized tensor eigenvalue, evaluate the remaining directions at every spatial training point to find missing rows, and differentiate all three physical length calibrations. The unchanged symmetric middle fixes one induced comparison. Interpolate changes in the control coefficients between the selected clocks. The previous full positional and material reconstruction then evaluates each registered foot on the true updated chart.
 
 The independent 61-site, 46-pose check declined from 113.73714 to **104.15015 ppm** for this same fixed middle. The largest retested error was at clock 26.5, $v=.00003$, angle $.0610865238$. The sampled free comparison declined from 99.04130–99.04860 to 94.18834–94.19480 ppm. Its two-time price at the older distinguished interior foot rose from 71.99708 to 75.03080 ppm. The minimum sampled chart Jacobian was $.99996847$, and the largest sampled absolute principal curvature was $3.34268535$. These price and curvature measurements do not bound the unsampled domain or the continuous clock. [Physical solver](../scripts/r940_exchange_the_true_two_sided_tensor_constraints_on_both_open_caps_of_one_induced_metric.py) · [Run and coefficient archive](https://github.com/Rogerhu12/math-research-public/actions/runs/49406309808/artifacts/16816817374).
+
+## Continuation from the physical middle and the two exchanged ends
+
+Use the three complete registered surfaces from the first coefficient export above. Write $M=Y_{71}$, $V=(Y_0-Y_{142})/2$, and $W=(Y_0+Y_{142})/2-M$. The quadratic interpolation $M+sV+s^2W$ passes exactly through all three prescribed surfaces. Preserve the marked difference $0.89645817265$ in $V$ and use odd/even exchange symmetry. The prescribed first two equations about $M$ are $2\,\mathrm{sym}(dM^TdV)=0$ and $2\,\mathrm{sym}(dM^TdW)=-dV^TdV$. Each of the 2,421 position columns is the restriction to $M$ of a cubic Cartesian cardinal field with the three required reflection signs. The equations for the linearized positions were solved first. Full nonlinear position updates were then allowed independently at each selected amplitude.
+
+The normalized maximum component residuals in the two equations were $0.55402$ and $24.4741$, respectively. At $s=.001$ the actual first-form error after nonlinear updates was $345.53$ ppm. Starting instead from the original full-amplitude endpoint at $s=1$, the observed error before the update was $120.0573$ ppm. An update accepted on weighted squared error raised the maximum to $139.2714$ ppm. At $s=.995$ the maximum reached $7044.51$ ppm and the product of $0.298648$ with the largest sampled absolute principal curvature reached $1.00440$. This quadratic continuation with the tested controls did not give a bridge. The registered intermediate time slices of the original motion supply separate position inputs for the next fixed-middle solve. [Position source](../scripts/r940_continue_a_whole_material_sphere_from_its_physical_middle_and_its_exchanged_ends_in_world_cardinal_fields.py) · [Both continuation directions](https://github.com/Rogerhu12/math-research-public/actions/runs/49413849873/artifacts/16819119765).
+
+For a position update $Y\mapsto Y+D$ on one of these surfaces, the actual focal inequalities admit a one-sided remainder bound. Use an orthonormal material frame of $G=dY^TdY$, write $E=dY$ in that frame, and choose the old unit normal $N$. Decompose $dD=EA+Nb^T$, set $z=(I+A)^{-T}b$, and let $H=\nabla_G dD$ be the world-vector Hessian. For $\|A\|<1$ the new normal is $(N-Ez)/\sqrt{1+|z|^2}$. With convention $\mathrm{II}=-N\cdot\nabla_GdY$, this gives the exact forms
+
+$$
+G'=I+A+A^T+dD^TdD,\qquad
+\mathrm{II}'=\frac{\mathrm{II}-N\cdot H+z\cdot E^TH}{\sqrt{1+|z|^2}} .
+$$
+
+Consequently, for a fixed $R>0$, each of the two inequalities
+
+$$
+ R^{-1}(I+A+A^T)\ \pm\ (\mathrm{II}-N\cdot H)
+ \ \succeq\ |z|\,\sup_{|\xi|=1}|E^TH(\xi,\xi)|\, I
+$$
+
+implies its corresponding true bound $R^{-1}G'\pm\mathrm{II}'\succeq0$. Indeed, $\sqrt{1+|z|^2}\,G'\succeq G'\succeq I+A+A^T$. In material coordinates $N\cdot H(\xi,\xi)=N\cdot(D_{\xi\xi}-\Gamma^i_{\xi\xi}D_i)$. The two signed left-hand sides give linear rows for each material test direction. This supplies a curvature test for finite changes on the actual closed surface. Global reach still requires an embedding and a normal separation or whole-offset criterion. [Actual signed row implementation](../scripts/r940_update_the_real_calibrated_time_slices_with_all_tangent_directions_and_both_signed_curvature_rows.py).

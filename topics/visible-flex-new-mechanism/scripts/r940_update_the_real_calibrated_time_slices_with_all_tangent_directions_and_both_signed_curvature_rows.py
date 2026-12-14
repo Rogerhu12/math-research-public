@@ -87,7 +87,7 @@ def direction_rows(S,Y,train,working):
         rhs.append(-value[ids])
     return sparse.vstack(rows,format='csr'),np.concatenate(rhs)
 
-def polish(S,Y0,train,prev=None):
+def polish(S,Y0,train,limit_initial_radius=False,prev=None):
     cols=S.offsets[-1];c=np.zeros(cols) if prev is None else prev.copy()
     Y=Y0+S.apply(c);st=measured(S,Y,train);history=[st]
     working=np.flatnonzero(train)[::11]
@@ -112,7 +112,7 @@ def polish(S,Y0,train,prev=None):
             T=Y+a*change;trial=measured(S,T,train)
             if (trial['training']<old['training']-.0002 and
                 trial['focus']<=max(1.,old['focus']+1.e-8) and
-                trial['radius']<=max(1.49324,old['radius']+1.e-8) and
+                (not limit_initial_radius or trial['radius']<=max(1.49324,old['radius']+1.e-8)) and
                 trial['flow_margin']>=min(0.,old['flow_margin']-1.e-9)):
                 Y=T;c+=a*dc;st=trial;history.append(st);break
         M=S.metric(Y);x,y,z=M
@@ -134,7 +134,7 @@ def main():
     co={15:np.zeros(s.offsets[-1])};report={}
     for i in knots[:-1]:
         Y=raw[i].reshape(6,3,-1)
-        co[i],history=polish(s,Y,train)
+        co[i],history=polish(s,Y,train,limit_initial_radius=(i==0))
         report[str(i)]={'t':float(times[i]),'start':history[0],'end':history[-1],'accepted':len(history)-1}
         print('TRUE_TIME_SURFACE',json.dumps(report[str(i)]),flush=True)
     stack=np.stack([co[i] for i in knots])
