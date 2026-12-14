@@ -327,3 +327,4 @@
 - 2026-12-14 13:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [角径乘积联动整球低于76.4 ppm](results/R940-seven-simultaneous-changes-of-real-position-on-the-thick-142-link-motion.md#angular-products-and-a-verified-endpoint-change)。管≥.298749、材>.30018D且像正，76.3余一格。 49290716259 释放首姿仅变<1e−7，111域全72对75.8，外区(59,76)76.4。
 
 - 2026-12-14 13:02:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。九姿真曲面、面积标量和材料图固定后，反算同标共靶，再将该靶按真材料映射直接复核两张细网。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+- 2026-12-14 13:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [全角联动的另四组实位移](scripts/r940_crossed_spatial_corrections_and_the_angular_midpoint_on_the_remaining_four_regions.py)。两旧物理区及两新外区，120角中线以系数奇偶耦合整场。原三镜不动，首姿全域检查。
