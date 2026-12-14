@@ -245,3 +245,4 @@
 - 2026-12-14 05:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 C。改 .github/workflows/physical-parallels-on-the-three-mirror-sphere.yml，指定解析全腰共用高斯曲率，保留方向分母联解整时间两极。
 
 - 2026-12-14 05:13:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/unit-tangent-of-all-parallels.yml 比较全姿同角线元与固定中心姿靶。竖弦原推送未见触发，同行重跑其首组。
+- 2026-12-14 05:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 B 完整B两帽同求初、中、末靶、焦及初径，见[三姿真实返回档案](notes/R940-complete-B-caps-with-a-space-waist-a-released-metric-and-two-movable-diameter-marks.md)。另[解析静态支的有限行检验](notes/R940-which-static-tests-continue-generically-on-an-analytic-large-amplitude-branch.md)给带条件的参数延拓与正腰四分移位检验。
