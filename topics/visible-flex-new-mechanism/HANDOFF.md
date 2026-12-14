@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：f9e2dac8105f088fd749b610e31fc802a003686c。
+最近已读公开根与本题 README 的提交：536eb69004882c486aae0a1264af02518bf3d351。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -27,7 +27,7 @@
 [十六区再补两对格，整球全时75.75 ppm](results/R940-sixteen-disjoint-physical-fields-on-the-entire-thick-motion.md#compact-changes-on-just-the-two-exceptional-cell-pairs)。管≥.298749、材>.30018D且像正。
 [285个四次控制位置，整球全时76.5 ppm](results/R940-free-quartic-control-of-every-link-in-the-thick-mirror-motion.md)。管≥.298672、材>.300161D且像正。[双网续解](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md#double-grid-step-acceptance-on-the-full-quartic-position-table)单表独网75.12352，附加94角跨75.10453，均仅采样。[整矩阵与时间共投影](notes/R940-eight-signed-physical-matrices-and-a-free-metric-in-the-quartic-control-update.md)。续查单表全时两率和共靶。
 
-[六整短段1 ppm](results/R940-six-true-moving-intervals-at-all-five-spheres-share-one-ppm-and-the-entire-tube.md)原十六层五姿各|s|≤.5同靶管≥.298654，末段去心兼两标。[四个空档各单四次](results/R940-a-direct-quartic-in-each-gap-retains-the-true-equatorial-tube-and-one-comparison-for-all-six-intervals.md)同靶整腰开领及管.298653，余两盘。[十六段整管及原靶360 ppm](results/R940-six-cardinal-corrections-give-the-whole-tenth-diameter-tube-and-preserve-the-central-metric-on-the-physical-quartics.md)全时管≥.298699>.1D且双标，续[全端位置及靶实改](notes/R940-moving-the-thirty-three-physical-nodes-and-recovering-the-common-comparison-on-the-entire-sphere.md)。[固定像下的正局部极小须有连通峰](results/R940-a-positive-local-optimum-under-material-changes-needs-a-connected-set-of-expensive-labels.md)。充分小的分离峰域可保真管和有限钉标严格下降。[峰集成网必含整条共测地极值边](results/R940-a-graph-of-peak-labels-requires-a-whole-common-geodesic-at-the-sharp-length-ratio.md)。79 ppm物三镜弧价<66.4，镜网单独不能阻止严格下降。
+[早前六短段、四空档、固定像峰网与接续记录](notes/2026-12-14-handoff-before-the-two-sign-reach-pressure.md)保留全部旧入口；它们尚不拼成全域1 ppm运动。最新整四次实物以上述285表为准。
 
 ## D cap　整闭球实位移
 
@@ -47,6 +47,6 @@
 
 [整球分级](results/R940-lower-material-errors-on-every-pair-of-the-142-link-motion-by-opening-the-exterior-regions.md)。453对跨旧区联修271条真实位置记录，同一光滑靶全时全域严格75.4 ppm，12237对过75.25。初径<2.98646025、管≥.298749、同刻材>.30018D且像正。另1034对物12213对过75 ppm，整面75.75。
 
-[全时实物与定靶索引](notes/R940-index-of-physical-changes-on-the-142-links-and-the-fixed-target.md)。续[十九处195对](scripts/r940_nested_position_changes_on_every_remaining_pair_after_the_full_1034_pair_reconstruction.py)、[八处118对重叠修](scripts/r940_nested_physical_contact_corrections_on_all_118_neighbors_of_the_next_eight_outer_contacts.py)、[全部250个75余对](scripts/r940_compressed_temporal_controls_and_cartesian_smoothing_on_all_250_remaining_pairs_above_75.py)和[143结全定靶](scripts/r940_all_one_hundred_forty_three_calibrated_physical_knots_and_one_continuous_octant_target.py)。同一对称靶[实测](notes/R940-physical-height-solves-and-independent-retests-on-the-same-hermite-comparison.md)四个三次链接四网系数五轮二分76.477→73.451、实测峰73.450，首、30、35钟定靶真位置双加密另四网76.205→74.025、焦余104 ppm。续[逐网落盘保留步](scripts/r940_external_grid_storage_for_twelve_nested_pressure_grids_and_a_single_physical_trajectory.py)。全域1 ppm与固定靶加密未过。
+[全时实物与定靶索引](notes/R940-index-of-physical-changes-on-the-142-links-and-the-fixed-target.md)汇总实际位置/定靶续算；[本次归档](notes/2026-12-14-handoff-before-the-two-sign-reach-pressure.md)保留十九处195对、八处118对、250对及143结完整入口。当前同一靶四网四链接实测73.450 ppm，三钟双加密实测74.025 ppm；这些尚无全域1 ppm或固定靶加密结论。
 
 [小尺度双向压缩](results/R940-a-positive-floor-with-geometric-slack-forces-full-planar-lower-similarities-at-every-selected-scale.md)。去三镜定中球正底若几何余量统一，则各选定尺度必见原姿全平面最小相似，局部一致且导数强L²收敛。随机条带线平均无需形算子连续模。

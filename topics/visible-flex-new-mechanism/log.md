@@ -425,3 +425,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 17:33:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md)：C2自由完整平均真弦.107已.83876 ppm，仍须过.75 ppm续进门；固定实际R=1.13718039043已连续修到真弦.1000875、.34653 ppm；冻结.103完整q/Q为.20024 ppm，极区/径向续加密且原弦窗不动。.099整角移网格比约.04982，尚非宏幅。旧四参数固定g小弦已2.135e−12，过5e−12求解门。[早前同g与自由g](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md)保留原记录；真换像仍缺，整族界见C节。
 
 - 2026-12-14 17:34:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。75.4原453物全12240对真最险标签下界从>1增强至>50ppm。10556对双真实钟，余1684对全程焦半径≥.299122。49347914727四批全返。
+
+- 2026-12-14 17:34:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 缩短HANDOFF，把较早六短段/四空档和长脚本续算列表存入[notes/2026-12-14-handoff-before-the-two-sign-reach-pressure.md](notes/2026-12-14-handoff-before-the-two-sign-reach-pressure.md)的完整时点快照，当前H保留索引及最新结论；没有删除论证或改变完成状态。
