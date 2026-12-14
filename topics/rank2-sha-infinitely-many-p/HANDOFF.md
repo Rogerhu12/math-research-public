@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：2f0190b0fc4a83a4bbd152a335492349400254e0
+最近读过的提交：5e0c59213e44782156258c14ecf62048a4c0cb8b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）；有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口。
 
@@ -90,6 +90,6 @@ $$
 
 ## 新增数学结论
 
-### R3622：The integral Galois norm of the first CM orbit bounds the marked inverse Rubin valuation by one quarter of the totient asymptotically
+### R4127：A short Euler product lowers the true first-orbit geometric means and forces simultaneously minimal valuations in all four Fermat rows
 
-对首圈真实 Hecke 角值 B_{α,k}=(ℓ/Ω0)L_{Nℓ}(Ψ_{α,ℓ}^{(k)},1)，以 actual quotient differential 和固定整权一 section 证明一个固定 D 清掉全体 ℓ、角及全部有限处分母。CM Galois 只在原旧权乘根单位并平移完整 primitive k≡1 mod3 轨道，故 (∏_k B_{α,k})^{6(ℓ+1)}∈K。原处每项的强迫分数估值为 k/(ℓ+1)+t_k，t_k∈Z≥0，t_1正是原逆 Rubin 比估值；不声称 t_k 共轭不变。全范数整性、每条有理射线消求与全 Fourier Parseval 给 Σt_k≤φ(ℓ+1)/4+O(φ(ℓ+1)loglogℓ/logℓ)，从而原 usual Selmer corank≤原阶≤t_1 也有此界。在同一密度一惯性集合至少半数 primitive 槽达到最低赋值，但原 k=1 不能任意换槽；仍需 t_1≤3。真实平方根同减半上界和目标阈值，未自动闭门。[完整证明](results/R3622-the-integral-galois-norm-of-the-first-cm-orbit-bounds-the-marked-inverse-rubin-valuation-by-one-quarter-of-the-totient.md)。
+在原首圈的允许共轭上插入长度 log log X 的正短 Euler 权，逐个计算带角单项式的真正主项，并以原格点界、Brun–Titchmarsh 和分裂素数 Mertens 控制误差。中心值非负且共同密度一非零，使四行几何均值同时 ≪(log₃ℓ)^{-1/2}；代入真实整数范数得 Σt≤d/2−(1/2−o(1))d log₄ℓ/logℓ，d=φ(ℓ+1)/2。原实平方根强制两共轭扭的 t 之和偶，故19、37两对共同有至少(1−o(1))d log₄ℓ/logℓ个四行均最小的角。原 k=1 仍为指定素位；不将这些共轭的最小值挪到 k=1，尚无无穷主命题。[完整证明](results/R4127-a-short-euler-product-lowers-the-true-first-orbit-geometric-means-and-forces-simultaneously-minimal-valuations-in-all-four-fermat-rows.md)。
