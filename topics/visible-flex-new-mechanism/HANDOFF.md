@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：4dcd36bcea73e3dcfdbcead5dfe5fc031cb03472。
+最近已读公开根与本题 README 的提交：45a092ee3f1221c07150d7e84cb3a48927043181。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -46,4 +46,4 @@ B [整帽与全局缺口](GAPS.md)。全纬实盘>44.8%，余一盘须同g。
 
 [原中靶92.05 ppm](results/R940-the-1565-term-physical-motion-with-the-same-true-middle-and-a-perturbative-curvature-test.md) 全族实证。 [静态拼接、各向全管与早期入口](open.md)保留。[有限时间控制的唯一共同度量](results/R940-a-coordinate-independent-common-metric-from-finitely-many-time-Bernstein-inequalities.md)。逐点严格可行等价统一有限时间细分可行。每点三个变量的对数行列式中心定义一张固定位形的C¹靶。
 
-[全姿实改](notes/R940-local-physical-pulses-and-the-reusable-affine-cell-ceilings.md)。续[143个物理位置逐点谱约束](scripts/r940_pointwise_spectral_projections_at_all_143_true_knots_and_midpoints_with_a_free_tensor.py)与[八十角区联优](scripts/r940_pressure_rows_in_the_80_angular_spline_space_for_all_real_positions_beyond_the_first_tube_window.py)。
+[全姿实改](notes/R940-local-physical-pulses-and-the-reusable-affine-cell-ceilings.md)。续[固定半步对数中心的逐姿高频求解](scripts/r940_a_frozen_intrinsic_center_of_the_real_40_span_inputs_and_independent_physical_updates.py)与[八十角区联优](scripts/r940_pressure_rows_in_the_80_angular_spline_space_for_all_real_positions_beyond_the_first_tube_window.py)。
