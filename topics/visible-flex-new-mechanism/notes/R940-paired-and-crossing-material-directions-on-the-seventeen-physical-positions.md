@@ -366,3 +366,14 @@ $$
 | 16 | material | 39482.2 | 848.9 | 1.23373 | 0.0046107 |
 
 每姿训练择优都选了框转移。最高度量峰仍过万 ppm，六姿尚无一通过主率。全为采样，不能据此否定其他传递方式。档 16735684108，压缩包 SHA-256 a13efa4fef7efe5bdbe82d87c1c0aec2a68aaf6f5aeb06b9421620b12922acab，pull-directions.npz SHA-256 29ed96af0a593dab85d3d3d88c2ef2fe9fdcf93c801c3f331123830514576da9。
+
+## 在七张实变内姿的拟议新位置取回活跃行
+
+[Run 49255901803](https://github.com/Rogerhu12/math-research-public/actions/runs/49255901803)，[脚本](https://github.com/Rogerhu12/math-research-public/blob/e97ff2514366b68c5a12986961b8e278a665ac8e/topics/visible-flex-new-mechanism/scripts/r940_relinearize_at_the_proposed_seven_position_update_of_each_paired_quartic.py)。同 49252300451 的原始十三层换端运动两段，不含紧支法场。每个候选整步确定七张新位置，在这七张位置给出的新曲线上找超出目标的度量、主率位置，把对此候选的一阶展开连同常数项移回旧姿，再和旧行合解。最多四轮后按实际更新择优，做三次外迭代。另用 48 等分、198 径段两偏及 269 角划并原角网复核。
+
+| 段 | 原采样 ppm | 新采样 ppm | 新时间控制 ppm | 原采样焦 | 新采样焦 | 新时间控制焦 |
+|---:|---:|---:|---:|---:|---:|---:|
+| 7 | 297.5604 | 273.1004 | 273.1004 | 1.033722 | 1.016606 | 1.017064 |
+| 2 | 286.1318 | 256.9162 | 256.9707 | 1.095403 | 1.056734 | 1.057266 |
+
+时间控制各半段仍用 12 子区间、十六次，所有比较为空间浮点。相对 49252300451 两段焦皆下降，第 2 段度量峰则回升，均未过管。档 16736538304，压缩包 SHA-256 a789b8910891a674121deb06448107ffeaf7ead43ec96e9e628e33236a86e792，future-contacts.npz SHA-256 7bbca37576bb315ed4188be65c086ca97ee29a0b7a487036ece7d6209f67f70a。
