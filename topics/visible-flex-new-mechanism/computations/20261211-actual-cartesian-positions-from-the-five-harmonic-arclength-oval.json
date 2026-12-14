@@ -40,10 +40,10 @@
   0.27,
   0.34
  ],
- "iterations": 30,
+ "iterations": 28,
  "damping": 1e-8,
  "tolerance": 2e-8,
- "advance_tolerance": 0.0002,
+ "advance_tolerance": 0.000005,
  "curvature_soft": 4.4,
  "curvature_ceiling": 4.75,
  "curvature_weight": 0.0002,
@@ -55,7 +55,7 @@
  "recovery_radial": 501,
  "ode_rtol": 1e-11,
  "ode_atol": 1e-13,
- "purpose": "Continue using the actual difference of two mirror-meridian radii at material x=.69. The initial radius difference is .07059952956070725 and supplies a genuine half-turn material chord bound. All nine interior metric profiles and the polar coefficient remain free, while the former waist amplitude is now an unknown. Impose each true chord target through an adjoint row in the Gauss-Newton solve; retain the current maximum-curvature gate. Compare the scalar radius integrator with the independent full Cartesian moving frame before solving. The 2e-4 GC continuation threshold is an exploratory input-selection gate, not the required one-ppm completion criterion. Every saved stage is separately recovered in actual positions.",
+ "purpose": "Continue the complete nine-profile .04 state at .041 and larger amplitudes; do not repeat the already sub-ppm starting stage. Preserve all nine metric controls, independent polar parameter, full 28-harmonic shape and exact moving rotational baseline. The metric is still being selected, not claimed fixed through this search.",
  "ramp_knots": 17,
  "canonical_fit": true,
  "mean_profile_gauge": false,
@@ -172,7 +172,7 @@
  ],
  "restore": {
   "input": "inputs/gc-state-00.npz",
-  "sha": "6ab2667cabf8a6e8c1bcaa7256306aad2a67624957efc599b8c8b6f6eff3f924"
+  "sha": "262f5ca5b8449ac5f648ba8b64536ee1b3aac27687397618f7283c25e2d246d0"
  },
  "normal_solver": "cholmod",
  "dynamic_free_axis": true,
@@ -187,38 +187,5 @@
   4,
   5,
   6
- ],
- "free_amplitude": true,
- "amplitude_window": [
-  0.005,
-  0.65
- ],
- "material_marker": {
-  "x": 0.69,
-  "quadrature_order": 20,
-  "sign": 1,
-  "auto_sign": false
- },
- "recovery_extra_x": [
-  0.69
- ],
- "marker_targets": [
-  0.075,
-  0.08,
-  0.09,
-  0.105,
-  0.125,
-  0.15,
-  0.185,
-  0.23,
-  0.29,
-  0.37,
-  0.46,
-  0.56,
-  0.66,
-  0.78,
-  0.9
- ],
- "marker_tolerance": 2e-8,
- "marker_weight": 10
+ ]
 }
