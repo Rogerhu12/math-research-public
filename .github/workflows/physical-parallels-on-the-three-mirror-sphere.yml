@@ -1,8 +1,8 @@
-name: Insert reflected nonuniform angular knots in the four independent controls of every link
+name: Test every cone step on the fine belt of the actual pressure peak
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_nonuniform_physical_angular_splines_on_the_alternating_real_quartic_controls.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_signed_matrix_steps_on_two_grids_from_the_first_complete_cone_table.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -58,7 +58,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_nonuniform_physical_angular_splines_on_the_alternating_real_quartic_controls.py
+            /topics/visible-flex-new-mechanism/scripts/r940_signed_matrix_steps_on_two_grids_from_the_first_complete_cone_table.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -174,20 +174,20 @@ jobs:
           echo '0d04243d5ee08d40b134c2cce2d3b67806b839371e407768d48b64a28eb7501b  lifted-pressure.npz' | sha256sum -c -
           for delay in 0 10 30 90; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16761718321/zip" > q.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16768100503/zip" > q.zip; then break; fi
           done
-          echo '8c8bb9660b9e8b181c70b1b5d4108d5385d633d774142949285662cf60cb6c1b  q.zip' | sha256sum -c -
-          unzip q.zip 'bundle-quartic.npz'
-          echo 'af9799129209e1d3879981bde9313616f92db02a50e2d1813da48c66a10496bc  bundle-quartic.npz' | sha256sum -c -
+          echo 'ae33e23d180f72fa3843acc7e141cfdfeb0237ec41cbe3d7035370381eeb6d42  q.zip' | sha256sum -c -
+          unzip q.zip 'cone-quartic.npz'
+          echo '5cf578fd158eacc543b322d6b05ccbbecf14450f16b7cdb5ed8bf08fc33ceb27  cone-quartic.npz' | sha256sum -c -
       - name: Solve the whole set of quartic controls together across the whole moving surface
         run: |
           export PYTHONPATH=$PWD/projection/topics/visible-flex-new-mechanism/scripts:$PWD/topics/visible-flex-new-mechanism/scripts
-          program=active/topics/visible-flex-new-mechanism/scripts/r940_nonuniform_physical_angular_splines_on_the_alternating_real_quartic_controls.py
+          program=active/topics/visible-flex-new-mechanism/scripts/r940_signed_matrix_steps_on_two_grids_from_the_first_complete_cone_table.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 104 72.8 .23 .01
+          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 110 73.2 .22
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: nonuniform-angles
-          path: nonuniform-angles.npz
+          name: signed-belt
+          path: signed-belt.npz
           retention-days: 14
           if-no-files-found: error

@@ -138,3 +138,4 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 14:57:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 C3真.054/.055/.057皆过独网，改用二次预测与完整两度量平均续.060及以上；仍守实际弦、Gram和细网焦门，C3真换像转移未假定成立。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 15:00:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。同一固定Hermite靶下，从时30到32每半步续真位置、双材标与四重校准。插实际二喷和逆材图系数，十六分之一时再验。
+- 2026-12-14 15:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [细腰带真整矩阵](scripts/r940_signed_matrix_steps_on_two_grids_from_the_first_complete_cone_table.py)。从49307029216的全谱矩阵实控点续，960×9×14高峰带与全局网共同试步，独网1080×10×16。
