@@ -281,3 +281,22 @@ Values are in ppm rounded up. The independent peak at the one-eighth step lies a
 | node-143-charts.npz | 0a832e2b7fc5b86a08cff7f340109640d4a5df33c8187f76c765e80b824bd916 |
 | Half-time grid | a1cb4cc91a0e232bc496c1dd2416dab41293716881d25d3be2afaf84888da10f |
 | Quarter-time grid | 0aaeef4f79dbf28c39caab6353a1d5ba3c7bb0eabd4bd08d43e8b8155a8e22fb |
+
+## Testing true radial shifts on the unmodified physical images
+
+[Program](../scripts/r940_compact_material_shifts_on_three_angular_arcs_with_the_exact_moving_radial_argument.py) at fe6b3739d13802be3d8f2d3d4fcf507e7bf20228, [run 49284143121](https://github.com/Rogerhu12/math-research-public/actions/runs/49284143121), job 151634283239. Return to the original 40-span sphere with the 123 compact terms, before any physical vertex patch. Test changing only the material radial argument on the side reflected in the second half. For each angular center $m=55,97,110$ use the sum of the five centered cubic cardinal splines with centers $m-2$ through $m+2$ in the comparison angle $x=480\phi/\pi$. Multiply by $v-v_*$ in the span of mesh indices 76 to 77. Continue by quintics with matched second jets, cutting off to zero over 73 to 76 and 77 to 79. The corresponding $v_*$ are .275425, .28435, .27245. Change one vertex in the first half, at time 3, 4 or 45 respectively, extending by affine interpolation. The first-half angle where it acts is $240-x$.
+
+On the selected spans enclose both the original metric and its radial derivative from the spatial Bernstein controls, including the neighboring spans. For a radial shift $\rho(t)u(v,\phi)$ and its unscaled differential $P$ in the material frame the metric correction is
+$$
+   \rho\big(u H+P^TM+MP+\rho P^TMP\big),\quad
+   M=G_t(v+\rho u,\phi),\quad
+   H=\int_0^1 \partial_vG_t(v+s\rho u,\phi)\,ds .
+$$
+Use the hulls above for $M,H$. This accounts for the true change of argument throughout the time interval. Only the listed central spans were tested.
+
+On the two pairs $(54,76),(55,76)$ the amplitude $-.65$ millionths passed the 77 ppm threshold. On $(96,76),(97,76)$ minus one millionth passed the same test. On $(110,76),(111,76)$ no amplitude among $-1,-1.75,-.65,-2.5,-.40,+1$ millionths passed even at 77.6 ppm. Failure is inconclusive. The lower contacts at times 3 and 9 on the other angular side are still untouched in this test.
+
+| Item | SHA-256 |
+|---|---|
+| Archive 16751180080 | 7380d9d31d77dec7ed46d551fc55b75920281872184995c7f47ae302f5ca7c3b |
+| material-shift.json | 223f20a4c68fc6e5bef4bfbf71f1ff9c4e11e5c26ec7ec96aca42f56691a7c4c |
