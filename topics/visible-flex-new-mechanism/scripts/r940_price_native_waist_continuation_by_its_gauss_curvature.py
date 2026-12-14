@@ -35,20 +35,21 @@ def price(row, cells, radius):
     pi = arb.pi()
     dq = pi/(2*cells)
     scale = arb(str(radius))
-    u = [[[arb(float(x)) for x in m] for m in jets] for jets in row]
+    modes = len(row[0])
+    u = [[[x if isinstance(x,arb) else arb(float(x)) for x in m] for m in jets] for jets in row]
     ds, turn = [], []
     init_curv, gauss = [100., 0.], [100., -100.]
     for j in range(cells):
         # Half-open angle cells may be treated as closed throughout.
         angle = (arb(j) + arb('.5','.5')) * dq
-        S, C = [(m*angle).sin() for m in range(26)], [(m*angle).cos() for m in range(26)]
-        Xq = -sum(m*u[0][m][0]*S[m] for m in range(1,26))
-        Yq =  sum(m*u[0][m][1]*C[m] for m in range(1,26))
-        Xqq = -sum(m*m*u[0][m][0]*C[m] for m in range(1,26))
-        Yqq = -sum(m*m*u[0][m][1]*S[m] for m in range(1,26))
-        Xrr = sum(u[2][m][0]*C[m] for m in range(26))
-        Yrr = sum(u[2][m][1]*S[m] for m in range(26))
-        Zr = sum(u[1][m][2]*C[m] for m in range(26))
+        S, C = [(m*angle).sin() for m in range(modes)], [(m*angle).cos() for m in range(modes)]
+        Xq = -sum(m*u[0][m][0]*S[m] for m in range(1,modes))
+        Yq =  sum(m*u[0][m][1]*C[m] for m in range(1,modes))
+        Xqq = -sum(m*m*u[0][m][0]*C[m] for m in range(1,modes))
+        Yqq = -sum(m*m*u[0][m][1]*S[m] for m in range(1,modes))
+        Xrr = sum(u[2][m][0]*C[m] for m in range(modes))
+        Yrr = sum(u[2][m][1]*S[m] for m in range(modes))
+        Zr = sum(u[1][m][2]*C[m] for m in range(modes))
         speed2 = Xq**2+Yq**2
         assert speed2 > 0 and abs(Zr)>0
         speed = speed2.sqrt()
@@ -83,5 +84,5 @@ if __name__=='__main__':
     initial, last=checked_native(sys.argv[1])
     Path('waist-jets.json').write_text(json.dumps(dict(initial=initial.tolist(),last=last.tolist())))
     for row,name in ((initial,'initial'),(last,'last')):
-        result=price(row,8192,.33052)
+        result=price(row,8192,.33050)
         print('WAIST',name,json.dumps(result),flush=True)
