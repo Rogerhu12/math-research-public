@@ -420,3 +420,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 12:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [真实285四次核](scripts/r940_tensor_and_curvature_enclosures_of_the_whole_quartic_physical_links_on_the_285_control_table.py)。直接复原全部位置，度量升到时间八次，双曲率在五个真实时间控制全检，先取最高压力格。
 
 - 2026-12-14 12:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实四点与六个峰域](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md)。49280573162 四控制76.5 ppm余4格、双曲率全过，续独立双向。
+
+- 初径2的全纬实球可用真实纵向平移固定极到极前经线整张量、两只极盘和整球角速。旧指定平顶有>.1993谱障碍。五次整盘位置输入和双网失败值见[正文](results/R940-one-complete-meridian-and-congruent-polar-caps-on-the-spindle-return.md)；已独核新142段<77.64 ppm三批与48改格。
