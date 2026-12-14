@@ -425,3 +425,5 @@
 - [R4327](results/R4327-removing-the-first-slow-error-on-a-compact-common-wave.md) 共同单相位的有限慢变量抵消恒等式覆盖双向紧支包络；两个冻结矩阵试验含全部门控领先价<.0045 ppb，附真实Gram二次项公式。
 
 - [R3529](results/R3529-sharp-cubic-interpolation-on-a-trigonometric-mesh.md) Sharp cubic trigonometric remainder and tensor denominator >.954 for existing shoulder fields; no map change.
+
+- [R3533](results/R3533-two-shoulders-and-remaining-high-cells.md) Existing W13 shoulders 8/21 <.565/.532; R3461 directly recomputed cells <.548; other disk groups <.564/.543. No additional true descent.

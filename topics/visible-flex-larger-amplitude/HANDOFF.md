@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 6cae78bf5aec686885bc171f5d78ea1a4e4761b4
+Latest README comparison: b5ff5aac41df8ea6dcc4178eb41937187c8d2cdc
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: 6cae78bf5aec686885bc171f5d78ea1a4e4761b4
 
 ## 最近结论
 
-[R3529](results/R3529-sharp-cubic-interpolation-on-a-trigonometric-mesh.md) Sharp cubic trigonometric remainder and tensor denominator >.954 for existing shoulder fields; no map change.
+[R3533](results/R3533-two-shoulders-and-remaining-high-cells.md) Existing W13 shoulders 8/21 <.565/.532; R3461 directly recomputed cells <.548; other disk groups <.564/.543. No additional true descent.
