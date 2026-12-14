@@ -127,7 +127,7 @@ def seal(data,d,w,base):
     c[:,2,k2]=np.linalg.solve(m,np.stack([x[:,1],y[:,1],x[:,3],y[:,3]])).T
     # Both root quadratures approximate the same constrained height; project
     # their residual roundoff to one common polar translation within the rigid collar.
-    polar=d>.97
+    polar=d>.98
     c[polar,2,0]=.5*(x[polar,1]+y[polar,1]);c[polar,2,1:]=0.
     c[polar,:2,:]=0.
     f=CubicSpline(d[::-1],c[::-1],axis=0)
@@ -140,7 +140,8 @@ def seal(data,d,w,base):
         U.append(der[:,h,:]@T.T);V.append(coef[:,h,:]@A.T);pos.append(coef[:,h,:]@T.T)
     U,V,pos=[np.stack(a,axis=2) for a in (U,V,pos)]
     U=U/base['nx'][:,:,None];V=(V-base['k'][:,:,None]*U*base['nx'][:,:,None])/base['ny'][:,:,None]
-    g=bend.tensor(base,U,V)
+    linear,quadratic=bend.tensor(base,U,V)
+    g=linear+quadratic
     gram=bend.report(g,base)
     focal=richer.focal(base,base['e']+U,base['f']+V)
     radius=np.linalg.norm(base['P']+pos,axis=2).max()
