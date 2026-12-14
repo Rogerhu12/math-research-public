@@ -99,3 +99,15 @@ archive 16707914561 SHA-256 8cf418eb11a2e01ad04a84c3272ff83d904c4ef039fa26648eb4
 这是当前离散空间及求解策略的一次否定记录，没有证明中球的精确局部刚性，也没有证明一般连续族不存在。十六层五个已严格验证的离散姿仍成立。其共同度量和宏观离散差不能推出它们位于同一连续可达分支。
 
 输出 `walk-0.npz` SHA-256 `5afb1cfe4d24625f5bc3e4d637d7b1d1565b0ced72633d8dc6842fea3908de62`，`walk.json` SHA-256 `f126010d409a5db2e261a112f3ffe97b2dae61f93309b095ada704e196eee527`。archive 16708129761 SHA-256 387cf3f614d34565c8ef9b5e3cb6ba78cb2e68db11053bb8c06c375ea865b102。
+
+## 五姿输入在原材料坐标中的旋转度量试算
+
+为接入已有的静态旋转度量转移定理，单独检查十六层五姿的真实初姿。这里旋转靶特指在当前径向坐标v和角坐标φ中，Gram的两个对角项仅依赖v且混合项为零。每径向站用角向梯形平均确定两个候选对角项。该限制依赖坐标，不排除另一个材料图册中的内禀旋转对称。
+
+[第一组静态计算](https://github.com/Rogerhu12/math-research-public/blob/44599afed9f9593d7712090766e182180cd27206/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/44599afed9f9593d7712090766e182180cd27206/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49194966705。962801个检查点上，原初姿相对该候选的谱差1.354400158，原中姿也为1.354396857。第一组自由径向消元使用梯形投影而普通共轭梯度使用未加权内积，两者未完全匹配。它仅作为实际位置试验保留，真实下降至1.350395457，同时焦比升至1.033607169，未满足几何要求。
+
+[内积一致的静态计算](https://github.com/Rogerhu12/math-research-public/blob/db35ae7d0caaae114fe61eb03e692885f51399f9/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/db35ae7d0caaae114fe61eb03e692885f51399f9/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49195087998 随后将消元投影改成普通残差内积中的正交角平均，并在真实全网回溯时加入焦比0.99985上限。独立测量仍使用原梯形平均候选。十二轮中接受四步，末谱差1.352043646，焦比0.999747658，初姿半径1.492862188、腰差0.896260210。该候选仍远离旋转度量，有限检查也未给全域厚管证明。
+
+末接受场 `rot-5.npz` SHA-256 `a0486da3cdfb70363c75b9198809ca7b619799814376b4106dcb8188d4fe7389`，末报告 `rot.json` SHA-256 `3f7870672c3edb5ac02867b22fd4b2faa09169ee3b2f7fe24b8563ba91354744`。archive 16709518493 SHA-256 217e87ed5b172082930ce096b09c9c61ce2d080f970f654cbcb315e231872ee9。第一组末场 `rot-2.npz` SHA-256 `6936a22a740cca4f0305a8d9cb80569a0bf33f8db5f9c08a602d08fdd494a6c4`，archive 16709384819 SHA-256 ceb1a011b55f98850822541b8ae7cd8e0be076ee337b5f4a04714c1007299ddf。
+
+五姿同一个自由共同度量达到1 ppm并不等于其靶具有所需旋转结构。下一项检查沿腰的真实正交测地线，以分离原材料坐标造成的变化与真正内禀变化；本条不把原坐标试算写成旋转度量类的排除定理。
