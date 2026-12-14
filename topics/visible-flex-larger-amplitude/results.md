@@ -331,3 +331,5 @@
 - [R4199](results/R4199-simultaneous-pricing-of-the-exit-pressure-and-its-high-carrier.md) 原X第37完整出口弧<.367014 ppb，压力内带<.261567；用同一背景与压力联合保持正确符号。
 
 - [R4251](results/R4251-exterior-of-pressure-strip-on-arc-36.md) 未补丁36外域<.062336，结合R4195得整片<.422021 ppb，保持同初面与两端。
+
+- [R4084](results/R4084-terminal-pressure-piece-single-signed-numerator.md) 固定压力初面 X 的第61段全域 <.371001 ppb，补齐 532 个高价条带，不增实际层。
