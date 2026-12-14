@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：471b7cfb28b66707edbedb14e8c433d0c57571ca
+最近读过的提交：5892911d7c18576222aa0d0d9be395dfd884edae
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -36,10 +36,6 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 ## 新增数学结论
 
-### R4515：A common four-dimensional wild principal-series space at minimal level for both original Fermat digits
-
-对4511实际整式先好Hecke投影，再以3处固定Swan/no-invariants及U₃=0去额外3层；q_new由固定非零(a_q²−(q+1)²)排除，用U_q+C U_q^{-1}的全q递推无分根整退层。两原行进入同一level27p²、η²整格，其秩=4，经真实有限类型模varpi比较计为平凡中心3旧+1真首层。四系均非CM且p处最小principal series，斜率在(0,1)、成s/1−s、总和2；尚未迫任一主动余数非零。[完整证明](results/R4515-a-common-four-dimensional-wild-principal-series-space-at-minimal-level-for-both-original-fermat-digits.md)。
-
 ### R4400：A signed comparison of the quadratic midpoint with the original Fermat orbit on the identical primitive quaternion shell
 
 在中点提升中取真实末边像线的Teich配准L_l=Tr(γ_l lX)/2，同一lHg原始norm(qp²)壳逐项满足N([X]L_l(HgX))≡Nγ_l·NA modp²；逆路及全旧零质量严格消去，正规化δ带来的(3/p)由被动值抵消。结合被动u_p≡1得有向V_q,k/p≡(q/p)·3k/(q−1)·U_q,p/p，无须跨权选平方根；完整原非零仍待无穷素数。[完整证明](results/R4400-a-signed-comparison-of-the-quadratic-midpoint-with-the-original-fermat-orbit-on-the-identical-primitive-quaternion-shell.md)。
@@ -55,3 +51,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R3702：A fixed full-rank matrix of original Fermat norm-one products with four native divisibility digits per inert row factor
 
 固定真矩阵H_uj=2−R_i(m_j)−R_i(m_j)⁻¹，其中R_i=∏_{d|i}W_q(d²m)^{μ(i/d)}；每个坏惰p使整行含p^{4v_p i}，列含p的奇层用逐核a_n(f₀)=0亦保真。射线素ℓ=q i²m−3独占{ℓ,3}壳给精确±144新极，递归选固定列使所有leading minors真正非零。若所有大惰p usual无限，同一行列式分子log≥(2+o(1))NlogN，Hadamard迫split分母≥(3/2+o(1))NlogN；仍缺严格更小的真实分母上界。[完整证明](results/R3702-a-fixed-full-rank-matrix-of-original-fermat-norm-one-products-with-four-native-divisibility-digits-per-inert-row-factor.md)。
+
+### R4527：One fixed weight-two ell-adic form retains the original Fermat supercongruences after complete split-prime depletion
+
+选同一固定split ℓ=λλ̄、λ≡1 mod3·19·37及−1 mod7，完整删除两坐标ℓ因子后，真K¹恒等E_jE_{j−1}=M_jM_{j−1}^{−3}M_{j−2}³/M_{j−3}。ℓ²/ℓ³联合行的原全深导数乘固定K_ℓ≡−20 mod7非零。两种CM型权一族乘积的真零处一导，经旧q/3图与U_ℓ³+U_ℓ²，给一枚固定权2 Serre ℓ-adic尖点式，系数=原联合K¹值的log_ℓ；第六幂由单嵌入唯一恢复。未假定经典性或跨pΘ原函数整性。[完整证明](results/R4527-one-fixed-weight-two-ell-adic-form-retains-the-original-fermat-supercongruences-after-complete-split-prime-depletion.md)。
