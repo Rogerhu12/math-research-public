@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [四个空档各单四次](results/R940-a-direct-quartic-in-each-gap-retains-the-true-equatorial-tube-and-one-comparison-for-all-six-intervals.md)。同六段一张g，整腰开领<1 ppm且法管.298653，余两盘。
 - [整程椭球滚元与恒半径正环面](results/R940-a-nonround-rolling-element-and-a-fixed-positive-torus-on-the-whole-macro-spindle-return.md)。保持原大幅硬盘、初径2、整管>.20379，一段横向两端整接合共同刚移。其余域的全谱尚缺。
 - [十六段整管及原靶360 ppm](results/R940-six-cardinal-corrections-give-the-whole-tenth-diameter-tube-and-preserve-the-central-metric-on-the-physical-quartics.md)。五档实改再加六解析场，全域管≥.298699>.1D，末段去心1/1024材>.30012268D兼像正。余1 ppm与精化。
 - [保面积重标的镜网锐价](results/R940-an-exact-area-form-and-the-sharp-transverse-mirror-comparison-by-material-Hamiltonian-flows.md)。同总面积后三镜网全谱下确界为 max(A/B−1)，恒弧时可取零。四十区间支整球同面积元且镜网<110 ppm，管>.100026D、材>.30018D。
