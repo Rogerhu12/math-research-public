@@ -278,3 +278,5 @@
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_six_remaining_quartics_with_local_focal_controls_and_the_original_intercepts.py` 将紧支法场延至其他六条真实四次曲线，保留全部轴足、原腰和极光顺。
 
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_free_all_but_one_corner_value_on_a_fine_physical_cubic_field.py` 在7段加倍径角分辨率，消去端值后重开每角三个自由度，复查局部主率。
+
+- 2026-12-14 09:09:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 已登记3427个紧支角样条的实际GC/位置恢复入口，仍属宏幅输入搜索；更新总入口为D新共同g全族严格85 ppm。
