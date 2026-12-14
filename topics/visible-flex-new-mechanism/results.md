@@ -38,7 +38,7 @@
 - [面积约束定中球](results/R940-a-fixed-middle-problem-whose-only-remaining-obstruction-to-arbitrarily-small-strain-is-loss-of-geometric-slack.md)。有宏厚多项式起点，固定此中球及度量、全时面积元不减的多项式类若误差下确界正，则每条趋优列的几何最小余量趋零。未证趋优列可保统一余量。
 - [保面积下界及上谱的同一热流](results/R940-a-single-tensor-heat-flow-preserves-the-area-floor-and-upper-speed-up-to-linear-time.md)。两项损失均为时间一阶，平面放大极限只要末片有面积下触和最高上伸长即全局仿射，允许两触异地。
 - [小尺度双向压缩](results/R940-a-positive-floor-with-geometric-slack-forces-full-planar-lower-similarities-at-every-selected-scale.md)。去三镜定中球正底若几何余量统一，则各选定尺度必见原姿全平面最小相似，局部一致且导数强L²收敛。随机条带线平均无需形算子连续模。
-- [整球分级](results/R940-lower-material-errors-on-every-pair-of-the-142-link-motion-by-opening-the-exterior-regions.md)。全12240对、142链接共一光滑靶严格75 ppm，28区1731对改后12223对<74.75、12238对<74.9。全时管≥.299、初径<2.98646042、同刻材>.30018D且像正。续17对实改。
+- [整球分级](results/R940-lower-material-errors-on-every-pair-of-the-142-link-motion-by-opening-the-exterior-regions.md)。全12240对、142链接共一光滑靶严格74.9 ppm，全时管≥.299、初径<2.98646054、同刻材>.30018D且像正。仅(3,76)、(54,76)、(57,76)未验到74.75。
 - [纯材料整球应力](results/R940-pure-material-stress-tests-for-the-entire-closed-sphere-with-a-quadratic-angular-remainder.md)。真实角应力仅付二阶各向异性能，任正椭圆的镜不变对偶核维数等于不动向量维数。
 - [短测地逆图贯通整链接](results/R940-four-polynomial-tests-for-an-entire-time-link-between-two-registered-physical-positions.md)。两端真导数作四个六次双谱检验，整管由曲率多项式和全程增量转移。物理仿射、材短距≤.0001、|K|≤11.21、导差≤.001时端.72 ppm足保全时1 ppm，尚缺实端。连续靶可改用归一球面弦的4/8次检验，同接均方斜率门。同八分片分母平方≥1/2，六个导数界可给保端消差的双号逐系数检验。
 - [真中姿固定靶的整时异号分离](results/R940-the-full-physical-motion-has-separated-opposite-spectral-peaks-against-its-actual-middle-metric.md)：12240对格、1738243叶，真峰>118.66706 ppm、同时双号<117.9 ppm，可保中姿和宏/管作严格微降。

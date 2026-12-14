@@ -472,3 +472,29 @@ $$
               .896484760639-.0000005>.30018(2.98646042).
 $$
 Apply exactly the preceding tube and marked-axis arguments, with the motion unchanged outside these 28 components. For one smooth comparison, all 12240 pairs are strictly below 75 ppm, **12238** strictly below 74.9 ppm and **12223** strictly below 74.75 ppm. The whole tube has radius at least $.299$, and at one common time $\delta_{\rm mat}>.30018D_0$ and $\delta_{\rm E}>0$.
+
+## A second correction covering all seventeen pairs
+
+**Proved by interval verification.** Use the complete preceding choice on 1731 pairs, including its replacement records for 8213 and 1430. The [program](https://github.com/Rogerhu12/math-research-public/blob/f0ec2e010c3c718071ac445cc7cc3a9ff14a9356/topics/visible-flex-new-mechanism/scripts/r940_close_the_seventeen_remaining_pairs_on_both_sides_of_the_142_links_at_radius_299.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/f0ec2e010c3c718071ac445cc7cc3a9ff14a9356/.github/workflows/angular-projection-at-seventeen-spheres.yml) restore those physical fields with the earlier fields including the change at vertex 31. Run part zero at f0ec2e010c3c718071ac445cc7cc3a9ff14a9356, [run 49381560140, job 151981299186](https://github.com/Rogerhu12/math-research-public/actions/runs/49381560140/job/151981299186). Archive 16806848296 has SHA-256 71f4fd335fc892b48f81ddad7fee031f18da9f7051eac58df3e17cdc8d253696. The global-recap-0.json SHA-256 is 0087fb8572bdd04b006f80bf376c22c7e2fbdc2ebb99627e7d35a89b9e550cd1.
+
+For each of the seventeen listed pairs include every pair at coordinate distances at most two, intersecting with $0\le j<120$ and $0<k<101$. Use all seven edge-connected components of the union. On top of the restored positions add the corresponding global-vertices file from this run. The nine-column fields at each interior corner and compact angular field use the same quintic radial interpolation, units $10^{-12}$ and parity restrictions as above. Only the first 71 vertices on each side can change. The added fields interpolate affinely over each link, including over the cubic positions. Outside this union the additions vanish with their spatial derivatives through order two at all free boundaries. At the two angular reflection edges use the existing parity constraints and the reflected polynomial. The components have disjoint interiors. Their new supports may cross previous boundaries, so test the *sum* of all actual fields throughout each new support.
+
+The table lists the numbers of pairs accepted at each level among the tests made on that component. The final column identifies the additional integer field in global-vertices for that region by SHA-256.
+
+| Region | Vertex records | 74.5 | 74.75 | 74.9 | Additional field |
+|---:|---:|---:|---:|---:|---|
+| 2619 | 18 | 18 | 37 | 0 | c65251ea91a652906323d22fd4229a96d4c3be395d31f6ac04747778820d41e2 |
+| 4355 | 52 | 13 | 35 | 0 | d6c25040240542485f9345763dfe232a78d031bc2f206709b4ee1c6505c90c04 |
+| 6500 | 31 | 8 | 37 | 0 | d7e3ed1fda8dc65d598eb77c6c0334b172201ca98a41cc17dc5e05fac0822a25 |
+| 5480 | 47 | 14 | 24 | 2 | 0c98da02e2ffebcddd0f0a28881bce4c42562e2ec4010aedb2c8b0b0a6cf6024 |
+| 7306 | 11 | 20 | 5 | 0 | 37ba74a8c6c907d0634521b77d80b46b694c208559ca62be6a4eacfd4f73507e |
+| 9152 | 15 | 17 | 8 | 0 | d7a58bd346e1aa1f6b9b1fb9e20bc299af8ac0de4e61f785edf13a12d73ee2c2 |
+| 74 | 8 | 16 | 3 | 1 | 6be19de5e86a938075abe7d99e4b97a61cfa10b3e9bc421e8f2d5a453fff5293 |
+
+All 258 pairs pass, in 794 successful comparison boxes and 45536 geometry leaves. Of these pairs 106 pass at 74.5 ppm, another 149 at 74.75 ppm and the remaining $(3,76),(54,76),(57,76)$ at 74.9 ppm. The full curvature check on the 142 links in the changed regions uses $.299$, with no failures and displacement below $.000097749$ from the original base. Thus the previous $.00014$ bound survives globally. At the endpoints the maximum further physical displacement is below $5.524\cdot10^{-8}$. Therefore
+$$
+ D_0<2.98646042+2(5.524\cdot10^{-8})<2.98646054,\qquad
+ .299>.10011851D_0,\qquad
+ .896484760639-.0000005>.30018D_0 .
+$$
+The same axis and noncritical-value argument applies because no waist points changed. The tube transfer and smooth common comparison construction give one closed motion with reach at least $.299$, simultaneous $\delta_{\rm mat}>.30018D_0$ and $\delta_{\rm E}>0$, and **all 12240 pairs below 74.9 ppm**. Of these, 12237 are below 74.75 ppm. As before, failure to certify a lower level is not a lower bound.

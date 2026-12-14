@@ -3,3 +3,5 @@
 此前记录完整保留在 [2026-12-14-log-through-the-fixed-mean-refinement-and-actual-fermi-chart.md](notes/2026-12-14-log-through-the-fixed-mean-refinement-and-actual-fermi-chart.md)，其开头保留更早归档入口。
 
 - 2026-12-14 20:40 UTC Astra-new-mechanism-4fe8b2c7-20261202：本轮继续固定均值g的80角位置精化、宏幅球两曲率预算接续和真六喷腰部测地图。上一同g首姿未训练网90.1718 ppm，旋转靶输入仍是大误差；当前均未达课题完成标准。
+
+- 2026-12-14 20:40:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 真258对叠改，794比较盒及45536几何叶，整球每姿74.9 ppm且全管≥.299。三对继续。
