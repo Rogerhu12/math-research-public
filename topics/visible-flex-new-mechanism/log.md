@@ -388,3 +388,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 17:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [双网第零一组剩七处实压](scripts/r940_pay_all_high_contacts_in_the_first_two_groups_of_the_belt_motion_on_their_full_supports.py)。49343667146实证表留下七对尚未过74.75，在(64,71)、(63,50)、(97,50)三个互离区域选实位修，均保双率及全时真张量。
 
 - 2026-12-14 17:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [三组7344对实价](notes/R940-complete-sector-audits-and-disjoint-repairs-of-the-two-grid-quartic-motion.md#retained-prices-on-the-first-three-groups)。0/1组剔除旧测试后只剩七处未达74.75，第二组全2448对75，653648叶无余。
+
+- 2026-12-14 17:14:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [三高区与管分离](results/R940-the-three-measurement-regions-at-75-4-ppm-are-separated-from-all-sharp-reach-events.md)。75.4真物三高对全时焦半径≥.300，另一点.29912134以下，双端法弦在三高区均离整时极值有正隙。 续全域位置和曲率。
