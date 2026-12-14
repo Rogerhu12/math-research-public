@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: f2f154a905a387a848eebf34e644afe1bdd21ee4
+Latest README comparison: 3f8402791b14dfdf9624aedb8348e4d584af335c
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -22,4 +22,4 @@ Latest README comparison: f2f154a905a387a848eebf34e644afe1bdd21ee4
 
 ## 最近结论
 
-[R3824](results/R3824-joint-gram-bounds-on-the-outer-pressure-pieces.md) 同一最终X运动的20、61闭整片均<.973001 ppb，完成全部选中径条的联合Gram检验。
+[R3768](results/R3768-signed-transfers-through-three-pressure-arcs.md) 19、33、42整片<.948001 ppb，其余35仿射整弧<.973781，全部相对于同一X初面。

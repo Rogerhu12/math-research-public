@@ -301,3 +301,5 @@
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3800. Derive joint Laurent products with directed coefficient enclosures for the full moving and initial pressure Grams; certify the retained local strips before complete coverage.
 
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3824. Complete every marked radial strip and retain the smaller existing bounds elsewhere on the two closed outer pieces.
+
+2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3768. Retain both pressure squares in the signed transfers through three arcs and use individual bounds for the remaining affine pieces.
