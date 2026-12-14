@@ -38,13 +38,13 @@
 
 当前做固定中球的积分松弛与极限像正面积问题。
 
+[负曲率有隙则两号各为有限测度](results/R940-a-gap-above-the-most-negative-curvature-splits-the-two-focal-pressure-operators-into-finite-measures.md)。1+r²K 有正下界，距离 Hessian 磨化迹分割的过渡重 O(η²)，故每号二阶焦算子本身为有限测度，都能逐球心分解且只压实多足，允许任切应力。
+
 [球面片受力的完整凸序判据](results/R940-a-spherical-contact-face-carries-its-actual-load-exactly-when-the-outgoing-edge-force-dominates-in-convex-order.md)。真球片接整负带的退化起边，必 p(0)=0。球面位载及起边导力投到 gnomonic 平面作加权凸序，充要于球片正压配合一切环境场。
 
 [正负接力带的值与力](results/R940-the-pressure-density-and-the-end-forces-of-regular-alternating-rolling-belts.md)。一般滚动带 D=1−2κ·m，J反 dA=2vD dsdt。两端 D>0 的换号缝必无缝压，两边 p 值归零、导力相等，给每根弧显式非负 Green 解与层间传力。
 
 [真球面片出射](results/R940-rolling-from-an-actual-spherical-contact-face-separates-the-next-centers-and-determines-the-adjacent-belt.md)。任两同号中心至多共一个异号中心。真球面片 C² 凸边出射带形及二型全定，压满足受迫振子，下一正中心至少按 2(1−cos t) 扩开，另一尝试的出射方向唯一。
-
-[真双足转整弧正焦压](results/R940-every-actual-double-contact-can-be-spread-as-positive-focal-pressure-on-its-entire-short-arc.md)。每个实际紧有序对的环境泛函恰为同球短弧焦泛函平均，权 sin(ℓ−s)/(1−cosℓ)。同一有号载荷与总压价保留，直接消去全部跳。
 
 ## D cap　Bour 环面的共同度量
 
