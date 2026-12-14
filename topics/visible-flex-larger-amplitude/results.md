@@ -281,3 +281,5 @@
 - [R4055](results/R4055-a-true-whole-motion-price-for-the-material-packet.md) 给出固定半径的真实C²物面实现，36可包至<111 ppb，整程仍<311；是同参考另一末级，不冒称比未改末级真降。
 
 - [R3844](results/R3844-a-shared-normal-belt-and-two-matching-fields.md) 明确共同法向初面H和36两端慢场，全部几何通过；同一新参考的三整程运动保两次真降。
+
+- [R3860](results/R3860-uniform-carrier-bounds-on-all-exterior-arcs.md) 其余60弧及两冻结接弦全部满足载体五项界，伸长>.21、二阶导Lip<10⁴，可供统一拉回图构造。
