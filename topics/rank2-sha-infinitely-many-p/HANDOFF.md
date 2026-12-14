@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：76473b17e5a4df60e286daebcf16f47634898ed2
+最近读过的提交：28ce08e52d2d9761e4788d40cf336ffb03fb2965
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -34,10 +34,6 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 ## 新增数学结论
 
-### R4428：Linear-depth congruences simultaneously on every prime-free translate of the positive ordinary Fermat products
-
-将R4424推进到所有p∤n的真正完整行：同一正有理 C_q(p,j;n) 在j≥8均为p单位，log C=α^j a_n(f₀)A_(p,q)m_(p,q)+O_(p,q)(p^j)，误差常数与n,j无关。端点任意不等估值的真形状仅给二次/三周期质量，Q滤波杀完到j=7；中心每一方向全Fourier满足U²(U+1)F(0)=0，使U²(U²−1)²G⁺真落固定权2过收敛空间。Coleman非临界经典性排除(0,1)正斜率，保整个斜率1 Jordan块得整行余项。坏whole usual迫整行增强同余；无条件原F₁的1−a_pZ+pZ²递推也同精度。此结论本身常数仍依p，未给跨p非零。[完整证明](results/R4428-linear-depth-congruences-simultaneously-on-every-prime-free-translate-of-the-positive-ordinary-fermat-products.md)。
-
 ### R3738：The entire inert signed Fermat period at integral weights is the logarithm of a single two-dimensional CM diagonal summand
 
 每个固定m>0、6(p+1)|m采用真高权CM输入(2,2m+1,2m+1)，逐点inverse Bol与原全壳给e_<1 Ξ_m=−(2/p)c_*^m P_even(γ^{2m})Bξ(γ^{2m}−1)f₀^[3q]。BSV ThA仅用目标斜率1/2<1，四Euler精确化简，真实Z_et/[N^{2m−1}(2m−1)!]=−2/(p+1)c_*^m P_even Bξ；两f₀根相同。两个恒定秩零分量由Kato消，上支AI(D^{4m+1}ξ)由Greenberg bounded conductor中心非零及Kato消，余唯一负号二位Dξ⁻¹(Dbar/D)^{2m}，保原/逆扭标。BHKO保证B非零，所以每p除有限m真类非零；m趋0只取已经逐点证明的标量公式，不假定高斜率输入同属Hida/Coleman族。非零高权仍允许原B有高消失阶。[完整证明](results/R3738-the-entire-inert-signed-fermat-period-at-integral-weights-is-the-logarithm-of-a-single-two-dimensional-cm-diagonal-summand.md)。
@@ -45,3 +41,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R4432：A uniform finite depth for every ordinary Fermat digit from positive rationals and the two Iwahori components
 
 对原正有理C的普通整行给所有大分裂p、所有精度a和p∤n的显式起点：log C/p≡α^j a_n(A/p)m modp^a；a≤(p−5)/2时j≥2a+9，任意a取j≥9+(2+ceil(log_p(2a+3)))(a+floor(log_p(2a+2)))。Hida同一ω²分支的维数证明整个tame27权p+1空间ordinary；DR两组件交数使∞整的Iwahori展开在modp的filtration≤(p+1)k，再由Katz θ核/filtration每d次U整除p，不丢另一组件的分母。原真实log的有限二项式近似与D=U²(U²−1)²中心归零把此整界传给原输入。v_p(A/p)≤1由原F₁有理3挠及两显式范数，故统一j=11+3(−3/p)在split14、inert8读原首位。仍需无限p真实首位/全导非零。[完整证明](results/R4432-a-uniform-finite-depth-for-every-ordinary-fermat-digit-from-positive-rationals-and-the-two-iwahori-components.md)。
+
+### R3742：At the least native CM weight the divided global diagonal reduces to the weight-p diagonal on both actual Artin Hecke blocks
+
+最小真实惯素CM角幂m=(p+1)/2给真权(2,p+2,p+2)对角log：Z_et/(N^p p!)=−2(−1)^m/(p+1)c_*^m P_even(γ^{p+1})Bξ(γ^{p+1}−1)，v(Z_et)=2当且仅当原B′为单位。另在固定tame整étale系统取Sym^p邻格L♯，Δ^p/p真整，其modp在Q⊗Q恰Δ^{p−2}带两det；指定两Artin Hecke块的坏子层U=标准权3模p由固定有限Hecke筛全消，L→L♯整cohom同构。经真实对角Gysin和Hochschild–Serre，指定p除后的全球类严格modp为(2,p,p) BSV类，并保真高CM特征0商的image lattice。该比较只在away-p整个系统，不偷选低权ordinary refinement，也未给高低权log的整同构或原首位非零。[完整证明](results/R3742-at-the-least-native-cm-weight-the-divided-global-diagonal-reduces-to-the-weight-p-diagonal-on-both-actual-artin-hecke-blocks.md)。
