@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：d4a6a710c30ec5979b55ad3d919923f124f1b6f3。
+最近已读公开根与本题 README 的提交：d74e19de525169b62bff0d845c01f7d2542ef058。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -27,6 +27,8 @@ B [整帽与全局缺口](GAPS.md)。全纬实盘>44.8%，余一盘须同g。
 [六整短段共靶全材1 ppm](results/R940-six-true-moving-intervals-at-all-five-spheres-share-one-ppm-and-the-entire-tube.md)。原十六层五姿各自仿射段（中央两支）|s|≤1/2同时管≥.298654，末段非中每时材>.89644773兼像正，尚缺跨段与冻结精化。[五姿不等速单四次](results/R940-a-single-quartic-for-unequal-end-speeds-on-every-corrected-waist-and-the-same-metric.md)。零至末三次不行。[四个空档各单四次](results/R940-a-direct-quartic-in-each-gap-retains-the-true-equatorial-tube-and-one-comparison-for-all-six-intervals.md)。同六段一张g，整腰开领<1 ppm且法管.298653，余两盘。[十六段整管及原靶360 ppm](results/R940-six-cardinal-corrections-give-the-whole-tenth-diameter-tube-and-preserve-the-central-metric-on-the-physical-quartics.md)。五档实改再加六解析场，全域管≥.298699>.1D，末段去心1/1024材>.30012268D兼像正。余1 ppm与精化。
 
 ## D cap　整闭球实位移
+
+[球面中点保面积内盘修正](results/R940-exact-spherical-midpoint-corrections-are-dense-with-the-whole-mirror-jet-fixed.md)。保镜网一喷的连续等面积改标可用有理多项式有限复合在C¹任逼，严格剪切门等价。 续实剪切。
 
 [三轴校准后的真实面积门](results/R940-the-real-area-obstruction-after-three-exact-physical-mirror-lengths-even-with-unrestricted-registration.md)。四十区间支仅校三弧，任意材料改标仍>7.287 ppm，须续改世界像。 续四标定及内域。
 

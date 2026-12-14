@@ -27,6 +27,8 @@
 
 ## D cap　真位置改形与同一共同度量
 
+[球面中点保面积内盘修正](results/R940-exact-spherical-midpoint-corrections-are-dense-with-the-whole-mirror-jet-fixed.md)。保镜网一喷的连续等面积改标可用有理多项式有限复合在C¹任逼，严格剪切门等价。 续实剪切。
+
 [三轴校准后的真实面积门](results/R940-the-real-area-obstruction-after-three-exact-physical-mirror-lengths-even-with-unrestricted-registration.md)。四十区间支仅校三弧，任意材料改标仍>7.287 ppm，须续改世界像。 续四标定及内域。
 
 [保面积重标的镜网锐价](results/R940-an-exact-area-form-and-the-sharp-transverse-mirror-comparison-by-material-Hamiltonian-flows.md)。同总面积后三镜网全谱下确界为 max(A/B−1)，恒弧时可取零。四十区间支整球同面积元且镜网<110 ppm，管>.100026D、材>.30018D。 续保弧等面积和内域剪切。
