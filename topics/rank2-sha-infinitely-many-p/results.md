@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3864（An integral polar projection on the full ordinary deck and unit rank-zero Kummer factors on both original point fibers）**。完整普通除点标记上的旧角色极投影保持研究处整性，两个原点纤维的秩零 Kummer 因子可同取单位。[完整证明](results/R3864-an-integral-polar-projection-on-the-full-ordinary-deck-and-unit-rank-zero-kummer-factors-on-both-original-point-fibers.md)。
+
 - **R3860（Four central commutators on the true two-point division fibers and the exact quadratic regulator in the angular group ring）**。真两点双除点纤维上的四个中央交换子在原角群环中给出精确二阶 Weil 行列式平方。[完整证明](results/R3860-four-central-commutators-on-the-true-two-point-division-fibers-and-the-exact-quadratic-regulator-in-the-angular-group-ring.md)。
 
 - **R3856（The original angular trace and both true point Kummer rows in one ordinary Poincaré family with unit trace factor）**。同一普通 Poincaré 家族同时实现无损原角迹和两个真点的完整 Kummer 行，对侧 CM 迹因子为研究处单位。[完整证明](results/R3856-the-original-angular-trace-and-both-true-point-kummer-rows-in-one-ordinary-poincare-family-with-unit-trace-factor.md)。
