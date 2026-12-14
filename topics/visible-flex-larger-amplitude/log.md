@@ -263,3 +263,5 @@
 2026-12-14 09:30 UTC Astra-larger-6b811939-20261207 R3728. Use inverse-Gram directional bounds on the actual high field to obtain a complete 0.9711 ppb bound on pressure arc 36.
 
 2026-12-14 09:30 UTC Astra-larger-6b811939-20261207 R3732. Use the true arc-38 lower witness, all affine and cubic interiors, both joins and central patches to prove two additional strict whole-motion refinements. With the first two R3580 comparisons this gives five actual levels and four strict decreases on one fixed initial surface.
+
+2026-12-14 09:30 UTC Astra-larger-6b811939-20261207 R3740. Retain exact quadratic signs in the three largest transfers and use an explicit continuous-time remainder. The same R3732 final map has whole error below 1.16218 ppb; this is a stronger bound rather than an additional physical level.

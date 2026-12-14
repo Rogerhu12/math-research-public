@@ -223,3 +223,5 @@
 - [R3728](results/R3728-directional-pricing-of-the-actual-central-high-field.md) 第36整弧按逆 Gram 的分方向支撑价收至 <.9711 ppb，初面与实际运动保持。
 
 - [R3732](results/R3732-strict-descent-through-simultaneous-pressure-refinements.md) 同一完整压力初面增加两级实际空间、角向和时间更新，最终全程 <1.369 ppb；连同 R3580 前两次共四次严格全程下降。
+
+- [R3740](results/R3740-retain-exact-quadratic-signs-in-the-largest-pressure-transfers.md) 精确保留正负二次项并以时间二阶余量包围，20/38/61 <1.09689/.82441/1.16218，同一最终运动全程 <1.16218；不新增精化层。
