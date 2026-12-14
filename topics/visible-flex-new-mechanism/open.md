@@ -11,7 +11,7 @@
 
 [C3静态分支](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：真弦.072/.495165ppm；下一实际.073/1.57435ppm，仍缺宏幅、同g收敛与真换像。
 
-[宏幅首姿旋转靶实际修形](notes/R940-a-macro-initial-sphere-and-its-actual-orbits-for-a-rotational-metric.md)：保留腰部弦差 .896484761，5850 个普通镜像位置系数的24步使独立误差 1.24958→1.06845、位移 .0044663、焦 .999777；正在交换试探新增主曲率方向。仍远未到 1 ppm，q/Q 自由，未给固定g或真换像族。
+[宏幅首姿旋转靶实际修形](notes/R940-a-macro-initial-sphere-and-its-actual-orbits-for-a-rotational-metric.md)：固定弦 .896484761，5850 真位置系数经新主曲率方向交换使独立误差 1.06845→.796575、总位移 .010013；焦到 .99995 硬门后步被压零。接续严内侧线性曲率门。误差非ppm、q/Q自由，未给固定g或换像族。
 
 [固定真实均值与宏幅首姿](notes/R940-fixed-physical-mean-metrics-and-the-actual-macro-initial-sphere.md)：570姿非线性中心因径缝K跳排除作 C² 靶；改固定等权真实Gram均值，7423位置系数独网峰114.440→最低112.628→末143.222 ppm，RMS下降不能算max改善。新谱球可行性步保同g，只接受独立max下降；两轴标、实际曲率/支撑/半径门不变。
 

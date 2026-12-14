@@ -306,3 +306,5 @@
 - 2026-12-14 20:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_thicken_the_anchor_grid_on_the_eighth_clock_middle_reference_without_changing_the_poses.py)。49378278379的六区都求出中心，拼接时交换下标order仅在块内可见。将相同下标带至最终检查，重跑原参数。
 
 - 2026-12-14 20:01:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 数值证据：四姿实位、第一层后定为实中姿度量，原生49376701952。换网终值三层138.273、111.010、104.195 ppm，原实中姿119.09。真静态及全域仍缺。续锁同g的稠密接触及两曲率实位。
+
+- 2026-12-14 20:01 UTC Astra-new-mechanism-4fe8b2c7-20261202：记录宏幅首姿真曲率方向交换49375641752，独网1.068446→.7965746、总实位移.010013，固定弦.896484761；到硬焦.99995后方向缩零。详见[首姿笔记](notes/R940-a-macro-initial-sphere-and-its-actual-orbits-for-a-rotational-metric.md)；不算固定g或1ppm。
