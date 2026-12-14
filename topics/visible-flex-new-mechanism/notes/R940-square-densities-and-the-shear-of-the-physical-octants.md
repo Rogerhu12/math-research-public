@@ -508,3 +508,16 @@ The independently sampled peak moves to $(.14984444,.53407075)$. The retest uses
 | independent-285.npz | 45d7314e6863b8a1759ba72c2a86f5b00c116aca7efc2fd168199d3ef803c564 |
 | Four-step retest | 607d26dcdb38c042fe2f8c5ff2cda9c60859719ff2c68aa7dea7daf7c8f31ca2 |
 | Eight-step retest | 1ef0faa2d79c24aaac1fab22e660fc9e937c2ec6713055b0c4aaf92caab85648 |
+
+## Testing the normal curvature on whole radial cells
+
+The goal is to find one coordinate with nonvanishing normal curvature on each small pressure region, for each time. Use the raw scaled tangent columns $\partial_v F/L,\partial_\phi F/C$ and second derivatives with the corresponding scale factors. Dot the cross product of the two columns into the directional second derivative. The interval calculation first encloses each Cartesian jet separately, then forms the determinant. It takes the hull of all three independent coefficients across each entire spatial cell and one entire time link before testing any oblique direction.
+
+The initial [program](../scripts/r940_noncharacteristic_meridians_through_every_cell_of_the_forty_span_high_pressure_region.py) at f6f94916d6cb7d659ef988c509860bb19b1d5fc3, [run 49293954093](https://github.com/Rogerhu12/math-research-public/actions/runs/49293954093), job 151668311456, stopped because a second routine named radial hid the first one in the patch reader. At d18bcf510d1e52c419e4da04126407e7dceadf61 the same program path separates the routines, uses five angular by twelve radial subcells, and tests the twelve directions listed in the script. [Run 49294668740](https://github.com/Rogerhu12/math-research-public/actions/runs/49294668740), job 151670800453.
+
+At radial cell 76 the old unmodified physical angular cells 109, 110, 111, 128, 129, 130 have respectively 39, 46, 45, 62, 62, 63 of the 71 first-half links unresolved by this hull test. The original two-function physical replacement at 111 gives 45 and 62 unresolved links on cells 111 and 128. Even the sampled meridian coefficient on the initial pose of cell 109 has both signs across the cell. This inconclusive result on full cells calls for isolating the actual contact set before choosing a direction.
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16754208256 | 4b851e0233fca7f09b32904d34192eb3fd5b98b6b6988198d7ff4095a85dbc85 |
+| physical-direction.json | 8b4d8d5aecd9f4249f65eec18e39ce23511dbb8446d560373d8edece88207da1 |
