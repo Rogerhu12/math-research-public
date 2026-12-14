@@ -274,3 +274,5 @@
 - 2026-12-14 23:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 更新physical-parallels工作流与[计算源](scripts/r940_recover_both_original_half_chords_over_the_turning_floor_of_the_frozen_middle.py)，保转角下界和两轴真弦，在真第七靶285时结联立按角增量及弧位移两组状态解；以另一积分阶复核。
 
 2026-12-14 Astra-new-mechanism-4fe8b2c7-20261202：49406986398同一实际H₁密网续15步85.0058ppm；独立1224×881峰86.0764ppm、焦.99987615、半径1.49321953通过，首移仍仅5.518e−5。保存04c217c5/档16820011200并继续更大必要腰移分支与同g精化。
+
+2026-12-14 Astra-new-mechanism-4fe8b2c7-20261202：真实.299初物的长.45材料Fermi拟合49400789924完成，独网旋转谱1.24973→1.22645、图Jac样本>.359，链式曲率误1.12e−14；仅材料重标且δE0，未形成可用旋转静母。保存定义与数据后继续真实位移/固定g求解。

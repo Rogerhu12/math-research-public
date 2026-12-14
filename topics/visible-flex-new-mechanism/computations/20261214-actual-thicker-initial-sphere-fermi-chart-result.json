@@ -1,0 +1,99 @@
+{
+  "source": "3ce3f78dfb8dc3c241d6a9cf61ab7618df698a30",
+  "run": 49400789924,
+  "archive": {
+    "id": 16818354287,
+    "digest": "sha256:d00cbb8dfa828275085f853de498d600298fe317445467da56b4b009e0611765"
+  },
+  "configuration": {
+    "initial_sha256": "010f8716d8e63694a14cad2042855ec50c8aded259cdf73b7b29f93761cc9ccf",
+    "reach": 0.29866,
+    "waist_samples": 512,
+    "rays": 25,
+    "chart_cutoff": 0.3,
+    "geodesic_length": 0.45,
+    "geodesic_nodes": 49,
+    "geodesic_rtol": 1e-7,
+    "geodesic_atol": 1e-9,
+    "radial_degree": 8,
+    "angular_modes": 12,
+    "batch": 32,
+    "strengths": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "coarse_radial": 66,
+    "coarse_angular": 64,
+    "fine_radial": 132,
+    "fine_angular": 128
+  },
+  "fit": {
+    "length": 0.45,
+    "chart_cutoff": 0.21124322775035706,
+    "radial_scale": 2.1302458061841434,
+    "quarter_waist_length": 1.5344035756248469,
+    "evaluations": 3989,
+    "actual_latitude_range": [
+      0,
+      0.2046841298514228
+    ],
+    "radial_coefficient_fit": 0.23869934202519616,
+    "angular_coordinate_fit": 0.006547857914288591
+  },
+  "selected": 1,
+  "fine": {
+    "level": "fine",
+    "radial": 133,
+    "angular": 129,
+    "strength": 1,
+    "minimum_jacobian": 0.3590806401792062,
+    "coordinate_minimum": [
+      0,
+      -1.4656138405140227e-18
+    ],
+    "coordinate_maximum": [
+      0.999,
+      1.5707963267948966
+    ],
+    "original": {
+      "peak": 1.249730370087076,
+      "rms": 0.2844757524678999,
+      "band_peak": 1.249730370087076,
+      "site": [
+        0.18483782428156242,
+        0.9326603190344698
+      ],
+      "focus": 0.9981220581576133,
+      "support": 0.058308285639718495,
+      "radius": 1.4931586227641633,
+      "chord": 0.8964847606390084
+    },
+    "sampled_chart_valid": true,
+    "actual": {
+      "peak": 1.2264522613855873,
+      "rms": 0.22632189162566754,
+      "band_peak": 1.2264522613855873,
+      "site": [
+        0.18483782428156242,
+        0.9203884727313847
+      ],
+      "focus": 0.9981871442419552,
+      "support": 0.058308285639718495,
+      "radius": 1.4931615395606228,
+      "chord": 0.8964847606390084
+    },
+    "curvature_chain_disagreement": 1.1102230246251565e-14,
+    "label_position_change": 0.07479468898828397
+  },
+  "fixed_image": true,
+  "image_displacement": 0,
+  "fixed_rotational_metric": false,
+  "full_domain_certified": false,
+  "geodesic_length_below_certified_focal_collar": true,
+  "sha256": "98bd289d207f99e56dfdd1d23f5943f6f9544b1a21312539c049b325de12dbfe",
+  "seconds": 4678.615178698,
+  "memory": 307.546875
+}
