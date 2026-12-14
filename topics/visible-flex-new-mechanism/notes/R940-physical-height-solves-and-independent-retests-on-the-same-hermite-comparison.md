@@ -355,3 +355,39 @@ The nine-site peak of 85.13403 ppm lies near the previous radial overshoot of th
 | retained.npz | 57cc3e6dfda3e704fd097f18eb07a5e3892cd70d909ee99065a1d05b5738cef3 |
 | retested.npz | 80048f3bd2706194cb2f21e669fdf74136f1c45bcc6a0365904ee676715523bc |
 | Tables | eea25080d53947802a0f4ef4f27c869cd864607758dc82ec0a471c06b46bb540 |
+
+## A transverse height interpolated from actual normal vectors
+
+[Script](../scripts/r940_transverse_physical_height_with_mirror_compatible_normal_interpolation_and_four_integral_recoveries.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/af1561a32d17309dd988f3cb0327812df43846cc/.github/workflows/angular-projection-at-seventeen-spheres.yml) at af1561a32d17309dd988f3cb0327812df43846cc, [run 49324302619](https://github.com/Rogerhu12/math-research-public/actions/runs/49324302619), job 151775805212. Freeze the old radial graph of each of the same five poses. Before the four calibrations add a new scalar height times one independent transverse field. Interpolate the true unit normal of the original calibrated position by cubics at the 103 meridian and 241 angular knots. Each component has its own parity at each mirror. Impose zero first derivative on an even component, zero value and zero second derivative on an odd component. The scalar height vanishes through order two at the pole. The sampled absolute projection of the transverse field on the original normal ranges from .99850249 to 1.00113469. Optimize the new height and both inverse components against the old center spline in four passes of 260, 200, 175 and 155 projections. Apply the three length corrections and the area correction only once, to the combined physical change.
+
+The five- and seven-site grids give less than 73.48 ppm, while the ten-site test still gives 103.83234 ppm near $v=.423355$ at clock 30. Curvature fails independently of that interpolation issue. Clock 35 on the nine-site grid has signed margin $-0.00009286293$ at radius .29871, corresponding to a sampled focal radius near .29868226. No change of the comparison tensor alone can fix this latter deficit. This is a numerical rejection at the specified safety radius, with no lower bound on reach inferred from these samples.
+
+| Clock | Angles | Radial sites | ppm | $v$ | $\phi$ | Focal margin | Movement | Slope |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 720 | 5 | 73.40671 | 0.2855400 | 0.7548549 | 0.0002371 | 0.00002367 | 0.00064962 |
+| 30 | 720 | 5 | 73.47446 | 0.2712600 | 0.6305002 | 0.0003934 | 0.00003321 | 0.00097548 |
+| 35 | 720 | 5 | 72.15744 | 0.3056000 | 0.0654498 | 0.0001880 | 0.00006559 | 0.00129669 |
+| 54.5 | 720 | 5 | 61.76902 | 0.2855400 | 0.8661196 | 0.0075982 | 0.00009466 | 0.00228945 |
+| 60 | 720 | 5 | 49.92501 | 0.1770000 | 1.5686147 | 0.0075335 | 0.00011331 | 0.00370141 |
+| 0 | 1200 | 7 | 72.63041 | 0.2733000 | 0.8560840 | 0.0002382 | 0.00002367 | 0.00064972 |
+| 30 | 1200 | 7 | 73.45211 | 0.3757886 | 1.5446164 | 0.0004124 | 0.00003321 | 0.00097616 |
+| 35 | 1200 | 7 | 71.26713 | 0.3017143 | 0.1151917 | 0.0001422 | 0.00006559 | 0.00129958 |
+| 54.5 | 1200 | 7 | 57.35666 | 0.2869000 | 0.8665560 | 0.0075978 | 0.00009439 | 0.00229292 |
+| 60 | 1200 | 7 | 52.17938 | 0.1256714 | 1.0642145 | 0.0075400 | 0.00011331 | 0.00368911 |
+| 0 | 960 | 9 | 82.15747 | 0.9422222 | 1.4677128 | 0.0002094 | 0.00002367 | 0.00064969 |
+| 30 | 960 | 9 | 86.89728 | 0.4236111 | 0.4303327 | 0.0003953 | 0.00003321 | 0.00097598 |
+| 35 | 960 | 9 | 86.05384 | 0.4236111 | 0.4303327 | -0.0000929 | 0.00006559 | 0.00129939 |
+| 54.5 | 960 | 9 | 70.85399 | 0.4236111 | 0.4303327 | 0.0075978 | 0.00009465 | 0.00228951 |
+| 60 | 960 | 9 | 66.68781 | 0.4236111 | 0.4303327 | 0.0075924 | 0.00011356 | 0.00369893 |
+| 0 | 960 | 10 | 97.09849 | 0.9428000 | 1.4677128 | 0.0002301 | 0.00002367 | 0.00064968 |
+| 30 | 960 | 10 | 103.83233 | 0.4233550 | 0.4303327 | 0.0003934 | 0.00003321 | 0.00097603 |
+| 35 | 960 | 10 | 102.57922 | 0.4233550 | 0.4303327 | 0.0001750 | 0.00006559 | 0.00129955 |
+| 54.5 | 960 | 10 | 89.80333 | 0.4233550 | 0.4303327 | 0.0075980 | 0.00009466 | 0.00228953 |
+| 60 | 960 | 10 | 85.34374 | 0.4233550 | 0.4303327 | 0.0076013 | 0.00011371 | 0.00370220 |
+
+| Object | SHA-256 |
+|---|---|
+| Archive 16775202923 | 187a6ab8d53ab535a273320261429729008253adaf874c04e431d34442b2b55e |
+| retained.npz | 82d69a9146607c4e83a9bf9d5aee3f0e20f2803b6c08f157aa9fdcb97967ef75 |
+| retested.npz | 3e2b96cddcdc16be79701cee6b5384e8f65eff960f17ae4bc090d77e9141336e |
+| Tables | 939d038b1ff18e1ae2960288959d3f92454dada9e933320f4d71129bdcf30af7 |
