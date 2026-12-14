@@ -57,3 +57,4 @@
 - 2026-12-14 14:18:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。将旧闭球实位置、局部极小、镜网和定靶计算按主题收为索引，交接保留当前两条路线。
 
 - 2026-12-14 14:20:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。第55、97、110三八场以49301062336为底，保独立逐结二喷，累积两向或四向配价的稀疏实位置行，另验端移及全时管。
+- 2026-12-14 14:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [真位置矩阵投影内三维消元](scripts/r940_a_three_variable_newton_elimination_inside_each_material_matrix_projection_on_the_quartic_sphere.py)。八个上/下谱锥联立，局部精确目标由三个靶变量Newton消去，实Gram试步后整时独测。
