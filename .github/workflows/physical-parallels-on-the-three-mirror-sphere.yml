@@ -1,8 +1,8 @@
-name: Scan every material and time cell for both actual principal curvatures
+name: Test the actual common metric with two spatial derivative edge bounds
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_all_eight_corrected_quartics_on_every_spatial_knot_and_both_principal_curvatures.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_time_gram_convolution_and_bernstein_spatial_variance_over_the_corrected_quartics.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -10,7 +10,7 @@ permissions:
 jobs:
   rolling_disk:
     runs-on: ubuntu-latest
-    timeout-minutes: 155
+    timeout-minutes: 115
     env:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -35,7 +35,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_all_eight_corrected_quartics_on_every_spatial_knot_and_both_principal_curvatures.py
+            /topics/visible-flex-new-mechanism/scripts/r940_time_gram_convolution_and_bernstein_spatial_variance_over_the_corrected_quartics.py
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           ref: '5e520b72d99c135b98a11bd85e537f3fa5f49e06'
@@ -148,16 +148,16 @@ jobs:
           echo 'f5673b9d881139a81dd6d43b0b175c98d414d5097f45e9eace54eea258234921  paired-foci.zip' | sha256sum -c -
           unzip -p paired-foci.zip 'paired-foci.npz' > paired-foci.npz
           echo '8428dcb3f650fea4f61cfd211508de9fdac491146a2e1c2a0ee2e8e397ee19a3  paired-foci.npz' | sha256sum -c -
-      - name: Combine the actual layers before testing both principal curvatures
+      - name: Combine the actual layers before testing the common central target
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_all_eight_corrected_quartics_on_every_spatial_knot_and_both_principal_curvatures.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_time_gram_convolution_and_bernstein_spatial_variance_over_the_corrected_quartics.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           cp gram/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py static_gram.py
           export PYTHONPATH=$PWD:$PYTHONPATH
           python "$program" "$parameters"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: tube-ledger
-          path: tube-ledger.json
+          name: metric-ledger
+          path: metric-ledger.json
           if-no-files-found: error
