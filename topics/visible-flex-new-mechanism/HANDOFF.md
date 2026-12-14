@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：2506693f0906ed7e22e5188c7d121aae4ac9609d。
+最近已读公开根与本题 README 的提交：131a5be87dfacafb41af01f66de1f0a849a99f75。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -42,7 +42,7 @@
 
 [真实中姿换靶](results/R940-a-physical-change-of-the-middle-turn-with-a-full-bridge-under-0-128-ppm.md)。改位<.595微量、桥<.127058 ppm，消短正弧门。取末钟1/128真过渡，保74.75及管.299；另原40区换后整族对固定新真靶<120.127074 ppm、管.298749。[定靶全钟联动](notes/R940-the-actual-142-link-position-solves-on-the-fixed-repaired-middle.md)二尺度42步，训练91.819、独网93.790 ppm。续[实位全域复核](scripts/r940_enclose_the_changed_cartesian_positions_and_every_link_at_the_fixed_repaired_middle.py)。
 
-[真实中姿整负带](results/R940-a-closed-thick-motion-preserving-the-actual-repaired-metric-on-a-whole-negative-waist.md)。全圈正宽真H₁，整球管>.1106D、同刻材>.370D及像正；另同靶管>.152D、材>.329D。两帽内部未等距。 同H₁的Fermi高度三阶若只准整纬平移则腰锁。 原40或.299管初位均须移>.0002642，固定y轴半弦则>.0005284。 轴差.896迫三阶高度差振幅系数>.39916。续[整时腰实位](scripts/r940_the_closed_angular_and_temporal_cost_of_positive_turning_on_the_repaired_middle.py)。续[连续转角](scripts/r940_continuous_positive_turning_at_every_original_panel_and_both_actual_axis_targets.py)。
+[真实中姿整负带](results/R940-a-closed-thick-motion-preserving-the-actual-repaired-metric-on-a-whole-negative-waist.md)。全圈正宽真H₁，整球管>.1106D、同刻材>.370D及像正；另同靶管>.152D、材>.329D。两帽内部未等距。 同H₁的Fermi高度三阶若只准整纬平移则腰锁。 原40或.299管初位均须移>.0002642，固定y轴半弦则>.0005284。 轴差.896迫三阶高度差振幅系数>.39916。续[整时腰实位](scripts/r940_the_closed_angular_and_temporal_cost_of_positive_turning_on_the_repaired_middle.py)。续[连续转角](scripts/r940_continuous_positive_turning_at_every_original_panel_and_both_actual_axis_targets.py)。续[全闭双帽六喷](scripts/r940_explicit_closed_caps_with_both_flat_poles_and_fractional_parallel_arclength.py)。
 
 [法图指数与加密镜弧](results/R940-turning-and-the-local-index-of-the-gauss-map-under-metric-refinement-with-thickness.md)。极限|k|≥R|K|几乎处处；K>0或K<−1/(2R²)可锚定符号，直交顶点负阈值放至1/3。 真中姿全腰 k>.01367764，−.619965<K<−.000485944，精确保镜续接须 k_t≥R|K|。另证 C² 镜腰Fermi半宽πR/2，真管下水平切面管≥√(R²−z²)。
 
