@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4511（A product of two fixed Artin theta series at one wild Dirichlet character recovers the entire Fermat digit in weight two）**。两枚固定conductor3q权一Artin θ与真wild η(u)=ζ_p^{Q_p(u)}构造H=Π₁U_p²(U_q+η(q))P，特征零权2/level3⁵qp²/η²；两q图与旧3色逐原四元数匹配，包含q倍数，η指数可任意分到两因子。U_p²严格杀掉p³、p⁴非最小新型并恢复p²层，完整Fourier H/(ζ_p−1)≡−u_p(U_q,p/p)f₀。原判据成为真低权整格content恰1；尚无无穷p上界。[完整证明](results/R4511-a-product-of-two-fixed-artin-theta-series-at-one-wild-dirichlet-character-recovers-the-entire-fermat-digit-in-weight-two.md)。
+
 - **R4396（The original quadratic midpoint digit on any lift of the return-edge function and a signed sum of first-neighbor Fermat quotients）**。真实二次中点W_q在整个权p+1 Brandt整格上都落pO，源自完整p边送为旧标量S_F与原ν周期严格零。因此任意b⁰整提升H直接给W_q(H)/(pW₀(H))，不需Hecke投影；实际首边线性式收缩得½Σcε(u)Q_p(u)，完整常数相位经特征零指示函数迹严格相消。与首逆角的平均读数平方比为k²，局部q因子均q/(q−1)²；本条不从平方猜有向符号，后续同壳桥另证。[完整证明](results/R4396-the-original-quadratic-midpoint-digit-on-any-lift-of-the-return-edge-function-and-a-signed-sum-of-first-neighbor-fermat-quotients.md)。
 
 - **R3694（A fixed rational norm sequence with all-index Frobenius congruences for the original Fermat digits and six independent shell checks）**。定义不含研究素数的正有理母列B_q(n)=∏(Na)^{4χ_qφ₃}；全原始壳与完整T_p² Fourier恒等式给每n的Q_p(B_q(p²n)/B_q(n))=−144u_p(U_q,p/p)a_n(f₀)，即使p|n亦成立，商总为p单位。全偶Legendre Green展开、Deligne单位化Hecke界及真实尾估计给|log B_q(n)|≪d(n)√n log(2n)，仅为带符号实对数而非分母高度。公开Actions两条独立算法六对参数吻合；尚无无穷原非零。[完整证明](results/R3694-a-fixed-rational-norm-sequence-with-all-index-frobenius-congruences-for-the-original-fermat-digits-and-six-independent-shell-checks.md)。

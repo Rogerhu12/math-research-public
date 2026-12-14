@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：bd4b0cb4b6600144be9295fda54107e14cb40d87
+最近读过的提交：be4f7eb7bb6a961b35f2800fdae4c1e9a0ee71eb
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -36,10 +36,6 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 ## 新增数学结论
 
-### R3690：The crossed pure Fermat ray cannot occur to a second digit in bounded crystalline weights, and the exact Artin cost of a tame replacement
-
-原纯权跨射线ϑ_p(s)=s^p/s̄模p²无法成为含0且长≤p−2的crystalline torsion自由线子商；严格FL exactness沿p幂过滤使任何残余惯性平凡的此类自由线整未分歧，故到/出的原ϑ像至多被p杀。代数权匹配至p^m当且仅当(a,b)=(p,−1)+p^{m−1}(u,v)、u+pv≡0 modp²−1，已迫max(|a|,|b|)≥p。固定旧集的有界权标量变形全局最终平凡；新tame位的另一Artin替身若含1+p modp^m，整秩恰至少p^{m−1}且可达。只排真正角色比较，不排单个Frobenius数值巧合。[完整证明](results/R3690-the-crossed-pure-fermat-ray-cannot-occur-to-a-second-digit-in-bounded-crystalline-weights-and-the-exact-artin-cost-of-a-tame-replacement.md)。
-
 ### R4392：A primitive directed-edge test on the unique weight-prime-plus-one Brandt line measures half the entire quadratic-midpoint Selmer length
 
 在真θ(D^p)权p+1整Brandt格，完整modp边算子为TF=S_F−反向值且T³=T；唯一非普通线为b⁰(x,e)=φ₀(target)。被动二次环类和在此线为真单位，3处/正规化符号严格匹配；Cai–Shu–Tian局部q因子及原两参考同估值给2vW_q(b_d)=vR(ρ^{−(p+1)/2})=完整BK主部长度。任意整提升经(1−T_p²)²模p²即原始CM生成元，无未知同余分母；原usual坏迫两个固定cubic真读数均p²整除，仍须无穷p原一位非零。[完整证明](results/R4392-a-primitive-directed-edge-test-on-the-unique-weight-prime-plus-one-brandt-line-measures-half-the-entire-quadratic-midpoint-selmer-length.md)。
@@ -55,3 +51,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R4396：The original quadratic midpoint digit on any lift of the return-edge function and a signed sum of first-neighbor Fermat quotients
 
 真实二次中点W_q在整个权p+1 Brandt整格上都落pO，源自完整p边送为旧标量S_F与原ν周期严格零。因此任意b⁰整提升H直接给W_q(H)/(pW₀(H))，不需Hecke投影；实际首边线性式收缩得½Σcε(u)Q_p(u)，完整常数相位经特征零指示函数迹严格相消。与首逆角的平均读数平方比为k²，局部q因子均q/(q−1)²；本条不从平方猜有向符号，后续同壳桥另证。[完整证明](results/R4396-the-original-quadratic-midpoint-digit-on-any-lift-of-the-return-edge-function-and-a-signed-sum-of-first-neighbor-fermat-quotients.md)。
+
+### R4511：A product of two fixed Artin theta series at one wild Dirichlet character recovers the entire Fermat digit in weight two
+
+两枚固定conductor3q权一Artin θ与真wild η(u)=ζ_p^{Q_p(u)}构造H=Π₁U_p²(U_q+η(q))P，特征零权2/level3⁵qp²/η²；两q图与旧3色逐原四元数匹配，包含q倍数，η指数可任意分到两因子。U_p²严格杀掉p³、p⁴非最小新型并恢复p²层，完整Fourier H/(ζ_p−1)≡−u_p(U_q,p/p)f₀。原判据成为真低权整格content恰1；尚无无穷p上界。[完整证明](results/R4511-a-product-of-two-fixed-artin-theta-series-at-one-wild-dirichlet-character-recovers-the-entire-fermat-digit-in-weight-two.md)。
