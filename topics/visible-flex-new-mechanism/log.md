@@ -214,3 +214,4 @@
 - 宏幅首姿修形的启动运行 49368360969 暴露传递导入未导出 time；显式导入运行库和实际 Cartesian 基底接口后原参数重启，未产生数学输出。
 - 2026-12-14 19:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-complete-sector-audits-and-disjoint-repairs-of-the-two-grid-quartic-motion.md#actual-focal-sites-of-the-motion-with-eleven-changes)。整物三近焦落首姿径46角180至182，最小.29893841，仅采样。续联动首姿实改。
 - 2026-12-14 19:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-complete-sector-audits-and-disjoint-repairs-of-the-two-grid-quartic-motion.md#remaining-pressure-on-the-full-eleven-region-field)。十一区真物1200×12×12网最高74.694057，19对>74.5均在旧区外，6517对>73.5。续整域真改与冻结靶。
+- 2026-12-14 19:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-eight-signed-physical-matrices-and-a-free-metric-in-the-quartic-control-update.md#continuing-the-94-nonuniform-spans-across-the-wider-fine-belt)。94角非均匀场新网74.939776，仅首轮接受1/16。续74.75物固定靶全域修正。
