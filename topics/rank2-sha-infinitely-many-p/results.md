@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3702（A fixed full-rank matrix of original Fermat norm-one products with four native divisibility digits per inert row factor）**。固定真矩阵H_uj=2−R_i(m_j)−R_i(m_j)⁻¹，其中R_i=∏_{d|i}W_q(d²m)^{μ(i/d)}；每个坏惰p使整行含p^{4v_p i}，列含p的奇层用逐核a_n(f₀)=0亦保真。射线素ℓ=q i²m−3独占{ℓ,3}壳给精确±144新极，递归选固定列使所有leading minors真正非零。若所有大惰p usual无限，同一行列式分子log≥(2+o(1))NlogN，Hadamard迫split分母≥(3/2+o(1))NlogN；仍缺严格更小的真实分母上界。[完整证明](results/R3702-a-fixed-full-rank-matrix-of-original-fermat-norm-one-products-with-four-native-divisibility-digits-per-inert-row-factor.md)。
+
 - **R3698（One fixed norm-one sequence for each original Fermat cubic and the all-depth inert supercongruences equivalent to vanishing of its Rubin quadratic coefficient）**。原反色固定范一母列W_q(m)=∏(bā/(b̄a))^{2φ₃(ν−ν⁻¹)/δ}∈K¹，不含p或精度；真实p^{2t}核坐标给log(W_q(p^{2t}n)/W_q(p^{2t−2}n))≡(288/δ)a_n(f₀)logγ(−p)^{t−1}B′_q(0) modp^{2t}，原商tame余数严格1。故所有层超同余等价原Rubin二次系数零，任一失败保证完整usual主部有限。W₁₉(1)=W₃₇(1)⁻¹=((3+ω)/(3+ω̄))¹⁴⁴；两有界有理坐标保留全精度但未界split分母。公开六对参数独立核乘积和原ring-class moment的288尺度。[完整证明](results/R3698-one-fixed-norm-one-sequence-for-each-original-fermat-cubic-and-the-all-depth-inert-supercongruences-equivalent-to-vanishing-of-its-rubin-quadratic-coefficient.md)。
 
 - **R4523（The two non-CM weight-twice-the-prime systems have the same integral dihedral representation through three uniformizer digits）**。在真固定旧型上用全split t球减a_t(f₀)/2两水平构成逐标量平衡D_t，保留t|m所有祖先；原首逆角与完整权2p zonal行给t^{1−p}a_t(g)≡a_t(f₁) modp²。惯t由二次对偶与完整标记格的非标量T_p，得a_t(g)∈pT_p Z_p；行列式同cycl。Chebotarev和绝对不可约矩阵迹配对遂给ρ_gχ_cyc^{1−p}≅ρ_f₁模(√p)³，包含整个G_Qp，但不认同异权Hodge滤过，也未得原cubic主动单位。[完整证明](results/R4523-the-two-non-cm-weight-twice-the-prime-systems-have-the-same-integral-dihedral-representation-through-three-uniformizer-digits.md)。
