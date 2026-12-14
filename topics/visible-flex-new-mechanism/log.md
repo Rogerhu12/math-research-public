@@ -247,3 +247,5 @@
 
 - 2026-12-14 08:53:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。四十区间联优物另定首尾标记半弦与一标方向价。143位置时域投影训练峰72.191但独网156.627、焦越界，已退役。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_a_second_local_focal_field_with_fixed_axis_controls_and_buffered_principal_rows.py` 在第2和7时段原紧支法场上保留轴足，再叠加主率细修正。
+
+- 2026-12-14 08:55:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 [固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同一g静态实际误差.6964→.06538→.007534→.002717→.0008862 ppm，幅.0299847、四标.05994；零正则仍有径向残差，继续精化。宏幅、换像与全时仍缺。三参数56频及精确Gauss72频、单系数96频小步均在续。整族严证基准见D节。

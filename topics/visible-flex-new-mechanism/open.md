@@ -7,7 +7,7 @@
 
 ## A root　完整闭球与固定度量运动
 
-[固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同一g静态实际误差.6964→.06538→.007534→.002717 ppm，幅.0299847、四标.05994；续径向峰与正则偏差检验。宏幅、换像与全时仍缺。三参数56频及精确Gauss72频在续；单系数支幅.03为.09051 ppm、.04为47.99 ppm，96频小步在跑。整族严证基准见D节。
+[固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同一g静态实际误差.6964→.06538→.007534→.002717→.0008862 ppm，幅.0299847、四标.05994；零正则仍有径向残差，继续精化。宏幅、换像与全时仍缺。三参数56频及精确Gauss72频、单系数96频小步均在续。整族严证基准见D节。
 
 [纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：C3正则极点无二角常量，归一端部二阶价可带η衰减；这不自动给全局移植。新三模闭球按正确极点幂、反射接缝与对跖真弦在原生延拓，仍缺宏幅、平端及换像。
 
