@@ -54,3 +54,20 @@ At each sampled highest cost the search prices up to four physical squared lengt
 The retained table is the one evaluated on the 640 grid. An independent check of that table at 960 angular, nine radial and twelve time subdivisions gives a free comparison peak estimate of 76.398735 ppm at $(v,\phi)=(.27443333333333336,.7314020396638736)$. At sampled locations the focus ratio is at most .999032, displacement from the base is below .00012194, initial radius is at most 1.49321523 and the initial axis difference is above .89648619. The score array digest in evaluation order is 003c703c94f4a651198c9081bd850f18a7a0322e108737582d31268615813696.
 
 All these figures are sampled estimates. The sequence changes both the input and the grid. It does not establish fixed-input convergence, or exclude a larger peak at an intermediate time.
+
+## Four linked meridian derivatives and the other high labels
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/3ce5aabcb4e74099c0838faa270d60926cfc7c6a/topics/visible-flex-new-mechanism/scripts/r940_a_four_vertex_meridian_test_on_the_first_spectral_peak_and_locations_of_the_remaining_contacts.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/3ce5aabcb4e74099c0838faa270d60926cfc7c6a/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49280573162](https://github.com/Rogerhu12/math-research-public/actions/runs/49280573162), job 151622012356. Archive 16749146093 SHA-256 b1eb82ec5d01cc2122c49de1f124cbbfe6baffa7591fe5c41cdbf9b0b919d6fd, support.json SHA-256 a902f65b7413980b9e39375c9ac4c7ba0d159ed8e293bcc9c5dd0093e4af9d4f.
+
+The script reads the archived contacts from the initial search and reports representatives separated by .010 in $(2.28v,\phi)$. The coordinates below are for the common comparison labels, $x=480\phi/\pi$. The time notation $r$ is a first-half time, and $r^*$ means the exchanged material side at full time $142-r$. These are approximations used for choosing new spatial controls.
+
+| $v$ | $x$ | Search price in ppm | Dominant upper and lower times |
+|---:|---:|---:|---|
+| .27245 | 110.25 | 77.47957 | $44.9^*$, then 3 and 9 |
+| .275425 | 54.75 | 77.09579 | $3^*$ and $38.3^*$ |
+| .28435 | 96.75 | 76.95500 | $4^*$ and 0 |
+| .1549625 | 36.25 | 76.32626 | $37^*$ and .2 |
+| .17225 | 65 | 76.25111 | 0 and 57.1 |
+| .21202 | 73.5 | 76.23179 | $0^*$ and $43.1^*$ |
+
+At the first group, use the same radial $\psi$ as before, widen the angular sum to centers 126 through 134 and change knots 44 and 45 on that side. Change 3 and 9 on the opposite side with the reversed angular weight. The tested fields are proportional to the rounded local meridian derivatives. No tested pair of common positive and negative amplitudes passes the desired 76.5 ppm check on all four middle cells. With respective coefficients $(-.90,-.90,.90,.90)$ in millionths the full 72-pair scan leaves just $(u,k)=(127,76),(128,76),(129,76),(130,76)$ unresolved there. All changed parts pass the two curvature signs at $.298749$ and movement at $.00014$. This diagnostic has no monotonicity implication in the amplitudes. It motivates the independent angular fields and knot controls.
