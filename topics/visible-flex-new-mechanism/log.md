@@ -232,3 +232,5 @@
 - 2026-12-14 19:17:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 同一Hermite靶的原三时刻真位置，十二网重心续解，六网实测峰75.7932至73.5923 ppm。较高的两钟都在v=.578875出现峰值。见[独立网表](notes/R940-physical-height-solves-and-independent-retests-on-the-same-hermite-comparison.md#twelve-grids-and-a-new-line-search-on-the-same-fixed-hermite-tensor)。续联动真实全时钟与区间。
 - 2026-12-14 19:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_independent_quarter_link_cartesian_corrections_at_one_same_intrinsic_center.py)。保持570项同一logdet度量、40角列和审计网不动，实位置分段线性修正从72端结加到285四分结，重验真实中时与细网。
 - 2026-12-14 19:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [固定570姿的同一度量及其求值误差](results/R940-disjoint-actual-quartic-controls-and-one-spectral-comparison-over-the-entire-motion.md#a-fixed-comparison-at-570-physical-times)：给570原始Gram明确定义的同一C¹靶，证余量及牛顿减量到谱误的全向界。72与285位置结分开复验中。
+
+2026-12-14　B global。已将大锥真管定理接到十一区实物，通过整钟轴交换在同一时刻保留材幅与像距，放出 .00162 的实际位置窗。

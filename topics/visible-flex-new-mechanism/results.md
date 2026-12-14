@@ -139,6 +139,8 @@
 
 ## 最近入口
 
+- [整钟轴交换和额外 .00162 实位窗](results/R940-the-entire-axis-exchange-preserves-both-macro-witnesses-with-a-larger-intermediate-position-window.md)。首姿可动 .000075，每时真焦半径 .29866 即保全管与同刻双宏。
+
 - [薄负带切平移绕数至非平面腰的三正边界次数，中间完整结论索引](notes/2026-12-12-results-index-from-thin-saddle-winding-through-three-boundary-degrees.md)。
 
 - [完整索引，真实世界补偿及滚盘到其后闭球与材料配准](notes/2026-12-12-earlier-results-beginning-with-world-two-jet-approximation.md)
