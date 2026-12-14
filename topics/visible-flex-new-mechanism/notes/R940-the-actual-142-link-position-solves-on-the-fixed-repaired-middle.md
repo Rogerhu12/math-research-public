@@ -131,3 +131,18 @@ The input field from the preceding grid now gives peak 241.16385 ppm and curvatu
 On a fresh grid of 960 angular intervals and seven radial subdivisions the peak is **101.47481 ppm** at $(v,\phi)=(.2699,.62340979)$. The waist curvature is positive throughout the sampled waist with minimum $.00342206$, but its minimum excess above $.2992|K_*|$ is still negative, $-.01074694$ at angle $1.55279762$. The largest curvature product is **1.01667454** at $(.00911429,.57595865)$. The independent grid maximum position change is $.00087239$. In particular this field cannot inherit the tube of any earlier motion. The next spatial grid should include the knots of the position increment as well as the knots of the original object.
 
 Archive 16818899385 has SHA-256 ae962526543a0e142303307a68b5e68e178de77123f4e47a4b5f04e7ffe540ea. The waist-lift.npz SHA-256 is ca2ccdc47e5795882551dc7803c5b812c150a2bb54a249c3c4f431761e9c9972.
+
+## Including every correction knot removes the sampled signed deficit
+
+**Numerical test, curvature still fails.** The [two-grid solver](https://github.com/Rogerhu12/math-research-public/blob/6d1947ec113bffba417068686b0f796e2add0d2b/topics/visible-flex-new-mechanism/scripts/r940_both_the_original_meridians_and_the_new_turning_knots_in_one_physical_pose.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/6d1947ec113bffba417068686b0f796e2add0d2b/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 6d1947ec113bffba417068686b0f796e2add0d2b, [run 49416127607 job 152104022820](https://github.com/Rogerhu12/math-research-public/actions/runs/49416127607/job/152104022820), use both 480 and 176 angular intervals and the union of the original fourfold radial subdivisions with the actual 40 intervals of the correction subdivided twice. The previous invocation e49b05b41c968b07a0665b0bf9ea3ddfb5f6031d stopped on a collision of local names before computing any update.
+
+On this union of 282282 rows, the preceding saved input actually attains curvature product $1.03610$ at $(.00645755,.53549875)$. To measure the signed margin always subtract $.2992|K_*|$ from the actual waist rate. Before updating, the minimum margin on this grid is $-.01360186$. Set the target margin to $.0025$, the curvature product target to $.999$, the weights for the respective residuals to $.075,.24$, and retain $R=.29866$ and the exact same $H_1$. Ten accepted steps give 95.57556 ppm, curvature product $.99900002$ and signed margin $.00249976$ on this training grid. The two axis intercepts both increase by $.000133146825$ and their difference is $.896484760639$.
+
+| New grid | Peak ppm | Curvature product | Minimum waist rate | Minimum signed margin |
+|---|---:|---:|---:|---:|
+| 1440 angles, 11 subdivisions of each old span | 105.20280 | .99925799 | .01250120 | .00244576 |
+| 704 angles, 2 old and 5 new subdivisions | 104.84286 | **1.00029123** | .01592112 | .00249634 |
+
+The retests cover the region of the correction. Its measured maximum displacement is $.00088649$. The curvature excess is at $v=.004122976699875147$, $\phi=.584586132983328$, precisely on the second meridional knot of the increment and inside one angular interval. The positive margins only apply at the indicated stations. The implied meridional curvature magnitude from the desired product fits the curvature limit there, but the actual Gaussian curvature product has not been fitted by this experiment.
+
+Archive 16822415649 has SHA-256 3fa61ab26fcd6e178d0bf26e1e6a7fdd4004c3a03f04baafc5dffe5948ff019a. The waist-lift.npz SHA-256 is ca62a1bc78613637391f410e2fb1e051243b446d3e39d53ac745c293f6d4a197.
