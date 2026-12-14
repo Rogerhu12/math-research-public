@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 5b6f450c61618b5fe648d35032b3655f34d4db91
+Latest README comparison: a35b0245e43b7a91d88b8db072011f4ab1981d33
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -30,4 +30,4 @@ Latest README comparison: 5b6f450c61618b5fe648d35032b3655f34d4db91
 
 ## 最近结论
 
-[R3944](results/R3944-the-projected-change-of-second-form-under-a-common-normal-displacement.md) 同一H比较的完整几何和全程价收紧到<3.81 ppb，法向偏移的二次型差按投影相关保留；不更换物面。
+[R3984](results/R3984-replacing-high-transfer-bounds-outside-the-nine-selected-arcs.md) 固定X最终运动的53个其他段（除19/20/33/34/36/37/38/42/61）完整价<.424271 ppb；物面不变。
