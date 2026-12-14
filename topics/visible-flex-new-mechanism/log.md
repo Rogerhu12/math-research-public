@@ -490,3 +490,5 @@
 - 2026-12-14 14:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实控内动态上界](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md#a-common-adjustable-ceiling-with-independent-geometric-limits)。49293787425 的末线性峰72.381，留用表独网82.265且焦、移动超界，舍；续整矩阵投影。
 
 - 2026-12-14 14:15:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。五姿固定Hermite靶保持n4原行，径网8点新中点按压力累加，独网含4×1920和7×1200基准。
+
+- 2026-12-14 14:16:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md) 已启动第9同g精化与C3闭球求解，腰C²与正则极内置；直接保持小弦实际.09006 ppm，增弦的细网焦峰已据实改搜索门。[同g精化记录](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 同g直接位置现降至.00003835 ppm，仍未过5e−12门；自由g三剖面.042为.91394 ppm、九剖面.041为.45869 ppm，真弦.072实际.25910 ppm，正用完整角平均放开子午g续.073；宏幅及真换像仍缺，整族界见C节。

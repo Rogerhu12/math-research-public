@@ -198,3 +198,20 @@ Here $\delta q_F=2\langle F_x\cdot\delta F_x\rangle_\theta$. The third row is un
 The waist parities make $q_F$ even across the waist. The fixed leading polar coefficients give $q_F=1+O(\rho^2)$, even in $\rho$, at the regular pole. Thus the resulting metric has the same required reflection and polar regularity as the position ansatz. Positivity is tested directly. The curvature Jacobian remains the one of the actual physical position; it does not substitute curvature of a comparison metric.
 
 This removes a concrete restriction on possible inputs. It does **not** pass the fixed-$g$ refinement requirement: after obtaining a useful static position, its complete function $q_F$ must be frozen and evaluated unchanged during all spatial, frequency and time refinements. The all-time embedding, reach and nonzero image-displacement requirements are also still open. The source includes this as the explicit \`free_meridian_average\` option; it cannot be combined with \`fixed_metric\`.
+
+## 2026-12-14 — Same frozen metric with its exact rotational background
+
+[Pinned direct-position source](https://github.com/Rogerhu12/math-research-public/blob/ce87d64c776aab3e70cbfa8600fcdd6d128abe20/topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/ce87d64c776aab3e70cbfa8600fcdd6d128abe20/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49301756309 retains exactly the four frozen metric parameters
+$$
+(-.024804483503863144,\ .000003159077252478794,\
+ .018593234954351723,\ -.00001563263259224231).
+$$
+The explicit background is the rotational embedding of this same metric. Its height is integrated, while its first and second derivatives use the exact metric and meridian curvature identities. Its actual Gram baseline error is $7.784191643547024e-16$. This check is a rotational baseline, not the nontrivial candidate.
+
+The nontrivial GC position is fitted after subtracting that background. The three fit errors (value, first radial derivative, second radial derivative) are $1.5620144067085562e-13$, $3.80617065642852e-11$, and $2.2787858544592865e-8$. Initial independent actual metric error is $6.146616549074224e-11$. Twenty-two accepted corrections in 24 iterations yield **$3.834776940436768e-11$**, or .00003834776940436768 ppm. This improves both the previous direct basis floor $3.96384550865e-10$ and the previous GC best near $4.31573e-11$.
+
+The true nonzero chord stays .05128113209288677; its change from the fitted input is about $1.29e-11$. The independent actual focus is .8055106853296369, radius 1.0429385807731728, and radial support .5873543900868388. The static comparison is unchanged. Neither a changing target metric nor collapse to the rotational baseline accounts for the reduction.
+
+The residual now peaks at $x=.876222690460273$, $\theta=0$. Almost all remaining decrease stops after the first correction: the final accepted line fractions are as small as $2^{-13}$ and a further trial is declined. Repeating the same normal solve is therefore not the next step. A direct Fourier residual decomposition will determine whether the remaining error is a finite angular tail or local radial approximation before changing the corresponding resolution. The requested $5e-12$ metric gate has not been reached, and no time-refinement or true-image-flex conclusion follows.
+
+State SHA-256: `3d56c4616fcb4f9d771a3661ce08a30bb20ec9ed688c66eaecd9fba242600fba`; report: `aec75f85e7e8bfee36b25ac92d2c3849e802883bc754a370b3f85e3db2577d56`; archive 16761751007 SHA-256 09b420c519a31d38244d6e0ef0a9ddf014c04c347368648eab70f9c4a786a5d4. Runtime 641.437 seconds; memory 10698 MiB.
