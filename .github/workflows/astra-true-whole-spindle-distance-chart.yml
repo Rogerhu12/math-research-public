@@ -1,0 +1,30 @@
+name: Locate the global distance level in the actual spindle return regions
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_locate_the_closed_marked_distance_level_in_the_real_spindle_receivers.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  intrinsic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        pose: [0, 1, 2, 3, 4]
+    env:
+      POSE: ${{ matrix.pose }}
+      NS: 108
+      OPENBLAS_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip -q install numpy scipy contourpy pygeodesic
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_locate_the_closed_marked_distance_level_in_the_real_spindle_receivers.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: distance-calibrated-whole-spindle-${{ matrix.pose }}
+          path: whole-distance-level.json
