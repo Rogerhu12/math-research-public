@@ -276,3 +276,5 @@
 - 2026-12-14 09:06:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 为第9宏幅输入加入三项形算子的紧支撑角向五次样条，仅在.58<x<1.06内有值，极点与腰的两喷不变。恢复既有.04状态，全部新导数进入Jacobian和实际位置二变分，另网复核。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_six_remaining_quartics_with_local_focal_controls_and_the_original_intercepts.py` 将紧支法场延至其他六条真实四次曲线，保留全部轴足、原腰和极光顺。
+
+- 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_free_all_but_one_corner_value_on_a_fine_physical_cubic_field.py` 在7段加倍径角分辨率，消去端值后重开每角三个自由度，复查局部主率。
