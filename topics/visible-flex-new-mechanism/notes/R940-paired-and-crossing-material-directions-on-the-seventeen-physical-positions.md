@@ -377,3 +377,7 @@ $$
 | 2 | 286.1318 | 256.9162 | 256.9707 | 1.095403 | 1.056734 | 1.057266 |
 
 时间控制各半段仍用 12 子区间、十六次，所有比较为空间浮点。相对 49252300451 两段焦皆下降，第 2 段度量峰则回升，均未过管。档 16736538304，压缩包 SHA-256 a789b8910891a674121deb06448107ffeaf7ead43ec96e9e628e33236a86e792，future-contacts.npz SHA-256 7bbca37576bb315ed4188be65c086ca97ee29a0b7a487036ece7d6209f67f70a。
+
+## 五档修正后的两号主率原生区间试查
+
+[Run 49258294382](https://github.com/Rogerhu12/math-research-public/actions/runs/49258294382)，[脚本](https://github.com/Rogerhu12/math-research-public/blob/8c5b6d9659070b879afc2dd31f058a0c39e9187b/topics/visible-flex-new-mechanism/scripts/r940_bivariate_interval_jets_of_the_corrected_physical_quartics_on_the_exact_combined_knots.py)。把 768 等距径网和极多项式两个截点并入全部原网得 967 段，角用所有真缝得 1080 段。只取其中指标 0、1、2、3、105、106、510、925、1000、1077、1078、1079，每项走完整 967 径和八段时间，共 92,832 个初格。试验使用 8×4×5 个同步位置导数控制和两号曲率检验，R=.298699，0 个未决，附加二分深各轴最大为径 7、角 6、时 7。此处还未覆盖其余真角域。原生档 16736527827，压缩包 SHA-256 6df983f64164e1fb5860edb73b8951d0ee7f0c8250f77e4734d72983e5c44ec6，tube-ledger.json SHA-256 ccf5624ff634f186bc35739dc821d365078554dfdf4f1f91f6ae6bdc76fe61ab。
