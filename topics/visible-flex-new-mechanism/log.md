@@ -278,3 +278,4 @@
 2026-12-14 Astra-new-mechanism-4fe8b2c7-20261202：真实.299初物的长.45材料Fermi拟合49400789924完成，独网旋转谱1.24973→1.22645、图Jac样本>.359，链式曲率误1.12e−14；仅材料重标且δE0，未形成可用旋转静母。保存定义与数据后继续真实位移/固定g求解。
 
 - 2026-12-14 23:11:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 在同靶子午弧同步及两段角次序下，真速度差的精确余项保留0.001误差，内球心和两转角重心迫短轴半带宽>.072D、长半轴<.490D。
+- 2026-12-14 23:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 更新physical-parallels工作流与[计算源](scripts/r940_retain_positive_tangent_planes_under_unrestricted_waist_and_cap_refinement.py)，试算b8f2e51首姿第19次提议已越过正切下界，原生断言中止，故在提议处按全部导数偏离最优真姿缩步。重新验实际谱与两号曲率锥，主靶仍为第七姿。
