@@ -391,3 +391,5 @@
 - R940 已证明 [均面积全时厚弯](results/R940-a-continuous-thick-sphere-with-exact-material-area-and-sub-ppm-integrated-half-trace.md) 中球即靶，面积形式精确，积分半迹余<.562 ppm，D₀<2.986436、管>.10003271D₀、同刻材>.30018576D₀像正；缺全谱及冻结精化。 [首末86段面积上增<5 ppm](results/R940-the-first-and-last-affine-pieces-change-area-by-less-than-five-ppm-upwards.md) 原物全时Bernstein积分，面积比在1−13 ppm与1+5 ppm间，均面积物该86段管>.29877225；中间56三次段续核。
 
 - 已证明 [等长弯脊的全钟厚闭球](results/R940-a-constant-length-spine-gives-a-full-clock-thick-sphere-with-a-true-inner-geodesic-and-two-rigid-sleeves.md) 真内测地反推双臂，192钟盒收缩；全时管>1、D₀<9.223、同刻材>2.962像>.840，恒材面积元及A/M/V。双整袖与正宽内鞍带共g，余一盘。
+
+- [左整盘锁定的初外肩使右盘真初g即使只保中央腰仍不可延，单条初路已排6.6 ppm](results/R940-a-fixed-outer-shoulder-and-one-diagonal-rule-out-the-original-active-disk-even-at-the-middle-of-the-U.md)。Z=.40时排550 ppm；比较路径族的极限高度阈值(W−Z)²≥(a+1)γ²可在另一张>.308D真厚物统一通过。后者仍有独立精确禁门：K>0开肩从左实盘续至右上脚，原竖直弦锁住同标签腰足。
