@@ -111,7 +111,7 @@ class Radial:
 def diag(v):return sp.diags(v,format='csr')
 class GCSystem:
  def __init__(self,cfg,ref,knots,check=False):
-  self.cfg=cfg;self.ref=ref;self.knots=knots
+  self.cfg=cfg;self.ref=ref;self.knots=knots;self.e=0.
   off=np.array(cfg['check_offsets'] if check else cfg['offsets'])
   xi=np.unique(np.r_[0.,(knots[:-1,None]+np.diff(knots)[:,None]*off).ravel(),ref.X])
   pr=np.unique(np.r_[np.linspace(0.,1.,cfg['check_pole'] if check else cfg['pole_intervals']),.0001,.001,.01,.03])
@@ -180,6 +180,22 @@ class GCSystem:
   self.Reg=sp.vstack(reg,format='csr')/np.sqrt(self.nsites)
   self.RegFull=(self.Reg.T@self.Reg).tocsc()
   self.linear=self.linear_mode()
+  unit=self.T0@self.linear
+  A=np.zeros(self.nr);Ax=A.copy();M=A.copy();Mx=A.copy()
+  f,p,z,Y,W=ref.sol.sol(self.x[inside]);BB=np.array([ref.B(t,ref.q) for t in self.x[inside]])
+  tt=np.sqrt(1+p*p)
+  A[inside]=f*tt*Y;Ax[inside]=p*tt*Y+BB*f*f*p*Y/tt+2*f*tt*W
+  M[inside]=f*f*W;Mx[inside]=2*f*p*W+2*BB*f*f*Y
+  ap=ref.Y*np.array([ref.q*ref.C**2,1/ref.q-2*ref.q*ref.C*ref.D,ref.q*ref.D**2])
+  mp=-ref.q*ref.Y*np.array([ref.C**2,2*ref.C*ref.D,ref.D**2])
+  for j in range(3):
+   AA=ref.basis(t,2*j,'a');MM=ref.basis(t,2*j)
+   A[~inside]+=ap[j]*AA[0];Ax[~inside]+=ap[j]*AA[1]
+   M[~inside]+=mp[j]*MM[0];Mx[~inside]+=mp[j]*MM[1]
+  co=np.tile(np.cos(2*self.theta),self.nr);si=np.tile(np.sin(2*self.theta),self.nr)
+  exact={'A':np.repeat(A,self.na)*co,'Ax':np.repeat(Ax,self.na)*co,'At':-2*np.repeat(A,self.na)*si,
+         'M':np.repeat(M,self.na)*si,'Mx':np.repeat(Mx,self.na)*si,'Mt':2*np.repeat(M,self.na)*co}
+  self.defects={k:v-self.maps[k]@unit for k,v in exact.items()}
   log('GC_DESIGN',check=check,variables=self.nz,sites=self.nsites,radial=self.nr,angles=self.na,
       linear_control=float(self.control@self.linear),memory=memory(),seconds=time.monotonic()-START)
  def full(self,z,tangent=False):
@@ -199,14 +215,19 @@ class GCSystem:
    else:pol[:3]=-ref.q*ref.Y*np.array([ref.C**2,2*ref.C*ref.D,ref.D**2])
    A=D.P[0][inside,:D.n-D.np].toarray()
    rhs=target-D.P[0][inside,-D.np:]@pol
-   u[sl]=np.r_[np.linalg.lstsq(A,rhs,rcond=1.e-13)[0],pol]
-  z=u[self.free];z/=self.control@z
+   fit=np.linalg.lstsq(A,rhs,rcond=1.e-13)[0]
+   if k=='m':
+    row=D.waist[:-D.np];want=1.-D.waist[-D.np:]@pol
+    fit+=row*(want-row@fit)/(row@row)
+   u[sl]=np.r_[fit,pol]
+  z=u[self.free]
   return z
  def values(self,z,jac=False):
   if jac:u,T=self.full(z,True)
   else:u=self.full(z)
-  P=self.maps;a=self.ar+P['A']@u;ax=self.arp+P['Ax']@u;at=P['At']@u
-  m=P['M']@u;mx=P['Mx']@u;mt=P['Mt']@u;h=P['H']@u
+  P=self.maps;d=self.defects;e=self.e
+  a=self.ar+P['A']@u+e*d['A'];ax=self.arp+P['Ax']@u+e*d['Ax'];at=P['At']@u+e*d['At']
+  m=P['M']@u+e*d['M'];mx=P['Mx']@u+e*d['Mx'];mt=P['Mt']@u+e*d['Mt'];h=P['H']@u
   eh=np.exp(-2*h);kb=self.kr+self.KL@u;K=eh*kb;w=np.exp(h)/self.ar
   n=(K+m*m)/a;nt=(2*m*mt-n*at)/a
   f0=ax+self.v*(a-n)-w*mt;f1=mx+2*self.v*m-w*nt
@@ -238,6 +259,7 @@ class GCSystem:
   return np.isfinite(stats['peak']) and stats['amin']>.025 and stats['hmax']<1.5 and stats['pole_mean']>abs(stats['pole_anisotropy'])+.025
 
  def solve(self,z,target,stage,out):
+  self.e=target
   direction=self.linear;z=z+(target-self.control@z)*direction
   damping=self.cfg['damping'];accepted=0
   for it in range(self.cfg['iterations']):
@@ -283,12 +305,19 @@ class FrameRecovery:
   for k,n,D,sl in system.fields:
    cols.append(D.Q@u[sl]);self.pol.append(u[sl][-D.np:])
   self.B=BSpline(system.fields[0][2].B.t,np.column_stack(cols),5)
+  linear=system.T0@system.linear
+  self.LB=BSpline(system.fields[0][2].B.t,np.column_stack([D.Q@linear[sl] for k,n,D,sl in system.fields]),5)
   self.nt=ntheta
  def scalar(self,t,pole):
   ref=self.ref
   if not pole:
    v=self.B(t);vp=self.B(t,1)
    f,p,z,Y,W=ref.sol.sol(t);B=ref.B(t,ref.q)
+   lv=self.LB(t)
+   for j,(kind,n,D,sl) in enumerate(self.sys.fields):
+    if n==1 and kind in ['a','m']:
+     exact=f*np.sqrt(1+p*p)*Y if kind=='a' else f*f*W
+     v[j]+=self.sys.e*(exact-lv[j])
    r=1/f;rp=-p/f**2;zp=1/f**2;rpp=2*p*p/f**3-B/f;zpp=-2*p/f**3
    E0=(1+p*p)/f**4;ar=f/np.sqrt(1+p*p);kr=B*ar**4
    h=v[-1];hp=vp[-1];KL=rp/(r*E0)*hp
@@ -407,8 +436,14 @@ def main():
                       *[b+cfg['ramp']*np.linspace(-.5,.5,13) for b in ref.breaks]])
  sys0=GCSystem(cfg,ref,knots)
  z=np.zeros(sys0.nz);r,st,cache,J,T,CJ,cr=sys0.values(z,True)
- linear_error=float(abs(J@sys0.linear).max())
- log('GC_ZERO',stats=st,linearized_residual=linear_error,seconds=time.monotonic()-START)
+ linear_fit_error=float(abs(J@sys0.linear).max())
+ sys0.e=1.e-6
+ rr=sys0.values(1.e-6*sys0.linear)[0]
+ sys0.e=-1.e-6
+ rl=sys0.values(-1.e-6*sys0.linear)[0]
+ sys0.e=0.
+ linear_error=float(abs((rr-rl)/2.e-6).max())
+ log('GC_ZERO',stats=st,linearized_residual=linear_error,fitted_linear_residual=linear_fit_error,seconds=time.monotonic()-START)
  zt=.008*sys0.linear;rt,st,cache,J,T,CJ,cr=sys0.values(zt,True)
  direction=np.sin(.123*np.arange(sys0.nz));direction-=sys0.linear*(sys0.control@direction)
  effect=J@direction;direction/=max(1.,float(abs(effect).max()))
@@ -428,7 +463,7 @@ def main():
   if stats['peak']>cfg['advance_tolerance'] or not sys0.valid(stats):
    log('GC_STOP',stage=stage,reason='finite collocation accuracy or positive-a coordinate limit')
    break
- check=GCSystem(cfg,ref,knots,True)
+ check=GCSystem(cfg,ref,knots,True);check.e=float(sys0.e)
  residual,stats,cache=check.values(z)
  log('GC_INDEPENDENT',stats=stats,seconds=time.monotonic()-START)
  reports.append(dict(independent=stats))

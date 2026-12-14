@@ -165,3 +165,5 @@
 - 2026-12-14 04:06:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 以完整交替高闭球为输入，改解全域 Gauss–Codazzi；精确消去极点各向异性与度量二喷约束，并积分角向变分核对实际位置度量及腰部二喷连接。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 04:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 C。加 .github/workflows/physical-parallels-on-the-three-mirror-sphere.yml，整球径高两标量直接续幅，独立网同时测谱窗、支撑、焦率及双镜材幅。
+
+- 2026-12-14 04:12:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 首轮GC实际位置误约10 ppm且腰二喷未精确闭合；将已知精确线性模态及导数直接保留，只用样条表示非线性修正，排除线性离散残差主导。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。

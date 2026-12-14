@@ -33,7 +33,7 @@
   0.25,
   0.32
  ],
- "iterations": 65,
+ "iterations": 80,
  "damping": 0.00001,
  "tolerance": 2e-8,
  "advance_tolerance": 0.00005,
@@ -66,5 +66,5 @@
  "recovery_radial": 201,
  "ode_rtol": 2e-10,
  "ode_atol": 2e-12,
- "purpose": "Solve whole alternating-height sphere Gauss-Codazzi with exact leading polar Cartesian shape and metric jets. Recover actual position and theta variations, check its first fundamental form and waist C2 matching. Search may vary radial g; it is not yet frozen-metric refinement or an image-changing movie."
+ "purpose": "Use the exact reference infinitesimal mode, including exact derivatives, plus spline nonlinear corrections in full Gauss-Codazzi. Recover actual positions and waist jets. Same positive-waist whole sphere search; not yet a fixed-metric movie."
 }
