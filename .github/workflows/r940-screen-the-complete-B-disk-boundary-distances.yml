@@ -1,0 +1,40 @@
+name: Screen the boundary metric of the complete original B disk
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_screen_a_short_round_hemisphere_under_the_original_complete_B_disk.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  waist:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SECTION: 0
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - name: Restore the source of the signed initial B curvature certificate
+        run: |
+          set -euo pipefail
+          python -m pip -q install numpy scipy python-flint
+          src=topics/visible-flex-new-mechanism/scripts
+          gh api -H 'Accept: application/vnd.github.raw+json' "repos/${GITHUB_REPOSITORY}/contents/${src}/r940_price_native_waist_continuation_by_its_gauss_curvature.py?ref=${GITHUB_SHA}" > waist.py
+          gh api -H 'Accept: application/vnd.github.raw+json' "repos/${GITHUB_REPOSITORY}/contents/${src}/r940_screen_a_short_round_hemisphere_under_the_original_complete_B_disk.py?ref=${GITHUB_SHA}" > price_b.py
+          old=.github/workflows/larger-6b811939-true-curvature-on-the-entire-sphere-from-signed-regular-material-jets.yml
+          gh api -H 'Accept: application/vnd.github.raw+json' "repos/${GITHUB_REPOSITORY}/contents/${old}?ref=3649719f4c36803f1ef34fab110687f62166576b" > source.yml
+          python - <<'PY'
+          from pathlib import Path
+          import textwrap
+          s=Path('source.yml').read_text().split("cat > coupled.py <<'INLINE_PROGRAM'\n",1)[1].split('\n          INLINE_PROGRAM',1)[0]
+          Path('coupled.py').write_text(textwrap.dedent(s)+'\n')
+          PY
+          python -u price_b.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: original-B-complete-disk-hemisphere-screen
+          path: disk-map-screen.json
+          if-no-files-found: warn
