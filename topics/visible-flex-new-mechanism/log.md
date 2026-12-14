@@ -1,5 +1,6 @@
 # 工作日志
 
+- B [可动首末二喷与三弧联立](results/R940-recalibrating-the-three-mirrors-while-moving-both-endpoint-curvatures-in-the-full-disk.md)。全球实际形变同时放开首末，两曲率同零并保三镜全弧、管和宏门；真实固定中姿有限复网未过1ppm。e1553421/run49398334174，几何部由C独核。
 - B [整端交换门](results/R940-a-continuous-symmetric-shape-path-forces-an-exact-exchange-isometry-of-its-endpoint-metric.md)。有限群表示在紧等距群内的恒等支共轭轨开闭，给任中间实改的整端必要条件；C独核。当前优先开放整张首物及轴足二喷。
 - B 校准十一补真实142链的两子午弧和腰弧，角向位置展式逐控冻结并补绝对余，源70dee902/run49394491250；初D<2.986464748、管>.298649301、同刻材>.300146D且像变。[十一补实物三镜全弧校准](results/R940-calibrating-the-three-complete-mirror-arcs-on-the-macroscopic-eleven-patch-motion.md)。
 此前记录完整保留在 [2026-12-14-log-through-the-fixed-mean-refinement-and-actual-fermi-chart.md](notes/2026-12-14-log-through-the-fixed-mean-refinement-and-actual-fermi-chart.md)，其开头保留更早归档入口。
