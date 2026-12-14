@@ -140,3 +140,25 @@ After 62 accepted corrections the amplitude is .029984733705939993. Working GC i
 The sampled radius is 1.042938367845, principal curvature 3.861646690723, focal diagnostic .805491899363 and four-label witness .059944915417. The three raw waist mismatches are 8.2121e-12, 8.6924e-12 and 4.0102e-11; their explicit correction is included and its maximum jet is 7.36622e-9. These are finite evaluations, not continuous certificates. The independent residual now has a second Codazzi mode near x=.41318 at 2.34408e-9, a second Gauss mode near x=1.43481 at 2.55864e-9, and a frequency-58 Gauss tail at 3.10920e-10. The next check must distinguish angular, polar and recovery errors rather than declaring monotone refinement from GC alone.
 
 The solve took 1671.41 seconds and peaked at 14033 MiB on a 15983 MiB host. Its saved state SHA-256 is **765274f245a3d9ad32b70dd5dd49fd99cd4dc98e17771b7b3ad653373c232fff**, positions **330cf9b01f35d90330356058d2850f0c78aa6f3ea9934e5a891e36180c4fdcc4**, and report **d2e472861973ef54aeee75f724adfda0af74e62df8ca40b95c10f9a65d2c0fe0**. archive 16738081726 SHA-256 b0a219a09b75a1f991f3d6962bd7946e6959547ae76c697de4c6091250b8fe9b.
+
+## Exact moving axisymmetric baseline through physical frequency 96
+
+[The one-profile continuation with an exact moving baseline](https://github.com/Rogerhu12/math-research-public/blob/6e48725ecb936443ca5dfea6690eff547b3fe7c8/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/6e48725ecb936443ca5dfea6690eff547b3fe7c8/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49244253291 restores the previous .03 one-profile state, uses 48 harmonics for a,m and sets n=(K+m²)/a. The reference baseline is recomputed at each current radial metric, with its exact derivatives included in the Codazzi Jacobian. Its initial recovered reference error is 1.30341e-13 and the directional Jacobian check is 5.924e-9.
+
+| Amplitude | Actual closed metric error, ppm | Four-label witness | Sampled focal ratio | Free radial metric coefficient |
+|---:|---:|---:|---:|---:|
+| 0.03 | 0.0033768401408 | 0.056838395136 | 0.7900428528 | 0.0120484328613 |
+| 0.032 | 0.0061939058299 | 0.060523326977 | 0.7921061084 | 0.0139536523721 |
+| 0.034 | 0.026163517674 | 0.064182906790 | 0.7941721680 | 0.0160672719636 |
+| 0.036 | 0.13264862610 | 0.067812991735 | 0.7962468563 | 0.0184165499318 |
+| 0.038 | 0.60837785399 | 0.071408442863 | 0.7983354668 | 0.0210364723117 |
+| 0.04 | 3.0166507942 | 0.074962536638 | 0.8004458569 | 0.0239729951615 |
+| 0.043 | 66.575330217 | 0.080198542423 | 0.8036275111 | 0.0289543811708 |
+
+Only the first radial metric coefficient is free; the other two and the polar metric coefficient stay zero. The values in different rows therefore use **different input metrics**. In particular the .03 error .003376840141 ppm and the .038 error .6083778540 ppm are useful position measurements, not fixed-g refinement of the earlier three-profile tensor.
+
+At .04 the actual error is 3.016650794 ppm, considerably smaller than the earlier physical-frequency-72 value on that one-profile path, but still too large. At .043 it rises to 66.57533022 ppm. The final independent Codazzi peak is .000826363352 while Gauss is at rounding error by algebraic construction. The leading unresolved Codazzi-m coefficient is frequency 98 near x=.84886 at .000163702858, followed by 100 and 102. Thus exact Gauss and a wider global Fourier space do not remove the angular tail. Low modes in both equations remain too. The continuation stopped at its finite acceptance gate and the research continues with local angular functions and independent mean-metric directions.
+
+The .038 state is **83e7c25325c1040e80da6a7b2ff51818869ba70b4cd0882f33f1a093f0bf81ae**, with actual position file **c80c7773af91897c88ce5c2fe72aad6fcaf30907b94563d29252cab980fc249b**. The .04 state is **31789c1b31a7e9b366d9ba809e03ff14535433548aca1c2b79e9be55ca0c901a** and .04 positions **a841b0d7587a9dbe3cd8d0849163d4f1a4fc34d3671c50b848f14501755ab2d3**. The final .043 state is **a27eb089a1f801eb63dac1c0efdae43a9def421bc9e98a8fee4def7c9da44240**. The report SHA-256 is **ac822377d878247bd9687a808feac913f0da5d849ac5a6c1984fd304da00f3b3**. archive 16739450422 SHA-256 cdba77492d2a0944ee35169df14c3a3b050f6ea9a461c0aa918d189e00c22c52. The run took 6337.95 seconds and peaked at 11377 MiB.
+
+Every quoted metric measurement includes the explicit waist two-jet correction and integrated angular derivatives. The .038, .04 and .043 maximum correction jets are respectively .0002996732, .0015181094 and .0315332787. The positive sampled focal margin is not a global reach certificate, and the material witness is still far below .3D.

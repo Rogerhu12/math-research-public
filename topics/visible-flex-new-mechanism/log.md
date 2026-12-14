@@ -399,3 +399,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 10:15:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。双材料微分同胚全步训练有限行预估65.548，全量复评112.40以上。21600行后仍退零，所存物仅空间三次改形。
 
 - 2026-12-14 10:17:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 [固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同g实际最佳.0001619 ppm；再细GC降至2.94e−9而实际.0001646 ppm，续角/极及恢复精度。幅度.0299847、四标.05994，宏幅、真像及全时仍缺；另五路选大幅输入。整族79 ppm见D节。
+
+- 2026-12-14 10:17:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 [固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同g实际最佳.0001619 ppm；再细GC2.94e−9而实际.0001646，续角/极。自由g96频幅.038实际.6084 ppm、四标.07141；幅.04达3.017 ppm，续局部表示及度量方向。大幅、真像及全时仍缺；整族79 ppm见D节。
