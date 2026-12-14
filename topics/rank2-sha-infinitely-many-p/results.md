@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3979（Three distinct division values on a fixed two-isogenous model and the exact old-pole error after comparing the original central kernels）**。固定二同源模型的三个除法值确实互异，深度由固定旧单位的费马商给出；完整差商误差与旧极合流和精确，固定差商极限不添原非零。[完整证明](results/R3979-three-distinct-division-values-on-a-fixed-two-isogenous-model-and-the-exact-old-pole-error-after-comparing-the-original-central-kernels.md)。
+
 - **R3975（One fixed étale double cover and the exact common division polynomial of the three original four-digit Hermite kernels）**。固定 étale 二同源覆盖给原四位 Hermite 核的真正代数权；原六角曲线的三个二挠核共用完全相同除法多项式标量。[完整证明](results/R3975-one-fixed-etale-double-cover-and-the-exact-common-division-polynomial-of-the-three-original-four-digit-hermite-kernels.md)。
 
 - **R4148（A single rational product with fixed bounded integer exponents reads the original Fermat derivative at every precision）**。有界整数指数的单个有理乘积在每一精度精确检测整个通常主部；完整 Cartan 返回的非齐次项逐壳抵消，尚须跨素数非零。[完整证明](results/R4148-a-single-rational-product-with-fixed-bounded-integer-exponents-reads-the-original-fermat-derivative-at-every-precision.md)。
