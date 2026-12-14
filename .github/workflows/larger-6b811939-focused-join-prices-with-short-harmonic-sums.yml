@@ -1,0 +1,346 @@
+name: Higher order recheck on only the active join strips with short harmonic products
+on:
+  push:
+    branches: [larger-6b811939-physical-1049]
+    paths: [.github/workflows/larger-6b811939-focused-join-prices-with-short-harmonic-sums.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  polar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 33
+    env:
+      CHART: 0
+      OPENBLAS_CORETYPE: 'Haswell'
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff --exit-code "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: early-393-wings
+          run-id: 49136079978
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/wings
+      - uses: actions/download-artifact@v4
+        with:
+          name: new-fit-input
+          run-id: 48899753979
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data
+      - uses: actions/download-artifact@v4
+        with:
+          name: actual-secant-movie-3
+          run-id: 48946298906
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/seed
+      - uses: actions/download-artifact@v4
+        with:
+          name: canonical-393-physical-position-movie
+          run-id: 48971977412
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/upper
+      - uses: actions/download-artifact@v4
+        with:
+          name: native-393-closed-basis
+          run-id: 48976802459
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/compiled
+      - uses: actions/download-artifact@v4
+        with:
+          name: fifteen-interval-dynamic-physical-393
+          run-id: 49076058217
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/band
+      - uses: actions/download-artifact@v4
+        with:
+          name: physical-and-implicit-at-early-393
+          run-id: 49098697757
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/project
+      - uses: actions/download-artifact@v4
+        with:
+          name: entire-polar-393-transfer
+          run-id: 49068234558
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/collar
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: compact-products-393-*
+          run-id: 49148466961
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/compact
+      - uses: actions/download-artifact@v4
+        with:
+          name: twenty-three-actual-intervals
+          run-id: 49139314878
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/pilot
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: product-bands-393-*
+          run-id: 49150459864
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/proof
+      - uses: actions/download-artifact@v4
+        with:
+          name: compact-complete-393
+          run-id: 49150459864
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/total
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: actual-393-band-*
+          run-id: 49140068018
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/records/both
+      - uses: actions/download-artifact@v4
+        with:
+          name: certified-393-band
+          run-id: 49140068018
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/records/total
+      - uses: actions/download-artifact@v4
+        with:
+          name: last-shoulder-closed
+          run-id: 49166746405
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/records/chosen
+      - uses: actions/download-artifact@v4
+        with:
+          name: early-at-23
+          run-id: 49168402300
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/records/new
+      - uses: actions/download-artifact@v4
+        with:
+          name: closed-393-159-more
+          run-id: 49169553207
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/records/latest
+      - uses: actions/download-artifact@v4
+        with:
+          name: middle-and-half
+          run-id: 49173308378
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/records/previous
+      - uses: actions/download-artifact@v4
+        with:
+          name: interval-31-sixteenths
+          run-id: 49184362600
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/records/split
+      - name: Price the actual positions over every interval, angular direction and radial chart
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/data"
+          cp ../compiled/native393.py native393.py
+          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          python - <<'THREE'
+          from pathlib import Path
+          import hashlib
+          s=next(Path('../proof').rglob('alltime.py')).read_text()
+          assert hashlib.sha256(s.encode()).hexdigest()=='c089003a352b785afe586ec19df2a4e761ab2a051fee8e409e31a22dea1c638c'
+          r=Path('../pilot/fifteen.py').read_text().rstrip()+'\n'
+          assert hashlib.sha256(r.encode()).hexdigest()=='eca8c6f0062c829a0cb37872ce1937fca23479c7a4bb2b7353e1927f574e0b10'
+          Path('original.py').write_text(r)
+          s=s.replace('NT=7','NT=32').replace('modal(U,(6,dr,DQ))','modal(U,(12,dr,DQ))').replace('TAU=.969','TAU=1.019').replace('TARGET=.970','TARGET=.980')
+          s=s.replace('    hat=support();Q=hat[-1]',"    import original\n    choices=[32]\n    basis0=original.support()\n    hat=support();Q=hat[-1]")
+          s=s.replace('range(9,32)','(31,)')
+          s=s.replace('        U,delta2=tensor(rr,mid,hat,disk,i,cap)','        U,delta2=tensor(rr,mid,hat,disk,i,cap)\n        old=original.tensor(rr,mid,basis0,disk,i,cap)[22]')
+          s=s[:s.index('            # Bound omitted temporal')]+r'''            ef+=1.9e-15*float(abs(coeff).sum(-1).max())+1.5e-15
+                      basis=splitdot(coeff.reshape(6,-1,129),Q).reshape(6,NT+1,nr+1,-1)
+                      U1=(1-u)[None,:,None,None]*U[it-9,:,None]+u[None,:,None,None]*U[it-8,:,None]
+                      U1+=(u*(1-u))[None,:,None,None]*delta2[it-9,:,None]
+                      U0=(1-u)[None,:,None,None]*old[:,None]
+                      for num in choices:
+                          alpha=num/64.
+                          Y=basis+(1.-alpha)*U1+alpha*U0
+                          mag=float(np.sqrt((Y**2).sum(axis=0)).max())
+                          total=ef+mag*2.4e-16+2.2e-15+add
+                          D=grams_ld(Y)-G[:,None]
+                          V=np.stack(white(D,W),axis=0).astype(float)*1.e9
+                          rel0=2.45*opW*e0;rel=2.45*opW*total
+                          refop=np.sqrt(1.+kk+3.e-12);op=np.sqrt(1.+kk+1.e-6)
+                          assert max(refmag,mag)<8. and abs(V).max()<40.
+                          numerical=2e-18*(1+mag*mag+refmag*refmag)*(1+mass*mass)+3e-13*(1+mass*mass)*float(abs(D).max())+1e-16
+                          eps=((2*refop+rel0)*rel0+(2*op+rel)*rel+numerical)*1.e9+TAU*errG+5.e-10
+                          answer=by_sector_time(V,corr,kk,eps,dr)
+                          witness=[-10.]
+                          if max(answer[0])>1.023:
+                              for index,sign in enumerate((-1.,1.)):
+                                  one,two,three=sign*V-TAU*G0[:,None]
+                                  E=np.repeat(eps,NQ+1)
+                                  K=np.repeat(kk,NQ+1)
+                                  rel=.5*(one+three)+np.hypot(.5*(one-three),two)-TAU-E-2.e-7
+                                  lo=TAU+np.minimum(rel/(1.-K),rel/(1.+K))
+                                  j,k,m=map(int,np.unravel_index(lo.argmax(),lo.shape))
+                                  witness=max(witness,[float(lo[j,k,m]),index,float(u[j]),float(rr[k].mid()),j,k,m//(NQ+1),m%(NQ+1)])
+                          results.append([*answer,num,witness])
+          '''+s[s.index('        return [float(l.mid()),float(r.mid()),dr,results]'):]
+          s=s[:s.index('    assert len(parts)==800 and disk==0')]+r'''    assert not disk and len(parts)==800
+              place=next(Path('../total').rglob('compact-complete-393.json'))
+              assert sha(place)=='0057249457a823fd0d3b26f4032fc2aab759c18b105b8510d2743321ee7c3938'
+              doc=json.loads(place.read_text())
+              cover={};oldtop=0.
+              for p in range(3):
+                  f=next(Path('../proof').rglob('central-%d.json'%p))
+                  assert sha(f)==doc['proof'][f.name]
+                  for j,record in json.loads(f.read_text())['rows']:
+                      assert j not in cover
+                      cover[j]=record[3][-1][0]
+              assert len(cover)==626
+              def restore(name,h):
+                  f=next(Path('../records').rglob(name));assert sha(f)==h
+                  return json.loads(f.read_text())
+              prior=restore('second-price.json','a4f29599a03e39e3544bdfdf1a067d97d095e26e74f126888a9b129b9ca8e9b6')
+              stage=restore('signed-band-393.json','511d1bd9a85c61a582a344cc7be6f9105132be545da3397a2c5b91ff8f9e19de')
+              table={}
+              for p in range(3):
+                  name='band-0-%d.json'%p
+                  for j,span,b,fresh in restore(name,stage['proof'][name])['rows']:
+                      assert j not in table
+                      table[j]=b[-1]
+              assert len(table)==800
+              values={}
+              for j,rec in prior['rows']:
+                  assert rec[3][2][3]==23 and j in cover
+                  values[j]=rec[3][2][0]
+              assert len(values)==24
+              recent=restore('early-at-23.json','38be9f0b07b63efa37ead7bc80e0c3037eca0ef47cdf19fed3bd731353698257')
+              for j,rec in recent['rows']:
+                  assert j not in values and rec[3][0][3]==23
+                  values[j]=rec[3][0][0]
+              assert len(values)==302
+              t=9/41
+              def oldprice(j):
+                  if j in values:return values[j]
+                  return [(41*x+23*y)/64+(.0292*41*23/4096 if not i else 0.)+1.e-8
+                          for i,(x,y) in enumerate(zip(cover[j],table[j],strict=True))]
+              def price(j):
+                  return [(1.-t)*x+t*y+(0. if i else .0292*t*(1.-t))+1.e-8
+                          for i,(x,y) in enumerate(zip(oldprice(j),table[j],strict=True))]
+              previous=restore('middle-and-half.json','2de5bd5d7f382649c1b939a63fe0545c4967a3173618a6d824f5425218f421b2')
+              rates={j:price(j) for j in cover}
+              for j,rec in previous['rows']:
+                  assert rec[3][0][3]==32
+                  rates[j]=[min(v,w) for v,w in zip(rates[j],rec[3][0][0],strict=True)]
+              assert all(max(a[i] for a in rates.values())<=previous['pair'][i] for i in (0,1))
+              saved=restore('sixteen-prices.json','773e35439a7154a5511483352ed2ef8bc8774897a808c6feb833ac0102f6d3c6')
+              rates={j:np.tile(p,(16,1)) for j,p in rates.items()}
+              for j,rec in saved['rows']:
+                  rates[j]=np.minimum(rates[j],np.array(rec[3][0][1]))
+              assert np.array_equal(np.maximum(np.max(list(rates.values()),axis=0),.952608),saved['refined'])
+              trial=np.array([0.]*6+[-.006]*2+[-.0072]*5+[-.005,-.005,-.002,0.])
+              def charge(P):
+                  return max(max(np.max(P[:,0]-q),np.max(P[:,1]+q)) for q in (trial[1:],trial[:-1]))
+              selected=sorted((j for j in cover if charge(rates[j])>1.0212),key=lambda j:-charge(rates[j]))
+              print('FOCUS',len(selected),selected[:16],flush=True)
+              selected=selected[:92]
+              direct=[]
+              refined=np.full((16,2),.952608)
+              for j in cover:
+                  if j not in selected:refined=np.maximum(refined,rates[j])
+              print('OTHER',refined.tolist(),flush=True)
+              for num,j in enumerate(selected):
+                  rec=radial(*parts[j])
+                  direct.append([j,rec])
+                  prices=np.minimum(rates[j],np.array(rec[3][0][1]))
+                  assert prices.shape==(16,2)
+                  refined=np.maximum(refined,prices)
+                  if num<12 or num%8==0:print('REPRICE',num+1,j,rates[j].max(0).tolist(),prices.max(0).tolist(),rec[3][0][2],flush=True)
+              print('RAW_TIMES',refined.tolist(),flush=True)
+              from fractions import Fraction as F
+              from math import nextafter,inf
+              D0=10**9;den=2**55
+              def upper(a,b,n):
+                  q=F(n,den)
+                  return max(F(a)-q*(D0-F(a)),F(b)+q*(D0+F(b)))
+              def optimum(i,zero=False):
+                  a,b=map(float,np.max(refined[max(0,i-1):i+1],axis=0))
+                  x=F(den)*(F(a)-F(b))/(2*D0+F(b)-F(a))
+                  z=min(max(x.numerator//x.denominator,-900719),900718)
+                  return min((upper(a,b,n),n) for n in ([0] if zero else [0,z,z+1]))
+              anchors=[optimum(i,i==16) for i in range(17)]
+              caps=[float(t) for t,_ in anchors]
+              nums=[n for t,n in anchors]
+              mid=max(upper(*doc['full'][k],(-1369094 if 22<=j<=25 else 0)) for k in range(9,30) for j in (k,k+1))
+              rate=nextafter(float(max(mid,max(t for t,_ in anchors))+F('1e-9')),inf)
+              print('SIXTEEN_CAP',rate,nums,caps,tuple(map(float,optimum(16))),flush=True)
+              out=Path('reduced-join.json')
+              out.write_text(json.dumps(dict(rows=direct,refined=refined.tolist(),caps=caps,nums=nums,bound=rate),allow_nan=False,separators=(',',':'))+'\n')
+              print('SIXTEEN_FILE',sha(out),flush=True)
+          if __name__=='__main__':run()
+          '''
+          assert 'choices=[32' in s and 'NT=32' in s and 'modal(U,(12,dr,DQ))' in s
+          s=s[:s.index('def directions(')]+r'''def by_time(C,error,cap):
+              n=C.shape[:3]
+              assert n[0]==32
+              Z=norm(C)
+              first=float(peak(C[0,0,0])-Z[0,0,0]+Z.sum())
+              if first+error<cap:return np.full(32,first+error)
+              h=0.
+              for i,k in enumerate(n):
+                  r=np.moveaxis(Z,i,0).reshape(k,-1)
+                  h+=float(np.arange(k)**2@r.sum(axis=1))*(np.pi/k)**2/8
+              A=bound(C)
+              cells=np.maximum.reduce([A[a:a+n[0],b:b+n[1],c:c+n[2]] for a in (0,1) for b in (0,1) for c in (0,1)])
+              active=cells+h+error>=cap
+              done=cells+h+error
+              blocks=np.array([1,4,6])
+              for key in np.unique(np.argwhere(active)//blocks,axis=0):
+                  lo=key*blocks;hi=np.minimum(lo+blocks,n)
+                  mask=tuple(slice(a,b) for a,b in zip(lo,hi))
+                  old=float(done[mask].max())
+                  for scale in (2,4,8,16):
+                      v=bound(C,scale,lo,hi)
+                      raw=float(v.max())+error
+                      old=min(old,raw+h/(scale*scale))
+                      if old<max(cap,raw+.0003):break
+                  done[mask]=np.minimum(done[mask],old)
+              return np.minimum(done.max(axis=(1,2)),first+error)
+          def by_sector_time(V,corr,kk,eps,dr):
+              U=V.transpose(3,1,2,0).reshape(72,NQ+1,NT+1,V.shape[2],3).transpose(0,2,3,1,4)
+              M,L=modal(U,(12,dr,DQ))
+              pairs=[]
+              for sign in (-1,1):
+                  q=sign*M
+                  q[:,0]-=TAU*corr
+                  rates=[]
+                  for i,A in enumerate(q):
+                      v=by_time(A,L*eps[i]+1.e-5,TAU+(1.005-TAU)*(1.-kk[i]))
+                      z=v-TAU
+                      rates.append(TAU+np.maximum(z/(1.+kk[i]),z/(1.-kk[i]))+1.e-6)
+                  pairs.append(np.max(rates,axis=0))
+              tab=np.array(pairs).T.reshape(16,2,2).max(1)
+              assert np.isfinite(tab).all()
+              return tab.max(0).tolist(),tab.tolist(),float(L)
+          '''+s[s.index('def directions('):]
+          s=s.replace('NQ=36','NQ=48').replace('nr=dr+4','nr=min(dr+12,80)')
+          assert 'NQ=48' in s and 'nr=min(dr+12,80)' in s and 'splitdot(coeff.reshape' in s and 'TAU=1.019' in s
+          compile(s,'closing.py','exec')
+          Path('closing.py').write_text(s)
+          THREE
+          python -u closing.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: targeted-31-join
+          path: |
+            ${{ runner.temp }}/data/reduced-join.json
+            ${{ runner.temp }}/data/closing.py
