@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4151（The global off-diagonal adjoint line of the original inert Fermat system has the last possible break in the full projective tame field）**。对固定F₁、F₁₉、F₃₇的原伴随非对角整直和T，Weston/DFG与Flach双对偶给全部大惰p上Sel_f(T⊗Qp/Zp)=Sel_f(T(1)⊗Qp/Zp)=0；逐层cartesian局部条件及Poitou–Tate给Sel_rel,p(T/pᵇ)≅H¹(Qp,T/pᵇ)/H¹_f≅Z/pᵇ。原射影驯层e=p+1的真单位角色仅余U¹与U^{p+2}两槽，Fontaine界使晶体线精确跳1，全局互补线精确跳p+2。一个深惯性元素的定向非对角矩阵项逐πᵇ检测任意最小旧分歧提升偏离全局CM诱导的精确深度；其角色为原伴随而非原椭圆Kummer，尚不直接证明原usual有限。[完整证明](results/R4151-the-global-off-diagonal-adjoint-line-of-the-original-inert-fermat-system-has-the-last-possible-break-in-the-full-projective-tame-field.md)。
+
 - **R4352（The first Hecke extraction of the genuine Rankin row has exact filtration $p+r$ before the return to the cubic Hecke weight）**。对原与参考两色，真实好层Rankin行B=θ(D^{pr−1}barα)E_N满足Katz过滤w(F)=pr、w(B)=pr+1、w(UB)=p+r，首抽取必非零；U²B若非零则过滤恰为r+1。乘E_N无Hasse消去由固定零点集合的单一Hecke外邻逐点证明，不依赖变动权特征值大小。原低权投影只在第二抽取后才可使用；该结论本身不界定指定g投影的参考深度或排除原行额外p整除。[完整证明](results/R4352-the-first-hecke-extraction-of-the-genuine-rankin-row-has-exact-filtration-p-plus-r-before-the-return-to-the-cubic-hecke-weight.md)。
 
 - **R3662（One Poincaré section and one cyclic isogeny norm for the entire first wild Rubin orbit of a fixed rank-two Fermat curve）**。完整第一野层的原Rubin Fourier值由同一个Poincaré次数零线丛中的两代数截面读取：真全驯共轭的对偶点Q_u=bar(u)^{-1}P₁，β_u模p²与旧N的CRT使每项位相均为1，Y_{α,j}=pS_α(jP₁)。沿C=<P₁>的乘积成为真实p同源邻曲线的代数函数；先除S再在0取值给B_α，保留原截面Sν(0)=0，且v(Bν/Bη)=(p−1)vR(χ)。此整数<4即原整usual有限；截面非零及极点度O_N(p⁵logp)均有独立证明，但该度不界定目标值的估值。[完整证明](results/R3662-one-poincare-section-and-one-cyclic-isogeny-norm-for-the-entire-first-wild-rubin-orbit-of-a-fixed-rank-two-fermat-curve.md)。
