@@ -175,3 +175,5 @@
 - [固定三椭球及全部非零曲率原子](results/R940-fixed-ellipsoidal-inner-supports-remove-all-extra-nonzero-curvature-atoms-on-a-complete-spindle-motion.md)以同一有限凸网任意逼近整闭旧物的各相内距，管≥.204/1.001，整补盘的非零K原子已消，余整度量配准。
 - [整条前经线、两只全等极盘及剩余位置方程](results/R940-one-complete-meridian-and-congruent-polar-caps-on-the-spindle-return.md)。保全纬硬盘及两宏，实际整盘两角求形仍失焦。
 - [无偶对称的整球加权RMS逆与真硬弦](results/R940-an-RMS-squared-radius-test-without-antipodal-symmetry-recovers-the-whole-physical-spindle-sphere.md)。真初星形固定g，中央归一化后整球谱由平方半径的一个全域积分控制，并给真法梯度与两号管条件。
+
+- [Two scalar radii replace the entire spindle boundary in a whole-sphere recovery test](results/R940-two-scalar-radii-replace-the-entire-spindle-boundary-in-a-whole-sphere-recovery-test.md). Actual material chord, true Hessian/tube and enclosed-volume tests on one freely chosen genuine initial metric.
