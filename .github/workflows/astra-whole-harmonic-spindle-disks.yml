@@ -1,0 +1,30 @@
+name: Test the whole altered initial cap and both physical return disks in positive harmonic charts
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_compare_the_complete_three_physical_disks_in_positive_harmonic_material_coordinates.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  shapes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        rings: [48, 80]
+    env:
+      RINGS: ${{ matrix.rings }}
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip -q install numpy scipy contourpy matplotlib
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_compare_the_complete_three_physical_disks_in_positive_harmonic_material_coordinates.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: harmonic-whole-spindle-disks-${{ matrix.rings }}
+          path: positive-harmonic-disks.json
