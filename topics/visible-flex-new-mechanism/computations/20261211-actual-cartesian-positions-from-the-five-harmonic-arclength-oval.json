@@ -1,11 +1,11 @@
 {
  "ramp": 0.08,
  "tail_length": 0.45,
- "radial_intervals": 84,
+ "radial_intervals": 72,
  "pole_intervals": 33,
  "pole_terms": 8,
- "harmonics": 10,
- "angles": 97,
+ "harmonics": 8,
+ "angles": 81,
  "offsets": [
   0,
   0.173,
@@ -34,7 +34,7 @@
   0.27,
   0.34
  ],
- "iterations": 100,
+ "iterations": 85,
  "damping": 0.00001,
  "tolerance": 2e-8,
  "advance_tolerance": 0.0001,
@@ -55,7 +55,7 @@
  "recovery_radial": 201,
  "ode_rtol": 2e-10,
  "ode_atol": 2e-12,
- "purpose": "Seventh pole-normalized whole reference with unrestricted radial angular-mean shape and a stronger correction norm; inspect all even linear returns through angular frequency 32. Continue actual full C2 recovered spheres, including closure corrections, toward macroscopic material displacement.",
+ "purpose": "Solve all three independent components of the whole-sphere shape operator together with Gauss and both Codazzi equations, without dividing by angular normal curvature. Allow its sign to change on the negative belts. Preserve exact polar leading tensor, exact reference mode, and explicit physical C2 waist closure; measure resulting physical metric and focal errors.",
  "ramp_knots": 13,
  "canonical_fit": true,
  "mean_profile_gauge": false,
@@ -80,5 +80,6 @@
   0.088039969086
  ],
  "polar_cut": 0.12,
- "spectrum": true
+ "spectrum": false,
+ "full_shape": true
 }
