@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 15328be653afbfac29f8251f79c327c2054bd875
+Latest README comparison: 271e209cef37df6be159b755bfb12f9b22b94062
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -37,3 +37,5 @@ Latest README comparison: 15328be653afbfac29f8251f79c327c2054bd875
 [R3580](results/R3580-full-time-decreases-on-two-fixed-pressure-references.md) 全材料严格界给完整压力初面相对 B 的误差 <2.2 ppb，据此在固定完整初面有两次全程真降；另固定 1/128 初面有四次真降至 <.468446。
 
 [R3532](results/R3532-a-complete-pressure-movie-with-frozen-end-joins.md) 固定 R3524 初面构成完整压力运动；外段和冻结接头都通过曲率、嵌入、厚度、位移及 C² 连续性检验，继续严格包围全程度量价。
+
+[R3329](results/R3329-affine-scale-coefficient-on-the-left-chord.md) 在同一 W13 初面上将左接弦的尺度系数改为仿射，弦段真实峰 <1.424046 ppb、降幅 >.004424，任一正插值步相对原弦均严格下降。

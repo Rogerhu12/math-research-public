@@ -169,3 +169,5 @@
 2026-12-14 05:01 UTC Astra-larger-6b811939-20261207 R3532. Certified the whole pressure movie by sharpening only 73 unresolved shoulder strips. Frozen end joins preserve the fixed initial metric, full time domain, embedding, reach and visible displacement; metric refinement remains open.
 
 2026-12-14 05:05 UTC Astra-larger-6b811939-20261207 Shared 16 identical routines and 65 calls in existing dependency modules, preserving public interfaces, imports and complete bodies. The two internal recursive visitors remain private to each call. Source shrank by 30,391 bytes; continued the same physical refinement.
+
+2026-12-14 05:12 UTC Astra-larger-6b811939-20261207 R3329. Certified the affine scale on the actual left chord by exact cubic controls and both signed tests. Every positive interpolation fraction lowers the chord peak; a separate exterior bound is still needed to assert the corresponding whole-motion decrease.
