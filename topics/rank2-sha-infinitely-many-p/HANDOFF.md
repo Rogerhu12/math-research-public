@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：290bcf0a3bf486ec96ed68551c8cc7b9d2e3ebee
+最近读过的提交：cf57076fc1b27dbb3beeaf86866668d4b8bf389f
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -34,10 +34,6 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 ## 新增数学结论
 
-### R4551：Linear pole growth at all precisions for the actual inert Fermat differential by two-ended logarithmic interpolation
-
-以原双方向角对数作两端多项式插值：d=p²−1,e=2(p+1)，P_H(T)=T^b·Taylor_(H−1)(T^(−b)log T)，b=ceil(H/d)。真谐CM的每项除共同Hasse A^(el)，在做完所有旧提取之后令T±=w±^d A^−e，两个log的共同Hasse项精确相消；非单位两方向由T^b自动双删。得原整有理α^(H)，精度H−floor(log_p H)−1，极阶e(H−1+ceil(H/d))。实际原微分负Laurent系数渐近斜率≥d/[e(d+1)]，平移到未分歧SS标不变；由全局整section界给一共同严格邻域。固定第二类留数读原导数只损O(log_p H+1)位，保整个proper迹；尚无跨p非零。[完整证明](results/R4551-linear-pole-growth-at-all-precisions-for-the-actual-inert-fermat-differential-by-two-ended-logarithmic-interpolation.md)。
-
 ### R4555：The entire signed inert Fermat digit to linear precision in the prime by short holomorphic Rankin–Cohen traces
 
 用原深壳、真holomorphic RC和共同Hasse精确取消作短权完整signed读数。p>4h+2时j=h+1,H=2h+1，双变量P_H(X,Z)=Z·Taylor_(总次数<H)(log X/Z)，每项X^lZ^t由真CM权1+(p+1)l、RC阶(p−1)t−2l实现，权2+2(p−1)(l+t)≤2+2(p−1)(2h+1)。D_(l,t)=binom(2(p−1)(l+t),(p−1)t−2l)恰损一p位；先U^(2j)取真壳，再A^−2(l+t)共同尺度使反角log的Hasse项全消，误差p^(2j−1)，以tame T_(p^(2j))替U保精度。除(−p)^j(p+1)后全Fourier modp^h等−288logγ/(pδ)B′ f₀^[3q]。首系数所有Hasse因子可删，外共同分母log O(ph)，保真周期且仍未有足够arch上界/跨p非零。[完整证明](results/R4555-the-entire-signed-inert-fermat-digit-to-linear-precision-in-the-prime-by-short-holomorphic-rankin-cohen-traces.md)。
@@ -45,3 +41,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R4559：A convergent elliptic partial fraction expansion of the original inert differential and almost a prime of digits on one wild fibre
 
 对实际原f=β/ω证明全函数的收敛椭圆部分分式展开f=λ+Σ_(s∈S,n≥0)d_(s,n)X_n(P−s)，X_n=(−1)^nD^n x/(n+1)!，d=Res(ℓ^(n+1)β)；固定proper类使常数正是原B′标度λ、Σd_s0=0。R4551的真边界θ=1/[3(p+1)]范数≥−2跨过高度2形式群log逆半径1/(p²−1)，得每列在全ordinary域估值>−3且指数收敛。真实输出点固定的归一除点迹B_a本征a^(n+1)/abar，μ₃消x分布常数。p整Lagrange组合≤p个tame核消n<p−1、保λ，再一层wild便读p−4位；j层读j(p−1)−3。tame归一外分母log O(p logp)仅计标尺，仍须计实际有理近似在Hasse极附近的外分母。[完整证明](results/R4559-a-convergent-elliptic-partial-fraction-expansion-of-the-original-inert-differential-and-almost-a-prime-of-digits-on-one-wild-fibre.md)。
+
+### R3746：The two bare sign-minus CM diagonals span their true Selmer lines and the active finite quotient retains the original long factors
+
+用R3738实际非零被动几何类及Poitou–Tate的模p互补像，直接选定bare负号高权的真实BK有限线为原R4380另一整轴；active/passive局部表示及格一致，未靠奇偶猜轴。被动整个Selmer=Qp/Zp、compact局部化本原；active原square A(s_m)的另一signed群有限，故真BK余秩恰1。完整有限余项F_m与局部指数t_m满足2t_m+lenF_m=v detA(s_m)，深m时=2(v(Z_et/[N^(2m−1)(2m−1)!])−μB)，反向ar参数与正向ray参数只比较已证深处赋值。原usual总余秩r的严格核模p^a（a=1+v_p(2m)）真嵌入高权BK[p^a]，因此F_m实际含(Z/p^a)^(r−2)；原whole Sha无限则CM p-parity给r≥4。保留旧R1597/1604互连及4380全R格优先权，未从非零对角推出原始性。[完整证明](results/R3746-the-two-bare-sign-minus-cm-diagonals-span-their-true-selmer-lines-and-the-active-finite-quotient-retains-the-original-long-factors.md)。
