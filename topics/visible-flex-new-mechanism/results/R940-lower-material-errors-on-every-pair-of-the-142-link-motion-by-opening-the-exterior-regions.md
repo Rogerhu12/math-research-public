@@ -112,3 +112,45 @@ The 63 nonzero side-vertex records pass the tests on all 96 pairs. The entire-li
 All sixteen pairs that previously used 75.75 ppm have been replaced. Leave each of the remaining $12240-96$ closed pairs unchanged. The revised cumulative counts are 11928 at 75 ppm, 12173 at 75.25 ppm, 12200 at 75.4 ppm and 12240 at 75.5 ppm. The first count decreases since an old 75 ppm bound is discarded wherever the position changes. Apply the same local extension and partition argument to these revised closed sets.
 
 The old and new increments have disjoint interiors with zero two-jets along their common boundaries. In particular the endpoint allowance relative to the original position is the larger of the two allowances, still below $10^{-7}$. The [anisotropic transfer](./R940-an-anisotropic-linear-flow-gives-a-larger-position-and-normal-window-on-all-142-links.md) yields global embedding and reach at least $.298749$. The initial diameter is below $2.9864602$. The entire axis history is unchanged. Repeat the [critical-value choice](./R940-seven-simultaneous-changes-of-real-position-on-the-thick-142-link-motion.md#angular-products-and-a-verified-endpoint-change) on this new initial sphere, using the fixed unique inversion center. Choose the axial length away from the critical radii while retaining the marked gain $.896484760639-.0000005>.30018(2.9864602)$. At that same instant the new image cannot be congruent to the initial one.
+
+## Joint positions across the old support boundary at 75.4 ppm
+
+Start afresh from the 689-pair position, without the 96-pair correction. Take all 85 pairs on the entire sphere whose preceding 689-pair level was unproved or above 75.25. Enlarge by all horizontal, vertical and diagonal immediate neighbors in the paired grid and take side-connected components. This gives 453 pairs, with $9\le j\le115$ and $10\le k\le80$. Use exactly the preceding compact position functions. They may now cross the boundaries of the original 689-pair support. Every new component boundary has the same vanishing two-jets, and no new function touches a mirror or the axis labels.
+
+[Script](../scripts/r940_reopen_every_high_full_time_label_on_the_entire_sphere_with_sparse_cartesian_jet_corrections.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/3f59d83c8e162a964405436f9bf99da32ff74216/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 3f59d83c8e162a964405436f9bf99da32ff74216, [run 49333374484](https://github.com/Rogerhu12/math-research-public/actions/runs/49333374484). Use 16 temporal substeps for the contact search, a nominal target of 74.93 ppm, up to 24 updates and the same independent all-time and spatial interval tests. The tests use the sum of the underlying 689-pair position and the new component position before taking any derivatives.
+
+| Part | Job | Archive | Component | Pairs | Columns | Nonzero vertex records | ppm |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 151808391851 | 16781628731 | 972 | 12 | 126 | 8 | 75.25 |
+| 1 | 151808392608 | 16780941538 | 1294 | 12 | 126 | 5 | 75.25 |
+| 2 | 151808392541 | 16781367670 | 1438 | 15 | 180 | 10 | 75.25 |
+| 2 | 151808392541 | 16781367670 | 1885 | 12 | 126 | 15 | 75.25 |
+| 3 | 151808392322 | 16781591161 | 2803 | 15 | 162 | 18 | 75.25 |
+| 2 | 151808392541 | 16781367670 | 2931 | 66 | 837 | 26 | 75.25 |
+| 0 | 151808391851 | 16781628731 | 3727 | 9 | 90 | 15 | 75.25 |
+| 1 | 151808392608 | 16780941538 | 4204 | 9 | 90 | 7 | 75.25 |
+| 0 | 151808391851 | 16781628731 | 4558 | 94 | 1080 | 45 | 75.4 |
+| 2 | 151808392541 | 16781367670 | 4945 | 9 | 90 | 5 | 75.25 |
+| 3 | 151808392322 | 16781591161 | 6867 | 12 | 135 | 3 | 75.25 |
+| 3 | 151808392322 | 16781591161 | 7011 | 51 | 621 | 22 | 75.25 |
+| 1 | 151808392608 | 16780941538 | 7210 | 18 | 198 | 9 | 75.25 |
+| 3 | 151808392322 | 16781591161 | 8213 | 9 | 90 | 5 | 75.25 |
+| 1 | 151808392608 | 16780941538 | 8539 | 83 | 1044 | 51 | 75.25 |
+| 0 | 151808391851 | 16781628731 | 11177 | 27 | 324 | 27 | 75.25 |
+
+The archive contains global-vertices and global-support JSON files indexed by component. The recap indexed by worker part lists their individual SHA-256 values.
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16781628731 | 4aa6dcc3faaa8022af04fa32ead70b6f3e80f24c119b79a0db08668aaedbdc46 |
+| global-recap-0.json | f88aa52bb543ed78d3ebff5fd1638ce3dc60bf8bef337d38e38b6368cde00067 |
+| Archive 16780941538 | 477e6291b36fb16820dc7d11e26bccaa9cb7b0e2d72853d0789d30c7e8047cad |
+| global-recap-1.json | 4a5d092cdb9ce7936e6885ba65849d7f5bb1248f7ff38f92568914c5c07e732b |
+| Archive 16781367670 | 923f0eff2b679b96941df5496d32d9be797aced6cee18afd97edf610a1be729f |
+| global-recap-2.json | 1502377d29f421b48121f208bfa0ff6fc1c2209380c0d32262e184b343c14e59 |
+| Archive 16781591161 | 20f78b629a1dde4c9d00e51020f7c0494b09f47d88e5ac53cfef488092e38cd3 |
+| global-recap-3.json | f3a2dadd691bbbbe1677251d90db00e13f583b4bb2b08769c71036e37604276c |
+
+There are 271 nonzero new side-vertex records. All 453 pairs pass with 1036 comparison boxes and 88509 final leaves for the two focal signs and the movement bound. The verified levels are 74.5 ppm on 199 pairs, 75.25 on 251, and 75.4 on $(48,71),(54,76),(55,76)$. The six-coefficient endpoint test above bounds the additional endpoint displacement strictly below $2.462\cdot10^{-8}$. Here the two allowances must be **added**, since both fields may be present on the same pair.
+
+On the untouched $12240-453$ pairs retain the earlier 689-pair motion's tests. This yields one smooth comparison by the same extension and partition argument, with a whole-motion bound strictly below **75.4 ppm**. The simultaneous cumulative counts are 11879 pairs at 75 ppm and 12237 at 75.25. The total initial displacement from the base is below $1.247\cdot10^{-7}$ and $D_0<2.98646025$. Both focal signs and the full movement window still pass with the same global transfer to reach at least $.298749$. The initial sphere has the same symmetries and the entire marked axial motion is unchanged. The critical-value argument above applies anew, with $.896484760639-.0000005>.30018(2.98646025)$ and strictly positive image distance at that same time.
