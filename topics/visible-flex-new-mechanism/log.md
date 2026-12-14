@@ -187,3 +187,4 @@
 - 2026-12-14 22:01:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 两端与完全圆中姿的显式整帽，以等分平行弧消去k′，提供任意点六喷。弧顶平盘C²连接，保原H1腰口几何余，不当全帽共靶。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
 - 2026-12-14 22:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [真实交换双姿](notes/R940-even-and-odd-physical-corrections-at-the-two-swapped-macroscopic-positions.md)交替六轮，复网峰74.41→48.82 ppm，轴增.8965359。两标Gauss仍不相等；续加空间及轴喷，不计整钟或同靶。
 - 2026-12-14 22:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_two_finer_parity_spaces_and_the_even_immersion_at_the_macroscopic_exchange.py)。以前一轮独立网最好的第五行起步，角240径142，偶奇位置继续拟合，直接计偶位置均匀浸入量和近旋转分量。
+- 2026-12-14 22:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_all_time_area_differences_with_the_exact_three_length_calibration_on_the_eleven_change_quartics.py)。合全部24480格与三镜真实矩，统一时间子区间实算三对角乘数和面积差，价格均对实际初姿。
