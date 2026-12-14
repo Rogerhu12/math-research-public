@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3458（A common small-height full minor on each true norm shell for the original CM function and a single native reading of rank-zero determinants）**。原函数的每条真实范数壳有对指定约化同时非退化的小高度满阶子式，固定 Gauss 投影只读一次原二阶符号。[完整证明](results/R3458-a-common-small-height-full-minor-on-each-true-norm-shell-for-the-original-cm-function-and-a-single-native-reading-of-rank-zero-determinants.md)。
+
 - **R3454（The old additive components of the actual moving CM product cancel every pairwise pole in a full determinant quotient）**。真实秩零加法核的本原旧加性角色逐一降到 Kronecker 截面，其满阶行列式商准确消去成对极，混合 Fay 矩阵也有精确公式。[完整证明](results/R3454-the-old-additive-components-of-the-actual-moving-cm-product-cancel-every-pairwise-pole-in-a-full-determinant-quotient.md)。
 
 - **R3450（A moving addition formula for the two rank-zero CM sources and the complete differential product module of the original rank-two function）**。两个秩零源在两组移动旧极上的真实投影精确等于固定秩零加法核乘原秩二源，全阶微分乘积有明确的非零权系数。[完整证明](results/R3450-a-moving-addition-formula-for-the-two-rank-zero-cm-sources-and-the-complete-differential-product-module-of-the-original-rank-two-function.md)。
