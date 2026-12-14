@@ -76,3 +76,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 14:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [真实压力带细格联压](scripts/r940_reprice_the_actual_285_control_step_on_the_fine_high_pressure_belt_and_the_whole_cap.py)。继承49299817142的实位，72..80径格每轮按960角9径14时寻压试步，合整球真实Gram代价，独网1080×10×16。
 
 - 2026-12-14 14:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [真Gram逐步择优](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md#keeping-the-best-nonlinear-step-on-a-fixed-whole-sphere-grid)。49299817142 固网75.572→74.649，独网76.481，焦样本.999462；续接细带核。
+
+- 2026-12-14 14:26:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md)：C2真弦.073/.074/.075分别.06145/.07239/.08433 ppm，细网焦比均<.838；将用三实位二次预测向宏幅续，并试完整角平均g。固定同g的小弦已3.835e−11，低角频残差正精确插结加密，未过5e−12门。[早前同g与自由g](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md)保留原参数/排除记录；宏幅和真换像仍缺，整族界见C节。

@@ -232,3 +232,21 @@ The scaled mixed row has frequency-2 coefficient $-1.8140198218834175e-11$ near 
 The next run bisects existing radial spans in $[0,.125]$, $[.8,.905]$, and $[1.01,1.06]$, while leaving the 30 position harmonics, the metric, and the polar degree unchanged. It transfers the actual solved position by Boehm knot insertion. The raw quintic B-spline coefficients are prolonged by convex knot-insertion combinations; the independent coefficients of the constrained basis are then read from its identity rows, and all old polar coefficients are retained. Thus it is a nested representation of the same position, up to reported floating-point arithmetic. The source checks raw coefficients and all three radial jets before taking a new physical solve step.
 
 Diagnostic output SHA-256: `bd307583fd222c9e4fc959df467e54846bbed6e3899ff4200d554623c4202a54`; archive 16761772184 SHA-256 1214d35aa99efb03308ea53eab5b3e13cf01bfc79c808500f290a2041e4d6e19. Runtime 18.825 seconds; memory 1028 MiB. This is a diagnosis of one static fixed-metric approximation, not a completed closed flex.
+
+## 2026-12-14 — Three actual sub-ppm true-chord advances
+
+[Direct Cartesian continuation](https://github.com/Rogerhu12/math-research-public/blob/87eee3fcda6fb783f4ecd28afc1872e58091c529/topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/87eee3fcda6fb783f4ecd28afc1872e58091c529/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49299979832 advances from the accepted .071/.072 physical surfaces. The first- and second-derivative step penalties and independent-grid curvature checks are active throughout. The accepted actual results are:
+
+| True chord | Independent maximum metric error (ppm) | Actual focus | State SHA-256 |
+|---:|---:|---:|---|
+| .07300000000000001 | .06144949327759714 | .8334395763061375 | `667da00e6909098eb121f0a06eb9e8f98872af507b1f124b310cca6070d40ab3` |
+| .074 | .07238436849689075 | .8354567710920704 | `2b512f146c69cdd67644f22f246cc0e0da0f1c6828f75a22aa72ed1be3844b32` |
+| .075 | .08432744385706644 | .8374982507048793 | `6ca1805a0c18c3b8f4610e86d9a84755bcb74e4f17efb4d35207478c84eacd31` |
+
+The .075 state has radius 1.0663118046383298, curvature 3.927079523371406 and support .562385608649083, or .5274119691845972 times the radius. These are genuine physical-position Gram and curvature calculations, with exact waist and polar constraints in the ansatz. They are finite-grid evidence, not interval bounds on reach.
+
+The three secant predictors have actual errors 49.5661, 49.0324 and 48.5123 ppm, so the 50 ppm trial gate accepts them before correction. The next doubled step to .077 has predicted error 143.5490 ppm and is declined. Newton from the last accepted .075 state reaches only .07522816326229613 before it meets the trial error ceiling; the endpoint error is 49.995561370419495 ppm. That unfinished state `195794e1226b947df5ee532527f2b6acc9235d4b605c86bd252baa0218560d5c` is **not** an accepted .077 state.
+
+The next predictor uses the three accepted physical positions, including their corresponding input metric parameters, in a quadratic interpolation in the true chord. It will still be evaluated by the full actual metric and curvature gates before use. During input search, an independent .25 ppm stopping tolerance is sufficient before taking the next step; trying to reach the earlier $2e-9$ target at each changing input needlessly repeated already sub-ppm corrections. This change applies only to the input search. The separate frozen-$g$ convergence test retains its $5e-12$ target.
+
+These three states have different comparison metrics. No continuous fixed-$g$ flex, large normalized displacement, or nonzero physical-image motion is claimed. Report digest: `93301f84a8fd3b5b964c540b57ed108d1d671ecdb729a7df2487f41c8f637f9d`; archive 16760553978 SHA-256 b4fc77d7b0e96b0ff90d34d7efdc3d1f07e29eea019cf523098a19372327449d. Runtime 2433.949 seconds; memory 5154 MiB.
