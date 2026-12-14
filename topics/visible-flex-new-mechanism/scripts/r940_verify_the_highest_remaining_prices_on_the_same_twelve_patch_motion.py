@@ -23,7 +23,7 @@ def restrict_radial(data, half):
         left = [layer[0]]
         right = [layer[-1]]
         while len(layer)>1:
-            layer = [(a+b)/2 for a,b in zip(layer,layer[1:])]
+            layer = [(a+b)*(base.one/2) for a,b in zip(layer,layer[1:])]
             left.append(layer[0])
             right.append(layer[-1])
         result.extend(left if half==0 else right[::-1])
