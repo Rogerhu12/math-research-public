@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：91b791c415155000c3f74995e9618eda590f9c15
+最近读过的提交：76496b96f280cab230317b9072375ed21e272ff1
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -34,10 +34,6 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 ## 新增数学结论
 
-### R4571：One fixed positive beta functional on the unit disc recovers the entire inert Fermat derivative and its first digit is a three-isogeny difference on one Frobenius line
-
-对真f先做归一[p+1]完整纤维迹，再作函数μ6平均；所有原SS极仅余O，得到单位盘上的实际F(Z)∈Qp〈Z〉†，Z=x³/432。原λ精确等于固定正Beta泛函Σc_a(1/3)_a/(5/6)_a；递推来自D(yx^(3a−2))，矩分母仅损O(log_p a)。R4567真近似经同样迹成为deg≤k_H/6=O(pH)的有理P_H，完整共同分母D_H·lcm(1,…,k_H+5)、全复界O_q(Ulogp+(p²−1)LlogU+H)，精度H−O(log_pH+1)；前置U仍O(p³H)，未偷换为小高度。H=2时pλ首位是完整Fp加权和z^((p−2)/3)Legendre(1−z)Fbar(z)，又精确等于固定非零标度×Σ_(E(Fp)−O)(G(P)−G([√−3]P))；[√−3]把Frob正线双射到负线，包括3部。所需原marked值仅在真E[(p+1)²]普通模点，完全无研究p野层；仍未证这个指定总和无穷非零。[完整证明](results/R4571-one-fixed-positive-beta-functional-on-the-unit-disc-recovers-the-entire-inert-fermat-derivative-and-its-first-digit-is-a-three-isogeny-difference-on-one-frobenius-line.md)。
-
 ### R3750：A fixed pair of non-Eisenstein Artin inputs gives a unit diagonal logarithm in the very same passive sign-minus CM motive
 
 固定非自共轭二次C（范数57或37）给两非Eisenstein Artin腿；原passive f′及固定二扭的中心非零由Cremona确切modular-symbol L/Ω=1认证，Ichino与局部三线型给固定tame测试及c₀≠0。真norm theta的Shimizu实现强制四元数只歧3∞，固定旧范数cn₀的g_p对完整p树重标保父映射；实际Brandt投影及全原壳给B_ref(0)=−(p+1)c₀单位。故全部充分大p≡−1 mod固定L、6|m且p+1|2m，实际BSV对角除N^(2m−1)(2m−1)!的对数为单位。Kato/Greenberg消其余三分量，余下恰原active-marked的同一个passive bare Dη(Dbar/D)^(2m)。最小m=(p+1)/2参考vZ=1、原vZ≥2；两完整非Eisenstein Artin块的全局类同样可除p降到(2,p,p)。各用自己的真modular dual test；尚须同一饱和低维整格及log标度比较，未称参考类本原或原B′非零。[完整证明](results/R3750-a-fixed-pair-of-non-eisenstein-artin-inputs-gives-a-unit-diagonal-logarithm-in-the-very-same-passive-sign-minus-cm-motive.md)。
@@ -45,3 +41,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R3754：Two mixed Artin diagonals remove every moving period from an exact four-class index on one saturated CM Selmer line
 
 用原两高腿X_o=C,Y_o=Cbar^c与固定二次R的四配对，算术目标F_ij=η/(X_iY_j)^c，使全部低位同为Dη(Dbar/D)^d。两mixed的四固定中心η,1,ηχ,χ全非零（新增两Cremona exact L/Ω=1），局部根号及真Brandt壳给三参考归一BSV读数单位。d=(p+1)n,n≡1 mod(p−1)时，以固定权一删项的Petersson伴随、A^jΘ与逐个旧同源的度因子，证明移动高权primitive/Dirichlet twisting双向整且单位回送；不把depleted格当new格。八条CM单腿先整分裂后取低坐标，保全部BSV二项系数；权2反Hodge测试由η配ω=1及固定CM同源给相同赋值。四真global类落同一饱和compact BK线，指数严格满足v Bν(γ^d−1)=I_oo+I_rr−I_or−I_ro，所有移动单腿周期、共同log及阶乘消净；n=p^j时斜率为原消失阶。未从同一目标线臆推2×2系数秩一，仍缺该真实四类指数上界。[完整证明](results/R3754-two-mixed-artin-diagonals-remove-every-moving-period-from-an-exact-four-class-index-on-one-saturated-cm-selmer-line.md)。
+
+### R4575：The full marked inert Fermat differential descends through an old Fricke correspondence before the Lang trace
+
+在三个原q退化之前，把真源α先共同trace掉多余3层，再对S:z↦z+1/3与partial W27作18元微分特征投影；开模对象的互素同源交换与d≡1 mod3保证三π_d逐一相容。源商真为X0(3M)/W3，靶为固定Fricke线J=t+3^6/t；实际H=Σe_d Tr(h r_d)，r_d为两eta比，模24、平方character及W3相位均已核。原全精度F恰为(3/(p+1)²)Tr_L H，L是次数(p+1)²/3的真实Lattès商；保完整旧色、p-depletion及函数，非只比同调。μ:E→E/E[δ]和dual的模9 diamond无分支三覆给真实Frobenius色((y−12δ)/(y+12δ))^((p+1)/3)。p≡2,5 mod9时固定cusp B生成E(Fp)/3E(Fp)，原两线差和精确拆出2G(B)及同一3E(Fp)上其余有号和；未证剩余和消失或原λ非零。[完整证明](results/R4575-the-full-marked-inert-fermat-differential-descends-through-an-old-fricke-correspondence-before-the-lang-trace.md)。
