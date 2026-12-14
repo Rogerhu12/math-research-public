@@ -247,7 +247,8 @@ def fit(setup,grid,smaller,plan,x,cycles,goal,mu,az,n):
   penalty=0.
   for j,(solve,W,v,stop,k) in enumerate(ops):
    cap=np.minimum(k,stop)
-   coeff=solve(rhs[:,j]+W.T@(2.*cap-k-v))
+   b=C.T@rhs[:,j] if j==284 else rhs[:,j]
+   coeff=solve(b+W.T@(2.*cap-k-v))
    center_coefs[:,j]=C@coeff if j==284 else coeff
    y=v+W@coeff
    penalty=max(penalty,float(np.max(y-stop,initial=0.)))
