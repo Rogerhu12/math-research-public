@@ -403,3 +403,5 @@
 - [R4231](results/R4231-cancelling-the-mixed-differential-of-the-two-heights-on-the-whole-oscillating-arc.md) 两高度混合微分被精确抵消；保同实际实现，含慢Hessian后的价格差<.000185+.0000074m′，须独立验证新代理价。
 
 - [R4243](results/R4243-a-periodic-correction-that-retains-the-first-wave.md) 对保留旧波的双特征胞元给三阶周期校正的两条线均值充要条件及显式余项；仅用一元原函数，在第二波为零的领圈精确关掉。
+
+- [R4275](results/R4275-a-characteristic-wave-on-a-corrugated-common-reference.md) 给共同波纹初面上的显式特征波、精确部分Legendre关系、物理相位均值和全相位曲率充分条件。

@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: b24f191f4161057348edf132db0743f1d9ab5afd
+Latest README comparison: 66fd814befd20a3e7e10bdd93bd0acf11f3f1f1c
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: b24f191f4161057348edf132db0743f1d9ab5afd
 
 ## 最近结论
 
-[R4243](results/R4243-a-periodic-correction-that-retains-the-first-wave.md) 对保留旧波的双特征胞元给三阶周期校正的两条线均值充要条件及显式余项；仅用一元原函数，在第二波为零的领圈精确关掉。
+[R4275](results/R4275-a-characteristic-wave-on-a-corrugated-common-reference.md) 给共同波纹初面上的显式特征波、精确部分Legendre关系、物理相位均值和全相位曲率充分条件。
