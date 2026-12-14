@@ -480,3 +480,4 @@
 - 2026-12-14 14:12:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。固定同一Hermite靶和五姿，叠加两心高度及补偿改标。线性化用精确无斜率行，有限步明确用坐标加法并重算实际图、逆标、面积和曲率。
 
 - 2026-12-14 14:13:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [两处真实位置联动后全球全时<76.1 ppm](results/R940-two-disjoint-position-fits-give-a-76-1-ppm-comparison-throughout-the-thick-sphere-motion.md)。保首末全位置，逐结二喷50个位置记录，管≥.298749、材>.30018D且像正。 同文另证窄角领与97双侧共15记录亦保两端及76.1。 续全域位置和曲率。
+- 2026-12-14 14:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [只改两个余格的径向自由喷](scripts/r940_two_cell_supported_radial_jets_in_the_sixteen_region_motion.py)。继承十六区原系数，在59角74和77各加整格边界零二喷的实位置，再核真度量及焦、位移。
