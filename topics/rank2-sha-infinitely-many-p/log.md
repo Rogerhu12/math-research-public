@@ -65,3 +65,5 @@
 2026-12-14 13:48:42 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4384。原整twisted unit格的首层1≤n≤p全驯角导数均模p等于原Kummer商乘单位；对n≥3真非零值(pf/Ω)^nL_{pf}(ψ̄^nξ_n,n)归一除τ^{p−n}给whole原Sel_p的上界s_E。p个实际读数与Coleman原角系数h_j生成同一模p^p理想，得min(p,s_E)≤min(p,min_{j<p}(j+v h_j))；任j≤3满足v h_j<4−j即整个usual为0。完整三角矩阵与有限野商行列式保整性，尚无无穷阈值。
 
 2026-12-14 13:49:00 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4388。全部固定旧域纯Hurwitz值c_m=(f/Ω)^mL_f(ψ̄^m,m)满足v c_{p+j(p²−1)}+j≥min(p,s_E)。LT精确ℓ(W)=(1−W)ℓ(p^{p²−1}W(1−W)^{p²−1})及V=Wℓ^{p²−1}的整形式自同构，把全无扭权内容与R4384全首层角的理想等同；任模pᵇ(b≤p)仅前b个权生成，后续值有无除j的显式二项式同余。c_p、pc_{p+e}、p²c_{p+2e}、p³c_{p+3e}任一估值<4即原whole usual为0，仍须无穷p的实际上界。
+
+2026-12-14 13:53:25 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4199。完整权2p原块为分歧二次满整数环，Breuil区间分类及原χ₋₃自扭给T_p²=p u_p。对整个Fourier格，F/A²对应只在SS有二阶极的微分；全部SS点在Fp²使C−C³留数全消，故(T−T³)V落Fp A²f₀。对真整TG/p应用，原u_p U_q/p=(a_{p²}G−a_{p⁴}G)/p；齐次Legendre多项式及每壳原signed质量零又把它化为两个总范数qp²、qp⁴的本原四元数壳上Q_p(Na)的精确差。两壳均保全旧型与三次色，尚缺无穷非零。
