@@ -429,7 +429,33 @@ class GCSystem:
   np.savez_compressed(path,z=z,u=self.full(z),linear=self.T0@self.linear,e=self.e,knots=self.knots,config=np.array(json.dumps(self.cfg)))
   sha=hashlib.sha256(path.read_bytes()).hexdigest()
   log('GC_SAVED',stage=stage,target=target,stats=st,accepted=accepted,sha=sha,seconds=time.monotonic()-START)
+  self.diagnostics(z,stage)
   return z,st,sha
+
+ def diagnostics(self,z,label):
+  u=self.full(z);lin=self.T0@self.linear;gg=self.ref.geometry(self.x,self.rho)
+  fields=[]
+  for k,n,D,sl in self.fields:
+   if k=='h':continue
+   val=np.asarray(D.P[0]@u[sl])
+   if n==1:val+=self.e*(gg[{'a':'A','m':'M','n':'N'}[k]]-D.P[0]@lin[sl])
+   j=int(np.argmax(abs(val)))
+   fields.append(dict(kind=k,mode=2*n,peak=float(abs(val[j])),x=float(self.x[j]),rho=float(self.rho[j])))
+  log('GC_FIELD_MODES',stage=label,modes=fields)
+  res=self.values(z)[0].reshape(3,self.nr,self.na)
+  weights=np.ones(self.na);weights[[0,-1]]=.5
+  mm=np.arange(2*self.cfg['harmonics']+5)
+  co=np.cos(2*mm[:,None]*self.theta[None,:]);si=np.sin(2*mm[:,None]*self.theta[None,:])
+  rows=[]
+  for i,name in enumerate(['codazzi_a','codazzi_m','gauss']):
+   tr=si if i==1 else co
+   coeff=(res[i]*weights[None,:])@tr.T*2/(self.na-1)
+   if i!=1:coeff[:,0]*=.5
+   peak=np.max(abs(coeff),axis=0)
+   order=np.argsort(-peak)[:12]
+   row=dict(equation=name,modes=[dict(mode=int(2*j),peak=float(peak[j]),x=float(self.x[np.argmax(abs(coeff[:,j]))]),rho=float(self.rho[np.argmax(abs(coeff[:,j]))])) for j in order])
+   rows.append(row)
+  log('GC_RESIDUAL_MODES',stage=label,blocks=rows)
 
 class FrameRecovery:
  def __init__(self,system,z,ntheta):
@@ -699,6 +725,7 @@ def main():
    break
  check=GCSystem(cfg,ref,knots,True);check.e=float(sys0.e)
  residual,stats,cache=check.values(z)
+ check.diagnostics(z,'independent')
  log('GC_INDEPENDENT',stats=stats,seconds=time.monotonic()-START)
  reports.append(dict(independent=stats))
  path=out/'gc-report.json';path.write_text(json.dumps(reports,indent=2))

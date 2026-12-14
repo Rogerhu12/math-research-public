@@ -302,3 +302,5 @@
 - 2026-12-14 06:03:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 [连续族计算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 严证基准仍为142段106 ppm与五姿1 ppm。第7参考固定g、160径向段的静态细化仍误95.48 ppm，没有收敛证据。转第9低整面曲率价、较高模分离的参考，逐角模诊断完整GC残差并求真实闭球；完整宏幅真等距族仍未得。 同批续启实际双仓部分pull；已读私有新增Galois与动机名单定向转题通知，本题目标继续，公开根与本题规矩未改。
 
 - 2026-12-14 06:03:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。修复两姿压力脚本的两个旋势列独立装配（49223973030 维度错），重新原生计算。
+
+- 2026-12-14 06:04:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 采用已整验证的第9参考和极点正则二模，减小全子午曲率价并避第7的六频弱回返。负带/正帽的C∞度量剖面随新几何重置、三项形算子全自由，加入真实逐角模残差与闭球位置诊断。更新本题workflow运行新输入；这是换输入继续求宏幅，并非旧固定g细化。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
