@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3330（Sharp integral transfer from a genuine one-sided CM ray to unequal two-sided branches and positive-density realization of every local depth）**。弱处分量长为两个阈值之小者；单、双侧整群在可计算截断规范相同，局部在下一层分离。独立移动弱素可实现每个局部深度。[完整证明](results/R3330-sharp-integral-transfer-from-a-genuine-one-sided-cm-ray-to-unequal-two-sided-branches-and-positive-density-realization-of-every-local-depth.md)。
+
 - **R3329（A uniform total variation rate for the complete original symbol law with no bound on the primary lengths）**。对原 $(m_q,D_q)$ 的整个可数空间分布，给出一致全变差速度 $(\log\log X)^{3/2}/\sqrt{\log X}$，不依赖未知通常主部的长度或有限性支撑。对增长小于 $m_q$ 一次幂的全部统计量也有一致误差。关键是整个第一不变因子的上界尾估计与每一整除点图样的相对精度。[完整证明](results/R3329-a-uniform-total-variation-rate-for-the-complete-original-symbol-law-with-no-bound-on-the-primary-lengths.md)。
 
 - **R3328（Each oriented primitive mark has trivial total Artin symbol and realizes the exact two-sided original division depth at individual primes）**。每个定向扭点标记的约化总除子 Artin 符号均平凡，个别素数却能实现原双侧可除深度。[完整证明](results/R3328-each-oriented-primitive-mark-has-trivial-total-artin-symbol-and-realizes-the-exact-two-sided-original-division-depth-at-individual-primes.md)。
