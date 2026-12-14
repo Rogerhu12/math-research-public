@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [同靶实改低于100 ppm](results/R940-thirteen-compact-position-changes-strictly-lower-the-whole-closed-motion-below-100-ppm.md)。原142全峰>102.474，13项紧支撑位置修正后99.623至100。管≥.2986651，材>.30008D兼像正。
 - [任意嵌球全部旋转轴至多三种弦长](results/R940-three-axial-chord-lengths-suffice-to-test-image-change-on-any-symmetric-embedded-sphere.md)。三镜非零截距速仿射段任四时必有一时同指定像不全等，无需排新轴或验证惯性谱。
 - [初焦界加正片同号关闭切向大峰](results/R940-the-focal-bound-closes-the-tangential-exception-for-all-single-rotation-modes.md)。旋转中面任单模相反端材幅<.298D，含竖直腰、奇频和无南北对称。
 - [第十一端对正片反号和普通二模四分之一界](results/R940-an-elliptic-sign-reversal-excludes-the-eleventh-connection-and-bounds-the-ordinary-affine-mode-by-one-quarter.md)。排原对固定靶消误差闭接，三成必须在切向峰处有 rκ≥4。

@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：034a4c26d302748fc92102764b98adb9f0170268。
+最近已读公开根与本题 README 的提交：f9465c56aeac54bc6dfc92d5c9da73a7d3b43f66。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -38,6 +38,8 @@
 
 ## D cap　整闭球实位移
 
+[同靶实改低于100 ppm](results/R940-thirteen-compact-position-changes-strictly-lower-the-whole-closed-motion-below-100-ppm.md)。原142全峰>102.474，13项紧支撑位置修正后99.623至100。管≥.2986651，材>.30008D兼像正。 续累计实改与全姿共同靶。
+
 [签距拼接](results/R940-independent-static-corrections-give-a-whole-motion-by-averaging-signed-distances-in-material-labels.md)把独立静态.35拼全时.948 ppm。[任意靶两姿压力](results/R940-moving-the-derivative-center-is-necessary-even-with-a-free-metric-on-two-original-physical-poses.md)表明1 ppm须真改导数>.0007777。旧二三同振、全姿投影和五姿运输见 [D索引](open.md)。
 
-[13项实改](notes/R940-local-physical-pulses-and-the-reusable-affine-cell-ceilings.md)涉及436格全时通过100及焦，原点值>102.474，余格全表并验。累计97项样本96.98，续放开初姿和细点耦合。
+[13项实改](notes/R940-local-physical-pulses-and-the-reusable-affine-cell-ceilings.md)。累计97项样本96.98，续放开初姿和细点耦合。
