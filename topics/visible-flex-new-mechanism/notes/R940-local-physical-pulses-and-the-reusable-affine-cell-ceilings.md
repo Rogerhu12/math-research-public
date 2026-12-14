@@ -455,3 +455,20 @@ Estimate first derivatives by nonuniform differences and assign second derivativ
 | 1.10 | 1832.62 | 1827.41 | 1825.74 |
 
 All maxima again occur at time 60 and angle $3\pi/16$. The sampled relative determinant defect stays below .027 ppm on both grids in all four trials, while the metric errors remain large. The finer-grid diagnostic table at $\sigma=.26$ has SHA-256 0740b969989f5681c6d635aaab9f2b1c60756b230d6b0bf70d8478e000b5451e. The finite cosine cutoff leaves the full angular derivative of the omitted remainder in $D$.
+
+## Retaining the actual high-frequency remainder
+
+**Numerical diagnostic.** [Run 49272427168](https://github.com/Rogerhu12/math-research-public/actions/runs/49272427168), job 151593856428, [program](../scripts/r940_preserving_the_full_angular_remainder_in_the_physical_strip_transport_after_both_area_calibrations.py) at 756b37528dd00f1a288277f6a545bdd253e84ff6. Continue the scalar strip potential from (4). Given the mean and the first $n$ nonconstant cosine coefficients of the radial primitive difference $D$, denote their synthesis by $D_{\le n}$. In addition to the smoothed low modes include in $J$ the term
+$$
+            \chi(v)\int_0^\theta(D-D_{\le n})(v,z)\,dz
+$$
+with the same polar cutoff $\chi$. For the transverse derivative use the actual angular derivative of the high remainder. For its two material radial derivatives integrate the corresponding radial differences from the physical first and second jets. In the sampled version these are quadrature and transform estimates. The mean is taken with the panel integration rule.
+
+| $\sigma$ | $n$ | 480 angular divisions, full link nodes | 720 angular divisions, half-link nodes |
+|---:|---:|---:|---:|
+| .26 | 96 | 391.54 | 393.25 |
+| .46 | 180 | 364.09 | 384.34 |
+| .65 | 280 | 344.15 | 369.02 |
+| .35 | 350 | 377.66 | 390.43 |
+
+The columns are maxima in ppm of the Taylor metric error relative to the symmetric middle. In particular, holding $(\sigma,n)=(.46,180)$ exactly as in the preceding modal test, retaining the high part lowers the independent half-link peak from 1811.10 to 384.34 ppm. All four finer-grid peaks occur at time 45.5 and angle .11126474 near radial coordinate .0135. The fine-grid determinant defect is below .026 ppm in all four settings. At $(.65,280)$ its maximum is below .024 ppm and the mixed component peak is 352.245 ppm rounded up. The diagnostic array hash for that finer-grid trial is 31eafb0fabf6471c0f62d67549b6f34a68a49ec0c422b55fbc5ba5b58d6fa68d. These tests still make no exact edge assignment for the material locations inside the physical mirrors.
