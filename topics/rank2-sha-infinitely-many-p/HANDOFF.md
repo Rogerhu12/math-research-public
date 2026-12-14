@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：c0cda73959da03f611106adc956dfb86286463d0
+最近读过的提交：8aa26e8f426ed954812e9766e395f9490ea16722
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留完整入口。
 
@@ -82,3 +82,7 @@ R3333 未取商核的高度下界、R3454 的真 Kronecker 商、R3939/3943 未�
 ### R4047：One fixed old multiplier removes every primitive Fermat term from the global Frobenius trace of the untranslated ordinary digit
 
 同一个固定旧有理乘子去掉所有 primitive90 Fermat 项；原中央数位等价于整个过滤后全局微分模 p³ 消失，移动 Frobenius 输入仍须保留。[完整证明](results/R4047-one-fixed-old-multiplier-removes-every-primitive-fermat-term-from-the-global-frobenius-trace-of-the-untranslated-ordinary-digit.md)。
+
+### R4051：Two power-map traces of an integral Laurent polynomial recover the untranslated central digit in characteristic zero
+
+原未平移中央系数由真 Laurent 微分的两次幂迹在特征零精确读取；首迹次数有固定界，完整向量仍带实际阶乘分母。[完整证明](results/R4051-two-power-map-traces-of-an-integral-laurent-polynomial-recover-the-untranslated-central-digit-in-characteristic-zero.md)。

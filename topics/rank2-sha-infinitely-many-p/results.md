@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4051（Two power-map traces of an integral Laurent polynomial recover the untranslated central digit in characteristic zero）**。原未平移中央系数由真 Laurent 微分的两次幂迹在特征零精确读取；首迹次数有固定界，完整向量仍带实际阶乘分母。[完整证明](results/R4051-two-power-map-traces-of-an-integral-laurent-polynomial-recover-the-untranslated-central-digit-in-characteristic-zero.md)。
+
 - **R4047（One fixed old multiplier removes every primitive Fermat term from the global Frobenius trace of the untranslated ordinary digit）**。同一个固定旧有理乘子去掉所有 primitive90 Fermat 项；原中央数位等价于整个过滤后全局微分模 p³ 消失，移动 Frobenius 输入仍须保留。[完整证明](results/R4047-one-fixed-old-multiplier-removes-every-primitive-fermat-term-from-the-global-frobenius-trace-of-the-untranslated-ordinary-digit.md)。
 
 - **R4232（Seventeen fixed rank-one twists detect every marked strict line by an actual global anticyclotomic Bockstein）**。固定目标 C34 和十七条固定解析秩一扭的真实混合反圆高度在全裂处满列秩；至少一个唯一源 Bockstein 列在原 strict MW 行上非零，额外通常方向仍待排除。[完整证明](results/R4232-seventeen-fixed-rank-one-twists-detect-every-marked-strict-line-by-an-actual-global-anticyclotomic-bockstein.md)。
