@@ -42,3 +42,18 @@ The finer-grid diagnostic table digests for orders two and eight are 07ae77ddd64
 | 54 | 1358.87 | 1372.76 | .040 |
 
 At all orders the edge peak on the finer grid is 5.3012 ppm and the sampled density stays above .3894. Its largest full-disk value in the order 54 test has $\theta=.23998$. The order 54 fine-grid diagnostic digest is 78003c3c2b20c83c3c1ebc1a6487b52c005f83d3ea5e7e1d1e37495a95b95215. The large interior error concerns these particular extensions and the Taylor estimates only.
+
+## Dyadic bands of the measured boundary primitives
+
+[Program](../scripts/r940_multiscale_zero_integral_traces_at_every_real_physical_edge_in_the_calibrated_area_square.py) at a6e6e89a9a6a656f8685d59cce635a92d051e2eb, [run 49274265536](https://github.com/Rogerhu12/math-research-public/actions/runs/49274265536), job 151600190524. Replace the order polynomial by a compact edge extension. At the left endpoint it is the derivative of $hu(1-u^2)^4$ for $u=q/h\le 1$, continued by zero, and use reflection at the right. Begin with a corner interpolant of width .4 on both axes. The remaining traces have zero means and vanish with their first derivatives at the endpoints in the exact construction.
+
+For each remaining trace take its primitive in its own cumulative variable. Use a clamped quintic B-spline quasi-interpolant on $n=8,16,\ldots,256$ intervals with the first and last three controls set to zero and interior controls estimated at the Greville points from the measured primitive. Use successive differences, including the first interpolant itself and the complete final remainder labelled $n=512$. Differentiate to obtain edge values. All differences retain zero integrals and vanish at the endpoints for exact data. Extend each with width $\min(.85,c/n)$ on the other axis. The extension uses the different widths on the separate bands while leaving both marginal integrals unchanged in exact arithmetic.
+
+| $c$ | 480 angles, ppm | 720 angles, ppm | Fine-grid peak time | Fine-grid radial coordinate |
+|---:|---:|---:|---:|---:|
+| 1 | 1857.39 | 2667.09 | 7 | .970 |
+| 2 | 928.38 | 3032.79 | 35 | .960 |
+| 4 | 1433.03 | 1520.74 | 35 | .960 |
+| 8 | 712.39 | 809.56 | 35 | .960 |
+
+The two grids use respectively 5 and 6 radial labels per span, and whole and half time steps. The finer grid has edge defect below 5.302 ppm and determinant defect below .043 ppm at all widths sampled. Its diagnostic digest at $c=8$ is 1206e1b387c35e3a220af3218c53cfd89d601d57fcc592d9b32381714e6a3b74. The change in peak near the pole is physically significant for the choice of variables. A fixed width in the cumulative radial coordinate has much greater true radial extent near the pole, where the cost of changing angular shifts is also different. Sampling the narrower bands can miss the true peak. These values provide no certified upper bound.
