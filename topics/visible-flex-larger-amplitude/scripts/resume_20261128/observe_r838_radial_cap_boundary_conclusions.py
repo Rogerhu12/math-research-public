@@ -27,30 +27,7 @@ def worst_registered_pair(name,sha):
 
 @lru_cache(maxsize=16)
 def original_failure(pathname, exception_type):
-    path = Path(pathname)
-    if not path.is_file():
-        return {}
-    with path.open('rb') as stream:
-        stream.seek(0, os.SEEK_END)
-        size = stream.tell()
-        stream.seek(max(0, size-32768))
-        lines = stream.read().decode('utf-8', errors='replace').splitlines()
-    message = None
-    location = None
-    for line in reversed(lines):
-        if message is None and line.startswith(exception_type+':'):
-            message = line[:400]
-        elif message is not None:
-            frame = re.fullmatch(r'\s*File "([^"]+)", line (\d+), in (.+)',line)
-            if frame:
-                location = {'file':Path(frame[1]).name,'line':int(frame[2]),'function':frame[3][:100]}
-                break
-    result = {}
-    if message:
-        result['original_exception_first_line'] = message
-    if location:
-        result['original_innermost_frame'] = location
-    return result
+    return _routine_formulas_v4.small_body_v6_2_original_failure(Path, os, re, pathname, exception_type)
 
 
 @lru_cache(maxsize=96)

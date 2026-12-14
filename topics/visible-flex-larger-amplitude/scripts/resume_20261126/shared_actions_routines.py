@@ -1959,3 +1959,114 @@ def source_family_v5_3_handoff(MARK, Path, old, base, note, _source_literal_v5_0
         if len(next_h)<10000:
             return next_h
     return None
+
+
+def small_body_v6_0_init(TOPIC, __file__, digest, os, self, repo, source_commit, request, request_path):
+    self.repo=repo
+    self.source_commit=source_commit
+    self.controller_sha=digest(__file__)
+    self.request=request
+    self.request_sha=digest(request_path)
+    self.rule_commit=request['rules_read_commit']
+    self.run_id=os.environ['GITHUB_RUN_ID']
+    self.attempt=os.environ.get('GITHUB_RUN_ATTEMPT','1')
+    self.run_url=f'https://github.com/Rogerhu12/math-research-public/actions/runs/{self.run_id}'
+    self.note=f'{TOPIC}/notes/2026-11-26-public-actions-{self.run_id}-{self.attempt}.md'
+    self.last_pull=0.
+    self.last_snapshot=None
+
+
+def small_body_v6_1_transform(data, hunks, reverse):
+    lines=data.decode('utf-8').split('\n')
+    index='new_line' if reverse else 'old_line'
+    before='new' if reverse else 'old'
+    after='old' if reverse else 'new'
+    for hunk in reversed(hunks):
+        at=hunk[index]
+        expected=hunk[before]
+        if lines[at:at+len(expected)]!=expected:
+            raise ValueError('The complete anchored source segment changed')
+        lines[at:at+len(expected)]=hunk[after]
+    return '\n'.join(lines).encode('utf-8')
+
+
+def small_body_v6_3_write_parallel_handoff(Path, TOPIC, utc, self, status, exit_code):
+    """Replace only this run slot; the primary controller retains it."""
+    handoff=self.repo/TOPIC/'HANDOFF.md'
+    text=handoff.read_text()
+    begin='<!-- visible-larger-parallel-03:start -->'
+    end='<!-- visible-larger-parallel-03:end -->'
+    if (begin in text)!=(end in text) or text.count(begin)>1 or text.count(end)>1:
+        raise RuntimeError('Malformed independent parallel run HANDOFF slot')
+    section='\n'.join([begin,
+        f'并行公开Actions03：[run {self.run_id}/{self.attempt}]({self.run_url})；[实际记录](notes/{Path(self.note).name})。阶段`{status.get("stage","not_reported")}`/{status.get("state","not_reported")}；已返{len(status.get("completed",[]))}，exit={exit_code if exit_code is not None else "未返"}。',
+        f'并行03规则核查：{utc()}，真实pull至`{self.rule_commit}`，双README无变化。',end])
+    if begin in text:
+        a=text.index(begin);b=text.index(end,a)+len(end)
+        text=text[:a]+section+text[b:]
+    else:
+        marker='\n## 当前公开Actions执行\n'
+        at=text.index(marker) if marker in text else len(text)
+        text=text[:at].rstrip()+'\n\n'+section+'\n'+text[at:]
+    if len(text.encode())>=10000:
+        raise RuntimeError('HANDOFF must be condensed before independent run publication')
+    handoff.write_text(text)
+
+
+def small_body_v6_4_load_pins(ast, path):
+    values = [ast.literal_eval(node.value) for node in ast.parse(path.read_text()).body
+        if isinstance(node, ast.Assign) and any(isinstance(t, ast.Name) and t.id == 'SOURCE_PINS'
+            for t in node.targets)]
+    if len(values) != 1:
+        raise ValueError('One complete literal source registry is required')
+    return values[0]
+
+
+def small_body_v6_5_checked_bytes(Path, digest, path, record):
+    data=Path(path).read_bytes()
+    if len(data)!=record['bytes'] or digest(data)!=record['sha256']:
+        raise ValueError('Complete source bytes differ: '+str(path))
+    return data
+
+
+def small_body_v6_7_init(TOPIC, __file__, digest, os, self, repo, source_commit, request, request_path):
+    self.repo=repo
+    self.source_commit=source_commit
+    self.controller_sha=digest(__file__)
+    self.request=request
+    self.request_sha=digest(request_path)
+    self.rule_commit=request['rules_read_commit']
+    self.run_id=os.environ['GITHUB_RUN_ID']
+    self.attempt=os.environ.get('GITHUB_RUN_ATTEMPT','1')
+    self.run_url=f'https://github.com/Rogerhu12/math-research-public/actions/runs/{self.run_id}'
+    self.note=f'{TOPIC}/notes/2026-11-27-public-actions-{self.run_id}-{self.attempt}.md'
+    self.last_pull=0.
+    self.last_snapshot=None
+
+
+def small_body_v6_9_retained_frame_reader(Path, __file__, importlib, sha):
+    path=Path(__file__).with_name("fixed_fejer_R729_retained_halfwave_frame_readout.py")
+    expected="124fe3ec3778f70bc5149dbb85c419063fd09e01c1048a3e2485f3ceb825436c"
+    if sha(path)!=expected:
+        raise ValueError('Keep the complete original frame readout in its bound pure source')
+    spec=importlib.util.spec_from_file_location('_R729_retained_frame_'+expected,path)
+    module=importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def small_body_v6_10_sha(Path, hashlib, path):
+    h = hashlib.sha256()
+    with Path(path).open('rb') as stream:
+        for block in iter(lambda: stream.read(1 << 20), b''):
+            h.update(block)
+    return h.hexdigest()
+
+
+def small_body_v6_15_canonical(hashlib, json, value):
+    return hashlib.sha256(json.dumps(value, sort_keys=True, separators=(',', ':'),
+        allow_nan=False).encode()).hexdigest()
+
+
+def small_body_v6_16_utc(datetime):
+    return datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M:%S UTC')

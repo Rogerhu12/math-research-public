@@ -33,7 +33,7 @@ def digest(path):
 
 
 def utc():
-    return datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M:%S UTC')
+    return _routine_formulas_v4.small_body_v6_16_utc(datetime)
 
 
 def event(kind,**kwargs):
@@ -42,18 +42,7 @@ def event(kind,**kwargs):
 
 class Publisher:
     def __init__(self,repo,source_commit,request,request_path):
-        self.repo=repo
-        self.source_commit=source_commit
-        self.controller_sha=digest(__file__)
-        self.request=request
-        self.request_sha=digest(request_path)
-        self.rule_commit=request['rules_read_commit']
-        self.run_id=os.environ['GITHUB_RUN_ID']
-        self.attempt=os.environ.get('GITHUB_RUN_ATTEMPT','1')
-        self.run_url=f'https://github.com/Rogerhu12/math-research-public/actions/runs/{self.run_id}'
-        self.note=f'{TOPIC}/notes/2026-11-26-public-actions-{self.run_id}-{self.attempt}.md'
-        self.last_pull=0.
-        self.last_snapshot=None
+        return _routine_formulas_v4.small_body_v6_0_init(TOPIC, __file__, digest, os, self, repo, source_commit, request, request_path)
 
     def git(self,*args,capture=True,check=True):
         return subprocess.run(['git',*args],cwd=self.repo,check=check,
@@ -68,25 +57,7 @@ class Publisher:
 
     def write_parallel_handoff(self,status,exit_code):
         """Replace only this run slot; the primary controller retains it."""
-        handoff=self.repo/TOPIC/'HANDOFF.md'
-        text=handoff.read_text()
-        begin='<!-- visible-larger-parallel-03:start -->'
-        end='<!-- visible-larger-parallel-03:end -->'
-        if (begin in text)!=(end in text) or text.count(begin)>1 or text.count(end)>1:
-            raise RuntimeError('Malformed independent parallel run HANDOFF slot')
-        section='\n'.join([begin,
-            f'并行公开Actions03：[run {self.run_id}/{self.attempt}]({self.run_url})；[实际记录](notes/{Path(self.note).name})。阶段`{status.get("stage","not_reported")}`/{status.get("state","not_reported")}；已返{len(status.get("completed",[]))}，exit={exit_code if exit_code is not None else "未返"}。',
-            f'并行03规则核查：{utc()}，真实pull至`{self.rule_commit}`，双README无变化。',end])
-        if begin in text:
-            a=text.index(begin);b=text.index(end,a)+len(end)
-            text=text[:a]+section+text[b:]
-        else:
-            marker='\n## 当前公开Actions执行\n'
-            at=text.index(marker) if marker in text else len(text)
-            text=text[:at].rstrip()+'\n\n'+section+'\n'+text[at:]
-        if len(text.encode())>=10000:
-            raise RuntimeError('HANDOFF must be condensed before independent run publication')
-        handoff.write_text(text)
+        return _routine_formulas_v4.small_body_v6_3_write_parallel_handoff(Path, TOPIC, utc, self, status, exit_code)
 
     def publish(self,status,exit_code=None,force=False):
         return _routine_formulas_v4.publish(TOPIC, event, json, self, status, exit_code, force)

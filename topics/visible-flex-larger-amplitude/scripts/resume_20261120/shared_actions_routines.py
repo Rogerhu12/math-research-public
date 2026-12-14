@@ -88,3 +88,32 @@ def main(HISTORICAL, Path, Publisher, RULES, TOPIC, __doc__, argparse, digest, e
         raise SystemExit(code)
     if followups is not None:
         followups.run_followups(repo,work,runwork,publisher,status,request,began)
+
+
+def small_body_v6_6_sync(RULES, event, time, utc, self):
+    if self.git('cat-file','-e',self.rule_commit+'^{commit}',check=False).returncode:
+        self.git('fetch','--filter=blob:none','--depth=1','origin',self.rule_commit,capture=False)
+    p=self.git('pull','--rebase','origin','main',capture=False)
+    head=self.git('rev-parse','origin/main').stdout.strip()
+    difference=self.git('diff',self.rule_commit,head,'--',*RULES).stdout
+    if difference:
+        print(difference,flush=True)
+        raise RuntimeError('README changed: the research agent must read this exact diff before further computation/publication')
+    self.rule_commit=head
+    self.last_pull=time.monotonic()
+    event('rules_unchanged_after_real_pull',read_commit=head,time=utc())
+
+
+def small_body_v6_8_init(TOPIC, __file__, digest, os, self, repo, source_commit, request, request_path):
+    self.repo=repo
+    self.source_commit=source_commit
+    self.controller_sha=digest(__file__)
+    self.request=request
+    self.request_sha=digest(request_path)
+    self.rule_commit=request['rules_read_commit']
+    self.run_id=os.environ['GITHUB_RUN_ID']
+    self.attempt=os.environ.get('GITHUB_RUN_ATTEMPT','1')
+    self.run_url=f'https://github.com/Rogerhu12/math-research-public/actions/runs/{self.run_id}'
+    self.note=f'{TOPIC}/notes/2026-11-20-public-actions-{self.run_id}-{self.attempt}.md'
+    self.last_pull=0.
+    self.last_snapshot=None

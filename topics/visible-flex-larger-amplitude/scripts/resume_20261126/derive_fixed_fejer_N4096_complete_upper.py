@@ -21,23 +21,10 @@ def digest(data):
     return hashlib.sha256(data).hexdigest()
 
 def checked_bytes(path,record):
-    data=Path(path).read_bytes()
-    if len(data)!=record['bytes'] or digest(data)!=record['sha256']:
-        raise ValueError('Complete source bytes differ: '+str(path))
-    return data
+    return _routine_formulas_v4.small_body_v6_5_checked_bytes(Path, digest, path, record)
 
 def transform(data,hunks,reverse=False):
-    lines=data.decode('utf-8').split('\n')
-    index='new_line' if reverse else 'old_line'
-    before='new' if reverse else 'old'
-    after='old' if reverse else 'new'
-    for hunk in reversed(hunks):
-        at=hunk[index]
-        expected=hunk[before]
-        if lines[at:at+len(expected)]!=expected:
-            raise ValueError('The complete anchored source segment changed')
-        lines[at:at+len(expected)]=hunk[after]
-    return '\n'.join(lines).encode('utf-8')
+    return _routine_formulas_v4.small_body_v6_1_transform(data, hunks, reverse)
 
 def main():
     return _routine_formulas_v4.derive_fixed_fejer_N4096_complete_upper_main(Path, SPEC, __doc__, __file__, argparse, checked_bytes, digest, json, transform)

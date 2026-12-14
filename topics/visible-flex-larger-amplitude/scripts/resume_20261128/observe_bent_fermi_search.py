@@ -71,14 +71,7 @@ def publish(value, note):
 
 
 def publish_live(value,note):
-    try:
-        return publish(value,note)
-    except Exception as error:
-        if "Changed README at " in str(error):
-            raise
-        value["last_live_publication_error"]=dict(utc=timestamp(),type=type(error).__name__,message=str(error))
-        print(json.dumps(value["last_live_publication_error"],ensure_ascii=False),flush=True)
-        return False
+    return _routine_formulas_v4.small_body_v6_11_publish_live(json, publish, timestamp, value, note)
 
 
 def supervise(request_path,setup_conclusion):

@@ -33,7 +33,7 @@ def digest(path):
 
 
 def utc():
-    return datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M:%S UTC')
+    return _routine_formulas_v4.small_body_v6_16_utc(datetime)
 
 
 def event(kind,**kwargs):
@@ -42,18 +42,7 @@ def event(kind,**kwargs):
 
 class Publisher:
     def __init__(self,repo,source_commit,request,request_path):
-        self.repo=repo
-        self.source_commit=source_commit
-        self.controller_sha=digest(__file__)
-        self.request=request
-        self.request_sha=digest(request_path)
-        self.rule_commit=request['rules_read_commit']
-        self.run_id=os.environ['GITHUB_RUN_ID']
-        self.attempt=os.environ.get('GITHUB_RUN_ATTEMPT','1')
-        self.run_url=f'https://github.com/Rogerhu12/math-research-public/actions/runs/{self.run_id}'
-        self.note=f'{TOPIC}/notes/2026-11-26-public-actions-{self.run_id}-{self.attempt}.md'
-        self.last_pull=0.
-        self.last_snapshot=None
+        return _routine_formulas_v4.small_body_v6_0_init(TOPIC, __file__, digest, os, self, repo, source_commit, request, request_path)
 
     def git(self,*args,capture=True,check=True):
         return subprocess.run(['git',*args],cwd=self.repo,check=check,

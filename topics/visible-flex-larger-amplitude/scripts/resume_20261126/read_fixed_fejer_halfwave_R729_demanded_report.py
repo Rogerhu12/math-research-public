@@ -33,25 +33,15 @@ ROOT_SNAPSHOT_SCHEMA = "actual-fixed-fejer-immutable-point-current-point-snapsho
 ROOT_SNAPSHOT_KEYS = ('current_full_point_sha256', 'endpoint_root_policy', 'normal_stage_count', 'exact_normal_step_nodes', 'actual_normal_step_carriers_binary64_hex', 'common_partition_for_all_angles_and_free_points', 'per_angle_adaptive_normal_partition', 'current_cached_angle_roots', 'current_all_grid_angle_roots_available', 'current_all_grid_second_angular_jets_available', 'current_maximum_endpoint_residual', 'current_maximum_dimensionless_control_norm', 'current_maximum_physical_z_norm', 'current_maximum_gamma_axis_norm', 'current_maximum_first_angular_endpoint_residual', 'current_maximum_second_angular_endpoint_residual', 'endpoint_counts', 'actual_normal_counts', 'last_root_failure', 'normal_lift_last_summary', 'numerical_Newton_iterations_differentiated', 'complete_uniform_IFT_conditions_verified', 'complete_continuous_root_branch_certified', 'endpoint_root_error_enclosed', 'stationary_KKT_selection_used', 'continuous_horizontal_ODE_solution_claimed', 'final_implicit_J_uses_all_normal_stage_equations', 'previous_normal_frame_full_parameter_chain_retained', 'original_zero_control_target_full_parameter_chain_retained', 'implicit_control_dimension', 'normal_increment_dimension', 'implicit_dimension_per_stage', 'complete_first_angular_implicit_dimension', 'complete_second_angular_implicit_dimension', 'current_reference_calibration', 'analytic_stage_jacobian', 'analytic_normal_frame', 'detached_closure_value_reuse')
 
 def sha(path):
-    h = hashlib.sha256()
-    with Path(path).open('rb') as stream:
-        for block in iter(lambda: stream.read(1 << 20), b''):
-            h.update(block)
-    return h.hexdigest()
+    return _routine_formulas_v4.small_body_v6_10_sha(Path, hashlib, path)
 
 
 def canonical(value):
-    return hashlib.sha256(json.dumps(value, sort_keys=True, separators=(',', ':'),
-        allow_nan=False).encode()).hexdigest()
+    return _routine_formulas_v4.small_body_v6_15_canonical(hashlib, json, value)
 
 
 def load_pins(path):
-    values = [ast.literal_eval(node.value) for node in ast.parse(path.read_text()).body
-        if isinstance(node, ast.Assign) and any(isinstance(t, ast.Name) and t.id == 'SOURCE_PINS'
-            for t in node.targets)]
-    if len(values) != 1:
-        raise ValueError('One complete literal source registry is required')
-    return values[0]
+    return _routine_formulas_v4.small_body_v6_4_load_pins(ast, path)
 
 
 
@@ -86,14 +76,7 @@ def frame_reuse_binding(report,model,roles,helper_path):
 
 
 def _retained_frame_reader():
-    path=Path(__file__).with_name("fixed_fejer_R729_retained_halfwave_frame_readout.py")
-    expected="124fe3ec3778f70bc5149dbb85c419063fd09e01c1048a3e2485f3ceb825436c"
-    if sha(path)!=expected:
-        raise ValueError('Keep the complete original frame readout in its bound pure source')
-    spec=importlib.util.spec_from_file_location('_R729_retained_frame_'+expected,path)
-    module=importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(module)
-    return module
+    return _routine_formulas_v4.small_body_v6_9_retained_frame_reader(Path, __file__, importlib, sha)
 
 
 def frame_reuse_metadata(value,model,roles,binding):
