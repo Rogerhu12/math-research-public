@@ -1,7 +1,5 @@
 # The two actual CM transfers have an unavoidable first divided difference and both original off-diagonal Fermat periods are divisible by p squared
 
-*Draft for independent review before result registration.*
-
 Use the notation of [the six-period calculation](2026-12-14-six-actual-weight-two-periods-on-the-quaternion-algebra-ramified-at-the-study-prime-give-a-full-rank-matrix-for-density-one-of-the-inert-primes.md). Thus $K=\mathbf Q(\sqrt{-3})$, $\epsilon=\epsilon_K$, $q=19,37$, and $\nu$ is the cubic label of the rank-two Fermat curve. Set $w=\theta_K(\nu)$ and $\sigma=\operatorname{Ind}_K^{\mathbf Q}\nu$. At a sufficiently large inert prime $p$ write $F_b,G_c,J_e$ for the definite quaternionic inputs, with $J_e$ the cyclotomic determinant twist of $G_e$. Assume [the clean unit condition](2026-12-14-the-fixed-weight-ordinary-cotangent-at-the-two-fermat-artin-refinements-and-an-exact-fourier-coefficient-of-the-supersingular-lift.md), and take the unramified integer ring $\mathcal O$ of the selected marking, with residue field $k$. We keep the primitive vectors, three disjoint residue flags at $q$, and common tame tests at $3$ of [the absolute reference theorem](2026-12-14-an-absolute-unit-in-the-original-six-period-matrix-from-the-supersingular-residue-pairing-and-two-genuine-weight-one-eisenstein-sections.md). Write $T_{bce}$ for their quaternionic mass sum.
 
 **Theorem.** After scaling the two tame-minimal positive Lie vectors $v_1,v_2$ for $G_1,G_2$ by units, they have the same nonzero reduction $w|_Y$ on the supersingular divisor. The saturation of their span on the function lattice has basis $v_1,(v_2-v_1)/p$. Its reduction carries the nontrivial dual-number Hecke action of the first divided difference in the two-transfer theorem. In particular $T_{210}$ and $T_{220}$ are both units.
@@ -15,7 +13,7 @@ $$
  2&0&p\mathcal O&p\mathcal O
  \end{array} .                                                       \tag{1}
 $$
-The entries concern the originally selected place and are unaffected by unit changes of the primitive input on an individual line. For the surviving permutations $P_i=\prod_{c+e=i}T_{1ce}$ one obtains $P_0\in p^2\mathcal O$ and $P_1\in p^5\mathcal O$. These assertions hold separately for each fixed cubic label under its clean condition.
+The entries concern the originally selected place and are unaffected by unit changes of the primitive input on an individual line. Taking $c,e,i$ in $\mathbf Z/3\mathbf Z$, the surviving permutations $P_i=\prod_{c+e=i}T_{1ce}$ satisfy $P_0\in p^2\mathcal O$ and $P_1\in p^5\mathcal O$. These assertions hold separately for each fixed cubic label under its clean condition.
 
 ## The two tame-minimal vectors
 
