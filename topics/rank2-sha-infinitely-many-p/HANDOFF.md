@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：1550c4073506e72935ca728fd99d27464d43ba5e
+最近读过的提交：66bf72adf83f28bb112167b47eaca7ac548fa392
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留完整入口。
 
@@ -78,3 +78,7 @@ R3333 未取商核的高度下界、R3454 的真 Kronecker 商、R3939/3943 未�
 ### R3566：The specified analytic divisions of the CM neighbors equidistribute on the noncongruence cover in every original angular class
 
 由尖点指定的真实 CM 邻居解析除点，在每个原角类及有限角词下于非同余覆盖等分布；双终端的原完整加权和仍可能模 M 精确抵消。[完整证明](results/R3566-the-specified-analytic-divisions-of-the-cm-neighbors-equidistribute-on-the-noncongruence-cover-in-every-original-angular-class.md)。
+
+### R4043：Five true Frobenius traces put the entire unknown ordinary digit on one fixed logarithmic differential after explicit old-unit terms
+
+五次真实 Frobenius 推迹将原中央第三数位减去显式旧单位 Fermat 项后，整齐落在固定 (1/4)dlog(x/y²) 直线；三个2挠点的完整残数保留，标量尚需独立控制。[完整证明](results/R4043-five-true-frobenius-traces-put-the-entire-unknown-ordinary-digit-on-one-fixed-logarithmic-differential-after-explicit-old-unit-terms.md)。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4043（Five true Frobenius traces put the entire unknown ordinary digit on one fixed logarithmic differential after explicit old-unit terms）**。五次真实 Frobenius 推迹将原中央第三数位减去显式旧单位 Fermat 项后，整齐落在固定 (1/4)dlog(x/y²) 直线；三个2挠点的完整残数保留，标量尚需独立控制。[完整证明](results/R4043-five-true-frobenius-traces-put-the-entire-unknown-ordinary-digit-on-one-fixed-logarithmic-differential-after-explicit-old-unit-terms.md)。
+
 - **R3566（The specified analytic divisions of the CM neighbors equidistribute on the noncongruence cover in every original angular class）**。由尖点指定的真实 CM 邻居解析除点，在每个原角类及有限角词下于非同余覆盖等分布；双终端的原完整加权和仍可能模 M 精确抵消。[完整证明](results/R3566-the-specified-analytic-divisions-of-the-cm-neighbors-equidistribute-on-the-noncongruence-cover-in-every-original-angular-class.md)。
 
 - **R4228（No three of the five fixed rank-two Gaussian point-logarithm slopes are equivalent at any study prime）**。五条固定秩二高斯曲线的真点对数斜率在任一研究素数下每个 PGL₂(K) 轨道至多含两条；尚缺原 Kato 同时消失对这些斜率的限制。[完整证明](results/R4228-no-three-of-the-five-fixed-rank-two-gaussian-point-logarithm-slopes-are-equivalent-at-any-study-prime.md)。
