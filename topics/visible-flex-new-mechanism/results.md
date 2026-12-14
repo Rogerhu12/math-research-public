@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [投影两切线排除过半盘任意同度量补盘](results/R940-a-short-projected-tangent-path-excludes-every-isometric-complement-of-the-majority-disk.md)。只用初弦>1.779及末两切平面，真管即迫末内距<1.750，连共同 1% 误也排除。
 - [A majority-area exact moving disk with one full saddle boundary](results/R940-one-exact-moving-disk-covers-more-than-half-the-initial-thick-sphere-and-ends-inside-a-negative-curvature-annulus.md).
 
 - [任意小鞍片上的有限 Codazzi 校正](results/R940-finite-codazzi-tests-on-entire-exact-gauss-paths-by-a-small-saddle-patch.md)。整时逐点 Gauss 场可在小鞍片消足够小的相容有限行缺陷，准许导数降秩。近端插值可取时间解析。常数依赖行数。
