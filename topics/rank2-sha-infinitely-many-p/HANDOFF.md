@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：6b29f3f267da65507933bada59174aad2257ff26
+最近读过的提交：91b791c415155000c3f74995e9618eda590f9c15
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -32,12 +32,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 数学计算只用公开仓库 Actions。环境可用时至少每小时实际 pull，逐次比较两 README，只读差异；每条结论独立推送，非快进即 pull --rebase 重推。当前终端再次离线，继续证明并用可用集成按最新头快进保存小文本；API核对不称实际pull。既有只读源同步workflow已增每小时触发，远程只读实际pull已成功，本地终端仍离线。最近读过的提交只记首行。
 
-
 ## 新增数学结论
-
-### R4567：Uniform external denominators on an entire fixed CM torsion tower for rational approximants to the original inert Fermat differential
-
-将R4551实际有理近似的全部移动Hasse极，模p^h改到固定E[p+1]非零扭点：k=2(p+1)(H−1+ceil(H/(p²−1)))+h，U=k((p+1)²−1)，以ψ_(p+1)^k清极并在L(UO)真整基重构，g=P/ψ^k与原f同精度。选Z[E4,E6]整Hasse升举除掉Bernoulli外分母；原谐和theta所有真cusp系数由加权Poisson无阶乘控制。对整条固定a-分点塔，所有g(T)共用D=C_q^(U+(p²−1)L+H+1)p(p²−1)lcm(1,…,H)(p+1)^k，外素指数与塔层无关；包含v|(p+1)的divisionpoly垂直内容及固定旧坏处。Green乘法恒等式使分子原点极与ψ精确抵消，全部复共轭界O_q(Ulogp+(p²−1)LlogU+H+kjlogℓ)。结合4563给真实原导数读数的完整外高度；预算仍大于研究位精度，未推出非零。[完整证明](results/R4567-uniform-external-denominators-on-an-entire-fixed-cm-torsion-tower-for-rational-approximants-to-the-original-inert-fermat-differential.md)。
 
 ### R4571：One fixed positive beta functional on the unit disc recovers the entire inert Fermat derivative and its first digit is a three-isogeny difference on one Frobenius line
 
@@ -46,3 +41,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R3750：A fixed pair of non-Eisenstein Artin inputs gives a unit diagonal logarithm in the very same passive sign-minus CM motive
 
 固定非自共轭二次C（范数57或37）给两非Eisenstein Artin腿；原passive f′及固定二扭的中心非零由Cremona确切modular-symbol L/Ω=1认证，Ichino与局部三线型给固定tame测试及c₀≠0。真norm theta的Shimizu实现强制四元数只歧3∞，固定旧范数cn₀的g_p对完整p树重标保父映射；实际Brandt投影及全原壳给B_ref(0)=−(p+1)c₀单位。故全部充分大p≡−1 mod固定L、6|m且p+1|2m，实际BSV对角除N^(2m−1)(2m−1)!的对数为单位。Kato/Greenberg消其余三分量，余下恰原active-marked的同一个passive bare Dη(Dbar/D)^(2m)。最小m=(p+1)/2参考vZ=1、原vZ≥2；两完整非Eisenstein Artin块的全局类同样可除p降到(2,p,p)。各用自己的真modular dual test；尚须同一饱和低维整格及log标度比较，未称参考类本原或原B′非零。[完整证明](results/R3750-a-fixed-pair-of-non-eisenstein-artin-inputs-gives-a-unit-diagonal-logarithm-in-the-very-same-passive-sign-minus-cm-motive.md)。
+
+### R3754：Two mixed Artin diagonals remove every moving period from an exact four-class index on one saturated CM Selmer line
+
+用原两高腿X_o=C,Y_o=Cbar^c与固定二次R的四配对，算术目标F_ij=η/(X_iY_j)^c，使全部低位同为Dη(Dbar/D)^d。两mixed的四固定中心η,1,ηχ,χ全非零（新增两Cremona exact L/Ω=1），局部根号及真Brandt壳给三参考归一BSV读数单位。d=(p+1)n,n≡1 mod(p−1)时，以固定权一删项的Petersson伴随、A^jΘ与逐个旧同源的度因子，证明移动高权primitive/Dirichlet twisting双向整且单位回送；不把depleted格当new格。八条CM单腿先整分裂后取低坐标，保全部BSV二项系数；权2反Hodge测试由η配ω=1及固定CM同源给相同赋值。四真global类落同一饱和compact BK线，指数严格满足v Bν(γ^d−1)=I_oo+I_rr−I_or−I_ro，所有移动单腿周期、共同log及阶乘消净；n=p^j时斜率为原消失阶。未从同一目标线臆推2×2系数秩一，仍缺该真实四类指数上界。[完整证明](results/R3754-two-mixed-artin-diagonals-remove-every-moving-period-from-an-exact-four-class-index-on-one-saturated-cm-selmer-line.md)。
