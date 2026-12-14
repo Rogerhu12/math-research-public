@@ -72,3 +72,5 @@ $$
     =3n^2+o(n^2).
 $$
 This proves the lower bound. For each nonzero $H_m$ its scaled numerator has logarithm $O_s(m^2+1)$ by the same proof, so the short-window cofactor-exception bound $O_s(L^2/X)$ from the single-row calculation applies here too.
+
+The auxiliary square in (4) already contributes $4d$ at every tested prime after stripping. Its positive integer size alone gives $\log I_n\ge(6+o(1))n^2$ without a central hypothesis. On the unbounded subsequence $H_n\ne0$ the first square alone after the same stripping is a positive integer retaining the native lower bound $(3+o(1))n^2$ under the order-four hypothesis. Any strict upper comparison must use this unpadded integer or a different arithmetic comparison.
