@@ -123,3 +123,32 @@ There are 19266 coefficients. Use 960 angular intervals and four meridian points
 | retained.npz | 0b3d2c287d828b057db7ffde20e58e2ac0bc202d1cb9674f22f2430170f64cbe |
 | retested.npz | a300f19a01844c5623920f568ac048f2570170bc40bb562779acca11f0870110 |
 | Tables | f765067073bcdb8163a879aea3de318f901b642a633c5ed1b135ef5386f73632 |
+
+## A nested physical graph with all radial knots and 80 angular spans
+
+[Script](../scripts/r940_prolong_the_same_fixed_metric_graphs_to_every_radial_knot_and_eighty_angular_spans.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/09deddf43326468f8108bd6972b78e4ebf3c8708/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 09deddf43326468f8108bd6972b78e4ebf3c8708, [run 49313740430](https://github.com/Rogerhu12/math-research-public/actions/runs/49313740430), job 151737970579. Start from the radial eight-site graphs in archive 16765205966 above. Retain the material basis and prolong the physical graphs by radial and angular collocation in the nested cubic space, checking the collocation residual below $10^{-11}$. There are 23581 coefficients per pose. Train on the same $8\times960$ grid and redetermine the spatially active rows in four groups. Use the single trained area correction of each pose unchanged on all tests. The 0 and 60 inputs remain the prolonged graphs. At clock 0 all proposed training errors exceed 70.83199 ppm. At clock 60 the last full proposal would have reached 53.9731 ppm on the training grid but has slope .0020891. The shortened proposal still exceeds .001778 in slope. Both are rejected by the merit test. The highest retained independent error is 76.0179 ppm at clock 30 and a different latitude from the two-grid calculation. The listed focal margins are positive. No uniform decrease follows.
+
+| Clock | Angles | Radial sites | ppm | $v$ | $\phi$ | Focal margin | Movement | Slope |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 720 | 5 | 75.15863 | 0.9376000 | 0.1025381 | 0.0001595 | 0.00002220 | 0.00068356 |
+| 30 | 720 | 5 | 74.76915 | 0.4256600 | 1.1366457 | 0.0003791 | 0.00003310 | 0.00095289 |
+| 35 | 720 | 5 | 73.58437 | 0.2855400 | 0.9861110 | 0.0006047 | 0.00003334 | 0.00094061 |
+| 54.5 | 720 | 5 | 66.58455 | 0.2855400 | 0.8661196 | 0.0079624 | 0.00005049 | 0.00139260 |
+| 60 | 720 | 5 | 63.71275 | 0.2855400 | 0.8661196 | 0.0103226 | 0.00005249 | 0.00146825 |
+| 0 | 1200 | 7 | 72.21675 | 0.3702357 | 0.0615229 | 0.0001607 | 0.00002221 | 0.00068357 |
+| 30 | 1200 | 7 | 76.01791 | 0.3757886 | 1.5446164 | 0.0003483 | 0.00003311 | 0.00095382 |
+| 35 | 1200 | 7 | 74.17206 | 0.0020000 | 0.0759218 | 0.0005336 | 0.00003334 | 0.00094466 |
+| 54.5 | 1200 | 7 | 60.91023 | 0.2869000 | 0.8665560 | 0.0079617 | 0.00005050 | 0.00139241 |
+| 60 | 1200 | 7 | 61.23674 | 0.1256714 | 1.0642145 | 0.0102627 | 0.00005259 | 0.00147785 |
+| 0 | 1440 | 6 | 72.45340 | 0.1246333 | 0.7832165 | 0.0001590 | 0.00002221 | 0.00068357 |
+| 30 | 1440 | 6 | 73.45636 | 0.2704667 | 0.6283185 | 0.0003564 | 0.00003311 | 0.00095392 |
+| 35 | 1440 | 6 | 74.40219 | 0.0057500 | 0.1690788 | 0.0005871 | 0.00003334 | 0.00094410 |
+| 54.5 | 1440 | 6 | 66.65567 | 0.2863333 | 0.8661196 | 0.0079620 | 0.00005049 | 0.00138350 |
+| 60 | 1440 | 6 | 62.61428 | 0.2863333 | 0.8661196 | 0.0102089 | 0.00005254 | 0.00147537 |
+
+| Object | SHA-256 |
+|---|---|
+| Archive 16767872187 | 77e30abd33346f6dbee99557e3966a9e2edb3d841ce8bc8967d3874a5de1fa43 |
+| retained.npz | 13198b7c3fc409a6c07e5929c531c5c1b0844455305687b77f8b0d426c3a0203 |
+| retested.npz | 132fc195cf401d705ba885932065720ea48e94bbfc071b6005306edc73af9752 |
+| Tables | dbcf0581d112e8f9e7e025804f5d3dcdf03ce7f822f61e92c8621217af8f5b21 |
