@@ -66,3 +66,5 @@
 
 2026-12-14 21:09 UTC：固定原570均值g和14783位置空间，新的可分离真六喷将640×9检查网纳入约束，四维Lorentz投影与全圆协变分离替代标量曲率近似。新800×11网另验；已知初值不合预设焦门，单列恢复阶段，不预记成功。
 - 2026-12-14 21:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [整开平直镜网](results/R940-a-flat-open-grid-on-one-thick-macro-motion-with-all-six-axis-feet-preserved.md)。定量端角压直到等长同轴脚，横向双矩配平，真两号管及宏幅保持；统一正宽开网与任选实姿H严格同度量。数值实例以前驱镜校准为条件，整盘待解。
+
+- 2026-12-14 21:11:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 按全奇次付价同时复算五个尺度对旧打印值的 1e−12 余量及整 71 半链接的面积跨度，以原生几何乘积档作输入，原弧表一律不用。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
