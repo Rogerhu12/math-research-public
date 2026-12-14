@@ -93,3 +93,5 @@
 - [R3594](results/R3594-accurate-arc-on-the-closer-sphere.md) R3526 初面最后三级整球过 [.622,5/8]，十三姿及十一降保持，该弧真降 >.18276 ppb。
 
 - [R3456](results/R3456-through-the-knot-187-contact.md) R2151 原球 393 钟全程 1.0140584<M<1.022117901，任意正步 s 真降 >.0000811s ppb。
+
+- [R3598](results/R3598-flat-contacts-at-mirrors.md) R3586 的零高度平坦闭集允许接触镜面和顶点，不加方向覆盖条件。

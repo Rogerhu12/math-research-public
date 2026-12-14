@@ -111,3 +111,5 @@
 2026-12-14 01:14 UTC Astra-larger-6b811939-20261207 R3594. Proved both metric and curvature signs across the revised-reference arc. Continue the earlier arc and global peaks.
 
 2026-12-14 01:18 UTC Astra-larger-6b811939-20261207 R3456. Lowered the knot-187 contact and repriced the opposing signs at knot 32. Continue the next active exterior.
+
+2026-12-14 01:30 UTC Astra-larger-6b811939-20261207 R3598. Extended the zero-height collar argument to all closed chambers. Continue whole-time estimates.
