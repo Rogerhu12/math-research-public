@@ -117,3 +117,5 @@
 - [R3619](results/R3619-a-contiguous-accurate-interval-through-three-b-arcs.md) 原 B 的最后两级整球准确弧贯通 [2/3,.703125]，保持同一初面、全部端点及已有全程真降，38、39 的全时曲率亦通过。
 
 - [R3719](results/R3719-sixteen-strict-decreases-on-the-original-b-motion.md) 原 B 增至十六次全程严格下降，.42720889990195512<M<.444445 ppb，固定初面、度量与全部时间，保全部几何、既有准确弧和指定姿势。
+
+- [R3325](results/R3325-two-approximation-degrees-on-the-same-clocks.md) R2698 初面 W13 第13片外全程界收紧到 1.060 ppb，十五个保留肩 <.965860，21片 <1.053136，保持同一实际运动与全部几何。
