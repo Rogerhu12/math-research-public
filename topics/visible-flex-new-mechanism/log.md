@@ -323,3 +323,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 16:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [双网第一组2448对](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md#whole-sector-check-of-the-first-two-grid-table)。49323463761/J151772800678，2444对74.75、两对75、另(37,50)与(96,71)到75.25，672612叶无余。
 
 - B由40-span真中姿得到全时全材面积Jacobian≥1的实际厚球。真中姿仍为靶，整谱<316.050 ppm、初径<2.986696、全时管≥.298749，同刻材>.30014初径且像正。[证明](results/R940-the-full-physical-motion-has-separated-opposite-spectral-peaks-against-its-actual-middle-metric.md#a-closed-motion-with-pointwise-area-expansion-at-its-true-middle-metric)。
+
+- 2026-12-14 16:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [扩带实285](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md#enlarged-high-resolution-belt-and-the-separate-focal-constraints)。49321187953/J151764628899，扩带6步，独网1200×12×16为75.077933，焦.99873746，未换入全真区间母表。
