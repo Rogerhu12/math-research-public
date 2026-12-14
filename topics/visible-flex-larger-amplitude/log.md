@@ -317,3 +317,5 @@
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3840. Derive the actual normal and second-form comparison for mixed fields, then prove simultaneous difference smoothing with one common initial metric.
 
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R4047. Specify exact slow and fast packet fields, symmetry and support, and certify their complete derivative bounds while leaving metric and signed curvature as separate requirements.
+
+2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R4051. Enclose both signed curvature forms of the material packet at every spatial point, time and phase, including the carrier comparison.

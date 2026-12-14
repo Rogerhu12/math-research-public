@@ -275,3 +275,5 @@
 - [R3840](results/R3840-simultaneous-smoothing-of-material-and-normal-fields.md) 统一有限列的同初面平滑实现，明确协变Hessian、有号曲率误差、接缝和全程C²连续性。
 
 - [R4047](results/R4047-a-complete-material-wave-packet-on-the-central-arc.md) 同一X参考上明确36弧的唯一物质相位与慢快场，端点归零，全部场导数与支撑条件已验证。
+
+- [R4051](results/R4051-signed-curvature-through-the-entire-material-wave.md) 36整肩、全部时钟及快相位的有号曲率余量>.0122I，适用于实际相位。

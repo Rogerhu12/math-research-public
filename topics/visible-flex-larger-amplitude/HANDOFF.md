@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 226cedda5c3cc18a09b96669fb12dc0b8075884f
+Latest README comparison: 91ca97e305938a0466d35a081a7c6c1e89ede6ef
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -22,4 +22,4 @@ Latest README comparison: 226cedda5c3cc18a09b96669fb12dc0b8075884f
 
 ## 最近结论
 
-[R4047](results/R4047-a-complete-material-wave-packet-on-the-central-arc.md) 同一X参考上明确36弧的唯一物质相位与慢快场，端点归零，全部场导数与支撑条件已验证。
+[R4051](results/R4051-signed-curvature-through-the-entire-material-wave.md) 36整肩、全部时钟及快相位的有号曲率余量>.0122I，适用于实际相位。
