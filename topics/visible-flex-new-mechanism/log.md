@@ -336,3 +336,5 @@
 - 2026-12-14 13:07:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md) 已启动第9闭球求解，腰C²、正则极和真弦线性约束内置；先校正实际误差再增弦。[同g精化记录](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 最佳实际约.00004316 ppm，此后加密和cofactor未再降；自由g三剖面.042为.91394 ppm、九剖面.041为.45869 ppm，真弦.072实际.25910 ppm正在向.073续；宏幅及真换像仍缺，整族界见C节。
 
 - 2026-12-14 13:08:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [支撑正局部极小的内时须有面积驻片](results/R940-interior-times-need-stationary-area-on-an-open-patch-to-support-a-positive-physical-optimum.md)。同下空间假设，内时面积元导数无整片零则可全删；若只剩两解析球姿，可保首姿严格下降。 续全域位置和曲率。
+
+- 2026-12-14 13:08:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。九真姿由旧实际法线样条作C²移位方向，独网法向点乘>.99850、位<.00003217、斜<.000818，物理83以内，仍差整时。

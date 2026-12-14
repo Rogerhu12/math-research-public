@@ -455,3 +455,21 @@ At the finer resolution the absolute graph slope is below .000970, the physical 
 | quarter-interior.npz | 16cf664b47df1e58d266de9fb1d26fc4e7bd5f01694d8a5889398518d7cb0811 |
 | Training retest | 238dcf1c5ef14719f5bae9c928ef4e0414845442357dcf59392246b3c8102e12 |
 | Independent retest | b7317117485bf13941be0dc21b6b011aad99598e297c1b056996ff10ae35fe35 |
+
+## Independent graph in a smooth interpolant of each actual normal
+
+[Program](../scripts/r940_a_smooth_normal_direction_for_the_full_interior_graph_and_both_material_coordinates.py) at 26bb28bd21bcd5442cc972b11a3a2184ccf806d1, [run 49290767743](https://github.com/Rogerhu12/math-research-public/actions/runs/49290767743), job 151657314391. On each calibrated surface sample its actual oriented unit normals at the 102 by 240 original cells' knots, with the limiting pole value, and interpolate each component by a bicubic spline $V$. The physical displacement is $sV$ with a scalar cubic spline $s$ on all 102 radial spans and 80 angular intervals. Cut out the first even radial control and the first and last four angular controls. All derivative rows use actual derivatives of $sV$ through order two. The linearized area projection and the nonlinear area adjustment are unchanged in form. The new direction goes into both operations and the two signed curvature tests. Use 23381 coefficients per pose counting both material coordinates.
+
+| Angular divisions | Radial labels per span | Zero step ppm | Half step ppm | Full step ppm | Full minimum focal margin at .29871 |
+|---:|---:|---:|---:|---:|---:|
+| 480 | 4 | 144.020 | 100.592 | 68.6457 | .00012745 |
+| 960 | 6 | 144.020 | 101.357 | 82.7676 | .00008251 |
+
+On the finer grid the absolute dot product of the spline direction and the unit normal exceeds .99850, the graph differential norm is below .000818, the physical shift is below .00003217 and the absolute first variation of area is below $3.046\cdot10^{-9}$. The peak with the fitted center interpolation occurs at time 45 near $(.173167,.880300)$. The conditioning of the direction has improved but the spectral retest still differs from the training value by over 14 ppm. All values here are sample diagnostics.
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16754686176 | 53ed38d0867e5f64938c555a0158c691e0c73a5d8c69bfbb355e7552623a423a |
+| normal-interior.npz | 36df1ba0e88844fcab7282997d36da8205e507c87bb7f3d786c77fe39d6571e9 |
+| Training retest | d5d72f30159a903d00267fe1d01e55e693e93376cb7525ec92351ab4b3fd936f |
+| Independent retest | 93b634b47c43a4d7bdb402735a72e37033fbb46272078b8890145dea9b7e5d14 |
