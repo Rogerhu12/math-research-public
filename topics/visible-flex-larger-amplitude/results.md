@@ -409,3 +409,5 @@
 - [R4283](results/R4283-physical-primitives-and-an-integrable-phase-for-r4275.md) R4275的真实切向原函数显式闭合，并给共同材料相位的可积构造、非单位梯度尺度及其他钟相位误差。
 
 - [R4291](results/R4291-opposite-travelling-modes-with-the-same-transverse-period.md) 相反Floquet行波的双振幅可独立调两能量；按准周期均值和非共振间隔给原函数、全相位曲率与双相位闭合。
+
+- [R4303](results/R4303-transporting-the-opposite-phases-along-a-geodesic-strip.md) 沿固定材料测地线条带运输双相位，显式计入Codazzi缺陷、固定行列式偏差及全部钟的相位行误差。
