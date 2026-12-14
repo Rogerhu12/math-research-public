@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：241a7eafb595fb1e919c00ba2befce8baed76636。
+最近已读公开根与本题 README 的提交：3c5c2cd3b915d61446779b1844c33124a4df49eb。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -30,7 +30,9 @@
 
 ## D cap　整闭球实位移
 
-[实像全保仅角改标后真全时<76.3 ppm](results/R940-one-angular-coordinate-change-keeps-every-image-and-beats-the-76-36529-material-bound.md)。16831d1旧材价>76.3652913，首半35、36同一角移，保达距≥.298749及两标。 [真三应变](scripts/r940_recover_three_physical_strains_on_the_only_remaining_pair_and_recheck_the_tube.py)实过76.3，续[加大步长](scripts/r940_increase_the_accepted_three_component_position_step_towards_seventy_six_on_its_whole_support.py)与[逐次再求](scripts/r940_simultaneous_local_recovery_of_all_three_physical_strains_on_both_sides_of_the_next_cluster.py)。
+[真实三应变拟合的有限位移步](results/R940-a-physical-displacement-fitted-to-all-three-strains-on-the-high-rectangle.md)。五项二次喷共45变量，步长.002改三姿，旧标>76.3652913→全时<76.3 ppm，双管及两标俱保。 续真实材料与物理位置联算。
+
+[实像全保仅角改标后真全时<76.3 ppm](results/R940-one-angular-coordinate-change-keeps-every-image-and-beats-the-76-36529-material-bound.md)。16831d1旧材价>76.3652913，首半35、36同一角移，保达距≥.298749及两标。 续[加大步长](scripts/r940_increase_the_accepted_three_component_position_step_towards_seventy_six_on_its_whole_support.py)与[逐次再求](scripts/r940_simultaneous_local_recovery_of_all_three_physical_strains_on_both_sides_of_the_next_cluster.py)。
 
 [实物76.3高区任意应变可由真位置一变逼近](results/R940-every-first-order-metric-change-on-the-remaining-76-3-region-is-available-by-physical-perturbation.md)。七改角径版整峰二矩形、142链接皆非特征，故最优价可保首姿严格下降，未定步长。 原四十区间版同证，78.13867 ppm上仅110格内三小方。
 
@@ -45,10 +47,6 @@
 [原四十真物纯径改标过77.25 ppm](results/R940-the-original-forty-span-images-below-77-25-ppm-by-moving-only-the-radial-material-coordinate.md)。实像、镜与端点不动，保管≥.298749、材>.30018D及像正。 保弧面积九姿独网83.116。补极后同靶九姿独网77.455，补至143姿网峰269.893、焦越界，续[固定靶复解](scripts/r940_correct_the_actual_omitted_poses_against_the_same_frozen_hermite_tensor_and_both_curvatures.py)。平滑法向九姿独网82.768。
 
 [全域等面积且三镜同张量真闭球](results/R940-a-whole-sphere-with-exact-area-everywhere-and-the-entire-metric-on-three-closed-mirrors.md)。同一光滑靶全时面积元处处相同、镜网上全谱零，D<2.986623、管≥.298686>.100007D、同刻材>.30014D及像正。余盘剪切未过。 续盘内实校。
-
-[一标量十次几何的整球坐标](results/R940-a-single-transverse-scalar-with-degree-ten-geometry-for-the-entire-nearby-thick-sphere.md)。母物沿 LX 直伸，图域全包 .002076 管，带各向支撑的邻姿均唯一成图。两阶喷十次矩阵给真整管，逆材料标签测全部谱。
-
-[真法图和双材料改标整球检验](results/R940-normal-height-and-material-diffeomorphism-tests-on-the-actual-thick-forty-span-motion.md)。四十区间母物可开法高.0049、斜率.010、端高.000155，给两号焦门和同g严谱则可磨光到真整管>.100002D、材>.30004D及像正。固定改标后有凸充分式。
 
 [逐点消法移和必要切向导](results/R940-four-normal-orthogonal-stresses-and-the-required-tangential-change-on-the-forty-span-motion.md)。原物纯法一变>75.24438。第45结点修补物143姿联标，独网Taylor价77.191→76.655。重取全标签四轮，四分时独测75.881。285姿八分时独测75.903。双材图四档未降。[双材料坐标](notes/R940-local-physical-pulses-and-the-reusable-affine-cell-ceilings.md#double-material-coordinates-after-the-ambient-cubic)首轮实退零。
 

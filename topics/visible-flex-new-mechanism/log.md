@@ -418,3 +418,5 @@
 
 - 2026-12-14 13:42:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。49298878897全域通过，拟合真实三应变一步后54格谱<76.3、9332叶几何过关，续加大步长严验76。
 - 2026-12-14 13:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [跨120中央角实改](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md)。49293291819 末两组覆盖外域(110,58)及(119,66)，60对76与管全过，首姿变<7e−8；弃新55。
+
+- 2026-12-14 13:43:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [真实三应变拟合的有限位移步](results/R940-a-physical-displacement-fitted-to-all-three-strains-on-the-high-rectangle.md)。五项二次喷共45变量，步长.002改三姿，旧标>76.3652913→全时<76.3 ppm，双管及两标俱保。 续全域位置和曲率。
