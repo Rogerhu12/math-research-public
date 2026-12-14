@@ -1,4 +1,4 @@
-name: Measure the direct quartic trace and the true cap interiors on their common material sites
+name: Reconstruct the direct quartic trace and the true cap interiors on their common material sites
 on:
   push:
     paths:

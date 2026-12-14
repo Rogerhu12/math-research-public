@@ -454,7 +454,7 @@ def paired_targets(D,travel,n=16):
   a,b,c=X
   m=(1./np.sqrt(a),-b/np.sqrt(a*(a*c-b*b)),np.sqrt(a/(a*c-b*b)))
   q,v,r=m
-  e,f,g=G
+  e,f,g=G.transpose(1,0,2,3)
   P=np.stack([q*q*e-1.,np.sqrt(2.)*q*(v*e+r*f),v*v*e+2*v*r*f+r*r*g-1.])
   d=normop(P)
   if k==n-1:D.target=float(np.max(d)*1.e6);break
