@@ -9,3 +9,4 @@
 - 2026-12-14 20:41:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 恢复74.9 ppm及.299管的整族，在剩余三对和24对邻格上联解新位置，核全时曲率和两号谱。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
 
 - 2026-12-14 20:43:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 取原71的594纳单位镜对称场，保留场导数中的法向内积小量并在整条桥上验谱、主率、全支撑前后时余量。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
+- 2026-12-14 20:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_the_order_of_overlapping_mirror_windows_on_the_quartic_motion_and_its_induced_comparison.py)。真H及十一补原位置，三镜全弦及允许重叠的双端有序短弦，检查需要改变的实际位置。

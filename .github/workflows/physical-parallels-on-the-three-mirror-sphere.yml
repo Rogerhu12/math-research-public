@@ -1,8 +1,8 @@
-name: Remeasure a third physical grid against the same realized metric
+name: Scan ordered overlapping chords in all three mirrors of the realized comparison
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_a_third_cartesian_refinement_on_six_identical_clock_slices_of_the_induced_target.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_the_order_of_overlapping_mirror_windows_on_the_quartic_motion_and_its_induced_comparison.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -58,7 +58,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_a_third_cartesian_refinement_on_six_identical_clock_slices_of_the_induced_target.py
+            /topics/visible-flex-new-mechanism/scripts/r940_the_order_of_overlapping_mirror_windows_on_the_quartic_motion_and_its_induced_comparison.py
             /topics/visible-flex-new-mechanism/scripts/r940_fix_the_log_determinant_center_of_the_quarter_clocks_on_the_eleven_region_quartic_motion.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
@@ -187,26 +187,17 @@ jobs:
           echo 'b9763598efb4ccfcac010cfd2645307a6b3a051b795b00fa90bc0cf040a66467  seed.zip' | sha256sum -c -
           unzip -p seed.zip 'target-surface.npz' > target-surface.npz
           echo 'ead5c62fe0d8f9b052c647f18f7849b5b701035d3f17cae8f0d5b81dcb6b98e6  target-surface.npz' | sha256sum -c -
-          for delay in 0 10 30 90; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16805309557/zip" > seed.zip; then break; fi
-          done
-          echo '326182204a6db2c42ed1791f309f9535d67c71ec54b9306e4cdb48a086dc025f  seed.zip' | sha256sum -c -
-          unzip -p seed.zip 'level-0.npz' > level-0.npz
-          echo '61e2c962eb4d55fdf5d2d97edf2bf0535153836f32f392b72b609db295d27804  level-0.npz' | sha256sum -c -
-          unzip -p seed.zip 'level-1.npz' > level-1.npz
-          echo '313ceae2ac4d4f2b0c1b1c0c6981607ec018edaaa39dfd214813bdb7fc6495b2  level-1.npz' | sha256sum -c -
-      - name: Separate the third level and measure independent angle and radius grids
+      - name: Measure the middle comparison and all physical mirror chords
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           export PYTHONPATH=$PWD/projection/topics/visible-flex-new-mechanism/scripts:$PWD/topics/visible-flex-new-mechanism/scripts
-          program=active/topics/visible-flex-new-mechanism/scripts/r940_a_third_cartesian_refinement_on_six_identical_clock_slices_of_the_induced_target.py
+          program=active/topics/visible-flex-new-mechanism/scripts/r940_the_order_of_overlapping_mirror_windows_on_the_quartic_motion_and_its_induced_comparison.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 960 8 6 51. 160
+          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 3840 96 4
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: third-physical-increment
-          path: refined-times.npz
+          name: ordered-mirror-windows
+          path: windows.json
           retention-days: 14
           if-no-files-found: error
