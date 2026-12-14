@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 0e09b80249e948494028c3bcc7f505f41cefb4a3
+Latest README comparison: eb5290f98e6f47d924dcb845db560028ab74d883
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -21,3 +21,5 @@ Latest README comparison: 0e09b80249e948494028c3bcc7f505f41cefb4a3
 [R3608](results/R3608-keep-the-full-pressure-increment-through-the-terminal-arc.md) 保同一完整压力初面，去掉第 61 钟的冻结返程；剩余 20 径条的局部扰动严格过曲率界，全程上界仍 <311 ppb，厚度与可见位移保持。
 
 [R3369](results/R3369-cancel-chord-variance-in-both-material-charts.md) 两图共同场严格消去弦方差，全部 2287 格正负 Gram 通过，左接弦 <.52、全程 <1.19 ppb；保全部准确弧、厚度及位移，每一正步 s 比 R3353 真降 >.14384813s。
+
+[R3377](results/R3377-clock-radial-and-angular-refinement-on-the-central-shoulder.md) 中央肩部同一物面三向细网格全包围：完整13 <1.371323，保留中央段 <1.039705 ppb；只改证明上界，不计真实下降。

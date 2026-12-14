@@ -169,3 +169,5 @@
 - [R3608](results/R3608-keep-the-full-pressure-increment-through-the-terminal-arc.md) 保同一完整压力初面，去掉第 61 钟的冻结返程；剩余 20 径条的局部扰动严格过曲率界，全程上界仍 <311 ppb，厚度与可见位移保持。
 
 - [R3369](results/R3369-cancel-chord-variance-in-both-material-charts.md) 两图共同场严格消去弦方差，全部 2287 格正负 Gram 通过，左接弦 <.52、全程 <1.19 ppb；保全部准确弧、厚度及位移，每一正步 s 比 R3353 真降 >.14384813s。
+
+- [R3377](results/R3377-clock-radial-and-angular-refinement-on-the-central-shoulder.md) 中央肩部同一物面三向细网格全包围：完整13 <1.371323，保留中央段 <1.039705 ppb；只改证明上界，不计真实下降。
