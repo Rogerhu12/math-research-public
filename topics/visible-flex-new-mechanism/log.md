@@ -290,3 +290,4 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 11:17:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。实际高角尾导补回全余项后，原(.46,180)半步峰从1811.10到384.34 ppm，较低一组369.02。
 
 - 2026-12-14 11:17:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。四边配准接保高角余项的实际面积原函数，比较四档边界延拓。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+- 2026-12-14 11:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [十六段逐点自由靶](notes/R940-moving-the-thirty-three-physical-nodes-and-recovering-the-common-comparison-on-the-entire-sphere.md)。原生 49273325872，两时半差采样 255.216 ppm 位于第2、7段；十七分点恢复比较 255.276 ppm。
