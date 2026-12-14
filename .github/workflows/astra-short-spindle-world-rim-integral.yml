@@ -1,0 +1,24 @@
+name: Enclose both world Stokes boundary integrals on the exact spindle rim
+on:
+  push:
+    paths:
+      - '.github/workflows/astra-short-spindle-world-rim-integral.yml'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_enclose_the_two_registered_boundary_stokes_integrals_of_the_actual_short_spindles.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  solve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip install -q python-flint
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_enclose_the_two_registered_boundary_stokes_integrals_of_the_actual_short_spindles.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: short-stokes-boundary
+          path: 'short-stokes-boundary.json'
