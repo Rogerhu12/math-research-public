@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：769a0b968f796c5e14ebdc44b7021b52315237cc
+最近读过的提交：16a13d151f2cbe715b1f53d909deaf3ba57c594e
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）；有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留完整入口。
 
@@ -53,9 +53,6 @@ R3880–3892 的 Kato 整格、R4112 共同参考、旧七幂塔与 Heegner 入�
 数学计算只用公开仓库 Actions。每次推送前实际 pull 并核根与课题 README，至少每小时一次；有变只读差异，记录上方提交。每条结论单独立即推送；非快进立即 pull --rebase 再推。环境失效用仍可用连接继续，恢复后补实际拉取。本轮 07:54 UTC 已恢复浅部分克隆并实际拉取检查，规则未变，随后运行环境再次断线；仍用可用连接逐条提交，恢复后补实际 pull。脚本与压缩恢复记录保留在本会话工作目录，临时克隆位于 /tmp。不要动其他会话文件。
 
 ## 新增数学结论
-### R4059：The first global division of the actual old Eisenstein vector and a nonzero fixed Cartier image on the original CM curve
-
-原旧 Eisenstein 向量可在固定仿射曲线的整完成中作第一次全局整除，真 Cartier 输出恒为 −xω；旧权的下一数位仍须非消失。[完整证明](results/R4059-the-first-global-division-of-the-actual-old-eisenstein-vector-and-a-nonzero-fixed-cartier-image-on-the-original-cm-curve.md)。
 
 ### R3578：Private exterior prime divisors with exact exponent 576 for both native norm-one Fermat products at the same positive proportion of study primes
 
@@ -84,3 +81,7 @@ R3880–3892 的 Kato 整格、R4112 共同参考、旧七幂塔与 Heegner 入�
 ### R4067：The entire original ordinary second derivative is one fixed old functional of a global integral vector with a finite algebraic approximation at every precision
 
 整个原二导等于固定旧权对全局整谱向量的真读取，并有逐旧点及全仿射一致的有限正权代数逼近；最高极非零不排除旧权相消。[完整证明](results/R4067-the-entire-original-ordinary-second-derivative-is-one-fixed-old-functional-of-a-global-integral-vector-with-a-finite-algebraic-approximation-at-every-precision.md)。
+
+### R4071：A residue autocorrelation of the actual first spectral derivative gives the entire old vector and removes the Frobenius power from every native digit
+
+实际首谱导的同盘留数自配对读取整个原二导；用完成 Laurent 环证明连续交换，模 p 每个旧读数的全部 Frobenius 幂项严格消失。[完整证明](results/R4071-a-residue-autocorrelation-of-the-actual-first-spectral-derivative-gives-the-entire-old-vector-and-removes-the-frobenius-power-from-every-native-digit.md)。
