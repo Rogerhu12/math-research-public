@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：0444239a1adaed4aebddaea94b64b490a7dfd792
+最近读过的提交：f70351e3b31c48a2b7d1672491db34e10ef18b8c
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -76,3 +76,7 @@ R3776、3780 已证明固定定标一动机必须容纳两个原有理点方向�
 ### R4128：A cubic character of one projective line computes the full tame trace in the rank-two Fermat derivative
 
 实际全部驯迹化为一条有限射影直线上的三次角色，原四 Fourier 壳成为一条明确整数范数壳及其完整边界。[完整证明](results/R4128-a-cubic-character-of-one-projective-line-computes-the-full-tame-trace-in-the-rank-two-fermat-derivative.md)。
+
+### R4132：Two fixed logarithmic differentials with disjoint poles on the same norm shells for the rank-two Fermat cubics
+
+固定范数19和37的真四元数将两导数移到同一 p 幂范数壳；同一旧类上的两条固定对数微分有互不相交的非零极。[完整证明](results/R4132-two-fixed-logarithmic-differentials-with-disjoint-poles-on-the-same-norm-shells-for-the-rank-two-fermat-cubics.md)。
