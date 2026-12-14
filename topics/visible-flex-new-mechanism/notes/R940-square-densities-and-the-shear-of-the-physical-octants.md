@@ -375,3 +375,23 @@ The finer peak is at time 37.5 near $(.0174,.07636)$. The maximum sampled change
 | joint-graph.npz | 6d0dc935a75b03f95ca9db82b425b4e20136927cea3b7f90fdae4b43b1b52ff3 |
 | Training retest | 89eb560bc7f69961528d7b85981ce06745ac533ed58e567a6375188654270df6 |
 | Independent retest | 97be85f0fee39fdb52757b3c950a0ac70d7c831d284ead1583984c0ca6b27e00 |
+
+## Preserving physical mirror curves and correcting area after the graph
+
+[Program](../scripts/r940_keep_the_mirror_curves_and_area_while_solving_the_joint_interior_graph_and_material_maps.py) at f49f1cb8f81b0853e1e113ac8a643b1ca429f4e0, [run 49287607290](https://github.com/Rogerhu12/math-research-public/actions/runs/49287607290), job 151646338120. Keep the nine poses and numerical four-scalar inputs of the preceding trial. Restrict the graph to the interior by discarding the first even radial control, the extra polar ramp, and three angular controls at each end. The remaining angular support avoids the narrow curvature strip. There are 5331 unknowns per pose including the inverse maps.
+
+Project onto the kernel of the first variation of total area, using the constrained least-squares solution obtained by one extra linear solve for the area row. Restore the numerically measured original area after each actual trial using the additional scalar in the [quadratic correction theorem](../results/R940-a-quadratic-area-correction-for-interior-changes-with-the-entire-thick-sphere-budget.md). Symmetrize the middle graph and the material map coefficients at the end. Use radius .29871 in both focal signs. The physical graph and the final area field keep all mirror positions. The inverse coordinate changes preserve the mirror arcs as sets.
+
+| Angular divisions | Radial labels per span | Zero step ppm | Half step ppm | Full step ppm | Full minimum focal margin |
+|---:|---:|---:|---:|---:|---:|
+| 480 | 4 | 130.868 | 102.355 | 89.444 | .00018957 |
+| 720 | 5 | 131.211 | 102.014 | 88.042 | .00018190 |
+
+The finer peak is at time 22 near $(.094425,.017453)$. The maximum sampled change of physical position is below .00002269. In both full-step retests the absolute additional area coefficient stays below $3.128\cdot10^{-9}$. The area integrations are quadrature and the hypotheses of the quadratic correction theorem have not been checked over the continuum. This remains a simultaneous numerical retest of the nine poses.
+
+| Item | SHA-256 |
+|---|---|
+| Archive 16750499827 | beda2455514d22e420ed82a43fd7eee5c58b1ef926abb2e9561a506aca615e36 |
+| interior-graph.npz | abbe5e5268f55e12f0e1fb29f1758cca8d3f14056a24c5179b34faaf26a0aea1 |
+| Training retest | 263bb3592899d94bc8754ef85866485260499957c71c833b9c99dbff9ca0db34 |
+| Independent retest | 6ce966fd64b8c954c7cec7125c5125b9c36ed5d535df7e05c16fb8a71c6fc47d |
