@@ -105,3 +105,26 @@ The larger systems reuse a previously assembled normal matrix for at most four o
 
 
 [C3 actual-position implementation](https://github.com/Rogerhu12/math-research-public/blob/94d4c344d733d3c69c0b457c58a3efa6b2c77d38/topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/94d4c344d733d3c69c0b457c58a3efa6b2c77d38/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49295612220; [Fixed-metric actual-position implementation](https://github.com/Rogerhu12/math-research-public/blob/0c05ae54622d4c857e615a7e5bc101aed1b6fd7b/topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/0c05ae54622d4c857e615a7e5bc101aed1b6fd7b/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49295628873.
+
+## First actual-position result and the missed curvature peak
+
+[First complete direct Cartesian run](https://github.com/Rogerhu12/math-research-public/blob/255f7f1d714cd65420c10d3371d5ae483c372851/topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_fields_on_the_ninth_alternating_waist_sphere.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/255f7f1d714cd65420c10d3371d5ae483c372851/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49290579439. The fit uses 20225 free position coefficients and ten metric coefficients. Its largest radial Fourier fitting errors in value, first derivative and second derivative are 3.933e-10, 7.980e-8 and 2.825e-5. The actual linear chord is .0705901649526, within 1.61e-10 of the independent original-frame value .0705901647919. The finite-difference gate reports metric Jacobian defect 4.183e-7, curvature defect 6.759e-7 and chord defect 2.530e-11 at the stated scaled direction and step 4e-7. These are finite numerical checks, not analytic roundoff bounds.
+
+The initial independent actual error is .137872831023 ppm. Holding that chord through 16 accepted updates reduces the independent actual error to **.0900549698181 ppm**, with focal diagnostic .82869781507. State SHA-256 c1de19f9be67d07ce989cf5c13a7b72851d6021d56f8105b8c0341f12ab8af36. This is a small static result with metric controls still changing.
+
+Another 16 updates hit the next chord .071, but the independent error rises to **102.587984031 ppm**. The working-grid maximum curvature is 4.400000344, whereas the denser grid finds **5.790860412** near x=.3766006898, theta=1.0717412438. Its focal diagnostic is **1.22038625466**. This stage is rejected. The failed state is 020708d5a12f51d0bb7c165f47af5e1001e3e1ebefcba2d2eb1b80abf1c05e96. A whole-domain curvature check cannot be inferred from the working-grid penalty.
+
+Report SHA-256 6316685180992618bff60fb9687457eedadf1d769c4f6e33b3757a7a86acc460; archive 16754832424 SHA-256 d1bbef734438ef60059d55ab3b94204904d35262ee4fbf00d2c8dc681bdf8546. Total 1953.304 seconds, peak memory 4113 MiB.
+
+### Correcting the specific search failure
+
+The next run starts from the successful **physical .071 and .072 chord states of the separate meridian solver**, both with actual error below one ppm. Their positions are fitted in the same new reference-plus-correction space. Their secant predicts the next physical target instead of asking a point constraint alone to choose an arbitrary deformation direction.
+
+Every curvature penalty and every trial acceptance now uses the denser grid as well as the working grid. The physical step is regularized through its actual first and second Cartesian derivatives. For a coefficient with angular frequency w and radial basis P, angular orthogonality makes the derivative norm block diagonal in the Fourier fields. The radial block is the positive quadrature of
+[
+ mu_1\big(|V_x|^2+w^2|V|^2/r^2\big)
+ +mu_2\big(|V_{xx}|^2+2w^2|V_x|^2/r^2+w^4|V|^2/r^4\big).
+]
+The angular average is 1/2 for each C2 horizontal U or V field and each nonconstant vertical cosine, and one for C3 complex horizontal fields and the vertical mean. Cross terms vanish exactly. A separate five-node Gauss rule on each spline interval integrates the unweighted squared second radial derivative exactly; a higher polar rule covers the retained powers. The r-weighted terms are quadrature penalties, not interval enclosures. All degrees of freedom are retained. The regularization pays increments and does not replace the actual metric objective.
+
+The new source also records the actual radial support and imposes its sampled margin. Continuous curvature and metric certification remain pending; none of these finite-grid improvements closes the full research problem.
