@@ -389,3 +389,5 @@
 - 2026-12-14 07:06:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 用四原扇加实改覆盖表核对全24480格无漏。
 
 - 2026-12-14 07:07:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [同靶实改低于100 ppm](results/R940-thirteen-compact-position-changes-strictly-lower-the-whole-closed-motion-below-100-ppm.md)。原142全峰>102.474，13项紧支撑位置修正后99.623至100。管≥.2986651，材>.30008D兼像正。 续逐姿真梯度迭代。
+
+- 2026-12-14 07:08:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。登记 49231216560 放开初姿的累计123项；在 .github/workflows/angular-projection-at-seventeen-spheres.yml 全角全时验此前>95及全部新改格。
