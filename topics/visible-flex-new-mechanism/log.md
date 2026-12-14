@@ -184,3 +184,4 @@
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_radial_material_matching_before_inserting_between_the_five_certified_spheres.py` 由真五姿和十七姿共同三标计算自然三次径向钟，再实插和校正。
 
 - 2026-12-14 08:09:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。用 .github/workflows/angular-projection-at-seventeen-spheres.yml 在每个实际位置格同时核位移与两号焦率。按首阶展开保留 Bernstein 同号，二阶余项验算。
+- 2026-12-14 C。更新 `.github/workflows/recover-six-moving-intervals.yml`。原生 49233781954 分区 2 收到 runner shutdown，四进程均已过前 65 个角单元且无未决，改为两小份串行重算全部 [636,954)，公式和数据均固定 cda82dde。
