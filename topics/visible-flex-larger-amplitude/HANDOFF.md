@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 53c057ff1d26224fa0fb5c2da55f086583e10e31
+Latest README comparison: 386f584bac699ea9a6aba6ff8ea479c1cb6e3bf6
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -22,4 +22,4 @@ Latest README comparison: 53c057ff1d26224fa0fb5c2da55f086583e10e31
 
 ## 最近结论
 
-[R3972](results/R3972-sharper-full-exterior-bounds-in-the-fixed-b-metric.md) 原B细外圈58盘全<.128 ppb、肩除61全<.303；20盘<.077，21肩盘<.076/.056，只收紧同一物面的全域界。
+[R3800](results/R3800-joint-laurent-products-through-pressure-trajectories.md) 保留压力与原运动Gram的符号抵消，建立整时Laurent乘积检验并在三弧关键径条通过。

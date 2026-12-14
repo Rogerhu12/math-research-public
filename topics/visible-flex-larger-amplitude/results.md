@@ -255,3 +255,5 @@
 - [R3465](results/R3465-a-signed-material-test-at-the-residual-central-peak.md) R3453同一物面以带符号Gram检验和严格浮点误差界将中央全域收紧到.886751 ppb；整段 .87928050386469<M<.910908，保R3389起点每一正步真降>.05104103s，不添物面层。
 
 - [R3972](results/R3972-sharper-full-exterior-bounds-in-the-fixed-b-metric.md) 原B细外圈58盘全<.128 ppb、肩除61全<.303；20盘<.077，21肩盘<.076/.056，只收紧同一物面的全域界。
+
+- [R3800](results/R3800-joint-laurent-products-through-pressure-trajectories.md) 保留压力与原运动Gram的符号抵消，建立整时Laurent乘积检验并在三弧关键径条通过。
