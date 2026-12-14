@@ -1299,7 +1299,7 @@ jobs:
                   from threadpoolctl import threadpool_limits
                   def compact(arr,n):
                       k=np.linspace(arr[0],arr[-1],n+1)
-                      z=BSpline(k,np.eye(n-3),3,extrapolate=False)
+                      z=BSpline(np.r_[[k[0]]*3,k,[k[-1]]*3],np.eye(n+3)[:,3:-3],3,extrapolate=False)
                       return [sp.csr_matrix(z(arr,v)) for v in range(3)]
                   L=compact(x[1:],mx);P=compact(q,mq)
                   ops=[sp.kron(L[i],P[j],format='csr') for i,j in [(0,0),(1,0),(0,1),(2,0),(1,1),(0,2)]]
@@ -1337,7 +1337,7 @@ jobs:
                   def record4224(R,clock,carrier):
                       tw=clock[1]
                       E=packed(put(R))
-                      K=put(forms4284(carrier[:,:,1:3],carrier[:,:,[3,4,4,5]].reshape(*R.shape[:2],2,2,3)))
+                      K=put(forms4284(carrier[:m3832,:,1:3],carrier[:m3832,:,[3,4,4,5]].reshape(*R.shape[:2],2,2,3)))
                       eig=np.linalg.eigvalsh(K)
                       K=2.*packed(K)
                       def free(E):

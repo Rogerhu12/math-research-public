@@ -1,0 +1,102 @@
+name: Locate complete source families with only explicit literal differences
+on:
+  push:
+    branches: [larger-6b811939-physical-1049]
+    paths: ['.github/workflows/larger-6b811939-catalog-literal-source-families.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      LAST_READ: 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+    steps:
+      - name: Pull the public source and compare the three read rules
+        shell: bash
+        run: |
+          set -euo pipefail
+          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+          GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf '%s' "x-access-token:$GH_TOKEN" | base64 -w0)"
+          export GIT_CONFIG_VALUE_0
+          git clone --quiet --depth=2 --filter=blob:none --sparse --no-checkout "https://github.com/$GITHUB_REPOSITORY.git" source
+          git -C source sparse-checkout set --no-cone --stdin <<'PATHS'
+          /README.md
+          /topics/visible-flex-larger-amplitude/README.md
+          /topics/visible-flexible-closed-surface/README.md
+          /topics/visible-flex-larger-amplitude/scripts/
+          PATHS
+          git -C source checkout --quiet main
+          git -C source pull --rebase --quiet origin main
+          python - <<'RULES'
+          import subprocess,json,datetime
+          rules={"README.md":"aaab1fabd751117ca136844e2163e6442ee15917","topics/visible-flex-larger-amplitude/README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          for path,old in rules.items():
+           new=subprocess.check_output(["git","-C","source","rev-parse","HEAD:"+path],text=True).strip()
+           if new!=old:
+            print("README_CHANGED",path,old,new,flush=True)
+            subprocess.run(["git","-C","source","diff",old,new],check=False)
+            raise SystemExit(1)
+          head=subprocess.check_output(["git","-C","source","rev-parse","HEAD"],text=True).strip()
+          print("CHECKED_RULES",datetime.datetime.now(datetime.UTC).isoformat(),head,flush=True)
+          RULES
+      - name: Compare complete program syntax and identify textual consumers
+        run: |
+          python - <<'CATALOG'
+          import ast,collections,hashlib,json,copy
+          from pathlib import Path
+          root=Path("source/topics/visible-flex-larger-amplitude")
+          excluded={"public_actions_controller_parallel24_compact_metadata.py","public_actions_controller_parallel25_geometry_locations.py","public_actions_controller_parallel29_geometry_locations.py","public_actions_controller_parallel31_geometry_locations.py","public_actions_controller_parallel32_geometry_locations.py","public_actions_controller_parallel33_geometry_locations.py","public_actions_controller_parallel34_geometry_locations.py","public_actions_controller_parallel35_geometry_locations.py"}
+          alltext={p:p.read_text(errors="replace") for p in root.rglob("*.py")}
+          groups=collections.defaultdict(list);bad=[]
+          class Mask(ast.NodeTransformer):
+           def __init__(self):self.literals=[]
+           def visit_JoinedStr(self,n):return n
+           def visit_Constant(self,n):
+            self.literals.append(n)
+            return ast.Name(id="_literal_"+type(n.value).__name__,ctx=ast.Load())
+          for p,s in alltext.items():
+           if p.name in excluded or "r2046" in p.parts or p.name.startswith("shared_"):continue
+           try:tree=ast.parse(s)
+           except SyntaxError as e:bad.append([str(p),e.lineno]);continue
+           nodes=[]
+           for n in tree.body:
+            if isinstance(n,ast.FunctionDef):nodes.append(n)
+            elif isinstance(n,ast.ClassDef):nodes.extend(f for f in n.body if isinstance(f,ast.FunctionDef))
+           for n in nodes:
+            size=len((ast.get_source_segment(s,n) or "").encode())
+            if size<1000 or n.args.vararg or n.args.kwarg or n.args.kwonlyargs or n.args.posonlyargs:continue
+            if any(isinstance(z,(ast.Global,ast.Nonlocal,ast.Yield,ast.YieldFrom,ast.Await,ast.AsyncFunctionDef,ast.ClassDef)) or isinstance(z,ast.Name) and z.id in {"globals","locals","eval","exec","vars","super"} for z in ast.walk(n)):continue
+            mask=Mask();parts=[]
+            for i,b in enumerate(n.body):
+             if i==0 and isinstance(b,ast.Expr) and isinstance(b.value,ast.Constant) and isinstance(b.value.value,str):parts.append(ast.dump(b))
+             else:parts.append(ast.dump(mask.visit(copy.deepcopy(b))))
+            key=(str(p.parent.relative_to(root)),ast.dump(n.args),repr(parts))
+            groups[key].append((dict(path=str(p.relative_to(root)),name=n.name,line=n.lineno,end=n.end_lineno,bytes=size),[ast.dump(x) for x in mask.literals]))
+          rows=[]
+          for k,v in groups.items():
+           if len(v)<2:continue
+           assert len({len(l) for _,l in v})==1
+           slots=[i for i in range(len(v[0][1])) if len({l[i] for _,l in v})>1]
+           if not 1<=len(slots)<=6:continue
+           items=[x for x,_ in v]
+           saving=sum(x["bytes"] for x in items)-max(x["bytes"] for x in items)-500*len(v)
+           if saving<2000:continue
+           names={Path(x["path"]).name for x in items}
+           consumers=[str(p.relative_to(root)) for p,s in alltext.items() if any(name in s for name in names) and ("read_text" in s or "read_bytes" in s or "open(" in s)]
+           rows.append(dict(group=k[0],estimated_saved=saving,slots=slots,items=items,possible_text_consumers=consumers))
+          rows.sort(key=lambda v:(bool(v["possible_text_consumers"]),-v["estimated_saved"]))
+          out=Path("literal-source-family-catalog.json")
+          out.write_text(json.dumps(dict(files=len(alltext),syntax_errors=bad,groups=rows),ensure_ascii=False,indent=2))
+          print("LITERAL_SOURCE_CATALOG",len(alltext),len(rows),len(bad),flush=True)
+          for row in rows[:40]:print("LITERAL_SOURCE_GROUP",json.dumps(row,separators=(",",":")),flush=True)
+          print("LITERAL_SOURCE_CATALOG_SHA",hashlib.sha256(out.read_bytes()).hexdigest(),flush=True)
+          CATALOG
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: literal-source-family-catalog
+          path: literal-source-family-catalog.json
+          retention-days: 30
