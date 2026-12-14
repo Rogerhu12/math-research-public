@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 64ae10e6b83f15b589665782283922afcbd1c74f
+Latest README comparison: 73cf6554edaecdab8c87a427953bb4506fc79cb8
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -22,4 +22,4 @@ Latest README comparison: 64ae10e6b83f15b589665782283922afcbd1c74f
 
 ## 最近结论
 
-[R3860](results/R3860-uniform-carrier-bounds-on-all-exterior-arcs.md) 其余60弧及两冻结接弦全部满足载体五项界，伸长>.21、二阶导Lip<10⁴，可供统一拉回图构造。
+[R3936](results/R3936-local-envelopes-of-the-physical-correction-on-all-sixty-two-arcs.md) 用准确微分后的非负样条控制，对全62段修正及连接弦逐原生径格给出五列Cartesian导数包围，时间与出口舍入均收费。

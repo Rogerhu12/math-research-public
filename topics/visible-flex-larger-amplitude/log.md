@@ -325,3 +325,5 @@
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3844. Bound the common initial normal belt and both endpoint fields, verify their geometry, and construct a fixed-reference three-level comparison.
 
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3860. Verify native, spectral and correction derivative layers on every exterior shoulder and both frozen joins, retaining true quintic time controls.
+
+2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3936. 全62段修正的径向局部五列导数包围，所有层、时段、支撑重叠和连接弦全部覆盖。
