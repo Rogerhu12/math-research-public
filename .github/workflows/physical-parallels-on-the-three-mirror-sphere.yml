@@ -1,8 +1,8 @@
-name: Locate the remaining six radial contacts of the whole physical motion
+name: Six analytic fields repair the remaining curvature contacts
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_true_peak_search_at_the_six_remaining_radial_knots_of_the_corrected_physical_quartics.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_curvature_on_the_whole_support_of_six_new_analytic_cardinal_fields.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -35,7 +35,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_true_peak_search_at_the_six_remaining_radial_knots_of_the_corrected_physical_quartics.py
+            /topics/visible-flex-new-mechanism/scripts/r940_curvature_on_the_whole_support_of_six_new_analytic_cardinal_fields.py
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           ref: '5e520b72d99c135b98a11bd85e537f3fa5f49e06'
@@ -158,7 +158,7 @@ jobs:
       - name: Combine the actual layers before testing both principal curvatures
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_true_peak_search_at_the_six_remaining_radial_knots_of_the_corrected_physical_quartics.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_curvature_on_the_whole_support_of_six_new_analytic_cardinal_fields.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           cp gram/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py static_gram.py
           export PYTHONPATH=$PWD:$PYTHONPATH
