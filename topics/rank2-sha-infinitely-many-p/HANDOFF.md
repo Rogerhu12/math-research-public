@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：8b6eec5c4d17900182683a694927c074d88dbe1f
+最近读过的提交：018a4c4c6ea76433c28ba4ea34276845460ee451
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -77,3 +77,7 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 ### R3530：The two old traces of the complete Bernoulli and Eisenstein intersection and its single Fricke sign at every angular depth
 
 原 Bernoulli 项并入完整权一乘积迹，两旧迹精确成比例且只存一 Fricke 符号；可消去的参考符号同时消去原旧坐标。[完整证明](results/R3530-the-two-old-traces-of-the-complete-bernoulli-and-eisenstein-intersection-and-its-single-fricke-sign-at-every-angular-depth.md)。
+
+### R3983：Exact old-pole interpolation at every weight approaching the native center and a single generating identity for all moving Faber jets
+
+所有趋心权的旧极二重插值精确化为整连通除点留数；一个真有理母函数合并全部移动 Faber 射流，未免除原对角阶数。[完整证明](results/R3983-exact-old-pole-interpolation-at-every-weight-approaching-the-native-center-and-a-single-generating-identity-for-all-moving-faber-jets.md)。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3983（Exact old-pole interpolation at every weight approaching the native center and a single generating identity for all moving Faber jets）**。所有趋心权的旧极二重插值精确化为整连通除点留数；一个真有理母函数合并全部移动 Faber 射流，未免除原对角阶数。[完整证明](results/R3983-exact-old-pole-interpolation-at-every-weight-approaching-the-native-center-and-a-single-generating-identity-for-all-moving-faber-jets.md)。
+
 - **R3530（The two old traces of the complete Bernoulli and Eisenstein intersection and its single Fricke sign at every angular depth）**。原 Bernoulli 项并入完整权一乘积迹，两旧迹精确成比例且只存一 Fricke 符号；可消去的参考符号同时消去原旧坐标。[完整证明](results/R3530-the-two-old-traces-of-the-complete-bernoulli-and-eisenstein-intersection-and-its-single-fricke-sign-at-every-angular-depth.md)。
 
 - **R4160（Each genuine primitive norm-four branch is minus one half of the original regulator and the two rank-zero twists are missed）**。每条真 primitive 范数四分支的完整野表都等于原表的负一半，固定秩零二次扭的异号差被原旧向量精确消去。[完整证明](results/R4160-each-genuine-primitive-norm-four-branch-is-minus-one-half-of-the-original-regulator-and-the-two-rank-zero-twists-are-missed.md)。
