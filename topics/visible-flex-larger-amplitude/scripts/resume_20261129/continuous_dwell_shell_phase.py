@@ -172,68 +172,7 @@ def evaluate_frozen(world,times,nx,nq,x,q,ref_times):
     return clean,data
 
 def refine(cur,family,dest,cfg):
-    sp=cur["spec"];words=cur["z"];rows=[];sampled=[];final=None
-    x,q=np.meshgrid((np.arange(41)+.27)*4/41,2*np.pi*(np.arange(53)+.18)/53,indexing="ij")
-    ref_times=(0.,.271,.5,.763,1.)
-    for n,(mult,count) in enumerate(zip(cfg["director_multipliers"],cfg["fixed_phase_counts"])):
-        times=np.linspace(0.,1.,count)
-        def evaluate(resolution,stencil_scale):
-            try:
-                world=field.World(sp,family,cur["design"],words,level=resolution)
-            except (ArithmeticError,ValueError,np.linalg.LinAlgError) as e:
-                return dict(success=False,phase_count=count,errors=[dict(where="construct physical field",**exception(e))]),None,None
-            world.step/=stencil_scale;world.flow_coeff=cur["flow"];world.flow_offsets=cfg["frozen_flow_offset_counts"][n]
-            row,data=evaluate_frozen(world,times,cfg["fixed_radial"][n],cfg["fixed_angles"][n],x,q,ref_times)
-            return row,data,world
-        entry,a,world=evaluate(1.,mult)
-        # The terminal receives this real fixed word and standard physical
-        # representation, independently of every optional quadrature/probe result.
-        if n==len(cfg["fixed_phase_counts"])-1:final=world
-        sampled.append(a)
-        if mult==1:
-            alternate=dict(entry);b=a
-        else:
-            alternate,b,_=evaluate(mult,1.)
-        compared=dict(director_multiplier=mult,complete_phases=count,success=alternate["success"],
-                errors=alternate.get("errors"),positive_endpoint_domain=alternate.get("positive_endpoint_domain"),
-                consistent_prefix_and_stencil=alternate.get("consistent_prefix_and_stencil"))
-        for new,old in (("maximum_own_initial_metric","maximum_gram"),("actual_five_sections","physical_sections"),
-                        ("complete_sixjet_sha256","sampled_sixjet_sha256"),("maximum_curvature","maximum_curvature"),
-                        ("maximum_normal_chord","maximum_normal_chord"),("minimum_area","minimum_area"),
-                        ("nonfinite_numerical_fields","nonfinite_numerical_fields")):
-            if old in alternate:compared[new]=alternate[old]
-        if b is not None and a is not None:
-            try:
-                diff=b-a
-                compared.update(position_difference_to_frozen=float(np.max(np.linalg.norm(diff[...,0,:],axis=-1))),
-                                sixjet_difference_to_frozen=float(np.max(np.linalg.norm(diff,axis=-1))),
-                                maximum_initial_Gram_difference=float(np.max(eq.rel(eq.quantities(b[0])[0],eq.quantities(a[0])[0]))))
-            except (ValueError,ArithmeticError,np.linalg.LinAlgError) as e:
-                compared["comparison_error"]=exception(e)
-        entry["level"]=n;entry["original_complete_rediscretization"]=compared;rows.append(entry)
-    if sampled[-1] is not None:
-        for a,row in zip(sampled,rows):
-            if a is None:continue
-            try:
-                g0=eq.quantities(sampled[-1][0])[0];offset=a-sampled[-1]
-                row.update(maximum_position_difference=float(np.max(np.linalg.norm(offset[...,0,:],axis=-1))),
-                     maximum_sixjet_difference=float(np.max(np.linalg.norm(offset,axis=-1))),
-                     maximum_gram_vs_finest_real_F0=max(float(np.max(eq.rel(eq.quantities(j)[0],g0))) for j in a))
-            except (ValueError,ArithmeticError,np.linalg.LinAlgError) as e:
-                row["cross_refinement_error"]=exception(e)
-    if final is None:
-        # A fresh original-resolution construction is the only available
-        # terminal input if even the last primary evaluator failed to construct.
-        try:
-            final=field.World(sp,family,cur["design"],words,level=1.)
-            final.flow_coeff=cur["flow"];final.flow_offsets=cfg["frozen_flow_offset_counts"][-1]
-        except (ValueError,ArithmeticError,np.linalg.LinAlgError) as e:
-            rows[-1]["terminal_construction_error"]=exception(e)
-    record=write(dest/"fixed-field-refinement.json",dict(family=family,point=cur["point"],
-           shared_ambient_rotation=probe.identity(cur["flow"]),fixed_inverse_metric=cur["identity"]["frozen_initial_metric"],
-           frozen_words=cur["identity"]["frozen_words"],phase_angles=ref_times,evaluations=rows,
-           interpretation="Each fixed evaluation and original physical rediscretization has its own actual phase-zero reference and independent diagnostic outcomes. The complete 69-phase physical terminal always attempts the actual frozen level-one field from its word."))
-    return final,record
+    return moments.shared_refine(eq, evaluate_frozen, exception, field, probe, write, cur, family, dest, cfg)
 
 def main():
     ap=argparse.ArgumentParser();ap.add_argument("--params",required=True);ap.add_argument("--out",required=True)
