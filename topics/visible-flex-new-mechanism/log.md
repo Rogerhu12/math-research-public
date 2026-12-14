@@ -396,3 +396,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - B 全局核对：Arb 原生49344808104 包住[同足两姿下界](results/R940-two-unchanged-real-poses-give-a-rigorous-price-for-the-eight-center-physical-updates.md)，角面166、径格66、不依赖八中心时间系数及同一靶的选择。C 已独核。更宽空间列仍在真实全钟回代。
 
 - 2026-12-14 17:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [四次两主峰](notes/R940-complete-sector-audits-and-disjoint-repairs-of-the-two-grid-quartic-motion.md#the-new-degree-four-contact-at-angular-cells-63-and-64)。63/64两格已过74.5，整支撑50对过74.95、双率8392叶无余。59边格待再压。
+
+- 2026-12-14 17:17:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 [纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：C3完整两度量平均M40真弦.070已.80747 ppm、焦.85433；.072经40步仍1.07816 ppm、焦.92947，频102–150残差指向M52扩展；自由q/Q角矩组装已直接核验。宏幅、固定g及C3真换像转移三门仍缺。
