@@ -53,12 +53,42 @@ def whole_area(q, c):
     return integral + plates + RHO*(crease+cap_edges) + 4*PI*RHO*RHO
 
 
+def corridor_prices(q_left):
+    limit, sn, cs = arb("1.115"), arb("1.70").sin(), arb("1.70").cos()
+    x = q_left/B
+    y = limit-sn + ((limit-sn)**2+2-limit**2-2*x*cs).sqrt()
+    z2 = (limit-sn)*(limit+sn-2*y)
+    s = (x/(1-z2).sqrt()).acos()
+    a, r = arb("0.66"), arb("0.201")
+    separation = (a*(1-z2).sqrt()+r*(1-a*a*z2).sqrt())*(s/a).sin()
+    print("extra_sphere_y_z_longitude_outer_height",y,z2.sqrt(),s,separation)
+    assert y > arb("0.975") and z2.sqrt() < arb("0.14")
+    assert s < arb("1.7472") and separation > arb("0.404")
+    # Without the corridor cut these two propagated feet force a short path.
+    lat, angle, r = arb("0.34"), arb("1.753"), arb("0.20")
+    foot = B*lat.cos()*angle.cos()
+    chord = 2*lat.cos()*angle.sin()
+    leg = a*lat.cos()*(PI-angle/a).tan()
+    cells = 256
+    cost = sum(2*leg/cells*r/(2*r-(r*r+(leg*i/cells)**2).sqrt())
+               for i in range(1,cells+1))
+    print("uncut_foot_x_chord_tangent_cost",foot,chord,leg,cost)
+    assert foot > arb("-0.13811") and leg < r*arb(3).sqrt()
+    assert chord > arb("1.85") and cost < arb("1.50")
+
+
 def main():
     q_left, q_right = arb("-0.13816"), arb("-0.13811")
     qs = arb("-0.138135", "0.0000251")
     assert qs.contains(q_left) and qs.contains(q_right)
+    corridor_prices(q_left)
     lower = whole_area(qs, arb(0))
     upper = whole_area(qs, arb("0.25"))
+    top = whole_area(qs, arb("1.15"))
+    eta = arb("0.001")
+    loss = (1-(1-eta)**3)*4*PI/3*(B+2*RHO)**3/(2*RHO)
+    print("uncut_top_area_and_trimming_loss",top,loss)
+    assert top-loss > arb("10.96")
     longitudes = arb("-0.475").acos()
     print("whole_area_at_c_zero", lower)
     print("whole_area_at_c_quarter", upper)
