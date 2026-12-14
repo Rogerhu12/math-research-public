@@ -291,3 +291,5 @@
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_correct_the_last_two_focal_excesses_by_a_scaled_true_time_derivative_matrix.py` 在第1和7段恢复原生法场，调整真实压力行的权重，复核剩余两段。
 
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_correct_the_last_two_focal_excesses_by_a_scaled_true_time_derivative_matrix.py` 修复49252487471的函数头拼接语法错误，保留原7段载入函数和当前修正。
+
+- 2026-12-14 09:18:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。给首九姿与其交换像每点收紧12 ppm，其余放宽12 ppm。对比同权与新权下的独立真实位置全矩阵投影，保曲率。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
