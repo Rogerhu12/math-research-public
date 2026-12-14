@@ -291,3 +291,5 @@
 - [R3892](results/R3892-a-pullback-test-retaining-normal-derivative-squares.md) 以法向图后拉回的真实表示保留dh²，统一误差代价<.000164 ppb，避免遗漏梯度平方。
 
 - [R4087](results/R4087-a-continuous-entrance-from-a-corrugated-initial-surface.md) 初始波相位固定，四次幅度切换保正负混合项，给统一初面平滑与完整入口检验的明确公式。
+
+- [R4143](results/R4143-a-certified-whole-sphere-entrance-from-the-corrugated-reference.md) 1851×523全部空间矩形及全部释放参数、快相位通过，真实入口<.007927 ppb，有号曲率保余量。
