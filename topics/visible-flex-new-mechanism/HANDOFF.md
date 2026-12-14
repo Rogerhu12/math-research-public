@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：5b7fe91c32ba54e454d69cd615d4a9682c2f31b2。
+最近已读公开根与本题 README 的提交：2b7caee7ad5e2286a122941d1c1acf184669a9c2。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -30,7 +30,9 @@
 
 [短弦增长与大位窗](results/R940-a-short-chord-growth-bound-and-a-425-millionths-position-window-through-the-whole-motion.md)。整时距106基面≤.001764、曲率半径≥b即真管≥b（.298645≤b≤.30）。保三镜，若b=.29866、初≤.000080且末≤.000425则两宏量同刻。
 
-[法线四维图与双压力线界](results/R940-a-normal-line-chart-bounds-both-reach-pressures-and-determines-their-tangents-on-curves.md)。两压力及同号心球≤Cr，有限长部可整。单图即满图且法向C¹¹，有限图顶点切向互异、同象限斜率比≥9，线性支撑排有限图。余弥散。
+[双压全片法线](results/R940-skew-translations-control-the-whole-normal-graph-at-both-signs-of-reach-pressure.md)。共压几乎每点整片法线一阶反射，均方余≤Cr⁴。连续K须K=−1/R²，未证共压非零。
+
+[法线四维图与双压力线界](results/R940-a-normal-line-chart-bounds-both-reach-pressures-and-determines-their-tangents-on-curves.md)。有限图已排，余弥散。
 
 [同坐标两号压力](results/R940-a-convex-potential-and-a-product-bound-for-the-two-reach-pressures-near-a-force-set.md)。无空球弧及直径时，正面积力相几乎每点有负压放大极限，过原点。简单饱和时为饱和轴整线长测度乘横测度，双饱和时每圆支撑凸包含原点。未推回未放大真弧。
 
@@ -40,7 +42,7 @@
 
 [定中姿全时真位](results/R940-full-motion-at-a-fixed-realized-middle-after-a-cartesian-correction-of-the-old-positions.md)。12240对全证H₀<111、H₁<111.127073 ppm，管.29869，材>.30018D且同刻像正。续[双尺度核算](scripts/r940_enclose_each_link_of_the_two_scale_correction_on_the_same_fixed_physical_middle.py)。
 
-[真实中姿换靶](results/R940-a-physical-change-of-the-middle-turn-with-a-full-bridge-under-0-128-ppm.md)。改位<.595微量、桥<.127058 ppm，消短正弧门。取末钟1/128真过渡，保74.75及管.299；另原40区换后整族对固定新真靶<120.127074 ppm、管.298749。[定靶全钟联动](notes/R940-the-actual-142-link-position-solves-on-the-fixed-repaired-middle.md)二尺度42步，训练91.819、独网93.790 ppm。
+[真实中姿换靶](results/R940-a-physical-change-of-the-middle-turn-with-a-full-bridge-under-0-128-ppm.md)。[定靶全钟联动](notes/R940-the-actual-142-link-position-solves-on-the-fixed-repaired-middle.md)二尺度42步，训练91.819、独网93.790 ppm。
 
 [短轴负转与带宽](results/R940-a-minimum-outward-turn-and-belt-width-for-two-equal-mirror-meridians.md)。三镜、轴差≥.30D、管≥.1D、短经弧先负后正、等长靶误≤.001，必负转>.20、半带>.020D。两弧同步且角差腰升帽降则半带>.072D、长半轴<.490D。
 

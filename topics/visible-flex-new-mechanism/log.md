@@ -287,3 +287,5 @@
 - 2026-12-14 23:36:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 D D234双网实际H₁首姿，峰105.203 ppm，两网signed margin>.00244、焦1.00029123未过。 notes/R940-the-actual-142-link-position-solves-on-the-fixed-repaired-middle.md。
 
 - 2026-12-14 23:36:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 D D235 H₁首姿在真腰全带加入实际两主率乘积的一变双号行和真实位置非线性回溯。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
+
+- 2026-12-14 23:36:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 斜对称切向平移同一凸势并取整切盘梯度，得两压几乎每点整片法线分量及共压反射。 results/R940-skew-translations-control-the-whole-normal-graph-at-both-signs-of-reach-pressure.md。
