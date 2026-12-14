@@ -1,8 +1,8 @@
-name: Compare complete physical disks to a single tensor chosen from seventy-two true positions
+name: Compare one complete physical normal graph to two true material coordinates of the fixed middle sphere
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_fit_all_spectral_directions_on_the_full_physical_disk_to_a_center_of_seventy_two_positions.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_compare_one_full_moving_normal_graph_to_the_registered_true_middle_position_on_the_whole_sphere.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        modes: [22, 38]
+        modes: [18, 32]
     runs-on: ubuntu-latest
     timeout-minutes: 300
     env:
@@ -57,7 +57,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_equivariant_world_cubic_deformations_of_the_forty_span_positions_and_the_independent_focal_retest.py
             /topics/visible-flex-new-mechanism/scripts/r940_two_component_material_diffeomorphisms_and_ambient_cubics_with_the_axial_labels_fixed.py
             /topics/visible-flex-new-mechanism/scripts/r940_joint_area_null_physical_and_material_corrections_at_every_angular_half_knot.py
-            /topics/visible-flex-new-mechanism/scripts/r940_fit_all_spectral_directions_on_the_full_physical_disk_to_a_center_of_seventy_two_positions.py
+            /topics/visible-flex-new-mechanism/scripts/r940_compare_one_full_moving_normal_graph_to_the_registered_true_middle_position_on_the_whole_sphere.py
             /topics/visible-flex-new-mechanism/scripts/r940_release_the_complete_waist_except_its_two_axial_marks_on_the_original_142_link_sphere.py
             /topics/visible-flex-new-mechanism/scripts/r940_solve_the_whole_physical_cap_in_a_smooth_normal_frame_at_each_actual_intermediate_time.py
             /topics/visible-flex-new-mechanism/scripts/r940_joint_local_cartesian_splines_on_the_complete_calibrated_cap_and_its_untrained_intermediate_times.py
@@ -183,7 +183,7 @@ jobs:
       - name: Calibrate the true waist and solve all three physical position components
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_fit_all_spectral_directions_on_the_full_physical_disk_to_a_center_of_seventy_two_positions.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_compare_one_full_moving_normal_graph_to_the_registered_true_middle_position_on_the_whole_sphere.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json ${{ matrix.modes }}
 
