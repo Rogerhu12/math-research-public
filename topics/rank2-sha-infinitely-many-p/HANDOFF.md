@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：0ea79a8a1c569ea12369fce5be2f8b325059413d
+最近读过的提交：a2518529c9324ebcf70b137d1f47c3d84be1cd67
 
 **主目标未完成。** 须一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。$E_{225}:y^2=x^3+225$ 代数及解析秩二。89主部零（R1516），17/29/41有限（R1568）；有限计算不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链和完整证明。
 
@@ -62,10 +62,10 @@ R4119/4131普通处同符号有理平方根仍缺无穷半阶1。R4107整数、R
 
 ## 新增数学结论
 
-### R4163：A short integral Hecke projection and a positive integer supported on small primes for each original Fermat first digit
-
-同一真实高系数格的本原投影可写成n≤6p+12、(n,3p)=1的整好Hecke线性组合；θ核与Sturm界证明这些T_n在全整Fourier对偶上生成。投影模p由≤(6p+12)² Fourier前缀构造，不读取原数位；原active高测试在每个旧分量整体被p整除，故只需模p投影。R1082真cocycle将两原U_{q,p}/p各化为q_p(M_{q,p})，M为正整数、素因子≤Cp、log M≪p²。这保留真实原标与跨分量Hecke箭；仍需无穷多个p的非Wieferich性。[完整证明](results/R4163-a-short-integral-hecke-projection-and-a-positive-integer-supported-on-small-primes-for-each-original-fermat-first-digit.md)。
-
 ### R4167：A fixed weight-two supersingular pairing and a unit inverse-square trace for the original Fermat first digits
 
 在固定X₀(27)的整个weight p+3空间，原θ(D^{p+2})残余块严格一维；全3型JL/旧导子与Serre权排其余分量。SS限制满射、核A S₄无此块；κ=KS⁻¹dA给完美好Hecke自伴配对ΣF G^p/κ^{p+3}。写D=(q∂q)/f₀、H=A/f₀^{(p−1)/2}，则原两曲线实际未投影整测试F_{q,p}的商R=F/f₀^{(p+3)/2}满足U/p=−ΣR/(DH)³÷Σ1/(DH)²，分母每个大惰性p为单位。分子尚未证无穷非零。[完整证明](results/R4167-a-fixed-weight-two-supersingular-pairing-and-a-unit-inverse-square-trace-for-the-original-fermat-first-digits.md)。
+
+### R4171：One fixed second-order differential equation reduces both Fermat first digits to twelve coordinates and computes their common denominator
+
+固定X₀(27)上b=(2f₀θ²f₀−3(θf₀)²)/(4f₀⁴)、L=D²−b具有有理下降且每个惰性p上LH=0。真实SS留数精确杀L像；六尖点主系数(j+1/2)²在所需极阶范围全为单位，故两原分子及DH降到固定12维L(3C)/L L(C)。固定二类η仅∞双极时a_p=[q^{p−1}](η/dq)每个大惰性p非零，SS分母恰1/a_p；由x_p=q^{-p}+O(q)、dx_p=c_pω与全留数证明。原分子类及泛函仍随p变，不含无穷非零结论。[完整证明](results/R4171-one-fixed-second-order-differential-equation-reduces-both-fermat-first-digits-to-twelve-coordinates-and-computes-their-common-denominator.md)。
