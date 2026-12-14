@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：c776b3b0f848a5c5e1a7553525d4972aa2849236
+最近读过的提交：05ebc97becbed4277181f3dbd700b5b0b8a82c75
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -49,10 +49,6 @@ R3776、3780 已证明固定定标一动机必须容纳两个原有理点方向�
 
 ## 新增数学结论
 
-### R3518：An independent unit intersection of the entire native tame cycle and its exact elliptic and Prym components on the two-line curve
-
-原完整加权圈有独立 Dirichlet 单位交数，但明确的纯 Prym 圈已可承载该单位；两个旧像及剩余交数分别算出。[完整证明](results/R3518-an-independent-unit-intersection-of-the-entire-native-tame-cycle-and-its-exact-elliptic-and-prym-components-on-the-two-line-curve.md)。
-
 ### R3955：An untruncated global lattice quotient with the entire original quadratic unit defect and no exterior good prime from genuine torsion jets of the rank-zero reference
 
 真正秩零参考的同源差分和扭点 Hasse 射流实现完整实际格商，目标坏素的各块为 (Z/p²)^n 且外好素饱和；该目标格与截断 Smith 格相同。[完整证明](results/R3955-an-untruncated-global-lattice-quotient-with-the-entire-original-quadratic-unit-defect-and-no-exterior-good-prime-from-genuine-torsion-jets-of-the-rank-zero-reference.md)。
@@ -76,3 +72,7 @@ R3776、3780 已证明固定定标一动机必须容纳两个原有理点方向�
 ### R4116：An exchange-invariant diagonal reference with exactly zero first derivative for two fixed rational rank-two curves
 
 满足真 tame 条件的共同四中心参考，其未重标调节子在反演下不变且首导为零，从而原两目标调节子的首导无需扣去参考首导。[完整证明](results/R4116-an-exchange-invariant-diagonal-reference-with-exactly-zero-first-derivative-for-two-fixed-rational-rank-two-curves.md)。
+
+### R4120：Four unprojected Fourier coefficients at each precision give the original first derivatives for two fixed rank-two Fermat cubics
+
+两个固定秩二 Fermat 三次曲线的真原导数在每个精度由四枚未施普通投影的 Fourier 系数给出，全部旧迹、局部互扭及正规化保留。[完整证明](results/R4120-four-unprojected-fourier-coefficients-at-each-precision-give-the-original-first-derivatives-for-two-fixed-rank-two-fermat-cubics.md)。

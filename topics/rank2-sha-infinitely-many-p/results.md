@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4120（Four unprojected Fourier coefficients at each precision give the original first derivatives for two fixed rank-two Fermat cubics）**。两个固定秩二 Fermat 三次曲线的真原导数在每个精度由四枚未施普通投影的 Fourier 系数给出，全部旧迹、局部互扭及正规化保留。[完整证明](results/R4120-four-unprojected-fourier-coefficients-at-each-precision-give-the-original-first-derivatives-for-two-fixed-rank-two-fermat-cubics.md)。
+
 - **R4116（An exchange-invariant diagonal reference with exactly zero first derivative for two fixed rational rank-two curves）**。满足真 tame 条件的共同四中心参考，其未重标调节子在反演下不变且首导为零，从而原两目标调节子的首导无需扣去参考首导。[完整证明](results/R4116-an-exchange-invariant-diagonal-reference-with-exactly-zero-first-derivative-for-two-fixed-rational-rank-two-curves.md)。
 
 - **R4112（Two fixed rational rank-two curves share one primitive diagonal reference and one good Hecke operator measures both original first derivatives）**。两条固定秩二曲线共享同一整本原 Kato 参考和一个固定 Hecke 观测；真实四阶 Hankel 秩恰为二加原非零首导个数，参考二阶块独立非零。[完整证明](results/R4112-two-fixed-rational-rank-two-curves-share-one-primitive-diagonal-reference-and-one-good-hecke-operator-measures-both-original-first-derivatives.md)。
