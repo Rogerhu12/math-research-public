@@ -415,3 +415,5 @@
 - [R4307](results/R4307-a-curvature-allowance-for-the-larger-normal-profiles.md) 在原载体固定坐标假设下，为较大法向微形给出实际曲率损失及固定平滑余量；总场须满足完整一二阶界，度量仍按完整Gram计价。
 
 - [R4311](results/R4311-exact-frozen-cancellation-at-both-pressure-tips-with-one-common-scale.md) 对两个已记录压力输入及明确初始曲率盒，给出同尺度双波与法向均值的全路径精确领先抵消；冻结快变量曲率<2.91、法向高度<54nm。
+
+- [R4315](results/R4315-exact-longitudinal-price-of-a-tapered-standing-wave.md) 冻结圆柱上有限纵向包络的全横相位领先价格精确等于max(最大残余半宽, 平均半宽+平均纵压绝对值)，两端材料位移固定。

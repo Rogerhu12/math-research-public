@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: c4747262a0149757b5ffe97af80c0485a1df6427
+Latest README comparison: da201c36310226bab346bd1acbd834370422ee2f
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: c4747262a0149757b5ffe97af80c0485a1df6427
 
 ## 最近结论
 
-[R4311](results/R4311-exact-frozen-cancellation-at-both-pressure-tips-with-one-common-scale.md) 对两个已记录压力输入及明确初始曲率盒，给出同尺度双波与法向均值的全路径精确领先抵消；冻结快变量曲率<2.91、法向高度<54nm。
+[R4315](results/R4315-exact-longitudinal-price-of-a-tapered-standing-wave.md) 冻结圆柱上有限纵向包络的全横相位领先价格精确等于max(最大残余半宽, 平均半宽+平均纵压绝对值)，两端材料位移固定。
