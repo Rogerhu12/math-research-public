@@ -398,3 +398,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 11:56:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 原三剖面28谐波幅.04实际.223127 ppm，直接.05升至42.6085 ppm；只登记本离散大步失败，宏幅改走动态九剖面与真实弦续解。
 
 - 2026-12-14 11:58:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。采用15cf3e6d实际物和143姿共用双材料导投影，保物理全管，按同一自由靶约束再算全时间网。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+
+- 2026-12-14 11:59:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 接入已有R935余因子Gauss校准，完整三分量不除以单个主项；先检代数、全Jacobian及校准后真实位置，尚无新宏幅结论。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。

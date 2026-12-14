@@ -5,7 +5,7 @@
  "pole_intervals": 41,
  "pole_terms": 10,
  "harmonics": 28,
- "angles": 97,
+ "angles": 65,
  "offsets": [
   0,
   0.173,
@@ -20,27 +20,12 @@
   0.713,
   0.933
  ],
- "check_angles": 193,
+ "check_angles": 161,
  "check_pole": 101,
  "amplitudes": [
-  0.041,
-  0.042,
-  0.043,
-  0.044,
-  0.045,
-  0.047,
-  0.05,
-  0.055,
-  0.06,
-  0.075,
-  0.095,
-  0.12,
-  0.16,
-  0.21,
-  0.27,
-  0.34
+  0.04
  ],
- "iterations": 28,
+ "iterations": 0,
  "damping": 1e-8,
  "tolerance": 2e-8,
  "advance_tolerance": 0.000005,
@@ -55,7 +40,7 @@
  "recovery_radial": 501,
  "ode_rtol": 1e-11,
  "ode_atol": 1e-13,
- "purpose": "Continue the complete nine-profile .04 state at .041 and larger amplitudes; do not repeat the already sub-ppm starting stage. Preserve all nine metric controls, independent polar parameter, full 28-harmonic shape and exact moving rotational baseline. The metric is still being selected, not claimed fixed through this search.",
+ "purpose": "Reuse the proved R935 cofactor Gauss calibration in the complete restored nine-profile .04 sphere, including spatial first derivatives, angular second derivatives and actual Cartesian recovery. The physical field has exactly det B=K without dividing by one curvature component. Test the algebra through a=0 and parabolic raw inputs, the complete restored Jacobian, the nonzero metric baseline and actual positions before any optimization. This gate does not claim a larger amplitude or a fixed-g solution.",
  "ramp_knots": 17,
  "canonical_fit": true,
  "mean_profile_gauge": false,
@@ -187,5 +172,6 @@
   4,
   5,
   6
- ]
+ ],
+ "cofactor_gauss": true
 }
