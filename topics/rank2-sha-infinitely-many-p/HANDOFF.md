@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：5e0c59213e44782156258c14ecf62048a4c0cb8b
+最近读过的提交：562821698c3241fa3b698693b3f76f4e71e0fe78
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）；有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口。
 
@@ -90,6 +90,6 @@ $$
 
 ## 新增数学结论
 
-### R4127：A short Euler product lowers the true first-orbit geometric means and forces simultaneously minimal valuations in all four Fermat rows
+### R4288：Two single-place directions in the compositum of two Heegner towers preserve the entire old divisible primary
 
-在原首圈的允许共轭上插入长度 log log X 的正短 Euler 权，逐个计算带角单项式的真正主项，并以原格点界、Brun–Titchmarsh 和分裂素数 Mertens 控制误差。中心值非负且共同密度一非零，使四行几何均值同时 ≪(log₃ℓ)^{-1/2}；代入真实整数范数得 Σt≤d/2−(1/2−o(1))d log₄ℓ/logℓ，d=φ(ℓ+1)/2。原实平方根强制两共轭扭的 t 之和偶，故19、37两对共同有至少(1−o(1))d log₄ℓ/logℓ个四行均最小的角。原 k=1 仍为指定素位；不将这些共轭的最小值挪到 k=1，尚无无穷主命题。[完整证明](results/R4127-a-short-euler-product-lowers-the-true-first-orbit-geometric-means-and-forces-simultaneously-minimal-valuations-in-all-four-fermat-rows.md)。
+在两个真正 Heegner 反圆塔的四次合成域上构造两条单一实素位方向。Cornut–Vatsal 与 Nekovář 在同一研究素数的有理 Selmer 消失，给每条方向高层点群稳定、通常主部限制单射，故原可除线在两条混合方向各保留 a−O(1) 精度而在合成域消失。原双轴交核严格等于 ker(I₁I₂W)/(ker I₁+ker I₂)。显式兼容整数点格模型在任意多条独立轴都产生同一高阶交核，仍无混合有理特征；据此排除单靠独立域与混合 Selmer 消失就强迫原可除线独立的推理。没有把实际 Sha 换成该模型或声称得到有限性。[完整证明](results/R4288-two-single-place-directions-in-the-compositum-of-two-heegner-towers-preserve-the-entire-old-divisible-primary.md)。
