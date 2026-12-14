@@ -281,3 +281,5 @@
 - 2026-12-14 19:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [真靶曲率分解](results/R940-a-single-ambient-coefficient-field-for-a-fixed-metric-without-the-seam-jump.md#computing-curvature-without-third-derivatives-of-the-reference)。环境场曲率仅用两个二喷。常凸权真K按各姿实体K和联络差精确分解，续原物检测。
 
 - 固定等权g的直接1ppm线性谱球批49375673239未接受位置更新，细网仍114.626637ppm；后续在同g同两张网上依次试当前峰.90/.97/.995倍的谱球，选改善真实独立最大峰的实际步，避免不满足线性可行性却宣称进入1ppm。
+
+- 压缩HANDOFF/open中已完整登记的小弦C2/C3静态条目，保留原笔记与关键未过门；活动项继续为宏幅真实修形、固定仿射度量和全时实际运动。
