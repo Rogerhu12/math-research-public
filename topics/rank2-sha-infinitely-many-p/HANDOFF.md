@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：2def9344c44393a71fd850efcd9b9671d9bdb873
+最近读过的提交：aafe097a49b90a203928f91f060cde83d68b8ade
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@ R3867 至3899 的指定 Weber 零、完整零除子和非阿贝尔分歧计算�
 只在公开仓库 Actions 进行数学计算。终端暂离线，继续以仍可用的集成同步；恢复后补实际拉取及 README 差异检查。
 
 ## 新增数学结论
-
-### R3478：Two genuine mixed tame angular readings recover one derived Euler face of the whole original symbol, including the identity-Frobenius branch
-
-两个真混合驯角在原恒等 Frobenius 支上回收完整旧表的一个导出 Euler 面，旧第三系数准确读出原二阶符号。[完整证明](results/R3478-two-genuine-mixed-tame-angular-readings-recover-one-derived-euler-face-of-the-whole-original-symbol-including-the-identity-frobenius-branch.md)。
 
 ### R3482：Three genuine first angles on the highest Euler primitive recover the entire original tame table without losing an old derivative
 
@@ -70,3 +66,7 @@ R3867 至3899 的指定 Weber 零、完整零除子和非阿贝尔分歧计算�
 ### R3486 — The original second tame coefficient on the entire oldspace and a nonzero rank-zero quadratic test on every original unit-wedge branch
 
 原固定旧空间的二阶符号由复二阶导数之比统一定标；同一原单位楔支另有秩零双退化的真二阶单位对照。[完整证明](results/R3486-the-original-second-tame-coefficient-on-the-entire-oldspace-and-a-nonzero-rank-zero-quadratic-test-on-every-original-unit-wedge-branch.md)。
+
+### R3490 — Two individual residues at five on a fixed rank-zero twist and one physical row for the entire original second coefficient
+
+固定秩零二次扭的两个真实旧剩余可分别读取；四重退化使一条物理旧行的二阶系数准确等于原二阶量。[完整证明](results/R3490-two-individual-residues-at-five-on-a-fixed-rank-zero-twist-and-one-physical-row-for-the-entire-original-second-coefficient.md)。
