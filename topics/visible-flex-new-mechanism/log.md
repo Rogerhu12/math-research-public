@@ -387,3 +387,5 @@
 - 2026-12-14 13:25:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [两组真实接触下界](results/R940-two-real-contact-witnesses-above-78-13867-and-76-36529-ppm-before-and-after-the-physical-changes.md)。四十原标>78.1386733 ppm，七改角径版同射线>76.3652913 ppm。 续全域位置和曲率。
 
 - 2026-12-14 13:26:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [实物76.3高区任意应变可由真位置一变逼近](results/R940-every-first-order-metric-change-on-the-remaining-76-3-region-is-available-by-physical-perturbation.md)。七改角径版整峰二矩形、142链接皆非特征，故最优价可保首姿严格下降，未定步长。 续全域位置和曲率。
+
+- 2026-12-14 13:27:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。76.3652913真峰时2与35.75一侧改材角，实物不动整验76.3。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
