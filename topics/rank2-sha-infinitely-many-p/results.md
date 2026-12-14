@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4007（The true nonlinear ordinary readings are transcendental over the local algebraic closure at every sufficiently small nonzero scale）**。充分小非零尺度的真正非线性读数及全部平移导数在局部代数闭包上线性独立，排除直接写成有限代数系数 Baker 对数和；原中央阶仍未定。[完整证明](results/R4007-the-true-nonlinear-ordinary-readings-are-transcendental-over-the-local-algebraic-closure-at-every-sufficiently-small-nonzero-scale.md)。
+
 - **R4003（Every logarithmic order of the full trivial-tame primitive-shell spectrum survives even after the old depth term is eliminated）**。真平凡 tame 谱经任意小 wild 盘局部化后仍有不可去对数项；每阶均非零，删除旧深度项也不把它化为原二阶单项。[完整证明](results/R4003-every-logarithmic-order-of-the-full-trivial-tame-primitive-shell-spectrum-survives-even-after-the-old-depth-term-is-eliminated.md)。
 
 - **R3999（An exact universal spectral multiplier on the original Amice measure for the entire primitive-shell deformation）**。完整 primitive 壳变形是同一原 Amice 测度乘一个真正解析谱权；单位上的 Ramanujan 读数与横向 log² 权均精确保留。[完整证明](results/R3999-an-exact-universal-spectral-multiplier-on-the-original-amice-measure-for-the-entire-primitive-shell-deformation.md)。
