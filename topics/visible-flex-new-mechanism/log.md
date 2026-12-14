@@ -427,3 +427,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 17:34:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。75.4原453物全12240对真最险标签下界从>1增强至>50ppm。10556对双真实钟，余1684对全程焦半径≥.299122。49347914727四批全返。
 
 - 2026-12-14 17:34:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 缩短HANDOFF，把较早六短段/四空档和长脚本续算列表存入[notes/2026-12-14-handoff-before-the-two-sign-reach-pressure.md](notes/2026-12-14-handoff-before-the-two-sign-reach-pressure.md)的完整时点快照，当前H保留索引及最新结论；没有删除论证或改变完成状态。
+
+- 2026-12-14 17:34:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 续接原生双库部分克隆与main pull，下一320分钟每20分钟执行一次并复核三份README及私库QUEUE；若README变更即转读差异。该段与现行原生段重叠，避免小时维护空档。
