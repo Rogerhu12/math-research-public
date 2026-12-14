@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：4142abe018032616290afd553b992a41bd087836
+最近读过的提交：239dd8c555f09eaa67bf05d7da036fb16ba5719a
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）；有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留完整入口。
 
@@ -54,10 +54,6 @@ R3880–3892 的 Kato 整格、R4112 共同参考、旧七幂塔与 Heegner 入�
 
 ## 新增数学结论
 
-### R4079：One fixed logarithmic germ on the primitive fiber removes the upper two thirds of every old pole without changing the original residue
-
-独立于 p 的旧反枝对数序列逐项给真实高主部，可删除每个旧极的上约三分之二且不改原 O 留数，无新极。[完整证明](results/R4079-one-fixed-logarithmic-germ-on-the-primitive-fiber-removes-the-upper-two-thirds-of-every-old-pole-without-changing-the-original-residue.md)。
-
 ### R4083：The last primitive pole is a common Hasse constant and the ordinary digit uses only the last third of one fixed logarithmic sequence
 
 原普通数位仅由一个固定对数序列的末约三分之一读取；最后简单极的共同 Hasse 项、固定基点常数及多项式余项在原泛函全消。[完整证明](results/R4083-the-last-primitive-pole-is-a-common-hasse-constant-and-the-ordinary-digit-uses-only-the-last-third-of-one-fixed-logarithmic-sequence.md)。
@@ -81,3 +77,7 @@ R3880–3892 的 Kato 整格、R4112 共同参考、旧七幂塔与 Heegner 入�
 ### R3594：Bounded classical Fermat ratios with prescribed marked valuations and no denominator at any prescribed split prime
 
 以同导子秩零反扭作分母，得到同一正有理数在任意指定裂素（含旧导子素）的精确原阶赋值及无该处分母；细权进度上两中心值均值相同，给大量实际有界比值和简约分母下界。尚缺余处分母上界或原阶上界。[完整证明](results/R3594-bounded-classical-fermat-ratios-with-prescribed-marked-valuations-and-no-denominator-at-any-prescribed-split-prime.md)。
+
+### R4252：Three cubic coefficients of genuine Hida–Rankin functions recover the original prime-conductor second symbol with bounded loss at arbitrary depth
+
+真正 Hida–Rankin 函数的全部非平凡 tame 谱经一次共同 Gauss／群元校准后有整插值；三个真实三次系数以公式 (9) 恢复原 H_q，仅损失固定 3v_p(−2L′_p(E^d)) 位，不依赖 q、深度或源的 tame 一导。指定组合的非零仍待证。[完整证明](results/R4252-three-cubic-coefficients-of-genuine-hida-rankin-functions-recover-the-original-prime-conductor-second-symbol-with-bounded-loss-at-arbitrary-depth.md)。
