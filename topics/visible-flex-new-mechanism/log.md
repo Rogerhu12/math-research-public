@@ -308,3 +308,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 16:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实表混合17价](notes/R940-eight-signed-physical-matrices-and-a-free-metric-in-the-quartic-control-update.md#mixing-both-physical-search-results-before-the-maximum)。49330260335/J151797156918，两格最低11/16，75.09632，独验1200×11×16给75.136688，真最大样本移到.12199。
 
 - B核对宏幅原物的真实三次段内钟。半结点改动在独网286姿降至76.44 ppm，整钟从77.31升至77.45；[原始比较与固定实位坐标](notes/R940-whole-disk-prices-on-the-actual-spindle-and-on-its-squared-radius.md#the-same-physical-update-on-the-whole-time-interval)。
+
+- 2026-12-14 16:29:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。将时控制暂压到128实样，分块组真方向压力，联动任意形角径二喷，范围扩大到75 ppm余250及其邻共1034对。真验仍用原生全多项式。更新角投影工流。

@@ -1,16 +1,20 @@
-name: Double both resolutions of the physical fields at fixed charts and fixed comparison
+name: Reprice every high position above 75 ppm with compressed time samples
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_double_both_cartesian_resolutions_at_the_fixed_poses_and_retest_the_unmoved_material_charts.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_compressed_temporal_controls_and_cartesian_smoothing_on_all_250_remaining_pairs_above_75.py'
   workflow_dispatch:
 permissions:
   contents: read
   actions: read
 jobs:
   rolling_disk:
+    strategy:
+      fail-fast: false
+      matrix:
+        region: [0, 1, 2, 3]
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 340
     env:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -37,33 +41,24 @@ jobs:
           sparse-checkout: |
             /topics/visible-flex-new-mechanism/scripts/r940_common_angular_speed_on_the_hundred_and_forty_two_real_pieces.py
             /topics/visible-flex-new-mechanism/scripts/r940_exact_quadratic_updates_for_the_fixed_middle_of_the_actual_motion.py
-            /topics/visible-flex-new-mechanism/scripts/r940_compact_cartesian_pulses_over_the_active_material_cells_of_the_43_affine_links.py
-            /topics/visible-flex-new-mechanism/scripts/r940_adaptive_small_support_columns_at_the_actual_cartesian_gram_gradients.py
-            /topics/visible-flex-new-mechanism/scripts/r940_joint_low_mode_normal_and_tangential_positions_against_one_moving_physical_middle.py
-            /topics/visible-flex-new-mechanism/scripts/r940_fine_material_contact_rows_for_every_link_and_the_same_physical_middle.py
-            /topics/visible-flex-new-mechanism/scripts/r940_accumulate_relinearized_material_contacts_at_the_true_updated_middle.py
-            /topics/visible-flex-new-mechanism/scripts/r940_freeze_the_recovered_physical_middle_and_refine_all_71_displacements.py
-            /topics/visible-flex-new-mechanism/scripts/r940_free_common_metric_envelope_over_142_real_links_and_symmetric_mirrors.py
-            /topics/visible-flex-new-mechanism/scripts/r940_matching_chords_as_coupled_physical_displacement_rows_for_every_real_link.py
-            /topics/visible-flex-new-mechanism/scripts/r940_relinearized_focal_and_position_constraints_with_a_shared_true_middle_on_every_real_link.py
-            /topics/visible-flex-new-mechanism/scripts/r940_anisotropic_transfer_windows_for_joint_four_direction_refinement_with_endpoint_witnesses.py
-            /topics/visible-flex-new-mechanism/scripts/r940_a_shared_material_metric_schur_complement_with_independent_mid_links_and_knot_controls.py
-            /topics/visible-flex-new-mechanism/scripts/r940_a_frozen_intrinsic_center_of_the_real_40_span_inputs_and_independent_physical_updates.py
-            /topics/visible-flex-new-mechanism/scripts/r940_signed_quadratic_midpoint_weights_in_the_coupled_physical_pressure_solve.py
-            /topics/visible-flex-new-mechanism/scripts/r940_equivariant_world_cubic_deformations_of_the_forty_span_positions_and_the_independent_focal_retest.py
-            /topics/visible-flex-new-mechanism/scripts/r940_two_component_material_diffeomorphisms_and_ambient_cubics_with_the_axial_labels_fixed.py
-            /topics/visible-flex-new-mechanism/scripts/r940_all_angular_quarter_knots_in_the_coupled_true_interior_height_and_full_inverse_material_chart.py
-            /topics/visible-flex-new-mechanism/scripts/r940_a_fixed_hermite_reference_for_both_material_coordinates_including_the_last_polar_span.py
-            /topics/visible-flex-new-mechanism/scripts/r940_double_both_cartesian_resolutions_at_the_fixed_poses_and_retest_the_unmoved_material_charts.py
-            /topics/visible-flex-new-mechanism/scripts/r940_fix_the_symmetric_cubics_with_zero_center_derivatives_and_reprice_each_material_chord.py
-            /topics/visible-flex-new-mechanism/scripts/r940_all_one_hundred_forty_three_calibrated_physical_knots_and_one_continuous_octant_target.py
-            /topics/visible-flex-new-mechanism/scripts/r940_correct_both_material_signs_and_both_true_principal_curvatures_by_the_same_compact_position.py
-            /topics/visible-flex-new-mechanism/scripts/r940_transverse_physical_height_with_mirror_compatible_normal_interpolation_and_four_integral_recoveries.py
+            /topics/visible-flex-new-mechanism/scripts/r940_rotated_gradient_stresses_for_the_original_middle_and_independent_static_corrections.py
+            /topics/visible-flex-new-mechanism/scripts/r940_two_physical_times_with_independent_rotated_gradients_and_an_unknown_common_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_interval_enclosure_for_successive_compact_cartesian_controls_on_the_43_affine_links.py
+            /topics/visible-flex-new-mechanism/scripts/r940_verify_frozen_material_ceilings_after_each_accumulated_physical_update.py
+            /topics/visible-flex-new-mechanism/scripts/r940_refine_the_persistent_material_ceilings_including_endpoint_pulses.py
+            /topics/visible-flex-new-mechanism/scripts/r940_position_jets_of_the_joint_72_real_controls_with_the_full_cubic_history.py
+            /topics/visible-flex-new-mechanism/scripts/r940_preserve_the_principal_curvatures_of_the_moving_joint_trajectory_with_an_affine_lower_bound.py
+            /topics/visible-flex-new-mechanism/scripts/r940_direct_tensor_bernstein_products_of_material_derivatives_with_the_full_common_center.py
+            /topics/visible-flex-new-mechanism/scripts/r940_a_positive_matching_of_true_directional_prices_on_the_72_control_motion.py
+            /topics/visible-flex-new-mechanism/scripts/r940_one_coordinate_invariant_metric_center_from_the_full_time_bernstein_inequalities.py
+            /topics/visible-flex-new-mechanism/scripts/r940_every_material_and_time_parameter_with_a_new_40_interval_correction_and_wider_position_bounds.py
+            /topics/visible-flex-new-mechanism/scripts/r940_calibrate_all_three_true_mirror_lengths_by_a_continuous_family_of_physical_diagonal_maps.py
+            /topics/visible-flex-new-mechanism/scripts/r940_compressed_temporal_controls_and_cartesian_smoothing_on_all_250_remaining_pairs_above_75.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
       - run: |
-          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 cvxopt==1.3.2
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 cvxopt==1.3.2 python-flint==0.8.0
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           ref: '554be078d5bd86845aef8ab1a0ba1fc435b7fcb4'
@@ -84,6 +79,18 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
+            /topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '347a16113ba2d21eafa954b9afe782ab35f6e730'
+          fetch-depth: 1
+          filter: blob:none
+          path: support
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
+            /topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py
       - name: Restore the actual physical control field
         env:
           GH_TOKEN: ${{ github.token }}
@@ -146,10 +153,45 @@ jobs:
           unzip moving.zip 'link-*.npz'
           for delay in 0 10 30 90; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16724441738/zip" > pulses.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16725585012/zip" > result.zip; then break; fi
           done
-          echo '0b47369f672856c382f375f9f74256c932ae8d0fae0702a3495f460d4d71a44e  pulses.zip' | sha256sum -c -
-          unzip pulses.zip 'compact-pulses.json'
+          echo '0d2196ff2b2804874a2739a899399e32e6cf5543103e582537f2bae14b73cdd3  result.zip' | sha256sum -c -
+          unzip result.zip 'bounds-0.json'
+          echo '8388ede425b8f915015ea6f093596fcc2581c156882bf7da961f4a5669ae376c  bounds-0.json' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16724583705/zip" > result.zip; then break; fi
+          done
+          echo 'a4db02b5e54b3a49f15400b286583501aaa0336b8953936f06373bd1c46c420f  result.zip' | sha256sum -c -
+          unzip result.zip 'bounds-1.json'
+          echo 'c030638fb1063531cc047f50d173d30bc4bb42fe07278c00b6f77c6c81d67175  bounds-1.json' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16724579484/zip" > result.zip; then break; fi
+          done
+          echo '7899f40dbb76e00eae0bfdbf6ac5ff39eb3a5d78272125484d0b0d852194bd57  result.zip' | sha256sum -c -
+          unzip result.zip 'bounds-2.json'
+          echo '998d960ccb60a6a6ae597fa1d44681a9084743feb8ca8c2b09696d904250953e  bounds-2.json' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16725196243/zip" > result.zip; then break; fi
+          done
+          echo '3944ce38b683543489dd69ff7aba9af66eb5b99bfc0c977da7cecdeca06f69e5  result.zip' | sha256sum -c -
+          unzip result.zip 'bounds-3.json'
+          echo 'a626519e5964185d576df054a98bf4acef9965d58bf7b3a5d67cbd791ac209c7  bounds-3.json' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16724991723/zip" > result.zip; then break; fi
+          done
+          echo '561dd712b0c99dca2addb9d8245187051cae296c0970e11a740f1ca2577a1afe  result.zip' | sha256sum -c -
+          unzip result.zip 'updated-cells.json'
+          echo '199362d84518c4947c782eea699fd0ec28780520f36e35f718a6e124a15bcad7  updated-cells.json' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16724441738/zip" > result.zip; then break; fi
+          done
+          echo '0b47369f672856c382f375f9f74256c932ae8d0fae0702a3495f460d4d71a44e  result.zip' | sha256sum -c -
+          unzip result.zip 'compact-pulses.json'
           echo '7343a10088f49df696a7457993d51c9b37bb906e92460626f14a84fcb0b137aa  compact-pulses.json' | sha256sum -c -
           for delay in 0 10 30 90; do
             sleep "$delay"
@@ -174,46 +216,108 @@ jobs:
           echo '0d04243d5ee08d40b134c2cce2d3b67806b839371e407768d48b64a28eb7501b  lifted-pressure.npz' | sha256sum -c -
           for delay in 0 10 30 90; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16751993330/zip" > wake.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16750356960/zip" > seed.zip; then break; fi
           done
-          echo '3ec73494f44fdd02105fc45f7e6a5f5f484b12d17b26ba1b106d722b932f1a31  wake.zip' | sha256sum -c -
-          unzip wake.zip 'quarter-interior.npz'
+          echo '2b6278e25f37f8df6c66e3980d7b0e03f14724c56e5905ea8360b0ea3674e09d  seed.zip' | sha256sum -c -
+          unzip seed.zip 'chosen-36.json' 'chosen-65.json' 'chosen-73.json' 'chosen-60.json'
           for delay in 0 10 30 90; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16755321483/zip" > center.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16759155255/zip" > seed.zip; then break; fi
           done
-          echo '5f0a8a9570444cabd96839cc7be097646cfa49a0e5ebd95318da39d3ad69ee5b  center.zip' | sha256sum -c -
-          unzip center.zip 'hermite-center.npz'
+          echo 'b9f3eb74746d7f33515a1ed0d92401ef82bc3fcb5cdd4eff3f4f0a65bfae0d6f  seed.zip' | sha256sum -c -
+          unzip seed.zip 'chosen-120.json'
           for delay in 0 10 30 90; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16757225569/zip" > clocks.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16759181838/zip" > seed.zip; then break; fi
           done
-          echo 'c89d1851d146edca474a2ca0d66f5bf23ecd7ef757d33d826fd17e2cb1c7844a  clocks.zip' | sha256sum -c -
-          unzip clocks.zip 'all-times.npz'
+          echo '686bb32ccf54326be44fda9f1c12a33c01dce483873cd9b1d0fe81b4a1f61436  seed.zip' | sha256sum -c -
+          unzip seed.zip 'chosen-16.json' 'chosen-44.json' 'chosen-49.json' 'chosen-66.json' 'chosen-103.json' 'chosen-104.json' 'chosen-117.json' 'chosen-111.json'
           for delay in 0 10 30 90; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16777045705/zip" > radial.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16759284653/zip" > seed.zip; then break; fi
           done
-          echo 'fdc9ef14f8dc829e8bb6a433ce553d49c1933628d637d3de69ad07f00b0e4f39  radial.zip' | sha256sum -c -
-          unzip -p radial.zip retained.npz > radial.npz
+          echo '8a1dfff05425ced8c86de2b9545bbb1580d89a061e71f6d3abf54dca9e1a3a4f  seed.zip' | sha256sum -c -
+          unzip seed.zip 'chosen-55.json' 'chosen-97.json' 'chosen-110.json'
           for delay in 0 10 30 90; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16779132282/zip" > earlier.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16763386100/zip" > seed.zip; then break; fi
           done
-          echo '1449664bd7136679abe278d9596f80ed17a604971cc80435ca8c8d501c4f173a  earlier.zip' | sha256sum -c -
-          unzip -p earlier.zip retained.npz > earlier.npz
-      - name: Optimize true positions with full mirror parity and two-jet retest
+          echo '9a3d197c26d3da808b9fb1fe3b6fde0ec4c2d9c5d8833621cbd15f0ec1fda396  seed.zip' | sha256sum -c -
+          unzip seed.zip 'strain-vertices-36.json'
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16762109346/zip" > seed.zip; then break; fi
+          done
+          echo '41c13d9c19b286c141749168c5abf288c4ebd18d1d44215e58f30c1a8be1b3c8  seed.zip' | sha256sum -c -
+          unzip seed.zip 'strain-vertices-55.json'
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16761714597/zip" > seed.zip; then break; fi
+          done
+          echo '8485a4d54e12bf147aca98b0f59fba50d3f000b170cff4f185a9f464554035c3  seed.zip' | sha256sum -c -
+          unzip seed.zip 'strain-vertices-97.json'
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16763151425/zip" > seed.zip; then break; fi
+          done
+          echo 'fc2de225f865bde8e0058d9bbef93d8a9ffe76c8e56bbff8d84c45e04270c898  seed.zip' | sha256sum -c -
+          unzip seed.zip 'strain-vertices-110.json'
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16772471221/zip" > levels.zip; then break; fi
+          done
+          echo '3d3c183374c4a9735e446aa31f2ddef98f81b5724ee546b9a5b234467535eaa6  levels.zip' | sha256sum -c -
+          unzip levels.zip 'full-levels.json'
+          echo 'c327b8030e6901d76f0c505c15d8a8dd388c9d530b518e7583bf79d3e48d6710  full-levels.json' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16778210854/zip" > levels.zip; then break; fi
+          done
+          echo 'e695dae42b5a98cb9369d210fc9d1dc33367620988aa7f2f285ecca8503aab7a  levels.zip' | sha256sum -c -
+          unzip levels.zip 'levels-0.json'
+          echo 'e04094e514f34e524f18e18a9f1d1f638bd3ffd574002dea33fecbb8a37c10a2  levels-0.json' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16775132786/zip" > levels.zip; then break; fi
+          done
+          echo '5e3aeb7898dc94f68ca2775f35699e4c6d6b3f5efba4cc5da77aff8e149c9980  levels.zip' | sha256sum -c -
+          unzip levels.zip 'levels-3.json'
+          echo '771d3b7de984df799d03c914a6fb7de28fb339a8cc2a23f415c456cbff6d8e19  levels-3.json' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16774475128/zip" > levels.zip; then break; fi
+          done
+          echo 'e76d77617d5bd9c6c84afdb7c4235c385c6dedd9668632edfc887a20fffc9193  levels.zip' | sha256sum -c -
+          unzip levels.zip 'levels-1.json'
+          echo '3e3fd83b2a137bc9f3bc77a9f22356c1acae959ec5b26b162fea2ee308e4c377  levels-1.json' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16771725874/zip" > levels.zip; then break; fi
+          done
+          echo '691efec81aa7de3a2323b6d6f122811d85db7eb29c9ad77223f8f7242d8871f8  levels.zip' | sha256sum -c -
+          unzip levels.zip 'levels-2.json'
+          echo '05b158d0cf681453fc0c4d6a6da3b5cba3017652280e944489348688693f9c6a  levels-2.json' | sha256sum -c -
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: 'ec8badbd5775c50b7c11b3f82916e6f5b99379e8'
+          fetch-depth: 1
+          filter: blob:none
+          path: witnesses
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_free_common_metric_envelope_over_142_real_links_and_symmetric_mirrors.py
+            /topics/visible-flex-new-mechanism/scripts/r940_matching_chords_as_coupled_physical_displacement_rows_for_every_real_link.py
+      - name: Fit one displacement jet and enclose all touched positions and curvatures
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_double_both_cartesian_resolutions_at_the_fixed_poses_and_retest_the_unmoved_material_charts.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_compressed_temporal_controls_and_cartesian_smoothing_on_all_250_remaining_pairs_above_75.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json
-
+          python "$program" "support/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" "support/$parameters" "affine/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" lifted-pressure.npz ${{ matrix.region }}
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: refined-physical-pressure
+          name: global-pressure-${{ matrix.region }}
           path: |
-            retested.npz
-            retained.npz
+            global-*.json
           retention-days: 14
           if-no-files-found: error
