@@ -1,0 +1,26 @@
+name: Certify every pair of switching normals on the full long-route spindle receiver
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_bound_every_normal_cone_of_the_two_convex_bodies_in_the_revised_long_route_spindle.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cone:
+    strategy:
+      fail-fast: false
+      matrix:
+        cap: [0, 1]
+        section: [0, 1, 2, 3, 4, 5, 6, 7]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      CAP: ${{ matrix.cap }}
+      SECTION_ID: ${{ matrix.section }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip -q install python-flint
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_bound_every_normal_cone_of_the_two_convex_bodies_in_the_revised_long_route_spindle.py
