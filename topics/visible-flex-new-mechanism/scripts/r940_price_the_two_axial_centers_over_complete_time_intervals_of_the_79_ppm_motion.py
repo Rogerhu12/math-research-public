@@ -43,7 +43,7 @@ def hulls(boxes):
 
 
 def support(box):
-    p=box[:3].copy();p[2]-=C
+    p=[box[0],box[1],box[2]-C]
     N=cross(box[6:],box[3:6])
     T=sum(v*w for v,w in zip(p,N))
     M=sum(w*w for w in N)
@@ -105,4 +105,5 @@ def main():
     print('CENTER_TOTAL',json.dumps(dict(panels=which,cells=102*len(rows),failed=len(fail),examples=fail[:20],
           elapsed=time.monotonic()-start)),flush=True)
     Path('full-cap-center-panels.json').write_text(json.dumps(rows))
+    if fail:raise RuntimeError('some time links remain unverified')
 if __name__=='__main__':main()
