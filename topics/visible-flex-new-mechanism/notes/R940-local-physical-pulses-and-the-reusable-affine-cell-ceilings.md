@@ -163,3 +163,23 @@ Values rounded up. None of these nonzero new steps passes the sampled curvature 
 | 1 | 16727582165 | d4cde0f7bbe032fa9867a022464a68e22183a8f5127b4e768847536f73764c3a | 519c3f4a997596203f68cb79fe8af9ddfeaaac39aead2806b4e15ba56cb6e565 |
 
 Ordered validation SHA-256 values are 403dd58668280aba5142d49e9b0c6788ec90ee36f58f8a929cc5302977ef5f48 and 3a5380751a9606b45eeb955e08e34d31d26e4c499549c77f7accafc7edd12f90.
+
+## True physical changes driven by two or four directional terms
+
+[Joint solver](../scripts/r940_matching_chords_as_coupled_physical_displacement_rows_for_every_real_link.py), commit ba8a3c3d4d38e37f164110ccb19b9e76178e84d4, [run 49236943228](https://github.com/Rogerhu12/math-research-public/actions/runs/49236943228). Start with the 123 compact terms and the fourth moved middle shift above. Keep its 20 angular intervals and 29 radial knots and all its position coefficients as the origin of the new unknown. For every sampled site use both halves of the physical motion in the same material frame. Compare the two-term generalized eigenvalue ratio to combinations of two exposed rays per sign using intersections on the doubled-angle circle. All retained combinations are valid lower tests for the free center. They need not be exhaustive. If the two positive total Gram prices are $A,B$, the directional pressure on the actual coefficient variation is $2(BdA-AdB)/(A+B)^2$. The active velocity of one direction therefore enters its squared Gram derivative with a factor $4B/(A+B)^2$ times its upper barycentric weight or $-4A/(A+B)^2$ times its lower weight. Accumulate these terms at both adjoining position vertices with the affine interpolation weights. This applies to the new position perturbation also on top of each cubic.
+
+Use 130 iterations per phase, stabilization .18. The initial 600 by five-offset half-step survey for the 84 ppm target contributes 16274 cuts, of which 2318 use four terms. All six passes together yield 29624 cuts. The analogous counts at 86 ppm are 11881, 1263, 17903. The last pass only selects and measures a saved trial. Independent nonlinear evaluation on the 960 by nine-offset quarter-time grid gives the following values rounded up.
+
+| Goal | Free center ppm | Actual new middle ppm | Old middle ppm | Focal product | Displacement | Derivative |
+|---|---:|---:|---:|---:|---:|---:|
+| 86 | 86.534 | 93.989 | 98.295 | .998209 | .00003857 | .000824 |
+| 84 | 85.551 | 97.279 | 102.444 | .998209 | .00004639 | .001092 |
+
+Here displacement and derivative compare to the 123-pulse movie. The envelope for the 84 target peaks at radial and angular coordinates (.2850111111111111,.6299547768917033). The pressure procedure improves the sampled free-metric objective even while the comparison with the physical middle gets worse. A single smooth shared tensor and all-time interval bounds still need certification.
+
+| Goal | Archive | ZIP SHA-256 | pressure-position.npz SHA-256 |
+|---|---:|---|---|
+| 86 | 16729000225 | 49ae9516f51960f7ef1f74343107c323316cf65e99632715fbb60de73bdb3239 | bce5f2023ec9afc3ffcafdcef2e59150ceba9e400c436e9e1f3cf95142cf6450 |
+| 84 | 16728855060 | fd0270f778a904527098588b0ea71d66420500c68560fa6c2c092a1bec2cf128 | 53865509d978460e1aa3157223578a5bf4e32c9ac74d54e4cf15fc600991e668 |
+
+The stored coefficients include the previous joint shift. Validation envelope SHA-256 values are ac736902d5cbf8bba2e4a478d2f69def2e52965ae6066741f9bda8726c25a8d5 and e81ab05629948d30322ebb9cc726e2bea373eba776656594813c0c33ae5bdbf4.
