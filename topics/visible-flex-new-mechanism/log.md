@@ -313,3 +313,4 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 11:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [全142段上的独立四次位移](scripts/r940_four_free_bernstein_increments_per_piece_on_the_79_ppm_physical_movie.py)。恢复79 ppm物，开放285个独立物理控制，四次 Bernstein 权按根号分拆，联合所有真非结点、交向价和焦条。
 
 - 2026-12-14 11:24:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。四边配准保留高频原函数，54阶同靶细网峰1372.76、边5.3012 ppm。
+- 2026-12-14 11:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [三十三结点实改与时角谱](notes/R940-moving-the-thirty-three-physical-nodes-and-recovering-the-common-comparison-on-the-entire-sphere.md)。原生 49273775586/49274149099 独检 243.421/242.066 ppm，焦 1.00038/1.00799 未过。49274679459 近腰80阶以上仍约 16 至 20 ppm。
