@@ -1,0 +1,32 @@
+name: Vary the physical initial cap and both entire return disks against one tensor
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_vary_the_complete_initial_cap_and_both_physical_return_disks_in_one_common_tensor_fit.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  shapes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        centers: [90, 180]
+    env:
+      CENTERS: ${{ matrix.centers }}
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip -q install numpy scipy contourpy
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_vary_the_complete_initial_cap_and_both_physical_return_disks_in_one_common_tensor_fit.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: joint-initial-and-return-caps-${{ matrix.centers }}
+          path: |
+            joint-control.npz
+            joint-full-disks.json
