@@ -1,8 +1,8 @@
-name: Solve complete material caps on a single actual middle metric with true focus control
+name: Optimize one comparison and the complete calibrated cap positions over the motion
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_fit_the_two_entire_interchanged_caps_to_the_same_physical_middle_metric_with_a_signed_focal_penalty.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_optimize_one_smooth_comparison_with_the_complete_real_cap_positions_and_verify_intermediate_clock_values.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        modes: [16, 30]
+        modes: [12, 22]
     runs-on: ubuntu-latest
     timeout-minutes: 300
     env:
@@ -57,6 +57,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_equivariant_world_cubic_deformations_of_the_forty_span_positions_and_the_independent_focal_retest.py
             /topics/visible-flex-new-mechanism/scripts/r940_two_component_material_diffeomorphisms_and_ambient_cubics_with_the_axial_labels_fixed.py
             /topics/visible-flex-new-mechanism/scripts/r940_joint_area_null_physical_and_material_corrections_at_every_angular_half_knot.py
+            /topics/visible-flex-new-mechanism/scripts/r940_optimize_one_smooth_comparison_with_the_complete_real_cap_positions_and_verify_intermediate_clock_values.py
             /topics/visible-flex-new-mechanism/scripts/r940_fit_the_two_entire_interchanged_caps_to_the_same_physical_middle_metric_with_a_signed_focal_penalty.py
             /topics/visible-flex-new-mechanism/scripts/r940_correct_the_whole_calibrated_cap_against_its_one_actual_initial_metric_in_cartesian_coordinates.py
             /topics/visible-flex-new-mechanism/scripts/r940_a_single_actual_initial_metric_on_the_waist_calibrated_two_center_caps_and_their_full_radial_equation.py
@@ -178,7 +179,7 @@ jobs:
       - name: Calibrate the true waist and solve all three physical position components
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_fit_the_two_entire_interchanged_caps_to_the_same_physical_middle_metric_with_a_signed_focal_penalty.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_optimize_one_smooth_comparison_with_the_complete_real_cap_positions_and_verify_intermediate_clock_values.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json ${{ matrix.modes }}
 
