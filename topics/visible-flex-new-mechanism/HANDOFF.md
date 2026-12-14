@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：f86aa2b58dd035272dc386a09a7a1f21293882c7。
+最近已读公开根与本题 README 的提交：17528211655553ea75e81793943751026bed4e25。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -48,7 +48,7 @@
 
 [真实中姿换靶](results/R940-a-physical-change-of-the-middle-turn-with-a-full-bridge-under-0-128-ppm.md)。改位<.595微量、桥<.127058 ppm，消短正弧门。取末钟1/128真过渡，保74.75及管.299；另原40区换后整族对固定新真靶<120.127074 ppm、管.298749。[定靶全钟联动](notes/R940-the-actual-142-link-position-solves-on-the-fixed-repaired-middle.md)20步118.83→93.76，独网104.052 ppm。续[两钟区加密](scripts/r940_adaptive_angular_and_meridian_retests_on_the_original_middle_with_the_actual_repair.py)。
 
-[法图指数与加密镜弧](results/R940-turning-and-the-local-index-of-the-gauss-map-under-metric-refinement-with-thickness.md)。极限|k|≥R|K|几乎处处；K>0或K<−1/(2R²)可锚定符号，直交顶点负阈值放至1/3。续[两物整腰核](scripts/r940_curvature_signs_and_the_exact_transverse_cost_at_the_waist_of_each_physical_clock.py)。
+[法图指数与加密镜弧](results/R940-turning-and-the-local-index-of-the-gauss-map-under-metric-refinement-with-thickness.md)。极限|k|≥R|K|几乎处处；K>0或K<−1/(2R²)可锚定符号，直交顶点负阈值放至1/3。续[两物整腰核](scripts/r940_curvature_signs_and_the_exact_transverse_cost_at_the_waist_of_each_physical_clock.py)。续[横率符号](scripts/r940_the_signed_transverse_curvature_and_both_axis_angles_of_the_same_physical_middle.py)。
 
 [镜弧精确双弦门](results/R940-an-exact-two-chord-test-on-mirror-curves-at-one-fixed-induced-metric.md)。原40区及四姿修正的真71靶，若保镜、锚短正弧转向、管≥.298645且谱趋零，则yz三标最大改量在30姿>.000292、35姿>.000278。未排有限1 ppm或换靶。
 

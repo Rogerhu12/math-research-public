@@ -99,3 +99,5 @@
 2026-12-14 21:23 UTC：另选实际H1=dZᵀdZ（原真71+固定594e−9两块位移），以D205 .299首姿为起点，独立80角14783位置系数求完整首姿。保持同H1、R和轴标，640×9参加全曲率约束、800×11另验；与旧570均值g分开登记。输入、SHA、公式见 notes/R940-one-fixed-actual-repaired-middle-and-the-larger-reach-initial-sphere.md。
 - 2026-12-14 21:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_full_area_and_support_responses_after_calibrating_the_eleven_change_movie.py)。十一补三弧实标后真实全域面积差及五个内盘带微扰响应，双极入口用真实五次位置径导外推，测各峰、管余、初径余。
 - 2026-12-14 21:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_a_static_solve_on_the_complete_caps_preserving_the_positive_arc_and_its_true_transverse_derivative.py)。换入全时严格正角率腰后，保整腰及横向一喷，放开其余所有120角、102径实际位置反算。用相同实中姿比较，六姿独立复格。
+
+- 2026-12-14 21:24:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 49395539051确认真中姿腰率全>.013644284，续算完整腰周每格横主曲率和Gauss曲率符号，检查非脐Cauchy领入口。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
