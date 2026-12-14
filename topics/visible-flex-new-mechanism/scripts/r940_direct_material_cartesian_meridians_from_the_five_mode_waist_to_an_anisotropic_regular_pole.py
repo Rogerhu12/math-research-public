@@ -777,42 +777,121 @@ def opening(cfg):
 def curve(C,t):
     return (1.-t)*C[0]+t*C[1] if len(C)==2 else segment(C,t)
 
-def scaled_field(F,s):
-    return F*np.array([1.,1.,s])[None,:,None,None]
-def relative(M,F,reference):
-    a,b,c,hi,lo=pencil(gram(reference),gram(F))
-    return float(np.maximum(abs(hi-1.),abs(lo-1.)).max())
+
+def scalar_maps(N,knots,waves):
+    h=len(knots)-1;m=waves
+    columns={};output=[]
+    for axis in range(2):
+        rows=[];cols=[];weights=[]
+        for i in range(-1,h+2):
+            z=eliminate(i,h,axis==0,True)
+            if z is None:continue
+            for j in range(-1,m+2):
+                if axis==1 and j in (0,m):continue
+                k=j;sign=1.
+                if j<0:k=1;sign=-1. if axis==1 else 1.
+                if j>m:k=m-1;sign=-1. if axis==1 else 1.
+                c=columns.setdefault((axis,z[0],k),len(columns))
+                rows.append((i+1)*(m+3)+j+1);cols.append(c);weights.append(z[1]*sign)
+        output.append((weights,rows,cols))
+    P=[sp.csr_matrix((np.array(w,dtype=float),(r,c)),shape=((h+3)*(m+3),len(columns))) for w,r,c in output]
+    angles=np.linspace(0.,np.pi/2,m+1)
+    maps=[]
+    for a,b in [(0,0),(1,0),(0,1)]:
+        U=sp.csr_matrix(matrix_basis(knots,N.v,a))
+        V=sp.csr_matrix(matrix_basis(angles,N.phi,b))
+        J=sp.kron(U,V,format='csr')
+        maps.append([(J@p).tocsr() for p in P])
+    for row in maps:
+        for q in row:q.eliminate_zeros();q.sort_indices()
+    return maps
+
+def tangent_differentials(N,F,maps,x):
+    L=N.L;C=N.C;rho=N.radial
+    a,b=[(P@x).reshape(F.shape[2:]) for P in maps[0]]
+    av,bv=[(P@x).reshape(F.shape[2:]) for P in maps[1]]
+    ap,bp=[(P@x).reshape(F.shape[2:]) for P in maps[2]]
+    d1=L*F[3]*a+C*rho*F[4]*b+F[1]*av+(C*rho/L)*F[2]*bv
+    d2=L*F[4]*a+C*rho*F[5]*b+(L/(C*rho))*F[1]*ap+F[2]*bp
+    return d1,d2,a,b
+
+def tangent_jacobian(N,F,maps,mult):
+    L=N.L;C=N.C;rho=N.radial
+    A,B=maps[0];Av,Bv=maps[1];Ap,Bp=maps[2]
+    def weighted(M,v):return M.multiply(np.broadcast_to(v,F.shape[2:]).ravel()[:,None])
+    D1=[weighted(A,L*F[3,k])+weighted(B,C*rho*F[4,k])+weighted(Av,F[1,k])+weighted(Bv,C*rho/L*F[2,k]) for k in range(3)]
+    D2=[weighted(A,L*F[4,k])+weighted(B,C*rho*F[5,k])+weighted(Ap,L/(C*rho)*F[1,k])+weighted(Bp,F[2,k]) for k in range(3)]
+    u,v,w=mult;U,V=whiten(F,mult)
+    def row(R,S):
+        return sum(weighted(P,z) for P,z in zip(D1+D2,list(u*R+v*S)+list(w*S))).tocsr()
+    O=np.zeros_like(U)
+    J=[row(2*U,O),row(np.sqrt(2.)*V,np.sqrt(2.)*U),row(O,2*V)]
+    for P in J:P.eliminate_zeros();P.sort_indices()
+    return J
+
+def perturbation(F,d1,d2,mult):
+    u,v,w=mult
+    U,V=whiten(F,mult);A=u*d1;B=v*d1+w*d2
+    return np.stack([2*dot(U,A),np.sqrt(2.)*(dot(U,B)+dot(V,A)),2*dot(V,B)]),quad(A,B)
+
 def main():
     global started
     started=time.monotonic()
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
     M,pieces,XC=opening(cfg)
-    levels=np.array(cfg['vertical'])
-    stats={float(a):dict(peak=0.,curvature=0.,radius=0.,gap=0.,width=0.,focus_site=None,stage=None) for a in levels}
-    shifts={float(a):scaled_field(M.X,a) for a in levels}
-    for j,C in pieces():
-        for t in [0.,.25,.5,.75,1.]:
-            F=curve(C,t)
-            for scale in levels:
-                Y=scaled_field(F,scale);P,U,V,A,B,D=Y
-                a,b,c=dot(U,U),dot(U,V),dot(V,V);N=cross(V,U)/np.sqrt(a*c-b*b)
-                _,_,_,hi,lo=pencil((a,b,c),[-dot(N,z) for z in [A,B,D]])
-                focus=np.maximum(hi,-lo)
-                q=stats[float(scale)]
-                z=float(focus.max())
-                if z>q['curvature']:
-                    l,m=np.unravel_index(np.argmax(focus),focus.shape)
-                    q.update(curvature=z,focus_site=[float(M.N.v[l]),float(M.N.phi[m])],stage=[j,t])
-                q['peak']=max(q['peak'],relative(M,Y,shifts[float(scale)]))
-                q['width']=max(q['width'],float(np.sqrt(dot(P,P)).max()))
-                if j==0 and t==0:
-                    q['radius']=float(np.sqrt(dot(P,P)).max())
-                    q['gap']=float(P[0,0,0]-P[1,0,-1])
-        if j%15==0:log('SCALING',segment=j,memory=memory(),seconds=time.monotonic()-started)
-    for scale,q in stats.items():
-        q['focal_ratio']=1./(2.*q['radius']*q['curvature'])
-        q['marked_ratio']=q['gap']/(2.*q['radius'])
-        log('LINEAR_PRICE',z=scale,**q)
-    f=out/'scale.json';f.write_text(json.dumps(stats,sort_keys=True))
-    log('COMPLETE',sha=hashlib.sha256(f.read_bytes()).hexdigest(),seconds=time.monotonic()-started)
+    N=M.N;rho=N.radial;shape=M.shape
+    gr=gram(M.X)
+    area=np.sqrt(gr[0]*gr[2]-gr[1]**2)*N.L*N.C*rho
+    w=np.sqrt(np.gradient(N.v)[:,None]*np.gradient(N.phi)[None,:]*area).ravel()
+    knots=cfg['mesh']
+    stations=[(j,t) for j in range(71) for t in cfg['material_times']]
+    for level,ang in enumerate(cfg['material_levels']):
+        maps=scalar_maps(N,knots,ang);n=maps[0][0].shape[1]
+        J=tangent_jacobian(N,M.X,maps,M.mult)
+        probe=np.random.default_rng(782).normal(size=n)*1.e-9
+        d1,d2,_,_=tangent_differentials(N,M.X,maps,probe)
+        pred,quadratic=perturbation(M.X,d1,d2,M.mult)
+        direct=np.stack([(P@probe).reshape(shape) for P in J])
+        assert abs(pred-direct).max()<1.e-14
+        T=[((J[0]-J[2])/np.sqrt(2.)).multiply(w[:,None]).tocsr(),J[1].multiply(w[:,None]).tocsr()]
+        H=sum(P.T@P for P in T)
+        # A small H1 penalty selects stable positive maps in the finite span.
+        for row in maps[1:]:
+            for P in row:
+                Q=P.multiply(w[:,None]);H+=cfg['material_regularization']*(Q.T@Q)
+        H+=sp.eye(n,format='csr')*1.e-16
+        solve=factor(H)
+        log('CONFORMAL_OPERATOR',level=level,angular=ang,n=n,check=float(abs(pred-direct).max()),sites=int(np.prod(shape)),seconds=time.monotonic()-started,memory=memory())
+        del H
+        peak=np.zeros(10);where=[None]*10
+        bottom=np.full(shape,np.inf);top=np.full(shape,-np.inf)
+        values=[]
+        for j,C0s in pieces():
+            for t in cfg['material_times']:
+                F=curve(C0s,t);E=err(*whiten(F,M.mult))
+                r=[((E[0]-E[2])/np.sqrt(2.)).ravel()*w,E[1].ravel()*w]
+                x=solve(-sum(P.T@q for P,q in zip(T,r)))
+                linear=E+np.stack([(P@x).reshape(shape) for P in J])
+                d1,d2,aa,bb=tangent_differentials(N,F,maps,x)
+                actual,quadratic=perturbation(F,d1,d2,M.mult)
+                first=E+actual
+                mean=.5*(linear[0]+linear[2])
+                anis=np.sqrt((.5*(linear[0]-linear[2]))**2+.5*linear[1]**2)
+                # Exchange of the physical axes gives the second half.
+                bottom=np.minimum(bottom,np.minimum(mean,mean[:,::-1]))
+                top=np.maximum(top,np.maximum(mean,mean[:,::-1]))
+                row=[float(normop(E).max()),float(normop(linear).max()),float(abs(mean).max()),float(anis.max()),
+                     float(normop(first).max()),float(normop(actual-(linear-E)).max()),float(normop(quadratic).max()),
+                     float(abs(aa).max()),float(abs(bb).max()),float(np.linalg.norm(x))]
+                for k,q in enumerate(row):
+                    if q>peak[k]:peak[k]=q;where[k]=[j,t]
+                values.append(x)
+            if j%14==0:log('CONFORMAL_STAGE',level=level,piece=j,peaks=peak.tolist(),seconds=time.monotonic()-started,memory=memory())
+        window=.5*(top-bottom)
+        idx=np.unravel_index(np.argmax(window),shape)
+        log('CONFORMAL_DIAGNOSTIC',level=level,angular=ang,peaks=peak.tolist(),where=where,scalar_window=float(window.max()),at=[float(N.v[idx[0]]),float(N.phi[idx[1]])],seconds=time.monotonic()-started,memory=memory())
+        path=out/('material-%d.npz'%level)
+        np.savez_compressed(path,x=np.array(values),times=np.array(stations),bottom=bottom,top=top)
+        log('CONFORMAL_SAVED',level=level,sha=hashlib.sha256(path.read_bytes()).hexdigest())
+        del maps,J,T,solve,values
 if __name__=='__main__':main()
