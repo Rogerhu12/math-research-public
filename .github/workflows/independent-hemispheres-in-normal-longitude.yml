@@ -1,4 +1,4 @@
-name: Independent hemispheres joined along a mixed radius and height seam
+name: Free common slope and orbit closure on independent hemispheres
 on:
   push:
     paths:
@@ -34,11 +34,11 @@ jobs:
         run: |
           cd topics/visible-flex-new-mechanism
           script=scripts/r940_independent_hemispheres_with_a_mixed_waist_in_normal_longitude.py
-          python "$script" 1 .70 .22 .35 1.95 18 7 32 > /tmp/one.out &
+          python "$script" 1 .70 .22 .35 1.95 18 8 38 > /tmp/one.out &
           one=$!
-          python "$script" 1 .85 .13 .60 1.85 20 8 36 > /tmp/two.out &
+          python "$script" 1 .85 .13 .60 1.85 22 9 42 > /tmp/two.out &
           two=$!
-          python "$script" 1 .97 .055 .85 1.65 22 9 36 > /tmp/three.out &
+          python "$script" 1 .45 .45 0 2.1 24 11 42 > /tmp/three.out &
           three=$!
           status=0
           wait "$one" || status=1
