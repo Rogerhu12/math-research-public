@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：5bbc226f381a42955e30e432a65738f5fd1135ff
+最近读过的提交：f87277b54fde669563987552dce27a3b3cada178
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -49,10 +49,6 @@ R3776、3780 已证明固定定标一动机必须容纳两个原有理点方向�
 
 ## 新增数学结论
 
-### R3510：One quadratic field for all auxiliary cyclic quotients and a rational two-line map reading the original coefficient on both elliptic twists
-
-整个辅助循环商可同时在一个二次场定义；真实有理双线商在两个椭圆扭上读同一原系数，并精确给出两种映射度。[完整证明](results/R3510-one-quadratic-field-for-all-auxiliary-cyclic-quotients-and-a-rational-two-line-map-reading-the-original-coefficient-on-both-elliptic-twists.md)。
-
 ### R3514：The original complete cusp cycle on the two-line curve with a fixed rank-zero endpoint and an integral comparison at every good depth
 
 真双线曲面同时给固定秩二和固定秩零端点，原完整圈在一个整退化推前为零，并有惰支上的完整单位参照。[完整证明](results/R3514-the-original-complete-cusp-cycle-on-the-two-line-curve-with-a-fixed-rank-zero-endpoint-and-an-integral-comparison-at-every-good-depth.md)。
@@ -76,3 +72,7 @@ R3776、3780 已证明固定定标一动机必须容纳两个原有理点方向�
 ### R3967：An integral short CM interpolation removes every old pole in characteristic zero and preserves the exact original central moment
 
 线性数量的短 CM 同源及总高线性的整权，在特征零清除全部旧极，保留原中心矩的精确主部及全部其余扭极。[完整证明](results/R3967-an-integral-short-cm-interpolation-removes-every-old-pole-in-characteristic-zero-and-preserves-the-exact-original-central-moment.md)。
+
+### R4112：Two fixed rational rank-two curves share one primitive diagonal reference and one good Hecke operator measures both original first derivatives
+
+两条固定秩二曲线共享同一整本原 Kato 参考和一个固定 Hecke 观测；真实四阶 Hankel 秩恰为二加原非零首导个数，参考二阶块独立非零。[完整证明](results/R4112-two-fixed-rational-rank-two-curves-share-one-primitive-diagonal-reference-and-one-good-hecke-operator-measures-both-original-first-derivatives.md)。
