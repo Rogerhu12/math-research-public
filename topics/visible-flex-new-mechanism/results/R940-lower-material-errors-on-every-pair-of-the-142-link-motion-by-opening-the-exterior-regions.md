@@ -313,3 +313,39 @@ $$
                   \qquad \inf_t\operatorname{reach}(Y_t)\ge.298749 .
 $$
 This is a change of physical positions with a new common comparison. A bound of one ppm and convergence under refinement of one fixed target remain open.
+
+## Localizing every sharp contact of the 75.25 ppm input
+
+This audit concerns the motion **before** the final 60-pair update. Write $r_*=\min_t\operatorname{reach}(Y_t)$. Then
+$$
+                    .298749\le r_*<.298753529 .
+$$
+Every point where a principal curvature has absolute value $1/r_*$ belongs to the first physical side of $(4,19)$ or $(4,20)$, with the stipulated reflections and exchange of axes and time. A sequence approaching the sharp normal chord quotient over the whole motion must also have all limit endpoints there. In particular these neighborhoods are disjoint from all four higher comparison pairs of that input.
+
+[Audit script](../scripts/r940_both_focal_signs_and_true_labelled_curvature_extrema_on_all_material_pairs_at_75_25_ppm.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/a35b0245e43b7a91d88b8db072011f4ab1981d33/.github/workflows/angular-projection-at-seventeen-spheres.yml) at a35b0245e43b7a91d88b8db072011f4ab1981d33, [run 49353511361](https://github.com/Rogerhu12/math-research-public/actions/runs/49353511361). Restore all physical layers of the 75.25 ppm motion including the 1034, 195 and 118 pairs. Test each of 24480 sides separately over its entire 71 links with both signed matrices, trying $.299122$, then $.299$, $.2989$ and $.2988$ if needed, retaining the previous $.298749$ when none of these succeeds. The last column counts leaves at the new accepted bounds only.
+
+| Part | Job | .299122 | .299 | .298749 retained | New leaves |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 151880940155 | 6117 | 1 | 2 | 993620 |
+| 1 | 151880940015 | 6119 | 1 | 0 | 990422 |
+| 2 | 151880939747 | 6119 | 1 | 0 | 1000444 |
+| 3 | 151880940086 | 6117 | 3 | 0 | 995608 |
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16793356677 | cc21e26d087a5c55caaa7ccbdfa2f4452908a5e2376905c88bc8e3cd31d3208b |
+| global-radius-0.json | ba82f0bb5e3ab242b60ea6249c566ce7d17bd857f73503b2f89f12924fdb7786 |
+| Archive 16794680470 | 850db4ae74a1d42df377da06f34319c7b566bdc4e11c04f64c4045fc14034dc2 |
+| global-radius-1.json | 4815364918a70a97561e0918eb4fa93e95567bab7710b881be6694252a692a09 |
+| Archive 16791859473 | cb88fad88e13a77950298f69028149894356072b6ad8fbd4e35aac94e4b66e28 |
+| global-radius-2.json | a8abf78380e928b4496792fcf9eb7a3f31b7b28509bd9d81d8605acd7cefd1e4 |
+| Archive 16791364825 | 6f4a096a0e853c99d187a10049c4f73a13859b56fe71112b56802b89543adb3b |
+| global-radius-3.json | a6bda69696b45c6253e6adc0cf770900231f40e7f170829bdd653e232030d659 |
+
+The eight sides outside the first column of radius tests are side zero at $(4,19),(4,20),(11,15),(11,16),(84,53),(85,53)$ and side one at $(58,46),(59,46)$. Only the two with angular index 4 need the old bound. All 24478 remaining sides pass at least $.299$, using 3980094 new leaves. For an upper witness, evaluate the first and second forms by the [same interval formula as on the earlier input](./R940-the-three-measurement-regions-at-75-4-ppm-are-separated-from-all-sharp-reach-events.md#two-focal-estimates-on-the-actual-motion), now at vertex $31$, first physical side of $(4,19)$, local angular coordinate $-1/2$ in $[-1,1]$, local meridional coordinate $1$ in $[0,1]$. The reciprocal maximum absolute principal curvature is in
+$$
+            [\, .298753528874388567170\ \mathord\pm\ 8.11\cdot10^{-22}\,] .
+$$
+The same label at the start of meridian span 20 has the same center value with radius $9.49\cdot10^{-22}$.
+
+The lower bound on $r_*$ follows from the prior tube proof. The witness gives the upper bound. The position movement throughout is below $.00014$, so [anisotropic transversality](./R940-an-anisotropic-linear-flow-gives-a-larger-position-and-normal-window-on-all-142-links.md#transfer-inequality) holds at every radius up to $.30$. As in the [prior sharp-contact proof](./R940-the-three-measurement-regions-at-75-4-ppm-are-separated-from-all-sharp-reach-events.md#excluding-nonlocal-contact-with-either-endpoint-in-the-high-regions), this excludes coincident centers of opposite normals at the sharp radius. Any contact with two distinct points at smaller separation would include a circular arc of that radius on the surface, giving an extremal principal curvature at each endpoint. For coalescing endpoints use spatial $C^2$ continuity uniformly in time. Thus no sharp endpoint can be on any of the 24478 sides just bounded, including their edges.

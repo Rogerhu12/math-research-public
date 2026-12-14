@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：2d91fda4261e9fd5b7a3528b428646a5daf57951。
+最近已读公开根与本题 README 的提交：15ea5d8ea2a62163e52c5b9e0a9149f2a3c524df。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -51,7 +51,7 @@
 
 [保面积下界及上谱的同一热流](results/R940-a-single-tensor-heat-flow-preserves-the-area-floor-and-upper-speed-up-to-linear-time.md)。两项损失均为时间一阶，平面放大极限只要末片有面积下触和最高上伸长即全局仿射，允许两触异地。
 
-[整球分级](results/R940-lower-material-errors-on-every-pair-of-the-142-link-motion-by-opening-the-exterior-regions.md)。1034对物叠118+195再改60对。同一光滑靶12240对全时全域严格75 ppm，初径<2.98646035、管≥.298749、同刻材>.30018D且像正。续[75实物焦与标价](scripts/r940_reprice_frozen_derivatives_and_refine_curvature_margins_on_every_candidate_limiting_cell.py)。
+[整球分级](results/R940-lower-material-errors-on-every-pair-of-the-142-link-motion-by-opening-the-exterior-regions.md)。1034对物叠118+195再改60对。同一光滑靶12240对全时全域严格75 ppm，初径<2.98646035、管≥.298749、同刻材>.30018D且像正。原75.25物整时最小管足只落首侧(4,19/20)。续[75实物焦与标价](scripts/r940_reprice_frozen_derivatives_and_refine_curvature_margins_on_every_candidate_limiting_cell.py)。
 
 [全时实物与定靶索引](notes/R940-index-of-physical-changes-on-the-142-links-and-the-fixed-target.md)汇总实际位置/定靶续算；[本次归档](notes/2026-12-14-handoff-before-the-two-sign-reach-pressure.md)保留十九处195对、八处118对、250对及143结完整入口。当前同一靶四网四链接实测73.450 ppm，三钟双加密实测74.025 ppm，143结与142中点同靶独网96.367；这些尚无全域1 ppm或固定靶加密结论。
 
