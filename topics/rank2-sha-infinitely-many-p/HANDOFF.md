@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：0b9e32919d81ea0831b0445bf2bca41ecec8eea8
+最近读过的提交：122675b5b9872b7b5b897966ddda6a8396332fc1
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -36,10 +36,6 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 ## 新增数学结论
 
-### R3774：The mixed CM orientations force the second global division of the original native diagonal at every large inert prime
-
-原old3向量在(O/3O)×的真12单位平均给φ卷积，而全q-image颜色和化为原JL环类period，因L(Eν,1)=0严格为0。两mixed缺列具有θ^{±(p+1)}的相反配对；全p深壳推出Ξ01+θ^{p+1}Ξ10的f0小斜率投影0。用同一Gauss-return、primitive单位和普通线正规化，BSV真lower对数给负Flip关系；同一未折叠ordinary GKS的Borel有限条件与Hadamard变换给剩余lower正Flip关系。p奇且θ^{p+1}≡1使两mixed残余全0，进而两native singular位0。rank0 Eη的Sel_p=0杀native首除完整余类；所以原primitive高对角在每个充分大惰p无条件真p²可除，第二除仍保全部饱和BK条件，逆native首除落通常Sel_p(Eν)。已移除R3770的MW局部本原性假设；只得整除下界，未得非零或指数上界。[完整证明](results/R3774-the-mixed-cm-orientations-force-the-second-global-division-of-the-original-native-diagonal-at-every-large-inert-prime.md)。
-
 ### R4587：A single short global angular product for every prime in a positive-proportion inert Fermat family
 
 对任一大惰素数有限集S和精度h，设E=lcm(p+1)、M=lcm(p−1)、j=100(h+1+ceil log_minS[100(E+M)(h+2)])、W=(E+M)j，用同一个Fourier指标∏p^{2j}与角向/径向双校准，构造同一个D>0及Θ∈K¹，使D⁻¹log_pΘ同时读原C_q,p到h位。实际RC各权保留；新齐次logarithmic mean正幂多项式在对称后消掉全部角norm分母，固定曲线短Fourier恢复只用norm O_q(W)的原角。给logD≪_q W+jlogj与log(2+h_absΘ)≪_q W(logW+jΣlogp)+jlogj，Θ只含该窗口split素。上界筛连同大素数幂尾界给正比例惰p∈[X,2X]同时满足p±1全部prime-power≤X^{1−ε}，从而log(E+M)≪X^{1−ε}。一个固定非零reading才保Θ非挠；真正乘积公式成本仍是E·h_absΘ，不能将其对数拿来与hΣlogp比较，未完成跨素数非零。[完整证明](results/R4587-a-single-short-global-angular-product-for-every-prime-in-a-positive-proportion-inert-fermat-family.md)。
@@ -47,3 +43,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R3778：All old powers and the true quadratic reflection annihilate both mixed high diagonal classes
 
 把R3774完整q-image色和扩到全部q^j，真树递推保零period，原缺列给U_q R01=−θ^dR10、U_q R10=−θ^−dR01于全p小斜率。U_q²=1与f0整个q-old谱仅0或模√q的根分离，两mixed各自f0投影全0。lower严格loc0类经剩余E0[p]与固定Sel_p(E0)=0升为全局0；DN Th6在(1,1,0)证原q新三元是测试向量，扩到全部q测试。先只留固定Eν；再在原有序Gysin用两ε_K(det)分量函数乘1、3处c_gc_h=−1和W27f0=−f0得j_g⊗j_h固定类，middle取−1遂全灭。故两原mixed高类及指定首除在primitive格精确为0，并非由椭圆log0推全局0。换高腿输出仅需d⁻¹f0^[p]，BSV系数−2pN^{d−1}/(p+1)；四个原高腿读数全0，不能取其为非零点。native剩余类保留，原导非零/指数上界仍缺。[完整证明](results/R3778-all-old-powers-and-the-true-quadratic-reflection-annihilate-both-mixed-high-diagonal-classes.md)。
+
+### R4591：One quasimodular Fourier series approximates the entire marked inert regulator at a dyadic family and has subleading external denominator
+
+对大惰p∈[X,3X/2]的有限集S、h≥1,j=h+1，在真角µ_(p+1)/6并集作log Hermite jets，在径向µ_(p−1)并集作整B≡1，节点差在每个研究p为单位。原36/δ、3补项和q操作全保留；正幂双theta导数实现同一拟模Q，各真权2+4s、最大w≪_q jΣp，全Fourier系数同时逼近原H_q,p到p^{2j+1}。全外分母logD0≪j(logL+1),L=lcm((p+1)/6)；正比例shift-smooth子族令成本o(jΣlogp)。再限p≡2 mod11、加µ2/µ10及指标11^{2j}，原公开CI两首矩(9,2)及积分树递推使实际同一整数I=D0 a_n(Q)/δ非零、v11 I=j+v11D0；全坏p迫v_p I≥h+j+v_pD0。复界仍O_q(w(logw+jΣlogp))+logD0，超过所需量纲。全拟模Wronskian短窗O(w²)、真实行列式分母及共同高阶log-mean给一个Θ∈K¹同时读全部C，logD+log(2+h_absΘ)≪_q(w+2)^12；h_abs仍为对数高度。已补非零和外分母，尚缺实际signed整数的复大小节省。[完整证明](results/R4591-one-quasimodular-fourier-series-approximates-the-entire-marked-inert-regulator-at-a-dyadic-family-and-has-subleading-external-denominator.md)。
