@@ -377,3 +377,5 @@
 - [R3473](results/R3473-a-simultaneous-true-descent-from-the-radial-mixture.md) 把R3433第9场与R3453中央场合到固定R2698初面，真实全程.87716866354732<P<.886751；相对R3397各正步严格降>.00128s。
 
 - [R3477](results/R3477-three-independent-time-factors-on-the-ninth-shoulder.md) 第九肩部三独立时间因子新实场全域峰值在.77033049602996与.873879 ppb间；封闭内41格比R3433真降>.04743973，整第九段比较仍需外带修正。
+
+- [R3481](results/R3481-the-complement-of-the-two-pressure-intervals.md) R2698运动除9与13两段外全程<.700 ppb；以原母格重叠、时间补细和完整算术覆盖保持原物面。

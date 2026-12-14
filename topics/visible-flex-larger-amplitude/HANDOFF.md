@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: c8689f36d01b5d2251dd402c7f02a44e862e4f2b
+Latest README comparison: 5c64243b1542c76c40b013e2428395ab2a074708
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: c8689f36d01b5d2251dd402c7f02a44e862e4f2b
 
 ## 最近结论
 
-[R3477](results/R3477-three-independent-time-factors-on-the-ninth-shoulder.md) 第九肩部三独立时间因子新实场全域峰值在.77033049602996与.873879 ppb间；封闭内41格比R3433真降>.04743973，整第九段比较仍需外带修正。
+[R3481](results/R3481-the-complement-of-the-two-pressure-intervals.md) R2698运动除9与13两段外全程<.700 ppb；以原母格重叠、时间补细和完整算术覆盖保持原物面。
