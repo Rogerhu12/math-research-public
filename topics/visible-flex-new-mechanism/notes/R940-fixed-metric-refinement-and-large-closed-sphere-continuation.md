@@ -52,3 +52,24 @@ The run used 3001.933 seconds and 10969 MiB. All states remain reproducible from
 | .04 recovered positions | 03519392c5f38819becee229e38cf9ee69ec69d9e42bd76d4048340068326b67 |
 | report | fca12db6a5b03819a7e4336d6e279ac7694d099b5ae5e84c4bbd6f5893f2b36c |
 | artifact 16730231950 ZIP | 927c39e91fc6dc93367863412d967d22f4e70e2364459fd1e15b90b5fc82134b |
+
+## The same frozen metric reaches 0.002717 ppm at frequency 48
+
+[frequency-48 fixed-input source](https://github.com/Rogerhu12/math-research-public/blob/f6ecd937f0ed5f97781f8c5927434c3fd0850afb/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/f6ecd937f0ed5f97781f8c5927434c3fd0850afb/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49240221264. The metric, reference, polar coefficient and amplitude window are identical to the frozen sequence above. The new representation retains all old knots and adds 27 radial knots at the prior independent peaks; it extends the angular basis through frequency 48. The restored initial amplitude is kept rather than reset.
+
+At solved amplitude 0.029984736650141168, 22 accepted steps give work residual $8.162813728802217\,10^{-8}$ and independent residual $9.32358969996581\,10^{-8}$. The actual integrated and $C^2$ waist-corrected closed positions have relative metric error $2.717173375188536\,10^{-9}$, or **0.002717173375 ppm**, on the enlarged recovery grid. This adds a fourth decreasing value to the same-input sequence:
+$$
+ 0.696374,\quad 0.065384,\quad 0.007534,\quad 0.002717\quad\text{ppm}.
+$$
+The sampled radius is 1.0429383674179713, principal curvature 3.8615822851123225, local focal diagnostic 0.805478464817041, and four-label displacement 0.059944882945369315. The unprojected waist position, tangent and second-jet errors are $4.061642133734722\,10^{-10}$, $4.711551704339456\,10^{-10}$ and $1.7251599315759591\,10^{-9}$; all corrected ones are zero by the explicit construction. The largest correction jet is $8.009784685514276\,10^{-8}$. The amplitude, whole-time and image-change gaps remain.
+
+The remaining independent Codazzi second mode peaks at $x=0.39758359226153944$, with size $8.362181224275488\,10^{-8}$; the Gauss second mode there is $5.274385865138948\,10^{-8}$. A fourth Codazzi mode peaks near $x=.42933$. The first omitted Gauss modes 50, 52 and 54 are $4.171728684371798\,10^{-9}$, $1.780105341071354\,10^{-9}$ and $7.816004561850548\,10^{-10}$. Several smaller interior angular residuals hardly changed from frequency 44, so a numerical regularization floor is a testable possibility, not yet a proved explanation.
+
+The newly separated timing shows approximately 61.8 seconds to assemble each normal matrix and 2.65 seconds to solve it by sparse Cholesky. Checked linear-system backward errors are between $10^{-17}$ and $2\,10^{-16}$. Total time is 1729.921 seconds and peak memory 13268 MiB. The next same-input computation removes the solution-bias regularization, retains step damping, adds knots at the remaining peaks and reuses the normal matrix between rebuilds with the current residual gradient and the existing descent checks. Its output must still pass the separate position recovery and independent grid.
+
+| Object | SHA-256 |
+|---|---|
+| coefficient state | 9c898a251578db7e936f0ea66ea0faace4d4253bfb91463820d2b63a5e502bf4 |
+| actual position archive | 214211e28011a9622aa8a2ab570740238f8288d02a2b73963ced23e72a0045a5 |
+| report | 4685e5dc4ba70f62debd9e9eed2baf356b4675ce992b768ffbc8a7a43b6949a5 |
+| artifact 16731510296 ZIP | c9f954bc64da89ff8bb45cf80101c10dac59c678b18f82ccce1565669a5aa513 |

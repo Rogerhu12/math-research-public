@@ -215,3 +215,5 @@
 
 - 2026-12-14 08:32:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。对79目标真物改用径角时完整 Bernstein 积直接包住共同度量，先检分散格和近峰。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_recovering_each_shared_end_against_the_original_central_sphere_at_every_angular_knot.py` 在真实旧中姿靶和全部旧角结上修复十六段的九个独立共端，保持原始水平截距差。
+
+- 2026-12-14 08:35:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 [固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同一g静态实际误差.6964→.06538→.007534→.002717 ppm，幅.0299847、四标.05994；续径向峰与正则偏差检验。宏幅、换像与全时仍缺。三参数56频及精确Gauss72频在续；单系数支幅.03为.09051 ppm、.04为47.99 ppm，96频小步在跑。整族严证基准见D节。
