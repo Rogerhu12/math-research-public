@@ -59,3 +59,19 @@ Start from rows one through six of the joint calculation. Keep the 601 constrain
 |57|65.000|71.080|65.720|.989392|
 
 The first four peaks on the independent grid all lie on the row $v=.28554$, with angular coordinates about $.729766,.571595,.569414,.560687$, respectively. The remaining two peak at $v=.0328,.18757$. The first radius is 1.49322172 and the axial gap .896455336. The largest observed displacement from the earlier reference has risen to .000237137. The maximum sampled waist error is below $8\cdot10^{-10}$ ppm. The full target indeed stayed fixed in this step. The spectral prices are still estimates on finite grids and at selected clocks.
+## Second level with the original positive turn center
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/eee62c1044d8c52c2eaa80182a62d917ef50d270/topics/visible-flex-new-mechanism/scripts/r940_a_second_level_of_displacements_with_the_same_exact_positive_waist_and_fixed_realized_tensor.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/eee62c1044d8c52c2eaa80182a62d917ef50d270/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49398680093](https://github.com/Rogerhu12/math-research-public/actions/runs/49398680093), job 152042149022. Archive 16815438358 SHA-256 749eba3fec25488e52ed749662f2f9f0ff93cb9d5f1ba37e9a2602189ebd9845. The waist-fixed-cap-updates.npz SHA-256 is 10946ae66fb2077025496d403245da647c58c2b4e4a46689bb7ee6d12f9df878, control digest 18c4a4322b09c702f56ce4ab3d400850655dcfbb5bf65853b283adf2b3b9554e.
+
+This comparison is the **original** $Z_{71}$ with cutoff width .14, without the jointly optimized correction above. Keep the first six 120-span position fields as input. Add a cubic tensor product space with 240 angular spans, all existing radial knots and midpoints of the first 28 meridian intervals. This gives 92,771 coefficients with 1,201 frozen by the complete waist first jet. Use 33 pressure rounds on $1200\times 8$, the full-circle focal constraint, and the same fixed target in the finer evaluation. Only the physical positions change in each solve.
+
+| First-half clock | Fitting peak ppm | Independent $1440\times9$ input | Independent $1440\times9$ after | Focus after |
+|---:|---:|---:|---:|---:|
+|0|82.913|111.844|87.689|.999745|
+|29|79.674|118.545|79.739|.997985|
+|35|72.728|121.065|73.711|.998231|
+|39|74.031|122.217|74.752|.998096|
+|55|68.000|81.114|68.493|.996249|
+|57|68.000|80.150|68.151|.989383|
+
+The initial, 35 and 39 poses each have a largest sampled error on the radial row $v=.2850111111$. This is inside the same meridian span $[.2665,.2903]$ as the repeated row in the calculation with the other central position. The other three peaks lie at $v\le.035$. The new level has made genuine progress at one unchanged input for these static poses, but it gives no full-time comparison. The independent initial-position error exceeds the fitting result by more than 4.7 ppm.
