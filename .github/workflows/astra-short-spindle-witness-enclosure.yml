@@ -1,0 +1,33 @@
+name: Enclose the two full short-receiver trial energies with true rolling normals
+on:
+  push:
+    paths:
+      - '.github/workflows/astra-short-spindle-witness-enclosure.yml'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_enclose_complete_short_spindle_energy_from_true_normal_samples_and_closed_spherical_cells.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  solve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      matrix:
+        rings: [720, 1800]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip install -q numpy scipy matplotlib
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_enclose_complete_short_spindle_energy_from_true_normal_samples_and_closed_spherical_cells.py
+        env:
+          RINGS: ${{ matrix.rings }}
+          CENTERS: 24000
+          OPENBLAS_NUM_THREADS: 1
+          OMP_NUM_THREADS: 1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: short-world-energy-${{ matrix.rings }}
+          path: 'short-world-energy.*'
