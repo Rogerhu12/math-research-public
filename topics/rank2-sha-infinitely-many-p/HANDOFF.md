@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：dcaa8a0c33de45d0ebd9a8cac46006315127129d
+最近读过的提交：a462a07b67984dd71f07e28a5b9e9acf5d136020
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -54,3 +54,7 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 ### R3864 — An integral polar projection on the full ordinary deck and unit rank-zero Kummer factors on both original point fibers
 
 完整普通除点标记上的旧角色极投影保持研究处整性，两个原点纤维的秩零 Kummer 因子可同取单位。[完整证明](results/R3864-an-integral-polar-projection-on-the-full-ordinary-deck-and-unit-rank-zero-kummer-factors-on-both-original-point-fibers.md)。
+
+### R3868 — Full integral rank of the genuine rank-zero deck matrices and the exact location of every antidiagonal commutator
+
+原秩零除点矩阵全阶整可逆，反对角限制把全部交换子相位留在秩零因子，原商上相位严格消失。[完整证明](results/R3868-full-integral-rank-of-the-genuine-rank-zero-deck-matrices-and-the-exact-location-of-every-antidiagonal-commutator.md)。
