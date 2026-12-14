@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：b323d298d2bea7d0e47ce046c347c1c610d97fbb
+最近读过的提交：46cb97e00f99f802ce0d27a46ca6450a690445cd
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@ R3867 至3899 的指定 Weber 零、完整零除子和非阿贝尔分歧计算�
 只在公开仓库 Actions 进行数学计算。终端暂离线，继续以仍可用的集成同步；恢复后补实际拉取及 README 差异检查。
 
 ## 新增数学结论
-
-### R3927：The linear height excess of the original top weight after full height-two inert division and the largest four-node ordinary budget
-
-剥去全部高度二惯性共因子后，原顶权整数对最大四节点普通预算仍有精确且严格正的线性高度余量。[完整证明](results/R3927-the-linear-height-excess-of-the-original-top-weight-after-full-height-two-inert-division-and-the-largest-four-node-ordinary-budget.md)。
 
 ### R3931：The two exact zero moments halve the original ordinary interpolation window and determine the compulsory content of its source coefficients
 
@@ -70,3 +66,7 @@ R3867 至3899 的指定 Weber 零、完整零除子和非阿贝尔分歧计算�
 ### R3939 — A quadratic prime divisibility budget with leading constant three for one Hankel series retaining every pole of the original elliptic source
 
 保留原椭圆源全部复极的一条有理级数给二次整除预算；证明中区分原行列式的非零子列与本身已有更大整除量的人工正项。[完整证明](results/R3939-a-quadratic-prime-divisibility-budget-with-leading-constant-three-for-one-hankel-series-retaining-every-pole-of-the-original-elliptic-source.md)。
+
+### R3943 — The exact Cauchy block rank of one original elliptic moment matrix at all macroscopic ordinary primes and a divisibility constant of twenty-four log two
+
+同一原矩阵在宏观普通素数处有精确 Cauchy 块秩及 24log2 的二次坏素预算；所需严格高度界必须用于未填充行列式的非零子列。[完整证明](results/R3943-the-exact-cauchy-block-rank-of-one-original-elliptic-moment-matrix-at-all-macroscopic-ordinary-primes-and-a-divisibility-constant-of-twenty-four-log-two.md)。

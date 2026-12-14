@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3943（The exact Cauchy block rank of one original elliptic moment matrix at all macroscopic ordinary primes and a divisibility constant of twenty-four log two）**。同一原矩阵在宏观普通素数处有精确 Cauchy 块秩及 24log2 的二次坏素预算；所需严格高度界必须用于未填充行列式的非零子列。[完整证明](results/R3943-the-exact-cauchy-block-rank-of-one-original-elliptic-moment-matrix-at-all-macroscopic-ordinary-primes-and-a-divisibility-constant-of-twenty-four-log-two.md)。
+
 - **R3939（A quadratic prime divisibility budget with leading constant three for one Hankel series retaining every pole of the original elliptic source）**。保留原椭圆源全部复极的一条有理级数给二次整除预算；证明中区分原行列式的非零子列与本身已有更大整除量的人工正项。[完整证明](results/R3939-a-quadratic-prime-divisibility-budget-with-leading-constant-three-for-one-hankel-series-retaining-every-pole-of-the-original-elliptic-source.md)。
 
 - **R3935（One positive integer from the original elliptic Hankel matrix and the exact moving-prime factor of its shifted last row）**。原椭圆 Hankel 阵末行的四阶 Euler 逆给同一正整数和精确移动素数余式，读取原中心二阶及低阶余因子。[完整证明](results/R3935-one-positive-integer-from-the-original-elliptic-hankel-matrix-and-the-exact-moving-prime-factor-of-its-shifted-last-row.md)。
