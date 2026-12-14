@@ -195,3 +195,19 @@ Resample the reference history at 569 times and their reflections, on $960,8$ ma
 | 1.25, 0.75 | 85.25614 | 91.98310 | 85.25614 | 84.97846 | -13.98753 | 23.04515 |
 
 These are sampled intrinsic curvatures and peak prices in ppm. Every bandwidth here has samples with $|K|>1/.298645^2$. This is a warning for a limit of approximations at that absolute tube scale. The numerical extrema alone are insufficient for a rigorous obstruction. The earlier coefficient field at $480,4$ remains independent of this test. Changing the reference coefficients at the same time as refining a physical solver would not test the required fixed input.
+## Two physical corrections to the induced metric at six fixed clocks
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/797811b861dce9f8c8b07bbfdcd020f4e28185de/topics/visible-flex-new-mechanism/scripts/r940_refine_physical_poses_at_the_same_induced_metric_of_one_real_target_surface.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/797811b861dce9f8c8b07bbfdcd020f4e28185de/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49381763710](https://github.com/Rogerhu12/math-research-public/actions/runs/49381763710), job 151982025248. Archive 16805309557 SHA-256 326182204a6db2c42ed1791f309f9535d67c71ec54b9306e4cdb48a086dc025f. The level-0.npz SHA-256 is 61e2c962eb4d55fdf5d2d97edf2bf0535153836f32f392b72b609db295d27804, control digest 48a58abe53f302f2b6989142e8c4fb8f75144c638910342c09cb13b8e2639695. The level-1.npz SHA-256 is 313ceae2ac4d4f2b0c1b1c0c6981607ec018edaaa39dfd214813bdb7fc6495b2, control digest 0607712eb735d3238da437e9a48bd31ea70529d37e1109309e16f4f083fc3131.
+
+Freeze $H$ at the [realized comparison](../results/R940-one-real-comparison-surface-and-a-certified-bridge-at-the-middle-of-the-quartic-motion.md). Starting from the eleven changes, keep the original clocks and labels. Add a first position field in the same 7222-dimensional space as the target, fitted on $480,4$ with a requested threshold of 58 ppm. Without altering $H$ or discarding that update, fit a second field with 80 angular intervals and all radial knots, 24263 parameters, on $720,6$. Both corrections use independent coefficients at the six listed times. All entries below are sampled spectral errors in ppm for the actual nonlinear positions. Each triple consists of the original, first and second physical fields at the given resolution.
+
+| clock | $960,8$ original | first | second | $1200,10$ original | first | second | last sampled focus on $1200,10$ |
+|:---|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 91.04340 | 95.90895 | 83.97793 | 91.27571 | 94.77951 | 83.30184 | 0.99670319 |
+| 1/6 | 91.00474 | 95.27854 | 82.84769 | 91.08659 | 94.16950 | 82.56444 | 0.99662609 |
+| 1 | 89.19021 | 90.05522 | 80.48273 | 88.85221 | 88.94968 | 79.47199 | 0.99685292 |
+| 39 | 86.03862 | 76.58788 | 72.66315 | 87.49605 | 77.20426 | 71.52876 | 0.99669846 |
+| 43+2/3 | 83.69449 | 76.13196 | 66.15303 | 83.69449 | 76.32898 | 65.42940 | 0.99651621 |
+| 44+1/2 | 84.98919 | 73.30375 | 62.18816 | 85.01135 | 72.27982 | 63.04993 | 0.99648493 |
+
+The first correction misses larger errors between its working nodes at all three early times. Its largest working value is 80.25344 ppm. The second field lowers all twelve independently remeasured peaks compared with both previous fields. Its largest working value is 78.21744 ppm. At time zero the second working grid gives maximum radius 1.4932213164 and axis half-chord difference 0.8964645787. Only the first radial strip contributes to the displayed radius in the independent audit, so no complete audit radius is inferred from that column. No all-time interpolation, interval error, tube bound or limiting floor is claimed for these corrections.

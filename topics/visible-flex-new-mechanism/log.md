@@ -353,3 +353,4 @@
 - 2026-12-14 20:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [整中段及真实靶姿](results/R940-one-real-comparison-surface-and-a-certified-bridge-at-the-middle-of-the-quartic-motion.md)。24480格及全钟同过，真靶姿实现H、桥50ppm及微分改变量平方7ppm，插入原大幅族对H初步合成上界199.519。续全域直接计价。
 - 2026-12-14 20:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_price_all_physical_times_against_the_single_symmetric_comparison_on_the_original_eleven_footprints.py)。同一静靶与十一补真运动，分区0和1逐格全时验。
 - 2026-12-14 20:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_one_fixed_induced_target_and_an_actual_half_motion_that_reaches_it.py)。十一补真物的72整钟同一静态H，末姿强制到真靶姿，新增物理支路以仿射插姿在两个空间网重验。
+- 2026-12-14 20:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md#two-physical-corrections-to-the-induced-metric-at-six-fixed-clocks)。真靶H不动，6时独立物理场两级。首姿1200×10网91.27571→94.77951→83.30184 ppm，六姿两张复网二级都降，仍欠全时。
