@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：a14631f9d3b78cb8e437b304c3c6c3bbd0a5d65b
+最近读过的提交：3a49ec011b188ab5f638bda3a758d3adeb8568bf
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -43,10 +43,6 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 
 ## 新增数学结论
 
-### R3450 — A moving addition formula for the two rank-zero CM sources and the complete differential product module of the original rank-two function
-
-两个秩零源在两组移动旧极上的真实投影精确等于固定秩零加法核乘原秩二源，全阶微分乘积有明确的非零权系数。[完整证明](results/R3450-a-moving-addition-formula-for-the-two-rank-zero-cm-sources-and-the-complete-differential-product-module-of-the-original-rank-two-function.md)。
-
 ### R3454 — The old additive components of the actual moving CM product cancel every pairwise pole in a full determinant quotient
 
 真实秩零加法核的本原旧加性角色逐一降到 Kronecker 截面，其满阶行列式商准确消去成对极，混合 Fay 矩阵也有精确公式。[完整证明](results/R3454-the-old-additive-components-of-the-actual-moving-cm-product-cancel-every-pairwise-pole-in-a-full-determinant-quotient.md)。
@@ -54,3 +50,7 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 ### R3458 — A common small-height full minor on each true norm shell for the original CM function and a single native reading of rank-zero determinants
 
 原函数的每条真实范数壳有对指定约化同时非退化的小高度满阶子式，固定 Gauss 投影只读一次原二阶符号。[完整证明](results/R3458-a-common-small-height-full-minor-on-each-true-norm-shell-for-the-original-cm-function-and-a-single-native-reading-of-rank-zero-determinants.md)。
+
+### R3462 — One fixed full rational modular-symbol minor occurs with every prescribed angular pattern at split primes of every auxiliary Galois field
+
+同一固定低高度整数原模符号满阶子式可置于任意研究素数角图样，并可保持任意辅助域的相容 Frobenius 分支。[完整证明](results/R3462-one-fixed-full-rational-modular-symbol-minor-occurs-with-every-prescribed-angular-pattern-at-split-primes-of-every-auxiliary-galois-field.md)。

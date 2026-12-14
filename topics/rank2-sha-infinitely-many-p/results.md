@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3462（One fixed full rational modular-symbol minor occurs with every prescribed angular pattern at split primes of every auxiliary Galois field）**。同一固定低高度整数原模符号满阶子式可置于任意研究素数角图样，并可保持任意辅助域的相容 Frobenius 分支。[完整证明](results/R3462-one-fixed-full-rational-modular-symbol-minor-occurs-with-every-prescribed-angular-pattern-at-split-primes-of-every-auxiliary-galois-field.md)。
+
 - **R3458（A common small-height full minor on each true norm shell for the original CM function and a single native reading of rank-zero determinants）**。原函数的每条真实范数壳有对指定约化同时非退化的小高度满阶子式，固定 Gauss 投影只读一次原二阶符号。[完整证明](results/R3458-a-common-small-height-full-minor-on-each-true-norm-shell-for-the-original-cm-function-and-a-single-native-reading-of-rank-zero-determinants.md)。
 
 - **R3454（The old additive components of the actual moving CM product cancel every pairwise pole in a full determinant quotient）**。真实秩零加法核的本原旧加性角色逐一降到 Kronecker 截面，其满阶行列式商准确消去成对极，混合 Fay 矩阵也有精确公式。[完整证明](results/R3454-the-old-additive-components-of-the-actual-moving-cm-product-cancel-every-pairwise-pole-in-a-full-determinant-quotient.md)。
