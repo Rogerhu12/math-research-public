@@ -141,6 +141,27 @@ Use them on all four incident cells and extend by zero. The one-sided jets agree
 
 Of the **132** paired cells in this rectangle, 79 pass at 75 ppm, 40 more at 75.25, 12 more at 75.4, and $(56,76)$ passes at 75.5. All use the full time comparisons. The maximum movement bound from the uncorrected base is below $.00005343$. As the preceding seven exceptions are inside this rectangle and only ten more cells are included, all $679+10=689$ altered pairs now pass at 75.5 ppm. The outside still has 11551 pairs. The entire rectangle, including the additional strip, is disjoint in its interior from every retained correction.
 
+## Moving the contact off the boundary at 71
+
+A separate enlarged variant passes **75.25 ppm** throughout all twelve pairs at angular indices 70 and 71, meridian indices 73 through 78. This includes the [label at 71](./R940-four-directions-on-the-material-line-61-forced-the-joined-update-and-a-second-contact-remains-at-71.md) where **every** comparison tensor previously required more than 75.2754578 ppm. This variant passes 75.5 ppm on 725 pairs and 75.75 ppm over the entire sphere for the same comparison metric within this variant.
+
+Replace the joined rectangle in the preceding section with $47\le j<75,\ 73\le k<79$. Retain the original eight-product baselines of 55 and 66 only where they were present. Use the original unaltered motion on the newly included exterior spans before adding the new fields. The same formula for $J$ now gives $27\cdot5\cdot9=1215$ independent columns, in the same order and with the same physical units. The new rectangle has 36 more pairs and meets none of the other fourteen retained modifications in its interior.
+
+[Script](../scripts/r940_open_the_outer_line_at_71_and_advance_a_moving_directional_threshold_on_both_sides.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/e1dc91f25834eec1af337dd523053bb86ddc5678/.github/workflows/angular-projection-at-seventeen-spheres.yml) at e1dc91f25834eec1af337dd523053bb86ddc5678, [run 49311661017](https://github.com/Rogerhu12/math-research-public/actions/runs/49311661017), job 151730571679. Use 20 iterations with up to 720 rows each. At iteration $i$ starting at zero the penalty threshold is $\max(74.72,75.33-.061i)$ ppm. The best sampled price fell from about 75.75680 to 75.39794 ppm. Use the integer output from this search in place of the preceding joined table.
+
+
+| Center | Job | Records | Pairs | Strict ppm | Angular boxes | Geometry leaves | Endpoint bound |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 55 | 151730571679 | 48 | 168 | 75.5 | 406 | 28971 | 2.6085e-8 |
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16766688281 | d646e9fef24b21567bd4645ebe3489dec1c2c6df4a6dd666120440b015c916ac |
+| strain-vertices-55.json | 0699a849bc245383e4f0aa0645772d86956ebaadf871bb46446c8ff690a3b0dd |
+| strain-support-55.json | 4ca6cf9d646373c7dea48d7da9517cef8b4901f5a3268f910c06676de9aea320 |
+
+The strict interval levels for this rectangle are 111 pairs at 75 ppm, ten more at 75.1, thirty more at 75.25, fifteen more at 75.4 and the remaining two, $(56,76)$ and $(74,76)$, at 75.5. Thus only 151 pairs are certified here below 75.25 ppm. A failed finer test is not a lower bound. All curvature and movement tests passed, with the movement below $.00005621$. To use all three strict bounds on one metric, first cover the twelve stronger closed pairs by neighborhoods meeting their tolerance. Then cover the rest of the 725 pairs by neighborhoods meeting 75.5 ppm and avoiding the stronger set. Cover the complement with neighborhoods avoiding both closed sets. Finish by the partition argument below.
+
 ## Combined comparison
 
 On each listed closed rectangle both signs at the stated strict tolerance have been verified over all 142 links. On the remainder keep the original verification and physical fields. The boundaries agree through the spatial two-jets, and different closed supports can meet only where the changes vanish through order two. First cover the closed stronger set by neighborhoods carrying a local comparison tensor meeting its strict tolerance at every time. Use compactness of the time interval to choose a single neighborhood for all times at each point. Cover the complement by weaker neighborhoods that avoid the closed stronger set, and take a subordinate smooth partition of unity. The two signs are affine in the comparison tensor. This produces a single smooth metric for both the stronger closed set and the entire sphere.
