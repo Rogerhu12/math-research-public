@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3670（A Cartier differential with only simple poles on the fixed old conductor for the original noncentral Fermat digit）**。原非中央端点A_q,p经ζ首坏项+bz^p/p的真实整规范，利用原Cν;p,1∈p消去参考低积，化为单一原行[z^{2p}](V²F₀/2+VF₁+F₂)。在特殊纤维有显式dZ=ω、dV=(−x+bZ^{p−1})ω；先取三个仅O有极的第二类核K_a，再Cartier，真微分仅在O与primitive旧3q挠点有单极，μ₆不变排除全部正则歧义。O留数为(Cη00 A)^1/p，给精确旧点和−Σcν(R)(K₂/2+a_RK₁+a_R²K₀/2)(−R)，无dyadic余项。明确沿用12月7日四稿；此端点的新固定极空间仍不单独证明无穷非零。[完整证明](results/R3670-a-cartier-differential-with-only-simple-poles-on-the-fixed-old-conductor-for-the-original-noncentral-fermat-digit.md)。
+
 - **R4360（The two cubic Hecke congruence lengths equal their integral adjoint CM values and every specified rank-zero reference is primitive）**。两真实三次权均有c_r=d_r=length_O Sel_f(K,(L/O)(D/barD)^r)，该群循环，因此原指定rankzero参考泛函在整个保留素数类均为单位。残余对偶的三次类群零使两变量全局X真自由一、局部U真自由二，Rubin主猜想给同一原始椭圆单位列u=unit·(−b,a)，整专化无伪零误差。Han精确互反有d_r−2，两个独立短FL权区间算出真有限log格p²，正好补回。完整Hecke余切注入该真实torsion finite Selmer，与R4356反向界夹等。A_i模p零当且仅当块有额外特征零系统；原值须独立避p⁴，未推为完成。[完整证明](results/R4360-the-two-cubic-hecke-congruence-lengths-equal-their-integral-adjoint-cm-values-and-every-specified-rank-zero-reference-is-primitive.md)。
 
 - **R4155（The entire nonsplit Cartan Fermat block is a two-branch Hecke order and its canonical divided eigenfunction has unit full-fibre trace）**。原F₁残余系统的完整nonsplit Cartan标量块只有球层φ和真实首圈φ₁两支：逐类型排除及旧稳定子正合给τ₁系数秩1+0，不以余切维数代替。真整饱和基φ,V=(φ₁−φ)/p，完整好Hecke序恰Zp×_{Fp}Zp；一枚实际好素数区分两本征值到恰一p。完整纤维迹TrV=−(p−1)φ是单位读数，真首圈本原范数恰一p，局部质量配对完美。原两色D_q(V)=U_q,p/p都在同一对偶方向；仍须证明固定小支撑原色投到该方向非零，不能把满纤维单位擅换原色。[完整证明](results/R4155-the-entire-nonsplit-cartan-fermat-block-is-a-two-branch-hecke-order-and-its-canonical-divided-eigenfunction-has-unit-full-fibre-trace.md)。
