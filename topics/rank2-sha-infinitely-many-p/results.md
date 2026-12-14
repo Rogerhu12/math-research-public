@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3498（A prime-to-p cover of the rank-two twist and unit-intersecting cusp loops in its old Jacobian factor in every prescribed angular bin）**。真正 Hecke 和映射给秩二扭的素于 p 次覆盖及通常群整分裂传递；同一旧直因子的每个指定角箱有真实单位交圈，全和抵消仍待控制。[完整证明](results/R3498-a-prime-to-p-cover-of-the-rank-two-twist-and-unit-intersecting-cusp-loops-in-its-old-jacobian-factor-in-every-prescribed-angular-bin.md)。
+
 - **R3494（One integral closed cycle on the genus-one modular curve for the rank-two twist at 41 and the two distinct Hecke intersection degrees）**。属一模曲线上的一条保留路径的整闭圈精确承载秩二扭 E41 的原二阶符号；同一真 Hecke 图的两种交数及其 theta 交换子分别算出。[完整证明](results/R3494-one-integral-closed-cycle-on-the-genus-one-modular-curve-for-the-rank-two-twist-at-41-and-the-two-distinct-hecke-intersection-degrees.md)。
 
 - **R4108（The canonical ordinary Euler extension meets a nonzero second-Witt obstruction on the original two trivial graded lines）**。原典范普通 Euler 扩张若保留两条原平凡分次连接，则已有非零二阶 Witt 平坦提升障碍；允许改变分次的情形另给显式公式。[完整证明](results/R4108-the-canonical-ordinary-euler-extension-meets-a-nonzero-second-witt-obstruction-on-the-original-two-trivial-graded-lines.md)。
