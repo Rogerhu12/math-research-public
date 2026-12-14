@@ -20,9 +20,9 @@
  ],
  "check_angles": 257,
  "check_pole": 81,
- "iterations": 32,
+ "iterations": 40,
  "damping": 1e-7,
- "tolerance": 1e-10,
+ "tolerance": 5e-7,
  "advance_tolerance": 7.5e-7,
  "curvature_soft": 4.4,
  "curvature_ceiling": 4.75,
@@ -35,7 +35,7 @@
  "recovery_radial": 501,
  "ode_rtol": 1e-11,
  "ode_atol": 1e-13,
- "purpose": "The same complete-source fixed metric reached.083417ppm after radial/pole refinement, then plateaued with modes74-100 plus a low-frequency radial defect nearx=.996. Exactly prolong actual positionM40to48 and bisect .975-1.02, keep pole14, original metric source functions and the fixed chord window[.10197,.10403]. Check the exact angular-moment matrix before continuing; decrease physical derivative step penalties tenfold.",
+ "purpose": "Continue the actually reshaped .107 input, which recovered focus .900005 at exactly R=1.1612166335568723 and .464056ppm. Keep this actual radius fixed and the original .75ppm forward gate. Zero-pad the polar count10 to14. Begin a new true-position predictor history instead of importing the old .93-focus branch; use the recovered focal room for increased true chord.",
  "ramp_knots": 17,
  "canonical_fit": true,
  "mean_profile_gauge": false,
@@ -163,48 +163,55 @@
  ],
  "position_harmonics": 48,
  "chord_targets": [
-  "initial"
+  "initial",
+  0.1075,
+  0.108,
+  0.109,
+  0.1105,
+  0.113,
+  0.117,
+  0.123,
+  0.132,
+  0.145,
+  0.165,
+  0.19,
+  0.22,
+  0.26,
+  0.305,
+  0.36,
+  0.425,
+  0.5,
+  0.59,
+  0.69,
+  0.81
  ],
  "marker_x": 0.69,
  "marker_tolerance": 1e-8,
- "physical_regularization": 1e-12,
+ "physical_regularization": 3e-9,
  "focus_ceiling": 0.985,
  "fit_first_weight": 0.02,
  "fit_second_weight": 0.0002,
  "reference_position_base": true,
  "normal_rebuild_every": 3,
- "second_derivative_regularization": 1e-14,
+ "second_derivative_regularization": 3e-11,
  "check_curvature_during_search": true,
  "trial_metric_limit": 0.00005,
  "min_radial_support_ratio": 0.21,
  "restore_direct": {
-  "input": "inputs/frozen-current.npz",
-  "sha": "a5c84fa5657a67397a195f334137fdc7a51a6cd9ff6f9aec6005304ac4dcd36a"
+  "input": "inputs/cart-state-00.npz",
+  "sha": "ab0abc805aed0bac4c97aea65e555d299480b20e523b8731492b7a2f0b12914e"
  },
  "predictor_backoffs": 6,
  "max_predictor_step_ratio": 2.5,
- "free_meridian_average": false,
- "free_angular_average": false,
- "focus_soft": 0.96,
+ "free_meridian_average": true,
+ "free_angular_average": true,
+ "focus_soft": 0.93,
  "max_meridian_log_scale": 0.8,
  "report_metric_spectrum": true,
- "frozen_full_mean_metric": {
-  "input": "inputs/cart-state-00.npz",
-  "sha": "0fbf174bb67293f6a5348505347868b9a77c5534ae2cdf91bd69b7055dcc6da6"
- },
- "require_frozen_source_reproduction": false,
  "streamed_normal": true,
  "normal_radial_block": 32,
- "chord_constraint": false,
  "normal_assembly": "angular_moments",
- "chord_window": [
-  0.10197,
-  0.10403
- ],
- "nested_position_ranges": [
-  [
-   0.975,
-   1.02
-  ]
- ]
+ "preserve_radius": true,
+ "radius_target": 1.1612166335568723,
+ "radius_tolerance": 2e-9
 }

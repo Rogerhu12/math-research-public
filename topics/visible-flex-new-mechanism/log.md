@@ -196,3 +196,5 @@
 - 2026-12-14 18:35:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 从已有宏首姿的真腰弧长出发，积分两套实际空间位置的法向测地及Jacobi方程；先对照六喷，记录角样条位置插值误差，追到首焦或v=.97。此新圆族不保持旧v纬圈，开始检验宏静母下一入口。新增工作流 .github/workflows/macro-waist-normal-geodesics.yml，只读取已核哈希的临时首姿档。
 
 - 2026-12-14 18:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新联压](scripts/r940_locate_the_remaining_physical_focal_constraints_in_the_quartic_motion_with_eleven_changed_areas.py)。新位窗和首径后，在74.75运动重建原始位移总价和全真焦点地图，检验能否放开下一轮真实位置的活动曲率约束。
+
+- 2026-12-14 18:36:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 固定真弦.107及实际R重塑已恢复焦量.900005而误.464056 ppm；从该不同位置输入开始新续进历史，极喷10→14精确零填，R=1.1612166335568723与.75 ppm续进门不变，使用已恢复几何余量升真弦。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
