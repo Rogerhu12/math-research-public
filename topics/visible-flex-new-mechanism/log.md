@@ -228,3 +228,5 @@
 - 2026-12-14 19:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_a_two_pose_obstruction_outside_eleven_regions_and_a_true_local_quartic_position_change.py)。固定第6角第50径足，原生核两真姿对任靶下界，再求解原表无交叠的实四次增量并复验全部支撑。
 
 - 2026-12-14 19:17:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 [宏幅首姿实际修形](notes/R940-a-macro-initial-sphere-and-its-actual-orbits-for-a-rotational-metric.md)：保持腰部弦差 .896484761，5850 个普通镜像 Cartesian/waist 系数的24次真更新，使独立旋转均值 Gram 误差 1.24958→1.06845；实际位移 .0044663、焦 .999777，仍远未到 1 ppm。继而转入固定整族570姿定义的唯一 g 的首姿修正；固定像圆族旧诊断保留。
+
+- 2026-12-14 19:17:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 同一Hermite靶的原三时刻真位置，十二网重心续解，六网实测峰75.7932至73.5923 ppm。较高的两钟都在v=.578875出现峰值。见[独立网表](notes/R940-physical-height-solves-and-independent-retests-on-the-same-hermite-comparison.md#twelve-grids-and-a-new-line-search-on-the-same-fixed-hermite-tensor)。续联动真实全时钟与区间。

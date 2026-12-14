@@ -563,3 +563,39 @@ On both grids, the least normalization denominator exceeds $.99999999989$ and th
 | retained.npz | 548213ddccb94bd91d92baf7887782fda17e3e42a9a961d47297cb22971643e9 |
 | retested.npz | 82a2f4b0120b9af1b27f2c8f00907534a6d328d637ff9c3c802bf75d216d7bf7 |
 | Tables | b76bc6bdcfdb73282a8e217c0d230175ec9450f0c931b2952796163f77f0a7e1 |
+
+## Twelve grids and a new line search on the same fixed Hermite tensor
+
+**Numerical evidence.** On the same three clocks as the doubly refined Cartesian field, keep the comparison, radial field, first Cartesian layer and charts fixed. Reopen the second $720\times480$ Cartesian field with 38 steps each, differentiating the physical strain and focal quotients as in the nested calculation. This run uses a moving center for the quadratic penalty. After each accepted step the new origin for the penalty is the accepted position itself. Keep all old first-order rows, translating their affine offsets to this new origin, and add rows at the proposed position when the line search rejects its first or third trial. The chosen weights are evaluated with the full nonlinear two-jet.
+
+[Script](../scripts/r940_external_grid_storage_for_twelve_nested_pressure_grids_and_a_single_physical_trajectory.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/5685895ca3c25c5eb366b74df8832de6157d01e2/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 5685895ca3c25c5eb366b74df8832de6157d01e2, [run 49343511929](https://github.com/Rogerhu12/math-research-public/actions/runs/49343511929), job 151844964109. A previous in-memory attempt exhausted the runner memory. This version stores selected rows separately for each of the twelve training grids, reloads only one clock at a time, then rebuilds the complete test grids. The three selected counts were 11121921, 11182204 and 11555155 respectively. Over all tests below the largest sampled second-layer position correction has norm below $1.11\times 10^{-7}$. Focal margins here use $1-.29871\max |k_i|$. Both errors and margins are in ppm. The first four grid shapes were independent of the fit and the last two were among the training grids. All six retests use the complete sample sets, with no cut selection threshold.
+
+| Clock | Radial | Angles | Old error | New error | Old margin | New margin |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 13 | 1440 | 71.223610 | 69.747260 | 265.654660 | 265.654660 |
+| 30 | 13 | 1440 | 72.681576 | 69.019913 | 221.670555 | 221.682509 |
+| 35 | 13 | 1440 | 70.873055 | 66.657722 | 132.832042 | 132.832042 |
+| 0 | 15 | 1200 | 72.270672 | 70.101746 | 265.365505 | 265.365505 |
+| 30 | 15 | 1200 | 75.169657 | 71.264794 | 225.369763 | 225.380039 |
+| 35 | 15 | 1200 | 74.720910 | 70.129024 | 132.144918 | 132.144918 |
+| 0 | 14 | 1440 | 71.894133 | 69.997619 | 304.942061 | 304.942061 |
+| 30 | 14 | 1440 | 74.199432 | 69.173679 | 224.915781 | 224.928933 |
+| 35 | 14 | 1440 | 73.138570 | 66.916602 | 132.136746 | 132.136746 |
+| 0 | 16 | 960 | 72.452504 | 70.525945 | 289.840318 | 289.840318 |
+| 30 | 16 | 960 | 75.793176 | 73.592292 | 221.711307 | 221.722965 |
+| 35 | 16 | 960 | 75.786638 | 73.539802 | 116.780750 | 116.779819 |
+| 0 | 14 | 960 | 71.849676 | 69.558082 | 304.942061 | 304.942061 |
+| 30 | 14 | 960 | 74.024203 | 68.944934 | 224.915781 | 224.928933 |
+| 35 | 14 | 960 | 72.883561 | 66.629624 | 132.136746 | 132.136746 |
+| 0 | 12 | 1440 | 70.431012 | 69.552297 | 304.942061 | 304.942061 |
+| 30 | 12 | 1440 | 70.645971 | 68.982714 | 225.369763 | 225.380039 |
+| 35 | 12 | 1440 | 67.904609 | 66.621507 | 134.570510 | 134.570510 |
+
+The worst independent error decreased from 75.793176 to 73.592292 ppm. On the $16\times960$ grid both later clocks still peak at $v=.578875$, with angles $.4908738521$ and $.4974188368$ respectively. At $14\times1440$ the same two errors are only about 69.17 and 66.92 ppm. Thus the next search has to test the narrow meridian contact between existing samples. None of these values establishes a continuous-time bound or the fixed-comparison refinement of the full trajectory.
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16796989997 | 2e993b3f5783161a0d3bbccda0d24a1aa52ec421f4b9ea035cf603362aa16089 |
+| retained.npz | 31466a74e595592c991ebee94c64c3e14143067281bf4c387b841a36742b4675 |
+| retested.npz | 7743ca17a4f718d4e7c061983521c24c1043e996bae0b8a43bee101234745803 |
+| Tests, float64 little-endian | 33a150a56e62b3d2f23f621f04d2e924cde3685c4f8237e4572c94ae48e85c9a |
