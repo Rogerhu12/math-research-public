@@ -86,6 +86,12 @@ jobs:
           import pathlib,json
           pathlib.Path("actual_endpoints.py").write_text(json.loads(pathlib.Path("selected.json").read_text())["actual_endpoints.py"])
           PY
+      - uses: actions/download-artifact@v4
+        with:
+          name: epigraph-price-36-37
+          run-id: 49199282370
+          github-token: ${{ github.token }}
+          path: transfer
       - name: Prepare the physical solver
         shell: bash
         run: |

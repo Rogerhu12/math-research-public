@@ -1088,7 +1088,7 @@ jobs:
               zx,DX=grid(nx)
               PX=zx[:,None]**np.arange(nx+1)
               def evaluate(C,kind,step):
-                  T=np.array([c@trig[k,::step,:] for c,k in zip(C.transpose(1,0,2,3),kind)])
+                  T=np.array([c@trig[k,::step,:][:c.shape[-1]] for c,k in zip(C.transpose(1,0,2,3),kind)])
                   X=PX[:,:T.shape[2]]@T
                   return X.reshape(len(kind),len(C),nx+1,len(q)-1,nq+1).transpose(1,0,3,2,4).copy()
               R=evaluate(E,(0,1,0),2)
