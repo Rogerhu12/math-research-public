@@ -21,3 +21,26 @@ Freeze the arithmetic mean $H$ for the pressure search at the beginning of each 
 |6|even|44.619|49.222|48.941|
 
 For both evaluation grids the best saved row is 5. At the latter grid this row gives a half-chord difference .896535905, maximal radius 1.493221102, displacement window .000151765 and focus .999124327. Its price peaks near $(v,\phi)=(.272991,.861756)$ with a reflected copy. The two axial Gauss curvatures are still different, approximately 8.31393 and .93765. An exact solution with the interchange as an intrinsic symmetry would have to change at least one of these two-jets. In particular these data do not give an exact exchanged pair. All prices and geometry bounds in this section are numerical samples. This paired problem has no clock connecting its endpoints and the arithmetic mean changes between steps.
+
+## Refinement in 101423 physical coefficients
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/fc364430f48fc598225345d4f13fb1a856fc64ff/topics/visible-flex-new-mechanism/scripts/r940_two_finer_parity_spaces_and_the_even_immersion_at_the_macroscopic_exchange.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/fc364430f48fc598225345d4f13fb1a856fc64ff/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49404074093](https://github.com/Rogerhu12/math-research-public/actions/runs/49404074093), job 152061404384. Archive 16815568876 SHA-256 e726607b3f1f4fc300e16037cd122c997bd971698d0a3ceae7a34301ddc4467e. The exchange-bisection.npz SHA-256 is 638a9afff44cc2bc2167903f6d10eb3d328e24b2eafe4eff8d47f12e774e0bda, control digest cf5d1fffa1a36e3861216a8d83fdd2137f20250ce1fc1bcea49cd5353dd58439.
+
+**Numerical observations.** Start at row 5 from the preceding experiment. Add a second basis with 240 angular spans and 142 radial spans, inserting midpoints in original intervals 39 through 78 inclusive. Its odd and even subspaces have dimensions 50,641 and 50,782. The two normalized parity tests on all six derivative arrays gave maximum residual below $3.1\cdot10^{-14}$. Sample on $1200\times 8$ with 29 rounds for each of the first two steps and 17 for each of the last two. Reconstruct every saved field on two independent sample sets.
+
+| Row | Change | Fit ppm | $1440\times11$ ppm | $1680\times12$ ppm |
+|---:|---|---:|---:|---:|
+|0|previous row 5| |48.822|49.083|
+|1|odd|33.549|35.227|34.959|
+|2|even|32.421|35.365|35.154|
+|3|odd|31.776|34.786|34.169|
+|4|even|31.560|34.714|34.298|
+
+At row 4 on the last grid the maximum focus is .998979, the radius 1.49322489, the axial gap .896592378 and the reference displacement window .000193966. The two axes still have Gaussian curvatures about 8.24928 and .86740. The improvement changes the endpoint shapes, leaving a mismatch at the level of the second derivatives.
+
+For the [even position test](../results/R940-the-even-cartesian-position-and-two-square-roots-determine-an-exchange-motion.md), let $A=dU,\ B=dV$ be the two differentials in the common materials. Compare $W=A^\top A$ with the current mean $H=W+B^\top B$. The minimum eigenvalue of $W$ relative to $H$ on the final $1680\times12$ mesh was .62507367. In an oriented $W$-orthonormal frame write the columns of $A$ as $X,Y$, those of $B$ as $L,M$, and $N=X\times Y$. Use
+$$
+ z=(L\cdot Y-M\cdot X)/2,\qquad
+ \omega=(M\cdot N)X-(L\cdot N)Y+zN .
+$$
+This removes both normal components and the skew tangential part from $B$ by subtracting $\omega\times A$. At that same row and grid the maximum of $|\omega|$ is .774475, that of $|z|$ is .320034, and the maximum operator norm of $B-\omega\times A$ is $25.373\cdot10^{-6}$. These values are sampled diagnostics. Neither immersion of $U$ everywhere nor closeness to an exact pair follows just from these finite tests. The comparison still changes with the fields and there is no connecting clock in this experiment.
