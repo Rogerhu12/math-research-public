@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：bb62e33e6e0fa53140115f89def153ffe4505a4a。
+最近已读公开根与本题 README 的提交：bb0d25e3acf1b99c656e6d7df410c4db0255174f。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -30,11 +30,11 @@
 
 ## D cap　整闭球实位移
 
+[旧端微分必付76.0248496 ppm](results/R940-a-two-endpoint-bound-at-76-0248496-ppm-and-a-physical-update-below-it-on-the-entire-support.md)。97格单方向只用首末。端位移小于10⁻⁷的新17项在54格全时低于75.9，未作全球75.9主张。 续真实材料与物理位置联算。
+
 [两处真实位置联动后全球全时<76.1 ppm](results/R940-two-disjoint-position-fits-give-a-76-1-ppm-comparison-throughout-the-thick-sphere-motion.md)。保首末全位置，逐结二喷50个位置记录，管≥.298749、材>.30018D且像正。 续真实材料与物理位置联算。
 
 [定靶物理高度和材料配准的精确平方](results/R940-an-exact-height-and-registration-square-at-a-fixed-metric-on-the-physical-142-link-motion.md)。真四十区间两心在1 ppm两号的系数均大于.309²，逐点只需圆盘二次极值，未解全局高度。 续真实材料与物理位置联算。
-
-[真实三应变拟合的有限位移步](results/R940-a-physical-displacement-fitted-to-all-three-strains-on-the-high-rectangle.md)。五项二次喷共45变量，步长.002改三姿，旧标>76.3652913→全时<76.3 ppm，双管及两标俱保。 另95..97双侧12个实位置记录，54格<76.1。 续真实材料与物理位置联算。
 
 [实像全保仅角改标后真全时<76.3 ppm](results/R940-one-angular-coordinate-change-keeps-every-image-and-beats-the-76-36529-material-bound.md)。16831d1旧材价>76.3652913，首半35、36同一角移，保达距≥.298749及两标。
 
