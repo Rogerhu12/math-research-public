@@ -35,7 +35,7 @@
 
 ## D cap　真位置改形与同一共同度量
 
-[真实三应变拟合的有限位移步](results/R940-a-physical-displacement-fitted-to-all-three-strains-on-the-high-rectangle.md)。五项二次喷共45变量，步长.002改三姿，旧标>76.3652913→全时<76.3 ppm，双管及两标俱保。 续真实材料与物理位置联算。
+[真实三应变拟合的有限位移步](results/R940-a-physical-displacement-fitted-to-all-three-strains-on-the-high-rectangle.md)。五项二次喷共45变量，步长.002改三姿，旧标>76.3652913→全时<76.3 ppm，双管及两标俱保。 另95..97双侧12个实位置记录，54格<76.1。 续真实材料与物理位置联算。
 
 [实像全保仅角改标后真全时<76.3 ppm](results/R940-one-angular-coordinate-change-keeps-every-image-and-beats-the-76-36529-material-bound.md)。16831d1旧材价>76.3652913，首半35、36同一角移，保达距≥.298749及两标。 续真实材料与物理位置联算。
 

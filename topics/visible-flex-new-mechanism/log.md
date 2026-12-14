@@ -425,3 +425,5 @@
 
 - 2026-12-14 13:47:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。第59格及四邻真实时间同时再求，拟合两侧真接触时钟及三项应变，整54格复核。
 - 2026-12-14 13:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [三实位移从旧整档小步继续](scripts/r940_continue_three_enclosed_spatial_fields_without_replacing_the_old_seed.py)。保55、97旧双场与110外档为基位，限定各控制变动范围并阻尼全姿接触解后重验。
+
+- 2026-12-14 13:48:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。49299381180双侧12个实位置记录，95..97整54格<76.1、8570叶几何通过。见 [真实三应变](results/R940-a-physical-displacement-fitted-to-all-three-strains-on-the-high-rectangle.md#correction-on-the-pairs-95-96-and-97)。
