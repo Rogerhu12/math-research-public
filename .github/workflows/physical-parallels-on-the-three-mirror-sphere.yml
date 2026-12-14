@@ -1,8 +1,8 @@
-name: Fit the six cap positions and adjust the realized middle through separate projections
+name: Alternate the even and odd physical positions on the macro exchange
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_a_separate_position_projection_on_six_caps_and_one_adjustable_symmetric_realized_middle.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_alternating_the_even_and_odd_actual_position_fields_on_the_exchange_pair_of_macro_spheres.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -58,7 +58,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_a_separate_position_projection_on_six_caps_and_one_adjustable_symmetric_realized_middle.py
+            /topics/visible-flex-new-mechanism/scripts/r940_alternating_the_even_and_odd_actual_position_fields_on_the_exchange_pair_of_macro_spheres.py
             /topics/visible-flex-new-mechanism/scripts/r940_fix_the_log_determinant_center_of_the_quarter_clocks_on_the_eleven_region_quartic_motion.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
@@ -180,38 +180,17 @@ jobs:
           echo 'ebeedcda1a44a140572f49983cabce32600c867db4a87b55eb0a57ee7bee3afc  q.zip' | sha256sum -c -
           unzip q.zip 'belt-quartic.npz'
           echo 'df77751d84f647ebf1fd4bdf31a02ff75f7e980e79b9d05f66d6dd334d8e3b9c  belt-quartic.npz' | sha256sum -c -
-          for delay in 0 10 30 90; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16805190853/zip" > seed.zip; then break; fi
-          done
-          echo 'b9763598efb4ccfcac010cfd2645307a6b3a051b795b00fa90bc0cf040a66467  seed.zip' | sha256sum -c -
-          unzip -p seed.zip 'target-surface.npz' > target-surface.npz
-          echo 'ead5c62fe0d8f9b052c647f18f7849b5b701035d3f17cae8f0d5b81dcb6b98e6  target-surface.npz' | sha256sum -c -
-          for delay in 0 10 30 90; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16809633070/zip" > seed.zip; then break; fi
-          done
-          echo 'f2130ca74712b5191ca4c4a32a62d91a86165f9f6dd258c32312045f500ade61  seed.zip' | sha256sum -c -
-          unzip -p seed.zip 'positive-waist.npz' > positive-waist.npz
-          echo '8647a1aa8e31a1db479654e4953d530b6bf6f6a7dc2fb62f2904a0724498d18b  positive-waist.npz' | sha256sum -c -
-          for delay in 0 10 30 90; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16811476890/zip" > seed.zip; then break; fi
-          done
-          echo 'e99e3ec462e678bf2e62db4fbd88469de53fea98e7073b8cd27b137eab669b0b  seed.zip' | sha256sum -c -
-          unzip -p seed.zip 'waist-fixed-cap-updates.npz' > fixed-seed.npz
-          echo '291a360c316e00d8e72038b1911d2f70f557cd7133a1ad484f81501e7f87db74  fixed-seed.npz' | sha256sum -c -
-      - name: Fit each complete motion slice and remeasure on a finer grid
+      - name: Alternate the full-domain even and odd Cartesian solves
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           export PYTHONPATH=$PWD/projection/topics/visible-flex-new-mechanism/scripts:$PWD/topics/visible-flex-new-mechanism/scripts
-          program=active/topics/visible-flex-new-mechanism/scripts/r940_a_separate_position_projection_on_six_caps_and_one_adjustable_symmetric_realized_middle.py
+          program=active/topics/visible-flex-new-mechanism/scripts/r940_alternating_the_even_and_odd_actual_position_fields_on_the_exchange_pair_of_macro_spheres.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 720 6 4 70.
+          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 960 6 4 80.
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: joint-caps
-          path: joint-caps.npz
+          name: exchange-bisection
+          path: exchange-bisection.npz
           retention-days: 14
           if-no-files-found: error

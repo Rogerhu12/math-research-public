@@ -159,3 +159,4 @@
 2026-12-14：`49400796691`更密网发现宏初实际焦1.039672/半径超门；八轮修复至1.001809仍未过，没有接受新步。全数、原场哈希及复网失败见[宏幅首姿旋转靶](notes/R940-a-macro-initial-sphere-and-its-actual-orbits-for-a-rotational-metric.md)。
 
 - 2026-12-14 21:52:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 第二实位置尺度238×125对同一H1目标作11步，训练97.516→91.819，五网最高93.790 ppm，档16814860246。改位不足1.46微量，仍远低精确腰必需位移，须增大自由幅。
+- 2026-12-14 21:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_alternating_the_even_and_odd_actual_position_fields_on_the_exchange_pair_of_macro_spheres.py)。交换首末写成U±V，固定一半另一半的全张量差线性，六轮交替实解保双向曲率门，独立两网核价及轴K差。
