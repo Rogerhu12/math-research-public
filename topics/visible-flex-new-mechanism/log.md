@@ -173,3 +173,5 @@
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_true_principal_rows_on_the_new_physical_inserts_in_the_one_ppm_anchors.py` 在十六层五姿的六个实插姿上加密真主率和谱方向行。
 
 - 2026-12-14 08:02:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。用 .github/workflows/angular-projection-at-seventeen-spheres.yml 把交弦联优的72姿系数写成真位置多项式，在同一空间格同时核86仿射、56三次的同一靶张量，先过全时热点和极格。
+
+- 2026-12-14 08:06:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [各向线性流保整管](results/R940-an-anisotropic-linear-flow-gives-a-larger-position-and-normal-window-on-all-142-links.md)。原142全时位置差≤.0054、单位法差≤.054，曲率过则全管过。只控到旧像的距离可放至.0002174。 续全域位置和曲率。

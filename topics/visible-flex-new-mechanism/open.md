@@ -111,6 +111,8 @@
 
 ## D cap　Bour 闭环的全局共同度量
 
+[各向线性流保整管](results/R940-an-anisotropic-linear-flow-gives-a-larger-position-and-normal-window-on-all-142-links.md)。原142全时位置差≤.0054、单位法差≤.054，曲率过则全管过。只控到旧像的距离可放至.0002174。 续大窗实改。
+
 [原中靶整时低于92.05 ppm](results/R940-the-1565-term-physical-motion-with-the-same-true-middle-and-a-perturbative-curvature-test.md)。1565项真位置修正，同一闭球保全142段，实峰>92.032。管≥.2986651，材>.30008D兼像正。 续全姿交弦压力与新运动的真区间验证。
 
 [累计实改低于95 ppm](results/R940-a-free-initial-vertex-and-123-compact-terms-lower-the-whole-sphere-motion-below-95-ppm.md)。同一中靶保全142段，放开初姿共123项，真峰94.371至95。管≥.2986651，材>.30008D兼像正。 续累计实改与全姿共同靶。
