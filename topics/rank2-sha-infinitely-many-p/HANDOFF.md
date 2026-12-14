@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：28d83515f451874c08472118c8b9173444c0b2e7
+最近读过的提交：419345fafd348a1014b613404188cf57045143dd
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -34,7 +34,6 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 数学计算只用公开仓库 Actions。运行环境可用时至少每小时实际 pull；每次 pull 后核根与课题 README，只读变更差异并登记提交。每条结论立即独立推送；非快进即 pull --rebase 重推。第六次终端断线11:43–13:28 UTC已恢复并重建部分克隆，13:29:48实际pull至aae898b9bcb95a2d9acf8478ba4b0d9994473e29；随后各原生登记继续pull，断线前最后所核为9e48a88f92638f1bd89d8e6aafa1f3bf16a2c278，R4388已推72d01f05c0e0f74b4164c7e41c4e22f6667ba268。第七次终端自13:50 UTC离线，继续API逐头核两README、expected-head快进保存和证明；API检查不冒充实际pull。两README blob仍为已读版本；最近所读提交见首行，恢复即实际pull补核。
 
-
 ## 新增数学结论
 
 ### R4388：A fixed-old-field sequence of pure Hurwitz values bounds the full original Selmer group and has an explicit simultaneous congruence at all weights
@@ -52,3 +51,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R4503：One inert sphere and fixed rational functions with disjoint divisors read both original Fermat digits
 
 原全G满足T_p⁴G∈p²完整Fourier格，因原旧3型的Γ′=〈O×,√−3〉固定线唯一；真向量邻接a_p=0使每个深2柱的两步后代和为−p倍。分解β=hg，右单位和δ共轭平均消去Q_p(Na_h)，故u_p U_q/p=−S*_{q,p²}(Q_p(Na))只需一壳。进一步为全部p(p+1)个Nz=−1 modp²原核标号上固定有限表R_{q,c(z)}(z)的Fermat商和；每个旧类的除子不消，19与37支撑严格互不交。标签c(z)仍为实际旧传输，全求和无穷非零未得。[完整证明](results/R4503-one-inert-sphere-and-fixed-rational-functions-with-disjoint-divisors-read-both-original-fermat-digits.md)。
+
+### R4507：The original Fermat wild digit on the first inert sphere and a transverse derivative of its three color polynomials
+
+单深2球的原量仅用p+1个norm p四元数：u_p U_q/p=−2a₁(F_q,p)+Σ_g,h c_g(y_h D′_g/D_g)ℓρ(g⁻¹)M_h。真实野矩M_h由旧三色向量的唯一次数≤p插值Q的Euler导数、准确反向端点及Teich位移给出；L+L^p=V的必非零迹被位移严格抵消。三色各(p+1)/3点，P₀P₁P₂=Z^{p+1}+1；Wronskian次数≤2p排除导数处处平行，故每色均有不能靠首层标架平移消除的横截迹零方向。仍须两原固定dlog行的完整求和非零。[完整证明](results/R4507-the-original-fermat-wild-digit-on-the-first-inert-sphere-and-a-transverse-derivative-of-its-three-color-polynomials.md)。

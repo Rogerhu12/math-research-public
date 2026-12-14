@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4507（The original Fermat wild digit on the first inert sphere and a transverse derivative of its three color polynomials）**。单深2球的原量仅用p+1个norm p四元数：u_p U_q/p=−2a₁(F_q,p)+Σ_g,h c_g(y_h D′_g/D_g)ℓρ(g⁻¹)M_h。真实野矩M_h由旧三色向量的唯一次数≤p插值Q的Euler导数、准确反向端点及Teich位移给出；L+L^p=V的必非零迹被位移严格抵消。三色各(p+1)/3点，P₀P₁P₂=Z^{p+1}+1；Wronskian次数≤2p排除导数处处平行，故每色均有不能靠首层标架平移消除的横截迹零方向。仍须两原固定dlog行的完整求和非零。[完整证明](results/R4507-the-original-fermat-wild-digit-on-the-first-inert-sphere-and-a-transverse-derivative-of-its-three-color-polynomials.md)。
+
 - **R4503（One inert sphere and fixed rational functions with disjoint divisors read both original Fermat digits）**。原全G满足T_p⁴G∈p²完整Fourier格，因原旧3型的Γ′=〈O×,√−3〉固定线唯一；真向量邻接a_p=0使每个深2柱的两步后代和为−p倍。分解β=hg，右单位和δ共轭平均消去Q_p(Na_h)，故u_p U_q/p=−S*_{q,p²}(Q_p(Na))只需一壳。进一步为全部p(p+1)个Nz=−1 modp²原核标号上固定有限表R_{q,c(z)}(z)的Fermat商和；每个旧类的除子不消，19与37支撑严格互不交。标签c(z)仍为实际旧传输，全求和无穷非零未得。[完整证明](results/R4503-one-inert-sphere-and-fixed-rational-functions-with-disjoint-divisors-read-both-original-fermat-digits.md)。
 
 - **R3686（Both original pure Fermat values from one level-three Hesse polynomial and the four ordinary Gaussian residue orders）**。两原纯值h₀精确来自同一X(3) Hodge=O(1)的整Eisenstein多项式P_p，deg≤p−1；每曲线q−1个带原微分的导子q旧CM邻居是固定互异支撑，权和零。固定Hermite映射把完整各旧留数推为唯一外留数S_q,p，得其pᵇ整除当且仅当真迹微分全局有整原函数modpᵇ。p≡1 mod4在同一普通Gaussian disc用canonical p同源及四项1/s^p展开，完整p个原像的0至3阶留数迹读取h₀ modp⁴；每项全迹整但单点可有p分母。输入权随p变，仍未排两留数全消。[完整证明](results/R3686-both-original-pure-fermat-values-from-one-level-three-hesse-polynomial-and-the-four-ordinary-gaussian-residue-orders.md)。
