@@ -199,3 +199,5 @@
 - 2026-12-14 08:14:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 [固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同一g静态实际误差.6964→.06538→.007534 ppm，幅.0299847、四标.05994；48频在精化。真宏幅、换像与全时仍缺。三参数支从幅.04以56频及精确Gauss72频两种表示继续；单负曲带系数72频支另跑。整族严证基准见D节。
 
 - 2026-12-14 08:18:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。旧斜周期、长壁、扩腰与整角参数记录移到独立笔记。49239122463 另一路目标74的全姿实测焦积已越界，放弃该输出。
+
+- 2026-12-14 08:19:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。对72顶点、123原脉冲联优物另算真方向价下界，核对共同靶极限。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
