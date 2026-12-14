@@ -346,3 +346,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 16:46:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。双分辨率笛卡尔实位修正保持同一靶、材图不动，另四网峰76.205降至74.025 ppm，最小焦余104 ppm。续联合细分训练。
 
 - 2026-12-14 16:46:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 C3 .070上轮仅一次步，现同M40/同径向空间继续；角矩法先对自由q/Q的全部链式导数作直接正规矩阵等价检查，步长H1/H2正则各降十倍，每三步重建，让低频实际轮廓能回应焦约束。实际1ppm/曲率门仍逐次判断。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
+
+- 2026-12-14 16:48:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md)：C2完整角平均真弦.103已.44028 ppm；.107为4.47258 ppm且焦.93012，M48修正继续；固定R已修.099，下一小步待回退修正；.103另冻结完整q/Q作M40同g检验。.099整角移网格比约.04982，尚非宏幅。固定旧g小弦已2.135e−12，过5e−12求解门；新角矩组装已对照核验。[早前同g与自由g](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md)保留原记录；真换像仍缺，整族界见C节。
