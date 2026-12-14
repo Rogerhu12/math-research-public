@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：1603d2b9549e3bacadf05c730b8a18fb45537e87
+最近读过的提交：93bf80217db5958f5a7c5c7963cd10bf62bbf838
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -38,10 +38,6 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 ## 新增数学结论
 
-### R3678：The original mixed Fermat digit on the elliptic subgroup of the universal vector extension and the first three coefficients of the inverse Rubin angle
-
-原universal vector extension有真椭圆子群ker(v^p−S/C)，由P↦(Fr P,S(P)/C)给出，全部固定旧挠点规范提升位于其中。三原polar截面限制后等于同一逆标记椭圆函数Jα的导数；h_j=[T^{p−1+j(p²−1)}]Jα满足h₀η=Cη00、h₀ν=h₁ν=0及b²h₂ν=2Cη00 A modp。Bockstein保真刚化系数、全tame Fourier/CRT读原逆Rubin角，故h₀ν∈p²；原usual无限还迫h₂ν=0且h₀ν/p²+h₁ν/p=0 modp。首槽正是R3682纯权p值，未证无穷小估值。[完整证明](results/R3678-the-original-mixed-fermat-digit-on-the-elliptic-subgroup-of-the-universal-vector-extension-and-the-first-three-coefficients-of-the-inverse-rubin-angle.md)。
-
 ### R4175：One fixed rational linear functional reads both moving Fermat digits via the holomorphic line of a weight-three CM motive
 
 固定12维商V的整个SS取值方向为一个有理λ的归约，λ(1)=1，τ_p(x)=τ_p(1)λ̄(x)，且τ_p(1)每个大惰p单位。level12的固定weight3 CM t=η(2z)³η(6z)³、Bol deRham及3处斜自伴对应先给holomorphic线实现；另独立由order18正规化群G的整平均证明：L(3C)^G=<1,J>，L L(C)不变量=<2+9J>，所以V^G维1、λ(J)=−2/9。两原U/p=−λ([R_q,p])/λ([DH])；原两个输入向量仍随p变。[完整证明](results/R4175-one-fixed-rational-linear-functional-reads-both-moving-fermat-digits-via-the-holomorphic-line-of-a-weight-three-cm-motive.md)。
@@ -53,3 +49,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R4380：The actual signed axis is the entire finite Bloch–Kato line and the original Rankin row measures the whole specialized Selmer group
 
 对全部1≤k≤p，Cayley u=(1+√−3S)/(1−√−3S)给Zp[[S]]上真自对偶原CM族；局部H¹是对称双曲平面，BKO实际signed整直和即两条唯一零轴。固定rankzeroη及Kato/Flach在各负权选出原Kummer轴，故原signed线与该高特化的整个BK finite格相等。最小全Selmer复形给同一整方阵A_q(S)，coker A_q(s_k)=完整B_{ν,k}对偶、长度=vR_q(ρ^-k)，含零值/可除情形；S=0为原whole usual Selmer。平方log非零等价k=1群=(Z/p)²；仍缺独立长度上界。[完整证明](results/R4380-the-actual-signed-axis-is-the-entire-finite-bloch-kato-line-and-the-original-rankin-row-measures-the-whole-specialized-selmer-group.md)。
+
+### R4183：An integral eta product undoes both integrations in the actual Fermat digit and transfers every denominator to its own norm
+
+固定超几何核的两次Bol导数恰(9/4)e³(v−729/v)，故K_j=B_j/(2j−1)²且B_j为固定整eta乘积系数、|B_j|≤exp(C√j)。原数位精确−2ΣB_{N−j}a_m(F)/m²÷ΣB_{N−j}a_m(f₀)/m，m=3j+1，分母单位。真扭模型直接验(q/p)无残留；每个未投影箭头熵向量A[A]+B[B]−H[H]给固定Q×⊗Q序列Z_{q,N}，原分子=q_p(Z_{q,N})。素支撑O(N)、坐标exp(C√N)、分母整除固定倍lcm(1,4,…,3N+1)²；保全部原尾项，未证无穷非零。[完整证明](results/R4183-an-integral-eta-product-undoes-both-integrations-in-the-actual-fermat-digit-and-transfers-every-denominator-to-its-own-norm.md)。

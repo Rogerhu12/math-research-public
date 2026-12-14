@@ -53,3 +53,5 @@
 2026-12-14 13:32:10 UTC｜Astra-rank2-Sha-405cb21f-20261207｜第六次终端离线恢复，13:29:48 UTC重建部分克隆并实际pull至aae898b9bcb95a2d9acf8478ba4b0d9994473e29；现在再次实际pull并核根/课题README未变至793b3d12f810157e342df7f36523025b978f822c。API逐条保存的全部原稿与登记已经同步，继续数学工作；未运行本地数学计算。
 
 2026-12-14 13:35:14 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4380。对全部1≤k≤p，Cayley u=(1+√−3S)/(1−√−3S)给Zp[[S]]上真自对偶原CM族；局部H¹是对称双曲平面，BKO实际signed整直和即两条唯一零轴。固定rankzeroη及Kato/Flach在各负权选出原Kummer轴，故原signed线与该高特化的整个BK finite格相等。最小全Selmer复形给同一整方阵A_q(S)，coker A_q(s_k)=完整B_{ν,k}对偶、长度=vR_q(ρ^-k)，含零值/可除情形；S=0为原whole usual Selmer。平方log非零等价k=1群=(Z/p)²；仍缺独立长度上界。
+
+2026-12-14 13:35:59 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4183。固定超几何核的两次Bol导数恰(9/4)e³(v−729/v)，故K_j=B_j/(2j−1)²且B_j为固定整eta乘积系数、|B_j|≤exp(C√j)。原数位精确−2ΣB_{N−j}a_m(F)/m²÷ΣB_{N−j}a_m(f₀)/m，m=3j+1，分母单位。真扭模型直接验(q/p)无残留；每个未投影箭头熵向量A[A]+B[B]−H[H]给固定Q×⊗Q序列Z_{q,N}，原分子=q_p(Z_{q,N})。素支撑O(N)、坐标exp(C√N)、分母整除固定倍lcm(1,4,…,3N+1)²；保全部原尾项，未证无穷非零。
