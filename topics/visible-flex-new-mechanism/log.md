@@ -207,3 +207,5 @@
 - 2026-12-14 08:25:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 [固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同一g静态实际误差.6964→.06538→.007534 ppm，幅.0299847、四标.05994；48频在精化。宏幅、换像与全时仍缺。三参数支从幅.04以56频及精确Gauss72频继续；单系数72频支幅.03达.09051 ppm，幅.04为47.99 ppm且74频尾未解，转小步。整族严证基准见D节。
 
 - 2026-12-14 08:26:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [联优物两姿真弦](results/R940-one-material-tensor-for-the-72-control-sphere-motion-with-a-sharp-two-pose-test.md)。目标84的72顶点实物在t=3.5与140的同向价迫任意共同靶误差>85.55060026 ppm。 续全域位置和曲率。
+
+- 2026-12-14 08:26:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 从单系数72频幅.03良好状态恢复，改用随当前g精确计算的轴对称背景和96角频，幅度按.002小步继续；保持p1=p2=h2=0。RegFull分块求和且独立检查/恢复省去求解器矩阵，避免旧高频运行的内存重复；真位置/曲率核保持。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。

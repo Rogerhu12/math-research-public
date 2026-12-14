@@ -272,6 +272,9 @@ class GCSystem:
    self.nz=len(self.free);self.control=np.asarray(self.control_full@self.T0).ravel()
    self.mu=None;self.nu=self.rev[self.a1]
 
+  self.dynamic_axis=bool(cfg.get('dynamic_axis_base'))
+  if self.dynamic_axis:
+   assert cfg.get('rational_gauss') and self.frozen_metric and self.frozen_metric['h2']==0
   self.rational=bool(cfg.get('rational_gauss'))
   if self.rational:
    nslots={j for k,n,D,sl in self.fields if k=='n' for j in range(sl.start,sl.stop)}
@@ -315,9 +318,14 @@ class GCSystem:
    blocks.append(sp.kron(sp.csr_matrix(P),sp.csr_matrix(np.ones((self.na,1))),format='csr'))
   self.KL=sp.hstack(blocks,format='csr')
   self.scale=1/(1+self.ar)
-  reg=[maps['A'],maps['M'],.15*maps['Ax'],.15*maps['Mx'],.15*maps['At'],.15*maps['Mt'],maps['N'],.15*maps['Nt'],.15*maps['Nx'],maps['H'],.03*self.KL]
-  self.Reg=sp.vstack(reg,format='csr')/np.sqrt(self.nsites)
-  self.RegFull=(self.Reg.T@self.Reg).tocsc()
+  self.RegFull=sp.csc_matrix((self.nv,self.nv))
+  if not check and not cfg.get('_skip_regularization'):
+   reg=[(maps['A'],1.),(maps['M'],1.),(maps['Ax'],.15),(maps['Mx'],.15),(maps['At'],.15),(maps['Mt'],.15),(maps['N'],1.),(maps['Nt'],.15),(maps['Nx'],.15),(maps['H'],1.),(self.KL,.03)]
+   for P,weight in reg:
+    if not P.nnz:continue
+    term=(P.T@P).tocsc();term.data*=weight*weight/self.nsites
+    self.RegFull=self.RegFull+term
+    del term
   self.linear=self.linear_mode()
   log('METRIC_CONTROLS',fixed=self.frozen_metric,free_metric_coefficients=[int(j) for j in self.metric_free if j in self.rev])
   unit=self.T0@self.linear
@@ -378,13 +386,19 @@ class GCSystem:
   if jac:u,T=self.full(z,True)
   else:u=self.full(z)
   P=self.maps;d=self.defects;e=self.e
-  a=self.ar+P['A']@u+e*d['A'];ax=self.arp+P['Ax']@u+e*d['Ax'];at=P['At']@u+e*d['At']
+  ac=P['A']@u+e*d['A'];acx=P['Ax']@u+e*d['Ax']
+  a=self.ar+ac;ax=self.arp+acx;at=P['At']@u+e*d['At']
   m=P['M']@u+e*d['M'];mx=P['Mx']@u+e*d['Mx'];mt=P['Mt']@u+e*d['Mt']
   n=self.nref+P['N']@u+e*d['N'];nt=P['Nt']@u+e*d['Nt'];h=P['H']@u
   eh=np.exp(-2*h);kb=self.kr+self.KL@u;K=eh*kb;w=np.exp(h)
-  if self.rational:
-   n=(K+m*m)/a;nt=(2*m*mt-n*at)/a
-  f0=self.r*ax+self.v*(a-n)-w*mt
+  if self.dynamic_axis:
+   rr=np.divide(self.v*self.v,self.r*self.r,out=np.zeros(self.nsites),where=self.r>0)
+   a2=self.ar*self.ar-rr*np.expm1(-2*h);ah=np.sqrt(np.maximum(a2,1.e-30));nh=K/ah
+   a=ah+ac;dn=(m*m-nh*ac)/a;n=nh+dn;nt=(2*m*mt-n*at)/a
+   f0=self.r*acx+self.v*(ac-dn)-w*mt
+  else:
+   if self.rational:n=(K+m*m)/a;nt=(2*m*mt-n*at)/a
+   f0=self.r*ax+self.v*(a-n)-w*mt
   f1=self.r*mx+2*self.v*m-w*nt
   f2=a*n-m*m-K;gs=1/(1+self.ar*self.ar)
   residual=np.r_[self.scale*f0,self.scale*f1,gs*f2]
@@ -395,14 +409,20 @@ class GCSystem:
              amin=float(a.min()),curvature=float(curv.max()),hmax=float(abs(h).max()),
              control=float(self.control@z),pole_mean=float(1/self.ref.q+u[self.a0]),pole_anisotropy=float(z[self.nu]))
   if self.metric_profiles:stats['metric_parameters']=[float(u[j]) for j in self.metric_free]
+  if self.dynamic_axis:stats['axis_min_squared']=float(a2.min())
   cache=(a,m,n,at,mt,nt,h,K,lp,lm)
   if not jac:return residual,stats,cache
   DK=diag(eh)@(self.KL-2*diag(kb)@P['H'])
-  DN=P['N'];DNt=P['Nt']
+  DA=P['A'];DN=P['N'];DNt=P['Nt']
+  if self.dynamic_axis:
+   Dah=diag(rr*np.exp(-2*h)/ah)@P['H'];Dnh=diag(1/ah)@DK-diag(nh/ah)@Dah
+   DA=DA+Dah
   if self.rational:
-   DN=diag(1/a)@(DK+2*diag(m)@P['M']-diag(n)@P['A'])
-   DNt=diag(1/a)@(2*diag(mt)@P['M']+2*diag(m)@P['Mt']-diag(at)@DN-diag(n)@P['At']-diag(nt)@P['A'])
-  J0=diag(self.r)@P['Ax']+diag(self.v)@(P['A']-DN)-diag(w)@P['Mt']-diag(w*mt)@P['H']
+   DN=diag(1/a)@(DK+2*diag(m)@P['M']-diag(n)@DA)
+   DNt=diag(1/a)@(2*diag(mt)@P['M']+2*diag(m)@P['Mt']-diag(at)@DN-diag(n)@P['At']-diag(nt)@DA)
+  if self.dynamic_axis:
+   J0=diag(self.r)@P['Ax']+diag(self.v)@(P['A']-DN+Dnh)-diag(w)@P['Mt']-diag(w*mt)@P['H']
+  else:J0=diag(self.r)@P['Ax']+diag(self.v)@(P['A']-DN)-diag(w)@P['Mt']-diag(w*mt)@P['H']
   J1=diag(self.r)@P['Mx']+2*diag(self.v)@P['M']-diag(w)@DNt-diag(w*nt)@P['H']
   J2=sp.csr_matrix((self.nsites,self.nv)) if self.rational else diag(n)@P['A']+diag(a)@P['N']-2*diag(m)@P['M']-DK
   J=sp.vstack([diag(self.scale)@J0,diag(self.scale)@J1,diag(gs)@J2],format='csr')@T
@@ -422,7 +442,7 @@ class GCSystem:
    choose=abs(lp[ia])>=abs(lm[ia]);lam=np.where(choose,lp[ia],lm[ia])
    diff=aa-nn;dd=np.maximum(np.sqrt(diff*diff+4*mm*mm),1.e-14);sign=np.where(choose,1.,-1.)
    u2=(1+sign*diff/dd)/2;v2=1-u2;uv=sign*mm/dd
-   CJ=diag(np.sign(lam))@(diag(u2)@P['A'][ia]+2*diag(uv)@P['M'][ia]+diag(v2)@DN[ia])@T
+   CJ=diag(np.sign(lam))@(diag(u2)@DA[ia]+2*diag(uv)@P['M'][ia]+diag(v2)@DN[ia])@T
    if self.cfg.get('free_amplitude'):
     ce=np.sign(lam)*(u2*d['A'][ia]+2*uv*d['M'][ia]+v2*dne[ia])
     CJ=CJ+sp.csr_matrix(ce[:,None])@sp.csr_matrix(self.control[None,:])
@@ -431,7 +451,7 @@ class GCSystem:
   return residual,stats,cache,J,T,CJ,cr
  def valid(self,stats):
   window=self.cfg.get('amplitude_window',[-np.inf,np.inf])
-  return np.isfinite(stats['peak']) and (not self.rational or stats['amin']>.025) and stats['hmax']<1.5 and stats['pole_mean']>abs(stats['pole_anisotropy'])+.025 and window[0]<=stats['control']<=window[1]
+  return np.isfinite(stats['peak']) and (not self.rational or stats['amin']>.025) and stats.get('axis_min_squared',1.)>1.e-8 and stats['hmax']<1.5 and stats['pole_mean']>abs(stats['pole_anisotropy'])+.025 and window[0]<=stats['control']<=window[1]
 
  def solve(self,z,target,stage,out):
   direction=self.linear;current=float(self.control@z)
@@ -554,6 +574,8 @@ class FrameRecovery:
    D=self.sys.fields[-1][2];pol=self.pol[-1]
    KL=sum(c*p*g['cos']*t**(p-2)/(ref.cut**2*g['R']) for c,p in zip(pol,D.power+2*np.arange(D.np)))
    speed=-ref.cut*np.exp(h);speedp=ref.cut**2*np.exp(h)*hx
+  if self.sys.dynamic_axis and r>0:
+   ar=float(np.sqrt(ar*ar-g['rx']**2*np.expm1(-2*h)/(r*r)))
   return v,ar,kr,KL,h,r,speed,speedp
 
  def shape(self,t,pole):
@@ -689,6 +711,8 @@ def restore_coefficients(system,cfg):
  spec=cfg['restore'];path=Path(spec['input'])
  assert hashlib.sha256(path.read_bytes()).hexdigest()==spec['sha']
  data=np.load(path,allow_pickle=False);oldcfg=json.loads(str(data['config']))
+ assert not oldcfg.get('axisymmetric_metric_base'), 'restore this legacy exact-background state with its own source'
+ oldcfg['_skip_regularization']=True
  old=GCSystem(oldcfg,Reference(oldcfg),data['knots'])
  assert not old.rational or system.rational, 'rational shape recovery into a polynomial third field needs an explicit refit'
  oldz=data['z'];e=float(old.control@oldz);old.e=e
@@ -706,6 +730,14 @@ def restore_coefficients(system,cfg):
    continue
   corr=oldu[osl]-e*oldlin[osl]
   val=OD.evaluate(system.x,system.rho)[0]@corr
+  if kind=='a' and n==0 and (old.dynamic_axis or system.dynamic_axis):
+   pars=oldu[old.metric_free+[old.hi]]
+   def shift(model):
+    if not model.dynamic_axis:return np.zeros(system.nr)
+    g=model.ref.geometry(system.x,system.rho);H,Hx=metric_profiles(model.ref,system.x,system.rho);h=H@pars
+    rr=np.divide(g['rx']**2,g['r']**2,out=np.zeros(system.nr),where=g['r']>0)
+    return np.sqrt(g['ar']**2-rr*np.expm1(-2*h))-g['ar']
+   val+=shift(old)-shift(system)
   pol=np.zeros(D.np);pol[:min(D.np,OD.np)]=corr[-OD.np:][:D.np]
   A=D.P[0][:,:D.n-D.np].toarray()
   rhs=val-D.P[0][:,-D.np:]@pol
