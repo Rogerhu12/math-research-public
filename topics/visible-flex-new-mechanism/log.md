@@ -392,3 +392,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 17:14:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [三高区与管分离](results/R940-the-three-measurement-regions-at-75-4-ppm-are-separated-from-all-sharp-reach-events.md)。75.4真物三高对全时焦半径≥.300，另一点.29912134以下，双端法弦在三高区均离整时极值有正隙。 续全域位置和曲率。
 
 - 2026-12-14 17:15:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。启动75.4物(85,53)初焦证点及周边、三高对的真Gram全时区间与双姿任靶下界。更改本题工作流。
+
+- B 全局核对：Arb 原生49344808104 包住[同足两姿下界](results/R940-two-unchanged-real-poses-give-a-rigorous-price-for-the-eight-center-physical-updates.md)，角面166、径格66、不依赖八中心时间系数及同一靶的选择。C 已独核。更宽空间列仍在真实全钟回代。
