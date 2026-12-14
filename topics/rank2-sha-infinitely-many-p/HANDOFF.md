@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：2da1959b5d824d0c50d61908f979a577d9ffd562
+最近读过的提交：404c5a6d8126f8ad3bc7b82d040a26bc789dd5c0
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -11,72 +11,43 @@ $$
 H_q(g)=c_p\mathcal D_{q,p^a}(g)\pmod{p^a},\qquad
 v_p(c_p)=\ell\Sha(E_{225}/\mathbf Q)[p^\infty].
 $$
-$\mathcal D$ 来自同一固定半阿贝尔一动机；在原两点的恒等 Frobenius 单位楔支是单位。无限主部对应 $c_p=0$。须证明无穷多个 $c_p\ne0$，或将它们定标成固定非零有理数。R3325、3329 的完整分布和速度对任意这些长度均成立。
+$\mathcal D$ 来自同一固定半阿贝尔一动机；在原两点的恒等 Frobenius 单位楔支是单位。无限主部对应 $c_p=0$。须证明无穷多个 $c_p\ne0$，或将其定标成固定非零有理数。R3325、3329 的完整分布和速度对任意这些长度均成立。
 
-## 同一整全局格内的原始导数
+## 两条固定 Fermat 曲线的整个乘积
 
-R3880 用真正满足 tame 条件的固定三重积同时实现原物理极点投影和广义 Kato 类；两者尚差原未知比例。R3884 在固定秩零 $Y$ 的交叉对角家族实现整个原 CM 点商 $Q_p(T)$。R3888 用同一 Hida 因子的四个非零中心消除变合同周期；R3892 排除零密度异常素后证明局部互反为整同构、参考类本原，原家族为 $Q_p(T)U_p(T)\Delta_{0,p}$，$U_p$ 为整单位。原一导的理想准确是 $(Q'_p(0))$。R3896 可选同一个 adelic Galois 交换子，固定全部原有理点的除点并同时读取所有这些原一导；参考坐标的自由度不迫原一导非零。
+R4120–4148 采用 $F_{19}:x^3+y^3=19$、$F_{37}:x^3+y^3=37$，两者代数秩二，逆三次扭秩零。共同固定模形式为 $\eta(3z)^2\eta(9z)^2$。已付 Hsieh tame 假设所需的固定 Dirichlet 规范、全部旧算子及四个真正 Fourier 系数；不能退回修正前的 raw §3.5 公式。
 
-[R4112 的两固定曲线](notes/2026-12-14-two-fixed-rational-rank-two-curves-share-one-primitive-diagonal-reference-and-one-good-hecke-operator-measures-both-original-first-derivatives.md)把 $E_{-200},E_{-648}$ 同放进一个固定 $f,X,Y$ 和本原参考，固定 Hecke 观测的真四阶 Hankel 秩为
+R4128 的全部 tame 迹在真实范数壳上成为一条射影线的三次颜色。R4132 在同一范数壳保留两条固定对数核；R4136 的两个真项可实现任意局部读数，但它们不是全和。R4140 消掉全部轴项及公共质量，将整个四壳投影压成三个旧色的一父边测度。R4144 换成共同单位对数与两个固定有限四元表。
+
+[R4148 的单个有理乘积](notes/2026-12-14-a-single-rational-product-with-fixed-bounded-integer-exponents-reads-the-original-fermat-derivative-at-every-precision.md)
 $$
-2+\#\{i=1,2:\Delta'_{i,p}(0)\ne0\}.
+P_{n,p^s}=\prod_{\substack{1\le z<p^s\\p\nmid z}}
+ z^{e_n(t_{(z:1)})},\qquad n=19,37,
 $$
-其非齐次参考块由 Brumer 对数无条件非零。仍须在无穷多个 $p$ 给第三秩，才能以有限抽屉原理完成；参考的两维不能算第三维。
+的整数指数由固定旧表决定，分别有界于9、20。每一精度的归一对数与原一导差一个已明确的单位；$P_{n,p^s}^{p-1}\not\equiv1\bmod p^s$ 足证整个通常主部有限。须对无穷多个保留 $p$ 各找一条曲线及一层 $s$ 通过检验。所有完整 Cartan 返回的非齐次对数项已按真实旧颜色逐壳抵消。继续研究角向关系，不能用单项自由度或有限模数代替跨素数证明。
 
-## 真几何上的指定原分量
+## 整全局格中的原始导数
 
-R3438、3450 的两个秩零源给 $K(X-Y)G_{225}(z+Y)$。R3454 在精确 Kronecker 行列式商消除两两极点；R3333 证明未取商原核的一维与平衡 CM 矩阵分母高分别至少 $m^{3-\varepsilon}$ 与 $m^{5/2-\varepsilon}$。R3458、3462 给真范数壳和真尖点的非零小子式，仍须保留回到全原符号的求和。
+R3880 的真正 tame 三重积同时实现物理极点投影和广义 Kato 类。R3884–3892 在同一秩零参考中给整本原坐标，原家族为 $Q_p(T)U_p(T)\Delta_{0,p}$，原一导理想为 $(Q'_p(0))$。R3896 的共同 adelic Galois 交换子能读取全部研究素数，却不迫这些一导非零。
 
-R3466 的原整二阶矩末 Smith 因子为 $\gcd(n,2H_q)$ 和 $n^2/\gcd(n,2H_q)$；R3470 说明全平方自由 Euler 相容仍允许任意原始种子。R3474 真实双素数表和完整 primitive 满秩。R3478 给导出 Euler 面；R3482 三个新一阶角无损回收全部旧表。R3486 证明固定旧空间的二阶标量就是复二阶导数比，秩零单位测试尚不能 Hecke 投到原分量。R3490 使单一物理旧剩余的整个二阶精确为原 $H_q$。
+R4112 将 $E_{-200},E_{-648}$ 放入同一固定参考；真 Hecke–Hankel 秩为 $2+\#\{i:\Delta'_{i,p}(0)\ne0\}$。Brumer 对数无条件给参考的两维，须再给第三维。R4116 的交换不变参考在真正自对偶规范中一导为零；未归一全局类中的规范导数不能冒充原一导。
 
-R3494、3498 换到秩二扭 $E_{41}:y^2=x^3-1681x$。在固定属一 $X_0(32)$ 上，保留路径的单旧剩余是整绝对闭圈；其二阶全和读原 $H_q$。真正 q-Hecke 和映射给沿 $\mathbf Q(\sqrt{41})$ 扭下的素于 $p$ 次覆盖，原通常群整分裂注入源 Jacobian。同一个旧直因子内每个预给角箱均有真单位交圈，仍须排除其余全部标签在指定二阶全和中的抵消。
+## 原旧交数与辅助层分量
 
-R3856、3860 的真普通 Poincaré 家族保留原两个 Kummer 方向；R3864、3868 的整个秩零 deck 矩阵可逆，但反对角交换子只在核因子，原商相位为一。R3872 的真相对边界可逼近原点，归一幅值仍是原中心；R3876 以固定原点的真倍点上的一个当地 Kummer 类逐位读取原 $H_q$。当地读取尚无独立非零。
+R3438、3450 的两秩零源给 $K(X-Y)G_{225}(z+Y)$；R3454 的精确 Kronecker 商消除两两极点。R3333 证明未取商原核的一维与平衡 CM 阵分母高分别至少 $m^{3-\varepsilon}$ 与 $m^{5/2-\varepsilon}$。R3474 的全表满秩、R3482 的三新角回收整表及 R3490 的单物理旧行，均仍须指定原二阶非零。
 
-## 原整数和有符号行列式
+R3494–3514 对 $E_{41}:y^2=x^3-1681x$ 建立真正整闭圈、素于 $p$ 次覆盖、完整 q 框和两线曲线。R3518 的整个原链有单位交数，但该单位可全部在 Prym。R3522 的 q-旧与 q²-新部分出现深度 $v_p(q-1)$ 的相反极点；此处 $\chi_{41}(q)=-1$、$a_q(X_0(32))\equiv-2$，不可沿用旧分裂支的 $W_q=+$ 排除。
 
-R3903、3907 的单一普通级数共同分母指数精确为原成功中央阶缺额和。R3911 的真正整数兼顾固定复周期与普通精度；R3919 去掉主阶额外成本，R3923 精确得到首个指数节省。R3931 的双零矩将四阶精度窗口减半，却同时强迫对应源系数公共因子。均未给成功素支撑无限。
+[R3526 的整个原旧交](notes/2026-12-14-the-complete-old-tame-intersection-as-one-bernoulli-row-and-three-coefficients-of-products-of-weight-one-divisor-series.md)在 $X_0(32)$ 上直接给一条 Bernoulli 行和 $41q,q,41$ 三个权一乘积系数，使用固定 $\chi_{-8}$ 核。全部 primitivity 包与正确伴随均在式内；小系数的真单位未排除两大系数及边界的抵消。两个旧像为 $(e,-e)$ 的参照在 $q\equiv5\bmod8$ 属于负号方向，不能将清理另一符号当成原值。
 
-R3939、3943 的真实 Hankel 行给 $24\log2$ 二次坏素预算。**人工补正项不可用于严格矛盾：它本身已有更大无条件整除量。** 只对未填充原行列式的非零子列求上界。R3947 给原/真秩零参考的全有限处 content 消除；R3955 用真扭点 Hasse 射流得到完整实际格商，目标处仍等价于截断 Smith 格。R3951 的一项真极配置证明逐项绝对值法越过阈值，不对真正签名和给下界。接着研究保留符号的原/参考主子式及余垂直因子。
+## 原椭圆源与未填充行列式
 
-## 已限定的外部输入和接续
+R3959 将原矩放入真 CM 特化和固定四阶参数射流连接；R3963 的整个同源迹只读四个固定 probe，原角可全落在迹零部分。R3967 用短 CM 节点整插值消去全部旧极，保留原中心，未给独立非零。R3971 的真实整差分在原点读中央量，但整个 Cartier 零像在所有普通素数均成立；固定源的高阶读取不等于一个固定周期。
 
-R4100 的原 Euler 原函数具有无界素分母加性单值群，排除所指定有限型平坦 Picard–Vessiot 实现。R4104 的完整普通曲率中固定六阶项与原临界项分属不同坐标。R4108 在保留原两条平凡分次时已有二阶 Witt 提升障碍。不得把这些随 $p$ 的构造当成一个固定连接的全部零曲率。新近 MW 高度非退化论证亦不直接限制额外 $T_p\Sha$。
+R3903–3923 精确给普通分母指数和首项节省。R3931 缩短精度窗同时强迫公共因子。R3939、3943 给 $24\log2$ 二次坏素预算，**人工补正项本身已有更大无条件整除量**，只能对未填充原行列式的非零子列求严格上界。R3947 消去原/真秩零参考在全部有限处的公共 content；R3955 真扭点射流实现的格商仍等价于截断 Smith 格。R3951 排除逐项绝对值法，不对真实有符号和给下界。须控制剩余垂直因子或建立独立非零。
 
-R3776、3780 已证明固定定标一动机必须容纳两个原有理点方向。R3836、3840 的 Betti/Gersten 类只有相对无穷小实现，绝对有限 Kummer 实现为零。R3867–3899 的 Weber 零及非阿贝尔分歧在原二阶为零时仍成立。旧七幂塔、十三端点、Heegner 分母、正 Hankel/Smith 和绕行整数的原问题保留在 open 与 GAPS；不重复已登记结论。
+## 已限定输入与工作约束
 
-数学计算只用公开仓库 Actions。终端已恢复；保持部分克隆、每次推送前实际 pull 并检查两个 README，仅保留上方最近读过提交。
+R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定六阶曲率项与原临界项分属不同坐标；R4108 在保留原两条平凡分次时已有二阶 Witt 提升障碍。不得把随 $p$ 的构造当作一个固定连接的全部零曲率。MW 高度非退化亦未控制额外 $T_p\Sha$。旧七幂塔、十三端点、Heegner 分母、正 Hankel/Smith 和绕行整数的原问题保留在 open 与 GAPS，不重复已登记结论。
 
-## 新增数学结论
-
-### R4132：Two fixed logarithmic differentials with disjoint poles on the same norm shells for the rank-two Fermat cubics
-
-固定范数19和37的真四元数将两导数移到同一 p 幂范数壳；同一旧类上的两条固定对数微分有互不相交的非零极。[完整证明](results/R4132-two-fixed-logarithmic-differentials-with-disjoint-poles-on-the-same-norm-shells-for-the-rank-two-fermat-cubics.md)。
-
-### R3522：Two exact Steinberg-sign intersections of the entire native cycle and opposite poles in the conductor q and q-squared parts
-
-完整原闭圈与两真 Steinberg 符号的交数精确为一、二阶标记，并在 q-旧与 q²-新投影中出现抵消的真实极点；尚未把单位定位到原椭圆分量。[完整证明](results/R3522-two-exact-steinberg-sign-intersections-of-the-entire-native-cycle-and-opposite-poles-in-the-conductor-q-and-q-squared-parts.md)。
-
-### R3526：The complete old tame intersection as one Bernoulli row and three coefficients of products of weight-one divisor series
-
-E41 的整个原旧交数由一条 Bernoulli 行与三个指定权一除数乘积系数精确给出；单一 χ−8 核保留全部 primitivity 包及正确伴随。[完整证明](results/R3526-the-complete-old-tame-intersection-as-one-bernoulli-row-and-three-coefficients-of-products-of-weight-one-divisor-series.md)。
-
-### R3971：The first divided Cartier class of the untranslated source and two integral differences reading its genuine quadratic coefficient
-
-固定原椭圆源的首个整除 Cartier 类和二阶整差分精确读取原中央量；完整 Cartier 零像对所有普通素数均成立，不能据此推出非零。[完整证明](results/R3971-the-first-divided-cartier-class-of-the-untranslated-source-and-two-integral-differences-reading-its-genuine-quadratic-coefficient.md)。
-
-### R4136：Two summands of the same actual norm shell realize every pair of Fermat derivative values with uniform multiplicity
-
-同一个实际范数壳的两个真求和项可按一致重数实现两个 Fermat 原导数的任意局部读数，完整总和的抵消仍须另控。[完整证明](results/R4136-two-summands-of-the-same-actual-norm-shell-realize-every-pair-of-fermat-derivative-values-with-uniform-multiplicity.md)。
-
-### R4140：The full four-shell projector is an exact three-colour ordinary edge measure for both rank-two Fermat cubics
-
-两条固定 Fermat 曲线的整个四壳普通投影精确压成三色的一父边测度；全部轴、常数质量和旧条件均已保留并消去。[完整证明](results/R4140-the-full-four-shell-projector-is-an-exact-three-colour-ordinary-edge-measure-for-both-rank-two-fermat-cubics.md)。
-
-### R4144：One common unit logarithm against two fixed finite quaternionic functions gives the original Fermat derivatives
-
-两条固定 Fermat 曲线的完整原导数成为同一单位对数对两个固定有限四元表的积分，旧颜色随意改变的自由度已消除。[完整证明](results/R4144-one-common-unit-logarithm-against-two-fixed-finite-quaternionic-functions-gives-the-original-fermat-derivatives.md)。
-
-### R4148：A single rational product with fixed bounded integer exponents reads the original Fermat derivative at every precision
-
-有界整数指数的单个有理乘积在每一精度精确检测整个通常主部；完整 Cartan 返回的非齐次项逐壳抵消，尚须跨素数非零。[完整证明](results/R4148-a-single-rational-product-with-fixed-bounded-integer-exponents-reads-the-original-fermat-derivative-at-every-precision.md)。
+数学计算只用公开仓库 Actions。终端已恢复，部分克隆保留；每次推送前实际 pull 并检查根与课题 README，至少每小时一次。这里只保留上方最近读过提交。每条新结论单独提交并立即推送；非快进先 pull --rebase，再推送。
