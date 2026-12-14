@@ -217,3 +217,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 10:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [原十三层四分姿向五个真端位的材料转接](notes/R940-reconnecting-the-five-true-intervals-by-physical-position-and-waist-controls.md)。按实ID排序后第0、9、18位位置分量差.05356、.04562、.04499，直转整域焦1.863和2.092，换弦并调腰焦.996但盘内误差过大。
 
 - 2026-12-14 10:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 为两段单四次直接接合在五张原姿上计算实角差、切速导和经曲率二喷的共界。
+
+- 2026-12-14 10:45:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。同步核三弧长与面积，首姿系数作积分基，空间混合项在取绝对值后才计展开余项。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
