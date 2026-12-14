@@ -38,13 +38,13 @@
 
 当前做原142段全域几何与材钟联解、负曲双渐近波和全局冻结靶。
 
+[凹高芯实壳绕过动交口的整初短路](results/R940-a-concave-height-profile-gives-a-thick-two-turn-sphere-and-removes-the-shortcut-at-the-changing-junction.md)。任正凹 W 不减平芯真半径。1.85/π 双弯芯两端 .55、交站3.73平顶，初径<9.786，管>.995，材>3.2117>.328D 且像>1.50；两真壁同靶，交站任初路>7.4，超过全向端价7.308。
+
 [一 ppm 近测地从横弧恢复平行架](results/R940-a-parallel-frame-price-for-a-one-ppm-image-of-a-shortest-route-with-only-a-transverse-anchor.md)。不需竖向硬宽或目标测地。短段平展切向均方根偏<.00265，端处横弧各 .05R 即可定竖向，2.5R 与 4R 两腿共付 .112R。R=.99、W=1.65 的新初横长至少需改出 6.450。
 
 [真测地平行架的有限段端价与两种弯肩](results/R940-a-finite-length-projection-loss-with-a-closed-endpoint-cost-for-turning-a-material-wall.md)。任平行架 ρ(t)A(y)，A(1)=4−π。选对侧切作投影，反弯2.15与1.85两套真竖切横测地在 R=.97/.99 需长>6.428/6.561，换初路须另付内在转角。
 
 [大幅双弯的整段同靶负肩](results/R940-smooth-saddle-shoulders-on-a-moving-wall-including-its-straight-intervals-and-fixed-inflections.md)。跨任意共零壁、平直开段和紧支 cutoff，用带 U/(2τ) 阻尼的对称双曲演化，C∞ 侧和 C² 平接。正反大角改量 π−1.5 时真中性壁全弯、对壁共同定号段同接。
-
-[反弯整扇至退化顶的唯一性](results/R940-rigidity-up-to-the-degenerate-top-of-the-reverse-bend-with-a-logarithmic-transverse-modulus.md)。同一反圆弯延至 π/2 时，左与底固定，右与顶全自由，只要 II_sv 正部横向 log-Lip 即整扇锁定。以质量坐标证连续二型的加权能量。
 
 ## D cap　Bour 环面的共同度量
 
