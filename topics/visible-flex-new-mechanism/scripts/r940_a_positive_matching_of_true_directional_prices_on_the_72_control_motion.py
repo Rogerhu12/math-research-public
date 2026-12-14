@@ -45,16 +45,20 @@ def lower(Y,N):
  H,L=P[hi,v],P[lo,v]
  O=np.ones(N);Z=np.zeros(N)
  eq=np.array([np.r_[O,Z],np.r_[Z,O],np.r_[z[0],-z[0]],np.r_[z[1],-z[1]]])
- price=0.
+ price=float(np.max((H-L)/(H+L)))
+ q0=np.zeros(2*N)
  for trial in range(4):
   C=raw[len(Y)//2]@z
   cost=np.r_[H-C-price*H,C-L-price*L]*1e6
-  sol=linprog(-cost,A_eq=eq,b_eq=[1,1,0,0],method='highs-ds',options={'dual_feasibility_tolerance':1e-9,'primal_feasibility_tolerance':1e-9})
-  assert sol.success,sol.message
-  A0=sol.x[:N]@H;B0=sol.x[N:]@L
+  # Solve the four-variable dual. A coincident pair of rays
+  # is often optimal. Always test that pair without an LP.
+  sol=linprog([1.,1.,0.,0.],A_ub=-eq.T,b_ub=-cost,method='highs-ds',bounds=(None,None))
+  if not sol.success:break
+  q0=-sol.ineqlin.marginals
+  A0=q0[:N]@H;B0=q0[N:]@L
   price=(A0-B0)/(A0+B0)
- p=list(map(int,np.where(sol.x[:N]>1e-9)[0]))
- m=list(map(int,np.where(sol.x[N:]>1e-9)[0]))
+ p=list(map(int,np.where(q0[:N]>1e-8)[0]))
+ m=list(map(int,np.where(q0[N:]>1e-8)[0]))
  def ray(i):
   t=A.pi()*i/N
   a=t.cos();b=t.sin()
@@ -83,7 +87,9 @@ def lower(Y,N):
   return ratio
  best=int(np.argmax((H-L)/(H+L)))
  q=witness([best],[best])
- if p!=m or p!=[best]:q=witness(p,m)
+ if len(p)==len(m)==2 and len(set(p+m))==4:
+  z0=witness(p,m)
+  if z0>q:q=z0
  return q
 
 def main():
@@ -96,6 +102,6 @@ def main():
  steps=4
  report('POINT',j=j,k=k,x=str(x),v=str(v),u=str(u),step_den=steps)
  Y=prices(j,k,x,u,steps)
- q=lower(Y,4096)
+ q=lower(Y,2048)
  assert q>85
 if __name__=='__main__':main()

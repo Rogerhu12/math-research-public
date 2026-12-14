@@ -201,3 +201,5 @@
 - 2026-12-14 08:18:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。旧斜周期、长壁、扩腰与整角参数记录移到独立笔记。49239122463 另一路目标74的全姿实测焦积已越界，放弃该输出。
 
 - 2026-12-14 08:19:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。对72顶点、123原脉冲联优物另算真方向价下界，核对共同靶极限。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+
+- 2026-12-14 08:22:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。原方向价 LP 未返回可行标记，改四变量对偶并独立严验同向两姿。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
