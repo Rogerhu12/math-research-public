@@ -21,7 +21,9 @@
 
 ## C　五姿的连续区间和整时连接
 
-[实改第45姿后全闭球全时低于77.64 ppm](results/R940-a-single-physical-vertex-change-beats-the-four-direction-obstruction-on-the-entire-thick-motion.md)。保管≥.298749、材>.30018D且像正，低于原物任靶下界77.64180913。 续75.75–77分层与另两簇。
+[三区双向改动后整球全时低于77 ppm](results/R940-three-disjoint-physical-patches-lower-the-uniform-price-of-the-entire-142-link-motion.md)。保管≥.298749、材>.30018D且像正，续低峰。
+
+[实改第45姿后全闭球全时低于77.64 ppm](results/R940-a-single-physical-vertex-change-beats-the-four-direction-obstruction-on-the-entire-thick-motion.md)。保管≥.298749、材>.30018D且像正，低于原物任靶下界77.64180913。
 
 [固定像下的正局部极小须有连通峰](results/R940-a-positive-local-optimum-under-material-changes-needs-a-connected-set-of-expensive-labels.md)。充分小的分离峰域可保真管和有限钉标严格下降。[峰集成网必含整条共测地极值边](results/R940-a-graph-of-peak-labels-requires-a-whole-common-geodesic-at-the-sharp-length-ratio.md)。79 ppm物三镜弧价<66.4，镜网单独不能阻止严格下降。[真物局部最优的峰网必含平衡直杆](results/R940-a-graph-of-peak-costs-on-a-locally-optimal-physical-motion-must-support-balanced-straight-bars.md)，其极顶至少三处不共线且二型为零。 续[79 ppm峰域与实改](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md)。[十六段全端实改](notes/R940-moving-the-thirty-three-physical-nodes-and-recovering-the-common-comparison-on-the-entire-sphere.md)独检约242 ppm，焦超限。
 

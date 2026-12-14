@@ -466,3 +466,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 12:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [两簇及首簇另一支](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md)。另两簇132配对格全过76.5 ppm，首簇加宽仍77，三支均保两率。
 
 - 2026-12-14 12:17:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 从已过.04的九剖面态用真半弦.071起小步续；对真实场增量加衰减正则，避免标量大跳使自由g漂移，保留全部形与度量方向。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
+
+- 2026-12-14 12:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [三区双向改动后整球全时低于77 ppm](results/R940-three-disjoint-physical-patches-lower-the-uniform-price-of-the-entire-142-link-motion.md)。保管≥.298749、材>.30018D且像正，续低峰。 49279578613总扫描及三组互离实改区间证。
