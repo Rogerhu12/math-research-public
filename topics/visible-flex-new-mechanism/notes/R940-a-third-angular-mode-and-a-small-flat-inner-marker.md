@@ -75,3 +75,11 @@ $$
 The new recovery code evaluates this test, instead of applying the old four-axis formula to a third-mode input. It still computes actual metric and principal curvature from integrated positions, including the waist correction.
 
 A phase translation alone leaves the whole static image unchanged. No positive unmarked displacement is asserted for these computed spheres. The missing steps are a sufficiently large actual static input, its controlled flat-end replacement or direct construction with that end, and the all-time global geometry and fixed-input precision tests.
+
+## Scope of the existing flat-grip theorem
+
+The [twofold near-umbilic flat-grip construction](../../visible-flex-larger-amplitude/results/R1390-a-twofold-near-umbilic-polar-disk-with-a-genuine-flat-grip.md) has now been checked against the proposed local insertion. It proves actual local disks with a redesigned inner rotational metric and convergence of the outer Cauchy response, including its derivative on a boundary-input neighborhood. Its last section still requires a **genuine bounded right inverse for the full closed shoulder-and-cap return** before the small outer mismatch can be removed. It does not keep arbitrary prescribed outer two-jets exactly unchanged.
+
+That theorem uses the even, pi-periodic Fourier class and a sufficiently small pole-anisotropy neighborhood. The present pure angular-three symmetry is a different class. The elementary r-cubed scaling established above neither extends its inverse theorem to that class nor supplies a full closed return. Even where a fourfold or twofold local theorem applies, small normalized insertion data alone do not pay the global matching equations. If the positive-curvature metric on the removed polar patch were required to stay unchanged, Gauss would itself prohibit replacing it by a flat patch; the contemplated design explicitly permits changing the inner static metric before it is frozen.
+
+Accordingly the current numerical third-mode sphere is only an input search. A successful large static result would still need an applicable flat-end construction and a verified closed return, in addition to the already recorded actual-metric, tube and marked-chord tests. The existing marker-to-image-change argument is not repeated here.

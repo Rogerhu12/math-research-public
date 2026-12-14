@@ -260,3 +260,5 @@
 - 2026-12-14 09:00:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。目标79的第48角第32径格加强共靶中心迭代，四十区间物另穷举整时二价检验。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
 
 - 2026-12-14 09:01:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。49246189394 全部12240对材料格与24480几何格通过。整族同一光滑度量严格低于86 ppm、任靶高于84.24559582，107μ转移保管和双标。
+
+- 2026-12-14 09:01:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 [纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：C3端部二阶非轴价随η减小；R1390仅偶类局部响应收敛，仍缺三模端逆与全闭回返。新三模闭球已按正确极点幂、反射缝与真对跖弦续算，宏幅和平端均未得到。
