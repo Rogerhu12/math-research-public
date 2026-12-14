@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：bfbb7865d1934f52fea35cffb358adf3dc383199
+最近读过的提交：195e6605d16224542ea19513073fc4002ba3e344
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -36,10 +36,6 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 ## 新增数学结论
 
-### R3714：Two ordinary weight-one branches at the inert study prime project to the single original Fermat line throughout the noncritical spectrum
-
-在每一充分大惰性研究 p，两条 p-regular 普通权一三次 Artin 分支的平均导数满足完整旧3、q Euler 公式 D_C(n)=½log_p(n)F_C(n)+½L_CK_C(n)，L_C=(y+x)/(y−x)由 Baker–Brumer 非零。GPRJ 的局部解析 Gauss–Manin 作用按完整二维权归一去掉范数导数，给真实 p-depleted 角行 K_C 及原全旧算子构造的近过收敛权二 H_q,p；不恢复会改变解析空间的 p-Euler 因子。全部 n、全部深度有 U_p^{2t}(H_q,p+288logγ/(pδ)B′_q f₀^[3q]) 的系数落 p^{2t}O。紧 Banach 模型、较大 cutoff h<h′<1、有限过滤 qexp 注入及有限系数检测把此估计提升为精确 e_{<1}H_q,p=−288logγ/(pδ)B′_q f₀^[3q]，包括两个斜率½幅度。原唯一标量仍须跨无穷 p 非零；本结论没有假定谱投影整性。[完整证明](results/R3714-two-ordinary-weight-one-branches-at-the-inert-study-prime-project-to-the-single-original-fermat-line-throughout-the-noncritical-spectrum.md)。
-
 ### R4412：Eleven fixed inert Hecke operators separate the two genuine cubic Hida tangents at every large inert study prime
 
 取任意固定十一枚好惰性辅助素数（在原两单射线 theta 上再选 ℓ≡1 mod19·37），每个充分大惰性研究 p，原 q=19,37 两行 Hida 分支差导数 d_q,ℓ 的 2×11 矩阵秩二。对 H_q=K(∛q) 的每个 ℓ 构造真 ℓ-单位 x_ℓ=t_ℓ³/Nt_ℓ、y_ℓ=σx_ℓ/σ²x_ℓ；DLR 把 d_q,ℓ 写成杀掉一个真单位列的非零二元 log 线性泛函。两个 S₃ 场在 K 上相交平凡，3×3 私有素理想的两组轴向估值证明44个素数对数模四个独立单位对数无有理关系。由 p-adic Waldschmidt–Masser，加入两单位列的4×13矩阵秩四：若秩≤3，超临界有理零块的列只能在两个单位列内，而任一非零单位组合的左湮灭空间至多二维，矛盾。施两个原泛函得所述秩二；单 q 的六指数推论还给至多一枚辅助 ℓ 的差导数为零。这是原 Artin 真切向非零，仍需传入原 mean/angular 配对；不把差分支量冒充 B′。[完整证明](results/R4412-eleven-fixed-inert-hecke-operators-separate-the-two-genuine-cubic-hida-tangents-at-every-large-inert-study-prime.md)。
@@ -47,3 +43,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R4539：One integral angular CM difference at level twenty-seven reads the signed original Rubin derivative on a single classical CM line
 
 构造全有限位整的真 level27 权p+3 反色 CM 差 J：每原壳 β=a+bJ₀ 取 2φe_q(a^{p+1}−ā^{p+1})/(pδ)，零矩阵与轴取零，完整 q 两图 Weil 迹及旧3算子保留。相应 RC_{p−2} 行 H 在 p² 壳再产生一个 p；交换坐标使加权角和精确等于 −½log(W_q(p^{2t})/W_q(p^{2t−2}))。原全深首矩、被动 T²/p≡2 及全 Cartier 关系给其 marked Hasse 线系数。再由 H≡−q⁻¹Θ^{p−2}J 与既有完整秩一 weight p+3 CM 块下降，得唯一有理 CM 投影 c_q,p=a₁(e_CM J)≡72q(logγ/p)B′_q(0)/δ² modp。未把既有 CM 块重复当新结论；新的是全整反色角源直接读取带符号原 B′。所有未投影系数模p均由固定 K¹ 乘积 ∏(a/ā)^{2φe_q Na} 的 log_p/(pδ) 给出。仍需原投影跨无穷 p 非零。[完整证明](results/R4539-one-integral-angular-cm-difference-at-level-twenty-seven-reads-the-signed-original-rubin-derivative-on-a-single-classical-cm-line.md)。
+
+### R4416：An oriented congruence between the original Rubin derivative and the quadratic midpoint from the exact primitive CM projection
+
+对 R4539 的同一个整 J 和 passive L⁰=(1/12)Σφ A^{p+1}，完整定向比较给特征零恒等 c_q=144q^{(p+1)/2}r_q(p+1)c₀/(pδ²)，c₀≡1/2 modp。三次互反与 σI=[η]I 确定真 F_q 字符 Dη⁻¹：低 Dη⁻¹ 极端为零，低 Dη 极端保留；共轭两项同号，raw12、前因子2、双极端2及 proper环类三重计数分别保留。好 Hecke multiplicity one 恢复包括q|n的全 CM 线。结合旧 r_q(p+1)≡−(q/p)U_q,p modp² 与 R4539，得到 (logγ/p)B′_q(0)≡−U_q,p/p modp；γ选真范一且 γ≡1+pδ modp² 时 B′≡−(U/p)/δ，解释两次六例 CI 的符号及3。Greenberg 1985 Th1 对两个有界有限导子、恒定根号+的真高中心值证明 c_q 特征零仅有限例外可零；未以中心根号+本身代替非零定理。模p单位及所需跨p上界仍未得。[完整证明](results/R4416-an-oriented-congruence-between-the-original-rubin-derivative-and-the-quadratic-midpoint-from-the-exact-primitive-cm-projection.md)。
