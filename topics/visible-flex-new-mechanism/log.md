@@ -213,3 +213,5 @@
 - 2026-12-14 04:44:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 采用已登记第7个低极点价参考球，切换为弧长全GC，精确保留极点归一物理模态；实际闭球赤道二喷修正与全度量、曲率一同计算，原参考的严格管界不冒充有限幅界。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 04:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 C。改 .github/workflows/physical-parallels-on-the-three-mirror-sphere.yml，全纬形算子筛过的四组平腰共振实算整球，附修第七窗脚本链接。
+
+- 2026-12-14 04:46:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [整平行圈的三角位最优靶](results/R940-three-angles-sharply-determine-the-best-rotational-metric-of-a-whole-parallel-and-a-regular-unit-tangent-sphere.md)。单位切向直接定整球，免法经图。每纬三角位置确定最佳旋转靶，真光滑嵌球可必需三点；锁真角长时两点有显式式。 续整纬位置与真实主率。
