@@ -1,6 +1,6 @@
 # Simultaneous physical corrections from the matched material directions on the sixteen-region sphere
 
-**Proved by interval verification.** On the [sixteen-region sphere with the two single-cell corrections](./R940-sixteen-disjoint-physical-fields-on-the-entire-thick-motion.md), new position controls on disjoint supports preserve the global strict 75.75 ppm comparison and give **strictly below 75.5 ppm** over the full time interval on 672 of the 679 changed closed pairs. The remaining seven pass 75.6 ppm. In particular one of the new support tests includes the [old endpoint obstruction at 97](./R940-a-two-endpoint-bound-at-76-0248496-ppm-and-a-physical-update-below-it-on-the-entire-support.md). Its two differentials are allowed to change here. This is a local strengthening with a simultaneous global comparison, without claiming a global 75.5 ppm bound or fixed-metric convergence.
+**Proved by interval verification.** On the [sixteen-region sphere with the two single-cell corrections](./R940-sixteen-disjoint-physical-fields-on-the-entire-thick-motion.md), new position controls on disjoint supports preserve the global strict 75.75 ppm comparison and give **strictly below 75.5 ppm** over the full time interval on all 689 changed closed pairs after joining two angular regions and including ten more pairs. The preceding version keeps the original sixteen supports and passes 75.6 ppm on all 679 of their pairs. In particular one of the new support tests includes the [old endpoint obstruction at 97](./R940-a-two-endpoint-bound-at-76-0248496-ppm-and-a-physical-update-below-it-on-the-entire-support.md). Its two differentials are allowed to change here. This is a local strengthening with a simultaneous global comparison, without claiming a global 75.5 ppm bound or fixed-metric convergence.
 
 The new family is continuous in spatial $C^2$ with $D_0<2.9864602$ and reach at least $.298749$ over every time link. The same physical time realizes $\delta_{\rm mat}>.30018D_0$ and $\delta_{\rm E}>0$.
 
@@ -109,6 +109,37 @@ The additional tables use the same support convention, order, scale $10^{-12}$ a
 | strain-support-66.json | 293976d1f2e7141a82c69fdb61993730d4dea70dc848f14c4021c686b0583cb9 |
 
 Every tested pair passes at 75.5 ppm except $(j,76)$ for $j=61,62,67,68,69,70$, all belonging to center 66. Those six pass at 75.6 ppm. Together with the single pair $(60,76)$ above, these are the only seven needing 75.6 among the 679 altered pairs. The other 672 pass at 75.5. To see the count without duplicating a region, the first three rectangles contribute 172 pairs, these five add 218, the eight-region calculation contributes $319-50=269$ after removing its row at 66, and the region straddling the middle angle contributes 20. Use each latest table once. No change to the earlier 11561 exterior comparisons is needed.
+
+
+## Opening the internal angular boundary and passing 75.5 ppm on all 689 pairs
+
+Use a new rectangle $49\le j<71$, $73\le k<79$. This replaces the previous corrections at 55 and 66, including the single-cell changes. On the two old regions start from the archived eight products of the respective centers. There is **no** old increment on the ten additional pairs $61\le j<71$, $k=73$. The other fourteen regions retain the preceding tests. In particular keep the 36, 97 and 110 increments and their complete checks above.
+
+Use independent tensor products of two-jets at every interior knot $(i,r)$ with $50\le i\le70$, $74\le r\le78$. In the previous separated construction all additional fields had zero two-jet at $x=61$. The new basis includes this line. Define
+$
+ J(y,d)=\left(1-10y^3+15y^4-6y^5,\ d(y-6y^3+8y^4-3y^5),\
+ \frac{d^2}{2}(y^2-3y^3+3y^4-y^5)\right).
+$
+On the adjacent angular span from $i$ to $i+\delta$, $\delta=\pm1$, and the adjacent meridian span from $v_r$ to $v_{r'}$, $\Delta=v_{r'}-v_r$, the nine functions at this corner are
+$
+ H\,J_a((x_s-i)/\delta,\delta)\ J_b((v-v_r)/\Delta,L\Delta/H),
+ \qquad a,b=0,1,2,\qquad H=C\pi/480 .
+$
+Use them on all four incident cells and extend by zero. The one-sided jets agree through second order, with outer two-jets zero, by direct differentiation. Order the 945 columns lexicographically by $(i,r,a,b)$, with the same $10^{-12}$ units, side reversal and affine time rule as above.
+
+[Script](../scripts/r940_recover_joined_angular_and_meridian_jets_across_the_previous_55_66_boundary.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/8a8f2240ca313434ac559dc56318ad5829992969/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 8a8f2240ca313434ac559dc56318ad5829992969, [run 49308246084](https://github.com/Rogerhu12/math-research-public/actions/runs/49308246084), job 151718456227. The selection threshold was 75.22 ppm. Keep at most 500 coupled rows per round and use $\eta=.012$ through the first six rounds and $.003$ afterward. The sampled peak fell from about 75.75680 ppm to 75.28838 ppm. The independently checked integer field has 46 side-vertex records in a single file for the joined support.
+
+| Center | Job | Records | Pairs | Strict ppm | Angular boxes | Geometry leaves | Endpoint bound |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 55 | 151718456227 | 46 | 132 | 75.5 | 338 | 22786 | 2.6085e-8 |
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16762109346 | 41c13d9c19b286c141749168c5abf288c4ebd18d1d44215e58f30c1a8be1b3c8 |
+| strain-vertices-55.json | b86274806b3d7348bdd06788a9ce867ce50df148caea792fdbdfd92e7e42ce93 |
+| strain-support-55.json | 2f1e31f903f926f8160a74180b1ff8d2ca49c87d99b74161068e801fad1ad261 |
+
+Of the **132** paired cells in this rectangle, 79 pass at 75 ppm, 40 more at 75.25, 12 more at 75.4, and $(56,76)$ passes at 75.5. All use the full time comparisons. The maximum movement bound from the uncorrected base is below $.00005343$. As the preceding seven exceptions are inside this rectangle and only ten more cells are included, all $679+10=689$ altered pairs now pass at 75.5 ppm. The outside still has 11551 pairs. The entire rectangle, including the additional strip, is disjoint in its interior from every retained correction.
 
 ## Combined comparison
 
