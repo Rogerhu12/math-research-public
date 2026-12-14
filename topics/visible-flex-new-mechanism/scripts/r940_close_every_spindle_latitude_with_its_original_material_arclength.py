@@ -90,16 +90,23 @@ def main(args):
     # to the polar full circle; neither region needs a correction.
     phase-=phase[0:1]-(np.pi/2+s)
     phase=np.where((v>1.445)[...,None],np.pi/2+s,phase)
-    bump=np.exp(-((s-(np.pi-.14))/.045)**2)
-    bump*=smooth((s-(np.pi-.26))/.03)*smooth(((np.pi-.035)-s)/.025)
-    lam=np.zeros(phase.shape[:2])
-    for _ in range(7):
-        ph=phase+lam[...,None]*bump
-        # Simpson's cumulative rule and the same final quadrature are used
-        # so both reflected halves meet exactly to roundoff.
-        val=cumulative_simpson(np.sin(ph),x=s,axis=2,initial=0)[:,:,-1]
-        deriv=cumulative_simpson(np.cos(ph)*bump,x=s,axis=2,initial=0)[:,:,-1]
-        lam-=val/deriv
+    bump=smooth((s-1.82)/.15)*smooth((2.54-s)/.15)
+    # A broad free angular window has a negative and well-conditioned
+    # vertical-closure derivative. Bracket first and retain the sign check.
+    def vertical(value):
+        ph=phase+value[...,None]*bump
+        return cumulative_simpson(np.sin(ph),x=s,axis=2,initial=0)[:,:,-1]
+    lower=np.full(phase.shape[:2],-.40)
+    upper=-lower
+    f_lower=vertical(lower); f_upper=vertical(upper)
+    if np.any(f_lower<=0) or np.any(f_upper>=0):
+        raise ValueError(("vertical bracket",f_lower.min(),f_upper.max(),abs(vertical(0*lower)).max()))
+    for _ in range(38):
+        middle=(lower+upper)/2
+        positive=vertical(middle)>0
+        lower=np.where(positive,middle,lower)
+        upper=np.where(positive,upper,middle)
+    lam=(lower+upper)/2
     phase+=lam[...,None]*bump
     xp=b[...,None]+cumulative_simpson(np.cos(phase),x=s,axis=2,initial=0)
     yp=cumulative_simpson(np.sin(phase),x=s,axis=2,initial=0)
