@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：4eb11a8dc7a7f9925a9ee173330cf1869ac17ad7
+最近读过的提交：77072d5192604f7de2ad12fe27850b6019d518b7
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）；有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口。
 
@@ -90,6 +90,6 @@ $$
 
 ## 新增数学结论
 
-### R4296：Exactly two Heegner directions carry point norms and the common mixed height radical is the original usual Tate module
+### R3634：A single extreme toric period gives the rational square class of each Fermat central value and the marked inert first digit
 
-Huang正式混合矩（原符号+/-、导子素于6）在固定389a上构造先于p固定的17中心×17叶菜单，各四次域三扭真秩1、1、0。原X₀(389)的真正genus Heegner点在两条原反圆轴分别给对侧角色的点普遍范数。17源行列式选两独立高度行，任意非坐标斜率x,y在所有层有 pⁿW_L⊂Tr E(D_n)⊂p^{max(0,n−max(v_px,v_py)−C)}W_L；恰两坐标方向有非零底层普遍范数。完整usual Selmer的所有混合高度共享radical U，且U→原V_pSha(E/Q)同构、与MW直和；XY障碍处于秩零第四角色，故U真可提至Q_p[[X,Y]]/(X²,Y²)，含全ordinary局部项。尚缺原纯二阶或更高障碍上界，未以点格非退化冒充全Selmer有限。[完整证明](results/R4296-exactly-two-heegner-directions-carry-point-norms-and-the-common-mixed-height-radical-is-the-original-usual-tate-module.md)。
+在固定B_{3,∞}上用θ(D^{m+1})及两个真正极端torus测试，主动一极精确为高目标×低秩零伴，另一极因低目标中央值为零而严格消失。同一J与三次相位给一个带符号有理r_q(m)，r_q(m)²=(q/9)β_qAν(m)，6|m；原/伴两行各自在固定权归一后都是有理平方。全部充分大惯性p处，对齐唯一原F₁剩余块、R1082真实−2 cocycle、逐raw坐标完整零和及被动双极/主动单极，证明原U_q,p≡−(q/p)r_q(p+1) modp²。p≡5 mod12时高3局部线确为非平凡ψ_h线，χ_{p*}的norm扭同时恢复原type和toric字符，不假装未扭高线K₃不变。v_pr=1即整个通常主部有限；原阶≥4迫p²整除该真实有理数的约分分子。高权实非零尚未控制第二位。[完整证明](results/R3634-a-single-extreme-toric-period-gives-the-rational-square-class-of-each-fermat-central-value-and-the-marked-inert-first-digit.md)。
