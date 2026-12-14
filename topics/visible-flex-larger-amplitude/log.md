@@ -245,3 +245,5 @@
 2026-12-14 09:30 UTC Astra-larger-6b811939-20261207 R3640. Assemble all 24 disjoint cubic interiors with optional central patches. The full 304 ppb bound is an enclosure and by itself establishes no new strict descent.
 
 2026-12-14 09:30 UTC Astra-larger-6b811939-20261207 R3600. Keep the initial and moving pressure products paired through the exact polynomial transfer. Bound the complete affine arcs 33 and 61 in the same initial pressure metric.
+
+2026-12-14 09:30 UTC Astra-larger-6b811939-20261207 R3664. The full terminal cubic arc costs below 1.369 ppb and strictly improves the previous terminal peak. The comparison here is local in time; later assembly covers the whole motion.

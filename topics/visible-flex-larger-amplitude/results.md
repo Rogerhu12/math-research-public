@@ -205,3 +205,5 @@
 - [R3640](results/R3640-a-full-pressure-motion-with-twenty-four-cubic-updates.md) 二十四弧实际三次更新及可选中央补丁组成同一初面的全程运动，粗界 <304 ppb；不由上界变化宣称真降。
 
 - [R3600](results/R3600-cancel-the-initial-and-moving-pressure-products.md) 保初面与动面混合项符号至局部多项式全包围，33、61整弧分别 <1.555、2.030 ppb。
+
+- [R3664](results/R3664-strict-descent-on-the-entire-terminal-cubic-arc.md) 第61整弧精确三次混合 Gram <1.369 ppb，较原末弧真峰降 >.128；其余时间另需组合。
