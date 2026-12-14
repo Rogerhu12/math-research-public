@@ -118,3 +118,5 @@
 - 2026-12-14 17:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [验表](scripts/r940_assemble_every_real_quartic_sector_replace_all_260_changed_pairs_and_bound_motion.py)。五组12240对与5块260对实改核验摘要及逐行替换，剔除所有旧档。
 
 - 2026-12-14 17:50:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 冻结完整源q/Q已径极加密至.083417 ppm；新最大在频74–100，另x≈.996有低频残差，故位置M40→48及.975–1.02径区精确延拓。保pole14、原源度量函数和原非零弦窗不动，步正则再降十倍，继续独立网格检验。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
+
+- 2026-12-14 17:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新四次260对整支撑换入，整球全时75 ppm](results/R940-disjoint-actual-quartic-controls-and-one-spectral-comparison-over-the-entire-motion.md)。管≥.298672、材>.300157D且同刻像正。 49352770540五块260对替换，整球12240对、双率3543020叶无余。
