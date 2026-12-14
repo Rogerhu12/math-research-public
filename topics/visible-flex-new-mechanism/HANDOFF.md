@@ -26,12 +26,11 @@
 
 [四个完整输入与缺口](GAPS.md)。十一补物加同一静位场的[八时面积下界](results/R940-eight-physical-times-bound-the-error-of-every-common-additive-position-field.md)已证。40-span原物的[实际中姿靶](results/R940-the-full-physical-motion-has-separated-opposite-spectral-peaks-against-its-actual-middle-metric.md#a-full-two-sided-enclosure-at-the-same-fixed-metric)全钟全材<120 ppm；固定原标且世界导数限70 ppm的[四足下界](results/R940-four-physical-feet-force-a-large-spatial-variation-of-the-world-derivative-on-the-whole-motion.md)为65.06668 ppm。[整帽材料图与全钟位置试验](notes/R940-joint-position-and-harmonic-material-updates-on-the-certified-eleven-patch-motion.md)保留实际全时与离散时钟的差别。
 
-## C　全四次运动与五姿接续
+## C　整四次真物与固定度量加密
 
-[十六区再补两对格，整球全时75.75 ppm](results/R940-sixteen-disjoint-physical-fields-on-the-entire-thick-motion.md#compact-changes-on-just-the-two-exceptional-cell-pairs)。管≥.298749、材>.30018D且像正。
-[新四次480对整支撑换入，整球全时74.75 ppm](results/R940-disjoint-actual-quartic-controls-and-one-spectral-comparison-over-the-entire-motion.md#the-motion-with-eleven-disjoint-changes)。管≥.298672、同刻像正。[真初径<2.986446，材>.300184D](results/R940-tight-initial-diameter-and-a-wider-tube-test-for-the-complete-quartic-motion.md)；后续位移窗.0002175、可验管.298645。[未改75.25](results/R940-an-all-time-interval-bound-for-the-two-grid-quartic-position-field.md)。[旧四次76.5](results/R940-free-quartic-control-of-every-link-in-the-thick-mirror-motion.md)、[联压](notes/R940-eight-signed-physical-matrices-and-a-free-metric-in-the-quartic-control-update.md)。[十一处改动的任靶下界与第十二处实际修正](results/R940-disjoint-actual-quartic-controls-and-one-spectral-comparison-over-the-entire-motion.md#two-actual-times-nearly-attain-the-bound-before-a-twelfth-change)，原任靶>74.74843790，新40对<74.25。[570姿靶的三处真K跳](results/R940-the-intrinsic-curvature-of-the-fixed-quarter-clock-comparison-jumps-at-three-material-seams.md)。该靶无精确C²浸入。[全时凸平均下界](results/R940-fifteen-physical-directions-separate-the-full-continuous-convex-hull-of-pose-metrics.md)为93.0721 ppm。转[环境张量场](results/R940-a-single-ambient-coefficient-field-for-a-fixed-metric-without-the-seam-jump.md)及[固定靶实位](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md)。12权整姿工作76.17，真加钟复网97.22、焦越门。续原靶联动与[整时四次矩阵门](results/R940-exact-time-blocks-and-finite-spectral-witnesses-for-physical-quartic-updates.md)下单张可实现靶。
+[十一补全域74.75 ppm](results/R940-disjoint-actual-quartic-controls-and-one-spectral-comparison-over-the-entire-motion.md#the-motion-with-eleven-disjoint-changes)，真管≥.298672、同刻像正。[初径<2.986446、材>.300184D](results/R940-tight-initial-diameter-and-a-wider-tube-test-for-the-complete-quartic-motion.md)。原物任靶>74.74843790 ppm，第十二修改只在40对证<74.25。
 
-[早前六短段、四空档、固定像峰网与接续记录](notes/2026-12-14-handoff-before-the-two-sign-reach-pressure.md)保留全部旧入口；它们尚不拼成全域1 ppm运动。最新整四次实物以上述285表为准。
+[固定靶实位](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md)，12权和σ=.75的整数姿工作76.17和75.50 ppm，时空复网97.22和88.01且焦均越门。续非结点联动、静态可实现靶与全时检查。[早期实位、六短段及方向排除](notes/2026-12-14-position-links-through-the-fixed-metric-comparisons.md)。
 
 ## D cap　整闭球实位移
 
