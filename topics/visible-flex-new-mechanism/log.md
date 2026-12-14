@@ -120,3 +120,5 @@
 - 2026-12-14 21:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_the_vertical_area_adjustment_and_both_true_curvatures_over_all_calibrated_quartics.py)。十一补同弧后保持所有镜位置不变，直接验证支撑在v=.4..92的真实竖向场，整时λ∈±.00034及主率双门。
 
 - 2026-12-14 21:34:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 完整镜面 C² 嵌球两侧 Fermi 正常领各宽 πR/2，含 C² 极限、紧参数 Jacobi 导数；另加全管时覆盖 |z|<R，水平截面管≥√(R²−z²)。
+
+- 2026-12-14 21:34:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 上次Arb对象不能经多进程序列化，改传每个积分的两个有向端点并按闭区间恢复。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
