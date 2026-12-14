@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 8c7615e06f00f9ac36abb39b8fb64dcf0b0cb85e
+Latest README comparison: adce5cc80cd92f35792e100d4edae43791346b72
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -22,4 +22,4 @@ Latest README comparison: 8c7615e06f00f9ac36abb39b8fb64dcf0b0cb85e
 
 ## 最近结论
 
-[R4171](results/R4171-independent-angular-corrections-on-the-next-shoulder-strips.md) 原B同一初面增加独立角模式并修改七条径带，全程 .40122<M<.404275<.40669，成为第21次真实下降；保旧准确弧、外片与全部几何。
+[R3425](results/R3425-two-more-sextics-and-a-low-price-connection.md) 同一W13初面新增两条实际六次时间弧及接合，全程保几何与指定姿态，新增弧<.146 ppb、接合<.66。

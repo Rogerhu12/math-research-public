@@ -231,3 +231,5 @@
 - [R4159](results/R4159-five-independent-corrections-before-the-time-cutoff.md) 原B同一初面加入五个不交的实际径角局部场，全程 .40669<M<.40839<.40842，构成第20次真实下降，全部旧准确弧与几何保持。
 
 - [R4171](results/R4171-independent-angular-corrections-on-the-next-shoulder-strips.md) 原B同一初面增加独立角模式并修改七条径带，全程 .40122<M<.404275<.40669，成为第21次真实下降；保旧准确弧、外片与全部几何。
+
+- [R3425](results/R3425-two-more-sextics-and-a-low-price-connection.md) 同一W13初面新增两条实际六次时间弧及接合，全程保几何与指定姿态，新增弧<.146 ppb、接合<.66。
