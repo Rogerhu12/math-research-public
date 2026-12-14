@@ -158,3 +158,4 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 15:07:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 C3 .062尚1.017ppm，先将真位置及.057/.060预测态精确转入28模和两个峰区插结空间，修正同弦后再扩；真实焦罚及全细网门保持。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 15:08:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。原真71线>75.2754578被新扩幅松动，70与71的十二对均整时<75.25。足改725对75.5，整球仍75.75。
+- 2026-12-14 15:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [全格四分时真控点](notes/R940-eight-signed-physical-matrices-and-a-free-metric-in-the-quartic-control-update.md#recovering-all-285-real-time-controls-without-retaining-their-full-jacobians)。双侧1140矩阵共靶投影、实际Gram伴随和时间逆Bernstein的直接等价式。
