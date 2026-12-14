@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [峰集成网必含整条共测地极值边](results/R940-a-graph-of-peak-labels-requires-a-whole-common-geodesic-at-the-sharp-length-ratio.md)。79 ppm物三镜弧价<66.4，镜网单独不能阻止严格下降。
 - [固定像下的正局部极小须有连通峰](results/R940-a-positive-local-optimum-under-material-changes-needs-a-connected-set-of-expensive-labels.md)。充分小的分离峰域可保真管和有限钉标严格下降。
 - [两只独动支撑帽及其整条负曲桥](results/R940-two-independently-moving-support-caps-and-their-full-saddle-bridges-belong-to-one-exact-metric-disk.md)。真宏厚闭球上并入同一共g盘，保完整外负领与两条新增全球标距，同刻材>.328D₀。
 - [方形联合密度精配面积及三镜](results/R940-a-positive-density-on-the-unit-square-for-the-whole-area-and-the-three-exact-mirrors.md)。单位行列积分和四边正迹可显式同取，真极点正则且C²精配可C¹任逼。

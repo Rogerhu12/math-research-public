@@ -334,3 +334,4 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 11:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [真实接触分布](scripts/r940_physical_supports_and_actual_time_atoms_of_the_maximal_material_contacts_in_the_79_ppm_movie.py)。49275428752 的局部样本表 f 与原生函数重名，改为 score_cells 后续算。
 
 - 2026-12-14 11:31:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。冻结286姿的80ppm中心，11姿真曲率独立法移与C²双切向样条的联合一阶检验，粗训细核。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+- 2026-12-14 11:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [峰集成网必含整条共测地极值边](results/R940-a-graph-of-peak-labels-requires-a-whole-common-geodesic-at-the-sharp-length-ratio.md)。79 ppm物三镜弧价<66.4，镜网单独不能阻止严格下降。 全体峰域仍须查。
