@@ -261,3 +261,5 @@
 - [R3824](results/R3824-joint-gram-bounds-on-the-outer-pressure-pieces.md) 同一最终X运动的20、61闭整片均<.973001 ppb，完成全部选中径条的联合Gram检验。
 
 - [R3768](results/R3768-signed-transfers-through-three-pressure-arcs.md) 19、33、42整片<.948001 ppb，其余35仿射整弧<.973781，全部相对于同一X初面。
+
+- [R3828](results/R3828-two-exact-material-witnesses-on-the-pressure-descent.md) 固定X运动最终真峰>.42342 ppb，并以同一材料方向证明参数s≤.515后的实际严格比较。
