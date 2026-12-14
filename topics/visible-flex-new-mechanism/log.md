@@ -173,3 +173,5 @@
 - 2026-12-14. [B真镜足的Gauss图反演](results/R940-the-original-B-metric-prices-the-64-period-space-waist-by-inverting-the-Gauss-map.md)实核材料球半径.0178113内−K>.74097，明确排64波终腰的闭B reach≥.06957，并排所有n≥14达标半径.33。
 
 - 2026-12-14 04:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 C。改 .github/workflows/physical-parallels-on-the-three-mirror-sphere.yml，四组地理方位的交替高整球，联解法速和实际角原函数。
+
+- 2026-12-14 04:14:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 [连续族计算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 142段106 ppm与五姿全材1 ppm的严证仍为已有基准。十七姿独立网焦1.01097，旧末喷外推焦超，真腰曲率检查未给旋转静母。已换正腰双负带交替高整球，协变二阶修正到e=.01工作误.592 ppm；e=.04独立网焦1.029。续以离腰四标的实际位移作约束，联解全静态度量与曲率。 十七姿强正则续算24轮后32.1425 ppm，焦仍1.001403。 另扫交替高线性实幅母10000组，宏比.31的3105组中最小工作焦1.545；离腰真4标续到.06，独立网434.744 ppm、焦.9301202，首轮全GC恢复半球误9.995 ppm，但腰二喷差1.47e-5未闭；已改为精确线性模态加非线性修正。
