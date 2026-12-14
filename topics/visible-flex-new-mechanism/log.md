@@ -419,3 +419,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 17:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [第五十径格平移](notes/R940-complete-sector-audits-and-disjoint-repairs-of-the-two-grid-quartic-motion.md#the-neighboring-replacement-at-radial-cell-50)。三记录全50对74.85，双率13549叶无余。66/50旧外档不挪用。
 
 - 2026-12-14 17:31:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。取75.4物真焦标签，双层80对外包全时实改，允许.29866独立曲率门并复核两端位移与整族谱。原.298749基准不变。更改本题工作流。
+
+- 2026-12-14 17:33:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md)：C2自由完整平均真弦.107已.83876 ppm，仍须过.75 ppm续进门；冻结.103完整q/Q后M40为.20024 ppm、焦.89968，极区/径向续加密且原弦窗不动；固定R新结果待登记。.099整角移网格比约.04982，尚非宏幅。旧四参数固定g小弦已2.135e−12，过5e−12求解门。[早前同g与自由g](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md)保留原记录；真换像仍缺，整族界见C节。
