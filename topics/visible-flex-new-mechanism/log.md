@@ -149,3 +149,5 @@
 
 - 2026-12-14 18:12:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [同坐标两号压力](results/R940-a-convex-potential-and-a-product-bound-for-the-two-reach-pressures-near-a-force-set.md)。无弧无直径时同一凸势的光顺Hess在两压方向分别取极值极限。零压力紧集承正力，双压在交球超额小于ε处的质量乘积至少为常数乘ε，且必多心混合。 续全域位置和曲率。
 - 2026-12-14 18:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新联压](scripts/r940_check_the_full_angular_exchange_footprint_and_certify_the_absolute_initial_quartic_diameter.py)。原49356088205首径径序0至78全角均保任.00014实补，(104,88)外层上界1.493222622。加密并用有向1.493223显式断言，另查末支撑涉及的79和80两格。
+
+- 2026-12-14 18:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [真初径普适窗](notes/R940-complete-sector-audits-and-disjoint-repairs-of-the-two-grid-quartic-motion.md#first-pass-on-the-true-initial-radius)。首径格0至78全角保任.00014实改；首姿共772个端点项入射，剩103格仅一格未过更严1.49322175。
