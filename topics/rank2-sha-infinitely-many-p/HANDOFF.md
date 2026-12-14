@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：f70351e3b31c48a2b7d1672491db34e10ef18b8c
+最近读过的提交：29d2c3e19aed80b7858b8b122381f4b87177e0f7
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -49,10 +49,6 @@ R3776、3780 已证明固定定标一动机必须容纳两个原有理点方向�
 
 ## 新增数学结论
 
-### R3963：The full isogeny trace of the original parameter jets reduces to four fixed probes and its trivial component can vanish on the entire tame reading
-
-完整同源迹精确降至固定四个原探针；合法驯提升可使全部平凡分量消失，而其余每个 de Rham 角色仍有单位旧留数。[完整证明](results/R3963-the-full-isogeny-trace-of-the-original-parameter-jets-reduces-to-four-fixed-probes-and-its-trivial-component-can-vanish-on-the-entire-tame-reading.md)。
-
 ### R3967：An integral short CM interpolation removes every old pole in characteristic zero and preserves the exact original central moment
 
 线性数量的短 CM 同源及总高线性的整权，在特征零清除全部旧极，保留原中心矩的精确主部及全部其余扭极。[完整证明](results/R3967-an-integral-short-cm-interpolation-removes-every-old-pole-in-characteristic-zero-and-preserves-the-exact-original-central-moment.md)。
@@ -80,3 +76,7 @@ R3776、3780 已证明固定定标一动机必须容纳两个原有理点方向�
 ### R4132：Two fixed logarithmic differentials with disjoint poles on the same norm shells for the rank-two Fermat cubics
 
 固定范数19和37的真四元数将两导数移到同一 p 幂范数壳；同一旧类上的两条固定对数微分有互不相交的非零极。[完整证明](results/R4132-two-fixed-logarithmic-differentials-with-disjoint-poles-on-the-same-norm-shells-for-the-rank-two-fermat-cubics.md)。
+
+### R3522：Two exact Steinberg-sign intersections of the entire native cycle and opposite poles in the conductor q and q-squared parts
+
+完整原闭圈与两真 Steinberg 符号的交数精确为一、二阶标记，并在 q-旧与 q²-新投影中出现抵消的真实极点；尚未把单位定位到原椭圆分量。[完整证明](results/R3522-two-exact-steinberg-sign-intersections-of-the-entire-native-cycle-and-opposite-poles-in-the-conductor-q-and-q-squared-parts.md)。

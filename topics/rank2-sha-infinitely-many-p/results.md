@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3522（Two exact Steinberg-sign intersections of the entire native cycle and opposite poles in the conductor q and q-squared parts）**。完整原闭圈与两真 Steinberg 符号的交数精确为一、二阶标记，并在 q-旧与 q²-新投影中出现抵消的真实极点；尚未把单位定位到原椭圆分量。[完整证明](results/R3522-two-exact-steinberg-sign-intersections-of-the-entire-native-cycle-and-opposite-poles-in-the-conductor-q-and-q-squared-parts.md)。
+
 - **R4132（Two fixed logarithmic differentials with disjoint poles on the same norm shells for the rank-two Fermat cubics）**。固定范数19和37的真四元数将两导数移到同一 p 幂范数壳；同一旧类上的两条固定对数微分有互不相交的非零极。[完整证明](results/R4132-two-fixed-logarithmic-differentials-with-disjoint-poles-on-the-same-norm-shells-for-the-rank-two-fermat-cubics.md)。
 
 - **R4128（A cubic character of one projective line computes the full tame trace in the rank-two Fermat derivative）**。实际全部驯迹化为一条有限射影直线上的三次角色，原四 Fourier 壳成为一条明确整数范数壳及其完整边界。[完整证明](results/R4128-a-cubic-character-of-one-projective-line-computes-the-full-tame-trace-in-the-rank-two-fermat-derivative.md)。
