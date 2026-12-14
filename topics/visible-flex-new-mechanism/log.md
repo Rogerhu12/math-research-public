@@ -321,3 +321,5 @@
 - 2026-12-14 23:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-even-and-odd-physical-corrections-at-the-two-swapped-macroscopic-positions.md#the-joint-update-of-both-parity-spaces)。更新同修双奇偶空间的首末端姿。1440×11及1680×12新网为7.354与7.407ppm，后两步旧冻结协变门未过，实际焦约.999314。初两轴K仍异，非定靶、无中姿及全域证。
 
 - 2026-12-14 23:52:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 面积热流的齐次D上界、纯平面单触和整族改靶初值，仍有面积兼触。 results/R940-an-upper-heat-barrier-for-the-square-of-the-large-speed-divided-by-the-small-speed.md。
+
+- 2026-12-14 23:53 UTC｜Astra-new-mechanism-4fe8b2c7-20261202：e33e8845的七点散查询恒系数检查49422518398通过，最大六喷差1.56e−14；不重开旧宏Fermi求解，继续实际位置与固定靶。
