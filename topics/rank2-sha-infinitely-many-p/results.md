@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3935（One positive integer from the original elliptic Hankel matrix and the exact moving-prime factor of its shifted last row）**。原椭圆 Hankel 阵末行的四阶 Euler 逆给同一正整数和精确移动素数余式，读取原中心二阶及低阶余因子。[完整证明](results/R3935-one-positive-integer-from-the-original-elliptic-hankel-matrix-and-the-exact-moving-prime-factor-of-its-shifted-last-row.md)。
+
 - **R3896（One adelic commutator-subgroup element fixes the original division points and reads all crossed Kato derivatives in primitive coordinates）**。同一 adelic Galois 交换子固定原点的全部除点，并在每个保留研究素数上以本原坐标读取整个交叉 Kato 家族与首导。[完整证明](results/R3896-one-adelic-commutator-fixes-the-original-division-points-and-reads-all-crossed-kato-derivatives-in-primitive-coordinates.md)。
 
 - **R3892（Integral local reciprocity and a primitive rank-zero diagonal class in the fixed original crossed family）**。排除零密度异常素后，真实局部互反为整同构且固定秩零对角类本原，原全局家族的导数理想准确读原点商首导。[完整证明](results/R3892-integral-local-reciprocity-and-a-primitive-rank-zero-diagonal-class-in-the-fixed-original-crossed-family.md)。

@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：23f73b53e6a568d9458e52a371bc13a750c2c396
+最近读过的提交：b8bde4995758f43c4b9ee61669afe9522de0c679
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@ R3867 至3899 的指定 Weber 零、完整零除子和非阿贝尔分歧计算�
 只在公开仓库 Actions 进行数学计算。终端暂离线，继续以仍可用的集成同步；恢复后补实际拉取及 README 差异检查。
 
 ## 新增数学结论
-
-### R3919：Two genuine adjacent columns remove the entire leading excess from the simultaneous positive ordinary test
-
-两枚真正低权相邻列以正整数模格约化去掉同步普通测试的整个主阶额外成本，并保留原中央精度及复周期逼近。[完整证明](results/R3919-two-genuine-adjacent-columns-remove-the-entire-leading-excess-from-the-simultaneous-positive-ordinary-test.md)。
 
 ### R3923：The exact first exponential saving in the minimum positive ordinary test from the true local residues and the full adjacent-column lattice
 
@@ -70,3 +66,7 @@ R3867 至3899 的指定 Weber 零、完整零除子和非阿贝尔分歧计算�
 ### R3896 — One adelic commutator-subgroup element fixes the original division points and reads all crossed Kato derivatives in primitive coordinates
 
 同一 adelic Galois 交换子固定原点的全部除点，并在每个保留研究素数上以本原坐标读取整个交叉 Kato 家族与首导。[完整证明](results/R3896-one-adelic-commutator-fixes-the-original-division-points-and-reads-all-crossed-kato-derivatives-in-primitive-coordinates.md)。
+
+### R3935 — One positive integer from the original elliptic Hankel matrix and the exact moving-prime factor of its shifted last row
+
+原椭圆 Hankel 阵末行的四阶 Euler 逆给同一正整数和精确移动素数余式，读取原中心二阶及低阶余因子。[完整证明](results/R3935-one-positive-integer-from-the-original-elliptic-hankel-matrix-and-the-exact-moving-prime-factor-of-its-shifted-last-row.md)。
