@@ -89,3 +89,13 @@ archive 16707914561 SHA-256 8cf418eb11a2e01ad04a84c3272ff83d904c4ef039fa26648eb4
 末初姿腰差0.8962819449424984，采样半径1.4932099129073193。末焦超限在第五个独立姿的 v=0.0540566155、φ=0.10362892433716331。此结果属于修复进展，不能引用为全法管或全材料点结论。保持原142段严格管证，下一轮用这批实际系数继续曲率修复，不恢复已被移网否定的十二层几何断言。
 
 输出 `global-0.npz` SHA-256 `d5b7d11783430225288d9f7b7aa3abedb6fc2a66da8a4cd0b50450659e613d1c`。archive 16708668876 SHA-256 5eda707458f9249e5b47bab8d81999458cfba7eb71bfb7929f958c1547812e4e。
+
+## 五姿自身中球的首次直接延拓没有接受非零步
+
+[冻结五姿中球作为单一精确g的直接延拓](https://github.com/Rogerhu12/math-research-public/blob/30b63f09c99481a164b2ee490775541f87d62fee/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/30b63f09c99481a164b2ee490775541f87d62fee/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49193012607。从十六层五姿输入的实际中球出发，g正好等于其中球的诱导度量。使用96角自由场和该输入的原径向结点，45568个变量，989898个检查点。初始谱误差1.13×10⁻¹⁵以下，焦比0.989548393。
+
+第一目标为腰差0.0005。八个正则强度由10⁻⁴降至10⁻¹⁰，对应线性残差5.662577、6.463913、6.758755、6.879300、6.178489、6.274348、6.811158、6.873432 ppm。提议完整一步的二次Gram项分别为40.892468、71.335481、130.371239、191.781803、135.090309、123.769384、151.092113、196.097647 ppm。每次都按真实位置重新计算Gram及焦比，所试回溯比例与二次抬升均未通过当前目标函数。实际保存的位移严格为零，未找到新姿。
+
+这是当前离散空间及求解策略的一次否定记录，没有证明中球的精确局部刚性，也没有证明一般连续族不存在。十六层五个已严格验证的离散姿仍成立。其共同度量和宏观离散差不能推出它们位于同一连续可达分支。
+
+输出 `walk-0.npz` SHA-256 `5afb1cfe4d24625f5bc3e4d637d7b1d1565b0ced72633d8dc6842fea3908de62`，`walk.json` SHA-256 `f126010d409a5db2e261a112f3ffe97b2dae61f93309b095ada704e196eee527`。archive 16708129761 SHA-256 387cf3f614d34565c8ef9b5e3cb6ba78cb2e68db11053bb8c06c375ea865b102。
