@@ -78,3 +78,25 @@ The retained table has 2787625 geometric leaves, no unresolved tests and movemen
 
 
 The 60 pairs in $[56,68)\times[69,74)$ include $(59,71)$ and all three original high pairs in $[63,67)\times\{71\}$. Of these 60, 47 pass at 74.3 ppm and 13 more at 74.5. The old outer column $j=68$ returns to the original checks. All 40 in $[101,109)\times[69,74)$ pass at 74.3. On $[104,112)\times[74,79)$, 38 pass at 74.3 and two at 74.5. The largest movement bounds are below .000059289, .000060482 and .000074828 respectively. The two curvature signs at radius .298672 hold on all three rectangles without unresolved tests. Their interiors are disjoint including after reflection. All changes vanish with their two-jets on the common edges. Together these results reduce the largest test on these 140 pairs to **74.5 ppm**.
+
+## One narrow correction near 62 and one touching the exchange boundary
+
+Apply two more changes to the unmodified table. The first replaces task one at center 63 completely, returning the two angular columns 66 and 67 to their original tests. The other is new. Keep the [eight spatial products and all-link insertion rule](../results/R940-disjoint-actual-quartic-controls-and-one-spectral-comparison-over-the-entire-motion.md). For the auto entry the radial center is .3005.
+
+| Key | Task | $c$ | $w$ | $k$ | $v_*$ | Records | Maximum ppm | Geometry leaves |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| cross621 | 1 | 62 | 2 | 50 | .12191 | 6 | 74.3 | 10406 |
+| end1180 | 0 | 116 | 2 | 78 | auto | 2 | 74.6 | 5683 |
+
+| Key | Pinned input | Run and job | Artifact | Archive SHA-256 |
+|---|---|---|---:|---|
+| cross621 | [source](https://github.com/Rogerhu12/math-research-public/blob/5132807c512dd29bbfba4b18b1ff159bf5fdc1d9/topics/visible-flex-new-mechanism/scripts/r940_use_the_two_angular_footprints_at_center_62_on_distinct_radial_levels.py) [workflow](https://github.com/Rogerhu12/math-research-public/blob/5132807c512dd29bbfba4b18b1ff159bf5fdc1d9/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml) | [run 49350879270](https://github.com/Rogerhu12/math-research-public/actions/runs/49350879270) 151871511903 | 16789358785 | b02e65c602e5edb955d6592e027a3a3683d5bac30b2e7eb1c41baad2f800aeed |
+| end1180 | [source](https://github.com/Rogerhu12/math-research-public/blob/7a20f316daebf97273e09a6f2b84db68521b9d51/topics/visible-flex-new-mechanism/scripts/r940_correct_the_last_high_quartic_cell_next_to_the_angular_exchange_plane.py) [workflow](https://github.com/Rogerhu12/math-research-public/blob/7a20f316daebf97273e09a6f2b84db68521b9d51/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml) | [run 49353046805](https://github.com/Rogerhu12/math-research-public/actions/runs/49353046805) 151879260355 | 16790394875 | 5a47541a277a9150f3d5f6a93f217043c3fc575f4ec9e776f59ed49d0528f430 |
+
+| Key | chosen.json SHA-256 | support.json SHA-256 |
+|---|---|---|
+| cross621 | a5bb685c3dc5770de5647bfeccbe77db59dac7f674d63799fb0a10bf2970467c | 23c1d656cc7df64ddee6dad888e181fd2d76605f4de4601275da91a985ff9843 |
+| end1180 | 054659c16484071265a4ed56d599f5df94c48745cd98443f3da2107da66677a4 | dcf24acaf432b19d57889b281dfcd2ac385f17b6a5a3a2f43b07c327a2e9b12e |
+
+
+**Interval results on these 80 pairs.** For the smaller footprint $58\le j<66$, $48\le k<53$ all 40 pairs pass at 74.3 ppm. For $112\le j<120$, $76\le k<81$ there are 38 at 74.3, one more at 74.5 and one more at 74.6. Both curvature tests at .298672 pass on all these pairs. The bounds on movement are .000033597 and .000086292. The latter support meets its reversed half at angular coordinate 120. All translates on either side have zero values and first and second derivatives there, since the nearest center is at distance two. Thus the two independent changes fit spatially in $C^2$ even at this edge. They are separate from the preceding three rectangles except for zero boundary jets. In particular both untreated pairs in original group four above 74.75 ppm, $(59,71)$ and $(118,78)$, now have entire replacements below 74.6 ppm.
