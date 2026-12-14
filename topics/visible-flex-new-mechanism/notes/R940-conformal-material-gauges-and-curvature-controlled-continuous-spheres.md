@@ -79,3 +79,13 @@ archive 16707757097 SHA-256 069409dde8225521c23891a3f3c3d150be4c6b2b2e69ff55f3d4
 - Level 2 — 327d90b0c5f0a35e668b2a4d32f90b709a766ce248062950ec46408596e03642
 
 archive 16707914561 SHA-256 8cf418eb11a2e01ad04a84c3272ff83d904c4ef039fa26648eb4c9270dc13326. No arrays or archives from these diagnostics are committed.
+
+## 共同移动十七姿的曲率修复仍有超限
+
+固定十二层输入的下一次真实笛卡尔修正同时移动九个独立姿及其交换反射，并求新的单一静态比较张量。[冻结的曲率约束求解器](https://github.com/Rogerhu12/math-research-public/blob/3dbdd0145a5a65ef827f95f17f63399578c369c9/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/3dbdd0145a5a65ef827f95f17f63399578c369c9/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49190256813。二阶压力权重4.4，焦约束权重0.020，提议位移、一阶、二阶增量分别限于0.00065、0.002、0.065。576个角区间与每径格八个偏移组成858576个独立检查点。
+
+初始新网共同误差25.321142 ppm，最大焦比1.007708050。八轮后最大焦比降至1.001377296，同时共同误差36.020896831 ppm，成对下界36.017433649 ppm。八次接受后的共同误差依次为83.975269、60.225318、48.238539、43.804918、39.875061、37.964093、36.686696、36.020897 ppm。原中球也真实改变，其相对旧度量差58.169563 ppm。求解日志的 `COUPLED_END.peak=0.000146253317447104` 含曲率罚项，不是共同度量误差。
+
+末初姿腰差0.8962819449424984，采样半径1.4932099129073193。末焦超限在第五个独立姿的 v=0.0540566155、φ=0.10362892433716331。此结果属于修复进展，不能引用为全法管或全材料点结论。保持原142段严格管证，下一轮用这批实际系数继续曲率修复，不恢复已被移网否定的十二层几何断言。
+
+输出 `global-0.npz` SHA-256 `d5b7d11783430225288d9f7b7aa3abedb6fc2a66da8a4cd0b50450659e613d1c`。archive 16708668876 SHA-256 5eda707458f9249e5b47bab8d81999458cfba7eb71bfb7929f958c1547812e4e。
