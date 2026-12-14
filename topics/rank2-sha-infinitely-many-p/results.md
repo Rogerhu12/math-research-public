@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3333（Superquadratic denominator height of the actual rank-zero addition matrix on one-dimensional and balanced CM indices）**。原两秩零加法核的单一满阶行列式在本原 CM 分母处有精确极阶。平衡范数 O(m) 的指标给高度至少 m^{5/2−ε}，有理范数保留下界；一维指标至少 m^{3−ε}。[完整证明](results/R3333-superquadratic-denominator-height-of-the-actual-rank-zero-addition-matrix-on-one-dimensional-and-balanced-cm-indices.md)。
+
 - **R3332（Every fixed dyadic reduction profile of the two original points occurs with trivial halving and Gaussian Frobenius at an exact geometric density）**。在固定旧二除与 Gaussian 标记分裂后，两点的任意固定二进约化数据仍以明确的几何密度出现。[完整证明](results/R3332-every-fixed-dyadic-reduction-profile-of-the-two-original-points-occurs-with-trivial-halving-and-gaussian-frobenius-at-an-exact-geometric-density.md)。
 
 - **R3331（A height and degree lower bound for the genuine Kummer radical after arbitrary rational-function correction over the full moving graph field）**。允许在整个移动图域上任意有理函数修正真实 Kummer 根式，仍有高度与次数下界。[完整证明](results/R3331-a-height-and-degree-lower-bound-for-the-genuine-kummer-radical-after-arbitrary-rational-function-correction-over-the-full-moving-graph-field.md)。

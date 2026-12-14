@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：aacb8b3d8263b4541e4776ca4f1706b643410698
+最近读过的提交：7d3d526e604bdca251da88f35afb98f47afef068
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -46,3 +46,7 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 ### R3332
 
 在固定旧二除与 Gaussian 标记分裂后，两点的任意固定二进约化数据仍以明确的几何密度出现。[完整证明](results/R3332-every-fixed-dyadic-reduction-profile-of-the-two-original-points-occurs-with-trivial-halving-and-gaussian-frobenius-at-an-exact-geometric-density.md)。
+
+### R3333：Superquadratic denominator height of the actual rank-zero addition matrix on one-dimensional and balanced CM indices
+
+原两秩零加法核的单一满阶行列式在本原 CM 分母处有精确极阶。平衡范数 O(m) 的指标给高度至少 m^{5/2−ε}，有理范数保留下界；一维指标至少 m^{3−ε}。[完整证明](results/R3333-superquadratic-denominator-height-of-the-actual-rank-zero-addition-matrix-on-one-dimensional-and-balanced-cm-indices.md)。
