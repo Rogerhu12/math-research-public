@@ -3,7 +3,7 @@
 - [纯材料整球应力](results/R940-pure-material-stress-tests-for-the-entire-closed-sphere-with-a-quadratic-angular-remainder.md)。真实角应力仅付二阶各向异性能，任正椭圆的镜不变对偶核维数等于不动向量维数。
 - [短测地逆图贯通整链接](results/R940-four-polynomial-tests-for-an-entire-time-link-between-two-registered-physical-positions.md)。两端真导数作四个六次双谱检验，整管由曲率多项式和全程增量转移。物理仿射、材短距≤.0001、|K|≤11.21、导差≤.001时端.72 ppm足保全时1 ppm，尚缺实端。
 - [真中姿固定靶的整时异号分离](results/R940-the-full-physical-motion-has-separated-opposite-spectral-peaks-against-its-actual-middle-metric.md)：12240对格、1738243叶，真峰>118.66706 ppm、同时双号<117.9 ppm，可保中姿和宏/管作严格微降。
-- [三镜四量联校](results/R940-opening-the-three-mirrors-with-four-quadratic-physical-corrections-and-the-entire-thickness-budget.md)。70μ位移与.0015斜率、四个零一变允许动全部镜、轴和窄条。校准参数界1.76、4.16倍斜率平方。真终曲率半径≥.298684即整管并有同刻双标>.300075和像正；未证全盘谱。
+- [三镜四量联校](results/R940-opening-the-three-mirrors-with-four-quadratic-physical-corrections-and-the-entire-thickness-budget.md)。首末70μ、内时120μ、峰斜.0095及面弧均方根.0015，四个零一变允许动镜、轴和窄条。终焦半径≥.298684即整管并同刻材>.300075D、像正。未证全盘谱。
 - [整帽有限应力检验](results/R940-finitely-many-measured-stresses-control-the-uniform-angular-error-on-the-entire-physical-cap.md)把真实共形因子的整域一致误差归结到有限实矩及材料二阶上界；仍须实际过门并复核接缝与管。
 - [61线四向必付75.5333296 ppm](results/R940-four-directions-on-the-material-line-61-forced-the-joined-update-and-a-second-contact-remains-at-71.md)。整块跨界实改已穿过，现71边仍须75.2754578，49边须74.4570804。
 - [实方向联压后的同一整球](results/R940-simultaneous-physical-corrections-from-the-matched-material-directions-on-the-sixteen-region-sphere.md)。改两端且联动逐结二喷。整球同一靶仍过75.75 ppm，合55和66后共689对过75.5。另开71边的725对版同过75.5，跨71整12对同过75.25。

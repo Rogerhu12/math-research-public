@@ -167,3 +167,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 15:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [统一四次时间投影](notes/R940-eight-signed-physical-matrices-and-a-free-metric-in-the-quartic-control-update.md#one-global-quartic-projection-for-all-569-eighth-link-samples)。569姿二次物理罚阵下直接时空分解，包含共享端点与末姿回投。
 
 - 2026-12-14 15:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [全格四分时投影](scripts/r940_entire_material_grid_projection_at_all_quarter_link_times_of_the_physical_motion.py)。每材点全285×2姿、1140个完整双谱矩阵近端投影，物理导数分离算子及时间逆Bernstein更新并保末姿换侧。采样步另测独网。
+
+- 2026-12-14 15:19:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。改用曲面和各弧均方斜率，内时高度放至120μ，整族峰斜放至.0095，保全部四量与校准后.298684全管门。

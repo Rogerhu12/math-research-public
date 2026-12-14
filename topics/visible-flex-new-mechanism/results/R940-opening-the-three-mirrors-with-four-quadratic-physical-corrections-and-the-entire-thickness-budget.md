@@ -178,3 +178,53 @@ $$
 $$
 
 Consequently the geometric corrections have zero first variation along the null space of four explicit rows. This is the constraint used in the [open-mirror graph search](../scripts/r940_unlock_all_three_mirrors_by_four_simultaneous_constraints_and_recover_the_physical_lengths_and_area.py). Its sampled rows and recalibrations use quadrature. They do not by themselves verify (1), (3) or the full-time bounds of this theorem.
+
+## Larger pointwise motion with integral slope bounds
+
+The same construction also works under the following larger displacement and slope bounds. Keep the four exact rows (1), spatial regularity and symmetries. At any one time write
+
+$$
+ \rho^2=\max\left\{
+    \frac{1}{2A_*}\int_Z\|d_ZW\|_F^2\,dA_Z,\
+    \max_e\frac1{L_e}\int_e |D_TW|^2\,ds\right\}.
+$$
+
+Replace the uniform bounds on $W$ and its differential by
+
+$$
+ \|W\|_\infty\le .000120,\qquad \|d_ZW\|_{\mathrm{op},\infty}\le .0095,
+ \qquad \rho\le .0015 .
+$$
+
+Only at the initial and final times retain $\|W\|_\infty\le .000070$. The corrections then satisfy
+
+$$
+                   \|z\|_\infty\le1.76\rho^2,\qquad
+                   |\tau|\le4.30\rho^2 .                              \tag{6}
+$$
+
+Under (3) the conclusions hold with $D_0<2.986807$ and the same reach $.298684$ and marked ratio $.300075$. Both sufficient pre-calibration curvature tests above also remain valid.
+
+Indeed in the length estimate the quadratic error is an arc average of $|D_TW|^2/2$. The change of line projection is bounded pointwise by $|D_TW|$, and its mean along each original arc is at most $\rho$. The mean of the absolute change of the speed is at most $\rho$ as well. Hence the change of each share in passing from $Z$ to $V$ is at most $\rho+2\rho/(1-\rho)$ and (4) remains in force. The same argument for $z$ and its pair sums now uses $\rho$ throughout. In the sharp area remainder, integrate $\|d_ZW\|_F^2/2$ directly. Thus (5) holds with $\rho$ and $\operatorname{area}(P)<23.14$.
+
+For the derivative of the last area adjustment, $|P-Y|<.000160$ and $d(p)=\|d_YP-I\|<d=.00961$ pointwise. The mean of $d(p)$ in normalized area on $Y$ is at most
+
+$$
+ (1+p_0 C_1)e^{r_*}\left[1+\sqrt2\,\rho
+ \left(\frac{1+p_0 C_1}{1-p_0 C_1}\right)^2\right]-1
+ <d_1=.002223,\qquad p_0=.000021 .
+$$
+
+Here the squared ratio pays for comparing normalized area on $Z$ with that on $Y$, and the factor $\sqrt2$ comes from the Frobenius norm in the definition of $\rho$. In the derivative comparison use $2d(p)$ for the nuclear norm difference of plane projections and $(2+d)d(p)$ for the Jacobian difference from one. With $q=.000009675$ this gives for $|\tau|\le q$
+
+$$
+ \begin{aligned}
+ a'(\tau)\ \ge\ 17.59
+  &-23.062\big[2(1+d)^2(C_1d_1+C_2(.000160))
+                       +2C_1(2+d)d_1\big]\\
+  &-23.14\cdot124q
+   >15.79>23.062\cdot2.93/4.30 .
+ \end{aligned}
+$$
+
+This proves (6). Substituting $q$ in the preceding focal transfer keeps the two lower radii above $.298685$ and $.298691$, respectively. From $Z$ to the final corrected motion, the differential change is at most $(1+.0095)e^{r_*}(1+qC_1)-1<.009549$, so the added normal difference is below $.009550$. The position change is below $.000142$. Both fit the same matching window even including the earlier costs. At the initial and final times the position change is below $.00009182$ and the axis change is still below $.00007634$. Thus $D_0<2.986623+2(.00009182)<2.986807$ and $.896425-2(.00007634)>.300075(2.986807)$, as required.
