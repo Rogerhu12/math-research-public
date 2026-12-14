@@ -2,6 +2,7 @@
 
 - [可动首末二喷与三弧联立](results/R940-recalibrating-the-three-mirrors-while-moving-both-endpoint-curvatures-in-the-full-disk.md)。真实位置可变且重解三弧，初末两轴K全钟同为0，完整盘实算仍在百ppm。
 - [整端交换门](results/R940-a-continuous-symmetric-shape-path-forces-an-exact-exchange-isometry-of-its-endpoint-metric.md)：任中间改形与连续重标下，固定首尾近等距迫逐镜保真的端等距。原十一补或校准物保三镜轴换时须改初轴二喷。
+- [同一74.7482 ppm全域价下六个真动轴盘全时精确](results/R940-exact-material-disks-at-prescribed-labels-without-losing-a-strict-global-metric-budget.md)。分开切平面和法图，四鞍K=−6.76、两极K=1，管≥.298671。原93 ppm物另可保原H和锚姿，任有限足开盘全时精确。
 - [四个活动鞍面和两个球面交脚](results/R940-strong-saddle-crossings-and-a-round-polar-patch-on-the-whole-common-mirror-grid.md)。同一完整开网内K分别−6.76和1，保留六条轴轨；两种输入分别保全域.00346和精确面积形式。
 - [负K与柱面的精确连接](results/R940-attaching-a-prescribed-negative-curvature-profile-to-a-cylinder-without-a-positive-lower-curvature.md)。q降至零时以M=q m除去速度重合处的奇性，统一宽度保留全帽严格余量。
 - [全域同面积和完整三镜开网](results/R940-a-vertical-area-correction-with-the-three-mirror-arcs-fixed-on-the-eleven-change-quartics.md)。十一补垂向位移<.000270765，管≥.298647，材>.300145D且同刻像正，八盘待解剪切。

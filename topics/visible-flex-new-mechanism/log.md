@@ -246,3 +246,4 @@
 - 2026-12-14 22:54:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 D D233固定实际中姿H₀/H₁改取完整双尺度真实位置，所有角径格与全部钟链独核。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
 
 2026-12-14 Astra-new-mechanism-4fe8b2c7-20261202：新增真实whole-cap桶形改造，a=.001/b=.0005、v.10→.40开启，保持原负腰与严格旋转极盘，覆盖整个原平帽以检查单负带符号图。已推六喷/实际Gauss与管门脚本；未借局部正极证明为该新输入背书。
+- 2026-12-14 22:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [真动六盘与任意有限材足](results/R940-exact-material-disks-at-prescribed-labels-without-losing-a-strict-global-metric-budget.md)。74.7482 ppm真物保两宏、全管≥.298671且四鞍、两极开盘全时精确，另原93 ppm固定H保锚兼可在任有限足开盘精确。盘宽不作精化依据。
