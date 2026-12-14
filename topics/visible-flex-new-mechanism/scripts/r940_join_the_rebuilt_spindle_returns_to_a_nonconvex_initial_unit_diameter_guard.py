@@ -38,7 +38,7 @@ def prices(boxes, radius=R, fixed_cross=False, anisotropy=0.):
     errp = .51*dt+1.61*dv+1.01*daz+HEIGHT_ERROR+EPS
     q = -.26+.1952*t
     if fixed_cross:
-        q = cx-wx-disk+.40
+        q = np.minimum(cx-wx-disk+.40,-.231+.17*t)
     slope = .29*t
     top = .57-.225*t
     side_margin = old_px-q-slope*old_pz-(1.29*errp+(.1952+.29*1.03)*dt+EPS)

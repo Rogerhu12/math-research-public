@@ -1,0 +1,38 @@
+name: Check the full fixed-radius positive return in the ellipsoidal closing
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_keep_the_positive_torus_spine_radius_fixed_on_the_whole_anisotropic_spindle_receiver.py'
+      - '.github/workflows/astra-spindle-fixed-positive-cap.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cap:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {x: 1.0, z: 0, radius: .202, stretch: .0002}
+          - {x: .8, z: .5999, radius: .204, stretch: .001}
+          - {x: .7, z: .7, radius: .204, stretch: .001}
+          - {x: .6, z: .7999, radius: .202, stretch: .001}
+          - {x: .3, z: .9, radius: .204, stretch: .001}
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip install -q numpy scipy
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_keep_the_positive_torus_spine_radius_fixed_on_the_whole_anisotropic_spindle_receiver.py
+        env:
+          X_FRACTION: ${{ matrix.x }}
+          Z_FRACTION: ${{ matrix.z }}
+          RADIUS: ${{ matrix.radius }}
+          STRETCH: ${{ matrix.stretch }}
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: fixed-positive-spine-${{ matrix.x }}
+          path: fixed-torus-spine-full.json
