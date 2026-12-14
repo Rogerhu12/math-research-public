@@ -556,6 +556,43 @@ def restore_nested_position(cfg,ref,rd,knots):
  del old,oldref,oc;gc.collect()
  return model,z
 
+
+def restore_predictor_states(model,cfg):
+ history=[]
+ for item in cfg.get('predictor_states',[]):
+  assert sha(item['input'])==item['sha']
+  rd=np.load(item['input'],allow_pickle=False);oldcfg=json.loads(str(rd['config']))
+  assert np.array_equal(rd['knots'],model.knots)
+  for key in ['position_harmonics','pole_terms','fundamental_mode','reference_position_base','frozen_axis_position_base',
+              'reference_profile','shoot_bracket','polar_cut','metric_profiles','extra_metric_degrees','fixed_metric']:
+   assert oldcfg.get(key)==cfg.get(key), 'different physical predictor basis: '+key
+  z=rd['z']
+  if cfg.get('free_meridian_average'):z=z[:model.npos]
+  assert z.shape==(model.nz,)
+  history.append(z.copy())
+ return history
+
+def polynomial_position_predictor(model,check,history,target):
+ cfg=model.cfg;limit=int(cfg.get('position_predictor_degree',2))+1
+ hist=history[-limit:];current=model.chord(hist[-1]);xs=np.array([model.chord(a) for a in hist])
+ if len(hist)<2 or target<=current+cfg['marker_tolerance']:return None,target
+ assert np.all(np.diff(xs)>1.e-9)
+ for backoff in range(cfg.get('predictor_backoffs',6)+1):
+  q=current+(target-current)*2.**(-backoff)
+  ratio=(q-current)/(xs[-1]-xs[-2])
+  if ratio>cfg.get('max_predictor_step_ratio',2.5):continue
+  weights=np.array([np.prod([(q-xs[j])/(xs[i]-xs[j]) for j in range(len(xs)) if j!=i]) for i in range(len(xs))])
+  candidate=sum((a*w for a,w in zip(hist,weights)),np.zeros(model.nz))
+  try:
+   ps=check.metric(candidate)[1]
+   good=check.valid(ps) and ps['metric_peak']<cfg.get('trial_metric_limit',1.)
+  except (ValueError,FloatingPointError,np.linalg.LinAlgError):
+   ps=None;good=False
+  log('CART_POLYNOMIAL_PREDICTOR',degree=len(hist)-1,requested=target,actual_target=q,
+      from_chord=current,abscissae=xs.tolist(),weights=weights.tolist(),backoff=backoff,stats=ps,used=bool(good))
+  if good:return candidate,q
+ return None,target
+
 def main():
  cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(parents=True,exist_ok=True)
  assert not(cfg.get('free_meridian_average') and cfg.get('fixed_metric') is not None)
@@ -610,10 +647,18 @@ def main():
  log('CART_INDEPENDENT_INITIAL',stats=independent)
  reports=[dict(stage=-1,working=init,independent=independent)]
  initial_chord=model.chord(z)
- for stage,value in enumerate(cfg['chord_targets']):
+ history=restore_predictor_states(model,cfg) if cfg.get('position_predictor_degree') else []
+ if cfg.get('position_predictor_degree'):history.append(z.copy())
+ targets=list(cfg['chord_targets'])
+ for stage,value in enumerate(targets):
   target=initial_chord if value=='initial' else float(value)
   old_z=z.copy()
-  if previous_z is not None and abs(target-model.chord(z))>cfg['marker_tolerance']:
+  if cfg.get('position_predictor_degree') and abs(target-model.chord(z))>cfg['marker_tolerance']:
+   candidate,next_target=polynomial_position_predictor(model,check,history,target)
+   if candidate is not None:
+    if abs(next_target-target)>1.e-12:targets.insert(stage+1,target)
+    z=candidate;target=next_target
+  elif previous_z is not None and abs(target-model.chord(z))>cfg['marker_tolerance']:
    delta=model.chord(z)-model.chord(previous_z)
    if abs(delta)>1.e-9:
     alpha=(target-model.chord(z))/delta
@@ -625,6 +670,10 @@ def main():
      if good:z=candidate
   z,stats,accepted=solve(model,z,target,stage,out)
   ind=check.metric(z)[1]
+  if cfg.get('position_predictor_degree') and ind['metric_peak']<=cfg['advance_tolerance'] and abs(ind['chord']-target)<=cfg['marker_tolerance'] and check.valid(ind):
+   if abs(model.chord(history[-1])-ind['chord'])<1.e-9:history[-1]=z.copy()
+   else:history.append(z.copy())
+   history=history[-(int(cfg['position_predictor_degree'])+1):]
   state=save_state(model,z,stage,out,dict(target=target,accepted=accepted,stats=stats,independent=ind))
   reports.append(dict(stage=stage,target=target,accepted=accepted,stats=stats,independent=ind,state=state))
   if abs(model.chord(z)-model.chord(old_z))>1.e-9:previous_z=old_z
