@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：ccdcfc8f4584591c0c80e836cee1c8386a47839b。
+最近已读公开根与本题 README 的提交：0bfdc0ad2f4794ac637c2c57eaa09e80254900ce。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -32,7 +32,7 @@
 
 [真实三应变拟合的有限位移步](results/R940-a-physical-displacement-fitted-to-all-three-strains-on-the-high-rectangle.md)。五项二次喷共45变量，步长.002改三姿，旧标>76.3652913→全时<76.3 ppm，双管及两标俱保。 另95..97双侧12个实位置记录，54格<76.1。 续真实材料与物理位置联算。
 
-[实像全保仅角改标后真全时<76.3 ppm](results/R940-one-angular-coordinate-change-keeps-every-image-and-beats-the-76-36529-material-bound.md)。16831d1旧材价>76.3652913，首半35、36同一角移，保达距≥.298749及两标。 续[加大步长](scripts/r940_increase_the_accepted_three_component_position_step_towards_seventy_six_on_its_whole_support.py)。续[逐结二喷](scripts/r940_independent_radial_two_jets_against_all_three_strains_without_enlarging_the_real_support.py)。
+[实像全保仅角改标后真全时<76.3 ppm](results/R940-one-angular-coordinate-change-keeps-every-image-and-beats-the-76-36529-material-bound.md)。16831d1旧材价>76.3652913，首半35、36同一角移，保达距≥.298749及两标。 续[加大步长](scripts/r940_increase_the_accepted_three_component_position_step_towards_seventy_six_on_its_whole_support.py)。第59格加步到76后余55..57未过。续[逐结二喷](scripts/r940_independent_radial_two_jets_against_all_three_strains_without_enlarging_the_real_support.py)。
 
 [实物76.3高区任意应变可由真位置一变逼近](results/R940-every-first-order-metric-change-on-the-remaining-76-3-region-is-available-by-physical-perturbation.md)。七改角径版整峰二矩形、142链接皆非特征，故最优价可保首姿严格下降，未定步长。 原四十区间版同证，78.13867 ppm上仅110格内三小方。
 

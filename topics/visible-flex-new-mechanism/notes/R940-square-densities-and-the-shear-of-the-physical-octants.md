@@ -572,3 +572,20 @@ The peak among the omitted poses occurs at $v=.0531619,\phi=.3752457891787809$. 
 | Archive 16757225569 | c89d1851d146edca474a2ca0d66f5bf23ecd7ef757d33d826fd17e2cb1c7844a |
 | all-times.npz | 5a037bf487232f6568c56db2b4f056385299cbb68d6f64b441579e033275cd95 |
 | Table | 9889255a73f61d51660913079ba4d49000da97fe94235c13bb3c2a7b357e46e3 |
+
+## Raising the forty-five-variable physical step moves the unresolved pairs
+
+[Source](../scripts/r940_increase_the_accepted_three_component_position_step_towards_seventy_six_on_its_whole_support.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/62380ce212d1a2c1f843a832b71aefe7cd24c241/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 62380ce212d1a2c1f843a832b71aefe7cd24c241, [run 49300073498](https://github.com/Rogerhu12/math-research-public/actions/runs/49300073498), job 151689742509. Apply the [same three-strain fit](../results/R940-a-physical-displacement-fitted-to-all-three-strains-on-the-high-rectangle.md) and the same integer rounding to eight larger steps. The central pair $(59,76)$ passes 76 ppm for every step. Each complete 54-pair sweep passed all geometry checks on 9332 leaves. The metric check at 76 ppm remained inconclusive in three or more pairs on every trial. In the first five trials these were precisely the pairs $(55,76),(56,76),(57,76)$. A center-only line search would have accepted all eight trials. Retain the earlier full-motion bound.
+
+| Step | Unresolved pairs | Position records SHA-256 | Support SHA-256 |
+|---:|---:|---|---|
+| 0.0065 | 3 | 4f40ac2bff45987321b277762f893105f514edf4d3f22a9a8a8a43e60a5532eb | 3349bf5b28a3de4bc5cb218ffcb5cd6f304662a61de6df8b49799fa9b7c41945 |
+| 0.008 | 3 | 131551d6f10662a64a1c0fb8c767e53f3b9369659d7452672ea37c080e1c8771 | 447186943e0fb0e919d8959e1df96dbd2fa7b602707a0cb55bd22095fbc7ad92 |
+| 0.0055 | 3 | 00d24ecb2aaa9ee66462e75f984c86fba9712a3e4f419f26ae170e0373110935 | 6c52a2603721c9fce66731bf0789aaa0296fd8ee11e9d4b5bd846431be74f026 |
+| 0.005 | 3 | 17145e23d9f5380267466e7fd29aa657ca68a1cdb8abd4dfeae4b65c76f3cdb3 | f16033eb30228e017d55c344c2d202904c78d7e72c395bbcf863ebab096c7d6b |
+| 0.009 | 3 | 1ff35d5755e1d35f1046b15c3ed5196605658f61573919bfe738820fb1793173 | 57e162a8e97ebfd04a1d9448115c15bc07e46eb45d19dbbb156a2c5c44070765 |
+| 0.011 | 6 | a09a742a15d17ac9597040c462f5029530e9453471eb6a0b12ca801f5237bd2d | ab82c308a3629d40d1d6c27e74b9346b6936cfe891405ad4570b6951df7944e2 |
+| 0.013 | 8 | 032b11186f935ac66bc7826a4e973f778142a7db488e3c176f0eff60cd8b2363 | ae2593d906b137b9ed9c459aa314ab3cd49cb218c4e4f81426ef144d8735a434 |
+| 0.017 | 12 | c9885e11db26c10744fd4e68fbfa1f22f3352a8dee1a9932646ac14073d18f28 | 540fe09345838cdd58401362e539d78ffe7c0d99a40050caca4eb155d5776f89 |
+
+Archive 16757049329 SHA-256 24d973bf49c4ef389337a5696920465fb0acf78b43bd3fbb3d313c6589601732 contains the last trial. The source produces the listed digests before replacing the files at the next trial.
