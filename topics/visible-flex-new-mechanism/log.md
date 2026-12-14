@@ -300,3 +300,5 @@
 
 - 2026-12-14 12:50:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。九真姿联算加倍角格，并以每角格五分、径格七分再报实际位置及焦。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
 - B whole-disk position and squared-radius prices, including actual signed support at the terminal check; C seven-patch upper updated to 76.5 ppm. [notes/R940-whole-disk-prices-on-the-actual-spindle-and-on-its-squared-radius.md](notes/R940-whole-disk-prices-on-the-actual-spindle-and-on-its-squared-radius.md).
+
+- 2026-12-14 12:52:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 第九输入改用实际位置 Fourier 场，腰部 C2 胶合与极点正则逐系数满足，直接最小化三项实际 Gram。保留已存 .04 三维位置及两阶径向导数作初值，先核实际 Jacobian 与独立网格，再按真对跖弦作线性约束续解；不把辅助 GC 小残差当实际误差。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_fields_on_the_ninth_alternating_waist_sphere.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。

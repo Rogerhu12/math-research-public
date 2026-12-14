@@ -4,14 +4,12 @@
  "radial_intervals": 112,
  "pole_intervals": 41,
  "pole_terms": 10,
- "harmonics": 48,
- "angles": 129,
+ "harmonics": 28,
+ "angles": 65,
  "offsets": [
   0,
-  0.173,
-  0.5,
-  0.827,
-  0.999
+  0.2113248654051871,
+  0.7886751345948129
  ],
  "check_offsets": [
   0.073,
@@ -20,40 +18,24 @@
   0.713,
   0.933
  ],
- "check_angles": 225,
- "check_pole": 101,
- "amplitudes": [
-  0.034,
-  0.036,
-  0.038,
-  0.04,
-  0.043,
-  0.047,
-  0.052,
-  0.06,
-  0.08,
-  0.11,
-  0.15,
-  0.2,
-  0.26,
-  0.34
- ],
- "iterations": 14,
- "damping": 1e-8,
- "tolerance": 2e-8,
- "advance_tolerance": 0.000005,
+ "check_angles": 193,
+ "check_pole": 81,
+ "iterations": 16,
+ "damping": 1e-7,
+ "tolerance": 2e-9,
+ "advance_tolerance": 9e-7,
  "curvature_soft": 4.4,
  "curvature_ceiling": 4.75,
  "curvature_weight": 0.0002,
  "regularization": [
   0
  ],
- "recovery_angles": 113,
+ "recovery_angles": 129,
  "recovery_pole": 51,
  "recovery_radial": 501,
  "ode_rtol": 1e-11,
  "ode_atol": 1e-13,
- "purpose": "Continue from the complete analytic-profile .032 sphere, whose actual relative Gram error is .005492 ppm, at .034 and larger amplitudes. Keep all 48 harmonics and all three analytic metric controls. Use shorter stages with the same advance residual gate and every physical recovery; if a stage remains unfinished, preserve it for the next block.",
+ "purpose": "Fit the saved actual ninth-input Cartesian positions and first two radial jets, including the true C2 waist correction. Then minimize all three actual Gram components with exact Fourier waist reflection and regular polar powers built into the position basis. Keep the actual antipodal half-chord difference linear and fixed in each stage. Independent grids and physical curvature are required; no Gauss-Codazzi auxiliary residual or all-time certificate is substituted.",
  "ramp_knots": 17,
  "canonical_fit": true,
  "mean_profile_gauge": false,
@@ -78,7 +60,6 @@
   0.090968854721
  ],
  "polar_cut": 0.12,
- "spectrum": false,
  "full_shape": true,
  "metric_profile_family": true,
  "metric_profiles": [
@@ -168,23 +149,45 @@
   0.962,
   0.965
  ],
- "partial_metric": {
-  "parameters": [
-   null,
-   null,
-   null
-  ],
-  "h2": 0
- },
- "rational_gauss": true,
- "restore": {
-  "input": "inputs/gc-state-01.npz",
-  "sha": "90d70192e38cc6b4d2ce96cb92108a8a2736197984355996a7732a716efdb9e5"
- },
  "normal_solver": "cholmod",
- "dynamic_axis_base": true,
- "normal_rebuild_every": 6,
+ "dynamic_free_axis": true,
  "max_seconds": 2400,
- "expect_linear_kernel": true,
- "belt_metric_polynomials": true
+ "fundamental_mode": 2,
+ "extra_metric_degrees": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "position_harmonics": 28,
+ "chord_targets": [
+  "initial",
+  0.071,
+  0.072,
+  0.074,
+  0.077,
+  0.081,
+  0.09,
+  0.11,
+  0.14,
+  0.18,
+  0.24,
+  0.32,
+  0.42,
+  0.55,
+  0.68,
+  0.82
+ ],
+ "marker_x": 0.69,
+ "marker_tolerance": 1e-8,
+ "physical_regularization": 1e-8,
+ "focus_ceiling": 0.985,
+ "fit_first_weight": 0.02,
+ "fit_second_weight": 0.0002,
+ "seed_state": "inputs/gc-state-00.npz",
+ "seed_state_sha": "262f5ca5b8449ac5f648ba8b64536ee1b3aac27687397618f7283c25e2d246d0",
+ "seed_positions": "inputs/gc-positions-00.npz",
+ "seed_positions_sha": "146d101df086f1cb55c7850fc0d063ca2173bbbfad9d0187c452872a42f1b724"
 }
