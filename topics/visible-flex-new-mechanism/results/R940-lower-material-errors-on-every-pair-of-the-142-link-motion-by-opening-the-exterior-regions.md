@@ -242,3 +242,44 @@ The archive contains global-vertices and global-support JSON files indexed by co
 The same field space is used with integer scale $10^{-12}$ and the old positions retained. The search uses 24 temporal subdivisions of each link, a $21\times81$ grid per spatial pair, a target of 74.79 ppm and up to 30 rounds. Certification afterward uses the full time and spatial intervals. For each of the 118 pairs the two principal curvature signs at $.298749$ and the movement bound of $.00014$ pass with all original and new updates present. The check used 27526 leaves and the metric verifier used 302 boxes. Of the 118 pairs, 50 pass at 74.5 and 68 at 75. Both new outer boundaries have zero two-jets.
 
 The extra endpoint bound is below $2.555\cdot10^{-9}$, hence the accumulated endpoint displacement from the base stays below $1.363\cdot10^{-7}$. The full transfer gives $D_0<2.98646028$, reach at least $.298749$, unchanged signed axial positions and $\delta_{\rm mat}>.30018D_0$ with positive image distance at the same time by the preceding argument. The same smooth comparison procedure on this new motion now covers 12221 of 12240 pairs strictly below 75 ppm. The remaining 19 pairs are all in the previously unchanged 475-pair component. The whole-sphere bound for this motion remains 75.75 ppm.
+
+## A strict whole-motion bound of 75.25 ppm after both nested changes
+
+[Script](../scripts/r940_nested_position_changes_on_every_remaining_pair_after_the_full_1034_pair_reconstruction.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/feb353110490a66dbfcd05afa0cfa0b5c45461a1/.github/workflows/angular-projection-at-seventeen-spheres.yml) at feb353110490a66dbfcd05afa0cfa0b5c45461a1, [run 49341871213](https://github.com/Rogerhu12/math-research-public/actions/runs/49341871213). Restore all four archives of the 1034-pair computation, including component 4252. Among those 475 pairs, the 19 previously not verified at 75 ppm generate 195 by the same two-pair enlargement. Their union is disjoint from the 118-pair union of the preceding section, by direct comparison of the reported component lists. Thus the two new changes can be applied simultaneously. Their fields vanish through two derivatives at all exterior boundaries. Both new rounds are evaluated over the same older positions wherever present.
+
+| Part | Job | Archive | Component | Pairs | Columns | Nonzero vertex records | ppm |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 151839100968 | 16791295931 | 4766 | 120 | 1692 | 53 | 75.25 |
+| 1 | 151839101039 | 16786400477 | 7515 | 25 | 324 | 8 | 75 |
+| 2 | 151839100264 | 16786056121 | 9356 | 25 | 324 | 28 | 75 |
+| 0 | 151839100968 | 16791295931 | 9968 | 25 | 324 | 26 | 75 |
+
+The archive contains global-vertices and global-support JSON files indexed by component. The recap indexed by worker part lists their individual SHA-256 values.
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16791295931 | f5451fed1353f94bbd53f1361b76f16eb619a4b9cb84a1f1302d9d1314881bcc |
+| global-recap-0.json | 2a4356244e4536fc9a89e1371cfd93e0606ce178d4d1da98ac0fae291f1c773a |
+| Archive 16786400477 | 729a52f2a406551520c5b20b13a0efebe275c7e51d7229dd8028fc39959c7033 |
+| global-recap-1.json | fa7b7fe0fda26905404ba9157b8ae6444db7f5b2006560c13d9a23360e7ad25e |
+| Archive 16786056121 | fa15ec29fc1544e2fb235de6624ef177f0b71fc1eefd418e4c7c6f5209167fcf |
+| global-recap-2.json | 9099b119de9c64ee5a4b1fc1a58f3091f8ada32afe1ceab3fbfbb22e1c305f6b |
+
+Use the preceding 24-step, $21\times81$ spatial search with 30 rounds and integer units $10^{-12}$. The four new components have 115 nonzero side-vertex records in total. The subsequent full interval test gives 510 comparison boxes and 32708 leaves on those 195 pairs, with both signs of the curvature condition at $.298749$ and the movement bound of $.00014$ throughout. It gives 73 pairs below 74.5 ppm, another 118 below 75, three below 75.1 and the last one below 75.25.
+
+The additional endpoint displacement is below $2.727\cdot10^{-8}$. Since the two latest updates are disjoint in the interiors, only the larger of their endpoint bounds needs to be added to $1.337\cdot10^{-7}$. The accumulated bound from the base is below $1.610\cdot10^{-7}$ and therefore $D_0<2.98646033$. Neither of the two latest supports touches the axis labels. With the preceding displacement transfer and axial critical-value argument, the new movie satisfies
+$$
+     \operatorname{reach}(Y_t)\ge .298749,\qquad
+     \delta_{\rm mat}>.30018D_0,\qquad \delta_{\rm E}>0
+$$
+with the reach condition throughout and the two displacement conditions at one common time. In particular $.896484760639-.0000005>.30018(2.98646033)$.
+
+On the remaining pairs use the preceding certificates for their unchanged positions. Choosing one smooth comparison as above, the resulting simultaneous counts for the **whole sphere over the full motion** are
+
+| Strict bound in ppm | Pairs at or below this test level |
+|---:|---:|
+|75|12236|
+|75.1|12239|
+|75.25|12240|
+
+The four pairs left above the first test level are $(55,76),(56,76),(57,76),(64,76)$, and only $(57,76)$ needs the largest bound. These are verification levels, not lower bounds on the errors. The resulting strict **75.25 ppm** estimate pertains to this new material history. The focal and lower-bound witnesses of the 453-pair movie are not used to assert lower bounds on this one.
