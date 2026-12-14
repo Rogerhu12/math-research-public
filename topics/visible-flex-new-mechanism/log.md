@@ -194,3 +194,5 @@
 - 2026-12-14 18:33:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [短弦增长与大位窗](results/R940-a-short-chord-growth-bound-and-a-425-millionths-position-window-through-the-whole-motion.md)。距106基面全时≤.000425、主率半径≥.29866即真管；初≤.000070且保三镜则两宏量同刻。另全时统一.000175配.299。 续全域位置和曲率。
 
 - 2026-12-14 18:35:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 从已有宏首姿的真腰弧长出发，积分两套实际空间位置的法向测地及Jacobi方程；先对照六喷，记录角样条位置插值误差，追到首焦或v=.97。此新圆族不保持旧v纬圈，开始检验宏静母下一入口。新增工作流 .github/workflows/macro-waist-normal-geodesics.yml，只读取已核哈希的临时首姿档。
+
+- 2026-12-14 18:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新联压](scripts/r940_locate_the_remaining_physical_focal_constraints_in_the_quartic_motion_with_eleven_changed_areas.py)。新位窗和首径后，在74.75运动重建原始位移总价和全真焦点地图，检验能否放开下一轮真实位置的活动曲率约束。
