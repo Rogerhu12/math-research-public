@@ -348,3 +348,5 @@
 
 - 2026-12-14 09:42:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。全域重验四十区间实物焦半径.29895与真实初径<2.98646、全时像半径<2，瞄准保管三次空间形变盒。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
 B · 两张实余盘独立边界价 .119649→.035333，法管超限；固定圆角后 .119864→.114093。见[三姿整盘拟合](notes/R940-full-clamped-complement-fits-on-the-three-actual-spindle-boundary-traces.md)及两次原生运行。
+
+- 2026-12-14 09:46:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。对原143姿及各自交换像逐点先消去任意法向幅，再求3变量共同度量及法率正交应力，以检验缺少切向输入的位置。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
