@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：05e495de609ed10d57f37c4726b1f66b257a6d63
+最近读过的提交：482da6646eaf06ec89151eaa05f22a3bbecbf44d
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -56,3 +56,7 @@ R3776、3780 已证明固定定标一动机必须容纳两个原有理点方向�
 ### R3498：A prime-to-p cover of the rank-two twist and unit-intersecting cusp loops in its old Jacobian factor in every prescribed angular bin
 
 真正 Hecke 和映射给秩二扭的素于 p 次覆盖及通常群整分裂传递；同一旧直因子的每个指定角箱有真实单位交圈，全和抵消仍待控制。[完整证明](results/R3498-a-prime-to-p-cover-of-the-rank-two-twist-and-unit-intersecting-cusp-loops-in-its-old-jacobian-factor-in-every-prescribed-angular-bin.md)。
+
+### R3502：One absolute cycle at full level and all its cyclic quotient maps recover the entire original cusp row on the old elliptic curve
+
+满标架的一条真绝对圈经全部循环商恢复原尖点行的全部加法平移；原固定线投影仍只读 H_q。[完整证明](results/R3502-one-absolute-cycle-at-full-level-and-all-its-cyclic-quotient-maps-recover-the-entire-original-cusp-row-on-the-old-elliptic-curve.md)。
