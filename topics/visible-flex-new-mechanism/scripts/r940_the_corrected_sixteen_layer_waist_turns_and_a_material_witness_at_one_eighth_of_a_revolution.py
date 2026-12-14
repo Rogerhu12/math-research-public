@@ -1,5 +1,5 @@
 """Enclose the tangent and the turn of every corrected sixteen-layer waist.
-No time coordinate or interpolation is used in this input check.
+Use exact input mirrors and the reflected material tangent in each interval.
 """
 import static_gram as g
 from static_gram import A,pi,unit,operators,exact,ctx,bycontrol
