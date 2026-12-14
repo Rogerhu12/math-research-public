@@ -1,0 +1,36 @@
+name: Fit the entire returning disk with the actual marked waist viewed from its moving origin
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_center_the_actual_arclength_spindle_waist_at_its_two_fixed_material_rays_and_fit_the_remaining_closed_disk.py'
+      - '.github/workflows/astra-spindle-fixed-hard-rays.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {tag: full, hard: 1.025, pin: 0, nv: 85, ns: 121, m: 7, n: 8}
+          - {tag: widecap, hard: .64, pin: 0, nv: 85, ns: 121, m: 7, n: 8}
+          - {tag: pinned, hard: .64, pin: 1, nv: 85, ns: 121, m: 7, n: 8}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip install -q numpy scipy
+      - run: python -m pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_center_the_actual_arclength_spindle_waist_at_its_two_fixed_material_rays_and_fit_the_remaining_closed_disk.py --ns ${{ matrix.ns }} --nv ${{ matrix.nv }} --radial ${{ matrix.m }} --angle ${{ matrix.n }} --hard ${{ matrix.hard }} --steps 25 --pin ${{ matrix.pin }}
+        env:
+          OPENBLAS_NUM_THREADS: 1
+          OMP_NUM_THREADS: 2
+      - uses: actions/upload-artifact@v4
+        with:
+          name: spindle-fixed-rays-${{ matrix.tag }}
+          path: |
+            radial-normal-equations.npz
+            radial-normal-equations.json
