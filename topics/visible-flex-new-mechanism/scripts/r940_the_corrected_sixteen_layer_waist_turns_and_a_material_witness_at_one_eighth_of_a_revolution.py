@@ -61,30 +61,29 @@ def jet(j,u,v):
  return X,Y
 
 records=[]
-for k in range(3):
- counts=[0,0,0,0,0]
- lo=[1.e30]*4
- def prove(u,v,level):
-  (a,b),(c,d)=jet(k,u,v)
-  (e,f),_=jet(k,1-v,1-u)
-  dot=-a*f-b*e
-  yes=(a<A('.01') and b>A('-.01') and b-a>A('.8') and
-       (u>=F(1,16) or b>A('.7')) and (v<=F(15,16) or a<A('-.7')))
-  if level<10 and ((not yes) or not dot>0):
-   m=(u+v)/2
-   prove(u,m,level+1);prove(m,v,level+1);return
-  counts[0]+=1
-  if not yes:counts[2]+=1
-  if not dot>0:counts[3]+=1
-  counts[4]=max(counts[4],level)
-  for i,s in enumerate([b-a,-a,b,dot]):lo[i]=min(lo[i],float(s.lower()))
- for u,v in zip(cuts,cuts[1:]):prove(u,v,0)
- z=jet(k,F(1,2),F(1,2))[0]
- cos=-2*z[0]*z[1]/(z[0]**2+z[1]**2)
- line=dict(id=[0,9,18][k],minimum=lo,counts=counts,cos=str(cos))
- report("REPORT",**line);records.append(line)
- assert max(counts[1:4])==0
- if k==0:assert cos<A('.40')
+S=A(0);hit=-1;post=A(100);start=A(100);dot=A(100);dmin=A(100);dmax=A(-100);anchor=A(100)
+for j,(u,v) in enumerate(zip(cuts,cuts[1:])):
+ T=[jet(k,u,v)[0] for k in range(3)]
+ U=[jet(k,1-v,1-u)[0] for k in range(2)]
+ T.extend([(-b,-a) for a,b in reversed(U)])
+ for i,(a,b) in enumerate(T):
+  for c,d in T[:i]:
+   z=a*c+b*d
+   if z.lower()<dot:dot=z.lower()
+  if b-a<dmin or (b-a).lower()<dmin:dmin=(b-a).lower()
+  if a.upper()>dmax:dmax=a.upper()
+  if -b.upper()>dmax or (-b).upper()>dmax:dmax=(-b).upper()
+ m=min(b.lower() for _,b in T)
+ if hit<0:
+  if m<start:start=m
+ else:
+  if m<post:post=m
+ S+=pi/2*frac(v-u)*m
+ if hit<0 and S>A('.307'):
+  hit=j;anchor=S
+ if hit>=0 and S.lower()<anchor.lower():anchor=S
+line=dict(first=hit,before=str(start),after=str(post),lower=str(anchor),end=str(S),min_dot=str(dot),min_proj=str(dmin),max_neg=str(dmax))
+report("REPORT",**line);records.append(line)
 out=json.dumps(records).encode()
 Path('waist-signs.json').write_bytes(out)
 report("HASH",sha=hashlib.sha256(out).hexdigest(),count=len(cuts)-1)
