@@ -91,7 +91,14 @@ jobs:
           done
           echo 'c168caba227f200220fc5cb3cc040e82aa954fb429f6a9d51b81d0e04deae227  moving.zip' | sha256sum -c -
           unzip moving.zip 'link-*.npz'
-      - name: Solve the material conformal differential on the original movie
+          for delay in 0 75 180 450 960 1800; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16708396902/zip" > final.zip; then break; fi
+          done
+          echo 'a2440d8bd93ca6e7818bad8abedd9cbff2cf227f11d6994a279b1130f371359e  final.zip' | sha256sum -c -
+          unzip -p final.zip 'frozen-3.npz' > frozen-3.npz
+          echo 'bcaa15e947c3c9d971597db028ccf8fd18442606d0f1367bc5cf9b232e074784  frozen-3.npz' | sha256sum -c -
+      - name: Adjust the actual linear segments against the unchanged central sphere
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
