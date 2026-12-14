@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3947（Exact finite-place cancellation against the genuine rank-zero reference in the truncated determinantal content of the original elliptic moment matrix）**。原矩阵与真正秩零参考的截断行列式系数 content 商在全部有限处精确消去共同因子，宏观普通素的余量准确为原非单位条件乘二倍真块秩。[完整证明](results/R3947-exact-finite-place-cancellation-against-the-genuine-rank-zero-reference-in-the-truncated-determinantal-content-of-the-original-elliptic-moment-matrix.md)。
+
 - **R3943（The exact Cauchy block rank of one original elliptic moment matrix at all macroscopic ordinary primes and a divisibility constant of twenty-four log two）**。同一原矩阵在宏观普通素数处有精确 Cauchy 块秩及 24log2 的二次坏素预算；所需严格高度界必须用于未填充行列式的非零子列。[完整证明](results/R3943-the-exact-cauchy-block-rank-of-one-original-elliptic-moment-matrix-at-all-macroscopic-ordinary-primes-and-a-divisibility-constant-of-twenty-four-log-two.md)。
 
 - **R3939（A quadratic prime divisibility budget with leading constant three for one Hankel series retaining every pole of the original elliptic source）**。保留原椭圆源全部复极的一条有理级数给二次整除预算；证明中区分原行列式的非零子列与本身已有更大整除量的人工正项。[完整证明](results/R3939-a-quadratic-prime-divisibility-budget-with-leading-constant-three-for-one-hankel-series-retaining-every-pole-of-the-original-elliptic-source.md)。

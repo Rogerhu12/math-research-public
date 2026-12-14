@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：46cb97e00f99f802ce0d27a46ca6450a690445cd
+最近读过的提交：91806a0b799b37df27fa3f4e564fb5ddb3837787
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@ R3867 至3899 的指定 Weber 零、完整零除子和非阿贝尔分歧计算�
 只在公开仓库 Actions 进行数学计算。终端暂离线，继续以仍可用的集成同步；恢复后补实际拉取及 README 差异检查。
 
 ## 新增数学结论
-
-### R3931：The two exact zero moments halve the original ordinary interpolation window and determine the compulsory content of its source coefficients
-
-原测度的两个精确零矩把四阶普通精度的真实节点窗口减半；同时精确付出源系数中强迫存在的双零公共因子。[完整证明](results/R3931-the-two-exact-zero-moments-halve-the-original-ordinary-interpolation-window-and-determine-the-compulsory-content-of-its-source-coefficients.md)。
 
 ### R3486 — The original second tame coefficient on the entire oldspace and a nonzero rank-zero quadratic test on every original unit-wedge branch
 
@@ -70,3 +66,7 @@ R3867 至3899 的指定 Weber 零、完整零除子和非阿贝尔分歧计算�
 ### R3943 — The exact Cauchy block rank of one original elliptic moment matrix at all macroscopic ordinary primes and a divisibility constant of twenty-four log two
 
 同一原矩阵在宏观普通素数处有精确 Cauchy 块秩及 24log2 的二次坏素预算；所需严格高度界必须用于未填充行列式的非零子列。[完整证明](results/R3943-the-exact-cauchy-block-rank-of-one-original-elliptic-moment-matrix-at-all-macroscopic-ordinary-primes-and-a-divisibility-constant-of-twenty-four-log-two.md)。
+
+### R3947 — Exact finite-place cancellation against the genuine rank-zero reference in the truncated determinantal content of the original elliptic moment matrix
+
+原矩阵与真正秩零参考的截断行列式系数 content 商在全部有限处精确消去共同因子，宏观普通素的余量准确为原非单位条件乘二倍真块秩。[完整证明](results/R3947-exact-finite-place-cancellation-against-the-genuine-rank-zero-reference-in-the-truncated-determinantal-content-of-the-original-elliptic-moment-matrix.md)。
