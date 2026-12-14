@@ -241,3 +241,5 @@
 - [R3437](results/R3437-three-accurate-arcs-and-the-central-radial-correction.md) 中央实际径向修正与三条准确弧兼容，统一R2698度量，准确弧合计半距降>.10881031，保R3397整程真降。
 
 - [R3441](results/R3441-an-accurate-prefix-of-the-eleventh-sextic.md) 实际x^6肩部修正使第十一弧前5/16闭段<.01 ppb，三条准确弧合计半距降>.10895902；余弧<.121，接合<.66。
+
+- [R3417](results/R3417-an-accurate-arc-starting-at-the-reference-map.md) 新增从不变初面出发的闭八次弧全域<.01 ppb，接回同一运动；四条准确区间合计半距降>.10911529。
