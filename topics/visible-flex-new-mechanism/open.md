@@ -36,6 +36,8 @@
 
 ## D cap　真位置改形与同一共同度量
 
+[面积约束定中球](results/R940-a-fixed-middle-problem-whose-only-remaining-obstruction-to-arbitrarily-small-strain-is-loss-of-geometric-slack.md)。有宏厚多项式起点，固定此中球及度量、全时面积元不减的多项式类若误差下确界正，则每条趋优列的几何最小余量趋零。未证趋优列可保统一余量。
+
 [保面积下界及上谱的同一热流](results/R940-a-single-tensor-heat-flow-preserves-the-area-floor-and-upper-speed-up-to-linear-time.md)。两项损失均为时间一阶，平面放大极限只要末片有面积下触和最高上伸长即全局仿射，允许两触异地。
 
 [小尺度双向压缩](results/R940-a-positive-floor-with-geometric-slack-forces-full-planar-lower-similarities-at-every-selected-scale.md)。去三镜定中球正底若几何余量统一，则各选定尺度必见原姿全平面最小相似，局部一致且导数强L²收敛。随机条带线平均无需形算子连续模。

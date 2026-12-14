@@ -314,3 +314,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 16:31:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [保面积下界及上谱的同一热流](results/R940-a-single-tensor-heat-flow-preserves-the-area-floor-and-upper-speed-up-to-linear-time.md)。两项损失均为时间一阶，平面放大极限只要末片有面积下触和最高上伸长即全局仿射，允许两触异地。 续全域位置和曲率。
 
 - 2026-12-14 16:34:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。同一靶及实位四个三次链接系数五轮二分76.477→73.451，另实测峰73.450024落在55.78125，焦.298684双号余.004977以上。仍缺整空间。
+
+- 2026-12-14 16:36:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [面积约束定中球](results/R940-a-fixed-middle-problem-whose-only-remaining-obstruction-to-arbitrarily-small-strain-is-loss-of-geometric-slack.md)。有宏厚多项式起点，固定此中球及度量、全时面积元不减的多项式类若误差下确界正，则每条趋优列的几何最小余量趋零。未证趋优列可保统一余量。 续全域位置和曲率。
