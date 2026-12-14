@@ -433,3 +433,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 
 - 2026-12-14 12:07:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [逆材料指数映射四角实检](results/R940-four-inverse-material-jacobians-for-both-metric-signs-and-a-common-target.md)。共靶只测原标G和四个二阶矩阵即包实际改标两号；K≤11.21、材偏≤.0001、协变导≤.010、靶同参考时，原标.886 ppm足精确谱1 ppm。 续全域位置和曲率。
 - 全面前经线归一可在已成真负领后再做一次，首姿非凸，保全硬边二喷和两只极盘。整盘两项联立Gauss–Newton仍失焦，详见[整盘入口](results/R940-one-complete-meridian-and-congruent-polar-caps-on-the-spindle-return.md)。
+
+- 2026-12-14 12:07:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。加角端32半格的四阶势在720与960格有大落差，改用角结全入压。

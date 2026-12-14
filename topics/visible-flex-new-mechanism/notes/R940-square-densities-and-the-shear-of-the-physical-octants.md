@@ -245,3 +245,15 @@ The minimum sampled support stays above .05831, and the largest sampled actual p
 | Archive 16748790637 | cad8859dba5742f280a1e115032790fa0f1898f925237e8a0904206ab66d927a |
 | real-pressure.npz | 3e7ad1baaed872821cc11a66eede608ef6a3885f105cc9dcee586196610375aa |
 | Finer retests | a7efd362be47cf7c965fb31637e83cd9766b879c04cfee0637f4a64cd0d6d707 |
+
+## Refining both meridians at once
+
+[Program](../scripts/r940_refining_the_symmetric_shear_near_both_meridians_with_true_quartic_polar_decay.py) at 8c1a3338d2c3c04958953caac02143a466c36eb0, [run 49281507422](https://github.com/Rogerhu12/math-research-public/actions/runs/49281507422), job 151625237970. Repeat the preceding joint symmetric area and shear fit on the same sixteen poses. Insert the half knots of the first and last sixteen of the 240 angular spans of the scalar potential. Keep the quartic polar decay and fit the resulting 28514 coefficients per pose on 720 angular divisions and five radial labels per span. The sampled training maximum is 91.108 ppm and the edge defect stays below 5.272 ppm.
+
+Reapply the same potential and center with 960 angular divisions and six radial labels per span. The maximum rises to 137.234 ppm at time 24 near $(v,\phi)=(.1418,1.56752)$. Its sampled shear alone exceeds 137.21 ppm. In particular the half-knot location in the last angular span can escape this training grid. The edge and determinant defects stay below 5.291 and .035 ppm respectively. All quantities are numerical values in the same coordinate Taylor model. This refinement does not improve the previous independent test.
+
+| Item | SHA-256 |
+|---|---|
+| Archive 16749735318 | 3918fe3b9619803ce9f74612999247760b01a24222b0d54509998dd4c717881b |
+| meridian-shear.npz | ea430892a9d33ef9dd64ab4e28957e751c547b629370c797bba82e58411e495e |
+| Independent retest | 5c3fa69d017a5cb9a4f30996a75fa7beb48132f920e18fb174c54b3aa94896e8 |
