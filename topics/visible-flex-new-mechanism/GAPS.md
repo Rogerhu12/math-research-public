@@ -110,6 +110,8 @@
 
 [高U四个余盘各有一条实际跨墙平带，两处座位的相对轴移可独立处方](results/R940-four-actual-flat-crossings-with-independently-moving-wall-seats-on-the-tall-thick-U.md)。在首次入弯及末次出弯的真脊材站造正宽直台，腰沿外内弧的同一时钟产生恰2u₁、2u₂错位；真冠六个Frenet控及可展开带整框对接。保原>.671硬面积、全闭管>.995、D₀<9.943、同刻两幅；余盘自由段仍待接。
 
+[单侧打开U把左上左下两个完整余盘按真初度量填回，右面只余同一个镜盘方程](results/R940-two-entire-shoulder-disks-close-at-the-initial-metric-on-a-macroscopically-opening-U.md)。初径<9.943、全闭管>.995、两真硬标去刚>3.2238、去标>1.6824。全高硬材占>.819，但右肩初g的真端切法要求放开高度>.82；以Z=.40放开后仍有>.604硬材。原平衡高U的对应必要放开高度>1.35。
+
 [解析大幅输入所有半径均无接触闭链](results/R940-an-analytic-large-motion-input-has-no-contact-cycle-of-any-length-at-any-radius.md)，且[任意有限条真接触弧可同时保弧长并抬高实管](results/R940-an-actual-tube-increase-with-exact-lengths-on-any-finite-list-of-genuine-contact-arcs.md)。两条约束的对象是精确极限姿；固定同一度量的大片运动及非零误差下界仍需各自证明。
 
 [正面积非对径滚动接触迫真测地线上存在内禀谐振子](results/R940-positive-area-of-rolling-contacts-forces-an-intrinsic-harmonic-oscillator-on-a-geodesic.md)。

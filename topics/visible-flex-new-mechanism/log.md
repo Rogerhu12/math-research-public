@@ -456,3 +456,5 @@
 - 2026-12-14 01:06:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十七姿接续仍失管](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 原钟两种插值与四次改形末2186.755 ppm、焦1.45585；原锚移网已焦1.00459。原142段独立证仍在，续直接整族求解与新锚曲率修正。
 
 - 2026-12-14 01:13:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十七姿接续仍失管](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 原钟两种插值与四次改形末2186.755 ppm、焦1.45585；原锚移网已焦1.00459。原142段独立证仍在，续直接整族求解与新锚曲率修正。 [联立九物修正](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 移网共同峰25.798→25.202 ppm，焦仍1.00667，改几何权与步长。
+
+- 2026-12-14. [单侧打开U把左上左下两个完整余盘按真初度量填回，右面只余同一个镜盘方程](results/R940-two-entire-shoulder-disks-close-at-the-initial-metric-on-a-macroscopically-opening-U.md)。初径<9.943、全闭管>.995、两真硬标去刚>3.2238、去标>1.6824。全高硬材占>.819，但右肩初g的真端切法要求放开高度>.82；以Z=.40放开后仍有>.604硬材。原平衡高U的对应必要放开高度>1.35。
