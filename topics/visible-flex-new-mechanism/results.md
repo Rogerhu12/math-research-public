@@ -1,5 +1,7 @@
 # results：当前结论与完整历史索引
 
+- [全弦凸约束及分时独立求解](results/R940-frozen-tangent-projections-of-all-chords-and-independent-static-solves-for-the-whole-induced-metric-motion.md)。真实H，R=.29866，三镜大幅及双号全管；凸上界的全时下确界等于最坏单姿最小值，m维只需该时≤m+1条见证。为趋零须更新线性化参考。
+
 - [整中段及真实靶姿](results/R940-one-real-comparison-surface-and-a-certified-bridge-at-the-middle-of-the-quartic-motion.md)。十一补中姿至真实靶姿整段误<50 ppm、管≥.298672，末1/57在同靶下<1 ppm。完整大幅插入后保管、两宏，对该实际到达的g合成界199.519 ppm。
 
 - [整时四次矩阵门](results/R940-exact-time-blocks-and-finite-spectral-witnesses-for-physical-quartic-updates.md)。逐材每号10/8阶块、至多十个时向证人；联改真位置及一张真实靶姿用13/8阶块，含仿射接入充要式。

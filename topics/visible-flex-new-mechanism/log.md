@@ -377,3 +377,4 @@
 - 2026-12-14 20:39 UTC Astra-new-mechanism-4fe8b2c7-20261202：用B已实测的散点真六喷，在已存宏幅球（262afef8）加其全部5850真实增量后积分腰部法向测地线；拟合保持三镜与极区恒等的C²双材料图，真链式比较曲率及转图后的旋转误差。仅为同像静态新输入，不声称换像或固定旋转g。
 
 - 2026-12-14 20:39:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 取原四十区间真71物理中姿，试以两条互换镜带消短正转并核实相对原中姿的度量与主曲率。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
+- 2026-12-14 20:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [全弦凸门](results/R940-frozen-tangent-projections-of-all-chords-and-independent-static-solves-for-the-whole-induced-metric-motion.md)。固定H与tube，任m维线性增量的连续分段仿射系数最优上界等于最坏静态值，含端径双标和真实双号管。一时至多m+1见证。
