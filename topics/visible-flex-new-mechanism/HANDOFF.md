@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：6ba74d290cb790cf3712944aa46c0839beb89de2。
+最近已读公开根与本题 README 的提交：37bdf1f1ec3a40c566232b3426b2b92dc41bbdf7。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -28,7 +28,7 @@
 
 ## D cap　整闭球实位移
 
-[一标量十次几何的整球坐标](results/R940-a-single-transverse-scalar-with-degree-ten-geometry-for-the-entire-nearby-thick-sphere.md)。母物沿 LX 直伸，图域全包 .002076 管，带各向支撑的邻姿均唯一成图。两阶喷十次矩阵给真整管，逆材料标签测全部谱。 续[直伸和逆标](scripts/r940_the_straight_transverse_graph_with_true_support_both_curvatures_and_a_tangent_material_chart.py)及[全压试算](scripts/r940_repeated_physical_graph_and_material_pressure_rows_on_an_unthinned_geometry_grid.py)。
+[一标量十次几何的整球坐标](results/R940-a-single-transverse-scalar-with-degree-ten-geometry-for-the-entire-nearby-thick-sphere.md)。母物沿 LX 直伸，图域全包 .002076 管，带各向支撑的邻姿均唯一成图。两阶喷十次矩阵给真整管，逆材料标签测全部谱。 直伸双号实核四姿选步79.546/72.028/73.323/34.448。续[全压试算](scripts/r940_repeated_physical_graph_and_material_pressure_rows_on_an_unthinned_geometry_grid.py)。
 
 [真法图和双材料改标整球检验](results/R940-normal-height-and-material-diffeomorphism-tests-on-the-actual-thick-forty-span-motion.md)。四十区间母物可开法高.0049、斜率.010、端高.000155，给两号焦门和同g严谱则可磨光到真整管>.100002D、材>.30004D及像正。固定改标后有凸充分式。 高度样条七姿网法高<.00004737、四姿焦前项失败、峰93.12。八姿同靶线性63.04、真图独网134.32且焦前项失败。
 

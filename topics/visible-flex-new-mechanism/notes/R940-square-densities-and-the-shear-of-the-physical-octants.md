@@ -187,3 +187,24 @@ The 16 times tested are $0,3,12,19,21,22,23,24,25,27,31,35,44,45.5,53,71$. The p
 | Archive 16747423672 | 0919681893f9975ec8840adb4e1e5c9d8978f8e6cb1bf7e9050f73c3569f283f |
 | quartic-polar.npz | 02dd91fd44fc5846afa74467f3cf1edbc3c017550d6ab7f1c528bc535a475ca9 |
 | Finer diagnostic | 114b52a1816a048d53f52c2ba26b180387fc199d1bcefe809be10b50c8441609 |
+
+## True two-sided curvature and support after the straight transverse graph
+
+[Program](../scripts/r940_the_straight_transverse_graph_with_true_support_both_curvatures_and_a_tangent_material_chart.py) at 469d4826fcf1071d7c9797f8849c484425e17c56, [run 49279204279](https://github.com/Rogerhu12/math-research-public/actions/runs/49279204279), job 151617294601. Use the [straight transverse chart](../results/R940-a-single-transverse-scalar-with-degree-ten-geometry-for-the-entire-nearby-thick-sphere.md) on the original forty-span input with $Z=X+uLX$. Use the same 18949-parameter spaces as the regular height test. Replace the independent normal velocity by the actual scalar and inverse map. In the linearized alternating solve impose also the first variations of both signed curvature margins along the original nearly active principal directions. Use directions with original margin below .0956, ask for 80 micro-units of margin and weight negative margins by .004 in the displacement solve. The solver is approximate and the nonlinear audit checks both true principal curvatures and the transversality quantity with $b=.298686$. All projections use the interpolated 80 ppm comparison of the regular height test.
+
+The training grid uses four radial samples per original span and 720 angular divisions. The audit uses six and 960 with all coefficients frozen except for a common step multiplier within each time, selected among $0,.125,.25,.5,.75,1$. At each time take the best audit value with positive sampled margin.
+
+| Time | Original finer peak, ppm | Linear training at full step | Finer full step | Selected fraction | Selected peak | Selected minimum $1-b\max \lvert\kappa_i\rvert$ |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 79.869 | 77.527 | 85.472 | .25 | 79.546 | .001217 |
+| 27 | 78.926 | 66.177 | 78.563 | .50 | 72.028 | .001958 |
+| 37.5 | 78.188 | 65.585 | 74.719 | .75 | 73.323 | .001005 |
+| 71 | 45.843 | 33.018 | 34.448 | 1 | 34.448 | .015789 |
+
+The actual sampled support $M\cdot L(Z-bM)$ is above .05831 throughout these four audits, and even the full steps move positions by less than .000086. The full steps at 0 and 37.5 have negative focal margins. The positive margins in the table concern just the chosen samples, with the step multiplier selected on that audit. The initial pose remains limiting and no whole-motion improvement over the certified 79 ppm input follows.
+
+| Item | SHA-256 |
+|---|---|
+| Archive 16748467365 | 7c4edbaa101f28e9a6af4ccf926fd7283aaf0cc594bac4783150a8cb9573d2b0 |
+| transverse-controls.npz | 6be33ad3625f92888373baad47507d9e3b0cfb633830a4bb5cb6bfd66c4984a5 |
+| Finer retests | 5adbdc93382158b746b69d74d1a7b921e578420fb1e8e1e8f2c3c0e38ca0f9d3 |
