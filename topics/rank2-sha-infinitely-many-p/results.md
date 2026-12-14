@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3610（The Rubin measure on the entire supersingular deformation disc and the vanishing first CM neighbor trace for the two Fermat cubics）**。对两条原 Fermat 秩二曲线，在充分大惯性素数 ℓ 的完整超奇异变形盘上证明有界 Hodge 卷积恒等式 PΔ fξ=Rℓ*PΔ fη，Rℓ 是同一原正号 Rubin 函数与秩零单位伴的真比值：实际偶导子 CM 轨道逐个 Fourier 比较，奇导子旧分量准确为零，保留原旧标记；积分 Hodge 乘子给有界性，全 CM 根估值和发散给唯一性。因此 (ℓ+1)|3h 时 Dξ(h)=Rℓ(ρ^{3h})Dη(h)。主猜想与通常局部控制给 whole usual Selmer corank≤ord₀Rℓ，原秩二使此阶≥2。首权 vℓDη(b)=−1、vℓDξ(b)≥1，等于1即原通常 Sha[ℓ∞]有限。R3606 的整第一圈原函数迹严格为零；真实二阶 d₂=Dη(0)log(1+zℓ)²[T²]Rℓ，d₂/ℓ²≡Dξ(b)/(ℓwℓ) modℓ。固定有理阶乘权比序列也在所有充分大惯性处读 t^{ord₀Rℓ}。尚未证明二阶非零的素数无穷性。[完整证明](results/R3610-the-rubin-measure-on-the-entire-supersingular-deformation-disc-and-the-vanishing-first-cm-neighbor-trace-for-the-two-fermat-cubics.md)。
+
 - **R4107（One rational integer on each pure wild layer recovers the original quadratic coefficient through the weight-three CM Hecke recurrence）**。以被动旧非零平方消标记后，全部纯野迹真降 K，权三 CM Hecke 递推产生两处皆整的群环；每层单个有理整数 A 满足 (U−V)A≡2U^{n+2}原二阶/c mod p^n，深层赋值完全相同。真实较小代表仅有 p²L^{5/2}polylog 上界，仍未跨 L 非零阈值。[完整证明](results/R4107-one-rational-integer-on-each-pure-wild-layer-recovers-the-original-quadratic-coefficient-through-the-weight-three-cm-hecke-recurrence.md)。
 
 - **R4268（A one-factor bound for actual anticyclotomic point norms and the exact dichotomy for capitulation of the original usual primary）**。真反圆点范数模 W⊂S 被单个 squarefree ω_N 补齐；增广处仅 W_R=S_R 或 YS_R。前者有真实底层范数线且全塔通常 capitulation 有限；后者有一条原通常可除线逐层被杀，并迫所有真实点迹近乎 p^n 整除。两型的负号迹均受非零 strict cup 约束；首型尚不排除其余 Sha 方向。[完整证明](results/R4268-a-one-factor-bound-for-actual-anticyclotomic-point-norms-and-the-exact-dichotomy-for-capitulation-of-the-original-usual-primary.md)。

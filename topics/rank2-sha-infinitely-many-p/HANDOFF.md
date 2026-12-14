@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：ca5637a25738cfedd2996cd0b6dc3012530a542e
+最近读过的提交：bf44c3929b1423def32b0113a1aae97633034a9b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）；有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留完整入口。
 
@@ -92,14 +92,6 @@ R4180–4220 对 $E_{-39}:y^2=x^3+39x$ 给真正普通测度、全部 tame 迹�
 
 ## 新增数学结论
 
-### R4103：The complete pure wild Fourier translates of both original Fermat products have a depth-independent denominator
-
-两原 Fermat Katz 乘积的全部平凡驯、纯野 primitive Fourier 平移均属同一固定数域，固定 Dp² 清任意深度全部有限分母，各嵌入 O(N log N)；真实 epsilon 配对精确保 (π/π̄)^b 与共同局部 period，逐层反演读原二阶。非零仍待。[完整证明](results/R4103-the-complete-pure-wild-fourier-translates-of-both-original-fermat-products-have-a-depth-independent-denominator.md)。
-
-### R3606：The factorial-weight Fermat ratio at inert primes and its first coefficient as a trace over the actual CM isogeny neighbors
-
-同一原 Fermat 正有理权比在每个充分大惯性素数趋零，完整消去所有 binomial 进位后有任意定阶渐近；首导精确为全部真实 ℓ 同源 CM 邻居的 Eichler primitive 迹，除 ℓ 首余数读原临界权 ℓ+1。可与普通读数及实有界进度同时兼容；原通常有限仍待。[完整证明](results/R3606-the-factorial-weight-fermat-ratio-at-inert-primes-and-its-first-coefficient-as-a-trace-over-the-actual-cm-isogeny-neighbors.md)。
-
 ### R4268：A one-factor bound for actual anticyclotomic point norms and the exact dichotomy for capitulation of the original usual primary
 
 真反圆点范数模 W⊂S 被单个 squarefree ω_N 补齐；增广处仅 W_R=S_R 或 YS_R。前者有真实底层范数线且全塔通常 capitulation 有限；后者有一条原通常可除线逐层被杀，并迫所有真实点迹近乎 p^n 整除。两型的负号迹均受非零 strict cup 约束；首型尚不排除其余 Sha 方向。[完整证明](results/R4268-a-one-factor-bound-for-actual-anticyclotomic-point-norms-and-the-exact-dichotomy-for-capitulation-of-the-original-usual-primary.md)。
@@ -107,3 +99,7 @@ R4180–4220 对 $E_{-39}:y^2=x^3+39x$ 给真正普通测度、全部 tame 迹�
 ### R4107：One rational integer on each pure wild layer recovers the original quadratic coefficient through the weight-three CM Hecke recurrence
 
 以被动旧非零平方消标记后，全部纯野迹真降 K，权三 CM Hecke 递推产生两处皆整的群环；每层单个有理整数 A 满足 (U−V)A≡2U^{n+2}原二阶/c mod p^n，深层赋值完全相同。真实较小代表仅有 p²L^{5/2}polylog 上界，仍未跨 L 非零阈值。[完整证明](results/R4107-one-rational-integer-on-each-pure-wild-layer-recovers-the-original-quadratic-coefficient-through-the-weight-three-cm-hecke-recurrence.md)。
+
+### R3610：The Rubin measure on the entire supersingular deformation disc and the vanishing first CM neighbor trace for the two Fermat cubics
+
+对两条原 Fermat 秩二曲线，在充分大惯性素数 ℓ 的完整超奇异变形盘上证明有界 Hodge 卷积恒等式 PΔ fξ=Rℓ*PΔ fη，Rℓ 是同一原正号 Rubin 函数与秩零单位伴的真比值：实际偶导子 CM 轨道逐个 Fourier 比较，奇导子旧分量准确为零，保留原旧标记；积分 Hodge 乘子给有界性，全 CM 根估值和发散给唯一性。因此 (ℓ+1)|3h 时 Dξ(h)=Rℓ(ρ^{3h})Dη(h)。主猜想与通常局部控制给 whole usual Selmer corank≤ord₀Rℓ，原秩二使此阶≥2。首权 vℓDη(b)=−1、vℓDξ(b)≥1，等于1即原通常 Sha[ℓ∞]有限。R3606 的整第一圈原函数迹严格为零；真实二阶 d₂=Dη(0)log(1+zℓ)²[T²]Rℓ，d₂/ℓ²≡Dξ(b)/(ℓwℓ) modℓ。固定有理阶乘权比序列也在所有充分大惯性处读 t^{ord₀Rℓ}。尚未证明二阶非零的素数无穷性。[完整证明](results/R3610-the-rubin-measure-on-the-entire-supersingular-deformation-disc-and-the-vanishing-first-cm-neighbor-trace-for-the-two-fermat-cubics.md)。
