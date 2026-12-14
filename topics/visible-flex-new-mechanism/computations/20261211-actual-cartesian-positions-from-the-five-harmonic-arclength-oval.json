@@ -23,10 +23,11 @@
  "check_angles": 193,
  "check_pole": 101,
  "amplitudes": [
-  0.04,
   0.041,
   0.042,
+  0.043,
   0.044,
+  0.045,
   0.047,
   0.05,
   0.055,
@@ -42,7 +43,7 @@
  "iterations": 28,
  "damping": 1e-8,
  "tolerance": 2e-8,
- "advance_tolerance": 0.000005,
+ "advance_tolerance": 0.0002,
  "curvature_soft": 4.4,
  "curvature_ceiling": 4.75,
  "curvature_weight": 0.0002,
@@ -54,7 +55,7 @@
  "recovery_radial": 501,
  "ode_rtol": 1e-11,
  "ode_atol": 1e-13,
- "purpose": "Optimize the exact-cofactor Gauss physical shape itself using both Codazzi equations after the complete algebra, Jacobian and actual-position gates passed. Keep all nine metric profiles, polar parameter, and all raw shape components; curvature and true-position checks use the calibrated field throughout. No single-component positive-curvature chart or fixed-g claim is imposed.",
+ "purpose": "Continue the actual two-meridian radius difference after exact cofactor Gauss calibration. Its adjoint includes the derivatives of the calibrated n with respect to raw a,n and K, all metric controls and free amplitude. Verify both full and metric-only marker derivatives and the independent full Cartesian radii before optimizing the true chord. Restore the complete nine-profile .04 state. Passing an exploratory residual gate is not the task's one-ppm completion criterion.",
  "ramp_knots": 17,
  "canonical_fit": true,
  "mean_profile_gauge": false,
@@ -187,5 +188,38 @@
   5,
   6
  ],
+ "free_amplitude": true,
+ "amplitude_window": [
+  0.005,
+  0.65
+ ],
+ "material_marker": {
+  "x": 0.69,
+  "quadrature_order": 20,
+  "sign": 1,
+  "auto_sign": false
+ },
+ "recovery_extra_x": [
+  0.69
+ ],
+ "marker_targets": [
+  0.075,
+  0.08,
+  0.09,
+  0.105,
+  0.125,
+  0.15,
+  0.185,
+  0.23,
+  0.29,
+  0.37,
+  0.46,
+  0.56,
+  0.66,
+  0.78,
+  0.9
+ ],
+ "marker_tolerance": 2e-8,
+ "marker_weight": 10,
  "cofactor_gauss": true
 }

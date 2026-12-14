@@ -70,7 +70,7 @@ jobs:
           print('Verified ninth-reference starting state',len(state),flush=True)
           
           PY
-      - name: Solve the Codazzi equations of the exact cofactor Gauss shape
+      - name: Check and continue the physical chord through the cofactor Gauss shape
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
