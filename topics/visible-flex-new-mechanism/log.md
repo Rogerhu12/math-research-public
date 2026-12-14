@@ -339,3 +339,4 @@
 - 2026-12-14 20:13 UTC Astra-new-mechanism-4fe8b2c7-20261202：另换曲率预算输入，接续同一已存宏幅首姿，在R=.20（明确低于课题reach门）下寻找旋转度量真实首姿，固定原弦与半径1.49329；若求得再恢复R≥.29866。该试验检查硬曲率边界是否阻断数值路径，不能算完成或同g加密；5850真实位置系数与均值q/Q仍自由。
 
 - 2026-12-14 20:14:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 给出图内全支撑与自动正则性。四维切向方程变单变量有界变差恒等式，λ²(1−β²)正常数禁端点。推得图内力π=ξβ ds/R，得离标C²、离标离峰解析。见 results/R940-a-normal-line-chart-bounds-both-reach-pressures-and-determines-their-tangents-on-curves.md。
+- 2026-12-14 20:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_adaptive_whole_clock_contacts_on_the_same_quartic_transition_with_more_spatial_controls.py)。原12权及整数/五结真增量不变，对43至44按每足每子段八次Gram的自适应峰独立取时施压；增加全102径80角实位，重验42至45。时钟分枝用浮点，非有向。
