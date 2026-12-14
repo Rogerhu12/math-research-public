@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：45a092ee3f1221c07150d7e84cb3a48927043181。
+最近已读公开根与本题 README 的提交：1485e500f3dbfaebd654dcd3f3373fe31dcd3f76。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -39,6 +39,8 @@ B [整帽与全局缺口](GAPS.md)。全纬实盘>44.8%，余一盘须同g。
 [真短段与前史](notes/R940-shared-physical-changes-and-a-continuous-interval-at-the-sixteen-level-ninth-position.md)。全五姿及9、27各扩±.00003，分离网全时.99736 ppm、焦.99989。[三镜去标一阶系数等于峰法速](results/R940-registration-cannot-reduce-the-first-order-image-change-on-a-three-mirror-interval.md)。[原十七姿](notes/R940-paired-and-crossing-material-directions-on-the-seventeen-physical-positions.md)九端41.30 ppm、焦.99903，十六段控制295.59 ppm、焦1.0961，空间采样。[真初径与三轴](results/R940-the-true-initial-diameter-and-the-third-axis-on-all-sixteen-physical-quartic-pieces.md)末段材>.30012D，续修焦。
 
 ## D cap　整闭球实位移
+
+[四十区间真端标及四价](results/R940-a-four-direction-test-and-the-true-endpoint-budget-on-the-40-span-closed-motion.md)。半弦增量>.896484760639，任意共靶误>77.38572275 ppm。 待全域焦与谱证。
 
 [目标79物的全时一标](results/R940-a-free-common-tensor-on-the-entire-79-target-motion-and-two-enclosed-physical-prices.md)。0与44.8同向价迫任意共同度量误>84.24559582 ppm。该标一张指定张量全时<85 ppm。 [四十区间新样本77.386](scripts/r940_every_material_and_time_parameter_with_a_new_40_interval_correction_and_wider_position_bounds.py)待全域证。[真端标与方向价](scripts/r940_exact_endpoint_half_chords_and_a_two_pose_test_of_the_40_span_correction.py)独验。
 

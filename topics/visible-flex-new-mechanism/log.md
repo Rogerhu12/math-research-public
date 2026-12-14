@@ -254,3 +254,5 @@
 
 - 2026-12-14 08:57:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在四十区间实物及交换半程的286个半步姿Gram上取80ppm对数中心。先固定此靶，再于全部143个半步姿独立重选超限材料点与主率方向，八十角区位置形变。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
 2026-12-14 08:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 B：为单余盘改变实际初闭球，按镜面保必经短路与面积范围，C/D独核。增原生 workflow（整面积、双足与截体面积损）；49248965212全过。下一步以无长管真中末受件求整盘形状与材料对应。
+
+- 2026-12-14 08:59:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [四十区间真端标及四价](results/R940-a-four-direction-test-and-the-true-endpoint-budget-on-the-40-span-closed-motion.md)。半弦增量>.896484760639，任意共靶误>77.38572275 ppm。 续全域位置和曲率。

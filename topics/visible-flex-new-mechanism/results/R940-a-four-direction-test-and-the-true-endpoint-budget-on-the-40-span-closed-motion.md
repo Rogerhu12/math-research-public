@@ -1,0 +1,69 @@
+# A four-direction test and the true endpoint budget on the 40-span closed motion
+
+## Motion and data
+
+Take the [123 compact terms and full physical construction](./R940-one-material-tensor-for-the-72-control-sphere-motion-with-a-sharp-two-pose-test.md). Replace the entire additional displacement array on the 72 first-half vertices by the finer array below. Interpolate the additional field affinely on each of the 71 links, and use the same exchange and reversal on the second half. Keep the three spatial mirrors and the exact quintic Hermite lift of the three polar profiles. In the tensor product basis use 40 equal angular spans per quadrant. From the preceding list of 29 radial knot indices insert $\lfloor(i+j)/2\rfloor$ between each consecutive $i,j$ with $j-i>2$. This gives 49 radial knots, 5646 independent cubic controls and three polar controls at each vertex. The [exact position reader](../scripts/r940_every_material_and_time_parameter_with_a_new_40_interval_correction_and_wider_position_bounds.py) checks the middle exchange on the new control values. The same waist, polar and time compatibility argument gives continuity in spatial $C^2$.
+
+The [position search](../notes/R940-local-physical-pulses-and-the-reusable-affine-cell-ceilings.md#a-larger-actual-displacement-with-finer-angular-corrections) produced lifted-pressure.npz in [run 49242226860](https://github.com/Rogerhu12/math-research-public/actions/runs/49242226860), job 151491281347.
+
+| Object | SHA-256 |
+|---|---|
+| Archive 16732352722 | 4c2b145314708201b4ed5a1fa6118386739a26d347de0f25bc628192b0638867 |
+| File | 0d04243d5ee08d40b134c2cce2d3b67806b839371e407768d48b64a28eb7501b |
+| $72\times5649$ little-endian binary64 row-major position array | 5104762fbc49e079f61bc4bfadbf184415fd3d77f9badbbc4a0fc6083cfa0566 |
+
+## Four physical times at one material point
+
+**Proved by interval arithmetic.** Any comparison metric for this motion has maximum relative spectral error strictly above $77.38572275$ ppm. The [point verifier](../scripts/r940_exact_endpoint_half_chords_and_a_two_pose_test_of_the_40_span_correction.py) at 0f47b39e21b292481b737b21ef27f8a37c09b7f6 uses
+$$
+          v=.27245,\qquad 480\phi/\pi=110+2/9 .
+$$
+Use $w_k=(\cos(k\pi/4096),\sin(k\pi/4096))$ in the material frame $(\partial_v/L,\partial_\phi/C)$ and write $P_k=w_kw_k^\top$. For the first two rows below, take the unique convex combination of their $P_k$ lying on the chord between the last two $P_k$. Use the weights of this same intersection on the second chord for the last two rows. This defines the weights exactly.
+
+| Group | Link time | $k$ | Weight to within $10^{-12}$ |
+|---|---:|---:|---:|
+| Upper | 140 | 3047 | .016184826545 |
+| Upper | 97.2 | 3813 | .983815173455 |
+| Lower | 3 | 3729 | .602701753616 |
+| Lower | 9 | 3916 | .397298246384 |
+
+Explicitly, in the two coordinates $(P_{11},2P_{12})$ let the four points be $a,b,d,e$ in order. The first and third weights solve
+$$
+               (a-b)x+(e-d)y=e-b .
+$$
+The two-by-two determinant is nonzero and both weights are strictly between zero and one, by direct interval evaluation. Equality of traces supplies equality of the remaining matrix entry. The weighted squared lengths of the indicated physical directions in each group, before the common spatial scale, satisfy
+$$
+ \begin{aligned}
+ .9676933687629179569&<A<.9676933687629179571,\\
+ .9675436090506952515&<B<.9675436090506952518 .
+ \end{aligned}
+$$
+A single material tensor gives identical weighted prices on the two sides. The [matching-direction inequality](./R940-two-matching-directions-or-four-crossing-directions-determine-the-optimal-common-metric.md) gives $10^6\epsilon\ge10^6(A-B)/(A+B)>77.38572275$. This argument does not assume optimality of the directions.
+
+At this material point alone, the following symmetric matrix entries in order $11,12,22$ in the same frame and units pass the 79 ppm comparison for the full time interval.
+
+```
+0x1.fadb1bc283a4ep-1
+0x1.68633a6d06de7p-5
+0x1.da73ae2d7f61dp-1
+```
+
+The matrix is suggested by the [finite center computation](./R940-a-coordinate-independent-common-metric-from-finitely-many-time-Bernstein-inequalities.md). The verifier treats its entries as exact binary rationals and checks the two strict signs by time Bernstein control tests, passing with 146 leaves at maximum depth four. All these checks and the next traces are in [run 49248588561](https://github.com/Rogerhu12/math-research-public/actions/runs/49248588561), job 151512654049.
+
+## Separate endpoint and marked-pair estimates
+
+**Proved by interval arithmetic.** Evaluate the actual new positions at the two waist axis labels, restoring the physical scale. Write $X_i,Y_i$ for the two axial half-chords at link time $i$. Using the exact first and last angular endpoints on the first radial span gives
+$$
+ \begin{aligned}
+ 1.3352075316787336 &< X_0 <1.3352075316787337,\\
+ .4387227710397193 &< Y_0 <.4387227710397194,\\
+ 1.3344148483559148 &< X_1 <1.3344148483559149 .
+ \end{aligned}
+$$
+The original short material pair therefore changes from $Y_0$ to $X_0$ by the exchange at the final pose. In particular
+$$
+             X_0-Y_0>.896484760639,\qquad X_0-X_1>.000792683322 .
+$$
+These are direct endpoint estimates. No inheritance of the old $.000107$ endpoint window is needed.
+
+Consequently, if this family is embedded and $D_0\le2.986716$, there is a common time with $\delta_{\rm mat}>.300157 D_0$ and $\delta_{\rm E}>0$. Indeed on the last link the marked half-chord covers $[X_0-.0000005,X_0]$, and $.896484760639-.0000005>.300157(2.986716)$. Its increase lower bounds the marked displacement by the triangle inequality. The half-chords are critical values of the radial function by mirror symmetry. Avoid the measure-zero critical values of the initial radial function on this positive interval. The images have unique inversion center zero, so such a value excludes congruence as in the [original mark argument](./R940-a-normal-displacement-window-of-107-millionths-on-the-full-142-piece-motion.md).
