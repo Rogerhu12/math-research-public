@@ -350,3 +350,4 @@
 - 2026-12-14 20:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md#a-denser-coefficient-array-is-a-different-input)。1138姿960×8另冻新样条，九个带宽的K样本均超绝对.298645管的必要尺度；不作为严排。原480×4的同靶续解保持。
 
 - 2026-12-14 20:24:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 实际71中姿靶沿三镜的共材料弧，量高斯曲率给出的有号切向转角界及分段弦方向相容性，区分确切同g与有限精度。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
+- 2026-12-14 20:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [整中段及真实靶姿](results/R940-one-real-comparison-surface-and-a-certified-bridge-at-the-middle-of-the-quartic-motion.md)。24480格及全钟同过，真靶姿实现H、桥50ppm及微分改变量平方7ppm，插入原大幅族对H初步合成上界199.519。续全域直接计价。

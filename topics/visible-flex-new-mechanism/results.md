@@ -1,5 +1,7 @@
 # results：当前结论与完整历史索引
 
+- [整中段及真实靶姿](results/R940-one-real-comparison-surface-and-a-certified-bridge-at-the-middle-of-the-quartic-motion.md)。十一补中姿至真实靶姿整段误<50 ppm、管≥.298672，末1/57在同靶下<1 ppm。完整大幅插入后保管、两宏，对该实际到达的g合成界199.519 ppm。
+
 - [整时四次矩阵门](results/R940-exact-time-blocks-and-finite-spectral-witnesses-for-physical-quartic-updates.md)。逐材每号10/8阶块、至多十个时向证人；联改真位置及一张真实靶姿用13/8阶块，含仿射接入充要式。
 
 - [法线四维图与双压力线界](results/R940-a-normal-line-chart-bounds-both-reach-pressures-and-determines-their-tangents-on-curves.md)。两压力及同号心球≤Cr，有限长部可整。单图即满图且法向C¹¹，有限图顶点切向互异、同象限斜率比≥9，线性支撑排有限图。余弥散。
