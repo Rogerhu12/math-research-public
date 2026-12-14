@@ -297,3 +297,4 @@
 - 2026-12-14 23:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 更新physical-parallels工作流与[计算源](scripts/r940_nondimensionalize_both_cumulative_half_chord_constraints_at_the_true_turn_floor.py)，原稀疏消元245行恢复，39行未过，改二次尺度平衡切向约束和位置差，增设转角双向余量，仍双重独立积分。
 
 - 2026-12-14 23:37:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 体积卷积与中心单射排除异号之外的曲率余量，精确H₁、R=.29866排除无弧无对径的全部压力。 results/R940-the-volume-fraction-separates-both-pressure-laws-and-forces-saddle-tangents.md。
+- 2026-12-14 23:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 更新physical-parallels工作流与[计算源](scripts/r940_the_dense_physical_exchange_pair_approaching_the_same_actual_middle_through_joint_steps.py)，从14.94ppm真首中末实档继续同步修正，1200×8工作网与两更密复网。仍是三姿、非全时且中姿随轮改变。
