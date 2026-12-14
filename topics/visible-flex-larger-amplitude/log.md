@@ -339,3 +339,5 @@
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R4131. Specify the common-reference central wave and endpoint fields with full regularity, geometry and whole-motion comparison; distinguish actual new waves from unchanged-map bounds.
 
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3868. 同H整段运动的曲率与接缝闭合；真实全程<5.731，不穿过原X初面，保两次下降。
+
+2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3948. Derive a uniform material pullback error including the initial graph derivative square and re-estimate the normal graph curvature directly at the enlarged height bound. Each proposed movie still needs its own complete proxy and geometry verification.

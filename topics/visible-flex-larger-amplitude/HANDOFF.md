@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 84daf717cb0a597a4f49d4ccfd93dde5ef2eb472
+Latest README comparison: 6373c857fbb70f368d66babd660b0cd421a15ac4
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -23,4 +23,4 @@ Latest README comparison: 84daf717cb0a597a4f49d4ccfd93dde5ef2eb472
 
 ## 最近结论
 
-[R3868](results/R3868-keeping-the-common-height-for-the-entire-physical-motion.md) 固定H覆盖全62段、两接缝和初面，22个余格局部曲率全过；完整同H运动<5.731 ppb，保该初面既有两次真降。
+[R3948](results/R3948-a-pullback-test-with-a-common-normal-initial-graph.md) 固定非零初始法向图时完整代理保留dh²−dH²，真实度量误差与代理相差<.002 ppb；明确实际参数化与接段条件。
