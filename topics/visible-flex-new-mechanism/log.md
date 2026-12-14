@@ -338,3 +338,4 @@
 - 2026-12-14 13:08:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [支撑正局部极小的内时须有面积驻片](results/R940-interior-times-need-stationary-area-on-an-open-patch-to-support-a-positive-physical-optimum.md)。同下空间假设，内时面积元导数无整片零则可全删；若只剩两解析球姿，可保首姿严格下降。 续全域位置和曲率。
 
 - 2026-12-14 13:08:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。九真姿由旧实际法线样条作C²移位方向，独网法向点乘>.99850、位<.00003217、斜<.000818，物理83以内，仍差整时。
+- 2026-12-14 13:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [285实姿自选峰值](scripts/r940_a_variable_common_peak_inside_the_285_control_motion_with_separate_geometry_limits.py)。加入共同上限的精确近端步，只对谱误差浮动，管径和位移各守原天花板。
