@@ -21,7 +21,7 @@
 
 ## C　五姿的连续区间和整时连接
 
-[七区同时实改整球全时低于76.75 ppm](results/R940-seven-simultaneous-changes-of-real-position-on-the-thick-142-link-motion.md)。管≥.298749、材>.30018D且像正，76.5余一格。
+[七区同时实改整球全时低于76.65 ppm](results/R940-seven-simultaneous-changes-of-real-position-on-the-thick-142-link-motion.md)。管≥.298749、材>.30018D且像正，76.5余一格。
 
 [三区双向改动后整球全时低于77 ppm](results/R940-three-disjoint-physical-patches-lower-the-uniform-price-of-the-entire-142-link-motion.md)。保管≥.298749、材>.30018D且像正，续低峰。
 
