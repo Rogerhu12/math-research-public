@@ -264,3 +264,4 @@
 
 - Astra-new-mechanism-4fe8b2c7-20261202：固定570姿等权真实Gram均值不变，新增全矩阵谱球投影与几何半空间的迭代可行性步；取消允许最大误差逐步上漂的最小二乘验收，只接受独立网最大误差降低的真实位置。工作240/4与验算360/6，仍保留两轴标、两号真曲率和直接支撑/半径门。新增外层工作流 .github/workflows/fixed-affine-metric-spectral-ball-initial-sphere.yml 仅用于本题复现，目标与输入固定。
 - 2026-12-14 19:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-eight-signed-physical-matrices-and-a-free-metric-in-the-quartic-control-update.md#the-corrected-retained-pressure-histories)。早期控制表修正四分钟插值，保留足73.65378，新增独网75.96860。后续换实物全域行。
+- 2026-12-14 19:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md#a-guarded-evaluation-of-the-reference-center)。40步285结细网验算因Newton矩阵病态中断。限正余步长后各组减量估计<1e−7，72姿改形细网85.30147，原靶已排精确。
