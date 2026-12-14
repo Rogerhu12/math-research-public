@@ -1,0 +1,36 @@
+name: Price complete material flows on the two registered rolling spindles
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_integrate_the_fitted_material_fields_as_true_flows_on_whole_closed_receivers.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  material:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      matrix:
+        pose: [2, 4]
+    env:
+      POSE: ${{ matrix.pose }}
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip -q install numpy scipy contourpy
+      - uses: actions/download-artifact@v4
+        with:
+          name: actual-spindle-registration-${{ matrix.pose }}
+          path: frozen
+          run-id: 49225232438
+          github-token: ${{ github.token }}
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_integrate_the_fitted_material_fields_as_true_flows_on_whole_closed_receivers.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: true-spindle-material-flow-${{ matrix.pose }}
+          path: spindle-flow.json
