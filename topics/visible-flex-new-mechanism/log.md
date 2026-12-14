@@ -212,3 +212,5 @@
 
 - 2026-12-14 08:27:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。固定同材母姿，加入全部71独立中点的二次时改。逐姿消元后直接解共同度量三分量的 Schur 补，独验全姿价格。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
 - 2026-12-14 C。更新 `.github/workflows/recover-six-moving-intervals.yml`。原生 49233781954 第 1 分区 J151463650079 也收到 runner shutdown，前 260 角全部四子进程有零未决记录，改先验余 [578,636)，再串行短任务重复 [318,578)。
+
+- 2026-12-14 08:32:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。对79目标真物改用径角时完整 Bernstein 积直接包住共同度量，先检分散格和近峰。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
