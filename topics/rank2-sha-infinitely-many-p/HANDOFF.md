@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：562821698c3241fa3b698693b3f76f4e71e0fe78
+最近读过的提交：1ff40a6506a6d9d722bb529fb7e322e16e4e57e4
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）；有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口。
 
@@ -90,6 +90,6 @@ $$
 
 ## 新增数学结论
 
-### R4288：Two single-place directions in the compositum of two Heegner towers preserve the entire old divisible primary
+### R3626：One order-three inertia test isolates the marked first-orbit definite line by a single Hecke operator at all precisions
 
-在两个真正 Heegner 反圆塔的四次合成域上构造两条单一实素位方向。Cornut–Vatsal 与 Nekovář 在同一研究素数的有理 Selmer 消失，给每条方向高层点群稳定、通常主部限制单射，故原可除线在两条混合方向各保留 a−O(1) 精度而在合成域消失。原双轴交核严格等于 ker(I₁I₂W)/(ker I₁+ker I₂)。显式兼容整数点格模型在任意多条独立轴都产生同一高阶交核，仍无混合有理特征；据此排除单靠独立域与混合 Selmer 消失就强迫原可除线独立的推理。没有把实际 Sha 换成该模型或声称得到有限性。[完整证明](results/R4288-two-single-place-directions-in-the-compositum-of-two-heegner-towers-preserve-the-entire-old-divisible-primary.md)。
+首圈真实 depth-zero 模型的整数循环格模p为0→det Sym^{p−3}→L→1→0。新权p−1的所有剩余系统在一个 niveau-two 三阶惯性元上迹2，原旧F₁系统迹−1；原global block因此秩1且整数投影存在。在全部有限精度Galois像中用p^{2j}次幂除去p部分，迹精确为2、−1；额外固定格指数精度吸收非半单同余，Chebotarev给(2−T_s)/3≡e_p modpᵃ。可对任意有限研究素数组、任意精度同时用一个s；原19/37两色周期直接为同一old seed的(2−T_s)主动/被动比，分母单位。另证固定s时补空间上rank(2−T_s)≫_s p，故该全空间投影不能固定s用于无穷p；未证明原首位非零无穷性。[完整证明](results/R3626-one-order-three-inertia-element-isolates-the-marked-first-orbit-definite-line-by-a-single-hecke-operator-at-all-precisions.md)。
