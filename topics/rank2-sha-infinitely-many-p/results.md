@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3518（An independent unit intersection of the entire native tame cycle and its exact elliptic and Prym components on the two-line curve）**。原完整加权圈有独立 Dirichlet 单位交数，但明确的纯 Prym 圈已可承载该单位；两个旧像及剩余交数分别算出。[完整证明](results/R3518-an-independent-unit-intersection-of-the-entire-native-tame-cycle-and-its-exact-elliptic-and-prym-components-on-the-two-line-curve.md)。
+
 - **R3514（The original complete cusp cycle on the two-line curve with a fixed rank-zero endpoint and an integral comparison at every good depth）**。真双线曲面同时给固定秩二和固定秩零端点，原完整圈在一个整退化推前为零，并有惰支上的完整单位参照。[完整证明](results/R3514-the-original-complete-cusp-cycle-on-the-two-line-curve-with-a-fixed-rank-zero-endpoint-and-an-integral-comparison-at-every-good-depth.md)。
 
 - **R3510（One quadratic field for all auxiliary cyclic quotients and a rational two-line map reading the original coefficient on both elliptic twists）**。整个辅助循环商可同时在一个二次场定义；真实有理双线商在两个椭圆扭上读同一原系数，并精确给出两种映射度。[完整证明](results/R3510-one-quadratic-field-for-all-auxiliary-cyclic-quotients-and-a-rational-two-line-map-reading-the-original-coefficient-on-both-elliptic-twists.md)。
