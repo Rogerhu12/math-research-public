@@ -303,3 +303,4 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 16:23:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。定靶定材图三钟真实位置修正，独网峰由78.269降至74.348且35焦余由−401升至86.88 ppm。续嵌套加密和全时。
 
 - 2026-12-14 16:25:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。D174同靶与各材坐标不变，保原修正，叠720×480三分量物理场，用八网训练并复测四网。更新角投影工流。
+- 2026-12-14 16:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [双网四次二四组全时区间](scripts/r940_enclose_the_next_four_quartic_sectors_after_adding_the_real_fine_belt_step.py)。同49308755090实285表，余p=2,4两组共4896对，单队列按原阈值核定双主率、位移和共张量。
