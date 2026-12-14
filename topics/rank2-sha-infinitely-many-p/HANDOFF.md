@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：52f4f434b4505e5c970f51ec9473fe286870031e
+最近读过的提交：09c0729f54da0f6440e3a4741af229efcf69104e
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）；有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留完整入口。
 
@@ -41,36 +41,44 @@ $$
 $Y=\sum_{j<r}L_jw^{r-j},\ K=\sum_{j<r}J_jw^{r-j}$，则原测试可换成
 $A_p^0=C(K+Y^2/(2E))$。$CE$ 是 Hasse 单位。移动除法同源、旧除点和未知 $p$ 进周期已从此输入去掉；仍须证明完整固定源尾段与它的留数在无穷多处非零。
 
-## 真全局 BF 边界与原符号已分清
+## 真正 BF 的原混合边界
 
-R4232/4236 从固定经典 Heegner 源族检测原 strict MW 向量，每个大好素数至少 $N-16$ 个实际交叉高度非零，含惰性和超奇。R4240 以一个固定半阿贝尔群上两枚有理点的对数楔积实现全部高度及外位校正；65源中有实际读数之比超越。
-
-R4244 把此检测移到 $E_{225}$ 的真正 Beilinson–Flach 家族。去掉 theta 切向共同 determinant 后，原分量一阶 cochain 满足
+R4232–4240 的固定 Heegner 源在同一半阿贝尔群上给实际 strict cup；65源有归一读数之比超越。R4244 对 $E_{225}$ 的真实 BF theta 一阶 cochain 给
 $$
- d_XU_M=-u_M(X)L_p(E,X)\,(b_M\cup z_M(X)).
+ d_XU_M=-u_M(X)F(X)(b_M\cup z_M(X)),\quad F=L_p(E_{225},X).
 $$
-除法主部的边界是 $-b_M\cup z_M$；最小不可去极点等于该类的 $X$-湮灭长度。归一读数平方除 $\log z_M(0)$ 后保留超越比。此式给湮灭子，不给目标函数零阶上界。
+除法主部的最小不可去极点恰为右端 cup 的 $X$-湮灭长度，未给 $F$ 零阶上界。
 
-R4248 的单个整 determinant-level Rankin–Eisenstein 轨道在原导子的每个非平凡字符给同一 Gauss 单位。R4252 经 Hida 插值已取得真正全球解析比较：设三次系数为 $c_{30},c_{21},c_{12}$，已知秩一源的线性项为 $DX+ET$，则
+R4248–4252 在同一整 tame 族恢复原二次项与真正 Rankin 三次项。若秩一伴侣线性项 $DX+eT$，则
 $$
  D^3(1-\alpha^{-1})^2H_q
- \equiv D^2c_{12}-DEc_{21}+E^2c_{30}\pmod{p^a},
+ =D^2c_{12}-De c_{21}+e^2c_{30}\pmod{p^a},
  \quad D=-2L'_p(E^d)\ne0.
 $$
-仅失固定 $3v_p(D)$ 位，不依赖 $q,a$，无需源的 tame 一导非零。现在须使此指定组合非零，或证明原类为零迫上述实际 BF 边界关系。完整函数非零、某个三次系数非零、另一个 Heegner 塔的可提性都不够。
+R4256 还保 $C=H_q=0$ 时的混合测试：$Dc_{21}-ec_{30}=D^2B$。有限通常主部给可选导子的混合见证，反向仍须原项非零。
 
-## Fermat 两目标的同一有理比较
+R4260 已用真实 $q^2$ 平移、旧层普通 trace 和固定两阶格证明整 norm 商中的全局 BF–Kato 比较。加 $[p]_\Delta=1$ 不妨碍原导子 commutator 选择，无 $q-1$ 分母。原 $AX^2+BXT+CT^2$ 恰乘同一非零 strict cup 出现在完整变形微分的三项边界，须保低阶 cochain 的微分贡献。
 
-固定 $x^3+y^3=19,37$。R3570–3586 给真范数一全局提升、外位平方根界、两行大量独占外素（赋值 $\pm576$）及一个共同全局元素同时读任意有限素集。全局 Kummer 独立已证，元素仍随素集及精度增长。
+R4264 不用 Sha 有限前件，真实纯反圆 BF 等于 germ 单位乘 BDP 与真 Heegner 点列。其全局阶恰 $2k_M+j_M\ge2$；同步修正 cochain 后 $U_M\in XC^1$，故 $(F/X)t_M=0$，首次可能为 $XY$。原曲线导子非平方自由；使用允许全分裂素数幂的 Castella–Hsieh 原文，不能直接套 squarefree 版本。真正首非零及原零阶上界仍待。
 
-R3590 把全部保留素数的原 Katz 阶 $r_{n,p}$ 放到同一有理中央值比序列：
-$B_n(tj!)/B_n(j!)\to t^{r_{n,p}}$。$r_{n,p}=2$ 可推出原通常主部有限。
-R3594 用同导子的秩零反扭作分母：
+## Fermat 原表、比值与完整纯野迹
+
+固定 $x^3+y^3=19,37$。R3590/3594 的同导子秩零反扭比
 $$
- A_n(m)=\frac{L(D^{2m+1}\nu_n,m+1)}
- {L(D^{2m+1}\nu_n^{-1},m+1)}.
+ A_n(m)=L(D^{2m+1}\nu_n,m+1)/L(D^{2m+1}\nu_n^{-1},m+1)
 $$
-其固定归一为正有理数。在任意指定有限裂素集（包括旧素 $n$），深权有原阶的精确赋值且无该处分母。细权进度 $M\le\exp(c\sqrt{\log X})$ 中有 $\gg X/(M^2\log^5X)$ 个真实权满足 $A_n(m)\le1+\epsilon$，因此其简约分母须支付全部已知分子赋值。尚缺余处分母上界／原阶上界。正在查固定 CM 形式与有限曲线族的真实互补，不能把加法卷积误认原 Mellin 乘积。
+经固定归一为正有理数；在任意有限普通素集的深权有原 Katz 阶的精确赋值，细权进度有大量实有界项。R3570–3586 的共同全局 Kummer 元素仍随素集和精度增长。
+
+R3598 将四原行和完整表放在同一权一模曲线；共同 cusp 二次关系不能当原 Mellin 乘积。固定代数–超几何级数在第 $(p-4)/3$ 项精确读模 $p^3$ 原量。R3602 证明两行该检验虽复大小 $O(p^{3/2})$，真净分母在正下密度普通 $p$ 同时大于任意 $\exp(Bp)$，含固定相容 Chebotarev 类。高低权的共同惯性 binomial 同余可在实际比值中消去；不能再假设固定指数分母上界。
+
+R4091 的有号径向均值为同一 cusp 质量乘 $\log19,\log37$；R4095 的全部裂素环类包有幂省误差。R4099 的完整 primitive 角乘积迹来自一固定权二 Hecke resolvent，固定 $Dp^2$ 清任意深度分母，复大小 $O((b+1)p^{b/2})$；深度因子 $(1-T)^3$ 不读原角零阶。
+
+R4103 已保原平凡驯分量、全部纯野 primitive Fourier 平移 $S_{q,b}(j)$。它们落在一个固定数域，固定 $Dp^2$ 清全深度全部有限分母，各嵌入 $O(p^b\log p^b)$。真实 Katz epsilon 配对给
+$$
+ u_p(\pi/\bar\pi)^{n+1}S_{q,n+1}(j)
+ =p^n m_{q,n}(j)-p^{n-1}m_{q,n-1}(j),\quad b=n+1.
+$$
+此处 $u_p$ 是共同局部 period 单位，不当作全局代数数。逐层相加恢复全部原 measure，二阶读数是其 binomial 二矩。须证原矩在无穷多处非零。
 
 ## 保留的其他入口
 
@@ -80,13 +88,9 @@ R4180–4220 对 $E_{-39}:y^2=x^3+39x$ 给真正普通测度、全部 tame 迹�
 
 ## 执行状态
 
-数学计算只用公开仓库 Actions。每次实际 pull 后检查根与课题 README，至少每小时一次；有变只读差异并更新上方提交。每条结论单独立即推送；非快进立刻 pull --rebase 再推。08:55 UTC 运行环境再次断线，期间按最新远端父提交逐条公开保存和检查规则。09:07 UTC 终端恢复后已重新浅部分克隆、实际 pull 并核两份 README，规则未变。恢复记录已备份；可用期间继续每次推送前实际拉取。保留本会话目录及压缩恢复记录，不动其他会话文件。
+数学计算只用公开仓库 Actions。每次实际 pull 后核根与课题 README，至少每小时一次；变更只读差异并更新已读提交。每条结论立即独立推送；非快进即 pull --rebase 重推。08:55 UTC 第三次断线，期间按最新远端父提交逐条保存和核规则；09:08 UTC 已重新浅部分克隆、实际 pull，规则未变。终端可用时每次推送前实际拉取。恢复记录已备份；保留本会话目录，不动其他会话文件。
 
 ## 新增数学结论
-
-### R4260：One integral family of twisting correspondences identifies the three original tame–cyclotomic coefficients with boundaries of the genuine Beilinson–Flach tangent
-
-在 p 于原 tame 域全裂的正密度导子上，真实 q² 模曲线平移及固定旧二阶格给 BF 的整 norm 商比较，无 q−1 分母；同一 theta 切向的三个共链边界恰为原 A、B、C 乘实际严格 cup。边界源非零仍须目标二次项非零。[完整证明](results/R4260-one-integral-family-of-twisting-correspondences-identifies-the-three-original-tame-cyclotomic-coefficients-with-boundaries-of-the-genuine-beilinson-flach-tangent.md)。
 
 ### R4099：A fixed weight-two Hecke resolvent generates the complete primitive angular product traces of both rank-two Fermat targets
 
