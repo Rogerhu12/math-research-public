@@ -1,0 +1,28 @@
+# Material registration and curvature-controlled physical continuations
+
+The earlier numerical inputs and their failures are retained in [the preceding volume](R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md). Each test here identifies its actual physical input and its fixed or changing comparison metric.
+
+## An 86-piece physical correction at the true frozen middle
+
+Numerical evidence. [The original-movie solver](https://github.com/Rogerhu12/math-research-public/blob/84cb39bdaf9f02942c3acc6ccfcd03f2a4cceb9e/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/84cb39bdaf9f02942c3acc6ccfcd03f2a4cceb9e/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49184670282 subdivides each of the first 43 affine pieces into two, allows independent actual Cartesian fields at the resulting 87 stations, and keeps the last station and the entire reference middle fixed. The other 28 first-half cubic pieces remain exactly as previously certified. The second half follows by exchange. All three extra polar columns are identically zero, as checked for every returned field. The new spatial layer uses 80 angular spans on the specified radial knots.
+
+The comparison throughout is the actual original middle metric. At the 480-angle, ten-radial-offset material grid the degree-two time Bernstein bound on the entire first 86 pieces changes as follows. Curvature is measured at the two endpoints and the midpoint of each piece.
+
+| Physical step | Time-continuous metric bound at material samples, ppm | Largest sampled R abs(kappa) |
+|---|---|---|
+| -1 | 102.398175 | 0.997683658 |
+| 0 | 95.465945 | 0.999454541 |
+| 1 | 94.567394 | 0.999605344 |
+| 2 | 94.169086 | 0.999658440 |
+| 3 | 93.309365 | 0.999397164 |
+
+The final sampled initial radius is 1.493213207 or smaller and the sampled axial gap is .8964779088. These geometric values have no directed enclosure here. The new 228-piece whole movie is therefore a new numerical candidate. The untouched cubic portions retain their actual 96 ppm metric certificate, whereas the corrected affine portions still need spatial enclosures and whole-time tube tests. The first returned 93.309366 ppm diagnostic cannot be substituted for the original 106 ppm proof.
+
+Outputs frozen-0.npz through frozen-3.npz have SHA-256
+
+- Step 0 — 9cd8f534506dee1796549b720ec34a44e62d7de3c618d2f701dedcdd7389be03
+- Step 1 — a6ec317b319db3ca544548f22d68b11470a9ad33878bfc515c7887c743b273f7
+- Step 2 — a415bb0523cfa698b0ada09e133ee3123807e54db2c6e620ef1ed3d6d04c4c8b
+- Step 3 — bcaa15e947c3c9d971597db028ccf8fd18442606d0f1367bc5cf9b232e074784
+
+archive 16708396902 SHA-256 a2440d8bd93ca6e7818bad8abedd9cbff2cf227f11d6994a279b1130f371359e. The fields are reproducible from the committed source and parameters. An independent displaced material grid and more curvature times are the next calculation on these actual coefficients.

@@ -462,3 +462,5 @@
 - 2026-12-14 01:22:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 [均面积全时厚弯](results/R940-a-continuous-thick-sphere-with-exact-material-area-and-sub-ppm-integrated-half-trace.md) 中球即靶，面积形式精确，积分半迹余<.562 ppm，D₀<2.986436、管>.10003271D₀、同刻材>.30018576D₀像正；缺全谱及冻结精化。 [首末86段面积上增<5 ppm](results/R940-the-first-and-last-affine-pieces-change-area-by-less-than-five-ppm-upwards.md) 原物全时Bernstein积分，面积比在1−13 ppm与1+5 ppm间，均面积物该86段管>.29877225；中间56三次段续核。
 
 - 2026-12-14 01:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 新增 .github/workflows/r940-normal-displacement-142.yml，在原142段比较节点法向改形与C²材钟，按局部主率和整面位移复核。
+
+- 2026-12-14 01:24:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[原g连续实改93.310 ppm](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 前43拆86实改，原中球和其余56三次段不动；采样材点整时上界102.398→93.309 ppm，三时焦.999398。新228段须移网和全域法管证。
