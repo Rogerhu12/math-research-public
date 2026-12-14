@@ -97,7 +97,22 @@ Indeed subtracting the same interval can only increase width, and adding the sym
 
 ## Reproduction
 
-Use [the full position, area and arc program](../scripts/r940_a_single_positive_spatial_integration_form_for_the_whole_area_path_after_mirror_matching.py) at aceaa7927ed0248e419d44298a4ff7091661086e, [run 49268409961](https://github.com/Rogerhu12/math-research-public/actions/runs/49268409961), job 151580038527. The source checks the same displacement array digest, original parameters and panel coverage as in the 40-span proof. The sum is accumulated from interval endpoints using Arb.
+### Corrected joint run using every angular remainder
+
+Use the [recomputed physical integrals and arc lengths](https://github.com/Rogerhu12/math-research-public/blob/20a26af37fa214545ddcbbb52922da6faea20241/topics/visible-flex-new-mechanism/scripts/r940_joint_signed_arc_remainders_and_all_unrounded_time_controls_of_the_true_area.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/20a26af37fa214545ddcbbb52922da6faea20241/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 20a26af37fa214545ddcbbb52922da6faea20241. This is the run for all the quantitative claims in (1). See [run 49395921220, job 152032357134](https://github.com/Rogerhu12/math-research-public/actions/runs/49395921220/job/152032357134). It uses the [corrected angular quadrature](https://github.com/Rogerhu12/math-research-public/blob/20a26af37fa214545ddcbbb52922da6faea20241/topics/visible-flex-new-mechanism/scripts/r940_all_odd_remainder_intervals_in_the_physical_three_mirror_length_calibration.py), paying for the full radius of every odd coefficient before taking an angular integral. The spatial area program already pays all variable tails against absolute coefficient bounds as shown above. The source checks the displacement array digest, original parameters and full panel coverage. The sums use interval endpoints with Arb.
+
+The integrated allowance was enclosed by $4.96956600534\cdot10^{-5}\pm5.10\cdot10^{-17}$. The overall lower endpoint on link 52 exceeds $-.000272861525860$, and the upper endpoint on link 38 is below $.000557636492505$. Thus the original rounded constants and the $.000366$ half-width remain valid. The new archive records lower and upper endpoints separately.
+
+| Object | SHA-256 |
+|---|---|
+| Archive 16811559712 | 6636ba281d5d8b45287b10f6ce0cdbd6197d55dace6330b2d4c721f5ea2727bc |
+| File area-control.json | f41bc558f87ca1b5823c4d9f99809e5a892885ec7a9a3d83c27f09fb6113b799 |
+
+### Earlier run superseded for the arc and combined estimates
+
+The original arc step canceled odd powers even when an interval remainder could vary with the argument. A [first re-evaluation](https://github.com/Rogerhu12/math-research-public/actions/runs/49393782295) combined the repaired arc lengths with the original **formatted** area balls. Re-reading the printed balls enlarged the enclosures and only gave a range from about $-.000443$ to $+.000703$. Those serialized balls do not suffice to recover (1). This is why the corrected computation repeats the spatial integration and evaluates the final range before formatting the aggregate intervals. For traceability, the following original archive is kept as a historical record.
+
+See [the full position, area and arc program](../scripts/r940_a_single_positive_spatial_integration_form_for_the_whole_area_path_after_mirror_matching.py) at aceaa7927ed0248e419d44298a4ff7091661086e, [run 49268409961](https://github.com/Rogerhu12/math-research-public/actions/runs/49268409961), job 151580038527.
 
 | Object | SHA-256 |
 |---|---|

@@ -173,3 +173,5 @@
 2026-12-14：从570真六喷的高维诱导Gauss方程直接核查同一固定均值g的内禀K，逐姿用R³法向式核对，已启动实际采样；未作浮点排除。
 
 - 2026-12-14 21:56:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 以真实腰旧钟的可行弯角解为基，改为每角格三次Hermite角与共享导，按全部导数控制施正率、横率和轴差真约束。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
+
+- 2026-12-14 21:57:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 D Dnet三镜和全域面积联合修复完毕。全部奇次角余按绝对系数半径计，全空间面积在最终端点存盘前合并，原生49395921220全过。保原跨度<.000732和面积半幅<.000366，见results/R940-all-physical-areas-after-exact-mirror-calibration-from-one-integrated-form-per-cell.md。
