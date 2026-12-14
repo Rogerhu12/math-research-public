@@ -199,3 +199,5 @@
 - [R3397](results/R3397-a-radially-mixed-physical-field-on-the-central-shoulder.md) 固定R2698初面，在中央肩部加入含径向导数成本的实际混合场，完整运动<.94251124 ppb；从R3389每一正步λ均真降>.01943775λ，保全部几何与准确弧。
 
 - [R3620](results/R3620-two-complete-material-patches-through-the-central-pressure-arc.md) 同一压力运动第36弧可加入两种径角物理网格修正，端点与接缝不变，全域曲率与支撑检验通过。
+
+- [R3632](results/R3632-eight-physical-cubics-on-the-terminal-pressure-arc.md) 完整末弧保留仿射压力并增加七个实际内节点，八段三次位移保全几何，可与二十三外弧更新并用。

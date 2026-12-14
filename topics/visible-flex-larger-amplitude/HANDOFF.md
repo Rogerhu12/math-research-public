@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 57c13425f11b4ae1ede2b7e4667634b8ea8a0de2
+Latest README comparison: f3fd234794da318cc485fd2d59329fe8c754a6db
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -31,3 +31,5 @@ Latest README comparison: 57c13425f11b4ae1ede2b7e4667634b8ea8a0de2
 [R3397](results/R3397-a-radially-mixed-physical-field-on-the-central-shoulder.md) 固定R2698初面，在中央肩部加入含径向导数成本的实际混合场，完整运动<.94251124 ppb；从R3389每一正步λ均真降>.01943775λ，保全部几何与准确弧。
 
 [R3620](results/R3620-two-complete-material-patches-through-the-central-pressure-arc.md) 同一压力运动第36弧可加入两种径角物理网格修正，端点与接缝不变，全域曲率与支撑检验通过。
+
+[R3632](results/R3632-eight-physical-cubics-on-the-terminal-pressure-arc.md) 完整末弧保留仿射压力并增加七个实际内节点，八段三次位移保全几何，可与二十三外弧更新并用。

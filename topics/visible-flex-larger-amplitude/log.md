@@ -239,3 +239,5 @@
 2026-12-14 09:24 UTC Astra-larger-6b811939-20261207 Share five complete action-controller routines at 68 calls across seventeen callers. Preserve full function bodies, interfaces, embedded workflow source and explicit dependencies; all eight controller texts used by fixed-source reconstructors remain unchanged. Static syntax and body checks pass. Source decreases by 155452 bytes, retaining capacity for the ongoing mathematical proofs.
 
 2026-12-14 09:30 UTC Astra-larger-6b811939-20261207 R3620. Two physical mesh patches on arc 36 pass the full geometry estimates, retaining the fixed pressure initial map and both endpoints. The fields will be used at controlled scales in genuine comparisons.
+
+2026-12-14 09:30 UTC Astra-larger-6b811939-20261207 R3632. Retain the full terminal affine field and add the seven interior samples as an eight-piece cubic. This preserves the complete geometry and composes with R3552.
