@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：e551d1d9e4146d91470efb162d28ebbf7e1aea21。
+最近已读公开根与本题 README 的提交：0a7b7fa69bb5ec91d51d6d1c8e3b9a2171f84dd3。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -29,6 +29,8 @@
 ## D cap　整闭球实位移
 
 [短弦增长与大位窗](results/R940-a-short-chord-growth-bound-and-a-425-millionths-position-window-through-the-whole-motion.md)。整时距106基面≤.001764、曲率半径≥b即真管≥b（.298645≤b≤.30）。保三镜，若b=.29866、初≤.000080且末≤.000425则两宏量同刻。
+
+[热流新上界](results/R940-an-upper-heat-barrier-for-the-square-of-the-large-speed-divided-by-the-small-speed.md)。λ²/μ驻点四平方和、平面单触即仿射。改靶H₁/(1.000056)²可收整族，双活跃未排。
 
 [全压鞍切面](results/R940-the-volume-fraction-separates-both-pressure-laws-and-forces-saddle-tangents.md)。体积分数分离两号，压力几乎每点同一子列双饱和。局部K严格避−1/R²可排压力，含精确H₁、R=.29866。正误差层未排。
 
