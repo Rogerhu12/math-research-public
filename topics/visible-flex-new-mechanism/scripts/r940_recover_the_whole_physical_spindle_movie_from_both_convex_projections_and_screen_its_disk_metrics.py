@@ -26,10 +26,13 @@ from r940_join_the_rebuilt_spindle_returns_to_a_nonconvex_initial_unit_diameter_
 
 
 class ClippedCore:
-    def __init__(self,a):
+    def __init__(self,a,inner_radius=.60,cuts=None):
         self.a = a
+        self.inner_radius = inner_radius
         t = (a-.83)/.17
-        self.q, self.b = -.26+.1952*t, .29*t
+        if cuts is None:
+            cuts = (-.26+.1952*t, .29*t, .57-.225*t)
+        self.q, self.b, top = cuts
         v = np.linspace(0.,1.03,4591)
         G = a*np.sin(v)
         H = np.sqrt(1-G*G)
@@ -37,9 +40,9 @@ class ClippedCore:
         d = a*np.cos(v[-1])/H[-1]
         tip = z[-1]-d*G[-1]
         beta = np.linspace(np.arcsin(G[-1]), np.pi/2,3193)[1:]
-        self.height = np.r_[z-.6*G, tip+(d-.6)*np.sin(beta)]
-        self.radius = np.r_[a*np.cos(v)-.6*H, (d-.6)*np.cos(beta)]
-        self.top = min(.57-.225*t,self.height[-1])
+        self.height = np.r_[z-inner_radius*G, tip+(d-inner_radius)*np.sin(beta)]
+        self.radius = np.r_[a*np.cos(v)-inner_radius*H, (d-inner_radius)*np.cos(beta)]
+        self.top = min(top,self.height[-1])
         if self.q+self.b*self.top > np.interp(self.top,self.height,self.radius):
             lo,hi=0.,self.top
             for _ in range(40):
@@ -111,15 +114,19 @@ def offset_radius(u,core,offset):
 
 
 class UpperSurface(TwoBodySurface):
+    def make_first_core(self):
+        return ClippedCore(self.a)
+
     def make_fillet(self):
-        self.first=ClippedCore(self.a)
+        self.first=self.make_first_core()
+        self.first_length=self.first.inner_radius+.202
         density=int(os.environ.get('CONTOUR','120'))
         lat=np.linspace(0.,np.pi/2,density+1)
         phi=np.linspace(0.,np.pi,2*density+1)
         v,s=np.meshgrid(lat,phi,indexing='ij')
         directions=np.stack((np.cos(v)*np.cos(s),np.cos(v)*np.sin(s),np.sin(v)),axis=-1)
         Y,_=offset_radius(directions.reshape(-1,3),self.core,.427)
-        E=(norm(self.first.residual(Y))-.802).reshape(v.shape)
+        E=(norm(self.first.residual(Y))-self.first_length).reshape(v.shape)
         pieces=contour_generator(x=phi,y=lat,z=E).lines(0)
         pieces=[p[:-1]+f*(p[1:]-p[:-1]) for p in pieces if len(p)>1
                 for f in np.arange(5)/5.]
@@ -130,7 +137,7 @@ class UpperSurface(TwoBodySurface):
         for k in range(7):
             first=self.first.residual(Y);second=self.core.residual(Y)
             one,two=norm(first),norm(second)
-            e1,e2=one-.802,two-.427
+            e1,e2=one-self.first_length,two-.427
             n1,n2=first/one[:,None],second/two[:,None]
             mix=dot(n1,n2)
             den=1-mix*mix
@@ -138,7 +145,7 @@ class UpperSurface(TwoBodySurface):
             Y-=((e1-mix*e2)/den)[:,None]*n1+((e2-mix*e1)/den)[:,None]*n2
             Y[:,1:]=abs(Y[:,1:])
         first=self.first.residual(Y);second=self.core.residual(Y)
-        self.screen=float(max(np.max(abs(norm(first)-.802)),np.max(abs(norm(second)-.427))))
+        self.screen=float(max(np.max(abs(norm(first)-self.first_length)),np.max(abs(norm(second)-.427))))
         if self.screen>2.e-5:raise ValueError(('contact residual',self.screen))
         t=np.linspace(0.,1.,137)[None,:,None]
         self.fn=unit((1-t)*unit(first)[:,None,:]+t*unit(second)[:,None,:]).reshape(-1,3)
@@ -149,12 +156,12 @@ class UpperSurface(TwoBodySurface):
         signs=np.ones_like(direction)
         signs[:,1:]=np.where(direction[:,1:]>=0,1.,-1.)
         u=direction*signs
-        X,N=offset_radius(u,self.first,.60)
+        X,N=offset_radius(u,self.first,self.first.inner_radius)
         kept=norm(self.core.residual(X+.202*N))>=.427-1.e-8
         indices=np.flatnonzero(~kept)
         if len(indices):
             Y,V=offset_radius(u[indices],self.core,.225)
-            exposed=norm(self.first.residual(Y+.202*V))>=.802-1.e-8
+            exposed=norm(self.first.residual(Y+.202*V))>=self.first_length-1.e-8
             take=indices[exposed]
             X[take]=Y[exposed];N[take]=V[exposed]
             kept[take]=True
