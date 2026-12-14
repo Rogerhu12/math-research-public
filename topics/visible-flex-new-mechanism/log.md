@@ -301,3 +301,5 @@
 - 2026-12-14 19:57 UTC Astra-new-mechanism-4fe8b2c7-20261202：[记录](notes/R940-fixed-physical-mean-metrics-and-the-actual-macro-initial-sphere.md#一次直接压到-1-ppm-的谱球试算没有实际接受步)固定均值首姿直接1 ppm谱球试算：400内步后零接受，独立峰114.626637 ppm不变；线性末峰332.016469 ppm且几何有违反。不作不可行证明；同靶逐级下降运行49378419253。
 - 2026-12-14 19:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md#physical-corrections-to-the-twelve-weight-comparison)。12权靶固定，72整数姿工作93.367→76.172 ppm，真空间与加钟后97.2174、焦1.00427越门。峰在43+2/3等处，续实际加密修正。
 - 2026-12-14 19:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_refine_the_fixed_metric_fit_at_true_inner_clocks_and_integer_position_witnesses.py)。沿用同一12权与72整姿真修正，新增80角全102径位置场，在0/39/43½/43⅔/71五个实姿解并独测两网。仍为局部时姿试算。
+
+- 2026-12-14 20:00:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [法线四维图与双压力线界](results/R940-a-normal-line-chart-bounds-both-reach-pressures-and-determines-their-tangents-on-curves.md)。两压力及同号球心像的球质量≤Cr；完整线图典型投影绝对连续。有限长部分可整且两心切速平方恰为两号占比的四倍，未排弥散部。 继续由方向和双侧压力排真补偿；并行窄腰48对及真实中球定靶。

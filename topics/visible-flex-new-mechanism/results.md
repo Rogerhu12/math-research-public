@@ -1,5 +1,7 @@
 # results：当前结论与完整历史索引
 
+- [法线四维图与双压力线界](results/R940-a-normal-line-chart-bounds-both-reach-pressures-and-determines-their-tangents-on-curves.md)。两压力及同号球心像的球质量≤Cr；完整线图典型投影绝对连续。有限长部分可整且两心切速平方恰为两号占比的四倍，未排弥散部。
+
 - [同一材位场的八时面积下界](results/R940-eight-physical-times-bound-the-error-of-every-common-additive-position-field.md)。十一补宏物在同一空间坐标系的八个真姿有开片面积应力，任何逐姿共加同一 $P$ 的保管列都有严格正谱底。
 
 - [全时凸平均下界](results/R940-fifteen-physical-directions-separate-the-full-continuous-convex-hull-of-pose-metrics.md)。四张实运动任时间概率测度定靶>93.07212125 ppm。沿用这些靶冲1 ppm至少一足的实微分改变量>46.03497 ppm。
