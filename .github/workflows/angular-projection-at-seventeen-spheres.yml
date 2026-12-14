@@ -1,8 +1,8 @@
-name: Match all eight obstruction times by one comparison tensor and independent graph heights
+name: Exact transverse graph support and principal curvature tests after joint material fitting
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_joint_free_comparison_and_true_spline_graphs_at_all_eight_normal_obstruction_times.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_the_straight_transverse_graph_with_true_support_both_curvatures_and_a_tangent_material_chart.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -52,7 +52,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_signed_quadratic_midpoint_weights_in_the_coupled_physical_pressure_solve.py
             /topics/visible-flex-new-mechanism/scripts/r940_equivariant_world_cubic_deformations_of_the_forty_span_positions_and_the_independent_focal_retest.py
             /topics/visible-flex-new-mechanism/scripts/r940_two_component_material_diffeomorphisms_and_ambient_cubics_with_the_axial_labels_fixed.py
-            /topics/visible-flex-new-mechanism/scripts/r940_joint_free_comparison_and_true_spline_graphs_at_all_eight_normal_obstruction_times.py
+            /topics/visible-flex-new-mechanism/scripts/r940_the_straight_transverse_graph_with_true_support_both_curvatures_and_a_tangent_material_chart.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -169,13 +169,13 @@ jobs:
       - name: Investigate the fourth scalar equation and both signed curvatures
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_joint_free_comparison_and_true_spline_graphs_at_all_eight_normal_obstruction_times.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_the_straight_transverse_graph_with_true_support_both_curvatures_and_a_tangent_material_chart.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json
 
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: shared-graphs
-          path: shared-graphs.npz
+          name: transverse-controls
+          path: transverse-controls.npz
           retention-days: 14
           if-no-files-found: error
