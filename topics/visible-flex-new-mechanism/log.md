@@ -160,3 +160,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 
 - 2026-12-14 15:08:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。原真71线>75.2754578被新扩幅松动，70与71的十二对均整时<75.25。足改725对75.5，整球仍75.75。
 - 2026-12-14 15:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [全格四分时真控点](notes/R940-eight-signed-physical-matrices-and-a-free-metric-in-the-quartic-control-update.md#recovering-all-285-real-time-controls-without-retaining-their-full-jacobians)。双侧1140矩阵共靶投影、实际Gram伴随和时间逆Bernstein的直接等价式。
+
+- 2026-12-14 15:11:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。固定双网五姿与同一Hermite靶，在全部训练与复测格中给两材分量加紧支撑三次场，另三新格复测。

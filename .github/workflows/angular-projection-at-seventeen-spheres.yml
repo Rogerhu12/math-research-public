@@ -1,8 +1,8 @@
-name: Continue the moving graph on both critical links of the same Hermite comparison
+name: Transfer coincident pressure to local material changes at one fixed comparison
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_both_curvature_critical_links_on_one_fixed_hermite_metric_with_graph_and_material_continuation.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_local_pressure_on_the_two_inverse_material_components_of_the_five_frozen_hermite_positions.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -54,7 +54,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_two_component_material_diffeomorphisms_and_ambient_cubics_with_the_axial_labels_fixed.py
             /topics/visible-flex-new-mechanism/scripts/r940_all_angular_quarter_knots_in_the_coupled_true_interior_height_and_full_inverse_material_chart.py
             /topics/visible-flex-new-mechanism/scripts/r940_a_fixed_hermite_reference_for_both_material_coordinates_including_the_last_polar_span.py
-            /topics/visible-flex-new-mechanism/scripts/r940_both_curvature_critical_links_on_one_fixed_hermite_metric_with_graph_and_material_continuation.py
+            /topics/visible-flex-new-mechanism/scripts/r940_local_pressure_on_the_two_inverse_material_components_of_the_five_frozen_hermite_positions.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -188,22 +188,22 @@ jobs:
           unzip clocks.zip 'all-times.npz'
           for delay in 0 10 30 90; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16765205966/zip" > warm.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16769391317/zip" > warm.zip; then break; fi
           done
-          echo '5013cdf765386d776eb200234380a591e9b37678b91e1d244426701e84fbd18e  warm.zip' | sha256sum -c -
+          echo 'fbee7b424e1cb63e6d979b628931cafd6ab9bc78c2475c78797073b0a2d9f94c  warm.zip' | sha256sum -c -
           unzip -p warm.zip retained.npz > parent-graphs.npz
-      - name: Recalibrate five linked physical controls then test the Cartesian and chart interpolants
+      - name: Solve compact material changes on five grids and retest three additional grids
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_both_curvature_critical_links_on_one_fixed_hermite_metric_with_graph_and_material_continuation.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_local_pressure_on_the_two_inverse_material_components_of_the_five_frozen_hermite_positions.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json
 
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: critical-links
+          name: local-gauges
           path: |
-            retained.npz
-            retested.npz
+            gauges.npz
+            retest.npy
           retention-days: 14
           if-no-files-found: error
