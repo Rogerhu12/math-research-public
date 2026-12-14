@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 0038fbab2a9b0daea16f10b4ef64ccd2847d9a1b
+Latest README comparison: 1ee38176592135ab61df7e865f7cf7468d28eb36
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -19,3 +19,5 @@ Latest README comparison: 0038fbab2a9b0daea16f10b4ef64ccd2847d9a1b
 - R3524 固定完整压力初面，R3576/R3608 完整压力运动 <311 ppb，已去末冻结返程，接 R3580 前两级保持两次全程真降。另固定 1/128 初面仍有四次真降至 <.468446。继续实际混合 Gram 的全时间包围。
 
 [R3552](results/R3552-twenty-three-cubic-updates-on-the-full-pressure-motion.md) 同一完整压力初面在二十三弧加入实际三次位移，逐项保嵌入、reach、位移及所有冻结接缝。
+
+[R4083](results/R4083-simultaneous-material-witnesses-on-the-original-b-sequence.md) 在原 B 初面上统一选定旧见证与新增钟的实现，保十七次真降并给该固定选择 M>.41687 ppb；非任意旧平滑选择的下界升级。

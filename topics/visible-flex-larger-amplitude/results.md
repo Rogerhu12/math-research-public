@@ -187,3 +187,5 @@
 - [R3807](results/R3807-a-local-angular-extension-to-the-left-of-the-b-interval.md) 原 B 八组全域 Gram、几何及接缝全部通过，准确闭段扩至 [7/12,5/8]；仍是 R3783 的十七次全程真降及 .41575<M<.421654，不另计下降。
 
 - [R3552](results/R3552-twenty-three-cubic-updates-on-the-full-pressure-motion.md) 同一完整压力初面在二十三弧加入实际三次位移，逐项保嵌入、reach、位移及所有冻结接缝。
+
+- [R4083](results/R4083-simultaneous-material-witnesses-on-the-original-b-sequence.md) 在原 B 初面上统一选定旧见证与新增钟的实现，保十七次真降并给该固定选择 M>.41687 ppb；非任意旧平滑选择的下界升级。
