@@ -1,8 +1,8 @@
-name: Refine the last contact cell in the 1565 term physical correction
+name: Both physical time directions and all affine and cubic pieces on the joint correction
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_the_last_joint_strain_cell_and_initial_witness_in_the_1565_term_motion.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_position_jets_of_the_joint_72_real_controls_with_the_full_cubic_history.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -10,7 +10,7 @@ permissions:
 jobs:
   rolling_disk:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 70
     env:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -42,7 +42,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_interval_enclosure_for_successive_compact_cartesian_controls_on_the_43_affine_links.py
             /topics/visible-flex-new-mechanism/scripts/r940_verify_frozen_material_ceilings_after_each_accumulated_physical_update.py
             /topics/visible-flex-new-mechanism/scripts/r940_refine_the_persistent_material_ceilings_including_endpoint_pulses.py
-            /topics/visible-flex-new-mechanism/scripts/r940_the_last_joint_strain_cell_and_initial_witness_in_the_1565_term_motion.py
+            /topics/visible-flex-new-mechanism/scripts/r940_position_jets_of_the_joint_72_real_controls_with_the_full_cubic_history.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -64,6 +64,17 @@ jobs:
           fetch-depth: 1
           filter: blob:none
           path: affine
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
+            /topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '347a16113ba2d21eafa954b9afe782ab35f6e730'
+          fetch-depth: 1
+          filter: blob:none
+          path: support
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
@@ -187,21 +198,14 @@ jobs:
           echo '39461b1a1feb203fda3435e7363509a93f15c9b5fed0116e8721b5184f1c5dff  successive-3.json' | sha256sum -c -
           for delay in 0 10 30 90; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16727245714/zip" > adaptive.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16728855060/zip" > adaptive.zip; then break; fi
           done
-          echo '9e0ade21f1350a5a21e688fb2710c4de56590a085d9e7d5c5c194b4073bba37d  adaptive.zip' | sha256sum -c -
-          unzip adaptive.zip 'curvature-5.json'
-          echo '21fee5bfc4bce94e7e909c903df7b29ea88258717da7b6d7881276414909772a  curvature-5.json' | sha256sum -c -
-          for delay in 0 10 30 90; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16727122184/zip" > adaptive.zip; then break; fi
-          done
-          echo 'fa5b3ae117f1e64ff2faa35ad06ffc2b8573dd2d5a52ef10c169f80d9aacadef  adaptive.zip' | sha256sum -c -
-          unzip adaptive.zip 'unequal-7.json'
-          echo 'a5e5967132834a30ea54a2eb0bbc48effe2fc6f7e89caf1e99902d9981058e63  unequal-7.json' | sha256sum -c -
-      - name: Check all links at each changed cell and verify physical focal radius
+          echo 'fd0270f778a904527098588b0ea71d66420500c68560fa6c2c092a1bec2cf128  adaptive.zip' | sha256sum -c -
+          unzip adaptive.zip 'pressure-position.npz'
+          echo '53865509d978460e1aa3157223578a5bf4e32c9ac74d54e4cf15fc600991e668  pressure-position.npz' | sha256sum -c -
+      - name: Enclose both halves on the selected material cells with a common tensor
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_the_last_joint_strain_cell_and_initial_witness_in_the_1565_term_motion.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_position_jets_of_the_joint_72_real_controls_with_the_full_cubic_history.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python "$program" "cubic/$parameters" "affine/$parameters" "affine/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" compact-pulses.json successive-1.json successive-3.json curvature-5.json unequal-7.json
+          python "$program" "support/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" "support/$parameters" "affine/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" pressure-position.npz
