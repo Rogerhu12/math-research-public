@@ -307,3 +307,5 @@
 
 - 2026-12-14 12:53:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。九真姿改用每姿实法线取样的C²样条方向场、全径全角单标量及双材图，复验姿差焦界。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
 - 2026-12-14 12:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [285再步](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md)。49283240037 73.45靶独网79.624418、焦1.00007941，弃此迭代；转分散峰和三镜联投。
+
+- 2026-12-14 12:57:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。原40段实像的双向材料跨格校验，60格中2格仍在77.64档，未胜单向。

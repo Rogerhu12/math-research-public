@@ -419,3 +419,21 @@ The zero-step center here is the newly fitted comparison tensor. The independent
 | fine-interior.npz | eb5f96a9866193142ac360768658d35b8945703dbc0843307760ca451f4a800f |
 | Training retest | 0e0c9b02df5d87f1642071d8b3d8583ebc64d4a4c54b2afb6774dabbc25441c7 |
 | Independent retest | 1695e9c3e7df585b1fca059cb4f6ba33f730aa9d797832c6e03aded48b84159b |
+
+## A two-coordinate material change across both kinds of knots
+
+[Program](../scripts/r940_a_pair_of_material_coordinates_crossing_both_original_mesh_directions_on_the_forty_span_sphere.py) at 972210912353de1d2f8f748bf6d756cd838ea345, [run 49289786280](https://github.com/Rogerhu12/math-research-public/actions/runs/49289786280), job 151653903515. Return to the original forty-span images on the same support as the [radial construction](../results/R940-the-original-forty-span-images-below-77-25-ppm-by-moving-only-the-radial-material-coordinate.md). Use its two basis functions for **each** component of the shift $(u,w)$ in $(v,\phi)$. Coordinates are on the representative side, so a positive $w$ on side 1 shifts the reflected original angle negatively. Check the two arguments by integrating the two first derivatives of the physical metric on the segment to the new point. Include the angular and radial neighbor boxes simultaneously. The angular derivative of each Cartesian column is taken before angular degree reduction. Its inner products with the old columns, including the transposed terms, enclose the full angular derivative of the metric.
+
+In the fixed frame let $P$ be the derivative of the shift and $M$ the metric at the moved point. Write $C$ for the bilinear interpolant of the reference metric at the four spatial corners. Enclose $P^TM+MP$ by evaluating $P^TC+CP$ with explicit products of $P$ and the four bilinear weights. Bound $M-C$ by the hull of the pre-shift control differences plus the same integral allowance. Use intervals for $P^TMP$. The search ran 48 cuts with a magnitude tax of .010, at most .65 micro-units per coefficient, and 16 training times per link. Its center estimates had a persistent gap. Four side and time pairs survived rounding. On the 60 closed support pairs the interval implementation returned the following first successful thresholds.
+
+| ppm | 75.75 | 76 | 76.5 | 77.25 | 77.64 |
+|---|---:|---:|---:|---:|---:|
+| Count | 50 | 4 | 4 | 0 | 2 |
+
+The last two are $(110,76)$ and $(111,76)$. This search therefore did not improve the existing 77.25 ppm radial certificate. It provides a way to test shifted angular arguments in addition to the original radial variable.
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16752333462 | 75acee5f6d57ec36b4eb0018f44466fe3c9ece492040f440e6d229360943f3a8 |
+| chosen.json | 3a69289a3dfee4419ace00b3bce69629029f8f986704420e9dab3cf459fdc47b |
+| support.json | db2cef422165afef9ea4547412e85dacca491a10396b27bba6e28c20ec069882 |
