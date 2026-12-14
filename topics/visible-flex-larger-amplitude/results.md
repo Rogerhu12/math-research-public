@@ -153,3 +153,5 @@
 - [R3783](results/R3783-seventeen-strict-whole-sphere-decreases-on-b.md) 原 B 同初面、同度量、整球整时第十七次严格下降，.41575<M<.421654<.42720889990195512 ppb，保全部准确弧、指定姿势、厚度及像移。
 
 - [R3353](results/R3353-a-quintic-field-on-the-left-chord.md) 固定 R2698 初面，左弦加 quintic 场并严格检验二次 Gram 项，全程 <1.3359651 ppb；比 R3333 真峰每一正步 s 下降 >.0640395s，保准确弧与全域几何。
+
+- [R3606](results/R3606-an-accurate-first-short-arc-with-unchanged-whole-motion-peaks.md) 固定 R3526 初面，整球在 [.013671875,.015225383132953851] 上误差 <.009990022531 ppb、半距降 >.00102654；明确接续保原十一全程下降与全域几何。

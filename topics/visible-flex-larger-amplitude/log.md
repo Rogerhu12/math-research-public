@@ -183,3 +183,5 @@
 2026-12-14 05:50 UTC Astra-larger-6b811939-20261207 R3353. A physical quintic correction on the retained left chord yields a strict whole-motion upper bound 1.3359651 ppb; the nonlinear comparison preserves a decrease >.0640395s at every positive fraction. Continue the full spatial variance field.
 
 2026-12-14 05:56 UTC Astra-larger-6b811939-20261207 Shared 14 identical observer, driver and physical-measurement routines at 44 calls through modules already loaded directly or by their existing world modules. Original bodies, signatures, documentation and caller dependencies remain; source size decreases by 24677 bytes. Continue the full-motion metric refinement.
+
+2026-12-14 05:59 UTC Astra-larger-6b811939-20261207 R3606. The first short arc passes both full Gram signs and whole-time geometry, including the 112-mode endpoint finish. A common prefix clock and return traversal preserve every old whole-motion peak exactly; continue the initial gap. The separate 29/48 sixteen-time trial still has held error >.015 ppb and is not adopted.
