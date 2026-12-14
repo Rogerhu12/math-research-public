@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3590（One rational sequence of central-value ratios converges to the powers of the original Fermat orders at every retained prime）**。同一列固定驯导子中央 L 值比为真有理数，在每个保留 p 同时收敛到整数底的原 Katz 阶次幂，有限处精确赋值全对角；仍缺真实简约分母控制以迫阶二。[完整证明](results/R3590-one-rational-sequence-of-central-value-ratios-converges-to-the-powers-of-the-original-fermat-orders-at-every-retained-prime.md)。
+
 - **R4083（The last primitive pole is a common Hasse constant and the ordinary digit uses only the last third of one fixed logarithmic sequence）**。原普通数位仅由一个固定对数序列的末约三分之一读取；最后简单极的共同 Hasse 项、固定基点常数及多项式余项在原泛函全消。[完整证明](results/R4083-the-last-primitive-pole-is-a-common-hasse-constant-and-the-ordinary-digit-uses-only-the-last-third-of-one-fixed-logarithmic-sequence.md)。
 
 - **R4079（One fixed logarithmic germ on the primitive fiber removes the upper two thirds of every old pole without changing the original residue）**。独立于 p 的旧反枝对数序列逐项给真实高主部，可删除每个旧极的上约三分之二且不改原 O 留数，无新极。[完整证明](results/R4079-one-fixed-logarithmic-germ-on-the-primitive-fiber-removes-the-upper-two-thirds-of-every-old-pole-without-changing-the-original-residue.md)。

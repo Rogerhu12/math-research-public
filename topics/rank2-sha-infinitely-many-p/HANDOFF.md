@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：9cbc20190d84a0079ed3f1f6a355e6b8cd2c2785
+最近读过的提交：014d0e93db27a0b506c4a2c326742f11554a5c5e
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）；有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留完整入口。
 
@@ -54,10 +54,6 @@ R3880–3892 的 Kato 整格、R4112 共同参考、旧七幂塔与 Heegner 入�
 
 ## 新增数学结论
 
-### R4240：Two fixed rational points on one semiabelian variety realize the original cross Bocksteins with a transcendental projective ratio
-
-同一固定半阿贝尔群上的两枚有理点给原 strict 交叉 Bockstein 全 p 读数；65 个固定 Heegner 源在每个好 p 有一对实际超越比，原 κ 比较仍缺。[完整证明](results/R4240-two-fixed-rational-points-on-one-semiabelian-variety-realize-the-original-cross-bocksteins-with-a-transcendental-projective-ratio.md)。
-
 ### R3337：A fixed rational two-variable kernel removes all old poles before one power trace reads the original central digit
 
 一个固定代数双变量补偿核在源端消掉全部旧极，真一维相对 Gauss–Manin 类及一次幂迹精确读取原中央量；移动 Taylor 索引和两次整除仍保留。[完整证明](results/R3337-a-fixed-rational-two-variable-kernel-removes-all-old-poles-before-one-power-trace-reads-the-original-central-digit.md)。
@@ -85,3 +81,7 @@ R3880–3892 的 Kato 整格、R4112 共同参考、旧七幂塔与 Heegner 入�
 ### R4083：The last primitive pole is a common Hasse constant and the ordinary digit uses only the last third of one fixed logarithmic sequence
 
 原普通数位仅由一个固定对数序列的末约三分之一读取；最后简单极的共同 Hasse 项、固定基点常数及多项式余项在原泛函全消。[完整证明](results/R4083-the-last-primitive-pole-is-a-common-hasse-constant-and-the-ordinary-digit-uses-only-the-last-third-of-one-fixed-logarithmic-sequence.md)。
+
+### R3590：One rational sequence of central-value ratios converges to the powers of the original Fermat orders at every retained prime
+
+同一列固定驯导子中央 L 值比为真有理数，在每个保留 p 同时收敛到整数底的原 Katz 阶次幂，有限处精确赋值全对角；仍缺真实简约分母控制以迫阶二。[完整证明](results/R3590-one-rational-sequence-of-central-value-ratios-converges-to-the-powers-of-the-original-fermat-orders-at-every-retained-prime.md)。
