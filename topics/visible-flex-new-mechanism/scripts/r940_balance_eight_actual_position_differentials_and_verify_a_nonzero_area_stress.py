@@ -75,9 +75,10 @@ def main():
         delta = arb(1)/10**exponent
         box = arb(0,delta)
         det = verify(tangents(basis,x+box,f+box),pre)
-        if abs(det)>0:
+        if abs(det)>arb(1)/10**9:
             result=dict(times=idx,local_angular_coordinate=str(x),radial_fraction=str(f),
-                        half_width=str(delta),determinant=str(det),density=str(abs(det).sqrt()),
+                        half_width=str(delta),determinant=str(det),determinant_lower=str(abs(det).lower()),
+                        density_lower=str(abs(det).sqrt().lower()),
                         position_source='C11, left material cell (6,50), original native derivative frame')
             print('BALANCED_STRESS_RECTANGLE',json.dumps(result),flush=True)
             Path('balanced-rectangle.json').write_text(json.dumps(result))
