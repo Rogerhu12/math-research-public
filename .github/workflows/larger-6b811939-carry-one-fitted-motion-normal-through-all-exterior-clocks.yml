@@ -1278,7 +1278,7 @@ jobs:
                       for i in chosen:
                           for k in range(5):
                               u=.25*k
-                              lookup[i+u]=np.stack(new_normals(old(i,u)))
+                              lookup[i+u]=np.concatenate(new_normals(old(i,u)))
                           print('FIT',i,mem(),flush=True)
                       return lookup
                   out=[]
@@ -1287,7 +1287,7 @@ jobs:
                   for i in chosen:
                       L,R=map(perturb,[fixed[i],fixed[i+1]])
                       nl,wl=fixed[i];nr,wr=fixed[i+1]
-                      nl=np.stack(nl);nr=np.stack(nr)
+                      breaks=np.cumsum(list(map(len,nl)))[:-1];nl=np.concatenate(nl);nr=np.concatenate(nr)
                       source=np.stack([fit[i+.25*k] for k in range(5)])
                       for u in np.arange(9)/8.:
                           Y=old(i,u)
@@ -1297,9 +1297,9 @@ jobs:
                           w=(1.-u)*wl+u*wr
                           n=(1.-u)*nl+u*nr
                           D=(1.-u)*L+u*R
-                          delta=np.einsum('i,ijk->jk',weights(u),source)-(1.-u)*source[0]-u*source[-1]
-                          T=jac(n)(w)
-                          Q=jac(n+delta)(w)
+                          delta=np.einsum('i,ij->j',weights(u),source)-(1.-u)*source[0]-u*source[-1]
+                          T=jac(np.split(n,breaks))(w)
+                          Q=jac(np.split(n+delta,breaks))(w)
                           tests=[]
                           for A0 in (D,T,Q,D+Q-T):
                               tests.append(address(gram(W@(G+A0*1.e-9))))
