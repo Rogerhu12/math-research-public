@@ -25,7 +25,7 @@ def freeze(poly):
     # Each enclosed coefficient can depend on the point in [-1,1]. Only
     # the midpoint polynomial is integrated through its even moments.
     radius=sum((abs(poly[i]-mid[i]).upper() for i in range(len(poly))),zero)
-    return mid,radius
+    return mid,radius.upper()
 
 
 def propagate(result,curves):
