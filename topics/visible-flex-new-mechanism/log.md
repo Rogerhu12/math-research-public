@@ -461,3 +461,4 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 12:14:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 冻结原四个g参数与幅度窗，完整保存30谐波、12极点项及所有已存径向结点；改解Gauss校准后的Codazzi，再比真实4.33077e-11的精度。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 12:16:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。三高峰簇上以原曲面真积分的径导包位移参数，在全部142链测局部纯改标。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+- 2026-12-14 12:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [双向真四压](scripts/r940_local_true_four_direction_cuts_on_all_interior_vertices_of_the_three_main_spatial_patches.py)。实际所有140个内点可动，在连续曲面控制上按真匹配方向求共同靶下降，并重验全集支撑。

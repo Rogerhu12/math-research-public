@@ -1,8 +1,8 @@
-name: Correct four more independent material contact regions toward 76 ppm
+name: Fit every active vertex on the main pressure patch with the matched direction test
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_four_separated_secondary_pairs_of_motion_contacts_away_from_the_main_parallel.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_local_true_four_direction_cuts_on_all_interior_vertices_of_the_three_main_spatial_patches.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -57,7 +57,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_four_separated_secondary_pairs_of_motion_contacts_away_from_the_main_parallel.py
+            /topics/visible-flex-new-mechanism/scripts/r940_local_true_four_direction_cuts_on_all_interior_vertices_of_the_three_main_spatial_patches.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -218,16 +218,27 @@ jobs:
           echo '4c2b145314708201b4ed5a1fa6118386739a26d347de0f25bc628192b0638867  adaptive.zip' | sha256sum -c -
           unzip adaptive.zip 'lifted-pressure.npz'
           echo '0d04243d5ee08d40b134c2cce2d3b67806b839371e407768d48b64a28eb7501b  lifted-pressure.npz' | sha256sum -c -
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: 'ec8badbd5775c50b7c11b3f82916e6f5b99379e8'
+          fetch-depth: 1
+          filter: blob:none
+          path: witnesses
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_free_common_metric_envelope_over_142_real_links_and_symmetric_mirrors.py
+            /topics/visible-flex-new-mechanism/scripts/r940_matching_chords_as_coupled_physical_displacement_rows_for_every_real_link.py
       - name: Check every physical cell altered by the derivative field
         run: |
           export PYTHONPATH=$PWD/projection/topics/visible-flex-new-mechanism/scripts:$PWD/topics/visible-flex-new-mechanism/scripts
-          program=active/topics/visible-flex-new-mechanism/scripts/r940_four_separated_secondary_pairs_of_motion_contacts_away_from_the_main_parallel.py
+          program=active/topics/visible-flex-new-mechanism/scripts/r940_local_true_four_direction_cuts_on_all_interior_vertices_of_the_three_main_spatial_patches.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           python "$program" "support/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" "support/$parameters" "affine/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" lifted-pressure.npz
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: four-secondary
+          name: all-interior-vertices
           path: |
-            support-*.json
-            chosen-*.json
+            support.json
+            chosen.json
           if-no-files-found: error
