@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：452f70103468afb5b7262ad441113beaa96d620b
+最近读过的提交：a60f6677ff8a6f912ed746a8b364199116d3ee71
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -38,10 +38,6 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 
 ## 新增数学结论
 
-### R3830：An unconditional socle and a cyclic positive-color Rankin numerator on every native Steinberg block at all large inert primes
-
-对所有充分大惰性 p（不需 clean），用真实迹/Hasse 导数及固定旧矩阵单位把 US/pS 与整个对端超奇异 Hodge 主块同构；S=T∨ 及积分良算子恢复 U₃ 给其 socle 恰由固定 w 张成。正色原端点配该 socle 为单位，Nakayama 因而使实际晶体格成为同一 Hecke 整序 T 的自由秩一模，原 eK₊ 生成 S、eH₊ 生成 US，T 为 Gorenstein；两 Steinberg 根每个原生新形式与固定秩二 f₊ 的中心 Rankin 值非零。两实际 CM 原始转移的约化对所有这些 p 恒依赖，饱和指标恒 p，故 R4484 的 δ 恒为 1。一般格仍保留反色比 c_Q aσ(a)、a∈T_O^ι；没有把高维格替换成 clean 的二次序，也没有推出固定曲线 usual Sha 对无穷 p 有限。[完整证明](results/R3830-an-unconditional-socle-and-a-cyclic-positive-color-rankin-numerator-on-every-native-steinberg-block-at-all-large-inert-primes.md)。
-
 ### R4635：Removing exterior primes by integral zero Hecke rows while preserving the original Fermat readings
 
 固定全部原始标记及最高真壳 Q 后，以惰辅助素 t 的奇估值强制 a_m(f₀)=0，并用 Qm=ℓ+12b 的真实四轨壳构造 ±144 的整枢轴。逐次禁止有限正偏移的 Eisenstein 范数，再用固定维 Selberg 素元组上界，得到同一个不可去素数集 E 满足 #E(X)≪_{Q,M,A}X/log^A X（任意固定 A）。按素数降序作整数三角消元，可把任意原乘积的外部支撑移到 E，完整保持原 Hecke 乘数、全部已指定局部精度与 11 非零见证；不取根。对最小可用 b，长边及两次测试例外配合短边 divisor bound，严格给未缩放 h(Z*)+Σ|nℓ|≤(1+h(Z))exp(o_{Q,M}(X loglog X/log X))。此界仍可能远大于输入高度；稀疏支撑不控制剩余指数，未闭合原无穷素数目标。[完整证明](results/R4635-removing-exterior-primes-by-integral-zero-hecke-rows-while-preserving-the-original-fermat-readings.md)。
@@ -49,3 +45,7 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 ### R3834：The unsquared Fermat endpoint as a genuine mixed theta series and a simultaneously nonzero first shell at both cubic colors
 
 同一原3掩模与q矩阵单位上构造真正两端混合 Brandt theta C，指定原生投影精确 eC=c_Q a eH₊，读取未平方的反色端点 a。全型 good 系数在 n<p/3 恒零。p≡2(mod9)的首壳 n=(p+1)/3：十八对单位轨的谐相位与3相位抵消，真3矩阵为[[0,−1],[1,0]]且系数±√−3/3；q有限主系列的Schur质量扣除四Borel切片仍正，故两色同一正密度进程首壳为单位。进一步对有限个 p mod9·19·37 类各固定一个真实分裂ray素元π，令n=(p+Nπ)/3，两共轭壳的q相位相同并合为Tr(π)/√−3，得到每个充分大惰p在p/3后固定宽度内两色共同的未投e Fourier单位。单位仍位于完整tame型；未证明其经e或原两CM Hodge子空间后非零，不能据此推出usual Sha无穷素数有限。[完整证明](results/R3834-the-unsquared-fermat-endpoint-as-a-genuine-mixed-theta-series-and-a-simultaneously-nonzero-first-shell-at-both-cubic-colors.md)。
+
+### R3838：The original Fermat digit is the only even cotangent and is already a square in the unclean Steinberg special fiber
+
+在所有充分大惰性 p 的真实 Steinberg Artin 主块上，令 E=T/(U)、m 为任一权 p 普通精细块长度，证明 E/soc(E)=k[v]/v^m×_k k[v]/v^m 且 socle 为偶；原 split good 算子 t 生成 E^ι=k[t]/t^(m+1)。原负末端 a=b₁t+…，b₁非零等价于原逆 Rubin 值赋值二并给整个 usual p-primary 有限；未除 p 的真实负 Rankin 分子首层为 c_Q b₁σ(b₁)t²H₊。m=2 的平方在两普通支都看不到的 socle，m=1 整特殊纤维平方为零。若原 primary 无限，则积分地 a∈rad(T)²、H₋∈rad(T)⁴US、K₋∈rad(T)⁴S；并未证明无穷多个 p 的首位非零。[完整证明](results/R3838-the-original-fermat-digit-is-the-only-even-cotangent-and-is-already-a-square-in-the-unclean-steinberg-special-fiber.md)。
