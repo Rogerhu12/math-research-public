@@ -1,8 +1,8 @@
-name: Fit local true Cartesian cap fields across the calibrated clock and all directions
+name: Compute signed spherical stress moments on the complete calibrated 142-link cap
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_joint_local_cartesian_splines_on_the_complete_calibrated_cap_and_its_untrained_intermediate_times.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_divergence_free_round_tensor_moments_and_real_angular_corrections_on_the_complete_calibrated_caps.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        modes: [32, 60]
+        modes: [20]
     runs-on: ubuntu-latest
     timeout-minutes: 300
     env:
@@ -57,6 +57,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_equivariant_world_cubic_deformations_of_the_forty_span_positions_and_the_independent_focal_retest.py
             /topics/visible-flex-new-mechanism/scripts/r940_two_component_material_diffeomorphisms_and_ambient_cubics_with_the_axial_labels_fixed.py
             /topics/visible-flex-new-mechanism/scripts/r940_joint_area_null_physical_and_material_corrections_at_every_angular_half_knot.py
+            /topics/visible-flex-new-mechanism/scripts/r940_divergence_free_round_tensor_moments_and_real_angular_corrections_on_the_complete_calibrated_caps.py
             /topics/visible-flex-new-mechanism/scripts/r940_joint_local_cartesian_splines_on_the_complete_calibrated_cap_and_its_untrained_intermediate_times.py
             /topics/visible-flex-new-mechanism/scripts/r940_optimize_one_smooth_comparison_with_the_complete_real_cap_positions_and_verify_intermediate_clock_values.py
             /topics/visible-flex-new-mechanism/scripts/r940_fit_the_two_entire_interchanged_caps_to_the_same_physical_middle_metric_with_a_signed_focal_penalty.py
@@ -180,7 +181,7 @@ jobs:
       - name: Calibrate the true waist and solve all three physical position components
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_joint_local_cartesian_splines_on_the_complete_calibrated_cap_and_its_untrained_intermediate_times.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_divergence_free_round_tensor_moments_and_real_angular_corrections_on_the_complete_calibrated_caps.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json ${{ matrix.modes }}
 
