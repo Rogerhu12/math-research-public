@@ -3,6 +3,10 @@ All numbers printed for diameter, support, curvature or degree here are
 sampled diagnostics. The finite identity of first forms follows algebraically.
 """
 from pathlib import Path
+import importlib.util as _formula_loader
+_formula_spec = _formula_loader.spec_from_file_location("_profile_formulas", Path(__file__).with_name("profile_formulas.py"))
+_shared = _formula_loader.module_from_spec(_formula_spec)
+_formula_spec.loader.exec_module(_shared)
 import os,json
 import numpy as np
 from scipy.integrate import solve_ivp
@@ -24,25 +28,9 @@ def scalar(x,k,B):
 
 class Profile:
     def __init__(self,k,B):
-        self.k,self.B=k,B
-        def rhs(x,y):
-            a=scalar(x,k,B)[4]
-            return y[1],-a*y[0],1/y[0]**2
-        self.end=24/B
-        self.ode=solve_ivp(rhs,(0,self.end),[1,0,0],dense_output=True,method="DOP853",
-                           atol=1.2e-13,rtol=2e-12)
-        if not self.ode.success:raise ValueError(self.ode.message)
+        return _shared.cap_transport_init(scalar, solve_ivp, self, k, B)
     def fields(self,x,L):
-        k,B=self.k,self.B
-        g,gp,I=self.ode.sol(x);r=1/g;u=gp/g
-        h,v,vp,vpp,Q,Qp=scalar(x,k,B)
-        up=-Q-u*u;upp=-Qp-2*u*up
-        rp=-u*r;rpp=r*(u*u-up)
-        a=r*h;ap=a*(v-u);app=a*((v-u)**2+vp-up)
-        s=u-v/4;sp=up-vp/4;spp=upp-vpp/4
-        b=h*s/L;bp=h*(v*s+sp)/L;bpp=h*((v*v+vp)*s+2*v*sp+spp)/L
-        z=L*I;zp=L*r*r;zpp=-2*u*zp
-        return r,rp,rpp,a,ap,app,b,bp,bpp,z,zp,zpp
+        return _shared.cap_transport_fields(scalar, self, x, L)
 
 
 def geometry(y,q,e):

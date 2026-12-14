@@ -6,6 +6,10 @@ from fractions import Fraction as F
 from math import comb,factorial
 import json,os
 from pathlib import Path
+import importlib.util as _formula_loader
+_formula_spec = _formula_loader.spec_from_file_location("_profile_formulas", Path(__file__).with_name("profile_formulas.py"))
+_shared = _formula_loader.module_from_spec(_formula_spec)
+_formula_spec.loader.exec_module(_shared)
 from flint import arb,ctx
 
 ctx.prec=128
@@ -70,29 +74,10 @@ def jd(i,t,g,gp):
     a,b=jet[i];return val(a,t)*g+val(b,t)*gp
 
 def h_at(x,t):
-    # f is even, f(0)=0, f'=t^3 times the Bernstein polynomial.
-    v=x.cosh().log()
-    f=A(0)
-    for i,c in enumerate(bern):
-        v-=t**(2*i+2)/(2*i+2)
-        f+=ar(c)*v
-    return (-2*B*f).exp()
+    return _shared.h_at(A, B, ar, bern, x, t)
 
 def march(g,gp,I,x,dx):
-    zero=A(0);t=x.tanh();box=hull(t,(x+dx).tanh());v=val(tabV,box)
-    av=absolute(v)
-    M=(absolute(g)+dx*absolute(gp))/(1-dx*dx*av/2)
-    tau=hull(zero,dx)
-    gc=g+tau*gp+hull(-M*av,M*av)*dx*dx/2
-    if not gc>0:raise ValueError("inverse radius")
-    dc=gp+tau*v*gc
-    zc=I+tau/square(gc)
-    gs=sum(dx**j*jd(j,t,g,gp)/factorial(j) for j in range(5))
-    ds=sum(dx**j*jd(j+1,t,g,gp)/factorial(j) for j in range(5))
-    gs+=dx**5*jd(5,box,gc,dc)/120
-    ds+=dx**5*jd(6,box,gc,dc)/120
-    In=I+dx/g**2-dx**2*gp/g**3+dx**3*(6*square(dc)/gc**4-2*v/gc**2)/6
-    return (finite(gs),finite(ds),finite(In)),(gc,dc,zc,box,hull(x,x+dx))
+    return _shared.directed_geometry_march(A, absolute, factorial, finite, hull, jd, square, tabV, val, g, gp, I, x, dx)
 
 def dot(v,w):return sum(a*b for a,b in zip(v,w))
 def cross(v,w):
