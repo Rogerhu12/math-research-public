@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：1a7154348aa372bd16be965732c944db67112126
+最近读过的提交：b0275aaccb5812e05fba520b2c7d120eaa15cb72
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -54,10 +54,6 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 
 ## 新增数学结论
 
-### R4027：Exact cancellation of the entire beta tail and the Frobenius eigenvalue of that tail for the undepleted original rational function
-
-单位删除源的整段 n≥pk beta 尾严格为零；未删除的固定 G 则以真实 Frobenius 标度 −π^((p−1)k)/π̄ 乘有限头部。[完整证明](results/R4027-exact-cancellation-of-the-entire-beta-tail-and-the-frobenius-eigenvalue-of-that-tail-for-the-undepleted-original-rational-function.md)。
-
 ### R4031：The exact minimum algebraic differential order of the full first tame quotient for the original rational source
 
 原固定 G 及真实单位删除源的完整 tame 商，最小代数微分方程阶均为 φ(p−1)/2，不能由一致有界阶连接承载整列。[完整证明](results/R4031-the-exact-minimum-algebraic-differential-order-of-the-full-first-tame-quotient-for-the-original-rational-source.md)。
@@ -81,3 +77,7 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 ### R3562：All simultaneous Hecke-neighbor division paths have exactly the ordinary face sums as geometric monodromy relations
 
 固定模曲线上任意有限组全 Hecke 邻居的整深解析除点 monodromy 仅受逐向 Hecke 面和约束；指定 CM 分支的原绕行仍须独立算术信息。[完整证明](results/R3562-all-simultaneous-hecke-neighbor-division-paths-have-exactly-the-ordinary-face-sums-as-geometric-monodromy-relations.md)。
+
+### R4224：The exact common distinguished and separated Hasse densities for the two genuine Gaussian rank-two targets
+
+两固定高斯秩二真目标的共同可用密度为9/64，其中3/32的 Hasse 方向分离；原普通一导不由裸 Lie 分离或 MW 高度定理推出。[完整证明](results/R4224-the-exact-common-distinguished-and-separated-hasse-densities-for-the-two-genuine-gaussian-rank-two-targets.md)。
