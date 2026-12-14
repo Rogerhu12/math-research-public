@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[中点集中另付对数环价](results/R940-compressing-the-positive-stress-toward-arc-midpoints-costs-logarithmic-transverse-variation.md)。正管径任号 T、λ=0，正质量 P 趋向弧中点时每一道对数壳都需横向变差。得具体 k>0 使 F≤(W−k)P，在管径正下界和全弦约束下有统一严格改进。
+
 [小管正切应力的均值价](results/R940-the-positive-transverse-stress-pays-only-the-mean-circular-price-in-the-small-radius-limit.md)。沿极限柱横向平衡去整弧均值以外各项。任号 T 的正支价从 .000325622 降至 .000217079，外载价不增。零载再用伸缩给全 T 价<.000108528+o(1)，其余正管径有 tan²(x/2)。
 
 [共端反射轴由 K 锁定](results/R940-an-opposite-arc-junction-reflects-the-directed-geodesic-across-the-curvature-gradient.md)。C¹,¹ 真等距极限像上，双号弧共端的公共渐近线必 dK=0 于该切向。有向切线跨角依梯度轴反射，K 及其一阶弧导跨角连续，|K′|=|∇K|/√(1−r²K)。
