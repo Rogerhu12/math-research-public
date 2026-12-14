@@ -1,8 +1,8 @@
-name: Test every cone step on the fine belt of the actual pressure peak
+name: Project every material site across 285 whole physical quarter-link poses
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_signed_matrix_steps_on_two_grids_from_the_first_complete_cone_table.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_entire_material_grid_projection_at_all_quarter_link_times_of_the_physical_motion.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -13,7 +13,7 @@ jobs:
     timeout-minutes: 300
     env:
       OPENBLAS_NUM_THREADS: '1'
-      OMP_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '4'
       PYTHONUNBUFFERED: '1'
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
@@ -58,7 +58,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_signed_matrix_steps_on_two_grids_from_the_first_complete_cone_table.py
+            /topics/visible-flex-new-mechanism/scripts/r940_entire_material_grid_projection_at_all_quarter_link_times_of_the_physical_motion.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -182,12 +182,12 @@ jobs:
       - name: Solve the whole set of quartic controls together across the whole moving surface
         run: |
           export PYTHONPATH=$PWD/projection/topics/visible-flex-new-mechanism/scripts:$PWD/topics/visible-flex-new-mechanism/scripts
-          program=active/topics/visible-flex-new-mechanism/scripts/r940_signed_matrix_steps_on_two_grids_from_the_first_complete_cone_table.py
+          program=active/topics/visible-flex-new-mechanism/scripts/r940_entire_material_grid_projection_at_all_quarter_link_times_of_the_physical_motion.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 110 73.2 .22
+          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 80 65. .00035
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: signed-belt
-          path: signed-belt.npz
+          name: whole-grid
+          path: whole-grid.npz
           retention-days: 14
           if-no-files-found: error
