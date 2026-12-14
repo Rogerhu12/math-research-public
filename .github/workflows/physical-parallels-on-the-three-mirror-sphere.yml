@@ -1,8 +1,8 @@
-name: Solve a variable common maximum over all 285 physical control rows
+name: Exclude one active time at a time and fit the second contact on all physical links
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_a_variable_common_peak_inside_the_285_control_motion_with_separate_geometry_limits.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_alternative_time_contacts_and_shoulder_guards_in_the_global_285_position_fit.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -58,7 +58,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_a_variable_common_peak_inside_the_285_control_motion_with_separate_geometry_limits.py
+            /topics/visible-flex-new-mechanism/scripts/r940_alternative_time_contacts_and_shoulder_guards_in_the_global_285_position_fit.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -182,12 +182,12 @@ jobs:
       - name: Solve the whole set of quartic controls together across the whole moving surface
         run: |
           export PYTHONPATH=$PWD/projection/topics/visible-flex-new-mechanism/scripts:$PWD/topics/visible-flex-new-mechanism/scripts
-          program=active/topics/visible-flex-new-mechanism/scripts/r940_a_variable_common_peak_inside_the_285_control_motion_with_separate_geometry_limits.py
+          program=active/topics/visible-flex-new-mechanism/scripts/r940_alternative_time_contacts_and_shoulder_guards_in_the_global_285_position_fit.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 120 63 .045 .019
+          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 110 68.5 .068 .026
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: minimax-quartic
-          path: minimax-quartic.npz
+          name: alternate-time
+          path: alternate-time.npz
           retention-days: 14
           if-no-files-found: error

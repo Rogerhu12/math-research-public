@@ -391,3 +391,4 @@
 - 2026-12-14 13:27:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。76.3652913真峰时2与35.75一侧改材角，实物不动整验76.3。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
 
 - 2026-12-14 13:28:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。原40实物按更高价格围所有活跃标签，时间再分及4×4局部方向包络。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+- 2026-12-14 13:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [真物理多时接触](scripts/r940_alternative_time_contacts_and_shoulder_guards_in_the_global_285_position_fit.py)。逐个排除主接触小时间段补充真实次接触的角和时，照原下标组导。旧123紧项进位移守门，原两格焦区增独网。
