@@ -1,8 +1,8 @@
-name: Free tensor for three controls of a new label nine interval
+name: Focal constraints for the symmetric interval at the actual ninth anchor
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_a_free_common_tensor_for_all_three_bernstein_controls_of_a_new_label_nine_affine_interval.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_cooptimizing_both_endpoints_of_a_short_interval_at_the_ninth_anchor_with_focal_constraints.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -40,7 +40,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_transport_the_true_sixteen_level_pose_changes_across_the_original_continuous_motion.py
             /topics/visible-flex-new-mechanism/scripts/r940_the_actual_five_pose_tangent_cost_and_a_sixth_order_cartesian_prediction.py
             /topics/visible-flex-new-mechanism/scripts/r940_joining_the_actual_sixteen_level_anchors_to_a_free_affine_segment.py
-            /topics/visible-flex-new-mechanism/scripts/r940_a_free_common_tensor_for_all_three_bernstein_controls_of_a_new_label_nine_affine_interval.py
+            /topics/visible-flex-new-mechanism/scripts/r940_cooptimizing_both_endpoints_of_a_short_interval_at_the_ninth_anchor_with_focal_constraints.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -78,6 +78,6 @@ jobs:
       - name: Co-optimize the three independent positions and a marked affine interval
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_a_free_common_tensor_for_all_three_bernstein_controls_of_a_new_label_nine_affine_interval.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_cooptimizing_both_endpoints_of_a_short_interval_at_the_ninth_anchor_with_focal_constraints.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           python "$program" "five/$parameters"

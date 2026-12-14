@@ -367,3 +367,4 @@
 - 2026-12-14 06:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 B。[整张面积形式、两曲率荷及真内距](results/R940-a-large-thick-moving-sphere-keeps-its-complete-area-form-both-gaussian-masses-and-one-global-distance.md)同一宏厚闭球全时等面积12.157、等标距2.228、总负部20；初D<2.002、管>.201、同末材>.63782且像>.004。单余盘现缺面积保持下的两向剪切。 初抛物帽49227986832、斜极口49228704634、原闭面积49229735386八整段。已逐项交叉核查核心凸支持、偏层和端法量词。
 
 - 2026-12-14 06:54:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。真点值 49230220764 入笔记；在 .github/workflows/angular-projection-at-seventeen-spheres.yml 作71姿与真实等变中姿联合投影，分法向与切向位移代价。
+- 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，以 `scripts/r940_cooptimizing_both_endpoints_of_a_short_interval_at_the_ninth_anchor_with_focal_constraints.py` 联解第9姿对称双端、线性焦限制及统一靶。
