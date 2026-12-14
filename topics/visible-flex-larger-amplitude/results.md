@@ -455,3 +455,5 @@
 - [R3557](results/R3557-a-full-step-from-one-linear-fit.md) 给出从一次线性拟合到完整真实严格下降步的充分判据；若每轮统一预算成立，80轮足够至.01，并延长同一W13既有一步的严格下降区间。
 
 - [R4523](results/R4523-a-smaller-implementation-cost-for-nonuniform-b.md) 保持原B初面及有限共同选择，把四个已有场的实施费用缩至.000005 ppb；同一整列的严格比较保留，不新计层。
+
+- [R4499](results/R4499-a-physical-correction-across-two-radial-strips.md) 用跨781/782共同支撑的实际场把该支撑压到<.401063；整体(.402664,.403963)，尚不与前一级整峰作严格比较。

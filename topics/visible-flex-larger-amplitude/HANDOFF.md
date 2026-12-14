@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 525ec3d054b3fab41fc946f2d3a0196b1d4432a7
+Latest README comparison: a79832c2011a5a9caf7175683dec2d44bf303497
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: 525ec3d054b3fab41fc946f2d3a0196b1d4432a7
 
 ## 最近结论
 
-[R4523](results/R4523-a-smaller-implementation-cost-for-nonuniform-b.md) 保持原B初面及有限共同选择，把四个已有场的实施费用缩至.000005 ppb；同一整列的严格比较保留，不新计层。
+[R4499](results/R4499-a-physical-correction-across-two-radial-strips.md) 用跨781/782共同支撑的实际场把该支撑压到<.401063；整体(.402664,.403963)，尚不与前一级整峰作严格比较。
