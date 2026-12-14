@@ -11,20 +11,19 @@ $$
 
 R3740、3744、3748、3752、3756–64 已将三条七幂塔的整个通常群在一个固定层以上的稳定性扩展到两型素数；例外至 $X$ 为 $O(\sqrt X)$。仍缺平凡角。R3768 在原双升层的反圆分深角得到单一可除线，不能由此排除原曲线的可除类。
 
-**统一缺口。** 须有一条固定秩≥2有理曲线或固定有限族，在无穷不同p有整个通常Sha[p∞]有限。E225原c_p及v(c_p)=整Sha长度已定，仍缺无穷c_p≠0。以下均为中间结论。
+**统一缺口。** 须一条固定秩≥2有理曲线或固定有限族，在无穷不同p有整个通常Sha[p∞]有限。E225原c_p及v(c_p)=整Sha长度已定，仍缺无穷c_p≠0。以下均为中间结论。
 
-**原读数。** R3698固定W_q(m)∈K¹；R4420的P(Z)=(1−Z)(1−Z³)²在split/inert均保whole usual判据。R3642原第二负权比的估值<4可排原usual正余秩，R3782将同一比放入六个真实权2周期。
+**原读数与高度。** R3698固定W_q(m)∈K¹；R4420保split/inert的whole usual判据。R4595的原有号角和满足log(2+|I_ang|)≤(1/2+o(1))logn；全坏迫logden≥(1/2−o(1))logn。R4448消原非单位极并保一致复界，但固定壳约分后仍有logden=2bJΣh(2s)+o(b)，稀薄素支持未补高度上界。
 
-**真角与分母。** R4595逐径向删层使标对在所有研究处为单位，保原C_{q,p}及固定11的非零读数。无径向角log的同一有理和I_ang满足log(2+|I_ang|)≤(1/2+o(1))logn；全坏p迫约分母logden≥(1/2−o(1))logn。R4448任意3^a次圆分Taylor校准消原非单位极、保精度及一致复界，分母仅ℓ≡1 mod3^a；但全部抵消后固定壳仍有logden=2bJΣh(2s)+o(b)。必须取得相反的严格高度上界，稀薄素支持未补它。
+R4599在全部r≤X真双端剪枝并消tame，总11损失o(X)，保W≠1；全坏迫logD≥(2−3/k−o(1))logn，现有上界仍n^{1+o(1)}。R4452两互素真Lucas整数的实际差保全部原导与11读数，大小主项仍φ(m)h(W)。R4603同一真素Hecke指数m可使两q的a_m≡1 mod D，原壳已有≳Y/log²Y个互斥私位、精确±144估值；真144次根给单位估值阵。全部深度、域、Q先固定，不能当作随研究p一致的小高度。
 
-R4599在全部r≤X的split/inert壳同时真剪枝，split再施1−a_rB+B²恰消tame。相邻深度控制总11损失o(X)，保同一W≠1；无需lcm提幂便在研究处本身≡1。全坏时真分母只在X外且旧立方旋转非平凡的split素，logD≥(2−3/k−o(1))logn，现有上界仍n^{1+o(1)}。R4452对原惰性本原积给两互素真Lucas整数U,V，支持精确读ord(W)=3m，且ℓ≡χ₋₃(ℓ) mod3m。实际整数ε(U−V)/(m/rad(m))保全部原导模p^{2j}及11精确j；大小主项仍φ(m)h(W)，未获跨壳省量。
+**实际整周期。** R3642原第二负权比估值<4可排原usual正余秩。R3782将它放入B_{p,∞}六个真实权2周期，|P₁/P₀|²=(H₂L₀/(H₁L₂))³；全部单腿范数和第一负权因子消掉。密度一满秩已证，原坏素仍迫指定处估值≥12。R3786真T₀₀单位；R3790两原最小newvector格中含固定w=θν|Y，Hasse边界恰余一维，两普通精炼投影非零。b=2的单位格仅含H₀/H₁；最小格与q旗向量格不能混用。
 
-**实际整周期。** R3782在B_{p,∞}的九格中三格由原L₁=0消失，另六格满足|P₁/P₀|²=(H₂L₀/(H₁L₂))³；单腿范数、adjoint及第一负权因子全消。带标签Galois角均值给密度一满秩及固定数域排除，原坏素仍迫指定处估值≥12。
+**原评价的当前入口。** R4456真普通权一余切严格为O/(p^d)，d=v_p(log(u′/u″)/(p√−3))。d=0时权p全Artin块为span(Aw,w^p)，原Ξ=a_p(h)w^p|Y，边界评价=a_p(h)×unit；原F̄₁=unit·fη^p/B。两q的min d=o(p/logp)不保证无穷clean p。
 
-R3786在原q三旗球、固定旧3测试及KS扭转下证明T₀₀为单位，三G/J线的饱和商循环且被p杀。R3790进一步在两原最小newvector格中恢复固定Wν|Y，饱和二维空间的Hasse边界恰余一维；两普通精炼投影均非零。LL真实det分量支撑、完整精炼socle及双数野惯性控制均保留。b=2的T₂₁₀、T₂₂₀至少一格单位，但仅含H₀/H₁。b=1的F₁W有真权p cusp lift供该商评价；尚缺其本原评价与原H₂/H₁的高位上界。最小newvector格与带旗向量格不能混用。
+R3794保全部旧迹的B^{2−p}Frob将原Ξ送入真权3 p-new乘积H=fηV_pW、K=V_pfηW，UH=−pK、UK=H；clean时完整主块四维、两α²=−p根各二维。原eH modp=unit·a_p(h)^p Θw。真参考P−αP*本原，仍缺原H+αK的本原或指数上界。R4460两完整普通支的good环在Artin点O上拉回，权p实际模pᵇ作用恰另损一位Tor；一枚真好惰素ℓ在两q同时读∓d_p，而CM源精确零。原Ξ=−(a_ℓ(h̃)/d_p modp)w^p|Y。该指定系数非零、clean素无穷性以及到原H₂高位的整比较仍须完成。
 
-**原全局类。** R3746的2t+lenF=vdetA及R3754的vB=I_oo+I_rr−I_or−I_ro均在指定BK整格。R3774给native全局p²可除；R3778两mixed高类及指定首除精确为零，四高腿测试全零。须原指数上界，参考单位或整除下界均不替代。R4440固定返回scheme的完整迹仍读原首位；R4444以新弱p-adic Schanuel为显式输入给两Hida差导数任意两列满秩，未传原mean，R4412无条件十一列仍在。其余固定曲线、野层、RC及原一动机入口见下文和完整索引。
-
+**原全局类。** R3746的2t+lenF=vdetA及R3754的四交数公式均在指定BK格。R3774只给原全局p²可除；R3778两mixed高类及首除全零。R4444以新弱p-adic Schanuel为显式输入给两Hida差导数任意两列满秩，仍未传原mean；R4412无条件十一列在。其余固定曲线、野层、RC和原一动机入口见下文及完整索引。
 R3317、3321 对每个良素导子都取 $M_q$ 为 $q-1$ 去固定坏集，$J_q=M_q/\gcd(M_q,H_q)$。[惰性导子律](notes/2026-12-13-an-exact-law-for-the-untrimmed-tame-symbol-at-inert-conductors-and-an-identity-between-its-densities-and-those-at-fully-split-conductors.md) $\Pr(p^k\mid J_q)=(1+p^{-2})(1-p^{-5})^{-1}p^{-t_p-k}$，$t_p$ 为整个通常长度。已知 $J_q/\mathrm{rad}(J_q)$ 极限分布的支撑由且仅由有限主部素数生成。须证明该支撑不能有限生成。R3776、3780 表明，拟统一 $c_p$ 的定标一动机须包含原有理点的两个方向；有限列 Steinberg 辅助商及环类域上的除点均不能代替。
 
 R3301、3305、3309、3313 的[固定半阿贝尔行列式](notes/2026-12-13-the-complete-prime-conductor-second-symbol-is-one-fixed-semiabelian-frobenius-determinant-times-the-same-local-scalar-without-any-reduction-group-exclusions.md)直接以原曲线计算：任意良素数 $q$，每个大素数幂 $p^a\mid q-1$，原二阶模符号整数 $H_q(g)=\sum_j\binom j2 F(g^j/q)$ 满足
