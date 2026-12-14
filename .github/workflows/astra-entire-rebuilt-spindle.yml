@@ -1,0 +1,24 @@
+name: Join the entire spindle trajectory to its closed trimmed initial body
+on:
+  push:
+    paths:
+      - '.github/workflows/astra-entire-rebuilt-spindle.yml'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_join_the_rebuilt_spindle_returns_to_a_nonconvex_initial_unit_diameter_guard.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip install -q numpy scipy
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_join_the_rebuilt_spindle_returns_to_a_nonconvex_initial_unit_diameter_guard.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: upper-full-spindle-return
+          path: 'upper-full-spindle-return.json'
