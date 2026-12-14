@@ -66,3 +66,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 14:22:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md) 已启动第9同g精化与C3闭球求解，腰C²与正则极内置；直接保持小弦实际.09006 ppm，增弦的细网焦峰已据实改搜索门。[同g精化记录](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 同g直接位置现降至.00003835 ppm，仍未过5e−12门；自由g三剖面.042为.91394 ppm、九剖面.041为.45869 ppm，真弦.072实际.25910 ppm，正用完整角平均放开子午g续.073；宏幅及真换像仍缺，整族界见C节。
 
 - 2026-12-14 14:22:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 固定同一g、M30与极阶；0/2/4低频残差已定位三径区，精确插结保留原真实位置，再作嵌套径向精化至5e−12门。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
+
+- 2026-12-14 14:23:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。55与66原八场相接的61线开放，内角径结点双五次九喷，共132对实位置双向压力和全域管重检。
