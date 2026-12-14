@@ -1,6 +1,6 @@
 # One divided classical CM theta value on fixed elliptic curves tests the original Fermat digit at every large inert prime
 
-*Draft for independent review. All curves, points, markings and characteristic-zero differential frames in the final test may be fixed before the study prime is chosen.*
+*Intermediate result. All curves, points, markings and characteristic-zero differential frames in the final test may be fixed before the study prime is chosen.*
 
 Let $K=\mathbf Q(\sqrt{-3})$, $\mathfrak o=\mathbf Z[\omega]$, and $q=19$ or $37$. Use the cubic ring class character $\nu=\nu_q$ of conductor $q$ for which the fixed Fermat twist has rank two. Write $w=\theta_K(\nu)$, $N=3q^2$, and let $p$ be any sufficiently large inert prime. Choose the old marking and its reduction at the study place as in the [divided toric period](2026-12-14-the-first-coordinate-of-the-crystalline-fermat-gram-vector-detects-the-inverse-rubin-value-by-a-divided-cm-period.md). There is a number field $F$, a finite list of framed and level-marked CM elliptic curves $(E_i,\alpha_i,\eta_i)$ over $F$, and coefficients $c_i\in F$, all independent of $p$, with the following property. Set $s=p+1$ and form the two normalized theta newforms of weight $s+1=p+2$
 $$
