@@ -128,7 +128,7 @@ $$
  S_{i,+}(h)=(1+e)h-G_i,\qquad
  S_{i,-}(h)=G_i-(1-e)h.
 $$
-Define $g$ at every material point by maximizing
+The specific $g$ studied here has [curvature jumps](./R940-the-intrinsic-curvature-of-the-fixed-quarter-clock-comparison-jumps-at-three-material-seams.md) that exclude an exact $C^2$ immersion. Define $g$ at every material point by maximizing
 $$
  L(h)=\sum_{i,\pm}\log\det S_{i,\pm}(h)
 $$
