@@ -814,16 +814,19 @@ class PointJets:
             nr=len(knots)+2;na=g['angular']+3
             P=[(a@x).reshape(nr,na) for a in maps[which]]
             assert len(x)==sizes[which]
-            self.layers.append((knots,np.linspace(0.,np.pi/2,g['angular']+1),P))
+            angles=np.linspace(0.,np.pi/2,g['angular']+1)
+            Bv=BSpline(reflected(np.asarray(knots)),np.eye(len(knots)+2),3)
+            Bp=BSpline(reflected(angles),np.eye(len(angles)+2),3)
+            self.layers.append((knots,angles,P,Bv,Bp))
     def jets(self,v,p):
         cfg=self.cfg;n=len(v)
         st=dict(sites=np.asarray(cfg['knots']),az=n-1,shift=0.,off=[0.],query_v=v,query_phi=p)
         N=Nodes(cfg,st,cfg['modes'])
         im=Image(N,cfg['ids'][self.which]);im.pack(self.parent['rows'][cfg['ids'][self.which]],float(self.parent['K']))
         all0=im.map(self.params);out=all0[:,:,np.arange(n),np.arange(n)].copy()
-        for knots,angles,fields in self.layers:
-            uv=[compact(matrix_basis(knots,v,j)) for j in range(3)]
-            ph=[compact(matrix_basis(angles,p,j)) for j in range(3)]
+        for knots,angles,fields,Bv,Bp in self.layers:
+            uv=[compact(Bv(v,j)) for j in range(3)]
+            ph=[compact(Bp(p,j)) for j in range(3)]
             for h,(a,b) in enumerate(N.pairs):
                 i,u=uv[a];j,w=ph[b]
                 index=(i[:,:,None],j[:,None,:]);weight=u[:,:,None]*w[:,None,:]
@@ -860,6 +863,15 @@ def main():
     n=len(phi);records=[]
     for which in cfg['clock_poses']:
         P=PointJets(cfg,parent,aux,which)
+        vcheck=np.linspace(.003,.913,n)
+        st=dict(sites=np.asarray(cfg['knots']),az=n-1,shift=0.,off=[0.],query_v=vcheck,query_phi=phi)
+        history=[(dict(knots=sorted(set(cfg['knots']+g['add'])),angular=g['angular']),aux['level%d'%j]) for j,g in enumerate(cfg['corrections'])]
+        g=history[0][0]
+        direct=Sheet(cfg,parent,g,st,history,False).base[which]
+        truth=direct[:,:,np.arange(n),np.arange(n)]
+        matched=float(abs(P.jets(vcheck,phi)-truth).max())
+        assert matched<1.e-9
+        log('CLOCK_MATCH',which=which,error=matched)
         v=np.zeros(n);Q=P.jets(v,phi);_,K,(a,b,c,det)=intrinsic(Q,v)
         initial=np.array([v,phi,np.sqrt(c/det),-b/np.sqrt(c*det),np.sqrt(c),np.zeros(n)])
         log('CLOCK_START',which=which,Kmin=float(K.min()),Kmax=float(K.max()),K=K.tolist(),speed=np.sqrt(c).tolist())
