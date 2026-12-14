@@ -121,3 +121,19 @@ archive 16707914561 SHA-256 8cf418eb11a2e01ad04a84c3272ff83d904c4ef039fa26648eb4
 日志末 `COUPLED_END.peak=0.000019035187964375726` 是目标函数，真实共同谱上界应读 `CENTER_EVAL.bound`。实际输出 `local-0.npz` SHA-256 `3e7fce7fd1abb83c3065e37bf6e2cb962da859c702f15807d951c482894f5def`。archive 16711242844 SHA-256 4c01bf4b344ceb826c7b5c63d1751fd197a0bc6f273eb92747e5989c9b941d24。
 
 本条只登记有限独立姿和工作网。随后已对完全相同系数开启733角区间及十一新径偏移检查，尚未取得全材料区间证书，也未接成连续时间族。旧142段严格证书及独立十六层五姿证书均不受本次新场改变。
+
+## Independent spatial audit of the thirteen-layer seventeen-pose field
+
+The saved field from run 49179320367 was restored byte for byte, including all thirteen actual position layers. No optimization was run. The new grid used 733 angular intervals and eleven radial offsets, giving 1598652 material sites per independent pose. The nine independent maps include the middle and generate the full seventeen by the stated symmetry.
+
+[Audit source](https://github.com/Rogerhu12/math-research-public/blob/b5e5f6ab556a87919d27a9e9a47bf2cebdc677cc/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/b5e5f6ab556a87919d27a9e9a47bf2cebdc677cc/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49199029412.
+
+The previous working grid had 509 angular intervals and seven radial offsets. On that grid its common comparison tensor achieved 19.251794553 ppm and the largest dimensionless focal value was .9976004924. These were sampled measurements.
+
+On the new grid, the optimized pointwise comparison gives 20.750820988 ppm. The pairwise lower bound is 20.696942919 ppm. The independent fifth noncentral pose has focal value 1.0109708060302698 at material coordinates (v,phi)=(.1387384,.5100266381680564), using the same requested radius .298654. Its numerical point value exceeds one. Six other noncentral poses also exceed one, with maxima 1.0049421, 1.0008373, 1.0078200, 1.0014927, 1.0010627 and 1.0019128. The middle remains below one on this grid.
+
+The marked waist half-chord difference is unchanged at .8964881274045768. The initial sampled position radius is 1.493192299683324. Those surviving witnesses do not repair the focal failure. The output is an audit of the same physical maps and does not certify their reach. It also supplies no intervening physical poses.
+
+The 66-step and 140-step pointwise-center evaluations gave 20.750877795 and 20.750820988 ppm. Their agreement is useful for this finite measurement only. The printed whole least-squares objective and the re-emitted zero-correction file are not a full-operator or geometric bound.
+
+The restored local-0.npz has SHA-256 3e7fce7fd1abb83c3065e37bf6e2cb962da859c702f15807d951c482894f5def. The audit archive is archive 16711821819 SHA-256 f034b8ee803bafbadbe290f45405fad8623f45da6adb78287feadd17dd5ed62f. The known strict certificates on the older 142-piece movie and the separate five-pose sixteen-layer field are unaffected. Continue with bounds on all spatial cells or with genuine curvature slack before claiming improvement.
