@@ -179,3 +179,4 @@
 - 2026-12-14 08:05:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 从已登记幅.04的完整第9闭球继续，角频提升到56并补独立径向峰，沿三条原有光滑g剖面搜索更大真实幅度。实际位置度量、二喷闭合与主率同时核；这条允许g搜索的延拓不充作固定g收敛序列。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 08:07:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。登记49237582533真中靶样本86.283和49240485944交弦真位置的36格全时核。用 .github/workflows/angular-projection-at-seventeen-spheres.yml 全域逐对空间格同时核142时段。
+- 2026-12-14 C。新增 `.github/workflows/recover-six-moving-intervals.yml`，单独复算原生 49233781954 中失联的角分区 0，固定原提交 cda82dde6b57、三份输入及验证代码。
