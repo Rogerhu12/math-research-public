@@ -296,3 +296,15 @@ $$
 | 6 | 102.5084 | 102.7443 | 0.99929901 | 0.99933550 |
 
 第 1 段在训练网首轮后已经 .99747，故提前停止；在加密网仍超限。其余五段及上节的第 2 段均在这个离散复价下通过。原生档 16734447356，压缩包 SHA-256 bc4b2eadd4fe94aeebc7553a47ed8c5eba989ac8aa33ad7b3d2ea989d56fb23a，six-local-foci.npz SHA-256 ea655421e7affd66b4b310bfc4375dff3032a3a7e5607d5527192801b3b14b3a。
+
+## 第 7 段仅消去每个端的一个角值
+
+[Run 49251284661](https://github.com/Rogerhu12/math-research-public/actions/runs/49251284661)，[脚本](https://github.com/Rogerhu12/math-research-public/blob/a9b491e89a49e23922add98a64c2f1417f87587f/topics/visible-flex-new-mechanism/scripts/r940_free_all_but_one_corner_value_on_a_fine_physical_cubic_field.py)。保留第 7 段两层旧法场，增加 $768\times480$ 细网，仅前 $\lfloor.265\cdot768\rfloor$ 排开放。按原奇偶镜延拓，沿正轴那个分量的中心三次样条在角点取值为
+$$
+      (4a_{00}+2a_{01}+2a_{10}+a_{11})/9.
+$$
+两个下标均按向内的方向计数。令 $a_{00}=-(a_{01}+a_{10})/2-a_{11}/4$，对每条真实主方向行代入相同的三项，故该水平截距严格保留。另两分量在该点本来就为零。
+
+选行取 $750\times1081$ 的网，径参不到 .29，主率乘积门 .9965，目标 $.9976+.0013(2s-1)^8$，近端时刻同 49248616165。训练三轮后峰值 1.001094，位置从 $v=.003,\theta=\pi/2$ 移至 $v=.0208333,\theta=1.4857115$，局部时间 .976。复价取所有新旧径角结，每段左端，48 等分内时及 48 子段控制。采样峰 297.560417 ppm、焦 1.00116374，控制 297.728082 ppm、焦 1.00153645。空间网与此前不同。第 1、7 段仍有余峰，正用行范数和离端时间加权。
+
+原生档 16733718814，压缩包 SHA-256 7023d4c66b7fa1017b5ef3f957dff6589ea3eb3865030f1daf85b8029e047c05，corner-foci.npz SHA-256 03b8f48b2c7bb7ede535521aa3ede507ac3021100f08715319bf273958dbba55。
