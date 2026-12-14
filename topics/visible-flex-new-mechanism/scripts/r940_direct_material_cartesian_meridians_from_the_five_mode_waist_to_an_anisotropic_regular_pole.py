@@ -714,7 +714,7 @@ def opening(cfg):
     history=[(grid(w),aux["level"+str(j)]) for j,w in enumerate(cfg["corrections"])]
     mesh=sorted(set(history[-1][0]["knots"]+grid(cfg["extra"])["knots"]))
     design=grid(cfg["grid"])
-    sites=sorted(set(mesh+design["knots"]))
+    sites=sorted(set(mesh+design["knots"]+sum([grid(v)["knots"] for v in cfg["past"]],[])))
     obj=Sheet(cfg,old,design,dict(sites=sites,off=cfg["offsets"],az=cfg["angular"]),history,False)
     obj.N.tail=obj.N.basis=obj.N.seam=None
     test=Dual(obj,design,False)
@@ -722,6 +722,21 @@ def opening(cfg):
     test.whole=whole_penalty(test,cfg["whole"])
     test.failed=np.zeros(0,dtype=int)
     poses=dict(zip(cfg["ids"],obj.base))
+    new=source(cfg["station"]["input"],cfg["station"]["sha"])
+    for i in range(3):assert np.array_equal(aux["level%d"%i],new["level%d"%i])
+    poses1={key:val.copy() for key,val in poses.items()}
+    for i,st in enumerate(cfg["past"][3:],3):
+        P=obj.jets(new["level%d"%i],obj.basis(grid(st),False))
+        for key,delta0 in zip(cfg["ids"],P):
+            poses1[key]+=delta0
+    ptr=0
+    pol=polar_rows(obj.N)
+    for key in cfg['ids']:
+        q=2 if key==18 else 3
+        poses1[key][:,2]+=pol[:,:,:,:q]@new["pole"][ptr:ptr+q]
+        ptr+=q
+    assert ptr==len(new["pole"])
+    del P,pol
     obj.ids=[0]
     bases=[obj.basis(g,False)[0] for g in (history[1][0],history[2][0],grid(cfg["extra"]))]
     delta=lambda i,z:one_apply(bases[i],z,test.shape)
@@ -772,7 +787,47 @@ def opening(cfg):
     XC.design=design
     XC.whole=whole_penalty(XC,cfg["whole"])
     XC.failed=np.zeros(0,dtype=int)
-    return test,pieces,XC
+    first0=next(pieces())[1][0]
+    stations=sorted(cfg["ids"])
+    indices=[0]+[43+4*j for j in range(8)]
+    A=[poses1[key] for key in stations]
+    alt=[poses[key] if key else first0 for key in stations]
+    updates=[a-b for a,b in zip(A,alt)]
+    test.goal=center_field([err(*whiten(a,test.mult)) for a in A],70)
+    log("ANCHORS",ids=stations,shape=test.shape,peak=[measure(test,q,i==0) for i,q in enumerate(A)],magnitude=[float(abs(d[:3]).max()) for d in updates])
+    tau=[]
+    for part in range(4):
+        block=source("link-%d.npz"%part,cfg["linkfiles"][part])
+        cur=block["t"]
+        assert cur[0]==0. and cur[-1]==1.
+        tau.extend((part+cur[:-1])*.25)
+    assert len(tau)==43
+    tau=np.r_[tau,1.,np.arange(5,33)/4.]
+    clock=np.interp(tau,np.arange(9),stations)
+    def interpolate(i,scheme):
+        y=clock[i]
+        z=np.searchsorted(stations,y,"right")-1
+        z=min(z,7)
+        a,b=stations[z:z+2]
+        frac=(y-a)/(b-a)
+        C=(1.-frac)*updates[z]+frac*updates[z+1]
+        if scheme==1:
+            l=max(0,z-1);r=min(8,z+2)
+            p=(updates[z+1]-updates[l])*((b-a)/(b-stations[l]))
+            q=(updates[r]-updates[z])*((b-a)/(stations[r]-a))
+            d=updates[z+1]-updates[z]
+            C+=frac*(1.-frac)*((1.-frac)*(p-d)-frac*(q-d))
+        return C
+    def placed(scheme):
+        prev=None
+        for j,C in pieces():
+            E=[C[i]+interpolate(j+i,scheme) for i in [0,1]]+C[2:]
+            if prev is not None:assert abs(E[0]-prev).max()<1.e-7
+            for i in [0,1]:
+                if j+i in indices:assert abs(E[i]-A[indices.index(j+i)]).max()<1.e-7
+            prev=E[1]
+            yield j,E
+    return test,placed,indices
 
 def curve(C,t):
     return (1.-t)*C[0]+t*C[1] if len(C)==2 else segment(C,t)
@@ -839,8 +894,8 @@ def solve(M,Y,first,cfg,stage,index):
     base=measure(M,Y,first)
     def cost(v):
         a,f,h,r,z,d,g=v
-        if a>base[0] or f>max(base[1],.99924) or h>max(-.0031,base[2]) or r>max(-.0052,base[3]) or d>max(1.49381,base[5]) or g>max(-.000092,base[6]):return np.inf
-        return .93*a+.07*z+.00052*max(0.,f-.9983)
+        if a>base[0]*1.029 or f>max(base[1],.99902) or h>max(-.0031,base[2]) or r>max(-.0052,base[3]) or d>max(1.49381,base[5]) or g>max(-.000092,base[6]):return np.inf
+        return .93*a+.07*z+.0021*max(0.,f-.99785)
     best=cost(base)
     win=np.zeros(M.n);options=[0.,0.];summary=base
     for amount in [1.,.64,.39,.21,.107,.052,.021,.007,.0021]:
@@ -937,98 +992,47 @@ def center_field(vals,n):
     assert np.isfinite(out).all()
     return out
 
-def arcdata(M,pieces,XC,x,c):
-    for j,C in pieces():
-        ids=indices(j)
-        def apply(i):
-            return XC.apply(c) if i==310 else M.apply(x[i])
-        A=[apply(i) for i in ids]
-        n=len(A)-1
-        for i,(ts,W) in enumerate(weights(2 if j<43 else 6,n)):
-            def body(t):
-                h=t*n-i
-                return curve(C,t)+(1.-h)*A[i]+h*A[i+1]
-            yield j,ids[i],W,[body(t) for t in ts]
-
-def coeffs(E,W):
-    return (W@np.stack(E).reshape(len(W),-1)).reshape((len(W),)+E[0].shape)
-
-def census(M,pieces,XC,x,c,stage):
-    data=[];peak=[];orig=0.
-    for j,i,W,ys in arcdata(M,pieces,XC,x,c):
-        v=[err(*whiten(y,M.mult)) for y in ys]
-        orig=max(orig,max(float(normop(a).max()) for a in v))
-        A=coeffs(v,W)
-        data.extend(list(A))
-        peak.append(np.max([measure(M,y,i==0 and k==0) for k,y in enumerate(ys)],axis=0))
-        if (i+1)%50==0:
-            log("SPACE",step=stage,segment=i,cost=orig,memory=memory(),seconds=time.monotonic()-started)
-    assert len(data)==86*3+224*7
-    log('ALL_CONTROLS',count=len(data),memory=memory(),seconds=time.monotonic()-started)
-    t=center_field(data,64)
-    def price(c):
-        best=np.array([float(normop(v-c).max()) for v in data])
-        idx=int(best.argmax())
-        r=normop(data[idx]-c)
-        a,b=np.unravel_index(np.argmax(r),r.shape)
-        return [float(best.max()/(1.-normop(c).max())),idx,float(M.N.v[a]),float(M.N.phi[b])]
-    a=price(t)
-    val=price(M.goal)
-    G=np.max(peak,axis=0)
-    log("CENSUS",stage=stage,first=orig,geometry=G.tolist(),ref=float(normop(t).max()),proposed=a,kept=val,memory=memory(),seconds=time.monotonic()-started)
-    return t
-
-def dynamic(M,pieces,XC,x,c,dx,dc,stage,levels):
-    weightsz=np.array(levels)
-    n=len(levels)
-    assert levels[0]==0.
-    cost=np.zeros((311,n));pred=np.zeros((311,n),dtype=int)
-    cap=np.zeros((311,n))
-    scaled=1.e-4
-    for j,i,W,ys in arcdata(M,pieces,XC,x,c):
-        w0=whiten(M.apply(dx[i]),M.mult)
-        w1=whiten(M.apply(dx[i+1]) if i<309 else XC.apply(dc),M.mult)
-        y=[whiten(v,M.mult) for v in ys]
-        local=np.empty((n,n))
-        for m,r in enumerate(levels):
-            for k,s in enumerate(levels):
-                E=[]
-                for h,(u,v) in enumerate(y):
-                    b=h/(len(W)-1)
-                    E.append(err(u+(1.-b)*r*w0[0]+b*s*w1[0],v+(1.-b)*r*w0[1]+b*s*w1[1])-M.goal)
-                E=coeffs(E,W)
-                local[m,k]=max(float(normop(e).max()) for e in E)
-        q=cost[i,:,None]+(local/scaled)**40
-        pred[i+1]=q.argmin(axis=0)
-        cost[i+1]=np.min(q,axis=0)
-        cap[i+1]=np.maximum(cap[i,pred[i+1]],local[pred[i+1],np.arange(n)])
-        if (i+1)%20==0:log("CHAIN",stage=stage,idx=i,worst=cap[i+1].tolist(),memory=memory(),seconds=time.monotonic()-started)
-    winners=np.zeros(311,dtype=int);winners[-1]=cost[-1].argmin()
-    for i in range(310,0,-1):winners[i-1]=pred[i,winners[i]]
-    alpha=weightsz[winners]
-    log("OPTIMUM",stage=stage,cost=float(cost[-1].min()),peak=float(cap[-1,winners[-1]]),counts=np.bincount(winners,minlength=n).tolist(),middle=float(alpha[-1]),seconds=time.monotonic()-started)
-    return x+alpha[:-1,None]*dx,c+alpha[-1]*dc
-
+def inspect(M,placed,scheme,x,stage):
+    sites=[]
+    def edge(j,C):
+        p,q=[M.apply(x[t]) for t in [j,j+1]]
+        n=6 if j>=43 else 2
+        W=weights(n,1)[0][1]
+        errs=[];costs=[]
+        for t in np.linspace(0.,1.,n+1):
+            F=curve(C,t)+(1.-t)*p+t*q
+            cost=measure(M,F,j==0 and t==0.)
+            costs.append(cost)
+            errs.append((err(*whiten(F,M.mult))-M.goal).ravel())
+        T=(W@np.stack(errs)).reshape((n+1,3)+M.shape)
+        high=max(float(normop(U).max()) for U in T)
+        return high,costs
+    for j,C in placed(scheme):
+        high,costs=edge(j,C)
+        vals=np.max(costs,axis=0)
+        sites.append([high,max(costs[0][0],costs[-1][0]),*vals])
+    v=np.array(sites)
+    ans=v.max(axis=0)
+    rank=np.argsort(-v[:,0])[:6]
+    log("TEST_CURVE",stage=stage,scheme=scheme,n=len(v),peak=ans.tolist(),links=rank.tolist(),values=v[rank,0].tolist(),at=v.argmax(axis=0).tolist(),seconds=time.monotonic()-started,memory=memory())
+    assert np.isfinite(v).all()
+    return ans[0]+.002*max(0.,ans[3]-.998)
 def main():
     global started
     started=time.monotonic()
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
-    M,pieces,XC=opening(cfg)
-    p=Path('layer-0.npy')
-    assert hashlib.sha256(p.read_bytes()).hexdigest()==cfg['positive']
-    x=np.load(p,allow_pickle=False)
-    assert x.shape==(311,M.n) and not x[-1].any()
-    x=x[:-1].copy()
-    c=np.zeros(XC.n)
-    M.goal=XC.goal=np.zeros((3,)+M.shape)
-    log("SOURCE",variables=M.n,middle=XC.n,sites=int(np.prod(M.shape)),seconds=time.monotonic()-started)
-    M.goal=XC.goal=census(M,pieces,XC,x,c,-1)
-    f=out/'target.npy';np.save(f,M.goal)
-    log('TARGET',sha=hashlib.sha256(f.read_bytes()).hexdigest())
-    for stage,sha in enumerate(cfg["moves"]):
-        f0=Path('modified-%d.npz'%stage)
-        assert hashlib.sha256(f0.read_bytes()).hexdigest()==sha
-        old=np.load(f0,allow_pickle=False)
-        t=census(M,pieces,XC,old["x"],old["c"],stage)
-        assert np.isfinite(t).all()
+    M,placed,anchors=opening(cfg)
+    x=np.zeros((72,M.n))
+    f=out/"target.npy";np.save(f,M.goal)
+    log("TABLE",sha=hashlib.sha256(f.read_bytes()).hexdigest(),variables=M.n,shift=float(normop(M.goal).max()))
+    scheme=int(np.argmin([inspect(M,placed,i,x,-1) for i in (0,1)]))
+    for k in range(len(cfg["iterations"])):
+        for j,C in placed(scheme):
+            if j in anchors:continue
+            Y=C[0]+M.apply(x[j])
+            x[j]+=solve(M,Y,False,cfg,k,j)
+        dest=out/f"inside-{k}.npz";np.savez(dest,x=x,scheme=scheme)
+        assert np.max(abs(x[anchors]))==0.
+        log("STEP",stage=k,sha=hashlib.sha256(dest.read_bytes()).hexdigest())
+        inspect(M,placed,scheme,x,k)
 if __name__=="__main__":main()
