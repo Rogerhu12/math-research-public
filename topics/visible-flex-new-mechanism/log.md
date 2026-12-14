@@ -413,3 +413,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 
 - 2026-12-14 10:20:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [镜网全张量精确校准](results/R940-matching-the-exact-full-tensor-on-the-three-closed-mirrors-by-physical-calibration-and-material-maps.md)。三轴实伸缩对数<33.2 ppm，全时镜弧严格等长。C²改标后同一光滑度量在三镜整网全切面精确，过1 ppm的统一开领宽度未知。 续全域位置和曲率。
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_the_corrected_sixteen_layer_waist_turns_and_a_material_witness_at_one_eighth_of_a_revolution.py` 合并样条差分以减角导数消去误，对实际端形和交换形同向性作证。
+
+- 2026-12-14 10:21:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。八十角区实改累加347766行约束后首轮离网过冲仍大，独立1320角网135.039 ppm且焦>1.001051，保留40区间母体。
