@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：98df1182426bfc4637eb411e115f7342c291a63e。
+最近已读公开根与本题 README 的提交：65014cd1d601ae1eb426c7291cfe962eddeb4af0。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -16,7 +16,7 @@
 
 [620段真位置定表](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 全1826时控同表，14.7万材点92.273→91.426→90.863→89.789 ppm；焦样.99914。续换网复现初表与密验。
 
-[均面积全时厚弯](results/R940-a-continuous-thick-sphere-with-exact-material-area-and-sub-ppm-integrated-half-trace.md) 中球即靶，面积形式精确，积分半迹余<.562 ppm，D₀<2.986436、管>.10003271D₀、同刻材>.30018576D₀像正；缺全谱及冻结精化。 [全管尺度平行直线族](results/R940-a-whole-family-of-straight-material-lines-at-every-shrinking-scale-up-to-the-tube.md) 任固定g精化在各缩小尺度O(管)吹起均为全平面柱，一致位置与法向、强L²导数。双向严格短胚若限改位τ→0，管必o(τ)。须释放实形。 [实双足有号外载](results/R940-no-antipodes-signed-offset-loads-and-actual-contact-pressure-on-the-fixed-middle-sphere.md) 正底迫无反径、受有号平行域权的非零面积法载。严格点与极鞍均无力，只余单号饱和正面积，且载荷必反号。 [前项](notes/2026-12-13-1920-open-patches-and-a-new-seventeen-position-fit.md)。
+[均面积全时厚弯](results/R940-a-continuous-thick-sphere-with-exact-material-area-and-sub-ppm-integrated-half-trace.md) 中球即靶，面积形式精确，积分半迹余<.562 ppm，D₀<2.986436、管>.10003271D₀、同刻材>.30018576D₀像正；缺全谱及冻结精化。 [全管尺度平行直线族](results/R940-a-whole-family-of-straight-material-lines-at-every-shrinking-scale-up-to-the-tube.md) 任固定g精化在各缩小尺度O(管)吹起均为全平面柱，一致位置与法向、强L²导数。双向严格短胚若限改位τ→0，管必o(τ)。须释放实形。 [小管压价<327 ppm](results/R940-less-than-327-millionths-of-the-stress-budget-for-small-tube-pressure.md) 当管→0、距趋g且原全弦下界损o(1)，任切应力T与载λ的压F≤.00032650(‖T‖_*+r‖λ‖)。由柱极限分解为长度<.0511的正负弧。续用于原变价。 [前项](notes/2026-12-13-1920-open-patches-and-a-new-seventeen-position-fit.md)。
 
 [正腰交替精确变像](results/R940-exact-change-of-image-for-an-alternating-geodesic-in-positive-curvature.md) D<2.001、管>.250、材>2.412|e|，去标≥cₑΔt。小幅，续实幅。限流恢复后四条已补。 [跨腰有号高度](results/R940-signed-height-across-the-alternating-waist-under-all-rigid-alignments.md) 正反配准共用一标量，保异侧高度与三维差；小交替真球得等式。续直接升腰。
 

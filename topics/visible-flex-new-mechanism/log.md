@@ -412,3 +412,5 @@
 - 2026-12-14. [同一材料时钟让U形转弯与两端帽同角刚转，真闭物末材幅>.429D、去标>2.419](results/R940-a-balanced-material-clock-rotates-both-U-bends-and-both-terminal-caps-at-one-rate.md)。显式四阶光滑实体D₀<9.694、全时reach>.9999；全张量的时导只有直腿及可调薄换向区上的一个横剪，原宏标处的所有铅直弦恒定。整形静靶仍有严格剪切赤字，要改变平腿传递，不能只换比较度量。
 
 - 2026-12-14 00:10:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全管尺度平行直线族](results/R940-a-whole-family-of-straight-material-lines-at-every-shrinking-scale-up-to-the-tube.md) 任固定g精化在各缩小尺度O(管)吹起均为全平面柱，一致位置与法向、强L²导数。双向严格短胚若限改位τ→0，管必o(τ)。须释放实形。
+
+- 2026-12-14 00:13:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 [小管压价<327 ppm](results/R940-less-than-327-millionths-of-the-stress-budget-for-small-tube-pressure.md) 当管→0、距趋g且原全弦下界损o(1)，任切应力T与载λ的压F≤.00032650(‖T‖_*+r‖λ‖)。由柱极限分解为长度<.0511的正负弧。续用于原变价。
