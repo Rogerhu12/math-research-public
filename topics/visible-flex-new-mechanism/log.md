@@ -311,3 +311,5 @@
 - B established the two-sided, screened boundary integral test using independent ambient polynomial scalars and one-forms (with compact-family collar clamping). C and D checked the dual recovery and exact isometry criterion. Three independently meshed short receivers were tested at 14 held angular frequencies. [Statement and numerical scope](results/R940-independent-Cartesian-polynomial-boundary-tests-detect-the-entire-intrinsic-metric-of-a-physical-return-disk.md).
 
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_subdivide_the_polar_annulus_in_the_full_cylindrical_embedding_test.py` 按精确垂直极修正和径向细分，复核49253372659的未决区。
+
+- 2026-12-14 09:28:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。以原四十区间输入前后若干姿求独立三维仿射变换的活跃方向组合。在真实物理导上用Arb测全正余量，以定位需要非仿射补偿的时间和位置。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
