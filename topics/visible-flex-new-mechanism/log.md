@@ -256,3 +256,5 @@
 
 - 2026-12-14 19:39:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 在同一 Hermite 精化靶上用分数检查真实极端的曲率首项，另测替换末端的代价。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
 - 2026-12-14 19:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [单一环境系数场](results/R940-a-single-ambient-coefficient-field-for-a-fixed-metric-without-the-seam-jump.md)。固定真实参考上的有限三次样条对任严格门充分；由环境Gauss式保K连续。继续常凸权和空间系数实算。
+
+- 2026-12-14 19:40:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 515对修形中已回两支的762对均保真.299管，8对仍在74.75门外且集中于两个区域。按原两区全部84对重置，时钟加密至每段48个小步，重新找真实实位，再过整域门。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
