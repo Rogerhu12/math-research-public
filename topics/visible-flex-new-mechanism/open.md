@@ -11,18 +11,9 @@
 
 [均面积142段全管](results/R940-all-142-pieces-have-area-growth-below-five-and-a-half-ppm-and-the-normalized-tube-exceeds-029877217.md) 已保全时真面积、reach>.29877217与同终双位移，但仍缺全谱1 ppm及冻结精化。其余早期共同度量与改形试算见[原位记录](notes/2026-12-14-0147-open-numerical-continuations.md)及[本次收拢条目](notes/2026-12-14-open-before-the-frozen-seventh-and-new-ninth-inputs.md)。
 
-## B global：有向大幅变腰与两帽的全局延拓
+## B　全纬度大幅整盘与余下的单盘
 
-[固定连续热正帽](results/R940-one-explicit-continuum-thermal-cap-matches-the-entire-chiral-parabolic-rim-and-has-a-directed-complete-rolling-radius.md)：真T=2⁻²⁸、边温I(y/.8;8,8)、抛物δ=2⁻¹¹⁰，同一全盘真半径>.2960258709、中心半径<1.409550281、r=.286时P余>.00004752760。原物细网全谱[.20170,3.58379]，共同g未付；独立升台+28物控的.97267有限焦不迁管。
-
-[真抛物边全圈曝光及完整正帽](results/R940-every-normal-of-the-actual-chiral-parabolic-rim-exposes-one-rolling-center-and-admits-a-complete-thick-smooth-positive-cap.md)：冻结0975d1ef的49,152细胞真近核>.10589375，9,397,248远有序胞全过。保边滚动支撑光滑化给真C²正帽，中心半径<1.41、曲率半径>.29，r=.286正流>.00002；整径g仍欠。显式恒温过渡的一件独立焦1.087不能迁此证。
-
-[赤道全支撑双极大](results/R940-the-horizontal-rolling-support-of-the-actual-chiral-cap-has-two-separated-global-maximizers.md)已严证原14/28物与抬高椭球的单中心法图有跳：3072原胞、5277正证叶0余，真中心横分离>.00109539385，抬高体支撑差<−.18536。仅此法参数退役，凸实体可另补连接面。转全正温内盘紧接真抛物边；高纬窄峰和独立2e7b物各照原证。
-
-当前[非圆真肩](results/R940-the-refined-angular-primitive-chiral-shoulder-has-a-continuous-one-ppm-gram-certificate-on-every-shared-position-cell.md)已付整硬区 1 ppm，余为整正帽。新[球面法域与连续边迹实验](results/R940-the-parabolic-chiral-normal-loop-determines-the-entire-spherical-domain-of-any-positive-complementary-cap.md)给出实际空间二迹，整材图仍翻折，须同时改物形与材图，再付全帽三Gram、法管。此前长平台门如下。
-
-
-[整相位循环对称门](results/R940-every-finite-compensated-threefold-phase-on-the-longer-cap-misses-the-required-material-motion.md)：长平台真纬长与外降坡固定时，C3及更高对称全部材相位<1.068329，门≥1.1175；C2宏足限.503051<r<.8835。[真正新尾与272内圈](results/R940-the-genuinely-longer-cap-has-certified-lines-and-complete-two-jets-through-its-reciprocal-impedance-layers.md)已关两模全二喷，r=1.361使纯二模中的单一j2系数exact<1.132134e−6。可释放j3等式，保一核与固定不对称外座；完整非线性g、整时管及冻结精化仍欠。
+全时同一张实盘覆盖材料纬度 \(|v|\le1.025\)，面积大于 5.45533，占校准闭球面积 12.157 的 44.8% 以上。已有光滑非凸闭球接住该盘及其负曲率领，保留全时管、同刻双位移、固定面积形式、一对全局内距和正负高斯曲率总量。余下只有一个拓扑盘。须在**同一张整球静态度量**上，逐时给出这个盘的实位置，沿全边界接合硬盘的两阶导数，再对所得整球验证全材料方向和双侧法管。固定面积形式与一对距离尚不足以做到这一步。[全纬度整片及两个不同的接收体](results/R940-every-latitude-of-the-full-inclined-spindle-patch-survives-on-one-calibrated-nonconvex-movie.md) · [各路线实际缺口与旧帽索引](GAPS.md)
 
 ## C　五姿的连续区间和整时连接
 
