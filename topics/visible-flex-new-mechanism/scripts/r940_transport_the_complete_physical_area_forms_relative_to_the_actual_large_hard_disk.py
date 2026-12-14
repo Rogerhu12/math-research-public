@@ -34,20 +34,21 @@ class Transport:
         self.old=table(old)
         area=lambda d:2*np.trapezoid(np.trapezoid(d,dx=self.ds,axis=1),dx=self.dy)
         self.area0=area(self.old)
-        before=obj.length
-        for it in range(3):
-            self.new=table(obj);diff=self.area0-area(self.new)
-            if it<2:obj.length+=diff/(2*PI*.205)
+        self.new=table(obj)
         self.area1=area(self.new)
-        self.length_adjust=obj.length-before
-        f=self.old-self.new
-        f[protect(S,Y)]=0.
-        # A rear-wall correction compensates the last quadrature discrepancy.
-        # It leaves the common spherical hard disk exactly fixed.
-        w=np.maximum(S-2.05,0.)**3*np.exp(-2*(Y/.6)**2)
-        correction=area(f)/area(w)
-        self.remap_adjust=float(np.max(np.abs(f-correction*w-(self.old-self.new))))
-        self.f=f-correction*w
+        self.length_adjust=0.
+        # Compensate the quadrature mass only on strictly free nodes.
+        # Multiplicative correction keeps every tabulated density positive.
+        hard=protect(S,Y)
+        raw=self.new.copy()
+        raw[hard]=self.old[hard]
+        w=np.minimum(1.,np.maximum((S-1.75)/.35,0.)**2)
+        w[hard]=0.
+        from scipy.optimize import brentq
+        mu=brentq(lambda a:area(raw*np.exp(a*w))-self.area0,-10.,10.)
+        self.f=self.old-raw*np.exp(mu*w)
+        self.remap_adjust=float(np.max(np.abs(self.f-(self.old-self.new))))
+        if np.min(raw*np.exp(mu*w))<=0.:raise ArithmeticError('nonpositive target area table')
         row=self.ds*(self.f[:,:-1]+self.f[:,1:])/2
         self.primitive=np.concatenate([np.zeros((m+1,1)),np.cumsum(row,axis=1)],axis=1)
         self.M=self.primitive[:,-1]
@@ -93,6 +94,8 @@ class Transport:
             g,k=self.field(t+h,s+h*e,y+h*f)
             s+=h*(a+2*c+2*e+g)/6
             y+=h*(b+2*d+2*f+k)/6
+            if np.max(np.abs(y))>=1.:
+                raise ArithmeticError('step left the sphere chart; increase RK substeps')
         return s,y
 
 
@@ -136,7 +139,7 @@ def main():
         S,Y=np.meshgrid(sx,yv);s=S.ravel();y=Y.ravel()
         for back in [1.78,2.05]:
             solver.back=back
-            result=prices(old,obj,solver,s,y,136 if n==192 else 236)
+            result=prices(old,obj,solver,s,y,350 if n==192 else 420)
             info=dict(pose=pose,table=[n,m],back=back,area0=solver.area0,area1=solver.area1,
                       length=float(obj.length),length_adjust=float(solver.length_adjust),
                       density_adjust=float(solver.remap_adjust),validation=result)
