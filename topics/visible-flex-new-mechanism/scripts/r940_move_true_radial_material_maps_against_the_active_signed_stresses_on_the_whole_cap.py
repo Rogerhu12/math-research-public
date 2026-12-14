@@ -88,8 +88,7 @@ def stress_cut(i,j,record,base,factors,T,spatial,reference):
     return row,const/cost
 
 
-def minimax_fit(D,base,co):
-    knots,rs,active,nm,T,spatial,raw,factors=make_model(D,base,co)
+def solve_common_contacts(raw,factors,T,spatial):
     nt=T.shape[1];ns=spatial[0].shape[1];M=nt*ns
     angles,W=stress_matrix(16);best=np.inf
     current=np.zeros((nt,ns));bestc=current.copy();rows=[];rhs=[]
@@ -120,6 +119,13 @@ def minimax_fit(D,base,co):
     # The final proposal must be tested before it may become the accepted field.
     last=all_tangent_price(evaluate(raw,factors,T,spatial,current),angles,W,.004)
     if last['minimax_ppm'][1]<best:bestc=current;best=last['minimax_ppm'][1]
+    print('MATERIAL_CONTACT_FIT',float(best),float(np.max(abs(bestc))),flush=True)
+    return bestc,best
+
+
+def minimax_fit(D,base,co):
+    knots,rs,active,nm,T,spatial,raw,factors=make_model(D,base,co)
+    bestc,best=solve_common_contacts(raw,factors,T,spatial)
     coeff=(T@bestc).reshape(143,len(active),nm)*MU
     pol=np.zeros((143,4,len(knots)-1,nm))
     for k in range(4):

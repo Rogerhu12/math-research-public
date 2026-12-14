@@ -3,7 +3,6 @@ on:
   push:
     paths:
       - '.github/workflows/fit-honest-material-maps-to-the-complete-clock-stresses.yml'
-      - 'topics/visible-flex-new-mechanism/scripts/r940_move_true_radial_material_maps_against_the_active_signed_stresses_on_the_whole_cap.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -229,7 +228,7 @@ jobs:
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
           program=projection/topics/visible-flex-new-mechanism/scripts/r940_cover_the_complete_clock_after_true_radial_registration_across_spatial_knots.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          if jq -e '(.selected | tostring) as $s | .held[$s].minimax_ppm[1] < .held["0.0"].minimax_ppm[0]' physical-material-result.json; then
+          if jq -e '(.selected | tostring) as $s | (.held | to_entries[] | select((.key|tonumber)==($s|tonumber)) | .value.minimax_ppm[1]) < .held["0.0"].minimax_ppm[0]' physical-material-result.json; then
             python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 128
           else
             echo '{"status":"independent half-knot upper failed to improve over the zero-control lower"}' > whole-clock-material.json
