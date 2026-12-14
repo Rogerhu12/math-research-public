@@ -729,8 +729,99 @@ def polynomial_position_predictor(model,check,history,target):
   if good:return candidate,q
  return None,target
 
+def phase_orbit_diagnostic(model,z):
+ from scipy.optimize import linprog
+ c=model.full(z);phase=pi/model.mode
+ def positions(theta):
+  F=np.zeros((model.nr,len(theta),3))
+  if model.reference_jets is not None:
+   background=model.reference_jets[0,0].reshape(model.nr,model.nt,3)
+   r=model.r.reshape(model.nr,model.nt)[:,0]
+   F[:,:,0]=r[:,None]*np.cos(theta)[None,:]
+   F[:,:,1]=r[:,None]*np.sin(theta)[None,:]
+   F[:,:,2]=background[:,0,2,None]
+  for kind,n,D,sl in model.fields:
+   p=np.asarray(D.P[0]@c[sl]).ravel()
+   if kind=='z':F[:,:,2]+=p[:,None]*np.cos(model.mode*n*theta)[None,:]
+   elif kind=='w':
+    w=1+model.mode*n
+    F[:,:,0]+=p[:,None]*np.cos(w*theta)[None,:]
+    F[:,:,1]+=p[:,None]*np.sin(w*theta)[None,:]
+   else:
+    w=2*n+1;sgn=(-1.)**n*(1. if kind=='u' else -1.)
+    F[:,:,0]+=p[:,None]*np.cos(w*theta)[None,:]/np.sqrt(2)
+    F[:,:,1]+=p[:,None]*sgn*np.sin(w*theta)[None,:]/np.sqrt(2)
+  return F.reshape(-1,3)
+ F=positions(model.theta);G=positions(model.theta+phase)
+ cs,sn=np.cos(phase),np.sin(phase)
+ G=G@np.array([[cs,-sn,0.],[sn,cs,0.],[0.,0.,1.]])
+ pole=np.array([[0.,0.,model.pole(z)[0]]])
+ F=np.vstack([F,pole]);G=np.vstack([G,pole])
+ signpairs=[(1.,1.),(1.,-1.),(-1.,1.),(-1.,-1.)]
+ losses=np.array([np.sum((F-G*np.array([a,a,b]))**2,axis=1) for a,b in signpairs])
+ active=[len(F)-1,int(np.argmax(losses[0]))]
+ active=list(dict.fromkeys(active))
+ for iteration in range(40):
+  L=losses[:,active];N=len(active)
+  lp=linprog(np.r_[np.zeros(N),-1.],A_ub=np.c_[-L,np.ones(4)],b_ub=np.zeros(4),
+      A_eq=np.array([np.r_[np.ones(N),0.]]),b_eq=[1.],bounds=[(0.,None)]*N+[(None,None)],method='highs')
+  assert lp.success,lp.message
+  weights=lp.x[:N];value=float(np.min(L@weights))
+  dual=-lp.ineqlin.marginals;pricing=dual@losses;index=int(np.argmax(pricing))
+  gap=float(pricing[index]-value)
+  if gap<1.e-10 or index in active:break
+  active.append(index)
+ selected=[]
+ for index,w in zip(active,weights):
+  if w<=1.e-12:continue
+  is_pole=index==len(F)-1
+  selected.append(dict(weight=float(w),x=float(model.ref.L if is_pole else model.x[index//model.nt]),
+      rho=float(0. if is_pole else model.rho[index//model.nt]),
+      theta=float(0. if is_pole else model.theta[index%model.nt]),
+      first=F[index].tolist(),last_in_rotated_frame=G[index].tolist()))
+ radius=float(max(np.linalg.norm(F,axis=1).max(),np.linalg.norm(G,axis=1).max()))
+ # Check the actual finite orbit covariance, including orientation-reversing rigid competitors.
+ explicit=[]
+ for point in selected:
+  a=np.asarray(point['first']);b=np.asarray(point['last_in_rotated_frame'])
+  A=[];B=[]
+  for j in range(2*model.mode):
+   angle=j*phase;cs,sn=np.cos(angle),np.sin(angle)
+   S=np.array([[cs,-sn,0.],[sn,cs,0.],[0.,0.,(-1.)**j]])
+   for mirror in [np.eye(3),np.diag([1.,-1.,1.])]:
+    A.append(S@mirror@a);B.append(S@mirror@b)
+  A=np.array(A);B=np.array(B)
+  target=np.diag([.5*np.dot(a[:2],b[:2]),.5*np.dot(a[:2],b[:2]),a[2]*b[2]])
+  err=max(float(abs(A.mean(axis=0)).max()),float(abs(B.mean(axis=0)).max()),float(abs(A.T@B/len(A)-target).max()))
+  assert err<2.e-12*max(1.,radius**2)
+  explicit.append(err)
+ return dict(mode=model.mode,phase=phase,grid_points=len(F),chord=model.chord(z),
+     raw_maximum=float(np.sqrt(losses[0].max())),finite_orbit_lower=float(np.sqrt(max(0.,value))),
+     grid_dual_upper=float(np.sqrt(max(0.,value+max(0.,gap)))),dual_gap_squared=gap,
+     diagnostic_radius=radius,diagnostic_ratio=float(np.sqrt(max(0.,value))/(2*radius)),
+     selected_orbits=selected,orbit_covariance_checks=explicit,
+     limitation='finite-grid rigid-registration lower bound for a static angular movement; image distance is zero; no continuous radius certificate')
+
+def phase_diagnostic_suite(cfg,out):
+ reports=[]
+ for case in cfg['phase_cases']:
+  assert sha(case['input'])==case['sha']
+  rd=np.load(case['input'],allow_pickle=False);cc=json.loads(str(rd['config']))
+  cc['check_angles']=int(case.get('angles',193));cc['check_offsets']=case.get('offsets',[.073,.287,.531,.713,.933])
+  cc['check_pole']=101
+  ref=Reference(cc);prepare_frozen_position_background(ref,cc)
+  model=Cartesian(cc,ref,rd['knots'],True);z=rd['z']
+  report=phase_orbit_diagnostic(model,z);report['label']=case['label'];report['source_state_sha']=case['sha']
+  reports.append(report);log('CART_PHASE_ORBITS',**report)
+  del model,ref,rd;gc.collect()
+ path=out/'phase-orbit-report.json';path.write_text(json.dumps(reports,indent=2))
+ log('CART_COMPLETE',sha=sha(path),seconds=time.monotonic()-START,memory=memory())
+
+
 def main():
  cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(parents=True,exist_ok=True)
+ if cfg.get('phase_cases'):
+  phase_diagnostic_suite(cfg,out);return
  assert not(cfg.get('free_meridian_average') and cfg.get('fixed_metric') is not None)
  assert not cfg.get('free_angular_average') or cfg.get('free_meridian_average')
  ref=Reference(cfg)

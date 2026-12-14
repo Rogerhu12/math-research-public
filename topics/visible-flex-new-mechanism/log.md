@@ -215,3 +215,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 
 - 2026-12-14 15:38:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。开镜固定五姿，旧场保持，插值新法向场逐镜奇偶，四行约束及四重校准仅付一次总价。更新角向投影工流。
 - 2026-12-14 15:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [共压对偶](notes/R940-eight-signed-physical-matrices-and-a-free-metric-in-the-quartic-control-update.md#the-shared-dual-of-the-physical-pressure-update)。完整签向支撑合到各真实控点，分离物理正定解、单纯形压力和几何余量；线性上价只在全部几何行过时成立。
+
+- 2026-12-14 15:38:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 补查C2 .099与C3 .060静态输入的整材料角移。由旋转—翻面群及经线镜像将任意有限轨道加权刚体配准严格化为四个符号矩阵损失，列生成取有限网下界；记录实际轨道及协方差检查。只筛输入，静态角移像距仍为零，不作完成结果。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
