@@ -599,3 +599,26 @@ The worst independent error decreased from 75.793176 to 73.592292 ppm. On the $1
 | retained.npz | 31466a74e595592c991ebee94c64c3e14143067281bf4c387b841a36742b4675 |
 | retested.npz | 7743ca17a4f718d4e7c061983521c24c1043e996bae0b8a43bee101234745803 |
 | Tests, float64 little-endian | 33a150a56e62b3d2f23f621f04d2e924cde3685c4f8237e4572c94ae48e85c9a |
+
+## Dense strips expose missed errors and reject the next field
+
+Numerical evidence only. The [source](https://github.com/Rogerhu12/math-research-public/blob/83d84627bf37feb08a2078695abe7f0d2f5bfa6b/topics/visible-flex-new-mechanism/scripts/r940_a_third_cartesian_position_field_on_dense_latitude_strips_of_one_fixed_hermite_metric.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/83d84627bf37feb08a2078695abe7f0d2f5bfa6b/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 83d84627bf37feb08a2078695abe7f0d2f5bfa6b produced [run 49373185076, job 151951298002](https://github.com/Rogerhu12/math-research-public/actions/runs/49373185076/job/151951298002).
+
+Start with the physical correction above. The old twelve grids saw at most 73.592293 ppm. Three new full grids with 23, 41 and 64 radial intervals per span see as much as 85.850608 ppm before any further change. A finer $1440\times720$ Cartesian spline field was fitted on selected contacts from four full grids and one narrow strip near $v=.578875$. On these **selected** contacts the last logged peaks were 69.511, 69.069 and 66.021 ppm or less. Revisit the entire indicated grids with the resulting field. The strip row uses three radial spans near the old contact. Each pair below gives the old and new maxima in ppm.
+
+| Radial | Angular | Clock 0 | Clock 30 | Clock 35 |
+|---:|---:|---:|---:|---:|
+| 23 | 1920 | 71.592906 / 69.713089 | 82.045308 / 107.370121 | 83.753400 / 89.895646 |
+| 41 | 1440 | 71.624711 / 69.874961 | 80.909787 / 107.641661 | 83.473659 / 89.895646 |
+| 64 | 1200 | 71.680499 / 69.821148 | 82.860813 / 108.090773 | 85.850608 / 91.908781 |
+| 313 (strip) | 1920 | 68.934865 / 68.934865 | 75.586800 / 75.830061 | 76.550043 / 78.886712 |
+| 16 | 960 | 70.525945 / 69.488253 | 73.592292 / 108.249899 | 73.539802 / 90.713476 |
+
+The last row is also a training grid. The whole-grid test at clock 30 reaches 108.249899 ppm near $v=.361559375$, $\phi=1.44971411$. Restriction to initially expensive sites missed new maxima even on the same grid. Reject this field. The [polar obstruction](../results/R940-the-polar-jet-of-one-frozen-tensor-rules-out-even-uniform-refinement-with-reach.md) separately prevents indefinitely accurate uniform refinement of this fixed Hermite tensor under the required reach. Subsequent solves change to the [actual repaired middle](../results/R940-a-physical-change-of-the-middle-turn-with-a-full-bridge-under-0-128-ppm.md) and check complete grids before accepting a step.
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16809136953 | 1277c2deff92743cf91866ddc5ff473dd2ca41c79c773e776a0ab316444e8b2c |
+| retained.npz | 3f808080e2dec11bfee2726843fbfeca7743114890f95f08f6ba00d711791a62 |
+| retested.npz | 74092ba1faa08f48df77dda37de5bf6bc108b0a88123ce6f15efa4363aa7f120 |
+| Tests, little-endian binary64 | 32c7e560d036f270b32ded463aab9893a5292aca8a009b0461bbd0db76d3e765 |
