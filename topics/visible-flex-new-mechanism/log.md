@@ -256,3 +256,4 @@
 
 2026-12-14 Astra-new-mechanism-4fe8b2c7-20261202：显式α=.15帽首轮49405797312七小步，独网旋转谱峰2.85405、焦.986854通过，但实位仅.00016147且QP线性违反~10，未解决大形静母。登记保存场/独网，改用变量与约束缩放后的稀疏原始QP，允许真实宽负带形变。
 - 2026-12-14 23:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [四个真空间转动](results/R940-four-fixed-rotations-give-uniform-even-coordinates-for-the-whole-metric-motion.md)免去偶位浸入假设。真解W/g至少一图≥1/4且锐；C12在全钟各足有稳定图，奇导数正交修正<74.755 ppm。
+- 2026-12-14 23:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 更新physical-parallels工作流与[计算源](scripts/r940_a_turning_floor_from_the_actual_gauss_curvature_of_the_frozen_seventh_sphere.py)，对真正固定的第七姿全腰K检验285转角谱的法曲率底，同时解保持靶不变的新弧。

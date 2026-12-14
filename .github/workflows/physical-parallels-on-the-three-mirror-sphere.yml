@@ -1,8 +1,8 @@
-name: Reuse active directional pressures and reopen the whole outer waist at the fixed seventh metric
+name: Enforce the positive turning floor required by the seventh comparison sphere
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_reopen_the_outer_waist_jets_with_the_seventh_physical_sphere_and_metric_fixed.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_a_turning_floor_from_the_actual_gauss_curvature_of_the_frozen_seventh_sphere.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -58,7 +58,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_reopen_the_outer_waist_jets_with_the_seventh_physical_sphere_and_metric_fixed.py
+            /topics/visible-flex-new-mechanism/scripts/r940_a_turning_floor_from_the_actual_gauss_curvature_of_the_frozen_seventh_sphere.py
             /topics/visible-flex-new-mechanism/scripts/r940_fix_the_log_determinant_center_of_the_quarter_clocks_on_the_eleven_region_quartic_motion.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
@@ -208,31 +208,17 @@ jobs:
           echo 'ca2a2c628f984f88bc04caacf3bb6b3ed1714b8d55a717bbdbf4bc83509c6c84  seed.zip' | sha256sum -c -
           unzip -p seed.zip 'joint-caps.npz' > joint-caps.npz
           echo 'affad36f8a336b5dc9854a09eabcfbcc4b2bdac3d31c5fc6660d920765f0b2ae  joint-caps.npz' | sha256sum -c -
-          for delay in 0 10 30 90; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16813244156/zip" > seed.zip; then break; fi
-          done
-          echo '6f650127b282459b2f764e754ea000c3df4a789ac364b5e313b9323db8567eaa  seed.zip' | sha256sum -c -
-          unzip -p seed.zip 'waist-fixed-cap-updates.npz' > six-locked.npz
-          echo '2731a390b5838307f8d7e3e977607671cdfb3c3e3e6b84d73c93d07f1e1b652c  six-locked.npz' | sha256sum -c -
-          for delay in 0 10 30 90; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16817102489/zip" > seed.zip; then break; fi
-          done
-          echo 'e3e270fd7d9afeb29058e52116d4a7b653e11829cfb39d6778edbb4239a4e450  seed.zip' | sha256sum -c -
-          unzip -p seed.zip 'waist-fixed-cap-updates.npz' > dense-locked.npz
-          echo '83446a8daa9b38617b6718e6b69c4a882935d60b773068a26586cabb7f952eac  dense-locked.npz' | sha256sum -c -
-      - name: Fit each complete motion slice and remeasure on a finer grid
+      - name: Recompute the 285 turning profiles with the measured curvature floor
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           export PYTHONPATH=$PWD/projection/topics/visible-flex-new-mechanism/scripts:$PWD/topics/visible-flex-new-mechanism/scripts
-          program=active/topics/visible-flex-new-mechanism/scripts/r940_reopen_the_outer_waist_jets_with_the_seventh_physical_sphere_and_metric_fixed.py
+          program=active/topics/visible-flex-new-mechanism/scripts/r940_a_turning_floor_from_the_actual_gauss_curvature_of_the_frozen_seventh_sphere.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 1200 8 4 52.
+          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 1200 10 4 58.
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: waist-fixed-cap-updates
-          path: waist-fixed-cap-updates.npz
+          name: curvature-turning
+          path: turning-budget.npz
           retention-days: 14
           if-no-files-found: error
