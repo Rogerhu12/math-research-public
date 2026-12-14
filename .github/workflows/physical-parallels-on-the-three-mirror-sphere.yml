@@ -1,8 +1,8 @@
-name: Enclose the true initial quartic radius including every enabled endpoint pulse
+name: Enclose the remaining radius maximum and separate the two angular exchange cells
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_include_the_active_first_vertex_pulses_in_the_initial_radius_of_the_quartic_sphere.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_check_the_full_angular_exchange_footprint_and_certify_the_absolute_initial_quartic_diameter.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -63,7 +63,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_include_the_active_first_vertex_pulses_in_the_initial_radius_of_the_quartic_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_check_the_full_angular_exchange_footprint_and_certify_the_absolute_initial_quartic_diameter.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -227,7 +227,7 @@ jobs:
       - name: Bound all initial physical squared radius coefficients
         run: |
           export PYTHONPATH=$PWD/projection/topics/visible-flex-new-mechanism/scripts:$PWD/topics/visible-flex-new-mechanism/scripts
-          program=active/topics/visible-flex-new-mechanism/scripts/r940_include_the_active_first_vertex_pulses_in_the_initial_radius_of_the_quartic_sphere.py
+          program=active/topics/visible-flex-new-mechanism/scripts/r940_check_the_full_angular_exchange_footprint_and_certify_the_absolute_initial_quartic_diameter.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           python "$program" "support/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" "support/$parameters" "affine/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" belt-quartic.npz
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
