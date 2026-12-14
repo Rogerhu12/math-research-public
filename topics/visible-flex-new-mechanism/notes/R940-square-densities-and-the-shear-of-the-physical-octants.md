@@ -401,3 +401,21 @@ The finer peak is at time 22 near $(.094425,.017453)$. The maximum sampled chang
 [Program](../scripts/r940_true_material_changes_at_the_last_pressure_of_the_seven_physical_patches.py) at 734508f0365496fcdc6dd0a54d876072d3142671, [run 49288814496](https://github.com/Rogerhu12/math-research-public/actions/runs/49288814496), job 151650529425. This test keeps the physical patch at $c=111$ of cb36ac756573a9f9b5d662d51f3c7538d6f6c76b with two radial functions. It predates the separate three-radial-function physical replacement. The integer list chosen.json comes from archive 16749799250 with SHA-256 2aadbb3074fceec848bd310e6d85a4ef4439e6c6d32ae21df84bf89296eacf97 for the list itself.
 
 On comparison side 1 at vertices 45 and 46, use a radial shift $10^{-10} n P(v)\sum_{i=109}^{113}B(x-i)$ with $P$ as in the [original radial argument proof](../results/R940-the-original-forty-span-images-below-77-25-ppm-by-moving-only-the-radial-material-coordinate.md), now centered at the exact decimal .28534166666666666666666666666667. The two signs of each magnitude 600, 900, 1600, 2250, 3500 and 5000 all failed to certify 76.5 ppm in pair $(111,76)$. With $n=-900$ all other 47 pairs in the closed support passed at 76.5. Failure of the enclosure does not establish a lower bound. Archive 16753790525 has SHA-256 2f0c52534c2804d24b92533c855de99ff8bcd9af915376a781e19e152c75dcf1. The hash for material-111.json is 1de0d02605200196a9a35e7277fc3c515891ff30cad1db1d7b355da95f7f153a.
+
+## Refining both material variables on the nine calibrated physical images
+
+[Program](../scripts/r940_joint_area_null_physical_and_material_corrections_at_every_angular_half_knot.py) at 77d8a968aebbfea7ab5a73ec492dd0b29356c7a4, [run 49288430377](https://github.com/Rogerhu12/math-research-public/actions/runs/49288430377), job 151649196165. Keep the physical graph space of the mirror- and area-preserving trial. Use all 102 radial cells and 80 angular intervals for both components of the inverse material map. The system has 17691 variables per pose, with 196248 training labels and a common free tensor on that grid. Use 210 iterations and retain the best combined spectral and focal merit. The program chooses iteration 199. Recompute the area restoration, the ordinary first variation of area, both physical curvature margins and the spectral error against the interpolated common center after the actual chart map.
+
+| Angular divisions | Radial labels per span | Zero step ppm | Half step ppm | Full step ppm | Minimum full focal margin at .29871 |
+|---:|---:|---:|---:|---:|---:|
+| 480 | 4 | 139.238 | 97.947 | 70.5081 | .000091107 |
+| 960 | 6 | 140.427 | 99.612 | 83.1158 | .000086361 |
+
+The zero-step center here is the newly fitted comparison tensor. The independent peak moved to time 0 near $(v,\phi)=(.270467,.623410)$, followed by time 45 near $(.270467,.783762)$. Thus the training maximum is optimistic. On the finer grid the largest physical position change is below .00003626 and the largest uncorrected graph differential norm below .000870. The absolute first variation of area is below $2.095\cdot10^{-9}$ and the extra scalar restoring area is below $3.372\cdot10^{-9}$ in absolute value. All statements in this section are numerical on these grids. No continuous spectral or curvature bound follows yet.
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16753351161 | dc6ec156d1ffd0a6c0954f7257ab9f5fa435daddd841946278892e6f658d613a |
+| fine-interior.npz | eb5f96a9866193142ac360768658d35b8945703dbc0843307760ca451f4a800f |
+| Training retest | 0e0c9b02df5d87f1642071d8b3d8583ebc64d4a4c54b2afb6774dabbc25441c7 |
+| Independent retest | 1695e9c3e7df585b1fca059cb4f6ba33f730aa9d797832c6e03aded48b84159b |
