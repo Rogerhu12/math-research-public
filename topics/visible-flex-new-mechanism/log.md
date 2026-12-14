@@ -240,3 +240,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 
 - 2026-12-14 15:51:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。同一真比较靶，从实际首姿至正中全143结顺推，逐姿四行约束、实际姿与材图及轴标。角投影工流接两网各285钟独测，原三次轨迹保留。
 - 2026-12-14 15:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [全格18572160签](notes/R940-eight-signed-physical-matrices-and-a-free-metric-in-the-quartic-control-update.md#full-18572160-sign-check-with-shared-time-consistency)。49323547940/J151773095035，实569姿共同时间空间，超限rms降至.009127，最大点前三步全升，1/8独网75.502573，拒绝该步。
+
+- 2026-12-14 15:53:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。旧小场三次比较，双分量材标联动五结点。训练87.763→73.98，十采105.301→91.67，同一物两种材料路径逐钟峰差小于百万分之一ppm。

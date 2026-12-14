@@ -279,3 +279,27 @@ The minimum eigenvalue of the comparison control matrices exceeded .2590, and th
 | Archive 16775935037 | 26d3da86e5389ccdf5328a0137a33d0acba32d17e7ff9a3ef306c4a49001b324 |
 | chord-prices.npy | fb5a4e0dbca9ffcee3f658104f14f7db2f1fd218f006d495de854f48e1e6bba9 |
 | Tables | cc4e0ab1daa9253c3099951a15ee77e8ce802271dba1d7121b19378486147393 |
+
+## Shared material changes on the original five-knot comparison
+
+[Script](../scripts/r940_link_the_compact_material_updates_over_both_critical_intervals_of_a_fixed_physical_graph_family.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/9adf08b9aae79ab1c8c93b1c4bcdb94dab7513ca/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 9adf08b9aae79ab1c8c93b1c4bcdb94dab7513ca, [run 49323790754](https://github.com/Rogerhu12/math-research-public/actions/runs/49323790754), job 151773950642. Keep the five physical knots of archive 16772687400 and the old center spline with mixed-entry mirror zeros. This experiment uses a different comparison from the preceding degree-four calculation.
+
+Add one compact inverse-coordinate field per knot in the $500\times480$ cubic space, including both inverse components. Every intermediate clock sees the two adjacent fields with affine weights. Each pressure row therefore acts on the controls of both affected knots, with a shared knot receiving rows from both adjacent time intervals. Include the $8\times960$ grid with four subdivisions of each half-step, and $9\times960$ and $5\times720$ with two each. In 18 passes the sampled maximum drops from 87.76225 to 73.97917 ppm or less. The last training peak occurs at clock 32 near $v=.9422222$.
+
+Retest both the coefficient path and the normalized material chord on eight subdivisions of each half-step. The physical positions remain identical. The columns give maxima in ppm.
+
+| Grid | Clocks | Before | Coefficient path | Chord path |
+|---|---|---:|---:|---:|
+| $10\times960$ | Five knots | 105.30068 | 91.66961 | 91.66961 |
+| $10\times960$ | 28 interior | 105.11178 | 91.65811 | 91.65811 |
+| $7\times1200$ | Five knots | 74.28655 | 74.28655 | 74.28655 |
+| $7\times1200$ | 28 interior | 74.13063 | 74.13063 | 74.13063 |
+
+The two maxima at each individual clock differ by less than $10^{-6}$ ppm on these grids. Their common large ten-site peak at clock 30.5 is already present at a shared knot. This provides a physical reason to change the center interpolation before further subdividing time. It does not imply pointwise equality of the two charts or any all-space bound.
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16775266154 | 55cfbf0184e30c869315239c75d90ad54392658143e8b50cba09cb6b2fdaf5f1 |
+| linked-gauges.npz | 66b7581cd14c80d09dc8fb31a9d4fc9c4a3e36b07ff5aaab348ec1add9056507 |
+| linked-retest.npy | e620b7290f6437179e4a6d4e261718a8b8067ec0ab1e8212ecf869e6b46da21b |
+| Tables | 6da4cdc084d1339316f94dd86bb6da8245d4a7e50f7b13afb65b8449c56b7978 |
