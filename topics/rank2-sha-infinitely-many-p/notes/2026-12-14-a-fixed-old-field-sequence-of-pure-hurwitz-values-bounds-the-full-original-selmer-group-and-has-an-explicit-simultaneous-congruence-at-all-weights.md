@@ -19,6 +19,8 @@ On the right the readings are the full first-layer holomorphic angular derivativ
 
 If any of $c_p,pc_{p+e},p^2c_{p+2e},p^3c_{p+3e}$ has valuation below four then the whole usual $\Sha(E/\mathbf Q)[p^\infty]$ is zero. The statement follows from (1), parity and the alternating Cassels–Tate pairing, as in the linked work. The four ordinary algebraic values suffice to decide whether **any** member of the infinite family on the left can meet this threshold. They need not decide the finiteness of a primary group when the entire family misses the threshold.
 
+The [earlier pure holomorphic construction for the coefficient-$225$ curve](2026-12-09-pure-holomorphic-values-from-the-actual-local-elliptic-unit-and-two-finite-sums-over-its-original-marks.md) already gives the inverse of $W(1-W)^e$ and integral coefficient congruences on the untwisted **constant** tame component, in the weights $1+je$, including higher-precision local Kummer comparisons at selected indices. Here the prefactor $\ell(W)^{p-1}$ and the crossed local coefficient put the whole ideal on the different weights $p+je$ of the two original Fermat curves and identify it with the full first-layer twisted system. The bound here uses the residual Kummer comparison.
+
 ## Exact coordinate change at the first division radius
 
 Let $[-p]T=-pT+T^{p^2}$ with logarithm $\lambda$, normalized by its derivative at zero. Then $\lambda(T)/T$ has exponents divisible by $e$. Put $W=T^e/p$ and
