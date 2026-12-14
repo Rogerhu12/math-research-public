@@ -488,3 +488,4 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 12:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [七组同时真改](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md)。原物64、65角58径所在区已降至75.75，全闭球76.5仅余111、112角76径两格；全时全域77无余。
 
 - 2026-12-14 12:23:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。真实双基径改施于55/97/65三簇，加入初姿内部和58格真实锚。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+- 2026-12-14 12:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [全内时点双向稠场](scripts/r940_dense_local_sampling_and_interval_step_control_at_the_last_high_time_contact.py)。稠取真全时四压，逐倍率在末四格验证，重验全集。
