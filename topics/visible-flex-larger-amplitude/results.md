@@ -469,3 +469,5 @@
 - [R3565](results/R3565-the-fourth-piece-and-the-disk-of-piece-21.md) R3485第4片同图真价(.57582651380741,.620780) ppb；21号R3362外盘在R3249附加支持前<.384498。
 
 - [R4571](results/R4571-tighter-prices-on-two-central-disks-from-filtered-samples.md) R3719同图36与37外盘真价分别<.0536与.251 ppb；连续逆滤波每轴范数≤√1.31，保原标签与物面。
+
+- [R4547](results/R4547-a-second-replacement-at-the-retained-angular-maximum.md) 同一B初面、度量、材料与时间域达23次真实全程下降，M23<.401719<.4017423748<M22 ppb。
