@@ -374,3 +374,5 @@
 - 2026-12-14 13:21:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 [纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：C3幅.022实际.59054 ppm、真对跖弦.04757；.024/.026/.030分别3.4892/10.6366/120.528 ppm未过。已从.024真实位置改作参考面加实际Cartesian场直接求Gram和对跖弦；宏幅、固定g及C3真换像转移三门仍缺。
 
 - 2026-12-14 13:21:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。对原109至111及旧55场的59格求新双角对偶，均重算原物理Cartesian导数和有理交点。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+
+- 2026-12-14 13:23:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。九姿真物及固定Hermite共靶扩及全部半链接按同靶复核，含四标定与真焦独核。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
