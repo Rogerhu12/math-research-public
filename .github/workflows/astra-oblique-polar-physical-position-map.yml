@@ -1,0 +1,18 @@
+name: Sample every exposed sheet, edge, and triple normal cone of the new starting body
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_complete_new_initial_cap_with_two_oblique_physical_planes.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  shapes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip -q install numpy scipy contourpy
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_complete_new_initial_cap_with_two_oblique_physical_planes.py
