@@ -44,3 +44,38 @@ The common reference obtained from the certified five alone gives sampled errors
 For the five-sphere branch we instead keep its own actual middle as the static target and attempt short physical continuation from that exact middle. Its target and all original source fields are distinct from the fixed middle of the 142-piece movie. This separate continuation preserves that distinction.
 
 Output mixed.json SHA-256 4e5bd2aa7a0ec348fefd7282f591e6662cdd032971e83b29751b1efb71eb4f29. archive 16707693027 SHA-256 9c91a44853637524c31c8bbc5a2f54df9670bb6dc888b039d61f222ad4064a42.
+
+## Linearized conformal coordinates on every original physical piece
+
+Numerical evidence. [The first material-coordinate solve](https://github.com/Rogerhu12/math-research-public/blob/5a3e01d67b6b721dc58cb136a7a8f2decede9e8a/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/5a3e01d67b6b721dc58cb136a7a8f2decede9e8a/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49189749691 fixes the actual original middle metric and leaves the entire 142-piece physical movie unchanged. In each of the first 71 pieces it evaluates the times 0, .5 and 1. The exchanged half is included in the scalar window. There are 353124 material sites, with 576 angular intervals and six prescribed offsets on the full original radial partition.
+
+For a material vector field with coordinate components (a,b), the code differentiates the actual physical one-jet and assembles the trace-free part of its metric Lie derivative. It solves the two trace-free equations at the middle metric by a weighted sparse least-squares system. Matrix action is checked against direct differentiated fields to less than 4.3e-21 on the specified random test. All physical poses use this same operator. The scalar window is half the range of the remaining half-traces across the sampled times and their exchanges. It does not bound the full spectrum while a trace-free residual remains.
+
+The first spaces inadvertently required a cubic zero of the radial displacement at the pole. A conformal material map may have a free radial scale there. [The corrected solve](https://github.com/Rogerhu12/math-research-public/blob/b570386b3af1bd328aa8671e9884516d2caa1a70/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/b570386b3af1bd328aa8671e9884516d2caa1a70/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49191227188 adds a smooth column which equals 1-v near the pole and vanishes on v<=.58. It also doubles every radial material span at its latter two levels. The original physical fields and reference are unchanged.
+
+| Material space | Angular spans | Largest linearized full spectrum, ppm | Largest trace-free part, ppm | Scalar common window, ppm |
+|---|---|---|---|---|
+| Clamped polar scale | 64 | 347.004856 | 66.890174 | 289.836801 |
+| Clamped polar scale | 128 | 340.394215 | 66.553155 | 298.067682 |
+| Clamped polar scale | 192 | 339.575980 | 66.537446 | 299.028214 |
+| Free polar scale | 64 | 346.882172 | 66.842424 | 289.835002 |
+| Free polar scale | 128 | 317.455219 | 29.959116 | 297.838139 |
+| Free polar scale | 192 | 317.034148 | 19.329947 | 298.786415 |
+
+Freeing the pole alone has little effect at the first level. Refining the radial field reduces the trace-free residual substantially. The corrected final full spectral value is 317.034149 ppm, with a 19.329947 ppm trace-free part and a 298.786415 ppm scalar window. The scalar maximum is near radial parameter .0094836 on a mirror meridian. Thus these coordinate corrections by themselves do not improve the old approximately 102 ppm sampled full spectrum. They identify the scalar discrepancy to be addressed by a physical normal deformation.
+
+The final coordinate displacements have sampled maxima below 2.136e-5 and 2.953e-5. Evaluating the Lie derivative on the actual pose instead of the middle changes the forecast by at most .605 ppm, and the algebraic quadratic first-jet Gram term is below .029 ppm. These last quantities are diagnostics of the linearization. They do not turn this calculation into a nonlinear material registration. The subsequent reversed exponential-clock test compares an actual physical metric with a pullback of the static target and treats its Jacobi remainder separately.
+
+For the first solve, material-0.npz through material-2.npz have SHA-256
+
+- Level 0 — 50dbee9fdad404aae483df2ae54c09db05ce9a2cab3fc85a230cadcaacb6ffb0
+- Level 1 — 9cd22b66e2f7c8e6bbaf4f66b84f217a9f0fbfb93ed9a64e19d350e201ac8991
+- Level 2 — 55a8e3dec3f44fc4daac025775c7ae540073b2adbf0d6eb8a37dbe9016dd6686
+
+archive 16707757097 SHA-256 069409dde8225521c23891a3f3c3d150be4c6b2b2e69ff55f3d49c415cbc3f3d. For the free-scale solve the corresponding hashes are
+
+- Level 0 — 9e8845703b3063b2fb30580c1ef02b00dd18e89def1ca82134e3733e77d3ba2a
+- Level 1 — fda2b1f49c842634a553b7b50d07720179c9b0b8eec9ded092498151ad2b7b44
+- Level 2 — 327d90b0c5f0a35e668b2a4d32f90b709a766ce248062950ec46408596e03642
+
+archive 16707914561 SHA-256 8cf418eb11a2e01ad04a84c3272ff83d904c4ef039fa26648eb4c9270dc13326. No arrays or archives from these diagnostics are committed.
