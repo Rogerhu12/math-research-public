@@ -319,3 +319,5 @@
 - 2026-12-14 12:58:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md) 已启动第9闭球求解，腰C²、正则极和真弦线性约束内置；先校正实际误差再增弦。[同g精化记录](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 最佳实际约.00004316 ppm，此后加密和cofactor未再降；自由g三剖面.042为.91394 ppm、九剖面.041为.45869 ppm，宏幅及真换像仍缺。C整族76.5 ppm见下。
 
 - 2026-12-14 12:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [285整时分扇](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md)。49285272036 p=1全部2448对76.5与管两号671328叶通过，未推整球。
+
+- 2026-12-14 12:59:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [正物理局部极小须有整片峰值](results/R940-a-locally-optimal-physical-motion-needs-an-open-set-of-peak-labels.md)。各姿分片光滑、零曲率有限阶且无直线段时，无内点峰集可保首姿严格降价，含解析闭球。 续全域位置和曲率。
