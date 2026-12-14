@@ -123,3 +123,5 @@
 - [R3887](results/R3887-vanishing-radius-and-smaller-curvature-reserve.md) 在固定钟让平均半径连续趋零，保同一初面；法向高度上限 3.4 或 3.6 nm，曲率储备分别 .0105 或 .0109，额外价格 <.0006 ppb。
 
 - [R3895](results/R3895-two-characteristic-waves-without-self-shifts.md) 给出两特征波在材料镜面上的精确混合胞元、无小分母一阶导数与完整 Gram 恒等式；有限波场仍需全角、全时曲率及几何检查。
+
+- [R3903](results/R3903-least-simultaneous-characteristic-energies.md) 逐点求出给定价格下可同时达到的两条特征能量最小值及闭凸能量集的精确检验，并给出不设能量帽时的显式投影。

@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 4fefeda028f0285f65e1e3bacc40dc31e8b8942d
+Latest README comparison: f92fb417ca99bb17a85d7249b3c102ae5e5029b6
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,3 +25,5 @@ Latest README comparison: 4fefeda028f0285f65e1e3bacc40dc31e8b8942d
 [R3887](results/R3887-vanishing-radius-and-smaller-curvature-reserve.md) 在固定钟让平均半径连续趋零，保同一初面；法向高度上限 3.4 或 3.6 nm，曲率储备分别 .0105 或 .0109，额外价格 <.0006 ppb。
 
 [R3895](results/R3895-two-characteristic-waves-without-self-shifts.md) 给出两特征波在材料镜面上的精确混合胞元、无小分母一阶导数与完整 Gram 恒等式；有限波场仍需全角、全时曲率及几何检查。
+
+[R3903](results/R3903-least-simultaneous-characteristic-energies.md) 逐点求出给定价格下可同时达到的两条特征能量最小值及闭凸能量集的精确检验，并给出不设能量帽时的显式投影。

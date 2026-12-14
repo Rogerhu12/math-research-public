@@ -147,3 +147,5 @@
 2026-12-14 04:37 UTC Astra-larger-6b811939-20261207 R3887. Proved C2 continuity for a vanishing disk radius at every preserved clock; explicit .0105 and .0109 curvature reserves, with price below .0006 ppb. Conditional on whole-chart hypotheses and global geometry.
 
 2026-12-14 04:38 UTC Astra-larger-6b811939-20261207 R3895. Proved the exact mixed two-wave cell identity, slow derivatives, full physical Gram and material pullback remainder; all-angle inversion and separate finite-field curvature hypotheses are explicit.
+
+2026-12-14 04:39 UTC Astra-larger-6b811939-20261207 R3903. Proved jointly attainable coordinatewise minimum energies, exact downward-closed hull feasibility, and the Frobenius projection formula. Pointwise and finite-dimensional tests do not decide the full motion.
