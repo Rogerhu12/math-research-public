@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：bf44c3929b1423def32b0113a1aae97633034a9b
+最近读过的提交：d85e121d0d80f1e2fec38381550594700007fca5
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）；有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留完整入口。
 
@@ -92,14 +92,10 @@ R4180–4220 对 $E_{-39}:y^2=x^3+39x$ 给真正普通测度、全部 tame 迹�
 
 ## 新增数学结论
 
-### R4268：A one-factor bound for actual anticyclotomic point norms and the exact dichotomy for capitulation of the original usual primary
-
-真反圆点范数模 W⊂S 被单个 squarefree ω_N 补齐；增广处仅 W_R=S_R 或 YS_R。前者有真实底层范数线且全塔通常 capitulation 有限；后者有一条原通常可除线逐层被杀，并迫所有真实点迹近乎 p^n 整除。两型的负号迹均受非零 strict cup 约束；首型尚不排除其余 Sha 方向。[完整证明](results/R4268-a-one-factor-bound-for-actual-anticyclotomic-point-norms-and-the-exact-dichotomy-for-capitulation-of-the-original-usual-primary.md)。
-
-### R4107：One rational integer on each pure wild layer recovers the original quadratic coefficient through the weight-three CM Hecke recurrence
-
-以被动旧非零平方消标记后，全部纯野迹真降 K，权三 CM Hecke 递推产生两处皆整的群环；每层单个有理整数 A 满足 (U−V)A≡2U^{n+2}原二阶/c mod p^n，深层赋值完全相同。真实较小代表仅有 p²L^{5/2}polylog 上界，仍未跨 L 非零阈值。[完整证明](results/R4107-one-rational-integer-on-each-pure-wild-layer-recovers-the-original-quadratic-coefficient-through-the-weight-three-cm-hecke-recurrence.md)。
-
 ### R3610：The Rubin measure on the entire supersingular deformation disc and the vanishing first CM neighbor trace for the two Fermat cubics
 
 对两条原 Fermat 秩二曲线，在充分大惯性素数 ℓ 的完整超奇异变形盘上证明有界 Hodge 卷积恒等式 PΔ fξ=Rℓ*PΔ fη，Rℓ 是同一原正号 Rubin 函数与秩零单位伴的真比值：实际偶导子 CM 轨道逐个 Fourier 比较，奇导子旧分量准确为零，保留原旧标记；积分 Hodge 乘子给有界性，全 CM 根估值和发散给唯一性。因此 (ℓ+1)|3h 时 Dξ(h)=Rℓ(ρ^{3h})Dη(h)。主猜想与通常局部控制给 whole usual Selmer corank≤ord₀Rℓ，原秩二使此阶≥2。首权 vℓDη(b)=−1、vℓDξ(b)≥1，等于1即原通常 Sha[ℓ∞]有限。R3606 的整第一圈原函数迹严格为零；真实二阶 d₂=Dη(0)log(1+zℓ)²[T²]Rℓ，d₂/ℓ²≡Dξ(b)/(ℓwℓ) modℓ。固定有理阶乘权比序列也在所有充分大惯性处读 t^{ord₀Rℓ}。尚未证明二阶非零的素数无穷性。[完整证明](results/R3610-the-rubin-measure-on-the-entire-supersingular-deformation-disc-and-the-vanishing-first-cm-neighbor-trace-for-the-two-fermat-cubics.md)。
+
+### R4111：The complete split Fermat product table is an exact difference of definite norms with all lower character layers retained
+
+为原分裂角完整整数表 X_n 构造同一 level-27 有理 definite 向量的真实环类表 T_n，逐项保留旧 q 及被动 Euler 因子 P_n。Cai–Shu–Tian 1.10 的 conductor、单位指数、向量范数校准给固定 c_q∈Q_{>0}，完整有限层恒等式 X_n+inf X_{n−1}=c_q((P_nT_n)(P_nT_n)^*−inf((P_{n−1}T_{n−1})(P_{n−1}T_{n−1})^*))，包括全部较低角层。反演正常化元给 T_n^*=ε[z'_n]T_n；同一普通单位根稳定化把原 Katz 乘积写成同一有界 measure 的反演平方。因此原二阶零强迫每个真生成元下的 raw 一阶矩 D_n(u) 同时被两 CM 处的 n 次幂整除，即 p^n|D_n(u) 于 O_K，正范数被 p^{2n} 整除。乘法 Fourier 均方选择能为两目标及父层共同取得 |D_n(u)|≪pL^{3/2}log(2L)，L=p^n；其范数上界仍高于所需 L² 阈值，未得无穷非零。[完整证明](results/R4111-the-complete-split-fermat-product-table-is-an-exact-difference-of-definite-norms-with-all-lower-character-layers-retained.md)。
