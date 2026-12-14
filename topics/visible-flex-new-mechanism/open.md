@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[正管径逐弧精确价格](results/R940-an-exact-price-on-genuine-contact-arcs-at-positive-radius.md)。−1+δ≤r²K<1 下两号真接触弧只许端点钝角相接。每个条件压力逐弧是两端为零的 p，p″+p=σrH，故 F≤(sec(d/2)−1)(‖T‖_*+r‖λ‖)，只记开弧上的载。
+
 [负曲率有隙则两号各为有限测度](results/R940-a-gap-above-the-most-negative-curvature-splits-the-two-focal-pressure-operators-into-finite-measures.md)。1+r²K 有正下界，距离 Hessian 磨化迹分割的过渡重 O(η²)，故每号二阶焦算子本身为有限测度，都能逐球心分解且只压实多足，允许任切应力。 续整压弧与价格。
 
 [球面片受力的完整凸序判据](results/R940-a-spherical-contact-face-carries-its-actual-load-exactly-when-the-outgoing-edge-force-dominates-in-convex-order.md)。真球片接整负带的退化起边，必 p(0)=0。球面位载及起边导力投到 gnomonic 平面作加权凸序，充要于球片正压配合一切环境场。 续真球片与邻带闭链。
