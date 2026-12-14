@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：5e98661181b8f391f11c859e9ad596ca38d61586
+最近读过的提交：16536fa7354d752fe0e429f3dac1d5d1ae4a3f67
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -34,10 +34,6 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 ## 新增数学结论
 
-### R4424：The positive rational Fermat products read the oriented ordinary derivative at split primes and the signed inert digit through the same filter
-
-同一固定正有理B_q序列经Q(Z)=(1−Z)^4(1+Z)(1−Z³)八次滤波，在大分裂p为p单位且α^(−j)log C收敛到−144 Lκ(α⁻¹)(1−α⁻²)(1−α⁻¹)²logγ/(1−π/α)·原ordinary导数m；惰性p在固定j=8首位Q_p(C)=−144U/p=144(logγ/p)B′。完整旧3/q色和两轴剥离给精确全局卷积；两错误方向的CM投影由原低中心L值为零全灭，Hida(C1)(C2)在特征0小权盘分出唯一α支，用(U²−1)²消掉另两p-new符号的一阶变动，连原导数。无须把α模p与±1分开。保持实对数O_q((j+1)p^(j/2)log(2p^j))界，未冒称分子分母高度界或无限p非零。[完整证明](results/R4424-the-positive-rational-fermat-products-read-the-oriented-ordinary-derivative-at-split-primes-and-the-signed-inert-digit-through-the-same-filter.md)。
-
 ### R3734：Each of the four single-input derivatives with the other Artin form fixed gives half the original inert Fermat regulator
 
 在实际双变量半权归一Hida行上，另一输入可固定为原weight1 Artin form：两branches、两输入四个偏导均=−L_C logγ/(2p)·原B′。补足R3726的q交换之外的旧3反射：完整M₃低项由目标无K₀(3)不变量真消，W₃输运新向量的dual Whittaker符号c_g c_h=−1，B² W₃⁻¹给W₂₇；原f₀的W₂₇=−1故A_−(s,t)=d(s)/d(t)A_+(s,t)。Π₁自伴在共同整曲线上保j=0、杀j=1的p-old行，未假定保p-stabilization。中央原投影0使两过渡算子导数项消失，四偏导相等且总导已由R3722校准。只得到真实单输入导数桥，尚无非零定理。[完整证明](results/R3734-each-of-the-four-single-input-derivatives-with-the-other-artin-form-fixed-gives-half-the-original-inert-fermat-regulator.md)。
@@ -45,3 +41,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R4428：Linear-depth congruences simultaneously on every prime-free translate of the positive ordinary Fermat products
 
 将R4424推进到所有p∤n的真正完整行：同一正有理 C_q(p,j;n) 在j≥8均为p单位，log C=α^j a_n(f₀)A_(p,q)m_(p,q)+O_(p,q)(p^j)，误差常数与n,j无关。端点任意不等估值的真形状仅给二次/三周期质量，Q滤波杀完到j=7；中心每一方向全Fourier满足U²(U+1)F(0)=0，使U²(U²−1)²G⁺真落固定权2过收敛空间。Coleman非临界经典性排除(0,1)正斜率，保整个斜率1 Jordan块得整行余项。坏whole usual迫整行增强同余；无条件原F₁的1−a_pZ+pZ²递推也同精度。此结论本身常数仍依p，未给跨p非零。[完整证明](results/R4428-linear-depth-congruences-simultaneously-on-every-prime-free-translate-of-the-positive-ordinary-fermat-products.md)。
+
+### R3738：The entire inert signed Fermat period at integral weights is the logarithm of a single two-dimensional CM diagonal summand
+
+每个固定m>0、6(p+1)|m采用真高权CM输入(2,2m+1,2m+1)，逐点inverse Bol与原全壳给e_<1 Ξ_m=−(2/p)c_*^m P_even(γ^{2m})Bξ(γ^{2m}−1)f₀^[3q]。BSV ThA仅用目标斜率1/2<1，四Euler精确化简，真实Z_et/[N^{2m−1}(2m−1)!]=−2/(p+1)c_*^m P_even Bξ；两f₀根相同。两个恒定秩零分量由Kato消，上支AI(D^{4m+1}ξ)由Greenberg bounded conductor中心非零及Kato消，余唯一负号二位Dξ⁻¹(Dbar/D)^{2m}，保原/逆扭标。BHKO保证B非零，所以每p除有限m真类非零；m趋0只取已经逐点证明的标量公式，不假定高斜率输入同属Hida/Coleman族。非零高权仍允许原B有高消失阶。[完整证明](results/R3738-the-entire-inert-signed-fermat-period-at-integral-weights-is-the-logarithm-of-a-single-two-dimensional-cm-diagonal-summand.md)。
