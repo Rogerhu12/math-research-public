@@ -225,3 +225,4 @@
 - 2026-12-14 19:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-eight-signed-physical-matrices-and-a-free-metric-in-the-quartic-control-update.md#recovered-sampling-mismatch-in-the-first-compressed-pressure-pass)。早期控制表的压缩方向误把Bernstein增量当成四分时值，73.72377只是代理价；实控制独网75.57171。已改按实际四分钟计算，另查结果。
 
 - 2026-12-14 19:16:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 在原75 ppm且管.299的实物上，对尚未过74.75的515对联压，先分离实主方向对应的时刻，再复核两号矩阵和全管。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
+- 2026-12-14 19:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_a_two_pose_obstruction_outside_eleven_regions_and_a_true_local_quartic_position_change.py)。固定第6角第50径足，原生核两真姿对任靶下界，再求解原表无交叠的实四次增量并复验全部支撑。
