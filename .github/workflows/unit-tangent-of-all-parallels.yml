@@ -1,8 +1,8 @@
-name: Unit tangents with two radial targets and a free angular material map
+name: Common angular speed and the central metric on an entire movie
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_global_tangent_sphere_without_a_normal_longitude_chart.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_common_angular_speed_and_a_whole_movie_of_spheres_with_the_middle_pose_metric.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -23,26 +23,29 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_global_tangent_sphere_without_a_normal_longitude_chart.py
-            /topics/visible-flex-new-mechanism/scripts/r940_the_entire_asymmetric_two_pole_mode_and_the_off_center_material_shift.py
+            /topics/visible-flex-new-mechanism/scripts/r940_common_angular_speed_and_a_whole_movie_of_spheres_with_the_middle_pose_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_the_reflected_vertical_chord_at_a_free_latitude_from_a_two_three_resonance.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
       - run: |
           python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
-      - name: Continue three resonant backgrounds in the full angular system
+      - name: Compare free and prescribed signed waists for one physical time polynomial
         run: |
           cd topics/visible-flex-new-mechanism
-          script=scripts/r940_global_tangent_sphere_without_a_normal_longitude_chart.py
-          python "$script" 1 16 4 32 > /tmp/one.out &
+          script=scripts/r940_common_angular_speed_and_a_whole_movie_of_spheres_with_the_middle_pose_metric.py
+          python "$script" 9 6 2 0 24 .9 .45 > /tmp/one.out &
           one=$!
-          python "$script" 2 18 5 32 > /tmp/two.out &
+          python "$script" 9 8 2 1 24 .9 .45 > /tmp/two.out &
           two=$!
-          python "$script" 4 18 5 32 > /tmp/three.out &
+          python "$script" 9 6 2 0 24 1.3 .47 > /tmp/three.out &
           three=$!
+          python scripts/r940_the_reflected_vertical_chord_at_a_free_latitude_from_a_two_three_resonance.py 1 12 9 36 1 > /tmp/vertical.out &
+          fourth=$!
           status=0
           wait "$one" || status=1
           wait "$two" || status=1
           wait "$three" || status=1
-          cat /tmp/one.out /tmp/two.out /tmp/three.out
+          wait "$fourth" || status=1
+          cat /tmp/one.out /tmp/two.out /tmp/three.out /tmp/vertical.out
           exit "$status"
