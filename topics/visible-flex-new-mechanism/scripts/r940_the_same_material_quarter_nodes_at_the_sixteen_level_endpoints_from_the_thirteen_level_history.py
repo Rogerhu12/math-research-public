@@ -235,7 +235,8 @@ def make(cfg,data,coarse,src,sites,az,off,grid,fit):
  a,b,c=sum(gram(z) for z in (D.Y+[exchange(u) for u in D.Y[:2]]))*.2
  det=a*c-b*b
  D.mult=1./np.sqrt(a),-b/np.sqrt(a*det),np.sqrt(a/det)
- D.X=old.Y;D.ids=old.ids
+ D.ids=sorted(old.ids);D.X=[old.Y[old.ids.index(j)] for j in D.ids]
+ assert D.ids==[0,2,4,6,9,11,14,16,18]
  return D
 def initialize(D,j,mode):
  A,B=D.Y[j:j+2];N=D.N

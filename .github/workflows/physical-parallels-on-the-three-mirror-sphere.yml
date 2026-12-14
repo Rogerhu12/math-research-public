@@ -1,4 +1,4 @@
-name: Lift the old physical time nodes to the five actual one ppm centers
+name: Sort and lift the actual physical time nodes to the five actual one ppm centers
 on:
   push:
     paths:
