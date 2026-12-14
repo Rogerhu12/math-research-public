@@ -271,3 +271,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 
 - 2026-12-14 16:05:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。固定新对称度量与逆图，首、30、35钟用同一真实位置修全谱及两主曲率，含真法向微分与边镜奇偶。角向投影工流运行。
 - 2026-12-14 16:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [两张四次实表混合](scripts/r940_mix_two_full_unrounded_quartic_tables_before_paying_the_independent_metric_and_focal_prices.py)。49329856180/J151795709857遗留读取无需的迭代参数导致中断，已删并同一输入重跑。
+
+- 2026-12-14 16:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 C H续接新增实表与完整全格求解，区分原全域上界和独网试价。
