@@ -229,3 +229,79 @@ class Problem:
             damp=max(2e-5,damp*.7) if ok else min(2.,damp*3.)
         v=self.prepare(z,ref)
         return z,dict(objective=float(v@v),iterations=history,all_columns=z.size,**self.facts())
+
+
+# Common driver formulas retain their caller-supplied dependencies.
+def shared_write(finite_record, jj, os, sha, p, v):
+    clean,bad=finite_record(v)
+    if bad:
+        clean["nonfinite_numerical_fields"]=bad
+        clean["finite_numeric_report_complete"]=False
+        if "status" in clean:clean["status"]="numerical_failure"
+        if "success" in clean:clean["success"]=False
+    t=jj(clean);f=p.with_suffix(".pending");f.write_bytes(t);os.replace(f,p)
+    return dict(path=p.name,bytes=len(t),sha256=sha(t))
+
+
+def shared_event(finite_record, jj, os, v):
+    clean,invalid=finite_record(dict(physical_input=os.environ.get("SCREENED_TORUS_PHYSICAL_INPUT"),**v))
+    if invalid:clean["nonfinite_numerical_fields"]=invalid
+    print(jj(clean).decode().strip(),flush=True)
+
+
+def shared_compare_fixed(eq, np, other, fixed):
+    if other is None or fixed is None:return dict(available=False)
+    d=other-fixed
+    return dict(available=True,position_difference_to_frozen=float(np.max(np.linalg.norm(d[...,0,:],axis=-1))),
+        sixjet_difference_to_frozen=float(np.max(np.linalg.norm(d,axis=-1))),
+        maximum_initial_Gram_difference=float(np.max(eq.rel(eq.quantities(other[0])[0],eq.quantities(fixed[0])[0]))),
+        same_cartesian_initial_sixjet_maximum_difference=float(np.max(abs(d[0]))))
+
+
+def shared_event_common_roll_interval(finite_record, jj, v):
+    clean,bad=finite_record(v)
+    if bad:clean["nonfinite_event_fields"]=bad
+    print(jj(clean).decode().strip(),flush=True)
+
+
+def shared_write_central_height_lip(jj, os, sha, p, v):
+    t=jj(v);f=p.with_suffix(".pending");f.write_bytes(t);os.replace(f,p)
+    return dict(path=p.name,bytes=len(t),sha256=sha(t))
+
+
+def shared_stage(exception, field, np, point, probe, sha, stat, time, write, job, family, prm, sp, design, z, parent, num):
+    start=time.monotonic();out=job["out"];errors=[];fit=None;actual=None;macro=None
+    w=field.World(sp,family,design,z)
+    phases=np.linspace(0.,1.,sp["intervals"]+1)
+    try:
+        opt=stat.Problem(w,sp)
+        z,fit=opt.optimize(z);w.z=z
+    except (ArithmeticError,ValueError,np.linalg.LinAlgError) as e:
+        errors.append(dict(where="two true same-label initial Gram rows on the entire period and every physical optimization phase",**exception(e)))
+    try:
+        actual=probe.measure(w,np.unique(np.r_[np.linspace(0,1,sp["probe_phases"]),phases]),sp["probe_radial"],sp["probe_angles"])
+        macro=probe.certificate(w)
+    except (ArithmeticError,ValueError,np.linalg.LinAlgError) as e:
+        errors.append(dict(where="complete whole-world angular and temporal probe",**exception(e)))
+    pk,idx=point(job,family,sp,design,z)
+    fn=out/("stage-%02d-field.npz"%num);np.savez(fn,static_and_temporal_words=z,physical_phase_knots=phases)
+    ex={}
+    if actual is not None:
+        ar=np.array(actual["rows"])
+        for key,j,fnc in (("gram",1,np.argmax),("curvature",2,np.argmax),("area",3,np.argmin),("normal_ball",4,np.argmax)):
+            i=int(fnc(ar[:,j]));ex[key]=[float(ar[i,j]),float(ar[i,0])]
+    score=1e8 if actual is None else (3*actual["maximum_gram"]+max(0.,actual["maximum_curvature"]/sp["inverse_radius"]-1)+
+                  .45*max(0.,actual["maximum_normal_chord"]/sp["inverse_radius"]-1)+4*max(0.,.60-actual["minimum_area"]))
+    if macro is not None and macro["held_ratio_lower"] is not None:score+=max(0.,.2-macro["held_ratio_lower"]["value"])
+    rec=dict(stage=num,family=family,level=sp["level"],design="seed-%s"%design["seed"],
+          status="numerical_failure" if errors else "complete",error=errors or None,
+          score=score,history=fit,actual=actual,analytic_bounds=macro,extrema=ex,
+          point_shape=list(z.shape),point_sha256=idx["frozen_words"],closed_point_sha256=pk,identity=idx,
+          parent=None if parent is None else parent["point"],phase_knots=phases.tolist(),
+          phase_rows=[] if actual is None else actual["rows"],phase_columns=[] if actual is None else actual["columns"],
+          field_npz_bytes=fn.stat().st_size,field_npz_sha256=sha(fn.read_bytes()),elapsed_seconds=time.monotonic()-start)
+    report=write(out/("stage-%02d-return.json"%num),rec)
+    short={k:rec[k] for k in ("stage","level","family","design","status","error","score","extrema",
+                 "point_shape","point_sha256","closed_point_sha256","parent")}
+    short["report"]=report
+    return short,dict(point=pk,z=z,spec=sp,design=design,score=score,identity=idx)

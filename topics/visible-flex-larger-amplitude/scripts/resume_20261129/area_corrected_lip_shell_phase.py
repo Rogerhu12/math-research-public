@@ -55,20 +55,11 @@ def jj(v):return (json.dumps(v,sort_keys=True,separators=(",",":"),allow_nan=Fal
 
 
 def write(p,v):
-    clean,bad=finite_record(v)
-    if bad:
-        clean["nonfinite_numerical_fields"]=bad
-        clean["finite_numeric_report_complete"]=False
-        if "status" in clean:clean["status"]="numerical_failure"
-        if "success" in clean:clean["success"]=False
-    t=jj(clean);f=p.with_suffix(".pending");f.write_bytes(t);os.replace(f,p)
-    return dict(path=p.name,bytes=len(t),sha256=sha(t))
+    return eq.shared_write(finite_record, jj, os, sha, p, v)
 
 
 def event(v):
-    clean,invalid=finite_record(dict(physical_input=os.environ.get("SCREENED_TORUS_PHYSICAL_INPUT"),**v))
-    if invalid:clean["nonfinite_numerical_fields"]=invalid
-    print(jj(clean).decode().strip(),flush=True)
+    return eq.shared_event(finite_record, jj, os, v)
 def exception(e):return dict(type=type(e).__name__,message=str(e))
 
 
@@ -228,12 +219,7 @@ def evaluate_frozen(w,times,nx,nq,x,q,ref_times):
     return record,data
 
 def compare_fixed(other,fixed):
-    if other is None or fixed is None:return dict(available=False)
-    d=other-fixed
-    return dict(available=True,position_difference_to_frozen=float(np.max(np.linalg.norm(d[...,0,:],axis=-1))),
-        sixjet_difference_to_frozen=float(np.max(np.linalg.norm(d,axis=-1))),
-        maximum_initial_Gram_difference=float(np.max(eq.rel(eq.quantities(other[0])[0],eq.quantities(fixed[0])[0]))),
-        same_cartesian_initial_sixjet_maximum_difference=float(np.max(abs(d[0]))))
+    return eq.shared_compare_fixed(eq, np, other, fixed)
 
 def refine(cur,family,dest,cfg):
     sp=cur["spec"];words=cur["z"];info=[];data=[];final=None

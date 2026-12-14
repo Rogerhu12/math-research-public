@@ -51,20 +51,11 @@ def jj(v):return (json.dumps(v,sort_keys=True,separators=(",",":"),allow_nan=Fal
 
 
 def write(p,v):
-    clean,bad=finite_record(v)
-    if bad:
-        clean["nonfinite_numerical_fields"]=bad
-        clean["finite_numeric_report_complete"]=False
-        if "status" in clean:clean["status"]="numerical_failure"
-        if "success" in clean:clean["success"]=False
-    t=jj(clean);f=p.with_suffix(".pending");f.write_bytes(t);os.replace(f,p)
-    return dict(path=p.name,bytes=len(t),sha256=sha(t))
+    return eq.shared_write(finite_record, jj, os, sha, p, v)
 
 
 def event(v):
-    clean,bad=finite_record(v)
-    if bad:clean["nonfinite_event_fields"]=bad
-    print(jj(clean).decode().strip(),flush=True)
+    return eq.shared_event_common_roll_interval(finite_record, jj, v)
 def exception(e):return dict(type=type(e).__name__,message=str(e))
 
 
