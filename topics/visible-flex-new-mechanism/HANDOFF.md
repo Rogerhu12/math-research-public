@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：a00c8ed97f74d184eb9d1606cddcb8368dfb2b51。
+最近已读公开根与本题 README 的提交：e984f08e88eb3e79931d068e6329d109b67f8fdc。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -35,6 +35,6 @@
 
 [全时实物与定靶索引](notes/R940-index-of-physical-changes-on-the-142-links-and-the-fixed-target.md)。保七改首末的最优全时价在76.0248496与76.1 ppm之间。C改端已75.75。续[三端区联价](scripts/r940_accumulate_the_true_directional_prices_with_independent_radial_jets_on_the_three_endpoint_fields.py)及[跨61线](scripts/r940_recover_joined_angular_and_meridian_jets_across_the_previous_55_66_boundary.py)、[五区补正](scripts/r940_apply_the_paired_pressure_jets_to_all_five_remaining_interior_supports.py)。续[原物70至75.75分级](scripts/r940_lower_the_material_ceiling_on_all_12240_paired_exterior_cells_before_knot_recovery.py)。
 
-[两心补偿平方](results/R940-an-exact-height-and-registration-square-at-a-fixed-metric-on-the-physical-142-link-motion.md)两号系数均大于.309²，坐标有限步可含末面积修正，单根有无斜率零误差式。[定靶五姿](notes/R940-physical-height-solves-and-independent-retests-on-the-same-hermite-comparison.md)独网峰85.15，角加倍87.09，正在补偿与径加倍。四标定全域等面积和镜网同张量，余盘仍缺剪切。
+[两心补偿平方](results/R940-an-exact-height-and-registration-square-at-a-fixed-metric-on-the-physical-142-link-motion.md)两号系数均大于.309²，坐标有限步可含末面积修正，单根有无斜率零误差式。[定靶五姿](notes/R940-physical-height-solves-and-independent-retests-on-the-same-hermite-comparison.md)独网峰85.15，角加倍87.09，正在补偿、径加倍与[双网同物](scripts/r940_solve_the_coarse_and_hermite_peak_rows_jointly_with_one_actual_area_correction_on_every_retest.py)。四标定全域等面积和镜网同张量，余盘仍缺剪切。
 
 [非特征峰区](results/R940-every-first-order-metric-change-on-the-remaining-76-3-region-is-available-by-physical-perturbation.md)三应变稠密，七改与四十原物均有严格下降。[正局部极小](results/R940-a-locally-optimal-physical-motion-needs-an-open-set-of-peak-labels.md)在有限阶、无直段假设下须有整片峰。
