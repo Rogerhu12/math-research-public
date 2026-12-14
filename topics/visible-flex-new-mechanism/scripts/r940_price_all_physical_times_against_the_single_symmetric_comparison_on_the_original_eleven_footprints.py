@@ -340,3 +340,5 @@ def main():
            sha=hashlib.sha256(data).hexdigest())
     assert not bad
 if __name__=='__main__':main()
+
+# Seats zero and one use exactly the same coefficient test as three.

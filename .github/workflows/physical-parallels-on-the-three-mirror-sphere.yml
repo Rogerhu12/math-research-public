@@ -1,4 +1,4 @@
-name: Compare complete quartic links to the induced tensor including the near-diagonal sectors
+name: Extend the full clock comparison to angular groups zero and one
 on:
   push:
     paths:
@@ -13,7 +13,7 @@ jobs:
       fail-fast: false
       max-parallel: 1
       matrix:
-        patch: [3]
+        patch: [0,1]
     runs-on: ubuntu-latest
     timeout-minutes: 335
     env:
