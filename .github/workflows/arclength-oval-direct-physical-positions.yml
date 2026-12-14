@@ -52,7 +52,7 @@ jobs:
           from pathlib import Path
           class NoRedirect(urllib.request.HTTPRedirectHandler):
            def redirect_request(self,*args,**kwargs):return None
-          specs=json.loads(r'''[{"archive":16788945730,"sha":"00c690020fbb7f469b7bf7e82fe78e097315bba43a4abfe3587574e5688ba4ab","files":[{"name":"cart-state-00.npz","sha":"84affe1973b1a082da4725fa0ce178141e06c7bdc3f6baf5e405645bc8671f64","as":"frozen-current.npz"}]},{"archive":16775326554,"sha":"a14fb38fae5b4b4ffbaa5f26c7072419300908ad78e820b1039cd503000451f1","files":[{"name":"cart-state-00.npz","sha":"0fbf174bb67293f6a5348505347868b9a77c5534ae2cdf91bd69b7055dcc6da6"}]}]''')
+          specs=json.loads(r'''[{"archive":16786558847,"sha":"c02ec99c7b45f18990065c38cc4b94b57ea404e736d842986ea4edc84ed72c71","files":[{"name":"cart-state-06.npz","sha":"b474aa62f6bb6ca4b671db803d0505361484211a1c31d516bc43eadcbaca697b"},{"name":"cart-state-04.npz","sha":"a33ce16f39c47daf3ba5b18ebb02f107eb7d45412908c0adf5cacffb91f94eee"},{"name":"cart-state-05.npz","sha":"3cd4db5aed45714fae14be052e612233dee3eecd769c81802eab7fa7f2f3d3eb"}]}]''')
           dest=Path('inputs');dest.mkdir(exist_ok=True)
           for spec in specs:
            api='https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/'+str(spec['archive'])+'/zip'

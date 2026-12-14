@@ -433,3 +433,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 17:36:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 [两球心曲线的额外拓扑约束](results/R940-the-two-signs-of-limiting-curvature-pressure-have-the-same-support-unless-there-is-a-circular-arc.md#the-two-center-curves-have-linking-number-zero)：C⁵混合压闭圈的A/B互为曲率中心，所有跨分量距离≥2R且link=0，证明用球面内外平行层和带正距离的Gauss映射同伦；未据此排除全类。
 
 - 2026-12-14 17:37:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [极限上伸长与管压力同位](results/R940-a-closed-pressure-curve-on-a-smooth-reach-limit-must-meet-the-upper-strain-in-positive-length.md)。无空球弧则总压力为法向测度。C⁵同支撑圈若无直径力，上谱同位正长，C⁶有整开弧。 续全域位置和曲率。
+
+- 2026-12-14 17:37:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 固定实际R已修到真弦.1000875；使用真.0999/.100位置预测，并精确加密当前低频残差的.72–.84径区继续幅度搜索。保持原R与.75 ppm续进门，阶段求解目标.5 ppm；此分支g仍自由。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
