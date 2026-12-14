@@ -31,10 +31,6 @@ R3867 至3899 的指定 Weber 零、完整零除子和非阿贝尔分歧计算�
 
 ## 新增数学结论
 
-### R3478 — 原恒等分点支上的真混合角
-
-两个真实混合角经精确消去未知补量，在整个旧群环回收导出 Euler 面；旧三阶读回原二阶符号。[完整笔记](notes/2026-12-14-two-genuine-mixed-tame-angular-readings-recover-one-derived-euler-face-of-the-whole-original-symbol-including-the-identity-frobenius-branch.md)。
-
 ### R3923 — 最小正整数测试的精确指数节省
 
 真实相邻列格的局部饱和给出最小正坐标，首个指数节省由且仅由成功普通中央阶贡献。[完整笔记](notes/2026-12-14-the-exact-first-exponential-saving-in-the-minimum-positive-ordinary-test-from-the-true-local-residues-and-the-full-adjacent-column-lattice.md)。
@@ -70,3 +66,7 @@ R3867 至3899 的指定 Weber 零、完整零除子和非阿贝尔分歧计算�
 ### R3923：The exact first exponential saving in the minimum positive ordinary test from the true local residues and the full adjacent-column lattice
 
 真实相邻列的完整格给最小正测试的精确首个指数节省，由原成功普通中央阶的加权缺额和完全决定。[完整证明](results/R3923-the-exact-first-exponential-saving-in-the-minimum-positive-ordinary-test-from-the-true-local-residues-and-the-full-adjacent-column-lattice.md)。
+
+### R3927：The linear height excess of the original top weight after full height-two inert division and the largest four-node ordinary budget
+
+剥去全部高度二惯性共因子后，原顶权整数对最大四节点普通预算仍有精确且严格正的线性高度余量。[完整证明](results/R3927-the-linear-height-excess-of-the-original-top-weight-after-full-height-two-inert-division-and-the-largest-four-node-ordinary-budget.md)。
