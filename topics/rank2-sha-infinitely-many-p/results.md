@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4188（The complete inert-three table removes the tame trace and its odd part is exactly one half of the original Gaussian derivative）**。完整惰3表消去全部 tame 迹算子；保留分裂13颜色后，其真惰性奇部精确为整个原高斯一导的一半。[完整证明](results/R4188-the-complete-inert-three-table-removes-the-tame-trace-and-its-odd-part-is-exactly-one-half-of-the-original-gaussian-derivative.md)。
+
 - **R4184（Every odd radial layer vanishes and every positive even layer is explicit in the genuine inert-three quartic test）**。秩二 E−39 的真正惰3四次测试中奇径向层全部为零，正偶层的实际局部系数精确给出。[完整证明](results/R4184-every-odd-radial-layer-vanishes-and-every-positive-even-layer-is-explicit-in-the-genuine-inert-three-quartic-test.md)。
 
 - **R4180（A genuine inert-three quartic half and one split colour put the rank-two minus-thirty-nine curve on the same level-thirty-two projector）**。惰3四次半根与分裂13角色将秩二 E−39 放入同一level32原投影，实际两个秩零中心及IIb深度选择均已保留。[完整证明](results/R4180-a-genuine-inert-three-quartic-half-and-one-split-colour-put-the-rank-two-minus-thirty-nine-curve-on-the-same-level-thirty-two-projector.md)。

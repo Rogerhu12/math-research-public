@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：44120dbdf592bb0bb949d3e6f9a3037b9db238c2
+最近读过的提交：91bac75c0ea24b6c4999659481c2dc9b2014474b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -54,10 +54,6 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 
 ## 新增数学结论
 
-### R3999：An exact universal spectral multiplier on the original Amice measure for the entire primitive-shell deformation
-
-完整 primitive 壳变形是同一原 Amice 测度乘一个真正解析谱权；单位上的 Ramanujan 读数与横向 log² 权均精确保留。[完整证明](results/R3999-an-exact-universal-spectral-multiplier-on-the-original-amice-measure-for-the-entire-primitive-shell-deformation.md)。
-
 ### R4003：Every logarithmic order of the full trivial-tame primitive-shell spectrum survives even after the old depth term is eliminated
 
 真平凡 tame 谱经任意小 wild 盘局部化后仍有不可去对数项；每阶均非零，删除旧深度项也不把它化为原二阶单项。[完整证明](results/R4003-every-logarithmic-order-of-the-full-trivial-tame-primitive-shell-spectrum-survives-even-after-the-old-depth-term-is-eliminated.md)。
@@ -81,3 +77,7 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 ### R4184：Every odd radial layer vanishes and every positive even layer is explicit in the genuine inert-three quartic test
 
 秩二 E−39 的真正惰3四次测试中奇径向层全部为零，正偶层的实际局部系数精确给出。[完整证明](results/R4184-every-odd-radial-layer-vanishes-and-every-positive-even-layer-is-explicit-in-the-genuine-inert-three-quartic-test.md)。
+
+### R4188：The complete inert-three table removes the tame trace and its odd part is exactly one half of the original Gaussian derivative
+
+完整惰3表消去全部 tame 迹算子；保留分裂13颜色后，其真惰性奇部精确为整个原高斯一导的一半。[完整证明](results/R4188-the-complete-inert-three-table-removes-the-tame-trace-and-its-odd-part-is-exactly-one-half-of-the-original-gaussian-derivative.md)。
