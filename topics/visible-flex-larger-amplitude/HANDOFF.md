@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: f0baeb0b1575c7fef4c925fe6c0811eca9977776
+Latest README comparison: 059ecf9cd594da9dd9263963546ab5677877c871
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: f0baeb0b1575c7fef4c925fe6c0811eca9977776
 
 ## 最近结论
 
-[R3553](results/R3553-a-material-flow-with-no-curvature-cost.md) 固定初面上的材料流给全程严格降峰的定量充分条件，并把有限活跃图的阻碍刻画为同号初面测地平衡网。
+[R3557](results/R3557-a-full-step-from-one-linear-fit.md) 给出从一次线性拟合到完整真实严格下降步的充分判据；若每轮统一预算成立，80轮足够至.01，并延长同一W13既有一步的严格下降区间。
