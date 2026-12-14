@@ -128,3 +128,37 @@ Every curvature penalty and every trial acceptance now uses the denser grid as w
 The angular average is 1/2 for each C2 horizontal U or V field and each nonconstant vertical cosine, and one for C3 complex horizontal fields and the vertical mean. Cross terms vanish exactly. A separate five-node Gauss rule on each spline interval integrates the unweighted squared second radial derivative exactly; a higher polar rule covers the retained powers. The r-weighted terms are quadrature penalties, not interval enclosures. All degrees of freedom are retained. The regularization pays increments and does not replace the actual metric objective.
 
 The new source also records the actual radial support and imposes its sampled margin. Continuous curvature and metric certification remain pending; none of these finite-grid improvements closes the full research problem.
+
+## Frozen-g actual positions: a remaining radial representation error
+
+The first reference-plus-correction solve keeps exactly the same four frozen metric parameters and every old radial knot. The fit errors in radial Fourier value, first derivative and second derivative are 1.860e-12, 3.650e-10 and 2.581e-7. The initial independent actual Gram error is 6.91819160586e-10. After 22 accepted steps, it is **3.96384550865e-10**, near x=.8725050249 and theta=1.5217089416. This remains larger than the original frame input's 4.33077079607e-11.
+
+The actual chord stays near .0512811320832, changing by only 3.24e-12. The independent focal diagnostic is .80551067578, radial support is .58735439034, and its ratio to the sampled enclosing radius is .56317255989. These give a large sampled margin for the radial tube criterion, while continuous enclosures remain necessary. The fixed-g actual metric has not reached the requested 5e-12 tolerance.
+
+State SHA-256 c09389dd2052705436c9dacca5f27bd439dedcfdd3161d5804ebb0c2ddf4f0de; report f9110c30fb6bdb78d12349b90196612744921a19f8fc3ed9fcbacf5f90a7d211. Archive 16755619128 SHA-256 2cddecaeb64a17c8483d360a8f95bbbd756c535a52852353a4b8d54e5da2ad42. Total 896.180 seconds, peak memory 10312 MiB. The finite-difference metric and curvature defects were 2.614e-8 and 3.567e-8.
+
+### The rotational embedding of the frozen metric as background
+
+There is a further known part of the position that can be retained explicitly. For these same fixed metric coefficients let
+\[
+ a_h=\frac{\sqrt{1-e^{-2h}r_x^2}}r,\qquad n_h=K_h/a_h,\qquad
+ Z_h'=e^h r a_h,\qquad Z_h(0)=0.
+\]
+The positive square root is admissible on this input. The rotational position
+\[
+ F_h=(r\cos\theta,r\sin\theta,Z_h)
+\]
+has the **same fixed target metric** by the algebraic identity
+\[
+ r_x^2+(Z_h')^2=e^{2h}.
+\]
+Its second radial derivative is evaluated as
+\[
+ Z_h''=e^h(h_x r a_h+r_x n_h),
+\]
+and its polar curvature is \(\sqrt{\kappa^2+2h_2/{\rm cut}^2}\). Thus no finite radial spline need represent either the original reference or the known axisymmetric change caused by the frozen metric profiles.
+
+The next fixed-g run uses F=F_h+V, starts again from the more accurate saved full physical input, and retains every old knot and angular position direction. The actual Gram error of V=0 is checked first as a numerical background test. The fixed nonzero chord window then excludes that rotational solution from the refinement. The parameters of g and the permitted phase interval remain unchanged.
+
+
+[First frozen Cartesian source](https://github.com/Rogerhu12/math-research-public/blob/0c05ae54622d4c857e615a7e5bc101aed1b6fd7b/topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/0c05ae54622d4c857e615a7e5bc101aed1b6fd7b/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49295628873.

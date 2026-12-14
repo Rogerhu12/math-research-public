@@ -436,3 +436,5 @@
 - 2026-12-14 13:51:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 C3直接实位在原弦.0513800已降至.63777ppm。新算保此合格状态，并以旧.022真实姿作割线向.053；物理二阶导正则和细网曲率验收同时启用，修正上一任意点约束方向的尖峰失焦。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 13:53:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。不扩55和97的旧边界，每个实际径结值、斜、弯及每个角样条独立，按实际非线性谱选择三应变投影后重验整域。
+
+- 2026-12-14 13:53:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md) 已启动第9同g精化与C3闭球求解，腰C²与正则极内置；直接保持小弦实际.09006 ppm，增弦的细网焦峰已据实改搜索门。[同g精化记录](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 最佳实际约.00004316 ppm，此后加密和cofactor未再降；自由g三剖面.042为.91394 ppm、九剖面.041为.45869 ppm，真弦.072实际.25910 ppm正在向.073续；宏幅及真换像仍缺，整族界见C节。
