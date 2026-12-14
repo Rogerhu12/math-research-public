@@ -305,3 +305,5 @@
 - [R4187](results/R4187-bridges-between-the-two-material-parametrizations.md) 同一H参考下，以真实直线桥接中央波与外圈拉回图的不同参数化，两端每桥只增<.0000002 ppb，保曲率与reach。
 
 - [R4163](results/R4163-three-whole-motions-on-the-corrugated-reference.md) 固定R4143初面、度量及同一入口，三条完整运动给两次真降，最终<3.317 ppb，入口仍<.007927。
+
+- [R4155](results/R4155-an-independent-corrugated-entrance-without-an-exit-compensator.md) 另一固定初面的全域入口<.008605 ppb，退出时无补偿场；同一该参考有两次整程真降至<3.972。

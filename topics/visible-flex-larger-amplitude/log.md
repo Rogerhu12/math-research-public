@@ -347,3 +347,5 @@
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R4187. Insert actual C2 joining segments between the smoothed direct displacement and the smoothed normal graph pullback at the two central endpoints. Shared fields alone do not identify the maps; the explicit bridges pay their variance and geometric cost.
 
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R4163. Pay for the corrugated initial metric, leave the slow compensator through a certified path, and use one common clock for three complete pressure motions.
+
+2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R4155. Certify every release parameter and spatial rectangle of an independent corrugated entrance, then continue three whole motions on that one fixed initial metric.
