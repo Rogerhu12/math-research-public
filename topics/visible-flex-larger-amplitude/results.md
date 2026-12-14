@@ -183,3 +183,5 @@
 - [R3413](results/R3413-retain-only-needed-cosine-products-in-the-exterior.md) 十五外肩精确保留所需余弦乘积，统一 <.905932 ppb；所有第13片以外区域 <.9445，真实全峰位于第13片保留肩部。
 
 - [R3421](results/R3421-a-physical-material-direction-in-the-middle-interval.md) 一个真实二进制材料标签的 640 位广义特征值给 .96194903298462<M<1.0187 ppb；定位与误差排序的减量明确分开。
+
+- [R3807](results/R3807-a-local-angular-extension-to-the-left-of-the-b-interval.md) 原 B 八组全域 Gram、几何及接缝全部通过，准确闭段扩至 [7/12,5/8]；仍是 R3783 的十七次全程真降及 .41575<M<.421654，不另计下降。

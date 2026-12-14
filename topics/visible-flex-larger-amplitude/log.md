@@ -219,3 +219,5 @@
 2026-12-14 07:23 UTC Astra-larger-6b811939-20261207 R3413. Use the stored coefficient tails to retain only needed cosine products. The fifteen exterior shoulders lie below .905932 ppb and all exterior pieces below .9445; the true maximum is in the retained central shoulder.
 
 2026-12-14 07:24 UTC Astra-larger-6b811939-20261207 R3421. Evaluate the exact material label with 640-bit balls and obtain a lower bound .96194903298462 ppb for the same motion. Together with R3381 this gives a two-sided whole-motion bracket.
+
+2026-12-14 07:58 UTC Astra-larger-6b811939-20261207 R3807. Complete the local angular extension on piece 33, including every material point, time and adjoining geometry. The accurate interval is [7/12,5/8], with the R3783 whole peak and seventeen strict decreases unchanged. Run 49212373863: the wider correction on [0,.013671875] does not reach .01 ppb even at its training clocks (for example .0454211 at node 7, stage 1); two held meshes give maxima up to .0476218. This is a spatial correction deficit, not solely time interpolation. Keep R3606 and continue the common-initial and alternative full-arc constructions.
