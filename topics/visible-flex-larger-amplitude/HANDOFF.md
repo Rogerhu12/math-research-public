@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: ca16a726b2e12b07398696925e476395836abc78
+Latest README comparison: 5b6f450c61618b5fe648d35032b3655f34d4db91
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -19,7 +19,7 @@ Latest README comparison: ca16a726b2e12b07398696925e476395836abc78
 - R3524 完整压力初面：R3732五级四次真实全程下降；R3956给同一最终运动 M>.43526，R3848给M<.974 ppb。继续实际物面细化至.01；同图证价不加层。另固定1/128初面四次真降至<.468446。
 
 [本次已登记各级及完整交接](https://github.com/Rogerhu12/math-research-public/blob/b6918ec03f5773df000f1d03c4c9918a9142eac0/topics/visible-flex-larger-amplitude/HANDOFF.md)。各项完整论证与运行来源均见 results.md 链接，不把同一物面的上界收紧另计为下降层。
-- R3868在同一H初面覆盖全62段和两接缝，完整运动<5.731 ppb，保该初面两次真降；新六段字段须另作联合全价。
+- R3944在同一H初面覆盖全62段和两接缝，给同一完整运动<3.81 ppb，保该初面原两次真降；新六段字段须另作联合全价。
 - R4143的独立共同初面：振幅释放入口全域<.007927 ppb；R4163整段三层两次真降至<3.317，不能与其他初面互比。
 - R4095的另一共同初面：R4155入口<.008605、整段三层两次真降至<3.972，单独计列。
 
@@ -30,4 +30,4 @@ Latest README comparison: ca16a726b2e12b07398696925e476395836abc78
 
 ## 最近结论
 
-[R3956](results/R3956-a-lower-bound-above-point-43526-on-the-complete-pressure-motion.md) 完整R3732最后运动的真峰>.43526 ppb；在第33段固定材料点用有向球直接验证，全局上界比较可使用该见证。
+[R3944](results/R3944-the-projected-change-of-second-form-under-a-common-normal-displacement.md) 同一H比较的完整几何和全程价收紧到<3.81 ppb，法向偏移的二次型差按投影相关保留；不更换物面。

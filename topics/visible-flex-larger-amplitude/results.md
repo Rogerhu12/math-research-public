@@ -319,3 +319,5 @@
 - [R4024](results/R4024-angular-and-time-estimates-for-the-two-cubic-continuations.md) 34、38、33、20四条原压力三次弧全892径条的角与分半时间四阶余量齐备，包括中钟处单侧延拓。
 
 - [R3956](results/R3956-a-lower-bound-above-point-43526-on-the-complete-pressure-motion.md) 完整R3732最后运动的真峰>.43526 ppb；在第33段固定材料点用有向球直接验证，全局上界比较可使用该见证。
+
+- [R3944](results/R3944-the-projected-change-of-second-form-under-a-common-normal-displacement.md) 同一H比较的完整几何和全程价收紧到<3.81 ppb，法向偏移的二次型差按投影相关保留；不更换物面。
