@@ -111,3 +111,4 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 14:44:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。定靶径向八点训练的五姿独网峰75.93973，时30、v=.42，均有正焦余。每网重算面积校正，未作全域结论。
 
 - 2026-12-14 14:44:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。按八件原生档、十六个初场和四组二喷复原全部689对的真多项式，分级向下复价。
+- 2026-12-14 14:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [非均匀角向样条联压](scripts/r940_nonuniform_physical_angular_splines_on_the_alternating_real_quartic_controls.py)。保持原40角位置表，第二分区取对称非均匀94角24径结点，细峰94..97按原格独立，实二喷及全姿试步共用新基。
