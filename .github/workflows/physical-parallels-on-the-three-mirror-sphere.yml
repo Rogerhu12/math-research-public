@@ -2,7 +2,7 @@ name: Physical parallels on the whole three-mirror sphere
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_the_physical_parallel_primitive_for_three_half_turns_without_mirrors.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_the_entire_asymmetric_two_pole_mode_and_the_off_center_material_shift.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -23,22 +23,22 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_the_physical_parallel_primitive_for_three_half_turns_without_mirrors.py
+            /topics/visible-flex-new-mechanism/scripts/r940_the_entire_asymmetric_two_pole_mode_and_the_off_center_material_shift.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
       - run: |
           python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
-      - name: Solve the two full physical fields with simultaneous cosine and sine data
+      - name: Shoot the entire asymmetric reference from both regular poles and continue off-center position tests
         run: |
           cd topics/visible-flex-new-mechanism
-          python scripts/r940_the_physical_parallel_primitive_for_three_half_turns_without_mirrors.py -.38 0 14 8 &
+          python scripts/r940_the_entire_asymmetric_two_pole_mode_and_the_off_center_material_shift.py 1 1.57 23 8 &
           one=$!
-          python scripts/r940_the_physical_parallel_primitive_for_three_half_turns_without_mirrors.py -.38 .16 14 8 &
+          python scripts/r940_the_entire_asymmetric_two_pole_mode_and_the_off_center_material_shift.py 2 1.45 25 8 &
           two=$!
-          python scripts/r940_the_physical_parallel_primitive_for_three_half_turns_without_mirrors.py -.38 .35 14 8 &
+          python scripts/r940_the_entire_asymmetric_two_pole_mode_and_the_off_center_material_shift.py 3 2.21 25 8 &
           three=$!
-          python scripts/r940_the_physical_parallel_primitive_for_three_half_turns_without_mirrors.py -.24 .55 14 8 &
+          python scripts/r940_the_entire_asymmetric_two_pole_mode_and_the_off_center_material_shift.py 4 1.57 23 8 &
           four=$!
           wait "$one"
           wait "$two"

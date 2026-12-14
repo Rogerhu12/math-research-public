@@ -184,3 +184,4 @@
 - 2026-12-14 04:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 C。改 .github/workflows/physical-parallels-on-the-three-mirror-sphere.yml，联解三半转无镜闭球的正余弦径高及整角规范。
 
 - 2026-12-14 04:23:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。加 .github/workflows/normal-longitude-complete-hemisphere.yml，把同一双模真极张量改作法经度，正则化极点后整域续轴差，避免三张量的乘积截断。
+- 2026-12-14 04:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 C。改 .github/workflows/physical-parallels-on-the-three-mirror-sphere.yml，角模由双极独立起射，联调不对称的整球径高与离心四标。
