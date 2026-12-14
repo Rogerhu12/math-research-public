@@ -208,6 +208,7 @@ def run(parameters):
     assert hashlib.sha256(p.read_bytes()).hexdigest()==cfg["sources"][0]["sha"]
     raw=np.load(p,allow_pickle=False)
     V,waist_k,K,n=bycontrol(cfg,raw)
+    g.waist_k=waist_k
     L=cfg["L"]=A(str(cfg["length"]));C=cfg["C"]=A(str(cfg["perimeter_scale"]))
     cfg["fine"]=sorted(set(cfg["knots"]+sum([s["add"] for s in cfg["corrections"]],[])))
     cfg["mesh"]=[A(str(z)) for z in cfg["fine"]]
