@@ -13,7 +13,7 @@
 
 [宏幅首姿旋转靶实际修形](notes/R940-a-macro-initial-sphere-and-its-actual-orbits-for-a-rotational-metric.md)：固定弦 .896484761，5850 真位置系数经新主曲率方向交换使独立误差 1.06845→.796575、总位移 .010013；焦到 .99995 硬门后步被压零。接续严内侧线性曲率门。误差非ppm、q/Q自由，未给固定g或换像族。
 
-[固定真实均值与宏幅首姿](notes/R940-fixed-physical-mean-metrics-and-the-actual-macro-initial-sphere.md)：非线性570中心因K跳排除；固定等权真实Gram均值的7423位置系数，以逐级谱门使独网114.6266→97.9722 ppm，实位移2.9106e−5。末步工作降而独网升，拒收；从已存状态加入新误差点并另网复核。同g，尚非全时族或加密收敛。
+[固定真实均值与宏幅首姿](notes/R940-fixed-physical-mean-metrics-and-the-actual-macro-initial-sphere.md)：固定570等权真Gram靶，7423位置系数热点交换使密网97.9722→88.2073 ppm，新未训练480×7网90.1718 ppm、几何采样过。保g、姿态、权重，精确延拓已存曲面到80角基继续求解。尚缺全时族、全域1ppm与冻结精化收敛。
 
 [三GC缺陷到实际度量与曲率](results/R940-three-gauss-codazzi-defects-control-the-actual-polar-metric-and-curvature.md)：正则极点带权双积分无指数损失，含全部Codazzi、Gauss及实际腰修正；须包全域残差和角一导，尚无候选严界。
 
