@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，网格、频率及时间加密须持续降到 .01 ppb。
 
-Latest README comparison: 3761c263c5c7bfba952ae8685f6bf2d502e731d9
+Latest README comparison: 8ae358dd42918dc976d2778d85c7c799bf1f31e0
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -22,3 +22,5 @@ R3566 已过 2/3。0.776 的修正核整球 49184147563、49184147948，四个�
 R3570 新增早期正时刻 3/16、1/4，两者均通过。新初面十一降的局部定价见 49180859006。
 
 [R3574](results/R3574-eleven-on-the-closer-sphere.md) R3526 同初面十二级十一降，.44534<M<.492511 ppb，保十姿。
+
+[R3578](results/R3578-two-shared-directions.md) B 至 R3526 间逐一固定初面，两列分别五降、十一降，末降均 >.00130 ppb。
