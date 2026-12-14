@@ -4,8 +4,8 @@
  "radial_intervals": 84,
  "pole_intervals": 33,
  "pole_terms": 8,
- "harmonics": 8,
- "angles": 81,
+ "harmonics": 10,
+ "angles": 97,
  "offsets": [
   0,
   0.173,
@@ -24,15 +24,17 @@
  "check_pole": 71,
  "amplitudes": [
   0.01,
-  0.03,
-  0.06,
-  0.1,
-  0.15,
-  0.2,
-  0.25,
-  0.3
+  0.025,
+  0.045,
+  0.065,
+  0.09,
+  0.12,
+  0.16,
+  0.21,
+  0.27,
+  0.34
  ],
- "iterations": 70,
+ "iterations": 100,
  "damping": 0.00001,
  "tolerance": 2e-8,
  "advance_tolerance": 0.0001,
@@ -40,26 +42,23 @@
  "curvature_ceiling": 4.75,
  "curvature_weight": 0.0002,
  "regularization": [
+  0.01,
   0.003,
   0.001,
   0.0003,
   0.0001,
   0.00003,
-  0.00001,
-  0.000003,
-  0.000001,
-  3e-7,
-  1e-7
+  0.00001
  ],
  "recovery_angles": 41,
  "recovery_pole": 41,
  "recovery_radial": 201,
  "ode_rtol": 2e-10,
  "ode_atol": 2e-12,
- "purpose": "Use the seventh certified pole-normalized alternating sphere, D<=2.076 and reach>=.272 only at the reference. Solve whole Gauss-Codazzi in meridian arclength, retain exact normalized first-order shape field, impose physical C2 equator closure, and measure all resulting metric and curvature errors. Finite amplitudes are searches, not certified continuations.",
+ "purpose": "Seventh pole-normalized whole reference with unrestricted radial angular-mean shape and a stronger correction norm; inspect all even linear returns through angular frequency 32. Continue actual full C2 recovered spheres, including closure corrections, toward macroscopic material displacement.",
  "ramp_knots": 13,
  "canonical_fit": true,
- "mean_profile_gauge": true,
+ "mean_profile_gauge": false,
  "mean_control_stations": [
   0.6,
   1.2
@@ -80,5 +79,6 @@
   0.088039969084,
   0.088039969086
  ],
- "polar_cut": 0.12
+ "polar_cut": 0.12,
+ "spectrum": true
 }

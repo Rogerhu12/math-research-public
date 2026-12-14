@@ -531,9 +531,32 @@ def restore_coefficients(system,cfg):
      polar_parameterization_mismatch=mismatch,old_variables=old.nz,new_variables=system.nz,seconds=time.monotonic()-START)
  return z
 
+
+def angular_spectrum(ref):
+ ts=np.linspace(ref.eps,ref.L,641);g=ref.geometry(ref.L-ts,np.full(len(ts),-1.))
+ alpha,ap,app=ref.angle(ts);r=g['r'];sn=np.sin(alpha);cs=np.cos(alpha)
+ rows=[]
+ for j in range(4,33,2):
+  def rhs(t,V):
+   alpha,ap,app=ref.angle(t);s=np.sin(alpha);R=ref.solution.sol(t)[0]
+   return [(-(j+1)*V[0]+(j+1)*s/(ref.kappa*t)*V[1])/t,
+           ((j-1)*ref.kappa*t*t*ap/(R*s*s)*V[0]-(j-1)*V[1])/t]
+  sol=solve_ivp(rhs,[ref.eps,ref.L],[1.,1.],method='DOP853',rtol=4.e-11,atol=3.e-12,max_step=.006,t_eval=ts)
+  assert sol.success
+  u=j*ref.kappa/(j+1)*ts**(j+1)*sol.y[0]
+  f=j*ts**(j-1)*sol.y[1]
+  A=(j*j-1)*u/(r*r*sn)
+  M=(j*j-1)/j*(u*cs/sn-r*f)/(r*r)
+  size=float(np.max(np.hypot(A,M)))
+  residual=float(A[-1] if j%4==2 else M[-1])
+  row=dict(harmonic=j,return_ratio=residual/size,maximum_shape=size,return_value=residual)
+  rows.append(row);log('ANGULAR_SPECTRUM',**row)
+ return rows
+
 def main():
  cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(parents=True,exist_ok=True)
  ref=Reference(cfg)
+ if cfg.get('spectrum'):angular_spectrum(ref)
  knots=np.unique(np.r_[np.linspace(0.,ref.X,cfg['radial_intervals']+1),
                       *[b+cfg['ramp']*np.linspace(-.5,.5,cfg.get('ramp_knots',13)) for b in ref.breaks]])
  sys0=GCSystem(cfg,ref,knots)
