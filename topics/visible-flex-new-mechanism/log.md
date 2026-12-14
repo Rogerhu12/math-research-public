@@ -272,3 +272,5 @@
 
 - 2026-12-14 05:36:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。原142段全实物复算 49220123414 已登记。共同角线元焦达1.213，保端点的角速插值也未改善。
 - B/C. The fixed marked jets of the majority-area disk cannot be closed at the target reach and one ppm. [Additional tangent-path test](results/R940-a-short-projected-tangent-path-excludes-every-isometric-complement-of-the-majority-disk.md).
+
+- 2026-12-14 05:39:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 [连续族计算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 严证基准仍为142段106 ppm与五姿1 ppm。第7参考小幅闭球曾检查.404 ppm；三条固定C∞度量剖面在e=.015误41.68 ppm，标记仅.0374。现冻结其度量、放开静态幅度并加密形算子，以区分空间误差与兼容残差；完整宏幅真等距族仍未得。
