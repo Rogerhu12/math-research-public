@@ -7,7 +7,7 @@ $$
 $$
 The two changes are at the last pose. One exact metric holds on an entire waist annulus and two full positive-width bridges. Each bridge runs from one side of the waist over a changing double bend to the opposite side. The middle geodesic has length $5\pi/4+.0625$. The chord between its feet changes from more than $3.11$ to less than $2.99$. This part of the arm changes from a straight line to a pair of reverse turns of more than $.646$ radians each. The global reach bound applies to the bridges **and the four filling disks**, at every pose.
 
-The new bridges are on the right arm. At the earlier [moving junction](./R940-two-exact-bridges-at-the-changing-junction-of-the-concave-height-sphere.md) every initial route between the old paired labels still has length above $7.4$. We retain that price without prescribing the old pair of bridges there. The present four complementary disks still need a common metric.
+The new bridges are on the right arm. At the earlier [moving junction](./R940-two-exact-bridges-at-the-changing-junction-of-the-concave-height-sphere.md) every initial route between the old paired labels still has length above $7.4$. We retain that price without prescribing the old pair of bridges there. The present four complementary disks still need a common metric. **Section 6 shows the initial disks must change** near a wall-to-bridge segment to obtain one.
 
 ## 1. A height criterion including upward curvature
 
@@ -215,3 +215,37 @@ $$
 The global bounds use monotonicity of $I$ and the upper sum for $J$.
 
 The arithmetic allowance can be checked as follows. Products and quotients in the indicated scale truncate toward zero and the square root is the integer floor. The initial spine coordinates have errors below $2\cdot10^{-7}$ each as in the finite calculation for the concave-height profile. In the extra height calculation $0\le x<4$ and the Taylor remainder after degree 36 is below $10^{-15}$ using $e^4 4^{37}/37!$. For fixed argument the propagated truncations in the degree recurrence contribute below $36e^4\cdot10^{-12}$ to either series, since each error propagates with successive factors bounded by $4/j$ starting with $j=1$. The argument error is below $3\cdot10^{-10}$. Even with a factor 55 for differentiation of either series, the resulting height error is below $10^{-7}$. Thus $10^{-6}$ covers either distance computation. For the monotone sums the arguments use $|\pi-3.141592653590|<10^{-12}$ and truncation at scale $10^{-12}$. The cosine recurrence through degree 24 gives error below $10^{-10}$ for these arguments. The factors $D_v$ and $\sqrt{D_v^2-P^2}$ are above $.51$ and $.41$. With errors below $2\cdot10^{-10}$ in the inputs $D_v,P$, the square root error is below $10^{-9}$ and the errors after division below $10^{-7}$. The sums use exact integer addition before multiplication by $\pi$ and averaging, giving the same $10^{-6}$ allowance.
+
+## 6. A wall-to-bridge shortcut requires a different initial filling
+
+**Proved.** Although the old wall-to-wall test at the turning junction passes, the four disks chosen close to these reference levels cannot be retained as the initial object of a solution with the same marked waist and bridges. There is a shortcut from a wall to the interior of the upper bridge. In fact the following two labels already require a relative Gram error above $.058$ for sufficiently close choices in Section 4.
+
+Take the neutral mark $B$ at relative arclength $s=2.42$ on the final arm, at height $Z$. To specify the second label use the last pose of the reference geometry and $k=.48$. Write $I_*,J_*$ for the integrals $I,J$ of Section 2 restricted to $0\le v\le .94$. Mark the middle of the bridge at arclength $u=H/.8+I_*$ from its first foot. Use this **same** length at the initial pose and after the exact strip construction. One has
+$$
+       1.118083<I_*<1.118091,\qquad 1.046994<J_*<1.047021.
+$$
+For reproduction the two endpoint rules of Section 5, replacing the angle step by $.94/32768$ and the multiplier $\pi$ on the means by $.94$, give the four scaled integers
+
+    1118084740179 1118088736132 1046996356052 1047018388412
+
+The same $10^{-6}$ error bound works.
+
+The initial arm on the relevant interval is a straight spine with constant roof height. In its flat development the wall point is $(2.42,0)$ and the bridge point is $(s_A+.6u,.8u)$. The whole segment lies over relative spine stations between $1.74$ and $2.42$ on the constant-height part and uses only the first wall and the top semicircle. Its length is less than $1.252$.
+
+At the last pose use the frame of the tangent at the beginning of the central negative turn with origin horizontally on the spine and vertically at $Z$. With $t_*=kJ_*$ the reference bridge point has coordinates
+$$
+ \left((1/k-\cos .94)\sin t_*,\
+       (\cos t_*-1)/k-\cos .94\cos t_*,\ H+\sin .94\right).
+$$
+The neutral mark lies on the next turn. For $\phi=-A+k(2.42-X_*-R-(1-k)J/2)/(1+k)$ its coordinates are
+$$
+ \left((2\sin A+\sin\phi)/k+\sin\phi,\
+       (2\cos A-1-\cos\phi)/k-\cos\phi,\ 0\right).
+$$
+Substituting the integral intervals gives the first triple within $.0003$ in each coordinate of $(.71940,-.77446,.96534)$ and the second within $.0005$ of $(1.20696,-1.55210,0)$. Hence their distance exceeds $1.3305$.
+
+The final chord stays above $1.330$ and the initial path stays shorter than $1.254$ on sufficiently close actual carriers. Indeed extend the reference path at either end by the short segments to the actual prescribed points and project the path onto the actual initial carrier. In the layer of depth $\eta$ about a surface of reach above $.99$, projection has Lipschitz constant at most $.99/(.99-\eta)$ by the two tangent-ball inequalities. The required depth and both added lengths tend to zero with the positional errors. This argument needs no metric estimate on the four disks. The ratio of the final chord to the initial route forces error at least
+$$
+                    (1.330^2-1.254^2)/(1.330^2+1.254^2)>.058 .
+$$
+It applies as well to a changed final filling retaining the marked points and that initial shortcut. A viable change keeping the same hard pieces must also change the initial disk near this developed segment.
