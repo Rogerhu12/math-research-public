@@ -33,7 +33,7 @@ def frames(P):
 def gate(P):
     s,v=angles(P)
     c=1.383+.323*np.exp(-(v/.185)**4)
-    rel=(np.abs(s/c)**64+np.abs(v/1.009)**64)**(1./64)-1.008
+    rel=(np.abs(s/c)**256+np.abs(v/1.009)**256)**(1./256)-1.008
     return smooth(rel/.09)
 
 class Base:
@@ -74,11 +74,11 @@ def build(objects,P,C,H,shift):
         d=norm(X[J]-X[I]);keep=(d>.025)&(d<1.15)
         I=I[keep];J=J[keep];den=np.maximum(d[keep]**2,.002)
         plates.append((X,U,V,oldn,olda,I,J,den))
-    return A,B,G,plates,aref/np.sum(aref)
+    return A,B,G,plates,aref/np.sum(aref),4*PI*np.mean(aref)
 
 class Problem:
     def __init__(self,objects,P,C,H,shift):
-        self.A,self.B,self.D,self.parts,self.w=build(objects,P,C,H,shift)
+        self.A,self.B,self.D,self.parts,self.w,self.refarea=build(objects,P,C,H,shift)
         self.n=len(C);self.k=len(objects)
     def solve(self,vec,barrier,diagnose=False):
         coef=vec.reshape(self.k,self.n,3)
@@ -135,7 +135,7 @@ class Problem:
                 report.append(dict(relative_q=np.quantile(peak,[.5,.9,.99,1.]).tolist(),
                     rms=float(np.sqrt(np.sum(self.w*(e1**2+2*e2**2+e3**2)))),
                     max_pair_curvature=float(uk.max()),q99_pair=float(np.quantile(uk,.99)),
-                    min_oriented=float(sign.min()),sample_area=float(4*PI*np.mean(ar)*0+np.sum(self.w*ar)),
+                    min_oriented=float(sign.min()),sample_area=float(self.refarea*np.sum(self.w*ar)),
                     max_world_radius=float(norm(X).max()),max_displacement=float(norm(X-X0).max())))
         avg=np.mean([g[3] for g in grad],axis=0)
         rates=[]
