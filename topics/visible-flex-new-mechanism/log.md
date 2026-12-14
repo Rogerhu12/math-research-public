@@ -296,3 +296,5 @@
 - 2026-12-14 06:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 C。加 .github/workflows/tenth-rolling-window-mode-and-shape.yml，以整数 Taylor 包围新第10组真管、二模回返及全角全位置一阶形算子严格过线。
 
 - 2026-12-14 06:00:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [含焦门的逐姿静态应力全对偶](results/R940-a-static-stress-test-for-the-whole-motion-with-the-focal-constraint-in-the-dual.md)。位置、导数、双焦门和居中线性应变的凸测试严格对偶。逐时<.2852 ppm即得整时.948 ppm，另有不控二阶的必要压力。 续真压力与新中心。
+
+- 2026-12-14 06:02:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 用两姿应力消去任意比较张量，单姿四时刻静态压力 49223356736 已登记。

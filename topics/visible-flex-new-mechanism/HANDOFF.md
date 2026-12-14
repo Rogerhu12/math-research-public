@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：8e8da128f2ecbd70f74c0364f016a4f9dbbda116。
+最近已读公开根与本题 README 的提交：9c799cefdffa7b2972f1a469ef790603be3d8d53。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -47,9 +47,7 @@
 
 [独立静态改形经签距平均可拼全时](results/R940-independent-static-corrections-give-a-whole-motion-by-averaging-signed-distances-in-material-labels.md)。原142每时刻独立.35 ppm、同标位置差<.0001、导数差<.00036及焦门，即拼全时.948 ppm、管>.29866518，免控材参二阶。 续[静态应力诊断](scripts/r940_rotated_gradient_stresses_for_the_original_middle_and_independent_static_corrections.py)。待静态输入与冻结精化。
 
-[任意闭球全姿角速的三未知数闭合](results/R940-a-three-variable-period-correction-for-complete-sphere-movies-with-no-symmetry.md)。无对称，极点一阶度量喷配齐。角速归一只解三元压缩，整球C²连续，覆盖任意精确闭球族。 续整时实物。
-
-[全姿同角线元的C²连续投影](results/R940-exact-common-angular-speed-by-a-C2-retraction-on-the-entire-sphere-movie.md)。指定平腰三镜闭球的共同角线元可直接归一，两极保二喷。有限归一场稠密，角切向非竖时有限时空角度场也稠密。 [实幅试算](notes/R940-common-angular-speed-and-the-time-fitting-of-entire-closed-spheres.md)三镜标比.3047、焦1.039、42723 ppm。去竖镜同量级。十七姿投影后在节点达1677 ppm、焦1.179。[原142段复算](scripts/r940_common_angular_speed_on_the_hundred_and_forty_two_real_pieces.py)角向统一后剪切达1664 ppm，焦1.213；保持端点也未改进。固定中姿逐步更新二次项，仿射37中点98.19→98.13 ppm。[密格峰值约束](scripts/r940_adaptive_dual_of_the_fine_physical_gram_peaks_in_the_142_piece_movie.py)在四真时刻降初姿95.99→90.35，仿射37中点98.19→87.75 ppm，[连续实改](scripts/r940_dyadic_cartesian_pulses_on_the_whole_fixed_middle_motion.py)独检仿射102.47→99.78，三次90.20 ppm未改，续[加密活动集](scripts/r940_refining_the_material_sites_of_all_continuous_cartesian_controls.py)。
+[静态压力](notes/notes/R940-material-derivative-cost-of-the-physical-static-corrections.md) 浮点积分指向原中姿导数窗偏小，初姿.35 ppm需约.00150，续改中心。[连续校正](notes/notes/R940-common-angular-speed-and-the-time-fitting-of-entire-closed-spheres.md)独检仿射102.47→99.78、三次90.20 ppm未改，续加密。
 
 [二三同振厚球与五分之一圈真弦](results/R940-an-exact-thick-two-three-resonance-and-a-mixed-vertical-chord-at-one-fifth-of-a-turn.md)。D<2.001、管>.212、无半转、小e整球同g，标>2.25|e|。角移恒像。 续[实幅竖弦](scripts/r940_the_reflected_vertical_chord_at_a_free_latitude_from_a_two_three_resonance.py)与[全姿共享角线元](scripts/r940_common_angular_speed_and_a_whole_movie_of_spheres_with_the_middle_pose_metric.py)。
 
