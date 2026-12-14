@@ -426,3 +426,5 @@
 - [同一原B等距空间腰](results/R940-a-compressed-space-waist-on-the-original-fixed-large-amplitude-metric-B.md) 达半弦<.37，正宽随固定频率取。[反向特征相撞](results/R940-oppositely-traveling-characteristics-obstruct-a-thick-cap-on-the-compressed-B-space-waist.md)迫该高频终腰在原B负曲区保持达标曲率的单侧宽度为O(1/n)，故充分高频不能接完整原B帽，64波样本未作阈值判定。
 
 - [两完整厚盖全时各定一对内距](results/R940-two-complete-thick-caps-for-the-compressed-B-space-waist-and-their-cross-cap-distance-deficit.md)，新闭初D<3.07，管>.332，材>1.005且去标正。两完整盘均可令第一对标内距恒3.18；第二对标初跨盖路<3.092、末弦>3.108，故此两高度方案仍有>.005谱底。
+
+- [B真镜足的Gauss图反演](results/R940-the-original-B-metric-prices-the-64-period-space-waist-by-inverting-the-Gauss-map.md)实核材料球半径.0178113内−K>.74097，明确排64波终腰的闭B reach≥.06957，并排所有n≥14达标半径.33。

@@ -169,3 +169,5 @@
 - 2026-12-14 04:12:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 首轮GC实际位置误约10 ppm且腰二喷未精确闭合；将已知精确线性模态及导数直接保留，只用样条表示非线性修正，排除线性离散残差主导。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 04:13:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [双镜积分高度检验](results/R940-an-integrated-mirror-height-test-before-solving-the-positive-cap.md)。整角 Codazzi 积分和两镜同高给出肩前必要式。H≤5、短倾角 1.40 至 1.60、P′=.46 至 .49 的指定盒虽过长轴检验，仍不容单号混合项正帽。 全腰试算短倾约1.45，续改肩符号。
+
+- 2026-12-14. [B真镜足的Gauss图反演](results/R940-the-original-B-metric-prices-the-64-period-space-waist-by-inverting-the-Gauss-map.md)实核材料球半径.0178113内−K>.74097，明确排64波终腰的闭B reach≥.06957，并排所有n≥14达标半径.33。
