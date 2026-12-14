@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3582（One global norm-one element reads the original Fermat derivative at every prime of a finite set with simultaneous integral precision）**。同一个全局范数一元素在任意有限研究素集同时读取各自原导数，交叉因子可全取单位；元素仍随素集和精度增长。[完整证明](results/R3582-one-global-norm-one-element-reads-the-original-fermat-derivative-at-every-prime-of-a-finite-set-with-simultaneous-integral-precision.md)。
+
 - **R4063（The twice-divided genuine ordinary vector is integral on the whole affine curve and has a pole of exact order three p minus two）**。真普通向量在整个固定仿射曲线上两次整除后仍整，模 p 唯一顶极阶为 3p−2；完整固定旧权读取仍是未闭合的原中央数位。[完整证明](results/R4063-the-twice-divided-genuine-ordinary-vector-is-integral-on-the-whole-affine-curve-and-has-a-pole-of-exact-order-three-p-minus-two.md)。
 
 - **R3578（Private exterior prime divisors with exact exponent 576 for both native norm-one Fermat products at the same positive proportion of study primes）**。同一正比例研究素数上，两原范数一 Fermat 乘积各有大量独占外素因子，整赋值为 ±576，给全局全深 Kummer 独立；标记位中央极限仍未控制。[完整证明](results/R3578-private-exterior-prime-divisors-with-exact-exponent-576-for-both-native-norm-one-fermat-products-at-the-same-positive-proportion-of-study-primes.md)。

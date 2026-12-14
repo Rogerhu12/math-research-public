@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：f7f3f2f36a1bd708fcf0b86c6f85342ee6ecdf52
+最近读过的提交：8c5845f60553e43ee44cc5dbb7bd82ede1474f65
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留完整入口。
 
@@ -47,10 +47,6 @@ R3333 未取商核的高度下界、R3454 的真 Kronecker 商、R3939/3943 未�
 
 ## 新增数学结论
 
-### R3570：Global lifts of the native Fermat products over the Eisenstein field with square-root bounds at every place and on all simultaneous divisor tests
-
-原 Fermat 有理角乘积有全局 Eisenstein 域提升，标记位全深一致；全部外位及无穷位的有号值满足统一平方根界，但尚未控制标记位的近一深度。[完整证明](results/R3570-global-lifts-of-the-native-fermat-products-over-the-eisenstein-field-with-square-root-bounds-at-every-place-and-on-all-simultaneous-divisor-tests.md)。
-
 ### R4232：Seventeen fixed rank-one twists detect every marked strict line by an actual global anticyclotomic Bockstein
 
 固定目标 C34 和十七条固定解析秩一扭的真实混合反圆高度在全裂处满列秩；至少一个唯一源 Bockstein 列在原 strict MW 行上非零，额外通常方向仍待排除。[完整证明](results/R4232-seventeen-fixed-rank-one-twists-detect-every-marked-strict-line-by-an-actual-global-anticyclotomic-bockstein.md)。
@@ -86,3 +82,7 @@ R3333 未取商核的高度下界、R3454 的真 Kronecker 商、R3939/3943 未�
 ### R4063：The twice-divided genuine ordinary vector is integral on the whole affine curve and has a pole of exact order three p minus two
 
 真普通向量在整个固定仿射曲线上两次整除后仍整，模 p 唯一顶极阶为 3p−2；完整固定旧权读取仍是未闭合的原中央数位。[完整证明](results/R4063-the-twice-divided-genuine-ordinary-vector-is-integral-on-the-whole-affine-curve-and-has-a-pole-of-exact-order-three-p-minus-two.md)。
+
+### R3582：One global norm-one element reads the original Fermat derivative at every prime of a finite set with simultaneous integral precision
+
+同一个全局范数一元素在任意有限研究素集同时读取各自原导数，交叉因子可全取单位；元素仍随素集和精度增长。[完整证明](results/R3582-one-global-norm-one-element-reads-the-original-fermat-derivative-at-every-prime-of-a-finite-set-with-simultaneous-integral-precision.md)。
