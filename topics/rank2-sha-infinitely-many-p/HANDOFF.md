@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：866beb0028c7ed4c3bbf009c78154cc86a1f9275
+最近读过的提交：96553346d36f7e23e886348129bd30edddad36bd
 
 **主目标未完成。** 须一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。$E_{225}:y^2=x^3+225$ 代数及解析秩二。89主部零（R1516），17/29/41有限（R1568）；有限计算不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链和完整证明。
 
@@ -66,10 +66,10 @@ R4119/4131普通处同符号有理平方根仍缺无穷半阶1。R4107整数、R
 
 ## 新增数学结论
 
-### R4352：The first Hecke extraction of the genuine Rankin row has exact filtration $p+r$ before the return to the cubic Hecke weight
-
-对原与参考两色，真实好层Rankin行B=θ(D^{pr−1}barα)E_N满足Katz过滤w(F)=pr、w(B)=pr+1、w(UB)=p+r，首抽取必非零；U²B若非零则过滤恰为r+1。乘E_N无Hasse消去由固定零点集合的单一Hecke外邻逐点证明，不依赖变动权特征值大小。原低权投影只在第二抽取后才可使用；该结论本身不界定指定g投影的参考深度或排除原行额外p整除。[完整证明](results/R4352-the-first-hecke-extraction-of-the-genuine-rankin-row-has-exact-filtration-p-plus-r-before-the-return-to-the-cubic-hecke-weight.md)。
-
 ### R4151：The global off-diagonal adjoint line of the original inert Fermat system has the last possible break in the full projective tame field
 
 对固定F₁、F₁₉、F₃₇的原伴随非对角整直和T，Weston/DFG与Flach双对偶给全部大惰p上Sel_f(T⊗Qp/Zp)=Sel_f(T(1)⊗Qp/Zp)=0；逐层cartesian局部条件及Poitou–Tate给Sel_rel,p(T/pᵇ)≅H¹(Qp,T/pᵇ)/H¹_f≅Z/pᵇ。原射影驯层e=p+1的真单位角色仅余U¹与U^{p+2}两槽，Fontaine界使晶体线精确跳1，全局互补线精确跳p+2。一个深惯性元素的定向非对角矩阵项逐πᵇ检测任意最小旧分歧提升偏离全局CM诱导的精确深度；其角色为原伴随而非原椭圆Kummer，尚不直接证明原usual有限。[完整证明](results/R4151-the-global-off-diagonal-adjoint-line-of-the-original-inert-fermat-system-has-the-last-possible-break-in-the-full-projective-tame-field.md)。
+
+### R4356：The first nonzero reference digit is the full cubic Hecke congruence length minus one integral adjoint CM jet
+
+真实旧层原始整泛函的参考首位精确为c_r−d_r：c_r=vQ_g(0)是level27单Tp整Hecke块的完整同余长度，d_r=v(c₀^{r−1}L(barD^{2r},r+1)/Ω²)≥0是固定旧权二Eisenstein原CM中心第r−1个水平Taylor。奇同源晶体标度p、参考高低角相反i/3及未完备Dirichlet在p的因子全部纳入，给0≤d_r≤c_r。A_i模p非零时二者均0，真实参考U²返回原g投影为单位；原正usual余秩须原投影至少c_r−d_r+4，仍缺无穷p上独立排除。[完整证明](results/R4356-the-first-nonzero-reference-digit-is-the-full-cubic-hecke-congruence-length-minus-one-integral-adjoint-cm-jet.md)。
