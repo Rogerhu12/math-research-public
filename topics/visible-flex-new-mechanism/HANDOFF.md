@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：1f9c412fdae123c3049c54ab2beb9cd3492feb2c。
+最近已读公开根与本题 README 的提交：ff2a0f2426990d5ab25edf9a4b801ce905697cc9。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -14,7 +14,7 @@
 
 [全142段106 ppm](results/R940-the-entire-fixed-middle-motion-is-within-106-ppm-including-all-56-cubics-at-96-ppm.md) 同一真中球；56三次段≤96 ppm，首末86段≤106 ppm，全时D₀<2.98768、管≥.298773，材>.3000607D₀且像正。待1 ppm与冻结精化。 [十六层五姿全材1 ppm](results/R940-all-five-sixteen-level-spheres-pass-one-ppm-on-the-whole-material-domain.md) 无局补327222面板全部过，单一光滑靶、同姿管>.10000937D₀及材>.30019212D₀；末姿可微放使像正。原五姿下限>.91277093 ppm。缺中间时与冻结精化。
 
-[连续族计算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 142段106 ppm与五姿全材1 ppm的严证仍为已有基准。十七姿独立网焦1.01097，旧末喷外推焦超，真腰曲率检查未给旋转静母。已换正腰双负带交替高整球，协变二阶修正到e=.01工作误.592 ppm；e=.04独立网焦1.029。续以离腰四标的实际位移作约束，联解全静态度量与曲率。 十七姿强正则续算24轮后32.1425 ppm，焦仍1.001403。 另扫交替高线性实幅母10000组，宏比.31的3105组中最小工作焦1.545；续非线性真场。
+[连续族计算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 142段106 ppm与五姿全材1 ppm的严证仍为已有基准。十七姿独立网焦1.01097，旧末喷外推焦超，真腰曲率检查未给旋转静母。已换正腰双负带交替高整球，协变二阶修正到e=.01工作误.592 ppm；e=.04独立网焦1.029。续以离腰四标的实际位移作约束，联解全静态度量与曲率。 十七姿强正则续算24轮后32.1425 ppm，焦仍1.001403。 另扫交替高线性实幅母10000组，宏比.31的3105组中最小工作焦1.545；离腰真4标续到.06，独立网434.744 ppm、焦.9301202，转全GC与实际框架积分。
 
 [均面积142段新全管](results/R940-all-142-pieces-have-area-growth-below-five-and-a-half-ppm-and-the-normalized-tube-exceeds-029877217.md) 全时真面积比在1−13 ppm与1+5.5 ppm间，原均面积同g族管>.29877217>.10004305D₀，积分半迹<.562 ppm及双宏界保留；仍缺全谱与冻结精化。 [所有精确姿长弧一致有限](results/R940-uniformly-finitely-many-long-contact-arcs-across-all-exact-poses-and-radii.md) 同一有理中球g，每h>0存在n(h)统一限制所有精确姿和可用r≤.2987721的长度≥h的接触弧心数。两弧比较即迫Jacobi等式；无反径时真多足至多可数弧。 [实抬管精确保任意有限弧长](results/R940-an-actual-tube-increase-with-exact-lengths-on-any-finite-list-of-genuine-contact-arcs.md) 同一无圈中球，任意有限条真弧可实抬管仍原长，全部弧长一变在c₀稠密。另可指定有限弧上处处伸，若不能全伸必有双向无限路径。 [前项](notes/2026-12-13-1920-open-patches-and-a-new-seventeen-position-fit.md)。
 

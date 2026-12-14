@@ -233,3 +233,20 @@ Of 10000 deterministic trials, 3105 supplied admissible finite samples for this 
 The six best seed parameters were (1.923291207987222, 0.6611453314226756, 0.8839813037700264, 0.3772950756469832, 0.6293373333932023, 0.6505246724487924), in the order used by the source. The report SHA-256 is cf4247d70e8a2c8fb49db327491dfed083c4ae6975873a988064c6d5405f98b3, with archive 16713267708 SHA-256 70665e636b4328130ad34e4ebd7ac02db218769a733592955f729cd0ba3d003b. The source's end field contains its final sampled tail values for the last two components. No pole or finite-block endpoint assertion is drawn from that metadata field.
 
 These trials use sharp coefficient blocks to screen possible inputs. Their joins need smoothing before they define C² surfaces, and the screening did not verify global reach or an exact rotational metric. Failure on this finite search is limited to these tested position seeds. The ongoing nonlinear Cartesian solve allows the full field and its radial metric to adjust.
+
+## 实际离腰四标控制与主曲率罚项：较密独立网仍未过一 ppm
+
+**可信度：启发式／数值证据。** 本轮保持交替高闭球的同一笛卡尔材料参数化和精确极点、腰部连接，改用 $x=1.3748898560724832$ 两镜点的实际位置差在参考线性位移方向上的投影作控制，避免把腰部某个系数当成全体位移。四个对称材料点的刚体对齐 RMS 下界是 $\sqrt{(|a|-|b|)^2+(|z_a|-|z_b|)^2}$；本次正符号分支中所控制的单位投影不大于这个下界。搜索仍允许静态径向比较度量改变，不是冻结度量的加密。
+
+在相同 2849 个自由系数上加密工作网；对主曲率和包围半径的真实位置导数加罚，并从上轮 $e=.01$ 的实际位置场续算。[object Promise]。
+
+| 控制投影 | 工作网算子误差 ppm | 工作网焦积 | 四标下界 |
+|---|---:|---:|---:|
+| 0.03 | 1.2702448 | 0.862738375 | 0.0300000038 |
+| 0.04 | 13.934040 | 0.871149021 | 0.0400012141 |
+| 0.05 | 42.887163 | 0.901853889 | 0.0500439298 |
+| 0.06 | 431.65103 | 0.930120032 | 0.0600794820 |
+
+最后一层 $0.06$ 的独立 115292 点检查得到算子误差 434.7443495176856 ppm，主曲率最大绝对值 4.592347526844951，采样包围半径 1.0126849097920476，焦积 0.9301202081913424。工作网与独立网的焦积这次相符，但这里只检查了局部焦点必要条件；没有据此声称整个管注入性或 reach。四标下界仅 0.06007813879822036，远低于全题目标。算法没有把达到曲率罚阈值后的较大度量误差冒充成功。
+
+四层原生位置数据 SHA-256 依次为 `f60ea4ce4516e25f4008b8efc9135973113fe4b57f0c87bc5e51e4511cf06e0e`、`544dc7bf32eb19875b65db27fbc387306f28b58d67c6274da8a5b38f94b2c7c2`、`714f94dada007167b005fa9c69ff1c16b05eeff32f2e8b631f6c1425f48528df`、`f299cd65c727dc55dd754528492f0b74508726cb393f2f782c5b2e712fe6b5ed`；报告 SHA-256 `d4e74bf96021b73eac804bf25c56e87f8c4ec24af87d2d8f19cc88338fc50446`；archive 16715966156 SHA-256 5c13ba012bba3ffe59c6d48d5ec9f04cb7a09ec4d85c1c5a5cfc07e5957d5c27。数据仅留原生 Actions artifact，仓库保留脚本、参数与重算所需标识。后续改用同一完整闭球上的 Gauss–Codazzi 全域变量，直接处理曲率和极点条件，再通过框架积分核对实际位置的度量；不会以形式方程的小残差代替闭球位置检验。
