@@ -319,3 +319,5 @@
 
 - 2026-12-14 09:33:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。四十区间实物九姿用26个同方向双时项，经Arb验证27个系数全正。各姿任意独立仿射改形后仍>74.93 ppm，到1 ppm须非仿射导数实改>36.965 ppm。
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_cylindrical_support_with_a_uniform_first_jet_margin_over_the_quartic_chain.py` 用正交两分量分别界法向和极径夹角，检十六段整时圆柱支撑。
+
+- 2026-12-14 09:34:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 [纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：新C3闭球幅.015实际.27053 ppm、真对跖弦.03328；幅.022升20.15 ppm，续角径精化及小步。η端价不补外喷匹配；三模平端逆、宏幅与换像均缺。

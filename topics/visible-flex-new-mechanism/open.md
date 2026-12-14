@@ -9,7 +9,7 @@
 
 [固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同一g静态实际误差.6964→.06538→.007534→.002717→.0008862→.0002860 ppm，幅.0299847、四标.05994，续径向精化。宏幅、换像与全时仍缺；56/72/96频与紧支角样条四个宏幅输入在跑。整族严证85 ppm见D节。
 
-[纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：C3端部二阶非轴价随η减小；R1390仅偶类局部响应收敛，仍缺三模端逆与全闭回返。新三模闭球已按正确极点幂、反射缝与真对跖弦续算，宏幅和平端均未得到。
+[纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：新C3闭球幅.015实际.27053 ppm、真对跖弦.03328；幅.022升20.15 ppm，续角径精化及小步。η端价不补外喷匹配；三模平端逆、宏幅与换像均缺。
 
 [三GC缺陷到实际度量与曲率](results/R940-three-gauss-codazzi-defects-control-the-actual-polar-metric-and-curvature.md)：正则极点带权双积分无指数损失，含全部Codazzi、Gauss及实际腰修正；须包全域残差和角一导，尚无候选严界。
 

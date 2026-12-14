@@ -83,3 +83,25 @@ The [twofold near-umbilic flat-grip construction](../../visible-flex-larger-ampl
 That theorem uses the even, pi-periodic Fourier class and a sufficiently small pole-anisotropy neighborhood. The present pure angular-three symmetry is a different class. The elementary r-cubed scaling established above neither extends its inverse theorem to that class nor supplies a full closed return. Even where a fourfold or twofold local theorem applies, small normalized insertion data alone do not pay the global matching equations. If the positive-curvature metric on the removed polar patch were required to stay unchanged, Gauss would itself prohibit replacing it by a flat patch; the contemplated design explicitly permits changing the inner static metric before it is frozen.
 
 Accordingly the current numerical third-mode sphere is only an input search. A successful large static result would still need an applicable flat-end construction and a verified closed return, in addition to the already recorded actual-metric, tube and marked-chord tests. The existing marker-to-image-change argument is not repeated here.
+
+## The first complete pure-three calculation
+
+**Numerical evidence.** The [general-mode source](https://github.com/Rogerhu12/math-research-public/blob/7ae49e1bad0f21163ec8f1c8f1feb0e2563b1f32/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/7ae49e1bad0f21163ec8f1c8f1feb0e2563b1f32/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49246848545 completed its linear-kernel, Jacobian and actual zero-amplitude checks. The native shooting value is p0=0.05800585196567077; the normalized polar curvature is 0.8889969532726041. The true linearized residual is 3.959778843755418e-10, the finite-difference Jacobian defect is 2.3905120294289567e-9, and the actual rotational baseline metric error is 7.882583592882346e-14. These checks validate the implemented mode-three powers and signs at their tested precision, not a global nonlinear existence theorem.
+
+The following are actual Cartesian metrics **after** the reflected-waist correction, and actual antipodal-chord diagnostics under the phase pi/3. Each row retunes the static radial metric; this table is not a frozen-metric refinement sequence.
+
+| amplitude | actual metric error, ppm | marked antipodal-chord lower bound | sampled local focal ratio | maximum abs h |
+|---:|---:|---:|---:|---:|
+| 0.003 | 0.000521590588 | 0.00666165111 | 0.623553462 | 0.0001116836 |
+| 0.006 | 0.00241869806 | 0.0133219647 | 0.626906798 | 0.0004465531 |
+| 0.01 | 0.00638414988 | 0.0221980607 | 0.631393114 | 0.001239196 |
+| 0.015 | 0.270520207 | 0.0332734451 | 0.637265980 | 0.002906922 |
+| 0.022 | 20.1480376 | 0.0442457210 | 0.673694866 | 0.07706667 |
+
+At amplitude .015 the working GC peak is 9.284429381507724e-7; the actual metric is below one ppm. Its marked chord is still only 0.0332734450688722, far from the required scale. At .022 the working peak rises to 0.0000693992988227626 and the independent peak to 0.00006939073900153316; 100 steps reach the iteration limit. The mean metric parameter moves to .0829983 and the radial log-scale to .07707. The omitted Gauss mode 45 is 1.09578e-5 near x=.76798, but the largest Gauss mode is the **mean**, 5.68635e-5 near x=.47556. The failure cannot be assigned to the angular tail alone.
+
+The .022 raw waist position, tangent and second-jet discrepancies are 0.000005357711586384539, 0.000008664005816392747, 0.000022528913005997423. The implemented projection pays these; the returned corrected discrepancies are at rounding level. Its largest tested correction jet is 0.0003915291778282537. At .015 the corresponding maximum correction jet is 0.000008901205840058934, already included in the metric error above.
+
+Continue from the better .015 state with higher angular and nested radial resolution and smaller amplitude increments. There is no flat end and phase alone leaves the whole image unchanged. Neither the local focal sample nor this small chord proves the final reach or amplitude requirements.
+
+The .015 state SHA-256 is `b253e73ce1afeba2dfe3293e50cbb5c9183bd42956dd50e05266b4eb741a73fd`, positions `34e3bb99fa9bf1db58237c3b61e1adcd2225bf9c6ff6cd3861c1b3c97ddcd809`; the .022 state is `039185e0da87919f4999f34b80c939abe01909dbc800eaa365370990775c25a6`, positions `c549b48ee87bfd47a3f2decfa1286000b0b28fc5f495f31ace0f161a54f7b524`. The report containing all stages is `a3eee56a8bbfb8692e610f581eacd3f78e23d6c70536b5180a2e4715b893df89`; archive 16735291347 SHA-256 e0de92cc108ccfd0b89c74f3cd382c69f3843ed05b9b554992114f39c2bf7477. Runtime 2783.485 seconds, peak memory 2646 MiB.
