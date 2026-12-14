@@ -1,8 +1,8 @@
-name: Whole middle sphere for the exact eleventh opposite metric
+name: Opposite two-six spheres under the elliptic sign constraint
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_a_fourfold_middle_probe_of_the_true_eleventh_opposite_metric.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_two_six_opposite_spheres_under_the_elliptic_sign_constraint.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -23,22 +23,22 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_a_fourfold_middle_probe_of_the_true_eleventh_opposite_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_two_six_opposite_spheres_under_the_elliptic_sign_constraint.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
       - run: |
           python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
-      - name: Compare radial and angular refinement on the common opposite metric
+      - name: Shoot two simultaneous harmonics and screen the full opposite metric
         run: |
           cd topics/visible-flex-new-mechanism
-          python scripts/r940_a_fourfold_middle_probe_of_the_true_eleventh_opposite_metric.py 0 36 8 0 &
+          python scripts/r940_two_six_opposite_spheres_under_the_elliptic_sign_constraint.py 0 .985 0 &
           one=$!
-          python scripts/r940_a_fourfold_middle_probe_of_the_true_eleventh_opposite_metric.py 1 60 12 0 &
+          python scripts/r940_two_six_opposite_spheres_under_the_elliptic_sign_constraint.py 1 .985 -.003 &
           two=$!
-          python scripts/r940_a_fourfold_middle_probe_of_the_true_eleventh_opposite_metric.py 2 60 12 .6 &
+          python scripts/r940_two_six_opposite_spheres_under_the_elliptic_sign_constraint.py 2 .985 .003 &
           three=$!
-          python scripts/r940_a_fourfold_middle_probe_of_the_true_eleventh_opposite_metric.py 3 84 16 .6 &
+          python scripts/r940_two_six_opposite_spheres_under_the_elliptic_sign_constraint.py 3 1.06 -.001 &
           four=$!
           wait "$one"
           wait "$two"
