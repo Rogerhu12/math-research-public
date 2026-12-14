@@ -78,3 +78,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 14:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [真Gram逐步择优](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md#keeping-the-best-nonlinear-step-on-a-fixed-whole-sphere-grid)。49299817142 固网75.572→74.649，独网76.481，焦样本.999462；续接细带核。
 
 - 2026-12-14 14:26:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md)：C2真弦.073/.074/.075分别.06145/.07239/.08433 ppm，细网焦比均<.838；将用三实位二次预测向宏幅续，并试完整角平均g。固定同g的小弦已3.835e−11，低角频残差正精确插结加密，未过5e−12门。[早前同g与自由g](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md)保留原参数/排除记录；宏幅和真换像仍缺，整族界见C节。
+
+- 2026-12-14 14:27:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [实方向联压后的同一整球](results/R940-simultaneous-physical-corrections-from-the-matched-material-directions-on-the-sixteen-region-sphere.md)。改两端且联动逐结二喷。整球同一靶仍过75.75 ppm，另在97和110共100对全时过75.5。 续全域位置和曲率。
