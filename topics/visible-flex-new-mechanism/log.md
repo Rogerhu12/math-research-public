@@ -188,3 +188,4 @@
 - 2026-12-14 22:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [真实交换双姿](notes/R940-even-and-odd-physical-corrections-at-the-two-swapped-macroscopic-positions.md)交替六轮，复网峰74.41→48.82 ppm，轴增.8965359。两标Gauss仍不相等；续加空间及轴喷，不计整钟或同靶。
 - 2026-12-14 22:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_two_finer_parity_spaces_and_the_even_immersion_at_the_macroscopic_exchange.py)。以前一轮独立网最好的第五行起步，角240径142，偶奇位置继续拟合，直接计偶位置均匀浸入量和近旋转分量。
 - 2026-12-14 22:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_all_time_area_differences_with_the_exact_three_length_calibration_on_the_eleven_change_quartics.py)。合全部24480格与三镜真实矩，统一时间子区间实算三对角乘数和面积差，价格均对实际初姿。
+- 2026-12-14 22:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [校准后三镜面积界](results/R940-two-geometric-area-bounds-after-the-three-arc-calibration-of-the-eleven-change-quartics.md)。24480格与71整段合证面积差，原校准像任改材>7.1271 ppm；物理第四项只须付.00051930。

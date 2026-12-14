@@ -2,6 +2,7 @@
 
 - [可动首末二喷与三弧联立](results/R940-recalibrating-the-three-mirrors-while-moving-both-endpoint-curvatures-in-the-full-disk.md)。真实位置可变且重解三弧，初末两轴K全钟同为0，完整盘实算仍在百ppm。
 - [整端交换门](results/R940-a-continuous-symmetric-shape-path-forces-an-exact-exchange-isometry-of-its-endpoint-metric.md)：任中间改形与连续重标下，固定首尾近等距迫逐镜保真的端等距。原十一补或校准物保三镜轴换时须改初轴二喷。
+- [三弧校准后的真面积](results/R940-two-geometric-area-bounds-after-the-three-arc-calibration-of-the-eleven-change-quartics.md)。十一补全钟相对初面积差在 (−.000218684,.000519300)，同像任材料重标至少 7.1271 ppm。
 - [偶部实位置与两枚平方根](results/R940-the-even-cartesian-position-and-two-square-roots-determine-an-exchange-motion.md)。三镜交换、偶部浸入时固定g整钟只余偶场及至多四支闭性，镜边横向奇一喷消；奇偶分开改动，两端张量差逐步严格线性。
 - [整钟正转及横向实速](results/R940-a-common-positive-turn-and-the-actual-transverse-speed-in-the-eleven-change-position-fields.md)。十一补导出的新实位，腰上整张量完全同，真率(.004999,3.339596)、平面管≥.2994、轴增>.8964553；整盘一次接入仍有293 ppm采样峰。
 - [十一补实物三镜全弧校准](results/R940-calibrating-the-three-complete-mirror-arcs-on-the-macroscopic-eleven-patch-motion.md)真整钟保双宏、管与精确镜网张量，定靶余盘尚缺。
