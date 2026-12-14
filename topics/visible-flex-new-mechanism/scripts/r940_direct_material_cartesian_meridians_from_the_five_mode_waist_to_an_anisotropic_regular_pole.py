@@ -77,12 +77,13 @@ class Radial:
   L=np.vstack([B(0,j) for j in start]+[B(ref.X,j) for j in range(3)])
   piv=([1] if even else [0,2])+[nb-3,nb-2,nb-1]
   free=np.array([j for j in range(nb) if j not in piv])
-  self.n=len(free)+3
+  self.np=ref.cfg['pole_terms'];nt=self.np
+  self.n=len(free)+nt
   Q=np.zeros((nb,self.n));Q[free,np.arange(len(free))]=1.
   Q[piv,:len(free)]=-np.linalg.solve(L[:,piv],L[:,free])
-  ending=np.array([ref.pole(np.array([1.]),power+2*j) for j in range(3)]).reshape(3,3).T
-  Z=np.vstack([np.zeros((len(start),3)),ending])
-  Q[piv,-3:]=np.linalg.solve(L[:,piv],Z)
+  ending=np.array([ref.pole(np.array([1.]),power+2*j) for j in range(nt)]).reshape(nt,3).T
+  Z=np.vstack([np.zeros((len(start),nt)),ending])
+  Q[piv,-nt:]=np.linalg.solve(L[:,piv],Z)
   assert np.max(abs(L@Q-np.c_[np.zeros((len(start)+3,len(free))),Z]))<2.e-7
   self.Q=Q;self.B=B;self.ref=ref
   self.P=self.evaluate(x,rho)
@@ -92,7 +93,7 @@ class Radial:
   for order in range(3):
    P=np.zeros((len(x),self.n))
    P[inside]=self.B(x[inside],order)@self.Q
-   for j in range(3):P[~inside,-3+j]=self.ref.pole(rho[~inside],self.power+2*j)[order]
+   for j in range(self.np):P[~inside,-self.np+j]=self.ref.pole(rho[~inside],self.power+2*j)[order]
    P[np.abs(P)<2.e-15]=0.
    result.append(sp.csr_matrix(P))
   return result
@@ -159,6 +160,17 @@ class Sphere:
    if target is not None:
     self.linear[start:start+D.n]=np.linalg.lstsq(D.P[0].toarray(),target,rcond=1.e-13)[0]
   self.linear/=(-6*float(self.amplitude@self.linear))
+  self.reg=None
+  if not check:
+   connection=(rp*rpp+zp*zpp)/self.E0
+   h1=np.repeat(connection,self.na);h2=np.repeat(rp/r,self.na);h3=np.repeat(r*rp/self.E0,self.na)
+   self.reg=sp.csc_matrix((self.n,self.n))
+   for axis in range(3):
+    xx=(self.maps[3][axis]-self.maps[1][axis].multiply(h1[:,None])).multiply((1/self.eu**2)[:,None]).tocsr()
+    xy=(self.maps[4][axis]-self.maps[2][axis].multiply(h2[:,None])).multiply((1/(self.eu*self.ev))[:,None]).tocsr()
+    yy=(self.maps[5][axis]+self.maps[1][axis].multiply(h3[:,None])).multiply((1/self.ev**2)[:,None]).tocsr()
+    self.reg=self.reg+xx.T@xx+2*(xy.T@xy)+yy.T@yy
+   self.reg=self.reg.tocsc()
   log('DESIGN',check=check,variables=self.n,sites=self.nsites,radial=self.nr,angles=self.na,
       linear_amplitude=float(self.amplitude@self.linear),seconds=time.monotonic()-START,memory=memory())
  def derivatives(self,x):
@@ -221,7 +233,8 @@ def solve(M,x,goal,cfg,stage):
   r,J,report=M.residual(x,True)
   if report['peak']<cfg['tolerance']:break
   # Equal Frobenius weights preserve the exact angular projection.
-  H=(J.T@J).tocsc();diag=np.maximum(H.diagonal(),1.e-10)
+  lam=cfg['curvature_regularization'][min(it,len(cfg['curvature_regularization'])-1)]
+  H=((J.T@J)+lam*M.reg).tocsc();diag=np.maximum(H.diagonal(),1.e-10)
   got=False
   for trial in range(5):
    A=H+sp.diags(mu*diag+1.e-13,format='csc')
@@ -239,7 +252,7 @@ def solve(M,x,goal,cfg,stage):
     if not g['immersed'] or g['focus']>cfg['focal_ceiling']:continue
     if q['metric_min']<.05 or q['metric_max']>20:continue
     x=z;got=True;accepted+=1;mu=max(cfg['minimum_damping'],mu*.4)
-    log('STATIC_STEP',stage=stage,iteration=it,trial=trial,fraction=fac,damping=mu,metric=q,geometry=g,
+    log('STATIC_STEP',stage=stage,iteration=it,trial=trial,fraction=fac,damping=mu,curvature_regularization=lam,metric=q,geometry=g,
         marks=M.marks(x),seconds=time.monotonic()-START,memory=memory())
     break
    if got:break
@@ -255,6 +268,12 @@ def main():
    np.concatenate([c+np.linspace(-cfg['ramp'],cfg['ramp'],13) for c in ref.breaks])])
  knots=knots[(knots>=0)&(knots<=ref.X)]
  M=Sphere(cfg,ref,knots);x=np.zeros(M.n)
+ r0,J0,_=M.residual(x,True)
+ probe=np.random.default_rng(428).normal(size=M.n)*1.e-7
+ finite=M.residual(probe,True)[0]-r0
+ predicted=J0@probe
+ log('JET_AUDIT',linear_null=float(abs(J0@M.linear).max()),derivative_defect=float(abs(finite-predicted).max()),
+     probe_effect=float(abs(predicted).max()),linear_regularizer=float(M.linear@(M.reg@M.linear)))
  log('STATIC_ZERO',metric=M.residual(x),geometry=M.geometry(x),marks=M.marks(x))
  records=[]
  for stage,e in enumerate(cfg['amplitudes']):
@@ -268,8 +287,10 @@ def main():
   records.append(rec);log('STATIC_SAVED',**rec)
   if D['peak']>cfg['advance_tolerance'] or G['focus']>cfg['focal_ceiling']:
    break
+ count=M.n
+ del M
  C=Sphere(cfg,ref,knots,True)
- assert C.n==M.n
+ assert C.n==count
  D=C.residual(x);G=C.geometry(x);V=C.marks(x)
  log('STATIC_AUDIT',metric=D,geometry=G,marks=V,seconds=time.monotonic()-START)
  p=out/'report.json';p.write_text(json.dumps(dict(records=records,audit=dict(metric=D,geometry=G,marks=V))))
