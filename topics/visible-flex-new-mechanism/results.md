@@ -472,3 +472,5 @@
 - R940 已证明 [双偏移变价](results/R940-charging-the-two-parallel-domains-removes-the-extreme-saddle-load-in-the-fixed-metric-problem.md) 正底迫真双足，或非零有界法载受1+r²K控制，在非极鞍正面积处失两侧四次门。已排仅极鞍承力。
 
 - 已证明 [长臂双K恒](results/R940-both-Gauss-curvature-masses-and-all-parallel-volumes-are-fixed-on-the-long-arm-sphere.md) [整帽展至5.90](results/R940-complete-round-sleeves-from-590-and-two-variable-width-plates-leave-one-disk-to-fill-on-the-long-arm-sphere.md)，精确盘>31，K负19.5正19.5+4π，A/M/V与面积形式恒，管>1、D₀<9.9304、材>3.052、像>.487。续补盘。
+
+- R940 已证明 [实双足有号外载](results/R940-no-antipodes-signed-offset-loads-and-actual-contact-pressure-on-the-fixed-middle-sphere.md) 正底迫无反径、受有号平行域权的非零面积法载。严格点与极鞍均无力，只余单号饱和正面积，且载荷必反号。
