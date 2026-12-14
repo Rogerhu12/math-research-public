@@ -27,6 +27,8 @@
 
 ## D cap　真位置改形与同一共同度量
 
+[三轴校准后的真实面积门](results/R940-the-real-area-obstruction-after-three-exact-physical-mirror-lengths-even-with-unrestricted-registration.md)。四十区间支仅校三弧，任意材料改标仍>7.287 ppm，须续改世界像。 续四标定及内域。
+
 [保面积重标的镜网锐价](results/R940-an-exact-area-form-and-the-sharp-transverse-mirror-comparison-by-material-Hamiltonian-flows.md)。同总面积后三镜网全谱下确界为 max(A/B−1)，恒弧时可取零。四十区间支整球同面积元且镜网<110 ppm，管>.100026D、材>.30018D。 续保弧等面积和内域剪切。
 
 [镜网全张量精确校准](results/R940-matching-the-exact-full-tensor-on-the-three-closed-mirrors-by-physical-calibration-and-material-maps.md)。三轴实伸缩对数<33.2 ppm，全时镜弧严格等长，管>.10002D、材>.30015D且像正。C²改标后同一光滑度量在三镜整网全切面精确，过1 ppm的统一开领宽度未知。 续补整域。

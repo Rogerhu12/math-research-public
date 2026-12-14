@@ -235,3 +235,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 10:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 把直接四次整腰接到真实双盘，逐层恢复角向二阶导，所有六段的速度极值确定比较，横二喷与内部位置同步改变。
 
 - 2026-12-14 B [固定三椭球及全部非零曲率原子](results/R940-fixed-ellipsoidal-inner-supports-remove-all-extra-nonzero-curvature-atoms-on-a-complete-spindle-motion.md)以同一有限凸网任意逼近整闭旧物的各相内距，管≥.204/1.001，整补盘的非零K原子已消，余整度量配准。 原生49269252626；完整逼近与跨时等距分列。
+
+- 2026-12-14 10:55:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [三轴校准后的真实面积门](results/R940-the-real-area-obstruction-after-three-exact-physical-mirror-lengths-even-with-unrestricted-registration.md)。四十区间支仅校三弧，任意材料改标仍>7.287 ppm，须续改世界像。 续全域位置和曲率。
