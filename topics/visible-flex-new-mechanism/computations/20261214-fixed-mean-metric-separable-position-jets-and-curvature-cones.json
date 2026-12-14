@@ -1,0 +1,43 @@
+{
+  "work_az": 240,
+  "work_rad": 4,
+  "fine_az": 640,
+  "fine_rad": 9,
+  "waist": 80,
+  "move_angular": 80,
+  "reach": 0.29866,
+  "support_matrix": [
+    1,
+    1,
+    0.0491648
+  ],
+  "support_floor": 0.00001,
+  "focus_cap": 0.99995,
+  "radius_cap": 1.49329,
+  "mu": 0.00001,
+  "minimum_mu": 1e-12,
+  "iterations": 48,
+  "seconds": 2400,
+  "step_position": 0.002,
+  "target": 5e-10,
+  "comparison": "equal_affine_mean_of_570_actual_gram_forms",
+  "linear_focus_cap": 0.99985,
+  "inner_iterations": 700,
+  "curvature_weight": 0.01,
+  "support_weight": 0.1,
+  "radius_weight": 20,
+  "goal_fractions": [
+    0.98,
+    0.995,
+    0.9995
+  ],
+  "exchange_points": 4096,
+  "maximum_exchange_points": 12288,
+  "verify_az": 800,
+  "verify_rad": 11,
+  "initial_state": "fixed-affine-warm.npz",
+  "initial_sha256": "7ef4054382cdf00be918595a0fca8c3cd78a403650cd74f0882bacfe8c2828d0",
+  "cone_initial_sites": 360,
+  "cone_exchange_sites": 192,
+  "cone_exchanges": 4
+}
