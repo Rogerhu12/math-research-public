@@ -456,3 +456,5 @@
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_between_the_one_ppm_spheres_using_deviations_from_the_seventeen_true_positions.py` 用十七姿每点偏离实弦的分量在十六层五姿间构造中间姿，真实中央靶上物理解算。
 
 - 2026-12-14 07:59:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 [连续族计算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 第9同一g静态以精确轴基、44角频与径向精化降到.007534 ppm，固定输入序列为.6964→.06538→.007534；幅.0299847、四标.05994，宏幅、真换像与全时仍缺。下一层加密x≈.384。三参数支幅.04为51.23 ppm；单负曲带系数支幅.03精确Gauss表示为4.06 ppm，72频延拓在跑。整族严证基准见D节。
+
+- 2026-12-14 08:00:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [原中靶整时低于92.05 ppm](results/R940-the-1565-term-physical-motion-with-the-same-true-middle-and-a-perturbative-curvature-test.md)。1565项真位置修正，同一闭球保全142段，实峰>92.032。管≥.2986651，材>.30008D兼像正。 续真共同靶全域核验。

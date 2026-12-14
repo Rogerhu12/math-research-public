@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [原中靶整时低于92.05 ppm](results/R940-the-1565-term-physical-motion-with-the-same-true-middle-and-a-perturbative-curvature-test.md)。1565项真位置修正，同一闭球保全142段，实峰>92.032。管≥.2986651，材>.30008D兼像正。
 - [五段真实双轴速](results/R940-the-actual-intercept-velocities-move-both-axes-of-all-five-segments.md)。十六层末段每一嵌入子区间内去标距离与时差可比，材>.89644773；末端像速>6.3155e−6。
 - [双轴实移的整段像距离](results/R940-two-moving-axes-give-a-uniform-image-distance-on-the-whole-interval.md)。两轴截距范围不交且各自速度非零，三半转闭球的任意两时去标距离与时差双边可比，含对称群突增。
 - [两同向或四交向精决定最优共同度量](results/R940-two-matching-directions-or-four-crossing-directions-determine-the-optimal-common-metric.md)。单料点至多四姿的加权比给全时全域相对误差最优值与更新单侧导数。真光滑闭球上四姿缺一不可。
