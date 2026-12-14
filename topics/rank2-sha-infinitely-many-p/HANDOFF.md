@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：ee3a1195f8e008f6206d9d66e4776ad4628f28dc
+最近读过的提交：b77616c9f5e5975fc0c36c50fec3388ca65fe051
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -54,10 +54,6 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 
 ## 新增数学结论
 
-### R3987：One primitive division shell at every weight approaching the origin and exact cancellation against the repeated first shell
-
-每个趋心权的 primitive 除法壳与第一层重壳精确比较并消去共同旧指数和，全部相位和阶乘保留。[完整证明](results/R3987-one-primitive-division-shell-at-every-weight-approaching-the-origin-and-exact-cancellation-against-the-repeated-first-shell.md)。
-
 ### R3991：A Frobenius-normalized Coleman connection for the primitive division shells and exact unit deletion of the entire high-Frobenius remainder
 
 原除法壳有明确秩三 Coleman–Frobenius 实现；全开集原函数无一致收敛子列，真实旧平移及单位限制则完整恢复原测度，仍须原 Mellin 二阶。[完整证明](results/R3991-a-frobenius-normalized-coleman-connection-for-the-primitive-division-shells-and-exact-unit-deletion-of-the-entire-high-frobenius-remainder.md)。
@@ -81,3 +77,7 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 ### R3995：A nonzero transverse logarithm after actual study-unit deletion through the full native Mellin line and two independent shell depths
 
 经过真正单位删除的横向变形有非零超越导数，纵轴仍是完整原 Mellin 线；两深度的横导独立尚不迫纵轴中央项非零。[完整证明](results/R3995-a-nonzero-transverse-logarithm-after-actual-study-unit-deletion-through-the-full-native-mellin-line-and-two-independent-shell-depths.md)。
+
+### R3999：An exact universal spectral multiplier on the original Amice measure for the entire primitive-shell deformation
+
+完整 primitive 壳变形是同一原 Amice 测度乘一个真正解析谱权；单位上的 Ramanujan 读数与横向 log² 权均精确保留。[完整证明](results/R3999-an-exact-universal-spectral-multiplier-on-the-original-amice-measure-for-the-entire-primitive-shell-deformation.md)。

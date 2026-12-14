@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3999（An exact universal spectral multiplier on the original Amice measure for the entire primitive-shell deformation）**。完整 primitive 壳变形是同一原 Amice 测度乘一个真正解析谱权；单位上的 Ramanujan 读数与横向 log² 权均精确保留。[完整证明](results/R3999-an-exact-universal-spectral-multiplier-on-the-original-amice-measure-for-the-entire-primitive-shell-deformation.md)。
+
 - **R3995（A nonzero transverse logarithm after actual study-unit deletion through the full native Mellin line and two independent shell depths）**。经过真正单位删除的横向变形有非零超越导数，纵轴仍是完整原 Mellin 线；两深度的横导独立尚不迫纵轴中央项非零。[完整证明](results/R3995-a-nonzero-transverse-logarithm-after-actual-study-unit-deletion-through-the-full-native-mellin-line-and-two-independent-shell-depths.md)。
 
 - **R3538（A second weight-one product removes the Bernoulli term and all but two distinct inert primes from each summand of the original quadratic symbol）**。第二个真实权一源的零奇行消去原 Bernoulli 项及全部非双惰项；指定小标记为零后原二阶成为不同惰素分处两侧的完整有符号双线性和。[完整证明](results/R3538-a-second-weight-one-product-removes-the-bernoulli-term-and-all-but-two-distinct-inert-primes-from-the-original-quadratic-symbol.md)。
