@@ -275,3 +275,5 @@
 - 固定570真实Gram等权均值的运行49373554736完成：最大误差114.440→最低112.628→末143.222ppm，末焦触.99995；不把RMS下降称max改进。该固定均值有连续内禀K，已启动同g更密网谱球可行性步与独立max下降验收。
 - 2026-12-14 19:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_a_symmetric_tensor_spline_on_the_actual_middle_with_intrinsic_curvature_and_full_clock_audits.py)。以真实中姿环境张量修正承接原570中心的样值，固定圆整系数后比较五种平滑强度、整球真实K及三网全域时钟价。
 - 2026-12-14 19:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_a_lower_bound_for_the_full_continuous_convex_hull_from_fifteen_true_material_directions.py)。15个实际标签和方向对全部全时概率加权靶，用每条真实八次平方速曲线和有向递归核验。
+
+- 2026-12-14 19:46:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 另开原四十区间四个真物姿。让0、30、35姿和真实71中姿联动一次，之后锁中姿的真实诱导度量，换两档加密实际世界位置，分开价两曲率、一喷、位移、初径和轴半弦。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
