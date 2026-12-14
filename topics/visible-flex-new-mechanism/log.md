@@ -287,3 +287,5 @@
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_two_joined_quartics_and_seven_physical_variations_on_each_stressed_link.py` 将第2、7段各分两个四次段，联动七张真实内姿，同时钉住三截距。
 
 - B tested the three complete short complementary disks by free Cartesian shape updates and by a shared harmonic boundary clock, with held mesh and derivative checks. The true initial area and distance construction remains separate from these numerical spectra. [Actual positions and receipt](notes/R940-full-clamped-complement-fits-on-the-three-actual-spindle-boundary-traces.md).
+
+- 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_correct_the_last_two_focal_excesses_by_a_scaled_true_time_derivative_matrix.py` 在第1和7段恢复原生法场，调整真实压力行的权重，复核剩余两段。
