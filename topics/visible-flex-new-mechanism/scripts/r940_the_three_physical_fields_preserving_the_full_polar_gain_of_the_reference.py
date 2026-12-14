@@ -83,12 +83,13 @@ def seed(b,e,n,m):
     out[j,index]+=fac*a[:,None]*b[None,:]
   for i in range(2):
    put(base,i,r,c,-s*k,1)
-   put(mode,i,u,s*f,c*k*f+s*fp,1,.5 if i==0 else -.5)
-   put(mode,i,u,s*f,c*k*f+s*fp,3,.5)
+   put(mode,i,u,s*f,c*k*f+s*fp,1,.75 if i==0 else -.75)
+   put(mode,i,u,s*f,c*k*f+s*fp,3,.25)
   put(base,2,H-h-H*o,-s+H*v,-c*k+H*o,0)
   put(mode,2,w,c*f,-s*k*f+c*fp,2)
   g.base=base;g.linear=mode;g.radius=np.sqrt((r*r+(H-h)**2).max())
   g.polar=1+2*d+np.dot(freq,tail)
+  g.ref_r=r[:,None,None]
   g.height=H
   g.set_amplitude(0.)
  log("SEED",b=b,e=e,d=d,n=n,m=m,R=R,H=H,u=ut,w=wt)
@@ -173,7 +174,11 @@ class Grid:
   mark=np.sqrt(max(0.,min(B1.max(),B2.max())))
   pole=self.polar+x[-1]-self.height-2*(x[2*(self.m+1)*self.n:2*(self.m+1)*self.n+self.n].sum())
   anis=2*abs(self.eta+x[2*(self.m+1)*self.n+self.n:2*(self.m+1)*self.n+2*self.n].sum())
-  return dict(R=R,H=x[-1],mean=pole,anis=anis,mark=mark/(2*R),where=self.t[np.argmax(B1)],ppm=1.e6*err.max(),
+  G=L**2
+  P=np.sqrt((self.w@G)[:,None,:])
+  E=dot(v[1],v[1])-1;F=dot(v[1],v[2])/P;G=G/P**2-1
+  rho=np.max(.5*(np.abs(E+G)+np.hypot(E-G,2*F)))
+  return dict(direct=1.e6*rho,R=R,H=x[-1],mean=pole,anis=anis,mark=mark/(2*R),where=self.t[np.argmax(B1)],ppm=1.e6*err.max(),
               rms=1.e6*np.sqrt(np.mean(d*d+2*W*W)),focal=f.max()*R/5,
               support=J.min(),minL=(L[:,:,0]/np.sin(self.t)[:,None]).min(),
               peak=[self.t[u[0]],self.q[u[1]]],at=[self.t[p[0]],self.q[p[1]]])
@@ -188,8 +193,9 @@ class Grid:
   sh=np.sqrt(self.samples)
   reg=mu*sh*self.scale
   macro=self.diff(X)[0]-2*target*R
-  gauge=mu*12
-  parts=[(A-1),np.sqrt(2)*W,gauge*(L-(self.w@L)[:,None,:])/sint]
+  G=L**2
+  denom=self.ref_r
+  parts=[dot(T,T)-1,np.sqrt(2)*dot(T,Q)/denom,(G-(self.w@G)[:,None,:])/denom**2]
   rows=[]
   if full:
    M=self.M[...,:-1]
@@ -197,12 +203,9 @@ class Grid:
    dR=dot(X[:,i,j],dX[:,i,j])/R
    if pole:dR=np.r_[np.zeros(len(x)-1),1.]
    dL=dot(Q,dQ)/L
-   dLt=(dot(Q,dTQ)+dot(TQ,dQ)-Lt*dL)/L
-   ds=(dot(T,dQ)+dot(Q,dT)-s*dL)/L
-   dA=2*(dot(T,dT)-s*ds)
-   Z=dLt-dL*U
-   dW=self.I@(Z-L*((self.w@Z)/(self.w@L))[:,None,:])-ds
-   rows=[dA,np.sqrt(2)*dW,gauge*(dL-(self.w@dL)[:,None,:])/sint]
+   dG=2*L*dL
+   dF=dot(T,dQ)+dot(Q,dT)
+   rows=[2*dot(T,dT),np.sqrt(2)*dF/denom,(dG-(self.w@dG)[:,None,:])/denom**2]
    dmacro=self.diff(dX)-2*target*dR
   for sign,f in [(1,k),(-1,l)]:
    mask=sign*f[:,:,0]*R/5>.974
@@ -248,8 +251,8 @@ class Grid:
 
 def run(b,e,n,m):
  init,load=seed(b,e,n,m)
- g=Grid(n,m,n+max(3,n//3),m+max(4,m//2))
- check=Grid(n,m,3*n+1,4*m+1)
+ g=Grid(n,m,2*n,2*m+2)
+ check=Grid(n,m,3*n+1,4*m+3)
  load(g);load(check)
  u0=g.aim(e)
  log('AIM',gain=u0,t=g.t[g.line],x=g.axis[0],z=g.axis[1])
@@ -264,18 +267,18 @@ def run(b,e,n,m):
  log('CHECK',rel=np.linalg.norm(diff-J@test)/np.linalg.norm(diff),seed=check.calc(init))
  last=0;sec=np.zeros_like(x)
  sha=hashlib.sha256()
- for target in [.008,.02,.04,.065,.09,.115,.14,.165,.19,.215,.24,.265,.285,.302]:
+ for target in [.008,.02,.04,.065,.09,.115,.14,.17,.205,.24,.27,.302]:
   eta=target*2*g.radius/u0
   g.set_amplitude(eta);check.set_amplitude(eta)
   xprev=x
-  x=g.run(x+(target-last)*sec,init,target,1.e-5,.4,26)
-  x=g.run(x,init,target,2.e-8,.5,29)
+  x=g.run(x+(target-last)*sec,init,target,1.e-5,.32,18)
+  x=g.run(x,init,target,2.e-7,.35,20)
   delta=(x-xprev)/(target-last)
   sec=.85*delta+.15*sec
   last=target
   coarse=g.calc(x);fine=check.calc(x)
   sha.update(x.astype('<f8').tobytes())
-  log('STEP',goal=target,fit=coarse['ppm'],fitfocus=coarse['focal'],time=time.monotonic()-start,**fine)
+  log('STEP',goal=target,work_direct=coarse['direct'],fit=coarse['ppm'],fitfocus=coarse['focal'],time=time.monotonic()-start,**fine)
   if fine['support']<-.1 or fine['minL']<.025 or fine['focal']>10:break
  log('DONE',digest=sha.hexdigest(),time=time.monotonic()-start)
 if __name__=="__main__":

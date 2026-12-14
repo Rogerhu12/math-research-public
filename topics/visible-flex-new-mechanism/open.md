@@ -27,7 +27,7 @@
 
 ## C exact jet extension
 
-[整帽镜序](results/R940-a-one-sign-mixed-curvature-forces-the-mirror-order-on-the-entire-positive-cap.md)排除指定扩腰极盘。 [整球外在径高](notes/R940-recovering-the-entire-material-clock-from-physical-parallels.md)平腰、交替高、离腰及无镜续幅均焦谱未过。三半转对照材幅约.302D、焦1.108、谱80130 ppm。续调整球。
+[第七真管窗精确共振](results/R940-an-exact-alternating-resonance-in-the-seventh-rolling-window-with-polar-gain-above-12647.md)。D≤2.076、管≥.272，双镜一阶增益>2.5294、极价2。[整球物形](notes/R940-recovering-the-entire-material-clock-from-physical-parallels.md)平腰及交替高整球试算未达，改解直接材角三坐标。
 
 [真双反弯桥全时厚闭球](results/R940-an-inverse-geodesic-gives-two-moving-metric-bridges-on-the-complete-thick-two-turn-sphere.md)。反设横测地角和弯率，过两段各.646弧度的真桥、镜桥与整腰共g，D初<9.562、整时管>.99、材>3.156，旧交口所有初路>7.4，§6 壁至桥初路<1.254末弦>1.330，余四盘必须改初物。
 

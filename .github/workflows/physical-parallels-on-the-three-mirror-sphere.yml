@@ -32,13 +32,13 @@ jobs:
       - name: Retain the nonpolynomial reference and pole-normalized first variation in all Cartesian solves
         run: |
           cd topics/visible-flex-new-mechanism
-          python scripts/r940_the_three_physical_fields_preserving_the_full_polar_gain_of_the_reference.py 7 .99747 16 10 &
+          python scripts/r940_the_three_physical_fields_preserving_the_full_polar_gain_of_the_reference.py 7 .99747 24 7 &
           one=$!
-          python scripts/r940_the_three_physical_fields_preserving_the_full_polar_gain_of_the_reference.py 3 .92767 16 10 &
+          python scripts/r940_the_three_physical_fields_preserving_the_full_polar_gain_of_the_reference.py 3 .92767 24 7 &
           two=$!
-          python scripts/r940_the_three_physical_fields_preserving_the_full_polar_gain_of_the_reference.py 2 .89239 15 9 &
+          python scripts/r940_the_three_physical_fields_preserving_the_full_polar_gain_of_the_reference.py 2 .89239 18 8 &
           three=$!
-          python scripts/r940_the_three_physical_fields_preserving_the_full_polar_gain_of_the_reference.py 8 .9503 15 9 &
+          python scripts/r940_the_three_physical_fields_preserving_the_full_polar_gain_of_the_reference.py 8 .9503 18 8 &
           four=$!
           wait "$one"
           wait "$two"

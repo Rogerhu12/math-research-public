@@ -206,3 +206,4 @@
 - 2026-12-14 04:38:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [全局消去两极和生成坐标约束](results/R940-an-exact-global-polar-parametrization-with-free-height-two-unequal-pole-tensors-and-no-unresolved-differential-constraints.md)。全角矩校正系数固定 3/4，坡度、原始经角、竖向函数和两极非脐比各自自由。Poisson 极迹直接给 C² 真闭球浸入，未要求预置整盘。 续整纬位置与真实主率。
 
 - 2026-12-14 04:40:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。加 .github/workflows/projected-normal-longitude-entire-sphere.yml，零纬圈拼接未知量，用全局投影及 Poisson 极迹直接计算整球实物、两 Gram 和真实曲率。
+- 2026-12-14 04:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 C。改 .github/workflows/physical-parallels-on-the-three-mirror-sphere.yml，保留两模全位移并在两倍网格上联解直接材料三坐标。
