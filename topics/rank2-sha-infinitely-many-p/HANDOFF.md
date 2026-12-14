@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：3bdf7f85b3bb4a5476d6e02b38ccf1de3a5d719e
+最近读过的提交：e2a27da46bf70d31ac6149de45b0ff581c8a0142
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -36,10 +36,6 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 
 ## 新增数学结论
 
-### R3814：Short simultaneous split Hecke generators bound the true Fermat discriminants and force a large real coefficient field in each clean block
-
-用范数≤p²/4的不同原始CM整数角在模p²互异、而验零角仅p+1个Teich点，证明两旧立方色同时非平凡的 ℓ≤(logp)^(2+ε) 中几乎全部有同一非零原残余对数。每个 clean A 因而由这些单个实际 Tℓ 生成，different 精确为2Tℓ−Tr(Tℓ)，判别式估值等于两同U根真特征值差的两倍；范数给 O_q,ε(p² loglogp/logp) 上界，且至少一个真全局实系数域次数≥logp/((2+ε)loglogp+log4)。另对每个实际系统、无需clean，定义全部p位按 f·h 计的真实Artin同余范数权ρ；短系数完全匹配后，两种split旧色的最坏卷积损失分别−8/−3，均值下界1−(7/3)logθ。对真实 BC_K(g)⊗ν 的p²导子用MV次凸，得ρ<(1−δ)e^(−3/7)<2/3，排除实域Q及p惰的实二次域。未把系数域大或整序判别式上界当作原Rankin向量指数上界。[完整证明](results/R3814-short-simultaneous-split-hecke-generators-bound-the-true-fermat-discriminants-and-force-a-large-real-coefficient-field-in-each-clean-block.md)。
-
 ### R4476：The actual divided Fermat Rankin numerator is an integral Frobenius norm in the complete Steinberg order
 
 在原完整 old theta 壳内计算27→3正规化迹：Fourier截为1+pNt≡0 mod9，支撑a,b∈δ⁻¹O₃，两邻顶点各质量1/9且全局共轭同值；q处真差e_C,s−e_B,s为所选有限主系中的一线投影。两处固定整矩阵单位移到最小型，不除p。结晶M经真实裸Hecke与U动作自由秩一于T_O；区分线性相对U的标架置换与每纤维内部半线性Φ，由共同Hodge像得J=U⁻¹Φ整同构。质量-cup配对完整实现原Fourier格，给 eH#=U z·ι(σz)L，所有吸入L的因子皆单位。若A=Zp[x]、x²=d∈pZp、z=a₀+a₁x+U(b₀+b₁x)，既知pUS整除迫a₀∈pO及b₀σa₁=a₁σb₀ modp；原首允许商在最大剩余域精确为(d/p)Norm(a₁)+Norm(b₀)。vd=1且−d/p非平方时，它非零当且仅当a₁,b₀不同时零。尚未证明这些实际坐标或判别式条件在无穷p满足。[完整证明](results/R4476-the-actual-divided-fermat-rankin-numerator-is-an-integral-frobenius-norm-in-the-complete-steinberg-order.md)。
@@ -47,3 +43,7 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 ### R4627：A bounded total exterior height per unit of the original Fermat Hecke multiplier
 
 对任一预先固定的原 marked 行 V_q 构造有限真整数权 c_m，支撑m≤YlogY且避固定M，实际 native multiplier Σc_m a_m(f₀) 精确为3^h≈Y²，整个约分外高度 h(∏V_q(m)^c_m)≤C_(V,M)3^h。先把全部外位符号一次并入真valuation theta，得统一 XlogX‖c‖₂ 界；热权配对严格保 y⁻²/(L√n)，完整上三角Hecke恒等将长扩张搬到固定水平。原三重积全零消Haar项，固定空间的素Hecke二矩与有效闭horocycle估计控制全部主项，较高素幂及非主行绝对可和。取整、截尾及m=1整矫正均为o(Y²)，只用3幂归一，在全部好 marked 处不损精度。每个固定外位归一估值趋零，全部剩余质量紧于s≈Y的尺度；小s≤ηY尾为O(η^δ)，大s≥CY为指数尾。常数仍依固定标记深度；未声称未除的整数有界高度或主目标完成。[完整证明](results/R4627-a-bounded-total-exterior-height-per-unit-of-the-original-fermat-hecke-multiplier.md)。
+
+### R3818：The true Fermat Steinberg spectral measure, its nearly linear central support, and the denominator outside the marked primes
+
+在原3、q紧测试上用复Hamilton正定形式证明两Steinberg根的实际谱系数h_g均非负且各有固定正质量。两退化映射的高度尾给原H正规化Petersson能量O_q(logp/p)，非二面体伴随下界给Σh_g²≪log²p/p，因此每根至少≫p/log²p个真实中心Rankin值非零。全部短good-index矩恰为固定Chebyshev Poisson乘积律；正多项式局部化在任意固定s个Artin全裂素数处给≫p/log^(6s+2)p个真非零系统落于A/log²p≤2−aℓ/ℓ≤B/log²p，并迫实系数域次数≫loglogp。完整实Galois轨道AM–GM给精确分母范数下界；clean整序真余不同(4xU)⁻¹结合R4476给指定原p位v(h_g)=v((zz†)_g)−v(d)/2≥1−v(d)/2，所有指定实p位总次数≤2，故其余分母必须在这些位以外承担。未将大复支持或完整轨道范数误作指定Artin位非零。[完整证明](results/R3818-the-true-fermat-steinberg-spectral-measure-its-nearly-linear-central-support-and-the-denominator-outside-the-marked-primes.md)。
