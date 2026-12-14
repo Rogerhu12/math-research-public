@@ -1,4 +1,4 @@
-name: Test a reflected nonuniform waist grid over the complete B36 motion
+name: Resolve every active radial cubic at the B36 waist
 on:
   push:
     branches: [larger-6b811939-physical-1049]
@@ -1117,6 +1117,7 @@ jobs:
                       z[:,-3]+=sgn*s[:,-1]
                       return z if sgn==1 else z[:,1:-1]
                   return r,[[angle(k,sgn) for k in range(2)] for sgn in (1,-1)]
+              guards=np.unique(np.r_[xx[:37],(xx[:36]+xx[1:37])*.5,.04707692307692307,.02951120192307692])
               def grid(nx,nq,off,held):
                   global peak,new_grid
                   x=np.unique(np.r_[0.,(np.arange(nx)+off)*X/nx,1.4032653837426687,X,(np.arange(78)+off)*.15/78])
@@ -1126,7 +1127,7 @@ jobs:
                       x=np.unique(np.r_[x,(np.arange(208)+off)*.242/208])
                   if not held:
                       qv=np.unique(np.r_[qv,.805109627442636,.8853582688396384,.1727167049018113,.36790985457725717+.0008*np.arange(-7,8),.838264472559906,.5893404644885837,.757351181615071,1.5549939440756102,.9877255591204444,.8357319413473544,1.143079492588006,.9874712692410041,1.3425407092044697,.7578842149981746])
-                      x=np.unique(np.r_[x,xdeep,.022715384615384613,.022969536292948563,.003818461814002536,.0013437229437229439,.9278862431080427,1.8148311495673675+.000431*np.arange(-8,9), (np.arange(610)+.236)*.276/610, .00125,.044645,.047145,.04175824,.063295,.023688461538461537,.2184958152958153,.0717653846153846,.06703461538461537,.09010654490106546])
+                      x=np.unique(np.r_[x,guards,xdeep,.022715384615384613,.022969536292948563,.003818461814002536,.0013437229437229439,.9278862431080427,1.8148311495673675+.000431*np.arange(-8,9), (np.arange(610)+.236)*.276/610, .00125,.044645,.047145,.04175824,.063295,.023688461538461537,.2184958152958153,.0717653846153846,.06703461538461537,.09010654490106546])
                   if held:
                       x=np.unique(np.r_[x,xnew,xk,xdeep])
                       y=np.unique(np.r_[y,ynew/geom.R,yk/geom.R,ydeep/geom.R])
@@ -1205,7 +1206,8 @@ jobs:
                   ncol=np.arange(oldfield.shape[2])
                   A0=np.cos(qv[:,None]*2*ncol);A1=np.sin(qv[:,None]*2*ncol)
                   az=[[A0,-2*ncol*A1],[A1,2*ncol*A0]]
-                  xp=np.r_[0.,(np.arange(nx)+off)*X/nx,X]
+                  xp=np.unique(np.r_[0.,(np.arange(nx)+off)*X/nx,X,guards])
+                  assert np.diff(xp[xp<=.187]).max()<.0036
                   qp=np.r_[0.,(np.arange(nq)[::2]+off)/nq,1.]*np.pi/2
                   keep=np.isin(x,xp)[:,None]&np.isin(qv,qp)[None,:]
                   assert keep.sum()==len(xp)*len(qp)
@@ -1236,7 +1238,7 @@ jobs:
                   mass=np.tile(.032+(w/w.max())**6,3)
                   B=A.T.multiply(mass[None,:]).tocsr()
                   H=B@A
-                  pen=H.diagonal()*1.e-10+1.e-10
+                  pen=H.diagonal()*1.e-8+1.e-7
                   if mixed:pen[-(mr-1)*(mq+1):]+=.030
                   # All displacement components at a common radial index occupy one block.
                   # On every nonzero product the support radii differ by at most three.
@@ -1262,7 +1264,7 @@ jobs:
                       return ans[ordering]
                   def predict(V):return (U@(A@V).T).reshape(R.shape)
                   saved=[];D=R.copy();lag=0.
-                  for stage,tau in enumerate((.401,.398,.396,.394)):
+                  for stage,tau in enumerate((.401,.398,.395,.392)):
                       best=np.inf
                       for k in range(76):
                           V=project(R-D+lag)
@@ -1330,7 +1332,11 @@ jobs:
                   for u,ff in zip(times,arm(times)):
                       E,K=state(u,True)
                       R=E[:len(x)]
-                      baseline=max(baseline,float(cost(R).max()))
+                      cw=cost(R)
+                      if cw.max()>baseline:
+                          where=np.unravel_index(cw.argmax(),cw.shape)
+                          baseline=float(cw[where])
+                          print('RAW_WITNESS',off,u,x[where[0]],qv[where[1]],baseline,flush=True)
                       disk=max(disk,float(cost(E[len(x):]).max()))
                       base=fields@ff
                       row=[]
@@ -1354,7 +1360,7 @@ jobs:
                       print('NORMAL_HELD',off,i,recipes[i],row,max(z[i][4] for z in raw),max(z[i][5] for z in raw),vmax[i].tolist(),mem(),flush=True)
                   return [off,table,vmax.tolist(),raw]
               rep=[]
-              for spec in [(712,472,.365,47),(837,522,.858,61)]:
+              for spec in [(712,472,.365,47),(857,529,.797,62)]:
                   rep.append(audit(*spec))
                   gc.collect()
                   path=Path('coupled-report.json')
@@ -1381,7 +1387,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: b-waist-regions-r3799
+          name: b-waist-regions-r3843
           path: |
             coupled-state.npz
             coupled-report.json
