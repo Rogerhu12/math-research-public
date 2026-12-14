@@ -301,3 +301,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 16:23:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 旧同g误差6.59728e−12峰迁至细化边缘；将所有剩余径向段精确二分到≤.002，M30与极12项不变。先沿全部实际角点收缩四个实位置导数矩，再和径向样条组装同一JᵀJ；缓存原线性化矩以加速重复右端，启动前直接矩阵等价检查仍强制。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 16:23:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。定靶定材图三钟真实位置修正，独网峰由78.269降至74.348且35焦余由−401升至86.88 ppm。续嵌套加密和全时。
+
+- 2026-12-14 16:25:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。D174同靶与各材坐标不变，保原修正，叠720×480三分量物理场，用八网训练并复测四网。更新角投影工流。

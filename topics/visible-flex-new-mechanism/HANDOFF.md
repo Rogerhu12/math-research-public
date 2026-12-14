@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：8351da1d0e078207093a095e37fe90691f3e0c3c。
+最近已读公开根与本题 README 的提交：241e82fccc1beee82162a0ba1b5e3c50fbdf2734。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -33,6 +33,6 @@
 
 [整球分级](results/R940-lower-material-errors-on-every-pair-of-the-142-link-motion-by-opening-the-exterior-regions.md)。外部8片96对追加63条真实位置记录，同一光滑靶全时全域严格75.5 ppm，12173对过75.25。初径<2.9864602、管≥.298749、同刻材>.30018D且像正。
 
-[全时实物与定靶索引](notes/R940-index-of-physical-changes-on-the-142-links-and-the-fixed-target.md)。续[内外453对联修](scripts/r940_reopen_every_high_full_time_label_on_the_entire_sphere_with_sparse_cartesian_jet_corrections.py)和[143结全定靶](scripts/r940_all_one_hundred_forty_three_calibrated_physical_knots_and_one_continuous_octant_target.py)。同一对称靶[实测](notes/R940-physical-height-solves-and-independent-retests-on-the-same-hermite-comparison.md)三次中点达73.143、系数76.433，首、30、35钟真位置修正四张独网峰74.348、35钟焦余86.88 ppm。全域1 ppm与固定靶加密未过。
+[全时实物与定靶索引](notes/R940-index-of-physical-changes-on-the-142-links-and-the-fixed-target.md)。续[内外453对联修](scripts/r940_reopen_every_high_full_time_label_on_the_entire_sphere_with_sparse_cartesian_jet_corrections.py)和[143结全定靶](scripts/r940_all_one_hundred_forty_three_calibrated_physical_knots_and_one_continuous_octant_target.py)。同一对称靶[实测](notes/R940-physical-height-solves-and-independent-retests-on-the-same-hermite-comparison.md)三次中点达73.143、系数76.433，首、30、35钟真位置修正四张独网峰74.348、35钟焦余86.88 ppm。续[双加密](scripts/r940_double_both_cartesian_resolutions_at_the_fixed_poses_and_retest_the_unmoved_material_charts.py)。全域1 ppm与固定靶加密未过。
 
 [小尺度双向压缩](results/R940-a-positive-floor-with-geometric-slack-forces-full-planar-lower-similarities-at-every-selected-scale.md)。去三镜定中球正底若几何余量统一，则各选定尺度必见原姿全平面最小相似，局部一致且导数强L²收敛。随机条带线平均无需形算子连续模。
