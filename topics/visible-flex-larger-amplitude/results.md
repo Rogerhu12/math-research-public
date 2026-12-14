@@ -239,3 +239,5 @@
 - [R3365](results/R3365-an-accurate-interval-through-the-tenth-sextic.md) 局部肩部与盘部场令第十弧全域<.01 ppb，准确区间半距降>.09541016；第十一弧<.125、接合<.66。
 
 - [R3437](results/R3437-three-accurate-arcs-and-the-central-radial-correction.md) 中央实际径向修正与三条准确弧兼容，统一R2698度量，准确弧合计半距降>.10881031，保R3397整程真降。
+
+- [R3441](results/R3441-an-accurate-prefix-of-the-eleventh-sextic.md) 实际x^6肩部修正使第十一弧前5/16闭段<.01 ppb，三条准确弧合计半距降>.10895902；余弧<.121，接合<.66。
