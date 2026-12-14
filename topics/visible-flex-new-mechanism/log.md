@@ -61,3 +61,5 @@
 
 - 2026-12-14 21:08:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 D C 指出三镜校准角 Taylor 余系数可能依角，原算法未显式外包奇次。已改按每次系数半径全付，以同一实物全部 1136 段重检。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
 - 2026-12-14 21:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_full_link_backtracking_on_the_coupled_physical_position_updates_with_a_realized_target.py)。固定同一真H上一次全链17个联动控制无整步改善。这次在每一分数回退上用全时八次谱重新分离，拒绝的整步仍保留其真实接触行。
+
+- 2026-12-14 21:09:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 固定新真靶，逐步用两张网全部3310万余位置判断放行，见新峰即加入下一次解。独立复查6×480×3与7×600×4。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。

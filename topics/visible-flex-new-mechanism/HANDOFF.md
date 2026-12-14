@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：c0ecff23a7e74b33b46c2c5f30b035f16637bb01。
+最近已读公开根与本题 README 的提交：de550cb229d01fb68f7095edb8b37ee65ee794ea。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -46,7 +46,7 @@
 
 [整球分级](results/R940-lower-material-errors-on-every-pair-of-the-142-link-motion-by-opening-the-exterior-regions.md)。12240对、142链接共一光滑靶严格74.75 ppm，全时管≥.299、初径<2.98646055、同刻材>.30018285D且像正。可并用新中姿；[首姿真六喷](scripts/r940_the_initial_physical_displacement_and_both_angular_halves_after_all_74_75_ppm_updates.py)档16809571508。
 
-[真实中姿换靶](results/R940-a-physical-change-of-the-middle-turn-with-a-full-bridge-under-0-128-ppm.md)。改位<.595微量、桥<.127058 ppm，消短正弧门。取末钟1/128真过渡，保74.75及管.299；另原40区换后整族对固定新真靶<120.127074 ppm、管.298749。[全钟定靶实位](notes/R940-the-actual-142-link-position-solves-on-the-fixed-repaired-middle.md)仅选足下降，复网175.59 ppm，弃。
+[真实中姿换靶](results/R940-a-physical-change-of-the-middle-turn-with-a-full-bridge-under-0-128-ppm.md)。改位<.595微量、桥<.127058 ppm，消短正弧门。取末钟1/128真过渡，保74.75及管.299；另原40区换后整族对固定新真靶<120.127074 ppm、管.298749。[全钟定靶实位](notes/R940-the-actual-142-link-position-solves-on-the-fixed-repaired-middle.md)仅选足下降，复网175.59 ppm，弃。续[全网回溯](scripts/r940_full_backtracking_over_every_material_site_of_the_repaired_middle_sphere_at_all_guard_clocks.py)。
 
 [镜弧精确双弦门](results/R940-an-exact-two-chord-test-on-mirror-curves-at-one-fixed-induced-metric.md)。原40区及四姿修正的真71靶，若保镜、锚短正弧转向、管≥.298645且谱趋零，则yz三标最大改量在30姿>.000292、35姿>.000278。未排有限1 ppm或换靶。
 
