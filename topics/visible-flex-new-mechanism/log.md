@@ -428,3 +428,5 @@
 - 2026-12-14 07:29:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 精确Gauss一参数支把幅.03实误差从40.22降至4.06ppm，余峰已移至54频以上；a,m扩至72频并加32嵌套径向结点，采用不同的81/129角网独检。仍仅负曲带一个g系数自由并继续预定宏幅序列，不将调g误差下降记为固定输入收敛。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 07:30:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 将共靶消元为二维半平面，用两姿同向或四方向均值对偶核对142实运动，兼测真中更新前后。
+
+- 2026-12-14 07:32:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。49235781933 的检出脚本集合含同一位置更新早版，改指向它的相同 prepare、update 入口后重跑自由靶。

@@ -3,7 +3,7 @@ computes each two-dimensional center without fixing a reference pose
 as target. Print an independent crossing-chord lower test for each
 selected worst cell. Numerical values only.
 """
-from r940_full_motion_compact_physical_columns_with_free_initial_vertex import (
+from r940_adaptive_small_support_columns_at_the_actual_cartesian_gram_gradients import (
  np,sys,time,start,json,hashlib,Path,report,Files,Domain,
  memory,prepare,update,err,whiten,create,linprog)
 from r940_exact_quadratic_updates_for_the_fixed_middle_of_the_actual_motion import Cart
