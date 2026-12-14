@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：7a20f316daebf97273e09a6f2b84db68521b9d51
+最近读过的提交：9e4a72662b8068c7c4f78ad29c63d89bdbb4ca18
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -34,10 +34,6 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 ## 新增数学结论
 
-### R3758：The divided native CM diagonal on a single pair of ordinary weight-two blocks from independent marked points with the inverse Weil character
-
-在真实非零p点覆上证0→Sym^(p−2)V*→Fun_−1(V−0)→V→0；固定weight3及边界Hecke筛消末项，原Artin块与marked权2整cohom的模p同构，good T_p正好对应marked U_p。两点独立的真GKS对角按Weil值a加权ΣTeich(a)^−1 z_a，逆Teich Galois扭后经res/cor/(p−1)下降，剩余Tate twist与(2,p,p)一致；没有除full-frame的p阶。BLZ在weight p排非ordinary包，两个真实ordinary残余根±λ可整投影。原tame Gauss自扭连同R3754本原单位回送给P_XJ_X=j_XP_X并交换两根，两支均满射原高CM image格；低位两高hol与f反标使P J_fJ_g=P J_fJ_h=−P。故对任意单根对(s,t)，严格映射恒等P=P e_s e_t(1−J_fJ_g)(1−J_fJ_h)，用四个真tame平移的权二循环保住原指定p除全局类。保留整块所有重数，未偷选单个特征零新形式，未比较两个整log或证明原非零。[完整证明](results/R3758-the-divided-native-cm-diagonal-on-a-single-pair-of-ordinary-weight-two-blocks-from-independent-marked-points-with-the-inverse-weil-character.md)。
-
 ### R4579：A Deuring polynomial clears the actual inert Fermat logarithms with a uniform bound on every external denominator
 
 直接在原固定源上加固定full level2，保三旧退化合成的第二类测试；用D_m(t)=Σbinom(m,i)²t^i、m=(p−1)/2的真SS根及固定尖点unit，把所有移动极放进仅在一个固定cusp有极的V。固定Laurent模基给有理整投影Π_U，U=O_q(p²H)，α_H=Π_U(V^kα)/V^k从原前O_q(p²H)项读λ，精度H−O_q(log_pH+1)。Legendre Wronskian及t=1独立超几何解证明lcm(1,…,2m)^3/D′_m(r)在全部根全有限位整；Taylor零阶的v₀,v⁻¹整于整个有限t线，不随U另付端点分母。真全部留数系数共分母logD≪_q p²H，p指数至多log_p(O_q(pH))，大于max(C_q,p)的素只来自primitive积分lcm。Legendre实根、Markov及固定圆最大值控制所有复嵌入，清分母后的原K¹乘积Θ满足pδL=logΘ/D、log(2+hΘ)≪_q p²H；h为对数高度，未冒称h本身多项式。外支持只有≤O_q(p²H)的split素，完整预算仍容许原导为零。[完整证明](results/R4579-a-deuring-polynomial-clears-the-actual-inert-fermat-logarithms-with-a-uniform-bound-on-every-external-denominator.md)。
@@ -45,3 +41,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R4440：A fixed seven-division marking selects both Lang traces of the original inert Fermat digit on a reduced return scheme supported only at the study prime
 
 固定F=K(E[7])和单CM槽非零T，以φ*ω=ω、φ(T)=T−cT在degree(p+1)端同态scheme选真返回。普通处End=O_K保7槽故无解；超奇处ψ=φ−1及其dual微分皆0，s同时除degψ与trψ，迫s|p。研究p处范数界degψ<2p给ψ=−uFr，六单位在另一7槽全单传递，每个旧域位恰一个已定义于其剩余域的点。任意Artin厚化上ψ∨ψ=[p]且dψ=0迫p=0，Hom刚性再消全部幂零，故整个返回scheme严格Spec(O_F/p)。对原R4571真G的两核迹差L(u)，G([w]P)=w²G(P)给L(u)=uL(1)。固定d=x(T)/y(T)满足d⁶∈K、u=dbar/d^p，故所有p上位的迹差/(d dbar)都等于K/p上原首位L(1)/(d⁶)^((p+1)/6)，乘子单位。无外素、无p²厚化，但算术degree仅[F:Q]logp；未给移动核全域多重p预算或两原trace无穷非零。[完整证明](results/R4440-a-fixed-seven-division-marking-selects-both-lang-traces-of-the-original-inert-fermat-digit-on-a-reduced-return-scheme-supported-only-at-the-study-prime.md)。
+
+### R3762：One non-CM ordinary weight-two newform and its trace-free adjoint carry both divided native Fermat diagonals
+
+原primitive高CM的Sym商比较逐个真U_ℓ亦相容，完整T′含所有p外坏Hecke标签；Wiese的二次ordinary代数及非scalar Frobenius multiplicity-one使每根完整余体cohom恰二维。任取该根实际特征零权2lift，其真整image格的模最大理想商与原P_X都是同一二维商的同构，故不需假设congruence ideal单位。原C与barC^c由同一个new level3qp形式u及固定A^−1、ε_K扭实现全部根对和两种native标。其p-neb=ω̃^−1，tame两素的真principal-series换位保持primitive导子与坏Euler根；projective S3强制若CM则诱导域K，惰p不ordinary，故u确为非CM。真实Weil权GKS的总Tate、finite descent与det逐项抵消后落V_pE0⊕V_pE0⊗ad⁰H_u；Nekovář–Nizioł的几何deRham性只用于固定good E0分量，H_g=H_f及Kato使该分量整为零。两原指定除p类因此由同一特征零非CM伴随动机中的真几何类读取；未比较移动周期或推出原非零。[完整证明](results/R3762-one-non-cm-ordinary-weight-two-newform-and-its-trace-free-adjoint-carry-both-divided-native-fermat-diagonals.md)。
