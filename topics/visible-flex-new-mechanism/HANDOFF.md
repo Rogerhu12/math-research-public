@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：c1afae20e4c32cb7eb4f8128f19bd1b3e23580df。
+最近已读公开根与本题 README 的提交：dbecb1940594bc2346c848bc3819bcc6c894c6c3。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -31,7 +31,7 @@
 
 ## D cap　整闭球实位移
 
-[实方向联压后的同一整球](results/R940-simultaneous-physical-corrections-from-the-matched-material-directions-on-the-sixteen-region-sphere.md)。改两端且联动逐结二喷。整球同一靶仍过75.75 ppm，改形679对中504对过75.5。55、97、110共172对仅(60,76)需75.6。
+[实方向联压后的同一整球](results/R940-simultaneous-physical-corrections-from-the-matched-material-directions-on-the-sixteen-region-sphere.md)。改两端且联动逐结二喷。整球同一靶仍过75.75 ppm，十六区679对全时过75.6，其中672对过75.5。
 
 [全时实物与定靶索引](notes/R940-index-of-physical-changes-on-the-142-links-and-the-fixed-target.md)。保七改首末的最优全时价在76.0248496与76.1 ppm之间。C改端已75.75。续[三条接边实价](scripts/r940_the_material_price_at_the_endpoint_lines_of_the_55_and_66_regions.py)。续[三端区联价](scripts/r940_accumulate_the_true_directional_prices_with_independent_radial_jets_on_the_three_endpoint_fields.py)及[跨61线](scripts/r940_recover_joined_angular_and_meridian_jets_across_the_previous_55_66_boundary.py)、[五区补正](scripts/r940_apply_the_paired_pressure_jets_to_all_five_remaining_interior_supports.py)。续[原物70至75.75分级](scripts/r940_lower_the_material_ceiling_on_all_12240_paired_exterior_cells_before_knot_recovery.py)。
 

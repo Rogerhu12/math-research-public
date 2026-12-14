@@ -1,6 +1,6 @@
 # Simultaneous physical corrections from the matched material directions on the sixteen-region sphere
 
-**Proved by interval verification.** On the [sixteen-region sphere with the two single-cell corrections](./R940-sixteen-disjoint-physical-fields-on-the-entire-thick-motion.md), new position controls on disjoint supports preserve the global strict 75.75 ppm comparison and give **strictly below 75.5 ppm** over the full time interval on 171 of the 172 closed pairs at $55,97,110$. The remaining pair passes 75.6 ppm. In particular one of the new support tests includes the [old endpoint obstruction at 97](./R940-a-two-endpoint-bound-at-76-0248496-ppm-and-a-physical-update-below-it-on-the-entire-support.md). Its two differentials are allowed to change here. This is a local strengthening with a simultaneous global comparison, without claiming a global 75.5 ppm bound or fixed-metric convergence.
+**Proved by interval verification.** On the [sixteen-region sphere with the two single-cell corrections](./R940-sixteen-disjoint-physical-fields-on-the-entire-thick-motion.md), new position controls on disjoint supports preserve the global strict 75.75 ppm comparison and give **strictly below 75.5 ppm** over the full time interval on 672 of the 679 changed closed pairs. The remaining seven pass 75.6 ppm. In particular one of the new support tests includes the [old endpoint obstruction at 97](./R940-a-two-endpoint-bound-at-76-0248496-ppm-and-a-physical-update-below-it-on-the-entire-support.md). Its two differentials are allowed to change here. This is a local strengthening with a simultaneous global comparison, without claiming a global 75.5 ppm bound or fixed-metric convergence.
 
 The new family is continuous in spatial $C^2$ with $D_0<2.9864602$ and reach at least $.298749$ over every time link. The same physical time realizes $\delta_{\rm mat}>.30018D_0$ and $\delta_{\rm E}>0$.
 
@@ -67,6 +67,48 @@ Also use the same source and workflow in the same run with center 55. Keep its a
 The sampled peak before the fit was 75.75681 ppm to within .00002, and the best of the fourteen sampled iterates had 75.53046 ppm to within .00002. The independent full comparison checks gave counts $34,13,6,18,1$ at $75,75.25,75.4,75.5,75.6$ ppm respectively. In particular the only pair without the 75.5 ppm certificate in this rectangle is $(60,76)$, touching the edge $x=61$.
 
 For the three updates together use the 75.5 ppm comparison on the 171 successful pairs and the 75.6 ppm comparison on the remaining pair. Keep the [313 complete pairs in the eight further regions](../notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md#sixteen-disjoint-changes-and-a-three-cell-angular-quintic) already passing 75.5 ppm and the [20 across the middle angle](../notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md#an-angular-field-crossing-the-middle-label-and-a-second-exterior-correction) at the same threshold. Thus one may impose the stronger strict bound on at least 504 of the 679 altered pairs.
+
+
+## Full coverage of the sixteen changed regions at 75.6 ppm
+
+Apply the same pressure update and strict checks to the five further supports in the following table. For $36,65,73,60$ start from the [four old two-field inputs](../notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md), archive 16750356960 SHA-256 2b6278e25f37f8df6c66e3980d7b0e03f14724c56e5905ea8360b0ea3674e09d. Their first two fields are precisely the first two in the eight-product description. Pad the remaining six coefficients by zero. For 66 start from its [eight-product input](../notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md#sixteen-disjoint-changes-and-a-three-cell-angular-quintic) in archive 16759181838 SHA-256 686bb32ccf54326be44fda9f1c12a33c01dce483873cd9b1d0fe81b4a1f61436. The unchanged support parameters $(c,w,l,a,b,r,v_*)$ are as follows.
+
+| Center | Width parameter | Four meridian indices | $v_*$ |
+|---:|---:|---|---|
+| 36 | 2 | 53, 55, 56, 58 | .1549625 |
+| 65 | 2 | 56, 58, 59, 61 | .17225 |
+| 73 | 2 | 64, 66, 67, 69 | .21202 |
+| 60 | 2 | 40, 42, 44, 46 | .097 |
+| 66 | 3 | 74, 76, 77, 79 | $(v_{76}+v_{77})/2$ |
+
+The additional tables use the same support convention, order, scale $10^{-12}$ and affine interpolation as above. Only center 36 required a nonempty new table to obtain the following bounds. The column of record counts measures the **additional** tables only. Zero records mean that the archived physical field was retained and retested at the new thresholds.
+
+[Source](../scripts/r940_apply_the_paired_pressure_jets_to_all_five_remaining_interior_supports.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/72fdd71b9875fa4dcb310a28fc1c5c4111578c4e/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 72fdd71b9875fa4dcb310a28fc1c5c4111578c4e, [run 49308687186](https://github.com/Rogerhu12/math-research-public/actions/runs/49308687186), selection threshold 75.19 ppm. In the table an endpoint bound of zero denotes no change from the original 72-row movie at the endpoints in that region.
+
+| Center | Job | Records | Pairs | Strict ppm | Angular boxes | Geometry leaves | Endpoint bound |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 36 | 151720029650 | 14 | 40 | 75.4 | 96 | 15140 | 5.25e-10 |
+| 65 | 151720029650 | 0 | 40 | 75 | 72 | 9223 | 0 |
+| 73 | 151720029650 | 0 | 40 | 75.25 | 78 | 5680 | 0 |
+| 60 | 151720030409 | 0 | 48 | 75 | 94 | 14696 | 0 |
+| 66 | 151720030409 | 0 | 50 | 75.6 | 103 | 7860 | 3.047e-9 |
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16763386100 | 9a3d197c26d3da808b9fb1fe3b6fde0ec4c2d9c5d8833621cbd15f0ec1fda396 |
+| strain-vertices-36.json | 84fd4d38e0178ff4d5b8b856486fc42cbb7bfd41b01643e8e8ac25f1f5dc06d9 |
+| strain-support-36.json | f23fa731a0efe891e59ee8375992863c4b831a12d5876ccdbbeb6a7b0a346388 |
+| strain-vertices-65.json | 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945 |
+| strain-support-65.json | 2a0d006648cd2763b427f440f845bd0b4f192a2adbea40d50ad653dc2b9ae4a9 |
+| strain-vertices-73.json | 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945 |
+| strain-support-73.json | 2311027293df741b7afcac562b4b3c1b05d9056570478b447521a9b31fece682 |
+| Archive 16762884211 | 08b06aaf0212e42616675615522c24284340c906ca81602e227ffb26d76228ec |
+| strain-vertices-60.json | 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945 |
+| strain-support-60.json | f643c72feef43f3e1d54903bcdf689beed0add8909a95eb3583efb1b6c5fa080 |
+| strain-vertices-66.json | 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945 |
+| strain-support-66.json | 293976d1f2e7141a82c69fdb61993730d4dea70dc848f14c4021c686b0583cb9 |
+
+Every tested pair passes at 75.5 ppm except $(j,76)$ for $j=61,62,67,68,69,70$, all belonging to center 66. Those six pass at 75.6 ppm. Together with the single pair $(60,76)$ above, these are the only seven needing 75.6 among the 679 altered pairs. The other 672 pass at 75.5. To see the count without duplicating a region, the first three rectangles contribute 172 pairs, these five add 218, the eight-region calculation contributes $319-50=269$ after removing its row at 66, and the region straddling the middle angle contributes 20. Use each latest table once. No change to the earlier 11561 exterior comparisons is needed.
 
 ## Combined comparison
 
