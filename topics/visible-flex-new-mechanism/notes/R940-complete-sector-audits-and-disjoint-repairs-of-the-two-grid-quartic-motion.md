@@ -139,3 +139,22 @@ Reconstruct the [eleven-region motion](../results/R940-disjoint-actual-quartic-c
 On 720 quadrant intervals, six offsets per radial cell and six time subdivisions per independent link, exactly one physical cell has a sampled radius below .299. The minimum .29893840841 occurs on the initial frame in angular cell 181 and radial cell 46 at $v=.107$, $\phi=1.18682389136$. The two neighboring angular cells 180 and 182 give .29905994406 and .29907138852. These three account for all cells below .2992. The largest sampled displacement from the base is .00013141463. The extra test at 1200 by 12 by 12 on radial cells 13 through 24 gives a minimum .29940935215 there.
 
 The original full-motion reach certificate remains .298672. In particular this diagnostic supplies a different location for the next update than the narrow region around radial cells 19 and 20.
+## Remaining pressure on the full eleven-region field
+
+**Sampled diagnostic.** [Source](https://github.com/Rogerhu12/math-research-public/blob/a5cbc22747d7f91977734ce76aff3e0ea4a4dea2/topics/visible-flex-new-mechanism/scripts/r940_recover_all_eleven_quartic_footprints_and_enumerate_dominant_actual_material_pressure_directions.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/a5cbc22747d7f91977734ce76aff3e0ea4a4dea2/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49359850053](https://github.com/Rogerhu12/math-research-public/actions/runs/49359850053), job 151903608390. Archive 16798015034 SHA-256 d31b510f79a6480aa3df73f6fe449e335f7f465d82c8bb5ba4aee14af1d4d8a9. The sampled-contacts.json SHA-256 is 5c7db495a0ca751521ce36c9958aba7bcdf5b6ac41d66629ecfce1fc87bb4df9.
+
+Using the same 68 actual control records, take 1200 angular intervals, twelve left-closed radial samples per cell and twelve subdivisions of each independent time link. At each label use both reflected time halves, or $2(71\cdot12+1)=1706$ Gram forms including the repeated center. Refit a common comparison matrix at that label and keep the largest numerical price per paired cell. The last column counts only cells outside the eleven replacement interiors.
+
+| Numerical price above ppm | Total pairs | Outside |
+|---:|---:|---:|
+| 71 | 9500 | 9038 |
+| 72 | 8988 | 8538 |
+| 73 | 7878 | 7466 |
+| 73.5 | 6517 | 6177 |
+| 74 | 486 | 390 |
+| 74.25 | 99 | 80 |
+| 74.5 | 19 | 19 |
+
+The leading price is 74.69405719 ppm at $(j,k)=(6,50)$ with indices $(32,601)$ on this mesh, $v=.121908333333$, $\phi=.041887902048$. One same-direction two-time comparison gives 74.69405549 ppm using independent clock $21+1/3$ and reflected clock zero. The second price, 74.67690025 ppm on $(93,60)$, has a four-direction witness at 74.67689960. These numerical witnesses do not give rigorous lower bounds.
+
+All 19 pairs above 74.5 ppm miss the previous replacement footprints. Already at 73.5 ppm there are 6517 pairs above the threshold. A further reduction beyond the leading few sites calls for changes distributed across the sphere. The [interval comparison at 74.75 ppm](../results/R940-disjoint-actual-quartic-controls-and-one-spectral-comparison-over-the-entire-motion.md#the-motion-with-eleven-disjoint-changes) continues to apply to this input.
