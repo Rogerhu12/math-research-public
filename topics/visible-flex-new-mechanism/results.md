@@ -180,3 +180,5 @@
 
 - [Two scalar radii replace the entire spindle boundary in a whole-sphere recovery test](results/R940-two-scalar-radii-replace-the-entire-spindle-boundary-in-a-whole-sphere-recovery-test.md). Actual material chord, true Hessian/tube and enclosed-volume tests on one freely chosen genuine initial metric.
 - [Two real cap centers and a round-disk completion of the radius equation](results/R940-the-true-negative-support-and-a-round-cap-completion-of-the-142-link-radius-equation.md). Rigorous initial obstruction to any single center, a conditional two-jet seam recovery and the full physical-family RMS diagnostic.
+
+- [The calibrated 142-link motion with two certified star centers](results/R940-two-certified-star-centers-and-one-isometric-waist-on-the-complete-macroscopic-142-link-motion.md). Full space-time support, one fixed waist clock and both displacement witnesses on that rim.
