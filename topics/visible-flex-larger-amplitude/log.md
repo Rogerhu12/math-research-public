@@ -307,3 +307,5 @@
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3828. Evaluate two material witnesses with directed balls, retaining the exact cubic time interpolation and deriving a true lower bound along the physical pressure comparison.
 
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3848. Complete signed pressure bounds on both central arcs and the frozen joins, combine all exterior pieces, and sharpen the unchanged whole-motion enclosure to .974 ppb.
+
+2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R4043. Certify carrier derivative and Lipschitz bounds over the entire central arc with the corrected rational clock degree and explicit arithmetic allowances.
