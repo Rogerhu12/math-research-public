@@ -610,7 +610,7 @@ def restore_coefficients(system,cfg):
  spec=cfg['restore'];path=Path(spec['input'])
  assert hashlib.sha256(path.read_bytes()).hexdigest()==spec['sha']
  data=np.load(path,allow_pickle=False);oldcfg=json.loads(str(data['config']))
- old=GCSystem(oldcfg,system.ref,data['knots'])
+ old=GCSystem(oldcfg,Reference(oldcfg),data['knots'])
  oldz=data['z'];e=float(old.control@oldz);old.e=e
  oldu=old.full(oldz);oldlin=old.T0@old.linear
  newu=system.T0@(e*system.linear)

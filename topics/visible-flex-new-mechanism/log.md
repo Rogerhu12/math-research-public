@@ -282,3 +282,5 @@
 - 2026-12-14 05:42:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 固定第7参考的三剖面度量及极点二次系数，原生恢复已校验哈希的闭球态；径向增至160段并保8角模，放开非零静态幅度、重算真实位置和完整度量。更新本题workflow以原生下载输入并运行固定g空间细化，不将静态测试当成完整时族。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 05:45:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 改用细格活动主值的稀疏对偶求解。逐步全二次试算 49221159232 已登记。
+
+- 2026-12-14 05:46:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 固定g细化的原生恢复发现旧8项极点态错误借用新10项参考，造成维数不匹配。现各自用原配置重建Reference与系数空间，再投影到新160段场；冻结的参考、度量、幅度窗口不变，继续真实位置求解。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。

@@ -103,5 +103,6 @@
  "restore": {
   "input": "inputs/gc-state-01.npz",
   "sha": "10d4ff519a9831c5edbd04e5eef10c923b09b654ed3b83cd017c8575dbb06ced"
- }
+ },
+ "restore_uses_original_reference_config": true
 }
