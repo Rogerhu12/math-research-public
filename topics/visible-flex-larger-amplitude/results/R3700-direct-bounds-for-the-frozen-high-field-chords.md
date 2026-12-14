@@ -1,0 +1,11 @@
+# R3700. Direct bounds for the frozen high-field chords
+
+At indices 34,36,38,40 take exactly the high fields separating the R3438 knots from R3595, R3719 and R3619. These are the edge of 16694924080 at index 0, the first combined row of 16703071250, edge 2 of 16694924080 (equal to row 40 of 16688512216), and edge 4 of 16693026907 respectively. On a $g_B$ unit vector the squared differential gaps times $10^9$ are below $.068326,.025502,.046701,.041090$. In particular the two frozen chords of R3532 have the same pressure addition at both ends, so in the B numerator estimate the variance penalties in ppb are bounded by $.006376,.011676$ respectively since the maximum of the chord weight product is $1/4$.
+
+[49225180994](https://github.com/Rogerhu12/math-research-public/actions/runs/49225180994) uses the R3442 clamped quintic controls $P_i$ of each component and harmonic with knots $k_i$ including repetitions. For radial derivatives use $5(P_{i+1}-P_i)/(k_{i+6}-k_{i+1})$. For angular derivatives multiply by signed frequency. In the disk divide those coefficients by the Greville abscissas $\sum_{j=1}^5 k_{i+j}/5$, using zero at index zero. Indeed these abscissas reproduce the radius by linear precision. Hence the regular polar derivative is a convex combination with weights equal to the old basis values times abscissa over radius. At the pole take limits. Dropping one overall sign per Cartesian component in angular differentiation does not affect a column norm.
+
+For each column take the largest sampled control norm on 1024 equal quadrant intervals plus angular interpolation loss. The latter for each control uses the Euclidean norm of the componentwise absolute sums weighted by frequency squared, times $(\pi/2048)^2/8$. Combine the columns in quadrature and divide by stretch $.2247,.80$ on the respective charts by R2159 and R2506. The native corrections are converted with Arb error below $10^{-19}$ per control entry, widths and positive divisors above $10^{-5}$, frequencies at most 183. Each component sum of absolute derivative coefficients is below $.1$. Thus $10^{-9}$ per column covers conversion ($92\cdot183\cdot10^{-19}/10^{-5}$ per component), Arb phase table rounding and fewer than 500 binary64 operations per path including the interpolation allowance.
+
+SHA-256
+
+    7003660394127762b4f3086cf291912195eb39d7f9a0973a70f0fd373aabc640

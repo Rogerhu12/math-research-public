@@ -213,3 +213,5 @@
 - [R3692](results/R3692-all-remaining-affine-pressure-interiors.md) 其余三十六条仿射整弧同初面统一 <1.0331 ppb，保原谱系数并共享准确乘积。
 
 - [R3696](results/R3696-all-remaining-cubic-pressure-interiors.md) 其余二十条三次整弧统一 <1.236 ppb；35 <.880、38用原肩部价收至 <.99934。
+
+- [R3700](results/R3700-direct-bounds-for-the-frozen-high-field-chords.md) 四个实际高场差的全域平方导数已包围；两冻结接弦方差代价分别 <.006376、.011676 ppb。
