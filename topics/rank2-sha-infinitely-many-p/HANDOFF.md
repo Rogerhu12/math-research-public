@@ -66,3 +66,7 @@ R3867 至3899 的指定 Weber 零、完整零除子和非阿贝尔分歧计算�
 ### R3919：Two genuine adjacent columns remove the entire leading excess from the simultaneous positive ordinary test
 
 两枚真正低权相邻列以正整数模格约化去掉同步普通测试的整个主阶额外成本，并保留原中央精度及复周期逼近。[完整证明](results/R3919-two-genuine-adjacent-columns-remove-the-entire-leading-excess-from-the-simultaneous-positive-ordinary-test.md)。
+
+### R3923：The exact first exponential saving in the minimum positive ordinary test from the true local residues and the full adjacent-column lattice
+
+真实相邻列的完整格给最小正测试的精确首个指数节省，由原成功普通中央阶的加权缺额和完全决定。[完整证明](results/R3923-the-exact-first-exponential-saving-in-the-minimum-positive-ordinary-test-from-the-true-local-residues-and-the-full-adjacent-column-lattice.md)。
