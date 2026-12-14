@@ -1,9 +1,9 @@
-name: Move a necessary waist label before refining the same actual repaired metric
+name: Refine the same repaired metric after the necessary waist point has moved
 on:
   push:
     paths:
       - 'topics/visible-flex-new-mechanism/scripts/r940_move_the_necessary_waist_label_before_refining_the_same_actual_repaired_metric.py'
-      - 'topics/visible-flex-new-mechanism/computations/20261214-necessary-waist-position-and-the-same-actual-repaired-metric.json'
+      - 'topics/visible-flex-new-mechanism/computations/20261214-fixed-repaired-metric-after-the-necessary-waist-point-has-moved.json'
       - '.github/workflows/necessary-waist-position-and-the-same-actual-repaired-metric.yml'
   workflow_dispatch:
 permissions:
@@ -93,7 +93,7 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /topics/visible-flex-new-mechanism/scripts/r940_move_the_necessary_waist_label_before_refining_the_same_actual_repaired_metric.py
-            /topics/visible-flex-new-mechanism/computations/20261214-necessary-waist-position-and-the-same-actual-repaired-metric.json
+            /topics/visible-flex-new-mechanism/computations/20261214-fixed-repaired-metric-after-the-necessary-waist-point-has-moved.json
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -244,11 +244,11 @@ jobs:
         run: |
           for delay in 0 10 30 90; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16815801214/zip" > repaired-middle-warm.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16819712027/zip" > repaired-middle-warm.zip; then break; fi
           done
-          echo '90e8d3ab96ae799c052aa57d4e82991b320e8d9a2d61e7a8142b759a6525f916  repaired-middle-warm.zip' | sha256sum -c -
-          unzip -p repaired-middle-warm.zip repaired-middle-initial.npz > repaired-middle-warm.npz
-          echo '50899734858449f6af5b067b2cda4e33c31e3528731994375c3a023879740593  repaired-middle-warm.npz' | sha256sum -c -
+          echo '88b13a0bfb35bf169d818e7834d1be96418ab2f4c50ddbfd9914c745475f521a  repaired-middle-warm.zip' | sha256sum -c -
+          unzip -p repaired-middle-warm.zip repaired-middle-guided.npz > repaired-middle-warm.npz
+          echo '6fa68dff6c1fb34e971870b5d49a7b08cb370c672adf268bad919f64731a436c  repaired-middle-warm.npz' | sha256sum -c -
       - name: Separate all directions of the frozen covariant curvature cone
         run: |
           export PYTHONPATH=$PWD/physical_initial/topics/visible-flex-new-mechanism/scripts:$PWD/curvature/topics/visible-flex-new-mechanism/scripts:$PWD/projection/topics/visible-flex-new-mechanism/scripts:$PWD/topics/visible-flex-new-mechanism/scripts
@@ -256,8 +256,8 @@ jobs:
           program=active/topics/visible-flex-new-mechanism/scripts/r940_move_the_necessary_waist_label_before_refining_the_same_actual_repaired_metric.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           python -m py_compile "$program"
-          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json "active/topics/visible-flex-new-mechanism/computations/20261214-necessary-waist-position-and-the-same-actual-repaired-metric.json"
-          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json "active/topics/visible-flex-new-mechanism/computations/20261214-necessary-waist-position-and-the-same-actual-repaired-metric.json" verify
+          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json "active/topics/visible-flex-new-mechanism/computations/20261214-fixed-repaired-metric-after-the-necessary-waist-point-has-moved.json"
+          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json "active/topics/visible-flex-new-mechanism/computations/20261214-fixed-repaired-metric-after-the-necessary-waist-point-has-moved.json" verify
 
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
