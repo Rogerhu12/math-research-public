@@ -5,7 +5,7 @@
  "pole_intervals": 41,
  "pole_terms": 10,
  "harmonics": 28,
- "angles": 81,
+ "angles": 97,
  "offsets": [
   0,
   0.173,
@@ -20,15 +20,32 @@
   0.713,
   0.933
  ],
- "check_angles": 181,
- "check_pole": 129,
+ "check_angles": 193,
+ "check_pole": 101,
  "amplitudes": [
-  0.03
+  0.03,
+  0.031,
+  0.032,
+  0.033,
+  0.034,
+  0.035,
+  0.036,
+  0.038,
+  0.04,
+  0.045,
+  0.05,
+  0.06,
+  0.08,
+  0.11,
+  0.15,
+  0.2,
+  0.26,
+  0.34
  ],
  "iterations": 100,
- "damping": 1e-9,
- "tolerance": 2e-10,
- "advance_tolerance": 0.00005,
+ "damping": 1e-8,
+ "tolerance": 2e-8,
+ "advance_tolerance": 0.000005,
  "curvature_soft": 4.4,
  "curvature_ceiling": 4.75,
  "curvature_weight": 0.0002,
@@ -36,11 +53,11 @@
   0
  ],
  "recovery_angles": 113,
- "recovery_pole": 81,
- "recovery_radial": 601,
- "ode_rtol": 2e-13,
- "ode_atol": 2e-15,
- "purpose": "Keep the exact frozen ninth tensor, all 28 harmonics and the same amplitude window. Retain every preceding knot, add the neighboring .16-.205 band, then perform one additional bisection only on .425-.55 to resolve the remaining small low-mode peaks. Restore the preceding state. A bounded solver chunk saves the current finite state for continuation; it does not change the target or geometric parameters.",
+ "recovery_pole": 51,
+ "recovery_radial": 501,
+ "ode_rtol": 1e-11,
+ "ode_atol": 1e-13,
+ "purpose": "Continue from the exact saved one-profile .03 input while adding two independent analytic metric directions on the entire negative belt. The three profiles are b,b*v,b*(2*v*v-1), with b=exp(1-1/(1-v*v)) on |v|<1 and zero outside; v=(x-.67)/.3. The other two input coefficients are exactly zero, so restoration does not change the initial metric. All profiles are analytic across the two reference turns and vanish on both pole and waist collars. This is a metric-selection continuation, with h2=0 and exact dynamic axisymmetric background, not fixed-g refinement. All three GC equations and actual position recovery are checked. Save a resumable state after about forty minutes.",
  "ramp_knots": 17,
  "canonical_fit": true,
  "mean_profile_gauge": false,
@@ -153,85 +170,25 @@
   0.955,
   0.959,
   0.962,
-  0.965,
-  0.3955,
-  0.397,
-  0.3985,
-  0.4,
-  0.402,
-  0.404,
-  0.41,
-  0.414,
-  0.418,
-  0.422,
-  0.426,
-  0.43,
-  0.438,
-  0.886,
-  0.89,
-  0.894,
-  0.898,
-  0.902,
-  0.906,
-  0.91
+  0.965
  ],
+ "partial_metric": {
+  "parameters": [
+   null,
+   null,
+   null
+  ],
+  "h2": 0
+ },
+ "rational_gauss": true,
  "restore": {
   "input": "inputs/gc-state-00.npz",
-  "sha": "88508aa576d64aaf480468bc826b8cd91e25913092ef556c7d0f76423e8ac3bd"
+  "sha": "9d7316aa5189e55fd101766be6d4b4587b6fe0e7dcfe0a5071adfe53c338dcc2"
  },
- "frozen_metric": {
-  "parameters": [
-   -0.024804483503863144,
-   0.000003159077252478794,
-   0.018593234954351723
-  ],
-  "h2": -0.00001563263259224231
- },
- "free_amplitude": true,
- "amplitude_window": [
-  0.015,
-  0.05
- ],
- "axisymmetric_metric_base": true,
  "normal_solver": "cholmod",
- "normal_rebuild_every": 8,
- "refinement_ranges": [
-  [
-   0.245,
-   0.304
-  ],
-  [
-   0.6,
-   0.92
-  ],
-  [
-   1.395,
-   1.451
-  ],
-  [
-   0.205,
-   0.245
-  ],
-  [
-   0.92,
-   1.18
-  ],
-  [
-   1.2,
-   1.395
-  ],
-  [
-   0.16,
-   0.205
-  ]
- ],
- "refinement_levels": [
-  [
-   [
-    0.425,
-    0.55
-   ]
-  ]
- ],
- "max_seconds": 2100
+ "dynamic_axis_base": true,
+ "normal_rebuild_every": 6,
+ "max_seconds": 2400,
+ "expect_linear_kernel": true,
+ "belt_metric_polynomials": true
 }

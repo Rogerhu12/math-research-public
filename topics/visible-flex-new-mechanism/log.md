@@ -375,3 +375,5 @@ B · 两个实凸芯整盘返回族逐时保管 .202 及整硬盘：原生492590
 - 2026-12-14 09:58:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任幅正曲非平腰转移](results/R940-a-finite-amplitude-alternating-positive-waist-in-the-static-to-moving-transfer.md)：全正领物理Dirichlet返回、均值与有限核指数已闭，接四控四行零核给固定g真换像；需实际大幅静态、算术及全空间零核，未给其见证。 复相位仅进入小荷载与端盘；固定光滑角系数未作复平移。同步D整族79 ppm上界。
 
 - 2026-12-14 09:58:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。半步邻姿实差场联优独立十分快照76.616 ppm，焦>1.000065，角600与每格四径样不足。
+
+- 2026-12-14 10:02:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 从原单度量方向的.03实态增两条整负带解析的径向度量方向；三剖面 b,bv,b(2v²−1) 在腰和极圈外消失，原新增系数严格为0，初态g不变。a,m至56频、精确Gauss、动态旋转基底、实际位置及小步续幅；这是选输入，非固定g精化。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
