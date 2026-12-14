@@ -289,3 +289,5 @@
 - [R3964](results/R3964-angular-second-differences-of-the-pressure-contribution.md) 对19/33/42全892条保留压力多项式，严格包角二阶和四阶导数；插值余量.000362与可变预条件矩阵的全部Leibniz项分别计入。
 
 - [R3892](results/R3892-a-pullback-test-retaining-normal-derivative-squares.md) 以法向图后拉回的真实表示保留dh²，统一误差代价<.000164 ppb，避免遗漏梯度平方。
+
+- [R4087](results/R4087-a-continuous-entrance-from-a-corrugated-initial-surface.md) 初始波相位固定，四次幅度切换保正负混合项，给统一初面平滑与完整入口检验的明确公式。

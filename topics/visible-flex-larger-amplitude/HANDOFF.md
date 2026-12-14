@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: d79f2b1bae956b97bd8fb7d974626927d639e68e
+Latest README comparison: 0456a42be731a232d1bc9e63c3a367e47ae95bd4
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -22,4 +22,4 @@ Latest README comparison: d79f2b1bae956b97bd8fb7d974626927d639e68e
 
 ## 最近结论
 
-[R3892](results/R3892-a-pullback-test-retaining-normal-derivative-squares.md) 以法向图后拉回的真实表示保留dh²，统一误差代价<.000164 ppb，避免遗漏梯度平方。
+[R4087](results/R4087-a-continuous-entrance-from-a-corrugated-initial-surface.md) 初始波相位固定，四次幅度切换保正负混合项，给统一初面平滑与完整入口检验的明确公式。
