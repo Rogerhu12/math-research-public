@@ -116,3 +116,4 @@
 
 - 2026-12-14 21:31:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 按H1实际整腰的弧长和负K积分计算19个指定半径的极限角包络，检查全时正腰是否有宏幅余量。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
 - 2026-12-14 21:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md#coupled-time-controls-with-full-clock-backtracking)。固定H不变、17×7222真实时位联动，整钟回溯工作峰89.689→82.990、复网91.169→87.670ppm，焦1.000464仍越门。
+- 2026-12-14 21:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [整球面积与实支撑](notes/R940-area-control-on-the-three-arc-calibrated-quartic-sphere.md)。十一补真三轴校准后双网实面积极差.000455/.000460，v=.40..92竖场一变采样>2.532，原局部焦样本>.302721。
