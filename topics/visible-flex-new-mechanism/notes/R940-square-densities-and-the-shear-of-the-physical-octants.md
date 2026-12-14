@@ -437,3 +437,21 @@ The last two are $(110,76)$ and $(111,76)$. This search therefore did not improv
 | Archive 16752333462 | 75acee5f6d57ec36b4eb0018f44466fe3c9ece492040f440e6d229360943f3a8 |
 | chosen.json | 3a69289a3dfee4419ace00b3bce69629029f8f986704420e9dab3cf459fdc47b |
 | support.json | db2cef422165afef9ea4547412e85dacca491a10396b27bba6e28c20ec069882 |
+
+## Quarter angular knots and a different radial retest
+
+[Program](../scripts/r940_all_angular_quarter_knots_in_the_coupled_true_interior_height_and_full_inverse_material_chart.py) at 88241e7a41ccc084be554899783a5bba2ef956ef, [run 49290277211](https://github.com/Rogerhu12/math-research-public/actions/runs/49290277211), job 151655620680. The same 17691 controls per pose now train at all 960 angular divisions and four labels per radial span. Keep the 320-step search, with its large sampled strain matrix stored in single precision only during fitting. The full graph and material calculations at the saved step are in double precision.
+
+| Angular divisions | Radial labels per span | Zero step ppm | Half step ppm | Full step ppm | Full minimum focal margin at .29871 |
+|---:|---:|---:|---:|---:|---:|
+| 960 | 4 | 142.260 | 97.869 | 69.9863 | .00015417 |
+| 1200 | 7 | 142.340 | 98.172 | 83.85495 | .00015495 |
+
+At the finer resolution the absolute graph slope is below .000970, the physical position change below .00003460, the area first variation below $1.148\cdot10^{-9}$ and the restoring coefficient below $2.208\cdot10^{-9}$. Time 0 peaks at $(.2869,.899281)$ while time 45 peaks near $(.173429,.880955)$ at 83.8035 ppm. Doubling the angular training resolution alone has not closed the large gap between training and retesting. These values use the interpolation of the fitted common center. Recomputing a center in the new material coordinates is a separate test.
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16751993330 | 3ec73494f44fdd02105fc45f7e6a5f5f484b12d17b26ba1b106d722b932f1a31 |
+| quarter-interior.npz | 16cf664b47df1e58d266de9fb1d26fc4e7bd5f01694d8a5889398518d7cb0811 |
+| Training retest | 238dcf1c5ef14719f5bae9c928ef4e0414845442357dcf59392246b3c8102e12 |
+| Independent retest | b7317117485bf13941be0dc21b6b011aad99598e297c1b056996ff10ae35fe35 |
