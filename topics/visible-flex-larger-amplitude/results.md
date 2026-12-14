@@ -439,3 +439,5 @@
 - [R4495](results/R4495-three-obstructing-native-poses-at-twenty-nine-over-forty-eight.md) 以640位定向Arb证29/48短弧的两个旧姿与新增姿各在固定材料点超过.01 ppb，故继续解放并修改内部姿态；严格区分实际重心插值与诊断模型。
 
 - [R4503](results/R4503-positive-frequency-stencils-for-the-stored-full-shoulder.md) 正核模板与均方导数余项重估原R3979全肩；除旧11改条及新增17压力条外全域<.401195656 ppb。只改同一场的证价，不增下降层。
+
+- [R3545](results/R3545-a-physical-refinement-inside-the-ninth-interval.md) 1125径向格逐一找到全时间价<.103680的固定轨迹，证明R3485峰集为有限图，继而有保持准确窗和几何的实际严格下降族；未计入已量化数值层。
