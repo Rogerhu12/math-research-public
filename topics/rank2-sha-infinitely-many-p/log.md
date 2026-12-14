@@ -535,3 +535,5 @@
 2026-12-14 11:22:05 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4320。对固定389a双塔的rank-zero B，全部真实H²(G_n,B(J_n)⊗Zp)^Δ经固定p幂后只来自有限条过原点方向实际点格之和的饱和。两单处CV/Nekovář给Λ₂ torsion，Monsky的非零扭移flat由augmentation为p的真算子消去；允许额外混合增长线。每条积分线H²的c不变像归于旧点，两秩一伙伴Sha=0及原Heegner范数杀之；各线整和的H³关系迫每项是自身真点范数，混合迹下界和两独立原高度将其统一压低。故任何无界rank-zero transgression必须在实际饱和商H²中保留同等阶，未假设新混合点不存在，也尚未约束剩余饱和缺陷。
 
 2026-12-14 11:22:31 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4135。所有大惯性p，取k=(p+1)/2及高f=θ(D^pν̄)，固定偶/奇二次rank-zero扭作锚。原Rubin值的截断赋值精确由两真整parabolic Manin交点之商读取，分母为p单位：P=P₀(1−T_p²)，取四次P即可读已知p²整除后的两位。残余Steinberg–Shapiro比较在完整格上进行，1−U_p²杀全部p-new，旧退化格push–pull矩阵(p+1)I为单位，排除未知glue。两原period在同一高形式中取消；旧Euler及Gauss因子保单位。五个T_{p^{2a}}、固定好Hecke和两锚完全指定有号整数测试，无未知高eigencocycle或移动同余指数；仍缺无穷p原分子模p⁴非零。
+
+2026-12-14 11:22:46 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R3646。在p≡2、5 mod9且p在19、37模上均非立方的绝对密度4/27素集，全部大p的8条F_{q^a p^b}（q=19,37；a,b=1,2）整个usual p∞ Selmer同时为0。Chan真3-isogeny矩阵满秩及BT任意素数CM逆定理给8个中心非零；Rosu完整整数、BF全rank-zero BSD和CT偶估值，将O(p^{7/6+ε})<p²变成研究p单位，不需平均例外。故固定F_q的整个Selmer/Sha在K(∛p)/K及Q(∛p)/Q原样保留；新分量全消而原Sha未消。唯一k=i(p+1)/3≡1 mod3上，四个真实零阶角与高导参考均达最小i/3，固定Taylor系数为p单位。所有惰p的3处补扭及真S₃ Artin残余已辨明；原高导的额外赋值仍待控制。
