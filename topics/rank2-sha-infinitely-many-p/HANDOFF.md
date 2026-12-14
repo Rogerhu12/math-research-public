@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：014d0e93db27a0b506c4a2c326742f11554a5c5e
+最近读过的提交：f2ff479ee4e5ef54efb97ab151cb923f56d96941
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）；有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留完整入口。
 
@@ -54,10 +54,6 @@ R3880–3892 的 Kato 整格、R4112 共同参考、旧七幂塔与 Heegner 入�
 
 ## 新增数学结论
 
-### R3337：A fixed rational two-variable kernel removes all old poles before one power trace reads the original central digit
-
-一个固定代数双变量补偿核在源端消掉全部旧极，真一维相对 Gauss–Manin 类及一次幂迹精确读取原中央量；移动 Taylor 索引和两次整除仍保留。[完整证明](results/R3337-a-fixed-rational-two-variable-kernel-removes-all-old-poles-before-one-power-trace-reads-the-original-central-digit.md)。
-
 ### R3586：One digit of simultaneous precision per shell exponent for the common norm-one Fermat elements at all marked primes
 
 同一个范数一元素在每个标记 p 的精度升到每壳指数一数位，实际独立反圆 wild Artin 阶精确读取原导数；共同模数和外支集仍未迫非恒等。[完整证明](results/R3586-one-digit-of-simultaneous-precision-per-shell-exponent-for-the-common-norm-one-fermat-elements-at-all-marked-primes.md)。
@@ -85,3 +81,7 @@ R3880–3892 的 Kato 整格、R4112 共同参考、旧七幂塔与 Heegner 入�
 ### R3590：One rational sequence of central-value ratios converges to the powers of the original Fermat orders at every retained prime
 
 同一列固定驯导子中央 L 值比为真有理数，在每个保留 p 同时收敛到整数底的原 Katz 阶次幂，有限处精确赋值全对角；仍缺真实简约分母控制以迫阶二。[完整证明](results/R3590-one-rational-sequence-of-central-value-ratios-converges-to-the-powers-of-the-original-fermat-orders-at-every-retained-prime.md)。
+
+### R4087：Two fixed ordinary series replace the moving division isogeny in the native test and only one Hasse unit remains
+
+原普通数位的测试可用两条固定级数的短截段及一个显式 Hasse 单位替代真实移动除法同源，配合同一固定源尾段；素数对角的非消失仍待证。[完整证明](results/R4087-two-fixed-ordinary-series-replace-the-moving-division-isogeny-in-the-native-test-and-only-one-hasse-unit-remains.md)。
