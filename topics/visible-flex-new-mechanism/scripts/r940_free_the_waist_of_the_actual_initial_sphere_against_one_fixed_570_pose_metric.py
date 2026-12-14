@@ -1,7 +1,8 @@
 """Change the actual initial sphere against one pointwise fixed metric.
 
-The comparison is defined by the 570 specified forms and epsilon=75 ppm;
-its pointwise definition does not change with either position grid.
+The comparison is the equal affine average of the 570 specified actual
+Gram forms. Its fixed weights and pointwise definition do not change
+with either position grid. The nonlinearly centered target is not used.
 Actual position, two axial marks, both curvature signs, anisotropic
 support and radius are evaluated separately on a denser grid.
 This is a static numerical solve, not a whole isometric motion proof.
@@ -56,11 +57,29 @@ def waist_columns(D,m):
 def maxabs(A):
  return float(np.max(abs(A.data))) if hasattr(A,'data') and A.nnz else 0.
 
+
+def fixed_affine_mean(D,old,plan,x,repairs):
+ G=basis(D,old,False);mean=None;count=0
+ for _,_,Y,_ in center.actual(D,G,plan,x,repairs,4):
+  U,V=Y[1],Y[2];H=np.asarray([dot(U,U),dot(U,V),dot(V,V)])
+  if mean is None:mean=np.zeros_like(H)
+  mean+=H;count+=1
+ assert count==285
+ mean/=count
+ mean=.5*(mean+mean[:,:,::-1]*np.array([1.,-1.,1.])[:,None,None])
+ a,b,c=mean;det=a*c-b*b
+ assert det.min()>0
+ r=1/np.sqrt(a);s=-b/np.sqrt(a*det);z=np.sqrt(a/det)
+ print("FIXED_AFFINE_TARGET",json.dumps(dict(poses=570,weights="equal",min_determinant=float(det.min()),
+  component_ranges=[[float(H.min()),float(H.max())] for H in mean])),flush=True)
+ return r,s,z
+
+
 class Shape:
  def __init__(self,setup,old,move,plan,x,repairs,az,rad,waist):
   self.D=Domain(setup,setup.sites,az,rad);self.nr=len(self.D.N.v);self.nt=len(self.D.N.phi);self.N=self.nr*self.nt
   self.base=np.asarray(next(iter(center.whole(self.D,old,plan,x,repairs,1)))[2])
-  self.target=center.freeze(self.D,old,plan,x,repairs)
+  self.target=fixed_affine_mean(self.D,old,plan,x,repairs)
   G=basis(self.D,move,True);extra=waist_columns(self.D,waist)
   widths=[e[0].shape[1] for e in extra]
   self.M=[]
@@ -268,7 +287,7 @@ def main():
  old=dict(knots=[setup.sites[i] for i in knots],angular=40)
  move_ids=sorted(set(knots+list(range(0,17))+list(range(69,81))))
  move=dict(knots=[setup.sites[i] for i in move_ids],angular=cfg['move_angular'])
- center.get_center=center.compile_kernel();repairs=center.restore()
+ repairs=center.restore()
  S=Shape(setup,old,move,plan,x,repairs,cfg['work_az'],cfg['work_rad'],cfg['waist'])
  F=Shape(setup,old,move,plan,x,repairs,cfg['fine_az'],cfg['fine_rad'],cfg['waist'])
  assert S.n==F.n
@@ -316,7 +335,7 @@ def main():
  path=Path('fixed-metric-initial.npz')
  np.savez(path,z=z,old_basis=json.dumps(old),move_basis=json.dumps(move),configuration=json.dumps(cfg))
  out=dict(configuration=cfg,old_basis=old,move_basis=move,rows=rows,derivative_checks=checks,stop=stop,
-  fixed_metric=True,full_domain_certified=False,target_source='1ae0ba99fca7b3315e072769b8c7e9d09d614e2a',target_epsilon=75.e-6,sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
+  fixed_metric=True,full_domain_certified=False,target_source='1ae0ba99fca7b3315e072769b8c7e9d09d614e2a',target_kind='equal affine mean of 570 actual Gram forms',target_weight=1./570,sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
   coefficient_sha256=hashlib.sha256(z.astype('<f8').tobytes()).hexdigest(),
   seconds=time.monotonic()-start,memory=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024)
  Path('fixed-metric-initial.json').write_text(json.dumps(out))

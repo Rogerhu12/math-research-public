@@ -248,3 +248,5 @@
 
 - 2026-12-14 19:29:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 同一Hermite靶保留前两层真场，新开1440径720角第三层，192至313个纬向细分重访双时峰。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
 - 2026-12-14 19:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [570姿靶的三处真K跳](results/R940-the-intrinsic-curvature-of-the-fixed-quarter-clock-comparison-jumps-at-three-material-seams.md)。真二阶隐导与Arb得+.062300、+.1035110868、−.1884945355，排该靶C²精确解。保留原全域光滑靶界，转固定光滑权重的实位联解。
+
+- 570姿非线性中心出现严格内禀K径缝跳，不能作C²精确靶；根停止沿它加密，改为同570真实姿态的固定等权仿射Gram平均。该目标与C的加权/多权全时方案不同，继续实际首姿自由腰求解。

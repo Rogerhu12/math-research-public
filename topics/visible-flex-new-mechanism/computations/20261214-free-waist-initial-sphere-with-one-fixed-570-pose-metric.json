@@ -19,5 +19,6 @@
   "iterations": 60,
   "seconds": 2400,
   "step_position": 0.002,
-  "target": 5e-10
+  "target": 5e-10,
+  "comparison": "equal_affine_mean_of_570_actual_gram_forms"
 }
