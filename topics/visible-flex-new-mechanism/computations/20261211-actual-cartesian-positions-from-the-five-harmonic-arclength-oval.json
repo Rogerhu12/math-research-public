@@ -69,7 +69,7 @@
   0.958,
   1
  ],
- "continuation": "Measure actual two principal curvatures, diameter and entire fixed-middle strain after a common vertical stretch of all 142 physical polynomial pieces. This changes the physical input and may open a larger geometric margin.",
+ "continuation": "On the original certified 142-piece physical movie, solve the linearized conformal registration in three nested C2 material spline spaces. Keep the true middle fixed. Measure the remaining scalar discrepancy and the difference between the reference and actual Lie derivatives. These diagnostics do not assert a nonlinear material diffeomorphism or a new isometry.",
  "perimeter_scale": 1.0477,
  "arclength_modes": [
   1.2862,
@@ -654,13 +654,13 @@
  ],
  "offsets": [
   0,
-  0.171,
-  0.389,
-  0.623,
-  0.881,
-  0.999
+  0.153,
+  0.361,
+  0.587,
+  0.817,
+  0.9997
  ],
- "angular": 174,
+ "angular": 576,
  "parts": [
   2,
   8
@@ -702,15 +702,15 @@
    1
   ]
  ],
- "vertical": [
-  0.992,
-  0.995,
-  0.997,
-  0.999,
-  1,
-  1.001,
-  1.003,
-  1.005,
-  1.008
- ]
+ "material_levels": [
+  64,
+  128,
+  192
+ ],
+ "material_times": [
+  0,
+  0.5,
+  1
+ ],
+ "material_regularization": 1e-11
 }
