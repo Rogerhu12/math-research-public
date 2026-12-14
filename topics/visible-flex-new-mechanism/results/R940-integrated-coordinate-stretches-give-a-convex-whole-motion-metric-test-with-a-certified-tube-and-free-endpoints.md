@@ -50,7 +50,7 @@ The method also permits other prescribed spatial profiles that are even in the c
 
 ## Coupled cubic changes in world coordinates
 
-There is also a full-motion calculation with off-diagonal changes of the physical derivative. For both exchanged endpoints use the same coefficient convention as above. Set all coefficients to zero at the middle. At each time and for a world point $x$, define
+The earlier [40-span cubic world-field solver](../scripts/r940_equivariant_world_cubic_deformations_of_the_forty_span_positions_and_the_independent_focal_retest.py) introduced these twelve equivariant spatial monomials and measured their focal effect on a second grid. The following bounds use the same spatial span with quadratic time coefficients, free chronological endpoints, a uniform tube estimate and a whole-clock convex metric test. For both exchanged endpoints use the same coefficient convention as above. Set all coefficients to zero at the middle. At each time and for a world point $x$, define
 $$
   H_a(x)=x_a+W_a(x),\qquad
   W_a(x)=10^{-6}x_a\left(c_{a0}+\sum_{b=1}^3c_{ab}x_b^2/4\right).
