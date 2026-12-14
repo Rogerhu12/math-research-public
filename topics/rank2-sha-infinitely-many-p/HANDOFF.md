@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：82abedd456cdb41eee6311249469e90a4e1b2b74
+最近读过的提交：2f0190b0fc4a83a4bbd152a335492349400254e0
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）；有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口。
 
@@ -90,6 +90,6 @@ $$
 
 ## 新增数学结论
 
-### R4123：The true first inert Fermat orbit on the fixed definite algebra, its real square root and two or four old points per color
+### R3622：The integral Galois norm of the first CM orbit bounds the marked inverse Rubin valuation by one quarter of the totient asymptotically
 
-把首圈原 tame 角吸入真实权二 CM 形式 θ(Ψ_k)，在全部允许共轭上仍用固定 B_{3,∞}。新惯性处 depth-zero cuspidal type 的 nonsplit torus 固定线维数恰1；原 k=1 的 modℓ 半单化为 1⊕det Sym^{ℓ−3}，第二项无 torus 不变元，故所有实际球矩阵系数≡1 modℓ。CST 同一主动/被动测试给 H=Q(μ_{ℓ+1})⁺ 中真实周期比 U_{q,k}²=(q/9)Lν,k Lν̄,k/L1,k²。原指定处 2vℓU_{q,1}=vℓR_q(ρ^{-1})，无需任选局部平方根。原 q=19、37 的三个色类各只有2、4个真实旧点；规范后 C1=C2、C0−C1=P0U、3(C0+2C1)=(a_q−2)P0。固定整数统一整化所有有限处，3D0UZ1 为真代数整数。ℓ 在 H 全裂，不把其它标号估值移到原 k=1；后者估值1即全通常有限，尚缺无穷性。[完整证明](results/R4123-the-true-first-inert-fermat-orbit-on-the-fixed-definite-algebra-its-real-square-root-and-two-or-four-old-points-per-color.md)。
+对首圈真实 Hecke 角值 B_{α,k}=(ℓ/Ω0)L_{Nℓ}(Ψ_{α,ℓ}^{(k)},1)，以 actual quotient differential 和固定整权一 section 证明一个固定 D 清掉全体 ℓ、角及全部有限处分母。CM Galois 只在原旧权乘根单位并平移完整 primitive k≡1 mod3 轨道，故 (∏_k B_{α,k})^{6(ℓ+1)}∈K。原处每项的强迫分数估值为 k/(ℓ+1)+t_k，t_k∈Z≥0，t_1正是原逆 Rubin 比估值；不声称 t_k 共轭不变。全范数整性、每条有理射线消求与全 Fourier Parseval 给 Σt_k≤φ(ℓ+1)/4+O(φ(ℓ+1)loglogℓ/logℓ)，从而原 usual Selmer corank≤原阶≤t_1 也有此界。在同一密度一惯性集合至少半数 primitive 槽达到最低赋值，但原 k=1 不能任意换槽；仍需 t_1≤3。真实平方根同减半上界和目标阈值，未自动闭门。[完整证明](results/R3622-the-integral-galois-norm-of-the-first-cm-orbit-bounds-the-marked-inverse-rubin-valuation-by-one-quarter-of-the-totient.md)。
