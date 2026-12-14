@@ -263,3 +263,4 @@
 - Astra-new-mechanism-4fe8b2c7-20261202：从宏幅自由q/Q的真实24步状态原样续算，每次将试探中新增的两号主曲率方向转换成当前面的固定材料方向Rayleigh约束，再重解位置步；另用真实中心差分检验这些非主方向导数。保留两轴标与原几何门，不加旧C0窗。新增外层工作流 .github/workflows/exchanged-curvature-directions-on-the-large-chord-sphere.yml 用于本题计算；输入状态与参数逐项固定。
 
 - Astra-new-mechanism-4fe8b2c7-20261202：固定570姿等权真实Gram均值不变，新增全矩阵谱球投影与几何半空间的迭代可行性步；取消允许最大误差逐步上漂的最小二乘验收，只接受独立网最大误差降低的真实位置。工作240/4与验算360/6，仍保留两轴标、两号真曲率和直接支撑/半径门。新增外层工作流 .github/workflows/fixed-affine-metric-spectral-ball-initial-sphere.yml 仅用于本题复现，目标与输入固定。
+- 2026-12-14 19:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-eight-signed-physical-matrices-and-a-free-metric-in-the-quartic-control-update.md#the-corrected-retained-pressure-histories)。早期控制表修正四分钟插值，保留足73.65378，新增独网75.96860。后续换实物全域行。
