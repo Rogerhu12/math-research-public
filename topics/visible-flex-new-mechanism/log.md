@@ -235,3 +235,5 @@
 
 - 2026-12-14 08:44:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [有限时间控制的唯一共同度量](results/R940-a-coordinate-independent-common-metric-from-finitely-many-time-Bernstein-inequalities.md)。逐点严格可行等价统一有限时间细分可行。每点三个变量的对数行列式中心定义一张固定位形的C¹靶。 在79目标物试算，工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_near_endpoint_principal_constraints_on_all_old_and_local_material_knots.py` 保持腰两截距，加入近端时刻和旧径段两偏约束，收紧焦余量。
+
+- 2026-12-14 08:46:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 [纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：C3正则极点无二角常量，归一端部二阶价可带η衰减；这不自动给全局移植。新三模闭球按正确极点幂、反射接缝与对跖真弦在原生延拓，仍缺宏幅、平端及换像。

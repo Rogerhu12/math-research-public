@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：28b39efe8cde0c1521f8ec1ff5defe95205d320c。
+最近已读公开根与本题 README 的提交：73d3d21da14b7f6a39e027c764c617e70036909f。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -15,6 +15,8 @@
 [全142段106 ppm](results/R940-the-entire-fixed-middle-motion-is-within-106-ppm-including-all-56-cubics-at-96-ppm.md) 同一真中球；56三次段≤96 ppm，首末86段≤106 ppm，全时D₀<2.98768、管≥.298773，材>.3000607D₀且像正。待1 ppm与冻结精化。 [十六层五姿全材1 ppm](results/R940-all-five-sixteen-level-spheres-pass-one-ppm-on-the-whole-material-domain.md) 无局补327222面板全部过，单一光滑靶、同姿管>.10000937D₀及材>.30019212D₀；末姿可微放使像正。原五姿下限>.91277093 ppm。缺中间时与冻结精化。
 
 [固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同一g静态实际误差.6964→.06538→.007534→.002717 ppm，幅.0299847、四标.05994；续径向峰与正则偏差检验。宏幅、换像与全时仍缺。三参数56频及精确Gauss72频在续；单系数支幅.03为.09051 ppm、.04为47.99 ppm，96频小步在跑。整族严证基准见D节。
+
+[纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：C3正则极点无二角常量，归一端部二阶价可带η衰减；这不自动给全局移植。新三模闭球按正确极点幂、反射接缝与对跖真弦在原生延拓，仍缺宏幅、平端及换像。
 
 [均面积142段新全管](results/R940-all-142-pieces-have-area-growth-below-five-and-a-half-ppm-and-the-normalized-tube-exceeds-029877217.md) 全时真面积比在1−13 ppm与1+5.5 ppm间，原均面积同g族管>.29877217>.10004305D₀，积分半迹<.562 ppm及双宏界保留；仍缺全谱与冻结精化。 [所有精确姿长弧一致有限](results/R940-uniformly-finitely-many-long-contact-arcs-across-all-exact-poses-and-radii.md) 同一有理中球g，每h>0存在n(h)统一限制所有精确姿和可用r≤.2987721的长度≥h的接触弧心数。两弧比较即迫Jacobi等式；无反径时真多足至多可数弧。 [实抬管精确保任意有限弧长](results/R940-an-actual-tube-increase-with-exact-lengths-on-any-finite-list-of-genuine-contact-arcs.md) 同一无圈中球，任意有限条真弧可实抬管仍原长，全部弧长一变在c₀稠密。另可指定有限弧上处处伸，若不能全伸必有双向无限路径。 [前项](notes/2026-12-13-1920-open-patches-and-a-new-seventeen-position-fit.md)。
 
