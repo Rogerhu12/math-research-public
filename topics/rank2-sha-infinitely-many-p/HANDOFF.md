@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：f553f562c492327a838d7234317e19c9744c57c5
+最近读过的提交：d5e2f23d19d939c704992084ed03b3daf5226fd8
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。$E_{225}:y^2=x^3+225$ 的代数与解析秩均二。89主部为零（R1516），17、29、41主部有限（R1568）；有限计算不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留所有入口及完整证明链接。
 
@@ -69,10 +69,10 @@ $E_{-39}$ 固定十二次核、$E_{41}$ 全混合迹/闭圈矩/标记等分布�
 
 ## 新增数学结论
 
-### R4139：A nonzero extrapolation of the entire marked inert Fermat weight spectrum has opposite valuations in the same cyclotomic field
-
-同一高权AI(d^p)的全部p个真负权角组成p−1次整多项式Aν，degree-j系数在选定处被p^j整除；完整Hermitian比较的p节点使全部误差系数均在p^{p−1}。故原外推值v_pAν(0)≥(p−1)/2；在共同≫X/(logX loglogX)惰素集合上，另一个固定K(i)的标记处精确v=1，因而本值非零。坏阶≥4另迫导数估值≥ceil(((p−1)/2+2)/2)。真全分母仅exp(O(p))，但复界保留p^{(p−1)/2}乘本原高张量范数；字段K(i,μ_{p+1})真实随p增长并不能统一降到固定域，故尚不能用该单处大整除推出矛盾。[完整证明](results/R4139-a-nonzero-extrapolation-of-the-entire-marked-inert-fermat-weight-spectrum-has-opposite-valuations-in-the-same-cyclotomic-field.md)。
-
 ### R3654：The single Hecke operator at the study prime generates the entire integral eigenvalue order at both cubic Fermat weights
 
 对全部充分大惰p，两真实Fermat权 r=(p+1)/3、2(p+1)/3 的固定neb、固定旧支撑局部约化本征值整序恰T=O[T_p]（旧重复只计一次、不含坏处U）。无三次p类群使完整adjoint含标量的global→local H¹单射，并逐任意Artin小核给全深共轭；真T晶格经严格Fontaine–Laffaille商得到基x,y及φ₀y=−ux+T_py，双数切向与Nakayama完成整环而非仅特征零点。所有好迹同余精度恰a_p精度；唯一a_p=0分支为原CM，精确同余理想为其他a_p乘积。未给该乘积估值的一致上界，亦未把原高因子的full-tame usual群换成此小Artin问题。[完整证明](results/R3654-the-single-hecke-operator-at-the-study-prime-generates-the-entire-integral-eigenvalue-order-at-both-cubic-fermat-weights.md)。
+
+### R4340：The native supersingular finite line has break one in the full division field and cannot descend from any of the clean cubic wild rays
+
+原F19/F37在惰p的完整除点域F=K(E[p])具有唯一p处及全驯群Fp²×。每个非零有限Kummer类的[p]前像给p²次平移扩张，λ/t(Q)为统一元，全部非零平移同一下/上断点1。因此原Sel_p(E/K)精确等于完整ray群Cl_{P²}(F)/p的faithful E[p]等变Hom；Weil扭后是D^p槽U^{p(p+1)−1}。任何三次子域的正整数断点上拉均乘(p²−1)/3，不能给此线，任深三次野ray也不修复。另以projective惯性阶p+1对3及无不变twist段排除裸系数移植；残余ray条件不混同有限非零Sha[p]与usual可除秩。[完整证明](results/R4340-the-native-supersingular-finite-line-has-break-one-in-the-full-division-field-and-cannot-descend-from-any-of-the-clean-cubic-wild-rays.md)。
