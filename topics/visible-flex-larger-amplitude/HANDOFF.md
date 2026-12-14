@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: c818313baa0129568d0c718a242624c55ebfe436
+Latest README comparison: 93990fbc3d3f7ebacfbc5ddab296b20b94555efa
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: c818313baa0129568d0c718a242624c55ebfe436
 
 ## 最近结论
 
-[R3541](results/R3541-descent-when-maximizing-labels-form-a-graph.md) A finite active material graph admits a genuine C² whole-motion descent, including straight-edge cases and fixed lower-price times; application and cumulative .01 ppb attainment remain to be verified.
+[R4140](results/R4140-physical-pressure-chords-with-a-common-endpoint-graph.md) Common endpoint graph fields preserve both complete pressure chords under a quantitative curvature condition; full-support reserve >.0001099, with R3868 source attribution corrected.

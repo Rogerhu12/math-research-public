@@ -431,3 +431,5 @@
 - [R3537](results/R3537-joint-coefficient-bound-for-reduced-degree-test.md) Joint Fourier coefficient bound improves the unchanged R3469 bridge to <.550; provides .4/.625 sample thresholds for forthcoming real ninth-piece candidate.
 
 - [R3541](results/R3541-descent-when-maximizing-labels-form-a-graph.md) A finite active material graph admits a genuine C² whole-motion descent, including straight-edge cases and fixed lower-price times; application and cumulative .01 ppb attainment remain to be verified.
+
+- [R4140](results/R4140-physical-pressure-chords-with-a-common-endpoint-graph.md) Common endpoint graph fields preserve both complete pressure chords under a quantitative curvature condition; full-support reserve >.0001099, with R3868 source attribution corrected.
