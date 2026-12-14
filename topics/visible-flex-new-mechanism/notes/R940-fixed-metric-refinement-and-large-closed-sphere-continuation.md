@@ -302,3 +302,15 @@ The station is outside the explicit waist correction collar. Half-turn symmetry 
 The first run is a diagnostic only and does not produce a larger sphere. The continuation keeps the curvature gate and records full position recovery at every saved stage. Its exploratory GC gate is explicitly looser than the required final metric tolerance; no such exploratory stage is counted as a completed solution.
 
 Report SHA-256 95c55a63fd86434debe42f323507cd07a9327510c143a6e07a4b29caf1a98bfb; archive 16744857382 SHA-256 2747dcf684bd3394c5843e4bc90ed6732b1904a0b6202942156fbc3773f2d969. Native time 124.73 seconds, memory 9090 MiB.
+
+## 九个内部剖面在完整动态基底上的幅度 .04 续解
+
+[源码](https://github.com/Rogerhu12/math-research-public/blob/ae6d532ecb631bbe1586a60eca7efd2b83fcd80d/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/ae6d532ecb631bbe1586a60eca7efd2b83fcd80d/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49270243801；archive 16747780171 SHA-256 a23697e2a20502ab3452ad1c93b6bfe6d9f3b16589a19f82dc07143df3474831。这是完整三分量形算子、28 个谐波、九个内部度量剖面加独立极点参数；原三剖面嵌入新族时新增系数全零，未删旧自由度。非零度量的旋转基准 GC 为零，实际恢复误差 1.706713e-10；恢复态 Jacobian 差 2.955568e-8。
+
+85 次接受更新后，幅度仍 .04。工作/独立 GC 峰 1.17804994e-6 / 1.17867725e-6，独立 Codazzi 峰 4.20048762e-7。实际笛卡尔位置（含腰部二喷校正）完整相对 Gram 峰 **2.1027349893350477e-7，即 .21027349893350477 ppm**，位于 x=.17699715186897738、θ=.04908738521234052；半径 1.0537362884002035，最大主曲率 3.9321662948540386，必要焦比 .828693263382375，四材料标签量 .08235278630788213。腰校正二喷最大 .000009557825418643473，不能据小 Gram 推断其二喷收敛。
+
+终态内部参数
+`[-.04272506936827095,.000028241221419154414,.03183199471026904,-.008756968386749392,-.0024685564471117454,-.0050036226587881535,.00018612971281222412,-.0007521405304108325,.0012544650115481298]`，
+极点参数 `-.00014560035993726995`。这是**自由选择 g**，不是冻结 g 精化。最强 Gauss 尾仍为物理频率 58（4.26149119e-7，x=.83274414），并有极端基本模残差；只扩内部剖面未消除形场截断。
+
+状态 SHA-256 `262f5ca5b8449ac5f648ba8b64536ee1b3aac27687397618f7283c25e2d246d0`；实际位置 `146d101df086f1cb55c7850fc0d063ca2173bbbfad9d0187c452872a42f1b724`；报告 `3719026618f08168c0cffbe33c3056f691683aae0927611772025b7e49bf7867`。2484.21 秒、峰值 9082 MiB。分块结束时已满足探索续步门，下一块从 .041 开始，不继续消耗在已经低于 1 ppm 的 .04。全时固定 g、宏幅、真实 reach 和真换像仍未完成。
