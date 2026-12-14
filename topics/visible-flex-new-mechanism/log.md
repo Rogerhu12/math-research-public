@@ -242,3 +242,4 @@
 - 2026-12-14 05:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 C。改 .github/workflows/physical-parallels-on-the-three-mirror-sphere.yml，实际共同张量内三残差正交化和双侧压缩约束。
 
 - 2026-12-14 05:09:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/whole-reflected-spheres-from-a-two-three-resonance.yml 运行整球二三混模竖弦，同查反射法管和近弦短路，续实幅。
+- 2026-12-14 05:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 C。改 .github/workflows/physical-parallels-on-the-three-mirror-sphere.yml，指定解析全腰共用高斯曲率，保留方向分母联解整时间两极。
