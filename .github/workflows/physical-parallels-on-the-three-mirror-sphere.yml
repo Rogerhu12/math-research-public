@@ -1,8 +1,8 @@
-name: Couple nine real clocks through five spatial updates and inspect both neighboring links
+name: Keep the full quarter clock generator for every fixed metric reconstruction on the finer meshes
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_couple_the_whole_worst_time_link_of_the_fixed_twelve_weight_movie_by_shared_cartesian_controls.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_refine_the_fixed_metric_fit_at_true_inner_clocks_and_integer_position_witnesses.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -58,7 +58,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_couple_the_whole_worst_time_link_of_the_fixed_twelve_weight_movie_by_shared_cartesian_controls.py
+            /topics/visible-flex-new-mechanism/scripts/r940_refine_the_fixed_metric_fit_at_true_inner_clocks_and_integer_position_witnesses.py
             /topics/visible-flex-new-mechanism/scripts/r940_minimize_the_true_spectral_peak_of_a_constant_convex_combination_of_quarter_time_metrics.py
             /topics/visible-flex-new-mechanism/scripts/r940_fix_the_log_determinant_center_of_the_quarter_clocks_on_the_eleven_region_quartic_motion.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
@@ -195,17 +195,17 @@ jobs:
           echo 'adf4756ff188faf05d074a2ffced16e5e192ae51cca2dd6dd2082b68b82f06ce  seed.zip' | sha256sum -c -
           unzip -p seed.zip 'fixed-motion.npz' > preceding.npz
           echo 'f3a747ba6d3f5b7ed21c98b343e9b1134c35519b17894cf7ddc184b53027d0c2  preceding.npz' | sha256sum -c -
-      - name: Solve for the shared knot increments on the actual transition link and inspect the added labels
+      - name: Add a finer spatial position increment at each selected time and test the independent meshes
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           export PYTHONPATH=$PWD/projection/topics/visible-flex-new-mechanism/scripts:$PWD/topics/visible-flex-new-mechanism/scripts
-          program=active/topics/visible-flex-new-mechanism/scripts/r940_couple_the_whole_worst_time_link_of_the_fixed_twelve_weight_movie_by_shared_cartesian_controls.py
+          program=active/topics/visible-flex-new-mechanism/scripts/r940_refine_the_fixed_metric_fit_at_true_inner_clocks_and_integer_position_witnesses.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 480 4 8 64. 140
+          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 720 6 6 60. 80
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: coupled-link-corrections
-          path: coupled-link.npz
+          name: witness-refinement
+          path: refined-times.npz
           retention-days: 14
           if-no-files-found: error

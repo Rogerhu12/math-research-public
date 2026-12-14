@@ -124,6 +124,8 @@ def read(path,digest):
     return v*1.e-10
 
 
+uncut=physical.corrected
+
 def addsteps(D,grid,plan,base,repairs,parent,steps,times):
     V=basis(D,parent[0],False)
     def selected(D,G,plan,x,steps):
@@ -132,8 +134,15 @@ def addsteps(D,grid,plan,base,repairs,parent,steps,times):
             z=sum(r*u for r,u in zip(physical.blend(t),x[4*i:4*i+5]))
             Z=G.apply(z)
             yield i,t,Y+Z,Z
-    physical.corrected=selected
-    for k,t,F,Z in whole(D,grid,plan,base,repairs,steps):
+    stream=whole(D,grid,plan,base,repairs,steps)
+    while True:
+        try:
+            physical.corrected=selected
+            k,t,F,Z=next(stream)
+        except StopIteration:
+            break
+        finally:
+            physical.corrected=uncut
         P=V.apply((1.-t)*parent[1][k]+t*parent[1][k+1])
         yield k*steps+int(round(t*steps)),F+P,Z+P
 
