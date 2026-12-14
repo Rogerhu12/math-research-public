@@ -1026,6 +1026,12 @@ def main():
    path=out/'material-marker.json';path.write_text(json.dumps(details,indent=2))
    log('GC_MARKER_COMPLETE',sha=hashlib.sha256(path.read_bytes()).hexdigest(),seconds=time.monotonic()-START,memory=memory());return
  targets=cfg['marker_targets'] if hasattr(sys0,'marker') else cfg['amplitudes']
+ if cfg.get('continue_marker_from_restored'):
+  assert hasattr(sys0,'marker') and cfg.get('restore') and 'amplitudes' not in cfg
+  initial_chord=sys0.marker.evaluate(z)
+  assert len(targets)>0 and targets[0]>initial_chord+1.e-9
+  assert all(b>a for a,b in zip(targets[:-1],targets[1:]))
+  log('GC_CONTINUATION_TARGETS',restored_chord=initial_chord,first=targets[0],targets=targets)
  for stage,target in enumerate(targets):
   log('GC_START',stage=stage,target=target,seconds=time.monotonic()-START)
   z,stats,sha=sys0.solve(z,target,stage,out)

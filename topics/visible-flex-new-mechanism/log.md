@@ -455,3 +455,5 @@
 - 2026-12-14 14:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 B [植入圆盘消除任角畸变的全核](results/R940-an-open-round-disk-removes-the-entire-nonlinear-angular-stress-kernel-at-arbitrary-distortion.md)。真圆区对λ及log λ具有同一泊松数据，Bochner迫λ=1，全域椭圆延拓。全频零应力等价于同g完整恢复，有限紧类门尚无实值。
 
 - 2026-12-14 14:01:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md) 已启动第9同g精化与C3闭球求解，腰C²与正则极内置；直接保持小弦实际.09006 ppm，增弦的细网焦峰已据实改搜索门。[同g精化记录](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 最佳实际约.00004316 ppm，此后加密和cofactor未再降；自由g三剖面.042为.91394 ppm、九剖面.041为.45869 ppm，真弦.072实际.25910 ppm正在向.073续；宏幅及真换像仍缺，整族界见C节。
+
+- 2026-12-14 14:01:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 修正真实生效marker_targets并加严格递增启动校验；从合格.072状态续.073，不重走已完成.071/.072，失败.073状态不作种子。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
