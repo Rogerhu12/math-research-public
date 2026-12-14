@@ -1,0 +1,33 @@
+name: Repair complete spindle disks with the fillet fixed and pay the worst rolling pairs
+on:
+  push:
+    paths:
+      - '.github/workflows/astra-fillet-fixed-short-spindle-repair.yml'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_repair_the_true_short_disk_prices_with_the_fillet_fixed_and_explicit_worst_rolling_pairs.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  solve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      matrix:
+        rings: [26, 34]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip install -q numpy scipy matplotlib
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_repair_the_true_short_disk_prices_with_the_fillet_fixed_and_explicit_worst_rolling_pairs.py
+        env:
+          RINGS: ${{ matrix.rings }}
+          CENTERS: 24000
+          OPENBLAS_NUM_THREADS: 1
+          OMP_NUM_THREADS: 1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: strict-short-world-${{ matrix.rings }}
+          path: 'strict-short-world.*'
