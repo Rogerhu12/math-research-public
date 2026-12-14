@@ -1,18 +1,14 @@
-name: Test the two actual midpoint maps with all five endpoint maps frozen
+name: Measure the direct quartic trace and the true cap interiors on their common material sites
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_real_midpoint_fits_at_the_two_prescribed_waist_changes_with_the_original_five_centers_held_fixed.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_lift_the_true_quartic_trace_and_both_second_derivatives_to_the_physical_cap_interiors.py'
   workflow_dispatch:
 permissions:
   contents: read
   actions: read
 jobs:
   rolling_disk:
-    strategy:
-      fail-fast: false
-      matrix:
-        fit: [trace,intercepts]
     runs-on: ubuntu-latest
     timeout-minutes: 155
     env:
@@ -39,7 +35,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_real_midpoint_fits_at_the_two_prescribed_waist_changes_with_the_original_five_centers_held_fixed.py
+            /topics/visible-flex-new-mechanism/scripts/r940_lift_the_true_quartic_trace_and_both_second_derivatives_to_the_physical_cap_interiors.py
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           ref: '2aa86456a8550fcd16de4db25cee884a2bc29048'
@@ -91,13 +87,20 @@ jobs:
           echo 'e78a14a5646914ec71dbfbfd685e11c8b918650ad3c71596169b5345ff00be19  five-1.zip' | sha256sum -c -
           unzip -p five-1.zip 'local-0.npz' > 'annulus/local-16.npz'
           echo 'cf80568159958aa2f18aeebb2bb4ac0f736d21a25fe82d5809617f6c932f3858  annulus/local-16.npz' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16724918689/zip" > velocities.zip; then break; fi
+          done
+          echo 'de2747f49744ef6de40b312d136d4f29b68ad3b89f706ceef3edfa9b0678122e  velocities.zip' | sha256sum -c -
+          unzip -p velocities.zip 'velocity.npy' > velocity.npy
+          echo '43e70a86ca40c33b76615c3705e9d20a7c5e659152b88ee006ed6c63f747c718  velocity.npy' | sha256sum -c -
       - name: Check the true shared endpoints, quarter nodes and exchanged arcs
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python projection/topics/visible-flex-new-mechanism/scripts/r940_real_midpoint_fits_at_the_two_prescribed_waist_changes_with_the_original_five_centers_held_fixed.py five/"$parameters" "$parameters" ${{ matrix.fit }}
+          python projection/topics/visible-flex-new-mechanism/scripts/r940_lift_the_true_quartic_trace_and_both_second_derivatives_to_the_physical_cap_interiors.py five/"$parameters" "$parameters"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: midpoint-${{ matrix.fit }}
+          name: jet-transfer
           path: transfer.npz
           if-no-files-found: error

@@ -232,3 +232,4 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 10:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 固定真五端位，独看两个实中姿，比较整腰锁定与只锁两个实截点，三层细化。
 
 - 2026-12-14 10:55:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。四标同步后累计纬面积和条件角概率，查全盘原真面积代表的剪切及网格偏差。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+- 2026-12-14 10:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 把直接四次整腰接到真实双盘，逐层恢复角向二阶导，所有六段的速度极值确定比较，横二喷与内部位置同步改变。
