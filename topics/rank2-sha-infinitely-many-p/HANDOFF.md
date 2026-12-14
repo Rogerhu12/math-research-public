@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：7875df3b1c9e007730a4269eea9c2fa7c6e9190b
+最近读过的提交：48da718647aa0434fecbf5aaac7bf472ce29c9b2
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -41,10 +41,6 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 
 ## 新增数学结论
 
-### R3806：The integral primitive quadratic twist splits the entire Fermat Steinberg Hecke order and forces the opposite Rankin product to vanish modulo p
-
-在 clean 惰性 p 的原四维 weight-3 格 S 上，以完整 3 次幂系数公式构造 primitive 二次扭 C，C²=1、CU=−UC；McGraw–Ono 的整 trace 把 US/pS 识别到旧 weight-(p+2) 的两维 SS Artin 格，进而 C 在其上恒等。由此 U:S⁻→S⁺ 为整同构，U:S⁺→S⁻ 的像为 pS⁻；实际好 Hecke 整序严格为 T=A⊕UA=A[X]/(X²+p)，A 秩二，T 完全交叉，S 为其自由秩一模，T/pT=k[x,y]/(x²,y²)，每个好惰性 Tℓ/U 真正在 A 内。原归一 H#、K# 分属 C 的正负部且 UK#=H#，故二者全部 p-adic content 相同；结合 R4468 得 eK#∈pS、eH#∈pUS，原旧测试也经整 A_s 保留这些包含。此为原 Fourier 格上的更强整除，尚未给出首个允许数字的非零或主目标。[完整证明](results/R3806-the-integral-primitive-quadratic-twist-splits-the-entire-fermat-steinberg-hecke-order-and-forces-the-opposite-rankin-product-to-vanish-modulo-p.md)。
-
 ### R4472：The first divided Fermat Rankin projection as a crystalline extension with one fixed de Rham residue
 
 把原完整 End 壳提升到 supersingular H¹_cris 的整矩阵系数，系数 a 在真正 CM 两线中精确成立；clean 时目标约化为旧 weight-1 向量 w_n，实际首除由 c_n=(r_n−w̃_n)/p 给出。固定好算子多项式 P 在全部 eM/p² 恒等，Serre 对偶产生与 p 无关的 H_dR 对偶微分 η_D，全部 p∤n 原首除系数恰为 Σ⟨res η_D,c_n⟩；R3806 又消去 minimal H# 及原转移测试的全部 p 倍条带。W₂[t]/(pt,t²) 上商线保两位常数及一位斜率，真实同源作用必须保 −pb/d 平移；提升误差 B_T 给实际扩张余循环。固定共同 CM toric 截面在原点有至少三重零，不能代替各端点独立移动；不同 CM 路径碰撞须 9d₁d₂≥p。原高位尚取决于未控制的结晶修正与该固定残数配对，不断言非零。[完整证明](results/R4472-the-first-divided-fermat-rankin-projection-as-a-crystalline-extension-with-one-fixed-de-rham-residue.md)。
@@ -52,3 +48,7 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 ### R4615：Private split places recover every coefficient of a finite Hecke polynomial on one native prime index
 
 对任意预先固定的真 Hecke 壳盒，以不同惰性辅助素的模 s² 条件逐一阻止全部非成比例坐标成为 Eisenstein 整数范数，再用固定域 Kane 两素数定理，在同一个保原 a_m≡1 modD 的 prime m 上同时得到每个内层的实际私位。其在原 V_q(R_jm) 上的整估值恰144∏h_(j_r−k_r)(κ_r)，h 非平凡时为1,1,0周期；故真144次根的估值矩阵为整数可逆上三角矩阵，恢复整个有限系数盒而非仅最高项。两q可共用m并令私位跨q零，得块对角饱和证书。两外素消去约束与私位读数明确分开；原乘子1的单r滤子必有内部私位加权读数≫r。所有密度与误差常数仍允许依赖固定壳盒，未据此声称增长次数下的一致总高度。[完整证明](results/R4615-private-split-places-recover-every-coefficient-of-a-finite-hecke-polynomial-on-one-native-prime-index.md)。
+
+### R3810：The two actual CM transfers have an unavoidable first divided difference and both original off-diagonal Fermat periods are divisible by p squared
+
+R3806 的 T/(U)=A/pA 在 US/pS 上忠实且为双数环，迫使两真 CM 最小向量的 primitive 约化必比例；R3790 因而无二分地给整基 v₁,(v₂−v₁)/p 及非平凡一阶差，原 T₂₁₀、T₂₂₀ 均为单位。对每个实际 q 旗向，用固定有限群的整群环精确送到该指定球；同一算子作用另一标签后，利用完整中央 L=0 对任意旧测试的恒零，再除 p。其在整个二阶 Artin 格上的残余配对由 R4468 全消，故原 T₁₀₁、T₁₁₀ 都在 p²O，而 T₁₁₂、T₁₂₁、T₁₂₂ 在 pO，T₁₀₀ 单位，其他三格特征零恒零。以标签模3的原排列积计，P₀∈p²O、P₁∈p⁵O。各个指定物理旗向均保真，尚无原比的估值上界或主目标。[完整证明](results/R3810-the-two-actual-cm-transfers-have-an-unavoidable-first-divided-difference-and-both-original-off-diagonal-fermat-periods-are-divisible-by-p-squared.md)。
