@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：8fb934324443ea139c84b2c3228ed93f9603d640。
+最近已读公开根与本题 README 的提交：574295567d66c4e360b484acdc2d7df9edbcb573。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -32,7 +32,7 @@ B [整帽与全局缺口](GAPS.md)。全纬实盘>44.8%，余一盘须同g。
 
 [各姿任意仿射改形及同一度量的联合应力](results/R940-simultaneous-ambient-affine-fits-and-common-metric-stresses-on-the-closed-motion.md)。三镜m姿最优误差由≤3m项混合决定。四十区间实物九姿任意仿射后仍>74.93 ppm，1 ppm须另改导数>36.965 ppm。 三轴与实三次空间改形采样76.771/76.483 ppm，续[整管半径及尺寸](scripts/r940_global_curvature_and_size_for_all_equivariant_ambient_cubics_on_the_forty_span_motion.py)。
 
-[四十区间全时低于79 ppm](results/R940-a-four-direction-test-and-the-true-endpoint-budget-on-the-40-span-closed-motion.md)。三镜全闭球、同一光滑靶，管≥.298672、材>.300157D且像正。任靶>77.64180913 ppm，同点任两价<77.60。续[半步邻姿联优](scripts/r940_blend_actual_non_affine_position_changes_in_adjacent_half_steps_at_angular_and_temporal_contacts.py)。
+[四十区间全时低于79 ppm](results/R940-a-four-direction-test-and-the-true-endpoint-budget-on-the-40-span-closed-motion.md)。三镜全闭球、同一光滑靶，管≥.298672、材>.300157D且像正。任靶>77.64180913 ppm，同点任两价<77.60。半步邻姿联优独立网76.616，焦>1.000065。
 
 [联优物全时低于85 ppm](results/R940-a-free-common-tensor-on-the-entire-79-target-motion-and-two-enclosed-physical-prices.md)。同一光滑靶保全族，任靶>84.24559582，管≥.2986651，材>.30008D且像正。
 

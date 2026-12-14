@@ -373,3 +373,5 @@ B · 两个实凸芯整盘返回族逐时保管 .202 及整硬盘：原生492590
 - 2026-12-14 09:57:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。每轮重选逐点消法移压力，实际对全部143个时控的笛卡尔位置求解，保同一自由靶及主曲率门。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
 
 - 2026-12-14 09:58:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任幅正曲非平腰转移](results/R940-a-finite-amplitude-alternating-positive-waist-in-the-static-to-moving-transfer.md)：全正领物理Dirichlet返回、均值与有限核指数已闭，接四控四行零核给固定g真换像；需实际大幅静态、算术及全空间零核，未给其见证。 复相位仅进入小荷载与端盘；固定光滑角系数未作复平移。同步D整族79 ppm上界。
+
+- 2026-12-14 09:58:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。半步邻姿实差场联优独立十分快照76.616 ppm，焦>1.000065，角600与每格四径样不足。
