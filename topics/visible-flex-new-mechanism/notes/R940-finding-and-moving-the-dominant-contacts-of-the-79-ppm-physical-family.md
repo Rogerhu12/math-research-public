@@ -165,3 +165,15 @@ Start from the first 285-row table above. Keep the accumulated separating direct
 | 800, 6, 14 | 77.69850 | .997919 | 86872 |
 
 The saved table is the 720-grid iterate. At 960 by 9 by 16 the independent sampled peak is 79.624418 ppm, near $(v,\phi)=(.26914444444444446,.6201372998492352)$, with focus ratio 1.00007941, spatial displacement estimate .000131506, initial radius 1.49321590 and axial gap .89648624. The evaluation digest is e618ddde4628aa7b30efc7cae5a9bd313939e326c84376b1ac28f51360a14133. The focus estimate exceeds the test limit. This iteration is discarded. The first 285-row field and the separate [76.5 ppm family](../results/R940-seven-simultaneous-changes-of-real-position-on-the-thick-142-link-motion.md#three-meridian-powers-in-the-seventh-region) are unchanged.
+
+## All angular sectors of the first 285-control field
+
+Return to the quartic-pressure.npz table with control hash beginning 6d8ad583 above. It is unchanged by the deeper trial. For each $p=0,\ldots,4$ the checked paired-cell indices satisfy
+$$
+  0\le j<120,\quad 0\le k<102,\quad \lfloor j/6\rfloor\equiv p\pmod5 .
+$$
+The two physical angular cells are $j$ and $239-j$. The four assigned sectors, six consecutive columns each, therefore have 2448 pairs and 4896 physical cells per job. This partition only reorganizes the degree-eight tests above. It retains radius $.298672$ and the total displacement bound $.00014$ relative to the original uncorrected base. Each job outputs support.json with both the geometric and the spectral tests. A zero level denotes a failed comparison, never a zero error.
+
+Group zero uses [source](https://github.com/Rogerhu12/math-research-public/blob/30178b7a1907659126c2d74cc6667f1019b80e74/topics/visible-flex-new-mechanism/scripts/r940_verify_the_true_quartic_285_displacements_with_both_geometric_signs_on_each_angular_pair.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/30178b7a1907659126c2d74cc6667f1019b80e74/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml) in [run 49285109924](https://github.com/Rogerhu12/math-research-public/actions/runs/49285109924). Groups one to four use [source](https://github.com/Rogerhu12/math-research-public/blob/866beb0028c7ed4c3bbf009c78154cc86a1f9275/topics/visible-flex-new-mechanism/scripts/r940_verify_the_true_quartic_285_displacements_with_both_geometric_signs_on_each_angular_pair.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/866beb0028c7ed4c3bbf009c78154cc86a1f9275/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml) in [run 49285272036](https://github.com/Rogerhu12/math-research-public/actions/runs/49285272036).
+
+Group 1, job 151638189879, accepts 2448 pairs at 76.5 ppm and both geometric signs throughout on 671328 leaves. The total movement test passes in every physical cell. Archive 16752572864 SHA-256 ff93c2f8f2019dbac1510f6749b312da6dec1d2b6f88056632a20b046f93704a. The support.json SHA-256 is eaaab675798d69033ea41f66d2b55f92013df9cb07b7e9680c252b3e03a8f6a6. This covers sectors 1, 6, 11 and 16. It makes no inference about the unchecked sectors.
