@@ -68,3 +68,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 14:22:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 固定同一g、M30与极阶；0/2/4低频残差已定位三径区，精确插结保留原真实位置，再作嵌套径向精化至5e−12门。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 14:23:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。55与66原八场相接的61线开放，内角径结点双五次九喷，共132对实位置双向压力和全域管重检。
+
+- 2026-12-14 14:24:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。两心高度平方式补入实际计算用的独立物理图、有限坐标加法和末面积修正。精确等距在单根支由标量行列式和无未知斜率的检验判定。

@@ -102,3 +102,32 @@ $$
  >.095686>.309^2 .
 $$
 In particular (1) also has $q>.309$ everywhere on its respective disk. The estimate requires no derivative bound on the chosen comparison. Those derivatives do enter the registration and the constant-height terms of (3). The same argument with $\epsilon=79\cdot10^{-6}$ gives $Q_\lambda>.308^2$ for continuing from the current error. No such coefficient is inferred from equal areas alone or from a support bound without a comparison to $G$.
+
+
+## The finite coordinate update, including the area correction
+
+The [five-pose calculation](../scripts/r940_a_compensated_axial_height_and_the_same_fixed_hermite_target_with_real_material_retests.py) uses an additional physical field, a finite coordinate sum in place of the exponential, and a final scalar area adjustment. The complete finite inequalities still have a one-square test. The formulas also give a pointwise test at **zero tolerance** on simple branches, for which the open-disk criterion would be inappropriate.
+
+Let $P(p,s)$ be any ambient position family and $Z(p,s)$ any material coordinate family. Fix their other parameters. Write $D$ for differentiation in $p$ at fixed $s$, and a dot for differentiation in $s$. Define
+$$
+ \begin{split}
+ J_\lambda&=(DP)^\top DP-\lambda (DZ)^\top h(Z)\,DZ,\\
+ b_\lambda&=(DP)^\top\dot P-\lambda(DZ)^\top h(Z)\dot Z,\\
+ Q_\lambda&=|\dot P|^2-\lambda h(Z)(\dot Z,\dot Z),\qquad
+ K_\lambda=J_\lambda-b_\lambda^2/Q_\lambda .
+ \end{split}
+$$
+At $s=u(p)$ set $Y=P(p,u(p))$, $\Psi=Z(p,u(p))$. Where $Q_\lambda>0$,
+$$
+ dY^\top dY-\lambda\Psi^*h
+ =K_\lambda+Q_\lambda(du+b_\lambda/Q_\lambda)^2 .                   \tag{5}
+$$
+This follows directly by expanding the chain rule, so the two-sign disk test (4) works with these entries as well.
+
+For example, write $P=H_\tau(F+wW+sV)$, $Z=\psi_0+s e$ in one chart, where $H_\tau$ is the final ambient adjustment, $w$ is a second scalar field and $\psi_0$ the independent material map. Then $\dot P=DH_\tau V$, $DP=DH_\tau(dF+d(wW)+s\,dV)$ at the indicated argument. Use $\dot Z=e$, $DZ=d\psi_0+s\,de$. Here $\tau$ is the one scalar computed for the entire updated surface, held spatially constant. A per-point choice of $\tau$ would require additional derivatives. With $w=0$, $\psi_0$ the identity and $\tau=0$ corresponding to $H_0=I$, the radial choice $e=h^{-1}(V\cdot dF)$ again gives (2) for variation of the height alone. Formula (5) remains exact for nonzero $w,\tau$ and a changed $\psi_0$ even when that linear cancellation no longer holds at the new base. For the numerical comparison interpolant and the altered physical maps positivity of $Q_\lambda$ has to be checked afresh.
+
+For exact equality take $\lambda=1$, write $Q,b,K$ without subscripts and let $D_0(p,s)=\det K(p,s)$ in local coordinates. Suppose $D_0$ is $C^1$ and $Q>0$ on the region in question. At a simple zero $D_0=0$ with $\partial_s D_0\ne0$, use the unique nearby root $s=s(p)$ supplied by the implicit function theorem. This branch is exactly isometric as a registered first form if and only if everywhere on it
+$$
+ K+Q\left(\frac bQ-\frac{d_p D_0}{\partial_s D_0}\right)^2=0 .        \tag{6}
+$$
+Indeed (5) implies $\det K=0$ by rank, and on a simple branch $ds=-d_pD_0/\partial_sD_0$. Substitution gives the converse too. The quotient is coordinate invariant on this zero set since multiplying a determinant by a nonzero frame factor multiplies both derivatives by the same factor there. The test removes the slope unknown entirely on such a branch. It does not handle multiple roots or replace the required $C^2$ regularity, registration and physical embedding checks.
