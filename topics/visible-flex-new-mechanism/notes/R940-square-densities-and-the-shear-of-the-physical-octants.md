@@ -353,3 +353,25 @@ Archive 16749768754 SHA-256 14d1f79ed15f9ac970f23f6ef2fe4bbdd44a827c24dd46bfcb21
 | 55 | f9074f76acf0ec6329669aa8a4b84b1696a996622107c2b24e0c452eb652b302 | 0a9e05b911bbe89285086e9939e9e7f7f9f9a47e54dfb57818de3a02d38de7b5 |
 | 97 | e54590a59abc3bcb052f3ac8bed7abaf48ac62fe8c5c20c0ad6eb960422f1a85 | d098bbe88fe6f6e61b0eb6f80976ae41192db37b9e2329f8687036ace21c1b3d |
 | 65 | d423023a068cc049891bdaf2c0628b888bd018e4beb2d17b86ce7d862c014c01 | a58f7b0f3a5c81f846c7c1ea6b75bbddb0858177c894ba2419335e2083195360 |
+
+## Independent transverse heights and inverse coordinate maps with a single tensor
+
+[Program](../scripts/r940_joint_transverse_and_material_positions_with_one_symmetric_metric_after_all_four_scalar_adjustments.py) at 088b324833c7a22ba39d87d8302ad79102e95fd7, [run 49286751279](https://github.com/Rogerhu12/math-research-public/actions/runs/49286751279), job 151643323372. Start from the [four physical adjustments](../results/R940-a-whole-sphere-with-exact-area-everywhere-and-the-entire-metric-on-three-closed-mirrors.md) at times $0,3,4,9,22,24,37.5,45,71$. Compute the adjustments with six radial labels per span and 960 angular divisions, setting the area target numerically to 23.06099610645241. The maximum absolute axis logarithm and fourth coefficient are below 33.123 and 8.820 millionths respectively. Retain these same parameters at all test resolutions. The edge and area conditions in the theorem are exact for its construction. This new run only uses quadrature, and the subsequent free physical update can alter both conditions.
+
+At each time use the [transverse chart](../results/R940-a-single-transverse-scalar-with-degree-ten-geometry-for-the-entire-nearby-thick-sphere.md) and a two-component inverse material map with 5649 scalar variables in total, on 49 radial knots and 40 angular spans. The reference frame comes from the physical middle. In the linear solve give each label and time two matrix variables, one for the pulled residual and one for the trial center. One projection fits the residual by the actual linearized graph and material columns with focal rows, and takes the symmetric mean for the center. The other projection keeps the average of the two matrices and clips their difference to a spectral ball. The dual updates use relaxation 1.58. Include 98328 spatial labels and repeat 90 times. The last sampled linear spectral maximum is 76.133 ppm. The worst shortfall from the chosen linear focal **reserve** is 58.319 millionths.
+
+Recompute the nonlinear graph, actual normals and both curvature signs using radius .29868. At each resolution apply the same interpolated center increment in the independently recomputed middle frame. Compare with the inverse coordinate map by evaluating the interpolated tensor at the moved coordinate. At level zero the comparison tensor already includes the center increment. The following values are sampled only.
+
+| Angular divisions | Radial labels per span | Zero step ppm | Half step ppm | Full step ppm | Full minimum focal margin |
+|---:|---:|---:|---:|---:|---:|
+| 480 | 4 | 138.995 | 107.933 | 87.297 | .00001165 |
+| 720 | 5 | 140.279 | 109.099 | 86.478 | .00001447 |
+
+The finer peak is at time 37.5 near $(.0174,.07636)$. The maximum sampled change of physical position is below .00002574 and the minimum anisotropic support test exceeds .05831. The middle graph and material maps in this solve have no final exact exchange projection. Neither all-time coverage nor interval verification is supplied.
+
+| Item | SHA-256 |
+|---|---|
+| Archive 16748964909 | b3c2d0853d703c5dcbb768f68e12247873a6536387510299ac410a7d6ccf14c8 |
+| joint-graph.npz | 6d0dc935a75b03f95ca9db82b425b4e20136927cea3b7f90fdae4b43b1b52ff3 |
+| Training retest | 89eb560bc7f69961528d7b85981ce06745ac533ed58e567a6375188654270df6 |
+| Independent retest | 97be85f0fee39fdb52757b3c950a0ac70d7c831d284ead1583984c0ca6b27e00 |

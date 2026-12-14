@@ -265,3 +265,5 @@
 - 2026-12-14 12:32:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。143姿改标扩至285姿真时间，再以八分时间复价，固定原实像和端标。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
 
 - 2026-12-14 12:35:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。实高支撑避开三镜和紧带，线性投影保一阶总面积，再做面积与中姿交换校正。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+
+- 2026-12-14 12:36:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。九姿直伸高和双材标共靶实算，独测86.478 ppm，位移<25.74μ，未作整时证。短时GitHub限流已恢复。
