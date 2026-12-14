@@ -3,8 +3,8 @@
  "tail_length": 0.45,
  "radial_intervals": 112,
  "pole_intervals": 41,
- "pole_terms": 10,
- "harmonics": 28,
+ "pole_terms": 12,
+ "harmonics": 30,
  "angles": 65,
  "offsets": [
   0,
@@ -19,10 +19,10 @@
   0.933
  ],
  "check_angles": 193,
- "check_pole": 81,
+ "check_pole": 101,
  "iterations": 24,
- "damping": 1e-7,
- "tolerance": 2e-9,
+ "damping": 1e-8,
+ "tolerance": 5e-12,
  "advance_tolerance": 9e-7,
  "curvature_soft": 4.4,
  "curvature_ceiling": 4.75,
@@ -31,11 +31,11 @@
   0
  ],
  "recovery_angles": 129,
- "recovery_pole": 51,
- "recovery_radial": 501,
- "ode_rtol": 1e-11,
- "ode_atol": 1e-13,
- "purpose": "Use the two genuinely sub-ppm .071/.072 physical chord states as a secant predictor, retaining the exact reference background. Directly solve all three actual Gram equations. Price actual first and second position derivatives using exact angular orthogonality and separate radial quadrature, and use the fine grid during every curvature penalty and trial acceptance. The first direct .071 trial developed a hidden radial curvature spike; this run explicitly resolves that failure.",
+ "recovery_pole": 101,
+ "recovery_radial": 601,
+ "ode_rtol": 4e-14,
+ "ode_atol": 3e-16,
+ "purpose": "Keep exactly the same four frozen metric parameters, original time/phase scope and nontrivial chord window. Represent positions above the exact rotational embedding of this fixed metric, not merely the original zero-profile reference. Its height is the integral of exp(h)*r*a_bg, and its two radial jets are evaluated analytically. Verify the zero-correction actual Gram error first. Then fit the previously best full physical input and minimize actual Gram directly on every retained knot and 30 Fourier harmonics. The preceding reference-only representation stopped at 3.964e-10, worse than the old frame input.",
  "ramp_knots": 17,
  "canonical_fit": true,
  "mean_profile_gauge": false,
@@ -147,58 +147,138 @@
   0.955,
   0.959,
   0.962,
-  0.965
+  0.965,
+  0.3955,
+  0.397,
+  0.3985,
+  0.4,
+  0.402,
+  0.404,
+  0.41,
+  0.414,
+  0.418,
+  0.422,
+  0.426,
+  0.43,
+  0.438,
+  0.886,
+  0.89,
+  0.894,
+  0.898,
+  0.902,
+  0.906,
+  0.91
  ],
+ "frozen_metric": {
+  "parameters": [
+   -0.024804483503863144,
+   0.000003159077252478794,
+   0.018593234954351723
+  ],
+  "h2": -0.00001563263259224231
+ },
+ "axisymmetric_metric_base": true,
  "normal_solver": "cholmod",
- "dynamic_free_axis": true,
+ "normal_rebuild_every": 6,
+ "refinement_ranges": [
+  [
+   0.245,
+   0.304
+  ],
+  [
+   0.6,
+   0.92
+  ],
+  [
+   1.395,
+   1.451
+  ],
+  [
+   0.205,
+   0.245
+  ],
+  [
+   0.92,
+   1.18
+  ],
+  [
+   1.2,
+   1.395
+  ],
+  [
+   0.16,
+   0.205
+  ],
+  [
+   0.12,
+   0.16
+  ]
+ ],
+ "refinement_levels": [
+  [
+   [
+    0.425,
+    0.55
+   ],
+   [
+    0.315,
+    0.35
+   ],
+   [
+    0.4,
+    0.425
+   ],
+   [
+    1.175,
+    1.2
+   ],
+   [
+    1.425,
+    1.451
+   ]
+  ],
+  [
+   [
+    0.38,
+    0.39
+   ],
+   [
+    0.55,
+    0.58
+   ]
+  ]
+ ],
  "max_seconds": 2400,
- "fundamental_mode": 2,
- "extra_metric_degrees": [
-  1,
-  2,
-  3,
-  4,
-  5,
-  6
- ],
- "position_harmonics": 28,
- "chord_targets": [
-  0.073,
-  0.074,
-  0.075,
-  0.077,
-  0.08,
-  0.085,
-  0.095,
-  0.11,
-  0.14,
-  0.18,
-  0.24,
-  0.32,
-  0.42,
-  0.55,
-  0.68
- ],
- "marker_x": 0.69,
+ "ode_max_polar": 0.01,
+ "ode_max_radial": 0.006,
+ "stagnation_window": 8,
+ "stagnation_rms_fraction": 0.000001,
  "marker_tolerance": 1e-8,
- "physical_regularization": 0.000001,
  "focus_ceiling": 0.985,
+ "min_radial_support_ratio": 0.21,
  "fit_first_weight": 0.02,
  "fit_second_weight": 0.0002,
- "seed_state": "inputs/gc-state-01.npz",
- "seed_state_sha": "08bde1e13f60f1356fbe0c2e941c28da67fcb2995e23a37c62a7866f5a2de59f",
- "seed_positions": "inputs/gc-positions-01.npz",
- "seed_positions_sha": "3f7153a7ce7479b7c241bd74a8e3df002fa2cc1be18ce0d57a20fca24c289ebf",
+ "seed_state": "inputs/gc-state-00.npz",
+ "seed_state_sha": "efc9bc94e067fc1e37feb582f0196672d2de2202d2d34ed1961b471385026391",
+ "seed_positions": "inputs/gc-positions-00.npz",
+ "seed_positions_sha": "abfd3ab63ea96431818b8e0e9eaff48bfbb26eb03d4d5dd336dba402c91219ab",
+ "position_harmonics": 30,
+ "fundamental_mode": 2,
  "reference_position_base": true,
- "normal_rebuild_every": 6,
- "predictor": {
-  "seed_state": "inputs/gc-state-00.npz",
-  "seed_state_sha": "0ffec8ac47cc1ac31955a7979e1a70d02d5faefe2026ae67ff20a2f4aa9005d3",
-  "seed_positions": "inputs/gc-positions-00.npz",
-  "seed_positions_sha": "e09a2afa1e30c2c8fa127b1a04535763db7d5e5a21451a16f9462605be12dd53"
- },
- "second_derivative_regularization": 1e-8,
- "check_curvature_during_search": true,
- "trial_metric_limit": 0.00005,
- "min_radial_support_ratio": 0.21
+ "fixed_metric": [
+  -0.024804483503863144,
+  0.000003159077252478794,
+  0.018593234954351723,
+  -0.00001563263259224231
+ ],
+ "extra_metric_degrees": [],
+ "chord_targets": [
+  "initial"
+ ],
+ "marker_x": 0.69,
+ "chord_constraint": false,
+ "preserve_chord_window_fraction": 0.01,
+ "physical_regularization": 0,
+ "frozen_axis_position_base": true,
+ "check_curvature_during_search": true
 }

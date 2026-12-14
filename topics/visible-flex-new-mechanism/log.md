@@ -430,3 +430,5 @@
 
 - 2026-12-14 13:49:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。受反向接触点推动，纯角再配准改两侧真实时间参数，分层过整支撑。
 - 2026-12-14 13:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [七区实补和三格五次](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md#sixteen-disjoint-changes-and-a-three-cell-angular-quintic)。49298547906 的319对全过75.75，合十六无交区后12218对过75.75，余22仍按76.4；真管和同刻两宏不变。
+
+- 2026-12-14 13:51:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 同一g不变：把其精确旋转嵌入作为背景，解真实非旋转位置修正；先核零修正三项Gram，再从原4.3308e−11实际输入拟合精化。上一直接基底3.9639e−10停滞集中在径区，改背景消掉已知轴对称部分的样条逼近误差，保真弦窗口与所有旧节点。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。

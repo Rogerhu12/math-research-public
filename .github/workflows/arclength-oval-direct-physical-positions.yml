@@ -43,57 +43,45 @@ jobs:
           assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()=='851965b69b0fdadf1d63401ff03ffd742438315f'
           print('Verified pinned geometric helper',len(data),flush=True)
           PY
-      - name: Restore the ninth-reference starting state and actual positions
+      - name: Restore verified position inputs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python - <<'PY'
-          import hashlib,io,os,time,urllib.request,urllib.error,zipfile
+          import hashlib,io,json,os,time,urllib.request,urllib.error,zipfile
           from pathlib import Path
           class NoRedirect(urllib.request.HTTPRedirectHandler):
            def redirect_request(self,*args,**kwargs):return None
-          api='https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16752798178/zip'
-          request=urllib.request.Request(api,headers={'Authorization':'Bearer '+os.environ['GITHUB_TOKEN'],'Accept':'application/vnd.github+json'})
-          data=None
-          for attempt in range(5):
-           try:
-            try:
-             response=urllib.request.build_opener(NoRedirect).open(request,timeout=120)
-            except urllib.error.HTTPError as e:
-             if e.code not in [301,302,303,307,308]:raise
-             response=e
-            if response.getcode() in [301,302,303,307,308]:
-             location=response.headers['Location']
-             if not location.startswith('https://'):raise ValueError('non-HTTPS artifact redirect')
-             with urllib.request.urlopen(location,timeout=180) as stream:data=stream.read()
-            else:data=response.read()
-            break
-           except Exception:
-            if attempt==4:raise
-            time.sleep(5*(attempt+1))
-          assert hashlib.sha256(data).hexdigest()=='54650bed14ab19910ebefaaf1bb4b1be02d6c52722a45bbc6d963e76fdf9eedc'
-          with zipfile.ZipFile(io.BytesIO(data)) as archive:
-           names=[n for n in archive.namelist() if n.rsplit('/',1)[-1]=='gc-state-01.npz']
-           assert len(names)==1
-           state=archive.read(names[0])
-           pnames=[n for n in archive.namelist() if n.rsplit('/',1)[-1]=='gc-positions-01.npz']
-           assert len(pnames)==1
-           positions=archive.read(pnames[0])
-           p0=[n for n in archive.namelist() if n.rsplit('/',1)[-1]=='gc-state-00.npz']
-           q0=[n for n in archive.namelist() if n.rsplit('/',1)[-1]=='gc-positions-00.npz']
-           assert len(p0)==len(q0)==1
-           previous_state=archive.read(p0[0]);previous_positions=archive.read(q0[0])
-          assert hashlib.sha256(state).hexdigest()=='08bde1e13f60f1356fbe0c2e941c28da67fcb2995e23a37c62a7866f5a2de59f'
+          specs=json.loads(r'''[{"archive":16745780369,"sha":"65a77b511316af3a94cbd317af18a7bfca7e5d180cafd388b0b2e7dd9c51e36e","files":[{"name":"gc-state-00.npz","sha":"efc9bc94e067fc1e37feb582f0196672d2de2202d2d34ed1961b471385026391"},{"name":"gc-positions-00.npz","sha":"abfd3ab63ea96431818b8e0e9eaff48bfbb26eb03d4d5dd336dba402c91219ab"}]}]''')
           dest=Path('inputs');dest.mkdir(exist_ok=True)
-          (dest/'gc-state-01.npz').write_bytes(state)
-          assert hashlib.sha256(positions).hexdigest()=='3f7153a7ce7479b7c241bd74a8e3df002fa2cc1be18ce0d57a20fca24c289ebf'
-          (dest/'gc-positions-01.npz').write_bytes(positions)
-          assert hashlib.sha256(previous_state).hexdigest()=='0ffec8ac47cc1ac31955a7979e1a70d02d5faefe2026ae67ff20a2f4aa9005d3'
-          assert hashlib.sha256(previous_positions).hexdigest()=='e09a2afa1e30c2c8fa127b1a04535763db7d5e5a21451a16f9462605be12dd53'
-          (dest/'gc-state-00.npz').write_bytes(previous_state)
-          (dest/'gc-positions-00.npz').write_bytes(previous_positions)
-          print('Verified ninth-reference starting state',len(state),flush=True)
-          
+          for spec in specs:
+           api='https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/'+str(spec['archive'])+'/zip'
+           request=urllib.request.Request(api,headers={'Authorization':'Bearer '+os.environ['GITHUB_TOKEN'],'Accept':'application/vnd.github+json'})
+           data=None
+           for attempt in range(5):
+            try:
+             try:response=urllib.request.build_opener(NoRedirect).open(request,timeout=120)
+             except urllib.error.HTTPError as e:
+              if e.code not in [301,302,303,307,308]:raise
+              response=e
+             if response.getcode() in [301,302,303,307,308]:
+              location=response.headers['Location']
+              if not location.startswith('https://'):raise ValueError('non-HTTPS artifact redirect')
+              with urllib.request.urlopen(location,timeout=180) as stream:data=stream.read()
+             else:data=response.read()
+             break
+            except Exception:
+             if attempt==4:raise
+             time.sleep(5*(attempt+1))
+           assert hashlib.sha256(data).hexdigest()==spec['sha']
+           with zipfile.ZipFile(io.BytesIO(data)) as archive:
+            for item in spec['files']:
+             names=[n for n in archive.namelist() if n.rsplit('/',1)[-1]==item['name']]
+             assert len(names)==1
+             payload=archive.read(names[0])
+             assert hashlib.sha256(payload).hexdigest()==item['sha']
+             (dest/item.get('as',item['name'])).write_bytes(payload)
+             print('Verified input',item['name'],len(payload),flush=True)
           PY
       - name: Fit and solve all three actual Cartesian Gram equations
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports

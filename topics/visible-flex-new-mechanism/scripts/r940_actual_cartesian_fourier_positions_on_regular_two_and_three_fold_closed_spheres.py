@@ -24,8 +24,37 @@ def angular(theta,kind,w,d):
  q[np.abs(q)<3.e-14]=0.
  return (w**d)*q
 
+
+def prepare_frozen_position_background(ref,cfg):
+ if not cfg.get('frozen_axis_position_base'):return
+ from scipy.integrate import solve_ivp
+ assert cfg.get('fixed_metric') is not None and cfg.get('reference_position_base')
+ pars=np.asarray(cfg['fixed_metric'],float)
+ ref.position_metric=dict(parameters=pars[:-1].tolist(),h2=float(pars[-1]))
+ ref.position_parameters=pars
+ def rhs(x,value):
+  rho=(ref.L-x)/ref.cut if x>=ref.X else -1.
+  xx=np.array([x]);pp=np.array([rho])
+  g=ref.geometry(xx,pp);aa,nn,ax,h,K=base.frozen_axis(ref,xx,pp,ref.position_metric)
+  return [float(np.exp(h[0])*g['r'][0]*aa[0])]
+ sol=solve_ivp(rhs,[0.,ref.L],[0.],method='DOP853',rtol=2.5e-14,atol=3.e-16,max_step=.002,dense_output=True)
+ assert sol.success
+ ref.position_solution=sol
+ ref.position_height=float(sol.y[0,-1])
+ ref.position_pole_curvature=float(np.sqrt(ref.kappa**2+2*pars[-1]/ref.cut**2))
+ log('CART_FROZEN_ROTATIONAL_BASE',height=ref.position_height,pole_curvature=ref.position_pole_curvature,
+     evaluations=sol.nfev,metric_parameters=pars.tolist(),seconds=time.monotonic()-START)
+
 def reference_position_jets(ref,x,rho,theta):
  g=ref.geometry(x,rho);ct=np.cos(theta);st=np.sin(theta)
+ if hasattr(ref,'position_solution'):
+  actual_x=np.where(rho<0,x,ref.L-ref.cut*rho)
+  aa,nn,ax,h,K=base.frozen_axis(ref,x,rho,ref.position_metric)
+  hx=base.metric_profiles(ref,x,rho)[1]@ref.position_parameters
+  g['z']=ref.position_solution.sol(actual_x)[0]
+  g['zx']=np.exp(h)*g['r']*aa
+  g['zxx']=np.exp(h)*(hx*g['r']*aa+g['rx']*nn)
+
  nr=len(x);nt=len(theta)
  def vector(a,b,c):
   v=np.empty((nr,nt,3));v[:,:,0]=a;v[:,:,1]=b;v[:,:,2]=c;return v.reshape(-1,3)
@@ -142,7 +171,7 @@ class Cartesian:
    if kind=='z' and n in [0,1]:
     p[n]=c[sl][-D.np:]
   height=float(p[0][0]);mean=float(2*p[0][1]/self.ref.cut**2);an=float(2*p[1][0]/self.ref.cut**2) if self.mode==2 and 1 in p else 0.
-  if self.cfg.get('reference_position_base'):height+=self.ref.H;mean-=self.ref.kappa
+  if self.cfg.get('reference_position_base'):height+=getattr(self.ref,'position_height',self.ref.H);mean-=getattr(self.ref,'position_pole_curvature',self.ref.kappa)
   return height,mean+an,mean-an
  def waist_defect(self,z):
   c=self.full(z);err=0.
@@ -421,6 +450,7 @@ def solve(model,z,target,stage,out):
 def main():
  cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(parents=True,exist_ok=True)
  ref=Reference(cfg)
+ prepare_frozen_position_background(ref,cfg)
  log('CART_RESOURCE',physical_memory_mb=int(os.sysconf('SC_PAGE_SIZE')*os.sysconf('SC_PHYS_PAGES')/1048576),
      cgroup_memory=Path('/sys/fs/cgroup/memory.max').read_text().strip() if Path('/sys/fs/cgroup/memory.max').exists() else None)
  if cfg.get('restore_direct'):
@@ -428,7 +458,7 @@ def main():
   assert sha(cfg['restore_direct']['input'])==cfg['restore_direct']['sha']
   knots=rd['knots'];oldcfg=json.loads(str(rd['config']))
   assert cfg['position_harmonics']==oldcfg['position_harmonics'] and cfg['pole_terms']==oldcfg['pole_terms']
-  for key in ['fundamental_mode','reference_position_base','extra_metric_degrees','fixed_metric']:assert cfg.get(key)==oldcfg.get(key)
+  for key in ['fundamental_mode','reference_position_base','frozen_axis_position_base','extra_metric_degrees','fixed_metric']:assert cfg.get(key)==oldcfg.get(key)
   model=Cartesian(cfg,ref,knots);z=rd['z']
   assert z.shape==(model.nz,)
  else:
@@ -436,6 +466,10 @@ def main():
   assert sha(cfg['seed_state'])==cfg['seed_state_sha']
   knots=np.unique(np.r_[seed['knots'],cfg.get('extra_position_knots',[]),cfg.get('waist_width',.2)])
   model=Cartesian(cfg,ref,knots);z=fit_original(model,cfg,out)
+ if cfg.get('frozen_axis_position_base'):
+  rstats=model.metric(np.zeros(model.nz))[1]
+  log('CART_ROTATIONAL_BASELINE',stats=rstats)
+  assert rstats['metric_peak']<5.e-12 and abs(rstats['chord'])<1.e-13
  previous_z=None
  if cfg.get('predictor'):
   pcfg=dict(cfg);pcfg.update(cfg['predictor']);previous_z=fit_original(model,pcfg,out)
