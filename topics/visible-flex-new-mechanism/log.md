@@ -289,3 +289,5 @@
 - B tested the three complete short complementary disks by free Cartesian shape updates and by a shared harmonic boundary clock, with held mesh and derivative checks. The true initial area and distance construction remains separate from these numerical spectra. [Actual positions and receipt](notes/R940-full-clamped-complement-fits-on-the-three-actual-spindle-boundary-traces.md).
 
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_correct_the_last_two_focal_excesses_by_a_scaled_true_time_derivative_matrix.py` 在第1和7段恢复原生法场，调整真实压力行的权重，复核剩余两段。
+
+- 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_correct_the_last_two_focal_excesses_by_a_scaled_true_time_derivative_matrix.py` 修复49252487471的函数头拼接语法错误，保留原7段载入函数和当前修正。

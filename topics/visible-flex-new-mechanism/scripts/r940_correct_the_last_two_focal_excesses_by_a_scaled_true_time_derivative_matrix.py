@@ -592,7 +592,26 @@ def pressure(A,b,relax):
  z=-A.T@x.x
  return z,x.nit,float(np.max(b+A@z))
 
-def def apply(file,sha,n,m,use):
+def preserve(Q,D,j):
+ p=Path('physical-local-foci.npz')
+ assert hashlib.sha256(p.read_bytes()).hexdigest()=='b28ec752e68f9e0544162985e8c9a0d1beb9dd1f1b4c3c7e63d70d2ea08d20e6'
+ data=np.load(p,allow_pickle=False)
+ n,m=384,240
+ idx=data['ix'+str(j)]
+ x=np.zeros(3*(n+1)*(m+1));x[idx]=data['x'+str(j)]
+ a=np.zeros((len(x),3));a[idx]=data['orientation'+str(j)]
+ h=a.reshape(3,n+1,m+1,3).transpose(0,3,1,2).copy()
+ old=max(abs(h[:,:,:2,:2]).max(),abs(h[:,:,:2,-2:]).max())
+ h[:,:,:2,:2]=0.;h[:,:,:2,-2:]=0.
+ report('LOCK',j=j,old=old)
+ for v,u in zip(Q.delta,Normal(D,h).fields(x)):v+=u
+
+def set_curve(D,controls,j):
+ grid,wide,coeff,q,trace,points=controls
+ Q=Curve(D,grid,wide,coeff,q,wide,j,False)
+ Q.update(trace[j])
+ Q.anchor(points)
+ def apply(file,sha,n,m,use):
   p=Path(file)
   assert hashlib.sha256(p.read_bytes()).hexdigest()==sha
   d=np.load(p,allow_pickle=False)
