@@ -22,3 +22,30 @@ The first 13446 selected rows started at 118.678546 ppm and the iteration 25 max
 | Archive 16808543953 | f7682e0d434937b673b1e0da2f24d6a0f10be5dce47f4b762e469ba9f4c2441c |
 | retained.npz | d9236a7ce41c449d7d6f2046500bc96f44e93b8f589b5c9df510e6696b33105e |
 | summary.json | 13acbe231fdef36d5fb941782502c79160b42146dba85ad824ae1be5cf070eb5 |
+
+## Full retesting on each changed support
+
+Numerical evidence. The [program](https://github.com/Rogerhu12/math-research-public/blob/cee8686e2fffbf7deb2844d67478b1df3cdf5ee8/topics/visible-flex-new-mechanism/scripts/r940_full_backtracking_over_every_material_site_of_the_repaired_middle_sphere_at_all_guard_clocks.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/cee8686e2fffbf7deb2844d67478b1df3cdf5ee8/.github/workflows/angular-projection-at-seventeen-spheres.yml) at cee8686e2fffbf7deb2844d67478b1df3cdf5ee8 produced [run 49393435837, job 152023534594](https://github.com/Rogerhu12/math-research-public/actions/runs/49393435837/job/152023534594). Keep $H_1$ and the entire base clock unchanged. Use one $(148,78)$ field at each of the first 71 clocks, with no world scaling. Store all 33407346 rows of the first two grids. A proposed step affects only cells whose cubic support meets its nonzero coefficients at one of the incident clocks. Mark these cells by a five-by-five dilation. Retest all their rows for each of eight candidate factors from .004 to 1 and carry the largest unaffected error into each comparison. Recompute both principal curvatures on the changed rows, use the maximum displacement from the underlying input, and retain new contacts from the three largest factors for the next solve.
+
+The initial maximum over both grids was 118.827718 ppm. Twenty steps were accepted. After 5, 10, 15 and 20 steps the maxima were 102.565066, 97.294545, 94.873181 and 93.751894 ppm or less. The following are complete **sampled** retests from the saved coefficients, using radius .29869 for the curvature margin.
+
+| Radial per span | Angles | Time per link | Evaluations | Peak ppm | $10^6(1-.29869\max|\kappa|)$ |
+|---:|---:|---:|---:|---:|---:|
+| 4 | 240 | 1 | 7079616 | 93.751893 | 1485.996 |
+| 5 | 360 | 2 | 26327730 | 93.744054 | 1349.649 |
+| 6 | 480 | 3 | 62995608 | 99.985415 | 1512.814 |
+| 7 | 600 | 4 | 122297490 | 104.051810 | 1472.815 |
+
+The finest retest peaks at clock zero near $v=.30657143,\ \phi=.76183622$. Its largest sampled displacement from the input is below $.000001208$, the largest sampled initial radius is below $1.493222$, and the axial difference is $.896484760639$. The two independent tests remain over 99 ppm. These figures do not bound the continuum or attain the one ppm goal.
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16808344788 | bca7eb52b4cd4d239b57dc867c2a535f71e69d3ae2267fef32bab2b9000603ef |
+| retained.npz | e8d5ac29fcedc298782e9f1b3e44249ecac2cebe2d53e3e691556086335d7954 |
+| summary.json | c597fe0f251bdc4d00eca3db5c47ba96d3418366fe2edff3b7f23ebb763b0bf9 |
+
+## Directional waist test on this reference
+
+The waist is unchanged by the repair of $X$. Test the ordered arcs starting at the positive first axis in the [waist program](https://github.com/Rogerhu12/math-research-public/blob/f312b5db25bbd0bfb09c5a66b2cb847dfb8a7a5a/topics/visible-flex-new-mechanism/scripts/r940_the_change_of_the_waist_support_at_one_fixed_repaired_middle_with_a_true_tube.py) at f312b5db25bbd0bfb09c5a66b2cb847dfb8a7a5a, [run 49394431317, job 152027066128](https://github.com/Rogerhu12/math-research-public/actions/runs/49394431317/job/152027066128). Use 96 angular subcells in each panel, three radii from .29 to .299 and 65 directions. The upper bound on the initial turn was only to be decreased for cells certified to have negative turn at the comparison and with the required sign of $K$. No such cell was detected in the tested sector, even in the exact-motion variant using either sign of nonzero $K$. No lower bound on the displacements was obtained. This outcome cannot be transferred to a different comparison position.
+
+Archive 16810386648 SHA-256 503013330fc5ac892920074f00d447de35222b2c55b7fe91a7d7063a786bd9b8. The wear.json SHA-256 is a83dba4315f796ac9f3fa7a1925b6e23b44dc77748df9a8615cd2f75bdbcaf22.

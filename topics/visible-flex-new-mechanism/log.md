@@ -84,3 +84,5 @@
 - 2026-12-14 21:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md#fourth-independent-spatial-corrections-with-the-full-tangent-circle)。同H四级叠加、240角115122列，1680×14首姿80.54655→77.22350，44.5姿56.61619→52.71575 ppm；焦峰.998953。独立静姿，仍小于真镜腰所需幅。
 
 - 2026-12-14 21:19:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 49394431317的两首标方向检验在H1无正障，继检同一真中姿和两完整142段每段所有时间Bernstein控制，记录腰转向与横主率代价。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
+
+- 2026-12-14 21:20:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 数值记录。49393435837同一H1两网33407346站全支撑回溯20步，118.828→93.752，独网104.052 ppm，续加入首姿及近钟网。49394431317同H1早腰未复现负转首弦门。
