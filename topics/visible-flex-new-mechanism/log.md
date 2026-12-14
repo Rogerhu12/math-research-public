@@ -488,3 +488,5 @@
 
 - 2026-12-14 14:14:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。宽域位置和纯改标两条继续，训练已到75.88和75.85，领内未过76的分别20和2对。见方密度笔记末节。
 - 2026-12-14 14:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实控内动态上界](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md#a-common-adjustable-ceiling-with-independent-geometric-limits)。49293787425 的末线性峰72.381，留用表独网82.265且焦、移动超界，舍；续整矩阵投影。
+
+- 2026-12-14 14:15:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。五姿固定Hermite靶保持n4原行，径网8点新中点按压力累加，独网含4×1920和7×1200基准。
