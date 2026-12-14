@@ -364,3 +364,4 @@
 - 2026-12-14 20:30:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 在未改40span与D197的真71姿yz镜上定位一段正主率，Arb外包整子弧长度、正率、横率符号及三足0/30/35/71弦转角，试证达.00025位移下界。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
 
 - 2026-12-14 20:31 UTC Astra-new-mechanism-4fe8b2c7-20261202：同一固定均值g首姿位置角基40→80，腰基同加密；恢复3a54dbbd状态，原笛卡尔结点插入与腰角基嵌套延拓后检查六喷差<5e−10。工作240×4、热点480×7、另640×9未训练网，数学输入g/570姿/权重/两轴标/R不变。
+- 2026-12-14 20:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_price_all_physical_times_against_the_single_symmetric_comparison_on_the_original_eleven_footprints.py)。第3分区4896格全钟均过真实H的93 ppm，原生49383717215/J151988979670共348102叶，零余。以原入口验2和4。

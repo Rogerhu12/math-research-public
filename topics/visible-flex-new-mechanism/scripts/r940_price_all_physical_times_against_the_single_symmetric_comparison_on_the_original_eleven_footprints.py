@@ -341,4 +341,4 @@ def main():
     assert not bad
 if __name__=='__main__':main()
 
-# Seats zero and one use exactly the same coefficient test as three.
+# The remaining angular groups continue the unchanged sign tests.
