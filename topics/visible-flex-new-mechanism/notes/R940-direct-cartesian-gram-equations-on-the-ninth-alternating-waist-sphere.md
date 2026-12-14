@@ -162,3 +162,39 @@ The next fixed-g run uses F=F_h+V, starts again from the more accurate saved ful
 
 
 [First frozen Cartesian source](https://github.com/Rogerhu12/math-research-public/blob/0c05ae54622d4c857e615a7e5bc101aed1b6fd7b/topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/0c05ae54622d4c857e615a7e5bc101aed1b6fd7b/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49295628873.
+
+## 2026-12-14 — Eliminate the complete meridian metric zero mode during input search
+
+**Proved algebraic reduction; its use in large-chord construction is a numerical experiment.** The nine selected meridian profiles can be removed from the input search. For a physical Fourier position $F(x,\theta)$ with the exact reflection and polar constraints already in the direct ansatz, define
+$$
+q_F(x)=\frac1{2\pi}\int_0^{2\pi}|F_x(x,\theta)|^2\,d\theta,\qquad
+g_F=q_F(x)\,dx^2+r(x)^2\,d\theta^2.
+$$
+Here the angular radius function $r$ is the same fixed reference function. The complete physical problem becomes
+$$
+R_0=|F_x|^2/q_F-1,\quad
+R_1=\sqrt2\,F_x\cdot F_\theta/(\sqrt{q_F}\,r),\quad
+R_2=|F_\theta|^2/r^2-1.
+$$
+Zero residual is equivalent to an actual isometric embedding of the axisymmetric metric $g_F$. Every exact embedding with this fixed $r$ and an arbitrary positive meridian coefficient is retained, because its meridian coefficient must equal $q_F$. No finite selection of meridian profiles remains. This statement concerns the search for one input: changing $F$ changes $g_F$ in general.
+
+The angular integral is evaluated by exact Fourier orthogonality, not by selecting a few meridians. With the full C2 horizontal coefficients $U_n,V_n$ and vertical coefficients $Z_n$, including the explicit reference contribution,
+$$
+q_F=\tfrac12\sum_n\big((U_n')^2+(V_n')^2\big)
+      +(Z_0')^2+\tfrac12\sum_{n\ge1}(Z_n')^2.
+$$
+For C3, with $X+iY=\sum_k W_k e^{i(1+3k)\theta}$ and $Z=\sum_n Z_n\cos(3n\theta)$, the horizontal term is $\sum_k(W_k')^2$. These formulas follow by integrating the cosine and sine cross terms. The background contributes $\sqrt2 r'$ to $U_0'$ in C2, $r'$ to $W_0'$ in C3, and its actual height derivative to $Z_0'$.
+
+The exact chain rule is included in the physical Jacobian:
+$$
+\delta R_0=\frac{2F_x\cdot\delta F_x}{q_F}
+             -\frac{|F_x|^2}{q_F^2}\delta q_F,\qquad
+\delta R_1=\frac{\sqrt2(\delta F_x\cdot F_\theta+
+ F_x\cdot\delta F_\theta)}{\sqrt{q_F}r}
+             -\frac{R_1}{2q_F}\delta q_F.
+$$
+Here $\delta q_F=2\langle F_x\cdot\delta F_x\rangle_\theta$. The third row is unchanged. Holding the angular mean fixed in these rows would be a different and incorrect Newton matrix. The executable checks the mean against the independently integrated finite Fourier samples and checks the complete Jacobian by centered differences.
+
+The waist parities make $q_F$ even across the waist. The fixed leading polar coefficients give $q_F=1+O(\rho^2)$, even in $\rho$, at the regular pole. Thus the resulting metric has the same required reflection and polar regularity as the position ansatz. Positivity is tested directly. The curvature Jacobian remains the one of the actual physical position; it does not substitute curvature of a comparison metric.
+
+This removes a concrete restriction on possible inputs. It does **not** pass the fixed-$g$ refinement requirement: after obtaining a useful static position, its complete function $q_F$ must be frozen and evaluated unchanged during all spatial, frequency and time refinements. The all-time embedding, reach and nonzero image-displacement requirements are also still open. The source includes this as the explicit \`free_meridian_average\` option; it cannot be combined with \`fixed_metric\`.
