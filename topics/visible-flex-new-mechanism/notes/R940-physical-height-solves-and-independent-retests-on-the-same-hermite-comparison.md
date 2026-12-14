@@ -391,3 +391,33 @@ The five- and seven-site grids give less than 73.48 ppm, while the ten-site test
 | retained.npz | 82d69a9146607c4e83a9bf9d5aee3f0e20f2803b6c08f157aa9fdcb97967ef75 |
 | retested.npz | 3e2b96cddcdc16be79701cee6b5384e8f65eff960f17ae4bc090d77e9141336e |
 | Tables | 939d038b1ff18e1ae2960288959d3f92454dada9e933320f4d71129bdcf30af7 |
+
+## Testing both degree-eight spectral signs and degree-eighteen focal signs on the actual cubic links
+
+[Script](../scripts/r940_eighth_degree_material_chord_and_both_eighteenth_degree_curvature_signs_on_the_actual_cubic_links.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/5b6912801d0a9894e8afd204e0333174c4e21ad7/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 5b6912801d0a9894e8afd204e0333174c4e21ad7, [run 49328860655](https://github.com/Rogerhu12/math-research-public/actions/runs/49328860655), job 151792155989. Freeze the symmetric comparison above. Fit clocks 54.5 through 56.5 in half steps on the eight-site grid with 960 angular intervals, starting from the previous pose and projecting its predictor onto the new four homogeneous variation rows. Each pose uses at most two active sets, with 135 and 95 projections. Reconstruct the true cubic at the four equally spaced times of each half step. Subtract the original endpoint positions from the fitted positions and add just the affine interpolation of those two differences to the original cubic. Normalize the affine chord of the two material maps.
+
+Use the [full matrix tests](../results/R940-four-polynomial-tests-for-an-entire-time-link-between-two-registered-physical-positions.md#both-spectral-signs-on-a-closed-octant). The squared length multiplying the physical Gram matrix has degree two. Its product with the degree-six Gram matrix is tested against the two degree-four comparison matrices elevated to degree eight. For the focal test at .298684 let $D$ be the squared normal numerator, and $l,u$ the positive square roots of its smallest and largest degree-twelve controls. In place of $\sqrt D$ use $(D+lu)/(l+u)$ as a lower bound. Its product with the physical Gram matrix has degree eighteen. Elevate the two signs of the degree-nine second form numerator to this degree.
+
+The squared denominator stays above .999999999969 and the smallest eigenvalue among comparison controls exceeds .20023. The spatial tests have margin over .00498 for both focal signs. The sampled endpoint maximum, 62.62995 ppm, misses the true midpoint maximum of 73.14236 ppm. The highest coefficient price of 76.43280 ppm occurs during the link from 55 to 55.5 near $v=.2073$, $\phi=.7723081940$. The addition over the endpoint prices at some individual labels reaches 31.70713 ppm. These are floating point tests at the stated spatial samples. A positive focal margin and finite denominator there do not prove the full-space bounds.
+
+| Radial sites | Angles | Right clock | Endpoints | Actual midpoint | Coefficient price | Largest addition | Focal margin |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 4 | 480 | 55 | 53.36677 | 63.41221 | 67.34679 | 25.07629 | 0.0057890 |
+| 4 | 480 | 55.5 | 55.33397 | 72.67064 | 76.43280 | 29.77839 | 0.0050008 |
+| 4 | 480 | 56 | 55.42585 | 69.98309 | 73.35678 | 23.71801 | 0.0070230 |
+| 4 | 480 | 56.5 | 55.42585 | 65.10745 | 66.83504 | 18.83440 | 0.0056038 |
+| 7 | 720 | 55 | 58.70009 | 63.67344 | 67.60493 | 25.48362 | 0.0057886 |
+| 7 | 720 | 55.5 | 62.62995 | 72.67064 | 76.43280 | 31.55303 | 0.0050008 |
+| 7 | 720 | 56 | 62.62995 | 73.14235 | 76.18273 | 24.10210 | 0.0069130 |
+| 7 | 720 | 56.5 | 61.26953 | 66.80975 | 68.39469 | 19.64070 | 0.0055535 |
+| 10 | 960 | 55 | 58.05282 | 63.65577 | 67.58662 | 25.63756 | 0.0057887 |
+| 10 | 960 | 55.5 | 62.42931 | 72.73942 | 76.43280 | 31.70713 | 0.0049823 |
+| 10 | 960 | 56 | 62.42931 | 72.26028 | 75.03611 | 24.05583 | 0.0069045 |
+| 10 | 960 | 56.5 | 60.58814 | 67.03768 | 68.71967 | 19.66524 | 0.0055665 |
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16778000720 | f8036fccbabc5aa2201266c8a704aa12648ba1fe2b6e593192ec665579d65f81 |
+| retained.npz | f753b0f0f1c31699bebb31f4aec97462d0eba2e5e4147f77f46f75948eec7a64 |
+| retested.npz | c1038adecffd45bbaa384871575923f986cb368a27e4bb7a390709a14605a9c9 |
+| Tables | 7de05cafcc34101ca575e93460b56a7213562f6638e5a6e7060d25ee889bb43a |
