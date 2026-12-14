@@ -315,3 +315,4 @@
 - 2026-12-14 20:04:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 固定原生49376701952第一步后的真实中姿度量，在其余三级实位移上联用粗细三个空间尺度再精化两轮，重访新焦距.29881及两标。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
 - 2026-12-14 20:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_refine_the_fixed_metric_fit_at_true_inner_clocks_and_integer_position_witnesses.py)。49379246650五姿工作误差峰74.68403，进入新网时选姿滤器影响了冻结靶要求的完整570钟，断言拦截。按每次取姿后恢复原生成器重跑，同一参数与靶。
 - 2026-12-14 20:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_one_realisable_symmetric_target_surface_under_the_570_physical_clock_constraints.py)。另开严格可实现静靶输入，在十一补原真运动不动时只优化一张对称实位曲面的微分作为共同靶。先按570个物理时刻的广义特征值支撑施压，再真计两套加钟网。
+- 2026-12-14 20:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_couple_the_whole_worst_time_link_of_the_fixed_twelve_weight_movie_by_shared_cartesian_controls.py)。49379921946九实姿工作降至69.740121 ppm，审计同遇选姿未复原。保全部参数，按前修补复跑以核更密钟及相邻整段。
