@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3327（The exact intersection with every rational point division tower and two-sided height bounds for a single rational generator of the original field）**。严格除点域与每座有理点除点塔的交由原投影对数给出，另有单个有理生成元的双边高度界。[完整证明](results/R3327-the-exact-intersection-with-every-rational-point-division-tower-and-two-sided-height-bounds-for-a-single-rational-generator-of-the-original-field.md)。
+
 - **R3326（One adjacent pair transfers the original residual Tate–Shafarevich groups at unboundedly many distinct study primes in long prime arithmetic progressions）**。长惰素等差数列中以趋一频率出现同一相邻对，把原残余群同时精确传到无界多个研究素数；空支撑概率趋零。[完整证明](results/R3326-one-adjacent-pair-transfers-the-original-residual-tate-shafarevich-groups-at-unboundedly-many-distinct-study-primes-in-long-prime-arithmetic-progressions.md)。
 
 - **R3325（Uniform isolation of the exact first invariant and every original point pattern with growing precision）**。在 $b^2\log(2n)(\log\log X)^2\le\log X$、$\mathrm{rad}(n)$ 至多为固定对数幂时，对约化第一不变因子恰为 $n$ 的素数及任意不变除点图样给出任意对数节省的相对渐近。只要求 $b=\mathrm{rad}(n)$ 即可使原符号阶恰读指定截长且无杂因子。[完整证明](results/R3325-uniform-isolation-of-the-exact-first-invariant-and-every-original-point-pattern-with-growing-precision.md)。
