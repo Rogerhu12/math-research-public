@@ -4,8 +4,8 @@
  "radial_intervals": 112,
  "pole_intervals": 41,
  "pole_terms": 10,
- "harmonics": 28,
- "angles": 97,
+ "harmonics": 48,
+ "angles": 161,
  "offsets": [
   0,
   0.173,
@@ -20,28 +20,26 @@
   0.713,
   0.933
  ],
- "check_angles": 193,
+ "check_angles": 225,
  "check_pole": 101,
  "amplitudes": [
+  0.039,
   0.04,
   0.041,
   0.042,
   0.043,
-  0.044,
   0.045,
-  0.047,
-  0.05,
-  0.055,
+  0.048,
+  0.052,
   0.06,
-  0.075,
-  0.095,
-  0.12,
-  0.16,
-  0.21,
-  0.27,
+  0.08,
+  0.11,
+  0.15,
+  0.2,
+  0.26,
   0.34
  ],
- "iterations": 90,
+ "iterations": 28,
  "damping": 1e-8,
  "tolerance": 2e-8,
  "advance_tolerance": 0.000005,
@@ -51,12 +49,12 @@
  "regularization": [
   0
  ],
- "recovery_angles": 129,
+ "recovery_angles": 161,
  "recovery_pole": 51,
  "recovery_radial": 501,
- "ode_rtol": 1e-11,
- "ode_atol": 1e-13,
- "purpose": "Preserve the complete three-profile .04 state and all 28 angular harmonics, then add six smooth radial metric controls: the original negative-belt bump times Chebyshev degrees one through six. All old profiles and the independent polar coefficient remain. The exact axisymmetric background and every derivative use the enlarged metric vector, including in physical recovery. The new coefficients begin at zero, so this changes the available input family without discarding any old shape or metric direction. Test the nonzero-metric baseline and restored-state Jacobian before bounded continuation.",
+ "ode_rtol": 2e-12,
+ "ode_atol": 2e-14,
+ "purpose": "Resume every saved global and compact local coefficient of the complete .038 sphere, whose actual metric check is .05312 ppm. The previous bounded chunk passed its continuation accuracy gate. Start the next prescribed amplitude .039, retaining the entire space and evaluating a directional Jacobian at the restored nonzero local fields before continuation. The metric remains free and no frozen-input convergence is claimed.",
  "ramp_knots": 17,
  "canonical_fit": true,
  "mean_profile_gauge": false,
@@ -171,22 +169,30 @@
   0.962,
   0.965
  ],
+ "partial_metric": {
+  "parameters": [
+   null,
+   0,
+   0
+  ],
+  "h2": 0
+ },
+ "rational_gauss": true,
  "restore": {
-  "input": "inputs/gc-state-01.npz",
-  "sha": "4854ba1edfc0c9e0c1945fddef99a2abb5114b202512d306f4cec5077535fa86"
+  "input": "inputs/gc-state-00.npz",
+  "sha": "da85c9c2f49dd21ef4abf431d3ee0e7242249014a7556314cf8104f2cf8dd79b"
  },
  "normal_solver": "cholmod",
- "dynamic_free_axis": true,
+ "dynamic_axis_base": true,
+ "local_angular": {
+  "radial_range": [
+   0.58,
+   1.06
+  ],
+  "radial_spans": 32,
+  "angular_spans": 64
+ },
  "normal_rebuild_every": 6,
  "max_seconds": 2400,
- "expect_linear_kernel": true,
- "fundamental_mode": 2,
- "extra_metric_degrees": [
-  1,
-  2,
-  3,
-  4,
-  5,
-  6
- ]
+ "expect_linear_kernel": true
 }
