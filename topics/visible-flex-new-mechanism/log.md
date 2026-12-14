@@ -304,3 +304,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 
 - 2026-12-14 16:25:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。D174同靶与各材坐标不变，保原修正，叠720×480三分量物理场，用八网训练并复测四网。更新角投影工流。
 - 2026-12-14 16:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [双网四次二四组全时区间](scripts/r940_enclose_the_next_four_quartic_sectors_after_adding_the_real_fine_belt_step.py)。同49308755090实285表，余p=2,4两组共4896对，单队列按原阈值核定双主率、位移和共张量。
+
+- 2026-12-14 16:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实表混合17价](notes/R940-eight-signed-physical-matrices-and-a-free-metric-in-the-quartic-control-update.md#mixing-both-physical-search-results-before-the-maximum)。49330260335/J151797156918，两格最低11/16，75.09632，独验1200×11×16给75.136688，真最大样本移到.12199。
