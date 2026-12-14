@@ -299,3 +299,5 @@
 - 2026-12-14 09:20:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 第9同一g实际误差已到2.85998e−10；保留47个既有中点，再细分.237、1.04、1.325余峰邻域，角阶及所有几何输入不变。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_a_first_jet_cylindrical_embedding_test_on_every_point_of_the_sixteen_quartics.py` 对十三层十六段原物的高度与圆柱投影做完整一喷区间检验。
+
+- 2026-12-14 09:22:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。首九姿全部有实改，但720角六分时网误88.108 ppm、焦>1.000448，位置修正需一起保段内焦与共靶谱。

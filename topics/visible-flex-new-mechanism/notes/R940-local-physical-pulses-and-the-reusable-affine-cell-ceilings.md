@@ -243,3 +243,13 @@ Fit an actual spatial position change at each node with 80 angular spans and the
 | Odd | 16733628117 | 722e39667f3ee8f3794feb0d88e8abad07f8cfa3e1120a9ebfe0b3738e4bff3c | fixed-node-1.npz 9b2a812aa5ec3183a585f5a8c14e56f44ad590df0e2213f9d8fcf0f8946e23cf |
 
 The files contain only the new displacement corrections. Sum these with the original 40-span controls after lifting them to the new knot grid. The [early-time repair](../scripts/r940_resolve_the_early_time_pressure_at_one_center_then_retest_all_updated_nodes.py) uses a denser regularizer, more contact rows, backtracking on the physical merit, a stronger barrier decrease condition, and an off-grid test for the quadratic-in-time corrections.
+
+## Early-time correction and the off-node failure
+
+[Run 49251924192](https://github.com/Rogerhu12/math-research-public/actions/runs/49251924192), job 151523891719, [program](../scripts/r940_resolve_the_early_time_pressure_at_one_center_then_retest_all_updated_nodes.py) at c4b33ebe5f989183988f4ff5bbc74130d8693e3c. The tighter decrease criterion and higher iteration cap reduce the last tested Newton direction below .000000020 ppm on every training and audit block. The sampled fixed tensor is still defined by the unchanged 286 input forms.
+
+The nine early nodes were refitted. The retained peak errors on the 480 by four-offset mesh were 79.669, 72.770, 70.269, 69.722, 69.086, 68.827, 68.207, 68.209, 67.853 ppm, rounded up. Lift the 40-span array to the finer basis and add all 143 position corrections. Use the unique quadratic interpolant through the added positions at each half step and both endpoints. The original cubic terms remain.
+
+The validation mesh has 720 angular intervals, six offsets on each radial span and six substeps per link. The highest error at the 143 half-step nodes rises to 81.366182 ppm rounded up. Including all intermediate test times gives 88.107868 ppm rounded up near time $46+5/6$, $v=.00575$, $\phi=.18762289458939044$. The measured focal product exceeds 1.00044868 at time $30+1/6$, $v=.021$, $\phi=\pi/180$. The radius was below 1.493217 and the axial half-chord difference above .89647176. The movement from the 123-term positions stayed below .000916306 on this sample set. This trial fails the focal check and the error target.
+
+Native archive 16734611784 SHA-256 231d2cff6ef302ccd8e19c48ab9246b30e15c7cda20c17e20e6f9b960511ec8f. File early-node.npz SHA-256 971fc4522e368692974cff144c34540f2bcbc85c344dde2cd7bc3f80e4a33921. Cumulative position controls in binary64 little-endian row order SHA-256 f1538385f3dcc7154f5a8f32a830d4aa684bafd423acc68a8c730f82dd86938e. Audit SHA-256 5cf3bb3b77c813eb6ec442da83068b9ea49e65ca1e46f377992f5ad8da641ca2.
