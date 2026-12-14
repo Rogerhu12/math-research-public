@@ -110,3 +110,21 @@ $$
 For sufficiently small $\lambda>0$, the strict linear gain at tolerance $E$ absorbs the uniformly bounded quadratic remainder. On the closed complement of the neighborhood the old pointwise optimum is below 76.3 ppm, so the old comparison keeps strict slack at tolerance $E$ for small enough $\lambda$. Local extension of the strict tests and a finite smooth partition of unity give one smooth tensor with error strictly below $E$ everywhere. This proves the claim for the full time domain. Alternatively one can impose the extra reversal-with-exchange symmetry instead of fixing the initial shape, by approximating the target with the symmetric middle metric in place of $G_0$ and averaging in space and time.
 
 The initial diameter assertion follows directly in the fixed-start version. The original reach is at least $.298749$ and the simultaneous displacements satisfy the stated strict tests. Uniform spatial $C^2$ stability of the two-sided chord criterion and the displacement margins is justified in the [physical graph proof](./R940-a-graph-of-peak-costs-on-a-locally-optimal-physical-motion-must-support-balanced-straight-bars.md#a-common-strict-decrease). In either version the changes can be taken sufficiently small to retain the claimed geometry.
+
+## The original forty-interval sphere
+
+The same conclusion holds for the **unmodified** forty-interval motion, keeping the initial surface and the axial marks fixed. Here the two rectangles in the octant are
+$$
+ \begin{array}{ll}
+       110+16/32\le x\le110+19/32,&8/32\le y\le9/32,\\
+       129+13/32\le x\le129+16/32,&8/32\le y\le9/32 .
+ \end{array}
+$$
+They and their spatial reflections contain every label of optimal error at least 78.13867 ppm. This threshold is strictly below the optimum by the [original four directions](./R940-two-real-contact-witnesses-above-78-13867-and-76-36529-ppm-before-and-after-the-physical-changes.md). The [unmodified scan](./R940-three-disjoint-physical-patches-lower-the-uniform-price-of-the-entire-142-link-motion.md#exterior) already covers all closed pairs at 77.25 ppm or below except $(109,76),(110,76),(111,76)$.
+
+The [recheck](../scripts/r940_subdivide_every_physical_contact_above_78_13867_and_certify_one_direction_through_its_support.py) uses the [workflow at aae898b9b](https://github.com/Rogerhu12/math-research-public/blob/aae898b9bcb95a2d9acf8478ba4b0d9994473e29/.github/workflows/angular-projection-at-seventeen-spheres.yml), [run 49297363728](https://github.com/Rogerhu12/math-research-public/actions/runs/49297363728), job 151680232096. Here the reader uses the same forty-interval field, with **no** additional physical field. The checks use the same joint comparison, quartering, analytic continuation and transverse determinant as above, now at threshold $0.00007813867$. At angular indices 109, 110, 111 the counts of accepted boxes were 4, 22, 7 respectively. Three depth-five squares remained, all at 110 and covered by the first rectangle and its paired reflection. For each of the two rectangles, split both space coordinates into four equal parts and bound each transverse determinant by the hull across all 16 subrectangles at each link. Every first-half link on each rectangle passed the absolute lower test $10^{-7}$ for some direction from the same list. No temporal split was necessary. The smallest selected lower bounds exceeded .10032 and .01245 respectively. By (1) and the preceding interpolation argument, arbitrarily small supported physical changes can therefore strictly reduce the optimal uniform error, with the same reach and displacement margins specified in the statement above.
+
+| Object | SHA-256 |
+|---|---|
+| Output archive 16757390156 | 50df5c645117f12a0182a0cad6e117cc626114f014dcfbafee456e246715be60 |
+| stronger-direction.json | a021bc5a4be78e4d1a6d53c08130157fd9364511a48e37fdac20bf2e88dcd943 |

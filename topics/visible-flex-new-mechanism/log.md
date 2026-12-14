@@ -394,3 +394,5 @@
 - 2026-12-14 13:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [真物理多时接触](scripts/r940_alternative_time_contacts_and_shoulder_guards_in_the_global_285_position_fit.py)。逐个排除主接触小时间段补充真实次接触的角和时，照原下标组导。旧123紧项进位移守门，原两格焦区增独网。
 
 - 2026-12-14 13:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [四分与50对替换](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md)。p=3原2446对76.5、110与111两格77，17个侧时控制量覆盖两者。新物已证9802对，余2438。
+
+- 2026-12-14 13:32:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。49297363728 全过，原四十区间实物全峰缩至110内三小方及反射，整时非特征，故同有保首姿真下降。见 [高区实应变](results/R940-every-first-order-metric-change-on-the-remaining-76-3-region-is-available-by-physical-perturbation.md#the-original-forty-interval-sphere)。
