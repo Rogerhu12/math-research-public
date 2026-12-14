@@ -230,3 +230,4 @@
 - 2026-12-14 19:17:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 [宏幅首姿实际修形](notes/R940-a-macro-initial-sphere-and-its-actual-orbits-for-a-rotational-metric.md)：保持腰部弦差 .896484761，5850 个普通镜像 Cartesian/waist 系数的24次真更新，使独立旋转均值 Gram 误差 1.24958→1.06845；实际位移 .0044663、焦 .999777，仍远未到 1 ppm。继而转入固定整族570姿定义的唯一 g 的首姿修正；固定像圆族旧诊断保留。
 
 - 2026-12-14 19:17:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 同一Hermite靶的原三时刻真位置，十二网重心续解，六网实测峰75.7932至73.5923 ppm。较高的两钟都在v=.578875出现峰值。见[独立网表](notes/R940-physical-height-solves-and-independent-retests-on-the-same-hermite-comparison.md#twelve-grids-and-a-new-line-search-on-the-same-fixed-hermite-tensor)。续联动真实全时钟与区间。
+- 2026-12-14 19:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_independent_quarter_link_cartesian_corrections_at_one_same_intrinsic_center.py)。保持570项同一logdet度量、40角列和审计网不动，实位置分段线性修正从72端结加到285四分结，重验真实中时与细网。
