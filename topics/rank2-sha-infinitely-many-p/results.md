@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4352（The first Hecke extraction of the genuine Rankin row has exact filtration $p+r$ before the return to the cubic Hecke weight）**。对原与参考两色，真实好层Rankin行B=θ(D^{pr−1}barα)E_N满足Katz过滤w(F)=pr、w(B)=pr+1、w(UB)=p+r，首抽取必非零；U²B若非零则过滤恰为r+1。乘E_N无Hasse消去由固定零点集合的单一Hecke外邻逐点证明，不依赖变动权特征值大小。原低权投影只在第二抽取后才可使用；该结论本身不界定指定g投影的参考深度或排除原行额外p整除。[完整证明](results/R4352-the-first-hecke-extraction-of-the-genuine-rankin-row-has-exact-filtration-p-plus-r-before-the-return-to-the-cubic-hecke-weight.md)。
+
 - **R3662（One Poincaré section and one cyclic isogeny norm for the entire first wild Rubin orbit of a fixed rank-two Fermat curve）**。完整第一野层的原Rubin Fourier值由同一个Poincaré次数零线丛中的两代数截面读取：真全驯共轭的对偶点Q_u=bar(u)^{-1}P₁，β_u模p²与旧N的CRT使每项位相均为1，Y_{α,j}=pS_α(jP₁)。沿C=<P₁>的乘积成为真实p同源邻曲线的代数函数；先除S再在0取值给B_α，保留原截面Sν(0)=0，且v(Bν/Bη)=(p−1)vR(χ)。此整数<4即原整usual有限；截面非零及极点度O_N(p⁵logp)均有独立证明，但该度不界定目标值的估值。[完整证明](results/R3662-one-poincare-section-and-one-cyclic-isogeny-norm-for-the-entire-first-wild-rubin-orbit-of-a-fixed-rank-two-fermat-curve.md)。
 
 - **R4147（A uniform real phase and an everywhere integral signed slope with a two-fifths bad-order bound on the original inert Fermat spectra）**。逐真网点的J相位在全部无穷权相同，ι(Aν)=cνAν，完整Hermitian式成为真平方。指定带号线性读数Sν=Aν′(0)+H_pAν(0)，其实际周期权为p^{(p+1)/2}(−1)^{k−1}/k²。两原曲共同粗素数集上Sν非零，另标记精确单位且所有p位整；原位至少p整除，坏阶≥4由前四真平方系数强制v_pSν≥ceil((2p+1)/5)。固定三次相位后落Q(i,μ_{p+1}^+)，全分母exp(O(p))、house≤p^{p−1}exp(O(p))。未证两个原行的联合饱和指数或原选定处的严格上界。[完整证明](results/R4147-a-uniform-real-phase-and-an-everywhere-integral-signed-slope-with-a-two-fifths-bad-order-bound-on-the-original-inert-fermat-spectra.md)。
