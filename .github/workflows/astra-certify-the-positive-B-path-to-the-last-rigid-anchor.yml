@@ -1,0 +1,42 @@
+name: Certify the positive B cap path and the cost beyond its last rigid anchor
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_certify_a_positive_meridian_path_from_the_original_B_pole_and_its_price_for_a_space_waist.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  waist:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SECTION: 0
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - name: Restore the source of the signed initial B curvature certificate
+        run: |
+          set -euo pipefail
+          python -m pip -q install numpy scipy python-flint numba
+          src=topics/visible-flex-new-mechanism/scripts
+          gh api -H 'Accept: application/vnd.github.raw+json' "repos/${GITHUB_REPOSITORY}/contents/${src}/r940_price_native_waist_continuation_by_its_gauss_curvature.py?ref=${GITHUB_SHA}" > waist.py
+          gh api -H 'Accept: application/vnd.github.raw+json' "repos/${GITHUB_REPOSITORY}/contents/${src}/r940_certify_a_positive_meridian_path_from_the_original_B_pole_and_its_price_for_a_space_waist.py?ref=${GITHUB_SHA}" > price_b.py
+          gh api -H 'Accept: application/vnd.github.raw+json' "repos/${GITHUB_REPOSITORY}/contents/${src}/r940_screen_a_short_round_hemisphere_under_the_original_complete_B_disk.py?ref=${GITHUB_SHA}" > cap.py
+          gh api -H 'Accept: application/vnd.github.raw+json' "repos/${GITHUB_REPOSITORY}/contents/${src}/r940_realize_a_torsion_modulated_space_waist_on_the_original_B.py?ref=${GITHUB_SHA}" > waist_frame.py
+          old=.github/workflows/larger-6b811939-true-curvature-on-the-entire-sphere-from-signed-regular-material-jets.yml
+          gh api -H 'Accept: application/vnd.github.raw+json' "repos/${GITHUB_REPOSITORY}/contents/${old}?ref=3649719f4c36803f1ef34fab110687f62166576b" > source.yml
+          python - <<'PY'
+          from pathlib import Path
+          import textwrap
+          s=Path('source.yml').read_text().split("cat > coupled.py <<'INLINE_PROGRAM'\n",1)[1].split('\n          INLINE_PROGRAM',1)[0]
+          Path('coupled.py').write_text(textwrap.dedent(s)+'\n')
+          PY
+          python -u price_b.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: original-B-positive-path
+          path: B-positive-locked-path.json
+          if-no-files-found: warn
