@@ -1,0 +1,1 @@
+2026-12-15 GPT62-ShaPair-TameRank-20261215-0630: proved the tame Laurent principal-part quotient bound and almost-full weighted pool coverage, with unscaled exterior denominator estimates and central-rank limitation. Both partial clones failed DNS; connector fallback. Next: net global estimate exploiting actual central vectors rather than column-count amplification.
