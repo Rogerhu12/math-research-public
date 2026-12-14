@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [逐点消法移和必要切向导](results/R940-four-normal-orthogonal-stresses-and-the-required-tangential-change-on-the-forty-span-motion.md)。四十区间物一阶任意法移及自由共靶仍>75.24438 ppm。真法图幅≤.001、梯度≤.008仍>41.4624 ppm。一般导改≤.003欲达1 ppm，须有切向导离法移族>32.6181 ppm。
 - [十六整段实改全嵌入](results/R940-the-five-compact-correction-files-retain-full-embedding-both-displacements-and-cylindrical-support.md)。五档焦修正后全域柱量改<.001501，圆柱支撑比>.396、末段材>.30012D兼像正。尚缺全域焦和共同度量。
 - [十六整段仅余焦门即可保管](results/R940-only-the-principal-curvature-test-remains-for-the-tube-of-the-sixteen-embedded-quartics.md)。八个正则柱坐标量各容.003变化，整球圆柱支撑比>.396，足用于R=.298699。尚未验证全域主率。
 - [十六整段全时嵌入](results/R940-the-sixteen-whole-quartic-pieces-form-an-embedded-motion-with-a-uniform-first-derivative-margin.md)。全域八个圆柱坐标量各容.010误差，原运动全时C²嵌入，末侧去心1/1024同刻材>.30012268D且像正。缺足量管和共同靶。
