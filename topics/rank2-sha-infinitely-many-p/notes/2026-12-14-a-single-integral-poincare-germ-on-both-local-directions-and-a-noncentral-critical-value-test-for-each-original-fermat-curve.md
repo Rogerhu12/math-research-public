@@ -10,6 +10,8 @@ $$
 $$
 Here each $C$ is a classical Eisenstein–Kronecker number on the original lattice. The two numerator terms in (1) use off-center critical values. If $A_{q,p}$ is a $p$-unit, the entire usual $\Sha(F_q/\mathbf Q)[p^\infty]$ is finite. A second sufficient test is a first wild mixed character with original/reference value of valuation $2/(p-1)$ suffices. Both tests apply without a signed two-variable main conjecture. We prove the integral specialization and the requisite two different signed one-variable bounds. A unit in (1) for infinitely many $p$ is still needed for the horizontal problem.
 
+The [two independent first-layer characters](2026-12-07-two-independent-first-layer-characters-and-the-middle-inert-coefficient.md) already use the cyclotomic and anticyclotomic signed bounds together for the curves $y^2=x^3+37^j$, obtaining restrictions on their one-variable strict-coordinate coefficients. Here the two fixed Fermat rows use a two-variable integral Poincaré average, which identifies the entire mixed table and isolates (1) at the critical positions $(2p,2)$ and $(p,1)$. The use of both signed bounds has that earlier priority.
+
 ## The two positions of the old marking
 
 Fix the CM curve of conductor $27$ with a rational algebraic invariant differential, lattice $\Gamma=\Omega O$, and $A=\operatorname{area}(\Gamma)/\pi$. Use the reduced Kronecker function $\Theta(z,w)$ and the pairing $\langle z,w\rangle=\exp((z\bar w-w\bar z)/A)$. Set $R_a=a\Omega/M$ and let $c_\alpha(a)=\overline{\epsilon(a)\alpha((a))}$ on the units of $O/M$, extended by zero, with $D((a))=\epsilon(a)a$ the conductor-$27$ Grössencharacter. Write
