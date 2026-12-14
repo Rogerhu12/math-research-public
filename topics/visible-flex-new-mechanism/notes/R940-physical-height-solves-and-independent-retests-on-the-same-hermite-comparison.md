@@ -513,3 +513,31 @@ Over these four grids the conservative price changes from 76.47638 to 73.45027 p
 | Archive 16780217287 | d83b370d0ce082e5d471feabf4648780e26a321436c949269014e022ade9fee1 |
 | retested.npz | 1d8449bfd8f8bc5794df54e4a6ed331defadb079eac18daa697a0ec8a321a06a |
 | Tables | 2079e0101c664f68ddc99d4278c2af1ce2fd3bd763e962c9dc8427c1ff8dea47 |
+
+## Nested Cartesian fields at twice both resolutions
+
+[Script](../scripts/r940_double_both_cartesian_resolutions_at_the_fixed_poses_and_retest_the_unmoved_material_charts.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/1cd15cecccbb651ba3f7ef95263385a729981935/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 1cd15cecccbb651ba3f7ef95263385a729981935, [run 49334517770](https://github.com/Rogerhu12/math-research-public/actions/runs/49334517770), job 151812505351. Retain the preceding physical correction, the same Hermite comparison and the same three material charts. Add a second physical cardinal bicubic field with 720 radial and 480 angular intervals, using the same polar and mirror rules. Keep both fields in the position when taking both derivatives. Use all eight preceding grids in the training set, with at most 6200 strain rows and 2300 focal rows per update. Try 20 updates with target 65.5 ppm and the same nominal 90 ppm focal margin at .29871. Retain the tested position with smallest merit at each clock. The central differences of its row formulas at the original position disagree with the analytic derivatives by less than $6.27\cdot10^{-7}$ in ppm and $5.41\cdot10^{-9}$ in the weighted focal units.
+
+The training peaks decrease to 70.09497, 70.26194 and 68.03567 ppm. The late iterates overshoot, reaching 144.80 and 107.92 ppm on the first two poses in the last round. Retaining the best actual position matters. On the following four additional grids the worst spectral error changes from 76.20405 to 74.02420 ppm. The smallest retested focal margin goes from 100.80463 to 104.01573 ppm. The largest sampled displacement from this second field alone is below $5.73\cdot10^{-8}$. The saved table of controls gives only this second additive field. These checks cover selected spatial samples and selected clocks. They do not give spatial enclosures, continuous-time bounds, a tube certificate, or exact area or mirror arc constraints after adding the positions.
+
+| Clock | Radial sites | Angles | Before | After | Margin before | Margin after |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 13 | 1200 | 73.64572 | 71.19825 | 265.65466 | 265.65466 |
+| 30 | 13 | 1200 | 75.57428 | 72.57887 | 221.67055 | 221.67055 |
+| 35 | 13 | 1200 | 74.02494 | 70.75397 | 132.83204 | 132.83204 |
+| 0 | 14 | 960 | 73.80320 | 71.84968 | 304.94206 | 304.94206 |
+| 30 | 14 | 960 | 76.20405 | 74.02420 | 224.91578 | 224.91578 |
+| 35 | 14 | 960 | 74.60819 | 72.88356 | 132.13675 | 132.13675 |
+| 0 | 11 | 1440 | 72.05082 | 70.30103 | 268.80348 | 268.80348 |
+| 30 | 11 | 1440 | 72.31917 | 70.50192 | 229.21685 | 229.21685 |
+| 35 | 11 | 1440 | 70.97711 | 67.79725 | 100.80463 | 104.01573 |
+| 0 | 12 | 1440 | 73.17488 | 70.43101 | 304.94206 | 304.94206 |
+| 30 | 12 | 1440 | 74.35196 | 70.64597 | 225.36976 | 225.36976 |
+| 35 | 12 | 1440 | 72.89159 | 67.90461 | 134.57051 | 134.57051 |
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16782179700 | c677988a5e1f6886957e3227371c1fe5705edc7a713e8a5c25ff655d1d9a5fc3 |
+| retained.npz | c44b757ac9456a7e0d568b5a949502549e1cb0895692285246e37e2e568a6247 |
+| retested.npz | 2e215b07317de611419512391177bf67430802afba984c66d39940ea925bda67 |
+| Tables | 2895e0ab7c927bd57d71cfba31301b8260923b6436c2160597f9988005a9cea2 |

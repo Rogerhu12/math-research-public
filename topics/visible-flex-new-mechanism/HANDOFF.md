@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：8a088f518f970fa645c33c17e3c8d845ff47c491。
+最近已读公开根与本题 README 的提交：e071500127c29b41196507a6ed187725e83eca0e。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -39,6 +39,6 @@
 
 [整球分级](results/R940-lower-material-errors-on-every-pair-of-the-142-link-motion-by-opening-the-exterior-regions.md)。453对跨旧区联修271条真实位置记录，同一光滑靶全时全域严格75.4 ppm，12237对过75.25。初径<2.98646025、管≥.298749、同刻材>.30018D且像正。
 
-[全时实物与定靶索引](notes/R940-index-of-physical-changes-on-the-142-links-and-the-fixed-target.md)。续[内外453对联修](scripts/r940_reopen_every_high_full_time_label_on_the_entire_sphere_with_sparse_cartesian_jet_corrections.py)、[全部250个75余对](scripts/r940_compressed_temporal_controls_and_cartesian_smoothing_on_all_250_remaining_pairs_above_75.py)和[143结全定靶](scripts/r940_all_one_hundred_forty_three_calibrated_physical_knots_and_one_continuous_octant_target.py)。同一对称靶[实测](notes/R940-physical-height-solves-and-independent-retests-on-the-same-hermite-comparison.md)四个三次链接四网系数五轮二分76.477→73.451、实测峰73.450，首、30、35钟真位置修正四张独网峰74.348、35钟焦余86.88 ppm。续[双加密](scripts/r940_double_both_cartesian_resolutions_at_the_fixed_poses_and_retest_the_unmoved_material_charts.py)。全域1 ppm与固定靶加密未过。
+[全时实物与定靶索引](notes/R940-index-of-physical-changes-on-the-142-links-and-the-fixed-target.md)。续[内外453对联修](scripts/r940_reopen_every_high_full_time_label_on_the_entire_sphere_with_sparse_cartesian_jet_corrections.py)、[全部250个75余对](scripts/r940_compressed_temporal_controls_and_cartesian_smoothing_on_all_250_remaining_pairs_above_75.py)和[143结全定靶](scripts/r940_all_one_hundred_forty_three_calibrated_physical_knots_and_one_continuous_octant_target.py)。同一对称靶[实测](notes/R940-physical-height-solves-and-independent-retests-on-the-same-hermite-comparison.md)四个三次链接四网系数五轮二分76.477→73.451、实测峰73.450，首、30、35钟定靶真位置双加密另四网76.205→74.025、焦余104 ppm。全域1 ppm与固定靶加密未过。
 
 [小尺度双向压缩](results/R940-a-positive-floor-with-geometric-slack-forces-full-planar-lower-similarities-at-every-selected-scale.md)。去三镜定中球正底若几何余量统一，则各选定尺度必见原姿全平面最小相似，局部一致且导数强L²收敛。随机条带线平均无需形算子连续模。

@@ -342,3 +342,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - B用实际段内全切向应力作真实空间修正，在两张未训练材料网上整钟约77.18→76.51、77.11→76.29 ppm；两网最大采样位移<3.26e-8。[实算与过步反例](notes/R940-whole-disk-prices-on-the-actual-spindle-and-on-its-squared-radius.md#moving-actual-positions-at-interior-clock-contacts)。
 
 - 2026-12-14 16:46:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 [纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：C3完整两度量平均M40真弦.068已.84185 ppm、焦.792；.070仅一步1.95064 ppm，继续同频宽实际修正。宏幅、固定g及C3真换像转移三门仍缺。
+
+- 2026-12-14 16:46:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。双分辨率笛卡尔实位修正保持同一靶、材图不动，另四网峰76.205降至74.025 ppm，最小焦余104 ppm。续联合细分训练。
