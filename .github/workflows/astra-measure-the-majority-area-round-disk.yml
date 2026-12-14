@@ -1,0 +1,18 @@
+name: Price the majority-area spherical disk and every wrapped angular chord
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_measure_the_entire_round_disk_and_all_wrapped_chords_on_the_majority_area_moving_sphere.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip -q install python-flint
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_measure_the_entire_round_disk_and_all_wrapped_chords_on_the_majority_area_moving_sphere.py
