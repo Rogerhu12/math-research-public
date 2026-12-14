@@ -22,3 +22,25 @@ Here $E$ counts radial elements and $J$ counts nonconstant harmonics. The third 
 ## Two angular modes
 
 The revised script starts with two negative blocks and a positive tail. It adjusts the second negative coefficient and positive impedance for simultaneous decay at frequencies $(2,6)$ or $(2,8)$. Mixed curvature may have either sign. It controls the ratio of the resonant coefficients near the waist up to target $1.30$ and releases it thereafter. The low part of the determinant receives more weight, keeping the full spectrum as a separate check.
+
+Run 49211634398, job 151392449366, at commit 1bab3657b4d9b66e0ab5b9a36932977a1d85eb6f used the arguments in the workflow. The second seed $(.45,.32,1.70,21,11,44,.28)$ had a last gap $3.0032$ with peak $1.0226$ and determinant residual $.11376$. The state hash was 30afb01a42c80e7491cb55a533ed69c40392ca21756dcfc6fac2b93698fc8120. The low-frequency improvement did not extend to the whole determinant on any of the three seeds.
+
+## Normal longitude with a regularized pole
+
+The [regularized script](../scripts/r940_regular_polar_longitude_on_a_physically_closed_waist.py) uses the [one-scalar generating function](../results/R940-a-branchwise-generating-function-for-the-sphere-of-normals-reduces-an-entire-rotational-metric-to-one-scalar-closure-equation.md). Write $C=b_v$, $q=h_v/P^2$, $p=P'$ and $R=(1-p^2)/P^2$. The code takes cosine coefficients of $C,q$ and the radial derivative of $C$. At every latitude
+$$
+ j=p+P^2q,\quad \xi^2=R-(p+j)q,\qquad
+ \mathcal A=\xi^2\cos\gamma+q_v\sin\gamma,\qquad
+ \mathcal B=q_v\cos\gamma-\xi^2\sin\gamma .
+$$
+The integrated radial equations include $(P^2 q)'=-P K C$. The closure residual used at positive chart values is
+$$
+ \frac{\mathcal B-K(1+C)^2\sin\gamma-P b_s\mathcal A}{(1+C)\xi}.
+$$
+It comes directly from the linked equation after dividing by $P^2$. The polar conditions impose $R=K$, $q=-KC/2$ and a truncated Poisson series for the derivative of the longitude determined by the two polar curvatures. In fact a diagonal tangent map changes the tangent angle to a normal angle, and its inverse derivative is proportional to $(\cos^2 v+\lambda^2\sin^2 v)^{-1}$. The code clips small divisors in trial states and separately penalizes chart violations.
+
+Run 49212025876, job 151393713971, at commit 63804b89f40e3253106bf9ba9cc17bd84d577b21. With arguments $.8,.22,2.1,22,10,38,.08$ the gap reached $3.00210$ but the finer longitude check produced peak $1.00195$ and closure residual $.02520$. The state hash was 303d0bfb4484a768218f2d0866adad0a05f3fbd47538ea26c3b604e784ac3170. All three designs also failed to join exactly to the planar waist.
+
+## Odd second harmonic
+
+The next run changes to a nonplanar geodesic joined by a quarter turn and height reversal. Take $Y(0)=0$, $Y'(0)=2$ in a shallow negative strip followed by stronger negative curvature and a positive end. At the waist, $b_v$ is invariant under quarter turn, and $h_v$ and $\partial_s b_v$ change sign. The two waist heights now have opposite signs. Their difference is the negative integral of $P(1+b_v)\sqrt{1-j^2}\sin\gamma$ over the quadrant. The calculation keeps both this integral and the radius of each mark.
