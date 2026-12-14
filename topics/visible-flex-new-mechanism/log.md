@@ -227,3 +227,5 @@
 - 2026-12-14 04:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 C。改 .github/workflows/physical-parallels-on-the-three-mirror-sphere.yml，指定有号时间十二次平腰，实际三坐标联解并加全时余量。
 
 - 2026-12-14 04:58:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 将完整形算子三项全部独立，联解 Gauss 与两条 Codazzi，允许负带的角向法曲率穿零；保持极点同一张量和实际赤道二喷连接，结果仍以实际位置度量和曲率计价。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
+
+- 2026-12-14 04:59:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [无半转的整频真闭球](results/R940-all-integral-waist-harmonics-and-the-automatic-first-mode-return-without-a-half-turn.md)。正腰单负带多共振允许全整数。极盘首谐双回返，余外力消去后周期标架迫首谐外力为零。仍需合适大幅背景。 双镜独立材钟未达，续二三混模。

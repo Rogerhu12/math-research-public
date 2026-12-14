@@ -68,3 +68,14 @@ For arguments $.45,.45,0,2.15,13,11,6,30$, target $1$, the measured mark gap was
 Use [the unit tangent parametrization and latitude target test](../results/R940-three-angles-sharply-determine-the-best-rotational-metric-of-a-whole-parallel-and-a-regular-unit-tangent-sphere.md). [The first script](https://github.com/Rogerhu12/math-research-public/blob/327fcc14a737f70543eac16674d8cc16c397aa92/topics/visible-flex-new-mechanism/scripts/r940_global_tangent_sphere_without_a_normal_longitude_chart.py) used the [existing asymmetric seed](../scripts/r940_the_entire_asymmetric_two_pole_mode_and_the_off_center_material_shift.py) transformed to physical tangent angle and inclination. It fixes the angular coefficient to the actual one and the meridian coefficient to the mean square speed. Run 49214407259 job 151401370572. For arguments $(4,20,6,28)$ and final target $3.01$ the finer grid gave gap $3.00943$, its ratio to twice the sampled maximal radius $.301476$, maximum absolute curvature $1.07315$ and spectral error $75908.71$ ppm. The final state hash was a48a13a45c5b3e48d45a974d469cfc4199fab171187d2d2c2921302d174bd9ea. Both errors are far above the admissible values. The radius statistic is only a sampled diagnostic.
 
 The next run adds a smooth angle $\tilde u=u+\zeta(t,u)$ with fixed mirrors and $\zeta=O(\sin^2 t)$, plus independent target coefficients. If $j=1+\zeta_u>0$, the measured meridian component along $e$ becomes $h-P\zeta_t/j$, the normal speed stays the same and the angular speed is $P/j$. The independent two- and three-angle optima apply to the old chart of each resulting physical shape and allow a comparison without the clock.
+
+
+[The variable-clock run](https://github.com/Rogerhu12/math-research-public/blob/e3573e93181c2e274db3e4e68014c5aef90cc150/topics/visible-flex-new-mechanism/scripts/r940_global_tangent_sphere_without_a_normal_longitude_chart.py) was 49215003678, job 151403292894. Finer-grid figures at final target $3.025$ follow. The last two costs are the best sampled latitude tests in the arclength chart of that same physical position. The first fixes the angular component and the second leaves both free.
+
+| Parameters | Mark over twice maximal radius | Focal | Clock ppm | Fixed ppm | Free ppm | Final state SHA-256 |
+|---|---:|---:|---:|---:|---:|---|
+| 1 16 4 32 | 0.303063 | 1.35477 | 60175.83 | 59462.74 | 59458.61 | 42f84e53f580fa33971e739224b365d5575a9bc504ce5c995144521c7d9d13a6 |
+| 2 18 5 32 | 0.303162 | 1.03591 | 59747.27 | 59237.92 | 59127.71 | 322eea3e6b4b69adfd9a79d8d48f802d22fbb27b9c8a7d86c3134402205cf602 |
+| 4 18 5 32 | 0.303056 | 1.17352 | 62681.26 | 60308.08 | 60307.31 | 5eec9dd786e8309daedaeebf4173c9b16d4e0d08184121084395f03e7153c6d3 |
+
+All three runs failed both focal and Gram requirements. The objective optimized mean squared residual and constraints jointly, so the fitted clock need not beat the separate minimax tests. These measurements give no lower bound against a changed embedding.

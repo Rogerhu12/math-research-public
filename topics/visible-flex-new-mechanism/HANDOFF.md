@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：8c512c8bd7040ebb98349b0294bbae3e5b6729cd。
+最近已读公开根与本题 README 的提交：66e62eda76ee9f897c77610f46ab6da2178d3136。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -47,11 +47,13 @@
 
 ## D cap　Bour 环面的共同度量
 
+[无半转的整频真闭球](results/R940-all-integral-waist-harmonics-and-the-automatic-first-mode-return-without-a-half-turn.md)。正腰单负带多共振允许全整数。极盘首谐双回返，余外力消去后周期标架迫首谐外力为零。仍需合适大幅背景。 续二三混模。
+
 [整平行圈的三角位最优靶](results/R940-three-angles-sharply-determine-the-best-rotational-metric-of-a-whole-parallel-and-a-regular-unit-tangent-sphere.md)。单位切向直接定整球，免法经图。每纬三角位置确定最佳旋转靶，真光滑嵌球可必需三点；锁真角长时两点有显式式。 续整球真物。
 
 [全局消去两极和生成坐标约束](results/R940-an-exact-global-polar-parametrization-with-free-height-two-unequal-pole-tensors-and-no-unresolved-differential-constraints.md)。全角矩校正系数固定 3/4，坡度、原始经角、竖向函数和两极非脐比各自自由。Poisson 极迹直接给 C² 真闭球浸入，未要求预置整盘。 续自由标纬真实改形。
 
-[法经度角原函数与双极实物](results/R940-a-longitude-primitive-gives-closed-positions-the-true-strain-and-the-two-curvatures-through-both-polar-disks.md)。任意独立双极盘和自由标纬，在生成坐标条件下直接给整球位置，不必径向合口。角原函数给真实谱误与法向转角、主率，另余一个可调的整纬竖向函数。 续自由标纬真实改形。
+[法经度整球](results/R940-a-longitude-primitive-gives-closed-positions-the-true-strain-and-the-two-curvatures-through-both-polar-disks.md)。原函数确定双极位置、谱误差与主率。
 
 [双镜积分高度检验](results/R940-an-integrated-mirror-height-test-before-solving-the-positive-cap.md)。整角 Codazzi 积分和两镜同高给出肩前必要式。H≤5、短倾角 1.40 至 1.60、P′=.46 至 .49 的指定盒虽过长轴检验，仍不容单号混合项正帽。 [全腰增曲率试算](notes/R940-increasing-negative-curvature-across-a-whole-waist-before-the-cap-test.md) 短倾约1.45，落入排除盒；改混合项符号和正帽输入。
 
@@ -59,4 +61,4 @@
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
-[整角联合试算](notes/R940-whole-angular-curvature-and-mirror-positions-on-the-planar-waist-sphere.md) 开放混合项符号，正规法经度平腰轴差3.002时闭合误.02520，负高斯腰反高最大2.950。双盘自由纬缝曾达2.994但谱未过。切向新球细网标比.30148但焦1.073、误75909 ppm。续自由材角与两静靶系数。
+[整角联合试算](notes/R940-whole-angular-curvature-and-mirror-positions-on-the-planar-waist-sphere.md) 切向整球放开材钟与比较靶后细网标比.30316、焦1.036、误59747 ppm。续去半转。

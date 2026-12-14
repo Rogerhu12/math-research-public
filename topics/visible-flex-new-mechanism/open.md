@@ -110,6 +110,8 @@
 
 ## D cap　Bour 闭环的全局共同度量
 
+[无半转的整频真闭球](results/R940-all-integral-waist-harmonics-and-the-automatic-first-mode-return-without-a-half-turn.md)。正腰单负带多共振允许全整数。极盘首谐双回返，余外力消去后周期标架迫首谐外力为零。仍需合适大幅背景。 续二三混模。
+
 [整平行圈的三角位最优靶](results/R940-three-angles-sharply-determine-the-best-rotational-metric-of-a-whole-parallel-and-a-regular-unit-tangent-sphere.md)。单位切向直接定整球，免法经图。每纬三角位置确定最佳旋转靶，真光滑嵌球可必需三点；锁真角长时两点有显式式。 续整球真物。
 
 [全局消去两极和生成坐标约束](results/R940-an-exact-global-polar-parametrization-with-free-height-two-unequal-pole-tensors-and-no-unresolved-differential-constraints.md)。全角矩校正系数固定 3/4，坡度、原始经角、竖向函数和两极非脐比各自自由。Poisson 极迹直接给 C² 真闭球浸入，未要求预置整盘。 续自由标纬真实改形。

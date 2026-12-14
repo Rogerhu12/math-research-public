@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [无半转的整频真闭球](results/R940-all-integral-waist-harmonics-and-the-automatic-first-mode-return-without-a-half-turn.md)。正腰单负带多共振允许全整数。极盘首谐双回返，余外力消去后周期标架迫首谐外力为零。仍需合适大幅背景。
 - [有号位置多项式的全时共靶与法管检验](results/R940-one-common-time-moment-and-node-tests-for-the-full-tube-of-a-signed-mirror-polynomial.md)。一个准确时间均值定全张量；有限节点的二阶余量可保全时谱、焦、全管及同刻双位移，空间仍须全检。
 - [整平行圈的三角位最优靶](results/R940-three-angles-sharply-determine-the-best-rotational-metric-of-a-whole-parallel-and-a-regular-unit-tangent-sphere.md)。单位切向直接定整球，免法经图。每纬三角位置确定最佳旋转靶，真光滑嵌球可必需三点；锁真角长时两点有显式式。
 - [第七真管窗内的精确交替共振](results/R940-an-exact-alternating-resonance-in-the-seventh-rolling-window-with-polar-gain-above-12647.md)。真根在 .088039969084 与 .088039969086 之间，离北极弧长 .9975 处的双镜一阶增益 >2.5294，极价 2。整球无穷小，续非线性。
