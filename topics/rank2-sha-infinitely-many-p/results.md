@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4148（A single rational product with fixed bounded integer exponents reads the original Fermat derivative at every precision）**。有界整数指数的单个有理乘积在每一精度精确检测整个通常主部；完整 Cartan 返回的非齐次项逐壳抵消，尚须跨素数非零。[完整证明](results/R4148-a-single-rational-product-with-fixed-bounded-integer-exponents-reads-the-original-fermat-derivative-at-every-precision.md)。
+
 - **R4144（One common unit logarithm against two fixed finite quaternionic functions gives the original Fermat derivatives）**。两条固定 Fermat 曲线的完整原导数成为同一单位对数对两个固定有限四元表的积分，旧颜色随意改变的自由度已消除。[完整证明](results/R4144-one-common-unit-logarithm-against-two-fixed-finite-quaternionic-functions-gives-the-original-fermat-derivatives.md)。
 
 - **R4140（The full four-shell projector is an exact three-colour ordinary edge measure for both rank-two Fermat cubics）**。两条固定 Fermat 曲线的整个四壳普通投影精确压成三色的一父边测度；全部轴、常数质量和旧条件均已保留并消去。[完整证明](results/R4140-the-full-four-shell-projector-is-an-exact-three-colour-ordinary-edge-measure-for-both-rank-two-fermat-cubics.md)。
