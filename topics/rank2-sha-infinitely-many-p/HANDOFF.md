@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：48ee924b1b230055999f235a92ce2dfed8f9b743
+最近读过的提交：aab307e54951ea884776e85082929124eb9ed0ed
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -36,10 +36,6 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 ## 新增数学结论
 
-### R4503：One inert sphere and fixed rational functions with disjoint divisors read both original Fermat digits
-
-原全G满足T_p⁴G∈p²完整Fourier格，因原旧3型的Γ′=〈O×,√−3〉固定线唯一；真向量邻接a_p=0使每个深2柱的两步后代和为−p倍。分解β=hg，右单位和δ共轭平均消去Q_p(Na_h)，故u_p U_q/p=−S*_{q,p²}(Q_p(Na))只需一壳。进一步为全部p(p+1)个Nz=−1 modp²原核标号上固定有限表R_{q,c(z)}(z)的Fermat商和；每个旧类的除子不消，19与37支撑严格互不交。标签c(z)仍为实际旧传输，全求和无穷非零未得。[完整证明](results/R4503-one-inert-sphere-and-fixed-rational-functions-with-disjoint-divisors-read-both-original-fermat-digits.md)。
-
 ### R4507：The original Fermat wild digit on the first inert sphere and a transverse derivative of its three color polynomials
 
 单深2球的原量仅用p+1个norm p四元数：u_p U_q/p=−2a₁(F_q,p)+Σ_g,h c_g(y_h D′_g/D_g)ℓρ(g⁻¹)M_h。真实野矩M_h由旧三色向量的唯一次数≤p插值Q的Euler导数、准确反向端点及Teich位移给出；L+L^p=V的必非零迹被位移严格抵消。三色各(p+1)/3点，P₀P₁P₂=Z^{p+1}+1；Wronskian次数≤2p排除导数处处平行，故每色均有不能靠首层标架平移消除的横截迹零方向。仍须两原固定dlog行的完整求和非零。[完整证明](results/R4507-the-original-fermat-wild-digit-on-the-first-inert-sphere-and-a-transverse-derivative-of-its-three-color-polynomials.md)。
@@ -55,3 +51,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R4519：The passive zonal theta series calibrates the ramified Hecke generator and both signed Fermat digits
 
 以真正未除的被动权2p zonal H⁰校准 T_p²=pu_p：H⁰≡A²f₀、T_pH⁰∈pV，完整Cartier恒等式把(a_{p²}H⁰−a_{p⁴}H⁰)/p识别为u_p；原始/非原始两壳质量分别给1、0，故u_p≡1，无需任一主动量非零。整二次块遂为Z_p[√p]，两原Fermat和真权二Artin公式皆有确定公共尺度；尚须无穷p主动全和非零。[完整证明](results/R4519-the-passive-zonal-theta-series-calibrates-the-ramified-hecke-generator-and-both-signed-fermat-digits.md)。
+
+### R3694：A fixed rational norm sequence with all-index Frobenius congruences for the original Fermat digits and six independent shell checks
+
+定义不含研究素数的正有理母列B_q(n)=∏(Na)^{4χ_qφ₃}；全原始壳与完整T_p² Fourier恒等式给每n的Q_p(B_q(p²n)/B_q(n))=−144u_p(U_q,p/p)a_n(f₀)，即使p|n亦成立，商总为p单位。全偶Legendre Green展开、Deligne单位化Hecke界及真实尾估计给|log B_q(n)|≪d(n)√n log(2n)，仅为带符号实对数而非分母高度。公开Actions两条独立算法六对参数吻合；尚无无穷原非零。[完整证明](results/R3694-a-fixed-rational-norm-sequence-with-all-index-frobenius-congruences-for-the-original-fermat-digits-and-six-independent-shell-checks.md)。

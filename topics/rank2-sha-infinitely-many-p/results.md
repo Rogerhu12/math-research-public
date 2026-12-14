@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3694（A fixed rational norm sequence with all-index Frobenius congruences for the original Fermat digits and six independent shell checks）**。定义不含研究素数的正有理母列B_q(n)=∏(Na)^{4χ_qφ₃}；全原始壳与完整T_p² Fourier恒等式给每n的Q_p(B_q(p²n)/B_q(n))=−144u_p(U_q,p/p)a_n(f₀)，即使p|n亦成立，商总为p单位。全偶Legendre Green展开、Deligne单位化Hecke界及真实尾估计给|log B_q(n)|≪d(n)√n log(2n)，仅为带符号实对数而非分母高度。公开Actions两条独立算法六对参数吻合；尚无无穷原非零。[完整证明](results/R3694-a-fixed-rational-norm-sequence-with-all-index-frobenius-congruences-for-the-original-fermat-digits-and-six-independent-shell-checks.md)。
+
 - **R4519（The passive zonal theta series calibrates the ramified Hecke generator and both signed Fermat digits）**。以真正未除的被动权2p zonal H⁰校准 T_p²=pu_p：H⁰≡A²f₀、T_pH⁰∈pV，完整Cartier恒等式把(a_{p²}H⁰−a_{p⁴}H⁰)/p识别为u_p；原始/非原始两壳质量分别给1、0，故u_p≡1，无需任一主动量非零。整二次块遂为Z_p[√p]，两原Fermat和真权二Artin公式皆有确定公共尺度；尚须无穷p主动全和非零。[完整证明](results/R4519-the-passive-zonal-theta-series-calibrates-the-ramified-hecke-generator-and-both-signed-fermat-digits.md)。
 
 - **R4392（A primitive directed-edge test on the unique weight-prime-plus-one Brandt line measures half the entire quadratic-midpoint Selmer length）**。在真θ(D^p)权p+1整Brandt格，完整modp边算子为TF=S_F−反向值且T³=T；唯一非普通线为b⁰(x,e)=φ₀(target)。被动二次环类和在此线为真单位，3处/正规化符号严格匹配；Cai–Shu–Tian局部q因子及原两参考同估值给2vW_q(b_d)=vR(ρ^{−(p+1)/2})=完整BK主部长度。任意整提升经(1−T_p²)²模p²即原始CM生成元，无未知同余分母；原usual坏迫两个固定cubic真读数均p²整除，仍须无穷p原一位非零。[完整证明](results/R4392-a-primitive-directed-edge-test-on-the-unique-weight-prime-plus-one-brandt-line-measures-half-the-entire-quadratic-midpoint-selmer-length.md)。

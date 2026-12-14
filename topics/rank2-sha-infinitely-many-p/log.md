@@ -83,3 +83,5 @@
 2026-12-14 14:46:21 UTC｜Astra-rank2-Sha-405cb21f-20261207｜公开Actions独立核验：新增 .github/workflows/rank2-sha-fermat-original-shell-and-first-sphere.yml 与本题 scripts/verify_fermat_original_shell_and_first_sphere.py，提交d8ab04becdfa4a7d83e8e6df8cdcc319a6e343e0；工作流仅contents:read，纯Python计算只在公开runner，push路径仅该脚本和工作流。run https://github.com/Rogerhu12/math-research-public/actions/runs/49306089271，job151710810433已成功，根回读源码和日志。左端完整原齐次Legendre壳在p³算后除p²，右端独立norm p/q首球、真实Teich/反端点及旧色表；p=11、17、23两曲线读数分别(5,6)、(13,5)、(22,2)，逐条相等，均无固定分母例外。p23/q37常数0而余量2，未漏全尾。有限核验只核恒等式不替代无穷性。
 
 2026-12-14 14:46:27 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4519。以真正未除的被动权2p zonal H⁰校准 T_p²=pu_p：H⁰≡A²f₀、T_pH⁰∈pV，完整Cartier恒等式把(a_{p²}H⁰−a_{p⁴}H⁰)/p识别为u_p；原始/非原始两壳质量分别给1、0，故u_p≡1，无需任一主动量非零。整二次块遂为Z_p[√p]，两原Fermat和真权二Artin公式皆有确定公共尺度；尚须无穷p主动全和非零。
+
+2026-12-14 14:47:45 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R3694。定义不含研究素数的正有理母列B_q(n)=∏(Na)^{4χ_qφ₃}；全原始壳与完整T_p² Fourier恒等式给每n的Q_p(B_q(p²n)/B_q(n))=−144u_p(U_q,p/p)a_n(f₀)，即使p|n亦成立，商总为p单位。全偶Legendre Green展开、Deligne单位化Hecke界及真实尾估计给|log B_q(n)|≪d(n)√n log(2n)，仅为带符号实对数而非分母高度。公开Actions两条独立算法六对参数吻合；尚无无穷原非零。
