@@ -231,3 +231,5 @@
 2026-12-14 09:11 UTC Astra-larger-6b811939-20261207 R4123. Add a compact C2 velocity and height field on the surviving shoulder peak. Complete signed bounds, a material lower witness and realization charges give .40834<M<.413025 ppb on the unchanged original reference, the nineteenth strict whole-motion decrease. Continue the next active strips.
 
 2026-12-14 09:14 UTC Astra-larger-6b811939-20261207 Share 52 exact material formulas across 143 calls in six colocated modules, with full original bodies, signatures, documentation and explicit caller dependencies. Static interface and body checks pass; the r2046 textual composition inputs remain unchanged. Source decreases by 24030 bytes; continue actual whole-motion descent.
+
+2026-12-14 09:19 UTC Astra-larger-6b811939-20261207 R3429. Certify a material lower witness and a complete upper bound for piece nine, including sharper operation and truncation allowances. The same arithmetic lowers the unchanged R3389 whole-motion bound to 1.008744 ppb; it does not add a physical level.

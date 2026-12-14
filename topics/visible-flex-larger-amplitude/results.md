@@ -193,3 +193,5 @@
 - [R3979](results/R3979-finer-waist-cells-on-the-original-reference.md) 原 B 同一初面、度量与时间范围上的新非均匀径向场全域通过，.41411<M<.415905<.41687，成为第十八次严格全程下降；全部既有准确弧、指定点与网格输出保留。
 
 - [R4123](results/R4123-a-compact-patch-on-the-remaining-physical-peak.md) 原B同初面经721径条上的C²实际局部修正达到第十九次全程严格下降，.40834<M<.413025 ppb，保两准确区间及全部几何。
+
+- [R3429](results/R3429-the-ninth-piece-and-sharper-physical-arithmetic.md) 同一R3389运动的第9片 .87928050386469<M9<.910908，所有外片<.910908；完整运动上界收紧到1.008744，不增加物面层。
