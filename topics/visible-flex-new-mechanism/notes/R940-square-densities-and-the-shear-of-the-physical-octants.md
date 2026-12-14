@@ -473,3 +473,17 @@ On the finer grid the absolute dot product of the spline direction and the unit 
 | normal-interior.npz | 36df1ba0e88844fcab7282997d36da8205e507c87bb7f3d786c77fe39d6571e9 |
 | Training retest | d5d72f30159a903d00267fe1d01e55e693e93376cb7525ec92351ab4b3fd936f |
 | Independent retest | 93b634b47c43a4d7bdb402735a72e37033fbb46272078b8890145dea9b7e5d14 |
+
+## Choosing a center at moved material labels and freezing it
+
+[Program](../scripts/r940_a_new_center_after_the_full_inverse_material_map_with_a_fixed_nine_pose_area_repair.py) at 5f263eaa560a44ada31ea19487a427a3587ec8b4, [run 49292509759](https://github.com/Rogerhu12/math-research-public/actions/runs/49292509759), job 151663324683. Recover quarter-interior.npz above. Take its physical graph, three axis scalings, initial area coefficient and full material map for each of the nine poses. Recompute the extra area coefficient on the 1200 by 7 grid and freeze those nine numbers for the 1440 by 8 retest.
+
+At the original physical label form the new material label and its Jacobian $J$ by the prescribed inverse registration. Use the two physical columns times $J^{-1}$ to express the actual metric in the material frame. Compare to the middle reference, interpolated as three scalar fields on the 1200 by 7 grid. Only to fit the center, return the small difference in these normalized coordinates to regular label nodes by spline interpolation and three fixed-point corrections. Use both angular sides and both spectral signs to propose a free center on that grid. In the numerical retest evaluate the material map and the pushed physical columns directly for each actual pose. Evaluate the reference and center at the moved label. The physical columns never use the interpolation that generated the proposed center.
+
+| Divisions | Labels per span | Center source | Direct sampled maximum ppm | SHA-256 of retest |
+|---:|---:|---|---:|---|
+| 1200 | 7 | First grid | 76.65363 | 8a593ee0a00b95dedcf4e2eef8252f145c561c7f85b941dfd98225fd08e6b12f |
+| 1440 | 8 | Fresh center | 77.18300 | 554be94cbfb9c1a2b8f080bdb0292a1fde14eab4f8d0074ba268bb1ad9bc7aed |
+| 1440 | 8 | Fixed first center | 1126.56531 | 212d0f568803a0e68a1c52ba1423661289b8c7fe4df26890a08f3aeb8de1b297 |
+
+The two separately refitted maxima are near time 0, $(v,\phi)=(.2695,.390)$. The unchanged center fails near the pole at time 24, $v=.9975$. The reference interpolation itself ends before the pole. This test does not furnish a working common comparison metric at the new sample points. Archive 16754775617 has SHA-256 700e586181209184350713df340bc271d7c1ddc16c391768466280d4a2139486 and recentered.npz has SHA-256 e4dbd35ce95ce23b777aa511292487c934e38ea57c7becd9050ca5a02005f67e.
