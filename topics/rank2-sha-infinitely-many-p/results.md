@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4167（A fixed weight-two supersingular pairing and a unit inverse-square trace for the original Fermat first digits）**。在固定X₀(27)的整个weight p+3空间，原θ(D^{p+2})残余块严格一维；全3型JL/旧导子与Serre权排其余分量。SS限制满射、核A S₄无此块；κ=KS⁻¹dA给完美好Hecke自伴配对ΣF G^p/κ^{p+3}。写D=(q∂q)/f₀、H=A/f₀^{(p−1)/2}，则原两曲线实际未投影整测试F_{q,p}的商R=F/f₀^{(p+3)/2}满足U/p=−ΣR/(DH)³÷Σ1/(DH)²，分母每个大惰性p为单位。分子尚未证无穷非零。[完整证明](results/R4167-a-fixed-weight-two-supersingular-pairing-and-a-unit-inverse-square-trace-for-the-original-fermat-first-digits.md)。
+
 - **R4163（A short integral Hecke projection and a positive integer supported on small primes for each original Fermat first digit）**。同一真实高系数格的本原投影可写成n≤6p+12、(n,3p)=1的整好Hecke线性组合；θ核与Sturm界证明这些T_n在全整Fourier对偶上生成。投影模p由≤(6p+12)² Fourier前缀构造，不读取原数位；原active高测试在每个旧分量整体被p整除，故只需模p投影。R1082真cocycle将两原U_{q,p}/p各化为q_p(M_{q,p})，M为正整数、素因子≤Cp、log M≪p²。这保留真实原标与跨分量Hecke箭；仍需无穷多个p的非Wieferich性。[完整证明](results/R4163-a-short-integral-hecke-projection-and-a-positive-integer-supported-on-small-primes-for-each-original-fermat-first-digit.md)。
 
 - **R4368（A Rankin–Cohen return of genuine rank-zero elliptic curves puts both original cubic weights in the same primitive Hecke block）**。在密度2/27的p≡2 mod9进程，m=(p+1)/3；以真实rankzero椭圆形式θ(Dακ̄_p)与固定E₁作m−1阶Rankin–Cohen括号，完整外内壳由p^{2m}整化，并落同一g=θ(D^{2m})、T=O[T_p]块。其原因子读R_q(ρ^{-m})，第二高伴随因子用原角第一轨和八扭曲单位证明精确物理估值2/3；实际Γ/Vandermonde、p迹和c_{2m}=d_{2m}使参考整行仍为全块T自由生成元。另一整行同块读ρ^{-2m}，两原商均为偶Hecke算子；尚无迫使原商估值<4的关系。[完整证明](results/R4368-a-rankin-cohen-return-of-genuine-rank-zero-elliptic-curves-puts-both-original-cubic-weights-in-the-same-primitive-hecke-block.md)。
