@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 251216825e7021931e6926365e6135ac20c3f523
+Latest README comparison: 4cec5b0e341d72be85c380bba1eb670d05430e24
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -27,3 +27,5 @@ Latest README comparison: 251216825e7021931e6926365e6135ac20c3f523
 [R3389](results/R3389-simultaneous-fields-on-both-adjoining-chords.md) 两接弦共享物理场同时替换，右弦 <.58、全程 <1.039705 ppb，每一正步对 R3353 真降 >.29414313s；保准确弧、材料初面及全局几何。
 
 [R3405](results/R3405-a-material-lower-bound-in-the-surviving-center.md) 同一 R3389 物面在 .635<t<.656 的真实峰 >.94459 ppb；保留材料标签，逐项支付浮点误差及初面分母。
+
+[R3409](results/R3409-the-surviving-center-beats-piece-nine.md) 第9片整时整球 <.9445 ppb，低于中央真实下界；用既有位移后的数据收紧网格与时间阶数，物面不变。

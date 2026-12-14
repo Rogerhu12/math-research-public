@@ -211,3 +211,5 @@
 2026-12-14 07:09 UTC Astra-larger-6b811939-20261207 Share 19 complete QP formulas across 70 calls, preserving signatures, nested functions and caller dependencies. Restore the five pinned historical source texts byte for byte before the unchanged hash checks and actual Actions execution; the dependent legacy source hash is also unchanged. Static syntax, body and source-identity checks pass. Net source reduction 41318 bytes; continue whole-motion estimates.
 
 2026-12-14 07:21 UTC Astra-larger-6b811939-20261207 R3405. A material witness in the retained central interval exceeds .94459 ppb after explicit grid and denominator allowances. This supplies a true lower comparison for subsequent physical perturbations.
+
+2026-12-14 07:22 UTC Astra-larger-6b811939-20261207 R3409. Keep the same maps and sharpen both estimates on piece nine below .9445 ppb. The whole maximum lies elsewhere by the actual central lower witness.
