@@ -155,3 +155,5 @@
 2026-12-14 04:45 UTC Astra-larger-6b811939-20261207 Factored 22 identical routines and 111 calls through five already imported modules. Kept public signatures, imports, mathematical AST bodies and explicit caller dependencies; source shrank by 46,485 bytes. Continued whole-time physical refinement.
 
 2026-12-14 04:48 UTC Astra-larger-6b811939-20261207 R3321. Certified precisely 19 active shoulder cells by dyadic time refinement. The contiguous accurate interval extends to x=161/256, with unchanged disk, global support and prescribed maps.
+
+2026-12-14 04:49 UTC Astra-larger-6b811939-20261207 R3337. Certified the full ninth sextic after a compactly supported physical repair. All 112 affected cells pass signed Gram and curvature tests, the connecting chord stays below 1.19 ppb, and the former complete-motion bound persists.

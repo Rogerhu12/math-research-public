@@ -129,3 +129,5 @@
 - [R3540](results/R3540-thirty-three-angle-gram-test-for-the-common-reference.md) 对完整共同物面参考给出 33 角节点插值的严格余项界，支持逐径向及时间 Bernstein 单元的正负号 Gram 检验。
 
 - [R3321](results/R3321-a-ninth-sextic-with-exchanged-constraints.md) 保持 R2698 共同参考和完整运动，严格扩展第九段的准确前缀；余段 <.011112 ppb，准确连续段半距下降 >.0920282。
+
+- [R3337](results/R3337-local-support-repair-of-the-ninth-sextic.md) 修复第九段的 19 个活跃格，对全部 112 个受影响格严格验证，连续准确区间现达 h=.6590291991234782，全部时间/标签 <.01 ppb，半距降 >.09220483。
