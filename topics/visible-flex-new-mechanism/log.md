@@ -26,3 +26,5 @@
 - 2026-12-14 20:53:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 固定换靶后的真实H1，先联解0至70各钟三分量位置场，71精确固定，再加入全部半时刻，全域与管待核。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
 
 - 2026-12-14 20:54:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证 [整球分级](results/R940-lower-material-errors-on-every-pair-of-the-142-link-motion-by-opening-the-exterior-regions.md)。12240对、142链接共一光滑靶严格74.75 ppm，全时管≥.299、初径<2.98646055、同刻材>.30018285D且像正。可并用新中姿，整族对其真靶<149.512 ppm。 新两区27对、84比较盒、4972几何叶。续更大范围位置修正及固定H1。
+
+2026-12-14 20:55 UTC：全向量冻结联络曲率锥 R|D²Y−dYΓ_X|≤c(2dX·dY−|dX|²) 严格充分控制实际新法曲率；已接入同R宏幅真首姿求解，全切向圆分离、正定L及实际几何均复核。脚本/独立随机校验与适用量词见宏幅首姿笔记，尚未预记实算效果。
