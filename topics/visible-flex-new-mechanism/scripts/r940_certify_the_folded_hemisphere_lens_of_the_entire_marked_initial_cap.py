@@ -40,7 +40,7 @@ def main():
         else:
             raise ArithmeticError((c, area))
         bounds.append(area)
-        print("PARABOLIC_TENSOR_AREA", str(c), steps, str(area), flush=True)
+        print("PARABOLIC_TENSOR_AREA", str(c), steps, str(area.lower()), str(area.upper()), flush=True)
     for j in range(100):
         lo = 1 - arb(3*(j+1))/10000
         hi = 1 - arb(3*j)/10000
