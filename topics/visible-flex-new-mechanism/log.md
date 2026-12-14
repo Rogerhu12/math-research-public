@@ -189,3 +189,5 @@
 - 2026-12-14 08:11:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。各向流续证独立静态拼接，允许大窗移中心及任意切向重标。续全姿优化。
 
 - 2026-12-14 08:13:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。登记49241507015的52格实焦核。用 .github/workflows/angular-projection-at-seventeen-spheres.yml 对同一交弦新姿全24480格核每时位移和焦率。
+
+- 2026-12-14 08:13:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 另一实际宏幅支从幅.04恢复，以n=(K+m²)/a精确满足Gauss并把a、m延至72频；三条g剖面及极点二次系数仍可搜索。采用已提交的快速稀疏求解表示，核真实闭面位置和独立角径网，保留a正与主率门。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。

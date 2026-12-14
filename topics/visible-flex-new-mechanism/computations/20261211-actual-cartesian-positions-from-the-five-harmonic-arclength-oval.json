@@ -4,8 +4,8 @@
  "radial_intervals": 112,
  "pole_intervals": 41,
  "pole_terms": 10,
- "harmonics": 28,
- "angles": 81,
+ "harmonics": 36,
+ "angles": 97,
  "offsets": [
   0,
   0.173,
@@ -20,7 +20,7 @@
   0.713,
   0.933
  ],
- "check_angles": 161,
+ "check_angles": 181,
  "check_pole": 101,
  "amplitudes": [
   0.04,
@@ -34,7 +34,7 @@
   0.29,
   0.36
  ],
- "iterations": 80,
+ "iterations": 100,
  "damping": 1e-8,
  "tolerance": 2e-8,
  "advance_tolerance": 0.00005,
@@ -47,12 +47,12 @@
   1e-11,
   1e-12
  ],
- "recovery_angles": 81,
+ "recovery_angles": 97,
  "recovery_pole": 51,
  "recovery_radial": 401,
  "ode_rtol": 1e-11,
  "ode_atol": 1e-13,
- "purpose": "Continue the complete ninth closed sphere from the saved amplitude .04 state, with physical angular frequencies through 56 and the nested radial knots. All three smooth metric coefficients and the pole compatibility coefficient may vary during this geometric input search. Principal-curvature constraints and actual recovered position metrics remain active. This is not a frozen-metric refinement claim.",
+ "purpose": "Search for a larger complete ninth sphere from the saved amplitude .04 state. The third shape entry is exactly (K+m^2)/a, while a and m carry angular frequencies through 72. Retune the same three smooth metric coefficients and the pole compatibility coefficient. Keep actual C2 position recovery, principal-curvature constraints and an independent grid. This is input search, not frozen-metric convergence.",
  "ramp_knots": 17,
  "canonical_fit": true,
  "mean_profile_gauge": false,
@@ -171,5 +171,6 @@
   "input": "inputs/gc-state-01.npz",
   "sha": "4854ba1edfc0c9e0c1945fddef99a2abb5114b202512d306f4cec5077535fa86"
  },
- "normal_solver": "cholmod"
+ "normal_solver": "cholmod",
+ "rational_gauss": true
 }
