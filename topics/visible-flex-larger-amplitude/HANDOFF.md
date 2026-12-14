@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 45ec06df8cb36f6c5cbbd4efcf3e535a4b5913c8
+Latest README comparison: e4c1e0a0f26d1fcf583e8721cd41daca699d2bc9
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: 45ec06df8cb36f6c5cbbd4efcf3e535a4b5913c8
 
 ## 最近结论
 
-[R4515](results/R4515-enlarged-compact-corrections-on-the-retained-reference.md) 在固定非均匀B参考上扩大两时间模紧支场，闭合首批四支撑；另将未修改63条压至<.401334。
+[R4527](results/R4527-direct-point-enclosures-on-the-nonuniform-b-graph.md) 定向Arb完整求781、89、58三材料点；付实施费后分别>.4016372869、.4029299258、.4017423748 ppb。

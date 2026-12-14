@@ -459,3 +459,5 @@
 - [R4499](results/R4499-a-physical-correction-across-two-radial-strips.md) 用跨781/782共同支撑的实际场把该支撑压到<.401063；整体(.402664,.403963)，尚不与前一级整峰作严格比较。
 
 - [R4515](results/R4515-enlarged-compact-corrections-on-the-retained-reference.md) 在固定非均匀B参考上扩大两时间模紧支场，闭合首批四支撑；另将未修改63条压至<.401334。
+
+- [R4527](results/R4527-direct-point-enclosures-on-the-nonuniform-b-graph.md) 定向Arb完整求781、89、58三材料点；付实施费后分别>.4016372869、.4029299258、.4017423748 ppb。
