@@ -181,3 +181,16 @@ $$
 | 3 5 16 8 | 708.82 | 0.275 | 0.28294 | 0.001985 | 4.9378 | ed62f4c670c3fc2d076a81eb3d6c0d112bf240ad9716994391d38b78006fa35f |
 | 5 6 14 8 | 133.44 | 0.25 | 0.24944 | 0.02139 | 5.1831 | b20f13e437ee605af381282e5d9d241b094ec508cea9912382b3e933af832a85 |
 | 6 6 14 8 | 147.98 | 0.292 | 0.28877 | 0.003869 | 1.5204 | 0eb312748affd6835cb284ece8603f88eeb03c84dd58621bf173603dcf440c04 |
+
+## 两个时间多项式空间的全时余量
+
+[Run 49216325125](https://github.com/Rogerhu12/math-research-public/actions/runs/49216325125)用[自由腰](https://github.com/Rogerhu12/math-research-public/blob/1474ff56a9f704e94096a8bb85c112a38b0edb2c/topics/visible-flex-new-mechanism/scripts/r940_a_time_polynomial_of_actual_mirrored_spheres_with_shared_free_metric.py)和[指定腰](https://github.com/Rogerhu12/math-research-public/blob/1474ff56a9f704e94096a8bb85c112a38b0edb2c/topics/visible-flex-new-mechanism/scripts/r940_a_signed_cartesian_movie_with_a_prescribed_polynomial_waist.py)提高分辨率。两套独立网分别每半时段 38 和 48 个等余弦角小区间，径向 $3n+1$ 点，四分之一角 $3m+3$ 个区间。指定腰的工作和检查网已取同一个参考半径，角方向的数值积分仍用 40 点 Gauss–Legendre。目标按实际腰差下调。四次方向检查相对误差均小于 $7\cdot10^{-11}$。
+
+自由腰两例到末目标均在检查空间点通过全时管的数值余量。第 6 例的极高余量 $.76649$，柱向支撑余量 $.09858$，焦矩阵余量 $.02119$。其中心支撑变负至 $-.03058$，说明保留中心支撑会丢失此项输入。材幅按实际腰差与初半径估计给出。共同张量最小行列式 $.44865$。真实度量误差仍过高，峰在 $(a,t,q)\approx(.476,1.274,.524)$。指定腰两例均退化，误差超过一的末步不能用全时管检验推论。这里没有全空间证书，亦没有冻结输入精化。
+
+| 参数 | 末目标 | 末材幅 | 采样 ppm | 全时余量 ppm | 末焦 | SHA-256 |
+|---|---:|---:|---:|---:|---:|---|
+| 自由 5 6 13 7 | 0.302 | 0.301894 | 6809.38 | 6851.26 | 0.971493 | 87d4b99c3302c8b359dbaca4b4b3f57e919dae73cbb73628aab7963a1e6c21a2 |
+| 自由 6 7 12 7 | 0.302 | 0.301841 | 6030.26 | 6062.46 | 0.972669 | 114f5ddaa976e7f6f3c3839f1ed5542da30184b4f6fd56556ab2eab6c34949fd |
+| 指定 5 6 12 7 | 0.24 | 0.229922 | 1343945.86 | 1347690.54 | 610.194 | e271148a4feb3d52d331069aad54d6dacf2c075493b717c826cf79d4f13420e5 |
+| 指定 6 5 12 7 | 0.205 | 0.225648 | 2708679.72 | 2715036.24 | 5.36557e+6 | 30cc1a41d7439d6300365681dacf39ba988be1147ecaa1fe23d5ebc88377855c |
