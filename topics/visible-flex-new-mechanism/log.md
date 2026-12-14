@@ -293,3 +293,4 @@
 - 2026-12-14 05:55:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 对连续实改加密至720×7，独检960×9，存短期复核系数。49222296314 已登记。
 
 - 2026-12-14 05:57:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 用旋梯度应力预估原 g 的四姿独立一阶可解性，检验签距拼接的导数窗。
+- 2026-12-14 06:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 C。加 .github/workflows/tenth-rolling-window-mode-and-shape.yml，以整数 Taylor 包围新第10组真管、二模回返及全角全位置一阶形算子严格过线。

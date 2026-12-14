@@ -1,0 +1,25 @@
+name: Tenth rolling window joint linear threshold
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_a_complete_linear_joint_bound_below_the_diameter_budget_at_the_tenth_reference.js'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  integers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_a_complete_linear_joint_bound_below_the_diameter_budget_at_the_tenth_reference.js
+      - run: |
+          sha256sum topics/visible-flex-new-mechanism/scripts/r940_a_complete_linear_joint_bound_below_the_diameter_budget_at_the_tenth_reference.js
+          node topics/visible-flex-new-mechanism/scripts/r940_a_complete_linear_joint_bound_below_the_diameter_budget_at_the_tenth_reference.js
