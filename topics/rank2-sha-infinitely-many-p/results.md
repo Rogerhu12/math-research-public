@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3550（The full odd trace of the prime-level product is the single twisted CM line with a unit old projector on the two-point branch）**。原全奇部的完整辅助迹只落固定 h=k⊗η 线，真整投影分母 d≡4；原二阶标量坏时整源落 Uq=−1 新方向。[完整证明](results/R3550-the-full-odd-trace-of-the-prime-level-product-is-the-single-twisted-cm-line-with-a-unit-old-projector-on-the-two-point-branch.md)。
+
 - **R3546（Finite recurrences for the whole inert pair and a prime-level weight-one realization of the entire original quadratic sum）**。整个固定惰素对满足双平方零差分及本原混合差；所有对同时由一次辅助层的真实派生权一乘积实现，完整原二阶和不依赖无穷实级数降模。[完整证明](results/R3546-finite-recurrences-for-the-whole-inert-pair-and-a-prime-level-weight-one-realization-of-the-entire-original-quadratic-sum.md)。
 
 - **R3542（A fixed inert pair has an unfiltered theta coefficient of every residue on the original two-point division branch）**。一个固定惰素对的未滤首奇幂 theta 系数在保持原二点除法及全部有限标记时可达任意剩余；完整高幂与其它对的求和未由此分离。[完整证明](results/R3542-a-fixed-inert-pair-has-an-unfiltered-theta-coefficient-of-every-residue-on-the-original-two-point-division-branch.md)。
