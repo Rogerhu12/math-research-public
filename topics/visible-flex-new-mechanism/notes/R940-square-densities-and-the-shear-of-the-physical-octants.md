@@ -628,3 +628,18 @@ The first three numeric error columns are in ppm. The largest sampled error at t
 | Archive 16757469332 | 5140508679932e5ba19045da54b6096d7b3a75cc2f108bd8f06d86c93c3db64e |
 | strain-vertices-96.json | 80070d0a68cde953f517d2dd15ccccbd2536c399597af141ea4f294707ce0973 |
 | strain-support-96.json | 23c4ffaaa62288c820cfa3f580104c828984bac10e656152bb39a667aedcb306 |
+
+## Two attempts at a 76 ppm bound using the angular collars around 59
+
+Both runs use the [same field at 55 and unchanged base input](../results/R940-a-physical-displacement-fitted-to-all-three-strains-on-the-high-rectangle.md), and test whole paired panels, including both time halves. The following are diagnostic failures at the proposed target. The [one-panel quintic alternative](../results/R940-two-disjoint-position-fits-give-a-76-1-ppm-comparison-throughout-the-thick-sphere-motion.md#alternative-with-only-fifteen-position-records) achieved the complete 76 ppm test on its 18 affected pairs.
+
+1. [Physical program](../scripts/r940_update_the_59_contact_over_its_whole_support_with_all_exposed_clock_weights.py) at [0f2660775071952c7070a126298d394fdf2c2433](https://github.com/Rogerhu12/math-research-public/blob/0f2660775071952c7070a126298d394fdf2c2433/.github/workflows/angular-projection-at-seventeen-spheres.yml), [run 49301013438](https://github.com/Rogerhu12/math-research-public/actions/runs/49301013438), job 151693006286. Using 20 time subdivisions and a 75.89 ppm selection threshold, six rounds of fitting on both sides reduced the sampled price to 75.87508 ppm. The 29 interior vertex records left 20 of the 54 paired cells in $55\le j<64$, $73\le k<79$ without a 76 ppm certificate. Nine did not even pass at 76.4, though both focal signs passed on 9331 leaves. In particular the sampled decrease did not extend to the angular collar on the high side. Discard this extension.
+2. [Angular registration program](../scripts/r940_correct_either_temporal_end_of_the_single_angular_contact_and_price_the_full_support.py) at [9db96af1b28cfd04e5fe64b2fbb737138c84bb39](https://github.com/Rogerhu12/math-research-public/blob/9db96af1b28cfd04e5fe64b2fbb737138c84bb39/.github/workflows/angular-projection-at-seventeen-spheres.yml), [run 49301370258](https://github.com/Rogerhu12/math-research-public/actions/runs/49301370258), job 151694266726. Use the same [angular change](../results/R940-one-angular-coordinate-change-keeps-every-image-and-beats-the-76-36529-material-bound.md) with side-zero amplitudes $(p,q,q)\cdot 10^{-10}$ at $2,35,36$. Of the nine pairs of amplitudes specified in trials, $(-3700,2800)$ and $(-4000,4000)$ both passed at 75.85 ppm on $(59,76)$. Of the four pairs selected by the program, the best complete 48-pair bound for $55\le j<63$, $73\le k<79$ was 76.3 ppm. At $(-2600,2600)$ the pairs $(55,76),(56,76)$ passed at 76.2 and 76.3 respectively, and all others at 76. This does not improve the best complete angular result.
+
+| Output | SHA-256 |
+|---|---|
+| Physical archive 16761710656 | 2164445b86b517245987a1f770e5c0d4cd1d4b8eeb8c9f347f7cfd22df4325b7 |
+| strain-vertices.json | 4c94984c6a022b3a3afb1f4e270888350590ca661b5d9c6250124870e1ce583d |
+| strain-support.json | a52e61a8f1a6b6c4739c1b381ba2bd913c9090005e34f989997b1a99a14d01d2 |
+| Angular archive 16760516807 | b6d14285012e17b42949f212b4ff667da3666c946e6fff25c2377f804d6c5d28 |
+| angle-59.json | 6a7dd584fe5f682e242bfe3d8df0fca836a0c1879ba88916e6d96331db9016b7 |
