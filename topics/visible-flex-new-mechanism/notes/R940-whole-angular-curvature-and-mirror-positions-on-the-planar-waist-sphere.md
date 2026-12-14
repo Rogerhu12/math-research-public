@@ -44,3 +44,9 @@ Run 49212025876, job 151393713971, at commit 63804b89f40e3253106bf9ba9cc17bd84d5
 ## Odd second harmonic
 
 The next run changes to a nonplanar geodesic joined by a quarter turn and height reversal. Take $Y(0)=0$, $Y'(0)=2$ in a shallow negative strip followed by stronger negative curvature and a positive end. At the waist, $b_v$ is invariant under quarter turn, and $h_v$ and $\partial_s b_v$ change sign. The two waist heights now have opposite signs. Their difference is the negative integral of $P(1+b_v)\sqrt{1-j^2}\sin\gamma$ over the quadrant. The calculation keeps both this integral and the radius of each mark.
+
+The [odd script](../scripts/r940_odd_modes_from_a_negative_waist_in_regular_polar_longitude.py) at 04b8ea2139ebe507908bdf452f06cab57efad4c6 ran as 49212318307, job 151394634325. The third set of arguments $(.15,.165,1.135,24,9,46,1,.76)$ reached height difference $2.94954$. The chart constraint, angular closure and focal bound failed. The finer angular nodes returned peak $1.07215$ and closure error $.08897$. The final vector hash was de65a64585519925a892fbe48db043eaf3b81a665ad8f031fa9b91d6cb7685e6. None reached the required gap.
+
+## Independent hemispheres
+
+Allow unequal lengths, separate meridian profiles and independently placed positive ends, sharing the waist geometry. Both angular maps are developed from their own pole. Reflect the second one in the horizontal plane. At the common geodesic one matches $P$, $K$ and $b_v$, with opposite $h_v$ and opposite radial derivative of $b_v$. The two positions on the mirrors are matched after the vertical reflection. This allows the two radii and heights to change together. The mixed second mode has waist data $(Y,Y')=(1,\pm2c_0)$, with each positive tail impedance separately determined by decay. The paired numerical model does not impose the earlier reflection interchanging the hemispheres.

@@ -193,3 +193,5 @@
 - 2026-12-14 04:27:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 [连续族计算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 既有142段106 ppm、五姿1 ppm。十七姿独立网焦超限。交替高静球e=.01曾工作误.592 ppm；离腰四标.06时434.744 ppm。精确线性GC仍11.768 ppm且腰未闭；现选三参数均模轮廓，加密转号区并对实际位置作精确C²赤道拼接。
 
 - 2026-12-14 04:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 C。改 .github/workflows/physical-parallels-on-the-three-mirror-sphere.yml，改解自由方位三坐标与本征弧长钟。
+
+- 2026-12-14 04:29:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。负高斯腰反高差2.950，闭合误.08897。加 .github/workflows/independent-hemispheres-in-normal-longitude.yml，改南北两套独立正帽与同一腰，真实半径和高度差共同约束。
