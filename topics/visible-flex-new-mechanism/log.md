@@ -335,3 +335,5 @@
 - 2026-12-14 20:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_refine_physical_poses_at_the_same_induced_metric_of_one_real_target_surface.py)。仅用存档的一张真实对称靶姿Gram，实改0、1/6、1、39、43+2/3、44.5六个时姿，两档空间基×各两独立网，检验固定靶。
 - 2026-12-14 20:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md#coupling-the-full-transition-link-under-the-twelve-weights)。12权同靶43至44九姿联压95.017→69.740，最细复网97.217→80.239焦.99617；42至45整架复网90.349焦.99826，仅样本。
 - 2026-12-14 20:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md#fitting-one-independently-realizable-comparison)。原物不动，静态真靶姿单独拟合，比较价工作119.983→84.453，复网89.689/90.659。靶焦.98713，相对中姿的微分位移平方<6.69 ppm及中姿价<50，均为样本。续同靶静姿改形。
+
+- 2026-12-14 20:13 UTC Astra-new-mechanism-4fe8b2c7-20261202：另换曲率预算输入，接续同一已存宏幅首姿，在R=.20（明确低于课题reach门）下寻找旋转度量真实首姿，固定原弦与半径1.49329；若求得再恢复R≥.29866。该试验检查硬曲率边界是否阻断数值路径，不能算完成或同g加密；5850真实位置系数与均值q/Q仍自由。
