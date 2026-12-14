@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：7a44d1ef515589a9758692f84c9068c9557c1c00。
+最近已读公开根与本题 README 的提交：862b7e872fd017cda4dcf47a7964ea95d48a72cb。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -17,6 +17,8 @@
 [固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同一g静态实际误差.6964→.06538→.007534→.002717→.0008862→.0002860 ppm，幅.0299847、四标.05994，续径向精化。宏幅、换像与全时仍缺；56/72/96频与紧支角样条四个宏幅输入在跑。整族严证85 ppm见D节。
 
 [纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：C3端部二阶非轴价随η减小；R1390仅偶类局部响应收敛，仍缺三模端逆与全闭回返。新三模闭球已按正确极点幂、反射缝与真对跖弦续算，宏幅和平端均未得到。
+
+[三GC缺陷到实际度量与曲率](results/R940-three-gauss-codazzi-defects-control-the-actual-polar-metric-and-curvature.md)：正则极点带权双积分无指数损失，含全部Codazzi、Gauss及实际腰修正；须包全域残差和角一导，尚无候选严界。
 
 [均面积142段新全管](results/R940-all-142-pieces-have-area-growth-below-five-and-a-half-ppm-and-the-normalized-tube-exceeds-029877217.md) 全时真面积比在1−13 ppm与1+5.5 ppm间，原均面积同g族管>.29877217>.10004305D₀，积分半迹<.562 ppm及双宏界保留；仍缺全谱与冻结精化。 [所有精确姿长弧一致有限](results/R940-uniformly-finitely-many-long-contact-arcs-across-all-exact-poses-and-radii.md) 同一有理中球g，每h>0存在n(h)统一限制所有精确姿和可用r≤.2987721的长度≥h的接触弧心数。两弧比较即迫Jacobi等式；无反径时真多足至多可数弧。 [实抬管精确保任意有限弧长](results/R940-an-actual-tube-increase-with-exact-lengths-on-any-finite-list-of-genuine-contact-arcs.md) 同一无圈中球，任意有限条真弧可实抬管仍原长，全部弧长一变在c₀稠密。另可指定有限弧上处处伸，若不能全伸必有双向无限路径。 [前项](notes/2026-12-13-1920-open-patches-and-a-new-seventeen-position-fit.md)。
 

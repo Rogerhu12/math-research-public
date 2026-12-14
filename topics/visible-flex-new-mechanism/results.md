@@ -1,5 +1,7 @@
 # results：当前结论与完整历史索引
 
+- [三GC缺陷到实际度量与曲率](results/R940-three-gauss-codazzi-defects-control-the-actual-polar-metric-and-curvature.md)：正则极点带权双积分无指数损失，含全部Codazzi、Gauss及实际腰修正；须包全域残差和角一导，尚无候选严界。
+
 - [过折点的双轴配准](results/R940-registered-image-distance-through-corners-of-the-physical-time-chain.md)。两轴在内时刻长度有别且各自左右速度保号非零，异时不同像即沿整条分段链配准像距与参数差双边可比。十六段若全嵌入，适用于绝对时间。
 - [四十区间真端标及四价](results/R940-a-four-direction-test-and-the-true-endpoint-budget-on-the-40-span-closed-motion.md)。半弦增量>.896484760639，任意共靶误>77.64180913 ppm。同点连续时间任两价<77.60，四价严格更强。
 - [十六真四次段的全初径及第三轴](results/R940-the-true-initial-diameter-and-the-third-axis-on-all-sixteen-physical-quartic-pieces.md)。全初径<2.9868，末段1/1024材>.30012268D。嵌入时全链像全等当且仅当半程无符号参数相同，含中央姿。度量与全管尚缺。

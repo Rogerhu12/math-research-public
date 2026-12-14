@@ -301,3 +301,5 @@
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_a_first_jet_cylindrical_embedding_test_on_every_point_of_the_sixteen_quartics.py` 对十三层十六段原物的高度与圆柱投影做完整一喷区间检验。
 
 - 2026-12-14 09:22:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。首九姿全部有实改，但720角六分时网误88.108 ppm、焦>1.000448，位置修正需一起保段内焦与共靶谱。
+
+- 2026-12-14 09:23:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 已证三GC缺陷的带权实际度量/曲率界，推广R1313到正则极点、非弧长与两Codazzi误差，显式支付腰修正；用于后续全域候选验证，不以采样替代包络。
