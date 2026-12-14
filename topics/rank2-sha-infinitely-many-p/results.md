@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3554（The entire tame trace separates the original scalar, the difference of two rank-zero twists, and the square of one Bernoulli derivative）**。全辅助迹精确分成原二阶标量、两个秩零扭曲值之差与 Bernoulli 一阶平方三种真实支持；后两槽不迫使原标量非零。[完整证明](results/R3554-the-entire-tame-trace-separates-the-original-scalar-the-difference-of-two-rank-zero-twists-and-the-square-of-one-bernoulli-derivative.md)。
+
 - **R3550（The full odd trace of the prime-level product is the single twisted CM line with a unit old projector on the two-point branch）**。原全奇部的完整辅助迹只落固定 h=k⊗η 线，真整投影分母 d≡4；原二阶标量坏时整源落 Uq=−1 新方向。[完整证明](results/R3550-the-full-odd-trace-of-the-prime-level-product-is-the-single-twisted-cm-line-with-a-unit-old-projector-on-the-two-point-branch.md)。
 
 - **R3546（Finite recurrences for the whole inert pair and a prime-level weight-one realization of the entire original quadratic sum）**。整个固定惰素对满足双平方零差分及本原混合差；所有对同时由一次辅助层的真实派生权一乘积实现，完整原二阶和不依赖无穷实级数降模。[完整证明](results/R3546-finite-recurrences-for-the-whole-inert-pair-and-a-prime-level-weight-one-realization-of-the-entire-original-quadratic-sum.md)。
