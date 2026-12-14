@@ -23,6 +23,21 @@ def stress_matrix(count):
     return angles,mat
 
 
+
+def verify_supports(angles,weights):
+    A=np.column_stack((np.ones(len(angles)),np.cos(2*angles),np.sin(2*angles)))
+    directions=np.vstack((A,-A))
+    # Independently solve the primal on reproducible full-tensor examples.
+    rng=np.random.default_rng(942016)
+    for npos in (2,4,13,41):
+        values=A@rng.normal(size=(3,npos))
+        rhs=np.r_[values.max(1),-values.min(1)]
+        primal=linprog([0.,0.,0.,1.],A_ub=-np.column_stack((directions,np.ones(len(rhs)))),
+                       b_ub=-rhs,bounds=[(None,None)]*3+[(0.,None)],method='highs')
+        assert primal.success and abs(primal.fun-np.max(weights@rhs))<2.e-10
+    print('CHECKED_FIXED_DIRECTION_DUAL',len(angles),weights.shape[0],flush=True)
+
+
 class MaterialGrid:
     def __init__(self,D,base,fields,h,angles):
         self.D,self.base,self.fields,self.h=D,base,fields,h
@@ -155,6 +170,7 @@ def main():
     fine=sorted(set(ids+[int((i+j)//2) for i,j in zip(ids,ids[1:]) if j-i>2]))
     old=dict(knots=[setup.sites[i] for i in fine],angular=40);m=int(sys.argv[6])
     grids=[];T=None;angles,W=stress_matrix(m)
+    verify_supports(angles,W)
     for angular,radial in ((112,3),(196,5)):
         D,base=recover_positions(setup,old,plan,x,angular,radial,'all-sites-'+str(angular)+'.npy')
         fields,T=make_fields(base,T);count=sum(len(F) for F in fields)
