@@ -109,3 +109,5 @@
 - [R3851](results/R3851-pointwise-support-of-the-characteristic-energies.md) 双曲标号处两特征波与单波的允许能量闭凸包为显式三角形，应力最优逐点响应只取一支，供带曲率预算的全程改正使用。
 
 - [R3504](results/R3504-a-variable-physical-splice-at-knot-32.md) R2151 固定初面 393 钟全程 <1.01745 ppb，由 R3456 的真实运动作每一正步 s 的严格下降 >.00122s，保全部几何与端点见证。
+
+- [R3317](results/R3317-the-exterior-pieces-on-w13.md) R2698 初面 W13 的第 13 片外全程上界收紧至 1.171 ppb，第 9 肩直接价 <1.059451，保原物面、准确弧及全部几何。
