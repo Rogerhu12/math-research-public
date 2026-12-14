@@ -1,8 +1,8 @@
-name: A symmetric cubic comparison with zero center derivatives at every knot
+name: Recover all 143 registered physical knots against one symmetric Hermite tensor
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_fix_the_symmetric_cubics_with_zero_center_derivatives_and_reprice_each_material_chord.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_all_one_hundred_forty_three_calibrated_physical_knots_and_one_continuous_octant_target.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -10,7 +10,7 @@ permissions:
 jobs:
   rolling_disk:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 350
     env:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -54,6 +54,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_two_component_material_diffeomorphisms_and_ambient_cubics_with_the_axial_labels_fixed.py
             /topics/visible-flex-new-mechanism/scripts/r940_all_angular_quarter_knots_in_the_coupled_true_interior_height_and_full_inverse_material_chart.py
             /topics/visible-flex-new-mechanism/scripts/r940_a_fixed_hermite_reference_for_both_material_coordinates_including_the_last_polar_span.py
+            /topics/visible-flex-new-mechanism/scripts/r940_all_one_hundred_forty_three_calibrated_physical_knots_and_one_continuous_octant_target.py
             /topics/visible-flex-new-mechanism/scripts/r940_fix_the_symmetric_cubics_with_zero_center_derivatives_and_reprice_each_material_chord.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
@@ -188,21 +189,22 @@ jobs:
           unzip clocks.zip 'all-times.npz'
           for delay in 0 10 30 90; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16772687400/zip" > warm.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16774395840/zip" > warm.zip; then break; fi
           done
-          echo 'd02f52465e3264f905ddd94f235bfac402e7fef2cbc648b2a6f28f7c389f2a80  warm.zip' | sha256sum -c -
+          echo '586fb91de5ea8e776c14470d0351367013cae2e7861830a7a229317554ef6d5a  warm.zip' | sha256sum -c -
           unzip -p warm.zip retained.npz > parent-graphs.npz
-      - name: Construct the common tensor and test both Gram signs at degree four
+      - name: Fit and retest the physical knots and all their quarter clocks
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_fix_the_symmetric_cubics_with_zero_center_derivatives_and_reprice_each_material_chord.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_all_one_hundred_forty_three_calibrated_physical_knots_and_one_continuous_octant_target.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json
 
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: symmetric-link-controls
+          name: physical-knot-family
           path: |
-            chord-prices.npy
+            retained.npz
+            retested.npz
           retention-days: 14
           if-no-files-found: error

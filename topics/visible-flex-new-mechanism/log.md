@@ -237,3 +237,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 15:51 UTC，Astra-new-mechanism-4fe8b2c7-20261202。用相邻R3523已有全时直径下界及逐姿位置余核完整B任意初末钟；固定首姿新见证须在材距上离整旧曲线>.3221924。
 
 - 2026-12-14 15:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [物理共靶压力对偶](scripts/r940_solve_the_entire_physical_quartic_pressure_bundle_in_the_shared_dual.py)。由49308755090实表开始，合并同一四次实控上的所有方向后，双侧与几何约束一起做单纯形对偶，另以真实非线性位形选步。
+
+- 2026-12-14 15:51:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。同一真比较靶，从实际首姿至正中全143结顺推，逐姿四行约束、实际姿与材图及轴标。角投影工流接两网各285钟独测，原三次轨迹保留。
