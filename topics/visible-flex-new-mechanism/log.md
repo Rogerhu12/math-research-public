@@ -315,3 +315,5 @@
 - 2026-12-14 12:58:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 [固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同g实际约.000043 ppm，径向加密降GC但未降实际Gram，须改实际误差控制。自由g九剖面幅.041实际.45869 ppm（.042为1.39408 ppm）；96频局部场幅.040为.21523 ppm，均从下一幅续，九轮廓与真实弦控制并行。大幅、真像及全时仍缺；整族76.65 ppm见C节。
 
 - B whole-sphere recovery now fixes only two terminal radii. The corresponding true moving origin supports the complete hard piece and its exact closed arclength waist. The remaining field and its quantitative prices run over the full free surface. [results/R940-two-scalar-radii-replace-the-entire-spindle-boundary-in-a-whole-sphere-recovery-test.md](results/R940-two-scalar-radii-replace-the-entire-spindle-boundary-in-a-whole-sphere-recovery-test.md).
+
+- 2026-12-14 12:58:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md) 已启动第9闭球求解，腰C²、正则极和真弦线性约束内置；先校正实际误差再增弦。[同g精化记录](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 最佳实际约.00004316 ppm，此后加密和cofactor未再降；自由g三剖面.042为.91394 ppm、九剖面.041为.45869 ppm，宏幅及真换像仍缺。C整族76.5 ppm见下。
