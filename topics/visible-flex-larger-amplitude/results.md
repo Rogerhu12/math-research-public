@@ -263,3 +263,5 @@
 - [R3768](results/R3768-signed-transfers-through-three-pressure-arcs.md) 19、33、42整片<.948001 ppb，其余35仿射整弧<.973781，全部相对于同一X初面。
 
 - [R3828](results/R3828-two-exact-material-witnesses-on-the-pressure-descent.md) 固定X运动最终真峰>.42342 ppb，并以同一材料方向证明参数s≤.515后的实际严格比较。
+
+- [R3848](results/R3848-signed-pressure-bounds-for-the-complete-motion.md) 同一R3732最终物面全程.42342<M<.974 ppb，参数s≤.623后的比较严格下降；只是收紧界，不新增物面层。

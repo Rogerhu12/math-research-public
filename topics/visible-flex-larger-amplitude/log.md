@@ -305,3 +305,5 @@
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3768. Retain both pressure squares in the signed transfers through three arcs and use individual bounds for the remaining affine pieces.
 
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3828. Evaluate two material witnesses with directed balls, retaining the exact cubic time interpolation and deriving a true lower bound along the physical pressure comparison.
+
+2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3848. Complete signed pressure bounds on both central arcs and the frozen joins, combine all exterior pieces, and sharpen the unchanged whole-motion enclosure to .974 ppb.

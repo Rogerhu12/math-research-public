@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 9b569d151dc3330e55b2972ff05dcd2cd69efed9
+Latest README comparison: c9d39c75555f6af14351bce11df70913b885a664
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -16,10 +16,10 @@ Latest README comparison: 9b569d151dc3330e55b2972ff05dcd2cd69efed9
 [上版、其他列与旧预算及交接链](https://github.com/Rogerhu12/math-research-public/blob/bc018434f5b9725ce13b19d74495372c620566fa/topics/visible-flex-larger-amplitude/HANDOFF.md) 全部保留。
 
 - R3851、R3895、R3903 控制两特征波能量和精确胞元；R3887 保指定零波幅钟，R3951、R3995 在新共同初相位上给 C² 实现与全局几何充分检验。全域假设尚需逐项满足。
-- R3524 完整压力初面：R3732合全24弧、两接缝及中央物理网格，五级四次严格全程下降；R3740同一最终运动<1.16218 ppb。材料、初面、度量与时间范围固定。另固定1/128初面有四次真降至<.468446。
+- R3524 完整压力初面：R3732五级四次真实全程下降；R3848给同一最终运动 .42342<E(1)<.974 ppb，并证0≤s≤.623<s<t≤1时E(s)>E(t)。同一物面的包围改进不加层，继续实际物面精化至.01。另固定1/128初面四次真降至<.468446。
 
 [本次已登记各级及完整交接](https://github.com/Rogerhu12/math-research-public/blob/b6918ec03f5773df000f1d03c4c9918a9142eac0/topics/visible-flex-larger-amplitude/HANDOFF.md)。各项完整论证与运行来源均见 results.md 链接，不把同一物面的上界收紧另计为下降层。
 
 ## 最近结论
 
-[R3828](results/R3828-two-exact-material-witnesses-on-the-pressure-descent.md) 固定X运动最终真峰>.42342 ppb，并以同一材料方向证明参数s≤.515后的实际严格比较。
+[R3848](results/R3848-signed-pressure-bounds-for-the-complete-motion.md) 同一R3732最终物面全程.42342<M<.974 ppb，参数s≤.623后的比较严格下降；只是收紧界，不新增物面层。
