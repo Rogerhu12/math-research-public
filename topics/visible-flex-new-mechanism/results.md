@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [整面过抛物线的 Gauss 与焦率插值](results/R940-complete-gauss-and-focal-interpolation-through-parabolic-curves-with-a-prescribed-moving-equator.md)。端号与负区相对绕数充要，焦率上限取逐点两端最大。单负环平腰绕数自动，保指定腰与双正极盘。仍须解 Codazzi 和远管。
 - [Macroscopic motion forced in both original B elliptic caps](results/R940-forcing-a-macroscopic-change-inside-both-positive-curvature-caps-of-the-original-B-sphere.md).
 
 - [全姿同角线元的C²连续投影](results/R940-exact-common-angular-speed-by-a-C2-retraction-on-the-entire-sphere-movie.md)。指定平腰三镜闭球的共同角线元可直接归一，两极保二喷。有限归一场稠密，角切向非竖时有限时空角度场也稠密。
