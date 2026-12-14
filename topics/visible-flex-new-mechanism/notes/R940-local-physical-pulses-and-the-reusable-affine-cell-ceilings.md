@@ -434,3 +434,24 @@ Use second-order scalar Taylor estimates of the angular and radial shifts in (4)
 | 1 | 720 | 3884.61 | .0540 | 3877.03 |
 
 All four peaks occur at time 60 and angle $3\pi/16$, near radial coordinate .166. The second weight improves the first but both remain worse on shear than the preceding raw latitude registration. The binary64 diagnostic digests on the finer grid are 74ff9ecbea79174649b13aaf5b57eed61e3d0fdbadec76024dc8e7f24710a6ba and bc91ddadcc71f2ba180f8f7cdec9cc725a79e88d2c6bb16f719cca7323817de4, in mode order.
+
+## Angular modes in the physical strip transport
+
+**Numerical diagnostic.** [Run 49271575284](https://github.com/Rogerhu12/math-research-public/actions/runs/49271575284), job 151590902444, [program](../scripts/r940_regularizing_the_real_material_area_transport_by_angular_modes_and_radial_strip_potentials.py) at a0a69aed75f72644562a77edbd09e14351500786. Start from the second weight in (4). Expand the radial primitive difference
+$$
+                   D=Q_t-Q_*-h(s)(B_t-B_*)
+$$
+in discrete angular cosines, retaining modes with frequencies $w=2,4,\ldots,360$. Add $y(v)\sin(w\theta)$ to $J$ for each frequency. For the coefficient $a(v)$ of $\cos(w\theta)$ in $D$, obtain nodal values of $y$ from the tridiagonal approximation of
+$$
+       -\sigma^2(1-v)^2 y''+w^2 y=w a,\qquad y(0)=y(1)=0 .
+$$
+Estimate first derivatives by nonuniform differences and assign second derivatives from this equation on the interior and zero at the waist. Use a quintic cutoff from .90 to .985 and its differentiated products, with zero jets at the pole. The resulting values, first derivatives and second derivatives specify a piecewise quintic correction in $v$. Use the same two-jet Taylor test as for (4).
+
+| $\sigma$ | Peak against the middle at 480 divisions, ppm | Peak at 720 divisions, ppm | Mixed peak at 720 divisions, ppm |
+|---:|---:|---:|---:|
+| .26 | 1810.69 | 1806.46 | 1804.66 |
+| .46 | 1815.81 | 1811.10 | 1809.45 |
+| .72 | 1821.89 | 1816.86 | 1815.22 |
+| 1.10 | 1832.62 | 1827.41 | 1825.74 |
+
+All maxima again occur at time 60 and angle $3\pi/16$. The sampled relative determinant defect stays below .027 ppm on both grids in all four trials, while the metric errors remain large. The finer-grid diagnostic table at $\sigma=.26$ has SHA-256 0740b969989f5681c6d635aaab9f2b1c60756b230d6b0bf70d8478e000b5451e. The finite cosine cutoff leaves the full angular derivative of the omitted remainder in $D$.

@@ -268,3 +268,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 11:09:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。保面积中姿条件角分频平滑后，直接补回被截断的高频真实原函数，避免把尾导误当物理剪切。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
 
 - 2026-12-14 11:09:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。共同条件角+分条面积精确式和二喷Taylor双网。较低一组混剪仍>3800 ppm。
+
+- 2026-12-14 11:10:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。180角模真面积势Taylor双网较低峰1811/1807 ppm，行列式差<.027 ppm。
