@@ -161,3 +161,18 @@ Retain the full $\sigma=.75$ coefficient field and all previous linear increment
 | $44.5$ | 87.62765 | 60.00645 | 86.77623 | 64.87288 | 87.80809 | 65.52897 | 0.99643373 |
 
 All ten holdout comparisons improve. The $1200,10$ contracted errors still exceed the working peaks, most strongly at the early clocks. The maximum holdout focus over both grids and these five poses is below $.996854$ numerically. These are independent physical increments at five times. They have not yet been connected to the neighboring poses, and no interval or convergence certificate follows.
+## Refining five clocks at the unchanged twelve-weight metric
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/516c29f0d0227b4dd7376689953726e06e1d94dd/topics/visible-flex-new-mechanism/scripts/r940_refine_the_fixed_metric_fit_at_true_inner_clocks_and_integer_position_witnesses.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/516c29f0d0227b4dd7376689953726e06e1d94dd/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49380410573](https://github.com/Rogerhu12/math-research-public/actions/runs/49380410573), job 151977230785. Archive 16803718402 SHA-256 667c7de32233cb982e9219e65f433eb3120f60abae05f6bf0c7a1c29e38882bd. The refined-times.npz SHA-256 is 1d53d0899857aa3a74f3a44a994527e0e5b369922a3cdd7c2e99714e6254ace0, control digest 8eb0bca6e2161b5c4306cb29924fabc228ecb4d94e0b07e050014c6376d46d60.
+
+Using the unchanged 72 linear increments as a starting point, add 80 angular intervals by all 102 radial intervals as a second physical correction and use a $720,6$ working grid. Two of the times are in the interior of the transition link, another two are limiting integer poses. The real middle is checked with the identical low target of $60$ ppm and receives zero additional increment. The earlier [49379246650](https://github.com/Rogerhu12/math-research-public/actions/runs/49379246650) computed the same working fields but its check correctly stopped when the selected-pose filter omitted some of the quarter clocks in the tensor. The cited run removes the filter immediately after obtaining each selected position.
+
+| clock | working before | working after | $960,8$ before | after | $1200,10$ before | after | final focus |
+|:---|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 87.23421 | 74.68403 | 89.61950 | 79.33405 | 89.50046 | 79.31785 | 0.99648958 |
+| 39 | 79.60523 | 69.35553 | 81.42424 | 76.96214 | 81.33990 | 74.79210 | 0.99653827 |
+| 43.5 | 96.81791 | 63.66241 | 97.00279 | 70.49904 | 96.76258 | 69.05392 | 0.99638998 |
+| $43+2/3$ | 96.99661 | 62.19030 | 97.22904 | 68.01897 | 97.03907 | 67.68007 | 0.99643040 |
+| 71 | 36.33293 | 36.33293 | 36.39817 | 36.39817 | 36.76291 | 36.76291 | 0.98449348 |
+
+The eight nontrivial comparisons improve on their respective added grids. The two interior solutions are independent of the separate coupled-link computation. Their apparent improvement does not price a connection. These are samples on five fixed clocks.
