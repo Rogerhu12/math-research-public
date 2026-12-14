@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：2b7caee7ad5e2286a122941d1c1acf184669a9c2。
+最近已读公开根与本题 README 的提交：84b44b305d28942e8fdccd0734dfa1487dca2432。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -48,7 +48,7 @@
 
 [整正双帽单负腰](results/R940-positive-curvature-on-two-whole-caps-with-a-single-negative-belt-and-unequal-polar-curvatures.md)。全时管.287、同刻材>.336D与像正。精确圆极非脐，符号可光滑保留，全球共靶仍缺。
 
-[真实中姿整负带](results/R940-a-closed-thick-motion-preserving-the-actual-repaired-metric-on-a-whole-negative-waist.md)。全腰正宽H₁，管>.1106D，材>.370D。另管>.152D且材>.329D。初物需移>.0002642。首姿双网腰率余>.00244、峰105.203ppm，焦1.000291未过。续[腰K积](scripts/r940_the_signed_waist_and_the_product_of_the_two_real_curvatures_against_the_fixed_middle.py)。
+[真实中姿整负带](results/R940-a-closed-thick-motion-preserving-the-actual-repaired-metric-on-a-whole-negative-waist.md)。全腰正宽H₁，管>.1106D，材>.370D。另管>.152D且材>.329D。初物需移>.0002642。首姿双网腰率余>.00244、峰105.203ppm，焦1.000291未过。续[腰K积](scripts/r940_the_signed_waist_and_the_product_of_the_two_real_curvatures_against_the_fixed_middle.py)。另续[全钟真位](scripts/r940_signed_turning_of_every_physical_waist_with_all_one_hundred_forty_two_active_links.py)。
 
 [法图指数与加密镜弧](results/R940-turning-and-the-local-index-of-the-gauss-map-under-metric-refinement-with-thickness.md)。极限|k|≥R|K|几乎处处；K>0或K<−1/(2R²)可锚定符号，直交顶点负阈值放至1/3。 真中姿全腰 k>.01367764，−.619965<K<−.000485944，精确保镜续接须 k_t≥R|K|。另证 C² 镜腰Fermi半宽πR/2，真管下水平切面管≥√(R²−z²)。
 

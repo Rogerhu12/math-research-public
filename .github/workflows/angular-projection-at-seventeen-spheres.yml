@@ -1,8 +1,8 @@
-name: Couple both true curvatures in the Gaussian equation at the full waist
+name: Carry every waist along the full physical trajectory
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_the_signed_waist_and_the_product_of_the_two_real_curvatures_against_the_fixed_middle.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_signed_turning_of_every_physical_waist_with_all_one_hundred_forty_two_active_links.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -55,8 +55,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_all_angular_quarter_knots_in_the_coupled_true_interior_height_and_full_inverse_material_chart.py
             /topics/visible-flex-new-mechanism/scripts/r940_a_fixed_hermite_reference_for_both_material_coordinates_including_the_last_polar_span.py
             /topics/visible-flex-new-mechanism/scripts/r940_external_grid_storage_for_twelve_nested_pressure_grids_and_a_single_physical_trajectory.py
-            /topics/visible-flex-new-mechanism/scripts/r940_the_signed_waist_and_the_product_of_the_two_real_curvatures_against_the_fixed_middle.py
-            /topics/visible-flex-new-mechanism/scripts/r940_both_the_original_meridians_and_the_new_turning_knots_in_one_physical_pose.py
+            /topics/visible-flex-new-mechanism/scripts/r940_signed_turning_of_every_physical_waist_with_all_one_hundred_forty_two_active_links.py
             /topics/visible-flex-new-mechanism/scripts/r940_fix_the_symmetric_cubics_with_zero_center_derivatives_and_reprice_each_material_chord.py
             /topics/visible-flex-new-mechanism/scripts/r940_all_one_hundred_forty_three_calibrated_physical_knots_and_one_continuous_octant_target.py
             /topics/visible-flex-new-mechanism/scripts/r940_correct_both_material_signs_and_both_true_principal_curvatures_by_the_same_compact_position.py
@@ -180,14 +179,14 @@ jobs:
       - name: Evaluate the true position and curvature extension
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_the_signed_waist_and_the_product_of_the_two_real_curvatures_against_the_fixed_middle.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_signed_turning_of_every_physical_waist_with_all_one_hundred_forty_two_active_links.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json
 
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: signed-normal-curvature-and-product
+          name: continuous-physical-turning-of-every-knot
           path: |
-            waist-lift.npz
+            all-waists.npz
           retention-days: 14
           if-no-files-found: error
