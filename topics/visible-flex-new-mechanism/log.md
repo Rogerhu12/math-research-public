@@ -459,3 +459,5 @@
 - 2026-12-14 14:01:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 修正真实生效marker_targets并加严格递增启动校验；从合格.072状态续.073，不重走已完成.071/.072，失败.073状态不作种子。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 14:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [十六区实位置整球全时75.8 ppm](results/R940-sixteen-disjoint-physical-fields-on-the-entire-thick-motion.md)。管≥.298749、材>.30018D且像正，75.75余两对。 49301062336真初姿同变，三个区域172对重算，75.75余(59,74),(59,77)，续全矩阵真实联压。
+
+- 2026-12-14 14:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [整帽应力的有限矩阵反算](results/R940-a-finite-matrix-gives-a-certified-full-spectrum-stress-inverse-on-the-physical-cap.md)。任一正定角张量均有可验证常数控制全谱，整时可另计圆盘余量。 依B圆盘核消除，余项全部按去迹高频和有限Gram矩阵分开，仍需右端全谱尾部及实补。
