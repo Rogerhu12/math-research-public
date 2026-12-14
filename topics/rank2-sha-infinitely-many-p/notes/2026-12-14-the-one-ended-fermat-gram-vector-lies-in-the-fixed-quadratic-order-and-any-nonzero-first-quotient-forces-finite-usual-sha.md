@@ -1,6 +1,6 @@
 # The one-ended Fermat Gram vector lies in the fixed quadratic order, and any nonzero first quotient forces finite usual Sha
 
-*Draft for independent review before result registration.*
+*Intermediate result. This gives an integral sufficient test for the entire usual primary at a sufficiently large clean inert prime.*
 
 Fix $q=19$ or $37$ with its original rank-two Fermat curve $F_q$, and a sufficiently large clean inert study prime $p$ for this label. Keep the actual old test $H^\#$, marked crystalline lattice $M$, opposite lattice $\overline M$, and one-ended vector $r$ of the [integral Frobenius norm](2026-12-14-the-actual-divided-fermat-rankin-numerator-is-an-integral-frobenius-norm-in-the-complete-steinberg-order.md). Write $O=\mathbf Z_{p^2}$, $\sigma$ for its nontrivial automorphism, $A_O=O[x]/(x^2-d)$, $k=v_p(d)\ge1$, and $\mathbb T_O=A_O[U]/(U^2+p)$. All identifications below use the actual good-Hecke primary projector $e$ of the original Artin system. They take place on the integral lattices before evaluation at a newform. Let $S_O$ be the Fourier lattice. The local ring $\mathbb T_O$ has maximal ideal $(p,x,U)$.
 
@@ -38,7 +38,7 @@ The operation on $M/UM$ is scalar $+1$ or $-1$. This module is free rank one ove
 $$
              M/UM\ \times\ U\overline M/p\overline M\longrightarrow O/p
 $$
-from the mass-cup pairing. Indeed the two $U$-images are Hodge and have rank half modulo $p$; alternatively $\langle Uv,Uw\rangle=p\langle v,w\rangle$. Both sides consequently have the same determinant sign.
+from the mass-cup pairing. Indeed the two $U$-images are Hodge and have rank half modulo $p$; alternatively $\langle Uv,Uw\rangle=p\langle v,w\rangle$. Both sides consequently have the same determinant sign. In contrast the Hodge space $UM/pM$ on the source has the opposite sign to $M/UM$, since $U$ anticommutes with $\mathscr C$.
 
 To determine it one must use a nonzero evaluation in the required determinant component. Use the [positive-color reference on the very same input](2026-12-14-the-first-coordinate-of-the-crystalline-fermat-gram-vector-detects-the-inverse-rubin-value-by-a-divided-cm-period.md): $P_+(v_1)$ is a unit at the selected place. Its reduction evaluates the opposite Hodge block at the same CM base and the same $i=0$ old $3$ test. This comparison uses the fixed rank-zero factors $L(d)$ and $L(d\nu^2)$; the negative color $P_-$ may vanish. The two colors change the open torus weight at $q$, and the Hodge spaces there are identified by a fixed compact matrix unit between the two rank-one lines in the same finite cubic principal series. It intertwines $\mathscr C$ because $\epsilon_q$ is trivial on the entire local group. The toric norm-class representatives in the reference have sign $+$: the variable lies in the quadratic torus, whose norms have trivial quadratic character; the unit and open-orbit integrations at $q$ have the same sign, and the retained old $3$ projector is supported in sign $+$. The remaining tame and $p$ unit markings do not change it. Thus the nonzero reference detects sign $+$ on the opposite Hodge space. This proves $\mathscr C=+1$ on $M/UM$ for the actual negative-color source as well. The argument determines the sign without supposing the sought negative-color value is itself nonzero.
 
