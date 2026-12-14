@@ -178,3 +178,5 @@
 - 2026-12-14 21:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [完整等面积真平网](results/R940-a-flat-open-grid-on-one-thick-macro-motion-with-all-six-axis-feet-preserved.md#keeping-the-area-form-on-the-entire-sphere)。独核20a26af37f积分重算，原四十弧跨度实物面积半宽<.000366如旧，三镜一致开网与全域同面积形式可同时保真管和同刻双位移。
 
 2026-12-14：D205实际首姿＋大场分支27真步.615661→.177038（非ppm），训练几何通过、独立更密网尚缺；场与实初位移均锁哈希，见宏首输入记录。未转用D205的整管证。
+
+- 2026-12-14 21:58:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 首次逐格支付发现角格长度并非都不足.0064，重用已付弧长端点，输出真上界作为格间弓高代价。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
