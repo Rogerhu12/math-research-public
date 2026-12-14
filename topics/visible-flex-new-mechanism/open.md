@@ -7,7 +7,7 @@
 
 ## A root　完整闭球与固定度量运动
 
-[固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同g实际最佳.0001619 ppm；再细GC2.94e−9而实际.0001646，续角/极。自由g96频幅.038实际.6084 ppm、四标.07141；幅.04达3.017 ppm，续局部表示及度量方向。大幅、真像及全时仍缺；整族79 ppm见D节。
+[固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同g实际最佳.0001619 ppm，径向再细停.0001646，续角/极。自由g局部角场幅.04实际.3892 ppm、四标.08230，幅.045达6.852 ppm；96频后续已加a/m局部场。大幅、真像及全时仍缺；整族79 ppm见D节。
 
 [纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：新C3闭球幅.015实际.27053 ppm、真对跖弦.03328；幅.022升20.15 ppm，续角径精化及小步。η端价不补外喷匹配；三模平端逆、宏幅与换像均缺。
 

@@ -162,3 +162,19 @@ At .04 the actual error is 3.016650794 ppm, considerably smaller than the earlie
 The .038 state is **83e7c25325c1040e80da6a7b2ff51818869ba70b4cd0882f33f1a093f0bf81ae**, with actual position file **c80c7773af91897c88ce5c2fe72aad6fcaf30907b94563d29252cab980fc249b**. The .04 state is **31789c1b31a7e9b366d9ba809e03ff14535433548aca1c2b79e9be55ca0c901a** and .04 positions **a841b0d7587a9dbe3cd8d0849163d4f1a4fc34d3671c50b848f14501755ab2d3**. The final .043 state is **a27eb089a1f801eb63dac1c0efdae43a9def421bc9e98a8fee4def7c9da44240**. The report SHA-256 is **ac822377d878247bd9687a808feac913f0da5d849ac5a6c1984fd304da00f3b3**. archive 16739450422 SHA-256 cdba77492d2a0944ee35169df14c3a3b050f6ea9a461c0aa918d189e00c22c52. The run took 6337.95 seconds and peaked at 11377 MiB.
 
 Every quoted metric measurement includes the explicit waist two-jet correction and integrated angular derivatives. The .038, .04 and .043 maximum correction jets are respectively .0002996732, .0015181094 and .0315332787. The positive sampled focal margin is not a global reach certificate, and the material witness is still far below .3D.
+
+## The compact angular supplement reaches amplitude .04 below one ppm
+
+[The local-angular continuation](https://github.com/Rogerhu12/math-research-public/blob/ed36ca1f8f44e7b672b83cd02a699402ccdbc687/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/ed36ca1f8f44e7b672b83cd02a699402ccdbc687/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49250779903 retains fourteen global harmonics and adds 3427 real compact quintic tensor-product coefficients to a,m,n. All 60 allowed steps were accepted at each of its three stages.
+
+| Amplitude | Actual closed metric error, ppm | Four-label witness | Sampled focal ratio | Working GC peak |
+|---:|---:|---:|---:|---:|
+| 0.04 | 0.38916560652 | 0.082304370378 | 0.8289001183 | 0.000005217778285 |
+| 0.045 | 6.8522256429 | 0.092815734516 | 0.8388127399 | 0.00002993370164 |
+| 0.05 | 26.971932712 | 0.10412215308 | 0.8478544805 | 0.0001220174168 |
+
+At .04 the actual error is **.3891656065 ppm**, compared with 51.23285 ppm before this continuation. The three metric coefficients are retuned to [-.040502780136239924,8.951196255274308e-7,.03177407415047302], so this comparison is not fixed-input convergence. The .04 raw waist position, tangent and second-jet discrepancies are 7.34024e-9, 1.05774e-8 and 2.37063e-8; the largest correcting jet is 1.10787e-5 and is included in the actual metric check. Corrected jets agree to rounding error. The marked amplitude remains only .08230437.
+
+At .045 the actual error is 6.852225643 ppm, and at .05 it is 26.97193271 ppm. The final independent GC peak is .000123286926. The largest added coefficient grows from .05346 through .16244 to .48005, while radial-boundary and unresolved angular components remain. The supplements have not produced a large admissible sphere. Their useful improvement at .04 motivates continuing with more resolved local functions and exact Gauss, not treating their collocation equations as solved.
+
+The .04 state SHA-256 is **d5e918c43930f2b83188888af09994113c040ee221b0d381f8c727ba43bf9a5f**, positions **babe6c3019853efb5a8a9da8e94f98d317da21281637b6c6de3fb19cd89b79a0**. The .045 state is **9b8eeb6adb0e261a0e4a3b640d5ca2abf446f6e14a319e1af09862707d93ede5**, and the .05 state **75a6b327ce5bafce653185b50b4bd813700fa6db2021383e8478baa1eb730823**. The report is **332c630e60e7d0dd534efd895321b8b9b061bb7d4a321fed549f9834647b7a5b**. archive 16739656369 SHA-256 7559ebdef4ed94c89f78da6d0846e361e8391591747f44a754e60a57971167ba. Runtime was 4124.96 seconds, peak memory 10550 MiB.
