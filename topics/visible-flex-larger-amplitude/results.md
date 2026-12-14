@@ -101,3 +101,5 @@
 - [R3301](results/R3301-extend-the-left-accurate-interval.md) R2698 初面左准确弧延至 .6296171888430071，半距降 >.00512569，右连接 <1.590 ppb，保右弧及 R3305 上界。
 
 - [R3309](results/R3309-paired-radial-prices.md) R2698 初面整程 <1.491353 ppb、13 外 <1.456，左弧接合改标量归一化后 <1.434，保两准确弧与全部姿势。
+
+- [R3602](results/R3602-another-position-at-twenty-nine-over-forty-eight.md) R3526 初面最后三级增 29/48 整球达标姿及邻域，十四姿、既有准确弧与十一全程真降同时保留。
