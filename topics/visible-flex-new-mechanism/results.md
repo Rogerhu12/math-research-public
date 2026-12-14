@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [真初径<2.986446，材>.300184D](results/R940-tight-initial-diameter-and-a-wider-tube-test-for-the-complete-quartic-motion.md)；后续位移窗.0002175、可验管.298645。
 - [新四次480对整支撑换入，整球全时74.75 ppm](results/R940-disjoint-actual-quartic-controls-and-one-spectral-comparison-over-the-entire-motion.md#the-motion-with-eleven-disjoint-changes)。管≥.298672、材>.300157D且同刻像正。
 - [同坐标两号压力](results/R940-a-convex-potential-and-a-product-bound-for-the-two-reach-pressures-near-a-force-set.md)。无弧无直径时同一凸势的光顺Hess在两压方向分别取极值极限。零压力紧集承正力，双压在交球超额小于ε处的质量乘积至少为常数乘ε，且必多心混合；单侧可改善足的正力相中，固定内心的交球超额须低于任意三次下界。
 - [新四次260对整支撑换入，整球全时75 ppm](results/R940-disjoint-actual-quartic-controls-and-one-spectral-comparison-over-the-entire-motion.md)。管≥.298672、材>.300157D且同刻像正。

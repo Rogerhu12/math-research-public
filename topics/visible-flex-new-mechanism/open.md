@@ -28,6 +28,7 @@
 [新285四次位置，整球全时75.25 ppm](results/R940-an-all-time-interval-bound-for-the-two-grid-quartic-position-field.md)。管≥.298672、材>.300157D且同刻像正。
 [新四次260对整支撑换入，整球全时75 ppm](results/R940-disjoint-actual-quartic-controls-and-one-spectral-comparison-over-the-entire-motion.md)。管≥.298672、材>.300157D且同刻像正。
 [新四次480对整支撑换入，整球全时74.75 ppm](results/R940-disjoint-actual-quartic-controls-and-one-spectral-comparison-over-the-entire-motion.md#the-motion-with-eleven-disjoint-changes)。管≥.298672、材>.300157D且同刻像正。
+[真初径<2.986446，材>.300184D](results/R940-tight-initial-diameter-and-a-wider-tube-test-for-the-complete-quartic-motion.md)；后续位移窗.0002175、可验管.298645。
 
 [三区双向改动后整球全时低于77 ppm](results/R940-three-disjoint-physical-patches-lower-the-uniform-price-of-the-entire-142-link-motion.md)。保管≥.298749、材>.30018D且像正，续低峰。
 

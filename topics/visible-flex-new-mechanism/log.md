@@ -168,3 +168,5 @@
 - 2026-12-14 18:20:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。原75.25物恢复全层，24478单侧全时焦半径≥.299，余首侧(4,19/20)共享标钟31给有向上界.298753529，整时最险管接触必在那里。49353511361四包。
 
 - 2026-12-14 18:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 B。原40-span任连续逐材钟经已核两内折与五内光滑时标的必要价，[实速度、两号秩一式与原生证书](results/R940-interior-physical-velocities-bound-every-material-dependent-traversal-of-the-original-motion.md)；另复核C的[十一区74.75 ppm整时闭球](results/R940-disjoint-actual-quartic-controls-and-one-spectral-comparison-over-the-entire-motion.md#the-motion-with-eleven-disjoint-changes)，11矩形共480对、其余11760对，3,543,028几何叶、全无余。按每格真样条支持核实际修补，包括角116的近交换面终端。
+
+- 2026-12-14 18:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [真初径<2.986446，材>.300184D](results/R940-tight-initial-diameter-and-a-wider-tube-test-for-the-complete-quartic-motion.md)；后续位移窗.0002175、可验管.298645。 49357848301原基24377格保护；103格1.493223真半径硬断言全过。严格74.75物等三支均适用。
