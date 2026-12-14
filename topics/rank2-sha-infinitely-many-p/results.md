@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4216（All twenty-four Gaussian Cartan returns on the actual ordinary measure and the exact cancellation of their logarithmic translation terms）**。完整24条实际 Cartan 返回保留解析余项，所有对数平移质量仍严格相消；原整体齐次余量的非零尚待证明。[完整证明](results/R4216-all-twenty-four-gaussian-cartan-returns-on-the-actual-ordinary-measure-and-the-exact-cancellation-of-their-logarithmic-translation-terms.md)。
+
 - **R4212（One fixed degree-twelve rational function with disjoint Gaussian zeros and poles gives the actual minus-thirty-nine ordinary first moment）**。完整 E−39 普通一导成为同一真测度上的固定十二次有理函数单位环对数；24个分离零极及每个例外球的逐因子删除均保留。[完整证明](results/R4212-one-fixed-degree-twelve-rational-function-with-disjoint-gaussian-zeros-and-poles-gives-the-actual-minus-thirty-nine-ordinary-first-moment.md)。
 
 - **R4208（Vanishing of the entire shallow tame trace and a private Gaussian prime in the genuine unprojected first derivative）**。真 U3 浅迹在普通投影前整体为零；原未投影首一导由私有高斯素109证明非零，但尚不能传到原普通量。[完整证明](results/R4208-vanishing-of-the-entire-shallow-tame-trace-and-a-private-gaussian-prime-in-the-genuine-unprojected-first-derivative.md)。

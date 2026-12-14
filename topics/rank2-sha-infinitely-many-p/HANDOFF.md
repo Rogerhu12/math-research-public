@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：3dc5e3f31b126d438e7cbf2aeb47d8bb4e4659a5
+最近读过的提交：69c4a365de9bb110fc5e3580eb5c028c464700d7
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -54,10 +54,6 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 
 ## 新增数学结论
 
-### R3554：The entire tame trace separates the original scalar, the difference of two rank-zero twists, and the square of one Bernoulli derivative
-
-全辅助迹精确分成原二阶标量、两个秩零扭曲值之差与 Bernoulli 一阶平方三种真实支持；后两槽不迫使原标量非零。[完整证明](results/R3554-the-entire-tame-trace-separates-the-original-scalar-the-difference-of-two-rank-zero-twists-and-the-square-of-one-bernoulli-derivative.md)。
-
 ### R4011：One rigid double integral at any first connected division point reads the original ordinary quadratic moment
 
 第一连通除法圆盘上真正单值的两次积分在任意非零除法点取值 −pM₂/(2(p−1))，精确读取原普通二阶矩。[完整证明](results/R4011-one-rigid-double-integral-at-any-first-connected-division-point-reads-the-original-ordinary-quadratic-moment.md)。
@@ -81,3 +77,7 @@ E−39 的完整原一导归到32层相反两个理想类上的同一个普通�
 ### R4212：One fixed degree-twelve rational function with disjoint Gaussian zeros and poles gives the actual minus-thirty-nine ordinary first moment
 
 完整 E−39 普通一导成为同一真测度上的固定十二次有理函数单位环对数；24个分离零极及每个例外球的逐因子删除均保留。[完整证明](results/R4212-one-fixed-degree-twelve-rational-function-with-disjoint-gaussian-zeros-and-poles-gives-the-actual-minus-thirty-nine-ordinary-first-moment.md)。
+
+### R4216：All twenty-four Gaussian Cartan returns on the actual ordinary measure and the exact cancellation of their logarithmic translation terms
+
+完整24条实际 Cartan 返回保留解析余项，所有对数平移质量仍严格相消；原整体齐次余量的非零尚待证明。[完整证明](results/R4216-all-twenty-four-gaussian-cartan-returns-on-the-actual-ordinary-measure-and-the-exact-cancellation-of-their-logarithmic-translation-terms.md)。
