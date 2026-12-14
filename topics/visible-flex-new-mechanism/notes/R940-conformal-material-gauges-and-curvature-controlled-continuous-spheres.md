@@ -111,3 +111,13 @@ archive 16707914561 SHA-256 8cf418eb11a2e01ad04a84c3272ff83d904c4ef039fa26648eb4
 末接受场 `rot-5.npz` SHA-256 `a0486da3cdfb70363c75b9198809ca7b619799814376b4106dcb8188d4fe7389`，末报告 `rot.json` SHA-256 `3f7870672c3edb5ac02867b22fd4b2faa09169ee3b2f7fe24b8563ba91354744`。archive 16709518493 SHA-256 217e87ed5b172082930ce096b09c9c61ce2d080f970f654cbcb315e231872ee9。第一组末场 `rot-2.npz` SHA-256 `6936a22a740cca4f0305a8d9cb80569a0bf33f8db5f9c08a602d08fdd494a6c4`，archive 16709384819 SHA-256 ceb1a011b55f98850822541b8ae7cd8e0be076ee337b5f4a04714c1007299ddf。
 
 五姿同一个自由共同度量达到1 ppm并不等于其靶具有所需旋转结构。下一项检查沿腰的真实正交测地线，以分离原材料坐标造成的变化与真正内禀变化；本条不把原坐标试算写成旋转度量类的排除定理。
+
+## 十三层十七姿在工作网恢复曲率可行并降至19.252 ppm
+
+[加密的十七实际姿共同求解](https://github.com/Rogerhu12/math-research-public/blob/7d10aa45a61f4cafab77267db5e03f5d0b8532a3/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/7d10aa45a61f4cafab77267db5e03f5d0b8532a3/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49179320367。从同一个十二层输入出发，本轮新增164角和142个附加径结点，移动九个独立姿及交换反射，并同时选择共同静态比较张量。工作检查网为509个角区间、七个径格偏移，共706860点。
+
+新网首先复现旧十二层的曲率失败，最大焦比1.008849034，共同误差25.217819 ppm。十四轮实际回溯后，末共同谱差19.251794553 ppm，成对下界19.244146644 ppm，最大焦比0.9976004924。自第五次接受后，本工作网的焦比、竖向导数、圆柱支撑和初始球界同时通过。初姿腰差0.8964881274045764，采样半径1.4931912857205043。旧中球也被真实移动，其相对旧张量差312.682437 ppm，所以这次结果不属于原142段固定g的下降。
+
+日志末 `COUPLED_END.peak=0.000019035187964375726` 是目标函数，真实共同谱上界应读 `CENTER_EVAL.bound`。实际输出 `local-0.npz` SHA-256 `3e7fce7fd1abb83c3065e37bf6e2cb962da859c702f15807d951c482894f5def`。archive 16711242844 SHA-256 4c01bf4b344ceb826c7b5c63d1751fd197a0bc6f273eb92747e5989c9b941d24。
+
+本条只登记有限独立姿和工作网。随后已对完全相同系数开启733角区间及十一新径偏移检查，尚未取得全材料区间证书，也未接成连续时间族。旧142段严格证书及独立十六层五姿证书均不受本次新场改变。
