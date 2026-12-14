@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：9726473a02e2e37cb4352985628cb54425712002
+最近读过的提交：b28b6d64a0039e25db9b512e2bc128031ef6c0c3
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -54,10 +54,6 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 
 ## 新增数学结论
 
-### R4172：An inert quartic rank-two test with two rational positive centres and the dyadic obstruction at three
-
-固定惯性31三重积有两个同一秩二有理槽和两条真正秩零中心，完整二处局部特征同时排除不合格的惯性3菜单。[完整证明](results/R4172-an-inert-quartic-rank-two-test-with-two-rational-positive-centres-and-the-dyadic-obstruction-at-three.md)。
-
 ### R4176：The Gaussian rank-two quartic block has a one-sided triple product and an exact dyadic-eight projective trace
 
 承接旧 E17 四次族，真正单侧八次 Artin 半根与完整 dyadic 八位移给原一导的四系数范数壳，保留全部退化项及通常群比较。[完整证明](results/R4176-the-gaussian-rank-two-quartic-block-has-a-one-sided-triple-product-and-an-exact-dyadic-eight-projective-trace.md)。
@@ -81,3 +77,7 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 ### R4196：Four ideal classes and the four explicit inert neighbours of the genuine dyadic order of the Gaussian rank-two projector
 
 真实 dyadic 四元序有四个等权理想类与明确惰性邻居，给原 level32 投影的实际非水平路径。[完整证明](results/R4196-four-ideal-classes-and-the-four-explicit-inert-neighbours-of-the-genuine-dyadic-order-of-the-gaussian-rank-two-projector.md)。
+
+### R3542：A fixed inert pair has an unfiltered theta coefficient of every residue on the original two-point division branch
+
+一个固定惰素对的未滤首奇幂 theta 系数在保持原二点除法及全部有限标记时可达任意剩余；完整高幂与其它对的求和未由此分离。[完整证明](results/R3542-a-fixed-inert-pair-has-an-unfiltered-theta-coefficient-of-every-residue-on-the-original-two-point-division-branch.md)。
