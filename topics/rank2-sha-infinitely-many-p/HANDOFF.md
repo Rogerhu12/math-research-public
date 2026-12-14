@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：8b1114e27a97fbaf2b4a9a8086b2d268ccd48c9b
+最近读过的提交：1edb2fa875c65f79b353651128bc2367066a10d5
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -54,10 +54,6 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 
 ## 新增数学结论
 
-### R3538：A second weight-one product removes the Bernoulli term and all but two distinct inert primes from each summand of the original quadratic symbol
-
-第二个真实权一源的零奇行消去原 Bernoulli 项及全部非双惰项；指定小标记为零后原二阶成为不同惰素分处两侧的完整有符号双线性和。[完整证明](results/R3538-a-second-weight-one-product-removes-the-bernoulli-term-and-all-but-two-distinct-inert-primes-from-the-original-quadratic-symbol.md)。
-
 ### R3995：A nonzero transverse logarithm after actual study-unit deletion through the full native Mellin line and two independent shell depths
 
 经过真正单位删除的横向变形有非零超越导数，纵轴仍是完整原 Mellin 线；两深度的横导独立尚不迫纵轴中央项非零。[完整证明](results/R3995-a-nonzero-transverse-logarithm-after-actual-study-unit-deletion-through-the-full-native-mellin-line-and-two-independent-shell-depths.md)。
@@ -81,3 +77,7 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 ### R4176：The Gaussian rank-two quartic block has a one-sided triple product and an exact dyadic-eight projective trace
 
 承接旧 E17 四次族，真正单侧八次 Artin 半根与完整 dyadic 八位移给原一导的四系数范数壳，保留全部退化项及通常群比较。[完整证明](results/R4176-the-gaussian-rank-two-quartic-block-has-a-one-sided-triple-product-and-an-exact-dyadic-eight-projective-trace.md)。
+
+### R4180：A genuine inert-three quartic half and one split colour put the rank-two minus-thirty-nine curve on the same level-thirty-two projector
+
+惰3四次半根与分裂13角色将秩二 E−39 放入同一level32原投影，实际两个秩零中心及IIb深度选择均已保留。[完整证明](results/R4180-a-genuine-inert-three-quartic-half-and-one-split-colour-put-the-rank-two-minus-thirty-nine-curve-on-the-same-level-thirty-two-projector.md)。
