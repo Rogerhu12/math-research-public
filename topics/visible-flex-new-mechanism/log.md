@@ -58,3 +58,5 @@
 
 - 2026-12-14 14:20:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。第55、97、110三八场以49301062336为底，保独立逐结二喷，累积两向或四向配价的稀疏实位置行，另验端移及全时管。
 - 2026-12-14 14:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [真位置矩阵投影内三维消元](scripts/r940_a_three_variable_newton_elimination_inside_each_material_matrix_projection_on_the_quartic_sphere.py)。八个上/下谱锥联立，局部精确目标由三个靶变量Newton消去，实Gram试步后整时独测。
+
+- 2026-12-14 14:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [285个四次控制位置，整球全时76.5 ppm](results/R940-free-quartic-control-of-every-link-in-the-thick-mirror-motion.md)。管≥.298672、材>.300161D且像正。 49285109924、49285272036五分全核，49292111228另补第111域50对，保全部二阶。
