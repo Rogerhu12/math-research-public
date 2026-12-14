@@ -151,3 +151,5 @@
 - 2026-12-14 21:48:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 同H1负带精确实现的Fermi高度 Z=r−l²r³/6+o(r³) 在C²下仍成立。共水平叶令整腰锁死，任宏幅运动须真实分布三阶高度，给出可由实腰角包络估价的方程。
 
 - 2026-12-14 21:50:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 从两个已证有向端点档检验实际H1的轴差阈值，求Fermi高度相对整纬平移的三阶非均匀量。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
+
+- 2026-12-14 21:51:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 按H1真腰有向下界，原40和D205初物需至少.0002642实位改变，钉y轴则.0005284。两次半弦落差对刚动不变；线性规划复原的轴标仍有非线性余，未当上证。

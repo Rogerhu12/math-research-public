@@ -153,3 +153,35 @@ $$
   \min\{1/R,\ |K_*|/\sqrt{(l_*^2-B)_+}\},                              \tag{4}
 $$
 where a quotient with zero denominator in the upper rate is $+\infty$. This is a pointwise equivalence. The quadrant integral and closure still have to be imposed. The upper envelope angle is again the minimum of the cumulative upper rate and $\pi/2$ minus the remaining lower rate. For $R\le.303$, $A,B>0$ the two bounds strictly bracket $k_*$, so the smoothing, exact total-turn correction and extension above apply. Hence the envelope again gives a sharp supremum for the axis difference on the band.
+
+## The two old initial waists must move by more than .0002642 at this comparison
+
+**Proved for exact realizations, with interval computation.** Consider either the [forty-span input](./R940-a-four-direction-test-and-the-true-endpoint-budget-on-the-40-span-closed-motion.md) or the [74.75 ppm input with reach .299](./R940-lower-material-errors-on-every-pair-of-the-142-link-motion-by-opening-the-exterior-regions.md). Compare its **initial** labeled image with any three-mirror exact realization of $H_1$ on a full waist neighborhood satisfying the assumptions above. Suppose the principal curvatures of the exact realization on the waist have modulus at most $1/R$.
+
+| $R$ | Required maximum position change | Required change with the $y$-axis half-chord fixed |
+|---:|---:|---:|
+| .298645 | $>.00026420287$ | $>.00052840574$ |
+| .299 | $>.00026531537$ | $>.00053063074$ |
+
+These bounds hold even after the best rigid alignment. For the first column it is enough to check the two labels at $\phi=\pi/2$ and $\phi=198\pi/480$ and their reflections across $y=0$. In the last column it is enough to check the latter label and its reflection. In particular a uniform position constraint of $.0002175$ from either of those actual initial inputs rules out the exact realization in this class. The larger $.001764$ window is consistent with this test. The result does not rule out a single finite-accuracy approximation or apply the positive-turn assertion to a merely $C^{1,1}$ limit.
+
+Start at the positive $y$-axis and follow the waist toward the positive $x$-axis in the first quadrant. Number the 42 consecutive panels from zero in this order and write $h_i=\int_i ds$ and $p_i=\int_i|K_*|\,ds$ using the actual comparison. The angle measured from the initial tangent satisfies (1), with the order reversed. Thus the drop of the $y$ coordinate at the second marked label is at least
+$$
+                     D_R=\sum_{i=0}^{41} h_i\sin\left(R\sum_{j<i}p_j\right).
+$$
+Indeed the actual turn stays in $[0,\pi/2]$, and its value on each panel is no less than the partial sum used there. Either original initial drop $D_{\rm old}$ is between $.00134344789953$ and $.00134344789954$. Direct interval evaluation gives
+$$
+ (D_{.298645}-D_{\rm old})/2>.0002642028775,\qquad
+ (D_{.299}-D_{\rm old})/2>.0002653153731 .
+$$
+At each marked label the positive $y$ coordinate is half the distance to its partner under reflection. Thus each coordinate changes by at most the uniform aligned displacement. If the first half-chord is fixed, the full difference of the drops must be paid at the second label. This proves both columns.
+
+Use [the two position inputs and the turning integrals](https://github.com/Rogerhu12/math-research-public/blob/82a239b8d787b87bc66702ca6a54b21a656b59a9/topics/visible-flex-new-mechanism/scripts/r940_move_the_actual_axis_chords_to_the_allowed_curvature_of_the_repaired_waist.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/82a239b8d787b87bc66702ca6a54b21a656b59a9/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 82a239b8d787b87bc66702ca6a54b21a656b59a9, [run 49400431266, job 152048444941](https://github.com/Rogerhu12/math-research-public/actions/runs/49400431266/job/152048444941). Evaluate $h_i,p_i$ as in the interval computation above. The input coordinate at boundary index $i$ for $0\le i\le42$ is the value at normalized coordinate $+1$ on panel $239-i$ in the original numbering. The value reported as half is the lower endpoint of the difference before formatting the two individual terms for display.
+
+The same script also contains a separate **numerical** fit of piecewise constant rates in 240 panels, with four successive linear programs controlling the coordinate errors in twelve directions. Without fixed axial half-chords, the 71 integer poses preceding the reference gave sampled displacements below $.000385$. This changed the initial axis difference to about $.895743$, so the old marked guarantee cannot be used there. The version that imposes two linearized axial constraints still missed the initial axes by more than $.000107$ after evaluating the nonlinear positions. Neither calculation is an upper certificate. The lower bounds use only the interval part of the script.
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16813149469 | 5b24b7ab89c9b5f2b9b2d87914f7282be6bb588046eeeee139b702675abd54be |
+| waist-sizes.json | 71a1bdaf77e1cd0c3bbd44d5715658a9b6d00f9cada38ae5ccdafdeea1abe7af |
+| closest-turns.npz | a575ead0eddf2978d8458a0142bd1ca99e5cf727ba0c31f55c96081abae4511b |
