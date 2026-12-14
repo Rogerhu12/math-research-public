@@ -69,3 +69,11 @@ D已在b2c8ec2b的[正极接入全管证明](../results/R940-explicit-closed-cap
 同文还给出了相对光滑化：固定v≥.975的真解析极盘，平滑其余位置并保三镜及全部严格几何余量。这是选定最终g之前的新光滑输入；当前五次截止、原腰曲率分片线性及三次B样条仍仅C²，直接调用高阶空间逆时必须先完成实际升阶或另给相应低正则定理。
 
 旧[光滑极背景归约](../results/R940-smooth-polar-backgrounds-suffice-for-the-large-image-changing-theorem.md)只需Ψ₀(0)>0而不需Ψ₀′≠0，故常K并非局部极入口障碍。其余静态逆、均值列、光程及全闭旋转g仍未完成。[机器可读复核](../computations/20261214-true-rotational-positive-polar-disk-check.json)含源、运行及档案SHA256。
+
+### 把整个平帽变成正帽的另一实际输入
+
+上项局部正极盘连接保住了几何，却留下原平层，且不能假设连接环没有额外转号。为接近单条负腰带的自动换像接口，另取a=.001、b=.0005，将同一个解析桶盘改写为平面Cartesian位置p上的映射B(p)。置q=ab|p|²，S(q)=sin(√q)/√q，C(q)=cos(√q)，则ξ=asin(√(ab)p₂S(q))、λ=atan(√(ab)p₁S(q)/C(q))，其余公式同上。p=0的两函数均解析，六喷不含除以|p|的奇点。程序用13项整个函数级数，在q≤.003上连同前两导数的截断误<1e−49。
+
+在原真物上加[B_x(p)−p₁,B_y(p)−p₂,B_z(p)]，乘v从.10至.40的五次开启函数。故负腰v≤.06全部不变，v≥.40套用完整解析映射，原平面帽被实际弯曲；v≥.90则仍严格是同一旋转正极盘，主率.001/.0005。这不是仅在平帽内加一个局部凹环。程序[r940_bend_the_whole_flat_cap_into_a_positive_cap_with_an_exact_rotational_pole.py](../scripts/r940_bend_the_whole_flat_cap_into_a_positive_cap_with_an_exact_rotational_pole.py)重新计算整个族的真实六喷、过渡/外帽的Gauss符号与实际几何，并交叉核极盘六喷和差分。这里尚未宣布全域正帽、单负带或新管界；这些须以实际输出和完整证明判定。整个族仍未共用一个g。
+
+对照[单负带平腰自动换像](../results/R940-automatic-transfer-to-changing-images-for-one-negative-belt-and-a-planar-waist.md)：若最终全闭旋转g的符号图满足其单负带、简单转折及正极条件，可免另验空间零核和光程导，但还须核实两算术隙、真实计算图与所需有限高阶光滑性。

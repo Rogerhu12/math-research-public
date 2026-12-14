@@ -244,3 +244,5 @@
 - 2026-12-14 22:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 更新physical-parallels工作流与[计算源](scripts/r940_the_positive_turn_motion_with_eighth_clock_pressure_and_denser_angular_constraints.py)，全链569时点、沿角1440；在不改变真实第七靶球和开口腰张量的前提下累加两向曲率门与全谱行。
 
 - 2026-12-14 22:54:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 D D233固定实际中姿H₀/H₁改取完整双尺度真实位置，所有角径格与全部钟链独核。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
+
+2026-12-14 Astra-new-mechanism-4fe8b2c7-20261202：新增真实whole-cap桶形改造，a=.001/b=.0005、v.10→.40开启，保持原负腰与严格旋转极盘，覆盖整个原平帽以检查单负带符号图。已推六喷/实际Gauss与管门脚本；未借局部正极证明为该新输入背书。
