@@ -32,12 +32,15 @@ jobs:
       - name: Continue the broad and the lower-curvature references
         run: |
           cd topics/visible-flex-new-mechanism
-          python scripts/r940_normal_speed_and_angular_primitive_on_the_three_mirror_sphere.py -.40 .18 11 7 &
+          python scripts/r940_normal_speed_and_angular_primitive_on_the_three_mirror_sphere.py 1 0 15 9 &
           one=$!
-          python scripts/r940_normal_speed_and_angular_primitive_on_the_three_mirror_sphere.py -.24 .06 11 7 &
+          python scripts/r940_normal_speed_and_angular_primitive_on_the_three_mirror_sphere.py 2 0 15 9 &
           two=$!
-          python scripts/r940_normal_speed_and_angular_primitive_on_the_three_mirror_sphere.py -.38 .16 15 11 &
+          python scripts/r940_normal_speed_and_angular_primitive_on_the_three_mirror_sphere.py 3 0 17 10 &
           three=$!
+          python scripts/r940_normal_speed_and_angular_primitive_on_the_three_mirror_sphere.py 4 0 17 10 &
+          four=$!
           wait "$one"
           wait "$two"
           wait "$three"
+          wait "$four"
