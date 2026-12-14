@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：a8849c4c5b06ebc186c4fad30f81e35cc004f8d7。
+最近已读公开根与本题 README 的提交：ecf0efa2f6f2d49ab9eec7281e6c86d7529e43aa。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -38,7 +38,7 @@
 
 [保面积重标的镜网锐价](results/R940-an-exact-area-form-and-the-sharp-transverse-mirror-comparison-by-material-Hamiltonian-flows.md)。同总面积后三镜网全谱下确界为 max(A/B−1)，恒弧时可取零。四十区间支整球同面积元且镜网<110 ppm，管>.100026D、材>.30018D。 续保弧等面积和内域剪切。
 
-[镜网全张量精确校准](results/R940-matching-the-exact-full-tensor-on-the-three-closed-mirrors-by-physical-calibration-and-material-maps.md)。三轴实伸缩对数<33.2 ppm，全时镜弧严格等长，管>.10002D、材>.30015D且像正。C²改标后同一光滑度量在三镜整网全切面精确，过1 ppm的统一开领宽度未知。 双材料及极点修正Taylor网114.278，采样面积价9.991。保镜点四标定独网|λ|<18.941μ、焦>.298851。续[横平面积导](scripts/r940_the_area_derivative_of_a_world_field_which_preserves_every_arc_and_flattens_at_the_curvature_strip.py)。四标网 |λ|<10.969μ，累计纬重排剪切>2700 ppm。共同条件角剪切>3800。分频势双网峰1811/1807。保余项双网344.15/369.02。
+[镜网全张量精确校准](results/R940-matching-the-exact-full-tensor-on-the-three-closed-mirrors-by-physical-calibration-and-material-maps.md)。三轴实伸缩对数<33.2 ppm，全时镜弧严格等长，管>.10002D、材>.30015D且像正。C²改标后同一光滑度量在三镜整网全切面精确，过1 ppm的统一开领宽度未知。 双材料及极点修正Taylor网114.278，采样面积价9.991。保镜点四标定独网|λ|<18.941μ、焦>.298851。全域半径<1.573523，紧带|y|<.03455。续[四分时斜率](scripts/r940_the_area_response_with_separate_endpoint_rounding_and_quarter_link_enclosures.py)。四标网 |λ|<10.969μ，累计纬重排剪切>2700 ppm。共同条件角剪切>3800。分频势双网峰1811/1807。保余项双网344.15/369.02。
 
 [三镜上全谱最优价和真弧长](results/R940-sharp-common-spectrum-on-all-three-mirrors-and-physical-arc-lengths-after-arbitrary-material-changes.md)。任意保轴材料改标后镜网全谱下确界由十二弧真长度决定。四十区间物任靶>29.22181582 ppm，仅保首末镜弧也>20.04895130 ppm。 143姿弧等式实步另网弧差1.951、谱142.363。
 
@@ -48,10 +48,6 @@
 
 [四十区间全时低于79 ppm](results/R940-a-four-direction-test-and-the-true-endpoint-budget-on-the-40-span-closed-motion.md)。三镜全闭球、同一光滑靶，管≥.298749、材>.30018D且像正。任靶>77.64180913 ppm，同点任两价<77.60。 任意保端7 ppm空间三次改形仍过管与标。半步邻姿联优独立网76.616，焦>1.000065。
 
-[联优物全时低于85 ppm](results/R940-a-free-common-tensor-on-the-entire-79-target-motion-and-two-enclosed-physical-prices.md)。同一光滑靶保全族，任靶>84.24559582，管≥.2986651，材>.30008D且像正。
-
-[联优物全时几何与两姿真弦](results/R940-one-material-tensor-for-the-72-control-sphere-motion-with-a-sharp-two-pose-test.md)。目标84的72顶点实物全时管≥.2986651、材>.30008D且像正，同一光滑靶下全时误<87 ppm，任靶>85.55060026 ppm。
-
-[原中靶92.05 ppm](results/R940-the-1565-term-physical-motion-with-the-same-true-middle-and-a-perturbative-curvature-test.md) 全族实证。 [静态拼接、各向全管与早期入口](open.md)保留。[有限时间控制的唯一共同度量](results/R940-a-coordinate-independent-common-metric-from-finitely-many-time-Bernstein-inequalities.md)。逐点严格可行等价统一有限时间细分可行。每点三个变量的对数行列式中心定义一张固定位形的C¹靶。
-
 [全姿实改](notes/R940-local-physical-pulses-and-the-reusable-affine-cell-ceilings.md)。半步独修后六分网误88.108 ppm、焦>1.000448。八十角区非零步复核135.039、焦>1.001051。有号二次时间权89.902，焦>1.00283。首段加权反使第78半步升至94.494 ppm。
+
+[旧85、87、92.05与静态拼接资料](open.md)。
