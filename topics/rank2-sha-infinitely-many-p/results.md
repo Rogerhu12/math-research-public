@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4204（The full Gaussian rank-two derivative is a single level-thirty-two ordinary edge measure on the two opposite ideal classes）**。E−39 的完整原一导归到32层相反两个理想类上的同一个普通边测度，四壳完整消去末列例外且固定色权重为36。[完整证明](results/R4204-the-full-gaussian-rank-two-derivative-is-a-single-level-thirty-two-ordinary-edge-measure-on-the-two-opposite-ideal-classes.md)。
+
 - **R4200（The twelve nonhorizontal three-adic paths transport the genuine Gaussian quartic colour to the opposite dyadic endpoint）**。十二个实际3处非水平二步路径给完整奇色的异端点差，保留13处色和原 p 对数，无额外96层谱。[完整证明](results/R4200-the-twelve-nonhorizontal-three-adic-paths-transport-the-real-gaussian-odd-colour-to-the-opposite-dyadic-endpoint.md)。
 
 - **R4015（The untranslated rational source alone and the principal first division divisor approximate the ordinary central moment by Coleman integrals）**。未平移的固定有理源 G 与第一除法主因子给原二阶矩的 Coleman 积分近似，误差 O_p(p^(−6l))；完整切向常数和深层零点仍保留。[完整证明](results/R4015-the-untranslated-rational-source-alone-and-the-principal-first-division-divisor-approximate-the-ordinary-central-moment-by-coleman-integrals.md)。
