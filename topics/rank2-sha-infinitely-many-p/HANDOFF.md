@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：efd9bf8b146a68aacdf1cf6a12d1a5e296a13577
+最近读过的提交：1550c4073506e72935ca728fd99d27464d43ba5e
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留完整入口。
 
@@ -74,3 +74,7 @@ R3333 未取商核的高度下界、R3454 的真 Kronecker 商、R3939/3943 未�
 ### R4228：No three of the five fixed rank-two Gaussian point-logarithm slopes are equivalent at any study prime
 
 五条固定秩二高斯曲线的真点对数斜率在任一研究素数下每个 PGL₂(K) 轨道至多含两条；尚缺原 Kato 同时消失对这些斜率的限制。[完整证明](results/R4228-no-three-of-the-five-fixed-rank-two-gaussian-point-logarithm-slopes-are-equivalent-at-any-study-prime.md)。
+
+### R3566：The specified analytic divisions of the CM neighbors equidistribute on the noncongruence cover in every original angular class
+
+由尖点指定的真实 CM 邻居解析除点，在每个原角类及有限角词下于非同余覆盖等分布；双终端的原完整加权和仍可能模 M 精确抵消。[完整证明](results/R3566-the-specified-analytic-divisions-of-the-cm-neighbors-equidistribute-on-the-noncongruence-cover-in-every-original-angular-class.md)。
