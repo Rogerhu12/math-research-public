@@ -295,3 +295,5 @@
 - [R4143](results/R4143-a-certified-whole-sphere-entrance-from-the-corrugated-reference.md) 1851×523全部空间矩形及全部释放参数、快相位通过，真实入口<.007927 ppb，有号曲率保余量。
 
 - [R4131](results/R4131-a-material-wave-on-the-fixed-common-normal-reference.md) 同一H参考和同一有限列平滑实现，保4091.same两端慢场，旧整程上界收至3.542；新波整程有独立有限界。
+
+- [R3868](results/R3868-keeping-the-common-height-for-the-entire-physical-motion.md) 固定H覆盖全62段、两接缝和初面，22个余格局部曲率全过；完整同H运动<5.731 ppb，保该初面既有两次真降。

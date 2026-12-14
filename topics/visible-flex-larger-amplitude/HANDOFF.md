@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 94a4bf62847f8d488900e8f00e8a8cc356e1a64b
+Latest README comparison: 84daf717cb0a597a4f49d4ccfd93dde5ef2eb472
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -19,7 +19,8 @@ Latest README comparison: 94a4bf62847f8d488900e8f00e8a8cc356e1a64b
 - R3524 完整压力初面：R3732五级四次真实全程下降；R3848给同一最终运动 .42342<E(1)<.974 ppb，并证0≤s≤.623<s<t≤1时E(s)>E(t)。同一物面的包围改进不加层，继续实际物面精化至.01。另固定1/128初面四次真降至<.468446。
 
 [本次已登记各级及完整交接](https://github.com/Rogerhu12/math-research-public/blob/b6918ec03f5773df000f1d03c4c9918a9142eac0/topics/visible-flex-larger-amplitude/HANDOFF.md)。各项完整论证与运行来源均见 results.md 链接，不把同一物面的上界收紧另计为下降层。
+- R3868在同一H初面覆盖全62段和两接缝，完整运动<5.731 ppb，保该初面两次真降；新六段字段须另作联合全价。
 
 ## 最近结论
 
-[R4131](results/R4131-a-material-wave-on-the-fixed-common-normal-reference.md) 同一H参考和同一有限列平滑实现，保4091.same两端慢场，旧整程上界收至3.542；新波整程有独立有限界。
+[R3868](results/R3868-keeping-the-common-height-for-the-entire-physical-motion.md) 固定H覆盖全62段、两接缝和初面，22个余格局部曲率全过；完整同H运动<5.731 ppb，保该初面既有两次真降。
