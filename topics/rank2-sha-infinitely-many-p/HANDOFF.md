@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：2eb0c355af721e3ddb6a0102fc61e39e02a8f5c0
+最近读过的提交：90a579496823f25c34b6e895a28a912984d0a94d
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留完整入口。
 
@@ -47,10 +47,6 @@ R3333 未取商核的高度下界、R3454 的真 Kronecker 商、R3939/3943 未�
 
 ## 新增数学结论
 
-### R4047：One fixed old multiplier removes every primitive Fermat term from the global Frobenius trace of the untranslated ordinary digit
-
-同一个固定旧有理乘子去掉所有 primitive90 Fermat 项；原中央数位等价于整个过滤后全局微分模 p³ 消失，移动 Frobenius 输入仍须保留。[完整证明](results/R4047-one-fixed-old-multiplier-removes-every-primitive-fermat-term-from-the-global-frobenius-trace-of-the-untranslated-ordinary-digit.md)。
-
 ### R4051：Two power-map traces of an integral Laurent polynomial recover the untranslated central digit in characteristic zero
 
 原未平移中央系数由真 Laurent 微分的两次幂迹在特征零精确读取；首迹次数有固定界，完整向量仍带实际阶乘分母。[完整证明](results/R4051-two-power-map-traces-of-an-integral-laurent-polynomial-recover-the-untranslated-central-digit-in-characteristic-zero.md)。
@@ -86,3 +82,7 @@ R3333 未取商核的高度下界、R3454 的真 Kronecker 商、R3939/3943 未�
 ### R4240：Two fixed rational points on one semiabelian variety realize the original cross Bocksteins with a transcendental projective ratio
 
 同一固定半阿贝尔群上的两枚有理点给原 strict 交叉 Bockstein 全 p 读数；65 个固定 Heegner 源在每个好 p 有一对实际超越比，原 κ 比较仍缺。[完整证明](results/R4240-two-fixed-rational-points-on-one-semiabelian-variety-realize-the-original-cross-bocksteins-with-a-transcendental-projective-ratio.md)。
+
+### R3337：A fixed rational two-variable kernel removes all old poles before one power trace reads the original central digit
+
+一个固定代数双变量补偿核在源端消掉全部旧极，真一维相对 Gauss–Manin 类及一次幂迹精确读取原中央量；移动 Taylor 索引和两次整除仍保留。[完整证明](results/R3337-a-fixed-rational-two-variable-kernel-removes-all-old-poles-before-one-power-trace-reads-the-original-central-digit.md)。

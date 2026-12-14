@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3337（A fixed rational two-variable kernel removes all old poles before one power trace reads the original central digit）**。一个固定代数双变量补偿核在源端消掉全部旧极，真一维相对 Gauss–Manin 类及一次幂迹精确读取原中央量；移动 Taylor 索引和两次整除仍保留。[完整证明](results/R3337-a-fixed-rational-two-variable-kernel-removes-all-old-poles-before-one-power-trace-reads-the-original-central-digit.md)。
+
 - **R4240（Two fixed rational points on one semiabelian variety realize the original cross Bocksteins with a transcendental projective ratio）**。同一固定半阿贝尔群上的两枚有理点给原 strict 交叉 Bockstein 全 p 读数；65 个固定 Heegner 源在每个好 p 有一对实际超越比，原 κ 比较仍缺。[完整证明](results/R4240-two-fixed-rational-points-on-one-semiabelian-variety-realize-the-original-cross-bocksteins-with-a-transcendental-projective-ratio.md)。
 
 - **R3582（One global norm-one element reads the original Fermat derivative at every prime of a finite set with simultaneous integral precision）**。同一个全局范数一元素在任意有限研究素集同时读取各自原导数，交叉因子可全取单位；元素仍随素集和精度增长。[完整证明](results/R3582-one-global-norm-one-element-reads-the-original-fermat-derivative-at-every-prime-of-a-finite-set-with-simultaneous-integral-precision.md)。
