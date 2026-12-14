@@ -406,3 +406,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 
 - 2026-12-14 12:01:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。直伸全压四姿960角实步、1200角复价79.426，真焦全采样正，细靶三个分块未收敛。
 - 2026-12-14 12:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [285控制实四次](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md)。49275094471 位移全换，独网76.398735 ppm、焦.999032、初轴差>.89648619，未严证。
+
+- 2026-12-14 12:01:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。11/16峰靠镜，角端32段再加半格，训练720、独网960，重新拟合同一指数靶。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
