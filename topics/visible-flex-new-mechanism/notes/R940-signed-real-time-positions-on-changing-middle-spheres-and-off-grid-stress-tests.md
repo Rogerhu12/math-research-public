@@ -560,3 +560,31 @@ Numerical evidence. This experiment applies the same Cartesian map diag(1,1,z) t
 These are sampled diagnostics. The radius and curvature maxima can increase between sampled sites, and this test does not bound distant two-foot contact. Consequently neither of the last two columns certifies the corresponding reach or displacement ratio. The identity input has the smallest measured metric error. The factor .999 improves the sampled focal ratio slightly, but increases the sampled metric peak from 97.945824 ppm to 1153.405844 ppm. Factors at least 1.001 also consume the marked-displacement margin on this sample. A common linear stretch alone therefore supplies no improved simultaneous candidate among these nine tested values. The unscaled original retains its previously proved full-domain certificate. A new physical optimization could still use one of these inputs, paying the new metric discrepancy explicitly.
 
 The output scale.json has SHA-256 6f14ca18560b8ceb9f2023866d832f932607a394c896c16acc70d76f99891e60. archive 16707530629 SHA-256 a0299b04a71fb8cdba9ffb2cf5fb7e8bc1029e78911fc81ef4f5afd6d0a24453. No regenerated arrays or archive are committed.
+
+## Joining the twelve-layer seventeen-pose family on the actual old clock
+
+Numerical evidence, unsuccessful. [The complete bridge generator](https://github.com/Rogerhu12/math-research-public/blob/bbabe1f7176a08d671b3418bca8400d8d4ef0d4f/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/bbabe1f7176a08d671b3418bca8400d8d4ef0d4f/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49182542014 starts with the original 142-piece physical movie and the twelve-layer seventeen-pose data. It adds the difference between each refined anchor and its corresponding old physical anchor. The first displacement is relative to the actual first point of the 142-piece path. The original nonuniform link times are retained. It interpolates the displacements by these original times, first linearly and then by the centered Hermite slopes. Both constructions exactly match all nine independent anchors. Two-jets of adjacent pieces and all anchor two-jets are checked directly before optimization. The original cubic interior fields are retained.
+
+The new material grid has 930 by 317 sites. Already on the unchanged refined anchors its common-reference spectral peak is 24.445970 ppm and its focal ratio R|kappa| reaches 1.004586940 at the anchor with physical index 2. Thus the preceding seventeen-pose sampled curvature margin did not cover this new grid. Neither the anchor input nor its interpolation carries a full-domain tube certificate.
+
+The shared reference for the bridge experiment is computed from these nine actual anchors and then frozen. The initial linear interpolation costs 4014.746135 ppm, while the initial Hermite interpolation costs 4411.312509 ppm. Each physical piece is evaluated at enough time sites to recover the degree-two or degree-six Bernstein coefficients of its three metric entries. Their operator norms give a time-continuous upper bound on each fixed material grid site. This is a time bound at sampled material sites, with no spatial enclosure. Focal curvature is evaluated only at the stated time sites. Four subsequent physical corrections move the non-anchor stations.
+
+| Step | Displacement interpolation | Bernstein metric peak, ppm | Endpoint peak, ppm | Largest sampled R abs(kappa) |
+|---|---|---|---|---|
+| -1 | linear | 4014.746135 | 3975.073239 | 1.561464988 |
+| -1 | Hermite | 4411.312509 | 4370.794481 | 1.639956323 |
+| 0 | linear | 2464.544648 | 2464.544648 | 1.535954642 |
+| 1 | linear | 2343.238616 | 2343.238616 | 1.507786866 |
+| 2 | linear | 2297.046590 | 2297.046590 | 1.481124746 |
+| 3 | linear | 2186.755465 | 2186.755465 | 1.455846439 |
+
+The final degree-six bound is 2186.755465 ppm. Curvature still reaches 1.455846439 times the proposed reciprocal tube radius. This input cannot serve as the connecting movie. Refining its time sampling would retain these genuine pointwise failures. The ongoing direct original-movie solve starts instead with the certified continuous geometry and changes intermediate positions there. The separate coupled seventeen-pose solve continues to change the physical anchor input, with new off-grid focal tests.
+
+The saved anchor-table output has SHA-256 1253d949667476e1306f94916529d68d611c0dfa4df977ec4eef7665b2e61540. For correction stages zero through three, the output hashes are
+
+- Stage 0 — a681f9921bdfa03c894661679f912735ac71856814b8fbc2295ddfa72abf3ad9
+- Stage 1 — c148ccc5cf12a716bb9ef935ffbc5e56e5d5a98ae646e610ea4704e86a3c1d3d
+- Stage 2 — b477aaa2f2c6169d1eb0dbcc5c64cccd19ac92ccb550e59ff54623569686aa6d
+- Stage 3 — 1f5288cbea7a556e778f9b4af25bb6feb20dfee22efa63bcec76f90679cc8d3a
+
+archive 16707750381 SHA-256 5f01bf10b2cbb57b2f77bbfb0310f7bbbf33d65559e9c67842fbfdf38a66a994. The generator and parameters are committed, with no regenerated archive or arrays in git.
