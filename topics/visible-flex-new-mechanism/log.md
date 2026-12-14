@@ -19,3 +19,4 @@
 - 2026-12-14 20:50:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证 [真实中姿换靶](results/R940-a-physical-change-of-the-middle-turn-with-a-full-bridge-under-0-128-ppm.md)。改位<.595微量、整桥相对原中姿<.127058 ppm，消这一短正弧门。保74.9及管.299；另原40区换后整族对新真靶<120.127074 ppm、管.298749。 续固定新真靶的真实位置联解。 results/R940-a-physical-change-of-the-middle-turn-with-a-full-bridge-under-0-128-ppm.md。
 
 2026-12-14 20:51 UTC：从25次已接受真更新后的 .6156613273 宏幅首姿续同 R=.29866、同轴标点/空间，线性焦门向内至 .9997，物理门仍 .99995；新run由归档16807104208双SHA恢复。保持真实非线性几何复核，q/Q自由输入研究继续。
+- 2026-12-14 20:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [双端偏序](results/R940-the-order-of-two-overlapping-mirror-chords-with-a-common-curvature-profile.md)。扩展相邻两弦至允许跨距和重叠的四点，镜位方向不闭合的真实筛。

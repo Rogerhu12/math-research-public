@@ -1,5 +1,7 @@
 # results：当前结论与完整历史索引
 
+- [可重叠的有序双弦]( results/R940-the-order-of-two-overlapping-mirror-chords-with-a-common-curvature-profile.md)。镜弧长各≤πR/2，左右端分别排序则弦转角在上下曲率模型转角之间。给双弦不同长度的移位价和线性表扫描。
+
 - [真实法移的整时下降](./results/R940-a-real-normal-displacement-strictly-lowers-the-entire-clock-price-on-the-old-extremal-material-patch.md)。旧锐点开邻域每步至少改善 $.0672s$ ppm，整钟两号全过，小步保全球实际几何。
 
 - [全弦凸约束及分时独立求解](results/R940-frozen-tangent-projections-of-all-chords-and-independent-static-solves-for-the-whole-induced-metric-motion.md)。真实H，R=.29866，三镜大幅及双号全管；凸上界的全时下确界等于最坏单姿最小值，m维只需该时≤m+1条见证。为趋零须更新线性化参考。
