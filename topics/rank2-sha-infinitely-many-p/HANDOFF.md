@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：0d59e0ad5d5ee92233091911e8209632535077c4
+最近读过的提交：d44d05d6fe3201d197552eee525e9599a1fb8fb5
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -36,10 +36,6 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 ## 新增数学结论
 
-### R3710：The sharp mean denominator exponent of the original Fermat norm-one products and their genuine determinantal columns
-
-真实范一母列的全Weil平均高度在X²/log^{1/3}X与X²(loglogX)^{2/3}/log^{1/3}X之间：每split处精确valuation theta级数，固定权一Petersson/均值界求和给上界，唯一大极{ℓ,3B}给精确144|bχ(B)|，射线素数与Wirsing均值给下界。任意先固定行和前列的真minor新列分母亦同阶，正比例非零列同时有受控高度。常数依全部固定前缀，未外推N→∞，未达到原3/2 NlogN阈值。[完整证明](results/R3710-the-sharp-mean-denominator-exponent-of-the-original-fermat-norm-one-products-and-their-genuine-determinantal-columns.md)。
-
 ### R4408：A holomorphic Rankin–Cohen trace at level twenty-seven and a passive calibration of two on its ramified Hecke block
 
 令 s=p+1、r=p−2；正角 CM theta 与共轭权一 theta 的真 Rankin–Cohen 括号，经完整 q-Weil 迹及旧三滤子，给 level27、权3p−1 的整形式 H_q，所有 q|m 仍保留。交换对称与两项 Vandermonde 除式证明 H_q∈pV、T_pH_q∈p²V；原始 p²、p⁴ 壳精确给 a_{p²}(H_q)/p²=−3U_q,p/(2p)、a_{p⁴}(H_q)/p²=0 modp。完整 marked Hecke 块秩二、模p基 A³f₀,A f₀^p；Cartier 的 T−T³ 关系与被动同层归一 H₀≡−A³f₀/2 强制 T²=pv_p、v_p≡2。因此 e₀(H_q/p)=−3(U_q,p/p)A³f₀/4 modp。这是有符号原读数在真全整 RC trace 的读出；未把 ramified Hecke 单位或被动非零误作原主动系数非零。[完整证明](results/R4408-a-holomorphic-rankin-cohen-trace-at-level-twenty-seven-and-a-passive-calibration-of-two-on-its-ramified-hecke-block.md)。
@@ -47,3 +43,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R4535：Two ordinary weight-one CM tangents retain the original Fermat regulator at every inert prime and have unbounded global coefficient rank
 
 固定在 K 分裂且满足旧19、37、7同余的辅助 L，构造两条真正普通 CM 权一分支；同一 Euler 恢复因子在差的一阶项取消，所得角向对数母列是真过收敛 tangent。先以 K¹/μ₆ 为平方零系数保留全部全局乘积，原 bilinear/Π₁/(U_q+1)/(U_L³+U_L²)及逐系数 Θ⁻¹ 都在取 log_p 以前定义；每一惰性研究 p 的全部原深度首矩因此由同一母列专化，无 Q_L→Q_p 场映射。对任意有限研究素数组及深度组合，以额外惰性素数一次因子杀 f₀ 项、射线素数 Hn−3 制造唯一旧壳极点 ±144，得到 ≫X/logX 个全局独立系数，模任意 r>3 亦然。Baker–Brumer 给 log_L 后代数数上线性独立，任何非零有限代数 U_d 组合及其 Θ⁻¹ 均不能落在固定有限代数 Fourier 基的 Q_L 张成中。此为真母列及其无界系数秩，未据此断言原中央投影非零。[完整证明](results/R4535-two-ordinary-weight-one-cm-tangents-retain-the-original-fermat-regulator-at-every-inert-prime-and-have-unbounded-global-coefficient-rank.md)。
+
+### R3714：Two ordinary weight-one branches at the inert study prime project to the single original Fermat line throughout the noncritical spectrum
+
+在每一充分大惰性研究 p，两条 p-regular 普通权一三次 Artin 分支的平均导数满足完整旧3、q Euler 公式 D_C(n)=½log_p(n)F_C(n)+½L_CK_C(n)，L_C=(y+x)/(y−x)由 Baker–Brumer 非零。GPRJ 的局部解析 Gauss–Manin 作用按完整二维权归一去掉范数导数，给真实 p-depleted 角行 K_C 及原全旧算子构造的近过收敛权二 H_q,p；不恢复会改变解析空间的 p-Euler 因子。全部 n、全部深度有 U_p^{2t}(H_q,p+288logγ/(pδ)B′_q f₀^[3q]) 的系数落 p^{2t}O。紧 Banach 模型、较大 cutoff h<h′<1、有限过滤 qexp 注入及有限系数检测把此估计提升为精确 e_{<1}H_q,p=−288logγ/(pδ)B′_q f₀^[3q]，包括两个斜率½幅度。原唯一标量仍须跨无穷 p 非零；本结论没有假定谱投影整性。[完整证明](results/R3714-two-ordinary-weight-one-branches-at-the-inert-study-prime-project-to-the-single-original-fermat-line-throughout-the-noncritical-spectrum.md)。
