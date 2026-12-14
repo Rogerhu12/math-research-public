@@ -350,3 +350,11 @@ Report SHA-256 95c55a63fd86434debe42f323507cd07a9327510c143a6e07a4b29caf1a98bfb;
 .042 在本次分块时间点保存，并未满足探索续步门；独立 GC 峰 6.8157301420121194e-6。实际误差峰 x=.02590707726419458、θ=.04908738521234052；半径 1.0588596666968384，主率 3.9219275087377747，腰校正二喷最大 .00004393101379387976。其主要方程峰已经变成 x≈1.402 的极侧基本模（Codazzi 6.538e-6，Gauss 4.756e-6），不应只增加高角频来处理。末 g 内部参数 [-.0450816500502767,.0022818830331050133,.03598569848405551]、h2=-.00000226664764940107，仍为自由 g 选择。
 
 状态 .041 `a11c149d922e5fcd519dab233a5630df4160b5254047f282e2c81ed8818a8f9a`，.042 `8a7b161a0aa10a78cd2d8056d706359f9f44e9ee008a77c059d12c1549b661b7`；对应真实位置 `49eafcaa2e5c7764090add7feddafc096e66aab9e735dfba1666c8f1979928a4` 与 `3da99ff8a37de0e4d17ce073e41c901268d6493f01f998b2f7f5bf1fa7636f68`。报告 `3e8da1d74fa8ff21296bca4ef32ace0dec4d655d00a06f9bb8bc6d404f876804`；2427.46 秒、9039 MiB。下一块保留 .042 的全部状态并加极侧径向结点，先闭此幅再向上续；不能把 .042 当作已过 1 ppm。
+
+## 96 物理角频与紧支角向场续到 .039
+
+[源码](https://github.com/Rogerhu12/math-research-public/blob/8e2fb4f92766d4333428dfc91f1a98c0ed0308ae/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/8e2fb4f92766d4333428dfc91f1a98c0ed0308ae/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49272938927；archive 16747732907 SHA-256 cec4d6c9caa79ac08083c1343ebd85ff908604c7be7bb40b77d6d508f7580585。完整恢复上一轮非零局部场，恢复态 Jacobian 差 3.128479224e-8。48 全局谐波与径向 32 /角向 64 的紧支 a、m 场都保留，n=(K+m²)/a；此表示仍有 a>.025 的额外限制。
+
+25 次接受更新到 .039，工作/独立 Codazzi 峰 4.512284460287729e-6 / 4.3209443062653695e-6，Gauss 为舍入量。**实际完整 Gram 1.0524216292385941e-7，即 .10524216292385941 ppm**；半径 1.0359755560999628、主率 3.857944749740926、必要焦比 .7993472915031575，四标签 .0731914004400063。实际腰校正二喷最大 **.0010189093050727016**，其增长必须保留，不能仅据度量小量声称 C² 精化。局部场峰仍有 x≈.7994 的频率 24/28 约 3e-7，另有 x≈.39758 的基本模。
+
+首内部度量参数 .022461675839449205，另两项及 h2 为零；g 继续改变。状态 SHA-256 `5eb703fac416bb04137e6a08dc7016cbc58bd348becdd4a057999eaccf87101e`，实际位置 `d70c178769d5ff34f5411cd4a53bdf2fac8efe1031c78c3b026b57c50d52495d`，报告 `60c0c28c2c44f66a3f8fcb7e52e917ffcd939387e8da16f4c0f877c4049799ca`。2518.77 秒、15278 MiB；分块已过探索续步门，下一块从 .040 开始并保持内存预算。全幅和全时结论尚缺。
