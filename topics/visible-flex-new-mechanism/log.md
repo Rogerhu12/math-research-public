@@ -290,3 +290,4 @@
 - 2026-12-14　B：驻足整钟复算揭示原锐点反弹，已将其纳入全盘真实位置求解。八个实际时间的余子式给整类同材静位场一个正谱底；独立双网积分约10.8 ppm只是估值。
 
 - 2026-12-14 19:54:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 原生49375437455的8213区36对全过74.5与.299；1430区末步虽为网格74.488却有两对未过76，未采用。回选列范数尚未跃迁的第4步，整片48对另验。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
+- 2026-12-14 19:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_thicken_the_anchor_grid_on_the_eighth_clock_middle_reference_without_changing_the_poses.py)。保持十一补真姿，960×8空间与1138个八分时姿另冻新样条，比较角径平滑、全物谱及曲率采样。
