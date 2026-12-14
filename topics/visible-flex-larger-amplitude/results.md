@@ -207,3 +207,5 @@
 - [R3600](results/R3600-cancel-the-initial-and-moving-pressure-products.md) 保初面与动面混合项符号至局部多项式全包围，33、61整弧分别 <1.555、2.030 ppb。
 
 - [R3664](results/R3664-strict-descent-on-the-entire-terminal-cubic-arc.md) 第61整弧精确三次混合 Gram <1.369 ppb，较原末弧真峰降 >.128；其余时间另需组合。
+
+- [R3684](results/R3684-three-complete-cubic-transfers-in-the-pressure-metric.md) 20、33、42全部三次时段同初面全包围，分别 <1.244、1.086、1.067 ppb。

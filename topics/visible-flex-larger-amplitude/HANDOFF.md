@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 1544163af66f9548f5b1a4d38f8abd2f60bfaf6e
+Latest README comparison: 5e095c855c9d30140487cc8adad4b96b4dcbe4be
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -39,3 +39,5 @@ Latest README comparison: 1544163af66f9548f5b1a4d38f8abd2f60bfaf6e
 [R3600](results/R3600-cancel-the-initial-and-moving-pressure-products.md) 保初面与动面混合项符号至局部多项式全包围，33、61整弧分别 <1.555、2.030 ppb。
 
 [R3664](results/R3664-strict-descent-on-the-entire-terminal-cubic-arc.md) 第61整弧精确三次混合 Gram <1.369 ppb，较原末弧真峰降 >.128；其余时间另需组合。
+
+[R3684](results/R3684-three-complete-cubic-transfers-in-the-pressure-metric.md) 20、33、42全部三次时段同初面全包围，分别 <1.244、1.086、1.067 ppb。
