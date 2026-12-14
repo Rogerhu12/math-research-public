@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：ebb143276951b7cf5fbcf272755b5aa39046effd
+最近读过的提交：d1b4992f77c9ba4a74cecb1dec4f0519fbc38801
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -38,10 +38,6 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 
 ## 新增数学结论
 
-### R3838：The original Fermat digit is the only even cotangent and is already a square in the unclean Steinberg special fiber
-
-在所有充分大惰性 p 的真实 Steinberg Artin 主块上，令 E=T/(U)、m 为任一权 p 普通精细块长度，证明 E/soc(E)=k[v]/v^m×_k k[v]/v^m 且 socle 为偶；原 split good 算子 t 生成 E^ι=k[t]/t^(m+1)。原负末端 a=b₁t+…，b₁非零等价于原逆 Rubin 值赋值二并给整个 usual p-primary 有限；未除 p 的真实负 Rankin 分子首层为 c_Q b₁σ(b₁)t²H₊。m=2 的平方在两普通支都看不到的 socle，m=1 整特殊纤维平方为零。若原 primary 无限，则积分地 a∈rad(T)²、H₋∈rad(T)⁴US、K₋∈rad(T)⁴S；并未证明无穷多个 p 的首位非零。[完整证明](results/R3838-the-original-fermat-digit-is-the-only-even-cotangent-and-is-already-a-square-in-the-unclean-steinberg-special-fiber.md)。
-
 ### R4639：The old test at three removes the odd-order dihedral spectrum from a conductor stratum of the original critical-prime height
 
 对原未除素数的临界热高度，完整旧3测试在 a_{K,3}(η)=2 的 K-dihedral 分层给出实际乘子 η₃(√−3)−1；通过 Fricke、两非分裂新向量的自扭符号与 Frohlich–Queyrut 公式证明。故所有奇数阶 η（含原κ_l三次角色）即使四个中心值非零，实际旧3周期仍为零。负号角色只给局部非零 −2，未声称其全局周期非零，也未排除整个离散谱。[完整证明](results/R4639-the-old-test-at-three-removes-the-odd-order-dihedral-spectrum-from-a-conductor-stratum-of-the-original-critical-prime-height.md)。
@@ -53,3 +49,7 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 ### R4488：One weight-one Artin form on the indefinite Shimura curve of discriminant three times the prime reads both original Fermat colors
 
 在每个充分大惰性 p，以同一个 B=(-3,p)、判别式3p的复 Shimura 曲线及权一 Artin 形式 JL(AI τ)，真实三箱CM平均同时读取q=19,37原判据。各箱 B_q,j=s_q+ζ^(−2j)Z_q，s_q为显式p单位，另一非平凡方向在特征零恒零；精确周期式 |Z_q|²=q/(q−1)²·L₂M₂/(L₀M₀)，有理正规化元j与共轭给 Z_q=ωπ(q)ν_q²(p,1)bar Z_q，故每对差的原指定处赋值恰为半个逆Rubin赋值。差赋值一给整个usual有限；无限则三箱同s_q模p²。原第一轨道的共同Z_orb,1,1与固定整数C使两组共六箱全外整；未得指定处跨素数赋值上界。[完整证明](results/R4488-one-weight-one-artin-form-on-the-indefinite-shimura-curve-of-discriminant-three-times-the-prime-reads-both-original-fermat-colors.md)。
+
+### R4647：The undivided critical-prime height is quadratic for the original heat product at a deep split conductor
+
+证明原六因子充分深 split 标记的真实整数热积，未除p的约化Weil高度恰为Θ(Y²)，并非o(Y²)。选同导子的深反圆分角色，用Finis/Jia的正根数非零定理、实际旧3测试、q顶图与p耗尽局部积分，最高尺度一条真实base-change坐标在两色相减后仍非零。另固定一个偶11导子角色，同时覆盖原整个区间行：split局部两根公式及固定域范数给与区间端点无关的深度阈值k₀；每个固定标记行均为Θ(Y²)，下常数允许依整行。此结论只排除该原热族的次二次高度方案，不对任意整数组合下界，也未证明原Sha导数非零。[完整证明](results/R4647-the-undivided-critical-prime-height-is-quadratic-for-the-original-fermat-heat-product-at-a-deep-split-conductor.md)。

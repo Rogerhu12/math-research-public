@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4647（The undivided critical-prime height is quadratic for the original heat product at a deep split conductor）**。证明原六因子充分深 split 标记的真实整数热积，未除p的约化Weil高度恰为Θ(Y²)，并非o(Y²)。选同导子的深反圆分角色，用Finis/Jia的正根数非零定理、实际旧3测试、q顶图与p耗尽局部积分，最高尺度一条真实base-change坐标在两色相减后仍非零。另固定一个偶11导子角色，同时覆盖原整个区间行：split局部两根公式及固定域范数给与区间端点无关的深度阈值k₀；每个固定标记行均为Θ(Y²)，下常数允许依整行。此结论只排除该原热族的次二次高度方案，不对任意整数组合下界，也未证明原Sha导数非零。[完整证明](results/R4647-the-undivided-critical-prime-height-is-quadratic-for-the-original-fermat-heat-product-at-a-deep-split-conductor.md)。
+
 - **R4488（One weight-one Artin form on the indefinite Shimura curve of discriminant three times the prime reads both original Fermat colors）**。在每个充分大惰性 p，以同一个 B=(-3,p)、判别式3p的复 Shimura 曲线及权一 Artin 形式 JL(AI τ)，真实三箱CM平均同时读取q=19,37原判据。各箱 B_q,j=s_q+ζ^(−2j)Z_q，s_q为显式p单位，另一非平凡方向在特征零恒零；精确周期式 |Z_q|²=q/(q−1)²·L₂M₂/(L₀M₀)，有理正规化元j与共轭给 Z_q=ωπ(q)ν_q²(p,1)bar Z_q，故每对差的原指定处赋值恰为半个逆Rubin赋值。差赋值一给整个usual有限；无限则三箱同s_q模p²。原第一轨道的共同Z_orb,1,1与固定整数C使两组共六箱全外整；未得指定处跨素数赋值上界。[完整证明](results/R4488-one-weight-one-artin-form-on-the-indefinite-shimura-curve-of-discriminant-three-times-the-prime-reads-both-original-fermat-colors.md)。
 
 - **R4643（Opposite root numbers remove the remaining ramified dihedral characters from the critical Fermat spectrum）**。继续完整旧3测试：a_{K,3}(η)=2 时，两个自对偶 Hecke 中心值的根数比恰为 η₃(√−3)；其为−1则一中心值被迫零，为+1则R4639旧3乘子零，故该有理3导子指数3的全部 K-dihedral 离散分量消失。穷尽还允许 a_{K,3}(η)=0；对这一低导子分层算出旧空间单位壳 Riesz 向量 (w₀−xw₁)/(1−x²)、x=η₃(√−3)/√3，原完整测试为 (3/2)ℓ(v,γ²u,w₀)，并由真实最小导子测试定理证明局部非零。仍未得原Sha导数跨素数非零。[完整证明](results/R4643-opposite-root-numbers-remove-the-remaining-ramified-dihedral-characters-from-the-critical-fermat-spectrum.md)。
