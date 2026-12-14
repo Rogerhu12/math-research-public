@@ -340,3 +340,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 16:45:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md)：C2完整角平均真弦.103已.44028 ppm；.107为4.47258 ppm且焦.93012，M48修正与固定R搜索并行；.103另冻结完整q/Q作M40同g检验。.099整角移网格比约.04982，尚非宏幅。固定旧g小弦已2.135e−12，过5e−12求解门；新角矩组装已对照核验。[早前同g与自由g](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md)保留原记录；真换像仍缺，整族界见C节。
 
 - B用实际段内全切向应力作真实空间修正，在两张未训练材料网上整钟约77.18→76.51、77.11→76.29 ppm；两网最大采样位移<3.26e-8。[实算与过步反例](notes/R940-whole-disk-prices-on-the-actual-spindle-and-on-its-squared-radius.md#moving-actual-positions-at-interior-clock-contacts)。
+
+- 2026-12-14 16:46:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 [纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：C3完整两度量平均M40真弦.068已.84185 ppm、焦.792；.070仅一步1.95064 ppm，继续同频宽实际修正。宏幅、固定g及C3真换像转移三门仍缺。
