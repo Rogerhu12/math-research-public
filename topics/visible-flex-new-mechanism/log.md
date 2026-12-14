@@ -429,3 +429,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 17:34:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 缩短HANDOFF，把较早六短段/四空档和长脚本续算列表存入[notes/2026-12-14-handoff-before-the-two-sign-reach-pressure.md](notes/2026-12-14-handoff-before-the-two-sign-reach-pressure.md)的完整时点快照，当前H保留索引及最新结论；没有删除论证或改变完成状态。
 
 - 2026-12-14 17:34:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 续接原生双库部分克隆与main pull，下一320分钟每20分钟执行一次并复核三份README及私库QUEUE；若README变更即转读差异。该段与现行原生段重叠，避免小时维护空档。
+
+- 2026-12-14 17:36:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 [两球心曲线的额外拓扑约束](results/R940-the-two-signs-of-limiting-curvature-pressure-have-the-same-support-unless-there-is-a-circular-arc.md#the-two-center-curves-have-linking-number-zero)：C⁵混合压闭圈的A/B互为曲率中心，所有跨分量距离≥2R且link=0，证明用球面内外平行层和带正距离的Gauss映射同伦；未据此排除全类。

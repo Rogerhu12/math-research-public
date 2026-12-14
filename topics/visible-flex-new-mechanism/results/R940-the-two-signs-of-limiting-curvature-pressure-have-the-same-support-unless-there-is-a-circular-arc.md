@@ -202,3 +202,29 @@ $$
 With their own arclengths the center curves have tangent and principal normal pairs $(e_2,-n)$ and $(e_1,n)$ respectively and both curvatures are $1/(2R)$. They are $C^3$ in their own arclengths since their unit tangents in (12) are $C^2$. Put $\epsilon=\det(e_1,e_2,n)$. Differentiating their binormals gives torsions $-\epsilon c/(2Rb)$ and $-\epsilon b/(2Rc)$, respectively.
 
 If the sphere is smooth everywhere, each component cuts off **two** disks each having integrated Gaussian curvature $2\pi$. Indeed the unit tangent angle relative to the parallel frame lies in $(0,\pi/2)$, so total geodesic curvature vanishes. Apply Gauss–Bonnet on each side. If in addition the pressure supports are invariant under three orthogonal plane reflections, each component lies in an open octant. Otherwise one reflection would fix a point and preserve that entire component, reversing its center curve torsion sign, impossible even if it reverses the parameter. Taking one disk inside that octant and its seven reflected copies yields $\int_S \max(K_S,0)\,dA\ge16\pi$. This reflection statement uses an extra symmetry assumption beyond the three proper half-turns.
+
+## The two center curves have linking number zero
+
+**Additional necessary condition.** In the smooth mixed-pressure case above, let $\gamma$ be one of the simple closed support curves. Its two center curves satisfy
+$$
+                      \operatorname{Lk}(A,B)=0 .                      \tag{13}
+$$
+The assertion is valid as the degree of the Gauss map on the product of the two parameter circles even if one center curve has a self intersection. The two components themselves are disjoint.
+
+Here is a proof using the spherical topology and the full reach condition. Let $d$ be globally signed distance to $S$, positive outside its bounded complementary component. For $0<\rho<R$ put
+$$
+             A_\rho=\gamma+\rho n,\qquad B_\rho=\gamma-\rho n .
+$$
+The normal map is an embedding on each parallel sphere $S_{\pm\rho}$. The curve $A_\rho$ bounds a disk on the outer parallel sphere, and that disk is disjoint from $B_\rho$, which lies on the inner parallel sphere. Thus their linking number is zero. The signed distance function is globally1-Lipschitz: when two points are on opposite sides, their joining segment meets $S$, and the sum of their distances to $S$ is bounded by the segment length. Consequently
+$$
+          |A_\rho(s)-B_\rho(t)|\ge2\rho
+                         \quad\text{for every }s,t .
+$$
+Taking $\rho\uparrow R$ gives $|A(s)-B(t)|\ge2R$. For any fixed $\rho_0>0$ the Gauss maps of the two loops therefore give a continuous homotopy for $\rho\in[\rho_0,R]$, without any zero denominator. Their degree stays zero, proving (13).
+
+Equations (12) also identify this as a pair of mutually corresponding curvature centers:
+$$
+                 B=A+2R N_A,qquad A=B+2R N_B,qquad
+                 \tau_A\tau_B=\frac1{4R^2}.
+$$
+Here $N_A=-n$ and $N_B=n$. The regular tangent directions are perpendicular. Thus any proposed exclusion by space-curve geometry must use, in addition to these local Frenet identities, the **all-pairs** separation $2R$ and the zero linking constraint. We have not proved that these conditions exclude every such closed pair. The smoothness requirement above and the general $C^{1,1}$ case remain separate.
