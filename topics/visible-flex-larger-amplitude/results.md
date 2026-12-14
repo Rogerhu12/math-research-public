@@ -245,3 +245,5 @@
 - [R3417](results/R3417-an-accurate-arc-starting-at-the-reference-map.md) 新增从不变初面出发的闭八次弧全域<.01 ppb，接回同一运动；四条准确区间合计半距降>.10911529。
 
 - [R3449](results/R3449-the-material-peak-after-the-radial-change.md) R3397新实际运动真峰>.88803396957810；固定方向见证使参数a≤.15后的任意推进真降>.00083(b−a)。
+
+- [R3445](results/R3445-direct-degree-five-bounds-for-the-radial-field.md) 同一R3397物面全域上界收紧到.9358951 ppb；旧运动到此的真降>.02605389λ，不另算物面层。
