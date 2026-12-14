@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：63d9b52437609a3ab756df9026a0e0cce15cd30b
+最近读过的提交：822fec9afa697e977b0fcfbb634ccdb5ee801177
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）；有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留完整入口。
 
@@ -92,10 +92,6 @@ R4180–4220 对 $E_{-39}:y^2=x^3+39x$ 给真正普通测度、全部 tame 迹�
 
 ## 新增数学结论
 
-### R3602：The inert denominators of the original Fermat coefficient test and a common congruence between high and low central values
-
-两原 Fermat 曲线的同一模 p³ 系数检验复大小 O(p^{3/2})，但任意 B>0 均有正下密度普通 p 使两行真净分母同时超过 exp(Bp)，且可保固定相容 Chebotarev 类；另证实际高低权中央值的共同惯性 binomial 同余与无进位时的比值消去。研究素数处仍未判非零。[完整证明](results/R3602-the-inert-denominators-of-the-original-fermat-coefficient-test-and-a-common-congruence-between-high-and-low-central-values.md)。
-
 ### R4264：The genuine Beilinson–Flach tangent vanishes on the pure anticyclotomic axis and its first possible longitudinal term loses one pole
 
 不用 Sha 有限前件，实际反圆 BF 等于 germ 单位乘 BDP 与真 Heegner 点列，其全局阶精确为 2k_M+j_M≥2；同步修正 cochain 得 U_M∈XC¹、(F/X)t_M=0，最小极阶至多 ord_X F−1。已改用允许全分裂导子素数幂的 CH 原文核对局部格和周期阶。[完整证明](results/R4264-the-genuine-beilinson-flach-tangent-vanishes-on-the-pure-anticyclotomic-axis-and-its-first-possible-longitudinal-term-loses-one-pole.md)。
@@ -107,3 +103,7 @@ R4180–4220 对 $E_{-39}:y^2=x^3+39x$ 给真正普通测度、全部 tame 迹�
 ### R3606：The factorial-weight Fermat ratio at inert primes and its first coefficient as a trace over the actual CM isogeny neighbors
 
 同一原 Fermat 正有理权比在每个充分大惯性素数趋零，完整消去所有 binomial 进位后有任意定阶渐近；首导精确为全部真实 ℓ 同源 CM 邻居的 Eichler primitive 迹，除 ℓ 首余数读原临界权 ℓ+1。可与普通读数及实有界进度同时兼容；原通常有限仍待。[完整证明](results/R3606-the-factorial-weight-fermat-ratio-at-inert-primes-and-its-first-coefficient-as-a-trace-over-the-actual-cm-isogeny-neighbors.md)。
+
+### R4268：A one-factor bound for actual anticyclotomic point norms and the exact dichotomy for capitulation of the original usual primary
+
+真反圆点范数模 W⊂S 被单个 squarefree ω_N 补齐；增广处仅 W_R=S_R 或 YS_R。前者有真实底层范数线且全塔通常 capitulation 有限；后者有一条原通常可除线逐层被杀，并迫所有真实点迹近乎 p^n 整除。两型的负号迹均受非零 strict cup 约束；首型尚不排除其余 Sha 方向。[完整证明](results/R4268-a-one-factor-bound-for-actual-anticyclotomic-point-norms-and-the-exact-dichotomy-for-capitulation-of-the-original-usual-primary.md)。

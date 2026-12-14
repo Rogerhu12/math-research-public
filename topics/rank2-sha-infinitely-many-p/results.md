@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4268（A one-factor bound for actual anticyclotomic point norms and the exact dichotomy for capitulation of the original usual primary）**。真反圆点范数模 W⊂S 被单个 squarefree ω_N 补齐；增广处仅 W_R=S_R 或 YS_R。前者有真实底层范数线且全塔通常 capitulation 有限；后者有一条原通常可除线逐层被杀，并迫所有真实点迹近乎 p^n 整除。两型的负号迹均受非零 strict cup 约束；首型尚不排除其余 Sha 方向。[完整证明](results/R4268-a-one-factor-bound-for-actual-anticyclotomic-point-norms-and-the-exact-dichotomy-for-capitulation-of-the-original-usual-primary.md)。
+
 - **R3606（The factorial-weight Fermat ratio at inert primes and its first coefficient as a trace over the actual CM isogeny neighbors）**。同一原 Fermat 正有理权比在每个充分大惯性素数趋零，完整消去所有 binomial 进位后有任意定阶渐近；首导精确为全部真实 ℓ 同源 CM 邻居的 Eichler primitive 迹，除 ℓ 首余数读原临界权 ℓ+1。可与普通读数及实有界进度同时兼容；原通常有限仍待。[完整证明](results/R3606-the-factorial-weight-fermat-ratio-at-inert-primes-and-its-first-coefficient-as-a-trace-over-the-actual-cm-isogeny-neighbors.md)。
 
 - **R4103（The complete pure wild Fourier translates of both original Fermat products have a depth-independent denominator）**。两原 Fermat Katz 乘积的全部平凡驯、纯野 primitive Fourier 平移均属同一固定数域，固定 Dp² 清任意深度全部有限分母，各嵌入 O(N log N)；真实 epsilon 配对精确保 (π/π̄)^b 与共同局部 period，逐层反演读原二阶。非零仍待。[完整证明](results/R4103-the-complete-pure-wild-fourier-translates-of-both-original-fermat-products-have-a-depth-independent-denominator.md)。
