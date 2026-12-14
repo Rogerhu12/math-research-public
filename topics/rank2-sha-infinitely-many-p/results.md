@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4192（One Gaussian norm-one product with unit outer exponents and a fourfold inner correction reads the original minus-thirty-nine derivative）**。同一 E−39 原一导化为单个高斯范数一乘积，外层整数权为±1、内层为0或±4；范数箱只有一箱，不添独立非零条件。[完整证明](results/R4192-one-gaussian-norm-one-product-with-unit-outer-exponents-and-a-fourfold-inner-correction-reads-the-original-minus-thirty-nine-derivative.md)。
+
 - **R4188（The complete inert-three table removes the tame trace and its odd part is exactly one half of the original Gaussian derivative）**。完整惰3表消去全部 tame 迹算子；保留分裂13颜色后，其真惰性奇部精确为整个原高斯一导的一半。[完整证明](results/R4188-the-complete-inert-three-table-removes-the-tame-trace-and-its-odd-part-is-exactly-one-half-of-the-original-gaussian-derivative.md)。
 
 - **R4184（Every odd radial layer vanishes and every positive even layer is explicit in the genuine inert-three quartic test）**。秩二 E−39 的真正惰3四次测试中奇径向层全部为零，正偶层的实际局部系数精确给出。[完整证明](results/R4184-every-odd-radial-layer-vanishes-and-every-positive-even-layer-is-explicit-in-the-genuine-inert-three-quartic-test.md)。
