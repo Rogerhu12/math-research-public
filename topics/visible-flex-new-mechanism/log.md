@@ -92,3 +92,5 @@
 - 2026-12-14 21:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_actual_positive_waists_and_the_common_transverse_speed_in_a_whole_surface_gram_test.py)。实际同长正曲率腰+横向真速度开到全姿整面，七种宽度逐一重计二喷、相对同一中姿全谱、半径与焦。
 
 - 2026-12-14 21:21:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 49393782295已复核五时面积各倍率误差<4e−15。原串行输出的面积球仅数位有效，读回价过粗，故按新弧积分从全域导数重生成未裁平的整时矩。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
+
+- 2026-12-14 21:22:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明。49393782295五时镜弧尺度含奇次角项的十五个倍率误差均<4e−15，故无约束材料价>7.287 ppm仍成立。旧面积控制档案球打印回读影响另一个整时上界，继续重算。
