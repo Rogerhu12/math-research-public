@@ -2,7 +2,8 @@ name: Solve the two-coordinate membrane equations and evaluate the true material
 on:
   push:
     paths:
-      - '.github/workflows/replay-the-actual-two-coordinate-material-motion-at-the-full-physical-positions.yml'
+      - '.github/workflows/solve-the-two-coordinate-membrane-equations-on-the-whole-closed-motion.yml'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_solve_two_material_coordinates_over_the_whole_cap_and_retest_each_actual_displaced_foot.py'
   workflow_dispatch:
 permissions:
   contents: read
