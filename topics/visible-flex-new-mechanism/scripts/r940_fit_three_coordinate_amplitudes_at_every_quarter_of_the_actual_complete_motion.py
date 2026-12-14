@@ -1,13 +1,20 @@
 """Fit actual coordinate changes on the complete cap at all 285 quarter-link positions."""
 from r940_move_the_true_positions_at_clock_corners_in_two_neighboring_secant_directions import *
-from r940_cover_the_complete_clock_after_true_radial_registration_across_spatial_knots import full_price
+from r940_cover_the_complete_clock_after_true_radial_registration_across_spatial_knots import full_price, product
 
 
-def archive(setup, old, plan, x, az, rad, jets, name):
+def position_stream(D,G,plan,x,records,steps):
+    if records is None:
+        return corrected(D,G,plan,x,steps)
+    from r940_recover_all_eleven_quartic_footprints_and_enumerate_dominant_actual_material_pressure_directions import actual
+    return actual(D,G,plan,x,records,steps)
+
+
+def archive(setup, old, plan, x, az, rad, jets, name, records=None):
     domain = Domain(setup, setup.sites, az, rad)
     shape = (285, jets, 3, len(domain.N.v), len(domain.N.phi))
     base = np.lib.format.open_memmap(name, mode='w+', dtype='float64', shape=shape)
-    for i, (_, _, Y, _) in enumerate(corrected(domain, basis(domain, old, False), plan, x, 4)):
+    for i, (_, _, Y, _) in enumerate(position_stream(domain,basis(domain,old,False),plan,x,records,4)):
         base[i] = Y[:jets]
     assert i == 284
     base.flush()
@@ -115,18 +122,19 @@ def evaluate_quarters(D,base,knots,pol):
     return result
 
 
-def entire(setup,old,plan,x,D,base,knots,pol,amt):
+def entire(setup,old,plan,x,D,base,knots,pol,amt,records=None):
     n = len(D.N.phi)//2+1
     u,v = [np.moveaxis(base[-1,k,:,:,:n],0,-1) for k in (1,2)]
     e = np.sqrt((u*u).sum(-1)); b = (u*v).sum(-1)/e; d = np.sqrt((v*v).sum(-1)-b*b)
+    deg = 4 if records is not None else 3
     bank = np.lib.format.open_memmap('all-quarter-curves.npy',mode='w+',dtype='float32',
-                                     shape=(568,7,3,len(D.N.v),n))
-    t = np.arange(4)/3
-    inv = np.linalg.inv(np.array([[comb(3,j)*s**j*(1.-s)**(3-j) for j in range(4)] for s in t]))
+                                     shape=(568,2*deg+1,3,len(D.N.v),n))
+    t = np.arange(deg+1)/deg
+    inv = np.linalg.inv(np.array([[comb(deg,j)*s**j*(1.-s)**(deg-j) for j in range(deg+1)] for s in t]))
     shapes = []; j = 0; focus = 0.; Q0 = amt*physical_change(D,base[0],knots,pol[0])
-    for _,_,Y,_ in corrected(D,basis(D,old,False),plan,x,12):
+    for _,_,Y,_ in position_stream(D,basis(D,old,False),plan,x,records,4*deg):
         shapes.append(Y)
-        if len(shapes)<4:continue
+        if len(shapes)<deg+1:continue
         Q1 = amt*physical_change(D,base[j+1],knots,pol[j+1])
         controls = []
         for i,s in enumerate(t):
@@ -137,15 +145,17 @@ def entire(setup,old,plan,x,D,base,knots,pol,amt):
         for side,k in enumerate((slice(0,n),slice(-1,-n-1,-1))):
             U = out[:,0,:,k,:]/e[None,:,:,None]
             V = ((1-2*side)*out[:,1,:,k,:]-U*b[None,:,:,None])/d[None,:,:,None]
-            data = np.stack((U,V),axis=-2).transpose(1,2,0,3,4)
-            gram,_ = original_controls(data)
-            bank[2*j+side] = gram.transpose(2,3,0,1)
+            gram=product(U,V,U,V)
+            gram[...,0]-=1.
+            bank[2*j+side]=(gram/MU).transpose(0,3,1,2)
         shapes = shapes[-1:]; j += 1; Q0=Q1
     assert j==284
     angles,W = stress_matrix(16)
     result = full_price(bank)
     result['all_time_ppm'] = result.pop('proxy_grid_ppm')
-    result['max_focal_at_853_times'] = focus
+    result['sampled_max_focal'] = focus
+    result['focal_samples_in_independent_half'] = 284*deg+1
+    result['gram_degree'] = 2*deg
     print('ACTUAL_CARTESIAN_ALL_TIMES',amt,json.dumps(result),flush=True)
     del bank
     Path('all-quarter-curves.npy').unlink()
@@ -162,18 +172,26 @@ def main():
     ids=[0,4,9,14,19,25,32,39,44,49,53,57,61,65,69,73,76,77,79,82,85,87,90,92,95,97,99,101,102]
     ids=sorted(set(ids+[(i+j)//2 for i,j in zip(ids,ids[1:]) if j-i>2]))
     old=dict(knots=[setup.sites[i] for i in ids],angular=40)
-    D,Y=archive(setup,old,plan,x,120,3,3,'working-quart.npy')
+    records=None
+    if Path('belt-quartic.npz').is_file():
+        from r940_recover_all_eleven_quartic_footprints_and_enumerate_dominant_actual_material_pressure_directions import restore
+        x=np.load('belt-quartic.npz',allow_pickle=False)['x']
+        assert x.shape==(285,5649)
+        assert hashlib.sha256(x.astype('<f8').tobytes()).hexdigest()=='214acae57f4ed950b02fa58f86b5bc578573c91ce4bbfd79df39c1a2a85adafe'
+        records=restore()
+        assert len(records)==11 and sum(map(len,records.values()))==68
+    D,Y=archive(setup,old,plan,x,120,3,3,'working-quart.npy',records)
     knots,poly,score=fit_field(D,Y)
     np.savez_compressed('quarter-position-field.npz',knots=knots,coefficients=poly)
     del Y; Path('working-quart.npy').unlink()
-    D,Y=archive(setup,old,plan,x,170,4,6,'held-quart.npy')
+    D,Y=archive(setup,old,plan,x,170,4,6,'held-quart.npy',records)
     held=evaluate_quarters(D,Y,knots,poly)
     eligible=[float(k) for k,a in held.items() if float(k)>0 and a['focal']<1 and a['maxmove']<.00005]
     result=dict(held=held,working_fit=score)
     if eligible:
         chosen=min(eligible,key=lambda a:held[str(a)]['price'][1]); result['selected']=chosen
-        result['unchanged']=entire(setup,old,plan,x,D,Y,knots,poly,0.)
-        result['changed']=entire(setup,old,plan,x,D,Y,knots,poly,chosen)
+        result['unchanged']=entire(setup,old,plan,x,D,Y,knots,poly,0.,records)
+        result['changed']=entire(setup,old,plan,x,D,Y,knots,poly,chosen,records)
     Path('quarter-position-check.json').write_text(json.dumps(result,default=float))
 
 if __name__=='__main__':main()
