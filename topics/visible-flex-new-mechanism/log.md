@@ -453,3 +453,4 @@
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_pressure_on_the_whole_quartic_curve_of_a_moving_elliptic_waist.py` 连时四次位置的三个插姿同时接收主率和全谱压力，复算时间控制。
 
 - 2026-12-14 07:58:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。49237169626全域焦与应变已过93，49238939465原热点已至92.05。用 .github/workflows/angular-projection-at-seventeen-spheres.yml 合并二区其余两格作同级核验。
+- 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_between_the_one_ppm_spheres_using_deviations_from_the_seventeen_true_positions.py` 用十七姿每点偏离实弦的分量在十六层五姿间构造中间姿，真实中央靶上物理解算。
