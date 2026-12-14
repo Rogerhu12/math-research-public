@@ -20,3 +20,24 @@ Keep the affine lower and quadratic upper metric tests, and apply the [whole-dir
 | 57 | 110.65968 | 80.00041 | 80.18315 | 0.9893862 |
 
 All errors are in ppm. The first sampled radius on the finer grid was 1.49321993 and the marked gain .89645533611. The maximum estimated position deviation from the earlier tube guide over the tested six clocks was below .00013101. These six fits alone have no continuous-time assertion. All peak values are mesh diagnostics. The whole-sphere one ppm target remains open.
+## Updating the six caps and the common physical center together
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/1726e79ade5c7cb0098faeaf5c85e4bfebc45ccf/topics/visible-flex-new-mechanism/scripts/r940_a_separate_position_projection_on_six_caps_and_one_adjustable_symmetric_realized_middle.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/1726e79ade5c7cb0098faeaf5c85e4bfebc45ccf/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49399637313](https://github.com/Rogerhu12/math-research-public/actions/runs/49399637313), job 152045608203. Archive 16811169757 SHA-256 ca2a2c628f984f88bc04caacf3bb6b3ed1714b8d55a717bbdbf4bc83509c6c84. The joint-caps.npz SHA-256 is affad36f8a336b5dc9854a09eabcfbcc4b2bdac3d31c5fc6660d920765f0b2ae, control digest 9cacde20704050af847f6e90645f915dc656fb296ded10c3454888fe18ce1c2e.
+
+The six physical fields above at clocks $0,29,35,39,55,57$ were taken with their **first** correction as input. For the seventh field use the former fixed realization at $71$. Use 120 angular spans and all 102 radial spans, with 36,343 input coefficients and 601 fixed so that the perturbation and its entire first jet vanish on the waist. Impose horizontal interchange symmetry on the seventh update. All seven positions are now variables. Once they have been changed the comparison is the actual first form of the new seventh field.
+
+For one direction whitened in the initial central Gram write $u,v$ for its images on a pose and on the central pose, and $x,y$ for the differential increments there. Select pressures from the two convex upper bounds
+$$
+    |u+x|^2-|v|^2-2v\cdot y,\qquad
+    |v+y|^2-|u|^2-2u\cdot x .
+$$
+They exceed the two signed differences by $|y|^2$ and $|x|^2$. Generate new rows at large eigenvalues of these two tests. Split each accumulated affine row into a pose part and a central part. For the proximal step on the maximum of the pairwise sums the two copies are reduced equally by half of each excess over one common threshold. This follows by minimizing the squared change with a prescribed sum, then minimizing over the threshold. All seven regularized least-squares projections are separate sparse solves. Retain the physical focal and position rows and finally recheck with the actual changed comparison, recomputed from the **same coefficients** at each resolution.
+
+After 21 rounds on 720 angular intervals and six radial subdivisions per span the sampled maximum was 71.6961 ppm. On the independent grids the recomputed peaks were as follows.
+
+|Angular intervals|Radial subdivisions|Input peak ppm|Output peak ppm|Output focus|
+|---:|---:|---:|---:|---:|
+|960|8|122.033|77.197|.999173|
+|1200|10|122.560|78.965|.999118|
+
+At the latter resolution the largest error was at clock 35 near $(v,\phi)=(.26888,.59821)$. The largest sampled displacement from the old reference was .0002010, the first radius was 1.49322146 and the axis gain was .896455336. These are numerical samples of seven physical positions. The comparison has moved since the fixed-center solve. This step carries no conclusion about convergence at one fixed metric or about the missing clock intervals.
