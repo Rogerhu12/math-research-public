@@ -21,5 +21,6 @@
   "coarse_radial": 66,
   "coarse_angular": 64,
   "fine_radial": 132,
-  "fine_angular": 128
+  "fine_angular": 128,
+  "query_check_only": true
 }

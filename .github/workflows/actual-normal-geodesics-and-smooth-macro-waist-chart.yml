@@ -1,4 +1,4 @@
-name: Choose a smooth waist chart from the actual macro sphere geodesics
+name: Verify fixed coefficient identities in scattered true macro position queries
 on:
   push:
     paths:
@@ -254,9 +254,13 @@ jobs:
           python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json "active/topics/visible-flex-new-mechanism/computations/20261214-actual-normal-geodesics-and-a-smooth-macro-waist-chart.json"
 
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
         with:
-          name: actual-fermi-waist-chart
+          name: actual-fermi-query-check
           path: |
+            actual-fermi-query-check.json
+            actual-fermi-chart-fit.npz
+            actual-fermi-chart-fit.json
             actual-fermi-waist-chart.npz
             actual-fermi-waist-chart.json
           retention-days: 14

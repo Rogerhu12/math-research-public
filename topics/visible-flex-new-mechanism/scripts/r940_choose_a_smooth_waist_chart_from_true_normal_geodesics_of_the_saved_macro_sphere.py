@@ -24,7 +24,10 @@ def angular(phi,n,signs):
   if j>n:j=2*n-j;factor*=signs[1]
   if (j==0 and signs[0]<0) or (j==n and signs[1]<0):continue
   for ar,v in zip(out,(val,der,dd)):ar[:,j]+=factor*v
- good=np.any(abs(out[0])+abs(out[1])+abs(out[2])>1.e-13,axis=0)
+ # Columns are material coefficients, independent of the current query batch.
+ good=np.ones(n+1,dtype=bool)
+ if signs[0]<0:good[0]=False
+ if signs[1]<0:good[n]=False
  return [csr_matrix(v[:,good]) for v in out]
 
 def mul(A,v):return A.multiply(np.asarray(v).ravel()[:,None]).tocsr()
@@ -65,10 +68,9 @@ class NativeShape:
   v=np.maximum(v,0.);theta=np.clip(theta,0.,np.pi/2)
   D,ir,ia=query.paired_domain(self.setup,v,theta)
   base=next(query.position_stream(D,query.basis(D,self.old,False),self.plan,self.table,None,4))[2]
-  G=query.basis(D,self.old,True);n=G.maps[0][0].shape[1]
-  result=base[:,:,ir,ia].copy();idx=ir*len(D.N.phi)+ia
-  for d in range(6):
-   for c in range(3):result[d,c]+=G.maps[d][c][idx]@self.z[:n]
+  G=query.basis(D,self.old,False);n=G.maps[0][0][2].shape[1]+3
+  result=base[:,:,ir,ia].copy()+G.apply(self.z[:n])[:,:,ir,ia]
+  idx=ir*len(D.N.phi)+ia
   ext=waist_columns(D,self.waist);offset=n
   for c in range(3):
    size=ext[c][0].shape[1]
@@ -201,7 +203,21 @@ def main():
  assert hashlib.sha256(raw.astype('<f8').tobytes()).hexdigest()=='5104762fbc49e079f61bc4bfadbf184415fd3d77f9badbbc4a0fc6083cfa0566'
  table=np.zeros((143,raw.shape[1]));table[::2]=raw;table[1::2]=.5*(raw[:-1]+raw[1:])
  native=NativeShape(setup,old,plan,table,saved)
+ # A partition of the query points must never change the saved coefficient IDs.
+ v=np.asarray([.002,.027,.083,.149,.247,.51,.89])
+ p=np.asarray([.047,.221,.419,.617,.813,1.017,1.231])
+ together=native.evaluate(v,p,product=True)
+ separate=native.evaluate(v,p,batch=1)
+ check=dict(six_jet_partition_error=np.max(abs(together-separate),axis=(1,2)).tolist(),
+  points=len(v),coefficients=len(native.z),full_domain_certified=False)
+ assert max(check['six_jet_partition_error'])<2.e-9,check
+ print('FERMI_FIXED_COEFFICIENT_CHECK',json.dumps(check),flush=True)
+ Path('actual-fermi-query-check.json').write_text(json.dumps(check))
+ if cfg.get('query_check_only',False):return
  A,C,vmax,L,fit=geodesics(native,cfg)
+ # Retain expensive geodesic work even if a later chart evaluation fails.
+ np.savez('actual-fermi-chart-fit.npz',A=A,C=C,cutoff=vmax,scale=L,configuration=json.dumps(cfg))
+ Path('actual-fermi-chart-fit.json').write_text(json.dumps(fit))
  trials=[evaluate_chart(native,A,C,vmax,h,cfg,'coarse') for h in cfg['strengths']]
  usable=[r for r in trials if r['sampled_chart_valid']]
  assert usable,'no sampled regular chart'
