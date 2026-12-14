@@ -392,3 +392,4 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_reprice_the_remaining_angular_cells_of_the_same_motion_with_the_same_central_target.py` 保留全部八段实际位置，原 300 ppm 未决的 25 个角分组以相同输入和参数补足最大价格。
 
 - 2026-12-14 10:13:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。增强焦半径.29895偶角仅4/19、4/20未决，重验整腰局部10×8格可证半径。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+- 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_the_sharp_quartic_trace_in_a_single_polynomial_of_closed_sphere_positions.py` 保持原十九姿端几何，在完整两盘上施加锐四次时间腰线和原第一喷，联解两侧实际内姿。
