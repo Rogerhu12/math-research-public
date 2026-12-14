@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 845a2a40489cb0105d40e758b503d7f1fe697543
+Latest README comparison: b8f0cbbb59f982b37e5169d73ed6dcfc1993d1be
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -22,4 +22,4 @@ Latest README comparison: 845a2a40489cb0105d40e758b503d7f1fe697543
 
 ## 最近结论
 
-[R4055](results/R4055-a-true-whole-motion-price-for-the-material-packet.md) 给出固定半径的真实C²物面实现，36可包至<111 ppb，整程仍<311；是同参考另一末级，不冒称比未改末级真降。
+[R3844](results/R3844-a-shared-normal-belt-and-two-matching-fields.md) 明确共同法向初面H和36两端慢场，全部几何通过；同一新参考的三整程运动保两次真降。

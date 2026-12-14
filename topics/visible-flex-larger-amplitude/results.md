@@ -279,3 +279,5 @@
 - [R4051](results/R4051-signed-curvature-through-the-entire-material-wave.md) 36整肩、全部时钟及快相位的有号曲率余量>.0122I，适用于实际相位。
 
 - [R4055](results/R4055-a-true-whole-motion-price-for-the-material-packet.md) 给出固定半径的真实C²物面实现，36可包至<111 ppb，整程仍<311；是同参考另一末级，不冒称比未改末级真降。
+
+- [R3844](results/R3844-a-shared-normal-belt-and-two-matching-fields.md) 明确共同法向初面H和36两端慢场，全部几何通过；同一新参考的三整程运动保两次真降。
