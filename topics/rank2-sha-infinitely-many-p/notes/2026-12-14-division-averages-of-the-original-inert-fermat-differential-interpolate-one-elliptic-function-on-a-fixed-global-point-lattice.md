@@ -97,7 +97,21 @@ $$
 $$
 For fixed $j$ the residue sums converge on the two radii already used above. In the $a$-term the error primitive has $[am]u$ in the argument and the additional unit $1/\bar a$. Thus (7) applies to both terms of (5). In particular the two genuine **first-layer** averages ($j=1$) alone determine $p\lambda\bmod p$.
 
-One can also make all the numbers in this calculation algebraic. Replace $\beta$ by the sum of the three traces of the $k$th rational harmonic approximant and call the resulting rational function $f_k=\beta_k/\omega$. The difference from $f$ is uniformly in $p^k$ on the integral ordinary open, by the same integral section comparison and regularity of trace at tame cusps. The division averages then lose at most $2j$ digits, from their actual group orders. For every $h\ge0$, take $j=h+1$, $k=2j+h$. At $P=O$ the finite expression on the right of (5) using $f_k$ differs from $\lambda$ by an element of $p^h\mathcal O$. It lies in $K$, since both complete kernels and their weights are defined over $K$. Averaging with its conjugate gives a rational approximant with the same precision: $\beta$ is rational over $\mathbf Q_p$ by its integral Fourier expansion, and the previous estimate also applies to the conjugate choice $\bar a$. This calculation has no supersingular input points. At $h=0$ it uses just $j=1,k=2$. The data at unramified low-height translations also obey (7). None of these local bounds gives a bound on the archimedean heights of the readings.
+In fact $c_s$ is integral. The coefficient of $u^n$ in the formal logarithm has loss at most $\lfloor v_p(n)/2\rfloor$, as shown above (and it is zero outside degrees $1\bmod6$). In (6) the polar coefficient has the stronger lower bound $\max(0,\lfloor\log_p n\rfloor-1)$, since all the approximants are integral on the ordinary open. This dominates the logarithmic loss at every $n$. All the differences $s-P^*$ have nonzero reduction. Thus (2) and (7) give the first digit using the single unabbreviated division fibre
+$$
+                     p\lambda\equiv
+                  p^{-1}\sum_{R\in E[p]} f(P+R)\pmod p.                \tag{8}
+$$
+No second multiplier or interpolation is needed for (8).
+
+One can make all the numbers in this calculation algebraic. Replace $\beta$ by the sum of the three traces of the $k$th rational harmonic approximant and call the resulting rational function $f_k=\beta_k/\omega$. Its difference from $f$ is uniformly in $p^k$ on the integral ordinary open, by the integral section comparison and regularity of trace at tame cusps. The normalized division average loses at most $j$ digits. Indeed for $b=m$ or $am$, the average of a function $g$ over the $b$-division translates of $P$ is the value at $[b]P$ of
+$$
+                       \frac{1}{\bar b}\,
+                           \frac{[b]_*(g\omega)}{\omega}.
+$$
+All branches over this residue disc are ordinary. The finite flat map of smooth curves has integral dualizing trace on regular relative differentials: locally its target is the evaluation-at-one map from the dual module of the finite free source algebra. On the generic fibre this is the ordinary differential trace just displayed. Completion on the residue disc preserves it. Thus only the explicit scalar $1/\bar b$ loses precision, with valuation $-j$.
+
+For any $h\ge0$, take $j=h+1$, $k=j+h$. At $P=O$ the finite expression on the right of (5) using $f_k$ differs from $\lambda$ by an element of $p^h\mathcal O$. It lies in $K$, since both complete kernels and their weights are defined over $K$. Averaging with its conjugate gives a rational approximant of the same precision: $\beta$ is rational over $\mathbf Q_p$ by its Fourier expansion and the previous estimate also applies to $\bar a$. In (8) one can already take $j=k=1$, using the rational harmonic weight with exponent $p^2-1$ and Hasse denominator exponent $2(p+1)$. At the original cusp the resulting single full division trace is rational over $\mathbf Q$. These local bounds do not estimate archimedean heights of the readings.
 
 ## A fixed arithmetic supply of low-height translates
 
