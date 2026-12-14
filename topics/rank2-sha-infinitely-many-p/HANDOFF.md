@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：225e7210368a269ed7143053b14d80ecb4a28d00
+最近读过的提交：c5a428f0137ed1102b59f106d092858e3e899eb1
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -50,13 +50,9 @@ R3903–3923 精确给普通分母指数和首项节省。R3931 缩短精度窗�
 
 R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定六阶曲率项与原临界项分属不同坐标；R4108 在保留原两条平凡分次时已有二阶 Witt 提升障碍。不得把随 $p$ 的构造当作一个固定连接的全部零曲率。MW 高度非退化亦未控制额外 $T_p\Sha$。旧七幂塔、十三端点、Heegner 分母、正 Hankel/Smith 和绕行整数的原问题保留在 open 与 GAPS，不重复已登记结论。
 
-数学计算只用公开仓库 Actions。终端已恢复，部分克隆保留；每次推送前实际 pull 并检查根与课题 README，至少每小时一次。这里只保留上方最近读过提交。每条新结论单独提交并立即推送；非快进先 pull --rebase，再推送。
+数学计算只用公开仓库 Actions。部分克隆保留；运行环境可用时每次推送前实际 pull 并检查根与课题 README，至少每小时一次。这里只保留上方最近读过提交。每条新结论单独提交并立即推送；非快进先 pull --rebase，再推送。
 
 ## 新增数学结论
-
-### R3530：The two old traces of the complete Bernoulli and Eisenstein intersection and its single Fricke sign at every angular depth
-
-原 Bernoulli 项并入完整权一乘积迹，两旧迹精确成比例且只存一 Fricke 符号；可消去的参考符号同时消去原旧坐标。[完整证明](results/R3530-the-two-old-traces-of-the-complete-bernoulli-and-eisenstein-intersection-and-its-single-fricke-sign-at-every-angular-depth.md)。
 
 ### R3983：Exact old-pole interpolation at every weight approaching the native center and a single generating identity for all moving Faber jets
 
@@ -81,3 +77,7 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 ### R3534：One cuspidal Hecke difference at every two-power level and four reciprocities of the same weight-one autocorrelations
 
 固定 T3−4 在所有两幂层杀掉真实 Eisenstein 边界，单个 Fricke 整隔离原生导子；四组同核互反的最大本原项逐项相同，仍不定原二阶。[完整证明](results/R3534-one-cuspidal-hecke-difference-at-every-two-power-level-and-four-reciprocities-of-the-same-weight-one-autocorrelations.md)。
+
+### R3538：A second weight-one product removes the Bernoulli term and all but two distinct inert primes from each summand of the original quadratic symbol
+
+第二个真实权一源的零奇行消去原 Bernoulli 项及全部非双惰项；指定小标记为零后原二阶成为不同惰素分处两侧的完整有符号双线性和。[完整证明](results/R3538-a-second-weight-one-product-removes-the-bernoulli-term-and-all-but-two-distinct-inert-primes-from-the-original-quadratic-symbol.md)。
