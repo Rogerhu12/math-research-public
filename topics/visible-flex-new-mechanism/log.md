@@ -95,3 +95,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 14:33:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 完整角平均同时给gxx和gθθ，解除旧半径剖面；从三合格实位作二次预测，完整链式Jacobian、真实Gram/焦门都保留，之后须冻结两函数精化。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 14:33:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。保定靶与五姿共同输入，联立960×4及1200×7峰行，固定单一面积标量另检720×5、1680×6、1200×8。
+
+- 2026-12-14 14:34:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。55与66同一边界采样价约75.53045，固定两端角线及中央x=61作有理射线真实下界检验。
