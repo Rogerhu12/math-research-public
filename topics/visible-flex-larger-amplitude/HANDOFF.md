@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 5ad8c788d78ac2ae8ba610eb97ccf89da0b62cb4
+Latest README comparison: 042249a5118dc7069bfeec4d480ca9dfb4dd8d8c
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -22,4 +22,4 @@ Latest README comparison: 5ad8c788d78ac2ae8ba610eb97ccf89da0b62cb4
 
 ## 最近结论
 
-[R3445](results/R3445-direct-degree-five-bounds-for-the-radial-field.md) 同一R3397物面全域上界收紧到.9358951 ppb；旧运动到此的真降>.02605389λ，不另算物面层。
+[R3461](results/R3461-the-ninth-piece-sets-the-exterior-maximum.md) 同一W13运动除第9与13片外全域<.820 ppb；中央之外的真实最大值必在第9片，位于(.87928050386469,.910908)。

@@ -247,3 +247,5 @@
 - [R3449](results/R3449-the-material-peak-after-the-radial-change.md) R3397新实际运动真峰>.88803396957810；固定方向见证使参数a≤.15后的任意推进真降>.00083(b−a)。
 
 - [R3445](results/R3445-direct-degree-five-bounds-for-the-radial-field.md) 同一R3397物面全域上界收紧到.9358951 ppb；旧运动到此的真降>.02605389λ，不另算物面层。
+
+- [R3461](results/R3461-the-ninth-piece-sets-the-exterior-maximum.md) 同一W13运动除第9与13片外全域<.820 ppb；中央之外的真实最大值必在第9片，位于(.87928050386469,.910908)。
