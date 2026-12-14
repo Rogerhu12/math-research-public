@@ -24,57 +24,70 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py
+            /topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py
             /topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
       - run: |
           python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 cvxopt==1.3.2
-      - name: Restore the ninth-reference starting state
+      - name: Read the pinned public geometric basis and frame decoder
+        run: |
+          mkdir -p inputs
+          git fetch --filter=blob:none --no-tags --depth=1 origin ae6d532ecb631bbe1586a60eca7efd2b83fcd80d
+          git show ae6d532ecb631bbe1586a60eca7efd2b83fcd80d:topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py > inputs/gc_source.py
+          python - <<'PY'
+          import hashlib
+          from pathlib import Path
+          data=Path('inputs/gc_source.py').read_bytes()
+          assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()=='851965b69b0fdadf1d63401ff03ffd742438315f'
+          print('Verified pinned geometric helper',len(data),flush=True)
+          PY
+      - name: Restore verified position inputs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python - <<'PY'
-          import hashlib,io,os,time,urllib.request,urllib.error,zipfile
+          import hashlib,io,json,os,time,urllib.request,urllib.error,zipfile
           from pathlib import Path
           class NoRedirect(urllib.request.HTTPRedirectHandler):
            def redirect_request(self,*args,**kwargs):return None
-          api='https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16759561990/zip'
-          request=urllib.request.Request(api,headers={'Authorization':'Bearer '+os.environ['GITHUB_TOKEN'],'Accept':'application/vnd.github+json'})
-          data=None
-          for attempt in range(5):
-           try:
-            try:
-             response=urllib.request.build_opener(NoRedirect).open(request,timeout=120)
-            except urllib.error.HTTPError as e:
-             if e.code not in [301,302,303,307,308]:raise
-             response=e
-            if response.getcode() in [301,302,303,307,308]:
-             location=response.headers['Location']
-             if not location.startswith('https://'):raise ValueError('non-HTTPS artifact redirect')
-             with urllib.request.urlopen(location,timeout=180) as stream:data=stream.read()
-            else:data=response.read()
-            break
-           except Exception:
-            if attempt==4:raise
-            time.sleep(5*(attempt+1))
-          assert hashlib.sha256(data).hexdigest()=='828a986ec749bafb2b679c5a8ac0f1d9bf83c3d3ef6ee59bcbb93cf522a5c852'
-          with zipfile.ZipFile(io.BytesIO(data)) as archive:
-           names=[n for n in archive.namelist() if n.rsplit('/',1)[-1]=='gc-state-01.npz']
-           assert len(names)==1
-           state=archive.read(names[0])
-          assert hashlib.sha256(state).hexdigest()=='23aa58f75b69ffc150a57c6b7e490e84ee4f3fc8392b5602d5e8f0657bdc160d'
+          specs=json.loads(r'''[{"archive":16762940734,"sha":"5a434cfe0c6c00558e354af71c98df760a5aa68eeb4569ba8739ebe319c61da5","files":[{"name":"cart-state-00.npz","sha":"dad01886191b35e2f0792fc4110c29327e7ff01c45c4f1785b7540cb24b9ae03"}]}]''')
           dest=Path('inputs');dest.mkdir(exist_ok=True)
-          (dest/'gc-state-01.npz').write_bytes(state)
-          print('Verified ninth-reference starting state',len(state),flush=True)
-          
+          for spec in specs:
+           api='https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/'+str(spec['archive'])+'/zip'
+           request=urllib.request.Request(api,headers={'Authorization':'Bearer '+os.environ['GITHUB_TOKEN'],'Accept':'application/vnd.github+json'})
+           data=None
+           for attempt in range(5):
+            try:
+             try:response=urllib.request.build_opener(NoRedirect).open(request,timeout=120)
+             except urllib.error.HTTPError as e:
+              if e.code not in [301,302,303,307,308]:raise
+              response=e
+             if response.getcode() in [301,302,303,307,308]:
+              location=response.headers['Location']
+              if not location.startswith('https://'):raise ValueError('non-HTTPS artifact redirect')
+              with urllib.request.urlopen(location,timeout=180) as stream:data=stream.read()
+             else:data=response.read()
+             break
+            except Exception:
+             if attempt==4:raise
+             time.sleep(5*(attempt+1))
+           assert hashlib.sha256(data).hexdigest()==spec['sha']
+           with zipfile.ZipFile(io.BytesIO(data)) as archive:
+            for item in spec['files']:
+             names=[n for n in archive.namelist() if n.rsplit('/',1)[-1]==item['name']]
+             assert len(names)==1
+             payload=archive.read(names[0])
+             assert hashlib.sha256(payload).hexdigest()==item['sha']
+             (dest/item.get('as',item['name'])).write_bytes(payload)
+             print('Verified input',item['name'],len(payload),flush=True)
           PY
-      - name: Advance small true-chord increments with physical step regularization
-        run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
+      - name: Fit and solve all three actual Cartesian Gram equations
+        run: python 'topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: direct-five-frequency-${{ github.run_id }}
+          name: direct-cartesian-${{ github.run_id }}
           path: reports/
           retention-days: 30
