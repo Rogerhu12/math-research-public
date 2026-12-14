@@ -412,3 +412,5 @@
 - [两段反号转角交换长度后两整墙与两整帽同g，主动正负肩各有真非线性解](results/R940-opposite-signed-turns-preserve-both-entire-walls-and-give-exact-nonlinear-shoulders-on-a-thick-closed-sphere.md)。初径<9.817、全管>.995，同刻材>3.0819、像>2.4137；两真自由盘由镜面对同一张盘。交接站旧横路π而末同材弦4.35590，旧盘再求任静靶仍需>.31564。换初盘后必须同时解除这一个全局内距条件和真法管条件。[真反弯全截控制](results/R940-an-entire-controlled-section-of-the-reverse-circular-bend-with-independent-frame-and-jet-data-at-finitely-many-sites.md)及[跨静直段的负肩](results/R940-smooth-saddle-shoulders-on-a-moving-wall-including-its-straight-intervals-and-fixed-inflections.md)已给局部相容。
 
 - 已证明 [整周肩越最小腰率](results/R940-characteristic-turning-crosses-the-minimum-curvature-threshold-on-a-large-marked-stadium-and-both-sign-changes.md) 双特征足转角分离、升负率混合，J′(1.60)>.00317跨实际最小腰率<.00301。整周至两简单变号与真正肩，全同旋转靶，D<9.7、管≥1.01、材>3.06且像变；余完整正帽至极及镜盘。
+
+- [较大幅两张真初g的闭测地腰半弦极限](results/R940-the-true-initial-metrics-of-the-two-large-amplitude-spheres-exclude-a-point-three-eight-planar-waist.md)。P与原三层B分别实核初整腰K<−.20204、<−.163836；新姿只保同材腰平面、允许新姿破坏两竖镜，原对标半弦仍分别>.48116与>.49211。B初半弦1.375132，故.38续弧必须改变腰的空间形状或换材宏见证。有限1ppm而无二阶收敛的近似姿不据此直接排除。

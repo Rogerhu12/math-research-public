@@ -118,7 +118,7 @@
 
 [两段反号转角交换长度后两整墙与两整帽同g，主动正负肩各有真非线性解](results/R940-opposite-signed-turns-preserve-both-entire-walls-and-give-exact-nonlinear-shoulders-on-a-thick-closed-sphere.md)。初径<9.817、全管>.995，同刻材>3.0819、像>2.4137；两真自由盘由镜面对同一张盘。交接站旧横路π而末同材弦4.35590，旧盘再求任静靶仍需>.31564。换初盘后必须同时解除这一个全局内距条件和真法管条件。[真反弯全截控制](results/R940-an-entire-controlled-section-of-the-reverse-circular-bend-with-independent-frame-and-jet-data-at-finitely-many-sites.md)及[跨静直段的负肩](results/R940-smooth-saddle-shoulders-on-a-moving-wall-including-its-straight-intervals-and-fixed-inflections.md)已给局部相容。
 
-[另一课题原B的十六级固定靶精化](../visible-flex-larger-amplitude/results/R3530-fifteen-strict-decreases-on-the-original-b-metric.md)已在原端点及原整时窗做到 .47086–.476451 ppb；其课题材幅门是 .2D。新问题是从同一末姿在同一g上继续至半腰标距约 .38，并对新增时段重新验证管和固定输入精化。R2118的初径及腰标与B的逐标签对应、是否已有续弧阻碍，已在[共同协调问题](https://github.com/Rogerhu12/math-research-public/issues/18#issuecomment-7685350059)核询。
+[较大幅两张真初g的闭测地腰半弦极限](results/R940-the-true-initial-metrics-of-the-two-large-amplitude-spheres-exclude-a-point-three-eight-planar-waist.md)。P与原三层B分别实核初整腰K<−.20204、<−.163836；新姿只保同材腰平面、允许新姿破坏两竖镜，原对标半弦仍分别>.48116与>.49211。B初半弦1.375132，故.38续弧必须改变腰的空间形状或换材宏见证。有限1ppm而无二阶收敛的近似姿不据此直接排除。 [原B十六级的旧端点与精化](../visible-flex-larger-amplitude/results/R3530-fifteen-strict-decreases-on-the-original-b-metric.md)仍在同一固定窗内成立。
 
 [负曲区双波单胞与整带小修正](results/R940-an-exact-two-wave-cell-and-a-global-small-metric-correction-in-negative-curvature.md)可改进一次小误差，其二喷残差仍为平方根阶；全盘两侧数据和收敛迭代需另证。
 
