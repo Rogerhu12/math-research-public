@@ -21,7 +21,7 @@
 
 ## C　五姿的连续区间和整时连接
 
-[角径乘积联动整球低于76.4 ppm](results/R940-seven-simultaneous-changes-of-real-position-on-the-thick-142-link-motion.md#angular-products-and-a-verified-endpoint-change)。管≥.298749、材>.30018D且像正，76.3余一格。
+[十六区实位置整球全时75.8 ppm](results/R940-sixteen-disjoint-physical-fields-on-the-entire-thick-motion.md)。管≥.298749、材>.30018D且像正，75.75余两对。
 
 [三区双向改动后整球全时低于77 ppm](results/R940-three-disjoint-physical-patches-lower-the-uniform-price-of-the-entire-142-link-motion.md)。保管≥.298749、材>.30018D且像正，续低峰。
 
