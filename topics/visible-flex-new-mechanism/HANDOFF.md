@@ -34,7 +34,7 @@
 
 ## C exact jet extension
 
-[整帽镜序](results/R940-a-one-sign-mixed-curvature-forces-the-mirror-order-on-the-entire-positive-cap.md)排除指定扩腰极盘。 [整球径高](notes/R940-recovering-the-entire-material-clock-from-physical-parallels.md)三组真材坐标续至轴差>.301D，独立网焦>1.29、谱>60000 ppm。换交替高径高联解。
+[整帽镜序](results/R940-a-one-sign-mixed-curvature-forces-the-mirror-order-on-the-entire-positive-cap.md)排除指定扩腰极盘。 [整球外在径高](notes/R940-recovering-the-entire-material-clock-from-physical-parallels.md)平腰、交替高、离腰及无镜续幅均焦谱未过。三半转对照材幅约.302D、焦1.108、谱80130 ppm。续调整球。
 
 当前做正反双弯的全时动交口真横带、凹高芯闭补和同一材料盘。
 
@@ -44,7 +44,6 @@
 
 [凹高芯实壳绕过动交口的整初短路](results/R940-a-concave-height-profile-gives-a-thick-two-turn-sphere-and-removes-the-shortcut-at-the-changing-junction.md)。任正凹 W 不减平芯真半径。1.85/π 双弯芯两端 .55、交站3.73平顶，初径<9.786，管>.995，材>3.2117>.328D 且像>1.50；两真壁同靶，交站任初路>7.4，超过全向端价7.308。
 
-[一 ppm 近测地从横弧恢复平行架](results/R940-a-parallel-frame-price-for-a-one-ppm-image-of-a-shortest-route-with-only-a-transverse-anchor.md)。不需竖向硬宽或目标测地。短段平展切向均方根偏<.00265，端处横弧各 .05R 即可定竖向，2.5R 与 4R 两腿共付 .112R。R=.99、W=1.65 的新初横长至少需改出 6.450。
 
 ## D cap　Bour 环面的共同度量
 

@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [只用半转的整球角规范与三轨道证书](results/R940-the-entire-arclength-clock-and-the-quarter-shift-test-with-only-a-half-turn.md)。全部镜面对称均可放开。正反配准同时计不同的轨道中心，任一符号的四分之一圈凸下界只需三个轨道。
 - [双镜积分高度检验](results/R940-an-integrated-mirror-height-test-before-solving-the-positive-cap.md)。整角 Codazzi 积分和两镜同高给出肩前必要式。H≤5、短倾角 1.40 至 1.60、P′=.46 至 .49 的指定盒虽过长轴检验，仍不容单号混合项正帽。
 - [整球法速与单角原函数](results/R940-the-normal-speed-and-one-angular-primitive-determine-the-entire-rotational-metric-error-on-a-closed-sphere.md)。从 ρ,z 实物径高直接恢复全材坐标，两标量等价于整张量的精确谱窗，无曲率号限制。离腰双镜高径差共同计入材幅。
 - [整正帽的混合曲率与镜序](results/R940-a-one-sign-mixed-curvature-forces-the-mirror-order-on-the-entire-positive-cap.md)。短至长混合项单号使整扇严格正、短镜子午曲率全程大于长镜且极点严格不等。已证扩短轴整腰经正领满足此符号，排除指定极盘和七式所定镜弧的整帽精确延拓。
