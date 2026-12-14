@@ -33,11 +33,11 @@ jobs:
         run: |
           cd topics/visible-flex-new-mechanism
           script=scripts/r940_planar_waist_to_pole_joint_curvature_and_position.py
-          python "$script" 1 .45 2.15 16 5 36 > /tmp/one.out &
+          python "$script" .45 .32 1.70 23 10 44 -.4 > /tmp/one.out &
           one=$!
-          python "$script" .8 .52 2.0 18 7 36 > /tmp/two.out &
+          python "$script" .45 .32 1.70 21 11 44 .28 > /tmp/two.out &
           two=$!
-          python "$script" .95 .47 2.1 22 9 40 > /tmp/three.out &
+          python "$script" .8 .22 2.1 26 13 44 -.26 > /tmp/three.out &
           three=$!
           status=0
           wait "$one" || status=1

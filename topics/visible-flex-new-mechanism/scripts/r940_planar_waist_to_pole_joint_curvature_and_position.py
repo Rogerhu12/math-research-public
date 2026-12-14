@@ -54,23 +54,32 @@ class U:
   return self.func(a,.5/a)
 
 def seed(k,t,E,J,size):
- # f(0)=1, f''=B f. Fundamental z''=4B z with z'(0)=0.
- # Smooth the change to the constant positive tail and restore exact decay.
- width=.055; center=t/k; cut=center+.5*width
- def B(x,c):
-  q=np.clip((x-center)/width+.5,0.,1.)
-  return -k*k+(c*c+k*k)*q*q*(3-2*q)
- def integrate(c,full=False):
+ # Smooth both changes of impedance. Tune the decay of both polar modes.
+ from scipy.optimize import root
+ nmode=6 if k<.57 else 8
+ T,b0,c0=(.30,1.018,1.331) if nmode==6 else (.28,1.029,1.326)
+ width=.045;center=t/k
+ def cut(b):return center+T/b+.5*width
+ def B(x,b,c):
+  def blend(t):
+   q=np.clip(t+.5,0.,1.)
+   return q*q*(3-2*q)
+  return (-k*k+(k*k-b*b)*blend((x-center)/width)+
+          (b*b+c*c)*blend((x-cut(b))/width+.5))
+ def integrate(pair,full=False):
+  b,c=pair
   def rhs(x,y):
-   f,p,z,w,H,L=y;b=B(x,c)
-   return [p,b*f,w,4*b*z,1/f**2,np.hypot(1,p)/f**2]
-  u=solve_ivp(rhs,(0,cut),[1,0,1,0,0,0],rtol=2e-11,atol=1e-13,max_step=.003,dense_output=True)
-  f,p,z,w,H,L=u.y[:,-1]
-  if not full:return w+2*c*z
+   f,p,z,w,H,L,v,m=y;coef=B(x,b,c)
+   return [p,coef*f,w,4*coef*z,1/f**2,np.hypot(1,p)/f**2,m,nmode*nmode*coef*v]
+  u=solve_ivp(rhs,(0,cut(b)),[1,0,1,0,0,0,1,0],rtol=2e-11,atol=1e-13,max_step=.004,dense_output=True)
+  f,p,z,w,H,L,v,m=u.y[:,-1]
+  if not full:return [w+2*c*z,m+nmode*c*v]
   return u
- c=brentq(integrate,k*np.tan(2*t)*.7,k*np.tan(2*t)*1.4)
- u=integrate(c,True)
- ft,pt,zt,wt,ht,lt=u.y[:,-1]
+ sol=root(integrate,[b0,c0],tol=1.e-9)
+ assert max(abs(v) for v in integrate(sol.x))<2.e-7
+ b,c=sol.x
+ u=integrate(sol.x,True)
+ ft,pt,zt,wt,ht,lt,z2,w2=u.y[:,-1]
  C=.5*(ft+pt/c);D=ft-C
  assert min(C,D)>0
  def tail(r,Y):
@@ -79,7 +88,7 @@ def seed(k,t,E,J,size):
  cap=solve_ivp(tail,(1.,0.),[ht,lt],dense_output=True,rtol=1e-11,atol=1e-13,max_step=.005)
  H,L=cap.y[:,-1]
  r=np.linspace(0,1,9001)
- x=np.linspace(cut,0,1801)
+ x=np.linspace(cut(b),0,1801)
  hf,lf=cap.sol(r)
  w=u.sol(x)
  l=np.r_[lf,w[5,1:]]; h=np.r_[hf,w[4,1:]]
@@ -93,8 +102,8 @@ def seed(k,t,E,J,size):
  a=np.r_[v/m,w[0,1:]/np.hypot(1,w[1,1:])]
  eta=np.r_[zt*m*m,w[2,1:]*(1+w[1,1:]**2)]
  mix=np.r_[c*zt*v*v,-w[3,1:]*w[0,1:]**2/2]
- b=np.r_[np.full(len(r),c*c),B(x[1:],c)]
- n=b*a**3
+ bval=np.r_[np.full(len(r),c*c),B(x[1:],b,c)]
+ n=bval*a**3
  def f(z):return np.interp(-nodes,-l,z)[:,None]
  W=len(nodes)
  A=np.zeros((W,J+1));M=np.zeros((W,J));N=A.copy()
@@ -102,15 +111,21 @@ def seed(k,t,E,J,size):
  A[:,0]=f(a)[:,0];A[:,1]=-eps*f(a*eta)[:,0]
  N[:,0]=f(n)[:,0];N[:,1]=eps*f(n*eta)[:,0]
  M[:,0]=eps*f(mix)[:,0]
+ eta2=np.r_[z2*m*m*r**(nmode-2),w[6,1:]*(1+w[1,1:]**2)]
+ mix2=np.r_[c*z2*v*v*r**(nmode-2),-w[7,1:]*w[0,1:]**2/nmode]
+ j=nmode//2
+ A[:,j]=-eps*ratio*f(a*eta2)[:,0]
+ N[:,j]=eps*ratio*f(n*eta2)[:,0]
+ M[:,j-1]=eps*ratio*f(mix2)[:,0]
  beta=np.arccos(np.clip(-f(d),-1,1))
- report('SEED',k=k,t=t,c=c,H=H*size,L=L*size,waist=lt*size,mesh=E,modes=J)
+ report('SEED',k=k,t=t,c=c,b=b,mode=nmode,ratio=ratio,H=H*size,L=L*size,waist=lt*size,mesh=E,modes=J)
  return [f(P)*size,-f(d),f(a*n)/size**2,A/size,N/size,M/size,
          beta,f(P)*size,f(h)*size,beta,f(P)*size,f(h)*size,
          -np.diff(nodes[::2])[:,None]*size]
 
 class Grid:
  def __init__(self,k,t,E,J,scale0):
-  self.E=E;self.J=J;self.W=2*E+1
+  self.j=3 if k<.57 else 4;self.E=E;self.J=J;self.W=2*E+1
   parts=seed(k,t,E,J,scale0)
   self.shapes=[v.shape for v in parts]
   self.x0=np.concatenate([v.ravel() for v in parts])
@@ -153,7 +168,15 @@ class Grid:
   flow('d',d,-K*P,5.)
   flow('Pa',a*P.rep(J+1),n*d.rep(J+1)-(m*self.freq).right(self.cut.T),3.)
   flow('M',m*(P*P).rep(J),n.right(self.cut)*self.freq*P.rep(J),1.6)
-  add('det',A*F-M*M-K.rep(N),4/np.sqrt(N))
+  # Project Gauss on resolved cosines. Retain a weaker monitor on all angles.
+  errdet=A*F-M*M-K.rep(N)
+  weights=np.ones((N,1))/(N-1)
+  weights[[0,-1]]*=.5
+  add('low',errdet.right(C.T*weights),4.)
+  add('det',errdet,.18/np.sqrt(N))
+  if target<=1.31:
+   test=np.zeros((J+1,1));test[1,0]=-ratio;test[self.j,0]=1.
+   add('harmonic',a.row(-1).right(test),.4)
   for j,b,X,Z in [(0,bs,xs,zs),(N-1,bl,xl,zl)]:
    flow('angle',b,n.right(C[:,j:j+1]),2.)
    flow('x',X,b.cos(),2.)
@@ -193,6 +216,7 @@ class Grid:
   add('radius',(-P).pos(),4.)
   add('smoothK',K.left(self.D),reg)
   add('smoothN',n.left(self.D),reg*.6)
+  add('positivity',(-K*self.sign).pos(),.12)
   add('smooth',dl-self.mesh,reg)
   vec=np.concatenate([e.v.ravel() for e in err])
   mat=sp.vstack([e.J for e in err],format='csc') if grad else None
@@ -204,9 +228,9 @@ def run(g,steps):
  # Damped Gauss-Newton in a sparse, row-scaled least squares problem.
  x=g.x0
  mu=.002
- targets=[.085,.32,.65,1,1.4,1.8,2.15,2.5,2.78,3.01]
+ targets=[.085,.22,.4,.6,.8,1,1.15,1.30,1.45,1.6,1.75,1.9,2.1,2.3,2.5,2.7,2.9,3.01]
  for target in targets:
-  reg=.002 if target<2.9 else .0007
+  reg=.003 if target<2.9 else .0007
   accepted=0
   for i in range(steps):
    vec,A,obs=g.fn(x,target,True,reg)
@@ -247,6 +271,6 @@ def run(g,steps):
  return x
 
 if __name__=='__main__':
- k,t,size,E,J,steps=map(float,sys.argv[1:])
+ k,t,size,E,J,steps,ratio=map(float,sys.argv[1:])
  g=Grid(k,t,int(E),int(J),size)
  run(g,int(steps))
