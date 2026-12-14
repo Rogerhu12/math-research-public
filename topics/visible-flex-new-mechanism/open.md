@@ -7,7 +7,7 @@
 
 ## A root　完整闭球与固定度量运动
 
-[连续族计算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 第9同一g静态以精确轴基、44角频与径向精化降到.007534 ppm，固定输入序列为.6964→.06538→.007534；幅.0299847、四标.05994，宏幅、真换像与全时仍缺。下一层加密x≈.384。三参数支幅.04为51.23 ppm；单负曲带系数支幅.03精确Gauss表示为4.06 ppm，72频延拓在跑。整族严证基准见D节。
+[固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同一g静态实际误差.6964→.06538→.007534 ppm，幅.0299847、四标.05994；48频在精化。真宏幅、换像与全时仍缺。三参数支从幅.04以56频及精确Gauss72频两种表示继续；单负曲带系数72频支另跑。整族严证基准见D节。
 
 [均面积142段全管](results/R940-all-142-pieces-have-area-growth-below-five-and-a-half-ppm-and-the-normalized-tube-exceeds-029877217.md) 已保全时真面积、reach>.29877217与同终双位移，但仍缺全谱1 ppm及冻结精化。其余早期共同度量与改形试算见[原位记录](notes/2026-12-14-0147-open-numerical-continuations.md)及[本次收拢条目](notes/2026-12-14-open-before-the-frozen-seventh-and-new-ninth-inputs.md)。
 

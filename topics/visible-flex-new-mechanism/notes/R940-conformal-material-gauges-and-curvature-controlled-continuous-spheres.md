@@ -494,3 +494,5 @@ There were 23 accepted steps, 2364.835 seconds total and 9944 MiB peak memory. T
 | artifact 16728345859 ZIP | 7bd8425bb219f301753d859c7529557fafd8adc79cc28146aff84193bc5acd49 |
 
 The next run keeps this exact input and restores this verified state. It adds knots only at the remaining radial peaks, extends through frequency 48, and checks on a different angular/radial grid. Separate work continues on actual large motion and whole-time geometry.
+
+Further fixed-input refinements and the larger-amplitude continuation are recorded in [the continuation note](./R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md).

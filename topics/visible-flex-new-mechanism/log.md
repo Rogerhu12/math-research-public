@@ -195,3 +195,5 @@
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_a_second_spatial_level_for_all_sixteen_quartic_time_intervals.py` 以原十七姿和第一层插姿为基准，在十六整段上累加空间 80 角段的联合主率与度量修正。
 
 - 2026-12-14 08:14:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。登记49239122463的79目标样本84.246，从该位置加密并使用各向法窗，首时单独加标记与半径约束。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+
+- 2026-12-14 08:14:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 [固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同一g静态实际误差.6964→.06538→.007534 ppm，幅.0299847、四标.05994；48频在精化。真宏幅、换像与全时仍缺。三参数支从幅.04以56频及精确Gauss72频两种表示继续；单负曲带系数72频支另跑。整族严证基准见D节。
