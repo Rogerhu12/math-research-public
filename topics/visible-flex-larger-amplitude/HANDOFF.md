@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 8dc9dbde26c7d60d4cc669bdc0a429fe11fc3d5d
+Latest README comparison: 2f277f5892a27e84ff789c547606f32fe3f9bdcf
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: 8dc9dbde26c7d60d4cc669bdc0a429fe11fc3d5d
 
 ## 最近结论
 
-[R3517](results/R3517-reduced-degree-sampling-for-a-bernstein-polynomial.md) Bernstein 控制给出降次数余弦采样界；32 次时间 Gram 可用 22 次主体加显式尾项，同一映射不增物理层。
+[R3433](results/R3433-a-displacement-supported-on-the-shoulder-of-piece-9.md) 第9肩部新实际位移场全空间时间<.875010 ppb，直接材料见证>.84454274316318，完整几何和旧准确弧保留。

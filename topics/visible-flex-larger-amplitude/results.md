@@ -371,3 +371,5 @@
 - [R3497](results/R3497-exact-sampling-on-a-rational-phase-grid.md) 把最优奇倍采样常数推广到正有理钟分母和单调相位，含实际相位节点误差；可直接用于既有固定参考的全程Gram证书。
 
 - [R3517](results/R3517-reduced-degree-sampling-for-a-bernstein-polynomial.md) Bernstein 控制给出降次数余弦采样界；32 次时间 Gram 可用 22 次主体加显式尾项，同一映射不增物理层。
+
+- [R3433](results/R3433-a-displacement-supported-on-the-shoulder-of-piece-9.md) 第9肩部新实际位移场全空间时间<.875010 ppb，直接材料见证>.84454274316318，完整几何和旧准确弧保留。
