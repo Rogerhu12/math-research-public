@@ -10,15 +10,17 @@
 
 **统一缺口。** 须固定秩≥2有理曲线或固定有限族，在无穷不同p有整个通常Sha[p∞]有限。E225原c_p及v(c_p)=整Sha长度已定，仍缺无穷c_p≠0。
 
-**原乘积与高度。** R3698、4420保真W_q与whole usual判据；R4595有号角和log高度≤(1/2+o(1))logn，全坏迫分母≥(1/2−o(1))logn。R4599全r≤X剪枝、11损失o(X)，全坏迫logD≥(2−3/k−o(1))logn，现上界仍n^{1+o(1)}。R4448极消去及R4452 Lucas差仍须付原约分高度。R4603真prime m同时保两q读数；R4607正密度外r可全深整乘子1消去。R4611原r²单壳无大小限制消r，外乘子a_r²−r的素因子≤2√(r/3)，总11损失可精确补回。R4615以实际私位给任意固定Hecke盒全部系数的整可逆估值阵，同一个m兼容两q。R4619原下标有固定次数整归一的全谱收缩，完整外素估值列强趋零；逐位界不代替全部外位高度和，固定盒密度不冒充增长盒一致界。
+**原乘积与全部外高度。** R3698、4420保真W_q与whole usual判据。R4595原角和log高度≤(1/2+o(1))logn，全坏迫分母≥(1/2−o(1))logn；R4599全r≤X剪枝后迫logD≥(2−3/k−o(1))logn，原上界仍n^{1+o(1)}。R4448、4452仍须付极消去/Lucas差的约分高度。R4603同一prime m保两q读数；R4607、4611分别给整乘子1的正密度删除及无大小限制的真r²删除。R4615实际私位整可逆阵恢复任意固定Hecke盒全部系数。R4623正密度Z[1/3]收缩不损任何好marked位，保全部奇水平的真f₀投影，原整最高壳仍付完整高度。
 
-**实际整周期。** R3642原第二负权比估值<4可排usual正余秩。R3782真六周期|P₁/P₀|²=(H₂L₀/(H₁L₂))³密度一满秩，原坏处仍迫估值≥12。R3786 T₁₀₀单位。R3810 clean时两真CM最小向量必同余，饱和基v₁,(v₂−v₁)/p，T₂₁₀、T₂₂₀均单位；每个原物理旗向T₁₀₁、T₁₁₀∈p²，T₁₁₂、T₁₂₁、T₁₂₂∈p，另三格特征零恒零，故P₀∈p²、P₁∈p⁵。仍缺原指定处的超额估值上界。
+R4627对每个固定原marked行，取有限真整数权使Σc_m a_m(f₀)=3^h≈Y²、h(∏V_q(m)^c_m)≤C_(V,M)3^h。全外位先合并再估计，取整与m=1校正只损o(Y²)。归一后每个固定外位趋零、总高度有界，剩余质量在s≈Y；常数仍依固定标记层。当前须控制临界尺度或层依赖，不能把除3^h后的有界量冒称原整数有界高度。
 
-**原Artin高位。** R4456普通余切O/(p^d)，d=v_p(log(u′/u″)/(p√−3))；clean即d=0，两q的min d=o(p/logp)未证无穷clean。R4460付两普通支交点的真Tor损失。R3794原H=fηV_pW、K=V_pfηW满足UH=−pK、UK=H，clean主块四维。R3798原循环参考比精确含p⁻¹；参考格恰3个非单位Smith因子，指数未界。R3802以实际整Hecke元素传送全部原旧测试，完整旧型的≫√p饱和方向尚未给原四维块高位。
+**实际整周期。** R3642原第二负权比估值<4可排usual正余秩。R3782真六周期|P₁/P₀|²=(H₂L₀/(H₁L₂))³密度一满秩，坏处仍迫估值≥12。R3786 T₁₀₀单位。R3810 clean时两真CM最小向量必同余，饱和基v₁,(v₂−v₁)/p，T₂₁₀、T₂₂₀均单位；每个指定旗向T₁₀₁、T₁₁₀∈p²，T₁₁₂、T₁₂₁、T₁₂₂∈p，另三格恒零，P₀∈p²、P₁∈p⁵。仍缺指定原位超额估值上界。
 
-R4468两CM端在原End壳上先后消去边界及旧w，clean时原Ξ=a_p(h)w^p=0。R3806实际整序T=A[U]/(U²+p)，A秩二、T/p=k[x,y]/(x²,y²)，H#、K#的全部content相同；已知eK#∈pS、eH#∈pUS，勿再追已零首位。R4472原eH#/p的全部p倍条带零，good-index恰为固定H_dR对偶残数与实际结晶修正c_n配对；须保W₂邻域的−pb/d平移，共同CM截面三重零不能替代独立端点。现追该实际首允许数字及原H₂比较。R4464原Eisenstein导数给e_GZ′=pℒ_Ge_GK、v_p(ℒ_G−1)>1/2；固定算术除子级数保外素对数，但逐线单位未给整序自同构。
+**原Artin高位。** R4456普通余切O/(p^d)，d=v_p(log(u′/u″)/(p√−3))；clean即d=0，两q的min d=o(p/logp)未证无穷clean。R4460付两普通支交点的真Tor损失。R3794原H,K满足UH=−pK、UK=H，clean主块四维；R3798原循环参考比含精确p⁻¹，格恰3个非单位Smith因子，指数未界。R3802真实整Hecke转移保所有原旧测试。R4468两CM端消去原Ξ，R3806给T=A[U]/(U²+p)，A秩二、T/p双重双数，H#与K#全部content相同，eK#∈pS、eH#∈pUS。勿再追已零首位。
 
-**原全局类。** R3746的2t+lenF=vdetA、R3754四交数在指定BK格；R3774全局p²可除及R3778两mixed高类首除全零已闭。R4444条件下两Hida差满秩未传原mean，R4412无条件十一列仍在。固定曲线、野层及一动机的其余入口见下文和完整索引。R3317、3321 对每个良素导子都取 $M_q$ 为 $q-1$ 去固定坏集，$J_q=M_q/\gcd(M_q,H_q)$。[惰性导子律](notes/2026-12-13-an-exact-law-for-the-untrimmed-tame-symbol-at-inert-conductors-and-an-identity-between-its-densities-and-those-at-fully-split-conductors.md) $\Pr(p^k\mid J_q)=(1+p^{-2})(1-p^{-5})^{-1}p^{-t_p-k}$，$t_p$ 为整个通常长度。已知 $J_q/\mathrm{rad}(J_q)$ 极限分布的支撑由且仅由有限主部素数生成。须证明该支撑不能有限生成。R3776、3780 表明，拟统一 $c_p$ 的定标一动机须包含原有理点的两个方向；有限列 Steinberg 辅助商及环类域上的除点均不能代替。
+R4472原eH#/p全部p倍条带零，good-index由固定H_dR残数配对实际结晶修正给出，须保−pb/d同源平移。R4476现有原完整范数式eH#=U zι(σz)L，M、S均整自由且L为单位生成元；A取x²=Δ时，首允许商的最大剩余数字恰(Δ/p)Norm(a₁)+Norm(b₀)，另有b₀σa₁=a₁σb₀。须控制这两个真toric坐标与Δ；未证其非零。R3814两q共同的小split Tℓ（ℓ≤(logp)^(2+ε)）生成clean A，vdisc A≪p²loglogp/logp；真实全部p位Artin同余范数权ρ<(1−δ)e^(−3/7)<2/3，且至少一个全局实次数无界。整序判别式上界不代替原向量指数。R4464原导数给e_GZ′=pℒ_Ge_GK、v_p(ℒ_G−1)>1/2，逐线单位仍非整序自同构。
+
+**原全局类。** R3746、3754在指定BK格的长度/交数公式仍有效；R3774全局p²可除与R3778两mixed高类首除全零已闭。R4444条件下Hida差满秩未传原mean，R4412无条件十一列仍在。其余固定曲线、野层及一动机入口见下文和完整索引。R3317、3321 对每个良素导子都取 $M_q$ 为 $q-1$ 去固定坏集，$J_q=M_q/\gcd(M_q,H_q)$。[惰性导子律](notes/2026-12-13-an-exact-law-for-the-untrimmed-tame-symbol-at-inert-conductors-and-an-identity-between-its-densities-and-those-at-fully-split-conductors.md) $\Pr(p^k\mid J_q)=(1+p^{-2})(1-p^{-5})^{-1}p^{-t_p-k}$，$t_p$ 为整个通常长度。已知 $J_q/\mathrm{rad}(J_q)$ 极限分布的支撑由且仅由有限主部素数生成。须证明该支撑不能有限生成。R3776、3780 表明，拟统一 $c_p$ 的定标一动机须包含原有理点的两个方向；有限列 Steinberg 辅助商及环类域上的除点均不能代替。
 
 R3301、3305、3309、3313 的[固定半阿贝尔行列式](notes/2026-12-13-the-complete-prime-conductor-second-symbol-is-one-fixed-semiabelian-frobenius-determinant-times-the-same-local-scalar-without-any-reduction-group-exclusions.md)直接以原曲线计算：任意良素数 $q$，每个大素数幂 $p^a\mid q-1$，原二阶模符号整数 $H_q(g)=\sum_j\binom j2 F(g^j/q)$ 满足
 $$
