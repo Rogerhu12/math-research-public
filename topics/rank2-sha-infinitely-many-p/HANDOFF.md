@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：5aac80ad26d682f1da2bd89be6bbb52a1a39bf9d
+最近读过的提交：1603d2b9549e3bacadf05c730b8a18fb45537e87
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -38,10 +38,6 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 ## 新增数学结论
 
-### R3682：A crossed Coates–Wiles derivative bounds the entire original residual Selmer group by the pure weight-p value at every large inert prime
-
-原真twisted unit格上先取纯CW_p并共轭张量系数：D(u⊗a v⁻¹)=ā δ_p(u)。Cartier逐单位给δ_p≡δ₁^p，Υ共轭线性，故DΥ与原本原Kummer商模p相同；其角色ψ_p^p/ψ̄_p在全驯群严格1。原Robert单位在tame投影前精确读L_M(ψ̄^p,p)，固定平滑因子是单位。Jaswal/Kataoka–Sano整行列式给2+dim_Fp Sha(F_q/Q)[p]≤v_p((M/Ω)^p L_M(ψ̄^p,p))<∞；≤3由p-parity和CT偶性推出整个usual p-primary为0。只比较首层，不宣称无穷低估值。[完整证明](results/R3682-a-crossed-coates-wiles-derivative-bounds-the-entire-original-residual-selmer-group-by-the-pure-weight-p-value-at-every-large-inert-prime.md)。
-
 ### R3678：The original mixed Fermat digit on the elliptic subgroup of the universal vector extension and the first three coefficients of the inverse Rubin angle
 
 原universal vector extension有真椭圆子群ker(v^p−S/C)，由P↦(Fr P,S(P)/C)给出，全部固定旧挠点规范提升位于其中。三原polar截面限制后等于同一逆标记椭圆函数Jα的导数；h_j=[T^{p−1+j(p²−1)}]Jα满足h₀η=Cη00、h₀ν=h₁ν=0及b²h₂ν=2Cη00 A modp。Bockstein保真刚化系数、全tame Fourier/CRT读原逆Rubin角，故h₀ν∈p²；原usual无限还迫h₂ν=0且h₀ν/p²+h₁ν/p=0 modp。首槽正是R3682纯权p值，未证无穷小估值。[完整证明](results/R3678-the-original-mixed-fermat-digit-on-the-elliptic-subgroup-of-the-universal-vector-extension-and-the-first-three-coefficients-of-the-inverse-rubin-angle.md)。
@@ -53,3 +49,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R4179：A single hypergeometric convolution of the unprojected norm correspondences reads both original Fermat first digits
 
 在p=6N−1，原两曲线数位恰−2[u^N]K(u)Σa_{3j+1}(F_q,p)u^j÷[u^N]K(u)Σ(3j+1)a_{3j+1}(f₀)u^j，分母单位。K为固定E(u)^−3·ux′/x乘Σ(−1)^d(1/3)_d(1/6)_d x^d/(1/2)_d²，J=1/x=−(v+729/v+54)/108。G商、b=−C/(a²X²)、真留数给精确矩递推；S、W直接使H和ω同变，故τ不变且独立强迫τ(1)单位。仅需∞处未投影原norm m≡1 mod3、m≤(p+3)/2，所有投影系数不再随p变；原卷积非零仍待证明。[完整证明](results/R4179-a-single-hypergeometric-convolution-of-the-unprojected-norm-correspondences-reads-both-original-fermat-first-digits.md)。
+
+### R4380：The actual signed axis is the entire finite Bloch–Kato line and the original Rankin row measures the whole specialized Selmer group
+
+对全部1≤k≤p，Cayley u=(1+√−3S)/(1−√−3S)给Zp[[S]]上真自对偶原CM族；局部H¹是对称双曲平面，BKO实际signed整直和即两条唯一零轴。固定rankzeroη及Kato/Flach在各负权选出原Kummer轴，故原signed线与该高特化的整个BK finite格相等。最小全Selmer复形给同一整方阵A_q(S)，coker A_q(s_k)=完整B_{ν,k}对偶、长度=vR_q(ρ^-k)，含零值/可除情形；S=0为原whole usual Selmer。平方log非零等价k=1群=(Z/p)²；仍缺独立长度上界。[完整证明](results/R4380-the-actual-signed-axis-is-the-entire-finite-bloch-kato-line-and-the-original-rankin-row-measures-the-whole-specialized-selmer-group.md)。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4380（The actual signed axis is the entire finite Bloch–Kato line and the original Rankin row measures the whole specialized Selmer group）**。对全部1≤k≤p，Cayley u=(1+√−3S)/(1−√−3S)给Zp[[S]]上真自对偶原CM族；局部H¹是对称双曲平面，BKO实际signed整直和即两条唯一零轴。固定rankzeroη及Kato/Flach在各负权选出原Kummer轴，故原signed线与该高特化的整个BK finite格相等。最小全Selmer复形给同一整方阵A_q(S)，coker A_q(s_k)=完整B_{ν,k}对偶、长度=vR_q(ρ^-k)，含零值/可除情形；S=0为原whole usual Selmer。平方log非零等价k=1群=(Z/p)²；仍缺独立长度上界。[完整证明](results/R4380-the-actual-signed-axis-is-the-entire-finite-bloch-kato-line-and-the-original-rankin-row-measures-the-whole-specialized-selmer-group.md)。
+
 - **R4179（A single hypergeometric convolution of the unprojected norm correspondences reads both original Fermat first digits）**。在p=6N−1，原两曲线数位恰−2[u^N]K(u)Σa_{3j+1}(F_q,p)u^j÷[u^N]K(u)Σ(3j+1)a_{3j+1}(f₀)u^j，分母单位。K为固定E(u)^−3·ux′/x乘Σ(−1)^d(1/3)_d(1/6)_d x^d/(1/2)_d²，J=1/x=−(v+729/v+54)/108。G商、b=−C/(a²X²)、真留数给精确矩递推；S、W直接使H和ω同变，故τ不变且独立强迫τ(1)单位。仅需∞处未投影原norm m≡1 mod3、m≤(p+3)/2，所有投影系数不再随p变；原卷积非零仍待证明。[完整证明](results/R4179-a-single-hypergeometric-convolution-of-the-unprojected-norm-correspondences-reads-both-original-fermat-first-digits.md)。
 
 - **R4175（One fixed rational linear functional reads both moving Fermat digits via the holomorphic line of a weight-three CM motive）**。固定12维商V的整个SS取值方向为一个有理λ的归约，λ(1)=1，τ_p(x)=τ_p(1)λ̄(x)，且τ_p(1)每个大惰p单位。level12的固定weight3 CM t=η(2z)³η(6z)³、Bol deRham及3处斜自伴对应先给holomorphic线实现；另独立由order18正规化群G的整平均证明：L(3C)^G=<1,J>，L L(C)不变量=<2+9J>，所以V^G维1、λ(J)=−2/9。两原U/p=−λ([R_q,p])/λ([DH])；原两个输入向量仍随p变。[完整证明](results/R4175-one-fixed-rational-linear-functional-reads-both-moving-fermat-digits-via-the-holomorphic-line-of-a-weight-three-cm-motive.md)。
