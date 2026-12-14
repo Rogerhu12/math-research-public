@@ -415,3 +415,5 @@
 
 - 2026-12-14 07:21:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [累计实改低于95 ppm](results/R940-a-free-initial-vertex-and-123-compact-terms-lower-the-whole-sphere-motion-below-95-ppm.md)。同一中靶保全142段，放开初姿共123项，真峰94.371至95。管≥.2986651，材>.30008D兼像正。 续逐姿真梯度迭代。
 - 2026-12-14 07:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 B。 [真实初帽面积与整片标距](results/R940-the-entire-marked-rear-geodesic-and-the-area-select-a-physical-initial-spindle-cap.md)，原生49234053964；C独核半球收缩、凸投影及两端子弧。
+
+- 2026-12-14 07:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 B。[原真实初帽整纬的单周位移与L¹缺口](results/R940-a-round-material-latitude-on-the-full-parabolic-cap-has-a-strict-integral-metric-cost-at-positive-thickness.md)，D独核低正则椭圆、整纬延拓及L¹小行列紧性。

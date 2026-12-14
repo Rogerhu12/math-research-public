@@ -468,3 +468,5 @@
 [原B整张双帽与任意腰点对](results/R940-a-single-short-map-prices-every-waist-pair-and-the-entire-interior-of-both-original-B-caps.md)。验证同一显式1-Lip整球映射；两盘任一对径材点即使跨另一盘，距离也>3.30768562，各盘面积>6.96511。把任一盘该距定在3.18时，与原B共同靶误差>.0393472。
 - [整张面积形式、两曲率荷及真内距](results/R940-a-large-thick-moving-sphere-keeps-its-complete-area-form-both-gaussian-masses-and-one-global-distance.md)同一宏厚闭球全时等面积12.157、等标距2.228、总负部20；初D<2.002、管>.201、同末材>.63782且像>.004。单余盘现缺面积保持下的两向剪切。 [前驱双校准](results/R940-a-thick-large-moving-sphere-keeps-its-marked-intrinsic-distance-and-total-negative-curvature-exactly-constant.md)。
 - [Complete raw initial cap, area root and a two-variable intrinsic distance window](results/R940-the-entire-marked-rear-geodesic-and-the-area-select-a-physical-initial-spindle-cap.md)。
+
+- [A strict integrated cost for the physical raw positive latitude, including degenerating charts](results/R940-a-round-material-latitude-on-the-full-parabolic-cap-has-a-strict-integral-metric-cost-at-positive-thickness.md)。
