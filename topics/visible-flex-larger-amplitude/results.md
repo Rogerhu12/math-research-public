@@ -369,3 +369,5 @@
 - [R3493](results/R3493-exact-sampling-factor-for-an-odd-multiple-of-the-trigonometric-degree.md) 证明奇整数倍等距相位网的最优三角多项式放大常数，并推广到固定参考Gram谱范数；16次位置桥的80格时间因子<1.21115。
 
 - [R3497](results/R3497-exact-sampling-on-a-rational-phase-grid.md) 把最优奇倍采样常数推广到正有理钟分母和单调相位，含实际相位节点误差；可直接用于既有固定参考的全程Gram证书。
+
+- [R3517](results/R3517-reduced-degree-sampling-for-a-bernstein-polynomial.md) Bernstein 控制给出降次数余弦采样界；32 次时间 Gram 可用 22 次主体加显式尾项，同一映射不增物理层。

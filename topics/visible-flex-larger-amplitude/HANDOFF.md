@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 4f40056c0f1ba673bbf4f2e738ce0a3aa011c197
+Latest README comparison: 8dc9dbde26c7d60d4cc669bdc0a429fe11fc3d5d
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: 4f40056c0f1ba673bbf4f2e738ce0a3aa011c197
 
 ## 最近结论
 
-[R3497](results/R3497-exact-sampling-on-a-rational-phase-grid.md) 把最优奇倍采样常数推广到正有理钟分母和单调相位，含实际相位节点误差；可直接用于既有固定参考的全程Gram证书。
+[R3517](results/R3517-reduced-degree-sampling-for-a-bernstein-polynomial.md) Bernstein 控制给出降次数余弦采样界；32 次时间 Gram 可用 22 次主体加显式尾项，同一映射不增物理层。
