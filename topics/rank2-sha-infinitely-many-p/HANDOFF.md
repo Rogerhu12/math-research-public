@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：1ba6acfc1361779514a8e1023b0b9d2116140635
+最近读过的提交：04cad0542a4870db172cf6dff773f875e94a72f1
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -43,10 +43,6 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 
 ## 新增数学结论
 
-### R3868 — Full integral rank of the genuine rank-zero deck matrices and the exact location of every antidiagonal commutator
-
-原秩零除点矩阵全阶整可逆，反对角限制把全部交换子相位留在秩零因子，原商上相位严格消失。[完整证明](results/R3868-full-integral-rank-of-the-genuine-rank-zero-deck-matrices-and-the-exact-location-of-every-antidiagonal-commutator.md)。
-
 ### R3903 — A fourth Euler primitive of the untranslated source with its exact usual-primary denominator primes and an entire correction
 
 同一未平移源的四阶 Euler 原函数有仅差整函数的显式 Hurwitz 代表，导数分母准确检测原普通中央阶。[完整证明](results/R3903-a-fourth-euler-primitive-of-the-untranslated-source-with-its-exact-usual-primary-denominator-primes-and-an-entire-correction.md)。
@@ -54,3 +50,7 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 ### R3907 — A radius-one sum of short genuine Frobenius traces with the exact polynomial denominator exponent of the original central orders
 
 短真实 Frobenius 迹之和给半径一的普通级数，其共同分母的多项式增长指数准确等于全部成功普通中央阶的缺额和。[完整证明](results/R3907-a-radius-one-sum-of-short-genuine-frobenius-traces-with-the-exact-polynomial-denominator-exponent-of-the-original-central-orders.md)。
+
+### R3466 — The whole original second symbol on square-root-sized cusps and a short-relation integral matrix with its exact two nontrivial Smith factors
+
+完整原二阶符号由平方根大小尖点与短乘法关系表示，得到行列式为 n² 且末二个 Smith 因子精确为 gcd(n,2H_q) 和其商的整矩阵。[完整证明](results/R3466-the-whole-original-second-symbol-on-square-root-sized-cusps-and-a-short-relation-integral-matrix-with-its-exact-two-nontrivial-smith-factors.md)。
