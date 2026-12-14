@@ -256,3 +256,4 @@
 - 2026-12-14 B. Native 49218386804 certified the entire positive polar meridian prefix and remaining tail. [Cap displacement and rigid-patch threshold](results/R940-forcing-a-macroscopic-change-inside-both-positive-curvature-caps-of-the-original-B-sphere.md).
 
 - 2026-12-14 05:22:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 接 7d10aa45 十七姿及末层实物，测新整时投影的全二喷与旧中姿靶。
+- B. Same stored complete B candidates tested under actual re-registration and all sampled opposite center pairs, with doubled-meridian rates on the frozen original. [Runs and measurements](notes/R940-complete-B-caps-with-a-space-waist-a-released-metric-and-two-movable-diameter-marks.md).
