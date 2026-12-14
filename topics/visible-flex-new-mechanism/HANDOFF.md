@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：71244546da8c0d04716eaa853c518694f6050aa9。
+最近已读公开根与本题 README 的提交：9c2fb64890ebe1ebe660ce680b4c613c10dbc54d。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -27,6 +27,8 @@ B [整帽与全局缺口](GAPS.md)。全纬实盘>44.8%，余一盘须同g。
 [六整短段共靶全材1 ppm](results/R940-six-true-moving-intervals-at-all-five-spheres-share-one-ppm-and-the-entire-tube.md)。原十六层五姿各自仿射段（中央两支）|s|≤1/2同时管≥.298654，末段非中每时材>.89644773兼像正，尚缺跨段与冻结精化。[五姿不等速单四次](results/R940-a-single-quartic-for-unequal-end-speeds-on-every-corrected-waist-and-the-same-metric.md)。零至末三次不行。[五姿之间整腰开领](results/R940-a-tenth-diameter-normal-tube-on-a-common-collar-joining-all-six-actual-intervals-at-one-ppm.md)。同g<1 ppm及整法管.298653，余两盘待闭。[整十六段实靶360 ppm](results/R940-a-single-explicit-central-metric-on-the-entire-corrected-motion-of-embedded-spheres.md)。同一五档实改运动全域对原中央第一式误<360 ppm。[整十六段主率与真管](results/R940-both-principal-curvatures-and-the-whole-tube-throughout-the-corrected-quartic-sphere-motion.md)。同一五档实改闭球全时管≥.298>.0997723D，末段去心1/1024材>.30012268D兼像正。余16格须修焦，尚缺.1D及1 ppm。
 
 ## D cap　整闭球实位移
+
+[保面积重标的镜网锐价](results/R940-an-exact-area-form-and-the-sharp-transverse-mirror-comparison-by-material-Hamiltonian-flows.md)。同总面积后三镜网全谱下确界为 max(A/B−1)，恒弧时可取零。四十区间支整球同面积元且镜网<110 ppm，管>.100026D、材>.30018D。 续保弧等面积和内域剪切。
 
 [镜网全张量精确校准](results/R940-matching-the-exact-full-tensor-on-the-three-closed-mirrors-by-physical-calibration-and-material-maps.md)。三轴实伸缩对数<33.2 ppm，全时镜弧严格等长，管>.10002D、材>.30015D且像正。C²改标后同一光滑度量在三镜整网全切面精确，过1 ppm的统一开领宽度未知。 续[整盘双坐标、极点与保镜网面积导数](scripts/r940_full_material_update_after_matching_all_physical_mirror_lengths_with_a_polar_chart_change.py)及[整面积实价](scripts/r940_true_area_with_calibrated_mirror_arcs_by_uniform_bivariate_analytic_quadrature.py)与[保镜点四标定](scripts/r940_orthogonal_mirror_factors_in_the_physical_area_adjustment_after_three_axis_calibration.py)。
 

@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [保面积重标的镜网锐价](results/R940-an-exact-area-form-and-the-sharp-transverse-mirror-comparison-by-material-Hamiltonian-flows.md)。同总面积后三镜网全谱下确界为 max(A/B−1)，恒弧时可取零。四十区间支整球同面积元且镜网<110 ppm，管>.100026D、材>.30018D。
 - [整十六段主率与真管](results/R940-both-principal-curvatures-and-the-whole-tube-throughout-the-corrected-quartic-sphere-motion.md)。同一五档实改闭球全时管≥.298>.0997723D，末段去心1/1024材>.30012268D兼像正。余16格须修焦，尚缺.1D及1 ppm。
 - [五姿之间整腰开领](results/R940-a-tenth-diameter-normal-tube-on-a-common-collar-joining-all-six-actual-intervals-at-one-ppm.md)。同g<1 ppm及整法管.298653，余两盘待闭。
 - [五姿不等速单四次](results/R940-a-single-quartic-for-unequal-end-speeds-on-every-corrected-waist-and-the-same-metric.md)。任两姿间同一g整腰开领<1 ppm，零至末三次不行。
