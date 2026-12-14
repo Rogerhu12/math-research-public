@@ -1,8 +1,8 @@
-name: Choose two compact position bases at the other peak 55 and certify the resulting support
+name: Choose two compact position bases at the other peak 97 and certify the resulting support
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_a_local_two_direction_physical_fit_on_the_other_forty_span_contact_at_angle_55.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_a_local_two_direction_physical_fit_on_the_other_forty_span_contact_at_angle_97.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -57,7 +57,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_a_local_two_direction_physical_fit_on_the_other_forty_span_contact_at_angle_55.py
+            /topics/visible-flex-new-mechanism/scripts/r940_a_local_two_direction_physical_fit_on_the_other_forty_span_contact_at_angle_97.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -221,12 +221,12 @@ jobs:
       - name: Check every physical cell altered by the derivative field
         run: |
           export PYTHONPATH=$PWD/projection/topics/visible-flex-new-mechanism/scripts:$PWD/topics/visible-flex-new-mechanism/scripts
-          program=active/topics/visible-flex-new-mechanism/scripts/r940_a_local_two_direction_physical_fit_on_the_other_forty_span_contact_at_angle_55.py
+          program=active/topics/visible-flex-new-mechanism/scripts/r940_a_local_two_direction_physical_fit_on_the_other_forty_span_contact_at_angle_97.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           python "$program" "support/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" "support/$parameters" "affine/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" lifted-pressure.npz
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: two-bases-55
+          name: two-bases-97
           path: |
             support.json
             chosen.json
