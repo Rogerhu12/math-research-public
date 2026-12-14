@@ -1,8 +1,8 @@
-name: Sort and lift the actual physical time nodes to the five actual one ppm centers
+name: Fit the physical interiors at two pairs of actual one ppm endpoints
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_the_same_material_quarter_nodes_at_the_sixteen_level_endpoints_from_the_thirteen_level_history.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_prescribed_sixteen_level_angular_changes_and_the_full_interior_pressure_on_two_gaps.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -35,7 +35,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_the_same_material_quarter_nodes_at_the_sixteen_level_endpoints_from_the_thirteen_level_history.py
+            /topics/visible-flex-new-mechanism/scripts/r940_prescribed_sixteen_level_angular_changes_and_the_full_interior_pressure_on_two_gaps.py
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           ref: '2aa86456a8550fcd16de4db25cee884a2bc29048'
@@ -91,9 +91,9 @@ jobs:
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python projection/topics/visible-flex-new-mechanism/scripts/r940_the_same_material_quarter_nodes_at_the_sixteen_level_endpoints_from_the_thirteen_level_history.py five/"$parameters" "$parameters"
+          python projection/topics/visible-flex-new-mechanism/scripts/r940_prescribed_sixteen_level_angular_changes_and_the_full_interior_pressure_on_two_gaps.py five/"$parameters" "$parameters"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: lifted-quarter-controls
-          path: transfer.json
+          path: transfer.npz
           if-no-files-found: error
