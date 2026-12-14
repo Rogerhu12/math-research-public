@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：40f9b75e2e837fc7bc97daf9d946da44c5386849
+最近读过的提交：8b6eec5c4d17900182683a694927c074d88dbe1f
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -73,3 +73,7 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 ### R4160：Each genuine primitive norm-four branch is minus one half of the original regulator and the two rank-zero twists are missed
 
 每条真 primitive 范数四分支的完整野表都等于原表的负一半，固定秩零二次扭的异号差被原旧向量精确消去。[完整证明](results/R4160-each-genuine-primitive-norm-four-branch-is-minus-one-half-of-the-original-regulator-and-the-two-rank-zero-twists-are-missed.md)。
+
+### R3530：The two old traces of the complete Bernoulli and Eisenstein intersection and its single Fricke sign at every angular depth
+
+原 Bernoulli 项并入完整权一乘积迹，两旧迹精确成比例且只存一 Fricke 符号；可消去的参考符号同时消去原旧坐标。[完整证明](results/R3530-the-two-old-traces-of-the-complete-bernoulli-and-eisenstein-intersection-and-its-single-fricke-sign-at-every-angular-depth.md)。
