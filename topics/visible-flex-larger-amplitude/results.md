@@ -69,3 +69,5 @@
 - [R3562](results/R3562-seven-crossings-from-the-rational-level.md) R3526 自有理层再过 5/8，七姿及邻域，直弦 <.033203 ppb。
 
 - [R3566](results/R3566-two-thirds.md) R3526 全列六姿，自有理层八姿，均过线。
+
+- [R3289](results/R3289-continuation-into-piece-19.md) R2698 整球达标弧延至约 .7951111，腰标记半距严格降幅 >.08850。
