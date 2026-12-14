@@ -74,3 +74,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 
 - 2026-12-14 14:25:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。97和110两区逐结余压已过75.5。继续36、65、73、60、66五区，原两场零扩至八场，端点及全部支撑独检。
 - 2026-12-14 14:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [真实压力带细格联压](scripts/r940_reprice_the_actual_285_control_step_on_the_fine_high_pressure_belt_and_the_whole_cap.py)。继承49299817142的实位，72..80径格每轮按960角9径14时寻压试步，合整球真实Gram代价，独网1080×10×16。
+
+- 2026-12-14 14:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [真Gram逐步择优](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md#keeping-the-best-nonlinear-step-on-a-fixed-whole-sphere-grid)。49299817142 固网75.572→74.649，独网76.481，焦样本.999462；续接细带核。

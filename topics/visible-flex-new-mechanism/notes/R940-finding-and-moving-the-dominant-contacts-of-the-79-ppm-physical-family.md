@@ -350,3 +350,25 @@ Only pressure rows enter the sum. Keep the geometric bounds separate. For positi
 | 840, 7, 12 | 82.87484 | End of trial | |
 
 The table retained at grid 740 gives an independent 960 by 9 by 14 peak of 82.264895 ppm at $(v,\varphi)=(.26914444444444446,.6201372998492352)$. The focus estimate is 1.000749 and the sampled displacement estimate .000152333. The evaluation digest is 3d04b458ab9e4ae1b9d2e216e35b785a1079d840a4f67024e54f1fede8d0e04e. Discard the table. Adjusting the ceiling by itself leaves a gap above the linearized costs. The [full signed matrix updates](./R940-eight-signed-physical-matrices-and-a-free-metric-in-the-quartic-control-update.md) address changes in the active eigendirections.
+
+## Keeping the best nonlinear step on a fixed whole-sphere grid
+
+**Sampled trial.** [Source](https://github.com/Rogerhu12/math-research-public/blob/c72dd3156262ba31eac5c9be635318e687729fa2/topics/visible-flex-new-mechanism/scripts/r940_accept_quartic_steps_by_the_actual_quadratic_gram_law_and_retain_longer_trial_contacts.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/c72dd3156262ba31eac5c9be635318e687729fa2/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49299817142](https://github.com/Rogerhu12/math-research-public/actions/runs/49299817142), job 151688841636. Archive 16761718321 SHA-256 8c8bb9660b9e8b181c70b1b5d4108d5385d633d774142949285662cf60cb6c1b. The bundle-quartic.npz SHA-256 is af9799129209e1d3879981bde9313616f92db02a50e2d1813da48c66a10496bc, control digest 5504bc9d14e5dc92751a91a7300e6e7348ed910c91598b66ca45106f12029c41.
+
+Start from the [unmodified free quartic table](../results/R940-free-quartic-control-of-every-link-in-the-thick-mirror-motion.md). The same local terms and underlying histories are present. At each iteration add alternate contacts after excluding the immediate neighborhood of one dominant time on each side. Use a 72.5 ppm base, a .012 penalty on the adjustable common ceiling, regularization .092 and 105 inner iterations. Only the trial displacement is obtained from the linearized rows. The actual position $X+\alpha V$ has Gram matrix
+$$
+ G(\alpha)=G(0)+\alpha D+\alpha^2 Q,\quad
+ Q=2(G(1)-G(0))-4(G(1/2)-G(0)),\quad D=G(1)-G(0)-Q.
+$$
+Evaluate these matrices at $\alpha=0,1/32,1/16,1/8,1/4,1/2,1$. Choose the least expensive step on one common grid of 540 angular subdivisions, five radial subdivisions per cell and eight time subdivisions per link. Also generate rows at the longer trial $\min(1,\max(.24,1.8\alpha))$ using the next separation grid. In particular a rejected step can generate useful contacts. The number of constraints below includes the geometric guards.
+
+| Separation grid | Separation peak | Full step on fixed grid | Accepted fraction | Accepted peak on fixed grid | Constraints |
+|---|---:|---:|---:|---:|---:|
+| 360, 3, 6 | 76.34689 | 86.47119 | 0.03125 | 75.43613 | 7019 |
+| 480, 4, 7 | 77.35375 | 80.72170 | 0 | 75.43613 | 15912 |
+| 500, 4, 8 | 75.55843 | 82.14444 | 0 | 75.43613 | 26578 |
+| 560, 5, 9 | 76.72898 | 76.64606 | 0.5 | 75.06138 | 37955 |
+| 660, 5, 10 | 76.15322 | 75.71808 | 0.125 | 74.91500 | 50484 |
+| 750, 6, 11 | 76.10047 | 74.75501 | 0.5 | 74.64934 | 63831 |
+
+The fixed sampled objective has gone from 75.57227 to 74.64934 ppm. The final 960 by 9 by 14 independent evaluation gives **76.48069 ppm**, near $(v,\varphi)=(.26914444444444446,.6201372998492352)$. The focus estimate is .999462 and the sampled displacement estimate .000126577. The independent evaluation digest is 73078849929931a91593aa8b06ef2140bffaa7f155d88d54c4f011ee855336e1. Thus the improvement on the acceptance grid does not transfer to the finer grid. This table serves as a candidate for subsequent pressure updates. It has no whole-interval certificate.
