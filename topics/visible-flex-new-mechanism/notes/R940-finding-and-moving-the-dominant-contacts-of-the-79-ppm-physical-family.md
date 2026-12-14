@@ -33,3 +33,24 @@ $$
 The three numbers are fixed decimal coefficients selected by rounding a local meridian velocity for its direction. Interpolate the extra term affinely in time. Add it with weights $i/3$ to the four cubic controls on link 44, and $1-i/3$ on link 45. Apply the old reflections and reversal. No endpoint is changed.
 
 On all 48 affected material cell pairs the original two-sided curvature and displacement tests at $.298749$ and $.00014$ pass. The 77.64 ppm test for the full trajectory passes on 46 pairs and is undecided on $(128,76),(129,76)$ using the first-half angle index of the modified field. An undecided test is not a lower bound. In the common-tensor search the supplementary trial center is chosen using two-dimensional polygon cuts. It has no direct evidentiary role. Only the old interval checks of the strict matrix signs can accept a box.
+
+## All 285 physical Bernstein controls allowed to move
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/53c057ff1d26224fa0fb5c2da55f086583e10e31/topics/visible-flex-new-mechanism/scripts/r940_four_free_bernstein_increments_per_piece_on_the_79_ppm_physical_movie.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/53c057ff1d26224fa0fb5c2da55f086583e10e31/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49275094471](https://github.com/Rogerhu12/math-research-public/actions/runs/49275094471), job 151603064274. Archive 16748268405 SHA-256 bd308b8d9da4818112bf0344ae33ca28317a361e3bf7683de58d0657bdb6965f, quartic-pressure.npz SHA-256 21086bb026e8cdc3362e98ac04e004cdeb61a20120ddcb789526fe5af5f0e034, binary64 row-major 285 by 5649 control table SHA-256 6d8ad583b9fefbe9eb48a0aeb1eebdca50e45bc7b297ae11a64257aa31e28193.
+
+Start again from the original 72 by 5649 table. Degree elevate the original affine displacement between vertices to degree four. Allow all $4\cdot71+1$ vertex and interior Bernstein rows of this displacement to move. Keep the same middle exchange constraint, second-half reflection, 123 local terms and underlying affine or cubic position histories. The term at knot 45 in the [separate 77.64 ppm proof](../results/R940-a-single-physical-vertex-change-beats-the-four-direction-obstruction-on-the-entire-thick-motion.md) is absent in this fit. No comparison metric is held fixed.
+
+At each sampled highest cost the search prices up to four physical squared lengths with matched directional weights. It splits their first variations using the true degree-four Bernstein weights. Both the local displacement rows and the assembled inequality use their square roots. Repeated appearances of a vertex share one displacement. Add geometric rows and keep the old contact inequalities when updating. This is a numerical optimization with a target of 74.75 ppm, 105 projection iterations per solve and regularization factor .12.
+
+| Angular subdivisions per quadrant | Radial subdivisions per cell | Time subdivisions per link | Current peak estimate in ppm | Coarse focus estimate |
+|---:|---:|---:|---:|---:|
+| 380 | 3 | 4 | 77.16560 | .999795 |
+| 480 | 4 | 5 | 77.17596 | .998628 |
+| 560 | 5 | 6 | 75.85733 | .998099 |
+| 640 | 5 | 7 | 75.56949 | .997930 |
+| 740 | 6 | 8 | 76.57422 | .997866 |
+| 840 | 7 | 9 | 76.42284 | .997861 |
+
+The retained table is the one evaluated on the 640 grid. An independent check of that table at 960 angular, nine radial and twelve time subdivisions gives a free comparison peak estimate of 76.398735 ppm at $(v,\phi)=(.27443333333333336,.7314020396638736)$. At sampled locations the focus ratio is at most .999032, displacement from the base is below .00012194, initial radius is at most 1.49321523 and the initial axis difference is above .89648619. The score array digest in evaluation order is 003c703c94f4a651198c9081bd850f18a7a0322e108737582d31268615813696.
+
+All these figures are sampled estimates. The sequence changes both the input and the grid. It does not establish fixed-input convergence, or exclude a larger peak at an intermediate time.
