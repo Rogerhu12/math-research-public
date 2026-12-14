@@ -284,3 +284,5 @@
 - 2026-12-14 12:43:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 [固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同g实际约.000043 ppm，径向加密降GC但未降实际Gram，须改实际误差控制。自由g九剖面幅.041实际.45869 ppm（.042为1.39408 ppm）；96频局部场幅.039为.10525 ppm，均从下一幅续，九轮廓与真实弦控制并行。大幅、真像及全时仍缺；整族76.65 ppm见C节。
 
 - 2026-12-14 12:43:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 [固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同g实际约.000043 ppm，径向加密降GC但未降实际Gram，须改实际误差控制。自由g九剖面幅.041实际.45869 ppm（.042为1.39408 ppm）；96频局部场幅.040为.21523 ppm，均从下一幅续，九轮廓与真实弦控制并行。大幅、真像及全时仍缺；整族76.65 ppm见C节。
+
+- 2026-12-14 12:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [分散峰列与逐轮接受的285个物理控制](scripts/r940_continue_all_quartic_controls_from_the_last_accepted_state_with_spatially_distributed_pressure.py)。旧285档全表起，各轮以新物理位为正则中心，跨邻格分散取压，低试标67.5，八层审查。
