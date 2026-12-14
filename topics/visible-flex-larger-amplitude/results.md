@@ -317,3 +317,5 @@
 - [R3976](results/R3976-overlap-of-the-true-material-cells-in-sixty-exterior-pressure-tests.md) 固定X最终运动除36、37及两冻结连接外的60段全域<.91543 ppb，真实母格与压力分格逐段重叠，缺页回原完整记录。
 
 - [R4024](results/R4024-angular-and-time-estimates-for-the-two-cubic-continuations.md) 34、38、33、20四条原压力三次弧全892径条的角与分半时间四阶余量齐备，包括中钟处单侧延拓。
+
+- [R3956](results/R3956-a-lower-bound-above-point-43526-on-the-complete-pressure-motion.md) 完整R3732最后运动的真峰>.43526 ppb；在第33段固定材料点用有向球直接验证，全局上界比较可使用该见证。
