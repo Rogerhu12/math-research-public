@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：35dc933509878d4d61b2f602ddaa43e432030a40
+最近读过的提交：41884a4fcfe74631714f40a1469c2539b8a11e72
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -38,3 +38,7 @@ R3867 至3899 的指定 Weber 零、完整零除子和非阿贝尔分歧计算�
 ### R3923 — 最小正整数测试的精确指数节省
 
 真实相邻列格的局部饱和给出最小正坐标，首个指数节省由且仅由成功普通中央阶贡献。[完整笔记](notes/2026-12-14-the-exact-first-exponential-saving-in-the-minimum-positive-ordinary-test-from-the-true-local-residues-and-the-full-adjacent-column-lattice.md)。
+
+### R3474：The actual two-prime cusp table and its complete Euler primitive have maximal tensor rank at all sufficiently large secondary prime conductors
+
+真实双素数尖点表及其完整 Euler primitive 在所有充分大副导子处达到最大张量秩，并在无界研究素数处保持满秩。[完整证明](results/R3474-the-actual-two-prime-cusp-table-and-its-complete-euler-primitive-have-maximal-tensor-rank-at-all-sufficiently-large-secondary-prime-conductors.md)。
