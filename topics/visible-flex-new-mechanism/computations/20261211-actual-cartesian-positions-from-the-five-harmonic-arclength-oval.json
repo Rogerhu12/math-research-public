@@ -23,39 +23,41 @@
  "check_angles": 137,
  "check_pole": 71,
  "amplitudes": [
-  0.01,
-  0.025,
-  0.045,
-  0.065,
-  0.09,
-  0.12,
+  0.005,
+  0.015,
+  0.03,
+  0.05,
+  0.075,
+  0.11,
   0.16,
-  0.21,
-  0.27,
-  0.34
+  0.23,
+  0.31,
+  0.4
  ],
- "iterations": 85,
+ "iterations": 90,
  "damping": 0.00001,
  "tolerance": 2e-8,
- "advance_tolerance": 0.0001,
+ "advance_tolerance": 0.00005,
  "curvature_soft": 4.4,
  "curvature_ceiling": 4.75,
  "curvature_weight": 0.0002,
  "regularization": [
   0.01,
-  0.003,
   0.001,
-  0.0003,
   0.0001,
-  0.00003,
-  0.00001
+  0.00001,
+  0.000001,
+  1e-7,
+  1e-8,
+  1e-9,
+  1e-10
  ],
  "recovery_angles": 41,
  "recovery_pole": 41,
  "recovery_radial": 201,
  "ode_rtol": 2e-10,
  "ode_atol": 2e-12,
- "purpose": "Solve all three independent components of the whole-sphere shape operator together with Gauss and both Codazzi equations, without dividing by angular normal curvature. Allow its sign to change on the negative belts. Preserve exact polar leading tensor, exact reference mode, and explicit physical C2 waist closure; measure resulting physical metric and focal errors.",
+ "purpose": "Select a finite, analytic radial-metric family on the seventh closed reference, while leaving all three whole-sphere shape fields free. Use exact smooth profiles independent of the collocation mesh, exact polar leading geometry, and actual closed-position recovery. Continue toward finite material displacement.",
  "ramp_knots": 13,
  "canonical_fit": true,
  "mean_profile_gauge": false,
@@ -81,5 +83,16 @@
  ],
  "polar_cut": 0.12,
  "spectrum": false,
- "full_shape": true
+ "full_shape": true,
+ "metric_profile_family": true,
+ "metric_profiles": [
+  [
+   0.6,
+   0.205
+  ],
+  [
+   1.12,
+   0.22
+  ]
+ ]
 }
