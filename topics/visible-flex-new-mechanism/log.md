@@ -198,3 +198,5 @@
 - 2026-12-14 18:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新联压](scripts/r940_locate_the_remaining_physical_focal_constraints_in_the_quartic_motion_with_eleven_changed_areas.py)。新位窗和首径后，在74.75运动重建原始位移总价和全真焦点地图，检验能否放开下一轮真实位置的活动曲率约束。
 
 - 2026-12-14 18:36:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 固定真弦.107及实际R重塑已恢复焦量.900005而误.464056 ppm；从该不同位置输入开始新续进历史，极喷10→14精确零填，R=1.1612166335568723与.75 ppm续进门不变，使用已恢复几何余量升真弦。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
+
+- 2026-12-14 18:36:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。启动原106基准全时法向锥扩展。轴向分段单调，兼计单位法向的切向变化和二次余。更改本题工作流。

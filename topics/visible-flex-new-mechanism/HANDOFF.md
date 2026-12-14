@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：8455118036837add78149b90082c108501cf2963。
+最近已读公开根与本题 README 的提交：1804fb824ce9d7b73b5bd8102067ec4ae6ca4eca。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -33,7 +33,7 @@
 
 ## D cap　整闭球实位移
 
-[短弦增长与大位窗](results/R940-a-short-chord-growth-bound-and-a-425-millionths-position-window-through-the-whole-motion.md)。距106基面全时≤.000425、主率半径≥.29866即真管；初≤.000070且保三镜则两宏量同刻。另全时统一.000175配.299。
+[短弦增长与大位窗](results/R940-a-short-chord-growth-bound-and-a-425-millionths-position-window-through-the-whole-motion.md)。距106基面全时≤.000425、主率半径≥.29866即真管；初≤.000070且保三镜则两宏量同刻。另全时统一.000175配.299。续[单调分段场](scripts/r940_strict_transversality_on_a_wider_cone_by_an_odd_vertical_support_field_with_one_break.py)。
 
 [同坐标两号压力](results/R940-a-convex-potential-and-a-product-bound-for-the-two-reach-pressures-near-a-force-set.md)。无弧无直径时同一凸势的光顺Hess在两压方向分别取极值极限。零压力紧集承正力，双压在交球超额小于ε处的质量乘积至少为常数乘ε，且必多心混合；单侧可改善足的正力相中，固定内心的交球超额须低于任意三次下界。
 
