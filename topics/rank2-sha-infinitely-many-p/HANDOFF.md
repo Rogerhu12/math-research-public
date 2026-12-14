@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：a72ee2acf21bb0720b0b138a29f85c5dd2299b9e
+最近读过的提交：1a7154348aa372bd16be965732c944db67112126
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -54,10 +54,6 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 
 ## 新增数学结论
 
-### R4023：A pole-free beta series on the entire weight disc for the original ordinary Mellin transform and exact missing intervals at positive weights
-
-原全部 Mellin 权有无极点 beta 系列；正整数权上 k<n<pk 项严格消失，首 k 项给线性随 p 增长的完整精度。[完整证明](results/R4023-a-pole-free-beta-series-on-the-entire-weight-disc-for-the-original-ordinary-mellin-transform-and-exact-missing-intervals-at-positive-weights.md)。
-
 ### R4027：Exact cancellation of the entire beta tail and the Frobenius eigenvalue of that tail for the undepleted original rational function
 
 单位删除源的整段 n≥pk beta 尾严格为零；未删除的固定 G 则以真实 Frobenius 标度 −π^((p−1)k)/π̄ 乘有限头部。[完整证明](results/R4027-exact-cancellation-of-the-entire-beta-tail-and-the-frobenius-eigenvalue-of-that-tail-for-the-undepleted-original-rational-function.md)。
@@ -81,3 +77,7 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 ### R3558：A real quadratic unit on the original two-point branch detects the quadratic symbol on one marked loop, and all its CM endpoints are locally divisible
 
 原两点支上真实实二次单位把原二阶符号读成一个标记闭圈的三阶矩；真轴奇矩为零，全部 CM 半路端点在辅助处全深可除，原信息留在解析除点分支。[完整证明](results/R3558-a-real-quadratic-unit-on-the-original-two-point-branch-detects-the-quadratic-symbol-on-one-marked-loop-and-all-its-cm-endpoints-are-locally-divisible.md)。
+
+### R3562：All simultaneous Hecke-neighbor division paths have exactly the ordinary face sums as geometric monodromy relations
+
+固定模曲线上任意有限组全 Hecke 邻居的整深解析除点 monodromy 仅受逐向 Hecke 面和约束；指定 CM 分支的原绕行仍须独立算术信息。[完整证明](results/R3562-all-simultaneous-hecke-neighbor-division-paths-have-exactly-the-ordinary-face-sums-as-geometric-monodromy-relations.md)。

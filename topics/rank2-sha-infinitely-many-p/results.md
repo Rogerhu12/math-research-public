@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3562（All simultaneous Hecke-neighbor division paths have exactly the ordinary face sums as geometric monodromy relations）**。固定模曲线上任意有限组全 Hecke 邻居的整深解析除点 monodromy 仅受逐向 Hecke 面和约束；指定 CM 分支的原绕行仍须独立算术信息。[完整证明](results/R3562-all-simultaneous-hecke-neighbor-division-paths-have-exactly-the-ordinary-face-sums-as-geometric-monodromy-relations.md)。
+
 - **R3558（A real quadratic unit on the original two-point branch detects the quadratic symbol on one marked loop, and all its CM endpoints are locally divisible）**。原两点支上真实实二次单位把原二阶符号读成一个标记闭圈的三阶矩；真轴奇矩为零，全部 CM 半路端点在辅助处全深可除，原信息留在解析除点分支。[完整证明](results/R3558-a-real-quadratic-unit-on-the-original-two-point-branch-detects-the-quadratic-symbol-on-one-marked-loop-and-all-its-cm-endpoints-are-locally-divisible.md)。
 
 - **R4220（The complete unit-logarithm remainders of distinct Cartan words are independent on one ball of the original Gaussian ordinary measure）**。同一真测度上所有不同有限 Cartan 字的完整单位对数余项在一个球上模局部常数独立；该函数独立性不迫使共同积分非零。[完整证明](results/R4220-the-complete-unit-logarithm-remainders-of-distinct-cartan-words-are-independent-on-one-ball-of-the-original-gaussian-ordinary-measure.md)。
