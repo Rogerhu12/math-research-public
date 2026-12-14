@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：d5e2f23d19d939c704992084ed03b3daf5226fd8
+最近读过的提交：3f68f5073f0ca57f28794bf6f216d590c2ca198b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。$E_{225}:y^2=x^3+225$ 的代数与解析秩均二。89主部为零（R1516），17、29、41主部有限（R1568）；有限计算不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留所有入口及完整证明链接。
 
@@ -69,10 +69,10 @@ $E_{-39}$ 固定十二次核、$E_{41}$ 全混合迹/闭圈矩/标记等分布�
 
 ## 新增数学结论
 
-### R3654：The single Hecke operator at the study prime generates the entire integral eigenvalue order at both cubic Fermat weights
-
-对全部充分大惰p，两真实Fermat权 r=(p+1)/3、2(p+1)/3 的固定neb、固定旧支撑局部约化本征值整序恰T=O[T_p]（旧重复只计一次、不含坏处U）。无三次p类群使完整adjoint含标量的global→local H¹单射，并逐任意Artin小核给全深共轭；真T晶格经严格Fontaine–Laffaille商得到基x,y及φ₀y=−ux+T_py，双数切向与Nakayama完成整环而非仅特征零点。所有好迹同余精度恰a_p精度；唯一a_p=0分支为原CM，精确同余理想为其他a_p乘积。未给该乘积估值的一致上界，亦未把原高因子的full-tame usual群换成此小Artin问题。[完整证明](results/R3654-the-single-hecke-operator-at-the-study-prime-generates-the-entire-integral-eigenvalue-order-at-both-cubic-fermat-weights.md)。
-
 ### R4340：The native supersingular finite line has break one in the full division field and cannot descend from any of the clean cubic wild rays
 
 原F19/F37在惰p的完整除点域F=K(E[p])具有唯一p处及全驯群Fp²×。每个非零有限Kummer类的[p]前像给p²次平移扩张，λ/t(Q)为统一元，全部非零平移同一下/上断点1。因此原Sel_p(E/K)精确等于完整ray群Cl_{P²}(F)/p的faithful E[p]等变Hom；Weil扭后是D^p槽U^{p(p+1)−1}。任何三次子域的正整数断点上拉均乘(p²−1)/3，不能给此线，任深三次野ray也不修复。另以projective惯性阶p+1对3及无不变twist段排除裸系数移植；残余ray条件不混同有限非零Sha[p]与usual可除秩。[完整证明](results/R4340-the-native-supersingular-finite-line-has-break-one-in-the-full-division-field-and-cannot-descend-from-any-of-the-clean-cubic-wild-rays.md)。
+
+### R3658：The two crystalline Fermat Hecke tangents read opposite coefficients of the same real cubic fundamental unit
+
+真实三次域J=K(∛p)的全部标准S₃ pro-p射线系数模恰Zp²/Zp(A₁,A₂)，log_pε=A₁∛p+A₂∛p²；Baker–Brumer给两坐标非零且比值超越。CEGM的BDJ=DDR精确比较、无例外两位tame digits及真三角FL提升，分别把两固定权T_p切向识别成θ、θ²系数读数；故完整global FL切向维数恰1_{p|A_i}，A_i单位即真整Hecke块仅O。两权均有额外本征支才迫ε局部p次幂，并由N(ε−1)与真实类数公式得h≤(1/8+o(1))p。切向存在不冒充automorphic可积，原full-tame高角仍需新的整比较。[完整证明](results/R3658-the-two-crystalline-fermat-hecke-tangents-read-opposite-coefficients-of-the-same-real-cubic-fundamental-unit.md)。
