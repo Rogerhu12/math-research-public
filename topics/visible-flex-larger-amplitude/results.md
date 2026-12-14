@@ -397,3 +397,5 @@
 - [R4211](results/R4211-frequency-needed-to-correct-two-negative-null-tests.md) 对两明确冻结压力矩阵给单/双特征波的频率必要条件；原共同参考高频族有明确残余下限，改变输入可避开。
 
 - [R4219](results/R4219-two-material-frequencies-with-the-same-corrugated-reference.md) 在同一波纹初面上导出双材料频率的可积性与非线性余项，保相位格点一致；全局实现另待验证。
+
+- [R4183](results/R4183-joint-pricing-on-two-fixed-pressure-references.md) 同一H与完整X两独立参考的共同签价分别<8.032与<7.871 ppb；用于后续细化的全运动预算，不新增物面层。
