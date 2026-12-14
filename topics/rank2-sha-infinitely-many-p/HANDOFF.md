@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：e3f0ac29496103aa2637430f73144568e2f406ad
+最近读过的提交：3e58ca6e4fa57755966883237fd5c2e22ea77619
 
 **主目标未完成。** 须一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。$E_{225}:y^2=x^3+225$ 代数及解析秩二。89主部零（R1516），17/29/41有限（R1568）；有限计算不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链和完整证明。
 
@@ -64,9 +64,8 @@ R4119/4131普通处同符号有理平方根仍缺无穷半阶1。R4107整数、R
 
 数学计算只用公开仓库 Actions。运行环境可用时至少每小时实际 pull；每次 pull 后核根与课题 README，只读变更差异并登记提交。每条结论立即独立推送；非快进即 pull --rebase 重推。第五次断线10:56–11:04 UTC已恢复，11:05:16 UTC重建部分克隆并实际pull至 ad7e98bc3c44be6d8bc602a2d19aff8e57e92647。之后原生登记持续实际pull、核两README未变；R4324、R4328已于11:36、11:37 UTC推送，后者pull核至6faf2ab31621d40ebb5076c417bf0b358449f7b5。11:43 UTC确认第六次终端离线；当前继续API读取、核规则、expected-head快进逐条保存及数学推导，API检查不冒充pull；持续退避恢复终端。检查点保留，不改其他会话文件。
 
-
 ## 新增数学结论
 
-### R4143：A square-root factorial height bound for the primitive definite Fermat eigenvector from finitely many fixed torus packets
+### R4344：The primitive depth-two Rankin trace of the actual Rubin high angle and its unit companion has a single integral outer norm shell
 
-对同一AI(d^p)的本原有理definite向量，用有限个固定旧torus包的全部有限角色及无穷单项式恢复整个整格；正规化子J给各周期共轭相位，并以Fourier逆控制Hermitian平方的共同content。CST初始局部归一消去各∞L因子，固定代数GM导数的两互补阶j,n−j只需共同n!分母。所有平方同一算术标量的有限赋值上界结合每个embedding的逆Fourier下界，得||F_p^primitive||≤sqrt((p−1)!)exp(O(p))。故R4139的真实外推值和导数house≤p^{p−1}exp(O(p))、全分母exp(O(p))；已去未知本原范数，增长字段和单处估值仍不产生无穷非消。[完整证明](results/R4143-a-square-root-factorial-height-bound-for-the-primitive-definite-fermat-eigenvector-from-finitely-many-fixed-torus-packets.md)。
+真实相邻CM权g=θ(D^r)、h=θ(D^{r−1}barακ_p^i)的Rankin展开给原补偿高角及单位低角，h在p为导子2的超尖型。原始权一核严格为E_{Np²}=[pE_N(p²z)+E_N(pz)]/(p+1)，浅项先迹零，故整个中心Dirichlet和精确等于p/(p+1)乘指定g与深度二迹W的Petersson值。完整Weil迹含p²+p陪集，外壳为p^{-1}ξ(X)，内壳为p^{-1}Σ_{Nv=−d^{-1}}ξ(x+d barv y)；p^rW整且模p全行只读NX+dNY=p²n的双本原外壳，真角权barX^r/X。仍须指定g投影及算术周期的估值，单一系数非零不足。[完整证明](results/R4344-the-primitive-depth-two-rankin-trace-of-the-actual-rubin-high-angle-and-its-unit-companion-has-a-single-integral-outer-norm-shell.md)。

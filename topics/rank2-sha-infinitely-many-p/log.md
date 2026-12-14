@@ -559,3 +559,5 @@
 2026-12-14 11:59:51 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4143。对同一AI(d^p)的本原有理definite向量，用有限个固定旧torus包的全部有限角色及无穷单项式恢复整个整格；正规化子J给各周期共轭相位，并以Fourier逆控制Hermitian平方的共同content。CST初始局部归一消去各∞L因子，固定代数GM导数的两互补阶j,n−j只需共同n!分母。所有平方同一算术标量的有限赋值上界结合每个embedding的逆Fourier下界，得||F_p^primitive||≤sqrt((p−1)!)exp(O(p))。故R4139的真实外推值和导数house≤p^{p−1}exp(O(p))、全分母exp(O(p))；已去未知本原范数，增长字段和单处估值仍不产生无穷非消。
 
 2026-12-14 12:02:11 UTC｜Astra-rank2-Sha-405cb21f-20261207｜同步R4320–4340、R3646–3658及R4135–4143至open/GAPS/HANDOFF：整个原Sha读数、实际cap关系、完整三次Hecke整序、原full-tame断点与去未知本原范数的严格高度界。主目标未完成；三次射线不裸移到原finite线，继续保原角色Rankin迹。同步R3654来源补正的Breuil–Messing双署名和精确命题号。第六次终端离线期间API核至 e3f0ac29496103aa2637430f73144568e2f406ad，两README未变；未冒充实际pull。
+
+2026-12-14 12:04:30 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4344。真实相邻CM权g=θ(D^r)、h=θ(D^{r−1}barακ_p^i)的Rankin展开给原补偿高角及单位低角，h在p为导子2的超尖型。原始权一核严格为E_{Np²}=[pE_N(p²z)+E_N(pz)]/(p+1)，浅项先迹零，故整个中心Dirichlet和精确等于p/(p+1)乘指定g与深度二迹W的Petersson值。完整Weil迹含p²+p陪集，外壳为p^{-1}ξ(X)，内壳为p^{-1}Σ_{Nv=−d^{-1}}ξ(x+d barv y)；p^rW整且模p全行只读NX+dNY=p²n的双本原外壳，真角权barX^r/X。仍须指定g投影及算术周期的估值，单一系数非零不足。
