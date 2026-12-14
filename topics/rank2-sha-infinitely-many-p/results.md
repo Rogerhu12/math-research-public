@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3602（The inert denominators of the original Fermat coefficient test and a common congruence between high and low central values）**。两原 Fermat 曲线的同一模 p³ 系数检验复大小 O(p^{3/2})，但任意 B>0 均有正下密度普通 p 使两行真净分母同时超过 exp(Bp)，且可保固定相容 Chebotarev 类；另证实际高低权中央值的共同惯性 binomial 同余与无进位时的比值消去。研究素数处仍未判非零。[完整证明](results/R3602-the-inert-denominators-of-the-original-fermat-coefficient-test-and-a-common-congruence-between-high-and-low-central-values.md)。
+
 - **R4099（A fixed weight-two Hecke resolvent generates the complete primitive angular product traces of both rank-two Fermat targets）**。两个原秩二 Fermat 目标的完整 primitive 角角色乘积迹之差，由一固定权二 cusp 形式的 Hecke resolvent 精确生成；固定 Dp² 清全深度分母，各嵌入仅 O((b+1)p^{b/2})。深度三次因子及全驯求和尚未控制原平凡驯分量。[完整证明](results/R4099-a-fixed-weight-two-hecke-resolvent-generates-the-complete-primitive-angular-product-traces-of-both-rank-two-fermat-targets.md)。
 
 - **R4260（One integral family of twisting correspondences identifies the three original tame–cyclotomic coefficients with boundaries of the genuine Beilinson–Flach tangent）**。在 p 于原 tame 域全裂的正密度导子上，真实 q² 模曲线平移及固定旧二阶格给 BF 的整 norm 商比较，无 q−1 分母；同一 theta 切向的三个共链边界恰为原 A、B、C 乘实际严格 cup。边界源非零仍须目标二次项非零。[完整证明](results/R4260-one-integral-family-of-twisting-correspondences-identifies-the-three-original-tame-cyclotomic-coefficients-with-boundaries-of-the-genuine-beilinson-flach-tangent.md)。

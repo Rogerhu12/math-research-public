@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：a6365e31ab7b1b8768a4c9e516d5c0cb5a8c707a
+最近读过的提交：2700e05dcae12812f063df8a5930f4d91cf826b4
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）；有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留完整入口。
 
@@ -84,10 +84,6 @@ R4180–4220 对 $E_{-39}:y^2=x^3+39x$ 给真正普通测度、全部 tame 迹�
 
 ## 新增数学结论
 
-### R4091：The signed Hadamard-square means of the two original Fermat tables are one common cusp mass times log nineteen and log thirty-seven
-
-原两 Fermat 表的真正六倍中央权 Hadamard 有号平方在固定旧层的 Abel 均值精确为同一正 cusp 质量乘 log19、log37，且有幂节省，故两实均值比超越。此为原表的实约束，径向散射导数尚未与原普通角阶比较。[完整证明](results/R4091-the-signed-hadamard-square-means-of-the-two-original-fermat-tables-are-one-common-cusp-mass-times-log-nineteen-and-log-thirty-seven.md)。
-
 ### R4256：A mixed coefficient of the genuine Rankin cubic detects the usual primary even at conductors with vanishing pure tame symbol
 
 完整普通 Selmer 行列式经 ramified Katz／模符号整比较保留混合 XT 项；原通常主部无限时真 Rankin 全三次项皆零，有限时可在纯 tame H_q=0 的正密度导子上以单点非零高度检测混合项。仍须无前件非零输入。[完整证明](results/R4256-a-mixed-coefficient-of-the-genuine-rankin-cubic-detects-the-usual-primary-even-at-conductors-with-vanishing-pure-tame-symbol.md)。
@@ -103,3 +99,7 @@ R4180–4220 对 $E_{-39}:y^2=x^3+39x$ 给真正普通测度、全部 tame 迹�
 ### R4099：A fixed weight-two Hecke resolvent generates the complete primitive angular product traces of both rank-two Fermat targets
 
 两个原秩二 Fermat 目标的完整 primitive 角角色乘积迹之差，由一固定权二 cusp 形式的 Hecke resolvent 精确生成；固定 Dp² 清全深度分母，各嵌入仅 O((b+1)p^{b/2})。深度三次因子及全驯求和尚未控制原平凡驯分量。[完整证明](results/R4099-a-fixed-weight-two-hecke-resolvent-generates-the-complete-primitive-angular-product-traces-of-both-rank-two-fermat-targets.md)。
+
+### R3602：The inert denominators of the original Fermat coefficient test and a common congruence between high and low central values
+
+两原 Fermat 曲线的同一模 p³ 系数检验复大小 O(p^{3/2})，但任意 B>0 均有正下密度普通 p 使两行真净分母同时超过 exp(Bp)，且可保固定相容 Chebotarev 类；另证实际高低权中央值的共同惯性 binomial 同余与无进位时的比值消去。研究素数处仍未判非零。[完整证明](results/R3602-the-inert-denominators-of-the-original-fermat-coefficient-test-and-a-common-congruence-between-high-and-low-central-values.md)。
