@@ -157,3 +157,5 @@
 - [R3606](results/R3606-an-accurate-first-short-arc-with-unchanged-whole-motion-peaks.md) 固定 R3526 初面，整球在 [.013671875,.015225383132953851] 上误差 <.009990022531 ppb、半距降 >.00102654；明确接续保原十一全程下降与全域几何。
 
 - [R3576](results/R3576-whole-material-gram-transfer-to-the-pressure-reference.md) 固定 R3524 完整初面，对 R3532 全部时间与材料严格得 1.497<M<311 ppb；统一时钟接 R3580 前两级，保持两次真实全程下降。
+
+- [R3349](results/R3349-seven-shoulder-checks-with-the-displacement-included.md) 完整计入物理位移与共享修正，对 W13 第 13 片外全部 25 片严格得 <.969203 ppb，物面不变，为继续替换中央间隙留出余量。

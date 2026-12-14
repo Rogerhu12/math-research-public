@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 4decc395b0732ae129a987042459baee2a6bd7a7
+Latest README comparison: 4d9ff85b6d9238dfd690ee7650fcea38a98f6923
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -49,3 +49,5 @@ Latest README comparison: 4decc395b0732ae129a987042459baee2a6bd7a7
 [R3606](results/R3606-an-accurate-first-short-arc-with-unchanged-whole-motion-peaks.md) 固定 R3526 初面，整球在 [.013671875,.015225383132953851] 上误差 <.009990022531 ppb、半距降 >.00102654；明确接续保原十一全程下降与全域几何。
 
 [R3576](results/R3576-whole-material-gram-transfer-to-the-pressure-reference.md) 固定 R3524 完整初面，对 R3532 全部时间与材料严格得 1.497<M<311 ppb；统一时钟接 R3580 前两级，保持两次真实全程下降。
+
+[R3349](results/R3349-seven-shoulder-checks-with-the-displacement-included.md) 完整计入物理位移与共享修正，对 W13 第 13 片外全部 25 片严格得 <.969203 ppb，物面不变，为继续替换中央间隙留出余量。
