@@ -203,3 +203,5 @@
 - 2026-12-14 22:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-cap-refinement-with-the-exact-positive-waist-tensor-held-fixed.md#second-level-with-the-original-positive-turn-center)。固定原正腰Z71的六姿空间加密至92771项，复网122.217→87.689 ppm。同样三姿峰在第76号径区，与另一目标的样本峰重合，续加密该径区。
 
 2026-12-14：真H₁定靶初姿23步119.0735→85.8732 ppm，新1122×801网88.4226 ppm且采样几何通过，位移仅4.711e−5；已推场与哈希并交整族分支。严格全域/1ppm/固定精化仍欠。
+
+2026-12-14：同真实均值g的原尺度腰弧长重算1.5343905049、∫|K|ds≈.39761138（浮点），全部Gauss值不变，新镜表含L/M并锁哈希。
