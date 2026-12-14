@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：dd6f454647fa502e38bb02e1227cdd9a352f7b12
+最近读过的提交：78576e115a3fac08d61e54607dfe2032009e44a8
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -38,10 +38,6 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 
 ## 新增数学结论
 
-### R4448：The complete primitive Fermat angle has a square-root bound at arbitrary exterior splitting depth and an exact reduced denominator slope
-
-在R4595同一真实primitive有号壳，任取m=3^a、b=m/3，以E_m(t)=t^{1−2b}Φ_m(2t)及其J阶Taylor校准替换逐标角log。所有原split非单位极被逐点消去；同一I_m保全部研究位精度和11确切非零，所有实际约分母素均为1 mod3^a，而平方根复界对a完全一致。固定壳合并真旧色后，各不同角标签及自身Taylor分子用Levin固定多项式S-unit gcd定理与例外子环面排除，严格得到log den I_m=2bJΣ_s h(2s)+o_n(b)>0。可把外支无穷推深却不能消除实际高度成本；该误差不统一于变化壳，仍未证明原Rubin导在无穷p非零。[完整证明](results/R4448-the-complete-primitive-fermat-angle-has-a-square-root-bound-at-arbitrary-exterior-splitting-depth-and-an-exact-reduced-denominator-slope.md)。
-
 ### R3782：Six actual weight-two periods on the quaternion algebra ramified at the study prime give a full-rank matrix for density one of the inert primes
 
 在实际B_{p,∞}的三组权2 CM包取同一p类型和q三旗球，构成九个真周期。三格因原L₁=0精确为零，另六格的两反对角积满足|P₁/P₀|²=(H₂L₀/(H₁L₂))³；所有单腿范数、adjoint及第一负权因子逐项消去，q局部积分精确为1/[q(q²−1)]。原CM第二jet的完整Galois线轨道与带固定π标签的角均值给相对密度一惰p矩阵满秩，且H₂/H₁任何正次幂均不落任一预定数域；Baker–Brumer再给相应有限层log超出任一固定有限代数log张成。原usual坏素仍迫该比平方v_p≥12，满秩及此log独立性未给该指定处整指数上界。[完整证明](results/R3782-six-actual-weight-two-periods-on-the-quaternion-algebra-ramified-at-the-study-prime-give-a-full-rank-matrix-for-density-one-of-the-inert-primes.md)。
@@ -53,3 +49,7 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 ### R4599：A common norm-one Fermat product with trivial tame residues on an entire interval of split and inert primes
 
 在全部5≤r≤X的真split/inert壳同时施整滤波；split用(1−a_rB+B²)(E_k+E_{k−1})，由完整首向τ_r递推恰消tame，异地倍率为(1−r)K_r(k−2)。相邻两深的CM递推把11损失控制为O(X loglogX/logX)，加入o(X)个11层保精确非零见证。得到同一个W∈K¹在每个研究处本身≡1，无lcm提幂；全坏时inert深k、split深k−3。全部实际分母在X外、旧立方旋转非平凡的split素。规范W=ca/overline{ca}给真整数I=(ca−overline{ca})/δ≠0，D=Nden(W)≥I²/4；若余有限全坏，则logD≥(2−3/k−o(1))logn。直接真上界仍n^{1+o(1)}，未误用加法SU₂平方根界作乘法分母界。[完整证明](results/R4599-a-common-norm-one-fermat-product-with-trivial-tame-residues-on-an-entire-interval-of-split-and-inert-primes.md)。
+
+### R4452：Two coprime primitive Lucas factors recover the original signed Fermat derivatives at all the marked primes
+
+对R4595同一真本原积W，R3698完整首圈保证各研究处W本身≡1；左μ₆轨道使W=A/Ā且A为六次幂。任意m=∏p^{b_p}给两互素真整数U,V，其商W^{-φ(m)}Φ_m(ωW)/Φ_m(ω/W)，全部素支持精确读ord(W)=3m并满足ℓ≡χ₋₃(ℓ) mod3m，3m及原非单位处全无。固定相位的Möbius乘积同时给log_p(U/V)=g k_m log_pW+O(p^{3(v_pB+v_p logW)})，g=−δ/3、B=m/rad(m)、k_m=∏(−p)^{b_p−1}(−p−1)。U,V有同一真符号ε模3m；b_p≥j时实际整数ε(U−V)/B保全部原导模p^{2j}且11精确j，无自由CRT校准。固定壳两整数的log大小均为φ(m)h(W)+O_{W,R}(logm)，尚无跨壳足够上界。[完整证明](results/R4452-two-coprime-primitive-lucas-factors-recover-the-original-signed-fermat-derivatives-at-all-the-marked-primes.md)。
