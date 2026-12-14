@@ -335,3 +335,4 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 16:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实全时导数再用](scripts/r940_retain_true_quartic_derivative_histories_over_the_material_grid_for_repeated_pressure_updates.py)。从49321187953继续，在整个1080×10空间网按实峰及稀疏补网保留每对完整导数史，八轮变时网联压，独网1200×12×16验。
 
 - 2026-12-14 16:44:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [固定真初姿仅余管](results/R940-one-fixed-initial-sphere-and-a-reach-only-alternative-for-whole-motion-approximation.md)。固定有理初球及度量，三半转、面积元不减、末轴弦差≥.3001D。若正底，所有趋优列均在末姿或趋峰姿逼到管门；零误差列保统一正像差。未得管余列与精确极限。 续全域位置和曲率。
+- 2026-12-14 16:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [第二峰37严验](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md#the-second-real-quartic-repair-also-clears-its-entire-support)。49337468392/J151823122568，7项全50对74.3，8765真叶无余。两修55对在第一组、45对在第零组，第一组2448对全时75。
