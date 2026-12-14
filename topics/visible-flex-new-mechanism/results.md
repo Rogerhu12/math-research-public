@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [五段真实双轴速](results/R940-the-actual-intercept-velocities-move-both-axes-of-all-five-segments.md)。十六层末段每一嵌入子区间内去标距离与时差可比，材>.89644773；末端像速>6.3155e−6。
 - [双轴实移的整段像距离](results/R940-two-moving-axes-give-a-uniform-image-distance-on-the-whole-interval.md)。两轴截距范围不交且各自速度非零，三半转闭球的任意两时去标距离与时差双边可比，含对称群突增。
 - [两同向或四交向精决定最优共同度量](results/R940-two-matching-directions-or-four-crossing-directions-determine-the-optimal-common-metric.md)。单料点至多四姿的加权比给全时全域相对误差最优值与更新单侧导数。真光滑闭球上四姿缺一不可。
 - [三镜配准不减一阶换像率](results/R940-registration-cannot-reduce-the-first-order-image-change-on-a-three-mirror-interval.md)。去标距离一阶系数恰为最大法速，含连续旋转对称。末姿截距差速非零时，中心邻域去心全时与三成材料量可同时成立。
