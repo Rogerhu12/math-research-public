@@ -99,3 +99,5 @@
 - [R3297](results/R3297-third-accurate-octic-on-19.md) R2698 初面准确右弧延至约 .79988889，半距降 >.09172，连接与 R3305 上界均保持。
 
 - [R3301](results/R3301-extend-the-left-accurate-interval.md) R2698 初面左准确弧延至 .6296171888430071，半距降 >.00512569，右连接 <1.590 ppb，保右弧及 R3305 上界。
+
+- [R3309](results/R3309-paired-radial-prices.md) R2698 初面整程 <1.491353 ppb、13 外 <1.456，左弧接合改标量归一化后 <1.434，保两准确弧与全部姿势。
