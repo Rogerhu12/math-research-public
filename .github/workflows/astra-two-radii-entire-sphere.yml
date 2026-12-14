@@ -1,0 +1,36 @@
+name: Recover a whole initially free sphere subject only to two true terminal marked radii
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_fit_the_wholly_free_squared_radius_at_two_material_marks_and_one_true_initial_metric.py'
+      - '.github/workflows/astra-two-radii-entire-sphere.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {tag: seed10, degree: 12, angular: 9, seeddegree: 10, seed: .049, nv: 47, ns: 75}
+          - {tag: seed8, degree: 13, angular: 11, seeddegree: 8, seed: -.066, nv: 51, ns: 81}
+          - {tag: round, degree: 15, angular: 11, seeddegree: 10, seed: 0, nv: 55, ns: 89}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip install -q numpy scipy
+      - run: python -m pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_fit_the_wholly_free_squared_radius_at_two_material_marks_and_one_true_initial_metric.py --ns ${{ matrix.ns }} --nv ${{ matrix.nv }} --degree ${{ matrix.degree }} --angular ${{ matrix.angular }} --seeddegree ${{ matrix.seeddegree }} --seed ${{ matrix.seed }} --steps 36
+        env:
+          OPENBLAS_NUM_THREADS: 1
+          OMP_NUM_THREADS: 2
+      - uses: actions/upload-artifact@v4
+        with:
+          name: two-radii-sphere-${{ matrix.tag }}
+          path: |
+            two-radii-sphere.npz
+            two-radii-sphere.json
