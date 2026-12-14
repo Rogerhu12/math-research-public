@@ -364,3 +364,4 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 11:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [真物局部最优的峰网必含平衡直杆](results/R940-a-graph-of-peak-costs-on-a-locally-optimal-physical-motion-must-support-balanced-straight-bars.md)，其极顶至少三处不共线且二型为零。允许真位置实改和严格管余，平衡直段姿已承担全部极值；固定初姿时加0。
 
 - 2026-12-14 11:44:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。七静姿真法高及逆材料标，规则法高/斜率网已过，四姿焦门前项失败，细网峰93.12 ppm。
+- 2026-12-14 11:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 49277984813 原45改形48格中两格度量未决、曲率全过，现[在真实支撑验步长](scripts/r940_choose_the_meridional_change_by_certifying_each_time_on_the_two_middle_patches.py)。
