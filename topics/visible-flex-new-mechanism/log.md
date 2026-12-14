@@ -454,3 +454,5 @@
 
 - 2026-12-14 07:58:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。49237169626全域焦与应变已过93，49238939465原热点已至92.05。用 .github/workflows/angular-projection-at-seventeen-spheres.yml 合并二区其余两格作同级核验。
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_between_the_one_ppm_spheres_using_deviations_from_the_seventeen_true_positions.py` 用十七姿每点偏离实弦的分量在十六层五姿间构造中间姿，真实中央靶上物理解算。
+
+- 2026-12-14 07:59:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 [连续族计算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 第9同一g静态以精确轴基、44角频与径向精化降到.007534 ppm，固定输入序列为.6964→.06538→.007534；幅.0299847、四标.05994，宏幅、真换像与全时仍缺。下一层加密x≈.384。三参数支幅.04为51.23 ppm；单负曲带系数支幅.03精确Gauss表示为4.06 ppm，72频延拓在跑。整族严证基准见D节。
