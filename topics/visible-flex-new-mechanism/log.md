@@ -374,3 +374,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 11:48:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。整环势全标签实训，双网248.38/258.85 ppm，峰回极邻。
 
 - 2026-12-14 11:48:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。八时姿同靶联立，线性63.04，真图独网134.32 ppm且四分之一步亦未过焦门前项。
+
+- 2026-12-14 11:49:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。检十六重点时姿，极邻零喷改为真正四阶消失、240角宽、末七径段加密，细网再算两端。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。

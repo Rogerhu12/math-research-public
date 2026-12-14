@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：e9e13241c36e8d2d5d98b149e80360fb6554d2d2。
+最近已读公开根与本题 README 的提交：7da707e81bb5305c062b021dcc91cd9d80cc5590。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -32,19 +32,9 @@
 
 [真法图和双材料改标整球检验](results/R940-normal-height-and-material-diffeomorphism-tests-on-the-actual-thick-forty-span-motion.md)。四十区间母物可开法高.0049、斜率.010、端高.000155，给两号焦门和同g严谱则可磨光到真整管>.100002D、材>.30004D及像正。固定改标后有凸充分式。 高度样条七姿网法高<.00004737、四姿焦前项失败、峰93.12。八姿同靶线性63.04、真图独网134.32且焦前项失败。
 
-[方形联合密度精配面积及三镜](results/R940-a-positive-density-on-the-unit-square-for-the-whole-area-and-the-three-exact-mirrors.md)。单位行列积分和四边正迹可显式同取，真极点正则且C²精配可C¹任逼。 [四边实盘](notes/R940-square-densities-and-the-shear-of-the-physical-octants.md)首试边误5.366、内>5600。高频原函数54阶细网1372.76。分尺度8倍宽细网809.56，峰在极邻。零边喷势细网722.50。按极距分带细网532.90。全内标势复核258.85。
-
-[三轴后整时面积范围](results/R940-all-physical-areas-after-exact-mirror-calibration-from-one-integrated-form-per-cell.md)。所有真面积跨度<.000732，到极值中点改量<.000366。 续四标容限及剪切。
-
-[球面中点保面积内盘修正](results/R940-exact-spherical-midpoint-corrections-are-dense-with-the-whole-mirror-jet-fixed.md)。保镜网一喷的连续等面积改标可用有理多项式有限复合在C¹任逼，严格剪切门等价。 续实剪切。
-
-[三轴校准后的真实面积门](results/R940-the-real-area-obstruction-after-three-exact-physical-mirror-lengths-even-with-unrestricted-registration.md)。四十区间支仅校三弧，任意材料改标仍>7.287 ppm，须续改世界像。 续四标定及内域。
-
-[保面积重标的镜网锐价](results/R940-an-exact-area-form-and-the-sharp-transverse-mirror-comparison-by-material-Hamiltonian-flows.md)。同总面积后三镜网全谱下确界为 max(A/B−1)，恒弧时可取零。四十区间支整球同面积元且镜网<110 ppm，管>.100026D、材>.30018D。 续保弧等面积和内域剪切。
+[方形联合密度精配面积及三镜](results/R940-a-positive-density-on-the-unit-square-for-the-whole-area-and-the-three-exact-mirrors.md)。单位行列积分和四边正迹可显式同取，真极点正则且C²精配可C¹任逼。 [四边实盘](notes/R940-square-densities-and-the-shear-of-the-physical-octants.md)首试边误5.366、内>5600。高频原函数54阶细网1372.76。分尺度8倍宽细网809.56，峰在极邻。零边喷势细网722.50。按极距分带细网532.90。全内标势复核258.85。续[四阶极端势](scripts/r940_true_quartic_polar_vanishing_and_every_angular_span_in_the_mixed_area_correction.py)。
 
 [镜网全张量精确校准](results/R940-matching-the-exact-full-tensor-on-the-three-closed-mirrors-by-physical-calibration-and-material-maps.md)。三轴实伸缩对数<33.2 ppm，全时镜弧严格等长，管>.10002D、材>.30015D且像正。C²改标后同一光滑度量在三镜整网全切面精确，过1 ppm的统一开领宽度未知。 双材料及极点修正Taylor网114.278，采样面积价9.991。保镜点四标定独网|λ|<18.941μ、焦>.298851。全域半径<1.573523，紧带|y|<.03455。续[四分时斜率](scripts/r940_the_area_response_with_separate_endpoint_rounding_and_quarter_link_enclosures.py)。四标网 |λ|<10.969μ，累计纬重排剪切>2700 ppm。共同条件角剪切>3800。分频势双网峰1811/1807。保余项双网344.15/369.02。
-
-[三镜上全谱最优价和真弧长](results/R940-sharp-common-spectrum-on-all-three-mirrors-and-physical-arc-lengths-after-arbitrary-material-changes.md)。任意保轴材料改标后镜网全谱下确界由十二弧真长度决定。四十区间物任靶>29.22181582 ppm，仅保首末镜弧也>20.04895130 ppm。 143姿弧等式实步另网弧差1.951、谱142.363。
 
 [逐点消法移和必要切向导](results/R940-four-normal-orthogonal-stresses-and-the-required-tangential-change-on-the-forty-span-motion.md)。四十区间物一阶任意法移及自由共靶仍>75.24438 ppm。真法图幅≤.001、梯度≤.008仍>41.4624 ppm。一般导改≤.003欲达1 ppm，须有切向导离法移族>32.6181 ppm。 十一姿双切向加独立法移首姿粗52.99、独网110.39。[双材料坐标](notes/R940-local-physical-pulses-and-the-reusable-affine-cell-ceilings.md#double-material-coordinates-after-the-ambient-cubic)首轮实退零。
 
@@ -54,4 +44,4 @@
 
 [全姿实改](notes/R940-local-physical-pulses-and-the-reusable-affine-cell-ceilings.md)。半步独修后六分网误88.108 ppm、焦>1.000448。八十角区非零步复核135.039、焦>1.001051。有号二次时间权89.902，焦>1.00283。首段加权反使第78半步升至94.494 ppm。
 
-[旧85、87、92.05与静态拼接资料](open.md)。
+[镜弧与面积各门、85/87/92.05及静态拼接](open.md)。
