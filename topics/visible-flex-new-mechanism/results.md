@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [五姿之间整腰开领](results/R940-a-tenth-diameter-normal-tube-on-a-common-collar-joining-all-six-actual-intervals-at-one-ppm.md)。同g<1 ppm及整法管.298653，余两盘待闭。
 - [五姿不等速单四次](results/R940-a-single-quartic-for-unequal-end-speeds-on-every-corrected-waist-and-the-same-metric.md)。任两姿间同一g整腰开领<1 ppm，零至末三次不行。
 - [真圆角横圆的内在恢复](results/R940-the-intrinsic-metric-recovers-the-cross-circle-directions-and-excludes-the-rebuilt-rolling-spindle-motions.md)证明这两条重建轨迹各有有限姿的任重标正误差底，数值是否超1 ppm未知。固定输入精化须改变交脊或圆角的一块真开片。
 - [六整短段共靶全材1 ppm](results/R940-six-true-moving-intervals-at-all-five-spheres-share-one-ppm-and-the-entire-tube.md)。原十六层五姿各自仿射段（中央两支）|s|≤1/2同时管≥.298654，末段非中每时材>.89644773兼像正，尚缺跨段与冻结精化。
