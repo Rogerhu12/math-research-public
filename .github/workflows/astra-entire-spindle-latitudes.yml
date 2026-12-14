@@ -1,0 +1,18 @@
+name: Check the entire round component on every true spindle receiver
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_cover_every_latitude_and_both_boundary_wings_on_the_complete_round_component_of_an_inclined_spindle_cap.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  enclose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip -q install python-flint
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_cover_every_latitude_and_both_boundary_wings_on_the_complete_round_component_of_an_inclined_spindle_cap.py
