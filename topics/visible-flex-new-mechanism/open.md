@@ -36,6 +36,8 @@
 
 ## D cap　真位置改形与同一共同度量
 
+[近极限管接触须有正一维测度](results/R940-the-reach-obstruction-for-a-fixed-metric-carries-positive-one-dimensional-measure.md)。同一初球若无任意精度，则给管余线性价格后某极限姿自身饱和集有正一维测度，含短弦退化情形。
+
 [管与上伸长同地](results/R940-highest-stretch-and-an-almost-active-normal-chord-must-meet-on-a-large-displacement-sphere.md)。固定初姿类几乎每个弦阈若有正底，某趋优列最高谱点与近饱和法弦端点同姿同地逼近。
 
 [固定真初姿仅余管](results/R940-one-fixed-initial-sphere-and-a-reach-only-alternative-for-whole-motion-approximation.md)。固定有理初球及度量，三半转、面积元不减、末轴弦差≥.3001D。若正底，所有趋优列均在末姿或趋峰姿逼到管门；零误差列保统一正像差。未得管余列与精确极限。

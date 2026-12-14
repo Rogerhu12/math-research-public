@@ -376,3 +376,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 17:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [非匀94跨扩带](scripts/r940_continue_the_nonuniform_actual_94_span_corrections_across_the_complete_pressure_belt.py)。从49312932879的实际二表和继续，扩细腰到[65,85)，精化后独验1200×11×17。
 
 - 2026-12-14 17:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [双网实轴两组](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md#axis-sector-and-true-terminal-chords-of-the-two-grid-motion)。49331274076/J151800802231，第零组2448对75.15及745603真叶，原轴弦差>.89648629622149。
+
+- 2026-12-14 17:05:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [近极限管接触须有正一维测度](results/R940-the-reach-obstruction-for-a-fixed-metric-carries-positive-one-dimensional-measure.md)。同一初球若无任意精度，则给管余线性价格后某极限姿自身饱和集有正一维测度，含短弦退化情形。 续全域位置和曲率。
