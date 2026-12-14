@@ -353,3 +353,5 @@
 - [R4192](results/R4192-sharper-pullback-costs-for-the-same-material-maps.md) 同一实际映射的拉回价格费用收至.0000162/.000311 ppb，并证初面高阶导数。
 
 - [R4124](results/R4124-physical-map-uses-the-refined-coordinates.md) 非零混合跳跃证真实物面使用新增径向、角向与时间坐标。
+
+- [R4164](results/R4164-finite-angular-refinement-of-actual-graph-fields.md) 新材料场用有限Fourier公式实现，全域实际价差<4e-9 ppb；新增频率对实际映射非零。
