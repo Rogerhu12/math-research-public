@@ -35,6 +35,8 @@
 
 ## D cap　真位置改形与同一共同度量
 
+[实像全保仅角改标后真全时<76.3 ppm](results/R940-one-angular-coordinate-change-keeps-every-image-and-beats-the-76-36529-material-bound.md)。16831d1旧材价>76.3652913，首半35、36同一角移，保达距≥.298749及两标。 续真实材料与物理位置联算。
+
 [实物76.3高区任意应变可由真位置一变逼近](results/R940-every-first-order-metric-change-on-the-remaining-76-3-region-is-available-by-physical-perturbation.md)。七改角径版整峰二矩形、142链接皆非特征，故最优价可保首姿严格下降，未定步长。 原四十区间版同证，78.13867 ppm上仅110格内三小方。 续真实材料与物理位置联算。
 
 [两组真实接触下界](results/R940-two-real-contact-witnesses-above-78-13867-and-76-36529-ppm-before-and-after-the-physical-changes.md)。四十原标>78.1386733 ppm，七改角径版同射线>76.3652913 ppm。 续真实材料与物理位置联算。

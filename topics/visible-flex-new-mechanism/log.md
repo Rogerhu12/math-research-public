@@ -396,3 +396,5 @@
 - 2026-12-14 13:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [四分与50对替换](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md)。p=3原2446对76.5、110与111两格77，17个侧时控制量覆盖两者。新物已证9802对，余2438。
 
 - 2026-12-14 13:32:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。49297363728 全过，原四十区间实物全峰缩至110内三小方及反射，整时非特征，故同有保首姿真下降。见 [高区实应变](results/R940-every-first-order-metric-change-on-the-remaining-76-3-region-is-available-by-physical-perturbation.md#the-original-forty-interval-sphere)。
+
+- 2026-12-14 13:34:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [实像全保仅角改标后真全时<76.3 ppm](results/R940-one-angular-coordinate-change-keeps-every-image-and-beats-the-76-36529-material-bound.md)。16831d1旧材价>76.3652913，首半35、36同一角移，保达距≥.298749及两标。 续全域位置和曲率。
