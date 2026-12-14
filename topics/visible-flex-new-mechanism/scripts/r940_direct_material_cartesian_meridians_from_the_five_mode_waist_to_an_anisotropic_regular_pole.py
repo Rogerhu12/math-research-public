@@ -232,6 +232,20 @@ class GCSystem:
    self.mu=self.rev[self.a0];self.nu=self.rev[self.a1]
    self.Hprofile,self.Hxprofile=metric_profiles(ref,self.x,self.rho)
 
+  self.frozen_metric=cfg.get('frozen_metric')
+  if self.frozen_metric:
+   assert self.metric_profiles and self.mean_profile is None
+   slh=self.h_slice
+   excluded={self.a0,self.m1,self.n0,self.n1}
+   self.free=np.array([j for j in range(at) if j not in excluded and (j<slh.start or j>=slh.stop)])
+   self.rev={int(v):i for i,v in enumerate(self.free)}
+   rows=list(self.free)+[self.m1,self.n1]
+   cols=list(range(len(self.free)))+[self.rev[self.a1],self.rev[self.a1]]
+   vals=[1.]*len(self.free)+[-1.,-1.]
+   self.T0=sp.csr_matrix((vals,(rows,cols)),shape=(at,len(self.free)))
+   self.nz=len(self.free);self.control=np.asarray(self.control_full@self.T0).ravel()
+   self.mu=None;self.nu=self.rev[self.a1]
+
   maps={}
   for name,kind,dx,dt in [('A','a',0,0),('Ax','a',1,0),('At','a',0,1),
                          ('M','m',0,0),('Mx','m',1,0),('Mt','m',0,1),('N','n',0,0),('Nt','n',0,1),('Nx','n',1,0),('H','h',0,0)]:
@@ -287,7 +301,17 @@ class GCSystem:
    for j in self.mean_free:z[self.rev[j]]-=mu*self.mean_profile[j-sl0.start]
   return z
  def full(self,z,tangent=False):
-  ref=self.ref;u=self.T0@z;mu=z[self.mu];nu=z[self.nu]
+  ref=self.ref;u=self.T0@z;nu=z[self.nu]
+  if self.frozen_metric:
+   fm=self.frozen_metric;h2=fm['h2'];kap=1/ref.q
+   mu=np.sqrt(kap*kap+nu*nu+2*ref.C**2*h2)-kap
+   u[self.a0]=mu;u[self.n0]=mu
+   u[self.metric_free]=fm['parameters'];u[self.hi]=h2
+   if not tangent:return u
+   deriv=nu/(kap+mu)
+   T=self.T0+sp.csr_matrix(([deriv,deriv],([self.a0,self.n0],[self.nu,self.nu])),shape=self.T0.shape)
+   return u,T
+  mu=z[self.mu]
   u[self.hi]=(2*mu/ref.q+mu*mu-nu*nu)/(2*ref.C**2)
   if not tangent:return u
   T=self.T0+sp.csr_matrix(([(1/ref.q+mu)/ref.C**2,-nu/ref.C**2],([self.hi,self.hi],[self.mu,self.nu])),shape=self.T0.shape)
@@ -313,6 +337,7 @@ class GCSystem:
   return self.reduce(u)
 
  def values(self,z,jac=False):
+  if self.cfg.get('free_amplitude'):self.e=float(self.control@z)
   if jac:u,T=self.full(z,True)
   else:u=self.full(z)
   P=self.maps;d=self.defects;e=self.e
@@ -329,8 +354,8 @@ class GCSystem:
   stats=dict(peak=float(np.max(abs(residual))),rms=float(np.sqrt(np.mean(residual**2))),
              codazzi_peak=float(np.max(abs(residual[:2*self.nsites]))),gauss_peak=float(abs(gs*f2).max()),
              amin=float(a.min()),curvature=float(curv.max()),hmax=float(abs(h).max()),
-             control=float(self.control@z),pole_mean=float(1/self.ref.q+z[self.mu]),pole_anisotropy=float(z[self.nu]))
-  if self.metric_profiles:stats['metric_parameters']=[float(z[self.rev[j]]) for j in self.metric_free]
+             control=float(self.control@z),pole_mean=float(1/self.ref.q+u[self.a0]),pole_anisotropy=float(z[self.nu]))
+  if self.metric_profiles:stats['metric_parameters']=[float(u[j]) for j in self.metric_free]
   cache=(a,m,n,at,mt,nt,h,K,lp,lm)
   if not jac:return residual,stats,cache
   DK=diag(eh)@(self.KL-2*diag(kb)@P['H'])
@@ -339,6 +364,12 @@ class GCSystem:
   J1=diag(self.r)@P['Mx']+2*diag(self.v)@P['M']-diag(w)@DNt-diag(w*nt)@P['H']
   J2=diag(n)@P['A']+diag(a)@P['N']-2*diag(m)@P['M']-DK
   J=sp.vstack([diag(self.scale)@J0,diag(self.scale)@J1,diag(gs)@J2],format='csr')@T
+  if self.cfg.get('free_amplitude'):
+   f0e=self.r*d['Ax']+self.v*(d['A']-d['N'])-w*d['Mt']
+   f1e=self.r*d['Mx']+2*self.v*d['M']-w*d['Nt']
+   f2e=n*d['A']+a*d['N']-2*m*d['M']
+   de=np.r_[self.scale*f0e,self.scale*f1e,gs*f2e]
+   J=J+sp.csr_matrix(de[:,None])@sp.csr_matrix(self.control[None,:])
   threshold=self.cfg['curvature_soft'];active=curv>threshold
   if active.any():
    ia=np.flatnonzero(active);aa=a[ia];mm=m[ia];nn=n[ia]
@@ -346,11 +377,15 @@ class GCSystem:
    diff=aa-nn;dd=np.maximum(np.sqrt(diff*diff+4*mm*mm),1.e-14);sign=np.where(choose,1.,-1.)
    u2=(1+sign*diff/dd)/2;v2=1-u2;uv=sign*mm/dd
    CJ=diag(np.sign(lam))@(diag(u2)@P['A'][ia]+2*diag(uv)@P['M'][ia]+diag(v2)@DN[ia])@T
+   if self.cfg.get('free_amplitude'):
+    ce=np.sign(lam)*(u2*d['A'][ia]+2*uv*d['M'][ia]+v2*d['N'][ia])
+    CJ=CJ+sp.csr_matrix(ce[:,None])@sp.csr_matrix(self.control[None,:])
    cr=abs(lam)-threshold
   else:CJ=sp.csr_matrix((0,self.nz));cr=np.zeros(0)
   return residual,stats,cache,J,T,CJ,cr
  def valid(self,stats):
-  return np.isfinite(stats['peak']) and stats['hmax']<1.5 and stats['pole_mean']>abs(stats['pole_anisotropy'])+.025
+  window=self.cfg.get('amplitude_window',[-np.inf,np.inf])
+  return np.isfinite(stats['peak']) and stats['hmax']<1.5 and stats['pole_mean']>abs(stats['pole_anisotropy'])+.025 and window[0]<=stats['control']<=window[1]
 
  def solve(self,z,target,stage,out):
   self.e=target
@@ -371,10 +406,13 @@ class GCSystem:
    for trial in range(8):
     SS=sp.diags(1/np.sqrt(dd),format='csc')
     lu=splu((SS@(A+sp.diags(damping*dd,format='csc'))@SS).tocsc(),permc_spec='COLAMD')
-    sol=SS@lu.solve(SS@np.column_stack([b,self.control]))
-    step=sol[:,0]-sol[:,1]*(self.control@sol[:,0])/(self.control@sol[:,1])
+    if self.cfg.get('free_amplitude'):step=SS@lu.solve(SS@b)
+    else:
+     sol=SS@lu.solve(SS@np.column_stack([b,self.control]))
+     step=sol[:,0]-sol[:,1]*(self.control@sol[:,0])/(self.control@sol[:,1])
     for j in range(10):
-     frac=2.**(-j);zz=z+frac*step;zz+=(target-self.control@zz)*direction
+     frac=2.**(-j);zz=z+frac*step
+     if not self.cfg.get('free_amplitude'):zz+=(target-self.control@zz)*direction
      nr,ns,nc=self.values(zz)
      cc=np.maximum(np.maximum(abs(nc[-2]),abs(nc[-1]))-self.cfg['curvature_soft'],0.)
      merit=float(np.mean(nr*nr)+self.cfg['curvature_weight']*np.mean(cc*cc))
@@ -639,14 +677,15 @@ def main():
  linear_error=float(abs((rr-rl)/2.e-6).max())
  log('GC_ZERO',stats=st,linearized_residual=linear_error,fitted_linear_residual=linear_fit_error,seconds=time.monotonic()-START)
  zt=.008*sys0.linear;rt,st,cache,J,T,CJ,cr=sys0.values(zt,True)
- direction=np.sin(.123*np.arange(sys0.nz));direction-=sys0.linear*(sys0.control@direction)
+ direction=np.sin(.123*np.arange(sys0.nz))
+ if not cfg.get('free_amplitude'):direction-=sys0.linear*(sys0.control@direction)
  effect=J@direction;direction/=max(1.,float(abs(effect).max()))
  eps=1.e-6
  plus=sys0.values(zt+eps*direction)[0];minus=sys0.values(zt-eps*direction)[0]
  defect=float(abs((plus-minus)/(2*eps)-J@direction).max())
  log('GC_JACOBIAN',central_step=eps,defect=defect,effect=float(abs(J@direction).max()))
  assert defect<2.e-6
- baseline=FrameRecovery(sys0,z,cfg['recovery_angles']).integrate(-1,out)
+ baseline=None if cfg.get('frozen_metric') else FrameRecovery(sys0,z,cfg['recovery_angles']).integrate(-1,out)
  reports=[dict(stage=-1,linearized_residual=linear_error,recovery=baseline)]
  if cfg.get('restore'):z=restore_coefficients(sys0,cfg)
  for stage,target in enumerate(cfg['amplitudes']):

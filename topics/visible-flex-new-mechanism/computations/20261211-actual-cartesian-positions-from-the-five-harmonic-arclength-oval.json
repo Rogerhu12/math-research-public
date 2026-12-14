@@ -1,11 +1,11 @@
 {
  "ramp": 0.08,
  "tail_length": 0.45,
- "radial_intervals": 72,
- "pole_intervals": 33,
- "pole_terms": 8,
+ "radial_intervals": 160,
+ "pole_intervals": 45,
+ "pole_terms": 10,
  "harmonics": 8,
- "angles": 81,
+ "angles": 65,
  "offsets": [
   0,
   0.173,
@@ -20,29 +20,19 @@
   0.713,
   0.933
  ],
- "check_angles": 137,
- "check_pole": 71,
+ "check_angles": 101,
+ "check_pole": 91,
  "amplitudes": [
-  0.005,
-  0.015,
-  0.03,
-  0.05,
-  0.075,
-  0.11,
-  0.16,
-  0.23,
-  0.31,
-  0.4
+  0.015
  ],
- "iterations": 90,
+ "iterations": 160,
  "damping": 0.00001,
- "tolerance": 2e-8,
+ "tolerance": 2e-9,
  "advance_tolerance": 0.00005,
  "curvature_soft": 4.4,
  "curvature_ceiling": 4.75,
  "curvature_weight": 0.0002,
  "regularization": [
-  0.01,
   0.001,
   0.0001,
   0.00001,
@@ -50,15 +40,17 @@
   1e-7,
   1e-8,
   1e-9,
-  1e-10
+  1e-10,
+  1e-11,
+  1e-12
  ],
- "recovery_angles": 41,
- "recovery_pole": 41,
- "recovery_radial": 201,
- "ode_rtol": 2e-10,
- "ode_atol": 2e-12,
- "purpose": "Select a finite, analytic radial-metric family on the seventh closed reference, while leaving all three whole-sphere shape fields free. Use exact smooth profiles independent of the collocation mesh, exact polar leading geometry, and actual closed-position recovery. Continue toward finite material displacement.",
- "ramp_knots": 13,
+ "recovery_angles": 65,
+ "recovery_pole": 61,
+ "recovery_radial": 401,
+ "ode_rtol": 5e-12,
+ "ode_atol": 5e-14,
+ "purpose": "Freeze one exact seventh-reference rotational metric, including all three smooth-profile coefficients and its polar second coefficient, and refine the spatial shape fields. Free the nonaxisymmetric static amplitude within a prescribed nonzero window instead of imposing a second incompatible constraint. Recover actual closed physical positions and compare with the same frozen metric.",
+ "ramp_knots": 17,
  "canonical_fit": true,
  "mean_profile_gauge": false,
  "mean_control_stations": [
@@ -94,5 +86,22 @@
    1.12,
    0.22
   ]
- ]
+ ],
+ "frozen_metric": {
+  "parameters": [
+   0.023155300553556836,
+   -0.000019657460507477574,
+   -0.002862070481272289
+  ],
+  "h2": -0.0000025505016053288184
+ },
+ "free_amplitude": true,
+ "amplitude_window": [
+  0.0075,
+  0.03
+ ],
+ "restore": {
+  "input": "inputs/gc-state-01.npz",
+  "sha": "10d4ff519a9831c5edbd04e5eef10c923b09b654ed3b83cd017c8575dbb06ced"
+ }
 }

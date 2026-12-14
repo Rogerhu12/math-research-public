@@ -278,3 +278,5 @@
 - 2026-12-14 05:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 C。加 .github/workflows/independent-moving-spindle-constants.yml，从原始几何数独立有理检验多数盘、解析边界和两标切线投影上和。
 
 - 2026-12-14 05:40:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 对四个真时刻联合检验完整二次 Gram 与焦约束。先保持原材标和真中姿。
+
+- 2026-12-14 05:42:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 固定第7参考的三剖面度量及极点二次系数，原生恢复已校验哈希的闭球态；径向增至160段并保8角模，放开非零静态幅度、重算真实位置和完整度量。更新本题workflow以原生下载输入并运行固定g空间细化，不将静态测试当成完整时族。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
