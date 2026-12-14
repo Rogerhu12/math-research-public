@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：4e73de2b524706175e10eab778ecf5d5bd71220d。
+最近已读公开根与本题 README 的提交：48b82e4d157235295768864bdf1a2befd55264ba。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -30,7 +30,7 @@
 
 ## D cap　整闭球实位移
 
-[原四十真物纯径改标过77.25 ppm](results/R940-the-original-forty-span-images-below-77-25-ppm-by-moving-only-the-radial-material-coordinate.md)。物理像、全镜和端点不动，仅3个时角条目的局部径向改标，真全时谱突破原标任靶>77.64180913；保管≥.298749、材>.30018D及像正。 续[实高和逆改标联算](scripts/r940_joint_transverse_and_material_positions_with_one_symmetric_metric_after_all_four_scalar_adjustments.py)。
+[原四十真物纯径改标过77.25 ppm](results/R940-the-original-forty-span-images-below-77-25-ppm-by-moving-only-the-radial-material-coordinate.md)。物理像、全镜和端点不动，仅3个时角条目的局部径向改标，真全时谱突破原标任靶>77.64180913；保管≥.298749、材>.30018D及像正。 续[实高和逆改标联算](scripts/r940_joint_transverse_and_material_positions_with_one_symmetric_metric_after_all_four_scalar_adjustments.py)、[保弧面积](scripts/r940_keep_the_mirror_curves_and_area_while_solving_the_joint_interior_graph_and_material_maps.py)。
 
 [全域等面积且三镜同张量真闭球](results/R940-a-whole-sphere-with-exact-area-everywhere-and-the-entire-metric-on-three-closed-mirrors.md)。同一光滑靶全时面积元处处相同、镜网上全谱零，D<2.986623、管≥.298686>.100007D、同刻材>.30014D及像正。余盘剪切未过。 续盘内实校。
 
