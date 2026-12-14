@@ -43,7 +43,7 @@ def pack_poses(a):
     first=a[:,:,:n]
     second=a[:,:,::-1][:,:,:n].copy()
     second[...,2]*=-1
-    return np.stack((first,second),axis=1).reshape(286,*first.shape[1:]).transpose(0,3,1,2)
+    return np.stack((first,second),axis=1).reshape(2*len(a),*first.shape[1:]).transpose(0,3,1,2)
 
 
 def evaluate(base,factors,T,spatial,co):
@@ -57,7 +57,7 @@ def evaluate(base,factors,T,spatial,co):
 
 def separate(raw,angles,W):
     hi,lo,A,lower,upper=cover(raw,angles,W)
-    out=[];tab=raw.reshape(286,3,-1);nr,na=raw.shape[-2:]
+    out=[];tab=raw.reshape(len(raw),3,-1);nr,na=raw.shape[-2:]
     for thresh,list0 in ((2,lower),(1,upper),(0,lower)):
         count=0
         for idx in np.argsort(-list0):
