@@ -10,7 +10,10 @@ from r940_move_the_entire_thick_sphere_by_three_coupled_cubic_world_coordinate_m
 from r940_release_the_complete_waist_except_its_two_axial_marks_on_the_original_142_link_sphere import waist_columns
 from scipy.optimize import minimize
 from scipy.sparse import csr_matrix,diags,hstack,vstack,kron,eye
-import resource
+import resource,time,sys,json,hashlib
+from pathlib import Path
+import numpy as np
+from r940_a_frozen_intrinsic_center_of_the_real_40_span_inputs_and_independent_physical_updates import Files,Domain,basis,corrected,dot,cross,factor
 
 def maxabs(A):
  return float(np.max(abs(A.data))) if hasattr(A,'data') and A.nnz else 0.
