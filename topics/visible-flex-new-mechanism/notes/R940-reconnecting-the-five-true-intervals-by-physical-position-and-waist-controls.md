@@ -45,3 +45,21 @@ Archive 16741278420 SHA-256 de18b5defb6488f7e36e20a5e7843624e8c772e2ef2870b420c9
 | 9 to 18 | 159749.36 | 8479.60 | 2484.82 | 1.4478 | 1.485371 |
 
 The sampled interior errors decreased but both focal costs cross one. The finer inspection gave a higher peak on the second gap than the step-selection grid, which had reported 1.13554. There is no full-domain assertion from this fit. In particular this diagnostic mean, the straight speed corrections at the waist and the sampled integration should be distinguished from the strict common comparison and exact waist construction.
+
+## Two fixed-center midpoint fits
+
+Freeze all five actual maps and fit one independent midpoint for each gap. This uses the same arithmetic-mean diagnostic. The initial positions use the endpoint chord plus the waist correction, with the two endpoint speed discrepancies multiplied by the **squares** of their respective linear weights. The reference speed is still the mean of just the two endpoint speeds. Each update adds three layers sequentially with 24, 40 and 64 angular spans. Trial steps use a sampled Gram linearization and an active-set penalty on principal curvatures. In the trace job the entire equatorial position and transverse derivative of every change are zero. In the intercept job only the two intercepts are fixed.
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/d54831630282aa63934f34cb99a49e673a8fbc66/topics/visible-flex-new-mechanism/scripts/r940_real_midpoint_fits_at_the_two_prescribed_waist_changes_with_the_original_five_centers_held_fixed.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/d54831630282aa63934f34cb99a49e673a8fbc66/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49269572544](https://github.com/Rogerhu12/math-research-public/actions/runs/49269572544). The two jobs use the same four geometry inputs as above. The common last check uses all the true sixteen-layer radial knots and 317 angular divisions. It gives
+
+| Boundary held | Gap | Peak ppm | RMS ppm | Waist ppm | Focus |
+|---|---|---:|---:|---:|---:|
+| trace | 0 to 9 | 11312.38 | 1300.17 | 1.017 | 1.23289 |
+| trace | 9 to 18 | 8615.67 | 2213.95 | 1.087 | 1.18085 |
+| intercepts | 0 to 9 | 7167.89 | 894.46 | 2012.209 | 1.26809 |
+| intercepts | 9 to 18 | 2476.06 | 416.78 | 883.256 | 1.28102 |
+
+- [rolling_disk (trace)](https://github.com/Rogerhu12/math-research-public/actions/runs/49269572544/job/151584047124), archive 16742481444 SHA-256 62d8746f2bb0af27d824f2b2c0f7488e8b1d2ab3fedce5d0231f242087be48ee, transfer.npz SHA-256 80cb50bfa0da4bb12922c047c2e1c40e3a5b62f29cecd887b448ba9106441f77.
+- [rolling_disk (intercepts)](https://github.com/Rogerhu12/math-research-public/actions/runs/49269572544/job/151584046338), archive 16742662390 SHA-256 4bc1574f7c4a6f4c5ca63765a3235223d93a0caab27433ce0fcaa35ad18e59ae, transfer.npz SHA-256 6977e38357c41bbd7f1132ce5d5525c70b3f2584c4c280845556e18176d2cb2f.
+
+These fits fail at a single intermediate position in each gap. With the intercepts alone constrained, the first gap's worst sampled curvature occurs at $v=.0087$, longitude $.019821$, and the second's at $v=.0117$, longitude $.044597$. Neither result provides a lower bound against other fits.

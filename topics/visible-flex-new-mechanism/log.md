@@ -247,3 +247,4 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 10:59:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [球面中点保面积内盘修正](results/R940-exact-spherical-midpoint-corrections-are-dense-with-the-whole-mirror-jet-fixed.md)。保镜网一喷的连续等面积改标可用有理多项式有限复合在C¹任逼，严格剪切门等价。 续全域位置和曲率。
 
 - 2026-12-14 11:00:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。累计纬重排实际双网内域剪切皆>2700 ppm。真四标场独网 |λ|<10.969μ、焦>.298851；近点位移不能代谱。
+- 2026-12-14 11:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [两中姿各三层独立内盘检验](notes/R940-reconnecting-the-five-true-intervals-by-physical-position-and-waist-controls.md)。49269572544 两截点锁定时峰7168与2476 ppm，整腰锁定11312与8616，两组均超焦。
