@@ -25,15 +25,7 @@ def config_at(sha,relative):
 
 
 def extract(root,path):
-    value=root
-    try:
-        for key in path:
-            value=value[key]
-    except (KeyError,IndexError,TypeError):
-        return None
-    if isinstance(value,(bool,int,float)) and math.isfinite(value):
-        return value
-    return None
+    return identities.shared_extract(math, root, path)
 
 
 def nonspace(chars):
@@ -41,26 +33,7 @@ def nonspace(chars):
 
 
 def json_value(first,chars,keep):
-    depth=0
-    string=False
-    escaped=False
-    chunks=[]
-    for ch in itertools.chain((first,),chars):
-        if not string and depth==0 and ch in ",]}:":
-            return (json.loads("".join(chunks)) if keep else None),ch
-        if keep:
-            chunks.append(ch)
-        if string:
-            if not escaped and ch=='"':
-                string=False
-            escaped=not escaped and ch=="\\"
-        elif ch=='"':
-            string=True
-        elif ch in "[{":
-            depth+=1
-        elif ch in "]}":
-            depth-=1
-    raise ValueError("incomplete scientific JSON value")
+    return identities.shared_json_value(itertools, json, first, chars, keep)
 
 
 def phase_rows(path):
@@ -127,47 +100,7 @@ def measured_file(path,whole_sha,kind,selected_json):
 
 
 def documents(value,note):
-    records,docs=identities.documents(value,note)
-    root=Path(value["command"][-1])
-    summary=root/"summary.json"
-    if not summary.is_file():
-        return records,docs
-    config=config_at(value["source_commit"],value["scientific_inputs"]["parameters"]["path"])
-    with summary.open() as handle:
-        phase=json.load(handle)
-    status={}
-    report_ids={}
-    metrics={}
-    mesh_ids={}
-    for mode,raw in phase.get("branches",{}).items():
-        status[mode]={k:raw[k] for k in ("pid","started_utc","finished_utc","returncode",
-                         "start_failure","returned_exception_type","reports_returned","expected_reports") if k in raw}
-        for level in config["levels"]:
-            for kind in config["logical_reports"]:
-                path=root/mode/(kind+"-"+str(level)+".json")
-                if not path.is_file():
-                    continue
-                row=identities.identity(path,root)
-                report_ids[row["path"]]=[row["bytes"],row["sha256"]]
-                selects=config["finite_conclusion_paths"].get(kind,{})
-                if not selects and kind!="meshes":
-                    continue
-                try:
-                    numeric,meshes=measured_file(str(path),row["sha256"],kind,
-                                         json.dumps(selects,sort_keys=True))
-                except (ValueError,KeyError,RuntimeError,OSError):
-                    continue
-                if kind=="meshes":
-                    mesh_ids[row["path"]]=meshes
-                if numeric:
-                    metrics[row["path"]]=numeric
-    records["original_processes"]=status
-    records["original_report_whole_identities"]=report_ids
-    if mesh_ids:
-        records["actual_mesh_phase_bytes_sha256"]=mesh_ids
-    if metrics:
-        records["actual_level_scientific_conclusions"]=metrics
-    return records,docs
+    return identities.shared_documents(Path, config_at, identities, json, measured_file, value, note)
 
 
 if __name__=="__main__":

@@ -352,3 +352,17 @@ def shared_observed_shape(geometry, np, j):
 def shared_box(F, s):
     r=F(s)
     return dict(value=float(r),numerator=str(r.numerator),denominator=str(r.denominator))
+
+
+# Common driver formulas retain their caller-supplied dependencies.
+def shared_finite_record(np, v):
+    bad=[]
+    def visit(x,path):
+        if isinstance(x,np.generic):x=x.item()
+        if isinstance(x,np.ndarray):x=x.tolist()
+        if isinstance(x,dict):return {k:visit(a,path+[str(k)]) for k,a in x.items()}
+        if isinstance(x,(list,tuple)):return [visit(a,path+[str(i)]) for i,a in enumerate(x)]
+        if isinstance(x,float) and not np.isfinite(x):
+            bad.append(dict(path=path,reported_ieee=str(x)));return None
+        return x
+    return visit(v,[]),bad

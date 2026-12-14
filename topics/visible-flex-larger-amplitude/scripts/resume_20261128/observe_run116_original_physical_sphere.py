@@ -47,45 +47,11 @@ def summary_headlines(records):
 
 
 def exception(path):
-    if not path.is_file():
-        return None
-    with path.open("rb") as f:
-        f.seek(0,2)
-        f.seek(max(0,f.tell()-16384))
-        tail=f.read().decode("utf8",errors="replace").splitlines()
-    for line in reversed(tail):
-        if re.match(r"^[a-zA-Z_][a-zA-Z0-9_.]*(?:Error|Exception):",line):
-            return line[:500]
-    return None
+    return identities.shared_exception(re, path)
 
 
 def documents(value,note):
-    root=Path(value["command"][-1])
-    if not root.is_dir():
-        return {},{}
-    final=bool(value.get("terminal"))
-    records={}
-    source=root/"summary.json"
-    if source.is_file():
-        records["summary"]={"file":identities.identity(source,root)}
-        original=json.loads(source.read_text())
-        if "original_scientific_pid" in original:
-            records["original_scientific_process"]=select(original,("original_scientific_pid","returncode","status"))
-        if "branches" in original:
-            branches={}
-            for name,x in original["branches"].items():
-                branch=select(x,("pid","returncode","started_utc","finished_utc","returned_exception_type","reports_returned","expected_reports","start_failure","message"))
-                log=root/name/"original-stdout-stderr.log"
-                if branch.get("returncode") is not None and log.is_file():
-                    branch["stdout_stderr"]=identities.identity(log,root)
-                    if branch["returncode"]:
-                        branch["exception"]=exception(log)
-                branches[name]=branch
-            records["original_processes"]=branches
-    if final and value.get("child_returncode") not in (None,0):
-        records["original_driver_error"]=exception(root.parent/"complete-scientific-stdout-stderr.log")
-    records["physical_return"]=summarize(root,terminal=final)
-    return (records if final else summary_headlines(records)),{}
+    return identities.shared_documents_observe_run116_original_physical_sphere(Path, exception, identities, json, select, summarize, summary_headlines, value, note)
 
 
 if __name__=="__main__":

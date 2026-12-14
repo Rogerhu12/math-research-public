@@ -46,41 +46,15 @@ def pick(d,keys):
 
 
 def physical(v):
-    if not isinstance(v,dict):
-        return v
-    return {k:dict(**pick(t,("requested_phases","returned_phases","original_failures")),
-                   extrema=pick(t.get("extrema",{}),SHAPE)) for k,t in v.items()
-            if k in ("inner","outer") and isinstance(t,dict)}
+    return inherited.shared_physical(SHAPE, pick, v)
 
 
 def reduce_three(data):
-    if not isinstance(data,dict):
-        return {}
-    if "error" in data:
-        return {"error":deepcopy(data["error"])}
-    out={}
-    for side,y in data.items():
-        if not isinstance(y,dict):
-            continue
-        a=pick(y,("requested_phases","returned_phases","angles","evaluated_dwell_longitudes",
-                  "zero_width","positive_but_three_distinct_labels_unrepresentable","initial_error"))
-        a["errors"]=y.get("errors",[])
-        a["worst"]={}
-        for key,row in y.get("worst",{}).items():
-            a["worst"][key]=pick(row,("value","waypoint","phase","psi","upper_to_lower_arclength",
-                                 "initial_qq","initial_lq","actual_qq","actual_lq","represented_actual_operator",
-                                 "actual_world_direction_derivative_squared","dwell_start","dwell_length"))
-        out[side]=a
-    return out
+    return inherited.shared_reduce_three(deepcopy, pick, data)
 
 
 def repo_headlines(records):
-    compact=original_durable(records)
-    chosen={k:compact[k] for k in COMPACT if k in compact}
-    for k,v in compact.items():
-        if "mesh" in k or k in ("terminal_supplements","summary","complete_returned_terminal_meshes"):
-            chosen[k]=v
-    return chosen
+    return inherited.shared_repo_headlines(COMPACT, original_durable, records)
 
 
 def documents(value,note):

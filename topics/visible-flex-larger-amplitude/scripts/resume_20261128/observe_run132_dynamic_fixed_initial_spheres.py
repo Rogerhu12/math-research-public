@@ -25,26 +25,7 @@ runner=identities.runner
 
 
 def documents(value,note):
-    root=Path(value["command"][-1])
-    records=summarize(root,value["matrix_family"],bool(value.get("terminal")))
-    if value.get("child_returncode") not in (None,0):
-        log=root.parent/"complete-scientific-stdout-stderr.log"
-        if log.is_file():
-            with log.open("rb") as stream:
-                stream.seek(0,2)
-                stream.seek(max(0,stream.tell()-16384))
-                lines=stream.read().decode("utf8","replace").splitlines()
-            for line in reversed(lines):
-                if re.match(r"^[a-zA-Z_][a-zA-Z0-9_.]*(?:Error|Exception):",line):
-                    records["last_original_exception"]=line[:500]
-                    break
-    observed=records.get("terminal")
-    if isinstance(observed,dict) and "identity" in observed:
-        for m in observed.get("meshes",[]):
-            path=root/"terminal"/m["path"]
-            if path.is_file():
-                m["actual_runner_file"]=identities.identity(path,root)
-    return (records if value.get("terminal") else durable(records)),{}
+    return identities.shared_documents_observe_run132_dynamic_fixed_initial_spheres(Path, durable, identities, re, summarize, value, note)
 
 
 def durable(records):

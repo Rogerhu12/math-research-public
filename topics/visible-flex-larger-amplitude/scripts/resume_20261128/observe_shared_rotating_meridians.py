@@ -50,33 +50,7 @@ def chart_blocks(source):
 
 
 def width_statistics(rows):
-    if not isinstance(rows,list):
-        return rows
-    columns={}
-    def visit(value,path,phase):
-        if isinstance(value,(list,dict)) and value:
-            pairs=enumerate(value) if isinstance(value,list) else value.items()
-            for key,entry in pairs:
-                visit(entry,path+(key,),phase)
-            return
-        cell=columns.setdefault(path,{"present":0,"finite":0,"null":0})
-        cell["present"]+=1
-        if value is None:
-            cell["null"]+=1
-        elif isinstance(value,(int,float)) and math.isfinite(value):
-            cell["finite"]+=1
-            if "least" not in cell or value<cell["least"][0]:cell["least"]=[value,phase]
-            if "greatest" not in cell or value>cell["greatest"][0]:cell["greatest"]=[value,phase]
-            if path[-1] in ("points","angular_rays_with_sampled_C_sign_span","angular_ray_count"):
-                cell["sum"]=cell.get("sum",0)+value
-        else:
-            examples=cell.setdefault("distinct_typed_values",[])
-            if not any(type(v) is type(value) and v==value for v in examples):examples.append(value)
-    for row in rows:
-        for key,value in row.items():
-            if key!="phase":visit(value,(key,),row["phase"])
-    return {"returned_phase_count":len(rows),"typed_path_extrema":[
-        {"path":list(path),**facts} for path,facts in columns.items()]}
+    return density.shared_width_statistics(math, rows)
 
 
 def full_width(source):

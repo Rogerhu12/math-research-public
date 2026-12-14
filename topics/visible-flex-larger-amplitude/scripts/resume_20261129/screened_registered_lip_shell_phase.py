@@ -36,16 +36,7 @@ def native(v):
 
 
 def finite_record(v):
-    bad=[]
-    def visit(x,path):
-        if isinstance(x,np.generic):x=x.item()
-        if isinstance(x,np.ndarray):x=x.tolist()
-        if isinstance(x,dict):return {k:visit(a,path+[str(k)]) for k,a in x.items()}
-        if isinstance(x,(list,tuple)):return [visit(a,path+[str(i)]) for i,a in enumerate(x)]
-        if isinstance(x,float) and not np.isfinite(x):
-            bad.append(dict(path=path,reported_ieee=str(x)));return None
-        return x
-    return visit(v,[]),bad
+    return eq.shared_finite_record(np, v)
 
 
 def jj(v):return (json.dumps(v,sort_keys=True,separators=(",",":"),allow_nan=False,default=native)+"\n").encode()

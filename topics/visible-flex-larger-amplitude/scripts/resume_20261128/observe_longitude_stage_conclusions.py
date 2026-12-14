@@ -17,16 +17,7 @@ def nonspace(chars):
 
 
 def key_word(first,chars):
-    if first!='"':
-        raise ValueError("expected a stage object key")
-    raw=[first]
-    escaped=False
-    for c in chars:
-        raw.append(c)
-        if not escaped and c=='"':
-            return json.loads("".join(raw))
-        escaped=not escaped and c=="\\"
-    raise ValueError("incomplete stage key")
+    return identities.shared_key_word(json, first, chars)
 
 
 def value_word(first,chars,keep,count_rows):
@@ -101,25 +92,7 @@ def finite_record(name,whole_sha256):
 
 
 def documents(value,note):
-    records,docs=identities.documents(value,note)
-    root=Path(value["command"][-1])
-    stages={}
-    for path in sorted(root.glob("stage-*-return.json")):
-        sha=identities.identity(path,root)["sha256"]
-        stages[path.name]=finite_record(str(path),sha)
-    if stages:
-        records["finite_stage_conclusions"]=stages
-    meshes={}
-    for path in sorted(root.rglob("closed-geometry-index.json")):
-        index=identities.identity(path,root)
-        data=selected_fields(path,{"meshes","point_sha256","complete_requested_meshes"})
-        rows=[{k:item[k] for k in ("phase","path","bytes","sha256","ply_bytes","ply_sha256")}
-              for item in data["meshes"]]
-        meshes[index["path"]]=dict(original_index=index,point=data["point_sha256"],
-                       all_requested_meshes=data["complete_requested_meshes"],files=rows)
-    if meshes:
-        records["returned_mesh_identities"]=meshes
-    return records,docs
+    return identities.shared_documents_observe_longitude_stage_conclusions(Path, finite_record, identities, selected_fields, value, note)
 
 
 if __name__=="__main__":

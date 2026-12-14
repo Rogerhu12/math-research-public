@@ -167,3 +167,5 @@
 2026-12-14 04:59 UTC Astra-larger-6b811939-20261207 R3580. Certified the true initial Gram by direct positive and negative signed cosine-polynomial tests. Inserted one common initial segment to transfer complete-motion comparisons, with two strict decreases for the full reference and four for one fixed attenuated reference.
 
 2026-12-14 05:01 UTC Astra-larger-6b811939-20261207 R3532. Certified the whole pressure movie by sharpening only 73 unresolved shoulder strips. Frozen end joins preserve the fixed initial metric, full time domain, embedding, reach and visible displacement; metric refinement remains open.
+
+2026-12-14 05:05 UTC Astra-larger-6b811939-20261207 Shared 16 identical routines and 65 calls in existing dependency modules, preserving public interfaces, imports and complete bodies. The two internal recursive visitors remain private to each call. Source shrank by 30,391 bytes; continued the same physical refinement.
