@@ -250,3 +250,40 @@ The three secant predictors have actual errors 49.5661, 49.0324 and 48.5123 ppm,
 The next predictor uses the three accepted physical positions, including their corresponding input metric parameters, in a quadratic interpolation in the true chord. It will still be evaluated by the full actual metric and curvature gates before use. During input search, an independent .25 ppm stopping tolerance is sufficient before taking the next step; trying to reach the earlier $2e-9$ target at each changing input needlessly repeated already sub-ppm corrections. This change applies only to the input search. The separate frozen-$g$ convergence test retains its $5e-12$ target.
 
 These three states have different comparison metrics. No continuous fixed-$g$ flex, large normalized displacement, or nonzero physical-image motion is claimed. Report digest: `93301f84a8fd3b5b964c540b57ed108d1d671ecdb729a7df2487f41c8f637f9d`; archive 16760553978 SHA-256 b4fc77d7b0e96b0ff90d34d7efdc3d1f07e29eea019cf523098a19372327449d. Runtime 2433.949 seconds; memory 5154 MiB.
+
+## 2026-12-14 — Free both complete axisymmetric metric coefficients
+
+The previous exact zero-mode elimination extends to the angular coefficient:
+$$
+q_F=\langle |F_x|^2\rangle_\theta,\qquad
+Q_F=\langle |F_\theta|^2\rangle_\theta,\qquad
+g_F=q_F\,dx^2+Q_F\,d\theta^2.
+$$
+The material reflection symmetries force the averaged mixed coefficient to vanish. For the same physical ansatz, exact isometry to a diagonal axisymmetric metric is therefore equivalent to vanishing of
+$$
+R_0=|F_x|^2/q_F-1,\quad
+R_1=\sqrt2\,F_x\cdot F_\theta/\sqrt{q_FQ_F},\quad
+R_2=|F_\theta|^2/Q_F-1.
+$$
+This is an identity and imposes no finite preselected radial profile on either target coefficient. In C2,
+$$
+Q_F=\tfrac12\sum_n(2n+1)^2(U_n^2+V_n^2)
+       +\tfrac12\sum_{n\ge1}(2n)^2Z_n^2.
+$$
+In C3 the horizontal summand is $\sum_k(1+3k)^2W_k^2$, and the vertical frequency is $3n$. Background terms are included before taking squares. Both means are computed by exact angular orthogonality and independently checked against the sampled trigonometric integral.
+
+The additional exact Jacobian terms are
+$$
+\delta R_1=
+ \frac{\sqrt2(\delta F_x\cdot F_\theta+F_x\cdot\delta F_\theta)}
+      {\sqrt{q_FQ_F}}
+ -\frac{R_1}{2}\left(\frac{\delta q_F}{q_F}+
+                         \frac{\delta Q_F}{Q_F}\right),\qquad
+\delta R_2=\frac{2F_\theta\cdot\delta F_\theta}{Q_F}
+ -(R_2+1)\frac{\delta Q_F}{Q_F},
+$$
+where $\delta Q_F=2\langle F_\theta\cdot\delta F_\theta\rangle_\theta$. The source retains the actual physical Gram in its curvature calculation; the freely chosen comparison coefficients are used only to normalize the metric residual.
+
+The existing pole constraints imply $q_F=1+O(\rho^2)$ and $Q_F=\mathrm{cut}^2\rho^2+O(\rho^4)$ with even expansions, while both coefficients are even at the waist. They consequently define a regular closed comparison metric wherever the physical rank is positive. The C2 and C3 position matching conditions remain unchanged.
+
+This branch is a wider **static input search**, starting from the same three actual .073/.074/.075 states. It permits changes of the radius profile that the previous branch prohibited. An accepted final input must subsequently freeze both complete functions $q_F,Q_F$ and pass the refinement test. Intrinsic phase shifts of a single such surface keep its physical image unchanged, so this reduction alone cannot satisfy the requested nonzero image displacement.
