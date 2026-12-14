@@ -213,3 +213,87 @@ $$
  \end{aligned}
 $$
 But $F'(W)\cos^2 W\le a(X_0-.15+R)+2bRW_0-P<0$ in both rows. Direct evaluation at $W_0$ gives $F(W_0)>.00135$ and $F(W_0)>.00039$ respectively. For these decimals one may enclose sine and cosine as before and use $\operatorname{asinh}(\tan W)=\operatorname{atanh}(\sin W)$, summing the first 15 positive terms of the latter series and bounding the tail by $\sin^{31}W/[31(1-\sin^2 W)]$. Both contradictions prove (4).
+
+## Testing a proposed constant negative belt before solving for the cap
+
+Here is a direct upper bound for the outward turn from a full initial curvature profile. It keeps the actual characteristic feet. Use a smooth exact realization on a belt of metric
+$$
+       dy^2+J(y)^2 ds^2,\qquad J(y)=\cosh(ky),\quad k>0,
+$$
+with the three mirrors, physical waist arclength $s$ and positive waist rate $a_0(s)$. The mixed curvature vanishes on the waist by reflection. Write $L$ for the waist quarter-length, $R$ for the reach lower bound and $d$ for the proposed belt depth. For $0\le y\le d$ define
+$$
+ C(y)=ky+L(J(y)-1)/R,\qquad
+ E(y)=ky[C(y)+kL\delta] .
+$$
+The test below assumes
+$$
+       2C(d)<\pi/2,\qquad E(d)<\delta,\qquad
+       \max_s\arctan(k/a_0(s))+\delta<\pi/2.                     \tag{11}
+$$
+If $a_0$ is nondecreasing from the short to the long mirror, let $a_*(b)$ be its value after the first $b$ radians of turning from the short mirror. Then the short meridian's total outward turn is at most
+$$
+             \int_0^d k\tan\big(\arctan(k/a_*(ky))+E(y)\big)\,dy. \tag{12}
+$$
+
+To verify this, use entries $a,m,n$ of $dN$ in the parallel and meridian frame. With $H=J'/J$, put
+$$
+ F=\arctan((k+m)/a),\qquad G=\arctan((k-m)/a),\qquad
+ D_+=\partial_y+\frac{\tan G}{J}\partial_s,\quad
+ D_-=\partial_y-\frac{\tan F}{J}\partial_s .
+$$
+Start with $F=G=f(s)=\arctan(k/a_0(s))$. The [constant-curvature characteristic equations](./R940-a-one-sign-mixed-curvature-forces-the-mirror-order-on-the-entire-positive-cap.md#3-sign-on-the-flared-belt-including-points-arbitrarily-near-either-mirror) are $D_+F=H\tan G$, $D_-G=H\tan F$. Work first while both angles stay in $(0,\pi/2)$. On a lifted waist let $\Delta s,\Delta b$ be the initial arclength and turning between the two feet. The integral of $Ja$ between the characteristics has derivative $-2k+J'\int n\,ds$ by Codazzi. Here $-1/R\le n<0$, and the interval shrinks. Thus
+$$
+             2ky\le\Delta b\le2ky+(J(y)-1)\Delta s/R .
+$$
+Before the first $\Delta b=\pi/2$ we have $\Delta s\le2L$ by periodicity, so (11) prevents this first event and $\Delta b\le2C(y)$.
+
+Give each initial foot the coordinate $d\xi=ds/(2\sin f)$ and write $u,v$ for the $D_+,D_-$ feet respectively. Then
+$$
+           y_v=\cos G,\quad y_u=-\cos F,\quad
+           F_v=H\sin G,\quad G_u=-H\sin F.
+$$
+Indeed these identities for $y$ hold initially by the two slopes. Equating the mixed derivatives of $s$ from $s_v=y_v\tan G/J$ and $s_u=-y_u\tan F/J$ gives $y_{uv}=-H y_u y_v\tan F\tan G$, so $y_v/\cos G$ and $y_u/\cos F$ stay constant along the required characteristics. Their coordinates are regular by the transverse slopes and uniqueness of the smooth flows.
+
+While the increases over the respective foot values are at most $\delta$, integrate $F_v$ using $\sin G\le\sin f(v)+\delta\cos f(v)$, where $f(v)$ means the starting value at that foot. Since $H\le k^2y$ up to the proposed point, this gives
+$$
+     F-f(u)\le ky(\Delta b+k\delta\Delta s)/2\le E(y).
+$$
+The other bound is identical after reversing the waist direction. Thus (11) keeps the increases below $\delta$ throughout. The angles cannot leave the indicated interval since they do not decrease on their own characteristics and $a=2k/(\tan F+\tan G)$ stays positive. On the short mirror the two feet are symmetric, so each has initial turning at least $ky$ from it. Here $F=G$ and $n=-k\tan F$. This proves (12).
+
+### An example with an exponential rate
+
+To state the geometry used for this example explicitly, assume $X\ge1.327$, $D\le2.9184$, $X-Y\ge .30D$, $R=.1D$. Use $L=1.5343981$, $k^2=.2$ and
+$$
+  a_0(s)=p\exp(1.9(1-\cos(\pi s/L))),\qquad
+         .0719<p<.0721,\quad 0\le s\le L
+$$
+from the short end, with quarter turn $\pi/2$. The range includes the normalized value since
+$$
+ p=\frac{\pi/2}{L e^{1.9}\sum_{j\ge0}(.95)^{2j}/(j!)^2},
+$$
+by expanding the exponential and averaging even powers of cosine. Both meridional rates on this belt are negative since they start negative and their products with the other principal rates on the mirrors remain $-k^2$.
+
+Equation (5) gives $d<.54$ here. For detail, until the long-axis outward angle reaches $\pi/2$ its inner center's horizontal coordinate grows by at least $2R(1-\cos\beta)$ by integrating $(1+R\beta')\sin\beta$. Reaching $\pi/2$ would exceed $P$ since $X+R>P$. Thus the argument of (5) applies through length $.54$ if available, using $s\tan(\beta/2)\le .54<X$. Yet $P^2-x^2<.54^2$.
+
+Use $R>.265$, $L<1.535$ and $\delta=.12$. At $.54$, $2C<.83$ and $E<.1193$, so (11) holds. Here is a small upper sum for (12) on $[0,.54]$.
+
+| Left end $y$ | Test arclength $s$ | Lower bound $b$ for $a_*(ky)$ | Upper bound on integrand through $y+.06$ |
+|---:|---:|---:|---:|
+| 0 | 0 | .0719 | 2.84 |
+| .06 | .316 | .105 | 1.98 |
+| .12 | .505 | .18 | 1.17 |
+| .18 | .620 | .27 | .79 |
+| .24 | .700 | .36 | .60 |
+| .30 | .760 | .46 | .49 |
+| .36 | .810 | .56 | .42 |
+| .42 | .850 | .65 | .38 |
+| .48 | .890 | .76 | .35 |
+
+For each positive left end, the 128 equal right rectangles for $\int_0^s a_0$ at $p=.0721$ sum to less than $.4472 y$, and the value at $s$ with $p=.0719$ exceeds $b$. The last column uses $k(k+b\tan E)/(b-k\tan E)$ with $k=.447214$ and $E$ evaluated at the right end using the indicated conservative constants. These comparisons can be made by Taylor sums through degree 24 for exponential and trigonometric functions with absolute remainder below $10^{-10}$ on arguments of modulus at most $2.5$, using the earlier bounds on $\pi$. The total turn is below $.55$.
+
+Suppose there remains at most $.004$ of arbitrary transition, then both meridians turn monotonically inward to the pole with $\alpha_X-\alpha_Y$ nonincreasing there. This is impossible. The individual belt turns are less than $\pi/2$ by the two estimates above. On the transition each angle changes by at most $.004/.265$, and the long-axis angle at belt exit has modulus below $1.4$ by $x+2R(1-\cos\beta)\le P$. Thus the mean height is nondecreasing throughout. The angle difference is at most $.55+.008/.265$ at every depth. Integrating the first component of (7) with exactly equal speeds gives
+$$
+           X-Y=2\int\tan((\alpha_X-\alpha_Y)/2)\,dm_2
+               \le D\tan((.55+.008/.265)/2)<.30D .
+$$
+This test requires the stated cap order and transition length. It does not infer them for an arbitrary extension of this initial waist.
