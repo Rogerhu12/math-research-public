@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：bf6482fafd991749373f1d38710e0c5a53ae695b。
+最近已读公开根与本题 README 的提交：1543400f24d71b570406069a138c175958469736。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -10,7 +10,7 @@
 
 [固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同g实际最佳.0001619 ppm，径向再细停.0001646，续角/极。自由g局部角场幅.04实际.3892 ppm、四标.08230，幅.045达6.852 ppm；96频后续已加a/m局部场。大幅、真像及全时仍缺；整族79 ppm见D节。
 
-[纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：新C3闭球幅.015实际.27053 ppm、真对跖弦.03328；幅.022升20.15 ppm，续角径精化及小步。η端价不补外喷匹配；三模平端逆、宏幅与换像均缺。
+[纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：C3闭球幅.015实际.01497 ppm，幅.016实际.07623 ppm、真对跖弦.03534；续小步和径向均项。全g仍在选，宏幅、平端匹配和真换像均缺。
 
 [三GC缺陷到实际度量与曲率](results/R940-three-gauss-codazzi-defects-control-the-actual-polar-metric-and-curvature.md)：正则极点带权双积分无指数损失，含全部Codazzi、Gauss及实际腰修正；须包全域残差和角一导，尚无候选严界。
 
