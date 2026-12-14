@@ -494,3 +494,5 @@
 - 2026-12-14 02:40:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[连续族复核](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 原142段106 ppm与五姿全材1 ppm严证保留。十七姿新场工作19.2518 ppm/焦.9976005，独立733角×11径回查为20.7508 ppm/焦1.0109708，未过全材。228段和强正则场亦曾焦超。原中球首步未接受；材重标仍余298.79 ppm标量窗。续全域曲率受控真改形与测地坐标检查。
 
 - 2026-12-14 02:40:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [整周肩越最小腰率](results/R940-characteristic-turning-crosses-the-minimum-curvature-threshold-on-a-large-marked-stadium-and-both-sign-changes.md) 双特征足转角分离、升负率混合，J′(1.60)>.00317跨实际最小腰率<.00301。整周至两简单变号与真正肩，全同旋转靶，D<9.7、管≥1.01、材>3.06且像变；余完整正帽至极及镜盘。
+
+- 2026-12-14 02:41:43 UTC 核对独立复查参数，焦值的归一半径为 R=.298699，已改正正文数值；原十六层五姿认证 .298654 与此新输入分开。

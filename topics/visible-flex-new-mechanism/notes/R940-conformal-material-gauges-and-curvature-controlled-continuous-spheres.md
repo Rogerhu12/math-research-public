@@ -130,7 +130,7 @@ The saved field from run 49179320367 was restored byte for byte, including all t
 
 The previous working grid had 509 angular intervals and seven radial offsets. On that grid its common comparison tensor achieved 19.251794553 ppm and the largest dimensionless focal value was .9976004924. These were sampled measurements.
 
-On the new grid, the optimized pointwise comparison gives 20.750820988 ppm. The pairwise lower bound is 20.696942919 ppm. The independent fifth noncentral pose has focal value 1.0109708060302698 at material coordinates (v,phi)=(.1387384,.5100266381680564), using the same requested radius .298654. Its numerical point value exceeds one. Six other noncentral poses also exceed one, with maxima 1.0049421, 1.0008373, 1.0078200, 1.0014927, 1.0010627 and 1.0019128. The middle remains below one on this grid.
+On the new grid, the optimized pointwise comparison gives 20.750820988 ppm. The pairwise lower bound is 20.696942919 ppm. The independent fifth noncentral pose has focal value 1.0109708060302698 at material coordinates (v,phi)=(.1387384,.5100266381680564), using the same requested radius .298699. Its numerical point value exceeds one. Six other noncentral poses also exceed one, with maxima 1.0049421, 1.0008373, 1.0078200, 1.0014927, 1.0010627 and 1.0019128. The middle remains below one on this grid.
 
 The marked waist half-chord difference is unchanged at .8964881274045768. The initial sampled position radius is 1.493192299683324. Those surviving witnesses do not repair the focal failure. The output is an audit of the same physical maps and does not certify their reach. It also supplies no intervening physical poses.
 
