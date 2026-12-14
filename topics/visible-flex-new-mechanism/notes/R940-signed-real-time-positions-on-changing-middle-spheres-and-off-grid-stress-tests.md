@@ -540,3 +540,23 @@ For the time-sample column use the unadjusted difference norm in the original wh
 | 3 | 91.296244 | 90.241931 | 1.00539908 |
 
 For the first row use the newly made table, not the zero comparison used in the course of constructing it. The last active control at the fixed table is 0, at $v=.2739018$, angular coordinate .867623963898. The peak of the focal test is over the interior time samples and the link endpoints. Even the starting data are outside the allowed focal budget on this grid. Thus the sampled decrease with a fixed comparison persists but the old apparent curvature slack does not. This concerns the physical position corrections in the 620-interval solve, leaving the rigorous tube of the original 142 pieces intact. Use explicit curvature repair in the trajectory selection as well as in the local updates.
+
+## A common vertical stretch of the original continuous movie
+
+Numerical evidence. This experiment applies the same Cartesian map diag(1,1,z) to every original physical position and to the actual reference middle. It starts from the certified 142-piece movie, with none of the extra 310-position correction fields. It changes the input geometry. The sampled calculation is [the vertical-scale script](https://github.com/Rogerhu12/math-research-public/blob/a7e669325c91493c3946d86b929d3ae2dcf7fd78/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/a7e669325c91493c3946d86b929d3ae2dcf7fd78/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49188067580. The nine scale factors, all original construction dependencies and all source hashes are in those parameters. At each of the 71 first-half pieces the five times 0, .25, .5, .75, 1 are evaluated on 174 angular intervals and the six prescribed radial offsets. The exchanged half has the same extrema.
+
+| Vertical factor | Sampled relative metric error in ppm | 1/(2 max initial radius times max curvature) | Initial waist gap/(2 max initial radius) |
+|---|---|---|---|
+| 0.992 | 8727.308415 | 0.099277829 | 0.300821711 |
+| 0.995 | 5464.564650 | 0.099792542 | 0.300587009 |
+| 0.997 | 3300.739643 | 0.100135639 | 0.300428967 |
+| 0.999 | 1153.405844 | 0.100417021 | 0.300270858 |
+| 1 | 97.945824 | 0.100389614 | 0.300191077 |
+| 1.001 | 1136.620776 | 0.100298687 | 0.299921344 |
+| 1.003 | 3252.770733 | 0.100090226 | 0.299340001 |
+| 1.005 | 5367.195269 | 0.099747223 | 0.298760875 |
+| 1.008 | 8526.962227 | 0.099236486 | 0.297896316 |
+
+These are sampled diagnostics. The radius and curvature maxima can increase between sampled sites, and this test does not bound distant two-foot contact. Consequently neither of the last two columns certifies the corresponding reach or displacement ratio. The identity input has the smallest measured metric error. The factor .999 improves the sampled focal ratio slightly, but increases the sampled metric peak from 97.945824 ppm to 1153.405844 ppm. Factors at least 1.001 also consume the marked-displacement margin on this sample. A common linear stretch alone therefore supplies no improved simultaneous candidate among these nine tested values. The unscaled original retains its previously proved full-domain certificate. A new physical optimization could still use one of these inputs, paying the new metric discrepancy explicitly.
+
+The output scale.json has SHA-256 6f14ca18560b8ceb9f2023866d832f932607a394c896c16acc70d76f99891e60. archive 16707530629 SHA-256 a0299b04a71fb8cdba9ffb2cf5fb7e8bc1029e78911fc81ef4f5afd6d0a24453. No regenerated arrays or archive are committed.

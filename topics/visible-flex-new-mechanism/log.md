@@ -448,3 +448,5 @@
 - 2026-12-14. [真高U两姿任取、两腿两侧任取，近一单位错位的横冠测地通过所有端切与端面法向投影](results/R940-all-postures-of-the-tall-closed-U-pass-a-continuum-of-two-ended-transverse-geodesic-tests.md)。在|Δy|≤.94、|z|≤.025的全站位上，半径1、上或下跨越、所有空间方向都有>.02余长；旧低U被一条4.55以内的初路与5.34以上的末弦严格排除。
 
 - 2026-12-14 00:50:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [双返环的真闭球初窗](results/R940-the-two-return-annulus-has-a-closed-sphere-carrier-with-a-thick-initial-window.md) 全时C²闭球保同g双返硬环，初D₀<9.9304、末材>3.052像>.487；非零初角窗全管>1、恒A/M/V。两自由盘共同g与后时管续解。
+
+- 2026-12-14 01:02:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[共同纵伸的实际代价](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 原142段同伸与中球同伸，九值采样最优仍z=1的97.946 ppm；z=.999焦比略增而误1153.406 ppm。含此前620段移网焦超限记录，续实际改形与连续接续。
