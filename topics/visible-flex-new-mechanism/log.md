@@ -392,3 +392,5 @@
 
 - 2026-12-14 07:08:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。登记 49231216560 放开初姿的累计123项；在 .github/workflows/angular-projection-at-seventeen-spheres.yml 全角全时验此前>95及全部新改格。
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_five_affine_intervals_from_active_directions_with_zero_polar_correction_jets.py` 固定原极点二喷，生成十六层五姿所有增量的原生系数，供区间核验。
+
+- 2026-12-14 07:10:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。识别三次原验证的6组例外角格；在 .github/workflows/angular-projection-at-seventeen-spheres.yml 覆盖420对径角格的全部56三次。

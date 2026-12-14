@@ -64,3 +64,17 @@ On a 720 by six-offset mesh at every vertex and midpoint, keep up to 4500 rows p
 [Run 49231216560](https://github.com/Rogerhu12/math-research-public/actions/runs/49231216560), job 151455378128, [source](https://github.com/Rogerhu12/math-research-public/blob/45eea87b4b569892013da77fa5d69dec04fc5029/topics/visible-flex-new-mechanism/scripts/r940_full_motion_compact_physical_columns_with_free_initial_vertex.py), input compact-pulses.json and successive-1.json. Archive 16726070700 SHA-256 5a05f55fc61a2ba1e4ffb19af46b173d9c0c5ecd555922f123f9d3b1ed86c96c. The new extra cumulative files successive-2.json and successive-3.json have hashes b55e76a1a574707695a630074e9f99820a69c4aa92d72407a4d00f66495b798c and 39461b1a1feb203fda3435e7363509a93f15c9b5fed0116e8721b5184f1c5dff. To recover all 123 terms concatenate only compact-pulses.json, successive-1.json and successive-3.json.
 
 Allow a time weight with formal support $[-1,r]$ peaking at 0, evaluated on the original $t\ge0$. Use 1920 angular intervals, 17 radial offsets and 12 time subdivisions over the first five links to choose 17 new columns. Then use 1680 angular intervals, 15 offsets and 36 time subdivisions over all 43 links to choose nine more columns. No active row above the target lacked a column. On 1920 angular intervals, 18 radial offsets and 48 time subdivisions the new sampled peak is 94.372 ppm rounded up. The sampled focal product on changed links is below .999557 and sampled displacement below $1.16\cdot10^{-7}$. The corresponding hot sample digests are ec186ff1ad6226c5b1696d26ac32d7974143798aa7ce7ff715d2d08ae85b31b7, 3b2da4337cbd201943bd1ceb6317fcb28cf8264488e924164f1367d1ce9a2ab0 and d5434baefbc771698d6753b3c4de19f99ebce0c9bc91d98ba2a9c85d867923d8. All figures here require interval verification.
+
+
+## Where the cubic ceiling must be retested
+
+The unchanged cubics were checked in [run 49158582678](https://github.com/Rogerhu12/math-research-public/actions/runs/49158582678), job 151221858568. The [pinned test](https://github.com/Rogerhu12/math-research-public/blob/554be078d5bd86845aef8ab1a0ba1fc435b7fcb4/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) assigns paired angular panels $j,239-j$ to worker $j\bmod4$, in increasing $j$ from 0 through 119. It reports cumulative counters after each $j\equiv\mathrm{worker}\pmod{12}$ in HARD. Each step includes all 70 radial spans and all cubic times. The worst-index counts at indices 1, 2, 3 correspond to ceilings 89, 92, 96, with index 0 for 87.
+
+| $j$ | Worker | Cells processed | 89 | 92 | 96 |
+|---:|---:|---:|---:|---:|---:|
+| 3 | 3 | 70 | 0 | 0 | 0 |
+| 15 | 3 | 280 | 1 | 2 | 0 |
+| 48 | 0 | 910 | 0 | 0 | 0 |
+| 60 | 0 | 1120 | 0 | 2 | 1 |
+
+These increments account for all nonzero high counters in STATIC_CLOCK (1,4,1) on 8400 paired cells. Hence every old ceiling above 87 ppm belongs to $j\in\{7,11,15,52,56,60\}$ with its angular mirror. Checking those 420 paired cells suffices for a lower tolerance down to 87, if it succeeds. Their original positions have no additional compact terms. The two adjacent affine parts use separate material grids.
