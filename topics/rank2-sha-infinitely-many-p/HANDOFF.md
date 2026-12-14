@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：6ce0a35a1917145c9695223ff7c69df86e0133c2
+最近读过的提交：8466a3de605012820a400da66679377050d323d3
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -34,10 +34,6 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 ## 新增数学结论
 
-### R3762：One non-CM ordinary weight-two newform and its trace-free adjoint carry both divided native Fermat diagonals
-
-原primitive高CM的Sym商比较逐个真U_ℓ亦相容，完整T′含所有p外坏Hecke标签；Wiese的二次ordinary代数及非scalar Frobenius multiplicity-one使每根完整余体cohom恰二维。任取该根实际特征零权2lift，其真整image格的模最大理想商与原P_X都是同一二维商的同构，故不需假设congruence ideal单位。原C与barC^c由同一个new level3qp形式u及固定A^−1、ε_K扭实现全部根对和两种native标。其p-neb=ω̃^−1，tame两素的真principal-series换位保持primitive导子与坏Euler根；projective S3强制若CM则诱导域K，惰p不ordinary，故u确为非CM。真实Weil权GKS的总Tate、finite descent与det逐项抵消后落V_pE0⊕V_pE0⊗ad⁰H_u；Nekovář–Nizioł的几何deRham性只用于固定good E0分量，H_g=H_f及Kato使该分量整为零。两原指定除p类因此由同一特征零非CM伴随动机中的真几何类读取；未比较移动周期或推出原非零。[完整证明](results/R3762-one-non-cm-ordinary-weight-two-newform-and-its-trace-free-adjoint-carry-both-divided-native-fermat-diagonals.md)。
-
 ### R3766：The unit reference at every large inert prime and a single quartic CM character on the second imaginary split branch
 
 原三参考壳保全部旧中心character ε_π(p)：回返−ε、两步−pε给B_ref(0)=−(p+1)εc₀单位。与真实U²=−pε及三neb乘积1配对，BSV四根分母仍恰(1+1/p)²，故参考单位及R3754四指数关系扩到所有充分大惰p；固定Artin拆分域仅比dR标度，逐行列消去，不改Q上Selmer格。参考D4 Artin的第二虚诱导域为Q(√−19)、Q(√−111)；p裂此域时，以principal值a/[a]_w及classgroup Hensel根构造全剩余1、有限导w的真type(1,0)角色Λ_w，权2ordinary CM theta(βΛ_w)承载同一rr剩余块。两真CM腿张量拆出两个固定rank0椭圆中心项，分别由已有exact中心值及Kato整消，不要求旧tests对称；余者为固定双二次CM域KK′一条Hecke角色的真实四维诱导。保全部primitive p角色和inverse Teich下降；参考单位仍不等于参考余类本原或原oo非零。[完整证明](results/R3766-the-unit-reference-at-every-large-inert-prime-and-a-single-quartic-cm-character-on-the-second-imaginary-split-branch.md)。
@@ -45,3 +41,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R3770：Four high CM orientations isolate both native singular classes in one unmodified ordinary diagonal
 
 四个真高CM方向X/X^c、Y/Y^c保同一未折叠marked GKS。完整ordinary余体重数一及同一ΘF_X上的归一Gauss-return给P^−=P^+(e_+−e_−)，于是四高指定p除类与四ordinary类严格Hadamard互变。passive Eη投影只余native lower；active Eν两mixed为真正固定椭圆BK类，取p处singular商后只余逆native lower，故4z_st,η=Dη、4∂z_st,ν=±∂Dν（整剩余标架单位）。同一权2adjoint的ordinary Borel商Hom(A,B)⊗V_pE0权0,1且dual无φ=1，几何H_g=0并由残余无不变量整提升到Borel；Cartan商是真E0 Kummer线。其残余Frobenius标架读X+Y而杀旧H，两椭圆分量均经实际局部三次扭同构保finite线，所以两native singular位同零。若原Eν任一Q点在Eν(Qp)/p本原，全球互反迫active singular0，固定rank0 Eη的Sel_p=0再给Dη全局0，原高完整类真p²可除且第二除保饱和BK条件。该条件性整除不假设本原点素数无穷，也未转成原log估值上界。[完整证明](results/R3770-four-high-cm-orientations-isolate-both-native-singular-classes-in-one-unmodified-ordinary-diagonal.md)。
+
+### R4583：A linear window of genuine angular logarithms at every inert Fermat precision
+
+任意精度h（含h≥p）用真V_l全纯RC、r_l=(p−3)l、w_l=2+4(p−1)l和T^b截断log校准深壳；逐素carry给v_p binom(4(p−1)l,r_l)≤log_p(4(p−1)L)，j=h+O(log_ph+1)后从a_(p^{2j})读原C_q,p=−288logγ/(pδ)B′。固定单尖零全纯S、单尖函数及有限Laurent模基，把各真Hecke系数有理恢复到前O_q(ph)项，共分母只固定旧素的O(ph)次方，完整复界保留p^{2j}的代价。每短角写w=p^a w₀，保原p^{a(p+1)l}重数；以z=w₀^{p+1},S=Nw₀和两个p小变元的logarithmic mean多项式，把真实反角差写成原log(w/wbar)乘显式有理数，非单位角不偷删。所有原小norm≤O_q(ph)，清分母logD≪_q ph²，实际K¹乘积log(2+h_absΘ)≪_q ph(hlogp+log(ph+2))，全部外素≤O_q(ph)，Θ只含split素。窗口比R4579少一p，系数仍依研究p，h位整除仍不足逼无穷非零。[完整证明](results/R4583-a-linear-window-of-genuine-angular-logarithms-at-every-inert-fermat-precision.md)。
