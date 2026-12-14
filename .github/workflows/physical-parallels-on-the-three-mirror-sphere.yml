@@ -1,8 +1,8 @@
-name: Eliminate comparison tensors within signed matrix projections at real quartic controls
+name: Include the fine material belt in every full-sphere position search
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_a_three_variable_newton_elimination_inside_each_material_matrix_projection_on_the_quartic_sphere.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_reprice_the_actual_285_control_step_on_the_fine_high_pressure_belt_and_the_whole_cap.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -58,7 +58,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_a_three_variable_newton_elimination_inside_each_material_matrix_projection_on_the_quartic_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_reprice_the_actual_285_control_step_on_the_fine_high_pressure_belt_and_the_whole_cap.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -174,20 +174,20 @@ jobs:
           echo '0d04243d5ee08d40b134c2cce2d3b67806b839371e407768d48b64a28eb7501b  lifted-pressure.npz' | sha256sum -c -
           for delay in 0 10 30 90; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16748268405/zip" > q.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16761718321/zip" > q.zip; then break; fi
           done
-          echo 'bd308b8d9da4818112bf0344ae33ca28317a361e3bf7683de58d0657bdb6965f  q.zip' | sha256sum -c -
-          unzip q.zip 'quartic-pressure.npz'
-          echo '21086bb026e8cdc3362e98ac04e004cdeb61a20120ddcb789526fe5af5f0e034  quartic-pressure.npz' | sha256sum -c -
+          echo '8c8bb9660b9e8b181c70b1b5d4108d5385d633d774142949285662cf60cb6c1b  q.zip' | sha256sum -c -
+          unzip q.zip 'bundle-quartic.npz'
+          echo 'af9799129209e1d3879981bde9313616f92db02a50e2d1813da48c66a10496bc  bundle-quartic.npz' | sha256sum -c -
       - name: Solve the whole set of quartic controls together across the whole moving surface
         run: |
           export PYTHONPATH=$PWD/projection/topics/visible-flex-new-mechanism/scripts:$PWD/topics/visible-flex-new-mechanism/scripts
-          program=active/topics/visible-flex-new-mechanism/scripts/r940_a_three_variable_newton_elimination_inside_each_material_matrix_projection_on_the_quartic_sphere.py
+          program=active/topics/visible-flex-new-mechanism/scripts/r940_reprice_the_actual_285_control_step_on_the_fine_high_pressure_belt_and_the_whole_cap.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 98 72.5 .16
+          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 106 72.2 .11 .012
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: reduced-quartic
-          path: reduced-quartic.npz
+          name: belt-quartic
+          path: belt-quartic.npz
           retention-days: 14
           if-no-files-found: error
