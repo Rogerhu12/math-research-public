@@ -6,10 +6,12 @@
 
 | 固定输入 | 已经在该物上验证 | 足以完成而仍缺的命题 |
 |---|---|---|
-| [第45个真实位置结点改动的142段闭球](results/R940-a-single-physical-vertex-change-beats-the-four-direction-obstruction-on-the-entire-thick-motion.md) | 全时全材同一光滑靶<77.64 ppm，初径<2.98646，全时管≥.298749，同刻材>.30018D₀且像正。旧[40跨物](results/R940-a-four-direction-test-and-the-true-endpoint-budget-on-the-40-span-closed-motion.md)的任靶下界为77.64180913 ppm；原中靶物为92.05 ppm | 继续改真实闭面使同一靶整时峰≤1 ppm，保管与两宏，随后冻结输入精化至求解精度。 |
+| [三处真实位置补丁的142段闭球](results/R940-three-disjoint-physical-patches-lower-the-uniform-price-of-the-entire-142-link-motion.md) | 全时全材同一光滑靶<77 ppm，初径<2.98646，全时管≥.298749，同刻材>.30018D₀且像正。三处改动作用于原79 ppm物；[另一单结点物](results/R940-a-single-physical-vertex-change-beats-the-four-direction-obstruction-on-the-entire-thick-motion.md)为77.64 ppm，原中靶物为92.05 ppm | 继续改真实闭面使同一靶整时峰≤1 ppm，保管与两宏，随后冻结输入精化。 |
 | [十六层五姿、六整段同靶](results/R940-six-true-moving-intervals-at-all-five-spheres-share-one-ppm-and-the-entire-tube.md) | [十六段全程](results/R940-six-cardinal-corrections-give-the-whole-tenth-diameter-tube-and-preserve-the-central-metric-on-the-physical-quartics.md)已有真同靶360 ppm、管.298699；六条实仿射段全材、全\(\lvert s\rvert\le1/2\)同一光滑靶过1 ppm，管≥.298654；末段非中央每时材>.89644773且像正 | 用同一g把所有时间空档接成一条空间C²连续闭族，在其上同时保全管、两宏和整时峰，并给冻结精化。 |
 | [第9静态旋转靶](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) | 同一g的静态采样谱序列从.6964降至.0001620 ppm；四标量仅.05994 | [任幅交替正腰的静转动条件定理](results/R940-a-finite-amplitude-alternating-positive-waist-in-the-static-to-moving-transfer.md)已成；须给出有三成材幅的光滑厚静球，并验负区解析与光程算术、真实全空间零核及控制行，随后冻结精化。 |
 | [全纬动盘、真负曲双桥与两只独动支撑帽](results/R940-two-independently-moving-support-caps-and-their-full-saddle-bridges-belong-to-one-exact-metric-disk.md) | 同一闭球全时管>.201，初径<2.002，同刻材>.657>.328D₀且像>.0039；一张固定g盘含原面积>5.45533的全纬片、两条固定正宽桥和两只刚帽，外缘仍有整负曲领。面积形式、两曲率荷、原标距2.228及两条标到帽心的全球距离均固定 | 仅一张材料余盘P。取接领上等于已证g的静态正定h，求全时Y在领上接真位置和二喷、在整P的特征值对h落入1±10⁻⁶，拼后保持全管与双宏，固定输入继续精化。两帽各自的弧钟、法架和刚运动已在同一g上实现。 |
+
+[另一个142段闭球](results/R940-a-whole-sphere-with-exact-area-everywhere-and-the-entire-metric-on-three-closed-mirrors.md)对同一光滑靶逐点逐时面积元精确，并在三条整镜线上逐点全张量精确，每时管>.100007D₀、同刻材>.30014D₀且像正。镜网有一个统一开领过1 ppm；八个开盘的剪切及冻结精化仍缺。
 
 [完整返回球](results/R940-the-entire-spindle-return-disk-can-keep-every-azimuthal-material-length-including-nonplanar-latitudes.md)已逐点定角速；[整条前经线与两只全等极盘](results/R940-one-complete-meridian-and-congruent-polar-caps-on-the-spindle-return.md)可在保整负领、非凸初态的实闭球再定全经线张量，两宏同刻成立。旧指定圆盘到长盘的初直径路径迫误差>.1993；新全等极盘输入仍须压余两项与三维管，全自由位置双网试算未过。
 
