@@ -6,8 +6,8 @@ from scipy.optimize import linprog
 
 def make_model(D,base,co):
     knots=np.r_[D.N.v[::6],1.]
-    ix=np.arange(0,len(D.N.v),3)
-    ia=np.arange(0,len(D.N.phi),2);vr=D.N.v[ix];phi=D.N.phi[ia]
+    ix=np.arange(0,len(D.N.v),2)
+    ia=np.arange(len(D.N.phi));vr=D.N.v[ix];phi=D.N.phi[ia]
     limits=np.r_[[0.]*4,knots[(knots>0)&(knots<.93)][::3],[1.]*4]
     rs=BSpline(limits,np.eye(len(limits)-4),3,extrapolate=False)
     active=np.flatnonzero((limits[:len(limits)-4]<.92)&(np.arange(len(limits)-4)>=3))
@@ -92,7 +92,15 @@ def solve_common_contacts(raw,factors,T,spatial):
     nt=T.shape[1];ns=spatial[0].shape[1];M=nt*ns
     angles,W=stress_matrix(16);best=np.inf
     current=np.zeros((nt,ns));bestc=current.copy();rows=[];rhs=[]
-    counts=[.12,.24,.48,.8,1.25,1.9,2.8,3.5,4.,4.]
+    # Estimate the largest differential effect of each basis coefficient.
+    # Polar scaling and the very short waist intervals have distinct units.
+    effects=np.zeros(ns)
+    for j,Q in enumerate(spatial):
+        magnitude=np.max(abs(factors[:,j]),axis=(0,3)).reshape(-1,1)
+        worst=abs(Q).multiply(magnitude).max(axis=0).toarray().ravel()
+        effects+=worst
+    step=1./np.maximum(1.,effects)
+    counts=[2.,3.,4.,5.,6.,8.,10.,12.,14.,16.,18.,20.]
     for it,box in enumerate(counts):
         H=evaluate(raw,factors,T,spatial,current)
         price,contacts=separate(H,angles,W);peak=price['minimax_ppm'][1]
@@ -108,14 +116,27 @@ def solve_common_contacts(raw,factors,T,spatial):
         block=sparse.vstack((sparse.hstack((B,sparse.csr_matrix((len(rows),m)),-np.ones((len(rows),1)))),
                              sparse.hstack((I,-I,sparse.csr_matrix((m,1)))),
                              sparse.hstack((-I,-I,sparse.csr_matrix((m,1))))),format='csr')
-        bounds=[(max(-6.,v-box),min(6.,v+box)) for v in old]+[(0.,None)]*m+[(0.,None)]
+        width=np.minimum(.9,box*step[use%ns])
+        bounds=[(max(-6.,v-w),min(6.,v+w)) for v,w in zip(old,width)]+[(0.,None)]*m+[(0.,None)]
         result=linprog(np.r_[np.zeros(m),.0004*np.ones(m),1.],A_ub=block,b_ub=np.r_[-np.array(rhs),old,-old],
                        bounds=bounds,method='highs')
         assert result.success,result.message
         print('MATERIAL_CONTACT_MASTER',it,round(float(peak),6),round(float(best),6),len(rows),
               m,round(float(result.x[-1]),6),box,flush=True)
         trial=bestc.copy();trial.ravel()[use]=result.x[:m]
-        current=trial
+        # A large failed proposal supplies new separating rows, while only
+        # the best whole-grid price along its segment is permitted to survive.
+        Z0=evaluate(raw,factors,T,spatial,bestc)
+        Z1=evaluate(raw,factors,T,spatial,trial)
+        basec=bestc.copy();baseval=best;bestfrac=0.
+        for alpha in (1.,.25,.0625,.015625,.00390625,.0009765625):
+            score=all_tangent_price(Z0+alpha*(Z1-Z0),angles,W,.004)['minimax_ppm'][1]
+            if score<best:
+                best=score;bestfrac=alpha
+        if bestfrac:
+            bestc=(1.-bestfrac)*basec+bestfrac*trial
+        print('MATERIAL_TRUE_GRID_LINE',it,baseval,best,bestfrac,flush=True)
+        current=trial if it%2==0 else bestc.copy()
     # The final proposal must be tested before it may become the accepted field.
     last=all_tangent_price(evaluate(raw,factors,T,spatial,current),angles,W,.004)
     if last['minimax_ppm'][1]<best:bestc=current;best=last['minimax_ppm'][1]

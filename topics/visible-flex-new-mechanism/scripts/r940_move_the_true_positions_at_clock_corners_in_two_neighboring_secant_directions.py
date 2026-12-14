@@ -20,7 +20,7 @@ def archive_jets(setup,grid,plan,x,az,rad,name):
 def projected_velocity_factors(D,base,scale):
     zero_co=np.zeros((285,12))
     knots,rs,active,nm,T,spatial,raw,_=make_model(D,base,zero_co)
-    ix=np.arange(0,len(D.N.v),3);ia=np.arange(0,len(D.N.phi),2)
+    ix=np.arange(0,len(D.N.v),2);ia=np.arange(len(D.N.phi))
     v=D.N.v[ix];lam=D.N.C*(1.-v)[:,None];L=D.N.L
     view=lambda Q:np.moveaxis(Q,1,-1)[:,ix][:,:,ia]
     inner=lambda a,b:np.sum(a*b,axis=-1)
