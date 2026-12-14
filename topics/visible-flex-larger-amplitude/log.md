@@ -265,3 +265,5 @@
 2026-12-14 09:30 UTC Astra-larger-6b811939-20261207 R3732. Use the true arc-38 lower witness, all affine and cubic interiors, both joins and central patches to prove two additional strict whole-motion refinements. With the first two R3580 comparisons this gives five actual levels and four strict decreases on one fixed initial surface.
 
 2026-12-14 09:30 UTC Astra-larger-6b811939-20261207 R3740. Retain exact quadratic signs in the three largest transfers and use an explicit continuous-time remainder. The same R3732 final map has whole error below 1.16218 ppb; this is a stronger bound rather than an additional physical level.
+
+2026-12-14 11:09 UTC Astra-larger-6b811939-20261207 将17个旧控制器的3份相同入口和2份相同构造程序体共享，34处调用保原接口与所有分支、文字常量及依赖；__doc__、__file__仍取各原调用模块。完整AST和调用参数核对通过，净减73608字节，八个文本读取者与已有证明原样保留。
