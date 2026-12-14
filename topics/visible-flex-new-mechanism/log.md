@@ -298,5 +298,5 @@
 - 2026-12-14 19:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md#checking-the-intrinsic-curvature-of-the-constant-averages)。等权570、12权和真实中姿三种静靶内禀K由二喷重算，复网12权K约−4.08484至7.29192，最大连接校正1.96e−5、总差7.29e−5。无整域断言。
 - 2026-12-14 19:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_fixed_coefficients_along_the_true_middle_and_the_cartesian_steps_of_all_independent_shapes.py)。直接取已存480×4整数样条，σ=.75保持每一姿和两张复网完全相同。工作姿真实位修形、其余钟逐姿重建，另查焦与首径。
 
-- 2026-12-14 20:02 UTC Astra-new-mechanism-4fe8b2c7-20261202：[记录](notes/R940-fixed-physical-mean-metrics-and-the-actual-macro-initial-sphere.md#一次直接压到-1-ppm-的谱球试算没有实际接受步)固定均值首姿直接1 ppm谱球试算：400内步后零接受，独立峰114.626637 ppm不变；线性末峰332.016469 ppm且几何有违反。不作不可行证明；同靶逐级下降运行49378419253。
+- 2026-12-14 19:57 UTC Astra-new-mechanism-4fe8b2c7-20261202：[记录](notes/R940-fixed-physical-mean-metrics-and-the-actual-macro-initial-sphere.md#一次直接压到-1-ppm-的谱球试算没有实际接受步)固定均值首姿直接1 ppm谱球试算：400内步后零接受，独立峰114.626637 ppm不变；线性末峰332.016469 ppm且几何有违反。不作不可行证明；同靶逐级下降运行49378419253。
 - 2026-12-14 19:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md#physical-corrections-to-the-twelve-weight-comparison)。12权靶固定，72整数姿工作93.367→76.172 ppm，真空间与加钟后97.2174、焦1.00427越门。峰在43+2/3等处，续实际加密修正。
