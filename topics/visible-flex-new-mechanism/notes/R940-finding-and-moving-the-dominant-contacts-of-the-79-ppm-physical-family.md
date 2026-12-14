@@ -328,3 +328,25 @@ $$
 (69,76),(102,76),(103,76),(104,71),(117,61),(118,61).
 $$
 The seven new regions cover this list. Hence the 11561 unchanged pairs outside the 679 altered pairs pass at 75.75 ppm. Inside them, the only exceptions to this stronger level are sixteen pairs in the retained 72-pair region at 55, four in the retained 60-pair region at 97 and the two at $(110,60),(111,60)$ in the exterior correction at 110. Their weaker comparisons are valid at 76.4 ppm or better. As in the seven-region proof cover the closed stronger set first and allow weaker comparisons only off that set, then interpolate the comparison tensors by a smooth partition. The counts concern validated upper bounds, without claiming lower bounds at the twenty-two exceptions.
+
+## A common adjustable ceiling with independent geometric limits
+
+**Sampled trial.** [Source](https://github.com/Rogerhu12/math-research-public/blob/5fda2af991747bbe8325eeac69814b210ab6f6c8/topics/visible-flex-new-mechanism/scripts/r940_a_variable_common_peak_inside_the_285_control_motion_with_separate_geometry_limits.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/5fda2af991747bbe8325eeac69814b210ab6f6c8/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49293787425](https://github.com/Rogerhu12/math-research-public/actions/runs/49293787425), job 151667747398. Archive 16762390753 SHA-256 4e41d1925c4a0ba76b76ff679dc750025f9c12aabab25091c9b050f2cf2f09d2. The minimax-quartic.npz SHA-256 is d4f0c4e8500701443ef7f35311683a1192527d8fca6e00536ace769861683682, control digest 360dfb6ba2849cfc4cf2fa4c7080302d5a565a5f003d56bb8f52d1df66999d73.
+
+Start from the first 285-control field. To adjust the common cost during each projection let $v_i$ be the reflected residual of a directional pressure row at a 63 ppm base cost and let $d_i$ be the sum of squared incidences. Minimize
+$$
+ \rho u+\tfrac12\sum_i (v_i-u)_+^2/d_i,\qquad u\ge0,\quad \rho=.019.
+$$
+Only pressure rows enter the sum. Keep the geometric bounds separate. For positive $v_i$ in descending order, the minimizer is the largest of zero and the prefix quotients $(\sum v_i/d_i-\rho)/\sum(1/d_i)$. Indeed the active prefix solves the first derivative equation. At a positive optimum any shorter prefix removes values no smaller than the optimum, and any longer one appends values no larger. The zero case follows from the right derivative. Use regularization .045, 120 inner projections and steps .56 on the first proposal and .67 on subsequent ones.
+
+| Grid | Current sampled peak in ppm | Final inner ceiling | Final linearized peak |
+|---|---:|---:|---:|
+| 320, 3, 4 | 76.39708 | 69.45567 | 69.70518 |
+| 400, 4, 7 | 101.00836 | 71.18071 | 71.40587 |
+| 480, 5, 10 | 90.83990 | 71.60380 | 71.72118 |
+| 540, 5, 8 | 88.03705 | 71.86707 | 72.01618 |
+| 640, 6, 9 | 85.18029 | 72.06928 | 72.23083 |
+| 740, 6, 10 | 81.39234 | 72.22280 | 72.38131 |
+| 840, 7, 12 | 82.87484 | End of trial | |
+
+The table retained at grid 740 gives an independent 960 by 9 by 14 peak of 82.264895 ppm at $(v,\varphi)=(.26914444444444446,.6201372998492352)$. The focus estimate is 1.000749 and the sampled displacement estimate .000152333. The evaluation digest is 3d04b458ab9e4ae1b9d2e216e35b785a1079d840a4f67024e54f1fede8d0e04e. Discard the table. Adjusting the ceiling by itself leaves a gap above the linearized costs. The [full signed matrix updates](./R940-eight-signed-physical-matrices-and-a-free-metric-in-the-quartic-control-update.md) address changes in the active eigendirections.

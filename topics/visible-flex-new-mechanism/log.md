@@ -487,3 +487,4 @@
 - 2026-12-14 14:14:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 对真实C2位置用完整角平均gxx代替九个静态剖面，链式求导并核对正交积分，保留.071/.072实位割线和细网曲率门，向.073续；属换输入搜索。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 14:14:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。宽域位置和纯改标两条继续，训练已到75.88和75.85，领内未过76的分别20和2对。见方密度笔记末节。
+- 2026-12-14 14:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实控内动态上界](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md#a-common-adjustable-ceiling-with-independent-geometric-limits)。49293787425 的末线性峰72.381，留用表独网82.265且焦、移动超界，舍；续整矩阵投影。
