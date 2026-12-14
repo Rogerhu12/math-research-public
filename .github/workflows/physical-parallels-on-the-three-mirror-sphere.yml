@@ -1,8 +1,8 @@
-name: Advance all quartic position controls from each accepted step at distributed contacts
+name: Constrain the three actual arcs inside each global quartic projection
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_continue_all_quartic_controls_from_the_last_accepted_state_with_spatially_distributed_pressure.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_three_physical_mirror_arcs_in_the_coupled_285_control_projection.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -58,7 +58,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_continue_all_quartic_controls_from_the_last_accepted_state_with_spatially_distributed_pressure.py
+            /topics/visible-flex-new-mechanism/scripts/r940_three_physical_mirror_arcs_in_the_coupled_285_control_projection.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -182,12 +182,12 @@ jobs:
       - name: Solve the whole set of quartic controls together across the whole moving surface
         run: |
           export PYTHONPATH=$PWD/projection/topics/visible-flex-new-mechanism/scripts:$PWD/topics/visible-flex-new-mechanism/scripts
-          program=active/topics/visible-flex-new-mechanism/scripts/r940_continue_all_quartic_controls_from_the_last_accepted_state_with_spatially_distributed_pressure.py
+          program=active/topics/visible-flex-new-mechanism/scripts/r940_three_physical_mirror_arcs_in_the_coupled_285_control_projection.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 120 67.5 .055
+          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 95 72.5 .078
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: distributed-quartic
-          path: distributed-quartic.npz
+          name: mirror-power
+          path: mirror-power.npz
           retention-days: 14
           if-no-files-found: error

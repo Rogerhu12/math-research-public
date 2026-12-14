@@ -292,3 +292,4 @@
 - 2026-12-14 12:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [三径向联动实改整球低于76.5 ppm](results/R940-seven-simultaneous-changes-of-real-position-on-the-thick-142-link-motion.md#three-meridian-powers-in-the-seventh-region)。管≥.298749、材>.30018D且像正，76.4余两格。 49287804220 新111簇四记录，72对全域141盒2670径测、10339管叶。
 
 - 2026-12-14 12:47:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。原四十区间实物在热点处同时拟合两个材图分量及公共比较，跨角、径结点的积分余项和真二次项一并验。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+- 2026-12-14 12:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [每轮联立三镜854行](scripts/r940_three_physical_mirror_arcs_in_the_coupled_285_control_projection.py)。285个实位控制按四次权同时显示全部三镜弧的一变，删中姿重复行，两个公共弧长也为未知，按有限协解投影后复算真实弧和谱。
