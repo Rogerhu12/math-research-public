@@ -342,3 +342,5 @@
 - 已证明 [内返需改初靶](results/R940-a-geodesic-frame-bound-requires-a-new-inner-return-metric-on-the-long-arm-sphere.md) 长臂原初内片x=4.29保三距的任补20 ppm已排。改5.80入射和新真返度量。 [长臂双K恒](results/R940-both-Gauss-curvature-masses-and-all-parallel-volumes-are-fixed-on-the-long-arm-sphere.md) [整帽展至5.90](results/R940-complete-round-sleeves-from-590-and-two-variable-width-plates-leave-one-disk-to-fill-on-the-long-arm-sphere.md)，精确盘>31，K负19.5正19.5+4π，A/M/V与面积形式恒，管>1、D₀<9.9304、材>3.052、像>.487。
 
 - R940 已证明 [一张有理中球排所有振子](results/R940-one-rational-polynomial-middle-excludes-the-contact-oscillator-at-every-allowed-radius.md) 一次选定X保全对称与严格门；同一g全部精确C¹,¹姿对任r≤.2987721非反径多足皆零面积。由八喷和有限阶统一正隙；不直接套在有误差姿。
+
+- R940 已证明 [任有限p真管零一阶价](results/R940-every-finite-integrability-metric-price-vanishes-at-the-exact-poses-of-one-fixed-middle.md) 一张固定有理中球的任精确厚姿无反径即同时以任小Lᵖ位移、应变价抬管。压力总量只由真多足上的应力供给。缺非零误差迭代。
