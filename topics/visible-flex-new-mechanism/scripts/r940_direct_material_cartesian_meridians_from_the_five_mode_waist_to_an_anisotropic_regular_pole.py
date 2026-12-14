@@ -106,10 +106,10 @@ class Sphere:
   pn=cfg['check_pole'] if check else cfg['pole_intervals']
   pr=np.unique(np.r_[np.linspace(.0001,1.,pn+1),.00001,.00003,.0001,.0003,.001,.003,.01,.03])
   self.x=np.r_[xi,np.zeros(len(pr))];self.rho=np.r_[np.full(len(xi),-1.),pr]
-  self.nr=len(self.x);self.na=cfg['check_angles']+1 if check else cfg['angles']
-  self.theta=np.linspace(0.,pi/2,self.na) if check else (np.arange(self.na)+.5)*pi/(2*self.na)
+  self.nr=len(self.x);self.na=cfg['check_angles']+1 if check else cfg['angles']+1
+  self.theta=np.linspace(0.,pi/2,self.na)
   wt=np.ones(self.na)
-  if check:wt[[0,-1]]=.5
+  wt[[0,-1]]=.5
   wt/=wt.sum();self.wt=wt
   self.nsites=self.nr*self.na
   self.mean=sp.kron(sp.eye(self.nr,format='csr'),sp.csr_matrix(wt[None,:]),format='csr')
@@ -159,7 +159,24 @@ class Sphere:
     target=V;self.amplitude[start:start+D.n]=D.waist
    if target is not None:
     self.linear[start:start+D.n]=np.linalg.lstsq(D.P[0].toarray(),target,rcond=1.e-13)[0]
+  self.waist_amplitude=self.amplitude.copy()
+  self.control_rows=np.zeros((4,self.n))
+  xr=np.array([cfg['control_x']]);rr=np.array([-1.])
+  R0,Z0,_,_,_,_,U0,V0=ref.values(xr,rr)
+  direction=np.array([U0[0],V0[0]]);direction/=np.linalg.norm(direction)
+  self.control_direction=direction
+  self.control_base=np.array([R0[0],R0[0],Z0[0],Z0[0]])
+  for kind,m,D,start in self.fields:
+   u=D.B(cfg['control_x'])@D.Q
+   sl=slice(start,start+D.n)
+   if kind=='w':
+    self.control_rows[0,sl]=u;self.control_rows[1,sl]=np.sin(m*pi/2)*u
+   else:
+    self.control_rows[2,sl]=u;self.control_rows[3,sl]=np.cos(m*pi/2)*u
+  row=direction[0]*(self.control_rows[0]-self.control_rows[1])+direction[1]*(self.control_rows[2]-self.control_rows[3])
+  self.amplitude=-row/6
   self.linear/=(-6*float(self.amplitude@self.linear))
+  log('CONTROL',site=cfg['control_x'],direction=direction.tolist(),base=self.control_base.tolist(),check=check)
   self.reg=None
   if not check:
    connection=(rp*rpp+zp*zpp)/self.E0
@@ -183,7 +200,7 @@ class Sphere:
   r=np.r_[a-av,np.sqrt(2)*b,c-1.]
   e=normop((a-av)/av,b/np.sqrt(av),c-1.)
   report=dict(peak=float(e.max()),rms=float(np.sqrt(np.mean(r*r))),
-    amplitude=float(-6*self.amplitude@x),metric_min=float(am.min()),metric_max=float(am.max()))
+    controlled_projection=float(-6*self.amplitude@x),waist_control=float(-6*self.waist_amplitude@x),metric_min=float(am.min()),metric_max=float(am.max()))
   if not jac:return report
   J0=sum(M.multiply((2*u)[:,None]) for M,u in zip(self.DU,U))
   J0=J0-self.repeat@(self.mean@J0)
@@ -207,7 +224,43 @@ class Sphere:
   Kg=(rp*exactEp/2-rpp*exactE)/(rr*exactE**2)
   return dict(immersed=True,focus=float(.2*radius.max()*k.max()),curvature=float(k.max()),radius=float(radius.max()),
     focal_site=[float(self.x[ii//self.na]),float(self.rho[ii//self.na]),float(self.theta[ii%self.na])],
-    Krot_min=float(Kg.min()),Krot_max=float(Kg.max()),seconds=time.monotonic()-START)
+    Krot_min=float(Kg.min()),Krot_max=float(Kg.max()),control=(self.control_base+self.control_rows@x).tolist(),seconds=time.monotonic()-START)
+ def focal_rows(self,x):
+  F,A,B,C,E,G=self.derivatives(x)
+  a,b,c=dot(A,A),dot(A,B),dot(B,B);det=a*c-b*b
+  assert det.min()>0
+  N=cross(A,B)/np.sqrt(det)
+  p,q,r=[dot(N,V) for V in (C,E,G)]
+  xx=p/a;xy=(q-p*b/a)/np.sqrt(det);yy=(r*a-2*q*b+p*b*b/a)/det
+  mean=.5*(xx+yy);rad=np.sqrt(.25*(xx-yy)**2+xy*xy)
+  angle=.5*np.arctan2(2*xy,xx-yy)
+  plus=mean>=0
+  alpha=np.where(plus,np.cos(angle),-np.sin(angle))
+  beta=np.where(plus,np.sin(angle),np.cos(angle))
+  lam=mean+np.where(plus,rad,-rad)
+  radii=np.sqrt(dot(F,F));jr=int(np.argmax(radii));R=.2*radii[jr]
+  pressure=R*abs(lam);hit=np.flatnonzero(pressure>self.cfg['focal_active'])
+  if not len(hit):return sp.csr_matrix((0,self.n)),np.zeros(0)
+  w0=alpha/np.sqrt(a)-beta*b/np.sqrt(a*det)
+  w1=beta*np.sqrt(a/det)
+  T=w0*A+w1*B;H=w0*w0*C+2*w0*w1*E+w1*w1*G
+  h0=dot(A,H);h1=dot(B,H)
+  q0=(c*h0-b*h1)/det;q1=(a*h1-b*h0)/det
+  sign=np.where(lam>=0,1.,-1.)
+  W=sp.csr_matrix((len(hit),self.n))
+  for axis in range(3):
+   second=(self.maps[3][axis][hit].multiply((w0[hit]**2)[:,None])
+      +self.maps[4][axis][hit].multiply((2*w0[hit]*w1[hit])[:,None])
+      +self.maps[5][axis][hit].multiply((w1[hit]**2)[:,None])
+      -self.maps[1][axis][hit].multiply(q0[hit,None])
+      -self.maps[2][axis][hit].multiply(q1[hit,None]))
+   tangent=(self.maps[1][axis][hit].multiply(w0[hit,None])
+      +self.maps[2][axis][hit].multiply(w1[hit,None]))
+   W+=second.multiply((R*sign[hit]*N[axis,hit])[:,None])-tangent.multiply((2*R*abs(lam[hit])*T[axis,hit])[:,None])
+  dr=sum(self.maps[0][axis].getrow(jr)*(.2*F[axis,jr]/radii[jr]) for axis in range(3))
+  W+=sp.csr_matrix(abs(lam[hit])[:,None])@dr
+  return W.tocsr(),pressure[hit]-self.cfg['focal_target']
+
  def marks(self,x):
   # Evaluate complete four-label orbits at the two vertical meridians.
   a0=np.zeros((3,self.nr));a1=a0.copy()
@@ -219,7 +272,7 @@ class Sphere:
     a0[0]+=y;a1[0]+=np.cos(m*pi/2)*y;a1[1]+=np.sin(m*pi/2)*y
    else:
     a0[2]+=y;a1[2]+=np.cos(m*pi/2)*y
-  v=np.sqrt((a0[0]-a1[1])**2+(abs(a0[2])-abs(a1[2]))**2)
+  v=np.sqrt((abs(a0[0])-abs(a1[1]))**2+(abs(a0[2])-abs(a1[2]))**2)
   j=int(np.argmax(v))
   return dict(marked=float(v[j]),at=[float(self.x[j]),float(self.rho[j])],
       meridian0=a0[:,j].tolist(),meridian1=a1[:,j].tolist())
@@ -231,10 +284,14 @@ def solve(M,x,goal,cfg,stage):
  mu=cfg['damping'];accepted=0
  for it in range(cfg['iterations']):
   r,J,report=M.residual(x,True)
-  if report['peak']<cfg['tolerance']:break
+  oldgeo=M.geometry(x)
+  if report['peak']<cfg['tolerance'] and oldgeo['focus']<cfg['focal_target']:break
+  oldcost=report['rms']**2+cfg['merit_weight']*max(0.,oldgeo['focus']-cfg['focal_target'])**2
   # Equal Frobenius weights preserve the exact angular projection.
   lam=cfg['curvature_regularization'][min(it,len(cfg['curvature_regularization'])-1)]
-  H=((J.T@J)+lam*M.reg).tocsc();diag=np.maximum(H.diagonal(),1.e-10)
+  W,v=M.focal_rows(x);gw=cfg['focal_weight']
+  H=((J.T@J)+lam*M.reg+gw*(W.T@W)).tocsc();diag=np.maximum(H.diagonal(),1.e-10)
+  right=-J.T@r-gw*(W.T@v)
   got=False
   for trial in range(5):
    A=H+sp.diags(mu*diag+1.e-13,format='csc')
@@ -243,13 +300,16 @@ def solve(M,x,goal,cfg,stage):
    def inv(v):return S@solver.solve(S@v)
    response=inv(M.amplitude);strength=float(M.amplitude@response)
    assert strength>1.e-20
-   dx=inv(-J.T@r);dx-=response*(float(M.amplitude@dx)/strength)
+   dx=inv(right);dx-=response*(float(M.amplitude@dx)/strength)
    assert abs(float(M.amplitude@dx))<2.e-9
-   for fac in [1.,.5,.25,.125,.0625,.03125,.015625]:
+   for fac in [1.,.5,.25,.125,.0625,.03125,.015625,.0078125,.00390625]:
     z=x+fac*dx;q=M.residual(z)
-    if q['rms']>=report['rms']*(1-1.e-7):continue
     g=M.geometry(z)
-    if not g['immersed'] or g['focus']>cfg['focal_ceiling']:continue
+    if not g['immersed'] or g['focus']>max(cfg['focal_ceiling'],oldgeo['focus']*(1-1.e-7)):continue
+    co=g['control']
+    if co[0]*co[1]<=0 or co[2]*co[3]<=0:continue
+    cost=q['rms']**2+cfg['merit_weight']*max(0.,g['focus']-cfg['focal_target'])**2
+    if cost>=oldcost*(1-1.e-8):continue
     if q['metric_min']<.05 or q['metric_max']>20:continue
     x=z;got=True;accepted+=1;mu=max(cfg['minimum_damping'],mu*.4)
     log('STATIC_STEP',stage=stage,iteration=it,trial=trial,fraction=fac,damping=mu,curvature_regularization=lam,metric=q,geometry=g,
@@ -276,13 +336,19 @@ def main():
      probe_effect=float(abs(predicted).max()),linear_regularizer=float(M.linear@(M.reg@M.linear)))
  log('STATIC_ZERO',metric=M.residual(x),geometry=M.geometry(x),marks=M.marks(x))
  records=[]
- for stage,e in enumerate(cfg['amplitudes']):
+ if cfg.get('restore'):
+  p=Path(cfg['restore']['input']);assert hashlib.sha256(p.read_bytes()).hexdigest()==cfg['restore']['sha']
+  old=np.load(p,allow_pickle=False)
+  assert np.array_equal(old['knots'],knots) and old['x'].shape==(M.n,)
+  x=old['x'].copy()
+  log('RESTORED',metric=M.residual(x),geometry=M.geometry(x),marks=M.marks(x))
+ for stage,e in enumerate(cfg['targets']):
   x,accepted=solve(M,x,e,cfg,stage)
   D=M.residual(x);G=M.geometry(x);V=M.marks(x)
   p=out/('static-%d.npz'%stage)
   np.savez_compressed(p,x=x,knots=knots,config=json.dumps(cfg),q=ref.q,reference=[ref.C,ref.D,ref.Z,ref.X],
                        metric=json.dumps(D),geometry=json.dumps(G),marks=json.dumps(V))
-  rec=dict(stage=stage,amplitude=e,metric=D,geometry=G,marks=V,accepted=accepted,
+  rec=dict(stage=stage,target=e,metric=D,geometry=G,marks=V,accepted=accepted,
            sha=hashlib.sha256(p.read_bytes()).hexdigest())
   records.append(rec);log('STATIC_SAVED',**rec)
   if D['peak']>cfg['advance_tolerance'] or G['focus']>cfg['focal_ceiling']:

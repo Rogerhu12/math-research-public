@@ -508,3 +508,5 @@
 - 2026-12-14 03:07:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [扩短轴整负腰与真极盘](results/R940-a-flared-whole-waist-and-two-unequal-polar-disks-on-one-smooth-sphere-metric-with-both-mirror-returns.md) 一静旋转球靶，腰外倾.6996且两侧整圈转正，两半径>1.53非脐极盘。已实现合域管≥1.01、腰材>3.01；七式严解两镜子午同长同高同J及全阶GC喷。正域镜间扇形尚缺，不宣称闭球。
 
 - 2026-12-14 03:25:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 [连续族计算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 142段106 ppm与五姿全材1 ppm的严证仍为已有基准。十七姿独立网焦1.01097，旧末喷外推焦超，真腰曲率检查未给旋转静母。已换正腰双负带交替高整球，协变二阶修正到e=.01工作误.592 ppm；e=.04独立网焦1.029。续以离腰四标的实际位移作约束，联解全静态度量与曲率。
+
+- 2026-12-14 03:29:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 Add principal-curvature constraints and control the measured material displacement away from the waist in the complete closed static input. 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
