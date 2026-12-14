@@ -1,0 +1,276 @@
+"""Correct the same fixed material tensor by compact physical fields.
+Project on the active generalized eigenvectors for the two strain and
+two focal inequalities. Recompute each proposed position and the two
+differentials from its coefficients at the actual material arguments."""
+from r940_all_one_hundred_forty_three_calibrated_physical_knots_and_one_continuous_octant_target import (
+ np,sys,time,start,json,hashlib,Path,report,Files,input_poses,refined_graph,
+ stretch,velocity,physical,memory,common_tensor,transport,dot,norm,sym_frame,sp)
+from scipy.optimize import minimize
+from scipy.ndimage import maximum_filter
+
+clocks=[0,60,70]
+R=.29871
+amp=1.e-9
+nr,na=360,240
+size=3*(nr+1)*(na+1)
+goal=68.
+radius_goal=90.
+curvature_weight=.006
+
+def basis(x):
+ y=1.-x
+ def mat(*a):return np.stack(a,axis=1)/6.
+ return [mat(y**3,4.-6.*x*x+3.*x**3,4.-6.*y*y+3.*y**3,x**3),
+         mat(-3.*y*y,-12.*x+9.*x*x,12.*y-9.*y*y,3.*x*x),
+         mat(6.*y,-12.+18.*x,-12.+18.*y,6.*x)]
+
+def domains(r,p):
+ u=np.clip(r*nr,0.,nr)
+ v=np.clip(p*na*(2./np.pi),0.,na)
+ i=np.minimum(nr-1,u.astype(np.int32));j=np.minimum(na-1,v.astype(np.int32))
+ return i,j,u-i,v-j
+
+def position(Q):
+ # Columns of the true position field with exact parity. At the
+ # pole keep two zero jets. The material chart stays fixed.
+ r,p,L,M=Q[:4]
+ i,j,u,v=domains(r,p)
+ wr=basis(u);wa=basis(v)
+ a=i[:,None]+np.arange(-1,3);b=j[:,None]+np.arange(-1,3)
+ c=abs(a);d=np.minimum(abs(b),2*na-b)
+ interior=(c<=nr-2)[:,:,None]
+ away=((c>1)[:,:,None]|((d>1)&(d<na-1))[:,None,:])
+ signs=np.stack([
+       np.broadcast_to(np.sign(na-b)[:,None,:],(len(r),4,4)),
+       np.broadcast_to(np.sign(b)[:,None,:],(len(r),4,4)),
+       np.broadcast_to(np.sign(a)[:,:,None],(len(r),4,4))],axis=3)
+ signs=signs*((interior&away)[:,:,:,None])
+ ids=(np.minimum(nr,c)[:,:,None]*(na+1)+d[:,None,:])*3
+ ids=ids[:,:,:,None]+np.arange(3)
+ V=[]
+ for x,y in ((0,0),(1,0),(0,1),(2,0),(1,1),(0,2)):
+  h=wr[x]*(nr/L)[:,None]**x
+  k=wa[y]*(2.*na/(np.pi*M))[:,None]**y
+  V.append((amp*(h[:,:,None]*k[:,None,:]))[:,:,:,None]*signs)
+ return ids.reshape(len(r),16,3),np.array(V).reshape(6,len(r),16,3)
+
+def dot3(a,b):return np.sum(a*b,axis=1)
+
+def inspect(Q,control=None):
+ r,p,L,M=Q[:4];J=Q[4:7]
+ Y=Q[7:].reshape(6,3,-1).transpose(0,2,1)
+ if control is not None:
+  ids,B=position(Q)
+  Y=Y+np.sum(B*control[ids][None,:,:,:],axis=2)
+ X,Z,A,C,D=Y[1:]
+ g=dot3(X,X),dot3(X,Z),dot3(Z,Z)
+ N=np.cross(X,Z);N/=np.sqrt(dot3(N,N))[:,None]
+ sec=dot3(A,N),dot3(C,N),dot3(D,N)
+ error=sym_frame(J,np.asarray(g)-J)*1.e6
+ curvature=sym_frame(g,sec)
+ price=norm(error);gap=1.e6*(1.-R*norm(curvature))
+ if control is None:return price,gap
+ return price,gap,J,Y,g,N,error,curvature,ids,B
+
+def direction(G,E):
+ a,b,c=G
+ sign=np.where(E[0]<0.,-1.,1.)
+ t=.5*np.arctan2(sign*E[2],sign*E[1])
+ y=np.sin(t)*np.sqrt(a/(a*c-b*b))
+ x=np.cos(t)/np.sqrt(a)-b/a*y
+ return x,y,sign
+
+def material_rows(Q,z,focal=False):
+ cost,gap,J,Y,g,N,E,K,ids,B=inspect(Q,z)
+ X,Z,A,C,D=Y[1:]
+ x,y,s=direction(g if focal else J,K if focal else E)
+ t=lambda h:h[:,None]
+ u=lambda h:h[:,None,None]
+ V=t(x)*X+t(y)*Z
+ B1=u(x)*B[1]+u(y)*B[2]
+ if focal:
+  # Differentiate the Rayleigh quotient of the shape operator,
+  # including the variation of its true unit normal.
+  H=t(x*x)*A+t(2.*x*y)*C+t(y*y)*D
+  a,b,c=g
+  det=a*c-b*b
+  v=dot3(H,X);w=dot3(H,Z)
+  B2=u(x*x)*B[3]+u(2.*x*y)*B[4]+u(y*y)*B[5]
+  B2-=u((v*c-w*b)/det)*B[1]+u((w*a-v*b)/det)*B[2]
+  grad=1.e6*(2.*u(1.-gap*1.e-6)*V[:,None,:]*B1-R*u(s)*N[:,None,:]*B2)
+  grad*=curvature_weight
+  right=(radius_goal-gap)*curvature_weight
+ else:
+  grad=-2.e6*u(s)*V[:,None,:]*B1
+  right=cost
+ W=sp.csr_matrix((grad.ravel(),ids.ravel(),np.arange(0,48*len(cost)+1,48)),shape=(len(cost),size))
+ W.sum_duplicates();W.eliminate_zeros()
+ return W,right+W@z
+
+def cover(Q,z):
+ mask=maximum_filter(np.any(z.reshape(nr+1,na+1,3)!=0.,axis=2),size=5,mode='nearest')
+ i,j,_,_=domains(*Q[:2])
+ return np.flatnonzero(mask[i,j])
+
+def update(Q,S,z):
+ a,b=S.copy()
+ ids=cover(Q,z)
+ large=0.
+ for l in range(0,len(ids),10000):
+  d=ids[l:l+10000]
+  r=inspect(Q[:,d],z)
+  a[d],b[d]=r[:2]
+  shift=r[3][0]-Q[7:10,d].T
+  large=max(large,float(np.sqrt(dot3(shift,shift).max())))
+  del r
+ return a,b,len(ids),large
+
+def indices(y,limit,count):
+ chosen=np.flatnonzero(y>limit)
+ if len(chosen)<=count:return chosen
+ return chosen[np.argpartition(y[chosen],-count)[-count:]]
+
+def improve(k,Q,S):
+ z=np.zeros(size);best=np.inf;chosen=z.copy()
+ rows=[];values=[];kinds=[];dual=np.empty(0)
+ initial=float(S[0].max())
+ for it in range(23):
+  a,b,touch,move=update(Q,S,z)
+  peak=float(a.max());gap=float(b.min())
+  loss=peak+max(0.,-gap)*.07+1.e8*max(0.,move-1.e-6)
+  if loss<best:best=loss;chosen=z.copy()
+  row=int(a.argmax());r=int(b.argmin())
+  stage=max(goal,initial-1.2-.53*it)
+  ids=indices(a,stage-.50,5500)
+  curv=indices(-b,-radius_goal,2300)
+  report('STEP',clock=k*.5,it=it,peak=peak,margin=gap,loss=loss,best=best,
+         where=Q[:2,row].tolist(),focal=Q[:2,r].tolist(),move=move,
+         active=len(ids),guard=len(curv),touch=touch,memory=memory(),elapsed=time.monotonic()-start)
+  if it==22 or (peak<=goal+.03 and gap>0.) or not len(ids)+len(curv):break
+  for focal,ii in [(False,ids),(True,curv)]:
+   if not len(ii):continue
+   W,y=material_rows(Q[:,ii],z,focal)
+   rows.append(W);values.append(y);kinds.append(np.full(len(y),0. if focal else 1.))
+  H=sp.vstack(rows,format='csr')
+  used,rev=np.unique(H.indices,return_inverse=True)
+  B=sp.csr_matrix((H.data,rev,H.indptr),shape=(H.shape[0],len(used)))
+  w=np.concatenate(values)-stage*np.concatenate(kinds)
+  eta=.00085 if it<7 else .00012 if it<13 else .000024
+  def objective(x):
+   u=B.T@x
+   return .5*(u@u+eta*(x@x))-w@x,B@u+eta*x-w
+  result=minimize(objective,np.pad(dual,(0,len(w)-len(dual))),jac=True,
+                  method='L-BFGS-B',bounds=[(0.,None)]*len(w),options=dict(ftol=2.e-11,maxiter=190))
+  dual=result.x
+  trial=H.T@dual
+  alpha=.91 if loss<best+.1 else .4
+  z=(1.-alpha)*chosen+alpha*trial
+ return chosen
+
+def material(D,T,N,w,A,ref):
+ V,P,i,j,k,l=transport(D,T,w[:-N[0].shape[1]])
+ h,b,c=[q.ev(V,P) for q in ref]
+ J=h*i*i+2.*b*i*k+c*k*k,h*i*j+b*(i*l+j*k)+c*k*l,h*j*j+2.*b*j*l+c*l*l
+ v,p=np.meshgrid(D.N.v,D.N.phi,indexing='ij')
+ Q=np.empty((25,v.size))
+ Q[:4]=np.stack([np.broadcast_to(q,v.shape).ravel() for q in (v,p,D.N.L,D.lam)])
+ Q[4:7]=np.array(J).reshape(3,-1)
+ Q[7:]=A.reshape(18,-1)
+ S=np.empty((2,v.size))
+ for l in range(0,v.size,60000):
+  ids=slice(l,l+60000);S[:,ids]=inspect(Q[:,ids])
+ return Q,S
+
+def assembly(setup,old,plan,x,params,ref,weights,scales,n,az):
+ D,data=input_poses(setup,old,plan,x,clocks,n,az,params)
+ T=velocity(D,80,D.f.sites);N=refined_graph(D,old)
+ for i,Y in enumerate(data):
+  _,A=physical(D,N,weights[i,-N[0].shape[1]:],Y,scales[i])
+  yield material(D,T,N,weights[i],A,ref)
+  del A
+
+def solve(args):
+ raw=[[] for _ in clocks];prices=[[] for _ in clocks]
+ for n,az in [(5,720),(8,960),(9,960),(10,960)]:
+  for i,(Q,S) in enumerate(assembly(*args,n,az)):
+   raw[i].append(Q);prices[i].append(S)
+   report('INPUT',clock=.5*clocks[i],n=n,az=az,price=float(S[0].max()),margin=float(S[1].min()),
+          memory=memory(),elapsed=time.monotonic()-start)
+   del Q,S
+ weights=[]
+ for k,x,p in zip(clocks,raw,prices):
+  Q=np.column_stack(x);x.clear()
+  S=np.column_stack(p);p.clear()
+  test(Q,S)
+  weights.append(improve(k,Q,S))
+  np.savez_compressed('retained.npz',clocks=clocks[:len(weights)],controls=weights)
+  del Q,S
+ tests=[]
+ for n,az in [(7,1200),(9,1440),(11,1200),(12,960)]:
+  for i,(Q,S) in enumerate(assembly(*args,n,az)):
+   a,b,touch,move=update(Q,S,weights[i])
+   row=[clocks[i]*.5,n,az,S[0].max(),a.max(),S[1].min(),b.min(),move,*Q[:2,a.argmax()],*Q[:2,b.argmin()]]
+   tests.append(row)
+   report('RETEST',clock=row[0],n=n,az=az,error=float(a.max()),margin=float(b.min()),move=move,
+          location=Q[:2,a.argmax()].tolist(),focal=Q[:2,b.argmin()].tolist(),
+          before=float(S[0].max()),before_focus=float(S[1].min()),
+          touch=touch,memory=memory(),elapsed=time.monotonic()-start)
+   del Q,S,a,b
+ tests=np.asarray(tests)
+ path=Path('retested.npz')
+ np.savez(path,tests=tests)
+ report('SAVE',sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
+        weights=hashlib.sha256(Path('retained.npz').read_bytes()).hexdigest(),
+        tests=hashlib.sha256(tests.astype('<f8').tobytes()).hexdigest(),elapsed=time.monotonic()-start)
+def test(Q,S):
+ chosen=np.unique(np.r_[np.argsort(-S[0])[:8],np.argsort(S[1])[:8]])
+ P=Q[:,chosen]
+ r=np.random.default_rng(957)
+ z=r.normal(size=size)
+ dt=.0005
+ a,b=inspect(P,z*dt)[:2]
+ c,d=inspect(P,-z*dt)[:2]
+ errors=[]
+ for focal,change in [(False,c-a),(True,(b-d)*curvature_weight)]:
+  W,y=material_rows(P,np.zeros(size),focal)
+  e=np.abs((W@z)-change/(2.*dt))
+  errors.append([float(e.max()),float(np.max(np.abs(W@z)))])
+ report('DIFFERENTIAL',errors=errors)
+
+def main():
+ cfg,af=[json.loads(Path(p).read_text()) for p in sys.argv[1:3]]
+ setup=Files(cfg,af)
+ plan=[]
+ for filename in sys.argv[3:6]:plan.extend(json.loads(Path(filename).read_text()))
+ base=np.load('lifted-pressure.npz',allow_pickle=False)['x']
+ assert hashlib.sha256(base.astype('<f8').tobytes()).hexdigest()=='5104762fbc49e079f61bc4bfadbf184415fd3d77f9badbbc4a0fc6083cfa0566'
+ x=np.zeros((143,base.shape[1]));x[::2]=base;x[1::2]=.5*(base[1:]+base[:-1])
+ ids=[0,4,9,14,19,25,32,39,44,49,53,57,61,65,69,73,76,77,79,82,85,87,90,92,95,97,99,101,102]
+ fine=sorted(set(ids+[int((i+j)//2) for i,j in zip(ids,ids[1:]) if j-i>2]))
+ old=dict(knots=[setup.sites[i] for i in fine],angular=40)
+ which=[0,6,8,18,44,48,75,90,142]
+
+ path=Path('quarter-interior.npz')
+ assert hashlib.sha256(path.read_bytes()).hexdigest()=='16cf664b47df1e58d266de9fb1d26fc4e7bd5f01694d8a5889398518d7cb0811'
+ with np.load(path,allow_pickle=False) as P:
+  params=P['params'];weights=P['controls'];assert list(P['which'])==which
+
+ path=Path('hermite-center.npz')
+ assert hashlib.sha256(path.read_bytes()).hexdigest()=='793af97adad1875fbb03fd5829981c45737b1ed36eb614ec668116d006c7f4a2'
+ D,data=input_poses(setup,old,plan,x,[142],7,1200,params[-1:])
+ with np.load(path,allow_pickle=False) as P:ref,common=common_tensor(D,data[-1],P)
+ del D,data
+
+ path=Path('all-times.npz')
+ assert hashlib.sha256(path.read_bytes()).hexdigest()=='5a037bf487232f6568c56db2b4f056385299cbb68d6f64b441579e033275cd95'
+ with np.load(path,allow_pickle=False) as P:
+  params=P['retained']
+ params=params[clocks]
+ path=Path('radial.npz')
+ assert hashlib.sha256(path.read_bytes()).hexdigest()=='57cc3e6dfda3e704fd097f18eb07a5e3892cd70d909ee99065a1d05b5738cef3'
+ with np.load(path,allow_pickle=False) as P:
+  assert np.array_equal(P['params'][:3],params) and list(P['clocks'][:3])==clocks
+  weights=P['controls'][:3]
+  scales=P['calibration'][:3]
+ solve((setup,old,plan,x,params,ref,weights,scales))
+if __name__=='__main__':main()
