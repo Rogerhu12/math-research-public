@@ -348,3 +348,5 @@
 - R940 已证明 [任有限p真管零一阶价](results/R940-every-finite-integrability-metric-price-vanishes-at-the-exact-poses-of-one-fixed-middle.md) 一张固定有理中球的任精确厚姿无反径即同时以任小Lᵖ位移、应变价抬管。压力总量只由真多足上的应力供给。缺非零误差迭代。
 
 - R940 已证明 [所有精确姿长弧一致有限](results/R940-uniformly-finitely-many-long-contact-arcs-across-all-exact-poses-and-radii.md) 同一有理中球g，每h>0存在n(h)统一限制所有精确姿和可用r≤.2987721的长度≥h的接触弧心数。两弧比较即迫Jacobi等式；无反径时真多足至多可数弧。
+
+- R940 已证明 [逐点不伸的真抬管](results/R940-a-pointwise-nonstretching-tube-release-at-arbitrarily-small-integrated-price.md) 同一精确厚姿无反径，抬管2h且每点各方向严格缩短，位移与应变任有限p费用<εh。真弧上只有正纵应力能付管价。缺逐点下侧与迭代。
