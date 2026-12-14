@@ -358,3 +358,5 @@
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，原生恢复两份十六层五姿输入做 `scripts/r940_joining_the_actual_sixteen_level_anchors_to_a_free_affine_segment.py`。独立联解原姿、新短段及自由共同靶。
 
 - 2026-12-14 06:48:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。登记局部全时区间核 49229518770；在 .github/workflows/angular-projection-at-seventeen-spheres.yml 连续两次更新真实校正后的导数及支撑。
+
+- 2026-12-14 06:50:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 对改前后两个真材点作区间验算，以辨真降和包络收紧。
