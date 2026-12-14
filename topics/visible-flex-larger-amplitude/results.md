@@ -113,3 +113,5 @@
 - [R3317](results/R3317-the-exterior-pieces-on-w13.md) R2698 初面 W13 的第 13 片外全程上界收紧至 1.171 ppb，第 9 肩直接价 <1.059451，保原物面、准确弧及全部几何。
 
 - [R3871](results/R3871-realizing-normal-waves-with-two-carrier-derivatives.md) 实际法向波可在显式两阶载体界下实现为 C² 曲面，平滑附加误差 <.00025 ppb，以 .0152I 曲率余量支付，保持固定初面并给出全局 reach 的充分条件。
+
+- [R3619](results/R3619-a-contiguous-accurate-interval-through-three-b-arcs.md) 原 B 的最后两级整球准确弧贯通 [2/3,.703125]，保持同一初面、全部端点及已有全程真降，38、39 的全时曲率亦通过。
