@@ -354,3 +354,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 
 - 2026-12-14 11:40:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。双材料真逆映与规则高度样条联优，用插值靶重算完整图度量与凸焦门前项。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
 - 2026-12-14 11:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [45姿局部物理场](scripts/r940_a_single_physical_meridian_derivative_correction_at_knot_45_of_the_79_ppm_motion.py)。改真运动原第45结点之一阶，严格检完整支撑所有时间和两向法管余量。
+
+- 2026-12-14 11:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [79 ppm峰位](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md)。真全链每段十分，77.25 ppm上3个采样都在v=.27245，77.480数峰低于原连续下界。续反射45姿及全域。
