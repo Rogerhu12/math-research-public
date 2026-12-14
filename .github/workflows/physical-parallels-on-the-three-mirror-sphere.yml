@@ -1,8 +1,8 @@
-name: Refine the actual exchange triple starting from the fourteen ppm solution
+name: Fix the repaired middle with four locked tangent components and negative Gaussian crossings
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_the_dense_physical_exchange_pair_approaching_the_same_actual_middle_through_joint_steps.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_the_fixed_middle_with_both_metric_jets_locked_and_negative_axial_crossings.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -58,7 +58,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_the_dense_physical_exchange_pair_approaching_the_same_actual_middle_through_joint_steps.py
+            /topics/visible-flex-new-mechanism/scripts/r940_the_fixed_middle_with_both_metric_jets_locked_and_negative_axial_crossings.py
             /topics/visible-flex-new-mechanism/scripts/r940_fix_the_log_determinant_center_of_the_quarter_clocks_on_the_eleven_region_quartic_motion.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
@@ -187,17 +187,17 @@ jobs:
           echo 'ed7ab2cc41570409212ee3dfad8bf5d976cc321285e11569563beca395953de4  seed.zip' | sha256sum -c -
           unzip -p seed.zip 'exchange-and-middle.npz' > tri-seed.npz
           echo '6f84f0d62cc725d6254dd5b1c88103fef9977db182ca11127ee5bd79f442f002  tri-seed.npz' | sha256sum -c -
-      - name: Continue the measured three-position sequence on the finer material mesh
+      - name: Fit only the initial pose against one repaired symmetric comparison
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           export PYTHONPATH=$PWD/projection/topics/visible-flex-new-mechanism/scripts:$PWD/topics/visible-flex-new-mechanism/scripts
-          program=active/topics/visible-flex-new-mechanism/scripts/r940_the_dense_physical_exchange_pair_approaching_the_same_actual_middle_through_joint_steps.py
+          program=active/topics/visible-flex-new-mechanism/scripts/r940_the_fixed_middle_with_both_metric_jets_locked_and_negative_axial_crossings.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 1200 8 4 9.
+          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 960 8 4 7.
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: exchange-and-middle
-          path: exchange-and-middle.npz
+          name: fixed-axis-position
+          path: fixed-axis-position.npz
           retention-days: 14
           if-no-files-found: error

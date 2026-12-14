@@ -311,3 +311,4 @@
 - 2026-12-14 23:45:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 D D235实际腰转和K积联合后独网正转余>.001389、负K全符、K峰差.008179、R曲率.999258、峰105.203ppm。 notes/R940-the-actual-142-link-position-solves-on-the-fixed-repaired-middle.md。
 
 - 2026-12-14 23:45:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 D D237在两层合成真负腰首姿上，按实长重标至固定H₁，角向映射径向样条及全部帽价。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
+- 2026-12-14 23:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 更新physical-parallels工作流与[计算源](scripts/r940_the_fixed_middle_with_both_metric_jets_locked_and_negative_axial_crossings.py)，改用14.94ppm三姿的同一中姿，冻结后在导数投影核内续解首姿。轴足法向紧支撑两率修到共同负K，另以首格喷插值核微区，仍为工作诊断。
