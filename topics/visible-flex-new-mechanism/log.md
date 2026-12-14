@@ -254,3 +254,4 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 15:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新峰96真实时控](scripts/r940_restore_the_real_high_belt_contact_by_local_quartic_rows_and_all_three_material_variations.py)。同49308755090实285表，用原生实位置叠加全局控制和八个局部场，中心v=.2408，50对重新核定。
 
 - 2026-12-14 15:59:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。原五镜物放宽四积斜率后曲率抽测仍过，五及七采不逾73.35，九采85.1341仍受旧比较插值影响。续物理横场及新对称靶。
+- 2026-12-14 16:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [非匀角94跨](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md#nonuniform-angular-knots-on-the-actual-second-partition)。49312932879/J151735071822，真285附加6134列，独网75.104529、焦.99937247，峰转.2971，与均匀附加场同点。
