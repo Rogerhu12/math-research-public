@@ -139,7 +139,7 @@ class Grid:
    P[B:2*B,:B]=np.diag(np.repeat((-1.)**(k+np.arange(m+1)),n))
    indices=[*range(B)]
    for i in range(k%2,m+1,2):
-    indices.extend(range((2*(m+1)+i)*n,(2*(m+2)+i)*n))
+    indices.extend(range((2*(m+1)+i)*n,(2*(m+1)+i+1)*n))
    if k%2==0:indices.append(3*B)
    self.V.append(P[:,indices])
    scales=np.tile((1+np.arange(n)**2)[None,:]/12+.22*np.arange(m+1)[:,None]**2,(3,1))
