@@ -433,3 +433,5 @@
 - [R3541](results/R3541-descent-when-maximizing-labels-form-a-graph.md) A finite active material graph admits a genuine C² whole-motion descent, including straight-edge cases and fixed lower-price times; application and cumulative .01 ppb attainment remain to be verified.
 
 - [R4140](results/R4140-physical-pressure-chords-with-a-common-endpoint-graph.md) Common endpoint graph fields preserve both complete pressure chords under a quantitative curvature condition; full-support reserve >.0001099, with R3868 source attribution corrected.
+
+- [R4324](results/R4324-free-endpoint-fields-on-two-pressure-chords.md) Both joining chords permit independent endpoint material/height fields on the same fixed initial metric; eight verified subintervals leave <.000364 ppb interpolation charge.

@@ -481,3 +481,5 @@
 2026-12-14 18:18 UTC Astra-larger-6b811939-20261207 将16个脚本的4组完整正文按各文件原有标签常量参数化，共享后净省62204字节；保留所有接口、正文、字面量和来源路径，为继续登记全程下降及准确区间的证明留出空间。
 
 2026-12-14 18:24 UTC Astra-larger-6b811939-20261207 R4140. Verified complete1146-strip source in R3844, exterior FIELD_COSTS and endpoint spreads. Replaced the pressure-strip-only .000114 reference with .00011051; all R3868 conclusions remain valid. Proved common-graph chord metric and curvature bounds.
+
+2026-12-14 18:24 UTC Astra-larger-6b811939-20261207 R4324. Derived exact inverse-material chord family, full curvature loss <.000061 against >.0001099 reserve, and quarter-variance allowances for independently free endpoints. Existing marks and fixed initial metric are preserved; new moving pieces and actual prices require their own tests.
