@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：5c4feda1bf274305f6484de3c3fe3959158fc04f。
+最近已读公开根与本题 README 的提交：6fce600a0ef4747d6757bb6556804943183dfe79。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -28,7 +28,7 @@ B [整帽与全局缺口](GAPS.md)。全纬实盘>44.8%，余一盘须同g。
 
 ## D cap　整闭球实位移
 
-[镜网全张量精确校准](results/R940-matching-the-exact-full-tensor-on-the-three-closed-mirrors-by-physical-calibration-and-material-maps.md)。三轴实伸缩对数<33.2 ppm，全时镜弧严格等长。C²改标后同一光滑度量在三镜整网全切面精确，过1 ppm的统一开领宽度未知。 续补整域与全管。
+[镜网全张量精确校准](results/R940-matching-the-exact-full-tensor-on-the-three-closed-mirrors-by-physical-calibration-and-material-maps.md)。三轴实伸缩对数<33.2 ppm，全时镜弧严格等长，管>.10002D、材>.30015D且像正。C²改标后同一光滑度量在三镜整网全切面精确，过1 ppm的统一开领宽度未知。 续补整域。
 
 [三镜上全谱最优价和真弧长](results/R940-sharp-common-spectrum-on-all-three-mirrors-and-physical-arc-lengths-after-arbitrary-material-changes.md)。任意保轴材料改标后镜网全谱下确界由十二弧真长度决定。四十区间物任靶>29.22181582 ppm，仅保首末镜弧也>20.04895130 ppm。 续[143姿直接弧等式](scripts/r940_physical_mirror_length_equalities_in_every_material_pressure_solve_on_all_143_control_positions.py)。
 

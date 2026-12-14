@@ -107,3 +107,26 @@ The first nonzero entry in the row for this edge is $I(V_{t,i}^2/|V_t|)/L(t)$. T
 | $xy$ | $(1.53437646,1.53440358)$ | $(.49996,.81372)$ |
 
 The initial waist length satisfies $1.534403576268008<L_w<1.534403576268010$. The simultaneous enclosures on each of the 1136 pieces, substituted in (1), give $M<.00003312$ for the stated targets. This uses the separate boxes before taking the overall ranges in the table. Take $\mu=.186$, $C=10$ as an upper bound and $r=.0000332$ in (2). Then $M+Cr^2<.000033132<r$ and $2Cr<.001$, proving the assertion.
+
+## The physical diameter, reach and two displacements after calibration
+
+The family with all three lengths calibrated, including the material diffeomorphisms above, has initial diameter $D<2.986560$, has reach greater than $.298719>.10002D$ at every time, and achieves both
+$$
+                         \delta_{\rm mat}>.30015D,\qquad \delta_{\rm E}>0
+$$
+at one time. These are properties of the entire sphere. The exact tensor matching is still restricted to $E$.
+
+Indeed use $r=.0000332$ and the [stronger whole-time geometry](./R940-a-four-direction-test-and-the-true-endpoint-budget-on-the-40-span-closed-motion.md#stronger-geometry-at-every-time) of the unscaled input to this calibration. The largest singular value is at most $e^r$ and the smallest is at least $e^{-r}$. Applying the two-sided chord criterion under this linear map multiplies the reach lower bound by at least $e^{-3r}$. The chord length gains a factor at least $e^{-r}$ and its normal component gains a factor at most $e^r$. Thus
+$$
+                 D<2.98646e^r<2.986560,\qquad
+                 \operatorname{reach}\ge .298749 e^{-3r}>.298719 .
+$$
+The material maps change neither quantity.
+
+They fix the six axis labels. The initially short axial half-chord of length $Y_0$ grows to $X_0$ on the original forty-span motion and has length $X_1$ at the penultimate vertex. With the [interval endpoint values](./R940-a-four-direction-test-and-the-true-endpoint-budget-on-the-40-span-closed-motion.md), the transformed final value exceeds the transformed initial value by at least $X_0e^{-r}-Y_0e^r$, and exceeds the transformed penultimate value by at least $X_0e^{-r}-X_1e^r>.00070$. For all half-chord values in the last $5\cdot10^{-7}$ below the final value, the gain exceeds
+$$
+           X_0e^{-r}-Y_0e^r-5\cdot10^{-7}>.896425>.30015D.
+$$
+This gain is a lower bound on the largest marked displacement after any rigid alignment, by the triangle inequality for the two marked points.
+
+In that interval choose a value outside the critical values of the initial radial distance, which have measure zero by Sard's theorem away from zero. Continuity gives a time attaining it on the last link. Reflection symmetry makes the corresponding axis point critical for the radial distance on the new surface. Both surfaces have unique inversion center zero since a bounded set cannot be invariant under a nonzero translation. Hence any congruence must preserve radial critical values. This contradiction gives positive image displacement at the same time.
