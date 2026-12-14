@@ -395,3 +395,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_the_sharp_quartic_trace_in_a_single_polynomial_of_closed_sphere_positions.py` 保持原十九姿端几何，在完整两盘上施加锐四次时间腰线和原第一喷，联解两侧实际内姿。
 
 - 2026-12-14 10:14:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任幅正曲非平腰转移](results/R940-a-finite-amplitude-alternating-positive-waist-in-the-static-to-moving-transfer.md)：全正领真实返回已闭；四行零核可换成中央截断曲面一条非零光程变分，自动有限加框后给固定g真换像。大幅静态、算术及该变分尚缺见证。 只推广已证正带探测/去领带/光程准则；不套负平腰的驻点微扰结论。
+
+- 2026-12-14 10:15:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。双材料微分同胚全步训练有限行预估65.548，全量复评112.40以上。21600行后仍退零，所存物仅空间三次改形。
