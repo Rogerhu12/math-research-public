@@ -5,7 +5,7 @@ $$
  \alpha(t)=t+\sum_{j=1}^9 p_j\sin(2jt),\quad
  r(t)=\int_0^t\cos\alpha,\quad z(t)=\int_t^{\pi/2}\sin\alpha .
 $$
-Rotate $(r(t),z(t))$, $0\le t\le\pi$, around the vertical axis. For each row of the [standalone Node program](../scripts/scripts/r940_the_polar_price_and_a_true_tube_for_eight_alternating_reference_spheres.js), put $p_j$ equal to the indicated integer times $10^{-9}$. **Allow $p_1$ to vary by up to $10^{-6}$** in either direction. Every resulting surface is a smooth embedded sphere, with reach at least the entry $R$ and diameter at most the entry $D$ below. Thus the lower ratio exceeds $.130$ throughout the eight windows.
+Rotate $(r(t),z(t))$, $0\le t\le\pi$, around the vertical axis. For each row of the [standalone Node program](../scripts/r940_the_polar_price_and_a_true_tube_for_eight_alternating_reference_spheres.js), put $p_j$ equal to the indicated integer times $10^{-9}$. **Allow $p_1$ to vary by up to $10^{-6}$** in either direction. Every resulting surface is a smooth embedded sphere, with reach at least the entry $R$ and diameter at most the entry $D$ below. Thus the lower ratio exceeds $.130$ throughout the eight windows.
 
 | Input | $R$ | $D$ |
 |---:|---:|---:|
