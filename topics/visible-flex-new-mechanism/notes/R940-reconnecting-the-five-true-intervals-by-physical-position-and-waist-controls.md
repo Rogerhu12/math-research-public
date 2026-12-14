@@ -89,3 +89,33 @@ At $h=0$ omit the correction as a control case. Each positive $h$ keeps the actu
 | 1 | 477.297404 | 253.402284 | 65453734.39 | 17045311.61 |
 
 The waist readings were below $.999928$ ppm throughout. The polynomial extension with $h=1$ supplies a local collar by the earlier proof but is unusable on a full cap. Even $h=.005$ gives an excessive focal value on the first gap, while the peak interior errors remain near those of the uncorrected chord. The angular two-jet of $Z_i$ matters in transferring a transverse correction across a cap.
+
+## Fitting the whole caps with the second derivative prescribed
+
+- First trace [source](https://github.com/Rogerhu12/math-research-public/blob/d74e19de525169b62bff0d845c01f7d2542ef058/topics/visible-flex-new-mechanism/scripts/r940_first_full_quartic_gap_solve_with_the_second_derivatives_the_fixed_ends_and_six_original_intervals.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/d74e19de525169b62bff0d845c01f7d2542ef058/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49270551148](https://github.com/Rogerhu12/math-research-public/actions/runs/49270551148). Archive 16742856417 SHA-256 77728048dfe67c04e66cd36326b43632cff76f91ad82f408ee8072a6caf7362f, transfer.npz SHA-256 73fa86d080e9ff62bc3804f8d552f5bf8a3c7d631c0a91e1446ebb230003dc3b.
+- Spread trace [source](https://github.com/Rogerhu12/math-research-public/blob/168037675390ed4dbb7e1989b85df8c2003cbf37/topics/visible-flex-new-mechanism/scripts/r940_the_actual_quartic_gaps_with_a_spread_second_trace_and_smoothed_comparison_speed.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/168037675390ed4dbb7e1989b85df8c2003cbf37/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49271093196](https://github.com/Rogerhu12/math-research-public/actions/runs/49271093196). Archive 16742622146 SHA-256 ce7fbfe7abcd15ec5829baf85542d32cda157ddd76373e170c333400417ff81b, transfer.npz SHA-256 83c352e6e3f5dc0e5235a7c453be64cdaf3462c663b2e79056e393d5463dd1a2.
+
+Both restore the original positions and velocities as above. They now use twenty iterations of the eighteen-control comparison and the waist override. At the last audit the pre-override control peak was $1.00116801$ ppm and the original centers after the override reached $1.00019228$ ppm (both rounded up). The comparison is a numerical approximation. In each gap we add Cartesian spline fields at the three interior time nodes. The fields exclude every variable participating in the first three radial rows. This retains the waist value and its two transverse derivatives, as well as both complete endpoint surfaces. We solve ten reweighted linearizations on seven interior times and monitor focal penalties at fifteen interior times.
+
+The first fit uses the preceding $h=.02$ trace. The second smooths the comparison speed numerically using the box of half-width $10^{-7}$ with four Gaussian nodes for its value and a moving-endpoint difference for its derivative. It replaces the multiplier of the transverse second derivative correction by
+$$
+  G(v)=\begin{cases}
+  v^2/2-v^3/(6h), & 0\le v\le h,\\
+  h^2(1-10q^3+15q^4-6q^5)/3+h(H-h)(q-6q^3+8q^4-3q^5)/2,
+    &h\le v\le H,\quad q=(v-h)/(H-h),\\
+ 0,& v>H,
+ \end{cases}
+ \quad h=10^{-6},\ H=.005 .
+$$
+This piecewise multiplier matches two derivatives at both joins, has $G''(0)=1$ and lets $G''$ decrease from one to zero before the long return. The second fit also increases the focal weight, adds near-waist radial sites and uses 4456 instead of 4383 variables per free time node. The two runs do not isolate the effect of one parameter on the fitted solution.
+
+On 33 times and 211 angular subdivisions, using 343 and 351 sampled radial levels respectively, the peak errors and focal samples were
+
+| Fit | Gap | Initial ppm | Initial focus | Final ppm | Final focus | Min height test | Min cylinder test |
+|---|---|---:|---:|---:|---:|---:|---:|
+| First | 0 to 9 | 104747.22 | 1.44512 | 10140.72 | 1.39774 | −.019720 | −.095576 |
+| First | 9 to 18 | 159741.31 | 1.20636 | 7818.11 | 1.27142 | −.004595 | −.022337 |
+| Spread | 0 to 9 | 104747.22 | .99612 | 12156.16 | 1.23554 | .035702 | .091646 |
+| Spread | 9 to 18 | 159741.31 | .99612 | 29186.09 | 1.49068 | .042122 | .171007 |
+
+The height and cylinder columns are the final normalized vertical derivative and the extremal offset projection of the earlier full-surface test. A negative value loses that sufficient test. The spread extension removes the large sampled focal defect of the *initial extension*, while the optimized caps still violate both the metric and focal bounds. The equatorial samples are below $.999934$ ppm throughout both final audits. There is no interval certificate for these cap fits and no exclusion of other cap extensions.

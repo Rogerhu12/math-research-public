@@ -258,3 +258,4 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 11:04:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。共同角首轮把径向权误用于角向原函数，固定分向积分及单行维度后重新运行。
 
 - 2026-12-14 11:04:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。同一真实面积图以180角模乘径向五次势作保面积改标，四档径向平滑及双网检全剪切。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+- 2026-12-14 11:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [两空档全盘接头](notes/R940-reconnecting-the-five-true-intervals-by-physical-position-and-waist-controls.md)。原生 49270551148/49271093196 固全端、三腰喷及四次时间。分散二喷初焦采样 .99612，十步全盘后两段 12156/29186 ppm、焦 1.236/1.491，未过。
