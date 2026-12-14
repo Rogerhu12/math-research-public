@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4184（Every odd radial layer vanishes and every positive even layer is explicit in the genuine inert-three quartic test）**。秩二 E−39 的真正惰3四次测试中奇径向层全部为零，正偶层的实际局部系数精确给出。[完整证明](results/R4184-every-odd-radial-layer-vanishes-and-every-positive-even-layer-is-explicit-in-the-genuine-inert-three-quartic-test.md)。
+
 - **R4180（A genuine inert-three quartic half and one split colour put the rank-two minus-thirty-nine curve on the same level-thirty-two projector）**。惰3四次半根与分裂13角色将秩二 E−39 放入同一level32原投影，实际两个秩零中心及IIb深度选择均已保留。[完整证明](results/R4180-a-genuine-inert-three-quartic-half-and-one-split-colour-put-the-rank-two-minus-thirty-nine-curve-on-the-same-level-thirty-two-projector.md)。
 
 - **R4176（The Gaussian rank-two quartic block has a one-sided triple product and an exact dyadic-eight projective trace）**。承接旧 E17 四次族，真正单侧八次 Artin 半根与完整 dyadic 八位移给原一导的四系数范数壳，保留全部退化项及通常群比较。[完整证明](results/R4176-the-gaussian-rank-two-quartic-block-has-a-one-sided-triple-product-and-an-exact-dyadic-eight-projective-trace.md)。

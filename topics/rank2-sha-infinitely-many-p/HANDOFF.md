@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：1edb2fa875c65f79b353651128bc2367066a10d5
+最近读过的提交：44120dbdf592bb0bb949d3e6f9a3037b9db238c2
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -54,10 +54,6 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 
 ## 新增数学结论
 
-### R3995：A nonzero transverse logarithm after actual study-unit deletion through the full native Mellin line and two independent shell depths
-
-经过真正单位删除的横向变形有非零超越导数，纵轴仍是完整原 Mellin 线；两深度的横导独立尚不迫纵轴中央项非零。[完整证明](results/R3995-a-nonzero-transverse-logarithm-after-actual-study-unit-deletion-through-the-full-native-mellin-line-and-two-independent-shell-depths.md)。
-
 ### R3999：An exact universal spectral multiplier on the original Amice measure for the entire primitive-shell deformation
 
 完整 primitive 壳变形是同一原 Amice 测度乘一个真正解析谱权；单位上的 Ramanujan 读数与横向 log² 权均精确保留。[完整证明](results/R3999-an-exact-universal-spectral-multiplier-on-the-original-amice-measure-for-the-entire-primitive-shell-deformation.md)。
@@ -81,3 +77,7 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 ### R4180：A genuine inert-three quartic half and one split colour put the rank-two minus-thirty-nine curve on the same level-thirty-two projector
 
 惰3四次半根与分裂13角色将秩二 E−39 放入同一level32原投影，实际两个秩零中心及IIb深度选择均已保留。[完整证明](results/R4180-a-genuine-inert-three-quartic-half-and-one-split-colour-put-the-rank-two-minus-thirty-nine-curve-on-the-same-level-thirty-two-projector.md)。
+
+### R4184：Every odd radial layer vanishes and every positive even layer is explicit in the genuine inert-three quartic test
+
+秩二 E−39 的真正惰3四次测试中奇径向层全部为零，正偶层的实际局部系数精确给出。[完整证明](results/R4184-every-odd-radial-layer-vanishes-and-every-positive-even-layer-is-explicit-in-the-genuine-inert-three-quartic-test.md)。
