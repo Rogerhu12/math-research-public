@@ -395,3 +395,5 @@
 - 已证明 [等长弯脊的全钟厚闭球](results/R940-a-constant-length-spine-gives-a-full-clock-thick-sphere-with-a-true-inner-geodesic-and-two-rigid-sleeves.md) 真内测地反推双臂，192钟盒收缩；全时管>1、D₀<9.223、同刻材>2.962像>.840，恒材面积元及A/M/V。双整袖与正宽内鞍带共g，余一盘。
 
 - [左整盘锁定的初外肩使右盘真初g即使只保中央腰仍不可延，单条初路已排6.6 ppm](results/R940-a-fixed-outer-shoulder-and-one-diagonal-rule-out-the-original-active-disk-even-at-the-middle-of-the-U.md)。Z=.40时排550 ppm；比较路径族的极限高度阈值(W−Z)²≥(a+1)γ²可在另一张>.308D真厚物统一通过。后者仍有独立精确禁门：K>0开肩从左实盘续至右上脚，原竖直弦锁住同标签腰足。
+
+- R940 已证明 [均面积142段新全管](results/R940-all-142-pieces-have-area-growth-below-five-and-a-half-ppm-and-the-normalized-tube-exceeds-029877217.md) 全时真面积比在1−13 ppm与1+5.5 ppm间，原均面积同g族管>.29877217>.10004305D₀，积分半迹<.562 ppm及双宏界保留；仍缺全谱与冻结精化。
