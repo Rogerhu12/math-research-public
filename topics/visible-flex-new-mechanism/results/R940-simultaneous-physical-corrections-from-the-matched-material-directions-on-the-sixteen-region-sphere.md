@@ -116,15 +116,15 @@ Every tested pair passes at 75.5 ppm except $(j,76)$ for $j=61,62,67,68,69,70$, 
 Use a new rectangle $49\le j<71$, $73\le k<79$. This replaces the previous corrections at 55 and 66, including the single-cell changes. On the two old regions start from the archived eight products of the respective centers. There is **no** old increment on the ten additional pairs $61\le j<71$, $k=73$. The other fourteen regions retain the preceding tests. In particular keep the 36, 97 and 110 increments and their complete checks above.
 
 Use independent tensor products of two-jets at every interior knot $(i,r)$ with $50\le i\le70$, $74\le r\le78$. In the previous separated construction all additional fields had zero two-jet at $x=61$. The new basis includes this line. Define
-$
+$$
  J(y,d)=\left(1-10y^3+15y^4-6y^5,\ d(y-6y^3+8y^4-3y^5),\
  \frac{d^2}{2}(y^2-3y^3+3y^4-y^5)\right).
-$
+$$
 On the adjacent angular span from $i$ to $i+\delta$, $\delta=\pm1$, and the adjacent meridian span from $v_r$ to $v_{r'}$, $\Delta=v_{r'}-v_r$, the nine functions at this corner are
-$
+$$
  H\,J_a((x_s-i)/\delta,\delta)\ J_b((v-v_r)/\Delta,L\Delta/H),
  \qquad a,b=0,1,2,\qquad H=C\pi/480 .
-$
+$$
 Use them on all four incident cells and extend by zero. The one-sided jets agree through second order, with outer two-jets zero, by direct differentiation. Order the 945 columns lexicographically by $(i,r,a,b)$, with the same $10^{-12}$ units, side reversal and affine time rule as above.
 
 [Script](../scripts/r940_recover_joined_angular_and_meridian_jets_across_the_previous_55_66_boundary.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/8a8f2240ca313434ac559dc56318ad5829992969/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 8a8f2240ca313434ac559dc56318ad5829992969, [run 49308246084](https://github.com/Rogerhu12/math-research-public/actions/runs/49308246084), job 151718456227. The selection threshold was 75.22 ppm. Keep at most 500 coupled rows per round and use $\eta=.012$ through the first six rounds and $.003$ afterward. The sampled peak fell from about 75.75680 ppm to 75.28838 ppm. The independently checked integer field has 46 side-vertex records in a single file for the joined support.

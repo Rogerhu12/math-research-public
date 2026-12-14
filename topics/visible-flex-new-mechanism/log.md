@@ -225,3 +225,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 15:42:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 C3 M28在.066的1.02902ppm主残差位于角频72–87；保持位置、两预测节点及径向空间，精确延拓至M40，工作97角/独立257角，以经小网等价检查的径向分块法修正，再继续实际弦。完整角平均两度量仍为自由输入搜索，不是同g族。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 15:43:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。同五实际结点的归一球面材弦，全段用两个四次Bernstein矩阵。角向投影工流接入带闭八分片极值的真实余量浮点检测。
+
+- 2026-12-14 15:44:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。真Hermite材料矩阵的六个导数包即可给全链接双四次检验和逐系数价格。改正上两篇多行公式定界。续实物全时验证。
