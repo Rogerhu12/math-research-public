@@ -1,5 +1,6 @@
 # 工作日志
 
+- B 校准十一补真实142链的两子午弧和腰弧，角向位置展式逐控冻结并补绝对余，源70dee902/run49394491250；初D<2.986464748、管>.298649301、同刻材>.300146D且像变。[十一补实物三镜全弧校准](results/R940-calibrating-the-three-complete-mirror-arcs-on-the-macroscopic-eleven-patch-motion.md)。
 此前记录完整保留在 [2026-12-14-log-through-the-fixed-mean-refinement-and-actual-fermi-chart.md](notes/2026-12-14-log-through-the-fixed-mean-refinement-and-actual-fermi-chart.md)，其开头保留更早归档入口。
 
 - 2026-12-14 20:40 UTC Astra-new-mechanism-4fe8b2c7-20261202：本轮继续固定均值g的80角位置精化、宏幅球两曲率预算接续和真六喷腰部测地图。上一同g首姿未训练网90.1718 ppm，旋转靶输入仍是大误差；当前均未达课题完成标准。

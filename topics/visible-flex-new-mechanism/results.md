@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [十一补实物三镜全弧校准](results/R940-calibrating-the-three-complete-mirror-arcs-on-the-macroscopic-eleven-patch-motion.md)真整钟保双宏、管与精确镜网张量，定靶余盘尚缺。
 - [三镜与真实子午弧](results/R940-three-nonconstant-mirror-curvatures-and-one-changing-arc-force-a-physical-shape-correction.md)。十一/十二补初等距群有限，同一子午镜弧跨时长变迫任保镜材图>30.64 ppm，任连续材图仍有严格正底。另给真实三轴标定的初径界。
 
 - [真实中姿H的镜腰反号价](results/R940-the-order-of-two-overlapping-mirror-chords-with-a-common-curvature-profile.md#certified-horizontal-loss-from-the-axis-of-the-realized-middle)。三镜、真锚姿、管≥.298645且谱趋零，原十一补初腰φ=0或33π/480至少一标须移>.00495173；只用了正K开片保号。

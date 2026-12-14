@@ -21,7 +21,7 @@
 
 ## B　已付两宏的完整上盘
 
-[142段双心闭球](./results/R940-two-certified-star-centers-and-one-isometric-waist-on-the-complete-macroscopic-142-link-motion.md)全时两心支撑>.31，归正腰后管>.29871、材>.30017D₀兼像正。整条正宽平柱精确同g，腰固定弧长和真二喷。只余一个完整上盘的实际三项Gram及固定输入精化，也可用[全盘径向标量恢复](./results/R940-the-true-negative-support-and-a-round-cap-completion-of-the-142-link-radius-equation.md)与真实管价。另有[全纬动盘、两独动帽及双负桥](results/R940-two-independently-moving-support-caps-and-their-full-saddle-bridges-belong-to-one-exact-metric-disk.md)的单余盘输入。[真实法移验证](results/R940-a-real-normal-displacement-strictly-lowers-the-entire-clock-price-on-the-old-extremal-material-patch.md)已使十一补物一块材料域的整钟价格严格下降。其余域见[全局缺口](GAPS.md)。
+[142段双心闭球](./results/R940-two-certified-star-centers-and-one-isometric-waist-on-the-complete-macroscopic-142-link-motion.md)全时两心支撑>.31，归正腰后管>.29871、材>.30017D₀兼像正。整条正宽平柱精确同g，腰固定弧长和真二喷。只余一个完整上盘的实际三项Gram及固定输入精化，也可用[全盘径向标量恢复](./results/R940-the-true-negative-support-and-a-round-cap-completion-of-the-142-link-radius-equation.md)与真实管价。另有[全纬动盘、两独动帽及双负桥](results/R940-two-independently-moving-support-caps-and-their-full-saddle-bridges-belong-to-one-exact-metric-disk.md)的单余盘输入。[真实法移验证](results/R940-a-real-normal-displacement-strictly-lowers-the-entire-clock-price-on-the-old-extremal-material-patch.md)已使十一补物一块材料域的整钟价格严格下降。[十一补实物三镜全弧校准](results/R940-calibrating-the-three-complete-mirror-arcs-on-the-macroscopic-eleven-patch-motion.md)已使十一补物三镜全网同一张量，初径和整管有严余；余盘见[全局缺口](GAPS.md)。
 
 ## C　整四次真物与固定度量加密
 
