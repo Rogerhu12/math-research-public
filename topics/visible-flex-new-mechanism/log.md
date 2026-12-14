@@ -207,3 +207,4 @@
 2026-12-14：同真实均值g的原尺度腰弧长重算1.5343905049、∫|K|ds≈.39761138（浮点），全部Gauss值不变，新镜表含L/M并锁哈希。
 
 - 2026-12-14 22:10:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 对全角连续腰率4个卷积半宽和4个真实横宽，在同H₁上实测旧帽实际过渡的余剪切和曲率。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
+- 2026-12-14 22:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-cap-refinement-with-the-exact-positive-waist-tensor-held-fixed.md#first-continuous-motion-with-the-seventh-position-frozen)。同一实中姿全钟72独立位置接盘，复网141.375 ppm，55.25时刻焦1.017862未过，加独立中间改位。

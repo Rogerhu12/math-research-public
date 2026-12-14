@@ -75,3 +75,17 @@ This comparison is the **original** $Z_{71}$ with cutoff width .14, without the 
 |57|68.000|80.150|68.151|.989383|
 
 The initial, 35 and 39 poses each have a largest sampled error on the radial row $v=.2850111111$. This is inside the same meridian span $[.2665,.2903]$ as the repeated row in the calculation with the other central position. The other three peaks lie at $v\le.035$. The new level has made genuine progress at one unchanged input for these static poses, but it gives no full-time comparison. The independent initial-position error exceeds the fitting result by more than 4.7 ppm.
+## First continuous motion with the seventh position frozen
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/b4feb8d2ec3ff2e765aa15947df74873a75766c1/topics/visible-flex-new-mechanism/scripts/r940_the_complete_positive_waist_motion_at_a_fixed_adjusted_middle_and_seventy_one_cap_intervals.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/b4feb8d2ec3ff2e765aa15947df74873a75766c1/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49403532371](https://github.com/Rogerhu12/math-research-public/actions/runs/49403532371), job 152059511482. Archive 16815603495 SHA-256 54be017d84057a4095029e6be51dbbb7a7cf0a43f553639b8ccddc95232cafbc. The synchronized-whole.npz SHA-256 is 4646cd64fa35fa45a46069a24533c4a1681de0ce0239e796036a381ec4a640d1, control digest b9c4c3312ecafac20ea9339dc122fb8b898f37026e78985478f149099e4d803f.
+
+Keep the true seventh position as above. The six fields with 120 angular spans immediately after the **joint** solve are used for initialization, adding its rows to the corresponding first-level fields. Keep the positive turn controls and the .14 physical waist lift throughout the clock. The extra physical position field in the 36,343-coefficient space is now linear in time between the 72 integer clocks of the first half, with the last row fixed to the actual central one. Extend by horizontal exchange and reversal. Every added position vanishes through the first jet at the entire waist.
+
+At an intermediate integer clock start with the better of zero and linear interpolation between the nearest available initializers in the same space. On $480\times4$ at integer clocks 58 poses received correction solves. The maximum sampled error there fell from 283.730 to 139.698 ppm, with peak focus .999173. Direct reconstruction between these clocks shows a violation.
+
+| Angular | Radial | Divisions per link | Maximum ppm | Clock | Maximum focus | Clock |
+|---:|---:|---:|---:|---:|---:|---:|
+|720|5|4|141.573|30|1.019252|55.25|
+|960|7|8|141.375|30|1.017862|55.25|
+
+On the latter mesh the strain maximum is near $(v,\phi)=(.036857,\pi/4)$. The maximum change from the old reference in the sampled interval is .0002010. The waist comparison stays below $9\cdot10^{-10}$ ppm on these grids. Even though the larger spectral errors occur near integer clocks, the excessive intermediate curvature at 55.25 disqualifies this trial. Both values are sampled. The original certified eleven-region input is unchanged.
