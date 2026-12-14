@@ -1,8 +1,8 @@
-name: Two normalizations on the full 142-piece physical motion
+name: Full Gram and focal corrections on the original physical motion
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_common_angular_speed_on_the_hundred_and_forty_two_real_pieces.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_exact_quadratic_updates_for_the_fixed_middle_of_the_actual_motion.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -36,6 +36,7 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /topics/visible-flex-new-mechanism/scripts/r940_common_angular_speed_on_the_hundred_and_forty_two_real_pieces.py
+            /topics/visible-flex-new-mechanism/scripts/r940_exact_quadratic_updates_for_the_fixed_middle_of_the_actual_motion.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -121,10 +122,9 @@ jobs:
           done
           echo 'c168caba227f200220fc5cb3cc040e82aa954fb429f6a9d51b81d0e04deae227  moving.zip' | sha256sum -c -
           unzip moving.zip 'link-*.npz'
-      - name: Test the two jet corrections at all 71 independent pieces
+      - name: Recompute the Gram square at every constrained Cartesian step
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_common_angular_speed_on_the_hundred_and_forty_two_real_pieces.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_exact_quadratic_updates_for_the_fixed_middle_of_the_actual_motion.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python "$program" "cubic/$parameters" "affine/$parameters" 240 2 2
-          python "$program" "cubic/$parameters" "affine/$parameters" 480 3 3
+          python "$program" "cubic/$parameters" "affine/$parameters" 0 75 87 139

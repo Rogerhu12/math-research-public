@@ -276,3 +276,5 @@
 - 2026-12-14 05:39:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 [连续族计算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 严证基准仍为142段106 ppm与五姿1 ppm。第7参考小幅闭球曾检查.404 ppm；三条固定C∞度量剖面在e=.015误41.68 ppm，标记仅.0374。现冻结其度量、放开静态幅度并加密形算子，以区分空间误差与兼容残差；完整宏幅真等距族仍未得。
 
 - 2026-12-14 05:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 C。加 .github/workflows/independent-moving-spindle-constants.yml，从原始几何数独立有理检验多数盘、解析边界和两标切线投影上和。
+
+- 2026-12-14 05:40:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 对四个真时刻联合检验完整二次 Gram 与焦约束。先保持原材标和真中姿。
