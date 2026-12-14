@@ -419,3 +419,5 @@
 - [R4315](results/R4315-exact-longitudinal-price-of-a-tapered-standing-wave.md) 冻结圆柱上有限纵向包络的全横相位领先价格精确等于max(最大残余半宽, 平均半宽+平均纵压绝对值)，两端材料位移固定。
 
 - [R4319](results/R4319-a-finite-standing-packet-with-both-longitudinal-ends-fixed.md) 在明确冻结压力输入上构造有限交替层驻波，纵向半宽<.149、全相位领先价<.0054 ppb、曲率代理<2.98；横向与载体变化另待证。
+
+- [R4323](results/R4323-a-one-derivative-inverse-for-the-standing-and-travelling-packets.md) 部分Legendre坐标下给线性校正的一阶系统及每横模两矩条件；有限试解的未满足部分有精确带号残余，可直接计价。

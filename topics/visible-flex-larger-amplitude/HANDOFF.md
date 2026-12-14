@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 4c68ea3e04a6f56e21e3dd85cae842e320a9fac2
+Latest README comparison: 8d1227ee0b6868c0ff669cd2930629a5c3005f6d
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: 4c68ea3e04a6f56e21e3dd85cae842e320a9fac2
 
 ## 最近结论
 
-[R4319](results/R4319-a-finite-standing-packet-with-both-longitudinal-ends-fixed.md) 在明确冻结压力输入上构造有限交替层驻波，纵向半宽<.149、全相位领先价<.0054 ppb、曲率代理<2.98；横向与载体变化另待证。
+[R4323](results/R4323-a-one-derivative-inverse-for-the-standing-and-travelling-packets.md) 部分Legendre坐标下给线性校正的一阶系统及每横模两矩条件；有限试解的未满足部分有精确带号残余，可直接计价。
