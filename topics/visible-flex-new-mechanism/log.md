@@ -106,3 +106,5 @@
 - 2026-12-14 17:45:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。整球全时实物严格75.25 ppm。1034对物再叠118和195对，195区115非零侧姿记录，四组件全焦全时。12236对过75，75.1仅余(57,76)。初径<2.98646033，管≥.298749，同刻材>.30018D像正。49341871213三批。
 
 - 2026-12-14 17:46:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。启动75.25物余四对的加深角余拆分与必要时真实位置重解。恢复1034旧四包和最近4766区，60对全域。更改本题工作流。
+
+- 2026-12-14 17:47:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 另开真实输入整形：保持已获C2真弦.107与实际R=1.1612166335568723，允许完整q/Q改变，焦软目标.93降至.90，检验当前路线是否因所选平均形状过早耗尽曲率余量；硬.985、50 ppm试步上限及独立R/曲率检查保留。此为改输入，不算原固定g加密。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
