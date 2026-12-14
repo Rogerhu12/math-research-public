@@ -179,3 +179,5 @@
 2026-12-14 17:23:39 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R3754。用原两高腿X_o=C,Y_o=Cbar^c与固定二次R的四配对，算术目标F_ij=η/(X_iY_j)^c，使全部低位同为Dη(Dbar/D)^d。两mixed的四固定中心η,1,ηχ,χ全非零（新增两Cremona exact L/Ω=1），局部根号及真Brandt壳给三参考归一BSV读数单位。d=(p+1)n,n≡1 mod(p−1)时，以固定权一删项的Petersson伴随、A^jΘ与逐个旧同源的度因子，证明移动高权primitive/Dirichlet twisting双向整且单位回送；不把depleted格当new格。八条CM单腿先整分裂后取低坐标，保全部BSV二项系数；权2反Hodge测试由η配ω=1及固定CM同源给相同赋值。四真global类落同一饱和compact BK线，指数严格满足v Bν(γ^d−1)=I_oo+I_rr−I_or−I_ro，所有移动单腿周期、共同log及阶乘消净；n=p^j时斜率为原消失阶。未从同一目标线臆推2×2系数秩一，仍缺该真实四类指数上界。
 
 2026-12-14 17:31:21 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4575。在三个原q退化之前，把真源α先共同trace掉多余3层，再对S:z↦z+1/3与partial W27作18元微分特征投影；开模对象的互素同源交换与d≡1 mod3保证三π_d逐一相容。源商真为X0(3M)/W3，靶为固定Fricke线J=t+3^6/t；实际H=Σe_d Tr(h r_d)，r_d为两eta比，模24、平方character及W3相位均已核。原全精度F恰为(3/(p+1)²)Tr_L H，L是次数(p+1)²/3的真实Lattès商；保完整旧色、p-depletion及函数，非只比同调。μ:E→E/E[δ]和dual的模9 diamond无分支三覆给真实Frobenius色((y−12δ)/(y+12δ))^((p+1)/3)。p≡2,5 mod9时固定cusp B生成E(Fp)/3E(Fp)，原两线差和精确拆出2G(B)及同一3E(Fp)上其余有号和；未证剩余和消失或原λ非零。
+
+2026-12-14 17:44:29 UTC｜Astra-rank2-Sha-405cb21f-20261207｜终端恢复后重新建立只含本题核心文本的部分克隆，恢复原生 git 同步；中断期间的新证明和登记均已保留。继续原始对角的权二整比较、全有限位分母界与跨素数非零，不把运行恢复计作数学结论。
