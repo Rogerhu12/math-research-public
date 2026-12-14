@@ -198,11 +198,11 @@ jobs:
         run: |
           for delay in 0 10 30 90; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16803492355/zip" > fixed-affine-warm.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16804599868/zip" > fixed-affine-warm.zip; then break; fi
           done
-          echo '89d76bab4da0c5e9ff819d66969ca536801579fa0bc33e7d17aa52300cb9d85f  fixed-affine-warm.zip' | sha256sum -c -
-          unzip -p fixed-affine-warm.zip fixed-affine-projection.npz > fixed-affine-warm.npz
-          echo 'e68b68fb91302a015eed1aca6b99db009c88f2d92f193a27958ba37d906f7f7c  fixed-affine-warm.npz' | sha256sum -c -
+          echo 'ae4145c487ef52abedfc3181c151b3d81fd9fe2b406208fb1e0543b07d944926  fixed-affine-warm.zip' | sha256sum -c -
+          unzip -p fixed-affine-warm.zip fixed-affine-exchanged.npz > fixed-affine-warm.npz
+          echo '3a54dbbd30388b036b738cae004d68a88e821a9cff13b280d20e1fbe2cc830ed  fixed-affine-warm.npz' | sha256sum -c -
       - name: Solve the actual initial position with free waist and direct geometric gates
         env:
           GH_TOKEN: ${{ github.token }}
@@ -215,10 +215,10 @@ jobs:
           python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json "active/topics/visible-flex-new-mechanism/computations/20261214-fixed-affine-metric-spectral-ball-initial-sphere.json" verify
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: fixed-affine-exchanged
+          name: fixed-affine-refined
           path: |
-            fixed-affine-exchanged.npz
-            fixed-affine-exchanged.json
-            fixed-affine-exchanged-holdout.json
+            fixed-affine-refined.npz
+            fixed-affine-refined.json
+            fixed-affine-refined-holdout.json
           retention-days: 14
           if-no-files-found: error

@@ -90,7 +90,7 @@ class Shape:
    for c in range(3):
     row.append(hstack([G.maps[d][c]]+[extra[j][d] if c==j else csr_matrix((self.N,widths[j])) for j in range(3)],format='csr'))
    self.M.append(row)
-  self.n=self.M[0][0].shape[1]
+  self.n=self.M[0][0].shape[1];self.move=move
   self.mark=vstack([self.M[0][0][0],self.M[0][1][self.nt-1]],format='csr')
   w=np.ones(self.nt)/(self.nt-1);w[[0,-1]]*=.5
   self.w=w;self.mean=kron(eye(self.nr,format='csr'),csr_matrix(w[None,:]),format='csr')
@@ -324,6 +324,37 @@ def admissible(S,Y,cfg,det0,marks):
   s['radius']<=cfg['radius_cap'] and s['mark_error']<1.e-8 and s['relative_determinant']>.05)
  return good,s
 
+def prolong_saved_position(S,saved,old,cfg):
+ from r940_anisotropic_transfer_windows_for_joint_four_direction_refinement_with_endpoint_witnesses import lift
+ previous=json.loads(str(saved['move_basis']));oldcfg=json.loads(str(saved['configuration']))
+ assert json.loads(str(saved['old_basis']))==old
+ oldwaist=int(oldcfg['waist']);newwaist=int(cfg['waist'])
+ raw=saved['z'];G=basis(S.D,previous,True);E=waist_columns(S.D,oldwaist)
+ width=G.maps[0][0].shape[1];parts=[lift(np.asarray([raw[:width]]),previous,S.move)[0]]
+ source=np.asarray([[(P@raw[:width]).reshape(S.nr,S.nt) for P in row] for row in G.maps])
+ offset=width;checks=[]
+ phi=np.linspace(0.,np.pi/2,4*max(oldwaist,newwaist)+1)
+ for c,signs in enumerate(((1,-1),(-1,1),(1,1))):
+  before=angular(phi,oldwaist,signs);after=angular(phi,newwaist,signs)
+  T=np.linalg.lstsq(after[0].toarray(),before[0].toarray(),rcond=1.e-13)[0]
+  checks.append([float(np.max(abs(after[d]@T-before[d].toarray()))) for d in range(3)])
+  blocks=2 if c<2 else 1;n=before[0].shape[1]
+  assert E[c][0].shape[1]==blocks*n
+  values=raw[offset:offset+blocks*n].reshape(blocks,n)
+  parts.append((T@values.T).T.ravel())
+  for d in range(6):source[d,c]+=(E[c][d]@raw[offset:offset+blocks*n]).reshape(S.nr,S.nt)
+  offset+=blocks*n
+ assert offset==raw.size
+ z=np.concatenate(parts);assert z.shape==(S.n,)
+ difference=S.apply(z)-source
+ errors=np.max(abs(difference),axis=(1,2,3))
+ report=dict(previous_unknowns=int(raw.size),unknowns=S.n,previous_angular=previous['angular'],
+  new_angular=S.move['angular'],previous_waist=oldwaist,new_waist=newwaist,
+  angular_basis_errors=checks,actual_six_jet_errors=errors.tolist())
+ print("FIXED_INITIAL_PROLONG",json.dumps(report),flush=True)
+ assert max(errors)<5.e-10
+ return z
+
 def main():
  start=time.monotonic()
  cf,af=[json.loads(Path(p).read_text()) for p in sys.argv[1:3]]
@@ -342,7 +373,7 @@ def main():
  repairs=center.restore()
  if len(sys.argv)>7 and sys.argv[7]=='verify':
   V=Shape(setup,old,move,plan,x,repairs,cfg['verify_az'],cfg['verify_rad'],cfg['waist'],metric_maps=False)
-  saved=Path('fixed-affine-exchanged.npz')
+  saved=Path('fixed-affine-refined.npz')
   z=np.load(saved,allow_pickle=False)['z'];assert z.shape==(V.n,)
   Yv=V.base+V.apply(z);okay,geometry=admissible(V,Yv,cfg,geom(V.base,cfg)['det'],
    np.asarray([V.base[0,0,0,0],V.base[0,1,0,-1]]))
@@ -351,7 +382,7 @@ def main():
    sampled_geometry_pass=bool(okay),position_change=float(np.max(np.sqrt(dot(Yv[0]-V.base[0],Yv[0]-V.base[0])))),
    fixed_metric=True,full_domain_certified=False,sha256=hashlib.sha256(saved.read_bytes()).hexdigest(),
    seconds=time.monotonic()-start,memory=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024)
-  Path('fixed-affine-exchanged-holdout.json').write_text(json.dumps(report))
+  Path('fixed-affine-refined-holdout.json').write_text(json.dumps(report))
   print("FIXED_INITIAL_HOLDOUT",json.dumps(report),flush=True);return
  S=Shape(setup,old,move,plan,x,repairs,cfg['work_az'],cfg['work_rad'],cfg['waist'])
  F=Shape(setup,old,move,plan,x,repairs,cfg['fine_az'],cfg['fine_rad'],cfg['waist'])
@@ -360,8 +391,7 @@ def main():
  warm=Path(cfg['initial_state'])
  assert hashlib.sha256(warm.read_bytes()).hexdigest()==cfg['initial_sha256']
  saved=np.load(warm,allow_pickle=False)
- assert json.loads(str(saved['old_basis']))==old and json.loads(str(saved['move_basis']))==move
- z=saved['z'].copy();assert z.shape==(S.n,)
+ z=prolong_saved_position(S,saved,old,cfg)
  Y=S.base+S.apply(z);Yf=F.base+F.apply(z)
  g0=geom(Yf,cfg);det0=g0['det'];marks=np.asarray([Yf[0,0,0,0],Yf[0,1,0,-1]])
  okay,gs=admissible(F,Yf,cfg,det0,marks)
@@ -407,12 +437,12 @@ def main():
    stop='no_admissible_descent';break
   if rec['fine']['peak']<cfg['target']:
    stop='sampled_target';break
- path=Path('fixed-affine-exchanged.npz')
+ path=Path('fixed-affine-refined.npz')
  np.savez(path,z=z,old_basis=json.dumps(old),move_basis=json.dumps(move),configuration=json.dumps(cfg))
  out=dict(configuration=cfg,old_basis=old,move_basis=move,rows=rows,derivative_checks=checks,stop=stop,
   fixed_metric=True,full_domain_certified=False,target_source='1ae0ba99fca7b3315e072769b8c7e9d09d614e2a',target_kind='equal affine mean of 570 actual Gram forms',target_weight=1./570,sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
   coefficient_sha256=hashlib.sha256(z.astype('<f8').tobytes()).hexdigest(),
   seconds=time.monotonic()-start,memory=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024)
- Path('fixed-affine-exchanged.json').write_text(json.dumps(out))
+ Path('fixed-affine-refined.json').write_text(json.dumps(out))
  print("FIXED_INITIAL_DONE",json.dumps({k:v for k,v in out.items() if k not in ('rows','old_basis','move_basis')}),flush=True)
 if __name__=='__main__':main()

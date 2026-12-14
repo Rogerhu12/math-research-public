@@ -1,10 +1,10 @@
 {
   "work_az": 240,
   "work_rad": 4,
-  "fine_az": 360,
-  "fine_rad": 6,
-  "waist": 40,
-  "move_angular": 40,
+  "fine_az": 480,
+  "fine_rad": 7,
+  "waist": 80,
+  "move_angular": 80,
   "reach": 0.29866,
   "support_matrix": [
     1,
@@ -14,7 +14,7 @@
   "support_floor": 0.00001,
   "focus_cap": 0.99995,
   "radius_cap": 1.49324,
-  "mu": 0.00021296,
+  "mu": 0.00001,
   "minimum_mu": 1e-12,
   "iterations": 48,
   "seconds": 2400,
@@ -22,19 +22,19 @@
   "target": 5e-10,
   "comparison": "equal_affine_mean_of_570_actual_gram_forms",
   "linear_focus_cap": 0.9999,
-  "inner_iterations": 500,
+  "inner_iterations": 750,
   "curvature_weight": 0.01,
   "support_weight": 0.1,
   "radius_weight": 20,
   "goal_fractions": [
-    0.9,
     0.97,
-    0.995
+    0.99,
+    0.9975
   ],
   "exchange_points": 4096,
   "maximum_exchange_points": 12288,
-  "verify_az": 480,
-  "verify_rad": 7,
+  "verify_az": 640,
+  "verify_rad": 9,
   "initial_state": "fixed-affine-warm.npz",
-  "initial_sha256": "e68b68fb91302a015eed1aca6b99db009c88f2d92f193a27958ba37d906f7f7c"
+  "initial_sha256": "3a54dbbd30388b036b738cae004d68a88e821a9cff13b280d20e1fbe2cc830ed"
 }
