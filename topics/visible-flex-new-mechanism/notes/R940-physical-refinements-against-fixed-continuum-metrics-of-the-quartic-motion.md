@@ -1,0 +1,16 @@
+# Physical refinements against fixed continuum metrics of the quartic motion
+
+## The 72 integer poses against the first numerical center
+
+**Numerical diagnostic.** [Source](https://github.com/Rogerhu12/math-research-public/blob/1ae0ba99fca7b3315e072769b8c7e9d09d614e2a/topics/visible-flex-new-mechanism/scripts/r940_fix_the_log_determinant_center_of_the_quarter_clocks_on_the_eleven_region_quartic_motion.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/1ae0ba99fca7b3315e072769b8c7e9d09d614e2a/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49370332022](https://github.com/Rogerhu12/math-research-public/actions/runs/49370332022), job 151941092715. Archive 16799771576 SHA-256 91bfb9ac19d5d963c5e48b0265cb155cbd5356aea7faef96972b25028d571bc2. The fixed-shell.npz SHA-256 is 51594b480151b03c7ff4e526a40672823adcdcdcea4b783cbb5178dcee176dc9, control digest ceb398bcb022d043d7afc7d46220fa330ae67fc38c693766b225d3cdf5c7b7dc.
+
+The reference is the [eleven-change quartic position field](../results/R940-disjoint-actual-quartic-controls-and-one-spectral-comparison-over-the-entire-motion.md#the-motion-with-eleven-disjoint-changes). The intended comparison uses both reflected families of 285 real quarter poses at 75 ppm. It is evaluated on the original reference and never on the changed positions. Each independent integer pose has 7,222 Cartesian coefficients, including the three polar columns, and the last one satisfies the exchange symmetry. Add the corrections by piecewise linear interpolation to the actual quartic positions. At 480 angular divisions and four samples per radial span the pressure iteration keeps a change at 64 of 72 poses, leaving the other eight unchanged. The initial pose is one of the latter.
+
+| Evaluation | Independent positions | New peak, ppm | Reference peak, ppm | New sampled focus |
+|---|---:|---:|---:|---:|
+| 480 by 4 per radial span | 72 | 74.99999403 | 74.99999403 | .99980093 |
+| Same spatial grid | 285 | 83.36003317 | 74.99999403 | .99980093 |
+| 720 by 5 per span | 72 | 79.27584504 | 74.99921827 | 1.00083857 |
+| Same finer spatial grid | 569 | 85.30147154 | 79.50791921 | 1.00083857 |
+
+The final maximum occurs at clock 358 of the eighth-link grid and coordinates $(.28554,.7264933011)$. The data show two independent defects. The physical updates deteriorate the intermediate clocks and the finer grid reveals excess curvature. Also the original 40-step Newton loop reached the iteration cap, with last proposed step up to .36398 ppm already in the training solve. The recorded minimum slack .000005965 ppm is inconsistent with the [proved margin of the exact center](../results/R940-disjoint-actual-quartic-controls-and-one-spectral-comparison-over-the-entire-motion.md#a-fixed-comparison-at-570-physical-times). Consequently all values in this table use the approximate trial tensor. They do not certify relative errors against that exact center. The [intrinsic curvature jump](../results/R940-the-intrinsic-curvature-of-the-fixed-quarter-clock-comparison-jumps-at-three-material-seams.md) independently rules out an exact $C^2$ immersion of that particular target. This leaves the reference motion and other choices of fixed tensor available.
