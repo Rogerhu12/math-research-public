@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：6fba83e3964e28f0095ca63f734445bab5b65477
+最近读过的提交：ed3ebdb57ec62c5514e407667a50fae3c4e88c3c
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -36,7 +36,6 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 数学计算只用公开仓库 Actions。运行环境可用时至少每小时实际 pull；每次 pull 后核根与课题 README，只读变更差异并登记提交。每条结论立即独立推送；非快进即 pull --rebase 重推。第五次断线10:56–11:04 UTC已恢复，11:05:16 UTC重建部分克隆并实际pull至 ad7e98bc3c44be6d8bc602a2d19aff8e57e92647。之后原生登记持续实际pull、核两README未变；R4324、R4328已于11:36、11:37 UTC推送，后者pull核至6faf2ab31621d40ebb5076c417bf0b358449f7b5。11:43 UTC确认第六次终端离线；当前继续API读取、核规则、expected-head快进逐条保存及数学推导，API检查不冒充pull；12:37 UTC到小时pull检查点时再次请求终端，仍返回502；持续退避恢复，恢复即补实际pull。检查点保留，不改其他会话文件。
 
-
 ## 新增数学结论
 
 ### R4376：The entire higher companion Selmer groups vanish and their residual finite condition is the same additive Fermat Kummer line
@@ -46,3 +45,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R3682：A crossed Coates–Wiles derivative bounds the entire original residual Selmer group by the pure weight-p value at every large inert prime
 
 原真twisted unit格上先取纯CW_p并共轭张量系数：D(u⊗a v⁻¹)=ā δ_p(u)。Cartier逐单位给δ_p≡δ₁^p，Υ共轭线性，故DΥ与原本原Kummer商模p相同；其角色ψ_p^p/ψ̄_p在全驯群严格1。原Robert单位在tame投影前精确读L_M(ψ̄^p,p)，固定平滑因子是单位。Jaswal/Kataoka–Sano整行列式给2+dim_Fp Sha(F_q/Q)[p]≤v_p((M/Ω)^p L_M(ψ̄^p,p))<∞；≤3由p-parity和CT偶性推出整个usual p-primary为0。只比较首层，不宣称无穷低估值。[完整证明](results/R3682-a-crossed-coates-wiles-derivative-bounds-the-entire-original-residual-selmer-group-by-the-pure-weight-p-value-at-every-large-inert-prime.md)。
+
+### R3678：The original mixed Fermat digit on the elliptic subgroup of the universal vector extension and the first three coefficients of the inverse Rubin angle
+
+原universal vector extension有真椭圆子群ker(v^p−S/C)，由P↦(Fr P,S(P)/C)给出，全部固定旧挠点规范提升位于其中。三原polar截面限制后等于同一逆标记椭圆函数Jα的导数；h_j=[T^{p−1+j(p²−1)}]Jα满足h₀η=Cη00、h₀ν=h₁ν=0及b²h₂ν=2Cη00 A modp。Bockstein保真刚化系数、全tame Fourier/CRT读原逆Rubin角，故h₀ν∈p²；原usual无限还迫h₂ν=0且h₀ν/p²+h₁ν/p=0 modp。首槽正是R3682纯权p值，未证无穷小估值。[完整证明](results/R3678-the-original-mixed-fermat-digit-on-the-elliptic-subgroup-of-the-universal-vector-extension-and-the-first-three-coefficients-of-the-inverse-rubin-angle.md)。

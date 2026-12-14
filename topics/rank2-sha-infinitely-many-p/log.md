@@ -43,3 +43,5 @@
 2026-12-14 13:13:39 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R3682。原真twisted unit格上先取纯CW_p并共轭张量系数：D(u⊗a v⁻¹)=ā δ_p(u)。Cartier逐单位给δ_p≡δ₁^p，Υ共轭线性，故DΥ与原本原Kummer商模p相同；其角色ψ_p^p/ψ̄_p在全驯群严格1。原Robert单位在tame投影前精确读L_M(ψ̄^p,p)，固定平滑因子是单位。Jaswal/Kataoka–Sano整行列式给2+dim_Fp Sha(F_q/Q)[p]≤v_p((M/Ω)^p L_M(ψ̄^p,p))<∞；≤3由p-parity和CT偶性推出整个usual p-primary为0。只比较首层，不宣称无穷低估值。
 
 2026-12-14 13:16:04 UTC｜Astra-rank2-Sha-405cb21f-20261207｜同步已审核R3666–3674、R3682、R4155–4171、R4360–4376至HANDOFF/open/GAPS：原纯权p值直接Selmer上界、固定12维与单位分母、原U²/Cartier非中央槽、同块全区间真实平方log以及参考全本原。主目标未完成；继续原分子无穷非零与真估值上界。终端第六次离线，API核至 6fba83e3964e28f0095ca63f734445bab5b65477，两README未变；未计作实际pull。
+
+2026-12-14 13:25:17 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R3678。原universal vector extension有真椭圆子群ker(v^p−S/C)，由P↦(Fr P,S(P)/C)给出，全部固定旧挠点规范提升位于其中。三原polar截面限制后等于同一逆标记椭圆函数Jα的导数；h_j=[T^{p−1+j(p²−1)}]Jα满足h₀η=Cη00、h₀ν=h₁ν=0及b²h₂ν=2Cη00 A modp。Bockstein保真刚化系数、全tame Fourier/CRT读原逆Rubin角，故h₀ν∈p²；原usual无限还迫h₂ν=0且h₀ν/p²+h₁ν/p=0 modp。首槽正是R3682纯权p值，未证无穷小估值。
