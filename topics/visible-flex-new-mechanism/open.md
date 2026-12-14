@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[真双足转整弧正焦压](results/R940-every-actual-double-contact-can-be-spread-as-positive-focal-pressure-on-its-entire-short-arc.md)。每个实际紧有序对的环境泛函恰为同球短弧焦泛函平均，权 sin(ℓ−s)/(1−cosℓ)。同一有号载荷与总压价保留，直接消去全部跳。 续同球弧上混合传力。
+
 [混号点球面凸包](results/R940-every-pressure-site-is-in-the-spherical-hull-of-mixed-sites-on-its-own-rolling-ball.md)。无反径有号载荷下，每个正负压力点及真跳两端必在自己同号滚动球上混号支撑点的球面凸包内；全体混号点必须生成正面积，允许端载。 续实际跳全弧积分。
 
 [真双足的凸势乘子](results/R940-convex-center-potentials-localize-pressure-even-for-accumulating-double-feet.md)。Gσ 的双足归一凸差在磨光后总 O(η²)，匹配球心一二差皆消，故两球心伴式可含任意密集小弦跳跃。纯号区实际单足集合无压、无外载。 续多心跳与单率。
