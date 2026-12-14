@@ -377,3 +377,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 
 - 2026-12-14 11:49:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。检十六重点时姿，极邻零喷改为真正四阶消失、240角宽、末七径段加密，细网再算两端。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
 - 2026-12-14 11:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [区间分层](scripts/r940_enclose_the_lower_material_sublevels_for_every_real_time_on_the_forty_interval_sphere.py)。按75.75至77.64分层，核实际运动需改的全部角径格。
+
+- 2026-12-14 11:52:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。累计实标签并重价线搜索，按实际靶的逆标导数加压，筛全非线性焦/支撑余。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
