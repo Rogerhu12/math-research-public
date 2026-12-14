@@ -165,3 +165,27 @@ with the full differential $a\,db+b\,da$ of the product. Each derivative include
 On both tests the actual waist curvature product is negative, between $-.62003$ and $-.0003787$. The parallel curvature is in $(.00248,3.343)$ and the meridian curvature in $(-3.291,0)$. The displacement from the original first pose is at most $.00081012$ at these stations. Both intercepts rise by $.000123821971$ and their difference remains $.896484760639$. The unchanged outer station $(.28597273,.73194746)$ still costs 105.20280 ppm. The proof of the earlier whole-motion radius does not extend automatically to this changed first pose. No whole-sheet or time-continuous conclusion follows from these grids.
 
 Archive 16824952945 has SHA-256 fec16061ac847a3fcf96ec17611905a3614a64929e497ffd75f9268606f3b9ee. The new layer in waist-lift.npz has SHA-256 ffe28f65210759ea2f46dfe2d12bb4ca7705408b8b5946d4f93ba14ab5d4514d. Both this layer and the preceding archive are required.
+
+## Normalizing the actual moved waist by its arclength
+
+**Numerical, with an exact formula for the intended registration.** Use the last two physical layers together, at clock zero only. The [chart program](https://github.com/Rogerhu12/math-research-public/blob/36453ba66a6a0f61f4def1fe113c181a5ef2bca0/topics/visible-flex-new-mechanism/scripts/r940_a_true_arclength_waist_on_both_physical_caps_with_a_radial_material_interpolation.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/36453ba66a6a0f61f4def1fe113c181a5ef2bca0/.github/workflows/angular-projection-at-seventeen-spheres.yml) are from [run 49422593953 job 152126595445](https://github.com/Rogerhu12/math-research-public/actions/runs/49422593953/job/152126595445). Write $U$ for this first position, $Z$ for the repaired physical middle and $s_U,s_Z$ for their increasing waist arclengths, measured from the same axis. Put
+$$
+ \lambda=\frac{s_Z(\pi/2)}{s_U(\pi/2)},\quad
+ \tau=s_Z^{-1}\circ(\lambda s_U),\qquad
+ T(v,\phi)=(v,\phi+\chi(v)(\tau(\phi)-\phi)).
+$$
+Here $\chi$ is a cubic spline with $\chi(0)=1$, $\chi'(0)=0$ and zero two-jet from $.938$ onward. It is selected by the linearized angular registration solve below, with coefficients between $-.25$ and $1.25$. For $\sup|\tau'-1|<.8$ this is a diffeomorphism. The exact arclength map is $C^2$ and extends by the two endpoint reflections since the speeds are $C^1$ and even there. Thus $\lambda U\circ T^{-1}$ has exactly the prescribed parallel speed on the waist. The transverse speed has not yet been normalized.
+
+Compare $\lambda^2 G_U$ with $T^*H_1$. For $\chi$ and $\chi'$ the first variations follow by differentiating the actual map in those two variables. Sample the two signed spectral inequalities at the current extremal direction of each radial row, adding the corresponding linear inequality and minimizing its common ceiling. The first solve has 147186 stations and stops after five passes with the linear value between 202.72067 and 202.72069 ppm. Reprice in the original nonlinear formulas using the exact Cartesian spline and trigonometric bases of $Z$ at the shifted arguments, including the two physical patches. The derivative chain rule includes both $1+\chi(\tau'-1)$ and the term $\chi'(\tau-\phi)$ in the transverse column. All six reference entries at the unshifted labels agree with the separated evaluation in the test. The arclength integrals are numerical by cumulative Simpson quadrature, using a cubic Hermite representation of their inverse with 2640 and then 10560 intervals. The saved cubic data represents an approximation to the indicated exact map. Its sampled first derivatives do not certify global regularity or quadrature error.
+
+The 10560 test gives quadrant lengths $1.53438210543233$ and $1.53439811230963$, $\lambda=1.000010432132412$, maximum angular change $.000013098928$, maximum derivative change $.0000559806$, and maximum difference from the first map at corresponding angle labels below $5\cdot10^{-11}$. The rescaled half-chord difference is $.896494112887$ and the minimum signed margin against $.2992|K_*(\tau)|$ is $.001378017$. The maximum relative transverse *speed* correction still needed is about $55.895$ ppm.
+
+| Angular intervals, radial subdivisions | Original ppm | Scale only ppm | Scale and chart ppm | Twice largest rescaled radius | Rescaled focal product at $.29866$ |
+|---|---:|---:|---:|---:|---:|
+| 480, 3 | 100.491 | 116.607 | 202.738 | 2.98646083 | .99903731 |
+| 704, 2 plus first-layer knots | 101.653 | 122.519 | 206.867 | 2.98645246 | .99915493 |
+| 960, 5 plus first-layer knots | 105.026 | 125.892 | 210.850 | 2.98644555 | .99916057 |
+
+The waist angular entries of the metric agree to within $1.2\cdot10^{-9}$ ppm at these test stations. The worst cost on the last retest occurs at $(.0008,.43360524)$, inside the innermost region. Matching the speed after the physical solve can nearly double the sampled cost. A common spatial scaling multiplies actual reach and diameter by the same factor. If also used on the exchanged last pose it multiplies the half-chord difference by that factor too. The two ratios printed by the program divide respectively the initial gap and the nominal pre-scaling test radius by twice the sampled pre-scaling position radius. Neither is a global bound. This experiment only concerns the new initial pose.
+
+Archive 16822904841 SHA-256 91912c0468d291b7bc1fd9a07b2ace0ad467839ca3e62b10df476b6ba3c647c9. The waist-chart.npz SHA-256 is ca36e81d72eb9386486ea76ead6fefc332bf432b967817147a7c8a20e68ba245.

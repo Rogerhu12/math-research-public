@@ -324,3 +324,5 @@
 
 - 2026-12-14 23:53 UTC｜Astra-new-mechanism-4fe8b2c7-20261202：e33e8845的七点散查询恒系数检查49422518398通过，最大六喷差1.56e−14；不重开旧宏Fermi求解，继续实际位置与固定靶。
 - 2026-12-14 23:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 更新physical-parallels工作流与[计算源](scripts/r940_certify_the_horizontal_two_jets_of_the_frozen_saddle_comparison_before_adding_clocks.py)，整姿固定分支先校真中姿小补域的二喷、厚性与真位移，给其余时钟一个独立的实际冻结靶。
+
+- 2026-12-14 23:53:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 按真实弧长重标两层首姿，腰周速浮点一致但径向一函数全帽复网210.850ppm。 notes/R940-the-actual-142-link-position-solves-on-the-fixed-repaired-middle.md。
