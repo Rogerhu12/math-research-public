@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 10e300b42240d090e1aa0f1a9f6f27238e7b7033
+Latest README comparison: 26d7812ef2c796e1c57bfb9d41a41b64129f3914
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -30,4 +30,4 @@ Latest README comparison: 10e300b42240d090e1aa0f1a9f6f27238e7b7033
 
 ## 最近结论
 
-[R4115](results/R4115-two-inverse-harmonics-at-a-material-mirror.md) 给出材料镜面处双反向谐波的精确能量与曲率频率选择，供实际镜面对称修正；全程检验另需完成。
+[R3968](results/R3968-one-signed-pressure-test-on-the-whole-of-piece-19.md) 固定X最终运动的第19段完整892径条、角向与时间联合签价<.39 ppb；同物面上界改进。

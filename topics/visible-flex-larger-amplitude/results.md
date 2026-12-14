@@ -311,3 +311,5 @@
 - [R3736](results/R3736-direct-signed-tests-of-the-central-pressure.md) 原压力36弧关键径条在全时全角下作联合符号检验，给后续整弧覆盖方法。
 
 - [R4115](results/R4115-two-inverse-harmonics-at-a-material-mirror.md) 给出材料镜面处双反向谐波的精确能量与曲率频率选择，供实际镜面对称修正；全程检验另需完成。
+
+- [R3968](results/R3968-one-signed-pressure-test-on-the-whole-of-piece-19.md) 固定X最终运动的第19段完整892径条、角向与时间联合签价<.39 ppb；同物面上界改进。
