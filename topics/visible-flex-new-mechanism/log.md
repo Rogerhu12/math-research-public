@@ -338,3 +338,5 @@
 - 2026-12-14 09:37:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 将HANDOFF根段旧数学入口收拢至 notes/2026-12-14-earlier-root-handoff-before-the-three-defect-transfer.md，保留当前固定g精化、宏幅三模及三缺陷全域界；任幅正非平腰转移按未补边界条件继续。
 
 - 2026-12-14 09:37:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。三轴平方伸缩保管候选六分时网从77.265降到76.771 ppm，未控样点外。九姿任意仿射严下界仍适用。
+
+- 2026-12-14 09:38:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 保持第9固定g和56频，在.16–.205及.425–.55补下一层径向余峰，全部旧结点保留；从1.61922e−10实际误差状态继续，并保可续数值状态。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
