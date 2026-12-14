@@ -22,8 +22,8 @@ class Pair(Test):
   self.small=self.F
   if n==2:
    z=np.zeros_like(self.F)
-   self.F=np.concatenate((np.concatenate((self.F,z),axis=1),
-                          np.concatenate((z,self.F),axis=1)),axis=1)
+   self.F=np.concatenate((np.concatenate((self.F,z),axis=2),
+                          np.concatenate((z,self.F),axis=2)),axis=1)
  def reduce(self,mu):
   U=self.U;F=self.F
   V=np.linalg.inv(np.eye(3)+mu*(tr(U)@U))
