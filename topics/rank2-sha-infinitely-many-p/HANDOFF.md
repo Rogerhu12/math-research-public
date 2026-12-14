@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：4fbfab579402a3eeb63c51eefc43b8a43eae0ee2
+最近读过的提交：cca4ea8f5c4e5e40fff7238011614c9de3a3398e
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -38,10 +38,6 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 
 ## 新增数学结论
 
-### R4488：One weight-one Artin form on the indefinite Shimura curve of discriminant three times the prime reads both original Fermat colors
-
-在每个充分大惰性 p，以同一个 B=(-3,p)、判别式3p的复 Shimura 曲线及权一 Artin 形式 JL(AI τ)，真实三箱CM平均同时读取q=19,37原判据。各箱 B_q,j=s_q+ζ^(−2j)Z_q，s_q为显式p单位，另一非平凡方向在特征零恒零；精确周期式 |Z_q|²=q/(q−1)²·L₂M₂/(L₀M₀)，有理正规化元j与共轭给 Z_q=ωπ(q)ν_q²(p,1)bar Z_q，故每对差的原指定处赋值恰为半个逆Rubin赋值。差赋值一给整个usual有限；无限则三箱同s_q模p²。原第一轨道的共同Z_orb,1,1与固定整数C使两组共六箱全外整；未得指定处跨素数赋值上界。[完整证明](results/R4488-one-weight-one-artin-form-on-the-indefinite-shimura-curve-of-discriminant-three-times-the-prime-reads-both-original-fermat-colors.md)。
-
 ### R4647：The undivided critical-prime height is quadratic for the original heat product at a deep split conductor
 
 证明原六因子充分深 split 标记的真实整数热积，未除p的约化Weil高度恰为Θ(Y²)，并非o(Y²)。选同导子的深反圆分角色，用Finis/Jia的正根数非零定理、实际旧3测试、q顶图与p耗尽局部积分，最高尺度一条真实base-change坐标在两色相减后仍非零。另固定一个偶11导子角色，同时覆盖原整个区间行：split局部两根公式及固定域范数给与区间端点无关的深度阈值k₀；每个固定标记行均为Θ(Y²)，下常数允许依整行。此结论只排除该原热族的次二次高度方案，不对任意整数组合下界，也未证明原Sha导数非零。[完整证明](results/R4647-the-undivided-critical-prime-height-is-quadratic-for-the-original-fermat-heat-product-at-a-deep-split-conductor.md)。
@@ -53,3 +49,7 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 ### R3842：One divided classical CM theta value on fixed elliptic curves tests the original Fermat digit at every large inert prime
 
 在固定旧level 3q²取真实权p+2 CM形式g±=θ(νa^{p+1})、θ(νbar a^{p+1})，两者整系数模p同Θw。一次除p后的G₁/B在整个SS Hodge模块的good算子差，逐项等于两真实CM转移的饱和divided trace；socle唯一性使其只差一个固定w，原负toric泛函恰杀w，故无需原e投影或clean条件。把旧矩阵和torus平均展开为固定数域内有限CM点、固定微分，KS给B_i=d_iB₀，得到真正J_{q,p}=Σ(b_i/d_i)(g₊−g₋)(E_i)；原指定处v(J)=1当且仅当原逆Rubin赋值2，从而whole usual有限。域、点及系数均固定，只有权p+2变；未证明该赋值一无穷发生。[完整证明](results/R3842-one-divided-classical-cm-theta-value-on-fixed-elliptic-curves-tests-the-original-fermat-digit-at-every-large-inert-prime.md)。
+
+### R4651：The fixed CM theta quotient has the full inert valuations of the rational Fermat period and transports its first digit across positive weights
+
+把R3842固定CM两色周期比R_s与原有理极端r_q(s)在所有充分大惰素处作全精度比较：同一真实两色局部测试给 |R_s|²=(9c_q/(qβ_q²))(E₀/E_s)r_q(s)²；Galois旧框作用使R_s³∈K，两共轭惰素赋值相等，E_s每个s均为单位，故vℓ(R_s)=vℓ(r_q(s))。Greenberg固定导子定理保证充分大正权非零；原J_{q,p}非零且v(J)=v_p(r_q(p+1))，不只模p²。又1≤m<ℓ时真Q展开和SS Katz算子给(r_q(m(ℓ+1))/ℓ)²≡m²(r_q(ℓ+1)/ℓ)² modℓ，所有原参考周期均单位。仍未证明这些首位在无穷ℓ非零。[完整证明](results/R4651-the-fixed-cm-theta-quotient-has-the-full-inert-valuations-of-the-rational-fermat-period-and-transports-its-first-digit-across-positive-weights.md)。
