@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，网格、频率及时间加密须持续降到 .01 ppb。
 
-Latest README comparison: 6b602187cadca3176d68e07aabe69c8e58a3726e
+Latest README comparison: fe6b8117470c984d4ec2571c5b021f4f93c527c6
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -10,3 +10,5 @@ Latest README comparison: 6b602187cadca3176d68e07aabe69c8e58a3726e
 - R3526 十次真降，至 R3566 全列六姿（R3550 加 2/3），自有理层八姿（再加 19/48、5/8）。R3554 核修正 49183524655、49183524742。短弧 49181149994、49181151310，首尾弧 49181437813、49183737941，转 R3530 核 49180859006、49184008915、49184009331。
 - R2698 初面 R3458 全程 <2.217，27 姿及 R3273、R3281 两段达标。R2151 原球 393 钟 R3436 全程 <1.035890958。未证精确存在。
 - [上版、其他列与旧预算及交接链](https://github.com/Rogerhu12/math-research-public/blob/6b602187cadca3176d68e07aabe69c8e58a3726e/topics/visible-flex-larger-amplitude/HANDOFF.md) 全部保留。
+
+R3566 已过 2/3。0.776 的修正核整球 49184147563、49184147948，四个末姿同时调初面见 49183306598。
