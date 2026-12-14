@@ -276,3 +276,5 @@
 - 2026-12-14 12:39:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。九姿零镜实高兼面积一阶约束，独网88.042 ppm、焦余>.0001819、面积补<3.128e−9。
 
 - 2026-12-14 12:40:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。同九姿联动覆盖所有角半格、全径材标，增报真实导变与面积一阶。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+
+- 2026-12-14 12:41:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 [固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同g实际约.000043 ppm，径向加密降GC但未降实际Gram，须改实际误差控制。自由g九剖面幅.041实际.45869 ppm（.042为1.39408 ppm）；96频局部场幅.039为.10525 ppm，均从下一幅续，九轮廓与真实弦控制并行。大幅、真像及全时仍缺；整族76.65 ppm见C节。
