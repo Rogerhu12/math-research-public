@@ -1,4 +1,4 @@
-name: First fifth of the complete time quartics of the free 285 position controls at every material label
+name: Check the remaining complete time quartics of the free 285 position controls at every material label
 on:
   push:
     paths:
@@ -11,9 +11,9 @@ jobs:
   rolling_disk:
     strategy:
       fail-fast: false
-      max-parallel: 3
+      max-parallel: 2
       matrix:
-        part: [0]
+        part: [1,2,3,4]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:

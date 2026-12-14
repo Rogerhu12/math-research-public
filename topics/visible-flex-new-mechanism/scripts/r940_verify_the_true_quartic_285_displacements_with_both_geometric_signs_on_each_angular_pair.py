@@ -238,7 +238,7 @@ def worker(sector):
 def main():
  initialize(sys.argv[4]);sharpen()
  part=int(os.environ['PART'])
- assert 0<=part<5
+ assert 1<=part<5
  tasks=list(range(part,20,5))
  results=[]
  with mp.get_context('fork').Pool(4) as pool:
