@@ -81,3 +81,5 @@
 - [R3578](results/R3578-two-shared-directions.md) B 至 R3526 间逐一固定初面，两列分别五降、十一降，末降均 >.00130 ppb。
 
 - [R3582](results/R3582-two-high-fields.md) R3526 修复 133/256 并加 1/8，全列十姿，自有理层十二姿。
+
+- [R3586](results/R3586-flat-zero-height-contacts.md) 平坦且支点高度为零的闭接触集可任意大，仍有条件一致下降，无需零质量假设。

@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，网格、频率及时间加密须持续降到 .01 ppb。
 
-Latest README comparison: 9489040035ae680925bc03eef5be90723c87078d
+Latest README comparison: 211bd8d8ba9b5f99c990cd466dbabbd6848f1c52
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -10,3 +10,5 @@ Latest README comparison: 9489040035ae680925bc03eef5be90723c87078d
 - R3526 初面 R3574 十一降后 .44534<M<.492511，R3582 加 1/8、133/256，全列十姿，自有理层再加 19/48、5/8 共十二姿。短弧 49181149994、49181151310，首尾弧 49181437813、49183737941，0.776 的核 49184147563、49184147948，四末姿调初面 49183306598。R3578 固定 B 到此面间任一点两列均真降。
 - R2698 初面 R3458 全程 <2.217，27 姿及 R3273、R3293 两弧达标。R2151 原球 393 钟 R3436 全程 <1.035890958。未证精确存在。
 - [上版、其他列与旧预算及交接链](https://github.com/Rogerhu12/math-research-public/blob/9489040035ae680925bc03eef5be90723c87078d/topics/visible-flex-larger-amplitude/HANDOFF.md) 全部保留。
+
+[R3586](results/R3586-flat-zero-height-contacts.md) 平坦且支点高度为零的闭接触集可任意大，仍有条件一致下降，无需零质量假设。
