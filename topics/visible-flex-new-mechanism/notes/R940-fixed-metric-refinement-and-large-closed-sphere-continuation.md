@@ -186,3 +186,51 @@ The .04 state SHA-256 is **d5e918c43930f2b83188888af09994113c040ee221b0d381f8c72
 One hundred accepted steps at amplitude .03 give independent Codazzi 2.402377194e-5 and actual closed metric error **1.781564505 ppm**, with Gauss at rounding error. The selected metric coefficients are [.015659849527016486,.004021232363401342,.0016104189804731427] in the new b,bv,b(2v²−1) basis; h2 stays zero. The actual four-label witness is .05678019175 and the focal diagnostic .790769243. The frequency-58 mixed Codazzi coefficient near x=.89751 is 7.57588e-6, followed by 60 and 62. Hence this run does not establish that the extra mean directions help or hurt the resolved nonlinear branch. It requires a larger angular space before continuation.
 
 State SHA-256 **be9dbbf6e58f42f6304943068253d8005d8dbc90ee7a32e8afc563a30322fb91**, actual positions **04911d74b972a204746989c2457a74c04f0e878ab6733cdfb55ce12f7b3711cc**, report **aca7b2a7b417e4c948774798728f9541de2f3d7d734b7df4c166df60b1c608c2**. archive 16740033527 SHA-256 9e8c0869240a6666c7049ca819199e95f25cb3bde94736c18389d177da7b8fc5. The run took 1653.48 seconds and used at most 6352 MiB. The next continuation retains this complete state and extends its angular space, rather than dropping its unresolved tail again.
+
+## Exact moving background for all four radial metric coordinates
+
+The two new continuations use [the full two-mode solver](https://github.com/Rogerhu12/math-research-public/blob/da685b0775ef656613e9ac2e450aefb612d8b785/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/da685b0775ef656613e9ac2e450aefb612d8b785/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49266056018 and [the full three-mode solver](https://github.com/Rogerhu12/math-research-public/blob/af955fdf1eba839dc6ceb3f4b12845f74b4bfb31/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/af955fdf1eba839dc6ceb3f4b12845f74b4bfb31/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49265896493. Both now parameterize the same mean metric family by the three interior coefficients and the polar coefficient h2 directly. The whole metric is still being selected. Neither continuation is part of the frozen ninth-metric sequence.
+
+Write
+\[
+ g=s^2dx^2+r^2d\theta^2,\quad s=e^h,\quad
+ a_h=\frac{\sqrt{1-r_x^2e^{-2h}}}{r},\quad n_h=\frac{K_g}{a_h}.
+\]
+This representation is used only where the axisymmetric radicand stays positive. That is a restriction of this numerical search; a general nonaxisymmetric solution is not ruled out when the radicand becomes nonpositive. Near a regular pole the code evaluates the equivalent exprel formula rather than subtracting two nearly equal quantities.
+
+Set \(a=a_h+A,\ m=M,\ n=n_h+N\), keeping all three remainder fields independent. The exact baseline identities \(a_hn_h=K_g\) and \(r(a_h)_x+r_x(a_h-n_h)=0\) give the three residuals
+\[
+ \begin{split}
+ f_0&=rA_x+r_x(A-N)-sM_\theta,\\
+ f_1&=rM_x+2r_xM-sN_\theta,\\
+ f_2&=a_hN+n_hA+AN-M^2.
+ \end{split}
+\]
+Thus an arbitrary representable axisymmetric metric does not have to be rediscovered by fitting its radial second form in the finite remainder space. All nonlinear GC constraints on the nonaxisymmetric shape remain.
+
+Let \(\kappa_h^2=\kappa^2+2h_2/\text{cut}^2\), and let \(\chi=1\) for the second angular mode and \(0\) for higher regular fundamental modes. The required constant polar remainder is
+\[
+ \mu_{\rm rem}=\sqrt{\kappa_h^2+\chi\nu^2}-\kappa_h.
+\]
+Its derivatives with respect to \(\nu,h_2\) are included:
+\[
+ \partial_\nu\mu_{\rm rem}=\frac{\chi\nu}{\sqrt{\kappa_h^2+\chi\nu^2}},
+ \qquad
+ \partial_{h_2}\mu_{\rm rem}
+ =\text{cut}^{-2}\left((\kappa_h^2+\chi\nu^2)^{-1/2}-\kappa_h^{-1}\right).
+\]
+For the regular C3 input the physical pole remains umbilic. The saved original h2 is read from the full state, not recovered from a rounded printed principal value.
+
+Away from the origin,
+\[
+ \delta a_h=\frac{r_x^2 e^{-2h}}{r^2a_h}\delta h,\qquad
+ \delta n_h=\frac{\delta K_g}{a_h}-\frac{n_h}{a_h}\delta a_h .
+\]
+For the h2 column the regular polar limit of the first coefficient is \(\text{cut}^{-2}/\kappa_h\); other mean profiles vanish near that point. Consequently
+\[
+ \delta f_2=n\,\delta A+a\,\delta N-2M\,\delta M
+                     +N\,\delta a_h+A\,\delta n_h .
+\]
+The Codazzi and principal-curvature Jacobians include their corresponding metric and baseline derivatives too. The frame recovery uses the full a,m,n from these formulas.
+
+Restoration subtracts the change of the axisymmetric background from the old zeroth angular coefficients, preserving the physical pole and the original metric parameters before subsequent solving. The radial representation of that change is fitted and its actual discrepancy is measured. The native programs first check a nonzero-metric axisymmetric sphere, then test the Jacobian at the restored physical state. Actual position checks follow every saved stage. The bounded chunks save resumable states; the results of these new solves are still pending.
