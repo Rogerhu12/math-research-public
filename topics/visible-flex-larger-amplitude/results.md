@@ -121,3 +121,5 @@
 - [R3325](results/R3325-two-approximation-degrees-on-the-same-clocks.md) R2698 初面 W13 第13片外全程界收紧到 1.060 ppb，十五个保留肩 <.965860，21片 <1.053136，保持同一实际运动与全部几何。
 
 - [R3887](results/R3887-vanishing-radius-and-smaller-curvature-reserve.md) 在固定钟让平均半径连续趋零，保同一初面；法向高度上限 3.4 或 3.6 nm，曲率储备分别 .0105 或 .0109，额外价格 <.0006 ppb。
+
+- [R3895](results/R3895-two-characteristic-waves-without-self-shifts.md) 给出两特征波在材料镜面上的精确混合胞元、无小分母一阶导数与完整 Gram 恒等式；有限波场仍需全角、全时曲率及几何检查。
