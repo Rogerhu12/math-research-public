@@ -192,6 +192,17 @@ jobs:
           echo 'ebeedcda1a44a140572f49983cabce32600c867db4a87b55eb0a57ee7bee3afc  q.zip' | sha256sum -c -
           unzip q.zip 'belt-quartic.npz'
           echo 'df77751d84f647ebf1fd4bdf31a02ff75f7e980e79b9d05f66d6dd334d8e3b9c  belt-quartic.npz' | sha256sum -c -
+      - name: Restore the saved real initial sphere for the same fixed metric
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16803492355/zip" > fixed-affine-warm.zip; then break; fi
+          done
+          echo '89d76bab4da0c5e9ff819d66969ca536801579fa0bc33e7d17aa52300cb9d85f  fixed-affine-warm.zip' | sha256sum -c -
+          unzip -p fixed-affine-warm.zip fixed-affine-projection.npz > fixed-affine-warm.npz
+          echo 'e68b68fb91302a015eed1aca6b99db009c88f2d92f193a27958ba37d906f7f7c  fixed-affine-warm.npz' | sha256sum -c -
       - name: Solve the actual initial position with free waist and direct geometric gates
         env:
           GH_TOKEN: ${{ github.token }}
@@ -201,11 +212,13 @@ jobs:
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           python -m py_compile "$program"
           python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json "active/topics/visible-flex-new-mechanism/computations/20261214-fixed-affine-metric-spectral-ball-initial-sphere.json"
+          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json "active/topics/visible-flex-new-mechanism/computations/20261214-fixed-affine-metric-spectral-ball-initial-sphere.json" verify
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: fixed-affine-projection
+          name: fixed-affine-exchanged
           path: |
-            fixed-affine-projection.npz
-            fixed-affine-projection.json
+            fixed-affine-exchanged.npz
+            fixed-affine-exchanged.json
+            fixed-affine-exchanged-holdout.json
           retention-days: 14
           if-no-files-found: error

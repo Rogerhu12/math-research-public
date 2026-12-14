@@ -330,3 +330,5 @@
 - 2026-12-14 20:09:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 大区969对全部过75 ppm、.299管，其中952对过74.75，初径<2.98646042，保同刻两标。与27区叠加全12223对过74.75、12238对过74.9，仅(65,76),(68,76)用75。见 results/R940-lower-material-errors-on-every-pair-of-the-142-link-motion-by-opening-the-exterior-regions.md。
 
 - 2026-12-14 20:10:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 从28连通区全域实改恢复1731对，新开17处残余的角径各二格扩围，联解真姿位移并独验时间全域谱、.299管、初径。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
+
+- 2026-12-14 20:11 UTC Astra-new-mechanism-4fe8b2c7-20261202：固定均值g从97.9722 ppm保存首姿接续，实际密网热点加入同一线性谱问题（每轮至多4096新点、保留至多12288），显式检验合并矩阵导数；密网参与训练后另以480角×7径新点复核，固定g/基/原始570姿均不变。

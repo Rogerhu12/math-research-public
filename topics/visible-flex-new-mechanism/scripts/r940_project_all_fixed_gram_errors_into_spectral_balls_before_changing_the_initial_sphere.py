@@ -78,7 +78,7 @@ def fixed_affine_mean(D,old,plan,x,repairs):
 
 
 class Shape:
- def __init__(self,setup,old,move,plan,x,repairs,az,rad,waist):
+ def __init__(self,setup,old,move,plan,x,repairs,az,rad,waist,metric_maps=True):
   self.D=Domain(setup,setup.sites,az,rad);self.nr=len(self.D.N.v);self.nt=len(self.D.N.phi);self.N=self.nr*self.nt
   self.base=np.asarray(next(iter(center.whole(self.D,old,plan,x,repairs,1)))[2])
   self.target=fixed_affine_mean(self.D,old,plan,x,repairs)
@@ -96,8 +96,9 @@ class Shape:
   self.w=w;self.mean=kron(eye(self.nr,format='csr'),csr_matrix(w[None,:]),format='csr')
   self.rep=kron(eye(self.nr,format='csr'),csr_matrix(np.ones((self.nt,1))),format='csr')
   r,s,z=self.target
-  self.T1=[mul(P,r) for P in self.M[1]]
-  self.T2=[mul(P,s)+mul(Q,z) for P,Q in zip(self.M[1],self.M[2])]
+  if metric_maps:
+   self.T1=[mul(P,r) for P in self.M[1]]
+   self.T2=[mul(P,s)+mul(Q,z) for P,Q in zip(self.M[1],self.M[2])]
   self.reg=None
   print("FIXED_INITIAL_SPACE",json.dumps(dict(az=az,rad=rad,radial=self.nr,unknowns=self.n,memory=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024)),flush=True)
  def apply(self,z):
@@ -125,16 +126,42 @@ def metric(S,Y,full=False):
  stats=dict(peak=float(err[idx]),rms=float(np.sqrt(np.mean(residual**2))),site=[float(S.D.N.v[idx[0]]),float(S.D.N.phi[idx[1]])])
  return (residual,stats,(U,V,err)) if full else (residual,stats)
 
-def assembly(S,Y):
+def combined_residual(S,Y,F,Yf):
+ r=metric(S,Y)[0].reshape(3,S.N)
+ if len(S.extra_indices):
+  rf=metric(F,Yf)[0].reshape(3,F.N)[:,S.extra_indices]
+  r=np.concatenate((r,rf),axis=1)
+ return r.ravel()
+
+def assembly(S,Y,F,Yf):
  r,stats,(U,V,err)=metric(S,Y,True)
- AD=sum(mul(S.T1[c],2*U[c]) for c in range(3)).tocsr()
- CD=sum(mul(S.T2[c],2*V[c]) for c in range(3)).tocsr()
- BD=sum(mul(S.T1[c],V[c])+mul(S.T2[c],U[c]) for c in range(3)).tocsr()
- J=vstack((AD,np.sqrt(2)*BD,CD),format='csr')
- weight=np.ones(3*S.N)
- S.linear=J;S.linear_residual=r.copy()
- H=(J.T@J)/S.N;gradient=np.asarray(J.T@r).ravel()/S.N
- return H.tocsc(),gradient,r,weight,(J,csr_matrix((3*S.N,0)),csr_matrix((0,S.n))),stats
+ rf,fstats,(Uf,Vf,ef)=metric(F,Yf,True)
+ take=selected(ef,.94*min(stats['peak'],fstats['peak']),S.options['exchange_points'])
+ added=np.array([],dtype=int) if take is None else take[0]*F.nt+take[1]
+ allids=np.unique(np.r_[getattr(S,'extra_indices',np.array([],dtype=int)),added])
+ if len(allids)>S.options['maximum_exchange_points']:
+  allids=np.sort(allids[np.argsort(-ef.ravel()[allids])[:S.options['maximum_exchange_points']]])
+ S.extra_indices=allids
+ def blocks(A,U,V,ids=None):
+  P=A.T1;Q=A.T2
+  if ids is not None:
+   P=[a[ids] for a in P];Q=[a[ids] for a in Q]
+   U=U.reshape(3,A.N)[:,ids];V=V.reshape(3,A.N)[:,ids]
+  AD=sum(mul(P[c],2*U[c]) for c in range(3)).tocsr()
+  CD=sum(mul(Q[c],2*V[c]) for c in range(3)).tocsr()
+  BD=sum(mul(P[c],V[c])+mul(Q[c],U[c]) for c in range(3)).tocsr()
+  return [AD,np.sqrt(2)*BD,CD]
+ core=blocks(S,U,V)
+ if len(allids):
+  extra=blocks(F,Uf,Vf,allids)
+  core=[vstack((a,b),format='csr') for a,b in zip(core,extra)]
+  r=np.concatenate((r.reshape(3,S.N),rf.reshape(3,F.N)[:,allids]),axis=1).ravel()
+ J=vstack(core,format='csr');S.linear_N=S.N+len(allids)
+ weight=np.ones(3*S.linear_N);S.linear=J;S.linear_residual=r.copy()
+ H=(J.T@J)/S.linear_N;gradient=np.asarray(J.T@r).ravel()/S.linear_N
+ print("FIXED_INITIAL_EXCHANGED_POINTS",json.dumps(dict(points=len(allids),training=S.linear_N,
+  work=stats['peak'],dense=fstats['peak'],combined=spectral_peak(r,S.linear_N))),flush=True)
+ return H.tocsc(),gradient,r,weight,(J,csr_matrix((3*S.linear_N,0)),csr_matrix((0,S.n))),stats
 
 def geom(Y,cfg):
  P,U,V,UU,UV,VV=Y;a=dot(U,U);b=dot(U,V);c=dot(V,V);det=a*c-b*b
@@ -233,25 +260,25 @@ def direction(S,H,gradient,A,rhs,mu):
  J=S.linear;r=S.linear_residual;cfg=S.options
  weights=S.geometric_weights
  K=A.multiply(weights[:,None]).tocsr();f=np.r_[r,-weights*rhs];m=len(r)
- inverse,used=scaled_solve(H+(K.T@K)/S.N,S.regularizer(),mu)
+ inverse,used=scaled_solve(H+(K.T@K)/S.linear_N,S.regularizer(),mu)
  mark=S.mark.toarray();mark[abs(mark)<1.e-12]=0.
  if np.max(abs(mark))>0:
   Zm=inverse(mark.T);small=np.linalg.pinv(mark@Zm,rcond=1.e-12)
   def inv(b):
    d=inverse(b);return d-Zm@(small@(mark@d))
  else:inv=inverse
- best=np.zeros(S.n);bestcost=spectral_peak(r,S.N);history=[];last=None;count=0
+ best=np.zeros(S.n);bestcost=spectral_peak(r,S.linear_N);history=[];last=None;count=0
  peak0=bestcost
  for fraction in cfg['goal_fractions']:
   goal=max(.2*cfg['target'],fraction*peak0);y=f.copy()
   for it in range(cfg['inner_iterations']):
-   d=inv((J.T@(y[:m]-r)+K.T@(y[m:]+weights*rhs))/S.N)
+   d=inv((J.T@(y[:m]-r)+K.T@(y[m:]+weights*rhs))/S.linear_N)
    actual=np.r_[r+J@d,-weights*rhs+K@d]
    reflected=2*actual-y
-   projected=np.r_[spectral_projection(reflected[:m],S.N,goal),np.minimum(reflected[m:],0.)]
+   projected=np.r_[spectral_projection(reflected[:m],S.linear_N,goal),np.minimum(reflected[m:],0.)]
    y+=1.55*(projected-actual);count+=1
    if it%10==0 or it+1==cfg['inner_iterations']:
-    peak=spectral_peak(actual[:m],S.N)
+    peak=spectral_peak(actual[:m],S.linear_N)
     violation=float(np.max(A@d-rhs)) if len(rhs) else 0.
     weighted=float(np.max(np.maximum(actual[m:],0.))) if len(rhs) else 0.
     score=max(peak,goal+weighted)
@@ -262,7 +289,7 @@ def direction(S,H,gradient,A,rhs,mu):
   if bestcost<.985*peak0:break
  print("FIXED_INITIAL_PROJECTION",json.dumps(dict(mu=used,selected=last,history=history)),flush=True)
  return best,dict(mu=used,active=len(rhs),projection_iterations=count,
-  selected=last,linear_peak=spectral_peak(r+J@best,S.N),
+  selected=last,linear_peak=spectral_peak(r+J@best,S.linear_N),
   linear_violation=float(np.max(A@best-rhs)) if len(rhs) else 0.,
   mark=float(np.max(abs(mark@best))))
 
@@ -270,12 +297,13 @@ def verify_derivatives(S,Y,F,Yf,H,gradient,r,weight,parts,A,desc,cfg):
  rng=np.random.default_rng(98147);u=rng.normal(size=S.n)
  dy=S.apply(u);u/=max(1.,float(np.max(abs(dy[1:]))));dy=S.apply(u)
  eps=1.e-6
- jp=(metric(S,Y+eps*dy)[0]-metric(S,Y-eps*dy)[0])/(2*eps)*weight
+ df=F.apply(u)
+ jp=(combined_residual(S,Y+eps*dy,F,Yf+eps*df)-combined_residual(S,Y-eps*dy,F,Yf-eps*df))/(2*eps)*weight
  J,W,D=parts;jv=np.asarray(J@u+W@(D@u)).ravel()
  den=max(1.e-12,float(np.max(abs(jv))))
  err=float(np.max(abs(jp-jv)))/den
- norm=float(u@(H@u));expected=float(jv@jv)/S.N
- grad=float(u@gradient);expected_grad=float(jv@r)/S.N
+ norm=float(u@(H@u));expected=float(jv@jv)/S.linear_N
+ grad=float(u@gradient);expected_grad=float(jv@r)/S.linear_N
  normal_error=abs(norm-expected)/max(1.e-20,abs(expected))
  gradient_error=abs(grad-expected_grad)/max(1.e-20,abs(expected_grad))
  df=F.apply(u)
@@ -312,11 +340,29 @@ def main():
  move_ids=sorted(set(knots+list(range(0,17))+list(range(69,81))))
  move=dict(knots=[setup.sites[i] for i in move_ids],angular=cfg['move_angular'])
  repairs=center.restore()
+ if len(sys.argv)>7 and sys.argv[7]=='verify':
+  V=Shape(setup,old,move,plan,x,repairs,cfg['verify_az'],cfg['verify_rad'],cfg['waist'],metric_maps=False)
+  saved=Path('fixed-affine-exchanged.npz')
+  z=np.load(saved,allow_pickle=False)['z'];assert z.shape==(V.n,)
+  Yv=V.base+V.apply(z);okay,geometry=admissible(V,Yv,cfg,geom(V.base,cfg)['det'],
+   np.asarray([V.base[0,0,0,0],V.base[0,1,0,-1]]))
+  report=dict(az=cfg['verify_az'],rad=cfg['verify_rad'],radial=V.nr,angular=V.nt,
+   initial=metric(V,V.base)[1],actual=metric(V,Yv)[1],geometry=geometry,
+   sampled_geometry_pass=bool(okay),position_change=float(np.max(np.sqrt(dot(Yv[0]-V.base[0],Yv[0]-V.base[0])))),
+   fixed_metric=True,full_domain_certified=False,sha256=hashlib.sha256(saved.read_bytes()).hexdigest(),
+   seconds=time.monotonic()-start,memory=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024)
+  Path('fixed-affine-exchanged-holdout.json').write_text(json.dumps(report))
+  print("FIXED_INITIAL_HOLDOUT",json.dumps(report),flush=True);return
  S=Shape(setup,old,move,plan,x,repairs,cfg['work_az'],cfg['work_rad'],cfg['waist'])
  F=Shape(setup,old,move,plan,x,repairs,cfg['fine_az'],cfg['fine_rad'],cfg['waist'])
  assert S.n==F.n
  S.options=cfg
- z=np.zeros(S.n);Y=S.base.copy();Yf=F.base.copy()
+ warm=Path(cfg['initial_state'])
+ assert hashlib.sha256(warm.read_bytes()).hexdigest()==cfg['initial_sha256']
+ saved=np.load(warm,allow_pickle=False)
+ assert json.loads(str(saved['old_basis']))==old and json.loads(str(saved['move_basis']))==move
+ z=saved['z'].copy();assert z.shape==(S.n,)
+ Y=S.base+S.apply(z);Yf=F.base+F.apply(z)
  g0=geom(Yf,cfg);det0=g0['det'];marks=np.asarray([Yf[0,0,0,0],Yf[0,1,0,-1]])
  okay,gs=admissible(F,Yf,cfg,det0,marks)
  rows=[dict(iteration=-1,work=metric(S,Y)[1],fine=metric(F,Yf)[1],geometry=gs,
@@ -326,7 +372,7 @@ def main():
  mu=cfg['mu'];checks=None;stop='iterations'
  for it in range(cfg['iterations']):
   if time.monotonic()-start>cfg['seconds']:stop='time_budget';break
-  H,grad,r,weight,parts,stats=assembly(S,Y)
+  H,grad,r,weight,parts,stats=assembly(S,Y,F,Yf)
   linear_cfg=dict(cfg,focus_cap=cfg['linear_focus_cap'])
   A,rhs,desc,g=constraints(F,Yf,linear_cfg)
   S.geometric_weights=np.concatenate([np.full(len(ids[0]),cfg['curvature_weight'] if kind<2 else cfg['support_weight'] if kind==2 else cfg['radius_weight']) for kind,ids in zip(*desc)]) if len(rhs) else np.empty(0)
@@ -337,12 +383,13 @@ def main():
   d,info=direction(S,H,grad,A,rhs,mu)
   dy=S.apply(d);df=F.apply(d);motion=float(np.max(np.sqrt(dot(df[0],df[0]))))
   alpha=min(1.,cfg['step_position']/max(motion,1.e-30))
-  cost=.5*float(r@r)/S.N;slope=float(grad@d)
+  cost=.5*float(r@r)/S.linear_N;slope=float(grad@d)
   oldfine=metric(F,Yf)[1];accepted=False;trials=[]
   for j in range(27):
    Yn=Y+alpha*dy;Fn=Yf+alpha*df
    good,geo=admissible(F,Fn,cfg,det0,marks)
-   rn,work=metric(S,Yn);costn=.5*float((rn*weight)@(rn*weight))/S.N
+   rn,work=metric(S,Yn);rc=combined_residual(S,Yn,F,Fn)
+   costn=.5*float(rc@rc)/S.linear_N
    fine=metric(F,Fn)[1]
    accept=good and fine['peak']<oldfine['peak']-max(1.e-14,1.e-5*alpha*oldfine['peak']) and work['peak']<=1.0001*stats['peak']
    if j<4 or accept or j==26:trials.append(dict(alpha=alpha,geometry=geo,work=work,fine=fine,cost=costn,good=bool(good)))
@@ -360,12 +407,12 @@ def main():
    stop='no_admissible_descent';break
   if rec['fine']['peak']<cfg['target']:
    stop='sampled_target';break
- path=Path('fixed-affine-projection.npz')
+ path=Path('fixed-affine-exchanged.npz')
  np.savez(path,z=z,old_basis=json.dumps(old),move_basis=json.dumps(move),configuration=json.dumps(cfg))
  out=dict(configuration=cfg,old_basis=old,move_basis=move,rows=rows,derivative_checks=checks,stop=stop,
   fixed_metric=True,full_domain_certified=False,target_source='1ae0ba99fca7b3315e072769b8c7e9d09d614e2a',target_kind='equal affine mean of 570 actual Gram forms',target_weight=1./570,sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
   coefficient_sha256=hashlib.sha256(z.astype('<f8').tobytes()).hexdigest(),
   seconds=time.monotonic()-start,memory=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024)
- Path('fixed-affine-projection.json').write_text(json.dumps(out))
+ Path('fixed-affine-exchanged.json').write_text(json.dumps(out))
  print("FIXED_INITIAL_DONE",json.dumps({k:v for k,v in out.items() if k not in ('rows','old_basis','move_basis')}),flush=True)
 if __name__=='__main__':main()
