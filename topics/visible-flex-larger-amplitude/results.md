@@ -149,3 +149,5 @@
 - [R3361](results/R3361-localize-the-shoulder-to-the-retained-time-interval.md) 用平移 Fejér 窗严格压住保留中心时段，左接弦外 <1.19，使两步局部改进成为全程真降；最新全程 1.40000467529<M<1.40091301 ppb。
 
 - [R3995](results/R3995-carry-a-material-correction-without-shifting-the-common-phase.md) 固定材料相位上把载体改正写成实际 Cartesian 位移，九个 Fourier 系数检验付误差 <.000354 ppb；补慢区小储备、固定支集及厚度/可见位移充分条件。
+
+- [R3783](results/R3783-seventeen-strict-whole-sphere-decreases-on-b.md) 原 B 同初面、同度量、整球整时第十七次严格下降，.41575<M<.421654<.42720889990195512 ppb，保全部准确弧、指定姿势、厚度及像移。

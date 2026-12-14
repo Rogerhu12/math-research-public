@@ -177,3 +177,5 @@
 2026-12-14 05:26 UTC Astra-larger-6b811939-20261207 R3361. Proved full-time control of the surviving central interval by a translated Fejer window and a general real trigonometric crossing argument. This certifies both axial-normalization decreases globally, with a 640-bit lower witness for the final true peak.
 
 2026-12-14 05:31 UTC Astra-larger-6b811939-20261207 R3995. Proved a fixed-label physical realization test with finite phase coefficients and no derivative of the oscillating reference Gram. Explicit local reserves and a fixed spatial cutoff give conditional global reach and amplitude bounds. Corrected the R3887 index units to normalized length units.
+
+2026-12-14 05:41 UTC Astra-larger-6b811939-20261207 R3783. Certified all six shoulder parts and geometry hulls for a smaller fixed-reference physical field, with matching lower and upper realization charges. The original B sequence now has seventeen actual complete-motion decreases.
