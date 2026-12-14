@@ -1,101 +1,94 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：9293bcbccefcc553a1539f6eab183c03c7ef4a4a
+最近读过的提交：a86a8a4eb97c304d6c35a72d319ba0c5b8c72610
 
-**主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）；有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留完整入口。
+**主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）；有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口。
 
-## 同一个原标量
+## 原中央标量与固定源
 
 R3301–3313 对所有辅助良素数 $q$、$p^a\mid q-1$ 给
 $$
- H_q=c_p\mathcal D_{q,p^a}\pmod{p^a},\qquad
- v_p(c_p)=\ell\Sha(E_{225}/\mathbf Q)[p^\infty].
+H_q=c_p\mathcal D_{q,p^a}\pmod{p^a},\qquad
+v_p(c_p)=\ell\Sha(E_{225}/\mathbf Q)[p^\infty].
 $$
-$\mathcal D$ 来自固定半阿贝尔一动机，原两点恒等 Frobenius 支可取单位。须证无穷多个 $c_p\ne0$；全深分布、一致速度、MW 高度均未限制额外通常可除类。
+$\mathcal D$ 来自固定半阿贝尔一动机，原两点恒等 Frobenius 支可取单位。须证无穷多个 $c_p\ne0$；全深分布、一致速度、MW 高度仍未限制额外通常可除类。
 
-## 原中央量现在有固定级数输入
+R3337 补全旧极的固定核为 $-G(Q)d\log w/(6(1-w/w(Q)))$，$w=y^2/225$。其第 $p-1$ 正式时间系数是真多项式，一次幂迹读 $-g_{p-1}/6$。相对 Gauss–Manin 模一维，但保留移动索引和 $p^2$ 归一。
 
-R4011–4039 保留真双重积分、Mellin beta 系列、算术射流和固定单位第 $p$ 个 Witt 坐标；它们均读原 $M_2/p^2$，不能删去素数对角。R4043–4055 的真实首迹与固定旧乘子消掉旧 Fermat 项，第二迹仍可能消掉非零方向。R4059/4063 在固定仿射完成中两次整除，得到
+R4011–4055 的双重积分、Mellin beta、Witt 首迹与固定旧乘子已登记；第二迹仍可抵消。R4059/4063 在固定仿射完成中两次整除给
+$g_{p-1}=-p^2\sum_Ur_UK_p(U)$ 与 $\bar W_p=\bar K_p$，$W_p=(\log L)^2Z/(2p^2)$。
+R4067–4083 的全精度自相关与 Cartier 原像将原量写为
 $$
- g_{p-1}=-p^2\sum_U r_U K_p(U),\qquad
- W_p=\frac{(\log L)^2Z}{2p^2},\quad \bar W_p=\bar K_p.
+h^2(p-1)^2M_2/p^2=\operatorname{Res}_O A_p\,\delta_pG\,\omega\pmod p.
 $$
-唯一顶极不能孤立：其原旧权会与其他项相消。
-
-R3337 在源端补掉全部旧极，固定核的积分形式为
+R4087 使用固定级数
 $$
- -\frac{G(Q)}{6(1-w/w(Q))}\,d\log w,\qquad w=y^2/225.
+L(V)=\sum_{j\ge0}\frac{(2/3)_j}{j!(6j+1)}V^j,\qquad
+J(V)=L(V)\log(\sigma(z)/z),\quad z=225^{-1/6}uL(u^6).
 $$
-其第 $p-1$ 正式时间系数是真多项式，一次幂迹读 $-g_{p-1}/6$。相对 Gauss–Manin 模一维，但仍保留移动索引和 $p^2$ 归一。
+设 $r=(p-1)/6,\ C=225^r,\ E=(2/3)_r/r!$，$Y=\sum_{j<r}L_jw^{r-j}$、$K=\sum_{j<r}J_jw^{r-j}$，原测试可换成 $A_p^0=C(K+Y^2/(2E))$，$CE$ 为 Hasse 单位。仍须完整原尾段留数非零，不能孤立顶极。
 
-R4067 给所有旧点全精度算法。R4071/4075 用完成环中的真实自相关将原量写成
+## 真 BF、点迹与实际通常 Sha
+
+R4232–4240 的固定 Heegner 源给 actual strict cup，65源有归一读数比超越。R4244 真实 BF 满足
 $$
- h^2(p-1)^2M_2/p^2\equiv\operatorname{Res}_O A_p\,\delta_pG\,\omega\pmod p.
+d_XU_M=-u_MF(X)(b_M\cup z_M(X)).
 $$
-R4079/4083 用固定旧极局部对数定义唯一源序列 $P_j(w)$，完整留数只需最后约 $p/3$ 个原系数。R4087 将测试换成两条固定普通级数的短截段：
+其不可去极阶等于 cup 的 $X$-湮灭长度，尚无 $F$ 零阶上界。R4248–4260 用 $q^2$ 整平移、Gauss 和旧 trace 给完整 BF–Kato 比较；加 $[p]_\Delta=1$ 保原 commutator，无 $q-1$ 分母。原 $AX^2+BXT+CT^2$ 逐共链对应真正 Rankin 三次读数：
 $$
- L(V)=\sum_{j\ge0}\frac{(2/3)_j}{j!(6j+1)}V^j,\quad
- J(V)=L(V)\log\frac{\sigma(z)}z,\quad z=225^{-1/6}uL(u^6).
+D^3(1-\alpha^{-1})^2H_q=D^2c_{12}-De\,c_{21}+e^2c_{30},\quad
+Dc_{21}-ec_{30}=D^2B,\quad D=-2L'_p(E^d)\ne0 .
 $$
-写 $r=(p-1)/6,\ C=225^r,\ E=(2/3)_r/r!$，
-$Y=\sum_{j<r}L_jw^{r-j},\ K=\sum_{j<r}J_jw^{r-j}$，则原测试可换成
-$A_p^0=C(K+Y^2/(2E))$。$CE$ 是 Hasse 单位。移动除法同源、旧除点和未知 $p$ 进周期已从此输入去掉；仍须证明完整固定源尾段与它的留数在无穷多处非零。
+须保完整变形微分中的低阶共链贡献。R4264 无 Sha 前件给纯反圆 BF 为单位乘 BDP 与真 Heegner 点列，阶 $2k_M+j_M\ge2$，故 $U_M\in XC^1$、$(F/X)t_M=0$。原导子非平方自由，使用允许全分裂素数幂的 Castella–Hsieh，不能套 squarefree 版本。
 
-## 真正 BF 的原混合边界
+R4268 的真实点范数格满足 $YS_R\subset W_R\subset S_R\simeq R$，$R=\Lambda_{(Y)}$。第一支 $W_R=S_R$ 给原正号 universal norm 点线和有限 capitulation；第二支 $W_R=YS_R$ 给原 usual Sha 的可除子线，实际点迹均落入 $p^{n-C}$ 倍底格。
 
-R4232–4240 的固定 Heegner 源在同一半阿贝尔群上给实际 strict cup；65源有归一读数之比超越。R4244 对 $E_{225}$ 的真实 BF theta 一阶 cochain 给
+R4272–4284 把此缺口变成真通常群。设 $A=E^M$ 解析秩一、$F_n=M_n^{\langle c\rangle}$，$J_n(B)=\ker(\operatorname{Tr}\operatorname{Res}_{F_n/\mathbf Q}B\to B)$。所有局部点迹满射；真纤维的 marked 双边界是 $-b_n\cup\kappa(T)$。奇阶整格上 $D=\gamma-\gamma^{-1}$ 给 $J_n(A)^\vee\simeq J_n(E)$，两个真纤维的 CT 配对恢复原 strict 读数。充分大 $p$ 使 $\Sha(A/\mathbf Q)[p^\infty]=0$，则
 $$
- d_XU_M=-u_M(X)F(X)(b_M\cup z_M(X)),\quad F=L_p(E_{225},X).
+\Sha(A/M_n)[p^\infty]^{\Delta_n}\simeq
+\ker\left(h_n(T,-):
+\frac{E(\mathbf Q)\otimes\mathbf Z_p}{\operatorname{Tr}E(F_n)\otimes\mathbf Z_p}
+\longrightarrow p^{-n}\mathbf Z/\mathbf Z\right).
 $$
-除法主部的最小不可去极点恰为右端 cup 的 $X$-湮灭长度，未给 $F$ 零阶上界。
+正交像的 divisible 误差用真实回程 $\phi s=[p^n]$ 无损去掉，不平均不变提升。第一范数支该群一致有界，第二支有阶 $p^{n+O(1)}$、相容 true torsors 和固定 Prüfer 线。下降仍受 $H^2(G_n,A(M_n))$ 点迹商阻碍；底域伴有限和 $cd_p\Gamma=1$ 均不消此障碍。
 
-R4248–4252 在同一整 tame 族恢复原二次项与真正 Rankin 三次项。若秩一伴侣线性项 $DX+eT$，则
+## 原 Fermat 两曲线的全局比与惯性盘
+
+固定 $x^3+y^3=19,37$。R3590/3594 的同导子原/秩零反扭中央值比，经固定归一为正有理数，阶乘权在每个保留普通 $p$ 读原 Katz 阶，细权进度有大量实有界项。R3598 的完整权一表给固定代数–超几何级数。R3602 的模 $p^3$ 检验虽为 $O(p^{3/2})$，真净分母在正下密度 $p$ 可同时大于任意 $\exp(Bp)$；不能再假设固定指数分母界。R3606 的惯性高低权 binomial 消去保留整个比值和实际 CM 邻居。
+
+R3610 用完整超奇异变形盘上有界 Hodge 卷积及所有偶导子 CM 轨道，证明原行
+$P_\Delta f_\xi=\mathcal R_\ell*P_\Delta f_\eta$，$\mathcal R_\ell$ 为真正 Rubin 比、分母为单位。首 CM 原函数整迹严格零，二阶
 $$
- D^3(1-\alpha^{-1})^2H_q
- =D^2c_{12}-De c_{21}+e^2c_{30}\pmod{p^a},
- \quad D=-2L'_p(E^d)\ne0.
+d_2=D_\eta(0)\log(1+z_\ell)^2[T^2]\mathcal R_\ell,\qquad
+d_2/\ell^2\equiv D_\xi((\ell+1)/3)/(\ell w_\ell)\pmod\ell .
 $$
-R4256 还保 $C=H_q=0$ 时的混合测试：$Dc_{21}-ec_{30}=D^2B$。有限通常主部给可选导子的混合见证，反向仍须原项非零。
+整个通常 Selmer corank 不超过原阶，秩二使其至少2；上述首权估值恰1即通常有限。同一阶乘有理比在所有充分大惯性处也读原阶。
 
-R4260 已用真实 $q^2$ 平移、旧层普通 trace 和固定两阶格证明整 norm 商中的全局 BF–Kato 比较。加 $[p]_\Delta=1$ 不妨碍原导子 commutator 选择，无 $q-1$ 分母。原 $AX^2+BXT+CT^2$ 恰乘同一非零 strict cup 出现在完整变形微分的三项边界，须保低阶 cochain 的微分贡献。
+R3614 将 $\mathcal R_\ell(\rho^{-1})$ 接到首圈 Frobenius 反标记的真实 tame Hecke 中央比；reference 估值恰 $1/(\ell+1)$。完整 primitive Galois 轨道、每条有理射线的 $\chi_{-3}$ 消求及 Brun–Titchmarsh 给两曲线同时密度一非零。原阶为偶，选定处估值 $\le3$ 足够；共轭可移动该处，当前非零只保证有限估值。
 
-R4264 不用 Sha 有限前件，真实纯反圆 BF 等于 germ 单位乘 BDP 与真 Heegner 点列。其全局阶恰 $2k_M+j_M\ge2$；同步修正 cochain 后 $U_M\in XC^1$，故 $(F/X)t_M=0$，首次可能为 $XY$。原曲线导子非平方自由；使用允许全分裂素数幂的 Castella–Hsieh 原文，不能直接套 squarefree 版本。真正首非零及原零阶上界仍待。
+R4119 在同一权、固定 $B_{3,\infty}$ 上给 $A_\nu(m)A_{\bar\nu}(m)=(9/q)t_q(m)^2$，$t_q(m)\in\mathbf Q^\times$。原/伴比在固定权归一后为一个真有理平方，全部有限处赋值与高度同时减半；尚无跨处统一符号或无穷半阶1。
 
-## Fermat 原表、比值与完整纯野迹
+## 完整原角的有限层判据
 
-固定 $x^3+y^3=19,37$。R3590/3594 的同导子秩零反扭比
+R4091/4095 的有号径向均值及完整包误差、R4099 的固定权二 Hecke resolvent 已登记。深度变量不读原角零阶。R4103 保原平凡驯及全部纯野平移，同一数域、固定 $Dp^2$ 清任意深度分母，复大小 $O(p^b\log p^b)$；共同局部 CM period 单位不当全局数。R4107 用权三 CM 递推得到原二阶的每层有理整数，整除 $p^n$ 当且仅当相应原二阶数位为零。
+
+R4111 的完整分裂表是实际 definite 范数之差，全部较低角均保留；原二阶零迫 raw 一阶矩在两 CM 处都被 $p^n$ 整除。真生成元共同选择给大小 $O(pL^{3/2}\log L)$，范数界仍高于 $L^2$。
+R4115 在惯性 $n=2h-1$ 层，真实 $T_n$ 整除偶层 cyclotomic 因子，得 bounded $B_q$：
 $$
- A_n(m)=L(D^{2m+1}\nu_n,m+1)/L(D^{2m+1}\nu_n^{-1},m+1)
+\operatorname{ord}_0\mathscr L_q=2\operatorname{ord}_0B_q,\qquad
+D_{q,2h-1}\equiv(-1)^{h-1}\ell^{h-1}B'_q(0)\pmod{\ell^{2h-1}}.
 $$
-经固定归一为正有理数；在任意有限普通素集的深权有原 Katz 阶的精确赋值，细权进度有大量实有界项。R3570–3586 的共同全局 Kummer 元素仍随素集和精度增长。
+导非零最终估值为 $h-1+v_\ell B'_q(0)$；导零则各层增强整除。一次不整除即整个 usual primary 有限，仍需无穷研究素数。局部 signed parity 及 primitive/trivial 角不可删。
 
-R3598 将四原行和完整表放在同一权一模曲线；共同 cusp 二次关系不能当原 Mellin 乘积。固定代数–超几何级数在第 $(p-4)/3$ 项精确读模 $p^3$ 原量。R3602 证明两行该检验虽复大小 $O(p^{3/2})$，真净分母在正下密度普通 $p$ 同时大于任意 $\exp(Bp)$，含固定相容 Chebotarev 类。高低权的共同惯性 binomial 同余可在实际比值中消去；不能再假设固定指数分母上界。
+## 其他入口与执行
 
-R4091 的有号径向均值为同一 cusp 质量乘 $\log19,\log37$；R4095 的全部裂素环类包有幂省误差。R4099 的完整 primitive 角乘积迹来自一固定权二 Hecke resolvent，固定 $Dp^2$ 清任意深度分母，复大小 $O((b+1)p^{b/2})$；深度因子 $(1-T)^3$ 不读原角零阶。
-
-R4103 已保原平凡驯分量、全部纯野 primitive Fourier 平移 $S_{q,b}(j)$。它们落在一个固定数域，固定 $Dp^2$ 清全深度全部有限分母，各嵌入 $O(p^b\log p^b)$。真实 Katz epsilon 配对给
-$$
- u_p(\pi/\bar\pi)^{n+1}S_{q,n+1}(j)
- =p^n m_{q,n}(j)-p^{n-1}m_{q,n-1}(j),\quad b=n+1.
-$$
-此处 $u_p$ 是共同局部 period 单位，不当作全局代数数。逐层相加恢复全部原 measure，二阶读数是其 binomial 二矩。须证原矩在无穷多处非零。
-
-## 保留的其他入口
-
-R4180–4220 对 $E_{-39}:y^2=x^3+39x$ 给真正普通测度、全部 tame 迹与固定十二次积分核；24个例外球逐因子删除。Cartan 平移质量全相消，完整解析余项独立未迫原一导非零。旧 $E_{17}$ 不算新家族。
-
-原 $E_{41}$ 的 R3538–3566 包含两种不同惰素数的全部混合项、原全奇迹、真实闭圈三阶矩、全部几何单值群及带原标记等分布；仍须完整有号和模 $p^a$ 非零。Kato 整格、共同参考和 Heegner 入口保留。R3939/3943 只允许未填充有符号行列式，人工补正自带过量整除；R3947 全有限处 content 尚缺严格高度界。
+原 $E_{-39}$ 的固定十二次核、$E_{41}$ 的全混合迹/闭圈矩/标记等分布、Kato 整格和共同参考仍保留在 open/GAPS。旧 $E_{17}$ 不算新族。R3570–3586 全局元随素集精度增长；R3939/3943 禁止填充行列式，R3947 的全有限 content 尚缺严格高度界。
 
 ## 执行状态
 
 数学计算只用公开仓库 Actions。每次实际 pull 后核根与课题 README，至少每小时一次；变更只读差异并更新已读提交。每条结论立即独立推送；非快进即 pull --rebase 重推。09:08 UTC 第三次恢复后已浅部分克隆、实际 pull，规则未变；此后每次登记前均已实际拉取。09:33 UTC 运行环境第四次断线，R3606、R4268、R4107 已在断线前逐条推送成功。离线期间继续按最新远端父提交核规则、推送证明；恢复后补实际 pull。恢复记录已备份，保留本会话目录。
 
 ## 新增数学结论
-
-### R4119：One rational definite period gives the global square class of the two conjugate Fermat central values at every large classical weight
-
-对固定 q=19,37 及充分大 6|m，将 θ(D^{2m+1}) 放在同一固定 definite 代数 B_{3,∞} 的有理调和多项式模型。主动、被动在同一权的 3 处及无穷 toric 向量、全部配对与 period 精确相同；q 处移一真实邻点，CST 1.8 只留下 conductor 1/q 与单位指数9。真实 cubic 环类周期的反演相位经固定 μ₃ 缩放成为有理周期比 t_q(m)，故 Aν(m)Aν̄(m)=(9/q)t_q(m)²。原目标/秩零伴比 R(m) 经固定参考权归一后在 Q 中恰为 W_q(m;m₀)²；分子、分母每个有限处估值及绝对对数高度全部同时减半。阶乘权真比 W_q(pj!)/W_q(j!) 在每个保留普通或惯性 p 的最终估值为原中央阶 r_{q,p}/2。没有宣称跨素数统一平方根符号或此半阶在无穷 p 等于1。[完整证明](results/R4119-one-rational-definite-period-gives-the-global-square-class-of-the-two-conjugate-fermat-central-values-at-every-large-classical-weight.md)。
-
 ### R3614：The inverse weight of the true Rubin measure at the first CM isogeny orbit is nonzero for density one inert primes
 
 将同一真 Rubin 比 R_{n,ℓ} 的逆权 ρ^{-1} 接到首层 ℓ-CM 真实邻居：改用另一水平分量 b₁H，Frobenius 强制原旧标记共轭，tame Fourier 权 θℓ=(λ/λ̄)Teich 补偿六单位。Γ 固定首圈，reference 角值估值恰1/(ℓ+1)，其比正是原 R(ρ^{-1})。固定旧域与 ℓ-扭点域的未分歧交控制完整 primitive Galois 子轨道；中心精确 AFE 沿每条有理射线用 χ_{−3} 消求，轴主项为 2L(1,χ_{−3})(1−1/n)>0。非轴短向量计数与 Brun–Titchmarsh 使其共轭均值误差在惯性素数平均趋零，故同一相对密度一惯性素集上两原目标 R_{19,ℓ}(ρ^{-1})、R_{37,ℓ}(ρ^{-1}) 均非零。原阶≥2且偶，选定处估值≤3即可通常有限，但全局共轭能移动 ℓ-adic place，当前只得有限估值，未得此上界。[完整证明](results/R3614-the-inverse-weight-of-the-true-rubin-measure-at-the-first-cm-isogeny-orbit-is-nonzero-for-density-one-inert-primes.md)。
