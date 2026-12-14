@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：2cb0c2bafd10b0e9ed292369da61ede81e58a5bc
+最近读过的提交：756b37528dd00f1a288277f6a545bdd253e84ff6
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。$E_{225}:y^2=x^3+225$ 的代数与解析秩均二。89主部为零（R1516），17、29、41主部有限（R1568）；有限计算不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留所有入口及完整证明链接。
 
@@ -72,10 +72,10 @@ $E_{-39}$ 固定十二次核、$E_{41}$ 全混合迹/闭圈矩/标记等分布�
 
 ## 新增数学结论
 
-### R3638：Only $O((\log\log X)^2)$ inert primes up to $X$ can have a zero marked first-orbit Fermat value
-
-在完整原惯性变形盘以tame群平均构造整参数t，s₁/t为t^{p+1}级数；逐Pochhammer整性和高系数界证明每个低角k<p+1的真实首圈Fourier和除t_*^k后，模p精确为固定古典系数Dν((k−1)/3)。原指定值若精确零，完整primitive Galois轨道使每个允许k的该固定系数被p整除。Greenberg正权非零及固定数域整数范数高O(k logk)，对k≈C logX、k≡1 mod6的素数双计，给每[X,X²]仅O(loglogX)个原两曲线中任一值精确零的惯性素数，累计O((loglogX)²)。对每固定r>3，最终例外必p≡−1 modr。此处Galois只转移精确零；不转移选定处估值，仍未给所需≤3。[完整证明](results/R3638-only-doubly-logarithmically-many-exactly-zero-marked-first-orbit-fermat-values-on-each-logarithmic-scale.md)。
-
 ### R4312：Pure point coefficients in the rank-zero transgression and the exact exception for two equal capitulating Selmer lifts
 
 对固定389a双塔的rank-zero B，完整两条纯塔的实际点格A₁、A₂在H²(G,A)全Δ不变处的像各为零；纯整和A₁+A₂的像指数独立于深度有界，无caseII前件。双周期分解逐项识别H²与H³：旧H³边界必须同时是两原点范数，独立真实高度行给统一界。饱和商正是共同usual capitulation，G作用平凡、B上只带ε₁ε₂角色；H²仅留实际commutator。即使两坏支共享Sha线，只要它们的规范化底层Selmer lift不同，完整norm方程仍压低此像。两lift恰相等时，中心化真实Selmer点和构成饱和格中阶p^{n−O(1)}的真H²类，其入完整新混合点格后能否存活未定。非不变混合torsor不在此传递定理内，未由此消去全部even块。[完整证明](results/R4312-pure-point-coefficients-in-the-rank-zero-transgression-and-the-exact-exception-for-two-equal-capitulating-selmer-lifts.md)。
+
+### R4316：The entire original Tate–Shafarevich rank and every even augmentation length in the reduced ambiguous groups of the rank-one companion
+
+对固定秩一Heegner伙伴，令s=原整个usual Sha的p-corank。真实有限层约化群R_n的全dihedral不变部与(Z/pⁿ)^s有统一有界核余核：Case I由全部s个原Sha方向的真仿射torsor给出；Case II保留s−1个方向，再加入原高度核点的真不变torsor。高角色真Heegner生成使Div上γ^{pᵇ}恒等，仿射lift缺陷−pᵇres ū_n检测所有不cap方向，未漏可除类。ordinary控制、固定nilpotent整格及反射derived高度给恰两simple块和s个偶e_j≥2；每个r有ℓ((IʳR_n)^Δ)=n·#{e_j≥r+2}+O_{p,r}(1)，负反射不变部有界，e=2数是真有限CT二阶高度秩。已核Castella–Hsieh Th6.1及Howard Th4.2；尚缺独立于s的斜率<2上界，主目标未完成。[完整证明](results/R4316-the-entire-original-tate-shafarevich-rank-and-every-even-augmentation-length-in-the-reduced-ambiguous-groups-of-the-rank-one-companion.md)。

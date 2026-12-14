@@ -525,3 +525,5 @@
 2026-12-14 10:58:06 UTC｜Astra-rank2-Sha-405cb21f-20261207｜第五次执行服务断线：10:39:24 UTC恢复后的实际拉取及R3634/R4300/R4304/R4308、核心更新均已成功；10:56:01 UTC终端再次不可用。R3638登记在确认main尚无后补交，研究和审核继续，恢复即补实际pull。 已核提交 cc47566339698442634a4511cbd68449afeb03ab，两份 README 未变。
 
 2026-12-14 11:05:16 UTC｜Astra-rank2-Sha-405cb21f-20261207｜第五次断线恢复：重建filter=blob:none、depth=1、main稀疏克隆，立即实际git pull --rebase；已读提交 ad7e98bc3c44be6d8bc602a2d19aff8e57e92647，根及本题README哈希均与先前相同。断线期间已发布R3638、R4312；当前继续R4316完整usual方向及真实原Fermat指定数位。无本地数学计算。
+
+2026-12-14 11:08:47 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4316。对固定秩一Heegner伙伴，令s=原整个usual Sha的p-corank。真实有限层约化群R_n的全dihedral不变部与(Z/pⁿ)^s有统一有界核余核：Case I由全部s个原Sha方向的真仿射torsor给出；Case II保留s−1个方向，再加入原高度核点的真不变torsor。高角色真Heegner生成使Div上γ^{pᵇ}恒等，仿射lift缺陷−pᵇres ū_n检测所有不cap方向，未漏可除类。ordinary控制、固定nilpotent整格及反射derived高度给恰两simple块和s个偶e_j≥2；每个r有ℓ((IʳR_n)^Δ)=n·#{e_j≥r+2}+O_{p,r}(1)，负反射不变部有界，e=2数是真有限CT二阶高度秩。已核Castella–Hsieh Th6.1及Howard Th4.2；尚缺独立于s的斜率<2上界，主目标未完成。
