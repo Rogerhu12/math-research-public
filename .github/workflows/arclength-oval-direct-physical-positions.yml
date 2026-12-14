@@ -52,7 +52,7 @@ jobs:
           from pathlib import Path
           class NoRedirect(urllib.request.HTTPRedirectHandler):
            def redirect_request(self,*args,**kwargs):return None
-          specs=json.loads(r'''[{"archive":16765205971,"sha":"27b7d8dcaa897f9bd48026ba9330ed682ea4fd42559b720029fd659573c4d308","files":[{"name":"cart-state-00.npz","sha":"06609052cab698ec8fd36376bac87fd4e60ab9a19b1a67e7a67b1a178596a361"}]}]''')
+          specs=json.loads(r'''[{"archive":16766720791,"sha":"c6fe2396d5ac15718210cb916bc329c0033ff8f19a1cebe4e9ece6a453c904f4","files":[{"name":"cart-state-01.npz","sha":"2dcc8581edac706bb765a0f0febb6921eb0255e02ad97d9b625e753c669a25b4"},{"name":"cart-state-02.npz","sha":"1459a830cebd7afbf4254e931634d20d44cfc768f5fc441f49920f2e86f2915f"},{"name":"cart-state-03.npz","sha":"3de22b24e69091368d27509ec97e1218e5696541bfec1bc6fec617a2522168b5"}]}]''')
           dest=Path('inputs');dest.mkdir(exist_ok=True)
           for spec in specs:
            api='https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/'+str(spec['archive'])+'/zip'
