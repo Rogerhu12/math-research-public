@@ -179,3 +179,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 15:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [内消14196共靶](notes/R940-eight-signed-physical-matrices-and-a-free-metric-in-the-quartic-control-update.md#local-elimination-of-14196-common-comparison-tensors)。49308561908/J151719588100，113568整矩阵，独网76.404196，旧同峰未降。
 
 - 2026-12-14　B：复核相邻固定初度量第21级的完整几何与真实材幅。原B任何保三镜的精确延拓在整条物质腰及其.19内距带不能给出.3D标。5套各18306顶点独查，原生49320222268；[算式及入口](results/R940-the-adjacent-large-amplitude-B-motion-and-every-labelled-point-on-its-planar-waist.md)。
+
+- 2026-12-14 15:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [全四次双网接受](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md#double-grid-step-acceptance-on-the-full-quartic-position-table)。49308755090/J151720270372，比较76.48069→74.35222，独网1080×10×16为75.12352051，焦.999970621，仍须全域核。

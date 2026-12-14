@@ -400,3 +400,20 @@ Each step seeks to remove a fraction of the deviation from the current common pr
 | 6 | 8.2509 | 4.7566 | 3.1315 | 3.9667 | 5.3266 | 3.3393 | 3.0796 | 3.5339 | 148.7118 |
 
 The independent arc array digest is 8bb2a04e09f4774d7830be8efefb395733fdf58b25c19848f4dbc236e23f0972. Every monitored arc spread decreases. The separate tensor evaluation on the 960 by 9 by 14 grid gives 147.55886 ppm at $(v,\varphi)=(.2770777777777778,0)$, focus .999414 and displacement estimate .000109108. The score digest is ad5b81a65c150e9fe33af3f64406095729c5ebc48bfc4ca2e9cb24e22c34bf3c. The pressure has concentrated on a meridian again. Discard the candidate. Decreasing these integrated discrepancies alone is insufficient to control the pointwise tensor error.
+
+## Double-grid step acceptance on the full quartic position table
+
+**Sampled trial.** [Source](https://github.com/Rogerhu12/math-research-public/blob/c64786b1cc885dd25bf31efb8b19a500017e3105/topics/visible-flex-new-mechanism/scripts/r940_reprice_the_actual_285_control_step_on_the_fine_high_pressure_belt_and_the_whole_cap.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/c64786b1cc885dd25bf31efb8b19a500017e3105/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49308755090](https://github.com/Rogerhu12/math-research-public/actions/runs/49308755090), job 151720270372. Archive 16772265372 SHA-256 ebeedcda1a44a140572f49983cabce32600c867db4a87b55eb0a57ee7bee3afc. The belt-quartic.npz SHA-256 is df77751d84f647ebf1fd4bdf31a02ff75f7e980e79b9d05f66d6dd334d8e3b9c, control digest 214acae57f4ed950b02fa58f86b5bc578573c91ce4bbfd79df39c1a2a85adafe.
+
+Take the preceding bundle controls with digest 5504bc9d14e5dc92751a91a7300e6e7348ed910c91598b66ca45106f12029c41. Use 106 inner iterations, target 72.2 ppm, regularization .11 and shared slack cost .012. At every iteration add the 960 by 9 by 14 samples of radial cells $72\le k<81$ to the selection pass on the actual accepted surface. Take the largest price of this belt and of a fixed whole 540 by 5 by 8 test. The two prices can exchange order. In particular a step chosen by either price alone can miss the current maximum.
+
+| Step | Whole before | Belt before | Full proposal on whole | Full proposal on belt | Accepted fraction | Combined after |
+|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 74.64934 | 76.48069 | 80.11282 | 78.43329 | .25 | 75.60691 |
+| 2 | 75.60691 | 75.55418 | 79.49970 | 77.16846 | .125 | 75.44846 |
+| 3 | 75.44846 | 75.24741 | 76.34357 | 75.32858 | .25 | 75.31030 |
+| 4 | 75.31030 | 74.85079 | 75.43921 | 74.52164 | .5 | 74.91015 |
+| 5 | 74.91015 | 74.40522 | 74.60662 | 74.18860 | .5 | 74.60546 |
+| 6 | 74.60546 | 74.22897 | 74.44514 | 73.97410 | .5 | 74.35222 |
+
+The actual displacement field is still one table of 285 by 5649 coefficients. A new whole **1080 by 10 by 16** audit gives **75.12352051 ppm** at $(v,\phi)=(.2408,.63122741280)$. The peak has moved from the former point at $v=.26914444444$. The same audit gives focus .999970621, displacement .000131416, normal variation .00245382, starting radius 1.49322146 and axial gap .89648630. The sampled price against the ordinary middle alone is 122.525868 ppm. The audit digest is 4812f61e963badf148c943f7d0fc55f6f1c03cedfa008495da4a7491cd2c06a1. The new focus value warrants a separate fine check. The sampled free price is below the certified 75.75 ppm of a different motion, but no whole-motion upper bound for this new table follows.
