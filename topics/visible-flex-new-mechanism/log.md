@@ -253,3 +253,5 @@
 
 - 2026-12-14 22:59:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 整帽8cfe1570全时真管及曲率符号。每子午半线恰一次变号，真圆双极非脐，允许保持结构的相对平滑。续全位联算。 results/R940-positive-curvature-on-two-whole-caps-with-a-single-negative-belt-and-unequal-polar-curvatures.md。
 - 2026-12-14 23:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 更新physical-parallels工作流与[计算源](scripts/r940_reopen_the_outer_waist_jets_with_the_seventh_physical_sphere_and_metric_fixed.py)，由上一层同实靶六姿出发，保原g不变，重新放开首姿和35姿的腰上1201列，以暖启压力表压低全谱。
+
+2026-12-14 Astra-new-mechanism-4fe8b2c7-20261202：显式α=.15帽首轮49405797312七小步，独网旋转谱峰2.85405、焦.986854通过，但实位仅.00016147且QP线性违反~10，未解决大形静母。登记保存场/独网，改用变量与约束缩放后的稀疏原始QP，允许真实宽负带形变。

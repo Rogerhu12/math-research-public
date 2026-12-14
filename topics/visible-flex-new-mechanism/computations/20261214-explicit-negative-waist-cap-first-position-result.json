@@ -1,0 +1,285 @@
+{
+  "source": "e5b440ea925c1a1e3444c7f5ad2a03e2d092b94f",
+  "run": 49405797312,
+  "archive": {
+    "id": 16819590988,
+    "digest": "sha256:ed4da07743d1e792d920e9ae3a4a60aa5ec39e35ba4933dabc2327827625bbd9"
+  },
+  "initial": {
+    "iteration": -1,
+    "work": {
+      "peak": 2.8376967761081477,
+      "rms": 0.5572663276212656,
+      "site": [
+        0.63375,
+        0.03681553890925539
+      ],
+      "mean_meridian": [
+        0.00015910322062867693,
+        13.606743541300753
+      ],
+      "mean_angular": [
+        2.722500000000006e-8,
+        0.9541934221724998
+      ]
+    },
+    "fine": {
+      "peak": 2.856688536939635,
+      "rms": 0.5800757370660135,
+      "site": [
+        0.6364285714285715,
+        0.02945243112740431
+      ],
+      "mean_meridian": [
+        0.00015913506001886176,
+        13.6115719992342
+      ],
+      "mean_angular": [
+        2.7225000000000156e-8,
+        0.9541934221724985
+      ]
+    },
+    "geometry": {
+      "focus": 0.9867630637184694,
+      "support": 0.0010524692841856025,
+      "radius": 1.3442297344600658,
+      "min_determinant": 7.412006250000009e-10,
+      "chord": 0.9167514480683195,
+      "gauss_range": [
+        -0.49482570182360935,
+        10.814140961051107
+      ],
+      "mark_error": 0,
+      "relative_determinant": 1
+    },
+    "accepted": true,
+    "elapsed": 4.147806233999972
+  },
+  "accepted": 7,
+  "last": {
+    "iteration": 6,
+    "accepted": true,
+    "alpha": 0.0007449131024619356,
+    "direction": {
+      "mu": 64,
+      "active": 4158,
+      "dual_iterations": 4500,
+      "dual_success": false,
+      "linear_violation": 9.673928519211243,
+      "mark": 5.366800753803247e-18,
+      "row_scale_range": [
+        6.802594257610986,
+        993867.2586791205
+      ],
+      "dual_gtol": 1.0061705839158341e-14,
+      "reused_rows": 3966,
+      "dual_status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+    },
+    "work": {
+      "peak": 2.83451393837667,
+      "rms": 0.55688049370653,
+      "site": [
+        0.63375,
+        0.03681553890925539
+      ],
+      "mean_meridian": [
+        0.00015934685732751856,
+        13.60826090920185
+      ],
+      "mean_angular": [
+        2.722500000000006e-8,
+        0.9542264161088604
+      ]
+    },
+    "fine": {
+      "peak": 2.8540443168527476,
+      "rms": 0.5796824451491746,
+      "site": [
+        0.6348214285714285,
+        0.02945243112740431
+      ],
+      "mean_meridian": [
+        0.00015937869719455657,
+        13.613089039834106
+      ],
+      "mean_angular": [
+        2.7225000000000156e-8,
+        0.954226415009589
+      ]
+    },
+    "geometry": {
+      "focus": 0.9867431638631007,
+      "support": 0.0009687826424693187,
+      "radius": 1.3442296244509626,
+      "min_determinant": 7.412006250000009e-10,
+      "chord": 0.9167514480683195,
+      "gauss_range": [
+        -0.4758378237386407,
+        10.88601580910657
+      ]
+    },
+    "position_change": 0.00016146957430833518,
+    "elapsed": 2675.600063317,
+    "memory": 1611.2890625
+  },
+  "done": {
+    "configuration": {
+      "work_az": 128,
+      "work_rad": 240,
+      "fine_az": 320,
+      "fine_rad": 560,
+      "verify_az": 480,
+      "verify_rad": 840,
+      "radial_basis": 40,
+      "angular_basis": 40,
+      "seed_amplitude": 0.15,
+      "seed_width": 0.06,
+      "reach": 0.285,
+      "support_matrix": [
+        1,
+        1,
+        0.0491648
+      ],
+      "support_floor": 0.00001,
+      "focus_cap": 0.99995,
+      "radius_cap": 1.42,
+      "linear_focus_cap": 0.999,
+      "linear_radius_cap": 1.41999,
+      "mu": 1,
+      "minimum_mu": 0.00001,
+      "iterations": 100,
+      "seconds": 2400,
+      "step_position": 0.015,
+      "target": 5e-7,
+      "exchanges": 20,
+      "exchange_sites": 96,
+      "radius_exchange_sites": 96,
+      "roundoff_focus_tolerance": 5e-13
+    },
+    "position_check": {
+      "grid_errors": [
+        7.940933880509066e-23,
+        4.235164736271502e-21,
+        2.541098841762901e-21,
+        4.336808689942018e-19,
+        1.6263032587282567e-19,
+        1.6263032587282567e-19
+      ],
+      "paired_row_errors": [
+        3.970466940254533e-23,
+        1.6940658945086007e-21,
+        1.2705494208814505e-21,
+        2.168404344971009e-19,
+        5.421010862427522e-20,
+        6.776263578034403e-20
+      ],
+      "polar_zero": 0
+    },
+    "derivative_checks": {
+      "metric_relative": 4.1189015693623315e-9,
+      "normal_relative": 0,
+      "gradient_relative": 4.933351743230614e-15,
+      "geometry_relative": 1.06185022466736e-8,
+      "epsilon": 0.000001
+    },
+    "exchange_check": 1.201536616608491e-10,
+    "radius_support_check": 0,
+    "stop": "time_budget",
+    "fixed_metric": false,
+    "full_domain_certified": false,
+    "whole_direction_circle_at_each_sample": true,
+    "sha256": "f24661e9924cbac8104f06530727588d73f9c99fd52e23bd55a1d480b4ecea92",
+    "coefficient_sha256": "af2ca82e53af559f5a71eb40677ad3dfd0f83d18dfc97a823a0cb90cb1640971",
+    "seconds": 2675.600986275,
+    "memory": 1611.2890625
+  },
+  "holdout": {
+    "configuration": {
+      "work_az": 128,
+      "work_rad": 240,
+      "fine_az": 320,
+      "fine_rad": 560,
+      "verify_az": 480,
+      "verify_rad": 840,
+      "radial_basis": 40,
+      "angular_basis": 40,
+      "seed_amplitude": 0.15,
+      "seed_width": 0.06,
+      "reach": 0.285,
+      "support_matrix": [
+        1,
+        1,
+        0.0491648
+      ],
+      "support_floor": 0.00001,
+      "focus_cap": 0.99995,
+      "radius_cap": 1.42,
+      "linear_focus_cap": 0.999,
+      "linear_radius_cap": 1.41999,
+      "mu": 1,
+      "minimum_mu": 0.00001,
+      "iterations": 100,
+      "seconds": 2400,
+      "step_position": 0.015,
+      "target": 5e-7,
+      "exchanges": 20,
+      "exchange_sites": 96,
+      "radius_exchange_sites": 96,
+      "roundoff_focus_tolerance": 5e-13
+    },
+    "radial": 893,
+    "angular": 481,
+    "original": {
+      "peak": 2.8566881065849072,
+      "rms": 0.5856001888943476,
+      "site": [
+        0.6364285714285715,
+        0.02945243112740431
+      ],
+      "mean_meridian": [
+        0.00015913277608429544,
+        13.61157150649892
+      ],
+      "mean_angular": [
+        2.7224999999999987e-8,
+        0.9541935202742236
+      ]
+    },
+    "actual": {
+      "peak": 2.854049882742663,
+      "rms": 0.5852044993122396,
+      "site": [
+        0.6353571428571428,
+        0.02945243112740431
+      ],
+      "mean_meridian": [
+        0.00015937641325596387,
+        13.613088547118519
+      ],
+      "mean_angular": [
+        2.7224999999999987e-8,
+        0.9542265110772701
+      ]
+    },
+    "geometry": {
+      "focus": 0.9868535679901647,
+      "support": 0.0009686842621401404,
+      "radius": 1.3442296244509626,
+      "min_determinant": 7.41200625000001e-10,
+      "chord": 0.9167514480683195,
+      "gauss_range": [
+        -0.47582613716771655,
+        10.887364983328807
+      ],
+      "mark_error": 0,
+      "relative_determinant": 0.9984207110881826
+    },
+    "sampled_geometry_pass": true,
+    "fixed_metric": false,
+    "full_domain_certified": false,
+    "position_change": 0.0001614700095329364,
+    "sha256": "f24661e9924cbac8104f06530727588d73f9c99fd52e23bd55a1d480b4ecea92",
+    "seconds": 1.0255040760002885,
+    "memory": 440.11328125
+  }
+}
