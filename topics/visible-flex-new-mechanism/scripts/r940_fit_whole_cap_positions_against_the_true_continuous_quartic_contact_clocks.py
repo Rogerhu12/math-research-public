@@ -115,7 +115,7 @@ class ClockContacts:
         co=np.zeros((self.nt,self.ns));rows=[];bounds=[];best,contacts=self.costs(co,True)
         baseline=best
         print('CONTACT_CLOCK_INITIAL',baseline,[(self.ir[k],self.ia[k],v) for v,k,_ in contacts[:12]],flush=True)
-        for it in range(9):
+        for it in range(getattr(self, "iterations", 9)):
             best,contacts=self.costs(co,True)
             for val,k,atoms in contacts:
                 a=self.row(k,atoms)
@@ -126,7 +126,8 @@ class ClockContacts:
                                  sparse.hstack((eye,-eye,sparse.csr_matrix((n,1)))),
                                  sparse.hstack((-eye,-eye,sparse.csr_matrix((n,1))))),format='csr')
             limits=np.maximum(1.,np.asarray(abs(b).max(axis=0).toarray()).ravel())
-            w=np.minimum(.15,(.3+.12*it)/limits)
+            w=np.minimum(getattr(self, "coefficient_limit", .15),
+                         getattr(self, "step_scale", 1.)*(.3+.12*it)/limits)
             result=linprog(np.r_[np.zeros(n),.0007*np.ones(n),1.],
                            A_ub=block,b_ub=np.r_[bounds,old,-old],
                            bounds=[(a-z,a+z) for a,z in zip(old,w)]+[(0.,None)]*(n+1),method='highs')

@@ -123,7 +123,11 @@ def evaluate_quarters(D,base,knots,pol):
     return result
 
 
-def entire(setup,old,plan,x,D,base,knots,pol,amt,records=None):
+def entire(setup,old,plan,x,D,base,knots,pol,amt,records=None,field=None):
+    def delta(j):
+        if field is None:
+            return physical_change(D,base[j],knots,pol[j])
+        return field(D,j,knots,pol[j])
     n = len(D.N.phi)//2+1
     u,v = [np.moveaxis(base[-1,k,:,:,:n],0,-1) for k in (1,2)]
     e = np.sqrt((u*u).sum(-1)); b = (u*v).sum(-1)/e; d = np.sqrt((v*v).sum(-1)-b*b)
@@ -132,11 +136,11 @@ def entire(setup,old,plan,x,D,base,knots,pol,amt,records=None):
                                      shape=(568,2*deg+1,3,len(D.N.v),n))
     t = np.arange(deg+1)/deg
     inv = np.linalg.inv(np.array([[comb(deg,j)*s**j*(1.-s)**(deg-j) for j in range(deg+1)] for s in t]))
-    shapes = []; j = 0; focus = 0.; Q0 = amt*physical_change(D,base[0],knots,pol[0])
+    shapes = []; j = 0; focus = 0.; Q0 = amt*delta(0)
     for _,_,Y,_ in position_stream(D,basis(D,old,False),plan,x,records,4*deg):
         shapes.append(Y)
         if len(shapes)<deg+1:continue
-        Q1 = amt*physical_change(D,base[j+1],knots,pol[j+1])
+        Q1 = amt*delta(j+1)
         controls = []
         for i,s in enumerate(t):
             Z = shapes[i] + (1.-s)*Q0+s*Q1

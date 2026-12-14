@@ -44,7 +44,11 @@ def material_grid(setup):
     return D,i,j
 
 
-def sharp_pair(D,base,knots,pol,i,j):
+def sharp_pair(D,base,knots,pol,i,j,field=None):
+    def delta(k):
+        if field is None:
+            return physical_change(D,base[k],knots,pol[k])
+        return field(D,k,knots,pol[k])
     t = .411285846
     times = np.arange(5)/4
     factors = np.array([np.prod((t-np.delete(times,k))/(time-np.delete(times,k))) for k,time in enumerate(times)])
@@ -52,10 +56,9 @@ def sharp_pair(D,base,knots,pol,i,j):
     first = 4*21
     left = np.tensordot(factors,base[first:first+5],axes=1)
     alpha = 4*t - 1.
-    corr_left = ((1-alpha)*physical_change(D,base[first+1],knots,pol[first+1])
-                 + alpha*physical_change(D,base[first+2],knots,pol[first+2]))
+    corr_left = ((1-alpha)*delta(first+1) + alpha*delta(first+2))
     right = base[0]
-    corr_right = physical_change(D,base[0],knots,pol[0])
+    corr_right = delta(0)
     out = {}
     for a in (0.,.12,.5,1.):
         A = left[1:3,:,i,j] + a*corr_left[1:3,:,i,j]
