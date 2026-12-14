@@ -7,7 +7,7 @@
 
 ## A root　完整闭球与固定度量运动
 
-[连续族计算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 严证142段整族经13项实位移已低于100 ppm；五静姿1 ppm。第9同一g静态以精确轴基、36角频降到.0654 ppm，幅度.0299847、四标.05994；宏幅、真换像与全时仍缺。继续同输入径向/角向精化；另推进调g宏幅及仅一负曲带g系数的新分支。
+[连续族计算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 严证142段整族经13项实位移已低于100 ppm；五静姿1 ppm。第9同一g静态以精确轴基、36角频降到.0654 ppm，幅度.0299847、四标.05994；宏幅、真换像与全时仍缺。继续同输入径向/角向精化；调g宏幅仍运行；仅一负曲带g系数支在幅.01达.000388 ppm静态，幅.03止于40.22 ppm，续查高角频与精确Gauss表示。
 
 [均面积142段全管](results/R940-all-142-pieces-have-area-growth-below-five-and-a-half-ppm-and-the-normalized-tube-exceeds-029877217.md) 已保全时真面积、reach>.29877217与同终双位移，但仍缺全谱1 ppm及冻结精化。其余早期共同度量与改形试算见[原位记录](notes/2026-12-14-0147-open-numerical-continuations.md)及[本次收拢条目](notes/2026-12-14-open-before-the-frozen-seventh-and-new-ninth-inputs.md)。
 

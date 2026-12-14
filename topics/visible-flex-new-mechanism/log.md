@@ -404,3 +404,5 @@
 - 2026-12-14 07:14:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。登记 49232716538 的四扇全时区间核；在 .github/workflows/angular-projection-at-seventeen-spheres.yml 对唯一仿射96格验95和真初姿下界。
 
 - 2026-12-14 07:15:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 累积实位移优化中加入两号实际主率的一阶上限，继续91 ppm层。
+
+- 2026-12-14 07:15:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 [连续族计算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 严证142段整族经13项实位移已低于100 ppm；五静姿1 ppm。第9同一g静态以精确轴基、36角频降到.0654 ppm，幅度.0299847、四标.05994；宏幅、真换像与全时仍缺。继续同输入径向/角向精化；调g宏幅仍运行；仅一负曲带g系数支在幅.01达.000388 ppm静态，幅.03止于40.22 ppm，续查高角频与精确Gauss表示。

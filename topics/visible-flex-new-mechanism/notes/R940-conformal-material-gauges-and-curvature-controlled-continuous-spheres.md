@@ -418,3 +418,28 @@ The angular mean residual is reduced to about $6.3\cdot10^{-8}$. The remaining i
 This improves the same-metric static sequence from 0.696374 ppm to 0.065384 ppm without retuning $g$. The amplitude is still an unknown in the fixed window, and this is neither an attained 0.3-diameter displacement nor a whole-time exact family. In particular material angular sliding of an entire static image gives no positive image discrepancy. The old certified 142-piece movie and five independent 16-layer poses retain their previously stated status.
 
 [Exact-axis-background source](https://github.com/Rogerhu12/math-research-public/blob/ba9db1ea8bfc3fae790b1885d573f3ad0f2241aa/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/ba9db1ea8bfc3fae790b1885d573f3ad0f2241aa/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49230464017; archive 16724498094 SHA-256 7ccbb4730362b34a439d9db7c72cdd824a3f7d238236d83affe64c138c25f59f. State SHA-256 `bf361850ab21aad2e55e4cce5ce72cf4a4eb57b4b681f3e77283ac934eb25280`, physical-position SHA-256 `667bdcffcd1ffee56446f376b60b46bc93fcaa26660fc839fd6c4c6a46d4a100`, final report SHA-256 `3cf0136165efb76bf2143fa678b07023bc151ccbe5fc2f242f3acca84b3d1fff`. The arrays remain in the native artifact.
+
+### A different ninth branch with only one interior metric control
+
+**Numerical evidence.** Fix the reference, polar metric coefficient $h_2=0$, positive-cap bump coefficient $0$, and waist-plateau coefficient $0$. Only the smooth radial bump centered at $x=.67$ with width $.30$ is free. Its support lies on the intended negative-curvature band. This is a search for a metric and a static realization, not a sequence at one fixed metric. The three shape entries remain independent; the exact polar mean is $\sqrt{\kappa_0^2+\nu^2}$.
+
+With 14 harmonics (physical frequency 28), ten polar powers, the previous 112-interval radial mesh with prescribed extra knots, and separate physical recovery, the returned stages are:
+
+| Prescribed amplitude | Free metric coefficient | Actual closed metric error (ppm) | Four-label witness | Local focal product |
+|---:|---:|---:|---:|---:|
+| 0.005 | 0.00030107787974351937 | 0.000149548009 | 0.00957163027 | 0.766453734 |
+| 0.01 | 0.001214184629035441 | 0.000387969434 | 0.0191278664 | 0.769255971 |
+| 0.02 | 0.00502905104348343 | 6.78625753 | 0.0381238318 | 0.779972086 |
+| 0.03 | 0.012062403004424101 | 40.2157924 | 0.0568366934 | 0.789965564 |
+
+The independent final Gauss–Codazzi peak is 0.00011911767466319492. The final Gauss tail starts at physical frequencies 30, 32 and 34, with maxima $4.861\cdot10^{-5}$, $2.788\cdot10^{-5}$ and $1.664\cdot10^{-5}$, beyond the represented shape frequencies. The work-grid minimum azimuthal shape entry remains 0.4494791074032472. This motivates checking the exact rational representation $n=(K+m^2)/a$ with a larger representation for $a,m$, rather than treating a truncated Gauss residual as a metric certificate. That chart is usable only while $a$ stays strictly positive.
+
+The early stages require no waist or polar metric drift and have very small *static* actual metric error. The last stages fail the one-ppm target and the run stops before the requested large amplitudes. Neither the good small stages nor the different metrics between stages establish a continuous fixed-metric family.
+
+[One-control whole-sphere source](https://github.com/Rogerhu12/math-research-public/blob/663530a1d595427873411a26d968e782a311bb14/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/663530a1d595427873411a26d968e782a311bb14/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49231360093; archive 16725496958 SHA-256 50f07b75d4cab66af50aa738b7747c9b6d572a565791da2829ac6da21ec3b189. The four state SHA-256 values, in amplitude order, are
+
+`7a432849f22139e331e8abfd3df48465eed3257b6683bc9988b2c39ca88a5e4e`,
+`1072ef56d6e66dde6028953ff370cc93cf1863bf996584281d13f26ae55970fa`,
+`a192bfd53dec3d5896ed9c742802e3fb0e759a4c3d584296c5fe0ea765cae4a2`,
+`a4891a0d6e628fbbb0f80866b228339e5bf7f0f60637bd336a5e801d2dc82ca5`.
+The final position SHA-256 is `8b87bea6a699854283312a4e69d43ceadd6840b0a2dc0f16c2b1ad10f15376f1`; the report SHA-256 is `1633abb5dfccbe41b00a9896f80c5196b8601692274d6199590dde87c51f72f2`. Arrays remain in the native archive.
