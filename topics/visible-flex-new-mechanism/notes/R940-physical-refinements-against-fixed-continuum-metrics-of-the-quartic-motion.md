@@ -106,3 +106,18 @@ Reload the integer array from the first lifted comparison above. Keep $\sigma=.7
 | 960, 6, 12 | 90.023089 | 87.978882 | 88.008248 | 1.00170773 | 2/12 |
 
 Each of the three sampled full-grid peaks decreases with this physical step. The holdout peaks exceed the working integer maximum by more than $12$ ppm. The last grid is limited by clock $1/6$ near $(v,\theta)=(.306167,.737947)$. Both added grids fail the signed focus test. They do not establish an admissible continuation.
+## Coupling the full transition link under the twelve weights
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/e70cee895be3d7f799961e700b58d53d9ab9c4ed/topics/visible-flex-new-mechanism/scripts/r940_couple_the_whole_worst_time_link_of_the_fixed_twelve_weight_movie_by_shared_cartesian_controls.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/e70cee895be3d7f799961e700b58d53d9ab9c4ed/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49380548862](https://github.com/Rogerhu12/math-research-public/actions/runs/49380548862), job 151977707572. Archive 16802928796 SHA-256 b18688f51c3833c7c27a38799140c9d0314ea771677ce861acc7ef85143fd482. The coupled-link.npz SHA-256 is 9db7d4376176b543a4f7840aa682e757021b3eda77a95e7453841e6519f9bb35, control digest 1aa50829ca690af666e418329440b5087ef652eb0bc6ca353061521441dd2908.
+
+The twelve-weight fit above has its largest holdout at the first of the 28 previously cubic links. Retain all 72 position corrections. Add five Cartesian spline corrections at $43+j/4$, $0\le j\le4$, with piecewise linear interpolation between those controls. Continue the outer two corrections affinely to zero at $42,45$. On the working grid solve one problem using all nine eighth clocks on $[43,44]$.
+
+For a support row with spatial operator $B$, write its varying part as $B\sum_j a_j x_j$ at the actual clock. Since the $a_j$ are nonnegative and sum to one, the squared norm is bounded by $\sum_j a_j\|B x_j\|^2$. Summing these bounds gives a block diagonal majorant for the primal step. The dual update still uses the true interpolated residual and one common spectral maximum. Curvature and shift have separate rows. Retest the actual nonlinear history, including both adjacent links. The first attempt [49379921946](https://github.com/Rogerhu12/math-research-public/actions/runs/49379921946) completed the fit but failed its audit assertion because a temporal filter persisted during the reconstruction of the comparison. The cited successful run restores all 570 original clocks for each comparison and reproduces the same fitted control digest.
+
+| angular, radial, time | before on $[43,44]$ | after | focus after | after on $[42,45]$ | focus on $[42,45]$ |
+|:---|---:|---:|---:|---:|---:|
+| 480, 4, 8 | 95.017161 | 69.740121 | 0.99547288 | 87.308034 | 0.99738882 |
+| 720, 5, 16 | 96.943890 | 76.496075 | 0.99595845 | 89.249628 | 0.99815365 |
+| 960, 6, 24 | 97.217405 | 80.238673 | 0.99616828 | 90.349026 | 0.99825684 |
+
+Both holdout grids show a lower peak and a passing focus sample on all three links. On the densest grid the new maximum of the central link occurs at $43.5$. The remaining links have not received a corresponding correction. These values are samples only.
