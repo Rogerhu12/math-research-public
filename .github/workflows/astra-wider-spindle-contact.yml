@@ -19,7 +19,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
-      - run: python -m pip install -q numpy
+      - run: python -m pip install -q numpy scipy
       - run: python topics/visible-flex-new-mechanism/scripts/r940_enlarge_the_rolling_radius_while_transporting_the_crossed_cylinder_seam_without_strain.py
         env:
           RADIUS: ${{ matrix.radius }}
