@@ -95,3 +95,5 @@
 - 40-span实物首姿与第35姿、近腰两材标的真径向速度证出固定材均匀世界导数类严格65.06668461721 ppm底。[证明与原始输入](./results/R940-four-physical-feet-force-a-large-spatial-variation-of-the-world-derivative-on-the-whole-motion.md)。
 
 - 2026-12-14 17:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [五支撑合并](notes/R940-complete-sector-audits-and-disjoint-repairs-of-the-two-grid-quartic-motion.md#five-disjoint-footprints-cover-every-high-pair-of-the-first-two-groups)。首两组4896对全时74.85，三对待过74.75，其外另20对仍须交回全表。
+
+- 2026-12-14 17:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [验表](scripts/r940_check_all_replacements_and_the_first_four_sector_ledgers_of_the_two_grid_quartic_motion.py)。复核前四组9792对和五个支撑的所有原生表与存档摘要，按实改区索引列出74.75外点。
