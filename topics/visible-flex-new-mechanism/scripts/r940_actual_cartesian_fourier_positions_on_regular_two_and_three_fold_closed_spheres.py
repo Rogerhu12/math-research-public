@@ -527,7 +527,8 @@ def merit(model,z,target,rr=None,stats=None,ctx=None,physical_ctx=None):
  else:
   curve=np.maximum(0.,pc['kk']-soft);count=len(curve)
   curv=float(np.sum(curve*curve)/count+(max(0.,abs(p1)-soft)**2+max(0.,abs(p2)-soft)**2)/count)
- return float(np.mean(rr*rr)+cw*curv+(10*(stats['chord']-target)**2 if model.cfg.get('chord_constraint',True) else 0.))
+ radius_error=pc['radius']-model.cfg['radius_target'] if model.cfg.get('preserve_radius') else 0.
+ return float(np.mean(rr*rr)+cw*curv+10*radius_error**2+(10*(stats['chord']-target)**2 if model.cfg.get('chord_constraint',True) else 0.))
 def solve(model,z,target,stage,out):
  cfg=model.cfg;damp=float(cfg['damping']);accepted=0
  scale=np.sqrt(3*model.ns);reg=None;cache=None
@@ -538,7 +539,8 @@ def solve(model,z,target,stage,out):
   else:_,pstats,pctx=physical.metric(z)
   log('CART_ITER',stage=stage,iteration=iteration,target=target,stats=stats,damping=damp,
       physical_stats=pstats,seconds=time.monotonic()-START,memory=memory())
-  if max(stats['metric_peak'],pstats['metric_peak'])<cfg['tolerance'] and (not cfg.get('chord_constraint',True) or abs(stats['chord']-target)<cfg['marker_tolerance']):break
+  radius_good=not cfg.get('preserve_radius') or abs(pstats['radius']-cfg['radius_target'])<cfg.get('radius_tolerance',2.e-9)
+  if max(stats['metric_peak'],pstats['metric_peak'])<cfg['tolerance'] and (not cfg.get('chord_constraint',True) or abs(stats['chord']-target)<cfg['marker_tolerance']) and radius_good:break
   focal=bool(cfg.get('focus_soft'));radius=pctx['radius']
   soft=cfg['focus_soft']/(.2*radius) if focal else cfg['curvature_soft']
   active=np.flatnonzero(pctx['kk']>soft)
@@ -583,12 +585,18 @@ def solve(model,z,target,stage,out):
   L=cache['L'];normal=cache['normal']+diag(damp*cache['diag'])
   b=-np.asarray(L.T@rhs).ravel()
   if cfg.get('streamed_normal'):b-=metric_gradient
+  constraint_rows=[];constraint_rhs=[]
   if cfg.get('chord_constraint',True):
-   crow=model.chord_gradient(z)
-   ans=base.solve_normal(normal,np.column_stack([b,crow]),cfg.get('normal_solver','cholmod'))
-   y,v=ans[:,0],ans[:,1];den=float(crow@v)
-   assert np.isfinite(den) and den>0
-   step=y+v*((target-model.chord(z)-crow@y)/den)
+   constraint_rows.append(model.chord_gradient(z));constraint_rhs.append(target-model.chord(z))
+  if cfg.get('preserve_radius'):
+   constraint_rows.append(physical.radius_gradient(z,pctx).toarray()[0])
+   constraint_rhs.append(cfg['radius_target']-pstats['radius'])
+  if constraint_rows:
+   B=np.asarray(constraint_rows)
+   ans=base.solve_normal(normal,np.column_stack([b,B.T]),cfg.get('normal_solver','cholmod'))
+   y,V=ans[:,0],ans[:,1:];schur=B@V
+   assert np.isfinite(schur).all() and np.linalg.eigvalsh(.5*(schur+schur.T)).min()>0
+   step=y+V@np.linalg.solve(schur,np.asarray(constraint_rhs)-B@y)
   else:
    ans=base.solve_normal(normal,b,cfg.get('normal_solver','cholmod'));step=ans
   before=merit(model,z,target,rr,stats,ctx,pctx);success=False
@@ -877,6 +885,9 @@ def main():
  if cfg.get('check_curvature_during_search'):model.physical_check=check
  independent=check.metric(z)[1]
  log('CART_INDEPENDENT_INITIAL',stats=independent)
+ if cfg.get('preserve_radius'):
+  cfg.setdefault('radius_target',independent['radius'])
+  log('CART_RADIUS_TARGET',radius=cfg['radius_target'],tolerance=cfg.get('radius_tolerance',2.e-9))
  reports=[dict(stage=-1,working=init,independent=independent)]
  initial_chord=model.chord(z)
  history=restore_predictor_states(model,cfg) if cfg.get('position_predictor_degree') else []
@@ -902,7 +913,8 @@ def main():
      if good:z=candidate
   z,stats,accepted=solve(model,z,target,stage,out)
   ind=check.metric(z)[1]
-  if cfg.get('position_predictor_degree') and ind['metric_peak']<=cfg['advance_tolerance'] and abs(ind['chord']-target)<=cfg['marker_tolerance'] and check.valid(ind):
+  radius_good=not cfg.get('preserve_radius') or abs(ind['radius']-cfg['radius_target'])<cfg.get('radius_tolerance',2.e-9)
+  if cfg.get('position_predictor_degree') and ind['metric_peak']<=cfg['advance_tolerance'] and abs(ind['chord']-target)<=cfg['marker_tolerance'] and check.valid(ind) and radius_good:
    if abs(model.chord(history[-1])-ind['chord'])<1.e-9:history[-1]=z.copy()
    else:history.append(z.copy())
    history=history[-(int(cfg['position_predictor_degree'])+1):]
@@ -913,7 +925,7 @@ def main():
   log('CART_INDEPENDENT',stage=stage,stats=ind,seconds=time.monotonic()-START)
   if cfg.get('max_seconds') and time.monotonic()-START>=cfg['max_seconds']:
    log('CART_CHUNK_LIMIT',stage=stage,seconds=time.monotonic()-START);break
-  if ind['metric_peak']>cfg['advance_tolerance'] or (cfg.get('chord_constraint',True) and abs(ind['chord']-target)>cfg['marker_tolerance']) or not model.valid(ind):
+  if ind['metric_peak']>cfg['advance_tolerance'] or (cfg.get('chord_constraint',True) and abs(ind['chord']-target)>cfg['marker_tolerance']) or not model.valid(ind) or not radius_good:
    log('CART_STOP',stage=stage,reason='actual metric, chord or physical curvature gate');break
  if cfg.get('report_metric_spectrum'):
   specpath=out/'final-metric-spectrum.json';specpath.write_text(json.dumps(metric_spectrum(check,z),indent=2))
