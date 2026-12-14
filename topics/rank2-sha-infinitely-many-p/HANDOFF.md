@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：622bfda192318b698062535b9381a78b39e4cf1f
+最近读过的提交：f813ae6c5facaeeae9d3ffe5b8fcb24a43c96591
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -39,10 +39,6 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 
 ## 新增数学结论
 
-### R4607：One radial difference removes a true Fermat denominator prime and preserves the native derivative on a positive-density set with multiplier three
-
-对任何旧立方旋转κ_r≠1的真split外素，完整复立方质量先为零，使赋值参数微分中的P′M项精确消失；原未删壳从j=0起即严格 M_{j+3}/M_j=E_{j+3}E_{j+2}，含全部单位根，原两r赋值严格三周期。原异地全深Hecke乘子A_{j+3}−A_j的整像由前两项生成，恰 d_r Z，d_r=gcd(a²−r,ar+1)gcd(r,a³−1)；惰性研究p的损失精确min(v_p(a+1),v_p(r−1))。固定π≡1 mod18、κ_r≠1，CRT加真射线Brun–Titchmarsh和大素二维格尾估计，证明正密度r满足d_r=3。两项真整Bézout积因此全深删除r且原乘子严格3；双单位原积的144幂结构给(K×)^48中唯一立方根，全部异地p>3对数乘子恰1，11有限残数仍1。不同r算子可同时作用，未除根乘子3^{#S}；其他新增外分母的高度仍未控制。[完整证明](results/R4607-one-radial-difference-removes-a-true-fermat-denominator-prime-and-preserves-the-native-derivative-on-a-positive-density-set-with-multiplier-three.md)。
-
 ### R4464：A weight-three Eisenstein derivative on the actual Fermat Rankin product and its arithmetic Fourier coefficients at discriminant minus three
 
 对原定旧向量、传递与迹逐项证明实际权三零特化族 Z=(U²+p)K 的导数在每条真 p-new 特征线上满足 e_G Z′=pℒ_G e_G K，且 v_p(ℒ_G−1)>1/2；不把逐线单位误作整 Hecke 序上的自同构。完整正系数为双 p 单位壳的 b(z)=Σ_{d|z}ε(d)log_p(d²/z)，严格等于判别式−3反线性 CM 自同态的算术素除子负对数加可消的 p-old 项，含 2、3 处堆权与长度。固定除子级数 Y 的同一 p 坐标满足 (U+pV)Y_[p]=−2p(Vf)(W−c_W)，恢复常数后得到对外坐标对数和本 p 坐标的精确投影等式。新 W# 测试与既定各开球仍分别标明；同时证明整个过收敛空间的非零 p-new 投影不能由任何有限傅里叶泛函计算，故未据此套用有限对数独立性或宣布原系数非零。[完整证明](results/R4464-a-weight-three-eisenstein-derivative-on-the-actual-fermat-rankin-product-and-its-arithmetic-fourier-coefficients-at-discriminant-minus-three.md)。
@@ -50,3 +46,7 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 ### R3798：The original weight-three Rankin period against a cyclic reference with an exact single study-prime denominator
 
 在固定真实旧测试 W#=V9(Vq²−q⁻¹Vq)W/(1−q⁻¹) 上构造整的权三循环参考 P；Shahidi 边界线非零及逐处展开保证它在每个真特征线上皆非零。两 Steinberg 根都保留，完整 Petersson 比精确为 p⁻¹ Cq(1−a₃(G)⁻¹)L^(3q)(G×f,2)/L^(3q)(G×w,2)，其中 Cq 固定，3 处因子模 p 为2/3；显式保留 q 球、3 升层、迹、p 的 Iwahori 体积和 Dirichlet 校正。去掉3因子后的实际比属于二次自扭不变代数，清洁时维数2，并同时作用于 P、P* 的两整向量。整循环格虽满秩4，模 p 只有 Θw 一条线，故恰有3个非单位 Smith 因子，尚无指数上界；不能把逐根非零或两维不变代数当成原首层系数的单位性。该局部主块不假设包含完整的全局 Galois 共轭轨道。[完整证明](results/R3798-the-original-weight-three-rankin-period-against-a-cyclic-reference-with-an-exact-single-study-prime-denominator.md)。
+
+### R3802：A fixed-tame integral Hecke transfer to the original Artin block and a stable native moment on each Steinberg root
+
+对原所有固定旧测试逐项构造 eH_s=A_s eH#，A_s 属完整实际整 good Hecke 环：3/q 惯性幂等的连续伪迹给有序单位参数，Jacquet 新向量归一化为非零 Gauss 和乘 Laurent 单项，3 处尾有限、q 处尾的固定 Artin 特化分母为单位，因而不从逐特征线整性冒充整格关系。另在完整真实三次 q 型中，两 Steinberg 根的原乘积于(n,3qp)=1、n<p/3有精确首矩 a_n=a_n(f)/(27(q−1))；其 T_mT_n 阵在Y²<p/3为单位下三角×diag(cJ(d))×转置，J=(ε id²)*(μ id)，故每根有≫√p个饱和真方向及非零中心值。真型的这些方向与有限 Artin 矩插值均不等同指定四维主投影。[完整证明](results/R3802-a-fixed-integral-hecke-transfer-to-the-original-artin-block-and-a-stable-native-moment-on-each-steinberg-root.md)。
