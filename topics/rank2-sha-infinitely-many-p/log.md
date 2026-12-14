@@ -555,3 +555,5 @@
 2026-12-14 11:52:23 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4340。原F19/F37在惰p的完整除点域F=K(E[p])具有唯一p处及全驯群Fp²×。每个非零有限Kummer类的[p]前像给p²次平移扩张，λ/t(Q)为统一元，全部非零平移同一下/上断点1。因此原Sel_p(E/K)精确等于完整ray群Cl_{P²}(F)/p的faithful E[p]等变Hom；Weil扭后是D^p槽U^{p(p+1)−1}。任何三次子域的正整数断点上拉均乘(p²−1)/3，不能给此线，任深三次野ray也不修复。另以projective惯性阶p+1对3及无不变twist段排除裸系数移植；残余ray条件不混同有限非零Sha[p]与usual可除秩。
 
 2026-12-14 11:58:44 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R3658。真实三次域J=K(∛p)的全部标准S₃ pro-p射线系数模恰Zp²/Zp(A₁,A₂)，log_pε=A₁∛p+A₂∛p²；Baker–Brumer给两坐标非零且比值超越。CEGM的BDJ=DDR精确比较、无例外两位tame digits及真三角FL提升，分别把两固定权T_p切向识别成θ、θ²系数读数；故完整global FL切向维数恰1_{p|A_i}，A_i单位即真整Hecke块仅O。两权均有额外本征支才迫ε局部p次幂，并由N(ε−1)与真实类数公式得h≤(1/8+o(1))p。切向存在不冒充automorphic可积，原full-tame高角仍需新的整比较。
+
+2026-12-14 11:59:51 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4143。对同一AI(d^p)的本原有理definite向量，用有限个固定旧torus包的全部有限角色及无穷单项式恢复整个整格；正规化子J给各周期共轭相位，并以Fourier逆控制Hermitian平方的共同content。CST初始局部归一消去各∞L因子，固定代数GM导数的两互补阶j,n−j只需共同n!分母。所有平方同一算术标量的有限赋值上界结合每个embedding的逆Fourier下界，得||F_p^primitive||≤sqrt((p−1)!)exp(O(p))。故R4139的真实外推值和导数house≤p^{p−1}exp(O(p))、全分母exp(O(p))；已去未知本原范数，增长字段和单处估值仍不产生无穷非消。
