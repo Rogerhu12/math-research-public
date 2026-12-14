@@ -2,6 +2,7 @@
 
 [此前工作记录与连续归档索引](notes/2026-12-14-log-from-dynamic-metrics-to-direct-cartesian-positions.md)。
 
+- 2026-12-14 15:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 B。[真中姿固定靶的整时异号分离](results/R940-the-full-physical-motion-has-separated-opposite-spectral-peaks-against-its-actual-middle-metric.md)：12240对格、1738243叶，真峰>118.66706 ppm、同时双号<117.9 ppm，可保中姿和宏/管作严格微降。
 - 2026-12-14 14:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 B。[整帽有限检验的试图误差](results/R940-finitely-many-measured-stresses-control-the-uniform-angular-error-on-the-entire-physical-cap.md)以同重心球面试图的能量过量和球面四阶矩控制真实发展张量，所有检验量均可从显式试图和材料度量实算。
 - 2026-12-14 14:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 B。[整帽有限应力检验](results/R940-finitely-many-measured-stresses-control-the-uniform-angular-error-on-the-entire-physical-cap.md)把真实共形因子的整域一致误差归结到有限实矩及材料二阶上界；仍须实际过门并复核接缝与管。 两阶高频余价和首次局部峰的圆均代价均经独立复核。
 - 2026-12-14 14:00:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。97格只改内时，真实峰对下一步不动，故直接取首末两时有理方向，并开放首末三应变拟合、独验初径。
