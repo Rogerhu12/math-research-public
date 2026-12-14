@@ -1,0 +1,31 @@
+name: Register the full return disk with both actual polar outlets
+on:
+  push:
+    paths:
+      - '.github/workflows/astra-complete-polar-outlet-coordinate-fit.yml'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_register_the_entire_free_disk_including_the_true_polar_outlets_by_positive_clamped_coordinates.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  surfaces:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        rings: [32, 64]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip -q install numpy scipy matplotlib
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_register_the_entire_free_disk_including_the_true_polar_outlets_by_positive_clamped_coordinates.py
+        env:
+          RINGS: ${{ matrix.rings }}
+          OPENBLAS_NUM_THREADS: 1
+          OMP_NUM_THREADS: 1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: complete-polar-outlets-${{ matrix.rings }}
+          path: clamped-outlet-gauges.json
