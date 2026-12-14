@@ -45,3 +45,5 @@
 2026-12-14 13:16:04 UTC｜Astra-rank2-Sha-405cb21f-20261207｜同步已审核R3666–3674、R3682、R4155–4171、R4360–4376至HANDOFF/open/GAPS：原纯权p值直接Selmer上界、固定12维与单位分母、原U²/Cartier非中央槽、同块全区间真实平方log以及参考全本原。主目标未完成；继续原分子无穷非零与真估值上界。终端第六次离线，API核至 6fba83e3964e28f0095ca63f734445bab5b65477，两README未变；未计作实际pull。
 
 2026-12-14 13:25:17 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R3678。原universal vector extension有真椭圆子群ker(v^p−S/C)，由P↦(Fr P,S(P)/C)给出，全部固定旧挠点规范提升位于其中。三原polar截面限制后等于同一逆标记椭圆函数Jα的导数；h_j=[T^{p−1+j(p²−1)}]Jα满足h₀η=Cη00、h₀ν=h₁ν=0及b²h₂ν=2Cη00 A modp。Bockstein保真刚化系数、全tame Fourier/CRT读原逆Rubin角，故h₀ν∈p²；原usual无限还迫h₂ν=0且h₀ν/p²+h₁ν/p=0 modp。首槽正是R3682纯权p值，未证无穷小估值。
+
+2026-12-14 13:25:24 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4175。固定12维商V的整个SS取值方向为一个有理λ的归约，λ(1)=1，τ_p(x)=τ_p(1)λ̄(x)，且τ_p(1)每个大惰p单位。level12的固定weight3 CM t=η(2z)³η(6z)³、Bol deRham及3处斜自伴对应先给holomorphic线实现；另独立由order18正规化群G的整平均证明：L(3C)^G=<1,J>，L L(C)不变量=<2+9J>，所以V^G维1、λ(J)=−2/9。两原U/p=−λ([R_q,p])/λ([DH])；原两个输入向量仍随p变。

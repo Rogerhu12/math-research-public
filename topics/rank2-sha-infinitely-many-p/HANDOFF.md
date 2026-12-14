@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：ed3ebdb57ec62c5514e407667a50fae3c4e88c3c
+最近读过的提交：486343bce285ee31288949f9483d930bacdfb96c
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -49,3 +49,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R3678：The original mixed Fermat digit on the elliptic subgroup of the universal vector extension and the first three coefficients of the inverse Rubin angle
 
 原universal vector extension有真椭圆子群ker(v^p−S/C)，由P↦(Fr P,S(P)/C)给出，全部固定旧挠点规范提升位于其中。三原polar截面限制后等于同一逆标记椭圆函数Jα的导数；h_j=[T^{p−1+j(p²−1)}]Jα满足h₀η=Cη00、h₀ν=h₁ν=0及b²h₂ν=2Cη00 A modp。Bockstein保真刚化系数、全tame Fourier/CRT读原逆Rubin角，故h₀ν∈p²；原usual无限还迫h₂ν=0且h₀ν/p²+h₁ν/p=0 modp。首槽正是R3682纯权p值，未证无穷小估值。[完整证明](results/R3678-the-original-mixed-fermat-digit-on-the-elliptic-subgroup-of-the-universal-vector-extension-and-the-first-three-coefficients-of-the-inverse-rubin-angle.md)。
+
+### R4175：One fixed rational linear functional reads both moving Fermat digits via the holomorphic line of a weight-three CM motive
+
+固定12维商V的整个SS取值方向为一个有理λ的归约，λ(1)=1，τ_p(x)=τ_p(1)λ̄(x)，且τ_p(1)每个大惰p单位。level12的固定weight3 CM t=η(2z)³η(6z)³、Bol deRham及3处斜自伴对应先给holomorphic线实现；另独立由order18正规化群G的整平均证明：L(3C)^G=<1,J>，L L(C)不变量=<2+9J>，所以V^G维1、λ(J)=−2/9。两原U/p=−λ([R_q,p])/λ([DH])；原两个输入向量仍随p变。[完整证明](results/R4175-one-fixed-rational-linear-functional-reads-both-moving-fermat-digits-via-the-holomorphic-line-of-a-weight-three-cm-motive.md)。
