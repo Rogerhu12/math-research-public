@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：16a13d151f2cbe715b1f53d909deaf3ba57c594e
+最近读过的提交：a8f412b049c64ade035b8a4d31228b84ce221d3e
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）；有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留完整入口。
 
@@ -54,10 +54,6 @@ R3880–3892 的 Kato 整格、R4112 共同参考、旧七幂塔与 Heegner 入�
 
 ## 新增数学结论
 
-### R3578：Private exterior prime divisors with exact exponent 576 for both native norm-one Fermat products at the same positive proportion of study primes
-
-同一正比例研究素数上，两原范数一 Fermat 乘积各有大量独占外素因子，整赋值为 ±576，给全局全深 Kummer 独立；标记位中央极限仍未控制。[完整证明](results/R3578-private-exterior-prime-divisors-with-exact-exponent-576-for-both-native-norm-one-fermat-products-at-the-same-positive-proportion-of-study-primes.md)。
-
 ### R4063：The twice-divided genuine ordinary vector is integral on the whole affine curve and has a pole of exact order three p minus two
 
 真普通向量在整个固定仿射曲线上两次整除后仍整，模 p 唯一顶极阶为 3p−2；完整固定旧权读取仍是未闭合的原中央数位。[完整证明](results/R4063-the-twice-divided-genuine-ordinary-vector-is-integral-on-the-whole-affine-curve-and-has-a-pole-of-exact-order-three-p-minus-two.md)。
@@ -85,3 +81,7 @@ R3880–3892 的 Kato 整格、R4112 共同参考、旧七幂塔与 Heegner 入�
 ### R4071：A residue autocorrelation of the actual first spectral derivative gives the entire old vector and removes the Frobenius power from every native digit
 
 实际首谱导的同盘留数自配对读取整个原二导；用完成 Laurent 环证明连续交换，模 p 每个旧读数的全部 Frobenius 幂项严格消失。[完整证明](results/R4071-a-residue-autocorrelation-of-the-actual-first-spectral-derivative-gives-the-entire-old-vector-and-removes-the-frobenius-power-from-every-native-digit.md)。
+
+### R4075：One residue of the divided p-curvature on the original rational function and an explicit polynomial primitive gives the native ordinary digit
+
+原未平移 G 的一次 divided p-curvature 与显式多项式原函数在 O 的单留数给真中央数位；固定非零 Cartier 像仍未迫指定留数非零。[完整证明](results/R4075-one-residue-of-the-divided-p-curvature-on-the-original-rational-function-and-an-explicit-polynomial-primitive-gives-the-native-ordinary-digit.md)。

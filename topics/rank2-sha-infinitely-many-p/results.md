@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4075（One residue of the divided p-curvature on the original rational function and an explicit polynomial primitive gives the native ordinary digit）**。原未平移 G 的一次 divided p-curvature 与显式多项式原函数在 O 的单留数给真中央数位；固定非零 Cartier 像仍未迫指定留数非零。[完整证明](results/R4075-one-residue-of-the-divided-p-curvature-on-the-original-rational-function-and-an-explicit-polynomial-primitive-gives-the-native-ordinary-digit.md)。
+
 - **R4071（A residue autocorrelation of the actual first spectral derivative gives the entire old vector and removes the Frobenius power from every native digit）**。实际首谱导的同盘留数自配对读取整个原二导；用完成 Laurent 环证明连续交换，模 p 每个旧读数的全部 Frobenius 幂项严格消失。[完整证明](results/R4071-a-residue-autocorrelation-of-the-actual-first-spectral-derivative-gives-the-entire-old-vector-and-removes-the-frobenius-power-from-every-native-digit.md)。
 
 - **R4067（The entire original ordinary second derivative is one fixed old functional of a global integral vector with a finite algebraic approximation at every precision）**。整个原二导等于固定旧权对全局整谱向量的真读取，并有逐旧点及全仿射一致的有限正权代数逼近；最高极非零不排除旧权相消。[完整证明](results/R4067-the-entire-original-ordinary-second-derivative-is-one-fixed-old-functional-of-a-global-integral-vector-with-a-finite-algebraic-approximation-at-every-precision.md)。
