@@ -1,8 +1,8 @@
-name: Measure explicit spherical trial maps on the complete calibrated physical cap
+name: Reprice actual spherical cap positions and both jets on two material grids
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_measure_the_true_energy_and_stresses_of_explicit_spherical_trial_maps_on_the_calibrated_physical_caps.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_solve_the_true_radial_and_angular_cap_positions_with_shared_analytic_fields_on_two_material_grids.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        modes: [14, 26]
+        modes: [10, 16]
     runs-on: ubuntu-latest
     timeout-minutes: 300
     env:
@@ -59,6 +59,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_joint_area_null_physical_and_material_corrections_at_every_angular_half_knot.py
             /topics/visible-flex-new-mechanism/scripts/r940_divergence_free_round_tensor_moments_and_real_angular_corrections_on_the_complete_calibrated_caps.py
             /topics/visible-flex-new-mechanism/scripts/r940_measure_the_true_energy_and_stresses_of_explicit_spherical_trial_maps_on_the_calibrated_physical_caps.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_true_radial_and_angular_cap_positions_with_shared_analytic_fields_on_two_material_grids.py
             /topics/visible-flex-new-mechanism/scripts/r940_release_the_complete_waist_except_its_two_axial_marks_on_the_original_142_link_sphere.py
             /topics/visible-flex-new-mechanism/scripts/r940_solve_the_whole_physical_cap_in_a_smooth_normal_frame_at_each_actual_intermediate_time.py
             /topics/visible-flex-new-mechanism/scripts/r940_joint_local_cartesian_splines_on_the_complete_calibrated_cap_and_its_untrained_intermediate_times.py
@@ -184,13 +185,15 @@ jobs:
       - name: Calibrate the true waist and solve all three physical position components
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_measure_the_true_energy_and_stresses_of_explicit_spherical_trial_maps_on_the_calibrated_physical_caps.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_solve_the_true_radial_and_angular_cap_positions_with_shared_analytic_fields_on_two_material_grids.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json ${{ matrix.modes }}
 
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: weak-cap-${{ matrix.modes }}
-          path: weak-cap-${{ matrix.modes }}.json
+          path: |
+            weak-cap-${{ matrix.modes }}.json
+            cap-controls-${{ matrix.modes }}.npz
           retention-days: 14
           if-no-files-found: error
