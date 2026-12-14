@@ -1,8 +1,8 @@
-name: Check all focal budgets on the three high pairs of the 75.4 ppm physical motion
+name: Compare all seventy-one forward and reverse links at the limiting focal witness
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_true_focal_separation_over_the_three_high_pairs_and_their_closed_angular_neighbors.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_enclose_the_three_actual_gram_entries_on_every_link_at_a_near_limiting_focal_point.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -53,7 +53,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_one_coordinate_invariant_metric_center_from_the_full_time_bernstein_inequalities.py
             /topics/visible-flex-new-mechanism/scripts/r940_every_material_and_time_parameter_with_a_new_40_interval_correction_and_wider_position_bounds.py
             /topics/visible-flex-new-mechanism/scripts/r940_calibrate_all_three_true_mirror_lengths_by_a_continuous_family_of_physical_diagonal_maps.py
-            /topics/visible-flex-new-mechanism/scripts/r940_true_focal_separation_over_the_three_high_pairs_and_their_closed_angular_neighbors.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_three_actual_gram_entries_on_every_link_at_a_near_limiting_focal_point.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -305,7 +305,7 @@ jobs:
       - name: Fit one displacement jet and enclose all touched positions and curvatures
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_true_focal_separation_over_the_three_high_pairs_and_their_closed_angular_neighbors.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_enclose_the_three_actual_gram_entries_on_every_link_at_a_near_limiting_focal_point.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           python "$program" "support/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" "support/$parameters" "affine/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" lifted-pressure.npz ${{ matrix.region }}
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
