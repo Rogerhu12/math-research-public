@@ -280,3 +280,25 @@ After 51 accepted steps, the working Codazzi peak is 4.875086283276763e-7; the i
 The actual sampled radius is 1.0334266243423087, curvature 3.826177698928439, local focal product 0.7908147807074879, and four-label diagnostic 0.05677657248429109. The maximum waist correction jet is 4.1716687632087357e-7. The computation ended at its bounded chunk, after 2427.87 seconds, while satisfying the continuation gate. The next state is sought at .031. The geometric and macroscopic completion gaps are unchanged.
 
 State SHA-256 b6044c7f267831d15e7cc1afe6fcde4f50c4469ba8df25d8a88640b4613d3faf; actual positions 28767f7490a6d47a7e113062692a8eaba4ee57aad8128a8b682917af97fdd554; report a69668ee76be702adce6591b716b07948a7f08f6f33bcd1b7769a8797f4d3c8d; archive 16744390545 SHA-256 bad9951a9d5038400db0a4894c4b1416a9c76ec82b9ec29b22ce3881ac38f38e. Peak memory 13372 MiB.
+
+## An actual two-meridian chord replaces the waist coefficient as a continuation load
+
+**Exact implementation formulas and numerical evidence for their evaluation.** This specializes the existing [marked-path adjoint](../results/R935-fixed-metric-Gauss-calibration-and-a-finite-right-inverse-for-weak-Codazzi-moments.md) to the present complete sphere; it is not a new abstract development theorem. On either mirror meridian, measure the reference radial variable $t$ from the north pole. Put $s=e^h$ and let $n_j$ be its actual longitudinal shape entry. The planar Cartesian frame satisfies
+$$
+ \psi_j'=s n_j,\qquad R_j'=s\cos\psi_j,\qquad Z_j'=s\sin\psi_j,
+ \qquad(\psi_j,R_j,Z_j)(0)=0 .
+$$
+At the fixed material station $x_*=.69$ let $t_*=L-x_*$ and $Q_j(t)=Z_j(t_*)-Z_j(t)$. Direct differentiation and reversal of the integration order give
+$$
+ \delta R_j(t_*)=\int_0^{t_*}
+ s\{\cos\psi_j-n_jQ_j\}\delta h-sQ_j\,\delta n_j\,dt .
+$$
+The new row includes the exact moving-background derivative, the independent polar parameter, all nine interior metric profiles, and the derivative of the canonical linear correction through the now-free waist amplitude. It therefore differentiates the actual meridian position, rather than an entry of the formal shape matrix.
+
+The station is outside the explicit waist correction collar. Half-turn symmetry gives actual opposite-point chords $2|R_0|$ and $2|R_1|$. Under a quarter material phase the first pair maps to the second, so every rigid registration has maximum error at least $\big||R_0|-|R_1|\big|$. The two current radii are positive. Thus their signed difference, with its chosen sign retained on the continuation, is a valid material-displacement lower-bound load for the associated static material phase. Pure phase still has zero image change.
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/bde3be98c7540d88ecb8660cc82dfa18ca13589d/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/bde3be98c7540d88ecb8660cc82dfa18ca13589d/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49275569370 evaluates radii 0.610593662622244 and 0.5399941330615368, giving the true half-chord difference **0.07059952956070725** at amplitude 0.04. The complete-state directional derivative is 0.6404266065644543, with centered finite-difference discrepancy 3.2758088963635856e-7; the metric-only direction gives 0.10004109687456404, with discrepancy 6.419730916307209e-8. These are numerical checks, not interval derivative certificates. The new continuation tightens this scalar ODE and quadrature, additionally compares the two radii with the independent full Cartesian frame, then imposes increasing actual chord targets while freeing the old waist coefficient.
+
+The first run is a diagnostic only and does not produce a larger sphere. The continuation keeps the curvature gate and records full position recovery at every saved stage. Its exploratory GC gate is explicitly looser than the required final metric tolerance; no such exploratory stage is counted as a completed solution.
+
+Report SHA-256 95c55a63fd86434debe42f323507cd07a9327510c143a6e07a4b29caf1a98bfb; archive 16744857382 SHA-256 2747dcf684bd3394c5843e4bc90ed6732b1904a0b6202942156fbc3773f2d969. Native time 124.73 seconds, memory 9090 MiB.
