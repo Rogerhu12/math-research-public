@@ -1,16 +1,18 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：3820b7f2a8994353949117c74ff57eab4a030c34
+最近读过的提交：4b692cd650c60a4331ced86c476f6f4d9829a1fd
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
 ## 当前直接入口
 
+R3317、3321 对每个良素导子都取 $M_q$ 为 $q-1$ 去固定坏集，$J_q=M_q/\gcd(M_q,H_q)$。[惰性导子律](notes/2026-12-13-an-exact-law-for-the-untrimmed-tame-symbol-at-inert-conductors-and-an-identity-between-its-densities-and-those-at-fully-split-conductors.md) $\Pr(p^k\mid J_q)=(1+p^{-2})(1-p^{-5})^{-1}p^{-t_p-k}$，$t_p$ 为整个通常长度。已知 $J_q/\mathrm{rad}(J_q)$ 极限分布的支撑由且仅由有限主部素数生成。须证明该支撑不能有限生成。R3776、3780 表明，拟统一 $c_p$ 的定标一动机须包含原有理点的两个方向；有限列 Steinberg 辅助商及环类域上的除点均不能代替。
+
 R3301、3305、3309、3313 的[固定半阿贝尔行列式](notes/2026-12-13-the-complete-prime-conductor-second-symbol-is-one-fixed-semiabelian-frobenius-determinant-times-the-same-local-scalar-without-any-reduction-group-exclusions.md)直接以原曲线计算：任意良素数 $q$，每个大素数幂 $p^a\mid q-1$，原二阶模符号整数 $H_q(g)=\sum_j\binom j2 F(g^j/q)$ 满足
-$
+$$
               H_q(g)=c_p\,\mathcal D_{q,p^a}(g)\bmod p^a,\qquad
               v_p(c_p)=\ell\Sha(E/\mathbf Q)[p^\infty].
-$
+$$
 用同一固定 1-动机 $[\mathbf Z^2\to G]$ 的 Frobenius 减一取四阶行列式；$c_p$ 对所有 $q$ 及所有深度相同。须证 $c_p$ 在无穷多个 $p$ 上非零，或给出非零有理数统一这些局部标量。全分裂时行列式为两点 Weil 对数平方。R3305 只用约化第一不变因子和原整数的均值级数恰在成功素数平方有留数 $-1$ 的极点；须证明非有理性。R3310、3314、3318 的真实 CM 最小值判据检测更强的 $\Sha[p]=0$。
 
 R3293、3297 给[两行等差素数](notes/2026-12-13-two-parallel-progressions-of-split-primes-give-arbitrary-scalar-multiples-of-the-full-integral-idempotent-and-the-true-winding-ideal.md)。一次选任意有限多个分裂研究素数，在每行三百二十四项的等长区段内对 $\langle T_nW,Y^\circ\rangle$ 交错求和，再把两行相加。指定交错算子为原幂等元的任意倍数时，区段值逐个独立跑遍 $p^{\ell\Sha[p^{a_p}]}\mathbf Z/p^{2a_p}$。仍须无穷多处至少有两个值。
@@ -35,21 +37,9 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 
 更早的原角、389a1、整 Brandt 表、Heegner 阶、Poitou–Tate 和类群路线见问题页及索引。只在公开仓库 Actions 计算。
 
-终端离线期间通过集成继续同步。
+终端已恢复，离线期间通过集成继续同步。
 
 ## 新增数学结论
-
-### R3320：The full local division of the original Stickelberger point and the exact denominator digits left by the primitive torsion norm
-
-原整点在研究位局部全可除，在全域的可除性仍是真问题。原始扭点范数给余下的精确分母位。[完整证明](results/R3320-the-full-local-division-of-the-original-stickelberger-point-and-the-exact-denominator-digits-left-by-the-primitive-torsion-norm.md)。
-
-### R3321：All partially singular split conductors and the exact rational distribution of the unrestricted second modular symbol
-
-分裂辅助素数上不删 $q-1$ 的任何保留部分，求得二阶符号阶的精确有理分布。部分奇异时四阶行列式化为两独立随机阵与一条 Cartan 坐标组成的对称阵，对二元型分裂及各向异性两类分别算出全部深度。与惰性导子律一道覆盖所有良素导子。[完整证明](results/R3321-all-partially-singular-split-conductors-and-the-exact-rational-distribution-of-the-unrestricted-second-modular-symbol.md)。
-
-### R3322：The integral functional equation on the two-sided primitive ray quotient, its full reciprocal coefficient rectangle and the one-sided origins of the pure jets
-
-完整双满射线商有整的互反函数方程，模 p 整个系数矩形逐项互反。完全分裂处两条主方向二次项互为负，纯轴由另一端的 Euler 因子及单侧原值给出。[完整证明](results/R3322-the-integral-functional-equation-on-the-two-sided-primitive-ray-quotient-its-full-reciprocal-coefficient-rectangle-and-the-one-sided-origins-of-the-pure-jets.md)。
 
 ### R3323：Two independent Arakelov torsion classes from the original rational basis and the exact order of the original graph in the Arakelov class group
 
