@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：0a74e3f01942858b73ddf7127778a57e381ce88a
+最近读过的提交：481a5f42522e40f6f8d080a4ad0d767c659446b8
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -34,10 +34,10 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 ## 新增数学结论
 
-### R3718：A single fixed proper modular parametrization traces the true inert Fermat differential to its original Rubin derivative
-
-反射族 ∇^sG_C(−s)^[p] 与 G_C(s) 同权；Coleman Bol 在稠密正整 s 特化为真过收敛，GPRJ Prop5.4 的共同严格邻域和垂直坐标恒等原理把全族降到 Fil₀。因此原 K_C=(2G′−logΘF)/L_C 是真过收敛权一，原 H_q,p 是真权二 cusp differential α。Coleman 的 U=pF⁻¹ 与 R3714 的全部 slope<1 恒等式逐个杀掉 SS 留数，α唯一来自固定 proper X₀(N) 的 H¹；其余可能分量仅 F-unit-root。固定 Φ=qπ₁−a_qπ_q+π_q² 的拉回 Φ*ω₀=q c_M f₀^[3q]dQ/Q；目标 E₀ 在惰性 p 的 Frobenius 全 slope½，故 Φ_*[α]=−degΦ/(q c_M)·288logγ/(pδ)B′_q[ω₀]，前系数对所有大p为单位。固定 tame Hecke 多项式在 proper H¹ 投到 f₀ 旧块后，B′_q=0 当且仅当该真实全 differential 有一个全局 dagger 原函数。所有映射及第二类杯积测试固定于 p 之前；未把 dagger 原函数称为代数函数，也未由有限固定系数对数冒推非零。[完整证明](results/R3718-a-single-fixed-proper-modular-parametrization-traces-the-true-inert-fermat-differential-to-its-original-rubin-derivative.md)。
-
 ### R3722：A limit of two trace-free diagonal Abel–Jacobi values at balanced weights gives the original inert Fermat regulator
 
 对每个惰性研究p及正权 s=(p−1)p^j，构造同一真实共同 tame N 上 BSV2020 式(4)的整 étale 对角类 κ_{N,(0,s−1,s−1)}，经原旧测试和指定 f₀ 非临界根 α 得 Z_et；明确定义 Z=−N^{1−s}Z_et。匹配的两个普通分支 h=g⊗varpi⁻¹ 与负 Bol 正规化给解析周期 A_e(s)，原全部指标谱估计把两半权正规化移到单输入；平均 A′(0)=−L_Clogγ·B′/p，两 A_e(0) 均因原秩二中央因子零而为零。直接用允许实际N含27的BSV ThA（不套Huang平方自由层）保留四Euler、(s−1)!及N^{s−1}；p^s Euler商趋 K_α=(β/p)(1−β/p)²/[2(1+1/p)]≠0。故平均 Z/(p^s s!)趋 L_Clogγ·B′/(pK_α)，未缩放真log的极限再乘−1/N。Fil^{2s}使这项实际测试只读rank6 adjoint；原类整不保证变权投影分母有界。B′=0时真分子至少多 j−O_p(1) 位，仍须排除额外消失。[完整证明](results/R3722-a-limit-of-two-trace-free-diagonal-abel-jacobi-values-at-balanced-weights-gives-the-original-inert-fermat-regulator.md)。
+
+### R3726：The primitive cubic exchange at the old prime identifies the two actual adjoint diagonal periods on the entire original oldspace
+
+原两普通分支满足真primitive twists g₋=g₊⊗ε_K=h₊⊗C_Q、h₋=h₊⊗ε_K=g₊⊗C_Q⁻¹，包括旧3和q的最小新向量Euler系数。规范化q根a(s)b(s)=1；两独立权源D_e(s,t)逐原指数满足 (U_q−a(s)/a(t))D₊(s,t)=(U_q−a(t)/a(s))D₋(t,s)。在对角s=t差为U_q=1；原f₀完整q-old空间非零根满足X²−a_qX+q，1处值#E₀(F_q)>0，其余仅nilpotent零块，故排掉该差。最后才做q-depletion，得到两真周期germ全盘相等；全部BSV Euler、阶乘、N因子亦相同，两个真实Z_et逐正权相等，单取任一个/p^s s!即R3722原B′的精确非零倍数极限。两变量交换矩阵给首导交换；其他非临界差分量只能来自q指数1、U_q=+1的Steinberg系。此处只识别数值评价，尚未识别全局未投影类，且原共同值非零仍未证。[完整证明](results/R3726-the-primitive-cubic-exchange-at-the-old-prime-identifies-the-two-actual-adjoint-diagonal-periods-on-the-entire-original-oldspace.md)。
