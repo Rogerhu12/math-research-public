@@ -304,3 +304,5 @@
 - 2026-12-14 12:52:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 第九输入改用实际位置 Fourier 场，腰部 C2 胶合与极点正则逐系数满足，直接最小化三项实际 Gram。保留已存 .04 三维位置及两阶径向导数作初值，先核实际 Jacobian 与独立网格，再按真对跖弦作线性约束续解；不把辅助 GC 小残差当实际误差。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_fields_on_the_ninth_alternating_waist_sphere.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 12:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [联动角向和径向的一至三次实位移](scripts/r940_free_angular_meridian_products_and_endpoint_motion_at_the_seven_change_pressure.py)。在原111簇放开端点真实位移，独验初径额外代价，自适应采样0…3与44…46时间层，整真实运动逐段复核。
+
+- 2026-12-14 12:53:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。九真姿改用每姿实法线取样的C²样条方向场、全径全角单标量及双材图，复验姿差焦界。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
