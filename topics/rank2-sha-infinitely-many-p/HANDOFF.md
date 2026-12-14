@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：77c8d37076995b7e662b8f022ebc3be1a8e5a89e
+最近读过的提交：f542ce9b26ec80e8107fe510404ce2a0ef2d9401
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -61,3 +61,7 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 ### R3979：Three distinct division values on a fixed two-isogenous model and the exact old-pole error after comparing the original central kernels
 
 固定二同源模型的三个除法值确实互异，深度由固定旧单位的费马商给出；完整差商误差与旧极合流和精确，固定差商极限不添原非零。[完整证明](results/R3979-three-distinct-division-values-on-a-fixed-two-isogenous-model-and-the-exact-old-pole-error-after-comparing-the-original-central-kernels.md)。
+
+### R4152：A three-term Cayley equation on the actual quaternionic edge measures and its nonhorizontal Cartan average
+
+真正四元边测度满足含原项的三项 Cayley 方程；全部非水平极盘与删盘保留，旋转旧投影不等于原野一导。[完整证明](results/R4152-a-three-term-cayley-equation-on-the-actual-quaternionic-edge-measures-and-the-complete-nonhorizontal-cartankernel.md)。

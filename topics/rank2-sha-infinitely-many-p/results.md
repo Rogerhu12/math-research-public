@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4152（A three-term Cayley equation on the actual quaternionic edge measures and its nonhorizontal Cartan average）**。真正四元边测度满足含原项的三项 Cayley 方程；全部非水平极盘与删盘保留，旋转旧投影不等于原野一导。[完整证明](results/R4152-a-three-term-cayley-equation-on-the-actual-quaternionic-edge-measures-and-the-complete-nonhorizontal-cartankernel.md)。
+
 - **R3979（Three distinct division values on a fixed two-isogenous model and the exact old-pole error after comparing the original central kernels）**。固定二同源模型的三个除法值确实互异，深度由固定旧单位的费马商给出；完整差商误差与旧极合流和精确，固定差商极限不添原非零。[完整证明](results/R3979-three-distinct-division-values-on-a-fixed-two-isogenous-model-and-the-exact-old-pole-error-after-comparing-the-original-central-kernels.md)。
 
 - **R3975（One fixed étale double cover and the exact common division polynomial of the three original four-digit Hermite kernels）**。固定 étale 二同源覆盖给原四位 Hermite 核的真正代数权；原六角曲线的三个二挠核共用完全相同除法多项式标量。[完整证明](results/R3975-one-fixed-etale-double-cover-and-the-exact-common-division-polynomial-of-the-three-original-four-digit-hermite-kernels.md)。
