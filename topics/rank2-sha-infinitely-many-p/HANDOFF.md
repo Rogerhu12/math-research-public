@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：4e24f8d9733273a987cf87c852b6e803b0779099
+最近读过的提交：a769014bb7d163dfff2cdb7a01d3f917d6fe5a78
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -34,10 +34,6 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 ## 新增数学结论
 
-### R4420：The same six global Fermat products detect the original derivative at every large split or inert prime
-
-同一固定六个全局范数一乘积以 P(Z)=(1−Z)(1−Z³)² 在所有充分大分裂、惰性素数读原 ordinary/signed 导数：某层 V_q(p,t)^(p−(−3/p)) 非1模p^(2t−12) 当且仅当相应原导数非零。分裂处逐壳剥离两轴并保完整旧3色，α^(−j)F_j 收敛到非零常数乘原 m；G(B)F_(2t) 余项 p^(2t−12)，G(α⁻¹)≠0。Katz 两因子在同一标记完备处的周期/Euler及严格-松弛普通主猜想给整个通常 Selmer 的基域控制，秩2的MW用尽，故相应导数非零蕴含整个通常 Sha[p∞] 有限；惰性处用原已证全深signed等式。另由 p=11 原真首位与S单位方程定量界证明 R4531 固定全局函数首X项出现 ≫log X 个实际新分裂外分母素数，故不能将该输入当全大p整数。尚无无限多个研究p的非零证明。[完整证明](results/R4420-the-same-six-global-fermat-products-detect-the-original-derivative-at-every-large-split-or-inert-prime.md)。
-
 ### R4543：Half-loss for a fixed second-kind Fermat primitive and rational residue approximants to the entire original inert derivative
 
 在固定 X₀(N)→X₀(27)=E₀:y²=x³−432 的真退化和上，把原双p删角对数用权2+2(p²−1)p^(k−1)真谐CM差替换，除E_(p−1)的2(p+1)p^(k−1)次幂得Q有理微分α_k。固定ξ=xω的原函数 I=−u⁻¹+Σ C^j(1/3)_j/(j!(6j−1))u^(6j−1) 的分母损失≤ceil(v_p(6j−1)/2)，平移后仍半对数损失。全部SS锚定留数和加固定cusps项L_k∈Q，严格收敛到 288degΦ/(q c_M)·logγ/(p²δ²)B′，误差≥floor((k−1)/2)；用Laurent逐项统一尾界证明而非假定共同严格邻域。首位pL₁只需Cartier后的两个局部jets，并由真特征p有理F_p满足dF_p=ω移至固定cusps。每个非零原导数最终可检测，仍未证明跨p非零。[完整证明](results/R4543-half-loss-for-a-fixed-second-kind-fermat-primitive-and-rational-residue-approximants-to-the-entire-original-inert-derivative.md)。
@@ -45,3 +41,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R3730：The primitive cubic exchange holds for the global étale diagonal classes on the original spherical packet
 
 将R3726数值交换提升到真实BSV全局étale类：原q新向量的Kirillov分解给Δ(v_j)=q⁻¹Δ(v_(j−1))，球面树给(q+1−a_q(f₀))Δ(v₀)=0，故整个q光滑旧空间的对角coinvariant相等。共同tame层按源对角次数归一，isogeny determinant与unitary权补偿相消；两Artin twist的几何连通分量字符在对角逐分量相消，偶s的Clebsch和两个H¹交换符号总为正。故两branch在交换后的原Galois张量中全局类相等，不借局部化或AJ单射。标量直和分量是V_p(E₀)(1)相应BK条件，由f₀的正Mellin积分与Kato秩零真消，留下六维adjoint类。仍无趋权1的整分母上界或原导数非零。[完整证明](results/R3730-the-primitive-cubic-exchange-holds-for-the-global-etale-diagonal-classes-on-the-original-spherical-packet.md)。
+
+### R4424：The positive rational Fermat products read the oriented ordinary derivative at split primes and the signed inert digit through the same filter
+
+同一固定正有理B_q序列经Q(Z)=(1−Z)^4(1+Z)(1−Z³)八次滤波，在大分裂p为p单位且α^(−j)log C收敛到−144 Lκ(α⁻¹)(1−α⁻²)(1−α⁻¹)²logγ/(1−π/α)·原ordinary导数m；惰性p在固定j=8首位Q_p(C)=−144U/p=144(logγ/p)B′。完整旧3/q色和两轴剥离给精确全局卷积；两错误方向的CM投影由原低中心L值为零全灭，Hida(C1)(C2)在特征0小权盘分出唯一α支，用(U²−1)²消掉另两p-new符号的一阶变动，连原导数。无须把α模p与±1分开。保持实对数O_q((j+1)p^(j/2)log(2p^j))界，未冒称分子分母高度界或无限p非零。[完整证明](results/R4424-the-positive-rational-fermat-products-read-the-oriented-ordinary-derivative-at-split-primes-and-the-signed-inert-digit-through-the-same-filter.md)。
