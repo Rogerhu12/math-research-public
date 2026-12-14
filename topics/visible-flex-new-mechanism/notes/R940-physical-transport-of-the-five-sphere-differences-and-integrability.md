@@ -29,3 +29,23 @@ Here the anchor subscript $i$ on $X_i$ stands for the old position of that label
 | 55 to 71 | 4782.64 | 50488.86 | 12697.95 | 11446.61 | 2.0410 |
 
 The focal factor uses $.298654$. The worst derivative discrepancies between recovered and virtual fields for $\ell=.014$ are $.01582$ and $.01362$. Both the virtual error and the integrability cost are substantial. These samples give no tube or common-metric certificate for the interpolated positions.
+
+
+## Exact anchor metric as a virtual field
+
+[Run 49226089560](https://github.com/Rogerhu12/math-research-public/actions/runs/49226089560), job 151438744495, [script](https://github.com/Rogerhu12/math-research-public/blob/4d794509a0577e264d6c3cbf7d912ee223ac9fa8/topics/visible-flex-new-mechanism/scripts/r940_an_exact_virtual_metric_and_a_physical_recovery_of_the_sixteen_level_interpolation.py), arguments 25 75 87 110 126 139. The same ten geometry archives were verified. SHA-256 of the ordered coefficients 193925c36aed5b5ac0b066753535fcc43626e4fed072b9efcdfce863e8282b7d.
+
+Orthonormalize the two columns of $U$ wherever they have rank two. Multiply that frame by the upper triangular positive diagonal factor whose Gram is $\sum_i w_i Y_i^*e$. The resulting virtual field has exactly this last Gram. Each of the five actual anchor metrics is within one ppm of the same comparison metric by the prior certificate. So is their convex combination. This gives a prescription for a pointwise field, with no assertion of integrability. For the numerical table we still measure everything against the actual $Y_{18}$, so the virtual numbers need not be below one.
+
+Recover a true position as above with $\ell=.014$, fitting at 176 angular intervals per quadrant and two radial offsets. On each selected pose improve the actual Cartesian coefficients through up to five successive linearizations of strain and focal inequalities and a line search on the actual fields. Check at 480 angular intervals and four radial offsets. The latter independent step does not enforce continuity in time. At link 55 the anchor itself is included to measure drift under this optimization.
+
+| Link | Virtual ppm | First physical recovery ppm | Last physical ppm | Last focal product |
+|---:|---:|---:|---:|---:|
+| 12.5 | 1.860 | 9222.54 | 1298.65 | 1.02777 |
+| 37.5 | 1.819 | 26171.98 | 22199.93 | 1.19480 |
+| 43.5 | 1.819 | 26724.31 | 24528.65 | 1.21429 |
+| 55 | 1.884 | 1.885 | 4.408 | .99579 |
+| 63 | .921 | 9402.72 | 4024.05 | 1.02437 |
+| 69.5 | .194 | 3799.22 | 826.83 | 1.02740 |
+
+The correction at link 55 reduced RMS but spoiled the peak. It should be discarded at that anchor. Every final peak in this table occurs on $v=.12645$. The next trial tests the radial resolution there against the actual sixteen-level knots.

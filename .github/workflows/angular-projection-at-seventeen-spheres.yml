@@ -1,8 +1,8 @@
-name: Reconstruct physical positions at an exact virtual anchor metric
+name: Increase the material resolution at the true sixteen-level sites
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_an_exact_virtual_metric_and_a_physical_recovery_of_the_sixteen_level_interpolation.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_material_resolution_of_the_actual_five_anchor_recovery_near_the_compressed_parallel.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -38,7 +38,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_common_angular_speed_on_the_hundred_and_forty_two_real_pieces.py
             /topics/visible-flex-new-mechanism/scripts/r940_exact_quadratic_updates_for_the_fixed_middle_of_the_actual_motion.py
             /topics/visible-flex-new-mechanism/scripts/r940_transport_the_true_sixteen_level_pose_changes_across_the_original_continuous_motion.py
-            /topics/visible-flex-new-mechanism/scripts/r940_an_exact_virtual_metric_and_a_physical_recovery_of_the_sixteen_level_interpolation.py
+            /topics/visible-flex-new-mechanism/scripts/r940_material_resolution_of_the_actual_five_anchor_recovery_near_the_compressed_parallel.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -152,6 +152,6 @@ jobs:
       - name: Project frames and optimize the actual derivatives and curvatures
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_an_exact_virtual_metric_and_a_physical_recovery_of_the_sixteen_level_interpolation.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_material_resolution_of_the_actual_five_anchor_recovery_near_the_compressed_parallel.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python "$program" "cubic/$parameters" "affine/$parameters" "five/$parameters" 25 75 87 110 126 139
+          python "$program" "cubic/$parameters" "affine/$parameters" "five/$parameters" 25 75 87 126 139

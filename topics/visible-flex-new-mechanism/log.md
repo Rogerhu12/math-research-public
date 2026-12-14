@@ -326,3 +326,5 @@
 
 - 2026-12-14 06:22:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [任意共同靶下两姿导数必改](results/R940-moving-the-derivative-center-is-necessary-even-with-a-free-metric-on-two-original-physical-poses.md)。原0与37.5两姿导数改≤.00036则任意共靶误>7.1235 ppm，无对称限制。1 ppm必改>.0007777。签距拼接允许非可积中心，需移>.0004605。 续新中心。
 - 2026-12-14 06:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 C。改 .github/workflows/physical-parallels-on-the-three-mirror-sphere.yml，用第11组严格等距正反姿共同靶，比较整四重对称中间球与焦率限制的可行性。
+
+- 2026-12-14 06:23:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。登记 49226089560 虚拟度量与真实回归，在 .github/workflows/angular-projection-at-seventeen-spheres.yml 加入真16层径向结并检局部速度。
