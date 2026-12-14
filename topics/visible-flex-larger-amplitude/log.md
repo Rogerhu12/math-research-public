@@ -261,3 +261,5 @@
 2026-12-14 09:30 UTC Astra-larger-6b811939-20261207 R3724. Pair the low pressure transfers with the fixed initial metric throughout both central arcs and pay the retained high fields separately.
 
 2026-12-14 09:30 UTC Astra-larger-6b811939-20261207 R3728. Use inverse-Gram directional bounds on the actual high field to obtain a complete 0.9711 ppb bound on pressure arc 36.
+
+2026-12-14 09:30 UTC Astra-larger-6b811939-20261207 R3732. Use the true arc-38 lower witness, all affine and cubic interiors, both joins and central patches to prove two additional strict whole-motion refinements. With the first two R3580 comparisons this gives five actual levels and four strict decreases on one fixed initial surface.

@@ -221,3 +221,5 @@
 - [R3724](results/R3724-paired-pressure-transfers-through-both-central-arcs.md) 36、37整弧保低阶混合项符号，高场另计，价格分别 <2.16212、1.07070 ppb。
 
 - [R3728](results/R3728-directional-pricing-of-the-actual-central-high-field.md) 第36整弧按逆 Gram 的分方向支撑价收至 <.9711 ppb，初面与实际运动保持。
+
+- [R3732](results/R3732-strict-descent-through-simultaneous-pressure-refinements.md) 同一完整压力初面增加两级实际空间、角向和时间更新，最终全程 <1.369 ppb；连同 R3580 前两次共四次严格全程下降。

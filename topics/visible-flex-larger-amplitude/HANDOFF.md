@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: f209195314fb1314ac55c382e124a0b6abcad4d8
+Latest README comparison: 9f918397406e06d7500a7ac52b1c9895ca675088
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -16,7 +16,7 @@ Latest README comparison: f209195314fb1314ac55c382e124a0b6abcad4d8
 [上版、其他列与旧预算及交接链](https://github.com/Rogerhu12/math-research-public/blob/bc018434f5b9725ce13b19d74495372c620566fa/topics/visible-flex-larger-amplitude/HANDOFF.md) 全部保留。
 
 - R3851、R3895、R3903 控制两特征波能量和精确胞元；R3887 保指定零波幅钟，R3951、R3995 在新共同初相位上给 C² 实现与全局几何充分检验。全域假设尚需逐项满足。
-- R3524 固定完整压力初面，R3576/R3608 完整压力运动 <311 ppb，已去末冻结返程，接 R3580 前两级保持两次全程真降。另固定 1/128 初面仍有四次真降至 <.468446。继续实际混合 Gram 的全时间包围。
+- R3524 完整压力初面：R3732 合全24弧、两接缝与中央两级不同物理网格，五级共四次严格全程下降，最终 <1.369 ppb。保同一材料、初面、度量与时间范围；继续全程降至 .01。另固定 1/128 初面有四次真降至 <.468446。
 
 [R3552](results/R3552-twenty-three-cubic-updates-on-the-full-pressure-motion.md) 同一完整压力初面在二十三弧加入实际三次位移，逐项保嵌入、reach、位移及所有冻结接缝。
 
@@ -53,3 +53,5 @@ Latest README comparison: f209195314fb1314ac55c382e124a0b6abcad4d8
 [R3724](results/R3724-paired-pressure-transfers-through-both-central-arcs.md) 36、37整弧保低阶混合项符号，高场另计，价格分别 <2.16212、1.07070 ppb。
 
 [R3728](results/R3728-directional-pricing-of-the-actual-central-high-field.md) 第36整弧按逆 Gram 的分方向支撑价收至 <.9711 ppb，初面与实际运动保持。
+
+[R3732](results/R3732-strict-descent-through-simultaneous-pressure-refinements.md) 同一完整压力初面增加两级实际空间、角向和时间更新，最终全程 <1.369 ppb；连同 R3580 前两次共四次严格全程下降。
