@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [十六真四次段的全初径及第三轴](results/R940-the-true-initial-diameter-and-the-third-axis-on-all-sixteen-physical-quartic-pieces.md)。全初径<2.9868，末段1/1024材>.30012268D。嵌入时全链像全等当且仅当半程无符号参数相同，含中央姿。度量与全管尚缺。
 - [十六段实际轴距与半程换像](results/R940-the-two-actual-intercepts-separate-every-positive-time-on-the-sixteen-piece-quartic-chain.md)。换共端后每段两速反号且均离零；任意两个不同半程正参数的嵌入像不全等，末段去心1/1024上材>.89640645兼像正。管及度量仍待。
 - [目标79物的全时一标](results/R940-a-free-common-tensor-on-the-entire-79-target-motion-and-two-enclosed-physical-prices.md)。0与44.8同向价迫任意共同度量误>84.24559582 ppm。该标一张指定张量全时<85 ppm。
 - [有限时间控制的唯一共同度量](results/R940-a-coordinate-independent-common-metric-from-finitely-many-time-Bernstein-inequalities.md)。逐点严格可行等价统一有限时间细分可行。每点三个变量的对数行列式中心定义一张固定位形的C¹靶。
