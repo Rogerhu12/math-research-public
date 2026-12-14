@@ -343,3 +343,5 @@
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3948. Derive a uniform material pullback error including the initial graph derivative square and re-estimate the normal graph curvature directly at the enlarged height bound. Each proposed movie still needs its own complete proxy and geometry verification.
 
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3924. 六段新物理pullback全时几何闭合；小代理价分支实价差<.00018，端点与初面严格不变。
+
+2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R4187. Insert actual C2 joining segments between the smoothed direct displacement and the smoothed normal graph pullback at the two central endpoints. Shared fields alone do not identify the maps; the explicit bridges pay their variance and geometric cost.
