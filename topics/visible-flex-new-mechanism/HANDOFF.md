@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：cc5f73475dfecbef1d39b15e0114c5e70af4a9bc。
+最近已读公开根与本题 README 的提交：61becf6e2eb2eae4cfdbc527c416689371b2e677。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -52,4 +52,4 @@
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
-[第二真返封成长臂环带](results/R940-an-exact-inner-return-closes-the-two-long-arms-to-an-annulus-with-both-rolling-signs.md) 重设5.80内口，两完整套筒自5.90起与内外真鞍成共同g环带。全时双号>2，D₀<9.9304、材>3.052、像>.487。闭球缺两盘。
+[双返环的真闭球初窗](results/R940-the-two-return-annulus-has-a-closed-sphere-carrier-with-a-thick-initial-window.md) 全时C²闭球保同g双返硬环，初D₀<9.9304、末材>3.052像>.487；非零初角窗全管>1、恒A/M/V。两自由盘共同g与后时管续解。
