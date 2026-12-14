@@ -373,3 +373,5 @@
 - [R3517](results/R3517-reduced-degree-sampling-for-a-bernstein-polynomial.md) Bernstein 控制给出降次数余弦采样界；32 次时间 Gram 可用 22 次主体加显式尾项，同一映射不增物理层。
 
 - [R3433](results/R3433-a-displacement-supported-on-the-shoulder-of-piece-9.md) 第9肩部新实际位移场全空间时间<.875010 ppb，直接材料见证>.84454274316318，完整几何和旧准确弧保留。
+
+- [R3473](results/R3473-a-simultaneous-true-descent-from-the-radial-mixture.md) 把R3433第9场与R3453中央场合到固定R2698初面，真实全程.87716866354732<P<.886751；相对R3397各正步严格降>.00128s。
