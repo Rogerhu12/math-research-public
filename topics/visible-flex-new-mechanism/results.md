@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [十六整段仅余焦门即可保管](results/R940-only-the-principal-curvature-test-remains-for-the-tube-of-the-sixteen-embedded-quartics.md)。八个正则柱坐标量各容.003变化，整球圆柱支撑比>.396，足用于R=.298699。尚未验证全域主率。
 - [十六整段全时嵌入](results/R940-the-sixteen-whole-quartic-pieces-form-an-embedded-motion-with-a-uniform-first-derivative-margin.md)。全域八个圆柱坐标量各容.010误差，原运动全时C²嵌入，末侧去心1/1024同刻材>.30012268D且像正。缺足量管和共同靶。
 - [各姿任意仿射改形及同一度量的联合应力](results/R940-simultaneous-ambient-affine-fits-and-common-metric-stresses-on-the-closed-motion.md)。三镜m姿最优误差由≤3m项混合决定。四十区间实物九姿任意仿射后仍>74.93 ppm，1 ppm须另改导数>36.965 ppm。
 - [同系数双焦门的最小仿射余量](results/R940-the-sharp-affine-remainder-for-both-principal-curvature-tests-with-matched-metric-controls.md)。固定架 G=I+E、‖E‖≤δ，面积因子乘G在线性化下方的最小统一损失为 (1+δ)(1−√(1−δ²))。同下标联价两符号，有逐系数损失及纯迹零损失的 3/4 尖常数版。
