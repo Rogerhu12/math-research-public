@@ -150,3 +150,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 15:05:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [短测地逆图贯通整链接](results/R940-four-polynomial-tests-for-an-entire-time-link-between-two-registered-physical-positions.md)。两端真导数作四个六次双谱检验，整管由曲率多项式和全程增量转移。物理仿射、材短距≤.0001、|K|≤11.21、导差≤.001时端.72 ppm足保全时1 ppm，尚缺实端。 续全域位置和曲率。
 
 - 2026-12-14 15:06:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。定靶双网、同一物与面积标量的五姿。两训练网72.57658，三种独网峰78.79489；30、35、54.5在新径网均峰于v=.42393125。
+
+- 2026-12-14 15:06:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md)：完整角平均两度量系数的C2真弦已至.099、实际.70895 ppm、细网焦比.891；.103为1.57594 ppm，正加密并修正，尚非宏幅。固定同g小弦已2.912e−11，继续精确插结，未过5e−12门。[早前同g与自由g](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md)保留原记录；真换像仍缺，整族界见C节。
