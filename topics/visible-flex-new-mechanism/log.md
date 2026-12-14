@@ -330,3 +330,5 @@
 - 2026-12-14 13:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [全角联动的另四组实位移](scripts/r940_crossed_spatial_corrections_and_the_angular_midpoint_on_the_remaining_four_regions.py)。两旧物理区及两新外区，120角中线以系数奇偶耦合整场。原三镜不动，首姿全域检查。
 
 - 2026-12-14 13:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [285端点与另2448对](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md)。49285109924 p=0全76.5、744649管叶，端差>.896486196131，待整球嵌入和初径即可同刻两标。
+
+- 2026-12-14 13:07:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 真材料弦小步 .071/.072 均通过实际采样1ppm（.21956/.25910 ppm），继续未算的 .073 及以上；保留完整九剖面、极控制、真实物理步正则和各形场。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
