@@ -391,3 +391,11 @@ Report SHA-256 95c55a63fd86434debe42f323507cd07a9327510c143a6e07a4b29caf1a98bfb;
 .032 独立 Codazzi 峰 7.462005645128646e-7；Gauss 保持舍入量。实际半径 1.0339237816437308、主率 3.834122978579034、腰二喷校正最大 .0000012879305009150244；最终参数 [.020379103753368297,.004534765758152968,.006071252394844828]。这些离散实际误差有较大 1 ppm 余量，下一块从 .034 起，将每幅接受步预算缩至14，依原探索门决定能否继续；不在 .032 反复精化自由 g。
 
 状态 .031 `d085c2ed83e52a7b177cdd0742898ff4efe2720534ca2a53e107850fe13681bb`，.032 `90d70192e38cc6b4d2ce96cb92108a8a2736197984355996a7732a716efdb9e5`；实际位置分别 `6a7e2c8b6cf66892addd10d3c8b3b6f94190f5e83cc8234812f6330c048e48c6`、`d6312bae226a328818fb6439045c4d6447752469f31208d0e4c2cf47ef2cf210`，报告 `0f9470cb91fc103f41387dea239e838f791dd92b5ea4c9d5cd0aa4fcbacec0a3`；2413.40 秒、13372 MiB。负带是否保持所需全区、全域误差、宏幅及真实换像转移还须另核。
+
+## 早期 72 频有理大步 .04 → .05 同样未完成
+
+[源码](https://github.com/Rogerhu12/math-research-public/blob/6c011edaaf6f1fce5c5dae66afef4af5ab6dd736/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/6c011edaaf6f1fce5c5dae66afef4af5ab6dd736/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49242153226；archive 16749431675 SHA-256 08b49f4c5883a810d5fc4a5ce4d7b5d63d8afcedd34c80d37ae99531bc8c018c。该早期任务用 36 谐波、三个内部剖面及极点度量变化，n=(K+m²)/a，100 次更新后才进下一幅；不同于现有更高角频、紧支方向或真实半弦小步程序。
+
+.04 100 步后工作 Codazzi 3.3708304967964465e-6，**实际 .20560545369309418 ppm**，必要焦比 .8283027241392072，四标签 .08218265810503862。直接 .05 再作 100 步后，工作/独立 Codazzi .00106207357982875 / .0010634365568163687；**实际 266.1541943441148 ppm**，半径 1.2010839617865627、主率 4.019911673051169、必要焦比 .9656502876600696，四标签 .10418017389384526，腰校正二喷 **.020863806370585825**。极点均值漂至 3.825373043062462，各向差 .19453863150164752；这是真正的非线性输入漂移，不是达到误差门。
+
+两状态 `6a664896e9a1b7661e61b6d2f1bca691590e85521387e63c3466884842ba7965`、`a933122e0a7a9dbd16f57401c6650a642293f22eafa9a584c1da80a27921d5b2`；.05 实际位置 `6d17c05e42a8f3c8cec2a24d852565277caab8b61afa729a4f0cff1159ea152a`，报告 `d41cd344a4503bbc2edab05871f9fa6dbf60cc8245883298181dffb6db88ebf6`；13900.70 秒、14959 MiB。仅登记此旧截断与直接大步失败；后续已改变为更高角频、更多度量形、校准表示以及受控真实弦小步，未把该点宣告成几何不可能。
