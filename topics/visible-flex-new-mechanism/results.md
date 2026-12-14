@@ -367,3 +367,5 @@
 - R940 已证明 [全部接触闭链消除](results/R940-an-analytic-large-motion-input-has-no-contact-cycle-of-any-length-at-any-radius.md) 一张解析中球保实形原门，在所有精确姿、所有无反径可用管径上，任长短混合闭链全排。用两相邻端转动的真实回架约束；余有限与无限路径。
 
 - [一张真厚U球整时精确保全高腰、全弯横环及两整终帽，硬面积占比>.671](results/R940-one-thick-moving-U-is-exactly-isometric-on-the-whole-waist-and-three-complete-transverse-cuts.md)。同一全腰弧长钟精配两支微扰圆径，闭面初径<9.943、管>.9999、同刻去刚材幅>3.035及去标>1.634；四个余盘仍需同度量。
+
+- R940 已证明 [实抬管精确保任意有限弧长](results/R940-an-actual-tube-increase-with-exact-lengths-on-any-finite-list-of-genuine-contact-arcs.md) 同一无圈中球，任意有限条真弧可实抬管仍原长，全部弧长一变在c₀稠密。另可指定有限弧上处处伸，若不能全伸必有双向无限路径。
