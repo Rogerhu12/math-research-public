@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：a8caaff808658476f9a0c2cea2813d1023209c25。
+最近已读公开根与本题 README 的提交：3cf9a0c7cf509e8e2afda37e315536694fd25a1c。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -40,16 +40,10 @@ B [整帽与全局缺口](GAPS.md)。全纬实盘>44.8%，余一盘须同g。
 
 ## D cap　整闭球实位移
 
-[目标79物的全时一标](results/R940-a-free-common-tensor-on-the-entire-79-target-motion-and-two-enclosed-physical-prices.md)。0与44.8同向价迫任意共同度量误>84.24559582 ppm。该标一张指定张量全时<85 ppm。 续全域验证。
+[目标79物的全时一标](results/R940-a-free-common-tensor-on-the-entire-79-target-motion-and-two-enclosed-physical-prices.md)。0与44.8同向价迫任意共同度量误>84.24559582 ppm。该标一张指定张量全时<85 ppm。 [四十区间新样本77.386](scripts/r940_every_material_and_time_parameter_with_a_new_40_interval_correction_and_wider_position_bounds.py)待全域证。
 
-[有限时间控制的唯一共同度量](results/R940-a-coordinate-independent-common-metric-from-finitely-many-time-Bernstein-inequalities.md)。逐点严格可行等价统一有限时间细分可行。每点三个变量的对数行列式中心定义一张固定位形的C¹靶。 续同一张量的固定靶位置精化。
+[联优物全时几何与两姿真弦](results/R940-one-material-tensor-for-the-72-control-sphere-motion-with-a-sharp-two-pose-test.md)。目标84的72顶点实物全时管≥.2986651、材>.30008D且像正，在t=3.5与140的同向价迫任意共同靶误差>85.55060026 ppm。 续全域上证。
 
-[联优物全时几何与两姿真弦](results/R940-one-material-tensor-for-the-72-control-sphere-motion-with-a-sharp-two-pose-test.md)。目标84的72顶点实物全时管≥.2986651、材>.30008D且像正，在t=3.5与140的同向价迫任意共同靶误差>85.55060026 ppm。 续全域上界与[143个物理位置的逐点谱约束](scripts/r940_pointwise_spectral_projections_at_all_143_true_knots_and_midpoints_with_a_free_tensor.py)。
+[原中靶92.05 ppm](results/R940-the-1565-term-physical-motion-with-the-same-true-middle-and-a-perturbative-curvature-test.md) 全族实证。 [静态拼接、各向全管与早期入口](open.md)保留。[有限时间控制的唯一共同度量](results/R940-a-coordinate-independent-common-metric-from-finitely-many-time-Bernstein-inequalities.md)。逐点严格可行等价统一有限时间细分可行。每点三个变量的对数行列式中心定义一张固定位形的C¹靶。
 
-[各向线性流保整管](results/R940-an-anisotropic-linear-flow-gives-a-larger-position-and-normal-window-on-all-142-links.md)。原142全时位置差≤.0054、单位法差≤.054，曲率过则全管过。只控到旧像的距离可放至.0002174。独立静态拼接允许中心差.0053与法差.0536，不限切向改标。 续大窗实改。
-
-[原中靶整时低于92.05 ppm](results/R940-the-1565-term-physical-motion-with-the-same-true-middle-and-a-perturbative-curvature-test.md)。1565项真位置修正，同一闭球保全142段，实峰>92.032。管≥.2986651，材>.30008D兼像正。 续累计实改与全姿共同靶。
-
-[签距拼接](results/R940-independent-static-corrections-give-a-whole-motion-by-averaging-signed-distances-in-material-labels.md)把独立静态.35拼全时.948 ppm。[任意靶两姿压力](results/R940-moving-the-derivative-center-is-necessary-even-with-a-free-metric-on-two-original-physical-poses.md)表明1 ppm须真改导数>.0007777。旧二三同振、全姿投影和五姿运输见 [D索引](open.md)。
-
-[全姿实改](notes/R940-local-physical-pulses-and-the-reusable-affine-cell-ceilings.md)。[双向与交弦真方向价](scripts/r940_a_positive_matching_of_true_directional_prices_on_the_72_control_motion.py)与自由靶[交弦样本84.246的全域验证](scripts/r940_common_tensor_and_principal_curvature_certificates_for_the_79_target_moving_trajectory.py)，续[二向全时同张量](scripts/r940_verify_the_joint_physical_trajectory_against_one_common_metric_in_every_paired_material_cell.py)及[大窗移位](scripts/r940_anisotropic_transfer_windows_for_joint_four_direction_refinement_with_endpoint_witnesses.py)。续[全时真焦](scripts/r940_all_time_bounds_on_the_24480_true_position_and_curvature_cells_of_the_joint_trial.py)。
+[全姿实改](notes/R940-local-physical-pulses-and-the-reusable-affine-cell-ceilings.md)。续[143个物理位置逐点谱约束](scripts/r940_pointwise_spectral_projections_at_all_143_true_knots_and_midpoints_with_a_free_tensor.py)。
