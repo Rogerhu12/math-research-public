@@ -1,4 +1,4 @@
-name: Common-speed projection of physical time interpolation at seventeen spheres
+name: Complete physical interpolation in the signed gap between seventeen spheres
 on:
   push:
     paths:
@@ -61,10 +61,9 @@ jobs:
           echo '4c01bf4b344ceb826c7b5c63d1751fd197a0bc6f273eb92747e5989c9b941d24  previous.zip' | sha256sum -c -
           unzip -p previous.zip 'local-0.npz' > 'annulus/local-0.npz'
           printf '%s  %s\n' '3e7fce7fd1abb83c3065e37bf6e2cb962da859c702f15807d951c482894f5def' 'annulus/local-0.npz' | sha256sum -c -
-      - name: Recover real positions and integrate the angular derivative on two grids
+      - name: Fit cubic and quintic world positions on the entire finite pose span
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
           program=projection/topics/visible-flex-new-mechanism/scripts/r940_two_jets_of_the_common_angular_speed_on_the_seventeen_position_movie.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python "$program" "$parameters" 256 2 2
-          python "$program" "$parameters" 640 3 4
+          python "$program" "$parameters" 432 3 6

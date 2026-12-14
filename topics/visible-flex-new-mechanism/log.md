@@ -259,3 +259,5 @@
 - B. Same stored complete B candidates tested under actual re-registration and all sampled opposite center pairs, with doubled-meridian rates on the frozen original. [Runs and measurements](notes/R940-complete-B-caps-with-a-space-waist-a-released-metric-and-two-movable-diameter-marks.md).
 
 - 2026-12-14 05:25:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 [连续族计算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 严证基准仍为142段106 ppm与五姿1 ppm。第7参考完整均模实际闭球e=.01检查.404 ppm，e=.025已19.23 ppm且标记仅.05347；全三项GC仍有径向h漂移。继续限制度量输入剖面并求宏幅完整闭球，尚无固定g细化或全局管证。 同批更新实际双仓部分pull的私有README预期：已阅读新转题提醒，原目标未完成，继续本题。
+
+- 2026-12-14 05:26:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 按实腰差拟合十七姿真实位置的全跨度三次和五次时间曲线。原投影已测，焦和余谱未过。

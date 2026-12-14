@@ -25,3 +25,53 @@ $$
   \beta_{\rm new}=\beta-\arg\int W\exp(i\beta)\,dq
 $$
 with the first and second meridian derivatives of that scalar adjustment. The input is restricted to the chart where the integral does not vanish. The shared speed is symmetric under $q\mapsto\pi/2-q$ but can contain $\sin((4j+2)q)$. The starting third parameter of the polar seed correction introduces a second angular mode of the opposite phase at central time.
+
+[Second script](../scripts/r940_a_half_turn_and_one_angular_speed_at_all_times_without_meridian_mirrors.py), [run 49218560543](https://github.com/Rogerhu12/math-research-public/actions/runs/49218560543), job 151414617728. The last three parameters are the curvature scale, optical phase and opposite-phase coefficient. The final target was again $3.039$.
+
+| Parameters | Amplitude | Peak curvature | ppm | Final pose ppm | SHA-256 of final state |
+|---|---:|---:|---:|---:|---|
+| 8 4 2 24 .9 .45 .5 | 0.304600 | 1.052395 | 43432.52 | 23400.56 | b7b54675a11704b465d3be7316f040a2f4a6e49e5137db1bd42c72f9ec076969 |
+| 8 4 2 24 .9 .45 1 | 0.304566 | 1.053265 | 43370.59 | 23220.69 | a0936238701bd3990a0d7c6b86e63bd344464c00f661d7cb49a514f6482520c5 |
+| 8 4 2 24 1.3 .47 1 | 0.304729 | 1.039991 | 43624.91 | 21612.27 | f697ec96a5290a15edd34ec411980566e7f0cb37fd09b30e4c51016d2e22e5e2 |
+
+At the final finer-grid tests the normalized modulus of the complex mean in the inclination correction exceeds $.972$ for all three runs. Thus loss of this chart was not the observed obstacle. The Gram error peaks in the interior and differs little from the earlier three-mirror fit.
+
+## Normalizing the actual seventeen poses
+
+The next input uses the thirteen layers of the coupled seventeen poses and the old arclength-oval fields. Let the physical derivative in the radial variable be $\partial_s$, let $\Lambda=C(1-v)$, and write the normalized jets
+$$
+ F,\quad V=F_s,\quad W=F_q/\Lambda,\quad B=F_{ss},\quad
+ C_1=F_{sq}/\Lambda,\quad D=F_{qq}/\Lambda^2 .
+$$
+For $P(W_0,W)=|W_0|W/|W|$ and $\mathbf L=(L_0,L)$ with subscript zero at the middle pose, [the numerical projection script](../scripts/r940_two_jets_of_the_common_angular_speed_on_the_seventeen_position_movie.py) evaluates
+$$
+ \begin{aligned}
+    W^*&=P,\qquad C_1^*=DP[\mathbf C_1],\qquad D^*=DP[\mathbf D],\\
+    F^*&=F+\Lambda\mathcal I(W^*-W),\qquad
+    V^*=V+\Lambda\mathcal I(C_1^*-C_1),\\
+    B^*&=DP[\mathbf B]+\langle B-DP[\mathbf B]\rangle
+       +\Lambda\mathcal I\left(D^2P[\mathbf C_1,\mathbf C_1]-D^2P[\mathbf D,\mathbf B]\right).
+ \end{aligned}
+$$
+The last formula uses angular integration by parts in the retraction proof. All powers of $\Lambda$ follow from homogeneity, so no derivative through third order is needed. This is a physical position change at every sampled time, with the entire original middle tensor used for comparison. The cubic time spline through the available poses uses their signed integer indices, with the other half obtained by exchanging axes.
+
+[Run 49218891422](https://github.com/Rogerhu12/math-research-public/actions/runs/49218891422), job 151415659442, with [the source at 38cd6056](https://github.com/Rogerhu12/math-research-public/blob/38cd605620a063a08ef1e05b47cf53036343a234/topics/visible-flex-new-mechanism/scripts/r940_two_jets_of_the_common_angular_speed_on_the_seventeen_position_movie.py). The pinned geometry module and parameters are from 7d10aa45a61f4cafab77267db5e03f5d0b8532a3, the restored inputs from artifacts 16600086573 and 16711242844, with file hashes in the workflow. The summary hashes of the ordered chunk measurements in little-endian doubles are as follows.
+
+| Quadrant intervals, radial offsets, time subdivisions | SHA-256 |
+|---|---|
+| 256 2 2 | 77d4bea7c8586edc5177df40b1dd8d600c6ecc8cc4c82105b5b4e5f3a9a2fe4d |
+| 640 3 4 | 73c44a89371879485e40d7fedb6fb9de55f2394dac9e23b29654b1bf5439f4a3 |
+
+Below are the finer grid samples. Focal here includes the nominal rolling radius as a factor. The comparison tensor is the actual middle, so these numbers are distinct from a simultaneous optimized target test.
+
+| Subset | Original ppm | Normalized ppm | Original focal | Normalized focal |
+|---|---:|---:|---:|---:|
+| Endpoint | 38.55 | 1176.19 | 1.00510 | 1.17935 |
+| Pose knots | 39.35 | 1676.92 | 1.01843 | 1.17935 |
+| Inside time links | 23657.06 | 16482.47 | 1.29082 | 1.32589 |
+
+The projected endpoint chord gap is $.89648948$ and the endpoint maximum sampled radius $1.49318743$. The angular coefficient is recovered to rounding on both grids. The large errors in the remaining components and the focal failures render this projection insufficient. In particular a small Cartesian Gram defect does not imply that the change of its angular derivative used in the projection is small in a twice-differentiated norm.
+
+## Real interpolation with the actual signed gap
+
+The phase indices for these nine representatives are $0,2,4,7,9,12,14,16,18$, while the initial half-chord gaps were approximately $0,.12313,.24579,.37672,.51468,.58985,.66606,.74269,.89649$. The next run compares a spline in the actual gap with a full-span physical polynomial on each interval. The polynomial is a weighted affine combination of all seventeen poses with signed gap exactly linear along the interval and fixed end poses. In the orthonormal coordinates of the central tensor each Gram difference is linear in the sixteen noncentral coefficients and their pairwise products. Streaming QR compresses the quadratic loss on that list of monomials. A degree $d$ physical interpolation gives squared Frobenius error of degree at most $4d$, so $2d+1$ Gauss points integrate this **sampled-space** time objective exactly, up to arithmetic. This uses a finite span as an initial approximation only. An exact nonrigid motion cannot be sought entirely in that span.

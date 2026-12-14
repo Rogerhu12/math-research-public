@@ -140,4 +140,119 @@ def main():
   report('INITIAL',normalized=j,**dict(zip(key,data[-1,j])))
  report('DONE',elapsed=time.monotonic()-start,sha256=digest.hexdigest())
 
-if __name__=='__main__':main()
+
+from scipy.optimize import least_squares
+from scipy.linalg import null_space
+from math import comb
+def directions(base):
+ # The independent time half is ordered by its actual waist half-chord.
+ S=np.array([1.,1.,-1.,1.,-1.,1.])[:,None,None,None]
+ D=base[1:]-base[:1]
+ out=np.concatenate((S[None,:,:,:, :]*D[::-1][:,:,[1,0,2],:,::-1],D))
+ return out
+
+def train(cfg,src):
+ sites=src[-1]
+ base,scale=sample(cfg,src,96,[0.,.55],sites)
+ gap=base[:,0,0,0,0]-base[:,0,1,0,-1]
+ order=np.argsort(gap);gap=gap[order]/gap.max()
+ assert order[0]==0 and np.max(abs(gap[0]))<1.e-8
+ U=base[0];D=directions(base[order])
+ x=np.r_[-gap[:0:-1],gap]
+ z=x[x!=0];n=len(z);assert n==len(D)
+ V=U[1];W=U[2]
+ a=np.sqrt(dot(V,V));b=dot(V,W)/a
+ c=np.sqrt(dot(W,W)-b*b)
+ r=V/a;s=(W-r*b)/c
+ E=D[:,1]/a;F=(D[:,2]-E*b)/c
+ i,j=np.triu_indices(n)
+ # Affine and quadratic monomials in the coefficients. All mixed terms
+ # use sqrt(2) so the site loss is squared Frobenius relative strain.
+ E=E.reshape(n,3,-1);F=F.reshape(n,3,-1)
+ r=r.reshape(3,-1);s=s.reshape(3,-1)
+ Q=None
+ for start0 in range(0,r.shape[1],1536):
+  t=slice(start0,start0+1536)
+  A=E[:,:,t];B=F[:,:,t]
+  uv=lambda A,B:np.sum(A*B,axis=1)
+  l,r0=r[:,t],s[:,t]
+  H=np.hstack((2*uv(A,l),2*uv(B,r0),np.sqrt(2.)*(uv(A,r0)+uv(B,l))))
+  Z=np.hstack((uv(A[i],A[j]),uv(B[i],B[j]),(uv(A[i],B[j])+uv(B[i],A[j]))/np.sqrt(2.)))
+  Z*=np.where(i==j,1.,2.)[:,None]
+  L=np.vstack((H,Z)).T
+  Q=np.linalg.qr(L if Q is None else np.vstack((Q,L)),mode='r')
+ return order,x,Q/np.sqrt(r.shape[1])
+
+def weights(x,Q,degree):
+ u=np.delete(np.eye(len(x)),len(x)//2,axis=1)
+ gap=x[x!=0];K=null_space(gap[None,:]);n=len(gap)
+ C=CubicSpline(x,u,axis=0)
+ i,j=np.triu_indices(n)
+ def bern(t):
+  return np.stack([comb(degree,k)*t**k*(1-t)**(degree-k) for k in range(degree+1)],axis=1)
+ nodes=np.linspace(0.,1.,degree+1)
+ phase,wt=np.polynomial.legendre.leggauss(2*degree+1)
+ T=bern(.5+.5*phase)
+ factors=np.sqrt(.5*wt)[:,None]
+ K1=K[i];K2=K[j]
+ control=[]
+ for rank in range(len(x)//2,len(x)-1):
+  base=np.linalg.solve(bern(nodes),C(x[rank]+nodes*(x[rank+1]-x[rank])))
+  c=T@base
+  d=T[:,1:-1]
+  def shape(y):
+   return c+d@y.reshape(degree-1,-1)@K.T
+  def loss(y):
+   V=shape(y)
+   residual=np.hstack((V,V[:,i]*V[:,j]))@Q.T
+   return np.r_[1.e6*(factors*residual).ravel(),.25*y]
+  def derivative(y):
+   V=shape(y)
+   A=np.broadcast_to(K,(len(V),*K.shape))
+   R=V[:,i,None]*K2+V[:,j,None]*K1
+   J=(Q@np.concatenate((A,R),axis=1))*factors[:,:,None]
+   J=(d[:,None,:,None]*J[:,:,None,:]).reshape(-1,len(y))
+   return np.vstack((1.e6*J,.25*np.eye(len(y))))
+  init=np.zeros((degree-1)*(n-1))
+  Z=least_squares(loss,init,jac=derivative,method='lm',max_nfev=120,ftol=1.e-11)
+  H=base.copy();H[1:-1]+=Z.x.reshape(degree-1,-1)@K.T
+  assert np.max(np.abs(H@gap-(x[rank]+nodes*(x[rank+1]-x[rank]))))<1.e-8
+  report('PORT',degree=degree,rank=rank,old=np.linalg.norm(loss(init)),new=np.linalg.norm(loss(Z.x)),
+         norm=np.linalg.norm(Z.x),steps=Z.nfev)
+  control.append(H)
+ return lambda k,t:bern(np.atleast_1d(t))@control[k],C,control
+
+def fitting():
+ cfg=json.loads(Path(sys.argv[1]).read_text())
+ src=load_source(cfg)
+ order,x,Q=train(cfg,src)
+ report('STATIONS',time=x.tolist(),elapsed=time.monotonic()-start)
+ n=len(order)-1
+ az=int(sys.argv[2]);noff=int(sys.argv[3]);ndiv=int(sys.argv[4])
+ data=[];digest=hashlib.sha256()
+ all_weights=[];tags=[]
+ t=np.arange(1,ndiv)/ndiv
+ for deg in (3,5):
+  f,C,H=weights(x,Q,deg)
+  digest.update(np.asarray(H,dtype='<f8').tobytes())
+  if deg==3:
+   all_weights.extend(C(x[k]+t*(x[k+1]-x[k])) for k in range(n,2*n))
+   tags.append('spline_in_gap')
+  all_weights.extend(f(k,t) for k in range(n));tags.append('degree_'+str(deg))
+ WW=np.vstack(all_weights)
+ for first in range(0,len(src[-1])-1,44):
+  base,scale=sample(cfg,src,az,np.arange(noff)/noff,src[-1][first:first+45])
+  D=directions(base[order]).reshape(2*n,-1)
+  U=base[0];metrics=[]
+  for row in WW:
+   Y=U+(row@D).reshape(U.shape)
+   metrics.append(stats(U,Y,cfg['R']))
+  data.append(metrics)
+  report('PROGRESS',first=first,elapsed=time.monotonic()-start)
+ data=np.asarray(data).max(axis=0).reshape(len(tags),n,len(t),-1)
+ for tag,A in zip(tags,data):
+  report('FIT',mode=tag,maxima=A.max(axis=(0,1)).tolist(),ppm=A[:,:,0].max(axis=1).tolist(),
+         focus=A[:,:,1].max(axis=1).tolist())
+ report('DONE',elapsed=time.monotonic()-start,sha256=digest.hexdigest())
+
+if __name__=='__main__':fitting()
