@@ -1,8 +1,8 @@
-name: Correct intermediate clocks in the positive turn motion at one fixed center
+name: Move both parity subspaces with coupled physical exchange inequalities
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_the_whole_positive_turn_motion_at_the_unchanged_center_with_independent_quarter_cap_corrections.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_simultaneous_updates_of_both_exchange_faces_of_the_macroscopic_cartesian_pair.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -58,7 +58,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_the_whole_positive_turn_motion_at_the_unchanged_center_with_independent_quarter_cap_corrections.py
+            /topics/visible-flex-new-mechanism/scripts/r940_simultaneous_updates_of_both_exchange_faces_of_the_macroscopic_cartesian_pair.py
             /topics/visible-flex-new-mechanism/scripts/r940_fix_the_log_determinant_center_of_the_quarter_clocks_on_the_eleven_region_quartic_motion.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
@@ -182,50 +182,29 @@ jobs:
           echo 'df77751d84f647ebf1fd4bdf31a02ff75f7e980e79b9d05f66d6dd334d8e3b9c  belt-quartic.npz' | sha256sum -c -
           for delay in 0 10 30 90; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16805190853/zip" > seed.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16813997225/zip" > seed.zip; then break; fi
           done
-          echo 'b9763598efb4ccfcac010cfd2645307a6b3a051b795b00fa90bc0cf040a66467  seed.zip' | sha256sum -c -
-          unzip -p seed.zip 'target-surface.npz' > target-surface.npz
-          echo 'ead5c62fe0d8f9b052c647f18f7849b5b701035d3f17cae8f0d5b81dcb6b98e6  target-surface.npz' | sha256sum -c -
+          echo '6c3be7e6853273cf4d3ef5d078729f660da6fe90567df9268d7e7e384b08bb47  seed.zip' | sha256sum -c -
+          unzip -p seed.zip 'exchange-bisection.npz' > parity-seed.npz
+          echo '0cb0c524870351305db54140497dc5b59011438fcab86a3fbb3c3bf491b122da  parity-seed.npz' | sha256sum -c -
           for delay in 0 10 30 90; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16809633070/zip" > seed.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16815568876/zip" > seed.zip; then break; fi
           done
-          echo 'f2130ca74712b5191ca4c4a32a62d91a86165f9f6dd258c32312045f500ade61  seed.zip' | sha256sum -c -
-          unzip -p seed.zip 'positive-waist.npz' > positive-waist.npz
-          echo '8647a1aa8e31a1db479654e4953d530b6bf6f6a7dc2fb62f2904a0724498d18b  positive-waist.npz' | sha256sum -c -
-          for delay in 0 10 30 90; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16811476890/zip" > seed.zip; then break; fi
-          done
-          echo 'e99e3ec462e678bf2e62db4fbd88469de53fea98e7073b8cd27b137eab669b0b  seed.zip' | sha256sum -c -
-          unzip -p seed.zip 'waist-fixed-cap-updates.npz' > fixed-seed.npz
-          echo '291a360c316e00d8e72038b1911d2f70f557cd7133a1ad484f81501e7f87db74  fixed-seed.npz' | sha256sum -c -
-          for delay in 0 10 30 90; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16811169757/zip" > seed.zip; then break; fi
-          done
-          echo 'ca2a2c628f984f88bc04caacf3bb6b3ed1714b8d55a717bbdbf4bc83509c6c84  seed.zip' | sha256sum -c -
-          unzip -p seed.zip 'joint-caps.npz' > joint-caps.npz
-          echo 'affad36f8a336b5dc9854a09eabcfbcc4b2bdac3d31c5fc6660d920765f0b2ae  joint-caps.npz' | sha256sum -c -
-          for delay in 0 10 30 90; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16815603495/zip" > seed.zip; then break; fi
-          done
-          echo '54be017d84057a4095029e6be51dbbb7a7cf0a43f553639b8ccddc95232cafbc  seed.zip' | sha256sum -c -
-          unzip -p seed.zip 'synchronized-whole.npz' > earlier-all-clocks.npz
-          echo '4646cd64fa35fa45a46069a24533c4a1681de0ce0239e796036a381ec4a640d1  earlier-all-clocks.npz' | sha256sum -c -
-      - name: Fit each complete motion slice and remeasure on a finer grid
+          echo 'e726607b3f1f4fc300e16037cd122c997bd971698d0a3ceae7a34301ddc4467e  seed.zip' | sha256sum -c -
+          unzip -p seed.zip 'exchange-bisection.npz' > parity-fine.npz
+          echo '638a9afff44cc2bc2167903f6d10eb3d328e24b2eafe4eff8d47f12e774e0bda  parity-fine.npz' | sha256sum -c -
+      - name: Couple the two exchange faces in every gradient row
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           export PYTHONPATH=$PWD/projection/topics/visible-flex-new-mechanism/scripts:$PWD/topics/visible-flex-new-mechanism/scripts
-          program=active/topics/visible-flex-new-mechanism/scripts/r940_the_whole_positive_turn_motion_at_the_unchanged_center_with_independent_quarter_cap_corrections.py
+          program=active/topics/visible-flex-new-mechanism/scripts/r940_simultaneous_updates_of_both_exchange_faces_of_the_macroscopic_cartesian_pair.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 720 6 4 96.
+          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 1200 8 4 20.
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: synchronized-whole
-          path: synchronized-whole.npz
+          name: exchange-joint
+          path: exchange-joint.npz
           retention-days: 14
           if-no-files-found: error

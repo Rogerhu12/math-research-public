@@ -237,3 +237,4 @@
 2026-12-14 Astra-new-mechanism-4fe8b2c7-20261202：正极源码49412962100成功，严格旋转Gram实现误≤1.56e−15、中心主率.05/.025、截止导数误3.96e−10。审读D的b2c8ec2b全域正极接入证明：新族真管≥.287、初径<2.724、同刻材料幅>.336D且像正。记录相对光滑化与高阶空间逆要求，未转用到额外优化场；见显式新帽笔记和机器读复核。
 
 - 2026-12-14 22:51:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 D D231旧帽首姿实改.000692，训练96.02、复网239.95ppm仍超焦。D232全腰正率与双号焦余并加密，使用 /.github/workflows/angular-projection-at-seventeen-spheres.yml 复算。
+- 2026-12-14 22:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 更新physical-parallels工作流与[计算源](scripts/r940_simultaneous_updates_of_both_exchange_faces_of_the_macroscopic_cartesian_pair.py)，同时开奇偶两空间，以对换脚二次余量做充分上界并真谱筛选，检查双端瓶颈。
