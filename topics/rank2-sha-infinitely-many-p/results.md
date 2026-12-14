@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3782（Six actual weight-two periods on the quaternion algebra ramified at the study prime give a full-rank matrix for density one of the inert primes）**。在实际B_{p,∞}的三组权2 CM包取同一p类型和q三旗球，构成九个真周期。三格因原L₁=0精确为零，另六格的两反对角积满足|P₁/P₀|²=(H₂L₀/(H₁L₂))³；所有单腿范数、adjoint及第一负权因子逐项消去，q局部积分精确为1/[q(q²−1)]。原CM第二jet的完整Galois线轨道与带固定π标签的角均值给相对密度一惰p矩阵满秩，且H₂/H₁任何正次幂均不落任一预定数域；Baker–Brumer再给相应有限层log超出任一固定有限代数log张成。原usual坏素仍迫该比平方v_p≥12，满秩及此log独立性未给该指定处整指数上界。[完整证明](results/R3782-six-actual-weight-two-periods-on-the-quaternion-algebra-ramified-at-the-study-prime-give-a-full-rank-matrix-for-density-one-of-the-inert-primes.md)。
+
 - **R4448（The complete primitive Fermat angle has a square-root bound at arbitrary exterior splitting depth and an exact reduced denominator slope）**。在R4595同一真实primitive有号壳，任取m=3^a、b=m/3，以E_m(t)=t^{1−2b}Φ_m(2t)及其J阶Taylor校准替换逐标角log。所有原split非单位极被逐点消去；同一I_m保全部研究位精度和11确切非零，所有实际约分母素均为1 mod3^a，而平方根复界对a完全一致。固定壳合并真旧色后，各不同角标签及自身Taylor分子用Levin固定多项式S-unit gcd定理与例外子环面排除，严格得到log den I_m=2bJΣ_s h(2s)+o_n(b)>0。可把外支无穷推深却不能消除实际高度成本；该误差不统一于变化壳，仍未证明原Rubin导在无穷p非零。[完整证明](results/R4448-the-complete-primitive-fermat-angle-has-a-square-root-bound-at-arbitrary-exterior-splitting-depth-and-an-exact-reduced-denominator-slope.md)。
 
 - **R4444（Every pair of inert Hecke operators separates the two cubic Hida tangents under weak p-adic Schanuel）**。以12月11日Leopoldt–Gross–Kuz’min预印本Th1.1的固定p对数代数独立性为显式输入，把原DLR半差导数写为同一行常数κ_q乘A_qY_{q,ℓ}−B_qX_{q,ℓ}。真私有素理想的3×3估值阵和四个单位log保证全部参数有理独立，故每个实际差导数均非零，任意两枚好惰性辅助ℓ给两原q行的2×2矩阵可逆；任意有限阵的行归一差导数在单位log域上代数独立。外部形式核验与本文归约范围单列；R4412无条件十一列论证不变。该结论仍读差分支，未把它替代原mean/angular周期或usual Sha上界。[完整证明](results/R4444-every-pair-of-inert-hecke-operators-separates-the-two-cubic-hida-tangents-under-weak-p-adic-schanuel.md)。
