@@ -1,0 +1,35 @@
+name: Read the certified radial envelopes for contractions of the initial sphere
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_read_the_certified_radial_upper_envelopes_for_material_contractions_of_the_initial_sphere.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  radial_envelope:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_read_the_certified_radial_upper_envelopes_for_material_contractions_of_the_initial_sphere.py
+      - name: Read the enclosed initial positions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16792839719/zip" > radius.zip
+          echo '4046b9c7cc6b72877162c36fa884da07d74c79ad991a65f37d6277bacfb0cf53  radius.zip' | sha256sum -c -
+          unzip radius.zip radius.json
+          python topics/visible-flex-new-mechanism/scripts/r940_read_the_certified_radial_upper_envelopes_for_material_contractions_of_the_initial_sphere.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: contracted-radii
+          path: radius-after-a-material-contraction.json
+          if-no-files-found: error
