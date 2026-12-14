@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：24217e118aaccf69abe67b2389243efe3d0faeeb
+最近读过的提交：47e302cbea4176b0560ff2efe3cfd28985d6290a
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -64,3 +64,7 @@ R3776、3780 已证明固定定标一动机必须容纳两个原有理点方向�
 ### R3506：The complete old quotient at full auxiliary level, its exact intersection with the Prym, and the integral orbit of the marked cusp cycle
 
 满辅助层的联合旧推前整满射，旧像与连通 Prym 的交在每个研究素数的完整指数精确算出。[完整证明](results/R3506-the-complete-old-quotient-at-full-auxiliary-level-its-exact-intersection-with-the-prym-and-the-integral-orbit-of-the-marked-cusp-cycle.md)。
+
+### R3510：One quadratic field for all auxiliary cyclic quotients and a rational two-line map reading the original coefficient on both elliptic twists
+
+整个辅助循环商可同时在一个二次场定义；真实有理双线商在两个椭圆扭上读同一原系数，并精确给出两种映射度。[完整证明](results/R3510-one-quadratic-field-for-all-auxiliary-cyclic-quotients-and-a-rational-two-line-map-reading-the-original-coefficient-on-both-elliptic-twists.md)。
