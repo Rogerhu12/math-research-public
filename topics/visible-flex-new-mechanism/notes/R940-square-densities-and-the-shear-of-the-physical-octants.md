@@ -127,3 +127,27 @@ Values are in ppm. The coarse fits use three radial labels per span and 240 angu
 | 8 | 526.45 | 550.79 | 26.5 |
 
 The finer peak at $c=4$ occurs at $(v,\theta)\simeq(.02367,.11781)$, now near the waist. Its edge defect is below 5.302 ppm and its determinant defect below .040 ppm. The diagnostic digest is 44f7e5f230a4a86f7203227abf9e3e256393384a3e01698929d6ce22a9eb581b. The result is a Taylor and quadrature test as in the earlier calculations.
+
+## Continuous graph heights with inverse material maps
+
+[Program](../scripts/r940_true_spline_normal_heights_and_two_component_inverse_material_maps_on_the_entire_forty_span_response.py) at e3a9547461617deea9c9ebbde0008a8dc8efcfd1, [run 49277920315](https://github.com/Rogerhu12/math-research-public/actions/runs/49277920315), job 151612868424. On the same physical input as the eleven-time test, replace all the pointwise normal freedoms by one $C^2$ spline height per tested time. Use the 49 old radial knots and 60 equal angular spans with the scalar even at all mirrors. The main fields vanish to third order at the pole. Add one constant polar height multiplied by a quintic cutoff. The material maps use 80 angular spans and the complete original radial mesh. The two extra polar factors act by diagonal exponentials, including the exact finite change of polar angle and polar radius.
+
+Use an 80-step linearized fit with quadratic penalties on height, first derivatives and second partials. The three weight factors in the residual are .038, .004 and .00017. Then apply the [true graph formula](../results/R940-normal-height-and-material-diffeomorphism-tests-on-the-actual-thick-forty-span-motion.md) for the normal height and pull back an interpolated comparison tensor under the inverse material chart. Each grid builds a bicubic interpolant of the 80 ppm center, using the angular frame divided by the polar radius throughout. Test the leading part of the convex focal inequality with both signs and retain the smaller eigenvalue relative to the old Gram. This preliminary margin includes the $.534|dh|^2$ loss but **omits** the remaining $.304\alpha\Lambda|dh|$ loss. The interpolants are rebuilt on each grid and are not a single verified target.
+
+| Time | Linear fit, ppm | Graph on training grid, ppm | Finer graph, ppm | Finer preliminary margin |
+|---:|---:|---:|---:|---:|
+| 0 | 77.48 | 77.68 | 93.12 | −.011961 |
+| 12 | 60.19 | 60.19 | 68.28 | .005026 |
+| 27 | 66.45 | 66.51 | 90.34 | −.003249 |
+| 30.5 | 65.97 | 65.97 | 92.11 | −.003605 |
+| 37.5 | 66.99 | 66.98 | 91.57 | −.003108 |
+| 44 | 66.89 | 66.89 | 92.14 | .004021 |
+| 71 | 30.06 | 30.06 | 32.51 | .015771 |
+
+The training grid uses three radial labels per span with 480 angular divisions, and the finer grid uses five and 720. The 18949 fitted coefficients at each time are unchanged in the finer check. The maximum sampled absolute height and slope are below .00004737 and .001391. In contrast to the eleven-time relaxation these now lie inside the physical height and slope budgets. Four full updates fail the preliminary focal test. At time 0 even one eighth of the update increases the finer peak from 79.87 to 80.47 ppm. At time 12 the half update gives 67.88 against 75.99 before the update, and the full middle update gives 32.51 against 45.89. Neither improvement gives a full motion.
+
+| Item | SHA-256 |
+|---|---|
+| Archive 16747136701 | acac018f1cb7231fb74803c2bc25e9cddcc29ece160818627cb9ab6b8f30f56e |
+| height-controls.npz | 05388bc4eff8bed3edc711bc15a5caa2722bba6872f9d5ca30c1f71178c70e11 |
+| Finer retests | 3c71929d7f88840f22620c936d14fff9ebebe6b63596043213761efc5b1ee19f |
