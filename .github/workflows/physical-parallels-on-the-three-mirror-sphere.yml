@@ -1,8 +1,8 @@
-name: Couple all 569 physical eighth-link samples with shared quartic controls
+name: Solve the shared dual pressure on all physical quartic control rows
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_couple_all_material_sites_and_eighth_link_time_stations_through_a_common_quartic_space.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_solve_the_entire_physical_quartic_pressure_bundle_in_the_shared_dual.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -13,7 +13,7 @@ jobs:
     timeout-minutes: 300
     env:
       OPENBLAS_NUM_THREADS: '1'
-      OMP_NUM_THREADS: '4'
+      OMP_NUM_THREADS: '1'
       PYTHONUNBUFFERED: '1'
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
@@ -58,7 +58,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_couple_all_material_sites_and_eighth_link_time_stations_through_a_common_quartic_space.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_entire_physical_quartic_pressure_bundle_in_the_shared_dual.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -182,12 +182,12 @@ jobs:
       - name: Solve the whole set of quartic controls together across the whole moving surface
         run: |
           export PYTHONPATH=$PWD/projection/topics/visible-flex-new-mechanism/scripts:$PWD/topics/visible-flex-new-mechanism/scripts
-          program=active/topics/visible-flex-new-mechanism/scripts/r940_couple_all_material_sites_and_eighth_link_time_stations_through_a_common_quartic_space.py
+          program=active/topics/visible-flex-new-mechanism/scripts/r940_solve_the_entire_physical_quartic_pressure_bundle_in_the_shared_dual.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 86 71.8 .0014
+          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 192 71.5 .1 .01
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: whole-eighths
-          path: whole-eighths.npz
+          name: dual-motion
+          path: dual-motion.npz
           retention-days: 14
           if-no-files-found: error
