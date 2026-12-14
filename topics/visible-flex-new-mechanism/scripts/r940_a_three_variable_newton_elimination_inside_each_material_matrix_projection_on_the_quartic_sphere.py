@@ -296,6 +296,16 @@ extern "C" double project(int n,const Form* Y,Form* R,Form* z,double eps){
   return out,res
  return run
 
+def correction(Y):
+ # Identify [[a+x,y],[y,a-x]] with (a,x,y). Orthogonal
+ # projection onto positive semidefinite symmetric matrices.
+ a=Y[:,:,0];x=Y[:,:,1];y=Y[:,:,2]
+ r=np.hypot(x,y)
+ p=np.maximum(a+r,0.);q=np.maximum(a-r,0.)
+ f=.5*(p-q)/np.maximum(r,1.e-30)
+ return np.stack([.5*(p+q),f*x,f*y],axis=-1)
+
+
 def error_bound(R,P,centers,coef,goal):
  # A rank-deficient Hessian need not supply any modulus for the unknown
  # center. Balance the candidate stresses by adding one PSD matrix on
