@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：00dad4bdf578149aefcbe3efbe65bdd3d9261f2e
+最近读过的提交：9c85632247557ed653b2eba7d40d0cb62e8f2783
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。$E_{225}:y^2=x^3+225$ 的代数与解析秩均二。89主部为零（R1516），17、29、41主部有限（R1568）；有限计算不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留所有入口及完整证明链接。
 
@@ -69,10 +69,10 @@ $E_{-39}$ 固定十二次核、$E_{41}$ 全混合迹/闭圈矩/标记等分布�
 
 ## 新增数学结论
 
-### R4328：Opposite growing mixed directions contribute only one actual capitulation kernel to the full rank-zero transgression bound
-
-R4324的真实cap关系可按Δ轨道计数：一对相反混合线先在实际点群中共同饱和，只贡献一个共同K_{o,n}。该对饱和商的G不变是自动反对角，反射字符(++)；固定层真范数及整群cohom使其H²的Δ不变、H¹的(−−)部分一致有界。旧H²类若在整饱和对中消失，沿两个核方向的值各为对侧完整点范数，混合高度迫有界；全轨道整合后只剩不同轨道间的实际相加关系。两纯cap有界且混合增长至多一轨道时，完整rank-zero H²指数有界，无须限制该轨道cap大小。仍未把任意额外原Selmer方向变成真不变rank-zero torsor。[完整证明](results/R4328-opposite-growing-mixed-directions-contribute-only-one-actual-capitulation-kernel-to-the-full-rank-zero-transgression-bound.md)。
-
 ### R3650：At most one moving cubic color carries a single class pair at any large prime and the unshifted Artin color is always clear
 
 固定有限三次颜色的真实类数满足 h_{a,p}=O(p)、不同两色 h_{a,p}h_{b,p}=o(p²)，未移色 h_{1,p}≤(3/4+o(1))p<p；证明用真三次单位判别式下界、Louboutin精确正核公式及绝对Euler系数滤因子，不以有符号系数作正性比较。因此全部颜色合成域的p类群至多一个Fp²标准S₃对、指数p；密度一所有颜色全消。原F19/F37的三次除点子域中每个足够大惰p至少一条类群全消，并沿其单一全分歧野塔保持。此结论给严格无野切空间刚性，但保留原全驯角色的野有限条件仍须另证。[完整证明](results/R3650-at-most-one-moving-cubic-color-carries-a-single-class-pair-at-any-large-prime-and-the-unshifted-artin-color-is-always-clear.md)。
+
+### R4332：Every growing mixed capitulation space lifts to all orders in its own direction and lies in one explicit pencil of two pure Cassels–Tate heights
+
+在原389a两方向矩形中，真实混合塔点对偶的增广局部化恰 R^{d_ℓ}⊕(R/Y)^4，d_ℓ为原usual实际cap的可除秩。证明由全部四条原点迹的统一p^n界构造全部不变点泛函，再经自对偶普通Selmer复形把cap的唯一原U代表提升到本方向所有有理阶；故 U_ℓ⊂ker(x²A+y²B₂)，A、B₂是真纯二阶CT。正规交替铅笔迫不同反射轨道cap直和且增长轨道≤s/2；任k轨道非零关系产生次数≤k−2的多项式核向量。未证明此铅笔在无穷p正规，亦未排除纯I支额外usual类。[完整证明](results/R4332-every-growing-mixed-capitulation-space-lifts-to-all-orders-in-its-own-direction-and-lies-in-one-explicit-pencil-of-two-pure-cassels-tate-heights.md)。
