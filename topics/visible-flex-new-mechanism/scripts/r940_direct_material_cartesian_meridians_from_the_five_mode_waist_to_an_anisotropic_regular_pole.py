@@ -850,7 +850,7 @@ def rotation_step(M,Y,cfg,cycle):
     jj=jj[:,np.r_[0,-1,np.arange(1,len(sj)-1)]]
     D,parts=sampled(M,[Y],ii,jj)
     P=parts[0]
-    weights=np.ones(D.shape[1]);weights[:2]=.5;weights/=weights.sum()
+    weights=np.full(D.shape[1],1./D.shape[1])
     H,B,e,W,k,wg=D.normal(0,P)
     H=H+8.*W.T@W+cfg['rot_mu'][min(cycle,len(cfg['rot_mu'])-1)]*D.reg+sp.eye(D.n,format='csr')*1.e-13
     W=W*3.;k=k*3.;wg=wg*3.
@@ -885,7 +885,7 @@ def rotation_step(M,Y,cfg,cycle):
 
 def rotation_objective(d,cfg):
     if d['radius'][0]>cfg['rot_radius'] or d['marked_over_diameter']<cfg['rot_mark']:return np.inf
-    if d['height'][0]>-.008 or d['cylinder'][0]>-.015:return np.inf
+    if d['height'][0]>-.008 or d['cylinder'][0]>-.015 or d['focus'][0]>.99985:return np.inf
     return d['rotational']+.03*max(0.,d['focus'][0]-.9975)
 
 def main():
