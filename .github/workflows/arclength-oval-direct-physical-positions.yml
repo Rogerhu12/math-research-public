@@ -31,19 +31,27 @@ jobs:
           python-version: '3.12.14'
       - run: |
           python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 cvxopt==1.3.2
-      - name: Restore the actual R2118 complete closed movie
+      - name: Restore the actual physical control field
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           for delay in 0 75 150 300 600 900 1200 1800; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16543322183/zip" > parent.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16600086573/zip" > parent.zip; then break; fi
           done
-          echo 'ebbae2b69afa2132ad617b2dc6773b6df560281108322727570ef6e013d74f60  parent.zip' | sha256sum -c -
+          echo 'fad7e5d01e0619bb986432f6276e5362b39d607fcd2115370d8d4a848a382ea7  parent.zip' | sha256sum -c -
           mkdir -p annulus
-          unzip -p parent.zip 'coupled-state.npz' > 'annulus/coupled-state.npz'
-          echo '99623fed03fa4cb0b78a59c644280d4961e297b03cecf613bbe167d6c8cd65e6  annulus/coupled-state.npz' | sha256sum -c -
-      - name: Extend the final physical jet of the independently certified twenty-percent sphere
+          unzip -p parent.zip 'pivot-3.npz' > 'annulus/pivot-3.npz'
+          echo '3ad625aa350f0408b60da92c38245fff10f91a4bc0d835a37107c69ffc2c0f6a  annulus/pivot-3.npz' | sha256sum -c -
+          id=16711242844
+          for delay in 0 60 180 420 960 1800; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > previous.zip; then break; fi
+          done
+          echo '4c01bf4b344ceb826c7b5c63d1751fd197a0bc6f273eb92747e5989c9b941d24  previous.zip' | sha256sum -c -
+          unzip -p previous.zip 'local-0.npz' > 'annulus/local-0.npz'
+          printf '%s  %s\n' '3e7fce7fd1abb83c3065e37bf6e2cb962da859c702f15807d951c482894f5def' 'annulus/local-0.npz' | sha256sum -c -
+      - name: Refine the nine independent physical positions with a derivative trust region and off-lattice curvature feedback
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
