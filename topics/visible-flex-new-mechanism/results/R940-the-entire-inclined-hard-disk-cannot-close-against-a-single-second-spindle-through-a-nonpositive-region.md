@@ -15,7 +15,7 @@ $$
       (b\cos w\cos(t/b),\,b\cos w\sin(t/b),\,Z_b(w)),\quad
       Z_b'(w)=\sqrt{1-b^2\sin^2w},\quad |w|\le\pi/2 ,            \tag{2}
 $$
-with the same height primitive up to one additive constant per pose. Allow any $0<b_0\le1$ initially and **any $b_1>0$** finally where (2) is defined. The axis need not be the first spindle axis. The region between the two pieces may have any topology with $K_0\le0$. These assumptions are incompatible.
+with the same height primitive up to one additive constant per pose. Allow **any $b_0,b_1>0$** where (2) is defined. The axis need not be the first spindle axis. The region between the two pieces may have any topology with $K_0\le0$. These assumptions are incompatible.
 
 ## The required external motion on the enlarged disk
 
@@ -47,18 +47,20 @@ The polar-direction test uses the observation from the global construction that 
 $$
  N=\sqrt{1-b^2\sin^2w}\,e_{\rm rad}+b\sin w\,u .
 $$
-Indeed the displayed choice gives positive circular curvature for the convention $dN$, so it is the exterior choice at a maximum. Its circular curvature has magnitude
+Indeed the displayed choice gives positive circular curvature for the convention $dN$, so it is the exterior choice at a maximum. Here it suffices to use the formula on the open strictly positive initial locus outside (1). Its circular curvature has magnitude
 $$
                \frac{\sqrt{1-b^2\sin^2 w}}{b\cos w}.
 $$
-If $b_0<1$, the second initial normal image omits neighborhoods of $u,-u$ immediately. For $b_0=1,b_1<1$, the displayed curvature would be unbounded as $|w|\to\pi/2$ at the terminal pose, impossible on the compact $C^2$ surface. Hence $|w|$ stays bounded away from $\pi/2$. For $b_0=1,b_1>1$ this follows from the domain of (2). This proves the omission in every remaining case.
+If $b_0<1$, the second initial normal image omits neighborhoods of $u,-u$ immediately. For $b_0=1,b_1<1$, the displayed curvature would be unbounded as $|w|\to\pi/2$ at the terminal pose, impossible on the compact $C^2$ surface. Hence $|w|$ stays bounded away from $\pi/2$. For $b_0=1,b_1>1$ this follows from the domain of (2). For $b_0>1$, approach to either normal pole would require $b_0|\sin w|\to1$ with $\cos w$ bounded below. Then the circular curvature would tend to zero. The other principal curvature is its reciprocal in magnitude, since (2) has metric $dw^2+\cos^2w\,dt^2$ of curvature one, with the two displayed coordinate curves principal. This contradicts bounded curvature of the initial surface. Thus in every remaining case no sequence of exterior supporting normals of the second piece can approach either pole.
 
 Approximate $u$ and $-u$ by regular directions within the omitted neighborhoods. Their supporting points must satisfy (1). Passing to limits yields
 $$
           |u_x|+.29|u_z|\le.158,\qquad
           |u_y|\ge\sqrt{1-(.158/.29)^2}>.838 .
 $$
-Take regular directions in the two rectangles sufficiently close to $v=0,\ s=1.733$. Their dot products with $u$ have opposite signs and magnitudes greater than $.79$, since $.838\sin(1.735)-.158(.165)>.79$. Thus $u\cdot e_\pm=b_0\sin w_\pm$ implies that the two material sines have opposite signs with magnitudes exceeding $.79$.
+If $b_0>1$, choose $n=(0,-u_z,u_y)/\sqrt{u_y^2+u_z^2}$. Both $n$ and $-n$ violate (1) strictly since $|n_z|\ge |u_y|>.838$. Approximate them by regular directions still violating (1). Their supports are on the second piece, and $b_0\sin w$ tends to zero at both since $n\cdot u=0$. Thus $w\to0$ and the two circular radial unit vectors tend to $n$ and $-n$, respectively. The support separation tends to $2b_0$. The initial diameter gives $b_0\le 1.001$ in this case as well.
+
+Take regular directions in the two rectangles sufficiently close to $v=0,\ s=1.733$. Their dot products with $u$ have opposite signs and magnitudes greater than $.80$, since $.838\sin(1.735)-.158(.165)>.80$. Thus $u\cdot e_\pm=b_0\sin w_\pm$ implies that the two material sines have opposite signs with magnitudes exceeding $.80/1.001>.79$.
 
 In the terminal frame, integrate the height derivative between these latitudes. The allowed endpoint coordinates require $b_1\le 1/.79$ even if it exceeds one. With $y=\sin w$ the axial separation alone is bounded below by
 $$

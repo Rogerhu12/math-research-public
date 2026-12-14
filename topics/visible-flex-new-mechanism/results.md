@@ -1,6 +1,6 @@
 # results：当前结论与完整历史索引
 
-- [整斜口硬盘排除第二纺锤盖](results/R940-the-entire-inclined-hard-disk-cannot-close-against-a-single-second-spindle-through-a-nonpositive-region.md)。两簇正支撑弦须缩短>.919；漏极方向逼出轴向差>1.24，排除任初系数≤1的单个第二纺锤盖加全非正余域。
+- [整斜口硬盘排除第二纺锤盖](results/R940-the-entire-inclined-hard-disk-cannot-close-against-a-single-second-spindle-through-a-nonpositive-region.md)。两簇正支撑弦须缩短>.919；漏极方向逼出轴向差>1.24，直径还逼初系数≤1.001，排除任初末系数的单个第二纺锤盖加全非正余域。
 - [补盘两正支撑必须相互靠近](results/R940-two-positive-support-patches-of-any-spindle-completion-must-approach-by-more-than-eight-tenths.md)。初径≤2.002、达≥.2 的原球面硬盘，任共靶1 ppm大动补全，两簇真实支撑点的跨簇弦均须缩短>.852。排除单刚盖加全非正余域。
 - [各向线性流保整管](results/R940-an-anisotropic-linear-flow-gives-a-larger-position-and-normal-window-on-all-142-links.md)。原142全时位置差≤.0054、单位法差≤.054，曲率过则全管过。只控到旧像的距离可放至.0002174。独立静态拼接允许中心差.0053与法差.0536，不限切向改标。
 - [原中靶整时低于92.05 ppm](results/R940-the-1565-term-physical-motion-with-the-same-true-middle-and-a-perturbative-curvature-test.md)。1565项真位置修正，同一闭球保全142段，实峰>92.032。管≥.2986651，材>.30008D兼像正。
