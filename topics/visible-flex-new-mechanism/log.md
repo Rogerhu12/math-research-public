@@ -430,3 +430,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 12:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [双向局部场 burst97](scripts/r940_a_local_two_direction_physical_fit_on_the_other_forty_span_contact_at_angle_97.py)。第二簇方向同时按真实全时段位移修正，检全部受影响闭格。
 
 - 2026-12-14 12:07:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 校准场自身两条Codazzi开始联算，从完整.04保留全部九剖面与形分量，真实Gram与曲率均由校准后笛卡尔位置核验。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
+
+- 2026-12-14 12:07:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [逆材料指数映射四角实检](results/R940-four-inverse-material-jacobians-for-both-metric-signs-and-a-common-target.md)。共靶只测原标G和四个二阶矩阵即包实际改标两号；K≤11.21、材偏≤.0001、协变导≤.010、靶同参考时，原标.886 ppm足精确谱1 ppm。 续全域位置和曲率。

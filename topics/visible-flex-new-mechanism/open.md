@@ -31,6 +31,8 @@
 
 ## D cap　真位置改形与同一共同度量
 
+[逆材料指数映射四角实检](results/R940-four-inverse-material-jacobians-for-both-metric-signs-and-a-common-target.md)。共靶只测原标G和四个二阶矩阵即包实际改标两号；K≤11.21、材偏≤.0001、协变导≤.010、靶同参考时，原标.886 ppm足精确谱1 ppm。 续全时材料响应。
+
 [一标量十次几何的整球坐标](results/R940-a-single-transverse-scalar-with-degree-ten-geometry-for-the-entire-nearby-thick-sphere.md)。母物沿 LX 直伸，图域全包 .002076 管，带各向支撑的邻姿均唯一成图。两阶喷十次矩阵给真整管，逆材料标签测全部谱。 续整域真两号与改标。
 
 [真法图和双材料改标整球检验](results/R940-normal-height-and-material-diffeomorphism-tests-on-the-actual-thick-forty-span-motion.md)。四十区间母物可开法高.0049、斜率.010、端高.000155，给两号焦门和同g严谱则可磨光到真整管>.100002D、材>.30004D及像正。固定改标后有凸充分式。 续法图及双切向实校。
