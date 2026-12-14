@@ -2,7 +2,7 @@
 
 **Numerical experiments.** Use the same [calibrated 40-span controls and Hermite comparison](./R940-square-densities-and-the-shear-of-the-physical-octants.md#solving-omitted-clocks-separately-with-the-unchanged-hermite-tensor). Each calculation recovers an actual spatial height, two inverse material coordinates and a scalar restoring the physical area by quadrature. The comparison is held fixed. Each independent retest uses the actual inverse-map differential and physical two-jet. The common Hermite data describe the numerical comparison in the chosen chart. No all-space smoothness or complete spectral certificate is inferred from these finite tests.
 
-The angle count is the number of intervals in one quadrant. The radial count gives sites per each of the 102 spans. The focal margin is $1-.29871\max_i|k_i|$ for the corrected position. The movement is the maximum sampled norm after the final area adjustment. The slope is the maximum sampled operator norm of the graph differential on the old tangent plane before that adjustment. The peak coordinates are given on the original side of the inverse material map. The scalar area adjustment is recomputed separately on each test grid.
+The angle count is the number of intervals in one quadrant. The radial count gives sites per each of the 102 spans. The focal margin is $1-.29871\max_i|k_i|$ for the corrected position. The movement is the maximum sampled norm after the final area adjustment. The slope is the maximum sampled operator norm of the graph differential on the old tangent plane before that adjustment. The peak coordinates are given on the original side of the inverse material map. Unless stated otherwise the scalar area adjustment is recomputed separately on each test grid.
 
 Keep the same parent graph archive 16759963874 SHA-256 2895ba83fca678d7b8b5ad9d209bf327b9c84bea6092807f38b46e848c5a9722, retained.npz SHA-256 c476ed439e6c2f825dfd492c428fc0fbb1c8cda6bd695baa8bf601f07aa6989a. Input hashes and the full restoration paths are in the workflows.
 
@@ -94,3 +94,32 @@ There are 19266 coefficients. Use 960 angular intervals and four meridian points
 | retained.npz | cb26148ed2d59aadae34d4fbfdeac04b407581c646bdfccb51f8e6d37575206e |
 | retested.npz | 3b3fc93a76fd972e06dc710d066ccd0eff706aaea66699c18d4235536f1ee21e |
 | Tables | 2d4cb94fca242f80df60b88995841088cf6a3de3d1ce1eaa0764304ca0724ecb |
+
+## Two spatial grids with a frozen area correction
+
+[Script](../scripts/r940_solve_the_coarse_and_hermite_peak_rows_jointly_with_one_actual_area_correction_on_every_retest.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/509413968f2e7aa9895dc36fedf047a4f600781e/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 509413968f2e7aa9895dc36fedf047a4f600781e, [run 49310383471](https://github.com/Rogerhu12/math-research-public/actions/runs/49310383471), job 151726038293. For each clock train on the full $4\times960$ grid and a growing selection from the $7\times1200$ grid, with four groups of 180, 140, 115 and 95 iterations. Start from the parent graphs of the original comparison. Recompute the area correction in each step only on the latter grid, then use that same scalar on **all** other grids. The maximum among both training grids and the five final graphs is 72.57658 ppm. The largest independent value is 78.79489 ppm. At 30, 35 and 54.5 the finest radial retest peaks at precisely the same latitude $v=.42393125$, absent from either training grid. The interpolated target and the poses both have to be checked at intervening radial labels. All the focal margins in the three tables are positive. This does not lower the all-time bound.
+
+| Clock | Angles | Radial sites | ppm | $v$ | $\phi$ | Focal margin | Movement | Slope |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 720 | 5 | 76.21079 | 0.2954000 | 0.7810348 | 0.0002794 | 0.00002025 | 0.00045487 |
+| 30 | 720 | 5 | 73.93737 | 0.2760200 | 0.5628687 | 0.0005712 | 0.00002955 | 0.00065791 |
+| 35 | 720 | 5 | 73.89542 | 0.1788200 | 0.6195919 | 0.0004100 | 0.00003338 | 0.00076535 |
+| 54.5 | 720 | 5 | 62.48260 | 0.2855400 | 0.8661196 | 0.0079884 | 0.00005397 | 0.00108243 |
+| 60 | 720 | 5 | 58.70212 | 0.2988000 | 0.7613999 | 0.0102732 | 0.00005524 | 0.00147953 |
+| 0 | 1680 | 6 | 72.25174 | 0.1246333 | 0.7835282 | 0.0002795 | 0.00002025 | 0.00045490 |
+| 30 | 1680 | 6 | 74.14109 | 0.2744333 | 0.5638037 | 0.0005659 | 0.00002956 | 0.00065777 |
+| 35 | 1680 | 6 | 76.38634 | 0.2744333 | 0.5638037 | 0.0003993 | 0.00003338 | 0.00076643 |
+| 54.5 | 1680 | 6 | 63.52059 | 0.2863333 | 0.8667430 | 0.0079880 | 0.00005397 | 0.00108869 |
+| 60 | 1680 | 6 | 60.70521 | 0.2976667 | 0.7713732 | 0.0101803 | 0.00005524 | 0.00148358 |
+| 0 | 1200 | 8 | 72.16750 | 0.2694750 | 0.3704461 | 0.0002845 | 0.00002025 | 0.00045487 |
+| 30 | 1200 | 8 | 78.14862 | 0.4239313 | 0.4306600 | 0.0005777 | 0.00002956 | 0.00065768 |
+| 35 | 1200 | 8 | 78.79489 | 0.4239313 | 0.4306600 | 0.0004024 | 0.00003338 | 0.00076614 |
+| 54.5 | 1200 | 8 | 68.59526 | 0.4239313 | 0.4306600 | 0.0079881 | 0.00005405 | 0.00108821 |
+| 60 | 1200 | 8 | 60.70519 | 0.2983750 | 0.7670722 | 0.0102167 | 0.00005527 | 0.00148717 |
+
+| Object | SHA-256 |
+|---|---|
+| Archive 16769391317 | fbee7b424e1cb63e6d979b628931cafd6ab9bc78c2475c78797073b0a2d9f94c |
+| retained.npz | 0b3d2c287d828b057db7ffde20e58e2ac0bc202d1cb9674f22f2430170f64cbe |
+| retested.npz | a300f19a01844c5623920f568ac048f2570170bc40bb562779acca11f0870110 |
+| Tables | f765067073bcdb8163a879aea3de318f901b642a633c5ed1b135ef5386f73632 |

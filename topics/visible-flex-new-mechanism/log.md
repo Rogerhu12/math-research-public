@@ -148,3 +148,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 15:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [八谱矩阵](notes/R940-eight-signed-physical-matrices-and-a-free-metric-in-the-quartic-control-update.md#the-first-79208-signed-matrices-on-the-free-quartic-controls)。49307029216 / J151714131605 的9901次选点、79208矩阵真四次物更新。统一比较网75.558285→74.795746，独网76.280291，尚无全域降幅。
 
 - 2026-12-14 15:05:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [短测地逆图贯通整链接](results/R940-four-polynomial-tests-for-an-entire-time-link-between-two-registered-physical-positions.md)。两端真导数作四个六次双谱检验，整管由曲率多项式和全程增量转移。物理仿射、材短距≤.0001、|K|≤11.21、导差≤.001时端.72 ppm足保全时1 ppm，尚缺实端。 续全域位置和曲率。
+
+- 2026-12-14 15:06:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。定靶双网、同一物与面积标量的五姿。两训练网72.57658，三种独网峰78.79489；30、35、54.5在新径网均峰于v=.42393125。
