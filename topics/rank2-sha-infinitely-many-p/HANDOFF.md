@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：9c85632247557ed653b2eba7d40d0cb62e8f2783
+最近读过的提交：f9e4d92d0dcc5f891d5a7d6b2166f49745e693b7
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。$E_{225}:y^2=x^3+225$ 的代数与解析秩均二。89主部为零（R1516），17、29、41主部有限（R1568）；有限计算不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留所有入口及完整证明链接。
 
@@ -69,10 +69,10 @@ $E_{-39}$ 固定十二次核、$E_{41}$ 全混合迹/闭圈矩/标记等分布�
 
 ## 新增数学结论
 
-### R3650：At most one moving cubic color carries a single class pair at any large prime and the unshifted Artin color is always clear
-
-固定有限三次颜色的真实类数满足 h_{a,p}=O(p)、不同两色 h_{a,p}h_{b,p}=o(p²)，未移色 h_{1,p}≤(3/4+o(1))p<p；证明用真三次单位判别式下界、Louboutin精确正核公式及绝对Euler系数滤因子，不以有符号系数作正性比较。因此全部颜色合成域的p类群至多一个Fp²标准S₃对、指数p；密度一所有颜色全消。原F19/F37的三次除点子域中每个足够大惰p至少一条类群全消，并沿其单一全分歧野塔保持。此结论给严格无野切空间刚性，但保留原全驯角色的野有限条件仍须另证。[完整证明](results/R3650-at-most-one-moving-cubic-color-carries-a-single-class-pair-at-any-large-prime-and-the-unshifted-artin-color-is-always-clear.md)。
-
 ### R4332：Every growing mixed capitulation space lifts to all orders in its own direction and lies in one explicit pencil of two pure Cassels–Tate heights
 
 在原389a两方向矩形中，真实混合塔点对偶的增广局部化恰 R^{d_ℓ}⊕(R/Y)^4，d_ℓ为原usual实际cap的可除秩。证明由全部四条原点迹的统一p^n界构造全部不变点泛函，再经自对偶普通Selmer复形把cap的唯一原U代表提升到本方向所有有理阶；故 U_ℓ⊂ker(x²A+y²B₂)，A、B₂是真纯二阶CT。正规交替铅笔迫不同反射轨道cap直和且增长轨道≤s/2；任k轨道非零关系产生次数≤k−2的多项式核向量。未证明此铅笔在无穷p正规，亦未排除纯I支额外usual类。[完整证明](results/R4332-every-growing-mixed-capitulation-space-lifts-to-all-orders-in-its-own-direction-and-lies-in-one-explicit-pencil-of-two-pure-cassels-tate-heights.md)。
+
+### R4336：The actual mixed torsors are totally isotropic on the full square while their directional first differences read the pure height pencil
+
+真实二维仿射torsor在完整p^n平方域的CT两两为零；证明对N²整table同时处理两个坐标的0、1、2次幂和以及除N后的equivariance carry，连同原普通局部homotopies。任非例外混合方向的真一阶差读(x²A+y²B₂)/(2N)，其reduced循环不变群长ns+O(1)。若两纯轴为I且所有非零平方斜率铅笔非退化，则本真三行在完整reduced群给((Z/N)[G]/I²)^s、核一致有界且全各向同性，得全平方长≥6ns−O(1)、秩零反射域长≥2ns−O(1)。这是条件下界，未给能排除原U的独立上界。[完整证明](results/R4336-the-actual-mixed-torsors-are-totally-isotropic-on-the-full-square-while-their-directional-first-differences-read-the-pure-height-pencil.md)。
