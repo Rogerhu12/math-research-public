@@ -1,0 +1,18 @@
+name: Cover the area of the true parabolically cut initial macro spindle
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_certify_the_parabolic_initial_cap_area_at_fixed_diameter_and_marked_distance.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  area:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip -q install python-flint==0.8.0
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_certify_the_parabolic_initial_cap_area_at_fixed_diameter_and_marked_distance.py
