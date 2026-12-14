@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4179（A single hypergeometric convolution of the unprojected norm correspondences reads both original Fermat first digits）**。在p=6N−1，原两曲线数位恰−2[u^N]K(u)Σa_{3j+1}(F_q,p)u^j÷[u^N]K(u)Σ(3j+1)a_{3j+1}(f₀)u^j，分母单位。K为固定E(u)^−3·ux′/x乘Σ(−1)^d(1/3)_d(1/6)_d x^d/(1/2)_d²，J=1/x=−(v+729/v+54)/108。G商、b=−C/(a²X²)、真留数给精确矩递推；S、W直接使H和ω同变，故τ不变且独立强迫τ(1)单位。仅需∞处未投影原norm m≡1 mod3、m≤(p+3)/2，所有投影系数不再随p变；原卷积非零仍待证明。[完整证明](results/R4179-a-single-hypergeometric-convolution-of-the-unprojected-norm-correspondences-reads-both-original-fermat-first-digits.md)。
+
 - **R4175（One fixed rational linear functional reads both moving Fermat digits via the holomorphic line of a weight-three CM motive）**。固定12维商V的整个SS取值方向为一个有理λ的归约，λ(1)=1，τ_p(x)=τ_p(1)λ̄(x)，且τ_p(1)每个大惰p单位。level12的固定weight3 CM t=η(2z)³η(6z)³、Bol deRham及3处斜自伴对应先给holomorphic线实现；另独立由order18正规化群G的整平均证明：L(3C)^G=<1,J>，L L(C)不变量=<2+9J>，所以V^G维1、λ(J)=−2/9。两原U/p=−λ([R_q,p])/λ([DH])；原两个输入向量仍随p变。[完整证明](results/R4175-one-fixed-rational-linear-functional-reads-both-moving-fermat-digits-via-the-holomorphic-line-of-a-weight-three-cm-motive.md)。
 
 - **R3678（The original mixed Fermat digit on the elliptic subgroup of the universal vector extension and the first three coefficients of the inverse Rubin angle）**。原universal vector extension有真椭圆子群ker(v^p−S/C)，由P↦(Fr P,S(P)/C)给出，全部固定旧挠点规范提升位于其中。三原polar截面限制后等于同一逆标记椭圆函数Jα的导数；h_j=[T^{p−1+j(p²−1)}]Jα满足h₀η=Cη00、h₀ν=h₁ν=0及b²h₂ν=2Cη00 A modp。Bockstein保真刚化系数、全tame Fourier/CRT读原逆Rubin角，故h₀ν∈p²；原usual无限还迫h₂ν=0且h₀ν/p²+h₁ν/p=0 modp。首槽正是R3682纯权p值，未证无穷小估值。[完整证明](results/R3678-the-original-mixed-fermat-digit-on-the-elliptic-subgroup-of-the-universal-vector-extension-and-the-first-three-coefficients-of-the-inverse-rubin-angle.md)。

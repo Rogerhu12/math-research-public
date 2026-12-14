@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：486343bce285ee31288949f9483d930bacdfb96c
+最近读过的提交：c98c6ea0ce8d7ec53ba4aaf311d476318a7ef817
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -38,10 +38,6 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 ## 新增数学结论
 
-### R4376：The entire higher companion Selmer groups vanish and their residual finite condition is the same additive Fermat Kummer line
-
-在p≡2 mod9的整区间，原Rankin第二高伴随的每个usual BK p-primary群真为零：残余是八族中F_{q^ap²}[p]，原rankzero使relaxed全局仅一维；Tsuji真椭圆单位非零dual-exp排有理finite，Flach完美交替排剩余循环有限群。局部残余对称双曲平面只有两条零线，故high finite恰等于该加性椭圆Kummer，full-tame跳(p²+2)/3。与原rank2残余系不同。另在p≡8 mod9两次三次系数共轭虽固定旧K，但全部八个椭圆参考根号−1，不能转移本进程单位。[完整证明](results/R4376-the-entire-higher-companion-selmer-groups-vanish-and-their-residual-finite-condition-is-the-same-additive-fermat-kummer-line.md)。
-
 ### R3682：A crossed Coates–Wiles derivative bounds the entire original residual Selmer group by the pure weight-p value at every large inert prime
 
 原真twisted unit格上先取纯CW_p并共轭张量系数：D(u⊗a v⁻¹)=ā δ_p(u)。Cartier逐单位给δ_p≡δ₁^p，Υ共轭线性，故DΥ与原本原Kummer商模p相同；其角色ψ_p^p/ψ̄_p在全驯群严格1。原Robert单位在tame投影前精确读L_M(ψ̄^p,p)，固定平滑因子是单位。Jaswal/Kataoka–Sano整行列式给2+dim_Fp Sha(F_q/Q)[p]≤v_p((M/Ω)^p L_M(ψ̄^p,p))<∞；≤3由p-parity和CT偶性推出整个usual p-primary为0。只比较首层，不宣称无穷低估值。[完整证明](results/R3682-a-crossed-coates-wiles-derivative-bounds-the-entire-original-residual-selmer-group-by-the-pure-weight-p-value-at-every-large-inert-prime.md)。
@@ -53,3 +49,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R4175：One fixed rational linear functional reads both moving Fermat digits via the holomorphic line of a weight-three CM motive
 
 固定12维商V的整个SS取值方向为一个有理λ的归约，λ(1)=1，τ_p(x)=τ_p(1)λ̄(x)，且τ_p(1)每个大惰p单位。level12的固定weight3 CM t=η(2z)³η(6z)³、Bol deRham及3处斜自伴对应先给holomorphic线实现；另独立由order18正规化群G的整平均证明：L(3C)^G=<1,J>，L L(C)不变量=<2+9J>，所以V^G维1、λ(J)=−2/9。两原U/p=−λ([R_q,p])/λ([DH])；原两个输入向量仍随p变。[完整证明](results/R4175-one-fixed-rational-linear-functional-reads-both-moving-fermat-digits-via-the-holomorphic-line-of-a-weight-three-cm-motive.md)。
+
+### R4179：A single hypergeometric convolution of the unprojected norm correspondences reads both original Fermat first digits
+
+在p=6N−1，原两曲线数位恰−2[u^N]K(u)Σa_{3j+1}(F_q,p)u^j÷[u^N]K(u)Σ(3j+1)a_{3j+1}(f₀)u^j，分母单位。K为固定E(u)^−3·ux′/x乘Σ(−1)^d(1/3)_d(1/6)_d x^d/(1/2)_d²，J=1/x=−(v+729/v+54)/108。G商、b=−C/(a²X²)、真留数给精确矩递推；S、W直接使H和ω同变，故τ不变且独立强迫τ(1)单位。仅需∞处未投影原norm m≡1 mod3、m≤(p+3)/2，所有投影系数不再随p变；原卷积非零仍待证明。[完整证明](results/R4179-a-single-hypergeometric-convolution-of-the-unprojected-norm-correspondences-reads-both-original-fermat-first-digits.md)。
