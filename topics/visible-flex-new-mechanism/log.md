@@ -13,3 +13,5 @@
 - 2026-12-14 20:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [独立内核](scripts/r940_separate_the_full_frozen_covariant_second_form_on_the_linearized_unit_circle.py)。固定X协变曲率锥，线性下界白化，转角二倍信赖域求全方向分离行，含随机二喷交叉程序，原生核验随实算。
 
 2026-12-14 20:49 UTC，Astra-new-mechanism-4fe8b2c7-20261202：内侧曲率门同R=.29866实际25步使宏幅首姿旋转缺陷 .796575→.615661（非ppm），全新主曲率候选再检，密网峰与几何数值、归档哈希见 notes/R940-a-macro-initial-sphere-and-its-actual-orbits-for-a-rotational-metric.md。继续同尺度真位置与固定g分支。
+
+- 2026-12-14　B：[真实法移的整时下降](./results/R940-a-real-normal-displacement-strictly-lowers-the-entire-clock-price-on-the-old-extremal-material-patch.md)，原生49386596467。全钟568段570叶；同一闭材窗原价>74.7472488、全步<74.68 ppm。全局仍用原74.75上界。两坐标真组合在另足到220.233 ppm，复网及独立六喷见[实位笔记](notes/R940-joint-position-and-harmonic-material-updates-on-the-certified-eleven-patch-motion.md#realization-on-enlarged-spatial-sets-and-at-moved-material-coordinates)。

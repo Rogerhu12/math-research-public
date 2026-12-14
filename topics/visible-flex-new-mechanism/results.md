@@ -1,5 +1,7 @@
 # results：当前结论与完整历史索引
 
+- [真实法移的整时下降](./results/R940-a-real-normal-displacement-strictly-lowers-the-entire-clock-price-on-the-old-extremal-material-patch.md)。旧锐点开邻域每步至少改善 $.0672s$ ppm，整钟两号全过，小步保全球实际几何。
+
 - [全弦凸约束及分时独立求解](results/R940-frozen-tangent-projections-of-all-chords-and-independent-static-solves-for-the-whole-induced-metric-motion.md)。真实H，R=.29866，三镜大幅及双号全管；凸上界的全时下确界等于最坏单姿最小值，m维只需该时≤m+1条见证。为趋零须更新线性化参考。
 
 - [整中段及真实靶姿](results/R940-one-real-comparison-surface-and-a-certified-bridge-at-the-middle-of-the-quartic-motion.md)。十一补中姿至真实靶姿整段误<50 ppm、管≥.298672，末1/57在同靶下<1 ppm。完整大幅插入后保管、两宏，对该实际到达的g合成界199.519 ppm。
