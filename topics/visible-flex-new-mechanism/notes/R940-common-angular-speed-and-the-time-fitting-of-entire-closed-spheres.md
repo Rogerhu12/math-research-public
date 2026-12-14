@@ -137,3 +137,19 @@ Use the script's two levels of spatial meshes and three thresholds per level. Re
 | 139 | 35.9786 | 34.2629 | 32.8347 | .985163 |
 
 The four sampled peaks improve. At the initial pose over sixty thousand active rows already enter the first second-level solve. This approach has not appreciably reduced the broad RMS error there. The table is a fitting-grid test at four poses. Next, share the corrections between the adjoining links and check the resulting entire motion on a different grid.
+
+
+## A continuous change of the original motion
+
+[Run 49222296314](https://github.com/Rogerhu12/math-research-public/actions/runs/49222296314), job 151426488164, [script](https://github.com/Rogerhu12/math-research-public/blob/a75b4dac947931616abb50cc897fbf6da44b0f82/topics/visible-flex-new-mechanism/scripts/r940_dyadic_cartesian_pulses_on_the_whole_fixed_middle_motion.py), arguments 2 64 2 90 1, same geometry and archives. SHA-256 of the final first-half coefficients eb3490cb3767f8ed12876823255db5ba59b64fcd01f86e2c0d25e071cf67bbbc, SHA-256 of the ordered validation measures 21020a78d5abac98e7a0a0013ce7a30d156dd9e6aed079ea1cd26b98a6440daa.
+
+Use the third radial control mesh of the cubic construction with 64 angular spline intervals, and the same three physical pole coefficients. Fit each vertex shared by two consecutive segments. Insert midpoints, using linear interpolation for the first guess and correcting at the new sites. Repeat at the quarter sites. The middle has exactly zero correction. Extend the coefficients by linear interpolation in each quarter-link and by exchange of axes and reversal of time. This is a spatially $C^2$ field continuous in that topology. Each change on the original affine pieces remains affine on every quarter. Each change on a cubic retains degree at most three. The comparison metric is still the original middle.
+
+There were 18 active vertices, 17 active midpoints and 12 active quarter sites on the 384 by four-offset fitting grid at threshold 90 ppm. The highest retained error there on the activated sites was 90.575 ppm. Independent checks use 480 angular intervals, five radial offsets and eight equal time subdivisions per link.
+
+| First half | Old ppm | New ppm | Worst new time in link units | Focal product | Maximum change of position |
+|---|---:|---:|---:|---:|---:|
+| Affine | 102.474 | 99.778 | 35.5 | .997931 | .000016320 |
+| Cubic | 90.198 | 90.198 | 43.75 | .998563 | 0 |
+
+The sampled initial gap is $.8964603263$, the initial outer radius $1.493204931$. No cubic site was changed. On this independent check the affine maximum moved from 37.75 to 35.5. The missed spatial peaks are significant, and the numbers do not provide an interval estimate. The old 106 ppm bound still applies to the old positions. Next, increase the material resolution of the active test on each original segment.
