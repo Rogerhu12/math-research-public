@@ -334,3 +334,5 @@
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_bound_the_cylindrical_perturbation_of_all_five_latest_collections_of_normal_fields.py` 仅按五份实际紧支改正档验圆柱一喷阈值.003，补记49254028288失联的输出。
 
 - B applied the independent-world integral test to the two specified raw short receivers, with the complete hard rim. The actual two-disk necessary price exceeds .0657; a one-ppm radial correction must change the two log-radius slope fields by a summed sup norm above .131. D checked the normal-envelope and quadrature-covering argument. [Proof and two native receipts](results/R940-two-actual-short-spindle-returns-require-more-than-six-percent-metric-error-under-every-interior-registration.md).
+
+- 2026-12-14 09:37:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 将HANDOFF根段旧数学入口收拢至 notes/2026-12-14-earlier-root-handoff-before-the-three-defect-transfer.md，保留当前固定g精化、宏幅三模及三缺陷全域界；任幅正非平腰转移按未补边界条件继续。
