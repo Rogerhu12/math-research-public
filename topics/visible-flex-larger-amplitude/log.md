@@ -349,3 +349,5 @@
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R4163. Pay for the corrugated initial metric, leave the slow compensator through a certified path, and use one common clock for three complete pressure motions.
 
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R4155. Certify every release parameter and spatial rectangle of an independent corrugated entrance, then continue three whole motions on that one fixed initial metric.
+
+2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3736. Retain the underlying central Gram and pressure signs in local full-time tests rather than adding their absolute prices separately.

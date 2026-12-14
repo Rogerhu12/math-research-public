@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 1b49e1f61722a2b1e291ae746f4a1ff87e239abe
+Latest README comparison: 5756713c7f804f6d1da29636d64608f739767b83
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: 1b49e1f61722a2b1e291ae746f4a1ff87e239abe
 
 ## 最近结论
 
-[R4155](results/R4155-an-independent-corrugated-entrance-without-an-exit-compensator.md) 另一固定初面的全域入口<.008605 ppb，退出时无补偿场；同一该参考有两次整程真降至<3.972。
+[R3736](results/R3736-direct-signed-tests-of-the-central-pressure.md) 原压力36弧关键径条在全时全角下作联合符号检验，给后续整弧覆盖方法。

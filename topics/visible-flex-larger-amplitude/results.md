@@ -307,3 +307,5 @@
 - [R4163](results/R4163-three-whole-motions-on-the-corrugated-reference.md) 固定R4143初面、度量及同一入口，三条完整运动给两次真降，最终<3.317 ppb，入口仍<.007927。
 
 - [R4155](results/R4155-an-independent-corrugated-entrance-without-an-exit-compensator.md) 另一固定初面的全域入口<.008605 ppb，退出时无补偿场；同一该参考有两次整程真降至<3.972。
+
+- [R3736](results/R3736-direct-signed-tests-of-the-central-pressure.md) 原压力36弧关键径条在全时全角下作联合符号检验，给后续整弧覆盖方法。
