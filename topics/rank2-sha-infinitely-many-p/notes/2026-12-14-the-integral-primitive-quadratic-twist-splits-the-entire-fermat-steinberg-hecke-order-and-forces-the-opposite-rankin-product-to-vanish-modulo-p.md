@@ -1,7 +1,5 @@
 # The integral primitive quadratic twist splits the entire Fermat Steinberg Hecke order and forces the opposite Rankin product to vanish modulo p
 
-*Draft for independent review before result registration.*
-
 Let $q=19,37$, $N=3q^2$, $K=\mathbf Q(\sqrt{-3})$, $\epsilon=\epsilon_K$ and $w=\theta_K(\nu)$ for the rank-two cubic Fermat label $\nu$. Write $\sigma=\operatorname{Ind}_K^{\mathbf Q}\nu$. Suppose $p$ is a sufficiently large inert prime satisfying the [unit condition at the two Artin refinements](2026-12-14-the-fixed-weight-ordinary-cotangent-at-the-two-fermat-artin-refinements-and-an-exact-fourier-coefficient-of-the-supersingular-lift.md). Work over the unramified integer ring $\mathcal O$ of the fixed markings with residue field $k$, enlarged unramified if necessary. Let $S$ be the integral Fourier lattice of the entire good-Hecke-primary part $eS_3(Np,\epsilon)$ with residual representation $\omega_{\rm cyc}\sigma$. Denote its full integral Hecke algebra, including $U=U_p$, by $\mathbb T$. The primitive quadratic twist $C$ interchanges normalized eigenforms $g$ and $g^\epsilon$ in characteristic zero. We extend this permutation linearly over the coefficient base.
 
 **Theorem.** The eigenspaces $S^+$ and $S^-$ of $C$ split $S$ integrally. Both have rank two, and
