@@ -387,3 +387,5 @@
 - [R3509](results/R3509-common-lower-bound-outside-inner-ninth-corrections.md) 旧九段R3433/R3477和其混合共享未改见证>.84530155045914 ppb；同方向新场价>.71053821642913。
 
 - [R3505](results/R3505-joint-pressure-field-on-the-ninth-interval.md) 同R2698初面第9片真峰(.77033049602996,.797103) ppb，相对R3433/R3477及其混合每个正步下降>.04819853s。
+
+- [R3501](results/R3501-compact-change-near-the-maximizing-material-point.md) 中央紧支D'合新九段R3505给同初面整段 (.82149148334853,.85432) ppb，相对R3473每个正步真降>.02284864s。
