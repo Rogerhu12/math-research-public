@@ -1,4 +1,4 @@
-name: Replay and scan all clocks at the exact witness and neighboring cells
+name: Replay the eighth-clock fit at the exact witness and neighboring cells
 on:
   push:
     paths:
@@ -227,8 +227,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16799324118/zip" > position-field.zip
-          echo '4482ed3df9ae6313ec402f6e18d9e0309f5789f86b1217e36894b2b5ff844595  position-field.zip' | sha256sum -c -
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16803285491/zip" > position-field.zip
+          echo '5884c0496681352c2d7481a08634837e898d1847028a1266b86c7213991150ed  position-field.zip' | sha256sum -c -
           unzip position-field.zip quarter-position-field.npz
       - name: Recover the actual physical positions and price every temporal piece
         env:
