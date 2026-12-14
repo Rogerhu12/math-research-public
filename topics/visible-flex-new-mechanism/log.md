@@ -190,3 +190,5 @@
 - 2026-12-14 18:28:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。启动75物三批全时74.50/74.75/74.90实域重价，旧定靶与压力的简表归入[专门索引](notes/R940-a-map-of-the-heat-flow-and-two-sided-reach-obstructions.md)。更改本题工作流。
 
 - 2026-12-14 18:32:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md)：C2真弦.107增极喷后.358854 ppm、实际.109为1.44175 ppm；另固定.107及R=1.16121663356真重塑使焦.93→.900006、误.464056 ppm；固定实际R=1.13718039043已续到真弦.100459424、.504851 ppm，下一实际.100470067为.849793 ppm未过.75 ppm续进门；冻结.103完整q/Q已.017014 ppm（M48、531结点），残差停在1.7e−8，原弦窗不动。新C2自由R/固定R整角移网格比.05249/.05026，C3为.03370，尚非宏幅。旧四参数固定g小弦已2.135e−12，过5e−12求解门。[早前同g与自由g](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md)保留原记录；真换像仍缺，整族界见C节。
+
+- 2026-12-14 18:33:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [短弦增长与大位窗](results/R940-a-short-chord-growth-bound-and-a-425-millionths-position-window-through-the-whole-motion.md)。距106基面全时≤.000425、主率半径≥.29866即真管；初≤.000070且保三镜则两宏量同刻。另全时统一.000175配.299。 续全域位置和曲率。

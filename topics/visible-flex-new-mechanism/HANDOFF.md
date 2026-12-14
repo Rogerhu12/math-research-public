@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：8fcf01b029fcebade3ac4627cd606c579190c809。
+最近已读公开根与本题 README 的提交：076d1826b69b7258f270ae7b4cb2a41d4413431f。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -33,6 +33,8 @@
 
 ## D cap　整闭球实位移
 
+[短弦增长与大位窗](results/R940-a-short-chord-growth-bound-and-a-425-millionths-position-window-through-the-whole-motion.md)。距106基面全时≤.000425、主率半径≥.29866即真管；初≤.000070且保三镜则两宏量同刻。另全时统一.000175配.299。
+
 [同坐标两号压力](results/R940-a-convex-potential-and-a-product-bound-for-the-two-reach-pressures-near-a-force-set.md)。无弧无直径时同一凸势的光顺Hess在两压方向分别取极值极限。零压力紧集承正力，双压在交球超额小于ε处的质量乘积至少为常数乘ε，且必多心混合；单侧可改善足的正力相中，固定内心的交球超额须低于任意三次下界。
 
 [固定初球及两侧管压力索引](notes/R940-a-map-of-the-heat-flow-and-two-sided-reach-obstructions.md)。保面积热流、同一度量极限、临界两号共同支撑及两件实物的接触证。极限一般只有C¹¹，仍缺固定g加密列。续[全域重价](scripts/r940_intermediate_bounds_on_the_full_sphere_with_every_layer_of_the_seventy_five_ppm_movie.py)。
@@ -40,4 +42,3 @@
 [整球分级](results/R940-lower-material-errors-on-every-pair-of-the-142-link-motion-by-opening-the-exterior-regions.md)。全12240对、142链接共一光滑靶严格75 ppm。另改首侧31钟一条位置记录后，.299≤全时最小管<.299088737、初径<2.98646035、同刻材>.30018D且像正。
 
 [全时实物与定靶索引](notes/R940-index-of-physical-changes-on-the-142-links-and-the-fixed-target.md)汇总实际位置/定靶续算；[本次归档](notes/2026-12-14-handoff-before-the-two-sign-reach-pressure.md)保留十九处195对、八处118对、250对及143结完整入口。当前同一靶四网四链接实测73.450 ppm，三钟双加密实测74.025 ppm，143结与142中点同靶独网96.367；这些尚无全域1 ppm或固定靶加密结论。
-
