@@ -445,3 +445,5 @@
 - 2026-12-14 13:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 B [全盘径改与角改应力式](results/R940-the-exact-nonlinear-spherical-stress-equations-on-the-full-moving-physical-cap.md)。真实径场的线性价仅用场值；全角改二次余可精确支付，保一块共角极片的实际宏幅输入任有限行可调。共同靶九姿拟合在未训练时刻仍超过1 ppm。
 
 - 2026-12-14 13:56:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。将真实三应变的内格位置二喷不动，将外展转为每侧一格五次零边喷，避开旧55..57与新66的重叠。
+
+- 2026-12-14 13:58:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。49299955636不改Hermite靶、前三轴及第四面积参数，单姿重求真实图和材图后54.5时独网269.89→67.35，五姿细网峰85.15且焦过，待整时推广。

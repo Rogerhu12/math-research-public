@@ -589,3 +589,26 @@ The peak among the omitted poses occurs at $v=.0531619,\phi=.3752457891787809$. 
 | 0.017 | 12 | c9885e11db26c10744fd4e68fbfa1f22f3352a8dee1a9932646ac14073d18f28 | 540fe09345838cdd58401362e539d78ffe7c0d99a40050caca4eb155d5776f89 |
 
 Archive 16757049329 SHA-256 24d973bf49c4ef389337a5696920465fb0acf78b43bd3fbb3d313c6589601732 contains the last trial. The source produces the listed digests before replacing the files at the next trial.
+
+## Solving omitted clocks separately with the unchanged Hermite tensor
+
+[Source](../scripts/r940_correct_the_actual_omitted_poses_against_the_same_frozen_hermite_tensor_and_both_curvatures.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/2a830dbebec5bc89c5bdff838e76e967052d24c8/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 2a830dbebec5bc89c5bdff838e76e967052d24c8, [run 49299955636](https://github.com/Rogerhu12/math-research-public/actions/runs/49299955636), job 151689330127. Keep the same frozen Hermite tensor from the nine poses and the physical calibration parameters from the preceding 143-clock test. Use the actual motion at first-half clocks 0, 30, 35, 54.5 and 60. The first was a training pose and the other four were missing from the nine. Each solve has 17691 coefficients, with the two inverse material components, physical graph along $(X_1,X_2,.0491648X_3)$, a zero area first variation, an area restoration in world coordinates after applying the graph, and both focal rows at radius $.29871$.
+
+On 960 angular intervals and four radial sites per span use a first 340 projection steps followed by two groups of 180. Before each new group recompute the actual physical graph, area repair, moved label, inverse differential and resulting tensor against the frozen comparison. Subtract the affine contribution of the incumbent coefficients to change the constant term. Keep the same Jacobian. The spectral projection decreases its target using the best achieved linear merit and the schedule in the source. Select by the actual nonlinear score with penalties for curvature violations and for graph size and slope exceeding .000069 and .00149 respectively. On each independent grid recompute the scalar area repair by that grid's quadrature.
+
+| First-half clock | Interpolated controls, 720 by 5 | Recovered controls, 720 by 5 | Recovered controls, 1200 by 7 | Finer focal margin | Finer physical displacement | Finer graph differential |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 82.71423 | 79.77390 | 78.08095 | 0.0001516 | 0.00001958 | 0.00041864 |
+| 30 | 113.83874 | 84.72822 | 84.99073 | 0.0001608 | 0.00003682 | 0.00089073 |
+| 35 | 154.20974 | 84.07985 | 85.14086 | 0.0005586 | 0.00003304 | 0.00073251 |
+| 54.5 | 269.89241 | 68.41514 | 67.34576 | 0.0079840 | 0.00006023 | 0.00124132 |
+| 60 | 201.12768 | 64.77783 | 66.49383 | 0.0103372 | 0.00005292 | 0.00147839 |
+
+The first three numeric error columns are in ppm. The largest sampled error at the two late clocks on the independent finer grid is now below 67.35 ppm. The two intermediate clocks still exceed 84 ppm and the first exceeds 78 ppm. In particular these are improvements at retained fixed comparison and selected clocks only, with no uniform comparison claim for the 143 clocks. They leave a substantial discrepancy between the training and independent spatial grids.
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16759963874 | 2895ba83fca678d7b8b5ad9d209bf327b9c84bea6092807f38b46e848c5a9722 |
+| retained.npz | c476ed439e6c2f825dfd492c428fc0fbb1c8cda6bd695baa8bf601f07aa6989a |
+| retested.npz | 09040ccae730d8a5e0de77e4e00a2811656942b587e063b5bcac60ade729b7ad |
+| Independent tables | 62e06e04e3f09846603c30a6daf20a9ad3fcfc99b0f82eadc06000dcda335be1 |

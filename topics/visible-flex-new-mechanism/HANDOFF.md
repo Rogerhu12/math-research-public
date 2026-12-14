@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：8a06599ffba8ac64ccb92d714bf2b9ec8060aa06。
+最近已读公开根与本题 README 的提交：7e02b0350fe369fefe9139aa64c29ed22b9807c9。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -44,7 +44,7 @@
 
 [保弧和面积的盘内真变形](results/R940-a-quadratic-area-correction-for-interior-changes-with-the-entire-thick-sphere-budget.md)。四标定实物可再改位70μ、导.0015，面积一变≤4.5μ及分区局部焦门即保同面积、三镜全张量、管>.1D和同刻两标；一变零时末校≤1.412倍导变平方。 续严格剪切与实高联算。
 
-[原四十真物纯径改标过77.25 ppm](results/R940-the-original-forty-span-images-below-77-25-ppm-by-moving-only-the-radial-material-coordinate.md)。实像、镜与端点不动，保管≥.298749、材>.30018D及像正。 保弧面积九姿独网83.116。补极后同靶九姿独网77.455，补至143姿网峰269.893、焦越界，续[固定靶复解](scripts/r940_correct_the_actual_omitted_poses_against_the_same_frozen_hermite_tensor_and_both_curvatures.py)。平滑法向九姿独网82.768。
+[原四十真物纯径改标过77.25 ppm](results/R940-the-original-forty-span-images-below-77-25-ppm-by-moving-only-the-radial-material-coordinate.md)。实像、镜与端点不动，保管≥.298749、材>.30018D及像正。 保弧面积九姿独网83.116。补极后同靶九姿独网77.455，补至143姿网峰269.893、焦越界，[固定靶复解](scripts/r940_correct_the_actual_omitted_poses_against_the_same_frozen_hermite_tensor_and_both_curvatures.py)独网54.5时67.35、60时66.50，五姿峰85.15。平滑法向九姿独网82.768。
 
 [全域等面积且三镜同张量真闭球](results/R940-a-whole-sphere-with-exact-area-everywhere-and-the-entire-metric-on-three-closed-mirrors.md)。同一光滑靶全时面积元处处相同、镜网上全谱零，D<2.986623、管≥.298686>.100007D、同刻材>.30014D及像正。余盘剪切未过。 续盘内实校。
 
