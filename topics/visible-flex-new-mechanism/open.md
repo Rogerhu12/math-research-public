@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[球面片受力的完整凸序判据](results/R940-a-spherical-contact-face-carries-its-actual-load-exactly-when-the-outgoing-edge-force-dominates-in-convex-order.md)。真球片接整负带的退化起边，必 p(0)=0。球面位载及起边导力投到 gnomonic 平面作加权凸序，充要于球片正压配合一切环境场。 续真球片与邻带闭链。
+
 [正负接力带的值与力](results/R940-the-pressure-density-and-the-end-forces-of-regular-alternating-rolling-belts.md)。一般滚动带 D=1−2κ·m，J反 dA=2vD dsdt。两端 D>0 的换号缝必无缝压，两边 p 值归零、导力相等，给每根弧显式非负 Green 解与层间传力。 续球面界的 D=0 传力。
 
 [真球面片出射](results/R940-rolling-from-an-actual-spherical-contact-face-separates-the-next-centers-and-determines-the-adjacent-belt.md)。任两同号中心至多共一个异号中心。真球面片 C² 凸边出射带形及二型全定，压满足受迫振子，下一正中心至少按 2(1−cos t) 扩开，另一尝试的出射方向唯一。 续多级交替与面积传力。
