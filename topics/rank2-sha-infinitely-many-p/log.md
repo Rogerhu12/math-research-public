@@ -93,3 +93,5 @@
 2026-12-14 14:49:20 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4515。对4511实际整式先好Hecke投影，再以3处固定Swan/no-invariants及U₃=0去额外3层；q_new由固定非零(a_q²−(q+1)²)排除，用U_q+C U_q^{-1}的全q递推无分根整退层。两原行进入同一level27p²、η²整格，其秩=4，经真实有限类型模varpi比较计为平凡中心3旧+1真首层。四系均非CM且p处最小principal series，斜率在(0,1)、成s/1−s、总和2；尚未迫任一主动余数非零。
 
 2026-12-14 14:52:02 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4400。在中点提升中取真实末边像线的Teich配准L_l=Tr(γ_l lX)/2，同一lHg原始norm(qp²)壳逐项满足N([X]L_l(HgX))≡Nγ_l·NA modp²；逆路及全旧零质量严格消去，正规化δ带来的(3/p)由被动值抵消。结合被动u_p≡1得有向V_q,k/p≡(q/p)·3k/(q−1)·U_q,p/p，无须跨权选平方根；完整原非零仍待无穷素数。
+
+2026-12-14 14:52:08 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4523。在真固定旧型上用全split t球减a_t(f₀)/2两水平构成逐标量平衡D_t，保留t|m所有祖先；原首逆角与完整权2p zonal行给t^{1−p}a_t(g)≡a_t(f₁) modp²。惯t由二次对偶与完整标记格的非标量T_p，得a_t(g)∈pT_p Z_p；行列式同cycl。Chebotarev和绝对不可约矩阵迹配对遂给ρ_gχ_cyc^{1−p}≅ρ_f₁模(√p)³，包含整个G_Qp，但不认同异权Hodge滤过，也未得原cubic主动单位。

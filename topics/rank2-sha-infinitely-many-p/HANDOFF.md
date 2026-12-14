@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：434dcdc3d25824e1c5c34af16f696fc0d0f289ca
+最近读过的提交：2fd92054c59426c8366d9a144a5bc8de9507cc0f
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -36,10 +36,6 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 ## 新增数学结论
 
-### R3694：A fixed rational norm sequence with all-index Frobenius congruences for the original Fermat digits and six independent shell checks
-
-定义不含研究素数的正有理母列B_q(n)=∏(Na)^{4χ_qφ₃}；全原始壳与完整T_p² Fourier恒等式给每n的Q_p(B_q(p²n)/B_q(n))=−144u_p(U_q,p/p)a_n(f₀)，即使p|n亦成立，商总为p单位。全偶Legendre Green展开、Deligne单位化Hecke界及真实尾估计给|log B_q(n)|≪d(n)√n log(2n)，仅为带符号实对数而非分母高度。公开Actions两条独立算法六对参数吻合；尚无无穷原非零。[完整证明](results/R3694-a-fixed-rational-norm-sequence-with-all-index-frobenius-congruences-for-the-original-fermat-digits-and-six-independent-shell-checks.md)。
-
 ### R4396：The original quadratic midpoint digit on any lift of the return-edge function and a signed sum of first-neighbor Fermat quotients
 
 真实二次中点W_q在整个权p+1 Brandt整格上都落pO，源自完整p边送为旧标量S_F与原ν周期严格零。因此任意b⁰整提升H直接给W_q(H)/(pW₀(H))，不需Hecke投影；实际首边线性式收缩得½Σcε(u)Q_p(u)，完整常数相位经特征零指示函数迹严格相消。与首逆角的平均读数平方比为k²，局部q因子均q/(q−1)²；本条不从平方猜有向符号，后续同壳桥另证。[完整证明](results/R4396-the-original-quadratic-midpoint-digit-on-any-lift-of-the-return-edge-function-and-a-signed-sum-of-first-neighbor-fermat-quotients.md)。
@@ -55,3 +51,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R4400：A signed comparison of the quadratic midpoint with the original Fermat orbit on the identical primitive quaternion shell
 
 在中点提升中取真实末边像线的Teich配准L_l=Tr(γ_l lX)/2，同一lHg原始norm(qp²)壳逐项满足N([X]L_l(HgX))≡Nγ_l·NA modp²；逆路及全旧零质量严格消去，正规化δ带来的(3/p)由被动值抵消。结合被动u_p≡1得有向V_q,k/p≡(q/p)·3k/(q−1)·U_q,p/p，无须跨权选平方根；完整原非零仍待无穷素数。[完整证明](results/R4400-a-signed-comparison-of-the-quadratic-midpoint-with-the-original-fermat-orbit-on-the-identical-primitive-quaternion-shell.md)。
+
+### R4523：The two non-CM weight-twice-the-prime systems have the same integral dihedral representation through three uniformizer digits
+
+在真固定旧型上用全split t球减a_t(f₀)/2两水平构成逐标量平衡D_t，保留t|m所有祖先；原首逆角与完整权2p zonal行给t^{1−p}a_t(g)≡a_t(f₁) modp²。惯t由二次对偶与完整标记格的非标量T_p，得a_t(g)∈pT_p Z_p；行列式同cycl。Chebotarev和绝对不可约矩阵迹配对遂给ρ_gχ_cyc^{1−p}≅ρ_f₁模(√p)³，包含整个G_Qp，但不认同异权Hodge滤过，也未得原cubic主动单位。[完整证明](results/R4523-the-two-non-cm-weight-twice-the-prime-systems-have-the-same-integral-dihedral-representation-through-three-uniformizer-digits.md)。

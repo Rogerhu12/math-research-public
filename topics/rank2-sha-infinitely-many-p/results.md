@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4523（The two non-CM weight-twice-the-prime systems have the same integral dihedral representation through three uniformizer digits）**。在真固定旧型上用全split t球减a_t(f₀)/2两水平构成逐标量平衡D_t，保留t|m所有祖先；原首逆角与完整权2p zonal行给t^{1−p}a_t(g)≡a_t(f₁) modp²。惯t由二次对偶与完整标记格的非标量T_p，得a_t(g)∈pT_p Z_p；行列式同cycl。Chebotarev和绝对不可约矩阵迹配对遂给ρ_gχ_cyc^{1−p}≅ρ_f₁模(√p)³，包含整个G_Qp，但不认同异权Hodge滤过，也未得原cubic主动单位。[完整证明](results/R4523-the-two-non-cm-weight-twice-the-prime-systems-have-the-same-integral-dihedral-representation-through-three-uniformizer-digits.md)。
+
 - **R4400（A signed comparison of the quadratic midpoint with the original Fermat orbit on the identical primitive quaternion shell）**。在中点提升中取真实末边像线的Teich配准L_l=Tr(γ_l lX)/2，同一lHg原始norm(qp²)壳逐项满足N([X]L_l(HgX))≡Nγ_l·NA modp²；逆路及全旧零质量严格消去，正规化δ带来的(3/p)由被动值抵消。结合被动u_p≡1得有向V_q,k/p≡(q/p)·3k/(q−1)·U_q,p/p，无须跨权选平方根；完整原非零仍待无穷素数。[完整证明](results/R4400-a-signed-comparison-of-the-quadratic-midpoint-with-the-original-fermat-orbit-on-the-identical-primitive-quaternion-shell.md)。
 
 - **R4515（A common four-dimensional wild principal-series space at minimal level for both original Fermat digits）**。对4511实际整式先好Hecke投影，再以3处固定Swan/no-invariants及U₃=0去额外3层；q_new由固定非零(a_q²−(q+1)²)排除，用U_q+C U_q^{-1}的全q递推无分根整退层。两原行进入同一level27p²、η²整格，其秩=4，经真实有限类型模varpi比较计为平凡中心3旧+1真首层。四系均非CM且p处最小principal series，斜率在(0,1)、成s/1−s、总和2；尚未迫任一主动余数非零。[完整证明](results/R4515-a-common-four-dimensional-wild-principal-series-space-at-minimal-level-for-both-original-fermat-digits.md)。
