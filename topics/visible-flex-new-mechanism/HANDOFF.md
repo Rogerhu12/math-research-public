@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：65014cd1d601ae1eb426c7291cfe962eddeb4af0。
+最近已读公开根与本题 README 的提交：9db3c13867a9b7da1a6cb83248afcee3ca792feb。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -12,7 +12,7 @@
 
 [142段分镜支撑](results/R940-the-actual-142-piece-movie-has-strict-support-on-each-mirror-half.md) 整球无中心，改上下±.68后全时全材支撑>.012，分片应力可用。续固定g优化。
 
-[全142段106 ppm](results/R940-the-entire-fixed-middle-motion-is-within-106-ppm-including-all-56-cubics-at-96-ppm.md) 同一真中球；56三次段≤96 ppm，首末86段≤106 ppm，全时D₀<2.98768、管≥.298773，材>.3000607D₀且像正。待1 ppm与冻结精化。 [十六层五姿全管](results/R940-a-second-set-of-five-thick-spheres-from-sixteen-global-corrections.md) 1963332整区无漏，未补盘真形管≥.298654，D₀<2.98626，端材>.30019212D₀。同靶整域在验。
+[全142段106 ppm](results/R940-the-entire-fixed-middle-motion-is-within-106-ppm-including-all-56-cubics-at-96-ppm.md) 同一真中球；56三次段≤96 ppm，首末86段≤106 ppm，全时D₀<2.98768、管≥.298773，材>.3000607D₀且像正。待1 ppm与冻结精化。 [十六层五姿全材1 ppm](results/R940-all-five-sixteen-level-spheres-pass-one-ppm-on-the-whole-material-domain.md) 无局补327222面板全部过，单一光滑靶、同姿管>.10000937D₀及材>.30019212D₀；末姿可微放使像正。原五姿下限>.91277093 ppm。缺中间时与冻结精化。
 
 [620段真位置定表](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 全1826时控同表，14.7万材点92.273→91.426→90.863→89.789 ppm；焦样.99914。续换网复现初表与密验。
 
