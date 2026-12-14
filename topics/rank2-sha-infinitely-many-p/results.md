@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3844（One transverse CM unit graph of the two rank-zero functions gives the entire original prime-conductor modular symbol）**。两个固定秩零函数的非实 CM 单位图以准确范数行列式读取完整原素导子模符号，分裂与惰性导子均保留原物理函数和高精度。[完整证明](results/R3844-one-transverse-cm-unit-graph-of-the-two-rank-zero-functions-gives-the-entire-original-prime-conductor-modular-symbol.md)。
+
 - **R3840（Fixed smoothing of both elliptic Dedekind entries and the relative Gersten symbol in the original quadratic augmentation）**。同一固定 theta 平滑把两个真实 Dedekind 因子送入相对 Gersten 符号，但绝对有限 étale Chern 在该无穷小特化严格为零。[完整证明](results/R3840-fixed-smoothing-of-both-elliptic-dedekind-entries-and-the-relative-gersten-symbol-in-the-original-quadratic-augmentation.md)。
 
 - **R3836（A fixed rational Betti cycle and two elliptic Dedekind factors for the actual prime-conductor second modular symbol）**。固定有理 Betti 周期以两枚真正椭圆 Dedekind 因子读取原素导子二阶模符号，中心化权消去端点零频。[完整证明](results/R3836-a-fixed-rational-betti-cycle-and-two-elliptic-dedekind-factors-for-the-actual-prime-conductor-second-modular-symbol.md)。
