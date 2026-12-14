@@ -211,3 +211,4 @@
 - 2026-12-14 22:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_the_whole_positive_turn_motion_at_the_unchanged_center_with_independent_quarter_cap_corrections.py)。同一中心和同一角速，加密到285个独立钟系数，任采样主率超.99892处强制更新，复核全段第八和十二分时。
 
 2026-12-14：独查显式闭帽负腰种子.2在v=.06/√5子午焦量约1.00229，未通过；保R=.285改真实种子幅.15再启动，负腰严格符号保留。
+- 2026-12-14 22:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [同一度量的鞍片和柱面](results/R940-attaching-a-prescribed-negative-curvature-profile-to-a-cylinder-without-a-positive-lower-curvature.md)。允许q(s)降至零且其外的真实镜弧曲率变号；负K固定宽带嵌入全实姿，可保严格全域余量。续接六个真实交脚。
