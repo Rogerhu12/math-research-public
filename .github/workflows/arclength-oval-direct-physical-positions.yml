@@ -40,7 +40,7 @@ jobs:
           from pathlib import Path
           class NoRedirect(urllib.request.HTTPRedirectHandler):
            def redirect_request(self,*args,**kwargs):return None
-          api='https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16733160349/zip'
+          api='https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16726852539/zip'
           request=urllib.request.Request(api,headers={'Authorization':'Bearer '+os.environ['GITHUB_TOKEN'],'Accept':'application/vnd.github+json'})
           data=None
           for attempt in range(5):
@@ -59,18 +59,18 @@ jobs:
            except Exception:
             if attempt==4:raise
             time.sleep(5*(attempt+1))
-          assert hashlib.sha256(data).hexdigest()=='09d04756dacb7a7137f3a2cdaa7bc22e7d6e18101acbe04bcefaaff15a56fea5'
+          assert hashlib.sha256(data).hexdigest()=='5d424c418dc6c1f92eae5eaa7de8c54d1846352286b4e3deaa817754867fb412'
           with zipfile.ZipFile(io.BytesIO(data)) as archive:
-           names=[n for n in archive.namelist() if n.rsplit('/',1)[-1]=='gc-state-00.npz']
+           names=[n for n in archive.namelist() if n.rsplit('/',1)[-1]=='gc-state-01.npz']
            assert len(names)==1
            state=archive.read(names[0])
-          assert hashlib.sha256(state).hexdigest()=='3500463c25d96015e600faf484f836759b2ff9aa14f8379f365d1b60147da76d'
+          assert hashlib.sha256(state).hexdigest()=='4854ba1edfc0c9e0c1945fddef99a2abb5114b202512d306f4cec5077535fa86'
           dest=Path('inputs');dest.mkdir(exist_ok=True)
-          (dest/'gc-state-00.npz').write_bytes(state)
+          (dest/'gc-state-01.npz').write_bytes(state)
           print('Verified ninth-reference starting state',len(state),flush=True)
           
           PY
-      - name: Refine the remaining radial peaks at exactly the same metric
+      - name: Continue the whole ninth sphere with compact local angular fields
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()

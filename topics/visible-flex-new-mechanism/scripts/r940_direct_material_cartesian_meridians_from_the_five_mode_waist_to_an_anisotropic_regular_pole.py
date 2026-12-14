@@ -193,6 +193,47 @@ def frozen_axis(ref,x,rho,fm):
  n[~valid]=a[~valid]
  return a,n,ax,h,K
 
+
+class LocalAngular:
+ def __init__(self,cfg,ref,x,rho,theta):
+  spec=cfg['local_angular'];lo,hi=spec['radial_range'];nr=spec['radial_spans'];na=spec['angular_spans']
+  assert 0.<cfg.get('waist_width',.3)<lo<hi<ref.X
+  self.lo=lo;self.hi=hi
+  rk=np.r_[np.repeat(lo,6),np.linspace(lo,hi,nr+1)[1:-1],np.repeat(hi,6)]
+  nb=len(rk)-6;self.RB=BSpline(rk,np.eye(nb)[:,3:-3],5,extrapolate=False)
+  self.nr=nb-6;self.TB={};self.nt={};self.sl={};self.maps={}
+  R=[]
+  inside=(rho<0)&(x>=lo)&(x<=hi)
+  for order in range(3):
+   P=np.zeros((len(x),self.nr));P[inside]=self.RB(x[inside],order);R.append(sp.csr_matrix(P))
+  ak=np.r_[np.repeat(0.,6),np.linspace(0.,pi/2,na+1)[1:-1],np.repeat(pi/2,6)]
+  nb=len(ak)-6;B=BSpline(ak,np.eye(nb),5);at=0
+  for kind in ['a','m','n']:
+   if kind=='m':
+    L=np.vstack([B(0.,0),B(0.,2),B(pi/2,0),B(pi/2,2)])
+    piv=[0,2,nb-3,nb-1]
+   else:
+    L=np.vstack([B(0.,0),B(0.,1),B(pi/2,1)])
+    piv=[0,1,nb-1]
+   free=np.array([j for j in range(nb) if j not in piv])
+   Q=np.zeros((nb,len(free)));Q[free,np.arange(len(free))]=1.
+   Q[piv]=-np.linalg.solve(L[:,piv],L[:,free])
+   assert np.max(abs(L@Q))<1.e-7
+   T=BSpline(ak,Q,5);self.TB[kind]=T;self.nt[kind]=len(free)
+   count=self.nr*len(free);self.sl[kind]=slice(at,at+count);at+=count
+   for dx,dt in [(0,0),(1,0),(0,1),(0,2)]:
+    self.maps[kind,dx,dt]=sp.kron(R[dx],sp.csr_matrix(T(theta,dt)),format='csr')
+  self.nv=at
+  log('GC_LOCAL_ANGULAR_DESIGN',radial_range=[lo,hi],radial_spans=nr,angular_spans=na,
+      variables=at,radial_basis=self.nr,angular_basis=self.nt)
+ def recovery_setup(self,u,theta):
+  self.coeff={k:u[sl].reshape(self.nr,self.nt[k]) for k,sl in self.sl.items()}
+  self.evaltheta={k:[self.TB[k](theta,dt).T for dt in range(3)] for k in self.sl}
+ def recovered(self,x):
+  if not self.lo<=x<=self.hi:return None
+  row=self.RB(x)
+  return {k:[(row@self.coeff[k])@v for v in self.evaltheta[k]] for k in self.sl}
+
 class GCSystem:
  def __init__(self,cfg,ref,knots,check=False):
   self.cfg=cfg;self.ref=ref;self.knots=knots;self.e=0.
@@ -323,6 +364,27 @@ class GCSystem:
      P[~inside,-D.np+j]=power*gg['cos'][~inside]*t**(power-2)/(ref.cut**2*gg['R'][~inside])
    blocks.append(sp.kron(sp.csr_matrix(P),sp.csr_matrix(np.ones((self.na,1))),format='csr'))
   self.KL=sp.hstack(blocks,format='csr')
+  self.local=None;self.local_start=self.nv
+  if cfg.get('local_angular'):
+   self.local=LocalAngular(cfg,ref,self.x,self.rho,self.theta)
+   loc=self.local;oldnv=self.nv;oldnz=self.nz;ne=loc.nv
+   names={'A':('a',0,0),'Ax':('a',1,0),'At':('a',0,1),
+          'M':('m',0,0),'Mx':('m',1,0),'Mt':('m',0,1),
+          'N':('n',0,0),'Nx':('n',1,0),'Nt':('n',0,1)}
+   for name in list(maps):
+    extra=[]
+    for kind in ['a','m','n']:
+     key=names.get(name);count=loc.sl[kind].stop-loc.sl[kind].start
+     extra.append(loc.maps[key] if key and key[0]==kind else sp.csr_matrix((self.nsites,count)))
+    maps[name]=sp.hstack([maps[name],*extra],format='csr')
+   self.KL=sp.hstack([self.KL,sp.csr_matrix((self.nsites,ne))],format='csr')
+   self.T0=sp.block_diag([self.T0,sp.eye(ne,format='csr')],format='csr')
+   self.free=np.r_[self.free,np.arange(oldnv,oldnv+ne)]
+   self.rev.update({oldnv+j:oldnz+j for j in range(ne)})
+   self.nv+=ne;self.nz+=ne
+   self.control_full=np.r_[self.control_full,np.zeros(ne)]
+   self.control=np.r_[self.control,np.zeros(ne)]
+   del loc.maps
   self.scale=1/(1+self.ar)
   self.RegFull=sp.csc_matrix((self.nv,self.nv))
   if not check and not cfg.get('_skip_regularization') and any(cfg['regularization']):
@@ -512,7 +574,7 @@ class GCSystem:
   log('GC_FIELD_MODES',stage=label,modes=fields)
   res=self.values(z)[0].reshape(3,self.nr,self.na)
   weights=np.ones(self.na);weights[[0,-1]]=.5
-  mm=np.arange(2*self.cfg['harmonics']+5)
+  mm=np.arange(max(2*self.cfg['harmonics']+5,self.cfg.get('diagnostic_harmonics',0)))
   co=np.cos(2*mm[:,None]*self.theta[None,:]);si=np.sin(2*mm[:,None]*self.theta[None,:])
   rows=[]
   for i,name in enumerate(['codazzi_a','codazzi_m','gauss']):
@@ -524,6 +586,10 @@ class GCSystem:
    row=dict(equation=name,modes=[dict(mode=int(2*j),peak=float(peak[j]),x=float(self.x[np.argmax(abs(coeff[:,j]))]),rho=float(self.rho[np.argmax(abs(coeff[:,j]))])) for j in order])
    rows.append(row)
   log('GC_RESIDUAL_MODES',stage=label,blocks=rows)
+  if self.local is not None:
+   log('GC_LOCAL_ANGULAR_COEFFICIENTS',stage=label,
+       max_abs=float(abs(u[self.local_start:]).max()),
+       l2=float(np.linalg.norm(u[self.local_start:])))
 
 class FrameRecovery:
  def __init__(self,system,z,ntheta):
@@ -540,6 +606,7 @@ class FrameRecovery:
    D0=next(D for k,n,D,sl in system.fields if k=='a' and n==0)
    self.MB=BSpline(D0.B.t,D0.Q@system.mean_profile,5)
   self.nt=ntheta
+  if system.local is not None:system.local.recovery_setup(u[system.local_start:],self.theta)
   if system.metric_profiles:self.metric_parameters=u[system.metric_free+[system.hi]]
 
  def scalar(self,t,pole):
@@ -590,6 +657,12 @@ class FrameRecovery:
     m+=val*np.sin(w*th);mt+=w*val*np.cos(w*th);mtt-=w*w*val*np.sin(w*th)
    elif kind=='n':
     nn+=val*np.cos(w*th);nt-=w*val*np.sin(w*th);ntt-=w*w*val*np.cos(w*th)
+  if self.sys.local is not None and not pole:
+   addition=self.sys.local.recovered(t)
+   if addition is not None:
+    a+=addition['a'][0];at+=addition['a'][1];att+=addition['a'][2]
+    m+=addition['m'][0];mt+=addition['m'][1];mtt+=addition['m'][2]
+    nn+=addition['n'][0];nt+=addition['n'][1];ntt+=addition['n'][2]
   return a,m,nn,mt,nt,mtt,ntt,r,speed,speedp
  def rhs(self,t,Y,pole):
   Z=Y.reshape(3,4,self.nt,3);out=np.zeros_like(Z)
@@ -743,6 +816,9 @@ def restore_coefficients(system,cfg):
    row=D.waist[:-D.np];want=-D.waist[-D.np:]@pol
    fit+=row*(want-row@fit)/(row@row)
   newu[sl]+=np.r_[fit,pol]
+ if old.local is not None:
+  assert system.local is not None and oldcfg['local_angular']==cfg['local_angular']
+  newu[system.local_start:]=oldu[old.local_start:]
  z=system.reduce(newu);system.e=e
  mismatch=float(abs(system.full(z)-newu).max())
  log('GC_RESTORED',amplitude=e,old_stats=old.values(oldz)[1],new_stats=system.values(z)[1],
@@ -779,11 +855,6 @@ def main():
  if cfg.get('spectrum'):angular_spectrum(ref)
  knots=np.unique(np.r_[np.linspace(0.,ref.X,cfg['radial_intervals']+1),
                       *[b+cfg['ramp']*np.linspace(-.5,.5,cfg.get('ramp_knots',13)) for b in ref.breaks],cfg.get('extra_radial_knots',[])])
- if cfg.get('refinement_ranges'):
-  centers=.5*(knots[:-1]+knots[1:]);choose=np.zeros(len(centers),dtype=bool)
-  for lo,hi in cfg['refinement_ranges']:choose|=(centers>=lo)&(centers<=hi)
-  added=centers[choose&(np.diff(knots)>1.e-8)]
-  knots=np.unique(np.r_[knots,added]);log('GC_NESTED_RADIAL',added=len(added),ranges=cfg['refinement_ranges'])
  sys0=GCSystem(cfg,ref,knots)
  z=np.zeros(sys0.nz);r,st,cache,J,T,CJ,cr=sys0.values(z,True)
  linear_fit_error=float(abs(J@sys0.linear).max())
@@ -794,6 +865,7 @@ def main():
  sys0.e=0.
  linear_error=float(abs((rr-rl)/2.e-6).max())
  log('GC_ZERO',stats=st,linearized_residual=linear_error,fitted_linear_residual=linear_fit_error,seconds=time.monotonic()-START)
+ if cfg.get('expect_linear_kernel'):assert linear_error<5.e-8
  zt=.008*sys0.linear;rt,st,cache,J,T,CJ,cr=sys0.values(zt,True)
  direction=np.sin(.123*np.arange(sys0.nz))
  if not cfg.get('free_amplitude'):direction-=sys0.linear*(sys0.control@direction)
@@ -806,6 +878,7 @@ def main():
  del J,T,CJ,cache,rt,rr,rl,plus,minus,direction,effect
  gc.collect()
  baseline=None if cfg.get('frozen_metric') else FrameRecovery(sys0,z,cfg['recovery_angles']).integrate(-1,out)
+ if cfg.get('expect_linear_kernel'):assert baseline is not None and baseline['metric_peak']<5.e-9
  reports=[dict(stage=-1,linearized_residual=linear_error,recovery=baseline)]
  if cfg.get('restore'):z=restore_coefficients(sys0,cfg)
  for stage,target in enumerate(cfg['amplitudes']):

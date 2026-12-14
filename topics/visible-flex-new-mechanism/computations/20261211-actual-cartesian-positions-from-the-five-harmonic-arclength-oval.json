@@ -4,8 +4,8 @@
  "radial_intervals": 112,
  "pole_intervals": 41,
  "pole_terms": 10,
- "harmonics": 28,
- "angles": 81,
+ "harmonics": 14,
+ "angles": 193,
  "offsets": [
   0,
   0.173,
@@ -20,14 +20,23 @@
   0.713,
   0.933
  ],
- "check_angles": 181,
- "check_pole": 129,
+ "check_angles": 317,
+ "check_pole": 101,
  "amplitudes": [
-  0.03
+  0.04,
+  0.045,
+  0.05,
+  0.06,
+  0.08,
+  0.11,
+  0.15,
+  0.2,
+  0.26,
+  0.34
  ],
- "iterations": 100,
- "damping": 1e-9,
- "tolerance": 5e-10,
+ "iterations": 60,
+ "damping": 1e-7,
+ "tolerance": 2e-8,
  "advance_tolerance": 0.00005,
  "curvature_soft": 4.4,
  "curvature_ceiling": 4.75,
@@ -35,12 +44,12 @@
  "regularization": [
   0
  ],
- "recovery_angles": 113,
- "recovery_pole": 81,
- "recovery_radial": 601,
- "ode_rtol": 2e-13,
- "ode_atol": 2e-15,
- "purpose": "Refine the identical frozen ninth metric, the same amplitude window, and the same 28 angular harmonics. Bisect existing radial intervals only in the three ranges containing the remaining independent peaks; retain every old knot. Restore the zero-regularization frequency-56 state, keep zero solution regularization and the current-gradient/cached-normal descent solver, and tighten actual-position integration tolerances. This is a static fixed-input refinement.",
+ "recovery_angles": 193,
+ "recovery_pole": 65,
+ "recovery_radial": 501,
+ "ode_rtol": 2e-12,
+ "ode_atol": 2e-14,
+ "purpose": "A different approximation of the same three-profile static input search. Keep 14 global Fourier harmonics and the regular pole, and add compact tensor-product quintic angular/radial fields for all three shape entries on .58<x<1.06. The added fields vanish through their second radial jets at both ends; their meridian parity is imposed exactly. They leave pole and waist data unchanged. Verify the full Jacobian including these fields and use them in actual position recovery with both angular variations. Restore the existing .04 state and test whether a localized angular representation resolves the large tail. No frozen-g convergence claim.",
  "ramp_knots": 17,
  "canonical_fit": true,
  "mean_profile_gauge": false,
@@ -153,60 +162,22 @@
   0.955,
   0.959,
   0.962,
-  0.965,
-  0.3955,
-  0.397,
-  0.3985,
-  0.4,
-  0.402,
-  0.404,
-  0.41,
-  0.414,
-  0.418,
-  0.422,
-  0.426,
-  0.43,
-  0.438,
-  0.886,
-  0.89,
-  0.894,
-  0.898,
-  0.902,
-  0.906,
-  0.91
+  0.965
  ],
  "restore": {
-  "input": "inputs/gc-state-00.npz",
-  "sha": "3500463c25d96015e600faf484f836759b2ff9aa14f8379f365d1b60147da76d"
+  "input": "inputs/gc-state-01.npz",
+  "sha": "4854ba1edfc0c9e0c1945fddef99a2abb5114b202512d306f4cec5077535fa86"
  },
- "frozen_metric": {
-  "parameters": [
-   -0.024804483503863144,
-   0.000003159077252478794,
-   0.018593234954351723
-  ],
-  "h2": -0.00001563263259224231
- },
- "free_amplitude": true,
- "amplitude_window": [
-  0.015,
-  0.05
- ],
- "axisymmetric_metric_base": true,
  "normal_solver": "cholmod",
- "normal_rebuild_every": 8,
- "refinement_ranges": [
-  [
-   0.245,
-   0.304
+ "normal_rebuild_every": 6,
+ "local_angular": {
+  "radial_range": [
+   0.58,
+   1.06
   ],
-  [
-   0.6,
-   0.92
-  ],
-  [
-   1.395,
-   1.451
-  ]
- ]
+  "radial_spans": 24,
+  "angular_spans": 48
+ },
+ "diagnostic_harmonics": 95,
+ "expect_linear_kernel": true
 }
