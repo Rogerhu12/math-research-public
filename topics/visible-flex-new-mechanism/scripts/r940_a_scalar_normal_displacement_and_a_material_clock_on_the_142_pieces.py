@@ -2,7 +2,7 @@
 
 The geometric fields, spline conventions and checked hashes come from the
 frozen Gauge142 reader at 5a3e01d67b6b721dc58cb136a7a8f2decede9e8a.
-These are sampled diagnostics, using the reverse exponential clock on the unchanged reference metric.
+These are sampled diagnostics, using a shared scalar correction and the original reverse clock.
 """
 import copy
 import hashlib
@@ -204,7 +204,10 @@ def focus_rows(F,H,threshold):
 def evaluate(N,X,H0,F,shift,disp):
     V = F+disp
     Gp,speed,gradient,allowance = jacobi(N,X,shift)
+    ratio,lip=H0
+    Gp=tuple(g*ratio for g in Gp)
     paid = prices(Gp,V,allowance)
+    paid = (1.+paid)/np.maximum(1.e-10,1.-lip*speed/ratio)-1.
     p = pencil(Gp,gram(V))
     m = p[-2]-1.
     l = 1.-p[-1]
@@ -252,7 +255,7 @@ def fit(cfg, N, X, F, H0, C, T, B, D, R, W, eps):
         V=np.stack([np.stack([(p@h).reshape(shape) for p in pcs]) for pcs in maps])
         shift=clock_apply(C,q[n:],shape)
         g,_,_,_=jacobi(N,X,shift)
-        aa,bb,cc=gram(F+V)-g
+        aa,bb,cc=gram(F+V)-np.asarray(g)*H0[0]
         d=np.stack([u*u*aa,np.sqrt(2.)*u*(v*aa+w*bb),v*v*aa+2*v*w*bb+w*w*cc])
         hi,lo=curvature(F+V)[-2:]
         return d,V[0],np.stack([hi,-lo])
@@ -281,12 +284,15 @@ def fit(cfg, N, X, F, H0, C, T, B, D, R, W, eps):
     x=np.zeros(n+z)
     val=fields(x)
     dual=tuple(np.zeros_like(z) for z in val)
-    for it,(goal,count) in enumerate(cfg['passes']):
+    initial=float(normop(val[0]).max())
+    for it,(relative,count) in enumerate(cfg['passes']):
+        goal=initial*relative
         box=prox(val,goal)
         dual=tuple(cfg['carry']*z for z in dual)
         for cyc in range(count):
             delta=step(update(update(box,dual,-1.),val,-1.))
-            x+=cfg['damping']*delta
+            relax=min(cfg['damping'],cfg['step']/max(float(np.max(abs(delta[:n-3]))),1.e-12))
+            x+=relax*delta
             val=fields(x)
             plus=update(val,dual,1.)
             box=prox(plus,goal)
@@ -302,6 +308,74 @@ def fit(cfg, N, X, F, H0, C, T, B, D, R, W, eps):
         yield it,x[:n].copy(),x[n:].copy()
 
 
+def shared_scalar(base,cfg,N,X,pieces,out):
+    # Derive one frozen conformal metric (1+a)g. The sampling used here
+    # covers both exchanged halves and several times inside each piece.
+    low=np.zeros(X.shape[2:])
+    high=np.zeros_like(low)
+    ref=gram(X)
+    for j,C in pieces():
+        for t in cfg['times']:
+            z=pencil(ref,gram(G['curve'](C,t)))
+            high=np.maximum(high,z[-2]-1.)
+            low=np.minimum(low,z[-1]-1.)
+        if j%14==0:
+            log('SHARED_SWEEP',piece=j,**elapsed())
+    high=np.maximum(high,high[:,::-1])
+    low=np.minimum(low,low[:,::-1])
+    mid=.5*(low+high)
+    raw=np.maximum(high,-low)
+    opt=.5*(high-low)/(1.+mid)
+    ind=np.unravel_index(np.argmax(opt),opt.shape)
+    log('SCALAR_WINDOW',raw=float(raw.max()),independent=float(opt.max()),
+        at=[float(N.v[ind[0]]),float(N.phi[ind[1]])],**elapsed())
+
+    def scalar_axis(points,samples,polar):
+        m=len(points)-1
+        H=np.zeros((m+3,m-1 if polar else m+1))
+        for i in range(-1,m+2):
+            if polar and i>=m-1:
+                continue
+            j=abs(i) if i<=m else m-1
+            H[i+1,j]=1.
+        return tuple(G['matrix_basis'](points,samples,k)@H for k in [0,1])
+
+    U,du=scalar_axis(np.array(base['mesh']),N.v,True)
+    V,dv=scalar_axis(np.linspace(0.,np.pi/2,cfg['scalar']+1),N.phi,False)
+    left=np.linalg.pinv(U)
+    right=np.linalg.pinv(V).T
+    def fit(M):
+        c=left@M@right
+        return .5*(c+c[:,::-1])
+    def trial(p):
+        shift=U@p@V.T
+        err=np.maximum(high-shift,shift-low)/(1.+shift)
+        r=(du@p@V.T)/N.L
+        t=(U@p@dv.T)/(N.radial*N.C)
+        u,v,w=create(None,X)
+        norm=np.hypot(u*r,v*r+w*t)
+        return shift,float(err.max()),float(np.max(norm))
+    p=fit(mid)
+    target=float(opt.max())
+    lower=(1.+high)/(1.+target)-1.
+    upper=(1.+low)/(1.-target)-1.
+    candidates=[]
+    for it in range(121):
+        shift,peak,lip=trial(p)
+        if it in (0,12,60,120):
+            log('SCALAR_TRIAL',it=it,peak=peak,lip=lip,
+                max_abs=float(np.max(abs(shift))),**elapsed())
+        candidates.append((peak+lip*cfg['slope_price'],p.copy()))
+        p+=fit(np.clip(shift,lower,upper)-shift)
+    p=min(candidates,key=lambda pair:pair[0])[1]
+    shift,peak,lip=trial(p)
+    loc=out/'static.npz'
+    np.savez_compressed(loc,coeff=p)
+    log('STATIC_SCALAR',peak=peak,lip=lip,max_abs=float(abs(shift).max()),
+        sha=hashlib.sha256(loc.read_bytes()).hexdigest(),**elapsed())
+    return 1.+shift,lip
+
+
 def run():
     base = json.loads(Path(sys.argv[2]).read_text())
     cfg = json.loads(Path(sys.argv[3]).read_text())
@@ -313,7 +387,7 @@ def run():
     N, X = M.N,M.X
     knots = np.asarray(base['mesh'])
     assert X.shape[2:] == (len(N.v),len(N.phi))
-    eval_metric = None
+    eval_metric = shared_scalar(base,cfg,N,X,pieces,out)
     info = []
     for m,refine in cfg['angles']:
         knots=np.asarray(base['mesh'])
@@ -323,12 +397,13 @@ def run():
         az = np.arange(0,len(N.phi),cfg['angular_stride'])
         assert az[-1]+1==len(N.phi)
         Nt,Xt = submesh(M,rv,az)
-        trial_metric = None
+        trial_metric = (eval_metric[0][rv][:,az],eval_metric[1])
         B = basis(Nt,knots,m)
         Be = basis(N,knots,m)
         C = clock_maps(Nt,knots,m)
         Ce = clock_maps(N,knots,m)
         T=G['tangent_jacobian'](Nt,Xt,C,create(None,Xt))
+        T=[P.multiply(trial_metric[0].ravel()[:,None]).tocsr() for P in T]
         R=sp.eye(T[0].shape[1],format='csr')*1.e-13
         for row in C[1:]:
             for p in row:
