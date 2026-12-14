@@ -1,0 +1,57 @@
+name: Price both curvature signs and the full tensor along a B continuation
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_enforce_both_principal_curvature_signs_in_the_full_B_distance_continuation.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  waist:
+    strategy:
+      fail-fast: false
+      matrix:
+        seed: [0, 0.5]
+        count: [1]
+        nr: [10]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SECTION: 0
+      SEED: ${{ matrix.seed }}
+      NR: ${{ matrix.nr }}
+      M: 5
+      COUNT: ${{ matrix.count }}
+      OPENBLAS_NUM_THREADS: '3'
+    steps:
+      - name: Restore the source of the signed initial B curvature certificate
+        run: |
+          set -euo pipefail
+          python -m pip -q install numpy scipy python-flint numba
+          src=topics/visible-flex-new-mechanism/scripts
+          gh api -H 'Accept: application/vnd.github.raw+json' "repos/${GITHUB_REPOSITORY}/contents/${src}/r940_price_native_waist_continuation_by_its_gauss_curvature.py?ref=${GITHUB_SHA}" > waist.py
+          gh api -H 'Accept: application/vnd.github.raw+json' "repos/${GITHUB_REPOSITORY}/contents/${src}/r940_enforce_both_principal_curvature_signs_in_the_full_B_distance_continuation.py?ref=${GITHUB_SHA}" > price_b.py
+          gh api -H 'Accept: application/vnd.github.raw+json' "repos/${GITHUB_REPOSITORY}/contents/${src}/r940_screen_a_short_round_hemisphere_under_the_original_complete_B_disk.py?ref=${GITHUB_SHA}" > cap.py
+          gh api -H 'Accept: application/vnd.github.raw+json' "repos/${GITHUB_REPOSITORY}/contents/${src}/r940_realize_a_torsion_modulated_space_waist_on_the_original_B.py?ref=${GITHUB_SHA}" > waist_frame.py
+          gh api -H 'Accept: application/vnd.github.raw+json' "repos/${GITHUB_REPOSITORY}/contents/${src}/r940_release_the_horizontal_mirror_in_a_full_cap_test_on_the_fixed_B_sphere.py?ref=b1787a3c27ec543df0abd03b729281d7146f11f7" > bend.py
+          gh api -H 'Accept: application/vnd.github.raw+json' "repos/${GITHUB_REPOSITORY}/contents/${src}/r940_solve_the_complete_B_sphere_against_its_initial_metric_after_releasing_the_waist_plane.py?ref=f46799143f2f8b553efb2f8667c729a69baaac9d" > full.py
+          gh api -H 'Accept: application/vnd.github.raw+json' "repos/${GITHUB_REPOSITORY}/contents/${src}/r940_add_native_rational_full_sphere_predictors_to_the_fixed_B_space_waist_continuation.py?ref=552be320fd1e5ad8edfc410ddbd8b68b2eea26b2" > richer.py
+          old=.github/workflows/larger-6b811939-true-curvature-on-the-entire-sphere-from-signed-regular-material-jets.yml
+          gh api -H 'Accept: application/vnd.github.raw+json' "repos/${GITHUB_REPOSITORY}/contents/${old}?ref=3649719f4c36803f1ef34fab110687f62166576b" > source.yml
+          python - <<'PY'
+          from pathlib import Path
+          import textwrap
+          s=Path('source.yml').read_text().split("cat > coupled.py <<'INLINE_PROGRAM'\n",1)[1].split('\n          INLINE_PROGRAM',1)[0]
+          Path('coupled.py').write_text(textwrap.dedent(s)+'\n')
+          PY
+          python -u price_b.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: original-B-focal-space-${{ matrix.nr }}-${{ matrix.seed }}
+          path: |
+            B-focal-space-stages.npz
+            B-focal-space-stages.json
+          if-no-files-found: warn
