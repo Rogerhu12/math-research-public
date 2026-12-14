@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3326（One adjacent pair transfers the original residual Tate–Shafarevich groups at unboundedly many distinct study primes in long prime arithmetic progressions）**。长惰素等差数列中以趋一频率出现同一相邻对，把原残余群同时精确传到无界多个研究素数；空支撑概率趋零。[完整证明](results/R3326-one-adjacent-pair-transfers-the-original-residual-tate-shafarevich-groups-at-unboundedly-many-distinct-study-primes-in-long-prime-arithmetic-progressions.md)。
+
 - **R3325（Uniform isolation of the exact first invariant and every original point pattern with growing precision）**。在 $b^2\log(2n)(\log\log X)^2\le\log X$、$\mathrm{rad}(n)$ 至多为固定对数幂时，对约化第一不变因子恰为 $n$ 的素数及任意不变除点图样给出任意对数节省的相对渐近。只要求 $b=\mathrm{rad}(n)$ 即可使原符号阶恰读指定截长且无杂因子。[完整证明](results/R3325-uniform-isolation-of-the-exact-first-invariant-and-every-original-point-pattern-with-growing-precision.md)。
 
 - **R3324（The complete primitive reduction divisor of the original Heegner point has trivial two-sided CM Artin symbol at the entire predicted depth）**。对每个原点同余类的本原约化总除子，完整预测深度的双侧 CM Artin 符号全平凡，不能据总乘积区分有限性。[完整证明](results/R3324-the-complete-primitive-reduction-divisor-of-the-original-heegner-point-has-trivial-two-sided-cm-artin-symbol-at-the-entire-predicted-depth.md)。
