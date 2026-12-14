@@ -408,3 +408,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 17:19:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。75.4物近险标签(85,53)逐项Gram全时上界和真1、142两姿任靶误差下界>72.93663238ppm，固定初姿靶全时143.4285224557–143.4285224558ppm，邻四格中心均>71.419ppm。49345479482。
 
 - 2026-12-14 17:20:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。启动75.4物每材料点的两姿下界或全时焦余检验，四批恢复同一453区输入。更改本题工作流。
+
+- 2026-12-14 17:22:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [两号临界曲率压力](results/R940-the-two-signs-of-limiting-curvature-pressure-have-the-same-support-unless-there-is-a-circular-arc.md)。固定初球的极限管障碍若无空球圆弧，缩弦两号同支撑，移动球心各有独立二阶测度式。混合号与直径弦仍待排。 续全域位置和曲率。
