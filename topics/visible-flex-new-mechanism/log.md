@@ -258,3 +258,4 @@
 - 2026-12-14 19:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [单一环境系数场](results/R940-a-single-ambient-coefficient-field-for-a-fixed-metric-without-the-seam-jump.md)。固定真实参考上的有限三次样条对任严格门充分；由环境Gauss式保K连续。继续常凸权和空间系数实算。
 
 - 2026-12-14 19:40:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 515对修形中已回两支的762对均保真.299管，8对仍在74.75门外且集中于两个区域。按原两区全部84对重置，时钟加密至每段48个小步，重新找真实实位，再过整域门。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
+- 2026-12-14 19:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_reprice_the_cartesian_position_responses_under_one_fixed_twelve_weight_metric.py)。以已求出的12个非零时权确定同一真靶，72端结开实际Cartesian位置，带全向谱峰、双焦、首径、角标和位移复价；在真四分、八分、十二分钟加密。
