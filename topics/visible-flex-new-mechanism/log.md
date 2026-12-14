@@ -253,3 +253,4 @@
 - 2026-12-14 08:56:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 保持第9固定g、28谐波、幅度窗不变，只二分余峰所在三组径向区间，沿用零正则并收紧实际位置积分容差；接8.86199e−10状态继续精化。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 08:57:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在四十区间实物及交换半程的286个半步姿Gram上取80ppm对数中心。先固定此靶，再于全部143个半步姿独立重选超限材料点与主率方向，八十角区位置形变。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+2026-12-14 08:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 B：为单余盘改变实际初闭球，按镜面保必经短路与面积范围，C/D独核。增原生 workflow（整面积、双足与截体面积损）；49248965212全过。下一步以无长管真中末受件求整盘形状与材料对应。

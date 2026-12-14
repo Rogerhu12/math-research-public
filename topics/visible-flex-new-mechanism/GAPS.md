@@ -11,6 +11,8 @@
 | [第9静态旋转靶](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) | 同一g的静态采样谱序列为.6964→.06538→.007534 ppm；四标量仅.05994 | 找到在此类g上有三成材幅的整闭真静态背景，完成实际全角移位的管与变像条件及冻结精化，或直接验证另一同输入全时族。 |
 | [全纬动盘与非凸返回面](results/R940-every-latitude-of-the-full-inclined-spindle-patch-survives-on-one-calibrated-nonconvex-movie.md) | 主轴参数全程[.66,1]，同一电影上面积>5.45533的盘及负曲领已有共g，全球管、两宏、面积形式、两曲率荷与一标距均过 | 取固定材料余盘P和一个正定度量h，其在接领等于已证度量；求全时位置Y，使其在领上接已知位置与二喷，整P两特征值对h落在1±10⁻⁶，拼后在这一真实闭族上仍有验收的法管与双宏，并固定P、h、参数区间精化。精确诱导h也足够。 |
 
+[改选的实际初体](results/R940-the-marked-shortcut-corridors-preserve-the-full-spherical-disk-on-a-smaller-closed-initial-receiver.md)在保全硬盘及真内距2.228时可将总面积定在10.90–10.95。镜面最短路所在区域确定了初球必须保留的足，新初体额外圆片已过两翼外球分离；整时余盘共度量仍缺。
+
 全纬度证书改变的是最后一行的控制域与整段边数据。所余一直是一张盘；独立凸收件的显式支持函数、两开片重合的反例及实整盘拟合分别给出计算入口和排除条件。它们都没有消掉余盘的全张量命题。前两行使全时峰或空间覆盖真正缩小，第三行目前只缩小固定背景的静态数值误差。
 
 [固定度量下所有闭嵌入拓扑的双饱和刚性](results/R940-a-critical-curvature-density-point-locks-its-sign-through-every-exact-thick-sphere-motion.md)。一张厚等距姿两条主率 a.e. 均达管半径倒数，即迫同一 C¹ 连通族全为刚动。正曲率材料集即使没有内部，凹凸号也按材料保留；正则支撑足给正面积共同二型，消去任亏格的全纯差。若固定靶的加密序列含双饱和极限，且同一连通极限保正材宏，二者相矛盾。单个应力峰是否进入该固定靶的同一极限仍需证明。[球值映射的联合旋转图](results/R940-a-continuous-family-of-spherical-maps-with-the-same-gram-and-orientation-has-countably-many-material-rotation-paths.md)另给出一般亏格上的有号球像和 a.e. 材料轨迹。
