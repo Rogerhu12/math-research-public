@@ -273,3 +273,5 @@
 - [R3852](results/R3852-uniform-carrier-bounds-on-the-exit-arc.md) 37整肩补齐R4043全部载体界，初面与36/37均可用伸长下界.21，时间有理度112及因子1.117。
 
 - [R3840](results/R3840-simultaneous-smoothing-of-material-and-normal-fields.md) 统一有限列的同初面平滑实现，明确协变Hessian、有号曲率误差、接缝和全程C²连续性。
+
+- [R4047](results/R4047-a-complete-material-wave-packet-on-the-central-arc.md) 同一X参考上明确36弧的唯一物质相位与慢快场，端点归零，全部场导数与支撑条件已验证。

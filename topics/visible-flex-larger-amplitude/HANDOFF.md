@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 1462ef3811dab1c3542cefd4635208560fe242da
+Latest README comparison: 226cedda5c3cc18a09b96669fb12dc0b8075884f
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -22,4 +22,4 @@ Latest README comparison: 1462ef3811dab1c3542cefd4635208560fe242da
 
 ## 最近结论
 
-[R3840](results/R3840-simultaneous-smoothing-of-material-and-normal-fields.md) 统一有限列的同初面平滑实现，明确协变Hessian、有号曲率误差、接缝和全程C²连续性。
+[R4047](results/R4047-a-complete-material-wave-packet-on-the-central-arc.md) 同一X参考上明确36弧的唯一物质相位与慢快场，端点归零，全部场导数与支撑条件已验证。
