@@ -10,12 +10,12 @@ from r940_a_frozen_intrinsic_center_of_the_real_40_span_inputs_and_independent_p
 def main():
  global activate
  from concurrent.futures import ThreadPoolExecutor
- f=kernel()
+ score_cells=kernel()
  pool=ThreadPoolExecutor(max_workers=4)
  def parallel(data,rows,n,cut,out):
   fut=[]
   for i in range(0,rows,750):
-   fut.append(pool.submit(f,data+24*n*i,min(750,rows-i),n,cut,out+40*i))
+   fut.append(pool.submit(score_cells,data+24*n*i,min(750,rows-i),n,cut,out+40*i))
   for r in fut:r.result()
  activate=parallel
  cfg,af=[json.loads(Path(p).read_text()) for p in sys.argv[1:3]]
