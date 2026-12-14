@@ -259,3 +259,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 16:00:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 对.107的4.47258ppm未过门位置，实增至M48并在.78–.94插结；步长H1/H2正则降约三倍，真实焦比软门.93及硬门.985不变，先修正该点再延续。两实位预测节点也精确延拓，分块矩阵防止内存成为继续障碍。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 16:00:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。实物横场保旧径图并联动四校准，十测103.833与九测焦.298682分居两钟。前者可新靶复价，后者需重修位置。
+
+- 2026-12-14 16:01:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。两组实物预校正图作同位插值，完整四标定和六网对称定靶复价，更新本题角向投影工流。

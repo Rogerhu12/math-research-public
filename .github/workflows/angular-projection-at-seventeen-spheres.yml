@@ -1,8 +1,8 @@
-name: Test both curvature signs and both registered material signs on actual cubic half links
+name: Keep the same symmetric comparison through both true physical height spaces
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_eighth_degree_material_chord_and_both_eighteenth_degree_curvature_signs_on_the_actual_cubic_links.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_calibrate_the_blended_transverse_and_radial_heights_before_pricing_one_symmetric_material_tensor.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -54,9 +54,10 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_two_component_material_diffeomorphisms_and_ambient_cubics_with_the_axial_labels_fixed.py
             /topics/visible-flex-new-mechanism/scripts/r940_all_angular_quarter_knots_in_the_coupled_true_interior_height_and_full_inverse_material_chart.py
             /topics/visible-flex-new-mechanism/scripts/r940_a_fixed_hermite_reference_for_both_material_coordinates_including_the_last_polar_span.py
-            /topics/visible-flex-new-mechanism/scripts/r940_eighth_degree_material_chord_and_both_eighteenth_degree_curvature_signs_on_the_actual_cubic_links.py
+            /topics/visible-flex-new-mechanism/scripts/r940_calibrate_the_blended_transverse_and_radial_heights_before_pricing_one_symmetric_material_tensor.py
             /topics/visible-flex-new-mechanism/scripts/r940_fix_the_symmetric_cubics_with_zero_center_derivatives_and_reprice_each_material_chord.py
             /topics/visible-flex-new-mechanism/scripts/r940_all_one_hundred_forty_three_calibrated_physical_knots_and_one_continuous_octant_target.py
+            /topics/visible-flex-new-mechanism/scripts/r940_transverse_physical_height_with_mirror_compatible_normal_interpolation_and_four_integral_recoveries.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -194,18 +195,29 @@ jobs:
           done
           echo '586fb91de5ea8e776c14470d0351367013cae2e7861830a7a229317554ef6d5a  warm.zip' | sha256sum -c -
           unzip -p warm.zip retained.npz > parent-graphs.npz
-      - name: Keep the full cubic and check both spectral and focal signs
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16777045705/zip" > radial.zip; then break; fi
+          done
+          echo 'fdc9ef14f8dc829e8bb6a433ce553d49c1933628d637d3de69ad07f00b0e4f39  radial.zip' | sha256sum -c -
+          unzip -p radial.zip retained.npz > radial.npz
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16775202923/zip" > transverse.zip; then break; fi
+          done
+          echo '187a6ab8d53ab535a273320261429729008253adaf874c04e431d34442b2b55e  transverse.zip' | sha256sum -c -
+          unzip -p transverse.zip retained.npz > transverse.npz
+      - name: Four calibrations after physical blending and the full material retest
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_eighth_degree_material_chord_and_both_eighteenth_degree_curvature_signs_on_the_actual_cubic_links.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_calibrate_the_blended_transverse_and_radial_heights_before_pricing_one_symmetric_material_tensor.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json
 
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: cubic-link-controls
+          name: symmetric-physical-blends
           path: |
-            retained.npz
             retested.npz
           retention-days: 14
           if-no-files-found: error
