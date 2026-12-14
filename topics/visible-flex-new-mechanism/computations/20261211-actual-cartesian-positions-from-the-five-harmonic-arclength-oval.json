@@ -23,19 +23,9 @@
  "check_angles": 101,
  "check_pole": 81,
  "amplitudes": [
-  0.03,
-  0.04,
-  0.05,
-  0.065,
-  0.085,
-  0.11,
-  0.14,
-  0.18,
-  0.23,
-  0.29,
-  0.36
+  0.03
  ],
- "iterations": 100,
+ "iterations": 160,
  "damping": 0.00001,
  "tolerance": 2e-8,
  "advance_tolerance": 0.00005,
@@ -59,7 +49,7 @@
  "recovery_radial": 301,
  "ode_rtol": 1e-11,
  "ode_atol": 1e-13,
- "purpose": "Extend the ninth whole-sphere nonlinear shape representation through angular frequency 28 and refine the radial metric-profile edges, starting from the saved frequency-16 state. This branch may retune its three smooth metric parameters while seeking a macroscopic actual closed sphere.",
+ "purpose": "Freeze the ninth state's exact reference and entire rotational metric, including all smooth-profile and polar coefficients, and extend only the shape-field representation through frequency 28 with local radial refinement. Free the static amplitude in a fixed nonzero window, and compare the recovered closed sphere against this same frozen metric.",
  "ramp_knots": 17,
  "canonical_fit": true,
  "mean_profile_gauge": false,
@@ -118,5 +108,18 @@
  "restore": {
   "input": "inputs/gc-state-01.npz",
   "sha": "bf5f674961a992d6c1491fa1282351ce459f7a69c875d45ee48e496de00f7fe6"
- }
+ },
+ "frozen_metric": {
+  "parameters": [
+   -0.024804483503863144,
+   0.000003159077252478794,
+   0.018593234954351723
+  ],
+  "h2": -0.00001563263259224231
+ },
+ "free_amplitude": true,
+ "amplitude_window": [
+  0.015,
+  0.05
+ ]
 }
