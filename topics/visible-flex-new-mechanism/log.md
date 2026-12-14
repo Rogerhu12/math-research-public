@@ -182,3 +182,5 @@
 
 - 2026-12-14 04:20:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。平腰全角 49211259751，第三母轴差3.002而 Gauss 误 .05846。改 .github/workflows/planar-waist-curvature-and-mirror-positions.yml 续 (2,6) 与 (2,8) 双模，见 [全角镜位姿](notes/R940-whole-angular-curvature-and-mirror-positions-on-the-planar-waist-sphere.md)。
 - 2026-12-14 04:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 C。改 .github/workflows/physical-parallels-on-the-three-mirror-sphere.yml，联解三半转无镜闭球的正余弦径高及整角规范。
+
+- 2026-12-14 04:23:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。加 .github/workflows/normal-longitude-complete-hemisphere.yml，把同一双模真极张量改作法经度，正则化极点后整域续轴差，避免三张量的乘积截断。
