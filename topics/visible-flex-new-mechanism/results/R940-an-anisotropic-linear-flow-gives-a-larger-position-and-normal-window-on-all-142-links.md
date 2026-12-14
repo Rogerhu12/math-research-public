@@ -90,3 +90,36 @@ On each box take interval hulls over time and radial Bernstein controls for the 
 | 43 affine links | 1052640 | 1208053 | cbc0c4d4b2e9857b83c24eead81e174a30e5972ebb9647168213e332ad9bfb83 |
 
 No boxes failed. This leaves the search for actual corrections with the required common metric and curvature bounds.
+
+## Independent static corrections about moved centers
+
+The new test also lets the [signed-distance gluing criterion](./R940-independent-static-corrections-give-a-whole-motion-by-averaging-signed-distances-in-material-labels.md) operate with far larger changes of center. Here is a precise version for any fixed positive continuous comparison metric $h$ on the original sphere. Take continuous time-dependent fields $P_t$ of positions and $U_t$ of rank-two linear maps from the material tangent spaces to Euclidean space, with no requirement $U_t=dP_t$. At each material point suppose there is some old point on $X_t$ such that
+$$
+          |P_t-X_t|\le .0053,\qquad |n(U_t)-N_t|\le .0536,                 \tag{5}
+$$
+where $n(U_t)$ is the oriented unit normal of the plane of $U_t$. The two expressions in (5) use the same old point. No bound on the tangential part of $U_t-dX_t$ is required.
+
+For each $t$ independently, suppose there exists a mirror-equivariant $C^2$ immersion $Y$ satisfying, in the new material labels,
+$$
+ \begin{gathered}
+ |Y-P_t|<.0001,\qquad \|dY-U_t\|_{h\to e}<.00036,\\
+ (1-\eta)h\le Y^*e\le(1+\eta)h,\quad
+ \eta=.35\cdot10^{-6},\qquad |k_i(Y)|\le1/.2986653 .
+ \end{gathered}                                                          \tag{6}
+$$
+Then a spatially $C^2$ continuous family of embeddings $F_t$ exists with
+$$
+ \begin{aligned}
+   |F_t-P_t|&<.000100053,\qquad \operatorname{reach}(F_t)>.29866518,\\
+   -.948\cdot10^{-6}h&<F_t^*e-h<.706\cdot10^{-6}h .
+ \end{aligned}
+$$
+For the diameter and both displacements it suffices that the diameter of the initial position field $P_0$ is below $2.986449$, and that the increase from start to finish of the half-chord of one fixed marked axial pair in $P_t$ is above $.89644$.
+
+Indeed the differential segment between $dY$ and $U_t$ has rank two by (6). The plane of $U_t$ has normal at chord distance at most
+$$
+    2\sin\!\left(\tfrac12\arcsin\frac{.00036}{\sqrt{1-\eta}}\right)<.0003601
+$$
+from the corresponding oriented normal of $Y$, by projecting that first normal onto the plane of $dY$. Thus (1) follows from (5) and (6), giving each static input reach at least $.2986653$. The same static input continues to satisfy (6) on a neighborhood of its time by compactness, strictness of the first two tests and continuity of the centers. Apply the finite time cover and signed-distance construction of the linked proof. Use $P_t$ and $U_t$ as the respective centers for the two variance identities there. Use $n(U_t)$ in its weighted normal estimates, with the same bound $.0003601$ as in that proof. The positions averaged by the construction are the static maps themselves. Their derivatives average to the derivative of their mean. The correction direction is smoothed from the actual signed-distance gradients, so no spatial derivative of either center is used. The same constants and the same metric inequalities follow.
+
+Finally, $2.986449+2(.000100053)<2.986650$ and $.89644-2(.000100053)>.30008(2.986650)$. The marked half-chord argument above applies to the glued equivariant family, with no equivariance requirement on the centers. The radius $.00036$ in (6) controls variation among the local choices at a given time. It places no such bound on changes from the original derivative centers, whose necessary motion was proved in [the two-pose test](./R940-moving-the-derivative-center-is-necessary-even-with-a-free-metric-on-two-original-physical-poses.md). Finding the static inputs remains necessary for this use of the criterion.
