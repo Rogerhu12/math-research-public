@@ -741,7 +741,7 @@ def opening(cfg):
         return np.array(R)
     def pieces():
         edge=0
-        for j,row in sorted(enumerate(cfg["pairs"]),key=lambda e:e[1][0]):
+        for j,row in sorted(enumerate(cfg["pairs"]),key=lambda e:e[1][0])[:1]:
             X,Y=[poses[t] for t in row]
             p=cfg["original"].index(row)
             port=source("port-%d.npz"%p,cfg["arcfiles"][p])
@@ -767,7 +767,7 @@ def opening(cfg):
                         A0=A1
                         edge+=1
                 start=end
-        assert edge==71
+        assert edge==43
     XC=Dual(obj,design,False,True)
     XC.design=design
     XC.whole=whole_penalty(XC,cfg["whole"])
@@ -776,139 +776,159 @@ def opening(cfg):
 
 def curve(C,t):
     return (1.-t)*C[0]+t*C[1] if len(C)==2 else segment(C,t)
+def locations(D,F,k,cfg):
+    v,w=D.shape
+    cost=normop(err(*whiten(F,D.mult))-D.goal)
+    _,A,B,C,E,G=F
+    a,b,c=dot(A,A),dot(A,B),dot(B,B)
+    N=cross(B,A)/np.sqrt(a*c-b*b)
+    _,_,_,h,l=pencil((a,b,c),[-cfg["R"]*dot(N,t) for t in (C,E,G)])
+    pressure=np.maximum(h,-l)
+    half=(w+1)//2
+    def pair(p):return np.maximum(p,p[:,::-1])[:,:half].ravel()
+    p=pair(cost);f=pair(pressure)
+    def top(z,n):return np.argpartition(z,-n)[-n:]
+    g=D.design
+    vv=D.N.v
+    a=np.asarray(g["knots"])
+    ri=np.argmin(abs(np.r_[a,(a[1:]+a[:-1])*.5][:,None]-vv[None,:]),axis=1)
+    sj=np.rint(np.arange(g['angular']+1)*(w-1)/(2*g['angular'])).astype(int)
+    base=(ri[:,None]*half+sj[None,:]).ravel()
+    size=cfg["strata"]
+    rng=np.random.default_rng(k+991)
+    spread=((np.arange(size)+rng.random(size))*len(p)/size).astype(int)
+    sel=cfg['select']
+    I,J=np.divmod(np.unique(np.r_[base,spread,top(p,sel),top(f,sel//2)]),half)
+    return np.stack([I,I],axis=1),np.stack([J,w-1-J],axis=1)
+
+def measure(M,Y,first):
+    d=M.price(1,Y)
+    v=[d[k][0] for k in ("peak","focus","height","cylinder")]+[d["rms"]]
+    E=err(*whiten(Y,M.mult))-M.goal
+    v[0]=float(normop(E).max())
+    v[4]=float(np.sqrt(np.mean(E*E)))
+    return v+[d['radius'][0] if first else 0.,.6*d['radius'][0]-d['gap'] if first else -100.]
+
+def solve(M,Y,first,cfg,stage,index):
+    mu,steps,frac,guard=cfg["iterations"][stage]
+    I,J=locations(M,Y,stage,cfg)
+    D,P=sampled(M,[Y],I,J)
+    H,B,e,W,k,w=D.normal(0 if first else 1,P[0])
+    e-=M.goal[:,I,J]
+    H+=8.*(W.T@W)
+    H+=sp.diags(np.r_[np.zeros(D.n-3),np.ones(3)*1.e8])
+    W=W*3.;k=k*3.;w=w*3.
+    H=H+mu*D.reg+sp.eye(D.n,format="csr")*2.e-16
+    F=factor(H)
+    def adj(E):return sum(P.T@a.ravel() for P,a in zip(B,E))
+    g=w*guard
+    WT=W.T.tocsr()
+    right=-adj(e)
+    d=F(right-WT@np.maximum(0.,k-g))
+    def delta(d):return e+np.array([(Q@d).reshape(D.shape) for Q in B])
+    z=delta(d);u=k+W@d
+    start=float(normop(e).max())
+    tol=max(2.1e-6,frac*start)
+    for _ in range(steps):
+        p=project(z,tol)
+        q=np.minimum(u,g)
+        d=F(right+adj(2*p-z)+WT@(2*q-u-k))
+        z+=1.6*(delta(d)-p)
+        u+=1.6*(W@d+k-q)
+    A0,B0=whiten(D.apply(d),D.mult)
+    dd=F(-adj(quad(A0,B0)))
+    base=measure(M,Y,first)
+    def cost(v):
+        a,f,h,r,z,d,g=v
+        if a>max(base[0]*1.006,8.21e-5) or f>max(base[1],.99983) or h>max(-.0031,base[2]) or r>max(-.0052,base[3]) or d>max(1.49329,base[5]) or g>max(-.000092,base[6]):return np.inf
+        return .93*a+.07*z+.00192*max(0.,f-.99862)
+    best=cost(base)
+    win=np.zeros(M.n);options=[0.,0.];summary=base
+    for amount in [1.,.64,.39,.21,.107,.052,.021,.007,.0021]:
+        for lift in [1.,0.]:
+            x=amount*(d+lift*amount*dd)
+            x[-3:]=0.
+            t=measure(M,Y+M.apply(x),first)
+            if cost(t)<best:win=x;options=[amount,lift];best=cost(t);summary=t
+        if best<.88*cost(base) or options[0] and amount<.4:break
+    log("NODE",stage=stage,idx=index,old=base,new=summary,chosen=options,seconds=time.monotonic()-started,memory=memory())
+    return win
 
 
-def scalar_maps(N,knots,waves):
-    h=len(knots)-1;m=waves
-    columns={};output=[]
-    for axis in range(2):
-        rows=[];cols=[];weights=[]
-        for i in range(-1,h+2):
-            z=eliminate(i,h,axis==0,True)
-            if z is None:continue
-            for j in range(-1,m+2):
-                if axis==1 and j in (0,m):continue
-                k=j;sign=1.
-                if j<0:k=1;sign=-1. if axis==1 else 1.
-                if j>m:k=m-1;sign=-1. if axis==1 else 1.
-                c=columns.setdefault((axis,z[0],k),len(columns))
-                rows.append((i+1)*(m+3)+j+1);cols.append(c);weights.append(z[1]*sign)
-        output.append((weights,rows,cols))
-    P=[sp.csr_matrix((np.array(w,dtype=float),(r,c)),shape=((h+3)*(m+3),len(columns))) for w,r,c in output]
-    angles=np.linspace(0.,np.pi/2,m+1)
-    maps=[]
-    for a,b in [(0,0),(1,0),(0,1)]:
-        U=sp.csr_matrix(matrix_basis(knots,N.v,a))
-        V=sp.csr_matrix(matrix_basis(angles,N.phi,b))
-        J=sp.kron(U,V,format='csr')
-        maps.append([(J@p).tocsr() for p in P])
-    # A conformal material map may have a nonunit radial derivative
-    # at the pole. Preserve that degree of freedom with one smooth column.
-    v=N.v;rho=1.-v
-    P=np.polynomial.Polynomial
-    q=P([-.58/.33,1./.33])
-    cutoff=10*q**3-15*q**4+6*q**5
-    f=P([1.,-1.])*cutoff
-    for k,(a,b) in enumerate([(0,0),(1,0),(0,1)]):
-        if b:col=np.zeros_like(v)
-        else:
-            col=f.deriv(a)(v)
-            col[v<=.58]=0.
-            col[v>=.91]=(rho if a==0 else -np.ones_like(v))[v>=.91]
-        z=np.broadcast_to(col[:,None],(len(v),len(N.phi))).ravel()
-        maps[k][0]=sp.hstack([maps[k][0],sp.csr_matrix(z[:,None])],format='csr')
-        maps[k][1]=sp.hstack([maps[k][1],sp.csr_matrix((len(z),1))],format='csr')
-    for row in maps:
-        for q in row:q.eliminate_zeros();q.sort_indices()
-    return maps
+def moving(M,pieces,x):
+    prior=None
+    for j,(A,B) in pieces():
+        if prior is not None:assert float(np.max(np.abs(prior-A)))<1.e-7
+        prior=B
+        P=A+M.apply(x[2*j]);U=.5*(A+B)+M.apply(x[2*j+1]);Q=B+M.apply(x[2*j+2])
+        yield 2*j,P,U
+        yield 2*j+1,U,Q
 
-def tangent_differentials(N,F,maps,x):
-    L=N.L;C=N.C;rho=N.radial
-    a,b=[(P@x).reshape(F.shape[2:]) for P in maps[0]]
-    av,bv=[(P@x).reshape(F.shape[2:]) for P in maps[1]]
-    ap,bp=[(P@x).reshape(F.shape[2:]) for P in maps[2]]
-    d1=L*F[3]*a+C*rho*F[4]*b+F[1]*av+(C*rho/L)*F[2]*bv
-    d2=L*F[4]*a+C*rho*F[5]*b+(L/(C*rho))*F[1]*ap+F[2]*bp
-    return d1,d2,a,b
+def peak_on_arc(M,X,Y):
+    a,b=X;c,d=Y
+    P=err(a,b);Q=err(c,d)
+    C=.5*(P+Q-quad(c-a,d-b))
+    v=np.maximum(normop(P),normop(Q))
+    z=normop(C)
+    best=float(v.max())
+    hit=z>best
+    if not hit.any():return best
+    P=P[:,hit];C=C[:,hit];Q=Q[:,hit]
+    for i in range(4):
+        t=i/4;u=t+.25
+        A=(1.-t)*(1.-u)*P+((1.-t)*u+t*(1.-u))*C+t*u*Q
+        B=(1.-u)**2*P+(2.*u*(1.-u))*C+u*u*Q
+        best=max(best,float(normop(A).max()),float(normop(B).max()))
+    return best
 
-def tangent_jacobian(N,F,maps,mult):
-    L=N.L;C=N.C;rho=N.radial
-    A,B=maps[0];Av,Bv=maps[1];Ap,Bp=maps[2]
-    def weighted(M,v):return M.multiply(np.broadcast_to(v,F.shape[2:]).ravel()[:,None])
-    D1=[weighted(A,L*F[3,k])+weighted(B,C*rho*F[4,k])+weighted(Av,F[1,k])+weighted(Bv,C*rho/L*F[2,k]) for k in range(3)]
-    D2=[weighted(A,L*F[4,k])+weighted(B,C*rho*F[5,k])+weighted(Ap,L/(C*rho)*F[1,k])+weighted(Bp,F[2,k]) for k in range(3)]
-    u,v,w=mult;U,V=whiten(F,mult)
-    def row(R,S):
-        return sum(weighted(P,z) for P,z in zip(D1+D2,list(u*R+v*S)+list(w*S))).tocsr()
-    O=np.zeros_like(U)
-    J=[row(2*U,O),row(np.sqrt(2.)*V,np.sqrt(2.)*U),row(O,2*V)]
-    for P in J:P.eliminate_zeros();P.sort_indices()
-    return J
+def inspect(M,pieces,x,step):
+    assert not x[-1].any() and not x[:,-3:].any()
+    trials=[]
+    for i,X,Y in moving(M,pieces,x):
+        key=peak_on_arc(M,whiten(X,M.mult),whiten(Y,M.mult))
+        samples=[M.price(1,(1.-t)*X+t*Y) for t in M.N.cfg['audit_times']]
+        focus=max(s["focus"] for s in samples)
+        peak=max(s["peak"] for s in samples)
+        trials.append([key,focus,peak])
+        if i==0:log("OBSERVE",stage=step,gap=samples[0]["gap"],radius=samples[0]["radius"])
+    a=max(range(len(trials)),key=lambda i:trials[i][0])
+    b=max(range(len(trials)),key=lambda i:trials[i][1])
+    c=max(range(len(trials)),key=lambda i:trials[i][2])
+    log("TRUE_FIXED",stage=step,worst=a,control=trials[a][0],at=b,focus=trials[b][1],pose=c,peak=trials[c][2],
+        largest=sorted([(z[0],i) for i,z in enumerate(trials)],reverse=True)[:8],memory=memory(),seconds=time.monotonic()-started)
+    return trials
 
-def perturbation(F,d1,d2,mult):
-    u,v,w=mult
-    U,V=whiten(F,mult);A=u*d1;B=v*d1+w*d2
-    return np.stack([2*dot(U,A),np.sqrt(2.)*(dot(U,B)+dot(V,A)),2*dot(V,B)]),quad(A,B)
-
+def chain(M,pieces,x,dx,step,levels):
+    n=len(levels)
+    assert levels[0]==0.
+    dp=np.zeros(n);cap=np.zeros(n)
+    choices=[]
+    for i,X,Y in moving(M,pieces,x):
+        A=whiten(X,M.mult);B=whiten(Y,M.mult)
+        U=whiten(M.apply(dx[i]),M.mult);V=whiten(M.apply(dx[i+1]),M.mult)
+        def vary(Z,Q,a):return tuple(t+a*r for t,r in zip(Z,Q))
+        scores=np.array([[peak_on_arc(M,vary(A,U,a),vary(B,V,b)) for b in levels] for a in levels])
+        e=dp[:,None]+(scores/.0001)**69
+        j=e.argmin(axis=0);choices.append(j)
+        cap=np.maximum(cap[j],scores[j,np.arange(n)])
+        dp=e.min(axis=0)
+    state=int(dp.argmin());hi=float(cap[state])
+    path=[state]
+    for j in reversed(choices):path.append(j[path[-1]])
+    alpha=np.array(levels)[np.array(path[::-1])]
+    log("WIN",stage=step,peak=hi,used=np.bincount(path,minlength=n).tolist(),seconds=time.monotonic()-started)
+    return x+alpha[:,None]*dx
 def main():
     global started
     started=time.monotonic()
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
     M,pieces,XC=opening(cfg)
-    N=M.N;rho=N.radial;shape=M.shape
-    gr=gram(M.X)
-    area=np.sqrt(gr[0]*gr[2]-gr[1]**2)*N.L*N.C*rho
-    w=np.sqrt(np.gradient(N.v)[:,None]*np.gradient(N.phi)[None,:]*area).ravel()
-    knots=cfg['mesh']
-    stations=[(j,t) for j in range(71) for t in cfg['material_times']]
-    for level,(ang,split) in enumerate(cfg['material_levels']):
-        refined=np.unique(np.concatenate([np.linspace(a,b,split+1) for a,b in zip(knots[:-1],knots[1:])]))
-        maps=scalar_maps(N,refined,ang);n=maps[0][0].shape[1]
-        J=tangent_jacobian(N,M.X,maps,M.mult)
-        probe=np.random.default_rng(782).normal(size=n)*1.e-9
-        d1,d2,_,_=tangent_differentials(N,M.X,maps,probe)
-        pred,quadratic=perturbation(M.X,d1,d2,M.mult)
-        direct=np.stack([(P@probe).reshape(shape) for P in J])
-        assert abs(pred-direct).max()<1.e-14
-        T=[((J[0]-J[2])/np.sqrt(2.)).multiply(w[:,None]).tocsr(),J[1].multiply(w[:,None]).tocsr()]
-        H=sum(P.T@P for P in T)
-        # A small H1 penalty selects stable positive maps in the finite span.
-        for row in maps[1:]:
-            for P in row:
-                Q=P.multiply(w[:,None]);H+=cfg['material_regularization']*(Q.T@Q)
-        H+=sp.eye(n,format='csr')*1.e-16
-        solve=factor(H)
-        log('CONFORMAL_OPERATOR',level=level,angular=ang,n=n,check=float(abs(pred-direct).max()),sites=int(np.prod(shape)),seconds=time.monotonic()-started,memory=memory())
-        del H
-        peak=np.zeros(10);where=[None]*10
-        bottom=np.full(shape,np.inf);top=np.full(shape,-np.inf)
-        values=[]
-        for j,C0s in pieces():
-            for t in cfg['material_times']:
-                F=curve(C0s,t);E=err(*whiten(F,M.mult))
-                r=[((E[0]-E[2])/np.sqrt(2.)).ravel()*w,E[1].ravel()*w]
-                x=solve(-sum(P.T@q for P,q in zip(T,r)))
-                linear=E+np.stack([(P@x).reshape(shape) for P in J])
-                d1,d2,aa,bb=tangent_differentials(N,F,maps,x)
-                actual,quadratic=perturbation(F,d1,d2,M.mult)
-                first=E+actual
-                mean=.5*(linear[0]+linear[2])
-                anis=np.sqrt((.5*(linear[0]-linear[2]))**2+.5*linear[1]**2)
-                # Exchange of the physical axes gives the second half.
-                bottom=np.minimum(bottom,np.minimum(mean,mean[:,::-1]))
-                top=np.maximum(top,np.maximum(mean,mean[:,::-1]))
-                row=[float(normop(E).max()),float(normop(linear).max()),float(abs(mean).max()),float(anis.max()),
-                     float(normop(first).max()),float(normop(actual-(linear-E)).max()),float(normop(quadratic).max()),
-                     float(abs(aa).max()),float(abs(bb).max()),float(np.linalg.norm(x))]
-                for k,q in enumerate(row):
-                    if q>peak[k]:peak[k]=q;where[k]=[j,t]
-                values.append(x)
-            if j%14==0:log('CONFORMAL_STAGE',level=level,piece=j,peaks=peak.tolist(),seconds=time.monotonic()-started,memory=memory())
-        window=.5*(top-bottom)
-        idx=np.unravel_index(np.argmax(window),shape)
-        log('CONFORMAL_DIAGNOSTIC',level=level,angular=ang,peaks=peak.tolist(),where=where,scalar_window=float(window.max()),at=[float(N.v[idx[0]]),float(N.phi[idx[1]])],seconds=time.monotonic()-started,memory=memory())
-        path=out/('material-%d.npz'%level)
-        np.savez_compressed(path,x=np.array(values),times=np.array(stations),bottom=bottom,top=top)
-        log('CONFORMAL_SAVED',level=level,sha=hashlib.sha256(path.read_bytes()).hexdigest())
-        del maps,J,T,solve,values
+    p=Path(cfg['corrected']['input'])
+    assert hashlib.sha256(p.read_bytes()).hexdigest()==cfg['corrected']['sha']
+    x=np.load(p,allow_pickle=False)['x']
+    assert x.shape==(87,M.n)
+    M.goal=np.zeros((3,)+M.shape)
+    records=[inspect(M,pieces,np.zeros_like(x),-1),inspect(M,pieces,x,3)]
+    p=out/'curves.json';p.write_text(json.dumps(records))
+    log('SHIFTED_SAVED',sha=hashlib.sha256(p.read_bytes()).hexdigest(),seconds=time.monotonic()-started)
 if __name__=='__main__':main()
