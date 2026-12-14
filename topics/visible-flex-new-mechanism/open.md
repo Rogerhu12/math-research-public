@@ -7,7 +7,7 @@
 
 ## A root　完整闭球与固定度量运动
 
-[直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md)：C2完整角平均真弦.103已.44028 ppm；.107为4.47258 ppm且焦.93012，M48修正继续；固定R已修.099，下一小步待回退修正；.103另冻结完整q/Q作M40同g检验。.099整角移网格比约.04982，尚非宏幅。固定旧g小弦已2.135e−12，过5e−12求解门；新角矩组装已对照核验。[早前同g与自由g](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md)保留原记录；真换像仍缺，整族界见C节。
+[直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md)：C2自由完整平均真弦.103已.44028 ppm；冻结此输入完整q/Q后M40为.33511 ppm、焦.93，尚未同g收敛；自由.107的M48结果待登记；固定R修正继续。.099整角移网格比约.04982，尚非宏幅。旧四参数固定g小弦已2.135e−12，过5e−12求解门。[早前同g与自由g](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md)保留原记录；真换像仍缺，整族界见C节。
 
 [纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：C3完整两度量平均M40真弦.068已.84185 ppm、焦.792；.070仅一步1.95064 ppm，继续同频宽实际修正。宏幅、固定g及C3真换像转移三门仍缺。
 

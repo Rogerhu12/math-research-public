@@ -358,3 +358,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 16:52:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。启动同一真实物理双分辨率全12网活跃区联合后退，重提失败压力，复核另四独网和两训练网。更新本题工作流。
 
 - 2026-12-14 16:56:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。从559对已返实位恢复全部记录，按余8对扩2格，启118对双密联修及全域曲率和位移证。另475对原任务未返。更新工作流。
+
+- 2026-12-14 16:57:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md)：C2自由完整平均真弦.103已.44028 ppm；冻结此输入完整q/Q后M40为.33511 ppm、焦.93，尚未同g收敛；自由.107的M48结果待登记；固定R修正继续。.099整角移网格比约.04982，尚非宏幅。旧四参数固定g小弦已2.135e−12，过5e−12求解门。[早前同g与自由g](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md)保留原记录；真换像仍缺，整族界见C节。
