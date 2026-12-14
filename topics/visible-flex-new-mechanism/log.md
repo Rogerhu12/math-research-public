@@ -316,3 +316,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 11:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [三十三结点实改与时角谱](notes/R940-moving-the-thirty-three-physical-nodes-and-recovering-the-common-comparison-on-the-entire-sphere.md)。原生 49273775586/49274149099 独检 243.421/242.066 ppm，焦 1.00038/1.00799 未过。49274679459 近腰80阶以上仍约 16 至 20 ppm。
 
 - 2026-12-14 11:24:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。分尺度四边迹，8倍宽细网809.56，边5.3012 ppm。
+
+- 2026-12-14 11:25:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。同中姿无迹谱作线性目标，联动全盘标量势，在保三弧一喷和面积下更新，再以独立网复核。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
