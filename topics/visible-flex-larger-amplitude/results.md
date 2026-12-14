@@ -313,3 +313,5 @@
 - [R4115](results/R4115-two-inverse-harmonics-at-a-material-mirror.md) 给出材料镜面处双反向谐波的精确能量与曲率频率选择，供实际镜面对称修正；全程检验另需完成。
 
 - [R3968](results/R3968-one-signed-pressure-test-on-the-whole-of-piece-19.md) 固定X最终运动的第19段完整892径条、角向与时间联合签价<.39 ppb；同物面上界改进。
+
+- [R3976](results/R3976-overlap-of-the-true-material-cells-in-sixty-exterior-pressure-tests.md) 固定X最终运动除36、37及两冻结连接外的60段全域<.91543 ppb，真实母格与压力分格逐段重叠，缺页回原完整记录。
