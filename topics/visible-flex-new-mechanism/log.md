@@ -103,3 +103,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 14:36:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。原55和66合为132对，内角径结点九重二喷跨x=61，全132对严格过75.5。连其它14域共689对，整球全时过75.75。
 
 - 2026-12-14 14:36:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。定靶两心补偿首轮。54.5时训练51.24、独网66.62，但30时独网87.08，五姿最大未降。
+
+- 2026-12-14 14:38:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [61线四向必付75.5333296 ppm](results/R940-four-directions-on-the-material-line-61-forced-the-joined-update-and-a-second-contact-remains-at-71.md)。整块跨界实改已穿过，现71边仍须75.2754578，49边须74.4570804。 续全域位置和曲率。
