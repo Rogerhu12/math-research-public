@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4160（Each genuine primitive norm-four branch is minus one half of the original regulator and the two rank-zero twists are missed）**。每条真 primitive 范数四分支的完整野表都等于原表的负一半，固定秩零二次扭的异号差被原旧向量精确消去。[完整证明](results/R4160-each-genuine-primitive-norm-four-branch-is-minus-one-half-of-the-original-regulator-and-the-two-rank-zero-twists-are-missed.md)。
+
 - **R4156（A nonzero unit mass and its exact logarithm of three on the even Cayley projection of the Fermat nineteen source）**。真实偶 Cayley 投影有非零有界单位质量及明确 log3 项；自对偶坐标会消掉该规范导数，原奇分量尚未非零。[完整证明](results/R4156-a-nonzero-unit-mass-and-its-exact-logarithm-of-three-on-the-even-cayley-projection-of-the-fermat-nineteen-source.md)。
 
 - **R4152（A three-term Cayley equation on the actual quaternionic edge measures and its nonhorizontal Cartan average）**。真正四元边测度满足含原项的三项 Cayley 方程；全部非水平极盘与删盘保留，旋转旧投影不等于原野一导。[完整证明](results/R4152-a-three-term-cayley-equation-on-the-actual-quaternionic-edge-measures-and-the-complete-nonhorizontal-cartankernel.md)。

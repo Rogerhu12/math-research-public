@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：a320977354102f1d03b6455c6a1cfd2068395829
+最近读过的提交：40f9b75e2e837fc7bc97daf9d946da44c5386849
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -69,3 +69,7 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 ### R4156：A nonzero unit mass and its exact logarithm of three on the even Cayley projection of the Fermat nineteen source
 
 真实偶 Cayley 投影有非零有界单位质量及明确 log3 项；自对偶坐标会消掉该规范导数，原奇分量尚未非零。[完整证明](results/R4156-a-nonzero-unit-mass-and-its-exact-logarithm-of-three-on-the-even-cayley-projection-of-the-fermat-nineteen-source.md)。
+
+### R4160：Each genuine primitive norm-four branch is minus one half of the original regulator and the two rank-zero twists are missed
+
+每条真 primitive 范数四分支的完整野表都等于原表的负一半，固定秩零二次扭的异号差被原旧向量精确消去。[完整证明](results/R4160-each-genuine-primitive-norm-four-branch-is-minus-one-half-of-the-original-regulator-and-the-two-rank-zero-twists-are-missed.md)。
