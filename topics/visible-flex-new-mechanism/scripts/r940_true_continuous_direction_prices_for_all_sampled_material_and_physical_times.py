@@ -76,6 +76,13 @@ def single(raw,angle,A,hi,lo,tolerance):
         sol=linprog([0.,0.,0.,1.],A_ub=-matrix,b_ub=-np.asarray(shifts),
                     bounds=[(None,None)]*3+[(0,None)],method='highs',
                     options={'dual_feasibility_tolerance':1.e-9,'primal_feasibility_tolerance':1.e-9})
+        if not sol.success:
+            # Nearly repeated contact directions can defeat the simplex
+            # feasibility test. Solve the same four-variable LP by interior point.
+            sol=linprog([0.,0.,0.,1.],A_ub=-matrix,b_ub=-np.asarray(shifts),
+                        bounds=[(None,None)]*3+[(0,None)],method='highs-ipm',
+                        options={'presolve':False,'primal_feasibility_tolerance':2.e-7,
+                                 'dual_feasibility_tolerance':2.e-7})
         assert sol.success,sol.message
         h0,h1,h2,eta=sol.x
         scale=1+2*mu*eta

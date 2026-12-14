@@ -1,4 +1,4 @@
-name: Fit global coordinate multipliers on the certified eleven-footprint sphere
+name: Fit real position against interior clocks on the certified eleven-footprint sphere
 on:
   push:
     paths:
@@ -76,7 +76,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_cover_the_complete_clock_after_true_radial_registration_across_spatial_knots.py
             /topics/visible-flex-new-mechanism/scripts/r940_move_true_radial_material_maps_against_the_active_signed_stresses_on_the_whole_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_move_the_true_positions_at_clock_corners_in_two_neighboring_secant_directions.py
-            /topics/visible-flex-new-mechanism/scripts/r940_fit_three_coordinate_amplitudes_at_every_quarter_of_the_actual_complete_motion.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_three_coordinate_amplitudes_using_interior_times_and_every_quarter_of_the_actual_complete_motion.py
             /topics/visible-flex-new-mechanism/scripts/r940_solve_the_whole_time_world_axis_metric_program_on_actual_cubic_positions_with_full_tangent_tests.py
             /topics/visible-flex-new-mechanism/scripts/r940_move_physical_positions_against_the_true_continuous_time_and_direction_stresses_of_every_link.py
             /topics/visible-flex-new-mechanism/scripts/r940_continuous_time_and_tangent_ray_retest_of_the_whole_macro_position_fields.py
@@ -227,7 +227,7 @@ jobs:
         run: |
           export PYTHONPATH=$PWD/seed/topics/visible-flex-new-mechanism/scripts:$PWD/topics/visible-flex-new-mechanism/scripts
           cp projection/topics/visible-flex-new-mechanism/computations/20261214-native-position-columns-for-the-full-macro-stress-update.json native-macro-update.json
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_fit_three_coordinate_amplitudes_at_every_quarter_of_the_actual_complete_motion.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_fit_three_coordinate_amplitudes_using_interior_times_and_every_quarter_of_the_actual_complete_motion.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json ${{ matrix.modes }}
 
