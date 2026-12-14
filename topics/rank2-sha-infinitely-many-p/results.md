@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3478（Two genuine mixed tame angular readings recover one derived Euler face of the whole original symbol, including the identity-Frobenius branch）**。两个真混合驯角在原恒等 Frobenius 支上回收完整旧表的一个导出 Euler 面，旧第三系数准确读出原二阶符号。[完整证明](results/R3478-two-genuine-mixed-tame-angular-readings-recover-one-derived-euler-face-of-the-whole-original-symbol-including-the-identity-frobenius-branch.md)。
+
 - **R3474（The actual two-prime cusp table and its complete Euler primitive have maximal tensor rank at all sufficiently large secondary prime conductors）**。真实双素数尖点表及其完整 Euler primitive 在所有充分大副导子处达到最大张量秩，并在无界研究素数处保持满秩。[完整证明](results/R3474-the-actual-two-prime-cusp-table-and-its-complete-euler-primitive-have-maximal-tensor-rank-at-all-sufficiently-large-secondary-prime-conductors.md)。
 
 - **R3911（One adjacent pair of short integral Frobenius sums approximates a fixed elliptic period at infinity and the genuine central weight at ordinary primes）**。一对短的真实正整数 Frobenius 和同时在复处逼近固定椭圆周期、在普通处逼近原中心权，给出精确误差与高度预算。[完整证明](results/R3911-one-adjacent-pair-of-short-integral-frobenius-sums-approximates-a-fixed-elliptic-period-at-infinity-and-the-genuine-central-weight-at-ordinary-primes.md)。
