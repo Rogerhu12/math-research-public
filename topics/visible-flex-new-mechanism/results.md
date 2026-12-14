@@ -3,7 +3,7 @@
 - [四十区间真端标及四价](results/R940-a-four-direction-test-and-the-true-endpoint-budget-on-the-40-span-closed-motion.md)。半弦增量>.896484760639，任意共靶误>77.38572275 ppm。
 - [十六真四次段的全初径及第三轴](results/R940-the-true-initial-diameter-and-the-third-axis-on-all-sixteen-physical-quartic-pieces.md)。全初径<2.9868，末段1/1024材>.30012268D。嵌入时全链像全等当且仅当半程无符号参数相同，含中央姿。度量与全管尚缺。
 - [十六段实际轴距与半程换像](results/R940-the-two-actual-intercepts-separate-every-positive-time-on-the-sixteen-piece-quartic-chain.md)。换共端后每段两速反号且均离零；任意两个不同半程正参数的嵌入像不全等，末段去心1/1024上材>.89640645兼像正。管及度量仍待。
-- [目标79物的全时一标](results/R940-a-free-common-tensor-on-the-entire-79-target-motion-and-two-enclosed-physical-prices.md)。0与44.8同向价迫任意共同度量误>84.24559582 ppm。该标一张指定张量全时<85 ppm。
+- [联优物全时低于86 ppm](results/R940-a-free-common-tensor-on-the-entire-79-target-motion-and-two-enclosed-physical-prices.md)。同一光滑靶保全族，任靶>84.24559582，管≥.2986651，材>.30008D且像正。
 - [有限时间控制的唯一共同度量](results/R940-a-coordinate-independent-common-metric-from-finitely-many-time-Bernstein-inequalities.md)。逐点严格可行等价统一有限时间细分可行。每点三个变量的对数行列式中心定义一张固定位形的C¹靶。
 - [第二盖任严格凸子午廓换角速也排除](results/R940-no-single-strictly-convex-meridian-profile-can-close-the-enlarged-spindle-by-changing-its-angular-speed.md)。全法圈迫角速不变，双极方向与新中间支撑合用给补片终轴差>1.22，与<.871矛盾。
 - [联优物全时几何与两姿真弦](results/R940-one-material-tensor-for-the-72-control-sphere-motion-with-a-sharp-two-pose-test.md)。目标84的72顶点实物全时管≥.2986651、材>.30008D且像正，在t=3.5与140的同向价迫任意共同靶误差>85.55060026 ppm。
