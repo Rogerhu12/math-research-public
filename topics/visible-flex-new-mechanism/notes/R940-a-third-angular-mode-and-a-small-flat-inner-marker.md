@@ -204,3 +204,19 @@ Report `8fa705d06f23960855ed4c0ea43738f149d59c2db6ee7d87a931fb73d42d8f91`; archi
 The next .064 prediction has 66.6532 ppm error and is declined. The half step .062 is admissible as a predictor; after 24 full corrections it reaches .062000000000001165 with **1.0170605808974563 ppm**, focus .6665662072996913 and radius 1.0390647737713385. It narrowly fails even the 1 ppm requirement. The last two independent errors are 1.0257797851675457 and 1.0170605808974563 ppm; the unfinished state is `bb991a1322244097dac8b5a502686422d388550796611e6550896b7bac860bfb`. Its main peak is near $x=.8373620745639812$, angle .0545415391248228. It will first be corrected in a nested 28-mode space with radial insertion near that peak and the earlier upper-cap peak, before any larger chord is accepted.
 
 Report `72d3062e5b2899e5cdc4f49b91430e341228bd5193a3a17faa510f16e5180008`; archive 16768591237 SHA-256 40a03af0f19676839fc82c672b8bd147fe5b38b0033de9cb3ab4853f4764679a. Runtime 335.064 seconds; memory 4870 MiB. The metric functions in this search vary with the static input.
+
+## 2026-12-14 15:39 UTC：M28 嵌套后真弦 .064 过门，.066 的主残差到达高角频
+
+原生 **49317579216**（源 **86b893ef49f78b988e15bc89d580fee5eade19d5**）将上一条 $.062$ 实位和两个实位预测节点精确延拓到同一新空间：角槽从 24 增至 28，径向结点从 249 增至 294，在 $.78$–$.90$ 与 $1.23$–$1.30$ 共插 45 个结点。原始样条系数误差不超过 $6.94\times10^{-18}$；三个延拓的位置、一阶、二阶 jet 差不超过 $6.94\times10^{-18},1.374\times10^{-14},3.729\times10^{-10}$。新频率置零，旧位置及弦保持。实际半径导数差分误差 $5.639\times10^{-11}$，三项 Gram/曲率/弦导数检查均通过。
+
+| 真弦 | 独网最大相对谱误差 | 细网焦比 | 接受步数 | 状态 SHA256 |
+|---|---:|---:|---:|---|
+| .062 | .49209339794 ppm | .6665677425 | 15 | dcfb90e4b3badcd656cfd58a900e17e30203ef67a0fea9ea6693227a61a3f25b |
+| .064 | .78493217841 ppm | .6867230578 | 32 | a0fa8ab48e5b9094097632c9c0d86e38c8435e962ddd2c22da4bcdf40d965d4e |
+| .066 | 1.02901119532 ppm | .7294373300 | 32 | 65f4eaf14559970101e3cf5c2805225ade8b9bc0c61c8cb4dc4b3a2fbe467964 |
+
+$.066$ 第一次二次实位预测是 $52.8512$ ppm，未过 $50$ ppm 搜索门，故先实际推进并修正 $.064$，再重新预测 $.066$。表末条是真实弦已到而度量尚不合格，不能将它登记为已接受延续。峰在 $x=.8396710,\theta=.0436332$；半径 $1.0390987662$，径向支撑比 $.6921485$，焦比尚有余量。
+
+最终角 Fourier 诊断的第一方程主要系数已在频率 $72,75,78$，分别约 $1.95,1.68,1.70\times10^{-7}$；混合方程频率 87 约 $-1.82\times10^{-7}$，第三方程频率 $27,30,33$ 也约 $10^{-7}$。这与小弦固定 $g$ 分支的低角频径向瓶颈不同，下一次应实际增加角槽并在同一嵌套位置上修正，而非只重复原频宽的迭代。
+
+报告 SHA256 **78e20751c0fcc182740a52f43f8bc0241daad4524a11fb1e66b49f1f757df382**；1580.70 秒，6539 MiB。临时工件 **16774556783**，ZIP SHA256 **9caa88d06f52c365714ed7d416e3f49a7020b86693af87c96900dc7553d66260**。本分支仍按每个实际位置的两个完整角平均系数寻找输入，未冻结比较 $g$；它尚无宏幅位移，也未补出 C3 真换像转移。
