@@ -147,6 +147,25 @@ class Cartesian:
   if not jac:return q
   return q,sp.hstack(blocks,format='csr')[:,self.free]
 
+
+ def angular_length_mean(self,z,jac=False):
+  c=self.full(z);q=np.zeros(self.nr);blocks=[]
+  background=None if self.reference_jets is None else self.reference_jets[0,0].reshape(self.nr,self.nt,3)[:,0,:]
+  for kind,n,D,sl in self.fields:
+   p=np.asarray(D.P[0]@c[sl]).ravel()
+   if kind=='z':freq=self.mode*n;factor=.5 if n else 1.
+   elif kind=='w':freq=1+self.mode*n;factor=1.
+   else:freq=2*n+1;factor=.5
+   if background is not None and n==0:
+    if kind=='u':p=p+np.sqrt(2)*background[:,0]
+    elif kind=='w':p=p+background[:,0]
+    elif kind=='z':p=p+background[:,2]
+   q+=factor*freq**2*p*p
+   if jac:blocks.append(diag(2*factor*freq**2*p)@D.P[0])
+  assert np.min(q)>0 and np.isfinite(q).all()
+  if not jac:return q
+  return q,sp.hstack(blocks,format='csr')[:,self.free]
+
  def angular_components(self,kind,n,d):
   key=(kind,n,d)
   if key in self.ang:return self.ang[key]
@@ -214,6 +233,9 @@ class Cartesian:
   em=np.exp(-h);R=self.r
   A=np.sum(Fx*Fx,axis=1);B=np.sum(Fx*Ft,axis=1)/R;C=np.sum(Ft*Ft,axis=1)/R**2
   aa=A*em**2-1;bb=B*em;cc=C-1
+  if self.cfg.get('free_angular_average'):
+   qangle=self.angular_length_mean(z);angle_scale=np.repeat(qangle,self.nt)/R**2
+   bb/=np.sqrt(angle_scale);cc=C/angle_scale-1
   rr=np.r_[aa,np.sqrt(2)*bb,cc]
   defect=normop(aa,bb,cc);imax=int(np.argmax(defect))
   poleheight,pk1,pk2=self.pole(z)
@@ -225,6 +247,7 @@ class Cartesian:
       chord=self.chord(z),metric_parameters=None if self.cfg.get('free_meridian_average') else pars.tolist(),
       metric_model='full physical angular mean' if self.cfg.get('free_meridian_average') else 'profile parameters',waist_jet_defect=self.waist_defect(z),
       pole_curvatures=[pk1,pk2])
+  if self.cfg.get('free_angular_average'):stats['angular_metric_log_ratio']=float(.5*abs(np.log(angle_scale)).max())
   context=dict(jets=jets,h=h,A=A,B=B,C=C,det=det)
   if need_curvature:
    normal=np.cross(Ft,Fx);normal/=np.linalg.norm(normal,axis=1)[:,None]
@@ -242,6 +265,12 @@ class Cartesian:
   J0=sum((diag(2*em**2*Fx[:,j])@DPx[j] for j in range(3)),sp.csr_matrix((self.ns,self.npos)))
   J1=sum((diag(np.sqrt(2)*em/R*Ft[:,j])@DPx[j]+diag(np.sqrt(2)*em/R*Fx[:,j])@DPt[j] for j in range(3)),sp.csr_matrix((self.ns,self.npos)))
   J2=sum((diag(2/R**2*Ft[:,j])@DPt[j] for j in range(3)),sp.csr_matrix((self.ns,self.npos)))
+  if self.cfg.get('free_angular_average'):
+   qangle,Dangle=self.angular_length_mean(z,True)
+   Dangle=sp.kron(Dangle,sp.csr_matrix(np.ones((self.nt,1))),format='csr')
+   iangle=1./np.repeat(qangle,self.nt)
+   J1=diag(1/np.sqrt(angle_scale))@J1-diag(.5*np.sqrt(2)*bb*iangle)@Dangle
+   J2=diag(1/angle_scale)@J2-diag((cc+1)*iangle)@Dangle
   if self.cfg.get('free_meridian_average'):
    qmean,Dq=self.meridian_mean(z,True)
    Dq=sp.kron(Dq,sp.csr_matrix(np.ones((self.nt,1))),format='csr')
@@ -392,6 +421,11 @@ def checks(model,z):
   discrepancy=float(abs(sampled-exact).max())
   log('CART_MERIDIAN_METRIC',minimum=float(exact.min()),maximum=float(exact.max()),fourier_average_discrepancy=discrepancy)
   assert discrepancy<2.e-12*max(1.,float(exact.max()))
+  if model.cfg.get('free_angular_average'):
+   sampled=(ctx['C']*model.r**2).reshape(model.nr,model.nt)@weights
+   exact=model.angular_length_mean(z);discrepancy=float(abs(sampled-exact).max())
+   log('CART_ANGULAR_METRIC',minimum=float(exact.min()),maximum=float(exact.max()),fourier_average_discrepancy=discrepancy)
+   assert discrepancy<2.e-12*max(1.,float(exact.max()))
  d=np.sin(.137*np.arange(model.nz));d/=max(1.,float(abs(J@d).max()))
  rows=np.argsort(ctx['kk'])[-19:];CJ,ck=model.curvature_jacobian(z,ctx,rows)
  d/=max(1.,float(abs(CJ@d).max()))
@@ -596,6 +630,7 @@ def polynomial_position_predictor(model,check,history,target):
 def main():
  cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(parents=True,exist_ok=True)
  assert not(cfg.get('free_meridian_average') and cfg.get('fixed_metric') is not None)
+ assert not cfg.get('free_angular_average') or cfg.get('free_meridian_average')
  ref=Reference(cfg)
  prepare_frozen_position_background(ref,cfg)
  log('CART_RESOURCE',physical_memory_mb=int(os.sysconf('SC_PAGE_SIZE')*os.sysconf('SC_PHYS_PAGES')/1048576),

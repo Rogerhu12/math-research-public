@@ -35,7 +35,7 @@
  "recovery_radial": 501,
  "ode_rtol": 1e-11,
  "ode_atol": 1e-13,
- "purpose": "Continue the three actual sub-ppm .073/.074/.075 Cartesian states using a quadratic predictor in the true chord. Evaluate all actual metric and fine-grid curvature gates before every predictor. Halve a rejected prediction and reinsert the original target, so failed jumps do not force Newton across the trial ceiling. Use .25 ppm stopping only for this changing-input search; the separate frozen-g refinement retains 5e-12.",
+ "purpose": "Free both complete physical angular metric averages, q=<|Fx|^2> and Q=<|Ftheta|^2>, instead of retaining the old angular-radius profile. Use their full exact chain rule and all actual metric/curvature gates. Begin with the same three genuinely sub-ppm position states and quadratic chord prediction. This is static input search, not fixed-g refinement.",
  "ramp_knots": 17,
  "canonical_fit": true,
  "mean_profile_gauge": false,
@@ -215,5 +215,7 @@
  ],
  "position_predictor_degree": 2,
  "predictor_backoffs": 6,
- "max_predictor_step_ratio": 2.5
+ "max_predictor_step_ratio": 2.5,
+ "free_meridian_average": true,
+ "free_angular_average": true
 }
