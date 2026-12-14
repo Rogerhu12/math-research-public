@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4200（The twelve nonhorizontal three-adic paths transport the genuine Gaussian quartic colour to the opposite dyadic endpoint）**。十二个实际3处非水平二步路径给完整奇色的异端点差，保留13处色和原 p 对数，无额外96层谱。[完整证明](results/R4200-the-twelve-nonhorizontal-three-adic-paths-transport-the-real-gaussian-odd-colour-to-the-opposite-dyadic-endpoint.md)。
+
 - **R4015（The untranslated rational source alone and the principal first division divisor approximate the ordinary central moment by Coleman integrals）**。未平移的固定有理源 G 与第一除法主因子给原二阶矩的 Coleman 积分近似，误差 O_p(p^(−6l))；完整切向常数和深层零点仍保留。[完整证明](results/R4015-the-untranslated-rational-source-alone-and-the-principal-first-division-divisor-approximate-the-ordinary-central-moment-by-coleman-integrals.md)。
 
 - **R4011（One rigid double integral at any first connected division point reads the original ordinary quadratic moment）**。第一连通除法圆盘上真正单值的两次积分在任意非零除法点取值 −pM₂/(2(p−1))，精确读取原普通二阶矩。[完整证明](results/R4011-one-rigid-double-integral-at-any-first-connected-division-point-reads-the-original-ordinary-quadratic-moment.md)。

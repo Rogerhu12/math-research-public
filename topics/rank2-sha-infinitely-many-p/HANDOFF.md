@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：9f410c16708cbbf3a7e7815f8b57bfd854932200
+最近读过的提交：a23a1b54a40db9061c6ebdfe059e938b3323d4ad
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -54,10 +54,6 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 
 ## 新增数学结论
 
-### R4196：Four ideal classes and the four explicit inert neighbours of the genuine dyadic order of the Gaussian rank-two projector
-
-真实 dyadic 四元序有四个等权理想类与明确惰性邻居，给原 level32 投影的实际非水平路径。[完整证明](results/R4196-four-ideal-classes-and-the-four-explicit-inert-neighbours-of-the-genuine-dyadic-order-of-the-gaussian-rank-two-projector.md)。
-
 ### R3542：A fixed inert pair has an unfiltered theta coefficient of every residue on the original two-point division branch
 
 一个固定惰素对的未滤首奇幂 theta 系数在保持原二点除法及全部有限标记时可达任意剩余；完整高幂与其它对的求和未由此分离。[完整证明](results/R3542-a-fixed-inert-pair-has-an-unfiltered-theta-coefficient-of-every-residue-on-the-original-two-point-division-branch.md)。
@@ -81,3 +77,7 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 ### R4015：The untranslated rational source alone and the principal first division divisor approximate the ordinary central moment by Coleman integrals
 
 未平移的固定有理源 G 与第一除法主因子给原二阶矩的 Coleman 积分近似，误差 O_p(p^(−6l))；完整切向常数和深层零点仍保留。[完整证明](results/R4015-the-untranslated-rational-source-alone-and-the-principal-first-division-divisor-approximate-the-ordinary-central-moment-by-coleman-integrals.md)。
+
+### R4200：The twelve nonhorizontal three-adic paths transport the genuine Gaussian quartic colour to the opposite dyadic endpoint
+
+十二个实际3处非水平二步路径给完整奇色的异端点差，保留13处色和原 p 对数，无额外96层谱。[完整证明](results/R4200-the-twelve-nonhorizontal-three-adic-paths-transport-the-real-gaussian-odd-colour-to-the-opposite-dyadic-endpoint.md)。
