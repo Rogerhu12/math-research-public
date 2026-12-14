@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：5f7792fe24f2c629e988472b47821aad42e466bc
+最近读过的提交：09a448483280bc6a2b5365d644a5ee4041a6acca
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。$E_{225}:y^2=x^3+225$ 的代数与解析秩均二。89主部为零（R1516），17、29、41主部有限（R1568）；有限计算不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留所有入口及完整证明链接。
 
@@ -69,10 +69,10 @@ $E_{-39}$ 固定十二次核、$E_{41}$ 全混合迹/闭圈矩/标记等分布�
 
 ## 新增数学结论
 
-### R3642：Every negative Rubin weight on one inert CM orbit and the first wrapped carry in its genuine high toric derivatives
-
-同一实际首CM轨道上，以反向水平参数w=a/b₁的第k−1阶除阶乘导数，逐个精确读取原Rubin值𝓡(ρ⁻ᵏ)，1≤k≤p；秩零参考在原标记处恒有赋值k/(p+1)，没有高权分母非零假设。双de Rham特征线共同运输消去下阶shear，给真实中心字符barλ^{2k−1}εαθ_p^k；k=(p+1)/2为二次Dirichlet扭，p≡8 mod9时k=(p+1)/3为三次Kummer扭，旧3型及全Euler均保单位。整数tame参数的Pochhammer完整尾界还给首次角越界的真实进位−l·binom(r+j−1,j)D₀，指定该角赋值恰l/(p+1)+2。原阶≥4则每个标记k的值至少4(1+v_p(k))；精确非零可转Galois轨道，选定处赋值不能转移。仍须至少一个原标记k违反此下界，尚未完成主目标。[完整证明](results/R3642-every-negative-rubin-weight-on-one-inert-cm-orbit-and-the-first-wrapped-carry-in-its-genuine-high-toric-derivatives.md)。
-
 ### R4316：The entire original Tate–Shafarevich rank and every even augmentation length in the reduced ambiguous groups of the rank-one companion
 
 对固定秩一Heegner伙伴，令s=原整个usual Sha的p-corank。真实有限层约化群R_n的全dihedral不变部与(Z/pⁿ)^s有统一有界核余核：Case I由全部s个原Sha方向的真仿射torsor给出；Case II保留s−1个方向，再加入原高度核点的真不变torsor。高角色真Heegner生成使Div上γ^{pᵇ}恒等，仿射lift缺陷−pᵇres ū_n检测所有不cap方向，未漏可除类。ordinary控制、固定nilpotent整格及反射derived高度给恰两simple块和s个偶e_j≥2；每个r有ℓ((IʳR_n)^Δ)=n·#{e_j≥r+2}+O_{p,r}(1)，负反射不变部有界，e=2数是真有限CT二阶高度秩。已核Castella–Hsieh Th6.1及Howard Th4.2；尚缺独立于s的斜率<2上界，主目标未完成。[完整证明](results/R4316-the-entire-original-tate-shafarevich-rank-and-every-even-augmentation-length-in-the-reduced-ambiguous-groups-of-the-rank-one-companion.md)。
+
+### R4320：Only the integral saturation of finitely many homogeneous point directions can support unbounded rank-zero transgression
+
+对固定389a双塔的rank-zero B，全部真实H²(G_n,B(J_n)⊗Zp)^Δ经固定p幂后只来自有限条过原点方向实际点格之和的饱和。两单处CV/Nekovář给Λ₂ torsion，Monsky的非零扭移flat由augmentation为p的真算子消去；允许额外混合增长线。每条积分线H²的c不变像归于旧点，两秩一伙伴Sha=0及原Heegner范数杀之；各线整和的H³关系迫每项是自身真点范数，混合迹下界和两独立原高度将其统一压低。故任何无界rank-zero transgression必须在实际饱和商H²中保留同等阶，未假设新混合点不存在，也尚未约束剩余饱和缺陷。[完整证明](results/R4320-only-the-integral-saturation-of-finitely-many-homogeneous-point-directions-can-support-unbounded-rank-zero-transgression.md)。
