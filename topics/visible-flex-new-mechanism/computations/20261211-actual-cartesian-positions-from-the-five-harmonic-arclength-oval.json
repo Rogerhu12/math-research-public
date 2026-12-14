@@ -4,7 +4,7 @@
  "radial_intervals": 112,
  "pole_intervals": 41,
  "pole_terms": 10,
- "harmonics": 8,
+ "harmonics": 14,
  "angles": 65,
  "offsets": [
   0,
@@ -23,14 +23,17 @@
  "check_angles": 101,
  "check_pole": 81,
  "amplitudes": [
-  0.01,
   0.03,
-  0.06,
-  0.1,
-  0.16,
-  0.24,
-  0.33,
-  0.43
+  0.04,
+  0.05,
+  0.065,
+  0.085,
+  0.11,
+  0.14,
+  0.18,
+  0.23,
+  0.29,
+  0.36
  ],
  "iterations": 100,
  "damping": 0.00001,
@@ -56,7 +59,7 @@
  "recovery_radial": 301,
  "ode_rtol": 1e-11,
  "ode_atol": 1e-13,
- "purpose": "Continue the ninth complete reference with smaller full-meridian shape variation and separated higher returns. Solve all three whole-sphere shape entries with exact smooth radial metric profiles and regular poles, diagnose each angular residual mode, then recover actual closed positions. Continue beyond infinitesimal bounds toward macroscopic material displacement.",
+ "purpose": "Extend the ninth whole-sphere nonlinear shape representation through angular frequency 28 and refine the radial metric-profile edges, starting from the saved frequency-16 state. This branch may retune its three smooth metric parameters while seeking a macroscopic actual closed sphere.",
  "ramp_knots": 17,
  "canonical_fit": true,
  "mean_profile_gauge": false,
@@ -93,5 +96,27 @@
    1.2,
    0.22
   ]
- ]
+ ],
+ "extra_radial_knots": [
+  0.37200000000000005,
+  0.37600000000000006,
+  0.38200000000000006,
+  0.3940000000000001,
+  0.968,
+  0.964,
+  0.958,
+  0.946,
+  0.982,
+  0.986,
+  0.992,
+  1.004,
+  1.418,
+  1.414,
+  1.408,
+  1.396
+ ],
+ "restore": {
+  "input": "inputs/gc-state-01.npz",
+  "sha": "bf5f674961a992d6c1491fa1282351ce459f7a69c875d45ee48e496de00f7fe6"
+ }
 }

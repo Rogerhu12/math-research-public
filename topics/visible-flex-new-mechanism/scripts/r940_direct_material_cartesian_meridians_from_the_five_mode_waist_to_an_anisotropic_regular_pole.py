@@ -691,7 +691,7 @@ def main():
  ref=Reference(cfg)
  if cfg.get('spectrum'):angular_spectrum(ref)
  knots=np.unique(np.r_[np.linspace(0.,ref.X,cfg['radial_intervals']+1),
-                      *[b+cfg['ramp']*np.linspace(-.5,.5,cfg.get('ramp_knots',13)) for b in ref.breaks]])
+                      *[b+cfg['ramp']*np.linspace(-.5,.5,cfg.get('ramp_knots',13)) for b in ref.breaks],cfg.get('extra_radial_knots',[])])
  sys0=GCSystem(cfg,ref,knots)
  z=np.zeros(sys0.nz);r,st,cache,J,T,CJ,cr=sys0.values(z,True)
  linear_fit_error=float(abs(J@sys0.linear).max())
