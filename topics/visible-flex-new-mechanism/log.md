@@ -232,3 +232,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 15:49:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。定物定材五镜图七网对比，原三次比较插值在十一采达110.81 ppm，双线性更换比较靶后七网77.68，续新定靶整族。
 
 - 2026-12-14 15:49:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 自由g搜索中R随真弦明显增长，另开固定实际半径分支：在C2 .099合格位置精确M32嵌套，加入真实细网半径导数行，经双行Schur约束同时固定R和推进弦；实际非线性R残差加入接受量并要求2e−9。两完整角平均g仍可变，实际曲率与支撑门照常。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
+
+- 2026-12-14 15:50:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。归一材弦四次双号实测分母平方>.9999999999883，逐点时间增价至1.56255，整段最贵仍在结点。改小场零斜固定靶，更新角投影工流。

@@ -260,3 +260,22 @@ The old three-grid maximum 74.28897 ppm does not persist. On the eleven-site gri
 | Archive 16774334016 | 9756c72d0761925f3b4e834dce25b4ffb00e9f0a3a78dd3e0ee5b5daeae3cffc |
 | comparisons.npz | d2421abeee444eed960515372fa295e5c208c9eea663c7224f54975069ebe402 |
 | Tables | ee0e7af401366c6dade504d6c9ca9721e6516e505bdd4d1084adbdded373de12 |
+
+## The normalized material links evaluated through both fourth-degree matrix signs
+
+[Script](../scripts/r940_two_degree_four_material_signs_on_each_normalized_registration_chord_of_the_five_real_knots.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/89e6c4517a20b6fa01d45446467b023e8aeb19e6/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 89e6c4517a20b6fa01d45446467b023e8aeb19e6, [run 49325470359](https://github.com/Rogerhu12/math-research-public/actions/runs/49325470359), job 151779989596. Take the actual five positions of archive 16772687400 and both inverse coordinate components at each knot. Between them use affine physical positions and the normalized material chord. Form the [spherical comparison and both fourth-degree signs](../results/R940-four-polynomial-tests-for-an-entire-time-link-between-two-registered-physical-positions.md#six-scalar-derivative-bounds-suffice-in-the-actual-polynomial-test) with the shared mixed derivative equal to the mean of the two finite derivative orders. The new reference in the north and east frame interpolates the full comparison and its first derivatives at the knots. The coefficientwise test uses derivative maxima on the neighboring five-by-five rectangle of cells, or global maxima when the argument can leave it. The last column is the largest pointwise excess over the price of that point's two endpoints. The reported prices are floating computations in ppm on the named spatial grids. No outward rounding or spatial enclosures are claimed.
+
+The minimum eigenvalue of the comparison control matrices exceeded .2590, and that of the link comparison controls exceeded .2001. The denominator squared stayed above .9999999999883. The largest scalar coefficient in $E$ was below $1.193\cdot10^{-7}$. The largest coefficient price per link differed from the largest endpoint price by less than $10^{-9}$ ppm, despite local additions reaching 1.56255 ppm. The 103.91192 ppm spike on the ten-site grid is already present at a knot near $v=.423355$, $\phi=.430333$. The interpolation knots of the small center therefore need attention before increasing the time resolution.
+
+| Radial sites | Angles | 30 to 30.5 | 30.5 to 31 | 31 to 31.5 | 31.5 to 32 | Largest local addition |
+|---:|---:|---:|---:|---:|---:|---:|
+| 5 | 720 | 74.33734 | 74.33734 | 73.25486 | 72.63952 | 1.54411 |
+| 7 | 1200 | 74.28655 | 74.08896 | 73.82204 | 73.09917 | 1.55262 |
+| 9 | 960 | 86.73155 | 86.73155 | 85.35491 | 84.67178 | 1.56255 |
+| 10 | 960 | 103.91192 | 103.91192 | 102.40916 | 101.76974 | 1.54512 |
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16775935037 | 26d3da86e5389ccdf5328a0137a33d0acba32d17e7ff9a3ef306c4a49001b324 |
+| chord-prices.npy | fb5a4e0dbca9ffcee3f658104f14f7db2f1fd218f006d495de854f48e1e6bba9 |
+| Tables | cc4e0ab1daa9253c3099951a15ee77e8ce802271dba1d7121b19378486147393 |

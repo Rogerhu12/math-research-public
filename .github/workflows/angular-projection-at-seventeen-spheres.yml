@@ -1,8 +1,8 @@
-name: Two degree four Gram signs throughout each normalized material chord
+name: A symmetric cubic comparison with zero center derivatives at every knot
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_two_degree_four_material_signs_on_each_normalized_registration_chord_of_the_five_real_knots.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_fix_the_symmetric_cubics_with_zero_center_derivatives_and_reprice_each_material_chord.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -54,7 +54,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_two_component_material_diffeomorphisms_and_ambient_cubics_with_the_axial_labels_fixed.py
             /topics/visible-flex-new-mechanism/scripts/r940_all_angular_quarter_knots_in_the_coupled_true_interior_height_and_full_inverse_material_chart.py
             /topics/visible-flex-new-mechanism/scripts/r940_a_fixed_hermite_reference_for_both_material_coordinates_including_the_last_polar_span.py
-            /topics/visible-flex-new-mechanism/scripts/r940_two_degree_four_material_signs_on_each_normalized_registration_chord_of_the_five_real_knots.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fix_the_symmetric_cubics_with_zero_center_derivatives_and_reprice_each_material_chord.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -195,13 +195,13 @@ jobs:
       - name: Construct the common tensor and test both Gram signs at degree four
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_two_degree_four_material_signs_on_each_normalized_registration_chord_of_the_five_real_knots.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_fix_the_symmetric_cubics_with_zero_center_derivatives_and_reprice_each_material_chord.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json
 
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: chord-comparisons
+          name: symmetric-link-controls
           path: |
             chord-prices.npy
           retention-days: 14
