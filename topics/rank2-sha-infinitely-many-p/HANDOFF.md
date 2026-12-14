@@ -62,3 +62,7 @@ R3867 至3899 的指定 Weber 零、完整零除子和非阿贝尔分歧计算�
 ### R3915：A positive common integer for all ordinary central windows with the exact half-factorial cost left after inert division
 
 同一对真实正整数同步保留全部普通中央窗口，逐权锁定并剥去惯性因子后有精确半阶乘成本。[完整证明](results/R3915-a-positive-common-integer-for-all-ordinary-central-windows-with-the-exact-half-factorial-cost-left-after-inert-division.md)。
+
+### R3919：Two genuine adjacent columns remove the entire leading excess from the simultaneous positive ordinary test
+
+两枚真正低权相邻列以正整数模格约化去掉同步普通测试的整个主阶额外成本，并保留原中央精度及复周期逼近。[完整证明](results/R3919-two-genuine-adjacent-columns-remove-the-entire-leading-excess-from-the-simultaneous-positive-ordinary-test.md)。
