@@ -225,3 +225,4 @@
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_the_sixteen_quartic_intervals_on_every_old_angular_knot_with_shared_endpoint_repair.py` 在原十六段上更换实共端，保持三内姿，按全部真实角结核算整时控制。
 
 - 2026-12-14 08:39:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。三变量系数积通过38对整时格，79目标实物启动联合全域验证。143位置 Schur 降均方但焦与峰未过。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+- 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_compact_normal_bumps_at_the_true_moving_focal_peaks_of_the_second_and_seventh_link.py` 以真四次两端和三个内姿为基准，在第2和7时段加独立紧支法场，聚合真实主曲率行。
