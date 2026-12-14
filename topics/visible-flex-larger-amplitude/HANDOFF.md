@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 7b69db776dad43149ae5d6cb0c7b24fe2d621dc9
+Latest README comparison: 45014cd97c01358cc7ce03bd2aec56d2d42adcc3
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: 7b69db776dad43149ae5d6cb0c7b24fe2d621dc9
 
 ## 最近结论
 
-[R4208](results/R4208-specified-averaging-radius-and-physical-clock-jumps.md) 统一平均半径2^-96的C²实现保新物理钟折点、径向和有限角频。
+[R4136](results/R4136-two-witnesses-on-original-pressure-graph.md) 未改38/20段真峰分别>.427308/.40665 ppb，供下一整段真实下降链。

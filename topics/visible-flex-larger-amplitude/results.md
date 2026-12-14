@@ -357,3 +357,5 @@
 - [R4164](results/R4164-finite-angular-refinement-of-actual-graph-fields.md) 新材料场用有限Fourier公式实现，全域实际价差<4e-9 ppb；新增频率对实际映射非零。
 
 - [R4208](results/R4208-specified-averaging-radius-and-physical-clock-jumps.md) 统一平均半径2^-96的C²实现保新物理钟折点、径向和有限角频。
+
+- [R4136](results/R4136-two-witnesses-on-original-pressure-graph.md) 未改38/20段真峰分别>.427308/.40665 ppb，供下一整段真实下降链。
