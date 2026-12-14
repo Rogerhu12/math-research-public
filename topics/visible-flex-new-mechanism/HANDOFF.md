@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：09d1e812dfcd4ee3730929ca96add59cd2f6e070。
+最近已读公开根与本题 README 的提交：c16d50dd0e918952ee38172f1b2465ecd434e54c。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -30,7 +30,7 @@
 
 [真法图和双材料改标整球检验](results/R940-normal-height-and-material-diffeomorphism-tests-on-the-actual-thick-forty-span-motion.md)。四十区间母物可开法高.0049、斜率.010、端高.000155，给两号焦门和同g严谱则可磨光到真整管>.100002D、材>.30004D及像正。固定改标后有凸充分式。 续法图及双切向实校。
 
-[方形联合密度精配面积及三镜](results/R940-a-positive-density-on-the-unit-square-for-the-whole-area-and-the-three-exact-mirrors.md)。单位行列积分和四边正迹可显式同取，真极点正则且C²精配可C¹任逼。 [四边实盘](notes/R940-square-densities-and-the-shear-of-the-physical-octants.md)首试边误5.366、内>5600。高频原函数54阶细网1372.76。分尺度8倍宽细网809.56，峰在极邻。零边喷势细网722.50。续[极邻宽](scripts/r940_preserving_the_calibrated_mirror_traces_with_angular_widths_corrected_for_true_polar_distance.py)。
+[方形联合密度精配面积及三镜](results/R940-a-positive-density-on-the-unit-square-for-the-whole-area-and-the-three-exact-mirrors.md)。单位行列积分和四边正迹可显式同取，真极点正则且C²精配可C¹任逼。 [四边实盘](notes/R940-square-densities-and-the-shear-of-the-physical-octants.md)首试边误5.366、内>5600。高频原函数54阶细网1372.76。分尺度8倍宽细网809.56，峰在极邻。零边喷势细网722.50。按极距分带细网532.90。续盘内解。
 
 [三轴后整时面积范围](results/R940-all-physical-areas-after-exact-mirror-calibration-from-one-integrated-form-per-cell.md)。所有真面积跨度<.000732，到极值中点改量<.000366。 续四标容限及剪切。
 

@@ -113,3 +113,17 @@ Values are in ppm. The coarse fits use three radial labels per span and 240 angu
 | Archive 16746196264 | ff947a5109ba9d11c1e0705ecd0620c75e8e8039759bc3ef3cb7cb0af73b050e |
 | tangent-controls.npz | f705b3cf6616b08e51ff785d50121d706c5af781ceb3c44780a32759e169efd8 |
 | Finer peak diagnostics | 5054de0842e2ae6bfe754571805ac979bf13f977c64354143ac991ad1a54444c |
+
+## Angular extension widths adapted to squared polar distance
+
+[Program](../scripts/r940_preserving_the_calibrated_mirror_traces_with_angular_widths_corrected_for_true_polar_distance.py) at a8849c4c5b06ebc186c4fad30f81e35cc004f8d7, [run 49275499005](https://github.com/Rogerhu12/math-research-public/actions/runs/49275499005), job 151604470555. For each cumulative radial primitive in the [dyadic construction](#dyadic-bands-of-the-measured-boundary-primitives), insert a partition of unity in $s$ before differentiation, with bands at $s\approx 2^{-m}$. Use the differences of the smooth cutoffs $1-u^3(10-15u+6u^2)$ at $u=\operatorname{clip}(2^{m+1}s-1,0,1)$. Terminate by the remaining whole primitive times its last cutoff when $2^{m+1}\ge n$. Send each band into the angular interval with width $\min(.85,c\,2^m/n)$, taking both differentiation terms of the partition into account. Use width $\min(.85,4/n)$ when extending from the angular traces in the radial direction. The boundary primitives and their exact marginal conditions are unchanged.
+
+| $c$ | 480 angles, ppm | 720 angles, ppm | Finer time |
+|---:|---:|---:|---:|
+| .5 | 596.70 | 601.81 | 0 |
+| 1 | 580.27 | 584.87 | 0 |
+| 2 | 537.71 | 540.56 | 0 |
+| 4 | 530.66 | 532.90 | 0 |
+| 8 | 526.45 | 550.79 | 26.5 |
+
+The finer peak at $c=4$ occurs at $(v,\theta)\simeq(.02367,.11781)$, now near the waist. Its edge defect is below 5.302 ppm and its determinant defect below .040 ppm. The diagnostic digest is 44f7e5f230a4a86f7203227abf9e3e256393384a3e01698929d6ce22a9eb581b. The result is a Taylor and quadrature test as in the earlier calculations.
