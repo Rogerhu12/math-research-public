@@ -257,3 +257,27 @@ Start at the first 285-row table. Each projection aims to remove a fraction of t
 | 7, independent evaluation | .19439 | .11228 |
 
 The independent length digest is 70b8582eedd5fceaaf4f8a775abbb92563e3c71eb3b03f3dabe1d45879c34bf1. The independent full tensor test at 960 by 9 by 14 gives 130.435428 ppm at $(v,\phi)=(.2797222222222222,0)$, focus 1.000778 and movement .000153119, digest 621cc3e93ef0a3401d9c0d065b58f41aa44336e76b8585a835dfa985045faaf7. The worst sampled label lies on a meridian despite its small total length spread. The physical table fails the independent test. A subsequent fit needs to control the local strains along the mirror and off it simultaneously.
+
+## An angular field crossing the middle label and a second exterior correction
+
+**Interval results on four regions.** [Source](https://github.com/Rogerhu12/math-research-public/blob/a2518529c9324ebcf70b137d1f47c3d84be1cd67/topics/visible-flex-new-mechanism/scripts/r940_crossed_spatial_corrections_and_the_angular_midpoint_on_the_remaining_four_regions.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/a2518529c9324ebcf70b137d1f47c3d84be1cd67/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49293291819](https://github.com/Rogerhu12/math-research-public/actions/runs/49293291819), job 151666015988. Archive 16759155255 SHA-256 b9f3eb74746d7f33515a1ed0d92401ef82bc3fcb5cdd4eff3f4f0a65bfae0d6f. The underlying physical field is the original 72 by 5649 table with all earlier compact terms. Each region is an independent alternative on its stated support.
+
+Use the [eight fields in the third modification of region 111](../results/R940-seven-simultaneous-changes-of-real-position-on-the-thick-142-link-motion.md#angular-products-and-a-verified-endpoint-change) with parameters $(c,w,l,a,b,r)$ in this table. In the formulas replace 111 by $c$, use $i=c-w,\ldots,c+w$, and replace $4^{k-1}c_n$ by $w^{k-1}(150\text{ if }n=0,\ w\text{ otherwise})$. Use $v_*=(v_a+v_b)/2$, $d=(v_b-v_a)/2$ and outer zero two-jets at $v_l,v_r$. The time interpolation, spatial scale, true side coordinates and vector order are the same.
+
+| Parameters | Angular pairs | Radial cells | Records | Passing threshold in ppm | Geometry leaves |
+|---|---|---|---:|---:|---:|
+| $(55,4,73,76,77,79)$ | $[49,61)$ | $[73,79)$ | 3 | Inconclusive | 12616 |
+| $(97,3,74,76,77,80)$ | $[92,102)$ | $[74,80)$ | 34 | 76.3 | 9430 |
+| $(110,2,56,58,59,61)$ | $[106,114)$ | $[56,61)$ | 13 | 76 | 5955 |
+| $(120,2,64,66,67,69)$ | $[116,120)$ | $[64,69)$ | 4 | 75.5 | 2840 |
+
+| Center | chosen-$c$.json SHA-256 | support-$c$.json SHA-256 |
+|---:|---|---|
+| 55 | 816768fe27b8f023958780d4aa924b3e56d5de913805f5f7e071d3a969cf0f7a | 2a19ba94f3d9c6dcf2cc29931585e5828fc6f9f21c67d6e3aee23172dd96286e |
+| 97 | 8e4967225ed0eb67c77db37cab48d66bcd4f8e5d20b3a304547304725b95a7c6 | 19b52a3b1b204356ea5e7c51f8dcc44b7f076377e4613c4fe21ade165ca196bb |
+| 110 | 63145052330d77b4ba68105c7d796ef5ddae8433cc8a54693523cafd6144c908 | 703bd73f5ab197c0d583a60a695f5198fbbfd3cb88edec69106e7f1254042e11 |
+| 120 | 5e137bdddf6e3b89334796606bf14b11d021894f0665d7d7f663216913fbe261 | 98e285792bbf06a272f6aa8d77bb6f108c5db112533a7a4c9c0f849ae1946bd8 |
+
+At $c=120$ interpret the two sides **piecewise**. Use side zero on $x\le120$ and side one on $x\ge120$. For angular exponent $k$ the second vector is exactly $(-1)^k$ times the first at the same time. Since $B$ is even, the weighted angular spline at $240-x$ is $(-1)^k$ times that at $x$. The two formulas thus represent one and the same spline crossing the central material angle with continuous two-jets. The code evaluates the appropriate side on each physical panel.
+
+The full two-sign curvature checks at radius $.298749$ and movement checks at $.00014$ pass in all four regions. The first row fails to certify $(52,76),(53,76)$ even at 77 ppm, so discard it. The second row has only $(100,78)$ above 76.2 ppm at the tested levels. The two last rows permit direct changes to the [seven-region physical table](../results/R940-seven-simultaneous-changes-of-real-position-on-the-thick-142-link-motion.md#angular-products-and-a-verified-endpoint-change) without overlapping any of its supports. The row at 110 passes on 40 pairs in 79 angular boxes and 1143 radial tests to time depth eight. The row at 120 passes on 20 pairs in 35 angular boxes and 254 radial tests to time depth eight. Their initial position changes from the original 79 ppm field are below $7\cdot10^{-8}$ and $8\cdot10^{-9}$, respectively, by the same six-coefficient radial bound. Thus the two changes together preserve $D_0<2.9864602$ and all three mirror histories. They remove both remaining exterior pairs above 76 ppm from the seven-region calculation. On their new physical positions the stronger 75.75 ppm threshold has only $(110,60),(111,60)$ left unchecked in these two regions.
