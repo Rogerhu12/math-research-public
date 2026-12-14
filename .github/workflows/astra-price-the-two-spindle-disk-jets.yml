@@ -1,0 +1,30 @@
+name: Compute two complete analytic input boundaries for the spindle return
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_closed_material_boundary_and_both_normal_derivatives_of_the_spindle_return_disk.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  traces:
+    strategy:
+      matrix:
+        layout: [majority, barrier]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      LAYOUT: ${{ matrix.layout }}
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip -q install numpy
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_closed_material_boundary_and_both_normal_derivatives_of_the_spindle_return_disk.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: spindle-return-boundary-${{ matrix.layout }}
+          path: |
+            spindle-cauchy.npz
+            spindle-cauchy.json
