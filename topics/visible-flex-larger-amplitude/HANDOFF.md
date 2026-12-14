@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，网格、频率及时间加密须持续降到 .01 ppb。
 
-Latest README comparison: 490d27f80aa9b2d8af7cbcb9548f4006a7912836
+Latest README comparison: 34b0a65ecf0794ae6b10ddcb2e6982aa2ca0b1b1
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -24,3 +24,5 @@ R3582 全列十姿、自有理层十二姿。R3586 的平坦零高度接触引�
 R3590 全列十一姿、自有理层十三姿；R3735 13 外 <.371，R3305 原 W13 全程 <1.72。
 
 [R3594](results/R3594-accurate-arc-on-the-closer-sphere.md) R3526 初面最后三级整球过 [.622,5/8]，十三姿及十一降保持，该弧真降 >.18276 ppb。
+
+[R3456](results/R3456-through-the-knot-187-contact.md) R2151 原球 393 钟全程 1.0140584<M<1.022117901，任意正步 s 真降 >.0000811s ppb。

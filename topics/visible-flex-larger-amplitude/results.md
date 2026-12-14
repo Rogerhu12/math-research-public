@@ -91,3 +91,5 @@
 - [R3305](results/R3305-bound-on-the-w13-motion.md) R2698 初面原运动更紧上界，全程 <1.72 ppb、13 外 <1.55，保两弧及全部姿势。
 
 - [R3594](results/R3594-accurate-arc-on-the-closer-sphere.md) R3526 初面最后三级整球过 [.622,5/8]，十三姿及十一降保持，该弧真降 >.18276 ppb。
+
+- [R3456](results/R3456-through-the-knot-187-contact.md) R2151 原球 393 钟全程 1.0140584<M<1.022117901，任意正步 s 真降 >.0000811s ppb。
