@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3911（One adjacent pair of short integral Frobenius sums approximates a fixed elliptic period at infinity and the genuine central weight at ordinary primes）**。一对短的真实正整数 Frobenius 和同时在复处逼近固定椭圆周期、在普通处逼近原中心权，给出精确误差与高度预算。[完整证明](results/R3911-one-adjacent-pair-of-short-integral-frobenius-sums-approximates-a-fixed-elliptic-period-at-infinity-and-the-genuine-central-weight-at-ordinary-primes.md)。
+
 - **R3470（One fixed Fricke-stable set of genuine cusps realizes every punctured second symbol and its prime data extend through all exact squarefree Euler norms）**。一个固定 Fricke 稳定真尖点包实现任意穿孔二阶符号，且任意原始素层数据可整延拓满足全部平方自由 Euler 范数；须用真实复合尖点进一步约束。[完整证明](results/R3470-one-fixed-fricke-stable-set-of-genuine-cusps-realizes-every-punctured-second-symbol-and-its-prime-data-extend-through-all-exact-squarefree-euler-norms.md)。
 
 - **R3872（A nontrivial relative Poincaré boundary arbitrarily close to the analytic origin with the entire native unit wedge on a positive-density branch）**。真实 Poincaré 全水平迹把四角差化为中心附近一项与精确 Weil 交换因子，所选正密度分支保留原两点的单位楔积；仍须与原二阶读数整比较。[完整证明](results/R3872-a-nontrivial-relative-poincare-boundary-arbitrarily-close-to-the-analytic-origin-with-the-entire-native-unit-wedge-on-a-positive-density-branch.md)。

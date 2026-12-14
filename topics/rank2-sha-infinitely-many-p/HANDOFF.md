@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：c712861ccf935490d559292496db24de0dcf506f
+最近读过的提交：676ce01c3c4e47ad472e67e3ebdf659a4a2b035b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -43,10 +43,6 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 
 ## 新增数学结论
 
-### R3466 — The whole original second symbol on square-root-sized cusps and a short-relation integral matrix with its exact two nontrivial Smith factors
-
-完整原二阶符号由平方根大小尖点与短乘法关系表示，得到行列式为 n² 且末二个 Smith 因子精确为 gcd(n,2H_q) 和其商的整矩阵。[完整证明](results/R3466-the-whole-original-second-symbol-on-square-root-sized-cusps-and-a-short-relation-integral-matrix-with-its-exact-two-nontrivial-smith-factors.md)。
-
 ### R3872 — A nontrivial relative Poincaré boundary arbitrarily close to the analytic origin with the entire native unit wedge on a positive-density branch
 
 真实 Poincaré 全水平迹把四角差化为中心附近一项与精确 Weil 交换因子，所选正密度分支保留原两点的单位楔积；仍须与原二阶读数整比较。[完整证明](results/R3872-a-nontrivial-relative-poincare-boundary-arbitrarily-close-to-the-analytic-origin-with-the-entire-native-unit-wedge-on-a-positive-density-branch.md)。
@@ -54,3 +50,7 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 ### R3470 — One fixed Fricke-stable set of genuine cusps realizes every punctured second symbol and its prime data extend through all exact squarefree Euler norms
 
 一个固定 Fricke 稳定真尖点包实现任意穿孔二阶符号，且任意原始素层数据可整延拓满足全部平方自由 Euler 范数；须用真实复合尖点进一步约束。[完整证明](results/R3470-one-fixed-fricke-stable-set-of-genuine-cusps-realizes-every-punctured-second-symbol-and-its-prime-data-extend-through-all-exact-squarefree-euler-norms.md)。
+
+### R3911 — One adjacent pair of short integral Frobenius sums approximates a fixed elliptic period at infinity and the genuine central weight at ordinary primes
+
+一对短的真实正整数 Frobenius 和同时在复处逼近固定椭圆周期、在普通处逼近原中心权，给出精确误差与高度预算。[完整证明](results/R3911-one-adjacent-pair-of-short-integral-frobenius-sums-approximates-a-fixed-elliptic-period-at-infinity-and-the-genuine-central-weight-at-ordinary-primes.md)。
