@@ -235,3 +235,5 @@
 - 2026-12-14 22:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [冻结同一实中姿的二级空间加密](notes/R940-physical-cap-refinement-with-the-exact-positive-waist-tensor-held-fixed.md#a-finer-six-pose-solve-at-the-same-frozen-seventh-position)。独网同六姿72.610→70.904 ppm，首姿焦.999487，全时285钟另验。
 
 2026-12-14 Astra-new-mechanism-4fe8b2c7-20261202：正极源码49412962100成功，严格旋转Gram实现误≤1.56e−15、中心主率.05/.025、截止导数误3.96e−10。审读D的b2c8ec2b全域正极接入证明：新族真管≥.287、初径<2.724、同刻材料幅>.336D且像正。记录相对光滑化与高阶空间逆要求，未转用到额外优化场；见显式新帽笔记和机器读复核。
+
+- 2026-12-14 22:51:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 D D231旧帽首姿实改.000692，训练96.02、复网239.95ppm仍超焦。D232全腰正率与双号焦余并加密，使用 /.github/workflows/angular-projection-at-seventeen-spheres.yml 复算。
