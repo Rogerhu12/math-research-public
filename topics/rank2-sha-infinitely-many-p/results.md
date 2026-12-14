@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4519（The passive zonal theta series calibrates the ramified Hecke generator and both signed Fermat digits）**。以真正未除的被动权2p zonal H⁰校准 T_p²=pu_p：H⁰≡A²f₀、T_pH⁰∈pV，完整Cartier恒等式把(a_{p²}H⁰−a_{p⁴}H⁰)/p识别为u_p；原始/非原始两壳质量分别给1、0，故u_p≡1，无需任一主动量非零。整二次块遂为Z_p[√p]，两原Fermat和真权二Artin公式皆有确定公共尺度；尚须无穷p主动全和非零。[完整证明](results/R4519-the-passive-zonal-theta-series-calibrates-the-ramified-hecke-generator-and-both-signed-fermat-digits.md)。
+
 - **R4392（A primitive directed-edge test on the unique weight-prime-plus-one Brandt line measures half the entire quadratic-midpoint Selmer length）**。在真θ(D^p)权p+1整Brandt格，完整modp边算子为TF=S_F−反向值且T³=T；唯一非普通线为b⁰(x,e)=φ₀(target)。被动二次环类和在此线为真单位，3处/正规化符号严格匹配；Cai–Shu–Tian局部q因子及原两参考同估值给2vW_q(b_d)=vR(ρ^{−(p+1)/2})=完整BK主部长度。任意整提升经(1−T_p²)²模p²即原始CM生成元，无未知同余分母；原usual坏迫两个固定cubic真读数均p²整除，仍须无穷p原一位非零。[完整证明](results/R4392-a-primitive-directed-edge-test-on-the-unique-weight-prime-plus-one-brandt-line-measures-half-the-entire-quadratic-midpoint-selmer-length.md)。
 
 - **R3690（The crossed pure Fermat ray cannot occur to a second digit in bounded crystalline weights, and the exact Artin cost of a tame replacement）**。原纯权跨射线ϑ_p(s)=s^p/s̄模p²无法成为含0且长≤p−2的crystalline torsion自由线子商；严格FL exactness沿p幂过滤使任何残余惯性平凡的此类自由线整未分歧，故到/出的原ϑ像至多被p杀。代数权匹配至p^m当且仅当(a,b)=(p,−1)+p^{m−1}(u,v)、u+pv≡0 modp²−1，已迫max(|a|,|b|)≥p。固定旧集的有界权标量变形全局最终平凡；新tame位的另一Artin替身若含1+p modp^m，整秩恰至少p^{m−1}且可达。只排真正角色比较，不排单个Frobenius数值巧合。[完整证明](results/R3690-the-crossed-pure-fermat-ray-cannot-occur-to-a-second-digit-in-bounded-crystalline-weights-and-the-exact-artin-cost-of-a-tame-replacement.md)。
