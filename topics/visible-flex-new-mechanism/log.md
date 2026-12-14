@@ -366,3 +366,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 16:58:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 自由完整q/Q的M48真弦.107五步由4.46983降到2.25886 ppm；从实际保存状态继续，用先通过直接矩阵对照的角矩组装及十倍较弱步正则，保持焦.93/.985和实际独立网格几何门。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 16:58:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 冻结完整源q/Q的M40位置在.33511 ppm处碰焦软门.93；保留相同源标识与函数，从已存实际位置续修，角矩组装先做直接矩阵对照，软门改为仍严格小于1的.96且硬门保留.985，加入很小的实际导数步正则；不按新位置改g。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
+
+- 2026-12-14 16:59:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。1034对全返，两对只过75.75 ppm，故仍用453对75.4 ppm。启动最大片内19余点的双密195对真位置，更改本题工作流。
