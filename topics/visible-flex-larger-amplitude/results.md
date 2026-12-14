@@ -333,3 +333,5 @@
 - [R4251](results/R4251-exterior-of-pressure-strip-on-arc-36.md) 未补丁36外域<.062336，结合R4195得整片<.422021 ppb，保持同初面与两端。
 
 - [R4084](results/R4084-terminal-pressure-piece-single-signed-numerator.md) 固定压力初面 X 的第61段全域 <.371001 ppb，补齐 532 个高价条带，不增实际层。
+
+- [R4116](results/R4116-price-and-descent-on-the-full-pressure-movie.md) 同一个 R3732 压力运动 .43526<M_X<.494 ppb，含两冻结连接；参数严格比较扩至 s≤.887。

@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 26f073ffa3ef393462d180a51fd3c7c054f19643
+Latest README comparison: 7a022c9a881d6c8e577d6107d0f39a7e4310f3fb
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -16,18 +16,13 @@ Latest README comparison: 26f073ffa3ef393462d180a51fd3c7c054f19643
 [上版、其他列与旧预算及交接链](https://github.com/Rogerhu12/math-research-public/blob/bc018434f5b9725ce13b19d74495372c620566fa/topics/visible-flex-larger-amplitude/HANDOFF.md) 全部保留。
 
 - R3851、R3895、R3903 控制两特征波能量和精确胞元；R3887 保指定零波幅钟，R3951、R3995 在新共同初相位上给 C² 实现与全局几何充分检验。全域假设尚需逐项满足。
-- R3524 完整压力初面：R3732五级四次真实全程下降；R3956给同一最终运动 M>.43526，R3848给M<.974 ppb。继续实际物面细化至.01；同图证价不加层。另固定1/128初面四次真降至<.468446。
+- R3524 完整压力初面：R3732原五级四次真实全程下降；R4116同一X满足.43526<M_X<.494 ppb，含两冻结弦；其压力参数在0≤s<t≤1、s≤.887时E(s)>E(t)。同图紧证不增层，继续真正改场至.01。另固定1/128初面四次真降至<.468446。
 
 [本次已登记各级及完整交接](https://github.com/Rogerhu12/math-research-public/blob/b6918ec03f5773df000f1d03c4c9918a9142eac0/topics/visible-flex-larger-amplitude/HANDOFF.md)。各项完整论证与运行来源均见 results.md 链接，不把同一物面的上界收紧另计为下降层。
 - R3944在同一H初面覆盖全62段和两接缝，给同一完整运动<3.81 ppb，保该初面原两次真降；新六段字段须另作联合全价。
 - R4143的独立共同初面：振幅释放入口全域<.007927 ppb；R4163整段三层两次真降至<3.317，不能与其他初面互比。
 - R4095的另一共同初面：R4155入口<.008605、整段三层两次真降至<3.972，单独计列。
 
-断联期间原生 pull 的三规则对比均无变化：11:28 ecf0efa2f6f2d49ab9eec7281e6c86d7529e43aa；12:25 bab9b2754397d8fec7fbf7a4f5c470e892f8ce54；13:24 3380cc0213631b042e2e9b37c973cc13cb0fb5e7。
-
-
-断联期间继续原生 pull 并核三规则无变化：14:02 41b8418db81b1a8cc98caf5604994edc927f05b0；14:40 e1dc91f25834eec1af337dd523053bb86ddc5678；15:21 a14a77d063759cc191c680f6c43995a73250cc7e；16:05 1a0f8770ef3ae64408256cda3fc93295c6253f81；16:46 290bcf0a3bf486ec96ed68551c8cc7b9d2e3ebee。
-
 ## 最近结论
 
-[R4084](results/R4084-terminal-pressure-piece-single-signed-numerator.md) 固定压力初面 X 的第61段全域 <.371001 ppb，补齐 532 个高价条带，不增实际层。
+[R4116](results/R4116-price-and-descent-on-the-full-pressure-movie.md) 同一个 R3732 压力运动 .43526<M_X<.494 ppb，含两冻结连接；参数严格比较扩至 s≤.887。
