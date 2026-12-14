@@ -407,3 +407,5 @@
 - [R4275](results/R4275-a-characteristic-wave-on-a-corrugated-common-reference.md) 给共同波纹初面上的显式特征波、精确部分Legendre关系、物理相位均值和全相位曲率充分条件。
 
 - [R4283](results/R4283-physical-primitives-and-an-integrable-phase-for-r4275.md) R4275的真实切向原函数显式闭合，并给共同材料相位的可积构造、非单位梯度尺度及其他钟相位误差。
+
+- [R4291](results/R4291-opposite-travelling-modes-with-the-same-transverse-period.md) 相反Floquet行波的双振幅可独立调两能量；按准周期均值和非共振间隔给原函数、全相位曲率与双相位闭合。

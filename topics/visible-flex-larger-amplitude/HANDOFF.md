@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: ca44e85e93101b369afbbb6f3031a4dd185e5ec4
+Latest README comparison: 67f65fa6835a0a37b794fb7cfa549e817d10d436
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: ca44e85e93101b369afbbb6f3031a4dd185e5ec4
 
 ## 最近结论
 
-[R4283](results/R4283-physical-primitives-and-an-integrable-phase-for-r4275.md) R4275的真实切向原函数显式闭合，并给共同材料相位的可积构造、非单位梯度尺度及其他钟相位误差。
+[R4291](results/R4291-opposite-travelling-modes-with-the-same-transverse-period.md) 相反Floquet行波的双振幅可独立调两能量；按准周期均值和非共振间隔给原函数、全相位曲率与双相位闭合。
