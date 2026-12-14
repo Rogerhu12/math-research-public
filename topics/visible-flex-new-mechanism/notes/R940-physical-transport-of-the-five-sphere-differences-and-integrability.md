@@ -82,3 +82,21 @@ On the independent spatial grid form all twelve nonconstant coefficients $G_j$ o
 | 18 | $10^{-8}$ | .02365 | 28.84 | 38.38 | .9858 |
 
 The lower linearized RMS objective can produce large derivatives. The endpoint and label 9 already cross the focal bound on several small sampled steps. This is a test of particular directions in three different metrics. It gives no lower bound for a general infinitesimal motion and no continuous connection between anchors.
+
+
+## Unit rate with active linear principal constraints
+
+[Run 49227421755](https://github.com/Rogerhu12/math-research-public/actions/runs/49227421755), job 151443058566, [script](https://github.com/Rogerhu12/math-research-public/blob/5639bfe24ce1df251d1183f85d738552a0b32acc/topics/visible-flex-new-mechanism/scripts/r940_active_linear_principal_constraints_at_unit_physical_waist_rate.py), same archives and 145-span mesh. The ordered coefficient SHA-256 is 045e75257fd774aaf6413b507a063ff7ec52013878e96a3a4ef1e517e778a11f.
+
+Keep the first marker rate fixed in every new step. For a sparse factor $A$ of the regularized normal equations with the additional focal rows, let $m$ be the linear mark and $v=A^{-1}m/(m^TA^{-1}m)$. Use the constrained response $A^{-1}f-vm^TA^{-1}f$ both in the active stress solve and in recursive orders two through six. Select the active principal directions on a 252 by three-offset grid, taking twelve exchanges in the marker nullspace. The independent grid uses 480 angular intervals and five radial offsets. The notation for the conservative sampled step is that of the preceding section.
+
+| Label | $\mu$ | Focal row square weight | First strain per unit | $10^6h_*$ | Focal product at $h_*$ |
+|---|---:|---:|---:|---:|---:|
+| 0 | $10^{-5}$ | 1 | .017798 | 51.97 | .99845 |
+| 0 | $10^{-6}$ | 9 | .022016 | 42.94 | .99666 |
+| 9 | $10^{-5}$ | 1 | .004058 | 168.48 | .99550 |
+| 9 | $10^{-6}$ | 9 | .004161 | 152.41 | .99545 |
+| 18 | $10^{-5}$ | 1 | .004021 | 185.41 | .98584 |
+| 18 | $10^{-6}$ | 9 | .004101 | 195.70 | 1.00300 |
+
+The first strain peaks fall, particularly at the two interior anchors. The last trial has a failing focal test. Even the improved local steps are small relative to the distance to the next anchor. No common-target continuation is inferred.

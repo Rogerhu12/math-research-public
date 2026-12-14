@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：652758560f35da77ba16554ee1e74b40c58a3980。
+最近已读公开根与本题 README 的提交：aeb8053b5faf56ff7f1c5fdbcd636c432e1c80e3。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -49,7 +49,7 @@
 
 [独立静态改形经签距平均可拼全时](results/R940-independent-static-corrections-give-a-whole-motion-by-averaging-signed-distances-in-material-labels.md)。原142每时刻独立.35 ppm、同标位置差<.0001、导数差<.00036及焦门，即拼全时.948 ppm、管>.29866518，免控材参二阶。 续[静态应力诊断](scripts/r940_rotated_gradient_stresses_for_the_original_middle_and_independent_static_corrections.py)。待静态输入与冻结精化。
 
-[静态压力](notes/R940-material-derivative-cost-of-the-physical-static-corrections.md)见静态窗与实改。[连续校正](notes/R940-common-angular-speed-and-the-time-fitting-of-entire-closed-spheres.md)加密独检原仿射101.85→97.39、三次90.20 ppm未改。[五姿实差运输](notes/R940-physical-transport-of-the-five-sphere-differences-and-integrability.md)虚拟7055 ppm，恢复真位置29240 ppm。精确虚拟度量的六次回归峰全在 v=.12645，插结后峰转移。三真姿六阶单位腰差预测，一姿自靶1 ppm步≤.000094，续单位速度的细格独立约束。
+[静态压力](notes/R940-material-derivative-cost-of-the-physical-static-corrections.md)见静态窗与实改。[连续校正](notes/R940-common-angular-speed-and-the-time-fitting-of-entire-closed-spheres.md)加密独检原仿射101.85→97.39、三次90.20 ppm未改。[五姿实差运输](notes/R940-physical-transport-of-the-five-sphere-differences-and-integrability.md)虚拟7055 ppm，恢复真位置29240 ppm。精确虚拟度量的六次回归峰全在 v=.12645，插结后峰转移。三真姿六阶单位腰差预测，一姿自靶1 ppm步≤.000094，受约束后最长末焦过关的自靶步约.000185。转[原运动局部实改](scripts/r940_ceiling_on_each_original_angular_and_radial_cell_before_compact_corrections.py)。
 
 [二三同振厚球与五分之一圈真弦](results/R940-an-exact-thick-two-three-resonance-and-a-mixed-vertical-chord-at-one-fifth-of-a-turn.md)。D<2.001、管>.212、无半转、小e整球同g，标>2.25|e|。角移恒像。 续[实幅竖弦](scripts/r940_the_reflected_vertical_chord_at_a_free_latitude_from_a_two_three_resonance.py)与[全姿共享角线元](scripts/r940_common_angular_speed_and_a_whole_movie_of_spheres_with_the_middle_pose_metric.py)。
 
