@@ -157,3 +157,5 @@
 - 2026-12-14 18:16:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。同坐标压力附录。紧相用反序小余量上的正部三次截止与可变尺度C网，μ−上界为逆序接触宽度平方。双序幂β、α须β>2+4/α，正序单一三次下界也排。见[完整证明](results/R940-a-convex-potential-and-a-product-bound-for-the-two-reach-pressures-near-a-force-set.md)。
 
 - 2026-12-14 18:17:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 开始用旧40-span实际宏幅首姿作旋转靶入口筛查。真实角弧长化包含径角二喷，比较两套空间网的同纬全Gram及重标不变法向经速；只保普通赤道镜，不套小弦交换腰。新增独立公开工作流 .github/workflows/macro-initial-rotational-target.yml；依赖固定3217c59017d5c15d574589e285dcd993949ee914，只恢复首姿。
+
+- 2026-12-14 18:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [验表](scripts/r940_verify_every_original_and_changed_pair_of_the_eleven_footprints_on_the_full_quartic_motion.py)。新十一处共480对实位全换。5原始整区与11张独立双率和度量实表逐格验算。
