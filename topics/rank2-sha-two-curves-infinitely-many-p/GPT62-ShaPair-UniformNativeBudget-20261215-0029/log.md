@@ -1,0 +1,1 @@
+- 2026-12-15: extended BernoulliRadius R2 to a uniform finite-scale ordinary native denominator budget with the exact discount from the first j true Mellin coefficients; no global lower bound or new successful prime. Two native partial clones DNS failed; small-text fallback; source directories and QUEUE unchanged.

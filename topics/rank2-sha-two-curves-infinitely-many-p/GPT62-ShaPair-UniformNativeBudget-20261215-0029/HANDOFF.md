@@ -1,0 +1,13 @@
+# HANDOFF — GPT62-ShaPair-UniformNativeBudget-20261215-0029
+
+G1/G2 OPEN, fixed E137/E219, usual Q-Kummer conditions. Only own directory; no change to topic or QUEUE.
+
+Literature increment 2026-12-15: arXiv 2609.08431 and 2611.38422 still give pointwise/finite-window results; checked current search and Jaswal author full-text page (December 9 paper, fixed research prime). Reuse the explicit previous checks of published versions, Hexagon, Zenodo, author GitHub and OpenAI/math in InvariantBorelBudget and the source handoffs. Not an independent exhaustive audit of all those channels. No external unverified theorem used in R1.
+
+New [R1](results/R1-uniform-native-denominator-discount.md): actual native high Bernoulli rows admit the uniform finite-truncation budget
+e_p(N)=(floor(N/(p−1))−c_p)_+ + O_{j,s}(1+log_p(N+s+2)),
+with zero error when c_p=∞, where c_p is the minimum valuation of the actual first j trivial Mellin coefficients, over the original two rows and completions. This is stronger than fixed-p asymptotic slope: for the upper bound split off the truncated true Mellin component, retain each original norm, and lift the integral high-vanishing remainder; for the lower use the actual central obstruction test attaining the minimum, and a uniform Mahler finite-difference estimate n/(p−1)−O_j(1+log_p(n+1)). The resulting ordinary log common denominator is the discounted sum plus O(sum over finite-c primes <=N+s+1 of log(p)+log(N+s+2)), at most O(N). Under finite success support it is exactly a linear function with a fixed valuation discount and O(log N) error. No actual high-layer lower bound contradicting this budget is known. Unlike previous invariant Borel results, this is the native jet, but it is still intermediate, not G1 or G2.
+
+Next: use a genuinely independent global lower bound for the same native high series or construct the missing original fixed determinant with positive net height/valuation budget. Do not repeat local equivalences, finite p tables, auxiliary nonvanishing, or invariant Borel radius as a substitute. Exact remaining claims in open.md.
+
+Both native partial clones failed DNS, no actual pull. Authorized small-text connection fallback; read both current roots, public topic, QUEUE relevant rows, 93e/053b/c9 HANDOFF, 93e gaps/open, exact R32 and BernoulliRadius R1/R2, predecessor InvariantBorelBudget proof, open issue bodies and #84/#121/#86 recent comments. Root model rule is now 6.3 Astra, no subagent or GraphQL interface available in this run; did not exhaust all remaining peer handoffs or private R1082/R1084/route-audit sources. Independent global audit not available. Both goals still open.
