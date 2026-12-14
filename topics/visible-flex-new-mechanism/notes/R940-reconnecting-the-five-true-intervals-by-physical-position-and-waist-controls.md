@@ -1,0 +1,34 @@
+# Reconnecting the five true interval centers by physical position and waist controls
+
+The five original [sixteen-layer spheres](../results/R940-six-true-moving-intervals-at-all-five-spheres-share-one-ppm-and-the-entire-tube.md) share one comparison at one ppm on the entire surface. Their [common collar](../results/R940-a-tenth-diameter-normal-tube-on-a-common-collar-joining-all-six-actual-intervals-at-one-ppm.md) joins the motions at that same metric and with the required normal tube. The following calculations investigate the two missing cap interiors. They do not establish global one ppm.
+
+## Transferring the earlier positions
+
+Use the thirteen-layer geometry in the [seventeen-position trajectory](../results/R940-six-cardinal-corrections-give-the-whole-tenth-diameter-tube-and-preserve-the-central-metric-on-the-physical-quartics.md) before the temporal and local corrections. The independent labels are $0,2,4,6,9,11,14,16,18$. The program sorts by this label. Run 49267280512 used the array insertion order by mistake, so its transfer results are discarded. In the independent half the sixteen-layer centers have labels $0,9,18$. The following maximum component differences of the positions on the chosen material grid illustrate the mismatch.
+
+| Label | Thirteen-layer intercept gap | Sixteen-layer gap | Maximum component change |
+|---|---:|---:|---:|
+| 0 | .8964881 | .8964517 | .053562 |
+| 9 | .5146837 | .5336862 | .045616 |
+| 18 | 0 | 0 | .044993 |
+
+[Corrected source](https://github.com/Rogerhu12/math-research-public/blob/21b69990c51e5c8997313f2427fad32a0507c5b1/topics/visible-flex-new-mechanism/scripts/r940_the_same_material_quarter_nodes_at_the_sixteen_level_endpoints_from_the_thirteen_level_history.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/21b69990c51e5c8997313f2427fad32a0507c5b1/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49267567980](https://github.com/Rogerhu12/math-research-public/actions/runs/49267567980). The common physical evaluator is pinned at 7d10aa45a61f4cafab77267db5e03f5d0b8532a3, with the actual five-position parameters at 2aa86456a8550fcd16de4db25cee884a2bc29048. The workflow pins all four input files and checks their digests. Output archive 16741133041 SHA-256 c1c6bd21d61b165aabc6e340fa597a9336939934db301a11ae7e021a3ff742a8, transfer.json SHA-256 416258a07b3c16a683d9fb83995014b2cb74580dc9052f49fd2db94e59b25747.
+
+Here a diagnostic target is the arithmetic mean of the five exact center first forms. This choice alone already misses one ppm on the original endpoint maps, with peaks 1.43424, 1.44538 and 1.24757 ppm. Those peaks do not apply to the comparison established by strict joint feasibility. We test three initializations of a physical quartic with five cardinal times per gap. All have the true sixteen-layer endpoint fields. The middle three nodes are as follows.
+
+- Mode 0 takes the corresponding old positions plus the linear interpolation of both endpoint discrepancies.
+- Mode 1 takes mode 0 and retunes the full waist curve. It uses the equal-speed quartic at the arithmetic mean of the two actual angular speeds, restoring the small endpoint speed differences linearly. A composite Hermite integration gives the centered primitive on the sampled angular grid. The position change is extended with $1-10v^3+15v^4-6v^5$.
+- Mode 2 uses the straight endpoint interpolation with that same retuning. This also keeps the vertical transverse velocity interpolated between the actual endpoint values.
+
+At 256 angular divisions, the specified radial knots and 33 check times per gap we obtain the following samples. Focus denotes $.298654$ times the larger principal curvature magnitude.
+
+| Gap | Mode | Whole peak ppm | Waist peak ppm | RMS ppm | Focus |
+|---|---:|---:|---:|---:|---:|
+| 0 to 9 | 0 | 54051.36 | 34075.135 | 7680.36 | 1.862980 |
+| 0 to 9 | 1 | 141277.10 | 44.958 | 18535.13 | 2.993487 |
+| 0 to 9 | 2 | 104778.19 | 1.444 | 18457.92 | 0.996054 |
+| 9 to 18 | 0 | 58020.64 | 49548.329 | 7236.77 | 2.091356 |
+| 9 to 18 | 1 | 139533.32 | 40.830 | 24816.78 | 2.087340 |
+| 9 to 18 | 2 | 159798.11 | 1.444 | 27796.09 | 0.995328 |
+
+Transferring the old positions directly gives a lower strain peak but violates the tube in this test. Starting from the straight endpoint chord with the retuned waist lowers the focal cost. It leaves substantial strains on the disks.

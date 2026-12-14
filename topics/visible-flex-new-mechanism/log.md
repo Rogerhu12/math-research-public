@@ -213,3 +213,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 
 - 2026-12-14 10:42:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。保三镜点面积实调d=.27独网|λ|<18.941μ、焦>.298851。面积零差只对数值求积靶，真实面积及全管待严证。
 - 2026-12-14 10:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 保持端点与整腰一喷，按真角差给四次控制及双盘压力，逐段重验。
+
+- 2026-12-14 10:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [原十三层四分姿向五个真端位的材料转接](notes/R940-reconnecting-the-five-true-intervals-by-physical-position-and-waist-controls.md)。按实ID排序后第0、9、18位位置分量差.05356、.04562、.04499，直转整域焦1.863和2.092，换弦并调腰焦.996但盘内误差过大。
