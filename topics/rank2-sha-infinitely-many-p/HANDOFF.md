@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：7081bacc2b6c0b6b9afc8b01b79acfa7bd038ab7
+最近读过的提交：8412d5e48dcac593a8d29e4230a3b3ea23a2e559
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -49,10 +49,6 @@ R3776、3780 已证明固定定标一动机必须容纳两个原有理点方向�
 
 ## 新增数学结论
 
-### R3494：One integral closed cycle on the genus-one modular curve for the rank-two twist at 41 and the two distinct Hecke intersection degrees
-
-属一模曲线上的一条保留路径的整闭圈精确承载秩二扭 E41 的原二阶符号；同一真 Hecke 图的两种交数及其 theta 交换子分别算出。[完整证明](results/R3494-one-integral-closed-cycle-on-the-genus-one-modular-curve-for-the-rank-two-twist-at-41-and-the-two-distinct-hecke-intersection-degrees.md)。
-
 ### R3498：A prime-to-p cover of the rank-two twist and unit-intersecting cusp loops in its old Jacobian factor in every prescribed angular bin
 
 真正 Hecke 和映射给秩二扭的素于 p 次覆盖及通常群整分裂传递；同一旧直因子的每个指定角箱有真实单位交圈，全和抵消仍待控制。[完整证明](results/R3498-a-prime-to-p-cover-of-the-rank-two-twist-and-unit-intersecting-cusp-loops-in-its-old-jacobian-factor-in-every-prescribed-angular-bin.md)。
@@ -76,3 +72,7 @@ R3776、3780 已证明固定定标一动机必须容纳两个原有理点方向�
 ### R3518：An independent unit intersection of the entire native tame cycle and its exact elliptic and Prym components on the two-line curve
 
 原完整加权圈有独立 Dirichlet 单位交数，但明确的纯 Prym 圈已可承载该单位；两个旧像及剩余交数分别算出。[完整证明](results/R3518-an-independent-unit-intersection-of-the-entire-native-tame-cycle-and-its-exact-elliptic-and-prym-components-on-the-two-line-curve.md)。
+
+### R3955：An untruncated global lattice quotient with the entire original quadratic unit defect and no exterior good prime from genuine torsion jets of the rank-zero reference
+
+真正秩零参考的同源差分和扭点 Hasse 射流实现完整实际格商，目标坏素的各块为 (Z/p²)^n 且外好素饱和；该目标格与截断 Smith 格相同。[完整证明](results/R3955-an-untruncated-global-lattice-quotient-with-the-entire-original-quadratic-unit-defect-and-no-exterior-good-prime-from-genuine-torsion-jets-of-the-rank-zero-reference.md)。
