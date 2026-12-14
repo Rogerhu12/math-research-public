@@ -311,3 +311,25 @@ Of 144 cells, 134 pass at 76.5 ppm. Four more pass at 77 ppm, four at 77.25. The
 |---|---|
 | Archive 16749713308 | 1c50e8c32bdc01961f77d07dee3f9271df82b6bc4192ed8a850ebefee7a07b0b |
 | full-material-shift.json | 9183c0a86c953a3a2130c9ea9d17dbe6a8d2956f1ee61e9c30ee687cce1291f7 |
+
+## Full repricing between material pressure rounds
+
+[Program](../scripts/r940_reprice_every_material_label_and_keep_the_missed_high_pressure_rows_of_both_meridians.py) at 0df776551c16f59c566a3641f9c0ae6d433679c7, [run 49283049668](https://github.com/Rogerhu12/math-research-public/actions/runs/49283049668), job 151630536868. Resume the [143-pose coordinate search](#a-common-material-response-across-143-poses-of-the-repaired-motion), with the real knot 45 repair in the physical family. Use the middle operator and replace the 80 ppm Newton barrier iteration by a geometric search for a common symmetric tensor independently at each spatial label. For the active labels bisect from a 62 ppm floor to within .025 ppm and subtract the fitted center in the linearized model. The final independent price routine uses its own finer tolerance.
+
+Start with 960 angular divisions and eight radial labels per span. The sample includes every original knot in angle. Include a fixed regular subset and add at least 13000 previously unselected high-price labels per round. After 46 spectral pressure iterations at each round, take the indicated fraction of the candidate. Reprice the entire grid and recenter. The largest absolute final coefficient is .450168 in millionths rounded up.
+
+| Round | Rows of spatial labels | Fraction | New linearized peak in ppm |
+|---:|---:|---:|---:|
+| 1 | 37685 | .35 | 77.089 |
+| 2 | 50686 | .28 | 75.821 |
+| 3 | 63686 | .23 | 75.169 |
+| 4 | 76687 | .18 | 74.736 |
+
+Selecting a common multiplier among $0,.125,.25,.5,.75,1$ gives .75 in the nonlinear coordinate test using the physical two-jet Taylor model. On the training grid the new price is 74.626 ppm, compared with 77.005 at zero. On 1200 angular divisions and nine radial labels per span with four time steps per link, it is 75.881 ppm, compared with 77.200 at zero. The finer peak has moved to $(.2850111,.7291113)$. These figures include both orientations and a free common reference at each tested label. They give no continuous-time certificate or Taylor remainder control.
+
+| Item | SHA-256 |
+|---|---|
+| Archive 16749988411 | 17137b14e556e09848d722e66c4dfa7cda1abd8ea31cd898f9606bc3b2dbfe4d |
+| chart-repriced.npz | 5cf74b5c2472514a6e62e0a19b01b910c9269d22b70a2ac5ef1773e68166a363 |
+| Training grid | 86e41fb165318b04132c0a42c5b4b122809ec69735018a8f03bccb5553bfce84 |
+| Independent grid | 477b59888e35de33a2e9eb0a7f7a71ea02cb8d4cac0975385eb8946de2af23aa |
