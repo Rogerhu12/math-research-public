@@ -223,3 +223,5 @@
 - 2026-12-14 08:36:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 同一固定g/幅度窗口继续：56角频、剩余低模径向峰加20结点，解偏正则取0而保步长阻尼，正规矩阵至多复用8轮且仍用当前梯度和下降检验，失败即重建。ODE和独立位置网加严；零正则及独立核不建无用Reg矩阵。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_the_sixteen_quartic_intervals_on_every_old_angular_knot_with_shared_endpoint_repair.py` 在原十六段上更换实共端，保持三内姿，按全部真实角结核算整时控制。
+
+- 2026-12-14 08:39:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。三变量系数积通过38对整时格，79目标实物启动联合全域验证。143位置 Schur 降均方但焦与峰未过。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。

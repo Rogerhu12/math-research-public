@@ -1,8 +1,8 @@
-name: Joint tensor Bernstein products for the shifted physical trajectory
+name: Joint tensor and physical curvature for all cells of the target 79 trajectory
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_direct_tensor_bernstein_products_of_material_derivatives_with_the_full_common_center.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_common_tensor_and_principal_curvature_certificates_for_the_79_target_moving_trajectory.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -10,7 +10,11 @@ permissions:
 jobs:
   rolling_disk:
     runs-on: ubuntu-latest
-    timeout-minutes: 70
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      matrix:
+        sector: [0,1,2,3]
     env:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -45,6 +49,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_position_jets_of_the_joint_72_real_controls_with_the_full_cubic_history.py
             /topics/visible-flex-new-mechanism/scripts/r940_preserve_the_principal_curvatures_of_the_moving_joint_trajectory_with_an_affine_lower_bound.py
             /topics/visible-flex-new-mechanism/scripts/r940_direct_tensor_bernstein_products_of_material_derivatives_with_the_full_common_center.py
+            /topics/visible-flex-new-mechanism/scripts/r940_common_tensor_and_principal_curvature_certificates_for_the_79_target_moving_trajectory.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -205,9 +210,15 @@ jobs:
           echo '291c825a9ff61b848234f739981f8273c70d0c8c1535f026d14af3c117ac4f31  adaptive.zip' | sha256sum -c -
           unzip adaptive.zip 'safeguarded-pressure.npz'
           echo '196e62a219f9730cb91b35d514b02f180e3e1a15e845e9465a8dc6dcb754a306  safeguarded-pressure.npz' | sha256sum -c -
-      - name: Form the three-variable Bernstein products directly
+      - name: Whole-domain tensor and geometry check
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_direct_tensor_bernstein_products_of_material_derivatives_with_the_full_common_center.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_common_tensor_and_principal_curvature_certificates_for_the_79_target_moving_trajectory.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python "$program" "support/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" "support/$parameters" "affine/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" safeguarded-pressure.npz
+          python "$program" "support/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" "support/$parameters" "affine/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" safeguarded-pressure.npz "${{ matrix.sector }}"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: physical-sector-${{ matrix.sector }}
+          path: physical-sector-*.json
+          retention-days: 14
+          if-no-files-found: error
