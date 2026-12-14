@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [第十一严格非全等端对](results/R940-an-exact-large-isometric-noncongruent-pair-on-a-single-thick-sphere-motion.md)。实际D<2.124、全管>.21245、终材>.6383兼像正，任相反姿严格同g且不全等。两端短区1 ppm，续接中间固定靶。
 - [第十一真闭球](results/R940-exact-opposite-metrics-with-a-true-full-tube-and-a-simultaneous-macroscopic-displacement-on-the-eleventh-sphere.md)。实际D<2.124、全管≥.2125，材>.637454兼像正，全程相反姿精确同g。两端短区1 ppm，中段漂移。续破对称与整时共靶。
 - [第十参考](results/R940-the-tenth-reference-meets-both-linear-thresholds-on-the-entire-sphere.md)。D≤2.054、管≥.226；按此初径，正反配准仿射两端材>.30115D、全线性形算子<.99722×10/D。续核真端径、非线性管和整时g。
 - [含焦门的逐姿静态应力全对偶](results/R940-a-static-stress-test-for-the-whole-motion-with-the-focal-constraint-in-the-dual.md)。位置、导数、双焦门和居中线性应变的凸测试严格对偶。逐时<.2852 ppm即得整时.948 ppm，另有不控二阶的必要压力。
