@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 3984f389d8198bae1ca812364409d953a9301de8
+Latest README comparison: 365c622ab276ee32c1ed34f88c4df9859b9c29ea
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: 3984f389d8198bae1ca812364409d953a9301de8
 
 ## 最近结论
 
-[R3509](results/R3509-common-lower-bound-outside-inner-ninth-corrections.md) 旧九段R3433/R3477和其混合共享未改见证>.84530155045914 ppb；同方向新场价>.71053821642913。
+[R3505](results/R3505-joint-pressure-field-on-the-ninth-interval.md) 同R2698初面第9片真峰(.77033049602996,.797103) ppb，相对R3433/R3477及其混合每个正步下降>.04819853s。
