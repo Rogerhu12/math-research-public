@@ -121,10 +121,10 @@ Report SHA-256 6316685180992618bff60fb9687457eedadf1d769c4f6e33b3757a7a86acc460;
 The next run starts from the successful **physical .071 and .072 chord states of the separate meridian solver**, both with actual error below one ppm. Their positions are fitted in the same new reference-plus-correction space. Their secant predicts the next physical target instead of asking a point constraint alone to choose an arbitrary deformation direction.
 
 Every curvature penalty and every trial acceptance now uses the denser grid as well as the working grid. The physical step is regularized through its actual first and second Cartesian derivatives. For a coefficient with angular frequency w and radial basis P, angular orthogonality makes the derivative norm block diagonal in the Fourier fields. The radial block is the positive quadrature of
-[
- mu_1\big(|V_x|^2+w^2|V|^2/r^2\big)
- +mu_2\big(|V_{xx}|^2+2w^2|V_x|^2/r^2+w^4|V|^2/r^4\big).
-]
+\[
+ \mu_1\big(|V_x|^2+w^2|V|^2/r^2\big)
+ +\mu_2\big(|V_{xx}|^2+2w^2|V_x|^2/r^2+w^4|V|^2/r^4\big).
+\]
 The angular average is 1/2 for each C2 horizontal U or V field and each nonconstant vertical cosine, and one for C3 complex horizontal fields and the vertical mean. Cross terms vanish exactly. A separate five-node Gauss rule on each spline interval integrates the unweighted squared second radial derivative exactly; a higher polar rule covers the retained powers. The r-weighted terms are quadrature penalties, not interval enclosures. All degrees of freedom are retained. The regularization pays increments and does not replace the actual metric objective.
 
 The new source also records the actual radial support and imposes its sampled margin. Continuous curvature and metric certification remain pending; none of these finite-grid improvements closes the full research problem.
