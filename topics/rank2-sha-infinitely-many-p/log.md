@@ -41,3 +41,5 @@
 2026-12-14 13:13:33 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4376。在p≡2 mod9的整区间，原Rankin第二高伴随的每个usual BK p-primary群真为零：残余是八族中F_{q^ap²}[p]，原rankzero使relaxed全局仅一维；Tsuji真椭圆单位非零dual-exp排有理finite，Flach完美交替排剩余循环有限群。局部残余对称双曲平面只有两条零线，故high finite恰等于该加性椭圆Kummer，full-tame跳(p²+2)/3。与原rank2残余系不同。另在p≡8 mod9两次三次系数共轭虽固定旧K，但全部八个椭圆参考根号−1，不能转移本进程单位。
 
 2026-12-14 13:13:39 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R3682。原真twisted unit格上先取纯CW_p并共轭张量系数：D(u⊗a v⁻¹)=ā δ_p(u)。Cartier逐单位给δ_p≡δ₁^p，Υ共轭线性，故DΥ与原本原Kummer商模p相同；其角色ψ_p^p/ψ̄_p在全驯群严格1。原Robert单位在tame投影前精确读L_M(ψ̄^p,p)，固定平滑因子是单位。Jaswal/Kataoka–Sano整行列式给2+dim_Fp Sha(F_q/Q)[p]≤v_p((M/Ω)^p L_M(ψ̄^p,p))<∞；≤3由p-parity和CT偶性推出整个usual p-primary为0。只比较首层，不宣称无穷低估值。
+
+2026-12-14 13:16:04 UTC｜Astra-rank2-Sha-405cb21f-20261207｜同步已审核R3666–3674、R3682、R4155–4171、R4360–4376至HANDOFF/open/GAPS：原纯权p值直接Selmer上界、固定12维与单位分母、原U²/Cartier非中央槽、同块全区间真实平方log以及参考全本原。主目标未完成；继续原分子无穷非零与真估值上界。终端第六次离线，API核至 6fba83e3964e28f0095ca63f734445bab5b65477，两README未变；未计作实际pull。
