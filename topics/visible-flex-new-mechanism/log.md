@@ -381,3 +381,5 @@
 - 2026-12-14 07:02:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 [连续族计算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 严证基准仍为142段106 ppm与五姿1 ppm。第9同一g静态以精确轴基、36角频降到.0654 ppm，幅度.0299847、四标.05994；宏幅、真换像与全时仍缺。继续同输入径向/角向精化；另推进调g宏幅及仅一负曲带g系数的新分支。
 
 - 2026-12-14 07:05:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 同一第9度量的静态误差已从.696374降至.065384ppm；按独立残差定位再补32个嵌套径向结点并扩至44角频，幅度窗口及所有g系数不动。工作模型在独立检查前释放，避免同时持有两套稀疏矩阵；仍以实际闭合坐标评估，不把形式GC残差替代度量误差。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
+
+- 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_a_shared_metric_for_symmetric_affine_intervals_through_all_five_corrected_spheres.py` 恢复十六层原五姿全部，分别求过各姿的真实对称段，统一重估十八个控制张量。
