@@ -347,3 +347,4 @@
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_a_positive_matrix_denominator_paired_with_every_physical_time_control_on_the_corrected_sphere.py` 保留全部八段实际位置，同网同刻同下标比较三个焦上界，使用已证尖锐矩阵分母。
 
 - 2026-12-14 09:42:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。全域重验四十区间实物焦半径.29895与真实初径<2.98646、全时像半径<2，瞄准保管三次空间形变盒。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+B · 两张实余盘独立边界价 .119649→.035333，法管超限；固定圆角后 .119864→.114093。见[三姿整盘拟合](notes/R940-full-clamped-complement-fits-on-the-three-actual-spindle-boundary-traces.md)及两次原生运行。
