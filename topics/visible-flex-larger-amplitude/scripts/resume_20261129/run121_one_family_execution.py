@@ -80,53 +80,7 @@ def finish_family(out, prm, f, cur, summary):
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--params", type=Path, required=True)
-    parser.add_argument("--family", required=True)
-    parser.add_argument("--out", type=Path, required=True)
-    parser.add_argument("--coarse-index", type=int)
-    args = parser.parse_args()
-    prm = json.loads(args.params.read_bytes())
-    families = prm["families"]
-    if args.family not in families:
-        parser.error("family must belong to the original design")
-    ids, ss = source_identity(args.params, prm)
-    out = args.out
-    out.mkdir(exist_ok=True, parents=True)
-    job = dict(out=out, source_set=ss)
-    if args.coarse_index is not None:
-        if not 0 <= args.coarse_index < len(prm["starts"]):
-            parser.error("coarse index is outside the original design")
-        coarse_initial_condition(job, prm, args.family, args.coarse_index)
-        return
-    summary=dict(mechanism="One finite axial rotation of every true curve interval paid by four positive anchors, and two independent straight-interval changes preserving net length and spatial displacement, every original R942 physical turn and validation metric response, true six-jets on the current material interval, the actual own phase-zero metric, and complete signed-flow and full-width transport.",
-                 sources=ids,source_set=ss,stages=[],terminals={})
-    summary["target_sha256"]=sha(jj(["Run121 R971 complete central rotation with four compensated anchors, two independent R950 straight-interval endpoint moments, original R942 turn modes and full validation-phase extreme metric response and R924 true shared Cauchy nodes, R922 half-surplus continuation and fixed R910 physical interfaces and same-field quintic collars, global central endpoint moments; physical five-arc positive moment continuation, original six-waypoint alternative, actual C2 torus/true initial G0, R881/R876/R872 complete tests",ss]))
-    summary.update(matrix_family=args.family, coordinator_pid=os.getpid(),
-                   status="coarse-workers-starting", finished=False)
-    publish_progress(out, summary, [])
-    try:
-        cur = compute_coarse(args.params, job, prm, args.family, summary)
-        k = families.index(args.family)
-        for lv in (1,2,3):
-            num = len(families)*len(prm["starts"]) + (lv-1)*len(families) + k
-            sp = prm["levels"][lv]
-            z = field.lift(cur["z"], sp)
-            event(dict(stage=num, family=args.family, level=lv, pid=os.getpid(), starting=True))
-            short, cur = stage(job, args.family, prm, sp, cur["design"], z, cur, num)
-            summary["stages"].append(short)
-            write(out / "summary.json", summary)
-            event(short)
-        finish_family(out, prm, args.family, cur, summary)
-    except Exception as err:
-        summary["matrix_family_exception"] = exception(err)
-        write(out / "summary.json", summary)
-        raise
-    summary["finished"] = True
-    summary["status"] = "family-return"
-    write(out / "summary.json", summary)
-    event(dict(finished=True, family=args.family, stages=len(summary["stages"]),
-               original_family_terminal=summary["terminals"][args.family]))
+    return _routine_formulas_v4.source_family_v5_2_main(Path, argparse, coarse_initial_condition, compute_coarse, event, exception, field, finish_family, jj, json, os, publish_progress, sha, source_identity, stage, write, "One finite axial rotation of every true curve interval paid by four positive anchors, and two independent straight-interval changes preserving net length and spatial displacement, every original R942 physical turn and validation metric response, true six-jets on the current material interval, the actual own phase-zero metric, and complete signed-flow and full-width transport.", "Run121 R971 complete central rotation with four compensated anchors, two independent R950 straight-interval endpoint moments, original R942 turn modes and full validation-phase extreme metric response and R924 true shared Cauchy nodes, R922 half-surplus continuation and fixed R910 physical interfaces and same-field quintic collars, global central endpoint moments; physical five-arc positive moment continuation, original six-waypoint alternative, actual C2 torus/true initial G0, R881/R876/R872 complete tests")
 
 
 if __name__ == "__main__":

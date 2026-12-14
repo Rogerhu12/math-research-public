@@ -1676,3 +1676,286 @@ def reader_supported_seed_metadata(Path, __file__, importlib, sha, sys, value, m
     if sha(path) != expected:
         raise ValueError('The complete source changed during R726 seed metadata attribution')
     return result
+
+
+def source_family_v5_1_read_report(DRIVER_SHA, OPERATOR_SCHEMA, Path, REPORT_SCHEMA, __file__, _retained_frame_reader, adjacent_frame_binding, bind_literal_input, bind_snapshots, canonical, centering_binding, detached_matrix_binding, direction, endpoint_metadata, endpoint_roots, extra_bindings, frame_reuse_binding, geometric, json, load_pins, material_envelope_binding, mathematical_progress_binding, normal_dimensions, sha, statistic, supported_seed_binding, transferred_envelope_binding, repo, report_path, _source_literal_v5_0, *, verify_final_bundle):
+    topic = Path(repo).resolve()/'topics/visible-flex-larger-amplitude'
+    driver = topic/_source_literal_v5_0
+    if sha(driver) != DRIVER_SHA:
+        raise ValueError('The complete actual driver body differs from the bound source')
+    report = json.loads(Path(report_path).read_text())
+    if report.get('schema') != REPORT_SCHEMA or report.get('source_sha256') != DRIVER_SHA:
+        raise ValueError('This reader accepts only its complete actual SO3 report; no old schema relabeling')
+    for role, (relative, expected) in load_pins(driver).items():
+        if report['source_sha256_by_role'].get(role) != expected or sha(topic/relative) != expected:
+            raise ValueError('The actual complete source role changed: '+role)
+    model = report['representation']
+    fixed = report['fixed_scalar_metric']
+    base_model = model['base_complete_model']
+    reference = base_model['complete_axisymmetric_reference_model']
+    profile = reference['fixed_scalar_metric_identity_sha256']
+    roles = report['source_sha256_by_role']
+    frame_binding = frame_reuse_binding(report,model,roles,topic/load_pins(driver)['frame_C1'][0])
+    matrix_binding,matrix_read = detached_matrix_binding(report,model,roles,topic/load_pins(driver)['stage_matrices'][0])
+    adjacent_binding,adjacent_read = adjacent_frame_binding(report,model,roles,topic/load_pins(driver)['adjacent_matrices'][0])
+    envelope_binding,envelope_check,envelope_row_check = material_envelope_binding(topic,report,roles,driver)
+    transfer_binding,prior_final_seed = transferred_envelope_binding(topic,report,model,roles,driver)
+    extra=extra_bindings(report,topic,driver,envelope_binding)
+    envelope_check.full_geometry_check=extra['full_geometry_check']
+    envelope_check.R729_check=extra['R729_check']
+    independent_target=extra['independent_fixed_target']
+    if (canonical(model) != report['model_identity_sha256']
+            or canonical(base_model) != model['base_model_identity_sha256']
+            or model['source_sha256'] != roles['endpoint']
+            or model['base_source_sha256'] != roles['meridian']
+            or base_model['source_sha256'] != roles['meridian']
+            or model['base_schema'] != base_model['schema']
+            or base_model['initial_reference_bundle_sha256'] != report['bundle_sha256']
+            or canonical(reference) != base_model['initial_reference_model_identity_sha256']
+            or canonical(reference['fixed_scalar_profile_definition']) != profile
+            or fixed['exact_profile_definition'] != reference['fixed_scalar_profile_definition']
+            or model['fixed_scalar_profile_definition'] != reference['fixed_scalar_profile_definition']
+            or base_model['fixed_scalar_profile_definition'] != reference['fixed_scalar_profile_definition']
+            or report['independent_reference_binding']['reference_model_identity_sha256'] != canonical(reference)
+            or report['independent_reference_binding']['fixed_scalar_metric_identity_sha256'] != profile
+            or reference['source_sha256'] != roles['reference']
+            or fixed['identity_sha256'] != profile
+            or canonical(fixed['exact_profile_definition']) != profile
+            or fixed.get('target_fixed_before_first_direction') is not True
+            or fixed.get('target_recomputed_from_current_field') is not False
+            or fixed.get('moving_mean_projection') is not False
+            or fixed.get('all_metric_mean_constraints_retained') is not True
+            or model['fixed_scalar_metric_identity_sha256'] != profile
+            or base_model['fixed_scalar_metric_identity_sha256'] != profile
+            or model.get('radial_Gram_error_identically_zero') is not False
+            or model.get('accurate_zero_root_radial_Gram_error_identically_zero') is not True
+            or model.get('mathematical_field_definition_requires_exact_implicit_root') is not True
+            or model.get('implicit_root_is_not_a_new_independent_free_field') is not True
+            or model.get('all_current_free_core_coefficients_retained') is not True
+            or model.get('all_original_rotation_variables_retained') is not True
+            or model.get('current_height_free') is not True
+            or report.get('radial_metric_error_identically_zero') is not False
+            or report.get('accurate_zero_root_radial_metric_identity') is not True
+            or report.get('radial_Gram_uses_complete_hprime_Delta') is not True
+            or report.get('numerical_radial_Gram_row_retained') is not True
+            or report.get('endpoint_implicit_J_separate_from_Newton') is not True):
+        raise ValueError('Keep the exact fixed target and full WORKING physical lift in every numerical Gram row')
+    centered_binding = centering_binding(report,model,roles)
+    frozen_input, moment_identity = bind_literal_input(topic,report,model,roles,profile)
+    supported = supported_seed_binding(report,model,roles,frozen_input,profile)
+    if (model.get('schema') != OPERATOR_SCHEMA
+            or model.get('frozen_moment_Q_definition') != frozen_input['definition']
+            or model.get('frozen_moment_Q_definition_identity_sha256') != moment_identity
+            or report.get('frozen_moment_Q_definition_identity_sha256') != moment_identity
+            or model.get('moment_Q_recomputed_from_current_field') is not False
+            or model.get('moment_Q_is_an_exact_integral_inverse_claimed') is not False
+            or report.get('moment_Q_recomputed_from_current_free_point') is not False
+            or report.get('old_zero_field_or_root_certificate_inherited') is not False
+            or model.get('historical_original_three_root_algorithm_source_sha256') != roles['moment_original_endpoint']):
+        raise ValueError('Do not replace, recompute or relabel the fixed moment-Q mathematical control input')
+    working = report['working_evaluation']
+    if (working.get('fixed_moment_Q_definition_identity_sha256') != moment_identity
+            or working.get('old_endpoint_coordinate_ball_certificate_inherited') is not False):
+        raise ValueError('The new coordinate ball has its own declared scope and no inherited old certificate')
+    count,nodes = normal_dimensions(model)
+    normal_dimensions(report,model)
+    normal_dimensions(working,model)
+    if (working['exact_relative_bubble_nodes'] != model['exact_relative_bubble_nodes']
+            or working['exact_relative_gamma_nodes'] != model['exact_relative_gamma_nodes']
+            or working['endpoint_root_policy'] != model['root_normal_policy']
+            or float(working['endpoint_root_policy']['control_radius']).hex() != model['root_control_radius_hex']
+            or working.get('quadrature_error_enclosed') is not False
+            or working.get('root_error_enclosed') is not False
+            or working.get('evaluation_refinement_changes_exact_target') is not False):
+        raise ValueError('The actual numerical normal-root/evaluation policy is not an error enclosure')
+    for container in (model,report):
+        for key in ('stationary_KKT_selection_used','continuous_horizontal_ODE_solution_claimed',
+                    'per_angle_adaptive_normal_partition'):
+            if container.get(key) is not False:
+                raise ValueError('This fixed-plane numerical field cannot claim '+key)
+        if container.get('common_partition_for_all_angles_and_free_points') is not True:
+            raise ValueError('Every actual angle/candidate must use the SAME complete exact partition')
+        if any(key in container for key in ('KKT_dimension','selected_KKT_stationary_branch','implicit_control_cost')):
+            raise ValueError('A normal-plane field cannot retain a stationary-KKT dimension or cost label')
+    if (model.get('normal_partition_is_part_of_selected_field_definition') is not True
+            or model.get('fixed_finite_normal_planes_are_distinct_selection') is not True
+            or report.get('normal_auxiliary_nodes_are_physical_flex') is not False
+            or report.get('normal_selection_changes_fixed_g') is not False
+            or report.get('numerical_normal_stage_iterations_differentiated') is not False
+            or report.get('final_implicit_J_uses_all_normal_stage_equations') is not True
+            or report.get('previous_normal_frame_full_parameter_chain_retained') is not True
+            or report.get('original_zero_control_target_full_parameter_chain_retained') is not True):
+        raise ValueError('Keep the common finite selection and its COMPLETE upstream implicit derivative chain')
+    if report.get('final_reference_centred_closure_is_separately_checked') is not True:
+        raise ValueError('A normalized stage residual cannot replace the final complete centred closure tolerance')
+    snapshot_count = bind_snapshots(report,model,roles)
+    seed = report.get('direct_base_seed')
+    if seed is not None and (seed.get('actual_base_model_identity_sha256') != canonical(base_model)
+            or seed.get('all_original_variables_copied') is not True
+            or seed.get('old_Phi_or_certificates_inherited') is not False):
+        raise ValueError('An original-variable seed changes the physical field and needs a fresh baseline')
+    norm = report['coordinate_norm']
+    if canonical({key: value for key, value in norm.items() if key != 'norm_identity_sha256'}) != norm['norm_identity_sha256']:
+        raise ValueError('The actual full new coordinate norm identity changed')
+    initial, final = statistic(report.get('initial'),profile), statistic(report.get('final_statistics'),profile)
+    if initial is not None and final is not None:
+        for key in ('p', 'epsilon', 'scale', 'normalization'):
+            if initial[key] != final[key]:
+                raise ValueError('Never subtract Phi from different target definitions or positive measures')
+    metrics = [direction(value,profile, envelope_check=envelope_check, envelope_row_check=envelope_row_check) for value in report.get('metric_directions', [])]
+    restoration = [direction(value,profile, envelope_check=envelope_check, envelope_row_check=envelope_row_check) for value in report.get('restoration_directions', [])]
+    final_geometry = geometric(report.get('final_geometry'), envelope_check=envelope_check)
+    if report.get('complete') is True:
+        if final is None or final_geometry is None:
+            raise ValueError('A complete actual budget needs the final full field read')
+        if bool(report.get('final_true_sampled_geometry_feasible')) != final_geometry['true_finite_geometry_feasible']:
+            raise ValueError('A common slack or partial screen was mistaken for final physical feasibility')
+        if report['actual_metric_directions'] != len(metrics) or report['actual_restoration_directions'] != len(restoration):
+            raise ValueError('Only actual complete recorded directions count')
+        if verify_final_bundle:
+            path = Path(report['final_bundle'])
+            if sha(path) != report['final_bundle_sha256']:
+                raise ValueError('The actual returned full SO3 bundle differs from the source report')
+    metadata = report.get('latest_operator_metadata', {})
+    endpoint = endpoint_metadata(metadata, model, roles, working, supported, frame_binding)
+    failed_initial = report.get('actual_initial_read_error') is not None
+    if failed_initial and (report.get('complete') is True
+            or report.get('initial_failed_candidate_is_not_an_accepted_field') is not True
+            or metrics or restoration or report.get('final_bundle_sha256') is not None):
+        raise ValueError('An initial endpoint/field-read failure is not a completed or accepted candidate')
+    if report.get('complete') is True and endpoint is None:
+        raise ValueError('A complete zero-closure budget needs its actual endpoint diagnostics')
+    return dict(schema='actual-fixed-fejer-halfwave-R729-demanded-SO3-readout-v1',
+        mathematical_observation=mathematical_progress_binding(report,topic,driver),
+        R729_common_slack_recovery=extra['common_slack_dual_recovery'],
+        retained_original_frame_readout=_retained_frame_reader().source_record(),
+        reader_sha256=sha(__file__), report_path=str(Path(report_path).resolve()),
+        report_sha256=sha(report_path), report_bytes=Path(report_path).stat().st_size,
+        actual_driver_sha256=DRIVER_SHA, actual_source_commit=report['source_commit'],
+        workflow_trigger_commit=report.get('workflow_trigger_commit'),
+        github_run_id=report.get('github_run_id'), complete=report.get('complete') is True,
+        initial_reference_bundle_sha256=report['bundle_sha256'],
+        model_identity_sha256=report['model_identity_sha256'],
+        reference_centering=centered_binding,analytic_stage_jacobian=extra['analytic_J3_binding'],
+        analytic_normal_frame=extra['analytic_J3_binding']['analytic_normal_frame'],
+        detached_closure_value_reuse=extra['analytic_J3_binding']['detached_closure_value_reuse'],
+        detached_meridian_value_reuse=extra['analytic_J3_binding']['detached_meridian_value_reuse'],
+        mutable_evaluation_progress_not_used_as_scientific_input=True,
+        normal_root_packets=extra['root_packets'],
+        normal_frame_C1_binding=frame_binding,
+        detached_stage_matrix_binding=matrix_binding,
+        detached_stage_matrix_diagnostics=matrix_read(metadata),
+        adjacent_normal_frame_matrix_binding=adjacent_binding,
+        adjacent_normal_frame_matrix_diagnostics=adjacent_read(metadata),
+        material_envelope_binding=envelope_binding,
+        batched_geometry_binding=extra['batched_geometry_binding'],
+        independent_fixed_target_binding=independent_target,
+        actual_fixed_reference_input_binding=independent_target['actual_fixed_recipe_input_binding'],
+        predeclared_mathematical_target_identity_sha256=independent_target['mathematical_target_identity_sha256'],
+        predeclared_new_fixed_fejer_target=True,
+        historical_literal_requests_reinterpreted_not_same_physical_points=True,
+        previous_target_completion_or_unknown_typed_history_reconstructed=False,
+        material_envelope_transfer=transfer_binding,
+        prior_envelope_final_variable_seed=prior_final_seed,
+        initial_full_variable_point_sha256=report['initial_full_variable_point_sha256'],
+        material_envelope_diagnostics=envelope_binding['actual_metadata'],
+        normal_frame_C1_diagnostics=None if endpoint is None else endpoint['normal_frame_C1_reuse'],
+        reference_calibration_diagnostics=None if endpoint is None else endpoint['reference_calibration'],
+        base_model_identity_sha256=model['base_model_identity_sha256'],
+        supported_unit_seed_definition=supported['definition'],
+        supported_unit_seed_identity_sha256=supported['identity_sha256'],
+        supported_unit_seed_binding=supported['binding'],
+        seed_diagnostics=None if endpoint is None else endpoint['fixed_supported_unit_seed'],
+        seed_mean_inverse_is_not_current_normal_control_inverse_certificate=True,
+        old_independent_base_checkpoint_relabelled=False,
+        actual_endpoint_source_sha256=roles['endpoint'],
+        actual_base_source_sha256=roles['meridian'],
+        moment_input_binding_mode=report['moment_input_binding_mode'],
+        actual_reference_initial_full_point_sha256=report['actual_reference_initial_full_point_sha256'],
+        actual_bound_current_point_snapshot_count=snapshot_count,
+        snapshot_values_backfilled_from_other_points=False,
+        implicit_control_dimension=6,normal_increment_dimension=3,implicit_dimension_per_stage=9,
+        normal_stage_count=count,exact_normal_step_nodes=[str(v) for v in nodes],
+        complete_first_angular_implicit_dimension=6*count,complete_second_angular_implicit_dimension=9*count,
+        exact_relative_gamma_nodes=model['exact_relative_gamma_nodes'],
+        stationary_KKT_selection_used=False,continuous_horizontal_ODE_solution_claimed=False,
+        common_partition_for_all_angles_and_free_points=True,per_angle_adaptive_normal_partition=False,
+        final_implicit_J_uses_all_normal_stage_equations=True,
+        direct_base_seed=seed,
+        frozen_moment_Q_definition=frozen_input['definition'],
+        frozen_moment_Q_definition_identity_sha256=moment_identity,
+        frozen_moment_Q_input_provenance=frozen_input['provenance'],
+        frozen_moment_Q_input_record=report['frozen_moment_Q_input_record'],
+        moment_Q_recomputed_from_current_free_point=False,
+        old_zero_field_or_root_certificate_inherited=False,
+        old_endpoint_coordinate_ball_certificate_inherited=False,
+        new_zero_closure_seed_changes_physical_field=report['new_zero_closure_seed_changes_physical_field'],
+        fixed_scalar_metric_identity_sha256=profile,
+        independent_reference_binding=report['independent_reference_binding'],
+        actual_new_initial_bundle_sha256=report.get('initial_new_bundle', {}).get('sha256'),
+        actual_final_bundle_sha256=report.get('final_bundle_sha256'),
+        initial=initial, final=final,
+        initial_Phi=None if initial is None else initial['Phi'],
+        final_Phi=None if final is None else final['Phi'],
+        initial_max_relative_gram=None if initial is None else initial['max_relative_gram'],
+        final_max_relative_gram=None if final is None else final['max_relative_gram'],
+        initial_maximum_physical_g=(report.get('initial_geometry') or {}).get('maximum_physical_g'),
+        final_maximum_physical_g=(report.get('final_geometry') or {}).get('maximum_physical_g'),
+        final_finite_geometry_passed=None if final_geometry is None else final_geometry['true_finite_geometry_feasible'],
+        actual_same_objective_change=None if initial is None or final is None else final['Phi']-initial['Phi'],
+        old_parent_Phi_subtracted_from_new_field=False,
+        initial_geometry=geometric(report.get('initial_geometry'), envelope_check=envelope_check), final_geometry=final_geometry,
+        actual_metric_directions=metrics, actual_restoration_directions=restoration,
+        actual_metric_direction_count=len(metrics), actual_restoration_direction_count=len(restoration),
+        actual_accepted_metric_direction_count=sum(bool(v['accepted']) for v in metrics),
+        actual_accepted_restoration_direction_count=sum(bool(v['accepted']) for v in restoration),
+        final_damping=report.get('final_damping'), final_restoration_damping=report.get('final_restoration_damping'),
+        coordinate_norm=norm, working_evaluation=working,
+        endpoint_diagnostics=endpoint,
+        actual_operator_counts=metadata.get('actual_field_counts'),
+        actual_endpoint_counts=metadata.get('endpoint_counts'),
+        actual_initial_read_error=report.get('actual_initial_read_error'),
+        initial_endpoint_roots=endpoint_roots(report.get('initial_endpoint_roots')),
+        initial_failed_candidate_is_not_an_accepted_field=report.get('initial_failed_candidate_is_not_an_accepted_field'),
+        current_statistics=statistic(report.get('current'),profile),
+        radial_metric_error_identically_zero_in_exact_definition=True,
+        radial_identity_scope=report['radial_identity_scope'],
+        numerical_radial_Gram_row_retained=True,
+        radial_Gram_uses_complete_hprime_Delta=True,
+        working_radial_metric_error_identically_zero=False,
+        exact_radial_identity_requires_exact_reference_and_final_implicit_roots=True,
+        raw_quadrature_defect_is_not_the_centred_root_residual=True,
+        endpoint_implicit_J_separate_from_Newton=True,
+        initial_position_counts=report['initial_permanent_position_counts'],
+        final_position_counts=report.get('final_permanent_position_counts'),
+        history=report['history'], stop_reason=report.get('stop_reason'),
+        total_actual_seconds=report.get('total_actual_seconds'),
+        initial_actual_setup_and_full_read_seconds=report.get('initial_actual_setup_and_full_read_seconds'),
+        peak_rss_KiB=report.get('peak_rss_KiB'),
+        sample_target_reached=report.get('sample_target_reached'),
+        raw_scientific_arrays_recomputed=False, J_calls_by_reader=0, Jtranspose_calls_by_reader=0,
+        continuous_metric_or_geometry_certified=False,
+        complete_uniform_IFT_conditions_verified=False,
+        complete_continuous_root_branch_certified=False,
+        endpoint_root_error_enclosed=False, integration_error_enclosed=False,
+        angular_root_jets_outward_enclosed=False,
+        global_nonexistence_inferred_from_numerical_root_failure=False,
+        refinement_convergence_claimed=False, closed_isometry_accepted=False,
+        common_slack_residual_is_geometric_feasibility=False,
+        quadrature_normalization_inverse_root_errors_certified=False,
+        limitations=report.get('limitations', 'Actual incomplete numerical budget; no scientific success inferred'))
+
+
+def source_family_v5_3_handoff(MARK, Path, old, base, note, _source_literal_v5_0, _source_literal_v5_1, _source_literal_v5_2):
+    lines=old.splitlines(keepends=True)
+    if sum(x.startswith(MARK) for x in lines)>1:
+        raise ValueError(_source_literal_v5_0)
+    other=b"".join(x for x in lines if not x.startswith(MARK))
+    if other and not other.endswith(b"\n"):
+        other+=b"\n"
+    description=_source_literal_v5_1+Path(note).name+") "
+    for label in (description,_source_literal_v5_2):
+        next_h=other+MARK+(label+"双README真pull "+base+"\n").encode()
+        if len(next_h)<10000:
+            return next_h
+    return None

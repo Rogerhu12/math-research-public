@@ -25,18 +25,7 @@ def checked_pull(note=None, report=None):
 
 
 def handoff(old, base, note):
-    lines=old.splitlines(keepends=True)
-    if sum(x.startswith(MARK) for x in lines)>1:
-        raise ValueError("duplicate R754 markers")
-    other=b"".join(x for x in lines if not x.startswith(MARK))
-    if other and not other.endswith(b"\n"):
-        other+=b"\n"
-    description="R754 [上下共动双真墙与全帽](notes/"+Path(note).name+") "
-    for label in (description,"R754 "):
-        next_h=other+MARK+(label+"双README真pull "+base+"\n").encode()
-        if len(next_h)<10000:
-            return next_h
-    return None
+    return _routine_formulas_v4.source_family_v5_3_handoff(MARK, Path, old, base, note, "duplicate R754 markers", "R754 [上下共动双真墙与全帽](notes/", "R754 ")
 
 
 def publish(summary):

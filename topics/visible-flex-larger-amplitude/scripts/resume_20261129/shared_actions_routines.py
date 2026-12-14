@@ -57,3 +57,53 @@ def compute_coarse(Path, ThreadPoolExecutor, __file__, as_completed, event, exce
     summary["status"] = "promoting-original-coarse-parent"
     publish_progress(out, summary, infos)
     return original_selected_point(job, prm, family, best, shorts[best])
+
+
+def source_family_v5_2_main(Path, argparse, coarse_initial_condition, compute_coarse, event, exception, field, finish_family, jj, json, os, publish_progress, sha, source_identity, stage, write, _source_literal_v5_0, _source_literal_v5_1):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--params", type=Path, required=True)
+    parser.add_argument("--family", required=True)
+    parser.add_argument("--out", type=Path, required=True)
+    parser.add_argument("--coarse-index", type=int)
+    args = parser.parse_args()
+    prm = json.loads(args.params.read_bytes())
+    families = prm["families"]
+    if args.family not in families:
+        parser.error("family must belong to the original design")
+    ids, ss = source_identity(args.params, prm)
+    out = args.out
+    out.mkdir(exist_ok=True, parents=True)
+    job = dict(out=out, source_set=ss)
+    if args.coarse_index is not None:
+        if not 0 <= args.coarse_index < len(prm["starts"]):
+            parser.error("coarse index is outside the original design")
+        coarse_initial_condition(job, prm, args.family, args.coarse_index)
+        return
+    summary=dict(mechanism=_source_literal_v5_0,
+                 sources=ids,source_set=ss,stages=[],terminals={})
+    summary["target_sha256"]=sha(jj([_source_literal_v5_1,ss]))
+    summary.update(matrix_family=args.family, coordinator_pid=os.getpid(),
+                   status="coarse-workers-starting", finished=False)
+    publish_progress(out, summary, [])
+    try:
+        cur = compute_coarse(args.params, job, prm, args.family, summary)
+        k = families.index(args.family)
+        for lv in (1,2,3):
+            num = len(families)*len(prm["starts"]) + (lv-1)*len(families) + k
+            sp = prm["levels"][lv]
+            z = field.lift(cur["z"], sp)
+            event(dict(stage=num, family=args.family, level=lv, pid=os.getpid(), starting=True))
+            short, cur = stage(job, args.family, prm, sp, cur["design"], z, cur, num)
+            summary["stages"].append(short)
+            write(out / "summary.json", summary)
+            event(short)
+        finish_family(out, prm, args.family, cur, summary)
+    except Exception as err:
+        summary["matrix_family_exception"] = exception(err)
+        write(out / "summary.json", summary)
+        raise
+    summary["finished"] = True
+    summary["status"] = "family-return"
+    write(out / "summary.json", summary)
+    event(dict(finished=True, family=args.family, stages=len(summary["stages"]),
+               original_family_terminal=summary["terminals"][args.family]))

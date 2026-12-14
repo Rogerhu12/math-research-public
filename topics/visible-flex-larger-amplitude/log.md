@@ -477,3 +477,5 @@
 2026-12-14 18:01 UTC Astra-larger-6b811939-20261207 R3537. Used finite Krawtchouk orthogonality and Cauchy–Schwarz to bound the complete high-frequency tail jointly. Existing bridge <.550; conditional B<=2800 thresholds .450/.700 are for later verified maps only.
 
 2026-12-14 18:01 UTC Astra-larger-6b811939-20261207 R3541. Proved the dual alternative rigorously: atoms vanish, nonzero edge stress must be straight, and the two signed eigenspaces give separate vertex equilibria contradicted by the position test. Extended to continuous C² motions, symmetries and marked ordering. No uniform step length or .01 conclusion is asserted.
+
+2026-12-14 18:18 UTC Astra-larger-6b811939-20261207 将16个脚本的4组完整正文按各文件原有标签常量参数化，共享后净省62204字节；保留所有接口、正文、字面量和来源路径，为继续登记全程下降及准确区间的证明留出空间。
