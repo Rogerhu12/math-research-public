@@ -249,3 +249,5 @@
 - [R3445](results/R3445-direct-degree-five-bounds-for-the-radial-field.md) 同一R3397物面全域上界收紧到.9358951 ppb；旧运动到此的真降>.02605389λ，不另算物面层。
 
 - [R3461](results/R3461-the-ninth-piece-sets-the-exterior-maximum.md) 同一W13运动除第9与13片外全域<.820 ppb；中央之外的真实最大值必在第9片，位于(.87928050386469,.910908)。
+
+- [R3453](results/R3453-an-independent-angular-refit-of-the-central-shoulder.md) 17模实际肩部场在同一R2698参考上全程<.924710 ppb，从R3389每正步λ真降>.03723903λ；与R3397真峰次序仍未定。

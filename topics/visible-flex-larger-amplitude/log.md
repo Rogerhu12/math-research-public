@@ -291,3 +291,5 @@
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3445. Charge the full derivative tail of local degree-five replacements and certify every material cell. This sharpens the enclosure of the existing physical field without counting another refinement.
 
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3461. Refine the six remaining exterior shoulders and retain per-piece bounds on the other charts. The ninth piece is the unique exterior piece capable of attaining the full exterior maximum.
+
+2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3453. Certify all 1125 shoulder cells of a new 17-mode physical field, pay its full derivative and curvature costs, and prove strict descent from the earlier R3389 motion. Keep this as an alternative branch until a direct true-peak comparison with the radial field is proved.
