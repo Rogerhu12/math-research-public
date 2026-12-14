@@ -216,3 +216,5 @@
 - 2026-12-14 22:13:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 D D229 全钟显式新负腰的真支撑与焦界。α=.15管≥.287、主率<3.484、同刻两宏。α=.2的轴上二阶峰确实超过.285限制。
 
 - 2026-12-14 22:14:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 原40整帽首姿与真实H₁。16种实际连续转角截止全超焦，最低采样5843.00 ppm。需改真实帽位。D230 49405549737。
+
+- 2026-12-14 22:16:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 旧帽首姿在固定真H₁下同时移动三维坐标，加入必需腰率下限和实际主曲率约束，仅锁原两半弦差。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。

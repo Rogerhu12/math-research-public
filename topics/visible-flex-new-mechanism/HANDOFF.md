@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：af64a69eebd0b0fb971aea107b2fb3cb6b9a6bb5。
+最近已读公开根与本题 README 的提交：0b325ee418904924cef2e26a043dd586cbd82731。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -44,7 +44,7 @@
 
 [显式双帽六喷](results/R940-explicit-closed-caps-and-both-flat-poles-in-a-large-three-mirror-motion.md)。α=.15全负腰裸改形整时管.287、D₀<2.724、同刻材>.336D与像正，未共靶。柱腰原型全管.303。
 
-[真实中姿整负带](results/R940-a-closed-thick-motion-preserving-the-actual-repaired-metric-on-a-whole-negative-waist.md)。全圈正宽H₁，管>.1106D、同刻材>.370D与像正，另管>.152D材>.329D。初物需移>.0002642，三阶纬高差振幅>.39916。新.299管闭球在真腰带距两旧物全时<.00118，留轴差.89648476。帽未等距。续[连续转角](scripts/r940_continuous_positive_turning_at_every_original_panel_and_both_actual_axis_targets.py)。帽位单一截止仍超焦。
+[真实中姿整负带](results/R940-a-closed-thick-motion-preserving-the-actual-repaired-metric-on-a-whole-negative-waist.md)。全圈正宽H₁，管>.1106D、同刻材>.370D与像正，另管>.152D材>.329D。初物需移>.0002642，三阶纬高差振幅>.39916。新.299管闭球在真腰带距两旧物全时<.00118，留轴差.89648476。帽未等距。续[连续转角](scripts/r940_continuous_positive_turning_at_every_original_panel_and_both_actual_axis_targets.py)。帽位单一截止仍超焦。续[全位联算](scripts/r940_a_positive_turning_waist_and_the_old_cap_in_a_single_true_three_component_solve.py)。
 
 [法图指数与加密镜弧](results/R940-turning-and-the-local-index-of-the-gauss-map-under-metric-refinement-with-thickness.md)。极限|k|≥R|K|几乎处处；K>0或K<−1/(2R²)可锚定符号，直交顶点负阈值放至1/3。 真中姿全腰 k>.01367764，−.619965<K<−.000485944，精确保镜续接须 k_t≥R|K|。另证 C² 镜腰Fermi半宽πR/2，真管下水平切面管≥√(R²−z²)。
 
