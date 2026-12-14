@@ -1,26 +1,33 @@
-name: Fit a single quartic on complete sphere positions with the sharp waist interpolation
+name: Check the corrected sixteen layer turns and a material witness
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_the_sharp_quartic_trace_in_a_single_polynomial_of_closed_sphere_positions.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_the_corrected_sixteen_layer_waist_turns_and_a_material_witness_at_one_eighth_of_a_revolution.py'
   workflow_dispatch:
 permissions:
   contents: read
   actions: read
 jobs:
-  rolling_disk:
+  turns:
     runs-on: ubuntu-latest
-    timeout-minutes: 115
-    env:
-      OPENBLAS_NUM_THREADS: '1'
-      OMP_NUM_THREADS: '1'
-      PYTHONUNBUFFERED: '1'
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
-          ref: '7d10aa45a61f4cafab77267db5e03f5d0b8532a3'
+          ref: '5e520b72d99c135b98a11bd85e537f3fa5f49e06'
           fetch-depth: 1
           filter: blob:none
+          path: gram
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '2aa86456a8550fcd16de4db25cee884a2bc29048'
+          fetch-depth: 1
+          filter: blob:none
+          path: tube
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
@@ -31,45 +38,42 @@ jobs:
           ref: '${{ github.sha }}'
           fetch-depth: 1
           filter: blob:none
-          path: projection
+          path: active
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_the_sharp_quartic_trace_in_a_single_polynomial_of_closed_sphere_positions.py
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
-        with:
-          ref: '69148cc02bfbdcb6bc6d35a0183bcb8dc946a8d8'
-          fetch-depth: 1
-          filter: blob:none
-          path: prescribed
-          persist-credentials: false
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
+            /topics/visible-flex-new-mechanism/scripts/r940_the_corrected_sixteen_layer_waist_turns_and_a_material_witness_at_one_eighth_of_a_revolution.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
       - run: |
-          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 cvxopt==1.3.2
-      - name: Restore the actual physical control field
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+      - name: Restore the three exact data files
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          mkdir -p annulus
           for delay in 0 10 30 90; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16614777247/zip" > arrow.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16602995023/zip" > five-0.zip; then break; fi
           done
-          echo 'f9c3331cb5892810df7c8d9144b4904f874ade4984d375e2532122bedc94eb9c  arrow.zip' | sha256sum -c -
-          unzip -p arrow.zip 'arrow-1.npz' > arrow-1.npz
-          echo '9f21c3441e6174a1c6d46c9ae5f32be4f1de24abe23c791445a54b2edb08e0b8  arrow-1.npz' | sha256sum -c -
-      - name: Enforce the polynomial waist and vary the interior of both actual disks
+          echo '9c3c7c1691024be582eb9a39143ac84eeab883ac36e9ce1fde05c12c5165da55  five-0.zip' | sha256sum -c -
+          unzip -p five-0.zip 'pivot-1.npz' > 'annulus/pivot-1.npz'
+          echo '5942790f92722618220befc2fcbd3d9fac09b523be2e8bd3d369476e1827768a  annulus/pivot-1.npz' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16693264218/zip" > five-1.zip; then break; fi
+          done
+          echo 'e78a14a5646914ec71dbfbfd685e11c8b918650ad3c71596169b5345ff00be19  five-1.zip' | sha256sum -c -
+          unzip -p five-1.zip 'local-0.npz' > 'annulus/local-0.npz'
+          echo 'cf80568159958aa2f18aeebb2bb4ac0f736d21a25fe82d5809617f6c932f3858  annulus/local-0.npz' | sha256sum -c -
+      - name: Check actual angular signs with all sixteen additions
         run: |
-          export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_the_sharp_quartic_trace_in_a_single_polynomial_of_closed_sphere_positions.py
-          parameters=prescribed/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python "$program" "$parameters"
+          cp gram/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py static_gram.py
+          export PYTHONPATH=$PWD
+          python active/topics/visible-flex-new-mechanism/scripts/r940_the_corrected_sixteen_layer_waist_turns_and_a_material_witness_at_one_eighth_of_a_revolution.py tube/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: quartic-waist
-          path: quartic-waist.npz
+          name: waist-signs
+          path: waist-signs.json
           if-no-files-found: error

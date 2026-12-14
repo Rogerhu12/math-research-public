@@ -405,3 +405,4 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 10:18:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。各姿三维实位移的正定投影直接保3条线性化镜弧长度，中央姿保2条独立式，另验弧价和双焦。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
 
 - 2026-12-14 10:18:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。目标84物12240配对格用原位置直接乘积全过，统一光滑度量误<87 ppm，与先证任靶下界85.55060026相接。
+- 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_the_corrected_sixteen_layer_waist_turns_and_a_material_witness_at_one_eighth_of_a_revolution.py` 以十六层真改形腰切向检验端值可变的四次整腰。
