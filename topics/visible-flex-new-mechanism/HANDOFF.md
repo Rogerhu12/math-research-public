@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：4dc353ab021ea442c2331688561492d6f61910a3。
+最近已读公开根与本题 README 的提交：ff8beb02320b3f02eaaa65630aea8ffd140c791f。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -31,7 +31,7 @@
 
 ## D cap　整闭球实位移
 
-[61线四向必付75.5333296 ppm](results/R940-four-directions-on-the-material-line-61-forced-the-joined-update-and-a-second-contact-remains-at-71.md)。整块跨界实改已穿过，现71边仍须75.2754578，49边须74.4570804。
+[61线四向必付75.5333296 ppm](results/R940-four-directions-on-the-material-line-61-forced-the-joined-update-and-a-second-contact-remains-at-71.md)。整块跨界实改已穿过，现71边仍须75.2754578，49边须74.4570804，续[开放三边](scripts/r940_open_the_outer_line_at_71_and_advance_a_moving_directional_threshold_on_both_sides.py)。
 
 [实方向联压后的同一整球](results/R940-simultaneous-physical-corrections-from-the-matched-material-directions-on-the-sixteen-region-sphere.md)。改两端且联动逐结二喷。整球同一靶仍过75.75 ppm，合55和66后共689对过75.5。
 

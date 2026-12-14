@@ -1,14 +1,18 @@
-name: Test exact prices on the two-region boundary and its outer lines
+name: Lower the supported direction prices after releasing both old outer lines
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_the_material_price_at_the_endpoint_lines_of_the_55_and_66_regions.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_open_the_outer_line_at_71_and_advance_a_moving_directional_threshold_on_both_sides.py'
   workflow_dispatch:
 permissions:
   contents: read
   actions: read
 jobs:
   rolling_disk:
+    strategy:
+      fail-fast: false
+      matrix:
+        region: [55]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -49,7 +53,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_one_coordinate_invariant_metric_center_from_the_full_time_bernstein_inequalities.py
             /topics/visible-flex-new-mechanism/scripts/r940_every_material_and_time_parameter_with_a_new_40_interval_correction_and_wider_position_bounds.py
             /topics/visible-flex-new-mechanism/scripts/r940_calibrate_all_three_true_mirror_lengths_by_a_continuous_family_of_physical_diagonal_maps.py
-            /topics/visible-flex-new-mechanism/scripts/r940_the_material_price_at_the_endpoint_lines_of_the_55_and_66_regions.py
+            /topics/visible-flex-new-mechanism/scripts/r940_open_the_outer_line_at_71_and_advance_a_moving_directional_threshold_on_both_sides.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -210,6 +214,20 @@ jobs:
           echo '4c2b145314708201b4ed5a1fa6118386739a26d347de0f25bc628192b0638867  adaptive.zip' | sha256sum -c -
           unzip adaptive.zip 'lifted-pressure.npz'
           echo '0d04243d5ee08d40b134c2cce2d3b67806b839371e407768d48b64a28eb7501b  lifted-pressure.npz' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16759284653/zip" > seed.zip; then break; fi
+          done
+          echo '8a1dfff05425ced8c86de2b9545bbb1580d89a061e71f6d3abf54dca9e1a3a4f  seed.zip' | sha256sum -c -
+          unzip seed.zip 'chosen-55.json'
+          echo '90097b21e3327fefd1845dd6107343f93fcbb3437591438541c9fde76a0a856d  chosen-55.json' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16759181838/zip" > second.zip; then break; fi
+          done
+          echo '686bb32ccf54326be44fda9f1c12a33c01dce483873cd9b1d0fe81b4a1f61436  second.zip' | sha256sum -c -
+          unzip second.zip 'chosen-66.json'
+          echo 'f5c1ee16081bcf3b63e3813b68ce4746663480b2e55f7e19b3314b12125999d6  chosen-66.json' | sha256sum -c -
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           ref: 'ec8badbd5775c50b7c11b3f82916e6f5b99379e8'
@@ -221,16 +239,17 @@ jobs:
           sparse-checkout: |
             /topics/visible-flex-new-mechanism/scripts/r940_free_common_metric_envelope_over_142_real_links_and_symmetric_mirrors.py
             /topics/visible-flex-new-mechanism/scripts/r940_matching_chords_as_coupled_physical_displacement_rows_for_every_real_link.py
-      - name: Test all labels and time links in the remaining paired cell
+      - name: Fit one displacement jet and enclose all touched positions and curvatures
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_the_material_price_at_the_endpoint_lines_of_the_55_and_66_regions.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_open_the_outer_line_at_71_and_advance_a_moving_directional_threshold_on_both_sides.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python "$program" "support/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" "support/$parameters" "affine/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" lifted-pressure.npz
+          python "$program" "support/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" "support/$parameters" "affine/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" lifted-pressure.npz ${{ matrix.region }}
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: true-contacts
+          name: actual-strain-${{ matrix.region }}
           path: |
-            true-contacts.json
+            strain-vertices-*.json
+            strain-support-*.json
           retention-days: 14
           if-no-files-found: error
