@@ -189,3 +189,5 @@
 - 2026-12-14 04:26:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 全GC改用固定参考均曲缩放加两径向控制以减少任意轮廓漂移；加密转号邻域并固定模态表示，在实际位置恢复中显式修正赤道二喷，连同修正后的度量与曲率一起计算。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 04:26:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。双模全角及正则法经度未过。加 .github/workflows/negative-waist-odd-normal-longitude.yml，浅负腰和更强负带用奇二模，真实交替高缝取代平腰。
+
+- 2026-12-14 04:27:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 [连续族计算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 既有142段106 ppm、五姿1 ppm。十七姿独立网焦超限。交替高静球e=.01曾工作误.592 ppm；离腰四标.06时434.744 ppm。精确线性GC仍11.768 ppm且腰未闭；现选三参数均模轮廓，加密转号区并对实际位置作精确C²赤道拼接。
