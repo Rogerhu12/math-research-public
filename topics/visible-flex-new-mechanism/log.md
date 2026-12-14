@@ -240,3 +240,5 @@
 
 - 2026-12-14 05:07:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [二三同振厚球与五分之一圈真弦](results/R940-an-exact-thick-two-three-resonance-and-a-mixed-vertical-chord-at-one-fifth-of-a-turn.md)。D<2.001、管>.212、无半转、小e整球同g，标>2.25|e|。角移恒像。 续二三真变像与实幅。
 - 2026-12-14 05:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 C。改 .github/workflows/physical-parallels-on-the-three-mirror-sphere.yml，实际共同张量内三残差正交化和双侧压缩约束。
+
+- 2026-12-14 05:09:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/whole-reflected-spheres-from-a-two-three-resonance.yml 运行整球二三混模竖弦，同查反射法管和近弦短路，续实幅。
