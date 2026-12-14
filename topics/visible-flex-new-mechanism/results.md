@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [多项式切向转角锐界](results/R940-the-sharp-angle-of-a-polynomial-material-tangent-and-a-single-quartic-on-the-actual-waist.md)。端等速与自由靶分别由水平伸缩的 Chebyshev 谱因子取等，原37整腰同一旧靶单四次<.633 ppm，单三次任何靶均失败。
 - [有理 Bernstein 控制的共同度量方差界](results/R940-spatial-variance-of-rational-bernstein-frames-and-the-common-metric-of-a-polynomial-motion.md)。以同指标时间卷积和空间边差平方验整格，单轴常数 d/4 尖锐，可保两姿相消。
 - [逐点消法移和必要切向导](results/R940-four-normal-orthogonal-stresses-and-the-required-tangential-change-on-the-forty-span-motion.md)。四十区间物一阶任意法移及自由共靶仍>75.24438 ppm。真法图幅≤.001、梯度≤.008仍>41.4624 ppm。一般导改≤.003欲达1 ppm，须有切向导离法移族>32.6181 ppm。
 - [十六整段实改全嵌入](results/R940-the-five-compact-correction-files-retain-full-embedding-both-displacements-and-cylindrical-support.md)。五档焦修正后全域柱量改<.001501，圆柱支撑比>.396、末段材>.30012D兼像正。尚缺全域焦和共同度量。
