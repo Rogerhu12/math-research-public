@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 729c63a94dfa6beec1e17aaed66ad84140bc6e80
+Latest README comparison: 23013148dcbc099654ccf95bebe07a0c309abe0e
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: 729c63a94dfa6beec1e17aaed66ad84140bc6e80
 
 ## 最近结论
 
-[R4040](results/R4040-a-separate-analytic-test-for-the-new-six-field-price.md) 给新六场物理图的独立解析价检验，明确背景、压力、法向平方和材料逆映射费用；具体场仍需完整证书。
+[R4048](results/R4048-uniform-nonlinear-interpolation-budgets-on-five-material-arcs.md) 五条实际新图弧的首10压力径条非线性插值费用<.00009图坐标ppb；完整新场价另作联合检验。

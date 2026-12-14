@@ -343,3 +343,5 @@
 - [R4000](results/R4000-descent-on-the-signed-material-fields.md) 同压力初面真实物面及材料逆映射的严格比较，允许只改部分片并去除36旧补丁。
 
 - [R4040](results/R4040-a-separate-analytic-test-for-the-new-six-field-price.md) 给新六场物理图的独立解析价检验，明确背景、压力、法向平方和材料逆映射费用；具体场仍需完整证书。
+
+- [R4048](results/R4048-uniform-nonlinear-interpolation-budgets-on-five-material-arcs.md) 五条实际新图弧的首10压力径条非线性插值费用<.00009图坐标ppb；完整新场价另作联合检验。
