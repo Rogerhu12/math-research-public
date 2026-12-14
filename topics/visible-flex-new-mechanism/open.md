@@ -13,7 +13,7 @@
 
 [宏幅首姿旋转靶实际修形](notes/R940-a-macro-initial-sphere-and-its-actual-orbits-for-a-rotational-metric.md)：固定弦 .896484761、R=.29866，5850真位置系数经内侧曲率门25步使密网缺陷 .796575→.615661，总位移 .024654；焦 .99993174、半径1.49328824。续同尺度实际修形，并检验真测地图新输入。误差非ppm、q/Q自由，未给固定g或换像族。
 
-[固定真实均值与宏幅首姿](notes/R940-fixed-physical-mean-metrics-and-the-actual-macro-initial-sphere.md)：固定570等权真Gram靶，7423位置系数热点交换使密网97.9722→88.2073 ppm，新未训练480×7网90.1718 ppm、几何采样过。保g、姿态、权重，精确延拓已存曲面到80角基继续求解。尚缺全时族、全域1ppm与冻结精化收敛。
+[固定真实均值与宏幅首姿](notes/R940-fixed-physical-mean-metrics-and-the-actual-macro-initial-sphere.md)：同570等权真Gram靶、40→80角基精确六喷延拓，14783系数18步使训练密网90.1718→86.2335 ppm；新640×9网89.4025 ppm但焦.99999475未过.99995余量门。继续全向量曲率锥及新热点取样，不算合格面；尚缺全时族、全域1ppm与冻结精化收敛。
 
 [三GC缺陷到实际度量与曲率](results/R940-three-gauss-codazzi-defects-control-the-actual-polar-metric-and-curvature.md)：正则极点带权双积分无指数损失，含全部Codazzi、Gauss及实际腰修正；须包全域残差和角一导，尚无候选严界。
 
