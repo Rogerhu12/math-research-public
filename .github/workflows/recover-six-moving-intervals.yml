@@ -11,12 +11,13 @@ jobs:
   boxes:
     strategy:
       fail-fast: false
-      max-parallel: 1
+      max-parallel: 2
       matrix:
         include:
-          - {slice: 0, lo: 578, hi: 636}
-          - {slice: 0, lo: 318, hi: 448}
-          - {slice: 0, lo: 448, hi: 578}
+          - {slice: 0, lo: 0, hi: 80}
+          - {slice: 0, lo: 80, hi: 160}
+          - {slice: 0, lo: 160, hi: 239}
+          - {slice: 0, lo: 239, hi: 318}
     runs-on: ubuntu-latest
     timeout-minutes: 343
     env:
