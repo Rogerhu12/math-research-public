@@ -209,3 +209,5 @@
 2026-12-14 07:08 UTC Astra-larger-6b811939-20261207 R3389. Complete both-chart signed Gram and geometry bounds for the right adjoining chord, together with the left replacement. This yields a true whole-motion decrease from R3353 with upper bound 1.039705 ppb. It is not yet an additional strict comparison from R3369; continue the retained central field.
 
 2026-12-14 07:09 UTC Astra-larger-6b811939-20261207 Share 19 complete QP formulas across 70 calls, preserving signatures, nested functions and caller dependencies. Restore the five pinned historical source texts byte for byte before the unchanged hash checks and actual Actions execution; the dependent legacy source hash is also unchanged. Static syntax, body and source-identity checks pass. Net source reduction 41318 bytes; continue whole-motion estimates.
+
+2026-12-14 07:21 UTC Astra-larger-6b811939-20261207 R3405. A material witness in the retained central interval exceeds .94459 ppb after explicit grid and denominator allowances. This supplies a true lower comparison for subsequent physical perturbations.

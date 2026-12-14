@@ -173,3 +173,5 @@
 - [R3377](results/R3377-clock-radial-and-angular-refinement-on-the-central-shoulder.md) 中央肩部同一物面三向细网格全包围：完整13 <1.371323，保留中央段 <1.039705 ppb；只改证明上界，不计真实下降。
 
 - [R3389](results/R3389-simultaneous-fields-on-both-adjoining-chords.md) 两接弦共享物理场同时替换，右弦 <.58、全程 <1.039705 ppb，每一正步对 R3353 真降 >.29414313s；保准确弧、材料初面及全局几何。
+
+- [R3405](results/R3405-a-material-lower-bound-in-the-surviving-center.md) 同一 R3389 物面在 .635<t<.656 的真实峰 >.94459 ppb；保留材料标签，逐项支付浮点误差及初面分母。
