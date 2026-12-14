@@ -211,3 +211,5 @@
 - [R3684](results/R3684-three-complete-cubic-transfers-in-the-pressure-metric.md) 20、33、42全部三次时段同初面全包围，分别 <1.244、1.086、1.067 ppb。
 
 - [R3692](results/R3692-all-remaining-affine-pressure-interiors.md) 其余三十六条仿射整弧同初面统一 <1.0331 ppb，保原谱系数并共享准确乘积。
+
+- [R3696](results/R3696-all-remaining-cubic-pressure-interiors.md) 其余二十条三次整弧统一 <1.236 ppb；35 <.880、38用原肩部价收至 <.99934。

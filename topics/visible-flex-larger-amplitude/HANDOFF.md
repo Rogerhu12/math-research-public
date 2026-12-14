@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: a9fbb3a2264edf1bb24945dcddaf8ffcfd80c911
+Latest README comparison: 5112d7a55bba3af3e0fa9dc9acd3c67c0b7bb4fa
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -43,3 +43,5 @@ Latest README comparison: a9fbb3a2264edf1bb24945dcddaf8ffcfd80c911
 [R3684](results/R3684-three-complete-cubic-transfers-in-the-pressure-metric.md) 20、33、42全部三次时段同初面全包围，分别 <1.244、1.086、1.067 ppb。
 
 [R3692](results/R3692-all-remaining-affine-pressure-interiors.md) 其余三十六条仿射整弧同初面统一 <1.0331 ppb，保原谱系数并共享准确乘积。
+
+[R3696](results/R3696-all-remaining-cubic-pressure-interiors.md) 其余二十条三次整弧统一 <1.236 ppb；35 <.880、38用原肩部价收至 <.99934。
