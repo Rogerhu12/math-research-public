@@ -13,6 +13,28 @@ The upper bound pays the native position comparison separately at each end. It d
 
 There is also a coarse bound $\sup_t\delta_{\rm mat}(B_0,B_t)/D_0<.203$. Here is a position ledger for using the native all-clock bound. Use $.002$ as the budget from the indicated B movie to $P_f$ at the same clock. The old Cartesian polynomial and rational interpolations cost $.00038$ by R2694/R2742; the eleven additions to them cost at most $.0005$ by [R3179](../../visible-flex-larger-amplitude/results/R3179-eleven-interval-geometry-and-the-old-peak.md). In the final exterior of piece 13 the complete piece list and its unchanged restrictions are given in [R3735](../../visible-flex-larger-amplitude/results/R3735-lower-exterior-371.md). The added position entries in R3307 on 3,4,8,9 are below $10^{-7}$; the piece 5 change of R3387 and the R3455 replacement on piece 8 cost below $10^{-6}$; the R3475 and R3735 additions to $Y_R$ cost below $10^{-7}$; R3739 keeps R3179 on the late pieces. R3334's common arc uses displacement endpoints of R2694 and its further positions are below one millionth before degree-four interpolation. The prescribed-clock transitions of R3306, R3310, R3342 and R3387 mix the frozen choices convexly and add the live position change, which can be made below $10^{-9}$ on their finite supports. R3294 directly supplies $.00038$ on its two affected supports. On the replacing arcs of R3595, R3619, R3719 and R3807 the direct complete position tests against $P_f$ cost at most $.000103$. The normal graph in R3979/R4171 moves by at most $4.01\,10^{-9}$; the inverse material map moves by at most $.007\,10^{-9}$ in the shoulder coordinates, whose regular position columns have norm below five there. These are local replacements, not successive sums over disjoint times. The slack in $.002$ also permits all the stated smooth selections. Hence the strict all-clock upper numerator is $.665004+2(.000670495)+.00038+.002<.668725$. No qualitative inference about a continuation beyond the present movie follows from this envelope.
 
+## Changing the initial clock and perturbing the whole old movie
+
+Both quantities in the last table of [R3523](../../visible-flex-larger-amplitude/results/R3523-larger-image-displacement-and-how-early-the-motion-can-end.md) are global: the native upper $.665004$ covers every pair of clocks, and the native lower diameter $3.305159$ holds at every clock. At every old B clock the position ledger above pays $e_B=.002+.000670495=.002670495$ to the native position. Hence, for every $s,t$ including reversed and repeated clocks,
+$
+ \delta_{\rm mat}(B_s,B_t)<.67034499,\qquad D(B_s)>3.29981801,
+ \qquad \frac{\delta_{\rm mat}(B_s,B_t)}{D(B_s)}<.203147.
+$
+This includes any change of starting clock and the full continuous material surface.
+
+Here is the size of a required change of physical input. Allow a different rigid registration at each time. Suppose every new position $Y_t$ is within $\epsilon$ in the registered uniform material distance of at least one old $B$ position, using a single material correspondence for the two families. Then every pair of new positions differs by less than $.67034499+2\epsilon$, and each new diameter exceeds $3.29981801-2\epsilon$. Thus a macro witness at the $30$ percent threshold forces
+$
+ \epsilon>\frac{.3(3.29981801)-.67034499}{2.6}>.1229232.
+$
+The closest old clock can be chosen independently at each new time. If the new initial position is the actual $B_0$, its diameter is already $>3.30305801$. At any new witness time $t_*$, for every old $s$ the stronger one-sided triangle inequality gives
+$
+ \delta_{\rm mat}(Y_{t_*},B_s)
+ \;\ge\; .3D(B_0)-\delta_{\rm mat}(B_0,B_s)
+ \;>\; .3(3.30305801)-.668725
+ \;>\; .3221924.
+$
+These are bounds in the registered distance between corresponding material positions. A time-dependent change of material labels requires its own estimate.
+
 ## A bound on all possible waist labels on this fixed metric
 
 Suppose a $C^2$ isometric embedding of $g_B$ has reach at least $.1D_0$, still realizes the **same three material reflections** by orthogonal ambient mirrors, and lies on the same continuous branch from B. Align their intersection and axes and match the octants. For every material waist label the world displacement is less than $.883202$. Every label at intrinsic distance at most $.19$ from the waist has displacement less than $.989608<.3D_0$. This also bounds the waist and collar contributions when testing the entire body under the optimal rigid alignment. For three sign mirrors the identity above is optimal. The conclusion uses the exact metric and the material mirror symmetries.
