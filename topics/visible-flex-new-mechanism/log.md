@@ -176,3 +176,4 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 15:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [真实首末八点轨](scripts/r940_orbitwise_optimal_orthogonal_registration_at_the_actual_endpoint_exchange_of_the_thick_motion.py)。49320501023/J151762114465断言初姿无123旧补项失败，已用原physical入口含全部初补。
 
 - 2026-12-14 15:22:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。归一球面弦的整个材料路径可直接配连续靶，仿射与三次链接分别只需四次和八次双号检验，峰斜.0095预算可传全程。
+- 2026-12-14 15:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [内消14196共靶](notes/R940-eight-signed-physical-matrices-and-a-free-metric-in-the-quartic-control-update.md#local-elimination-of-14196-common-comparison-tensors)。49308561908/J151719588100，113568整矩阵，独网76.404196，旧同峰未降。
