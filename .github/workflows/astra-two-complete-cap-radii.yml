@@ -189,6 +189,8 @@ jobs:
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: weak-cap-${{ matrix.modes }}
-          path: weak-cap-${{ matrix.modes }}.json
+          path: |
+            weak-cap-${{ matrix.modes }}.json
+            true-cap-angle-and-radius.npz
           retention-days: 14
           if-no-files-found: error
