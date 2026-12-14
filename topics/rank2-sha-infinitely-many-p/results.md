@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4067（The entire original ordinary second derivative is one fixed old functional of a global integral vector with a finite algebraic approximation at every precision）**。整个原二导等于固定旧权对全局整谱向量的真读取，并有逐旧点及全仿射一致的有限正权代数逼近；最高极非零不排除旧权相消。[完整证明](results/R4067-the-entire-original-ordinary-second-derivative-is-one-fixed-old-functional-of-a-global-integral-vector-with-a-finite-algebraic-approximation-at-every-precision.md)。
+
 - **R3586（One digit of simultaneous precision per shell exponent for the common norm-one Fermat elements at all marked primes）**。同一个范数一元素在每个标记 p 的精度升到每壳指数一数位，实际独立反圆 wild Artin 阶精确读取原导数；共同模数和外支集仍未迫非恒等。[完整证明](results/R3586-one-digit-of-simultaneous-precision-per-shell-exponent-for-the-common-norm-one-fermat-elements-at-all-marked-primes.md)。
 
 - **R3337（A fixed rational two-variable kernel removes all old poles before one power trace reads the original central digit）**。一个固定代数双变量补偿核在源端消掉全部旧极，真一维相对 Gauss–Manin 类及一次幂迹精确读取原中央量；移动 Taylor 索引和两次整除仍保留。[完整证明](results/R3337-a-fixed-rational-two-variable-kernel-removes-all-old-poles-before-one-power-trace-reads-the-original-central-digit.md)。

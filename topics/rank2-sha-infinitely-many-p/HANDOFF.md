@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：435c335615f85c10d70f3704758a626e3f12f877
+最近读过的提交：1946b21de074ba5d0014aed97d19b19b11ed6700
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留完整入口。
 
@@ -47,14 +47,6 @@ R3333 未取商核的高度下界、R3454 的真 Kronecker 商、R3939/3943 未�
 
 ## 新增数学结论
 
-### R4055：The first power-map trace is a fixed old Cartier pencil and is nonzero for all but square-root many ordinary primes
-
-原首次幂迹模 p 是固定旧 Cartier 铅笔，除平方根量级普通素数为零外均非零；第二迹丢掉这些真旧方向，原常数仍深两阶。[完整证明](results/R4055-the-first-power-map-trace-is-a-fixed-old-cartier-pencil-and-is-nonzero-for-all-but-square-root-many-ordinary-primes.md)。
-
-### R3574：A single norm-one lift of each original Fermat derivative on both study primes and only conjugate split exterior divisors
-
-相隔固定深度的原 Fermat 全局乘积比及共轭商给真范数一提升；无穷位和不分裂外位严格为零，只留成对分裂外位及原标记深度。[完整证明](results/R3574-a-single-norm-one-lift-of-each-original-fermat-derivative-on-both-study-primes-and-only-conjugate-split-exterior-divisors.md)。
-
 ### R4236：One fixed Heegner map detects the original strict class at every good prime and separates two anticyclotomic lifting directions
 
 同一固定 Heegner 源族在每个充分大研究素数至少 N−16 行检测原 strict MW 类，含惰性和超奇；仍缺额外通常方向迫这些源可提的跨族蕴含。[完整证明](results/R4236-one-fixed-heegner-map-detects-the-original-strict-class-at-every-good-prime-and-separates-two-anticyclotomic-lifting-directions.md)。
@@ -86,3 +78,7 @@ R3333 未取商核的高度下界、R3454 的真 Kronecker 商、R3939/3943 未�
 ### R3586：One digit of simultaneous precision per shell exponent for the common norm-one Fermat elements at all marked primes
 
 同一个范数一元素在每个标记 p 的精度升到每壳指数一数位，实际独立反圆 wild Artin 阶精确读取原导数；共同模数和外支集仍未迫非恒等。[完整证明](results/R3586-one-digit-of-simultaneous-precision-per-shell-exponent-for-the-common-norm-one-fermat-elements-at-all-marked-primes.md)。
+
+### R4067：The entire original ordinary second derivative is one fixed old functional of a global integral vector with a finite algebraic approximation at every precision
+
+整个原二导等于固定旧权对全局整谱向量的真读取，并有逐旧点及全仿射一致的有限正权代数逼近；最高极非零不排除旧权相消。[完整证明](results/R4067-the-entire-original-ordinary-second-derivative-is-one-fixed-old-functional-of-a-global-integral-vector-with-a-finite-algebraic-approximation-at-every-precision.md)。
