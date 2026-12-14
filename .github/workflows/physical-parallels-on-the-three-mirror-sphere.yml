@@ -1,8 +1,8 @@
-name: Smooth the waist comparison and distribute the stationary transverse derivatives
+name: Fit complete quartic gaps from physically oriented two-frames
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_the_actual_quartic_gaps_with_a_spread_second_trace_and_smoothed_comparison_speed.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_polynomial_frames_on_the_full_sphere_and_their_physical_circulation_in_both_gaps.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -35,7 +35,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_the_actual_quartic_gaps_with_a_spread_second_trace_and_smoothed_comparison_speed.py
+            /topics/visible-flex-new-mechanism/scripts/r940_polynomial_frames_on_the_full_sphere_and_their_physical_circulation_in_both_gaps.py
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           ref: '2aa86456a8550fcd16de4db25cee884a2bc29048'
@@ -98,7 +98,7 @@ jobs:
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python projection/topics/visible-flex-new-mechanism/scripts/r940_the_actual_quartic_gaps_with_a_spread_second_trace_and_smoothed_comparison_speed.py five/"$parameters" "$parameters"
+          python projection/topics/visible-flex-new-mechanism/scripts/r940_polynomial_frames_on_the_full_sphere_and_their_physical_circulation_in_both_gaps.py five/"$parameters" "$parameters"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: jet-transfer
