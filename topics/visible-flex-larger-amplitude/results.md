@@ -229,3 +229,5 @@
 - [R4151](results/R4151-a-continuous-descent-of-the-true-compact-field-movies.md) 同一B初面、共同横向实现上的真实运动沿一个连续区间严格单调下降，累计降幅>.000985 ppb；不把参数细分另算加密层。
 
 - [R4159](results/R4159-five-independent-corrections-before-the-time-cutoff.md) 原B同一初面加入五个不交的实际径角局部场，全程 .40669<M<.40839<.40842，构成第20次真实下降，全部旧准确弧与几何保持。
+
+- [R4171](results/R4171-independent-angular-corrections-on-the-next-shoulder-strips.md) 原B同一初面增加独立角模式并修改七条径带，全程 .40122<M<.404275<.40669，成为第21次真实下降；保旧准确弧、外片与全部几何。

@@ -271,3 +271,5 @@
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R4151. Differentiate one fixed transverse realization along the compact-field interpolation and control the true metric ratio uniformly. The first crossing of .413125 ppb yields a strict monotone segment with total fall greater than .000985 ppb; scalar subdivisions add no physical refinement.
 
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R4159. R4159：原B第20次全程真降；五个实际径角场，全程.40669<M<.40839，上层同见证>.40842。
+
+2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R4171. 原B第21次全程真降：七条径带实际独立角场，.40122<M<.404275，旧层真实下界.40669。
