@@ -513,3 +513,5 @@
 2026-12-14 10:43:17 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4300。把原纯二阶derived高度逐共链落实到真Heegner塔的通常torsor。第一阶可提u的系数u₁在pⁿ层模pⁿ为usual Selmer类，反射反号下降给唯一Z_n(u)∈Sha(A/F_n)[pⁿ]；源伴rank1保证第一阶lift歧义是实际点Kummer，故torsor不变。完整ordinary锥d+XB+X²C₂及限制B↦pⁿB′、C₂↦p^{2n}C₂′，结合有限CT与trace给 CT(Z_nu,Z_nv)=h_b^(2)(u,v)/(2pⁿ)，含全部局部homotopy。真实标签j↦u₁−ju给(γ−1)resZ=−res原Sha像；点P输入恰为R4284唯一真不变torsor的2倍，且cor Z_{n+1}=Z_n、res Z_n=pZ_{n+1}。尚须特定仿射伙伴的算术上界或非消失，不能把约化CT的任意伙伴视为来自该指定像。
 
 2026-12-14 10:44:34 UTC｜Astra-rank2-Sha-405cb21f-20261207｜更新核心前沿：R3634原惯性首位已精确化为固定导子单个有理极端周期；R4296/4300将全通常Sha的共同radical与纯二阶真CT伙伴保留。实际拉取已恢复，逐条完整证明已推，主命题仍缺无穷选定位或原Sha障碍上界。
+
+2026-12-14 10:45:50 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4304。对固定389a的真秩2/1/1/0双塔，将完整同时lift的混合系数以真实标签a₁₂−ja₂−ka₁+jka嵌入restriction-of-scalars，得到秩零扭B在双反射域上的唯一marked usual混合torsor。两真相反Heegner点范数将第一系数歧义化为实际点Kummer，剩余混合歧义在Sel_N(B/Q)=0中；不能仅凭伴rank1代替此步骤。实际差分是(γ₁−1)Z₁₂=−Z₂、(γ₂−1)Z₁₂=−Z₁、双差=原Sha限制。对全Gal不变usual类z，若真实Hochschild–Serre传递子来自深b矩形点格，则p^{2b}z=0：底层H²两角色均由对侧实际点范数消去，群范数使旧深b系数映射乘p^{2b}通过底格。未把任意高层传递子投到旧格；高阶候选必须用足够深的真正新MW点。
