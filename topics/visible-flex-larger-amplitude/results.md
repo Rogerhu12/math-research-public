@@ -177,3 +177,5 @@
 - [R3405](results/R3405-a-material-lower-bound-in-the-surviving-center.md) 同一 R3389 物面在 .635<t<.656 的真实峰 >.94459 ppb；保留材料标签，逐项支付浮点误差及初面分母。
 
 - [R3409](results/R3409-the-surviving-center-beats-piece-nine.md) 第9片整时整球 <.9445 ppb，低于中央真实下界；用既有位移后的数据收紧网格与时间阶数，物面不变。
+
+- [R3381](results/R3381-a-translated-chebyshev-window-for-the-central-interval.md) 保留中央肩部用平移 Chebyshev 窗与较紧网格误差包至 <1.0187 ppb，故同一 R3389 全程 <1.0187；对 R3353 真降 >.31514813s，不新增物面层。

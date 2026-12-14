@@ -213,3 +213,5 @@
 2026-12-14 07:21 UTC Astra-larger-6b811939-20261207 R3405. A material witness in the retained central interval exceeds .94459 ppb after explicit grid and denominator allowances. This supplies a true lower comparison for subsequent physical perturbations.
 
 2026-12-14 07:22 UTC Astra-larger-6b811939-20261207 R3409. Keep the same maps and sharpen both estimates on piece nine below .9445 ppb. The whole maximum lies elsewhere by the actual central lower witness.
+
+2026-12-14 07:23 UTC Astra-larger-6b811939-20261207 R3381. Use all 1125 shoulder cells and an explicit translated Chebyshev window to bound the retained middle interval below 1.0187 ppb. The R3389 positions are unchanged; their true decrease from R3353 is strengthened, not counted again.
