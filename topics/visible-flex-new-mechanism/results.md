@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [各姿任意仿射改形及同一度量的联合应力](results/R940-simultaneous-ambient-affine-fits-and-common-metric-stresses-on-the-closed-motion.md)。三镜m姿最优误差等于≤3m个方向测试的混合下界，兼给非仿射一喷改量。逐时轴平方可取凸约束保管与端标。
 - [同系数双焦门的最小仿射余量](results/R940-the-sharp-affine-remainder-for-both-principal-curvature-tests-with-matched-metric-controls.md)。固定架 G=I+E、‖E‖≤δ，面积因子乘G在线性化下方的最小统一损失为 (1+δ)(1−√(1−δ²))。同下标联价两符号，有逐系数损失及纯迹零损失的 3/4 尖常数版。
 - [三GC缺陷到实际度量与曲率](results/R940-three-gauss-codazzi-defects-control-the-actual-polar-metric-and-curvature.md)：正则极点带权双积分无指数损失，含全部Codazzi、Gauss及实际腰修正；须包全域残差和角一导，尚无候选严界。
 

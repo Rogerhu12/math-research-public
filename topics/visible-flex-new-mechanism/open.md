@@ -27,6 +27,8 @@
 
 ## D cap　真位置改形与同一共同度量
 
+[各姿任意仿射改形及同一度量的联合应力](results/R940-simultaneous-ambient-affine-fits-and-common-metric-stresses-on-the-closed-motion.md)。三镜m姿最优误差等于≤3m个方向测试的混合下界，兼给非仿射一喷改量。逐时轴平方可取凸约束保管与端标。 续三轴及非仿射实改。
+
 [四十区间真端标及四价](results/R940-a-four-direction-test-and-the-true-endpoint-budget-on-the-40-span-closed-motion.md)。半弦增量>.896484760639，任意共靶误>77.64180913 ppm。同点连续时间任两价<77.60，四价严格更强。 待全域焦与谱证。
 
 [联优物全时低于85 ppm](results/R940-a-free-common-tensor-on-the-entire-79-target-motion-and-two-enclosed-physical-prices.md)。同一光滑靶保全族，任靶>84.24559582，管≥.2986651，材>.30008D且像正。 续更大位置改形。

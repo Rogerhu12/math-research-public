@@ -313,3 +313,5 @@
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_subdivide_the_polar_annulus_in_the_full_cylindrical_embedding_test.py` 按精确垂直极修正和径向细分，复核49253372659的未决区。
 
 - 2026-12-14 09:28:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。以原四十区间输入前后若干姿求独立三维仿射变换的活跃方向组合。在真实物理导上用Arb测全正余量，以定位需要非仿射补偿的时间和位置。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+
+- 2026-12-14 09:30:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [各姿任意仿射改形及同一度量的联合应力](results/R940-simultaneous-ambient-affine-fits-and-common-metric-stresses-on-the-closed-motion.md)。三镜m姿最优误差等于≤3m个方向测试的混合下界，兼给非仿射一喷改量。逐时轴平方可取凸约束保管与端标。 续全域位置和曲率。
