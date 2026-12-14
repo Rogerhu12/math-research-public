@@ -30,7 +30,7 @@
 
 ## B global　固定度量与闭补
 
-[整帽缺口](GAPS.md)。[整张面积形式、两曲率荷及真内距](results/R940-a-large-thick-moving-sphere-keeps-its-complete-area-form-both-gaussian-masses-and-one-global-distance.md)同一宏厚闭球全时等面积12.157、等标距2.228、总负部20；初D<2.002、管>.201、同末材>.63782且像>.004。单余盘现缺面积保持下的两向剪切。
+B [整帽](GAPS.md)：同球全时等面积形式、等标距及曲率荷，两宏与管已齐。正纬有积分误差底，须联动初末整帽。
 
 ## C　五姿接续
 
