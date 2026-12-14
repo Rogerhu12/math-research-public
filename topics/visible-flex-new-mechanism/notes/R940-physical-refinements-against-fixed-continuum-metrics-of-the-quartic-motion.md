@@ -121,3 +121,28 @@ For a support row with spatial operator $B$, write its varying part as $B\sum_j 
 | 960, 6, 24 | 97.217405 | 80.238673 | 0.99616828 | 90.349026 | 0.99825684 |
 
 Both holdout grids show a lower peak and a passing focus sample on all three links. On the densest grid the new maximum of the central link occurs at $43.5$. The remaining links have not received a corresponding correction. These values are samples only.
+## Fitting one independently realizable comparison
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/2b65ab568af6e1fa189d03044cc85dbd62b38fdc/topics/visible-flex-new-mechanism/scripts/r940_one_realisable_symmetric_target_surface_under_the_570_physical_clock_constraints.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/2b65ab568af6e1fa189d03044cc85dbd62b38fdc/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49380506675](https://github.com/Rogerhu12/math-research-public/actions/runs/49380506675), job 151977562715. Archive 16805190853 SHA-256 b9763598efb4ccfcac010cfd2645307a6b3a051b795b00fa90bc0cf040a66467. The target-surface.npz SHA-256 is ead5c62fe0d8f9b052c647f18f7849b5b701035d3f17cae8f0d5b81dcb6b98e6, control digest b6c9a8a0668f06c97b0c0ddd53d9c81f383aef1b45c20c374608850a6d3cb933.
+
+Keep all physical links unaltered. Allow the comparison alone to be the induced tensor $H=dY^T dY$ of a real position map $Y$. Start with the true middle $Y_0$ and add one symmetric 40-interval Cartesian field with the extra radial knots and pole correction. This tests a comparison whose realization is available explicitly whenever the rank and embedding tests pass. Only the sampled tests below have been made.
+
+At each material sample use a common tangent basis for all 570 forms. Write a symmetric matrix with coordinates $(a,p,q)$ for the matrix with diagonal $a\pm p$ and off-diagonal $q$. If $H=(h,b,c)$ and $G_i-H=(u,v,w)$, the instantaneous price is
+$$
+ \frac{|z|+\sqrt{z^2-\Delta(u^2-v^2-w^2)}}{\Delta},
+ \quad z=uh-vb-wc,\quad \Delta=h^2-b^2-c^2 .
+$$
+This follows from the quadratic for the generalized eigenvalues. Take a maximizing time, signed eigenvalue $\lambda$ and maximizing direction $a_0$. For the chosen branch the derivative with respect to a position increment $P$ is
+$$
+ -2\,\mathrm{sgn}(\lambda)(1+\lambda)\,
+ \frac{(dY a_0)\cdot (dP a_0)}{|dY a_0|^2}.
+$$
+Retain cuts from successive trials and re-evaluate the largest true error and the trial surface's curvature. The working price decreases from $119.982959$ to $84.452806$ ppm. Freeze that single surface **before** adding samples.
+
+| angular, radial, time | full-grid peak | integer peak | original middle | comparison focus | $\|d(Y-Y_0)H^{-1/2}\|_F$ |
+|:---|---:|---:|---:|---:|---:|
+| 480, 4, 4 | 84.452806 | 84.452806 | 48.878464 | 0.98710149 | 0.00258360 |
+| 720, 5, 8 | 89.689198 | 89.689198 | 49.056422 | 0.98711646 | 0.00256625 |
+| 960, 6, 12 | 90.658904 | 90.141846 | 49.153059 | 0.98713222 | 0.00258506 |
+
+The last grid has its largest error at clock $16/12$, near $(.27443,.72977)$. The sampled comparison curvature lies between $-4.114$ and $7.304$, and the sampled position change is below $.000073$. At every tested label the last column squared is less than $6.69$ ppm. Consequently the [affine joining test](../results/R940-exact-time-blocks-and-finite-spectral-witnesses-for-physical-quartic-updates.md) would keep a $50$ ppm middle budget along the complete affine segment at those labels, subject to the numerical errors. The geometry of the segment still needs a separate check. This is a fixed static comparison for subsequent position refinements. There is no all-label price or exact whole-motion assertion.
