@@ -150,3 +150,68 @@ $$
                                \le D'|\Sigma|.
 $$
 In particular $\pi^+$ cannot charge the marks or any length-null set. The area-null assertion off $A$ now proves the conclusion in every neighborhood. Finally the function $q\mapsto\max_{x\in K}(B(x)^TLB(x)/2+q\cdot B(x))$ is convex and Lipschitz. At every differentiability point all maximizing $B$ values agree, so the maximizer is unique by injectivity. Approach a given $q$ satisfying (9) by such points, use the uniform strictness of (9), and pass to a converging subsequence of maximizers. The property of belonging to the closed support of $\pi^+$ passes to its limit. This proves the assertion for arbitrary maximizing sets.
+
+## At any differentiability point charged by the diagonal force, a genuine principal curvature must saturate
+
+There is a distinction between the limit of nearly critical small chords of the approximating surfaces, the limit of nearly critical small chords of $S$, and the shape operator of $S$ at the point itself. Here is a statement about the last quantity. Retain the no-arc hypothesis of (4) and write
+$$
+          \pi_0=\pi-\pi_{\rm diam},\qquad \mu=\mu_++\mu_- .
+$$
+For $|\pi_0|$-almost every $x$ where the normal is differentiable in graph coordinates, the shape operator at $x$ has norm exactly $1/R$. This includes possibly singular parts of the measure, without assuming absolute continuity.
+
+Indeed let $x$ be such a differentiability point with shape norm strictly less than $1/R$. Center graph coordinates at $x$ with $z$ axis along $n(x)$. Write
+$$
+  z=u(y)=\tfrac12 y^T T y+o(|y|^2),\qquad
+             Du(y)=Ty+o(|y|),\qquad \|T\|<1/R.
+$$
+The tangent normal derivative gives this expansion, and the curvature bound follows from the two-sided normal chord estimate. For $f(y,z)=z-\tfrac12 y^T T y$ one has throughout $S\cap B_r(x)$
+$$
+          |f|=o(r^2),\qquad |D_v f|=o(r),\qquad
+                 \sigma H_\sigma f\ge c>0
+$$
+uniformly for unit tangents and both signs. The last inequality follows from $n\cdot Df\to1$ and the strict gap for $T$.
+
+Use the scalar identity
+$$
+            \int h\,d\pi_0=
+      \sum_\sigma \int \sigma(H_\sigma h+h/R^2)\,d\Lambda_\sigma          \tag{11}
+$$
+with $h=f\chi_r$, where $0\le\chi_r\le1$ equals one on $B_{r/2}(x)$, is supported in $B_r(x)$, and has ambient derivatives bounded by $C/r,C/r^2$ respectively. The two cutoff terms in $H_\sigma h$ cost $o(1)$ by the estimates just made. Hence with $\epsilon(r)\to0$,
+$$
+ \mu(B_{r/2})\le\epsilon(r)\left(\mu(B_r)+r^2|\pi_0|(B_r)\right).        \tag{12}
+$$
+
+For clarity this estimate can be used at measure points without assuming a bound on the area density of $|\pi_0|$. Almost everywhere for $\lambda=|\pi_0|$ there are arbitrarily small dyadic radii $r$ with
+$$
+        \lambda(B_{2^j r})\le 2^{3j}\lambda(B_r)
+                 \quad(0\le j,\ 2^jr\le r_0),                         \tag{13}
+$$
+and $\lambda(B_r)/r^3\to\infty$ along those radii. In fact the dyadic ratios are unbounded almost everywhere. The subset with a uniform upper bound at all small dyadic radii can be covered by $O(r^{-2})$ balls centered there of radius $r$ in finitely many Lipschitz graphs, so is null. Use successive record values of the ratios from coarse to fine. We may also assume by differentiation of signed measures that the minority sign in $B_{2r}(x)$ has mass $o(\lambda(B_{2r}))$.
+
+Fix any $0<\eta<2^{-6}$ and choose a dyadic $r_0$ with $\epsilon(s)\le\eta$ for $s\le r_0$. Apply (12) on successive radii from $2r$ out to $r_0=2^m r$, for $r$ as in (13). This gives
+$$
+ \frac{\mu(B_{2r})}{r^2\lambda(B_r)}
+ \le \frac{\eta^{m-1}\mu(B_{r_0})}{r^2\lambda(B_r)}
+                +\sum_{j=2}^m\eta^{j-1}2^{5j}.
+$$
+The first term tends to zero for fixed $\eta,r_0$. The sum tends uniformly to zero as $\eta$ tends to zero. Thus the ratio tends to zero along the record radii. On the other hand testing (11) with $\chi_{2r}$ yields
+$$
+   (1-o(1))\lambda(B_r)\le
+     \left|\int\chi_{2r}\,d\pi_0\right|\le C r^{-2}\mu(B_{2r}),
+$$
+where the lower bound uses (13) and the sign differentiation property. This contradiction proves the asserted concentration. Equivalently the diagonal force charges no set of normal differentiability points having strictly subcritical curvature.
+
+### Consequence off the upper strain set
+
+On an open patch missing $A$ and the protected marks, assume there is no distinct-pair force there. In local connected charts the measure $\rho$ has the form $a\,dA_S$ with a nonnegative **constant** $a$. To verify this, the earlier area argument first gives a locally integrable density. Test (3) with tangent fields in the chart. This is legitimate for a Lipschitz graph frame times smooth compactly supported scalar coefficients. Extend in the vertical variable with a cutoff and smooth in horizontal variables, using bounded first derivatives, almost everywhere convergence of those derivatives in chart coordinates, and the already proved absolute continuity. The left side is zero by normality. In chart coordinates the tangential divergence is $J_S^{-1}\partial_i(J_S W^i)$ with $J_S$ the positive graph area factor. Take $W^i$ to be the chosen scalar test divided by $J_S$ in one coordinate and set the other component to zero. This gives zero distributional derivatives of the density.
+
+Testing normally now gives
+$$
+                    d\pi_0=-a(k_1+k_2)\,dA_S
+$$
+on this patch, with shape operator $-Dn$. If $a>0$, the result above forces at area almost every point
+$$
+          k_1+k_2=0\qquad\text{or}\qquad
+                   \max(|k_1|,|k_2|)=1/R .                             \tag{14}
+$$
+In particular if some open region of this patch carries positive diagonal force, a positive-area subset there has all of $k_1+k_2<0$, $\min(k_1,k_2)=-1/R$ and $\max(k_1,k_2)<1/R$. The last conclusion uses the signed force, not its total variation. The opposite signs apply to negative force. These claims make no openness assertion for either phase of (14).
