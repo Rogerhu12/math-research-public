@@ -1,0 +1,50 @@
+# A fixed toric correction with new inert conductor and a Bianchi pullback for all odd-order Dirichlet twists of the original curve
+
+Let $\pi=\pi_E$ for $E:y^2=x^3+225$, $K=\mathbf Q(\sqrt{-3})$, and put $w=\Psi/N^{1/2}$ in the notation of the [native diagonal vanishing theorem](2026-12-14-the-fixed-bianchi-boundary-with-the-exact-cm-hecke-polynomials-and-its-identically-zero-diagonal-pairing-with-the-original-cusp-form.md). Thus $w^c=w^{-1}$, $w|_{\mathbf A_\mathbf Q^\times}=\chi_K$, and $\pi\otimes\chi_K=\pi$. The restriction assertion follows also from the determinant formula for automorphic induction and the trivial central character of $\pi$.
+
+We give a fixed finite-order anticyclotomic character $\xi$, a test vector with a nonzero toric period, and an Eisenstein family on $\mathrm{GL}_2/K$ whose diagonal period has the actual $L(E,\delta,1)$ for all the even Dirichlet characters $\delta$ of odd order away from the fixed data. One can require $\xi$ to be ramified at a new inert prime. The finite character changes the native Eisenstein packet on one inducing line.
+
+## The finite correction can be forced to have new ramification
+
+Embed the torus $T=K^\times$ in $\mathrm{GL}_2/\mathbf Q$, with $T(\mathbf R)$ conjugate to $\mathbf R_{>0}\mathrm{SO}(2)$. Choose the orientation and a lowest weight vector of the weight-two discrete series so the toric infinity character is that of $w^2$ (equivalently use the complex conjugate convention throughout). Some finite translate of the vector has nonzero evaluation at this fixed archimedean point. Otherwise, rational left invariance and density of $\mathrm{GL}_2(\mathbf Q)^+$ in $\mathrm{GL}_2(\mathbf R)^+$ would make all evaluations of the original vector on the positive real component zero. One may choose a decomposable finite translate. Write $g^0$ for such fixed data and choose an inert rational prime $\ell$ away from its support, all levels, and the discriminant of the chosen torus lattice.
+
+For any integer $r\ge1$ there are a finite translate and a nonzero toric Fourier coefficient with character $w^2\xi$ of conductor exponent greater than $r$ at $\ell$. Indeed evaluate the vector at $tg$ as a function on the compact idele class torus modulo the rational center. All finite translates under consideration keep the fixed infinity type. If every nonzero Fourier coefficient of all these functions had conductor at most $\ell^r$ at this place (meaning exponent at most $r$), Fourier uniqueness would make every evaluation invariant on the left by $1+\ell^r\mathcal O_{K,\ell}$. This statement for values at the fixed archimedean point uses $T(\mathbf R)$ as maximal compact modulo center, with the real test point normalized to the identity.
+
+Keep all other finite coordinates equal to $g^0$ and vary $g_\ell$. The evaluation is a function on the vertices of the $\mathrm{PGL}_2(\mathbf Q_\ell)$ tree, since the finite vector is spherical at $\ell$ and the central character is trivial. The unramified quadratic torus acts transitively on each sphere. On the sphere of radius $m$ its stabilizer in $\mathcal O_{K,\ell}^\times$ is $\mathbf Z_\ell^\times(1+\ell^m\mathcal O_{K,\ell})$: vertices on that sphere are the primitive cyclic lattice directions in $\mathcal O_{K,\ell}/\ell^m$, and every primitive element in this unramified quadratic ring is a unit. Consequently for $m>r$ the principal congruence subgroup acts transitively on descendants with a fixed first $r$-segment. All children of any such vertex have the same value. The unweighted adjacency sum is zero because $a_\ell(E)=0$ at an inert prime (the scalar normalization of adjacency is immaterial). If $u_m$ is a value down one of these finitely many branches, it satisfies $\ell u_{m+1}=-u_{m-1}$. In particular the values tend uniformly to zero with $m$.
+
+Take $\gamma_j=\left(\begin{smallmatrix}1&C/\ell^j\\0&1\end{smallmatrix}\right)$ for a fixed nonzero integer $C$ divisible enough at the finitely many old places to lie, away from $\ell$, in the conjugates by $g^0$ of the finite stabilizers. We may have $\ell\nmid C$. The $\ell$-vertex has distance $2j$. The real matrices tend to the identity. Rational left invariance now makes the automorphic values at these vertices tend to the nonzero value at $g^0$. This contradiction proves the conductor claim. Choosing one of the resulting nonzero coefficients once and for all gives $\xi$. It has finite order since its quotient by $w^2$ is a smooth character of the compact torus with trivial infinity type; it is trivial on the rational ideles and $\xi^c=\xi^{-1}$. This proof requires neither a nonvanishing conjecture nor an effective numerical search.
+
+## The actual family and its open-orbit test vectors
+
+Use normalized induction with characters
+$$
+ \Omega_{1,\delta}=w\sigma,\qquad
+ \Omega_{2,\delta}=w^{-1}\xi^{-1}(\sigma^c)^{-1},\qquad
+ \sigma=\delta^{1/2}\circ N_{K/\mathbf Q}.
+$$
+The half power is the unique one in the cyclic group generated by the odd-order character. The product of the two inducing characters is trivial on the rational center. In the convention of Keaton–Pitale (9) their toric character is
+$$
+ \Omega_{1,\delta}^{-c}\Omega_{2,\delta}^{-1}=w^2\xi .
+$$
+Thus the same nonzero global toric period and the same cusp vector work for every $\delta$. On rational ideles the first character is $\chi_K\delta$. The ratio on $K$ is $\Omega_{1,\delta}\Omega_{2,\delta}^{-1}=w^2\xi(\delta\circ N)$.
+
+Let $S_0$ be a sufficiently large fixed set of finite rational places, including the support of the fixed data, the discriminant and the bad places. For a varying prime conductor $q\notin S_0$, put $S=S_0\cup\{q\}$. Periods with $\delta=1$ below use this same imprimitive set. For every $\delta$ of $q$-power-free conductor dividing $q$ and odd order, suitable Eisenstein sections give the following meromorphic diagonal integral, with fixed Haar choices and the harmless volume normalizations described below:
+$$
+ I_{q,\delta}(s)= C\frac{1}{1+2s}\,
+ \frac{L^{S}(2s+\tfrac12,\pi\otimes\delta)}
+      {L_K^{S}(2s+1,w^2\xi(\delta\circ N))}.                            \tag{1}
+$$
+These are finite $L$-functions, omitting places above $S$. The nonzero constant $C$ is independent of $q$ and $\delta$ after volume normalization. Fix local toric functionals so their values on the chosen tensor factors are one, and absorb their common global proportionality and the fixed Haar constants into $C$; this is possible since the global period of the chosen decomposable vector is nonzero.
+
+For the proof use the two-orbit unfolding and the unramified computation of [Keaton and Pitale, Sections 2, 3 and Theorem 4.1](https://math.ou.edu/~apitale/Doc-math-paper.pdf). No explicit formula at an additive or otherwise exceptional finite place is needed. At a place in $S$ let $\eta$ be an open-orbit representative and choose a compact open subgroup $C_v$ fixing the given local cusp vector and with the toric character trivial on $T_v\cap C_v$. On $T_v C_v$ choose the section so $f_{v,s}(\eta t c)=\Omega(t)^{-1}$ with $\Omega=w^2\xi$, and take zero elsewhere on the open orbit. Extend by the induction rule: the prescribed transform under its stabilizer is precisely $\Omega^{-1}$, since the conjugate torus eigenvalues have equal local absolute-value product for a field place and the normalized absolute ratio on the two embedded diagonal entries has norm one also in a split quadratic algebra. The compact support on $T_v\backslash\mathrm{GL}_2(\mathbf Q_v)$ permits extension by zero beyond the orbit. The local unfolded integral is the volume of $T_v\backslash T_v C_v$, independently of $\delta,s$. Divide by this nonzero volume. This is an analytic normalization, not a claim about its individual integral group-ring realization. At all remaining places use the usual unramified sections. Local multiplicity one for toric models and the unfolding give the product.
+
+For completeness the nonsplit infinity integral can be done in the genuine least $\mathrm{SU}(2)$-type of this induction. Choose the torus orientation so that $r(\theta)=\left(\begin{smallmatrix}\cos\theta&\sin\theta\\-\sin\theta&\cos\theta\end{smallmatrix}\right)$ has toric character $e^{2i\theta}$, with open representative of bottom row $(1,i)$ up to scalar. In the normalization where the inducing angular characters on the diagonal are $e^{-i\arg a},e^{i\arg d}$, a section with right rotation weight $-2$ is proportional to
+$$
+ f_s(g)=\left(\frac{\det g}{|\det g|}\right)^{-1}
+      |\det g|^{1+2s}
+      \frac{(c-id)^2}{(|c|^2+|d|^2)^{2+2s}},\qquad
+ (c,d)=\text{bottom row of }g .
+$$
+The transformation under the upper triangular group follows by substitution; on $\mathrm{SU}(2)$ the numerator is quadratic, giving its three-dimensional type. Normalize $f_s(\eta)=1$. On $h_u=\operatorname{diag}(e^{u/2},e^{-u/2})$ we get $f_s(\eta h_u)=\cosh^2(u/2)/\cosh^{2+2s}(u)$. The holomorphic weight-two toric matrix coefficient normalized at the identity is $\cosh^{-2}(u/2)$ and vanishes on the negative determinant component. This follows from the discrete-series disk model or from the lowering-operator calculation in Keaton–Pitale Section 5.1. The phases on the right rotations cancel. Radial Haar measure is a constant times $\sinh(u)\,du$, so the remaining integral is proportional to $(1+2s)^{-1}$, nonzero at the center. Exchanging the two complex conventions conjugates the calculation. This proves (1), initially in a convergence half-plane and then by continuation.
+
+At $s=0$ the numerator is the original central value with its stated Euler factors. The denominator is the critical value at $2$ of the fixed weight-three CM form $\theta(\Psi^2\xi)$ twisted by $\delta$, with the same removals. Both have a modular-symbol realization. The finite correction is essential to the nonzero toric factor, and modifies a single inducing character. The formula alone gives neither an integral Gersten comparison nor a proof of nonvanishing of the original modular symbol's second augmentation coefficient.
