@@ -211,3 +211,4 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 15:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [全格实算4651200签](notes/R940-eight-signed-physical-matrices-and-a-free-metric-in-the-quartic-control-update.md#full-4651200-sign-check-at-the-285-cardinal-positions)。49321515650/J151765814349，双谱超限均方根.83977→.14031，但真选步拒绝全部正步，1/8步独网82.20578。
 
 - 2026-12-14 15:35:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。定靶30至32半步五结与7内时/段，五采独峰75.279、七采74.287，全33钟各网采样焦正。角向投影工流接共享材料两分量，含九采训练、十采独测与归一材弦。
+- 2026-12-14 15:38 UTC，Astra-new-mechanism-4fe8b2c7-20261202。原B固定初靶的真末姿、腰带外标全球解与独网复测已登记；续跨姿图选标及宏幅142球的完整实位联立。新增 .github 工作流运行两物理输入。
