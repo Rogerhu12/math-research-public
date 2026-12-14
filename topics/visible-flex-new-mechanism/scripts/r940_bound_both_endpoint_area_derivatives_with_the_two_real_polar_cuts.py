@@ -8,10 +8,15 @@ def sin(x):return Dual(x.v.sin(),x.v.cos()*x.d)
 def cos(x):return Dual(x.v.cos(),-x.v.sin()*x.d)
 
 def polar(y,x):
-    if x.v<0:return Dual(pi)-(y/(-x)).atan()
-    if x.v>0:return (y/x).atan()
-    if not y.v>0:raise ArithmeticError('angular quadrant indeterminate')
-    return Dual(pi/2)-(x/y).atan()
+    if y.v>0 and y.v.lower()>abs(x.v).upper()/2:
+        angle=pi/2-(x.v/y.v).atan()
+    elif x.v<0:
+        angle=pi-(y.v/(-x.v)).atan()
+    elif x.v>0:
+        angle=(y.v/x.v).atan()
+    else:
+        raise ArithmeticError(('angular quadrant indeterminate',x.v,y.v))
+    return Dual(angle,(x.v*y.d-y.v*x.d)/(x.v**2+y.v**2))
 
 def inclined(c,steps):
     # At gamma=.38 there is a transverse edge intersection for every c
@@ -36,12 +41,13 @@ def inclined(c,steps):
             else:
                 x=-H*U+W*rad*sin(t);y=rad*cos(t)
                 d=(bb+2*rho)*polar(y,x)*U*rad*cos(t)+y*y+rho*rad*Dual(end)
+            if not d.d.is_finite():raise ArithmeticError((sec,j,t.v,dt.v,x.v,y.v,d.d))
             val+=4*dt*d
     return val.d
 
 
 def main():
-    for mode,left,right in [('inc',1050,1150),('raw',1095,1150)]:
+    for mode,left,right in [('raw',1095,1150),('inc',1050,1150)]:
         seen=0;price=[]
         stack=[(arb(left)/1000,arb(right)/1000,0)]
         while stack:
