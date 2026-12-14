@@ -319,3 +319,5 @@
 - 2026-12-14 06:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 C。加 .github/workflows/eleventh-affine-sphere-true-tube.yml，以整数 Taylor 包围新第11组实际仿射闭球的整时双侧真管、两标和相反姿严格同度量。
 
 - 2026-12-14 06:16:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 新钉五姿16层输入，同原142的0、55、71三真物比较并作标架运输，检查由真实位置求导的恢复。
+
+- 2026-12-14 06:16:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 恢复配对区间计算。49224995938 的常片应力不足证 Q=360，改局部仿射应力与二阶真矩。

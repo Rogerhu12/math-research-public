@@ -58,15 +58,6 @@ def initialize(af):
 # The factor multiplying the final Taylor power can depend on angle.
 # Enclose each whole power integral by splitting its scalar coefficient
 # into midpoint and radius before using odd cancellation.
-def mean(p,power=0):
- a=zero;r=zero
- for i,t in enumerate(p.coeffs(),power):
-  if i%2==0:a+=t.mid()/(i+1)
-  r+=t.rad()/(i+1)
- return a+r*unit
-
-def radial(v):return sum(mean(p) for p in v)/len(v)
-
 def gradients(F,k):
  # Both material coordinate factors are constant on this whole cell.
  # Undo the regular division by 1-v that the source makes on its final span.
@@ -93,46 +84,72 @@ def tractions(which,j,k):
   out.append(((g+h)/2,(h-g)/2,d+b*(e-d),(e-d)/4))
  return out
 
+basis=[(0,0),(1,0),(0,1)]
+pairs=[(0,0),(1,0),(0,1),(2,0),(1,1),(0,2)]
+def add(i,j):return basis[i][0]+basis[j][0],basis[i][1]+basis[j][1]
+
+def moments(polys):
+ # All products of degree at most two in u=2s-1 and x.
+ n=len(polys)-1
+ result=[zero]*6
+ for i,p in enumerate(polys):
+  a=b=d=e=f=g=zero
+  for j,t in enumerate(p.coeffs()):
+   c0=t.mid();r0=t.rad()
+   if j%2:a0=zero;a1=c0/(j+2);a2=zero
+   else:a0=c0/(j+1);a1=zero;a2=c0/(j+3)
+   a+=a0;b+=a1;d+=a2
+   e+=r0/(j+1);f+=r0/(j+2);g+=r0/(j+3)
+  w=(a+e*unit)/(n+1);z=(b+f*unit)/(n+1);t=(d+g*unit)/(n+1)
+  r=A(2*i-n)/(n+2)
+  p2=one-A(4*(i+1)*(n+1-i))/((n+2)*(n+3))
+  v=[w,r*w,z,p2*w,r*z,t]
+  result=[u+v for u,v in zip(result,v)]
+ return dict(zip(pairs,result))
+
 def moment(F,which,j,k):
  U,V=gradients(F,k)
- gram=[radial(c.dots(P,Q)) for P,Q in ((U,U),(U,V),(V,V))]
+ gg=[moments(c.dots(P,Q)) for P,Q in ((U,U),(U,V),(V,V))]
+ gram={i:[t[i] for t in gg] for i in pairs}
  tr=tractions(which,j,k)
  pp=sum(a*a+b*b/3+d*d+e*e/3 for a,b,d,e in tr)
- ux=[]
- for row in (U,V):
-  p=q=zero
-  for z,(g,h,d,e) in zip(row,tr):
-   n=len(z)
-   for i,f in enumerate(z):
-    a=mean(f)/n
-    p+=a*(g+h*(A(2*i+1-n)/(n+1)))
-    q+=a*d+mean(f,1)*(e/n)
-  ux.extend((p,q))
- return gram,[2*ux[0],2*(ux[1]+ux[2]),2*ux[3]],pp
+ ux=[[zero]*4 for _ in basis]
+ for ir,row in enumerate((U,V)):
+  for z,(a,b,d,e) in zip(row,tr):
+   val=moments(z)
+   for r,key in enumerate(basis):
+    ux[r][2*ir]+=a*val[key]+b*val[add(r,1)]
+    ux[r][2*ir+1]+=d*val[key]+e*val[add(r,2)]
+ return gram,[v for y in ux for v in [2*y[0],2*(y[1]+y[2]),2*y[3]]],pp
 
 def quadratic(g):
- a,b,c=g
- return [[4*a,4*b,zero],[4*b,4*(a+c),4*b],[zero,4*b,4*c]]
+ def block(y):
+  a,b,c=y
+  return [[4*a,4*b,zero],[4*b,4*(a+c),4*b],[zero,4*b,4*c]]
+ forms={k:block(y) for k,y in g.items()}
+ return [[forms[add(i//3,j//3)][i%3][j%3] for j in range(9)] for i in range(9)]
 
 def residual(cost,H,b,x,P):
- # Mean Frobenius square of the residual.
- rr=P+sum(x[i]*(sum(H[i][j]*x[j] for j in range(3))-2*b[i]) for i in range(3))
+ rr=P+sum(x[i]*(sum(H[i][j]*x[j] for j in range(9))-2*b[i]) for i in range(9))
  return (abs(rr).upper()*cost).sqrt()
 
 def price(F,G,j,k):
  a,b,p=moment(F,0,j,k);d,e,q=moment(G,1,j,k)
  H=quadratic(a);K=quadratic(d)
- E=[(x-y)*z for x,y,z in zip(a,d,[1000000,2000000,1000000])]
- # A constant stress on this cell. The solve only chooses a value.
- R=Matrix([[H[i][l]+K[i][l]+(A(1+(i==1))/5000 if i==l else zero) for l in range(3)] for i in range(3)])
+ E=[(x-y)*z for key in basis for x,y,z in zip(a[key],d[key],[1000000,2000000,1000000])]
+ # A symmetric stress affine in both centered variables with no product term.
+ R=Matrix([[H[i][l]+K[i][l]+(A(1+(i%3==1))/(5000*(1 if i<3 else 3))
+        if i==l else zero) for l in range(9)] for i in range(9)])
  z=R.solve(Matrix([[x+y+t/5000] for x,y,t in zip(b,e,E)]))
- x=[z[i,0].mid() for i in range(3)]
- # The actual first tensor dominates .999894 times the middle.
- cost=(a[0]+a[2])/A('.999894')
+ x=[z[i,0].mid() for i in range(9)]
+ trace={key:(v[0]+v[2])/A('.999894') for key,v in a.items()}
+ cost=trace[0,0]
  net=residual(cost,H,b,x,p)+residual(cost,K,e,x,q)
  work=sum(u*v for u,v in zip(x,E))
- # Nuclear norm is at most sqrt(2) times the Frobenius norm.
- mass=cost*(2*(x[0]**2+2*x[1]**2+x[2]**2)).sqrt()
+ # Weighted Cauchy with weight tr(G0)/.999894.
+ sq=sum(trace[add(i,j)]*x[3*i+d]*x[3*j+d]*(1+(d==1))
+       for i in range(3) for j in range(3) for d in range(3))
+ mass=(2*cost*abs(sq).upper()).sqrt()
  return work,net,mass
 
 def panel(j):
