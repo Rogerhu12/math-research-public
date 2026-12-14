@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [双镜积分高度检验](results/R940-an-integrated-mirror-height-test-before-solving-the-positive-cap.md)。整角 Codazzi 积分和两镜同高给出肩前必要式。H≤5、短倾角 1.40 至 1.60、P′=.46 至 .49 的指定盒虽过长轴检验，仍不容单号混合项正帽。
 - [整球法速与单角原函数](results/R940-the-normal-speed-and-one-angular-primitive-determine-the-entire-rotational-metric-error-on-a-closed-sphere.md)。从 ρ,z 实物径高直接恢复全材坐标，两标量等价于整张量的精确谱窗，无曲率号限制。离腰双镜高径差共同计入材幅。
 - [整正帽的混合曲率与镜序](results/R940-a-one-sign-mixed-curvature-forces-the-mirror-order-on-the-entire-positive-cap.md)。短至长混合项单号使整扇严格正、短镜子午曲率全程大于长镜且极点严格不等。已证扩短轴整腰经正领满足此符号，排除指定极盘和七式所定镜弧的整帽精确延拓。
 - [真双反弯桥全时厚闭球](results/R940-an-inverse-geodesic-gives-two-moving-metric-bridges-on-the-complete-thick-two-turn-sphere.md)。反设横测地角和弯率，过两段各.646弧度的真桥、镜桥与整腰共g，D初<9.562、整时管>.99、材>3.156，旧交口所有初路>7.4，§6 壁至桥初路<1.254末弦>1.330，余四盘必须改初物。

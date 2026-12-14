@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：bf6968f06f8ffd193cd0404c4340bd1dc24939e2。
+最近已读公开根与本题 README 的提交：c6b3b126d119227c7e7141fddfde9166a582d8ea。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -47,6 +47,8 @@
 [一 ppm 近测地从横弧恢复平行架](results/R940-a-parallel-frame-price-for-a-one-ppm-image-of-a-shortest-route-with-only-a-transverse-anchor.md)。不需竖向硬宽或目标测地。短段平展切向均方根偏<.00265，端处横弧各 .05R 即可定竖向，2.5R 与 4R 两腿共付 .112R。R=.99、W=1.65 的新初横长至少需改出 6.450。
 
 ## D cap　Bour 环面的共同度量
+
+[双镜积分高度检验](results/R940-an-integrated-mirror-height-test-before-solving-the-positive-cap.md)。整角 Codazzi 积分和两镜同高给出肩前必要式。H≤5、短倾角 1.40 至 1.60、P′=.46 至 .49 的指定盒虽过长轴检验，仍不容单号混合项正帽。 [全腰增曲率试算](notes/R940-increasing-negative-curvature-across-a-whole-waist-before-the-cap-test.md) 短倾约1.45，落入排除盒；改混合项符号和正帽输入。
 
 [锚定密度环面](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#a-certified-27438192-error-on-the-complete-marked-density-world)对同一固定共形靶有 .32474994010<E≤2743/8192=.3348388671875；直接形父真下界>.33484460257。435段全管≥.258575411，初径≤2.58575411，双签>.30869280987/.57707921473D₀、去标>.19078187773世界长度（>.07378191027D₀）。靶满足r²|K|<.999964711、全正曲率积分>17.79542737。
 
