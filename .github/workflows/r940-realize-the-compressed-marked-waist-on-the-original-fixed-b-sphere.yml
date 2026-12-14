@@ -1,0 +1,31 @@
+name: Realize the compressed space waist of the original fixed B sphere
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_realize_a_torsion_modulated_space_waist_on_the_original_B.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  waist:
+    runs-on: ubuntu-latest
+    timeout-minutes: 22
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - name: Integrate the Frenet frames and close both mirror ends
+        run: |
+          set -euo pipefail
+          python -m pip -q install numpy scipy numba python-flint
+          src=topics/visible-flex-new-mechanism/scripts/r940_realize_a_torsion_modulated_space_waist_on_the_original_B.py
+          gh api -H 'Accept: application/vnd.github.raw+json' "repos/${GITHUB_REPOSITORY}/contents/${src}?ref=${GITHUB_SHA}" > waist.py
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16711204197/zip" > native.zip
+          python -u waist.py native.zip
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: torsion-modulated-B-waist-samples
+          path: space-waist-samples.json
+          if-no-files-found: warn
