@@ -249,3 +249,5 @@
 
 - 2026-12-14 05:16:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [全姿同角线元的C²连续投影](results/R940-exact-common-angular-speed-by-a-C2-retraction-on-the-entire-sphere-movie.md)。指定平腰三镜闭球的共同角线元可直接归一，两极保二喷。有限归一场稠密，角切向非竖时有限时空角度场也稠密。 续中姿靶的余两分量。
 - 2026-12-14 05:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 C。改 .github/workflows/physical-parallels-on-the-three-mirror-sphere.yml，联解七阶正因子配对和共用轴腰弯率、第三高喷与双帽。
+
+- 2026-12-14 05:19:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/unit-tangent-of-all-parallels.yml 改为全时半转与换轴，释放角相。三镜时姿峰在中间仍大，单竖弦亦超，续共享角速。
