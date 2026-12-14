@@ -317,7 +317,7 @@ def addsteps(D,grid,plan,base,repairs,parent,steps,times):
            F+=P;Z+=P
         yield clock,F,Z
 
-from scipy.interpolate import BSpline
+from scipy.interpolate import BSpline,CubicSpline
 from scipy.integrate import cumulative_simpson
 L=1.534398
 

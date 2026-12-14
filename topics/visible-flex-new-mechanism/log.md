@@ -107,3 +107,4 @@
 - 2026-12-14 21:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_certify_the_new_positive_turn_and_two_exact_axis_coordinates_on_all_quartic_clocks.py)。修正原生arb_poly与整数的除法为有向数逆乘，全部真弧重验。
 
 - 2026-12-14 21:29:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 固定修正后真实中姿H1，20步样条场以双五次角点二喷整数化，由真位置重检全部时空格、几何与初标。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
+- 2026-12-14 21:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_a_static_solve_on_the_complete_caps_preserving_the_positive_arc_and_its_true_transverse_derivative.py)。补齐横向二导的三次插值导入，恢复六个全盘实位求解。
