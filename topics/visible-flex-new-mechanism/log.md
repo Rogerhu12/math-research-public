@@ -485,3 +485,4 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 12:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [全285物理族区间证](scripts/r940_verify_the_true_quartic_285_displacements_with_both_geometric_signs_on_each_angular_pair.py)。续检其余四分9792配对格，联合验逐向Gram与二型两号。
 
 - 2026-12-14 12:23:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。用双基独立材坐标原函数重解110四接触，各角对按时段独立围两条真曲线的参数。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+- 2026-12-14 12:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [七组同时真改](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md)。原物64、65角58径所在区已降至75.75，全闭球76.5仅余111、112角76径两格；全时全域77无余。
