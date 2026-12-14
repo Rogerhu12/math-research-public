@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：12aeb435e81dc58454169afabc8908bd01652493
+最近读过的提交：6631578f1bceb39baeceefae9d07f57d072ed8b1
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -54,10 +54,6 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 
 ## 新增数学结论
 
-### R4212：One fixed degree-twelve rational function with disjoint Gaussian zeros and poles gives the actual minus-thirty-nine ordinary first moment
-
-完整 E−39 普通一导成为同一真测度上的固定十二次有理函数单位环对数；24个分离零极及每个例外球的逐因子删除均保留。[完整证明](results/R4212-one-fixed-degree-twelve-rational-function-with-disjoint-gaussian-zeros-and-poles-gives-the-actual-minus-thirty-nine-ordinary-first-moment.md)。
-
 ### R4216：All twenty-four Gaussian Cartan returns on the actual ordinary measure and the exact cancellation of their logarithmic translation terms
 
 完整24条实际 Cartan 返回保留解析余项，所有对数平移质量仍严格相消；原整体齐次余量的非零尚待证明。[完整证明](results/R4216-all-twenty-four-gaussian-cartan-returns-on-the-actual-ordinary-measure-and-the-exact-cancellation-of-their-logarithmic-translation-terms.md)。
@@ -81,3 +77,7 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 ### R4035：Two canonical arithmetic jets of the fixed elliptic parameter give the third Witt digit of the original central moment
 
 同一固定微分和真实 CM Frobenius 的两次算术射流精确给原中央数位；保留全除点外边界并证明允许初参数下的不变性，尚非普通晶体张量。[完整证明](results/R4035-two-canonical-arithmetic-jets-of-the-fixed-elliptic-parameter-give-the-third-witt-digit-of-the-original-central-moment.md)。
+
+### R4039：One fixed algebraic unit and its Kummer Frobenius matrix carry the original ordinary central digit in a single Witt coordinate
+
+一个固定旧代数单位的第 p 个 big-Witt 分量精确给原中央数位，真实 Kummer Frobenius 有理矩阵读取其下一位；O 纤维仍为零且保留移动 p 射流。[完整证明](results/R4039-one-fixed-algebraic-unit-and-its-kummer-frobenius-matrix-carry-the-original-ordinary-central-digit-in-a-single-witt-coordinate.md)。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4039（One fixed algebraic unit and its Kummer Frobenius matrix carry the original ordinary central digit in a single Witt coordinate）**。一个固定旧代数单位的第 p 个 big-Witt 分量精确给原中央数位，真实 Kummer Frobenius 有理矩阵读取其下一位；O 纤维仍为零且保留移动 p 射流。[完整证明](results/R4039-one-fixed-algebraic-unit-and-its-kummer-frobenius-matrix-carry-the-original-ordinary-central-digit-in-a-single-witt-coordinate.md)。
+
 - **R4035（Two canonical arithmetic jets of the fixed elliptic parameter give the third Witt digit of the original central moment）**。同一固定微分和真实 CM Frobenius 的两次算术射流精确给原中央数位；保留全除点外边界并证明允许初参数下的不变性，尚非普通晶体张量。[完整证明](results/R4035-two-canonical-arithmetic-jets-of-the-fixed-elliptic-parameter-give-the-third-witt-digit-of-the-original-central-moment.md)。
 
 - **R4031（The exact minimum algebraic differential order of the full first tame quotient for the original rational source）**。原固定 G 及真实单位删除源的完整 tame 商，最小代数微分方程阶均为 φ(p−1)/2，不能由一致有界阶连接承载整列。[完整证明](results/R4031-the-exact-minimum-algebraic-differential-order-of-the-full-first-tame-quotient-for-the-original-rational-source.md)。
