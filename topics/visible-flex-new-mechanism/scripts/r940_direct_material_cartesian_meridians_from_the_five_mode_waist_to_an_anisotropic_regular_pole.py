@@ -704,78 +704,6 @@ def segment(Y,t):
     X,B,U,V=Y
     a,b=value(t)
     return (1.-t)*X+t*B+a*U+b*V
-def opening(cfg):
-    def source(path,sha):
-        file=Path(path)
-        assert hashlib.sha256(file.read_bytes()).hexdigest()==sha
-        return np.load(file,allow_pickle=False)
-    old,aux=[source(x["input"],x["sha"]) for x in cfg["sources"]]
-    def grid(w):return dict(angular=w["angular"],knots=sorted(set(cfg["knots"]+w["add"])))
-    history=[(grid(w),aux["level"+str(j)]) for j,w in enumerate(cfg["corrections"])]
-    mesh=sorted(set(history[-1][0]["knots"]+grid(cfg["extra"])["knots"]))
-    design=grid(cfg["grid"])
-    sites=sorted(set(mesh+design["knots"]))
-    obj=Sheet(cfg,old,design,dict(sites=sites,off=cfg["offsets"],az=cfg["angular"]),history,False)
-    obj.N.tail=obj.N.basis=obj.N.seam=None
-    test=Dual(obj,design,False)
-    test.design=design
-    test.whole=whole_penalty(test,cfg["whole"])
-    test.failed=np.zeros(0,dtype=int)
-    poses=dict(zip(cfg["ids"],obj.base))
-    obj.ids=[0]
-    bases=[obj.basis(g,False)[0] for g in (history[1][0],history[2][0],grid(cfg["extra"]))]
-    delta=lambda i,z:one_apply(bases[i],z,test.shape)
-    cfg["mesh"]=mesh
-    def repair(n):
-        i=[32,41].index(n)
-        X=np.array(mesh)[cfg["bumps"][0]["knots"]]
-        B=BSpline.basis_element(X,extrapolate=False)
-        m=[4,12][i];u=np.pi/480
-        C=BSpline.basis_element(u*(m+np.arange(-2,3)),extrapolate=False)
-        N=obj.N;L=N.L
-        v=np.array(cfg["directions"][i])*cfg["bumps"][0]["amp"][i]
-        R=[]
-        for a,b in N.pairs:
-            W=np.outer(np.nan_to_num(B(N.v,nu=a)),np.nan_to_num(C(N.phi,nu=b)))
-            R.append(v[:,None,None]*W/(L**a*(N.radial*N.C)**b))
-        return np.array(R)
-    def pieces():
-        edge=0
-        for j,row in sorted(enumerate(cfg["pairs"]),key=lambda e:e[1][0])[:1]:
-            X,Y=[poses[t] for t in row]
-            p=cfg["original"].index(row)
-            port=source("port-%d.npz"%p,cfg["arcfiles"][p])
-            P,Q=[delta(0,z) for z in np.split(port["x"],2)]
-            quarters=source("quarters-%d.npz"%j,cfg["subfiles"][j])["x"]
-            if j:shorts=source("short-%d.npz"%j,cfg["shortfiles"][j])["x"]
-            start=X
-            for part in range(4):
-                t=(part+1)/4.
-                end=Y if part==3 else segment([X,Y,P,Q],t)+delta(1,quarters[part+1])
-                if j:
-                    u,v=[delta(1,z) for z in shorts[part][1:]]
-                    yield edge,[start,end,u,v]
-                    edge+=1
-                else:
-                    block=source("link-%d.npz"%part,cfg["linkfiles"][part])
-                    tau,x=block["t"],block["x"]
-                    A0=start+delta(2,x[0])
-                    for t,z in zip(tau[1:],x[1:]):
-                        A1=(1.-t)*start+t*end+delta(2,z)
-                        if edge+1 in (32,41):A1+=repair(edge+1)
-                        yield edge,[A0,A1]
-                        A0=A1
-                        edge+=1
-                start=end
-        assert edge==43
-    XC=Dual(obj,design,False,True)
-    XC.design=design
-    XC.whole=whole_penalty(XC,cfg["whole"])
-    XC.failed=np.zeros(0,dtype=int)
-    return test,pieces,XC
-
-def curve(C,t):
-    return (1.-t)*C[0]+t*C[1] if len(C)==2 else segment(C,t)
 def locations(D,F,k,cfg):
     v,w=D.shape
     cost=normop(err(*whiten(F,D.mult))-D.goal)
@@ -809,61 +737,6 @@ def measure(M,Y,first):
     v[4]=float(np.sqrt(np.mean(E*E)))
     return v+[d['radius'][0] if first else 0.,.6*d['radius'][0]-d['gap'] if first else -100.]
 
-def solve(M,Y,first,cfg,stage,index):
-    mu,steps,frac,guard=cfg["iterations"][stage]
-    I,J=locations(M,Y,stage,cfg)
-    D,P=sampled(M,[Y],I,J)
-    H,B,e,W,k,w=D.normal(0 if first else 1,P[0])
-    e-=M.goal[:,I,J]
-    H+=8.*(W.T@W)
-    H+=sp.diags(np.r_[np.zeros(D.n-3),np.ones(3)*1.e8])
-    W=W*3.;k=k*3.;w=w*3.
-    H=H+mu*D.reg+sp.eye(D.n,format="csr")*2.e-16
-    F=factor(H)
-    def adj(E):return sum(P.T@a.ravel() for P,a in zip(B,E))
-    g=w*guard
-    WT=W.T.tocsr()
-    right=-adj(e)
-    d=F(right-WT@np.maximum(0.,k-g))
-    def delta(d):return e+np.array([(Q@d).reshape(D.shape) for Q in B])
-    z=delta(d);u=k+W@d
-    start=float(normop(e).max())
-    tol=max(2.1e-6,frac*start)
-    for _ in range(steps):
-        p=project(z,tol)
-        q=np.minimum(u,g)
-        d=F(right+adj(2*p-z)+WT@(2*q-u-k))
-        z+=1.6*(delta(d)-p)
-        u+=1.6*(W@d+k-q)
-    A0,B0=whiten(D.apply(d),D.mult)
-    dd=F(-adj(quad(A0,B0)))
-    base=measure(M,Y,first)
-    def cost(v):
-        a,f,h,r,z,d,g=v
-        if a>max(base[0]*1.006,8.21e-5) or f>max(base[1],.99983) or h>max(-.0031,base[2]) or r>max(-.0052,base[3]) or d>max(1.49329,base[5]) or g>max(-.000092,base[6]):return np.inf
-        return .93*a+.07*z+.00192*max(0.,f-.99862)
-    best=cost(base)
-    win=np.zeros(M.n);options=[0.,0.];summary=base
-    for amount in [1.,.64,.39,.21,.107,.052,.021,.007,.0021]:
-        for lift in [1.,0.]:
-            x=amount*(d+lift*amount*dd)
-            x[-3:]=0.
-            t=measure(M,Y+M.apply(x),first)
-            if cost(t)<best:win=x;options=[amount,lift];best=cost(t);summary=t
-        if best<.88*cost(base) or options[0] and amount<.4:break
-    log("NODE",stage=stage,idx=index,old=base,new=summary,chosen=options,seconds=time.monotonic()-started,memory=memory())
-    return win
-
-
-def moving(M,pieces,x):
-    prior=None
-    for j,(A,B) in pieces():
-        if prior is not None:assert float(np.max(np.abs(prior-A)))<1.e-7
-        prior=B
-        P=A+M.apply(x[2*j]);U=.5*(A+B)+M.apply(x[2*j+1]);Q=B+M.apply(x[2*j+2])
-        yield 2*j,P,U
-        yield 2*j+1,U,Q
-
 def peak_on_arc(M,X,Y):
     a,b=X;c,d=Y
     P=err(a,b);Q=err(c,d)
@@ -881,54 +754,106 @@ def peak_on_arc(M,X,Y):
         best=max(best,float(normop(A).max()),float(normop(B).max()))
     return best
 
-def inspect(M,pieces,x,step):
-    assert not x[-1].any() and not x[:,-3:].any()
-    trials=[]
-    for i,X,Y in moving(M,pieces,x):
-        key=peak_on_arc(M,whiten(X,M.mult),whiten(Y,M.mult))
-        samples=[M.price(1,(1.-t)*X+t*Y) for t in M.N.cfg['audit_times']]
-        focus=max(s["focus"] for s in samples)
-        peak=max(s["peak"] for s in samples)
-        trials.append([key,focus,peak])
-        if i==0:log("OBSERVE",stage=step,gap=samples[0]["gap"],radius=samples[0]["radius"])
-    a=max(range(len(trials)),key=lambda i:trials[i][0])
-    b=max(range(len(trials)),key=lambda i:trials[i][1])
-    c=max(range(len(trials)),key=lambda i:trials[i][2])
-    log("TRUE_FIXED",stage=step,worst=a,control=trials[a][0],at=b,focus=trials[b][1],pose=c,peak=trials[c][2],
-        largest=sorted([(z[0],i) for i,z in enumerate(trials)],reverse=True)[:8],memory=memory(),seconds=time.monotonic()-started)
-    return trials
 
-def chain(M,pieces,x,dx,step,levels):
-    n=len(levels)
-    assert levels[0]==0.
-    dp=np.zeros(n);cap=np.zeros(n)
-    choices=[]
-    for i,X,Y in moving(M,pieces,x):
-        A=whiten(X,M.mult);B=whiten(Y,M.mult)
-        U=whiten(M.apply(dx[i]),M.mult);V=whiten(M.apply(dx[i+1]),M.mult)
-        def vary(Z,Q,a):return tuple(t+a*r for t,r in zip(Z,Q))
-        scores=np.array([[peak_on_arc(M,vary(A,U,a),vary(B,V,b)) for b in levels] for a in levels])
-        e=dp[:,None]+(scores/.0001)**69
-        j=e.argmin(axis=0);choices.append(j)
-        cap=np.maximum(cap[j],scores[j,np.arange(n)])
-        dp=e.min(axis=0)
-    state=int(dp.argmin());hi=float(cap[state])
-    path=[state]
-    for j in reversed(choices):path.append(j[path[-1]])
-    alpha=np.array(levels)[np.array(path[::-1])]
-    log("WIN",stage=step,peak=hi,used=np.bincount(path,minlength=n).tolist(),seconds=time.monotonic()-started)
-    return x+alpha[:,None]*dx
+def proposal(M,Y,goal,cfg,stage):
+    I,J=locations(M,Y,stage,cfg)
+    D,P=sampled(M,[Y],I,J)
+    H,B,e,W,k,w=D.normal(1,P[0])
+    mu=cfg['walk_mu'][min(stage,len(cfg['walk_mu'])-1)]
+    H=H+8.*(W.T@W)+mu*D.reg+sp.eye(D.n,format='csr')*2.e-15
+    W=W*3.;k=k*3.;w=w*3.
+    inverse=factor(H)
+    mark=D.mark.toarray().ravel()
+    response=inverse(mark)
+    strength=float(mark@response)
+    assert strength>1.e-12
+    response/=strength
+    gap=float(Y[0,0,0,0]-Y[0,1,0,-1])
+    desired=goal-gap
+    def constrained(rhs,target):
+        d=inverse(rhs)
+        return d+response*(target-float(mark@d))
+    def adj(E):return sum(Q.T@a.ravel() for Q,a in zip(B,E))
+    def delta(d):return e+np.array([(Q@d).reshape(D.shape) for Q in B])
+    WT=W.T.tocsr();guard=w*cfg['walk_guard']
+    right=-adj(e)
+    d=constrained(right-WT@np.maximum(0.,k-guard),desired)
+    z=delta(d);u=k+W@d
+    for it in range(cfg['walk_iterations']):
+        p=project(z,cfg['walk_tolerance']*.80)
+        q=np.minimum(u,guard)
+        d=constrained(right+adj(2*p-z)+WT@(2*q-u-k),desired)
+        z+=1.65*(delta(d)-p);u+=1.65*(W@d+k-q)
+    U,V=whiten(D.apply(d),D.mult)
+    dd=constrained(-adj(quad(U,V)),0.)
+    assert abs(float(mark@d)-desired)<1.e-9 and abs(float(mark@dd))<1.e-9
+    log('WALK_LINEAR',goal=goal,gap=gap,peak=float(normop(delta(d)).max()),quadratic=float(normop(quad(U,V)).max()),
+        predicted_gap=float(mark@d),mu=mu,seconds=time.monotonic()-started,memory=memory())
+    return d,dd
+
+def assess(M,Y):
+    d=M.price(1,Y)
+    d['gap']=float(Y[0,0,0,0]-Y[0,1,0,-1])
+    d['peak']=float(normop(err(*whiten(Y,M.mult))).max())
+    return d
+def objective(d,goal,cfg):
+    if d['focus'][0]>cfg['walk_ceiling'] or d['height'][0]>-.015 or d['cylinder'][0]>-.03:return np.inf
+    return d['peak']+cfg['walk_price']*abs(d['gap']-goal)+.002*max(0.,d['focus'][0]-.9970)
+
 def main():
     global started
     started=time.monotonic()
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
-    M,pieces,XC=opening(cfg)
-    p=Path(cfg['corrected']['input'])
-    assert hashlib.sha256(p.read_bytes()).hexdigest()==cfg['corrected']['sha']
-    x=np.load(p,allow_pickle=False)['x']
-    assert x.shape==(87,M.n)
+    sources=[]
+    for entry in cfg['sources']:
+        p=Path(entry['input'])
+        assert hashlib.sha256(p.read_bytes()).hexdigest()==entry['sha']
+        sources.append(np.load(p,allow_pickle=False))
+    parent,aux=sources
+    history=[(dict(knots=sorted(set(cfg['knots']+w['add'])),angular=w['angular']),aux['level%d'%j]) for j,w in enumerate(cfg['corrections'])]
+    grid=dict(knots=sorted(set(cfg['knots']+cfg['walk_grid']['add'])),angular=cfg['walk_grid']['angular'])
+    sites=sorted(set(grid['knots']+sum([g['knots'] for g,_ in history],[])))
+    source=Sheet(cfg,parent,grid,dict(sites=sites,az=cfg['full'],off=cfg['check']['off']),history,False)
+    M=Dual(source,grid,False)
+    M.design=grid;M.whole=whole_penalty(M,cfg['whole']);M.failed=np.array([],dtype=int)
     M.goal=np.zeros((3,)+M.shape)
-    records=[inspect(M,pieces,np.zeros_like(x),-1),inspect(M,pieces,x,3)]
-    p=out/'curves.json';p.write_text(json.dumps(records))
-    log('SHIFTED_SAVED',sha=hashlib.sha256(p.read_bytes()).hexdigest(),seconds=time.monotonic()-started)
+    x=np.zeros(M.n);Y=M.X.copy();previous=Y.copy()
+    log('EXACT_START',measure=assess(M,Y),sites=int(np.prod(M.shape)),n=M.n,memory=memory(),seconds=time.monotonic()-started)
+    accepted=[0.];states=[x.copy()];records=[]
+    for index,goal in enumerate(cfg['walk_goals']):
+        oldx=x.copy()
+        success=False
+        for cycle in range(cfg['walk_outer']):
+            d0=assess(M,Y)
+            if abs(d0['gap']-goal)<1.e-8 and d0['peak']<cfg['walk_tolerance']:
+                success=True;break
+            d,dd=proposal(M,Y,goal,cfg,cycle)
+            cost=objective(d0,goal,cfg);choice=None
+            for a in [1.,.70,.45,.27,.15,.076,.032,.011,.003]:
+                for lift in [1.,0.]:
+                    trial=x+a*d+lift*a*a*dd
+                    F=M.X+M.apply(trial)
+                    q=assess(M,F);value=objective(q,goal,cfg)
+                    if value<cost:
+                        cost=value;choice=(trial,F,q,a,lift)
+                if choice is not None and (choice[2]['peak']<cfg['walk_tolerance'] or choice[3]>.45):break
+            if choice is None:
+                log('WALK_REJECT',index=index,cycle=cycle,goal=goal,measure=d0)
+                continue
+            x,Y,q,a,lift=choice
+            log('WALK_STEP',index=index,cycle=cycle,goal=goal,measure=q,scale=a,lift=lift,seconds=time.monotonic()-started,memory=memory())
+        result=assess(M,Y)
+        success=abs(result['gap']-goal)<1.e-8 and result['peak']<cfg['walk_tolerance']
+        chord=peak_on_arc(M,whiten(previous,M.mult),whiten(Y,M.mult))
+        field=M.apply(x)
+        record=dict(index=index,goal=goal,success=bool(success),measure=result,chord=chord,
+            displacement=float(abs(field[0]).max()),first=float(abs(field[1:3]).max()),second=float(abs(field[3:]).max()))
+        records.append(record)
+        p=out/('walk-%d.npz'%index)
+        np.savez_compressed(p,x=x,goals=np.array(accepted),states=np.array(states),record=json.dumps(record))
+        log('WALK_NODE',**record,sha=hashlib.sha256(p.read_bytes()).hexdigest(),seconds=time.monotonic()-started)
+        if not success:break
+        accepted.append(goal);states.append(x.copy());previous=Y.copy()
+    p=out/'walk.json';p.write_text(json.dumps(records))
+    log('WALK_END',records=len(records),last=float(assess(M,Y)['gap']),sha=hashlib.sha256(p.read_bytes()).hexdigest(),seconds=time.monotonic()-started)
 if __name__=='__main__':main()
