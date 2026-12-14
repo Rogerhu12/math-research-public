@@ -298,3 +298,5 @@
 - 2026-12-14 06:00:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [含焦门的逐姿静态应力全对偶](results/R940-a-static-stress-test-for-the-whole-motion-with-the-focal-constraint-in-the-dual.md)。位置、导数、双焦门和居中线性应变的凸测试严格对偶。逐时<.2852 ppm即得整时.948 ppm，另有不控二阶的必要压力。 续真压力与新中心。
 
 - 2026-12-14 06:02:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 用两姿应力消去任意比较张量，单姿四时刻静态压力 49223356736 已登记。
+
+- 2026-12-14 06:03:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 [连续族计算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 严证基准仍为142段106 ppm与五姿1 ppm。第7参考固定g、160径向段的静态细化仍误95.48 ppm，没有收敛证据。转第9低整面曲率价、较高模分离的参考，逐角模诊断完整GC残差并求真实闭球；完整宏幅真等距族仍未得。 同批续启实际双仓部分pull；已读私有新增Galois与动机名单定向转题通知，本题目标继续，公开根与本题规矩未改。
