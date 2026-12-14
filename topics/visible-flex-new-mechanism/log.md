@@ -271,3 +271,4 @@
 - B. One complete majority-area disk reaches a common strictly negative annulus on closed thick receivers. [Disk, full-time pair tests and one missing cap](results/R940-one-exact-moving-disk-covers-more-than-half-the-initial-thick-sphere-and-ends-inside-a-negative-curvature-annulus.md).
 
 - 2026-12-14 05:36:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。原142段全实物复算 49220123414 已登记。共同角线元焦达1.213，保端点的角速插值也未改善。
+- B/C. The fixed marked jets of the majority-area disk cannot be closed at the target reach and one ppm. [Additional tangent-path test](results/R940-a-short-projected-tangent-path-excludes-every-isometric-complement-of-the-majority-disk.md).

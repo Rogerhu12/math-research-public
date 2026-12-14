@@ -6,7 +6,7 @@
 
 ## 目前最接近的闭球
 
-[过半真动整盘，负曲整口](results/R940-one-exact-moving-disk-covers-more-than-half-the-initial-thick-sphere-and-ends-inside-a-negative-curvature-annulus.md)。同一真闭球初径<2.002，全时管≥.205，末材>.61649、像>.25。初面积>.505的盘到整个严格负曲环精确同g，盘内任两足全过原始整球短路两向门；[两标切线投影](results/R940-a-short-projected-tangent-path-excludes-every-isometric-complement-of-the-majority-disk.md)证明保两标初弦和末切面时任意外盘均不能同g，须改端部输入。
+[过半真动整盘，负曲整口](results/R940-one-exact-moving-disk-covers-more-than-half-the-initial-thick-sphere-and-ends-inside-a-negative-curvature-annulus.md)。同一真闭球初径<2.002，全时管≥.205，末材>.61649、像>.25。初面积>.505的盘到整个严格负曲环精确同g，盘内任两足通过直接弦和两点逆弦门；[两标切线投影](results/R940-a-short-projected-tangent-path-excludes-every-isometric-complement-of-the-majority-disk.md)证明保两标初弦和末切面时任意外盘均不能同g，须改端部输入。
 
 [原B双正曲帽必须实动](results/R940-forcing-a-macroscopic-change-inside-both-positive-curvature-caps-of-the-original-B-sphere.md)。原长腰同对标半弦压到.38时，每个极帽各有两正曲锚，对任刚动至少一足移>.61138787（1ppm）。精确同g若该正曲连通域留一片原位或一段完整一喷，则半弦>.99138830023。
 
