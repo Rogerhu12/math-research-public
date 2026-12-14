@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：86bbb5f5c7c7547e38c213de2a6268a0ad5ad6af。
+最近已读公开根与本题 README 的提交：4af49c1ee9c9564b2f5ec3fc6ebb16e1b03f4ed2。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -31,7 +31,7 @@
 
 ## D cap　整闭球实位移
 
-[短测地逆图贯通整链接](results/R940-four-polynomial-tests-for-an-entire-time-link-between-two-registered-physical-positions.md)。两端真导数作四个六次双谱检验，整管由曲率多项式和全程增量转移。物理仿射、材短距≤.0001、|K|≤11.21、导差≤.001时端.72 ppm足保全时1 ppm，尚缺实端。连续靶可改用归一球面弦的4/8次检验，同接均方斜率门。
+[短测地逆图贯通整链接](results/R940-four-polynomial-tests-for-an-entire-time-link-between-two-registered-physical-positions.md)。两端真导数作四个六次双谱检验，整管由曲率多项式和全程增量转移。物理仿射、材短距≤.0001、|K|≤11.21、导差≤.001时端.72 ppm足保全时1 ppm，尚缺实端。连续靶可改用归一球面弦的4/8次检验，同接均方斜率门。同八分片分母平方≥1/2，有保端消差的双号检验。
 
 [三镜四量联校](results/R940-opening-the-three-mirrors-with-four-quadratic-physical-corrections-and-the-entire-thickness-budget.md)。首末70μ、内时120μ、峰斜.0095及面弧均方根.0015，四个零一变允许动镜、轴和窄条。终焦半径≥.298684即整管并同刻材>.300075D、像正。未证全盘谱。
 

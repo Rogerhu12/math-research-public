@@ -197,3 +197,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 15:30:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md)：完整角平均两度量系数的C2真弦已至.099、实际.70895 ppm、细网焦比.891；.103为1.57594 ppm，正加密并修正，尚非宏幅。固定同g小弦已8.066e−12，继续修正低角频径向峰，未过5e−12门。[早前同g与自由g](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md)保留原记录；真换像仍缺，整族界见C节。
 
 - 2026-12-14 15:31:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在五姿实物四重校准后，固定全部物和材料微分，对比三镜零交项、极点各向同性下五个比较度量插值。更新角向投影工流。
+
+- 2026-12-14 15:33:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。归一材弦同八分片分母平方≥1/2，以两端方向差、目标差与物理Gram化出保端4/8次检验，极点用共同径归一。续实际验证。

@@ -168,6 +168,85 @@ by the same positive Dirichlet kernel. This keeps the same degree bounds and is 
 
 For the [Hermite representation](../scripts/r940_a_fixed_hermite_reference_for_both_material_coordinates_including_the_last_polar_span.py) the relevant polar condition is simple. In the coframe $(L_0\,dv,C_0(1-v)\,d\theta)$ with positive constants $L_0,C_0$, continuous coefficient limits $(a,0,aL_0^2/C_0^2)$ independent of angle give an isotropic continuous tensor at $v=1$. In disk coordinates $(1-v)(\cos\theta,\sin\theta)$ the limiting expression is $aL_0^2$ times the Euclidean metric. A continuous scalar center factor with vanishing traceless part there preserves the condition. For extension by reflections enforce a zero mixed entry along each regular mirror and check positivity. In exact interpolation this can be implemented by imposing the endpoint constraints on the data before the solve. Floating values close to zero are not a proof of these constraints. This observation concerns representation at the pole only. No spatial or temporal inequality on the numerical Hermite data is assumed here.
 
+## Both spectral signs on a closed octant
+
+The following version of (3) keeps the cancellations of the endpoint pullbacks before bounding any spatial coefficient. Suppose both maps preserve each closed octant. Then $n_0\cdot n_1\ge0$. Put
+$
+ \lambda=s(1-s),\qquad d^2=|n_1-n_0|^2,\qquad
+ q=1-\lambda d^2\ \ge q_*:=1-d^2/4\ \ge 1/2.
+$
+Write $D_i=dn_i$, $B=D_1-D_0$, $L=D_0+sB$ and $a=B^\top(n_1-n_0)$. Use the notation $[f]=(1-s)f_0+sf_1$. Choose any fixed $\alpha\ge0$ and set
+$
+ T(n)=A(n)+\alpha n n^\top,\qquad T_i=T(n_i),\qquad
+ H_i=D_i^\top T_iD_i.
+$
+In computing derivatives of $T$ along the link evaluate at the normalized point $n=u/\sqrt q$. The normal extension is optional. For the round comparison times $\alpha$, it gives the constant matrix $\alpha I$.
+
+Here is a test on one full time interval at each material point. Denote the physical Gram matrix by $G_s$ and factor
+$
+ G_s=[G]+\lambda P_s,\qquad
+ Z_s=B^\top\big((1-s)T_1+sT_0\big)B
+            +B^\top(T_1-T_0)L+L^\top(T_1-T_0)B.
+$
+For affine physical positions $P_s$ equals minus the Gram matrix of the physical derivative difference. More generally, for degree $m\ge2$ Bernstein controls $g_j$ of $G_s$, the degree $m-2$ controls of $P_s$ are
+$
+ \frac{m(m-1)}{(j+1)(m-j-1)}
+ \left(g_{j+1}-\frac{m-j-1}{m}g_0-\frac{j+1}{m}g_m\right),
+ \qquad 0\le j\le m-2 .
+$
+This follows by multiplication by $\lambda$. Suppose $\pm(T(n)-[T])\preceq\lambda E$ for a fixed positive semidefinite matrix $E$. Put
+$
+ U_\beta=[G]-\beta[H]+\lambda(P_s-d^2G_s+\beta Z_s).
+$
+The two sufficient tests are
+$
+ \begin{aligned}
+ U_{1-\epsilon}-(1-\epsilon)\lambda L^\top E L &\succ0,\\
+ U_{1+\epsilon}+(1+\epsilon)\lambda L^\top E L
+   +(1+\epsilon)\alpha\frac{\lambda^2}{q_*}aa^\top &\prec0.
+ \end{aligned}                                                     \tag{4}
+$
+They retain degrees four and eight on the respective physical links. To prove them expand $D_i=L+(i-s)B$. This gives $[H]-L^\top[T]L=\lambda Z_s$. Also $L^\top u=-\lambda a$ by differentiating $q$. Hence
+$
+ q(G_s-\beta\phi_s^*h)
+ = U_\beta-\beta L^\top(T(n)-[T])L
+                +\beta\alpha\frac{\lambda^2}{q}aa^\top.
+$
+The last term is positive semidefinite and bounded above by the version with $q_*$. Using opposite bounds for the two signs proves the assertion.
+
+### Bounding the interpolation remainder at the poles
+
+Use latitude $\pi v/2$, longitude $p$ in the first octant, and the unit north and east vectors $e_v,e_p$. A comparison with entries $h_{11},h_{12},h_{22}$ in the coframe above gives
+$
+ \begin{aligned}
+ R&=\frac{2L_0}{\pi} e_v,\qquad
+ S=\frac{2C_0}{\pi\,\mathrm{sinc}(\pi(1-v)/2)}e_p,\\
+ T&=h_{11}RR^\top+h_{12}(RS^\top+SR^\top)
+       +h_{22}SS^\top+\alpha nn^\top ,
+ \end{aligned}
+$
+where $\mathrm{sinc}(x)=\sin(x)/x$ with value one at zero. Thus piecewise $C^{1,1}$ data with matching first derivatives in the closed rectangle have bounded first and second partials of $T$ on the same rectangle, with the second partials interpreted almost everywhere. The pole condition above makes the value independent of $p$ there.
+
+Write $u=(r,z)$ with $r$ a planar vector, $\rho=|r|$. For nonpolar points set $b=|r_0|+|r_1|>0$, $\widehat r=r/b$, $\widehat\rho=|\widehat r|$. If $|r_i|/b\ge c>0$, the planar scalar product is nonnegative, giving $\widehat\rho\ge c/\sqrt2$ on the whole link. Such $c$ exists for a fixed pair of octant-preserving diffeomorphisms fixing the poles. Near the pole each horizontal projection in local disk coordinates has an invertible derivative and is comparable in norm to the common radial coordinate. Elsewhere compactness applies. For certification one needs bounds from the actual charts. For example if $m t\le|r_i|\le M t$ for a common positive radial parameter $t$, take $c=m/(m+M)$.
+
+Let primes mean derivatives with respect to $s$. With $w=\det(\widehat r_0,\widehat r_1)$ the needed scalar formulas are
+$
+ \widehat\rho'=\frac{\widehat r\cdot\widehat r'}{\widehat\rho},
+ \quad \widehat\rho''=\frac{w^2}{\widehat\rho^3},\quad
+ p'=\frac{w}{\widehat\rho^2},\quad
+ p''=-2p'\frac{\widehat\rho'}{\widehat\rho},
+$
+$
+ v'=\frac{2b}{\pi q}(\widehat\rho z'-z\widehat\rho'),
+ \qquad
+ v''=-\frac{2b}{\pi q}z\widehat\rho''-\frac{q'}qv'.
+$
+These follow directly by differentiating the planar argument and $\operatorname{atan2}(z,\rho)$. Bound both signs of
+$
+ T_{vv}(v')^2+2T_{vp}v'p'+T_{pp}(p')^2+T_v\,v''+T_p\,p''
+$
+above by $2E$. The positive Dirichlet kernel gives the desired bound for (4). For a path along a knot line, use the second derivative of the restriction or its one-sided cell limit. For the piecewise smooth Hermite and spline data each knot is met only finitely many times unless the link follows it, since the coordinate functions are analytic in $s$ off the pole. Matching first derivatives removes any boundary term at crossings. At the pole itself the images coincide and one may take $E=0$. None of these bounds requires division by the vanishing physical radius. If a center interpolant has a jump of first derivatives across a knot, use (3) with separate interval enclosures there or subdivide the link and reapply the Dirichlet estimate between the crossing times.
+
 ## Transferring the larger integral-slope budget
 
 The preceding physical transfer also works with the [integral slope and larger pointwise motion bounds](./R940-opening-the-three-mirrors-with-four-quadratic-physical-corrections-and-the-entire-thickness-budget.md#larger-pointwise-motion-with-integral-slope-bounds) at the knots. Use (1) for a smooth material target or (3) for the normalized interpolation on a continuous target. Keep (2) with $R=.298684$. At any knot the increment from $O_i$ now has position norm below $.000101+.000142=.000243$ and differential norm below
