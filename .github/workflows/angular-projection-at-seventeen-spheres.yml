@@ -1,8 +1,8 @@
-name: Both physical time directions and all affine and cubic pieces on the joint correction
+name: Joint free common metric on every paired material cell and all real times
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_position_jets_of_the_joint_72_real_controls_with_the_full_cubic_history.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_verify_the_joint_physical_trajectory_against_one_common_metric_in_every_paired_material_cell.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -10,7 +10,11 @@ permissions:
 jobs:
   rolling_disk:
     runs-on: ubuntu-latest
-    timeout-minutes: 70
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      matrix:
+        sector: [0,1,2,3]
     env:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -43,6 +47,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_verify_frozen_material_ceilings_after_each_accumulated_physical_update.py
             /topics/visible-flex-new-mechanism/scripts/r940_refine_the_persistent_material_ceilings_including_endpoint_pulses.py
             /topics/visible-flex-new-mechanism/scripts/r940_position_jets_of_the_joint_72_real_controls_with_the_full_cubic_history.py
+            /topics/visible-flex-new-mechanism/scripts/r940_verify_the_joint_physical_trajectory_against_one_common_metric_in_every_paired_material_cell.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -206,6 +211,12 @@ jobs:
       - name: Enclose both halves on the selected material cells with a common tensor
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_position_jets_of_the_joint_72_real_controls_with_the_full_cubic_history.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_verify_the_joint_physical_trajectory_against_one_common_metric_in_every_paired_material_cell.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python "$program" "support/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" "support/$parameters" "affine/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" pressure-position.npz
+          python "$program" "support/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" "support/$parameters" "affine/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" pressure-position.npz "${{ matrix.sector }}"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: joint-cells-${{ matrix.sector }}
+          path: joint-*.json
+          retention-days: 14
+          if-no-files-found: error
