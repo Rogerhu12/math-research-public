@@ -199,3 +199,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 15:31:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在五姿实物四重校准后，固定全部物和材料微分，对比三镜零交项、极点各向同性下五个比较度量插值。更新角向投影工流。
 
 - 2026-12-14 15:33:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。归一材弦同八分片分母平方≥1/2，以两端方向差、目标差与物理Gram化出保端4/8次检验，极点用共同径归一。续实际验证。
+
+- 2026-12-14 15:34:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 同g非零弦已8.06533e−12、内存14294MiB；仅在新低角频峰x≈.443/.937精确插结，以径向分块组装同一JᵀJ与缓存线性化梯度。启动前在代表小网上比较完整矩阵、残差梯度和三方向乘积；仍以5e−12及实际几何门接受。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。

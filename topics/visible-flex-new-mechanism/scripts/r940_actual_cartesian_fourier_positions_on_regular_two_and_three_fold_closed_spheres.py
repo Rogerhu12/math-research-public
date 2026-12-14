@@ -261,28 +261,55 @@ class Cartesian:
    stats.update(radial_support=support,radial_support_ratio=support/radius,radial_tube_margin=support-.2*radius)
    context.update(normal=normal,l=l,v=v,w=w,kk=kk)
   if not jac:return rr,stats,context
-  DPx,DPt=self.first_maps()
-  J0=sum((diag(2*em**2*Fx[:,j])@DPx[j] for j in range(3)),sp.csr_matrix((self.ns,self.npos)))
-  J1=sum((diag(np.sqrt(2)*em/R*Ft[:,j])@DPx[j]+diag(np.sqrt(2)*em/R*Fx[:,j])@DPt[j] for j in range(3)),sp.csr_matrix((self.ns,self.npos)))
-  J2=sum((diag(2/R**2*Ft[:,j])@DPt[j] for j in range(3)),sp.csr_matrix((self.ns,self.npos)))
+  return rr,stats,context,self.metric_rows_jacobian(z,context)
+ def metric_rows_jacobian(self,z,context,rows=None):
+  count=self.ns if rows is None else len(rows)
+  select=slice(None) if rows is None else rows
+  radial=np.repeat(np.arange(self.nr),self.nt) if rows is None else rows//self.nt
+  jets=context['jets'];Fx=jets[1,0][select];Ft=jets[0,1][select]
+  em=np.exp(-context['h'][select]);R=self.r[select]
+  aa=context['A'][select]*em**2-1;bb=context['B'][select]*em;cc=context['C'][select]-1
   if self.cfg.get('free_angular_average'):
-   qangle,Dangle=self.angular_length_mean(z,True)
-   Dangle=sp.kron(Dangle,sp.csr_matrix(np.ones((self.nt,1))),format='csr')
-   iangle=1./np.repeat(qangle,self.nt)
-   J1=diag(1/np.sqrt(angle_scale))@J1-diag(.5*np.sqrt(2)*bb*iangle)@Dangle
-   J2=diag(1/angle_scale)@J2-diag((cc+1)*iangle)@Dangle
+   if '_angular_mean_jacobian' not in context:context['_angular_mean_jacobian']=self.angular_length_mean(z,True)
+   qangle,Dangle=context['_angular_mean_jacobian'];angle_scale=qangle[radial]/R**2
+   bb=bb/np.sqrt(angle_scale);cc=(cc+1)/angle_scale-1
+  if rows is None:DPx,DPt=self.first_maps()
+  else:
+   DPx=[self.position_map(1,0,j,rows) for j in range(3)]
+   DPt=[self.position_map(0,1,j,rows) for j in range(3)]
+  J0=sum((diag(2*em**2*Fx[:,j])@DPx[j] for j in range(3)),sp.csr_matrix((count,self.npos)))
+  J1=sum((diag(np.sqrt(2)*em/R*Ft[:,j])@DPx[j]+diag(np.sqrt(2)*em/R*Fx[:,j])@DPt[j] for j in range(3)),sp.csr_matrix((count,self.npos)))
+  J2=sum((diag(2/R**2*Ft[:,j])@DPt[j] for j in range(3)),sp.csr_matrix((count,self.npos)))
+  del DPx,DPt
+  if self.cfg.get('free_angular_average'):
+   dq=Dangle[radial];iangle=1./qangle[radial]
+   J1=diag(1/np.sqrt(angle_scale))@J1-diag(.5*np.sqrt(2)*bb*iangle)@dq
+   J2=diag(1/angle_scale)@J2-diag((cc+1)*iangle)@dq
   if self.cfg.get('free_meridian_average'):
-   qmean,Dq=self.meridian_mean(z,True)
-   Dq=sp.kron(Dq,sp.csr_matrix(np.ones((self.nt,1))),format='csr')
-   iq=1./np.repeat(qmean,self.nt)
-   J0-=diag((aa+1)*iq)@Dq
-   J1-=diag(.5*np.sqrt(2)*bb*iq)@Dq
+   if '_meridian_mean_jacobian' not in context:context['_meridian_mean_jacobian']=self.meridian_mean(z,True)
+   qmean,Dq=context['_meridian_mean_jacobian'];dq=Dq[radial];iq=1./qmean[radial]
+   J0-=diag((aa+1)*iq)@dq
+   J1-=diag(.5*np.sqrt(2)*bb*iq)@dq
   if self.nmetric:
-   J0=sp.hstack([J0,sp.csr_matrix(-2*(aa+1)[:,None]*self.H)],format='csr')
-   J1=sp.hstack([J1,sp.csr_matrix(-np.sqrt(2)*bb[:,None]*self.H)],format='csr')
-   J2=sp.hstack([J2,sp.csr_matrix((self.ns,self.nmetric))],format='csr')
-  J=sp.vstack([J0,J1,J2],format='csr')
-  return rr,stats,context,J
+   H=self.H[select]
+   J0=sp.hstack([J0,sp.csr_matrix(-2*(aa+1)[:,None]*H)],format='csr')
+   J1=sp.hstack([J1,sp.csr_matrix(-np.sqrt(2)*bb[:,None]*H)],format='csr')
+   J2=sp.hstack([J2,sp.csr_matrix((count,self.nmetric))],format='csr')
+  return sp.vstack([J0,J1,J2],format='csr')
+
+ def streamed_metric_normal(self,z,context,residual,build=True,block_radial=None):
+  block=int(block_radial or self.cfg.get('normal_radial_block',32));assert block>0
+  normal=sp.csr_matrix((self.nz,self.nz)) if build else None
+  gradient=np.zeros(self.nz);factor=1./(3*self.ns)
+  for start in range(0,self.nr,block):
+   rows=np.arange(start*self.nt,min(self.nr,start+block)*self.nt)
+   J=self.metric_rows_jacobian(z,context,rows)
+   rhs=np.r_[residual[rows],residual[self.ns+rows],residual[2*self.ns+rows]]
+   gradient+=factor*np.asarray(J.T@rhs).ravel()
+   if build:normal+=factor*(J.T@J)
+   del J,rhs
+  return (None if normal is None else normal.tocsc()),gradient
+
  def curvature_jacobian(self,z,context,rows):
   if len(rows)==0:return sp.csr_matrix((0,self.nz)),np.empty(0)
   R=self.r[rows];j=context['jets'];N=context['normal'][rows]
@@ -428,6 +455,30 @@ def pole_penalty(model,z,soft):
   res.append(abs(value)-soft)
  return sp.csr_matrix(np.asarray(rows).reshape(-1,model.nz)),np.asarray(res)
 def checks(model,z):
+ if model.cfg.get('streamed_normal'):
+  smallcfg=dict(model.cfg);smallcfg['streamed_normal']=False
+  xx=np.r_[0.,.44272928175247916,.9368353197661147,model.ref.X,
+           model.ref.L-model.ref.cut*np.array([.001,.31,.93])]
+  pp=np.r_[np.full(4,-1.),[.001,.31,.93]]
+  small=Cartesian(smallcfg,model.ref,model.knots,custom=(xx,pp,model.theta))
+  checks(small,z)
+  rr,stats,ctx,J=small.metric(z,True)
+  normal,gradient=small.streamed_metric_normal(z,ctx,rr,True,block_radial=2)
+  direct=(J.T@J)/(3*small.ns);expected=np.asarray(J.T@rr).ravel()/(3*small.ns)
+  diff=normal-direct
+  error=(float(abs(diff.data).max()) if diff.nnz else 0.)/max(float(abs(direct.data).max()),1.e-30)
+  gradient_error=float(abs(gradient-expected).max())/max(float(abs(expected).max()),1.e-30)
+  directions=[]
+  for phase in [.137,.293,.619]:
+   v=np.sin(phase*np.arange(model.nz))
+   a=normal@v;b=J.T@(J@v)/(3*small.ns)
+   directions.append(float(abs(a-b).max())/max(float(abs(b).max()),1.e-30))
+  log('CART_STREAMED_NORMAL_CHECK',radial_points=len(xx),angles=small.nt,
+      matrix_relative=error,gradient_relative=gradient_error,direction_relative=directions,
+      full_position_unknowns=model.npos,memory=memory())
+  assert max([error,gradient_error]+directions)<3.e-11
+  del small,J,normal,direct,ctx;gc.collect()
+  return model.metric(z)[1]
  rr,stats,ctx,J=model.metric(z,True)
  if model.cfg.get('free_meridian_average'):
   weights=np.ones(model.nt);weights[[0,-1]]=.5;weights/=model.nt-1
@@ -500,25 +551,38 @@ def solve(model,z,target,stage,out):
   if cache is not None and (not np.array_equal(active,cache['active']) or len(pr)!=cache['pole_rows']):rebuild=True
   if rebuild:
    stamp=time.monotonic()
-   rr,stats,ctx,J=model.metric(z,True)
    CJ,curv=physical.curvature_jacobian(z,pctx,active)
    if focal:CJ=.2*(radius*CJ+sp.csr_matrix(curv[:,None])@RJ)
    weight=np.sqrt(cfg['curvature_weight']/physical.ns)
-   L=sp.vstack([J/scale,weight*CJ,weight*PJ],format='csr')
    mu=float(cfg.get('physical_regularization',0.));mu2=float(cfg.get('second_derivative_regularization',0.))
    if (mu or mu2) and reg is None:reg=model.physical_regularizer(mu,mu2)
-   normal=(L.T@L).tocsc()
+   if cfg.get('streamed_normal'):
+    normal,metric_gradient=model.streamed_metric_normal(z,ctx,rr,True)
+    L=sp.vstack([weight*CJ,weight*PJ],format='csr')
+    normal+=(L.T@L).tocsc()
+   else:
+    rr,stats,ctx,J=model.metric(z,True)
+    L=sp.vstack([J/scale,weight*CJ,weight*PJ],format='csr')
+    normal=(L.T@L).tocsc();del J
    if reg is not None:normal+=reg
    dd=np.abs(normal.diagonal());dd=np.maximum(dd,max(float(dd.max())*1.e-12,1.e-20))
    cache=dict(L=L,normal=normal,diag=dd,iteration=iteration,active=active.copy(),pole_rows=len(pr),weight=weight)
-   log('CART_NORMAL_BUILD',stage=stage,iteration=iteration,nonzeros=normal.nnz,seconds=time.monotonic()-stamp,memory=memory())
-   del J,CJ,L,normal;gc.collect()
+   if cfg.get('streamed_normal'):
+    cache.update(linearization=z.copy(),metric_context=ctx)
+   log('CART_NORMAL_BUILD',stage=stage,iteration=iteration,nonzeros=normal.nnz,seconds=time.monotonic()-stamp,memory=memory(),
+       streamed=bool(cfg.get('streamed_normal')))
+   del CJ,L,normal;gc.collect()
   else:log('CART_NORMAL_REUSE',stage=stage,iteration=iteration,age=iteration-cache['iteration'])
   weight=cache['weight']
   cres=.2*radius*pctx['kk'][active]-cfg['focus_soft'] if focal else pctx['kk'][active]-cfg['curvature_soft']
-  rhs=np.r_[rr/scale,weight*cres,weight*pr]
+  if cfg.get('streamed_normal'):
+   if not rebuild:
+    _,metric_gradient=model.streamed_metric_normal(cache['linearization'],cache['metric_context'],rr,False)
+   rhs=np.r_[weight*cres,weight*pr]
+  else:rhs=np.r_[rr/scale,weight*cres,weight*pr]
   L=cache['L'];normal=cache['normal']+diag(damp*cache['diag'])
   b=-np.asarray(L.T@rhs).ravel()
+  if cfg.get('streamed_normal'):b-=metric_gradient
   if cfg.get('chord_constraint',True):
    crow=model.chord_gradient(z)
    ans=base.solve_normal(normal,np.column_stack([b,crow]),cfg.get('normal_solver','cholmod'))
