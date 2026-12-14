@@ -187,3 +187,5 @@
 - 2026-12-14 C。更新 `.github/workflows/recover-six-moving-intervals.yml`。原生 49233781954 分区 2 收到 runner shutdown，四进程均已过前 65 个角单元且无未决，改为两小份串行重算全部 [636,954)，公式和数据均固定 cda82dde。
 
 - 2026-12-14 08:11:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。各向流续证独立静态拼接，允许大窗移中心及任意切向重标。续全姿优化。
+
+- 2026-12-14 08:13:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。登记49241507015的52格实焦核。用 .github/workflows/angular-projection-at-seventeen-spheres.yml 对同一交弦新姿全24480格核每时位移和焦率。
