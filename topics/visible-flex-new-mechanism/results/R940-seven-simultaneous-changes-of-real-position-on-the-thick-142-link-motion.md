@@ -43,3 +43,43 @@ Use the [source](https://github.com/Rogerhu12/math-research-public/blob/434cb864
 The script reloads and hashes the exact integer records at $c=55,97,111$. It repeats the same rigorous interval test at more thresholds, allowing one more angular bisection. For $(111,76)$ the result at 76.65 is positive with four angular boxes, 246 radial tests and maximum time depth nine. The other sixteen selected pairs pass at or below 76.5. For the global inference take only the new test on $(111,76)$ and every other pair from the preceding proof, then use the same neighborhood construction. No geometry recheck is required because the trajectory is identical.
 
 As a search diagnostic, 26 by 72 spatial subdivisions of that pair with 40 substeps per time link give a sampled pressure of 76.6098185 ppm near $x=111+6/13$, $v=.2853416667$. Its two main times are the initial pose and the opposite angular side at first-half clock 45.4. This last calculation does not certify a lower bound.
+
+## Three meridian powers in the seventh region
+
+**Proved by interval arithmetic.** A new physical motion admits one smooth comparison tensor with relative spectral error **strictly below 76.5 ppm** on the whole material sphere through all 142 links. The same tensor can attain strict error below 76.4 ppm on the union of the other 12238 closed pairs after omitting $(111,76),(112,76)$. The initial diameter remains below $2.98646$, the reach at all times is at least $.298749$ and at one time both $\delta_{\rm mat}>.30018D_0$ and $\delta_{\rm E}>0$. This remains short of one ppm. The successive trajectories change their physical fields and do not provide refinement on a fixed metric.
+
+### Data and formula
+
+Use exactly the six regions $c=36,55,60,65,73,97$ and unchanged exterior above. Discard the old $c=111$ change. The following field has the same spatial support. With the notation of the three-patch formulas take
+$$
+ h(x)=\sum_{i=107}^{115} B(x-i),\qquad
+ j(x)=\sum_{i=107}^{115}\frac{i-111}{150}B(x-i),
+ \qquad d=(v_{77}-v_{76})/2.
+$$
+On $[v_{76},v_{77}]$ set
+$$
+ P_n(v)=\frac{2.25(v-.2735)^n}{n d^{n-1}},\quad n=1,2,3,
+ \qquad Q(v)=1.
+$$
+For each of these four functions continue by the unique quintics matching the inner two-jets and vanishing with two derivatives at $v_{73},v_{79}$, respectively, and extend by zero. For each nonzero side and vertex record $(s,t)$ of the new chosen.json with integer vectors $a,b,c',d'$ in the displayed order, add
+$$
+ 10^{-10}\left[
+ h(x_s)\big(a P_1(v)+c' P_2(v)+d' P_3(v)\big)+ b\,j(x_s)Q(v)
+ \right]
+$$
+before scaling. Here $x_0=x$, $x_1=240-x$. As above, interpolate the change affinely on each link, adding it at the true affine vertices and with weights $i/3$ or $1-i/3$ at incident cubic controls. Mirror and reverse the second half as before. The endpoint poses, waist, pole and mirror intercept histories are unchanged.
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/39764f472277d690068f2667a7d5ce425f48423e/topics/visible-flex-new-mechanism/scripts/r940_three_meridian_powers_and_one_angular_field_at_the_last_true_motion_contact.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/39764f472277d690068f2667a7d5ce425f48423e/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49287804220](https://github.com/Rogerhu12/math-research-public/actions/runs/49287804220), job 151647015755. Archive 16752185726 SHA-256 6467b29967c854b6648a58d392f89ed76779591a77da1b3d81270e82ea6070f1. The four nonzero records are in chosen.json SHA-256 0e6bcea43eea8441e6c1502cfdb09fda65fdc320243573cb0bbd6e7b4b550c5d. The support.json SHA-256 is cbd1e6811945d0ea2ac406d4fa68819833cd5fd98301412a2f3cba8867a4653c.
+
+### Verification
+
+The position correction has the same spatial degrees as before, at most three angularly and five meridionally. A search with 28 subdivisions per link estimates active directions and selects the four vector records. After integer rounding the verifier reconstructs the new position arrays from those records, independently of the sampled objective. It uses the same rigorous common-tensor acceptance test over all time coefficients, and the signed geometric tests on each physical member of the pair. On $105\le j<117$, $73\le k<79$ the job accepts all 72 pairs with 141 angular boxes, 2670 radial tests and maximum time depth ten. It accepts 10339 geometric leaves and the original $.00014$ movement window. The first successful comparison thresholds are
+
+| Threshold in ppm | Pairs |
+|---:|---|
+| 76 | 65 other pairs |
+| 76.3 | $(108,74),(109,74),(110,74),(111,74)$ |
+| 76.4 | $(110,76)$ |
+| 76.5 | $(111,76),(112,76)$ |
+
+Outside this support the previous 76.5 ppm verification applies directly. For the stronger comparison there, the original exterior scan has only $(110,58),(119,66)$ outside the seven regions above the 76 ppm threshold. The previous tests inside the other six regions have only $(52,74),(50,75),(59,76)$ at $c=55$ and $(95,76),(96,76),(97,76)$ at $c=97$ above that threshold. Run 49286800069 above checks these eight pairs on the identical exterior and retained six regions at 76.4 ppm or better. Its tests at $c=111$ are not used here. The same neighborhood and partition construction thus gives both assertions on one metric. Unchanged exterior geometry together with the new enclosed region yields embedding and reach by the same position criterion, and the unchanged axial histories give the simultaneous displacements.

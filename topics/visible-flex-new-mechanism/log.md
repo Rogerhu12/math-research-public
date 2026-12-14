@@ -288,3 +288,5 @@
 - 2026-12-14 12:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [分散峰列与逐轮接受的285个物理控制](scripts/r940_continue_all_quartic_controls_from_the_last_accepted_state_with_spatially_distributed_pressure.py)。旧285档全表起，各轮以新物理位为正则中心，跨邻格分散取压，低试标67.5，八层审查。
 
 - B 以圆球去一阶投影的L²→L∞常数√(19/27)从初相延拓，解除偶对称要求。C、D核过中心化、首达界、两镜硬弦和Green导数，实际新全盘仍在求残差。
+
+- 2026-12-14 12:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [三径向联动实改整球低于76.5 ppm](results/R940-seven-simultaneous-changes-of-real-position-on-the-thick-142-link-motion.md#three-meridian-powers-in-the-seventh-region)。管≥.298749、材>.30018D且像正，76.4余两格。 49287804220 新111簇四记录，72对全域141盒2670径测、10339管叶。
