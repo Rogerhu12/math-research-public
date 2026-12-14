@@ -256,3 +256,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 11:02:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。将实际角累计改成共用中姿条件角，以各经面条面积差乘光滑权重校正。二喷Taylor双网检完整剪切。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
 
 - 2026-12-14 11:04:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。共同角首轮把径向权误用于角向原函数，固定分向积分及单行维度后重新运行。
+
+- 2026-12-14 11:04:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。同一真实面积图以180角模乘径向五次势作保面积改标，四档径向平滑及双网检全剪切。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
