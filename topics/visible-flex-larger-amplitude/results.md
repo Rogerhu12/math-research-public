@@ -413,3 +413,5 @@
 - [R4303](results/R4303-transporting-the-opposite-phases-along-a-geodesic-strip.md) 沿固定材料测地线条带运输双相位，显式计入Codazzi缺陷、固定行列式偏差及全部钟的相位行误差。
 
 - [R4307](results/R4307-a-curvature-allowance-for-the-larger-normal-profiles.md) 在原载体固定坐标假设下，为较大法向微形给出实际曲率损失及固定平滑余量；总场须满足完整一二阶界，度量仍按完整Gram计价。
+
+- [R4311](results/R4311-exact-frozen-cancellation-at-both-pressure-tips-with-one-common-scale.md) 对两个已记录压力输入及明确初始曲率盒，给出同尺度双波与法向均值的全路径精确领先抵消；冻结快变量曲率<2.91、法向高度<54nm。

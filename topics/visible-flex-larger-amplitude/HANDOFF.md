@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 1b136baebe855e7d4b63148d01be96c6c6a97432
+Latest README comparison: c4747262a0149757b5ffe97af80c0485a1df6427
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: 1b136baebe855e7d4b63148d01be96c6c6a97432
 
 ## 最近结论
 
-[R4307](results/R4307-a-curvature-allowance-for-the-larger-normal-profiles.md) 在原载体固定坐标假设下，为较大法向微形给出实际曲率损失及固定平滑余量；总场须满足完整一二阶界，度量仍按完整Gram计价。
+[R4311](results/R4311-exact-frozen-cancellation-at-both-pressure-tips-with-one-common-scale.md) 对两个已记录压力输入及明确初始曲率盒，给出同尺度双波与法向均值的全路径精确领先抵消；冻结快变量曲率<2.91、法向高度<54nm。
