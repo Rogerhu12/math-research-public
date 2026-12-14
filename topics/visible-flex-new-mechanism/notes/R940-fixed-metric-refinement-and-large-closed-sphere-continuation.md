@@ -115,3 +115,18 @@ Raw waist discrepancies have fallen to 5.176525874617255e-12, 1.025704521318005e
 Remaining second-Codazzi peaks include mode 2 at x=.442279 with 7.80582e-9, mode 4 at x=.190585 with 6.81221e-9, and mode 6 near x=.477422 with 2.50794e-9. Gauss mode 58 remains 3.11032e-10. These are independent-grid diagnostics, not full-domain residual enclosures. Peak memory is now 13015 MiB, so the next representation must also manage allocation rather than blindly doubling the whole grid.
 
 Time 384.307 seconds. State `88508aa576d64aaf480468bc826b8cd91e25913092ef556c7d0f76423e8ac3bd`; positions `242a7690a46d755abb655c917bf56650e1218faa06a3fd1b346280a07383c780`; report `dd5672b015ae6c4b96d3083b6333bf9bafccb78eb9d766aa9fda2ffe2e19f9f8`; archive 16734829352 SHA-256 233bff464aba9f6c40f6dd47061a85692fe5a8d5954fec00914cc0096bdd9fd5. The metric-refinement chain now reaches 0.000161921045 ppm without retuning g. It has not yet reached the requested solver/machine limit.
+
+## Three analytic metric directions on the complete negative belt
+
+[The analytic-belt metric continuation](https://github.com/Rogerhu12/math-research-public/blob/5af0f5216fc85677ad63f1a3414ed991fd4fd941/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/5af0f5216fc85677ad63f1a3414ed991fd4fd941/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49260633856 starts from the saved one-profile amplitude .03 state of run 49235754526. The other two metric coefficients of that state and its polar metric coefficient are exactly zero. The new mean metric space is
+\[
+ h(x)=c_0 b(v)+c_1v b(v)+c_2(2v^2-1)b(v),\qquad
+ v=(x-.67)/.3,\qquad
+ b(v)=
+ \begin{cases}\exp(1-(1-v^2)^{-1}),&|v|<1,\\0,&|v|\ge1.\end{cases}
+\]
+The first profile is unchanged. The two added coefficients start at zero; the reader explicitly rejects a change of metric basis if either old coefficient is nonzero. Thus this enlargement preserves the starting metric exactly before its subsequent design updates. All three profiles vanish in fixed waist and polar neighborhoods and are analytic throughout the original negative belt and across its two reference turns. The actual turns of any new large solution must still be checked to stay in the analytic part.
+
+The solver uses 28 angular harmonics for the two free shape fields, exact algebraic Gauss, the moving exact axisymmetric background, and all derivatives of that background in the two Codazzi equations. The polar metric coefficient stays zero. It retains the old three-variable metric interface but frees all three entries. This addresses the restrictive single radial metric direction without introducing the unrestricted radial drift seen in the earlier full-field experiment.
+
+Normal matrices may be reused for six steps, while the gradient and the actual descent test are current. The work and independent angular grids have 97 and 193 samples; actual frame recovery uses 113 angles. The prescribed amplitude moves in .001 increments initially. Each bounded native solver chunk writes its resumable state and actual position check. This is a search over metrics, not a refinement at one fixed input, and it supplies no large-amplitude or tube conclusion until those are separately verified.

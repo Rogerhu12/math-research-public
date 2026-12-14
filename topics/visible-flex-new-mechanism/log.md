@@ -377,3 +377,5 @@ B · 两个实凸芯整盘返回族逐时保管 .202 及整硬盘：原生492590
 - 2026-12-14 09:58:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。半步邻姿实差场联优独立十分快照76.616 ppm，焦>1.000065，角600与每格四径样不足。
 
 - 2026-12-14 10:02:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 从原单度量方向的.03实态增两条整负带解析的径向度量方向；三剖面 b,bv,b(2v²−1) 在腰和极圈外消失，原新增系数严格为0，初态g不变。a,m至56频、精确Gauss、动态旋转基底、实际位置及小步续幅；这是选输入，非固定g精化。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
+
+- 2026-12-14 10:03:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 [固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同一g静态实际误差.6964→.06538→.007534→.002717→.0008862→.0002860→.0001620 ppm，幅.0299847、四标.05994；续径向余峰。宏幅、换像与全时仍缺；56/72/96频、紧支角样条与整负带解析度量五路宏幅在跑。整族严证79 ppm见D节。
