@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：cae4a9f7b67f68cdf36e78c88ab28be32b222ab4
+最近读过的提交：c0cda73959da03f611106adc956dfb86286463d0
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留完整入口。
 
@@ -47,10 +47,6 @@ R3333 未取商核的高度下界、R3454 的真 Kronecker 商、R3939/3943 未�
 
 ## 新增数学结论
 
-### R4220：The complete unit-logarithm remainders of distinct Cartan words are independent on one ball of the original Gaussian ordinary measure
-
-同一真测度上所有不同有限 Cartan 字的完整单位对数余项在一个球上模局部常数独立；该函数独立性不迫使共同积分非零。[完整证明](results/R4220-the-complete-unit-logarithm-remainders-of-distinct-cartan-words-are-independent-on-one-ball-of-the-original-gaussian-ordinary-measure.md)。
-
 ### R3558：A real quadratic unit on the original two-point branch detects the quadratic symbol on one marked loop, and all its CM endpoints are locally divisible
 
 原两点支上真实实二次单位把原二阶符号读成一个标记闭圈的三阶矩；真轴奇矩为零，全部 CM 半路端点在辅助处全深可除，原信息留在解析除点分支。[完整证明](results/R3558-a-real-quadratic-unit-on-the-original-two-point-branch-detects-the-quadratic-symbol-on-one-marked-loop-and-all-its-cm-endpoints-are-locally-divisible.md)。
@@ -82,3 +78,7 @@ R3333 未取商核的高度下界、R3454 的真 Kronecker 商、R3939/3943 未�
 ### R4232：Seventeen fixed rank-one twists detect every marked strict line by an actual global anticyclotomic Bockstein
 
 固定目标 C34 和十七条固定解析秩一扭的真实混合反圆高度在全裂处满列秩；至少一个唯一源 Bockstein 列在原 strict MW 行上非零，额外通常方向仍待排除。[完整证明](results/R4232-seventeen-fixed-rank-one-twists-detect-every-marked-strict-line-by-an-actual-global-anticyclotomic-bockstein.md)。
+
+### R4047：One fixed old multiplier removes every primitive Fermat term from the global Frobenius trace of the untranslated ordinary digit
+
+同一个固定旧有理乘子去掉所有 primitive90 Fermat 项；原中央数位等价于整个过滤后全局微分模 p³ 消失，移动 Frobenius 输入仍须保留。[完整证明](results/R4047-one-fixed-old-multiplier-removes-every-primitive-fermat-term-from-the-global-frobenius-trace-of-the-untranslated-ordinary-digit.md)。

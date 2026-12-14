@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4047（One fixed old multiplier removes every primitive Fermat term from the global Frobenius trace of the untranslated ordinary digit）**。同一个固定旧有理乘子去掉所有 primitive90 Fermat 项；原中央数位等价于整个过滤后全局微分模 p³ 消失，移动 Frobenius 输入仍须保留。[完整证明](results/R4047-one-fixed-old-multiplier-removes-every-primitive-fermat-term-from-the-global-frobenius-trace-of-the-untranslated-ordinary-digit.md)。
+
 - **R4232（Seventeen fixed rank-one twists detect every marked strict line by an actual global anticyclotomic Bockstein）**。固定目标 C34 和十七条固定解析秩一扭的真实混合反圆高度在全裂处满列秩；至少一个唯一源 Bockstein 列在原 strict MW 行上非零，额外通常方向仍待排除。[完整证明](results/R4232-seventeen-fixed-rank-one-twists-detect-every-marked-strict-line-by-an-actual-global-anticyclotomic-bockstein.md)。
 
 - **R3570（Global lifts of the native Fermat products over the Eisenstein field with square-root bounds at every place and on all simultaneous divisor tests）**。原 Fermat 有理角乘积有全局 Eisenstein 域提升，标记位全深一致；全部外位及无穷位的有号值满足统一平方根界，但尚未控制标记位的近一深度。[完整证明](results/R3570-global-lifts-of-the-native-fermat-products-over-the-eisenstein-field-with-square-root-bounds-at-every-place-and-on-all-simultaneous-divisor-tests.md)。
