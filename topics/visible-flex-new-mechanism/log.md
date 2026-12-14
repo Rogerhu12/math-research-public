@@ -421,3 +421,4 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 10:23:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。消法移联动143姿全步后，原标签重价76.769，异点自由靶实网98.947且焦>1.00679。保原解，续限步及真弧。
 
 - 2026-12-14 10:23:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。四十区间物全时真管≥.298749、初径<2.98646、材>.30018D，允许任意保端7 ppm空间三次改形。
+- 2026-12-14 10:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 B。[真圆角横圆的内在恢复](results/R940-the-intrinsic-metric-recovers-the-cross-circle-directions-and-excludes-the-rebuilt-rolling-spindle-motions.md)证明这两条重建轨迹各有有限姿的任重标正误差底，数值是否超1 ppm未知。固定输入精化须改变交脊或圆角的一块真开片。 初改形与整盘位置实算见同条链接。
