@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：b2227112d946d99c7281dcde55b429f02ee63342
+最近读过的提交：2d605fe129d094e1f50e29d9c70224433a99d10e
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）；有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留完整入口。
 
@@ -83,13 +83,6 @@ R4180–4220 对 $E_{-39}:y^2=x^3+39x$ 给真正普通测度、全部 tame 迹�
 数学计算只用公开仓库 Actions。每次实际 pull 后检查根与课题 README，至少每小时一次；有变只读差异并更新上方提交。每条结论单独立即推送；非快进立刻 pull --rebase 再推。运行环境约 08:06 UTC 再次断线；断线期间仍用可用连接按最新父提交逐条提交和检查规则。08:43 UTC 已重新浅部分克隆、实际 pull 并检查两份 README，规则未变。恢复记录已备份；可用期间继续每次推送前实际拉取。保留本会话工作目录及压缩恢复记录；不要动其他会话文件。
 
 ## 新增数学结论
-### R3590：One rational sequence of central-value ratios converges to the powers of the original Fermat orders at every retained prime
-
-同一列固定驯导子中央 L 值比为真有理数，在每个保留 p 同时收敛到整数底的原 Katz 阶次幂，有限处精确赋值全对角；仍缺真实简约分母控制以迫阶二。[完整证明](results/R3590-one-rational-sequence-of-central-value-ratios-converges-to-the-powers-of-the-original-fermat-orders-at-every-retained-prime.md)。
-
-### R4087：Two fixed ordinary series replace the moving division isogeny in the native test and only one Hasse unit remains
-
-原普通数位的测试可用两条固定级数的短截段及一个显式 Hasse 单位替代真实移动除法同源，配合同一固定源尾段；素数对角的非消失仍待证。[完整证明](results/R4087-two-fixed-ordinary-series-replace-the-moving-division-isogeny-in-the-native-test-and-only-one-hasse-unit-remains.md)。
 
 ### R4244：A transverse principal part of the genuine Beilinson–Flach class has the original strict Heegner Bockstein as its boundary
 
@@ -106,3 +99,7 @@ R4180–4220 对 $E_{-39}:y^2=x^3+39x$ 给真正普通测度、全部 tame 迹�
 ### R4252：Three cubic coefficients of genuine Hida–Rankin functions recover the original prime-conductor second symbol with bounded loss at arbitrary depth
 
 真正 Hida–Rankin 函数的全部非平凡 tame 谱经一次共同 Gauss／群元校准后有整插值；三个真实三次系数以公式 (9) 恢复原 H_q，仅损失固定 3v_p(−2L′_p(E^d)) 位，不依赖 q、深度或源的 tame 一导。指定组合的非零仍待证。[完整证明](results/R4252-three-cubic-coefficients-of-genuine-hida-rankin-functions-recover-the-original-prime-conductor-second-symbol-with-bounded-loss-at-arbitrary-depth.md)。
+
+### R3598：The complete Fermat central-value tables on one weight-one modular curve and their common cuspidal quadratic relations
+
+九条原 Fermat 中央值表在同一固定权一模曲线上，完整 cusp 常数给共享非零 CM 值的真权二 cusp 关系；原首正权 p−1 可由固定代数／超几何表达式在 (p−4)/3 的系数读到任意固定精度，复增长 O(k^{d−1/2})，其余处分母仍须界。[完整证明](results/R3598-the-complete-fermat-central-value-tables-on-one-weight-one-modular-curve-and-their-common-cuspidal-quadratic-relations.md)。
