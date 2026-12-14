@@ -1,8 +1,8 @@
-name: Locate the true focal constraints of the repaired quartic motion over all radial and time cells
+name: Resolve every integer pose against one metric of the full physical quartic motion
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_locate_the_remaining_physical_focal_constraints_in_the_quartic_motion_with_eleven_changed_areas.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_fix_the_log_determinant_center_of_the_quarter_clocks_on_the_eleven_region_quartic_motion.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -58,7 +58,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_locate_the_remaining_physical_focal_constraints_in_the_quartic_motion_with_eleven_changed_areas.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fix_the_log_determinant_center_of_the_quarter_clocks_on_the_eleven_region_quartic_motion.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -179,17 +179,17 @@ jobs:
           echo 'ebeedcda1a44a140572f49983cabce32600c867db4a87b55eb0a57ee7bee3afc  q.zip' | sha256sum -c -
           unzip q.zip 'belt-quartic.npz'
           echo 'df77751d84f647ebf1fd4bdf31a02ff75f7e980e79b9d05f66d6dd334d8e3b9c  belt-quartic.npz' | sha256sum -c -
-      - name: Map the true low-radius conditions at the actual spatial and temporal controls
+      - name: Fit each integer pose and audit both the fixed center and the actual intermediate positions
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           export PYTHONPATH=$PWD/projection/topics/visible-flex-new-mechanism/scripts:$PWD/topics/visible-flex-new-mechanism/scripts
-          program=active/topics/visible-flex-new-mechanism/scripts/r940_locate_the_remaining_physical_focal_constraints_in_the_quartic_motion_with_eleven_changed_areas.py
+          program=active/topics/visible-flex-new-mechanism/scripts/r940_fix_the_log_determinant_center_of_the_quarter_clocks_on_the_eleven_region_quartic_motion.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 720 6 6 .300
+          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 480 4 1 68. 40
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: quarter-focal-sites
-          path: focal-sites.json
+          name: fixed-shell
+          path: fixed-shell.npz
           retention-days: 14
           if-no-files-found: error
