@@ -107,13 +107,13 @@ def boundary_input(a,w,n,steps,layout):
 
 
 def main():
-    layout=os.environ.get('LAYOUT','majority');n=int(os.environ.get('SITES','2048'))
+    layout=os.environ.get('LAYOUT','majority');n=int(os.environ.get('SITES','16384'))
     w=float(os.environ.get('WIDTH','.0001'))
     a0=.74 if layout=='majority' else .66
     frames={};report=[]
     for a in np.linspace(1.,a0,5):
         data,price=boundary_input(a,w,n,64,layout)
-        for k,v in data.items():frames[f'{len(report)}_{k}']=v
+        for k,v in data.items():frames[f'{len(report)}_{k}']=v[::max(1,n//2048)] if np.ndim(v) else v
         report.append(dict(a=a,**price))
     np.savez_compressed('spindle-cauchy.npz',**frames)
     Path('spindle-cauchy.json').write_text(json.dumps(report,indent=2))
