@@ -36,7 +36,7 @@
 
 [整球真实时间](notes/R940-recovering-the-entire-material-clock-from-physical-parallels.md)。自由腰材.30062，23段12阶自由1434 ppm，冻结双十阶靶2315→1456 ppm，两者空间网全时管余量正。
 
-[第十一严格非全等端对](results/R940-an-exact-large-isometric-noncongruent-pair-on-a-single-thick-sphere-motion.md)。实际D<2.124、全管>.21245、终材>.6383兼像正，任相反姿严格同g且不全等。两端短区1 ppm，续接中间固定靶。
+[第十一端对](results/R940-an-exact-large-isometric-noncongruent-pair-on-a-single-thick-sphere-motion.md)实际管>.21245、终材>.6383、同g非全等。[正片反号](results/R940-an-elliptic-sign-reversal-excludes-the-eleventh-connection-and-bounds-the-ordinary-affine-mode-by-one-quarter.md)排原对固定靶消误差闭接，普通二模≤1/4。续切向大峰及变端。
 
 [凹高芯与双桥三证](notes/R940-three-concave-height-bridge-certificates-and-the-original-B-cap-index.md)。整腰、双桥同g，D初<9.562、管>.99、材>3.156。壁桥间初路<1.254而末弦>1.330，四盘须改初形。
 
