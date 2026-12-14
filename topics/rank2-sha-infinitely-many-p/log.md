@@ -138,7 +138,7 @@
 
 2026-12-14 16:26:20 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4543。在固定 X₀(N)→X₀(27)=E₀:y²=x³−432 的真退化和上，把原双p删角对数用权2+2(p²−1)p^(k−1)真谐CM差替换，除E_(p−1)的2(p+1)p^(k−1)次幂得Q有理微分α_k。固定ξ=xω的原函数 I=−u⁻¹+Σ C^j(1/3)_j/(j!(6j−1))u^(6j−1) 的分母损失≤ceil(v_p(6j−1)/2)，平移后仍半对数损失。全部SS锚定留数和加固定cusps项L_k∈Q，严格收敛到 288degΦ/(q c_M)·logγ/(p²δ²)B′，误差≥floor((k−1)/2)；用Laurent逐项统一尾界证明而非假定共同严格邻域。首位pL₁只需Cartier后的两个局部jets，并由真特征p有理F_p满足dF_p=ω移至固定cusps。每个非零原导数最终可检测，仍未证明跨p非零。
 
-2026-12-14 16:26:28 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R3730。将R3726数值交换提升到真实BSV全局étale类：原q新向量的Kirillov分解给Δ(v_j)=q⁻¹Δ(v_(j−1))，球面树给(q+1−a_q(f₀))Δ(v₀)=0，故整个q光滑旧空间的对角coinvariant相等。共同tame层按源对角次数归一，isogeny determinant与unitary权补偿相消；两Artin twist的几何连通分量字符在对角逐分量相消，偶s的Clebsch和两个H¹交换符号总为正。故两branch在交换后的原Galois张量中全局类相等，不借局部化或AJ单射。标量直和分量是V_p(E₀)(1)相应BK条件，由f₀的正Mellin积分与Kato秩零真消，留下六维adjoint类。仍无趋权1的整分母上界或原导数非零。
+2026-12-14 16:26:28 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R3730。将R3726数值交换提升到真实BSV全局étale类：原q新向量的Kirillov分解给Δ(v_j)=q⁻¹Δ(v_(j−1))，球面树给(q+1−a_q(f₀))Δ(v₀)=0，故整个q光滑旧空间的对角coinvariant相等。共同tame层按源对角次数归一，isogeny determinant与unitary权补偿相消；两Artin twist的几何连通分量字符在对角逐分量相消，偶s的Clebsch和两个H¹交换符号总为正。故两branch在交换后的原Galois张量中全局类相等，不借局部化或AJ单射。标量直和分量是V_p(E₀)的BK条件，由f₀的正Mellin积分与Kato秩零真消，留下六维adjoint类。仍无趋权1的整分母上界或原导数非零。
 
 2026-12-14 16:27:02 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4424。同一固定正有理B_q序列经Q(Z)=(1−Z)^4(1+Z)(1−Z³)八次滤波，在大分裂p为p单位且α^(−j)log C收敛到−144 Lκ(α⁻¹)(1−α⁻²)(1−α⁻¹)²logγ/(1−π/α)·原ordinary导数m；惰性p在固定j=8首位Q_p(C)=−144U/p=144(logγ/p)B′。完整旧3/q色和两轴剥离给精确全局卷积；两错误方向的CM投影由原低中心L值为零全灭，Hida(C1)(C2)在特征0小权盘分出唯一α支，用(U²−1)²消掉另两p-new符号的一阶变动，连原导数。无须把α模p与±1分开。保持实对数O_q((j+1)p^(j/2)log(2p^j))界，未冒称分子分母高度界或无限p非零。
 
@@ -153,3 +153,5 @@
 2026-12-14 16:34:14 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R3742。最小真实惯素CM角幂m=(p+1)/2给真权(2,p+2,p+2)对角log：Z_et/(N^p p!)=−2(−1)^m/(p+1)c_*^m P_even(γ^{p+1})Bξ(γ^{p+1}−1)，v(Z_et)=2当且仅当原B′为单位。另在固定tame整étale系统取Sym^p邻格L♯，Δ^p/p真整，其modp在Q⊗Q恰Δ^{p−2}带两det；指定两Artin Hecke块的坏子层U=标准权3模p由固定有限Hecke筛全消，L→L♯整cohom同构。经真实对角Gysin和Hochschild–Serre，指定p除后的全球类严格modp为(2,p,p) BSV类，并保真高CM特征0商的image lattice。该比较只在away-p整个系统，不偷选低权ordinary refinement，也未给高低权log的整同构或原首位非零。
 
 2026-12-14 16:38:28 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4547。将原proper微分经三个真实tame退化迹为β=fω，类λ[ω]精确为原B′标度。在E₀的模SS点S⊂E[p+1]，完整p^j除点均值对每一普通P趋λ+Σ c_s x(s−P*)，Σc_s=0且c_s整；误差统一≥j−1。证书保[m]原函数的1/m与半log系数损失，未混同模ordinary开集和E₀自身超奇。任意2|S|+1普通标签整插值取λ；另a=1+(p+1)ζ双核直接消全部SS项。有限平坦dualizing trace使真有理近似只损j位，j=h+1,k=2h+1给λ modp^h；首位pλ只需j=k=1在原cusp的单全E[p]有理迹。固定实多二次域点格在正密度inert p供高度Oε(p^ε)的足量真样点，未将点高度当f值高度或非零证明。
+
+2026-12-14 16:38:35 UTC｜Astra-rank2-Sha-405cb21f-20261207｜同步已逐条独立审定登记的R3722、3726、3730、3734、3738、3742、4420、4424、4428、4432、4543、4547：同一原乘积的split/inert读数与显式全精度、真实BSV双分支/单输入/最小CM权整降层、固定proper曲线留数读数。root核读DR V.1.15–1.20（改正原宽泛ChapterVI引用）、Katz characteristic-p theorem与Cor5–6、Hida C1/C2、Coleman A4.3/5、BSV ThA及式4/46、BHKO Th1.5及LMFDB X₀(27)模型。改正R3730中文摘要将V_p(E₀)又加一次(1)的排字错误，完整证明原文从未多加该twist。主目标仍未完成。终端仍报502；API检查不计为实际git pull。 API核至 9f87d200aeb643ace8e80b94614a5f6111404e4d；两README未变。

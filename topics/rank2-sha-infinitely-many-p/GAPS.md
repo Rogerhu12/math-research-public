@@ -11,17 +11,17 @@ $$
 
 R3740、3744、3748、3752、3756–64 已将三条七幂塔的整个通常群在一个固定层以上的稳定性扩展到两型素数；例外至 $X$ 为 $O(\sqrt X)$。仍缺平凡角。R3768 在原双升层的反圆分深角得到单一可除线，不能由此排除原曲线的可除类。
 
-**统一缺口。** 固定秩≥2有理椭圆曲线或固定有限族，须无穷不同p处整个通常Sha[p∞]有限；E225原符号c_p×固定一动机行列式及v(c_p)=整Sha长度已定，仍缺无穷c_p≠0。
+**统一缺口。** 固定秩≥2有理椭圆曲线或固定有限族，须无穷不同p处整个通常Sha[p∞]有限。E225的原c_p×固定一动机行列式、v(c_p)=整Sha长度已定，仍缺无穷c_p≠0。
 
-**原两Fermat的固定曲线读数。** R3698给不含p的W_q(m)∈K¹及全深超同余：log(W_q(p^{2t}n)/W_q(p^{2t−2}n))≡(288/δ)a_n(f₀)logγ(−p)^{t−1}B′_q(0) modp^{2t}；全t成立等价B′=0，任一失败足够whole usual有限。R3714两真普通权一分支经Gauss–Manin归一给原H的精确e_{<1}H=−288logγ/(pδ)B′f₀^[3q]。R3718以反射Bol族证明H是真过收敛权二，逐个SS留数为零；固定Φ=qπ₁−a_qπ_q+π_q²推其proper类到−degΦ/(qc_M)·288logγ/(pδ)B′[ω₀]。固定旧Hecke投影后B′=0等价全局dagger原函数存在；不自动代数。
+**同一原乘积的两型素数。** R3698固定W_q(m)∈K¹给全深signed原导；R4420同一P(Z)=(1−Z)(1−Z³)²的六项在split/inert分别等价原ordinary/signed导非零，并各自保整个usual Sha。R4424、4428的正有理B经Q(Z)=(1−Z)^4(1+Z)(1−Z³)给所有p∤n的原行；R4432以Hida全ordinary权p+1、DR两组件及Katz filtration得显式全精度：a≤(p−5)/2时j≥2a+9，任意a有O(a(1+log_p a))深度。乘子v(A/p)≤1；j=11+3(−3/p)即split14/inert8读原首位。缺无限p非零，实log界不是分母height。
 
-R4539的全整反色J在真权p+3唯一CM线读c_q≡72q(logγ/p)B′/δ²。R4416精确char0 c_q=144q^{(p+1)/2}r_q(p+1)c₀/(pδ²)、c₀≡1/2，给(logγ/p)B′≡−U_q/p modp；γ≡1+pδ时B′≡−(U/p)/δ。Greenberg只保证c_q在char0非零，未给p整除上界。R4408真RC权3p−1块T²/p≡2；R4412固定十一枚辅助惰素的两曲线分支差导数矩阵恒秩二，仍须传入原mean配对。
+**固定曲线与真几何类。** R3714、3718原H是真过收敛权2，e_<1 H=−288logγ/(pδ)B′f₀^[3q]，逐个SS留数0；固定Φ=qπ₁−a_qπ_q+π_q²的proper迹精确读B′。R4543真谐CM有理α_k经固定xω原函数的半log损失给留数L_k，误差floor((k−1)/2)，首位可Cartier移到固定cusps。R4547完整除点均值给λ+Σc_s x(s−P*)，误差≥j−1；真有理近似k=2h+1读h位，首位仅原cusp单E[p]迹。固定全局点格给正密度p的低height真样点；不自动界读数height。
 
-**跨p母列与真分母。** R4535固定split L的两真CM普通切向保留原K¹母列；任意有限深度及非零有限U_d组合的全局系数秩≳X/logX，Baker–Brumer后无有限代数Fourier基，非原投影非零。R3702真满秩det每坏p整行含p^{4v_p i}，全坏迫分母≥(3/2+o(1))NlogN。R3710全Weil平均≈X²/log^{1/3}X（差loglog因子），常数依固定前缀，不能直接N→∞。R3706能有限删任意固定split集，R4527给同源splitℓ权2 Serre形式。R4531固定K系数F复半径1、house≪n^{-1+ε}；s=min vB′有限时首非整p^{2s+2}、半径p^{-1/((p−1)p^{2s+1})}，两导零则全整。split分母可限任意1 modm，稀薄支撑仍不界高度。
+R3722的实际BSV类Z_et沿s=(p−1)p^j、除p^s s!后读B′；R3726、3730两原q分支的数值及整个global adjoint类真相等。R3734另一Artin输入固定时四个偏导均−L_C logγ B′/(2p)。R3738逐个真CM高权(2,2m+1,2m+1)给Z_et/[N^(2m−1)(2m−1)!]=−2c_*^m P_even Bξ(γ^(2m)−1)/(p+1)；Kato/Greenberg消三分量，剩Dξ⁻¹(Dbar/D)^(2m)真二位类，固定p除有限m皆非零，不排原高消失阶。R3742最小m=(p+1)/2的vZ=2等价B′单位；Sym^p邻格及固定权3 Hecke筛把指定p除后全局类真modp降为(2,p,p)对角，未给整dR比较。
 
-**旧真格与直接上界均保留。** R4191–4507权2p块T²=pu，R4519校准u≡1；U/p=−S*Q_p(NA)，首球各色有非零横向量不迫两全和非零。R4392–4400原二次中点whole BK长度=2vW及有向V/p=(q/p)3k/(q−1)·U/p；R4511–4515真wild权2 level27p²同块秩4，R4523其权2p Galois表示扭后模(√p)³等于首层CM，异权滤过不可删。R4167–4187固定λ、eta卷积、两独立首项及R3694全n正有理母列Q_p(B(p²n)/B(n))=−144(U/p)a_nf₀保留；signed实log界非height。两组公开Actions独立核原全壳/首球及范一积/toric moment，有限例不代无穷性。
+**保留全部原格与分母。** R4539、4416反色权p+3唯一CM线精确读(logγ/p)B′≡−U/p，γ≡1+pδ时B′≡−U/(pδ)；Greenberg非零不界v_p。R4408真RC块T²/p≡2，R4191–4519权2p块T²/p≡1；首球各色横向非零不迫全和。R4392–4400二次中点whole BK长度2vW，R4511–4523真wild秩4块与模(√p)³CM同余保滤过。R4412固定十一素两Hida切向满秩、R4535固定split L原K¹母列无限秩，均须传原mean投影。
 
-R3682、4384–4388：s_q=2+dimSha[p]，v(c_{p+j(p²−1)})+j≥min(p,s_q)；前四固定旧域无扭权任一<4即原whole usual为0。R3666–3678原非中央A、Cartier残数、U²原槽、R3686 Hesse全迹及R4360–4380原偶Rankin行的整signed轴=whole BK有限格均留，仍缺独立上界。R4296–4336固定389a双塔保整个VpSha，真cap/torsor仅条件下界≥6ns−O。E225全尾留数、伴随互补跳p+2、增长字段坏阶、E−39十二次核、E41混合迹、Kato全content及R3602真超指数分母障碍均保留。
+R3702全坏det迫真分母≥(3/2+o(1))NlogN；R3710全Weil平均≈X²/log^(1/3)X，固定前缀常数不可任意N→∞。R3706有限删split集、R4527真Serre母列、R4531固定F的有限坏阶首非整/半径仍留；R4420已证首X项至少≫logX个实际新split外分母，不能用稀薄支撑冒称整数。R4167–4187固定λ/eta卷积、两组公开Actions、R3682与4384–4388前四纯旧权上界、R3666–3686原Cartier/Hesse槽、R4360–4380整signed轴均保留。R4296–4336固定389a双塔保整个VpSha，真cap/torsor仅条件下界；E225全尾、E−39十二核、E41混合迹、Kato全content、R3602超指数分母障碍亦保留。
 
 R3317、3321 对每个良素导子都取 $M_q$ 为 $q-1$ 去固定坏集，$J_q=M_q/\gcd(M_q,H_q)$。[惰性导子律](notes/2026-12-13-an-exact-law-for-the-untrimmed-tame-symbol-at-inert-conductors-and-an-identity-between-its-densities-and-those-at-fully-split-conductors.md) $\Pr(p^k\mid J_q)=(1+p^{-2})(1-p^{-5})^{-1}p^{-t_p-k}$，$t_p$ 为整个通常长度。已知 $J_q/\mathrm{rad}(J_q)$ 极限分布的支撑由且仅由有限主部素数生成。须证明该支撑不能有限生成。R3776、3780 表明，拟统一 $c_p$ 的定标一动机须包含原有理点的两个方向；有限列 Steinberg 辅助商及环类域上的除点均不能代替。
 
