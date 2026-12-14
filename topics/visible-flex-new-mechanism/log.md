@@ -381,3 +381,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 11:52:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。累计实标签并重价线搜索，按实际靶的逆标导数加压，筛全非线性焦/支撑余。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
 
 - 2026-12-14 11:54:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。极邻四阶和全角势，所验16姿峰166.39，t23由258.85至93.72，除t0/t3外14姿均<95.13 ppm。
+
+- 2026-12-14 11:55:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。保面积四阶极端势与同一无迹对称场作投影，指数化后在实际移动参考标上再价。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
