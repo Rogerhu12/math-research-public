@@ -36,7 +36,7 @@
 
 [整球真实时间](notes/R940-recovering-the-entire-material-clock-from-physical-parallels.md)。自由腰材.30062，23段12阶自由1434 ppm，冻结双十阶靶2315→1456 ppm，两者空间网全时管余量正。
 
-[第十一端对](results/R940-an-exact-large-isometric-noncongruent-pair-on-a-single-thick-sphere-motion.md)实际管>.21245、终材>.6383、同g非全等，正片反号。[切向峰也排除](results/R940-the-focal-bound-closes-the-tangential-exception-for-all-single-rotation-modes.md)旋转中面任单模相反端有初焦界及正片不反号则材幅<.298D。二六混模仍翻号。续[第九姿新时段](notes/R940-shared-physical-changes-and-a-continuous-interval-at-the-sixteen-level-ninth-position.md)。
+[第十一端对](results/R940-an-exact-large-isometric-noncongruent-pair-on-a-single-thick-sphere-motion.md)实际管>.21245、终材>.6383、同g非全等，正片反号。[切向峰也排除](results/R940-the-focal-bound-closes-the-tangential-exception-for-all-single-rotation-modes.md)旋转中面任单模相反端有初焦界及正片不反号则材幅<.298D。二六混模仍翻号。[第九姿新时段](notes/R940-shared-physical-changes-and-a-continuous-interval-at-the-sixteen-level-ninth-position.md)全五姿及9、27各扩±.00003，分离网全时.99736 ppm、焦.99989。续扩段连通。
 
 [凹高芯与双桥三证](notes/R940-three-concave-height-bridge-certificates-and-the-original-B-cap-index.md)。整腰、双桥同g，D初<9.562、管>.99、材>3.156。壁桥间初路<1.254而末弦>1.330，四盘须改初形。
 
