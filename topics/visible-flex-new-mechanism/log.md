@@ -452,3 +452,4 @@
 - 2026-12-14 14:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [三镜弧速四个矩](scripts/r940_the_first_four_physical_speed_moments_on_every_mirror_in_the_joint_quartic_fit.py)。285真姿跨腰对应首三余弦速度矩及总长，腰奇矩全时向零，余6共同未知；3414行共同投影。
 
 - 2026-12-14 14:01:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。49300497431双侧单次控制，51区外领17格未过76.4，96区两格未过76且后续步采样价不动。
+- 2026-12-14 14:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 B [植入圆盘消除任角畸变的全核](results/R940-an-open-round-disk-removes-the-entire-nonlinear-angular-stress-kernel-at-arbitrary-distortion.md)。真圆区对λ及log λ具有同一泊松数据，Bochner迫λ=1，全域椭圆延拓。全频零应力等价于同g完整恢复，有限紧类门尚无实值。
