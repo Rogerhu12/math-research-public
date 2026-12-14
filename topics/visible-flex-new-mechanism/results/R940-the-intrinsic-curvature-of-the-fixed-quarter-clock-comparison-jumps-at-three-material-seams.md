@@ -71,3 +71,38 @@ $$
  \langle X_{uu},X_{vv}\rangle-|X_{uv}|^2
 $$
 for a parametrization $X$. Direct product differentiation gives this identity for smooth $X$ by cancellation of all third derivatives. For $C^2$ maps it follows in distributions by local smoothing in $C^2$, since the metric converges in $C^1$ and the displayed right side converges uniformly. The Christoffel terms remove exactly the tangential products of the second derivatives. Hence on a smooth cell equality holds pointwise by continuity. The extrinsic expression with normal projections is continuous across the seam for any $C^2$ immersion, since the differential retains rank two there. This contradicts each pair of disjoint intervals. The obstruction applies to the specific fixed comparison. The physical reference motion remains a certified approximate solution at its earlier 74.75 ppm bound for a different smooth comparison.
+
+## A local rule for changing the target
+
+**Proved.** Consider a fixed material chart and a $C^2$ rule
+$$
+ h=\Phi(p,G_1,\ldots,G_m)
+$$
+from a tuple of positive definite first fundamental forms at one material point to a positive definite form. The inputs come from arbitrary $C^2$ immersions of a patch that are smooth up to a straight interface on each side. Suppose the one-sided Gauss curvatures of $h$ always agree at the interface, for every such choice of immersions and every interface direction. Then on the full product of positive definite cones
+$$
+ \Phi(p,G_1,\ldots,G_m)=Q(p)+\sum_{i=1}^m w_i(p)G_i.
+$$
+Conversely any such $C^2$ coefficients preserve agreement of the two curvature limits wherever the result is positive definite. If the rule fixes the diagonal, $\Phi(p,G,\ldots,G)=G$ for every $G$, and gives positive forms for all positive inputs, then $Q=0$, all weights are nonnegative and they sum to one. Permutation symmetry in all inputs forces equal weights.
+
+To prove this choose linear coordinates with transverse direction $n$ and interface direction $t$. Brackets denote the jump across the interface. The tensor is $C^1$, and mixed derivatives involving a tangential direction have matching one-sided traces by tangential differentiation of the common first jet. Consequently the curvature formula gives
+$$
+ [K_h]=-\frac{[\partial_n^2 h](t,t)}{2\det h},
+ \qquad
+ [\partial_n^2 h]=\sum_i D_i\Phi\,[\partial_n^2 G_i]
+$$
+in this basis. For each individual immersion $X$ the only possible jump in its third derivatives is the pure transverse one. In the dual basis write $\nu(n)=1,\nu(t)=0$. Then
+$$
+ [\partial_n^2 G_i]=\nu\otimes a+a\otimes\nu,\qquad
+ a(v)=\langle[\partial_n^3 X_i],dX_i(v)\rangle .
+$$
+Every such $a$ is possible at an arbitrary tuple of forms. Take affine immersions with the prescribed Gram matrices at the point. Modify the chosen one by adding $y\max(x,0)^3/6$ in the transverse coordinate $x$, choosing $y$ to give the two desired dot products. This is still a local immersion on a sufficiently small patch. It leaves all other input jets unchanged. Thus for every $t\ne0$ the linear map $L=D_i\Phi$ preserves the plane of symmetric tensors $A$ for which $A(t,t)=0$.
+
+The dual of $L$ therefore has every rank-one evaluation $A\mapsto A(t,t)$ as an eigenvector. Its associated eigenvalue depends continuously on the direction of $t$ and belongs to the finite spectrum. The projective line is connected and the evaluations span the dual space. It follows that $D_i\Phi=w_i I$ at each tuple. For any input component $b$ of matrix $G_j$, pick a different component $a$ among the three independent entries. Equality of mixed partial derivatives gives
+$$
+ \partial_{(G_j)_b}w_i=
+ \partial_{(G_j)_b}\partial_{(G_i)_a}\Phi_a
+ =\partial_{(G_i)_a}\partial_{(G_j)_b}\Phi_a=0 .
+$$
+Integration on the connected product gives the asserted affine formula. The coefficients inherit the stated regularity in $p$ by evaluating on fixed tuples. The jump identity proves the converse directly. The diagonal condition gives $Q=0$ and unit total weight, and a negative weight is impossible by taking just that input to be an arbitrarily large multiple of the identity.
+
+This is a classification of rules preserving the seam condition for **arbitrary** input jets. An individual motion can have special cancellations. It does not impose an affine restriction on metrics obtained by solving a spatial equation or by smoothing across labels. For constant nonnegative weights summing to one, the actual comparison is also the Gram tensor of the $C^2$ immersion formed by stacking the positions $\sqrt{w_i}X_i$ in a Euclidean direct sum. This supplies continuous intrinsic curvature without implying isometric realizability in three dimensions.

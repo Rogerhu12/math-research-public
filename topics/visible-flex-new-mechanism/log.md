@@ -252,3 +252,4 @@
 - 570姿非线性中心出现严格内禀K径缝跳，不能作C²精确靶；根停止沿它加密，改为同570真实姿态的固定等权仿射Gram平均。该目标与C的加权/多权全时方案不同，继续实际首姿自由腰求解。
 - 2026-12-14 19:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [72整姿实改](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md)。40步靶试值误差未压住，训练74.99999，八分细网85.30147且焦1.000839。靶已排精确解，转固定光滑权重平均。
 - 2026-12-14 19:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_minimize_the_true_spectral_peak_of_a_constant_convex_combination_of_quarter_time_metrics.py)。取消有K跳的点态非线性靶，求所有570真实姿态的一组常凸权。固定十进制权重，在两张细网按实际全向谱及两种内时加密独验。
+- 2026-12-14 19:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [一般点态规则](results/R940-the-intrinsic-curvature-of-the-fixed-quarter-clock-comparison-jumps-at-three-material-seams.md#a-local-rule-for-changing-the-target) 对任输入、任缝保持曲率连续当且仅当对各张量作标量系数仿射和。固定对角且恒正定时为凸权。续真实运动权重实算。

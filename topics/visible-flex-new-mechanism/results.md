@@ -1,6 +1,6 @@
 # results：当前结论与完整历史索引
 
-- [570姿靶的三处真K跳](results/R940-the-intrinsic-curvature-of-the-fixed-quarter-clock-comparison-jumps-at-three-material-seams.md)。原十一处改动的570项固定75 ppm中心在三个实径缝的内禀曲率有跳变，排除该靶的C²精确浸入。未排平滑近似或另一靶。
+- [570姿靶的三处真K跳](results/R940-the-intrinsic-curvature-of-the-fixed-quarter-clock-comparison-jumps-at-three-material-seams.md)。原十一处改动的570项固定75 ppm中心在三个实径缝的内禀曲率有跳变，排除该靶的C²精确浸入。未排平滑近似或另一靶。[一般点态规则](results/R940-the-intrinsic-curvature-of-the-fixed-quarter-clock-comparison-jumps-at-three-material-seams.md#a-local-rule-for-changing-the-target) 对任输入、任缝保K连续当且仅当对各张量是同一组仿射标量加权。
 
 - [十一处改动的任靶下界与第十二处实际修正](results/R940-disjoint-actual-quartic-controls-and-one-spectral-comparison-over-the-entire-motion.md#two-actual-times-nearly-attain-the-bound-before-a-twelfth-change)。原十一改任共同靶>74.74843790108 ppm；在迫价点改33侧时记录后，40对完整支撑<74.25，整球仍<74.75且初径、双宏和管保留。
 
