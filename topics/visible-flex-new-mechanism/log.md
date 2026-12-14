@@ -294,3 +294,4 @@
 
 - 2026-12-14 23:36:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 由双特征脚初角给出恒负带法向转率上界，指数κ示例有序帽前须留真实角差过渡。 results/R940-a-minimum-outward-turn-and-belt-width-for-two-equal-mirror-meridians.md。
 - 2026-12-14 23:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [变率底双轴可达域、连续真锚及凸性](results/R940-both-axis-chords-over-an-arbitrary-turning-floor-and-a-continuous-lift-through-prescribed-poses.md)。给出任意材料率底和率顶下的双轴半弦精确可达域与两次单调反演。紧内域全时路径保任意有限真锚、C¹角和一致Lip曲率，常率顶时域凸；适用固定负腰，余双盘未解。
+- 2026-12-14 23:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 更新physical-parallels工作流与[计算源](scripts/r940_nondimensionalize_both_cumulative_half_chord_constraints_at_the_true_turn_floor.py)，原稀疏消元245行恢复，39行未过，改二次尺度平衡切向约束和位置差，增设转角双向余量，仍双重独立积分。
