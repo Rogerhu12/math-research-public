@@ -19,19 +19,21 @@ def smoother(x):
     x=np.clip(x,0.,1.)
     return x**3*(10+x*(-15+6*x))
 
+HARD=1.025
+
 def basis(v,s,m,n):
     v,s=np.broadcast_arrays(v,s)
     z=np.sin(v);c=np.cos(v)
     # A smooth enlargement of the given hard set. On the radial continuation
     # the pointwise shoulder is fully free, including the pole.
-    vr=np.minimum(np.abs(v),1.035)
+    vr=np.minimum(np.abs(v),HARD+.010)
     upper=np.arccos(np.clip((-.157+.29*(np.sqrt(np.sin(vr)**2+.0001)-.01))/np.cos(vr),-1.,1.))
     gs=smoother((np.arccos(np.clip(np.cos(s),-1.,1.))-upper-.003)/.31)
-    gv=smoother((np.abs(v)-1.032)/.21)
+    gv=smoother((np.abs(v)-HARD-.007)/.21)
     gate=1-(1-gs)*(1-gv)
     # Extend the hard-edge clock smoothly after the end of its clamp.
-    hold=smoother((np.abs(v)-1.029)/.004)
-    sv=np.arccos(np.clip((-.157+.29*(np.sqrt(np.sin(1.032)**2+.0001)-.01))/np.cos(1.032),-1.,1.))
+    hold=smoother((np.abs(v)-HARD-.004)/.004)
+    sv=np.arccos(np.clip((-.157+.29*(np.sqrt(np.sin(HARD+.007)**2+.0001)-.01))/np.cos(HARD+.007),-1.,1.))
     gg=smoother((np.arccos(np.clip(np.cos(s),-1.,1.))-sv-.003)/.31)
     gate=(1-hold)*gate+hold*(1-(1-gg)*(1-gv))
     vkn=np.r_[[0.]*3,np.linspace(0,1,m-2),[1.]*3]
@@ -53,17 +55,18 @@ def jets(v,s,m,n):
     return [B,(pu-mu)/(2*step),(pv-mv)/(2*step),(pu-2*B+mu)/step**2,uv,(pv-2*B+mv)/step**2]
 
 class Sphere:
-    def __init__(self,model,shape,pose,m,n):
-        self.m=model;self.t=model.t
+    def __init__(self,model,shape,pose,m,n,positions=None):
+        if positions is None:positions=np.arange(len(model.t))
+        self.m=model;self.t=model.t[positions]
         with torch.no_grad():
             p,t,closing,h,normals,F,E,II=model.data(shape,pose)
             dv=lambda q:model.gradients(q,1,model.dv)
             ds=lambda q:model.gradients(q,2,model.ds)
             cs=model.cv[...,None]
             self.c=torch.cos(array(model.v))[None,:,None].clamp(min=.02)
-            self.base=[p,cs*t,dv(p),cs*ds(t),dv(cs*t),dv(dv(p))]
+            self.base=[q[positions] for q in (p,cs*t,dv(p),cs*ds(t),dv(cs*t),dv(dv(p)))]
             self.close=float(abs(closing).max())
-        self.tbas=array(BSpline.design_matrix(self.t,np.r_[[0.]*3,[0,.5,1],[1.]*3],3).toarray())
+        self.tbas=array(BSpline.design_matrix(self.t/self.t[-1],np.r_[[0.]*3,[0,.5,1],[1.]*3],3).toarray())
         sj,vj=np.meshgrid(model.s,model.v)
         self.b=[array(x).reshape(-1,3,m*n).permute(1,0,2).contiguous() for x in jets(vj,sj,m,n)]
         self.loc=None
@@ -86,7 +89,7 @@ class Sphere:
             x0=x/h;q1=(y-y0*x)/torch.sqrt(h*det);q2=(z-y0*(2*y-y0*x))/det
             center=(x0+q2)/2; spread=torch.sqrt((.5*(x0-q2)).square()+q1.square()+1e-14)
             return torch.maximum(abs(center-spread),abs(center+spread))
-        j=np.array([int(np.argmin(abs(self.t-t))) for t in np.linspace(0,1,5)])
+        j=np.array([int(np.argmin(abs(self.t-t))) for t in np.linspace(0,self.t[-1],5)])
         A,B,D=a[j].mean(0),b[j].mean(0),d[j].mean(0)
         metric=eig(A,B,D,a-A,b-B,d-D)
         focus=.206*eig(a,b,d,aa,bb,dd)
