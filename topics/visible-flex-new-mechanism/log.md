@@ -122,3 +122,4 @@
 - 2026-12-14 21:34:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 完整镜面 C² 嵌球两侧 Fermi 正常领各宽 πR/2，含 C² 极限、紧参数 Jacobi 导数；另加全管时覆盖 |z|<R，水平截面管≥√(R²−z²)。
 
 - 2026-12-14 21:34:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 上次Arb对象不能经多进程序列化，改传每个积分的两个有向端点并按闭区间恢复。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
+- 2026-12-14 21:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_a_second_level_of_displacements_with_the_same_exact_positive_waist_and_fixed_realized_tensor.py)。新正腰与横速固定后，六个实际姿态用同一中姿张量，在第一层上增加240角和近腰28个径结。
