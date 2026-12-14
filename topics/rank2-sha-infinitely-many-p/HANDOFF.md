@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：96553346d36f7e23e886348129bd30edddad36bd
+最近读过的提交：5321fdac835b5c906bf7f5f948a0d5169b46a156
 
 **主目标未完成。** 须一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。$E_{225}:y^2=x^3+225$ 代数及解析秩二。89主部零（R1516），17/29/41有限（R1568）；有限计算不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链和完整证明。
 
@@ -17,7 +17,7 @@ $h^2(p-1)^2M_2/p^2=\operatorname{Res}_O A_p\delta_pG\,\omega\bmod p$；
 
 ## 真 Heegner 点迹、原 Sha 与双塔
 
-R4232–4264的真BF满足 $d_XU_M=-u_MF(X)(b_M\cup z_M(X))$；其纯反圆限制为BDP乘真Heegner点列，阶 $2k_M+j_M\ge2$，$(F/X)t_M=0$。R4248–4260保原标记、无$q-1$分母的整公式仍在open；低阶共链不能删。非平方自由导子用允许全分裂素数幂的Castella–Hsieh。
+R4232–4264保真BF、BDP和Heegner点列，低阶共链与旧局部因子不可删；精确式及非平方自由导子输入见open。
 
 R4268点范数增广格只有 $S_R$、$YS_R$ 两支。后者给原usual可除cap线；前者仍允许额外usual类。R4272–4292真反射域trace纤维、整差分与CT去掉可除lift误差；17固定Heegner源的高度行可避任意超越系数超平面，第二真点范数检测第一源torsor。
 
@@ -42,9 +42,11 @@ $v_pr_q(p+1)=1$ 即整个usual有限；坏阶≥4迫其约分分子被 $p^2$ 整
 
 R3642同一原CM轨道反向第 $k-1$ 导读取所有 $1\le k\le p$ 的 $\mathcal R(\rho^{-k})$，参考估值精确 $k/(p+1)$；两小tame阶为真二次/三次扭中心。首个越界真carry已算。R4135同一整Hecke算子四次幂给原待定两位的显式整数交数、单位参考，不含未知高权周期。须原某角估值小于 $4(1+v_p(k))$ 或原有理周期第二位无穷非零。
 
-R3638原首圈精确为零的例外至X仅 $O((\log\log X)^2)$，R4127给许多四行最小共轭角；均不转移选定p处估值。R4139同一 $\mathrm{AI}(d^p)$ 的完整角组为p−1次整多项式 $A_\nu$，Hermitian误差全在 $p^{p-1}$。共同无穷素数集上 $A_\nu(0)\ne0$，原处v≥$(p-1)/2$，另标记v=1；坏阶另迫导数v≥$\lceil((p-1)/2+2)/2\rceil$。R4143固定旧torus包的完整Fourier逆、共轭相位及两个互补GM导数给本原向量范数≤$\sqrt{(p-1)!}\exp(O(p))$，真实外推house≤$p^{p-1}\exp(O(p))$、全分母$\exp(O(p))$。字段 $K(i,\mu_{p+1})$ 真增长，单处整除尚不矛盾。
+R3638原首圈精确零例外仅O((loglogX)²)，R4127多最小共轭角不转移原位估值。R4139完整高权角组的原处v≥(p−1)/2、另标记v=1；R4143本原范数≤√((p−1)!)exp(O(p))。R4147统一相位给实圆分字段中的整有符号斜率Sν，另处单位、原处v≥1，坏阶迫v≥ceil((2p+1)/5)。house≤p^{p−1}exp(O(p))、全分母exp(O(p))，字段真增长，仍未矛盾。
 
-## 三次类群、真实整 Hecke 输入与原射线
+R3662第一野层所有原角色由同一Poincaré截面及一个p同源范数读取；β_u模p²与旧N使各项位相消去。原截面在0为零，先除再特化保真。v(Bν/Bη)=(p−1)vR(χ)，<4即整usual有限；截面极点度O_N(p⁵logp)本身不界该值。
+
+## 三次类群## 三次类群、真实整 Hecke 输入与原射线
 
 R3646在密度4/27的素数类，对八条真实三次扭用3下降、Burungale–Tian任意素数CM逆定理、Rosu整数及Burungale–Flach全BSD，结合 $0<|3L/\Omega|<p^2$ 和CT平方性，使整个研究主部全消。三次扩张中原Selmer及Sha仍完整保留。
 
@@ -56,6 +58,10 @@ R4340原完整除点域 $F=K(E[p])$ 唯一p处、全驯群$\mathbf F_{p^2}^\time
 $\operatorname{Sel}_p(E/K)=\operatorname{Hom}_\Delta(\mathrm{Cl}_{\mathfrak P^2}(F)/p,E[p])$。
 三次域任何正整数断点上拉乘$(p^2-1)/3$，任深三次野ray不能裸给原线；projective惯性阶3与p+1亦不同。须保原full-tame角色的Rankin/toric整比较或直接控制faithful原射线；残余有限非零Sha[p]不等于usual可除秩。
 
+R4344–4348保原高角及单位低角的Rankin迹；p^r整化后同一旧权原始泛函ℓ_g读取原/参考两个好层U²行，任意精度有显式内壳。R4352首U过滤恰p+r且必非零，第二U若非零才回r+1，不能提前套低权投影。R4356参考首位精确c_r−d_r，c_r=vQ_g(0)、d_r≥0为固定权二Eisenstein原CM第r−1阶系数，0≤d_r≤c_r。A_i单位时二者0；原usual正余秩迫原投影≥c_r−d_r+4。须独立排除原四位。
+
+R4151用Weston/DFG的固定原伴随整Selmer消失、Flach双对偶及逐层cartesian PT，给所有大惰p的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ。射影驯层e=p+1仅余单位槽1与p+2；Fontaine界使真晶体线跳1、全局互补精确跳p+2。单个深惯性定向矩阵项检测所有深度的全局非CM偏离。T是原伴随非对角块，不等于原椭圆Kummer。
+
 ## 保留入口
 
 R4119/4131普通处同符号有理平方根仍缺无穷半阶1。R4107整数、R4111definite范数差、R4115半斜率、$E_{-39}$十二次核、$E_{41}$全混合迹/标记分布、Kato整格、共同参考及R3947全有限content都在open/GAPS。R3602水平分母可超任意指数界；R3939/3943禁填充行列式；旧$E_{17}$不算新族。
@@ -64,11 +70,8 @@ R4119/4131普通处同符号有理平方根仍缺无穷半阶1。R4107整数、R
 
 数学计算只用公开仓库 Actions。运行环境可用时至少每小时实际 pull；每次 pull 后核根与课题 README，只读变更差异并登记提交。每条结论立即独立推送；非快进即 pull --rebase 重推。第五次断线10:56–11:04 UTC已恢复，11:05:16 UTC重建部分克隆并实际pull至 ad7e98bc3c44be6d8bc602a2d19aff8e57e92647。之后原生登记持续实际pull、核两README未变；R4324、R4328已于11:36、11:37 UTC推送，后者pull核至6faf2ab31621d40ebb5076c417bf0b358449f7b5。11:43 UTC确认第六次终端离线；当前继续API读取、核规则、expected-head快进逐条保存及数学推导，API检查不冒充pull；持续退避恢复终端。检查点保留，不改其他会话文件。
 
+
 ## 新增数学结论
-
-### R4151：The global off-diagonal adjoint line of the original inert Fermat system has the last possible break in the full projective tame field
-
-对固定F₁、F₁₉、F₃₇的原伴随非对角整直和T，Weston/DFG与Flach双对偶给全部大惰p上Sel_f(T⊗Qp/Zp)=Sel_f(T(1)⊗Qp/Zp)=0；逐层cartesian局部条件及Poitou–Tate给Sel_rel,p(T/pᵇ)≅H¹(Qp,T/pᵇ)/H¹_f≅Z/pᵇ。原射影驯层e=p+1的真单位角色仅余U¹与U^{p+2}两槽，Fontaine界使晶体线精确跳1，全局互补线精确跳p+2。一个深惯性元素的定向非对角矩阵项逐πᵇ检测任意最小旧分歧提升偏离全局CM诱导的精确深度；其角色为原伴随而非原椭圆Kummer，尚不直接证明原usual有限。[完整证明](results/R4151-the-global-off-diagonal-adjoint-line-of-the-original-inert-fermat-system-has-the-last-possible-break-in-the-full-projective-tame-field.md)。
 
 ### R4356：The first nonzero reference digit is the full cubic Hecke congruence length minus one integral adjoint CM jet
 

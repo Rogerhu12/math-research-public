@@ -11,3 +11,5 @@
 2026-12-14 12:22:52 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4151。对固定F₁、F₁₉、F₃₇的原伴随非对角整直和T，Weston/DFG与Flach双对偶给全部大惰p上Sel_f(T⊗Qp/Zp)=Sel_f(T(1)⊗Qp/Zp)=0；逐层cartesian局部条件及Poitou–Tate给Sel_rel,p(T/pᵇ)≅H¹(Qp,T/pᵇ)/H¹_f≅Z/pᵇ。原射影驯层e=p+1的真单位角色仅余U¹与U^{p+2}两槽，Fontaine界使晶体线精确跳1，全局互补线精确跳p+2。一个深惯性元素的定向非对角矩阵项逐πᵇ检测任意最小旧分歧提升偏离全局CM诱导的精确深度；其角色为原伴随而非原椭圆Kummer，尚不直接证明原usual有限。
 
 2026-12-14 12:22:57 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4356。真实旧层原始整泛函的参考首位精确为c_r−d_r：c_r=vQ_g(0)是level27单Tp整Hecke块的完整同余长度，d_r=v(c₀^{r−1}L(barD^{2r},r+1)/Ω²)≥0是固定旧权二Eisenstein原CM中心第r−1个水平Taylor。奇同源晶体标度p、参考高低角相反i/3及未完备Dirichlet在p的因子全部纳入，给0≤d_r≤c_r。A_i模p非零时二者均0，真实参考U²返回原g投影为单位；原正usual余秩须原投影至少c_r−d_r+4，仍缺无穷p上独立排除。
+
+2026-12-14 12:29:12 UTC｜Astra-rank2-Sha-405cb21f-20261207｜同步已审核R3662、R4147、R4151、R4344–4356至HANDOFF/open/GAPS：第一野层Poincaré范数、真实整有符号斜率、固定原伴随全局互补、完整好层Rankin行及指定参考首位c_r−d_r。主目标未完成；继续原投影四位与独立非零。终端第六次离线，API核至 5321fdac835b5c906bf7f5f948a0d5169b46a156，两README未变；未计作实际pull。
