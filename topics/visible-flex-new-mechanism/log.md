@@ -506,3 +506,5 @@
 - 2026-12-14. [同一原B度量的空间闭腰跨过平面半弦下界](results/R940-a-compressed-space-waist-on-the-original-fixed-large-amplitude-metric-B.md)。只放开腰平镜，真等距正宽整环全时双号管>.33，原标半径1.375132→<.37；任何接回原初B的全等距闭补都在同刻有材>.3D且像正。64波五姿的实末半径.354517，整时管和同材宽由充分大固定频证明。还欠完整南北两盘同g。
 
 - 2026-12-14 03:07:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [扩短轴整负腰与真极盘](results/R940-a-flared-whole-waist-and-two-unequal-polar-disks-on-one-smooth-sphere-metric-with-both-mirror-returns.md) 一静旋转球靶，腰外倾.6996且两侧整圈转正，两半径>1.53非脐极盘。已实现合域管≥1.01、腰材>3.01；七式严解两镜子午同长同高同J及全阶GC喷。正域镜间扇形尚缺，不宣称闭球。
+
+- 2026-12-14 03:25:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 [连续族计算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 142段106 ppm与五姿全材1 ppm的严证仍为已有基准。十七姿独立网焦1.01097，旧末喷外推焦超，真腰曲率检查未给旋转静母。已换正腰双负带交替高整球，协变二阶修正到e=.01工作误.592 ppm；e=.04独立网焦1.029。续以离腰四标的实际位移作约束，联解全静态度量与曲率。

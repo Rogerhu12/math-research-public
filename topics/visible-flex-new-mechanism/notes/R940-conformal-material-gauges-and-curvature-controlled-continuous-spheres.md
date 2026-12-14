@@ -184,3 +184,32 @@ The largest reported unit-speed defects at s=1.6 are 8.05e-7 and 1.52e-6 in the 
 The direct report SHA-256 is dc553798eb86808dcbc57193eca204691fc79ee8f955b2c1b0f28a16595ad9a5, with archive 16712362315 SHA-256 b2690681de1b220232049cdb9b6265cd46fdbd188707a9af0fe7fffb8b06c9aa. The thirteen-angle clock report SHA-256 is 2254fca408b9f0e7c936f908f855deb42c99e35f8986650fe8f9048d456a3227, with archive 16712297241 SHA-256 6da7b63bf98282a290ac5c10a36c8cf738d2fdd45940634104bbd7d31248db76. Its middle and initial clock arrays have SHA-256 18dcf0267e97683ef54ee450c11ed598423d247857ec653c01e434f3b788e69c and 42fc72ec8e422ad90f540f5a6ead0940f06061d7eec316728b0151e10e5f21b7.
 
 The next static input uses the already proved compact odd resonance with a positive equator and two saddle belts. Its complete Cartesian half-sphere has a regular analytic polar chart, and the opposite half is fixed by the quarter-turn and height-reversal symmetry. The new computation varies actual positions and one radial metric at finite amplitude. It is an input search. Its changes of metric must not be counted as refinement with a frozen target.
+
+## A complete alternating-height static input at finite amplitude
+
+This calculation uses the [compact odd reference](../results/R940-a-compact-odd-resonance-between-an-elliptic-waist-and-a-regular-pole.md). The positive-equator construction and its small-amplitude existence theorem were already proved. The present calculation tests actual finite Cartesian positions, with a single radial comparison metric for each solved static input.
+
+[Position solver](https://github.com/Rogerhu12/math-research-public/blob/d1b0ed832a5e615f44a89044928a0fa66e70965a/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/d1b0ed832a5e615f44a89044928a0fa66e70965a/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49202457006.
+
+The meridian coefficient has three smoothed finite blocks followed by a constant positive tail. The fixed smoothing width is .018. The odd linear mode is shot to the decaying tail. This gives q=.2523774500088842 and reference pole height 1.0001299384071058. Quintic radial splines are joined through their complete two-jets to regular rational polar powers. The horizontal frequencies are odd and the vertical frequencies even. Their parity at the equator enforces the quarter-turn with reversal of height on the reflected half. These constraints specify a complete spatially C² position map throughout the solve.
+
+The angular metric component is fixed to that of the reference. The longitudinal component is the exact angular mean of the current longitudinal first form. The optimized residuals are its angular variation, the mixed first form and the angular first-form error. This makes the comparison tensor rotational. It also means that changes of that tensor during the input search are not fixed-metric refinement.
+
+A first run without control of the spatial second derivatives reached a curvature constraint already at e=.02 and retained a relative error about .014. The revised solve penalizes all three covariant components of the Cartesian Hessian relative to the reference metric. Its actual continuation gave these working-grid values.
+
+| Waist control e | Relative operator error in ppm | Focal factor | Four-label material lower bound | Radius upper estimate from sampled positions |
+| --- | --- | --- | --- | --- |
+| .005 | .159997766 | .820031306 | .012077982 | 1.000160861 |
+| .010 | .591882466 | .848741043 | .024092742 | 1.000421844 |
+| .020 | 8.32143414 | .865559861 | .041814762 | 1.008917550 |
+| .040 | 2604.56584 | .994999973 | .087996516 | 1.004973362 |
+
+Here the focal factor is the maximum absolute principal curvature multiplied by .2 times the largest sampled position norm. The origin is fixed by the imposed finite group. Twice the true maximum norm would bound the diameter, but the table only samples that norm and the curvatures.
+
+The independent grid at the final .04 control returned 2610.894356 ppm and focal factor 1.0291469804, with the latter at x=3.39522220655, theta=pi/2 on the interior chart. Thus this final field has no tube certificate. The smaller rows have working measurements only, and the computation does not supply the macroscopic ratio.
+
+The infinitesimal fitted position field has projected linearized strain 2.5061063e-5 per unit e on the working grid. This measures finite spatial approximation of the known exact mode. The directional derivative audit also retained the expected quadratic contribution of its finite probe. It is not a proof that the discretized mode is exactly in the kernel.
+
+The saved static-1.npz at e=.01 has SHA-256 f3662657b2ea342e93b9d5ebb777180f19ae246414f6a6250683ea208612c0b9. The e=.02 and .04 files have SHA-256 990f11c51ee63981a0105e7e42e3c5535c8e9599b98cc1c76bee0a38af5de0f0 and aec7666f313f746581ecf019e43ebaa76089e5ccaf7919d76b4ecff1c64fd0dc. The report SHA-256 is ab767cec8a83b1c3129f11552bf04b2a3ae2ded986857083b4d857ada0df2f0e, with archive 16713895367 SHA-256 a38ad07c231573e4d971921d9cb8f779244fb6f8a1d93b8f6ad3930caf8bc84e.
+
+The next continuation controls a physical four-label displacement away from the waist and includes curvature constraints on the actual field. This permits the waist coefficient to adjust. A completed static rotational input would still need an actual change of image and refinement with the metric and all physical parameters fixed.
