@@ -383,3 +383,5 @@
 - 2026-12-14 13:24:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md) 已启动第9同g精化与C3闭球求解，腰C²、正则极和真弦线性约束内置；先校正实际误差再增弦。[同g精化记录](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 最佳实际约.00004316 ppm，此后加密和cofactor未再降；自由g三剖面.042为.91394 ppm、九剖面.041为.45869 ppm，真弦.072实际.25910 ppm正在向.073续；宏幅及真换像仍缺，整族界见C节。
 
 - All twelve jobs in run 49295253890 cover all 24,480 spatial cells of the actual 79-ppm motion with zero unresolved time intervals for the two axial supports. Applied the stronger original .298749 geometry after waist scaling and equivariant preparation. [R940-two-certified-star-centers-and-one-isometric-waist-on-the-complete-macroscopic-142-link-motion.md](results/R940-two-certified-star-centers-and-one-isometric-waist-on-the-complete-macroscopic-142-link-motion.md)
+
+- 2026-12-14 13:25:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [两组真实接触下界](results/R940-two-real-contact-witnesses-above-78-13867-and-76-36529-ppm-before-and-after-the-physical-changes.md)。四十原标>78.1386733 ppm，七改角径版同射线>76.3652913 ppm。 续全域位置和曲率。
