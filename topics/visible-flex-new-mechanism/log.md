@@ -442,3 +442,4 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 12:08:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 真实半弦伴随加入校准对a,n,K的全部导数；先过独立完整位置与梯度门，再从九剖面.04态续靶.075及宏幅。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 12:08:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。修补物联标叠加1/8步四分网76.655 ppm，训练中心迭代上限仍需处理。
+- 2026-12-14 12:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [双向局部场 burst111](scripts/r940_a_local_two_direction_physical_fit_on_the_other_forty_span_contact_at_angle_111.py)。第二簇方向同时按真实全时段位移修正，检全部受影响闭格。
