@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4372（One growing interval of original Rubin weights on the same cubic Hecke block and the pure square logarithm in its actual second digit）**。同一g=θ(D^{2m})整Hecke块容纳1≤k≤2m全部原Rubin负角，每条参考行均生成全块。真实Rankin–Cohen外壳为固定旧X权乘exp(pk L_X)及明确超几何多项式，内壳v≥2m−1；模p^s只有<s次且第a系数含p^a的k多项式。原商P_q(k)(0)≡k²P_q(1)(0) modp³。实际二次数位为完整投影L_X²/2+n/((2m−1)NX)；后项经θU²((θ^{p−3}sν)E₁)的过滤和真惯性权排出，故仅剩同原投影的平方log全和。未证此和无穷非零。[完整证明](results/R4372-one-growing-interval-of-original-rubin-weights-on-the-same-cubic-hecke-block-and-the-pure-square-logarithm-in-its-actual-second-digit.md)。
+
 - **R3674（The original noncentral Fermat digit is the square of a divided curvature on the universal vector extension）**。固定原标记的秩三连接∇=D+w(−x−D(1/u))、w³=0，真旧截面sν满足原非中央A的精确式2 Cη00 A=[w²]U²sν(O) modp，U=(∇^p−bw)/p。由实际universal vector extension的整分布余乘法证明U^p=∇、U^{p²}=bw；原截面整轨是一块3p²，same-functional Hankel秩>2p²。全驯权筛只保2、p²+1、2p²、3p²−1四槽，后三个由原rank2及完整p挠点迹严格为零，仅U²留下；整轨高非零项不能转移为此原槽非零。[完整证明](results/R3674-the-original-noncentral-fermat-digit-is-the-square-of-a-divided-curvature-on-the-universal-vector-extension.md)。
 
 - **R4171（One fixed second-order differential equation reduces both Fermat first digits to twelve coordinates and computes their common denominator）**。固定X₀(27)上b=(2f₀θ²f₀−3(θf₀)²)/(4f₀⁴)、L=D²−b具有有理下降且每个惰性p上LH=0。真实SS留数精确杀L像；六尖点主系数(j+1/2)²在所需极阶范围全为单位，故两原分子及DH降到固定12维L(3C)/L L(C)。固定二类η仅∞双极时a_p=[q^{p−1}](η/dq)每个大惰性p非零，SS分母恰1/a_p；由x_p=q^{-p}+O(q)、dx_p=c_pω与全留数证明。原分子类及泛函仍随p变，不含无穷非零结论。[完整证明](results/R4171-one-fixed-second-order-differential-equation-reduces-both-fermat-first-digits-to-twelve-coordinates-and-computes-their-common-denominator.md)。
