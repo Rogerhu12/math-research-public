@@ -417,3 +417,5 @@
 - [较大幅两张真初g的闭测地腰半弦极限](results/R940-the-true-initial-metrics-of-the-two-large-amplitude-spheres-exclude-a-point-three-eight-planar-waist.md)。P与原三层B分别实核初整腰K<−.20204、<−.163836；新姿只保同材腰平面、允许新姿破坏两竖镜，原对标半弦仍分别>.48116与>.49211。B初半弦1.375132，故.38续弧必须改变腰的空间形状或换材宏见证。有限1ppm而无二阶收敛的近似姿不据此直接排除。
 
 - [同一原B度量的空间闭腰跨过平面半弦下界](results/R940-a-compressed-space-waist-on-the-original-fixed-large-amplitude-metric-B.md)。只放开腰平镜，真等距正宽整环全时双号管>.33，原标半径1.375132→<.37；任何接回原初B的全等距闭补都在同刻有材>.3D且像正。64波五姿的实末半径.354517，整时管和同材宽由充分大固定频证明。还欠完整南北两盘同g。
+
+- 已证明 [扩短轴整负腰与真极盘](results/R940-a-flared-whole-waist-and-two-unequal-polar-disks-on-one-smooth-sphere-metric-with-both-mirror-returns.md) 一静旋转球靶，腰外倾.6996且两侧整圈转正，两半径>1.53非脐极盘。已实现合域管≥1.01、腰材>3.01；七式严解两镜子午同长同高同J及全阶GC喷。正域镜间扇形尚缺，不宣称闭球。

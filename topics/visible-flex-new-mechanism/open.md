@@ -108,7 +108,7 @@
 
 ## D cap　Bour 闭环的全局共同度量
 
-[整周肩越最小腰率](results/R940-characteristic-turning-crosses-the-minimum-curvature-threshold-on-a-large-marked-stadium-and-both-sign-changes.md) 双特征足转角分离、升负率混合，J′(1.60)>.00317跨实际最小腰率<.00301。整周至两简单变号与真正肩，全同旋转靶，D<9.7、管≥1.01、材>3.06且像变；余完整正帽至极及镜盘。
+[扩短轴整负腰与真极盘](results/R940-a-flared-whole-waist-and-two-unequal-polar-disks-on-one-smooth-sphere-metric-with-both-mirror-returns.md) 一静旋转球靶，腰外倾.6996且两侧整圈转正，两半径>1.53非脐极盘。已实现合域管≥1.01、腰材>3.01；七式严解两镜子午同长同高同J及全阶GC喷。正域镜间扇形尚缺，不宣称闭球。
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
