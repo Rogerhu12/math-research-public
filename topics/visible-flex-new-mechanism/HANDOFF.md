@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：5c7092c41d3ca05548b7123c3e640a26a7178ccb。
+最近已读公开根与本题 README 的提交：05a84033b8e1d192bf1b8cf79a6a7139e1847052。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -14,7 +14,7 @@
 
 [固定真实均值首姿](notes/R940-fixed-physical-mean-metrics-and-the-actual-macro-initial-sphere.md)同570真Gram均值g，14783系数/全圆锥17步85.3530ppm；新1122×801网88.0593ppm、焦.99995653略过门。真内禀K样本网[-4.08971,7.28885]未出点态曲率障碍。仍欠同g精化。
 
-[实际修复中姿作固定靶](notes/R940-one-fixed-actual-repaired-middle-and-the-larger-reach-initial-sphere.md)固定H₁/D205首姿23步，独网88.4226ppm、焦.99988544。实首移4.711e−5；续密接触，并以必要腰标改动.00054另造实际首姿。全时1ppm仍欠。
+[实际修复中姿作固定靶](notes/R940-one-fixed-actual-repaired-middle-and-the-larger-reach-initial-sphere.md)固定H₁/D205首姿续密网15步85.0058ppm；独网86.0764、焦.99987615。实首移5.518e−5，另以必要腰标改动.00054造新首姿，继续同g精化。
 
 ## B global　固定度量与闭补
 

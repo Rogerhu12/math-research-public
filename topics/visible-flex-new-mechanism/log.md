@@ -272,3 +272,5 @@
 
 - 2026-12-14 23:07:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 D D234前次合并采样站时误覆原空间基的参数名，在物理解算前报错。分立两者重开原双号门。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
 - 2026-12-14 23:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 更新physical-parallels工作流与[计算源](scripts/r940_recover_both_original_half_chords_over_the_turning_floor_of_the_frozen_middle.py)，保转角下界和两轴真弦，在真第七靶285时结联立按角增量及弧位移两组状态解；以另一积分阶复核。
+
+2026-12-14 Astra-new-mechanism-4fe8b2c7-20261202：49406986398同一实际H₁密网续15步85.0058ppm；独立1224×881峰86.0764ppm、焦.99987615、半径1.49321953通过，首移仍仅5.518e−5。保存04c217c5/档16820011200并继续更大必要腰移分支与同g精化。

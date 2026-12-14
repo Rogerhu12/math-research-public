@@ -1,0 +1,222 @@
+{
+  "source": "cfd6d78893d132d95211b15a3861e856b86b1eca",
+  "run": 49406986398,
+  "archive": {
+    "id": 16820011200,
+    "digest": "sha256:68ca485f50218d33b3890931668b9bb648834c8930b5a3e43cd902a65ef8c7fa"
+  },
+  "initial": {
+    "iteration": -1,
+    "work": {
+      "peak": 0.00008566190715807664,
+      "rms": 0.000053452243881881794,
+      "site": [
+        0.0116,
+        0.3010692959690218
+      ]
+    },
+    "fine": {
+      "peak": 0.0000884225580144481,
+      "rms": 0.0000534618817648434,
+      "site": [
+        0.28597272727272727,
+        0.6224280444924778
+      ]
+    },
+    "geometry": {
+      "focus": 0.9998854388614045,
+      "support": 0.058310097038161146,
+      "radius": 1.4932219758389818,
+      "min_determinant": 0.18832974572047667,
+      "chord": 0.8964847606390084,
+      "focus_index": [
+        568,
+        284
+      ],
+      "mark_error": 0,
+      "relative_determinant": 1
+    },
+    "accepted": true,
+    "elapsed": 118.00091100899999
+  },
+  "accepted": 15,
+  "last": {
+    "iteration": 14,
+    "accepted": true,
+    "geometry_repair": false,
+    "alpha": 0.125,
+    "direction": {
+      "mu": 0.0014080000000000002,
+      "active": 120,
+      "cone_directions": 1104,
+      "projection_iterations": 1421,
+      "selected": [
+        0.995,
+        699
+      ],
+      "linear_peak": 0.000084961891471794,
+      "linear_violation": 0.000007729510027344733,
+      "mark": 1.9852334701272664e-22
+    },
+    "work": {
+      "peak": 0.00008489155043915419,
+      "rms": 0.00005441610553953731,
+      "site": [
+        0.004125,
+        0.3010692959690218
+      ]
+    },
+    "fine": {
+      "peak": 0.0000850058056725635,
+      "rms": 0.00005442211922996874,
+      "site": [
+        0.17099999999999999,
+        0.7579092276785376
+      ]
+    },
+    "geometry": {
+      "focus": 0.9998500119699136,
+      "support": 0.05831023877245973,
+      "radius": 1.493221474681225,
+      "min_determinant": 0.1883287981189184,
+      "chord": 0.8964847606390084,
+      "focus_index": [
+        568,
+        284
+      ]
+    },
+    "position_change": 0.00005515586627023702,
+    "elapsed": 2403.4933160699998,
+    "memory": 5880.9296875
+  },
+  "done": {
+    "configuration": {
+      "work_az": 240,
+      "work_rad": 4,
+      "fine_az": 800,
+      "fine_rad": 11,
+      "waist": 80,
+      "move_angular": 80,
+      "reach": 0.29866,
+      "support_matrix": [
+        1,
+        1,
+        0.0491648
+      ],
+      "support_floor": 0.00001,
+      "focus_cap": 0.99995,
+      "radius_cap": 1.49329,
+      "mu": 0.00001,
+      "minimum_mu": 1e-12,
+      "iterations": 80,
+      "seconds": 2400,
+      "step_position": 0.002,
+      "target": 5e-12,
+      "comparison": "induced_metric_of_original_physical_clock_71_plus_fixed_repair",
+      "linear_focus_cap": 0.99985,
+      "inner_iterations": 700,
+      "curvature_weight": 0.01,
+      "support_weight": 0.1,
+      "radius_weight": 20,
+      "goal_fractions": [
+        0.98,
+        0.995,
+        0.9995
+      ],
+      "exchange_points": 12288,
+      "maximum_exchange_points": 49152,
+      "verify_az": 880,
+      "verify_rad": 12,
+      "cone_initial_sites": 360,
+      "cone_exchange_sites": 192,
+      "cone_exchanges": 4,
+      "exchange_threshold": 0.9,
+      "initial_state": "repaired-middle-warm.npz",
+      "initial_sha256": "50899734858449f6af5b067b2cda4e33c31e3528731994375c3a023879740593"
+    },
+    "derivative_checks": {
+      "metric_relative": 7.65511113122935e-7,
+      "normal_relative": 8.748823598735693e-16,
+      "gradient_relative": 1.5850825173262935e-15,
+      "geometry_relative": 9.68121500365113e-9,
+      "epsilon": 0.000001
+    },
+    "separable_check": {
+      "saved_six_jet_errors": [
+        1.0570971181733668e-18,
+        1.51313648060153e-16,
+        6.245004513516506e-17,
+        1.557069902700936e-13,
+        7.099681086086829e-15,
+        1.3322676295501878e-14
+      ],
+      "random_six_jet_errors": [
+        1.1911400820763599e-22,
+        4.0657581468206416e-20,
+        2.710505431213761e-20,
+        4.163336342344337e-17,
+        2.6020852139652106e-18,
+        5.551115123125783e-17
+      ],
+      "paired_matrix_errors": [
+        2.6469779601696886e-23,
+        6.776263578034403e-21,
+        3.3881317890172014e-21,
+        6.938893903907228e-18,
+        4.336808689942018e-19,
+        6.938893903907228e-18
+      ]
+    },
+    "stop": "time_budget",
+    "fixed_metric": true,
+    "full_domain_certified": false,
+    "target_source": "cee8686e2fffbf7deb2844d67478b1df3cdf5ee8",
+    "target_kind": "Gram of the actual physical middle with the fixed two-patch displacement",
+    "sha256": "04c217c5e4f37e7c431839cf02fbd8ec7812a99691809f82e25729ee1b3d99cb",
+    "coefficient_sha256": "59d6a4c43abe2a2d32a52044277caf13a69ebef26423fd02be3d6feeaece7a05",
+    "seconds": 2403.49480258,
+    "memory": 5880.9296875
+  },
+  "holdout": {
+    "az": 880,
+    "rad": 12,
+    "radial": 1224,
+    "angular": 881,
+    "initial": {
+      "peak": 0.00011908802348935976,
+      "rms": 0.00005260757584019933,
+      "site": [
+        0.11633333333333333,
+        0.06604484555842179
+      ]
+    },
+    "actual": {
+      "peak": 0.0000860764044527629,
+      "rms": 0.00005442194195882467,
+      "site": [
+        0.28633333333333333,
+        0.6229635432402487
+      ]
+    },
+    "geometry": {
+      "focus": 0.9998761482310703,
+      "support": 0.0583098846613402,
+      "radius": 1.4932195296595674,
+      "min_determinant": 0.18832210733957214,
+      "chord": 0.8964847606390084,
+      "focus_index": [
+        918,
+        326
+      ],
+      "mark_error": 0,
+      "relative_determinant": 0.9999078352034
+    },
+    "sampled_geometry_pass": true,
+    "position_change": 0.00005518309397234325,
+    "fixed_metric": true,
+    "full_domain_certified": false,
+    "sha256": "04c217c5e4f37e7c431839cf02fbd8ec7812a99691809f82e25729ee1b3d99cb",
+    "seconds": 123.70170595700029,
+    "memory": 5952.80859375
+  }
+}
