@@ -78,3 +78,17 @@ The unchanged cubics were checked in [run 49158582678](https://github.com/Rogerh
 | 60 | 0 | 1120 | 0 | 2 | 1 |
 
 These increments account for all nonzero high counters in STATIC_CLOCK (1,4,1) on 8400 paired cells. Hence every old ceiling above 87 ppm belongs to $j\in\{7,11,15,52,56,60\}$ with its angular mirror. Checking those 420 paired cells suffices for a lower tolerance down to 87, if it succeeds. Their original positions have no additional compact terms. The two adjacent affine parts use separate material grids.
+
+
+## Four checks of the accumulated controls
+
+[Run 49232716538](https://github.com/Rogerhu12/math-research-public/actions/runs/49232716538), [source](https://github.com/Rogerhu12/math-research-public/blob/63821414f5ddd4554729aba1f73ca95737369734/topics/visible-flex-new-mechanism/scripts/r940_refine_the_persistent_material_ceilings_including_endpoint_pulses.py), arguments $j\bmod4$, compact-pulses.json, successive-1.json, successive-3.json. The source imports the previous full interval check and its grid merger. Each sector starts from its 6120 certified old cells. It retests every cell with old ceiling above 95 or touched by any of the 110 additional terms. The new time support $[-1,r]$ simply starts its loop at vertex zero and still checks every touched link. The new total displacement bound from the absolute amplitudes is $3.2186436\cdot10^{-6}$. The following recorded hashes are SHA-256 of the sorted cell lists.
+
+| $j\bmod4$ | Job | Archive | Rechecked | Touched links | Focal leaves | Cells at 96 | Cell digest |
+|---:|---:|---:|---:|---:|---:|---:|---|
+| 0 | 151460206623 | 16725572263 | 574 | 3094 | 32948669 | 0 | e9b67bcce15c2edd889796a96e1f0685ea7d461d8e79a87499267a7b4a5b481c |
+| 1 | 151460206269 | 16725727593 | 615 | 3200 | 25579794 | 0 | 7ab3ce340ad3aeb59c991ca194feebdb6cf0c876711fcc9b7c9ab58e804aeaac |
+| 2 | 151460206678 | 16726351560 | 604 | 3037 | 21454006 | 0 | 69c9c9b022ce80cbf7e4e0e663b0fc59024a4776224469275a870e91069b39b5 |
+| 3 | 151460206698 | 16726286030 | 625 | 3143 | 33375006 | 1 | 2d7a8ba438f283f5117ac929628237ec888de87de101c1f2589ee2220b1812d5 |
+
+Every focal test passed at .2986652. All but one of the 24480 affine cells have a strict bound of at most 95 ppm. The sole exception is angular cell 79, radial span 71, with ceiling 96. The center remains unchanged. The full cubic bound previously proved is 96. To lower the whole-motion bound to 95 one must cover the last affine cell and the six paired angular groups of cubics described above.
