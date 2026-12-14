@@ -1,8 +1,8 @@
-name: A third Cartesian field on narrow pressure strips and independent meridian refinements
+name: Exact leading curvature coefficient of one frozen three-pose target
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_a_third_cartesian_position_field_on_dense_latitude_strips_of_one_fixed_hermite_metric.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_check_the_first_polar_coefficient_of_the_frozen_hermite_metric_and_the_cost_of_smoothing_it.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -55,7 +55,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_all_angular_quarter_knots_in_the_coupled_true_interior_height_and_full_inverse_material_chart.py
             /topics/visible-flex-new-mechanism/scripts/r940_a_fixed_hermite_reference_for_both_material_coordinates_including_the_last_polar_span.py
             /topics/visible-flex-new-mechanism/scripts/r940_external_grid_storage_for_twelve_nested_pressure_grids_and_a_single_physical_trajectory.py
-            /topics/visible-flex-new-mechanism/scripts/r940_a_third_cartesian_position_field_on_dense_latitude_strips_of_one_fixed_hermite_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_check_the_first_polar_coefficient_of_the_frozen_hermite_metric_and_the_cost_of_smoothing_it.py
             /topics/visible-flex-new-mechanism/scripts/r940_fix_the_symmetric_cubics_with_zero_center_derivatives_and_reprice_each_material_chord.py
             /topics/visible-flex-new-mechanism/scripts/r940_all_one_hundred_forty_three_calibrated_physical_knots_and_one_continuous_octant_target.py
             /topics/visible-flex-new-mechanism/scripts/r940_correct_both_material_signs_and_both_true_principal_curvatures_by_the_same_compact_position.py
@@ -64,7 +64,7 @@ jobs:
         with:
           python-version: '3.12.14'
       - run: |
-          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 cvxopt==1.3.2
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 cvxopt==1.3.2 python-flint==0.8.0
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           ref: '554be078d5bd86845aef8ab1a0ba1fc435b7fcb4'
@@ -185,42 +185,17 @@ jobs:
           done
           echo '5f0a8a9570444cabd96839cc7be097646cfa49a0e5ebd95318da39d3ad69ee5b  center.zip' | sha256sum -c -
           unzip center.zip 'hermite-center.npz'
-          for delay in 0 10 30 90; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16757225569/zip" > clocks.zip; then break; fi
-          done
-          echo 'c89d1851d146edca474a2ca0d66f5bf23ecd7ef757d33d826fd17e2cb1c7844a  clocks.zip' | sha256sum -c -
-          unzip clocks.zip 'all-times.npz'
-          for delay in 0 10 30 90; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16777045705/zip" > radial.zip; then break; fi
-          done
-          echo 'fdc9ef14f8dc829e8bb6a433ce553d49c1933628d637d3de69ad07f00b0e4f39  radial.zip' | sha256sum -c -
-          unzip -p radial.zip retained.npz > radial.npz
-          for delay in 0 10 30 90; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16779132282/zip" > earlier.zip; then break; fi
-          done
-          echo '1449664bd7136679abe278d9596f80ed17a604971cc80435ca8c8d501c4f173a  earlier.zip' | sha256sum -c -
-          unzip -p earlier.zip retained.npz > earlier.npz
-          for delay in 0 10 30 90; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16796989997/zip" > fine-pose.zip; then break; fi
-          done
-          echo '2e993b3f5783161a0d3bbccda0d24a1aa52ec421f4b9ea035cf603362aa16089  fine-pose.zip' | sha256sum -c -
-          unzip -p fine-pose.zip retained.npz > accepted-dense.npz
-      - name: Optimize true positions with full mirror parity and two-jet retest
+      - name: Read the frozen endpoint jet and compare exact coefficients
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_a_third_cartesian_position_field_on_dense_latitude_strips_of_one_fixed_hermite_metric.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_check_the_first_polar_coefficient_of_the_frozen_hermite_metric_and_the_cost_of_smoothing_it.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json
 
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: strips-at-one-fixed-metric
+          name: polar-coefficients-of-one-frozen-tensor
           path: |
-            retested.npz
-            retained.npz
+            frozen.npz
           retention-days: 14
           if-no-files-found: error
