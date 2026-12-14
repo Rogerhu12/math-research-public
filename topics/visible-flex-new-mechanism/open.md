@@ -7,7 +7,7 @@
 
 ## A root　完整闭球与固定度量运动
 
-[连续族计算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 严证基准仍为142段106 ppm与五姿1 ppm。第9参考e=.01实际闭球检查.0048 ppm，e=.03为68.35 ppm；Gauss主残差在未容纳的18、20角频。已转14模与局部径向细化，并单独冻结度量检验；宏幅完整真等距族仍未得。
+[连续族计算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 严证基准仍为142段106 ppm与五姿1 ppm。第9参考同一g的14模静态修复误.696 ppm，幅度.0299847、四标仅.05994；全时与宏幅仍未得。调g的14模支继续推进，另检验固定输入的更细表示，不能把静态修复当完整精化。
 
 [均面积142段全管](results/R940-all-142-pieces-have-area-growth-below-five-and-a-half-ppm-and-the-normalized-tube-exceeds-029877217.md) 已保全时真面积、reach>.29877217与同终双位移，但仍缺全谱1 ppm及冻结精化。其余早期共同度量与改形试算见[原位记录](notes/2026-12-14-0147-open-numerical-continuations.md)及[本次收拢条目](notes/2026-12-14-open-before-the-frozen-seventh-and-new-ninth-inputs.md)。
 

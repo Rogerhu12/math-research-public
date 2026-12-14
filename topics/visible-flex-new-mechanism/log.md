@@ -349,3 +349,5 @@
 - 2026-12-14 06:35:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 取960角、11径偏、各段32细分定位原真物紧支撑候选，逐胞区间证另行并行。
 
 - 2026-12-14 06:40:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。登记原仿射真峰 49228305750；在 .github/workflows/angular-projection-at-seventeen-spheres.yml 对三片时空窗施真正紧支撑位置校正。
+
+- 2026-12-14 06:41:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 [连续族计算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 严证基准仍为142段106 ppm与五姿1 ppm。第9参考同一g的14模静态修复误.696 ppm，幅度.0299847、四标仅.05994；全时与宏幅仍未得。调g的14模支继续推进，另检验固定输入的更细表示，不能把静态修复当完整精化。
