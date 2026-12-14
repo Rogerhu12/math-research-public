@@ -163,3 +163,94 @@ $$
 Thus no uniform finite comparison of the two ordered excesses on the positive pressure support near $E$ is possible. For the upper-strain-free area phase with strictly negative trace of the shape operator in (14) of the cited proof, any nonzero positive force yields such a compact $E$ of positive force, by taking a common ball improvement and locality radius from the countable collection there, then using inner regularity. The result for negative force uses reversed signs throughout.
 
 Equations (8)–(11) are restrictions on the putative obstruction. The proof does not identify any material curve in the limiting pressure support or prove that the full motion errors tend to zero.
+
+## The ordered excess must fall below every cubic lower bound
+
+There is a stronger geometric restriction on the positive **area** phase described after (11). At $\pi^+$-almost every point $y$ of that phase we must have
+$$
+ \liminf_{\substack{x\to y,\ x\in K\\x\ne y}}
+                  \frac{\phi_y(x)}{|x-y|^3}=0 .                        \tag{12}
+$$
+Here the fixed center in $\phi_y(x)$ is $B(y)$. This is the order for which no quadratic estimate in $B(x)-B(y)$ was assumed. The conclusion at negative force is the reversed version. The proof applies on any Borel set of normal differentiability points with a positive-side local tangent ball improvement and positive component of force there. In using that statement take the positive part on a Hahn positive set, so compact subsets chosen below have no cancellation.
+
+### Bounding the opposite pressure as well
+
+Use a compact set $E$ and a common local exterior ball improvement as in (10), with $\delta$ decreased to be at most $R$. Define for $s>0$
+$$
+             r(s)=\sup\{|x-y|:x\in K,\ y\in E,\ \phi_x(y)\le10s\}.
+$$
+Then $r(s)\to0$ by compactness and uniqueness of contact. We have
+$$
+                 \mu_+\{e_E\le s\}\le D s,\qquad
+                 \mu_-\{e_E\le s\}\le D r(s)^2 .                     \tag{13}
+$$
+The constant is independent of $s$ for $s$ sufficiently small.
+
+In a fixed uniform neighborhood of $y\in E$, the function $h_y$ in (10) satisfies
+$$
+ \tfrac12\phi_x(y)\le h_y(B(x))\le\tfrac32\phi_x(y),\qquad
+                           L_Bh_y\le-\delta/(4R).
+$$
+For the first inequality, twice $h_y$ minus $\phi_x(y)$ is the same ball test with increment $2\delta$. It is nonnegative by the local exterior ball and the interior ball at $B(x)$. For the last inequality use the explicit expression of $L_B$ as in the one-sided improvement proof.
+
+Write $r=r(s)$. When $r=0$ the set of (13) is contained in $E$, so suppose $r>0$. Cover $E$ by $E_i=E\cap\overline B_r(y_i)$, with $y_i\in E$ mutually at least $r$ apart. The balls of radius $2r$ about these centers have bounded multiplicity by volume comparison in ambient space. Let $g_i$ be a smooth maximum of finitely many functions $-h_y$ for $y\in E_i$, within $s/4$ of the full maximum on $B(K)$. Use the same finite net and logarithmic sum as in the one-sided argument. In a fixed small neighborhood of $y_i$, $L_Bg_i\ge\delta/(4R)$ by the positive covariance term. Use there
+$$
+                          F_i(B)=\left(1+g_i(B)/(4s)\right)_+^3 .
+$$
+Cut it off smoothly in $B$ to have preimage of its support in that fixed neighborhood, with the cutoff one in a smaller fixed neighborhood. This is possible uniformly by injectivity on a compact set and uniform continuity of the inverse. On the cutoff transition the positive part and its derivatives vanish for small $s$: any nonzero part in the fixed neighborhood requires $\min_{y\in E_i}h_y<5s$, hence $\phi_x(y)<10s$ for some such $y$, so $|x-y_i|\le2r$. Thus on $K$ the cut-off test is bounded by a fixed constant and
+$$
+              L_B F_i\ge cF_i/s,\qquad
+              F_i\ge c \text{ if }\min_{y\in E_i}\phi_x(y)\le s.
+$$
+Indeed the positive cube is convex and increasing, and its argument before taking positive part is at most $1+1/16$ locally. The $C^2$ test is allowed by smooth approximation.
+
+Let $L\ge1$ be a Lipschitz constant for $C$, and set $M=1/(64L^2r^2)$ and $\psi_i(C)=1-M|C-C(y_i)|^2$. On the support of $F_i$ on $K$ we have $\psi_i\ge1/2$ and
+$$
+              -L_C\psi_i=2M-Mn\cdot(C-C(y_i))/R\ge M .
+$$
+Use $\Psi=F_i(B)\psi_i(C)$ in (2). It gives
+$$
+ \frac{c'}s\int F_i\,d\mu_+
+        +4M\int F_i\,d\mu_-\le D'|\nu|(\overline B_{2r}(y_i)).
+$$
+Summing with bounded multiplicity proves (13). The use of the two different arguments in this product avoids any cost from differentiating the wrong cutoff.
+
+### Consequence for normal differentiability points
+
+If (12) failed on a set of positive $\pi^+$-measure in the indicated phase, restrict to a compact $E$ of positive force in a positive Hahn set with uniform ball improvement and
+$$
+            \phi_y(x)\ge c |x-y|^3\qquad
+            (y\in E,\ x\in K,\ |x-y|<r_0).                           \tag{14}
+$$
+The inequalities at fixed rational $c,r_0$ give closed conditions in $y$ by continuity. We may also require uniform first-order remainders for the normal at $E$ in a single graph coordinate system, by Egorov's theorem and inner regularity. To apply it, take suprema of the linearization error divided by distance over a countable dense set of chart arguments within radii tending to zero. This gives the same suprema by continuity off the base point. All these restrictions retain positive force after suitable choices.
+
+We give two estimates involving the two orders separately. The larger ball inequality gives
+$$
+             \phi_x(y)\ge c_1|B(x)-B(y)|^2 .
+$$
+On the other hand, (14) and the sum of the two orders give
+$$
+ c|x-y|^3\le\phi_y(x)+\phi_x(y)\le L|x-y|\,|B(x)-B(y)|.
+$$
+Thus $\phi_x(y)\ge c_2|x-y|^4$ uniformly near $E$, and $r(s)=O(s^{1/4})$.
+
+Also
+$$
+                  \phi_y(x)-\phi_x(y)
+                   =2R(x-y)\cdot(n(x)+n(y))=o(|x-y|^2)                \tag{15}
+$$
+uniformly as $x\to y\in E$. In a graph, uniform differentiability of the normal gives uniform differentiability of the graph gradient, since the graph normal component is bounded away from zero. Integrating the gradient along a chart segment gives the uniform quadratic expansion of height. In tangent coordinates the quadratic term in twice the height cancels the normal variation paired with the tangent displacement. Equivalently, in fixed graph coordinates the dot products with the two normals are the two signed tangent-plane remainders divided by the respective graph area factors. Their quadratic parts cancel and the area factors differ by $O(|x-y|)$.
+
+For $x\in N_\epsilon$ take $y\in E$ realizing the minimum. We have $|x-y|=O(\epsilon^{1/3})$ by (14) and uniform contact uniqueness, so (15) gives $e_E(x)\le s_\epsilon$ with $s_\epsilon=o(\epsilon^{2/3})$ uniform. By (13)
+$$
+ \mu_+(N_\epsilon)\mu_-(N_\epsilon)
+                 \le D^2 s_\epsilon r(s_\epsilon)^2
+                 =O(s_\epsilon^{3/2})=o(\epsilon),
+$$
+contrary to (1). This proves (12). The argument does not use any second derivative of the normal.
+
+More generally, if on such a uniform compact set the two ordered lower bounds have powers $\beta,\alpha\ge2$ for $\phi_y(x),\phi_x(y)$ respectively, then necessarily
+$$
+                           \beta>2+4/\alpha .
+$$
+For $\beta=2$ use $s_\epsilon=O(\epsilon)$ directly. For $\beta>2$, $s_\epsilon=o(\epsilon^{2/\beta})$ and $r(s)=O(s^{1/\alpha})$ by the same estimates. In particular two lower bounds with the same power would need a power exceeding $1+\sqrt5$. These restrictions still allow faster decay of ordered excesses and do not imply a nontrivial arc.

@@ -153,3 +153,5 @@
 - 2026-12-14 18:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [真初径普适窗](notes/R940-complete-sector-audits-and-disjoint-repairs-of-the-two-grid-quartic-motion.md#first-pass-on-the-true-initial-radius)。首径格0至78全角保任.00014实改；首姿共772个端点项入射，剩103格仅一格未过更严1.49322175。
 
 - 2026-12-14 18:16:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md)：C2自由完整平均真弦.107已.83876 ppm，仍须过.75 ppm续进门；固定实际R=1.13718039043已续到真弦.100459424、.504851 ppm，下一实际.100470067为.849793 ppm未过.75 ppm续进门；冻结.103完整q/Q径极加密已.083417 ppm，余频74–100及径向低频续修，原弦窗不动。新C2自由R/固定R整角移网格比.05249/.05026，C3为.03370，尚非宏幅。旧四参数固定g小弦已2.135e−12，过5e−12求解门。[早前同g与自由g](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md)保留原记录；真换像仍缺，整族界见C节。
+
+- 2026-12-14 18:16:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。同坐标压力附录。紧相用反序小余量上的正部三次截止与可变尺度C网，μ−上界为逆序接触宽度平方。双序幂β、α须β>2+4/α，正序单一三次下界也排。见[完整证明](results/R940-a-convex-potential-and-a-product-bound-for-the-two-reach-pressures-near-a-force-set.md)。
