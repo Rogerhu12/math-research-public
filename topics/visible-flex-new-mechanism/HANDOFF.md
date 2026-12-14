@@ -30,7 +30,7 @@
 
 ## B global　固定度量与闭补
 
-[整帽与全局缺口](GAPS.md)。原B任对径腰足内距>3.30768，64波闭补reach<.06957。[过半面积等距盘](results/R940-one-exact-moving-disk-covers-more-than-half-the-initial-thick-sphere-and-ends-inside-a-negative-curvature-annulus.md)含完整负曲口；[两末切段](results/R940-a-short-projected-tangent-path-excludes-every-isometric-complement-of-the-majority-disk.md)排其原标厚闭补。续重选一喷及整余盘。
+[整帽缺口](GAPS.md)。[新宏动硬盘](results/R940-a-large-bent-spherical-disk-has-thick-closed-receivers-with-one-whole-surface-intrinsic-distance-exactly-fixed.md)整圈负K、闭球真管>.201、末材>.63782，实际全闭内距逐时精确2.228；单余盘全g待解。旧过半盘的两真切段已排其补盘。
 
 ## C exact jet extension
 

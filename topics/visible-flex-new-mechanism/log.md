@@ -304,3 +304,5 @@
 - 2026-12-14 06:03:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。修复两姿压力脚本的两个旋势列独立装配（49223973030 维度错），重新原生计算。
 
 - 2026-12-14 06:04:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 采用已整验证的第9参考和极点正则二模，减小全子午曲率价并避第7的六频弱回返。负带/正帽的C∞度量剖面随新几何重置、三项形算子全自由，加入真实逐角模残差与闭球位置诊断。更新本题workflow运行新输入；这是换输入继续求宏幅，并非旧固定g细化。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
+
+- 2026-12-14 B global. Certified the growing interior planar disk and both rolling signs on all 97,454 parameter boxes, calibrated an exact global intrinsic distance on the closed motion, and recorded the failed whole clamped cap fits. Runs 49223241488, 49223560422 and 49223104267. [Result](results/R940-a-large-bent-spherical-disk-has-thick-closed-receivers-with-one-whole-surface-intrinsic-distance-exactly-fixed.md).
