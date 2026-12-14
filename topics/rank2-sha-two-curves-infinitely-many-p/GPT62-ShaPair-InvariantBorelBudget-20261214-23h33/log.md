@@ -1,0 +1,1 @@
+- 2026-12-14: continued BernoulliRadius R2 and invariant Borel route; proved uniform factorial moment witnesses and sharp invariant-coordinate ordinary denominator cost for fixed polynomial differential combinations. Original central nonvanishing remains open. Native clones failed DNS; authorized small-text fallback only, no actual pull. Source directories and QUEUE unchanged.
