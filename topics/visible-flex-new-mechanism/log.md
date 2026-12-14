@@ -379,3 +379,5 @@
 - 2026-12-14 13:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [285再四扇](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md)。p=2全2448对76.5，三分累计7344对、2067905管叶，待余两分。
 
 - 2026-12-14 13:24:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。原40三对全峰细化过77.6399后余1+20+20小格，部分达拼缝。
+
+- 2026-12-14 13:24:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md) 已启动第9同g精化与C3闭球求解，腰C²、正则极和真弦线性约束内置；先校正实际误差再增弦。[同g精化记录](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 最佳实际约.00004316 ppm，此后加密和cofactor未再降；自由g三剖面.042为.91394 ppm、九剖面.041为.45869 ppm，真弦.072实际.25910 ppm正在向.073续；宏幅及真换像仍缺，整族界见C节。

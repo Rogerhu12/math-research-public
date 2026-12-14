@@ -76,3 +76,32 @@ The first stage fixes the fitted chord and attempts to reduce the actual Gram er
 
 
 Initial [source and native computation](https://github.com/Rogerhu12/math-research-public/blob/255f7f1d714cd65420c10d3371d5ae483c372851/topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_fields_on_the_ninth_alternating_waist_sphere.py) with [parameters](https://github.com/Rogerhu12/math-research-public/blob/255f7f1d714cd65420c10d3371d5ae483c372851/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) and [run 49290579439](https://github.com/Rogerhu12/math-research-public/actions/runs/49290579439).
+
+## Keeping the exact rotational background and extending to C3
+
+The next representation uses F=F_ref+V, with the already specified rotational reference position kept explicitly. Its radial functions and derivatives are the same functions defining the reference metric. Only V is expanded in radial splines and finite Fourier modes. The horizontal leading polar correction is zero. In particular a finite spline fit no longer has to recover the entire reference surface from samples. This changes the approximation space, and all actual metric and curvature gates still apply. It is not an assertion of exact equality with the old numerical seed.
+
+For C3 use the horizontal complex coordinate
+\[
+ W=X+iY=\sum_{k=-M}^M w_k(x)e^{i(1+3k)\theta},\qquad
+ Z=\sum_{n=0}^M z_n(x)\cos(3n\theta),
+\]
+with real coefficient functions. The vertical mirror theta to -theta is built into these real coefficients. For the waist reflection with a=pi/3, W transforms as exp(ia) conjugate(W), and Z changes sign. Thus w_k has even waist jets when k is even and odd waist jets when k is odd; z_n is even for odd n and odd for even n. Pole powers are rho^(|1+3k|+2j) and rho^(3n+2j). Only k=0 has horizontal degree one, fixed by the material polar chart and frame.
+
+Combining the vertical mirror with the waist reflection gives the physical transformation consisting of a horizontal rotation by pi/3 and a sign change of z. Its third power is central inversion. Hence every member of this full closed C3 position space is centrally symmetric, even before solving the metric equations. At a nonzero marked position the true antipodal half-chord difference is
+\[
+ C=|F(x,0)|-|F(x,\pi/3)|.
+\]
+The implementation fixes its sign from the initial nonzero value. Its exact derivative is the difference of the position variations dotted with the respective radial unit vectors. This is a nonlinear chord constraint with an explicitly checked derivative; the C2 version remains linear. The global-route agent independently checked these symmetries and the antipodal interpretation. The C3 moving-transfer hypotheses discussed in the separate record remain unproved.
+
+At each actual evaluation the code also records min F dot N and its ratio to max|F|, including the pole limit. The new searches require that sampled ratio to stay above .21, alongside focal diagnostic below .985. These are finite-grid prerequisites for the existing radial tube theorem, not continuous certificates. Both north-south reflection and the spatial angular symmetries preserve F dot N.
+
+The two new tasks have different purposes:
+
+* C3 begins with the actual .024 state, whose previous corrected metric error was 3.48915 ppm. It seeks the same actual three Gram equations with the complete 24-harmonic position space and four free metric profiles, then grows the true antipodal chord.
+* The ninth fixed-metric task keeps precisely (-.024804483503863144, .000003159077252478794, .018593234954351723, -.00001563263259224231) for the three internal profiles and the polar profile. It retains all old radial knots, 30 position harmonics and 12 polar terms. It permits the chord to vary within one percent of the starting value, rather than adding an exact scalar equation copied from a finite numerical approximation. This keeps the nontrivial marker while allowing a nearby solution on the same fixed metric. Its requested actual tolerance is 5e-12.
+
+The larger systems reuse a previously assembled normal matrix for at most four or six iterations, rebuilding when curvature penalty sites change or a step is rejected. Every trial uses freshly evaluated actual positions, Gram tensors, curvature and the true chord. The reuse affects the numerical search direction; it does not alter the acceptance quantities or independent grid.
+
+
+[C3 actual-position implementation](https://github.com/Rogerhu12/math-research-public/blob/94d4c344d733d3c69c0b457c58a3efa6b2c77d38/topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/94d4c344d733d3c69c0b457c58a3efa6b2c77d38/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49295612220; [Fixed-metric actual-position implementation](https://github.com/Rogerhu12/math-research-public/blob/0c05ae54622d4c857e615a7e5bc101aed1b6fd7b/topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/0c05ae54622d4c857e615a7e5bc101aed1b6fd7b/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49295628873.
