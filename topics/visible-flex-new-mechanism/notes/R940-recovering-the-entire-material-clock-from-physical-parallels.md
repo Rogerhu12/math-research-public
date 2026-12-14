@@ -272,3 +272,24 @@ $$
 | 84 16 0.6 | 1.80 | 85538.9 | 5.068 | 42494.2 | 45.738 | 469144330b460350513bba17cdecb91b464a34ac67580afd99e4f2dd25e938b8 |
 
 小幅最细例约 $1.8$ ppm。末幅同例在焦罚下仍超过八万 ppm，继续压谱误后曲率也大幅越界。以上均是有限网试算，不能排除孤立中间解。对连接两端的连续族，另有[正片反号的严格障碍](../results/R940-an-elliptic-sign-reversal-excludes-the-eleventh-connection-and-bounds-the-ordinary-affine-mode-by-one-quarter.md)，其证明不使用本节试算。
+
+## 二六同振的相反端试算
+
+[Run 49229051224](https://github.com/Rogerhu12/math-research-public/actions/runs/49229051224)，[原生脚本](https://github.com/Rogerhu12/math-research-public/blob/da5b80c56c099affe6c40cbc7692f06027256044/topics/visible-flex-new-mechanism/scripts/r940_two_six_opposite_spheres_under_the_elliptic_sign_constraint.py)。在[单模上界](../results/R940-the-focal-bound-closes-the-tangential-exception-for-all-single-rotation-modes.md)的旋转中面上改叠两个频率 $j=2,6$。沿用第七组极弧长正弦角剖面，自由系数增到十八，分别射击腰端 $u_j=0$。振幅 $e_2,e_6$ 独立。两位移都有半转，四分之一圈换号，且腰镜令 $u_j$ 奇、$w_j$ 偶。沿 $\theta=0$ 取四个角标和南北对点，同第十一组矩法用合成位移 $\sqrt{(\sum e_j u_j)^2+(\sum e_j w_j)^2}$ 作标幅，并检查相应的两项半径及高度支配条件。
+
+在[第十一组](../results/R940-exact-opposite-metrics-with-a-true-full-tube-and-a-simultaneous-macroscopic-displacement-on-the-eleventh-sphere.md)的二型公式中，先按各自角位叠加 $f\cos j\theta,b\sin j\theta,d\sin j\theta,A\cos j\theta,M\sin j\theta,N\cos j\theta$ 六个量，每项带上自己的振幅，再算真实曲率。$b=(Jus/j+jwc)/r,d=sf/j,A=Ju/(r^2s),M=jJ(uc/s-w)/r^2,N=-kA/a$，其中 $J=j^2-1,a=s/r$。设合成后量仍记同一字母，$\zeta^2=1+(b^2+f^2)/(1+d^2)$。原中面 $k<0$ 处，正片不翻号需
+$$
+                (A/a)^2\le\zeta^4+M^2/(-ka).
+$$
+否则两端二型定号且异号。脚本对此用靠近 $k=0$ 略收紧的罚项，并独算 $k<0$ 上真端 Gauss 曲率的正部。
+
+四支依次取弧长标与初始六模幅度 $(.985,0),(.985,-.003),(.985,.003),(1.06,-.001)$。四级径向基数、角分段和正弦数为 $(96,12,12),(132,16,12),(180,20,18),(240,24,18)$，径向近极加密。复步导数首检相对差小于 $1.8\cdot10^{-8}$。另用径向基数 720、角分段 80 恢复两个腰值并检验。表中 $R$ 是复查网最大原点距，标比是半标幅除 $R$，$K_+$ 是 $k<0$ 的真端 Gauss 正部峰值。摘要按末级恢复前系数小端 binary64 顺序。
+
+| 支 | 复查腰余 | 标比 | $R\max|\kappa|$ | $K_+$ | SHA-256 |
+|---|---:|---:|---:|---:|---|
+| 0 | 9.738e-14 | 0.23802 | 5.8872 | 4.1706 | 3466385156f777b29769d4d1d4f7c44d346166938033c306f226f86383131ce4 |
+| 1 | 2.150e-14 | 0.23840 | 5.8859 | 4.1829 | f55f737bacf7f4b59772d7ff4acd9c35173efc6bf2ea136a673f05ad14c71988 |
+| 2 | 3.046e-15 | 0.23840 | 5.8859 | 4.1829 | b7671b20f90cc1d7491b6428ce8bb99994503366b0579c37bc7869007541bb0c |
+| 3 | 1.767e-4 | 0.24024 | 6.1771 | 4.3092 | 8bb51756c07d692f07d2fd3f87c694bd5dbe97d4d6f050b8683a507cbcf599fb |
+
+第三号支连腰值也未恢复成功。前三支虽在离散精度下有两模共振，标幅、焦界及正片同号仍均未达。这里只检验了四次局部求解，不能从表中推出混模障碍。
