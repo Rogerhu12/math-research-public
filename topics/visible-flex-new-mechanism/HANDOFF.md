@@ -34,7 +34,7 @@
 
 ## C　五姿接续
 
-[真短段与前史](notes/R940-shared-physical-changes-and-a-continuous-interval-at-the-sixteen-level-ninth-position.md)。全五姿及9、27各扩±.00003，分离网全时.99736 ppm、焦.99989。[三镜去标一阶系数等于峰法速](results/R940-registration-cannot-reduce-the-first-order-image-change-on-a-three-mirror-interval.md)。续扩段连通。
+[真短段与前史](notes/R940-shared-physical-changes-and-a-continuous-interval-at-the-sixteen-level-ninth-position.md)。全五姿及9、27各扩±.00003，分离网全时.99736 ppm、焦.99989。[三镜去标一阶系数等于峰法速](results/R940-registration-cannot-reduce-the-first-order-image-change-on-a-three-mirror-interval.md)。[原十七姿](notes/R940-paired-and-crossing-material-directions-on-the-seventeen-physical-positions.md)重算独检21.11 ppm，焦超限，续整网联动。
 
 ## D cap　整闭球实位移
 
