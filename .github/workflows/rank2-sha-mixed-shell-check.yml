@@ -1,0 +1,32 @@
+name: Rank2 Sha mixed shell check
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/rank2-sha-mixed-shell-check.yml
+      - topics/rank2-sha-infinitely-many-p/scripts/verify_r3778_mixed_shells.py
+
+permissions:
+  contents: read
+
+jobs:
+  mixed-shells:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        p: [11, 17]
+        q: [19, 37]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            topics/rank2-sha-infinitely-many-p/scripts/verify_r3778_mixed_shells.py
+          sparse-checkout-cone-mode: false
+      - name: Independently enumerate full mixed shells
+        env:
+          PYTHONUNBUFFERED: '1'
+        run: python3 topics/rank2-sha-infinitely-many-p/scripts/verify_r3778_mixed_shells.py --p ${{ matrix.p }} --q ${{ matrix.q }}
