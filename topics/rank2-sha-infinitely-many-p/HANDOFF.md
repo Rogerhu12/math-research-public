@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：8c8e2d633109aec18d26126e8d11cc8687258c09
+最近读过的提交：06b06299cab2d50bd771c383568e05b9b0a89fab
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）；有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留完整入口。
 
@@ -84,10 +84,6 @@ R4180–4220 对 $E_{-39}:y^2=x^3+39x$ 给真正普通测度、全部 tame 迹�
 
 ## 新增数学结论
 
-### R4248：One integral tame Rankin–Eisenstein orbit has a unit zeta integral at every nontrivial character of the original conductor
-
-构造一个含完整 determinant level 的整 Rankin–Eisenstein 局部轨道；其在原 p^a 导子每个非平凡字符的裸 zeta 积分为同一群环 Gauss 单位，无 q−1 损失。primitive 比较经整代表可保留二阶读数，全球 étale 比较仍须另证。[完整证明](results/R4248-one-integral-tame-rankin-eisenstein-orbit-has-a-unit-zeta-integral-at-every-nontrivial-character-of-the-original-conductor.md)。
-
 ### R3594：Bounded classical Fermat ratios with prescribed marked valuations and no denominator at any prescribed split prime
 
 以同导子秩零反扭作分母，得到同一正有理数在任意指定裂素（含旧导子素）的精确原阶赋值及无该处分母；细权进度上两中心值均值相同，给大量实际有界比值和简约分母下界。尚缺余处分母上界或原阶上界。[完整证明](results/R3594-bounded-classical-fermat-ratios-with-prescribed-marked-valuations-and-no-denominator-at-any-prescribed-split-prime.md)。
@@ -103,3 +99,7 @@ R4180–4220 对 $E_{-39}:y^2=x^3+39x$ 给真正普通测度、全部 tame 迹�
 ### R4091：The signed Hadamard-square means of the two original Fermat tables are one common cusp mass times log nineteen and log thirty-seven
 
 原两 Fermat 表的真正六倍中央权 Hadamard 有号平方在固定旧层的 Abel 均值精确为同一正 cusp 质量乘 log19、log37，且有幂节省，故两实均值比超越。此为原表的实约束，径向散射导数尚未与原普通角阶比较。[完整证明](results/R4091-the-signed-hadamard-square-means-of-the-two-original-fermat-tables-are-one-common-cusp-mass-times-log-nineteen-and-log-thirty-seven.md)。
+
+### R4256：A mixed coefficient of the genuine Rankin cubic detects the usual primary even at conductors with vanishing pure tame symbol
+
+完整普通 Selmer 行列式经 ramified Katz／模符号整比较保留混合 XT 项；原通常主部无限时真 Rankin 全三次项皆零，有限时可在纯 tame H_q=0 的正密度导子上以单点非零高度检测混合项。仍须无前件非零输入。[完整证明](results/R4256-a-mixed-coefficient-of-the-genuine-rankin-cubic-detects-the-usual-primary-even-at-conductors-with-vanishing-pure-tame-symbol.md)。

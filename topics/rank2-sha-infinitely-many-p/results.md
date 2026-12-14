@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4256（A mixed coefficient of the genuine Rankin cubic detects the usual primary even at conductors with vanishing pure tame symbol）**。完整普通 Selmer 行列式经 ramified Katz／模符号整比较保留混合 XT 项；原通常主部无限时真 Rankin 全三次项皆零，有限时可在纯 tame H_q=0 的正密度导子上以单点非零高度检测混合项。仍须无前件非零输入。[完整证明](results/R4256-a-mixed-coefficient-of-the-genuine-rankin-cubic-detects-the-usual-primary-even-at-conductors-with-vanishing-pure-tame-symbol.md)。
+
 - **R4091（The signed Hadamard-square means of the two original Fermat tables are one common cusp mass times log nineteen and log thirty-seven）**。原两 Fermat 表的真正六倍中央权 Hadamard 有号平方在固定旧层的 Abel 均值精确为同一正 cusp 质量乘 log19、log37，且有幂节省，故两实均值比超越。此为原表的实约束，径向散射导数尚未与原普通角阶比较。[完整证明](results/R4091-the-signed-hadamard-square-means-of-the-two-original-fermat-tables-are-one-common-cusp-mass-times-log-nineteen-and-log-thirty-seven.md)。
 
 - **R3598（The complete Fermat central-value tables on one weight-one modular curve and their common cuspidal quadratic relations）**。九条原 Fermat 中央值表在同一固定权一模曲线上，完整 cusp 常数给共享非零 CM 值的真权二 cusp 关系；原首正权 p−1 可由固定代数／超几何表达式在 (p−4)/3 的系数读到任意固定精度，复增长 O(k^{d−1/2})，其余处分母仍须界。[完整证明](results/R3598-the-complete-fermat-central-value-tables-on-one-weight-one-modular-curve-and-their-common-cuspidal-quadratic-relations.md)。
