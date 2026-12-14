@@ -1,14 +1,18 @@
-name: Increase the accepted 45-variable physical step and check 76 ppm across its whole support
+name: Iterate both material sides and test every affected position at 76 ppm
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_increase_the_accepted_three_component_position_step_towards_seventy_six_on_its_whole_support.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_iterate_the_three_component_physical_fit_at_the_other_two_active_clusters_to_test_seventy_six.py'
   workflow_dispatch:
 permissions:
   contents: read
   actions: read
 jobs:
   rolling_disk:
+    strategy:
+      fail-fast: false
+      matrix:
+        region: [51, 96]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -49,7 +53,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_one_coordinate_invariant_metric_center_from_the_full_time_bernstein_inequalities.py
             /topics/visible-flex-new-mechanism/scripts/r940_every_material_and_time_parameter_with_a_new_40_interval_correction_and_wider_position_bounds.py
             /topics/visible-flex-new-mechanism/scripts/r940_calibrate_all_three_true_mirror_lengths_by_a_continuous_family_of_physical_diagonal_maps.py
-            /topics/visible-flex-new-mechanism/scripts/r940_increase_the_accepted_three_component_position_step_towards_seventy_six_on_its_whole_support.py
+            /topics/visible-flex-new-mechanism/scripts/r940_iterate_the_three_component_physical_fit_at_the_other_two_active_clusters_to_test_seventy_six.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -217,6 +221,13 @@ jobs:
           echo 'c5939517b91f98bd4f964e397ee0ecc815fe1ff3170d524fb833f64658307d4c  support.zip' | sha256sum -c -
           unzip -p support.zip chosen.json > chosen-55.json
           echo '2fbb990be629658de8da1c0776978cb4d1dd3abf7fb4c504f7d1acc82220176c  chosen-55.json' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16750115271/zip" > support.zip; then break; fi
+          done
+          echo '528165983ede657c7e9db3c9ac4ba2059aed7ab6a6a5243c1a8ddd1dc92626af  support.zip' | sha256sum -c -
+          unzip -p support.zip chosen.json > chosen-97.json
+          echo 'ab4254e6b06abb7b94f46fd0afffa77c2397075279bce25898deb4803dfa72e7  chosen-97.json' | sha256sum -c -
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           ref: 'ec8badbd5775c50b7c11b3f82916e6f5b99379e8'
@@ -231,14 +242,14 @@ jobs:
       - name: Fit one displacement jet and enclose all touched positions and curvatures
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_increase_the_accepted_three_component_position_step_towards_seventy_six_on_its_whole_support.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_iterate_the_three_component_physical_fit_at_the_other_two_active_clusters_to_test_seventy_six.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python "$program" "support/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" "support/$parameters" "affine/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" lifted-pressure.npz
+          python "$program" "support/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" "support/$parameters" "affine/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" lifted-pressure.npz ${{ matrix.region }}
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: actual-strain
+          name: actual-strain-${{ matrix.region }}
           path: |
-            strain-vertices.json
-            strain-support.json
+            strain-vertices-*.json
+            strain-support-*.json
           retention-days: 14
           if-no-files-found: error
