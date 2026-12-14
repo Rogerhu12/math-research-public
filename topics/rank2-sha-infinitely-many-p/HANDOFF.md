@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：4b692cd650c60a4331ced86c476f6f4d9829a1fd
+最近读过的提交：1e38ff31f7657ee28fb2285bf0cc21e2451a457e
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -48,3 +48,7 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 ### R3324：The complete primitive reduction divisor of the original Heegner point has trivial two-sided CM Artin symbol at the entire predicted depth
 
 对每个原点同余类的本原约化总除子，完整预测深度的双侧 CM Artin 符号全平凡，不能据总乘积区分有限性。[完整证明](results/R3324-the-complete-primitive-reduction-divisor-of-the-original-heegner-point-has-trivial-two-sided-cm-artin-symbol-at-the-entire-predicted-depth.md)。
+
+### R3325：Uniform isolation of the exact first invariant and every original point pattern with growing precision
+
+在 $b^2\log(2n)(\log\log X)^2\le\log X$、$\mathrm{rad}(n)$ 至多为固定对数幂时，对约化第一不变因子恰为 $n$ 的素数及任意不变除点图样给出任意对数节省的相对渐近。只要求 $b=\mathrm{rad}(n)$ 即可使原符号阶恰读指定截长且无杂因子。[完整证明](results/R3325-uniform-isolation-of-the-exact-first-invariant-and-every-original-point-pattern-with-growing-precision.md)。

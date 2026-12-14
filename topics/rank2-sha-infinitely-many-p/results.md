@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3325（Uniform isolation of the exact first invariant and every original point pattern with growing precision）**。在 $b^2\log(2n)(\log\log X)^2\le\log X$、$\mathrm{rad}(n)$ 至多为固定对数幂时，对约化第一不变因子恰为 $n$ 的素数及任意不变除点图样给出任意对数节省的相对渐近。只要求 $b=\mathrm{rad}(n)$ 即可使原符号阶恰读指定截长且无杂因子。[完整证明](results/R3325-uniform-isolation-of-the-exact-first-invariant-and-every-original-point-pattern-with-growing-precision.md)。
+
 - **R3324（The complete primitive reduction divisor of the original Heegner point has trivial two-sided CM Artin symbol at the entire predicted depth）**。对每个原点同余类的本原约化总除子，完整预测深度的双侧 CM Artin 符号全平凡，不能据总乘积区分有限性。[完整证明](results/R3324-the-complete-primitive-reduction-divisor-of-the-original-heegner-point-has-trivial-two-sided-cm-artin-symbol-at-the-entire-predicted-depth.md)。
 
 - **R3323（Two independent Arakelov torsion classes from the original rational basis and the exact order of the original graph in the Arakelov class group）**。原有理基的两个 Miller 值给独立的 Arakelov 扭类，原图的相应类按严格特化读实际阶。[完整证明](results/R3323-two-independent-arakelov-torsion-classes-from-the-original-rational-basis-and-the-exact-order-of-the-original-graph-in-the-arakelov-class-group.md)。
