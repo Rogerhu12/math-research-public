@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：5321fdac835b5c906bf7f5f948a0d5169b46a156
+最近读过的提交：62668dabd4053db8124566c969cff0aca8fe9d71
 
 **主目标未完成。** 须一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。$E_{225}:y^2=x^3+225$ 代数及解析秩二。89主部零（R1516），17/29/41有限（R1568）；有限计算不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链和完整证明。
 
@@ -17,21 +17,11 @@ $h^2(p-1)^2M_2/p^2=\operatorname{Res}_O A_p\delta_pG\,\omega\bmod p$；
 
 ## 真 Heegner 点迹、原 Sha 与双塔
 
-R4232–4264保真BF、BDP和Heegner点列，低阶共链与旧局部因子不可删；精确式及非平方自由导子输入见open。
+R4232–4296保真实BF/BDP、Heegner点范数及全部低阶共链；Huang正式混合矩在固定389a给秩2/1/1/0矩形。R4268的S_R、YS_R两范数支中，前者仍允许额外usual，后者给原可除cap。完整混合高度共同radical U=VpSha与原MW直和，真提至Qp[[X,Y]]/(X²,Y²)。R4300–4312原仿射torsor的CT=h^(2)/(2pⁿ)，混合table=u₁₂−ju₂−ku₁+jku；cap规范须用实际点res(s₀)−pⁿs_n。
 
-R4268点范数增广格只有 $S_R$、$YS_R$ 两支。后者给原usual可除cap线；前者仍允许额外usual类。R4272–4292真反射域trace纤维、整差分与CT去掉可除lift误差；17固定Heegner源的高度行可避任意超越系数超平面，第二真点范数检测第一源torsor。
+R4316覆盖整个原Sha，s=dimU：秩一伙伴R_n^Δ∼(Z/pⁿ)^s有界核余核；恰两simple块外全偶e_j≥2，ℓ((I^rR_n)^Δ)=n#{e_j≥r+2}+O_{p,r}(1)。e=2数由真CT二阶读出，须独立小斜率上界，不能只排YS_R支。
 
-R4296以Huang正式混合矩在固定389a构造秩2/1/1/0矩形。两轴有对侧角色的真Heegner范数；任非坐标斜率全部四条原点迹至多 $p^{n-\max(v_px,v_py)-C}$。完整高度共同radical
-$U\simeq V_p\Sha(E/\mathbf Q)$ 与原MW直和，真可提至 $\mathbf Q_p[[X,Y]]/(X^2,Y^2)$。R4300指定仿射torsor满足
-$\operatorname{CT}(Z_n(u),Z_n(v))=h^{(2)}(u,v)/(2p^n)$。
-R4304混合table为 $u_{12}-ju_2-ku_1+jku$，两差分读两纯torsor。R4308 cap原lift必须用实际点 $V_n=\mathrm{res}s_0-p^ns_n$ 规范化，不能代以任意相同维数lift。
-
-R4316覆盖两范数支的**整个原Sha**。设 $s=\dim U$，秩一伙伴真实reduced群
-$R_n^\Delta\sim(\mathbf Z/p^n)^s$，核余核一致有界；Case I保留全部不cap方向，II只换一条为真高度核点torsor。恰两simple块外全为偶 $e_j\ge2$，
-$\ell((I^rR_n)^\Delta)=n\#\{e_j\ge r+2\}+O_{p,r}(1)$；
-$e=2$数量由真CT二阶读出。须独立小斜率上界，不能只排Case II。
-
-R4320–4328用有限同质point flats、实际范数和饱和格，把完整rank-zero transgression指数压到各cap反射轨道间关系的指数；相反混合斜率只计同一cap一次。R4332混合点对偶恰 $R^{d_\ell}\oplus(R/Y)^4$，实际cap的唯一U代表沿自身方向全阶提升，故落入 $\ker(x^2A+y^2B)$。正规纯二阶交替铅笔使不同轨道cap直和、增长轨道至多 $s/2$；正规性本身未证无穷p。R4336真二维torsor全CT各向同性。若两纯I且所有非零平方斜率铅笔可逆，三行给 $((\mathbf Z/p^n)[G]/I^2)^s$ 有界核，完整平方reduced长≥$6ns-O(1)$、rank-zero反射域≥$2ns-O(1)$。这仍仅为下界。
+R4320–4328把完整rank-zero transgression压到实际cap反射轨道间关系，相反混合斜率只计一次。R4332混合点对偶R^{d_ℓ}⊕(R/Y)^4，cap沿自身全阶提升并落入ker(x²A+y²B)；正规时不同轨道直和、至多s/2。R4336真二维torsor全各向同性；若两纯I且所有非零平方斜率铅笔可逆，则完整平方reduced长≥6ns−O(1)，rank-zero反射域≥2ns−O(1)，仍只下界。17固定Heegner源的高度行、所有精确式与假设见open及完整结果。
 
 ## 两原 Fermat 曲线与全部真角
 
@@ -68,11 +58,14 @@ R4119/4131普通处同符号有理平方根仍缺无穷半阶1。R4107整数、R
 
 ## 执行状态
 
-数学计算只用公开仓库 Actions。运行环境可用时至少每小时实际 pull；每次 pull 后核根与课题 README，只读变更差异并登记提交。每条结论立即独立推送；非快进即 pull --rebase 重推。第五次断线10:56–11:04 UTC已恢复，11:05:16 UTC重建部分克隆并实际pull至 ad7e98bc3c44be6d8bc602a2d19aff8e57e92647。之后原生登记持续实际pull、核两README未变；R4324、R4328已于11:36、11:37 UTC推送，后者pull核至6faf2ab31621d40ebb5076c417bf0b358449f7b5。11:43 UTC确认第六次终端离线；当前继续API读取、核规则、expected-head快进逐条保存及数学推导，API检查不冒充pull；持续退避恢复终端。检查点保留，不改其他会话文件。
-
+数学计算只用公开仓库 Actions。运行环境可用时至少每小时实际 pull；每次 pull 后核根与课题 README，只读变更差异并登记提交。每条结论立即独立推送；非快进即 pull --rebase 重推。第五次断线10:56–11:04 UTC已恢复，11:05:16 UTC重建部分克隆并实际pull至 ad7e98bc3c44be6d8bc602a2d19aff8e57e92647。之后原生登记持续实际pull、核两README未变；R4324、R4328已于11:36、11:37 UTC推送，后者pull核至6faf2ab31621d40ebb5076c417bf0b358449f7b5。11:43 UTC确认第六次终端离线；当前继续API读取、核规则、expected-head快进逐条保存及数学推导，API检查不冒充pull；12:37 UTC到小时pull检查点时再次请求终端，仍返回502；持续退避恢复，恢复即补实际pull。检查点保留，不改其他会话文件。
 
 ## 新增数学结论
 
 ### R4356：The first nonzero reference digit is the full cubic Hecke congruence length minus one integral adjoint CM jet
 
 真实旧层原始整泛函的参考首位精确为c_r−d_r：c_r=vQ_g(0)是level27单Tp整Hecke块的完整同余长度，d_r=v(c₀^{r−1}L(barD^{2r},r+1)/Ω²)≥0是固定旧权二Eisenstein原CM中心第r−1个水平Taylor。奇同源晶体标度p、参考高低角相反i/3及未完备Dirichlet在p的因子全部纳入，给0≤d_r≤c_r。A_i模p非零时二者均0，真实参考U²返回原g投影为单位；原正usual余秩须原投影至少c_r−d_r+4，仍缺无穷p上独立排除。[完整证明](results/R4356-the-first-nonzero-reference-digit-is-the-full-cubic-hecke-congruence-length-minus-one-integral-adjoint-cm-jet.md)。
+
+### R3666：A single integral Poincaré germ on both local directions and a noncentral critical-value test for each original Fermat curve
+
+由固定旧Kronecker整截面、刚化Poincaré同构及全驯平均构造真整二变量比B，覆盖全部第一野层混合角色，参考常数为固定单位。低于p²−1的保留指数为(c+pe,e+pc)，d=c+e；原两个真实算术轴分别受Rubin与Pollack–Rubin整usual corank约束。rank2迫对称Q₁=0及Cν;p,1∈p；若usual余秩正，Q₂=A(X²+Y²)+DXY在两轴皆零，故A=D=0。任何混合角精确估值2/(p−1)，或真实非中央整式A=(Cν;2p,2 Cη;0,0−Cν;p,1 Cη;p,1)/Cη;0,0²为单位，即原整usual有限。两轴法已有12月7日优先记录；新增是完整整混合表及这两权非中央端点，尚缺无穷单位。[完整证明](results/R3666-a-single-integral-poincare-germ-on-both-local-directions-and-a-noncentral-critical-value-test-for-each-original-fermat-curve.md)。
