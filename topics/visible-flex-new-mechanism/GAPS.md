@@ -11,7 +11,7 @@
 | [第9静态旋转靶](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) | 同一g的静态采样谱序列从.6964降至.0008862 ppm；四标量仅.05994 | 找到在此类g上有三成材幅的整闭真静态背景，完成实际全角移位的管与变像条件及冻结精化，或直接验证另一同输入全时族。 |
 | [全纬动盘与非凸返回面](results/R940-every-latitude-of-the-full-inclined-spindle-patch-survives-on-one-calibrated-nonconvex-movie.md) | 主轴参数全程[.66,1]，同一电影上面积>5.45533的盘及负曲领已有共g，全球管、两宏、面积形式、两曲率荷与一标距均过 | 取固定材料余盘P和一个正定度量h，其在接领等于已证度量；求全时位置Y，使其在领上接已知位置与二喷，整P两特征值对h落在1±10⁻⁶，拼后在这一真实闭族上仍有验收的法管与双宏，并固定P、h、参数区间精化。精确诱导h也足够。 |
 
-[改选的实际初体](results/R940-the-marked-shortcut-corridors-preserve-the-full-spherical-disk-on-a-smaller-closed-initial-receiver.md)在保全硬盘及真内距2.228时可将总面积定在10.90–10.95。镜面最短路所在区域确定了初球必须保留的足，新初体额外圆片已过两翼外球分离；整时余盘共度量仍缺。
+[改选的实际初体](results/R940-the-marked-shortcut-corridors-preserve-the-full-spherical-disk-on-a-smaller-closed-initial-receiver.md)在保全硬盘及真内距2.228时可将总面积定在10.90–10.95。镜面最短路所在区域确定了初球必须保留的足，新初体额外圆片已过两翼外球分离；整时余盘共度量仍缺。 [无内点对应的世界积分门](results/R940-independent-Cartesian-polynomial-boundary-tests-detect-the-entire-intrinsic-metric-of-a-physical-return-disk.md)在任给的紧C³硬领族上可用有限条双向测试保证整盘连续重标谱；本物达到1 ppm所需的测试与余量尚待验证。
 
 全纬度证书改变的是最后一行的控制域与整段边数据。所余一直是一张盘；独立凸收件的显式支持函数、两开片重合的反例及实整盘拟合分别给出计算入口和排除条件。它们都没有消掉余盘的全张量命题。前两行使全时峰或空间覆盖真正缩小，第三行目前只缩小固定背景的静态数值误差。
 

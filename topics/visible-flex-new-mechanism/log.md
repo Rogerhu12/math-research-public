@@ -308,3 +308,4 @@
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_matching_bernstein_coefficients_for_the_metric_and_both_oriented_curvature_bounds.py` 保留全部八段实际位置，用同一 Bernstein 控制下标绑定焦分母和分子。
 
 - 2026-12-14 09:25:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。首段加权12 ppm并投影全谱，初姿样本降至76.940 ppm、78半步却升至94.494 ppm，未得整族改善。
+- B established the two-sided, screened boundary integral test using independent ambient polynomial scalars and one-forms (with compact-family collar clamping). C and D checked the dual recovery and exact isometry criterion. Three independently meshed short receivers were tested at 14 held angular frequencies. [Statement and numerical scope](results/R940-independent-Cartesian-polynomial-boundary-tests-detect-the-entire-intrinsic-metric-of-a-physical-return-disk.md).
