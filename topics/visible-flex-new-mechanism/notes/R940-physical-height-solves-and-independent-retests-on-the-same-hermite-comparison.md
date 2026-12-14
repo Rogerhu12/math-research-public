@@ -322,3 +322,36 @@ At each of the four sets of spatial samples apply the two degree-four tests over
 | Archive 16775662213 | 2235ff7e4353756dc0d77db02ededcb66f43c8c475f053b4270ff79d2b8c0b89 |
 | chord-prices.npy | d6697a75600fae256b8be635e0207022233c32b391bef3f9a114cfad9ceae0e4 |
 | Tables | 73eecbe126b78c111de0d174dc88957bac6a0199fced101840e2184c42f9833d |
+
+## Four integral slope budgets on the five mirror graphs
+
+[Script](../scripts/r940_four_constraints_with_integrated_area_and_mirror_slope_allowances_on_the_same_hermite_comparison.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/bbf89cbe6b77cdca06aee5860cbc47ccdc1d7ca9/.github/workflows/angular-projection-at-seventeen-spheres.yml) at bbf89cbe6b77cdca06aee5860cbc47ccdc1d7ca9, [run 49322137648](https://github.com/Rogerhu12/math-research-public/actions/runs/49322137648), job 151768065152. Return to the five older physical positions at 0, 30, 35, 54.5 and 60 and the original center spline from hermite-center.npz. This comparison is different from the symmetric one in the preceding section. Fit all 102 radial spans and 80 angular spans with four homogeneous first variation rows and a final nonlinear restoration of the three lengths and the area. Keep these four calibration scalars fixed on retest. Use four iterations of the active set with 300, 220, 190 and 140 projections and fractions 1, .64 and .34 for the exact position retest.
+
+The merit function allows a peak slope of .0094 when the estimated root mean squares on the area and the three marks are at most .00148. Evaluate the slope of the physical displacement before the final calibrations and take the half trace of its squared differential in the area average. The three boundary averages use the tangential differential. All four are positive quadratures. The maxima on retest are .00022232, .00035767, .00027022 and .00045831 or less. The sampled peak slope reaches .00371040. Use .29871 for the radius in the curvature check. The movement column includes all four calibrations.
+
+The nine-site peak of 85.13403 ppm lies near the previous radial overshoot of the comparison at clock 30. On the other two grids every clock passes 73.35 ppm. The increased allowance does not remove the old comparison's sensitivity to the radial tests. These are sampled positions with no intermediate-clock or whole-space guarantee.
+
+| Clock | Angles | Radial sites | ppm | $v$ | $\phi$ | Focal margin | Movement | Slope |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 720 | 5 | 72.91695 | 0.2954000 | 0.7635815 | 0.0003221 | 0.00002010 | 0.00056692 |
+| 30 | 720 | 5 | 73.34601 | 0.3056000 | 0.0654498 | 0.0002397 | 0.00005556 | 0.00121711 |
+| 35 | 720 | 5 | 72.84571 | 0.4156000 | 0.4406956 | 0.0001435 | 0.00009299 | 0.00243230 |
+| 54.5 | 720 | 5 | 65.17993 | 0.2855400 | 0.8661196 | 0.0075697 | 0.00006023 | 0.00176629 |
+| 60 | 720 | 5 | 57.40193 | 0.2855400 | 0.8661196 | 0.0092883 | 0.00008455 | 0.00371026 |
+| 0 | 1200 | 7 | 72.05516 | 0.1272286 | 0.5275258 | 0.0003085 | 0.00002010 | 0.00056715 |
+| 30 | 1200 | 7 | 73.01142 | 0.3757886 | 1.5446164 | 0.0002249 | 0.00005556 | 0.00121709 |
+| 35 | 1200 | 7 | 70.49299 | 0.0025714 | 1.4438236 | -0.0002029 | 0.00009300 | 0.00243933 |
+| 54.5 | 1200 | 7 | 59.79269 | 0.2869000 | 0.8665560 | 0.0075729 | 0.00006023 | 0.00176382 |
+| 60 | 1200 | 7 | 54.94326 | 0.3702357 | 1.4281157 | 0.0092380 | 0.00008459 | 0.00371040 |
+| 0 | 960 | 9 | 81.02172 | 0.9422222 | 1.4677128 | 0.0002790 | 0.00002010 | 0.00056730 |
+| 30 | 960 | 9 | 85.13403 | 0.4236111 | 0.4303327 | 0.0002254 | 0.00005556 | 0.00121711 |
+| 35 | 960 | 9 | 83.39966 | 0.4236111 | 0.4303327 | -0.0003729 | 0.00009300 | 0.00243821 |
+| 54.5 | 960 | 9 | 71.48687 | 0.4236111 | 0.4303327 | 0.0075744 | 0.00006023 | 0.00176115 |
+| 60 | 960 | 9 | 70.54503 | 0.4236111 | 0.4303327 | 0.0091635 | 0.00008458 | 0.00370988 |
+
+| Object | SHA-256 |
+|---|---|
+| Archive 16777045705 | fdc9ef14f8dc829e8bb6a433ce553d49c1933628d637d3de69ad07f00b0e4f39 |
+| retained.npz | 57cc3e6dfda3e704fd097f18eb07a5e3892cd70d909ee99065a1d05b5738cef3 |
+| retested.npz | 80048f3bd2706194cb2f21e669fdf74136f1c45bcc6a0365904ee676715523bc |
+| Tables | eea25080d53947802a0f4ef4f27c869cd864607758dc82ec0a471c06b46bb540 |

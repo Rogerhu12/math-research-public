@@ -252,3 +252,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 15:59:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 从合格.103实位一次冻结完整q(x),Q(x)，每级网均用源位置原结点、原极次数重新精确求两个Fourier平均；新位置的分母导数为零。源/目标重现及小网正规矩阵、实际Jacobian先检查，再将位置增至M40并插结，留非零弦±1%窗，以1e−10目标检验同g收敛。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 15:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新峰96真实时控](scripts/r940_restore_the_real_high_belt_contact_by_local_quartic_rows_and_all_three_material_variations.py)。同49308755090实285表，用原生实位置叠加全局控制和八个局部场，中心v=.2408，50对重新核定。
+
+- 2026-12-14 15:59:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。原五镜物放宽四积斜率后曲率抽测仍过，五及七采不逾73.35，九采85.1341仍受旧比较插值影响。续物理横场及新对称靶。
