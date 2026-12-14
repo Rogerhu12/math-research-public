@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 661a07ec7e116f01c3d4705a2dc7c8445b3a0f32
+Latest README comparison: bb2456670bf347dfa91ba84f70ebd9a1cadca8dd
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: 661a07ec7e116f01c3d4705a2dc7c8445b3a0f32
 
 ## 最近结论
 
-[R3485](results/R3485-whole-motion-peak-moves-to-piece-nine.md) R3469中央桥合R3505第9场，完整同初面真峰(.77033049602996,.797103) ppb；从R3501再真降>.02438848，从R3473总降>.08006566，保27姿及全几何，四个准确窗半距总降>.10885016。
+[R4211](results/R4211-frequency-needed-to-correct-two-negative-null-tests.md) 对两明确冻结压力矩阵给单/双特征波的频率必要条件；原共同参考高频族有明确残余下限，改变输入可避开。
