@@ -1,4 +1,4 @@
-# A single explicit central metric on the entire corrected motion of thick embedded spheres
+# A single explicit central metric on the entire corrected motion of embedded spheres
 
 **Proved by interval arithmetic.** Fix $g$ to be the first form of the original central position 18 of the thirteen-layer data, including its own original polar terms and without the later endpoint corrections. On the [corrected continuous motion](./R940-the-five-compact-correction-files-retain-full-embedding-both-displacements-and-cylindrical-support.md) one has
 $$

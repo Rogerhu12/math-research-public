@@ -417,3 +417,7 @@ $$
 | 联动 | 275.73478 | 71.18553 | 273.30204 | 275.73478 | 1.00402401 |
 
 区间 7 在 13/24 时仍超焦，故不能用它替换未联动的原五档实物。此为采样结果。档 16739027624，压缩包 SHA-256 cace936166d92987c1bb430bdf7df4a3b1a36283296601ff8d8aaf2a47bab338，motion-and-metric.npz SHA-256 f3b3921dd08cef9c39f33afcd89c8cbecb40ffa7f4e8450c718bf461fbf32b01。
+
+## 全域真主率第一轮
+
+[Run 49259435670](https://github.com/Rogerhu12/math-research-public/actions/runs/49259435670)，[脚本](https://github.com/Rogerhu12/math-research-public/blob/688c0082437e70bc10af087f0ee81a87a7c542c2/topics/visible-flex-new-mechanism/scripts/r940_all_eight_corrected_quartics_on_every_spatial_knot_and_both_principal_curvatures.py)。与 49258294382 相同的五档运动，扩至全 1080×967×8，先在主角段把四次以上的角项取统一余量。首轮 8,354,880 初格中有 14,679 格未决，散在 94 组，余格已完整验证。档 16739652071，压缩包 SHA-256 2451084b0accb08213b5b07aedece5f647ba6cd03bda588ced2140c4b15e3449，tube-ledger.json SHA-256 7b9127e53a5b995864ee0ee0f859008a10819c0de3d7e12d32a100ce5bb1b501。重验读入此档的全体未决指标，给每阶导数保留到其本身的三次项。
