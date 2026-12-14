@@ -134,3 +134,5 @@
 
 - 2026-12-14 17:58:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。任一侧局部空切球可增即两号缩弦压力都不带该处质量。两中心式配紧支集光滑最大与M倍反球心凹项，取任意细分得到4M μ₋(E)≤π⁺(E)，故可微足两主率同时真饱和。力的面积部仍缺。
 - 2026-12-14 17:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [角62窄区与末角交换边](notes/R940-complete-sector-audits-and-disjoint-repairs-of-the-two-grid-quartic-motion.md#one-narrow-correction-near-62-and-one-touching-the-exchange-boundary)。80对整时过74.6，交换边双侧均零二喷。
+
+- 2026-12-14 18:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新联压](scripts/r940_resample_quartic_bernstein_updates_at_the_quarter_link_clocks_of_the_retained_pressure_histories.py)。39fc6252 的候选选择中，新增四次量误把控制当四分时函数值，最终独网回代和两率未用该捷径。先对控制同钟换算，在两侧七个索引复核真导数，再重作八轮。
