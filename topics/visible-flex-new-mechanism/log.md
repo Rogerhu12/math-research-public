@@ -209,3 +209,5 @@
 - 2026-12-14 04:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 C。改 .github/workflows/physical-parallels-on-the-three-mirror-sphere.yml，保留两模全位移并在两倍网格上联解直接材料三坐标。
 
 - 2026-12-14 04:44:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。加 .github/workflows/unit-tangent-of-all-parallels.yml，解析全投影真形算子大幅时法经度近竖直，转平行圈单位切向直接角积分，免法图。
+
+- 2026-12-14 04:44:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 采用已登记第7个低极点价参考球，切换为弧长全GC，精确保留极点归一物理模态；实际闭球赤道二喷修正与全度量、曲率一同计算，原参考的严格管界不冒充有限幅界。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。

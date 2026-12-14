@@ -18,66 +18,88 @@ def smooth(t):
 def normop(a,b,c):return .5*(np.abs(a+c)+np.sqrt((a-c)**2+4*b*b))
 def dot(a,b):return np.sum(a*b,axis=0)
 def cross(a,b):return np.cross(a.T,b.T).T
+
 class Reference:
  def __init__(self,cfg):
-  self.cfg=cfg;self.width=cfg['ramp']
-  self.breaks=np.cumsum([1.06/1.43,.545/.627,(2*pi*217*np.sqrt(2)/2000-.545)/.311])
-  self.X=float(self.breaks[-1]+cfg['tail_length'])
-  def shoot(q,full=False):
-   def rhs(x,y):
-    f,p,z,Y,W=y;B=self.B(x,q)
-    return [p,B*f,1/f**2,2*W,2*B*Y]
-   sol=solve_ivp(rhs,[0,self.X],[1.,0.,0.,0.,1.],method='DOP853',rtol=2.4e-13,atol=4.e-14,
-                 max_step=min(.015,self.width/3),dense_output=True)
+  self.cfg=cfg;self.L=pi/2;self.cut=cfg.get('polar_cut',.12);self.X=self.L-self.cut
+  self.eps=1.e-6
+  base=np.array(cfg['reference_profile'],float)
+  self.freq=2*np.arange(1,len(base)+1,dtype=float)
+  def shoot(p0,full=False):
+   self.p=base.copy();self.p[0]=p0
+   self.kappa=1+np.dot(self.freq,self.p)
+   self.a3=-np.dot(self.freq**3,self.p)/6
+   self.a5=np.dot(self.freq**5,self.p)/120
+   k=self.kappa;a3=self.a3;t=self.eps
+   initial=[1-k*k*t*t/6,k/2+(a3-k**3/6)*t*t/4,
+            1+a3/k*t*t,1+(2*a3/(3*k)+k*k/6)*t*t]
+   def rhs(t,y):
+    R,Z,V1,V2=y;alpha,ap,app=self.angle(t);c=np.cos(alpha);s=np.sin(alpha)
+    return [(c-R)/t,(s/t-2*Z)/t,
+            (-3*V1+3*s/(k*t)*V2)/t,
+            (k*t*t*ap/(R*s*s)*V1-V2)/t]
+   sol=solve_ivp(rhs,[self.eps,self.L],initial,method='DOP853',rtol=1.8e-13,atol=2.e-14,
+                 max_step=.004,dense_output=True)
    assert sol.success
    if full:return sol
-   F,P,Z,Y,W=sol.y[:,-1];return W+q*Y
-  self.q=brentq(lambda q:shoot(q),.18,.36,xtol=2.e-14)
-  self.sol=shoot(self.q,True)
-  F,P,Z,Y,W=self.sol.y[:,-1]
-  self.C=(F+P/self.q)/2;self.D=(F-P/self.q)/2
-  self.Z=Z+1/(2*self.q*self.C*F);self.Y=Y
-  assert self.C>0 and self.D>0 and abs(W+self.q*Y)<2.e-11
-  log('REFERENCE',q=self.q,X=self.X,C=self.C,D=self.D,pole_height=self.Z,terminal=[F,P,Z,Y,W],
-      seconds=time.monotonic()-START)
- def B(self,x,q):
-  a=1.43**2
-  for c,delta in zip(self.breaks,[-.627**2-1.43**2,-.311**2+.627**2,q*q+.311**2]):
-   a+=delta*smooth((x-c)/self.width+.5)
-  return a
- def pole(self,rho,power):
-  S=self.C+self.D*rho*rho;v=rho**power/S
-  w=2*self.D*rho*rho/S
-  return [v,-self.q*v*(power-w),self.q**2*v*((power-w)**2-4*self.C*self.D*rho*rho/S**2)]
- def values(self,x,rho):
-  n=len(x);r=np.empty(n);z=r.copy();rp=r.copy();zp=r.copy();rpp=r.copy();zpp=r.copy();U=r.copy();V=r.copy()
-  inside=rho<0
-  if inside.any():
-   f,p,zz,Y,W=self.sol.sol(x[inside]);B=np.array([self.B(t,self.q) for t in x[inside]])
-   r[inside]=1/f;z[inside]=zz;rp[inside]=-p/f**2;zp[inside]=1/f**2
-   rpp[inside]=2*p*p/f**3-B/f;zpp[inside]=-2*p/f**3
-   U[inside]=Y/(3*f);V[inside]=p*U[inside]-W/6
-  h=~inside
-  if h.any():
-   t=rho[h];S=self.C+self.D*t*t
-   rr,rrp,rrpp=self.pole(t,1)
-   r[h]=rr;rp[h]=rrp;rpp[h]=rrpp
-   z[h]=self.Z-t*t/(2*self.q*self.C*S)
-   zp[h]=t*t/S**2
-   zpp[h]=-2*self.q*t*t*(self.C-self.D*t*t)/S**3
-   U[h]=self.Y*t**3/(3*S)
-   V[h]=self.q*self.Y*t*t*(3*self.C-self.D*t*t)/(6*S)
-  return r,z,rp,zp,rpp,zpp,U,V
+   return 2*k*self.L**3*sol.y[2,-1]/3
+  bracket=cfg.get('shoot_bracket',[.088039969084,.088039969086])
+  p0=brentq(lambda p:shoot(p),*bracket,xtol=3.e-15)
+  self.solution=shoot(p0,True);self.q=1/self.kappa;self.C=1/self.cut
+  self.H=self.L*self.L*self.solution.y[1,-1]
+  grid=np.linspace(0.,self.L,4097);aa=self.angle(grid)[1]
+  turns=[brentq(lambda t:self.angle(t)[1],a,b,xtol=2.e-14) for a,b,fa,fb in zip(grid[:-1],grid[1:],aa[:-1],aa[1:]) if fa*fb<0]
+  self.breaks=np.sort([self.L-t for t in turns if self.L-t<self.X])
+  gg=self.geometry(np.array([0.]),np.array([-1.]))
+  self.waist_M=float(gg['M'][0])
+  log('REFERENCE',profile=self.p.tolist(),kappa=self.kappa,cut=self.cut,X=self.X,
+      height=self.H,waist_radius=float(gg['r'][0]),waist_M=self.waist_M,
+      waist_u=float(gg['u'][0]),waist_w=float(gg['w'][0]),turns=turns,seconds=time.monotonic()-START)
+ def angle(self,t):
+  t=np.asarray(t);shape=t.shape
+  x=np.outer(self.freq,t.ravel())
+  a=t.ravel()+self.p@np.sin(x)
+  ap=1+(self.p*self.freq)@np.cos(x)
+  app=-(self.p*self.freq**2)@np.sin(x)
+  return [z.reshape(shape) for z in [a,ap,app]]
+ def geometry(self,x,rho):
+  x=np.asarray(x);rho=np.asarray(rho);t=np.where(rho<0,self.L-x,self.cut*rho)
+  regular=t>=self.eps;k=self.kappa;a3=self.a3;a5=self.a5
+  R=np.empty_like(t);Z=R.copy();V1=R.copy();V2=R.copy()
+  if regular.any():R[regular],Z[regular],V1[regular],V2[regular]=self.solution.sol(t[regular])
+  h=~regular;s=t[h]
+  R[h]=1-k*k*s*s/6+(-k*a3+k**4/24)*s**4/5
+  Z[h]=k/2+(a3-k**3/6)*s*s/4+(a5-k*k*a3/2+k**5/120)*s**4/6
+  V1[h]=1+a3/k*s*s
+  V2[h]=1+(2*a3/(3*k)+k*k/6)*s*s
+  r=t*R;drop=t*t*Z;u=2*k*t**3*V1/3;f=2*t*V2
+  alpha,ap,app=self.angle(t);si=np.sin(alpha);co=np.cos(alpha)
+  ar=np.empty_like(t);art=ar.copy();artt=ar.copy();A=ar.copy();Ax=ar.copy();M=ar.copy();Mx=ar.copy();w=ar.copy()
+  large=t>=1.e-5
+  rr=r[large];ss=si[large];cc=co[large];uu=u[large];ff=f[large];kk=ap[large];kkp=app[large]
+  ww=(rr*ff+3*uu*cc/ss)/4;w[large]=ww
+  D=kk*rr-ss
+  ar[large]=ss/rr;art[large]=cc*D/rr**2
+  artt[large]=-ss*kk*D/rr**2+cc*kkp/rr-2*cc*cc*D/rr**3
+  A[large]=3*uu/(rr*rr*ss)
+  Ax[large]=-3*(ss*ff-uu*(2*cc/rr+kk*cc/ss))/(rr*rr*ss)
+  M[large]=6*(uu*cc/ss-ww)/rr**2
+  Mx[large]=6*(uu*kk/(ss*ss)+2*cc/rr*(uu*cc/ss-ww))/rr**2
+  small=~large;ss=t[small];a4=a5-2*k*k*a3/15
+  ar[small]=k+a3*ss**2+a4*ss**4;art[small]=2*a3*ss+4*a4*ss**3;artt[small]=2*a3+12*a4*ss**2
+  A[small]=2+k*k*ss**2;Ax[small]=-2*k*k*ss
+  M[small]=-2-(k*k+2*a3/k)*ss**2;Mx[small]=2*(k*k+2*a3/k)*ss
+  w[small]=ss*ss+(a3/(3*k)-k*k/6)*ss**4
+  return dict(t=t,r=r,z=self.H-drop,rx=-co,zx=si,rxx=-si*ap,zxx=-co*ap,
+              ar=ar,arx=-art,arxx=artt,K=ar*ap,R=R,cos=co,u=u,w=w,A=A,Ax=Ax,M=M,Mx=Mx)
  def basis(self,rho,power,kind=None):
-  if kind!='a':
-   v=rho**power;return [v,-self.q*power*v,self.q**2*power*power*v]
-  t=rho*rho;S=self.C+self.D*t;T=t+self.q**2*(self.C-self.D*t)**2
-  Tp=1-2*self.q**2*self.D*(self.C-self.D*t);Tpp=2*self.q**2*self.D**2
-  L=self.D/S-.5*Tp/T
-  LL=-self.D**2/S**2-.5*(Tpp/T-(Tp/T)**2)
-  u=-2*self.q*t*L
-  v=self.q*S/np.sqrt(T)*rho**power
-  return [v,v*(u-self.q*power),v*((u-self.q*power)**2+4*self.q**2*t*(L+t*LL))]
+  rho=np.asarray(rho);v=rho**power
+  dx=np.zeros_like(rho) if power==0 else -power/self.cut*rho**(power-1)
+  dxx=np.zeros_like(rho) if power<2 else power*(power-1)/self.cut**2*rho**(power-2)
+  if kind!='a':return [v,dx,dxx]
+  g=self.geometry(np.zeros(len(rho)),rho);a=self.q*g['ar'];ax=self.q*g['arx'];axx=self.q*g['arxx']
+  return [a*v,ax*v+a*dx,axx*v+2*ax*dx+a*dxx]
+
 class Radial:
  def __init__(self,ref,knots,even,power,x,rho,kind=None):
   self.kind=kind
@@ -136,30 +158,21 @@ class GCSystem:
   self.T0=sp.csr_matrix((vals,(rows,cols)),shape=(at,len(self.free)))
   self.nz=len(self.free);self.control_full=np.zeros(at)
   for k,n,D,sl in self.fields:
-   if k=='m' and n==1:self.control_full[sl]=D.waist
+   if k=='m' and n==1:self.control_full[sl]=D.waist/ref.waist_M
   self.control=np.asarray(self.control_full@self.T0).ravel()
   self.mu=self.rev[self.a0];self.nu=self.rev[self.a1]
-  inside=self.rho<0;ar=np.empty(self.nr);arp=ar.copy();kr=ar.copy();vv=ar.copy();E0=ar.copy()
-  if inside.any():
-   f,p,z,Y,W=ref.sol.sol(self.x[inside]);B=np.array([ref.B(t,ref.q) for t in self.x[inside]])
-   ar[inside]=f/np.sqrt(1+p*p);kr[inside]=B*ar[inside]**4
-   vv[inside]=-p/f;E0[inside]=(1+p*p)/f**4
-   arp[inside]=(p/f)*ar[inside]*(1-B*ar[inside]**2)
-  t=self.rho[~inside];S=ref.C+ref.D*t*t;T=t*t+ref.q**2*(ref.C-ref.D*t*t)**2
-  ar[~inside]=S/np.sqrt(T);kr[~inside]=ref.q**2*ar[~inside]**4
-  vv[~inside]=-ref.q*(ref.C-ref.D*t*t)/S
-  E0[~inside]=t*t*T/S**4
-  arp[~inside]=ref.basis(t,0,'a')[1]/ref.q
+  inside=self.rho<0;gg=ref.geometry(self.x,self.rho)
+  ar=gg['ar'];arp=gg['arx'];kr=gg['K'];vv=gg['rx'];E0=np.ones(self.nr)
+  t=self.rho[~inside]
   self.ar=np.repeat(ar,self.na);self.arp=np.repeat(arp,self.na)
-  self.kr=np.repeat(kr,self.na);self.v=np.repeat(vv,self.na)
-
+  self.kr=np.repeat(kr,self.na);self.v=np.repeat(vv,self.na);self.r=np.repeat(gg['r'],self.na)
   self.mean_profile=None;self.mean_free=[]
   if cfg.get('mean_profile_gauge'):
    D0=next(D for k,n,D,sl in self.fields if k=='a' and n==0)
    sl0=next(sl for k,n,D,sl in self.fields if k=='a' and n==0)
    fitx=np.unique(np.r_[0.,(knots[:-1,None]+np.diff(knots)[:,None]*np.array([0.,.13,.31,.5,.69,.87,1.])).ravel()])
    fitrho=np.full(len(fitx),-1.);PP=D0.evaluate(fitx,fitrho)[0]
-   ff,pp,zz,YY,WW=ref.sol.sol(fitx);wanted=ref.q*ff/np.sqrt(1+pp*pp)
+   wanted=ref.q*ref.geometry(fitx,fitrho)['ar']
    pol=np.zeros(D0.np);pol[0]=1.
    mu_fit=np.linalg.lstsq(PP[:,:D0.n-D0.np].toarray(),wanted-PP[:,-D0.np:]@pol,rcond=1.e-13)[0]
    self.mean_profile=np.r_[mu_fit,pol]
@@ -196,10 +209,10 @@ class GCSystem:
   blocks=[]
   for k,n,D,sl in self.fields:
    if k!='h':blocks.append(sp.csr_matrix((self.nsites,D.n)));continue
-   P=np.zeros((self.nr,D.n));P[inside]=D.P[1][inside].toarray()*(vv[inside]/E0[inside])[:,None]
+   P=np.zeros((self.nr,D.n));P[inside]=D.P[1][inside].toarray()*(vv[inside]/(gg['r'][inside]*E0[inside]))[:,None]
    for j in range(D.np):
     power=2+2*j
-    P[~inside,-D.np+j]=ref.q**2*power*(ref.C-ref.D*t*t)*S**3*t**(power-2)/T
+    P[~inside,-D.np+j]=power*gg['cos'][~inside]*t**(power-2)/(ref.cut**2*gg['R'][~inside])
    blocks.append(sp.kron(sp.csr_matrix(P),sp.csr_matrix(np.ones((self.na,1))),format='csr'))
   self.KL=sp.hstack(blocks,format='csr')
   self.scale=1/(1+self.ar)
@@ -208,17 +221,7 @@ class GCSystem:
   self.RegFull=(self.Reg.T@self.Reg).tocsc()
   self.linear=self.linear_mode()
   unit=self.T0@self.linear
-  A=np.zeros(self.nr);Ax=A.copy();M=A.copy();Mx=A.copy()
-  f,p,z,Y,W=ref.sol.sol(self.x[inside]);BB=np.array([ref.B(t,ref.q) for t in self.x[inside]])
-  tt=np.sqrt(1+p*p)
-  A[inside]=f*tt*Y;Ax[inside]=p*tt*Y+BB*f*f*p*Y/tt+2*f*tt*W
-  M[inside]=f*f*W;Mx[inside]=2*f*p*W+2*BB*f*f*Y
-  ap=ref.Y*np.array([ref.q*ref.C**2,1/ref.q-2*ref.q*ref.C*ref.D,ref.q*ref.D**2])
-  mp=-ref.q*ref.Y*np.array([ref.C**2,2*ref.C*ref.D,ref.D**2])
-  for j in range(3):
-   AA=ref.basis(t,2*j,'a');MM=ref.basis(t,2*j)
-   A[~inside]+=ap[j]*AA[0];Ax[~inside]+=ap[j]*AA[1]
-   M[~inside]+=mp[j]*MM[0];Mx[~inside]+=mp[j]*MM[1]
+  gg=ref.geometry(self.x,self.rho);A=gg['A'];Ax=gg['Ax'];M=gg['M'];Mx=gg['Mx']
   co=np.tile(np.cos(2*self.theta),self.nr);si=np.tile(np.sin(2*self.theta),self.nr)
   exact={'A':np.repeat(A,self.na)*co,'Ax':np.repeat(Ax,self.na)*co,'At':-2*np.repeat(A,self.na)*si,
          'M':np.repeat(M,self.na)*si,'Mx':np.repeat(Mx,self.na)*si,'Mt':2*np.repeat(M,self.na)*co}
@@ -238,37 +241,33 @@ class GCSystem:
   T=self.T0+sp.csr_matrix(([(1/ref.q+mu)/ref.C**2,-nu/ref.C**2],([self.hi,self.hi],[self.mu,self.nu])),shape=self.T0.shape)
   return u,T
  def linear_mode(self):
-  ref=self.ref;u=np.zeros(self.nv);inside=self.rho<0
-  fitx=self.x[inside]
-  if self.cfg.get('canonical_fit'):
-   fitx=np.unique(np.r_[0.,(self.knots[:-1,None]+np.diff(self.knots)[:,None]*np.array([0.,.13,.31,.5,.69,.87,1.])).ravel()])
-  fitrho=np.full(len(fitx),-1.)
-  f,p,z,Y,W=ref.sol.sol(fitx)
+  ref=self.ref;u=np.zeros(self.nv)
+  fitx=np.unique(np.r_[0.,(self.knots[:-1,None]+np.diff(self.knots)[:,None]*np.array([0.,.13,.31,.5,.69,.87,1.])).ravel()])
+  fitrho=np.full(len(fitx),-1.);gf=ref.geometry(fitx,fitrho)
+  pr=.5*(1-np.cos(np.linspace(0.,pi,65)));gp=ref.geometry(np.zeros(len(pr)),pr)
   for k,n,D,sl in self.fields:
    if n!=1 or k not in ['a','m']:continue
-   target=f*np.sqrt(1+p*p)*Y if k=='a' else f*f*W
-   pol=np.zeros(D.np)
-   if k=='a':pol[:3]=ref.Y*np.array([ref.q*ref.C**2,1/ref.q-2*ref.q*ref.C*ref.D,ref.q*ref.D**2])
-   else:pol[:3]=-ref.q*ref.Y*np.array([ref.C**2,2*ref.C*ref.D,ref.D**2])
-   PP=D.evaluate(fitx,fitrho)[0]
-   A=PP[:,:D.n-D.np].toarray()
+   name='A' if k=='a' else 'M';target=gf[name]
+   PB=D.evaluate(np.zeros(len(pr)),pr)[0][:,-D.np:].toarray()
+   pol=np.zeros(D.np);pol[0]=2. if k=='a' else -2.
+   pol[1:]=np.linalg.lstsq(PB[:,1:],gp[name]-PB[:,0]*pol[0],rcond=1.e-13)[0]
+   PP=D.evaluate(fitx,fitrho)[0];AA=PP[:,:D.n-D.np].toarray()
    rhs=target-PP[:,-D.np:]@pol
-   fit=np.linalg.lstsq(A,rhs,rcond=1.e-13)[0]
+   fit=np.linalg.lstsq(AA,rhs,rcond=1.e-13)[0]
    if k=='m':
-    row=D.waist[:-D.np];want=1.-D.waist[-D.np:]@pol
+    row=D.waist[:-D.np];want=ref.waist_M-D.waist[-D.np:]@pol
     fit+=row*(want-row@fit)/(row@row)
    u[sl]=np.r_[fit,pol]
-  z=u[self.free]
-  return z
+  return self.reduce(u)
  def values(self,z,jac=False):
   if jac:u,T=self.full(z,True)
   else:u=self.full(z)
   P=self.maps;d=self.defects;e=self.e
   a=self.ar+P['A']@u+e*d['A'];ax=self.arp+P['Ax']@u+e*d['Ax'];at=P['At']@u+e*d['At']
   m=P['M']@u+e*d['M'];mx=P['Mx']@u+e*d['Mx'];mt=P['Mt']@u+e*d['Mt'];h=P['H']@u
-  eh=np.exp(-2*h);kb=self.kr+self.KL@u;K=eh*kb;w=np.exp(h)/self.ar
+  eh=np.exp(-2*h);kb=self.kr+self.KL@u;K=eh*kb;w=np.exp(h)
   n=(K+m*m)/a;nt=(2*m*mt-n*at)/a
-  f0=ax+self.v*(a-n)-w*mt;f1=mx+2*self.v*m-w*nt
+  f0=self.r*ax+self.v*(a-n)-w*mt;f1=self.r*mx+2*self.v*m-w*nt
   residual=np.r_[self.scale*f0,self.scale*f1]
   disc=np.sqrt((a-n)**2+4*m*m)
   lp=(a+n+disc)/2;lm=(a+n-disc)/2;curv=np.maximum(abs(lp),abs(lm))
@@ -280,8 +279,8 @@ class GCSystem:
   DK=diag(eh)@(self.KL-2*diag(kb)@P['H'])
   DN=diag(1/a)@(DK+2*diag(m)@P['M']-diag(n)@P['A'])
   DNt=diag(1/a)@(2*diag(mt)@P['M']+2*diag(m)@P['Mt']-diag(at)@DN-diag(n)@P['At']-diag(nt)@P['A'])
-  J0=P['Ax']+diag(self.v)@(P['A']-DN)-diag(w)@P['Mt']-diag(w*mt)@P['H']
-  J1=P['Mx']+2*diag(self.v)@P['M']-diag(w)@DNt-diag(w*nt)@P['H']
+  J0=diag(self.r)@P['Ax']+diag(self.v)@(P['A']-DN)-diag(w)@P['Mt']-diag(w*mt)@P['H']
+  J1=diag(self.r)@P['Mx']+2*diag(self.v)@P['M']-diag(w)@DNt-diag(w*nt)@P['H']
   J=sp.vstack([diag(self.scale)@J0,diag(self.scale)@J1],format='csr')@T
   threshold=self.cfg['curvature_soft'];active=curv>threshold
   if active.any():
@@ -345,47 +344,39 @@ class FrameRecovery:
    cols.append(D.Q@u[sl]);self.pol.append(u[sl][-D.np:])
   self.B=BSpline(system.fields[0][2].B.t,np.column_stack(cols),5)
   linear=system.T0@system.linear
+  self.lin_pol=[linear[sl][-D.np:] for k,n,D,sl in system.fields]
   self.LB=BSpline(system.fields[0][2].B.t,np.column_stack([D.Q@linear[sl] for k,n,D,sl in system.fields]),5)
   self.polar_mean=float(u[system.a0]);self.MB=None
   if system.mean_profile is not None:
    D0=next(D for k,n,D,sl in system.fields if k=='a' and n==0)
    self.MB=BSpline(D0.B.t,D0.Q@system.mean_profile,5)
   self.nt=ntheta
+
  def scalar(self,t,pole):
   ref=self.ref
+  gg=ref.geometry(np.array([0. if pole else t]),np.array([t if pole else -1.]))
+  g={k:float(v[0]) for k,v in gg.items()}
   if not pole:
-   v=self.B(t);vp=self.B(t,1)
-   f,p,z,Y,W=ref.sol.sol(t);B=ref.B(t,ref.q)
-   lv=self.LB(t)
-   for j,(kind,n,D,sl) in enumerate(self.sys.fields):
-    if n==1 and kind in ['a','m']:
-     exact=f*np.sqrt(1+p*p)*Y if kind=='a' else f*f*W
-     v[j]+=self.sys.e*(exact-lv[j])
-   if self.MB is not None:v[0]+=self.polar_mean*(ref.q*f/np.sqrt(1+p*p)-self.MB(t))
-   r=1/f;rp=-p/f**2;zp=1/f**2;rpp=2*p*p/f**3-B/f;zpp=-2*p/f**3
-   E0=(1+p*p)/f**4;ar=f/np.sqrt(1+p*p);kr=B*ar**4
-   h=v[-1];hp=vp[-1];KL=rp/(r*E0)*hp
-   speed=np.sqrt(E0)*np.exp(h)
-   speedp=speed*((rp*rpp+zp*zpp)/E0+hp)
+   v=self.B(t);vx=self.B(t,1);lv=self.LB(t)
+   if self.MB is not None:v[0]+=self.polar_mean*(ref.q*g['ar']-self.MB(t))
   else:
-   rho=t;S=ref.C+ref.D*t*t;T=t*t+ref.q**2*(ref.C-ref.D*t*t)**2
-   ar=S/np.sqrt(T);kr=ref.q**2*ar**4
-   v=[];vp=[]
-   for (kind,n,D,sl),pol in zip(self.sys.fields,self.pol):
-    pp=D.power+2*np.arange(D.np)
-    value=float(np.dot(pol,rho**pp))
-    deriv=float(sum(c*p*rho**(p-1) for c,p in zip(pol,pp) if p>0))
-    if kind=='a':value*=ref.q*ar
-    v.append(value);vp.append(deriv)
-   v=np.asarray(v);vp=np.asarray(vp);h=v[-1];hp=vp[-1]
-   hD=self.sys.fields[-1][2];hpol=self.pol[-1]
-   pp=hD.power+2*np.arange(hD.np)
-   KL=sum(c*ref.q**2*p*(ref.C-ref.D*t*t)*S**3*t**(p-2)/T for c,p in zip(hpol,pp))
-   r=t/S
-   c=np.sqrt(T)/(ref.q*S*S)*np.exp(h)
-   Tp=2*t-4*ref.q**2*ref.D*t*(ref.C-ref.D*t*t)
-   cp=c*(.5*Tp/T-4*ref.D*t/S+hp)
-   speed=-c;speedp=-cp
+   v=[];vx=[];lv=[]
+   for (kind,n,D,sl),pol,lpol in zip(self.sys.fields,self.pol,self.lin_pol):
+    bases=[ref.basis(np.array([t]),D.power+2*j,'a' if kind=='a' else None) for j in range(D.np)]
+    v.append(sum(c*b[0][0] for c,b in zip(pol,bases)))
+    vx.append(sum(c*b[1][0] for c,b in zip(pol,bases)))
+    lv.append(sum(c*b[0][0] for c,b in zip(lpol,bases)))
+   v=np.asarray(v);vx=np.asarray(vx);lv=np.asarray(lv)
+  for j,(kind,n,D,sl) in enumerate(self.sys.fields):
+   if n==1 and kind in ['a','m']:
+    v[j]+=self.sys.e*(g['A' if kind=='a' else 'M']-lv[j])
+  h=v[-1];hx=vx[-1];ar=g['ar'];kr=g['K'];r=g['r']
+  if not pole:
+   KL=g['rx']/r*hx;speed=np.exp(h);speedp=speed*hx
+  else:
+   D=self.sys.fields[-1][2];pol=self.pol[-1]
+   KL=sum(c*p*g['cos']*t**(p-2)/(ref.cut**2*g['R']) for c,p in zip(pol,D.power+2*np.arange(D.np)))
+   speed=-ref.cut*np.exp(h);speedp=ref.cut**2*np.exp(h)*hx
   return v,ar,kr,KL,h,r,speed,speedp
  def shape(self,t,pole):
   v,ar,kr,KL,h,r,speed,speedp=self.scalar(t,pole)

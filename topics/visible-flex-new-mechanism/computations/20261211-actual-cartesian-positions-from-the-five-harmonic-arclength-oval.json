@@ -1,11 +1,11 @@
 {
- "ramp": 0.018,
+ "ramp": 0.08,
  "tail_length": 0.45,
- "radial_intervals": 96,
+ "radial_intervals": 84,
  "pole_intervals": 33,
- "pole_terms": 6,
+ "pole_terms": 8,
  "harmonics": 8,
- "angles": 97,
+ "angles": 81,
  "offsets": [
   0,
   0.173,
@@ -23,23 +23,21 @@
  "check_angles": 137,
  "check_pole": 71,
  "amplitudes": [
-  0.005,
   0.01,
-  0.02,
-  0.04,
-  0.07,
+  0.03,
+  0.06,
   0.1,
-  0.14,
-  0.19,
+  0.15,
+  0.2,
   0.25,
-  0.32
+  0.3
  ],
- "iterations": 90,
+ "iterations": 70,
  "damping": 0.00001,
  "tolerance": 2e-8,
- "advance_tolerance": 0.00005,
- "curvature_soft": 4.5,
- "curvature_ceiling": 4.8,
+ "advance_tolerance": 0.0001,
+ "curvature_soft": 4.4,
+ "curvature_ceiling": 4.75,
  "curvature_weight": 0.0002,
  "regularization": [
   0.003,
@@ -53,18 +51,34 @@
   3e-7,
   1e-7
  ],
- "recovery_angles": 33,
+ "recovery_angles": 41,
  "recovery_pole": 41,
  "recovery_radial": 201,
  "ode_rtol": 2e-10,
  "ode_atol": 2e-12,
- "purpose": "Gauge the angular-mean shape profile by an exact reference scale and two fixed local controls, preserving the exact first-order mode and a canonical representation independent of the audit grid. Restore actual positions and enforce exact C2 waist closure by an explicit Hermite correction, charging its full metric and curvature errors.",
- "ramp_knots": 25,
+ "purpose": "Use the seventh certified pole-normalized alternating sphere, D<=2.076 and reach>=.272 only at the reference. Solve whole Gauss-Codazzi in meridian arclength, retain exact normalized first-order shape field, impose physical C2 equator closure, and measure all resulting metric and curvature errors. Finite amplitudes are searches, not certified continuations.",
+ "ramp_knots": 13,
  "canonical_fit": true,
  "mean_profile_gauge": true,
  "mean_control_stations": [
-  1.6,
-  3.15
+  0.6,
+  1.2
  ],
- "waist_width": 0.3
+ "waist_width": 0.2,
+ "reference_profile": [
+  0.08803996908482,
+  0.454407564,
+  -0.3123267,
+  0.029824113,
+  0.072338215,
+  -0.062663286,
+  -0.006385951,
+  -0.004426797,
+  -0.011337792
+ ],
+ "shoot_bracket": [
+  0.088039969084,
+  0.088039969086
+ ],
+ "polar_cut": 0.12
 }
