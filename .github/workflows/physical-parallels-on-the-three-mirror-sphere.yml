@@ -1,8 +1,8 @@
-name: Reuse all spatial derivative histories at both sides of each selected time contact
+name: Extend every nonuniform physical field through the new narrow pressure band
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_retain_true_quartic_derivative_histories_over_the_material_grid_for_repeated_pressure_updates.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_continue_the_nonuniform_actual_94_span_corrections_across_the_complete_pressure_belt.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -58,7 +58,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_retain_true_quartic_derivative_histories_over_the_material_grid_for_repeated_pressure_updates.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_nonuniform_actual_94_span_corrections_across_the_complete_pressure_belt.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -174,20 +174,27 @@ jobs:
           echo '0d04243d5ee08d40b134c2cce2d3b67806b839371e407768d48b64a28eb7501b  lifted-pressure.npz' | sha256sum -c -
           for delay in 0 10 30 90; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16781732641/zip" > q.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16761718321/zip" > q.zip; then break; fi
           done
-          echo 'eb52a5225852ac5ad530aaec4bbdd132f370628809f748ddd95e1867c8ab64ce  q.zip' | sha256sum -c -
-          unzip q.zip 'extended-belt.npz'
-          echo 'a9254fedf996625d879b58072ba33bbbd0a9277d50e4eb77785241f885337ad3  extended-belt.npz' | sha256sum -c -
+          echo '8c8bb9660b9e8b181c70b1b5d4108d5385d633d774142949285662cf60cb6c1b  q.zip' | sha256sum -c -
+          unzip q.zip 'bundle-quartic.npz'
+          echo 'af9799129209e1d3879981bde9313616f92db02a50e2d1813da48c66a10496bc  bundle-quartic.npz' | sha256sum -c -
+          for delay in 0 10 30 90; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16775722127/zip" > q.zip; then break; fi
+          done
+          echo '186ebbacd21b453578f7f487554dd2ecb6196b6d64c6ad00e804f520c30a6f07  q.zip' | sha256sum -c -
+          unzip q.zip 'nonuniform-angles.npz'
+          echo '5db1199ba70333e68cc14faff7cd1c793e6ef67cfd25f467f93c6e9278e0aee5  nonuniform-angles.npz' | sha256sum -c -
       - name: Solve the whole set of quartic controls together across the whole moving surface
         run: |
           export PYTHONPATH=$PWD/projection/topics/visible-flex-new-mechanism/scripts:$PWD/topics/visible-flex-new-mechanism/scripts
-          program=active/topics/visible-flex-new-mechanism/scripts/r940_retain_true_quartic_derivative_histories_over_the_material_grid_for_repeated_pressure_updates.py
+          program=active/topics/visible-flex-new-mechanism/scripts/r940_continue_the_nonuniform_actual_94_span_corrections_across_the_complete_pressure_belt.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
-          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 125 71.4 .13 .016
+          python "$program" "cubic/$parameters" "affine/$parameters" compact-pulses.json successive-1.json successive-3.json 112 71.8 .19 .014
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: compressed-pressure
-          path: compressed-pressure.npz
+          name: refined-spokes
+          path: refined-spokes.npz
           retention-days: 14
           if-no-files-found: error
