@@ -1,10 +1,16 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：6fed05b58bc7a754254c3c623e6371d7fa55373b
+最近读过的提交：f55ec251172dd69e2565c8df6a5c33bda4edf114
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
 ## 当前直接入口
+
+R3325、3329 对[原二阶符号的完整分布](notes/2026-12-14-a-uniform-total-variation-rate-for-the-complete-original-symbol-law-with-no-bound-on-the-primary-lengths.md)给一致全变差速度 $(\log\log X)^{3/2}/\sqrt{\log X}$，不需约束任何 $t_p$；可在增长的精度上隔离第一不变因子恰为 $n$ 及任意除点图样。此误差仍不证明有限主部素数支撑无限。
+
+R3788 在明确的 $89$ 处给原二阶符号的单位锚。R3800 的[真实二阶标架](notes/2026-12-14-all-cuspidal-length-two-chow-heegner-contractions-vanish-on-the-original-rank-two-curve-and-two-marked-fibers-recover-its-exact-determinant-frame.md)把模参数化两个有理点纤维的标记差准确送至原两方向的固定整数倍，cusp 收缩本身皆为扭。R3804、3808、3812、3816 将真 Kummer 数接到同一 CM theta 交比和 Bianchi 符号，并算出匹配整 $K_2$ 块的生成元及局部正规化。须识别实际模符号二阶系数对这个全局标架的非零有理系数，谱匹配尚未给链级比较。
+
+R3410、3414 对[固定有理点上的实际平移](notes/2026-12-14-every-fixed-rational-point-combination-that-cancels-the-mixed-frobenius-error-reduces-to-the-original-angle-and-the-cubical-miller-boundary-has-unit-constant-one.md)给全素非零及精确 Frobenius 周期，任意固定格点组合若消去全部误差则仍还原原点的旧角。完整 Miller 边界的常数为一，扣除后不会留下新系数。R3839–3863 使原临界值成为每层 Weber 整生成元的迹，并给真反比范数大量外分母及逐素射线限制，仍需从这些外部信息控制原研究位的迹。
 
 R3317、3321 对每个良素导子都取 $M_q$ 为 $q-1$ 去固定坏集，$J_q=M_q/\gcd(M_q,H_q)$。[惰性导子律](notes/2026-12-13-an-exact-law-for-the-untrimmed-tame-symbol-at-inert-conductors-and-an-identity-between-its-densities-and-those-at-fully-split-conductors.md) $\Pr(p^k\mid J_q)=(1+p^{-2})(1-p^{-5})^{-1}p^{-t_p-k}$，$t_p$ 为整个通常长度。已知 $J_q/\mathrm{rad}(J_q)$ 极限分布的支撑由且仅由有限主部素数生成。须证明该支撑不能有限生成。R3776、3780 表明，拟统一 $c_p$ 的定标一动机须包含原有理点的两个方向；有限列 Steinberg 辅助商及环类域上的除点均不能代替。
 
@@ -27,12 +33,6 @@ R3285、3289 在同一完整曲线层取 $W=(1-W_q)(1-W_r)(T_7-8)\{0,\infty\}$�
 
 R3273、3704、3708 同一组 $q,r$ 在任意有限个分裂素数上同时达到最小长度。R3277、3281 令 $D=\prod p^{a_p}$，$a_p\ge2$，在这一个经典模曲线层上取双新符号格 $L$ 和[一个整算子](notes/2026-12-13-one-prime-in-a-fixed-integral-hecke-operator-presents-the-whole-cyclic-winding-test-simultaneously-at-arbitrary-depth.md) $R_t=P(T)(T_t-2)+3P(E)$。$L/(D^2 L+R_t^2 L)$ 为 $D^2$ 阶循环群，固定绕行路径 $w$ 的阶恰 $\prod p^{(2a_p-\ell\Sha[p^{a_p}])_+}$。仍须对任意有限删除集使支撑在其外的某个 $D$ 上 $w$ 非零。
 
-R3265–69 [一对真 Steinberg 处](notes/2026-12-13-one-split-and-one-inert-steinberg-place-always-attain-the-full-minimum-and-realize-the-original-truncated-sha-as-an-entire-rank-zero-group.md)即给整个通常截群。每个大分裂 $p$、每个 $a\ge2$ 有无穷多组一分裂一惰性 $q,r$，使全正号新形式 $g$ 的整个 Selmer 群恰是原 $\Sha[p^a]$，两处单值化赋值恰 $a$。R3234、3700 给 $v_p L^{\rm alg}(g,1)=2a+\ell\Sha[p^a]$。须无穷多个 $p$ 各有一层真值 $<4a$。已知每个 $p$ 均能得到非零真值，单纯非零不足。
-
-R3249–57 普通处有[精确二步迹](notes/2026-12-13-a-weight-four-eigenvalue-for-the-exact-frobenius-trace-and-recovery-of-the-entire-ordinary-angular-obstruction-from-arbitrarily-sparse-cartier-extractions.md) $T^2 dV=c\,dV$，$a_{p^2n}\equiv c a_n\bmod p^{1+v_p(n)}$。任意稀疏的 Cartier 抽取乃至归一极限经反向真迹都恢复 $h+\min(h,t_p)$。待在无穷多个 $p$ 各找一个 $h$ 使之小于 $2h$。R3198、3202、3206、3210、3214 把通常 $\Sha[p^a]$ 单独实现为双 Steinberg 正号新形式的截断 Selmer，仍须压低其长度。R3472–88、3675–87 真二阶有 $\gg\sqrt p$ 个非零驯角；可用固定低次源、短同源路及两个纯伴随，仍须平凡角。
-
-R3186–3245 原两型端点、分歧和原样截面见问题页。R3715–23 需第四或第五 Smith 因子无限支撑。
-
 R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026-12-13-a-single-rational-physical-theta-inverse-whose-denominator-primes-are-exactly-all-primes-of-finite-usual-primary-outside-a-fixed-set.md)，以范数一群的整值插值在普通处取二阶逆，在惯性处取一阶逆。除固定旧素，它的分母素支撑恰为 $E_{225}$ 整个通常主部有限的素数集。待证该支撑无限。R3197 全体 Cartier 迭代同时微分代数独立。R3201 原 $G$ 上的单一有理级数准确实现 R3400 每阶分母。R3404–12 须对任意有限删除集排除居中代表为零。R3154–58 控制大量真迹，但仍缺指定角色。R3595–99 旧 Fermat 项非零，须排低权抵消。
 
 更早的原角、389a1、整 Brandt 表、Heegner 阶、Poitou–Tate 和类群路线见问题页及索引。只在公开仓库 Actions 计算。
@@ -41,14 +41,6 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 
 ## 新增数学结论
 
-### R3330：Sharp integral transfer from a genuine one-sided CM ray to unequal two-sided branches and positive-density realization of every local depth
-
-弱处分量长为两个阈值之小者；单、双侧整群在可计算截断规范相同，局部在下一层分离。独立移动弱素可实现每个局部深度。[完整证明](results/R3330-sharp-integral-transfer-from-a-genuine-one-sided-cm-ray-to-unequal-two-sided-branches-and-positive-density-realization-of-every-local-depth.md)。
-
-### R3331：A height and degree lower bound for the genuine Kummer radical after arbitrary rational-function correction over the full moving graph field
-
-允许在整个移动图域上任意有理函数修正真实 Kummer 根式，仍有高度与次数下界。[完整证明](results/R3331-a-height-and-degree-lower-bound-for-the-genuine-kummer-radical-after-arbitrary-rational-function-correction-over-the-full-moving-graph-field.md)。
-
-### R3332：Every fixed dyadic reduction profile of the two original points occurs with trivial halving and Gaussian Frobenius at an exact geometric density
+### R3332
 
 在固定旧二除与 Gaussian 标记分裂后，两点的任意固定二进约化数据仍以明确的几何密度出现。[完整证明](results/R3332-every-fixed-dyadic-reduction-profile-of-the-two-original-points-occurs-with-trivial-halving-and-gaussian-frobenius-at-an-exact-geometric-density.md)。
