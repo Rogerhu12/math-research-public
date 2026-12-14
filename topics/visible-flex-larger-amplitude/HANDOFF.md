@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: c4725575f98bddf30ad38d3c9e5daea74063cd12
+Latest README comparison: 7824dd452998b50ac74e27b86a28144ef92aa8ec
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -30,4 +30,4 @@ Latest README comparison: c4725575f98bddf30ad38d3c9e5daea74063cd12
 
 ## 最近结论
 
-[R3976](results/R3976-overlap-of-the-true-material-cells-in-sixty-exterior-pressure-tests.md) 固定X最终运动除36、37及两冻结连接外的60段全域<.91543 ppb，真实母格与压力分格逐段重叠，缺页回原完整记录。
+[R4024](results/R4024-angular-and-time-estimates-for-the-two-cubic-continuations.md) 34、38、33、20四条原压力三次弧全892径条的角与分半时间四阶余量齐备，包括中钟处单侧延拓。

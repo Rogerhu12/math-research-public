@@ -315,3 +315,5 @@
 - [R3968](results/R3968-one-signed-pressure-test-on-the-whole-of-piece-19.md) 固定X最终运动的第19段完整892径条、角向与时间联合签价<.39 ppb；同物面上界改进。
 
 - [R3976](results/R3976-overlap-of-the-true-material-cells-in-sixty-exterior-pressure-tests.md) 固定X最终运动除36、37及两冻结连接外的60段全域<.91543 ppb，真实母格与压力分格逐段重叠，缺页回原完整记录。
+
+- [R4024](results/R4024-angular-and-time-estimates-for-the-two-cubic-continuations.md) 34、38、33、20四条原压力三次弧全892径条的角与分半时间四阶余量齐备，包括中钟处单侧延拓。
