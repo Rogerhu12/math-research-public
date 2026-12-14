@@ -79,3 +79,19 @@ $$
 This follows by expanding the three dot products above. Given the signed right sides $r^+,r^-$ for a single time and a label, the two signed increments are $B\xi,-B\xi$. The contribution to the normal equation is $2B^TB$ on the left and $B^T(r^+-r^-)$ on the right. The left side is exactly the full Frobenius convention with diagonal entries and $\sqrt2$ times the off-diagonal. It can be factored once per time, including the separate geometry penalties. The right side can be formed for all 285 columns by sparse multiplication with the same six scalar derivative matrices. This avoids retaining 285 copies of the signed Jacobians.
 
 For each pair of reflected material positions, place the 285 triples and their partners, with the reflected off-diagonal negated, into one group of 570. Duplicate with both signs to obtain 1140 matrices. Negating the off-diagonal for the reflected partner is an orthogonal involution, so this regrouping preserves Euclidean lengths for a grid avoiding a self-reflected angular station. The three-variable common tensor minimization above applies without any change of dimension or selection of contacts. Only its number of terms changes. The sign copies are distinct split variables and agree up to sign again in the physical projection. Newton iterations, regularization and the addition of the quadratic term of the Gram matrix at the previous step are numerical choices. No exact solution of the nonlinear equations or of a continuous-time projection follows from this identity.
+
+## One global quartic projection for all 569 eighth-link samples
+
+Separate the spatial and temporal constraints before factorization. Let $P$ be the $569$ by $285$ interpolation matrix evaluating the same cardinal quartics at $j/8$ on each link, counting joints just once. Its even rows form the identity. The intermediate physical variables now consist of 569 rows of displacement coefficients. Each derivative block, including that for the last symmetric pose, can be factored independently.
+
+For any *single* positive definite spatial matrix $D$ use the time-copy cost
+$$
+ \sum_{i=0}^{568}(X_i-Y_i)D(X_i-Y_i)^T.
+$$
+The nearest shared quartic to $Y$ is
+$$
+ X=P(P^TP)^{-1}P^TY.
+$$
+Indeed write $X=PZ$. The normal equations are $P^T(PZ-Y)D=0$, so $D$ cancels, and $P^TP$ is invertible because of the even rows. This remains one joint projection across the whole half, even for a penalty with coupled angular and radial derivatives. Projecting each link and averaging its ends afterward would give a different map. The exchange symmetry remains in the last spatial block, and the time-copy block imposes only the shared quartic condition.
+
+Concretely a split step with time state $Y$, projected state $X$, and penalty $D$ adds $D$ to each spatial normal equation and $D(2X_i-Y_i)^T$ to its right side. Compress the resulting physical rows by $(P^TP)^{-1}P^T$ and convert each set of five cardinal values back to true Bernstein controls. At finite iteration the compressed last pose may need to be projected again onto the exchange subspace. All prices used for step selection must then be recomputed on that recovered physical motion. The original linear algebra applies to a split linearization, so finite transpose defects, time-copy errors and changes of the quadratic terms are recorded as diagnostics.

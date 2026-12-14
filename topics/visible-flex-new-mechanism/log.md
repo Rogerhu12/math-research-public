@@ -164,3 +164,4 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 15:11:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。固定双网五姿与同一Hermite靶，在全部训练与复测格中给两材分量加紧支撑三次场，另三新格复测。
 
 - 2026-12-14 15:11:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。同一定靶高度加至102×80格与23581变量。时60训练可53.9731但斜率超额，舍。五姿独网同物76.018。
+- 2026-12-14 15:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [统一四次时间投影](notes/R940-eight-signed-physical-matrices-and-a-free-metric-in-the-quartic-control-update.md#one-global-quartic-projection-for-all-569-eighth-link-samples)。569姿二次物理罚阵下直接时空分解，包含共享端点与末姿回投。
