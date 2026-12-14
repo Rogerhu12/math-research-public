@@ -35,7 +35,7 @@
  "recovery_radial": 601,
  "ode_rtol": 4e-14,
  "ode_atol": 3e-16,
- "purpose": "Resolve the concrete remaining residual floor at x=.876: decompose the actual fixed-g Gram residual in Fourier modes before changing angular or radial resolution. No Newton iterations or repeated verification runs.",
+ "purpose": "The actual same-g residual spectrum is dominated by frequencies 0,2,4,6 at x<.125, x=.8-.905 and x=1.034; angular tails near 60-64 are about 1e-13. Exactly prolong the actual optimized position by knot insertion and bisect only these radial ranges. Freeze g, harmonic cutoff, pole degree and physical chord window.",
  "ramp_knots": 17,
  "canonical_fit": true,
  "mean_profile_gauge": false,
@@ -281,5 +281,18 @@
   "input": "inputs/cart-state-00.npz",
   "sha": "3d56c4616fcb4f9d771a3661ce08a30bb20ec9ed688c66eaecd9fba242600fba"
  },
- "metric_diagnostic_only": true
+ "nested_position_ranges": [
+  [
+   0,
+   0.125
+  ],
+  [
+   0.8,
+   0.905
+  ],
+  [
+   1.01,
+   1.06
+  ]
+ ]
 }

@@ -503,6 +503,59 @@ def metric_spectrum(model,z):
   log('CART_METRIC_SPECTRUM',equation=j,kind=kind,modes=rows)
  return dict(stats=stats,blocks=blocks)
 
+
+def restore_nested_position(cfg,ref,rd,knots):
+ oldcfg=json.loads(str(rd['config']))
+ for key in ['fundamental_mode','reference_position_base','frozen_axis_position_base','extra_metric_degrees',
+             'fixed_metric','reference_profile','shoot_bracket','polar_cut','metric_profiles']:
+  assert cfg.get(key)==oldcfg.get(key), 'changed restored position background or metric: '+key
+ assert cfg['position_harmonics']>=oldcfg['position_harmonics']
+ assert cfg['pole_terms']>=oldcfg['pole_terms']
+ oldref=Reference(oldcfg);prepare_frozen_position_background(oldref,oldcfg)
+ custom=(np.array([0.,oldref.X]),np.array([-1.,-1.]),np.array([0.,pi/(2*oldref.mode),pi/oldref.mode]))
+ old=Cartesian(oldcfg,oldref,rd['knots'],custom=custom)
+ oldz=rd['z'];oc=old.full(oldz)
+ model=Cartesian(cfg,ref,knots);nc=model.fixedfull.copy()
+ lookup={(kind,n):(D,sl) for kind,n,D,sl in old.fields}
+ errs=np.zeros(3);raw_error=0.;new_knots=np.setdiff1d(knots,rd['knots'])
+ for kind,n,D,sl in model.fields:
+  if (kind,n) not in lookup:continue
+  OD,osl=lookup[kind,n];a=oc[osl]
+  raw=np.asarray(OD.Q@a).ravel();tt=OD.B.t.copy();degree=5
+  for u in new_knots:
+   k=int(np.searchsorted(tt,u,side='right')-1)
+   v=np.empty(len(raw)+1)
+   v[:k-degree+1]=raw[:k-degree+1]
+   for i in range(k-degree+1,k+1):
+    alpha=(u-tt[i])/(tt[i+degree]-tt[i])
+    v[i]=(1-alpha)*raw[i-1]+alpha*raw[i]
+   v[k+1:]=raw[k:]
+   tt=np.insert(tt,k+1,u);raw=v
+  assert np.array_equal(tt,D.B.t)
+  nb=len(tt)-degree-1
+  piv=([1] if D.even else [0,2])+[nb-3,nb-2,nb-1]
+  free=np.array([j for j in range(nb) if j not in piv])
+  co=np.zeros(D.n);co[:len(free)]=raw[free]
+  co[-D.np:-D.np+OD.np if OD.np<D.np else None]=a[-OD.np:]
+  nc[sl]=co
+  raw_error=max(raw_error,float(abs(D.Q@co-raw).max()))
+  P=OD.evaluate(model.x,model.rho)
+  for j in range(3):errs[j]=max(errs[j],float(abs(D.P[j]@co-P[j]@a).max()))
+ assert raw_error<1.e-11
+ assert errs[0]<3.e-13 and errs[1]<2.e-11 and errs[2]<2.e-7
+ assert np.max(abs(nc[model.fixed]-model.fixedfull[model.fixed]))<1.e-13
+ if cfg.get('free_meridian_average'):z=nc[model.free]
+ elif model.nmetric:
+  assert not oldcfg.get('free_meridian_average') and model.nmetric==old.nmetric
+  z=np.r_[nc[model.free],old.pars(oldz)]
+ else:z=nc[model.free]
+ log('CART_EXACT_KNOT_INSERTION',old_knots=len(rd['knots']),new_knots=len(knots),added=len(new_knots),
+     old_harmonics=old.M,new_harmonics=model.M,raw_coefficient_error=raw_error,
+     position_jet_roundoff=errs.tolist(),old_chord=old.chord(oldz),new_chord=model.chord(z),
+     fixed_metric_unchanged=bool(cfg.get('fixed_metric') is not None),seconds=time.monotonic()-START)
+ del old,oldref,oc;gc.collect()
+ return model,z
+
 def main():
  cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(parents=True,exist_ok=True)
  assert not(cfg.get('free_meridian_average') and cfg.get('fixed_metric') is not None)
@@ -514,11 +567,17 @@ def main():
   rd=np.load(cfg['restore_direct']['input'],allow_pickle=False)
   assert sha(cfg['restore_direct']['input'])==cfg['restore_direct']['sha']
   knots=rd['knots'];oldcfg=json.loads(str(rd['config']))
-  assert cfg['position_harmonics']==oldcfg['position_harmonics'] and cfg['pole_terms']==oldcfg['pole_terms']
-  for key in ['fundamental_mode','reference_position_base','frozen_axis_position_base','extra_metric_degrees','fixed_metric']:assert cfg.get(key)==oldcfg.get(key)
-  model=Cartesian(cfg,ref,knots);z=rd['z']
-  if cfg.get('free_meridian_average'):z=z[:model.npos]
-  else:assert not oldcfg.get('free_meridian_average')
+  if cfg.get('nested_position_ranges') or cfg['position_harmonics']!=oldcfg['position_harmonics'] or cfg['pole_terms']!=oldcfg['pole_terms']:
+   mids=.5*(knots[:-1]+knots[1:]);chosen=np.zeros(len(mids),dtype=bool)
+   for left,right in cfg.get('nested_position_ranges',[]):chosen|=(mids>=left)&(mids<=right)
+   knots=np.unique(np.r_[knots,mids[chosen]])
+   model,z=restore_nested_position(cfg,ref,rd,knots)
+  else:
+   for key in ['fundamental_mode','reference_position_base','frozen_axis_position_base','extra_metric_degrees','fixed_metric',
+               'reference_profile','shoot_bracket','polar_cut','metric_profiles']:assert cfg.get(key)==oldcfg.get(key)
+   model=Cartesian(cfg,ref,knots);z=rd['z']
+   if cfg.get('free_meridian_average'):z=z[:model.npos]
+   else:assert not oldcfg.get('free_meridian_average')
   assert z.shape==(model.nz,)
  else:
   seed=np.load(cfg['seed_state'],allow_pickle=False)
