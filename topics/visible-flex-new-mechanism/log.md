@@ -450,3 +450,5 @@
 - 2026-12-14 00:50:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [双返环的真闭球初窗](results/R940-the-two-return-annulus-has-a-closed-sphere-carrier-with-a-thick-initial-window.md) 全时C²闭球保同g双返硬环，初D₀<9.9304、末材>3.052像>.487；非零初角窗全管>1、恒A/M/V。两自由盘共同g与后时管续解。
 
 - 2026-12-14 01:02:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[共同纵伸的实际代价](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 原142段同伸与中球同伸，九值采样最优仍z=1的97.946 ppm；z=.999焦比略增而误1153.406 ppm。含此前620段移网焦超限记录，续实际改形与连续接续。
+
+- 2026-12-14. [高U四个余盘各有一条实际跨墙平带，两处座位的相对轴移可独立处方](results/R940-four-actual-flat-crossings-with-independently-moving-wall-seats-on-the-tall-thick-U.md)。在首次入弯及末次出弯的真脊材站造正宽直台，腰沿外内弧的同一时钟产生恰2u₁、2u₂错位；真冠六个Frenet控及可展开带整框对接。保原>.671硬面积、全闭管>.995、D₀<9.943、同刻两幅；余盘自由段仍待接。

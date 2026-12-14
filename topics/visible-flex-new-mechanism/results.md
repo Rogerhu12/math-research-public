@@ -378,3 +378,5 @@
 - [真高U两姿任取、两腿两侧任取，近一单位错位的横冠测地通过所有端切与端面法向投影](results/R940-all-postures-of-the-tall-closed-U-pass-a-continuum-of-two-ended-transverse-geodesic-tests.md)。在|Δy|≤.94、|z|≤.025的全站位上，半径1、上或下跨越、所有空间方向都有>.02余长；旧低U被一条4.55以内的初路与5.34以上的末弦严格排除。
 
 - 已证明 [双返环的真闭球初窗](results/R940-the-two-return-annulus-has-a-closed-sphere-carrier-with-a-thick-initial-window.md) 全时C²闭球保同g双返硬环，初D₀<9.9304、末材>3.052像>.487；非零初角窗全管>1、恒A/M/V。两自由盘共同g与后时管续解。
+
+- [高U四个余盘各有一条实际跨墙平带，两处座位的相对轴移可独立处方](results/R940-four-actual-flat-crossings-with-independently-moving-wall-seats-on-the-tall-thick-U.md)。在首次入弯及末次出弯的真脊材站造正宽直台，腰沿外内弧的同一时钟产生恰2u₁、2u₂错位；真冠六个Frenet控及可展开带整框对接。保原>.671硬面积、全闭管>.995、D₀<9.943、同刻两幅；余盘自由段仍待接。
