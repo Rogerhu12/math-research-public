@@ -260,3 +260,11 @@ $$
 | 7 | 297.945216 | 1.03393236 | 1.01372335 | 1.00751851 | .958333 |
 
 两段改正后的度量峰值未增，但焦仍略超限。第 7 段最后一次训练的焦峰在局部时间 .95，靠近真实端点。续加近端时刻和第二径偏，并令两截距完全不受改动。原生档 16732002722，压缩包 SHA-256 865f94c7a2686ac9d0cfb9416ce2f49b0e1a7b5f82cd1395619ec5516579d8d2，physical-local-foci.npz SHA-256 b28ec752e68f9e0544162985e8c9a0d1beb9dd1f1b4c3c7e63d70d2ea08d20e6。
+
+## 加近端时刻且去掉缓冲行的失败试验
+
+[Run 49247255245](https://github.com/Rogerhu12/math-research-public/actions/runs/49247255245)，[脚本](https://github.com/Rogerhu12/math-research-public/blob/a580ddac5475f154bd76019e75ff6f744dc44d8e/topics/visible-flex-new-mechanism/scripts/r940_near_endpoint_principal_constraints_on_all_old_and_local_material_knots.py)。从 49246027595 同一曲线重启，在前法场空间将靠腰两行也置零。用 15 和 20 等分的 Chebyshev 极值内点，夹一轮 24 等分内点。角位仍 921 个，径位改成 1162。入选阈值 .9952，目标 $.9948+.0044(2s-1)^{10}$，仅保留末两组行，最后取第三轮结果。
+
+此前阈值 .992、目标 .997，在当前还未超限的位置留出一层保护；新参数在中时刻实际去掉了这层保护。第 7 段第一次线性化后，原压力行的最大余差就有 .14803，三轮均未降至 .13 以下。第 2 段第三轮最大局部修正位移达 .00002241。复查取此前 $1162\times1227$ 网，时间控制分 24 个子段。第 2、7 段控制分别为 363.745 ppm、焦 1.159870 和 303.029 ppm、焦 1.237669。两段均退步，未采用此次系数。
+
+原生档 16732067802，压缩包 SHA-256 32fc883fe0c2771de34defcf1ded6a38b52f19c9ef5aba037836a36b8b7334cc，adjusted-local-foci.npz SHA-256 b4a0ea7ef7a4be5ff20ad146e952c3728048cc37c5c519b25d5e4ef0efd88f06。继续在上节小修正上保留保护行、限制法场的幅度，仅在两轴的插值支撑上固定截距。
