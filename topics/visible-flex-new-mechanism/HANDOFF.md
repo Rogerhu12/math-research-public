@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：847632133ccb9779dfb8ff4bb9fb7e934c5e27f5。
+最近已读公开根与本题 README 的提交：ddfd083f41e5aa1ee0e99ab2ec5577df1f03ea49。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -40,7 +40,7 @@
 
 [整球分级](results/R940-lower-material-errors-on-every-pair-of-the-142-link-motion-by-opening-the-exterior-regions.md)。12240对、142链接共一光滑靶严格74.75 ppm，全时管≥.299、初径<2.98646055、同刻材>.30018285D且像正。可并用新中姿；[首姿真六喷](scripts/r940_the_initial_physical_displacement_and_both_angular_halves_after_all_74_75_ppm_updates.py)档16809571508。
 
-[定中姿全时真位](results/R940-full-motion-at-a-fixed-realized-middle-after-a-cartesian-correction-of-the-old-positions.md)。12240对全证H₀<111、H₁<111.127073 ppm，管.29869，材>.30018D且同刻像正。
+[定中姿全时真位](results/R940-full-motion-at-a-fixed-realized-middle-after-a-cartesian-correction-of-the-old-positions.md)。12240对全证H₀<111、H₁<111.127073 ppm，管.29869，材>.30018D且同刻像正。续[双尺度核算](scripts/r940_enclose_each_link_of_the_two_scale_correction_on_the_same_fixed_physical_middle.py)。
 
 [真实中姿换靶](results/R940-a-physical-change-of-the-middle-turn-with-a-full-bridge-under-0-128-ppm.md)。改位<.595微量、桥<.127058 ppm，消短正弧门。取末钟1/128真过渡，保74.75及管.299；另原40区换后整族对固定新真靶<120.127074 ppm、管.298749。[定靶全钟联动](notes/R940-the-actual-142-link-position-solves-on-the-fixed-repaired-middle.md)二尺度42步，训练91.819、独网93.790 ppm。
 
