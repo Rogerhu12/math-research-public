@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：fa0e53848ab3f34b656b30faa875f669e368b48d
+最近读过的提交：d3afe4780b2731ac05c4e19bb3b8ce0e54b52701
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@ R3867 至3899 的指定 Weber 零、完整零除子和非阿贝尔分歧计算�
 只在公开仓库 Actions 进行数学计算。终端暂离线，继续以仍可用的集成同步；恢复后补实际拉取及 README 差异检查。
 
 ## 新增数学结论
-
-### R3892 — Integral local reciprocity and a primitive rank-zero diagonal class in the fixed original crossed family
-
-排除零密度异常素后，真实局部互反为整同构且固定秩零对角类本原，原全局家族的导数理想准确读原点商首导。[完整证明](results/R3892-integral-local-reciprocity-and-a-primitive-rank-zero-diagonal-class-in-the-fixed-original-crossed-family.md)。
 
 ### R3896 — One adelic commutator-subgroup element fixes the original division points and reads all crossed Kato derivatives in primitive coordinates
 
@@ -66,3 +62,7 @@ R3867 至3899 的指定 Weber 零、完整零除子和非阿贝尔分歧计算�
 ### R4104 — The unique ordinary flat extension of the four Euler primitives and the exact Laurent coefficients of its transverse curvature on the original lattice
 
 原四层 Euler 系统在每个普通特征有唯一沿原方向零曲率的平坦扩张；其横向曲率完整 Laurent 表同时保留固定非零六阶项及另一个原临界项。[完整证明](results/R4104-the-unique-ordinary-flat-extension-of-the-four-euler-primitives-and-the-exact-laurent-coefficients-of-its-transverse-curvature-on-the-original-lattice.md)。
+
+### R4108 — The canonical ordinary Euler extension meets a nonzero second-Witt obstruction on the original two trivial graded lines
+
+原典范普通 Euler 扩张若保留两条原平凡分次连接，则已有非零二阶 Witt 平坦提升障碍；允许改变分次的情形另给显式公式。[完整证明](results/R4108-the-canonical-ordinary-euler-extension-meets-a-nonzero-second-witt-obstruction-on-the-original-two-trivial-graded-lines.md)。

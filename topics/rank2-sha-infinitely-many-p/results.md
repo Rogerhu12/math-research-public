@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4108（The canonical ordinary Euler extension meets a nonzero second-Witt obstruction on the original two trivial graded lines）**。原典范普通 Euler 扩张若保留两条原平凡分次连接，则已有非零二阶 Witt 平坦提升障碍；允许改变分次的情形另给显式公式。[完整证明](results/R4108-the-canonical-ordinary-euler-extension-meets-a-nonzero-second-witt-obstruction-on-the-original-two-trivial-graded-lines.md)。
+
 - **R4104（The unique ordinary flat extension of the four Euler primitives and the exact Laurent coefficients of its transverse curvature on the original lattice）**。原四层 Euler 系统在每个普通特征有唯一沿原方向零曲率的平坦扩张；其横向曲率完整 Laurent 表同时保留固定非零六阶项及另一个原临界项。[完整证明](results/R4104-the-unique-ordinary-flat-extension-of-the-four-euler-primitives-and-the-exact-laurent-coefficients-of-its-transverse-curvature-on-the-original-lattice.md)。
 
 - **R4100（The fourth Euler primitive of the original curve has additive monodromy with unbounded rational denominators on every finite-type flat realization）**。原 Euler 原函数的加性单值群含无界素分母，因而不可能来自所指定有限型有限秩平坦实现的代数 Picard–Vessiot 表达。[完整证明](results/R4100-the-fourth-euler-primitive-of-the-original-curve-has-additive-monodromy-with-unbounded-rational-denominators-on-every-finite-type-flat-realization.md)。
