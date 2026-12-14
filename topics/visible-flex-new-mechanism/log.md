@@ -360,3 +360,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 11:42:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。原法正交压力的四时与镜交换四时同训，真实法图和双材料逆标联动对称自由靶。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
 
 - 2026-12-14 11:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 B。完整纺锤返回盘的全部纬线定长，角向张量逐点精确，可用空间倾角打破水平分层。补记全盘物理求解和C3转移三门。原生49277893921完成，实际三维焦比最高23.552，不能用二维管充抵。
+
+- 2026-12-14 11:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [真物局部最优的峰网必含平衡直杆](results/R940-a-graph-of-peak-costs-on-a-locally-optimal-physical-motion-must-support-balanced-straight-bars.md)，其极顶至少三处不共线且二型为零。允许真位置实改和严格管余，平衡直段姿已承担全部极值；固定初姿时加0。

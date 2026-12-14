@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [真物局部最优的峰网必含平衡直杆](results/R940-a-graph-of-peak-costs-on-a-locally-optimal-physical-motion-must-support-balanced-straight-bars.md)，其极顶至少三处不共线且二型为零。
 - [整个余盘所有角向材料长度](results/R940-the-entire-spindle-return-disk-can-keep-every-azimuthal-material-length-including-nonplanar-latitudes.md)。真全纬闭合并允许非平面，余两张量项和曲面法管仍缺；附两次完整自由盘求形的独立失败计价。
 - [真法图和双材料改标整球检验](results/R940-normal-height-and-material-diffeomorphism-tests-on-the-actual-thick-forty-span-motion.md)。四十区间母物可开法高.0049、斜率.010、端高.000155，给两号焦门和同g严谱则可磨光到真整管>.100002D、材>.30004D及像正。固定改标后有凸充分式。
 - [峰集成网必含整条共测地极值边](results/R940-a-graph-of-peak-labels-requires-a-whole-common-geodesic-at-the-sharp-length-ratio.md)。79 ppm物三镜弧价<66.4，镜网单独不能阻止严格下降。
