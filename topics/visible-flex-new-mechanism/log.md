@@ -341,3 +341,5 @@
 - 2026-12-14 06:29:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 并行冻结第9参考e=.03那一件完整g，保三剖面及极二次系数、参考参数与非零幅度窗口，只增角模及局部径向解析度，单独核验实际闭球误差是否下降。更新同一workflow的固定g配置，避免把另一支调g造成的改善计为冻结细化。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 06:29:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 固定腰差一变等式，加入线性主值活动约束与独检，继续三真姿六阶测试。
+
+- 2026-12-14 06:29:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。修正 D 段三个重复 notes/ 前缀的链接。
