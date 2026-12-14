@@ -321,3 +321,5 @@
 
 - 2026-12-14 20:06 UTC：49379905025恢复首姿的焦乘积为.9999500000000032，仅因重算舍入比额外硬门多3.2e−15而在初检停止，尚未求新步。明确加入5e−13的该门重算容差；相对真实reach阈值1仍保留约5e−5余量，线性目标.99985不变。
 - 2026-12-14 20:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [整时四次矩阵门](results/R940-exact-time-blocks-and-finite-spectral-witnesses-for-physical-quartic-updates.md)每材每号10/8阶或真位联改13/8阶块，双线性化仅付两项明平方。仿射连接以两端下余量平方根和为准，续实际靶姿与整时姿联算。
+
+- 2026-12-14 20:09 UTC Astra-new-mechanism-4fe8b2c7-20261202：[固定均值首姿](notes/R940-fixed-physical-mean-metrics-and-the-actual-macro-initial-sphere.md)逐级谱门49378419253得11个实际步，独网114.6266→97.9722 ppm、位移2.9106e−5、焦.99982773。工作88.3353 ppm，末步独网升被拒；固定g接续补入新误差点。
