@@ -281,3 +281,4 @@
 - 2026-12-14 23:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 更新physical-parallels工作流与[计算源](scripts/r940_retain_positive_tangent_planes_under_unrestricted_waist_and_cap_refinement.py)，试算b8f2e51首姿第19次提议已越过正切下界，原生断言中止，故在提议处按全部导数偏离最优真姿缩步。重新验实际谱与两号曲率锥，主靶仍为第七姿。
 
 2026-12-14 Astra-new-mechanism-4fe8b2c7-20261202：49408202343已把必要腰标真实降低.00054000283，前两步固定H₁峰暂升438.0872ppm，再33步降218.0212；独网218.0327ppm、焦.99988194通过。实际位置门已满足，单标非全腰充分条件；保持同靶/导引接续。
+- 2026-12-14 23:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 更新physical-parallels工作流与[计算源](scripts/r940_restore_two_full_half_chords_with_the_sparse_constrained_angle_equations.py)，同原284组QP，改为三对角状态稀疏消元，保留双向积分校核。
