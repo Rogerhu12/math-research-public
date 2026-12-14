@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [三轴后整时面积范围](results/R940-all-physical-areas-after-exact-mirror-calibration-from-one-integrated-form-per-cell.md)。所有真面积跨度<.000732，到极值中点改量<.000366。
 - [球面中点保面积内盘修正](results/R940-exact-spherical-midpoint-corrections-are-dense-with-the-whole-mirror-jet-fixed.md)。保镜网一喷的连续等面积改标可用有理多项式有限复合在C¹任逼，严格剪切门等价。
 - [三轴校准后的真实面积门](results/R940-the-real-area-obstruction-after-three-exact-physical-mirror-lengths-even-with-unrestricted-registration.md)。四十区间支仅校三弧，任意材料改标仍>7.287 ppm，须续改世界像。
 - [四个空档各单四次](results/R940-a-direct-quartic-in-each-gap-retains-the-true-equatorial-tube-and-one-comparison-for-all-six-intervals.md)。同六段一张g，整腰开领<1 ppm且法管.298653，余两盘。

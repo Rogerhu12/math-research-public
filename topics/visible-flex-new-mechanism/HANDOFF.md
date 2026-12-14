@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：1a4aae008c48c0ee998ea0489ced5e5d37061d95。
+最近已读公开根与本题 README 的提交：a53f8b6b277a005d67ad305c4bdf8b01bc5a760f。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -28,13 +28,15 @@ B [整帽与全局缺口](GAPS.md)。全纬实盘>44.8%，余一盘须同g。
 
 ## D cap　整闭球实位移
 
+[三轴后整时面积范围](results/R940-all-physical-areas-after-exact-mirror-calibration-from-one-integrated-form-per-cell.md)。所有真面积跨度<.000732，到极值中点改量<.000366。 续四标容限及剪切。
+
 [球面中点保面积内盘修正](results/R940-exact-spherical-midpoint-corrections-are-dense-with-the-whole-mirror-jet-fixed.md)。保镜网一喷的连续等面积改标可用有理多项式有限复合在C¹任逼，严格剪切门等价。 续实剪切。
 
 [三轴校准后的真实面积门](results/R940-the-real-area-obstruction-after-three-exact-physical-mirror-lengths-even-with-unrestricted-registration.md)。四十区间支仅校三弧，任意材料改标仍>7.287 ppm，须续改世界像。 续四标定及内域。
 
 [保面积重标的镜网锐价](results/R940-an-exact-area-form-and-the-sharp-transverse-mirror-comparison-by-material-Hamiltonian-flows.md)。同总面积后三镜网全谱下确界为 max(A/B−1)，恒弧时可取零。四十区间支整球同面积元且镜网<110 ppm，管>.100026D、材>.30018D。 续保弧等面积和内域剪切。
 
-[镜网全张量精确校准](results/R940-matching-the-exact-full-tensor-on-the-three-closed-mirrors-by-physical-calibration-and-material-maps.md)。三轴实伸缩对数<33.2 ppm，全时镜弧严格等长，管>.10002D、材>.30015D且像正。C²改标后同一光滑度量在三镜整网全切面精确，过1 ppm的统一开领宽度未知。 双材料及极点修正Taylor网114.278，采样面积价9.991。保镜点四标定独网|λ|<18.941μ、焦>.298851。续[全时同余子式积分](scripts/r940_a_single_positive_spatial_integration_form_for_the_whole_area_path_after_mirror_matching.py)及[横平面积导](scripts/r940_the_area_derivative_of_a_world_field_which_preserves_every_arc_and_flattens_at_the_curvature_strip.py)。四标网 |λ|<10.969μ，累计纬重排剪切>2700 ppm。续[共同条件角](scripts/r940_a_common_conditional_angle_and_a_smooth_axis_weight_in_the_whole_material_area_transport.py)及[分频面积势](scripts/r940_regularizing_the_real_material_area_transport_by_angular_modes_and_radial_strip_potentials.py)。
+[镜网全张量精确校准](results/R940-matching-the-exact-full-tensor-on-the-three-closed-mirrors-by-physical-calibration-and-material-maps.md)。三轴实伸缩对数<33.2 ppm，全时镜弧严格等长，管>.10002D、材>.30015D且像正。C²改标后同一光滑度量在三镜整网全切面精确，过1 ppm的统一开领宽度未知。 双材料及极点修正Taylor网114.278，采样面积价9.991。保镜点四标定独网|λ|<18.941μ、焦>.298851。续[横平面积导](scripts/r940_the_area_derivative_of_a_world_field_which_preserves_every_arc_and_flattens_at_the_curvature_strip.py)。四标网 |λ|<10.969μ，累计纬重排剪切>2700 ppm。续[共同条件角](scripts/r940_a_common_conditional_angle_and_a_smooth_axis_weight_in_the_whole_material_area_transport.py)及[分频面积势](scripts/r940_regularizing_the_real_material_area_transport_by_angular_modes_and_radial_strip_potentials.py)。
 
 [三镜上全谱最优价和真弧长](results/R940-sharp-common-spectrum-on-all-three-mirrors-and-physical-arc-lengths-after-arbitrary-material-changes.md)。任意保轴材料改标后镜网全谱下确界由十二弧真长度决定。四十区间物任靶>29.22181582 ppm，仅保首末镜弧也>20.04895130 ppm。 143姿弧等式实步另网弧差1.951、谱142.363。
 
