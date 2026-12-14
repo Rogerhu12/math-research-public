@@ -146,3 +146,18 @@ Retain cuts from successive trials and re-evaluate the largest true error and th
 | 960, 6, 12 | 90.658904 | 90.141846 | 49.153059 | 0.98713222 | 0.00258506 |
 
 The last grid has its largest error at clock $16/12$, near $(.27443,.72977)$. The sampled comparison curvature lies between $-4.114$ and $7.304$, and the sampled position change is below $.000073$. At every tested label the last column squared is less than $6.69$ ppm. Consequently the [affine joining test](../results/R940-exact-time-blocks-and-finite-spectral-witnesses-for-physical-quartic-updates.md) would keep a $50$ ppm middle budget along the complete affine segment at those labels, subject to the numerical errors. The geometry of the segment still needs a separate check. This is a fixed static comparison for subsequent position refinements. There is no all-label price or exact whole-motion assertion.
+## A finer physical space under the stored spline
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/fc47f1bbd6793ff1132cc3a90ff7cc7bd9047298/topics/visible-flex-new-mechanism/scripts/r940_resolution_holdouts_at_five_real_clocks_of_the_same_lifted_tensor_field.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/fc47f1bbd6793ff1132cc3a90ff7cc7bd9047298/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49381202188](https://github.com/Rogerhu12/math-research-public/actions/runs/49381202188), job 151980036197. Archive 16804428449 SHA-256 39122a038c7e271c6331247f0296fd76edcc85d82d729f0d190bbb324b5e6dac. The refined-times.npz SHA-256 is 2d575aa9cd0528b13bda8c593b66cb23780ab402eaab3b8e51fe4090aec88d98, control digest 8ce1831147cfe24650e742b70c7ceedb058a7d8dc95398936aa1705e2f31ae31.
+
+Retain the full $\sigma=.75$ coefficient field and all previous linear increments. Add an independent Cartesian increment at each selected actual time. Use 80 angular intervals and all 102 radial intervals, with 24263 position parameters per pose. Fit on $720,6$ samples with a $60$ ppm working goal and a stronger focal penalty. Check unchanged corrected poses on the two finer grids. Each comparison in a pair uses the identical clock, material samples, and tensor.
+
+| clock | working before | working after | $960,8$ before | after | $1200,10$ before | after | final focus |
+|:---|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 87.97888 | 75.10430 | 90.06784 | 82.11673 | 89.87508 | 84.34893 | 0.99657256 |
+| $1/6$ | 88.02054 | 74.38921 | 90.28153 | 81.19617 | 90.07861 | 83.68407 | 0.99658160 |
+| 1 | 84.48371 | 71.11227 | 86.27415 | 77.53778 | 86.19069 | 79.82645 | 0.99654676 |
+| 39 | 78.42513 | 64.81999 | 78.63331 | 73.17417 | 78.57641 | 70.62437 | 0.99685340 |
+| $44.5$ | 87.62765 | 60.00645 | 86.77623 | 64.87288 | 87.80809 | 65.52897 | 0.99643373 |
+
+All ten holdout comparisons improve. The $1200,10$ contracted errors still exceed the working peaks, most strongly at the early clocks. The maximum holdout focus over both grids and these five poses is below $.996854$ numerically. These are independent physical increments at five times. They have not yet been connected to the neighboring poses, and no interval or convergence certificate follows.
