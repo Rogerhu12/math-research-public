@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：7e1512acd4fe642a941ba0996265b19bec22b9c5
+最近读过的提交：3a12bd3de19d64cfc9fb86f0355f811ea2c48a8a
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）；有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留完整入口。
 
@@ -84,10 +84,6 @@ R4180–4220 对 $E_{-39}:y^2=x^3+39x$ 给真正普通测度、全部 tame 迹�
 
 ## 新增数学结论
 
-### R4252：Three cubic coefficients of genuine Hida–Rankin functions recover the original prime-conductor second symbol with bounded loss at arbitrary depth
-
-真正 Hida–Rankin 函数的全部非平凡 tame 谱经一次共同 Gauss／群元校准后有整插值；三个真实三次系数以公式 (9) 恢复原 H_q，仅损失固定 3v_p(−2L′_p(E^d)) 位，不依赖 q、深度或源的 tame 一导。指定组合的非零仍待证。[完整证明](results/R4252-three-cubic-coefficients-of-genuine-hida-rankin-functions-recover-the-original-prime-conductor-second-symbol-with-bounded-loss-at-arbitrary-depth.md)。
-
 ### R3598：The complete Fermat central-value tables on one weight-one modular curve and their common cuspidal quadratic relations
 
 九条原 Fermat 中央值表在同一固定权一模曲线上，完整 cusp 常数给共享非零 CM 值的真权二 cusp 关系；原首正权 p−1 可由固定代数／超几何表达式在 (p−4)/3 的系数读到任意固定精度，复增长 O(k^{d−1/2})，其余处分母仍须界。[完整证明](results/R3598-the-complete-fermat-central-value-tables-on-one-weight-one-modular-curve-and-their-common-cuspidal-quadratic-relations.md)。
@@ -103,3 +99,7 @@ R4180–4220 对 $E_{-39}:y^2=x^3+39x$ 给真正普通测度、全部 tame 迹�
 ### R4095：The original Fermat square differences on every split ring class packet have a uniform positive mean already at the first study layer
 
 两原 Fermat 源在每个充分大 p≡1 mod 固定旧层的真实 p^b 环类点表上，有号 Petersson 平方均值为共同正质量乘 log19、log37，统一误差 O((b+1)p^(−25b/64))；原首层已有正比例真实标签分离，primitive Fourier 保留原完整 Hecke 角值。[完整证明](results/R4095-the-original-fermat-square-differences-on-every-split-ring-class-packet-have-a-uniform-positive-mean-already-at-the-first-study-layer.md)。
+
+### R4260：One integral family of twisting correspondences identifies the three original tame–cyclotomic coefficients with boundaries of the genuine Beilinson–Flach tangent
+
+在 p 于原 tame 域全裂的正密度导子上，真实 q² 模曲线平移及固定旧二阶格给 BF 的整 norm 商比较，无 q−1 分母；同一 theta 切向的三个共链边界恰为原 A、B、C 乘实际严格 cup。边界源非零仍须目标二次项非零。[完整证明](results/R4260-one-integral-family-of-twisting-correspondences-identifies-the-three-original-tame-cyclotomic-coefficients-with-boundaries-of-the-genuine-beilinson-flach-tangent.md)。

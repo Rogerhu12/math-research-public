@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4260（One integral family of twisting correspondences identifies the three original tame–cyclotomic coefficients with boundaries of the genuine Beilinson–Flach tangent）**。在 p 于原 tame 域全裂的正密度导子上，真实 q² 模曲线平移及固定旧二阶格给 BF 的整 norm 商比较，无 q−1 分母；同一 theta 切向的三个共链边界恰为原 A、B、C 乘实际严格 cup。边界源非零仍须目标二次项非零。[完整证明](results/R4260-one-integral-family-of-twisting-correspondences-identifies-the-three-original-tame-cyclotomic-coefficients-with-boundaries-of-the-genuine-beilinson-flach-tangent.md)。
+
 - **R4095（The original Fermat square differences on every split ring class packet have a uniform positive mean already at the first study layer）**。两原 Fermat 源在每个充分大 p≡1 mod 固定旧层的真实 p^b 环类点表上，有号 Petersson 平方均值为共同正质量乘 log19、log37，统一误差 O((b+1)p^(−25b/64))；原首层已有正比例真实标签分离，primitive Fourier 保留原完整 Hecke 角值。[完整证明](results/R4095-the-original-fermat-square-differences-on-every-split-ring-class-packet-have-a-uniform-positive-mean-already-at-the-first-study-layer.md)。
 
 - **R4256（A mixed coefficient of the genuine Rankin cubic detects the usual primary even at conductors with vanishing pure tame symbol）**。完整普通 Selmer 行列式经 ramified Katz／模符号整比较保留混合 XT 项；原通常主部无限时真 Rankin 全三次项皆零，有限时可在纯 tame H_q=0 的正密度导子上以单点非零高度检测混合项。仍须无前件非零输入。[完整证明](results/R4256-a-mixed-coefficient-of-the-genuine-rankin-cubic-detects-the-usual-primary-even-at-conductors-with-vanishing-pure-tame-symbol.md)。
