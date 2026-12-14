@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4091（The signed Hadamard-square means of the two original Fermat tables are one common cusp mass times log nineteen and log thirty-seven）**。原两 Fermat 表的真正六倍中央权 Hadamard 有号平方在固定旧层的 Abel 均值精确为同一正 cusp 质量乘 log19、log37，且有幂节省，故两实均值比超越。此为原表的实约束，径向散射导数尚未与原普通角阶比较。[完整证明](results/R4091-the-signed-hadamard-square-means-of-the-two-original-fermat-tables-are-one-common-cusp-mass-times-log-nineteen-and-log-thirty-seven.md)。
+
 - **R3598（The complete Fermat central-value tables on one weight-one modular curve and their common cuspidal quadratic relations）**。九条原 Fermat 中央值表在同一固定权一模曲线上，完整 cusp 常数给共享非零 CM 值的真权二 cusp 关系；原首正权 p−1 可由固定代数／超几何表达式在 (p−4)/3 的系数读到任意固定精度，复增长 O(k^{d−1/2})，其余处分母仍须界。[完整证明](results/R3598-the-complete-fermat-central-value-tables-on-one-weight-one-modular-curve-and-their-common-cuspidal-quadratic-relations.md)。
 
 - **R4252（Three cubic coefficients of genuine Hida–Rankin functions recover the original prime-conductor second symbol with bounded loss at arbitrary depth）**。真正 Hida–Rankin 函数的全部非平凡 tame 谱经一次共同 Gauss／群元校准后有整插值；三个真实三次系数以公式 (9) 恢复原 H_q，仅损失固定 3v_p(−2L′_p(E^d)) 位，不依赖 q、深度或源的 tame 一导。指定组合的非零仍待证。[完整证明](results/R4252-three-cubic-coefficients-of-genuine-hida-rankin-functions-recover-the-original-prime-conductor-second-symbol-with-bounded-loss-at-arbitrary-depth.md)。

@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：2d605fe129d094e1f50e29d9c70224433a99d10e
+最近读过的提交：8c8e2d633109aec18d26126e8d11cc8687258c09
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）；有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留完整入口。
 
@@ -84,10 +84,6 @@ R4180–4220 对 $E_{-39}:y^2=x^3+39x$ 给真正普通测度、全部 tame 迹�
 
 ## 新增数学结论
 
-### R4244：A transverse principal part of the genuine Beilinson–Flach class has the original strict Heegner Bockstein as its boundary
-
-真正 Beilinson–Flach 家族的横向导数除以目标 cyclotomic 函数后，主部的连接边界恰为原曲线严格 Heegner cup；最小不可去极点等于其 X-湮灭长度。65 个固定源给归一读数的超越比，但尚不限制目标零阶。[完整证明](results/R4244-a-transverse-principal-part-of-the-genuine-beilinson-flach-class-has-the-original-strict-heegner-bockstein-as-its-boundary.md)。
-
 ### R4248：One integral tame Rankin–Eisenstein orbit has a unit zeta integral at every nontrivial character of the original conductor
 
 构造一个含完整 determinant level 的整 Rankin–Eisenstein 局部轨道；其在原 p^a 导子每个非平凡字符的裸 zeta 积分为同一群环 Gauss 单位，无 q−1 损失。primitive 比较经整代表可保留二阶读数，全球 étale 比较仍须另证。[完整证明](results/R4248-one-integral-tame-rankin-eisenstein-orbit-has-a-unit-zeta-integral-at-every-nontrivial-character-of-the-original-conductor.md)。
@@ -103,3 +99,7 @@ R4180–4220 对 $E_{-39}:y^2=x^3+39x$ 给真正普通测度、全部 tame 迹�
 ### R3598：The complete Fermat central-value tables on one weight-one modular curve and their common cuspidal quadratic relations
 
 九条原 Fermat 中央值表在同一固定权一模曲线上，完整 cusp 常数给共享非零 CM 值的真权二 cusp 关系；原首正权 p−1 可由固定代数／超几何表达式在 (p−4)/3 的系数读到任意固定精度，复增长 O(k^{d−1/2})，其余处分母仍须界。[完整证明](results/R3598-the-complete-fermat-central-value-tables-on-one-weight-one-modular-curve-and-their-common-cuspidal-quadratic-relations.md)。
+
+### R4091：The signed Hadamard-square means of the two original Fermat tables are one common cusp mass times log nineteen and log thirty-seven
+
+原两 Fermat 表的真正六倍中央权 Hadamard 有号平方在固定旧层的 Abel 均值精确为同一正 cusp 质量乘 log19、log37，且有幂节省，故两实均值比超越。此为原表的实约束，径向散射导数尚未与原普通角阶比较。[完整证明](results/R4091-the-signed-hadamard-square-means-of-the-two-original-fermat-tables-are-one-common-cusp-mass-times-log-nineteen-and-log-thirty-seven.md)。
