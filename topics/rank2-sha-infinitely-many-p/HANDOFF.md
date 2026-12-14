@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：b02184fe225029ecb4f39d300bcf639f53fb3f76
+最近读过的提交：e568024f5ca8af45fc6b9bf3b3e29770676eec5b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@ R3867 至3899 的指定 Weber 零、完整零除子和非阿贝尔分歧计算�
 只在公开仓库 Actions 进行数学计算。终端暂离线，继续以仍可用的集成同步；恢复后补实际拉取及 README 差异检查。
 
 ## 新增数学结论
-
-### R3490 — Two individual residues at five on a fixed rank-zero twist and one physical row for the entire original second coefficient
-
-固定秩零二次扭的两个真实旧剩余可分别读取；四重退化使一条物理旧行的二阶系数准确等于原二阶量。[完整证明](results/R3490-two-individual-residues-at-five-on-a-fixed-rank-zero-twist-and-one-physical-row-for-the-entire-original-second-coefficient.md)。
 
 ### R3884 — The entire original CM point quotient is the explicit regulator of a fixed rank-zero Kato line in a crossed diagonal family
 
@@ -70,3 +66,7 @@ R3867 至3899 的指定 Weber 零、完整零除子和非阿贝尔分歧计算�
 ### R3951 — The exact quadratic cost of one genuine old-pole configuration in the unpadded elliptic determinant comparison
 
 原未补正行列式中一项真极点配置的全有限归一二次成本严格超过所需阈值，排除逐项绝对值法而不对签名和断言下界。[完整证明](results/R3951-the-exact-quadratic-cost-of-one-genuine-old-pole-configuration-in-the-unpadded-elliptic-determinant-comparison.md)。
+
+### R4100 — The fourth Euler primitive of the original curve has additive monodromy with unbounded rational denominators on every finite-type flat realization
+
+原 Euler 原函数的加性单值群含无界素分母，因而不可能来自所指定有限型有限秩平坦实现的代数 Picard–Vessiot 表达。[完整证明](results/R4100-the-fourth-euler-primitive-of-the-original-curve-has-additive-monodromy-with-unbounded-rational-denominators-on-every-finite-type-flat-realization.md)。

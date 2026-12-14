@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4100（The fourth Euler primitive of the original curve has additive monodromy with unbounded rational denominators on every finite-type flat realization）**。原 Euler 原函数的加性单值群含无界素分母，因而不可能来自所指定有限型有限秩平坦实现的代数 Picard–Vessiot 表达。[完整证明](results/R4100-the-fourth-euler-primitive-of-the-original-curve-has-additive-monodromy-with-unbounded-rational-denominators-on-every-finite-type-flat-realization.md)。
+
 - **R3951（The exact quadratic cost of one genuine old-pole configuration in the unpadded elliptic determinant comparison）**。原未补正行列式中一项真极点配置的全有限归一二次成本严格超过所需阈值，排除逐项绝对值法而不对签名和断言下界。[完整证明](results/R3951-the-exact-quadratic-cost-of-one-genuine-old-pole-configuration-in-the-unpadded-elliptic-determinant-comparison.md)。
 
 - **R3947（Exact finite-place cancellation against the genuine rank-zero reference in the truncated determinantal content of the original elliptic moment matrix）**。原矩阵与真正秩零参考的截断行列式系数 content 商在全部有限处精确消去共同因子，宏观普通素的余量准确为原非单位条件乘二倍真块秩。[完整证明](results/R3947-exact-finite-place-cancellation-against-the-genuine-rank-zero-reference-in-the-truncated-determinantal-content-of-the-original-elliptic-moment-matrix.md)。
