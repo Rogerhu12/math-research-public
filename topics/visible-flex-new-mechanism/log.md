@@ -430,3 +430,5 @@
 - 2026-12-14 00:25:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 [所有精确姿长弧一致有限](results/R940-uniformly-finitely-many-long-contact-arcs-across-all-exact-poses-and-radii.md) 同一有理中球g，每h>0存在n(h)统一限制所有精确姿和可用r≤.2987721的长度≥h的接触弧心数。两弧比较即迫Jacobi等式；无反径时真多足至多可数弧。
 
 - 2026-12-14 00:26:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 [逐点不伸的真抬管](results/R940-a-pointwise-nonstretching-tube-release-at-arbitrarily-small-integrated-price.md) 同一精确厚姿无反径，抬管2h且每点各方向严格缩短，位移与应变任有限p费用<εh。真弧上只有正纵应力能付管价。缺逐点下侧与迭代。
+
+- 2026-12-14 00:29:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 [真弧尖锐点价](results/R940-the-sharp-pointwise-tube-release-profile-on-every-contact-arc-of-a-fixed-metric.md) 同一精确厚姿可抬管h、各向严格短、切向移速趋零，法移速峰W、长度应变峰W/r，W=sec(最大弧半角)−1。在端法速趋零下两价均最优。
