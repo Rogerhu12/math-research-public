@@ -269,3 +269,5 @@
 - 2026-12-14 19:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_active_material_directions_outside_twelve_changes_for_the_affine_metric_weights.py)。在十二处改形之外提取常凸权联合极限的非负对偶，供连续钟实方向下界与后续环境张量校正。
 
 - 2026-12-14 19:42:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [冻结极喷的定靶障碍](results/R940-the-polar-jet-of-one-frozen-tensor-rules-out-even-uniform-refinement-with-reach.md)。三姿 Hermite 靶的两条实角有极限ρK<−1.781及>3.128；仅全域谱收敛与管≥.1D已矛盾。须固定更换靶，未排1 ppm有限近似。 原生49375215107。继续按真曲率限制重选可精化的比较度量，另续.299管的两小区和主区。
+
+- 非线性中心旧试值批49371919114已登记：峰74.9992→128.066ppm而RMS下降，末焦触.99995；数值中心本未验准，精确中心另已由K跳排除。不把该批称为同g收敛或max改进，后续使用固定仿射平均与谱球验收。
