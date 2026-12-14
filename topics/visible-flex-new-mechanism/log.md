@@ -227,3 +227,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 10:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [两空档的真内盘压力](notes/R940-reconnecting-the-five-true-intervals-by-physical-position-and-waist-controls.md)。49267756491 全域独检峰12533.95与8479.60 ppm，焦1.098、1.485，均未过。
 
 - 2026-12-14 10:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 经曲率二喷的原速除法宽格可能非有限，改逐格必分至全量真有限，计所有反射速度。
+
+- 2026-12-14 10:48:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。改第四世界场的两竖镜因子，在紧焦条使横二喷局部为零，全时计面积变化率和实坐标界。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
