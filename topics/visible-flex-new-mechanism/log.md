@@ -352,3 +352,4 @@ B · 两张实余盘独立边界价 .119649→.035333，法管超限；固定圆
 - 2026-12-14 09:46:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。对原143姿及各自交换像逐点先消去任意法向幅，再求3变量共同度量及法率正交应力，以检验缺少切向输入的位置。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
 
 - 2026-12-14 09:48:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。消去每姿法向一变后四接触仍给75.244 ppm采样。对真实二形张量作精确正交投影并配平，核验含法图平方和梯度平方的下界及必要切向导。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+- 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_bivariate_interval_jets_of_the_corrected_physical_quartics_on_the_exact_combined_knots.py` 保留全部八段实际位置，以全部真实径角结点和直接实际位置幂级数试全时双主率区间。
