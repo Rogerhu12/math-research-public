@@ -4,8 +4,8 @@
  "radial_intervals": 112,
  "pole_intervals": 41,
  "pole_terms": 10,
- "harmonics": 28,
- "angles": 97,
+ "harmonics": 48,
+ "angles": 129,
  "offsets": [
   0,
   0.173,
@@ -20,25 +20,25 @@
   0.713,
   0.933
  ],
- "check_angles": 193,
+ "check_angles": 225,
  "check_pole": 101,
  "amplitudes": [
+  0.03,
+  0.031,
+  0.032,
+  0.034,
+  0.036,
+  0.038,
   0.04,
-  0.041,
-  0.042,
   0.043,
-  0.044,
-  0.045,
   0.047,
-  0.05,
-  0.055,
+  0.052,
   0.06,
-  0.075,
-  0.095,
-  0.12,
-  0.16,
-  0.21,
-  0.27,
+  0.08,
+  0.11,
+  0.15,
+  0.2,
+  0.26,
   0.34
  ],
  "iterations": 100,
@@ -51,12 +51,12 @@
  "regularization": [
   0
  ],
- "recovery_angles": 129,
+ "recovery_angles": 113,
  "recovery_pole": 51,
  "recovery_radial": 501,
  "ode_rtol": 1e-11,
  "ode_atol": 1e-13,
- "purpose": "Resume the three-profile .04 ninth-reference state in a complete 28-harmonic space. Reparameterize the same metric family by its three interior coefficients and independent h2, and subtract the exact current axisymmetric background before forming all three GC defects. The necessary nonlinear polar mean and every metric derivative are retained. This targets the moving mean-background discretization cost while continuing in small amplitude steps. Validate a nonzero-metric rotational sphere and the restored-state Jacobian before solving; no fixed-g convergence is claimed.",
+ "purpose": "Retain the complete saved 28-harmonic, three-analytic-profile .03 state and extend to 48 harmonics, addressing its explicitly observed frequency-58 Codazzi tail. Keep h2=0 and the exact moving axisymmetric baseline. Metric coefficients remain design variables. Use bounded resumable chunks and small initial amplitude steps; report actual closed positions and independent residuals.",
  "ramp_knots": 17,
  "canonical_fit": true,
  "mean_profile_gauge": false,
@@ -171,14 +171,23 @@
   0.962,
   0.965
  ],
+ "partial_metric": {
+  "parameters": [
+   null,
+   null,
+   null
+  ],
+  "h2": 0
+ },
+ "rational_gauss": true,
  "restore": {
-  "input": "inputs/gc-state-01.npz",
-  "sha": "4854ba1edfc0c9e0c1945fddef99a2abb5114b202512d306f4cec5077535fa86"
+  "input": "inputs/gc-state-00.npz",
+  "sha": "be9dbbf6e58f42f6304943068253d8005d8dbc90ee7a32e8afc563a30322fb91"
  },
  "normal_solver": "cholmod",
- "dynamic_free_axis": true,
+ "dynamic_axis_base": true,
  "normal_rebuild_every": 6,
  "max_seconds": 2400,
  "expect_linear_kernel": true,
- "fundamental_mode": 2
+ "belt_metric_polynomials": true
 }
