@@ -1,0 +1,41 @@
+{
+  "work_az": 240,
+  "work_rad": 4,
+  "fine_az": 640,
+  "fine_rad": 9,
+  "waist": 80,
+  "move_angular": 80,
+  "reach": 0.29866,
+  "support_matrix": [
+    1,
+    1,
+    0.0491648
+  ],
+  "support_floor": 0.00001,
+  "focus_cap": 0.99995,
+  "radius_cap": 1.49329,
+  "mu": 0.00001,
+  "minimum_mu": 1e-12,
+  "iterations": 60,
+  "seconds": 2400,
+  "step_position": 0.002,
+  "target": 5e-12,
+  "comparison": "induced_metric_of_original_physical_clock_71_plus_fixed_repair",
+  "linear_focus_cap": 0.99985,
+  "inner_iterations": 700,
+  "curvature_weight": 0.01,
+  "support_weight": 0.1,
+  "radius_weight": 20,
+  "goal_fractions": [
+    0.9,
+    0.97,
+    0.995
+  ],
+  "exchange_points": 4096,
+  "maximum_exchange_points": 12288,
+  "verify_az": 800,
+  "verify_rad": 11,
+  "cone_initial_sites": 360,
+  "cone_exchange_sites": 192,
+  "cone_exchanges": 4
+}
