@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：b0275aaccb5812e05fba520b2c7d120eaa15cb72
+最近读过的提交：ee26eb34fab0c84767d2a162f151800de0adaa81
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -54,10 +54,6 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 
 ## 新增数学结论
 
-### R4031：The exact minimum algebraic differential order of the full first tame quotient for the original rational source
-
-原固定 G 及真实单位删除源的完整 tame 商，最小代数微分方程阶均为 φ(p−1)/2，不能由一致有界阶连接承载整列。[完整证明](results/R4031-the-exact-minimum-algebraic-differential-order-of-the-full-first-tame-quotient-for-the-original-rational-source.md)。
-
 ### R4035：Two canonical arithmetic jets of the fixed elliptic parameter give the third Witt digit of the original central moment
 
 同一固定微分和真实 CM Frobenius 的两次算术射流精确给原中央数位；保留全除点外边界并证明允许初参数下的不变性，尚非普通晶体张量。[完整证明](results/R4035-two-canonical-arithmetic-jets-of-the-fixed-elliptic-parameter-give-the-third-witt-digit-of-the-original-central-moment.md)。
@@ -81,3 +77,7 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 ### R4224：The exact common distinguished and separated Hasse densities for the two genuine Gaussian rank-two targets
 
 两固定高斯秩二真目标的共同可用密度为9/64，其中3/32的 Hasse 方向分离；原普通一导不由裸 Lie 分离或 MW 高度定理推出。[完整证明](results/R4224-the-exact-common-distinguished-and-separated-hasse-densities-for-the-two-genuine-gaussian-rank-two-targets.md)。
+
+### R4228：No three of the five fixed rank-two Gaussian point-logarithm slopes are equivalent at any study prime
+
+五条固定秩二高斯曲线的真点对数斜率在任一研究素数下每个 PGL₂(K) 轨道至多含两条；尚缺原 Kato 同时消失对这些斜率的限制。[完整证明](results/R4228-no-three-of-the-five-fixed-rank-two-gaussian-point-logarithm-slopes-are-equivalent-at-any-study-prime.md)。

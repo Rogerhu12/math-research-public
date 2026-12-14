@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4228（No three of the five fixed rank-two Gaussian point-logarithm slopes are equivalent at any study prime）**。五条固定秩二高斯曲线的真点对数斜率在任一研究素数下每个 PGL₂(K) 轨道至多含两条；尚缺原 Kato 同时消失对这些斜率的限制。[完整证明](results/R4228-no-three-of-the-five-fixed-rank-two-gaussian-point-logarithm-slopes-are-equivalent-at-any-study-prime.md)。
+
 - **R4224（The exact common distinguished and separated Hasse densities for the two genuine Gaussian rank-two targets）**。两固定高斯秩二真目标的共同可用密度为9/64，其中3/32的 Hasse 方向分离；原普通一导不由裸 Lie 分离或 MW 高度定理推出。[完整证明](results/R4224-the-exact-common-distinguished-and-separated-hasse-densities-for-the-two-genuine-gaussian-rank-two-targets.md)。
 
 - **R3562（All simultaneous Hecke-neighbor division paths have exactly the ordinary face sums as geometric monodromy relations）**。固定模曲线上任意有限组全 Hecke 邻居的整深解析除点 monodromy 仅受逐向 Hecke 面和约束；指定 CM 分支的原绕行仍须独立算术信息。[完整证明](results/R3562-all-simultaneous-hecke-neighbor-division-paths-have-exactly-the-ordinary-face-sums-as-geometric-monodromy-relations.md)。
