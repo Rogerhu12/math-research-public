@@ -71,3 +71,4 @@
 - 2026-12-14 21:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [镜腰两标真下界](results/R940-the-order-of-two-overlapping-mirror-chords-with-a-common-curvature-profile.md#certified-horizontal-loss-from-the-axis-of-the-realized-middle)。R=.298645、同一真H锚、持续保镜时，初两标至少移一枚>.00495173，正K开片保号已足，适于谱趋零列，不排单个1 ppm。
 
 2026-12-14 21:12 UTC：取得D205真首姿的分片位置多项式2.823MB导出，保持腰标和极帽。接入宏幅自由q/Q求解前，先对叠加旧大位移的各候选重新测实际几何，不套用原.299证书。归档、SHA与可复现入口见宏幅首姿笔记。
+- 2026-12-14 21:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md#joint-correction-and-separation-on-all-71-continuous-links)。固定实际H，17控制联立全钟八次谱，十四整步均退，复网原物全钟约91.34695 ppm。保留式内接触价和更新后真值的差别；续分数步。
