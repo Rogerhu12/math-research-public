@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3586（One digit of simultaneous precision per shell exponent for the common norm-one Fermat elements at all marked primes）**。同一个范数一元素在每个标记 p 的精度升到每壳指数一数位，实际独立反圆 wild Artin 阶精确读取原导数；共同模数和外支集仍未迫非恒等。[完整证明](results/R3586-one-digit-of-simultaneous-precision-per-shell-exponent-for-the-common-norm-one-fermat-elements-at-all-marked-primes.md)。
+
 - **R3337（A fixed rational two-variable kernel removes all old poles before one power trace reads the original central digit）**。一个固定代数双变量补偿核在源端消掉全部旧极，真一维相对 Gauss–Manin 类及一次幂迹精确读取原中央量；移动 Taylor 索引和两次整除仍保留。[完整证明](results/R3337-a-fixed-rational-two-variable-kernel-removes-all-old-poles-before-one-power-trace-reads-the-original-central-digit.md)。
 
 - **R4240（Two fixed rational points on one semiabelian variety realize the original cross Bocksteins with a transcendental projective ratio）**。同一固定半阿贝尔群上的两枚有理点给原 strict 交叉 Bockstein 全 p 读数；65 个固定 Heegner 源在每个好 p 有一对实际超越比，原 κ 比较仍缺。[完整证明](results/R4240-two-fixed-rational-points-on-one-semiabelian-variety-realize-the-original-cross-bocksteins-with-a-transcendental-projective-ratio.md)。
