@@ -81,3 +81,4 @@
 
 - 2026-12-14 21:16:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明。固定H同镜收敛列中，Gauss映射局部指数≤1/(R²|K|)，导数在镜上的下界由逆图Piola推。续实物有向弦差。 results/R940-turning-and-the-local-index-of-the-gauss-map-under-metric-refinement-with-thickness.md。
 - 2026-12-14 21:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_positive_cubic_turning_controls_at_the_true_quarter_clocks_of_the_eleven_change_motion.py)。在285实姿恢复有符号率，按同一弧长给四档同号正切角三次控制，全腰保号，重测轴标和位置移量供实际换腰。
+- 2026-12-14 21:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md#fourth-independent-spatial-corrections-with-the-full-tangent-circle)。同H四级叠加、240角115122列，1680×14首姿80.54655→77.22350，44.5姿56.61619→52.71575 ppm；焦峰.998953。独立静姿，仍小于真镜腰所需幅。
