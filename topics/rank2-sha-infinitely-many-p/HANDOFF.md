@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：e681a3de6feea3c1c0ede4a16b96d046dc7e31de
+最近读过的提交：53f3d1559a5917708521474b7d973b7b6018573c
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）；有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口。
 
@@ -90,6 +90,6 @@ $$
 
 ## 新增数学结论
 
-### R4292：Crossed Heegner point traces detect the actual dihedral-invariant torsor in the kernel of its own height
+### R3630：Two common positive rational numbers read the original inert first digits and have large real logarithms on every joint Hecke condition
 
-把原trace fiber的CT配对从strict线扩到所有原有理点：用Norm−pⁿ[0]提升完整ordinary Selmer锥中全部全局、局部及homotopy项，标记投影后恰原反圆Bockstein；由通常Kummer条件和Nekovář/Coleman–Gross比较得到整条真实高度行。17个固定源的三维半阿贝尔插值行列式证明这些行无共同核，允许核向量系数在C_p。每个rank-one源在第二个真正Heegner塔有精确点范数，CT投影保持首塔配对在任意第二深度的原pⁿ阶。坏范数分支的实际Δ不变torsor经其唯一有理点余类映到另一源的真trace fiber，可被另一高度以p^{n−O(1)}阶检测且在第二塔保留。该映射是点范数包含所给的真实同态，不假设跨restriction variety同源；尚无压低该alternate reading的矛盾上界。[完整证明](results/R4292-crossed-heegner-point-traces-detect-the-actual-dihedral-invariant-torsor-in-the-kernel-of-its-own-height.md)。
+以同一固定旧Hecke整数多项式A修饰被动Poincaré种子，再用R3626的共同s投影。R1082真cuspidal首进位在每个实际旧四元数上为1+pL₁(Na/(Na+Nb))；逐项零和消常数，得两正有理数S_q(s)的原首位 U_q/p≡(3c_AD_q(s))^{-1}log_pS_q(s)/p modp，D在指定p皆单位。真实entropy核的偶Legendre系数正且可和；固定高权CM系统两主动及被动周期非零，用强重数一和Stone–Weierstrass选一个固定A保该共同原子、压低余项。任意有限联合Chebotarev条件中CM角仍等分布，故两真实logS同时≳D√s，未乘人为局部p次幂。s和S可随研究素数组变，实非零不推出任一指定p首位非零，尚缺无穷性。[完整证明](results/R3630-two-common-positive-rational-numbers-read-the-original-inert-first-digits-and-have-large-real-logarithms-on-every-joint-hecke-condition.md)。
