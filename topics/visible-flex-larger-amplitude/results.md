@@ -219,3 +219,5 @@
 - [R3704](results/R3704-a-material-lower-bound-on-the-unchanged-pressure-interior.md) 第38弧真实材料方向给完整压力运动峰 >2.09587 ppb，仍适用于只改末弧的比较起点。
 
 - [R3724](results/R3724-paired-pressure-transfers-through-both-central-arcs.md) 36、37整弧保低阶混合项符号，高场另计，价格分别 <2.16212、1.07070 ppb。
+
+- [R3728](results/R3728-directional-pricing-of-the-actual-central-high-field.md) 第36整弧按逆 Gram 的分方向支撑价收至 <.9711 ppb，初面与实际运动保持。

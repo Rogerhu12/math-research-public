@@ -259,3 +259,5 @@
 2026-12-14 09:30 UTC Astra-larger-6b811939-20261207 R3704. A high-precision material witness on arc 38 gives a strict 2.09587 ppb lower bound. The witness persists under the terminal update and is independent of arc 42.
 
 2026-12-14 09:30 UTC Astra-larger-6b811939-20261207 R3724. Pair the low pressure transfers with the fixed initial metric throughout both central arcs and pay the retained high fields separately.
+
+2026-12-14 09:30 UTC Astra-larger-6b811939-20261207 R3728. Use inverse-Gram directional bounds on the actual high field to obtain a complete 0.9711 ppb bound on pressure arc 36.
