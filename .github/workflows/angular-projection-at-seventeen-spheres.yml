@@ -1,8 +1,8 @@
-name: Restore the actual 75 ppm sphere and test its smallest radii and frozen derivatives
+name: Change both true principal curvatures near the limiting thick sphere contact
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_reprice_frozen_derivatives_and_refine_curvature_margins_on_every_candidate_limiting_cell.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_change_principal_curvatures_at_the_actual_limiting_foot_with_a_compact_cartesian_two_jet.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -53,7 +53,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_one_coordinate_invariant_metric_center_from_the_full_time_bernstein_inequalities.py
             /topics/visible-flex-new-mechanism/scripts/r940_every_material_and_time_parameter_with_a_new_40_interval_correction_and_wider_position_bounds.py
             /topics/visible-flex-new-mechanism/scripts/r940_calibrate_all_three_true_mirror_lengths_by_a_continuous_family_of_physical_diagonal_maps.py
-            /topics/visible-flex-new-mechanism/scripts/r940_reprice_frozen_derivatives_and_refine_curvature_margins_on_every_candidate_limiting_cell.py
+            /topics/visible-flex-new-mechanism/scripts/r940_change_principal_curvatures_at_the_actual_limiting_foot_with_a_compact_cartesian_two_jet.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -262,116 +262,6 @@ jobs:
           done
           echo 'fc2de225f865bde8e0058d9bbef93d8a9ffe76c8e56bbff8d84c45e04270c898  seed.zip' | sha256sum -c -
           unzip seed.zip 'strain-vertices-110.json'
-          mkdir -p old
-          for delay in 0 10 30 90; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16781124275/zip" > prior.zip; then break; fi
-          done
-          echo 'e529a39a37d5d98462423e5a984390fbc12feacb680d80278b3d1adaba6b7824  prior.zip' | sha256sum -c -
-          unzip prior.zip 'global-*.json' -d old
-          echo '06ef28c9d0e794a0f533baa087d06f965d9610f28f479a49da7f4495397c23ab  old/global-recap-3.json' | sha256sum -c -
-          for delay in 0 10 30 90; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16784746624/zip" > prior.zip; then break; fi
-          done
-          echo '888785880fdab4bcff6ae29436e0c11e4cd16541d1c3e8e637fe6c75db2237a9  prior.zip' | sha256sum -c -
-          unzip prior.zip 'global-*.json' -d old
-          echo '8aedd56f97e4149fef12a45968d291ac2090ab1ae1324fa5e1ba04d3884d7379  old/global-recap-0.json' | sha256sum -c -
-          for delay in 0 10 30 90; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16779924360/zip" > prior.zip; then break; fi
-          done
-          echo 'd5d6ef6a488f7d8e5d65b4566a8732d9be615bca7af32f593bd90876d07ba5d9  prior.zip' | sha256sum -c -
-          unzip prior.zip 'global-*.json' -d old
-          echo '50d47918f51d8bbd62e2bdeb8e8c2ce1354f3295d1bcd069e062c2780d720f83  old/global-recap-2.json' | sha256sum -c -
-          for delay in 0 10 30 90; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16782557622/zip" > prior.zip; then break; fi
-          done
-          echo '7be2485a5b822e5b25ce2a44d6ab67c65c9618724166cfddcc224dba97c19756  prior.zip' | sha256sum -c -
-          unzip prior.zip 'global-*.json' -d old
-          echo '00dfc74591f17c8d90fcc1eefa1e9dd86bae94e6aa5554c9631d22c3b2003053  old/global-recap-1.json' | sha256sum -c -
-          mkdir -p inside
-          for delay in 0 10 30 90; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16786056121/zip" > current.zip; then break; fi
-          done
-          echo 'fa15ec29fc1544e2fb235de6624ef177f0b71fc1eefd418e4c7c6f5209167fcf  current.zip' | sha256sum -c -
-          unzip current.zip 'global-*.json' -d inside
-          echo '9099b119de9c64ee5a4b1fc1a58f3091f8ada32afe1ceab3fbfbb22e1c305f6b  inside/global-recap-2.json' | sha256sum -c -
-          for delay in 0 10 30 90; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16791295931/zip" > current.zip; then break; fi
-          done
-          echo 'f5451fed1353f94bbd53f1361b76f16eb619a4b9cb84a1f1302d9d1314881bcc  current.zip' | sha256sum -c -
-          unzip current.zip 'global-*.json' -d inside
-          echo '2a4356244e4536fc9a89e1371cfd93e0606ce178d4d1da98ac0fae291f1c773a  inside/global-recap-0.json' | sha256sum -c -
-          for delay in 0 10 30 90; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16786400477/zip" > current.zip; then break; fi
-          done
-          echo '729a52f2a406551520c5b20b13a0efebe275c7e51d7229dd8028fc39959c7033  current.zip' | sha256sum -c -
-          unzip current.zip 'global-*.json' -d inside
-          echo 'fa7b7fe0fda26905404ba9157b8ae6444db7f5b2006560c13d9a23360e7ad25e  inside/global-recap-1.json' | sha256sum -c -
-          mkdir -p outside
-          for delay in 0 10 30 90; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16783803265/zip" > current.zip; then break; fi
-          done
-          echo 'c35edd0aa6de801ca034c1061bd547afae53d861f34901a3145931dee7e7f281  current.zip' | sha256sum -c -
-          unzip current.zip 'global-*.json' -d outside
-          echo '72332e1e8357ee9a4ef05f54bec6f6c275aae9be849f3766e6a16be798986914  outside/global-recap-1.json' | sha256sum -c -
-          for delay in 0 10 30 90; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16787899593/zip" > current.zip; then break; fi
-          done
-          echo '0e443250b6fee4eb6f2eb4d1dfad12de65dc7f9047a6ea849ccf33aa500bbf1e  current.zip' | sha256sum -c -
-          unzip current.zip 'global-*.json' -d outside
-          echo '792c8b7c1f161b956aa8b3719b13305bf75a8f618d9626963cf9036f76188c79  outside/global-recap-0.json' | sha256sum -c -
-          mkdir -p extra
-          for delay in 0 10 30 90; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16794940169/zip" > current.zip; then break; fi
-          done
-          echo 'f9d9ba1830446faa16744e99737e405dbeff28dcc1b106cc625b22febd2701e8  current.zip' | sha256sum -c -
-          unzip current.zip 'global-*.json' -d extra
-          echo 'bc1c35ab2437ade9d497f7b9d79e233fa17f79d5d16e267f1204f871af8d7012  extra/global-recap-1.json' | sha256sum -c -
-          for delay in 0 10 30 90; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16794855860/zip" > current.zip; then break; fi
-          done
-          echo '24188842397691ec2a9b17b255cdba6f75c3da5f3dc336ca22ed62dd19af8843  current.zip' | sha256sum -c -
-          unzip current.zip 'global-*.json' -d extra
-          echo '0680e3a51597ffab91e8a22dc56b01ab2426892936cd341046baa68a0cc0b13e  extra/global-recap-0.json' | sha256sum -c -
-          mkdir -p foci
-          for delay in 0 10 30 90; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16793356677/zip" > focal.zip; then break; fi
-          done
-          echo 'cc21e26d087a5c55caaa7ccbdfa2f4452908a5e2376905c88bc8e3cd31d3208b  focal.zip' | sha256sum -c -
-          unzip focal.zip 'global-radius-*.json' -d foci
-          echo 'ba82f0bb5e3ab242b60ea6249c566ce7d17bd857f73503b2f89f12924fdb7786  foci/global-radius-0.json' | sha256sum -c -
-          for delay in 0 10 30 90; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16794680470/zip" > focal.zip; then break; fi
-          done
-          echo '850db4ae74a1d42df377da06f34319c7b566bdc4e11c04f64c4045fc14034dc2  focal.zip' | sha256sum -c -
-          unzip focal.zip 'global-radius-*.json' -d foci
-          echo '4815364918a70a97561e0918eb4fa93e95567bab7710b881be6694252a692a09  foci/global-radius-1.json' | sha256sum -c -
-          for delay in 0 10 30 90; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16791859473/zip" > focal.zip; then break; fi
-          done
-          echo 'cb88fad88e13a77950298f69028149894356072b6ad8fbd4e35aac94e4b66e28  focal.zip' | sha256sum -c -
-          unzip focal.zip 'global-radius-*.json' -d foci
-          echo 'a8abf78380e928b4496792fcf9eb7a3f31b7b28509bd9d81d8605acd7cefd1e4  foci/global-radius-2.json' | sha256sum -c -
-          for delay in 0 10 30 90; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16791364825/zip" > focal.zip; then break; fi
-          done
-          echo '6f4a096a0e853c99d187a10049c4f73a13859b56fe71112b56802b89543adb3b  focal.zip' | sha256sum -c -
-          unzip focal.zip 'global-radius-*.json' -d foci
-          echo 'a6bda69696b45c6253e6adc0cf770900231f40e7f170829bdd653e232030d659  foci/global-radius-3.json' | sha256sum -c -
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           ref: 'ec8badbd5775c50b7c11b3f82916e6f5b99379e8'
@@ -386,7 +276,7 @@ jobs:
       - name: Audit the curvature radius and selected forms on the true physical positions
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_reprice_frozen_derivatives_and_refine_curvature_margins_on_every_candidate_limiting_cell.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_change_principal_curvatures_at_the_actual_limiting_foot_with_a_compact_cartesian_two_jet.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           python "$program" "support/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" "support/$parameters" "affine/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" lifted-pressure.npz ${{ matrix.region }}
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
