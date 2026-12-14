@@ -149,7 +149,7 @@ def geom(Y,cfg):
  radius=np.sqrt(dot(P,P))
  stats=dict(focus=float(np.maximum(top,-bottom).max()),support=float(support.min()),
   radius=float(radius.max()),min_determinant=float(det.min()),
-  chord=float(P[0,0,0]-P[1,0,-1]),focus_index=list(map(int,np.unravel_index(np.argmax(np.maximum(top,-bottom)),top.shape)))))
+  chord=float(P[0,0,0]-P[1,0,-1]),focus_index=list(map(int,np.unravel_index(np.argmax(np.maximum(top,-bottom)),top.shape))))
  return dict(a=a,b=b,c=c,det=det,n=n,top=top,bottom=bottom,theta=theta,
   support=support,radius=radius,stats=stats)
 
