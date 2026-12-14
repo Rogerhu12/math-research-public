@@ -30,7 +30,7 @@
 
 ## B global　固定度量与闭补
 
-[整帽缺口](GAPS.md)。[新宏动硬盘](results/R940-a-large-bent-spherical-disk-has-thick-closed-receivers-with-one-whole-surface-intrinsic-distance-exactly-fixed.md)整圈负K、闭球真管>.201、末材>.63782，实际全闭内距逐时精确2.228；单余盘全g待解。旧过半盘的两真切段已排其补盘。
+[整帽缺口](GAPS.md)。[全闭面内距与总负曲率](results/R940-a-thick-large-moving-sphere-keeps-its-marked-intrinsic-distance-and-total-negative-curvature-exactly-constant.md)逐时同为2.228、12.8；同一闭球初径<2.002、管>.201、末材>.63782兼像>.004，固定同g硬盘含整圈负K。单余盘全g待解。
 
 ## C exact jet extension
 

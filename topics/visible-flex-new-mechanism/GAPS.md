@@ -6,7 +6,7 @@
 
 ## 目前最接近的闭球
 
-[宏动硬盘与固定真实全闭面内距](results/R940-a-large-bent-spherical-disk-has-thick-closed-receivers-with-one-whole-surface-intrinsic-distance-exactly-fixed.md)。新标±1.70，初径<2.002，全时管>.201、末材>.63782且像>.004；整圈负K边内精确同g，全时真实最短路（可穿整个补盘）恰2.228。两参法管97,454盒0余。仍缺同一外盘全张量；[三整姿夹持拟合](notes/R940-full-clamped-complement-fits-on-the-three-actual-spindle-boundary-traces.md)的留出误差仍大。
+[全闭面内距与总负曲率](results/R940-a-thick-large-moving-sphere-keeps-its-marked-intrinsic-distance-and-total-negative-curvature-exactly-constant.md)逐时同为2.228、12.8；同一闭球初径<2.002、管>.201、末材>.63782兼像>.004，固定同g硬盘含整圈负K。单余盘全g待解。 原距离校准的终点被迫有>.384039重复正向法值；新共靶总负部已校准。[整盘注册与五姿全闭最短路](notes/R940-full-clamped-complement-fits-on-the-three-actual-spindle-boundary-traces.md)。
 
 [过半真动整盘，负曲整口](results/R940-one-exact-moving-disk-covers-more-than-half-the-initial-thick-sphere-and-ends-inside-a-negative-curvature-annulus.md)。同一真闭球初径<2.002，全时管≥.205，末材>.61649、像>.25。初面积>.505的盘到整个严格负曲环精确同g，盘内任两足通过直接弦和两点逆弦门；[两标切线投影](results/R940-a-short-projected-tangent-path-excludes-every-isometric-complement-of-the-majority-disk.md)证明保两标初弦和末切面时任意外盘均不能同g，须改端部输入。
 

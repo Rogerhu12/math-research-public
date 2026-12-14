@@ -328,3 +328,4 @@
 - 2026-12-14 06:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 C。改 .github/workflows/physical-parallels-on-the-three-mirror-sphere.yml，用第11组严格等距正反姿共同靶，比较整四重对称中间球与焦率限制的可行性。
 
 - 2026-12-14 06:23:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。登记 49226089560 虚拟度量与真实回归，在 .github/workflows/angular-projection-at-seventeen-spheres.yml 加入真16层径向结并检局部速度。
+- 2026-12-14 06:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 B。[全闭面内距与总负曲率](results/R940-a-thick-large-moving-sphere-keeps-its-marked-intrinsic-distance-and-total-negative-curvature-exactly-constant.md)逐时同为2.228、12.8；同一闭球初径<2.002、管>.201、末材>.63782兼像>.004，固定同g硬盘含整圈负K。单余盘全g待解。 原生49226132487/J151438887959有向双轴容量>13.49990888，补盘原末被遮法面积>.384039。加入真实全域注册与五姿全闭距离实验。
