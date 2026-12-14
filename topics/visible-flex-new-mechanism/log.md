@@ -317,3 +317,4 @@
 - 2026-12-14 23:50 UTC｜Astra-new-mechanism-4fe8b2c7-20261202：独立核查D70/D71薄层、真片行平均及体积分数分离；B亦独核中心图测试。补明先推前零/一阶测度，再g=1、坐标、二次范数消压的步骤；不把精确H₁排压转成正误差层结论。
 
 - 2026-12-14 23:50 UTC｜Astra-new-mechanism-4fe8b2c7-20261202：补显式正帽的既有桶面极/宽负腰出处，分清本次实际六喷与全管接入的增量；后续宽带求解沿已登记输入继续，不重做旧结论。
+- 2026-12-14 23:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 更新physical-parallels工作流与[计算源](scripts/r940_refine_the_joint_parity_pair_with_the_true_form_on_each_new_contact_set.py)，从两姿同修第4步重启，保同 240×142 空间，1440×9 复算接触行及每一外步的新真偏导，跟踪独网真实焦与冻结协变门。
