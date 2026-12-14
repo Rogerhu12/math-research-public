@@ -1,0 +1,25 @@
+name: Eleventh affine path true reach and exact opposite metrics
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_the_eleventh_affine_sphere_full_tube_marks_and_exact_opposite_forms.js'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  integers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_the_eleventh_affine_sphere_full_tube_marks_and_exact_opposite_forms.js
+      - run: |
+          sha256sum topics/visible-flex-new-mechanism/scripts/r940_the_eleventh_affine_sphere_full_tube_marks_and_exact_opposite_forms.js
+          node topics/visible-flex-new-mechanism/scripts/r940_the_eleventh_affine_sphere_full_tube_marks_and_exact_opposite_forms.js
