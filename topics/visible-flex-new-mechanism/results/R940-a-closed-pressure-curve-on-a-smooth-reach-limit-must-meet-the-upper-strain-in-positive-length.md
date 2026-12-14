@@ -215,3 +215,54 @@ $$
                    \max(|k_1|,|k_2|)=1/R .                             \tag{14}
 $$
 In particular if some open region of this patch carries positive diagonal force, a positive-area subset there has all of $k_1+k_2<0$, $\min(k_1,k_2)=-1/R$ and $\max(k_1,k_2)<1/R$. The last conclusion uses the signed force, not its total variation. The opposite signs apply to negative force. These claims make no openness assertion for either phase of (14).
+## Testing each sign alone
+
+Let $Y_\sigma(x)=x-\sigma Rn(x)$, so $Y_+=B$ and $Y_-=C$. For each smooth ambient vector field $W$ the following independent identities hold under the hypotheses of (10):
+$$
+ \int n(x)\cdot W(Y_\sigma(x))\,d\pi(x)
+ =
+ \int\left(4\sigma n\cdot D^2 W[v,v]
+      +\frac{2}{R} n\cdot DW n-\frac{4}{R}v\cdot DWv\right)d\Lambda_\sigma .
+                                                                            \tag{15}
+$$
+The ambient derivatives on the right are evaluated at $Y_\sigma(x)$. Indeed take
+$\Psi(C,B)=(C-B)\cdot W(Y_\sigma)/(2R)$
+in (10). For the other sign the dependence on the moving variable is affine. Its drift term cancels the zeroth-order term exactly. Differentiating in the first sign's moving variable gives (15). The identity uses the same $\pi$ for each sign, even when their projected measures are singular relative to one another. It could also be obtained without (7) by using $\pi_0$ instead of $\pi$.
+
+### What a one-sided gap implies locally
+
+Suppose as before that there are no arcs and (7) is strict, so both center maps are injective. Fix $x\in K$. Suppose the normal is differentiable there and
+$$
+                          \max_i \sigma k_i(x)<1/R .                    \tag{16}
+$$
+Then every neighborhood of $x$ has positive $(\sigma\pi)^+$-mass. This assertion allows the opposite curvature to saturate. We give a quantitative local estimate.
+
+Work in graph coordinates at $x$. By (16) choose a small $\delta>0$ so the sphere of radius $R+\delta$ centered at $p=x+\sigma(R+\delta)n(x)$ lies locally strictly on the indicated side of the surface, except for contact at $x$. This follows by the second-order expansion at $x$. For $y$ near $x$ the open ball centered at $Y_\sigma(y)$ of radius $R$ lies on the other side. Thus
+$$
+          h(z)=\tfrac12(|z-p|^2-(2R+\delta)^2)
+$$
+is nonnegative at $z=Y_\sigma(y)$, with equality only for $y=x$ locally. To justify the local use of the first sphere, the two closed balls for $y=x$ intersect only at $x$. For $y$ close any possible intersection must therefore be in the graph neighborhood, where their interiors are on opposite sides. A common boundary point would have to belong to the surface, hence equal $x$ by strictness, and then the common normal and side yield $Y_\sigma(y)=Y_\sigma(x)$. Injectivity gives $y=x$.
+
+Let $m=n(x)$ and abbreviate $z=Y_\sigma(y)$, $n=n(y)$. At $y=x$ we have
+$$
+        D^2 h[v,v]+\frac{\sigma}{2R}n\cdot Dh= -\frac{\delta}{2R}.
+$$
+Use $W(z)=\sigma m\,\chi(z)e^{-t h(z)}$ in (15), cutting off to the given neighborhood by a smooth function $0\le\chi\le1$ of the moving center, equal to one near $Y_\sigma(x)$. In the region where the cutoff is identically one the integrand on the right, divided by $e^{-th}$, is
+$$
+  4(n\cdot m)\left(t^2(D_v h)^2
+          -t\left[D^2h[v,v]+\frac{\sigma}{2R}n\cdot Dh\right]\right)
+                   +4\sigma t(v\cdot m)D_v h/R .
+$$
+It is bounded below by $ct$ uniformly for $t\ge1$ after shrinking the neighborhood. In fact $n\cdot m\to1$ and $v\cdot m\to0$ uniformly over unit tangents. Where the cutoff varies, use compactness and strictness to bound the negative contributions by $C(1+t^2)e^{-\eta t}$ for some $\eta>0$. Thus on a sufficiently small neighborhood $V$ of $x$ on which $\chi(Y_\sigma)=1$,
+$$
+ ct\int_V e^{-t h(Y_\sigma)}\,d\mu_\sigma
+ \le\int \chi(Y_\sigma)e^{-t h(Y_\sigma)}\,d(\sigma\pi)^+
+                       +C(1+t^2)e^{-\eta t}.                            \tag{17}
+$$
+Here the cutoff was chosen with $n\cdot m>0$ on its preimage. Since $\mu_\sigma$ charges the neighborhood where $h<\eta/2$, the exponentially small term cannot suffice for large $t$. This proves the local assertion.
+
+In particular, at any point satisfying (16) off the upper strain set and the protected marks, the opposite principal curvature must truly saturate on a positive-area subset of every small neighborhood. On this subset $\sigma(k_1+k_2)<0$. This follows from (17), (14) and the formula for the signed force.
+
+There is also a useful relaxation of the area-null hypothesis in the assertion after (9). At the maximizing point selected there, suppose a neighborhood is $C^2$. Throughout its part of $K$, both principal curvatures attain their opposite bounds, by the two-sign result, so the trace vanishes there. Hence away from $A$ and the protected marks the pressure on this part of $K$ is zero by the local density calculation. The positive part does not charge marks. Every smaller neighborhood of that maximizing point must therefore meet $A\cap K$ in positive length. This only assumes local $C^2$ near the selected maximum.
+
+The weight estimate (17) uses distance in the moving center variable. At a point satisfying (16) with opposite saturation, $DY_\sigma=I+\sigma R(-Dn)$ kills the opposite principal line. Thus (17) alone does not supply estimates at isotropically shrinking material balls strong enough to rule out that phase of (14).
