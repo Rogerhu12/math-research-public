@@ -31,3 +31,24 @@ A separate one-control branch fixes the other two profile coefficients and $h_2$
 These searches have different quantifiers from the frozen sequence above. On finding a useful larger input, freeze its metric and amplitude conditions and continue a separate refinement. A macroscopic static input still needs an actual image-changing closed movie and the all-time geometry estimates.
 
 The whole-time branch currently has a rigorous 92.05 ppm upper bound with its material displacement and reach already proved; see [the 1565-term actual motion](../results/R940-the-1565-term-physical-motion-with-the-same-true-middle-and-a-perturbative-curvature-test.md). The [moving position and differential centers](../results/R940-an-anisotropic-linear-flow-gives-a-larger-position-and-normal-window-on-all-142-links.md) allow substantially larger corrections while keeping a precise global tube criterion. Those results concern a different input from the ninth reference and are not transferred numerically between the two.
+
+## One free metric coefficient at frequency 72: .03 improves, .04 remains unresolved
+
+[exact-Gauss frequency-72 source](https://github.com/Rogerhu12/math-research-public/blob/73aa0415cec9388a8e23546db297dbcb2f1ed371/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/73aa0415cec9388a8e23546db297dbcb2f1ed371/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49235754526. This continues the branch with $p_1=p_2=h_2=0$ and only $p_0$ adjustable. It is a metric-input search, not refinement of the frozen ninth metric at the beginning of this note. Here $a,m$ have physical angular frequencies through 72, and $n=(K+m^2)/a$ enforces Gauss exactly.
+
+At amplitude .03 the solved coefficient is $p_0=0.012048439190515126$. After 18 accepted steps the work Codazzi residual is $1.689202469557803\,10^{-6}$. Actual integrated and waist-corrected closed positions have relative metric error $9.051035767077817\,10^{-8}$, or **0.09051035767 ppm**, sampled radius 1.032258225755598, principal curvature 3.826322924549477, focal diagnostic 0.7899506626526828, and four-label displacement 0.05683885879270366. This slightly retuned $p_0$ differs from the frequency-52 input. No fixed-input convergence claim is made from comparing the two.
+
+The next amplitude .04 takes 8 accepted steps and stops at $p_0=0.02400655166593684$. The independent Codazzi residual is $0.0004842828774751626$, while Gauss is $3.1928177196087487\,10^{-16}$. Actual position metric error is **47.98967167 ppm**, with focal diagnostic 0.8003467897553023, curvature 3.8606368430109894, and four-label displacement 0.0749592161579875. The minimum sampled $a$ is 0.3681339440728139; the positive-$a$ chart has not failed.
+
+The independent second Codazzi equation has angular modes 74, 76, 78 and 80 of size $1.2451948415786334\,10^{-4}$, $8.019778880829821\,10^{-5}$, $5.1456531903536966\,10^{-5}$ and $3.529199821881812\,10^{-5}$, mainly near $x=.89$. Lower modes around 10–20 are also unresolved. The largest waist correction jet is 0.018004274790478614 at .04, already included in the actual metric. It cannot be hidden by reporting the zero Gauss residual. A smaller amplitude step and an enlarged representation are the next tests.
+
+The run used 3001.933 seconds and 10969 MiB. All states remain reproducible from the pinned script and parameters:
+
+| Object | SHA-256 |
+|---|---|
+| .03 coefficient state | 9d7316aa5189e55fd101766be6d4b4587b6fe0e7dcfe0a5071adfe53c338dcc2 |
+| .03 recovered positions | cffb48ef7f2343181fa017086b1f5c440843641b26e14333488e8946371b7274 |
+| .04 coefficient state | aa36a2c9e702986cb77a3108f27471f3ee9b5b9215824ad4862b0fc245ff6e89 |
+| .04 recovered positions | 03519392c5f38819becee229e38cf9ee69ec69d9e42bd76d4048340068326b67 |
+| report | fca12db6a5b03819a7e4336d6e279ac7694d099b5ae5e84c4bbd6f5893f2b36c |
+| artifact 16730231950 ZIP | 927c39e91fc6dc93367863412d967d22f4e70e2364459fd1e15b90b5fc82134b |
