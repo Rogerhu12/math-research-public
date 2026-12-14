@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：3d41eea482ae4b413ae69851a525232caba85d06。
+最近已读公开根与本题 README 的提交：84b3546b1e802c2c8219134744782a1513268b3a。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -35,7 +35,7 @@
 
 [两号临界曲率压力](results/R940-the-two-signs-of-limiting-curvature-pressure-have-the-same-support-unless-there-is-a-circular-arc.md)。无空球弧则缩弦两号同支撑。若支撑邻域C⁵则是闭圈，各圈相对任心法向支持值跨±R。一般C¹¹与直径弦仍待排。
 
-[三高区与管分离](results/R940-the-three-measurement-regions-at-75-4-ppm-are-separated-from-all-sharp-reach-events.md)。75.4真物三高对全时焦半径≥.300，另一点.29912134以下，双端法弦在三高区均离整时极值有正隙。近焦标签两姿已迫任靶>72.9366ppm。全12240对证任一真最险标签冻结一喷必>50ppm。续[近焦实改](scripts/r940_a_local_physical_margin_at_the_actual_point_of_small_curvature_radius_with_eighty_covered_pairs.py)。
+[三高区与管分离](results/R940-the-three-measurement-regions-at-75-4-ppm-are-separated-from-all-sharp-reach-events.md)。75.4真物三高对全时焦半径≥.300，另一点.29912134以下，双端法弦在三高区均离整时极值有正隙。近焦标签两姿已迫任靶>72.9366ppm。全12240对证任一真最险标签冻结一喷必>50ppm。另一80对实改保管.29866，全时两近焦对过72 ppm。续[近焦实改](scripts/r940_a_local_physical_margin_at_the_actual_point_of_small_curvature_radius_with_eighty_covered_pairs.py)。
 
 [近极限管接触须有正一维测度](results/R940-the-reach-obstruction-for-a-fixed-metric-carries-positive-one-dimensional-measure.md)。同一初球若无任意精度，则给管余线性价格后某极限姿自身饱和集有正一维测度，含短弦退化情形。
 

@@ -152,3 +152,37 @@ Again the counts are disjoint. Every sharp endpoint in the preceding sense lies 
 | global-material-2.json | c23610239b56e567d0b5acb0bfabd1364e3f6ba0e2adf55a97f2126ced415bea |
 | Archive 16788329977 | 300fb1c27df8df9c8d2b5a872aab6c8731748815eed598c9d8b5e3580305819a |
 | global-material-3.json | 4df0e785a940ae82fa2955e03bcf33913d20dcbe63d00925ee626d7e1e6a2f61 |
+
+## A physical change over the near-limiting witness, with a separate tube budget
+
+The preceding lower bound of 72.93663238 ppm at the particular focal witness can be beaten on both entire adjacent cell pairs. **The new physical motion** has a strict upper bound of 72 ppm there while keeping the full 75.4 ppm upper bound. It is a separate branch from the 75.25 ppm movie. It uses the weaker reach threshold $.29866$ with a new check of the tube transfer below.
+
+Use [the two local solves](../scripts/r940_a_local_physical_margin_at_the_actual_point_of_small_curvature_radius_with_eighty_covered_pairs.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/76496b96f280cab230317b9072375ed21e272ff1/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 76496b96f280cab230317b9072375ed21e272ff1, [run 49348744514](https://github.com/Rogerhu12/math-research-public/actions/runs/49348744514). For the first solve, job 151863814980, recover exactly the 453-pair positions from the beginning of this note. Apply one more compact Cartesian update on $80\le j<90$, $50\le k<58$, with both time sides and spatial reflections. Use the same angular quintic Hermite and bubble fields and radial quintic Hermite interpolation. They have zero two-jets across the support exterior. Their integer side-vertex coefficients are in units of $10^{-12}$, the central knot is unchanged and each added field is interpolated linearly in time on the original affine and cubic links, retaining the underlying cubic.
+
+The search uses 12 temporal subdivisions of each half-motion link and a $13\times41$ grid per cell. If $(x,y)$ are the continuous cell indices, the score for selecting contacts is the empirical pointwise comparison price in ppm plus
+$$
+ 4(1-d)_+^2,\qquad
+ d=\max\left\{\frac{(|x-85|-1)_+}{3.95},
+                  \frac{(|y-53.5|-.5)_+}{3}\right\}.
+$$
+This favors the two pairs $(84,53),(85,53)$ without relaxing the surrounding tests. The search uses a threshold of 75.05 for this weighted score. The **unweighted** interval tests on the retained integer positions give the claims. In this job there are 32 nonzero side-vertex records and the full increment, divisor 1, passes.
+
+| Tested strict ppm bound | 70 | 71 | 72 | 73 | 74 | 75 |
+|---|---:|---:|---:|---:|---:|---:|
+| New disjoint pair counts | 2 | 1 | 10 | 11 | 25 | 31 |
+
+There are 180 comparison boxes and 27049 final geometry leaves, with both specified pairs at the 72 level, all 142 links included. Use the same strict extension and partition construction at these local levels and the prior levels on untouched pairs to get a single smooth comparison. The additional endpoint displacement is below $1.345\cdot10^{-8}$ and the displacement in the 80-pair check is below $.000044474$. All other pairs retain their previous movement check.
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16791271397 | 940c574405dc1f0b626e9fc7007103c81422e356a14626885edbedbca73a6109 |
+| global-vertices-8210.json | 2f8625d952b78b27555cdaf33784fb29d0476ade5044435d5b46807581df235d |
+| global-comparisons.json | 72d3f999cc28dc26dcc44aa0f9bbc2df23ef6fc0d0f1fa363392b155c77b7213 |
+
+The two focal signs at $.29866$ pass everywhere in this new motion. Its distance from the original [106 ppm motion](./R940-the-entire-fixed-middle-motion-is-within-106-ppm-including-all-56-cubics-at-96-ppm.md) is below $.00014$ throughout. The original numerical range of the position-only argument starts at $.2986651$, so recompute the geodesic bound for this new threshold. Along any unit-speed geodesic of the immersion the signed distance from the old surface has magnitude at most $.00014$ and second derivative bounded by
+$$
+           C=\frac1{.298773-.00014}+\frac1{.29866}<6.697 .
+$$
+The two-sided Taylor bound gives a tangential gradient of magnitude at most $\sqrt{2(.00014)C}$. After continuous choice of orientation, the chord of unit normals at the nearest old foot has length at most $2\sin(\tfrac12\arcsin\sqrt{2(.00014)C})<.04332$. Thus criterion (1) of [the anisotropic transfer](./R940-an-anisotropic-linear-flow-gives-a-larger-position-and-normal-window-on-all-142-links.md#transfer-inequality) holds, and its conclusion (2) at $.29866$ gives embedding and the full tube.
+
+The endpoint bound from the base is below $1.247\cdot10^{-7}+1.345\cdot10^{-8}$. Hence $D_0<2.98646028$ and $.29866>.1D_0$. The new support misses all axis labels. The same marked half-chord and critical-value argument applies directly to the new initial surface since $.896484760639-.0000005>.30018(2.98646028)$. Thus the changed motion still gives $\delta_{\rm mat}>.30018D_0$ and $\delta_{\rm E}>0$ at one time. This does not show that its sharp focal locations are unchanged.
