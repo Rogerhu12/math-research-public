@@ -289,3 +289,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 16:16:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。同一四条真实三次半段，逐块保八次两号并五次二分，再和33实钟对比，更新本题角向投影工流。
 
 - 2026-12-14 16:18:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md)：C2完整角平均真弦.103已.44028 ppm；.107为4.47258 ppm且焦.93012，M48修正与固定R搜索并行；.103另冻结完整q/Q作M40同g检验。.099整角移网格比约.04982，尚非宏幅。固定旧g小弦已6.598e−12、分块内存5.98GB，继续径向嵌套，未过5e−12门。[早前同g与自由g](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md)保留原记录；真换像仍缺，整族界见C节。
+
+- 2026-12-14 16:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 B。[全材料应力后实位更新](notes/R940-whole-disk-prices-on-the-actual-spindle-and-on-its-squared-radius.md#a-full-sphere-position-update-that-lowers-the-independently-priced-tangent-spectrum)，49332014218 的三张网全切向实降，独网76.960→76.441 ppm。两次未稳步的原生试算均保留原物。另以完整三次时间位置重验中，尚未有新的全域证书。
