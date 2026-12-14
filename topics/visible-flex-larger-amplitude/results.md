@@ -225,3 +225,5 @@
 - [R3732](results/R3732-strict-descent-through-simultaneous-pressure-refinements.md) 同一完整压力初面增加两级实际空间、角向和时间更新，最终全程 <1.369 ppb；连同 R3580 前两次共四次严格全程下降。
 
 - [R3740](results/R3740-retain-exact-quadratic-signs-in-the-largest-pressure-transfers.md) 精确保留正负二次项并以时间二阶余量包围，20/38/61 <1.09689/.82441/1.16218，同一最终运动全程 <1.16218；不新增精化层。
+
+- [R4151](results/R4151-a-continuous-descent-of-the-true-compact-field-movies.md) 同一B初面、共同横向实现上的真实运动沿一个连续区间严格单调下降，累计降幅>.000985 ppb；不把参数细分另算加密层。

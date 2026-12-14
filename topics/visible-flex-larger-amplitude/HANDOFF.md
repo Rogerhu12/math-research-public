@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 7dbf20c23123f4d1a6dbaec4dac0f28016cf580e
+Latest README comparison: a6e6e89a9a6a656f8685d59cce635a92d051e2eb
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -16,44 +16,10 @@ Latest README comparison: 7dbf20c23123f4d1a6dbaec4dac0f28016cf580e
 [上版、其他列与旧预算及交接链](https://github.com/Rogerhu12/math-research-public/blob/bc018434f5b9725ce13b19d74495372c620566fa/topics/visible-flex-larger-amplitude/HANDOFF.md) 全部保留。
 
 - R3851、R3895、R3903 控制两特征波能量和精确胞元；R3887 保指定零波幅钟，R3951、R3995 在新共同初相位上给 C² 实现与全局几何充分检验。全域假设尚需逐项满足。
-- R3524 完整压力初面：R3732 合全24弧、两接缝与中央两级不同物理网格，五级共四次严格全程下降，R3740 将同一最终运动包至 <1.16218 ppb。保同一材料、初面、度量与时间范围；继续全程降至 .01。另固定 1/128 初面有四次真降至 <.468446。
+- R3524 完整压力初面：R3732合全24弧、两接缝及中央物理网格，五级四次严格全程下降；R3740同一最终运动<1.16218 ppb。材料、初面、度量与时间范围固定。另固定1/128初面有四次真降至<.468446。
 
-[R3552](results/R3552-twenty-three-cubic-updates-on-the-full-pressure-motion.md) 同一完整压力初面在二十三弧加入实际三次位移，逐项保嵌入、reach、位移及所有冻结接缝。
+[本次已登记各级及完整交接](https://github.com/Rogerhu12/math-research-public/blob/b6918ec03f5773df000f1d03c4c9918a9142eac0/topics/visible-flex-larger-amplitude/HANDOFF.md)。各项完整论证与运行来源均见 results.md 链接，不把同一物面的上界收紧另计为下降层。
 
-[R4083](results/R4083-simultaneous-material-witnesses-on-the-original-b-sequence.md) 在原 B 初面上统一选定旧见证与新增钟的实现，保十七次真降并给该固定选择 M>.41687 ppb；非任意旧平滑选择的下界升级。
+## 最近结论
 
-[R3979](results/R3979-finer-waist-cells-on-the-original-reference.md) 原 B 同一初面、度量与时间范围上的新非均匀径向场全域通过，.41411<M<.415905<.41687，成为第十八次严格全程下降；全部既有准确弧、指定点与网格输出保留。
-
-[R4123](results/R4123-a-compact-patch-on-the-remaining-physical-peak.md) 原B同初面经721径条上的C²实际局部修正达到第十九次全程严格下降，.40834<M<.413025 ppb，保两准确区间及全部几何。
-
-[R3429](results/R3429-the-ninth-piece-and-sharper-physical-arithmetic.md) 同一R3389运动的第9片 .87928050386469<M9<.910908，所有外片<.910908；完整运动上界收紧到1.008744，不增加物面层。
-
-[R3397](results/R3397-a-radially-mixed-physical-field-on-the-central-shoulder.md) 固定R2698初面，在中央肩部加入含径向导数成本的实际混合场，完整运动<.94251124 ppb；从R3389每一正步λ均真降>.01943775λ，保全部几何与准确弧。
-
-[R3620](results/R3620-two-complete-material-patches-through-the-central-pressure-arc.md) 同一压力运动第36弧可加入两种径角物理网格修正，端点与接缝不变，全域曲率与支撑检验通过。
-
-[R3632](results/R3632-eight-physical-cubics-on-the-terminal-pressure-arc.md) 完整末弧保留仿射压力并增加七个实际内节点，八段三次位移保全几何，可与二十三外弧更新并用。
-
-[R3640](results/R3640-a-full-pressure-motion-with-twenty-four-cubic-updates.md) 二十四弧实际三次更新及可选中央补丁组成同一初面的全程运动，粗界 <304 ppb；不由上界变化宣称真降。
-
-[R3600](results/R3600-cancel-the-initial-and-moving-pressure-products.md) 保初面与动面混合项符号至局部多项式全包围，33、61整弧分别 <1.555、2.030 ppb。
-
-[R3664](results/R3664-strict-descent-on-the-entire-terminal-cubic-arc.md) 第61整弧精确三次混合 Gram <1.369 ppb，较原末弧真峰降 >.128；其余时间另需组合。
-
-[R3684](results/R3684-three-complete-cubic-transfers-in-the-pressure-metric.md) 20、33、42全部三次时段同初面全包围，分别 <1.244、1.086、1.067 ppb。
-
-[R3692](results/R3692-all-remaining-affine-pressure-interiors.md) 其余三十六条仿射整弧同初面统一 <1.0331 ppb，保原谱系数并共享准确乘积。
-
-[R3696](results/R3696-all-remaining-cubic-pressure-interiors.md) 其余二十条三次整弧统一 <1.236 ppb；35 <.880、38用原肩部价收至 <.99934。
-
-[R3700](results/R3700-direct-bounds-for-the-frozen-high-field-chords.md) 四个实际高场差的全域平方导数已包围；两冻结接弦方差代价分别 <.006376、.011676 ppb。
-
-[R3704](results/R3704-a-material-lower-bound-on-the-unchanged-pressure-interior.md) 第38弧真实材料方向给完整压力运动峰 >2.09587 ppb，仍适用于只改末弧的比较起点。
-
-[R3724](results/R3724-paired-pressure-transfers-through-both-central-arcs.md) 36、37整弧保低阶混合项符号，高场另计，价格分别 <2.16212、1.07070 ppb。
-
-[R3728](results/R3728-directional-pricing-of-the-actual-central-high-field.md) 第36整弧按逆 Gram 的分方向支撑价收至 <.9711 ppb，初面与实际运动保持。
-
-[R3732](results/R3732-strict-descent-through-simultaneous-pressure-refinements.md) 同一完整压力初面增加两级实际空间、角向和时间更新，最终全程 <1.369 ppb；连同 R3580 前两次共四次严格全程下降。
-
-[R3740](results/R3740-retain-exact-quadratic-signs-in-the-largest-pressure-transfers.md) 精确保留正负二次项并以时间二阶余量包围，20/38/61 <1.09689/.82441/1.16218，同一最终运动全程 <1.16218；不新增精化层。
+[R4151](results/R4151-a-continuous-descent-of-the-true-compact-field-movies.md) 同一B初面、共同横向实现上的真实运动沿一个连续区间严格单调下降，累计降幅>.000985 ppb；不把参数细分另算加密层。
