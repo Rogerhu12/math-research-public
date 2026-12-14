@@ -368,3 +368,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 16:58:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 冻结完整源q/Q的M40位置在.33511 ppm处碰焦软门.93；保留相同源标识与函数，从已存实际位置续修，角矩组装先做直接矩阵对照，软门改为仍严格小于1的.96且硬门保留.985，加入很小的实际导数步正则；不按新位置改g。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 16:59:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。1034对全返，两对只过75.75 ppm，故仍用453对75.4 ppm。启动最大片内19余点的双密195对真位置，更改本题工作流。
+
+- 2026-12-14 16:59:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。1034对真位置含镜及角中线双侧共喷，全域管和两位移达标，12213对过75 ppm，另两对仅75.75故最佳仍75.4。续118/195对双密修正。

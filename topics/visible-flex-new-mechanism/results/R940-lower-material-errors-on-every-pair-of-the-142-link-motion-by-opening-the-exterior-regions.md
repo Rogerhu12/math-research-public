@@ -154,3 +154,69 @@ The archive contains global-vertices and global-support JSON files indexed by co
 There are 271 nonzero new side-vertex records. All 453 pairs pass with 1036 comparison boxes and 88509 final leaves for the two focal signs and the movement bound. The verified levels are 74.5 ppm on 199 pairs, 75.25 on 251, and 75.4 on $(48,71),(54,76),(55,76)$. The six-coefficient endpoint test above bounds the additional endpoint displacement strictly below $2.462\cdot10^{-8}$. Here the two allowances must be **added**, since both fields may be present on the same pair.
 
 On the untouched $12240-453$ pairs retain the earlier 689-pair motion's tests. This yields one smooth comparison by the same extension and partition argument, with a whole-motion bound strictly below **75.4 ppm**. The simultaneous cumulative counts are 11879 pairs at 75 ppm and 12237 at 75.25. The total initial displacement from the base is below $1.247\cdot10^{-7}$ and $D_0<2.98646025$. Both focal signs and the full movement window still pass with the same global transfer to reach at least $.298749$. The initial sphere has the same symmetries and the entire marked axial motion is unchanged. The critical-value argument above applies anew, with $.896484760639-.0000005>.30018(2.98646025)$ and strictly positive image distance at that same time.
+
+## The 1034-pair modification including a mirror and a middle angular line
+
+This separate movie starts again from the 689-pair position. Apply the same one-step enlargement to all 250 pairs without a bound of 75 ppm. Use all 27 components of the resulting 1034 pairs. The meridian indices are between 6 and 85 inclusive.
+
+In addition to the compact functions above, include the same corner jets at $i=0$ and $i=120$ if the two adjacent meridian spans are included in the first or last angular interval of the paired half-grid. Use the one-sided functions there. At $i=0$ on side zero, the second world component has odd reflection parity and the other two are even. On side one the first world component is odd and the other two even. Zero out any coefficient whose angular derivative order has the wrong parity. At $i=120$ identify the corner coefficients on side one with those on side zero times $(-1)^a$, where $a$ is the angular jet order. Reversal of angular coordinate contributes exactly the same sign to the actual derivative. Thus every angular, meridian and mixed jet through order two agrees. The arithmetic ties are asserted on the final integer arrays before verification. The angular bubbles still vanish through order two at both ends. These rules allow physical movement at the vertical mirror and on the $i=120$ line. The marked axis labels, angular reflection symmetries, waist and polar chart are preserved.
+
+[Script](../scripts/r940_compressed_temporal_controls_and_cartesian_smoothing_on_all_250_remaining_pairs_above_75.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/5e98661181b8f391f11c859e9ad596ca38d61586/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 5e98661181b8f391f11c859e9ad596ca38d61586, [run 49335484682](https://github.com/Rogerhu12/math-research-public/actions/runs/49335484682). Use 12 substeps per time link during the search, nominal target 74.76 ppm, up to 22 updates. To reduce memory each selected spatial label stores the 72 endpoint derivatives and the quarter and three-quarter derivatives on each true cubic. These 128 time samples per side are used only to recover the affine and cubic searches. The verification starts again from the exact position coefficients and covers the full continuous time interval and each entire spatial cell.
+
+| Part | Job | Archive | Component | Pairs | Columns | Nonzero vertex records | ppm |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 3 | 151816055416 | 16781124275 | 75 | 27 | 324 | 11 | 75 |
+| 2 | 151816056078 | 16779924360 | 763 | 31 | 387 | 14 | 75 |
+| 1 | 151816056636 | 16782557622 | 1192 | 27 | 306 | 10 | 75 |
+| 2 | 151816056078 | 16779924360 | 1434 | 9 | 90 | 7 | 75 |
+| 1 | 151816056636 | 16782557622 | 1438 | 18 | 225 | 10 | 75 |
+| 3 | 151816055416 | 16781124275 | 1783 | 19 | 225 | 21 | 75 |
+| 2 | 151816056078 | 16779924360 | 2314 | 18 | 216 | 11 | 75 |
+| 3 | 151816055416 | 16781124275 | 2505 | 9 | 90 | 2 | 75 |
+| 2 | 151816056078 | 16779924360 | 2803 | 65 | 801 | 39 | 75 |
+| 1 | 151816056636 | 16782557622 | 2824 | 93 | 1269 | 39 | 75.25 |
+| 1 | 151816056636 | 16782557622 | 2915 | 9 | 90 | 5 | 75 |
+| 2 | 151816056078 | 16779924360 | 3323 | 9 | 90 | 9 | 75 |
+| 3 | 151816055416 | 16781124275 | 4204 | 9 | 90 | 7 | 75 |
+| 0 | 151816056074 | 16784746624 | 4252 | 475 | 6615 | 93 | 75.75 |
+| 1 | 151816056636 | 16782557622 | 4315 | 9 | 90 | 6 | 75 |
+| 1 | 151816056636 | 16782557622 | 4435 | 39 | 450 | 27 | 75 |
+| 2 | 151816056078 | 16779924360 | 4461 | 9 | 90 | 7 | 75 |
+| 3 | 151816055416 | 16781124275 | 6373 | 9 | 90 | 10 | 75 |
+| 1 | 151816056636 | 16782557622 | 6867 | 12 | 135 | 3 | 75 |
+| 1 | 151816056636 | 16782557622 | 7612 | 9 | 90 | 5 | 75 |
+| 2 | 151816056078 | 16779924360 | 8213 | 27 | 333 | 6 | 75.1 |
+| 2 | 151816056078 | 16779924360 | 9535 | 9 | 90 | 11 | 75 |
+| 3 | 151816055416 | 16781124275 | 9943 | 9 | 90 | 10 | 75 |
+| 3 | 151816055416 | 16781124275 | 10767 | 51 | 684 | 42 | 75 |
+| 1 | 151816056636 | 16782557622 | 11593 | 9 | 90 | 5 | 75 |
+| 3 | 151816055416 | 16781124275 | 11711 | 15 | 162 | 11 | 75 |
+| 2 | 151816056078 | 16779924360 | 12011 | 9 | 108 | 11 | 75 |
+
+The archive contains global-vertices and global-support JSON files indexed by component. The recap indexed by worker part lists their individual SHA-256 values.
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16784746624 | 888785880fdab4bcff6ae29436e0c11e4cd16541d1c3e8e637fe6c75db2237a9 |
+| global-recap-0.json | 8aedd56f97e4149fef12a45968d291ac2090ab1ae1324fa5e1ba04d3884d7379 |
+| Archive 16782557622 | 7be2485a5b822e5b25ce2a44d6ab67c65c9618724166cfddcc224dba97c19756 |
+| global-recap-1.json | 00dfc74591f17c8d90fcc1eefa1e9dd86bae94e6aa5554c9631d22c3b2003053 |
+| Archive 16779924360 | d5d6ef6a488f7d8e5d65b4566a8732d9be615bca7af32f593bd90876d07ba5d9 |
+| global-recap-2.json | 50d47918f51d8bbd62e2bdeb8e8c2ce1354f3295d1bcd069e062c2780d720f83 |
+| Archive 16781124275 | e529a39a37d5d98462423e5a984390fbc12feacb680d80278b3d1adaba6b7824 |
+| global-recap-3.json | 06ef28c9d0e794a0f533baa087d06f965d9610f28f479a49da7f4495397c23ab |
+
+There are 432 nonzero side-vertex records. The two focal signs and displacement pass on all 1034 pairs with 232928 leaves. The additional endpoint bound from the same six-coefficient test is below $3.369\cdot10^{-8}$, giving a total below $1.337\cdot10^{-7}$ from the base. In particular $D_0<2.98646027$. The same global transfer gives reach at least $.298749$ and the same axial and image argument gives $\delta_{\rm mat}>.30018D_0$ with strictly positive image distance at that time.
+
+The whole metric test took 2532 boxes on the changed region. The following counts include all unchanged pairs with their previous 689-pair tests, using a single smooth comparison for the new movie.
+
+| ppm | Changed pairs at the indicated level | All pairs at or below the level |
+|---:|---:|---:|
+| 75 | 1007 | 12213 |
+| 75.1 | 15 | 12228 |
+| 75.25 | 6 | 12234 |
+| 75.4 | 2 | 12236 |
+| 75.5 | 2 | 12238 |
+| 75.75 | 2 | 12240 |
+
+The first row pools 490 changed pairs at 74.5 and 517 at 75. The two requiring the last row in this verification are $(58,76)$ and $(59,76)$. In particular the largest component had a sampled optimization value of about 74.9571 ppm, which was insufficient to obtain a verified 75 ppm estimate on that component. The best whole-sphere upper bound remains 75.4 ppm on the preceding movie. This new computation advances the coverage at 75 ppm. Each reported level is only an upper bound.
