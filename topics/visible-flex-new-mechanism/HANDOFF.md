@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：47cba3269455f805306aad11cda12751afdb4d41。
+最近已读公开根与本题 README 的提交：74f7f88c377622791f465eeca8368b34f476b119。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -46,7 +46,7 @@
 
 [整球分级](results/R940-lower-material-errors-on-every-pair-of-the-142-link-motion-by-opening-the-exterior-regions.md)。12240对、142链接共一光滑靶严格74.75 ppm，全时管≥.299、初径<2.98646055、同刻材>.30018285D且像正。可并用新中姿；[首姿真六喷](scripts/r940_the_initial_physical_displacement_and_both_angular_halves_after_all_74_75_ppm_updates.py)档16809571508。
 
-[真实中姿换靶](results/R940-a-physical-change-of-the-middle-turn-with-a-full-bridge-under-0-128-ppm.md)。改位<.595微量、桥<.127058 ppm，消短正弧门。取末钟1/128真过渡，保74.75及管.299；另原40区换后整族对固定新真靶<120.127074 ppm、管.298749。[定靶全钟联动](notes/R940-the-actual-142-link-position-solves-on-the-fixed-repaired-middle.md)20步118.83→93.76，独网104.052 ppm。续[两钟区加密](scripts/r940_adaptive_angular_and_meridian_retests_on_the_original_middle_with_the_actual_repair.py)。续[实位全域复核](scripts/r940_enclose_the_changed_cartesian_positions_and_every_link_at_the_fixed_repaired_middle.py)。
+[真实中姿换靶](results/R940-a-physical-change-of-the-middle-turn-with-a-full-bridge-under-0-128-ppm.md)。改位<.595微量、桥<.127058 ppm，消短正弧门。取末钟1/128真过渡，保74.75及管.299；另原40区换后整族对固定新真靶<120.127074 ppm、管.298749。[定靶全钟联动](notes/R940-the-actual-142-link-position-solves-on-the-fixed-repaired-middle.md)31步，训练92.454、独网97.516 ppm。续[实位全域复核](scripts/r940_enclose_the_changed_cartesian_positions_and_every_link_at_the_fixed_repaired_middle.py)。
 
 [法图指数与加密镜弧](results/R940-turning-and-the-local-index-of-the-gauss-map-under-metric-refinement-with-thickness.md)。极限|k|≥R|K|几乎处处；K>0或K<−1/(2R²)可锚定符号，直交顶点负阈值放至1/3。 真中姿全腰 k>.01367764，−.619965<K<−.000485944，精确保镜续接须 k_t≥R|K|。另证 C² 镜腰Fermi半宽πR/2，真管下水平切面管≥√(R²−z²)。续[最大轴差](scripts/r940_the_sharpest_achievable_turning_envelope_for_the_true_fixed_hyperbolic_waist.py)。
 
@@ -54,6 +54,6 @@
 
 [冻结极喷的定靶障碍](results/R940-the-polar-jet-of-one-frozen-tensor-rules-out-even-uniform-refinement-with-reach.md)。三姿 Hermite 靶的两条实角有极限ρK<−1.781及>3.128；仅全域谱收敛与管≥.1D已矛盾。须固定更换靶，未排1 ppm有限近似。[四实姿锁真实中姿](notes/R940-a-fourth-physical-pose-as-the-frozen-comparison-and-successive-independent-position-fields.md)五层独网103.093 ppm，受旧镜弧门，留作诊断。
 
-[全时实物与定靶索引](notes/R940-index-of-physical-changes-on-the-142-links-and-the-fixed-target.md)汇总实际位置/定靶续算；[本次归档](notes/2026-12-14-handoff-before-the-two-sign-reach-pressure.md)保留十九处195对、八处118对、250对及143结完整入口。[旧Hermite靶密网](notes/R940-physical-height-solves-and-independent-retests-on-the-same-hermite-comparison.md#dense-strips-expose-missed-errors-and-reject-the-next-field)达85.851，第三场增至108.250 ppm，弃。[三镜校准](results/R940-matching-the-exact-full-tensor-on-the-three-closed-mirrors-by-physical-calibration-and-material-maps.md)已补奇次角余。五时面积复核通过。续[全程面积重算](scripts/r940_joint_signed_arc_remainders_and_all_unrounded_time_controls_of_the_true_area.py)。
+[全时实物与定靶索引](notes/R940-index-of-physical-changes-on-the-142-links-and-the-fixed-target.md)汇总实际位置/定靶续算；[本次归档](notes/2026-12-14-handoff-before-the-two-sign-reach-pressure.md)保留旧档。[三镜校准](results/R940-matching-the-exact-full-tensor-on-the-three-closed-mirrors-by-physical-calibration-and-material-maps.md)已补奇次角余。五时面积复核通过。续[全程面积重算](scripts/r940_joint_signed_arc_remainders_and_all_unrounded_time_controls_of_the_true_area.py)。
 
 [实际修复中姿作固定靶](notes/R940-one-fixed-actual-repaired-middle-and-the-larger-reach-initial-sphere.md)：另选原真71加固定594e−9两块位移的H₁；以D205 .299首姿起步，14783真位置系数、整圆协变锥与新网联验已运行。与均值靶分开，未预记单姿或整族1ppm。

@@ -49,3 +49,27 @@ The finest retest peaks at clock zero near $v=.30657143,\ \phi=.76183622$. Its l
 The waist is unchanged by the repair of $X$. Test the ordered arcs starting at the positive first axis in the [waist program](https://github.com/Rogerhu12/math-research-public/blob/f312b5db25bbd0bfb09c5a66b2cb847dfb8a7a5a/topics/visible-flex-new-mechanism/scripts/r940_the_change_of_the_waist_support_at_one_fixed_repaired_middle_with_a_true_tube.py) at f312b5db25bbd0bfb09c5a66b2cb847dfb8a7a5a, [run 49394431317, job 152027066128](https://github.com/Rogerhu12/math-research-public/actions/runs/49394431317/job/152027066128). Use 96 angular subcells in each panel, three radii from .29 to .299 and 65 directions. The upper bound on the initial turn was only to be decreased for cells certified to have negative turn at the comparison and with the required sign of $K$. No such cell was detected in the tested sector, even in the exact-motion variant using either sign of nonzero $K$. No lower bound on the displacements was obtained. This outcome cannot be transferred to a different comparison position.
 
 Archive 16810386648 SHA-256 503013330fc5ac892920074f00d447de35222b2c55b7fe91a7d7063a786bd9b8. The wear.json SHA-256 is a83dba4315f796ac9f3fa7a1925b6e23b44dc77748df9a8615cd2f75bdbcaf22.
+
+## Keeping the true repaired comparison and adding two dense clock intervals
+
+Restore the first twenty steps at $148\times78$ resolution and leave the comparison and clock rule fixed. Retain both training grids, add the $7,600,4$ grid on clocks $[0,2]$, and add the $6,480,3$ grid on $[33,42]$. The combined training set has 45,511,788 evaluations. It initially attains 104.05181002 ppm. After eleven accepted steps it attains 92.45353677 ppm. Four successive inner solves returned zero updates, so the run stopped there. The program measured up to 12,651 MiB.
+
+Full half-clock **sampled** retests follow. As before, the other half is related by exchange and time reversal. Positive focal margins in the table refer only to sampled positions.
+
+| Radial per span | Angles | Time per link | Evaluations | Peak ppm | $10^6(1-.29869\max|\kappa|)$ |
+|---:|---:|---:|---:|---:|---:|
+| 4 | 240 | 1 | 7079616 | 92.449046 | 1489.755 |
+| 5 | 360 | 2 | 26327730 | 92.453537 | 1353.398 |
+| 6 | 480 | 3 | 62995608 | 93.602798 | 1512.052 |
+| 7 | 600 | 4 | 122297490 | 94.369158 | 1472.050 |
+| 9 | 720 | 2 | 94648554 | 97.515328 | 553.092 |
+
+The $7,600,4$ retest now peaks at 37.5 near $(v,\phi)=(.060103857,.120427718)$. The previously unused $9,720,2$ retest moves the peak back to clock zero at $(.307111111,.770126532)$, with 97.515329 ppm. Across the five retests the sampled maximum displacement from the input stays below $.000001421$, the sampled initial radius below $1.493222$, and the axial half-chord difference above $.896484760$. These tests leave open both the worst-case price over all arguments and the required further decrease at the same comparison.
+
+Use the [program](https://github.com/Rogerhu12/math-research-public/blob/55e627e54f55a3f197ed50f6dbf286e6409ac900/topics/visible-flex-new-mechanism/scripts/r940_adaptive_angular_and_meridian_retests_on_the_original_middle_with_the_actual_repair.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/55e627e54f55a3f197ed50f6dbf286e6409ac900/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 55e627e54f55a3f197ed50f6dbf286e6409ac900, [run 49395809804, job 152031956093](https://github.com/Rogerhu12/math-research-public/actions/runs/49395809804/job/152031956093). The input file is the twenty-step retained.npz above.
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16810154421 | 696cee13d9950c059f40fd3a6d0b74945f9abf99509e6ca5862d46e6c9b9d648 |
+| retained.npz | 6f77fd3156d9b97a898c4ff1121f2c75d7da45a33b415a7b6417d497d3f07cbc |
+| summary.json | e5a572ad3489818290bdd5da157bd798c54cc78b1276324d3fda6a481718da90 |
