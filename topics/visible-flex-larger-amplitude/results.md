@@ -299,3 +299,5 @@
 - [R3868](results/R3868-keeping-the-common-height-for-the-entire-physical-motion.md) 固定H覆盖全62段、两接缝和初面，22个余格局部曲率全过；完整同H运动<5.731 ppb，保该初面既有两次真降。
 
 - [R3948](results/R3948-a-pullback-test-with-a-common-normal-initial-graph.md) 固定非零初始法向图时完整代理保留dh²−dH²，真实度量误差与代理相差<.002 ppb；明确实际参数化与接段条件。
+
+- [R3924](results/R3924-six-full-arcs-of-material-displacement-on-the-fixed-pressure-initial-sphere.md) 原X压力初面六段加入端点严格归零的新实际V,h，全曲率、嵌入与reach成立；代理全价≤1时真价与代理差<.00018 ppb，待联合全域价，无新增降层声明。

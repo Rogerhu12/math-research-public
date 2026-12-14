@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 6373c857fbb70f368d66babd660b0cd421a15ac4
+Latest README comparison: da736dc536eff40aa3a0bb7eca2dbcbcd2f01a0e
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -23,4 +23,4 @@ Latest README comparison: 6373c857fbb70f368d66babd660b0cd421a15ac4
 
 ## 最近结论
 
-[R3948](results/R3948-a-pullback-test-with-a-common-normal-initial-graph.md) 固定非零初始法向图时完整代理保留dh²−dH²，真实度量误差与代理相差<.002 ppb；明确实际参数化与接段条件。
+[R3924](results/R3924-six-full-arcs-of-material-displacement-on-the-fixed-pressure-initial-sphere.md) 原X压力初面六段加入端点严格归零的新实际V,h，全曲率、嵌入与reach成立；代理全价≤1时真价与代理差<.00018 ppb，待联合全域价，无新增降层声明。
