@@ -338,3 +338,14 @@ $$
 | 2 | 286.1318 | 237.1106 | 237.2679 | 1.0954035 | 1.0845081 | 1.0848789 |
 
 第 7 段七轮的接受步长仅 .014 或 .04。第 2 段训练所见新焦 1.02072，复核仍达 1.08451。这里没有把这一分段法场和上节小峰法场合并。原生档 16736005072，压缩包 SHA-256 7ac7144e87adb257178a70a9ae1357ce560dd08264d3e97f161e3a513f9b7d90，joined-time.npz SHA-256 f906515d40cb417bdadd18ec85cdb109901480df56b33f45cd354fa6eee7dfa0。后续在普通位置更新中加入实际新姿的补充活跃行。
+
+## 先检全族嵌入的首轮区间计算
+
+[Run 49253372659](https://github.com/Rogerhu12/math-research-public/actions/runs/49253372659)，[脚本](https://github.com/Rogerhu12/math-research-public/blob/8842b83d644ae68debab2594cebae59af66386a6/topics/visible-flex-new-mechanism/scripts/r940_a_first_jet_cylindrical_embedding_test_on_every_point_of_the_sixteen_quartics.py)。对换共端后的 49246027595 原运动，先不含其后紧支法场。以 $u=1-v$ 记距极径参。对真位置 $(X,Y,Z)$ 包围
+$$
+ x=X/u,\quad y=Y/u,\quad U=X_v/L,\quad W=Y_v/L,\quad z=Z_v/(Lu),\quad
+   a=X_\theta/(Cu),\quad b=Y_\theta/(Cu),\quad c=Z_\theta/(Cu^2).
+$$
+若 $z>0$ 且 $x(bz-cW)+y(cU-az)>0$，则固定高度的水平极角导数为正。取 198 个原径段和 480 个等角段，对三次修正用角向控制系数包围。垂直极参数产生的 $z,c$ 仅加绝对量上界。每个时间分片、每个格点同时检验两条件。时间最多二分五次。
+
+即使不留任何首喷改量，各段仍依次有 13732、15096、17586、23894、14161、13605、15171、16155 个子格未决，故原生作业末断言失败。全部最负下界都在第 196 径段 $[.95,.98]$，先把极区径段细分，同时保留垂直极项的角函数与准确径向导数，再检查两种等价展开下的较强下界。
