@@ -237,3 +237,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 B [固定三椭球及全部非零曲率原子](results/R940-fixed-ellipsoidal-inner-supports-remove-all-extra-nonzero-curvature-atoms-on-a-complete-spindle-motion.md)以同一有限凸网任意逼近整闭旧物的各相内距，管≥.204/1.001，整补盘的非零K原子已消，余整度量配准。 原生49269252626；完整逼近与跨时等距分列。
 
 - 2026-12-14 10:55:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [三轴校准后的真实面积门](results/R940-the-real-area-obstruction-after-three-exact-physical-mirror-lengths-even-with-unrestricted-registration.md)。四十区间支仅校三弧，任意材料改标仍>7.287 ppm，须续改世界像。 续全域位置和曲率。
+
+- 2026-12-14 10:56:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 保留第9参考幅.04完整场与三条原度量轮廓，新增同负带光滑bump乘一至六次Chebyshev轮廓；全部动态旋转基底及极点导数随10个度量参数更新，新系数零起步，续求宏幅静母。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
