@@ -7,3 +7,5 @@
 - 2026-12-14 20:40:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 真258对叠改，794比较盒及45536几何叶，整球每姿74.9 ppm且全管≥.299。三对继续。
 
 - 2026-12-14 20:41:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 恢复74.9 ppm及.299管的整族，在剩余三对和24对邻格上联解新位置，核全时曲率和两号谱。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
+
+- 2026-12-14 20:43:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 取原71的594纳单位镜对称场，保留场导数中的法向内积小量并在整条桥上验谱、主率、全支撑前后时余量。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。

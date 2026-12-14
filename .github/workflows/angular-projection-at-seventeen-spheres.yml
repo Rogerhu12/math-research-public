@@ -1,8 +1,8 @@
-name: Test local positions at radius 0.299 on the three remaining pairs
+name: Replace the real middle turn while preserving the motion levels
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_check_the_last_three_motion_cells_on_the_common_74_75_ppm_level_at_radius_299.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_retain_every_material_level_while_reversing_one_positive_meridian_arc_of_the_physical_middle.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -55,6 +55,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_calibrate_all_three_true_mirror_lengths_by_a_continuous_family_of_physical_diagonal_maps.py
             /topics/visible-flex-new-mechanism/scripts/r940_close_the_seventeen_remaining_pairs_on_both_sides_of_the_142_links_at_radius_299.py
             /topics/visible-flex-new-mechanism/scripts/r940_check_the_last_three_motion_cells_on_the_common_74_75_ppm_level_at_radius_299.py
+            /topics/visible-flex-new-mechanism/scripts/r940_retain_every_material_level_while_reversing_one_positive_meridian_arc_of_the_physical_middle.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -430,14 +431,14 @@ jobs:
       - name: Audit the curvature radius and selected forms on the true physical positions
         run: |
           export PYTHONPATH=$PWD/topics/visible-flex-new-mechanism/scripts
-          program=projection/topics/visible-flex-new-mechanism/scripts/r940_check_the_last_three_motion_cells_on_the_common_74_75_ppm_level_at_radius_299.py
+          program=projection/topics/visible-flex-new-mechanism/scripts/r940_retain_every_material_level_while_reversing_one_positive_meridian_arc_of_the_physical_middle.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           python "$program" "support/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" "support/$parameters" "affine/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" lifted-pressure.npz ${{ matrix.region }}
       - if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: global-retained-${{ matrix.region }}
+          name: physical-middle-arc-${{ matrix.region }}
           path: |
-            global-*.json
+            mirror-solution.json
           retention-days: 14
           if-no-files-found: error
