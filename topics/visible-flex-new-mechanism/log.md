@@ -348,3 +348,5 @@
 - 2026-12-14 20:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_an_induced_comparison_with_a_certified_affine_bridge_from_the_real_symmetric_middle.py)。核全部24480格及真中姿到静靶姿的整时仿射段。直接证两端Gram、相对微分改变量平方、双焦和全位移，不依赖工作网。
 - 2026-12-14 20:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_price_all_physical_times_against_the_single_symmetric_comparison_on_the_original_eleven_footprints.py)。正式逐格检查十一补原物相对静态真靶姿Gram。分区3含主峰与换侧实改，48角×102径，71独立四次真段，按正定两号直接细分。
 - 2026-12-14 20:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md#a-denser-coefficient-array-is-a-different-input)。1138姿960×8另冻新样条，九个带宽的K样本均超绝对.298645管的必要尺度；不作为严排。原480×4的同靶续解保持。
+
+- 2026-12-14 20:24:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 实际71中姿靶沿三镜的共材料弧，量高斯曲率给出的有号切向转角界及分段弦方向相容性，区分确切同g与有限精度。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。

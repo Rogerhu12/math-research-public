@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：0943efd60c28ba0ba4dbfe554a2553b7a059b16f。
+最近已读公开根与本题 README 的提交：eaa34a51db7bcdda4a59a5c1a2c46d14d791c93d。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -46,6 +46,6 @@
 
 [整球分级](results/R940-lower-material-errors-on-every-pair-of-the-142-link-motion-by-opening-the-exterior-regions.md)。全12240对、142链接共一光滑靶严格75 ppm，28区1731对改后12223对<74.75、12238对<74.9。全时管≥.299、初径<2.98646042、同刻材>.30018D且像正。续17对实改。[全1731对恢复](scripts/r940_close_the_seventeen_remaining_pairs_on_both_sides_of_the_142_links_at_radius_299.py)。
 
-[冻结极喷的定靶障碍](results/R940-the-polar-jet-of-one-frozen-tensor-rules-out-even-uniform-refinement-with-reach.md)。三姿 Hermite 靶的两条实角有极限ρK<−1.781及>3.128；仅全域谱收敛与管≥.1D已矛盾。须固定更换靶，未排1 ppm有限近似。[四实姿锁真实中姿](notes/R940-a-fourth-physical-pose-as-the-frozen-comparison-and-successive-independent-position-fields.md)独网三层138.273、111.010、104.195 ppm，尚缺全域。续[同靶三层联动](scripts/r940_coarse_and_fine_corrections_together_against_the_same_physical_middle_at_71.py)。
+[冻结极喷的定靶障碍](results/R940-the-polar-jet-of-one-frozen-tensor-rules-out-even-uniform-refinement-with-reach.md)。三姿 Hermite 靶的两条实角有极限ρK<−1.781及>3.128；仅全域谱收敛与管≥.1D已矛盾。须固定更换靶，未排1 ppm有限近似。[四实姿锁真实中姿](notes/R940-a-fourth-physical-pose-as-the-frozen-comparison-and-successive-independent-position-fields.md)独网三层138.273、111.010、104.195 ppm，尚缺全域。续[同靶三层联动](scripts/r940_coarse_and_fine_corrections_together_against_the_same_physical_middle_at_71.py)。[三镜弧定靶检验](scripts/r940_signed_turning_slack_on_three_mirror_arcs_of_the_frozen_physical_middle.py)。
 
 [全时实物与定靶索引](notes/R940-index-of-physical-changes-on-the-142-links-and-the-fixed-target.md)汇总实际位置/定靶续算；[本次归档](notes/2026-12-14-handoff-before-the-two-sign-reach-pressure.md)保留十九处195对、八处118对、250对及143结完整入口。当前同一靶四网四链接实测73.450 ppm，[三钟十二网续解](notes/R940-physical-height-solves-and-independent-retests-on-the-same-hermite-comparison.md#twelve-grids-and-a-new-line-search-on-the-same-fixed-hermite-tensor)独网73.593 ppm，143结与142中点同靶独网96.367；这些尚无全域1 ppm或固定靶加密结论。续[密纬与第三层实改](scripts/r940_a_third_cartesian_position_field_on_dense_latitude_strips_of_one_fixed_hermite_metric.py)。
