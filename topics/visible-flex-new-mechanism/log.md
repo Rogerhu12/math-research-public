@@ -209,3 +209,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 15:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [叠加60角37径真场](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md#a-second-cartesian-spline-partition-with-all-285-rows-free)。49309784864/J151723888000，285×6277新系数与原表相加，独网75.181153、焦.999413331。
 
 - 2026-12-14 15:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [全格实算4651200签](notes/R940-eight-signed-physical-matrices-and-a-free-metric-in-the-quartic-control-update.md#full-4651200-sign-check-at-the-285-cardinal-positions)。49321515650/J151765814349，双谱超限均方根.83977→.14031，但真选步拒绝全部正步，1/8步独网82.20578。
+
+- 2026-12-14 15:35:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。定靶30至32半步五结与7内时/段，五采独峰75.279、七采74.287，全33钟各网采样焦正。角向投影工流接共享材料两分量，含九采训练、十采独测与归一材弦。

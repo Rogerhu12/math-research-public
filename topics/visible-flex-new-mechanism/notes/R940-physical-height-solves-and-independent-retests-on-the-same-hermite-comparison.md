@@ -212,3 +212,27 @@ Combine $8\times1200$, $7\times1200$, $5\times720$, $6\times1680$ and $4\times96
 | gauges.npz | 0314877ce1d722425e09942e5a8f66051bd3803621474aac8263c06690cc433b |
 | retest.npy | 787aaf1c5ba1ebb3d0ed63c2e6224f615ae2d46213ffb54a9b46a7958a26e6cc |
 | Tables | 7dfb5d45ba6dd9be60bb3fb63b0813113494b30e88462403716e0eaf74b615ff |
+
+## Five successive knots of the two critical links
+
+[Script](../scripts/r940_both_curvature_critical_links_on_one_fixed_hermite_metric_with_graph_and_material_continuation.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/19160c5e4f8b39e5e3676636908fc095f6b26767/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 19160c5e4f8b39e5e3676636908fc095f6b26767, [run 49316156574](https://github.com/Rogerhu12/math-research-public/actions/runs/49316156574), job 151746602457. Use the 24262-variable scheme starting with the clock 30 graph from archive 16765205966. Each of the next four half-steps starts from the immediately preceding accepted coefficients. The four calibration data are recomputed at the knots on the training grid and then kept fixed. For the intermediate clocks, interpolate actual physical positions affinely and the coefficients of the two inverse chart formulas affinely, with the polar exponential factors evaluated after interpolation. In this section the slope includes the diagonal recalibration and the interior area field, relative to the affine interpolant of the original calibrated positions. The table lists all five knots on both retest grids. Each grid also includes seven interior times on every half-step. The respective peaks on these 28 intermediate clocks are 75.02574 ppm at 30.4375 and 74.13063 ppm at 30.0625, both rounded up. The corresponding smallest sampled focal margins are above .0002454 and .0002564. The larger five-site knot price of 75.27872 ppm occurs at 30.5. These tests leave the spatial gaps seen in the previous experiment and all untested intermediate clocks open.
+
+| Clock | Angles | Radial sites | ppm | $v$ | $\phi$ | Focal margin | Movement | Slope |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 30 | 720 | 5 | 73.68885 | 0.2712600 | 0.6305002 | 0.0008165 | 0.00003045 | 0.00088711 |
+| 30.5 | 720 | 5 | 75.27871 | 0.4156000 | 0.4406956 | 0.0001930 | 0.00002586 | 0.00070786 |
+| 31 | 720 | 5 | 73.35718 | 0.4156000 | 0.4406956 | 0.0002317 | 0.00003811 | 0.00085849 |
+| 31.5 | 720 | 5 | 72.77719 | 0.4156000 | 0.4406956 | 0.0004617 | 0.00003173 | 0.00086802 |
+| 32 | 720 | 5 | 71.98168 | 0.3457364 | 0.7090400 | 0.0002906 | 0.00003632 | 0.00096897 |
+| 30 | 1200 | 7 | 74.28655 | 0.3757886 | 1.5446164 | 0.0008039 | 0.00003046 | 0.00088760 |
+| 30.5 | 1200 | 7 | 74.08896 | 0.0114429 | 0.4738569 | 0.0003535 | 0.00002587 | 0.00070864 |
+| 31 | 1200 | 7 | 73.82204 | 0.3757886 | 1.5446164 | 0.0002312 | 0.00003811 | 0.00085851 |
+| 31.5 | 1200 | 7 | 73.09964 | 0.4200000 | 1.1296644 | 0.0004559 | 0.00003173 | 0.00086809 |
+| 32 | 1200 | 7 | 72.80121 | 0.4200000 | 1.1296644 | 0.0002922 | 0.00003632 | 0.00096894 |
+
+| Object | SHA-256 |
+|---|---|
+| Archive 16772687400 | d02f52465e3264f905ddd94f235bfac402e7fef2cbc648b2a6f28f7c389f2a80 |
+| retained.npz | 2a341d0c46fb1d1678cb2aef96649cadd4d64b3c1ffd89e1dbc839a2f2623fd5 |
+| retested.npz | fb3de61394d65ce7d47846db5ac061649433a86e04d9865679d780224e8dc059 |
+| Tables | d1191fde5ef5f495e2ddf7d8f6bf1bf1d5d8774fb192b7bdb35d44833c01a852 |
