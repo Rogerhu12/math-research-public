@@ -14,8 +14,9 @@ jobs:
       max-parallel: 1
       matrix:
         include:
-          - {slice: 0, lo: 636, hi: 795}
-          - {slice: 0, lo: 795, hi: 954}
+          - {slice: 0, lo: 578, hi: 636}
+          - {slice: 0, lo: 318, hi: 448}
+          - {slice: 0, lo: 448, hi: 578}
     runs-on: ubuntu-latest
     timeout-minutes: 343
     env:
