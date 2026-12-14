@@ -378,3 +378,25 @@ Test widths .18, .27, .40 and .60 at half-link samples with 480 angular division
 Keep that numerical target and use a different grid with 720 angular divisions, six radial offsets and quarter-link samples. For each time take two scalar Newton updates using the area of the physical map and the derivative of its cross-product norm. The maximum observed relative area residual was below $4.45\cdot10^{-16}$ with $|\lambda|<.000018941$. Using both signs of the true second fundamental form on these samples, the minimum focal radius was .2988519945 at time 31. The observed initial maximum radius was 1.493200318 rounded up and the maximum over all samples was below 1.567209. The little-endian binary64 table of times, responses, corrections and results has SHA-256 d77ef8177c2f0cdec472c8c8fb353c0170929125ae0547b35d44f68db00e7cf8.
 
 The two grids gave unadjusted minima 23.0607172398 and 23.0607674112 and maxima 23.0611743982 and 23.0612280608. Agreement of the adjusted areas within one quadrature rule does not settle equality of the actual areas to one ppm. The true initial area should also be used as the target if the initial position must be preserved. A continuous all-time scalar solve, focal and global tube checks and an interior strain estimate are still needed.
+
+## Shear from cumulative physical latitude and conditional angle
+
+**Sampling diagnostic.** [Run 49270021510](https://github.com/Rogerhu12/math-research-public/actions/runs/49270021510), job 151585566456, [program](../scripts/r940_the_complete_equal_area_pullback_after_matching_mirror_arcs_and_calibrating_the_fourth_scalar.py) at 2c90a2773b1035c59999581774e2cdbb40831aee. Keep $d=.27$, replace each horizontal $b(s)$ in the preceding world field with the uniform average of $b((|s|-a)_+)$ for $.0499\le a\le .0501$, and leave the vertical factor unchanged. Integrating the rational function gives its explicit arctangent formula and two continuous derivatives. This modification is intended to protect the narrow curvature strip. Take the fourth target to be the midpoint of the extreme computed areas after the three physical scales, separately in each grid. Solve for each fourth amplitude by two Newton updates with the actual cross-product area.
+
+On a physical octant write $f=\sqrt{\det G}$ in material coordinates $v,\phi$, with $v=0$ on the waist and $v=1$ at the pole. Let $M(v)=\int f(v,\phi)\,d\phi$, $A=\int M$, and put
+$$
+ r^2=\int_v^1 M(u)\,du/A,\qquad
+ p=\int_0^\phi f(v,\theta)\,d\theta/M(v).
+$$
+The area measure is $2Ar\,dr\,dp$. Use actual first and second jets to obtain $p_v$, and compare the metrics in the covectors $dr,r\,dp$ to that of the true symmetric middle. These coordinates fix the mirror network setwise. They do not prescribe the tangential speeds on its open edges.
+
+Interpolate the three metric components at the common middle coordinates by local radial and angular Lagrange interpolation in $r,p$. Check the determinant defect and then normalize the numerical determinant to $(2A)^2$ to compare shear. All peak values are sampled and the normalization introduces an extra interpolation uncertainty. The angular integration uses closed rules per original panel and radial integration uses the specified offsets on each radial span.
+
+| Angular divisions, radial offsets, samples per link | Target | Largest $|\lambda|$ in micro-units | Minimum focal radius | Relative metric peak after determinant normalization in ppm | Largest absolute determinant defect in ppm |
+|---|---:|---:|---:|---:|---:|
+| 480, 5, 1 | 23.0609458190 | 10.9630 | .29910405 | 3277.55 | 124.246 |
+| 720, 6, 2 | 23.0609961070 | 10.9686 | .29885198 | 3274.41 | 13.478 |
+
+In both tests the measured metric peak occurred at time 27 and radial coordinate .0718 in the middle labels. The angle was 1.24355 and 1.24137 respectively. The mixed component in an orthonormal middle frame exceeded 2772 ppm in both. Comparisons with the middle in the second half follow by exchange. The maximum coordinate changes in the second test were below $4.0\cdot10^{-6}$ radially and $1.985\cdot10^{-5}$ in conditional angle after matching the radial coordinates. Small coordinate motion alone does not control shear.
+
+The full little-endian binary64 diagnostic table digests were e265f696c681888e227e5d4c691bf527b6c662a75aa7eb11a893f02f220a098d and 3101b5acec5122e90af089608eaa852e4ab978eb6a6aac37ac2e81d1bb9b7b59. This test uses the raw area registration. It does not apply the Hamiltonian mirror or interior corrections, establish a global smoothness certificate for that registration, or provide a lower bound independent of registration.
