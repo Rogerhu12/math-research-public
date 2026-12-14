@@ -67,3 +67,25 @@ $$
 These are direct endpoint estimates. No inheritance of the old $.000107$ endpoint window is needed.
 
 Consequently, if this family is embedded and $D_0\le2.986716$, there is a common time with $\delta_{\rm mat}>.300157 D_0$ and $\delta_{\rm E}>0$. Indeed on the last link the marked half-chord covers $[X_0-.0000005,X_0]$, and $.896484760639-.0000005>.300157(2.986716)$. Its increase lower bounds the marked displacement by the triangle inequality. The half-chords are critical values of the radial function by mirror symmetry. Avoid the measure-zero critical values of the initial radial function on this positive interval. The images have unique inversion center zero, so such a value excludes congruence as in the [original mark argument](./R940-a-normal-displacement-window-of-107-millionths-on-the-full-142-piece-motion.md).
+
+## Why the two-time and four-time tests must be distinguished
+
+**Proved by interval arithmetic at the same material point.** On the complete grid of 711 times $t=j/5$, $0\le j\le710$, every single-direction pair gives a necessary tolerance strictly below 77.26 ppm. Four directions on this grid give the strictly greater lower bound $77.38572275$ above. In particular the four-pose phenomenon occurs on this physical input even when every pair on the grid is allowed every material direction.
+
+The [pair verifier](../scripts/r940_refine_the_steep_material_cell_and_check_the_full_two_time_price_on_the_lifted_control.py) at 218a87a4cee5663b713166d84e36a9884f349194 checks all 505521 ordered grid pairs. For the two true Gram matrices $G_i,G_j$ it checks
+$$
+          (1+\sigma)G_i-(1-\sigma)G_j\succ0,\qquad
+          \sigma=77.26\cdot10^{-6} .
+$$
+The positive leading entry and determinant are tested using Arb. This is precisely the strict one-direction price inequality simultaneously for every direction.
+
+Between those times the maximum is larger. With the same convention for directions, time $97.15$ against time $3$ at $k=3764$ gives a one-direction lower bound exceeding $77.55963749$ ppm. With twentieth-link times the following crossing gives a still higher **lower bound on the complete family**, strictly over $77.63997766$ ppm.
+
+| Group | Link time | $k$ | Weight to within $10^{-12}$ |
+|---|---:|---:|---:|
+| Upper | 140 | 3026 | .013931355371 |
+| Upper | 97.15 | 3796 | .986068644629 |
+| Lower | 3 | 3730 | .686286221884 |
+| Lower | 9 | 3914 | .313713778116 |
+
+Use the same exact intersection definition of the weights as above. The upper weighted price lies between $.9664335013308466945$ and $.9664335013308466948$. The lower lies between $.9662834452302791919$ and $.9662834452302791922$. Apply the same price ratio. The full-interval pair test with threshold 77.3857 ppm did not pass, as is required by the larger single-direction value. The pair-versus-four strict separation asserted above is for the entire fifth-link grid. The calculation is [run 49249730829](https://github.com/Rogerhu12/math-research-public/actions/runs/49249730829), job 151516471535.
