@@ -358,3 +358,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 11:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [79 ppm峰位](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md)。真全链每段十分，77.25 ppm上3个采样都在v=.27245，77.480数峰低于原连续下界。续反射45姿及全域。
 
 - 2026-12-14 11:42:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。原法正交压力的四时与镜交换四时同训，真实法图和双材料逆标联动对称自由靶。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+
+- 2026-12-14 11:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 B。完整纺锤返回盘的全部纬线定长，角向张量逐点精确，可用空间倾角打破水平分层。补记全盘物理求解和C3转移三门。原生49277893921完成，实际三维焦比最高23.552，不能用二维管充抵。
