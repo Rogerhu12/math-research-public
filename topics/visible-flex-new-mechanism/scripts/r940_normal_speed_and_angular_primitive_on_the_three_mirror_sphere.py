@@ -9,7 +9,7 @@ from scipy.linalg import solve
 from math import pi
 start=time.monotonic()
 def log(tag,**kw):
- print(tag,json.dumps(kw,separators=(',',':')),flush=True)
+ print(sys.argv[1],tag,json.dumps(kw,separators=(',',':')),flush=True)
 def basis(n,m,t,q):
  # Trigonometric radial products and derivatives. Last slot is affine.
  nr=2*n*(m+1)+1
