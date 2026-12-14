@@ -5,6 +5,11 @@ Pure source text only. This is a publication/reconstruction utility, not a
 scientific admission gate. No generated module is imported or evaluated.
 Forward and inverse full-source bytes are checked before any output is written.
 """
+from pathlib import Path as _routine_path_v4
+import importlib.util as _routine_loader_v4
+_routine_spec_v4 = _routine_loader_v4.spec_from_file_location("_resume_20261126_material_formulas", _routine_path_v4(__file__).with_name("shared_actions_routines.py"))
+_routine_formulas_v4 = _routine_loader_v4.module_from_spec(_routine_spec_v4)
+_routine_spec_v4.loader.exec_module(_routine_formulas_v4)
 import argparse
 import hashlib
 import json
@@ -36,41 +41,7 @@ def transform(data,hunks,reverse=False):
     return '\n'.join(lines).encode('utf-8')
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--repo',type=Path,required=True)
-    p.add_argument('--output-dir',type=Path,required=True)
-    p.add_argument('--verify-existing',action='store_true')
-    args=p.parse_args()
-    repo=args.repo.resolve()
-    destination=args.output_dir.resolve()
-    if destination==repo or repo in destination.parents:
-        raise ValueError('Use a scratch destination, without editing repository sources or refs')
-    if not args.verify_existing:
-        destination.mkdir(parents=True,exist_ok=True)
-    for record in SHARED:
-        checked_bytes(repo/record['path'],record)
-    records=[]
-    for item in SPEC:
-        original=checked_bytes(repo/item['parent']['path'],item['parent'])
-        produced=transform(original,item['hunks'])
-        record=item['output']
-        if len(produced)!=record['bytes'] or digest(produced)!=record['sha256']:
-            raise ValueError('The complete reproduced source differs: '+record['name'])
-        if transform(produced,item['hunks'],reverse=True)!=original:
-            raise ValueError('Complete reverse reconstruction differs: '+record['name'])
-        output=destination/record['name']
-        if args.verify_existing or output.exists():
-            checked_bytes(output,record)
-        else:
-            output.write_bytes(produced)
-            checked_bytes(output,record)
-        records.append(dict(name=record['name'],bytes=record['bytes'],sha256=record['sha256'],
-            original_complete_source_sha256=item['parent']['sha256'],
-            forward_and_inverse_complete_source_bytes_checked=True))
-    print(json.dumps(dict(schema='complete-fixed-fejer-J1845-source-reproduction-v1',
-        source_sha256=digest(Path(__file__).read_bytes()),complete_sources=records,
-        generated_modules_imported=False,scientific_execution_performed=False,
-        repository_refs_modified=False),sort_keys=True,allow_nan=False))
+    return _routine_formulas_v4.derive_fixed_fejer_J1845_complete_upper_main(Path, SHARED, SPEC, __doc__, __file__, argparse, checked_bytes, digest, json, transform)
 
 if __name__=='__main__':
     main()

@@ -7,6 +7,11 @@ equation have separate own-point records. A complete physical sixjet lift is
 mandatory; working radial identity is never asserted. No F/J, root, integral
 or scientific array is recomputed by this pure reader.
 """
+from pathlib import Path as _routine_path_v4
+import importlib.util as _routine_loader_v4
+_routine_spec_v4 = _routine_loader_v4.spec_from_file_location("_resume_20261126_material_formulas", _routine_path_v4(__file__).with_name("shared_actions_routines.py"))
+_routine_formulas_v4 = _routine_loader_v4.module_from_spec(_routine_spec_v4)
+_routine_spec_v4.loader.exec_module(_routine_formulas_v4)
 import argparse
 import ast
 import hashlib
@@ -606,201 +611,12 @@ def bind_literal_input(topic, report, model, roles, profile):
 
 def supported_seed_binding(report, model, roles, frozen_input, profile):
     """Check one complete seed identity through report, normal layer, base and input."""
-    base = model['base_complete_model']
-    reference = base['complete_axisymmetric_reference_model']
-    seed = base.get('fixed_supported_unit_seed_model')
-    if not isinstance(seed, dict):
-        raise ValueError('Retain the complete fixed supported-smooth-triangle seed definition')
-    identity = canonical(seed)
-    if (base.get('schema') != 'complete-fixed-fejer-paired-halfwave-so3-meridian-with-core-lift-v1'
-            or seed.get('schema') != 'complete-fixed-fejer-paired-halfwave-meridian-seed-reference-v1'
-            or seed.get('source_sha256') != roles['seed_reference']
-            or seed.get('original_reference_source_sha256') != roles['reference']
-            or seed.get('mean_kernel_source_sha256') != roles['seed_mean']
-            or seed.get('complete_axisymmetric_reference_model') != reference
-            or seed.get('initial_reference_model_identity_sha256') != canonical(reference)
-            or seed.get('initial_reference_bundle_sha256') != report['bundle_sha256']
-            or seed.get('fixed_scalar_metric_identity_sha256') != profile
-            or seed.get('fixed_scalar_profile_definition') != reference['fixed_scalar_profile_definition']
-            or seed.get('fixed_chart_core_sha256') != base['fixed_chart_core_sha256']
-            or base.get('reference_meridian_kernel_sha256') != roles['seed_reference']
-            or base.get('original_axisymmetric_reference_source_sha256') != roles['reference']
-            or base.get('fixed_supported_unit_seed_source_sha256') != roles['seed_reference']
-            or base.get('fixed_supported_unit_seed_mean_kernel_sha256') != roles['seed_mean']
-            or base.get('fixed_supported_unit_seed_identity_sha256') != identity
-            or base.get('fixed_supported_unit_seed_working_definition') != seed['working_definition']
-            or model.get('fixed_supported_unit_seed_identity_sha256') != identity
-            or model.get('fixed_supported_unit_seed_model') != seed
-            or report.get('supported_unit_seed_identity_sha256') != identity
-            or report.get('supported_unit_seed_definition') != seed
-            or frozen_input['definition'].get('fixed_supported_unit_seed_identity_sha256') != identity
-            or frozen_input['definition'].get('fixed_supported_unit_seed_model') != seed):
-        raise ValueError('The complete fixed supported seed, actual reference or fixed scalar target differs')
-    for container, names in (
-            (seed, ('seed_is_frozen_from_original_initial_point',
-                    'outer_current_core_height_and_all_rotation_variables_retained')),
-            (base, ('fixed_reference_not_recomputed_from_current_omega',
-                    'all_original_outer_free_variables_and_norm_layout_unchanged')),
-            (model, ('fixed_supported_unit_reference_not_rebuilt_from_current_outer_point',
-                     'supported_seed_mean_inverse_not_inherited_as_normal_control_inverse')),
-            (report, ('supported_unit_seed_is_frozen_from_original_core_and_height',
-                      'supported_unit_seed_does_not_replace_current_outer_omega',
-                      'supported_unit_mean_Jacobian_is_not_a_normal_control_inverse_certificate',
-                      'original_complete_reference_and_fixed_scalar_retained'))):
-        for name in names:
-            if container.get(name) is not True:
-                raise ValueError('The new fixed seed cannot remove or relabel the complete outer field: '+name)
-    context = report.get('independent_reference_context')
-    binding = report.get('supported_unit_seed_binding')
-    if not isinstance(context, dict) or not isinstance(binding, dict):
-        raise ValueError('Retain both actual original-reference and supported-seed bindings')
-    if (context.get('schema') != reference['schema']
-            or context.get('source_sha256') != roles['reference']
-            or context.get('definition') != reference
-            or context.get('model_identity_sha256') != canonical(reference)
-            or context.get('fixed_scalar_metric_identity_sha256') != profile
-            or binding.get('schema') != seed['schema']
-            or binding.get('source_sha256') != roles['seed_reference']
-            or binding.get('reference_model_identity_sha256') != canonical(reference)
-            or binding.get('supported_unit_seed_model_identity_sha256') != identity
-            or binding.get('fixed_scalar_metric_identity_sha256') != profile
-            or binding.get('original_reference_source_sha256') != roles['reference']
-            or binding.get('mean_kernel_source_sha256') != roles['seed_mean']
-            or binding.get('complete_original_reference_input_records') != context.get('input_records')
-            or binding.get('original_optimized_q_field_used') is not False
-            or binding.get('seed_core_and_H_frozen_but_outer_free_variables_unchanged') is not True):
-        raise ValueError('Keep actual source and byte bindings distinct from a new physical seed definition')
-    records = context['input_records']
-    expected = dict(reference_bundle=report['bundle_sha256'],
-        carrier=report['observation_carrier_sha256'],
-        node_report=report['exact_tail_node_report_sha256'],
-        scalar_input=report['exact_tail_scalar_input_sha256'],
-        preparation_report=report['independent_preparation_report']['sha256'])
-    for role, digest in expected.items():
-        if records[role]['sha256'] != digest:
-            raise ValueError('A complete original input byte identity changed: '+role)
-        if role != 'preparation_report' and report['independent_reference_binding']['actual_input_records'][role]['sha256'] != digest:
-            raise ValueError('The actual prepared input and supported seed disagree: '+role)
-    if binding.get('reference_bundle') != records['reference_bundle']:
-        raise ValueError('The actual seed reference bundle record changed')
-    if report.get('direct_base_seed') is not None:
-        raise ValueError('This entry forbids relabeling a previous independent-base checkpoint as the supported reference')
-    return dict(definition=seed, identity_sha256=identity, binding=binding)
+    return _routine_formulas_v4.supported_seed_binding(canonical, report, model, roles, frozen_input, profile)
 
 
 def supported_seed_metadata(value, model, roles, supported):
     """Read actual frozen-reference work; do not promote it to current normal roots."""
-    base = value['base_complete_metadata']
-    seed = supported['definition']
-    identity = supported['identity_sha256']
-    actual = base.get('fixed_supported_unit_seed')
-    if (not isinstance(actual, dict)
-            or base.get('fixed_supported_unit_seed_identity_sha256') != identity
-            or base.get('axisymmetric_reference_binding') != supported['binding']
-            or base.get('seed_mean_Jacobian_not_a_certificate_for_current_closure_control_Jacobian') is not True
-            or actual.get('schema') != seed['schema']
-            or actual.get('source_sha256') != roles['seed_reference']
-            or actual.get('model') != seed
-            or actual.get('model_identity_sha256') != identity
-            or actual.get('binding') != supported['binding']
-            or actual.get('working_definition') != seed['working_definition']):
-        raise ValueError('The actual provider metadata belongs to another frozen supported seed')
-    for name in ('exact_seed_global_existence_hypotheses_certified',
-                 'seed_physical_field_or_normal_control_rank_inherited',
-                 'continuous_metric_geometry_or_full_phase_certificate'):
-        if actual.get(name) is not False:
-            raise ValueError('A working seed evaluation is not its accurate continuous certificate: '+name)
-    plan = actual.get('radial_plan')
-    if plan is not None:
-        if (plan.get('schema') != 'complete-paired-halfwave-seed-radial-plan-v1'
-                or plan.get('source_sha256') != roles['seed_reference']
-                or plan.get('paired_halfwave_definition') != seed['paired_halfwave_definition']
-                or plan.get('every_physical_halfwave_breakpoint_in_complete_partition') is not True
-                or plan.get('complete_physical_pair_piece_count') != 12
-                or plan.get('auxiliary_mean_rule_piece_count') != 12
-                or plan.get('physical_sine_cancellation_scope') != 'both equal complete central intervals together'
-                or plan.get('seed_model_identity_sha256') != identity
-                or plan.get('complete_domain') is not True
-                or plan.get('complete_infinite_scalar_tail_in_complement') is not True
-                or plan.get('no_scalar_tail_or_radial_piece_dropped') is not True
-                or plan.get('central_profile_integral_is_separate') is not True
-                or plan.get('numerical_integral_error_enclosed') is not False
-                or plan.get('scalar_errors_are_not_normalization_or_integration_errors') is not True):
-            raise ValueError('The actual seed radial plan must retain all pieces and its unpaid numerical fees')
-    batches = actual['mean_batch_records']
-    if not isinstance(batches, list):
-        raise ValueError('Keep every actual completed seed-mean batch record')
-    completed = []
-    for batch in batches:
-        metadata = batch['metadata']
-        angles = batch['literal_angle_hex']
-        if (batch.get('seed_model_identity_sha256') != identity
-                or batch.get('fixed_original_core_H_used') is not True
-                or batch.get('current_outer_free_point_not_used') is not True
-                or metadata.get('schema') != 'complete-supported-smooth-triangle-seed-working-newton-mean-and-angular-jets-v1'
-                or metadata.get('source_sha256') != roles['seed_mean']
-                or metadata.get('complete') is not True
-                or metadata.get('actual_successful_angle_count') != len(angles)):
-            raise ValueError('A completed seed batch must keep its actual angle count, original point and whole kernel source')
-        for word in angles:
-            if not isinstance(word, str):
-                raise ValueError('The fixed seed cache uses exact literal binary64 angle words')
-            angle = float.fromhex(word)
-            if not math.isfinite(angle) or angle.hex() != word:
-                raise ValueError('A recorded fixed-seed angle word is not canonical and finite')
-        for name in ('mean_root_complete','central_amplitude_root_complete',
-                     'all_three_mean_components_used','all_twelve_profile_pieces_used',
-                     'all_input_angles_retained','reference_angle_jets_only'):
-            if metadata.get(name) is not True:
-                raise ValueError('A partial mean or angular jet is not a complete seed batch: '+name)
-        for name in ('continuous_contraction_verified','exact_root_or_angle_jet_errors_enclosed',
-                     'quadrature_and_floating_errors_enclosed','geometry_certificate',
-                     'metric_certificate','current_free_parameter_J_claimed',
-                     'accurate_global_branch_association_verified'):
-            if metadata.get(name) is not False:
-                raise ValueError('Keep the actual seed-mean result within its numerical scope: '+name)
-        completed.extend(angles)
-    if len(completed) != len(set(completed)):
-        raise ValueError('A completed fixed-reference batch cannot repeat a previously recorded literal angle')
-    # The actual provider stores arrays and increments counters before writing
-    # its runner files and appending a complete batch record. A real interrupted
-    # cache write may therefore leave fewer complete records than cached values.
-    # Keep those actual scopes separate, including in an initial-failure report.
-    completed_cache = actual['completed_literal_angle_count']
-    completed_counter = actual['counts']['completed_mean_angles']
-    for number in (completed_cache, completed_counter):
-        if isinstance(number, bool) or not isinstance(number, int) or number < 0:
-            raise ValueError('Keep actual nonnegative integer seed cache/count readouts')
-    accounting_matches = completed_cache == completed_counter == len(completed)
-    failure = actual.get('last_failure')
-    if failure is not None and (failure.get('schema') != seed['schema']
-            or failure.get('source_sha256') != roles['seed_reference']
-            or failure.get('seed_model_identity_sha256') != identity
-            or failure.get('fixed_scalar_metric_identity_sha256') != model['fixed_scalar_metric_identity_sha256']
-            or failure.get('complete') is not False
-            or failure.get('continuous_certificate') is not False):
-        raise ValueError('The recorded seed failure belongs to another source, fixed input or scientific scope')
-    return dict(schema='actual-fixed-supported-smooth-triangle-reference-working-readout-v1',
-        source_sha256=roles['seed_reference'], mean_kernel_source_sha256=roles['seed_mean'],
-        fixed_supported_unit_seed_identity_sha256=identity,
-        actual_counts=actual['counts'],
-        completed_literal_angle_count=completed_cache, mean_successful_batch_count=len(batches),
-        complete_batch_recorded_angle_count=len(completed),
-        complete_batch_records_match_cached_angle_count=accounting_matches,
-        completed_batch_literal_angle_hex=completed,
-        complete_radial_plan_available=plan is not None, radial_plan=plan,
-        mean_batch_records=batches,
-        last_recorded_seed_failure=failure,
-        last_seed_failure_phase=None if failure is None else failure['failure_phase'],
-        last_seed_failure_reason=None if failure is None else failure['reason'],
-        maximum_original_scalar_carrier_errors=actual['maximum_original_scalar_carrier_errors'],
-        frozen_reference_cache_is_not_current_normal_root_availability=True,
-        seed_mean_inverse_is_not_normal_control_inverse_certificate=True,
-        fixed_seed_changed_the_original_scalar_target=False,
-        exact_seed_global_existence_hypotheses_certified=False,
-        seed_root_or_angle_jet_error_enclosed=False,
-        seed_quadrature_or_normalization_error_enclosed=False,
-        seed_continuous_metric_or_geometry_certified=False)
+    return _routine_formulas_v4.supported_seed_metadata(math, value, model, roles, supported)
 
 def endpoint_metadata(value, model, source_by_role, working_evaluation, supported, frame_binding):
     """Actual current/all-attempted scopes and the FULL selected finite-chain model."""

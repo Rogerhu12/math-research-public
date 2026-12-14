@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
 """Publish one R749 result plus its handoff marker, with real pull/rebase."""
+from pathlib import Path as _routine_path_v4
+import importlib.util as _routine_loader_v4
+_routine_spec_v4 = _routine_loader_v4.spec_from_file_location("_resume_20261126_material_formulas", _routine_path_v4(__file__).with_name("shared_actions_routines.py"))
+_routine_formulas_v4 = _routine_loader_v4.module_from_spec(_routine_spec_v4)
+_routine_spec_v4.loader.exec_module(_routine_formulas_v4)
 import argparse
 import json
 import os
@@ -16,30 +21,7 @@ MARK=b"<!--r749-publish-->"
 
 
 def checked_pull(note=None, report=None):
-    old=revision("HEAD")
-    p=git("pull","--rebase","origin","main",check=False)
-    base=revision("FETCH_HEAD")
-    if p.returncode:
-        conflicts={s.decode() for s in git("diff","--name-only","--diff-filter=U","-z").stdout.split(b"\0") if s}
-        if not note or not conflicts or not conflicts.issubset({HANDOFF,note}):
-            raise RuntimeError((p.stdout+p.stderr).decode(errors="replace"))
-    check_rules(old,base)
-    if p.returncode:
-        # Retain the whole remote H now. The publishing loop adds exactly our
-        # one marker after rebase, calculating capacity on this same base.
-        if HANDOFF in conflicts:
-            Path(HANDOFF).write_bytes(blob_at(base,HANDOFF))
-            git("add","--",HANDOFF)
-        if note in conflicts:
-            if optional_blob(base,note)!=report:
-                raise ValueError("different result already present at this run path")
-            Path(note).write_bytes(report)
-            git("add","--",note)
-        rc=git("diff","--cached","--quiet",check=False).returncode
-        if rc not in (0,1):
-            raise RuntimeError("cannot inspect rebase index")
-        git("rebase","--continue" if rc else "--skip")
-    return base
+    return _routine_formulas_v4.checked_pull(HANDOFF, Path, blob_at, check_rules, git, optional_blob, revision, note, report)
 
 
 def handoff(old, base, note):

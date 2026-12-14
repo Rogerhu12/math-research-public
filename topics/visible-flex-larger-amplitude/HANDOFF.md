@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 969f6b3d38a4042a1e67c77e05c5d57a0697301e
+Latest README comparison: c87b1b0bd08777b411728e40a1928691945763a8
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -24,6 +24,9 @@ Latest README comparison: 969f6b3d38a4042a1e67c77e05c5d57a0697301e
 - R4095的另一共同初面：R4155入口<.008605、整段三层两次真降至<3.972，单独计列。
 
 断联期间原生 pull 的三规则对比均无变化：11:28 ecf0efa2f6f2d49ab9eec7281e6c86d7529e43aa；12:25 bab9b2754397d8fec7fbf7a4f5c470e892f8ce54；13:24 3380cc0213631b042e2e9b37c973cc13cb0fb5e7。
+
+
+断联期间继续原生 pull 并核三规则无变化：14:02 41b8418db81b1a8cc98caf5604994edc927f05b0；14:40 e1dc91f25834eec1af337dd523053bb86ddc5678；15:21 a14a77d063759cc191c680f6c43995a73250cc7e；16:05 1a0f8770ef3ae64408256cda3fc93295c6253f81；16:46 290bcf0a3bf486ec96ed68551c8cc7b9d2e3ebee。
 
 ## 最近结论
 

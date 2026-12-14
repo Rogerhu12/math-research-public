@@ -5,6 +5,11 @@ Scientific arrays and complete logs stay in RUNNER_TEMP.  The executable source
 tree is a detached partial worktree, so publication pulls cannot change a live
 scientific module.  No token is written to a file or to a command argument.
 """
+from pathlib import Path as _routine_path_v4
+import importlib.util as _routine_loader_v4
+_routine_spec_v4 = _routine_loader_v4.spec_from_file_location("_resume_20261120_material_formulas", _routine_path_v4(__file__).with_name("shared_actions_routines.py"))
+_routine_formulas_v4 = _routine_loader_v4.module_from_spec(_routine_spec_v4)
+_routine_spec_v4.loader.exec_module(_routine_formulas_v4)
 import argparse
 import datetime
 import hashlib
@@ -162,92 +167,7 @@ class Publisher:
 
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--repo',type=Path,required=True)
-    p.add_argument('--work',type=Path,required=True)
-    p.add_argument('--request',type=Path,required=True)
-    args=p.parse_args()
-    if os.environ.get('GITHUB_ACTIONS')!='true' or os.environ.get('GITHUB_REPOSITORY')!='Rogerhu12/math-research-public':
-        raise RuntimeError('Scientific execution is restricted to the authorized public Actions repository')
-    began=time.monotonic()
-    repo=args.repo.resolve();work=args.work.resolve();work.mkdir(parents=True,exist_ok=True)
-    request=json.loads(args.request.read_text())
-    if work==repo or repo in work.parents:
-        raise ValueError('All reproducible computation outputs must stay outside the Git checkout')
-    source_commit=subprocess.check_output(['git','rev-parse','HEAD'],cwd=repo,text=True).strip()
-    subprocess.run(['git','switch','-C','main',source_commit],cwd=repo,check=True)
-    for key,value in [('gc.auto','0'),('gc.autoPackLimit','0'),('maintenance.auto','false'),
-                      ('user.name','visible-larger research Actions'),('user.email','actions@users.noreply.github.com')]:
-        subprocess.run(['git','config',key,value],cwd=repo,check=True)
-    publisher=Publisher(repo,source_commit,request,args.request)
-    publisher.sync()
-    source=work/'source'
-    subprocess.run(['git','worktree','add','--no-checkout','--detach',str(source),source_commit],cwd=repo,check=True)
-    subprocess.run(['git','sparse-checkout','set','--cone',TOPIC],cwd=source,check=True)
-    subprocess.run(['git','reset','--hard',source_commit],cwd=source,check=True)
-    subprocess.run(['git','fetch','--filter=blob:none','--depth=1','origin',HISTORICAL],cwd=repo,check=True)
-    followups=None
-    if request.get('followup_file'):
-        followup_path=source/TOPIC/'scripts/resume_20261120/public_actions_followups.py'
-        spec=importlib.util.spec_from_file_location('pinned_public_actions_followups',followup_path)
-        followups=importlib.util.module_from_spec(spec);sys.modules[spec.name]=followups
-        spec.loader.exec_module(followups)
-    for name,expected in request['rules_sha256'].items():
-        if name not in RULES or digest(source/name)!=expected:
-            raise RuntimeError('The pinned source rule bytes differ from the request actually read by the research agent')
-    recipe=source/request['recipe']
-    if source not in recipe.resolve().parents:
-        raise ValueError('Recipe must be in the pinned source repository')
-    runwork=work/'research';runwork.mkdir()
-    command=[sys.executable,'-u',str(recipe),'--repo',str(source),'--work',str(runwork),
-             '--stop-after',request['stop_after']]
-    environment={key:value for key,value in os.environ.items()
-                 if key not in ('GITHUB_TOKEN','GH_TOKEN','TASK_GITHUB_TOKEN')}
-    environment.update(OPENBLAS_NUM_THREADS='1',OMP_NUM_THREADS='1',MKL_NUM_THREADS='1',
-                       NUMEXPR_NUM_THREADS='1',PYTHONDONTWRITEBYTECODE='1',PYTHONUNBUFFERED='1')
-    status=dict(stage='recipe_start',state='running',completed=[])
-    publisher.publish(status)
-    log=work/'complete-research.log'
-    with log.open('w') as output:
-        child=subprocess.Popen(command,cwd=source,env=environment,stdout=output,
-                               stderr=subprocess.STDOUT,start_new_session=True)
-        try:
-            while True:
-                path=runwork/'status.json'
-                if path.exists():
-                    try:
-                        status=json.loads(path.read_text())
-                    except json.JSONDecodeError:
-                        pass
-                code=child.poll()
-                publisher.publish(status,code)
-                if code is not None:
-                    break
-                if time.monotonic()-publisher.last_pull>=3000:
-                    publisher.publish(status,force=True)
-                time.sleep(10)
-        except BaseException:
-            if child.poll() is None:
-                os.killpg(child.pid,signal.SIGINT)
-                try:
-                    child.wait(timeout=30)
-                except subprocess.TimeoutExpired:
-                    os.killpg(child.pid,signal.SIGTERM);child.wait(timeout=30)
-            raise
-    event('public_scientific_recipe_returned',exit_code=code,log_sha256=digest(log),
-          status_sha256=digest(runwork/'status.json') if (runwork/'status.json').exists() else None)
-    if code:
-        # Authentication variables were excluded from the scientific child.
-        print(''.join(log.read_text(errors='replace').splitlines(keepends=True)[-70:]),flush=True)
-        failed_log=status.get('failed',{}).get('log')
-        if failed_log and Path(failed_log).is_file():
-            content=Path(failed_log).read_text(errors='replace')
-            event('failed_scientific_log_excerpt',path=failed_log,sha256=digest(failed_log),
-                  complete=len(content.encode())<=64000)
-            print(content if len(content.encode())<=64000 else content[-32000:],flush=True)
-        raise SystemExit(code)
-    if followups is not None:
-        followups.run_followups(repo,work,runwork,publisher,status,request,began)
+    return _routine_formulas_v4.main(HISTORICAL, Path, Publisher, RULES, TOPIC, __doc__, argparse, digest, event, importlib, json, os, signal, subprocess, sys, time)
 
 
 if __name__=='__main__':

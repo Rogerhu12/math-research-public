@@ -7,6 +7,11 @@ equation have separate own-point records. A complete physical sixjet lift is
 mandatory; working radial identity is never asserted. No F/J, root, integral
 or scientific array is recomputed by this pure reader.
 """
+from pathlib import Path as _routine_path_v4
+import importlib.util as _routine_loader_v4
+_routine_spec_v4 = _routine_loader_v4.spec_from_file_location("_resume_20261126_material_formulas", _routine_path_v4(__file__).with_name("shared_actions_routines.py"))
+_routine_formulas_v4 = _routine_loader_v4.module_from_spec(_routine_spec_v4)
+_routine_spec_v4.loader.exec_module(_routine_formulas_v4)
 import argparse
 import ast
 import hashlib
@@ -686,86 +691,7 @@ def bind_literal_input(topic, report, model, roles, profile):
 
 def supported_seed_binding(report, model, roles, frozen_input, profile):
     """Check one complete seed identity through report, normal layer, base and input."""
-    base = model['base_complete_model']
-    reference = base['complete_axisymmetric_reference_model']
-    seed = base.get('fixed_supported_unit_seed_model')
-    if not isinstance(seed, dict):
-        raise ValueError('Retain the complete fixed supported-smooth-triangle seed definition')
-    identity = canonical(seed)
-    if (base.get('schema') != 'complete-fixed-fejer-r728-so3-meridian-with-core-lift-v1'
-            or seed.get('schema') != 'complete-fixed-fejer-R728-reversed-spherical-boundary-paired-halfwave-meridian-seed-reference-v1'
-            or seed.get('source_sha256') != roles['seed_reference']
-            or seed.get('original_reference_source_sha256') != roles['reference']
-            or seed.get('mean_kernel_source_sha256') != roles['seed_mean']
-            or seed.get('complete_axisymmetric_reference_model') != reference
-            or seed.get('initial_reference_model_identity_sha256') != canonical(reference)
-            or seed.get('initial_reference_bundle_sha256') != report['bundle_sha256']
-            or seed.get('fixed_scalar_metric_identity_sha256') != profile
-            or seed.get('fixed_scalar_profile_definition') != reference['fixed_scalar_profile_definition']
-            or seed.get('fixed_chart_core_sha256') != base['fixed_chart_core_sha256']
-            or base.get('reference_meridian_kernel_sha256') != roles['seed_reference']
-            or base.get('original_axisymmetric_reference_source_sha256') != roles['reference']
-            or base.get('fixed_supported_unit_seed_source_sha256') != roles['seed_reference']
-            or base.get('fixed_supported_unit_seed_mean_kernel_sha256') != roles['seed_mean']
-            or base.get('fixed_supported_unit_seed_identity_sha256') != identity
-            or base.get('fixed_supported_unit_seed_working_definition') != seed['working_definition']
-            or model.get('fixed_supported_unit_seed_identity_sha256') != identity
-            or model.get('fixed_supported_unit_seed_model') != seed
-            or report.get('supported_unit_seed_identity_sha256') != identity
-            or report.get('supported_unit_seed_definition') != seed
-            or frozen_input['definition'].get('fixed_supported_unit_seed_identity_sha256') != identity
-            or frozen_input['definition'].get('fixed_supported_unit_seed_model') != seed):
-        raise ValueError('The complete fixed supported seed, actual reference or fixed scalar target differs')
-    for container, names in (
-            (seed, ('seed_is_frozen_from_original_initial_point',
-                    'outer_current_core_height_and_all_rotation_variables_retained')),
-            (base, ('fixed_reference_not_recomputed_from_current_omega',
-                    'all_original_outer_free_variables_and_norm_layout_unchanged')),
-            (model, ('fixed_supported_unit_reference_not_rebuilt_from_current_outer_point',
-                     'supported_seed_mean_inverse_not_inherited_as_normal_control_inverse')),
-            (report, ('supported_unit_seed_is_frozen_from_original_core_and_height',
-                      'supported_unit_seed_does_not_replace_current_outer_omega',
-                      'supported_unit_mean_Jacobian_is_not_a_normal_control_inverse_certificate',
-                      'original_complete_reference_and_fixed_scalar_retained'))):
-        for name in names:
-            if container.get(name) is not True:
-                raise ValueError('The new fixed seed cannot remove or relabel the complete outer field: '+name)
-    context = report.get('independent_reference_context')
-    binding = report.get('supported_unit_seed_binding')
-    if not isinstance(context, dict) or not isinstance(binding, dict):
-        raise ValueError('Retain both actual original-reference and supported-seed bindings')
-    if (context.get('schema') != reference['schema']
-            or context.get('source_sha256') != roles['reference']
-            or context.get('definition') != reference
-            or context.get('model_identity_sha256') != canonical(reference)
-            or context.get('fixed_scalar_metric_identity_sha256') != profile
-            or binding.get('schema') != seed['schema']
-            or binding.get('source_sha256') != roles['seed_reference']
-            or binding.get('reference_model_identity_sha256') != canonical(reference)
-            or binding.get('supported_unit_seed_model_identity_sha256') != identity
-            or binding.get('fixed_scalar_metric_identity_sha256') != profile
-            or binding.get('original_reference_source_sha256') != roles['reference']
-            or binding.get('mean_kernel_source_sha256') != roles['seed_mean']
-            or binding.get('complete_original_reference_input_records') != context.get('input_records')
-            or binding.get('original_optimized_q_field_used') is not False
-            or binding.get('seed_core_and_H_frozen_but_outer_free_variables_unchanged') is not True):
-        raise ValueError('Keep actual source and byte bindings distinct from a new physical seed definition')
-    records = context['input_records']
-    expected = dict(reference_bundle=report['bundle_sha256'],
-        carrier=report['observation_carrier_sha256'],
-        node_report=report['exact_tail_node_report_sha256'],
-        scalar_input=report['exact_tail_scalar_input_sha256'],
-        preparation_report=report['independent_preparation_report']['sha256'])
-    for role, digest in expected.items():
-        if records[role]['sha256'] != digest:
-            raise ValueError('A complete original input byte identity changed: '+role)
-        if role != 'preparation_report' and report['independent_reference_binding']['actual_input_records'][role]['sha256'] != digest:
-            raise ValueError('The actual prepared input and supported seed disagree: '+role)
-    if binding.get('reference_bundle') != records['reference_bundle']:
-        raise ValueError('The actual seed reference bundle record changed')
-    if report.get('direct_base_seed') is not None:
-        raise ValueError('This entry forbids relabeling a previous independent-base checkpoint as the supported reference')
-    return dict(definition=seed, identity_sha256=identity, binding=binding)
+    return _routine_formulas_v4.read_fixed_fejer_r728_demanded_report_supported_seed_binding(canonical, report, model, roles, frozen_input, profile)
 
 
 def supported_seed_metadata(value, model, roles, supported):

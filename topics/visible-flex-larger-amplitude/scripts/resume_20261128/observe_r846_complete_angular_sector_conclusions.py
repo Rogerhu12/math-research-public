@@ -1,4 +1,9 @@
 """Publish the actual R846 full angular sectors, both cap poses and the complete physical sphere."""
+from pathlib import Path as _routine_path_v4
+import importlib.util as _routine_loader_v4
+_routine_spec_v4 = _routine_loader_v4.spec_from_file_location("_resume_20261128_material_formulas", _routine_path_v4(__file__).with_name("shared_actions_routines.py"))
+_routine_formulas_v4 = _routine_loader_v4.module_from_spec(_routine_spec_v4)
+_routine_spec_v4.loader.exec_module(_routine_formulas_v4)
 import argparse
 from functools import lru_cache
 import math
@@ -18,35 +23,7 @@ def checked_source_rules(*args,**kwargs):
 
 @lru_cache(maxsize=96)
 def worst_registered_pair(name,sha):
-    result = {}
-    for row in parent.phase_rows(Path(name)):
-        phase = row.get('phase')
-        data = row.get('readme_reach',{})
-        for kind in ('outer_to_inner','inner_to_outer','outer_to_surface','inner_to_surface'):
-            item = data.get(kind,{})
-            value, labels = item.get('max_intrusion'),item.get('worst_labels')
-            if not isinstance(value,(int,float)) or not math.isfinite(value):
-                continue
-            if kind not in result or value>result[kind]['max_intrusion']:
-                rec = {'max_intrusion':value,'phase':phase,'radius':data.get('radius'),
-                       'point_count_at_this_phase':data.get('point_count'),
-                       'strict_overlap_count_at_this_phase':item.get('strict_overlaps_above_1e-11')}
-                if isinstance(labels,list) and len(labels)==2 and all(isinstance(x,list) and len(x)==3 for x in labels):
-                    rec['two_physical_material_labels'] = labels
-                result[kind] = rec
-        arc = data.get('intrinsic_chord_arc',{})
-        delta = arc.get('max_deficit')
-        if isinstance(delta,(int,float)) and math.isfinite(delta):
-            known = result.get('intrinsic_chord_arc')
-            if known is None or delta>known['max_deficit']:
-                record = {'max_deficit':delta,'phase':phase,'radius':data.get('radius'),
-                          'point_count_at_this_phase':data.get('point_count'),
-                          'ordered_violations_at_this_phase':arc.get('ordered_violations_above_1e-11')}
-                labels = arc.get('worst_labels')
-                if isinstance(labels,list) and len(labels)==2 and all(isinstance(x,list) and len(x)==3 for x in labels):
-                    record['two_physical_material_labels'] = labels
-                result['intrinsic_chord_arc'] = record
-    return result
+    return _routine_formulas_v4.worst_registered_pair(Path, math, parent, name, sha)
 
 
 @lru_cache(maxsize=16)

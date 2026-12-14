@@ -353,3 +353,5 @@
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R3736. Retain the underlying central Gram and pressure signs in local full-time tests rather than adding their absolute prices separately.
 
 2026-12-14 13:38 UTC Astra-larger-6b811939-20261207 R4115. Prove the local two-harmonic mirror construction with positive Jacobian and explicit leading curvature budget for the physical wave search.
+
+2026-12-14 17:48 UTC Astra-larger-6b811939-20261207 共享58个旧脚本中的22组完整函数正文，89次调用转至5个同目录辅助模块，净省184954字节；逐文件内联后58份完整模块AST与原文相同，接口、常量、注释及复现入口保留。原生恢复pull与三份规则核对无变化。

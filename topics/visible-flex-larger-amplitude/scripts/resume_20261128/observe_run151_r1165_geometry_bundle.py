@@ -1,4 +1,9 @@
 """Observe one full R1165 geometry-restoration family with frozen inputs and its original complete budget."""
+from pathlib import Path as _routine_path_v4
+import importlib.util as _routine_loader_v4
+_routine_spec_v4 = _routine_loader_v4.spec_from_file_location("_resume_20261128_material_formulas", _routine_path_v4(__file__).with_name("shared_actions_routines.py"))
+_routine_formulas_v4 = _routine_loader_v4.module_from_spec(_routine_spec_v4)
+_routine_spec_v4.loader.exec_module(_routine_formulas_v4)
 import argparse
 from contextlib import suppress
 import json
@@ -76,39 +81,7 @@ def documents(value,note):
 
 def durable(records):
     """Represent repeated complete records with typed presence-aware rows when smaller."""
-    # The terminal Actions receipt is emitted from the complete records. In Git
-    # the per-phase files and stage returns have independent original hashes.
-    # If the added finite witnesses dominate a note, retain their measured
-    # extrema and identities here alongside that original receipt.
-    dump=lambda v:json.dumps(v,separators=(",",":"),ensure_ascii=False,allow_nan=False)
-    if len(dump(records).encode())>76000:
-        import copy,hashlib
-        result=copy.deepcopy(records)
-        for key in ('stage','frozen','refit'):
-            for item in result.get(key,[]):
-                for m in (item.get('record',{}).get('measurements') or {}).values():
-                    evidence=m.get('last_physical_witness')
-                    if evidence:
-                        m['last_physical_witness']=dict(
-                            current_probe_identities=evidence['current_probe_identities'],
-                            complete_witness_sha256=hashlib.sha256(dump(evidence).encode()).hexdigest(),
-                            original_field='actual_extreme_addresses at the last measured phase')
-        terminal=result.get('terminal') or {}
-        schedule=terminal.get('current_probe_nodes_sha256_by_phase',{})
-        for mode,rows in list(schedule.items()):
-            selected={a['phase'] for a in terminal.get('measured_terminal_evidence',{}).get(mode,[])}
-            schedule[mode]=dict(phase_count=len(rows),sha256=hashlib.sha256(dump(rows).encode()).hexdigest(),
-                selected_actual_rows=[r for r in rows if r[0] in selected],
-                complete_rows='original single terminal receipt and signed phase detail identities')
-    else:result=dict(records)
-    for key in ("stage","frozen","refit"):
-        rows=result.get(key)
-        if not isinstance(rows,list) or len(rows)<2:continue
-        tab=table({str(i):row for i,row in enumerate(rows)})
-        if len(dump(tab))<len(dump(rows)):
-            result.pop(key)
-            result.setdefault("typed_complete_row_tables",{})[key]=tab
-    return result
+    return _routine_formulas_v4.durable(json, table, records)
 
 
 def supervise_family(request_path, setup_conclusion, family):
