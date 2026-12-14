@@ -91,3 +91,28 @@ where $a$ is the common physical position scale. Indeed the first and second der
 For each affine or cubic link of degree $n$ form the Bernstein controls $P_i,M_i$ of degree $2n$ by convolution with weights $\binom{n}{h}\binom{n}{i-h}/\binom{2n}{i}$. For each angular argument, the inequalities $M_i>0$ and $P_i/(aM_i^{3/2})>b\ge0$ for all $i$ imply $P/(aM^{3/2})>b$ on the whole link by convexity of the $3/2$ power. No negative bound on the continuous quotient is deduced this way. For the negative witness use $i=0$ specifically, a true endpoint.
 
 The computation uses eight closed angular subcells per panel. For both inputs the minimum of the lower bounds at the middle exceeds $.013644284001$ and the maximum of the moduli of the Gaussian curvature enclosures is below $.620073437$. Of the 240 panels, 61 do not pass the full temporal control test for $b=0$, and 102 do not pass it for $b=.299|K_*|$. The smallest upper endpoint over the actual initial controls of individual links is below $-.6823469838$ on panel 11. Classification of a failed control test alone would not suffice to assert a negative rate.
+
+## The whole repaired waist has strictly negative Gaussian curvature
+
+**Proved by interval arithmetic.** In the notation of the preceding computation let $l_*$ denote the transverse principal curvature against the same left normal. The following bounds hold over the whole closed waist of the repaired middle.
+$$
+\begin{aligned}
+ .0136776469 &< k_* <3.28398742,\\
+ -3.04666282 &< l_* <-.00081792295,\\
+ -.61996472 &< K_* <-.00048594487.
+\end{aligned}
+$$
+At each axis label the values are enclosed by
+$$
+ .03366104956< k_* <.03366104957,\qquad
+ -.10255101855 < K_* <-.10255101854 .
+$$
+Continuity gives an open annular neighborhood with negative Gaussian curvature. This neighborhood concerns the **reference**.
+
+For every $C^2$ exact isometry of this metric respecting the waist reflection, the signed waist rate never vanishes. The reflected eigendirections of the differential are principal at each fixed point, so their curvature product is $K_*$. The simple closed planar waist has a fixed turning number. With the orientation set by this reference and continued along the clock, that number is $+1$. Indeed a continuous family of embedded parametrized plane curves preserves its winding about an interior point locally in time. Thus the rate is positive at every label of every such exact motion. If the reach is at least $R$, then
+$$
+                  R|K_*|\le k_t\le 1/R .
+$$
+The argument only needs continuity in position along the clock, and no continuous choice of second derivatives in time. The negative witness above rules out leaving those physical positions unchanged in such an exact motion. The displayed numerical Gaussian-curvature interval does **not** give the strong negative-curvature threshold in (2) for a sequence of approximate motions at $R=.299$.
+
+Use the [signed curvature code](https://github.com/Rogerhu12/math-research-public/blob/dd48ba7b43a76c2cac573e30c3cad99fe6242953/topics/visible-flex-new-mechanism/scripts/r940_the_signed_transverse_curvature_and_both_axis_angles_of_the_same_physical_middle.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/dd48ba7b43a76c2cac573e30c3cad99fe6242953/.github/workflows/angular-projection-at-seventeen-spheres.yml) at dd48ba7b43a76c2cac573e30c3cad99fe6242953, [run 49396599799, job 152034775413](https://github.com/Rogerhu12/math-research-public/actions/runs/49396599799/job/152034775413). The calculation divides each of the 240 panels into 256 closed equal subintervals and evaluates the two preceding formulas and their product separately on each. The resulting intervals avoid zero in all three tests. Archive 16812266716 has SHA-256 708d5a1517e6d47d33e83a86fbeefba94dc776265228bb77405964168227eb6e. The wear.json SHA-256 is 354a6d1f8a33085b087ca6a36312ce798fd44804496e76f134ba9b0f14702832.

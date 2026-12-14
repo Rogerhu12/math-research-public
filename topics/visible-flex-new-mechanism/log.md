@@ -108,3 +108,5 @@
 
 - 2026-12-14 21:29:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 固定修正后真实中姿H1，20步样条场以双五次角点二喷整数化，由真位置重检全部时空格、几何与初标。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
 - 2026-12-14 21:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_a_static_solve_on_the_complete_caps_preserving_the_positive_arc_and_its_true_transverse_derivative.py)。补齐横向二导的三次插值导入，恢复六个全盘实位求解。
+
+- 2026-12-14 21:30:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 真实修复中姿全腰 240×256 闭格有向复核，k>.0136776469、横率<−.00081792295，−.61996472<K<−.00048594487。严格保镜的精确续接全程须正转，未将其套入低正则极限。
