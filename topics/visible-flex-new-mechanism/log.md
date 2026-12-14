@@ -341,3 +341,5 @@
 - 2026-12-14 13:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [285实姿自选峰值](scripts/r940_a_variable_common_peak_inside_the_285_control_motion_with_separate_geometry_limits.py)。加入共同上限的精确近端步，只对谱误差浮动，管径和位移各守原天花板。
 
 - 2026-12-14 13:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [285内部四次实修](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md)。49292111228 17记录50对75.8、7189几何叶；臂外待同一285母表全部扇区。
+
+- 2026-12-14 13:10:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。用原40实物与七处实改之全峰格逐段区间检验法向二型非特征向，接任意一变局部提升。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
