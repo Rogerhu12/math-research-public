@@ -245,3 +245,5 @@
 - 2026-12-14 19:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_control_all_slacks_of_the_fixed_quarter_clock_center_before_recomputing_the_integer_shapes.py)。原40步试值在少数足未达到真正570中心，改为逐次所有正余相对特征值约束，以梯度给减量上界代理。口径不变，复算72结。
 - 2026-12-14 19:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [三足全时]( results/R940-disjoint-actual-quartic-controls-and-one-spectral-comparison-over-the-entire-motion.md#enclosures-on-the-same-physical-motion-at-three-labels)。固定570靶的三处真峰74.95313、74.96128、74.94388 ppm；Arb牛顿减量上界各<1.645e−9。继续查径结点两侧曲率及全域真实修正。
 - 2026-12-14 19:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [十一处改动的任靶下界与第十二处实际修正](results/R940-disjoint-actual-quartic-controls-and-one-spectral-comparison-over-the-entire-motion.md#two-actual-times-nearly-attain-the-bound-before-a-twelfth-change)。原任靶>74.74843790108；实改后同两时73.79594、40对全时<74.25，整球<74.75不变。续同靶全域实际拟合。
+
+- 2026-12-14 19:29:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 同一Hermite靶保留前两层真场，新开1440径720角第三层，192至313个纬向细分重访双时峰。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
