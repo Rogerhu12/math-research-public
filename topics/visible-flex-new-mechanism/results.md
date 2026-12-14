@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [定靶物理高度和材料配准的精确平方](results/R940-an-exact-height-and-registration-square-at-a-fixed-metric-on-the-physical-142-link-motion.md)。真四十区间两心在1 ppm两号的系数均大于.309²，逐点只需圆盘二次极值，未解全局高度。
 - [整帽应力的有限矩阵反算](results/R940-a-finite-matrix-gives-a-certified-full-spectrum-stress-inverse-on-the-physical-cap.md)。任一正定角张量均有可验证常数控制全谱，整时可另计圆盘余量。
 - [十六区实位置整球全时75.8 ppm](results/R940-sixteen-disjoint-physical-fields-on-the-entire-thick-motion.md)。管≥.298749、材>.30018D且像正，75.75余两对。
 - [真实三应变拟合的有限位移步](results/R940-a-physical-displacement-fitted-to-all-three-strains-on-the-high-rectangle.md)。五项二次喷共45变量，步长.002改三姿，旧标>76.3652913→全时<76.3 ppm，双管及两标俱保。 另95..97双侧12个实位置记录，54格<76.1。

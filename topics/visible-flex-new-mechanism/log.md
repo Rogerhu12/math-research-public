@@ -464,3 +464,5 @@
 
 - 2026-12-14 14:02:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。固定既有Hermite张量、五姿校准、实图与逆标，角网加倍并回访各轮新峰，复核三独网。
 - 2026-12-14 14:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 B 独核[十六区75.8 ppm全物](results/R940-sixteen-disjoint-physical-fields-on-the-entire-thick-motion.md)：原始三区45外格均在679对改动格内、11,561对外格，55/97/110三组读取旧种子一次，只有(59,74)、(59,77)付75.8档。103三格两五次喷、120换侧逐次角奇偶、原生两组产物及端位移对过。整盘非线性应力实测及盲时价见[试算](./notes/R940-whole-disk-prices-on-the-actual-spindle-and-on-its-squared-radius.md)。
+
+- 2026-12-14 14:07:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [定靶物理高度和材料配准的精确平方](results/R940-an-exact-height-and-registration-square-at-a-fixed-metric-on-the-physical-142-link-motion.md)。真四十区间两心在1 ppm两号的系数均大于.309²，逐点只需圆盘二次极值，未解全局高度。 续全域位置和曲率。
