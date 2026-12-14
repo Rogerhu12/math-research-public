@@ -169,3 +169,5 @@
 
 2026-12-14：同570均值g的全方向曲率锥17次真更改至85.3530 ppm；独立1122×801网88.0593 ppm且焦.99995653略超门。六喷精确分离核验、哈希和继续接口见[固定真实均值首姿](notes/R940-fixed-physical-mean-metrics-and-the-actual-macro-initial-sphere.md)。
 - 2026-12-14 21:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_freeze_the_symmetric_joint_solution_and_refine_all_six_positive_turn_position_fields.py)。真六姿与中姿联解后固定第七实姿，保正腰一喷，六次独立整帽改形与1440×10复网。
+
+2026-12-14：从570真六喷的高维诱导Gauss方程直接核查同一固定均值g的内禀K，逐姿用R³法向式核对，已启动实际采样；未作浮点排除。
