@@ -4,8 +4,8 @@
  "radial_intervals": 112,
  "pole_intervals": 41,
  "pole_terms": 10,
- "harmonics": 48,
- "angles": 161,
+ "harmonics": 28,
+ "angles": 81,
  "offsets": [
   0,
   0.173,
@@ -20,22 +20,23 @@
   0.713,
   0.933
  ],
- "check_angles": 225,
+ "check_angles": 193,
  "check_pole": 101,
  "amplitudes": [
   0.04,
   0.041,
   0.042,
-  0.043,
-  0.045,
-  0.048,
-  0.052,
+  0.044,
+  0.047,
+  0.05,
+  0.055,
   0.06,
-  0.08,
-  0.11,
-  0.15,
-  0.2,
-  0.26,
+  0.075,
+  0.095,
+  0.12,
+  0.16,
+  0.21,
+  0.27,
   0.34
  ],
  "iterations": 28,
@@ -48,12 +49,12 @@
  "regularization": [
   0
  ],
- "recovery_angles": 161,
+ "recovery_angles": 129,
  "recovery_pole": 51,
  "recovery_radial": 501,
- "ode_rtol": 2e-12,
- "ode_atol": 2e-14,
- "purpose": "Resume the completed .039 actual sub-ppm closed sphere at .040, preserving all global and local angular fields. The actual waist C2 correction has grown, so report it with each physical metric and curvature measurement. No fixed-g refinement is claimed.",
+ "ode_rtol": 1e-11,
+ "ode_atol": 1e-13,
+ "purpose": "Optimize the exact-cofactor Gauss physical shape itself using both Codazzi equations after the complete algebra, Jacobian and actual-position gates passed. Keep all nine metric profiles, polar parameter, and all raw shape components; curvature and true-position checks use the calibrated field throughout. No single-component positive-curvature chart or fixed-g claim is imposed.",
  "ramp_knots": 17,
  "canonical_fit": true,
  "mean_profile_gauge": false,
@@ -168,30 +169,23 @@
   0.962,
   0.965
  ],
- "partial_metric": {
-  "parameters": [
-   null,
-   0,
-   0
-  ],
-  "h2": 0
- },
- "rational_gauss": true,
  "restore": {
   "input": "inputs/gc-state-00.npz",
-  "sha": "5eb703fac416bb04137e6a08dc7016cbc58bd348becdd4a057999eaccf87101e"
+  "sha": "262f5ca5b8449ac5f648ba8b64536ee1b3aac27687397618f7283c25e2d246d0"
  },
  "normal_solver": "cholmod",
- "dynamic_axis_base": true,
- "local_angular": {
-  "radial_range": [
-   0.58,
-   1.06
-  ],
-  "radial_spans": 32,
-  "angular_spans": 64
- },
+ "dynamic_free_axis": true,
  "normal_rebuild_every": 6,
  "max_seconds": 2400,
- "expect_linear_kernel": true
+ "expect_linear_kernel": true,
+ "fundamental_mode": 2,
+ "extra_metric_degrees": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "cofactor_gauss": true
 }
