@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：d8d8fe74b22fe1d357a51c03bc88903163f9e65f
+最近读过的提交：ab704c30051ab34ecd69e6ed4bf2df7ce5f1b8b0
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -47,3 +47,8 @@ R3776、3780 已证明固定定标一动机必须容纳两个原有理点方向�
 
 数学计算只用公开仓库 Actions。终端已恢复；保持部分克隆、每次推送前实际 pull 并检查两个 README，仅保留上方最近读过提交。
 
+## 新增数学结论
+
+### R3494：One integral closed cycle on the genus-one modular curve for the rank-two twist at 41 and the two distinct Hecke intersection degrees
+
+属一模曲线上的一条保留路径的整闭圈精确承载秩二扭 E41 的原二阶符号；同一真 Hecke 图的两种交数及其 theta 交换子分别算出。[完整证明](results/R3494-one-integral-closed-cycle-on-the-genus-one-modular-curve-for-the-rank-two-twist-at-41-and-the-two-distinct-hecke-intersection-degrees.md)。
