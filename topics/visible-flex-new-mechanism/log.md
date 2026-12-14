@@ -115,3 +115,4 @@
 - 2026-12-14 21:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [整钟正腰](results/R940-a-common-positive-turn-and-the-actual-transverse-speed-in-the-eleven-change-position-fields.md)。C11作导引，285×960整率真介(.004999,3.339596)，平面管≥.2994、轴增>.8964553，横向取旧71真速则腰整张量相同；.14接入整盘仍采样293.175ppm。
 
 - 2026-12-14 21:31:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 按H1实际整腰的弧长和负K积分计算19个指定半径的极限角包络，检查全时正腰是否有宏幅余量。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
+- 2026-12-14 21:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md#coupled-time-controls-with-full-clock-backtracking)。固定H不变、17×7222真实时位联动，整钟回溯工作峰89.689→82.990、复网91.169→87.670ppm，焦1.000464仍越门。
