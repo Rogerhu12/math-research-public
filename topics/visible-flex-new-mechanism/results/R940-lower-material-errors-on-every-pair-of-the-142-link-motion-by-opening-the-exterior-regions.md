@@ -524,3 +524,16 @@ $$
                        <149.512\cdot10^{-6}.
 $$
 The smooth comparison yielding 74.75 ppm is chosen independently of this last induced metric.
+
+## Evaluating the first position in the physical chart
+
+For reuse in numerical solves, the [coefficient reader](https://github.com/Rogerhu12/math-research-public/blob/084c7dcdc69ee460a84720de4d7f54125b2d0ec1/topics/visible-flex-new-mechanism/scripts/r940_the_initial_physical_displacement_and_both_angular_halves_after_all_74_75_ppm_updates.py) at 084c7dcdc69ee460a84720de4d7f54125b2d0ec1 restores the additional first-position field relative to the forty-interval motion **including** lifted-pressure.npz and the earlier compact and successive terms. Use its [workflow](https://github.com/Rogerhu12/math-research-public/blob/084c7dcdc69ee460a84720de4d7f54125b2d0ec1/.github/workflows/angular-projection-at-seventeen-spheres.yml), [run 49391124272, job 152015321771](https://github.com/Rogerhu12/math-research-public/actions/runs/49391124272/job/152015321771). Archive 16809571508 has SHA-256 44fe7ba7c4628156ede99de1ebd2f7d57de3f5da2ef03b5ae67e63f446e6a95e. The initial-extra.npz SHA-256 is 010f8716d8e63694a14cad2042855ec50c8aded259cdf73b7b29f93761cc9ccf. The array of coefficients, in little-endian row-major binary64, has SHA-256 dd674966213db8c80232b7341217218a45457d3a7eec6bd1469e70dde99d8687.
+
+All later additions depend linearly on their individual vertex fields. Select time index zero in the sparse records and dense fields, replace the underlying position by zero, and apply the same physical additions on their actual cells. This is exactly the additional position before rounding. The reader keeps the two angular halves separately. There are 3031 nonzero cells. For $v_k\le v\le v_{k+1}$ and $j\le480\phi/\pi\le j+1$, write $r=(v-v_k)/(v_{k+1}-v_k)$ and $u=960\phi/\pi-2j-1$. The correction in physical world coordinates is
+$$
+           \sum_{i=0}^5 \binom5i r^i(1-r)^{5-i}
+                 \sum_{b=0}^8 \mathrm{coeff}[j,k,:,i,b]\,u^b .
+$$
+The six rows returned by evaluate are its value and derivatives in order $v,\phi,vv,v\phi,\phi\phi$. Optional $L,M$ divide the corresponding first derivatives and divide the second derivatives by $L^2,LM,M^2$. The default returns the literal derivatives. The remaining axes are the three coordinates followed by the broadcast shape of the inputs. These are derivatives of the piecewise polynomials. Sampling was used only for a diagnostic. The first and last radial spans have exactly zero correction, so the two marked half-chords and the true pole treatment remain those of the [forty-interval input](./R940-a-four-direction-test-and-the-true-endpoint-budget-on-the-40-span-closed-motion.md). In particular $1.3352075316787336<X_0<1.3352075316787337$ and $.4387227710397193<Y_0<.4387227710397194$.
+
+The numerical archive converts coefficient interval midpoints to binary64. The certified tube and spectrum above refer to the unrounded definitions and their interval enclosures.
