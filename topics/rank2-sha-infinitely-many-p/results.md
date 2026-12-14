@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4139（A nonzero extrapolation of the entire marked inert Fermat weight spectrum has opposite valuations in the same cyclotomic field）**。同一高权AI(d^p)的全部p个真负权角组成p−1次整多项式Aν，degree-j系数在选定处被p^j整除；完整Hermitian比较的p节点使全部误差系数均在p^{p−1}。故原外推值v_pAν(0)≥(p−1)/2；在共同≫X/(logX loglogX)惰素集合上，另一个固定K(i)的标记处精确v=1，因而本值非零。坏阶≥4另迫导数估值≥ceil(((p−1)/2+2)/2)。真全分母仅exp(O(p))，但复界保留p^{(p−1)/2}乘本原高张量范数；字段K(i,μ_{p+1})真实随p增长并不能统一降到固定域，故尚不能用该单处大整除推出矛盾。[完整证明](results/R4139-a-nonzero-extrapolation-of-the-entire-marked-inert-fermat-weight-spectrum-has-opposite-valuations-in-the-same-cyclotomic-field.md)。
+
 - **R4336（The actual mixed torsors are totally isotropic on the full square while their directional first differences read the pure height pencil）**。真实二维仿射torsor在完整p^n平方域的CT两两为零；证明对N²整table同时处理两个坐标的0、1、2次幂和以及除N后的equivariance carry，连同原普通局部homotopies。任非例外混合方向的真一阶差读(x²A+y²B₂)/(2N)，其reduced循环不变群长ns+O(1)。若两纯轴为I且所有非零平方斜率铅笔非退化，则本真三行在完整reduced群给((Z/N)[G]/I²)^s、核一致有界且全各向同性，得全平方长≥6ns−O(1)、秩零反射域长≥2ns−O(1)。这是条件下界，未给能排除原U的独立上界。[完整证明](results/R4336-the-actual-mixed-torsors-are-totally-isotropic-on-the-full-square-while-their-directional-first-differences-read-the-pure-height-pencil.md)。
 
 - **R4332（Every growing mixed capitulation space lifts to all orders in its own direction and lies in one explicit pencil of two pure Cassels–Tate heights）**。在原389a两方向矩形中，真实混合塔点对偶的增广局部化恰 R^{d_ℓ}⊕(R/Y)^4，d_ℓ为原usual实际cap的可除秩。证明由全部四条原点迹的统一p^n界构造全部不变点泛函，再经自对偶普通Selmer复形把cap的唯一原U代表提升到本方向所有有理阶；故 U_ℓ⊂ker(x²A+y²B₂)，A、B₂是真纯二阶CT。正规交替铅笔迫不同反射轨道cap直和且增长轨道≤s/2；任k轨道非零关系产生次数≤k−2的多项式核向量。未证明此铅笔在无穷p正规，亦未排除纯I支额外usual类。[完整证明](results/R4332-every-growing-mixed-capitulation-space-lifts-to-all-orders-in-its-own-direction-and-lies-in-one-explicit-pencil-of-two-pure-cassels-tate-heights.md)。
