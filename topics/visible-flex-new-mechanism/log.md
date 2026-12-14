@@ -180,3 +180,5 @@
 - 2026-12-14 18:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新联压](scripts/r940_recover_all_eleven_quartic_footprints_and_enumerate_dominant_actual_material_pressure_directions.py)。从已证74.75完整11域重建全部签证整数时控，按1200角12径12时重新核原贴近及改变后的每材料双向峰，档保高压实际角、径、方向和钟点。
 
 - 2026-12-14 18:25:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。75 ppm物的60对全域过.299122，最小管仍仅限首侧(4,19/20)，两格所有标记每个冻结一喷必>69ppm。全层恢复见49358932941。
+
+- 2026-12-14 18:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 B。核C的三物真初径与74.75 ppm物的同刻 .300184D₀；另两组[实时间角位置修正及完整钟复测](notes/R940-whole-disk-prices-on-the-actual-spindle-and-on-its-squared-radius.md#moving-the-material-and-changing-the-physical-time-corners)在170角上显出段内峰。原生49356159021、49356804813。285真分点、三独立世界坐标倍率的开放腰位更新已投，尚无结果。
