@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3486（The original second tame coefficient on the entire oldspace and a nonzero rank-zero quadratic test on every original unit-wedge branch）**。原固定旧空间的二阶符号由复二阶导数之比统一定标；同一原单位楔支另有秩零双退化的真二阶单位对照。[完整证明](results/R3486-the-original-second-tame-coefficient-on-the-entire-oldspace-and-a-nonzero-rank-zero-quadratic-test-on-every-original-unit-wedge-branch.md)。
+
 - **R3931（The two exact zero moments halve the original ordinary interpolation window and determine the compulsory content of its source coefficients）**。原测度的两个精确零矩把四阶普通精度的真实节点窗口减半；同时精确付出源系数中强迫存在的双零公共因子。[完整证明](results/R3931-the-two-exact-zero-moments-halve-the-original-ordinary-interpolation-window-and-determine-the-compulsory-content-of-its-source-coefficients.md)。
 
 - **R3927（The linear height excess of the original top weight after full height-two inert division and the largest four-node ordinary budget）**。剥去全部高度二惯性共因子后，原顶权整数对最大四节点普通预算仍有精确且严格正的线性高度余量。[完整证明](results/R3927-the-linear-height-excess-of-the-original-top-weight-after-full-height-two-inert-division-and-the-largest-four-node-ordinary-budget.md)。

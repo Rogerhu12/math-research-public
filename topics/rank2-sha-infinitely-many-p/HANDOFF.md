@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：b0dc9ddb233ceaf8cf5c22c749ee08328b9210fa
+最近读过的提交：2def9344c44393a71fd850efcd9b9671d9bdb873
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@ R3867 至3899 的指定 Weber 零、完整零除子和非阿贝尔分歧计算�
 只在公开仓库 Actions 进行数学计算。终端暂离线，继续以仍可用的集成同步；恢复后补实际拉取及 README 差异检查。
 
 ## 新增数学结论
-
-### R3474：The actual two-prime cusp table and its complete Euler primitive have maximal tensor rank at all sufficiently large secondary prime conductors
-
-真实双素数尖点表及其完整 Euler primitive 在所有充分大副导子处达到最大张量秩，并在无界研究素数处保持满秩。[完整证明](results/R3474-the-actual-two-prime-cusp-table-and-its-complete-euler-primitive-have-maximal-tensor-rank-at-all-sufficiently-large-secondary-prime-conductors.md)。
 
 ### R3478：Two genuine mixed tame angular readings recover one derived Euler face of the whole original symbol, including the identity-Frobenius branch
 
@@ -70,3 +66,7 @@ R3867 至3899 的指定 Weber 零、完整零除子和非阿贝尔分歧计算�
 ### R3931：The two exact zero moments halve the original ordinary interpolation window and determine the compulsory content of its source coefficients
 
 原测度的两个精确零矩把四阶普通精度的真实节点窗口减半；同时精确付出源系数中强迫存在的双零公共因子。[完整证明](results/R3931-the-two-exact-zero-moments-halve-the-original-ordinary-interpolation-window-and-determine-the-compulsory-content-of-its-source-coefficients.md)。
+
+### R3486 — The original second tame coefficient on the entire oldspace and a nonzero rank-zero quadratic test on every original unit-wedge branch
+
+原固定旧空间的二阶符号由复二阶导数之比统一定标；同一原单位楔支另有秩零双退化的真二阶单位对照。[完整证明](results/R3486-the-original-second-tame-coefficient-on-the-entire-oldspace-and-a-nonzero-rank-zero-quadratic-test-on-every-original-unit-wedge-branch.md)。
