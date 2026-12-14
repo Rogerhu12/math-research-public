@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：0355506336e376833ce0906cefaa74b3d5cc760f
+最近读过的提交：149f0c6d7322d450ccead71cdec923dadc7a5458
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -38,10 +38,6 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 ## 新增数学结论
 
-### R4384：Simultaneous upper bounds for the entire original residual Selmer group from all of the first $p$ holomorphic angular derivatives
-
-原整twisted unit格的首层1≤n≤p全驯角导数均模p等于原Kummer商乘单位；对n≥3真非零值(pf/Ω)^nL_{pf}(ψ̄^nξ_n,n)归一除τ^{p−n}给whole原Sel_p的上界s_E。p个实际读数与Coleman原角系数h_j生成同一模p^p理想，得min(p,s_E)≤min(p,min_{j<p}(j+v h_j))；任j≤3满足v h_j<4−j即整个usual为0。完整三角矩阵与有限野商行列式保整性，尚无无穷阈值。[完整证明](results/R4384-all-first-layer-holomorphic-angular-derivatives-bound-the-entire-original-residual-selmer-group-and-recover-the-integral-coleman-coefficient-content.md)。
-
 ### R4388：A fixed-old-field sequence of pure Hurwitz values bounds the full original Selmer group and has an explicit simultaneous congruence at all weights
 
 全部固定旧域纯Hurwitz值c_m=(f/Ω)^mL_f(ψ̄^m,m)满足v c_{p+j(p²−1)}+j≥min(p,s_E)。LT精确ℓ(W)=(1−W)ℓ(p^{p²−1}W(1−W)^{p²−1})及V=Wℓ^{p²−1}的整形式自同构，把全无扭权内容与R4384全首层角的理想等同；任模pᵇ(b≤p)仅前b个权生成，后续值有无除j的显式二项式同余。c_p、pc_{p+e}、p²c_{p+2e}、p³c_{p+3e}任一估值<4即原whole usual为0，仍须无穷p的实际上界。[完整证明](results/R4388-a-fixed-old-field-sequence-of-pure-hurwitz-values-bounds-the-full-original-selmer-group-and-has-an-explicit-simultaneous-congruence-at-all-weights.md)。
@@ -53,3 +49,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R3686：Both original pure Fermat values from one level-three Hesse polynomial and the four ordinary Gaussian residue orders
 
 两原纯值h₀精确来自同一X(3) Hodge=O(1)的整Eisenstein多项式P_p，deg≤p−1；每曲线q−1个带原微分的导子q旧CM邻居是固定互异支撑，权和零。固定Hermite映射把完整各旧留数推为唯一外留数S_q,p，得其pᵇ整除当且仅当真迹微分全局有整原函数modpᵇ。p≡1 mod4在同一普通Gaussian disc用canonical p同源及四项1/s^p展开，完整p个原像的0至3阶留数迹读取h₀ modp⁴；每项全迹整但单点可有p分母。输入权随p变，仍未排两留数全消。[完整证明](results/R3686-both-original-pure-fermat-values-from-one-level-three-hesse-polynomial-and-the-four-ordinary-gaussian-residue-orders.md)。
+
+### R4503：One inert sphere and fixed rational functions with disjoint divisors read both original Fermat digits
+
+原全G满足T_p⁴G∈p²完整Fourier格，因原旧3型的Γ′=〈O×,√−3〉固定线唯一；真向量邻接a_p=0使每个深2柱的两步后代和为−p倍。分解β=hg，右单位和δ共轭平均消去Q_p(Na_h)，故u_p U_q/p=−S*_{q,p²}(Q_p(Na))只需一壳。进一步为全部p(p+1)个Nz=−1 modp²原核标号上固定有限表R_{q,c(z)}(z)的Fermat商和；每个旧类的除子不消，19与37支撑严格互不交。标签c(z)仍为实际旧传输，全求和无穷非零未得。[完整证明](results/R4503-one-inert-sphere-and-fixed-rational-functions-with-disjoint-divisors-read-both-original-fermat-digits.md)。
