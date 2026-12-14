@@ -487,3 +487,24 @@ At the original physical label form the new material label and its Jacobian $J$ 
 | 1440 | 8 | Fixed first center | 1126.56531 | 212d0f568803a0e68a1c52ba1423661289b8c7fe4df26890a08f3aeb8de1b297 |
 
 The two separately refitted maxima are near time 0, $(v,\phi)=(.2695,.390)$. The unchanged center fails near the pole at time 24, $v=.9975$. The reference interpolation itself ends before the pole. This test does not furnish a working common comparison metric at the new sample points. Archive 16754775617 has SHA-256 700e586181209184350713df340bc271d7c1ddc16c391768466280d4a2139486 and recentered.npz has SHA-256 e4dbd35ce95ce23b777aa511292487c934e38ea57c7becd9050ca5a02005f67e.
+
+## Independent material controls at 285 time nodes on the knot 45 physical family
+
+[Program](../scripts/r940_285_true_material_vertices_after_repricing_every_high_label_of_the_repaired_motion.py) at c33a988471b116a439af7ad00f38bfdef621d737, [run 49286982322](https://github.com/Rogerhu12/math-research-public/actions/runs/49286982322), job 151644143212. Resume the 143-time material fit at scale .75 on the single knot 45 repair. Use its linear interpolants as initial controls at the additional quarter-link times. Keep all physical images unchanged. There are now 285 sets of 16081 real chart coefficients. At each of five rounds, retain the sparse coarse grid and previously added labels, add at least 13000 high labels, fit with 40 inner iterations, then reprice all 960 by 8 labels and both angular sides. The weights are .32, .26, .20, .17, .15. Active counts grow from 37684 to 89685. The successive maxima of the linearized free-center diagnostic in ppm are 75.01270 at entry and then 75.51562, 74.68877, 74.21710, 73.81360 and 73.81303.
+
+| Angular divisions | Labels per span | Times per link | Scale | Sampled maximum ppm |
+|---:|---:|---:|---:|---:|
+| 960 | 8 | 4 | .50 | 74.78554 |
+| 960 | 8 | 4 | .75 | 73.95530 |
+| 960 | 8 | 4 | 1 | 73.81476 |
+| 1200 | 9 | 8 | 0 | 77.21967 |
+| 1200 | 9 | 8 | 1 | 75.90315 |
+
+The independently sampled peak moves to $(.14984444,.53407075)$. The retest uses the complete chart Jacobian and the local two-jet Taylor model for the physical columns at moved arguments. It fits a comparison tensor on each sample set. The independent value is above the previous 75.881 ppm at four time subdivisions, so the training improvement did not survive the new temporal and spatial resolution. There is no uniform error certificate from this fit.
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16754282006 | 1342627ed6285f635f7ee3687a8fec39f9dd73e5c36597e223b41344cda8c95f |
+| independent-285.npz | 45d7314e6863b8a1759ba72c2a86f5b00c116aca7efc2fd168199d3ef803c564 |
+| Four-step retest | 607d26dcdb38c042fe2f8c5ff2cda9c60859719ff2c68aa7dea7daf7c8f31ca2 |
+| Eight-step retest | 1ef0faa2d79c24aaac1fab22e660fc9e937c2ec6713055b0c4aaf92caab85648 |
