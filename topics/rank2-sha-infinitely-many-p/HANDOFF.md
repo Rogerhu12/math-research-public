@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：e7eb9e0232d7969c7469689f9810506fa71bc573
+最近读过的提交：b8b229253fd0d0e9782259296f5b0c8694fad147
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@ R3867 至3899 的指定 Weber 零、完整零除子和非阿贝尔分歧计算�
 只在公开仓库 Actions 进行数学计算。终端暂离线，继续以仍可用的集成同步；恢复后补实际拉取及 README 差异检查。
 
 ## 新增数学结论
-
-### R3876：One local Kummer class of true Gersten residue values at multiples of one original point recovers every digit of the quadratic symbol
-
-固定原有理点的有限多个真倍点上的 Gersten 值之单一当地 Kummer 类，以显式整数权和精度损失逐位恢复原二阶符号。[完整证明](results/R3876-one-local-kummer-class-of-true-gersten-residue-values-at-multiples-of-one-original-point-recovers-every-digit-of-the-quadratic-symbol.md)。
 
 ### R3880：One tame-admissible CM triple gives both the original polar projection and the native generalised Kato class
 
@@ -70,3 +66,7 @@ R3867 至3899 的指定 Weber 零、完整零除子和非阿贝尔分歧计算�
 ### R3884 — The entire original CM point quotient is the explicit regulator of a fixed rank-zero Kato line in a crossed diagonal family
 
 整个原 CM 点商等于一个固定秩零 Kato 线上的真实交叉对角家族的显式调节子，比例为无条件非零的形式单位。[完整证明](results/R3884-the-entire-original-cm-point-quotient-is-the-explicit-regulator-of-a-fixed-rank-zero-kato-line-in-a-crossed-diagonal-family.md)。
+
+### R3888 — One nonzero four-centre diagonal reference removes the varying congruence period from the entire native Kato regulator
+
+同一固定 Hida 因子的四个非零中心给对角参考，整个原调节子之比只余一个固定非零代数数、原点商及形式单位。[完整证明](results/R3888-one-nonzero-four-centre-diagonal-reference-removes-the-varying-congruence-period-from-the-entire-native-kato-regulator.md)。
