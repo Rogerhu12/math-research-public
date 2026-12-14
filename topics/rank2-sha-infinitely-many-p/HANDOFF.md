@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：1b29be80206d9d40b24741fc5d1ade66d9c7b4c9
+最近读过的提交：850843a24f89e05ab03f21348f52c7d46f31a63b
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -38,10 +38,6 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 
 ## 新增数学结论
 
-### R4599：A common norm-one Fermat product with trivial tame residues on an entire interval of split and inert primes
-
-在全部5≤r≤X的真split/inert壳同时施整滤波；split用(1−a_rB+B²)(E_k+E_{k−1})，由完整首向τ_r递推恰消tame，异地倍率为(1−r)K_r(k−2)。相邻两深的CM递推把11损失控制为O(X loglogX/logX)，加入o(X)个11层保精确非零见证。得到同一个W∈K¹在每个研究处本身≡1，无lcm提幂；全坏时inert深k、split深k−3。全部实际分母在X外、旧立方旋转非平凡的split素。规范W=ca/overline{ca}给真整数I=(ca−overline{ca})/δ≠0，D=Nden(W)≥I²/4；若余有限全坏，则logD≥(2−3/k−o(1))logn。直接真上界仍n^{1+o(1)}，未误用加法SU₂平方根界作乘法分母界。[完整证明](results/R4599-a-common-norm-one-fermat-product-with-trivial-tame-residues-on-an-entire-interval-of-split-and-inert-primes.md)。
-
 ### R4452：Two coprime primitive Lucas factors recover the original signed Fermat derivatives at all the marked primes
 
 对R4595同一真本原积W，R3698完整首圈保证各研究处W本身≡1；左μ₆轨道使W=A/Ā且A为六次幂。任意m=∏p^{b_p}给两互素真整数U,V，其商W^{-φ(m)}Φ_m(ωW)/Φ_m(ω/W)，全部素支持精确读ord(W)=3m并满足ℓ≡χ₋₃(ℓ) mod3m，3m及原非单位处全无。固定相位的Möbius乘积同时给log_p(U/V)=g k_m log_pW+O(p^{3(v_pB+v_p logW)})，g=−δ/3、B=m/rad(m)、k_m=∏(−p)^{b_p−1}(−p−1)。U,V有同一真符号ε模3m；b_p≥j时实际整数ε(U−V)/B保全部原导模p^{2j}且11精确j，无自由CRT校准。固定壳两整数的log大小均为φ(m)h(W)+O_{W,R}(logm)，尚无跨壳足够上界。[完整证明](results/R4452-two-coprime-primitive-lucas-factors-recover-the-original-signed-fermat-derivatives-at-all-the-marked-primes.md)。
@@ -49,3 +45,7 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 ### R3790：The fixed cuspidal weight-one Artin vector lies in the reductions of the two actual CM transfers, with a nonzero ordinary quotient
 
 在两原CM最小newvector的实际整格中，固定权1 Artin向量Wν|Y属于两本原向量模p张成，饱和二维空间的Hasse边界恰余一维且两普通精炼投影均非零。LL负multiplicity经逐右平移落实为真实det分量支撑，给两原向量同一Fricke/二次自扭C特征；C交换±普通根。半单二维会违反完整精炼的socle一维；非半单的真CM双数表示具有交换Frobenius两线的野惯性，不能进入任何普通自由商。原q开旗三线型的整比较保留，故b=2的T₂₁₀、T₂₂₀至少一个单位；其高因子仅H₀/H₁。b=1的F₁W在Artin块的Hasse障碍由原零中心值消去，得到真实权p cusp lift供余一维评价；该评价本原及原H₂/H₁更高位仍未证。[完整证明](results/R3790-the-fixed-cuspidal-weight-one-artin-vector-lies-in-the-reductions-of-the-two-actual-cm-transfers-with-a-nonzero-ordinary-quotient.md)。
+
+### R4603：Prime Hecke indices preserving the actual Fermat readings with simple denominator primes in prescribed cubic classes
+
+固定全部原混合壳、旧标记与有限精度 D 后，用 CM 射线素指数 m 使 a_m(f₀)≡1 mod D，逐位保留两原 Fermat 行的真实对数、有限读数和 11 非零阶。Kane 两素数定理在 ℓ+12b=Qm 的两个固定比例盒上作差，给所选 m 中除 O_A(Y/log^A Y) 外各有 ≫Y/log²Y 个 ℓ>Qm/2；原最高壳的两颜色比与积均非平凡，恰一颜色存活，原 36 单位旋转和四理想轨道给 v_λV=±144。每个真双单位壳本身是 K 中的144次幂，根的该估值为±1。可令 ℓ≡1 mod11^h，并让其在另一旧三次域完全分裂，故同一 m 的两原行有互斥私位、对角单位估值阵、任意阶独立 Kummer 类，实际分母 log norm≫Y/logY。所有常数只在 D、Q、域、h 预先固定后使用；原位导数的上界仍未得到。[完整证明](results/R4603-prime-hecke-indices-preserving-the-actual-fermat-readings-with-simple-denominator-primes-in-prescribed-cubic-classes.md)。
