@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：ae09b90f40b8d6f704ab524d6f11ddbbfdbeed93
+最近读过的提交：86b893ef49f78b988e15bc89d580fee5eade19d5
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -51,3 +51,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R4531：One complex unit-disc series has the exact inert radii of the two original Fermat derivatives and split denominators in an arbitrarily thin progression
 
 以固定有理R(Z)=(2−Z−Z⁻¹)/(h^{φ(m)}Φ_m(Z/h)·h^{φ(m)}Φ_m(Z⁻¹/h))消旧split极，新分母只在1 modm及固定例外；原范一同余与单位导数保全。两原行合成一条固定K系数F=expΣb_nT^n/n，复半径恰1、无零、系数house≪n^{-1+ε}。每大惰p的s=min vB′_q有限时首个非整系数恰n=p^{2s+2}、v=−1，p进半径恰p^{-1/((p−1)p^{2s+1})}；两导全零则全整。Dwork/Frobenius/无抵消均显式；split只界支撑，仍无高度及无穷惰分母定理。[完整证明](results/R4531-one-complex-unit-disc-series-has-the-exact-inert-radii-of-the-two-original-fermat-derivatives-and-split-denominators-in-an-arbitrarily-thin-progression.md)。
+
+### R3706：All actual split denominator primes of the original Fermat products admit finite integral depletion with a nonzero native multiplier
+
+对每个真实split分母s、非平凡κ，原角与原cubic质量逐prime stripping给M_jM_{j−3}^{−2}M_{j−6}=E_jE_{j−1}/(E_{j−3}E_{j−4})，j≥6；三剩余类估值皆仿射，额外角项由全旧质量0精确抵消。旧q另有M_j/M_{j−1}=E_jE_{j−1}。取真实非零Hecke乘子（s用6或7层，q用a_q−1），可一次有限整删除任意固定分母素集并保原全深B′判据；新素和指数成本仍须控制，不能据有限删除得无穷性。[完整证明](results/R3706-all-actual-split-denominator-primes-of-the-original-fermat-products-admit-finite-integral-depletion-with-a-nonzero-native-multiplier.md)。

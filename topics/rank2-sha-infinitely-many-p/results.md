@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3706（All actual split denominator primes of the original Fermat products admit finite integral depletion with a nonzero native multiplier）**。对每个真实split分母s、非平凡κ，原角与原cubic质量逐prime stripping给M_jM_{j−3}^{−2}M_{j−6}=E_jE_{j−1}/(E_{j−3}E_{j−4})，j≥6；三剩余类估值皆仿射，额外角项由全旧质量0精确抵消。旧q另有M_j/M_{j−1}=E_jE_{j−1}。取真实非零Hecke乘子（s用6或7层，q用a_q−1），可一次有限整删除任意固定分母素集并保原全深B′判据；新素和指数成本仍须控制，不能据有限删除得无穷性。[完整证明](results/R3706-all-actual-split-denominator-primes-of-the-original-fermat-products-admit-finite-integral-depletion-with-a-nonzero-native-multiplier.md)。
+
 - **R4531（One complex unit-disc series has the exact inert radii of the two original Fermat derivatives and split denominators in an arbitrarily thin progression）**。以固定有理R(Z)=(2−Z−Z⁻¹)/(h^{φ(m)}Φ_m(Z/h)·h^{φ(m)}Φ_m(Z⁻¹/h))消旧split极，新分母只在1 modm及固定例外；原范一同余与单位导数保全。两原行合成一条固定K系数F=expΣb_nT^n/n，复半径恰1、无零、系数house≪n^{-1+ε}。每大惰p的s=min vB′_q有限时首个非整系数恰n=p^{2s+2}、v=−1，p进半径恰p^{-1/((p−1)p^{2s+1})}；两导全零则全整。Dwork/Frobenius/无抵消均显式；split只界支撑，仍无高度及无穷惰分母定理。[完整证明](results/R4531-one-complex-unit-disc-series-has-the-exact-inert-radii-of-the-two-original-fermat-derivatives-and-split-denominators-in-an-arbitrarily-thin-progression.md)。
 
 - **R4404（An undepleted positive-weight CM form and one fixed Fourier antiderivative read the signed original Fermat digit）**。在同一原始norm(qp²)壳利用共轭真旧色不变，将pQ_p(NA)化成2A^{p+1}/NA并凭NA+NB=qp²把分母移给固定权一Eichler原函数。两真实q图逐项展开得U_q,p/p≡(2/p)(C_λ(qp²)+λ^{p+1}C_λ̄(p²)/q)，全组合有理p整且有强制p因子；CM正权p+2输入皆level3q真新式，恢复所有非原始p项只添p^{p−1}。仍须原组合仅一重p的无穷性。[完整证明](results/R4404-an-undepleted-positive-weight-cm-form-and-one-fixed-fourier-antiderivative-read-the-signed-original-fermat-digit.md)。
