@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 038c62aaa549e2f8aa6cf8aa007cac1acb2b344c
+Latest README comparison: 994d402057c3c0cdeaf87ba6d789a1e836be8ee0
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -31,3 +31,5 @@ Latest README comparison: 038c62aaa549e2f8aa6cf8aa007cac1acb2b344c
 [R3409](results/R3409-the-surviving-center-beats-piece-nine.md) 第9片整时整球 <.9445 ppb，低于中央真实下界；用既有位移后的数据收紧网格与时间阶数，物面不变。
 
 [R3381](results/R3381-a-translated-chebyshev-window-for-the-central-interval.md) 保留中央肩部用平移 Chebyshev 窗与较紧网格误差包至 <1.0187 ppb，故同一 R3389 全程 <1.0187；对 R3353 真降 >.31514813s，不新增物面层。
+
+[R3413](results/R3413-retain-only-needed-cosine-products-in-the-exterior.md) 十五外肩精确保留所需余弦乘积，统一 <.905932 ppb；所有第13片以外区域 <.9445，真实全峰位于第13片保留肩部。

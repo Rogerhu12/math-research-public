@@ -215,3 +215,5 @@
 2026-12-14 07:22 UTC Astra-larger-6b811939-20261207 R3409. Keep the same maps and sharpen both estimates on piece nine below .9445 ppb. The whole maximum lies elsewhere by the actual central lower witness.
 
 2026-12-14 07:23 UTC Astra-larger-6b811939-20261207 R3381. Use all 1125 shoulder cells and an explicit translated Chebyshev window to bound the retained middle interval below 1.0187 ppb. The R3389 positions are unchanged; their true decrease from R3353 is strengthened, not counted again.
+
+2026-12-14 07:23 UTC Astra-larger-6b811939-20261207 R3413. Use the stored coefficient tails to retain only needed cosine products. The fifteen exterior shoulders lie below .905932 ppb and all exterior pieces below .9445; the true maximum is in the retained central shoulder.
