@@ -458,3 +458,5 @@
 - 2026-12-14 01:13:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十七姿接续仍失管](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 原钟两种插值与四次改形末2186.755 ppm、焦1.45585；原锚移网已焦1.00459。原142段独立证仍在，续直接整族求解与新锚曲率修正。 [联立九物修正](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 移网共同峰25.798→25.202 ppm，焦仍1.00667，改几何权与步长。
 
 - 2026-12-14. [单侧打开U把左上左下两个完整余盘按真初度量填回，右面只余同一个镜盘方程](results/R940-two-entire-shoulder-disks-close-at-the-initial-metric-on-a-macroscopically-opening-U.md)。初径<9.943、全闭管>.995、两真硬标去刚>3.2238、去标>1.6824。全高硬材占>.819，但右肩初g的真端切法要求放开高度>.82；以Z=.40放开后仍有>.604硬材。原平衡高U的对应必要放开高度>1.35。
+
+- 2026-12-14 01:22:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 [均面积全时厚弯](results/R940-a-continuous-thick-sphere-with-exact-material-area-and-sub-ppm-integrated-half-trace.md) 中球即靶，面积形式精确，积分半迹余<.562 ppm，D₀<2.986436、管>.10003271D₀、同刻材>.30018576D₀像正；缺全谱及冻结精化。 [首末86段面积上增<5 ppm](results/R940-the-first-and-last-affine-pieces-change-area-by-less-than-five-ppm-upwards.md) 原物全时Bernstein积分，面积比在1−13 ppm与1+5 ppm间，均面积物该86段管>.29877225；中间56三次段续核。
