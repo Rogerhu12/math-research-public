@@ -336,3 +336,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 
 - 2026-12-14 16:44:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [固定真初姿仅余管](results/R940-one-fixed-initial-sphere-and-a-reach-only-alternative-for-whole-motion-approximation.md)。固定有理初球及度量，三半转、面积元不减、末轴弦差≥.3001D。若正底，所有趋优列均在末姿或趋峰姿逼到管门；零误差列保统一正像差。未得管余列与精确极限。 续全域位置和曲率。
 - 2026-12-14 16:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [第二峰37严验](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md#the-second-real-quartic-repair-also-clears-its-entire-support)。49337468392/J151823122568，7项全50对74.3，8765真叶无余。两修55对在第一组、45对在第零组，第一组2448对全时75。
+
+- 2026-12-14 16:45:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md)：C2完整角平均真弦.103已.44028 ppm；.107为4.47258 ppm且焦.93012，M48修正与固定R搜索并行；.103另冻结完整q/Q作M40同g检验。.099整角移网格比约.04982，尚非宏幅。固定旧g小弦已2.135e−12，过5e−12求解门；新角矩组装已对照核验。[早前同g与自由g](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md)保留原记录；真换像仍缺，整族界见C节。
