@@ -26,3 +26,11 @@ Outputs frozen-0.npz through frozen-3.npz have SHA-256
 - Step 3 — bcaa15e947c3c9d971597db028ccf8fd18442606d0f1367bc5cf9b232e074784
 
 archive 16708396902 SHA-256 a2440d8bd93ca6e7818bad8abedd9cbff2cf227f11d6994a279b1130f371359e. The fields are reproducible from the committed source and parameters. An independent displaced material grid and more curvature times are the next calculation on these actual coefficients.
+
+## A new grid finds a focal excursion on the corrected 228-piece movie
+
+Numerical evidence, failure of the sampled tube margin. [The independent re-evaluation](https://github.com/Rogerhu12/math-research-public/blob/deab49dacde279c9f30d37adfdbc7da30307c440/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/deab49dacde279c9f30d37adfdbc7da30307c440/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49191542190 reads exactly frozen-3.npz of the preceding calculation, verifies its hash, and changes the material lattice to 584 angular intervals and eleven different radial offsets. It also evaluates nine actual times on each of the 86 affine pieces. The comparison remains the true original middle.
+
+On this same new grid the old unmodified affine input has a time Bernstein metric bound of 100.825531 ppm and focal maximum .997466746. The corrected input has a metric bound of 93.399572 ppm, but its focal maximum is 1.002691574 at physical segment 60, radial parameter .019 and angle .053794394754. Thus the correction lowered the metric error at these sites while losing the proposed radius .298699. The three-time, 480-angle curvature result was incomplete. No full-domain reach conclusion is drawn for the corrected input.
+
+The original 142-piece certificate is unaffected. Further physical corrections must include these newly exposed focal sites and control the curvature between samples. The saved coefficient layer may still be used as a numerical starting point with its failure explicit. The output curves.json has SHA-256 0e9ba02e6956ec54b8cabd14547efc3e62e2e91cbf73245fd9528b8a74937f58. archive 16708212845 SHA-256 347369d891cc1299e7f34829ea4b1de598851385f1d3706793262afaa8d7596c.

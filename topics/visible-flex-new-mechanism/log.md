@@ -464,3 +464,5 @@
 - 2026-12-14 01:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 新增 .github/workflows/r940-normal-displacement-142.yml，在原142段比较节点法向改形与C²材钟，按局部主率和整面位移复核。
 
 - 2026-12-14 01:24:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[原g连续实改93.310 ppm](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 前43拆86实改，原中球和其余56三次段不动；采样材点整时上界102.398→93.309 ppm，三时焦.999398。新228段须移网和全域法管证。
+
+- 2026-12-14 01:33:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[新228段移网焦超限](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 固定原g误93.3996 ppm，但584角、11径、9时见焦1.002692。旧142段全管证保留，修新曲率与直接短步；不能把工作网93.309当达标族。
