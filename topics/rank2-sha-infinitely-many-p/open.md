@@ -8,24 +8,17 @@
 
 ## 固定曲线的剩余问题
 
-**统一缺口。** 须一条固定秩≥2有理曲线或固定有限族，在无穷不同p有整个通常Sha[p∞]有限。E225原c_p及v(c_p)=整Sha长度已定，仍缺无穷c_p≠0。
+**统一缺口。** 须固定秩≥2有理曲线或固定有限族，在无穷不同p有整个通常Sha[p∞]有限。E225原c_p及v(c_p)=整Sha长度已定，仍缺无穷c_p≠0。
 
-**原读数与高度。** R3698真W_q(m)∈K¹、R4420保whole usual判据。R4595原有号角和的log高度≤(1/2+o(1))logn，全坏迫logden≥(1/2−o(1))logn；R4448消原非单位极但约分后分母仍线性增长。R4599在全部r≤X剪枝且总11损失o(X)，全坏迫logD≥(2−3/k−o(1))logn，现有上界仍n^{1+o(1)}。R4452互素Lucas差保原全导，主高度仍φ(m)h(W)。
+**原乘积与高度。** R3698、4420保真W_q与whole usual判据；R4595有号角和log高度≤(1/2+o(1))logn，全坏迫分母≥(1/2−o(1))logn。R4599全r≤X剪枝、11损失o(X)，全坏迫logD≥(2−3/k−o(1))logn，现上界仍n^{1+o(1)}。R4448极消去及R4452 Lucas差仍须付原约分高度。R4603真prime m同时保两q读数；R4607正密度外r可全深整乘子1消去。R4611原r²单壳无大小限制消r，外乘子a_r²−r的素因子≤2√(r/3)，总11损失可精确补回。R4615以实际私位给任意固定Hecke盒全部系数的整可逆估值阵，同一个m兼容两q。R4619原下标有固定次数整归一的全谱收缩，完整外素估值列强趋零；逐位界不代替全部外位高度和，固定盒密度不冒充增长盒一致界。
 
-R4603同一素Hecke指数m保两q的a_m≡1 modD，原壳有≳Y/log²Y个私位、精确±144估值，真144次根给单位估值阵。深度、域、Q先固定。R4607真等式M_{j+3}/M_j=E_{j+3}E_{j+2}含单位根；正密度外r的异地整乘子像恰3Z，Bézout及规范立方根可全深消r并保原对数乘子1。仍须控制新外分母，不能当作一致小高度。
+**实际整周期。** R3642原第二负权比估值<4可排usual正余秩。R3782真六周期|P₁/P₀|²=(H₂L₀/(H₁L₂))³密度一满秩，原坏处仍迫估值≥12。R3786 T₁₀₀单位。R3810 clean时两真CM最小向量必同余，饱和基v₁,(v₂−v₁)/p，T₂₁₀、T₂₂₀均单位；每个原物理旗向T₁₀₁、T₁₁₀∈p²，T₁₁₂、T₁₂₁、T₁₂₂∈p，另三格特征零恒零，故P₀∈p²、P₁∈p⁵。仍缺原指定处的超额估值上界。
 
-**实际整周期。** R3642原第二负权比估值<4可排usual正余秩。R3782真实六周期|P₁/P₀|²=(H₂L₀/(H₁L₂))³，密度一满秩；原坏素仍迫指定处估值≥12。R3786真T₀₀单位；R3790两原最小newvector格含w=θν|Y，Hasse边界余一维，两普通投影非零。b=2单位格只含H₀/H₁；最小格与q旗格须分清。
+**原Artin高位。** R4456普通余切O/(p^d)，d=v_p(log(u′/u″)/(p√−3))；clean即d=0，两q的min d=o(p/logp)未证无穷clean。R4460付两普通支交点的真Tor损失。R3794原H=fηV_pW、K=V_pfηW满足UH=−pK、UK=H，clean主块四维。R3798原循环参考比精确含p⁻¹；参考格恰3个非单位Smith因子，指数未界。R3802以实际整Hecke元素传送全部原旧测试，完整旧型的≫√p饱和方向尚未给原四维块高位。
 
-**原评价的当前入口。** R4456普通权一余切恰O/(p^d)，d=v_p(log(u′/u″)/(p√−3))；clean即d=0时权p全Artin块span(Aw,w^p)，原Ξ=a_p(h)w^p|Y、边界=a_p(h)×unit，F̄₁=unit·fη^p/B。两q的min d=o(p/logp)不保证无穷clean。R4460两完整普通支good环在Artin点O上拉回，权p实际模pᵇ作用损一位Tor；真好惰ℓ在两q同时读∓d_p，原Ξ=−(a_ℓ(h̃)/d_p modp)w^p|Y。
+R4468两CM端在原End壳上先后消去边界及旧w，clean时原Ξ=a_p(h)w^p=0。R3806实际整序T=A[U]/(U²+p)，A秩二、T/p=k[x,y]/(x²,y²)，H#、K#的全部content相同；已知eK#∈pS、eH#∈pUS，勿再追已零首位。R4472原eH#/p的全部p倍条带零，good-index恰为固定H_dR对偶残数与实际结晶修正c_n配对；须保W₂邻域的−pb/d平移，共同CM截面三重零不能替代独立端点。现追该实际首允许数字及原H₂比较。R4464原Eisenstein导数给e_GZ′=pℒ_Ge_GK、v_p(ℒ_G−1)>1/2；固定算术除子级数保外素对数，但逐线单位未给整序自同构。
 
-R3794保旧迹将原Ξ送入权3 p-new的H=fηV_pW、K=V_pfηW，UH=−pK、UK=H；clean主块四维、两α²=−p根各二维，eH modp=unit·a_p(h)^pΘw。R3798固定旧测试W#的实际比为p⁻¹Cq(1−U₃⁻¹)L^(3q)(G×f,2)/L^(3q)(G×w,2)，循环参考每根非零；去3因子后比在二维自扭不变代数。参考循环格恰3个非单位Smith因子，指数未界。W#不冒充原各开球，局部四维块不冒充全局共轭轨。
-
-R4464原零特化族Z=(U²+p)K给e_GZ′=pℒ_Ge_GK，v_p(ℒ_G−1)>1/2；正指标系数是判别式−3真CM算术除子的外素对数，同一固定级数Y的本p坐标恢复−2pK。逐线单位尚非整序自同构；整个过收敛空间无有限傅里叶泛函实现此投影。R3802已用实际整Hecke元素将全部原旧测试转到W#；完整真旧型虽有≫√p个饱和方向，仍未给主块高位。
-
-**首位已闭为零。** R4468对真实(1/36)Σs(a)a的End壳保两端旧CM相位，L(d)L(dν)=0先消目标的w^p边界，再消源端全部旧w。clean时eH∈pS、a_p(h)=0、原Ξ=0，均在原整Fourier格；不再追此首位非零。现追eH/p、U(eH/p)=−eK的实际下一位，并核原H₂高位比较及无穷clean；首位全消不决定整个usual群。
-
-**原全局类。** R3746的2t+lenF=vdetA、R3754四交数均在指定BK格。R3774只给全局p²可除，R3778两mixed高类及首除全零。R4444弱p-adic Schanuel下两Hida差任意两列满秩未传原mean；R4412无条件十一列仍在。固定曲线、野层及原一动机入口见下文和完整索引。
-R3317、3321 对每个良素导子都取 $M_q$ 为 $q-1$ 去固定坏集，$J_q=M_q/\gcd(M_q,H_q)$。[惰性导子律](notes/2026-12-13-an-exact-law-for-the-untrimmed-tame-symbol-at-inert-conductors-and-an-identity-between-its-densities-and-those-at-fully-split-conductors.md) $\Pr(p^k\mid J_q)=(1+p^{-2})(1-p^{-5})^{-1}p^{-t_p-k}$，$t_p$ 为整个通常长度。已知 $J_q/\mathrm{rad}(J_q)$ 极限分布的支撑由且仅由有限主部素数生成。须证明该支撑不能有限生成。R3776、3780 表明，拟统一 $c_p$ 的定标一动机须包含原有理点的两个方向；有限列 Steinberg 辅助商及环类域上的除点均不能代替。
+**原全局类。** R3746的2t+lenF=vdetA、R3754四交数在指定BK格；R3774全局p²可除及R3778两mixed高类首除全零已闭。R4444条件下两Hida差满秩未传原mean，R4412无条件十一列仍在。固定曲线、野层及一动机的其余入口见下文和完整索引。R3317、3321 对每个良素导子都取 $M_q$ 为 $q-1$ 去固定坏集，$J_q=M_q/\gcd(M_q,H_q)$。[惰性导子律](notes/2026-12-13-an-exact-law-for-the-untrimmed-tame-symbol-at-inert-conductors-and-an-identity-between-its-densities-and-those-at-fully-split-conductors.md) $\Pr(p^k\mid J_q)=(1+p^{-2})(1-p^{-5})^{-1}p^{-t_p-k}$，$t_p$ 为整个通常长度。已知 $J_q/\mathrm{rad}(J_q)$ 极限分布的支撑由且仅由有限主部素数生成。须证明该支撑不能有限生成。R3776、3780 表明，拟统一 $c_p$ 的定标一动机须包含原有理点的两个方向；有限列 Steinberg 辅助商及环类域上的除点均不能代替。
 
 R3301、3305、3309、3313 的[固定半阿贝尔行列式](notes/2026-12-13-the-complete-prime-conductor-second-symbol-is-one-fixed-semiabelian-frobenius-determinant-times-the-same-local-scalar-without-any-reduction-group-exclusions.md)直接以原曲线计算：任意良素数 $q$，每个大素数幂 $p^a\mid q-1$，原二阶模符号整数 $H_q(g)=\sum_j\binom j2 F(g^j/q)$ 满足
 $$
