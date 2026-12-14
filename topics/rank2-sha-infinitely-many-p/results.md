@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4116（An exchange-invariant diagonal reference with exactly zero first derivative for two fixed rational rank-two curves）**。满足真 tame 条件的共同四中心参考，其未重标调节子在反演下不变且首导为零，从而原两目标调节子的首导无需扣去参考首导。[完整证明](results/R4116-an-exchange-invariant-diagonal-reference-with-exactly-zero-first-derivative-for-two-fixed-rational-rank-two-curves.md)。
+
 - **R4112（Two fixed rational rank-two curves share one primitive diagonal reference and one good Hecke operator measures both original first derivatives）**。两条固定秩二曲线共享同一整本原 Kato 参考和一个固定 Hecke 观测；真实四阶 Hankel 秩恰为二加原非零首导个数，参考二阶块独立非零。[完整证明](results/R4112-two-fixed-rational-rank-two-curves-share-one-primitive-diagonal-reference-and-one-good-hecke-operator-measures-both-original-first-derivatives.md)。
 
 - **R3967（An integral short CM interpolation removes every old pole in characteristic zero and preserves the exact original central moment）**。线性数量的短 CM 同源及总高线性的整权，在特征零清除全部旧极，保留原中心矩的精确主部及全部其余扭极。[完整证明](results/R3967-an-integral-short-cm-interpolation-removes-every-old-pole-in-characteristic-zero-and-preserves-the-exact-original-central-moment.md)。
