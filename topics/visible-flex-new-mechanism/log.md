@@ -339,3 +339,5 @@
 
 - 2026-12-14 13:08:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。九真姿由旧实际法线样条作C²移位方向，独网法向点乘>.99850、位<.00003217、斜<.000818，物理83以内，仍差整时。
 - 2026-12-14 13:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [285实姿自选峰值](scripts/r940_a_variable_common_peak_inside_the_285_control_motion_with_separate_geometry_limits.py)。加入共同上限的精确近端步，只对谱误差浮动，管径和位移各守原天花板。
+
+- 2026-12-14 13:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [285内部四次实修](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md)。49292111228 17记录50对75.8、7189几何叶；臂外待同一285母表全部扇区。
