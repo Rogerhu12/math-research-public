@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：e38eb74e6bf07666e80d9687cd8e3eb773ec6310
+最近读过的提交：6faf2ab31621d40ebb5076c417bf0b358449f7b5
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。$E_{225}:y^2=x^3+225$ 的代数与解析秩均二。89主部为零（R1516），17、29、41主部有限（R1568）；有限计算不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留所有入口及完整证明链接。
 
@@ -69,10 +69,10 @@ $E_{-39}$ 固定十二次核、$E_{41}$ 全混合迹/闭圈矩/标记等分布�
 
 ## 新增数学结论
 
-### R3646：Eight cubic-twist Selmer groups vanish at the varying inert prime and the same physical Fermat angle has a unit constant
-
-在p≡2、5 mod9且p在19、37模上均非立方的绝对密度4/27素集，全部大p的8条F_{q^a p^b}（q=19,37；a,b=1,2）整个usual p∞ Selmer同时为0。Chan真3-isogeny矩阵满秩及BT任意素数CM逆定理给8个中心非零；Rosu完整整数、BF全rank-zero BSD和CT偶估值，将O(p^{7/6+ε})<p²变成研究p单位，不需平均例外。故固定F_q的整个Selmer/Sha在K(∛p)/K及Q(∛p)/Q原样保留；新分量全消而原Sha未消。唯一k=i(p+1)/3≡1 mod3上，四个真实零阶角与高导参考均达最小i/3，固定Taylor系数为p单位。所有惰p的3处补扭及真S₃ Artin残余已辨明；原高导的额外赋值仍待控制。[完整证明](results/R3646-eight-cubic-twist-selmer-groups-vanish-at-the-varying-inert-prime-and-the-same-physical-fermat-angle-has-a-unit-constant.md)。
-
 ### R4324：An upper bound for rank-zero transgression by relations among actual capitulation kernels and an exact test for growing mixed point directions
 
 在R4320有限真实点方向中，将各实际主化核K_{ℓ,n}视于同一原usual Sha，A_n为其相加关系群。完整rank-zero H²固定部指数的对数≤(t−1)log_p exp A_n+O(1)。饱和商C_n的G不变与A_n有界核余核；精确整算子∏_{j≠i}(h_j−1)杀C_n，固定高层augmentation的t−1次幂为零，再以真实范数转成完整cohom上界。任意固定混合线有ℓ(K_{ℓ,n})=Σ_{j≤n}m_{ℓ,j}+O(1)，m为新真点的有理圆分角色重数，故点秩无界恰需原usual可除类在此线逐渐主化。可剔除所有点秩有界方向；仍须排除剩余实际主化关系，且rank-zero transgression有界本身不排除纯Case I额外原Sha。[完整证明](results/R4324-an-upper-bound-for-rank-zero-transgression-by-relations-among-actual-capitulation-kernels-and-an-exact-test-for-growing-mixed-point-directions.md)。
+
+### R4328：Opposite growing mixed directions contribute only one actual capitulation kernel to the full rank-zero transgression bound
+
+R4324的真实cap关系可按Δ轨道计数：一对相反混合线先在实际点群中共同饱和，只贡献一个共同K_{o,n}。该对饱和商的G不变是自动反对角，反射字符(++)；固定层真范数及整群cohom使其H²的Δ不变、H¹的(−−)部分一致有界。旧H²类若在整饱和对中消失，沿两个核方向的值各为对侧完整点范数，混合高度迫有界；全轨道整合后只剩不同轨道间的实际相加关系。两纯cap有界且混合增长至多一轨道时，完整rank-zero H²指数有界，无须限制该轨道cap大小。仍未把任意额外原Selmer方向变成真不变rank-zero torsor。[完整证明](results/R4328-opposite-growing-mixed-directions-contribute-only-one-actual-capitulation-kernel-to-the-full-rank-zero-transgression-bound.md)。
