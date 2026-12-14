@@ -36,6 +36,8 @@
 
 ## D cap　真位置改形与同一共同度量
 
+[三镜四量联校](results/R940-opening-the-three-mirrors-with-four-quadratic-physical-corrections-and-the-entire-thickness-budget.md)。70μ位移与.0015斜率、四个零一变允许动全部镜、轴和窄条。校准参数界1.76、4.16倍斜率平方。真终曲率半径≥.298684即整管并有同刻双标>.300075和像正；未证全盘谱。
+
 [61线四向必付75.5333296 ppm](results/R940-four-directions-on-the-material-line-61-forced-the-joined-update-and-a-second-contact-remains-at-71.md)。整块跨界实改已穿过，现71边仍须75.2754578，49边须74.4570804。
 
 [实方向联压后的同一整球](results/R940-simultaneous-physical-corrections-from-the-matched-material-directions-on-the-sixteen-region-sphere.md)。改两端且联动逐结二喷。整球同一靶仍过75.75 ppm，合55和66后共689对过75.5。
