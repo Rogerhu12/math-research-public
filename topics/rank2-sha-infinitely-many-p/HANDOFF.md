@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：dd95cb55fb89c20453057d7a1432b1bbb357dc5d
+最近读过的提交：80d249e12c35d5236890e1fb722e825453827511
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -43,10 +43,6 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 
 ## 新增数学结论
 
-### R3836 — A fixed rational Betti cycle and two elliptic Dedekind factors for the actual prime-conductor second modular symbol
-
-固定有理 Betti 周期以两枚真正椭圆 Dedekind 因子读取原素导子二阶模符号，中心化权消去端点零频。[完整证明](results/R3836-a-fixed-rational-betti-cycle-and-two-elliptic-dedekind-factors-for-the-actual-prime-conductor-second-modular-symbol.md)。
-
 ### R3840 — Fixed smoothing of both elliptic Dedekind entries and the relative Gersten symbol in the original quadratic augmentation
 
 同一固定 theta 平滑把两个真实 Dedekind 因子送入相对 Gersten 符号，但绝对有限 étale Chern 在该无穷小特化严格为零。[完整证明](results/R3840-fixed-smoothing-of-both-elliptic-dedekind-entries-and-the-relative-gersten-symbol-in-the-original-quadratic-augmentation.md)。
@@ -54,3 +50,7 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 ### R3844 — One transverse CM unit graph of the two rank-zero functions gives the entire original prime-conductor modular symbol
 
 两个固定秩零函数的非实 CM 单位图以准确范数行列式读取完整原素导子模符号，分裂与惰性导子均保留原物理函数和高精度。[完整证明](results/R3844-one-transverse-cm-unit-graph-of-the-two-rank-zero-functions-gives-the-entire-original-prime-conductor-modular-symbol.md)。
+
+### R3852 — The native semiabelian determinant is a canonical prime-to-conductor summand of the marked Gersten Jacobian with zero angular character restrictions
+
+加入原两个有理点后，标记 Gersten 广义 Jacobian 有原半阿贝尔群的规范整直和项，但原角生成元在该项的限制为零。[完整证明](results/R3852-the-native-semiabelian-determinant-is-a-canonical-prime-to-conductor-summand-of-the-marked-gersten-jacobian-with-zero-angular-character-restrictions.md)。
