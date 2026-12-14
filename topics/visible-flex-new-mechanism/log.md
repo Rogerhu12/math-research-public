@@ -312,3 +312,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 16:29:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。将时控制暂压到128实样，分块组真方向压力，联动任意形角径二喷，范围扩大到75 ppm余250及其邻共1034对。真验仍用原生全多项式。更新角投影工流。
 
 - 2026-12-14 16:31:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [保面积下界及上谱的同一热流](results/R940-a-single-tensor-heat-flow-preserves-the-area-floor-and-upper-speed-up-to-linear-time.md)。两项损失均为时间一阶，平面放大极限只要末片有面积下触和最高上伸长即全局仿射，允许两触异地。 续全域位置和曲率。
+
+- 2026-12-14 16:34:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。同一靶及实位四个三次链接系数五轮二分76.477→73.451，另实测峰73.450024落在55.78125，焦.298684双号余.004977以上。仍缺整空间。

@@ -482,3 +482,34 @@ The worst sampled spectral price on these four grids drops from 78.26913 to 74.3
 | retained.npz | 436b439fcb749d585a576012d6b68d1cf45c6d3a0881066aab341f3fb4651b07 |
 | retested.npz | 38710d653651623e36f774c827c22c820be92bb5d79b2274f4349336598ddaa3 |
 | Tables | d963a82c6d5d1cdc3a1e109c13e0944fae6c5b7f2d07d6854021bde88e913476 |
+
+## Five dyadic subdivisions on the same four cubic links
+
+[Script](../scripts/r940_bisect_the_eighth_degree_material_chord_and_compare_with_true_cubic_interior_prices.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/1e8d398d0169b78749591aa238965c1495452565/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 1e8d398d0169b78749591aa238965c1495452565, [run 49332671877](https://github.com/Rogerhu12/math-research-public/actions/runs/49332671877), job 151805830925. Retain the same five positions at half clocks from 54.5 to 56.5 and their material maps from the four-link test. Apply de Casteljau subdivision to all three degree-eight matrix nets simultaneously. Their two signed comparisons and positivity persist under a common convex combination. At each site test both signed matrix quotients at each level. On any site whose initial price is already below a measured value elsewhere, its conservative initial test suffices. Include every endpoint and midpoint in the measured values. On the other sites evaluate the true normalized material chord including its rank-one correction against the physical matrix at all multiples of $1/32$. The columns $B_i$ give the resulting coefficient prices after $i$ subdivisions, in ppm.
+
+Over these four grids the conservative price changes from 76.47638 to 73.45027 ppm. The observed 73.45002 ppm occurs at time 55.78125, at $v=.16557142857143$ and $\phi=1.54897971114497$. A midpoint test at the same right clock on that grid reached only 73.14235 ppm. The squared denominator stays above .999999999969, the comparison control eigenvalues above .20023, and the two focal signs at .298684 have margins above .004977. All tests here are floating point at spatial samples. Time subdivision removes nearly all of the observed gap on this selection, while spatial enclosure and a proof of the whole tube are still needed.
+
+| Radial sites | Angles | Right clock | $B_0$ | $B_1$ | $B_3$ | $B_5$ | Measured | Fraction |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 7 | 720 | 55 | 67.60493 | 64.26441 | 63.93356 | 63.88276 | 63.86119 | 0.46875 |
+| 7 | 720 | 55.5 | 76.43280 | 73.24568 | 72.93845 | 72.88788 | 72.86050 | 0.46875 |
+| 7 | 720 | 56 | 76.18273 | 73.75247 | 73.49575 | 73.45027 | 73.45002 | 0.5625 |
+| 7 | 720 | 56.5 | 68.39469 | 67.08723 | 66.94326 | 66.92099 | 66.91204 | 0.4375 |
+| 10 | 960 | 55 | 67.58662 | 64.25178 | 63.91970 | 63.86884 | 63.84606 | 0.46875 |
+| 10 | 960 | 55.5 | 76.43280 | 73.24568 | 72.93845 | 72.89258 | 72.88379 | 0.46875 |
+| 10 | 960 | 56 | 75.03611 | 72.69542 | 72.45581 | 72.41639 | 72.40112 | 0.53125 |
+| 10 | 960 | 56.5 | 68.71967 | 67.18290 | 67.08427 | 67.06761 | 67.06392 | 0.46875 |
+| 11 | 1200 | 55 | 67.56768 | 64.55278 | 64.41592 | 64.39842 | 64.38475 | 0.5625 |
+| 11 | 1200 | 55.5 | 76.47638 | 73.31266 | 73.01958 | 72.97152 | 72.96019 | 0.46875 |
+| 11 | 1200 | 56 | 74.59128 | 72.21893 | 71.98277 | 71.94419 | 71.93133 | 0.53125 |
+| 11 | 1200 | 56.5 | 70.76649 | 69.24175 | 69.11933 | 69.09896 | 69.09857 | 0.46875 |
+| 9 | 1440 | 55 | 67.55243 | 64.28141 | 63.90528 | 63.84687 | 63.84574 | 0.4375 |
+| 9 | 1440 | 55.5 | 76.43722 | 73.26053 | 72.96326 | 72.91407 | 72.89903 | 0.46875 |
+| 9 | 1440 | 56 | 75.58088 | 73.25440 | 73.00538 | 72.96555 | 72.94496 | 0.5625 |
+| 9 | 1440 | 56.5 | 70.64433 | 69.11603 | 68.99558 | 68.97521 | 68.97485 | 0.46875 |
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16780217287 | d83b370d0ce082e5d471feabf4648780e26a321436c949269014e022ade9fee1 |
+| retested.npz | 1d8449bfd8f8bc5794df54e4a6ed331defadb079eac18daa697a0ec8a321a06a |
+| Tables | 2079e0101c664f68ddc99d4278c2af1ce2fd3bd763e962c9dc8427c1ff8dea47 |
