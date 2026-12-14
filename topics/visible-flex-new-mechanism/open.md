@@ -1,6 +1,6 @@
 # OPEN：完整固定度量闭族仍未完成
 
-整题仍未完成。[全局缺口](GAPS.md)区分四条输入。全142段在一个新共同g上已有79 ppm严格上界并保全时管与双位移；五个独立姿态已有全材1 ppm证书。第9固定g静态已精化到.0001620 ppm，幅度与真实换像仍缺。各条都尚未给出满足全部要求的同一固定g闭族。
+整题仍未完成。[全局缺口](GAPS.md)区分四条输入。全142段在一个新共同g上已有79 ppm严格上界并保全时管与双位移；五个独立姿态已有全材1 ppm证书。第9固定g静态已精化到.00004316 ppm，幅度与真实换像仍缺。各条都尚未给出满足全部要求的同一固定g闭族。
 ## 最终要交付的同一对象
 
 连通闭材料面M、固定g、空间C²连续的C²嵌入族F_t。全M×[0,1]相对Gram谱误≤1e−6，并在g、全部参数与时段固定后继续精化至solver／机器容差；全t reach≥.1D(F0)，同一t有δmat≥.3D(F0)且δE>0；完整可复现脚本及若干<5MB真网格。初g、初形、补帽、genus自由；只用初D0量规，不另锁全部Dt。有限失败不是全类否证；纯重标的恒像δE=0。
@@ -9,7 +9,7 @@
 
 [固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同g实际.00004316 ppm，续剩余径向峰。自由g动态基底幅.04实际.24299 ppm；96频局部场幅.038为.05312 ppm，均从下一幅续，九轮廓并行。大幅、真像及全时仍缺；整族79 ppm见D节。
 
-[纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：C3闭球幅.015实际.01497 ppm，幅.016实际.07623 ppm、真对跖弦.03534；续完整g动态基底和小步。全g仍在选，宏幅、平端匹配和真换像均缺。
+[纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：C3闭球幅.016动态完整g实际.01077 ppm、真对跖弦.03536；续.017起与径向峰。全g仍在选，大幅及真换像转移仍缺，平端只为一条可选接口。
 
 [三GC缺陷到实际度量与曲率](results/R940-three-gauss-codazzi-defects-control-the-actual-polar-metric-and-curvature.md)：正则极点带权双积分无指数损失，含全部Codazzi、Gauss及实际腰修正；须包全域残差和角一导，尚无候选严界。
 
@@ -73,9 +73,9 @@
 
 ## 共同完成门
 
-任一路都必须在同一对象上取得完整共同g、全时厚度、同一时刻的材料幅与像改变。随后固定g/参数/材料钟/时段，做独立空间和时间精化并控制全部未采点，连续两号法球余量与覆盖误全部付清。最后实际网格与复现文件按README验收。预算、环境故障或某分支失败都不是停点，保留回执并改输入继续。
+任一路都必须在同一对象上取得完整共同g、全时厚度、同一时刻的材料幅与像改变。随后固定g/参数/材料钟/时段，做独立空间和时间精化并控制全部未采点，连续两号法球余量与覆盖误全部付清。最后实际网格与复现文件按README验收。预算、环境故障或某分支失败都不是停点，保留可续算状态并改输入继续。
 
-完整历史从[本轮之前的HANDOFF](notes/2026-12-07-handoff-before-the-complete-capsule-and-two-mode-gauss-branches.md)、results.md及其归档索引续读；已登记结论不重做。最新实际run、工件、规则已读SHA和原生真pull记录在HANDOFF。
+完整历史从[本轮之前的HANDOFF](notes/2026-12-07-handoff-before-the-complete-capsule-and-two-mode-gauss-branches.md)、results.md及其归档索引续读；已登记结论不重做。最新实际run、未入库工件哈希及复现参数在对应结论；HANDOFF只保留数学现状与最近规则已读提交。
 
 
 

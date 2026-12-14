@@ -299,3 +299,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 11:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [三十三姿全材权压](scripts/r940_full_label_forces_at_true_times_on_every_independent_quartic_position_and_the_recovered_metric.py)。恢复全物理后聚合所有时刻材料行，对同步首中和每个独立位置做全网残差修正，每步重消度量和两向曲率。
 
 - 2026-12-14 11:19:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。对弧速残差原函数作分尺度样条逼近再微分，保持四边迹和零边际，缩小高频迹向盘内传播的宽度。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+
+- 2026-12-14 11:19:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 C3完整动态g幅.016实际.01077 ppm，真对跖弦.03536，继续.017与已定位径向峰。
