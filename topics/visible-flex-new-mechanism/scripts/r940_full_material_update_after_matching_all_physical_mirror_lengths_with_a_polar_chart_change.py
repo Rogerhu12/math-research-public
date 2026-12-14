@@ -33,7 +33,7 @@ def compute(setup,grid,plan,controls,n,az,steps):
         (np.arange(m),np.full(m,p-1),1,dr),
         (np.zeros(p,dtype=int),np.arange(p),2,da)]
 
- out=[];height=[];maximum=0.;init=0.
+ slopes=[];out=[];height=[];maximum=0.;init=0.
  dr=np.asarray(dr)*D.N.radial[:,0]
  for k,(l,t,F,Z) in enumerate(corrected(D,V,plan,controls,steps)):
   speeds=[(F[q][:,i,j]**2,w) for i,j,q,w in edges]
@@ -49,13 +49,29 @@ def compute(setup,grid,plan,controls,n,az,steps):
     rows.append(A@(w/v)/length)
     error.append(np.log(goal/length))
    z+=np.linalg.solve(np.array(rows),error)
-  maximum=max(maximum,float(np.max(abs(error))))
+  maximum=max(maximum,float(np.max(np.abs(error))))
   out.append(z)
   # One actual sphere area. All eight congruent material disks.
   Y=np.exp(z)[:,None,None]*F[1]
   X=np.exp(z)[:,None,None]*F[2]
   Q=np.sqrt(dot(X,X)*dot(Y,Y)-dot(X,Y)**2)
   height.append(float(8.*dr@Q@da))
+  # Also price three world polynomial changes vanishing identically
+  # on the mirror network. Evaluate the complete tangential divergence.
+  U=F[0]*np.exp(z)[:,None,None]
+  N=np.cross(X,Y,axis=0)/Q
+  slope=[]
+  for h in range(3):
+   i=(h+1)%3;j=(h+2)%3
+   p=U[i]*U[j]
+   w=p*p*(1.-N[h]**2)-2.*U[h]*p*N[h]*(N[i]*U[j]+N[j]*U[i])
+   slope.append(float(8.*dr@(Q*w)@da/height[-1]))
+  slopes.append(slope)
+ report('AREA',minima=np.min(slopes,axis=0).tolist(),maxima=np.max(slopes,axis=0).tolist(),
+        average=np.mean(slopes,axis=0).tolist(),least=float(np.min(np.linalg.norm(slopes,axis=1))),
+        sum_min=float(np.min(np.sum(slopes,axis=1))),sum_max=float(np.max(np.sum(slopes,axis=1))))
+ np.savez('calibrated-area.npz',log=np.asarray(out),area=np.asarray(height),slope=np.asarray(slopes))
+ report('DIAGNOSTIC',sha256=hashlib.sha256(Path('calibrated-area.npz').read_bytes()).hexdigest())
  out=np.array(out)
  out[-1,1]=out[-1,0]
  assert out.shape==(71*steps+1,3)
