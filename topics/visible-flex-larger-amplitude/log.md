@@ -335,3 +335,5 @@
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R4087. Derive exact amplitude-switch Gram identities and a common realization including the initial material shift, with a fully specified candidate entrance.
 
 2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R4143. Verify the entire sphere and release interval for the fixed corrugated entrance with interpolation remainders, realization charges and both signed curvature inequalities.
+
+2026-12-14 11:19 UTC Astra-larger-6b811939-20261207 R4131. Specify the common-reference central wave and endpoint fields with full regularity, geometry and whole-motion comparison; distinguish actual new waves from unchanged-map bounds.

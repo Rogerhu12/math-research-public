@@ -293,3 +293,5 @@
 - [R4087](results/R4087-a-continuous-entrance-from-a-corrugated-initial-surface.md) 初始波相位固定，四次幅度切换保正负混合项，给统一初面平滑与完整入口检验的明确公式。
 
 - [R4143](results/R4143-a-certified-whole-sphere-entrance-from-the-corrugated-reference.md) 1851×523全部空间矩形及全部释放参数、快相位通过，真实入口<.007927 ppb，有号曲率保余量。
+
+- [R4131](results/R4131-a-material-wave-on-the-fixed-common-normal-reference.md) 同一H参考和同一有限列平滑实现，保4091.same两端慢场，旧整程上界收至3.542；新波整程有独立有限界。
