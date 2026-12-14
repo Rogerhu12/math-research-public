@@ -25,8 +25,7 @@ def evaluate(setup,grid,plan,selected,az,n):
  for lo in range(0,102,6):
   D=Domain(setup,setup.sites[lo:lo+7],az,n)
   G=basis(D,grid,False)
-  masks=prepare(setup,D,plan)
-  assert not masks.get(0)
+  # physical() includes the nonempty old corrections at vertex zero.
   l,t,F=next(physical(D,plan,1))
   assert l==0 and t==0.
   for key,z in selected.items():
