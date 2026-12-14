@@ -24,7 +24,7 @@ B [整帽与全局缺口](GAPS.md)。全纬实盘>44.8%，余一盘须同g。
 
 ## C　五姿接续
 
-[真短段与前史](notes/R940-shared-physical-changes-and-a-continuous-interval-at-the-sixteen-level-ninth-position.md)。全五姿及9、27各扩±.00003，分离网全时.99736 ppm、焦.99989。[三镜去标一阶系数等于峰法速](results/R940-registration-cannot-reduce-the-first-order-image-change-on-a-three-mirror-interval.md)。[整十六段实靶360 ppm](results/R940-a-single-explicit-central-metric-on-the-entire-corrected-motion-of-embedded-spheres.md)。同一五档实改运动全域对原中央第一式误<360 ppm。[十六整段实改全嵌入](results/R940-the-five-compact-correction-files-retain-full-embedding-both-displacements-and-cylindrical-support.md)。五档焦修正后全域柱量改<.001501，圆柱支撑比>.396、末段材>.30012D兼像正。尚缺全域焦和1 ppm。
+[六整短段共靶全材1 ppm](results/R940-six-true-moving-intervals-at-all-five-spheres-share-one-ppm-and-the-entire-tube.md)。原十六层五姿各自仿射段（中央两支）|s|≤1/2同时管≥.298654，末段非中每时材>.89644773兼像正，尚缺跨段与冻结精化。[整十六段实靶360 ppm](results/R940-a-single-explicit-central-metric-on-the-entire-corrected-motion-of-embedded-spheres.md)。同一五档实改运动全域对原中央第一式误<360 ppm。[十六整段实改全嵌入](results/R940-the-five-compact-correction-files-retain-full-embedding-both-displacements-and-cylindrical-support.md)。五档焦修正后全域柱量改<.001501，圆柱支撑比>.396、末段材>.30012D兼像正。尚缺全域焦和1 ppm。
 
 ## D cap　整闭球实位移
 
