@@ -1,0 +1,244 @@
+{
+  "source": "08c19bb8a497072e68c461cfb27baa27a33ded4a",
+  "run": 49402267312,
+  "archive": {
+    "id": 16818468280,
+    "digest": "sha256:668b968a4bad448f83c0678b216e4b3c79ca6a4bd4c7cf72f3e9e63d8539eb5d"
+  },
+  "configuration": {
+    "work_az": 192,
+    "work_rad": 5,
+    "fine_az": 480,
+    "fine_rad": 9,
+    "waist": 40,
+    "reach": 0.29866,
+    "support_matrix": [
+      1,
+      1,
+      0.0491648
+    ],
+    "support_floor": 0.00001,
+    "focus_cap": 0.99995,
+    "radius_cap": 1.49329,
+    "mu": 4.977457018742262,
+    "minimum_mu": 0.00001,
+    "iterations": 60,
+    "seconds": 2400,
+    "step_position": 0.01,
+    "target": 5e-7,
+    "exchanges": 35,
+    "exchange_sites": 72,
+    "initial_state": "macro-warm.npz",
+    "initial_sha256": "9133226248bdd7b345d20c481a3788f411033be8c301391e4ce13de4f62c03c8",
+    "linear_focus_cap": 0.9997,
+    "linear_radius_cap": 1.493288,
+    "roundoff_focus_tolerance": 5e-13,
+    "verify_az": 640,
+    "verify_rad": 11,
+    "radius_exchange_sites": 72
+  },
+  "initial": {
+    "iteration": -1,
+    "work": {
+      "peak": 0.13392186478656515,
+      "rms": 0.03453852223055224,
+      "site": [
+        0.9376,
+        0.7853981633974483
+      ],
+      "mean_meridian": [
+        0.33463087034480027,
+        2.023309065368567
+      ],
+      "mean_angular": [
+        0.8708845651439446,
+        4.621185270955993
+      ]
+    },
+    "fine": {
+      "peak": 0.13419984837465615,
+      "rms": 0.034554480493666995,
+      "site": [
+        0.9422222222222222,
+        0.7853981633974483
+      ],
+      "mean_meridian": [
+        0.3340504851934388,
+        2.0233969026682637
+      ],
+      "mean_angular": [
+        0.8708843506753979,
+        4.621073647382142
+      ]
+    },
+    "geometry": {
+      "focus": 1.0396721264060762,
+      "support": 0.05827456601601187,
+      "radius": 1.4932938220428653,
+      "min_determinant": 0.7132757678846148,
+      "chord": 0.8964847606390084,
+      "mark_error": 0,
+      "relative_determinant": 1
+    },
+    "accepted": false,
+    "elapsed": 10.858592079999994
+  },
+  "accepted_steps": 6,
+  "last": {
+    "iteration": 5,
+    "accepted": true,
+    "geometry_repair": false,
+    "alpha": 0.5,
+    "direction": {
+      "mu": 0.2505076344767064,
+      "active": 7253,
+      "dual_iterations": 4500,
+      "dual_success": false,
+      "linear_violation": 0.00008772303396126571,
+      "mark": 4.607859233063394e-19,
+      "row_scale_range": [
+        1.8252316661061136,
+        6539.004120543891
+      ],
+      "dual_gtol": 1.529284859843189e-12,
+      "reused_rows": 7047,
+      "dual_status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+    },
+    "work": {
+      "peak": 0.08065385243427972,
+      "rms": 0.014427196037819558,
+      "site": [
+        0.974,
+        0.40906154343617096
+      ],
+      "mean_meridian": [
+        0.3335017732636314,
+        1.994455301553092
+      ],
+      "mean_angular": [
+        0.8625875150695219,
+        4.656952093442243
+      ]
+    },
+    "fine": {
+      "peak": 0.08147032891315237,
+      "rms": 0.014430854230607786,
+      "site": [
+        0.9766666666666667,
+        0.40906154343617096
+      ],
+      "mean_meridian": [
+        0.3325166232346632,
+        1.9944931619746042
+      ],
+      "mean_angular": [
+        0.8625866721595399,
+        4.656595320034933
+      ]
+    },
+    "geometry": {
+      "focus": 0.9997464233297774,
+      "support": 0.05840641889272831,
+      "radius": 1.493287464416178,
+      "min_determinant": 0.7586632606988176,
+      "chord": 0.8964847606390084
+    },
+    "position_change": 0.0734182499777002,
+    "elapsed": 3538.549378048,
+    "memory": 3833.52734375
+  },
+  "holdout": {
+    "az": 640,
+    "rad": 11,
+    "radial": 1122,
+    "angular": 641,
+    "original": {
+      "peak": 1.2501680297153117,
+      "rms": 0.2826111079875386,
+      "site": [
+        0.18444545454545452,
+        0.9351146882950868
+      ],
+      "mean_meridian": [
+        0.3439613990576471,
+        2.0509303772751966
+      ],
+      "mean_angular": [
+        0.8692925776199258,
+        4.608824729928935
+      ]
+    },
+    "actual": {
+      "peak": 0.0812687701205678,
+      "rms": 0.014431287291230834,
+      "site": [
+        0.9772727272727273,
+        0.4098796665230433
+      ],
+      "mean_meridian": [
+        0.3318202859093094,
+        1.9944957250967723
+      ],
+      "mean_angular": [
+        0.8625866721378087,
+        4.657232163034978
+      ]
+    },
+    "geometry": {
+      "focus": 1.0021165314174298,
+      "support": 0.05840597550069977,
+      "radius": 1.493295727316887,
+      "min_determinant": 0.7586472507523743,
+      "chord": 0.8964847606390084,
+      "mark_error": 0,
+      "relative_determinant": 0.27713002467073783
+    },
+    "sampled_geometry_pass": false,
+    "position_change": 0.07341796643065386,
+    "fixed_metric": false,
+    "full_domain_certified": false,
+    "sha256": "db4d60b1604bab730b6f6317e3362a5e0c1abb053cb6624ffbbfeddb42b1ce6a",
+    "seconds": 10.283285550000073,
+    "memory": 3764.82421875
+  },
+  "checks": {
+    "derivative": {
+      "metric_relative": 0.0000010971290338521361,
+      "normal_relative": 8.289040110280917e-16,
+      "gradient_relative": 5.258535508081026e-16,
+      "geometry_relative": 3.2606514907785015e-8,
+      "epsilon": 0.000001
+    },
+    "separable": {
+      "saved_six_jet_errors": [
+        3.0470417855532617e-15,
+        3.1585845050585704e-14,
+        3.2585045772748344e-14,
+        1.3873346915715956e-11,
+        5.597744490160039e-13,
+        2.6982860390489805e-12
+      ],
+      "random_six_jet_errors": [
+        3.8050308177439273e-22,
+        2.0328790734103208e-20,
+        1.7628873214730126e-20,
+        6.938893903907228e-18,
+        6.505213034913027e-19,
+        1.3877787807814457e-17
+      ],
+      "paired_matrix_errors": [
+        1.7867101231145398e-22,
+        3.3881317890172014e-21,
+        7.173310272059856e-21,
+        1.734723475976807e-18,
+        2.168404344971009e-19,
+        1.734723475976807e-18
+      ]
+    },
+    "radius": 8.042916647358483e-17
+  },
+  "sha256": "db4d60b1604bab730b6f6317e3362a5e0c1abb053cb6624ffbbfeddb42b1ce6a",
+  "coefficient_sha256": "292e649515abbb199a1ecd1b8fc076c38b7d85fe2e7e8de3f140b9895af2154b",
+  "seconds": 3538.550322385,
+  "memory": 3833.52734375
+}
