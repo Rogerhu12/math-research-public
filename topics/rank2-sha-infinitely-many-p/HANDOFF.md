@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：9adf08b9aae79ab1c8c93b1c4bcdb94dab7513ca
+最近读过的提交：0a74e3f01942858b73ddf7127778a57e381ce88a
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -32,13 +32,12 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 数学计算只用公开仓库 Actions。运行环境可用时至少每小时实际 pull；每次 pull 后核根与课题 README，只读变更差异并登记提交。每条结论立即独立推送；非快进即 pull --rebase 重推。第六次终端断线11:43–13:28 UTC已恢复并重建部分克隆，13:29:48实际pull至aae898b9bcb95a2d9acf8478ba4b0d9994473e29；随后各原生登记继续pull，断线前最后所核为9e48a88f92638f1bd89d8e6aafa1f3bf16a2c278，R4388已推72d01f05c0e0f74b4164c7e41c4e22f6667ba268。第七次终端自13:50 UTC离线，继续API逐头核两README、expected-head快进保存和证明；API检查不冒充实际pull。两README blob仍为已读版本；最近所读提交见首行，恢复即实际pull补核。
 
-
 ## 新增数学结论
-
-### R4416：An oriented congruence between the original Rubin derivative and the quadratic midpoint from the exact primitive CM projection
-
-对 R4539 的同一个整 J 和 passive L⁰=(1/12)Σφ A^{p+1}，完整定向比较给特征零恒等 c_q=144q^{(p+1)/2}r_q(p+1)c₀/(pδ²)，c₀≡1/2 modp。三次互反与 σI=[η]I 确定真 F_q 字符 Dη⁻¹：低 Dη⁻¹ 极端为零，低 Dη 极端保留；共轭两项同号，raw12、前因子2、双极端2及 proper环类三重计数分别保留。好 Hecke multiplicity one 恢复包括q|n的全 CM 线。结合旧 r_q(p+1)≡−(q/p)U_q,p modp² 与 R4539，得到 (logγ/p)B′_q(0)≡−U_q,p/p modp；γ选真范一且 γ≡1+pδ modp² 时 B′≡−(U/p)/δ，解释两次六例 CI 的符号及3。Greenberg 1985 Th1 对两个有界有限导子、恒定根号+的真高中心值证明 c_q 特征零仅有限例外可零；未以中心根号+本身代替非零定理。模p单位及所需跨p上界仍未得。[完整证明](results/R4416-an-oriented-congruence-between-the-original-rubin-derivative-and-the-quadratic-midpoint-from-the-exact-primitive-cm-projection.md)。
 
 ### R3718：A single fixed proper modular parametrization traces the true inert Fermat differential to its original Rubin derivative
 
 反射族 ∇^sG_C(−s)^[p] 与 G_C(s) 同权；Coleman Bol 在稠密正整 s 特化为真过收敛，GPRJ Prop5.4 的共同严格邻域和垂直坐标恒等原理把全族降到 Fil₀。因此原 K_C=(2G′−logΘF)/L_C 是真过收敛权一，原 H_q,p 是真权二 cusp differential α。Coleman 的 U=pF⁻¹ 与 R3714 的全部 slope<1 恒等式逐个杀掉 SS 留数，α唯一来自固定 proper X₀(N) 的 H¹；其余可能分量仅 F-unit-root。固定 Φ=qπ₁−a_qπ_q+π_q² 的拉回 Φ*ω₀=q c_M f₀^[3q]dQ/Q；目标 E₀ 在惰性 p 的 Frobenius 全 slope½，故 Φ_*[α]=−degΦ/(q c_M)·288logγ/(pδ)B′_q[ω₀]，前系数对所有大p为单位。固定 tame Hecke 多项式在 proper H¹ 投到 f₀ 旧块后，B′_q=0 当且仅当该真实全 differential 有一个全局 dagger 原函数。所有映射及第二类杯积测试固定于 p 之前；未把 dagger 原函数称为代数函数，也未由有限固定系数对数冒推非零。[完整证明](results/R3718-a-single-fixed-proper-modular-parametrization-traces-the-true-inert-fermat-differential-to-its-original-rubin-derivative.md)。
+
+### R3722：A limit of two trace-free diagonal Abel–Jacobi values at balanced weights gives the original inert Fermat regulator
+
+对每个惰性研究p及正权 s=(p−1)p^j，构造同一真实共同 tame N 上 BSV2020 式(4)的整 étale 对角类 κ_{N,(0,s−1,s−1)}，经原旧测试和指定 f₀ 非临界根 α 得 Z_et；明确定义 Z=−N^{1−s}Z_et。匹配的两个普通分支 h=g⊗varpi⁻¹ 与负 Bol 正规化给解析周期 A_e(s)，原全部指标谱估计把两半权正规化移到单输入；平均 A′(0)=−L_Clogγ·B′/p，两 A_e(0) 均因原秩二中央因子零而为零。直接用允许实际N含27的BSV ThA（不套Huang平方自由层）保留四Euler、(s−1)!及N^{s−1}；p^s Euler商趋 K_α=(β/p)(1−β/p)²/[2(1+1/p)]≠0。故平均 Z/(p^s s!)趋 L_Clogγ·B′/(pK_α)，未缩放真log的极限再乘−1/N。Fil^{2s}使这项实际测试只读rank6 adjoint；原类整不保证变权投影分母有界。B′=0时真分子至少多 j−O_p(1) 位，仍须排除额外消失。[完整证明](results/R3722-a-limit-of-two-trace-free-diagonal-abel-jacobi-values-at-balanced-weights-gives-the-original-inert-fermat-regulator.md)。
