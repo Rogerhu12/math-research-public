@@ -16,7 +16,7 @@
 - [三GC缺陷到实际度量与曲率](results/R940-three-gauss-codazzi-defects-control-the-actual-polar-metric-and-curvature.md)：正则极点带权双积分无指数损失，含全部Codazzi、Gauss及实际腰修正；须包全域残差和角一导，尚无候选严界。
 
 - [过折点的双轴配准](results/R940-registered-image-distance-through-corners-of-the-physical-time-chain.md)。两轴在内时刻长度有别且各自左右速度保号非零，异时不同像即沿整条分段链配准像距与参数差双边可比。十六段若全嵌入，适用于绝对时间。
-- [四十区间全时低于79 ppm](results/R940-a-four-direction-test-and-the-true-endpoint-budget-on-the-40-span-closed-motion.md)。三镜全闭球、同一光滑靶，管≥.298672、材>.300157D且像正。任靶>77.64180913 ppm，同点任两价<77.60。
+- [四十区间全时低于79 ppm](results/R940-a-four-direction-test-and-the-true-endpoint-budget-on-the-40-span-closed-motion.md)。三镜全闭球、同一光滑靶，管≥.298749、材>.30018D且像正。任靶>77.64180913 ppm，同点任两价<77.60。 任意保端7 ppm空间三次改形仍过管与标。
 - [十六真四次段的全初径及第三轴](results/R940-the-true-initial-diameter-and-the-third-axis-on-all-sixteen-physical-quartic-pieces.md)。全初径<2.9868，末段1/1024材>.30012268D。嵌入时全链像全等当且仅当半程无符号参数相同，含中央姿。度量与全管尚缺。
 - [十六段实际轴距与半程换像](results/R940-the-two-actual-intercepts-separate-every-positive-time-on-the-sixteen-piece-quartic-chain.md)。换共端后每段两速反号且均离零；任意两个不同半程正参数的嵌入像不全等，末段去心1/1024上材>.89640645兼像正。管及度量仍待。
 - [联优物全时低于85 ppm](results/R940-a-free-common-tensor-on-the-entire-79-target-motion-and-two-enclosed-physical-prices.md)。同一光滑靶保全族，任靶>84.24559582，管≥.2986651，材>.30008D且像正。

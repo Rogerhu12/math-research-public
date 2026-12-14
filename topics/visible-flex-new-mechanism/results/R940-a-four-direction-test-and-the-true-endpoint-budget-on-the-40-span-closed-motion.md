@@ -139,3 +139,58 @@ Across 12240 pairs the initial calculation accepts 13088 angular boxes and 99185
 The original calculation also accepts 3576494 geometric leaves over 24480 separate cells. For the geometry use both signs in the same [principal curvature test](./R940-one-material-tensor-for-the-72-control-sphere-motion-with-a-sharp-two-pose-test.md) with radius $.298672$. Each of the full displacements from the original uncorrected position includes the compact terms. Enclose each Cartesian component by the maximum modulus of its six radial coefficients over the whole angular interval, then multiply the Euclidean norm of these three bounds by the physical scale. The result is strictly below $.00014$ on every cell at each vertex. Affine interpolation of the displacements, including along the original cubic links, and the second-half exchange extend this bound to all times.
 
 The strict spectral comparison gives immersion. The [one-sided position criterion](./R940-an-anisotropic-linear-flow-gives-a-larger-position-and-normal-window-on-all-142-links.md) now applies since $.00014<.0002174$ and $.2986651<.298672<.30$. This proves embedding and the full reach bound. Also $D_0<2.986436+2(.00014)=2.986716$, so $.1D_0<.2986716<.298672$. The separate endpoint and marked-pair calculation above applies, without requiring the old $.000107$ displacement allowance at either endpoint.
+
+## Stronger geometry at every time
+
+**Proved by interval arithmetic.** The same physical array has $D_0<2.98646$, $|Y_t|<2$ and reach at least $.298749$ on the entire family. In particular the ratio of reach to initial diameter exceeds $.100034$. The endpoint and critical-value argument above now gives a common time with $\delta_{\rm mat}>.30018D_0$ and $\delta_{\rm E}>0$.
+
+The [radius and size verification](../scripts/r940_global_curvature_and_size_for_all_equivariant_ambient_cubics_on_the_forty_span_motion.py) at 2a5ab0d63d0f87679dcab3649a20b3c7a626e67b is [run 49257060007](https://github.com/Rogerhu12/math-research-public/actions/runs/49257060007). For the initial pose form the exact radial Bernstein product for its squared norm on each cell, bound the angular polynomials by intervals and subdivide in radius or angle as needed. The squared radius lies strictly below $1.49323^2$ everywhere. For every original affine vertex and every cubic time control, bound each component by the maximum absolute radial coefficient on the angular interval. The norm of the three component bounds is below two after physical scaling. Convexity gives the entire temporal bound.
+
+| Parity of $j$ | Job | Cells | Initial leaves | Geometry leaves | Unresolved sign tests | Output SHA-256 |
+|---:|---:|---:|---:|---:|---:|---|
+| 0 | 151541302798 | 12240 | 12271 | 1904665 | 4 | f08e35aa4e16ee72b9e98545f7906cc0153111d7bee5cd0c27370ca09d897e4a |
+| 1 | 151541302336 | 12240 | 12272 | 1900387 | 0 | b9f1e93e3765d8be2489ea1675b8fa533fc922b3bff856abb17084401afc002e |
+
+The complete signed curvature check at radius $.29895$ is conclusive except at $j=4$, $k=19,20$, links 30 and 31. The [independent strip check](../scripts/r940_refine_the_small_curvature_strip_at_links_30_and_31_of_the_forty_span_motion.py) at 61e71352bc04c023bf31956a1a120f287fdd1098, [run 49262659447](https://github.com/Rogerhu12/math-research-public/actions/runs/49262659447), job 151560320006, covers $0\le j<10$, $16\le k<24$. It reruns every time link in both unresolved cells at $.298749$, accepting with 259 and 241 leaves respectively. Acceptance at the larger radius elsewhere implies the same bound at the smaller one. An inconclusive test at a larger radius gives no upper bound. The displacement and immersion already checked above allow the same one-sided criterion at $.298749$.
+
+## A uniform class of non-affine position changes
+
+Let $Y_t$ be this 40-span motion. Use the stricter geometry bounds above. Set $p=7\cdot10^{-6}$ and take any continuous family of maps
+$$
+     H_{t,r}(x)=x_r\left(1+a_r(t)+\sum_{j=1}^3 b_{rj}(t)x_j^2\right),
+       \qquad |a_r|,|b_{rj}|\le p.                                     \tag{3}
+$$
+Set all coefficients to zero at the two endpoints. Then the family $H_t\circ Y_t$ consists of embeddings continuous in spatial $C^2$. Every reach is strictly greater than $.298659>.1D_0$. At one common time $\delta_{\rm mat}>.30018D_0$ and $\delta_{\rm E}>0$. This conclusion is uniform in the functions in (3). Spectral fit of each modified motion requires a separate check.
+
+### Bounds on the world map
+
+Drop $t$ in the notation. Write $u=H-I$, where $I$ is the identity. On $|x|\le2$,
+$$
+           \|Du\|\le 13p=.000091=:\alpha,\qquad
+           \|D^2u\|\le12p=.000084=:\beta .
+$$
+Indeed the diagonal part of the first derivative has norm at most $p(1+|x|^2)$. The other part is $2\operatorname{diag}(x)b\operatorname{diag}(x)$, whose operator norm is bounded by its Frobenius norm, at most $2p |x|^2$. On two unit input vectors $v,w$ the second derivative is a sum of three vectors with components
+$$
+  2v_r\sum_j b_{rj} x_j w_j,\qquad
+  2w_r\sum_j b_{rj} x_j v_j,\qquad
+  2x_r\sum_j b_{rj} v_j w_j .
+$$
+Each vector has norm at most $2p |x|$ by Cauchy–Schwarz.
+
+For a convex region containing the original surface, these derivative bounds give the useful general reach estimate
+$$
+       \operatorname{reach}(H(Y))
+       \ \ge\ \frac{b(1-\alpha)^2}{1+\alpha+b\beta},
+             \qquad 0<b\le\operatorname{reach}(Y),\quad \alpha<1 .       \tag{4}
+$$
+Every image chord length is bounded below by the old length times $1-\alpha$, by integrating $Du$ on the chord, so it preserves embedding. For a unit normal $n$ to $Y$ at $x$, the new normal is $DH(x)^{-\top}n$ divided by its length. This length is at least $1/(1+\alpha)$. Decompose the image chord $H(y)-H(x)$ into $DH(x)(y-x)$ and a remainder of norm at most $\beta|y-x|^2/2$. Its absolute component on the new unit normal is therefore at most
+$$
+          \left(\frac{1+\alpha}{b}+\beta\right)\frac{|y-x|^2}{2}.
+$$
+This proves (4) by the two-sided chord criterion. Substituting $b=.298749$ gives the claimed $.298659$ bound.
+
+### The common displacement time
+
+The endpoints are unchanged. Every $H_t$ still commutes with the three reflections. On the penultimate axis the half-chord differs from $X_1$ by at most $pX_1(1+X_1^2)<.000056$. Hence the same final half-micro-unit interval in the endpoint proof is covered. The unchanged endpoint gain gives $\delta_{\rm mat}>.30018D_0$ on this interval since $.896484760639-.0000005>.30018(2.98646)$. The same critical-value argument for $\delta_{\rm E}$ applies.
+
+For the [cubic fit program](../scripts/r940_equivariant_world_cubic_deformations_of_the_forty_span_positions_and_the_independent_focal_retest.py), there are twelve coefficients at each of the 72 first-half vertices, linearly interpolated in time and reflected with exchange on the second half. This is a concrete finite-dimensional instance of (3) when the 7 ppm coefficient bound is respected and the center obeys the indicated exchange condition. The bound (4) also applies with other non-affine maps having the same derivative bounds on the enclosing ball.
