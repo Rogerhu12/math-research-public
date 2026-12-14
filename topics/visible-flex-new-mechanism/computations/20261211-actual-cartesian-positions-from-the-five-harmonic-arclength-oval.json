@@ -69,7 +69,7 @@
   0.958,
   1
  ],
- "continuation": "New static input search for the proved rotational-metric transfer theorem. Start from the true 16-layer large five-pose sphere and remove the angular dependence of its own metric, with two free radial profiles. All measurements use actual Cartesian two-jets. This does not claim that the existing common five-pose tensor is rotational.",
+ "continuation": "New static input search for the proved rotational-metric transfer theorem. Start from the true 16-layer large five-pose sphere and remove the angular dependence of its own metric, with two free radial profiles. All measurements use actual Cartesian two-jets. This does not claim that the existing common five-pose tensor is rotational. Use the self-adjoint arithmetic radial projection for the reduced conjugate-gradient equation, and impose the independently measured .99985 focal ceiling before every accepted step.",
  "perimeter_scale": 1.0477,
  "arclength_modes": [
   1.2862,
@@ -2444,5 +2444,6 @@
  "rot_guard": 0.9958,
  "rot_radius": 1.49321,
  "rot_mark": 0.300001,
- "rot_cycles": 12
+ "rot_cycles": 12,
+ "rot_projection": "arithmetic orthogonal projection in the Euclidean residual inner product"
 }
