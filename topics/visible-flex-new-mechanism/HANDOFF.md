@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：ca628ff190ff8f1ed94256ede55bf85150ded187。
+最近已读公开根与本题 README 的提交：d654035c240bd617c60a390981c4544f246e024b。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -28,7 +28,7 @@
 
 ## D cap　整闭球实位移
 
-[方形联合密度精配面积及三镜](results/R940-a-positive-density-on-the-unit-square-for-the-whole-area-and-the-three-exact-mirrors.md)。单位行列积分和四边正迹可显式同取，真极点正则且C²精配可C¹任逼。 [四边实盘](notes/R940-square-densities-and-the-shear-of-the-physical-octants.md)首试边误5.366、内>5600。续[四边带高频原函数](scripts/r940_a_full_angular_primitive_with_all_physical_mirror_jets_in_the_common_area_square.py)及[分尺度四边迹](scripts/r940_multiscale_zero_integral_traces_at_every_real_physical_edge_in_the_calibrated_area_square.py)。
+[方形联合密度精配面积及三镜](results/R940-a-positive-density-on-the-unit-square-for-the-whole-area-and-the-three-exact-mirrors.md)。单位行列积分和四边正迹可显式同取，真极点正则且C²精配可C¹任逼。 [四边实盘](notes/R940-square-densities-and-the-shear-of-the-physical-octants.md)首试边误5.366、内>5600。高频原函数54阶细网1372.76。续[分尺度四边迹](scripts/r940_multiscale_zero_integral_traces_at_every_real_physical_edge_in_the_calibrated_area_square.py)。
 
 [三轴后整时面积范围](results/R940-all-physical-areas-after-exact-mirror-calibration-from-one-integrated-form-per-cell.md)。所有真面积跨度<.000732，到极值中点改量<.000366。 续四标容限及剪切。
 
