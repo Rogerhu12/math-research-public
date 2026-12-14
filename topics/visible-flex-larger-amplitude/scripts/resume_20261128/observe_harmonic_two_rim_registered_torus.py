@@ -38,50 +38,15 @@ def select(record, keys):
 
 
 def domain(record):
-    result = density.domain_fields(record)
-    result.update(select(record,DOMAIN))
-    return result
+    return density.shared_domain(DOMAIN, density, select, record)
 
 
 def chart_statistics(rows):
-    if not isinstance(rows,list):
-        return rows
-    fields = {}
-    for row in rows:
-        phase = row["phase"]
-        for key, item in row.items():
-            if key=="phase":
-                continue
-            entries = enumerate(item) if isinstance(item,list) else ((None,item),)
-            for index, number in entries:
-                name = key if index is None else key+"["+str(index)+"]"
-                entry = fields.setdefault(name,{"present":0,"null":0,"finite":0})
-                entry["present"] += 1
-                if number is None:
-                    entry["null"] += 1
-                    continue
-                if not isinstance(number,(int,float)) or not math.isfinite(number):
-                    continue
-                entry["finite"] += 1
-                if key in ("central_points","axis_uses","unavailable_primary",
-                           "actual_height_chart_changes","unavailable_previous_at_change"):
-                    entry["sum"] = entry.get("sum",0)+number
-                if "least" not in entry or number<entry["least"][0]:
-                    entry["least"] = [number,phase]
-                if "greatest" not in entry or number>entry["greatest"][0]:
-                    entry["greatest"] = [number,phase]
-    return {"returned_phase_count":len(rows),"phase_extrema_and_counts":fields}
+    return density.shared_chart_statistics(math, rows)
 
 
 def chart_blocks(source):
-    if "central_height_transport" not in source:
-        return {}
-    raw = source["central_height_transport"]
-    if not isinstance(raw,dict):
-        return {"central_height_transport":raw}
-    return {"central_height_transport":{
-        key:(chart_statistics(value) if key in ("outer_by_phase","inner_by_phase") else value)
-        for key,value in raw.items()}}
+    return density.shared_chart_blocks(chart_statistics, source)
 
 
 def width_statistics(rows):
@@ -115,110 +80,32 @@ def width_statistics(rows):
 
 
 def full_width(source):
-    key="full_width_curvature_transport"
-    if key not in source:return {}
-    raw=source[key]
-    if not isinstance(raw,dict):return {key:raw}
-    return {key:{k:width_statistics(v) if k in ("outer_by_phase","inner_by_phase") else v
-                 for k,v in raw.items()}}
+    return density.shared_full_width(width_statistics, source)
 
 
 def rotating_readout(source):
-    if not isinstance(source,dict):return source
-    result=select(source,("physical_matching_edge","physical_cauchy_width","coefficient_identity",
-        "physical_phase_count","offset_count","outer_extent","actual_angular_nodes","actual_piece_radial_nodes",
-        "analytic_radial_velocity_equals_radius","all_material_signed_positivity_verified",
-        "all_principal_curvatures_verified","degree_one_and_complete_center_clearance_verified",
-        "continuous_whole_reach_verified","error","requested_phases","position_derivative_definition"))
-    for piece in ("0","1","2","3"):
-        if piece not in source:continue
-        item=source[piece]
-        if not isinstance(item,dict):
-            result[piece]=item
-            continue
-        facts=select(item,("maximum_normal_difference_from_original_tagged_sixjet",))
-        for key,values in item.items():
-            if not isinstance(values,dict):continue
-            facts[key]=select(values,("signed_sites","nonpositive_sites","baseline_nonpositive",
-                "baseline_failure_rotating_positive","baseline_positive_rotating_failure","minimum_raw",
-                "minimum_normalized","minimum_offset_axis_radius","minimum_offset_center_distance",
-                "minimum_word","negative_maximum_word","sites_with_offset_bound","sites_without_offset_bound",
-                "strictly_positive_offset_bound_sites","minimum_offset_interpolation_lower_estimate"))
-        result[piece]=facts
-    return result
+    return density.shared_rotating_readout(select, source)
 
 
 def grouped(rows, fields):
-    if not isinstance(rows,list):
-        return rows
-    groups = {}
-    for row in rows:
-        key = tuple(row[field] for field in fields)
-        groups.setdefault(key,[]).append({k:v for k,v in row.items() if k not in fields})
-    return [{"side_and_end":dict(zip(fields,key)),"physical_statistics":chart_statistics(items)}
-            for key,items in sorted(groups.items())]
+    return density.shared_grouped(chart_statistics, rows, fields)
 
 
 def collar_blocks(source):
-    result = {}
-    for key, grouping in (("true_cauchy_collars",("side",)),
-                          ("cartesian_collar_against_prescribed_metric",("side","upper"))):
-        if key in source:
-            result[key] = grouped(source[key],grouping)
-    return result
+    return density.shared_collar_blocks(grouped, source)
 
 
 def failure_blocks(reports):
-    if not isinstance(reports,list):
-        return reports
-    groups = {}
-    for row in reports:
-        key = row["side"], row["message"]
-        groups.setdefault(key,[]).append(row["phase"])
-    return [{"side":key[0],"message":key[1],"count":len(phases),
-             "first_phase":min(phases),"last_phase":max(phases)}
-            for key,phases in sorted(groups.items())]
+    return density.shared_failure_blocks(reports)
 
 
 
 def nonfinite_summary(fields):
-    groups = {}
-    for item in fields:
-        path = item["path"]
-        source = str(path[0]) if path else "(root)"
-        group = groups.setdefault(source,{})
-        kind = str(item["reported_ieee"])
-        stats = group.setdefault(kind,{"count":0,"first_path":path})
-        stats["count"] += 1
-        stats["last_path"] = path
-    return {"entry_count":len(fields),"fields_by_original_section_and_IEEE":groups}
+    return density.shared_nonfinite_summary(fields)
 
 
 def harmonic_conclusions(source):
-    if not isinstance(source,dict):
-        return source
-    summary=select(source,("regularity","physical_material_open_collar","evaluation_multiplier","error","requested_phase_count"))
-    for name in ("outer","inner"):
-        if name not in source:
-            continue
-        side=source[name]
-        if not isinstance(side,dict):
-            summary[name]=side
-            continue
-        result=select(side,("requested_phase_count","returned_phase_count","certified_continuous_annular_diffeomorphism_count","comparison_extrema"))
-        if "failures" in side:
-            failures=side["failures"]
-            if isinstance(failures,list):
-                grouped_errors={}
-                for item in failures:
-                    key=(item["type"],item["message"])
-                    grouped_errors.setdefault(key,[]).append(item["phase"])
-                result["failures"]=[{"type":key[0],"message":key[1],"affected_phases":len(phases),
-                    "first_phase":min(phases),"last_phase":max(phases)} for key,phases in grouped_errors.items()]
-            else:
-                result["failures"]=failures
-        summary[name]=result
-    return summary
+    return density.shared_harmonic_conclusions(select, source)
 
 
 def reduced_comparison(source):

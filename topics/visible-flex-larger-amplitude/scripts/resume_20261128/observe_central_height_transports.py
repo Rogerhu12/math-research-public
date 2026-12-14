@@ -32,50 +32,15 @@ def select(record, keys):
 
 
 def domain(record):
-    result = density.domain_fields(record)
-    result.update(select(record,DOMAIN))
-    return result
+    return density.shared_domain(DOMAIN, density, select, record)
 
 
 def chart_statistics(rows):
-    if not isinstance(rows,list):
-        return rows
-    fields = {}
-    for row in rows:
-        phase = row["phase"]
-        for key, item in row.items():
-            if key=="phase":
-                continue
-            entries = enumerate(item) if isinstance(item,list) else ((None,item),)
-            for index, number in entries:
-                name = key if index is None else key+"["+str(index)+"]"
-                entry = fields.setdefault(name,{"present":0,"null":0,"finite":0})
-                entry["present"] += 1
-                if number is None:
-                    entry["null"] += 1
-                    continue
-                if not isinstance(number,(int,float)) or not math.isfinite(number):
-                    continue
-                entry["finite"] += 1
-                if key in ("central_points","axis_uses","unavailable_primary",
-                           "actual_height_chart_changes","unavailable_previous_at_change"):
-                    entry["sum"] = entry.get("sum",0)+number
-                if "least" not in entry or number<entry["least"][0]:
-                    entry["least"] = [number,phase]
-                if "greatest" not in entry or number>entry["greatest"][0]:
-                    entry["greatest"] = [number,phase]
-    return {"returned_phase_count":len(rows),"phase_extrema_and_counts":fields}
+    return density.shared_chart_statistics(math, rows)
 
 
 def chart_blocks(source):
-    if "central_height_transport" not in source:
-        return {}
-    raw = source["central_height_transport"]
-    if not isinstance(raw,dict):
-        return {"central_height_transport":raw}
-    return {"central_height_transport":{
-        key:(chart_statistics(value) if key in ("outer_by_phase","inner_by_phase") else value)
-        for key,value in raw.items()}}
+    return density.shared_chart_blocks(chart_statistics, source)
 
 
 @lru_cache(maxsize=64)

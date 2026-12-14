@@ -37,20 +37,7 @@ def times(cfg):
     return nt,ch
 
 def pair_list(F,sign,quota):
-    p=F[:,0];n=np.cross(F[:,1],F[:,2]);n=n/np.maximum(np.linalg.norm(n,axis=1)[:,None],1.e-15)
-    nn=len(p);take=np.arange(0,nn,max(1,nn//4200));tree=cKDTree(p)
-    dist,near=tree.query(p[take],k=min(24,nn))
-    src=[np.broadcast_to(take[:,None],near.shape).ravel()];dst=[near.ravel()]
-    for k in (13,37,83,173,289,421,653,953,1207,1717):
-        src.append(take);dst.append((take*31+k*29)%nn)
-    a=np.concatenate(src);b=np.concatenate(dst);v=p[b]-p[a];dd=np.sum(v*v,axis=1)
-    ok=dd>1.e-14;a=a[ok];b=b[ok];v=v[ok];dd=dd[ok]
-    inv=2*np.abs(np.einsum("ij,ij->i",n[a],v))/dd
-    k=min(quota//2,len(a));top=np.argpartition(inv,-k)[-k:]
-    spread=np.linspace(0,len(a)-1,quota-k,dtype=int);use=np.r_[top,spread]
-    pp=np.stack((a[use],b[use]),axis=-1).astype(np.int32)
-    return pp,{"all_scanned":int(len(a)),"max_inverse":float(inv.max()),
-               "pair":[int(a[inv.argmax()]),int(b[inv.argmax()])]}
+    return fns.shared_pair_list(cKDTree, np, F, sign, quota)
 
 class Objective:
     def __init__(self,M,cfg):
@@ -93,12 +80,7 @@ class Objective:
         self.eval=jax.jit(jax.value_and_grad(loss,0))
 
 def config_key(d,cfg,p,z,nt):
-    obj={"domain":"R757 closed material field with two complete R763 shared rim jets/v1",
-         "source_sha256":p["source_sha256"],"design":d,"stage":cfg,
-         "coordinates_sha256":digest(z),"phase_nodes_sha256":digest(nt),
-         "time_rule":"vector natural cubic spline; zero initial coefficient vector"}
-    key=hashlib.sha256(json.dumps(obj,sort_keys=True,separators=(",",":")).encode()).hexdigest()
-    return key,obj
+    return fns.shared_config_key(digest, hashlib, json, d, cfg, p, z, nt)
 
 def main():
     ap=argparse.ArgumentParser()

@@ -214,3 +214,63 @@ class Basis:
                 transforms[key]=np.linalg.lstsq(mats[1],mats[0],rcond=1e-14)[0]
             ret[i]=sum(transforms[key][h-3,j-3]*q for j,_,q in rows)
         return ret.ravel()
+
+
+# Common driver formulas retain their caller-supplied dependencies.
+def shared_pair_list(cKDTree, np, F, sign, quota):
+    p=F[:,0];n=np.cross(F[:,1],F[:,2]);n=n/np.maximum(np.linalg.norm(n,axis=1)[:,None],1.e-15)
+    nn=len(p);take=np.arange(0,nn,max(1,nn//4200));tree=cKDTree(p)
+    dist,near=tree.query(p[take],k=min(24,nn))
+    src=[np.broadcast_to(take[:,None],near.shape).ravel()];dst=[near.ravel()]
+    for k in (13,37,83,173,289,421,653,953,1207,1717):
+        src.append(take);dst.append((take*31+k*29)%nn)
+    a=np.concatenate(src);b=np.concatenate(dst);v=p[b]-p[a];dd=np.sum(v*v,axis=1)
+    ok=dd>1.e-14;a=a[ok];b=b[ok];v=v[ok];dd=dd[ok]
+    inv=2*np.abs(np.einsum("ij,ij->i",n[a],v))/dd
+    k=min(quota//2,len(a));top=np.argpartition(inv,-k)[-k:]
+    spread=np.linspace(0,len(a)-1,quota-k,dtype=int);use=np.r_[top,spread]
+    pp=np.stack((a[use],b[use]),axis=-1).astype(np.int32)
+    return pp,{"all_scanned":int(len(a)),"max_inverse":float(inv.max()),
+               "pair":[int(a[inv.argmax()]),int(b[inv.argmax()])]}
+
+
+def shared_config_key(digest, hashlib, json, d, cfg, p, z, nt):
+    obj={"domain":"R757 closed material field with two complete R763 shared rim jets/v1",
+         "source_sha256":p["source_sha256"],"design":d,"stage":cfg,
+         "coordinates_sha256":digest(z),"phase_nodes_sha256":digest(nt),
+         "time_rule":"vector natural cubic spline; zero initial coefficient vector"}
+    key=hashlib.sha256(json.dumps(obj,sort_keys=True,separators=(",",":")).encode()).hexdigest()
+    return key,obj
+
+
+def shared_times_for(np, cfg):
+    times=np.linspace(0,np.pi/2,2*cfg["intervals"]+1)
+    if cfg["extra_check"]:
+        knots=np.linspace(0,np.pi/2,cfg["intervals"]+1);h=knots[1]
+        times=np.unique(np.r_[times,knots[:-1]+h*.2113248654,knots[:-1]+h*.7886751346])
+    return times
+
+
+def shared_loss_grad(digest, hf, join, np, time, self, z, publish):
+    m,b,d,t=self.m,self.b,self.d,self.t
+    F=join(m,b,d,t,z)
+    val,G=self.shoot.value_grad(F);val=float(val);G=np.asarray(G)
+    self.calls+=1
+    if not np.isfinite(val) or not np.all(np.isfinite(G)):
+        self.rejects+=1
+        return 1.e8+.1*float(z@z),.2*z
+    h=z[:hf.HARD];delta=self.cfg["hard_difference"];grad=np.empty(b.n);grad[hf.HARD:]=b.adj(G)
+    for j in range(hf.HARD):
+        which="central" if j==0 else (1 if j in (1,2,3) or 7<=j<13 else -1)
+        hp=h.copy();hm=h.copy();hp[j]+=delta;hm[j]-=delta
+        df=m.part(d,t,hp,which)-m.part(d,t,hm,which)
+        grad[j]=np.sum(df*G)/(2*delta)
+    reg=self.cfg["regularizer"]
+    val+=reg*(z@z)/b.n;grad+=2*reg*z/b.n
+    if publish and val<self.best:
+        self.best=val
+        if time.monotonic()-self.last_time>35:
+            self.last_time=time.monotonic()
+            self.notify({"stage":self.stage,"knot":self.knot,"phase":float(t),"design":d["id"],
+                   "call":self.calls,"physical_fermi_loss":val,"point_sha256":digest(z)},z,t)
+    return val,grad

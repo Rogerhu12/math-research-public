@@ -29,11 +29,7 @@ def filehash(path):return base40.filehash(path)
 def save_json(path,obj):return base40.save_json(path,obj)
 def join(m,b,d,t,z):return m.at(d,t,z[:hf.HARD])+b.val(z)
 def times_for(cfg):
-    times=np.linspace(0,np.pi/2,2*cfg["intervals"]+1)
-    if cfg["extra_check"]:
-        knots=np.linspace(0,np.pi/2,cfg["intervals"]+1);h=knots[1]
-        times=np.unique(np.r_[times,knots[:-1]+h*.2113248654,knots[:-1]+h*.7886751346])
-    return times
+    return fns.shared_times_for(np, cfg)
 
 class ShapeLoss:
     def __init__(self,m,b,shoot,d,t,cfg,stage,knot,notify):
@@ -42,28 +38,7 @@ class ShapeLoss:
         shoot.bind(d,t)
         self.best=np.inf;self.last_time=0.;self.rejects=0
     def loss_grad(self,z,publish=True):
-        m,b,d,t=self.m,self.b,self.d,self.t
-        F=join(m,b,d,t,z)
-        val,G=self.shoot.value_grad(F);val=float(val);G=np.asarray(G)
-        self.calls+=1
-        if not np.isfinite(val) or not np.all(np.isfinite(G)):
-            self.rejects+=1
-            return 1.e8+.1*float(z@z),.2*z
-        h=z[:hf.HARD];delta=self.cfg["hard_difference"];grad=np.empty(b.n);grad[hf.HARD:]=b.adj(G)
-        for j in range(hf.HARD):
-            which="central" if j==0 else (1 if j in (1,2,3) or 7<=j<13 else -1)
-            hp=h.copy();hm=h.copy();hp[j]+=delta;hm[j]-=delta
-            df=m.part(d,t,hp,which)-m.part(d,t,hm,which)
-            grad[j]=np.sum(df*G)/(2*delta)
-        reg=self.cfg["regularizer"]
-        val+=reg*(z@z)/b.n;grad+=2*reg*z/b.n
-        if publish and val<self.best:
-            self.best=val
-            if time.monotonic()-self.last_time>35:
-                self.last_time=time.monotonic()
-                self.notify({"stage":self.stage,"knot":self.knot,"phase":float(t),"design":d["id"],
-                       "call":self.calls,"physical_fermi_loss":val,"point_sha256":digest(z)},z,t)
-        return val,grad
+        return fns.shared_loss_grad(digest, hf, join, np, time, self, z, publish)
 
 def solve(loss,z0,b,cfg,probe):
     # Include physical second derivatives in the preconditioner of every roll mode.
