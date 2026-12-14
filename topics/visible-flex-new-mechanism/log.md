@@ -389,3 +389,4 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 11:55:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 九内部剖面保留完整 .04 状态，从 .041 续宏幅；冻结 g 精化线另行保留。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 11:55:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。直伸双号实核四姿，960角独网选步带正焦门79.546/72.028/73.323/34.448，初姿限制。
+- 2026-12-14 11:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实改第45姿后全闭球全时低于77.64 ppm](results/R940-a-single-physical-vertex-change-beats-the-four-direction-obstruction-on-the-entire-thick-motion.md)。保管≥.298749、材>.30018D且像正，低于原物任靶下界77.64180913。 49276854546 全域，49278844664 重验48改动。

@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [实改第45姿后全闭球全时低于77.64 ppm](results/R940-a-single-physical-vertex-change-beats-the-four-direction-obstruction-on-the-entire-thick-motion.md)。保管≥.298749、材>.30018D且像正，低于原物任靶下界77.64180913。
 - [一标量十次几何的整球坐标](results/R940-a-single-transverse-scalar-with-degree-ten-geometry-for-the-entire-nearby-thick-sphere.md)。母物沿 LX 直伸，图域全包 .002076 管，带各向支撑的邻姿均唯一成图。两阶喷十次矩阵给真整管，逆材料标签测全部谱。
 - [真物局部最优的峰网必含平衡直杆](results/R940-a-graph-of-peak-costs-on-a-locally-optimal-physical-motion-must-support-balanced-straight-bars.md)，其极顶至少三处不共线且二型为零。
 - [整个余盘所有角向材料长度](results/R940-the-entire-spindle-return-disk-can-keep-every-azimuthal-material-length-including-nonplanar-latitudes.md)。真全纬闭合并允许非平面，余两张量项和曲面法管仍缺；附两次完整自由盘求形的独立失败计价。
