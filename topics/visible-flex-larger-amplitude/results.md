@@ -335,3 +335,5 @@
 - [R4084](results/R4084-terminal-pressure-piece-single-signed-numerator.md) 固定压力初面 X 的第61段全域 <.371001 ppb，补齐 532 个高价条带，不增实际层。
 
 - [R4116](results/R4116-price-and-descent-on-the-full-pressure-movie.md) 同一个 R3732 压力运动 .43526<M_X<.494 ppb，含两冻结连接；参数严格比较扩至 s≤.887。
+
+- [R4128](results/R4128-measured-moments-for-two-unmodified-cubic-pieces.md) 固定 X 初面上未改第38/20段全域 <.431677/.421 ppb；保留实测余弦矩和正滤波分母的全部误差。
