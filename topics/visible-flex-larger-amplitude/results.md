@@ -405,3 +405,5 @@
 - [R4243](results/R4243-a-periodic-correction-that-retains-the-first-wave.md) 对保留旧波的双特征胞元给三阶周期校正的两条线均值充要条件及显式余项；仅用一元原函数，在第二波为零的领圈精确关掉。
 
 - [R4275](results/R4275-a-characteristic-wave-on-a-corrugated-common-reference.md) 给共同波纹初面上的显式特征波、精确部分Legendre关系、物理相位均值和全相位曲率充分条件。
+
+- [R4283](results/R4283-physical-primitives-and-an-integrable-phase-for-r4275.md) R4275的真实切向原函数显式闭合，并给共同材料相位的可积构造、非单位梯度尺度及其他钟相位误差。

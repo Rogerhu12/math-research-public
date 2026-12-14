@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 66fd814befd20a3e7e10bdd93bd0acf11f3f1f1c
+Latest README comparison: ca44e85e93101b369afbbb6f3031a4dd185e5ec4
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: 66fd814befd20a3e7e10bdd93bd0acf11f3f1f1c
 
 ## 最近结论
 
-[R4275](results/R4275-a-characteristic-wave-on-a-corrugated-common-reference.md) 给共同波纹初面上的显式特征波、精确部分Legendre关系、物理相位均值和全相位曲率充分条件。
+[R4283](results/R4283-physical-primitives-and-an-integrable-phase-for-r4275.md) R4275的真实切向原函数显式闭合，并给共同材料相位的可积构造、非单位梯度尺度及其他钟相位误差。
