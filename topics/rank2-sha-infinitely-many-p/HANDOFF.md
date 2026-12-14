@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：3610f555c5902237a5d86ba1c208bcc0e8390368
+最近读过的提交：1a80d0fc8f5a50957710b7f1757f6c0c26b58537
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -54,10 +54,6 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 
 ## 新增数学结论
 
-### R4156：A nonzero unit mass and its exact logarithm of three on the even Cayley projection of the Fermat nineteen source
-
-真实偶 Cayley 投影有非零有界单位质量及明确 log3 项；自对偶坐标会消掉该规范导数，原奇分量尚未非零。[完整证明](results/R4156-a-nonzero-unit-mass-and-its-exact-logarithm-of-three-on-the-even-cayley-projection-of-the-fermat-nineteen-source.md)。
-
 ### R4160：Each genuine primitive norm-four branch is minus one half of the original regulator and the two rank-zero twists are missed
 
 每条真 primitive 范数四分支的完整野表都等于原表的负一半，固定秩零二次扭的异号差被原旧向量精确消去。[完整证明](results/R4160-each-genuine-primitive-norm-four-branch-is-minus-one-half-of-the-original-regulator-and-the-two-rank-zero-twists-are-missed.md)。
@@ -81,3 +77,7 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 ### R4164：Two primitive quartic central periods survive on the actual Fermat nineteen test at sixteen
 
 真实范数十六旧测试保留两本原四次角的独立非零中心；母式精确暴露重新合回原角时的抵消。[完整证明](results/R4164-two-primitive-quartic-central-periods-survive-on-the-actual-fermat-nineteen-test-at-sixteen.md)。
+
+### R4168：A fixed split thirteen Hecke equation has a nonzero logarithmic right side on each surviving quartic branch
+
+固定分裂13的真 Hecke 方程在每条四次分支有非零且不依坐标规范的对数右端；十二非水平项完整保留，原平凡角的回合仍抵消。[完整证明](results/R4168-a-fixed-split-thirteen-hecke-equation-has-a-nonzero-logarithmic-right-side-on-each-surviving-quartic-branch.md)。

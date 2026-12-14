@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4168（A fixed split thirteen Hecke equation has a nonzero logarithmic right side on each surviving quartic branch）**。固定分裂13的真 Hecke 方程在每条四次分支有非零且不依坐标规范的对数右端；十二非水平项完整保留，原平凡角的回合仍抵消。[完整证明](results/R4168-a-fixed-split-thirteen-hecke-equation-has-a-nonzero-logarithmic-right-side-on-each-surviving-quartic-branch.md)。
+
 - **R4164（Two primitive quartic central periods survive on the actual Fermat nineteen test at sixteen）**。真实范数十六旧测试保留两本原四次角的独立非零中心；母式精确暴露重新合回原角时的抵消。[完整证明](results/R4164-two-primitive-quartic-central-periods-survive-on-the-actual-fermat-nineteen-test-at-sixteen.md)。
 
 - **R3991（A Frobenius-normalized Coleman connection for the primitive division shells and exact unit deletion of the entire high-Frobenius remainder）**。原除法壳有明确秩三 Coleman–Frobenius 实现；全开集原函数无一致收敛子列，真实旧平移及单位限制则完整恢复原测度，仍须原 Mellin 二阶。[完整证明](results/R3991-a-frobenius-normalized-coleman-connection-for-the-primitive-division-shells-and-exact-unit-deletion-of-the-entire-high-frobenius-remainder.md)。
