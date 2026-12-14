@@ -20,9 +20,9 @@ def smooth(x):
 
 
 def records():
-    nq=257
-    nr=2601
-    q=np.linspace(0,np.pi/2,nq); grid=np.linspace(0.,2.02,nr)
+    nq=769
+    nr=1401
+    q=np.linspace(0,np.pi/2,nq); grid=np.linspace(0.,.078,nr)
     p,X,Y=positions(0,grid,nq,source.load_inputs(),source.raw_layers()[0])
     def angular(v,odd):
         # Each Cartesian component has its true vertical mirror parity.
@@ -41,6 +41,7 @@ def records():
     def pair(H):
         return (G*dot(X,H)-F*dot(Y,H))/det, (E*dot(Y,H)-F*dot(X,H))/det
     cxx,dxx=pair(XX);cxs,dxs=pair(XY);css,dss=pair(YY)
+    k0_curv=np.linalg.norm(np.cross(Y[0],YY[0]),axis=-1)/np.linalg.norm(Y[0],axis=-1)**3
     gauss=(dot(XX,n)*dot(YY,n)-dot(XY,n)**2)/det
     valid=np.max(gauss,axis=1)<-.0001
     last=next((i for i in range(nr) if not valid[i]),nr)
@@ -50,7 +51,7 @@ def records():
     Dq=np.gradient(D,q,axis=1,edge_order=2)
     Dq[:,0]=Dq[:,-1]=0
     print('RAW_B_SECTION',grid[last-1],[(grid[i],gauss[i].min(),gauss[i].max())
-         for i in [0,2,12,30,100,300,600,1000,1500,2000]],flush=True)
+         for i in [0,2,12,30,100,300,600,800,1000,1200]],flush=True)
     arcl=cumulative_trapezoid(np.sqrt(G[0]),q,initial=0);ell=arcl[-1]
     s=(np.arange(18000)+.5)*ell/18000
     kval=CubicSpline(arcl,k[0])(s)
@@ -79,10 +80,15 @@ def records():
         return ax,w[1],rate.max(),cut,kap,tau
 
     ans=[]
-    for const in [.85,1.,1.15,1.3,1.45]:
-        for width in [.025,.05,.10,.16,.25]:
-            ax,ay,rate,cut,kap,tau=trace(const,width,.05,.014,1)
-            if rate>=3.05 or ax>.395:
+    for const in [-1.,.85,1.,1.15,1.3,1.45]:
+        for width in ([.05] if const<0 else [.025,.05]):
+            if const<0:
+                ax,ay,rate,cut=1.3751324,.8582773,float(k0_curv.max()),0.
+                kap=np.interp(s,arcl,k0_curv)
+                tau=np.zeros_like(s)
+            else:
+                ax,ay,rate,cut,kap,tau=trace(const,width,.05,.014,1)
+            if const>0 and (rate>=3.05 or ax>.395):
                 ans.append(dict(c=const,width=width,axis_x=float(ax),axis_y=float(ay),waist_rate=float(rate)))
                 continue
             b=np.interp(arcl,s,kap)*G[0]
@@ -99,6 +105,8 @@ def records():
             mesh=np.arange(len(U))*q[1]
             maxrate=rate
             stop=0
+            worst=0
+            first=[]
             for i in range(last-1):
                 dt=grid[i+1]-grid[i]
                 dis=np.maximum(abs(U),abs(V)).max()
@@ -126,10 +134,12 @@ def records():
                 tr=(Ed*B-2*Fd*C+Gd*P)/dd
                 sr=(abs(tr)+np.sqrt(tr*tr+4*dd0*dd0/dd))/2
                 maxrate=max(maxrate,float(np.max(sr)))
+                worst=int(np.argmax(sr))
+                if i<7:first.append([float(grid[i]),float(sr[worst]),float(mesh[worst]),float(U[worst]),float(V[worst])])
                 if maxrate>3.04:break
                 stop=i+1
             ans.append(dict(c=const,width=width,axis_x=float(ax),axis_y=float(ay),
-                      waist_rate=float(rate),cut=cut,first_failed_radius=float(grid[min(stop+1,nr-1)]),
+                      waist_rate=float(rate),cut=cut,first_steps=first,q_at_failure=float(mesh[worst]),first_failed_radius=float(grid[min(stop+1,nr-1)]),
                       traversed=float(grid[stop]),max_absolute_rate=float(maxrate)))
     print('CAP_CONTINUATION',json.dumps(ans),flush=True)
     return ans
