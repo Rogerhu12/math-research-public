@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [法经度角原函数与双极实物](results/R940-a-longitude-primitive-gives-closed-positions-the-true-strain-and-the-two-curvatures-through-both-polar-disks.md)。任意独立双极盘和自由标纬，在生成坐标条件下直接给整球位置，不必径向合口。角原函数给真实谱误与法向转角、主率，另余一个可调的整纬竖向函数。
 - [交替模极价和八个真管实母](results/R940-eight-smooth-references-with-a-true-rolling-radius-and-the-polar-price-of-their-alternating-modes.md)。每个调参窗半宽一微，静母全点 reach>.130D。第七组双镜位移除极率的线性增益约1.255，初径≤2.076、管≥.272，仍须非线性续幅。
 - [只用半转的整球角规范与三轨道证书](results/R940-the-entire-arclength-clock-and-the-quarter-shift-test-with-only-a-half-turn.md)。全部镜面对称均可放开。正反配准同时计不同的轨道中心，任一符号的四分之一圈凸下界只需三个轨道。
 - [双镜积分高度检验](results/R940-an-integrated-mirror-height-test-before-solving-the-positive-cap.md)。整角 Codazzi 积分和两镜同高给出肩前必要式。H≤5、短倾角 1.40 至 1.60、P′=.46 至 .49 的指定盒虽过长轴检验，仍不容单号混合项正帽。

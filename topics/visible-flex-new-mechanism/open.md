@@ -110,6 +110,8 @@
 
 ## D cap　Bour 闭环的全局共同度量
 
+[法经度角原函数与双极实物](results/R940-a-longitude-primitive-gives-closed-positions-the-true-strain-and-the-two-curvatures-through-both-polar-disks.md)。任意独立双极盘和自由标纬，在生成坐标条件下直接给整球位置，不必径向合口。角原函数给真实谱误与法向转角、主率，另余一个可调的整纬竖向函数。 续自由标纬真实改形。
+
 [双镜积分高度检验](results/R940-an-integrated-mirror-height-test-before-solving-the-positive-cap.md)。整角 Codazzi 积分和两镜同高给出肩前必要式。H≤5、短倾角 1.40 至 1.60、P′=.46 至 .49 的指定盒虽过长轴检验，仍不容单号混合项正帽。 [全腰增曲率试算](notes/R940-increasing-negative-curvature-across-a-whole-waist-before-the-cap-test.md) 短倾约1.45，落入排除盒；改混合项符号和正帽输入。
 
 [扩短轴整负腰与真极盘](results/R940-a-flared-whole-waist-and-two-unequal-polar-disks-on-one-smooth-sphere-metric-with-both-mirror-returns.md) 一静旋转球靶，腰外倾.6996且两侧整圈转正，两半径>1.53非脐极盘。已实现合域管≥1.01、腰材>3.01；七式严解两镜子午同长同高同J及全阶GC喷。正域镜间扇形尚缺，不宣称闭球。
