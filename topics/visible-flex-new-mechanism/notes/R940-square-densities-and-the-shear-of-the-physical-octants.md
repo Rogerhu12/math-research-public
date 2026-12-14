@@ -521,3 +521,25 @@ At radial cell 76 the old unmodified physical angular cells 109, 110, 111, 128, 
 |---|---|
 | Archive 16754208256 | 4b851e0233fca7f09b32904d34192eb3fd5b98b6b6988198d7ff4095a85dbc85 |
 | physical-direction.json | 8b4d8d5aecd9f4249f65eec18e39ce23511dbb8446d560373d8edece88207da1 |
+
+## A common Hermite reference including the missing polar interval
+
+[Program](../scripts/r940_a_fixed_hermite_reference_for_both_material_coordinates_including_the_last_polar_span.py) at 6cc8fa956beeb14052c36b87b2e2499229c13dfa, [run 49294448030](https://github.com/Rogerhu12/math-research-public/actions/runs/49294448030), job 151670021766. The reference grid in the test with a peak of 1126.57 ppm ended at $v=.9971428571428571$. Its next test reached $.9975$. Now use a single reference extending through $v=1$, in the frame with scales $L,C(1-v)$ where $L=2.285732426255858$ and $C=1.0477$. Compute both first derivatives of the three middle metric components directly from the real two-jet. Use the angular difference of the radial derivative for the mixed derivative. On the last span extrapolate from the seven radial samples to the pole with weights $(1,-7,21,-35,35,-21,7)$ and take an isotropic endpoint. The polar radial entry is .8692439284623348. Use both physical coordinates in a tensor product cubic Hermite interpolant with this extra endpoint.
+
+Freeze the nine actual graph fields, complete inverse charts, extra area coefficients and this Hermite reference throughout. Compute the small comparison tensor in the normalized frame of this reference and interpolate it as before. The last row below keeps **that same fitted tensor from the first row**, as well as every other input. The reported errors are direct evaluations at the moved labels.
+
+| Angular divisions | Radial labels per span | Center | Sampled peak ppm | Sampled peak on $v\ge .97$ |
+|---:|---:|---|---:|---:|
+| 1200 | 7 | First grid | 76.65216 | 63.99030 |
+| 1440 | 8 | Refit on second grid | 77.18627 | 63.87732 |
+| 1440 | 8 | Fixed first-grid center | 77.45444 | 64.41434 |
+
+The last peak is at time 37.5, $v=.269475$, $\phi=.38942658935123475$. The interval at the pole no longer dominates. The independent sampled price for this single common tensor is now close to that for the refit. This does not provide the missing uniform bound in the interiors of the cells, a smooth polar metric certificate, or the other time samples.
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16755321483 | 5f0a8a9570444cabd96839cc7be097646cfa49a0e5ebd95318da39d3ad69ee5b |
+| hermite-center.npz | 793af97adad1875fbb03fd5829981c45737b1ed36eb614ec668116d006c7f4a2 |
+| First-grid retest | dae8a7c3b52717012846d835af214e7056b3a0c29ed224cb7d3abbf1b065e7f5 |
+| Second-grid refit | ce2877aa6f487267ebaad313c8c31beb1d5f6f688078260f5289620a3059501a |
+| Second-grid test with first center | 8e9457aeb89e58c803b844924ab810612b94b00e01180badefd2bb76684a875d |
