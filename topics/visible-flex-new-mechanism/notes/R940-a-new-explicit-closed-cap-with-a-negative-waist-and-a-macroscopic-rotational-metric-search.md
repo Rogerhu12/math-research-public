@@ -101,3 +101,9 @@ D另在[两条等长经线必要门](../results/R940-a-minimum-outward-turn-and-
 将每步线性约束的正则二次问题写在4921个原始未知量中，以Hessian对角缩放变量、再按行范数缩放约束，使用固定OSQP 1.0.5。逐次输出未缩放线性违反量、缩放残差、两标误差和实际QP状态。没有把求解器的成功字符串当几何证；完整方向圆、新的真实半径平面、实际位置的焦/支持/行列式及独立复网仍决定接受。实现接口见[官方Python文档](https://osqp.org/docs/interfaces/python.html)及[设置文档](https://osqp.org/docs/interfaces/solver_settings.html)。
 
 工作角网160、接受400、独网560均含全部40个角基底结点；初物R=.285，实际焦门.999，线性向内门.996，最大单步实位.025。此阶段q(v),Q(v)仍自由，不能报告为冻结g的收敛。矩阵、可分离与成对行会包含新极高字段并先交叉核对，所有六喷仍来自同一位置函数。
+
+### 与已有非脐圆极和宽负腰输入的关系
+
+本页的正圆极采用的桶面局部模型已有[宽负腰、非脐极与七条镜面返回](../results/R940-a-flared-whole-waist-and-two-unequal-polar-disks-on-one-smooth-sphere-metric-with-both-mirror-returns.md)登记。新内容是把明确的极参数和六喷求值放入当前实际闭帽、核对整帽符号并证明这件全闭实物的管界；不另称通用极模型是新构造。另已有[常负腰及支撑中心曲线](../results/R940-a-constant-negative-waist-with-four-long-geodesic-mirrors-and-a-supported-curve-of-inward-centers.md)与[四镜等长闭帽](../results/R940-equal-meridian-lengths-on-all-four-mirrors-of-a-thick-sphere-with-the-exact-negative-waist.md)提供短镜负转超过1.10的真宽带，不重做其已证数值。
+
+当前显式帽的短镜负转仍过小，受[双镜等长必要负转](../results/R940-a-minimum-outward-turn-and-belt-width-for-two-equal-mirror-meridians.md)约束，须真实改变宽带或帽的角序，不能只换材料图。更强的.072D带宽结论另有两经线角差单调假设，不可无条件套到所有非脐正帽上。已启动的整帽位置与极高模式允许这些物理改变，尚未得到共同旋转度量。

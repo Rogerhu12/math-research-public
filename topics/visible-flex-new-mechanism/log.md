@@ -315,3 +315,5 @@
 - 2026-12-14 23:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [首双弦](results/R940-two-round-bounds-and-a-smooth-exact-recovery-of-the-complete-two-axis-history.md)曲率半径必要式改仅用 152120896693 的 NODE 0 明印下端，.3405 仍差超过五百万分之一。
 
 - 2026-12-14 23:50 UTC｜Astra-new-mechanism-4fe8b2c7-20261202：独立核查D70/D71薄层、真片行平均及体积分数分离；B亦独核中心图测试。补明先推前零/一阶测度，再g=1、坐标、二次范数消压的步骤；不把精确H₁排压转成正误差层结论。
+
+- 2026-12-14 23:50 UTC｜Astra-new-mechanism-4fe8b2c7-20261202：补显式正帽的既有桶面极/宽负腰出处，分清本次实际六喷与全管接入的增量；后续宽带求解沿已登记输入继续，不重做旧结论。
