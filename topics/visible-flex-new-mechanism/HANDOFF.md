@@ -24,7 +24,7 @@
 
 ## B global　固定度量与闭补
 
-[四个完整输入与缺口](GAPS.md)。[十一补实物三镜全弧校准](results/R940-calibrating-the-three-complete-mirror-arcs-on-the-macroscopic-eleven-patch-motion.md)全钟校成两经弧2.286702、腰1.534398，初径<2.986464748、管>.298649301、同刻材>.300146D及像正；全镜网同g，余盘剪切与固定输入精化待解。[保持原十一补物所有像](results/R940-three-nonconstant-mirror-curvatures-and-one-changing-arc-force-a-physical-shape-correction.md)的任连续改标有正底。
+[四个完整输入与缺口](GAPS.md)。[十一补实物三镜全弧校准](results/R940-calibrating-the-three-complete-mirror-arcs-on-the-macroscopic-eleven-patch-motion.md)全钟校成两经弧2.286702、腰1.534398，初径<2.986464748、管>.298649301、同刻材>.300146D及像正；全镜网同g，余盘剪切与固定输入精化待解。[保持原十一补物所有像](results/R940-three-nonconstant-mirror-curvatures-and-one-changing-arc-force-a-physical-shape-correction.md)的任连续改标有正底。[整端交换门](results/R940-a-continuous-symmetric-shape-path-forces-an-exact-exchange-isometry-of-its-endpoint-metric.md)迫初物有真换轴对合；原首两轴K不同，开放初二喷。
 
 ## C　整四次真物与固定度量加密
 

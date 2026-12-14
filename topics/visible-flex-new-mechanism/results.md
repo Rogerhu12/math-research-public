@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [整端交换门](results/R940-a-continuous-symmetric-shape-path-forces-an-exact-exchange-isometry-of-its-endpoint-metric.md)：任中间改形与连续重标下，固定首尾近等距迫逐镜保真的端等距。原十一补或校准物保三镜轴换时须改初轴二喷。
 - [十一补实物三镜全弧校准](results/R940-calibrating-the-three-complete-mirror-arcs-on-the-macroscopic-eleven-patch-motion.md)真整钟保双宏、管与精确镜网张量，定靶余盘尚缺。
 - [三镜与真实子午弧](results/R940-three-nonconstant-mirror-curvatures-and-one-changing-arc-force-a-physical-shape-correction.md)。十一/十二补初等距群有限，同一子午镜弧跨时长变迫任保镜材图>30.64 ppm，任连续材图仍有严格正底。另给真实三轴标定的初径界。
 
