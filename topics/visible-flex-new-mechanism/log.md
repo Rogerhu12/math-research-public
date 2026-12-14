@@ -42,3 +42,4 @@
 
 2026-12-14 20:58 UTC：独立R=.20输入支47步由.796575降.0670022，最大物理位移.083579、腰两标弦保持，峰移v=.98；到所需R=.29866焦约1.49321，明确不合格。源与16807897346归档哈希写入宏幅首姿笔记，继续实际恢复曲率输入。
 - 2026-12-14 20:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_refine_the_coupled_real_motion_at_internal_quarter_clocks_while_keeping_the_exact_target.py)。复原72姿精确到达H真物。每条四次链按四分钟重验过价与近焦，开真实插值新钟并加密验算。首轮第44.5钟出峰且焦越门，故不采用仅端价。
+- 2026-12-14 21:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md#seventy-two-positions-reaching-the-prescribed-comparison)。固定真H，整72姿实加位，复网整数误91.043→85.800 ppm，八分钟后90.116 ppm峰在44.5，另焦1.009822越门；不计全时成绩。

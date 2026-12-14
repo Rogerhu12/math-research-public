@@ -259,3 +259,17 @@ Freeze all data of the [two previous corrections](#two-physical-corrections-to-t
 | $44.5$ | 62.18816 | 55.72058 | 63.04993 | 56.41753 | 63.45082 | 56.30181 | 0.99670614 |
 
 Both remeasurement columns improve at each time. On $1200,10$ the initial errors across the original and three corrected positions are 91.27571, 94.77951, 83.30184 and 80.33252 ppm. The corresponding sequence at 44.5 is 85.01135, 72.27982, 63.04993 and 56.41753 ppm. On the third working grid the initial radius is 1.49322537, the initial axis half-chord difference is .89646251 and the largest focus among these poses is .99792251. These are samples, with no all-time, geometry or convergence claim.
+## Seventy-two positions reaching the prescribed comparison
+
+Use the unchanged [realized metric](../results/R940-one-real-comparison-surface-and-a-certified-bridge-at-the-middle-of-the-quartic-motion.md). Solve independently for a Cartesian addition to each of the first 71 integer positions in the 7222-dimensional space with 40 angular intervals and the same radial knots as the comparison correction. At time 71 use the prescribed comparison correction itself. The comparisons at the terminal samples agree to $1.1\cdot10^{-9}$ ppm. Add the piecewise linear interpolation of these fields to the original quartics. This reaches the comparison without adding a separate bridge. Each static search collects new direction cuts on its actual trial position and checks the quadratic metric at several fractions of the proposed step. It also remeasures signed principal curvature and the initial landmarks when accepting a fraction.
+
+| physical sample set | input error in ppm | trial error in ppm | trial focal ratio |
+|:---|---:|---:|---:|
+| 720 angular, 6 radial, integer | 90.11061 | 80.44460 | .997096 |
+| same spatial grid, quarter clocks | 90.59966 | 88.96790 | 1.007621 |
+| 960 angular, 8 radial, integer | 91.04340 | 85.80044 | .997016 |
+| same spatial grid, eighth clocks | 91.10950 | 90.11571 | 1.009822 |
+
+The focal maxima and metric maxima are recorded separately. At both time refinements the largest trial spectral error occurs at clock $44.5$. On the fine samples its material coordinates are $(.269475,.7592182246175333)$. The fine initial radius and axial difference are 1.493223405 and .8964676935. These are numerical measurements. Interpolating these independent corrections loses the focal budget between integers and recovers little of the knotwise decrease there. This trial is unsuitable for a whole-motion claim.
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/51e626d815aab389999e87fd98eb1d55283e1e8f/topics/visible-flex-new-mechanism/scripts/r940_one_fixed_induced_target_and_an_actual_half_motion_that_reaches_it.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/51e626d815aab389999e87fd98eb1d55283e1e8f/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49385075526](https://github.com/Rogerhu12/math-research-public/actions/runs/49385075526), job 151993810237. Archive 16807763912 SHA-256 01ad2ecbef8f38e4afc0caf0d3415647ca620cc171240b8876dc049488d8c5da. The fixed-motion.npz SHA-256 is 99c6d65f237794ee3c1a8ada3bb234c980223336102838df82d9ff741e5c14ff, control digest 29fa23557c46b243257d4d2d7e98b44627f54284c24d775fe00890041e428015.
