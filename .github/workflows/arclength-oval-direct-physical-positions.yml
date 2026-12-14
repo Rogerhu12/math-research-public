@@ -40,7 +40,7 @@ jobs:
           from pathlib import Path
           class NoRedirect(urllib.request.HTTPRedirectHandler):
            def redirect_request(self,*args,**kwargs):return None
-          api='https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16730231950/zip'
+          api='https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16731510296/zip'
           request=urllib.request.Request(api,headers={'Authorization':'Bearer '+os.environ['GITHUB_TOKEN'],'Accept':'application/vnd.github+json'})
           data=None
           for attempt in range(5):
@@ -59,18 +59,18 @@ jobs:
            except Exception:
             if attempt==4:raise
             time.sleep(5*(attempt+1))
-          assert hashlib.sha256(data).hexdigest()=='927c39e91fc6dc93367863412d967d22f4e70e2364459fd1e15b90b5fc82134b'
+          assert hashlib.sha256(data).hexdigest()=='c9f954bc64da89ff8bb45cf80101c10dac59c678b18f82ccce1565669a5aa513'
           with zipfile.ZipFile(io.BytesIO(data)) as archive:
            names=[n for n in archive.namelist() if n.rsplit('/',1)[-1]=='gc-state-00.npz']
            assert len(names)==1
            state=archive.read(names[0])
-          assert hashlib.sha256(state).hexdigest()=='9d7316aa5189e55fd101766be6d4b4587b6fe0e7dcfe0a5071adfe53c338dcc2'
+          assert hashlib.sha256(state).hexdigest()=='9c898a251578db7e936f0ea66ea0faace4d4253bfb91463820d2b63a5e502bf4'
           dest=Path('inputs');dest.mkdir(exist_ok=True)
           (dest/'gc-state-00.npz').write_bytes(state)
           print('Verified ninth-reference starting state',len(state),flush=True)
           
           PY
-      - name: Continue the one-control ninth sphere with an exact moving axisymmetric background
+      - name: Refine the same metric through frequency fifty-six without solution bias
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()

@@ -4,8 +4,8 @@
  "radial_intervals": 112,
  "pole_intervals": 41,
  "pole_terms": 10,
- "harmonics": 48,
- "angles": 101,
+ "harmonics": 28,
+ "angles": 81,
  "offsets": [
   0,
   0.173,
@@ -20,48 +20,27 @@
   0.713,
   0.933
  ],
- "check_angles": 193,
- "check_pole": 101,
+ "check_angles": 181,
+ "check_pole": 129,
  "amplitudes": [
-  0.03,
-  0.032,
-  0.034,
-  0.036,
-  0.038,
-  0.04,
-  0.043,
-  0.046,
-  0.05,
-  0.055,
-  0.06,
-  0.07,
-  0.085,
-  0.1,
-  0.12,
-  0.15,
-  0.2,
-  0.26,
-  0.34
+  0.03
  ],
- "iterations": 70,
- "damping": 1e-8,
- "tolerance": 2e-8,
+ "iterations": 100,
+ "damping": 1e-9,
+ "tolerance": 2e-9,
  "advance_tolerance": 0.00005,
  "curvature_soft": 4.4,
  "curvature_ceiling": 4.75,
  "curvature_weight": 0.0002,
  "regularization": [
-  1e-9,
-  1e-10,
-  1e-11,
-  1e-12
+  0
  ],
- "recovery_angles": 113,
- "recovery_pole": 51,
- "recovery_radial": 401,
- "ode_rtol": 1e-11,
- "ode_atol": 1e-13,
- "purpose": "Continue the one-control whole-sphere input search from the verified amplitude .03 state, using small amplitude increments, exact Gauss, and physical frequencies through 96. Subtract the exact axisymmetric background at every current metric; all baseline derivatives are included. The other two metric coefficients and h2 remain zero. Form the unchanged regularizer as a sum of Gram blocks and skip solver-only allocation on check/restore systems to control memory.",
+ "recovery_angles": 97,
+ "recovery_pole": 65,
+ "recovery_radial": 501,
+ "ode_rtol": 2e-12,
+ "ode_atol": 2e-14,
+ "purpose": "Continue the identical frozen ninth metric and fixed amplitude window through physical frequency 56, with nested knots at the remaining independent radial peaks. Remove solution-bias regularization, retain step damping, and reuse normal matrices for at most eight iterations while computing the current exact residual gradient and enforcing descent; rebuild on failure. Tighten actual position ODE tolerances and use a separate larger grid. No geometric input changes.",
  "ramp_knots": 17,
  "canonical_fit": true,
  "mean_profile_gauge": false,
@@ -174,21 +153,46 @@
   0.955,
   0.959,
   0.962,
-  0.965
+  0.965,
+  0.3955,
+  0.397,
+  0.3985,
+  0.4,
+  0.402,
+  0.404,
+  0.41,
+  0.414,
+  0.418,
+  0.422,
+  0.426,
+  0.43,
+  0.438,
+  0.886,
+  0.89,
+  0.894,
+  0.898,
+  0.902,
+  0.906,
+  0.91
  ],
- "partial_metric": {
-  "parameters": [
-   null,
-   0,
-   0
-  ],
-  "h2": 0
- },
- "rational_gauss": true,
  "restore": {
   "input": "inputs/gc-state-00.npz",
-  "sha": "9d7316aa5189e55fd101766be6d4b4587b6fe0e7dcfe0a5071adfe53c338dcc2"
+  "sha": "9c898a251578db7e936f0ea66ea0faace4d4253bfb91463820d2b63a5e502bf4"
  },
+ "frozen_metric": {
+  "parameters": [
+   -0.024804483503863144,
+   0.000003159077252478794,
+   0.018593234954351723
+  ],
+  "h2": -0.00001563263259224231
+ },
+ "free_amplitude": true,
+ "amplitude_window": [
+  0.015,
+  0.05
+ ],
+ "axisymmetric_metric_base": true,
  "normal_solver": "cholmod",
- "dynamic_axis_base": true
+ "normal_rebuild_every": 8
 }
