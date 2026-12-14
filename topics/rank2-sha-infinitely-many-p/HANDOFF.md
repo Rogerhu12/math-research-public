@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：cf57076fc1b27dbb3beeaf86866668d4b8bf389f
+最近读过的提交：8393ffde508773c6b54591d66b1b21ea1ac40ea9
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -34,10 +34,6 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 ## 新增数学结论
 
-### R4555：The entire signed inert Fermat digit to linear precision in the prime by short holomorphic Rankin–Cohen traces
-
-用原深壳、真holomorphic RC和共同Hasse精确取消作短权完整signed读数。p>4h+2时j=h+1,H=2h+1，双变量P_H(X,Z)=Z·Taylor_(总次数<H)(log X/Z)，每项X^lZ^t由真CM权1+(p+1)l、RC阶(p−1)t−2l实现，权2+2(p−1)(l+t)≤2+2(p−1)(2h+1)。D_(l,t)=binom(2(p−1)(l+t),(p−1)t−2l)恰损一p位；先U^(2j)取真壳，再A^−2(l+t)共同尺度使反角log的Hasse项全消，误差p^(2j−1)，以tame T_(p^(2j))替U保精度。除(−p)^j(p+1)后全Fourier modp^h等−288logγ/(pδ)B′ f₀^[3q]。首系数所有Hasse因子可删，外共同分母log O(ph)，保真周期且仍未有足够arch上界/跨p非零。[完整证明](results/R4555-the-entire-signed-inert-fermat-digit-to-linear-precision-in-the-prime-by-short-holomorphic-rankin-cohen-traces.md)。
-
 ### R4559：A convergent elliptic partial fraction expansion of the original inert differential and almost a prime of digits on one wild fibre
 
 对实际原f=β/ω证明全函数的收敛椭圆部分分式展开f=λ+Σ_(s∈S,n≥0)d_(s,n)X_n(P−s)，X_n=(−1)^nD^n x/(n+1)!，d=Res(ℓ^(n+1)β)；固定proper类使常数正是原B′标度λ、Σd_s0=0。R4551的真边界θ=1/[3(p+1)]范数≥−2跨过高度2形式群log逆半径1/(p²−1)，得每列在全ordinary域估值>−3且指数收敛。真实输出点固定的归一除点迹B_a本征a^(n+1)/abar，μ₃消x分布常数。p整Lagrange组合≤p个tame核消n<p−1、保λ，再一层wild便读p−4位；j层读j(p−1)−3。tame归一外分母log O(p logp)仅计标尺，仍须计实际有理近似在Hasse极附近的外分母。[完整证明](results/R4559-a-convergent-elliptic-partial-fraction-expansion-of-the-original-inert-differential-and-almost-a-prime-of-digits-on-one-wild-fibre.md)。
@@ -45,3 +41,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R3746：The two bare sign-minus CM diagonals span their true Selmer lines and the active finite quotient retains the original long factors
 
 用R3738实际非零被动几何类及Poitou–Tate的模p互补像，直接选定bare负号高权的真实BK有限线为原R4380另一整轴；active/passive局部表示及格一致，未靠奇偶猜轴。被动整个Selmer=Qp/Zp、compact局部化本原；active原square A(s_m)的另一signed群有限，故真BK余秩恰1。完整有限余项F_m与局部指数t_m满足2t_m+lenF_m=v detA(s_m)，深m时=2(v(Z_et/[N^(2m−1)(2m−1)!])−μB)，反向ar参数与正向ray参数只比较已证深处赋值。原usual总余秩r的严格核模p^a（a=1+v_p(2m)）真嵌入高权BK[p^a]，因此F_m实际含(Z/p^a)^(r−2)；原whole Sha无限则CM p-parity给r≥4。保留旧R1597/1604互连及4380全R格优先权，未从非零对角推出原始性。[完整证明](results/R3746-the-two-bare-sign-minus-cm-diagonals-span-their-true-selmer-lines-and-the-active-finite-quotient-retains-the-original-long-factors.md)。
+
+### R4436：Polynomial-size simultaneous Fermat determinants with all original poles removed and one integral identity matrix at a common split place
+
+将R3710固定前缀的见证同时化且多项式定量：每维k选Y=k³区间内k个真惯性行素、k个真列，所有原生范数O_q(k^45)，同一splitℓ∼Y^15上原H矩阵所有主子式的Smith极阶为−e_j（e_j≥288）。随机双子ternary树加b−s(c)分箱确保有向差首单位非范数；完整二阶矩保固定旧ray素ℓ，sixth-power CRT构成真列并保旧q、3色。取t=6ℓ²、M=t(t+1)，36次幂free的t+1与原全μ6²轨估值倍数36使T=MH/(1+MH)消所有旧entry极且在ℓ为I；全部新既约分母只在split，明确为(B+MA)/gcd(B,M)，与旧B互素。若选行全usual坏，每行仍真含i_r⁴，Hadamard迫新det分母log≥(23/2)klogk。未获新split逼近分母上界，不能由清旧极宣布完成。[完整证明](results/R4436-polynomial-size-simultaneous-fermat-determinants-with-all-original-poles-removed-and-one-integral-identity-matrix-at-a-common-split-place.md)。
