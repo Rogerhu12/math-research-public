@@ -1,0 +1,1 @@
+- 2026-12-14：读更新后的双根规则和原题，复核真实 Bernoulli/Cartier 输入；核 Jaswal 与 Bachmann 原稿的量词和预算。两库原生克隆 DNS 失败，授权连接保全文本；不改他会目录或 QUEUE。G1/G2 均开放。
