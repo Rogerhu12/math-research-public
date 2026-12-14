@@ -288,3 +288,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 11:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [三十三姿全开放](scripts/r940_joint_changes_of_all_thirty_three_independent_quartic_nodes_with_pointwise_metric_elimination.py)。以全时双接触及主率行联合移动首、中及全部独立四次结点；每个新物重算共同中心。
 
 - 2026-12-14 11:17:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。实际高角尾导补回全余项后，原(.46,180)半步峰从1811.10到384.34 ppm，较低一组369.02。
+
+- 2026-12-14 11:17:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。四边配准接保高角余项的实际面积原函数，比较四档边界延拓。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
