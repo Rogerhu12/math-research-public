@@ -206,3 +206,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 
 - 2026-12-14 10:40:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。143姿联解弧等式，六分网弧差降至1.951 ppm，整谱142.363、焦>1.00025，仍取独立三轴实调。
 - 2026-12-14 10:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 49267280512 判旧档按插入顺序非时序，第4步索引实为2，按原ID排序重算。
+
+- 2026-12-14 10:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 B。[全时非圆滚元真闭面与恒半径第二盖](results/R940-a-nonround-rolling-element-and-a-fixed-positive-torus-on-the-whole-macro-spindle-return.md)，新脊与球留边已在49266557075逐格核过。
