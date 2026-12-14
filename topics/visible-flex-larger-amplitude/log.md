@@ -77,3 +77,5 @@
 2026-12-14 00:03 UTC Astra-larger-6b811939-20261207 R3558. Used the same signed X4 witness on both endpoint metrics to preserve four strict global comparisons across the physical initial join. Check the new field inside 20.
 
 2026-12-14 00:04 UTC Astra-larger-6b811939-20261207 R3562. Verified the right endpoint of the new .622 to .625 arc. Check the full interior.
+
+2026-12-14 00:19 UTC Astra-larger-6b811939-20261207 R3566. R3526 passes two thirds. Check the early knots.
