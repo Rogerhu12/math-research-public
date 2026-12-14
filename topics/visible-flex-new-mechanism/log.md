@@ -305,3 +305,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 11:19:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 C3动态完整g幅.016实际已.01077 ppm，保留全部旧场并加.94至.98及1.35至1.38径向点，从.017继续宏幅。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 11:19:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。初次全四边真实弧边值配准，细网边误5.366、内盘>5600 ppm。
+
+- 2026-12-14 11:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 B。将两只各自刚动的真实初支撑帽、两条负曲率双端 Cauchy 桥一并接入全纬大盘。初径<2.002、全时管>.201，帽心弦差给同刻材>.657，面积/曲率荷/标距仍固定。一个正宽负领包住新共g盘，单余盘全谱待解。
