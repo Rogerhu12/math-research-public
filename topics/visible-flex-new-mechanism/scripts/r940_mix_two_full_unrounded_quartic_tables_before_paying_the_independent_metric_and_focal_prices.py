@@ -120,9 +120,7 @@ def main():
  setup=Files(cfg,af)
  plan=[]
  for filename in sys.argv[3:6]:plan.extend(json.loads(Path(filename).read_text()))
- cycles=int(sys.argv[6]);goal=float(sys.argv[7]);mu=float(sys.argv[8])
- target=goal*1.e-6
- cell_offsets=[];cell_centers=[]
+
  ids=[0,4,9,14,19,25,32,39,44,49,53,57,61,65,69,73,76,77,79,82,85,87,90,92,95,97,99,101,102]
  u=np.load('lifted-pressure.npz',allow_pickle=False)['x']
  assert hashlib.sha256(u.astype('<f8').tobytes()).hexdigest()=='5104762fbc49e079f61bc4bfadbf184415fd3d77f9badbbc4a0fc6083cfa0566'
