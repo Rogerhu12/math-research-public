@@ -48,3 +48,20 @@ $$
  \tfrac12\sum_i\|E_i\|^2+\sum_i\langle E_i,S_i\rangle .
 $$
 Twice this bounds the squared error in the projected physical incidence vector by strong convexity. The two contacts receiving the corrections can separately minimize their inner product terms. This is an exact mathematical bound with exact inputs. A floating evaluation of it in the search supplies a diagnostic, and cannot certify either the entire physical path or the inactive constraints.
+
+## The first 79208 signed matrices on the free quartic controls
+
+**Sampled trial.** [Source](https://github.com/Rogerhu12/math-research-public/blob/94dc26c5014c9ec7b418596b03ae0fcbb0945d30/topics/visible-flex-new-mechanism/scripts/r940_full_matrix_cone_projections_on_the_true_quartic_controls_with_movable_local_metrics.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/94dc26c5014c9ec7b418596b03ae0fcbb0945d30/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49307029216](https://github.com/Rogerhu12/math-research-public/actions/runs/49307029216), job 151714131605. Archive 16768100503 SHA-256 ae33e23d180f72fa3843acc7e141cfdfeb0237ec41cbe3d7035370381eeb6d42. The cone-quartic.npz SHA-256 is 5cf578fd158eacc543b322d6b05ccbbecf14450f16b7cdb5ed8bf08fc33ceb27, control digest f33abd3f0362c2fa11b5e027233e160a27e2092929ce202cf0a9014941e4c470.
+
+The source reads the first physical table of 285 controls, before its separate compact repairs, with row-major little-endian binary64 digest 6d8ad583b9fefbe9eb48a0aeb1eebdca50e45bc7b297ae11a64257aa31e28193. The target in the update is 73.5 ppm, the regularization input is .28, and each proposal gets 125 solver iterations. All old selections are retained. The count of 9901 selected labels includes repetitions. A comparison of step fractions $0,.08,.16,.32,.64,1$ uses the actual updated positions on the same 600 by 5 by 9 grid throughout, with a price of 75.558285 ppm on the starting table. The next set of competitors is sought on a *longer* trial step $\min(1,\max(.28,1.8s))$ for accepted fraction $s$. Thus a zero step can still expose fresh constraints.
+
+| Separation grid | New labels | Signed matrices so far | Accepted fraction | Comparison ppm |
+| --- | ---: | ---: | ---: | ---: |
+| 360 by 3 by 6 | 341 | 2728 | .08 | 75.427871 |
+| 420 by 4 by 7 | 596 | 7496 | .08 | 75.426004 |
+| 480 by 4 by 8 | 765 | 13616 | 0 | 75.426004 |
+| 540 by 5 by 9 | 2325 | 32216 | .16 | 75.247937 |
+| 600 by 5 by 10 | 2860 | 55096 | .16 | 74.965459 |
+| 720 by 6 by 11 | 3014 | 79208 | .16 | 74.795746 |
+
+The 960 by 9 by 14 audit returns **76.28029145 ppm** at $(v,\phi)=(.26914444444,.62013729985)$, with sampled focus .999323628 and maximum displacement .000124842371. The validation digest is 9b0310c31809eadebcd8378cab8fff977beefd30b4b85aecea329087a4a1faf9. The audit using the ordinary middle tensor instead gives 120.963714 ppm. Even after taking full signed matrices at all selected contacts, the finer grid costs about 1.48 ppm above the final step-selection grid. The price on that coarser grid would give a misleading improvement over the independently certified 75.75 ppm motion. These numbers give no continuum enclosure and the metric is still allowed to move in the search.
