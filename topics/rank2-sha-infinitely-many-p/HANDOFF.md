@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：a607192ba9dab26b47ecb082911eee0f66ebb6f6
+最近读过的提交：eee62c1044d8c52c2eaa80182a62d917ef50d270
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -41,10 +41,6 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 
 ## 新增数学结论
 
-### R3798：The original weight-three Rankin period against a cyclic reference with an exact single study-prime denominator
-
-在固定真实旧测试 W#=V9(Vq²−q⁻¹Vq)W/(1−q⁻¹) 上构造整的权三循环参考 P；Shahidi 边界线非零及逐处展开保证它在每个真特征线上皆非零。两 Steinberg 根都保留，完整 Petersson 比精确为 p⁻¹ Cq(1−a₃(G)⁻¹)L^(3q)(G×f,2)/L^(3q)(G×w,2)，其中 Cq 固定，3 处因子模 p 为2/3；显式保留 q 球、3 升层、迹、p 的 Iwahori 体积和 Dirichlet 校正。去掉3因子后的实际比属于二次自扭不变代数，清洁时维数2，并同时作用于 P、P* 的两整向量。整循环格虽满秩4，模 p 只有 Θw 一条线，故恰有3个非单位 Smith 因子，尚无指数上界；不能把逐根非零或两维不变代数当成原首层系数的单位性。该局部主块不假设包含完整的全局 Galois 共轭轨道。[完整证明](results/R3798-the-original-weight-three-rankin-period-against-a-cyclic-reference-with-an-exact-single-study-prime-denominator.md)。
-
 ### R3802：A fixed-tame integral Hecke transfer to the original Artin block and a stable native moment on each Steinberg root
 
 对原所有固定旧测试逐项构造 eH_s=A_s eH#，A_s 属完整实际整 good Hecke 环：3/q 惯性幂等的连续伪迹给有序单位参数，Jacquet 新向量归一化为非零 Gauss 和乘 Laurent 单项，3 处尾有限、q 处尾的固定 Artin 特化分母为单位，因而不从逐特征线整性冒充整格关系。另在完整真实三次 q 型中，两 Steinberg 根的原乘积于(n,3qp)=1、n<p/3有精确首矩 a_n=a_n(f)/(27(q−1))；其 T_mT_n 阵在Y²<p/3为单位下三角×diag(cJ(d))×转置，J=(ε id²)*(μ id)，故每根有≫√p个饱和真方向及非零中心值。真型的这些方向与有限 Artin 矩插值均不等同指定四维主投影。[完整证明](results/R3802-a-fixed-integral-hecke-transfer-to-the-original-artin-block-and-a-stable-native-moment-on-each-steinberg-root.md)。
@@ -52,3 +48,7 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 ### R4468：Both CM torus ends annihilate the actual weight-three Fermat Rankin product modulo a clean inert prime
 
 证明充分大 clean 惰性p处原第一位自动为零：完整实际 H_u=fV_(pNu)W 的 Fourier 壳为(1/36)Σ_(Na+pNb=n,u|b)s(a)a，包含轴项，O_K+O_K Fr在最大阶指数仅3。原Lie系数就是a；两旧CM端点分别带s⁻¹与s，CST全局周期因 L(d)L(dν)=0 严格消前者，后者在w^p上是同一值的p次幂。完整固定旧层的Sp主块为全部Aw_j、w_j^p；故投影后的目标delta边界为零，落回旧权一Artin空间，再由源端消去。保全部3/q非单位指标及裸ℓTℓ递推，p倍指标另由UH=−pK处理，直接在原整Fourier格得到eH#∈pS。R3802整Hecke转移给所有原旧测试同样消失；R3794因而给a_p(h)=0、原Ξ=0。固定CM主部另由Serre对偶得到共同meromorphic权一截面；未从首位消失推出whole usual异常。当前须追eH/p及原较高位，而不再把clean首位非零列作开放目标。[完整证明](results/R4468-both-cm-torus-ends-annihilate-the-actual-weight-three-fermat-rankin-product-modulo-a-clean-inert-prime.md)。
+
+### R4611：One unweighted second shell removes every genuine exterior Fermat prime at every foreign depth
+
+对每个非平凡旧立方旋转的真split外r，无大小限制即有 M_(3t+2)=∏_(i=0)^t E_(3i+2)E_(3i+1)，含单位根；单个原r²壳在任意异地深度消r，原乘子A₂=a_r²−r=3x(x−y)，全部因子≤2√(r/3)（另3）。同时消r≤X的一个真实下标保持所有p>2√(X/3)、p>3的异地单位读数，log B_X∼2X/3，11精确损失∼(11/180)Li(X)，补11深度只增O(X/logX)对数范数。有界壳r²>Qm另给M₁=E₁E₀及真整Bézout乘子1，未冒称该范围全深有效。固定Q,D反向Kane给几乎每个指定外r大量原素下标及(±144,0,0)三槽；原球面J_r=T³−3rT−r³−1的归一乘积及逆均有绝对谱界，但其整数分母∼∏r³，真实最高壳仍迫归一高度≫QR Y/log(2Q_*Y)。正向Kane固定域与(1,12)使Q_*≤log^B Y时一致，未推到固定m随Q_*增长。[完整证明](results/R4611-one-unweighted-second-shell-removes-every-genuine-exterior-fermat-prime-at-every-foreign-depth.md)。
