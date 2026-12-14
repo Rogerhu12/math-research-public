@@ -36,7 +36,7 @@
 
 ## D cap　真位置改形与同一共同度量
 
-[实方向联压后的同一整球](results/R940-simultaneous-physical-corrections-from-the-matched-material-directions-on-the-sixteen-region-sphere.md)。改两端且联动逐结二喷。整球同一靶仍过75.75 ppm，另在97和110共100对全时过75.5。
+[实方向联压后的同一整球](results/R940-simultaneous-physical-corrections-from-the-matched-material-directions-on-the-sixteen-region-sphere.md)。改两端且联动逐结二喷。整球同一靶仍过75.75 ppm，改形679对中504对过75.5。55、97、110共172对仅(60,76)需75.6。
 
 [旧端微分必付76.0248496 ppm](results/R940-a-two-endpoint-bound-at-76-0248496-ppm-and-a-physical-update-below-it-on-the-entire-support.md)。97格单方向只用首末。端位移小于10⁻⁷的新17项在54格全时低于75.9，未作全球75.9主张。 续真实材料与物理位置联算。
 

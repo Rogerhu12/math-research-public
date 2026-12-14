@@ -1,6 +1,6 @@
 # Simultaneous physical corrections from the matched material directions on the sixteen-region sphere
 
-**Proved by interval verification.** On the [sixteen-region sphere with the two single-cell corrections](./R940-sixteen-disjoint-physical-fields-on-the-entire-thick-motion.md), new position controls on disjoint supports preserve the global strict 75.75 ppm comparison and give **strictly below 75.5 ppm** over the full time interval on the closed regions listed below. In particular one of the new support tests includes the [old endpoint obstruction at 97](./R940-a-two-endpoint-bound-at-76-0248496-ppm-and-a-physical-update-below-it-on-the-entire-support.md). Its two differentials are allowed to change here. This is a local strengthening with a simultaneous global comparison, without claiming a global 75.5 ppm bound or fixed-metric convergence.
+**Proved by interval verification.** On the [sixteen-region sphere with the two single-cell corrections](./R940-sixteen-disjoint-physical-fields-on-the-entire-thick-motion.md), new position controls on disjoint supports preserve the global strict 75.75 ppm comparison and give **strictly below 75.5 ppm** over the full time interval on 171 of the 172 closed pairs at $55,97,110$. The remaining pair passes 75.6 ppm. In particular one of the new support tests includes the [old endpoint obstruction at 97](./R940-a-two-endpoint-bound-at-76-0248496-ppm-and-a-physical-update-below-it-on-the-entire-support.md). Its two differentials are allowed to change here. This is a local strengthening with a simultaneous global comparison, without claiming a global 75.5 ppm bound or fixed-metric convergence.
 
 The new family is continuous in spatial $C^2$ with $D_0<2.9864602$ and reach at least $.298749$ over every time link. The same physical time realizes $\delta_{\rm mat}>.30018D_0$ and $\delta_{\rm E}>0$.
 
@@ -48,7 +48,25 @@ Use the [joint comparison and geometry test](./R940-a-physical-displacement-fitt
 | strain-vertices-110.json | e21aa14f3617d78bee82415572706c6623353a48cafd68ed2704ddaee64a3eb1 |
 | strain-support-110.json | 12231a03c347c855ebfd3296b0843028ff6011ff5dc427cbe3fae0be94a0aa4b |
 
-The 60 pairs at 97 have respective counts $46,3,10,1$ at $75,75.25,75.4,75.5$ ppm. The last pair is $(96,76)$. The 40 pairs at 110 have counts $26,10,4$ at the first three levels. The sampled price histories alone went from about $75.59531$ to $75.32020$ and from $75.61359$ to $75.32253$ ppm. The stated regional tests use the full interval enclosures. At 55 keep the archived eight-field and two single-cell corrections from the baseline until otherwise specified.
+The 60 pairs at 97 have respective counts $46,3,10,1$ at $75,75.25,75.4,75.5$ ppm. The last pair is $(96,76)$. The 40 pairs at 110 have counts $26,10,4$ at the first three levels. The sampled price histories alone went from about $75.59531$ to $75.32020$ and from $75.61359$ to $75.32253$ ppm. The stated regional tests use the full interval enclosures. 
+
+## Extension to the rectangle at 55
+
+Also use the same source and workflow in the same run with center 55. Keep its archived eight-product field, omit both later single-cell corrections, and add the following independent-knot increments instead.
+
+| Center | Job | Records | Pairs | Strict ppm | Angular boxes | Geometry leaves | Endpoint bound |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 55 | 151716239863 | 32 | 72 | 75.6 | 163 | 12617 | 2.6085e-8 |
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16761374403 | 2de7f8d9fc29cb64d4b423197349d275b4910c64e036b66fdca8d2ce0480f37a |
+| strain-vertices-55.json | a3cbc669f71c34f1ffd7ea88157b70f898967d4f3c3761e7e5fdc2b28744b45f |
+| strain-support-55.json | 5e8373d46ae94db4436663b30e29506c0b9ff793c1886d479cf7a1e04735975f |
+
+The sampled peak before the fit was 75.75681 ppm to within .00002, and the best of the fourteen sampled iterates had 75.53046 ppm to within .00002. The independent full comparison checks gave counts $34,13,6,18,1$ at $75,75.25,75.4,75.5,75.6$ ppm respectively. In particular the only pair without the 75.5 ppm certificate in this rectangle is $(60,76)$, touching the edge $x=61$.
+
+For the three updates together use the 75.5 ppm comparison on the 171 successful pairs and the 75.6 ppm comparison on the remaining pair. Keep the [313 complete pairs in the eight further regions](../notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md#sixteen-disjoint-changes-and-a-three-cell-angular-quintic) already passing 75.5 ppm and the [20 across the middle angle](../notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md#an-angular-field-crossing-the-middle-label-and-a-second-exterior-correction) at the same threshold. Thus one may impose the stronger strict bound on at least 504 of the 679 altered pairs.
 
 ## Combined comparison
 
