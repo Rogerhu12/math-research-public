@@ -19,6 +19,31 @@ def radial(t,order,p):
 def dot(a,b):return np.sum(a*b,axis=-1)
 def mul(a,b):return a[...,None]*b
 
+def best_at_lats(G,h):
+ # Sampled minimax for both diagonal target coefficients. Return the two
+ # largest latitude costs, with and without the angular radius restriction.
+ u=G[:,:,None];v=G[:,None,:]
+ a=(h*h)[:,:,None];b=(h*h)[:,None,:]
+ D=u-v-a+b
+ fixed=np.max((D+np.sqrt(D*D+4*(u+v)*(a+b)))/(2*(u+v)),axis=(1,2))
+ g=G/G.mean(axis=1,keepdims=True)
+ q=(h*h)/G.mean(axis=1,keepdims=True)
+ row=np.arange(len(g))
+ l=np.zeros_like(fixed);r=fixed.copy()
+ for _ in range(32):
+  ep=((l+r)*.5).clip(1.e-13)[:,None]
+  low=1/(1+ep);high=1/(1-ep)
+  for j in range(29):
+   m=(low+high)*.5
+   A=(1-(1-ep)*m).clip(1.e-16);B=((1+ep)*m-1).clip(1.e-16)
+   left=(g+q/B)/(1+ep);right=(g-q/A)/(1-ep)
+   i=np.argmax(left,axis=1);k=np.argmin(right,axis=1)
+   need=(q[row,i][:,None]*A*A>q[row,k][:,None]*B*B)
+   low=np.where(need,m,low);high=np.where(need,high,m)
+  ok=left[row,i]<=right[row,k]
+  l,r=np.where(ok,l,ep[:,0]),np.where(ok,ep[:,0],r)
+ return float(fixed.max()*1.e6),float(r.max()*1.e6)
+
 class Grid:
  def __init__(self,m,J,n,M):
   self.m=m; self.J=J; self.n=n; self.M=M
@@ -60,10 +85,11 @@ class Grid:
   y[2+J]=fit(1,-2*w/radius)
   x[:2]*=4.50/np.max(np.hypot(radius,height))
   y*=.065/np.maximum(1.e-6,np.max(np.hypot(1.5*u,2*w)/radius))
-  return (x+y).ravel()
+  return np.r_[(x+y).ravel(),np.zeros(2*m+J*m)]
  def evaluate(self,X,target,detail=False):
   m=self.m;J=self.J;n=self.n;M=self.M
-  x=np.atleast_2d(X).reshape(-1,2+2*J,m);count=x.shape[0]
+  allvars=np.atleast_2d(X).reshape(-1,4+3*J,m)
+  x=allvars[:,:2+2*J,:];count=x.shape[0]
   radius=[(x[:,0]@A.T)[:,:,None] for A in self.P]
   height=[(x[:,1]@A.T)[:,:,None] for A in self.Z]
   P,Pt,Ptt=radius
@@ -97,7 +123,22 @@ class Grid:
   G=dot(Xt,Xt);g=(G@self.wt)[:,:,None].clip(.02)
   h=dot(Xt,e);norm=np.sqrt((G-h*h).clip(.0001))
   N=mul(1/norm,np.cross(Xt,e))
-  aa=G/g-1;z2=h/np.sqrt(g)
+  # Independent material angle, identity at poles and on the mirrors.
+  # The angle speed and the desired radial speed may each vary with latitude.
+  free=allvars[:,2+2*J:,:]
+  j=1+(self.R[0]@free[:,2:,:].transpose(0,2,1))@self.da
+  shift=(self.R[1]@free[:,2:,:].transpose(0,2,1))@self.sa
+  jclip=j.clip(.45)
+  hh=h-P*shift/jclip
+  gg=G-h*h+hh*hh
+  # Both extra relative coefficients vanish to second order at the poles.
+  rfit=1+free[:,0]@self.R[0].T
+  afit=1+free[:,1]@self.R[0].T
+  radial_target=g*rfit[:,:,None].clip(.45)
+  angular_target=afit[:,:,None].clip(.45)
+  aa=gg/radial_target-1
+  z2=hh/(jclip*np.sqrt(radial_target*angular_target))
+  cc=1/(jclip**2*angular_target)-1
   l=-dot(N,eu)/P.clip(.002)
   m0=-dot(N,etan)
   n0=-dot(N,Xtt)
@@ -124,7 +165,9 @@ class Grid:
   def add(value,weight):err.append(weight*value.reshape(count,-1))
   def hinge(value,weight):add(np.maximum(0,value),weight)
   fac=1/np.sqrt(n*(M+1))
-  add(aa,5*fac);add(z2,8*fac)
+  add(aa,5*fac);add(z2,8*fac);add(cc,5*fac)
+  hinge(.55-j,5*fac)
+  hinge(.55-rfit,2*fac);hinge(.55-afit,2*fac)
   add(gap-target,2.5)
   hinge(spec-.99,5*fac);hinge(rad-3.98,8*fac)
   hinge(.03-support,1*fac);hinge(polepeak-.99,1.5)
@@ -132,27 +175,29 @@ class Grid:
   hinge(.3-P/np.sin(self.t)[None,:,None],1/np.sqrt(n))
   hinge(np.abs(poles)-4.97,1.)
   hinge(.3-p0,2.)
-  add(x*np.arange(m)**2,2.e-6)
+  add(allvars*np.arange(m)**2,2.e-6)
   vec=np.hstack(err)
   if not detail:return vec
   i=idx[0]
-  obs=dict(gap=gap[0],mark=self.t[i],r=[Xs[0,i],Xl[0,i]],height=delta[0,i],
+  obs=dict(old_targets=best_at_lats(G[0],h[0]),gap=gap[0],mark=self.t[i],r=[Xs[0,i],Xl[0,i]],height=delta[0,i],
            poles=poles[0].tolist(),peak=max(spec[0].max(),polepeak[0].max()),
            center=rad[0].max(),support=support[0].min(),
            chart=[P[0].min(),norm[0].min(),p0[0].min(),pu[0].min()],
-           ppm=5.e5*(np.abs(aa[0])+np.hypot(aa[0],2*z2[0])).max(),
+           ppm=5.e5*(np.abs(aa[0]+cc[0])+np.hypot(aa[0]-cc[0],2*z2[0])).max(),
            amplitude=gap[0]/(2*np.sqrt(dot(X[0],X[0])).max()))
   return vec,obs
 def solve_path(g,check,x,steps):
  mu=.01
- for target in [.085,.25,.5,.75,1.,1.3,1.6,1.9,2.2,2.5,2.8,3.01]:
+ for target in [.085,.3,.6,1.,1.4,1.8,2.2,2.6,2.85,3.025]:
   accepted=0
   for i in range(steps):
-   h=2.e-7
+   h=5.e-8
    batch=np.vstack((x,x+np.eye(len(x))*h))
    val=g.evaluate(batch,target)
    r=val[0];A=(val[1:]-r)/h
-   lhs=A@A.T;rhs=-A@r
+   active=np.any(A!=0.,axis=0)
+   A=A[:,active]
+   lhs=A@A.T;rhs=-A@r[active]
    loss=r@r;ok=False
    for k in range(13):
     dx=solve(lhs+mu*np.eye(len(x)),rhs,assume_a='pos')

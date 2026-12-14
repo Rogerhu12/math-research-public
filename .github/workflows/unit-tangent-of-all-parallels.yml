@@ -1,4 +1,4 @@
-name: Angular unit tangent on the entire two-mirror sphere
+name: Unit tangents with two radial targets and a free angular material map
 on:
   push:
     paths:
@@ -34,11 +34,11 @@ jobs:
         run: |
           cd topics/visible-flex-new-mechanism
           script=scripts/r940_global_tangent_sphere_without_a_normal_longitude_chart.py
-          python "$script" 1 17 5 28 > /tmp/one.out &
+          python "$script" 1 16 4 32 > /tmp/one.out &
           one=$!
-          python "$script" 2 19 6 28 > /tmp/two.out &
+          python "$script" 2 18 5 32 > /tmp/two.out &
           two=$!
-          python "$script" 4 20 6 28 > /tmp/three.out &
+          python "$script" 4 18 5 32 > /tmp/three.out &
           three=$!
           status=0
           wait "$one" || status=1
