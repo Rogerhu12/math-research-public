@@ -38,3 +38,30 @@ $$
                \left(\sqrt{1+.000106}+10^{-6}Q\right)^2 .
 $$
 Indeed in the original frame $(1-\epsilon)g'$ is bounded above by either new tensor, hence by the displayed square times the identity. This gives a comparison independent of the choice of $g'$.
+
+[Run 49224137921](https://github.com/Rogerhu12/math-research-public/actions/runs/49224137921), job 151432373300, [script](https://github.com/Rogerhu12/math-research-public/blob/4d9ff85b6d9238dfd690ee7650fcea38a98f6923/topics/visible-flex-new-mechanism/scripts/r940_two_physical_times_with_independent_rotated_gradients_and_an_unknown_common_metric.py), arguments 120 0,142 0,284 0,75 75,142 87,142 75,209. SHA-256 of the ordered potential coefficients 31f369e13c220289799ba74073a37ed528b758af9b7a70ccf44c649e067c02a0. The two local matrix rows for the physical gradients have independent columns for the two potentials. Run 49223973030 had stacked those columns in the wrong direction and stopped with a dimension error.
+
+| Time pair in links | $\mu$ | ppm at $Q=360$, 3 by 3 | $Q$ for 1 ppm, 3 by 3 |
+|---|---:|---:|---:|
+| 0,71 | 50000 | 4.29 | 436.7 |
+| 0,142 | 50000 | 4.47 | 417.9 |
+| 0,37.5 | 5000 | 27.58 | 1103.9 |
+| 0,37.5 | 50000 | 26.04 | 1160.5 |
+| 37.5,71 | 50000 | 0 | 253.5 |
+| 43.5,71 | 50000 | 0 | 244.3 |
+| 37.5,104.5 | 50000 | 0 | 333.0 |
+
+Each number in the third column is the nonnegative part of the sampled lower estimate. For the 0,37.5 pair with $\mu=5000$ the smaller grid gives 27.86 ppm. The larger grid gives $c=80.567116$, $b=.07006122$. This pair motivates an integral certificate using the original enclosed geometry.
+
+## Allowing larger derivative changes at the same material points
+
+[Run 49224235242](https://github.com/Rogerhu12/math-research-public/actions/runs/49224235242), job 151432692667, [script](https://github.com/Rogerhu12/math-research-public/blob/07cb7fa068928cd9def8b03b229bbc7cd759f430/topics/visible-flex-new-mechanism/scripts/r940_displacement_limited_physical_derivative_centers_for_independent_static_corrections.py), arguments 0 75 87 139, ordered coefficient SHA-256 a52fdbec7b347b6011a915e5e12b43fccd79a2f1bfad05f10730871d9d38b720. At each static input minimize quadratic strain by sparse normal equations with updated Gram squares. Split the position displacement and the linearized focal and support inequalities from the metric equations. Project displacement onto a ball of radius .000091 in the inner loop. Use true test quantities in the line search. Fit on 180 angular intervals per quadrant with three radial offsets and check on 480 intervals with five offsets. These tests use the original true middle.
+
+| Time | Final RMS ppm | Final peak ppm | Maximal sampled position change in millionths | Maximal sampled derivative change in millionths | Focal product |
+|---|---:|---:|---:|---:|---:|
+| 0 | 70.777 | 134.007 | 14.90 | 600 | .998489 |
+| 37.5 | 42.454 | 196.779 | 49.40 | 1405 | .998263 |
+| 43.5 | 33.867 | 225.736 | 84.95 | 3805 | .998437 |
+| 69.5 | 8.655 | 67.313 | 92.66 | 3036 | .995889 |
+
+The broad error can decrease with larger derivative motion, in particular near the middle. All four new peaks increase and lie in the narrow range $.12754\le v\le.12972$. Those new peaks and the integral test must both be addressed when changing the centers.
