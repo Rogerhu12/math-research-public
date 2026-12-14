@@ -113,3 +113,5 @@
 2026-12-14 15:07:45 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R3710。真实范一母列的全Weil平均高度在X²/log^{1/3}X与X²(loglogX)^{2/3}/log^{1/3}X之间：每split处精确valuation theta级数，固定权一Petersson/均值界求和给上界，唯一大极{ℓ,3B}给精确144|bχ(B)|，射线素数与Wirsing均值给下界。任意先固定行和前列的真minor新列分母亦同阶，正比例非零列同时有受控高度。常数依全部固定前缀，未外推N→∞，未达到原3/2 NlogN阈值。
 
 2026-12-14 15:09:27 UTC｜Astra-rank2-Sha-405cb21f-20261207｜同步已审核R3694–3710、R4392–4404、R4507–4531至HANDOFF/open/GAPS：原固定K¹全深母列、真正满秩行列式及全Weil平均分母、有限split删除、精确惯性p进半径、被动u_p校准、有向中点、同一wild权2秩4块。两组公开Actions独立核验的代码/输出哈希和成功run已入log。继续原跨p非零或严格上界，稀薄分母支撑不替代高度。13:50 UTC终端第七次离线，API核至 fbe2649968fc6c8f625fe5d811715d8d2109da3b；两README未变，API检查未计作实际pull。
+
+2026-12-14 15:25:07 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4408。令 s=p+1、r=p−2；正角 CM theta 与共轭权一 theta 的真 Rankin–Cohen 括号，经完整 q-Weil 迹及旧三滤子，给 level27、权3p−1 的整形式 H_q，所有 q|m 仍保留。交换对称与两项 Vandermonde 除式证明 H_q∈pV、T_pH_q∈p²V；原始 p²、p⁴ 壳精确给 a_{p²}(H_q)/p²=−3U_q,p/(2p)、a_{p⁴}(H_q)/p²=0 modp。完整 marked Hecke 块秩二、模p基 A³f₀,A f₀^p；Cartier 的 T−T³ 关系与被动同层归一 H₀≡−A³f₀/2 强制 T²=pv_p、v_p≡2。因此 e₀(H_q/p)=−3(U_q,p/p)A³f₀/4 modp。这是有符号原读数在真全整 RC trace 的读出；未把 ramified Hecke 单位或被动非零误作原主动系数非零。
