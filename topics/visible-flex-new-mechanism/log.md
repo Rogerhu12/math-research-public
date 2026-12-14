@@ -62,3 +62,5 @@
 - 2026-12-14 14:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [285个四次控制位置，整球全时76.5 ppm](results/R940-free-quartic-control-of-every-link-in-the-thick-mirror-motion.md)。管≥.298672、材>.300161D且像正。 49285109924、49285272036五分全核，49292111228另补第111域50对，保全部二阶。
 
 B independently checked the four half cells completing the 75.75 ppm full-path certificate, and recorded the complete free-waist position and doubled-plane diagnostics. The complete certified motion still lacks the 1 ppm comparison and fixed-input refinement.
+
+- 2026-12-14 14:22:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md) 已启动第9同g精化与C3闭球求解，腰C²与正则极内置；直接保持小弦实际.09006 ppm，增弦的细网焦峰已据实改搜索门。[同g精化记录](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 同g直接位置现降至.00003835 ppm，仍未过5e−12门；自由g三剖面.042为.91394 ppm、九剖面.041为.45869 ppm，真弦.072实际.25910 ppm，正用完整角平均放开子午g续.073；宏幅及真换像仍缺，整族界见C节。

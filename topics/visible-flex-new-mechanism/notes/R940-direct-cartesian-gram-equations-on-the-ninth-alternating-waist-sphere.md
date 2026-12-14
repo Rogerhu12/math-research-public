@@ -215,3 +215,20 @@ The true nonzero chord stays .05128113209288677; its change from the fitted inpu
 The residual now peaks at $x=.876222690460273$, $\theta=0$. Almost all remaining decrease stops after the first correction: the final accepted line fractions are as small as $2^{-13}$ and a further trial is declined. Repeating the same normal solve is therefore not the next step. A direct Fourier residual decomposition will determine whether the remaining error is a finite angular tail or local radial approximation before changing the corresponding resolution. The requested $5e-12$ metric gate has not been reached, and no time-refinement or true-image-flex conclusion follows.
 
 State SHA-256: `3d56c4616fcb4f9d771a3661ce08a30bb20ec9ed688c66eaecd9fba242600fba`; report: `aec75f85e7e8bfee36b25ac92d2c3849e802883bc754a370b3f85e3db2577d56`; archive 16761751007 SHA-256 09b420c519a31d38244d6e0ef0a9ddf014c04c347368648eab70f9c4a786a5d4. Runtime 641.437 seconds; memory 10698 MiB.
+
+## 2026-12-14 — The remaining fixed-metric error is in low angular modes
+
+[Actual residual spectrum](https://github.com/Rogerhu12/math-research-public/blob/ab90869aeb38f3a58595169db07e3bcf0d858b2d/topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/ab90869aeb38f3a58595169db07e3bcf0d858b2d/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49306960014 evaluates the already computed physical position against exactly the same frozen metric, with no Newton steps. The leading meridian residual Fourier coefficients are:
+
+| Angular frequency | Largest signed coefficient | Radial location |
+|---:|---:|---:|
+| 0 | $2.2564135166806363e-11$ | .0999106434693664 |
+| 2 | $2.7564593435345407e-11$ | 1.0344242577740772 |
+| 4 | $1.0733289944716011e-11$ | .876222690460273 |
+| 6 | $-7.506872263148625e-12$ | .8725050248728611 |
+
+The scaled mixed row has frequency-2 coefficient $-1.8140198218834175e-11$ near .06848535874789836. The angular-length row has frequency-2 coefficient $9.121774880605125e-12$ near .006878329013643662. By contrast, the listed leading modes at frequencies 60, 62 and 64 are about $1.1$–$1.25e-13$. This does not support raising the angular cutoff as the first repair for the current $3.835e-11$ maximum.
+
+The next run bisects existing radial spans in $[0,.125]$, $[.8,.905]$, and $[1.01,1.06]$, while leaving the 30 position harmonics, the metric, and the polar degree unchanged. It transfers the actual solved position by Boehm knot insertion. The raw quintic B-spline coefficients are prolonged by convex knot-insertion combinations; the independent coefficients of the constrained basis are then read from its identity rows, and all old polar coefficients are retained. Thus it is a nested representation of the same position, up to reported floating-point arithmetic. The source checks raw coefficients and all three radial jets before taking a new physical solve step.
+
+Diagnostic output SHA-256: `bd307583fd222c9e4fc959df467e54846bbed6e3899ff4200d554623c4202a54`; archive 16761772184 SHA-256 1214d35aa99efb03308ea53eab5b3e13cf01bfc79c808500f290a2041e4d6e19. Runtime 18.825 seconds; memory 1028 MiB. This is a diagnosis of one static fixed-metric approximation, not a completed closed flex.
