@@ -11,14 +11,16 @@ $$
 $$
 The residue is around the entire origin residue disc. Both factors are the same actual integral first derivative, in their specified translates.
 
-Indeed in the completion of the integral affine model away from $O,-U$ the residue about the $O$-disc is continuous in the $p$-adic coefficient topology. This follows first from integral Laurent expansion for rational functions with special poles at the removed marks and then by completion. Differentiation of Laurent series gives integration by parts for $D$ and $\omega$. Since $e=p-1$ is even, the polynomial $L=c h^{-1}D^e$ is self-adjoint for this bilinear residue. Translations commute with the derivative and the unit spectral limit. On the two unit-summand arguments one may pass from polynomials in $L-1$ to the convergent series $C$. This moves $C$ from the first factor of (1) to the second.
+For the topology let $t$ be an integral local parameter at $O$ and put $\mathcal B_O=\varprojlim_n((\mathcal O/p^n)[[t]][1/t])$. Rational integral functions regular off the two old sections $O,-U$ have expansions in $\mathcal O[[t]][1/t]$ at $O$, hence the $p$-adic completion $R_{O,-U}$ maps continuously to $\mathcal B_O$. The residue in (1) means the $t^{-1}dt$ coefficient there. Multiplication, integral differentiation and this coefficient functional are continuous for the $p$-adic topology; a total derivative has zero residue. In particular the residue of a product of integral inputs times $\omega$ is integral. The maps from each of the single-puncture completions $R_O,R_{-U}$ to $R_{O,-U}$ are continuous.
+
+Now use the finite polynomials $C_N=p^{-1}\sum_{i=1}^N(-1)^{i-1}(L-1)^i/i$. The even order $e=p-1$ gives self-adjointness of each $C_N$ for the bilinear residue by finite integration by parts. By integral unit-summand convergence, $C_NZ\to V$ in $R_O$. In the other single-puncture completion $C_N(\tau_U V)\to\tau_U C^2Z$ by the same convergence and translation compatibility. Take the limit of the two products in $R_{O,-U}$ and then their $t^{-1}dt$ coefficients. This proves the interchange without requiring a common overconvergent annulus for the spectral logarithms.
 
 For an integral function $f$ analytic on the origin disc the actual rational poles of $Z$ there give
 $$
   \operatorname{Res}_{]O[} Z f\omega
       =\pi^{-1}\sum_{T\in E[\pi]}f(T)-h f(O).
 $$
-For rational tests this follows directly from $Z=\zeta(\pi P)-h\zeta(P)$ and then by continuity for the indicated translated affine completion. The average over $E[\pi]$ is the complement of the unit projector on the origin disc. Apply this to $f=\tau_U C^2Z$, which belongs to that unit summand on the disc; (1) follows.
+For rational tests integral away from $-U$, take a circle $|\pi|^{1/(p-1)}<|t|<1$ sufficiently near its outer boundary. The partial sums of the geometric expansion of $(1+\pi B)^{-1}$ converge there, giving the same Laurent residue of $Zf$ as in $\mathcal B_O$. The circle encloses all connected kernel points; their actual simple residues from $Z=\zeta(\pi P)-h\zeta(P)$ give the displayed sum. Rational integral approximants to a general $f\in R_{-U}$ converge in the $p$-adic coefficient topology, also after evaluation at all the indicated points since they belong to the origin disc. Both sides thus pass to the limit. The average over $E[\pi]$ is the complement of the unit projector on the origin disc. Apply this to $f=\tau_U C^2Z$, which belongs to that unit summand on the disc; (1) follows.
 
 There is a lower-order rational formula for every reduced entry. Put
 $$
