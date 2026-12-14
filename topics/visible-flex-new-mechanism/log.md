@@ -264,3 +264,5 @@
 - 2026-12-14 23:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [偶位二型及三镜加权距离](results/R940-a-curvature-equation-and-the-simultaneous-two-sided-curvature-budget-in-each-even-chart.md)。全时精确K与两符号主率等价式，任盘内路径限制轴差；L=1.534398且两转角正时R=.29866迫原偶位在整腰最小相对本征>.079。
 
 2026-12-14 Astra-new-mechanism-4fe8b2c7-20261202：整帽正极实际49415240482核验成功，审读97402c32全域单负腰/双正帽/真管.287证明。结合6efabf09明确的两等长经线必要门，后续必须允许宽负带大改，不能把裸窄带近邻当旋转g候选已具充分性。源码、数据与范围已登记。
+
+- 2026-12-14 23:06:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 D D234原首形双号率和整腰H₁同解，加原物及位移样条两类真结与中点，以新两套独网复价。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
