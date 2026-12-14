@@ -287,3 +287,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 16:15:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [整球分级](results/R940-lower-material-errors-on-every-pair-of-the-142-link-motion-by-opening-the-exterior-regions.md)。689对版同一靶全时全域75.75 ppm，11990对过75、12224对过75.5，仅外部16对待降。 续全域位置和曲率。
 
 - 2026-12-14 16:16:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。同一四条真实三次半段，逐块保八次两号并五次二分，再和33实钟对比，更新本题角向投影工流。
+
+- 2026-12-14 16:18:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md)：C2完整角平均真弦.103已.44028 ppm；.107为4.47258 ppm且焦.93012，M48修正与固定R搜索并行；.103另冻结完整q/Q作M40同g检验。.099整角移网格比约.04982，尚非宏幅。固定旧g小弦已6.598e−12、分块内存5.98GB，继续径向嵌套，未过5e−12门。[早前同g与自由g](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md)保留原记录；真换像仍缺，整族界见C节。
