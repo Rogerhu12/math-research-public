@@ -244,3 +244,5 @@
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_bound_the_true_initial_diameter_after_the_shared_endpoint_correction.py` 按真实十三层及共端补正核验十六段的初始半径，保留极修正的准确七次剖面。
 
 - 2026-12-14 08:52:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。从77.386独网实物同时加倍角向与加密两组径向控制，重新取全时方向价并加强密网主率行。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
+
+- 2026-12-14 08:53:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。四十区间联优物另定首尾标记半弦与一标方向价。143位置时域投影训练峰72.191但独网156.627、焦越界，已退役。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
