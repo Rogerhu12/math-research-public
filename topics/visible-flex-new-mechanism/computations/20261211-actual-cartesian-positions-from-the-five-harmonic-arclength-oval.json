@@ -4,7 +4,7 @@
  "radial_intervals": 112,
  "pole_intervals": 41,
  "pole_terms": 10,
- "harmonics": 36,
+ "harmonics": 24,
  "angles": 81,
  "offsets": [
   0,
@@ -20,46 +20,29 @@
   0.713,
   0.933
  ],
- "check_angles": 129,
- "check_pole": 81,
+ "check_angles": 145,
+ "check_pole": 101,
  "amplitudes": [
-  0.03,
-  0.04,
-  0.05,
-  0.065,
-  0.085,
-  0.11,
-  0.14,
-  0.18,
-  0.23,
-  0.29,
-  0.36
+  0.03
  ],
- "iterations": 150,
- "damping": 0.00001,
+ "iterations": 100,
+ "damping": 1e-8,
  "tolerance": 2e-8,
  "advance_tolerance": 0.00005,
  "curvature_soft": 4.4,
  "curvature_ceiling": 4.75,
  "curvature_weight": 0.0002,
  "regularization": [
-  0.001,
-  0.0001,
-  0.00001,
-  0.000001,
-  1e-7,
-  1e-8,
-  1e-9,
   1e-10,
   1e-11,
   1e-12
  ],
- "recovery_angles": 97,
- "recovery_pole": 41,
- "recovery_radial": 301,
+ "recovery_angles": 81,
+ "recovery_pole": 51,
+ "recovery_radial": 401,
  "ode_rtol": 1e-11,
  "ode_atol": 1e-13,
- "purpose": "Resolve the measured frequency-54 and higher Codazzi tail on the positive-a one-control ninth branch. Keep exact Gauss elimination, extend a and m through physical angular frequency 72, and add the 32 nested radial knots in the independently localized bands. The work and independent angular grids have 81 and 129 points. The single metric coefficient may still change during the prescribed-amplitude continuation.",
+ "purpose": "Refine the identical frozen ninth metric and amplitude window from the verified frequency-44 state. Add nested knots at the independent radial residual peaks near x=.384 and .32, and extend through frequency 48. Keep the restored free amplitude as the initial seed. Use independently verified sparse Cholesky normal solves, reuse identical radial bases, and release the initial Jacobian to reduce time and memory; no geometric input or metric changes.",
  "ramp_knots": 17,
  "canonical_fit": true,
  "mean_profile_gauge": false,
@@ -145,19 +128,52 @@
   1.3536447870541668,
   1.366598325686264,
   1.3795518643183615,
-  1.3925054029504587
+  1.3925054029504587,
+  0.375,
+  0.377,
+  0.378,
+  0.379,
+  0.38,
+  0.383,
+  0.384,
+  0.385,
+  0.387,
+  0.388,
+  0.389,
+  0.39,
+  0.392,
+  0.393,
+  0.3,
+  0.307,
+  0.314,
+  0.321,
+  0.328,
+  0.335,
+  0.342,
+  0.95,
+  0.953,
+  0.955,
+  0.959,
+  0.962,
+  0.965
  ],
- "partial_metric": {
-  "parameters": [
-   null,
-   0,
-   0
-  ],
-  "h2": 0
- },
- "rational_gauss": true,
  "restore": {
   "input": "inputs/gc-state-00.npz",
-  "sha": "d2aa688b93a85d4e7b36bdb5837fb37a00beb4241af76688e183694ece5864df"
- }
+  "sha": "037842cb103311bae57177c9683c71099e24a2538d6a2ba2cb5006f6ff620c42"
+ },
+ "frozen_metric": {
+  "parameters": [
+   -0.024804483503863144,
+   0.000003159077252478794,
+   0.018593234954351723
+  ],
+  "h2": -0.00001563263259224231
+ },
+ "free_amplitude": true,
+ "amplitude_window": [
+  0.015,
+  0.05
+ ],
+ "axisymmetric_metric_base": true,
+ "normal_solver": "cholmod"
 }
