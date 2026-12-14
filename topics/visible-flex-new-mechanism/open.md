@@ -96,6 +96,8 @@
 
 ## D cap　Bour 闭环的全局共同度量
 
+[弯脊旧输入](results/R940-a-constant-length-spine-gives-a-full-clock-thick-sphere-with-a-true-inner-geodesic-and-two-rigid-sleeves.md) 全时管>1、D₀<9.223、材>2.962像>.840，双整袖及内鞍带共g，余一盘。 [双平面弯整壁输入](results/R940-two-independent-planar-turns-keep-the-whole-wall-both-terminal-caps-and-a-central-cross-section-on-one-metric.md) 两弧分别等长，真端无滑；全时管>1、D₀<9.87、材>3.15像>.24。整低壁、两整帽与中横带共g，余四同型盘；高壁原g已排除。
+
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
 [环面与翻侧旧记录](notes/2026-12-13-0741-torus-turnovers-and-early-roof-inputs.md)。双射击二阶物及七帽翻侧已在各自障碍内，双槽环余八盘，换单节圆顶须离开定截面。

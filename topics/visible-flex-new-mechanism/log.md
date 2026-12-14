@@ -484,3 +484,5 @@
 - 2026-12-14 02:07:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[连续族计算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 原142段严证106 ppm保留。228段新改形93.40 ppm但焦1.002692；17姿共同曲率修复36.02 ppm但焦1.001377。五姿自身中球首步腰差.0005未接受，混两种母输入不成立。共形重标后仍有298.79 ppm标量窗，续真法改形与负曲带校正。 [旋转靶静态试算](notes/R940-conformal-material-gauges-and-curvature-controlled-continuous-spheres.md) 五姿原坐标Gram离旋转靶约1.354；保焦修正仅到1.352，改核真测地坐标是否隐藏旋转对称。
 
 - 2026-12-14. [反弯真厚球的一整横向特征程及两帽原返路的定量障碍](results/R940-a-full-characteristic-crossing-and-a-short-return-on-one-thick-moving-reverse-bend.md)。负肩长4.515，两族整横程均小于4.39，初径<9.817、全管>.995，同刻材>3.708、像>3.67。两帽原返墙13.57868与末弦15.99966迫任共同靶误差>.16260。
+
+- 2026-12-14 02:10:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [弯脊旧输入](results/R940-a-constant-length-spine-gives-a-full-clock-thick-sphere-with-a-true-inner-geodesic-and-two-rigid-sleeves.md) 全时管>1、D₀<9.223、材>2.962像>.840，双整袖及内鞍带共g，余一盘。 [双平面弯整壁输入](results/R940-two-independent-planar-turns-keep-the-whole-wall-both-terminal-caps-and-a-central-cross-section-on-one-metric.md) 两弧分别等长，真端无滑；全时管>1、D₀<9.87、材>3.15像>.24。整低壁、两整帽与中横带共g，余四同型盘；高壁原g已排除。

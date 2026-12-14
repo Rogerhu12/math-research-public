@@ -401,3 +401,5 @@
 - R940 已证明 [均面积142段新全管](results/R940-all-142-pieces-have-area-growth-below-five-and-a-half-ppm-and-the-normalized-tube-exceeds-029877217.md) 全时真面积比在1−13 ppm与1+5.5 ppm间，原均面积同g族管>.29877217>.10004305D₀，积分半迹<.562 ppm及双宏界保留；仍缺全谱与冻结精化。
 
 - [反弯真厚球的一整横向特征程及两帽原返路的定量障碍](results/R940-a-full-characteristic-crossing-and-a-short-return-on-one-thick-moving-reverse-bend.md)。负肩长4.515，两族整横程均小于4.39，初径<9.817、全管>.995，同刻材>3.708、像>3.67。两帽原返墙13.57868与末弦15.99966迫任共同靶误差>.16260。
+
+- 已证明 [弯脊旧输入](results/R940-a-constant-length-spine-gives-a-full-clock-thick-sphere-with-a-true-inner-geodesic-and-two-rigid-sleeves.md) 全时管>1、D₀<9.223、材>2.962像>.840，双整袖及内鞍带共g，余一盘。 [双平面弯整壁输入](results/R940-two-independent-planar-turns-keep-the-whole-wall-both-terminal-caps-and-a-central-cross-section-on-one-metric.md) 两弧分别等长，真端无滑；全时管>1、D₀<9.87、材>3.15像>.24。整低壁、两整帽与中横带共g，余四同型盘；高壁原g已排除。
