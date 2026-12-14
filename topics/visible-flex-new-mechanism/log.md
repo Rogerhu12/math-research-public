@@ -326,3 +326,5 @@
 - 2026-12-14 20:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-physical-refinements-against-fixed-continuum-metrics-of-the-quartic-motion.md#physical-corrections-under-the-stored-coefficient-field)。保持σ=.75同一环境系数原物，72姿工作75.49763 ppm，三套时空网整误均较各自原值下降，最细88.00825但焦1.00171越门。续五个真实时钟加密。
 - 2026-12-14 20:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_resolution_holdouts_at_five_real_clocks_of_the_same_lifted_tensor_field.py)。同一σ=.75固定比较，不改整数姿基准，在0、1/6、1、39、44.5五时追加全径80角修正，保留原工作靶并复测960×8及1200×10。
 - 2026-12-14 20:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [方向索引](notes/2026-12-14-position-links-through-the-fixed-metric-comparisons.md)保留C段旧真物、六段腰领与固定靶全部入口，当前整域74.75，双固定靶复网仍越门。
+
+- 2026-12-14 20:09:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 大区969对全部过75 ppm、.299管，其中952对过74.75，初径<2.98646042，保同刻两标。与27区叠加全12223对过74.75、12238对过74.9，仅(65,76),(68,76)用75。见 results/R940-lower-material-errors-on-every-pair-of-the-142-link-motion-by-opening-the-exterior-regions.md。

@@ -451,3 +451,24 @@ Use a directional separation search on sampled times to propose integer fields. 
 Each global-recap file specifies the SHA-256 of each region's global-vertices file with positions and global-support file with the interval tests. In the second calculation for region 1430 the later candidate had two pairs failing even the attempted 76 ppm test. Use the third calculation for this region, which stops at the earlier step. Region 8213 uses the second calculation. These choices give 536 successes at 74.5 ppm and another 226 at 74.75 ppm in 1865 comparison boxes and 313794 geometry leaves. In the new supports the displacement from the original base is below $.000082145$. On either endpoint the added displacement is below $2.174\cdot10^{-8}$, using the maximum across disjoint interiors. Thus the initial diameter is below $2.98646035+2(2.174\cdot10^{-8})<2.98646040$.
 
 Keep the same $.00014$ whole-motion displacement bound and apply the same tube transfer as for the 75 ppm input. In particular $.299>.10011852 D_0$. The unchanged axis labels and $.896484760639-.0000005>.30018(2.98646040)$ give the same simultaneous strict material and image conditions, by the preceding choice of a noncritical radius. The smooth partition argument above applies with the new levels. These levels are certified upper bounds only.
+
+## All 28 components and the 17 remaining pairs
+
+**Proved by interval verification.** Use the 27 regions just retained and add the entire remaining component, number 75. The additional [source](../scripts/r940_separate_real_times_and_refit_all_contacts_in_the_515_pairs_above_74_75.py) uses [part zero](https://github.com/Rogerhu12/math-research-public/actions/runs/49370644939/job/151942189241) of the [same workflow](https://github.com/Rogerhu12/math-research-public/blob/fde3a4ba91759991ecf60e77f5de732edc3e0ce3/.github/workflows/angular-projection-at-seventeen-spheres.yml). Archive 16804537039 has SHA-256 08b55bc1db0f7ba1a3d11bdad7d0531191827d7b3cb7b885a8bfbbd3e99b26bd. Its global-recap-0.json has SHA-256 a88fe95f7f304692191ff1fb5637f122491526aeb7be25bfd80184f092ebdf0d. Use the 98 vertex records of global-vertices-75.json with SHA-256 94a953a5f2f668325b0d2fa939f3f122b98446049fb929d9de89a8a78ffa7b3c.
+
+Of these 969 pairs, 405 pass 74.5 ppm, 547 more pass 74.75 ppm, 15 more pass 74.9 ppm and the remaining two pass 75 ppm. This uses 2866 comparison boxes and 189388 geometry leaves. The only pairs needing the two higher levels in these tests are
+$$
+\begin{array}{c|l}
+ k&j\\ \hline
+ 66&73\\
+ 71&27,45,47\\
+ 73&44\\
+ 76&1,28,29,55,56,57,58,65,67,68,69,91 .
+\end{array}
+$$
+Only $(65,76)$ and $(68,76)$ need the last level. The signed focal bounds hold over all 969 pairs at $.299$. Displacement on this component from the original physical base is below $.000099024$ and the additional endpoint displacement is below $3.27\cdot10^{-8}$. The supports of the preceding 27 regions have disjoint interiors from this one. Thus
+$$
+  D_0<2.98646035+2(3.27\cdot10^{-8})<2.98646042,\qquad
+              .896484760639-.0000005>.30018(2.98646042).
+$$
+Apply exactly the preceding tube and marked-axis arguments, with the motion unchanged outside these 28 components. For one smooth comparison, all 12240 pairs are strictly below 75 ppm, **12238** strictly below 74.9 ppm and **12223** strictly below 74.75 ppm. The whole tube has radius at least $.299$, and at one common time $\delta_{\rm mat}>.30018D_0$ and $\delta_{\rm E}>0$.
