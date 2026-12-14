@@ -187,3 +187,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 15:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [全格四分时达标预算](scripts/r940_entire_material_grid_projection_at_all_quarter_link_times_of_the_physical_motion.py)。49320634077/J151762603367首步真实二次项自检报错，旧紧补幅度重名覆盖焦边权，已分开并强检。
 
 - 2026-12-14 15:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [全八分区实轨](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md#whole-octant-material-witness-search-on-the-two-actual-tables)。49320761209/J151763067376，三镜同号任时恒等配准，72及285最细784176点最大首末位差仍轴腰，原72除C16真径上界约.300183060，无新增预算。
+
+- 2026-12-14 15:27:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。全689对实际位置重建，严证595对过75、687对过75.4，同一光滑靶仍保全域75.75。余(56,76),(96,76)，续内外联合。

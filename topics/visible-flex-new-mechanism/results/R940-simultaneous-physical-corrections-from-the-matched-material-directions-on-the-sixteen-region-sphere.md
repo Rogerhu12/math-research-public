@@ -162,6 +162,35 @@ Replace the joined rectangle in the preceding section with $47\le j<75,\ 73\le k
 
 The strict interval levels for this rectangle are 111 pairs at 75 ppm, ten more at 75.1, thirty more at 75.25, fifteen more at 75.4 and the remaining two, $(56,76)$ and $(74,76)$, at 75.5. Thus only 151 pairs are certified here below 75.25 ppm. A failed finer test is not a lower bound. All curvature and movement tests passed, with the movement below $.00005621$. To use all three strict bounds on one metric, first cover the twelve stronger closed pairs by neighborhoods meeting their tolerance. Then cover the rest of the 725 pairs by neighborhoods meeting 75.5 ppm and avoiding the stronger set. Cover the complement with neighborhoods avoiding both closed sets. Finish by the partition argument below.
 
+## One reconstruction and all levels on the 689 pairs
+
+The following stronger tests apply to the first joined region $49\le j<71$, before the expansion across 71. The [reconstruction script](../scripts/r940_reconstruct_every_control_of_the_689_pair_motion_and_price_all_tightening_levels.py) at 576e19d0d1535739ff7b6c0412076c922dbae2e3 reads the eight tables below. The [workflow](https://github.com/Rogerhu12/math-research-public/blob/576e19d0d1535739ff7b6c0412076c922dbae2e3/.github/workflows/angular-projection-at-seventeen-spheres.yml) restores the original positions, the choices of the sixteen fields and the four updates. Its routine `position(raw,k,j)` adds the nonzero records with the factors $10^{-10}$ for the original controls and $10^{-12}$ for the new controls. It does so before computing the matrix of derivatives. The old single-cell changes are absent. All cubic control points receive the same affine-in-time increments as in the construction above, including the reflected panels. The physical family therefore has the same curvature and position bounds already proved here.
+
+| Centers | Input table | Archive ID | SHA-256 |
+|---|---|---|---|
+| 36, 65, 73, 60 | chosen | 16750356960 | 2b6278e25f37f8df6c66e3980d7b0e03f14724c56e5905ea8360b0ea3674e09d |
+| 120 | chosen | 16759155255 | b9f3eb74746d7f33515a1ed0d92401ef82bc3fcb5cdd4eff3f4f0a65bfae0d6f |
+| 16, 44, 49, 66, 103, 104, 117, 111 | chosen | 16759181838 | 686bb32ccf54326be44fda9f1c12a33c01dce483873cd9b1d0fe81b4a1f61436 |
+| 55, 97, 110 | chosen | 16759284653 | 8a1dfff05425ced8c86de2b9545bbb1580d89a061e71f6d3abf54dca9e1a3a4f |
+| 36 | strain-vertices | 16763386100 | 9a3d197c26d3da808b9fb1fe3b6fde0ec4c2d9c5d8833621cbd15f0ec1fda396 |
+| 55 | strain-vertices | 16762109346 | 41c13d9c19b286c141749168c5abf288c4ebd18d1d44215e58f30c1a8be1b3c8 |
+| 97 | strain-vertices | 16761714597 | 8485a4d54e12bf147aca98b0f59fba50d3f000b170cff4f185a9f464554035c3 |
+| 110 | strain-vertices | 16763151425 | fc2de225f865bde8e0058d9bbef93d8a9ffe76c8e56bbff8d84c45e04270c898 |
+
+Use the interval verification above on each full closed pair. Test 70 first. If it fails, use bisection on the remaining seven levels, retaining only a successful level. [Run 49312735122](https://github.com/Rogerhu12/math-research-public/actions/runs/49312735122), job 151734383282, produced the following counts.
+
+| Strict ppm | 70 | 72 | 74 | 74.5 | 75 | 75.25 | 75.4 | 75.5 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Recorded | 12 | 22 | 141 | 260 | 160 | 65 | 27 | 2 |
+| Cumulative | 12 | 34 | 175 | 435 | 595 | 660 | 687 | 689 |
+
+The last two pairs are $(56,76)$ and $(96,76)$. The counts concern upper bounds only. The comparison construction below applies to these nested closed sets by taking successively weaker neighborhoods disjoint from all previously covered stronger closed sets. In particular a single smooth metric suffices for every entry of the cumulative row and for the original global comparison.
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16772471221 | 3d3c183374c4a9735e446aa31f2ddef98f81b5724ee546b9a5b234467535eaa6 |
+| full-levels.json | c327b8030e6901d76f0c505c15d8a8dd388c9d530b518e7583bf79d3e48d6710 |
+
 ## Combined comparison
 
 On each listed closed rectangle both signs at the stated strict tolerance have been verified over all 142 links. On the remainder keep the original verification and physical fields. The boundaries agree through the spatial two-jets, and different closed supports can meet only where the changes vanish through order two. First cover the closed stronger set by neighborhoods carrying a local comparison tensor meeting its strict tolerance at every time. Use compactness of the time interval to choose a single neighborhood for all times at each point. Cover the complement by weaker neighborhoods that avoid the closed stronger set, and take a subordinate smooth partition of unity. The two signs are affine in the comparison tensor. This produces a single smooth metric for both the stronger closed set and the entire sphere.
