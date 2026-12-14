@@ -236,3 +236,27 @@ Combine $8\times1200$, $7\times1200$, $5\times720$, $6\times1680$ and $4\times96
 | retained.npz | 2a341d0c46fb1d1678cb2aef96649cadd4d64b3c1ffd89e1dbc839a2f2623fd5 |
 | retested.npz | fb3de61394d65ce7d47846db5ac061649433a86e04d9865679d780224e8dc059 |
 | Tables | d1191fde5ef5f495e2ddf7d8f6bf1bf1d5d8774fb192b7bdb35d44833c01a852 |
+
+## The five physical mirror graphs have a large radial interpolation error in the comparison
+
+[Script](../scripts/r940_compare_continuous_common_tensors_on_the_same_frozen_mirror_graphs_at_every_interior_probe.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/7bf7c1684921f21847846062fdbdde1a9588f431/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 7bf7c1684921f21847846062fdbdde1a9588f431, [run 49322775728](https://github.com/Rogerhu12/math-research-public/actions/runs/49322775728), job 151770331650. Use the same physical positions, four calibrated scalars and inverse maps from archive 16774395840 on all seven grids. Preserve the basic Hermite reference. Impose the exact mixed-entry zeros on the three mirrors before extending any comparison. The largest change to the tabulated center on the mirrors was .000360 ppm. The associated change to the reference values and slopes was below $6\cdot10^{-14}$.
+
+Change **only** the interpolation of the three small center coefficients in the reference frame. The first column uses the old cubic tensor spline. The next uses linear interpolation in the meridian variable and the same cubic spline in angle. The third is bilinear. The fourth replaces both local bilinear parameters $x$ by $x^2(3-2x)$, giving zero first derivatives across the corresponding knot lines. The fifth uses one pass of weights $(1,4,1)/6$ on the interior rows of the nodal values, then on the interior columns, followed by bilinear interpolation. All share the isotropic pole data. Each entry is the peak over all five poses on that grid in ppm.
+
+| Radial sites | Angles | Cubic | Linear in meridian | Bilinear | Zero slopes | Averaged |
+|---:|---:|---:|---:|---:|---:|---:|
+| 5 | 720 | 73.93595 | 77.67851 | 77.67920 | 77.40620 | 83.46550 |
+| 6 | 1440 | 73.32013 | 72.60637 | 72.58504 | 72.52273 | 78.54169 |
+| 7 | 1200 | 74.28897 | 74.27843 | 74.27698 | 74.29351 | 73.96275 |
+| 8 | 1200 | 76.99179 | 73.74263 | 73.74420 | 74.31723 | 79.42115 |
+| 9 | 960 | 86.68320 | 77.51922 | 77.51999 | 77.67534 | 83.37927 |
+| 10 | 960 | 103.72414 | 77.67851 | 77.67920 | 77.40620 | 83.50289 |
+| 11 | 720 | 110.80759 | 76.11001 | 76.09344 | 75.88036 | 81.59246 |
+
+The old three-grid maximum 74.28897 ppm does not persist. On the eleven-site grid at clock 30, $v=.943272727\ldots$, $\phi=.10253809\ldots$, its price rises to 110.80759 ppm. The bilinear comparison on precisely that same label gives 39.02692 ppm or less. Over the entire table the largest price for the bilinear comparison is 77.67920 ppm at clock 0 on the ten-site grid, at $v=.28554$, $\phi=.72649330\ldots$. The change in the pricing tensor accounts for the disappearance of the high polar spike. The five comparisons define different targets. The table establishes neither fixed-target convergence nor a bound outside the tested labels.
+
+| Output | SHA-256 |
+|---|---|
+| Archive 16774334016 | 9756c72d0761925f3b4e834dce25b4ffb00e9f0a3a78dd3e0ee5b5daeae3cffc |
+| comparisons.npz | d2421abeee444eed960515372fa295e5c208c9eea663c7224f54975069ebe402 |
+| Tables | ee0e7af401366c6dade504d6c9ca9721e6516e505bdd4d1084adbdded373de12 |

@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：9a5edfd76022b67d7b8544277866b2ac250e437c。
+最近已读公开根与本题 README 的提交：23c4d557acf093acb582bc0dff40a4130c7b6e8e。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -41,6 +41,6 @@
 
 [全时实物与定靶索引](notes/R940-index-of-physical-changes-on-the-142-links-and-the-fixed-target.md)。保七改首末的最优全时价在76.0248496与76.1 ppm之间。C改端已75.75。续[原物70至75.75分级](scripts/r940_lower_the_material_ceiling_on_all_12240_paired_exterior_cells_before_knot_recovery.py)。
 
-[两心补偿平方](results/R940-an-exact-height-and-registration-square-at-a-fixed-metric-on-the-physical-142-link-motion.md)两号系数均大于.309²，坐标有限步可含末面积修正，单根有无斜率零误差式。[定靶五姿](notes/R940-physical-height-solves-and-independent-retests-on-the-same-hermite-comparison.md)独网峰85.15，角加倍87.09，两心补偿87.08，径加倍75.94，两临界链接33钟独测75.279，续[归一球弦](scripts/r940_link_the_compact_material_updates_over_both_critical_intervals_of_a_fixed_physical_graph_family.py)和[四次双号](scripts/r940_two_degree_four_material_signs_on_each_normalized_registration_chord_of_the_five_real_knots.py)、开三镜重校四量五姿独测74.289及[积分斜率放宽](scripts/r940_four_constraints_with_integrated_area_and_mirror_slope_allowances_on_the_same_hermite_comparison.py)、独测76.018[全径结80角](scripts/r940_prolong_the_same_fixed_metric_graphs_to_every_radial_knot_and_eighty_angular_spans.py)。双网实物独测78.80，三姿同峰纬.42393125，保物局部材压后六网72.80、九网89.62，复价[五种连续靶插值](scripts/r940_compare_continuous_common_tensors_on_the_same_frozen_mirror_graphs_at_every_interior_probe.py)。续[开镜真横场](scripts/r940_transverse_physical_height_with_mirror_compatible_normal_interpolation_and_four_integral_recoveries.py)。四标定全域等面积和镜网同张量，余盘仍缺剪切。
+[两心补偿平方](results/R940-an-exact-height-and-registration-square-at-a-fixed-metric-on-the-physical-142-link-motion.md)两号系数均大于.309²，坐标有限步可含末面积修正，单根有无斜率零误差式。[定靶五姿](notes/R940-physical-height-solves-and-independent-retests-on-the-same-hermite-comparison.md)独网峰85.15，角加倍87.09，两心补偿87.08，径加倍75.94，两临界链接33钟独测75.279，续[归一球弦](scripts/r940_link_the_compact_material_updates_over_both_critical_intervals_of_a_fixed_physical_graph_family.py)和[四次双号](scripts/r940_two_degree_four_material_signs_on_each_normalized_registration_chord_of_the_five_real_knots.py)、开三镜重校四量五姿独测74.289及[积分斜率放宽](scripts/r940_four_constraints_with_integrated_area_and_mirror_slope_allowances_on_the_same_hermite_comparison.py)、独测76.018[全径结80角](scripts/r940_prolong_the_same_fixed_metric_graphs_to_every_radial_knot_and_eighty_angular_spans.py)。双网实物独测78.80，三姿同峰纬.42393125，保物局部材压后六网72.80、九网89.62，[七网复价](scripts/r940_compare_continuous_common_tensors_on_the_same_frozen_mirror_graphs_at_every_interior_probe.py)三次靶达110.81，双线性靶77.68。续[开镜真横场](scripts/r940_transverse_physical_height_with_mirror_compatible_normal_interpolation_and_four_integral_recoveries.py)。四标定全域等面积和镜网同张量，余盘仍缺剪切。
 
 [非特征峰区](results/R940-every-first-order-metric-change-on-the-remaining-76-3-region-is-available-by-physical-perturbation.md)三应变稠密，七改与四十原物均有严格下降。[正局部极小](results/R940-a-locally-optimal-physical-motion-needs-an-open-set-of-peak-labels.md)在有限阶、无直段假设下须有整片峰。
