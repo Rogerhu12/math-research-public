@@ -415,3 +415,5 @@
 - 已证明 [整周肩越最小腰率](results/R940-characteristic-turning-crosses-the-minimum-curvature-threshold-on-a-large-marked-stadium-and-both-sign-changes.md) 双特征足转角分离、升负率混合，J′(1.60)>.00317跨实际最小腰率<.00301。整周至两简单变号与真正肩，全同旋转靶，D<9.7、管≥1.01、材>3.06且像变；余完整正帽至极及镜盘。
 
 - [较大幅两张真初g的闭测地腰半弦极限](results/R940-the-true-initial-metrics-of-the-two-large-amplitude-spheres-exclude-a-point-three-eight-planar-waist.md)。P与原三层B分别实核初整腰K<−.20204、<−.163836；新姿只保同材腰平面、允许新姿破坏两竖镜，原对标半弦仍分别>.48116与>.49211。B初半弦1.375132，故.38续弧必须改变腰的空间形状或换材宏见证。有限1ppm而无二阶收敛的近似姿不据此直接排除。
+
+- [同一原B度量的空间闭腰跨过平面半弦下界](results/R940-a-compressed-space-waist-on-the-original-fixed-large-amplitude-metric-B.md)。只放开腰平镜，真等距正宽整环全时双号管>.33，原标半径1.375132→<.37；任何接回原初B的全等距闭补都在同刻有材>.3D且像正。64波五姿的实末半径.354517，整时管和同材宽由充分大固定频证明。还欠完整南北两盘同g。
