@@ -1,6 +1,6 @@
 # The target-79 motion and two enclosed physical prices
 
-**Proved by interval arithmetic.** On this new physical movie the infimum over single comparison metrics of the maximum relative spectral error is strictly between 84.24559582 and 86 ppm. One smooth metric realizes the stated strict upper bound. The family is continuous in spatial $C^2$, consists of embeddings with $D_0<2.986650$ and has $\operatorname{reach}(Y_t)\ge .2986651>.1D_0$ at every time. At a common time $\delta_{\rm mat}>.30008D_0$ and $\delta_{\rm E}>0$. The target of one ppm and convergence to solver precision at fixed metric remain open.
+**Proved by interval arithmetic.** On this new physical movie the infimum over single comparison metrics of the maximum relative spectral error is strictly between 84.24559582 and 85 ppm. One smooth metric realizes the stated strict upper bound. The family is continuous in spatial $C^2$, consists of embeddings with $D_0<2.986650$ and has $\operatorname{reach}(Y_t)\ge .2986651>.1D_0$ at every time. At a common time $\delta_{\rm mat}>.30008D_0$ and $\delta_{\rm E}>0$. The target of one ppm and convergence to solver precision at fixed metric remain open.
 
 ## Definition
 
@@ -89,4 +89,6 @@ The same driver applies the [curvature and displacement routine](../scripts/r940
 
 In the tabulated run 12381 successful angular boxes contribute 90414 accepted radial blocks in the material test. The focal calculation accepted 3539817 leaves. Every spatial cell passed both its displacement and curvature tests. The [107-millionths transfer theorem](./R940-a-normal-displacement-window-of-107-millionths-on-the-full-142-piece-motion.md) therefore proves the embedding, reach, diameter and simultaneous displacement conclusions.
 
-Thus use $\epsilon=86\cdot10^{-6}$ in (1) and (2), enlarging any smaller successful tolerances by positive definiteness of the comparison matrices. The same reference trajectory, tolerance and time subdivision depth nine specify the comparison tensor for any subsequent fixed-metric tests.
+The sole paired cell requiring 86 ppm in that run was $j=48,k=32$. The [refined test](../scripts/r940_refine_the_steep_material_cell_and_check_the_full_two_time_price_on_the_lifted_control.py) at 218a87a4cee5663b713166d84e36a9884f349194 increases the iteration cap for choosing a trial matrix from 19 to 130, takes the last projection radius at .99993 times the nominal tolerance and allows radial subdivision to depth eleven. The strict acceptance inequalities and the physical inputs are unchanged. At **85 ppm** this cell passes on eight angular boxes with 148 accepted radial blocks. The maximum depths used are three angular restarts, four radial subdivisions and nine time subdivisions. This calculation is [run 49249730829](https://github.com/Rogerhu12/math-research-public/actions/runs/49249730829), job 151516471535.
+
+Thus use $\epsilon=85\cdot10^{-6}$ in (1) and (2), using the refined strict test on the one exceptional cell. The same reference trajectory, tolerance and time subdivision depth nine specify the comparison tensor for any subsequent fixed-metric tests.
