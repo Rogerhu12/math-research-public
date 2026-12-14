@@ -2,7 +2,7 @@ name: Physical parallels on the whole three-mirror sphere
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_a_signed_cartesian_movie_with_a_prescribed_polynomial_waist.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_radial_blocks_for_a_signed_free_waist_and_both_complete_caps.py'
       - 'topics/visible-flex-new-mechanism/scripts/r940_a_time_polynomial_of_actual_mirrored_spheres_with_shared_free_metric.py'
   workflow_dispatch:
 permissions:
@@ -24,23 +24,23 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_a_signed_cartesian_movie_with_a_prescribed_polynomial_waist.py
+            /topics/visible-flex-new-mechanism/scripts/r940_radial_blocks_for_a_signed_free_waist_and_both_complete_caps.py
             /topics/visible-flex-new-mechanism/scripts/r940_a_time_polynomial_of_actual_mirrored_spheres_with_shared_free_metric.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
       - run: |
           python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
-      - name: Compare free and prescribed moving waists with full time margins
+      - name: Assemble radial spline blocks for both poles and a free signed waist
         run: |
           cd topics/visible-flex-new-mechanism
-          python scripts/r940_a_signed_cartesian_movie_with_a_prescribed_polynomial_waist.py 5 6 12 7 &
+          python scripts/r940_radial_blocks_for_a_signed_free_waist_and_both_complete_caps.py 5 6 14 8 &
           one=$!
-          python scripts/r940_a_signed_cartesian_movie_with_a_prescribed_polynomial_waist.py 6 5 12 7 &
+          python scripts/r940_radial_blocks_for_a_signed_free_waist_and_both_complete_caps.py 6 6 14 8 &
           two=$!
-          python scripts/r940_a_time_polynomial_of_actual_mirrored_spheres_with_shared_free_metric.py 5 6 13 7 &
+          python scripts/r940_radial_blocks_for_a_signed_free_waist_and_both_complete_caps.py 2 5 16 8 &
           three=$!
-          python scripts/r940_a_time_polynomial_of_actual_mirrored_spheres_with_shared_free_metric.py 6 7 12 7 &
+          python scripts/r940_radial_blocks_for_a_signed_free_waist_and_both_complete_caps.py 3 5 16 8 &
           four=$!
           wait "$one"
           wait "$two"
