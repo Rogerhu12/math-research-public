@@ -297,3 +297,5 @@
 - 2026-12-14 12:48:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。原七处实改的111簇两顶点单径校正12档未过76.5，−900时47/48对过，非下界。
 
 - 2026-12-14 12:49:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。九真姿保弧面积联动17691变量，训练70.5081、独网83.1158 ppm，独网图导<.000870、实移<.00003626、焦余>.000086。
+
+- 2026-12-14 12:50:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。九真姿联算加倍角格，并以每角格五分、径格七分再报实际位置及焦。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
