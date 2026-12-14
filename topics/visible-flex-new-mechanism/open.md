@@ -37,6 +37,8 @@
 
 [短弦增长与大位窗](results/R940-a-short-chord-growth-bound-and-a-425-millionths-position-window-through-the-whole-motion.md)。整时距106基面≤.001764、曲率半径≥b即真管≥b（.298645≤b≤.30）。保三镜，若b=.29866、初≤.000080且末≤.000425则两宏量同刻。
 
+[镜弧精确双弦门](results/R940-an-exact-two-chord-test-on-mirror-curves-at-one-fixed-induced-metric.md)。精确同g连续过真参照时K非零锁曲率号。两相邻弧各≤πR即弦转角随有号曲率单调，共端残差给三标必要位移。
+
 [冻结极喷的定靶障碍](results/R940-the-polar-jet-of-one-frozen-tensor-rules-out-even-uniform-refinement-with-reach.md)。三姿 Hermite 靶的两条实角有极限ρK<−1.781及>3.128；仅全域谱收敛与管≥.1D已矛盾。须固定更换靶，未排1 ppm有限近似。
 
 [法线四维图与双压力线界](results/R940-a-normal-line-chart-bounds-both-reach-pressures-and-determines-their-tangents-on-curves.md)。两压力及同号心球≤Cr，有限长部可整。单图即满图且法向C¹¹，有限图顶点切向互异、同象限斜率比≥9，线性支撑排有限图。余弥散。
