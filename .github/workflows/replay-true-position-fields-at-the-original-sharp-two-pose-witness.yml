@@ -1,4 +1,4 @@
-name: Replay the updated positions at the exact material witness and neighboring cells
+name: Replay and scan all clocks at the exact witness and neighboring cells
 on:
   push:
     paths:

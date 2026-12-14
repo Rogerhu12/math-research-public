@@ -67,7 +67,7 @@ def sharp_pair(D,base,knots,pol,i,j):
         out[str(a)] = float(cost)
         print('SHARP_REAL_PAIR',a,cost,flush=True)
     # Locate any reconstruction or label convention error before the continuous-clock test.
-    assert abs(out['0.']-74.7484379010883) < .0003,out
+    assert abs(out['0.0']-74.7484379010883) < .0003,out
     return out
 
 
