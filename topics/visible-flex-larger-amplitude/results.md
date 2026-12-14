@@ -443,3 +443,5 @@
 - [R3545](results/R3545-a-physical-refinement-inside-the-ninth-interval.md) 1125径向格逐一找到全时间价<.103680的固定轨迹，证明R3485峰集为有限图，继而有保持准确窗和几何的实际严格下降族；未计入已量化数值层。
 
 - [R4351](results/R4351-five-pressure-strips-in-the-signed-initial-form.md) 五压力条的六细段全域验证给无补丁第36弧<.405945 ppb，端点与初面不变；同一场的证价收紧。
+
+- [R4220](results/R4220-an-unpatched-pressure-witness-on-the-degree-32-piece.md) 固定初面第36弧在u=.65的实际材料点严格>.404016 ppb；可与R4351的整弧上界配合。

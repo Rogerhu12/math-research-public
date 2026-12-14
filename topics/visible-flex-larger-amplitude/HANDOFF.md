@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 93be74e8dccbfb5cd71d5e0e2d21ddde74150e3e
+Latest README comparison: 696ad9340443c7a72fc243da9646de49317358c9
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: 93be74e8dccbfb5cd71d5e0e2d21ddde74150e3e
 
 ## 最近结论
 
-[R4351](results/R4351-five-pressure-strips-in-the-signed-initial-form.md) 五压力条的六细段全域验证给无补丁第36弧<.405945 ppb，端点与初面不变；同一场的证价收紧。
+[R4220](results/R4220-an-unpatched-pressure-witness-on-the-degree-32-piece.md) 固定初面第36弧在u=.65的实际材料点严格>.404016 ppb；可与R4351的整弧上界配合。
