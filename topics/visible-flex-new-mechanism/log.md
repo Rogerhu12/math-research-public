@@ -385,3 +385,5 @@
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_a_shared_metric_for_symmetric_affine_intervals_through_all_five_corrected_spheres.py` 恢复十六层原五姿全部，分别求过各姿的真实对称段，统一重估十八个控制张量。
 
 - 2026-12-14 07:06:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。记录 49231729979 真实共靶细点耦合，三次样本90.199至88.682，仿射初姿反升，续接触行。压缩D交接。
+
+- 2026-12-14 07:06:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 用四原扇加实改覆盖表核对全24480格无漏。
