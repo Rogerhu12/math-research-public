@@ -81,3 +81,15 @@ For the retest whiten the forms by a fixed reference frame and express their dir
 | $408\times155$ independent grid | 76.95746–76.95965 | 76.43936–76.44098 | .998460 |
 
 The focal ratios use radius .298672. The independent-grid world displacement from the old input was below .000001419, and the two axial material marks are fixed by the input fields. The displayed price ranges bracket the numerical cutting-plane optima on the specified spatial points and 286 pose entries; all tangent directions are covered by the eigenvalue test. The computation used floating point. Uniform time, intermediate spatial points, both signs of a genuine normal tube and a frozen refinement still require verification for this changed family. The different sixteen-patch motion retains its rigorous whole-domain 75.75 ppm bound.
+
+### The same physical update on the whole time interval
+
+The original 71 half-motion links are affine or cubic in time. Splitting each at its midpoint places every knot of the added piecewise-linear position field on a partition boundary. On each of the resulting 142 intervals the two real tangent vectors are cubic in time. Their Gram data are degree six. For the exchanged half-motion reverse the angular slot and change the sign of the mixed form. Four regularly spaced true tangent samples recover each cubic exactly in exact arithmetic. For their cubic controls $U_i,V_j$, the degree-six mixed-Gram control at index $k$ is
+
+$$
+\sum_{i+j=k}\frac{\binom3i\binom3j}{\binom6k}\,U_i\cdot V_j.
+$$
+
+At a fixed material sample and fixed candidate comparison matrix, the largest eigenvalue of each of the two signed residuals is convex in the coefficients of a symmetric matrix. De Casteljau subdivision therefore gives an upper estimate from the controls and a lower estimate from actual clock values. Negative relative inequalities retain their $1+2\cdot10^{-6}\eta$ factor. The center fit adds an observed clock value and its actual extremal tangent direction whenever one of the inequalities fails. Floating-point position recovery, stored normalized coefficients, and linear optimization make these numerical comparisons.
+
+On the independent $408\times155$ material grid the original whole-clock maximum was **77.30566–77.30664 ppm**. The physical update gave **77.44885–77.45133 ppm**. Both maxima occurred at radial index 305 and folded angular index 71. The rise occurs between tested poses and exceeds the numerical separation tolerances by more than a tenth of a ppm. The 286-pose improvement in the preceding table thus failed the whole-clock retest. The separately certified sixteen-patch family still satisfies the uniform 75.75 ppm bound. [Whole-clock replay](https://github.com/Rogerhu12/math-research-public/actions/runs/49333062168) · [Native position coordinates and reproducibility check](https://github.com/Rogerhu12/math-research-public/commit/a64157ffad725d15ae0b555050b6a2109f2ee9c6)
