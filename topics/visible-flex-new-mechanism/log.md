@@ -261,3 +261,5 @@
 - 2026-12-14 12:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [七区末格再价](scripts/r940_recheck_each_remaining_pressure_above_76_on_the_whole_seven_perturbation_sphere.py)。原物及三处已改格在75.75/76之外的所有剩余格，按逐点真上界复价。
 
 - 2026-12-14 12:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [七区同时实改整球全时低于76.75 ppm](results/R940-seven-simultaneous-changes-of-real-position-on-the-thick-142-link-motion.md)。管≥.298749、材>.30018D且像正，76.5余一格。 49285549312 真末组，整球除(111,76)外76.5。
+
+- 2026-12-14 12:32:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。143姿改标扩至285姿真时间，再以八分时间复价，固定原实像和端标。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
