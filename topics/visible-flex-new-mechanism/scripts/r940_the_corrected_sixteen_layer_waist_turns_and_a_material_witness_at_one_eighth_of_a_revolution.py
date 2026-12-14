@@ -56,24 +56,35 @@ def jet(j,u,v):
   p=m*s-k;q=1-p
   L=2*m/pi
   for a,(f,h) in enumerate(D):
-   X[a]+=L*(q*q/2*f[k]+(A('.5')+p*q)*f[k+1]+p*p/2*f[k+2])
-   Y[a]+=L*L*(q*h[k]+p*h[k+1])
+   X[a]+=L*(f[k+1]-q*q/2*h[k]+p*p/2*h[k+1])
+   Y[a]+=L*L*(h[k]+p*(h[k+1]-h[k]))
  return X,Y
+
 records=[]
 for k in range(3):
- low=10.;high=0.;marg=100.;bad=[]
- for i,(u,v) in enumerate(zip(cuts,cuts[1:])):
+ counts=[0,0,0,0,0]
+ lo=[1.e30]*4
+ def prove(u,v,level):
   (a,b),(c,d)=jet(k,u,v)
+  (e,f),_=jet(k,1-v,1-u)
   turn=a*d-b*c
-  low=min(low,float(turn.lower()))
-  high=max(high,float(turn.upper()))
-  if not turn>0:bad.append(i)
-  if i>=1 and i+2<len(cuts):marg=min(marg,float(min((-a).lower(),b.lower())))
+  yes=(a<0 or (u==0 and c<0)) and (b>0 or (v==1 and d<0))
+  dot=-a*f-b*e
+  if level<10 and ((not yes) or not dot>0 or not turn>0) and not turn<0:
+   m=(u+v)/2
+   prove(u,m,level+1);prove(m,v,level+1);return
+  counts[0]+=1
+  if not turn>0:counts[1]+=1
+  if not yes:counts[2]+=1
+  if not dot>0:counts[3]+=1
+  counts[4]=max(counts[4],level)
+  for i,s in enumerate([turn,-a,b,dot]):lo[i]=min(lo[i],float(s.lower()))
+ for u,v in zip(cuts,cuts[1:]):prove(u,v,0)
  z=jet(k,F(1,2),F(1,2))[0]
  cos=-2*z[0]*z[1]/(z[0]**2+z[1]**2)
- line=dict(id=[0,9,18][k],lo=low,hi=high,miss=len(bad),sign=marg,samples=bad[:6],cos=str(cos))
+ line=dict(id=[0,9,18][k],minimum=lo,counts=counts,cos=str(cos))
  report("REPORT",**line);records.append(line)
- if k==0:assert cos<A('.74')
+ if k==0:assert cos<A('.40')
 out=json.dumps(records).encode()
 Path('waist-signs.json').write_bytes(out)
 report("HASH",sha=hashlib.sha256(out).hexdigest(),count=len(cuts)-1)
