@@ -404,3 +404,16 @@ $$
 ## 中央原靶的全材料方差证试算
 
 [Run 49259534040](https://github.com/Rogerhu12/math-research-public/actions/runs/49259534040)，[脚本](https://github.com/Rogerhu12/math-research-public/blob/fba9bc1b1fff43e4a75de428535175da15d768b5/topics/visible-flex-new-mechanism/scripts/r940_the_common_central_gram_on_the_entire_corrected_quartic_chain_and_all_true_spatial_cells.py)。整八段同一中央原形第一式的 300 ppm 上证，采用[空间方差界](../results/R940-spatial-variance-of-rational-bernstein-frames-and-the-common-metric-of-a-polynomial-motion.md)和时间八次卷积。初始 8,354,880 个格中，729 个返回未决，散在 25 个连续六角分组。首角指标为 54、180、342、360、366、378、384、390、396、402、408、414、420、426、432、438、444、450、456、462、468、642、648、660、666。仅返回未决无需假定实际超标，所有其他格同一阈值已过。档 16737803692，压缩包 SHA-256 b41e0a5a0a889bc998a5f1d0b766b42c1552b2aeaf4bbe2f5fb1a077171239b9，metric-ledger.json SHA-256 ca469cf093becd0c8d27ca4f60af20cc2b0a33a496e229b4920294b08e9a22ba。下一项保持位置、共同靶和网格，只在这些分组求能证的上界。
+
+## 31 张真实内姿与共同材料场的联合变化
+
+[Run 49261621918](https://github.com/Rogerhu12/math-research-public/actions/runs/49261621918)，[脚本](https://github.com/Rogerhu12/math-research-public/blob/a86a8a4eb97c304d6c35a72d319ba0c5b8c72610/topics/visible-flex-new-mechanism/scripts/r940_joint_physical_fit_of_the_thirty_one_interior_controls_and_a_single_material_tensor.py)。在五档实改物上保持两端与轴截距不变。八段各以四等分为时间节点，邻段共享接头，各独立半程共 33 张，给 31 张内姿添加与三镜相容的 52 角段 Cartesian 位置场。另以原中央第一式的逐点正交架，给三个规范化分量用 96×112 双三次场定义同一材料度量，混合项对两镜、腰和交换均取奇性，极口置零。物理框和共同场在新旧的所有时间、角向条件中同步求解。对位移列及共同靶列分块，用主率两号与误差极值方向的共同行取步。
+
+训练用 238 角段、原 198 径段左端、16 等分时间。四轮全局步长 .04、.19、.04、.09，末峰 276.504 ppm，焦 .998669。另取 198 径段双偏、1080 角段、24 时间等分；仍计同一训练出的静态修正，全点复价前后如下。误差价为规范化差的谱半径除以 1 减所改共同场的最大谱半径，最大靶变约 11.048 ppm。
+
+| 状态 | 全峰 ppm | 均方根 ppm | 区间 2 ppm | 区间 7 ppm | 物理焦 |
+|---|---:|---:|---:|---:|---:|
+| 原 | 297.56042 | 72.51591 | 290.26422 | 297.56042 | .99978067 |
+| 联动 | 275.73478 | 71.18553 | 273.30204 | 275.73478 | 1.00402401 |
+
+区间 7 在 13/24 时仍超焦，故不能用它替换未联动的原五档实物。此为采样结果。档 16739027624，压缩包 SHA-256 cace936166d92987c1bb430bdf7df4a3b1a36283296601ff8d8aaf2a47bab338，motion-and-metric.npz SHA-256 f3b3921dd08cef9c39f33afcd89c8cbecb40ffa7f4e8450c718bf461fbf32b01。
