@@ -434,3 +434,5 @@
 - 2026-12-14 13:51:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 同一g不变：把其精确旋转嵌入作为背景，解真实非旋转位置修正；先核零修正三项Gram，再从原4.3308e−11实际输入拟合精化。上一直接基底3.9639e−10停滞集中在径区，改背景消掉已知轴对称部分的样条逼近误差，保真弦窗口与所有旧节点。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 13:51:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 C3直接实位在原弦.0513800已降至.63777ppm。新算保此合格状态，并以旧.022真实姿作割线向.053；物理二阶导正则和细网曲率验收同时启用，修正上一任意点约束方向的尖峰失焦。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
+
+- 2026-12-14 13:53:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。不扩55和97的旧边界，每个实际径结值、斜、弯及每个角样条独立，按实际非线性谱选择三应变投影后重验整域。
