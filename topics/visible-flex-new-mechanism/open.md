@@ -11,7 +11,7 @@
 
 [C3静态分支](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：真弦.072/.495165ppm；下一实际.073/1.57435ppm，仍缺宏幅、同g收敛与真换像。
 
-[宏幅首姿旋转靶](notes/R940-a-macro-initial-sphere-and-its-actual-orbits-for-a-rotational-metric.md)：固定弦 .896484761、R=.29866，5850系数再25次真更新使缺陷 .615661→.304778（非ppm），位移 .049574。继续全向量曲率锥，另接D205真首姿与真测地图。q/Q自由，未有固定g换像族。
+[宏幅首姿旋转靶](notes/R940-a-macro-initial-sphere-and-its-actual-orbits-for-a-rotational-metric.md)：固定弦 .896484761、R=.29866，全圆协变锥34次真更新使缺陷 .615661→.133922（非ppm），位移 .066180。继续真实半径支撑与更密网；另接D205首姿/真测地图。q/Q自由，未有固定g换像族。
 
 [固定真实均值首姿](notes/R940-fixed-physical-mean-metrics-and-the-actual-macro-initial-sphere.md)：同570真Gram均值g，14783系数密网86.2335ppm，新网89.4025ppm且焦门失败。已将640×9网纳入可分离真六喷及完整曲率锥，另800×11网验。未有全时1ppm或冻结精化收敛。
 
