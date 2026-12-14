@@ -121,3 +121,54 @@ class Director:
         Pq=Pt*tq[:,None];Pqq=Ptt*tq[:,None]**2+Pt*tqq[:,None]
         def shaped(v):return v.reshape(shape+v.shape[1:])
         return tuple(map(shaped,(t,tq,tqq,beta,bq,bqq,P,Pq,Pqq)))
+
+
+# Shared formulas receive the calling model and its original dependencies.
+def shared_latitude(director, t, alpha):
+    angle=np.mod(t,2*np.pi)
+    b=np.full_like(angle,director.BETA);der=np.zeros_like(b)
+    for half in (0.,np.pi):
+        for kind,(c,w) in enumerate(zip((.055,.18,1.10+1.20*alpha),(.025,.06,.80))):
+            d=angle-(c+half);active=abs(d)<w
+            if np.any(active):
+                v,p,_=director.profile(d[active],kind)
+                b[active]+=v;der[active]+=p
+    return b,der
+
+
+def shared_sector(dot, latitude, F, n, delta, alpha, height):
+    Y=F+delta*n
+    R=np.hypot(Y[...,0],Y[...,1])
+    if np.min(R)<1.e-10:
+        raise ArithmeticError("actual offset reaches the cylindrical axis")
+    er=np.stack((Y[...,0]/R,Y[...,1]/R,np.zeros_like(R)),axis=-1)
+    et=np.stack((-er[...,1],er[...,0],er[...,2]),axis=-1)
+    b,bp=latitude(np.arctan2(Y[...,1],Y[...,0]),alpha)
+    h=np.tan(b);hp=(1+h*h)*bp
+    x=R-1.5*np.cos(b)
+    y=Y[...,2]-height+.235-R*h
+    A=x*(dot(n,er)+h*n[...,2]);B=y*n[...,2]
+    return er,et,b,bp,h,hp,x,y,R,A,B
+
+
+def shared_direction_value(dot, er, h, x, y, n, lam):
+    X=x[...,None]*er
+    X[...,2]+=h*x+lam*y
+    size=np.linalg.norm(X,axis=-1)
+    if np.min(size)<1.e-12:
+        raise ArithmeticError("actual R857 offset flow vanishes")
+    unit=X/size[...,None]
+    return dot(n,unit),unit,size
+
+
+def shared_combine(left, right):
+    if left is None:return right
+    for k,items in right["weights"].items():
+        for label,item in items.items():
+            if item["value"]<left["weights"][k][label]["value"]:left["weights"][k][label]=item
+    left["strict_lower"]=max(left["strict_lower"],right["strict_lower"])
+    U=[x for x in (left["strict_upper"],right["strict_upper"]) if x is not None]
+    left["strict_upper"]=min(U) if U else None
+    left["zero_B_nonpositive_A"]+=right["zero_B_nonpositive_A"]
+    left["evaluated_signed_points"]+=right["evaluated_signed_points"]
+    return left

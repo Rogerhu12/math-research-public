@@ -50,25 +50,7 @@ class Problem(original.Problem):
             self.ls["curvature_weight"] *= 1.4
 
     def prepare(self, z, ref):
-        self.z = z
-        self.js = [[tile.words(z[i]) for i,tile in enumerate(pair)] for pair in self.tiles]
-        self.locals = []
-        self.metrics = []
-        self.chords = []
-        parts = []
-        for k,row in enumerate(self.js):
-            met = [PeakMetric(j,self.js[0][i],self.sp["gram_weight"]*self.scale,self.sp["peak_weight"],self.sp["mixed_weight"]) for i,j in enumerate(row)]
-            loc = [flow.Local(j,self.js[0][i],self.ls,self.scale,self.tiles[k][i].guide,self.old,
-                                  float(k==len(self.ts)-1),self.sp["full_II_weight"],1-2*i,self.ts[k],self.w.height,self.sp["signed_flow_weight"]) for i,j in enumerate(row)]
-            chord = near.Chords([*row,*self.cores[k]],self.cut,self.scale*self.sp["chord_weight"],self.scale*self.sp["incident_pair_weight"],self.tiles[k][0].b.t,self.q,self.v,self.ts[k])
-            self.metrics.append(met)
-            self.locals.append(loc)
-            self.chords.append(chord)
-            for i in range(2):
-                parts.extend((met[i].r.ravel(),loc[i].r.ravel()))
-            parts.append(chord.r)
-        parts.extend(((self.sp["regularizer"]*self.pen*z).ravel(),self.sp["predictor"]*(z-ref).ravel()))
-        return np.concatenate(parts)
+        return original.shared_problem_prepare_fixed(PeakMetric, flow, near, self, z, ref)
 
     def optimize(self,z):
         z,report=super().optimize(z)

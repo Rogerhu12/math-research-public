@@ -113,24 +113,10 @@ class Beam:
         self.w.max_transverse_k=max(self.w.max_transverse_k,float(np.max(np.linalg.norm(self.A.ts,axis=-1)/self.d.p)))
 
     def directional(self,z):
-        angular=self.angular_word(z)
-        angle=angular[:,0,0]*self.yaw_sensitivity
-        W=self.evaluate(self.rb,angular[:,1:])[...,0]
-        dp=self.d.forward(None,W,None)
-        ds=-self.arc.integral(dp[...,None])[...,0]/self.arc.pq
-        dx=self.arc.integral(self.A.T*dp[...,None])+self.vel*ds[...,None]
-        mask=self.active[:,None,None]
-        return (self.localize(dx)+self.yaw_x*angle[None,:,None])*mask,(self.localize(self.arc.ts*ds[...,None])+self.yaw_u*angle[None,:,None])*mask
+        return quadrature.shared_beam_directional(self, z)
 
     def pull(self,position,tangent):
-        mask=self.active[:,None,None]
-        x=self.pull_local(position)*mask;t=self.pull_local(tangent)*mask
-        h=(np.sum(x*self.vel,axis=-1)+np.sum(t*self.arc.ts,axis=-1))/self.arc.pq
-        fp=np.sum(self.arc.adjoint(x)*self.A.T,axis=-1)-self.arc.adjoint(h[...,None])[...,0]
-        w=self.pull_word(self.rb,self.d.transpose(fp)[1][...,None])
-        g=self.yaw_sensitivity*np.sum((position*self.yaw_x+tangent*self.yaw_u)*mask,axis=(0,2))
-        extra=np.einsum("q,qk->k",g,self.ab,optimize=True)[None,:,None,None]*self.tb[None,None,:,None]
-        return np.concatenate((extra,w),axis=0)
+        return quadrature.shared_beam_pull(self, position, tangent)
 
 
 class World(previous.World):

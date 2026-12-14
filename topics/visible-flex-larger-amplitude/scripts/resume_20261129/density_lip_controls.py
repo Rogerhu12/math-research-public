@@ -119,3 +119,129 @@ def clock(t):
     old,oldp,oldpp=periodic.core.clock(t)
     factor=(L-1)/(periodic.core.L-1)
     return t+factor*(old-t),1+factor*(oldp-1),factor*oldpp
+
+
+# Shared formulas receive the calling model and its original dependencies.
+def shared_stop(comb, x):
+    z=np.clip(x,0.,1.);d=np.minimum(z,1-z)
+    # Integral of t^6(1-t)^6, symmetric evaluation at the two ends.
+    f=np.zeros_like(d)
+    for k in range(7):
+        f+=((-1)**k*comb(6,k)/(7+k))*d**(7+k)
+    return np.where(z<=.5,12012*f,1-12012*f),12012*(z*(1-z))**6
+
+
+def shared_central_angles(stop, s, theta):
+    # Quadratic physical turn at the two new true rims, with high-order
+    # complete stops where a surface-normal cubic jump must be absent.
+    first=s<=.38;last=s>=.62
+    y=np.clip(np.where(first,s/.38,(1-s)/.38),0,1)
+    f=1-(1-y)**8*(1+8*y);df=72*y*(1-y)**7
+    b,bp=stop((s-.38)/.24)
+    phi=np.where(first,np.pi/2*f,np.where(last,np.pi-np.pi/2*f,np.pi/2))
+    return phi,np.where(first|last,np.pi/2*df/.38,0.),theta*(1-2*b),-2*theta*bp/.24
+
+
+def shared_extra_local(L, SLEEVE, clock):
+    ar=np.unique(np.r_[SLEEVE*np.array([0.,.125,.25,.50,.75,.875,1.,1.05]),
+                       L-SLEEVE*np.array([0.,.125,.25,.50,.75,.875,1.,1.05])])
+    lo=np.zeros_like(ar);hi=np.ones_like(ar)
+    for _ in range(50):
+        m=(lo+hi)/2;v=clock(m)[0]
+        lo=np.where(v<ar,m,lo);hi=np.where(v<ar,hi,m)
+    return (lo+hi)/2
+
+
+def shared_trace(central_angles, s, theta):
+    phi,ps,eta,es=central_angles(s,theta)
+    p=np.cos(phi);q=np.sin(phi);c=np.cos(eta);h=np.sin(eta)
+    T=np.stack(np.broadcast_arrays(p,q*c,q*h),axis=-1)
+    ts=np.stack(np.broadcast_arrays(-q*ps,p*c*ps-q*h*es,p*h*ps+q*c*es),axis=-1)
+    return T,ts,np.hypot(ps,q*es)
+
+
+def shared_primitive(R, central_angles, s, theta):
+    phi,_,eta,_=central_angles(s,theta)
+    c=np.cos(theta);v=np.sin(theta)
+    left=s<=.38;right=s>=.62
+    mass=np.where(left,phi,np.where(right,phi+2*theta,np.pi/2+theta-eta))
+    x=np.where(left|right,np.sin(phi),1.)
+    y=np.where(left,(1-np.cos(phi))*c,np.where(right,c+2*v-c*np.cos(phi),c+v-np.sin(eta)))
+    z=np.where(left,(1-np.cos(phi))*v,np.where(right,v+v*np.cos(phi),v+np.cos(eta)-c))
+    return R*mass,R*np.stack(np.broadcast_arrays(x,y,z),axis=-1)
+
+
+def shared_arc_init(R, primitive, trace, self, s, p, l, theta):
+    self.s=s;self.dx=np.diff(s)[:,None];self.q=q=np.arange(p.shape[1])[None,:]
+    previous=primitive(s[:,None],theta)[0]
+    seg=self.dx*(p[:-1]+p[1:])/2
+    cum=np.vstack((np.zeros((1,p.shape[1])),np.cumsum(seg,axis=0)))+previous
+    ix=np.stack([np.searchsorted(cum[:,k],l,side="right")-1 for k in range(p.shape[1])],axis=1)
+    self.i=i=np.clip(ix,0,len(s)-2);step=self.dx[i,0];node=s[i]
+    a=p[i,q];b=p[i+1,q];goal=l[:,None]-cum[i,q]
+    t=np.clip(goal/np.maximum(cum[i+1,q]-cum[i,q],1e-300),0,1)
+    lo=np.zeros_like(t);hi=np.ones_like(t)
+    for _ in range(30):
+        sq=node+step*t;pre=primitive(sq,theta)[0]-previous[i,q]
+        v=pre+step*t*(a+(b-a)*t/2)-goal
+        if np.max(abs(v))<3e-14:break
+        speed=R*trace(sq,theta)[2]+a+(b-a)*t
+        lo=np.where(v<0,t,lo);hi=np.where(v>0,t,hi)
+        cand=t-v/np.maximum(step*speed,1e-300)
+        t=np.where(abs(v)<1e-14,t,np.where((cand>lo)&(cand<hi),cand,(lo+hi)/2))
+    self.t=t;self.sq=node+step*t
+    T,ts,speed=trace(self.sq,theta)
+    self.true=T;self.ts=ts;self.pre_speed=R*speed
+    P,self.pre_pos=primitive(self.sq,theta)
+    self.pq=self.pre_speed+a+(b-a)*t
+    self.inverse_error=float(np.max(abs(P-previous[i,q]+step*t*(a+(b-a)*t/2)-goal)))
+    self.left=step*t*(1-t/2);self.right=step*t*t/2
+
+
+def shared_arc_init_feedback(R, primitive, trace, self, s, p, l, theta):
+    self.s=s;self.dx=np.diff(s)[:,None];self.q=q=np.arange(p.shape[1])[None,:]
+    previous=primitive(s,theta)[0]
+    seg=self.dx*(p[:-1]+p[1:])/2
+    cum=np.vstack((np.zeros((1,p.shape[1])),np.cumsum(seg,axis=0)))+previous[:,None]
+    ix=np.stack([np.searchsorted(cum[:,k],l,side="right")-1 for k in range(p.shape[1])],axis=1)
+    self.i=i=np.clip(ix,0,len(s)-2);step=self.dx[i,0];node=s[i]
+    a=p[i,q];b=p[i+1,q];goal=l[:,None]-cum[i,q]
+    t=np.clip(goal/np.maximum(cum[i+1,q]-cum[i,q],1e-300),0,1)
+    lo=np.zeros_like(t);hi=np.ones_like(t)
+    for _ in range(30):
+        sq=node+step*t;pre=primitive(sq,theta)[0]-previous[i]
+        v=pre+step*t*(a+(b-a)*t/2)-goal
+        if np.max(abs(v))<3e-14:break
+        speed=R*trace(sq,theta)[2]+a+(b-a)*t
+        lo=np.where(v<0,t,lo);hi=np.where(v>0,t,hi)
+        cand=t-v/np.maximum(step*speed,1e-300)
+        t=np.where(abs(v)<1e-14,t,np.where((cand>lo)&(cand<hi),cand,(lo+hi)/2))
+    self.t=t;self.sq=node+step*t
+    T,ts,speed=trace(self.sq,theta)
+    self.true=T;self.ts=ts;self.pre_speed=R*speed
+    P,self.pre_pos=primitive(self.sq,theta)
+    self.pq=self.pre_speed+a+(b-a)*t
+    self.inverse_error=float(np.max(abs(P-previous[i]+step*t*(a+(b-a)*t/2)-goal)))
+    self.left=step*t*(1-t/2);self.right=step*t*t/2
+
+
+def shared_beam_directional(self, z):
+    angular=self.angular_word(z)
+    angle=angular[:,0,0]*self.yaw_sensitivity
+    W=self.evaluate(self.rb,angular[:,1:])[...,0]
+    dp=self.d.forward(None,W,None)
+    ds=-self.arc.integral(dp[...,None])[...,0]/self.arc.pq
+    dx=self.arc.integral(self.A.T*dp[...,None])+self.vel*ds[...,None]
+    mask=self.active[:,None,None]
+    return (self.localize(dx)+self.yaw_x*angle[None,:,None])*mask,(self.localize(self.arc.ts*ds[...,None])+self.yaw_u*angle[None,:,None])*mask
+
+
+def shared_beam_pull(self, position, tangent):
+    mask=self.active[:,None,None]
+    x=self.pull_local(position)*mask;t=self.pull_local(tangent)*mask
+    h=(np.sum(x*self.vel,axis=-1)+np.sum(t*self.arc.ts,axis=-1))/self.arc.pq
+    fp=np.sum(self.arc.adjoint(x)*self.A.T,axis=-1)-self.arc.adjoint(h[...,None])[...,0]
+    w=self.pull_word(self.rb,self.d.transpose(fp)[1][...,None])
+    g=self.yaw_sensitivity*np.sum((position*self.yaw_x+tangent*self.yaw_u)*mask,axis=(0,2))
+    extra=np.einsum("q,qk->k",g,self.ab,optimize=True)[None,:,None,None]*self.tb[None,None,:,None]
+    return np.concatenate((extra,w),axis=0)
