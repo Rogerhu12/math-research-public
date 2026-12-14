@@ -7,6 +7,8 @@ $$
 $$
 In particular $B_0=1$, $B_1=a$, $B_d=a B_{d-1}-p^2B_{d-2}$, and $|B_d|\le(d+1)p^d$ in $\mathbf C$. These expressions are symmetric in the two marked primes.
 
+For the order and usual-primary implications restrict further to the retained primes of the [native four-coefficient comparison](2026-12-14-four-unprojected-fourier-coefficients-at-each-precision-give-the-original-first-derivatives-for-two-fixed-rank-two-fermat-cubics.md), using its exterior reference character. Its nontrivial Frobenius can be imposed while splitting in the old marking ray field: its cyclic tower is ramified at the new prime and disjoint from that old field, by total inertia there. The two excluded anomalous traces remove a density-zero set. On this intersection the original target series has even order at least two, and order two implies finiteness of the entire usual primary. The trace and integral constructions themselves use the old progression.
+
 Let $a_0$ be the passive weight-one value at the original marked CM point in the fixed differential. It is nonzero by its rank-zero central value. Put $\widetilde S_b(j)=S_{q,b}(j)/a_0^2$. There is a fixed integer $D_*>0$ such that, with $s_k(j)=D_*p^2\widetilde S_{k+1}(j)$, the following are integral group rings and rational integers:
 $$
  x_n(j)=p^{-n}\sum_{k=1}^n B_{n-k}p^{k-1}s_k(j\bmod p^k),
