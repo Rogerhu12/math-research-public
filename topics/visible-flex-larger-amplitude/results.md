@@ -411,3 +411,5 @@
 - [R4291](results/R4291-opposite-travelling-modes-with-the-same-transverse-period.md) 相反Floquet行波的双振幅可独立调两能量；按准周期均值和非共振间隔给原函数、全相位曲率与双相位闭合。
 
 - [R4303](results/R4303-transporting-the-opposite-phases-along-a-geodesic-strip.md) 沿固定材料测地线条带运输双相位，显式计入Codazzi缺陷、固定行列式偏差及全部钟的相位行误差。
+
+- [R4307](results/R4307-a-curvature-allowance-for-the-larger-normal-profiles.md) 在原载体固定坐标假设下，为较大法向微形给出实际曲率损失及固定平滑余量；总场须满足完整一二阶界，度量仍按完整Gram计价。
