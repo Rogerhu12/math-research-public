@@ -110,6 +110,8 @@
 
 ## D cap　Bour 闭环的全局共同度量
 
+[独立静态改形经签距平均可拼全时](results/R940-independent-static-corrections-give-a-whole-motion-by-averaging-signed-distances-in-material-labels.md)。原142每时刻独立.35 ppm、同标位置差<.0001、导数差<.00036及焦门，即拼全时.948 ppm、管>.29866518，免控材参二阶。 待静态输入与冻结精化。
+
 [任意闭球全姿角速的三未知数闭合](results/R940-a-three-variable-period-correction-for-complete-sphere-movies-with-no-symmetry.md)。无对称，极点一阶度量喷配齐。角速归一只解三元压缩，整球C²连续，覆盖任意精确闭球族。 续整时实物。
 
 [全姿同角线元的C²连续投影](results/R940-exact-common-angular-speed-by-a-C2-retraction-on-the-entire-sphere-movie.md)。指定平腰三镜闭球的共同角线元可直接归一，两极保二喷。有限归一场稠密，角切向非竖时有限时空角度场也稠密。 续实幅两分量。

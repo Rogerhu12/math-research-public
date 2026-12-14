@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：181b3c176820b69b61ed8f8020cc8f8e83bea3c9。
+最近已读公开根与本题 README 的提交：66611914ec400f8d10e151763e38b41096ddee1f。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -42,6 +42,8 @@
 
 
 ## D cap　去半转的整球
+
+[独立静态改形经签距平均可拼全时](results/R940-independent-static-corrections-give-a-whole-motion-by-averaging-signed-distances-in-material-labels.md)。原142每时刻独立.35 ppm、同标位置差<.0001、导数差<.00036及焦门，即拼全时.948 ppm、管>.29866518，免控材参二阶。 待静态输入与冻结精化。
 
 [任意闭球全姿角速的三未知数闭合](results/R940-a-three-variable-period-correction-for-complete-sphere-movies-with-no-symmetry.md)。无对称，极点一阶度量喷配齐。角速归一只解三元压缩，整球C²连续，覆盖任意精确闭球族。 续整时实物。
 

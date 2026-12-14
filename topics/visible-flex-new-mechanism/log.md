@@ -287,3 +287,5 @@
 
 - 2026-12-14 05:49:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/angular-projection-at-seventeen-spheres.yml 扩至原142段全时连续位置。49221911357 四时刻细格对偶已登记。
 - 2026-12-14 05:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 C。加 .github/workflows/ninth-rolling-window-mode-returns.yml，以整数 Taylor 包围新第9组真管、二模回返、形算子全峰与四、六、八频的非共振余量。
+
+- 2026-12-14 05:51:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [独立静态改形经签距平均可拼全时](results/R940-independent-static-corrections-give-a-whole-motion-by-averaging-signed-distances-in-material-labels.md)。原142每时刻独立.35 ppm、同标位置差<.0001、导数差<.00036及焦门，即拼全时.948 ppm、管>.29866518，免控材参二阶。 待静态输入与冻结精化。
