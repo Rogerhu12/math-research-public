@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4027（Exact cancellation of the entire beta tail and the Frobenius eigenvalue of that tail for the undepleted original rational function）**。单位删除源的整段 n≥pk beta 尾严格为零；未删除的固定 G 则以真实 Frobenius 标度 −π^((p−1)k)/π̄ 乘有限头部。[完整证明](results/R4027-exact-cancellation-of-the-entire-beta-tail-and-the-frobenius-eigenvalue-of-that-tail-for-the-undepleted-original-rational-function.md)。
+
 - **R4023（A pole-free beta series on the entire weight disc for the original ordinary Mellin transform and exact missing intervals at positive weights）**。原全部 Mellin 权有无极点 beta 系列；正整数权上 k<n<pk 项严格消失，首 k 项给线性随 p 增长的完整精度。[完整证明](results/R4023-a-pole-free-beta-series-on-the-entire-weight-disc-for-the-original-ordinary-mellin-transform-and-exact-missing-intervals-at-positive-weights.md)。
 
 - **R4019（The first tame quotient has an exact three-point Euler kernel and one Artin–Hasse coefficient gives the native central digit）**。第一 tame 商的真实 Euler 核只有0、1、∞三点；原中心数字精确由同一 G 的第3(p−1)个 Artin–Hasse 系数给出。[完整证明](results/R4019-the-first-tame-quotient-has-an-exact-three-point-euler-kernel-and-one-artin-hasse-coefficient-gives-the-native-central-digit.md)。
