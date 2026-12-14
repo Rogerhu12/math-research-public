@@ -103,3 +103,58 @@ class Density(base.Density):
         dc=np.linalg.solve(self.cov,rhs[...,None])[...,0]
         score=prof+np.einsum("nqi,qi->nq",self.S,dc,optimize=True)
         return dm[None,:]*self.P+self.residual_density*(score-np.sum(q*score,axis=0))
+
+
+# Shared formulas receive the calling model and its original dependencies.
+def shared_density_init(cone, positive, prior, self, s, w, T, W, speed, goal, parameters, central, theta_ref, active):
+    self.s=s;self.w=w;self.active=active
+    self.prior=None;self.data=None;ns,nq=W.shape
+    self.c=np.zeros((nq,3));self.lam=np.ones(nq)
+    self.recovered_angles=0;self.error=0.
+    reserve=cone.R
+    self.remaining_margin=np.empty(nq);self.residual_density=np.empty_like(W)
+    self.exact_reserved_length=np.empty(nq)
+    self.minimum_window_mass=None;self.minimum_window_scale=None;self.minimum_free_fraction=None
+    self.physical_minimum_singular=np.inf;self.minimum_singular=np.inf
+    if np.any(active):
+        a=active;trace=cone.Trace(parameters[a])
+        p,d=positive(s,w,T[:,a],W[:,a],goal[a],trace,central,True)
+        self.data=d;self.residual_density[:,a]=p
+        self.exact_reserved_length[a]=trace.full_mass
+        mass=central-trace.full_mass;target=(goal[a]-trace.full_vector)/mass[:,None]
+        axis=np.array((1.,1.,1/np.sin(theta_ref)))
+        self.remaining_margin[a]=mass*cone.original.hull_margin(trace.vertices*axis,target*axis)
+        result=np.einsum("n,nq,nqi->qi",w,p,d["F"],optimize=True)
+        residual=result-np.column_stack((mass,goal[a]-trace.full_vector))
+        self.error=float(np.max(np.linalg.norm(residual,axis=-1)))
+        if self.error>1.e-8:raise ArithmeticError("four residual nodal moments did not close to finite accuracy")
+        self.minimum_window_mass=float(np.min(d["corner_mass"]))
+        self.minimum_window_scale=float(np.min(d["broadening"]))
+        self.minimum_free_fraction=float(np.min(d["alpha"]))
+        # Actual residual covariances under the physical positive density.
+        weights=w[:,None]*p/mass;center=T[:,a]-target[None,:,:]
+        cov=np.einsum("nq,nqi,nqj->qij",weights,center,center,optimize=True)
+        self.physical_minimum_singular=float(np.min(np.linalg.eigvalsh(cov)))
+        self.minimum_singular=float(np.min(np.linalg.eigvalsh(cov*axis[:,None]*axis[None,:])))
+    if np.any(~active):
+        a=~active;tr=cone.Trace(parameters[a])
+        old=prior.Density(T[:,a],W[:,a],speed[:,a],w,goal[a],parameters[a,0],reserve,theta_ref,central,tr)
+        self.prior=old;self.c[a]=old.c;self.recovered_angles=old.recovered_angles
+        self.error=max(self.error,old.error);self.minimum_singular=min(self.minimum_singular,old.minimum_singular)
+        self.physical_minimum_singular=min(self.physical_minimum_singular,old.physical_minimum_singular)
+        self.exact_reserved_length[a]=tr.full_mass
+        self.residual_density[:,a]=old.residual_density;self.remaining_margin[a]=old.remaining_margin
+    if np.min(self.remaining_margin)<=0:raise ArithmeticError("the actual six-waypoint residual hull is nonpositive")
+    self.p=reserve*speed+self.residual_density
+
+
+def shared_density_parameter_change(cone, positive, self, shifted, Tc, W, goal, central, increment):
+    a=self.active;ans=np.empty_like(W)
+    if self.data is not None:
+        tr=cone.Trace(shifted[a]);t=Tc[:,a]
+        ans[:,a]=positive(self.s,self.w,t,W[:,a],goal[a],tr,central).imag/increment
+    if self.prior is not None:
+        tr=cone.Trace(shifted[~a])
+        ans[:,~a]=self.prior.parameter_column(Tc[:,~a].imag/increment,-tr.full_mass.imag/increment,
+                                               tr.full_vector.imag/increment)
+    return ans

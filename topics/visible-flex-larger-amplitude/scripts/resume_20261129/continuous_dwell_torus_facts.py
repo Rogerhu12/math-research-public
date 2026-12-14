@@ -18,42 +18,14 @@ def independent_prefix_and_collars(world,phases,nq):
 
 @lru_cache(maxsize=1)
 def donor_bound():
-    error=profile.coefficient_rounding_bounds()
-    bound=Fraction(727,1000)
-    # R895 gives |tan beta|<.941 on the new reference profile even after
-    # allowing the cutoff, positive convolution and both distinct marks.
-    cap=Fraction(941,1000)+error[0]
-    okay=bound**2*(1+cap**2)<1
-    return dict(slope_upper=material.outward(cap),
-                certified_horizontal_lower=material.outward(bound,False) if okay else None,
-                exact_represented_profile_coefficient_errors=[material.outward(v) for v in error],
-                inequality_evaluated_in_rational_arithmetic=bool(okay))
+    return physical.shared_donor_bound(Fraction, material, profile)
 
 
 def high(x):return np.nextafter(x,np.inf)
 def low(x):return np.nextafter(x,-np.inf)
 
 def whole_angular(collar):
-    ref=donor_bound()["certified_horizontal_lower"]
-    spl=collar.elements[-1];coef=spl.c
-    # The terminal radial derivative equals sign*u plus this cubic. Bound its
-    # three coordinates over every entire material interval of the stored spline.
-    # The program's physical radial divisor is knots[1], identical to the one
-    # in native_pairs and edge_data. Signed coefficient sums round outwards.
-    bot=np.zeros(coef.shape[:2]+(3,));top=bot.copy()
-    for i in range(1,6):
-        bot=low(bot+low(i*coef[:,:,i,:]));top=high(top+high(i*coef[:,:,i,:]))
-    bot=low(bot/collar.knots[1]);top=high(top/collar.knots[1])
-    abscoef=high(np.maximum(abs(bot),abs(top)))
-    dx=high(np.diff(spl.x))[:,None]
-    size=np.zeros_like(abscoef[0])
-    for term in abscoef:size=high(high(size*dx)+term)
-    square=high(size*size)
-    total=high(high(square[:,0]+square[:,1])+square[:,2])
-    maximum=float(high(np.sqrt(np.max(total))))
-    lower=None if ref is None else float(low(low(ref-maximum)/high(1+maximum)))
-    return dict(real_angular_cells=len(dx),maximum_norm_of_CK_velocity_perturbation_upper=maximum,
-                whole_material_horizontal_lower=lower,p_at_least_point72_for_this_entire_angle=bool(lower is not None and lower>=.72))
+    return physical.shared_whole_angular(donor_bound, high, low, collar)
 
 def derivatives(w,side,t,q):
     # Direction of the entire actual temporal/angular/radial coefficient array,

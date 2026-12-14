@@ -184,3 +184,50 @@ class Director:
         Ptt=np.stack(((j*(1j*v+vp)).real,(j*(1j*v+vp)).imag,ddz),axis=-1)/self.lam
         def shaped(a):return a.reshape(shape+a.shape[1:])
         return tuple(map(shaped,(t,tq,tqq,b,bq,bqq,P,Pt*tq[:,None],Ptt*tq[:,None]**2+Pt*tqq[:,None])))
+
+
+# Shared formulas receive the calling model and its original dependencies.
+def shared_unit_derivatives(t, b, bp, bpp):
+    c,z=np.cos(b),np.sin(b)
+    er=np.stack((np.cos(t),np.sin(t),0*t),axis=-1)
+    et=np.stack((-np.sin(t),np.cos(t),0*t),axis=-1)
+    ez=np.zeros_like(er);ez[...,2]=1.
+    u=c[...,None]*er+z[...,None]*ez
+    B=-z[...,None]*er+c[...,None]*ez
+    ut=c[...,None]*et+bp[...,None]*B
+    utt=(-c[...,None]*er-2*(z*bp)[...,None]*et
+         +bpp[...,None]*B-(bp*bp)[...,None]*u)
+    return u,ut,utt
+
+
+def shared_piece_invert(P0, self, goal):
+    i=np.clip(np.searchsorted(self.arc_knots,goal,side="right")-1,0,len(self.nodes)-2)
+    a=self.nodes[i];b=self.nodes[i+1]
+    s=a+(b-a)*(goal-self.arc_knots[i])/(self.arc_knots[i+1]-self.arc_knots[i])
+    for _ in range(40):
+        residual=P0*(s+self.h)+self.poly(s)[...,0]-goal
+        done=np.abs(residual)<=4.e-15
+        if np.all(done):break
+        a=np.where(residual<0,s,a);b=np.where(residual>0,s,b)
+        test=s-residual/(P0+self.derivative(s)[...,0])
+        s=np.where(done,s,np.where((test>a)&(test<b),test,.5*(a+b)))
+    return s
+
+
+def shared_period_blend(t):
+    # This fixed free interval follows both narrow markers and precedes
+    # the moving broad packet, at every original physical phase.
+    a=.245;b=.255;u=np.clip((t-a)/(b-a),0.,1.)
+    return (u**3*(10-15*u+6*u*u),30*u*u*(1-u)**2/(b-a),
+            60*u*(1-u)*(1-2*u)/(b-a)**2)
+
+
+def shared_director_original_period_defect(P0, TAU, Z0, self, alpha):
+    h=self.ratio*self.d;d=self.d
+    xy=0j;z=TAU*(h*Z0*P0+d*P0**2)
+    for c,p in zip(self.centers(alpha),self.pieces):
+        I=p.total;xy+=np.exp(1j*c)*(h*(I[3]+1j*I[4])+d*(I[5]+1j*I[6]))
+        z+=h*I[1]+d*I[2]
+    ans=np.array([xy.real,xy.imag,z])
+    for c,win in zip(self.coefficients,self.windows):ans+=d*c*win.total
+    return ans/self.lam

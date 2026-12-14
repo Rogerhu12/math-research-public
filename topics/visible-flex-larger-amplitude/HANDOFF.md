@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，网格、频率及时间加密须持续降到 .01 ppb。
 
-Latest README comparison: 11fee3fa8d737594a88cc0bcacc237cd71f98b8f
+Latest README comparison: 392af7966b917088067218741b6928b1ff76ea95
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -18,3 +18,5 @@ R3566 已过 2/3。0.776 的修正核整球 49184147563、49184147948，四个�
 [R3293](results/R3293-eighth-sextic-toward-the-middle-gap.md) R2698 过 [.6597413646832804,约 .7951111]，腰标记半距严格降幅 >.08867。
 
 [R3570](results/R3570-ten-crossings.md) R3526 同过 3/16、1/4，全列八姿，自有理层十姿。
+
+R3570 新增早期正时刻 3/16、1/4，两者均通过。新初面十一降的局部定价见 49180859006。
