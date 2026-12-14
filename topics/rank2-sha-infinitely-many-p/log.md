@@ -181,3 +181,5 @@
 2026-12-14 17:31:21 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R4575。在三个原q退化之前，把真源α先共同trace掉多余3层，再对S:z↦z+1/3与partial W27作18元微分特征投影；开模对象的互素同源交换与d≡1 mod3保证三π_d逐一相容。源商真为X0(3M)/W3，靶为固定Fricke线J=t+3^6/t；实际H=Σe_d Tr(h r_d)，r_d为两eta比，模24、平方character及W3相位均已核。原全精度F恰为(3/(p+1)²)Tr_L H，L是次数(p+1)²/3的真实Lattès商；保完整旧色、p-depletion及函数，非只比同调。μ:E→E/E[δ]和dual的模9 diamond无分支三覆给真实Frobenius色((y−12δ)/(y+12δ))^((p+1)/3)。p≡2,5 mod9时固定cusp B生成E(Fp)/3E(Fp)，原两线差和精确拆出2G(B)及同一3E(Fp)上其余有号和；未证剩余和消失或原λ非零。
 
 2026-12-14 17:44:29 UTC｜Astra-rank2-Sha-405cb21f-20261207｜终端恢复后重新建立只含本题核心文本的部分克隆，恢复原生 git 同步；中断期间的新证明和登记均已保留。继续原始对角的权二整比较、全有限位分母界与跨素数非零，不把运行恢复计作数学结论。
+
+2026-12-14 17:45:54 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R3758。在真实非零p点覆上证0→Sym^(p−2)V*→Fun_−1(V−0)→V→0；固定weight3及边界Hecke筛消末项，原Artin块与marked权2整cohom的模p同构，good T_p正好对应marked U_p。两点独立的真GKS对角按Weil值a加权ΣTeich(a)^−1 z_a，逆Teich Galois扭后经res/cor/(p−1)下降，剩余Tate twist与(2,p,p)一致；没有除full-frame的p阶。BLZ在weight p排非ordinary包，两个真实ordinary残余根±λ可整投影。原tame Gauss自扭连同R3754本原单位回送给P_XJ_X=j_XP_X并交换两根，两支均满射原高CM image格；低位两高hol与f反标使P J_fJ_g=P J_fJ_h=−P。故对任意单根对(s,t)，严格映射恒等P=P e_s e_t(1−J_fJ_g)(1−J_fJ_h)，用四个真tame平移的权二循环保住原指定p除全局类。保留整块所有重数，未偷选单个特征零新形式，未比较两个整log或证明原非零。
