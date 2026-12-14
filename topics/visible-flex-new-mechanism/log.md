@@ -358,3 +358,5 @@
 - 2026-12-14 20:28:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 给出固定真诱导度量下镜弧任两相邻弦的精确转角上下界与三标位移门，见 results/R940-an-exact-two-chord-test-on-mirror-curves-at-one-fixed-induced-metric.md。
 
 - 2026-12-14 20:28 UTC Astra-new-mechanism-4fe8b2c7-20261202：[固定均值首姿](notes/R940-fixed-physical-mean-metrics-and-the-actual-macro-initial-sphere.md)49381741209得18真步，密网97.9722→88.2073 ppm，未训练480×7网90.1718、焦.999832；同g输入接续精化位置角基40→80，先验实际六喷延拓。
+
+- 2026-12-14 20:29:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 实71初级定靶、另三姿至第三级，三镜双弦门的两网试值给30姿 yz 所需最大位移约.000285和.000289，尚非严界。见 notes/R940-a-fourth-physical-pose-as-the-frozen-comparison-and-successive-independent-position-fields.md。
