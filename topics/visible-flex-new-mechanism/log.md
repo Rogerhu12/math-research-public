@@ -370,3 +370,4 @@
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，以 `scripts/r940_cooptimizing_both_endpoints_of_a_short_interval_at_the_ninth_anchor_with_focal_constraints.py` 联解第9姿对称双端、线性焦限制及统一靶。
 
 - 2026-12-14 06:57:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。登记实导数 49230056392 及联合中姿失败 49230735412；在 .github/workflows/angular-projection-at-seventeen-spheres.yml 放开初姿、继续实位移累加。
+- 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，用 `scripts/r940_tuning_the_actual_three_independent_spheres_together_with_a_unit_velocity_at_label_nine.py` 联调十六层原五姿和单位标速，保原姿截距及第18姿交换对称。
