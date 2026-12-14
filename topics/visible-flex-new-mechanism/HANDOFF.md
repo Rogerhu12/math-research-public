@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：66e62eda76ee9f897c77610f46ab6da2178d3136。
+最近已读公开根与本题 README 的提交：fee26bb9afa26242962a251f2b1afe6a3951a801。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -41,20 +41,9 @@
 [凹高芯与双桥三证](notes/R940-three-concave-height-bridge-certificates-and-the-original-B-cap-index.md)。整腰、双桥同g，D初<9.562、管>.99、材>3.156。壁桥间初路<1.254而末弦>1.330，四盘须改初形。
 
 
-## D cap　Bour 环面的共同度量
+## D cap　去半转的整球
 
 [无半转的整频真闭球](results/R940-all-integral-waist-harmonics-and-the-automatic-first-mode-return-without-a-half-turn.md)。正腰单负带多共振允许全整数。极盘首谐双回返，余外力消去后周期标架迫首谐外力为零。仍需合适大幅背景。 续二三混模。
 
-[整平行圈的三角位最优靶](results/R940-three-angles-sharply-determine-the-best-rotational-metric-of-a-whole-parallel-and-a-regular-unit-tangent-sphere.md)。单位切向直接定整球，免法经图。每纬三角位置确定最佳旋转靶，真光滑嵌球可必需三点；锁真角长时两点有显式式。 续整球真物。
+[一竖镜真物求解与旧结果](notes/R940-a-single-vertical-mirror-and-the-second-and-third-modes-on-a-whole-sphere.md) 双镜整物已得细网标比.30316、焦1.036、误59747 ppm。续角二三混模、双极横移。
 
-[全局消去两极和生成坐标约束](results/R940-an-exact-global-polar-parametrization-with-free-height-two-unequal-pole-tensors-and-no-unresolved-differential-constraints.md)。全角矩校正系数固定 3/4，坡度、原始经角、竖向函数和两极非脐比各自自由。Poisson 极迹直接给 C² 真闭球浸入，未要求预置整盘。 续自由标纬真实改形。
-
-[法经度整球](results/R940-a-longitude-primitive-gives-closed-positions-the-true-strain-and-the-two-curvatures-through-both-polar-disks.md)。原函数确定双极位置、谱误差与主率。
-
-[双镜积分高度检验](results/R940-an-integrated-mirror-height-test-before-solving-the-positive-cap.md)。整角 Codazzi 积分和两镜同高给出肩前必要式。H≤5、短倾角 1.40 至 1.60、P′=.46 至 .49 的指定盒虽过长轴检验，仍不容单号混合项正帽。 [全腰增曲率试算](notes/R940-increasing-negative-curvature-across-a-whole-waist-before-the-cap-test.md) 短倾约1.45，落入排除盒；改混合项符号和正帽输入。
-
-[锚定密度环面](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#a-certified-27438192-error-on-the-complete-marked-density-world)对同一固定共形靶有 .32474994010<E≤2743/8192=.3348388671875；直接形父真下界>.33484460257。435段全管≥.258575411，初径≤2.58575411，双签>.30869280987/.57707921473D₀、去标>.19078187773世界长度（>.07378191027D₀）。靶满足r²|K|<.999964711、全正曲率积分>17.79542737。
-
-[斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
-
-[整角联合试算](notes/R940-whole-angular-curvature-and-mirror-positions-on-the-planar-waist-sphere.md) 切向整球放开材钟与比较靶后细网标比.30316、焦1.036、误59747 ppm。续去半转。

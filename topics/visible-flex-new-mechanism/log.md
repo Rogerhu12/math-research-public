@@ -230,3 +230,5 @@
 
 - 2026-12-14 04:59:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [无半转的整频真闭球](results/R940-all-integral-waist-harmonics-and-the-automatic-first-mode-return-without-a-half-turn.md)。正腰单负带多共振允许全整数。极盘首谐双回返，余外力消去后周期标架迫首谐外力为零。仍需合适大幅背景。 双镜独立材钟未达，续二三混模。
 - 2026-12-14 05:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 C。改 .github/workflows/physical-parallels-on-the-three-mirror-sphere.yml，逐一对照自由腰和指定腰的全时共同靶。
+
+- 2026-12-14 05:01:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。在 .github/workflows/one-meridian-mirror-and-two-integral-polar-modes.yml 运行整球去半转的二三模连续求解。旧D入口转同名数值笔记，续整域。
