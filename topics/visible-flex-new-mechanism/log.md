@@ -438,3 +438,5 @@
 - 2026-12-14 00:36:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 [一张新中球排等长闭链](results/R940-one-large-motion-input-rules-out-all-cycles-of-equal-angular-contact-arcs.md) 放开镜面对称，一次选定解析小扰动保严余。所有精确姿与管径均无等长弧闭链，连六个异号汇点间五段等长也排；故非空时自由端价严格下降。
 
 - 2026-12-14 00:38:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [第二真返封成长臂环带](results/R940-an-exact-inner-return-closes-the-two-long-arms-to-an-annulus-with-both-rolling-signs.md) 重设5.80内口，两完整套筒自5.90起与内外真鞍成共同g环带。全时双号>2，D₀<9.9304、材>3.052、像>.487。闭球缺两盘。
+
+- 2026-12-14 00:40:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全部接触闭链消除](results/R940-an-analytic-large-motion-input-has-no-contact-cycle-of-any-length-at-any-radius.md) 一张解析中球保实形原门，在所有精确姿、所有无反径可用管径上，任长短混合闭链全排。用两相邻端转动的真实回架约束；余有限与无限路径。
