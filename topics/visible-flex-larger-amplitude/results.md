@@ -341,3 +341,5 @@
 - [R4144](results/R4144-sign-tests-for-the-54-exterior-pressure-pieces.md) 固定 X 的其余54移动段全域 <.371001 ppb，含第35/42段；两冻结弦另由端点及方差定界。
 
 - [R4000](results/R4000-descent-on-the-signed-material-fields.md) 同压力初面真实物面及材料逆映射的严格比较，允许只改部分片并去除36旧补丁。
+
+- [R4040](results/R4040-a-separate-analytic-test-for-the-new-six-field-price.md) 给新六场物理图的独立解析价检验，明确背景、压力、法向平方和材料逆映射费用；具体场仍需完整证书。
