@@ -112,3 +112,5 @@
 - 2026-12-14 17:49:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。近焦80对实改第一组，32条位置真记录保全时75.4、两含原焦标签格严格72，过原物任靶72.9366障碍；新管独算.29866，新初径<2.98646028，材>.30018D且像正。49348744514 J151863814980。
 
 - 2026-12-14 17:49:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md)：C2自由完整平均真弦.107已.83876 ppm，仍须过.75 ppm续进门；固定实际R=1.13718039043已连续修到真弦.1000875、.34653 ppm；冻结.103完整q/Q径极加密已.083417 ppm，余频74–100及径向低频续修，原弦窗不动。新C2自由R/固定R整角移网格比.05249/.05026，C3为.03370，尚非宏幅。旧四参数固定g小弦已2.135e−12，过5e−12求解门。[早前同g与自由g](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md)保留原记录；真换像仍缺，整族界见C节。
+
+- 2026-12-14 17:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新285四次位置，整球全时75.25 ppm](results/R940-an-all-time-interval-bound-for-the-two-grid-quartic-position-field.md)。管≥.298672、材>.300157D且同刻像正。 214acae57f...单表五组12240对全核，未叠加任何新局部项。

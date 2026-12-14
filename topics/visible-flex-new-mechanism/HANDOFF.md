@@ -25,7 +25,7 @@
 ## C　全四次运动与五姿接续
 
 [十六区再补两对格，整球全时75.75 ppm](results/R940-sixteen-disjoint-physical-fields-on-the-entire-thick-motion.md#compact-changes-on-just-the-two-exceptional-cell-pairs)。管≥.298749、材>.30018D且像正。
-[285个四次控制位置，整球全时76.5 ppm](results/R940-free-quartic-control-of-every-link-in-the-thick-mirror-motion.md)。管≥.298672、材>.300161D且像正。[双网续解](notes/R940-finding-and-moving-the-dominant-contacts-of-the-79-ppm-physical-family.md#double-grid-step-acceptance-on-the-full-quartic-position-table)单表独网75.12352，附加94角跨75.10453，均仅采样。[整矩阵与时间共投影](notes/R940-eight-signed-physical-matrices-and-a-free-metric-in-the-quartic-control-update.md)。续查单表全时两率和共靶。
+[新285四次位置，整球全时75.25 ppm](results/R940-an-all-time-interval-bound-for-the-two-grid-quartic-position-field.md)。管≥.298672、材>.300157D且同刻像正。[旧四次76.5](results/R940-free-quartic-control-of-every-link-in-the-thick-mirror-motion.md)、[联压](notes/R940-eight-signed-physical-matrices-and-a-free-metric-in-the-quartic-control-update.md)。续[局部整域替换](notes/R940-complete-sector-audits-and-disjoint-repairs-of-the-two-grid-quartic-motion.md)和新位置。
 
 [早前六短段、四空档、固定像峰网与接续记录](notes/2026-12-14-handoff-before-the-two-sign-reach-pressure.md)保留全部旧入口；它们尚不拼成全域1 ppm运动。最新整四次实物以上述285表为准。
 
