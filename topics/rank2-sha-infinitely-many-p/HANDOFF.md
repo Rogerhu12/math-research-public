@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：ed2873309194ae496ab0a382197b8e9c5f9efb5f
+最近读过的提交：12aeb435e81dc58454169afabc8908bd01652493
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。完整入口见 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。
 
@@ -54,10 +54,6 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 
 ## 新增数学结论
 
-### R4208：Vanishing of the entire shallow tame trace and a private Gaussian prime in the genuine unprojected first derivative
-
-真 U3 浅迹在普通投影前整体为零；原未投影首一导由私有高斯素109证明非零，但尚不能传到原普通量。[完整证明](results/R4208-vanishing-of-the-entire-shallow-tame-trace-and-a-private-gaussian-prime-in-the-genuine-unprojected-first-derivative.md)。
-
 ### R4212：One fixed degree-twelve rational function with disjoint Gaussian zeros and poles gives the actual minus-thirty-nine ordinary first moment
 
 完整 E−39 普通一导成为同一真测度上的固定十二次有理函数单位环对数；24个分离零极及每个例外球的逐因子删除均保留。[完整证明](results/R4212-one-fixed-degree-twelve-rational-function-with-disjoint-gaussian-zeros-and-poles-gives-the-actual-minus-thirty-nine-ordinary-first-moment.md)。
@@ -81,3 +77,7 @@ R4100 的原 Euler 原函数有无界素分母加性单值群；R4104 的固定�
 ### R4031：The exact minimum algebraic differential order of the full first tame quotient for the original rational source
 
 原固定 G 及真实单位删除源的完整 tame 商，最小代数微分方程阶均为 φ(p−1)/2，不能由一致有界阶连接承载整列。[完整证明](results/R4031-the-exact-minimum-algebraic-differential-order-of-the-full-first-tame-quotient-for-the-original-rational-source.md)。
+
+### R4035：Two canonical arithmetic jets of the fixed elliptic parameter give the third Witt digit of the original central moment
+
+同一固定微分和真实 CM Frobenius 的两次算术射流精确给原中央数位；保留全除点外边界并证明允许初参数下的不变性，尚非普通晶体张量。[完整证明](results/R4035-two-canonical-arithmetic-jets-of-the-fixed-elliptic-parameter-give-the-third-witt-digit-of-the-original-central-moment.md)。

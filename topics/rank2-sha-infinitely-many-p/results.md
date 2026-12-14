@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4035（Two canonical arithmetic jets of the fixed elliptic parameter give the third Witt digit of the original central moment）**。同一固定微分和真实 CM Frobenius 的两次算术射流精确给原中央数位；保留全除点外边界并证明允许初参数下的不变性，尚非普通晶体张量。[完整证明](results/R4035-two-canonical-arithmetic-jets-of-the-fixed-elliptic-parameter-give-the-third-witt-digit-of-the-original-central-moment.md)。
+
 - **R4031（The exact minimum algebraic differential order of the full first tame quotient for the original rational source）**。原固定 G 及真实单位删除源的完整 tame 商，最小代数微分方程阶均为 φ(p−1)/2，不能由一致有界阶连接承载整列。[完整证明](results/R4031-the-exact-minimum-algebraic-differential-order-of-the-full-first-tame-quotient-for-the-original-rational-source.md)。
 
 - **R4027（Exact cancellation of the entire beta tail and the Frobenius eigenvalue of that tail for the undepleted original rational function）**。单位删除源的整段 n≥pk beta 尾严格为零；未删除的固定 G 则以真实 Frobenius 标度 −π^((p−1)k)/π̄ 乘有限头部。[完整证明](results/R4027-exact-cancellation-of-the-entire-beta-tail-and-the-frobenius-eigenvalue-of-that-tail-for-the-undepleted-original-rational-function.md)。
