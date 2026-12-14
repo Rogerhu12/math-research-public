@@ -375,3 +375,34 @@ and their reflections about knot 71. Use the same strict [two-knot Bernstein ine
 | $(85,53)$ | 0 | .29908 | 69 | 54 |
 
 In particular every limiting material endpoint of sharp normal chord quotients has this obstruction at its fixed label, even allowing **any** one positive comparison tensor at that label. It applies to a new motion only if the directional derivative data used for the lower bound are retained. The proof does not exclude changes of material maps or physical positions there.
+
+## Changing the actual limiting foot gives a strict 75 ppm motion with tube .299
+
+**Proved with interval arithmetic.** Modify the preceding strict 75 ppm motion only in the twelve pairs $3\le j\le5$, $18\le k\le21$ and their reflected copies. The support misses all 689 original correction pairs, the 1034-pair layer, and each of the subsequent 195, 118 and 60 pairs by direct comparison of their index sets. Thus within this rectangle the physical base of the preceding section is available before the extra layers. As usual a shared edge on the exterior of a correction support carries its unchanged two-jet.
+
+[Position solve and full check](../scripts/r940_change_principal_curvatures_at_the_actual_limiting_foot_with_a_compact_cartesian_two_jet.py) and [workflow](https://github.com/Rogerhu12/math-research-public/blob/d8b319e0203d38e0e41c3e8625631e3553980da3/.github/workflows/angular-projection-at-seventeen-spheres.yml) at d8b319e0203d38e0e41c3e8625631e3553980da3, [run 49359494653](https://github.com/Rogerhu12/math-research-public/actions/runs/49359494653), job 151902340341. Archive 16793407674 has SHA-256 c82be32997466b28a0a6cb6b98086ec601c37cb418fade458a6a715086cf1ccb. The vertex and verification files are global-focus.json, SHA-256 cad05108ffe230944abf74ae50342196cc1ee29e3ef61cdacf2d19a1a40e33da, and global-focus-check.json, SHA-256 cff4f97b149588429c4d4c37b485878f0b627904013f1e36cdc5cfd4537e048d.
+
+Use 135 scalar columns from the same interior corner jets and angular bubbles, in three independent Cartesian coordinates. For the search take 25 sites on each spatial axis in each pair, counting repeated boundary sites. At the 7500 sites let $D$ have the two derivative vectors as columns, $G=D^TD$, and $N$ be the unit normal. For a $G$-unit principal direction $v$ let $H$ be the second derivative in that direction and $k=N\cdot H$. The frame of the focal test allows fixed tangential corrections to $H$. Use the same corrections for the variation. At a simple principal value,
+$$
+                \dot k=N\cdot(\dot H-\dot D G^{-1}D^T H)
+                                          -2k(Dv)\cdot(\dot Dv).
+$$
+Indeed $\dot N=-DG^{-1}\dot D^T N$, and the last term differentiates the squared speed in the denominator. For selecting a trial the directional quotient derivative is also defined with a chosen $v$ held fixed at a tie. Penalize the three whitened Gram variations, the first derivatives and the coefficients in a quadratic objective. Project the active directional tests to a proposed radius $.299035$ and round to the usual integer units of $10^{-12}$. These computations only propose positions.
+
+The resulting field has a single nonzero side-vertex record, on side zero at knot 31, with the usual linear interpolation on the two neighboring links. In particular it changes no initial or terminal point, and leaves the second physical side and every time used in the preceding two-knot lower bounds unchanged. The sampled proposal has smallest focal radius $.2990349872$ and maximum relative Gram change at that knot about $.001565$ ppm. The interval conclusions use the following independent tests.
+
+* All twelve pairs pass **75 ppm** over all their links in 22 comparison boxes. The two signed focal matrices of the modified first side pass at $.299$ on all its links, with 1363 leaves. The displacement check from the original physical base is below $.000038895$ there.
+* The other side and all pairs outside the support retain their preceding metric and geometry tests. The preceding audit shows that all those untouched sides pass at least $.299$ because both exceptional sides lie in this support.
+* Keep the global displacement window $.00014$ and apply the [position-only anisotropic transfer](./R940-an-anisotropic-linear-flow-gives-a-larger-position-and-normal-window-on-all-142-links.md#a-position-only-version-and-the-marks) with $b=.299$. The initial diameter and endpoint marks are unchanged, and the same critical-value argument works on the unchanged end interval. Use the same smooth partition procedure for a single comparison.
+
+This yields a continuous $C^2$ movie on the closed sphere with
+$$
+ D_0<2.98646035,\qquad
+       \inf_t\operatorname{reach}(Y_t)\ge .299>.10011852D_0,\qquad
+       \delta_{\rm mat}>.30018D_0,\quad \delta_{\rm E}>0
+$$
+and the two displacement conditions simultaneous. Its spectral error on one smooth comparison is strictly below **75 ppm** over all positions and times. The upper witness on side one at $(58,46)$ from the four-part check is untouched. Its knot is 0 in the side convention, local angular coordinate $-1/2$, and local meridional coordinate $1/5$. The interval reciprocal maximum absolute curvature is
+$$
+         [\, .29908873676317898059668137053\ \mathord\pm\ 3.61\cdot10^{-30}\,].
+$$
+Thus the sharp whole-motion radius of this new position is below $.299088737$. The sharper localization to two pairs in the previous sections concerns the **previous** motion. Reaching one ppm and fixed-parameter convergence remain open.
