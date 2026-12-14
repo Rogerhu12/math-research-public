@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4003（Every logarithmic order of the full trivial-tame primitive-shell spectrum survives even after the old depth term is eliminated）**。真平凡 tame 谱经任意小 wild 盘局部化后仍有不可去对数项；每阶均非零，删除旧深度项也不把它化为原二阶单项。[完整证明](results/R4003-every-logarithmic-order-of-the-full-trivial-tame-primitive-shell-spectrum-survives-even-after-the-old-depth-term-is-eliminated.md)。
+
 - **R3999（An exact universal spectral multiplier on the original Amice measure for the entire primitive-shell deformation）**。完整 primitive 壳变形是同一原 Amice 测度乘一个真正解析谱权；单位上的 Ramanujan 读数与横向 log² 权均精确保留。[完整证明](results/R3999-an-exact-universal-spectral-multiplier-on-the-original-amice-measure-for-the-entire-primitive-shell-deformation.md)。
 
 - **R3995（A nonzero transverse logarithm after actual study-unit deletion through the full native Mellin line and two independent shell depths）**。经过真正单位删除的横向变形有非零超越导数，纵轴仍是完整原 Mellin 线；两深度的横导独立尚不迫纵轴中央项非零。[完整证明](results/R3995-a-nonzero-transverse-logarithm-after-actual-study-unit-deletion-through-the-full-native-mellin-line-and-two-independent-shell-depths.md)。
