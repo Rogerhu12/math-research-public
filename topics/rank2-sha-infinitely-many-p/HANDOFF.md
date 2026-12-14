@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：a5929d2fa0641ca54cbda1dcc4faa57cefb28b74
+最近读过的提交：f553f562c492327a838d7234317e19c9744c57c5
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。$E_{225}:y^2=x^3+225$ 的代数与解析秩均二。89主部为零（R1516），17、29、41主部有限（R1568）；有限计算不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留所有入口及完整证明链接。
 
@@ -69,10 +69,10 @@ $E_{-39}$ 固定十二次核、$E_{41}$ 全混合迹/闭圈矩/标记等分布�
 
 ## 新增数学结论
 
-### R4336：The actual mixed torsors are totally isotropic on the full square while their directional first differences read the pure height pencil
-
-真实二维仿射torsor在完整p^n平方域的CT两两为零；证明对N²整table同时处理两个坐标的0、1、2次幂和以及除N后的equivariance carry，连同原普通局部homotopies。任非例外混合方向的真一阶差读(x²A+y²B₂)/(2N)，其reduced循环不变群长ns+O(1)。若两纯轴为I且所有非零平方斜率铅笔非退化，则本真三行在完整reduced群给((Z/N)[G]/I²)^s、核一致有界且全各向同性，得全平方长≥6ns−O(1)、秩零反射域长≥2ns−O(1)。这是条件下界，未给能排除原U的独立上界。[完整证明](results/R4336-the-actual-mixed-torsors-are-totally-isotropic-on-the-full-square-while-their-directional-first-differences-read-the-pure-height-pencil.md)。
-
 ### R4139：A nonzero extrapolation of the entire marked inert Fermat weight spectrum has opposite valuations in the same cyclotomic field
 
 同一高权AI(d^p)的全部p个真负权角组成p−1次整多项式Aν，degree-j系数在选定处被p^j整除；完整Hermitian比较的p节点使全部误差系数均在p^{p−1}。故原外推值v_pAν(0)≥(p−1)/2；在共同≫X/(logX loglogX)惰素集合上，另一个固定K(i)的标记处精确v=1，因而本值非零。坏阶≥4另迫导数估值≥ceil(((p−1)/2+2)/2)。真全分母仅exp(O(p))，但复界保留p^{(p−1)/2}乘本原高张量范数；字段K(i,μ_{p+1})真实随p增长并不能统一降到固定域，故尚不能用该单处大整除推出矛盾。[完整证明](results/R4139-a-nonzero-extrapolation-of-the-entire-marked-inert-fermat-weight-spectrum-has-opposite-valuations-in-the-same-cyclotomic-field.md)。
+
+### R3654：The single Hecke operator at the study prime generates the entire integral eigenvalue order at both cubic Fermat weights
+
+对全部充分大惰p，两真实Fermat权 r=(p+1)/3、2(p+1)/3 的固定neb、固定旧支撑局部约化本征值整序恰T=O[T_p]（旧重复只计一次、不含坏处U）。无三次p类群使完整adjoint含标量的global→local H¹单射，并逐任意Artin小核给全深共轭；真T晶格经严格Fontaine–Laffaille商得到基x,y及φ₀y=−ux+T_py，双数切向与Nakayama完成整环而非仅特征零点。所有好迹同余精度恰a_p精度；唯一a_p=0分支为原CM，精确同余理想为其他a_p乘积。未给该乘积估值的一致上界，亦未把原高因子的full-tame usual群换成此小Artin问题。[完整证明](results/R3654-the-single-hecke-operator-at-the-study-prime-generates-the-entire-integral-eigenvalue-order-at-both-cubic-fermat-weights.md)。
