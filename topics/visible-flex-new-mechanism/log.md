@@ -262,3 +262,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 
 - 2026-12-14 11:06:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [三轴后整时面积范围](results/R940-all-physical-areas-after-exact-mirror-calibration-from-one-integrated-form-per-cell.md)。所有真面积跨度<.000732，到极值中点改量<.000366。 续全域位置和曲率。
 - 2026-12-14 11:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [全盘四次切架](scripts/r940_polynomial_frames_on_the_full_sphere_and_their_physical_circulation_in_both_gaps.py)。保真端，逐点取双切架极分解和整轴短旋转，查真实回路积分及投回全位置后的主率、谱误。
+
+- 2026-12-14 11:08:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 [固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同g实际已降.00004316 ppm，峰在腰修正领；续小径向缺陷。自由g局部角场幅.04实际.3892 ppm、四标.08230，幅.045达6.852 ppm；续96频局部场与完整g动态基底。大幅、真像及全时仍缺；整族79 ppm见D节。

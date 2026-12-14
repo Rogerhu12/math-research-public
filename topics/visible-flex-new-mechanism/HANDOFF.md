@@ -2,13 +2,13 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：a53f8b6b277a005d67ad305c4bdf8b01bc5a760f。
+最近已读公开根与本题 README 的提交：4f8c58fdab2b6ed9f54bb9f5ee0f71f52f6499fb。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
 ## A root　完整静母、固定g与实际闭族
 
-[固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同g实际最佳.0001619 ppm，径向再细停.0001646，续角/极。自由g局部角场幅.04实际.3892 ppm、四标.08230，幅.045达6.852 ppm；续96频局部场与完整g动态基底。大幅、真像及全时仍缺；整族79 ppm见D节。
+[固定g精化与宏幅续解](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md) 第9同g实际已降.00004316 ppm，峰在腰修正领；续小径向缺陷。自由g局部角场幅.04实际.3892 ppm、四标.08230，幅.045达6.852 ppm；续96频局部场与完整g动态基底。大幅、真像及全时仍缺；整族79 ppm见D节。
 
 [纯三角模与小平内标](notes/R940-a-third-angular-mode-and-a-small-flat-inner-marker.md)：C3闭球幅.015实际.01497 ppm，幅.016实际.07623 ppm、真对跖弦.03534；续完整g动态基底和小步。全g仍在选，宏幅、平端匹配和真换像均缺。
 
