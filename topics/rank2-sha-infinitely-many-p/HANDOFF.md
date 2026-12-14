@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：843f0e0bed2d90dc237014254196ea8e0f346cdc
+最近读过的提交：e681a3de6feea3c1c0ede4a16b96d046dc7e31de
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）；有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口。
 
@@ -90,6 +90,6 @@ $$
 
 ## 新增数学结论
 
-### R4131：Off-apartment ordinary flags interpolate the signed rational Fermat period itself and remove the square-root ambiguity at every retained split prime
+### R4292：Crossed Heegner point traces detect the actual dihedral-invariant torsor in the kernel of its own height
 
-在保留的普通分裂p，以固定深3局部type上的解析普通特征向量和p−1条离开CM apartment的旗标，直接插值原带符号有理周期t_q(m)。旗标使xy测试在整张分布坐标盘上为单位；主动旧q因子精确为q^{−m}，两行共同的局部边标量(α′−1)²/α′先取消再取比。有限斜率控制含权二，芽清极并去共同s因子给非零特化，故同一全球符号的T_q,p(s)在所有6(p−1)|m处等于原t_q(m)。平方比较使ord₀T=r_q,p/2，因而同一有理序列的t(aj!)/t(j!)→a^{r/2}，一阶有限差商→r/2；没有逐p任选±号，亦未声称惯性p的符号插值或无穷阶数上界。[完整证明](results/R4131-off-apartment-ordinary-flags-interpolate-the-signed-rational-fermat-period-itself-and-remove-the-square-root-ambiguity-at-every-retained-split-prime.md)。
+把原trace fiber的CT配对从strict线扩到所有原有理点：用Norm−pⁿ[0]提升完整ordinary Selmer锥中全部全局、局部及homotopy项，标记投影后恰原反圆Bockstein；由通常Kummer条件和Nekovář/Coleman–Gross比较得到整条真实高度行。17个固定源的三维半阿贝尔插值行列式证明这些行无共同核，允许核向量系数在C_p。每个rank-one源在第二个真正Heegner塔有精确点范数，CT投影保持首塔配对在任意第二深度的原pⁿ阶。坏范数分支的实际Δ不变torsor经其唯一有理点余类映到另一源的真trace fiber，可被另一高度以p^{n−O(1)}阶检测且在第二塔保留。该映射是点范数包含所给的真实同态，不假设跨restriction variety同源；尚无压低该alternate reading的矛盾上界。[完整证明](results/R4292-crossed-heegner-point-traces-detect-the-actual-dihedral-invariant-torsor-in-the-kernel-of-its-own-height.md)。
