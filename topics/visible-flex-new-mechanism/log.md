@@ -234,3 +234,4 @@
 - 2026-12-14 19:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [固定570姿的同一度量及其求值误差](results/R940-disjoint-actual-quartic-controls-and-one-spectral-comparison-over-the-entire-motion.md#a-fixed-comparison-at-570-physical-times)：给570原始Gram明确定义的同一C¹靶，证余量及牛顿减量到谱误的全向界。72与285位置结分开复验中。
 
 2026-12-14　B global。已将大锥真管定理接到十一区实物，通过整钟轴交换在同一时刻保留材幅与像距，放出 .00162 的实际位置窗。
+- 2026-12-14 19:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_enclose_one_fixed_intrinsic_center_and_the_full_intervening_physical_links_at_three_material_labels.py)。在十一改动外三个物质足以Arb验证570项同一度量的牛顿误差，并用真八次Gram对每一足全时谱峰作双向围定。
