@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：89f87f896810eefdc28da13dcce6f893541ffa05
+最近读过的提交：cb575efec4e7339a8d01209734b042d410a73514
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -34,10 +34,6 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 ## 新增数学结论
 
-### R3742：At the least native CM weight the divided global diagonal reduces to the weight-p diagonal on both actual Artin Hecke blocks
-
-最小真实惯素CM角幂m=(p+1)/2给真权(2,p+2,p+2)对角log：Z_et/(N^p p!)=−2(−1)^m/(p+1)c_*^m P_even(γ^{p+1})Bξ(γ^{p+1}−1)，v(Z_et)=2当且仅当原B′为单位。另在固定tame整étale系统取Sym^p邻格L♯，Δ^p/p真整，其modp在Q⊗Q恰Δ^{p−2}带两det；指定两Artin Hecke块的坏子层U=标准权3模p由固定有限Hecke筛全消，L→L♯整cohom同构。经真实对角Gysin和Hochschild–Serre，指定p除后的全球类严格modp为(2,p,p) BSV类，并保真高CM特征0商的image lattice。该比较只在away-p整个系统，不偷选低权ordinary refinement，也未给高低权log的整同构或原首位非零。[完整证明](results/R3742-at-the-least-native-cm-weight-the-divided-global-diagonal-reduces-to-the-weight-p-diagonal-on-both-actual-artin-hecke-blocks.md)。
-
 ### R4547：Division averages of the original inert Fermat differential interpolate one elliptic function on a fixed global point lattice
 
 将原proper微分经三个真实tame退化迹为β=fω，类λ[ω]精确为原B′标度。在E₀的模SS点S⊂E[p+1]，完整p^j除点均值对每一普通P趋λ+Σ c_s x(s−P*)，Σc_s=0且c_s整；误差统一≥j−1。证书保[m]原函数的1/m与半log系数损失，未混同模ordinary开集和E₀自身超奇。任意2|S|+1普通标签整插值取λ；另a=1+(p+1)ζ双核直接消全部SS项。有限平坦dualizing trace使真有理近似只损j位，j=h+1,k=2h+1给λ modp^h；首位pλ只需j=k=1在原cusp的单全E[p]有理迹。固定实多二次域点格在正密度inert p供高度Oε(p^ε)的足量真样点，未将点高度当f值高度或非零证明。[完整证明](results/R4547-division-averages-of-the-original-inert-fermat-differential-interpolate-one-elliptic-function-on-a-fixed-global-point-lattice.md)。
@@ -45,3 +41,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R4551：Linear pole growth at all precisions for the actual inert Fermat differential by two-ended logarithmic interpolation
 
 以原双方向角对数作两端多项式插值：d=p²−1,e=2(p+1)，P_H(T)=T^b·Taylor_(H−1)(T^(−b)log T)，b=ceil(H/d)。真谐CM的每项除共同Hasse A^(el)，在做完所有旧提取之后令T±=w±^d A^−e，两个log的共同Hasse项精确相消；非单位两方向由T^b自动双删。得原整有理α^(H)，精度H−floor(log_p H)−1，极阶e(H−1+ceil(H/d))。实际原微分负Laurent系数渐近斜率≥d/[e(d+1)]，平移到未分歧SS标不变；由全局整section界给一共同严格邻域。固定第二类留数读原导数只损O(log_p H+1)位，保整个proper迹；尚无跨p非零。[完整证明](results/R4551-linear-pole-growth-at-all-precisions-for-the-actual-inert-fermat-differential-by-two-ended-logarithmic-interpolation.md)。
+
+### R4555：The entire signed inert Fermat digit to linear precision in the prime by short holomorphic Rankin–Cohen traces
+
+用原深壳、真holomorphic RC和共同Hasse精确取消作短权完整signed读数。p>4h+2时j=h+1,H=2h+1，双变量P_H(X,Z)=Z·Taylor_(总次数<H)(log X/Z)，每项X^lZ^t由真CM权1+(p+1)l、RC阶(p−1)t−2l实现，权2+2(p−1)(l+t)≤2+2(p−1)(2h+1)。D_(l,t)=binom(2(p−1)(l+t),(p−1)t−2l)恰损一p位；先U^(2j)取真壳，再A^−2(l+t)共同尺度使反角log的Hasse项全消，误差p^(2j−1)，以tame T_(p^(2j))替U保精度。除(−p)^j(p+1)后全Fourier modp^h等−288logγ/(pδ)B′ f₀^[3q]。首系数所有Hasse因子可删，外共同分母log O(ph)，保真周期且仍未有足够arch上界/跨p非零。[完整证明](results/R4555-the-entire-signed-inert-fermat-digit-to-linear-precision-in-the-prime-by-short-holomorphic-rankin-cohen-traces.md)。
