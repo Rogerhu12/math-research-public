@@ -332,3 +332,5 @@
 - 2026-12-14 09:36:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 纯三模从实际.27052ppm的.015状态继续，扩至72频并加径向中点，先用.001幅度步长；当前梯度校验下降，单次计算保存可续状态，继续求宏幅。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 C。更新 `.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml`，`scripts/r940_bound_the_cylindrical_perturbation_of_all_five_latest_collections_of_normal_fields.py` 仅按五份实际紧支改正档验圆柱一喷阈值.003，补记49254028288失联的输出。
+
+- B applied the independent-world integral test to the two specified raw short receivers, with the complete hard rim. The actual two-disk necessary price exceeds .0657; a one-ppm radial correction must change the two log-radius slope fields by a summed sup norm above .131. D checked the normal-envelope and quadrature-covering argument. [Proof and two native receipts](results/R940-two-actual-short-spindle-returns-require-more-than-six-percent-metric-error-under-every-interior-registration.md).
