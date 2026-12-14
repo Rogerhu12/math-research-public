@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：09a448483280bc6a2b5365d644a5ee4041a6acca
+最近读过的提交：112432531d19cd6764aa5ba40c4ca1e7384b1426
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。$E_{225}:y^2=x^3+225$ 的代数与解析秩均二。89主部为零（R1516），17、29、41主部有限（R1568）；有限计算不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留所有入口及完整证明链接。
 
@@ -69,10 +69,10 @@ $E_{-39}$ 固定十二次核、$E_{41}$ 全混合迹/闭圈矩/标记等分布�
 
 ## 新增数学结论
 
-### R4316：The entire original Tate–Shafarevich rank and every even augmentation length in the reduced ambiguous groups of the rank-one companion
-
-对固定秩一Heegner伙伴，令s=原整个usual Sha的p-corank。真实有限层约化群R_n的全dihedral不变部与(Z/pⁿ)^s有统一有界核余核：Case I由全部s个原Sha方向的真仿射torsor给出；Case II保留s−1个方向，再加入原高度核点的真不变torsor。高角色真Heegner生成使Div上γ^{pᵇ}恒等，仿射lift缺陷−pᵇres ū_n检测所有不cap方向，未漏可除类。ordinary控制、固定nilpotent整格及反射derived高度给恰两simple块和s个偶e_j≥2；每个r有ℓ((IʳR_n)^Δ)=n·#{e_j≥r+2}+O_{p,r}(1)，负反射不变部有界，e=2数是真有限CT二阶高度秩。已核Castella–Hsieh Th6.1及Howard Th4.2；尚缺独立于s的斜率<2上界，主目标未完成。[完整证明](results/R4316-the-entire-original-tate-shafarevich-rank-and-every-even-augmentation-length-in-the-reduced-ambiguous-groups-of-the-rank-one-companion.md)。
-
 ### R4320：Only the integral saturation of finitely many homogeneous point directions can support unbounded rank-zero transgression
 
 对固定389a双塔的rank-zero B，全部真实H²(G_n,B(J_n)⊗Zp)^Δ经固定p幂后只来自有限条过原点方向实际点格之和的饱和。两单处CV/Nekovář给Λ₂ torsion，Monsky的非零扭移flat由augmentation为p的真算子消去；允许额外混合增长线。每条积分线H²的c不变像归于旧点，两秩一伙伴Sha=0及原Heegner范数杀之；各线整和的H³关系迫每项是自身真点范数，混合迹下界和两独立原高度将其统一压低。故任何无界rank-zero transgression必须在实际饱和商H²中保留同等阶，未假设新混合点不存在，也尚未约束剩余饱和缺陷。[完整证明](results/R4320-only-the-integral-saturation-of-finitely-many-homogeneous-point-directions-can-support-unbounded-rank-zero-transgression.md)。
+
+### R4135：The two undecided digits of the original inert Fermat winding from four applications of one integral Hecke correspondence
+
+所有大惯性p，取k=(p+1)/2及高f=θ(D^pν̄)，固定偶/奇二次rank-zero扭作锚。原Rubin值的截断赋值精确由两真整parabolic Manin交点之商读取，分母为p单位：P=P₀(1−T_p²)，取四次P即可读已知p²整除后的两位。残余Steinberg–Shapiro比较在完整格上进行，1−U_p²杀全部p-new，旧退化格push–pull矩阵(p+1)I为单位，排除未知glue。两原period在同一高形式中取消；旧Euler及Gauss因子保单位。五个T_{p^{2a}}、固定好Hecke和两锚完全指定有号整数测试，无未知高eigencocycle或移动同余指数；仍缺无穷p原分子模p⁴非零。[完整证明](results/R4135-the-two-undecided-digits-of-the-original-inert-fermat-winding-from-four-applications-of-one-integral-hecke-correspondence.md)。
