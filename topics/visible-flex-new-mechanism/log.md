@@ -427,3 +427,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 
 - 2026-12-14 10:24:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。三轴严格调镜弧并全时同张量保三镜网后，真管>.10002D，材>.30015D兼像正。无镜间整盘1 ppm证。
 - 2026-12-14 10:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 检验六段原腰全部十对接头的切向量内积和法线平移后的象限下界，沿真实材料积分。
+
+- 2026-12-14 10:26:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。严格全管的三轴精确镜弧支改求两材料分量，含极区正则线性方向、全量步长回检与面积门。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
