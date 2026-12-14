@@ -395,3 +395,5 @@
 - [R3485](results/R3485-whole-motion-peak-moves-to-piece-nine.md) R3469中央桥合R3505第9场，完整同初面真峰(.77033049602996,.797103) ppb；从R3501再真降>.02438848，从R3473总降>.08006566，保27姿及全几何，四个准确窗半距总降>.10885016。
 
 - [R4211](results/R4211-frequency-needed-to-correct-two-negative-null-tests.md) 对两明确冻结压力矩阵给单/双特征波的频率必要条件；原共同参考高频族有明确残余下限，改变输入可避开。
+
+- [R4219](results/R4219-two-material-frequencies-with-the-same-corrugated-reference.md) 在同一波纹初面上导出双材料频率的可积性与非线性余项，保相位格点一致；全局实现另待验证。

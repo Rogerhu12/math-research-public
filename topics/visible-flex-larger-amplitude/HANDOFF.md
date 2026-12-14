@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: bb2456670bf347dfa91ba84f70ebd9a1cadca8dd
+Latest README comparison: 2ac89a4f4f9a027b0334f1933dcf3406f7490264
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: bb2456670bf347dfa91ba84f70ebd9a1cadca8dd
 
 ## 最近结论
 
-[R4211](results/R4211-frequency-needed-to-correct-two-negative-null-tests.md) 对两明确冻结压力矩阵给单/双特征波的频率必要条件；原共同参考高频族有明确残余下限，改变输入可避开。
+[R4219](results/R4219-two-material-frequencies-with-the-same-corrugated-reference.md) 在同一波纹初面上导出双材料频率的可积性与非线性余项，保相位格点一致；全局实现另待验证。
