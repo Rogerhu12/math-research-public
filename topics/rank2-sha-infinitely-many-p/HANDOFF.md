@@ -31,10 +31,6 @@ R3867 至3899 的指定 Weber 零、完整零除子和非阿贝尔分歧计算�
 
 ## 新增数学结论
 
-### R3923 — 最小正整数测试的精确指数节省
-
-真实相邻列格的局部饱和给出最小正坐标，首个指数节省由且仅由成功普通中央阶贡献。[完整笔记](notes/2026-12-14-the-exact-first-exponential-saving-in-the-minimum-positive-ordinary-test-from-the-true-local-residues-and-the-full-adjacent-column-lattice.md)。
-
 ### R3474：The actual two-prime cusp table and its complete Euler primitive have maximal tensor rank at all sufficiently large secondary prime conductors
 
 真实双素数尖点表及其完整 Euler primitive 在所有充分大副导子处达到最大张量秩，并在无界研究素数处保持满秩。[完整证明](results/R3474-the-actual-two-prime-cusp-table-and-its-complete-euler-primitive-have-maximal-tensor-rank-at-all-sufficiently-large-secondary-prime-conductors.md)。
@@ -70,3 +66,7 @@ R3867 至3899 的指定 Weber 零、完整零除子和非阿贝尔分歧计算�
 ### R3927：The linear height excess of the original top weight after full height-two inert division and the largest four-node ordinary budget
 
 剥去全部高度二惯性共因子后，原顶权整数对最大四节点普通预算仍有精确且严格正的线性高度余量。[完整证明](results/R3927-the-linear-height-excess-of-the-original-top-weight-after-full-height-two-inert-division-and-the-largest-four-node-ordinary-budget.md)。
+
+### R3931：The two exact zero moments halve the original ordinary interpolation window and determine the compulsory content of its source coefficients
+
+原测度的两个精确零矩把四阶普通精度的真实节点窗口减半；同时精确付出源系数中强迫存在的双零公共因子。[完整证明](results/R3931-the-two-exact-zero-moments-halve-the-original-ordinary-interpolation-window-and-determine-the-compulsory-content-of-its-source-coefficients.md)。
