@@ -91,3 +91,5 @@
 - 2026-12-14 17:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实位](scripts/r940_use_the_two_angular_footprints_at_center_62_on_distinct_radial_levels.py)。七十一径格移至62中心、宽4纳入59边，五十径格62和97中心则宽2保住66和92旧档。三支撑分离，独立双率和全时靶。
 
 - 2026-12-14 17:41:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md)：C2自由完整平均真弦.107已.83876 ppm，仍须过.75 ppm续进门；固定实际R=1.13718039043已连续修到真弦.1000875、.34653 ppm；冻结.103完整q/Q为.20024 ppm，极区/径向续加密且原弦窗不动。新C2自由R/固定R整角移网格比.05249/.05026，C3为.03370，尚非宏幅。旧四参数固定g小弦已2.135e−12，过5e−12求解门。[早前同g与自由g](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md)保留原记录；真换像仍缺，整族界见C节。
+
+- 40-span实物首姿与第35姿、近腰两材标的真径向速度证出固定材均匀世界导数类严格65.06668461721 ppm底。[证明与原始输入](./results/R940-four-physical-feet-force-a-large-spatial-variation-of-the-world-derivative-on-the-whole-motion.md)。

@@ -218,3 +218,4 @@
 - [整钟真坐标伸缩的凸性与几何](./results/R940-integrated-coordinate-stretches-give-a-convex-whole-motion-metric-test-with-a-certified-tube-and-free-endpoints.md)。平方导数沿实际坐标积分，允许释放两端，整管与双宏统一；固定比例下每材点四条射线可消去比较张量。
 
 - [固定八中心空间对任意时间系数的严格残差底](results/R940-two-unchanged-real-poses-give-a-rigorous-price-for-the-eight-center-physical-updates.md)：同材料点的真实首姿与首段三次链1/8皆在全部支撑外，两张实际形式迫相对误差>76.28314425129 ppm。
+- [真实世界梯度所需的空间变化](./results/R940-four-physical-feet-force-a-large-spatial-variation-of-the-world-derivative-on-the-whole-motion.md)。40-span原材在首姿及第35姿的四足给出均匀世界导数预算下严格65.06668461721 ppm底。真径向重标释放两个被测一喷。
