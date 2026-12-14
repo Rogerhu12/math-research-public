@@ -1,0 +1,30 @@
+name: Invert two positive whole-disk area integrals on each physical receiver
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_factor_the_physical_disk_area_registration_into_two_positive_conditional_integrals.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  material:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      matrix:
+        pose: [2, 4]
+    env:
+      POSE: ${{ matrix.pose }}
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip -q install numpy scipy contourpy
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_factor_the_physical_disk_area_registration_into_two_positive_conditional_integrals.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: spindle-conditional-map-${{ matrix.pose }}
+          path: conditional-transport.json
