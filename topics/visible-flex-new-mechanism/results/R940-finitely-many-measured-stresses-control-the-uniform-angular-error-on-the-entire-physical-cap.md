@@ -94,3 +94,63 @@ $$
 At a first crossing the triangle inequality and (2) or (3) contradict (1). This proves the stated uniform result. The relative squared-length error of $A$ against $H$ is at most $e^{2\eta}-1$. For $\eta=4.9\cdot10^{-7}$ this is less than $0.981$ ppm. The same bound transfers to radial position metrics $dr^2+r^2A$ against $dr^2+r^2H$.
 
 On a compact smooth positive family, the lower bound in (1) is uniform and the tails in (2) and (3) tend uniformly to zero. Choose $L$ first. For each metric the complete stress and disk rows have dense span by the adjoint elliptic uniqueness argument of the linked finite matrix theorem. Hence $D,R$ may be chosen to make $d_*<1/16$. By continuity a finite collection of these choices covers the family. This guarantees that the matrix and remainder can be chosen with positive budget for the measured term. It gives no upper bound on the degree needed or on the physical measurements themselves. On the thick 142-link family, the finite integrals over the entire motion, the seam recovery and the restored physical tube still require verification.
+
+## Certifying the measurements with an explicit trial map
+
+The true map $F$ in the observations can also be eliminated. Choose its Hersch normalization $\int F\,dA_H=0$. Let $\Phi:S^2\to S^2$ be any specified smooth map of degree one with the same normalization, and set $P=\Phi^*\sigma$. In this application the two angular mirrors fix the horizontal components of the mean. A trial map with those symmetries can be normalized by an axial Möbius transformation. Its vertical coordinate changes from $z$ to $(z+t)/(1+tz)$; the integral is strictly increasing from negative to positive for $-1<t<1$, since its derivative is $(1-z^2)/(1+tz)^2$ away from the poles. This scalar root and any error in the normalization can be enclosed.
+
+Define the nonnegative conformal energy excess
+$$
+ {\cal E}=\frac1{8\pi}\int\operatorname{tr}_H P\,dA_H-1.
+$$
+For a sense-preserving degree-one trial diffeomorphism this equals $\int(\sigma_1-\sigma_2)^2\,dA_H/(8\pi)$, where $\sigma_1,\sigma_2$ are the singular values from $H$ to the unit sphere. This expression avoids cancellation when the excess is small. Put
+$$
+ C=\sqrt{15/4}\,(1+\sqrt3),\qquad C_0^2=1/2+C^2/3,\qquad
+ C_1^2=3+2C^2/3,\qquad \delta=e^{2\eta}-1.
+$$
+At a first crossing, if $3 C_0^2\delta^2<1$, the material tensor discrepancy satisfies
+$$
+ \boxed{\displaystyle \|P-A\|_{L^1(\sigma),\mathrm{HS}}
+ \ \le\ \Gamma(\sqrt{2+2{\cal E}}+\sqrt2)\,
+       C_1\sqrt{\frac{{\cal E}}{1-3C_0^2\delta^2}}.}
+ \tag{5}
+$$
+
+To prove (5), use true round coordinates $x=F(p)$ and write the spherical harmonic decomposition $f=\Phi\circ F^{-1}=a+Lx+U$, where $a$ is constant and $U$ contains all degrees at least two. Conformal invariance gives $\int |df|^2\,d\omega=2+2{\cal E}$. Since $|f|=1$, the gap from eigenvalue $2$ to $6$ gives
+$$
+ \|U\|_2^2\le({\cal E}+|a|^2)/2,\qquad
+ \|dU\|_2^2\le3({\cal E}+|a|^2),\qquad \|L\|_{\rm op}\le\sqrt3 .
+$$
+For every symmetric $3$-by-$3$ matrix $S$,
+$\int(x^TSx)^2\,d\omega=(2|S|_{\mathrm{HS}}^2+(\operatorname{tr}S)^2)/15$.
+Use $S=L^TL-I$ and $||Lx|^2-1|\le(\sqrt3+1)|f-Lx|$.
+The polar decomposition supplies an orthogonal $O$ with
+$$
+ |L-O|_{\mathrm{HS}}\le |L^TL-I|_{\mathrm{HS}}
+          \le C\sqrt{{\cal E}+3|a|^2}.
+$$
+Orthogonality of the harmonics and of their gradients now yields
+$$
+ \|f-Ox\|_2\le C_0\sqrt{{\cal E}+3|a|^2},\qquad
+ \|d(f-Ox)\|_2\le C_1\sqrt{{\cal E}+3|a|^2}.
+$$
+Both means with respect to $e^{2w\circ F^{-1}}d\omega$ vanish. Subtracting them gives $|a|\le\delta\|f-Ox\|_2$. Absorption proves the displayed bound on the derivative difference. Pair the difference with $df$ and $d(Ox)$ in the difference of their Gram tensors, using Cauchy–Schwarz. Transferring the resulting tensor $L^1$ norm from $A$ to $\sigma$ costs at most $\Gamma$, because $\lambda_{\max,\sigma}(A)/\sqrt{\det_\sigma A}=\lambda_{\max,\sigma}(H)/\sqrt{\det_\sigma H}$. This proves (5); either determinant of $O$ gives the same comparison metric.
+
+For a trial map whose numerical centering leaves $a_*=\left|\int\Phi\,dA_H/(4\pi)\right|$, the proof gives $|a|\le a_*+\delta C_0\sqrt{{\cal E}+3|a|^2}$. In (5) one may replace its last square root by
+$$
+ \frac{\sqrt{\cal E}+\sqrt3\,a_*}{1-\sqrt3\,\delta C_0}.
+$$
+
+Compute $\widetilde m,\widetilde d$ from $P$ in place of $A$, with $\lambda$ replaced by $\operatorname{tr}_\sigma P/2$ on $U$. In row $j$ of the matrix estimate set
+$$
+ W_j=2\sum_i(D_m)_{ji} Z_i+
+       \tfrac12\mathbf1_U\sum_i(D_U)_{ji}Y_i\,\sigma,\qquad
+ K_D=\operatorname*{ess\,sup}_p\sup_{|S|_{\mathrm{HS}}=1}
+         \left(\sum_j (W_j:S)^2\right)^{1/2}.
+$$
+The measurement term in (4) has the explicit upper bound
+$$
+ |2D_m\widetilde m+D_U\widetilde d|+K_D
+     \left[\text{right side of (5)}\right].
+$$
+The replacement follows directly by integration. Condition (4) now uses $H$, an explicit trial $\Phi$, its first derivatives and finitely many material observations. Every term has a numerical target even before a true round map has been constructed. This is a sufficient test; the physical motion still needs actual upper bounds for these observations.
