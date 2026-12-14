@@ -161,3 +161,5 @@
 - [R3349](results/R3349-seven-shoulder-checks-with-the-displacement-included.md) 完整计入物理位移与共享修正，对 W13 第 13 片外全部 25 片严格得 <.969203 ppb，物面不变，为继续替换中央间隙留出余量。
 
 - [R3345](results/R3345-the-fourth-octic-on-piece-nineteen.md) 完整正负 Gram、曲率与接续通过第四八次弧；右准确区间延至 14495586000629837/18014398509481984，半距降 >.09525153，保同初面与 R3353 全程界。
+
+- [R3341](results/R3341-the-first-extension-before-the-old-anchor.md) 第一个反向 sextic 与完整左接弦通过，左准确区间扩至 [.6202421361150093,.6296171888430071]，整球 <.01 ppb、半距降 >.00630959，保右准确弧及几何。
