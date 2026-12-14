@@ -63,3 +63,29 @@ Freeze all five actual maps and fit one independent midpoint for each gap. This 
 - [rolling_disk (intercepts)](https://github.com/Rogerhu12/math-research-public/actions/runs/49269572544/job/151584046338), archive 16742662390 SHA-256 4bc1574f7c4a6f4c5ca63765a3235223d93a0caab27433ce0fcaa35ad18e59ae, transfer.npz SHA-256 6977e38357c41bbd7f1132ce5d5525c70b3f2584c4c280845556e18176d2cb2f.
 
 These fits fail at a single intermediate position in each gap. With the intercepts alone constrained, the first gap's worst sampled curvature occurs at $v=.0087$, longitude $.019821$, and the second's at $v=.0117$, longitude $.044597$. Neither result provides a lower bound against other fits.
+
+## The full unmodified quintic extension of the direct quartic boundary
+
+Use the [new direct quartic](../results/R940-a-direct-quartic-in-each-gap-retains-the-true-equatorial-tube-and-one-comparison-for-all-six-intervals.md) for both gaps. This uses each of the same six real velocity fields in the angular speed comparison, including both middle choices. [Source](https://github.com/Rogerhu12/math-research-public/blob/0817aaa3ac9ee40c9407c04ffc49cfbbe5901cdc/topics/visible-flex-new-mechanism/scripts/r940_lift_the_true_quartic_trace_and_both_second_derivatives_to_the_physical_cap_interiors.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/0817aaa3ac9ee40c9407c04ffc49cfbbe5901cdc/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49270412137](https://github.com/Rogerhu12/math-research-public/actions/runs/49270412137). Archive 16742732281 SHA-256 982f20ea96c97f96815dd199b93dc54257aedab1a1aec2b9e50d01a8c42ff35f, transfer.npz SHA-256 b68035ff13f82c97c87f3742ef33663aab1555800570045ad5e2c49b82bf09e5. In addition to the prior files the workflow restores and verifies velocity.npy of the [full intervals](../results/R940-six-true-moving-intervals-at-all-five-spheres-share-one-ppm-and-the-entire-tube.md).
+
+For the waist, at each site calculate the exact quadratic vertex and endpoint possibilities in all six speed squares. Use the midpoint of the allowable speed bounds with the active-branch derivative. This particular computation uses the unsmoothed envelope to locate errors. It does not substitute for smoothing at branch changes. The smallest sampled speed-window width was $5.8753\cdot10^{-8}$. The centered position primitive uses six-point Gaussian integration on the union of the position and velocity knots, the sample angles and 512 equal intervals per quadrant. Both angular derivatives of $Z_i$ are recovered from the physical analytic part and every angular correction, with a consistency check against the evaluator through the available second derivatives.
+
+Away from the waist the diagnostic target now includes all eighteen Bernstein tensors of the six real motions. Start with their arithmetic mean and repeatedly whiten by the current target, choose the worst of the eighteen spectra at the point and move 97 percent of its excess over $.999999$ ppm into the comparison. The unwhitening is by the same matrix at this step. At the end of 45 iterations the worst of all controls was still $1.000002663$ ppm, with the original centers at $.999998873$ ppm on the tested grid after the angular override. Thus this sampled choice is not the strict smooth target in the existence proof.
+
+Use the straight chord of the two complete maps with the prescribed position correction. For its horizontal second-derivative correction use the exact $Z$ of the direct construction, subtract the chord's transverse second derivative and multiply by
+$$
+            \frac{v^2}2(1-v/h)_+^3 .
+$$
+At $h=0$ omit the correction as a control case. Each positive $h$ keeps the actual quartic two-jet at the waist. On the 208-division angular grid, the 344 actual radial knots excluding the pole itself and 25 times, the focal samples and whole-domain errors were
+
+| $h$ | Focus 0 to 9 | Focus 9 to 18 | Peak ppm 0 to 9 | Peak ppm 9 to 18 |
+|---:|---:|---:|---:|---:|
+| 0 | 0.995961 | 0.995563 | 104781.77 | 159749.75 |
+| 0.005 | 1.046666 | 0.995563 | 104781.77 | 159749.75 |
+| 0.02 | 1.449155 | 1.205362 | 104781.77 | 159749.75 |
+| 0.05 | 1.928461 | 1.500217 | 104781.77 | 159749.75 |
+| 0.1 | 7.564270 | 2.920323 | 104781.77 | 159749.75 |
+| 0.2 | 22.120148 | 8.147498 | 154092.06 | 159477.52 |
+| 1 | 477.297404 | 253.402284 | 65453734.39 | 17045311.61 |
+
+The waist readings were below $.999928$ ppm throughout. The polynomial extension with $h=1$ supplies a local collar by the earlier proof but is unusable on a full cap. Even $h=.005$ gives an excessive focal value on the first gap, while the peak interior errors remain near those of the uncorrected chord. The angular two-jet of $Z_i$ matters in transferring a transverse correction across a cap.
