@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：588f0646695c382df7e4dc63f04050e216cfc4a0。
+最近已读公开根与本题 README 的提交：5d0ab899de2aa8409a260b0a90bdf38157cda8dc。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -38,7 +38,7 @@ B [整帽与全局缺口](GAPS.md)。全纬实盘>44.8%，余一盘须同g。
 
 ## D cap　整闭球实位移
 
-[联优物两姿真弦](results/R940-one-material-tensor-for-the-72-control-sphere-motion-with-a-sharp-two-pose-test.md)。目标84的72顶点实物在t=3.5与140的同向价迫任意共同靶误差>85.55060026 ppm。 续全域上界与[143个物理位置的联解](scripts/r940_a_shared_material_metric_schur_complement_with_independent_mid_links_and_knot_controls.py)。
+[联优物全时几何与两姿真弦](results/R940-one-material-tensor-for-the-72-control-sphere-motion-with-a-sharp-two-pose-test.md)。目标84的72顶点实物全时管≥.2986651、材>.30008D且像正，在t=3.5与140的同向价迫任意共同靶误差>85.55060026 ppm。 续全域上界与[143个物理位置的联解](scripts/r940_a_shared_material_metric_schur_complement_with_independent_mid_links_and_knot_controls.py)。
 
 [各向线性流保整管](results/R940-an-anisotropic-linear-flow-gives-a-larger-position-and-normal-window-on-all-142-links.md)。原142全时位置差≤.0054、单位法差≤.054，曲率过则全管过。只控到旧像的距离可放至.0002174。独立静态拼接允许中心差.0053与法差.0536，不限切向改标。 续大窗实改。
 

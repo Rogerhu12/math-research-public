@@ -23,7 +23,7 @@
 
 ## D cap　真位置改形与同一共同度量
 
-[联优物两姿真弦](results/R940-one-material-tensor-for-the-72-control-sphere-motion-with-a-sharp-two-pose-test.md)。目标84的72顶点实物在t=3.5与140的同向价迫任意共同靶误差>85.55060026 ppm。 续全域上界和真中段位置改形。
+[联优物全时几何与两姿真弦](results/R940-one-material-tensor-for-the-72-control-sphere-motion-with-a-sharp-two-pose-test.md)。目标84的72顶点实物全时管≥.2986651、材>.30008D且像正，在t=3.5与140的同向价迫任意共同靶误差>85.55060026 ppm。 续全域上界和真中段位置改形。
 
 [各向线性流保整管](results/R940-an-anisotropic-linear-flow-gives-a-larger-position-and-normal-window-on-all-142-links.md)。原142全时位置差≤.0054、单位法差≤.054，曲率过则全管过。只控到旧像的距离可放至.0002174。独立静态拼接允许中心差.0053与法差.0536，不限切向改标。 续大窗实改。
 

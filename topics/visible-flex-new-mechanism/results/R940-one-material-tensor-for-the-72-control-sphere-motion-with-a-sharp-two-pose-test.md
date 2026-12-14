@@ -43,3 +43,60 @@ $$
  10^6\epsilon\ \ge\ 10^6\frac{A-B}{A+B}>85.55060026.
 $$
 The calculation is [run 49243532891](https://github.com/Rogerhu12/math-research-public/actions/runs/49243532891), job 151495629987. No optimality assumption on the witness or on the metric enters this bound.
+
+## Principal curvatures and global geometry
+
+**Proved by interval arithmetic.** The family above consists of embeddings with $D_0<2.986650$, and
+$$
+ \operatorname{reach}(Y_t)\ge .2986651>.1D_0
+$$
+at all times. At one common time it has $\delta_{\rm mat}>.30008D_0$ and $\delta_{\rm E}>0$.
+
+Use the [interval geometry routine](../scripts/r940_preserve_the_principal_curvatures_of_the_moving_joint_trajectory_with_an_affine_lower_bound.py) and its [full driver](../scripts/r940_all_time_bounds_on_the_24480_true_position_and_curvature_cells_of_the_joint_trial.py) at 240b7b6085c49377a67ad2984837fbebb9445b3a. These read the same position coefficients as the price calculation. For every material cell in the first octant and every vertex, hull the six radial Bernstein coefficients of each component of the complete position change relative to the [background before the 123 terms](./R940-the-entire-fixed-middle-motion-is-within-106-ppm-including-all-56-cubics-at-96-ppm.md), using the full angular interval. The norm bound includes the physical scale. All tests are strict at $.000107$. They cover the whole link by affine interpolation of the displacement, including on the original cubic links.
+
+### A linear lower bound for the two curvature tests
+
+Set $b=.2986652$. In the chosen material frame write $J$ for the two-column differential, $H$ for any of the three second derivatives after addition of tangential terms, and $n$ for the unit normal. The required tests are
+$$
+ J^TJ\pm b\,(n\cdot H_{ij})_{ij}\succ0.
+$$
+First try the full interval hull of these inequalities after multiplication by the area element, using the cross product. On failure choose a fixed matrix $L_0$ by taking midpoints in the hull of $J$. Let $m^2$ be the smaller Gram diagonal of $L_0$ minus the magnitude of the off-diagonal, bounded from below. Use this test only when $m^2>0$ and
+$$
+ \delta=\sup\|J-L_0\|_F/m<1.
+$$
+The oriented normal $n_0$ of $L_0$ satisfies $|n-n_0|\le\sqrt2\delta$ and $1-n\cdot n_0\le\delta^2$. Indeed $|L_0^Tn|\le\delta m$ bounds the projection of $n$ onto the reference tangent plane by $\delta$, and this also works along the whole differential segment, fixing the acute sign.
+
+For each $H$ use constants $w\in\mathbb R^2$ and $\alpha\in\mathbb R$, chosen from approximate tangential and normal projections. Since $n\cdot Jw=0$,
+$$
+ \left|n\cdot H-n_0\cdot(H-Jw)\right|
+ \le\sqrt2\delta \sup |H-Jw-\alpha n_0|+\delta^2|\alpha|.
+$$
+Enclose the right side by intervals and add the resulting symmetric error interval to every involved Bernstein coefficient of the affine part. On the metric side use
+$$
+ J^TJ\succeq L_0^TJ+J^TL_0-L_0^TL_0 .
+$$
+The right side and the approximate second form are affine in the jets. Checking strict definiteness with both signs on every coefficient suffices by convexity. No derivatives of the choices of $L_0,w,\alpha$ occur.
+
+### Polar and angular details
+
+For position $X$ in physical units, put $\rho=1-v$. For nonterminal cells fix $r$ at the span midpoint value of $\rho$. The two columns and three second derivatives are
+$$
+ \frac{X_v}{L},\quad \frac{X_\phi}{Cr},\qquad
+ \frac{X_{vv}}{L^2},\quad
+ \frac{X_{v\phi}+X_\phi/r}{LCr},\quad
+ \frac{X_{\phi\phi}-\rho X_v}{(Cr)^2}.
+$$
+On the terminal cell use $r=\rho$ pointwise. There $X_\phi$ vanishes to first order, and $\rho X_{v\phi}+X_\phi$ and $X_{\phi\phi}-\rho X_v$ to second order by the prescribed polar two-jet. Division drops the exact zero terminal coefficient and rescales the remaining Bernstein coefficients. This also supplies the limiting tests in a rotated polar frame.
+
+All five vector fields have radial degree at most five after elevation. The time degrees are one and three. For each remaining angular polynomial in the local variable $x\in[-1,1]$ retain powers zero through three, convert to cubic Bernstein form and add the interval value of the higher-power remainder to each coefficient. This encloses the full fields for each $x$, independently of any use of the same remainder elsewhere. Subdivision uses de Casteljau in any of the three coordinates. The implementation can also restart from a smaller angular interval with the complete angular polynomials. Angular Taylor models enclose each required derivative by the Taylor remainder of that derivative, using the same bound on the final derivative of the analytic function. All compiled binary64 intervals use outward padding as in the [earlier focal calculation](./R940-thirteen-compact-position-changes-strictly-lower-the-whole-closed-motion-below-100-ppm.md). Approximate widths and midpoint choices serve only to choose a subdivision or a lower test.
+
+[Run 49242068167](https://github.com/Rogerhu12/math-research-public/actions/runs/49242068167) partitions $0\le j<240$ by residue modulo four. Each part has all 102 radial spans for each of its 60 angular cells. Each cell covers 43 affine and 28 cubic links, with all other material octants and the second half of the trajectory given by reflections.
+
+| Residue | Job | Successful leaves | Geometry JSON SHA-256 |
+|---|---:|---:|---|
+| 0 | 151490750966 | 880883 | 09d7d1daabeb648762b2d14ffd8cf481cd6708d8d7aff6f49520ccc39dedbcb5 |
+| 1 | 151490750589 | 877107 | c1a22d7aa1bccc662ac66d1856441e0cc6da1d89b3169582e8fbf59a4b40caf1 |
+| 2 | 151490750962 | 890342 | 5d08cdf840013fc815769695279d92153ba787732265d9401e4c71df1d27efbd |
+| 3 | 151490751103 | 889969 | afbb2da98df2a79bcc00f701a1edf51862160139f41a33bb3a8775df049cecd0 |
+
+All 24,480 cells pass, with 3538301 accepted leaves. The maximum subdivision depths are five in angle, seven in radius and three in time. No restart on a smaller angular interval was needed. The displacement and the resulting principal curvature bounds meet the [107-millionths transfer theorem](./R940-a-normal-displacement-window-of-107-millionths-on-the-full-142-piece-motion.md), including its three mirror symmetries. This proves the stated embedding, reach, initial diameter and simultaneous marked and unmarked displacement claims.
