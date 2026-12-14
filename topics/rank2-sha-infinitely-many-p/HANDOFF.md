@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：3bb22d2119e67c2f1819f79a21a03fa494bb7893
+最近读过的提交：f7f3f2f36a1bd708fcf0b86c6f85342ee6ecdf52
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数秩与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）。有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留完整入口。
 
@@ -82,3 +82,7 @@ R3333 未取商核的高度下界、R3454 的真 Kronecker 商、R3939/3943 未�
 ### R3578：Private exterior prime divisors with exact exponent 576 for both native norm-one Fermat products at the same positive proportion of study primes
 
 同一正比例研究素数上，两原范数一 Fermat 乘积各有大量独占外素因子，整赋值为 ±576，给全局全深 Kummer 独立；标记位中央极限仍未控制。[完整证明](results/R3578-private-exterior-prime-divisors-with-exact-exponent-576-for-both-native-norm-one-fermat-products-at-the-same-positive-proportion-of-study-primes.md)。
+
+### R4063：The twice-divided genuine ordinary vector is integral on the whole affine curve and has a pole of exact order three p minus two
+
+真普通向量在整个固定仿射曲线上两次整除后仍整，模 p 唯一顶极阶为 3p−2；完整固定旧权读取仍是未闭合的原中央数位。[完整证明](results/R4063-the-twice-divided-genuine-ordinary-vector-is-integral-on-the-whole-affine-curve-and-has-a-pole-of-exact-order-three-p-minus-two.md)。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R4063（The twice-divided genuine ordinary vector is integral on the whole affine curve and has a pole of exact order three p minus two）**。真普通向量在整个固定仿射曲线上两次整除后仍整，模 p 唯一顶极阶为 3p−2；完整固定旧权读取仍是未闭合的原中央数位。[完整证明](results/R4063-the-twice-divided-genuine-ordinary-vector-is-integral-on-the-whole-affine-curve-and-has-a-pole-of-exact-order-three-p-minus-two.md)。
+
 - **R3578（Private exterior prime divisors with exact exponent 576 for both native norm-one Fermat products at the same positive proportion of study primes）**。同一正比例研究素数上，两原范数一 Fermat 乘积各有大量独占外素因子，整赋值为 ±576，给全局全深 Kummer 独立；标记位中央极限仍未控制。[完整证明](results/R3578-private-exterior-prime-divisors-with-exact-exponent-576-for-both-native-norm-one-fermat-products-at-the-same-positive-proportion-of-study-primes.md)。
 
 - **R4059（The first global division of the actual old Eisenstein vector and a nonzero fixed Cartier image on the original CM curve）**。原旧 Eisenstein 向量可在固定仿射曲线的整完成中作第一次全局整除，真 Cartier 输出恒为 −xω；旧权的下一数位仍须非消失。[完整证明](results/R4059-the-first-global-division-of-the-actual-old-eisenstein-vector-and-a-nonzero-fixed-cartier-image-on-the-original-cm-curve.md)。
