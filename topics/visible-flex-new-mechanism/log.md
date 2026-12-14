@@ -185,3 +185,5 @@
 
 - 2026-12-14 04:23:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。加 .github/workflows/normal-longitude-complete-hemisphere.yml，把同一双模真极张量改作法经度，正则化极点后整域续轴差，避免三张量的乘积截断。
 - 2026-12-14 04:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 C。改 .github/workflows/physical-parallels-on-the-three-mirror-sphere.yml，角模由双极独立起射，联调不对称的整球径高与离心四标。
+
+- 2026-12-14 04:26:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 全GC改用固定参考均曲缩放加两径向控制以减少任意轮廓漂移；加密转号邻域并固定模态表示，在实际位置恢复中显式修正赤道二喷，连同修正后的度量与曲率一起计算。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。

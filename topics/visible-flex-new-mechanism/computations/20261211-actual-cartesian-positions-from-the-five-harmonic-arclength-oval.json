@@ -1,7 +1,7 @@
 {
  "ramp": 0.018,
  "tail_length": 0.45,
- "radial_intervals": 72,
+ "radial_intervals": 96,
  "pole_intervals": 33,
  "pole_terms": 6,
  "harmonics": 8,
@@ -23,6 +23,7 @@
  "check_angles": 137,
  "check_pole": 71,
  "amplitudes": [
+  0.005,
   0.01,
   0.02,
   0.04,
@@ -33,7 +34,7 @@
   0.25,
   0.32
  ],
- "iterations": 80,
+ "iterations": 90,
  "damping": 0.00001,
  "tolerance": 2e-8,
  "advance_tolerance": 0.00005,
@@ -41,6 +42,7 @@
  "curvature_ceiling": 4.8,
  "curvature_weight": 0.0002,
  "regularization": [
+  0.003,
   0.001,
   0.0003,
   0.0001,
@@ -49,22 +51,20 @@
   0.000003,
   0.000001,
   3e-7,
-  1e-7,
-  3e-8,
-  1e-8,
-  3e-9,
-  1e-9,
-  3e-10,
-  1e-10,
-  3e-11,
-  1e-11,
-  3e-12,
-  1e-12
+  1e-7
  ],
  "recovery_angles": 33,
  "recovery_pole": 41,
  "recovery_radial": 201,
  "ode_rtol": 2e-10,
  "ode_atol": 2e-12,
- "purpose": "Use the exact reference infinitesimal mode, including exact derivatives, plus spline nonlinear corrections in full Gauss-Codazzi. Recover actual positions and waist jets. Same positive-waist whole sphere search; not yet a fixed-metric movie."
+ "purpose": "Gauge the angular-mean shape profile by an exact reference scale and two fixed local controls, preserving the exact first-order mode and a canonical representation independent of the audit grid. Restore actual positions and enforce exact C2 waist closure by an explicit Hermite correction, charging its full metric and curvature errors.",
+ "ramp_knots": 25,
+ "canonical_fit": true,
+ "mean_profile_gauge": true,
+ "mean_control_stations": [
+  1.6,
+  3.15
+ ],
+ "waist_width": 0.3
 }

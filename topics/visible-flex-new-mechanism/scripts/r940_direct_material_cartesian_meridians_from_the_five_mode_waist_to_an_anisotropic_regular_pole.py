@@ -152,6 +152,33 @@ class GCSystem:
   arp[~inside]=ref.basis(t,0,'a')[1]/ref.q
   self.ar=np.repeat(ar,self.na);self.arp=np.repeat(arp,self.na)
   self.kr=np.repeat(kr,self.na);self.v=np.repeat(vv,self.na)
+
+  self.mean_profile=None;self.mean_free=[]
+  if cfg.get('mean_profile_gauge'):
+   D0=next(D for k,n,D,sl in self.fields if k=='a' and n==0)
+   sl0=next(sl for k,n,D,sl in self.fields if k=='a' and n==0)
+   fitx=np.unique(np.r_[0.,(knots[:-1,None]+np.diff(knots)[:,None]*np.array([0.,.13,.31,.5,.69,.87,1.])).ravel()])
+   fitrho=np.full(len(fitx),-1.);PP=D0.evaluate(fitx,fitrho)[0]
+   ff,pp,zz,YY,WW=ref.sol.sol(fitx);wanted=ref.q*ff/np.sqrt(1+pp*pp)
+   pol=np.zeros(D0.np);pol[0]=1.
+   mu_fit=np.linalg.lstsq(PP[:,:D0.n-D0.np].toarray(),wanted-PP[:,-D0.np:]@pol,rcond=1.e-13)[0]
+   self.mean_profile=np.r_[mu_fit,pol]
+   centers=np.array([np.mean(D0.B.t[j+1:j+6]) for j in range(D0.Q.shape[0])])
+   centers=(centers@(D0.Q[:,:-D0.np]**2))/np.sum(D0.Q[:,:-D0.np]**2,axis=0)
+   self.mean_free=[sl0.start+int(np.argmin(abs(centers-p))) for p in cfg['mean_control_stations']]
+   assert len(set(self.mean_free))==len(self.mean_free)
+   allowed=set(self.mean_free+[self.a0])
+   self.free=np.array([j for j in range(at) if j not in [self.m1,self.hi] and (j<sl0.start or j>=sl0.stop or j in allowed)])
+   self.rev={int(v):i for i,v in enumerate(self.free)}
+   rows=list(self.free)+[self.m1];cols=list(range(len(self.free)))+[self.rev[self.a1]]
+   vals=[1.]*len(self.free)+[-1.]
+   for j,c in enumerate(self.mean_profile):
+    fullj=sl0.start+j
+    if fullj!=self.a0 and c!=0:rows.append(fullj);cols.append(self.rev[self.a0]);vals.append(c)
+   self.T0=sp.csr_matrix((vals,(rows,cols)),shape=(at,len(self.free)))
+   self.nz=len(self.free);self.control=np.asarray(self.control_full@self.T0).ravel()
+   self.mu=self.rev[self.a0];self.nu=self.rev[self.a1]
+
   maps={}
   for name,kind,dx,dt in [('A','a',0,0),('Ax','a',1,0),('At','a',0,1),
                          ('M','m',0,0),('Mx','m',1,0),('Mt','m',0,1),('H','h',0,0)]:
@@ -198,6 +225,12 @@ class GCSystem:
   self.defects={k:v-self.maps[k]@unit for k,v in exact.items()}
   log('GC_DESIGN',check=check,variables=self.nz,sites=self.nsites,radial=self.nr,angles=self.na,
       linear_control=float(self.control@self.linear),memory=memory(),seconds=time.monotonic()-START)
+ def reduce(self,u):
+  z=u[self.free].copy()
+  if self.mean_profile is not None:
+   mu=u[self.a0];sl0=next(sl for k,n,D,sl in self.fields if k=='a' and n==0)
+   for j in self.mean_free:z[self.rev[j]]-=mu*self.mean_profile[j-sl0.start]
+  return z
  def full(self,z,tangent=False):
   ref=self.ref;u=self.T0@z;mu=z[self.mu];nu=z[self.nu]
   u[self.hi]=(2*mu/ref.q+mu*mu-nu*nu)/(2*ref.C**2)
@@ -206,15 +239,20 @@ class GCSystem:
   return u,T
  def linear_mode(self):
   ref=self.ref;u=np.zeros(self.nv);inside=self.rho<0
-  f,p,z,Y,W=ref.sol.sol(self.x[inside])
+  fitx=self.x[inside]
+  if self.cfg.get('canonical_fit'):
+   fitx=np.unique(np.r_[0.,(self.knots[:-1,None]+np.diff(self.knots)[:,None]*np.array([0.,.13,.31,.5,.69,.87,1.])).ravel()])
+  fitrho=np.full(len(fitx),-1.)
+  f,p,z,Y,W=ref.sol.sol(fitx)
   for k,n,D,sl in self.fields:
    if n!=1 or k not in ['a','m']:continue
    target=f*np.sqrt(1+p*p)*Y if k=='a' else f*f*W
    pol=np.zeros(D.np)
    if k=='a':pol[:3]=ref.Y*np.array([ref.q*ref.C**2,1/ref.q-2*ref.q*ref.C*ref.D,ref.q*ref.D**2])
    else:pol[:3]=-ref.q*ref.Y*np.array([ref.C**2,2*ref.C*ref.D,ref.D**2])
-   A=D.P[0][inside,:D.n-D.np].toarray()
-   rhs=target-D.P[0][inside,-D.np:]@pol
+   PP=D.evaluate(fitx,fitrho)[0]
+   A=PP[:,:D.n-D.np].toarray()
+   rhs=target-PP[:,-D.np:]@pol
    fit=np.linalg.lstsq(A,rhs,rcond=1.e-13)[0]
    if k=='m':
     row=D.waist[:-D.np];want=1.-D.waist[-D.np:]@pol
@@ -275,8 +313,9 @@ class GCSystem:
    A=(J.T@J+reg*RG).tocsc();b=-(J.T@rr);dd=np.maximum(A.diagonal(),1.e-10)
    oldmerit=float(rr@rr);ok=False
    for trial in range(8):
-    lu=splu(A+sp.diags(damping*dd,format='csc'),permc_spec='COLAMD')
-    sol=lu.solve(np.column_stack([b,self.control]))
+    SS=sp.diags(1/np.sqrt(dd),format='csc')
+    lu=splu((SS@(A+sp.diags(damping*dd,format='csc'))@SS).tocsc(),permc_spec='COLAMD')
+    sol=SS@lu.solve(SS@np.column_stack([b,self.control]))
     step=sol[:,0]-sol[:,1]*(self.control@sol[:,0])/(self.control@sol[:,1])
     for j in range(10):
      frac=2.**(-j);zz=z+frac*step;zz+=(target-self.control@zz)*direction
@@ -293,7 +332,7 @@ class GCSystem:
    if not ok:break
   res,st,cache=self.values(z)
   path=out/('gc-state-%02d.npz'%stage)
-  np.savez_compressed(path,z=z,knots=self.knots,config=np.array(json.dumps(self.cfg)))
+  np.savez_compressed(path,z=z,u=self.full(z),linear=self.T0@self.linear,e=self.e,knots=self.knots,config=np.array(json.dumps(self.cfg)))
   sha=hashlib.sha256(path.read_bytes()).hexdigest()
   log('GC_SAVED',stage=stage,target=target,stats=st,accepted=accepted,sha=sha,seconds=time.monotonic()-START)
   return z,st,sha
@@ -307,6 +346,10 @@ class FrameRecovery:
   self.B=BSpline(system.fields[0][2].B.t,np.column_stack(cols),5)
   linear=system.T0@system.linear
   self.LB=BSpline(system.fields[0][2].B.t,np.column_stack([D.Q@linear[sl] for k,n,D,sl in system.fields]),5)
+  self.polar_mean=float(u[system.a0]);self.MB=None
+  if system.mean_profile is not None:
+   D0=next(D for k,n,D,sl in system.fields if k=='a' and n==0)
+   self.MB=BSpline(D0.B.t,D0.Q@system.mean_profile,5)
   self.nt=ntheta
  def scalar(self,t,pole):
   ref=self.ref
@@ -318,6 +361,7 @@ class FrameRecovery:
     if n==1 and kind in ['a','m']:
      exact=f*np.sqrt(1+p*p)*Y if kind=='a' else f*f*W
      v[j]+=self.sys.e*(exact-lv[j])
+   if self.MB is not None:v[0]+=self.polar_mean*(ref.q*f/np.sqrt(1+p*p)-self.MB(t))
    r=1/f;rp=-p/f**2;zp=1/f**2;rpp=2*p*p/f**3-B/f;zpp=-2*p/f**3
    E0=(1+p*p)/f**4;ar=f/np.sqrt(1+p*p);kr=B*ar**4
    h=v[-1];hp=vp[-1];KL=rp/(r*E0)*hp
@@ -369,6 +413,38 @@ class FrameRecovery:
     out[j,2]-=s*c*nn[k][:,None]*Z[j-k,3]
     out[j,3]+=s*c*(mm[k][:,None]*Z[j-k,1]+nn[k][:,None]*Z[j-k,2])
   return out.ravel()
+
+ def waist_correction(self,W,zcenter):
+  a,m,n,mt,nt,mtt,ntt,r,s,sx=self.shape(0.,False)
+  J=np.zeros((3,3,self.nt,3));nn=[n,nt,ntt]
+  for j in range(3):
+   J[0,j]=W[j,0];J[1,j]=s*W[j,2];J[2,j]=sx*W[j,2]
+   for k in range(j+1):
+    choose=2 if j==2 and k==1 else 1
+    J[2,j]-=s*s*choose*nn[k][:,None]*W[j-k,3]
+  J[0,0,:,2]-=zcenter
+  delta=np.zeros_like(J)
+  for i in range(3):
+   for j in range(3):
+    reflected=J[i,j,::-1][:,[1,0,2]]*np.array([1.,1.,-1.])*(-1.)**j
+    delta[i,j]=.5*((-1.)**i*reflected-J[i,j])
+  self.delta=delta
+  self.width=self.sys.cfg.get('waist_width',.3)
+  self.hp=[np.array([1.,0.,0.,-10.,15.,-6.]),np.array([0.,1.,0.,-6.,8.,-3.]),np.array([0.,0.,.5,-1.5,1.5,-.5])]
+  corrected=J+delta
+  mismatch=[]
+  for i in range(3):
+   c=corrected[i,0];reflection=c[::-1][:,[1,0,2]]*np.array([1.,1.,-1.])
+   mismatch.append(float(abs(c-(-1.)**i*reflection).max()))
+  return mismatch
+ def corrected(self,x,dx,dt):
+  if x>=self.width:return np.zeros((self.nt,3))
+  u=x/self.width;out=np.zeros((self.nt,3))
+  for i in range(3):
+   coeff=np.polynomial.polynomial.polyder(self.hp[i],m=dx)
+   out+=self.width**(i-dx)*np.polynomial.polynomial.polyval(u,coeff)*self.delta[i,dt]
+  return out
+
  def integrate(self,stage,out):
   th=self.theta;Z=np.zeros((3,4,self.nt,3))
   Z[0,1,:,0]=-np.sin(th);Z[0,1,:,1]=np.cos(th)
@@ -389,16 +465,21 @@ class FrameRecovery:
   assert xs.success
   zp=ps.y.T.reshape(-1,3,4,self.nt,3);zx=xs.y.T.reshape(-1,3,4,self.nt,3)
   zcenter=float(np.mean(zx[-1,0,0,:,2]))
+  corrected_waist=self.waist_correction(zx[-1],zcenter)
   radius=0.;peak=0.;kmax=0.;normalerr=0.;fsite=None
   for pole,grid,arr in [(True,pgrid,zp),(False,xgrid,zx)]:
    for t,VV in zip(grid,arr):
     F=VV[0,0].copy();F[:,2]-=zcenter
+    if not pole:F+=self.corrected(t,0,0)
     radius=max(radius,float(np.linalg.norm(F,axis=1).max()))
     if pole and t==0:continue
     a,m,n,mt,nt,mtt,ntt,r,s,sp_=self.shape(t,pole)
     Fu=s*VV[0,2];Ft=VV[1,0]
     Fuu=sp_*VV[0,2]-s*s*n[:,None]*VV[0,3]
-    Fut=s*VV[1,2];Ftt=VV[2,0]
+    Fut=s*VV[1,2];Ftt=VV[2,0].copy()
+    if not pole:
+     Fu=Fu+self.corrected(t,1,0);Ft=Ft+self.corrected(t,0,1)
+     Fuu=Fuu+self.corrected(t,2,0);Fut=Fut+self.corrected(t,1,1);Ftt=Ftt+self.corrected(t,0,2)
     aa=np.sum(Fu*Fu,axis=1)/(s*s);bb=np.sum(Fu*Ft,axis=1)/(abs(s)*r);cc=np.sum(Ft*Ft,axis=1)/(r*r)
     defect=normop(aa-1,bb,cc-1);peak=max(peak,float(defect.max()))
     NN=np.cross(Ft,Fu)*np.sign(s);NN/=np.linalg.norm(NN,axis=1)[:,None]
@@ -417,23 +498,53 @@ class FrameRecovery:
   marked=0.;marksite=None
   for pole,grid,arr in [(True,pgrid,zp),(False,xgrid,zx)]:
    for t,VV in zip(grid,arr):
-    F0=VV[0,0,0].copy();F1=VV[0,0,-1].copy();F0[2]-=zcenter;F1[2]-=zcenter
+    FF=VV[0,0].copy();FF[:,2]-=zcenter
+    if not pole:FF+=self.corrected(t,0,0)
+    F0=FF[0];F1=FF[-1]
     value=float(np.hypot(abs(F0[0])-abs(F1[1]),abs(F0[2])-abs(F1[2])))
     if value>marked:marked=value;marksite=[bool(pole),float(t)]
   path=out/('gc-positions-%02d.npz'%stage)
-  np.savez_compressed(path,theta=th,x=xgrid,rho=pgrid,interior=zx,polar=zp,zcenter=zcenter)
+  np.savez_compressed(path,theta=th,x=xgrid,rho=pgrid,interior=zx,polar=zp,zcenter=zcenter,waist_delta=self.delta,waist_width=self.width)
   ans=dict(stage=stage,metric_peak=peak,radius=radius,curvature=kmax,focus=.2*radius*kmax,
       focal_site=fsite,normal_mismatch=normalerr,waist_position_mismatch=mismatch0,
       waist_tangent_mismatch=mismatch1,waist_second_jet_mismatch=mismatch2,
-      candidate_four_label=marked,marked_site=marksite,
+      candidate_four_label=marked,marked_site=marksite,corrected_waist_mismatches=corrected_waist,waist_correction_jet_max=float(abs(self.delta).max()),
       sha=hashlib.sha256(path.read_bytes()).hexdigest(),ode_evaluations=ps.nfev+xs.nfev,seconds=time.monotonic()-START)
   log('GC_RECOVERY',**ans);return ans
+
+
+def restore_coefficients(system,cfg):
+ spec=cfg['restore'];path=Path(spec['input'])
+ assert hashlib.sha256(path.read_bytes()).hexdigest()==spec['sha']
+ data=np.load(path,allow_pickle=False);oldcfg=json.loads(str(data['config']))
+ old=GCSystem(oldcfg,system.ref,data['knots'])
+ oldz=data['z'];e=float(old.control@oldz);old.e=e
+ oldu=old.full(oldz);oldlin=old.T0@old.linear
+ newu=system.T0@(e*system.linear)
+ lookup={(kind,n):(D,sl) for kind,n,D,sl in old.fields}
+ for kind,n,D,sl in system.fields:
+  if (kind,n) not in lookup:continue
+  OD,osl=lookup[kind,n];corr=oldu[osl]-e*oldlin[osl]
+  val=OD.evaluate(system.x,system.rho)[0]@corr
+  pol=np.zeros(D.np);pol[:min(D.np,OD.np)]=corr[-OD.np:][:D.np]
+  A=D.P[0][:,:D.n-D.np].toarray()
+  rhs=val-D.P[0][:,-D.np:]@pol
+  fit=np.linalg.lstsq(A,rhs,rcond=1.e-13)[0]
+  if kind=='m' and n==1:
+   row=D.waist[:-D.np];want=-D.waist[-D.np:]@pol
+   fit+=row*(want-row@fit)/(row@row)
+  newu[sl]+=np.r_[fit,pol]
+ z=system.reduce(newu);system.e=e
+ mismatch=float(abs(system.full(z)-newu).max())
+ log('GC_RESTORED',amplitude=e,old_stats=old.values(oldz)[1],new_stats=system.values(z)[1],
+     polar_parameterization_mismatch=mismatch,old_variables=old.nz,new_variables=system.nz,seconds=time.monotonic()-START)
+ return z
 
 def main():
  cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(parents=True,exist_ok=True)
  ref=Reference(cfg)
  knots=np.unique(np.r_[np.linspace(0.,ref.X,cfg['radial_intervals']+1),
-                      *[b+cfg['ramp']*np.linspace(-.5,.5,13) for b in ref.breaks]])
+                      *[b+cfg['ramp']*np.linspace(-.5,.5,cfg.get('ramp_knots',13)) for b in ref.breaks]])
  sys0=GCSystem(cfg,ref,knots)
  z=np.zeros(sys0.nz);r,st,cache,J,T,CJ,cr=sys0.values(z,True)
  linear_fit_error=float(abs(J@sys0.linear).max())
@@ -453,7 +564,8 @@ def main():
  log('GC_JACOBIAN',central_step=eps,defect=defect,effect=float(abs(J@direction).max()))
  assert defect<2.e-6
  baseline=FrameRecovery(sys0,z,cfg['recovery_angles']).integrate(-1,out)
- reports=[dict(stage=-1,zero=st,linearized_residual=linear_error,recovery=baseline)]
+ reports=[dict(stage=-1,linearized_residual=linear_error,recovery=baseline)]
+ if cfg.get('restore'):z=restore_coefficients(sys0,cfg)
  for stage,target in enumerate(cfg['amplitudes']):
   log('GC_START',stage=stage,target=target,seconds=time.monotonic()-START)
   z,stats,sha=sys0.solve(z,target,stage,out)
