@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 23013148dcbc099654ccf95bebe07a0c309abe0e
+Latest README comparison: 1562903fe5b06e3be26fde7acd3171a2faed7458
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: 23013148dcbc099654ccf95bebe07a0c309abe0e
 
 ## 最近结论
 
-[R4048](results/R4048-uniform-nonlinear-interpolation-budgets-on-five-material-arcs.md) 五条实际新图弧的首10压力径条非线性插值费用<.00009图坐标ppb；完整新场价另作联合检验。
+[R4064](results/R4064-material-basis-errors-on-five-exterior-graphs.md) 640-bit Arb 逐实际新旧界面核径向、角向与时间基，给五段材料图的值及导数舍入界。
