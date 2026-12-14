@@ -406,3 +406,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 - 2026-12-14 17:18:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 同一冻结完整q/Q的M40已降.20024 ppm且焦退至.89968；极区频2及x约1的低频占主，故极项10→14、所有径跨度≤.006精确延拓。固定原非零弦窗[.10197,.10403]，不随存档重定中心，不改源度量函数或源基。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_actual_cartesian_fourier_positions_on_regular_two_and_three_fold_closed_spheres.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
 
 - 2026-12-14 17:19:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。75.4物近险标签(85,53)逐项Gram全时上界和真1、142两姿任靶误差下界>72.93663238ppm，固定初姿靶全时143.4285224557–143.4285224558ppm，邻四格中心均>71.419ppm。49345479482。
+
+- 2026-12-14 17:20:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。启动75.4物每材料点的两姿下界或全时焦余检验，四批恢复同一453区输入。更改本题工作流。
