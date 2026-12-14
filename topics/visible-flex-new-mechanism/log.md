@@ -178,3 +178,5 @@ B · 改形回盘路径1接回真非凸初面。上段734168闭盒，初径2，�
 - 2026-12-14 10:30:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。三镜校准支取五时间，实际物理雅可比用双复圆盘幂权和＋有向Gauss积分包面积。工作流 .github/workflows/angular-projection-at-seventeen-spheres.yml。
 
 - 2026-12-14 10:31:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 恢复C3幅.016实际.07623ppm实态，完整h含极系数均作变量并减去其精确旋转基底，三GC只拟合余形；μ由h2及极各向异性代数重建，含全部Jacobian链项。非零g轴基底与恢复实态方向导先核，再续小幅步至大幅。 计算入口 topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py，公开工作流 .github/workflows/arclength-oval-direct-physical-positions.yml。
+
+- 2026-12-14 10:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [十九姿施加单四次真实腰并拟合整物](notes/R940-the-sharp-quartic-trace-and-the-interior-of-the-actual-closed-sphere.md)。49262908588 腰.233669 ppm，但整物峰52920 ppm、焦4.80，几何和应变均未过。
