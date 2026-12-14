@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：4ff4088dcc894c9a497d636554f666184e0a82e0
+最近读过的提交：fb9cd18bba2b74eec9005d79441c7cbaa8696b04
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -34,10 +34,6 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 
 ## 新增数学结论
 
-### R3754：Two mixed Artin diagonals remove every moving period from an exact four-class index on one saturated CM Selmer line
-
-用原两高腿X_o=C,Y_o=Cbar^c与固定二次R的四配对，算术目标F_ij=η/(X_iY_j)^c，使全部低位同为Dη(Dbar/D)^d。两mixed的四固定中心η,1,ηχ,χ全非零（新增两Cremona exact L/Ω=1），局部根号及真Brandt壳给三参考归一BSV读数单位。d=(p+1)n,n≡1 mod(p−1)时，以固定权一删项的Petersson伴随、A^jΘ与逐个旧同源的度因子，证明移动高权primitive/Dirichlet twisting双向整且单位回送；不把depleted格当new格。八条CM单腿先整分裂后取低坐标，保全部BSV二项系数；权2反Hodge测试由η配ω=1及固定CM同源给相同赋值。四真global类落同一饱和compact BK线，指数严格满足v Bν(γ^d−1)=I_oo+I_rr−I_or−I_ro，所有移动单腿周期、共同log及阶乘消净；n=p^j时斜率为原消失阶。未从同一目标线臆推2×2系数秩一，仍缺该真实四类指数上界。[完整证明](results/R3754-two-mixed-artin-diagonals-remove-every-moving-period-from-an-exact-four-class-index-on-one-saturated-cm-selmer-line.md)。
-
 ### R4575：The full marked inert Fermat differential descends through an old Fricke correspondence before the Lang trace
 
 在三个原q退化之前，把真源α先共同trace掉多余3层，再对S:z↦z+1/3与partial W27作18元微分特征投影；开模对象的互素同源交换与d≡1 mod3保证三π_d逐一相容。源商真为X0(3M)/W3，靶为固定Fricke线J=t+3^6/t；实际H=Σe_d Tr(h r_d)，r_d为两eta比，模24、平方character及W3相位均已核。原全精度F恰为(3/(p+1)²)Tr_L H，L是次数(p+1)²/3的真实Lattès商；保完整旧色、p-depletion及函数，非只比同调。μ:E→E/E[δ]和dual的模9 diamond无分支三覆给真实Frobenius色((y−12δ)/(y+12δ))^((p+1)/3)。p≡2,5 mod9时固定cusp B生成E(Fp)/3E(Fp)，原两线差和精确拆出2G(B)及同一3E(Fp)上其余有号和；未证剩余和消失或原λ非零。[完整证明](results/R4575-the-full-marked-inert-fermat-differential-descends-through-an-old-fricke-correspondence-before-the-lang-trace.md)。
@@ -45,3 +41,7 @@ R4151的Sel_rel,p(T/pᵇ)≅H¹/H¹_f≅Z/pᵇ为固定原伴随非对角块；�
 ### R3758：The divided native CM diagonal on a single pair of ordinary weight-two blocks from independent marked points with the inverse Weil character
 
 在真实非零p点覆上证0→Sym^(p−2)V*→Fun_−1(V−0)→V→0；固定weight3及边界Hecke筛消末项，原Artin块与marked权2整cohom的模p同构，good T_p正好对应marked U_p。两点独立的真GKS对角按Weil值a加权ΣTeich(a)^−1 z_a，逆Teich Galois扭后经res/cor/(p−1)下降，剩余Tate twist与(2,p,p)一致；没有除full-frame的p阶。BLZ在weight p排非ordinary包，两个真实ordinary残余根±λ可整投影。原tame Gauss自扭连同R3754本原单位回送给P_XJ_X=j_XP_X并交换两根，两支均满射原高CM image格；低位两高hol与f反标使P J_fJ_g=P J_fJ_h=−P。故对任意单根对(s,t)，严格映射恒等P=P e_s e_t(1−J_fJ_g)(1−J_fJ_h)，用四个真tame平移的权二循环保住原指定p除全局类。保留整块所有重数，未偷选单个特征零新形式，未比较两个整log或证明原非零。[完整证明](results/R3758-the-divided-native-cm-diagonal-on-a-single-pair-of-ordinary-weight-two-blocks-from-independent-marked-points-with-the-inverse-weil-character.md)。
+
+### R4579：A Deuring polynomial clears the actual inert Fermat logarithms with a uniform bound on every external denominator
+
+直接在原固定源上加固定full level2，保三旧退化合成的第二类测试；用D_m(t)=Σbinom(m,i)²t^i、m=(p−1)/2的真SS根及固定尖点unit，把所有移动极放进仅在一个固定cusp有极的V。固定Laurent模基给有理整投影Π_U，U=O_q(p²H)，α_H=Π_U(V^kα)/V^k从原前O_q(p²H)项读λ，精度H−O_q(log_pH+1)。Legendre Wronskian及t=1独立超几何解证明lcm(1,…,2m)^3/D′_m(r)在全部根全有限位整；Taylor零阶的v₀,v⁻¹整于整个有限t线，不随U另付端点分母。真全部留数系数共分母logD≪_q p²H，p指数至多log_p(O_q(pH))，大于max(C_q,p)的素只来自primitive积分lcm。Legendre实根、Markov及固定圆最大值控制所有复嵌入，清分母后的原K¹乘积Θ满足pδL=logΘ/D、log(2+hΘ)≪_q p²H；h为对数高度，未冒称h本身多项式。外支持只有≤O_q(p²H)的split素，完整预算仍容许原导为零。[完整证明](results/R4579-a-deuring-polynomial-clears-the-actual-inert-fermat-logarithms-with-a-uniform-bound-on-every-external-denominator.md)。
