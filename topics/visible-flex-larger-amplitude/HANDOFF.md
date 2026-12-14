@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。仅缺第 5 条，固定初面、度量与时间范围，空间、角频及时间加密须使真实全程峰持续降到 .01 ppb。
 
-Latest README comparison: 129d3246b35033e306d866d392ebcdf9fec33505
+Latest README comparison: 3b88ee9eca1806d42ef604aa1d80d20c3818e046
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -25,4 +25,4 @@ Latest README comparison: 129d3246b35033e306d866d392ebcdf9fec33505
 
 ## 最近结论
 
-[R4192](results/R4192-sharper-pullback-costs-for-the-same-material-maps.md) 同一实际映射的拉回价格费用收至.0000162/.000311 ppb，并证初面高阶导数。
+[R4124](results/R4124-physical-map-uses-the-refined-coordinates.md) 非零混合跳跃证真实物面使用新增径向、角向与时间坐标。

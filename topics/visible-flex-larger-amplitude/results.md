@@ -351,3 +351,5 @@
 - [R4036](results/R4036-signed-prices-on-the-actual-exterior-graphs.md) 五段新材料图的完整局部条带签价；33旧热点上真降，整段另见R4068。
 
 - [R4192](results/R4192-sharper-pullback-costs-for-the-same-material-maps.md) 同一实际映射的拉回价格费用收至.0000162/.000311 ppb，并证初面高阶导数。
+
+- [R4124](results/R4124-physical-map-uses-the-refined-coordinates.md) 非零混合跳跃证真实物面使用新增径向、角向与时间坐标。
