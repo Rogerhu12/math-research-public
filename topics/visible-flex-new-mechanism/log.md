@@ -178,3 +178,5 @@
 - 2026-12-14 18:24:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接位置与三项Gram](notes/R940-direct-cartesian-gram-equations-on-the-ninth-alternating-waist-sphere.md)：C2自由完整平均增极喷10→14后真弦.107已.358854 ppm，过.75 ppm续进门；实际.109仅11步为1.44175 ppm；固定实际R=1.13718039043已续到真弦.100459424、.504851 ppm，下一实际.100470067为.849793 ppm未过.75 ppm续进门；冻结.103完整q/Q已.017014 ppm（M48、531结点），残差停在1.7e−8，原弦窗不动。新C2自由R/固定R整角移网格比.05249/.05026，C3为.03370，尚非宏幅。旧四参数固定g小弦已2.135e−12，过5e−12求解门。[早前同g与自由g](notes/R940-fixed-metric-refinement-and-large-closed-sphere-continuation.md)保留原记录；真换像仍缺，整族界见C节。
 
 - 2026-12-14 18:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新联压](scripts/r940_recover_all_eleven_quartic_footprints_and_enumerate_dominant_actual_material_pressure_directions.py)。从已证74.75完整11域重建全部签证整数时控，按1200角12径12时重新核原贴近及改变后的每材料双向峰，档保高压实际角、径、方向和钟点。
+
+- 2026-12-14 18:25:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。75 ppm物的60对全域过.299122，最小管仍仅限首侧(4,19/20)，两格所有标记每个冻结一喷必>69ppm。全层恢复见49358932941。

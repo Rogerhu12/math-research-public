@@ -349,3 +349,29 @@ $$
 The same label at the start of meridian span 20 has the same center value with radius $9.49\cdot10^{-22}$.
 
 The lower bound on $r_*$ follows from the prior tube proof. The witness gives the upper bound. The position movement throughout is below $.00014$, so [anisotropic transversality](./R940-an-anisotropic-linear-flow-gives-a-larger-position-and-normal-window-on-all-142-links.md#transfer-inequality) holds at every radius up to $.30$. As in the [prior sharp-contact proof](./R940-the-three-measurement-regions-at-75-4-ppm-are-separated-from-all-sharp-reach-events.md#excluding-nonlocal-contact-with-either-endpoint-in-the-high-regions), this excludes coincident centers of opposite normals at the sharp radius. Any contact with two distinct points at smaller separation would include a circular arc of that radius on the surface, giving an extremal principal curvature at each endpoint. For coalescing endpoints use spatial $C^2$ continuity uniformly in time. Thus no sharp endpoint can be on any of the 24478 sides just bounded, including their edges.
+
+## Every limiting label on the strict 75 ppm motion costs more than 69 ppm if frozen
+
+[Full reconstruction and check](../scripts/r940_reprice_frozen_derivatives_and_refine_curvature_margins_on_every_candidate_limiting_cell.py) with [workflow](https://github.com/Rogerhu12/math-research-public/blob/2d91fda4261e9fd5b7a3528b428646a5daf57951/.github/workflows/angular-projection-at-seventeen-spheres.yml) at 2d91fda4261e9fd5b7a3528b428646a5daf57951, [run 49358932941](https://github.com/Rogerhu12/math-research-public/actions/runs/49358932941), job 151900320205. Archive 16794567047 has SHA-256 4bcd3fe03392626bd0bdb8f270800cfd17d449831dd90643c0a05ff88154008e and global-contact.json has SHA-256 f6613588f58f0cacb6e047bd0a3e62857007b0b54615d0c7cafb5b49d89d2e14.
+
+Load all layers of the strict 75 ppm position including both new components from the 60-pair correction. Recover the preceding four radius tables, and recheck both physical sides of all 60 changed pairs and of the eight other pairs not already fully verified at $.299122$. All 120 changed sides pass at $.299122$. Of all 136 sides in the new check, 128 pass $.299122$, four other sides pass $.29908$, two others pass $.299$, and two retain $.298749$. The 134 new successes use 13406 leaves. This proves that the preceding localization and interval for $r_*$ still hold.
+
+On the eight earlier pairs test the true material first derivatives at the knots
+$$
+  0,1,2,3,4,5,8,12,16,20,25,30,32,34,36,38,40,42,43,
+       45,47,50,52,55,58,61,64,68,71
+$$
+and their reflections about knot 71. Use the same strict [two-knot Bernstein inequality](./R940-the-three-measurement-regions-at-75-4-ppm-are-separated-from-all-sharp-reach-events.md#a-uniform-gap-on-every-material-point-attaining-the-sharp-radius) on each subbox, with the two rescaled coordinate directions and the sixteen oblique choices $(i,\pm4)$, $1\le i\le8$. The trial directions are fixed across the two times in each test, and may vary between subboxes. For $A,B$ the two squared speeds, the accepted integer $p$ requires **all** lower endpoints of the 77 controls of $10^6(A-B)-p(A+B)$ to be strictly positive, including the angular remainder. Use up to six binary subdivisions of the product table and up to two angular restarts. The search for these lower bounds does not need to include knot 31 where the upper witness for the radius was found.
+
+| Pair | Physical side in the radius table | Verified radius | Strict lower bound in ppm | Subboxes |
+|---|---:|---:|---:|---:|
+| $(4,19)$ | 0 | .298749 | 69 | 192 |
+| $(4,20)$ | 0 | .298749 | 69 | 256 |
+| $(11,15)$ | 0 | .29908 | 70 | 57 |
+| $(11,16)$ | 0 | .29908 | 70 | 19 |
+| $(58,46)$ | 1 | .299 | 71 | 1 |
+| $(59,46)$ | 1 | .299 | 71 | 3 |
+| $(84,53)$ | 0 | .29908 | 67 | 177 |
+| $(85,53)$ | 0 | .29908 | 69 | 54 |
+
+In particular every limiting material endpoint of sharp normal chord quotients has this obstruction at its fixed label, even allowing **any** one positive comparison tensor at that label. It applies to a new motion only if the directional derivative data used for the lower bound are retained. The proof does not exclude changes of material maps or physical positions there.
