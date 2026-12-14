@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：1ff40a6506a6d9d722bb529fb7e322e16e4e57e4
+最近读过的提交：843f0e0bed2d90dc237014254196ea8e0f346cdc
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限；固定有限族亦可。主曲线 $E_{225}:y^2=x^3+225$ 的代数与解析秩均二。89 主部为零（R1516），17、29、41 主部有限（R1568）；有限检验不代替无穷命题。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口。
 
@@ -90,6 +90,6 @@ $$
 
 ## 新增数学结论
 
-### R3626：One order-three inertia test isolates the marked first-orbit definite line by a single Hecke operator at all precisions
+### R4131：Off-apartment ordinary flags interpolate the signed rational Fermat period itself and remove the square-root ambiguity at every retained split prime
 
-首圈真实 depth-zero 模型的整数循环格模p为0→det Sym^{p−3}→L→1→0。新权p−1的所有剩余系统在一个 niveau-two 三阶惯性元上迹2，原旧F₁系统迹−1；原global block因此秩1且整数投影存在。在全部有限精度Galois像中用p^{2j}次幂除去p部分，迹精确为2、−1；额外固定格指数精度吸收非半单同余，Chebotarev给(2−T_s)/3≡e_p modpᵃ。可对任意有限研究素数组、任意精度同时用一个s；原19/37两色周期直接为同一old seed的(2−T_s)主动/被动比，分母单位。另证固定s时补空间上rank(2−T_s)≫_s p，故该全空间投影不能固定s用于无穷p；未证明原首位非零无穷性。[完整证明](results/R3626-one-order-three-inertia-element-isolates-the-marked-first-orbit-definite-line-by-a-single-hecke-operator-at-all-precisions.md)。
+在保留的普通分裂p，以固定深3局部type上的解析普通特征向量和p−1条离开CM apartment的旗标，直接插值原带符号有理周期t_q(m)。旗标使xy测试在整张分布坐标盘上为单位；主动旧q因子精确为q^{−m}，两行共同的局部边标量(α′−1)²/α′先取消再取比。有限斜率控制含权二，芽清极并去共同s因子给非零特化，故同一全球符号的T_q,p(s)在所有6(p−1)|m处等于原t_q(m)。平方比较使ord₀T=r_q,p/2，因而同一有理序列的t(aj!)/t(j!)→a^{r/2}，一阶有限差商→r/2；没有逐p任选±号，亦未声称惯性p的符号插值或无穷阶数上界。[完整证明](results/R4131-off-apartment-ordinary-flags-interpolate-the-signed-rational-fermat-period-itself-and-remove-the-square-root-ambiguity-at-every-retained-split-prime.md)。
