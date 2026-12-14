@@ -41,3 +41,4 @@
 - 2026-12-14 20:58:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 在原40区及整族74.75两真输入，核最后三次段以真实时间差除过位置与中姿之差的两阶空间喷流。 /.github/workflows/angular-projection-at-seventeen-spheres.yml 在原生环境复算。
 
 2026-12-14 20:58 UTC：独立R=.20输入支47步由.796575降.0670022，最大物理位移.083579、腰两标弦保持，峰移v=.98；到所需R=.29866焦约1.49321，明确不合格。源与16807897346归档哈希写入宏幅首姿笔记，继续实际恢复曲率输入。
+- 2026-12-14 20:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [实算](scripts/r940_refine_the_coupled_real_motion_at_internal_quarter_clocks_while_keeping_the_exact_target.py)。复原72姿精确到达H真物。每条四次链按四分钟重验过价与近焦，开真实插值新钟并加密验算。首轮第44.5钟出峰且焦越门，故不采用仅端价。
