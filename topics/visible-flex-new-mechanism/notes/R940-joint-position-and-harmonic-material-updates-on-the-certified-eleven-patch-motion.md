@@ -1,0 +1,22 @@
+# Actual position and material updates on the complete sphere
+
+**Numerical evidence.** The source of the harmonic experiment is the [eleven-patch quartic motion](../results/R940-disjoint-actual-quartic-controls-and-one-spectral-comparison-over-the-entire-motion.md#the-motion-with-eleven-disjoint-changes). Its rigorous complete-space and complete-time price is below 74.75 ppm. The control table is the one at commit `a5cbc22747d7f91977734ce76aff3e0ea4a4dea2`. Two mirror half-caps and the material waist marks are preserved.
+
+## Harmonic angle and integrated conjugate
+
+Put $s=-\log(1-v)$. In the material coordinates $(s,\theta)$ put $A=\sqrt{\det H}\,H^{-1}$ for the actual first form $H$. On the truncated quarter cylinder solve $\operatorname{div}(A\nabla\Theta)=0$, with angle zero and $\pi/2$ on the meridian sides and natural boundary condition on the two transverse ends. Integrate $G_s=A_{21}\Theta_s+A_{22}\Theta_\theta$ from the waist. The exact smooth conjugate also satisfies $G_\theta=-A_{11}\Theta_s-A_{12}\Theta_\theta$. Newton linearization of the difference of the maps $(G,\Theta)$ from the actual middle gives the two components of a material displacement. The implementation cuts it off toward the pole and interpolates its components with tensor cubic splines, preserving the waist marks. The source evaluates the physical tangent vectors at the shifted material arguments by Hermite interpolation from the six actual jets.
+
+The [recovery script](../scripts/r940_harmonic_angles_and_their_conjugate_radial_coordinates_on_the_complete_certified_motion.py) at `aec8c4051073af193c545b8a4beed23087d12c29`, run 49362452553, tests 143 half-knots and both angle-exchanged copies. The columns give numerical upper and lower estimates of the optimal common-tensor price on each sampled set in ppm.
+
+| Grid of angular intervals and samples per radial span | Original labels | 3% of computed displacement | Entire computed displacement |
+|---|---|---|---|
+| $96\times2$ | 74.4887–74.4908 | 81.0687–81.0696 | 389.2343–389.2355 |
+| $144\times3$ | 74.5664–74.5694 | 82.5285–82.5304 | 505.9247–505.9264 |
+
+On the finer grid the original signed trace half-range was 73.2583 ppm. At fraction .03 it reached 78.4209 ppm even while the largest traceless deviation from the middle fell from 107.6841 to 104.5292 ppm. The real amplitudes were small: maximum radial displacement $2.188\,10^{-5}$, angular displacement $2.929\,10^{-5}$, and the upper estimate of the material displacement Jacobian row norm was .002973. The largest difference between the interpolated tangents and their first Taylor approximants was $4.23\,10^{-7}$ on this grid. This comparison gives a sensitivity diagnostic; it does not enclose interpolation error. The worsening at higher resolution motivates obtaining the radial coordinate from a second elliptic problem. No bound for the optimal common metric over all material diffeomorphisms follows.
+
+## Physical coordinate multipliers
+
+For the earlier forty-span motion, three independent real coordinate multipliers were fitted at 285 quarter-link clocks against all material directions and a free tensor. Their increments were then interpolated affinely on each quarter, at the level of actual Cartesian positions. Run 49360285594, script [at the quarter clocks](../scripts/r940_fit_three_coordinate_amplitudes_at_every_quarter_of_the_actual_complete_motion.py) at `8aae37ef0831ef16f52bbd4d24eb396896a2c2fb`, compares the unchanged and changed positions on the same $170\times4$ spatial grid. At quarter clocks the price fell from 76.9301–76.9323 to 76.7234–76.7236 ppm. The full degree-six time comparison instead rose from 77.6057–77.6066 to 77.7125–77.7129 ppm. The peak focal ratio on 853 sampled times was .9996443 at radius .29866, and the largest sampled physical displacement was $2.847\,10^{-7}$. Thus the missed times matter even at this small step. The original forty-span data and current eleven-patch quartic data are separate physical motions.
+
+On the eleven-patch input run 49361135311 stopped at an unresolved four-variable contact LP during line search. The [interior-time position fit](../scripts/r940_fit_three_coordinate_amplitudes_using_interior_times_and_every_quarter_of_the_actual_complete_motion.py) at `756bf6321e3dcc8be4dad7e18248bc3b68c6153e` retains the actual 285 physical correction knots, includes intermediate eighth clocks in the fit, and can retry a degenerate four-variable LP with an interior-point solver. The final metric test on this input uses time degree eight.

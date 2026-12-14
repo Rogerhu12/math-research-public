@@ -22,7 +22,7 @@
 
 ## B global　固定度量与闭补
 
-[四个完整输入与缺口](GAPS.md)。40-span原物的[实际中姿靶](results/R940-the-full-physical-motion-has-separated-opposite-spectral-peaks-against-its-actual-middle-metric.md#a-full-two-sided-enclosure-at-the-same-fixed-metric)全钟全材<120 ppm；固定原标且世界导数限70 ppm的[四足下界](results/R940-four-physical-feet-force-a-large-spatial-variation-of-the-world-derivative-on-the-whole-motion.md)为65.06668 ppm。[全盘真材料重标与独立位置网](notes/R940-whole-disk-prices-on-the-actual-spindle-and-on-its-squared-radius.md#whole-cap-radial-registration-by-meridian-length)。
+[四个完整输入与缺口](GAPS.md)。40-span原物的[实际中姿靶](results/R940-the-full-physical-motion-has-separated-opposite-spectral-peaks-against-its-actual-middle-metric.md#a-full-two-sided-enclosure-at-the-same-fixed-metric)全钟全材<120 ppm；固定原标且世界导数限70 ppm的[四足下界](results/R940-four-physical-feet-force-a-large-spatial-variation-of-the-world-derivative-on-the-whole-motion.md)为65.06668 ppm。[整帽材料图与全钟位置试验](notes/R940-joint-position-and-harmonic-material-updates-on-the-certified-eleven-patch-motion.md)保留实际全时与离散时钟的差别。
 
 ## C　全四次运动与五姿接续
 
