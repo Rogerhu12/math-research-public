@@ -1,0 +1,32 @@
+name: Solve the whole initial metric derivative with the actual hard spindle and inclined caps
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_solve_the_full_linearized_material_metric_on_the_actual_two_plane_initial_cap.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  shapes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        centers: [180, 460]
+    env:
+      CENTERS: ${{ matrix.centers }}
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 'topics/visible-flex-new-mechanism/scripts'
+      - run: python -m pip -q install numpy scipy contourpy
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_solve_the_full_linearized_material_metric_on_the_actual_two_plane_initial_cap.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linearized-inclined-full-cap-${{ matrix.centers }}
+          path: |
+            initial-first-derivative.npz
+            linearized-actual-full-disk.json
