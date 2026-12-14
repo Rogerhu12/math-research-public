@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3872（A nontrivial relative Poincaré boundary arbitrarily close to the analytic origin with the entire native unit wedge on a positive-density branch）**。真实 Poincaré 全水平迹把四角差化为中心附近一项与精确 Weil 交换因子，所选正密度分支保留原两点的单位楔积；仍须与原二阶读数整比较。[完整证明](results/R3872-a-nontrivial-relative-poincare-boundary-arbitrarily-close-to-the-analytic-origin-with-the-entire-native-unit-wedge-on-a-positive-density-branch.md)。
+
 - **R3466（The whole original second symbol on square-root-sized cusps and a short-relation integral matrix with its exact two nontrivial Smith factors）**。完整原二阶符号由平方根大小尖点与短乘法关系表示，得到行列式为 n² 且末二个 Smith 因子精确为 gcd(n,2H_q) 和其商的整矩阵。[完整证明](results/R3466-the-whole-original-second-symbol-on-square-root-sized-cusps-and-a-short-relation-integral-matrix-with-its-exact-two-nontrivial-smith-factors.md)。
 
 - **R3907（A radius-one sum of short genuine Frobenius traces with the exact polynomial denominator exponent of the original central orders）**。短真实 Frobenius 迹之和给半径一的普通级数，其共同分母的多项式增长指数准确等于全部成功普通中央阶的缺额和。[完整证明](results/R3907-a-radius-one-sum-of-short-genuine-frobenius-traces-with-the-exact-polynomial-denominator-exponent-of-the-original-central-orders.md)。
