@@ -127,3 +127,23 @@ The metric parameters are [0.004666470283453007,0.0016785241082388853,0.00079534
 This is a free-metric static search, not fixed-g convergence and not a macroscopic continuous flex. A planar inner marker is one possible route to true image change, not an extra requirement imposed by the topic. The general finite-amplitude positive-waist transfer currently uses an unequal positive polar tensor; a higher polar jet could replace that observation only after its actual inverse and image-change argument have been supplied.
 
 State SHA-256 e9274af124b9ffee41c205762b404b8773a73838d0ac7a067a07cf755af397b7; actual positions ede03839355d1cab8feb12bef2667aab7f08a30ad14b2dcccf4061d65d52fc84; report 4f8927997f18c78750cfbe4f2330d099521aa403a37b40fd567f01cc1c22f702; archive 16744560050 SHA-256 aab783ade7ee0bf0ec4676ba747fb5b122b86f93b6b18baffdb06cb547c879df. Time 2469.28 seconds, memory 8296 MiB.
+
+## 三角模动态完整度量连续推进 .017 至 .021，.022 待续
+
+[源码](https://github.com/Rogerhu12/math-research-public/blob/ca628ff190ff8f1ed94256ede55bf85150ded187/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/ca628ff190ff8f1ed94256ede55bf85150ded187/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49274369080；archive 16747049257 SHA-256 5973d3503f2c5f338853eedc85f56623476cb99a81e6f1e04d0bd621fd1a5f52。保留 24 个谐波（物理最高频72）、全部三个形分量、三个内部 g 参数与 h2；对此前独立残差峰增添 [.94,.98] 和 [1.35,1.38] 径向中点。恢复态全 Jacobian 差 1.029328818e-8。
+
+| 幅度 | 接受步 | 工作 GC 峰 | 实际完整 Gram（ppm） | 真对跖弦量 | 必要焦比 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 0.017 | 28 | 0.000001164774266429144 | 0.03057140739413823 | 0.03747383832189666 | 0.6412009817423407 |
+| 0.018 | 28 | 0.000004035052784053562 | 0.09924456636500574 | 0.039527359561813746 | 0.6429620864623998 |
+| 0.019 | 28 | 8.564131958212128e-7 | 0.04967648703502192 | 0.041575699946481914 | 0.6455824144932634 |
+| 0.02 | 28 | 4.3360714663330107e-7 | 0.07097779201162331 | 0.043604415059462776 | 0.6481120661107206 |
+| 0.021 | 28 | 0.0000023331919801220842 | 0.2020092162997543 | 0.045688404143595096 | 0.6509713966695719 |
+| 0.022 | 3 | 0.00032415407972910006 | 66.54839009212488 | 0.047554201776950134 | 0.6546567054028548 |
+
+前五幅均为实际位置逐点测得小于 1 ppm；全时族并未由这些离散幅度建立。末幅 .022 仅接受三步便到分块时间点，真实 Gram **66.54839009212488 ppm**，不能列为成功态或衰减极限；原样保存继续。其独立 GC 峰 .00032432329985131224。
+
+已过的 .021 态：半径 1.0389786904627691、主率 3.1327466224529794、腰校正二喷 .000010483799147257417，g 参数 [.015145599193336249,-.014139405666214735,-.0038568664778514616]，h2=.0003991685931635846。状态 `8350b28e9be29839ed65af4cf02b0bb0c9aeca7491f269d356b934d9c81b05ba`，位置 `4433acf498ea448ad552147789eb7d77636ad5f0ab4df9302016032e0d782b1c`。
+.022 待续态 `af81d58957fe1ec6adeb93982a86dd063cc08d92e359a4a61ae18b405861a04a`，位置 `8509f992b30c326196696a59ba37e65675e945eed9a074607232a1f6da11a445`；报告 `c782f14f9dc5fe80339aceafb8786e3ef2de43de4fc66aa7d374692e36c768c5`。2416.42 秒、8554 MiB。
+
+这些仍是自由选择 g 的静态输入。纯 C3 没有原半转对称；非零三喷也不能替代旧转移中不等极主率的所有用途。GAPS 中列出的新返回对称、极点矩阵/应力列及光程三个门均保持未解。
