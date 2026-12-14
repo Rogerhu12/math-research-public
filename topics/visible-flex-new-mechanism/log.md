@@ -71,3 +71,5 @@ B independently checked the four half cells completing the 75.75 ppm full-path c
 
 - 2026-12-14 14:24:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。两心高度平方式补入实际计算用的独立物理图、有限坐标加法和末面积修正。精确等距在单根支由标量行列式和无未知斜率的检验判定。
 - 2026-12-14 14:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 49307683448 报错，补回[局部投影界正部运算](scripts/r940_a_three_variable_newton_elimination_inside_each_material_matrix_projection_on_the_quartic_sphere.py)，沿同输入和原步长重跑三维消元。
+
+- 2026-12-14 14:25:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 D。97和110两区逐结余压已过75.5。继续36、65、73、60、66五区，原两场零扩至八场，端点及全部支撑独检。
