@@ -1,8 +1,8 @@
-name: Read both signed polar curvatures and the true tip Gram of the two three-pose spheres
+name: Enclose the actual Cartesian axis corrections and their true saddle curvatures
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r940_the_real_two_jet_at_the_common_pole_of_the_three_optimized_positions.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_recover_the_exact_two_jet_of_the_three_saddle_tips_in_the_fixed_macro_pair.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -63,7 +63,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_the_real_two_jet_at_the_common_pole_of_the_three_optimized_positions.py
+            /topics/visible-flex-new-mechanism/scripts/r940_recover_the_exact_two_jet_of_the_three_saddle_tips_in_the_fixed_macro_pair.py
             /topics/visible-flex-new-mechanism/scripts/r940_a_two_pose_obstruction_outside_eleven_regions_and_a_true_local_quartic_position_change.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
@@ -236,23 +236,23 @@ jobs:
           sparse-checkout: |
             /topics/visible-flex-new-mechanism/scripts/r940_free_common_metric_envelope_over_142_real_links_and_symmetric_mirrors.py
             /topics/visible-flex-new-mechanism/scripts/r940_matching_chords_as_coupled_physical_displacement_rows_for_every_real_link.py
-      - name: Restore one fixed symmetric comparison before adding the other clocks
+      - name: Restore the frozen three-pose frame
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           for delay in 0 10 30 90; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16823841878/zip" > seed.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16827050719/zip" > seed.zip; then break; fi
           done
-          echo 'ed7ab2cc41570409212ee3dfad8bf5d976cc321285e11569563beca395953de4  seed.zip' | sha256sum -c -
-          unzip -p seed.zip 'exchange-and-middle.npz' > tri-seed.npz
-          echo '6f84f0d62cc725d6254dd5b1c88103fef9977db182ca11127ee5bd79f442f002  tri-seed.npz' | sha256sum -c -
-      - name: Enclose the actual metric and curvatures on both entire tip squares
+          echo '527400cc9fcbbe8fa2405269a7ed2f24378bae66509849a4d48e0ef51f73c2b5  seed.zip' | sha256sum -c -
+          unzip -p seed.zip 'fixed-axis-position.npz' > fixed-axis-position.npz
+          echo 'e7e890cadfa3be4f3a0896b7b1148914bb844e1668d7bcd98c6bfb556b99a01c  fixed-axis-position.npz' | sha256sum -c -
+      - name: Read both true endpoint jets and bound the entire corrected tip squares
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           export PYTHONPATH=$PWD/projection/topics/visible-flex-new-mechanism/scripts:$PWD/topics/visible-flex-new-mechanism/scripts
-          program=active/topics/visible-flex-new-mechanism/scripts/r940_the_real_two_jet_at_the_common_pole_of_the_three_optimized_positions.py
+          program=active/topics/visible-flex-new-mechanism/scripts/r940_recover_the_exact_two_jet_of_the_three_saddle_tips_in_the_fixed_macro_pair.py
           parameters=topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json
           python "$program" "support/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" "support/$parameters" "affine/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" belt-quartic.npz
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
