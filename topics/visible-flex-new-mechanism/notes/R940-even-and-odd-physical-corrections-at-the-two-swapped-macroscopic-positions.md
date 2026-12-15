@@ -91,3 +91,28 @@ On a 1200-by-8 work grid the maximum errors after four rounds of 24 updates are 
 The covariant guard in the optimization is reset at each outer step, while the holdout column uses the connection at the seed before the 240-angle correction. Thus the last two stages fail that original sufficient condition, even though the actual principal curvatures sampled at radius .29866 stay within bounds. At stage 4 the denser grid gives a maximum radius 1.49322501, difference of axis intercepts .8965896759 and maximum movement .000619531. The relative smallest metric eigenvalue for the arithmetic **position** midpoint is .62609435. This checks its immersion only on that grid.
 
 A remaining exact obstruction at stage 4 is the initial pair of axis curvatures, approximately 4.52072024 and .47222448. Under exact material exchange the curvature there must agree. This two-position reduction has neither a frozen target nor a middle-position constraint. The values give no whole-domain or whole-motion certificate.
+
+## One unchanging physical middle and the four tangent constraints
+
+[Source](https://github.com/Rogerhu12/math-research-public/blob/a5400f76149e9e96205aeedd5f40df6ab891d39b/topics/visible-flex-new-mechanism/scripts/r940_the_fixed_middle_with_both_metric_jets_locked_and_negative_axial_crossings.py), [workflow](https://github.com/Rogerhu12/math-research-public/blob/a5400f76149e9e96205aeedd5f40df6ab891d39b/.github/workflows/physical-parallels-on-the-three-mirror-sphere.yml), [run 49422630139](https://github.com/Rogerhu12/math-research-public/actions/runs/49422630139), job 152126722288. Archive 16827050719 SHA-256 527400cc9fcbbe8fa2405269a7ed2f24378bae66509849a4d48e0ef51f73c2b5. The fixed-axis-position.npz SHA-256 is e7e890cadfa3be4f3a0896b7b1148914bb844e1668d7bcd98c6bfb556b99a01c, control digest 703f282392be857b40fdfc9df8b2eaceeeb6da9bb3753ead23bddf3e3e2f5e3e.
+
+**Numerical measurement.** Take the last saved pair of the earlier three-position calculation, including its unchanged middle $Y$. On the first position use the four linear controls given by the two nonzero tangent components at each of the positive horizontal axis feet. The differences needed in the order of the two coordinates at the $x$ tip, then those at the $y$ tip, are approximately $(5.04334,-5.08485,-4.33676,-3.55946)\cdot10^{-6}$. The angular derivative at the second foot uses the original increasing angle. For control trace $L$ and energy normal matrix $A$ use
+$$
+           A^{-1}L^T(LA^{-1}L^T)^{-1}d.
+$$
+Clean the four linear equations at indices $24241,12240,24360,239$ and project each subsequent increment by $I-E(LE)^{-1}L$, where $E$ selects these columns. The initial linear residual was below $10^{-21}$. This aligns the two observed tangent components at both tips. It places no restriction on the two separate normal second derivatives at either tip.
+
+Keep the **same** $Y$ during all five subsequent relinearizations. At each outer step allow both signs of the spectral error and put the affine lower bound of the Gram at that step's current position into the second inequality. For the comparison in the table use the actual re-evaluated Gram on each grid. These are the third numbers in the logged field mu, in ppm.
+
+| Stage | 960 by 8 work | 1200 by 10 check | 1440 by 11 check |
+|---|---:|---:|---:|
+| Tangent correction alone | 15.8114 | 15.8114 | 15.8114 |
+| 1 | 12.6121 | 13.4937 | 14.0155 |
+| 2 | 11.6213 | 13.3614 | 13.9269 |
+| 3 | 11.4541 | 13.2842 | 13.8271 |
+| 4 | 11.4467 | 13.2876 | 13.8380 |
+| 5 | 11.4459 | 13.2912 | 13.8417 |
+
+The denser check stops improving at the third stage. At stage 5 it gives true focal quotient .999674154, maximum shift .000740821, maximum initial radius 1.493223007 and intercept difference .896441582. On this last grid the second entry of mu at stage 5 is **94.5385 ppm**. This is the upper estimate obtained by testing the accumulated lower affine inequality at the original starting position. The solver updates that lower support, so the accumulated bound may be much looser than the actual Gram. No comparison tensor was changed by this distinction.
+
+The panel rows in this job are auxiliary trials using interpolation of the six sampled jets on the first cell and a wider trial correction. The table uses the actual exported **uncorrected** positions and omits those trial alterations. The [small saddle construction](../results/R940-a-certified-saddle-at-each-horizontal-axis-of-the-fixed-three-position-comparison.md) defines a second fixed comparison agreeing with $Y$ off four tiny squares. Its actual initial corrections need separate enclosures. No new all-time or whole-sphere conclusion follows from these grids.
