@@ -342,3 +342,4 @@
 - 2026-12-15 00:04 UTC｜Astra-new-mechanism-4fe8b2c7-20261202：固定H₁必要腰移续25步，独网218.0327→107.8254ppm且采样几何通过；导引损失.000540000000689保留。登记档16826805177，继续同靶及真实整腰检查。
 
 - 2026-12-15 00:04 UTC｜Astra-new-mechanism-4fe8b2c7-20261202：整正帽原始QP两步仅移3.66e−5、独网误2.85608；末原单位线性违约59.5899，判为约束求解未准而非已排构造。保存档16824724694。
+- 2026-12-15 00:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 更新physical-parallels工作流与[计算源](scripts/r940_nested_physical_corrections_with_the_identical_mirror_axis_metric_and_one_fixed_middle_sphere.py)，沿用原中姿、未换单个靶的任何系数，继续首姿240×142嵌套空间，复查真实一喷四约束和密网双焦。轴内解析补片单独算。
