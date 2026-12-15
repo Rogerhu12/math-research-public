@@ -345,3 +345,5 @@
 - 2026-12-15 00:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 更新physical-parallels工作流与[计算源](scripts/r940_nested_physical_corrections_with_the_identical_mirror_axis_metric_and_one_fixed_middle_sphere.py)，沿用原中姿、未换单个靶的任何系数，继续首姿240×142嵌套空间，复查真实一喷四约束和密网双焦。轴内解析补片单独算。
 - 2026-12-15 00:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [新实算](notes/R940-even-and-odd-physical-corrections-at-the-two-swapped-macroscopic-positions.md#one-unchanging-physical-middle-and-the-four-tangent-constraints)。中姿系数全冻，四个轴脚切向分量投影后，实首姿工作网15.8114→11.4459 ppm，复网最低13.8271，末13.8417。原点累计下支撑价94.5385。未计另层轴二喷修补，未获整域或中时证。
 - 2026-12-15 00:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 更新physical-parallels工作流与[计算源](scripts/r940_the_first_locked_axis_position_against_the_fixed_symmetric_metric_on_every_material_cell.py)，整帽逐格硬查两个端点相对真实中姿的谱、双符号主率、轴点及初径，单独记录所有未决格。本批用冻结切向四约束后的真实位置全域，轴小补片另验。
+
+- 2026-12-15 00:06:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 D D75 固定初姿类把标位阈值换入开区间，单独约束最小速度，三门流与正交测试的空间修正使上伸长、管同地且面积严格大于一。未排最小速度亦贴边。 results/R940-a-reach-contact-at-top-stretch-with-area-strictly-above-one.md。
