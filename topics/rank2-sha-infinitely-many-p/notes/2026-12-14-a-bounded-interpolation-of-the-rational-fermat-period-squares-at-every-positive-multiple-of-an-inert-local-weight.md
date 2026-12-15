@@ -36,7 +36,7 @@ For clarity, on an even CM orbit the Fourier sum for either row is the same orbi
        = L^{[N]}(D^{2s+1}\nu,s+1)/L^{[N]}(D^{2s+1},s+1),
                  \qquad s=tm.                                          \tag{4}
 \]
-Indeed the \(s\)th horizontal coefficients are common multiples of these high values, by (2) of the [factorial-weight calculation](2026-12-14-the-factorial-weight-fermat-ratio-at-inert-primes-and-its-first-coefficient-as-a-trace-over-the-actual-cm-isogeny-neighbors.md); (8) of the disc identity performs the convolution. The common multiples cancel at each fixed weight. Nonvanishing at the positive weights follows from the fixed-conductor result used for \(r_q(s)\).
+Indeed the \(s\)th horizontal coefficients are common multiples of these high values, by (2) of the [factorial-weight calculation](2026-12-14-the-factorial-weight-fermat-ratio-at-inert-primes-and-its-first-coefficient-as-a-trace-over-the-actual-cm-isogeny-neighbors.md); (8) of the disc identity performs the convolution. At the study prime, \(D((\ell))=-\ell\) and \(\nu((\ell))=1\). Since \(N((\ell))=\ell^2\), deleting its local Euler factor at the displayed high central value multiplies each row by exactly \(1+1/\ell\), at every weight. These factors cancel in (4). The common horizontal multiples cancel at each fixed weight. Nonvanishing at the positive weights follows from the fixed-conductor result used for \(r_q(s)\).
 
 To restore the old factors, at each unramified \(\lambda\) over \(19,37\) the primitive-to-deleted Euler polynomial at the displayed Hecke value is
 \[
