@@ -334,3 +334,4 @@
 - 2026-12-14 23:57:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 小速度方向变形在面积下触和速度下触无一阶损失，光滑正底至少一上速触点有曲率余量。 results/R940-diffusion-in-the-smaller-singular-direction-separates-the-lower-and-upper-contacts.md。
 - 2026-12-14 23:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 C [冻结三姿中姿的四个真轴脚严格鞍化](results/R940-a-certified-saddle-at-each-horizontal-axis-of-the-fixed-three-position-comparison.md)。真中姿四轴脚从K约.3453改到−.04，保位置和切向一喷，位移<5.3e−22，整个补片双主率半径>.29866。第二率方案也从中姿出发，属局部对照，非初姿或整球证。
 - 2026-12-15 00:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 更新physical-parallels工作流与[计算源](scripts/r940_the_two_original_positions_against_their_physical_middle_on_every_material_cell.py)，整帽逐格硬查两个端点相对真实中姿的谱、双符号主率、轴点及初径，单独记录所有未决格。本批为三姿原档，未叠负轴补丁。
+- 2026-12-15 00:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 C 更新physical-parallels工作流与[计算源](scripts/r940_the_real_two_jet_at_the_common_pole_of_the_three_optimized_positions.py)，从末径格Cartesian极二喷真读取初姿和冻结中姿的两主率、归一切向比，不从接近极点的姿态差商代替。
