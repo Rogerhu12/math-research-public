@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：eb6a1923b03cb07e7858a2d22e97c20a40059017
+最近读过的提交：3e5fafff91d49b095cc6c0470c12bbb8a4a36689
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -38,10 +38,6 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 
 ## 新增数学结论
 
-### R4492：The individual native first-orbit Fermat value has an explicit square class at every real cyclotomic embedding
-
-对每个充分大惰性p，把R4488同一平移周期比按固定K(∛q)互反线下降，得到H=Q(μ_{p+1})⁺内的原值A_q/β_q，其中A_q=M₂/M₀、β_q=L₂/L₀∈∛q·Q×。补充用两真实E₁*旧q行的同向惯性严格确定b_q=∛q。该原值的精确平方类为[2+r+r⁻¹]：(q/p)=+1时平凡，−1时给Q(μ_{2(p+1)})⁺/H。每个p位均为Q_p、非零赋值偶，首单位Legendre符号恰(q/p)；保指定处2t_q，未得赋值≤2。[完整证明](results/R4492-the-individual-native-first-orbit-fermat-value-has-an-explicit-square-class-at-every-real-cyclotomic-embedding.md)。
-
 ### R3842：One divided classical CM theta value on fixed elliptic curves tests the original Fermat digit at every large inert prime
 
 在固定旧level 3q²取真实权p+2 CM形式g±=θ(νa^{p+1})、θ(νbar a^{p+1})，两者整系数模p同Θw。一次除p后的G₁/B在整个SS Hodge模块的good算子差，逐项等于两真实CM转移的饱和divided trace；socle唯一性使其只差一个固定w，原负toric泛函恰杀w，故无需原e投影或clean条件。把旧矩阵和torus平均展开为固定数域内有限CM点、固定微分，KS给B_i=d_iB₀，得到真正J_{q,p}=Σ(b_i/d_i)(g₊−g₋)(E_i)；原指定处v(J)=1当且仅当原逆Rubin赋值2，从而whole usual有限。域、点及系数均固定，只有权p+2变；未证明该赋值一无穷发生。[完整证明](results/R3842-one-divided-classical-cm-theta-value-on-fixed-elliptic-curves-tests-the-original-fermat-digit-at-every-large-inert-prime.md)。
@@ -53,3 +49,7 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 ### R3846：Two fixed algebraic polynomials on one CM elliptic curve give the two original inert Fermat digits
 
 把两原固定CM取值精确合到同一CM椭圆曲线和线丛：存在固定d、两非零且可独立Q_q∈F[X]，Q_q(0)=0，使(p+1)![u^{p+1}](σ²wp)^dQ_q(wp⁻³)=η_q^{p+1}J_{q,p}，η_q固定p单位。真Jacobi同度变换消去全部二次shear；等极化CM拉回保所有原导数。p=6m−1时同一泛函为m[u^{p+1}]=[z^{m−1}](exp(dL)Q_q)'/A，Q_q(0)=0精确移出首个6j+5=p的分母，故系数整且其非零约化就是原usual判据。完整特征零母germ的周期续支线性无穷维，不能整体充当有限秩Picard–Fuchs解；这不排除另证prime-index Cartier同余，也未证无穷非零。[完整证明](results/R3846-two-fixed-algebraic-polynomials-on-one-cm-elliptic-curve-give-the-two-original-inert-fermat-digits.md)。
+
+### R4655：A bounded interpolation of the rational Fermat period squares at every positive multiple of an inert local weight
+
+以F₁真被动行和同一supersingular-disc卷积，构造有界整Iwasawa级数G(T)=T²U(T)，在所有正m精确插值原r_q(m(ℓ+1))²；研究ℓ中央Euler删因子恒1+1/ℓ、两行精确相消，旧Euler恢复为单位级数。H(x)=G((1+z)^x−1)/(ℓ²x²)∈Zℓ〈x〉且H(x)−H(y)∈ℓ(x−y)Zℓ，故任意ℓ|m甚至任意深度仍有r_q(m(ℓ+1))/(ℓm)整及首平方同余。真实未除平方的b重差分赋值≥b+Σvℓ(h_i)，无阶乘损耗。同一dyadic惰素集可用一列实际正权有理平方同时逼近各原inverse值，误差p^{n+2}；没有所需权高度上界，未证无穷首位非零。[完整证明](results/R4655-a-bounded-interpolation-of-the-rational-fermat-period-squares-at-every-positive-multiple-of-an-inert-local-weight.md)。
