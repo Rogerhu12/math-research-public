@@ -1,5 +1,6 @@
 """Transfer the same eight real spatial fields to a disjoint full-time validation grid."""
 from pathlib import Path
+import argparse
 import json
 import numpy as np
 from r940_continue_a_whole_material_sphere_from_its_physical_middle_and_its_exchanged_ends_in_world_cardinal_fields import rows
@@ -7,9 +8,13 @@ from r940_update_the_real_calibrated_time_slices_with_all_tangent_directions_and
 
 
 def main():
+    parser=argparse.ArgumentParser()
+    parser.add_argument("--controls",default="physical-common-amplitudes.npz")
+    parser.add_argument("--output",default="independent-real-link-prices.json")
+    args=parser.parse_args()
     old=np.load("actual-calibrated-time-slices.npz",allow_pickle=False)
     M0=old["registered"][-1].reshape(6,3,-1)
-    co=np.load("physical-common-amplitudes.npz",allow_pickle=False)
+    co=np.load(args.controls,allow_pickle=False)
     h=float(co["step"]);n=int(np.ceil(abs(M0[0]).max()/h))+4
     active=[np.unique(rows(M0,c,h,n)[0].indices) for c in range(3)]
     sep=np.r_[0,np.cumsum([len(z) for z in active])]
@@ -39,7 +44,7 @@ def main():
         print("INDEPENDENT_FULL_LINK_PEAK",name,result[i]["t"],result[i][name],flush=True)
     print("INDEPENDENT_GEOMETRY",max(z["real"]["focus"] for z in result),
           min(z["real"]["flow_margin"] for z in result),flush=True)
-    Path("independent-real-link-prices.json").write_text(json.dumps(result,indent=2))
+    Path(args.output).write_text(json.dumps(result,indent=2))
 
 if __name__=="__main__":
     main()

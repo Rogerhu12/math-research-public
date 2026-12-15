@@ -46,16 +46,22 @@ jobs:
           gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16826536037/zip" > controls.zip
           echo 'c974589eca966c29df7b63b49edf3087804e796e5714cbadbff3c6a0019f12f6  controls.zip' | sha256sum -c -
           unzip controls.zip physical-common-amplitudes.npz
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16826162325/zip" > smooth.zip
+          echo '228b6f04b25f6d1335c5807863edf69ab64fb9810e3e49441af7bf3fcc696617  smooth.zip' | sha256sum -c -
+          unzip smooth.zip smooth-common-controls.npz
           gh api "/repos/$GITHUB_REPOSITORY/actions/runs/49422279319/artifacts" > validation.json
           id=$(jq -er '.artifacts[] | select(.name=="real-link-validation-0" and .expired==false) | .id' validation.json)
           digest=$(jq -er --argjson id "$id" '.artifacts[] | select(.id==$id) | .digest | sub("^sha256:";"")' validation.json)
           gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > validation.zip
           echo "$digest  validation.zip" | sha256sum -c -
           unzip validation.zip 'real-link-slices-*.npz'
-      - run: python -u topics/visible-flex-new-mechanism/scripts/r940_check_the_eight_calibrated_surface_steps_at_every_actual_link_on_new_material_coordinates.py
+      - run: |
+          python -u topics/visible-flex-new-mechanism/scripts/r940_check_the_eight_calibrated_surface_steps_at_every_actual_link_on_new_material_coordinates.py
+          python -u topics/visible-flex-new-mechanism/scripts/r940_check_the_eight_calibrated_surface_steps_at_every_actual_link_on_new_material_coordinates.py --controls smooth-common-controls.npz --output smooth-physical-link-prices.json
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: independent-full-link-prices
           path: |
             independent-real-link-prices.json
+            smooth-physical-link-prices.json
           if-no-files-found: error
