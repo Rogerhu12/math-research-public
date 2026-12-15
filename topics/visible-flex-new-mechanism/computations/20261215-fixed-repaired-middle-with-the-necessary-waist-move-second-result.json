@@ -1,0 +1,1665 @@
+{
+  "source_commit": "8a083e95ba4d26a2bbdbbc951439e822ebeeec8f",
+  "run_id": 49417176913,
+  "artifact": {
+    "id": 16826805177,
+    "name": "repaired-middle-guided",
+    "size_in_bytes": 133872,
+    "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16826805177",
+    "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16826805177/zip",
+    "expired": false,
+    "created_at": "2026-12-14T23:57:34Z",
+    "expires_at": "2026-12-28T23:57:34Z",
+    "updated_at": "2026-12-14T23:57:34Z",
+    "digest": "sha256:b55539c28d11930dd49ea7532520ac1d98fbc84cf638d22c51085a552b5116ef",
+    "workflow_run": {
+      "id": 49417176913,
+      "repository_id": 1457408986,
+      "head_repository_id": 1457408986,
+      "head_branch": "main",
+      "head_sha": "8a083e95ba4d26a2bbdbbc951439e822ebeeec8f"
+    }
+  },
+  "initial": [
+    {
+      "iteration": -1,
+      "work": {
+        "peak": 0.0002180167662580147,
+        "rms": 0.000058696677364360174,
+        "site": [
+          0.010775,
+          1.2959069696057897
+        ]
+      },
+      "fine": {
+        "peak": 0.00021802116993930283,
+        "rms": 0.0000586945534058212,
+        "site": [
+          0.011854545454545454,
+          1.2978704650142834
+        ]
+      },
+      "geometry": {
+        "focus": 0.9998499994905574,
+        "support": 0.05830707483305923,
+        "radius": 1.493206524616563,
+        "min_determinant": 0.18832608151450975,
+        "chord": 0.8964847606390084,
+        "focus_index": [
+          0,
+          22
+        ],
+        "mark_error": 0,
+        "relative_determinant": 1
+      },
+      "accepted": true,
+      "waist_guide": {
+        "phi": 1.2959069696057897,
+        "original_y": 0.4373793231401892,
+        "target_y": 0.4368393231401892,
+        "actual_y": 0.4368393203118592,
+        "actual_y_loss": 0.0005400028283299996,
+        "remaining_gap": -2.828330014637004e-9
+      },
+      "elapsed": 65.46727704199999
+    }
+  ],
+  "steps": [
+    {
+      "iteration": 0,
+      "accepted": true,
+      "geometry_repair": false,
+      "guided_phase_one": false,
+      "waist_guide": {
+        "phi": 1.2959069696057897,
+        "original_y": 0.4373793231401892,
+        "target_y": 0.4368393231401892,
+        "actual_y": 0.4368385295370322,
+        "actual_y_loss": 0.0005407936031569527,
+        "remaining_gap": -7.936031569677482e-7
+      },
+      "alpha": 1,
+      "direction": {
+        "mu": 1e-12,
+        "active": 121,
+        "cone_directions": 2064,
+        "projection_iterations": 21,
+        "selected": [
+          0.9,
+          20
+        ],
+        "linear_peak": 0.00019557971725758143,
+        "linear_violation": -7.936031569601639e-7,
+        "mark": 2.6469779601696886e-23
+      },
+      "work": {
+        "peak": 0.0001955812623167398,
+        "rms": 0.00005823877327519501,
+        "site": [
+          0.03375,
+          1.1911872144861297
+        ]
+      },
+      "fine": {
+        "peak": 0.00019613173782853676,
+        "rms": 0.000058239017927392246,
+        "site": [
+          0.03409090909090909,
+          1.1938052083641215
+        ]
+      },
+      "geometry": {
+        "focus": 0.9998832582215598,
+        "support": 0.058307086645312256,
+        "radius": 1.4932065190869668,
+        "min_determinant": 0.1883261177667472,
+        "chord": 0.8964847606390084,
+        "focus_index": [
+          100,
+          40
+        ]
+      },
+      "position_change": 0.0005478061387524581,
+      "elapsed": 84.79039300199999,
+      "memory": 5883.9609375
+    },
+    {
+      "iteration": 1,
+      "accepted": true,
+      "geometry_repair": false,
+      "guided_phase_one": false,
+      "waist_guide": {
+        "phi": 1.2959069696057897,
+        "original_y": 0.4373793231401892,
+        "target_y": 0.4368393231401892,
+        "actual_y": 0.4368389325741364,
+        "actual_y_loss": 0.0005403905660527619,
+        "remaining_gap": -3.905660527769861e-7
+      },
+      "alpha": 1,
+      "direction": {
+        "mu": 1e-12,
+        "active": 121,
+        "cone_directions": 2064,
+        "projection_iterations": 21,
+        "selected": [
+          0.9,
+          20
+        ],
+        "linear_peak": 0.0001757428609359242,
+        "linear_violation": -3.9056605277709196e-7,
+        "mark": 6.617444900424222e-24
+      },
+      "work": {
+        "peak": 0.00017571838677319293,
+        "rms": 0.00005790248590121437,
+        "site": [
+          0.03525,
+          1.1715522604011936
+        ]
+      },
+      "fine": {
+        "peak": 0.0001757475272821234,
+        "rms": 0.000057905132898589644,
+        "site": [
+          0.035454545454545454,
+          1.1722067588706917
+        ]
+      },
+      "geometry": {
+        "focus": 0.999888252539155,
+        "support": 0.058307099053563266,
+        "radius": 1.4932065134880133,
+        "min_determinant": 0.1883261478567728,
+        "chord": 0.8964847606390084,
+        "focus_index": [
+          569,
+          272
+        ]
+      },
+      "position_change": 0.0005474273943369908,
+      "elapsed": 102.12473588900001,
+      "memory": 5883.9609375
+    },
+    {
+      "iteration": 2,
+      "accepted": true,
+      "geometry_repair": false,
+      "guided_phase_one": false,
+      "waist_guide": {
+        "phi": 1.2959069696057897,
+        "original_y": 0.4373793231401892,
+        "target_y": 0.4368393231401892,
+        "actual_y": 0.4368387732285856,
+        "actual_y_loss": 0.0005405499116035717,
+        "remaining_gap": -5.499116035867502e-7
+      },
+      "alpha": 0.25,
+      "direction": {
+        "mu": 1e-12,
+        "active": 121,
+        "cone_directions": 2256,
+        "projection_iterations": 21,
+        "selected": [
+          0.9,
+          20
+        ],
+        "linear_peak": 0.00015791937319804386,
+        "linear_violation": -7.273468929577809e-7,
+        "mark": 5.293955920339377e-23
+      },
+      "work": {
+        "peak": 0.00016990673669421003,
+        "rms": 0.00005779153961972137,
+        "site": [
+          0.00865,
+          1.2959069696057897
+        ]
+      },
+      "fine": {
+        "peak": 0.00017023949626141638,
+        "rms": 0.00005779466209616732,
+        "site": [
+          0.008472727272727272,
+          1.2959069696057899
+        ]
+      },
+      "geometry": {
+        "focus": 0.9998932449917446,
+        "support": 0.05830710157509909,
+        "radius": 1.4932065118236337,
+        "min_determinant": 0.18832614579663112,
+        "chord": 0.8964847606390084,
+        "focus_index": [
+          12,
+          33
+        ]
+      },
+      "position_change": 0.0005476834577513274,
+      "elapsed": 122.083993761,
+      "memory": 5883.9609375
+    },
+    {
+      "iteration": 3,
+      "accepted": true,
+      "geometry_repair": false,
+      "guided_phase_one": false,
+      "waist_guide": {
+        "phi": 1.2959069696057897,
+        "original_y": 0.4373793231401892,
+        "target_y": 0.4368393231401892,
+        "actual_y": 0.4368387170254281,
+        "actual_y_loss": 0.0005406061147610886,
+        "remaining_gap": -6.061147611036155e-7
+      },
+      "alpha": 0.25,
+      "direction": {
+        "mu": 1e-12,
+        "active": 121,
+        "cone_directions": 2256,
+        "projection_iterations": 21,
+        "selected": [
+          0.9,
+          20
+        ],
+        "linear_peak": 0.00015287859311312706,
+        "linear_violation": -2.1836911515138446e-7,
+        "mark": 1.0587911840678754e-22
+      },
+      "work": {
+        "peak": 0.0001646189279126726,
+        "rms": 0.00005767749602123332,
+        "site": [
+          0.0204,
+          1.3220869083857045
+        ]
+      },
+      "fine": {
+        "peak": 0.000164781821402938,
+        "rms": 0.00005768116228391763,
+        "site": [
+          0.02881818181818182,
+          1.3312498869586749
+        ]
+      },
+      "geometry": {
+        "focus": 0.9999335862443319,
+        "support": 0.05830710490204155,
+        "radius": 1.4932065097909348,
+        "min_determinant": 0.18832614583174032,
+        "chord": 0.8964847606390084,
+        "focus_index": [
+          599,
+          97
+        ]
+      },
+      "position_change": 0.0005477706404219684,
+      "elapsed": 142.25092417500002,
+      "memory": 5883.9609375
+    },
+    {
+      "iteration": 4,
+      "accepted": true,
+      "geometry_repair": false,
+      "guided_phase_one": false,
+      "waist_guide": {
+        "phi": 1.2959069696057897,
+        "original_y": 0.4373793231401892,
+        "target_y": 0.4368393231401892,
+        "actual_y": 0.43683868009388865,
+        "actual_y_loss": 0.0005406430463005263,
+        "remaining_gap": -6.4304630054135e-7
+      },
+      "alpha": 0.125,
+      "direction": {
+        "mu": 1e-12,
+        "active": 121,
+        "cone_directions": 2256,
+        "projection_iterations": 21,
+        "selected": [
+          0.9,
+          20
+        ],
+        "linear_peak": 0.00014740121737264776,
+        "linear_violation": -3.580568307126608e-8,
+        "mark": 1.0587911840678754e-22
+      },
+      "work": {
+        "peak": 0.00016221193379229815,
+        "rms": 0.000057618106470622727,
+        "site": [
+          0.0204,
+          1.3220869083857045
+        ]
+      },
+      "fine": {
+        "peak": 0.00016240075874364153,
+        "rms": 0.000057622084134819335,
+        "site": [
+          0.02881818181818182,
+          1.3312498869586749
+        ]
+      },
+      "geometry": {
+        "focus": 0.9999122340600424,
+        "support": 0.0583071068523201,
+        "radius": 1.493206508609967,
+        "min_determinant": 0.18832614620540034,
+        "chord": 0.8964847606390084,
+        "focus_index": [
+          599,
+          97
+        ]
+      },
+      "position_change": 0.000547988211850441,
+      "elapsed": 162.55873275100004,
+      "memory": 5883.9609375
+    },
+    {
+      "iteration": 5,
+      "accepted": true,
+      "geometry_repair": false,
+      "guided_phase_one": false,
+      "waist_guide": {
+        "phi": 1.2959069696057897,
+        "original_y": 0.4373793231401892,
+        "target_y": 0.4368393231401892,
+        "actual_y": 0.4368386664165545,
+        "actual_y_loss": 0.0005406567236346804,
+        "remaining_gap": -6.567236346954886e-7
+      },
+      "alpha": 0.0625,
+      "direction": {
+        "mu": 2e-12,
+        "active": 121,
+        "cone_directions": 2256,
+        "projection_iterations": 21,
+        "selected": [
+          0.9,
+          20
+        ],
+        "linear_peak": 0.00014587480128739003,
+        "linear_violation": -6.454266147579157e-7,
+        "mark": 5.293955920339377e-23
+      },
+      "work": {
+        "peak": 0.0001610280407480614,
+        "rms": 0.00005758820687858375,
+        "site": [
+          0.0204,
+          1.3220869083857045
+        ]
+      },
+      "fine": {
+        "peak": 0.00016123224881084972,
+        "rms": 0.00005759234325092586,
+        "site": [
+          0.02881818181818182,
+          1.3312498869586749
+        ]
+      },
+      "geometry": {
+        "focus": 0.9999041849339106,
+        "support": 0.05830710777608583,
+        "radius": 1.493206508049938,
+        "min_determinant": 0.1883261469833536,
+        "chord": 0.8964847606390084,
+        "focus_index": [
+          599,
+          97
+        ]
+      },
+      "position_change": 0.000548078846499874,
+      "elapsed": 183.290602347,
+      "memory": 5883.9609375
+    },
+    {
+      "iteration": 6,
+      "accepted": true,
+      "geometry_repair": false,
+      "guided_phase_one": false,
+      "waist_guide": {
+        "phi": 1.2959069696057897,
+        "original_y": 0.4373793231401892,
+        "target_y": 0.4368393231401892,
+        "actual_y": 0.43683832173821585,
+        "actual_y_loss": 0.0005410014019733289,
+        "remaining_gap": -0.0000010014019733439739
+      },
+      "alpha": 0.5,
+      "direction": {
+        "mu": 4e-12,
+        "active": 121,
+        "cone_directions": 2256,
+        "projection_iterations": 21,
+        "selected": [
+          0.9,
+          20
+        ],
+        "linear_peak": 0.00014473470996599112,
+        "linear_violation": -0.0000013460803120026295,
+        "mark": 2.6469779601696886e-23
+      },
+      "work": {
+        "peak": 0.00015173263020043778,
+        "rms": 0.000057363136396643816,
+        "site": [
+          0.0204,
+          1.3220869083857045
+        ]
+      },
+      "fine": {
+        "peak": 0.0001519987867026368,
+        "rms": 0.000057368564129362293,
+        "site": [
+          0.02881818181818182,
+          1.3312498869586749
+        ]
+      },
+      "geometry": {
+        "focus": 0.999852965825768,
+        "support": 0.05830711356566598,
+        "radius": 1.493206503563866,
+        "min_determinant": 0.1883261532165103,
+        "chord": 0.8964847606390084,
+        "focus_index": [
+          242,
+          148
+        ]
+      },
+      "position_change": 0.0005486501492916606,
+      "elapsed": 206.77837274400002,
+      "memory": 5883.9609375
+    },
+    {
+      "iteration": 7,
+      "accepted": true,
+      "geometry_repair": false,
+      "guided_phase_one": false,
+      "waist_guide": {
+        "phi": 1.2959069696057897,
+        "original_y": 0.4373793231401892,
+        "target_y": 0.4368393231401892,
+        "actual_y": 0.43683835678321775,
+        "actual_y_loss": 0.0005409663569714285,
+        "remaining_gap": -9.663569714435383e-7
+      },
+      "alpha": 0.125,
+      "direction": {
+        "mu": 4e-12,
+        "active": 121,
+        "cone_directions": 2256,
+        "projection_iterations": 21,
+        "selected": [
+          0.9,
+          20
+        ],
+        "linear_peak": 0.0001365512822721737,
+        "linear_violation": -7.210419580513881e-7,
+        "mark": 1.0587911840678754e-22
+      },
+      "work": {
+        "peak": 0.00014951854875762218,
+        "rms": 0.00005730150206350111,
+        "site": [
+          0.022,
+          1.3417218624706408
+        ]
+      },
+      "fine": {
+        "peak": 0.00014980727537414312,
+        "rms": 0.00005730731322106791,
+        "site": [
+          0.02881818181818182,
+          1.3312498869586749
+        ]
+      },
+      "geometry": {
+        "focus": 0.9998691041744108,
+        "support": 0.058307116819861976,
+        "radius": 1.493206501733388,
+        "min_determinant": 0.1883261546292886,
+        "chord": 0.8964847606390084,
+        "focus_index": [
+          0,
+          64
+        ]
+      },
+      "position_change": 0.0005488130167382003,
+      "elapsed": 227.03022692900004,
+      "memory": 5883.9609375
+    },
+    {
+      "iteration": 8,
+      "accepted": true,
+      "geometry_repair": false,
+      "guided_phase_one": false,
+      "waist_guide": {
+        "phi": 1.2959069696057897,
+        "original_y": 0.4373793231401892,
+        "target_y": 0.4368393231401892,
+        "actual_y": 0.4368383222332806,
+        "actual_y_loss": 0.000541000906908562,
+        "remaining_gap": -0.000001000906908577015
+      },
+      "alpha": 0.25,
+      "direction": {
+        "mu": 8e-12,
+        "active": 121,
+        "cone_directions": 2256,
+        "projection_iterations": 21,
+        "selected": [
+          0.9,
+          20
+        ],
+        "linear_peak": 0.00013469340191897338,
+        "linear_violation": -0.0000011045567198794656,
+        "mark": 2.6469779601696886e-23
+      },
+      "work": {
+        "peak": 0.00014527809894438926,
+        "rms": 0.00005717925014454791,
+        "site": [
+          0.022,
+          1.3417218624706408
+        ]
+      },
+      "fine": {
+        "peak": 0.00014555793319602045,
+        "rms": 0.00005718583607354713,
+        "site": [
+          0.028545454545454547,
+          1.3332133823671686
+        ]
+      },
+      "geometry": {
+        "focus": 0.9998841355103871,
+        "support": 0.05830712461687694,
+        "radius": 1.4932064975844124,
+        "min_determinant": 0.18832614926252625,
+        "chord": 0.8964847606390084,
+        "focus_index": [
+          822,
+          210
+        ]
+      },
+      "position_change": 0.0005491502937448,
+      "elapsed": 258.771069429,
+      "memory": 5883.9609375
+    },
+    {
+      "iteration": 9,
+      "accepted": true,
+      "geometry_repair": false,
+      "guided_phase_one": false,
+      "waist_guide": {
+        "phi": 1.2959069696057897,
+        "original_y": 0.4373793231401892,
+        "target_y": 0.4368393231401892,
+        "actual_y": 0.4368382043720433,
+        "actual_y_loss": 0.0005411187681458873,
+        "remaining_gap": -0.0000011187681459023935
+      },
+      "alpha": 0.25,
+      "direction": {
+        "mu": 8e-12,
+        "active": 121,
+        "cone_directions": 2256,
+        "projection_iterations": 21,
+        "selected": [
+          0.9,
+          20
+        ],
+        "linear_peak": 0.00013097312142185667,
+        "linear_violation": -3.153002962885676e-8,
+        "mark": 0
+      },
+      "work": {
+        "peak": 0.0001411575578023538,
+        "rms": 0.00005705417417159655,
+        "site": [
+          0.022,
+          1.3417218624706408
+        ]
+      },
+      "fine": {
+        "peak": 0.00014143712010923395,
+        "rms": 0.000057061544171607245,
+        "site": [
+          0.028545454545454547,
+          1.3332133823671686
+        ]
+      },
+      "geometry": {
+        "focus": 0.9999017475179917,
+        "support": 0.058307130099478875,
+        "radius": 1.4932064937376706,
+        "min_determinant": 0.18832614871629597,
+        "chord": 0.8964847606390084,
+        "focus_index": [
+          612,
+          90
+        ]
+      },
+      "position_change": 0.0005493289837036452,
+      "elapsed": 285.017802281,
+      "memory": 5883.9609375
+    },
+    {
+      "iteration": 10,
+      "accepted": true,
+      "geometry_repair": false,
+      "guided_phase_one": false,
+      "waist_guide": {
+        "phi": 1.2959069696057897,
+        "original_y": 0.4373793231401892,
+        "target_y": 0.4368393231401892,
+        "actual_y": 0.436838194590627,
+        "actual_y_loss": 0.0005411285495621754,
+        "remaining_gap": -0.0000011285495621904396
+      },
+      "alpha": 0.125,
+      "direction": {
+        "mu": 8e-12,
+        "active": 121,
+        "cone_directions": 2256,
+        "projection_iterations": 221,
+        "selected": [
+          0.9,
+          220
+        ],
+        "linear_peak": 0.00012720101736307898,
+        "linear_violation": -1.1782504139024041e-8,
+        "mark": 2.117582368135751e-22
+      },
+      "work": {
+        "peak": 0.0001391655633124445,
+        "rms": 0.00005698807592788005,
+        "site": [
+          0.022,
+          1.3417218624706408
+        ]
+      },
+      "fine": {
+        "peak": 0.0001394176687078478,
+        "rms": 0.00005699583247415561,
+        "site": [
+          0.028545454545454547,
+          1.3332133823671686
+        ]
+      },
+      "geometry": {
+        "focus": 0.9999433751735601,
+        "support": 0.058307134386009096,
+        "radius": 1.4932064911173215,
+        "min_determinant": 0.18832615061698182,
+        "chord": 0.8964847606390084,
+        "focus_index": [
+          603,
+          73
+        ]
+      },
+      "position_change": 0.0005492578858953612,
+      "elapsed": 313.132659789,
+      "memory": 5883.9609375
+    },
+    {
+      "iteration": 11,
+      "accepted": true,
+      "geometry_repair": false,
+      "guided_phase_one": false,
+      "waist_guide": {
+        "phi": 1.2959069696057897,
+        "original_y": 0.4373793231401892,
+        "target_y": 0.4368393231401892,
+        "actual_y": 0.43683817538749087,
+        "actual_y_loss": 0.0005411477526983122,
+        "remaining_gap": -0.0000011477526983272313
+      },
+      "alpha": 0.03125,
+      "direction": {
+        "mu": 1.6e-11,
+        "active": 121,
+        "cone_directions": 2256,
+        "projection_iterations": 21,
+        "selected": [
+          0.9,
+          20
+        ],
+        "linear_peak": 0.00012542033671228542,
+        "linear_violation": -1.3353047001452012e-7,
+        "mark": 2.117582368135751e-22
+      },
+      "work": {
+        "peak": 0.00013867485198179895,
+        "rms": 0.00005697114472871365,
+        "site": [
+          0.022,
+          1.3417218624706408
+        ]
+      },
+      "fine": {
+        "peak": 0.00013892085115662102,
+        "rms": 0.00005697899654185371,
+        "site": [
+          0.028545454545454547,
+          1.3332133823671686
+        ]
+      },
+      "geometry": {
+        "focus": 0.9999381452797031,
+        "support": 0.058307135095793196,
+        "radius": 1.493206490556458,
+        "min_determinant": 0.18832614724559557,
+        "chord": 0.8964847606390084,
+        "focus_index": [
+          603,
+          73
+        ]
+      },
+      "position_change": 0.0005492611883567676,
+      "elapsed": 334.699293059,
+      "memory": 5883.9609375
+    },
+    {
+      "iteration": 12,
+      "accepted": true,
+      "geometry_repair": false,
+      "guided_phase_one": false,
+      "waist_guide": {
+        "phi": 1.2959069696057897,
+        "original_y": 0.4373793231401892,
+        "target_y": 0.4368393231401892,
+        "actual_y": 0.4368381628932236,
+        "actual_y_loss": 0.0005411602469655996,
+        "remaining_gap": -0.0000011602469656146752
+      },
+      "alpha": 0.03125,
+      "direction": {
+        "mu": 3.2e-11,
+        "active": 121,
+        "cone_directions": 2256,
+        "projection_iterations": 21,
+        "selected": [
+          0.9,
+          20
+        ],
+        "linear_peak": 0.00012502032166458396,
+        "linear_violation": -4.022598858177684e-7,
+        "mark": 5.293955920339377e-23
+      },
+      "work": {
+        "peak": 0.00013818565848644038,
+        "rms": 0.000056954282447924245,
+        "site": [
+          0.022,
+          1.3417218624706408
+        ]
+      },
+      "fine": {
+        "peak": 0.0001384272026799742,
+        "rms": 0.00005696223044224174,
+        "site": [
+          0.028545454545454547,
+          1.3332133823671686
+        ]
+      },
+      "geometry": {
+        "focus": 0.9999311597972305,
+        "support": 0.05830713566526606,
+        "radius": 1.4932064900050244,
+        "min_determinant": 0.18832614565022743,
+        "chord": 0.8964847606390084,
+        "focus_index": [
+          603,
+          73
+        ]
+      },
+      "position_change": 0.000549273871281154,
+      "elapsed": 357.79936484,
+      "memory": 5883.9609375
+    },
+    {
+      "iteration": 13,
+      "accepted": true,
+      "geometry_repair": false,
+      "guided_phase_one": false,
+      "waist_guide": {
+        "phi": 1.2959069696057897,
+        "original_y": 0.4373793231401892,
+        "target_y": 0.4368393231401892,
+        "actual_y": 0.4368381411063615,
+        "actual_y_loss": 0.0005411820338276918,
+        "remaining_gap": -0.0000011820338277068743
+      },
+      "alpha": 0.0625,
+      "direction": {
+        "mu": 6.4e-11,
+        "active": 121,
+        "cone_directions": 2256,
+        "projection_iterations": 21,
+        "selected": [
+          0.9,
+          20
+        ],
+        "linear_peak": 0.00012452354189721224,
+        "linear_violation": -3.231597130518016e-7,
+        "mark": 0
+      },
+      "work": {
+        "peak": 0.00013721186957750536,
+        "rms": 0.00005692020552591268,
+        "site": [
+          0.022,
+          1.3417218624706408
+        ]
+      },
+      "fine": {
+        "peak": 0.00013743686170564396,
+        "rms": 0.000056928341522406866,
+        "site": [
+          0.028545454545454547,
+          1.3332133823671686
+        ]
+      },
+      "geometry": {
+        "focus": 0.9999385921462949,
+        "support": 0.058307138473316936,
+        "radius": 1.4932064884853742,
+        "min_determinant": 0.18832614415558108,
+        "chord": 0.8964847606390084,
+        "focus_index": [
+          597,
+          97
+        ]
+      },
+      "position_change": 0.0005492702310587979,
+      "elapsed": 379.815488343,
+      "memory": 5883.9609375
+    },
+    {
+      "iteration": 14,
+      "accepted": true,
+      "geometry_repair": false,
+      "guided_phase_one": false,
+      "waist_guide": {
+        "phi": 1.2959069696057897,
+        "original_y": 0.4373793231401892,
+        "target_y": 0.4368393231401892,
+        "actual_y": 0.4368381249570063,
+        "actual_y_loss": 0.0005411981831828783,
+        "remaining_gap": -0.000001198183182893331
+      },
+      "alpha": 0.03125,
+      "direction": {
+        "mu": 1.28e-10,
+        "active": 121,
+        "cone_directions": 2256,
+        "projection_iterations": 81,
+        "selected": [
+          0.9,
+          20
+        ],
+        "linear_peak": 0.0001236554620532815,
+        "linear_violation": 2.223164916048681e-8,
+        "mark": 2.117582368135751e-22
+      },
+      "work": {
+        "peak": 0.00013672593059308835,
+        "rms": 0.00005690316546363622,
+        "site": [
+          0.022,
+          1.3417218624706408
+        ]
+      },
+      "fine": {
+        "peak": 0.00013694059812234804,
+        "rms": 0.000056911396752290084,
+        "site": [
+          0.028545454545454547,
+          1.3332133823671686
+        ]
+      },
+      "geometry": {
+        "focus": 0.9999302961448727,
+        "support": 0.058307140084935066,
+        "radius": 1.4932064876503017,
+        "min_determinant": 0.18832613894038133,
+        "chord": 0.8964847606390084,
+        "focus_index": [
+          597,
+          97
+        ]
+      },
+      "position_change": 0.000549279349950001,
+      "elapsed": 403.26961366899997,
+      "memory": 5883.9609375
+    },
+    {
+      "iteration": 15,
+      "accepted": true,
+      "geometry_repair": false,
+      "guided_phase_one": false,
+      "waist_guide": {
+        "phi": 1.2959069696057897,
+        "original_y": 0.4373793231401892,
+        "target_y": 0.4368393231401892,
+        "actual_y": 0.43683808187566003,
+        "actual_y_loss": 0.0005412412645291464,
+        "remaining_gap": -0.000001241264529161512
+      },
+      "alpha": 0.125,
+      "direction": {
+        "mu": 2.56e-10,
+        "active": 121,
+        "cone_directions": 2256,
+        "projection_iterations": 21,
+        "selected": [
+          0.9,
+          20
+        ],
+        "linear_peak": 0.0001231662760861074,
+        "linear_violation": -2.292264060857474e-7,
+        "mark": 1.0587911840678754e-22
+      },
+      "work": {
+        "peak": 0.00013480801805483046,
+        "rms": 0.00005683611674443605,
+        "site": [
+          0.022,
+          1.3417218624706408
+        ]
+      },
+      "fine": {
+        "peak": 0.0001349876446314317,
+        "rms": 0.00005684472277095233,
+        "site": [
+          0.028545454545454547,
+          1.3332133823671686
+        ]
+      },
+      "geometry": {
+        "focus": 0.9999416211382934,
+        "support": 0.05830714694290304,
+        "radius": 1.4932064842936545,
+        "min_determinant": 0.18832613299574308,
+        "chord": 0.8964847606390084,
+        "focus_index": [
+          602,
+          110
+        ]
+      },
+      "position_change": 0.0005493476691705482,
+      "elapsed": 428.307367777,
+      "memory": 5883.9609375
+    },
+    {
+      "iteration": 16,
+      "accepted": true,
+      "geometry_repair": false,
+      "guided_phase_one": false,
+      "waist_guide": {
+        "phi": 1.2959069696057897,
+        "original_y": 0.4373793231401892,
+        "target_y": 0.4368393231401892,
+        "actual_y": 0.43683807201831787,
+        "actual_y_loss": 0.0005412511218713112,
+        "remaining_gap": -0.000001251121871326255
+      },
+      "alpha": 0.03125,
+      "direction": {
+        "mu": 5.12e-10,
+        "active": 121,
+        "cone_directions": 2256,
+        "projection_iterations": 61,
+        "selected": [
+          0.9,
+          60
+        ],
+        "linear_peak": 0.00012148740243261483,
+        "linear_violation": -1.900480987859776e-9,
+        "mark": 1.0587911840678754e-22
+      },
+      "work": {
+        "peak": 0.0001343344815021417,
+        "rms": 0.00005681864180420108,
+        "site": [
+          0.022,
+          1.3417218624706408
+        ]
+      },
+      "fine": {
+        "peak": 0.0001345009295759515,
+        "rms": 0.00005682733877597674,
+        "site": [
+          0.028545454545454547,
+          1.3332133823671686
+        ]
+      },
+      "geometry": {
+        "focus": 0.9999356947713324,
+        "support": 0.05830715015338245,
+        "radius": 1.4932064830042107,
+        "min_determinant": 0.18832613113848315,
+        "chord": 0.8964847606390084,
+        "focus_index": [
+          602,
+          110
+        ]
+      },
+      "position_change": 0.0005493510760380333,
+      "elapsed": 468.285834856,
+      "memory": 5883.9609375
+    },
+    {
+      "iteration": 17,
+      "accepted": true,
+      "geometry_repair": false,
+      "guided_phase_one": false,
+      "waist_guide": {
+        "phi": 1.2959069696057897,
+        "original_y": 0.4373793231401892,
+        "target_y": 0.4368393231401892,
+        "actual_y": 0.4368380396663745,
+        "actual_y_loss": 0.0005412834738146577,
+        "remaining_gap": -0.0000012834738146727531
+      },
+      "alpha": 0.125,
+      "direction": {
+        "mu": 1.024e-9,
+        "active": 121,
+        "cone_directions": 2256,
+        "projection_iterations": 21,
+        "selected": [
+          0.9,
+          20
+        ],
+        "linear_peak": 0.00012104073836706608,
+        "linear_violation": -4.0775128586079123e-8,
+        "mark": 2.6469779601696886e-23
+      },
+      "work": {
+        "peak": 0.0001324364534605735,
+        "rms": 0.00005675038709034366,
+        "site": [
+          0.022,
+          1.3417218624706408
+        ]
+      },
+      "fine": {
+        "peak": 0.00013254712200339995,
+        "rms": 0.00005675945150544027,
+        "site": [
+          0.028545454545454547,
+          1.3332133823671686
+        ]
+      },
+      "geometry": {
+        "focus": 0.9999040614541065,
+        "support": 0.05830716387684845,
+        "radius": 1.4932064778405463,
+        "min_determinant": 0.18832612747944788,
+        "chord": 0.8964847606390084,
+        "focus_index": [
+          602,
+          110
+        ]
+      },
+      "position_change": 0.0005493325881230573,
+      "elapsed": 500.657231061,
+      "memory": 5883.9609375
+    },
+    {
+      "iteration": 18,
+      "accepted": true,
+      "geometry_repair": false,
+      "guided_phase_one": false,
+      "waist_guide": {
+        "phi": 1.2959069696057897,
+        "original_y": 0.4373793231401892,
+        "target_y": 0.4368393231401892,
+        "actual_y": 0.4368380418621062,
+        "actual_y_loss": 0.0005412812780830056,
+        "remaining_gap": -0.0000012812780830206982
+      },
+      "alpha": 0.03125,
+      "direction": {
+        "mu": 2.048e-9,
+        "active": 121,
+        "cone_directions": 2256,
+        "projection_iterations": 21,
+        "selected": [
+          0.9,
+          20
+        ],
+        "linear_peak": 0.00011927941703992235,
+        "linear_violation": -1.0435528413621498e-7,
+        "mark": 2.117582368135751e-22
+      },
+      "work": {
+        "peak": 0.0001319817664461866,
+        "rms": 0.000056732767128915124,
+        "site": [
+          0.022,
+          1.3417218624706408
+        ]
+      },
+      "fine": {
+        "peak": 0.0001320619276374755,
+        "rms": 0.000056741924292804,
+        "site": [
+          0.028545454545454547,
+          1.3332133823671686
+        ]
+      },
+      "geometry": {
+        "focus": 0.9998974351927665,
+        "support": 0.05830716664264928,
+        "radius": 1.4932064777735086,
+        "min_determinant": 0.18832611848553932,
+        "chord": 0.8964847606390084,
+        "focus_index": [
+          602,
+          110
+        ]
+      },
+      "position_change": 0.0005493273093191735,
+      "elapsed": 558.786097447,
+      "memory": 5883.9609375
+    },
+    {
+      "iteration": 19,
+      "accepted": true,
+      "geometry_repair": false,
+      "guided_phase_one": false,
+      "waist_guide": {
+        "phi": 1.2959069696057897,
+        "original_y": 0.4373793231401892,
+        "target_y": 0.4368393231401892,
+        "actual_y": 0.4368380160678126,
+        "actual_y_loss": 0.0005413070723765956,
+        "remaining_gap": -0.0000013070723766106518
+      },
+      "alpha": 0.125,
+      "direction": {
+        "mu": 4.096e-9,
+        "active": 121,
+        "cone_directions": 2256,
+        "projection_iterations": 81,
+        "selected": [
+          0.9,
+          80
+        ],
+        "linear_peak": 0.00011883438512738182,
+        "linear_violation": -1.6735659733035924e-9,
+        "mark": 0
+      },
+      "work": {
+        "peak": 0.00013013903309614308,
+        "rms": 0.00005666178233884261,
+        "site": [
+          0.022,
+          1.3417218624706408
+        ]
+      },
+      "fine": {
+        "peak": 0.00013018004064959066,
+        "rms": 0.00005667131751608427,
+        "site": [
+          0.020454545454545454,
+          1.3194689145077132
+        ]
+      },
+      "geometry": {
+        "focus": 0.9998907663043987,
+        "support": 0.0583071847929775,
+        "radius": 1.4932064763842474,
+        "min_determinant": 0.1883261211408318,
+        "chord": 0.8964847606390084,
+        "focus_index": [
+          129,
+          50
+        ]
+      },
+      "position_change": 0.0005492924875684315,
+      "elapsed": 599.9792475779999,
+      "memory": 5883.9609375
+    },
+    {
+      "iteration": 20,
+      "accepted": true,
+      "geometry_repair": false,
+      "guided_phase_one": false,
+      "waist_guide": {
+        "phi": 1.2959069696057897,
+        "original_y": 0.4373793231401892,
+        "target_y": 0.4368393231401892,
+        "actual_y": 0.4368380630796945,
+        "actual_y_loss": 0.0005412600604946527,
+        "remaining_gap": -0.0000012600604946677585
+      },
+      "alpha": 0.125,
+      "direction": {
+        "mu": 8.192e-9,
+        "active": 121,
+        "cone_directions": 2256,
+        "projection_iterations": 21,
+        "selected": [
+          0.9,
+          20
+        ],
+        "linear_peak": 0.00011702159980997776,
+        "linear_violation": -9.309773210788332e-7,
+        "mark": 4.235164736271502e-22
+      },
+      "work": {
+        "peak": 0.0001283312838793503,
+        "rms": 0.00005658938208222265,
+        "site": [
+          0.022,
+          1.3417218624706408
+        ]
+      },
+      "fine": {
+        "peak": 0.00012832163299094813,
+        "rms": 0.00005659929758699594,
+        "site": [
+          0.02190909090909091,
+          1.3430308594096367
+        ]
+      },
+      "geometry": {
+        "focus": 0.9998766111070516,
+        "support": 0.05830721003219693,
+        "radius": 1.4932064790153086,
+        "min_determinant": 0.18832609924711696,
+        "chord": 0.8964847606390084,
+        "focus_index": [
+          129,
+          50
+        ]
+      },
+      "position_change": 0.000549334247826797,
+      "elapsed": 695.175823941,
+      "memory": 5883.9609375
+    },
+    {
+      "iteration": 21,
+      "accepted": true,
+      "geometry_repair": false,
+      "guided_phase_one": false,
+      "waist_guide": {
+        "phi": 1.2959069696057897,
+        "original_y": 0.4373793231401892,
+        "target_y": 0.4368393231401892,
+        "actual_y": 0.4368393231399131,
+        "actual_y_loss": 0.0005400000002760974,
+        "remaining_gap": -2.7611246622427643e-13
+      },
+      "alpha": 1,
+      "direction": {
+        "mu": 1.6384e-8,
+        "active": 121,
+        "cone_directions": 2256,
+        "projection_iterations": 1400,
+        "selected": [
+          0.9,
+          1300
+        ],
+        "linear_peak": 0.00011549858752330689,
+        "linear_violation": 2.2150408070242822e-8,
+        "mark": 1.0587911840678754e-22
+      },
+      "work": {
+        "peak": 0.00011552863669486259,
+        "rms": 0.000056042530474282234,
+        "site": [
+          0.01265,
+          1.2828170002158321
+        ]
+      },
+      "fine": {
+        "peak": 0.00011762419802120743,
+        "rms": 0.000056055341462644114,
+        "site": [
+          0.1803090909090909,
+          0.27685285259760056
+        ]
+      },
+      "geometry": {
+        "focus": 0.9998966377367131,
+        "support": 0.05830735821806239,
+        "radius": 1.493206540048437,
+        "min_determinant": 0.18832595267388372,
+        "chord": 0.8964847606390084,
+        "focus_index": [
+          162,
+          34
+        ]
+      },
+      "position_change": 0.0005456305679764271,
+      "elapsed": 1051.657718831,
+      "memory": 5883.9609375
+    },
+    {
+      "iteration": 22,
+      "accepted": true,
+      "geometry_repair": false,
+      "guided_phase_one": false,
+      "waist_guide": {
+        "phi": 1.2959069696057897,
+        "original_y": 0.4373793231401892,
+        "target_y": 0.4368393231401892,
+        "actual_y": 0.43683932313966833,
+        "actual_y_loss": 0.0005400000005208461,
+        "remaining_gap": -5.208611320028922e-13
+      },
+      "alpha": 0.5,
+      "direction": {
+        "mu": 9.011200000000001e-9,
+        "active": 121,
+        "cone_directions": 2256,
+        "projection_iterations": 1400,
+        "selected": [
+          0.9,
+          900
+        ],
+        "linear_peak": 0.00010586313372549468,
+        "linear_violation": 1.7984793515557485e-8,
+        "mark": 0
+      },
+      "work": {
+        "peak": 0.00011067982421342132,
+        "rms": 0.00005571525051691098,
+        "site": [
+          0.03525,
+          1.0799224746714913
+        ]
+      },
+      "fine": {
+        "peak": 0.00011187269069352054,
+        "rms": 0.00005572873154531961,
+        "site": [
+          0.27082727272727275,
+          0.6440264939859076
+        ]
+      },
+      "geometry": {
+        "focus": 0.9998903328911344,
+        "support": 0.05830757399952805,
+        "radius": 1.4932065575928928,
+        "min_determinant": 0.18832591078861535,
+        "chord": 0.8964847606390084,
+        "focus_index": [
+          825,
+          182
+        ]
+      },
+      "position_change": 0.0005437509285238054,
+      "elapsed": 1545.926382008,
+      "memory": 5883.9609375
+    },
+    {
+      "iteration": 23,
+      "accepted": true,
+      "geometry_repair": false,
+      "guided_phase_one": false,
+      "waist_guide": {
+        "phi": 1.2959069696057897,
+        "original_y": 0.4373793231401892,
+        "target_y": 0.4368393231401892,
+        "actual_y": 0.436839323139615,
+        "actual_y_loss": 0.0005400000005741923,
+        "remaining_gap": -5.74207348336131e-13
+      },
+      "alpha": 0.125,
+      "direction": {
+        "mu": 9.011200000000001e-9,
+        "active": 121,
+        "cone_directions": 2256,
+        "projection_iterations": 1400,
+        "selected": [
+          0.9,
+          1060
+        ],
+        "linear_peak": 0.00010068649084163271,
+        "linear_violation": 2.9012750708823365e-8,
+        "mark": 2.117582368135751e-22
+      },
+      "work": {
+        "peak": 0.00010942982655094954,
+        "rms": 0.00005560168921648241,
+        "site": [
+          0.03525,
+          1.0799224746714913
+        ]
+      },
+      "fine": {
+        "peak": 0.0001104413099209813,
+        "rms": 0.00005561529972428279,
+        "site": [
+          0.27082727272727275,
+          0.6440264939859076
+        ]
+      },
+      "geometry": {
+        "focus": 0.999876203417217,
+        "support": 0.05830763170334004,
+        "radius": 1.4932065580551794,
+        "min_determinant": 0.18832595592334156,
+        "chord": 0.8964847606390084,
+        "focus_index": [
+          169,
+          53
+        ]
+      },
+      "position_change": 0.000543683744510209,
+      "elapsed": 2009.85634481,
+      "memory": 5883.9609375
+    },
+    {
+      "iteration": 24,
+      "accepted": true,
+      "geometry_repair": false,
+      "guided_phase_one": false,
+      "waist_guide": {
+        "phi": 1.2959069696057897,
+        "original_y": 0.4373793231401892,
+        "target_y": 0.4368393231401892,
+        "actual_y": 0.43683932313950014,
+        "actual_y_loss": 0.0005400000006890449,
+        "remaining_gap": -6.890599202336034e-13
+      },
+      "alpha": 0.25,
+      "direction": {
+        "mu": 1.8022400000000003e-8,
+        "active": 121,
+        "cone_directions": 2256,
+        "projection_iterations": 1400,
+        "selected": [
+          0.9,
+          1360
+        ],
+        "linear_peak": 0.00009939861322114068,
+        "linear_violation": 8.561093795683705e-8,
+        "mark": 4.235164736271502e-22
+      },
+      "work": {
+        "peak": 0.00010692153714671926,
+        "rms": 0.000055372552199659375,
+        "site": [
+          0.2225,
+          0.36651914291880916
+        ]
+      },
+      "fine": {
+        "peak": 0.00010758851320034694,
+        "rms": 0.00005538645284289122,
+        "site": [
+          0.27082727272727275,
+          0.6440264939859076
+        ]
+      },
+      "geometry": {
+        "focus": 0.9998745867685623,
+        "support": 0.05830773090839074,
+        "radius": 1.493206563499966,
+        "min_determinant": 0.18832598058439373,
+        "chord": 0.8964847606390084,
+        "focus_index": [
+          348,
+          44
+        ]
+      },
+      "position_change": 0.0005433322040464672,
+      "elapsed": 2503.041374331,
+      "memory": 5883.9609375
+    }
+  ],
+  "done": [
+    {
+      "configuration": {
+        "work_az": 240,
+        "work_rad": 4,
+        "fine_az": 800,
+        "fine_rad": 11,
+        "waist": 80,
+        "move_angular": 80,
+        "reach": 0.29866,
+        "support_matrix": [
+          1,
+          1,
+          0.0491648
+        ],
+        "support_floor": 0.00001,
+        "focus_cap": 0.99995,
+        "radius_cap": 1.49329,
+        "mu": 1e-12,
+        "minimum_mu": 1e-12,
+        "iterations": 160,
+        "seconds": 2400,
+        "step_position": 0.002,
+        "target": 5e-12,
+        "comparison": "induced_metric_of_original_physical_clock_71_plus_fixed_repair",
+        "linear_focus_cap": 0.99985,
+        "inner_iterations": 1400,
+        "curvature_weight": 0.01,
+        "support_weight": 0.1,
+        "radius_weight": 20,
+        "goal_fractions": [
+          0.9,
+          0.97,
+          0.995
+        ],
+        "exchange_points": 12288,
+        "maximum_exchange_points": 49152,
+        "verify_az": 880,
+        "verify_rad": 12,
+        "cone_initial_sites": 360,
+        "cone_exchange_sites": 192,
+        "cone_exchanges": 8,
+        "exchange_threshold": 0.9,
+        "initial_state": "repaired-middle-warm.npz",
+        "initial_sha256": "6fa68dff6c1fb34e971870b5d49a7b08cb370c672adf268bad919f64731a436c",
+        "minimum_waist_y_loss": 0.00054,
+        "guide_tolerance": 1e-8,
+        "guide_weight": 20,
+        "guide_phase_limit": 0.003
+      },
+      "derivative_checks": {
+        "metric_relative": 7.499784613084123e-7,
+        "normal_relative": 4.007143826503256e-16,
+        "gradient_relative": 1.9272317222479206e-14,
+        "geometry_relative": 8.947705660622493e-9,
+        "epsilon": 0.000001
+      },
+      "separable_check": {
+        "saved_six_jet_errors": [
+          8.944667923005412e-19,
+          1.4709912975197081e-16,
+          7.28583859910259e-17,
+          1.496875540185627e-13,
+          5.943325259022414e-15,
+          1.199040866595169e-14
+        ],
+        "random_six_jet_errors": [
+          1.1911400820763599e-22,
+          4.0657581468206416e-20,
+          2.710505431213761e-20,
+          4.163336342344337e-17,
+          2.6020852139652106e-18,
+          5.551115123125783e-17
+        ],
+        "paired_matrix_errors": [
+          2.6469779601696886e-23,
+          6.776263578034403e-21,
+          3.3881317890172014e-21,
+          6.938893903907228e-18,
+          4.336808689942018e-19,
+          6.938893903907228e-18
+        ]
+      },
+      "stop": "time_budget",
+      "fixed_metric": true,
+      "full_domain_certified": false,
+      "target_source": "cee8686e2fffbf7deb2844d67478b1df3cdf5ee8",
+      "target_kind": "Gram of the actual physical middle with the fixed two-patch displacement",
+      "sha256": "4cf34b2841e53e339fed888a9fdd86af9a178407241fdcb3d4f3e5c7d513a928",
+      "coefficient_sha256": "71498658401c95f3719f46f30e29ef74e032f2e78409d99052cf513071d2b540",
+      "seconds": 2503.042662474,
+      "memory": 5883.9609375
+    }
+  ],
+  "holdout": [
+    {
+      "az": 880,
+      "rad": 12,
+      "radial": 1224,
+      "angular": 881,
+      "initial": {
+        "peak": 0.00011908802348935976,
+        "rms": 0.00005260757584019933,
+        "site": [
+          0.11633333333333333,
+          0.06604484555842179
+        ]
+      },
+      "actual": {
+        "peak": 0.00010782538960459592,
+        "rms": 0.00005538654076970753,
+        "site": [
+          0.2704666666666667,
+          0.6425984973251849
+        ]
+      },
+      "geometry": {
+        "focus": 0.9999371959383969,
+        "support": 0.05830737670844334,
+        "radius": 1.4932069256304519,
+        "min_determinant": 0.18831928563432035,
+        "chord": 0.8964847606390084,
+        "focus_index": [
+          618,
+          320
+        ],
+        "mark_error": 0,
+        "relative_determinant": 0.99964078698989
+      },
+      "sampled_geometry_pass": true,
+      "waist_guide": {
+        "phi": 1.2959069696057897,
+        "original_y": 0.4373793231401891,
+        "target_y": 0.43683932314018914,
+        "actual_y": 0.43683932313950014,
+        "actual_y_loss": 0.0005400000006889893,
+        "remaining_gap": -6.890044090823721e-13
+      },
+      "position_change": 0.0005433478224489708,
+      "fixed_metric": true,
+      "full_domain_certified": false,
+      "sha256": "4cf34b2841e53e339fed888a9fdd86af9a178407241fdcb3d4f3e5c7d513a928",
+      "seconds": 64.89932013800035,
+      "memory": 6008.98046875
+    }
+  ]
+}
