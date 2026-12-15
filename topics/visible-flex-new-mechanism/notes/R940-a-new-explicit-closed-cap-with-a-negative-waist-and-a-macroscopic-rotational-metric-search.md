@@ -107,3 +107,11 @@ D另在[两条等长经线必要门](../results/R940-a-minimum-outward-turn-and-
 本页的正圆极采用的桶面局部模型已有[宽负腰、非脐极与七条镜面返回](../results/R940-a-flared-whole-waist-and-two-unequal-polar-disks-on-one-smooth-sphere-metric-with-both-mirror-returns.md)登记。新内容是把明确的极参数和六喷求值放入当前实际闭帽、核对整帽符号并证明这件全闭实物的管界；不另称通用极模型是新构造。另已有[常负腰及支撑中心曲线](../results/R940-a-constant-negative-waist-with-four-long-geodesic-mirrors-and-a-supported-curve-of-inward-centers.md)与[四镜等长闭帽](../results/R940-equal-meridian-lengths-on-all-four-mirrors-of-a-thick-sphere-with-the-exact-negative-waist.md)提供短镜负转超过1.10的真宽带，不重做其已证数值。
 
 当前显式帽的短镜负转仍过小，受[双镜等长必要负转](../results/R940-a-minimum-outward-turn-and-belt-width-for-two-equal-mirror-meridians.md)约束，须真实改变宽带或帽的角序，不能只换材料图。更强的.072D带宽结论另有两经线角差单调假设，不可无条件套到所有非脐正帽上。已启动的整帽位置与极高模式允许这些物理改变，尚未得到共同旋转度量。
+
+### 整帽与极高原始QP的实际结果：约束尚未解准
+
+源516bcbbd、原生49415948662，4921位置未知量含独立极高，真六喷/成对约束行误≤4.34e−19，极片导数变化为零。两轮实际接受后独网893×561谱峰 **2.85608173978**、RMS .58558646968，实际位移仅 .00003660622；焦 .98685827223、半径1.34422970061、支撑 .00104097889、轴差 .916751448068，采样几何通过。误差仍是普通相对量，非ppm。
+
+缩放原始QP未解决曲率约束的病态：开始359行解的原单位违约约1.90e−8，但大位移候选在未约束帽区出现焦461，完整方向交换后的行尺度扩大到数百万；末2663行QP达到90秒限制，归一违约2.87e−5而原单位违约 **59.5899**。最终真实回溯只接受约1e−4倍方向。单凭缩放残差绝不能记为曲率可行；当前计算还不能判断该实帽可否继续向旋转度量移动。后续须控制全帽二阶变化、预置帽区方向或换可行求解，而非照搬本次长交换。
+
+耗时3013.77秒/1008.78MiB。档16824724694、ZIP SHA256 c58b793f98fc8984744b560bf08cacba49f20c6d1b6b271df0f08c8a6b50815a；NPZ d09e1e20cb7612226e14bafddff24d9acf4697d4830b8b13de58feb5be1d9104，系数a6f0a164a706e3d4a431a7a643360126204963a2c60558a5832f1f9e3d0d7f70。[原生参数与输出](../computations/20261215-whole-positive-cap-scaled-primal-result.json)。
