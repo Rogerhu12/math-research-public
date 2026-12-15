@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：cca4ea8f5c4e5e40fff7238011614c9de3a3398e
+最近读过的提交：9ea472d508ab47ce9ea5320c1a04dc9fabd79974
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -44,7 +44,7 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 
 ### R4492：The individual native first-orbit Fermat value has an explicit square class at every real cyclotomic embedding
 
-对每个充分大惰性p，把R4488同一平移的活跃/被动周期比按固定三次域K(∛q)的真互反特征线除以b_q=∛q或∛q²，得到H=Q(μ_{p+1})⁺内的实量。原单一动第一轨道值X_q=(L₂/L₀)(M₂/M₀)/b_q²的精确平方类为[2+r+r⁻¹]： (q/p)=+1时平凡，−1时为H(μ_{2(p+1)})⁺/H的唯一这一二次类。每个p位均为Q_p、非零X_q赋值偶，除去偶次p后首单位Legendre符号恰(q/p)；两q的乘积平方类亦明确。保原指定处2t_q，未将偶性或首单位符号当成赋值≤2。[完整证明](results/R4492-the-individual-native-first-orbit-fermat-value-has-an-explicit-square-class-at-every-real-cyclotomic-embedding.md)。
+对每个充分大惰性p，把R4488同一平移周期比按固定K(∛q)互反线下降，得到H=Q(μ_{p+1})⁺内的原值A_q/β_q，其中A_q=M₂/M₀、β_q=L₂/L₀∈∛q·Q×。补充用两真实E₁*旧q行的同向惯性严格确定b_q=∛q。该原值的精确平方类为[2+r+r⁻¹]：(q/p)=+1时平凡，−1时给Q(μ_{2(p+1)})⁺/H。每个p位均为Q_p、非零赋值偶，首单位Legendre符号恰(q/p)；保指定处2t_q，未得赋值≤2。[完整证明](results/R4492-the-individual-native-first-orbit-fermat-value-has-an-explicit-square-class-at-every-real-cyclotomic-embedding.md)。
 
 ### R3842：One divided classical CM theta value on fixed elliptic curves tests the original Fermat digit at every large inert prime
 
