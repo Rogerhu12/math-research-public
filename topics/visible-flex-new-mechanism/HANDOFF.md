@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：6a53ec97e408489009b29b2a3e650a20292436b5。
+最近已读公开根与本题 README 的提交：2bea3124bb07d0e765d11883751f0bfb5f74b900。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -29,6 +29,8 @@
 ## D cap　整闭球实位移
 
 [短弦增长与大位窗](results/R940-a-short-chord-growth-bound-and-a-425-millionths-position-window-through-the-whole-motion.md)。整时距106基面≤.001764、曲率半径≥b即真管≥b（.298645≤b≤.30）。保三镜，若b=.29866、初≤.000080且末≤.000425则两宏量同刻。
+
+[全片双速热流](results/R940-uniform-parabolic-control-of-both-speeds-and-area-with-rigid-directions-in-the-plane.md)。三门同控，平面上触与下触各锁方向，两触异地迫仿射。
 
 [小速度方向热流](results/R940-diffusion-in-the-smaller-singular-direction-separates-the-lower-and-upper-contacts.md)。上下两速和面积三门，光滑局部最小上触需μ²K≥K_g。真鞍足不够，未得极限同位。
 

@@ -30,6 +30,7 @@
 
 - [整时四次矩阵门](results/R940-exact-time-blocks-and-finite-spectral-witnesses-for-physical-quartic-updates.md)。逐材每号10/8阶块、至多十个时向证人；联改真位置及一张真实靶姿用13/8阶块，含仿射接入充要式。
 
+- [全片双速热流](results/R940-uniform-parabolic-control-of-both-speeds-and-area-with-rigid-directions-in-the-plane.md)。三门同控，平面上触与下触各锁方向，两触异地迫仿射。
 - [小速度方向热流](results/R940-diffusion-in-the-smaller-singular-direction-separates-the-lower-and-upper-contacts.md)。上下两速和面积三门，光滑局部最小上触需μ²K≥K_g。真鞍足不够，未得极限同位。
 - [热流新上界](results/R940-an-upper-heat-barrier-for-the-square-of-the-large-speed-divided-by-the-small-speed.md)。λ²/μ驻点四平方和、平面单触即仿射。改靶H₁/(1.000056)²可收整族，双活跃未排。
 - [全压鞍切面](results/R940-the-volume-fraction-separates-both-pressure-laws-and-forces-saddle-tangents.md)。体积分数分离两号，压力几乎每点同一子列双饱和。局部K严格避−1/R²可排压力，含精确H₁、R=.29866。正误差层未排。
