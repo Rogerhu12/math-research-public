@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：9ea472d508ab47ce9ea5320c1a04dc9fabd79974
+最近读过的提交：eb6a1923b03cb07e7858a2d22e97c20a40059017
 
 **主目标未完成，继续工作。** E225:y²=x³+225的代数及解析秩二；89主部零（R1516），17/29/41有限（R1568），有限范围不代替无穷性。[open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)保留全部入口、归档链及完整证明。
 
@@ -38,10 +38,6 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 
 ## 新增数学结论
 
-### R4647：The undivided critical-prime height is quadratic for the original heat product at a deep split conductor
-
-证明原六因子充分深 split 标记的真实整数热积，未除p的约化Weil高度恰为Θ(Y²)，并非o(Y²)。选同导子的深反圆分角色，用Finis/Jia的正根数非零定理、实际旧3测试、q顶图与p耗尽局部积分，最高尺度一条真实base-change坐标在两色相减后仍非零。另固定一个偶11导子角色，同时覆盖原整个区间行：split局部两根公式及固定域范数给与区间端点无关的深度阈值k₀；每个固定标记行均为Θ(Y²)，下常数允许依整行。此结论只排除该原热族的次二次高度方案，不对任意整数组合下界，也未证明原Sha导数非零。[完整证明](results/R4647-the-undivided-critical-prime-height-is-quadratic-for-the-original-fermat-heat-product-at-a-deep-split-conductor.md)。
-
 ### R4492：The individual native first-orbit Fermat value has an explicit square class at every real cyclotomic embedding
 
 对每个充分大惰性p，把R4488同一平移周期比按固定K(∛q)互反线下降，得到H=Q(μ_{p+1})⁺内的原值A_q/β_q，其中A_q=M₂/M₀、β_q=L₂/L₀∈∛q·Q×。补充用两真实E₁*旧q行的同向惯性严格确定b_q=∛q。该原值的精确平方类为[2+r+r⁻¹]：(q/p)=+1时平凡，−1时给Q(μ_{2(p+1)})⁺/H。每个p位均为Q_p、非零赋值偶，首单位Legendre符号恰(q/p)；保指定处2t_q，未得赋值≤2。[完整证明](results/R4492-the-individual-native-first-orbit-fermat-value-has-an-explicit-square-class-at-every-real-cyclotomic-embedding.md)。
@@ -53,3 +49,7 @@ R3778 的四组独立全壳检查均已通过；[原始输出与作业链接](no
 ### R4651：The fixed CM theta quotient has the full inert valuations of the rational Fermat period and transports its first digit across positive weights
 
 把R3842固定CM两色周期比R_s与原有理极端r_q(s)在所有充分大惰素处作全精度比较：同一真实两色局部测试给 |R_s|²=(9c_q/(qβ_q²))(E₀/E_s)r_q(s)²；Galois旧框作用使R_s³∈K，两共轭惰素赋值相等，E_s每个s均为单位，故vℓ(R_s)=vℓ(r_q(s))。Greenberg固定导子定理保证充分大正权非零；原J_{q,p}非零且v(J)=v_p(r_q(p+1))，不只模p²。又1≤m<ℓ时真Q展开和SS Katz算子给(r_q(m(ℓ+1))/ℓ)²≡m²(r_q(ℓ+1)/ℓ)² modℓ，所有原参考周期均单位。仍未证明这些首位在无穷ℓ非零。[完整证明](results/R4651-the-fixed-cm-theta-quotient-has-the-full-inert-valuations-of-the-rational-fermat-period-and-transports-its-first-digit-across-positive-weights.md)。
+
+### R3846：Two fixed algebraic polynomials on one CM elliptic curve give the two original inert Fermat digits
+
+把两原固定CM取值精确合到同一CM椭圆曲线和线丛：存在固定d、两非零且可独立Q_q∈F[X]，Q_q(0)=0，使(p+1)![u^{p+1}](σ²wp)^dQ_q(wp⁻³)=η_q^{p+1}J_{q,p}，η_q固定p单位。真Jacobi同度变换消去全部二次shear；等极化CM拉回保所有原导数。p=6m−1时同一泛函为m[u^{p+1}]=[z^{m−1}](exp(dL)Q_q)'/A，Q_q(0)=0精确移出首个6j+5=p的分母，故系数整且其非零约化就是原usual判据。完整特征零母germ的周期续支线性无穷维，不能整体充当有限秩Picard–Fuchs解；这不排除另证prime-index Cartier同余，也未证无穷非零。[完整证明](results/R3846-two-fixed-algebraic-polynomials-on-one-cm-elliptic-curve-give-the-two-original-inert-fermat-digits.md)。
