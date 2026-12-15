@@ -1,6 +1,6 @@
 # Two fixed algebraic polynomials on one CM elliptic curve give the two original inert Fermat digits
 
-*Draft for independent verification.*
+*Proved intermediate result. Both tests use one fixed CM line bundle, with a common coefficient formula at the marked inert primes.*
 
 Let $q=19,37$, $K=\mathbf Q(\sqrt{-3})$, and $\omega=(-1+\sqrt{-3})/2$. Use the genuine negative CM tests, their ordered cubic characters $\nu_q$ and their pullback differential frames from the [divided classical CM test](2026-12-14-one-divided-classical-cm-theta-value-on-fixed-elliptic-curves-tests-the-original-fermat-digit-at-every-large-inert-prime.md). There are a fixed number field $F$, a positive integer $d$ divisible by $3$, an equianharmonic lattice $\Lambda$ with $g_3(\Lambda)\in F^\times$, and two nonzero polynomials $Q_{19},Q_{37}\in F[X]$ with $Q_q(0)=0$ and degree at most $d/3$. Write
 $$
